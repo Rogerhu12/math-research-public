@@ -1,1088 +1,1082 @@
 {
-  "entry": "realizable_quartic_initial_comparison.py",
-  "programs": {
-    "world.py": [
-      "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
-      "c22b34df8cacfe335de954920107c309725ff164"
-    ],
-    "sections.py": [
-      "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
-      "103cae30a951221b1ed11b45616527655d72bcf6"
-    ],
-    "free_spine.py": [
-      "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
-      "16d31a17932df2737534fdad5bcd174b442d17af"
-    ],
-    "scalar_graph.py": [
-      "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
-      "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
-    ],
-    "balanced.py": [
-      "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
-      "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
-    ],
-    "unoffset.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_measure_an_entire_torus_about_the_unoffset_bour_contact_curve_with_pointwise_constant_axis_speed_and_real_nonround_sections.py",
-      "e9480dbeab83723985569c919f70a645b925f912"
-    ],
-    "support.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_current_bour_tube_metric_in_area_corrected_plane_support_functions_and_two_free_material_coordinates.py",
-      "e7becacd5f70994ccaf40af1ceb0ad3263df533a"
-    ],
-    "signed.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_keep_both_signed_motion_witnesses_in_the_full_time_relative_metric_program_for_the_real_nonround_bour_tori.py",
-      "2f5ce62f3896e59a956257becc8d6ac32cb252c2"
-    ],
-    "anchored.py": [
-      "scripts/r940_differentiate_the_unsmoothed_pushforward_metric_of_an_anchored_harmonic_torus_at_actual_inverse_material_points.py",
-      "e583529b4da6ab11da3d7a52cc286d4a3e7dbb24"
-    ],
-    "harm_world.py": [
-      "scripts/r940_compute_the_actual_two_periods_complete_hard_ring_and_registered_area_responses_of_a_whole_moving_bour_torus.py",
-      "7d0da55fbb0e8192d518c8f5d21d82bd608c5496"
-    ],
-    "period_base.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py",
-      "6b5d1b4d449457627d716e263481f4d1e70d049f"
-    ],
-    "exact_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
-      "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
-    ],
-    "axis.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_spatial_axis_of_each_nonround_equal_area_torus_while_normalizing_its_material_arclength_and_measuring_both_closed_periods.py",
-      "4933a17c76bb97c524df0b8711fbf6545aa19532"
-    ],
-    "asym.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_recenter_general_convex_planar_support_sections_by_their_true_boundary_arclength_centroid_and_price_every_world_two_jet.py",
-      "10c1d34700f4a849c3f64b6c45238e689f986309"
-    ],
-    "transport.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_transport_a_nonround_cross_section_by_the_actual_normal_connection_of_every_closed_moving_axis_and_fit_one_common_area.py",
-      "dd07c84d24c073d485dd0e2fdf220b0581648972"
-    ],
-    "constant.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_build_new_spatial_axis_families_with_one_physical_normal_holonomy_throughout_time_and_equal_area_nonround_sections.py",
-      "d651d15d4822259dfcbb44a98b0818cf856594c4"
-    ],
-    "mass.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_parameterize_the_whole_nonround_constant_holonomy_family_in_exact_area_coordinates_and_preserve_its_marked_hamiltonian_maps.py",
-      "f05c7c39dd9b1e38bc536be9eceb8b8c72b5c9de"
-    ],
-    "periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_match_both_marked_harmonic_periods_by_a_rank_two_physical_correction_on_each_true_holonomy_preserving_nonround_axis.py",
-      "c5fe3efd19e6d5670e558c208087cf294c3e00ab"
-    ],
-    "graph.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_use_a_whole_physical_normal_displacement_to_release_all_planar_material_sections_of_the_holonomy_controlled_torus.py",
-      "0c94264fce15afb4464731038b1728d29f62f186"
-    ],
-    "solve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_both_periods_and_the_registered_whole_harmonic_mass_by_true_spatial_normal_forces_on_the_complete_closed_bour_torus.py",
-      "93168aae407477f508d529c5e671da4fe8eaaa98"
-    ],
-    "density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compare_the_full_smoothed_pushforward_densities_of_actual_torus_harmonic_coordinates_and_differentiate_their_maximum_time_range.py",
-      "8799d8a320bffb1a25bb71b8011bf5cbcf507fd9"
-    ],
-    "center.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_complete_free_common_torus_tensor_in_the_hyperbolic_plane_and_differentiate_the_actual_metric_radius.py",
-      "d2f19fbd26ae743a35fbc5263c6721e5c726eb6a"
-    ],
-    "r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
-      "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
-    ],
-    "fullpull.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pull_every_active_absolute_harmonic_metric_eigenvalue_and_marked_position_through_the_real_inverse_chart_of_a_full_normal_graph.py",
-      "086756af0fec3c31ce216e9e09ff54f7db94ef4e"
-    ],
-    "active.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_unsmoothed_all_time_material_metric_with_two_true_motion_branches_and_new_normal_shape_at_every_time.py",
-      "5ca3ed59c85c1b18b37bd0bc609586c06870d3f8"
-    ],
-    "atlas.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_retain_the_actual_inverse_harmonic_material_two_jet_and_release_every_cartesian_component_of_the_full_torus.py",
-      "bfe4ab7791e1b62b121e20dde244d8116b144b0d"
-    ],
-    "direct.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_registered_cartesian_torus_metric_with_both_actual_normal_ball_signs_and_material_motion_as_active_constraints.py",
-      "987c8233f567ea60f2ae401874f3523b5d4e8ec7"
-    ],
-    "core.hpp": [
-      "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
-      "f86868e5f51f6079c0934655b5700fd077976347"
-    ],
-    "spline.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_spatial_curvature_and_positive_material_maps_of_every_time_slab_on_a_complete_quintic_spline_torus.py",
-      "4ae5afe0478702ff5587cb45c1f0b08593678588"
-    ],
-    "pairs.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
-      "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
-    ],
-    "marks.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
-      "c4d21e2c9c4e6d23f6cf32b62c801a53270d3cd1"
-    ],
-    "geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_free_the_registered_material_map_and_the_common_spatial_tensor_on_the_entire_rigorously_thick_bour_spline_torus.py",
-      "52597ec2782485e657bb641e042c696e5e1bd0e7"
-    ],
-    "joint_all.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_all_world_coordinates_material_coordinates_and_one_complete_spd_target_from_the_proved_thick_spline_torus.py",
-      "070a2a3413731dcbdd133b5506615da086a4eebb"
-    ],
-    "physical_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
-      "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
-    ],
-    "metric_sites.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
-      "8fa535c40be412b18cbedd9c258afeaa287caf01"
-    ],
-    "affine_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
-      "6738820d81f34b80e28ebdce91293a87f09039f9"
-    ],
-    "affine_prior.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
-      "6738820d81f34b80e28ebdce91293a87f09039f9"
-    ],
-    "parallel_affine.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_balance_the_actual_parallel_offset_and_global_world_affinity_of_the_complete_equal_area_torus_against_both_periods_and_the_worst_normal_ball.py",
-      "78e4818bf6517555f7535c86c1ca16c56ccee7c7"
-    ],
-    "shape_first_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_strict_geometric_reserve_before_strain_on_the_whole_modulus_controlled_affine_parallel_torus_at_every_time_knot_and_midpoint.py",
-      "55c65772792635876b1b83f770968c826dc40fca"
-    ],
-    "area_coords.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_invert_both_global_orders_of_the_actual_material_area_coordinates_on_the_proved_equal_area_bour_torus_and_measure_all_three_gram_entries.py",
-      "8677061c73ec87b06cb57d4aaa9dc98c575b8d1f"
-    ],
-    "area_shear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_two_remaining_material_strain_components_by_global_hamiltonian_shears_of_the_complete_equal_area_torus.py",
-      "8e3bc509622f341257adeded8df85208ecb9dadd"
-    ],
-    "constrained_shear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_constrain_both_true_signed_material_motions_while_reducing_the_shear_of_an_entire_equal_area_thick_torus.py",
-      "43f8cfbb84e20c2539f7dada34f6d84b0d22b626"
-    ],
-    "single_forward.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_turn_the_motion_constrained_hamiltonian_coordinates_into_one_periodic_forward_chart_and_one_complete_material_tensor_for_the_proved_closed_torus.py",
-      "c986749916938f7d87af1b6647bfc2a4c0fdadf0"
-    ],
-    "forward_material.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_turn_the_motion_constrained_hamiltonian_coordinates_into_one_periodic_forward_chart_and_one_complete_material_tensor_for_the_proved_closed_torus.py",
-      "c986749916938f7d87af1b6647bfc2a4c0fdadf0"
-    ],
-    "quadratic_physical.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_deform_the_actual_closed_torus_in_twenty_three_ambient_quadratic_directions_while_preserving_the_two_marked_periods_and_equal_area.py",
-      "08d80a57a547e9929cc06012ac089e12b6af8fdd"
-    ],
-    "directed_hodge.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
-      "658567b2a298173796f1fcd3f56af26f8b5b0216"
-    ],
-    "continuum_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_harmonic_shape_response_on_entire_time_intervals_using_two_divergence_free_flux_trials_on_the_complete_closed_torus.py",
-      "bba288b60ddce83085c24e05e634b9869c6a6756"
-    ],
-    "newton_shapes.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_true_affine_newton_balls_for_identical_harmonic_periods_on_the_retained_full_quadratic_physical_tori.py",
-      "d8944152e6826f0423fc41a4006e9e9f28de872c"
-    ],
-    "union_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
-      "f0c9d6fa36490db70a023d38315cf77274a30929"
-    ],
-    "finite_cov.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
-      "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
-    ],
-    "certified_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_harmonic_period_shape_derivative_of_the_complete_bour_torus_by_rigorous_energy_and_a_posteriori_corrector_bounds.py",
-      "0b632b82cb2d553225525160a4f2e6fb65e83c9a"
-    ],
-    "harmonic_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_whole_quadratic_torus_in_one_marked_harmonic_atlas_and_measure_the_density_left_after_matching_both_actual_periods.py",
-      "91ab6666c69417ccd5e16874755a0f3645d19964"
-    ],
-    "quartic.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
-      "a7fd6e991e53e54d50afb539537010af8b951036"
-    ],
-    "mobius.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_quadratic_torus_by_whole_ambient_mobius_maps_that_fix_both_harmonic_moduli_and_measure_every_signed_reach_endpoint.py",
-      "1fac72dac501296700d148668bd1e47b906a2008"
-    ],
-    "density_mob.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_area_density_in_a_complete_continuous_quartic_harmonic_torus_by_real_ambient_conformal_maps_and_registered_translations.py",
-      "fecca9d599012c57e1c545c7d4a4693d4b69cec3"
-    ],
-    "reserve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
-      "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
-    ],
-    "class_reserve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
-      "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
-    ],
-    "true_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_unsmoothed_entire_registered_harmonic_density_with_its_true_coordinate_jacobian_and_two_periodic_poisson_adjoint_fields.py",
-      "dbeaafbe48142e99e3149407bc26d8ccf08a35a4"
-    ],
-    "normal_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_full_normal_fields_on_the_modulus_correctable_quartic_torus_by_the_unsmoothed_harmonic_density_force_and_all_physical_tube_rows.py",
-      "f138161d3915052e72ec5b67244ca75a3126ff44"
-    ],
-    "time_exchange.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_genuine_middle_time_density_and_tube_constraints_on_one_registered_physical_torus_with_two_moving_harmonic_periods.py",
-      "796b51a443da899814a888f0c5a57d0cf5013f9a"
-    ],
-    "soft_marks.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_actual_unfiltered_torus_density_peak_and_both_motion_branches_through_the_harmonic_coordinate_inverse.py",
-      "8a46cece818007c02ac3ac30d804c9ffb2fd8d16"
-    ],
-    "free_harmonic_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pull_the_complete_pairwise_harmonic_density_range_back_to_each_actual_world_torus_and_a_free_initial_target.py",
-      "eacfa80ae2f98b0e97ffadad457b68868e3c3380"
-    ],
-    "free_density_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
-      "f47721c116aaff0b549d057c6b46f6fdf007204a"
-    ],
-    "real_chart.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_and_differentiate_the_exact_physical_tangent_gram_at_the_actual_inverse_harmonic_material_points.py",
-      "07e6fa3db4255b24bdd638a78f57c60254ced0fa"
-    ],
-    "density_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py",
-      "b68ce20b5050eb24648707812c57247701f106ab"
-    ],
-    "real_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_physical_tangent_and_inverse_chart_differentials_to_every_normal_coefficient_of_the_registered_torus.py",
-      "747298635b5aa62a56a9746e251f9e7c902fdde4"
-    ],
-    "tensor_load.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pull_both_registered_torus_shear_components_and_its_full_physical_area_back_to_all_world_shape_coefficients.py",
-      "54ec28b871c4b03032466b215a630d6b8e677297"
-    ],
-    "tensor_jac.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_log_area_and_two_shear_differentials_of_the_registered_three_gram_entries_on_a_moving_torus.py",
-      "5a135464a9342aa5fd51a33d747c04ee6e8d4737"
-    ],
-    "full_gn.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_use_the_complete_physical_log_density_jacobian_in_a_constrained_joint_normal_step_with_a_fully_free_common_target.py",
-      "cda28ad0a74baf949cfaeee3c9bf67b9b74faab0"
-    ],
-    "whole_tensor_direction.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_optimize_all_three_registered_physical_metric_components_with_a_free_initial_torus_and_one_common_positive_tensor.py",
-      "473507372e6273bd1a119ccba56342e5a61bed98"
-    ],
-    "registered_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_world_focal_and_separated_ball_contacts_between_registered_quintic_torus_nodes.py",
-      "9295b4c3b2e46e3610a76922c397970eb39da9f8"
-    ],
-    "actual_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_retain_and_differentiate_the_actual_off_grid_tube_and_diameter_contacts_of_the_registered_three_gram_torus.py",
-      "9e9c0a4f175cfdd634522d8f890553a06f961bf9"
-    ],
-    "spectral_exchange.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_true_generalized_eigenvalue_extrema_and_off_grid_tube_contacts_of_the_complete_quartic_torus.py",
-      "771fe15ecc673016930f4860f14a1ed65ff6bbb9"
-    ],
-    "reprice_new_focal.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_off_grid_focal_reserve_of_the_twelve_step_quartic_field_before_further_free_metric_descent.py",
-      "8e64f75be8234c0e406a55697d10924f783e28f5"
-    ],
-    "signed_repair.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_canonical_quartic_curvature_with_both_original_dense_signed_endpoint_measures_as_true_physical_constraints.py",
-      "1f26e20a1f619ed9accb436e58250bbbb8800ca5"
-    ],
-    "amplitude_rows.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_physical_normalized_harmonic_area_amplitudes_with_one_periodic_poisson_solution_per_nonzero_mode.py",
-      "a4ef3731f31d4df46d86a2d0d49257135975a8c8"
-    ],
-    "intrinsic_joint.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_the_curvature_restored_canonical_torus_against_its_three_intrinsic_area_modes_and_the_full_tensor_spectrum_under_the_same_signed_motion_measures.py",
-      "dfe8f10fb0f6b28fda9b8877c9ff57e12bcfeb8c"
-    ],
-    "complex_mode_mobius.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_use_the_exact_three_complex_mode_translation_quotient_the_full_metric_and_the_two_sided_tube_to_reshape_the_curvature_restored_torus_by_ambient_conformal_maps.py",
-      "4a263c5d9176f16c8f0c110032c671fb82fe961b"
-    ],
-    "mode_quotient.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compute_the_exact_translation_quotient_of_three_dependent_complex_harmonic_area_modes_and_its_physical_tangent_load.py",
-      "26b4f9b68d197073bd8846d04159e39f3c38c92f"
-    ],
-    "regional_geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_late_time_contact_regions_on_the_intrinsically_improved_torus_with_new_local_time_controls_and_exact_complex_endpoint_loads.py",
-      "0eecac4ba423f18eba863dfeb0621d6d5af42370"
-    ],
-    "physical_modes.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_the_curvature_restored_canonical_torus_against_its_three_intrinsic_area_modes_and_the_full_tensor_spectrum_under_the_same_signed_motion_measures.py",
-      "dfe8f10fb0f6b28fda9b8877c9ff57e12bcfeb8c"
-    ],
-    "compact_time_geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_remove_the_new_late_curvature_and_normal_chord_excess_with_compact_temporal_support_on_the_actual_harmonic_torus.py",
-      "703e55aa0b34996d23996e918170071ec11589d6"
-    ],
-    "normal_characteristics.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_check_shared_asymptotic_directions_in_the_harmonic_charts_of_the_complete_thick_isoperiodic_quartic_torus.py",
-      "8c9c59a08306deca76d479a785001d1ff305f3ec"
-    ],
-    "actual_glancing.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_measure_transverse_and_glancing_shared_characteristics_of_the_actual_registered_thick_torus_metric_operator.py",
-      "74412f55e6241d5f42c6c72b46beafeab55369ea"
-    ],
-    "covector_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_construct_the_shared_material_covector_and_phase_normal_world_velocity_on_the_complete_thick_quartic_torus.py",
-      "a1f734f8ede2b50d920ea782e90331ef3993c8eb"
-    ],
-    "shared_covector.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_take_a_complete_world_step_on_the_strictly_thick_torus_using_the_exact_cancellation_of_shared_tangential_covector_derivatives.py",
-      "ccfbcd2cb15a993510a1dcc8d1e55defb427f646"
-    ],
-    "return_jets.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_exact_two_harmonic_periods_and_area_after_a_shared_covector_world_displacement_by_conjugated_physical_affine_generators.py",
-      "17c3959d7d6dc91ff7cf96b6d98ce48ac7945cd8"
-    ],
-    "covector_return.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_project_the_measured_shared_covector_direction_to_both_periods_and_area_then_restore_the_same_constraints_nonlinearly_on_each_actual_torus.py",
-      "3be1f4a899ab8859be677dac43dddaa6d1acfbfe"
-    ],
-    "covector_rows.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_actual_two_time_generalized_spectral_and_tube_rows_for_one_shared_material_covector_and_independent_torus_normals.py",
-      "db0e3e3e753b68dfd2439e49409c31b681da2d30"
-    ],
-    "covector_peak.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
-      "ccf30f638e45fef82ff3f5c08244caa225a9e869"
-    ],
-    "fixed_mark_charts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fix_the_actual_signed_motion_witnesses_exactly_in_a_positive_composition_of_periodic_material_maps_on_the_thick_quartic_torus.py",
-      "34c5a95091decc7a42d1b60c617250e4423d48cb"
-    ],
-    "common_projectors.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_and_differentiate_the_two_and_four_ray_free_common_tensor_duals_on_the_actual_registered_quartic_torus.py",
-      "f9cbf4905b96e5b2fe21947a0798c9c540e46457"
-    ],
-    "anchored_common.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_minimize_the_free_common_tensor_by_crossing_direction_world_material_steps_on_the_certified_thick_harmonic_class.py",
-      "97a8ded599cb63d073b64c9b91f93b07f769e42f"
-    ],
-    "covector_cone.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
-      "ccf30f638e45fef82ff3f5c08244caa225a9e869"
-    ],
-    "complete_primal.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compute_a_complete_primal_free_tensor_upper_bound_at_every_held_material_alongside_the_four_ray_dual.py",
-      "6f8eaa64a93fd43b13843df3da57cf7ab962c6d6"
-    ],
-    "joint_actual.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_resume_the_full_independent_common_tensor_and_geometric_pricing_of_the_saved_anchored_joint_quartic_step.py",
-      "70fbed9cf2a9a153212798da8e8bfe60b8ed5149"
-    ],
-    "signed_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_joint_normal_world_at_the_accepted_seven_tenths_step_and_differentiate_its_complete_registered_metric.py",
-      "cf0568b6f5f9c65041f46977c6f4a0b7c9398ac4"
-    ],
-    "three_mode_step.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_move_the_returned_quartic_world_against_the_three_registration_independent_harmonic_obstructions_its_true_motion_and_all_material_grams.py",
-      "87c7da4e2f16225e34876d3c901a915a42cc155c"
-    ],
-    "new_coordinate.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_both_material_coordinates_on_the_physical_quartic_step_that_reduced_all_three_intrinsic_amplitude_obstructions.py",
-      "97b889ab5e778435f207e464c251a164adf3e6e3"
-    ],
-    "coupled_quotient.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_all_three_world_coordinates_and_a_degree_one_material_chart_from_the_three_mode_reduced_returned_torus.py",
-      "e3df15ef923c3850f89b4e333a80155a89732b32"
-    ],
-    "wave_width.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_worst_material_fibers_and_test_the_full_harmonic_wave_bank_on_the_cartesian_three_mode_improved_returned_torus.py",
-      "dbb1f4151503f65835541c803024b779dbbc1f88"
-    ],
-    "lifted_modes.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_check_simultaneous_continuous_translation_of_a_finite_harmonic_wave_bank_by_all_two_and_three_wave_linear_dependencies.py",
-      "4c78d7bd3529345978be8cf7adb42d79c223a3a1"
-    ],
-    "strip_minimax.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_minimize_the_full_finite_harmonic_character_bank_over_one_torus_translation_by_intersecting_its_actual_circular_strip_boundaries.py",
-      "229e861f44d1ff8c31f43bf5859c7bfdef055dc6"
-    ],
-    "scaled_waves.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_true_finite_wave_translation_obstruction_in_common_metric_units_and_return_its_full_physical_two_poisson_load.py",
-      "3568b99140a1b86781c8c8fecd93b876e0b3afa3"
-    ],
-    "primal_cones.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_actual_positive_and_negative_loewner_eigenrays_with_three_independent_common_tensor_entries_at_every_active_material_point.py",
-      "cfc3a325faae72c9fd25d75bdefd970d0c834b8e"
-    ],
-    "projected_station.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_period_and_area_projected_actual_world_and_its_positive_material_chart_in_every_primal_matrix_pencil.py",
-      "9a4904d69d5d50d8115a0284af5b7df945af76fd"
-    ],
-    "projected_world_cones.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_take_a_full_primal_metric_cone_step_on_the_returned_cartesian_torus_with_actual_finite_character_obstructions_and_projected_world_derivatives.py",
-      "92c14518be602fef6f4e7d466737fe0ca4f21ef4"
-    ],
-    "canonical_world_selection.json": [
-      "topics/visible-flex-new-mechanism/computations/r940-selected-canonical-world-for-full-local-coordinate-balance-20261208.json",
-      "fb37e528be1d245d075286c6a3df965185011ac2"
-    ],
-    "local_monotone.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compose_periodic_coordinate_splines_with_one_sided_exact_control_difference_bounds_and_the_actual_material_witnesses_fixed.py",
-      "2b7a0e5961c4bb8b89956b0b137af686d1ee1b79"
-    ],
-    "local_metric_shear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_exact_metric_eigenvectors_with_local_monotone_material_coordinates_on_an_actual_moving_torus.py",
-      "0f20024c6c11fbbf8df113857724f2bb46ec18f2"
-    ],
-    "canonical_family.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compute_the_exact_registered_cartesian_two_jets_for_local_material_deformation_on_the_curvature_repaired_harmonic_torus.py",
-      "f34f1c83e45669b7a8b0435543ec8d248181ec45"
-    ],
-    "canonical_material_balance.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_balance_the_actual_three_metric_entries_by_locally_monotone_coordinates_on_the_geometrically_retained_canonical_torus.py",
-      "92837d32157e219d3fd00c219e0dbe79d53465fa"
-    ],
-    "canonical_normal_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compute_normal_physical_velocities_and_their_full_density_adjoint_in_the_actual_marked_harmonic_torus_coordinates.py",
-      "24e3d1b86947149574df617920e510cd4f06af8c"
-    ],
-    "canonical_geometry_rays.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_focal_bare_chord_and_diameter_constraints_for_arbitrary_cartesian_torus_directions.py",
-      "ff7db3ee58d5c31ab70ea5c93a9798a28f646530"
-    ],
-    "canonical_path_rate.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_follow_low_strain_physical_velocities_while_retaining_the_observed_nonrigid_speed_of_the_whole_torus.py",
-      "16b1ccc8068aa6d3edc70ebe3811529fa893a435"
-    ],
-    "canonical_joint_normal.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_registered_metric_on_a_canonical_torus_with_physical_normal_density_directions_and_both_ordered_contact_signs.py",
-      "fe1e2cef6f5123be9ada723a93a7d9d76f058a07"
-    ],
-    "canonical_input_chart.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_independently_retained_positive_material_coordinates_of_the_same_canonical_torus.py",
-      "35d0eaad67a2f1b53f7b7d5d412a4e6e32540f8c"
-    ],
-    "canonical_normal_bank.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_build_the_physical_normal_response_and_integrate_the_two_observed_nonrigid_velocity_corrections_on_the_selected_canonical_torus.py",
-      "e027a953c694372064c81618d4c0e18b609c59b9"
-    ],
-    "canonical_physical_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_real_normal_physical_contact_constraints_and_endpoint_harmonic_derivatives_before_selecting_the_material_coordinates.py",
-      "7c8575b0cab43de0bfff6bce20fb97e30346898b"
-    ],
-    "additional_signed_witnesses.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_refine_both_signed_motion_witnesses_on_the_entire_same_material_of_the_selected_canonical_torus.py",
-      "a73e6e7167dcd003a1bf2419a5513e782d47ef01"
-    ],
-    "normal_loads.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pull_each_real_contact_area_period_and_signed_motion_constraint_back_to_the_complete_scalar_normal_field_of_the_physical_torus.py",
-      "2ff73910484688accd1ada7e8487151021c22298"
-    ],
-    "full_density_newton.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_space_time_normal_newton_equation_for_a_common_canonical_density_with_actual_period_area_motion_and_curvature_constraints.py",
-      "8cc901ab382031ec77e534d70645cba70c6eb139"
-    ],
-    "transported_rays.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_transport_actual_focal_and_double_contact_witnesses_from_rejected_normal_fields_to_the_base_of_the_joint_physical_torus_step.py",
-      "36048d10810094b31642356c5d7b6c37428d17a9"
-    ],
-    "augment_failed_sites.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_append_the_two_measured_full_normal_newton_fields_and_exchange_their_real_failed_focal_and_ordered_ball_sites_without_recomputing_the_previous_torus_columns.py",
-      "4ab6f35472569731e70b08f3faa88b64ca559a40"
-    ],
-    "canonical_coupled.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_start_the_shared_torus_metric_and_true_shape_solve_from_the_registered_canonical_material_coordinates.py",
-      "64442af8ce223470d1fc6cdce44249c533f34189"
-    ],
-    "simultaneous_material.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compose_two_globally_positive_torus_material_shears_with_actual_world_directions_in_the_same_registered_metric_cone.py",
-      "3b7400eeca2db289249aaf47e14489532c43223e"
-    ],
-    "spatial_target.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_choose_a_single_globally_positive_spatial_torus_metric_in_the_true_initial_gram_frame_by_exchanging_complete_time_spectrum_constraints.py",
-      "1a6bda0fa4f649f93c1ac259fa1b11b899e5f4b5"
-    ],
-    "canonical_endpoint_adjust.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_forty_character_debt_of_the_coupled_torus_by_two_compact_physical_endpoint_deformations.py",
-      "36858805d3dc79af1f72d4b60108f8be8bc03639"
-    ],
-    "sparse_cartesian_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_form_the_true_sparse_cartesian_metric_focal_chord_and_integrated_rows_with_three_explicit_period_return_coordinates.py",
-      "1fc23e6b86b1d6eeacbb44caadd8db9edf59ee93"
-    ],
-    "coupled_physical_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_complete_coupled_physical_torus_and_its_material_chart_after_a_named_endpoint_shape_correction.py",
-      "317384dd353912d890ab0f665fd29f0738ee22c3"
-    ],
-    "sparse_whole_bank.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_true_local_cartesian_period_geometry_harmonic_and_whole_metric_rows_on_the_endpoint_corrected_torus.py",
-      "53ac6527332bc84fb715f4d8fedf711eb3be2349"
-    ],
-    "local_world_exchange.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_local_physical_shape_and_shared_spatial_tensor_directions_with_the_true_whole_torus_metric_and_geometry.py",
-      "4cac2adf25b072bd6491057979d220a4db360c01"
-    ],
-    "intrinsic_reduced_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_both_registered_physical_spectra_and_the_complete_harmonic_bank_on_period_preserving_local_cartesian_torus_directions.py",
-      "59fab79103c0037e4bc3cf82aabc6878022fba19"
-    ],
-    "entire_target_chart.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_design_the_common_torus_metric_in_a_variable_global_conformal_chart_with_a_rigorous_degree_one_diffeomorphism_at_every_accepted_step.py",
-      "f399b1e9eddc3bbc182d43c19fbee09760daa5ef"
-    ],
-    "all_time_positive_shape_gate.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_couple_a_shared_positive_all_time_harmonic_measure_to_the_complete_spatial_torus_tensor_and_local_world_geometry.py",
-      "2650708f08fb5a20fc6ea57f8d0149022a245549"
-    ],
-    "nonlinear_intrinsic.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_same_actual_nonlinear_torus_world_steps_with_a_complete_intrinsically_verified_positive_curvature_budget_and_target_chart.py",
-      "fc069f04ac7ccb657c862c481f2b509c96bd6ceb"
-    ],
-    "nonlinear_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_local_cartesian_torus_motion_against_its_whole_positive_spatial_tensor_and_all_time_harmonic_density.py",
-      "b0df9953813deee6584375b4d8b5b7d0dba53361"
-    ],
-    "global_character_center.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_align_all_physical_torus_phases_to_one_complex_harmonic_area_center_with_one_continuous_translation_path.py",
-      "0779c0abce57a4b97b14568e114a05459193e86e"
-    ],
-    "endpoint_motion_transfer.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_transfer_both_true_motion_bounds_to_actual_local_torus_world_changes_and_their_conjugated_affine_period_returns.py",
-      "cc0393c8296d03ff0715960f2b5c7474dd8aba81"
-    ],
-    "forward_bounds.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
-      "443b5d77c01732f455e0f939c7843042ab5618de"
-    ],
-    "nonlinear_density_and_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
-      "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
-    ],
-    "entire_intrinsic_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
-      "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
-    ],
-    "joint_world_motion.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_registered_motion_and_diameter_of_all_four_joint_density_and_world_steps_and_reprice_the_strongest_retained_torus.py",
-      "73d61da140a9a0269b74315d59e641e30deccbbf"
-    ],
-    "original_marked_feet.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_both_signed_physical_material_motions_on_the_endpoint_corrected_torus_with_true_global_inverse_roots_and_a_quaternion_bound.py",
-      "a9d0cd8d747c196c18d248758cefd9f4a7b01f15"
-    ],
-    "explicit_forward_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_explicit_torus_family_from_the_specific_released_physical_control_set_and_its_actual_returned_frames.py",
-      "50d25b026dfd4b4d0eafa5bbd2a312a139f64d7d"
-    ],
-    "dense_genuine_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_find_actual_focal_and_tangent_ball_contact_witnesses_on_the_complete_explicit_time_interpolated_torus_after_the_intrinsic_target_world_step.py",
-      "de179c9770505f6d7d4bbbcd9f7d85c7b4ba56fc"
-    ],
-    "adaptive_actual_accepted_diameter.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_diameter_of_the_selected_density_and_period_released_torus_field_using_its_own_spline_direction.py",
-      "a1848176f5e9e6244ff9d129da3910a60fdd7235"
-    ],
-    "coordinate_accepted_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_accepted_three_eighths_world_and_its_true_six_jets_in_its_own_complete_positive_common_torus_target_coordinates.py",
-      "9c4f4a16f46e66174de307c267c75d153d218b40"
-    ],
-    "true_common_harmonic_jets.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_world_two_jets_at_common_positive_harmonic_material_labels_and_eliminate_the_complete_scalar_metric_with_the_correct_area.py",
-      "acd71472b5e9975d6a6609b1c9d0fe0f09a75e27"
-    ],
-    "certified_material_atlas.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_returned_torus_directly_by_its_sampled_harmonic_coordinates_and_certify_the_full_time_bicubic_material_inverse.py",
-      "02f58f7600acb8883939f2a97b446c067c3520c2"
-    ],
-    "physical_whole_harmonic_clock.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_closed_torus_in_its_positive_harmonic_material_atlas_while_constraining_both_focal_pencils_all_three_metric_entries_and_the_true_motion_marks.py",
-      "cb15f1be951f631631090b2b4ba036d112fcb2f7"
-    ],
-    "actual_reduced_three_eighths.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_reduce_the_actual_cartesian_torus_tangent_space_on_the_returned_three_eighths_world_with_all_recovered_contact_labels_and_its_genuine_common_coordinates.py",
-      "7393f264a630398308bbbc53909d63629022ce2a"
-    ],
-    "verify_genuine_eight_steps.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_endpoints_and_price_independent_true_contact_feet_after_eight_full_torus_world_and_common_metric_steps.py",
-      "a021f668748f81526097984deeb2ccab24824c1f"
-    ],
-    "repair_terminal_focal.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_terminal_focal_fault_by_a_compact_physical_normal_patch_on_the_eight_step_torus.py",
-      "fafceab9964f510871b53d2ed9dbdc9c5be9656a"
-    ],
-    "actual_common_full_tensor.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_all_three_spatial_components_of_the_smooth_common_torus_metric_on_the_focally_corrected_physical_world.py",
-      "8bcc424d8ec706a5e61777dcce779932562cf260"
-    ],
-    "convex_physical_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_and_intermediate_torus_images_by_convex_combinations_of_real_material_points_while_pricing_the_whole_common_tensor.py",
-      "356aef71b1b4f72c7ac1a4002fbe4170c7d79a01"
-    ],
-    "saturated_two_endpoint_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_both_torus_endpoint_images_using_bounded_smooth_convex_secants_to_actual_material_points_and_the_complete_target_metric.py",
-      "a6fc5a6e63855affcfa2425aef694a17b9be0305"
-    ],
-    "independent_two_endpoint_physics.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_audit_the_two_released_physical_torus_endpoints_on_independent_full_time_and_surface_contact_grids.py",
-      "d0c8edf20a14bb51922075b4166c5f47c5679a48"
-    ],
-    "wide_physical_endpoints.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_wider_initial_and_terminal_torus_fields_under_directed_local_control_bounds_at_the_actual_motion_witnesses.py",
-      "b4290e04ec323a8ea16e32aa28e8707e7cd6cb2a"
-    ],
-    "registered_wide_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_improve_the_full_registered_metric_on_the_wider_two_ended_torus_with_globally_invertible_material_maps_protecting_its_actual_witnesses.py",
-      "e0debb81266de7723bd6174d6405a0351a3c3a6f"
-    ],
-    "independent_registered_wide_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_test_the_wider_registered_torus_on_entirely_new_fine_physical_grids_and_invert_its_two_maps_before_comparing_any_material_across_time.py",
-      "795ee61f91026c376c36e6988dccc1ad2f35d6b6"
-    ],
-    "fixed_landmark_differentials.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_the_full_endpoint_material_differentials_at_exactly_fixed_torus_landmarks_and_price_the_independent_pairwise_metric_obstruction.py",
-      "60a32e6214443d154ac3d0d95574b03981ed19cf"
-    ],
-    "directed_terminal_point.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_registered_quintic_torus_two_jet_at_the_true_terminal_focal_witness_in_original_forward_coordinates.py",
-      "e3af022ea1ffab0bc84f2928986c5e24b05cb8a3"
-    ],
-    "certify_full_marked_world_positions.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_interval_invert_every_material_anchor_and_evaluate_the_true_two_ended_torus_mark_positions_before_pricing_both_rigid_motion_components.py",
-      "20c0b57330c41ec4afc01ee1c1f7b198d99a569c"
-    ],
-    "affine_seven_step.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_seven_step_torus_area_and_both_periods_by_a_whole_physical_affine_strain_and_price_the_resulting_geometry.py",
-      "9b3f9fc58bdb370997650c499e602a4e91e89b57"
-    ],
-    "dynamic_diameter.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_new_actual_initial_diameter_of_both_endpoint_released_tori_by_matching_their_positive_anchor_masses_and_certifying_real_chords.py",
-      "a0938c921bd375f838a939137351c3b73d31cae8"
-    ],
-    "intrinsic_torus_length_gates.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_short_noncontractible_geodesic_trials_and_the_area_modulus_thickness_gate_for_the_current_full_three_component_torus_target.py",
-      "e72d188e8b95788bc746283e603df7586e42ea72"
-    ],
-    "certify_shared_hot_label.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
-      "e77d914ec14b1451d4326d1215a37dd2704454fa"
-    ],
-    "physical_ridge_work.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_both_physical_torus_endpoints_by_positive_initial_world_strains_while_directly_reducing_the_active_registered_metric_pair.py",
-      "4db94317b8feb9a2e7f7301a41a2fde28846161b"
-    ],
-    "directed_endpoint_grams.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
-      "5db5d414c98210554b00e329bb5200580235d7b1"
-    ],
-    "directed_nonuniform_world_motion.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_rigid_motion_components_after_the_five_true_world_strains_and_price_the_active_marked_tangent_pair.py",
-      "aa576596b489190f07120cd849ec8ca45ba27d3d"
-    ],
-    "five_world_step_contact_search.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_locate_between_grid_focal_contacts_and_signed_two_foot_contacts_on_the_five_step_torus_at_its_actual_initial_diameter.py",
-      "fa9873979224819d68b834762452270d64744f37"
-    ],
-    "conformal_equal_area_physical_family.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_actual_world_conformal_maps_after_exact_total_area_normalization_while_testing_the_same_torus_curvatures_chords_and_common_metric.py",
-      "87a6bd119531b1292e5f25847d2cc2811787faad"
-    ],
-    "period_return_before_conformal_area.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_return_the_two_marked_harmonic_periods_of_the_actual_five_step_torus_before_spending_independent_world_conformal_freedom_on_its_exact_area_and_tube.py",
-      "71b9ca195a5457980681344c32c6951b3323e5ec"
-    ],
-    "period_focal_repair.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_independent_focal_violation_of_the_period_corrected_area_normalized_torus_with_real_both_signs_and_new_time_space_contacts.py",
-      "acb54f36ba453f9cf81e8aed09853e846b1e6804"
-    ],
-    "moving_quadratic_world_recovery.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_flatten_localized_true_contact_feet_on_the_returned_torus_with_moving_quadratic_world_patches_before_normalizing_the_area.py",
-      "e424a9b9d99f8d4631f75d79c6aab7cab205a349"
-    ],
-    "registered_period_return.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_register_the_new_physically_period_corrected_torus_by_complete_periodic_harmonic_lifts_and_reprice_for_both_signed_motion_witnesses.py",
-      "fea3766a975841c54e26d1c8dfae285ee4c306d8"
-    ],
-    "actual_bowl_harmonic_atlas.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_marked_harmonic_material_lifts_on_the_same_local_quadratic_world_torus_with_its_actual_initial_diameter.py",
-      "770e2d3ecdfade94944634a6c77a79f6c4cbf4f9"
-    ],
-    "coupled_broad_physical_world_and_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_local_quadratic_world_and_its_positive_harmonic_density_together_under_two_period_and_full_contact_constraints.py",
-      "1b8d5c0bf3f687abb25d4c8039f1a1f628237194"
-    ],
-    "registered_world_density_fit.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
-      "ca1ea7261abad04c258cf20bef26cbe5b0e38b00"
-    ],
-    "raw_similarity_common_metric_scale.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_choose_the_actual_time_dependent_world_similarity_and_the_common_metric_scale_on_one_registered_torus_using_both_tube_sides_and_end_motion.py",
-      "c95721d1f21d6a119897b1d386f2cbb0b87d2c12"
-    ],
-    "true_common_tensor_with_anchored_registration_on_the_explicit_gauge.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
-      "341f96291bcf7db25e0e9b8034f5bb93521ee19c"
-    ],
-    "complete_registered_tensor.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
-      "341f96291bcf7db25e0e9b8034f5bb93521ee19c"
-    ],
-    "registered_joint_three_metric_rows_and_harmonic_character.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_change_bounded_ambient_world_fields_and_the_complete_positive_common_tensor_after_both_registered_material_coordinates_with_harmonic_character_constraints.py",
-      "cb2c1c73ddf6faa272bf3039d506139595513ad3"
-    ],
-    "directed_intrinsic_disk_area_obstruction.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exclude_a_fixed_torus_target_at_finite_metric_tolerance_by_directed_negative_curvature_disk_areas.py",
-      "667f1bea5648c24af8a6ee629aced9cfbe6cc3e2"
-    ],
-    "entire_ambient_joint_world_and_fixed_tensor_certificate.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_both_registered_motions_and_the_global_ambient_map_after_the_four_joint_world_and_tensor_steps.py",
-      "e1c3697f9cef3ada327bd4bd9792db49a9c748d5"
-    ],
-    "actual_coupled_area_physics.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_true_area_normalization_on_both_the_new_registered_torus_world_and_the_shared_curvature_compatible_metric_while_repairing_actual_tube_contacts.py",
-      "b8467dca703e15e9144448ce971998fc3604faec"
-    ],
-    "embedded_torus_realizable_metric.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_compare_the_actual_area_normalized_four_step_torus_against_metrics_of_embedded_ring_tori_in_multiple_integral_markings.py",
-      "1058042b93ed29fe428098ab8fc2d457e03c56dc"
-    ],
-    "realizable_quartic_initial_comparison.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_a_single_globally_realizable_reference_tensor_from_the_proved_initial_quartic_embedding_to_the_changed_torus_in_all_three_components.py",
-      "9591a3556177c2babd0a9fe70380a5769b6c6ebb"
-    ]
-  },
-  "previous": [
-    16175694743,
-    "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
+ "entry": "actual_coupled_area_physics.py",
+ "programs": {
+  "world.py": [
+   "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
+   "c22b34df8cacfe335de954920107c309725ff164"
   ],
-  "subject": "Fit the exact metric of the proved thick initial quartic with a globally positive material pullback",
-  "additional_previous": [
-    [
-      16179384245,
-      "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
-    ],
-    [
-      16197155301,
-      "e94283dd65f80c050785b6ed0bff3f58ea047d969d2170954555b8fa6ea0abef"
-    ],
-    [
-      16198960909,
-      "9d652e75e1f435f0e8e0ab3bf20d96a9db45b3b4473290ec6fdfe561516f82f4"
-    ],
-    [
-      16200289242,
-      "da3cf4c6cb9f618908e6a6684ecb8fb8041d14aa46b8fc2f43ed6a7cb177a19f"
-    ],
-    [
-      16206504148,
-      "ae10191f546a8323b13e63fc16611161bbeec406caab7c73e688c2e1e76179ef"
-    ],
-    [
-      16212206406,
-      "5062014eed018d147e1047ff4f8bb4b035784b9ffd3829d5d05f62fdc330cddb"
-    ],
-    [
-      16214531906,
-      "3980a0473012b04a2919019b7ab4986673b62d54ee3fff323a4563944d3475f7"
-    ],
-    [
-      16214842408,
-      "203f7d058c04ec854423dc557a03989a28e44d412105f7f1304417f10ddf188d"
-    ],
-    [
-      16214919491,
-      "2ee966a59cde4a1013da50e2c1708248d027e52493fb9d0d1e9b0a6760460e4d"
-    ],
-    [
-      16221353054,
-      "1a60ff5732b68d030c2536ccc3c31030f2da2b49bc69166cbc4a399e1f2f536a"
-    ],
-    [
-      16221909918,
-      "ea70d690e8dbe1b9a652aa4dab7741d021ef8a07a9ae77fdddc13d187331dfba"
-    ],
-    [
-      16223682081,
-      "a05a17ba348fcc44b06776f0d54908c9e1dcb55b94cacdde7b042b7f50daf945"
-    ],
-    [
-      16224036867,
-      "650e8a289f756362b989062d053d415079826c465d25620c2a8225e3ea232f4d"
-    ],
-    [
-      16225563416,
-      "e357b8fb94ba2f80573adfdcbb153f334341f04ef03a959b4f3ed91b5ff304f8"
-    ],
-    [
-      16229194693,
-      "f6471176cffea4c64177b1afb2ed908fae779d0b004ba58fbb60b3df8cbab3eb"
-    ],
-    [
-      16226588971,
-      "ef5e9ccf4de73a619a49dc02cd0fbe1eebf37391adc4a40770f37cf7a119c41e"
-    ],
-    [
-      16230946463,
-      "069a8489805e04a8a9cee2e29646d2882b186b27bb953102e0c2b0ddfe581c83"
-    ],
-    [
-      16225551727,
-      "329163ef8119d5da24a648643c6826c8caa1c625dad405a687e6b02d8be3dc92"
-    ],
-    [
-      16225793942,
-      "2304e0fba5d3b2ce2879e1e8ce24503f2f425e9e34175c6f78476178d5c1beec"
-    ],
-    [
-      16225729154,
-      "8dac2f7d286ad3460ccf26fed00a7b7c0ca76ccccb9e76680bce9542dee13b1a"
-    ],
-    [
-      16226014697,
-      "cf86e1edc219644ccc9ac46fa4ab28b40ffb111c2abbb270f4a6e866ee217444"
-    ],
-    [
-      16230663977,
-      "d980f711d258c8a4e06e217dffcc5ca094222915c79cbe0f049b72e651602380"
-    ],
-    [
-      16233881199,
-      "b3d3bf53a0e2b997612b5179f02f5f5259416d339c05106bd32890939a8908bf"
-    ],
-    [
-      16233019335,
-      "f7daa695ea4e37c991d82e81ffdabdad3d1f324e687bcce13e8249f5d43b4162"
-    ],
-    [
-      16235967721,
-      "5d25d90423047539dff13fa897be498c96c67f57dc227ac73ea3b69f7692e7c7"
-    ],
-    [
-      16235886769,
-      "bb3055b883716bfc2b9006d6bcd0c3715bb034741ba0fcea80cd1b436c1f3ade"
-    ],
-    [
-      16237480983,
-      "9374b3fe5c36f7204a59df4aee8ad6d0d1e7cdbcb3cc87e2e8aac49b2c55b67f"
-    ],
-    [
-      16236418641,
-      "078e5e014968b1dfdaadfc2204b479629700a5b874ba8041e62e24a83f2eff14"
-    ],
-    [
-      16236493655,
-      "dea7a07fe916180414b59320e61f3c367c063783ce7db021256779a4cbcc584d"
-    ],
-    [
-      16241360018,
-      "f59bb98923c0f3bef28010a3024b0a3c432545d450a089ccefbcdc2feb03479b"
-    ],
-    [
-      16240292821,
-      "52349f5fe4d3f4191b74758d7a2fb456c8d932df7de15aff11deed4d910ccec8"
-    ],
-    [
-      16241642789,
-      "f995cf649514ff648b21a424e66984e052acdfb7ce5e0d6d50d0d4d6e06a6725"
-    ],
-    [
-      16241923056,
-      "08bc71b0d045d37886e1a83805cf6289fff849c16429d2e596987b6ebee48ab4"
-    ],
-    [
-      16244235241,
-      "a91e243d16d25800b44b9d8a3c370e5dfcf56d6e42e6779da7fd919524228231"
-    ],
-    [
-      16244077179,
-      "51bcb921c30ac4f5c837697f51a4bd32a223ac81599e8dff7cbcc8aed489d35b"
-    ],
-    [
-      16243519115,
-      "627ae94d802e3300e43240c05e844243f3072bc2bb649a200604a53bc5ddc545"
-    ],
-    [
-      16244702051,
-      "89393ccbda0540527cfd092b0976b95be954864d6b2a6264c44c2ab739ba3a00"
-    ],
-    [
-      16245314118,
-      "a2fa8e5fafa4984fbd82bb038e7a732a98d5583edff6a884974b641908773a91"
-    ],
-    [
-      16247290243,
-      "a8ef267f7956e36e16307891bd19eb4df58bbc965a6e6838f51c17671225ab14"
-    ],
-    [
-      16246842596,
-      "0cc78f919eecc0c7d744ef443bf9f56aab64f8d2887def0875b9324766901379"
-    ],
-    [
-      16247543327,
-      "348e9403383fc1a389f5111ea92086d119650a6b86a3d487e42d08235e7a6028"
-    ],
-    [
-      16246759944,
-      "2ebf4090add734acca76180188e37ca3066a0d8706f88219bca9232a651a92d5"
-    ],
-    [
-      16249444087,
-      "e6514d90fe04c6605ca029b8ba6c23c0fa624d17259e7d8c5ccf7068b104e3cf"
-    ],
-    [
-      16250700856,
-      "589ec71d47c572f71318a6bbaa143e36b1e48070b02abc6ab5e7cd06f59884e6"
-    ],
-    [
-      16250043205,
-      "2e50943d797fa24d1159c8a0b6251f5c403746fca5b72e952367f05e852957b5"
-    ],
-    [
-      16252311376,
-      "5a438e8bb69ef9adbdc4806c10584de40b15b7c2d04f223435ec363d1eff7861"
-    ],
-    [
-      16252304072,
-      "25ba57bffb64024aa1f10e69fcd5b99627d1b5a67604fe52368dd045a8382563"
-    ],
-    [
-      16253406710,
-      "fd6e5cff8991761aa170aa0510192f143499e1d3d5d9e91f3494a854c01e7c91"
-    ],
-    [
-      16253407715,
-      "d8c461af061ab39e580f4bf97c5fa78eac08357956975a3c404da78eef4f9354"
-    ],
-    [
-      16254696750,
-      "cdb56a16ad1879ee450e70ab8dc4656468baa3459b06eef6310200f893f81ec6"
-    ]
+  "sections.py": [
+   "scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py",
+   "103cae30a951221b1ed11b45616527655d72bcf6"
   ],
-  "restore_members": [
-    "canonical-period-world-knots.bin",
-    "physical-quartic-predictor-and-intrinsic-period-data.npz",
-    "geometry-reserved-canonical-conformal-controls.npz",
-    "true-period-projected-normal-world-density-controls.npz",
-    "true-period-projected-normal-density-and-independent-physical-audit.json",
-    "exchanged-time-physical-normal-density-coefficients.npz",
-    "time-exchanged-true-density-and-all-physical-gates.json",
-    "whole-free-initial-density-and-physical-coefficients.npz",
-    "actual-complete-time-canonical-density-fields-and-common-center.npz",
-    "signed-measure-curvature-restored-physical-controls.npz",
-    "held-signed-measure-repaired-curvature-and-full-registered-tensors.npz",
-    "actual-physical-contact-bank-3.npz",
-    "actual-endpoint-labels-for-the-two-rotation-components.npz",
-    "frozen-two-signed-dense-endpoint-measures.json",
-    "joint-intrinsic-mode-and-tensor-physical-controls.npz",
-    "independent-physical-modes-metric-and-tube.npz",
-    "hazard-localized-period-preserving-world-controls.npz",
-    "held-hazard-localized-physical-world-and-harmonic-table.npz",
-    "localized-period-area-and-two-signed-motions-tube-restoration.json",
-    "actual-frozen-endpoint-witness-and-curvature-repair-with-full-real-metric.json",
-    "compact-window-physical-curvature-correction.npz",
-    "new-compact-support-physical-audit.npz",
-    "compact-physical-late-time-correction-and-all-unchanged-stations.json",
-    "canonical-normal-density-physical-shape-directions.npz",
-    "actual-canonical-physical-contact-harmonic-and-signed-differentials.npz",
-    "complete-simultaneous-density-normal-world-steps.npz",
-    "whole-normal-newton-physical-trial-2.npz",
-    "whole-normal-newton-physical-trial-3.npz",
-    "whole-normal-newton-physical-trial-7.npz",
-    "whole-normal-newton-physical-trial-8.npz",
-    "augmented-physical-contact-harmonic-and-signed-differentials.npz",
-    "additional-nonlinear-gate-exchange-for-both-true-normal-directions.npz",
-    "complete-canonical-normal-response-and-velocity-comparison.json",
-    "canonical-normal-response-physical-fields-and-complete-held-tensors.json",
-    "canonical-true-normal-world-candidate-3.npz",
-    "actual-continuous-canonical-torus-world-increment.npz",
-    "two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json",
-    "whole-physical-and-registered-metric-after-compact-transverse-endpoint-correction.json",
-    "actual-two-endpoint-world-correction-on-the-saved-coupled-one-sixteenth.npz",
-    "actual-whole-compact-endpoint-corrected-torus-samples.npz",
-    "complete-sparse-cartesian-torus-stations-and-shared-positive-tensor.npz",
-    "two-actual-sparse-cartesian-endpoint-character-and-mark-rows.npz",
-    "sparse-actual-phase-00-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-00-focal-chord-diameter.npz",
-    "sparse-actual-phase-01-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-01-focal-chord-diameter.npz",
-    "sparse-actual-phase-02-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-02-focal-chord-diameter.npz",
-    "sparse-actual-phase-03-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-03-focal-chord-diameter.npz",
-    "sparse-actual-phase-04-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-04-focal-chord-diameter.npz",
-    "sparse-actual-phase-05-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-05-focal-chord-diameter.npz",
-    "sparse-actual-phase-06-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-06-focal-chord-diameter.npz",
-    "sparse-actual-phase-07-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-07-focal-chord-diameter.npz",
-    "sparse-actual-phase-08-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-08-focal-chord-diameter.npz",
-    "sparse-actual-phase-09-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-09-focal-chord-diameter.npz",
-    "sparse-actual-phase-10-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-10-focal-chord-diameter.npz",
-    "sparse-actual-phase-11-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-11-focal-chord-diameter.npz",
-    "sparse-actual-phase-12-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-12-focal-chord-diameter.npz",
-    "sparse-actual-phase-13-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-13-focal-chord-diameter.npz",
-    "sparse-actual-phase-14-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-14-focal-chord-diameter.npz",
-    "sparse-actual-phase-15-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-15-focal-chord-diameter.npz",
-    "sparse-actual-phase-16-metric-frame-and-global-multipliers.npz",
-    "sparse-actual-phase-16-focal-chord-diameter.npz",
-    "complete-positive-chart-of-the-curvature-controlled-harmonic-torus-target.npz",
-    "full-temporal-positive-physical-area-measure-and-its-compact-torus-shape-responses.npz",
-    "actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz",
-    "one-shared-complex-center-and-continuous-shift-for-physical-bank-physical-endpoint-compensation.npz",
-    "entire-harmonic-bank-one-common-center-and-time-path.json",
-    "entire-corrected-torus-forward-chart-diameter-and-unmarked-image-motion.json",
-    "rigorous-full-rigid-group-marked-amplitude-on-the-actual-corrected-torus-endpoints.json",
-    "forward-coordinates-and-all-composed-physical-endpoint-fields-0.npz",
-    "forward-coordinates-and-all-composed-physical-endpoint-fields-1.npz",
-    "common-period-and-area-released-time-local-shape-direction.npz",
-    "new-common-density-and-returned-physical-torus-direction.npz",
-    "whole-joint-nonlinear-physical-and-intrinsic-torus-results.json",
-    "complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz",
-    "dense-interpolated-torus-contact-witnesses.json",
-    "true-directed-signed-motions-and-diameters-of-each-joint-density-and-world-return.json",
-    "true-three-eighths-physical-torus-in-its-own-complete-curvature-controlled-comparison-atlas.npz",
-    "three-eighths-analytic-comparison-density-for-the-actual-world-coordinates.npz",
-    "complete-three-eighths-torus-after-actual-compact-world-and-density-steps.npz",
-    "actual-new-eight-step-torus-missed-feet-and-measured-extrema.npz",
-    "new-positive-periodic-material-clock-on-the-actual-eight-step-world-torus-with-equal-endpoint-charts.npz",
-    "physical-terminal-focal-patch-for-the-eight-step-torus.npz",
-    "full-three-component-positive-comparison-tensor-on-the-corrected-eight-step-torus.npz",
-    "two-ended-saturated-convex-material-secant-torus-physical-controls.npz",
-    "two-free-physical-endpoints-independent-full-metric-and-contact-feet.npz",
-    "wider-convex-secant-torus-with-individually-protected-true-material-witnesses.npz",
-    "wider-physical-torus-with-a-protected-global-material-clock.npz",
-    "wide-two-ended-physical-and-registered-torus-after-held-contact-and-metric-exchange.npz",
-    "fixed-mark-first-jet-material-charts-on-the-fourteen-step-physical-torus.npz",
-    "two-new-initial-diameter-bounds-from-true-physical-anchor-matching-and-real-world-chords.json",
-    "coupled-nonuniform-world-strains-on-both-registered-torus-endpoints.npz",
-    "between-grid-focal-and-ordered-ball-foot-search-on-the-five-step-physical-world.npz",
-    "moving_conformal_physical_maps_with_whole_area_integral_normalization.npz",
-    "physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz",
-    "initial_diameter_preserving_period_return_with_focal_recovery_and_new_feet.npz",
-    "localized_quadratic_world_patches_after_the_full_period_and_area_return.npz",
-    "actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz",
-    "broad_moving_world_fields_and_the_registered_common_positive_density_after_contact_recovery.npz",
-    "explicit_whole_torus_similarity_and_common_scale_after_all_measured_raw_metric_and_tube_constraints.npz",
-    "complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz",
-    "independent_new_physical_time_scale_and_normal_contacts_before_the_free_registration.npz",
-    "bounded_ambient_world_and_the_complete_common_tensor_after_registered_material_elimination.npz",
-    "full_three_grams_and_registered_coordinates_on_the_area_compared_four_step_torus_for_realizable_metric_design.npz"
+  "free_spine.py": [
+   "scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py",
+   "16d31a17932df2737534fdad5bcd174b442d17af"
+  ],
+  "scalar_graph.py": [
+   "scripts/r940_splice_the_real_bour_band_into_its_full_tubular_return_by_solving_the_exact_normal_graph_and_the_separate_two_dimensional_material_map.py",
+   "580ab5fb39757d1fdaba9687dc00732e9ef2cf38"
+  ],
+  "balanced.py": [
+   "scripts/r940_balance_both_true_normal_height_moments_and_derive_the_entire_moving_contact_frame_from_one_world_curve.py",
+   "205ffd3d256f7cc001509ae6950b463b63b9a4bc"
+  ],
+  "unoffset.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_measure_an_entire_torus_about_the_unoffset_bour_contact_curve_with_pointwise_constant_axis_speed_and_real_nonround_sections.py",
+   "e9480dbeab83723985569c919f70a645b925f912"
+  ],
+  "support.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_current_bour_tube_metric_in_area_corrected_plane_support_functions_and_two_free_material_coordinates.py",
+   "e7becacd5f70994ccaf40af1ceb0ad3263df533a"
+  ],
+  "signed.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_keep_both_signed_motion_witnesses_in_the_full_time_relative_metric_program_for_the_real_nonround_bour_tori.py",
+   "2f5ce62f3896e59a956257becc8d6ac32cb252c2"
+  ],
+  "anchored.py": [
+   "scripts/r940_differentiate_the_unsmoothed_pushforward_metric_of_an_anchored_harmonic_torus_at_actual_inverse_material_points.py",
+   "e583529b4da6ab11da3d7a52cc286d4a3e7dbb24"
+  ],
+  "harm_world.py": [
+   "scripts/r940_compute_the_actual_two_periods_complete_hard_ring_and_registered_area_responses_of_a_whole_moving_bour_torus.py",
+   "7d0da55fbb0e8192d518c8f5d21d82bd608c5496"
+  ],
+  "period_base.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py",
+   "6b5d1b4d449457627d716e263481f4d1e70d049f"
+  ],
+  "exact_periods.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
+   "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
+  ],
+  "axis.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_spatial_axis_of_each_nonround_equal_area_torus_while_normalizing_its_material_arclength_and_measuring_both_closed_periods.py",
+   "4933a17c76bb97c524df0b8711fbf6545aa19532"
+  ],
+  "asym.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_recenter_general_convex_planar_support_sections_by_their_true_boundary_arclength_centroid_and_price_every_world_two_jet.py",
+   "10c1d34700f4a849c3f64b6c45238e689f986309"
+  ],
+  "transport.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_transport_a_nonround_cross_section_by_the_actual_normal_connection_of_every_closed_moving_axis_and_fit_one_common_area.py",
+   "dd07c84d24c073d485dd0e2fdf220b0581648972"
+  ],
+  "constant.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_build_new_spatial_axis_families_with_one_physical_normal_holonomy_throughout_time_and_equal_area_nonround_sections.py",
+   "d651d15d4822259dfcbb44a98b0818cf856594c4"
+  ],
+  "mass.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_parameterize_the_whole_nonround_constant_holonomy_family_in_exact_area_coordinates_and_preserve_its_marked_hamiltonian_maps.py",
+   "f05c7c39dd9b1e38bc536be9eceb8b8c72b5c9de"
+  ],
+  "periods.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_match_both_marked_harmonic_periods_by_a_rank_two_physical_correction_on_each_true_holonomy_preserving_nonround_axis.py",
+   "c5fe3efd19e6d5670e558c208087cf294c3e00ab"
+  ],
+  "graph.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_use_a_whole_physical_normal_displacement_to_release_all_planar_material_sections_of_the_holonomy_controlled_torus.py",
+   "0c94264fce15afb4464731038b1728d29f62f186"
+  ],
+  "solve.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_correct_both_periods_and_the_registered_whole_harmonic_mass_by_true_spatial_normal_forces_on_the_complete_closed_bour_torus.py",
+   "93168aae407477f508d529c5e671da4fe8eaaa98"
+  ],
+  "density.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compare_the_full_smoothed_pushforward_densities_of_actual_torus_harmonic_coordinates_and_differentiate_their_maximum_time_range.py",
+   "8799d8a320bffb1a25bb71b8011bf5cbcf507fd9"
+  ],
+  "center.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_complete_free_common_torus_tensor_in_the_hyperbolic_plane_and_differentiate_the_actual_metric_radius.py",
+   "d2f19fbd26ae743a35fbc5263c6721e5c726eb6a"
+  ],
+  "r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
+   "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
+  ],
+  "fullpull.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_pull_every_active_absolute_harmonic_metric_eigenvalue_and_marked_position_through_the_real_inverse_chart_of_a_full_normal_graph.py",
+   "086756af0fec3c31ce216e9e09ff54f7db94ef4e"
+  ],
+  "active.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_the_unsmoothed_all_time_material_metric_with_two_true_motion_branches_and_new_normal_shape_at_every_time.py",
+   "5ca3ed59c85c1b18b37bd0bc609586c06870d3f8"
+  ],
+  "atlas.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_retain_the_actual_inverse_harmonic_material_two_jet_and_release_every_cartesian_component_of_the_full_torus.py",
+   "bfe4ab7791e1b62b121e20dde244d8116b144b0d"
+  ],
+  "direct.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_registered_cartesian_torus_metric_with_both_actual_normal_ball_signs_and_material_motion_as_active_constraints.py",
+   "987c8233f567ea60f2ae401874f3523b5d4e8ec7"
+  ],
+  "core.hpp": [
+   "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
+   "f86868e5f51f6079c0934655b5700fd077976347"
+  ],
+  "spline.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_spatial_curvature_and_positive_material_maps_of_every_time_slab_on_a_complete_quintic_spline_torus.py",
+   "4ae5afe0478702ff5587cb45c1f0b08593678588"
+  ],
+  "pairs.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
+   "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
+  ],
+  "marks.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
+   "c4d21e2c9c4e6d23f6cf32b62c801a53270d3cd1"
+  ],
+  "geometry.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_free_the_registered_material_map_and_the_common_spatial_tensor_on_the_entire_rigorously_thick_bour_spline_torus.py",
+   "52597ec2782485e657bb641e042c696e5e1bd0e7"
+  ],
+  "joint_all.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_all_world_coordinates_material_coordinates_and_one_complete_spd_target_from_the_proved_thick_spline_torus.py",
+   "070a2a3413731dcbdd133b5506615da086a4eebb"
+  ],
+  "physical_periods.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
+   "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
+  ],
+  "metric_sites.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
+   "8fa535c40be412b18cbedd9c258afeaa287caf01"
+  ],
+  "affine_periods.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
+   "6738820d81f34b80e28ebdce91293a87f09039f9"
+  ],
+  "affine_prior.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
+   "6738820d81f34b80e28ebdce91293a87f09039f9"
+  ],
+  "parallel_affine.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_balance_the_actual_parallel_offset_and_global_world_affinity_of_the_complete_equal_area_torus_against_both_periods_and_the_worst_normal_ball.py",
+   "78e4818bf6517555f7535c86c1ca16c56ccee7c7"
+  ],
+  "shape_first_periods.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_strict_geometric_reserve_before_strain_on_the_whole_modulus_controlled_affine_parallel_torus_at_every_time_knot_and_midpoint.py",
+   "55c65772792635876b1b83f770968c826dc40fca"
+  ],
+  "area_coords.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_invert_both_global_orders_of_the_actual_material_area_coordinates_on_the_proved_equal_area_bour_torus_and_measure_all_three_gram_entries.py",
+   "8677061c73ec87b06cb57d4aaa9dc98c575b8d1f"
+  ],
+  "area_shear.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_correct_the_two_remaining_material_strain_components_by_global_hamiltonian_shears_of_the_complete_equal_area_torus.py",
+   "8e3bc509622f341257adeded8df85208ecb9dadd"
+  ],
+  "constrained_shear.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_constrain_both_true_signed_material_motions_while_reducing_the_shear_of_an_entire_equal_area_thick_torus.py",
+   "43f8cfbb84e20c2539f7dada34f6d84b0d22b626"
+  ],
+  "single_forward.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_turn_the_motion_constrained_hamiltonian_coordinates_into_one_periodic_forward_chart_and_one_complete_material_tensor_for_the_proved_closed_torus.py",
+   "c986749916938f7d87af1b6647bfc2a4c0fdadf0"
+  ],
+  "forward_material.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_turn_the_motion_constrained_hamiltonian_coordinates_into_one_periodic_forward_chart_and_one_complete_material_tensor_for_the_proved_closed_torus.py",
+   "c986749916938f7d87af1b6647bfc2a4c0fdadf0"
+  ],
+  "quadratic_physical.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_deform_the_actual_closed_torus_in_twenty_three_ambient_quadratic_directions_while_preserving_the_two_marked_periods_and_equal_area.py",
+   "08d80a57a547e9929cc06012ac089e12b6af8fdd"
+  ],
+  "directed_hodge.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
+   "658567b2a298173796f1fcd3f56af26f8b5b0216"
+  ],
+  "continuum_response.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_harmonic_shape_response_on_entire_time_intervals_using_two_divergence_free_flux_trials_on_the_complete_closed_torus.py",
+   "bba288b60ddce83085c24e05e634b9869c6a6756"
+  ],
+  "newton_shapes.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_true_affine_newton_balls_for_identical_harmonic_periods_on_the_retained_full_quadratic_physical_tori.py",
+   "d8944152e6826f0423fc41a4006e9e9f28de872c"
+  ],
+  "union_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
+   "f0c9d6fa36490db70a023d38315cf77274a30929"
+  ],
+  "finite_cov.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
+   "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
+  ],
+  "certified_response.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_harmonic_period_shape_derivative_of_the_complete_bour_torus_by_rigorous_energy_and_a_posteriori_corrector_bounds.py",
+   "0b632b82cb2d553225525160a4f2e6fb65e83c9a"
+  ],
+  "harmonic_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_whole_quadratic_torus_in_one_marked_harmonic_atlas_and_measure_the_density_left_after_matching_both_actual_periods.py",
+   "91ab6666c69417ccd5e16874755a0f3645d19964"
+  ],
+  "quartic.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
+   "a7fd6e991e53e54d50afb539537010af8b951036"
+  ],
+  "mobius.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_quadratic_torus_by_whole_ambient_mobius_maps_that_fix_both_harmonic_moduli_and_measure_every_signed_reach_endpoint.py",
+   "1fac72dac501296700d148668bd1e47b906a2008"
+  ],
+  "density_mob.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_area_density_in_a_complete_continuous_quartic_harmonic_torus_by_real_ambient_conformal_maps_and_registered_translations.py",
+   "fecca9d599012c57e1c545c7d4a4693d4b69cec3"
+  ],
+  "reserve.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
+   "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
+  ],
+  "class_reserve.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
+   "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
+  ],
+  "true_density.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_unsmoothed_entire_registered_harmonic_density_with_its_true_coordinate_jacobian_and_two_periodic_poisson_adjoint_fields.py",
+   "dbeaafbe48142e99e3149407bc26d8ccf08a35a4"
+  ],
+  "normal_density.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_full_normal_fields_on_the_modulus_correctable_quartic_torus_by_the_unsmoothed_harmonic_density_force_and_all_physical_tube_rows.py",
+   "f138161d3915052e72ec5b67244ca75a3126ff44"
+  ],
+  "time_exchange.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_genuine_middle_time_density_and_tube_constraints_on_one_registered_physical_torus_with_two_moving_harmonic_periods.py",
+   "796b51a443da899814a888f0c5a57d0cf5013f9a"
+  ],
+  "soft_marks.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_actual_unfiltered_torus_density_peak_and_both_motion_branches_through_the_harmonic_coordinate_inverse.py",
+   "8a46cece818007c02ac3ac30d804c9ffb2fd8d16"
+  ],
+  "free_harmonic_density.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_pull_the_complete_pairwise_harmonic_density_range_back_to_each_actual_world_torus_and_a_free_initial_target.py",
+   "eacfa80ae2f98b0e97ffadad457b68868e3c3380"
+  ],
+  "free_density_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
+   "f47721c116aaff0b549d057c6b46f6fdf007204a"
+  ],
+  "real_chart.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_and_differentiate_the_exact_physical_tangent_gram_at_the_actual_inverse_harmonic_material_points.py",
+   "07e6fa3db4255b24bdd638a78f57c60254ced0fa"
+  ],
+  "density_jac.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py",
+   "b68ce20b5050eb24648707812c57247701f106ab"
+  ],
+  "real_jac.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_physical_tangent_and_inverse_chart_differentials_to_every_normal_coefficient_of_the_registered_torus.py",
+   "747298635b5aa62a56a9746e251f9e7c902fdde4"
+  ],
+  "tensor_load.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_pull_both_registered_torus_shear_components_and_its_full_physical_area_back_to_all_world_shape_coefficients.py",
+   "54ec28b871c4b03032466b215a630d6b8e677297"
+  ],
+  "tensor_jac.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_log_area_and_two_shear_differentials_of_the_registered_three_gram_entries_on_a_moving_torus.py",
+   "5a135464a9342aa5fd51a33d747c04ee6e8d4737"
+  ],
+  "full_gn.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_use_the_complete_physical_log_density_jacobian_in_a_constrained_joint_normal_step_with_a_fully_free_common_target.py",
+   "cda28ad0a74baf949cfaeee3c9bf67b9b74faab0"
+  ],
+  "whole_tensor_direction.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_optimize_all_three_registered_physical_metric_components_with_a_free_initial_torus_and_one_common_positive_tensor.py",
+   "473507372e6273bd1a119ccba56342e5a61bed98"
+  ],
+  "registered_contacts.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_world_focal_and_separated_ball_contacts_between_registered_quintic_torus_nodes.py",
+   "9295b4c3b2e46e3610a76922c397970eb39da9f8"
+  ],
+  "actual_contacts.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_retain_and_differentiate_the_actual_off_grid_tube_and_diameter_contacts_of_the_registered_three_gram_torus.py",
+   "9e9c0a4f175cfdd634522d8f890553a06f961bf9"
+  ],
+  "spectral_exchange.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_true_generalized_eigenvalue_extrema_and_off_grid_tube_contacts_of_the_complete_quartic_torus.py",
+   "771fe15ecc673016930f4860f14a1ed65ff6bbb9"
+  ],
+  "reprice_new_focal.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_off_grid_focal_reserve_of_the_twelve_step_quartic_field_before_further_free_metric_descent.py",
+   "8e64f75be8234c0e406a55697d10924f783e28f5"
+  ],
+  "signed_repair.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_canonical_quartic_curvature_with_both_original_dense_signed_endpoint_measures_as_true_physical_constraints.py",
+   "1f26e20a1f619ed9accb436e58250bbbb8800ca5"
+  ],
+  "amplitude_rows.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_physical_normalized_harmonic_area_amplitudes_with_one_periodic_poisson_solution_per_nonzero_mode.py",
+   "a4ef3731f31d4df46d86a2d0d49257135975a8c8"
+  ],
+  "intrinsic_joint.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_curvature_restored_canonical_torus_against_its_three_intrinsic_area_modes_and_the_full_tensor_spectrum_under_the_same_signed_motion_measures.py",
+   "dfe8f10fb0f6b28fda9b8877c9ff57e12bcfeb8c"
+  ],
+  "complex_mode_mobius.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_use_the_exact_three_complex_mode_translation_quotient_the_full_metric_and_the_two_sided_tube_to_reshape_the_curvature_restored_torus_by_ambient_conformal_maps.py",
+   "4a263c5d9176f16c8f0c110032c671fb82fe961b"
+  ],
+  "mode_quotient.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compute_the_exact_translation_quotient_of_three_dependent_complex_harmonic_area_modes_and_its_physical_tangent_load.py",
+   "26b4f9b68d197073bd8846d04159e39f3c38c92f"
+  ],
+  "regional_geometry.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_late_time_contact_regions_on_the_intrinsically_improved_torus_with_new_local_time_controls_and_exact_complex_endpoint_loads.py",
+   "0eecac4ba423f18eba863dfeb0621d6d5af42370"
+  ],
+  "physical_modes.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_curvature_restored_canonical_torus_against_its_three_intrinsic_area_modes_and_the_full_tensor_spectrum_under_the_same_signed_motion_measures.py",
+   "dfe8f10fb0f6b28fda9b8877c9ff57e12bcfeb8c"
+  ],
+  "compact_time_geometry.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_remove_the_new_late_curvature_and_normal_chord_excess_with_compact_temporal_support_on_the_actual_harmonic_torus.py",
+   "703e55aa0b34996d23996e918170071ec11589d6"
+  ],
+  "normal_characteristics.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_check_shared_asymptotic_directions_in_the_harmonic_charts_of_the_complete_thick_isoperiodic_quartic_torus.py",
+   "8c9c59a08306deca76d479a785001d1ff305f3ec"
+  ],
+  "actual_glancing.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_measure_transverse_and_glancing_shared_characteristics_of_the_actual_registered_thick_torus_metric_operator.py",
+   "74412f55e6241d5f42c6c72b46beafeab55369ea"
+  ],
+  "covector_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_construct_the_shared_material_covector_and_phase_normal_world_velocity_on_the_complete_thick_quartic_torus.py",
+   "a1f734f8ede2b50d920ea782e90331ef3993c8eb"
+  ],
+  "shared_covector.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_take_a_complete_world_step_on_the_strictly_thick_torus_using_the_exact_cancellation_of_shared_tangential_covector_derivatives.py",
+   "ccfbcd2cb15a993510a1dcc8d1e55defb427f646"
+  ],
+  "return_jets.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_exact_two_harmonic_periods_and_area_after_a_shared_covector_world_displacement_by_conjugated_physical_affine_generators.py",
+   "17c3959d7d6dc91ff7cf96b6d98ce48ac7945cd8"
+  ],
+  "covector_return.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_project_the_measured_shared_covector_direction_to_both_periods_and_area_then_restore_the_same_constraints_nonlinearly_on_each_actual_torus.py",
+   "3be1f4a899ab8859be677dac43dddaa6d1acfbfe"
+  ],
+  "covector_rows.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_actual_two_time_generalized_spectral_and_tube_rows_for_one_shared_material_covector_and_independent_torus_normals.py",
+   "db0e3e3e753b68dfd2439e49409c31b681da2d30"
+  ],
+  "covector_peak.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
+   "ccf30f638e45fef82ff3f5c08244caa225a9e869"
+  ],
+  "fixed_mark_charts.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fix_the_actual_signed_motion_witnesses_exactly_in_a_positive_composition_of_periodic_material_maps_on_the_thick_quartic_torus.py",
+   "34c5a95091decc7a42d1b60c617250e4423d48cb"
+  ],
+  "common_projectors.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_and_differentiate_the_two_and_four_ray_free_common_tensor_duals_on_the_actual_registered_quartic_torus.py",
+   "f9cbf4905b96e5b2fe21947a0798c9c540e46457"
+  ],
+  "anchored_common.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_minimize_the_free_common_tensor_by_crossing_direction_world_material_steps_on_the_certified_thick_harmonic_class.py",
+   "97a8ded599cb63d073b64c9b91f93b07f769e42f"
+  ],
+  "covector_cone.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_take_constrained_worst_spectrum_steps_from_the_strict_thick_torus_with_covector_and_normal_controls_and_nonlinear_period_area_returns.py",
+   "ccf30f638e45fef82ff3f5c08244caa225a9e869"
+  ],
+  "complete_primal.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compute_a_complete_primal_free_tensor_upper_bound_at_every_held_material_alongside_the_four_ray_dual.py",
+   "6f8eaa64a93fd43b13843df3da57cf7ab962c6d6"
+  ],
+  "joint_actual.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_resume_the_full_independent_common_tensor_and_geometric_pricing_of_the_saved_anchored_joint_quartic_step.py",
+   "70fbed9cf2a9a153212798da8e8bfe60b8ed5149"
+  ],
+  "signed_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_joint_normal_world_at_the_accepted_seven_tenths_step_and_differentiate_its_complete_registered_metric.py",
+   "cf0568b6f5f9c65041f46977c6f4a0b7c9398ac4"
+  ],
+  "three_mode_step.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_returned_quartic_world_against_the_three_registration_independent_harmonic_obstructions_its_true_motion_and_all_material_grams.py",
+   "87c7da4e2f16225e34876d3c901a915a42cc155c"
+  ],
+  "new_coordinate.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_both_material_coordinates_on_the_physical_quartic_step_that_reduced_all_three_intrinsic_amplitude_obstructions.py",
+   "97b889ab5e778435f207e464c251a164adf3e6e3"
+  ],
+  "coupled_quotient.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_all_three_world_coordinates_and_a_degree_one_material_chart_from_the_three_mode_reduced_returned_torus.py",
+   "e3df15ef923c3850f89b4e333a80155a89732b32"
+  ],
+  "wave_width.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_worst_material_fibers_and_test_the_full_harmonic_wave_bank_on_the_cartesian_three_mode_improved_returned_torus.py",
+   "dbb1f4151503f65835541c803024b779dbbc1f88"
+  ],
+  "lifted_modes.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_check_simultaneous_continuous_translation_of_a_finite_harmonic_wave_bank_by_all_two_and_three_wave_linear_dependencies.py",
+   "4c78d7bd3529345978be8cf7adb42d79c223a3a1"
+  ],
+  "strip_minimax.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_minimize_the_full_finite_harmonic_character_bank_over_one_torus_translation_by_intersecting_its_actual_circular_strip_boundaries.py",
+   "229e861f44d1ff8c31f43bf5859c7bfdef055dc6"
+  ],
+  "scaled_waves.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_true_finite_wave_translation_obstruction_in_common_metric_units_and_return_its_full_physical_two_poisson_load.py",
+   "3568b99140a1b86781c8c8fecd93b876e0b3afa3"
+  ],
+  "primal_cones.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_actual_positive_and_negative_loewner_eigenrays_with_three_independent_common_tensor_entries_at_every_active_material_point.py",
+   "cfc3a325faae72c9fd25d75bdefd970d0c834b8e"
+  ],
+  "projected_station.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_period_and_area_projected_actual_world_and_its_positive_material_chart_in_every_primal_matrix_pencil.py",
+   "9a4904d69d5d50d8115a0284af5b7df945af76fd"
+  ],
+  "projected_world_cones.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_take_a_full_primal_metric_cone_step_on_the_returned_cartesian_torus_with_actual_finite_character_obstructions_and_projected_world_derivatives.py",
+   "92c14518be602fef6f4e7d466737fe0ca4f21ef4"
+  ],
+  "canonical_world_selection.json": [
+   "topics/visible-flex-new-mechanism/computations/r940-selected-canonical-world-for-full-local-coordinate-balance-20261208.json",
+   "fb37e528be1d245d075286c6a3df965185011ac2"
+  ],
+  "local_monotone.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compose_periodic_coordinate_splines_with_one_sided_exact_control_difference_bounds_and_the_actual_material_witnesses_fixed.py",
+   "2b7a0e5961c4bb8b89956b0b137af686d1ee1b79"
+  ],
+  "local_metric_shear.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_exact_metric_eigenvectors_with_local_monotone_material_coordinates_on_an_actual_moving_torus.py",
+   "0f20024c6c11fbbf8df113857724f2bb46ec18f2"
+  ],
+  "canonical_family.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compute_the_exact_registered_cartesian_two_jets_for_local_material_deformation_on_the_curvature_repaired_harmonic_torus.py",
+   "f34f1c83e45669b7a8b0435543ec8d248181ec45"
+  ],
+  "canonical_material_balance.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_balance_the_actual_three_metric_entries_by_locally_monotone_coordinates_on_the_geometrically_retained_canonical_torus.py",
+   "92837d32157e219d3fd00c219e0dbe79d53465fa"
+  ],
+  "canonical_normal_response.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compute_normal_physical_velocities_and_their_full_density_adjoint_in_the_actual_marked_harmonic_torus_coordinates.py",
+   "24e3d1b86947149574df617920e510cd4f06af8c"
+  ],
+  "canonical_geometry_rays.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_focal_bare_chord_and_diameter_constraints_for_arbitrary_cartesian_torus_directions.py",
+   "ff7db3ee58d5c31ab70ea5c93a9798a28f646530"
+  ],
+  "canonical_path_rate.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_follow_low_strain_physical_velocities_while_retaining_the_observed_nonrigid_speed_of_the_whole_torus.py",
+   "16b1ccc8068aa6d3edc70ebe3811529fa893a435"
+  ],
+  "canonical_joint_normal.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_registered_metric_on_a_canonical_torus_with_physical_normal_density_directions_and_both_ordered_contact_signs.py",
+   "fe1e2cef6f5123be9ada723a93a7d9d76f058a07"
+  ],
+  "canonical_input_chart.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_independently_retained_positive_material_coordinates_of_the_same_canonical_torus.py",
+   "35d0eaad67a2f1b53f7b7d5d412a4e6e32540f8c"
+  ],
+  "canonical_normal_bank.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_build_the_physical_normal_response_and_integrate_the_two_observed_nonrigid_velocity_corrections_on_the_selected_canonical_torus.py",
+   "e027a953c694372064c81618d4c0e18b609c59b9"
+  ],
+  "canonical_physical_contacts.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_the_real_normal_physical_contact_constraints_and_endpoint_harmonic_derivatives_before_selecting_the_material_coordinates.py",
+   "7c8575b0cab43de0bfff6bce20fb97e30346898b"
+  ],
+  "additional_signed_witnesses.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_refine_both_signed_motion_witnesses_on_the_entire_same_material_of_the_selected_canonical_torus.py",
+   "a73e6e7167dcd003a1bf2419a5513e782d47ef01"
+  ],
+  "normal_loads.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_pull_each_real_contact_area_period_and_signed_motion_constraint_back_to_the_complete_scalar_normal_field_of_the_physical_torus.py",
+   "2ff73910484688accd1ada7e8487151021c22298"
+  ],
+  "full_density_newton.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_solve_the_space_time_normal_newton_equation_for_a_common_canonical_density_with_actual_period_area_motion_and_curvature_constraints.py",
+   "8cc901ab382031ec77e534d70645cba70c6eb139"
+  ],
+  "transported_rays.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_transport_actual_focal_and_double_contact_witnesses_from_rejected_normal_fields_to_the_base_of_the_joint_physical_torus_step.py",
+   "36048d10810094b31642356c5d7b6c37428d17a9"
+  ],
+  "augment_failed_sites.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_append_the_two_measured_full_normal_newton_fields_and_exchange_their_real_failed_focal_and_ordered_ball_sites_without_recomputing_the_previous_torus_columns.py",
+   "4ab6f35472569731e70b08f3faa88b64ca559a40"
+  ],
+  "canonical_coupled.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_start_the_shared_torus_metric_and_true_shape_solve_from_the_registered_canonical_material_coordinates.py",
+   "64442af8ce223470d1fc6cdce44249c533f34189"
+  ],
+  "simultaneous_material.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compose_two_globally_positive_torus_material_shears_with_actual_world_directions_in_the_same_registered_metric_cone.py",
+   "3b7400eeca2db289249aaf47e14489532c43223e"
+  ],
+  "spatial_target.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_choose_a_single_globally_positive_spatial_torus_metric_in_the_true_initial_gram_frame_by_exchanging_complete_time_spectrum_constraints.py",
+   "1a6bda0fa4f649f93c1ac259fa1b11b899e5f4b5"
+  ],
+  "canonical_endpoint_adjust.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_forty_character_debt_of_the_coupled_torus_by_two_compact_physical_endpoint_deformations.py",
+   "36858805d3dc79af1f72d4b60108f8be8bc03639"
+  ],
+  "sparse_cartesian_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_form_the_true_sparse_cartesian_metric_focal_chord_and_integrated_rows_with_three_explicit_period_return_coordinates.py",
+   "1fc23e6b86b1d6eeacbb44caadd8db9edf59ee93"
+  ],
+  "coupled_physical_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_complete_coupled_physical_torus_and_its_material_chart_after_a_named_endpoint_shape_correction.py",
+   "317384dd353912d890ab0f665fd29f0738ee22c3"
+  ],
+  "sparse_whole_bank.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_true_local_cartesian_period_geometry_harmonic_and_whole_metric_rows_on_the_endpoint_corrected_torus.py",
+   "53ac6527332bc84fb715f4d8fedf711eb3be2349"
+  ],
+  "local_world_exchange.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_local_physical_shape_and_shared_spatial_tensor_directions_with_the_true_whole_torus_metric_and_geometry.py",
+   "4cac2adf25b072bd6491057979d220a4db360c01"
+  ],
+  "intrinsic_reduced_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_both_registered_physical_spectra_and_the_complete_harmonic_bank_on_period_preserving_local_cartesian_torus_directions.py",
+   "59fab79103c0037e4bc3cf82aabc6878022fba19"
+  ],
+  "entire_target_chart.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_design_the_common_torus_metric_in_a_variable_global_conformal_chart_with_a_rigorous_degree_one_diffeomorphism_at_every_accepted_step.py",
+   "f399b1e9eddc3bbc182d43c19fbee09760daa5ef"
+  ],
+  "all_time_positive_shape_gate.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_couple_a_shared_positive_all_time_harmonic_measure_to_the_complete_spatial_torus_tensor_and_local_world_geometry.py",
+   "2650708f08fb5a20fc6ea57f8d0149022a245549"
+  ],
+  "nonlinear_intrinsic.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_same_actual_nonlinear_torus_world_steps_with_a_complete_intrinsically_verified_positive_curvature_budget_and_target_chart.py",
+   "fc069f04ac7ccb657c862c481f2b509c96bd6ceb"
+  ],
+  "nonlinear_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_local_cartesian_torus_motion_against_its_whole_positive_spatial_tensor_and_all_time_harmonic_density.py",
+   "b0df9953813deee6584375b4d8b5b7d0dba53361"
+  ],
+  "global_character_center.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_align_all_physical_torus_phases_to_one_complex_harmonic_area_center_with_one_continuous_translation_path.py",
+   "0779c0abce57a4b97b14568e114a05459193e86e"
+  ],
+  "endpoint_motion_transfer.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_transfer_both_true_motion_bounds_to_actual_local_torus_world_changes_and_their_conjugated_affine_period_returns.py",
+   "cc0393c8296d03ff0715960f2b5c7474dd8aba81"
+  ],
+  "forward_bounds.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
+   "443b5d77c01732f455e0f939c7843042ab5618de"
+  ],
+  "nonlinear_density_and_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
+   "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
+  ],
+  "entire_intrinsic_density.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
+   "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
+  ],
+  "joint_world_motion.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_registered_motion_and_diameter_of_all_four_joint_density_and_world_steps_and_reprice_the_strongest_retained_torus.py",
+   "73d61da140a9a0269b74315d59e641e30deccbbf"
+  ],
+  "original_marked_feet.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_both_signed_physical_material_motions_on_the_endpoint_corrected_torus_with_true_global_inverse_roots_and_a_quaternion_bound.py",
+   "a9d0cd8d747c196c18d248758cefd9f4a7b01f15"
+  ],
+  "explicit_forward_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_explicit_torus_family_from_the_specific_released_physical_control_set_and_its_actual_returned_frames.py",
+   "50d25b026dfd4b4d0eafa5bbd2a312a139f64d7d"
+  ],
+  "dense_genuine_contacts.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_find_actual_focal_and_tangent_ball_contact_witnesses_on_the_complete_explicit_time_interpolated_torus_after_the_intrinsic_target_world_step.py",
+   "de179c9770505f6d7d4bbbcd9f7d85c7b4ba56fc"
+  ],
+  "adaptive_actual_accepted_diameter.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_diameter_of_the_selected_density_and_period_released_torus_field_using_its_own_spline_direction.py",
+   "a1848176f5e9e6244ff9d129da3910a60fdd7235"
+  ],
+  "coordinate_accepted_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_accepted_three_eighths_world_and_its_true_six_jets_in_its_own_complete_positive_common_torus_target_coordinates.py",
+   "9c4f4a16f46e66174de307c267c75d153d218b40"
+  ],
+  "true_common_harmonic_jets.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_world_two_jets_at_common_positive_harmonic_material_labels_and_eliminate_the_complete_scalar_metric_with_the_correct_area.py",
+   "acd71472b5e9975d6a6609b1c9d0fe0f09a75e27"
+  ],
+  "certified_material_atlas.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_returned_torus_directly_by_its_sampled_harmonic_coordinates_and_certify_the_full_time_bicubic_material_inverse.py",
+   "02f58f7600acb8883939f2a97b446c067c3520c2"
+  ],
+  "physical_whole_harmonic_clock.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_closed_torus_in_its_positive_harmonic_material_atlas_while_constraining_both_focal_pencils_all_three_metric_entries_and_the_true_motion_marks.py",
+   "cb15f1be951f631631090b2b4ba036d112fcb2f7"
+  ],
+  "actual_reduced_three_eighths.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_reduce_the_actual_cartesian_torus_tangent_space_on_the_returned_three_eighths_world_with_all_recovered_contact_labels_and_its_genuine_common_coordinates.py",
+   "7393f264a630398308bbbc53909d63629022ce2a"
+  ],
+  "verify_genuine_eight_steps.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_endpoints_and_price_independent_true_contact_feet_after_eight_full_torus_world_and_common_metric_steps.py",
+   "a021f668748f81526097984deeb2ccab24824c1f"
+  ],
+  "repair_terminal_focal.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_terminal_focal_fault_by_a_compact_physical_normal_patch_on_the_eight_step_torus.py",
+   "fafceab9964f510871b53d2ed9dbdc9c5be9656a"
+  ],
+  "actual_common_full_tensor.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_all_three_spatial_components_of_the_smooth_common_torus_metric_on_the_focally_corrected_physical_world.py",
+   "8bcc424d8ec706a5e61777dcce779932562cf260"
+  ],
+  "convex_physical_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_and_intermediate_torus_images_by_convex_combinations_of_real_material_points_while_pricing_the_whole_common_tensor.py",
+   "356aef71b1b4f72c7ac1a4002fbe4170c7d79a01"
+  ],
+  "saturated_two_endpoint_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_both_torus_endpoint_images_using_bounded_smooth_convex_secants_to_actual_material_points_and_the_complete_target_metric.py",
+   "a6fc5a6e63855affcfa2425aef694a17b9be0305"
+  ],
+  "independent_two_endpoint_physics.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_audit_the_two_released_physical_torus_endpoints_on_independent_full_time_and_surface_contact_grids.py",
+   "d0c8edf20a14bb51922075b4166c5f47c5679a48"
+  ],
+  "wide_physical_endpoints.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_wider_initial_and_terminal_torus_fields_under_directed_local_control_bounds_at_the_actual_motion_witnesses.py",
+   "b4290e04ec323a8ea16e32aa28e8707e7cd6cb2a"
+  ],
+  "registered_wide_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_improve_the_full_registered_metric_on_the_wider_two_ended_torus_with_globally_invertible_material_maps_protecting_its_actual_witnesses.py",
+   "e0debb81266de7723bd6174d6405a0351a3c3a6f"
+  ],
+  "independent_registered_wide_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_test_the_wider_registered_torus_on_entirely_new_fine_physical_grids_and_invert_its_two_maps_before_comparing_any_material_across_time.py",
+   "795ee61f91026c376c36e6988dccc1ad2f35d6b6"
+  ],
+  "fixed_landmark_differentials.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_full_endpoint_material_differentials_at_exactly_fixed_torus_landmarks_and_price_the_independent_pairwise_metric_obstruction.py",
+   "60a32e6214443d154ac3d0d95574b03981ed19cf"
+  ],
+  "directed_terminal_point.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_registered_quintic_torus_two_jet_at_the_true_terminal_focal_witness_in_original_forward_coordinates.py",
+   "e3af022ea1ffab0bc84f2928986c5e24b05cb8a3"
+  ],
+  "certify_full_marked_world_positions.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_interval_invert_every_material_anchor_and_evaluate_the_true_two_ended_torus_mark_positions_before_pricing_both_rigid_motion_components.py",
+   "20c0b57330c41ec4afc01ee1c1f7b198d99a569c"
+  ],
+  "affine_seven_step.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_seven_step_torus_area_and_both_periods_by_a_whole_physical_affine_strain_and_price_the_resulting_geometry.py",
+   "9b3f9fc58bdb370997650c499e602a4e91e89b57"
+  ],
+  "dynamic_diameter.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_new_actual_initial_diameter_of_both_endpoint_released_tori_by_matching_their_positive_anchor_masses_and_certifying_real_chords.py",
+   "a0938c921bd375f838a939137351c3b73d31cae8"
+  ],
+  "intrinsic_torus_length_gates.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_short_noncontractible_geodesic_trials_and_the_area_modulus_thickness_gate_for_the_current_full_three_component_torus_target.py",
+   "e72d188e8b95788bc746283e603df7586e42ea72"
+  ],
+  "certify_shared_hot_label.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
+   "e77d914ec14b1451d4326d1215a37dd2704454fa"
+  ],
+  "physical_ridge_work.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_both_physical_torus_endpoints_by_positive_initial_world_strains_while_directly_reducing_the_active_registered_metric_pair.py",
+   "4db94317b8feb9a2e7f7301a41a2fde28846161b"
+  ],
+  "directed_endpoint_grams.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
+   "5db5d414c98210554b00e329bb5200580235d7b1"
+  ],
+  "directed_nonuniform_world_motion.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_rigid_motion_components_after_the_five_true_world_strains_and_price_the_active_marked_tangent_pair.py",
+   "aa576596b489190f07120cd849ec8ca45ba27d3d"
+  ],
+  "five_world_step_contact_search.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_locate_between_grid_focal_contacts_and_signed_two_foot_contacts_on_the_five_step_torus_at_its_actual_initial_diameter.py",
+   "fa9873979224819d68b834762452270d64744f37"
+  ],
+  "conformal_equal_area_physical_family.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fit_actual_world_conformal_maps_after_exact_total_area_normalization_while_testing_the_same_torus_curvatures_chords_and_common_metric.py",
+   "87a6bd119531b1292e5f25847d2cc2811787faad"
+  ],
+  "period_return_before_conformal_area.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_return_the_two_marked_harmonic_periods_of_the_actual_five_step_torus_before_spending_independent_world_conformal_freedom_on_its_exact_area_and_tube.py",
+   "71b9ca195a5457980681344c32c6951b3323e5ec"
+  ],
+  "period_focal_repair.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_repair_the_independent_focal_violation_of_the_period_corrected_area_normalized_torus_with_real_both_signs_and_new_time_space_contacts.py",
+   "acb54f36ba453f9cf81e8aed09853e846b1e6804"
+  ],
+  "moving_quadratic_world_recovery.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_flatten_localized_true_contact_feet_on_the_returned_torus_with_moving_quadratic_world_patches_before_normalizing_the_area.py",
+   "e424a9b9d99f8d4631f75d79c6aab7cab205a349"
+  ],
+  "registered_period_return.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_register_the_new_physically_period_corrected_torus_by_complete_periodic_harmonic_lifts_and_reprice_for_both_signed_motion_witnesses.py",
+   "fea3766a975841c54e26d1c8dfae285ee4c306d8"
+  ],
+  "actual_bowl_harmonic_atlas.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_marked_harmonic_material_lifts_on_the_same_local_quadratic_world_torus_with_its_actual_initial_diameter.py",
+   "770e2d3ecdfade94944634a6c77a79f6c4cbf4f9"
+  ],
+  "coupled_broad_physical_world_and_density.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_local_quadratic_world_and_its_positive_harmonic_density_together_under_two_period_and_full_contact_constraints.py",
+   "1b8d5c0bf3f687abb25d4c8039f1a1f628237194"
+  ],
+  "registered_world_density_fit.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
+   "ca1ea7261abad04c258cf20bef26cbe5b0e38b00"
+  ],
+  "raw_similarity_common_metric_scale.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_choose_the_actual_time_dependent_world_similarity_and_the_common_metric_scale_on_one_registered_torus_using_both_tube_sides_and_end_motion.py",
+   "c95721d1f21d6a119897b1d386f2cbb0b87d2c12"
+  ],
+  "true_common_tensor_with_anchored_registration_on_the_explicit_gauge.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
+   "341f96291bcf7db25e0e9b8034f5bb93521ee19c"
+  ],
+  "complete_registered_tensor.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fit_a_complete_positive_registered_torus_metric_and_a_two_component_degree_one_material_map_while_fixing_the_actual_harmonic_landmarks.py",
+   "341f96291bcf7db25e0e9b8034f5bb93521ee19c"
+  ],
+  "registered_joint_three_metric_rows_and_harmonic_character.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_bounded_ambient_world_fields_and_the_complete_positive_common_tensor_after_both_registered_material_coordinates_with_harmonic_character_constraints.py",
+   "cb2c1c73ddf6faa272bf3039d506139595513ad3"
+  ],
+  "directed_intrinsic_disk_area_obstruction.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exclude_a_fixed_torus_target_at_finite_metric_tolerance_by_directed_negative_curvature_disk_areas.py",
+   "667f1bea5648c24af8a6ee629aced9cfbe6cc3e2"
+  ],
+  "entire_ambient_joint_world_and_fixed_tensor_certificate.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_both_registered_motions_and_the_global_ambient_map_after_the_four_joint_world_and_tensor_steps.py",
+   "e1c3697f9cef3ada327bd4bd9792db49a9c748d5"
+  ],
+  "actual_coupled_area_physics.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_true_area_normalization_on_both_the_new_registered_torus_world_and_the_shared_curvature_compatible_metric_while_repairing_actual_tube_contacts.py",
+   "b8467dca703e15e9144448ce971998fc3604faec"
   ]
+ },
+ "previous": [
+  16175694743,
+  "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
+ ],
+ "subject": "Normalize the full changed torus to its true initial area and repair the measured contact feet against the curvature-compatible comparison tensor",
+ "additional_previous": [
+  [
+   16179384245,
+   "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
+  ],
+  [
+   16197155301,
+   "e94283dd65f80c050785b6ed0bff3f58ea047d969d2170954555b8fa6ea0abef"
+  ],
+  [
+   16198960909,
+   "9d652e75e1f435f0e8e0ab3bf20d96a9db45b3b4473290ec6fdfe561516f82f4"
+  ],
+  [
+   16200289242,
+   "da3cf4c6cb9f618908e6a6684ecb8fb8041d14aa46b8fc2f43ed6a7cb177a19f"
+  ],
+  [
+   16206504148,
+   "ae10191f546a8323b13e63fc16611161bbeec406caab7c73e688c2e1e76179ef"
+  ],
+  [
+   16212206406,
+   "5062014eed018d147e1047ff4f8bb4b035784b9ffd3829d5d05f62fdc330cddb"
+  ],
+  [
+   16214531906,
+   "3980a0473012b04a2919019b7ab4986673b62d54ee3fff323a4563944d3475f7"
+  ],
+  [
+   16214842408,
+   "203f7d058c04ec854423dc557a03989a28e44d412105f7f1304417f10ddf188d"
+  ],
+  [
+   16214919491,
+   "2ee966a59cde4a1013da50e2c1708248d027e52493fb9d0d1e9b0a6760460e4d"
+  ],
+  [
+   16221353054,
+   "1a60ff5732b68d030c2536ccc3c31030f2da2b49bc69166cbc4a399e1f2f536a"
+  ],
+  [
+   16221909918,
+   "ea70d690e8dbe1b9a652aa4dab7741d021ef8a07a9ae77fdddc13d187331dfba"
+  ],
+  [
+   16223682081,
+   "a05a17ba348fcc44b06776f0d54908c9e1dcb55b94cacdde7b042b7f50daf945"
+  ],
+  [
+   16224036867,
+   "650e8a289f756362b989062d053d415079826c465d25620c2a8225e3ea232f4d"
+  ],
+  [
+   16225563416,
+   "e357b8fb94ba2f80573adfdcbb153f334341f04ef03a959b4f3ed91b5ff304f8"
+  ],
+  [
+   16229194693,
+   "f6471176cffea4c64177b1afb2ed908fae779d0b004ba58fbb60b3df8cbab3eb"
+  ],
+  [
+   16226588971,
+   "ef5e9ccf4de73a619a49dc02cd0fbe1eebf37391adc4a40770f37cf7a119c41e"
+  ],
+  [
+   16230946463,
+   "069a8489805e04a8a9cee2e29646d2882b186b27bb953102e0c2b0ddfe581c83"
+  ],
+  [
+   16225551727,
+   "329163ef8119d5da24a648643c6826c8caa1c625dad405a687e6b02d8be3dc92"
+  ],
+  [
+   16225793942,
+   "2304e0fba5d3b2ce2879e1e8ce24503f2f425e9e34175c6f78476178d5c1beec"
+  ],
+  [
+   16225729154,
+   "8dac2f7d286ad3460ccf26fed00a7b7c0ca76ccccb9e76680bce9542dee13b1a"
+  ],
+  [
+   16226014697,
+   "cf86e1edc219644ccc9ac46fa4ab28b40ffb111c2abbb270f4a6e866ee217444"
+  ],
+  [
+   16230663977,
+   "d980f711d258c8a4e06e217dffcc5ca094222915c79cbe0f049b72e651602380"
+  ],
+  [
+   16233881199,
+   "b3d3bf53a0e2b997612b5179f02f5f5259416d339c05106bd32890939a8908bf"
+  ],
+  [
+   16233019335,
+   "f7daa695ea4e37c991d82e81ffdabdad3d1f324e687bcce13e8249f5d43b4162"
+  ],
+  [
+   16235967721,
+   "5d25d90423047539dff13fa897be498c96c67f57dc227ac73ea3b69f7692e7c7"
+  ],
+  [
+   16235886769,
+   "bb3055b883716bfc2b9006d6bcd0c3715bb034741ba0fcea80cd1b436c1f3ade"
+  ],
+  [
+   16237480983,
+   "9374b3fe5c36f7204a59df4aee8ad6d0d1e7cdbcb3cc87e2e8aac49b2c55b67f"
+  ],
+  [
+   16236418641,
+   "078e5e014968b1dfdaadfc2204b479629700a5b874ba8041e62e24a83f2eff14"
+  ],
+  [
+   16236493655,
+   "dea7a07fe916180414b59320e61f3c367c063783ce7db021256779a4cbcc584d"
+  ],
+  [
+   16241360018,
+   "f59bb98923c0f3bef28010a3024b0a3c432545d450a089ccefbcdc2feb03479b"
+  ],
+  [
+   16240292821,
+   "52349f5fe4d3f4191b74758d7a2fb456c8d932df7de15aff11deed4d910ccec8"
+  ],
+  [
+   16241642789,
+   "f995cf649514ff648b21a424e66984e052acdfb7ce5e0d6d50d0d4d6e06a6725"
+  ],
+  [
+   16241923056,
+   "08bc71b0d045d37886e1a83805cf6289fff849c16429d2e596987b6ebee48ab4"
+  ],
+  [
+   16244235241,
+   "a91e243d16d25800b44b9d8a3c370e5dfcf56d6e42e6779da7fd919524228231"
+  ],
+  [
+   16244077179,
+   "51bcb921c30ac4f5c837697f51a4bd32a223ac81599e8dff7cbcc8aed489d35b"
+  ],
+  [
+   16243519115,
+   "627ae94d802e3300e43240c05e844243f3072bc2bb649a200604a53bc5ddc545"
+  ],
+  [
+   16244702051,
+   "89393ccbda0540527cfd092b0976b95be954864d6b2a6264c44c2ab739ba3a00"
+  ],
+  [
+   16245314118,
+   "a2fa8e5fafa4984fbd82bb038e7a732a98d5583edff6a884974b641908773a91"
+  ],
+  [
+   16247290243,
+   "a8ef267f7956e36e16307891bd19eb4df58bbc965a6e6838f51c17671225ab14"
+  ],
+  [
+   16246842596,
+   "0cc78f919eecc0c7d744ef443bf9f56aab64f8d2887def0875b9324766901379"
+  ],
+  [
+   16247543327,
+   "348e9403383fc1a389f5111ea92086d119650a6b86a3d487e42d08235e7a6028"
+  ],
+  [
+   16246759944,
+   "2ebf4090add734acca76180188e37ca3066a0d8706f88219bca9232a651a92d5"
+  ],
+  [
+   16249444087,
+   "e6514d90fe04c6605ca029b8ba6c23c0fa624d17259e7d8c5ccf7068b104e3cf"
+  ],
+  [
+   16250700856,
+   "589ec71d47c572f71318a6bbaa143e36b1e48070b02abc6ab5e7cd06f59884e6"
+  ],
+  [
+   16250043205,
+   "2e50943d797fa24d1159c8a0b6251f5c403746fca5b72e952367f05e852957b5"
+  ],
+  [
+   16252311376,
+   "5a438e8bb69ef9adbdc4806c10584de40b15b7c2d04f223435ec363d1eff7861"
+  ],
+  [
+   16252304072,
+   "25ba57bffb64024aa1f10e69fcd5b99627d1b5a67604fe52368dd045a8382563"
+  ],
+  [
+   16253406710,
+   "fd6e5cff8991761aa170aa0510192f143499e1d3d5d9e91f3494a854c01e7c91"
+  ],
+  [
+   16253407715,
+   "d8c461af061ab39e580f4bf97c5fa78eac08357956975a3c404da78eef4f9354"
+  ],
+  [
+   16256146504,
+   "9d9cc4811e3a2f1a6724a9bb12f65048598db5edc5a46b1518af068cdd2b88d7"
+  ]
+ ],
+ "restore_members": [
+  "canonical-period-world-knots.bin",
+  "physical-quartic-predictor-and-intrinsic-period-data.npz",
+  "geometry-reserved-canonical-conformal-controls.npz",
+  "true-period-projected-normal-world-density-controls.npz",
+  "true-period-projected-normal-density-and-independent-physical-audit.json",
+  "exchanged-time-physical-normal-density-coefficients.npz",
+  "time-exchanged-true-density-and-all-physical-gates.json",
+  "whole-free-initial-density-and-physical-coefficients.npz",
+  "actual-complete-time-canonical-density-fields-and-common-center.npz",
+  "signed-measure-curvature-restored-physical-controls.npz",
+  "held-signed-measure-repaired-curvature-and-full-registered-tensors.npz",
+  "actual-physical-contact-bank-3.npz",
+  "actual-endpoint-labels-for-the-two-rotation-components.npz",
+  "frozen-two-signed-dense-endpoint-measures.json",
+  "joint-intrinsic-mode-and-tensor-physical-controls.npz",
+  "independent-physical-modes-metric-and-tube.npz",
+  "hazard-localized-period-preserving-world-controls.npz",
+  "held-hazard-localized-physical-world-and-harmonic-table.npz",
+  "localized-period-area-and-two-signed-motions-tube-restoration.json",
+  "actual-frozen-endpoint-witness-and-curvature-repair-with-full-real-metric.json",
+  "compact-window-physical-curvature-correction.npz",
+  "new-compact-support-physical-audit.npz",
+  "compact-physical-late-time-correction-and-all-unchanged-stations.json",
+  "canonical-normal-density-physical-shape-directions.npz",
+  "actual-canonical-physical-contact-harmonic-and-signed-differentials.npz",
+  "complete-simultaneous-density-normal-world-steps.npz",
+  "whole-normal-newton-physical-trial-2.npz",
+  "whole-normal-newton-physical-trial-3.npz",
+  "whole-normal-newton-physical-trial-7.npz",
+  "whole-normal-newton-physical-trial-8.npz",
+  "augmented-physical-contact-harmonic-and-signed-differentials.npz",
+  "additional-nonlinear-gate-exchange-for-both-true-normal-directions.npz",
+  "complete-canonical-normal-response-and-velocity-comparison.json",
+  "canonical-normal-response-physical-fields-and-complete-held-tensors.json",
+  "canonical-true-normal-world-candidate-3.npz",
+  "actual-continuous-canonical-torus-world-increment.npz",
+  "two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json",
+  "whole-physical-and-registered-metric-after-compact-transverse-endpoint-correction.json",
+  "actual-two-endpoint-world-correction-on-the-saved-coupled-one-sixteenth.npz",
+  "actual-whole-compact-endpoint-corrected-torus-samples.npz",
+  "complete-sparse-cartesian-torus-stations-and-shared-positive-tensor.npz",
+  "two-actual-sparse-cartesian-endpoint-character-and-mark-rows.npz",
+  "sparse-actual-phase-00-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-00-focal-chord-diameter.npz",
+  "sparse-actual-phase-01-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-01-focal-chord-diameter.npz",
+  "sparse-actual-phase-02-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-02-focal-chord-diameter.npz",
+  "sparse-actual-phase-03-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-03-focal-chord-diameter.npz",
+  "sparse-actual-phase-04-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-04-focal-chord-diameter.npz",
+  "sparse-actual-phase-05-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-05-focal-chord-diameter.npz",
+  "sparse-actual-phase-06-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-06-focal-chord-diameter.npz",
+  "sparse-actual-phase-07-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-07-focal-chord-diameter.npz",
+  "sparse-actual-phase-08-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-08-focal-chord-diameter.npz",
+  "sparse-actual-phase-09-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-09-focal-chord-diameter.npz",
+  "sparse-actual-phase-10-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-10-focal-chord-diameter.npz",
+  "sparse-actual-phase-11-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-11-focal-chord-diameter.npz",
+  "sparse-actual-phase-12-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-12-focal-chord-diameter.npz",
+  "sparse-actual-phase-13-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-13-focal-chord-diameter.npz",
+  "sparse-actual-phase-14-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-14-focal-chord-diameter.npz",
+  "sparse-actual-phase-15-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-15-focal-chord-diameter.npz",
+  "sparse-actual-phase-16-metric-frame-and-global-multipliers.npz",
+  "sparse-actual-phase-16-focal-chord-diameter.npz",
+  "complete-positive-chart-of-the-curvature-controlled-harmonic-torus-target.npz",
+  "full-temporal-positive-physical-area-measure-and-its-compact-torus-shape-responses.npz",
+  "actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz",
+  "one-shared-complex-center-and-continuous-shift-for-physical-bank-physical-endpoint-compensation.npz",
+  "entire-harmonic-bank-one-common-center-and-time-path.json",
+  "entire-corrected-torus-forward-chart-diameter-and-unmarked-image-motion.json",
+  "rigorous-full-rigid-group-marked-amplitude-on-the-actual-corrected-torus-endpoints.json",
+  "forward-coordinates-and-all-composed-physical-endpoint-fields-0.npz",
+  "forward-coordinates-and-all-composed-physical-endpoint-fields-1.npz",
+  "common-period-and-area-released-time-local-shape-direction.npz",
+  "new-common-density-and-returned-physical-torus-direction.npz",
+  "whole-joint-nonlinear-physical-and-intrinsic-torus-results.json",
+  "complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz",
+  "dense-interpolated-torus-contact-witnesses.json",
+  "true-directed-signed-motions-and-diameters-of-each-joint-density-and-world-return.json",
+  "true-three-eighths-physical-torus-in-its-own-complete-curvature-controlled-comparison-atlas.npz",
+  "three-eighths-analytic-comparison-density-for-the-actual-world-coordinates.npz",
+  "complete-three-eighths-torus-after-actual-compact-world-and-density-steps.npz",
+  "actual-new-eight-step-torus-missed-feet-and-measured-extrema.npz",
+  "new-positive-periodic-material-clock-on-the-actual-eight-step-world-torus-with-equal-endpoint-charts.npz",
+  "physical-terminal-focal-patch-for-the-eight-step-torus.npz",
+  "full-three-component-positive-comparison-tensor-on-the-corrected-eight-step-torus.npz",
+  "two-ended-saturated-convex-material-secant-torus-physical-controls.npz",
+  "two-free-physical-endpoints-independent-full-metric-and-contact-feet.npz",
+  "wider-convex-secant-torus-with-individually-protected-true-material-witnesses.npz",
+  "wider-physical-torus-with-a-protected-global-material-clock.npz",
+  "wide-two-ended-physical-and-registered-torus-after-held-contact-and-metric-exchange.npz",
+  "fixed-mark-first-jet-material-charts-on-the-fourteen-step-physical-torus.npz",
+  "two-new-initial-diameter-bounds-from-true-physical-anchor-matching-and-real-world-chords.json",
+  "coupled-nonuniform-world-strains-on-both-registered-torus-endpoints.npz",
+  "between-grid-focal-and-ordered-ball-foot-search-on-the-five-step-physical-world.npz",
+  "moving_conformal_physical_maps_with_whole_area_integral_normalization.npz",
+  "physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz",
+  "initial_diameter_preserving_period_return_with_focal_recovery_and_new_feet.npz",
+  "localized_quadratic_world_patches_after_the_full_period_and_area_return.npz",
+  "actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz",
+  "broad_moving_world_fields_and_the_registered_common_positive_density_after_contact_recovery.npz",
+  "explicit_whole_torus_similarity_and_common_scale_after_all_measured_raw_metric_and_tube_constraints.npz",
+  "complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz",
+  "independent_new_physical_time_scale_and_normal_contacts_before_the_free_registration.npz",
+  "bounded_ambient_world_and_the_complete_common_tensor_after_registered_material_elimination.npz",
+  "actual_independent_harmonic_character_periods_and_focal_normal_feet_after_the_registered_joint_world_step.npz",
+  "curvature_and_signed_gauss_compatible_registered_harmonic_targets.npz",
+  "full-positive-harmonic-targets-with-directed-gauss-and-positive-curvature-tests.json"
+ ]
 }
