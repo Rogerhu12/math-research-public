@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 576d01b5b426ca3b7655f17393b9b77ea636f94d
+      LARGER_EDIT_BLOB: 01cb79e65c0818d1891346ba64b1393bd7b65ba8
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -110,6 +110,11 @@ jobs:
           for p,o,n in changes:
               path=pathlib.Path(p);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
               print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
+          for p in obj.get("restore_inline",[]):
+              preceding=next(o for name,o,n in changes if name==p)
+              restored=subprocess.check_output(["node","topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs",p])
+              assert restored==preceding,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
+              print("RESTORED_CURRENT_ADMIN",p,len(restored),hashlib.sha256(restored).hexdigest())
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
