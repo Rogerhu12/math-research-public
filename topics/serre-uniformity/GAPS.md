@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-an-odd-frobenius-trace-and-the-full-product-of-actual-cartan-levels-in-moving-cubic-fields**（已证明）：[完整证明](results/R2119-an-odd-frobenius-trace-and-the-full-product-of-actual-cartan-levels-in-moving-cubic-fields.md)。在真实全实 $S_3$ 二分域 $L$、实二次预解式判别式 $D$ 上，若 $q\equiv3\bmod4$ 处二挠未分歧且 Frobenius 为三循环，则原曲线有当地好二扭、同一个非零奇迹 $A_q$，全部负号层乘积整除 $A_q$，而其余全部层由同一 $c\mathrm{Fr}_q\in G_{k(i)}$ 给 $N/\gcd(N,|A_q|)\ll_\epsilon D^{1/4+\epsilon}$。$q=3$ 的超奇异奇迹 $\pm3$ 也给全 $N$，补 R2102 原 ordinary-three 行；wild3 且 $k_3\ne\mathbf Q_3(i)$ 同样成立。实际移动三次域 $F_t=\mathbf Q[X]/(X^3+tX^2-t)$ 在列明三处条件下对所有具有该二分域的原 $E$ 给 $N\ll_\epsilon |t|^{1/2+\epsilon}$，故固定 $\delta>0$、$|t|\le p^{2-\delta}$ 排充分大原异常 $p$，含 $t=2p,p\equiv11\bmod12$；不限制原分母。构造真实参数族 $v_2J=9,v_3J=3,v_pJ=5$ 检查新三处范围。常数承接 R2090 的无效性；不宣称绝对全题界或例子确有异常素。
+
 此前完整页面保存在[2026-12-08-GAPS-before-deep_real_unit_kernel_boundary.md](notes/2026-12-08-GAPS-before-deep_real_unit_kernel_boundary.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-two_special_values_power_index.md](notes/2026-12-08-GAPS-before-two_special_values_power_index.md)；未付量词均保留。

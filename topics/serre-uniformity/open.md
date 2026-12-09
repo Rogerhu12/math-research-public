@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-an-odd-frobenius-trace-and-the-full-product-of-actual-cartan-levels-in-moving-cubic-fields**（已证明）：[完整证明](results/R2119-an-odd-frobenius-trace-and-the-full-product-of-actual-cartan-levels-in-moving-cubic-fields.md)。在真实全实 $S_3$ 二分域 $L$、实二次预解式判别式 $D$ 上，若 $q\equiv3\bmod4$ 处二挠未分歧且 Frobenius 为三循环，则原曲线有当地好二扭、同一个非零奇迹 $A_q$，全部负号层乘积整除 $A_q$，而其余全部层由同一 $c\mathrm{Fr}_q\in G_{k(i)}$ 给 $N/\gcd(N,|A_q|)\ll_\epsilon D^{1/4+\epsilon}$。$q=3$ 的超奇异奇迹 $\pm3$ 也给全 $N$，补 R2102 原 ordinary-three 行；wild3 且 $k_3\ne\mathbf Q_3(i)$ 同样成立。实际移动三次域 $F_t=\mathbf Q[X]/(X^3+tX^2-t)$ 在列明三处条件下对所有具有该二分域的原 $E$ 给 $N\ll_\epsilon |t|^{1/2+\epsilon}$，故固定 $\delta>0$、$|t|\le p^{2-\delta}$ 排充分大原异常 $p$，含 $t=2p,p\equiv11\bmod12$；不限制原分母。构造真实参数族 $v_2J=9,v_3J=3,v_pJ=5$ 检查新三处范围。常数承接 R2090 的无效性；不宣称绝对全题界或例子确有异常素。
+
 **R2119-two-special-values-for-the-full-original-legendre-power-index**（已证明）：[完整证明](results/R2119-two-special-values-for-the-full-original-legendre-power-index.md)。全实真实S₃二分域、own正非三倍接触p^a及ordinary dyadic marks下，设t为同一w的真实global p-root指数。C_a=L(μp^a)/k实二次为abelian CM；完整ordinary Kummer翻译商给a−t≤dA，dA为已刊Brumer–Stark整Θ在有限环角色γ·cyclo modp^a的valuation，无复角色替代高层。已开根端的各χkω^m精确p^t类给t≤dB，dB是明确floor整数和的最小valuation；full cyclotomic norm在minus分量满，即使扩域degree含p也无损。遂a≤dA+dB，一阶两端非零modp就排原p，不需预设h_F或单位injectivity；A少一层又强真root，实际匹配pole质量≤2/3即反排。平滑Euler选χ₃非平凡故为unit，ordinary/ray接口与所有原量词均保；没有假设这些指定特殊值普遍非零。
 
 此前完整页面保存在[2026-12-08-open-before-all_k_gaussian_translated_squares.md](notes/2026-12-08-open-before-all_k_gaussian_translated_squares.md)；未付量词均保留。
