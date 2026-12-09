@@ -1,5 +1,5 @@
 {
-  "entry": "check_equal_area_dynamic_tube.py",
+  "entry": "release_initial_efficiency.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -964,22 +964,26 @@
     "actual_between_site_two_contacts.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_subcell_focal_and_two_foot_contacts_on_the_rebuilt_registered_harmonic_torus_using_a_directed_lower_initial_diameter.py",
       "d56849cb4085031545fee41fa204c01fd62ae805"
+    ],
+    "area_of_full_step_and_unique_equal_area_endpoint.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_both_endpoint_areas_and_the_unique_equal_area_endpoint_motion_of_the_full_step_world_simplex_torus.py",
+      "c8743dac02f20502102ee0a052d21aa00981b960"
+    ],
+    "joint_true_area_material_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_true_area_normalization_of_every_physical_harmonic_torus_section_and_jointly_move_the_shape_contacts_and_full_common_tensor.py",
+      "005427444a328187edcd35bf9d092479ca7d3e1a"
+    ],
+    "release_initial_efficiency.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_release_the_whole_initial_torus_shape_to_raise_its_area_per_squared_diameter_and_transfer_verified_raw_radii_to_the_equal_area_tail.py",
+      "c5afacdef3d67a2dbe0a142af41c50378db057e1"
     ]
   },
   "previous": [
     16298423239,
     "eb9f8786ace0f19638bd7f9480d47d5f70faafa99639c9f56b4994e1742d5f15"
   ],
-  "subject": "True equal-area time-specific curvature/chord witnesses and surviving raw-radius inclusions on the actual initial diameter",
+  "subject": "Release the actual initial physical shape to change the diameter per square-root area under the known true time-slab radius gates",
   "additional_previous": [
-    [
-      16300480773,
-      "c825aa44dca5576c6a36e106f476f8f1c543a18e327c2fde019fee3b88328c98"
-    ],
-    [
-      16299190110,
-      "08ca55ab2648fc44b4e3728101f24ac5adc2b83f4b1121d6aae2adb5a84c7362"
-    ],
     [
       16297423610,
       "7e6423e08b7f91d4bf8784da68cdde4eb897365ad439129dca59d8277b092114"
@@ -989,12 +993,16 @@
       "2098aa87949c794d883dd8aff0223b634a80ad6c255c6b1ce60439a2f6175221"
     ],
     [
+      16294064334,
+      "788c2429c06c457c883d092c52f027d2122158468fc2b00a661116e896178f40"
+    ],
+    [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
     ],
     [
-      16294064334,
-      "788c2429c06c457c883d092c52f027d2122158468fc2b00a661116e896178f40"
+      16288781876,
+      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
   "restore_members": []
