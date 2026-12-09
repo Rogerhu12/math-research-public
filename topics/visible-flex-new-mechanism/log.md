@@ -166,3 +166,8 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09 — Actual high-order core defects require a different input
 
 [Native result](notes/2026-12-09-the-frozen-one-ppm-core-needs-new-high-order-data-for-the-true-GC-bridge.md), 48205816035/J147969325452/art16238460803. The same literal core has finite r/s peak317.22695, fixed-x GC residual5124.04, frame6.06e−4 and zz algebraic defect4.28e−4; first derivative defects stay≤3.09e−10. These are new finite measurements, not interval distance bounds. The old complete Gram proof remains valid. Change the short-core material/depth data and evolve its correction directly; do not rerun the old .45 full shoulder or try to fix actual point defects by interval subdivision alone.
+
+
+## 2026-12-09 — New short-core input changes the actual material, depth and position representation
+
+[Actual new definition](notes/2026-12-09-new-short-core-data-evolves-small-corrections-directly-on-finer-material-and-depth-grids.md): only z≤.02, 131072 concentrated Gauss angles, 8192 material rays, 80 depth intervals and RK4 maximum step .0000625. Integrate the small position/frame deviations directly; save literal new shared jets and price their own 3,932,160 third-jet/GC/frame points. The original .45 evolution and running outer worlds are unchanged. Native metadata-only 48207073345/J147973548987 separately counted the actual ecb7c817 topic tree: 196,619,273B/16,970 files at 01:42:27UTC, below200MB, no scientific evaluations or file-body reads.

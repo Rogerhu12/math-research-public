@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查与退旧step均success，旧48137397255已cancelled，23:42逐step核。每20min真双partial pull，320min约12-09 04:58 UTC结束，**12-09 04:25 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。#63首/末403为12-09 00:17:55，根00:29:59独探恢复、根blob同；真双pull00:17:51/52继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。#63首/末403为12-09 00:17:55，根00:29:59独探恢复、根blob同；真双pull00:17:51/52继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；新metadata原生48207073345/J147973548987于01:42:27UTC核ecb7c817树196619273B/16970文件，<200MB。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
@@ -25,7 +25,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272，art16230161606/shared713ad11e**，4096矩形未决0，Gram<3.158060e−7、局部几何有余。其[真正残差下界](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)48197912919证>2.4440721172228e−10；精化低于此数须先改表示，旧1ppm上证仍真。
 
-[真GC全六喷误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)已证固定x的r/s残差界、入口非扩张交换及skew框架传递，尚需全胞缺陷输入。[新三喷/GC缺陷量](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md)原生**48205816035，trigger b70fca73**只读同shared/Γ，61440点已返：r/s317.227、GC残5124、frame6.06e−4、zz4.28e−4，非小误差桥；旧Gram证仍真。见[实际结果](notes/2026-12-09-the-frozen-one-ppm-core-needs-new-high-order-data-for-the-true-GC-bridge.md)。下一仅z≤.02更密材料/深度＋直接偏差演化，不重原.45全肩。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
+[真GC全六喷误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)已证固定x的r/s残差界、入口非扩张交换及skew框架传递，尚需全胞缺陷输入。[新三喷/GC缺陷量](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md)原生**48205816035，trigger b70fca73**只读同shared/Γ，61440点已返：r/s317.227、GC残5124、frame6.06e−4、zz4.28e−4，非小误差桥；旧Gram证仍真。见[实际结果](notes/2026-12-09-the-frozen-one-ppm-core-needs-new-high-order-data-for-the-true-GC-bridge.md)。[新短芯](computations/20261209-new-direct-deviation-short-core-with-8192-material-rays-and-80-depth-intervals.json)已提交：仅z≤.02，8192材/80深度、步≤.0000625、直接偏差演化，随后3932160点新缺陷；不重原.45全肩。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
 
 ## B global：完整变弯曲腰与全闭指标
 
