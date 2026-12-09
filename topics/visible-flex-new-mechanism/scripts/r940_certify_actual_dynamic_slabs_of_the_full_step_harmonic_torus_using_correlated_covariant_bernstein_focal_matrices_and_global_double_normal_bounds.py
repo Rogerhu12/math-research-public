@@ -58,6 +58,12 @@ void bisect(const Net&p,Net&l,Net&h,int d){
     }
 }
 long long fastpass=0,affpass=0,fvisit=0,fleft=0;
+I norm_upper(V a){
+    // Only the upper norm is needed. A box containing the zero vector is
+    // admissible here, whereas the inherited reciprocal-safe root requires
+    // a strictly positive lower endpoint.
+    I q=length_sq(a);return I(root(I(max(1e-280,q.h))).h);
+}
 bool affine_positive(const Net&p,const array<V,5>&W){
     V U0=midvec(W[0]),V0=midvec(W[1]);double nu=mid(length_sq(U0));
     if(!(nu>0))return false;
@@ -73,18 +79,18 @@ bool affine_positive(const Net&p,const array<V,5>&W){
         return z;
     };
     auto bw=basis(W);V u=midvec(bw[0]),v=midvec(bw[1]),nraw=cross3(u,v);
-    I len=root(length_sq(nraw));if(!(len.l>0))return false;
+    I ls=length_sq(nraw);if(!(ls.l>0))return false;I len=root(ls);
     V n0=scalev(I(1)/len,nraw);
     V raw=cross3(bw[0],bw[1]);
     I proj=dot3(n0,raw);if(proj.l<=0)return false;
-    I sine=root(length_sq(cross3(n0,raw)))/I(proj.l);
+    I sine=norm_upper(cross3(n0,raw))/I(proj.l);
     if(!(sine.h<.8))return false;
     I cc=sq(sine)/(1+root(1-sq(sine)));
     double gu[3],gv[3];I err[3];V h[3];
     for(int k=0;k<3;k++){
         gu[k]=mid(dot3(u,midvec(bw[k+2])));gv[k]=mid(dot3(v,midvec(bw[k+2])));
         h[k]=subv(subv(bw[k+2],scalev(gu[k],bw[0])),scalev(gv[k],bw[1]));
-        err[k]=r*(sine*root(length_sq(cross3(n0,h[k])))+cc*I(mag(dot3(n0,h[k]))));
+        err[k]=r*(sine*norm_upper(cross3(n0,h[k]))+cc*I(mag(dot3(n0,h[k]))));
     }
     I gu0=dot3(u,u),gv0=dot3(v,v),guv=dot3(u,v);
     for(int e=0;e<2;e++)for(int i=0;i<6;i++)for(int j=0;j<6;j++){
@@ -187,10 +193,12 @@ def run(windows=None):
     src=''.join(strings())+NET+MAIN
     Path('dynamic_harmonic.cpp').write_text(src)
     subprocess.run(['g++','-O3','-std=c++17','-ffp-contract=off','-fno-fast-math','dynamic_harmonic.cpp','-o','dynamic_harmonic'],check=True)
-    subprocess.run(['./dynamic_harmonic',str(n),str(d)],check=True)
+    try:
+        subprocess.run(['./dynamic_harmonic',str(n),str(d)],check=True)
+    finally:
+        (o/'world-time-spline-sites.bin').unlink(missing_ok=True)
     rows=np.loadtxt(o/'continuous-new-full-step-slab-counts.txt',dtype=np.int64,ndmin=2)
     if not np.array_equal(rows[:,0],pick):raise ArithmeticError('actual slab receipt mismatch')
-    (o/'world-time-spline-sites.bin').unlink()
     report(o,'directed_full_step_dynamic_slabs_of_the_harmonic_material_torus.json',
            dict(total_intervals=len(ts)-1,windows=pick.tolist(),directed_scale_numerators=lower,
                 counts=rows.sum(0).tolist(),remaining_focal=int(rows[:,5].sum()),remaining_pairs=int(rows[:,-1].sum())))
