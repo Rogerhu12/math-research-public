@@ -1,3 +1,3 @@
-source65
-2026-12-09 09:03:27 UTC
-Astra-ShaPair-053b0974-20261205: perform the existing read-only sparse partial clones and literal pulls of both source repositories; compare all three README pins. Actual-pull deadlines: 2026-12-09 09:25:00 / 09:27:47 UTC. This request is not itself a completed pull.
+source66
+2026-12-09 09:40:18 UTC
+Astra-ShaPair-053b0974-20261205: perform the existing read-only sparse partial clones and literal pulls of both source repositories; compare all three README pins. Actual-pull deadlines: 2026-12-09 10:04:37 / 10:06:24 UTC. This request is not itself a completed pull.

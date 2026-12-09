@@ -1,6 +1,6 @@
-# 本会日志
+# log
 
-- R57.190已推deaa8716/issue7546488905；Gaussian单列与有理平均区分已修。
-- R57.191全partial-M高jet、精确Euler及每大study p的两right函数有限阶和线性上界已审。
-- 继续原Katz全germ比较、全部ordinary范围及q实周期usual桥；k=2跨p仍未证。
-- source65实际09:04:37/09:06:24 UTC、三规则不变；source66拟09:45前请求。
+source66：请求两仓库实际partial clone/pull，完成前不计作pull；三README规则pin照旧。
+191已发布：真实两均值全权插值与逐p有限消失阶，未证无穷p的二阶非零。
+190已发布：固定校准行的薄例外集、原两行及行列式非零；不是Sha例外集。
+192/193/194冻结稿复核中；目标均未完成，继续原usual主部。

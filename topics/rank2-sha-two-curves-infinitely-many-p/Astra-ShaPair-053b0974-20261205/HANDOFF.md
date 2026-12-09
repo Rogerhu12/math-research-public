@@ -54,9 +54,9 @@ min(v_p(A_t)−2h,h)=min(v_p(B_t)−2h,h)=min(v_p(M_d),h)。
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source65 run48266874605/job148174439211真实partial clone/pull成功，root09:06:33全文读，clean，三规则不变。全103题条目另比，101外会H/log不变，九issue只本会新评；母1505/1506异曲线。协调573d9014/issue7546272104。下次actual截止10:04:37/10:06:24 UTC，source66拟09:45前请求。每pull后读规则差异；API head和请求不计pull。
+source65 run48266874605/job148174439211真实partial clone/pull成功，root09:06:33全文读，clean，三规则不变。全103题条目另比，101外会H/log不变，九issue只本会新评；母1505/1506异曲线。协调573d9014/issue7546272104。下次actual截止10:04:37/10:06:24 UTC，source66已请求执行；完成前仍按上述source65实际时间计时。每pull后读规则差异；API head和请求不计pull。
 
 native source65重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
-- api_fallback_checked_commit: 64ef51a6210b2bd1f789f00bc4f8b896d78b191b
-- api_fallback_checked_utc: 2026-12-09 09:28:03 UTC
+- api_fallback_checked_commit: c6217aae604c046650d3f65ab140d09aae5dd094
+- api_fallback_checked_utc: 2026-12-09 09:40:24 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
