@@ -165,3 +165,5 @@
 2026-12-09 17:58:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1549补证：原单theta角与Jacobi双覆盖上的整两位约化。真热方程保留u_{2j}/j!的准确阶乘，给原单槽的固定半权代数函数。首Cartier在原点普遍为零，下一位才是原N_p端点；含补周期log(A/B)的全部p²校正已写成一个整超椭圆微分。整Hermite减法清掉所有移动Jacobi极，保留fixed old、无穷远及除p后不可丢的精确导数边界。完整源稿已逐字收录正式证明。
 
 2026-12-09 17:58:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：全部原普通矩的固定3889维整旧函数迹。两极Kronecker核的完整p^n迹是单位，故每个原有限标签有真整椭圆插值。与原G相乘后trace落在固定3889维旧Riemann–Roch空间，O值准确为原普通矩。完整旧射线上底section严格等于(ρ^n−ρ^{n−1})G，全部旧留数为单位；相反connected处有无条件整系数界和精确logarithm wrap边界，未由section非零偷换O非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 17:58:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：同一单侧类群中的两枚norm理想及真strict行。原点塔ideal与F=Q√−2环类塔ideal均落入同一eωA_{V_n}/pⁿ；后者用h(u_n)/u_n实际解全局norm，所有p位的permutation obstruction按真decomposition角色消去。共同kernel精确为除两ideal轨后的Λ-Hom，原点塔较小norm image仍保留。对唯一已知strict MW线写出两真Frobenius读数，主理想变化只在局部Kummer线上，未据两裸行宣称非零determinant。完整源稿已逐字收录正式证明。
