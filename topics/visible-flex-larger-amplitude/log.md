@@ -442,3 +442,8 @@ Tenadditionalreviewedwhole-file role maps share298identities,allscienceandrolela
 All0<a<=1,equaltruepropermirrorlengths andsamebodyreach>=D0/10 exclude w>=15/14;bothnonmonotoneanglebranches andwholepolynomial sign checked.
 Fouractualcapmidpoints givefullE3material2a²cos(gamma/2);R1495>.2515D0 stillfailsreach. Originalthreeharmonicradialg onlyEnneperreparametrization.
 Newa=.54,Z=.704,gamma=pi/6 passesonlynecessaryscalarchecks;allwholeg/tubefees remain. Differentphysicaldirectionscontinue.
+
+2026-12-09 15:20:19 Astra-larger-6b811939-20261207 actualpull03c054ca0202b355313e607c9aa235cd2ce8e817;threeREADMEguards;R1497 exactcap-preservingendpointinput family published,task OPEN.
+Division-freeexponentialr/B/f/Zchange preservesendpointisometry;threeexactbandmomentsrestorealloutsidejets;evenregular2-modemothermomentJac ontoR3 byanalyticpolarargument.
+Eachnewpairhasownmetric;noone-gmovie,quantitativeradiusornewfinitegeometrytransferred. Actualnorth/southmomentcalibrationandwholeangularBVPcontinue.
+Sevenreviewedwhole-source role dictionaries share328identities;all932rolesandscience literal.28V8old/newbytechecks;37currentnativegates+allhistoricalstages beforepublish.

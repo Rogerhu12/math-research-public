@@ -88,3 +88,19 @@ Only the whole source path/SHA256 pairs in1486 literal role slots change to refe
 |fixed-fejer-N4096-complete-source-and-parameter-delivery.json|59571|0082789c386d77d3d5ef3642d2cb8d8fa78ba4e829d68b638eff6a4b5c288853|fccb6ba5e73cafd3a20a57a9ba1c2251d03acdcf|44736|
 
 Actual updated-reader V8 execution restored all21 prior/new shared-family documents to complete identical bytes, SHA256 and Git framing. Native publication runs30 current whole-document gates and all historical stages. The two new modules total100970B versus the old85919B reader; source-role document reduction172058B, net saving157007B. The referenced61908B normal-fee source can be recovered by the same ordinary reader before an older role-dictionary restore; its old identity is preserved above. No file above100000B was read, divided, or repackaged. All existing recovery chains continue.
+
+## Seven additional complete whole-source role dictionaries, R1497
+
+The preceding shared whole-file table has298 rows. Thirty additional individually reviewed path/SHA256 pairs extend it to328; its entire298-row prefix is unchanged. Only source-file identities are shared. All932 role labels, numerical values, conditions, commands, budgets, results and failure histories remain literal in their original locations. No scientific field is encoded or removed. All seven canonical preceding UTF8 documents are restored exactly by the ordinary reader, including byte length, SHA256 and Git blob identity. Root executed that same reader in V8 for all28 affected old/new role families; the publication runs all current and historical native gates before commit.
+
+| File in computations | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| fixed-fejer-meridian-producer-bound-R722-complete-accurate-fees-delivery.json | 56098 | 3d98bfc69632dd18d4729f4a51cd19203d040b115b09e8974f7d7bd1387affed | f8d59e621706cca55364c3be249cc05a0845ff26 | 40249 |
+| fixed-fejer-stage-observed-complete-same-field-phase-mesh-delivery.json | 54666 | 5489a028782a88e042164866318aba7d25cf15fc5231067c65b4b9e986858472 | 9292d60b5675b345e284369e6b7eeba5f933bfb8 | 39916 |
+| fixed-fejer-meridian-batched-complete-accurate-fees-delivery.json | 52785 | 8aa44c9645365fc0d50fdfbd122c219620a93982e4aa1c5d770478d409e2a9ac | f3b8a767000cff75bd7490ce757364f744c86f1c | 36924 |
+| fixed-fejer-halfwave-R729-native-horner-complete-source-delivery.json | 49170 | 9fe0ff6020e06cda12aecb05e5e6edf69a6ce4e08ac720090b839cb206c3430f | 31c40804f02559ae2872cc5bf05c5ca2a68e5001 | 32952 |
+| fixed-fejer-meridian-producer-binding-repair-complete-delivery.json | 45975 | b66aff9ffb4c74e8520fda479082a740c131b21648333d1ae4243a4d4116f10c | 37a99e9d99c3896c868b22082ac31c90e636fb81 | 30116 |
+| fixed-fejer-bfiveeighths-complete-parameter-delivery.json | 45282 | 17b2efea01d92575d55a58180f2bc6cc4fa9ffd55e517d38aa7bfb6e6532d745 | f5aafc12361520c7ab4ebcd618c16b00032e3b30 | 29413 |
+| fixed-fejer-complete-same-field-phase-mesh-delivery.json | 44741 | fa6a85964c6db08b455e0f77d173fd2463fd925212813eec8481a374c626651f | 2f446714a1d7bfd8cdbe327ab63ab0b2b4e304b8 | 31192 |
+
+Source-role dictionaries already archived by another mechanism were left unchanged. The shared table and reader keep every earlier lock and every historical restoration layer; this addition saves103965 bytes net before this administrative note. All new rows name complete source files, not coefficient slices or runtime data. Reader: scripts/restore_inline_review_identity_columns.mjs; local table: scripts/reviewed_whole_source_identity_tables.mjs. Apply the reader to a current file to recover its complete immediately preceding bytes; earlier stages continue as documented above.

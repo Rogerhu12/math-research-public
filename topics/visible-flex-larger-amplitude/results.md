@@ -93,3 +93,7 @@
 ## R1496 — strict reach and equal-meridian obstruction
 
 [Full proof and exact integer checks](results/R1496-reach-and-equal-mirror-meridians-for-enneper-caps.md): closed reflection geometry with two equal proper meridians,reach>=D0/10 and0<a<=1 forcesa²/(D0/10)<15/14. Exact polynomial sign handles allcapradii inthisclass. Fourmaterialmidpoints strengthenR1495 motion to>.2515D0 without repairingreach. The original three-harmonic radialmetric ansatz permits onlyEnneperreparametrization;otherangular/boundaryinputs remainopen.
+
+## R1497 — cap-preserving endpoint inputs with genuine meridian freedom
+
+[Exact exponential transform and three-moment proof](results/R1497-cap-preserving-infinite-dimensional-polarized-endpoint-inputs.md): simultaneousr,B,f,Z changespreserveexactendpointisometrywithoutdivisionatP/Bzeros. Threebandmomentsrestorebothhardcollars;theirderivativeisrigorouslyontoR3 foranevenanalyticregular2-modemother. A localinfinite-dimensionalfamilyexists,withanewmetricforeachpair. Same-gfinite movie,quantitativeradiusandnewfinitegeometryareunpaid.
