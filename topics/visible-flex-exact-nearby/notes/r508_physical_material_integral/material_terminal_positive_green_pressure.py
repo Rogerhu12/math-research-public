@@ -69,7 +69,7 @@ def endpoint(v,l2,side):
             np.max(v[1:]/(1.01**np.arange(1,355)*n*(n-1.003))))
     return val*PAY
 
-def inputs(root):
+def inputs(root,extra=None):
     cover=np.load(first(root,'physical-material-jet-cover.npz'),allow_pickle=False)
     geom=json.loads(gzip.decompress(first(root,'full-material-coefficient-budgets.json.gz').read_bytes()))
     nodes=np.array(geom['nodes']);rows=geom['rows']
@@ -81,6 +81,7 @@ def inputs(root):
         if not np.array_equal(f['nodes'],nodes):raise ValueError('different trial clock')
         trial=f['l2']
     formed=np.full((4119,8),np.inf);formed[cover['indices']]=cover['physical'][:,0,:]
+    if extra is not None:extra(formed,nodes)
     ids=np.flatnonzero((formed.max(axis=1)>=.001)&np.isfinite(formed[:,0]))
     ids=np.array([i for i in ids if nodes[i+1]<=2.4 or nodes[-1]-nodes[i]<=2.4],dtype=int)
     h=np.diff(nodes);fallback,mean,edges=unconditioned_traces(nodes)
@@ -170,7 +171,7 @@ def local_rows(nodes,rows,ids,energy,mean,hull,lower):
             supE=(LAMBDA*cs[1,1]+SQ*residual[1])*PAY)
     return out
 
-def pressure(nodes,local,i,l,r,edges,previous):
+def pressure(nodes,local,i,l,r,edges,previous,additional=None):
     # The temporal test is the genuine Dirichlet Green function, including
     # G_0(t,s)=min(t,s)(L-max(t,s))/L. Its pressure derivative is read
     # after cancelling the delta term in d_t d_s G = delta - K.
@@ -189,6 +190,9 @@ def pressure(nodes,local,i,l,r,edges,previous):
         dl=np.r_[1/L,n*np.exp(-n*ta)*(1+np.exp(-2*n*(L-tb)))/den]*PAY
         dr=np.r_[1/L,n*np.exp(-n*(L-tb))*(1+np.exp(-2*n*ta))/den]*PAY
         base=np.array([a*(endpoint(dl*J**k,edges[l,0],ls)+endpoint(dr*J**k,edges[r,0],rs)) for k in (0,1)])
+        if additional is not None:
+            for k in (0,1):
+                base[k]+=a*(endpoint(dl*J**k,additional[l],None)+endpoint(dr*J**k,additional[r],None))
         plain=np.zeros(2);split=np.zeros(2)
         for j,(sl,sr,h) in enumerate(zip(left,right,widths),start=l):
             v=local[j];hh=np.sqrt(h)*PAY
@@ -199,6 +203,8 @@ def pressure(nodes,local,i,l,r,edges,previous):
             rr1=da*v['E1']+v['ap']*v['E0']+hh*(v['e']*v['H2']+v['ep']*v['H1'])
             sa=v['e']*v['E0']+hh*dd*v['H1']
             sa1=v['e']*v['E1']+v['ep']*v['E0']+hh*(dd*v['H2']+v['dp']*v['H1'])
+            rr+=hh*v.get('extraP',0.);rr1+=hh*N*v.get('extraP',0.)
+            sa+=hh*v.get('extraA',0.);sa1+=hh*N*v.get('extraA',0.)
             # Across each source quarter-cell, use an upper rectangular
             # enclosure only on the kernel square. The physical source/field
             # energy is counted once over the full original cell.
