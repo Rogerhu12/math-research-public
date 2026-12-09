@@ -505,3 +505,8 @@
 ## 第150补篇
 
 [150：在真正148原普通线中逐项构造6个moment，精度T³/T²/T，全部权只需p²层。统一Γ逆作用与正Up作用，保真实u=barπ[barπ]；每p同一个48(p+1)维scalar Manin矩阵逐次重建h0/h1/h2，缺陷、Fermat商/carry、plus、Up及C0归一全显式。存在来自原线，唯一性来自scalar α plus恰一维，归一杀核；故两完整原M₂ modp由同一系统精确给出，219保1/2。另给degree≤26的广义α投影。四p数值仅审核，尚未排无界p上两原坐标同时零，也不排modp零但Qp非零。](results/R57-one-hundred-fiftieth-supplement-one-finite-modular-symbol-system-for-both-original-quadratic-coefficients.md)
+
+
+## 第151补篇
+
+[151：96(q+1)全部primitive有号整数三元点与(norm-q代表,96旧向量)一一对应；真色成为固定w=Σ(2/n_i)(2/n_j)。整个source S=H²与完整Lang T=red(V)^96给原差的96N次方，平方为146的Dq³。真实r切片为Q(√−219)的normθ=AB、A+2B=219q，分歧共享素理想唯一分配；固定加法余类theta状态保非单位与两生成元，整个J(B)为单腿原log的精确卷积系数。仍缺source/target完整联合比较及无穷研究p非零。](results/R57-one-hundred-fifty-first-supplement-the-complete-primitive-shell-and-the-original-binary-theta-convolution.md)

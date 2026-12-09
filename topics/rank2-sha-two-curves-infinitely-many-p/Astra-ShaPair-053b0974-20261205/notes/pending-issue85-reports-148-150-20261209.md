@@ -1,6 +1,10 @@
 # Reports retained during the issue-comment rate limit
 
-The 01:46 and 01:56 UTC attempts returned GitHub secondary content-creation limits. The reports through R147 were already posted successfully. These reports are still to be sent, with the actual publication commits.
+## Successful delivery
+
+The retained report was successfully posted with the combined R148–R150 report in issue85 comment [7538000010](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7538000010). The R150 publication is 657c143a8df2009317c9e8ae4e9875dd85305af7. Earlier descriptions of a pending report below are the historical rate-limit record, not the current status.
+
+The 01:46 and 01:56 UTC attempts returned GitHub secondary content-creation limits. The reports through R147 were already posted successfully. They were later sent successfully as recorded above.
 
 ## R148
 
@@ -20,4 +24,4 @@ R149 commit a143f4515dd4d9fa134dd8249219b4e5919878fd：完整原source/target同
 
 150：在真正148原普通线中逐项构造6个moment，精度T³/T²/T，全部权只需p²层。统一Γ逆作用与正Up作用，保真实u=barπ[barπ]；每p同一个48(p+1)维scalar Manin矩阵逐次重建h0/h1/h2，缺陷、Fermat商/carry、plus、Up及C0归一全显式。存在来自原线，唯一性来自scalar α plus恰一维，归一杀核；故两完整原M₂ modp由同一系统精确给出，219保1/2。另给degree≤26的广义α投影。四p数值仅审核，尚未排无界p上两原坐标同时零，也不排modp零但Qp非零。
 
-This R150 report belongs to the commit containing this file; use that published commit when posting. These are retained reports, not successful issue comments.
+This R150 report belongs to the commit containing this file; use that published commit when posting. These retained drafts have now been delivered in comment7538000010.

@@ -1,6 +1,6 @@
 # 工作日志
 
-- R150完成同一48(p+1)维scalar矩阵的三个精确层，读两完整原M₂ modp；6个moment、ordinary root、Fermat商和carry全保。
-- 全文审核Γ逆/Up正作用、relative边界与实际归一；final script四例由子代理跑，root独立13/29全系统rank及两原行一致。
-- source55两库actual pull为01:55:59/01:58:00 UTC，三README不变；下次须02:55:59/02:58:00前。
-- 148–150 issue报告因secondary限流保稿待退避；继续原联合交余边界与两真quadratic输出的无穷非零，两个原目标未完成。
+- R151已付整个primitive ternary shell、原固定dyadic插入、完整Lang项及二元范数分拆；非单位theta状态全保，原两个目标未完成。
+- Pollack–Rubin与Castella原文范围已记：actual signed阶2足够，leading公式中的Sha有限是假设；继续完整原theta比较与两真实quadratic非零。
+- source55 actual pulls 01:55:59/01:58:00 UTC，三README不变；source56须02:55:59/02:58:00前完成。
+- R148–150已合并报issue85 comment7538000010；151随提交单独报告；root仅本会小文本，保持fresh-parent own-H lease。

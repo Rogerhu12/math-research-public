@@ -34,6 +34,9 @@ R147进一步付清同一完整P±域上的两原Miller值（均为无碰撞普�
 
 R149把完整source/target置于同一固定old二次标对的真四元数像、同一个n·n=219q²整数壳，保全部mod8色与逐行Lang号；每个非q良位linear因子的估值是同标对交换深度。去根式后的同一lift为H_q∈Q×和V_q∈K范数1的联合值，固定phase已精确付清；仍须控制其单𝔮约化。若强求这个lift在所有共轭非q位一起成为固定S-unit，则惯素/分素的和差会强迫两部分各自如此；那是更强条件，不是146或原单𝔮比较所要求的条件。继续联合交余边界或单边转置，不把‘已用同一旗读取’当净消项。
 
+
+R151把149的轨扩大为全部96(q+1) primitive整数三元点，真色成为固定dyadic插入，整个Lang目标保在同一shell。source的每个线性切片有精确Q(√−219)二元范数分拆，完整J(B)进入固定有限加法余类theta的一个卷积系数，非单位和两生成元全保；无p损的整群环读取不等于该系数非零。继续把完整target在同一norm分拆与同一权重尺度上比较；尚无146所需固定phase或原全阶增长。
+
 ## 两条原Mellin级数不能同时落入四阶零
 
 令 $\mathscr F_{d,p}(T)$ 为同一Igusa参数、通常局部条件下的原unit Mellin级数。它们无条件在 $T^2$ 内；若两个通常主部均无限，则两个级数在 $T^4$ 内。需要在无穷多个不同ordinary $p$ 上排除这两个实际四阶条件同时成立，或另给等价原非零输入。第一目标已可由至少一个完整二阶系数在 $\mathbf Q_p$ 中非零得到，允许任意有限正估值；取得模 $p$ 单位是较强的充分入口。
@@ -53,6 +56,10 @@ R140已给真实[π]的规范自反商、两个旧轨相反的Hermite乘数，�
 R148已用真正d=1完整级数建立共同整单位分母，两个原比严格落在同一全ordinary同调Λ线；它们是固定闭cusp cycles C137和C876在真基C0下的坐标（第二条保因子2）。所以可直接研究这两个确切固定路径的T²坐标。full Hecke Λ-rank one并不把cusp integrals变成有限固定Hecke trace多项式，尚未排两坐标同时T⁴。两个quarter-weight原值虽已严格在K且非零，完整变分母与高阶极点仍使其p估值可≥4；固定数域及复Euler-product近1不提供所需估值上界。
 
 R150已付完整原T²的有限scalar读取：同一个48(p+1)维Manin矩阵经三个精确inhomogeneous层给两个坐标，真Fermat商与carry项都在；6-moment/degree≤26 α投影没有丢低块。还需证明这两个具体输出对无穷不同p不同时为零，或在双modp零时用首目标较弱的Qp非零入口。矩阵、输入数、真实对数和carry随p变化；有限维/可算性不等于固定数域上的有限Frobenius判据，四数值例不作无穷供给。
+
+## 超奇异素数的另一准确入口
+
+Pollack–Rubin Th7.3与Lemma8.3使某个原signed特征级数的实际T阶恰2足以推出通常完整Sha[p∞]有限。仍须对无穷不同inert p证明这一精确阶，或直接usual Selmer corank=2。Castella arXiv2502.19618v2的leading-vector等式已假设Sha有限和strict regulator非零，不能从该等式反推其假设；strict秩1核是p进线，非单个有理点。详[本轮原文范围](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。
 
 ## 同一真实Padé子式的净乘积公式预算
 
