@@ -1,0 +1,151 @@
+name: Solve for three regular Cartesian second form entries and a free entire radial disk metric
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/solve_the_full_regular_cartesian_shape_and_free_conformal_warp_on_the_actual_gamma20_disk.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  step:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 290
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_new_broader_2048_shoulder_by_one_regular_pole_position_and_one_free_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_rebuild_the_failed_roof_as_a_physically_flat_star_disk_while_preserving_the_actual_complete_shoulder_boundary_and_releasing_the_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_one_complete_clamped_cap_and_its_free_radial_tensor_in_all_three_world_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_new_shoulder_cap_boundary_value_problem_in_world_positions_and_one_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_eleven_step_cap_with_local_curvature_jets_and_the_two_complete_symmetric_meridian_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_both_complete_symmetry_meridians_of_the_new_cap_as_equal_length_curves_with_curvature_and_diameter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_two_physical_equal_length_axis_profiles_over_the_entire_current_shoulder_cap_and_reprice_its_free_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_twenty_five_step_cap_between_nodes_and_exchange_the_genuine_extreme_focal_sites.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_intergrid_curvature_failures_of_the_actual_twenty_five_step_cap_by_extremum_exchange_and_full_world_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_common_length_curvature_limited_shoulder_meridians_by_exact_unit_tangent_arcs_and_positive_duration_programs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_full_cap_positions_from_curvature_limited_meridian_pose_programs_and_check_all_three_gram_entries_and_rolling_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_combine_the_saved_37th_world_and_the_actual_common_arclength_axis_positions_as_one_clamped_cap_with_all_six_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_combined_cap_position_and_recover_the_true_world_curvature_and_common_radial_metric_together.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_two_positive_cumulative_cap_coordinates_with_exact_periods_fixed_boundary_neighborhoods_and_all_inverse_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_apply_the_two_positive_material_clocks_to_the_actual_combined_cap_and_price_its_full_radial_metric_and_world_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_gaussian_curvature_of_a_free_radial_cap_metric_in_true_meridian_length_and_price_its_physical_schur_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_choose_an_intrinsically_curvature_feasible_metric_on_the_true_reclocked_shoulder_cap_and_replay_its_two_spectral_branches.py
+            /topics/visible-flex-new-mechanism/scripts/r940_control_both_full_gram_eigenvalues_of_the_reclocked_cap_by_exact_finite_world_tangent_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r940_update_the_real_joined_cap_world_against_its_fixed_curvature_limited_metric_with_both_spectral_and_rolling_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_define_a_single_piecewise_biquintic_world_cap_with_periodic_angular_jets_and_its_exact_hard_and_planar_edges.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_focal_matrices_and_position_radius_of_the_single_complete_biquintic_cap_with_exact_fourier_edge_remainders.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_both_signed_rolling_centres_on_every_distant_pair_of_the_canonical_soft_cap_and_its_reflection.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_embedding_and_all_interior_first_contact_chords_of_the_exact_soft_cap_before_pricing_its_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_every_possible_boundary_contact_on_the_embedded_canonical_cap_with_the_signed_two_jet_triangle_integrals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_only_the_retained_canonical_cap_boxes_using_signed_fourier_hermite_differences_and_true_focal_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_certified_half_amplitude_genuine_soft_cap_including_its_actual_flat_pole_and_reprice_all_three_gram_entries.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_full_broader_cap_by_boundary_clamped_cartesian_disk_polynomials_and_match_its_first_three_boundary_fluxes_and_whole_radial_gram.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_both_paths_of_the_intrinsic_killing_clock_on_the_actual_polynomial_gamma20_cap_and_follow_its_physical_world_gradient.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_complete_killing_cap_with_a_regular_cartesian_material_disk_and_independent_clamped_radial_metric_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_each_nearly_coincident_material_pair_by_two_integrated_true_jets_and_continue_the_saved_regular_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_a_true_six_jet_ray_on_every_canonical_material_cell_and_repair_the_actual_twenty_seventh_cap_before_further_metric_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compose_two_boundary_clamped_monotone_disk_shears_with_the_actual_registered_gamma20_cap_and_its_world_and_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_physical_fortieth_cap_with_a_complete_cartesian_quintic_position_field_two_more_positive_shears_and_exchanged_tensor_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_project_exact_target_gram_frames_onto_clamped_cartesian_quintic_positions_of_the_actual_nonplanar_gamma20_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_full_gamma20_cap_to_its_unfiltered_harmonic_area_moments_and_registered_metric_with_two_physical_dirichlet_adjoint_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_and_differentiate_its_area_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_update_the_complete_quintic_gamma20_cap_using_its_extremal_intrinsic_boundary_energies_and_the_full_registered_gram_together.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_current_registered_disk_with_covariant_local_world_and_coordinate_responses_at_its_actual_spectral_and_focal_feet.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_embedding_and_first_double_normal_contacts_in_the_remaining_world_of_the_genuine_closed_gamma20_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_world_and_local_focal_repairs_of_the_eight_step_harmonic_cap_on_all_its_true_material_rectangles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_five_world_step_harmonic_cap_at_the_independent_focal_stations_before_releasing_its_whole_gram_again.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_real_three_gram_of_the_whole_closed_gamma20_cap_using_both_periodic_disk_dirichlet_coordinates_and_real_world_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_true_gamma20_shoulder_with_its_exact_waist_replacement_and_collect_all_mixed_contact_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_exact_gamma20_arclength_waist_minus_its_frozen_fourier_curve_through_two_angular_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_exact_gamma20_product_waist_to_the_canonical_cap_through_one_complete_frozen_two_jet_negative_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_new_exact_waist_with_an_arclength_smooth_curvature_transition.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_retained_positive_cap_boundary_feet_with_signed_fourier_two_jets_and_stable_normal_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_regular_cartesian_codazzi_gauss_system_with_a_free_radial_conformal_metric_and_the_actual_full_spatial_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_polar_codazzi_boundary_moments_and_reconstruct_the_radial_disk_from_the_actual_corrected_spatial_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r940_trace_the_complete_corrected_rim_orthogonal_geodesics_and_their_covariant_world_shape_response_on_the_actual_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_frozen_gamma20_boundary_jet_by_exact_arclength_and_gauss_codazzi_compatible_circle_data.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_every_increment_of_the_two_gamma20_material_shears_on_all_cartesian_knot_spans_by_linear_bernstein_rows.py
+            /topics/visible-flex-new-mechanism/params/solve_the_full_regular_cartesian_shape_and_free_conformal_warp_on_the_actual_gamma20_disk.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m py_compile scripts/r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world.py scripts/r940_replace_the_frozen_gamma20_boundary_jet_by_exact_arclength_and_gauss_codazzi_compatible_circle_data.py scripts/r940_bound_every_increment_of_the_two_gamma20_material_shears_on_all_cartesian_knot_spans_by_linear_bernstein_rows.py
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48304160070'
+          name: exact-boundary-biquintic-cap-and-directed-soft-focal-matrices
+          path: topics/visible-flex-new-mechanism/canonical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48316132272'
+          name: actual-complete-gamma20-shoulder-and-canonical-soft-cap
+          path: topics/visible-flex-new-mechanism/sleeve
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48343929665'
+          name: genuine-two-shear-native-material-and-physical-cap
+          path: topics/visible-flex-new-mechanism/forty
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48346064075'
+          name: complete-fortieth-cap-with-new-quintic-world-and-four-shears
+          path: topics/visible-flex-new-mechanism/actual-quintic
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48349407988'
+          name: genuine-fixed-rim-boundary-energy-and-the-complete-quintic-physical-cap
+          path: topics/visible-flex-new-mechanism/new-boundary-parent
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48352936532'
+          name: actual-gamma20-cap-with-full-area-moment-and-physical-adjoint-response
+          path: topics/visible-flex-new-mechanism/actual-moment
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48355993188'
+          name: complete-actual-integrable-stiefel-cap-with-full-registered-gram
+          path: topics/visible-flex-new-mechanism/actual-stiefel
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48365132421'
+          name: corrected-gamma20-circle-noncharacteristic-data
+          path: topics/visible-flex-new-mechanism/directed-circle
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48368042985'
+          name: actual-corrected-rim-full-cap-with-new-spatial-columns-and-knot-span-material
+          path: topics/visible-flex-new-mechanism/actual-optimized
+      - run: python -m py_compile scripts/r940_trace_the_complete_corrected_rim_orthogonal_geodesics_and_their_covariant_world_shape_response_on_the_actual_cap.py
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48383325024'
+          name: actual-complete-codazzi-response-and-radial-world
+          path: topics/visible-flex-new-mechanism/polar-shape
+      - run: python -m py_compile scripts/r940_solve_the_complete_regular_cartesian_codazzi_gauss_system_with_a_free_radial_conformal_metric_and_the_actual_full_spatial_rim.py
+      - run: python scripts/r940_solve_the_complete_regular_cartesian_codazzi_gauss_system_with_a_free_radial_conformal_metric_and_the_actual_full_spatial_rim.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-full-cartesian-codazzi-world-and-free-radial-metric
+          path: topics/visible-flex-new-mechanism/free-warp-and-three-cartesian-regular-shape-fields-on-the-complete-real-gamma20-disk.*
