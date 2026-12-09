@@ -1,0 +1,45 @@
+{
+  "reference_source_blob": "f18d0d005e375490bf1d16809b191d80a9dacf5e",
+  "physical_profile_source_blob": "1bdf5c06339d2cd7f0ab1c32f9aafcda11b9cbb0",
+  "construction_levels": [
+    {
+      "K": 3,
+      "N": 24
+    },
+    {
+      "K": 5,
+      "N": 36
+    },
+    {
+      "K": 7,
+      "N": 48
+    }
+  ],
+  "frozen_material_levels": [
+    {
+      "K": 9,
+      "N": 64
+    },
+    {
+      "K": 12,
+      "N": 80
+    }
+  ],
+  "q_values": [
+    0,
+    0.003,
+    0.01,
+    0.03,
+    0.06,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.45,
+    0.6,
+    0.9,
+    1.3
+  ],
+  "nonlinear_tolerance": 3e-9,
+  "max_newton_steps": 24
+}
