@@ -1,5 +1,5 @@
 {
-  "entry": "full_harmonic_shape_response.py",
+  "entry": "dense_genuine_contacts.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -543,11 +543,11 @@
     ],
     "nonlinear_intrinsic.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_same_actual_nonlinear_torus_world_steps_with_a_complete_intrinsically_verified_positive_curvature_budget_and_target_chart.py",
-      "dec0df877fd8167556287a72a46a21fbd17a6352"
+      "fc069f04ac7ccb657c862c481f2b509c96bd6ceb"
     ],
     "nonlinear_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_local_cartesian_torus_motion_against_its_whole_positive_spatial_tensor_and_all_time_harmonic_density.py",
-      "4cbd820b87b8441940c96b4ec2f8750065e16612"
+      "b0df9953813deee6584375b4d8b5b7d0dba53361"
     ],
     "global_character_center.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_align_all_physical_torus_phases_to_one_complex_harmonic_area_center_with_one_continuous_translation_path.py",
@@ -561,40 +561,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
       "443b5d77c01732f455e0f939c7843042ab5618de"
     ],
-    "missing_held_rows.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_every_held_torus_time_in_the_full_forward_atlas_and_add_the_missing_material_spectrum_rows_to_the_true_world_and_shared_period_equations.py",
-      "75b93bddb2dfd1b8b82ca5b1ef17ae0b4c6b73f1"
+    "dense_genuine_contacts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_find_actual_focal_and_tangent_ball_contact_witnesses_on_the_complete_explicit_time_interpolated_torus_after_the_intrinsic_target_world_step.py",
+      "de179c9770505f6d7d4bbbcd9f7d85c7b4ba56fc"
     ],
     "explicit_forward_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_entire_local_torus_family_from_retained_forward_world_coefficients_and_the_registered_periodic_material_map.py",
-      "0ea525fd7b6f08031d4b03cb1fb788e567d81186"
-    ],
-    "common_invariant_step.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_three_common_intrinsic_torus_invariants_and_the_true_initial_diameter_with_separate_local_shape_step_lengths_at_all_actual_times.py",
-      "afadd9bf1946b4f3a4755476969cd5cbe0413a33"
-    ],
-    "positive_wave_first.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pay_the_physical_harmonic_distribution_defect_directly_inside_the_true_two_sided_metric_cones_and_the_open_common_period_window.py",
-      "e6c88e21194b7d33ed64229b982d0b8f5bae2b34"
-    ],
-    "complete_density_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_co_design_the_whole_common_conformal_density_with_true_time_local_world_directions_at_every_recovered_curvature_and_metric_contact.py",
-      "51563a28ed81f2d447ce7ee485601e67c1370ea8"
-    ],
-    "full_harmonic_shape_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_measure_the_complete_harmonic_area_response_of_all_119_actual_shape_fields_to_the_intrinsic_comparison_measure_on_the_returned_torus.py",
-      "1e0eea936f85d8eb3d802c9cc932329131c5c7a8"
-    ],
-    "common_invariant_physical_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_transport_three_new_shared_period_and_area_variations_into_all_actual_harmonic_characters_of_the_corrected_local_torus_world.py",
-      "9064965721028eefcdfa508c76bac2f867501317"
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_explicit_torus_family_from_the_specific_released_physical_control_set_and_its_actual_returned_frames.py",
+      "50d25b026dfd4b4d0eafa5bbd2a312a139f64d7d"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Measure each of the forty actual harmonic moments for each physical direction at all 93 times using forward Poisson variations",
+  "subject": "Examine the newly accepted time-local physical and common invariant torus on dense raw geometry with its correct returned field",
   "additional_previous": [
     [
       16179384245,
@@ -681,28 +661,12 @@
       "cf86e1edc219644ccc9ac46fa4ab28b40ffb111c2abbb270f4a6e866ee217444"
     ],
     [
-      16231707019,
-      "59024ae8b11d17d2a6c931202fd3ba42f2398ff3af06c8174ebb5bd667b994c1"
+      16230663977,
+      "d980f711d258c8a4e06e217dffcc5ca094222915c79cbe0f049b72e651602380"
     ],
     [
-      16231717886,
-      "eba41b5e3009956143a59f4ed87eb2f3f345aa9fb0e0a7a726e05d4858afbcfc"
-    ],
-    [
-      16230642246,
-      "0d2e4998a442469e1f65e7daf0cebac689fa803621635753c8f637a12fe5868c"
-    ],
-    [
-      16232066811,
-      "55f1d53fe6d111d317e7711d2b89dd82cc93717731fe7084cc508162f69c70ca"
-    ],
-    [
-      16233540073,
-      "175f4df435b5ea80d96ba9a9ee5db7eb413771803a13d8c7eee14722625f48b6"
-    ],
-    [
-      16233716463,
-      "046b190e17b15a32b046f9e7536edc54814d48f2c036989a8f70e41e8a510ae6"
+      16232851337,
+      "13c0675ce31549507559086ad1bc1fa1e6f1e6acb7736ac40c3bc4f58b3c7b5a"
     ]
   ],
   "restore_members": [
@@ -791,17 +755,8 @@
     "rigorous-full-rigid-group-marked-amplitude-on-the-actual-corrected-torus-endpoints.json",
     "forward-coordinates-and-all-composed-physical-endpoint-fields-0.npz",
     "forward-coordinates-and-all-composed-physical-endpoint-fields-1.npz",
+    "common-period-and-area-released-time-local-shape-direction.npz",
     "complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz",
-    "all-nonlinear-local-cartesian-world-steps-with-one-spatial-tensor-and-a-shared-harmonic-measure.json",
-    "actual-complete-local-torus-world-step-0.npz",
-    "actual-complete-local-torus-world-step-1.npz",
-    "actual-complete-local-torus-world-step-2.npz",
-    "actual-complete-local-torus-world-step-3.npz",
-    "actual-complete-local-torus-world-step-4.npz",
-    "extra-real-held-time-and-material-whitened-torus-metric-rows.npz",
-    "uniform-open-three-common-invariant-window-and-free-initial-diameter.json",
-    "new-three-shared-harmonic-period-and-area-responses.npz",
-    "missing-true-held-torus-focal-and-oriented-contact-rows.npz",
-    "common-period-and-area-released-time-local-shape-direction.npz"
+    "all-nonlinear-local-cartesian-world-steps-with-one-spatial-tensor-and-a-shared-harmonic-measure.json"
   ]
 }
