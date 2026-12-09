@@ -1,0 +1,164 @@
+name: Pair the two material waves with the three original physical parameter columns
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-negative-parameter-actions.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+jobs:
+  inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Verify the current checkout and both rule texts
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/common
+      - name: Verify the original low and high frozen curvature banks and full geometry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          mkdir -p "$t/model/borders"
+          test "$(sha256sum "$t/common/common.zip" | cut -d' ' -f1)" = e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7
+          unzip -p "$t/common/common.zip" common.tar | tar -xf - -C "$t/model" --wildcards --no-anchored 'rows.bin' 'ritz-clock.json' 'directional-head.json' 'spline-low-border-*-47937527657/*.bin' 'spline-high-border-0-47937527657/*.bin' 'spline-border-*-47935367082/*.bin'
+          mv "$t/model/spline" "$t/model/high" "$t/model/borders/"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16170227061/zip" > "$t/tape.zip"
+          unzip -q "$t/tape.zip" -d "$t/physical"
+          cp "$(find "$t/physical" -name negative-gauss-time-budgets.npz -print -quit)" "$t/model/"
+          python "$PHYS/r623_wave_parameter_actions.py" prepare "$t/model" "$t/model/negative-gauss-time-budgets.npz" "$t/model"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-parameter-bundle-${{ github.run_id }}
+          path: ${{ runner.temp }}/model
+          retention-days: 7
+          if-no-files-found: error
+  wave:
+    needs: inputs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        direction: [sn,ns]
+        piece: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Verify the current checkout and both rule texts
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: original-parameter-bundle-${{ github.run_id }}
+          path: ${{ runner.temp }}/model
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          github-token: ${{ github.token }}
+          name: cap-wave-ck-${{ matrix.direction }}-3930-48177949606-1
+          path: ${{ runner.temp }}/check
+      - name: Pair all three physical parameter rows on the literal native P7 intervals
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIECE: ${{ matrix.piece }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python - "$t/check/checkpoint.json" "$PIECE" > "$t/packets" <<'PY'
+          import json,sys
+          q=json.load(open(sys.argv[1]));i=int(sys.argv[2]);lo=3930*i//8;hi=3930*(i+1)//8
+          parts=[x for x in q['ledger'] if lo<=x['first']<x['end']<=hi]
+          assert parts[0]['first']==lo and parts[-1]['end']==hi
+          for d in parts:print(d['artifact']['id'])
+          PY
+          while read -r id; do
+            rm -rf "$t/packet"; mkdir "$t/packet"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$t/wave.zip"
+            unzip -q "$t/wave.zip" -d "$t/packet"; rm "$t/wave.zip"
+            python "$PHYS/r623_wave_parameter_actions.py" packet "$t/model" "$t/packet" "$t/check" "$t/model" "$t/model/negative-gauss-time-budgets.npz" "$t/out"
+          done < "$t/packets"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-parameter-packets-${{ matrix.direction }}-${{ matrix.piece }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
+
+
+  total:
+    needs: wave
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Verify the current checkout and both rule texts
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: original-parameter-packets-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/packets
+      - run: python "$PHYS/r623_wave_parameter_actions.py" join "$RUNNER_TEMP/packets" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-true-negative-parameter-actions-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
