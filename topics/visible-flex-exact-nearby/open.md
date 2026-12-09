@@ -12,13 +12,13 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 
 [实测复Jost](notes/2026-12-08-e68bc6c3-R617-measured-complex-jost-bands.md)四新mask各有有限幅值/高逆94546/13.387163、95143/9.833352、95556/8.694200、93965/38.618949。任一条都须验证其实际有限矩及全高反馈，不能只报有限名单或混用不同mask。
 
-[R629完整解析父界](results/R629-the-complete-analytic-regular-parent-and-its-returning-history-buffer.md)已在真两足宽a=.00028证明每个固定时间符号的完整regular父界<2500000，含两角符号、相异足和mean；接R627于L27500、J131072，含两原Γ的全部返回历史缓冲<.000010095093。它不覆盖相反时间符号耦合和独立pure三径导，亦不替代有限矩或polar/phase边框。完整双时间物理传播的另一条缓冲正在核算。R614正域coercivity、R616完整真帽、完整受迫三域和所有原内角已成，不重证。材料355与光学355坐标不同，causal Volterra逆/height Gram不能代边值逆。
+[R629完整解析父界](results/R629-the-complete-analytic-regular-parent-and-its-returning-history-buffer.md)已在真两足宽a=.00028证明每个固定时间符号的完整regular父界<2500000，含两角符号、相异足和mean；接R627于L27500、J131072，含两原Γ的全部返回历史缓冲<.000010095093。它不覆盖相反时间符号耦合和独立pure三径导，亦不替代有限矩或polar/phase边框。[R630完整双时间物理波](results/R630-a-two-temporal-buffer-for-the-complete-physical-negative-wave.md)现已对真未shear U（含所有U3）闭P≥1024、J600000/700000的两W半权/Γ全返回误<6e−6/1.31e−17；前30/36/42个实际材料有序项的额外误<1.694e−7/2.812e−12/1.8e−17。各项仍为全P空间算子，完整有限积分/矩及其两polar反馈继续待证。R614正域coercivity、R616完整真帽、完整受迫三域和所有原内角已成，不重证。材料355与光学355坐标不同，causal Volterra逆/height Gram不能代边值逆。
 
-## 2. 实际八jet已成；新的全Cauchy回落与uniform邻域尚开
+## 2. 实际闭面与八jet已成；raw方向差与uniform邻域尚开
 
 [全原角force](notes/2026-12-08-e68bc6c3-R607-complete-angular-force-measurement.md)的16片33043原叶和[全连续e′Z](notes/2026-12-08-e68bc6c3-R618-complete-continuous-source-complement.md)现已闭，分别给μ/ρ<3.532610e−14/4.486447e−14、补残差Z<8.84e−16；全θ二次、原参数/bank/aux/L均付。它们接[原控制响应](notes/2026-12-08-e68bc6c3-R618-material-field-height-angle-and-metric-observations.md)后增强弱范<3.07071e−8、field H1<1.07888e−8、|δη|<1.85153e−12。保两原gauge、北幅锚及|δξ|<1.349704e−8，仍非全八jet强球。
 
-[R628全材料域](results/R628-the-complete-material-domain-of-the-actual-phase-bordered-response.md)现已在全部4119闭元、原355连续径函数、100配对图、原ηκ/ξ/两gauges/phase/真帽上闭实际八槽，最大.000999135335；1944负域的全部复域、真转点1215/1216/3159和2032独立校准均付。实际H1含held<1.080154e−8、|δη|<1.85154e−12。三重旋转局部能量给|∇h|<.00001220；未作常数相位复位的vstep已满足R494环带height<3.04e−7、gradient<.00001511、Hessian差<.0124、logw<5.6e−12。不得再把4119元hτ/hτθ/hττ或正确w缩放列为缺口。此处自然投影帽行已成立，新的全角Cauchy斜率/二阶跳差及其实际C²回落尚须完成；R620旧五响应不代此新相位边框响应。
+[R628全材料域](results/R628-the-complete-material-domain-of-the-actual-phase-bordered-response.md)现已在全部4119闭元、原355连续径函数、100配对图、原ηκ/ξ/两gauges/phase/真帽上闭实际八槽，最大.000999135335；1944负域的全部复域、真转点1215/1216/3159和2032独立校准均付。实际H1含held<1.080154e−8、|δη|<1.85154e−12。三重旋转局部能量给|∇h|<.00001220；未作常数相位复位的vstep已满足R494环带height<3.04e−7、gradient<.00001511、Hessian差<.0124、logw<5.6e−12。不得再把4119元hτ/hτθ/hττ或正确w缩放列为缺口。[新全频Cauchy回落](notes/2026-12-09-e68bc6c3-R628-closed-cauchy-response.md)526f3290也已闭：真实两Dirichlet帽/极点与环场C²相接，L H1<2.319465e−14、raw弱费<3.276450e−14，全部4119八槽仍同门。[两整个极盘](notes/2026-12-09-e68bc6c3-R628-complete-polar-disk-response.md)6cf35cb4实峰<.000058751275/.000316295448，故同一闭面处处八实槽<.001。这个指定点的所有Cauchy/真帽门不再open；它不证明再锁相位或uniform强球。
 
 [实际全Gauss方向余项](notes/2026-12-09-e68bc6c3-R628-directional-polar-response.md)已付全部body、两free-cut及两完整polar，二阶及以上H1*<1.563137e−11；两原危险方向的两帽贡献<1.578908e−23/3.318995e−24。它是单一实际方向的完整上界，不是uniform Newton收缩。
 
@@ -30,7 +30,7 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 
 同场负带和两完整正翼的H4→C²恢复已给强拓扑；负带2.841e15、正翼8e172与普通高D4等价1.910e125均不当有效非线性半径。取得完整finite/high/phase/径向逆后，还要对真源闭带权角能量、全volume/帽八jet、沿迭代uniform逆、实际半径和累计解析带损。75da90e8的八jet恢复损3δ、R605真mixed/脚Hessian/phase复位前提仍须由实际候选满足；复用R595/R597/R599–601全bulk/帽Taylor，不漏raw-type的一阶F差。
 
-上述R628界只对实际一次相位边框响应成立；其全帽C²回落、完整finite/high反馈与一个uniform强邻域仍须接齐，不能由该点全部八槽直接宣布有效球。
+上述R628界只对实际一次相位边框响应成立；其全帽C²回落与闭面实门已成；当前raw−typed线性差、完整finite/high反馈、phase再锁与一个uniform强邻域仍须接齐，不能由该点全部八槽直接宣布有效球。
 
 原raw全零及full-Cauchy/闭C²曲率管满足后，才按R598推出κ=0；若采用自由设计路线则按R527消全部aux。小残差、未知IFT半径或定性满射均不能代原零。
 
