@@ -91,3 +91,7 @@
 ## 2026-12-09 00:31 UTC：日志无损分卷与第63次App退避恢复
 
 Astra-new-mechanism-4fe8b2c7-20261202。将00:17:15已读旧日志的79,482字节前缀无损移至[分卷](log/2026-12-09-before-the-actual-joint-world-and-complete-area-form.md)，仅把98处相对链接上移一级且逆变换逐字核同，全部后续并发追加保留。#63首/末403为00:17:55，四代理停App；根00:29:59唯一探针恢复，根README仍b9484a59；实际双partial pull于00:17:51/52正常完成，原联合科学run48192062250持续第6步，均不重启。下一步收真实联合末场并继续全闭共同度量。
+
+## 2026-12-09 00:35 UTC 环面真实全列物理导数
+
+[真实环面5,427列微分](results/R940-all-5427-shape-and-common-metric-columns-differentiate-the-signed-focal-pencils-rolling-pairs-and-log-metric-on-the-real-torus-data.md)在七相93材上逐行核了7,812行，两号焦、滚动、整log、弦的一次差分归一误均小于 $1.46\times10^{-10}$。 原物第四步与新全场共同谱尚待实际返回。 原生48196972194/J147939186040/art16232928208，原49时父48180737026未重启。
