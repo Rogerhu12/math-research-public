@@ -91,3 +91,4 @@
 - [直接Cartesian闭环的两端严格面积、真实初径、归一后双签与去标变形](results/R940-the-direct-cartesian-torus-has-certified-endpoint-areas-a-tight-initial-diameter-and-both-signed-motions-after-the-actual-area-normalization.md)。
 - [椭圆腰静态球从两端筛真实曲率通量](results/R940-two-ended-codazzi-fluxes-exclude-the-thick-elliptic-spheres-first-target-and-admit-a-different-frozen-radial-metric.md)严格排旧固定靶，给同面积新靶及完整端迹参数。
 - [两颗显式有理凹波的去标四次矩](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)在50物完整几何下给出同一quarter非零差；[固定极高的全局有限误差门](results/R940-the-two-prescribed-tangent-planes-force-the-physical-pole-of-the-fixed-elliptic-metric-to-move.md)排83物子空间，促成实际极面改形。
+- [五截面有理世界、共动系相邻对的整时面积正性、双端全浸入及固定注册的严格谱障碍](results/R940-five-true-torus-sections-and-a-positive-spatially-varying-time-denominator-restore-the-midpoint-but-leave-a-late-curvature-defect.md)。
