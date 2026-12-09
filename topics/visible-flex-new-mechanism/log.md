@@ -232,3 +232,4 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 - 2026-12-09 15:46 UTC D。[真实初面五步](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)，48338986009/J148427837783。第五步新面积和初径使324个连续尾段全受已证真实管覆盖；前八段单独触8a21a513，仅验新物。
 
 - 2026-12-09 15:49 UTC D。[变初形真等面积整环](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)前8段原生48340709936定案，所有未决焦/双法盒归零；同一实物332段全过厚度与末双宏，开始直接对固定真初度量更新世界模。
+- 2026-12-09 [132实物与单动帽](results/R940-the-132nd-double-lid-has-a-large-harmonic-pole-witness-and-a-single-moving-lid-changes-the-full-diameter-and-rolling-defects.md)。48331117232与48339356007保同一真实上帽；独立谐极材幅.30453D，换单静壳后实际D和焦门另价。

@@ -27,7 +27,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## B global：完整变弯曲腰与全闭指标
 
-[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)已证同相材幅>.3167D₀、δE>0、全时嵌入，但reach/D₀<.07956，固定原钟误>.42665。独立椭圆50物已证完整管和两宏，464物两网g误.153505/.153095。[103双帽及其后六步](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)：6971536有向胞迫原物任内部重标的四分之一转误>.04284536985。新迭代引理又迫达到1 ppm时任一帽连续圆边钟扫角<.000036641弧度；换真实帽是实质缺口。1584装相的完整谐图正反标最佳下界.238179/.313429D。109新实物六步后74148独立足焦1.301687、误.430926；其自身双管/新钟宏及共同g未过。48331117232只接该末物做真实谐面积、极点与双帽几何。
+[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)已证同相双宏，但reach/D₀<.07956。椭圆50物已证全管双宏，464物两网g误.153505/.153095。[103物任内部配准](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)在1ppm下连续边钟扫角须<.000036641。[132实物与单动帽](results/R940-the-132nd-double-lid-has-a-large-harmonic-pole-witness-and-a-single-moving-lid-changes-the-full-diameter-and-rolling-defects.md)的109→132共23真步；独立谐极四标.3045305D、焦1.38508。换.34静下壳后D3.05936、焦1.12763、局部球穿.004437、正负标>.28637/.41585D；真g与管、双宏仍须在同一物闭合。
 
 ## C exact jet extension
 
