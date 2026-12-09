@@ -1,0 +1,8 @@
+{
+  "source_commit": "522a705e84e43a06a516b3bb7f3a0a3a5b4190e0",
+  "retained_current_manifest": "results/runs/48149666592/extension-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198869172,
+  "registry_sha256": "69a4a6880992a828487d528e553fe92a3ca874c5339e70107288cccbdbf55705"
+}
