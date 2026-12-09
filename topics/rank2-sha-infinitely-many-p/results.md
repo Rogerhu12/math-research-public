@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1459（第一输出槽的三分选择与两坐标系中不可删的双项恒等式）**。取Q=Ω/9仅移第一输出槽，原E225第二槽条件保持，native仍是E−8的同一中心。真实E3两选择各留六支，完整Weyl相位精确给同一s0⊗E324+ω²E−648⊗E4，不能用两选择消掉第二项。输出两个第一低标变高标，真曲线为E−180000、E−1800，第二槽仍E225、E22500。非零共同质量给另一个三周期恒等式，其余项恰是两个原秩二导数，全部尺度与负号保留；尚未证明无穷研究素数上的非零。[完整证明](results/R1459-the-first-output-selector-and-the-two-complete-native-and-output-ordinary-rows.md)。
+
 - **R1458（两组三进秩一旁分支的完整普通纯wild分布恒零）**。在R1457实际B5∞提升及固定2、3、5旧标上，负高列(-72,-1620000)、(36,2025)的整个trivial-tame普通分布严格为零。原primitive球的n/n+1指数与全部父项精确保留；各纯wild扭曲在old位及split研究位保持四曲的负根号，真正完整toric周期故为零。有限层Fourier与有界性进一步杀掉平凡角色和所有低层。该结论缩小了完整普通谱，但正高列的原秩二因子及π10低半项仍在，尚未证明横向非零。[完整证明](results/R1458-vanishing-of-the-complete-ordinary-wild-distributions-in-the-two-rank-one-ternary-sectors.md)。
 
 - **R1457（三张原始普通周期表的精确关系与两组完整三进邻向量）**。由同一实际非零质量截面g及其B输出分别投影，得到N(T−)−N(T+)−(J(g)−J(B*g))/(ce(g))恰为非零固定因子乘E−200原导数。两参考对的真实theta升落在B5∞的π−50与π10，固定2、5旧标后，三进相邻六线按det平方类分别给秩二×秩零及秩一×秩一高列；前者深二分之一无低余项，后者深零保留β移动的精确+1/2低项。全零质量限制及四变量交换的全标共轭均写明，尚未获得全部Hecke轨道条件或无穷p的原导数非零。[完整证明](results/R1457-three-original-projective-periods-and-the-two-complete-ternary-neighbours.md)。
