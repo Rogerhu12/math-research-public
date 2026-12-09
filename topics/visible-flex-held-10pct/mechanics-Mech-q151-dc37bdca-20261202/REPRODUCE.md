@@ -10,7 +10,7 @@ H150/D150、PA12 E=1300 MPa、ν=.38及几何非线性、材料线弹性Koiter�
 
 ## 当前源的恢复顺序
 
-既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的74份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
+既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的114份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
 
 三个当前恢复器与注册表分别为scripts/restore_registered_historical_reception_sources_4f20805d.py及parameters/registered_historical_reception_source_locations_4f20805d.json、scripts/restore_registered_historical_reception_sources_page2_4f20805d.py及parameters/registered_historical_reception_source_locations_page2_4f20805d.json、scripts/restore_registered_historical_batch_records_page3_4f20805d.py及parameters/registered_historical_batch_record_locations_page3_4f20805d.json。各固定源与此前全部签名以[截至556完整说明](https://github.com/Rogerhu12/math-research-public/blob/15c7cd2ee321c1383bce5f5c7c90407a43f678e2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)及本次实际Step6源码为准。当前科学actual/restore与正在消费的物理源不改写为位置。数值输入进一步按各自原reader的完整签名核验。
 
@@ -51,3 +51,11 @@ master含H040-return105-50-steps-1036-tiles-and-future-model-quality-radii及H06
 H040新policy b3aa5aef…直接引用原c2a3ee0e…完整64字符政策SHA；计划9a8c3b87…的received/archive/root/previous与原d1439abd…完全同。只在原函数的唯一接点恢复未来TOTAL半径更新，逆替换核原源码；旧i50仍受旧规则。新逐方向JSON在原HISTORY恢复范围内，未提交方向只有尚无trial/decision时可补policy，已作决策不能缺源。未来pure模板2080932e…尚无运行/档号，须实际获得后填。
 
 H060计划d445e133…完整旧场与科学source项同原61cf9faa…；新坐标从原完整物理basis建立，实际A/Q/H0及原108列分开记身份。自然H0先按33个128行块保存并与旧登记比较；之后的行预算不挡自然矩阵计算。旧高列未逐值取回时，正权/极向谐波及冻结几何杠杆给保守有限精度估计，不把F27角向观测冒称旧M28权重。无法支持旧尺度时保留unsupported并继续真场，原验收不替为新Q尺度。344f7d9c…pure核每点六积分、真实恢复/配对功及原门，未来模板6117292f…运行字段留空。数组仅存Actions并登记哈希。
+
+## 562：48步实场与局部积分精度
+
+[657当前数值与来源](results/source_receipts/H080_sync657_48_steps_and_local_source_precision_562_4f20805d.json)直接派生自560交付的原558 reader JSON；物理源仍541/run48254214494/job148131885693/source2743bcc0…，不是交付或pure的新平衡。实际原ZIP16283086406/8562511 B/40522801…，pure10789733…/plan36094488…；24原JSON固定ba0b99d6…，交付回执9779 B/4e4dc75f…。当前48步和i48未决候选分别保持源身份；旧42步原前缀完全相同。普通势能相减的ULP诊断仅由原标量算术得到，没有重算配对功或认定新平衡。
+
+局部16/32阶观测正准备，尚无新run/结果。需复用当前接受点的uniform2218与原矩形数组的原节点基线，只对原95正子域补高阶积分，使用独立rule/owner；不能复用末i48不同点的21/95。原源低阶不充分时不能把“低阶也驻定”增作新门。未来任何新源、数值坐标或配对功更改均须真实版本与原2e−5/2%条件相容；当前记录仍未收敛。
+
+历史位置表74→114，本批40正文固定dd403dbb90088c9af8428efa49d846a727eeb37c，原表74项与三项来源覆盖不变。helper仅新增40确切results basename及表bytes/SHA两常量；逆改恢复原9916 B/2bfff7fb…。读取老正文时按表核当前位置、固定Git路径和恢复后bytes/SHA/blob，仍只改工作树。没有执行老计算；当前actual/restore未转换为位置。master保持561两原物理续算，源码/参数及本批逐件签名见[562记录](notes/batch562_actual_657_field_and_local_source_precision_4f20805d.json)。
