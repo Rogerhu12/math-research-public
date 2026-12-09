@@ -1,0 +1,55 @@
+name: Continue two bounded-height bodies with their actual resonant correction
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-three-mode-bounded-height.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read actual current project and both subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Fetch the original immutable native physical word
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48294081694
+          artifact-ids: 16279279265
+          repository: Rogerhu12/math-research-public
+          merge-multiple: true
+          path: archived
+      - name: Verify pure code and evaluate both the whole training and independent check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, urllib.request
+          oid="2e35f288344c76cf988cabd1b58a39d423f2573b"
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+oid,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"User-Agent":"flat-cylinder-registered"})
+          with urllib.request.urlopen(req,timeout=90) as res:
+              body=base64.b64decode(json.load(res)["content"])
+          assert len(body)==33672 and hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()==oid
+          for name,data in json.loads(body)["files"].items():
+              assert pathlib.PurePath(name).name==name
+              if name.endswith(".js"):
+                  pathlib.Path(name).write_text(data)
+          w=list(pathlib.Path("archived").rglob("three-mode-certified-domain.json"))
+          assert len(w)==1
+          ans=subprocess.check_output(["node","--max-old-space-size=3400","height_fixed_three_mode.js",str(w[0])])
+          result=json.loads(ans)
+          assert result["attempts"]==126 and len(result["stage"])==2 and all(len(z["out"])==7 for z in result["stage"]) and result["P"]==120 and result["word"]=="4a18b8a3e636d828f640d2ff6b4ed9c809a778e1230c7afe84dcc59bb42262e5"
+          print(ans.decode().strip())
+          print("full terminal stdout",len(ans),hashlib.sha256(ans).hexdigest())
+          PY
