@@ -121,3 +121,5 @@
 2026-12-09 16:30:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 16:30:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1548。将原长度 b_p n-min(e,n) 的严格像整地嵌入较小 projective compositum 上 θ^{-1} Kummer 子模，不因 p 指数 restriction 丢失。标量反演使全非循环 translation 扩张的 Hasse norm 与 weak-approximation 障碍均为偶部，故原奇严格 Kummer 类有真正全局 norm 代表且原像在 Σ 全为 N次方；剩余为 Σ 外除子 N整倍的独立类群问题。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 16:47:55 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1546补证：正密度普通素数的单侧严格伴随像。在 p 全裂于固定 K(E[2]) 的正密度集合上，付清两普通位的残余不变量、DFG 两个整离散伴随群以及相反位局部 π-completion 为零。同一固定 R 的 degree p^n 域 Y_π,n 于是有真实严格像长度至少 b_p n-min(e_π(R),n)，与本条正整临界值恰在同一域。完整源稿已逐字收录正式证明。
