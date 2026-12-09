@@ -106,3 +106,7 @@ The two original moments are now exact second derivatives of bounded three-varia
 ## After R57.183: the same algebraic triple and its full height
 
 The first digit now belongs to one explicit algebraic number T_p,d, with a unit reference in its same exact Galois character line. The common unknown Igusa factor is a unit and has been removed from the valuation question. The lower bounds at all opposite Gaussian places and the mean across all tame embeddings are included in the 7/2 log p projective height. The extra depth from a vanishing original moment is presently only on the original k=1 tame branch, so it cannot be multiplied by the full degree. Proving T nonzero would also not alone prove the original moment nonzero: the exact first-digit test is v_pi(T)=2. Continue an actual precision/nonvanishing input or a sharper net all-place argument.
+
+## After R57.184: fixed Hilbert form, actual two 73 marks
+
+A fixed cuspidal base change over Q(sqrt3), with the explicitly determined four-state dyadic table, now gives the entire original quadratic predicate at one active split ring-class prime. The complete theta element keeps both 73 Legendre neighbors, all norm-shell multiplicities, and the actual q slopes. Generic character nonvanishing or the nonzero reference Theta_0 is insufficient: one must prove the true Theta_73 has nonzero quadratic term for unbounded study primes, or control its full original p-adic second derivative. Any split into degenerate and nondegenerate norm legs must retain and recombine all strata.

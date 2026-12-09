@@ -32,13 +32,15 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 175/177：原g完整τ=AI(ψᵘη²)投影的F周期非零而K′周期零；其余有限cuspidal与quadratic-determinant Steinberg必须保留。所有L/Ad、Haar和old norm比较给vZτ=vDξ−ν，Dξ=(q−λ)/(λ−1)−J(χ2,ξ^−2)。Jq(2)≠0时vZτ=vZrem=1−ν<0，v(1+Zrem/Zτ)≥ν，恰等ν iff原U非零。每个充分大研究p、任意深度有正密度原q满足前件；这是逐p辅助供给，尚非跨p非消失。完整族现见180。
 
-180：真Hilbert generator-labelled边模块的残余旧空间维1，完整group-ring lift自由rank1；八class参考P_M在实际terminal edge E/C→E上为单位。固定归一保全所有非平凡p-primary Gaussian输出，包括较低阶，给Z_CM=(m/|PGL₂(Fq)|)[Y⁰](AB/HN)，H,N为unit；Z_CM和完整补谱均整。Jq(2)≠0时清分母的输出函数恰生成augmentation ideal，单项负估值在全CM族内相消。两个完整谱块的首两位均由固定Hilbert球形值和一次Hecke校正求得；原总一次值l₁/h₀≠0 iff U≠0，但尚无无穷研究p供给。[完整证明](results/R57-one-hundred-eightieth-supplement-a-single-integral-coefficient-for-the-complete-gaussian-spectral-sum.md)。
+180：真integral Hilbert rank1源与八class单位参考给完整p-primary Gaussian谱和及完整补谱均整；所有较低阶保留。原总一次值l₁/h₀非零 iff U非零，同一unit与phase不省略。完整式与root/global脚本见结果及截至182归档。
 
-181：原两Hilbert class open sum以同一整lift在一阶化为两个horizontal旗；全局i+j使两端一次相同。F=Q√−3的h=1给唯一真tame消纤维特征，完整六period Wald比较与全部q Euler消去后，原U非零 iff 单horizontal的conductor73 rational周期首系数非零。共轭ordinary线由q边交换与global normalizer控制，未从绝对平方猜符号。具体是真72项Legendre标和、v₁与每个generator的2J(c)v₀；q157/p13两个方向分别清值1、6。跨p非消失仍待证。
+181：全六Wald、两horizontal标与共轭ordinary normalization给原U非零 iff F=Q√−3上真conductor73周期的一次值非零，最终为保generator的72标Legendre和。
 
 182：Hamilton真实map q*(Sx)=4Q、ball Z(u,v)及64/(1−u)全vector residue尺度已核；每个旧coset经固定isogeny给E₁³上偶次数对称线丛的真实固定theta tensor，完整导数方向(t,2t,t)，全部c_j、κ_j在固定数域。Qπ=(F*)⁻¹e_F V*在π整可逆、barπ极一层，Qbarπ Qπ=1/p；完整Heisenberg相位表给Qπ=M/barπ有限矩阵。BK有理商证明全形式邻域的真平移平均，固定坏集外全部芽整。保留所有方向log与交叉项的真F_d^[p]满足F(0)=F′(0)=0及𝓜_d=−(α−β)F″(0)/(48α²g₀E₀ℓ_p²)。改子序列消两个Igusa周期之比，不假单period幂收敛。跨p五个零阶contractions只是无条件中央零的精确表达，未给二阶非零；继续原π层低阶jet与Gauss降域。
 
 183：原π层真character投影以η(Vu)=ζp定标，所有Néron导数仅(1,2,1)。完整M_d modp由一个代数T_p,d读出：无条件vπT≥2，恰2 iff M_d为unit，原usual无限迫≥3；T≠0本身不推出M非零。精确Galois角色[B]⁴，可除π-unit参考R_p⁴降到L₀(μ_{p−1})。全复位Parseval给½logp+O(log(p/φ(p−1))+1)，反位真实Gauss及k≡3 mod4余类付至3logp；总射影高度≤7/2 logp+低项。指定k=1深度不能摊到全部tame embeddings，尚未净胜。
+
+184：固定Π_T=BC_{Q√3/Q}E₁与D=Q(ζ12)给真实单侧𝔮环类族，区别旧110 Eisenstein源。mass1/12与窄类数2给两maximal ideal类，各projective stabilizer24；全old实际落principal类。CST含p2的n6,c0线，G=PGL₂(O_T/ϖ³)384、N24，四dyadic值(3,−1,1,−1)由真13-Hecke单线确定。保两73 Legendre邻与全部q Euler，Θ73(X²)/(72²Θ0(X²))的平方等于[R(X)R(X⁻¹)]²；C_p全环可取同一±，高深仅逐导子。原U非零 iff 真Θ73二阶非零；808704项q157/p13清系数7独算并换代表校验。固定母表示尚未给无穷p原二阶非零，继续其完整norm-shell分层。
 
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须完整二阶系数Qp非零，允许正估值。九块Padé、native gcd、高Smith及L=J不合法等既有结论保留，不重做。
 
@@ -56,6 +58,6 @@ source63 run48255203117/job148135100874真实partial clone/pull两库成功，ro
 
 native最近source63期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 1f935a4d20133606e73b464ff1452661d0dd4dc2
-- api_fallback_checked_utc: 2026-12-09 08:11:50 UTC
+- api_fallback_checked_commit: e1983a5c5125b396eeceee28dd0218e3a1862ba8
+- api_fallback_checked_utc: 2026-12-09 08:12:44 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
