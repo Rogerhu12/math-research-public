@@ -1,5 +1,5 @@
 {
- "entry": "next_anisotropic_torus.py",
+ "entry": "truthful_submovie.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1128,13 +1128,21 @@
   "next_anisotropic_torus.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_move_the_nonconformal_periods_and_the_actual_generalized_metric_spectrum_of_the_released_endpoint_torus_with_a_coherent_anisotropic_spline_step.py",
    "10e938a00776398e6fad21877143ebed0d814d1b"
+  ],
+  "interval_material_anchors.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_propagate_the_true_registered_motion_anchors_and_diameter_through_arbitrary_interior_times_of_the_released_conformal_torus.py",
+   "84a714b0b7d7de907cd9edf12c1fa526f32fb9af"
+  ],
+  "truthful_submovie.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_select_a_true_contiguous_time_interval_of_the_same_conformal_torus_and_certify_its_own_initial_diameter_and_registered_motion.py",
+   "04bd56ee8c6c7a605caca85e649746f2da305022"
   ]
  },
  "previous": [
   16328537404,
   "aad78986a7bb0fdd955a93455dfa6541d453470ef4111cc55e42f77092186754"
  ],
- "subject": "Nonconformal physical descent of both actual torus period and frozen tensor, with released end shapes re-audited at their own diameter",
+ "subject": "Select genuine endpoints of a contiguous physical submovie and certify the new diameter, signed material motions and image change",
  "additional_previous": [
   [
    16329231463,
