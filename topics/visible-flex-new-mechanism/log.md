@@ -454,3 +454,5 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 2026-12-09 22:56 UTC. Run 48425124107 on the same fixed material and coefficient SHA as the all-domain certificate gave two thick closed sphere positions with a strict signed volume difference and unregistered separation ≥.00048. [Exact reference and changed image](results/R940-a-literal-closed-finite-Fourier-and-Hermite-polar-sphere-admits-a-whole-domain-three-Gram-certificate-at-the-original-frozen-material.md).
 
 - B. 48424148870 certified the full affine reference period matrix and initial-section fixed-target error above .15946280367. 48419427303 closed nine further slabs and all outstanding chord tests on the 429-control torus. Five focal slabs remain. [Proof](results/R940-the-true-marked-harmonic-matrix-of-the-frozen-affine-section-is-separated-from-the-initial-integrable-world.md).
+
+- 2026-12-09 22:58 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记积分.070真恢复、.075全失败和六径控5个实际接收步；修改两条.github工作流以从确切原生末态校正/转入局部样条，因完整corrector数值平台继续换表示。首次样条物理拟合失败已记notes，Greville转移保持实际投影/闭Gram但LU仍未降；继续同物完整方程及新六控全域核。App#75已根独探实写恢复，双库真partial-pull守护持续。
