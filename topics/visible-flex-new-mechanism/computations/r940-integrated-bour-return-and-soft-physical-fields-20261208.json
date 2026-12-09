@@ -1,9 +1,9 @@
 {
- "entry": "certify_complete_areas_and_material_motion.py",
+ "entry": "complete_direct_initial_diameter.py",
  "programs": {
-  "certify_complete_areas_and_material_motion.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_bound_both_true_endpoint_areas_and_the_two_similarity_normalized_motions_of_the_direct_cartesian_torus.py",
-   "c8e16032763d4ade52b673649a37387ce5fe9231"
+  "complete_direct_initial_diameter.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_initial_diameter_of_the_direct_registered_torus_by_complete_integer_spatial_point_pairs_and_parametric_interpolation.py",
+   "4f97d2b7073ad80a761a7fb70ea8059619bc713c"
   ],
   "forward_bounds.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
@@ -18,5 +18,5 @@
  "restore_members": [
   "full_quantized_registered_cartesian_torus_before_its_exact_area_normalization.npz"
  ],
- "subject": "Interval-certify both true areas and positive terminal movement on the self-contained dyadic model"
+ "subject": "Tighten the new Cartesian torus diameter by verified boundary interpolation and an integer spatial tree"
 }
