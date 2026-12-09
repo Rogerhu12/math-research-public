@@ -44,10 +44,9 @@ def main():
  lines=[str(len(field))];fmt=lambda a:format(float(a),'.17g')
  for kind,o,v,h,d,a in field:lines.append(' '.join([str(kind),*map(fmt,o),*map(fmt,v),*map(fmt,d),fmt(h),fmt(a)]))
 
- earlier=json.loads((p/'actual-whole-terminal-parallel-regularity-and-focal-ratios.json').read_text())
- first=2*(earlier['two_signed_pass']+earlier['two_signed_pending'])-earlier['visits']
- if first!=22 or earlier['regularity_pending'] or earlier['two_signed_pending']:raise ArithmeticError('first 22 roots')
- Path('first-unpriced-terminal-cell.txt').write_text(str(first));total_cells=K.shape[1]*K.shape[2]
+ earlier=json.loads((p/'complete-terminal-parallel-regularity-across-every-actual-cell.json').read_text())
+ first=earlier['previously_passed_cells'];total_cells=K.shape[1]*K.shape[2]
+ if first!=22 or earlier['all_material_cells']!=total_cells or earlier['regularity_pending'] or earlier['two_signed_pending']!=3971:raise ArithmeticError('whole-terminal proof identity')
  xs=(p/'complete-terminal-physical-integrals.txt').read_text().split()
  if int(xs[-1]):raise ArithmeticError('missing integral leaf')
  iv=lambda a,b:qa(float(a)).union(qa(float(b)))
