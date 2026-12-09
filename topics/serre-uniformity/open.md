@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist**（已证明）：[完整证明](results/R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist.md)。对原固定K的两点伴随B，构造一个真正Q上连通relative Weil-restriction核A，λ=1−τ的整数Galois核恰B[T]。足够深但指定长度的多素圆分区间使A中心值非零、MW及整个Sha都有限；两原Kummer类按各p真strict线与SS局地norm进入同一Sha(A)[λ]，至少含Z/N；goodSS或双strict的p还保留第二份完整P。SS的全深窗口仅b=2a−1；一般b≥a第二份p^{min(a,ceil(b/2))}，最短T=N亦保留ceil(a/2)。可同时选全部own-unit p为goodSS、全部p≡1 mod4双strict，保留显式twist计数。有限性用Rohrlich固定S非零+Kato14.3整Selmer，非单用14.4；A维数=[F:Q](T−1)，无统一Sha上界，自然极化经λ因子不产生矛盾。
+
 此前完整页面保存在[2026-12-08-open-before-original_mestre_tamagawa_unit-d7c00537c481.md](notes/2026-12-08-open-before-original_mestre_tamagawa_unit-d7c00537c481.md)；未付量词均保留。
 
 **R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank**（已证明）：[完整证明](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)。固定实际旋转域K，对原同一J的Mestre两点族另选真pole处residue：C的split号为−χK(q)，两个给定点在torus阶q+χK(q)的单位分支，故对全部实际p^{a_p}|N_K严格。C′=CχK在所有pole非裂乘法，余处potentially good，全部有限Tamagawa数与N_K互素；两点仍独立且全s≥13饱和，计数≫X^{1/7}/logX，Sel_N含(Z/N)²及全部basic迹N可除保持。若C′ analytic rank≤1则有限Sha含(Z/N_K)²。J>1728时两种root号各保留同阶计数，分别给analytic rank≥3或≥2与上述大Sha的替代结论；不预断nonvanishing，不把此按K选族的严格性扩成任m。

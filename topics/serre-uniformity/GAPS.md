@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_mestre_tamagawa_unit-240f144ee467.md](notes/2026-12-08-GAPS-before-original_mestre_tamagawa_unit-240f144ee467.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_rotation_finite_sha-c33ab4a2c1ec.md](notes/2026-12-08-GAPS-before-original_rotation_finite_sha-c33ab4a2c1ec.md)；未付量词均保留。
 
-[Tamagawa单位伴随族](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)：固定K的两严格饱和点可令CχK所有pole非裂，从而全有限Tamagawa与N_K互素；若analytic rank≤1则有限Sha含(Z/N_K)²。J>1728可分别强制两root号。仍未在此受限族证明低analytic rank或小Sha，原完成量词未闭合。
+[同一有限Sha的全层目标](results/R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist.md)：原伴随B的明确连通relative核A满足中心值非零、rank0和整个Sha有限，λ核整数等于B[T]；同一Sha含全N，SS或双strict再含第二份。SS窗口2a−1足够，T=N时第二层ceil(a/2)。A维数及导子仍依原数据，缺统一上界，G1绝对量词未闭合。
 
 ## 2. 仍须证明的原命题
 

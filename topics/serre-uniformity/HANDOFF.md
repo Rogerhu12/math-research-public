@@ -37,3 +37,13 @@ GLOBAL watcher逐页读两作者原稿，根复核Sweeting ThA、§1.1、Hyp8.5.
 本次实际同步：run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00Z已读113c670aea4ef78f8ad8d1d84aff3dc4f7d0d32f，私2026-12-09T16:57:08Z已读57ae179cd06532d634e60ddba8b5cf463c80e51a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_rotation_finite_sha
+
+**R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist**（已证明）：[完整证明](results/R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist.md)。对原固定K的两点伴随B，构造一个真正Q上连通relative Weil-restriction核A，λ=1−τ的整数Galois核恰B[T]。足够深但指定长度的多素圆分区间使A中心值非零、MW及整个Sha都有限；两原Kummer类按各p真strict线与SS局地norm进入同一Sha(A)[λ]，至少含Z/N；goodSS或双strict的p还保留第二份完整P。SS的全深窗口仅b=2a−1；一般b≥a第二份p^{min(a,ceil(b/2))}，最短T=N亦保留ceil(a/2)。可同时选全部own-unit p为goodSS、全部p≡1 mod4双strict，保留显式twist计数。有限性用Rohrlich固定S非零+Kato14.3整Selmer，非单用14.4；A维数=[F:Q](T−1)，无统一Sha上界，自然极化经λ因子不产生矛盾。
+
+根全读24e9b73b8392713d23e8427e2af2cdc1006b7600，aux及global独审；根提出并三方验证奇长度2a−1和一般第二因子。原文核Kato p227 Th13.5(2)、p235 Th14.2/Cor14.3及p236整parts/quotients/14.4；Kobayashi作者PDF§4.4 Lem4.4.1/Prop4.4.5 integral trace。逐核ΔQ−Z局地cocycle、p′好化、局地分解分量、全局H¹注入、|G|eχ清分母与有限bounded torsion、λ在有限A(Q)双射；natural polarization不能给大小上界。相对R1971保留原non-CM companion同一A内全实际prime powers，付清rankzero/finiteSha门，未付绝对量词。
+
+本次实际同步：run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00Z已读113c670aea4ef78f8ad8d1d84aff3dc4f7d0d32f，私2026-12-09T16:57:08Z已读57ae179cd06532d634e60ddba8b5cf463c80e51a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
