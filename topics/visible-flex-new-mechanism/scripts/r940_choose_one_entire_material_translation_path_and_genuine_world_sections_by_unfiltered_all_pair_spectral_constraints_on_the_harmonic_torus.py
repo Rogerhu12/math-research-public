@@ -17,7 +17,10 @@ from eight_actual_world_and_one_full_tensor import control_decay
 from joint_after_post_parallel import compiled
 from constant_area_parallel_repair import report
 GRID=(21,25)
-PHYS=(0,64,128,256)
+# Each state carries actual coefficients for the newly sampled world
+# covector displacement and the curvature-sensitive undistorted low-pass.
+WEIGHT=np.array([[0.,0.],[.03125,0.],[0.,.3125],[0.,.625],[0.,1.],[.03125,.625]])
+PHYS=tuple(range(len(WEIGHT)))
 OFF=[(0,0),(-1,0),(1,0),(0,-1),(0,1),(-1,-1),(1,1),(-1,1),(1,-1)]
 STATE=[(k,x,y) for k in PHYS for x,y in OFF]
 def field(W,Hhalf,fun):
@@ -79,16 +82,35 @@ def main():
     K=sec['base_world'];D=sec['world_increment'];ts=sec['time'];clock=f['shift'];tt=f['tau']
     H0=old['H0'];HH=np.linalg.inv(np.linalg.cholesky(np.linalg.inv(H0)))
     grid=points(GRID);fun=compiled();N=len(STATE)
-    ib=np.unique(np.round(np.linspace(0,len(ts)-1,21)).astype(int))
+    from scipy.ndimage import gaussian_filter
+    import json
+    raw=K.astype(float);pk=gaussian_filter(raw,(0.,2.6,2.6,0.),mode='wrap',truncate=4.5)
+    sm=np.rint(2.*pk-raw-gaussian_filter(pk,(0.,2.6,2.6,0.),mode='wrap',truncate=4.5)).astype(np.int64)
+    del raw,pk
+    def changed(i,k):
+        a,b=WEIGHT[k];return K[i]+np.floor(a*D[i]+b*sm[i]+.5).astype(np.int64)
+    original=f['time'];hx=[];hr=[]
+    hotfile=p/'between_site_true_contact_prices_at_the_actual_new_initial_chord.json'
+    if hotfile.exists():
+        from scipy.optimize import brentq
+        hot=json.loads(hotfile.read_text())
+        for case in hot['cases']:
+            for ik,row in enumerate(case['material_fraction_and_ray']):
+                j=int(row[0]);frac=float(row[1]);u=brentq(lambda v:v*v*(3-2*v)-frac,0.,1.,xtol=1e-15)
+                tt0=original[j]+u*(original[j+1]-original[j])
+                hx.append(int(abs(ts-tt0).argmin()));hr.append(row[2:4])
+                if ik==1:
+                    hr.append(row[4:6]);hr.append((np.array(row[2:4])+.5*((np.array(row[4:6])-row[2:4]+.5)%1.-.5))%1.)
+    ib=np.unique(np.r_[np.round(np.linspace(0,len(ts)-1,21)).astype(int),np.asarray(hx,dtype=int)])
     ta=ts[ib];nt=len(ib);lo=np.empty((nt,N,len(grid)));hi=np.empty_like(lo)
-    geom=np.empty((nt,N));Ds={k:direct_diameter((K[0]+(k*D[0]+128)//256)) for k in PHYS}
+    geom=np.empty((nt,N));Ds={k:direct_diameter(changed(0,k)) for k in PHYS}
     xe={};ye={};mat=points((25,29));wr=old['motion_weights']
-    oldfeet=sec['feet'][0,::7].reshape(-1,2);geometry_sites=np.vstack((points((34,41),.417),oldfeet))
+    oldfeet=np.vstack([sec['feet'][0,::7].reshape(-1,2),*([np.array(hr)] if hr else [])]);geometry_sites=np.vstack((points((34,41),.417),oldfeet))
     for j,n in enumerate(ib):
         chart=mix(tt,ta[j],clock);basis=Basis((grid+chart)%1.,*SH,2)
         inspect=Basis(geometry_sites,*SH,2)
         for ki,k in enumerate(PHYS):
-            P=K[n]+(k*D[n]+128)//256
+            P=changed(n,k)
             W=basis.jets(P.astype(float)/DEN);h=W[:,1:3];z=HH@h
             e=np.linalg.eigvalsh(z@z.swapaxes(1,2)).reshape(*GRID,2)
             _,focal,ball=field(inspect.jets(P.astype(float)/DEN),HH,fun)
@@ -99,7 +121,7 @@ def main():
                     a=Basis(mat+chart+np.array([x,y])/GRID,*SH,0).jets(P.astype(float)/DEN)[:,0]
                     (xe if j==0 else ye)[ix]=a
     ratios=pair_cost(lo,hi);answers=[]
-    for k0 in (0,128,256):
+    for k0 in (0,2,4):
         first=PHYS.index(k0)*len(OFF);dn,dd=Ds[k0];dc=dn/dd
         mask=np.ones((nt,N),bool);mask[0]=False;mask[0,first]=True
         for i in range(N):
@@ -127,13 +149,16 @@ def main():
         print('complete all-state ordered-ratio search',k0,lower,upper,floor,ends,flush=True)
     if not answers:raise ArithmeticError('no qualifying endpoint motion states')
     _,k0,chosen,lower,upper,floor,terms=min(answers,key=lambda a:a[0])
-    own=np.asarray([STATE[i] for i in chosen]);amp=own[:,0];dshift=own[:,1:]/np.array(GRID)
+    own=np.asarray([STATE[i] for i in chosen]);amp=WEIGHT[own[:,0]];dshift=own[:,1:]/np.array(GRID)
     uu=hi[np.arange(nt),chosen].max(0);ll=lo[np.arange(nt),chosen].min(0)
     centers=((uu+ll)/2).reshape(*GRID,1)
     rho=np.rint(coeff(np.log(centers))*2**32)/2**32
     # Freeze one complete new physical family, including newly chosen
     # endpoint shapes. Its physical coefficients are exactly dyadic.
-    full=np.asarray([K[i]+np.floor(D[i]*mix(ta,t,amp)/256.+.5).astype(np.int64) for i,t in enumerate(ts)])
+    full=[]
+    for i,t in enumerate(ts):
+        a,b=mix(ta,t,amp);full.append(K[i]+np.floor(D[i]*a+sm[i]*b+.5).astype(np.int64))
+    full=np.stack(full)
     phase_time=np.unique(np.r_[tt,ta])
     registered_shift=np.asarray([mix(tt,t,clock)+mix(ta,t,dshift) for t in phase_time])
     nr,de=direct_diameter(full[0]);marks=terminal(full,wr,registered_shift[-1],arb(nr)/de)
@@ -152,7 +177,7 @@ def main():
     print('selected physical sections and single continuous material path',k0,[nr,de],marks,
           own.tolist(),'finite-lattice eps',(upper-1)/(upper+1),'independent full prices',final,flush=True)
     np.savez_compressed(o/'all_pair_compatible_physical_torus_and_one_material_translation_path_with_positive_density.npz',
-            world=full,time=ts,section_time=ta,states=own,old_clock=clock,clock_time=tt,
+            world=full,time=ts,section_time=ta,states=own,physical_amplitudes=amp,old_clock=clock,clock_time=tt,
             extra_shift=dshift,registered_shift=registered_shift,shift_time=phase_time,rho=rho,H0=H0,independent_time=times,values=V,feet=loc,D=[nr,de],motion=marks)
     report(o,'ordered_full_grid_states_and_continuous_material_path_with_actual_physical_endpoint_prices.json',
             dict(number_of_states=N,section_count=nt,material_lattice=GRID,registered_error_finite=(upper-1)/(upper+1),
