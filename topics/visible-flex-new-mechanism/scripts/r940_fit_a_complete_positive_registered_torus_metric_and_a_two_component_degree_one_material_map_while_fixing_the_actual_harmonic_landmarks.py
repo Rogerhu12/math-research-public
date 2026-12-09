@@ -266,7 +266,7 @@ def verify_new_similarity(world):
     rr=(2632816509409/10**12/10)/RAD;sim=world.sim
     foot=np.vstack((sim['working'],sim['first_exchange'],sim['independent']))
     extra=np.vstack((foot[:,5:7],foot[:,7:9],foot[:,9:11],foot[:,11:13],foot[:,13:15]))
-    tc=np.unique(np.r_[0,1,(np.arange(48)+.813)/48,sim['time'][np.argsort(sim['scale'])[:10]]);start=Reader(world,(57,67),.311,extra).prices(tc)
+    tc=np.unique(np.r_[0,1,(np.arange(48)+.813)/48,sim['time'][np.argsort(sim['scale'])[:10]]]);start=Reader(world,(57,67),.311,extra).prices(tc)
     def ratios(d):return np.max(d[:,3:5]*rr/np.array([world.scale(t) for t in d[:,0]])[:,None],axis=0)
     original=ratios(start)
     if max(original)>1:
