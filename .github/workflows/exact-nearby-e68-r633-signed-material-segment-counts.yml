@@ -1,0 +1,64 @@
+name: R633 signed counts inside the original material segments
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-signed-material-segment-counts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bands:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      STEM: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          sparse-checkout-cone-mode: false
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('MATERIAL_BANDS_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - name: Read the original signed counts and their complete two terminal manifests
+        run: |
+          set -euo pipefail
+          mkdir data result
+          cp rules.json result/
+          python -m py_compile "$STEM/r633_compare_material_segment_counts.py"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48370656076/logs" > data/large-run-logs.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48342800994/logs" > data/old-run-logs.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16334238510/zip" > data/terminal.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16313616561/zip" > data/old-terminal.zip
+          python "$STEM/r633_compare_material_segment_counts.py" data result/signed-material-segment-counts.json
+          sha256sum result/*.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-material-segment-counts-${{ github.run_id }}
+          path: result
+          retention-days: 7

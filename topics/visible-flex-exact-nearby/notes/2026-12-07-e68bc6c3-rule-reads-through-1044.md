@@ -210,3 +210,17 @@ root全文独审真正free cap及7联合行证明和6043B Fraction核，并在�
 两turn提取只取原1216/3159全角真g/q和同两闭场，355正Toeplitz逆仅选择P11候选；真正场由字面多项式定义，后验保全P5投影/全时积分/真高尾。workflow每35分钟实际pull核两规；尚无新Z修正价格或S通过结论。
 
 原生actualpull 2026-12-09T21:37:46.920348+00:00，origin/main 30e2615986256bdb56daaf213ccdda03bc51761b；local rebased HEAD 30e2615986256bdb56daaf213ccdda03bc51761b。两README逐blob核原同，无新差异。
+
+Root已全文核HH新reader：有限a0的完整355 pp逆及双least-square真实权扰动；原物理F及alphaU误独立付。只量3035/3080。另以SHA配194+97原已成段内负数，把内部/接点/帽分离，不从计数生成假物理方向。两job timeout55/35min，初始actualpull核规；暂无新的过门结论。
+
+原生actualpull 2026-12-09T21:38:58.448524+00:00，origin/main 4fe6241a95b3b838e306c605ef398771ecbb903d；local rebased HEAD 4fe6241a95b3b838e306c605ef398771ecbb903d。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:40:12.366933+00:00，origin/main e5586511c843dee9cb04e4f35b1b6c779faeaf4d；local rebased HEAD 03215576d3f62837f771b9d9065c5961a0c537c2。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:41:28.020701+00:00，origin/main 903eef4a567937c9c9260cecfe342f3178669e87；local rebased HEAD ad9ddd4c3f95f0db5386bc771828bd27085b9041。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:42:04.634610+00:00，origin/main b59904df174ed00097a6c9d5c7d1af0ee59640b1；local rebased HEAD 920ce542f8a96e1d1eb271e50245bff7a03d0619。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:43:14.379820+00:00，origin/main a78f6481624e7dd2b7ac9f3cb133179e85fd4349；local rebased HEAD e9a3030337a0ba872adda23c094a23b42ef1dc90。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T21:43:48.466707+00:00，origin/main 60c2bad78eaacfdf70373f459a80842d77fe6e60；local rebased HEAD 3a9e240a251a21fb59f57bda3cdb1d9d1f2c12ee。两README逐blob核原同，无新差异。
