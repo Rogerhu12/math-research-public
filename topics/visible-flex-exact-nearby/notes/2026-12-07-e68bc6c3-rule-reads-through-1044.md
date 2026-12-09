@@ -194,3 +194,7 @@ root亲读全19396B band源及27B最后det下界差异，最终19423B/ed7a21026f
 全48原分片及joint已经完成。根亲读新有向face正式与48+1实际读规receipt；共同2.13e−6面下50589/上50584，完整8773831，最佳rank2 8773829，都不等8773827。由真实6主块负惯性3的交错性严格排除只调原两个幅；不推断actual B有四近核。完整49实际pull UTC/HEAD及48ZIP SHA、终ZIP1dddc161b5711bd75d69785b93089c8118d6560975cc93bbc71fba549ddb95f0、末JSON09967bb619bdc6a4b6eb022a0361621a7388746b997b7585c11ed20e7a0a29c1全入独立8.8KB收据。原c1e−8已证结论不变。
 
 原生actualpull 2026-12-09T21:24:57.627032+00:00，origin/main 4278b56fdeea0bab85e5e1bbc946c4271fe9fa17；local rebased HEAD 4278b56fdeea0bab85e5e1bbc946c4271fe9fa17。两README逐blob核原同，无新差异。
+
+root全文独审真正free cap及7联合行证明和6043B Fraction核，并在原CI S2010a7c/Nc92a583输入独立0退出：S全部5行右逆<353.69、N<3.36525、S j2/4与N0..4同七行<9.83149，error<.786134。14个真实中纬方向是同解，不作两假直和；真H^(1/3) trace全dyad与772 pressure保全。实际Schur61970域此前已消南端，不能据此直接减7。
+
+原生actualpull 2026-12-09T21:25:21.736120+00:00，origin/main e28861087a58eafba5611d1ef6d602a1856db05c；local rebased HEAD e28861087a58eafba5611d1ef6d602a1856db05c。两README逐blob核原同，无新差异。
