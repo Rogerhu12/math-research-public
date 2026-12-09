@@ -23,6 +23,7 @@
 | [R1461](results/R1461-the-original-bf5e-cap-has-an-unbounded-embedded-frenet-exterior.md) | 同一完整旧帽的真Frenet外延对所有r≥R为全平面图：J>.560、法向横分量<.178，沿母线曲率递减；新肩未接。 |
 | [R1462](results/R1462-six-real-marks-improve-the-thick-two-cap-motion-bound.md) | 原R1452同一闭体的六真材料标点精确刚体商>.3904079，材料比>.2297；全部平移与反射已覆盖，整环共同g仍欠。 |
 | [R1463](results/R1463-continuous-diameter-and-material-motion-for-the-complete-spatial-family.md) | 同一100控制闭C²映射的连续初径<3.198、真材料比>.2001438；原207294盒全返，整身共同g、嵌入和reach未付。 |
+| [R1464](results/R1464-registered-cap-jets-tighten-the-same-spatial-diameter.md) | 同一R1463物面的连续初径收紧至<2.992、材料比>.21392379；358612盒全返，不冒作新物理精化层或全时法管。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 

@@ -1,0 +1,9 @@
+'use strict';
+const O=require('./c2_rounded_tube_interval').ops,B=require('./c2_spatial_waist_diameter_interval'),C=require('./c2_spatial_waist_true_cap_snapshots'),{add,sub,mul,sq,neg,zero}=O;
+const pt=x=>[x,x],rad=v=>Math.max(-v[0],v[1]),span=(v,w)=>add(v,[-w,w]),sc=(v,k)=>mul(v,pt(k)),VM=(a,v)=>v.map(x=>mul(a,x)),VA=(a,b)=>a.map((v,i)=>add(v,b[i])),az=(p,q)=>{const [s,c]=B.trig(q),[s1,c1]=p.k?B.trig(sc(q,p.k)):[zero,pt(1)],f=p.par?s1:c1;return VM(f,p.typ===0?[pt(1),zero,zero]:p.typ===1?[zero,c,s]:[zero,neg(s),c]);};
+function run(ctrl,fit,adv,mother,o={}){const {Q=2048,F=65536,N=128,capGrid=4096,depth=8,diameter=2.992}=o,cap=C.build(ctrl,capGrid),g=B.ring(Q,F),modes=B.modes(fit,adv,mother),L=pt(fit.o.L),goal=sq(pt(diameter))[0];let boxes=0,leaves=0,unknown=0,maxPass=0,maxEnd=0,peak=[],first;for(let q=0;q<Q;q++){const z=g[q],port=cap.lookup(z.q),dirs=modes.map(v=>v.cols.reduce((y,p)=>VA(y,VM(pt(p.v),az(p,z.q))),[zero,zero,zero])),A=port.ell;
+ function box(l,h,lev){boxes++;const p=B.coeff([l,h],L),v=z.edge[0].map((_,k)=>add(add(mul(p[0],port.x[k]),mul(p[2],port.u[k])),add(mul(p[1],z.edge[0][k]),add(mul(p[3],z.edge[1][k]),mul(p[5],z.edge[2][k])))));for(let j=0;j<modes.length;j++){const b=B.compact([l,h],modes[j].l,modes[j].h);if(b[1])for(let k=0;k<3;k++)v[k]=add(v[k],mul(b,dirs[j][k]));}for(let k=0;k<3;k++)v[k]=span(v[k],mul(pt(k===0?A:A*.18001),pt(rad(p[4])))[1]);
+ const D2=sc(add(sq(v[0]),add(sq(v[1]),sq(v[2]))),4)[1];if(D2<goal){leaves++;maxPass=Math.max(maxPass,D2);return;}if(lev>=depth){unknown++;if(!first)first=[q,l,h,D2];if(D2>maxEnd){maxEnd=D2;peak=[q,l,h,port.ell,port.delta,port.index];}return;}const mid=(l+h)/2;box(l,mid,lev+1);box(mid,h,lev+1);}
+ for(let i=0;i<N;i++)box(i/N,(i+1)/N,0);}
+ return {Q,F,N,capGrid,depth,diameter,boxes,leaves,unknown,maxPass,maxEnd,peak,first,port:cap.log};}
+module.exports={run};

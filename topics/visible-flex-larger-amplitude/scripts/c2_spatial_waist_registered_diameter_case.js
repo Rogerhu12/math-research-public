@@ -1,0 +1,5 @@
+'use strict';
+const fs=require('node:fs'),Fl=require('./c2_rectifying_flared_shoulder'),A=require('./c2_shared_angular_response'),J=require('./c2_full_length_shape_jacobian'),E=require('./c2_spatial_waist_shape_energy'),M=require('./c2_spatial_waist_material_map_lm'),Z=require('./c2_spatial_waist_free_mother'),I=require('./c2_spatial_waist_material_identity'),P=require('./c2_spatial_waist_registered_diameter');
+function run(ctrl){const f=Fl.run(ctrl),a=A.run(ctrl,f),j=J.run(ctrl,f,a),e=E.run(ctrl,f,a,j),m=M.run(ctrl,f,a,e.x),z=Z.run(ctrl,f,a,e.x,m),id=I.identity(f,a,e.x,m,z),cert=P.run(ctrl,f,a,z,{Q:2048,F:65536,N:128,capGrid:4096,depth:8,diameter:2.992});if(cert.unknown)throw Error('Unresolved diameter boxes: '+cert.unknown);return {id,cert};}
+if(require.main===module)console.log(JSON.stringify(run(JSON.parse(fs.readFileSync(process.argv[2],'utf8')))));
+module.exports={run};
