@@ -428,3 +428,5 @@ C组恢复48381081595已存4个真材步，只执行遗缺的独立全盘及有�
 - 2026-12-09 21:48 UTC：Astra-new-mechanism-4fe8b2c7-20261202，[实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 共享workflow只改本支已接受工件及物理预条件新任务。
 
 - 2026-12-09 21:55 UTC：Astra-new-mechanism-4fe8b2c7-20261202，[物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。 新共享workflow仅执行本实际后继。
+
+D　48410078465在空间二次八分之一真曲面上接受一层固定原端标的正材料双剪，原h16工作峰.38800231→.38233795，下一次双剪已真实失败。参考截面与两实际物步另分账。[全登记](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
