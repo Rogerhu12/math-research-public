@@ -2,36 +2,29 @@
 
 ## 原目标、授权与已读输入
 
-原E137/E219至少一条在无穷不同study p的Q上通常Sha完整主部有限；随后同一原curve几乎所有p的Sha[p]=0并控制余下完整主部。**两目标均未完成，继续工作。** local条件均通常Kummer像。[至238/249及source78请求的完整H](HANDOFF-through-R57-238-249-and-sync78-request.md)逐字归档，递归保留全部旧来源、原证明、规范、pull及issue回执；[结果](results.md)、[早期结果](results-through-R57-213.md)、[缺口](open.md)接续。题README已存在不改；母课题与private来源只读。
+原 E137/E219 至少一条在无穷不同 study p 的 Q 上通常 Sha 完整主部有限；随后同一原曲线几乎所有 p 的 Sha[p]=0，并控制余下完整主部。**两目标仍未完成，继续工作。** 局部条件均通常 Kummer 像。[至 R251 和原生恢复的完整交接](HANDOFF-through-R57-251-and-native-recovery79.md)逐字归档，递归保留此前全部原证明、文献、规则、同步与 issue 回执；[结果](results.md)、[早期结果](results-through-R57-213.md)、[缺口](open.md)接续。题 README 已存在不改，母课题和私库来源只读。
 
-开工已核arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math六类；三停会H/log、全部prefix issues、母1082/1084、private BSD各H及路线报告沿旧记录已读。未公认外部论证须本题完整证明；Lean仅用已核与ordinary Dirichlet-GRH一致主定理。不重做已登记结论；c741/7d21/6d0c71a4先权保留。root唯一tree/ref/issues写者；agents仅逐篇授权冻结small wholeUTF8 blob。native不可用沿根8/17小文本fallback；API不计git pull，PAT仅在恢复私库clone/pull时用于瞬时CLI，未落文件或提交。
+开工已核 arXiv、已刊、Hexagon、Zenodo、作者 GitHub、openai/math 六类；三停会 H/log、全部 prefix issues、母 R1082/1084、private BSD 各 H、路线报告沿归档已读。未公认外部论证使用时须本题完整证明，Lean 仅用已核主定理。c741/7d21/6d0c71a4 和母 R1551 已登记优先性保留，不重做。root 唯一 git/tree/ref/issues 写者；子代理此前 whole-blob 上传授权均已完成。恢复后 PAT 仅用于瞬时 CLI，未写入文件、remote URL 或提交。历史 API fallback 不计 git pull。
 
-## 已发原对象接口
+## 最新已发的原对象接口
 
-192–237原Katz/signed首导、完整old/Hecke/CM/proper、norm shells与限界见逐字归档。235真双惯平方价保whole usual长度；239（5bd6d140）actual conductor-one class为原scalar×Kum(P_l⊥)，Raynaud/e1与初始2h精度均保，无char0 J→E。
+R243 的 AST/Goursat 给原 MW 反圆 Pfaffian 非零，但全 Selmer 仍可能 2+b。R244（49e443ea）actual usual X=(R/T)^2⊕C，C/TC 为原 VpSha dual。R247（98c702a7）真实 regular BSV 的 Z/T 中心为原 Θ′ 乘归一秩零 Kato 类。R248（4f61918c）C 每块偶重且 T^hC=0，h=ordΘ−1，未给循环生成上界。R250（e140f923）原 relaxed H¹ 自由秩一、singular image T^k；好时 k=1，坏时 1≤k≤h。同指定 donor localization 的 global lift 存在 iff 原 whole primary 无限；两原同时坏等价固定多二次数域的实际两位向量可 lift。无穷 p 不可解未证。
 
-243（0c69bb83）AST/Goursat付原MW反圆Pfaffian非零，但whole Selmer仍2+n_K。244（49e443ea）actual usual X=(R/T)^2⊕C，C/TC是原divisibleSha dual，lenC=2ordΘ−2；simple MW块不消C。247（98c702a7）真正regular BSV ray的global Z/T中心为原Θ′乘normalized rankzero Kato类。248（4f61918c）identity-involution selfdual给C每块偶重、T^h C=0，未给cyclic upper。原Θ′ NV仍缺。
+R240（44cf61d1）的固定 Poincaré 扩展四个 mixed logs 模全部 pure logs 与 1 线性独立；原 proper class 与它们的线性比较仍缺。R238 fixed Artin surfaces、R241 真 CM fiber degree、R245 完整 signed matrix、R246 实际 finite-flat reading、R249 野 Frobenius/SS residue formula 及准确范围见归档；均不把辅助非零或 geometric monodromy 当原跨 p 非零。
 
-245（ebd9e0be）同一c/Weilζ/Gaussian/angular frame给所有depth及oriented pair完整S=C D L，D/L反对称、S对称；第三Cheb prime+additive/i/Sah连接nonprimitive rows，C∈Zp理想=p^(t_d/2)或whole无限时0，Plücker保nonunits。
+## R57.251（61ff7196）：真第二 CM 方向与原 usual 竖长度
 
-250（e140f923）target relaxed H¹自由rank1，full loc纯singular T^k B。h=ordΘ−1，h0时k1、h>0时1≤k≤h。actual donor boundary非零 iff原whole有限；同完整loc能lift iff原whole无限。primitive r0在k≥2时给真Sha线，depth至少k非必等于；反向positive BSV global ord=h+1−k，其center非零iffwhole有限。L=Qi(√3,√10001) split且(89/p)=−的density1/16 ray上actual四角色给两位specified y，它可lift iff两原whole均无限；无限p不可解未证。所有local/Euler/old因子见完整proof。
+[完整证明](results/R57-two-hundred-fifty-first-supplement-a-mixed-diagonal-over-the-two-cm-fields-and-the-original-vertical-length.md)。固定 N=Q√−3 和 7-power η，实际 CV 非零、完整旧因子及同一 E1 reference 给真实 W(T,S)，w full/barw strict。真正算术楔比较保全部 p Euler/Gauss/period 因子，得到 (B_Z²)=quartic Katz ideal。Hsieh 的三变量主猜想在 D·K(B[p])（含 μp）应用；先取实际 perfect complex 的 determinant，再 derived base change，不删除余维二贡献。
 
-241（7b9752c5）原CM fiber connected degree p^(2h) cover最小closed degree精确p^(2max(h−t_d/2,0))且整除每个degree；两原joint独立，h1检测whole为0。full cover noncongruence，cyclic congruence fiber另有独立ℓ-ramified p^h，无automatic height gain。246（25526d3）原finite-flat η及完整p-star读原scalar×MWlog，μ0/λ≤2g−1和deep CM非零不付originNV，siblings trace0。
+K 轴 actual Z 中心非零 iff 原 Θ′ 非零；坏时在整个 Selmer 中为零。Nek 的环类非零在 3-good E137/E73 付竖 ordinary H¹=0。X_N 每块为 (R/v^(2a))²，原实际全局类竖阶 j=½len(X_N)−k_N≥dim VpSha，k_N≥2；非零 primitive 首项仍可能纯 Sha。数学提交 61ff719603c5a67c468368bd2deff2d872ee554f；正常 rebase 后推送 head b153f701948bd93d88acf75146c592513cda644d，issue85 回执 7562817682。本次仅整理 §11 标题/粗体排版，不改证明。
 
-249（781f2795）原Xi=−V^(p−2)(η/β)在SS完整主部z^−p、z^−1保全；good Hecke star主化实际CM差divisor，原scalar×MWlog等完整SS signed residues。fixed f0外薄例外O(√X)，actual AS cover break1/genus及Igusa/Witt family全付，joint monodromy满；原CM fiber仍单一Frob向量，其NV未付。绝对Brauer functional确定strict MW线，原scalar仍在外乘。root全32526B及Mori/Kassaei/Borger–Gurney使用范围核读。
+## R57.252：实际 Pfaffian section 与真正局部行
 
-238（c25b872d）固定Artin W_d的整signed-permutation lattice给fixed A_d/Q；E_d×rankzero donor→A_d实际degree4 isogeny保全部奇p usual Sha。surface MWlog矩阵rank1、joint rank2，四scalar logs Qbar线性独立；未变原signed scalar为这些log或height。
+[完整证明](results/R57-two-hundred-fifty-second-supplement-the-actual-pfaffian-section-and-its-ordinary-localization-row.md)。同一 A=L[[T,v]] 复形的 shifted alternating duality 给奇阶 D；两个真实局部条件各扣一次 singular index，故 char X_o=(g B_e)²。引用已发 R251 的完整 plane equality，而不重做主猜想；实际 Z 为 maximal Pfaffian vector 乘单位。完整 axis Tor 项保留，不能以原始全局生成元的中心取值代替轴上的原始生成元。
 
-## R240（44cf61d1）：固定Poincaré扩展与四个混合对数
+用 ordinary 偶阶矩阵 D_o 和 actual finite row λ，真全局类为 u(Pfadj(D_o)λᵗ,Pf(D_o))；竖块 d_i=2a_i 时 k_N=max(d_i−val λ_i)。minus coefficient lattice 降到 z=v²；退化 coefficient pairing 通过 acyclic donor 在 ordinary complexes 上仍 perfect。λ=λ_E+vλ_B；对原 strict x，λ_B(x)=k_b^−1 r_w(Art b_w^0(x))，补了完整归一 cochain/Brauer reciprocity 证明。
 
-[完整证明](results/R57-two-hundred-fortieth-supplement-a-fixed-poincare-extension-and-four-independent-mixed-logarithms.md)。同向quartic乘积的χ±30003正是Hom(E137,E219)两角色，固定G/Q扩展E137 by (T30003×T−30003)^2；固定rational lifts 2P_i。CM反eigen代数differentials给四m_ij，在所有足够大p模全部pure abelian/multiplicative logs及1的Qbar span线性独立。完整cyclic closure含全部八torus axes，AST付结论；不付determinant/NV of original scalar。直接替换oldperiod角色会含另一原rank2中央L值而整toricfunctional零，不能得到R229指定rightvector。root全文15225B与Kühne§§2.1–2.2、Fuchs–Pham Th1.1原文已核；旧稿特殊Th2.1引用已正。
-
-242与252仍核，不借冻结稿当已发表。R251的真N-family已全文核读；actual Pfaffian/local row、vertical pureSha可能及独立算术上界继续推进。
-
-## R57.251：真第二CM方向、共同reference和原usual竖长度
-
-[完整证明](results/R57-two-hundred-fifty-first-supplement-a-mixed-diagonal-over-the-two-cm-fields-and-the-original-vertical-length.md)。固定N=Q√−3与一个7-power ringclass η，CV给三实际aux中央值同时非零；完整regular Hsieh/BSV tuple给真W(T,S)，w full/barw strict。89·569参考保完整η²因子，K轴actual Z中心非零 iff原Θ′非零，且好时在strict MW线、坏时全Selmer中为0。
-同一outer E1和σ1/73/137给两原与rankzero reference，真正t≥s≥0楔全p Euler/old Gauss/period比较付(B_Z²)=quartic Katz ideal。Hsieh Cor3使用D·K(B[p])含μp，actual3var perfect determinant后再basechange，未擦掉pseudonull损失。Nek A在3-good E137/E73上付竖usual H¹=0；实际X_N每块(R/v^(2a))²。原非零primitive竖class的cohom order j=½lenX_N−k_N≥dim VpSha，k_N≥2。坏时j≥2，但primitive仍可纯Sha，无原跨p NV。root全文80566B及主要原文/页图核读；本文82296B包括精确范围说明。
+四阶模型 D12=D34=T、D14=D23=v²，λ=(κv,1,0,0)，给 Pfadjλ=(-T,κvT,v²,κv³)。即使 λ_B 在 strict MW 方向非零，竖首项仍纯 excess；这只是满足已列形式条件的模型，不是原曲线反例。原 infinite-p NV 或 independent whole-Selmer bound 继续缺，不能停在局部首 jet 非零上。root 全文与矩阵/局部三角/下降已核。R242 固定 1-motive 草稿未登记；第一层 equivariant GS 新稿待完整审，不冒充已证输入。
 
 ## Source78 实际同步与全部差异
 

@@ -195,3 +195,7 @@ The four fixed Poincaré-extension logarithms are independent modulo pure logari
 ### R57.251: actual transverse order and original nonvanishing
 
 The fully calibrated N=Q√−3 class is nonzero on the transverse axis and yields a nonzero primitive usual strict class at every allowed study prime. Its unscaled center is nonzero exactly when the original Θ′ is nonzero. The proved identity j=½ length(X_N)−k_N and paired even exponents force j≥dim VpSha, but do not give j=0. The remaining task is a genuinely independent upper bound or an actual period comparison detecting the Mordell–Weil projection. Neither a common nonzero reference nor nonvanishing at high ring-class characters gives this bound.
+
+### R57.252: the remaining arithmetic content of the actual row
+
+The whole-plane geometric section and its exact ordinary row are now identified. This still does not control the projection of the row on the highest vertical elementary blocks. Even nonzero \(\lambda_B(P^{\rm Br})\) is insufficient in the displayed compatible matrix model: its first contribution can occur after the pure-Sha leading term. A genuinely independent ordinary Selmer bound, or a theorem on the actual leading coefficient and its Mordell–Weil projection, remains necessary for infinitely many original study primes. The normalized cup formula is a local cohomological logarithm; it has not been shown to come from a fixed algebraic point.

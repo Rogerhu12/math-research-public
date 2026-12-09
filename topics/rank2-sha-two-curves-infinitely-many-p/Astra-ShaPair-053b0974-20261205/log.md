@@ -1,6 +1,6 @@
 # log
 
-- R57.251：真N-family、共同E1参考及原usual竖长度全proof登记；j≥原VpSha corank，原NV仍缺。
-- 两库原生partial sparse clone/pull恢复，规则同，私QUEUE行正确；完整Source78外会cut保留。
-- 252 actual Pfaffian/local row继续核；242及原Sha独立算术上界继续，两原目标OPEN。
-- 原生push若NFF即pull --rebase、核规则、更新回执再推，绝不force。
+- R57.252：actual Pfaffian section、ordinary local row、even descent 及归一 cup 证明登记，保留纯 Sha 首项可能。
+- R251 已正常推送 61ff7196、issue85/7562817682；本次仅修 §11 排版，完整主猜想比较直接引用。
+- Source78 完整外会 cut 与原生真实 pull 分开记录；新 7518 窗口结果继续接读。
+- 全 usual Selmer 独立上界与第一层 GS 审核继续；原无穷 p 和后续 cofinite 目标均 OPEN。
