@@ -183,7 +183,13 @@ def run(root,notes,out,part,count):
                 s=clip(s,near,float(upper(LENGTH))-near)
                 sin=mod.local_sin(s*(NORM_PI/LENGTH))
                 sin=clip(sin,2*near/float(upper(LENGTH))*(1-1e-12),1.)
-                vref=(NORM_PI/LENGTH)*(NORM_PI/LENGTH)*5/36/(sin*sin)
+                # Square the positive interval monotonically at each endpoint.
+                # A centered sine ball multiplied by itself can straddle zero.
+                scale=(NORM_PI/LENGTH)*(NORM_PI/LENGTH)*5/36
+                bound=2*near/float(upper(LENGTH))*(1-1e-12)
+                sinlo=np.maximum(lower(sin),bound)
+                vref=Ball.endpoints(lower(scale)/upper(sin)**2*(1-1e-12),
+                                   upper(scale)/sinlo**2*(1+1e-12))
                 P=-qpp/(4*q*q)+5*qp*qp/(16*q*q*q)-H*qp/(4*q*q)+B/q
                 prod=rp*rm; ell=2*z*prod/(rp+rm)
                 val=2*z/(rp+rm)*(P-prod*vref)
