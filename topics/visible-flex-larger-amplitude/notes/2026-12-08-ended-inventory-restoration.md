@@ -117,3 +117,20 @@ Only whole source path/SHA256 pairs in522 literal role slots use the existing328
 | fixed-fejer-bfiveeighths-complete-normal-closed-parameter-binding.json | 56824 | aaea5c56271c950bca601b9c36c993d06ecd6e2764114be9b538c03414918e6d | 9b7a37178072982087c86ccc347450b832a16311 | 40968 |
 
 The reader grows1022B; documents shrink60354B, saving59332B net before this note. No scientific output is encoded. Preserve the archive dependency: fixed-fejer-J1845-complete-source-and-parameter-delivery.json names the ORIGINAL56824-byte bfiveeighths binding as an archived role dictionary. First restore that complete source with the updated reader and verify SHA256 aaea5c56271c950bca601b9c36c993d06ecd6e2764114be9b538c03414918e6d / Git9b7a37178072982087c86ccc347450b832a16311; only then supply it to the older archive-role reader. Never substitute the compact document for those original bytes. All prior layers remain available.
+
+## Eight reviewed whole-source role registries — R1500
+
+All1239 role labels and every scientific field remain literal. Only complete source path/SHA256 pairs are shared. The preceding328 identities remain unchanged;103 individually reviewed complete-file identities extend the table to431. The ordinary reader reproduces all40 old/new affected family lengths, SHA256s and Git identities in V8; the new eight documents also compare byte-for-byte with their complete original strings. Both modules remain below100000B. Publication checks49 current documents and52 historical stages natively.
+
+| File in computations/ | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| fixed-fejer-r732-R729-current-runtime-binding.json | 66334 | 425a1c0f484de848fdc66396623bc8e434b92bcfaf07216b49149a7324e7a195 | ba50a6fa07a086964c2c99c9fb2580c702427915 | 50459 |
+| fixed-fejer-r728-demanded-current-runtime-binding.json | 64597 | a8d1460c58f5293493366502ad3e615a61473b545818ceafa15d5d6730e033d6 | ca0f917cc278f4f612366a60bf2deea23e5fe1b6 | 48665 |
+| fixed-fejer-restoration-continuation-current-runtime-binding.json | 64341 | ad6980f8f1e57ce92eb442a57cc2c7f1584e9bec7c1ea876ce7a952e7ff2277c | 2f6776c3c86578152d5dfcf856c3d216da35c725 | 32244 |
+| fixed-fejer-halfwave-R729-current-runtime-binding.json | 64691 | dbda07a05feeb0bfdd1de2e363b9d003c9291e748cd51a2272247690065851b1 | e8e55f1aabf38b5237585693f38496027836a946 | 48504 |
+| fixed-fejer-r730-R729-current-runtime-binding.json | 61806 | f7eda4b71048b816288d8dc92a61db84def183861499117f93986258e86d62ce | 886a7bb94b171381f6df06890b3d4c745a7f750d | 45935 |
+| fixed-fejer-paired-halfwave-current-complete-runtime-binding.json | 57289 | 6d477857c8409c57de738459fada9952db50648fdf0074a24e12503802dee2b3 | 4e56ba5a601a3edd871a2aabbd9e402b91b7babb | 41346 |
+| fixed-fejer-halfwave-demanded-current-runtime-binding.json | 56473 | 87d9a2b614fadd29b5856a09334b8928994d36ce9df8343ee388c2274d2a0913 | d149d6722b350999d94b4a9b4652344b6d132c77 | 40410 |
+| fixed-fejer-r725-current-complete-runtime-binding.json | 50140 | 15b4f41ba0cf5eb7ed7f0c09a1652ac72b2d4c509510b71b2f73b570deda8653 | 8f2d14a6c1b18c436e47f7ffb52c2d42427728cd | 34297 |
+
+The source-role documents shrink143811B; reader growth2034B and table growth7101B give134676B net before this note. No coefficient, code body, result, condition, budget or command is encoded. For any existing consumer which names one of these whole original documents, first run the ordinary reader and verify the original full identity above, then supply those restored bytes. Preserve every prior restoration stage and the previously documented archive-role dependencies. The table is scripts/reviewed_whole_source_identity_tables.mjs; the reader is scripts/restore_inline_review_identity_columns.mjs.

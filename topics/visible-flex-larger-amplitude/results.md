@@ -103,3 +103,5 @@
 [Proof and complete sources](results/R1498-second-fixed-metric-fourjet-and-finite-area-obstruction.md): the actual54-order newmother hasanexact2/5root,fixed-gfourjet,H in(3.72486,3.72736),initialreach>=.79,D0<7.74. Its separatefiniteinverse-anglefamily hasfullsigned.01tube butstrictpositivearea;anycommonreferenceoperatorerror>.4654ppm(.01)/.1187ppm(.005),withcomponent/registrationqualificationexplicit. Allthreeoriginalwords,failedandpassedrootcovers,4syntaxfailures,4signedtubeand4area budgetsretained. No finitecommon-gor macroscopicflexfollows.
 
 - [R1499](results/R1499-shorter-exact-fourth-order-mother-and-its-own-tube.md): new exact2/5 mother H(2.111737,2.112060), fixed-g fourth jet and OWN initial reach>=.440,D0<4.390; all original short-mother and six-cap-moment budgets retained. Finite common-g macroscopic movie remains open.
+
+- [R1500](results/R1500-thick-eccentric-sphere-movie-and-its-intrinsic-distance-exclusion.md): an entire strong-C² sphere movie has reach>=1,D0<9.8,material>.215D0 and genuine broad-region image change; the same input has a strict registered common-metric operator gap>.240, with an exact-path re-registration obstruction.
