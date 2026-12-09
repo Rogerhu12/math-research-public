@@ -104,3 +104,16 @@ The preceding shared whole-file table has298 rows. Thirty additional individuall
 | fixed-fejer-complete-same-field-phase-mesh-delivery.json | 44741 | fa6a85964c6db08b455e0f77d173fd2463fd925212813eec8481a374c626651f | 2f446714a1d7bfd8cdbe327ab63ab0b2b4e304b8 | 31192 |
 
 Source-role dictionaries already archived by another mechanism were left unchanged. The shared table and reader keep every earlier lock and every historical restoration layer; this addition saves103965 bytes net before this administrative note. All new rows name complete source files, not coefficient slices or runtime data. Reader: scripts/restore_inline_review_identity_columns.mjs; local table: scripts/reviewed_whole_source_identity_tables.mjs. Apply the reader to a current file to recover its complete immediately preceding bytes; earlier stages continue as documented above.
+
+## Four additional reviewed whole-source role maps — R1499
+
+Only whole source path/SHA256 pairs in522 literal role slots use the existing328-row table; no rows are added. All role names, science, numbers, conditions, budgets, commands and results remain literal. The actual updated ordinary reader reproduced all32 affected old/new family byte strings and both hashes in V8. Native publication checks41 current documents and44 historical stages before commit.
+
+| File in computations/ | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| fixed-fejer-M320-closed-phase-grip-r718-delivery.json | 55993 | cbe563c62d0028517f35e287e436499b9c48a02e467b976d96221f3f510d4389 | e577e0835f33e6d3e5125bbf9285f0122eaecbce | 41242 |
+| fixed-fejer-bhalf-mu001-complete-parameter-delivery.json | 44073 | dd294cebe16832780c53980d891c0342c39acbd7875a930c4e971b527981f947 | cb4ba28b3a658273e2c904b7c7edb37face65407 | 28203 |
+| fixed-fejer-mathematical-progress-complete-delivery.json | 35727 | 6c033c9c636c92e03993139c086b676a022958b82bba6dc7a38bea5bdb4634b8 | a11f93b6b41f46a7e6ca55f64477fbdb1494b236 | 21850 |
+| fixed-fejer-bfiveeighths-complete-normal-closed-parameter-binding.json | 56824 | aaea5c56271c950bca601b9c36c993d06ecd6e2764114be9b538c03414918e6d | 9b7a37178072982087c86ccc347450b832a16311 | 40968 |
+
+The reader grows1022B; documents shrink60354B, saving59332B net before this note. No scientific output is encoded. Preserve the archive dependency: fixed-fejer-J1845-complete-source-and-parameter-delivery.json names the ORIGINAL56824-byte bfiveeighths binding as an archived role dictionary. First restore that complete source with the updated reader and verify SHA256 aaea5c56271c950bca601b9c36c993d06ecd6e2764114be9b538c03414918e6d / Git9b7a37178072982087c86ccc347450b832a16311; only then supply it to the older archive-role reader. Never substitute the compact document for those original bytes. All prior layers remain available.
