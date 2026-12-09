@@ -47,6 +47,46 @@ def true_velocity(st,pr,d,Q):
     return v+v.swapaxes(1,2)
 
 
+
+def pack_matrix(v):
+    return v[..., [0,1,1,2]].reshape(*v.shape[:-1],2,2)
+
+
+class HeldSites:
+    def __init__(self,path,raw):
+        d=np.load(path/'extra-real-held-time-and-material-whitened-torus-metric-rows.npz')
+        ids=d['site_index'];time=d['times'][d['time_index']];knots=d['knot_time']
+        self.q=d['time_index'];self.J=d['jacobian'];self.A=d['A']
+        self.lo=np.clip(np.searchsorted(knots,time,side='right')-1,0,len(knots)-2);self.hi=self.lo+1
+        w=(time-knots[self.lo])/(knots[self.hi]-knots[self.lo]);w=w*w*(3-2*w)
+        pc=raw['xyz'].transpose(0,3,1,2).reshape(len(knots),-1);nm=pc.shape[1]
+        self.left=(1-w)[:,None,None]*pack_matrix(np.einsum('nlj,nj->nl',self.J[:,:,:nm],pc[self.lo]))
+        self.right=w[:,None,None]*pack_matrix(np.einsum('nlj,nj->nl',self.J[:,:,:nm],pc[self.hi]))
+        self.physical=pack_matrix(np.moveaxis(self.J[:,:,nm:],-1,0))
+        self.target=d['target_shared'][:,ids];self.chart=d['target_chart'][ids]
+        self.epsilon=float(abs(np.linalg.eigvalsh(self.A)-1).max())
+
+    def inspect(self,x,n,e0):
+        col=n+1
+        delta=x[self.lo,None,None]*self.left+x[self.hi,None,None]*self.right+np.tensordot(x[col:col+3],self.physical,axes=1)
+        target=x[n]*self.chart+np.tensordot(x[col:col+3],self.target,axes=1)
+        rr=[];bb=[];worst=0.
+        for sign in (-1.,1.):
+            err=sign*(self.A+delta-np.eye(2))-(sign+e0)*target-(e0+x[-1])*np.eye(2)
+            eig,U=np.linalg.eigh(err);eps=eig[:,1];worst=max(worst,float(eps.max()))
+            ids=np.argsort(-eps)[:210]
+            im=np.array([np.flatnonzero(self.q==i)[np.argmax(eps[self.q==i])] for i in np.unique(self.q)])
+            ids=np.unique(np.r_[ids,im]);v=U[ids,:,1]
+            mat=np.zeros((len(ids),len(x)));irow=np.arange(len(ids))
+            def proj(t):return np.einsum('ni,nij,nj->n',v,t[ids],v)
+            mat[irow,self.lo[ids]]=sign*proj(self.left)
+            mat[irow,self.hi[ids]]=sign*proj(self.right)
+            mat[:,n]=-(sign+e0)*proj(self.chart)
+            for h in range(3):mat[:,col+h]=proj(sign*self.physical[h]-(sign+e0)*self.target[h])
+            mat[:,-1]=-1.;rr.append(mat);bb.extend(e0-sign*(proj(self.A)-1.))
+        return worst,rr,bb
+
+
 def main():
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     raw=dict(np.load(p/'actual-local-cartesian-shape-direction-and-entire-spatial-comparison-target.npz'))
@@ -68,7 +108,8 @@ def main():
     g,ch,props=forward_forms(raw,cmp,bank['sites'])
     Q=np.linalg.inv(np.linalg.cholesky(g));Qt=Q.swapaxes(1,2)
     A=Q@G@Qt;dH=Q@ch@Qt;dS=np.array([Q@v@Qt for v in props])
-    e0=float(np.max(abs(np.linalg.eigvalsh(A)-1)))
+    held=HeldSites(p,raw)
+    e0=max(held.epsilon,float(np.max(abs(np.linalg.eigvalsh(A)-1))))
     phases=[];dA=[];dR=[]
     for i,t in enumerate(tt):
         base=p/f'sparse-actual-phase-{i:02d}'
@@ -99,7 +140,7 @@ def main():
         rr=np.zeros(ny);rr[a:a+2]=[1-z,z];L=np.vstack([L,rr])
         rhs=np.r_[rhs,max(.025,1.1*max(valid,default=0))]
     lim=[window[k] for k in ('half_H00','half_H01','half_log_area')]
-    bounds=[(0.,1.)]*n+[(0.,1.)]+[(-v,v) for v in lim]+[(-.003,.003)]*2+[(-.0015,min(.002,window['cap_relative_upper'])),(-.10,.01)]
+    bounds=[(-.20,1.)]*n+[(-1.,1.)]+[(-v,v) for v in lim]+[(-.003,.003)]*2+[(-.0015,min(.002,window['cap_relative_upper'])),(-.10,.01)]
     obj=np.zeros(ny);obj[-1]=1.;x=np.zeros(ny);history=[];best=(np.inf,None)
     for it in range(38):
         delta=x[:n,None,None,None]*dA+np.tensordot(x[col:col+3],dR,axes=(0,0))
@@ -116,6 +157,8 @@ def main():
                 mat[:,col+h]=np.einsum('ni,nij,nj->n',v,sign*dR[h,ti,pp]-(sign+e0)*dS[h,pp],v)
             mat[:,-1]=-1
             add.append(mat);br.extend(e0-sign*(np.einsum('ni,nij,nj->n',v,A[ti,pp],v)-1))
+        new_excess,new_rows,new_right=held.inspect(x,n,e0)
+        worst=max(worst,new_excess);add.extend(new_rows);br.extend(new_right)
         safe=float(x[-1]+worst)
         if safe<best[0]:best=safe,x.copy()
         history.append([it,e0+safe,worst])
@@ -131,7 +174,7 @@ def main():
     np.savez_compressed(out/'common-period-and-area-released-time-local-shape-direction.npz',**raw)
     row=dict(initial=e0,full_linear_bound=e0+margin,phase_factors=x[:n],chart=x[n],
              common_period_area=x[col:col+3],cap_relative=x[-2],history=history,
-             positive_center_linear_excess=float(np.max(wrate@x-wr)),certified_intrinsic_window=lim)
+             positive_center_linear_excess=float(np.max(wrate@x-wr)),certified_intrinsic_window=lim,extra_held_site_times=len(held.A),held_baseline=held.epsilon)
     report(out,'joint-shared-period-area-and-variable-time-physical-torus-factors.json',row)
     print('actual centered tensor, genuine common periods, area and complete world directions',row,flush=True)
 
