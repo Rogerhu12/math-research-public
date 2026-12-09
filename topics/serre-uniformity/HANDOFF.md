@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：quarter_height
+
+**R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target.md)。任一实际指定Mordell靶rank0，完整原height统一 h(J)≤L(p)/2+Cp²=(1/4+o(1))p²log p（含整J，C有效绝对）。固定D_(3,∞) Brandt系数空间的短闭步迹、stabilizer权与6正则树球多项式给a5=0系统O(p/log p)；T5先消其余系统，整Hecke对应范数exp(Cp)，归一周期≥exp(−Cp)。全部真实输入平移的Schur–Plancherel给实处首系数平方，和各有限pole的同一Norm精确抵消，无重复算范数。接旧sharp cubic/Gaussian full-layer lower bound，整J的非三倍v_pJ或δ3/9排足够大p的二层；任另一异常r与p若一者有非三倍正接触则不许r≥p，p有接触时r≤(1/√2+o)p、两者皆有时≤(1/(2√2)+o)p。新3同源变量m消费者必有own cubic接触，故其整/非整二层均排且p为唯一最大；第一层孤立p仍未绝对界。
+
+主代理全文17425字及实际新3同源应用独核：JL固定3型、有限compact/类代表不随p，闭步transport按标量规范norm1或5后整判别式≤C^l，p>C^l给regular finite character≤2，scalar项精确为tree return/|Γ|；positive trace平方取R=c logp得nullity界。查Weinstein原inertial type与Voight41的Brandt邻接/自伴模型；亲读旧sharp cubic正文(1)–(4)及Gaussian(1)–(7)，两侧确为同一h(J)，混合层2^(t−1)费用保留。全g先真torsion/真零复积分后外部Fourier，Arch与finite只用同一norm；原p仅有一rankzero前件，未推普遍零秩。
+
+本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
