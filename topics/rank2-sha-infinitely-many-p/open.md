@@ -51,6 +51,27 @@ $-\log4\,m^2+o(m^2)$ 的解析上界。保原槽的第一变换为
 
 Matsusaka/Bachmann 的真实固定矩阵在其自身区间上有 $13$ 与 $13.5$ 的二次指数矛盾；原加权 Cauchy 子式和短log尚未取得相应坏专属矩阵恒等式。原首 Cartier 多个零、首位留数关系和另一行的单位皆有无条件部分，不能据此宣称坏素使全矩阵降秩。
 
+### 两条固定Euler阶梯与同一矩阵上的实际节省
+
+令 $C=W/(AB)$，$D_\epsilon=3\theta+6-\epsilon$，
+$P_{0,\epsilon}=(f_2W/B)(A/B)^\epsilon$，
+$P_{s,\epsilon}=CD_\epsilon^{-1}P_{s-1,\epsilon}$。这些都是固定特征零函数；取惯性 $\epsilon=1$、普通 $\epsilon=-1$ 时，
+\[
+ [v^n]P_{s,\epsilon}U^p=x_0^{-n}y_{p+\epsilon}/p^s,\qquad
+ n=(p+\epsilon)/3-2,\quad x_0=-4/27.
+\]
+所有低于$n$的系数整，最高系数整或被$p$整除准确等价右侧的相应赋值。坏惯性主部额外给 $P_{1,+,n},P_{2,+,n}$ 模$p$为零；坏普通主部额外给 $P_{2,-,n},P_{3,-,n}$ 模$p$为零。两符号任意有限阶核在 $\mathbf C(v)$ 上独立，真正block-Hankel在$O(m)$行内满列秩；这尚不规定坏素下整块秩亏。
+
+进一步取**同一个**有理系数函数
+\[
+ \mathcal B(v)=v^{-2}\big((Z\partial_Z)^2-1\big)^{-6}Y.
+\]
+每个$m$有固定行excess $d$内的原非零Hankel子式；在
+$m+d\le n\le2m-2$ 的素数带，$L=2m-1-n+O(d)$，实际允许负Smith长度在惯性侧从$5L$降至至多$3L$、普通侧从$4L$降至至多$2L$。若研究曲线只有有限个有限主部素数，这两带在**同一矩阵**上合计节省 $(3+o(1))m^2$。这只是相对无条件上界的节省，没有假定普通单位或$N_p(1)$单位具有某个密度。
+
+同一行窗的最大原有理minor现有匹配两侧估计：
+$\log\Delta_m=-\log4\,m^2+o(m^2)$。正权矩的Chebyshev节点盒下界经Cauchy–Binet回到原有理矩阵；不同阶核的同阶已选det比，其复log为$o(m^2)$。**正在补的账**是所有其余素数的真实负格，以及比较det商时分母的正Smith因子。高Euler核的首圈仍有非零log残数，不能用中心坏条件把全p-curvature当零。另一较低成本通道是保留首阶primitive和精确加权 $P_1U^p$，用det为1的双边Toeplitz变换研究完整短log校正。[R1557](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)
+
 ### 真实 degree-p parent、整格与完整 Jacobi 根权
 
 第一 $A$ 圈的 $h$ 个根是原CM点的 level1 quotient；第一 $B$ 圈的 $M$ 个根是真 cyclic $p^2$ quotient。真实 parent 扩张
@@ -135,7 +156,19 @@ $\sum_{r\bmod p^2}^{*}q_p(r)^2m_E^+(r/p^2)$；后者已有原整数 Hamilton 表
 \[
  2v_pr_D(n)\ge2(m+1)+\log_p\#\Sha[p^{m+1}].
 \]
-固定 $p$ 时 eventual $m+O_p(1)$ 增长等价通常有限。三域在任一研究素数处有零个或两个 inert 标记；inert norm 在所有 primitive columns 上为单位，split norm 的两个零方向仍须保留。**正在继续：** 在真实整普通 cochain 上计算这些有理读数的权导数，明确固定有限 Hecke 投影和链边界，证明一次实际非零；norm多项式为单位本身不够。[R1556](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)
+固定 $p$ 时 eventual $m+O_p(1)$ 增长等价通常有限。三域在任一研究素数处有零个或两个 inert 标记；inert norm 在所有 primitive columns 上为单位，split norm 的两个零方向仍须保留。[R1556](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)
+
+R1559 已把这里的实际首导化为权二配对。固定 tame Hecke polynomial $e$ 给真实有限有理2-chain $\partial K_D=eC_T$；将整个原norm cycle及边界按权提升后逐simplex除$T$，未知eigencocycle导数完全消去。深旧level的整ordinary控制和forward父点一并保留，得到
+\[
+ \mathscr H_D'(0)
+ =\frac{\langle\mu_{p,0},L_{p,D}\rangle}
+ {(1-\alpha^{-2})\langle F_0,C_R\rangle}.
+\]
+分母是已支付的单位，$L_{p,D}$ 是真正projective log cycle；模$p$在完整$p^2$方向上是原Fermat商有限配对。**全精度配对非零等价通常有限；模$p$非零则整个主部为零。**
+
+同一四值还给 definite 判别式3模型上 $K=\mathbf Q(\sqrt{-3})$ 的两个真实CM标记：
+$r_K(n)^2=(L_1/L_6)^2/6$。保留研究$p$两条轴的准确Euler因子后，其有界普通函数 $\mathscr D_p(T)$ 的常数和一阶恒零；目标二阶系数非零恰等价通常有限。两个有限Hecke算子在完整test columns逐项消去常数与模$p$一阶，故 $[T^2]\mathscr D_p\bmod p$ 已是同一固定weight2类的明确二次Fermat配对，所有父点和旧投影均在。两real标记$5,30$都inert时有同一固定有理符号的
+$\mathscr D_p=c\,\mathscr H_5\mathscr H_{30}$。**下一任务是这些原配对的横向非零或全精度非零；不能把整个函数不恒零当成目标二阶已非零。** [R1559](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)
 
 ### 原有限域整差分与固定序列仍保留
 
@@ -186,7 +219,15 @@ $E[p^{a-\max_i|S_i|}]$。单个纯惯型至多读一层；深度$a$依赖共同�
 \]
 必须杀整个global正常闭包。$\Psi$ 通过此商。有限平坦 Serre 降层表明，其residual Hecke系统来自固定level389和Eisenstein；Sturm界65给独立于 $q,p,a$ 的整多项式 $P(T_\ell,\ell\le65)$。除固定有限素数后，其Fitting projector精确筛出原E residual块，并在原几何商各深度为恒等。
 
-真正congruent且residual在q无分歧的 $p^t$ 惯型lift，局部系数域还满足degree至少 $\varphi(p^t)$。不能由惯性特征模$\lambda$等于1推得residual无分歧，也不能把全惯型的复平均直接当作此整商。当前继续处理全multiplicity格、真实q处条件与原Heegner指数。[R1558](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)
+真正congruent且residual在q无分歧的 $p^t$ 惯型lift，局部系数域还满足degree至少 $\varphi(p^t)$。不能由惯性特征模$\lambda$等于1推得residual无分歧，也不能把全惯型的复平均直接当作此整商。这部分整格现已完成：固定最小 $R=T=\mathbf Z_p$ 经忠实像环的两列模型，支付 finite-flat、determinant、389最小条件及非交换nilpotent层，给整个真E块
+$D\simeq T_pE\otimes X$，$X$ 为有限trivial乘数群，允许全部非自由初等因子。
+
+不过扩大坐标没有降低原Sha障碍。对每个 $G_{\mathbf Q}$-equivariant $\mu:B_q[p^a]\to E[p^a]$，q处全部当地Kummer像准确为transverse条件；两真实辅助素的norm、descent和finite–singular关系不需$\mu$升精度。每个finite-artinian vertex的free cyclic line和stub归纳给
+\[
+ \operatorname{ord}(\mu_*\delta P_F)
+ \mid p^{\max(0,a-\frac12\operatorname{length}\Sha(E)[p^a])}
+\]
+在通常主部有限时成立，无限时所有坐标都为零。充分大ordinary$p$的深q原$\Psi$达到该半长度界，因此全Hom空间仍共享原$H_p$。**当前转向独立跨$p$输入或真实Heegner指数的上界，不再把增加乘数坐标当作去掉共同因子。** [R1558](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)
 
 ### 与既有共同Sha因子、theta及有限层判据的连接
 
