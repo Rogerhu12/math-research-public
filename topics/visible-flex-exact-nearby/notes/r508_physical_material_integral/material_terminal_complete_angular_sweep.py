@@ -182,7 +182,7 @@ def pack_port(M,er,field,neg,gram):
                 fourier=c,ferr=e,rowRadius=rfee,errors=er,field=field,negative=neg,gram=gram)
 
 
-def combine_port(L,H,sgn):
+def combine_port(L,H,sgn,mean_only=False):
     from fractions import Fraction as F
     from material_terminal_merge_backward import inertia
     from material_terminal_matched_source_merge import physical_budgets
@@ -221,6 +221,26 @@ def combine_port(L,H,sgn):
         raise ValueError('complete material inertia')
     pi=np.asarray(solve(rat,[[F(i==j) for j in range(6)] for i in range(6)]),float)
     yy=np.asarray(y,float)
+    if mean_only:
+        # The angular integral only uses the diagonal of the conditioned
+        # covariance. Contract its six real ports before summing any Fourier bins.
+        j=3*np.arange(n)
+        center=np.sum(yy*(pi@yy),axis=0)
+        size=abs(yy).T@(abs(pi)@abs(yy).sum(axis=1))
+        diag=center+ey*UP+2.1e-13*size+1e-220
+        norm=[]
+        for strip in (0.,.0009,.00225,.005):
+            for order in range(3):
+                wt=np.where(j,.5,1.)*j**(2*order)*np.cosh(2*j*strip)
+                d=float(np.dot(wt,diag))
+                err=2e-13*np.dot(wt,abs(diag))+1e-220
+                k=len(norm)
+                val=(d-L['fourier'][k,0]+H['fourier'][k,0]+err+
+                     L['ferr'][k]+H['ferr'][k]+3e-15*(abs(d)+abs(L['fourier'][k,0])+
+                                                        abs(H['fourier'][k,0])))
+                if val<=0:raise ArithmeticError('lost positive angular mean')
+                norm.append(val*UP/(2*EPS**2))
+        return np.asarray(norm).reshape(4,3)
     C=yy.T@(pi@yy)
     e=2e-13*((abs(yy).T@abs(pi))@abs(yy))+1e-230
     C=(C+C.T)*.5
