@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "half_width": "11/10",
+      "q_fraction": "1/4"
+    },
+    {
+      "half_width": "23/20",
+      "q_fraction": "1/4"
+    }
+  ],
+  "left_slopes": [
+    "1/4",
+    "4"
+  ],
+  "new_core_normal_radius": "27/100",
+  "backward_cells": 2048,
+  "forward_cells": 16384,
+  "taylor_order": 24,
+  "arb_precision_bits": 384,
+  "scope": "First directed entire-core normal-pipe and actual meridian length bounds for the compact inputs. The larger closed flat-port diameter budget is used to exclude the old steep references by a true point, while retaining a genuinely changed slope. Not a nonlinear closed family."
+}

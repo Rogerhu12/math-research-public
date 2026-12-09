@@ -179,3 +179,5 @@
 - [A mixed annular branch with a tilted and displaced inner rigid plate](results/R940-a-two-frequency-annular-height-branch-has-a-truly-tilted-and-displaced-inner-rigid-plate.md).
 
 - [任意有限个角模在极短对数径窗的共同正坡度精确传递](results/R940-any-finite-list-of-angular-height-transfers-can-be-matched-exactly-on-a-logarithmically-short-annulus.md)，可真实同时接两平端；全频余量、整图曲率及混合端姿须在同一新输入另付。
+
+- [真实闭面中的平圆强制D≥2(R+reach)](results/R940-a-flat-circular-port-forces-the-closed-diameter-to-exceed-its-diameter-by-two-reach-radii.md)：两内侧真滚球直接给出，题内D0≥2.5R、reach≥R/4；不要求凸外帽或小内口，原compact核.2R门不能作完整预算。

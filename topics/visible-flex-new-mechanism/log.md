@@ -85,3 +85,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 从48291602747的T1.1/1.15、q右分数1/4、左坡4两真中央输入发新κ控制；左log径长.5/.75，右.01/.02，6控制同时检两模齐次线与真正r/w/高度/焦。中央段不重算。端目标是共纯幂界面，还不是真平尾；所有新的曲率/高度都算入，暂不冒非线性闭物。
 
 - 2026-12-09 11:49 UTC，B从真367物+28材图连续38次改世界至405，独立两谱误.188038/.188738、焦.981591/.983641。[回执与固定g](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)；[短对数径窗多模精确传递](results/R940-any-finite-list-of-angular-height-transfers-can-be-matched-exactly-on-a-logarithmically-short-annulus.md)仅付有限模线性端接。
+
+## 2026-12-09 11:57:22 UTC — 真闭外平圆增加两条法管半径
+
+严格推出D≥2(R+reach)、本题D0≥2.5R/所需reach≥R/4。48293364808的八新接段只有T1.15/f1/4两右段在2e−6有限模门下匹配，左段未匹配；所有数据保art16279752004。但原左坡4中央的.2R焦预算不足完整闭物，故本次换左坡1/4，首次提交整核Arb半径/高度/经长和全法球界，并对原坡4付真实单足排除。新源沿已保存配置，不借右段小焦作完整物通过。
