@@ -466,3 +466,5 @@
 - [R940 — Fixed-material residual majorant for the true periodic GC shoulder and its full world two-jet](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md): incoming singular exchange is nonexpansive; only known approximate angular derivatives enter the error coefficient. Includes cancellation at z=0, skew-frame stability and all world two-jet defects. New full-cell defect inputs still require actual evaluation.
 
 - [R940：可达区间权与局部真六喷](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)：共同权取入口倒曲率平方在速度可达圆区间的最大值，沿双特征不减；保持原C而输入改ρ/W，无log权梯度惩罚，逐胞正分母恢复k/m/n并经skew框架传位置六喷。条件式，未填实际全胞残差。
+
+- [R940，真末焦超限、局部物理修复与完整三分量共同张量](results/R940-an-enclosed-terminal-principal-curvature-excludes-the-eight-step-torus-and-a-local-physical-correction-restores-the-same-missed-point.md)。同一有向末足的归一曲率由大于1.00001515修到小于.99207475，随后在修正实体上将121时全三Gram峰降到.40459871。独立释放物理H/A的三分之八族已用其真初径证双签和像动。
