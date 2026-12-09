@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09 17:01 UTC。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09 17:34 UTC。未完成，继续闭题。**
 [完整16:43交接](https://github.com/Rogerhu12/math-research-public/blob/3ca7a94c3d794a8abaa987b575b79e1480d68072/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保所有原输入、结论、失败与递归历史，9920B、blob180f4fef036e2a19c5ab3a3dd507df00b3a0063e。私QUEUE179150e仍进行中；[results](results.md)/[open](open.md)/[GAPS](GAPS.md)及[逐次台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保各科学与执行收据。
 
 ## 验收、规矩与实际同步
@@ -8,8 +8,8 @@
 同一连通闭M/固定g、C²连续精确C²嵌入族；两个实质真开握逐点全时固定、各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。南极小盘/孤立点不合，所有门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每次核根/题README，有变只读diff立即遵循；CAS先实际pull再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，故障/阶段结果/时长不收尾。
 已读根/题blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。
-最新root亲读actualpull **16:54:45.139043Z@8397e8776a8fa6aa3ad4ab7e8fc8745539b8f423**，run48354891718/job148485260356，双规原同；下次≤17:54 UTC。另亲读六真高行三pull，最后16:51:14.788366162@aa68b168，全文UTC/HEAD/双blob存台账。
-16:47 CAS后pure48227060959/job148480406556实际**16:47:51.597027Z@56b0f10348a6739708ee5e0af9025a705b546d57**，双规原同，root/amp亲读再推余两笔78d512b7/39bb8a24成功。实tree d64e3a31e8a14ac2285877ad0a6454e618190111：199556347B、余443653B、18568文件；其后题内增49221B及入口另计，仍有余量。native16:37:54仍不可用，继续实际Actions。两次CAS、BK启动故障与所有重试完整保台账。
+最新root亲读actualpull **17:32:02.580411Z@35237f4f125b0c89c456229ef7f1436458e206d0**，pure48227060959/job148513511415，双规原同；下次≤18:32 UTC。另亲读六真高行三pull，最后16:51:14.788366162@aa68b168，全文UTC/HEAD/双blob存台账。
+16:47 CAS后pure48227060959/job148480406556实际**16:47:51.597027Z@56b0f10348a6739708ee5e0af9025a705b546d57**，双规原同，root/amp亲读再推余两笔78d512b7/39bb8a24成功。最新17:32:04.802872实tree30ad9b16e60bddbdbd2f56ca8f7b75354038444c：199643527B、余356473B、18574文件；新代数正式16283B及后笔另计。native17:08:48再试仍不可用。17:16:35共享quota403，root17:18:40/17:22:48退避失败、17:31:10恢复，后台科学照跑；恢复先作上述实际pull核规。
 
 ## 真正仍未闭
 
@@ -45,6 +45,7 @@ amp另备内部I与原P6测试的真实分部价：每元两端全付，不假�
 
 原R628全512+3607/33043叶、原R596允许集、八槽<.000999135335全部已成；15输入续art16291076064。原2e7c5aab Γ_f<5.587302e−14、Γ_post<6.035906e−14、bareδξ<1.503783e−9、held<2.538909e−9仍只属其定义。单方向Gauss高余H1*<1.563137e−11不是uniform。
 [两真C²软方向/Taylor](notes/2026-12-09-e68bc6c3-R633-two-closed-material-directions.md)f4165cc9：原V1,V3/q真K typed/raw σmin>9.99695e−6/9.98940e−6；z=Vα+zc、Q*A zc=0非H1正交。全6二/8三run48338167897/art16303221268：t=|α1|+|α3|，两q二次<(158.320,146.462)t²、三次<(1525.525,1348.171)t³；固定g纯V四阶后<1.20e19t⁴/(1−t/.00065)。zc/高/参数/phase须另付。原q全H1 Gram≥57.19330967I、归一Z′dualGram<8.473978e−16，原7形Riesz已存。
-**新c**源d3467210/reader4a18df37/wff67f6eb4、run48342800994做24真实lower/原全709核，复用原upper16260896869。已13片成功；lower位移2.2e−8、目标c=1e−8；原2.43e−10/4.79154174e−10是源Young reserve，不是谱移位。保R608ordinary2.253431e−10、真Z、四ports、两q rank2和两原源。全实际惯性/端部/源门未过前不发布新c。
+**新c**源d3467210/reader4a18df37/wff67f6eb4、run48342800994做24真实lower/原全709核，复用原upper16260896869。17:31已23/24片成功、末23仍运行；lower位移2.2e−8、目标c=1e−8；原2.43e−10/4.79154174e−10是源Young reserve，不是谱移位。保R608ordinary2.253431e−10、真Z、四ports、两q rank2和两原源。全实际惯性/端部/源门未过前不发布新c。
+[局部Darboux补偿](notes/2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md) **c6cd7bfe** 已正式：两精确分部式、全部旧[qτ]边项、cut过渡、正权投影及H1合法性/全高返、flat连接项/typed定行列式导数齐。原P6导跳通常使Cw跳，不能直接插H−1；换C²V须付全盒价。仅代数闭，不称uniform数门已过。
 matching备仅对真实小terminal的有向两端再价；若改为PBB*P逆，控制/两软K必须重建，不能赋原B⁻¹P的旧数。变系数Darboux分部与weighted angular test须保所有高返回、4118面跳；q→C²V改测在全盒付uniform H1*价，不能借单一方向的余项。
 R494 D<4.212、gripdiam>4、未配准Hausdorff>.21080102；R576全Euclid含反射分离、δ<.00009572，reach≥1/7.5>.03D。R632 selector只在其原强域；全部最终必须同一完整raw零、同一固定g全时族。
