@@ -69,6 +69,11 @@ jobs:
               raise RuntimeError(p.stderr.decode()[:600])
           def sha(path):
               with path.open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
+          if 'registration_only_commit' in cfg:
+              registered=get('runs?head_sha='+cfg['registration_only_commit']+'&event=push&per_page=100')
+              prior=[r for r in registered['workflow_runs'] if r.get('path')==cfg['expected_workflow_path'] or r.get('name')==cfg['expected_workflow_name']]
+              assert not prior,'The original target run unexpectedly exists; inspect it instead of repeating science'
+              print('ACTUAL_ORIGINAL_HARD_DIAMETER_REGISTRATION_HAS_NO_TARGET_RUN',cfg['registration_only_commit'],flush=True)
           receipts=[]
           for entry in cfg['restore']:
               run=get('runs/'+str(entry['run']))

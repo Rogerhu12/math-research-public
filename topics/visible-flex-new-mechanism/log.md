@@ -406,3 +406,8 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 48231662050/J148056740634/art16254266334，源ff3cd632、有效cfg a042c2c6。实际五新联合步，配对d0e15aa1/85df7ac7、state2350418e；D9.508514630495597/r.9508514630495598。409560旧bank焦.999471过，1098768独立Gram.12198827、焦1.00240594仍失败；永久25304旧拒试足保留，实际选31872。第六锥MaxTime后全8α的Gram均不降，整方向拒掉；全部科学3642.646秒。完整[实际回执](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)，无全管/1ppm声明。后继48238514602已实际只从此配对进入新+.1ΔD科学，没有重旧方向。首次提交在main移动时CAS未生效，重新取main及README后按同一非force流程重接。
 
 - 2026-12-09 05:56 UTC. On physical successor 48234142864 the 71 newly selected material arcs passed all three curvature/length and normal-rotation node tests. Run 48239569813, artifact 16253607419. [Result](results/R940-one-short-material-arc-bounds-both-endpoint-rolling-balls-on-the-actual-selected-torus.md).
+
+
+## 2026-12-09 06:03 UTC — 新硬区宿主注册后唯一激活
+
+bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标run/job；重复状态读只见无关旧invalid工作流48239864846，不能把它当本次科学失败或完成。其他已注册新native继续正常。现宿主已在main，更新同一精确cfg路径作唯一激活；恢复器先查bbd原触发，若目标run意外出现即拒绝重复科学。数学源、已付缓存、物形和参数均不变；原新半径计算仍为0次，待本次实际返回。
