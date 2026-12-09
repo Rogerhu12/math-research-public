@@ -195,3 +195,20 @@ $$
 **必须使用真正全局q-unramified商。** 在 $B_q[p^a]$ 中杀去全部global conjugates的 $(I_q-1)$ 像后，固定level389和Sturm界65给独立于q的residual E投影。纯惯性特征模$\lambda$为1仍允许residual transvection；真E-congruent的pure-$p^t$ lift局部系数degree至少 $\varphi(p^t)$。全惯型复平均不等于这个整商上的非零。全multiplicity的表示和其Heegner迹评价需要分别处理。[R1558](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)
 
 截至此处，归一、全trace、整数格、相同Sha因子及真实同源的连接均比前页更明确；跨无穷研究素数的非零/独立指数上界仍未完成。主问题页已逐字归档后更新为当前入口，旧未解命题均沿归档保留。
+
+
+## 最新可直接继续的两条横向任务
+
+### 同一固定矩阵的全prime账
+
+两符号固定Euler阶梯满足精确分部恒等式，而非模$p$的形式猜测。新的单一有理系数核
+$\mathcal B=v^{-2}((Z\partial_Z)^2-1)^{-6}Y$
+在所有大研究$p$使用同一原矩阵。坏通常主部在$m+d\le(p+\epsilon)/3-2\le2m-2$这段给精确负Smith改进：inert $5L\to\le3L$，ordinary $4L\to\le2L$，加权总计$(3+o(1))m^2$。这些是实际允许分母长度的上下预算差，不假设无条件预算在某个密度上达到。
+
+解析端也已匹配：固定行窗最大原有理minor有$\log\Delta_m=-\log4\,m^2+o(m^2)$；不同阶核的同阶所选det比，其复log为$o(m^2)$。真正剩余的是所有其余$p$的负格，以及若比较det商则分母矩阵的正Smith因子。高阶primitive首A/B圈仍有真log残数；原中心额外两层不能直接改善整个绝对收敛半径。较低阶的另一个具体入口保留$P_1U^p$完整加权corner，通过det为1的双边Toeplitz变换付短log。完整parent系数像的$p/12+O(1)$维数，只能用于真正被写成该像的列；constant trace Gram已知rank约$p/3$，不容互换。[R1557](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)
+
+### 原weight-two配对的非零
+
+实二次cycle的首个权导数已由固定Hecke boundary及逐simplex除$T$化为真正weight-two projective log配对。definite判别式3的同CM点又给两个真标记的普通函数$\mathscr D_p$；其常数和一阶无条件零，**二阶非零才等价通常有限**，并非已证每个$p$都恰有二阶。两个有限Hecke算子逐项消掉未知eigencocycle导数，目标模$p$槽已是固定类的有限Fermat二次配对。两real inert标记处有同一固定有理符号的$\mathscr D_p=c\mathscr H_5\mathscr H_{30}$。现在要证明原配对跨无穷不同$p$非零，或取得全精度非零；整个函数不恒零、局部norm为单位、以及各旧模型的非零都不代替此槽。[R1559](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)
+
+全Cartan乘数空间的表示已由最小R=T精确识别，任意坐标的q-Kummer像也已为真transverse。有限artinian stub归纳给**所有**坐标共同的通常Sha半长度因子，ordinary深q原坐标达到该界。因而增加该空间的坐标没有降低$H_p$，后续应采用独立跨$p$输入或给原Heegner子群的独立指数上界。[R1558](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)
