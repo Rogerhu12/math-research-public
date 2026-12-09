@@ -1,0 +1,86 @@
+name: Transport three longer signed physical collars and measure full rim frames
+on:
+  push:
+    branches: [osc-s4-signed-physical-lengths-20261209]
+    paths: [.github/workflows/larger-6b811939-osc-exact.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    strategy:
+      fail-fast: false
+      matrix:
+        length: ['0.04','0.07','0.10']
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            old=$(git rev-parse "$base:$p")
+            now=$(git rev-parse "HEAD:$p")
+            if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; fi
+            cat "$p" >/dev/null
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the exact two parents and changed physical signed collars
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/osc-frenet"
+          cd "$RUNNER_TEMP/osc-frenet"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('778e3511dc95b96772720cccea38680bd8288528',5004)]:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert meta['size']==size<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==size and hashlib.sha1(b'blob '+str(size).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
+                  pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile *.py
+      - name: Develop the two new curvature fields and measure the physical rims
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/osc-frenet"
+          mkdir -p runtime
+          python quarter_screw_long_signed.py '${{ matrix.length }}' | tee runtime/registered-scalars.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osc-s4-long-${{ matrix.length }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/osc-frenet/runtime/
+          if-no-files-found: warn
+          retention-days: 30
