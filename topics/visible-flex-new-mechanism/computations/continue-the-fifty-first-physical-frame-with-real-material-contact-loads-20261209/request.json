@@ -169,5 +169,6 @@
   "diagnostic_count_per_constraint": 110,
   "control_trust": 0.004,
   "stages": 5,
-  "inner_steps": 10
+  "inner_steps": 10,
+  "history": "Run 48242489683 stopped before evaluating any original feet, derivative, objective or step at a bit-comparison of repeated floating-point development of the rejected earlier shape. Restore the stored exact position and radial traces for active-point discovery. New solutions start at the actual 51st parent."
 }
