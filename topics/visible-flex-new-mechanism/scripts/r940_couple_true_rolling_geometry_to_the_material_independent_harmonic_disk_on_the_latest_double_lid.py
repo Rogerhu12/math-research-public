@@ -14,7 +14,11 @@ import r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_a
 
 
 def state(ref,cfg,base,r,t):
-    obj=pair.Caps(ref,r,t,cfg,base,(None,[]))
+    factory=pair.Caps
+    if cfg.get('release_curved_birth'):
+        from r940_release_the_actual_curved_birth_strip_of_the_nonround_high_excess_cap import ReleasedBirth
+        factory=ReleasedBirth
+    obj=factory(ref,r,t,cfg,base,(None,[]))
     obj.stored_base=base
     return obj
 

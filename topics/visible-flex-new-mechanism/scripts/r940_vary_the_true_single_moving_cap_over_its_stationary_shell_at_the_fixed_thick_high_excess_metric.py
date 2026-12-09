@@ -289,6 +289,12 @@ def main():
     if cfg.get('commuting_material_registration'):
         from r940_fit_a_globally_increasing_commuting_radial_registration_to_the_saved_harmonic_single_lid import CommutingMap
         cfg['_fixed_commuting_registration']=CommutingMap(uf,str(raw['physical_coefficients_sha256']))
+    if cfg.get('release_curved_birth'):
+        spec=cfg['release_curved_birth']
+        if not cfg.get('incoming_birth_fields',False):
+            extra=(1+spec['radial_degree'])*(2+3*cfg['angular_modes'])
+            co=np.r_[co,np.zeros(extra)]
+            print('TRUE_REPLACEMENT_AT_THE_FIRST_NONFLAT_LATITUDE',extra,spec,flush=True)
     survey=None;extra_feet=[];seen=set()
     if cfg.get('focal_survey'):
         from r940_resolve_every_radial_knot_and_the_true_angular_curvature_of_the_single_active_lid import FocalSurvey
@@ -348,6 +354,7 @@ def main():
             harmonic_correction=np.empty(0) if capture is None else capture['v'],
             grid_n=0 if capture is None else cfg['independent_mesh'][0],grid_m=0 if capture is None else cfg['independent_mesh'][1],
             physical_coefficients_sha256=hashlib.sha256(p.tobytes()+co.tobytes()+base.tobytes()).hexdigest(),
+            actual_birth_definition=json.dumps(cfg.get('release_curved_birth')),
             independent=independent,plus_ids=chosen[0][0],plus_weights=chosen[0][1],minus_ids=chosen[1][0],minus_weights=chosen[1][1])
     for step in range(cfg['max_steps']):
         if time.monotonic()-start>cfg['direction_seconds']:break
