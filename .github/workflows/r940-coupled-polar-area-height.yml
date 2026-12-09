@@ -1,0 +1,36 @@
+name: Coupled polar area and exact material area registration
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/coupled-polar-height-and-radius-after-exact-area-adjustment-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  couple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_verify_the_complete_coupled_polar_height_and_radius_after_area_adjustment.py
+            /topics/visible-flex-new-mechanism/computations/coupled-polar-height-and-radius-after-exact-area-adjustment-20261209/request.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48193142477
+          artifact-ids: 16232547228
+          path: original-area
+      - name: Recover the previous whole phase integral and certify the coupled geometry
+        run: |
+          input=$(find original-area -type f -name genuine-polar-area.json -print -quit)
+          test -n "$input"
+          python 'topics/visible-flex-new-mechanism/scripts/r940_verify_the_complete_coupled_polar_height_and_radius_after_area_adjustment.py' "$input" 'topics/visible-flex-new-mechanism/computations/coupled-polar-height-and-radius-after-exact-area-adjustment-20261209/request.json' --out coupled-area-geometry.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coupled-area-geometry
+          path: coupled-area-geometry.json
