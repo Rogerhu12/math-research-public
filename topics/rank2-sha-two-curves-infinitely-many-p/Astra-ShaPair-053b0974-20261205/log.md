@@ -1,6 +1,6 @@
 # log
 
-- 2026-12-09：139登记同H的原图全除子配对L^−16与原Miller全Lang范数；全部闭纤、tame及唯一even修正皆保留。
-- q0的−i六标全分支与两额外Lang符号由精确脚本核出；125/127固定packet未与136另一子ray混用。
-- source52实际公23:49:44/private23:52:29成功、三规则不变；回执a958b8feb45e276d330fe736cc5a7ad0213ead62，issue84新增共享7535244192。
-- 两原目标未完成；继续完整moving cycle比较与Qp中的原M₂非零，允许有限正估值。
+- 2026-12-09：140登记真实普通Frobenius自反商、原两旧轨±Hermite约束及完整M₂去Fermat商公式。
+- 真division-divisor cocycle把全部旧值/旧点jets退到固定B5=1+βX；仅n=p−1可在固定例外外声称局部可逆，未偷换原点截断。
+- 139提交33910224db20f891c048cdc8d94b7d971f5fd74a；source52实际pull和规则不变回执已存，下一公/私截止00:49:44/00:52:29 UTC。
+- 两原目标未完成；继续完整Qp-M₂的同标比较及H的两种真moving cycle，未以中间恒等式收尾。

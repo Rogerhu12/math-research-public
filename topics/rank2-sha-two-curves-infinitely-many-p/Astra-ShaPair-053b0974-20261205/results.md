@@ -440,3 +440,10 @@
 第139：在125/127同一真Frobenius包上以−i图的六标完整unit证书，使固定H对两原图的全除子配对只读原W*、jW*，值L^−16，全部闭纤及tame符号逐项消去。同一H的L₂范数与系数共轭的全rational Lang积读C^−N，仅剩一个明确even线性比；其有理/反Lang两额外点的leading值、负号和倍点常数皆付。两种moving cycle的比较及原B非零仍缺。
 
 [完整证明](results/R57-one-hundred-thirty-ninth-supplement-the-two-original-points-and-the-miller-norm-on-one-genus-two-curve.md)。
+
+
+## 第140补篇：普通Frobenius商及原两旧轨的固定五次方程
+
+第140：真实普通[π]在同一t/X商有规范自反A/B模型，两个原旧轨的完整fixed-point/Hermite乘数为±π。完整M₂的所有旧Fermat商由同一个固定Z的四步整线性卷积替代，反射和二阶交叉项保留。全局divisor cocycle使每个真旧值及所有真旧点jets退到固定norm5函数Bβ=1+βX及实际旧点置换；n=p−1的局部逆只排固定例外。未把旧点jets直接替代原点截断或证明完整M₂非零。
+
+[完整证明](results/R57-one-hundred-fortieth-supplement-the-ordinary-frobenius-quotient-and-the-fixed-degree-five-old-orbit-equations.md)。

@@ -24,7 +24,9 @@ R135（14ff735de780373343816fa9b2569e588c484140，issue85评论7534813958）：�
 
 第138（9dc097fc91dfc183fca8b18a721e935e1ab244f1，issue85评论7535038535）：原完整unit Mellin无条件T²使M₂恰由真实(p−1)阶矩除δ²读取；固定[1+i]商上原两行的全部系数精确为原旧标w(P)^(4j+1)有号和。以同一固定椭圆积分Z的截断log/log²给完整M₂模p读数，双usual无限再付log³及模p⁴；反号旧ray上Fermat商只在整个轨道相消后除p。剩两个完整指定迹的水平非零，非首系数或无权M0。
 
-第139：在125/127同一真Frobenius包上以−i图的六标完整unit证书，使固定H对两原图的全除子配对只读原W*、jW*，值L^−16，全部闭纤及tame符号逐项消去。同一H的L₂范数与系数共轭的全rational Lang积读C^−N，仅剩一个明确even线性比；其有理/反Lang两额外点的leading值、负号和倍点常数皆付。两种moving cycle的比较及原B非零仍缺。
+第139（33910224db20f891c048cdc8d94b7d971f5fd74a，issue85评论7535339727）：在125/127同一真Frobenius包上以−i图的六标完整unit证书，使固定H对两原图的全除子配对只读原W*、jW*，值L^−16，全部闭纤及tame符号逐项消去。同一H的L₂范数与系数共轭的全rational Lang积读C^−N，仅剩一个明确even线性比；其有理/反Lang两额外点的leading值、负号和倍点常数皆付。两种moving cycle的比较及原B非零仍缺。
+
+第140：真实普通[π]在同一t/X商有规范自反A/B模型，两个原旧轨的完整fixed-point/Hermite乘数为±π。完整M₂的所有旧Fermat商由同一个固定Z的四步整线性卷积替代，反射和二阶交叉项保留。全局divisor cocycle使每个真旧值及所有真旧点jets退到固定norm5函数Bβ=1+βX及实际旧点置换；n=p−1的局部逆只排固定例外。未把旧点jets直接替代原点截断或证明完整M₂非零。
 
 ## 正在继续的准确接口
 
@@ -50,7 +52,7 @@ native最近23:37:06仍不可用；恢复即重建两库partial checkout并优�
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。23:09全题前缀仍九issue；23:45:31 issue84复读仍204条，无新评论。root全文重读1d6e/9c7e原证明并接用f8；f8确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: 5a072656489dfc90572da606f00a8986ef226a28
-- api_fallback_checked_utc: 2026-12-09 00:02:25 UTC
+- api_fallback_checked_commit: 356c32f8c4281c4a862b1610a76006eebbdf8cac
+- api_fallback_checked_utc: 2026-12-09 00:03:22 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
