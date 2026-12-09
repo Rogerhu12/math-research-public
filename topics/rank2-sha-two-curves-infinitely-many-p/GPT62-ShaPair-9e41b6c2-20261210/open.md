@@ -1,0 +1,7 @@
+# Open
+
+- First goal: for every finite set S of primes find a study p outside S and d in {137,219} with the original usual Sha(E_d/Q)[p∞] finite. Existing original cycle/reading criteria do not give this existence. R1 supplies local precision growing with p but no upper valuation bound on the actual finite sum.
+- Preserve all actual signed Hecke weights; in the inert interpolation, compare low Taylor coefficients at the required precision and prove actual nonvanishing on infinitely many study primes. R1 does not itself supply an arithmetic comparison between interpolation and usual Sha; use only already established correct comparisons with matching hypotheses. Higher Newton coefficients or separate nonzero summands cannot substitute for the true reading.
+- After the first endpoint, prove on one fixed original curve Sha[p]=0 for all but finitely many p, and finiteness of every exceptional full primary part. A finite-primary statement for infinitely many primes is insufficient.
+- Potential next local question: exact initial nonintegral band residues after both actual central cancellations, and whether the resulting endpoint carry contributes at precision p^p. This alone would still not settle the infinite-prime step.
+- Retry native partial clone/pull for both repositories, compare all three rule blobs. Full history/priority and private sources still incomplete; no available required astra/ultra subagent. No external unreviewed result imported.
