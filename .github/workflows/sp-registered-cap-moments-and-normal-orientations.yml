@@ -1,0 +1,92 @@
+name: Check the two-pole curvature signs and restore complete terminal integrals
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-registered-cap-moments-and-normal-orientations.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=8017d8f5297929108f9090c1c1ea9999e058800e
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff --exit-code "$base" HEAD -- "$p"
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/download-artifact@v4
+        with:
+          name: registered-pair-chord-boost-48322536883
+          path: ${{ runner.temp }}/sp-registered-post/words
+          run-id: 48322536883
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: independent-changed-meridian-48329928613
+          path: ${{ runner.temp }}/sp-registered-post/recent-meridian
+          run-id: 48329928613
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-cap-preserving-meridians-48338209394
+          path: ${{ runner.temp }}/sp-registered-post/cap-output
+          run-id: 48338209394
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: nonrotational-whole-meridians-48339172113
+          path: ${{ runner.temp }}/sp-registered-post/oval-output
+          run-id: 48339172113
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrate frozen complete meridians and check both true normal forms
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/sp-registered-post"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess
+          packs={'8b68812f50a6bd0eaca88ffb9b179b21dd01f275':'inverse_polarized_meridian.py','0b5c05e946c17042d39fb1e4b00e02f80e0a3915':'cap_fixed_exponential_profile.py','022467574b85ae724fa9758b3e805ca9b8945968':'nonlinear_elliptic_fourier_pair.py','262de50e089a27a20d9b67a42e7705b49965b47c':'true_terminal_integral_and_curvature_sign.py'}
+          for oid,name in packs.items():
+              raw=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert 0<raw['size']<100000
+              b=base64.b64decode(raw['content'])
+              assert len(b)==raw['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              pathlib.Path(name).write_text(json.loads(b)['files'][name])
+          PY
+          python true_terminal_integral_and_curvature_sign.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: checked-endpoint-integrals-and-signed-curvatures-${{ github.run_id }}
+          path: ${{ runner.temp }}/sp-registered-post/runtime/
+          if-no-files-found: warn
+          retention-days: 21
