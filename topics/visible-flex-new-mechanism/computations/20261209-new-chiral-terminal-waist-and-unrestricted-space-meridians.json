@@ -1,0 +1,15 @@
+{
+  "section_twist": 0.95,
+  "polar_drop": 0.51,
+  "basis_functions": 7,
+  "max_frequency": 7,
+  "working_grid": [
+    34,
+    72
+  ],
+  "independent_grid": [
+    63,
+    128
+  ],
+  "steps": 32
+}
