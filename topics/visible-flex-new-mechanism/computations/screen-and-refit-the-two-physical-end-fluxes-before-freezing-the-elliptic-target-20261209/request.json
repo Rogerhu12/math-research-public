@@ -1,0 +1,9 @@
+{
+  "world_run": 48249465131,
+  "world_artifact": 16258660413,
+  "comparison_run": 48253422435,
+  "comparison_artifact": 16259489231,
+  "comparison_sha256": "40239a6590f592cd928339649b996ba0f97c0f4eb7f0d10a99c71fd1a4c96ece",
+  "radius": "19/20",
+  "scope": "Exactly reconstruct the six constrained radial controls. Screen curvature and both physical-boundary Codazzi fluxes on the continuous target, obtain a true area comparison from two independent new quadratures, condition the following fixed target on those screens and record even an incompatible former target."
+}
