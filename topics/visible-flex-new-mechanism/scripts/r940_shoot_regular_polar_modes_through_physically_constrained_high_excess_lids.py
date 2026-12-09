@@ -218,7 +218,7 @@ def main():
             options=dict(maxiter=cfg["iterations"],ftol=1e-15,disp=False))
         r,J,ln=s.transfer(result.x);record=dict(trial=trial,iterations=result.nit,
           objective=float(r@r),residual=r.tolist(),height=s.height_and_gradient(result.x)[0],
-          feasible=s.feasible(result.x,1e-7),optimizer_success=bool(result.success),
+          feasible=bool(s.feasible(result.x,1e-7)),optimizer_success=bool(result.success),
           message=str(result.message),coefficients=result.x.tolist())
         records.append(record);emit("ACTUAL_CONSTRAINED_SHOOTING_RETURN",record)
         if record["feasible"] and (best is None or record["objective"]<best["objective"]):best=record

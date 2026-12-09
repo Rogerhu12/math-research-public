@@ -66,3 +66,5 @@ jobs:
           name: actual-regular-polar-constrained-shooting-${{ github.run_id }}-${{ github.run_attempt }}
           path: actual-regular-polar-constrained-shooting/
           retention-days: 30
+
+# Receipt scalar correction: preserve actual NumPy truth values as JSON booleans.
