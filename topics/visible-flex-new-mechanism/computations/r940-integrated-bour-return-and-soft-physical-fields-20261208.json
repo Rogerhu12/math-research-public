@@ -1,5 +1,5 @@
 {
- "entry": "fixed_landmark_differentials.py",
+ "entry": "dynamic_diameter.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -652,13 +652,25 @@
   "directed_terminal_point.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_registered_quintic_torus_two_jet_at_the_true_terminal_focal_witness_in_original_forward_coordinates.py",
    "e3af022ea1ffab0bc84f2928986c5e24b05cb8a3"
+  ],
+  "certify_full_marked_world_positions.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_interval_invert_every_material_anchor_and_evaluate_the_true_two_ended_torus_mark_positions_before_pricing_both_rigid_motion_components.py",
+   "20c0b57330c41ec4afc01ee1c1f7b198d99a569c"
+  ],
+  "affine_seven_step.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_seven_step_torus_area_and_both_periods_by_a_whole_physical_affine_strain_and_price_the_resulting_geometry.py",
+   "9b3f9fc58bdb370997650c499e602a4e91e89b57"
+  ],
+  "dynamic_diameter.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_new_actual_initial_diameter_of_both_endpoint_released_tori_by_matching_their_positive_anchor_masses_and_certifying_real_chords.py",
+   "a0938c921bd375f838a939137351c3b73d31cae8"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Correct the true endpoint-to-endpoint metric using full first jets at exactly fixed registered labels",
+ "subject": "Compute the initial diameters on both genuinely changed physical tori using transported anchor masses",
  "additional_previous": [
   [
    16179384245,
