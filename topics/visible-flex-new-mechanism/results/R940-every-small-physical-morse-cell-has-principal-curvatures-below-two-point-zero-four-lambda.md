@@ -110,3 +110,23 @@ computations/20261209-sharper-morse-cell-curvature-and-larger-finite-weights.jso
 Its native receipt will record the actual source/configuration/output
 identities. No unreturned numerical result is being substituted for the
 three-region proof above.
+
+
+## Actual directed receipt
+
+All **nine** scalar checks passed in
+**48351915304 / J148474509922**, trigger
+**b1ff3e1764a9aa27f10ec2a288abfbcf7ccccb0c**.
+The directed positive-well ratio is below1.509703557493;
+the initial negative-well ratio is below2.031759459460;
+the complete n≥7 wide-join derivative majorant for lambda7=1e−7
+is below.064331166330.
+
+Source blob **980218922fa82283283d5bce24a3c8e57b842a17**;
+input blob **d58ecf8a878a5c2c3aafc276ac283c35a995abd8**,
+input SHA256 **490bfd1570971a9c0b1370e4b6d49a410016443aec29bbf8caf04b026dbe5eaf**.
+Artifact **16308738743**,1,617 bytes, SHA256
+**55839b609bba3489a7164d7a16073b77858a3b6c305e69e6f33b322948e01522**.
+Report SHA256:
+**d097a95b5a10f174e9ea59e75368db6b4da0bd241e8d6c2414bebb357cad52e0**.
+The actual scalar runtime was.000514609 seconds.

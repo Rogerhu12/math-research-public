@@ -270,3 +270,5 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 ## 2026-12-09 — Sharper entire-cell geometry for changed finite weights
 
 Three exact potential regions improve the old12λ whole-cell derivative bound to2.04λ for every n≥3. The positive-well integral gives<1.511 and the initial negative part<2.032. Finite λ=.3 cells therefore have κ<.612; each new join still needs its own price. For the new λ7=1e−7 continuation, n≥7 wide joins remain<.1 and deep joins retain their strict bound. [Proof and directed scalar source](results/R940-every-small-physical-morse-cell-has-principal-curvatures-below-two-point-zero-four-lambda.md) are pushed; the new scalar run is not presumed returned.
+
+The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 checks pass; positive/negative ratios<1.509704/2.031760 and the new n≥7 wide-join bound<.064331167. Literal full receipt appended to the same result; no new finite join or nonlinear claim is added.
