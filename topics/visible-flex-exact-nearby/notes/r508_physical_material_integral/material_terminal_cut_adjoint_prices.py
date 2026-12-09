@@ -140,6 +140,14 @@ def physical_cut_jets(graph,south,high,known):
     ordinary=np.sqrt(np.max(weights/np.sqrt(1+freq**2),axis=2))*UP
     direct=sample_residual(np.asarray(tab['meanTrace'])[edge],ordinary,
                              tab['shift'][edge],tab['reserve'][edge])
+    return physical_cut_jets_from_direct(direct,south,high,known)
+
+
+def physical_cut_jets_from_direct(direct,south,high,known):
+    side=int(not south)
+    freq=np.arange(355)*3
+    weights=np.array([[freq**(2*d)*np.cosh(2*freq*b) for d in range(3)]
+                      for b in (0.,.0009,.00225,.005)])
     Dminus=(.000698,.0001255)[side];Dplus=(.000712,.000128)[side]
     qminus=(.99798,.63428)[side];qplus=(.99801,.63471)[side]
     wminus=(.0183156,.0097332)[side];K=(.999001,2.511)[side]
