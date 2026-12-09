@@ -1,0 +1,8 @@
+{
+  "source_commit": "08e48b5927c070eb571d78f03c82e21fc03e6263",
+  "retained_current_manifest": "results/runs/48275867704/extension-1-H020-soft-free295-eleven-steps-original-summary-and-measured-total-secants/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 45604,
+  "tracked_directory_before_bytes": 199860910,
+  "registry_sha256": "a6b8c90eaf029a732b09617b81db50a4990e35fda2b07257c9dd715bd702ff5d"
+}
