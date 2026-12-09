@@ -530,3 +530,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 08:54 UTC / exact jet extension：[自由D/r的两个真实更新](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md) 48263243285/art16264127239，实际末r=.953522767、谱峰.1423543424。两标切喷/跨时物理方向48265145849仅接这两步，独立新增时空足按最后真实层恢复。
 
 2026-12-09 B线，48263299600/J148162303981/art16263792435从131真场走54步，独立完整Gram .197344；直接宽截止整平帽全部焦失。单侧两喷延拓改接同g全平帽，接缝外价全物焦/三Gram，后继只还原185原件。
+
+- 2026-12-09　[208 positive-rational torus pieces, nine anchored charts, all-time area and both complete critical sections](results/R940-five-true-torus-sections-and-a-positive-spatially-varying-time-denominator-restore-the-midpoint-but-leave-a-late-curvature-defect.md)。两切片0余，面积全时真包；六个改变实际末形的步在独立审计失败。
