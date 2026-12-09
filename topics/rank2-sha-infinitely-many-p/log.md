@@ -359,3 +359,5 @@
 2026-12-09 23:35:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563。同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 23:35:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 23:49:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The genuine weight-two spherical trace and its exact wild-conductor denominator。完整四Gauss与先Fricke后U的归一给原norm-one theta的真固定球投影；全部M尾项与实共轭消去其余球型成分，probability trace准确亏2a−1，未归一整迹为原P_a乘单位。原19系数与投后−7λ均已分开支付。完整源稿已逐字收录正式证明。
