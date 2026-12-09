@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：opposite_endpoint
+
+**R2119-a-second-fixed-frey-curve-at-every-prime-of-the-opposite-endpoint-of-an-original-half**（已证明）：[完整证明](results/R2119-a-second-fixed-frey-curve-at-every-prime-of-the-opposite-endpoint-of-an-original-half.md)。任共M负平方原half、真有序XY=b及j∈{1,5}，一同有理twist e=(z/3)=sgn(H/B)把实际Frey写成F(w): y²=x³+(-8+12w)x²+(18−48w+36w²)x，w=±3^{e3}(a/Y²)^p；其p层同固定E*:y²=x³+4x²+6x，并在全部q|a模a^p同时趋固定E♯:y²=x³−8x²+18x。真实j差估值=pvq(a)，且3为模a^p的4p次；u_q=t_q(E*)−t_q(E♯)整除4p（q≠13 mod24时8p），故非零q>p²/4p²，否则两整数迹必须相同并通过E*固定5同源角色。两固定p系统joint image全equal-det GL₂²，任兼容可解纤仍SL₂²独立，实际另一端与b端三行合为一个gcd。更以原Tate 432给每split真q的4[2]+3[3]=0；q|b固定Frob scalar iff 3为p次 iff2、3皆p次，scalar强q>(p−1)²，故所有低于此门的split q可由3的p次符确定属于a还是b。3处真实Tate两val=2j/2固定全球Weil multiplier为j；非平Jordan对一个完全指定局部Tate(q^p·3)的multiplier在X/Y分别[j(9+2j)]/[j(9−2j)/2]，Legendre154或−38为−时单q数据确定真ordered factor。不把零迹行、任大q及群比例当全部原输入排除。
+
+根全文核20957字符最终源，前14301母稿global/height/aux全文交叉核并亲读R2117两带标4层；6656补段根逐式核原j、Tate的X/Y两常数、两curve在3 split和val2j/2，以及154/−38平方类。实际矩阵mod4才推出8整除，未以无标字段代替；Mazur原主源与5处点数核full GL₂/非isogenous，Goursat先付projective normalizer再称满joint image。全a^p同一twist以H/B≡1 mod3及j′(0)unit支付，所有q≥2p−1排17等坏导数。有限Frob群比例只说明新增必要行非冗余，不假这些原有限素因子有密度。继已发表selfp_kummer e2e8c4之后继续原任大支撑、全量词与同χ独立性。
+
+本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

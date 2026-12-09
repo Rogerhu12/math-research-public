@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-second-fixed-frey-curve-at-every-prime-of-the-opposite-endpoint-of-an-original-half**（已证明）：[完整证明](results/R2119-a-second-fixed-frey-curve-at-every-prime-of-the-opposite-endpoint-of-an-original-half.md)。任共M负平方原half、真有序XY=b及j∈{1,5}，一同有理twist e=(z/3)=sgn(H/B)把实际Frey写成F(w): y²=x³+(-8+12w)x²+(18−48w+36w²)x，w=±3^{e3}(a/Y²)^p；其p层同固定E*:y²=x³+4x²+6x，并在全部q|a模a^p同时趋固定E♯:y²=x³−8x²+18x。真实j差估值=pvq(a)，且3为模a^p的4p次；u_q=t_q(E*)−t_q(E♯)整除4p（q≠13 mod24时8p），故非零q>p²/4p²，否则两整数迹必须相同并通过E*固定5同源角色。两固定p系统joint image全equal-det GL₂²，任兼容可解纤仍SL₂²独立，实际另一端与b端三行合为一个gcd。更以原Tate 432给每split真q的4[2]+3[3]=0；q|b固定Frob scalar iff 3为p次 iff2、3皆p次，scalar强q>(p−1)²，故所有低于此门的split q可由3的p次符确定属于a还是b。3处真实Tate两val=2j/2固定全球Weil multiplier为j；非平Jordan对一个完全指定局部Tate(q^p·3)的multiplier在X/Y分别[j(9+2j)]/[j(9−2j)/2]，Legendre154或−38为−时单q数据确定真ordered factor。不把零迹行、任大q及群比例当全部原输入排除。
+
 **R2119-the-coefficient-prime-division-field-at-every-original-mordell-denominator-prime**（已证明）：[完整证明](results/R2119-the-coefficient-prime-division-field-at-every-original-mordell-denominator-prime.md)。对d=19,43,67,163、每个惰性p>37（两mod6类均许），固定CM A_d在真conductor-p环类域H的每个order p+1角色均有非零Heegner导数、MW multiplicity1及两互逆Sha分量有限。p处真实首层选定R=eZ_p[C]≅Z_{p²}，原重构F和CM参考的两mark都为同一eΛ的整基，比例实为Z_p×，无需ω/高度/平均阈。原prime-index B_r=Z^p每个真q|Z都迫整个参考eΛ的p-Sylow约化为0；仅依d,p,t的W_t、σW_t在其真实H剩余域同时p^t可除。上L_t=Q(A_d[p],M,B[p^t])两点联合division扩张恰p^{4t}，连同G_d除法后仍恰此度；自身CM两扭域的共同p分歧由交换子norm-one、Sah与O_M/p独立性亲付。r=p时每个真q（不限split）都须过实际有限Frob纤的p^-4（q split k）或p^-2（inert k）测试，固定兼容G除法数据后仍同份额；不将有限群比例当原q条件密度，也不声称所有真素无法同时通过。
 
 此前完整页面保存在[2026-12-08-open-before-phase_plane.md](notes/2026-12-08-open-before-phase_plane.md)；未付量词均保留。
