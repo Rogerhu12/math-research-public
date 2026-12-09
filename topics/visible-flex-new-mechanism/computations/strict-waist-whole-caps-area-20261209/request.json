@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "precision_bits": 144,
+  "cells_each_bend": 3200,
+  "maximum_time_bisections": 8,
+  "allow_inserted_height": "8/25",
+  "previous_tube_and_motion_commit": "6b47a81610d404fd5422a07df6512d7b41808823"
+}
