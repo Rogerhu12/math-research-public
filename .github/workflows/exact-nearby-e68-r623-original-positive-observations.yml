@@ -1,0 +1,259 @@
+name: Measure the three original positive observations on both remote and incident waves
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-original-positive-observations.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+    env:
+      SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull the original rules and record both physical checks
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import datetime,json,os,subprocess
+          H=lambda k:subprocess.check_output(['git','rev-parse',k],text=True).strip()
+          d=dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),head=H('HEAD'),
+              root=H('HEAD:README.md'),topic=H('HEAD:topics/visible-flex-exact-nearby/README.md'),
+              run=os.environ['GITHUB_RUN_ID'],job=os.environ['GITHUB_JOB'])
+          print('ACTUAL_PULL',json.dumps(d),flush=True)
+          for got,want in ((d['root'],'b9484a599d60e395cafa7258690df32bca330fc2'),(d['topic'],'7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')):
+              if got!=want:
+                  subprocess.run(['git','diff',want,got],check=False)
+                  raise SystemExit('Rule text changed')
+          open(os.path.join(os.environ['RUNNER_TEMP'],'rules.json'),'w').write(json.dumps(d)+'\n')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48218474371
+          github-token: ${{ github.token }}
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/model
+      - name: Verify the whole positive comparator and install the physical reader
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$t/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $t/geometry.zip" | sha256sum -c -
+          unzip -q "$t/geometry.zip" -d "$t/geometry"
+          mkdir -p "$t/out"
+          cp "$t/rules.json" "$t/out/rules-$SIDE-$GITHUB_JOB-${KEY:-set}.json"
+      - name: Select three new full-wing zero-turn P2 adjoints
+        run: |
+          t="$RUNNER_TEMP"; python "$PHYS/r623_zero_turn_observation_trials.py" "$SIDE" "$t/model" "$t/geometry" "$t/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-zero-turn-adjoints-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
+  price:
+    needs: select
+    runs-on: ubuntu-24.04
+    timeout-minutes: 160
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+        key: [mean,scaledMetric,frozenCurvature]
+    env:
+      SIDE: ${{ matrix.side }}
+      KEY: ${{ matrix.key }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull the original rules and record both physical checks
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import datetime,json,os,subprocess
+          H=lambda k:subprocess.check_output(['git','rev-parse',k],text=True).strip()
+          d=dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),head=H('HEAD'),
+              root=H('HEAD:README.md'),topic=H('HEAD:topics/visible-flex-exact-nearby/README.md'),
+              run=os.environ['GITHUB_RUN_ID'],job=os.environ['GITHUB_JOB'])
+          print('ACTUAL_PULL',json.dumps(d),flush=True)
+          for got,want in ((d['root'],'b9484a599d60e395cafa7258690df32bca330fc2'),(d['topic'],'7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')):
+              if got!=want:
+                  subprocess.run(['git','diff',want,got],check=False)
+                  raise SystemExit('Rule text changed')
+          open(os.path.join(os.environ['RUNNER_TEMP'],'rules.json'),'w').write(json.dumps(d)+'\n')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48218474371
+          github-token: ${{ github.token }}
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/model
+      - name: Verify the whole positive comparator and install the physical reader
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$t/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $t/geometry.zip" | sha256sum -c -
+          unzip -q "$t/geometry.zip" -d "$t/geometry"
+          mkdir -p "$t/out"
+          cp "$t/rules.json" "$t/out/rules-$SIDE-$GITHUB_JOB-${KEY:-set}.json"
+      - uses: actions/download-artifact@v4
+        with:
+          name: original-zero-turn-adjoints-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/chosen
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48204135912
+          github-token: ${{ github.token }}
+          name: full-remote-positive-trial-${{ matrix.side }}-48204135912
+          path: ${{ runner.temp }}/base
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          run-id: 48216680836
+          github-token: ${{ github.token }}
+          name: complete-south-coefficient-correction-48216680836
+          path: ${{ runner.temp }}/remote
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          run-id: 48213716439
+          github-token: ${{ github.token }}
+          name: corrected-physical-remote-port-north-48213716439
+          path: ${{ runner.temp }}/remote
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          run-id: 48171757146
+          github-token: ${{ github.token }}
+          name: complete-wide-south-conormal-48171757146
+          path: ${{ runner.temp }}/incident
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          run-id: 48163368834
+          github-token: ${{ github.token }}
+          name: physical-north-conormal-48163368834
+          path: ${{ runner.temp }}/incident
+      - name: Certify the entire continuous angular and radial residual and pair both physical fields
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$PHYS/r623_verified_cap_synthesis.cpp" -o "$t/fft.so"
+          chosen="$t/chosen/$SIDE-zero-turn-$KEY.npz"
+          python "$PHYS/r623_zero_turn_observation_residual.py" "$SIDE" "$KEY" "$t/model" "$t/geometry" "$chosen" "$t/fft.so" "$t/out"
+          rem=south-full-coefficient-trial.npz; inc=wide-trial-355.npz
+          if test "$SIDE" = north; then rem=north-local-radial-bubbles.npz; inc=north-turn-trial-fields.npz; fi
+          for role in incident remote; do
+            file="$t/remote/$rem"
+            if test "$role" = incident; then file="$t/incident/$inc"; fi
+            python "$PHYS/r623_zero_turn_physical_pairings.py" "$SIDE" "$KEY" "$role" "$t/model" "$t/geometry" "$chosen" "$t/out/$SIDE-zero-turn-error-$KEY.json" "$t/base/remote-positive-trial.npz" "$file" "$t/fft.so" "$t/out"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-wing-observations-${{ matrix.side }}-${{ matrix.key }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
+  join:
+    needs: price
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull the original rules and record both physical checks
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import datetime,json,os,subprocess
+          H=lambda k:subprocess.check_output(['git','rev-parse',k],text=True).strip()
+          d=dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),head=H('HEAD'),
+              root=H('HEAD:README.md'),topic=H('HEAD:topics/visible-flex-exact-nearby/README.md'),
+              run=os.environ['GITHUB_RUN_ID'],job=os.environ['GITHUB_JOB'])
+          print('ACTUAL_PULL',json.dumps(d),flush=True)
+          for got,want in ((d['root'],'b9484a599d60e395cafa7258690df32bca330fc2'),(d['topic'],'7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')):
+              if got!=want:
+                  subprocess.run(['git','diff',want,got],check=False)
+                  raise SystemExit('Rule text changed')
+          open(os.path.join(os.environ['RUNNER_TEMP'],'rules.json'),'w').write(json.dumps(d)+'\n')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: '*-${{ github.run_id }}'
+          path: ${{ runner.temp }}/data
+      - name: Combine the two physical ends on each actual field
+        run: |
+          set -eu
+          python - <<'PY'
+          from pathlib import Path
+          import json,os
+          t=Path(os.environ['RUNNER_TEMP']);out=t/'out';out.mkdir()
+          data=t/'data';runs=[json.loads(f.read_text()) for f in data.rglob('rules-*.json')]
+          runs.append(json.loads((t/'rules.json').read_text()));assert len(runs)==9
+          (out/'actual-pulls.json').write_text(json.dumps(runs,sort_keys=True)+'\n')
+          outdata={}
+          for field,s,n in [('F','incident','remote'),('R','remote','incident')]:
+              outdata[field]={}
+              for key in ('mean','scaledMetric','frozenCurvature'):
+                  read=lambda e,kind:json.loads(next(data.rglob(e+'-'+kind+'-'+key+'.json')).read_text())
+                  a,b=read('south',s),read('north',n)
+                  sign=-1 if key=='mean' else 1
+                  cen=a['signed']+sign*b['signed']
+                  rad=(a['radius']+b['radius']+1e-12*(abs(a['signed'])+abs(b['signed'])))*1.0000001+1e-100
+                  outdata[field][key]=dict(center=cen,radius=rad,south=a,north=b)
+          (out/'full-wing-observations.json').write_text(json.dumps(outdata,sort_keys=True)+'\n')
+          print('TRUE_FULL_POSITIVE_WING_ACTIONS',json.dumps(outdata,sort_keys=True),flush=True)
+          print('ACTUAL_PULLS',json.dumps(runs,sort_keys=True),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-wing-parameter-actions-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
