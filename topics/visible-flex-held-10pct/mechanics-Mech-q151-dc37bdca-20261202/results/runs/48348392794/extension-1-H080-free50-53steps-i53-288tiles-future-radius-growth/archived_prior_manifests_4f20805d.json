@@ -1,0 +1,8 @@
+{
+  "source_commit": "e50629c3da6598f28b40d4dc2451dbc9e4983c48",
+  "retained_current_manifest": "results/runs/48348392794/extension-1-H080-free50-53steps-i53-288tiles-future-radius-growth/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199180272,
+  "registry_sha256": "b91dc0bfc7db0cdecb215786cb538f54f60f9520781106dc6a9bd613bd068c32"
+}
