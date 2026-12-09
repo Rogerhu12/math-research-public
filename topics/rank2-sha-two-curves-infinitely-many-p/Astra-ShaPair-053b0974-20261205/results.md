@@ -772,3 +772,10 @@
 ## R57.201：两个pure endpoints与原一阶的固定低权读取
 
 [完整证明](results/R57-two-hundred-and-first-supplement-two-pure-endpoints-for-the-original-first-moments.md)。保持195原quartic表示和同ordinary root，由权3的实际ordinary projection读首digit，并以两个相反单轴的固定权t+2 Gaussian序列读全Θ′。两迹计算保全三个Euler和右旧标修正，原两个单轴各有h无条件价；新minor在坏原时有3h，相同共同分母下height≤2tlogt+O(t)。完整实norm、两个不同unitary曲线与Gauss–Manin frame已付；不据此重用旧九块native矩阵的成本。root/global全文独审。仍未证明无穷原研究p的一阶非零。
+
+
+## R57.203：两原未平方乘积的规范Gaussian提升及全relative-ideal一次式
+
+[完整证明](results/R57-two-hundred-third-supplement-canonical-unsquared-gaussian-lifts-and-fixed-relative-ideal-coefficients.md)；[精确整数checker](scripts/r203-relative-ideal-lift-and-oriented-valuation-cubes.mjs)。同一Qζ12整壳的正half-shell逐ideal给Eλ(q) modq=Bλ，E²=D且E自身为norm-one平方，无±选择。有限old weights经全单位校正给固定真ray cusps，73所有高valuation tails保留；固定F-period只作必要NV。每oriented Gaussian exponent及实际首系数有含零Euler的全一次乘积式。root/global全文独审，一次checker四q及73³完整立方通过。仍未得无穷study p供给。
+
+201另补同一G在全大split ray的unit证明，真实ε²两个Euler均核；没有删除新minor的其他处或Arch成本。

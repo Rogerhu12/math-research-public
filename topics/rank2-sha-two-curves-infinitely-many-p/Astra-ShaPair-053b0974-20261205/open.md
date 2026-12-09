@@ -182,3 +182,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 201提供两真实pure-endpoint序列和共同固定norm分母，各single coefficient价≥h，原坏行的实际minor价≥3h。一个固定t可用素数总权只为t^{o(1)}log(t+1)，未超过新height。须构造这些具体sections的全素数整矩阵与非零minor，或找到另一种实际跨p非消失供给；不能由四section的形式数目删掉旧九块成本。
+
+
+203消除两原有限乘积的平方根/符号歧义，并把完整每个oriented exponent写成固定ray-character Euler一次式。仍须在所有变化z、理想因子及old权求和后证明实际乘积的order下界；固定非零F周期或某个Euler一阶项非零不能代替。201共同分母unit已排所有大split的额外根，未控制实际numerator上界。
