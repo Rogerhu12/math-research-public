@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：poisson_index
+
+**R2119-a-positive-euler-product-for-short-directions-and-a-growing-rotation-index**（已证明）：[完整证明](results/R2119-a-positive-euler-product-for-short-directions-and-a-growing-rotation-index.md)。同一真实primitive系数轨的kernel/cofactor门由log^.25p升至任固定(logp)^A，并有效容a≤18(logp)^{c log₃p/log₄p}。先逐primitive ideal方向精确求signed rational multiples，再以真实L_m主项归一，消除变导子D²损；低order短方向在模p小子群中独立乘积必互异，强其multiplicative rank≪1+A。有限Γ含全部短低阶方向，对未饱和Γ的完整annihilator取Haar，利用r个valuation坐标的注入给正Euler/Poisson主项≥c₂^r，独立于支撑素数个数；其余方向与Γ尾部统一付清。故p>cη(1+C)^{1+η}时正号rank0、负号每CMχ multiplicity1，在变C下也有效。固定k真实primary projector覆盖其余cofactor在该范围时，直接消费到p≪k,η(1+C)^{1+η}且无height假设；两faithful方向通过且U′至多一个素因子时得绝对p界。未扩到a=p^δ，未假所有小高度输入含primitiveχ。
+
+主线全文核定：ideal方向唯一分解、归一化E1精确−4L_m logλ、每向平滑误差p^{-1/2}及p^{1/5}方向数；小残余群独立乘积模p单射无需product primitive。ρ*=O(A+1)先选，后取R0=e^{K(A+1)log(A+2)}，再选绝对c保证R0³≤√loglogp，顺序不循环。Γ全尾以同一r个valuation坐标计数；Γ⊥不丢有限分支，投影补坐标满Haar，Poisson下界仅c₂^r。正号/负号、可变实际导子和cofactor几何阈的量词分别保留。01:18原生终端退避重试仍不可用，实际pull及小文本推送继续。
+
+本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
