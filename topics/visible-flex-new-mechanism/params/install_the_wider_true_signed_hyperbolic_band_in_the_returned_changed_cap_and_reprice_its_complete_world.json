@@ -1,0 +1,12 @@
+{
+  "method": "signed true hyperbolic band and Hermite position response",
+  "width": "1/64",
+  "certified_width_run": 48376289128,
+  "certificate_artifact": 16322940992,
+  "source": "3c13fb62d32742e002b3341bef8331621e9fe4e4",
+  "host": "4c7c6e53250318fee03fa1da1dc28c22f7affbe4",
+  "parent_run": 48368042985,
+  "parent_artifact": 16322896944,
+  "parent_sha256": "b4a136a1e17a91138bbedf2666d9909f6bb79579b1b64215ee77dc8eabb63dae",
+  "physical_steps": 12
+}
