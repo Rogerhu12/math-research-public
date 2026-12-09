@@ -308,3 +308,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:43 UTC：B证明首曲领的三级指数曲率比较，并在给定切向解析下由非特征圈继续整帽。已在跑的87列有限物仍照实取结果；新exact输入要在真实可变尾上传递全部物迹。
 
 - 2026-12-09 17:46 UTC，[第60个Γ20闭球的全域几何](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)及[修正边界的整圈非特征数据](./results/R940-an-exact-periodic-Gamma20-circle-jet-has-a-two-sided-noncharacteristic-Gauss-Codazzi-continuation.md)分别完成。
+
+- 2026-12-09 17:46 UTC：B按A的有限物理滤层需求新增256位真Morse深尾二喷常数任务，复用原7后锥/全域斜率，独立新.workflow仅价新幅衰减与物理两导上包。

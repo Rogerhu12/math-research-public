@@ -1,0 +1,30 @@
+name: Bound the complete physical Morse tail bending two-jets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-directed-complete-physical-two-jet-bound-on-the-morse-tail-from-cell-seven.json
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_two_jets_of_the_two_natural_fields_beyond_morse_cell_seven.py
+            /topics/visible-flex-new-mechanism/computations/20261209-directed-complete-physical-two-jet-bound-on-the-morse-tail-from-cell-seven.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check scalar bounds without rerunning the original transfer
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python -u topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_two_jets_of_the_two_natural_fields_beyond_morse_cell_seven.py topics/visible-flex-new-mechanism/computations/20261209-directed-complete-physical-two-jet-bound-on-the-morse-tail-from-cell-seven.json fitted
+      - uses: actions/upload-artifact@v4
+        with:
+          name: directed-complete-two-jet-constants-from-morse-seven
+          path: fitted/

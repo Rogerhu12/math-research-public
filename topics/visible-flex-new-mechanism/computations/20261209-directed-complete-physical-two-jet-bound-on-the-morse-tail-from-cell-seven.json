@@ -1,0 +1,15 @@
+{
+  "precision": 256,
+  "first_cell": 7,
+  "normalized_radial_scale": [
+    1,
+    2
+  ],
+  "lambda_seven": "1e-7",
+  "modes": [
+    2,
+    3
+  ],
+  "known_low_cone_source": "2ff7251075b66671f948cffa686f83d47abbb5b5",
+  "known_geometry_source": "668671ffc7f1bdc23510465bbd518b944cded00a"
+}
