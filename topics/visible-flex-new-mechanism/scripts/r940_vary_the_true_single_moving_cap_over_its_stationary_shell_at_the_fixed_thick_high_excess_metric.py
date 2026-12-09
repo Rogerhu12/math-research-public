@@ -286,6 +286,9 @@ def main():
         cache=cfg['completed_cached_gram_price']
         if abs(fixed.center-cache['whole_thick_reference_center_density'])>1e-7:raise ValueError('reference recovery')
         print('RESTORED_PREVIOUSLY_RETURNED_COMPLETE_GRAM',sha,cfg['cached_price_run'],flush=True)
+    if cfg.get('commuting_material_registration'):
+        from r940_fit_a_globally_increasing_commuting_radial_registration_to_the_saved_harmonic_single_lid import CommutingMap
+        cfg['_fixed_commuting_registration']=CommutingMap(uf,str(raw['physical_coefficients_sha256']))
     survey=None;extra_feet=[];seen=set()
     if cfg.get('focal_survey'):
         from r940_resolve_every_radial_knot_and_the_true_angular_curvature_of_the_single_active_lid import FocalSurvey

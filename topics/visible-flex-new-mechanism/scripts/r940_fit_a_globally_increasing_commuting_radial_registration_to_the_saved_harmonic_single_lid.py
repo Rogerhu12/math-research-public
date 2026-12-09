@@ -63,6 +63,43 @@ def saved_chart(ref,cfg,raw):
     return np.log(abs(allu)),physical,d,np.r_[weights,wi],trace
 
 
+class CommutingMap:
+    """The same material relabel at all times. Its analytic first and second derivatives act in the adjoint."""
+    def __init__(self,path,physical_digest=None):
+        from fractions import Fraction
+        data=np.load(path)
+        if physical_digest is not None and str(data['physical_coefficients'])!=physical_digest:
+            raise ValueError('radial registration was fitted to a different physical world')
+        knots=data['knots'];co=data['coefficients']
+        if np.any(co[:3]!=co[0]) or np.any(co[-3:]!=0):
+            raise ValueError('the center and outer extensions need matching two-jets')
+        Q=lambda x:Fraction.from_float(float(x))
+        self.minimum=min(1+3*(Q(co[i+1])-Q(co[i]))/(Q(knots[i+4])-Q(knots[i+1]))
+                         for i in range(len(co)-1))
+        if self.minimum<Fraction(19,100):raise ValueError('radial material map loses its certified margin')
+        self.curve=BSpline(knots,co,3)
+        self.lo,self.hi=knots[0],knots[-1]
+        self.sha256=hashlib.sha256(path.read_bytes()).hexdigest()
+
+    def apply(self,u,grad):
+        r=abs(u);unit=np.divide(u,r,out=np.ones_like(u),where=r>0)
+        x=np.log(np.maximum(r,1.e-300));xx=np.clip(x,self.lo,self.hi)
+        scale=np.exp(self.curve(xx));inside=(x>self.lo)&(x<self.hi)
+        a=self.curve(xx,1)*inside;b=self.curve(xx,2)*inside
+        eg=(unit[:,None].conj()*grad).real
+        def first(v):
+            return scale*(v+a*unit*(unit.conj()*v).real)
+        vg=scale[:,None]*(grad+(a*unit)[:,None]*eg)
+        def adjoint(uc,gc):
+            ef=(unit[:,None].conj()*gc).real
+            cross=(grad.conj()*gc).real
+            second=(a[:,None]*(unit[:,None]*cross+grad*ef+gc*eg)
+                    +(a*a+b-2*a)[:,None]*unit[:,None]*eg*ef)
+            acc=first(uc)+np.divide(scale,r,out=np.zeros_like(r),where=inside)*second.sum(axis=1)
+            return acc,scale[:,None]*(gc+(a*unit)[:,None]*ef)
+        return scale*u,vg,adjoint
+
+
 class Registration:
     def __init__(self,x,metric,g,d,weights,spans):
         self.x=x;self.metric=metric;self.g=g;self.d=d;self.logd=np.log(d)

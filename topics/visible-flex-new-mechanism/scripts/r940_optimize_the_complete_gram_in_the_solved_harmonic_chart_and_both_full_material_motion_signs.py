@@ -189,6 +189,10 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
         e=uc0/abs(uc0)
         u=np.r_[U,uc0+C0@v[:m]]
         gu=np.vstack((grad,np.stack((e+Cr@v[:m],1j*e+Ct@v[:m]),axis=1)))
+        transformed=cfg.get('_fixed_commuting_registration')
+        original_jac=(gu[:,0].conj()*gu[:,1]).imag
+        if transformed is not None:
+            u,gu,chart_adjoint=transformed.apply(u,gu)
         C=(gu[:,:,None]*gu[:,None,:].conj()).real
         A=np.concatenate((inv,np.broadcast_to(np.eye(2),(len(wi),2,2))))
         weights_area=np.r_[aw,wi];total=weights_area.sum();wn=weights_area/total
@@ -212,7 +216,11 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
                  common_retained_density_bounds=np.exp([coeff.min(),coeff.max()]).tolist(),**diag,
                  actual_world_over_target_sup=float(max((1/small-1).max(),(1-1/large).max())),
                  target_over_world_sup=float(max((large-1).max(),(1-small).max())),
-                 area=float(total),quadrature=len(wn),least_harmonic_jac_coordinate=float(jac.min()))
+                 area=float(total),quadrature=len(wn),least_harmonic_jac_coordinate=float(original_jac.min()))
+        if transformed is not None:
+            rep['least_composed_jacobian']=float(jac.min())
+            rep['global_radial_map_derivative_lower']=float(transformed.minimum)
+            rep['fixed_material_map_sha256']=transformed.sha256
         mk,choices,inverse_error=(marker_price or full_marks)(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient,weights)
         rep['true_signed_mark_witness']=[a[0] for a in mk];rep['inverse_error']=inverse_error
         orbit=None
@@ -227,6 +235,8 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
         gmat=2*log@np.linalg.inv(C)
         gu_force=wn[:,None]*2*(gmat@gu[:,:,None])[:,:,0]
         u_force=wn*2*u*dr*(2*(2*h+hi_log+lo_log))
+        if transformed is not None:
+            u_force,gu_force=chart_adjoint(u_force,gu_force)
         n=len(r)
         nodal=disk.scatter(vid,u_force[:n,None]*B+np.einsum('nka,na->nk',DB,gu_force[:n]),N)
         nodal[:m]+=C0.T@u_force[n:]+Cr.T@gu_force[n:,0]+Ct.T@gu_force[n:,1]
