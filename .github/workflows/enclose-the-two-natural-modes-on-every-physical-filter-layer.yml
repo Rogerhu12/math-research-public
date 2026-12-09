@@ -1,0 +1,31 @@
+name: Enclose both true Morse lines and physical jets across all 512 filter layers
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-directed-true-morse-lines-and-complete-two-jets-through-the-512-physical-layers.json
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_512_layer_physical_filter_and_its_two_true_morse_inputs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_interval_transfer_on_the_512_physical_layers.cpp
+            /topics/visible-flex-new-mechanism/computations/20261209-directed-true-morse-lines-and-complete-two-jets-through-the-512-physical-layers.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose the actual physical flow by entire subintervals
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_512_layer_physical_filter_and_its_two_true_morse_inputs.py topics/visible-flex-new-mechanism/computations/20261209-directed-true-morse-lines-and-complete-two-jets-through-the-512-physical-layers.json fitted
+      - uses: actions/upload-artifact@v4
+        with:
+          name: directed-512-physical-filter-and-two-morse-lines
+          path: fitted/

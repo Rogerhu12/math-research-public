@@ -1,0 +1,9 @@
+{
+  "bits": 150,
+  "panels": 2048,
+  "actual_geometry_source": "8dc69a84",
+  "actual_input_blob": "15520e20",
+  "actual_input_run": 48366506608,
+  "actual_tail_certificate": "e82642decb66daf7e964c178d235d71f8c4ede9a",
+  "parameters": "Same 512 physical cells and first/last germs as the actual input. All coefficient ranges in the enclosure are computed anew. Acceleration only uses exact transfer on constant plateaus."
+}

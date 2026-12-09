@@ -29,7 +29,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 ## B global：完整变弯曲腰与全闭指标
 
-[148双帽与163单帽实物及分导数核对](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：单帽新7步；独验双签.30562/.41357D、焦1.06354、球穿.003148、固定g谱误.97763。双帽独验双签.30257/.36821D、固定g谱误1.19005、焦1.28642。椭圆50物另有全管双宏。[真配准位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)限制所有1ppm候选；两核真实共同g及冻结精化仍欠。
+[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：双帽148→165实物17步，独验两签.30206/.36996D、焦1.63729、固定g谱误1.15331；单帽163两签.30562/.41357D、焦1.06354、固定g谱误.97763。87列单调出生层的精确配对已退役；第七胞后的真实无穷Morse尾已证全二喷，有限512段在有向核。全闭共同g及同物厚度仍欠。
 
 ## C exact jet extension
 

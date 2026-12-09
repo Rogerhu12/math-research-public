@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+环面五层128/256的[完整管、双宏与固定比较靶](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)在同一物上俱在，D₀<2.55477843、两号>.30753/.48413D₀、δE>.22817；有向端能量排该物任连续注册ε≤.09639905（48367334703），后续改世界须重价。
+
 [整段 Morse 尾的真实两模二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md)付掉第七胞以后的线性导数放大总预算。有限前缀的实际压缩、非线性共同度量与整时管仍要对同一输入支付。
 
 [首曲层的解析系数](results/R940-the-prescribed-monotone-flat-target-determines-the-whole-analytic-multiplier-of-its-first-physical-graph.md)与[有限解析物理环的延拓](results/R940-a-regular-rotational-cauchy-circle-propagates-through-finitely-many-sectorially-analytic-physical-cap-annuli.md)缩小精确候选。对指定单调平尾和有限多项式×高度的87列，精确配对迫整个新列块只留平凡竖符号；过非特征缝的全帽结论另需一侧统一切向解析。允许无穷胞积聚和非零跨胞迹的真实新尾仍开放。
@@ -12,7 +14,7 @@
 
 [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
 
-[148双帽与163单帽实物及分导数核对](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：单帽新7步；独验双签.30562/.41357D、焦1.06354、球穿.003148、固定g谱误.97763。双帽独验双签.30257/.36821D、固定g谱误1.19005、焦1.28642。椭圆50物另有全管双宏。[真配准位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)限制所有1ppm候选；两核真实共同g及冻结精化仍欠。
+[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：双帽148→165实物17步，独验两签.30206/.36996D、焦1.63729、固定g谱误1.15331；单帽163两签.30562/.41357D、焦1.06354、固定g谱误.97763。87列单调出生层的精确配对已退役；第七胞后的真实无穷Morse尾已证全二喷，有限512段在有向核。全闭共同g及同物厚度仍欠。
 
 [静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)：真内蕴钟上若Cartesian位置只有统一有限角阶，则整闭作用必延为空间刚转。字面固定材料领的独立补偿盘可冻结其余部分单独套此门；各盘速度可以无关。有限物理角加非线性谐逆不自动落此类。
 
