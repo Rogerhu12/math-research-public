@@ -61,3 +61,6 @@ C最新严格材料图与后继形见[第34—40物](./results/R940-the-entire-p
 [R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md](results/R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md)保全部826候选及真实末25控。不要重寻该数值根；沿实际保留的两近高提案联合回投真实高度/单j2线，释放额外j3约束。新尾已获真实新入线，旧目标残差不代表同精度真根。有限非线性仍须付逐圈门、完整统一g与同物全时管。
 
 - 根线当前实际后继：旧25控双线帽仅校正真j2中心，计算全512物理有限尾的二阶均值/四模强迫及水平场，显式保留末端无限强迫尚未严封的范围。当前固定外降坡任入线纯j2全相位≤.812370（所需≥1.1175），因此停止同输入的纯线性增益追逐；建设方向是r≈1提前接宽正首头以及实际非线性续接。
+
+
+B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)从r=1、ν=.714改物，保第九层后真尾。48387080333已证新首喉B_exact>.0144929，f(1)/f(r9)<−6325943，但最后.0003测地段的|f_ss|>500000使纯二次竖场在真厚径规下|q|<5.37e−6。须改变归一场的二喷或实求非线性；同一g整闭帽、全时厚度、同相双宏和固定精化未齐。

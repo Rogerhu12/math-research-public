@@ -413,3 +413,5 @@
 - [The complete radial return improves the actual pole spread and supplies clamped physical cap directions](./results/R940-the-actual-corrected-spatial-rim-gives-regular-pole-Codazzi-moments-and-one-Gauss-equation-on-the-whole-cap.md).
 
 - [A third true period decrease and a complete equal-area thick torus on the same physical step](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#complete-eight-step-geometry-on-the-same-torus-as-the-strict-period-decrease).
+
+- [真早宽首头与测地加速度](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)。首喉切弦改善，完整纵向场曲率仍需实改。

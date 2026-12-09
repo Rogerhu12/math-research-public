@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)从r=1、ν=.714改物，保第九层后真尾。48387080333已证新首喉B_exact>.0144929，f(1)/f(r9)<−6325943，但最后.0003测地段的|f_ss|>500000使纯二次竖场在真厚径规下|q|<5.37e−6。须改变归一场的二喷或实求非线性；同一g整闭帽、全时厚度、同相双宏和固定精化未齐。
+
 [原长平台的任阻抗真单模材幅](results/R940-the-long-platform-and-small-exterior-slopes-limit-any-pure-twofold-mode-even-with-a-free-cut-impedance.md)≤.812370，所需≥1.1175。现转真实非线性或换大经长外坡；[正规极二阶边值](results/R940-the-regular-polar-twofold-mode-has-an-exact-mean-response-and-two-additional-natural-morse-tail-lines.md)给一核二/三级方程与完整外尾边界。第二24新等面积T²也独立全管，双签>.32123920/.58891799D₀，δE>.23331732，任共同g仍>.09066168（2199d9ab）。
 
 [整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
