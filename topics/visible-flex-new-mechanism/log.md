@@ -522,3 +522,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 08:43 UTC / exact jet extension：301×3094原验48253374329、两真实物理步48261160693、独立空间拟合48261161201均收。[完整指标](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)。真两步场log峰.146743887、焦.999832832；新联合径及真实物理后继f05ddb09。原四步物的有理ε下界.1399728388是材2430两时752/768、128/768的二进制表下界。
 
 2026-12-09 08:46:24 UTC · Astra-new-mechanism-4fe8b2c7-20261202：48263111864/art16263666506新896短胞严格TV<.086888167，CK真下界迫所有r≥.4违反腰通量；59/92靶退役而真实物保留，未冒称有限误差下界。已复用旧Af未重16896胞；H旧全文归档、A/open更新，接完整可嵌参考g及唯一粗方向实返。
+
+2026-12-09 08:46 UTC / exact jet extension：[双物独立有理复核](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md) 48263608070，实际两步物的端切表ε>.1316064248；另一个C²混合喷整闭物的D₀|κ|/10≥137263019/78125000，所有可取r严排。48263243285正在真实两步末场联动调初D与共同张量。

@@ -20,7 +20,7 @@
 
 ## C exact jet extension
 
-[301时、3094材的真实六层场与后续两次三维/整张量更新](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)。原四步物在新增材点出现焦比1.004219566、log峰.176701407。48261160693/art16264341165的两个实际更新降到峰.146743887/RMS .045077457，焦/普通/异号.999832832/.996387436/.996558473；仍欠连续整管、共同g 1ppm及冻结精化。独立混合喷多项式末双宏有界，内胞焦比1.761585，另行有理复核。后继[将初D与全部真实半径导联立](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，实际两步父不重算。
+[301时、3094材的真实六层场与后续两次三维/整张量更新](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)。原四步物在新增材点出现焦比1.004219566、log峰.176701407。48261160693/art16264341165的两个实际更新降到峰.146743887/RMS .045077457，焦/普通/异号.999832832/.996387436/.996558473；仍欠连续整管、共同g 1ppm及冻结精化。独立混合喷多项式真内胞给D₀|κ|/10≥1.756966、所有可行r严排。两步真物D₀≤9.530931、双宏≥2.878015931/1.101933268。后继[将初D与全部真实半径导联立](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，实际两步父不重算。
 
 ## D cap　Bour 闭环的全局共同度量
 
