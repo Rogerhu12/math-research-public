@@ -1,0 +1,54 @@
+{
+  "original_shooting_config": "20261209-regular-polar-shooting-in-physically-constrained-high-excess-lids.json",
+  "actual_positive_cut_radius": ".985",
+  "actual_wide_tail_cut_lines": [
+    "4.272189933917116",
+    "10.873104539386542"
+  ],
+  "actual_tail_numerical_run": 48366506608,
+  "directed_tail_height_upper": 0.002477,
+  "physical_control_parameters": {
+    "nu_min": 0.95,
+    "nu_max": 0.99999,
+    "height_cap": 2.588,
+    "meridian_curvature_cap": 2.488,
+    "working_panels": 1024,
+    "constraint_points": 4097,
+    "positive_cut_slope": 0.03001350911933976,
+    "frequency_count": 6
+  },
+  "actual_start_coefficients": [
+    -3.183626556091223,
+    -2.535800651556935,
+    1.2476560814932542,
+    2.7416233020220138,
+    0.18268163312414254,
+    0.5283741752299169,
+    -0.569769450796237,
+    -0.6044419093064319,
+    -0.20331760891709927,
+    0.0013312221045644439,
+    0.0027029461331622776,
+    -0.00135697792348786,
+    -0.0028256121321936544
+  ],
+  "working_stages": [
+    [
+      1024,
+      240
+    ],
+    [
+      2048,
+      160
+    ],
+    [
+      4096,
+      160
+    ]
+  ],
+  "coefficient_bound": 6,
+  "maximum_true_corrections": 32,
+  "true_residual_target": 2e-12,
+  "true_step_component_bound": 0.5,
+  "scope": "Continue the actual thirteen-control cap against the genuinely new physical512-layer input. Tail reference geometry already certified, finite modal boundary still numerical. A separately checked R1.52/H2.59/rho.4 closure class permits the working height2.588. Every returned proposal, violation and actually accepted profile retained."
+}
