@@ -41,3 +41,5 @@ R1518 excludes the entire specified compensated pure angular-mode phase orbit at
 R1519 supplies one actual complete thick,macroscopicallymoving andimage-changingclosedC²movie,includingexplicitregularmaterialpoles. Itsownfullmetricfailsstrongly atthespecifiedq registration(error>.64). Thiswholegeometrydoesnottransfer tonewcommon-g capinputs. The remainingtask isonebody meetingbothgeometryandmetric simultaneously.
 
 R1520 closes the relabeling repair for the precise R1519roofimages:wholearea forcesLoewnererror>.0018 underanyindependentmaterialdiffeos. The newactualworldcapinputs aredifferentbodiesandmustpaythewholemetric/geometryafresh. Thisresultisnotaglobalimpossibilitytheorem.
+
+R1521 excludes the proper-length vertical-planar-meridian subclass withs-preservingtransitivecircleaction. It doesnotexcludechangedorbitlatitudes orspatialmeridians. Thosechangeshaveactuallybeenimplementedinthe34-controlinput,butitscompleteindependentGram/curvature/materialdiagnosticsstillfail. Fullgoalremainsoneclosedcommon-gbodywiththethreegeometrybounds.

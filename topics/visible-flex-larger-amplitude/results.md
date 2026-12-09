@@ -165,3 +165,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1520 — whole area excludes every re-registration of the roof endpoints
 
 [Complete proof](results/R1520-whole-area-excludes-all-roof-metric-registrations.md),scripts/r1520. ExactlyR1519imageshavearea0−area1>.072 andeacharea<20;anyindependentmaterialdiffeosandcommongthereforerequireLoewnererror>.0018. Threeentrywiseerrorsing-orthonormalframeforceeta>.0009;arbitraryskewchartsneedconditioning. Correctedregularparallel/support/degreeargumentremovesunprovedconvexity. Bothwholeold/correctedproofs,identicalkernels/fullreturns andindependent8192/16384volumechecksretained. Source-onlyclosure4packages/4modules,zero science reruns. Changedphysicalcapsremainopen.
+
+## R1521 — proper-length planar meridians and circle-action rigidity
+
+[Complete proof](results/R1521-proper-length-planar-meridian-circle-rigidity.md). WithtrueE1,oneF0point/orbitandtworegularV0ends,anys-preservingtransitivecircleisometryofverticalplanarmeridiansforcesPq=Zq=0,byinverseg(ds,ds)andC²affinecontinuation. Infiniteangularspectraallowed. TwoACTUALsame-labelphasesforceoperatorerror>=F²/(2G−F²);arbitrarypaths/changedorbitlatitudes/spatialmeridiansoutside. Originalproofandliteral2304-wordproducerretained;all18originalprintedrowsinActionsrun48413964481,SHA25667ed8d16e980c16b7639dd7c6d7383e1007f696e0a9ad586bb524c339ac83879,no rawreproducibledataingit. No science rerun;fulltaskOPEN.

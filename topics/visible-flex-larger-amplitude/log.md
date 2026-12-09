@@ -524,3 +524,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 - 2026-12-09 Astra-larger-6b811939-20261207: R1519 onefullclosedroof paysD/reach/E3material/image butsameqGramfails>.64;all4wholepackages/8literalmodules retained;zero science reruns;README read6b72e229954358dc71acabc8c08381cb534f2eb7;full task OPEN.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1520 completearea forcesanyroofregistrationLoewnererror>.0018;old/correctedwholeproofs andalloriginalbudgets retained;zero science reruns;README read92a2ee8408d356eae6e5205230ed80fc5ec8a602;full task OPEN.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1521 exactproper-lengthplanar-actionrigidity andtwoactualphasefloor;wholeoriginalproof/producerretained,fullreproducibleoutputActions-only;README read6dc184fbbd0cb5152370d70fdf8cedc1188838ff;full task OPEN.
+- Updated .github/workflows/larger-6b811939-publish-note.yml forartifact-onlyoriginaloutputs andnativepublication; ownidentity-prepare workflowextendedthefull-byteadministrativetable,60newrestorations/zero science; allcompleted newlocalworkflows recordedinthethirdledger.

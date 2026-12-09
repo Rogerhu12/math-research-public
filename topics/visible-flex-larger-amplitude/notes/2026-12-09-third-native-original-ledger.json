@@ -116,6 +116,23 @@
         "literal_files": 8,
         "scientific_executions": 0
       }
+    },
+    "R1520": {
+      "commit": "9c1c461108201a393678f207e1b00104f1433ce0",
+      "run": 48410313289,
+      "job": 148683770311,
+      "topic_bytes": 199783266,
+      "reads": [
+        [
+          "2026-12-09T21:33:18Z",
+          "92a2ee8408d356eae6e5205230ed80fc5ec8a602"
+        ]
+      ],
+      "source_closure": {
+        "packages": 4,
+        "literal_files": 4,
+        "scientific_executions": 0
+      }
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -161,7 +178,69 @@
       "bytes": 6380,
       "trigger": "54896139f2781b51a1bd23cb0ba72819b0869959",
       "budgets": "3x12 and3x17,independent123x74/191x110;pending",
-      "scope": "Actualnonlinearpositions/fulltworemainingareaclockrows;notclaimedcommongbeforeconvergence."
+      "scope": "Actualnonlinearpositions/fulltworemainingareaclockrows;notclaimedcommongbeforeconvergence.",
+      "completion": {
+        "run": 48411210032,
+        "job": 148687014638,
+        "read": [
+          "2026-12-09T21:37:51.655029448Z",
+          "30e2615986256bdb56daaf213ccdda03bc51761b"
+        ],
+        "rules_unchanged": true,
+        "original_all_returns": "c2da1490e2ca5e4a6574a18e5f9a52662dec6e0c",
+        "bytes": 11396,
+        "artifact": 16336863236,
+        "scope": "Alloriginal3x12/3x17finished;oldrun48409398588interruptedonlybeforephysicsinmetadata-prep. FullfineG.08303..15119/CD20.42..58.73/marks.04822..06283."
+      }
+    },
+    "R1521": {
+      "proof_blob": "274b7612ac03a11106ad9a1b69dd74b9b4e06867",
+      "original": "d880e3d6e4f8d03f6efa10b4730a2f045512015d",
+      "dedup_receipt": "1dd0b331d8b7d0fcfe2085fa0c1f2f9fabcfd91e",
+      "scope": "ExactC2proper-lengthverticalplanarmeridians,s-preservingtransitivecircleaction,oneF0point/orbit,twoV0ends. TwoactualphaseoperatorfloorF²/(2G−F²);notarbitrarypaths.",
+      "output_artifact": {
+        "run": "48413964481",
+        "name": "original-three-moment-speed.json",
+        "sha256": "67ed8d16e980c16b7639dd7c6d7383e1007f696e0a9ad586bb524c339ac83879",
+        "bytes": 13790,
+        "original_git_blob": "a93b5318b478d0323645817da91fd4d8e16b8b4c",
+        "repository_retention": "literalproducerandparameters,compactmathreceipt;rawreproducibleoutputActions-only"
+      }
+    },
+    "new_34control_spatial_latitude": {
+      "source": "59513ab5289e710c879dba118d6d76486d53e4a9",
+      "bytes": 7190,
+      "trigger": "d1e6cf85dc9af5d2e2a66149877d85915967cee8",
+      "run": 48410074138,
+      "job": 148682918821,
+      "read": [
+        "2026-12-09T21:31:28.843861643Z",
+        "22f6f8dff51712a1e512aac88b814953cda72b51"
+      ],
+      "rules_unchanged": true,
+      "all_returns": "fcb2ae6ec65727c9eab8f78f89aea8b0d641c3fc",
+      "return_bytes": 15152,
+      "artifact": 16337317697,
+      "scope": "All3x15/3x21complete,true3positionmoments<=4.2e-15;physicalheadingchange.023..0373/latitude.00057..00171. Independent191x110 G.12495..26224,CD20.52..37.72,mark.0573..0783. Failed."
+    },
+    "eccentric_entropy_word": {
+      "source": "1747d459d6959f123a00a6d96df0fc37f860a538",
+      "bytes": 5407,
+      "trigger": "bd0e1813ed5cb223f6cb0b703e0d4442d1c6e83b",
+      "run": 48411261702,
+      "job": 148687198816,
+      "read": [
+        "2026-12-09T21:37:47.138040843Z",
+        "30e2615986256bdb56daaf213ccdda03bc51761b"
+      ],
+      "rules_unchanged": true,
+      "all_returns": "5a348760371fd370a3f84c1ba6f53260590bac13",
+      "return_bytes": 14389,
+      "scope": "All729+24+8finished;444momentconverged/233clockpositive/41optimisticmacromarks;8auditsCD7534..4.49e6. Failed."
+    },
+    "shifted_circle_word": {
+      "all_returns": "9aefad4dc0c0c1c44b82e941227f569ce30c6520",
+      "scope": "2700x57x12plus8x900x128complete;479samplegeometryfilters. G~.889 andsame-pole/fixed-cuffmonotone-shortcutforceswitness<.1691D0. Notunrestrictedreregistrationtheorem. No furthercontinuousgeometrycertificateforfailedinput."
     }
   },
   "osc": {
@@ -271,7 +350,18 @@
     "new_shared_conformal_DN": {
       "trigger": "813f4f36ab08f9bd6e819ec0bf0acfb01dd1d087",
       "scope": "16compactsharedgcoefficients/side,3states,Knew=e^-2f(K-Laplacianf),exacthardcollar/polegermfrozen;actualDNsensitivities,4positiveWbranchseeds,8steps/sideplusindependentwholegrid.Pending."
-    }
+    },
+    "conformal_complete_note": {
+      "blob": "3ca0e0801654274615b0fb70e24c7eda007e4fb9",
+      "bytes": 7748,
+      "scope": "Alloriginal18/fineKrejections,separatelogK12,16compactconformalcontrols/side,all6finecapsand4actualpulls retained;fixedcommon-gseamnotpaid."
+    },
+    "additional_full_budget_note": {
+      "blob": "05e77f69a7c902042357bb1f4ba03d0461091fe3",
+      "bytes": 14595,
+      "scope": "Alljoint21controlbudgets,nonverticalmirror20hardbands/24caps,24²/40²geodesics,6angular-softeningwordsandselected12caps complete. Eachinputkeptseparate;fulltaskfailed."
+    },
+    "new_global_route": "KnownactualR1421positive-diskembeddingfamily,thenfullbandGauss/CodazziandXYZfrombothends;globalagentcheckingR1421scopebeforeclaimingfamily."
   },
   "glo": {
     "new_lapse7_and_PMP_jointLP": "56253e8bc8ce246ee9d6e657f45d8e107297853e",
@@ -317,7 +407,9 @@
       "bytes": 18417,
       "budgets": "1025/4097directions times6actualstates;complete",
       "scope": "Allnecessarylinearprojectiontestspositive numerically. ExactD2symmetryofpositiveGaussmarginal/couplingconvexsetreducesverticalV0membershiptoverticalinterval;doesnotprovefilling."
-    }
+    },
+    "global_role": "No newlocalderivationbudgets;finishdeclaredones,maintainstandardmathGAPS/literature/otherthreads/reproducibledataaudit.",
+    "core_image_application": "DirectR1453application,notnewID: originalcos2analyticcoreKminHessdiag(4t0^4,24t0²),|gradH|=2|b(h)|uncountable. Anyembeddedclosedcompletionhasgenuineimagechangeatsometime;notnecessarilyfinal,higherharmonicsneednewgradient."
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {
@@ -348,5 +440,29 @@
     "metadata_recovery_bytes": 238321,
     "topic_before": 199885592,
     "topic_after_metadata": 199647271
+  },
+  "administrative_third_extension": {
+    "prepared_blob": "e484b7826437ceeff63464a9c8f0d63e9d311ba4",
+    "run": 48411833919,
+    "job": 148689261538,
+    "reads": [
+      {
+        "head": "54249b254aec81016f9a4e0a01ffd26b1e4522b3",
+        "utc": "2026-12-09T21:40:58.817625+00:00",
+        "three_diffs_empty": true,
+        "returncode": 0
+      }
+    ],
+    "validation": {
+      "current_previous": 255,
+      "new_whole_originals": 60,
+      "historical_stages": 118,
+      "all_passed": true,
+      "scope": "Administrative complete-byte restoration only; no scientific producer executed"
+    },
+    "old_rows": 2572,
+    "new_rows": 2835,
+    "metadata_recovery_bytes": 36493,
+    "source_reproduction": "notes/2026-12-09-third-identity-extension-source-reproduction.json"
   }
 }
