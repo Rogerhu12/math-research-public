@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-all-original-levels-from-required-large-signed-numerator-contacts**（已证明）：[完整证明](results/R2119-all-original-levels-from-required-large-signed-numerator-contacts.md)。真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。
+
 - **R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent**（已证明）：[完整证明](results/R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent.md)。结构性已证明，不计新原曲线覆盖：原非整J的四邻虚二次域，任连续三枚指定ordinary signed pole ideal类阶的lcm=真N；更强，等于仅由分母共同指数及q≡±1(mod p)定义的最大T。三根迹同分母，经Darmon–Merel x^p+y^p=2z^p与二阶差分压到B=q；三不同虚域degree8、μ_p短关系和product formula排尽p>37。原R2100分别处理四类，这里给同时整阶；但该恒等式已由数值Tate推出，不能再排任何已过那两项测试的具体J,p，也不缩G1。
 
 - **R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters**（已证明）：[完整证明](results/R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters.md)。真局地χK≠χk（包括两种方向、全部惯性）强原匹配γ=u+vτ的2u=s。所有地点/同一CM endomorphism order多靶共享完整norm fibre的半清单，非逐处另选orbit；单真层L的总∑v_q(J−j)logq/w_j≤((1+1/p)√(2m)/9+η)H。含任大q、任估值、2/3和own q；后者总损≤2logL。不同K_p的全N仍只有一次取逆商、精确NV_N/2图，先除V_NH得相同常数。已付新首层字符排除、−43/−67靶、even和old odd quartic共预算；K=k全空且未绝对排一般原p。

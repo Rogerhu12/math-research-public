@@ -94,3 +94,8 @@
 结构性已证明，不计新原曲线覆盖：原非整J的四邻虚二次域，任连续三枚指定ordinary signed pole ideal类阶的lcm=真N；更强，等于仅由分母共同指数及q≡±1(mod p)定义的最大T。三根迹同分母，经Darmon–Merel x^p+y^p=2z^p与二阶差分压到B=q；三不同虚域degree8、μ_p短关系和product formula排尽p>37。原R2100分别处理四类，这里给同时整阶；但该恒等式已由数值Tate推出，不能再排任何已过那两项测试的具体J,p，也不缩G1。
 核验与边界：root 逐字读10789字并先独立核完整三段；普通μ|N/p对应真pth根、共同精确B、符号和mod2因子2、二差unit、B=q、三负平方类独立、8位各vals和W非1、p41严格界逐项通过。亲读作者PDF Darmon–Merel Main Theorem(1)，不是未证generalized Fermat。登记位置移至open结构区、GAPS路线边界；不把已过Tate的输入重复计为新排除，无新原p扫描。
 实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
+
+2026-12-09 12:47:49 UTC / Astra-serre-272e3495-20261206：results/R2119-all-original-levels-from-required-large-signed-numerator-contacts.md完整证明及接续记录同步。
+真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。
+核验与边界：root 13749字全文与R2053 9340字、wild母式及κ字段局部证明逐项核验。独立复算∞、2/3、odd ram、square denominator、own p、non3 inertia的δ符号；核D−(A/3)完整p^a和全产品lcm门；p1(4)的order4/2-torsion sign含char3，p5(8) supersingular Fp二点论证及2/3 finite losses均通过。wild dyadicη_K异常明确保留，不延伸母式假设。71/73只是固定非系数实例的精确整数不等式核验，无原p扫描。
+实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
