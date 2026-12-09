@@ -122,3 +122,18 @@ R632实际连续ψ=aχ+eφ的一阶Gauss列须按同一moving-test矩阵处理�
 [cb4d7d75全非零北增量](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md)已保每个1≤|j|<J返回；J2^28/30/32的压后原增量逆<2.195/.930/.650。低返缺口现在只对该固定s局部算子的零模及真实物理端口留置；同一原全边值仍须包括材料叶换叶、其它光程和完整有限矩阵。Global接真正双foot第一插入的Poisson/beta-CDF界；现有94546筛用的已是1.079e13 exp(−.00042J+.00084k)，不得重做旧5.13e20门。
 
 R632一阶连续场列在4-port高Schur精确消，完整phase剩b=−aℓ_A(1)，详[21df1fb5](notes/2026-12-09-e68bc6c3-R632-radial-column-elimination-and-the-original-phase.md)。纯载充分|a|<2.0837e−10，真实选择器和相关phase作用仍要实核。完整强Gauss球、非mean原零、aux消除、同g双真开握及全部可见几何均未结束；继续原有输入或有效替代直到验收。
+
+
+## 2026-12-09 14:20 UTC：当前实际未闭目标
+
+**完整帽的有限接口已变为91316维，不再是旧94546筛或186984辅助口系统。** [b28ff7e7](notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.md)先组成完整R=(-C_N,I)T(I,C_S)^t，再保所有反馈消无限外部；真有限91316=91313slow+原16η/κ/ξ，原双gauge/phase全保，外部逆<39.321250。两个备选完整维92010/96858、外逆<22.333681/10.836720。每个实际slow索引已在独立CI中逐项生成和检验，run48321813157/art16292799209。**这91316维本身的逆、其有限非零度或足以替代的实际完整非线性构造仍需完成。** 下一将全帽补空间的强范数逆接到该真实接口，并构造实际剩余有限作用；单纯继续缩筛数不代完成。
+
+[全角北relative increment](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md)924465a6/a046d154已含两个真实mean与所有中间阶，J2^28/30/32三真逆<2.195/.930/.650；旧“只欠局部零模返回”现已闭。它仍只为局部原ΠE[−iΣ(K−I)]EΠ，须把到达图、其余光程及物理边界读数接上，不能直接当全边值逆。[全帽分带](notes/2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.md)342287bf和宽双foot f5e129be已实际独审；原wholecap/mean/signed数据无需重做。
+
+原R628完整有号源与实际约束已由[a32d1922](notes/2026-12-09-e68bc6c3-R628-seven-complete-physical-source-actions.md)、[2e7c5aab](notes/2026-12-09-e68bc6c3-R628-physical-constraint-covariance-and-controlled-source.md)完成：同原R596允许集的Γ_f<5.587302e−14、Γ_post<6.035906e−14、bareδξ<1.503783e−9、product<2.533495e−9、held<2.538909e−9。实际同ρ纯gauge协方差替换旧硬收费；全512+3607、两帽与原phase仍保，不重32分片。
+
+[R633完整原源扩张](notes/2026-12-09-e68bc6c3-R633-the-original-pulse-after-the-full-two-wave-linear-response.md)f28ee742现在确实通过原pulse chart：‖f*‖<4.315422e−15、‖y‖<6.48859e−11、|δξ_ext|<4.322623e−8、总|ξ|<2.132127e−7<2.171e−7。其[真实whole材料lift](notes/2026-12-09-e68bc6c3-R633-the-full-material-lift-and-both-physical-parameters.md)e3f616e5给全负带+双正翼含held H1<1.062317e−7、|δ16η|<3.683149e−12、|δκ|<6.103877e−14。原高P7尚仅C0；全高模一/二阶径向接缝不能被低P355场抵消。全3930格精确dyadic接缝与四内控制Hermite修复正在消费原28输入包；两turn、两整正翼及真实极盘强域必须一并修复，并以新同一trial重验原完整S/Γ/规范/phase。不能把旧弱门赋给新强场。
+
+两原q的完整非线性observer[d6a404f2](notes/2026-12-09-e68bc6c3-R628-observing-the-darboux-remainders-through-the-controlled-inverse.md)已将二次价降到1.201819e−14/1.296590e−14，仍超原两单位源约4.6k/5.0k。下一直接测真实高→低泄漏和全反应的same-source作用，保软角带约38–46的完整跨带/硬块；6.321e−8见证更新不是谱隙，试验q的近核性也不等于实际解投影。原有符号中心只付一次，全未观测余必须留有严界。
+
+R632的selector是在原bare邻域证明，新R633响应须先验证原五负槽/闭height/gradient/annulus Hess阈，或重新付费；原连续场列虽在4-port高Schur精确消，真实phase与全部二阶余仍保。**uniform强Gauss球、原raw精确零和aux消除、同一固定g闭C²族上的两真开握、.05D未配准整像位移、全Euclid正分离和全时.03D reach仍须一起兑现。**
