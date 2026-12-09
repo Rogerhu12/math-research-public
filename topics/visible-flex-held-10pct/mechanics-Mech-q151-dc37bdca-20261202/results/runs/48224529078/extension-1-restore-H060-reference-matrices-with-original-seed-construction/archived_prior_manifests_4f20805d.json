@@ -1,0 +1,8 @@
+{
+  "source_commit": "665bc16236a36235b523e658905757a57809aee8",
+  "retained_current_manifest": "results/runs/48224529078/extension-1-restore-H060-reference-matrices-with-original-seed-construction/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2555,
+  "tracked_directory_before_bytes": 199829840,
+  "registry_sha256": "2b660413567e39da51480f1430ea9169e8dd9464aff70259ff42148c8f64f2d8"
+}
