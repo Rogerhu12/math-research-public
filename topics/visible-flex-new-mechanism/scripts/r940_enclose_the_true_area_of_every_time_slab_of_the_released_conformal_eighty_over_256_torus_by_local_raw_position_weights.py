@@ -23,11 +23,9 @@ def actual():
 
 def center_hull(a):
     # At a patch midpoint the six cardinal weights have exact denominator 3840.
-    ww=values(fr(Fraction(1,2)),77,0);co=[]
-    for v in ww:
-        k=int(round(float(v.mid())*3840))
-        if not v.contains(arb(k)/3840):raise ValueError('midpoint cardinal weight')
-        co.append(k)
+    ww=values(Fraction(1,2),77,0)
+    if any((v*3840).denominator!=1 for v in ww):raise ValueError('midpoint cardinal weight')
+    co=[int(v*3840) for v in ww]
     if sum(co)!=3840 or min(co)<0:raise ArithmeticError('midpoint quadrature')
     if np.max(abs(a))>=2**35:raise ValueError('midpoint int64 product')
     x=sum(c*np.roll(a,2-j,axis=0) for j,c in enumerate(co))
@@ -66,7 +64,7 @@ def enclose(K,ts,maps,proof,out):
             bb=isum(ba[k].sq() for k in range(3))
             dw=1-2*isum(xx[...,k]*ba[k] for k in range(3))+bb*isum(xx[...,k].sq() for k in range(3))
             if dw.l.min()<.5:raise ValueError('pole margin')
-            q=1/dw.sq()
+            q=I(1)/dw.sq()
             if np.max(q.h)>2 or np.min(q.l)<.5:raise ArithmeticError('area factor rounding guard')
             np.stack([q.l,q.h],axis=-1).astype('<f8').tofile(weights)
             old=new;brows.append(np.r_[a,b]);denmins.append(float(dw.l.min()))
