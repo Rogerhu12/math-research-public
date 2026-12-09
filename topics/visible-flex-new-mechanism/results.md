@@ -465,3 +465,5 @@
 - [同一冻结紧腰的K16/K20实际Cartesian高分辨重建](results/R940-refining-the-frozen-compact-material-to-twenty-angular-modes-gives-a-developed-Cartesian-cap-and-its-measured-returns.md)，保全两圈返回，独立Gram与缩放残差各自计价。
 
 - [1/8空间二次物的真实有向Hodge下降与十五段局部焦清单](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+- [正曲率帽内法向五喷跳与抛物腰质量坐标方程](results/R940-positive-curvature-interior-regularity-and-a-scalar-mass-coordinate-equation-at-a-parabolic-cylindrical-waist.md)，连续二形的精确退化标量系统。
