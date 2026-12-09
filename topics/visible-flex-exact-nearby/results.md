@@ -5,7 +5,10 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 ## 本轮新增完整结论
 
-- **已证明 [R626：离锁型别相位均值的常数单调与全阶偶模式除子](results/R626-the-constant-field-and-the-even-phase-of-the-type-fixed-characteristics.md)** 8363483d。lift恒等式与严格正Jac给一维mean夹逼；raw常数改变量为径向-2Ka，typed/raw差仍付。$j|\sin(jT)|>.3$有独立整数证。非零角锁、uniform强管和原零仍各自保留。
+- **已证明 [完整原材料片上的直接复角系数](notes/2026-12-09-e68bc6c3-R627-direct-complex-material-coefficients.md)** 3ace776c。原3483clock/13364片于物理角带.00114，以复disc而非实interval clip覆盖；两芯B<45.003137/3.852408、H<.043090815/.036445105，真D±H/角导与全表已存。全解析父体的足cross/label/真Jost仍待装配。
+- **已证明 [R623两完整正翼的真实双残差价格](notes/2026-12-09-e68bc6c3-R623-two-positive-wing-forms-on-the-original-material-trials.md)** 6e5a4b3f。原两试方向的G−CX正/转同门改进至>.000178089652/<−.001233226258；完整真低逆余与有向skew仍独立，非已闭全finite。
+
+- **已证明 [R626：离锁型别相位均值的常数单调与全阶偶模式除子](results/R626-the-constant-field-and-the-even-phase-of-the-type-fixed-characteristics.md)** 120a3439。lift恒等式、真实return点态常数夹逼和选定α后的反射KAM充分门已证；raw常数改变量为径向-2Ka，typed/raw差仍付。$j|\sin(jT)|>.3$有独立整数证。门所需真复角输入、uniform强管和原零仍各自保留。
 - **已证明 [R627：保全部返回history的二次谱缓冲](results/R627-a-quadratic-spectral-buffer-with-every-returning-history.md)** 2e57e1a7。双Duhamel中间为完整QUQ，两外halfweights误随跨区腿界的平方；原W355以上小于6.012j。a=.00028/L10000/J80000若全解析父质量均≤250000，两Gamma后误<.000420；独立BigInt2b2161a8，父质量是待测输入。
 
 - **已证明 [R625：真实两端有号密度及南端有限 Jost 修正](results/R625-the-signed-turning-profiles-and-both-finite-core-corrections.md)** adfa7712。南参考 $1.0766934<C<8.452729$、$\|C'\|<158.603689$；完整Mellin尾界给 $J=16384,s_0=.0000115$ 的真实参考修正加权 $<-.0714I$，全部signed cross保留。BigInt d3ca84b3；和R624北355相配，实际势余及完整后续匹配独立。
