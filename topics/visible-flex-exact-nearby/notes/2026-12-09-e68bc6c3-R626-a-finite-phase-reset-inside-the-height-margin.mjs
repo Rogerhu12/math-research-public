@@ -110,7 +110,7 @@ const logSlope=div(mul(pi,sub(sq(M),sq(m))),mul(mul(I(4),rad),mul(M,m)));
 const Lam=ex(div(I('.000072405547'),I('.0009'))),d=mul(I('1.01011'),I('.000033138418'));
 const ratio=ex(neg(mul(logSlope,d)));
 const hybrid=div(mul(mul(mul(I('.7369748'),I('.98')),I('.98989')),ratio),mul(Lam,I('1.01011')));
-const drift=mul(mul(mul(two,M),I('1.01011')),add(mul(Lam,I('.000005181350')),I('.00000003056446')));
+const drift=mul(mul(mul(two,M),I('1.01011')),add(mul(mul(Lam,I('1.00002')),I('.000005181350')),I('.00000003056446')));
 const rate=mul(mul(I(6),hybrid),point(BigInt(num))),reset=div(drift,rate);
 if(reset[1]>=I('.000009835')[0])throw Error('finite phase bracket');
 const numeric=x=>x.map(v=>Number(v)/2**128);
