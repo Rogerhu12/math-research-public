@@ -22,6 +22,12 @@ R265两个惯性精化沿权线各给非零原usual primitive首项。R266固定
 
 保真unramified Euler factors得 d0C0=(1+r)(x−r⁻¹y)、d0C1=(1−r)(x−r⁻¹y)，其中d0=log(1+p)。真消失组合还能全层整除ground参数，所得第三系统可能零。始终保P_A P_W；不得删W因子套rank-one whole bound。正在登记后续pure-W定位，并推进真正(2,1) Gaussian p-primary来源和固定原模曲线的第一Mellin系数，global继续判断G1是否实际缩短。
 
+## R269：两有界signed系统实际全在W
+
+[完整证明](results/R57-two-hundred-sixty-ninth-supplement-the-pure-cubic-bounded-systems.md)。真实四精化off-diagonal regulator及ramified Frob符号、CM局部Hodge方向、深角色原A usual零，把每个tame m的两bounded系统都定位到W；全bounded measure的无限character零使A分量恒零。第三derived系统也在W（可能零）。m1两个中心都零，原两raw中心满足y=((1+μ)/(1−μ))²x。有限χ与完整群环均保，不把prime-to-p结论偷换p-primary。全tame bounded rank-one系统因而不给A上界；equal-sign A行仍growth1/2，需要新整性或新源。
+
+R268数学fe517dab61b5dfe399a332aa96b44fe727ff1351、push0487eaf51e2b77bb7b7ca132910061cccd6c83c0、#85/7569677720。全局审查确认该pure-W只对四refinement组合，不能据此否定R266固定G的两个raw胚泛独立。
+
 ## 真实提交与同步
 
 R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266 main06a90bcc3af2c68558f601881bb54d2020e2ed63、#85/7569498911。R267数学4bf43d4e2e1387c60d16a7fc3226170cde7a103d、pushe21dd89a8f2d83567a790b6e5241b1b6c5ae556d、#85/7569570976。
@@ -29,12 +35,14 @@ R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a1
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public Actions actual read: 6bc0b90fda67dff6fe5b403d1b7822396d73bcdd，2026-12-09 22:44:56 UTC
-- private_read_commit: 7772227eed1a41042d94bd565066954a260621e2
-- private_pull_observed_utc: 2026-12-09 22:47:29 UTC
+- public Actions actual read: aa37dd7c970a36cb1ef25ebd519eea5383dd54bc，2026-12-09 23:38:41 UTC
+- private_read_commit: d598de84c4b7fc3a3cf82234ba425ee15f7ebda4
+- private_pull_observed_utc: 2026-12-09 23:41:39 UTC
 - native_public_read_commit: 2e5418ccbbb1c70861bc8af2aa4a8280154a6b93
 - native_public_pull_observed_utc: 2026-12-09 23:45:16 UTC
 
-Source83 run48423288350/job148730015072双actual成功、7379B全日志读、三规则同。Source84 run48432196844/job148761482020已触发仍进行中；需全日志后再记实际成功，private下一hour23:47:29 UTC。公开110会增量已审仅own和新1c382928；九issue22:51:33旧cut全读，root新263–267评论已补。Source83私有内容审计完成且新细节保本地。公开母R1560新补证去高层q非平角色，但原底trace和系数到两原curve的转移仍缺。
+Source84 run48432196844/job148761482020两actual成功，root全7377字符日志读，三规则同；private下一hour为12-10 00:41:39 UTC。public Source83→84的111条只本会变；后续native cut2e5418cc有112条，只本会和新9e41b6c2变，新H/log/R1 root全文读。九issue仍九条，84两新正文全读、85本会263–268回执已补，另七条未变。private两变会H/log/继承摘要已读，QUEUE/Route同，新细节保本地。母R1562五新补证/R1563 global全文读，root读H与完整短审计；同一原移动壳差仍缺NV，详见notes/source84-mother-r1562-r1563-delta.md。
 
 R265首次push因附新增私有详细审计被automatic approval拒绝，原未发布批留local-only checkpoint；移出内容后重建本会未发布提交再正常push成功，见notes/r265-publication-review-block-and-safe-retry-20261209.md，无绕过。R266原生index-pack盘满退出后host offline，依根8/17完整小文本API发表。23:38恢复，dd4eb7ec保本地checkpoint后从已含API结果的main另开branch；23:38:59 literal pull6671d0a0、规则同/clean，再续native。不要推checkpoint分支；不要重建私库151MB大index。H<10KB/open<30KB/单件<100KB，每结论即推并issue附真实hash。
+
+R268再次workspace满后保原完整clone，在/dev/shm/sha-pair-053b0974-public-active继续同一原生git；四次ref竞争均pull/rebase后普通push成功。当前active clone在该路径，原workspace clone保留作checkpoint，请勿直接覆盖。完整回执见notes/source84-actual-sync-and-native-space-recovery.md。

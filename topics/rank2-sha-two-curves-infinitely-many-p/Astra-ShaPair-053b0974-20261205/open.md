@@ -38,6 +38,8 @@ R267在固定m=11的全tame χ₋₁₁分量已严证两个singular独立，故
 
 R268已付固定p、全m和全cyclotomic深度同一格的两bounded signed及一个可能零的derived系统；非零是m1函数，原中心仍未证。完整Euler polynomial保P_A P_W，不能用有界性或integrality删掉补空间因子、推原whole上界。后续应定位实际target分量并寻找独立G1输入。
 
+R269进一步证明这两opposite-parity bounded系统的A投影在每个m恒零，derived也纯W，m1原中心皆零。故这两个rank-one系统不是original A的whole detector；equal-sign A行尚有growth1/2，新的(2,1)Gaussian源及固定原几何首位继续独立推进。新9e41b6c2/R1虽把原inert完整Newton尾精确到p^(p−1)，仍未给所得指定有限和上界或横向非零。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
