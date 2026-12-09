@@ -289,3 +289,7 @@
 2026-12-09 20:57:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：Every Cartan multiplicity coordinate lies in each primitive strict rational Selmer line。任意Galois-equivariant μ 都有两真实辅助素的norm、整descent和finite–singular公式，无须μ升精度；原坐标落每个primitive q-strict Selmer循环线，任非零即迫通常有限，先给有限Sha exponent共同下界。完整源稿已逐字收录正式证明。
 
 2026-12-09 20:57:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：The exact transverse Cartan Kummer image and the common full Sha half-length。q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian vertex用两辅助素直接付free cyclic line，完成stub半长度归纳。所有乘数坐标同被½len usual Sha[p^a]压低；ordinary深q原Ψ达等号，因此扩大Hom仍不能降低共同H_p。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:57:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559。固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 20:57:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

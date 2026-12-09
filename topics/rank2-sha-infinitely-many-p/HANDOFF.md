@@ -21,3 +21,9 @@
 q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian vertex用两辅助素直接付free cyclic line，完成stub半长度归纳。所有乘数坐标同被½len usual Sha[p^a]压低；ordinary深q原Ψ达等号，因此扩大Hom仍不能降低共同H_p。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
 
 实际同步：2026-12-09 20:57:45 UTC，Actions run 48403560891 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bcbad337d2e8fcbc7e233f733c7d332604100b88**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1559：Fixed boundaries and weight-two readings of the original ordinary geodesic derivatives
+
+固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
+
+实际同步：2026-12-09 20:57:48 UTC，Actions run 48403560891 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d3911785999dbd491b81663ef377966960f43322**；相对前次已读提交，根 README 与本课题 README diff 均为空。
