@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1470（二次序导子与两原对数的算术Frobenius检测）**。泛端点保原全旧字符和两轴相位，在每个有限位的Gauss值均为零。primitive分子A及P=A^e给c_n=gcd其ω系数，c_n>0时Z[P_i]=Z+c_nO_K，t_n的精确Gauss content为3c_n²；因此全整数H_n的逐p整除等价于原A_p/J_w零。d_n(3+Z^n+Z^(−n))使同时(Z,X)↦(Z^p,X^p)的真正算术Frobenius与该条件等价，复单位圆仍统一收敛。纯惯平方壳的水平支分离及char0 Vandermonde另严格证明relative Euler半径损失发散；尚缺这些真实导子在无穷研究素上的深度上界。[完整证明](results/R1470-quadratic-order-conductors-and-an-absolute-frobenius-test-for-the-original-logarithms.md)。
+
 - **R1469（原Hamilton普通首对数与E225整个通常主部）**。对全部充分大split p，primitive球两Gauss和给p^nα300^(−2n)，两个Katz CM型经ε函数方程得到纯Θ_f²=c[u]A225·ιA400；先付零质量再由normalizer得J_w=J_f/δ。AH正号通常Selmer主猜想及基域限制注入给2ordΘ_f≥usual有理Selmer余秩，A400(1)非零，故J_w非零推出固定秩二E225整个通常Sha[p∞]有限，不预设Sha有限。保满旧射线与π750反序的无除零cross-square独立核对，尚缺无穷不同p的原对数非零。[完整证明](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)。
 
 - **R1468（同一固定有理级数对两类归约的原Hamilton对数检测）**。奇数次全实循环域的第二端积同时保原inert signed导数与split ordinary原对数。两轴保真实旧相得到S_m−s_pS_(m−1)+S_(m−2)=C_m−C_(m−2)，α-stabilization保parent的p因子；任意mixed壳精度与纯塔反向齐全。所有非完全分裂于KL的大素数均无积的分母，并给同一个Q系数Li₂级数的Frobenius整性等价于原A_p或J_w为零。完全分裂集合密度可小，但其总半径损失尚未受控。[完整证明](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md)。
