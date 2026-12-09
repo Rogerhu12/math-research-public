@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [两张真实正帽、正极与反向镜腰](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)：显式正盘可过半球，固定g的全帽已知；反推共享J终点J_v=0，完整m_t(s)=0即使横向切向量恒定，全圈共面及六喷可镜倍合。新原生48217341540六控制后τ=.08三宽终m峰仍约.091。直接从真实首弯反选径规的9fdcb3a0已发，后续须同一g闭合全相、付整管及同相宏。另在原大幅变腰支已[同时固定整个正极开盘和两过抛物芯](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)，仍欠一张全环；48216063518实改斜率后全部细网截面正，末log峰2.23760。
+
 - [完整变腰从负K跨抛物圈至正K开领的共同张量与全管闭补](results/R940-a-single-registered-metric-crosses-the-complete-parabolic-circle-of-the-moving-waist-and-reaches-inside-both-positive-caps.md)。有限强度10/32另列真实通过相与失秩相。
 
 - [完整圆端横剪、真实正分量全曲率与Hu迁用边界](results/R940-the-spherical-area-of-a-complete-positive-curvature-component-obstructs-a-changing-transverse-shear-and-a-Hu-donor.md)，含两网全整帽价格。

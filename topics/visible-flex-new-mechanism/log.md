@@ -235,3 +235,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：独立相位消除区间旋转包裹
 
 定向点失败来自实区间旋转的指数包裹（|cosu|+|sinu|>1），不是物形rank证反例。新独立点配置逐模直接Arb sin/cos，只补未完成点；原有限加权48216824178照常且新任务明确跳过，不重完整表/PDE。所有原系数、Γ余项、192bit不变。
+
+## 2026-12-09 03:04 UTC　整正盖反推腰和新双硬芯
+
+[两张真实正帽、正极与反向镜腰](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)：显式正盘可过半球，固定g的全帽已知；反推共享J终点J_v=0，完整m_t(s)=0即使横向切向量恒定，全圈共面及六喷可镜倍合。新原生48217341540六控制后τ=.08三宽终m峰仍约.091。直接从真实首弯反选径规的9fdcb3a0已发，后续须同一g闭合全相、付整管及同相宏。另在原大幅变腰支已[同时固定整个正极开盘和两过抛物芯](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)，仍欠一张全环；48216063518实改斜率后全部细网截面正，末log峰2.23760。

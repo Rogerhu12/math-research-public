@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[从真腰跨整抛物圈的共同g](results/R940-a-single-registered-metric-crosses-the-complete-parabolic-circle-of-the-moving-waist-and-reaches-inside-both-positive-caps.md)：变腰经正解析核平滑，完整圆柱、负K环及圈外真宽正K环共用J(s,v)²ds²+dv²；软补盘用正曲率加高调全面积，小固定强度下全族reach≥.82、初D<7.85、同相δmat>2.425及δE>0。实际有限强度10的48212993486细场整肩Gram<2.24e−10，负质量.00085959。剩余相同边数据之外两整个正盘的共同g未得；η趋零受双凸刚性阻挡。新ae00f4c3由原肩末场接全盘并在固定边调和坐标比较。
+两真支分账。大幅变腰小固定强度的整管.82/初D<7.85/同相材幅>2.425及像动，精确g覆盖腰、两过抛物肩及两开正极，余两环；真λ10的48216063518四整帽细网截面正，末全张量log2.23760。[正文](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)。新整超半球正donor不预设腰，终J_v=m=0即真镜倍合；48217341540三短宽仍欠m全零，9fdcb3a0接已聚焦首弯新径规。[整圈判据](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)。不可迁原全管与宏。
 
 ## C exact jet extension
 
