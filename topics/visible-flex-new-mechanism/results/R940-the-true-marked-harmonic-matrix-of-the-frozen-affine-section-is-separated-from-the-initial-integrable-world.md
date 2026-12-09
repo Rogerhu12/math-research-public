@@ -1,0 +1,15 @@
+# The true marked harmonic matrix of the fixed affine section
+
+The reference is the equal-area affine image of registered section 144 of the spatially quadratic one-eighth parent. The moving object in this comparison is the later accepted 429-control half step. A single identity-isotopic registration at every time cannot bring that movie within relative tensor error $0.15946280367$ of this specified reference. The obstruction already occurs at the initial material section. The corresponding lower bound for a freely chosen common tensor on this movie remains $0.08160962632$.
+
+The ambient special conformal map precedes the nonscalar affine matrix. Its spatially varying orthogonal factor must therefore enter both transformed raw tangents. The native integrator multiplies both tangents by the same squared positive conformal denominator. This preserves their two-dimensional Dirichlet conductivity and gives a polynomial numerator for directed quadrature. Positive area rescaling and the registered degree-one periodic material shears preserve the marked harmonic matrix. Two trial closed forms with their actual periods bound that matrix from above by their Ritz matrix $M$. Intersection duality gives the lower bound $M/\det M$.
+
+Over the whole parameter torus, 6,725 visits closed 6,712 leaves to maximum depth one. The three entries of $M$ lie in $0.3130967\pm0.0000000577$, $-0.312029\pm0.000000308$, and $3.504866\pm0.000000724$. The determinant lies in $1\pm0.000000304$. At the initial section the maximal harmonic-energy ratio with this same target lies between $1.17449167250625$ and $1.17453858314945$. If $(1-\varepsilon)g\le G\le(1+\varepsilon)g$, its Dirichlet ratio cannot exceed $\sqrt{(1+\varepsilon)/(1-\varepsilon)}$. At moving sections 24, 140 and 292 the corresponding directed upper bounds are 1.001908, 1.001696 and 1.002979.
+
+Run 48424148870, job 148733102586, trigger 89f4c413879a79a57d8870b1ee8e8c71d4b51704, artifact 16343148252, 64,506 bytes, SHA-256 cc51ac0382fe79db4895e7409d0c99bc33fd68a044f89f89bcd659ee65d4abfd. The original fixed-target intrinsic curvature pass stopped when its directed upper estimate was below one. Its reported 0.999985315 does not locate an attained near-unit curvature.
+
+## Continuous geometry on the changed moving object
+
+A separate residual pass on this 429-control half step confirmed all remaining ordered chord tests and closed nine of the fourteen previously open focal slabs. The five surviving slabs are 191–195, with 1,585,214, 31,445,337, 31,854,196, 3,534,153 and 47,300 remaining recursive leaves respectively. The largest directly certified focal lower estimate among the fourteen tested slabs is $0.99767401338$ in slab 0. Across slabs 191–195 the largest directly certified lower estimate is $0.99713790504$ in slab 192. These are lower bounds at actual material points. The one-eighth parent's complete tube and the later world's unresolved contact boxes have different geometry.
+
+Run 48419427303, job 148716327660, trigger 9f187f6f2ec842167652c0461e1eb5b1b30c9e8a, artifact 16345016337, 231,106,920 bytes, SHA-256 d036447211ed5dd796af265c76779125b532671d369f8ca554cc062504eed888.
