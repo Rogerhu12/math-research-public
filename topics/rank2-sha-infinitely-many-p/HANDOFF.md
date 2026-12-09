@@ -33,3 +33,5 @@
 任意good split保全部旧左移周期和中心化log，两个真输入列消元为双p删除unary族的同总权差导，Vonk/Hida普通模保证真超收敛；精确投影为48α^(e+1)(1−α^-e)J_w fα。独立于J未知，Hurwitz单位及全局toric Fourier给固定两个cuspidal权一角色，三伴随中心值全非零；至少2/9有理素数满足Castella真实regular假设。在该集合上母类非扭、指定κ_p专化非零恰等价原J_w非零及整个通常Sha主部有限。密度只数适用素数，母类非扭并未证明κ_p在无穷研究素非零；仍须实际专化非零或非循环互反公式。[完整证明](results/R1487-the-ordinary-hamilton-logarithm-in-two-cm-families-and-a-geometric-class-on-a-fixed-ray.md)。
 
 实际同步：2026-12-09 04:59:50 UTC，Actions run 48232594316 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e316b20fd60f74be9064ac04f302238ff98ec67f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 04:59:54 UTC，Actions run 48232594316 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b0286292715077667284fd16a147aa6d5a012835**；相对前次已读提交，根 README 与本课题 README diff 均为空。
