@@ -354,3 +354,5 @@
 - [第60个Γ20实际静态整球的全域双侧管和直径](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)，全54805个余焦盒与75388个远足留盒0未决，reach≥1.01，D<10.099882590。
 
 - [All 332 time intervals of the equal-area five-clock torus meet the full tube and both motion gates](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md). The remaining 235 curvature addresses close. A second comparison section at 5/32 also passes its own initial diameter test.
+
+- [整段 Morse 尾的真实两模二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md)：按第七胞真实入口振幅归一，全部物理位置与笛卡尔一、二导严格小于 $e^{1100}$；256位核79项全过。

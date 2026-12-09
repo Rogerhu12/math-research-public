@@ -312,3 +312,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:46 UTC：B按A的有限物理滤层需求新增256位真Morse深尾二喷常数任务，复用原7后锥/全域斜率，独立新.workflow仅价新幅衰减与物理两导上包。
 
 - 2026-12-09 17:47 UTC，五层材钟固定真实截面靶的128/256世界全332段精确面积及双侧管已证，远足62,796,766、末焦235→0；D₀<2.55477843，两签>.30753442/.48413158D₀、绝对去标>.22817027。同一g的独立采样误.45823042。另5/32截面通过自身初径门，作另一靶误.53072353。旧33+297对照原生在150min被取消无工件。[完整证明及运行](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+- 2026-12-09 17:51 UTC：[整段 Morse 尾的真实两模二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md) 的新常数有向运行48365733766/J148524061493/A16315291089全79项过；有限胞/宽接头最坏对数上界672.033/915.821，整无穷尾世界二喷按真实入口振幅有界。未重复原传输求解。
