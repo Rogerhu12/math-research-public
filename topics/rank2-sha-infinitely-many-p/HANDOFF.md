@@ -17,3 +17,9 @@
 在较小的V_n=K(E[p^n])上，真实物理类群商对偶于严格Selmer，并有elementary divisors S_n^{1+b}⊕D_p[p^n]，其中b是通常Sha主部余秩。整个通常主部有限等价于某层Fitt₁非零，也等价于Fitt₂非零或length<3n；有限时稳定Fitt₁=(p^{m_p+log_p#Sha})。给出保留可能非零有限Sha的判据；未取得无穷研究素数的上界。[完整证明](results/R1534-the-original-robert-derivative-in-the-global-unit-lattice-and-the-primitive-class-group.md)。
 
 实际同步：2026-12-09 13:29:29 UTC，Actions run 48312781336 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e48dd9dd3ae68a554317224594aa248c6ceabaf8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1535：两个固定构造读取原ordinary Mellin四阶零
+
+对同一完整648点原G构造K(Z,W)上的固定Gauss方程及Q上的固定Bernoulli标量级数。任一充分大ordinary p处，两者各自整性均与原C_p在X=0有四阶零等价，不需Artin生成或非Wieferich假设。Gauss方程在inert p的半径损失O(p^{-2})可求和，复加法坐标为1/8阶整函数，但有移动水平分母；标量Bernoulli级数确实消去周期和Euler因子，却是Gevrey四阶、复收敛半径零。任一原ordinary非整性足证整个通常主部有限；尚需这种研究p无穷。[完整证明](results/R1535-two-fixed-tests-for-the-fourth-order-zero-of-the-original-ordinary-mellin-transform.md)。
+
+实际同步：2026-12-09 13:29:31 UTC，Actions run 48312781336 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **28806a327d400b7c70d8d75d6d074a972fa0490b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
