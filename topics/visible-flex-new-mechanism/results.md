@@ -322,3 +322,5 @@
 - [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
 
 - [Sharper complete Morse-cell curvature](results/R940-every-small-physical-morse-cell-has-principal-curvatures-below-two-point-zero-four-lambda.md): three-region analytic bound2.04λ, allowing larger finite weights while leaving all new joining and nonlinear obligations explicit.
+
+- Γ20第60个真实帽面经4次焦修复与8次完整边能量/Gram物理联步，独立log峰.14399233；第34严格闭球固定图靶的全域量另有$>1/7$的有向点证。[同物证与后继](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。

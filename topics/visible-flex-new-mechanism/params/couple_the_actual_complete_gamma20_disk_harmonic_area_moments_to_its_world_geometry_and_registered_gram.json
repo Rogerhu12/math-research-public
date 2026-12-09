@@ -1,0 +1,38 @@
+{
+  "actual_world_step": 60,
+  "parent_run": 48349407988,
+  "parent_job": 148465461831,
+  "parent_artifact": 16308930589,
+  "parent_sha256": "sha256:e4c0a5b4c04643a2e7ae81e589e78e8a5a63ac4d071021c6095b295b312aade6",
+  "source": "135a07e2aee01aed90827fcbaed66a72bb3230e7",
+  "area_moment_kernel": "bb2b6458f4ea6cc6cbb07d139282183598903477",
+  "angular_modes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "radial_powers": [
+    0,
+    1,
+    3
+  ],
+  "duffy_gauss_each_axis": 7,
+  "maximum_true_world_steps": 8,
+  "physical_inputs": [
+    "frozen-broad-shoulder",
+    "nonplanar-regular-C2-pole",
+    "two-actual-material-shear-pairs",
+    "free-regular-radial-target"
+  ],
+  "weights": [
+    0.54,
+    0.13,
+    0.18,
+    0.15
+  ],
+  "held_diameter": 10.0996,
+  "work_radius": 1.01
+}
