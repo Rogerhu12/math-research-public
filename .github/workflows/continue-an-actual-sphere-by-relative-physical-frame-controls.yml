@@ -1,0 +1,62 @@
+name: Continue one actual sphere by relative physical frame controls
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/continue-one-fifty-first-paired-world-by-relative-physical-frame-controls-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  relative_physical_world:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_move_an_actual_paired_closed_sphere_by_relative_four_generator_frame_controls_and_one_periodic_position_field.py
+            /topics/visible-flex-new-mechanism/computations/continue-one-fifty-first-paired-world-by-relative-physical-frame-controls-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the three independently recovered coordinates of the same parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_PATH: topics/visible-flex-new-mechanism/computations/continue-one-fifty-first-paired-world-by-relative-physical-frame-controls-20261209/request.json
+          REPO_NAME: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import os,json,subprocess,hashlib,time,zipfile
+          from pathlib import Path
+          cfg=json.loads(Path(os.environ['INPUT_PATH']).read_text());root=Path('paired-input');root.mkdir()
+          for rec in cfg['restore']:
+              ident=rec['artifact_id'];dest=Path(f'{ident}.zip')
+              for attempt in range(7):
+                  with dest.open('wb') as f:
+                      cmd=subprocess.run(['gh','api',f'repos/{os.environ["REPO_NAME"]}/actions/artifacts/{ident}/zip'],stdout=f)
+                  if cmd.returncode==0:break
+                  if attempt==6:raise RuntimeError('original artifact restore '+str(ident))
+                  time.sleep(min(240,5*2**attempt))
+              if dest.stat().st_size!=rec['artifact_bytes'] or hashlib.file_digest(dest.open('rb'),'sha256').hexdigest()!=rec['artifact_sha256']:
+                  raise ValueError('zip bytes '+str(ident))
+              with zipfile.ZipFile(dest) as zz:
+                  for m in rec['members']:
+                      paths=[n for n in zz.namelist() if n==m or n.endswith('/'+m)]
+                      if len(paths)!=1:raise ValueError((ident,m,paths))
+                      out=root/Path(m).name
+                      if out.exists():raise ValueError('duplicate member '+m)
+                      out.write_bytes(zz.read(paths[0]))
+              dest.unlink();print('ORIGINAL_PAIRED_FIELD_MEMBER_OK',ident,len(rec['members']),flush=True)
+          PY
+      - name: Move a single coupled position in the four physical frame controls
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_move_an_actual_paired_closed_sphere_by_relative_four_generator_frame_controls_and_one_periodic_position_field.py' 'topics/visible-flex-new-mechanism/computations/continue-one-fifty-first-paired-world-by-relative-physical-frame-controls-20261209/request.json' paired-input relative-physical-world
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: relative-physical-world-in-the-fifty-first-parents-own-coordinates
+          path: relative-physical-world/
