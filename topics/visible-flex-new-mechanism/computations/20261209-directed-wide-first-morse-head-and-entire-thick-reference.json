@@ -1,0 +1,21 @@
+{
+  "precision_bits": 2048,
+  "hypergeometric_terms": 320,
+  "taylor_order": 20,
+  "maximum_x_step": "1/128",
+  "entry_germ_degree": 160,
+  "entry_intervals": 4096,
+  "head_cell_derivative_caps": {
+    "1": ".3",
+    "2": ".01"
+  },
+  "exact_cell_integers": {
+    "1": "3",
+    "2": "55",
+    "3": "8104",
+    "4": "8886111"
+  },
+  "source_of_infinite_remainder": "R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md",
+  "source_of_new_closure": "R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md",
+  "scope": "Continuous directed geometry of the same actual wide first-cell input 48342426791; no pole matching or nonlinear claim."
+}
