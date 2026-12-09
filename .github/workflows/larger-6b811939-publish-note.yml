@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: df870d066830eee3e65763355255b8e7f6051faf
+      LARGER_EDIT_BLOB: 788175b25cac08904882c75dbf0a3cc23f4a22e0
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -122,15 +122,32 @@ jobs:
               restored=subprocess.check_output(["node",reader,p])
               assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
               print("RESTORED_CURRENT_ADMIN",p,len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
-          for e in obj.get("restore_ended",[]):
-              reader=e["reader"]
-              assert reader.startswith("topics/visible-flex-larger-amplitude/scripts/") and ".." not in reader.split("/")
-              assert int(git("cat-file","-s","origin/main:"+reader))<100000
-              pathlib.Path(reader).write_bytes(git("show","origin/main:"+reader))
-              restored=subprocess.check_output(["node",reader,e["path"]])
-              assert len(restored)==e["bytes"] and hashlib.sha256(restored).hexdigest()==e["sha256"]
-              assert hashlib.sha1(("blob "+str(len(restored))+"\0").encode()+restored).hexdigest()==e["git_blob_sha"]
-              print("RESTORED_OLDER_ADMIN",e["path"],len(restored),hashlib.sha256(restored).hexdigest())
+          reader_seen=set()
+          changed_paths={e["path"] for e in obj["files"]}
+          def materialize_reader(name):
+              import re,posixpath
+              assert name.startswith("topics/visible-flex-larger-amplitude/scripts/") and ".." not in name.split("/")
+              if name in reader_seen:return
+              reader_seen.add(name)
+              if name in changed_paths: body=pathlib.Path(name).read_bytes()
+              else:
+                  assert int(git("cat-file","-s","origin/main:"+name))<100000
+                  body=git("show","origin/main:"+name)
+                  pathlib.Path(name).parent.mkdir(parents=True,exist_ok=True)
+                  pathlib.Path(name).write_bytes(body)
+              assert len(body)<100000
+              for match in re.finditer(rb"from ['\"](\./[^'\"]+)['\"]",body):
+                  materialize_reader(posixpath.normpath(posixpath.join(posixpath.dirname(name),match[1].decode())))
+          for index,e in enumerate(obj.get("restore_ended",[])):
+              current=e["path"]
+              for stage,s in enumerate(e["stages"]):
+                  materialize_reader(s["reader"])
+                  restored=subprocess.check_output(["node",s["reader"],current])
+                  assert len(restored)==s["bytes"] and hashlib.sha256(restored).hexdigest()==s["sha256"]
+                  assert hashlib.sha1(("blob "+str(len(restored))+"\0").encode()+restored).hexdigest()==s["git_blob_sha"]
+                  print("RESTORED_OLDER_ADMIN",e["path"],stage,len(restored),hashlib.sha256(restored).hexdigest())
+                  current=str(pathlib.Path(os.environ["LARGER_WORK"],"old-"+str(index)+"-"+str(stage)+".json"))
+                  pathlib.Path(current).write_bytes(restored)
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
