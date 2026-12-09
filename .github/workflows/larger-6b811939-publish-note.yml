@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 08fe54ac8a041750f8018cb5bc3dd464e3302b14
+      LARGER_EDIT_BLOB: e1ef4937b75633c29718561733c81b30f79150b5
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -40,7 +40,7 @@ jobs:
             exit 0
           fi
           python3 - <<'PY'
-          import base64,json,os,pathlib,subprocess,urllib.request
+          import base64,hashlib,json,os,pathlib,subprocess,urllib.request
           def git(*args):
               return subprocess.check_output(["git",*args])
           raw=pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes()
@@ -62,10 +62,22 @@ jobs:
               blobs=[e for e in data["tree"] if e["type"]=="blob"]
               assert all("size" in e for e in blobs)
               return sum(e["size"] for e in blobs)
-          replacements={"@@READ_HEAD@@":os.environ["LARGER_PULL_HEAD"],"@@READ_UTC@@":os.environ["LARGER_PULL_UTC"].split("T")[1].removesuffix("Z"),"@@RUN_ID@@":os.environ["GITHUB_RUN_ID"]}
+          replacements={"@@READ_DATE@@":os.environ["LARGER_PULL_UTC"].split("T")[0],"@@READ_HEAD@@":os.environ["LARGER_PULL_HEAD"],"@@READ_UTC@@":os.environ["LARGER_PULL_UTC"].split("T")[1].removesuffix("Z"),"@@RUN_ID@@":os.environ["GITHUB_RUN_ID"]}
           def expand(t):
               for a,b in replacements.items(): t=t.replace(a,b)
               return t
+          def file_content(e):
+              if "content_blob" not in e:return e["content"]
+              assert "content" not in e and 0<e["content_bytes"]<100000
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+e["content_blob"],headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github.raw+json"})
+              with urllib.request.urlopen(req,timeout=60) as response: body=response.read()
+              try:
+                  wrapper=json.loads(body)
+              except (ValueError,UnicodeDecodeError):wrapper={}
+              if isinstance(wrapper,dict) and wrapper.get("encoding")=="base64" and "sha" in wrapper and "content" in wrapper:body=base64.b64decode(wrapper["content"])
+              assert len(body)==e["content_bytes"] and len(body)<100000
+              assert hashlib.sha1(("blob "+str(len(body))+"\0").encode()+body).hexdigest()==e["content_blob"]
+              return body.decode("utf-8")
           paths=[e["path"] for e in obj["files"]]+[obj["append"]["path"]]
           assert len(paths)==len(set(paths))
           subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
@@ -81,7 +93,7 @@ jobs:
                   assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("FILE_CHANGED",p)
                   old=git("show","origin/main:"+p)
                   assert len(old)<=100000
-              new=expand(e["content"]).encode()
+              new=expand(file_content(e)).encode()
               assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
               changes.append((p,old,new))
           a=obj["append"]
@@ -97,7 +109,7 @@ jobs:
           pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(after)+"\n")
           for p,o,n in changes:
               path=pathlib.Path(p);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
-              print("WRITE",p,len(n))
+              print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
