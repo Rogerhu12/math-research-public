@@ -1,0 +1,127 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48254214494,
+    "job_id": 148131885734,
+    "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+    "attempt": 1,
+    "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T07:51:48Z",
+        "completed_at": "2026-12-09T07:51:49Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T07:51:49Z",
+        "completed_at": "2026-12-09T07:51:50Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T07:51:50Z",
+        "completed_at": "2026-12-09T07:51:50Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T07:51:50Z",
+        "completed_at": "2026-12-09T07:51:57Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48254214494,
+    "job_id": 148131885734,
+    "source_commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+    "archive_id": 16259868566,
+    "archive_name": "q151-extension-48254214494-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+    "archive_bytes": 14385,
+    "archive_sha256": "dd3ee71e366912521aba8635cf34492fc9529482cd7fcdba746aaa8c3f69e059"
+  },
+  "registered_original_request": {
+    "entry": [
+      "scripts/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+      "e554152d5e8e6bce71eb7d79988911b3dc19eec8cb37858eb831a74918d07461"
+    ],
+    "plan": [
+      "parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+      "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d"
+    ],
+    "job": {
+      "name": "read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials",
+      "script": "read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_original_snapshot_retirement_after_two_accepted_trials_4f20805d.json",
+        "--plan-sha256",
+        "324903e70dbe9d7e5f1f2ad779cfc7e0ea3e6965b56bba2749c2a8a10c66079d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "delivery_request": [
+    "parameters/receive_H080_soft275_original_541_successful_reader_JSON_outputs_4f20805d.json",
+    "a8a0934966c420f4fe92308929f1f84eb8f099510689830464e6c3e4100f269d"
+  ],
+  "delivery_execution": {
+    "run_id": "48259074655",
+    "attempt": "1",
+    "source_commit": "6ecdd611fbb36966e5093adbae9280c346f83341",
+    "case": "receive-H080-soft275-original-541-successful-reader-JSON"
+  },
+  "members": [
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1783,
+      "sha256": "8b5da64877eaed9263d6f3e3045023625e69c931fbf6dd8561174337296302de",
+      "published": "original_541_reader/W1_native_material_capture/capture.json"
+    },
+    {
+      "member": "actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "bytes": 42774,
+      "sha256": "4689827e7bb8fddaa932b8ff70e79d473b4b847b4596b740b2ce9381945eb34b",
+      "published": "original_541_reader/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json"
+    },
+    {
+      "member": "registered_blob_prefetch.json",
+      "bytes": 25275,
+      "sha256": "71bc987bfaebe6d08c9bacd933e175ae5416b7fc66f0edbda96f4c7ff391bbe3",
+      "published": "original_541_reader/registered_blob_prefetch.json"
+    },
+    {
+      "member": "registered_blob_prefetch_summary.json",
+      "bytes": 799,
+      "sha256": "23836b4b48e92852ff6593462e66652d97aae759a760a36876c17fb0626f330f",
+      "published": "original_541_reader/registered_blob_prefetch_summary.json"
+    },
+    {
+      "member": "restore_H080_soft_free_275_current_field_and_trials.json",
+      "bytes": 610,
+      "sha256": "3ae5457125f6f356f064c639f9412a17fe320ed9f962c3f3ce5e0d7bfb867237",
+      "published": "original_541_reader/restore_H080_soft_free_275_current_field_and_trials.json"
+    }
+  ],
+  "omitted_non_JSON": [],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
