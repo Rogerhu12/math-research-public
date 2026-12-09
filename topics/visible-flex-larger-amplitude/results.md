@@ -38,3 +38,5 @@
 - [R1474](results/R1474-a-bounded-global-gauss-bridge-between-the-registered-endpoints.md): the actual registered R1470 shapes admit a whole smooth Gauss bridge with their curvature ceiling. Full Codazzi and intermediate positions remain unpaid.
 
 - [R1475](results/R1475-thick-polarized-endpoints-with-matched-total-mean-curvature.md): new thick common-g endpoints exactly match total mean H and admit a bounded all-time Gauss+mean-H tensor bridge. Codazzi and the actual common-g position movie remain open.
+
+- [Actual two-integral position correction](notes/2026-12-09-actual-area-and-mean-curvature-position-correction.md): exact conditional area/mean-H normalization and all original full-XYZ returns;common-g and geometric certificates remain open.
