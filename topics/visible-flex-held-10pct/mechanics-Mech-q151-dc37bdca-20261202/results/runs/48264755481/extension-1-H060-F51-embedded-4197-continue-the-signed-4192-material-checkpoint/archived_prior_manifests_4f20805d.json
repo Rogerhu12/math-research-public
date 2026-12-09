@@ -1,0 +1,8 @@
+{
+  "source_commit": "6774fc0d14c89b9396777f9e2a1dcd9d45cf9305",
+  "retained_current_manifest": "results/runs/48264755481/extension-1-H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199343612,
+  "registry_sha256": "abb819fe2b8098e9ca6c0467e75c68fed0589fc6d87b861b93f2d9b28d08643f"
+}
