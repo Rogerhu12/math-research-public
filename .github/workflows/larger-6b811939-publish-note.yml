@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 6972f51a5f5460faeef9e27d21f6cf6c8aed9848
+      LARGER_EDIT_BLOB: 00c7873af219fe5e8271203258b0a2a707f53f23
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -146,6 +146,13 @@ jobs:
           text=hp.read_text()
           text,count=re.subn(r"Actual sparse clone/pull--rebase on\d{4}-\d\d-\d\d \S+ read [0-9a-f]{40}","Actual sparse clone/pull--rebase on"+now.strftime("%Y-%m-%d %H:%M:%S")+" read "+head,text,count=1)
           assert count==1
+          tag="Native run"+os.environ["GITHUB_RUN_ID"]+" README reads: "
+          prior=next((line for line in text.splitlines() if line.startswith(tag)),None)
+          trail=prior or tag+os.environ["LARGER_PULL_UTC"]+"@"+os.environ["LARGER_PULL_HEAD"]
+          if "@"+head not in trail:trail+="; "+now.strftime("%Y-%m-%dT%H:%M:%SZ")+"@"+head
+          if prior:text=text.replace(prior,trail)
+          else:text+="\n"+trail+"\n"
+          assert len(text.encode("utf-8"))<10000
           hp.write_text(text)
           subprocess.run(["git","add","--",str(hp)],check=True)
           subprocess.run(["git","commit","--amend","--no-edit"],check=True)
