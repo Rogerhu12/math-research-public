@@ -41,3 +41,9 @@
 以原共轭Kummer首列和输入真CM角色构造cyclotomic中心，紧支cup目标为两个真实local-unit坐标。其核单射进Y本身的严格普通Kummer群，含free rank≥b_p-1且无e_p(R)损；ordinary两单侧degree p^n域各自成立。原同标核上全部decomposable norm tests又精确读取这两个单位方向，顶层integral transfer无p损。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 16:48:17 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **473d1ff9771da815a22cfa9e72aefb5d97217137**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1549：完整惰性主部判据的显式十四次多项式
+
+原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
+
+实际同步：2026-12-09 16:48:20 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1bfdcce3bf0979b61b2cef0527175f7d3fcd3206**；相对前次已读提交，根 README 与本课题 README diff 均为空。

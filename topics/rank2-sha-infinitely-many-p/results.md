@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1549（完整惰性主部判据的显式十四次多项式）**。原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
+
 - **R1548（严格像的 projective Kummer 实现与全局范数）**。将原长度 b_p n-min(e,n) 的严格像整地嵌入较小 projective compositum 上 θ^{-1} Kummer 子模，不因 p 指数 restriction 丢失。标量反演使全非循环 translation 扩张的 Hasse norm 与 weak-approximation 障碍均为偶部，故原奇严格 Kummer 类有真正全局 norm 代表且原像在 Σ 全为 N次方；剩余为 Σ 外除子 N整倍的独立类群问题。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 - **R1547（原 Fourier 边界值与同一 CM 谱分布）**。原始未平均系数等于特定五个 Hecke 因子的精确 w=0 边界值；完整共尾理想层的 unit 概率和给出真正 conductor-dependent congruence。宽度 1/log N 的谱平均在每个固定频率准确等于非零有限因子和，并以统一频率多项式界收敛到同一原 χ 的 CM 分布。明确区分此平均与原 w=0 点值，且排除不适用的反分圆正性槽。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
