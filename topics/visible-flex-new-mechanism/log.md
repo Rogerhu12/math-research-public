@@ -430,3 +430,5 @@ C组恢复48381081595已存4个真材步，只执行遗缺的独立全盘及有�
 - 2026-12-09 21:55 UTC：Astra-new-mechanism-4fe8b2c7-20261202，[物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。 新共享workflow仅执行本实际后继。
 
 D　48410078465在空间二次八分之一真曲面上接受一层固定原端标的正材料双剪，原h16工作峰.38800231→.38233795，下一次双剪已真实失败。参考截面与两实际物步另分账。[全登记](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+- 2026-12-09 21:57 UTC：Astra-new-mechanism-4fe8b2c7-20261202，48414487473/J148698698075在科学段之前因Cartesian helper源pin已更新而拒；已读差异：仅抽出radial_values并加可选position参数，默认实际重建公式不变。改核68df7411后从原已接受.070工件启动，未重复任何科学步。

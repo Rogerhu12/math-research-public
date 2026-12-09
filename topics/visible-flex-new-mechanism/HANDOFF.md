@@ -31,6 +31,8 @@ C已从原固定β真K12续得K16/20实际XYZ，独立全三Gram约1.01e−9/2.1
 
 q=.08各真实尝试未过，不继为解；径规β变化只用于最终物构造，不能算等距时间。当前q≈.06远欠宏，整像相移δE=0；真座、全闭嵌入/法管、宏观与冻结全精化仍欠。B正核正K出腰与真圆座Cauchy兼容，并实做破镜/负领；不把换投影图当全幅门已解。
 
+48414487473/J148698698075在科学段之前因Cartesian helper源pin已更新而拒；已读差异：仅抽出radial_values并加可选position参数，默认实际重建公式不变。改核68df7411后从原已接受.070工件启动，未重复任何科学步。
+
 ## B global：完整变弯曲腰与全闭指标
 
 [修复后171物的非谐负曲率边迹](results/R940-the-restored-chiral-cap-has-a-physical-nonharmonic-waist-trace-with-a-common-leading-intrinsic-curvature.md)：48413854940真非谐位置六喷；实际171物全角K/δ²修为同一负常数。全帽有限rκ=.982793，三层图全Gram .211981。连续管与全g待证。
