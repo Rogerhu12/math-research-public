@@ -28,10 +28,13 @@ def pairs(X,N,r,number=10):
 
 
 class World:
-    def __init__(self,p):
-        a=np.load(p/'same-label-full-physical-two-jets-in-the-positive-harmonic-atlas-of-the-torus.npz')
-        f=np.load(p/'common-density-in-the-positive-actual-torus-harmonic-atlas.npz')
+    def __init__(self,p,world_member='same-label-full-physical-two-jets-in-the-positive-harmonic-atlas-of-the-torus.npz',
+                 metric_member='common-density-in-the-positive-actual-torus-harmonic-atlas.npz'):
+        a=np.load(p/world_member)
+        f=np.load(p/metric_member)
         self.base=a['jets'];self.z=a['site'];self.t=a['times'];self.N=int(np.prod(a['grid_shape']))
+        self.mark_count=int(a['material_mark_count']) if 'material_mark_count' in a else len(self.z)-self.N
+        self.focal_limit=.9990;self.ball_limit=.9992;self.invariant_band=2.e-6
         self.grid=tuple(a['grid_shape']);self.H=a['H'];self.A=float(a['area']);self.r=float(a['radius'])
         self.k=f['frequencies'];self.c=f['coefficients'];self.nc=len(self.c);self.motion=a['signed']
         self.beta=a['shift'];self.phase_shape=(7,9);self.n=63;self.knots=9
@@ -110,13 +113,13 @@ class World:
                 xx=np.einsum('pi,ipn->pn',np.c_[u[:,0]**2,2*u.prod(axis=1),u[:,1]**2],self.b[3:,ix])
                 local=self.r*sg*((xx-ng)[:,:,None]*N[ix,None,:]-
                         (2*ev[ix,col])[:,None,None]*first[:,:,None]*tan[:,None,:])
-                self.append(i,local,np.zeros((len(ix),self.nc+1)),.9990-v[ix])
+                self.append(i,local,np.zeros((len(ix),self.nc+1)),self.focal_limit-v[ix])
             for x,y,sg,v in ps:
                 d=W[y,0]-W[x,0];ds=d@d
                 a=invG[x]@(T[x]@d);r=self.r
                 local=(self.b[0,y]-self.b[0,x])[:,None]*(2*(r*sg*N[x]-v*d)/ds)
                 local-=(a@self.b[1:3,x])[:,None]*(2*r*sg*N[x]/ds)
-                self.append(i,local[None],np.zeros((1,self.nc+1)),[.9992-v])
+                self.append(i,local[None],np.zeros((1,self.nc+1)),[self.ball_limit-v])
             if build:
                 # These are actual envelope derivatives of both periods and area in the measured canonical chart.
                 GG=o.inverse.reshape(-1,2,2);dd=o.D.reshape(-1,2,2);rho=o.density.ravel()
@@ -130,7 +133,7 @@ class World:
                     cov=2*(M@T[:self.N])
                     local=np.einsum('pjd,jpk->kd',cov,self.b[1:3,:self.N])/self.N
                     err=hf[j]-self.startperiod[i,j]
-                    self.append(i,np.stack((local,-local)),np.zeros((2,self.nc+1)),[2e-6-err,2e-6+err])
+                    self.append(i,np.stack((local,-local)),np.zeros((2,self.nc+1)),[self.invariant_band-err,self.invariant_band+err])
         return np.array([highest,fmax,bmax,worldmax]),np.array(Hs)
 
     def solve(self,out):
@@ -144,9 +147,9 @@ class World:
             bounds=[(0.,0.)]*(self.n*3)+[(-trust,trust)]*((self.knots-1)*self.n*3)
             bounds+=[(-trust*.15/(1+np.linalg.norm(k)),trust*.15/(1+np.linalg.norm(k))) for k in np.tile(self.k,(2,1))]+[(0,1.2)]
             # Leave every world point supporting either signed motion fixed at t=1.
-            aeq=np.zeros((3*(len(self.z)-self.N),self.size))
+            aeq=np.zeros((3*self.mark_count,self.size))
             for j in range(3):
-                aeq[j::3,(self.knots-1)*self.n*3+j:self.nw:3]=self.b[0,self.N:]
+                aeq[j::3,(self.knots-1)*self.n*3+j:self.nw:3]=self.b[0,self.N:self.N+self.mark_count]
             lp=linprog(np.r_[np.zeros(self.size-1),1.],A_ub=rows,b_ub=self.rhs,A_eq=csr_matrix(aeq),b_eq=np.zeros(len(aeq)),bounds=bounds,
                        method='highs',options=dict(time_limit=155.,primal_feasibility_tolerance=8e-8))
             if not lp.success:
@@ -164,7 +167,7 @@ class World:
                 if trust<.00012:break
                 continue
             _,h,P,c,geom,high,herr=best
-            markerr=np.max(abs(self.jets(-1,P)[self.N:,0]-self.base[-1,self.N:,0]))
+            markerr=np.max(abs(self.jets(-1,P)[self.N:self.N+self.mark_count,0]-self.base[-1,self.N:,0]))
             entry=dict(it=it,accepted=True,step=h,tensor=float(geom[0]),focal=float(geom[1]),ball=float(geom[2]),
                 maximum_physical_displacement=float(geom[3]),curvature=high,hodge_and_log_area_drift=herr,
                 actual_mark_position_error=float(markerr),linear=float(lp.x[-1]),rows=rows.shape)
