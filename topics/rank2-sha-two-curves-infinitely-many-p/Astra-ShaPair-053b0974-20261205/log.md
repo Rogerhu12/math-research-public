@@ -1,6 +1,6 @@
 # log
 
-source76真实pull成功：公39705b06@17:05:41、私eea42bb2@17:07:43 UTC；三规则同。
-103既有外会同，新6d0c71a4 H及两评论、三private H、母当前H/新档、九issue差异全文读。
-239与237原CM/全素数同列接口已发，247global diagonal及248余核逐块结构正核。
-原两目标仍开；下次actual截止18:05:41/18:07:43，约17:52请求77，native≤17:34:43再试。
+247真global diagonal、精确donor/Kato及原刊BSV约定已全核；首specialization仍未知。
+248 actual13218B全文与Nek primary已核待独立发；原两目标均开。
+76 actual pull17:05:41/17:07:43；本提交请求77，actual截止18:05:41/18:07:43 UTC。
+native17:23:27仍失效；shared403在17:36:40实际读取恢复，fresh-parent无force发布。

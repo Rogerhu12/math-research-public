@@ -161,3 +161,8 @@ The original obstruction now has a genuine conductor-one CM representative with 
 ### After Supplement 237
 
 The same fixed \(S=Z^2\) now has an ordinary as well as inert comparison, with a fixed six-dimensional Frobenius polynomial and its full tame value removed without raising to \(p-1\). To force new original successful study primes, an additional theorem must use more than those congruences, local unit charts, cusp valuation series, heights and \(A\)-analyticity: the explicit comparison sequence satisfies all of them. Its valuation source is only a single weight-one theta dilation; the original two-theta convolution and proper projection are not ruled out as new inputs.
+
+
+### After Supplement 247
+
+The ordinary first derivative is now the first specialization of a specified geometric global class divided by T in the actual rank-zero donor cohomology. Its whole germ is nonzero, but its first specialization can still vanish. The cyclic donor quotient determines the Fitting ideal of the original residual module only by squaring; it gives no map or generator bound for that module. The next input must prove nonvanishing of this actual first specialization, or force the actual original residual module to vanish, on infinitely many study primes. The construction currently uses p≡1 mod12 and a fixed t with (t/p)=−1; ordinary weight-one irregular points have not been imported.

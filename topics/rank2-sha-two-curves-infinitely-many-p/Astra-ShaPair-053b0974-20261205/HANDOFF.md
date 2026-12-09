@@ -1,55 +1,43 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 原目标、授权和已读输入
+## 原目标、授权与已读输入
 
-原E137/E219至少一条在无穷不同study p的Q上通常Sha完整主部有限；随后固定同一原曲线几乎所有p的Sha[p]=0并控制余下完整主部。**两目标均未完成，继续工作。** local条件均通常Kummer像。[截至243/244及source75完整H](HANDOFF-through-R57-243-244-and-sync75.md)逐字归档并递归保留全部旧来源/规范/回执；[结果](results.md)、[旧结果](results-through-R57-213.md)、[缺口](open.md)接续。题README已存在不改，母课题来源只读。
+原E137/E219至少一条在无穷不同study p的Q上通常Sha完整主部有限；随后同一原curve几乎所有p的Sha[p]=0并控制余下完整主部。**两目标均未完成，继续工作。** local条件均通常Kummer像。[截至237/239及source76的完整H](HANDOFF-through-R57-237-239-and-sync76.md)逐字归档，递归保留所有旧来源、原证明、规范、pull与issue回执；[结果](results.md)、[早期结果](results-through-R57-213.md)、[缺口](open.md)接续。题README已存在不改；母课题与private来源只读。
 
-初次已核arXiv/已刊/Hexagon/Zenodo/作者GitHub/openai/math六类渠道，三停会H/log、全部prefix issues、母1082/1084、私BSD各H及路线报告；已核部分引用不重做。未公认外论证不作黑盒；Lean仅沿已核ordinary Dirichlet-GRH。c741/7d Cartier先权与pins在source72/73，source75均同。原rankzero/modified-local/twist结论不得冒作原终点。
+开工已核arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math六类；三停会H/log、全部prefix issues、母1082/1084、private BSD各H及路线报告已按旧记录读。不重做已登记结论。未公认外部论证须本题完整证明；Lean仅用已核与ordinary Dirichlet-GRH一致主定理。先权c741/7d21及新6d0c71a4见source72/73/76，不把高位Cartier非零当原Newton位。
 
-root唯一tree/ref/issues写者；agents仅逐篇授权small wholeUTF8 actual blob。original追真CM/finite-flat study jets，literature追实际global diagonal regulator，global追full usual余核及自对偶结构。所有结论须root actual全文核、每篇push和issue。native故障时沿根8/17小文本API fallback，API不计pull，PAT只准瞬时CLI且从未用。
+root唯一tree/ref/issues写者；agents仅逐篇授权冻结small wholeUTF8 blob。original追实际CM/finite-flat/SS与Witt，literature追真global diagonal/second CM方向，global追full usual余核及实际mixed lift。native不可用时沿根8/17 API小文本fallback；API不计git pull。PAT仅准瞬时CLI且未用。每条结论完整核后独立commit+issue，不用编号冒称已发。
 
-## 原导数接口与已付几何
+## 原对象与最近已发结论
 
-192–195原positive Katz、210原signed首导控制original whole usual primary，正p价亦可；212/213原全深条件iffD0。214/216/218任宽cross-probe/无限Kummer秩/非零Gauss差未供study自身principal-unit。217/219同proper/Hecke/Green精确给D，215全Fricke保origin，220 fixedπ′满秩非balancedπν，221Bockstein只首位，222peak可在origin。
-223/226真local/global整校准；224old-annihilator杀d；225真实ordinary tangent平均/oldEuler/fixedBanach谱隙，228所有old整测试ideal仍D。227原CM fullnode/verticalgluing读8M d，独立别的cycles杀d。
+192–195同place positive Katz/原Theta及210 signed首导控制whole usual primary；212/213全深iffD0。214–228完整old/Hecke/CM节点与proper接口见归档：任宽Kummer、rawGauss、参考cup、whole analytic germ非零均不供原首位。
 
-229三fixed t=89,569,50641及18Tunnell证书覆盖大惯p；reverse完整period0，两target同Glog、reference两rows独立。232固定single-Y Z全深/修正dagger真primitive等价D0；有限窗口nilpotentHecke校准杀target。231跨惯p balanced平方=c固定代数数·原D²，230 shifted-square无限Kummer/CM独立保8M²d，233全first/odd tame商正确、三t同时S=Z²全深关系消同D，均未供无穷prime。
+229三个固定t=89,569,50641与18个Tunnell证书覆盖大惯p；两个target共享真Glog且reference两rows独立，仍余原D。230 shifted-square Hecke满秩保8M²d；231跨惯p balanced平方按固定非零代数数比原D²；232/233同six single-Y Z、S=Z² full-depth primitive及tame关系，跨t只消同D。
 
-234（cfd552e9/7558507955）有限q窗可经典实现但全E′old投影0（原中央零、完整HK）；实际Euler截断非q-sup Cauchy，同strictU的RR exact微分可匹配任意有限jet，不反驳229真Banach谱隙。236（c8bc8530/7558747206）原weight1卷积给Σh(Z)²≪X³、固定l价o(n)、每处radius1及subpower共同denom；固定t只在(t/l)+ split处全列无pole。E_b及逆在大惯p无条件整，下一2-function整性iffD0；完整A-analytic低height/无限Kummer反例保边界。
+234 finite q窗真classic但全E′old projection零、actual Euler截断非q-sup Cauchy；同strictU exact RR微分可匹配任jet，未反驳229真Banach谱隙。236原Σh²≪X³/固定处o(n)/全radius与subpower denom、惯p整multiplicative primitive；下一2-function仍iffD0，A-analytic反例不是原two-theta source。
 
-## R237：同一固定Gaussian列在全部素数的真Frobenius算子
+237（5865a9de/7559342499）同六S于ordinary四row/col删项、完整两closed腿保r1及tame，Qp=1−p a_p(E′)V+p³V²不靠p−1幂消tame；与惯p合成固定6维AIe⊕AIe′⊕E′roots×p算子。whole无限⇒r≥5全深1modp^(r−4)，n1反向识别D0。三t只是local charts；真CM cusp比较列可全满足一般界，原two-theta/proper额外结构未排除。
 
-[完整证明](results/R57-two-hundred-thirty-seventh-supplement-two-ordinary-torus-deletions-and-the-fixed-six-dimensional-frobenius-operator.md)。同232/233的六个S=Z²，ordinary四row/column删项在r≥3精确为全entries-unit原shell减中央p倍shell；true z z′=3Y/barY及两closed input腿recurrence，reverse完整零，给P_eP_e′ S的真unit与48M原D读数，保r1初值及全部tame residue。Q_p=1−p a_p(E′)V+p³V²用真实整数指数modp−1消tame，没有改成(p−1)次幂。与惯p合成固定AIe⊕AIe′⊕E′(roots乘p)的6维polynomial；whole原Sha无限⇒全深r≥5同余1modp^(r−4)，n1全深反向识别D0。
+235（8eb2218e/7558653373）双inert实际CM S²价=min(e,t_d+2vMWdet+2vfinite donor)，两known因子可同时unit仍留t_d/∞。239（5bd6d140/7559285969）同Shimura J的Schottky/harmonic/Galois-copy、真q0/φ/Ttilde与CM trace造conductor-one k。Raynaud fullp-power finite-flat/e1保证原研究p usualKummer；Sah+I3+Cheb+i中央化子给k=s Kum(P_l⊥)，(s)=(p^min(h,t_d/2))，包括∞。2h先探再降h不可略；无char0 J→E，辅助l无限不供study p。
 
-每fixed t在(t/l)+split全列unit，三t局部覆盖非单列全局整。保CM weight1 cusp dilation/Frobenius全端点/lowheight/A-analytic/无限Kummer的真norm-one comparison仍可全满足；它不是原two-theta shell，未排除用原几何额外输入。原D或规范C非零/消失的无穷p供给仍缺。
+243（0c69bb83/7558832970）固定代数semiabelian opposite-eigen logs，j1728两sigma correction零；AST/Goursat给两原MW反圆Pfaffian非零。PR full usual仍2+n_K；同place Katz/195Theta²给ordinary D≠0 iff whole原primary有限，未排n_K。
+244（49e443ea/7559106961）R=Qp[[T]]，X实际usual anti dual，q:X→groundSelmer*→MWπ*。PR真height diagrams使q(X[T])=MW*，故X≅(R/T)^2⊕C，C=kerq规范，分裂不规范；C/TC=原divisibleSha dual，lenC=2ordΘ−2，C0iffwhole有限（容有限非零Sha）。usual control/nonanomalous及原刊箭头已付，未用Howard坏处有限分解假设。
 
-## 235及239：真CM点、完整有限局部向量及原MW线
+## R247：实际ordinary diagonal、rankzero donor及原首导
 
-235（8eb2218e/7558653373）两inert原S在X_l/X_r的真Qi-CM除子读−2τS；保p-divisible component群。rankzero usual/dual0+PT给唯一off-r donor，原三行wedge及Tate杯：
-v_e(S²)=min(e,t_d+2vMWdet+2vfinite donor)。
-两known因子可在两original rows同时unit，仍留t_d或∞。nonzero modp^e只排p^e倍，unit才排p倍；仅指指定ringclass rational group。已有14400-generator检查不重跑。
+[完整证明及原刊校正](results/R57-two-hundred-forty-seventh-supplement-the-surviving-ordinary-diagonal-class-in-rank-zero-donor-cohomology.md)。仅在p≡1mod12、所用固定t满足(t/p)=−1及所有旧good前件，两个weight1输入均regular且real自扭域p惯；不冒推p≡5mod12 irregular点。
 
-[239完整证明](results/R57-two-hundred-thirty-ninth-supplement-a-conductor-one-cm-point-in-the-original-mordell-weil-line.md)：同J_l canonical polarization、真rational split-untwist periods、harmonic gradient modp^2h给实际Tτ；BLR field CH algebra+本文Nakayama整提升给一个E′[p^2h] Galois copy及dualπ。q0:J→A、φ:A→J、Ttilde三映射分清，未造char0J→E。完整CM trace/relativeFrob给finite–singular真−rFr^-1，局部swap不是全局twist认同。旧Gaussian单位/stabilizer质量全保，r-star真r+1。
+全actual Gaussian四entries-unit两measure B±用[X/barY]、[X/Y]；完整old tests/两closed腿、same α-regularization给Lα B+=q Θε((1+T)^−1−1)，B−全germ0，q=24M(α²−τ′α+1)/((α²−1)(1−p/α²))为大p单位。
+真实CM Hida和d^{-z}产品、旧multiplicity逐槽投影与test-contraction构造真正global class Z_d，而非local preimage。选ε=e137^-1/e73，(−++)分量Ind(ψ′^c ε Ξ)中心是E411/E73，两rankzero certificate保留。BSV(23)/(100)算术Frob与dualDS约定已原文核，无多一次inverse；ord product在§3.1 before54/(55)、§6(131)，(95)仅old test。作者errata仅一般finite-slope pairing不成立；这里h0有效。
 
-研究p的finite-flat下降用Raynaud3.3.3/3.3.6（包括p幂）及e1，回原usual Kummer。conductor-one donor类0，target类在原usualSelmer。两个全Gaussian axes的局部content由235控制；在common abelian torsion场上用Sah注入、I3分离donor、joint Chebotarev及i中央化子，证明实际原class k=s Kum(P_l⊥)，理想(s)=(p^min(h,t_d/2))，包括∞。先2h再h不可取消。r只作probe，k本身无r；原Modp不零仍未证。root实际29840B全文及BLR/EdVP/Raynaud相应primary已核。
+rankzero usual/dual0、所有bad localH1=0及PT+finite jets使Hglobal≅H1(J−)≅R；PR0=(1−u0^-1)/(1−u0/p) exp*，u0为donor unitroot。故m=ordΘ≥1有限，Z真全局ord=m，ζ=Z/T唯一；ζ(0)≠0 iffm1。normalized rational Kato z_B比较保真实Euler factor，ζ(0)=q εloc s_d Θ′(0) z_B/((1−u0^-1)² L(B,1)/Ω+)；不声称z_B整。
+lenC=2len(H/Rζ)、FittC=Fitt(H/Rζ)²仅DVR长度式；不造C→cyclic donor map。原无穷p第一derivedNV仍缺，negative selectedrankzero summand全零不杀其余triple分量。
 
-## 243/244：原ordinary MW Pfaffian与全usual余核
+248逐块symplectic稿已内部全文读，Nek10.7.2/10.7.6(iii)/10.7.7–9与errata root核，actual 13218B blob现已root全文核，待独立提交。245/246/249 SS/Witt、250actualjointlift及238/240–242均按逐篇核，不借草稿作原已证结果。
 
-243（0c69bb83/7558832970）固定Q-semiabelian扩张的dual类Pj,iPj、Q点xi在2Pi上，真ordinary functorial splitting给代数opposite-eigen ηj，8Mji≡ηj(logxi) mod纯代数/abelian logs。j1728的PR s2与MST KatzE2因i为0，odd sigma ODE同，未留未知p-adic quadratic修正。原End独立/classmap/Goursat/p-adic AST使八entries模纯logs Qbar独立，故每原MW反圆det(M−Mᵗ)非零；不是cyclotomic非退化。
+## Source76、同步与执行
 
-全usual空间仍2+n_K；PR V8/V17+AHsign+同placepositiveavatar、195Theta²ideal给ordinary D≠0 iff原whole usual primary有限。未由MW非退化删除Sha或供给p。
-
-244（49e443ea/7559106961）R=Qp[[T]]，X实际usual anti dual augmentation；canonical q:X→X/TX≅groundSelmer*→MWπ*，PR真V§2diagrams5–7使height过X[T]→X/TX，243给q(X[T])=MW*。因此X≅(R/T)^2⊕C，C=kerq规范而split不规范；C/TC≅VπSha(K)[π∞]*维数等原Q whole corank，cyclic块数如此、长度未定。len C=2ordΘ−2，C0iffwhole有限且容有限非零Sha。PRII§1.5是Proposition8；nonanomalous由full rational2torsion+Hasse；usual控制/dual箭头均原刊核，无Howard坏素数有限分解附加条件。
-
-真正剩余是无穷不同p至少一原C0。247真rankzero donor global diagonal类、248逐因子自对偶结构正在纯稿核，尚未发布不得当定理；几何首derived类NV未付。238/240–242/245–246冻结稿逐篇核，不按编号声称已发。
-
-## Source76全差异及当前执行
-
-[完整76记录](notes/source-sync76-and-the-original-global-class-interfaces-20261209.md)。public106项/105会话：全部103已知外会同，onlyown变、新6d0c71a4一会。其H f24bd300与#84两新评已全文读：固定gauge Bm的全deRham/Cartier给共同正密度惯性p高位p²−1非零；原Z乘积/低位carry转移未付，先权保留。proof已取未冒root全文独核。private22仅484/957/d05变，三新H全文；母H及两新archive读到已核34323e。
-
-母1543 numerator/denom仍growingcost，1545同unary endpoint仍NV未付，1546真degreep^n strictlower，1547真保极reference/复unaveragedNV尚缺studyupper，1548globalnorm与特定mixed项、1549固定14次poly/fullinertcriterion均未完成原无限量词。私484B99全referenceunit/endpoint/boundary谱留derivedfunctional；957594–599保原E219a2/全288marks及真实noncentralratio，未供upper；d05ES整Witt及实finiteNV不推p-adiclimit。未冒读全linkedproof。
-
-九issues同九个；84三新评7558488959/7558594693/7558833437，85七新评234/235/236/243/244/239/237均完整对齐。237=5865a9de/7559342499；239=5bd6d140/7559285969。当前无hold。
+[完整76差异](notes/source-sync76-and-the-original-global-class-interfaces-20261209.md)。public106项/105会话，103已知external同、新6d0c71a4 H及两issue84评全文读；fixed-gauge高位p²−1同正密度NV留原低位transfer。private22仅484/957/d05新H，母当前H+两新archive全读回已核34323e；linked新proof未冒全文核。母1543–1549与三private新结论仍留原无限量词。九issues完整对齐至76cut；协调#84追加7559591642已发。
 
 - public_read_commit: 39705b0648ab17787ec0a16c040f4354faf7e513
 - public_pull_observed_utc: 2026-12-09 17:05:41 UTC
@@ -59,8 +47,8 @@ v_e(S²)=min(e,t_d+2vMWdet+2vfinite donor)。
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-run48357095123/job148493203023实际sparse partial clone/literal pull成功clean，每pull即读规则同；root full log 2026-12-09 17:07:58 UTC、全delta 2026-12-09 17:15:02 UTC。下次actual截止18:05:41/18:07:43 UTC，约17:52请求77。native16:34:43进程前不可用，下探≤17:34:43。fresh parent/own-H lease/force:false；NFF fresh重建；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+run48357095123/job148493203023 literal sparse partial clone/pull成功clean，各pull后即读规则均同；root full log17:07:58、全部delta17:15:02 UTC。下次actual截止18:05:41/18:07:43，本提交已请求77（待actual run）。native17:23:27进程前仍不可用，下探≤18:23:27。17:20:25/17:26:09 GitHub shared quota403，agent250一次blob亦403，所有稿保留且统一退避；17:36:40 actual248 blob读取恢复，本稿用fresh parent/own-H lease发布。NFF fresh-parent重建，force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: d67eb13e03d45f0eb9b8d1bc36046978697b77d8
-- api_fallback_checked_utc: 2026-12-09 17:15:03 UTC
+- api_fallback_checked_commit: 04bf0e59dc57c75331340f1fba00c49ae6ddadb6
+- api_fallback_checked_utc: 2026-12-09 17:37:36 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
