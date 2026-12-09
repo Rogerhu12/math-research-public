@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "c2ca3741f304d428a45249aae89adb1c4b78758e",
+  "reviewed_commit": "491b55673077f783b5a0583bfbf6852a83d6a497",
   "entries": [
     {
-      "number": 1476,
-      "source": "notes/2026-12-09-the-coefficient-lattice-and-a-ring-class-of-the-original-primitive-hamilton-shells.md",
-      "source_blob": "fb1c07923bf61f0a69cfa0a980264f4aa0935d04",
-      "result": "results/R1476-the-primitive-coefficient-lattice-and-the-order-of-its-native-ring-class.md",
-      "title": "原本原系数格与其环类的精确阶",
-      "summary": "primitive系数的两行Smith因子为(1,Δ)，局部unit pivot给M=x(Z_p+p^rO)，幂content精确为min(v((x/xbar)^e−1),r+v(e))，同阶因非恒首约化不能抵消。原左μ6全轨给真F=A/Abar且A=B^6。惯壳系数格I_n=M(A)+nO是proper可逆O_n理想，其环类是同V_n的各局部norm-one值模全局diagonal μ3；pure n=p^(2m)的平方类阶恰p^max(0,m−v(A_p))，非零原导数等价于这些阶无界。普通CM除点field读取是linear，尚须原affine MW方向的额外关系。"
+      "number": 1477,
+      "source": "notes/2026-12-09-the-two-marked-endpoints-of-a-mixed-hamilton-shell-and-its-single-ring-class-at-both-conductors.md",
+      "source_blob": "5e801feeb86747d4a23a6caf29a07016a045dbc8",
+      "result": "results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md",
+      "title": "混合Hamilton壳的两个真端点与同一个环类",
+      "summary": "全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。"
     }
   ]
 }
