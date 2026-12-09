@@ -1,0 +1,13 @@
+name: Keep common raw material variations correlated on one complete short torus arc
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/use-centered-position-and-direction-Taylor-bounds-on-one-whole-genuine-torus-material-arc.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  true_curve:
+    uses: ./.github/workflows/enclose-the-entire-short-material-arcs-at-selected-torus-contacts.yml
+    with:
+      centered_single_arc: true

@@ -1,5 +1,11 @@
 name: Enclose complete short material arcs on the selected torus by signed normal coordinates
 on:
+  workflow_call:
+    inputs:
+      centered_single_arc:
+        type: boolean
+        required: false
+        default: false
   push:
     paths:
       - 'topics/visible-flex-new-mechanism/params/enclose-complete-short-material-arcs-on-the-actual-selected-torus-by-directional-normal-coordinates.json'
@@ -13,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: ${{ fromJSON(inputs.centered_single_arc && '[0]' || '[0,1,2,3]') }}
     env:
       OPENBLAS_NUM_THREADS: '1'
       ARC_PART: ${{ matrix.part }}
@@ -26,6 +32,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_parameter_correlation_in_the_actual_signed_guide_along_a_whole_short_torus_material_arc.py
             /topics/visible-flex-new-mechanism/scripts/r940_bound_the_curvature_of_complete_genuine_material_arcs_between_unresolved_torus_contacts_by_a_directional_signed_distance_jet.py
             /topics/visible-flex-new-mechanism/scripts/r940_follow_true_material_arcs_between_the_remaining_middle_rolling_feet_of_the_inverse_shear_torus_and_price_the_normal_rotation.py
             /topics/visible-flex-new-mechanism/scripts/r940_keep_directional_torus_support_widths_joint_with_both_registered_control_hulls_under_every_actual_affine_update.py
@@ -375,11 +382,22 @@ jobs:
           github-token: ${{ github.token }}
           path: topics/visible-flex-new-mechanism/actual-surface-arc-selection
       - name: Bound the complete short path at the retained true endpoint materials
+        if: ${{ !inputs.centered_single_arc }}
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_bound_the_curvature_of_complete_genuine_material_arcs_between_unresolved_torus_contacts_by_a_directional_signed_distance_jet.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ always() && !inputs.centered_single_arc }}
         with:
           name: directed-entire-short-material-torus-arc-${{ matrix.part }}
           if-no-files-found: warn
           path: topics/visible-flex-new-mechanism/directed-entire-material-arcs-on-the-actual-registered-middle-torus-${{ matrix.part }}.json
+      - name: Retain the correlation of the signed samples over the whole one-dimensional arc
+        if: ${{ inputs.centered_single_arc }}
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_preserve_parameter_correlation_in_the_actual_signed_guide_along_a_whole_short_torus_material_arc.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.centered_single_arc }}
+        with:
+          name: centered-parameter-interval-certificate-at-the-selected-true-torus-arc
+          if-no-files-found: warn
+          path: topics/visible-flex-new-mechanism/correlated-parameter-intervals-along-the-actual-short-torus-material-arc.json
