@@ -811,3 +811,8 @@
 ## R57.210：两惯性signed首矩与原Gaussian norm-one乘积
 
 [完整证明](results/R57-two-hundred-and-tenth-supplement-the-two-supersingular-first-moments-as-gaussian-norm-one-products.md)。对每个充分大inert研究p，同一v和两原old weights的偶壳给整bounded signed系列及全深p^(2k−1)首矩测试。primitive Rubin平方比较与usual strict corank≥3给任一次原Wλ(p^(2k))^(p+1)不等于1 modp^(2k)即可使相应Q上完整通常Sha主部有限。canonical sextic和12/24/48全计数精确；原高权未投壳与206已投Taylor系数保持区分，不由此删惯性成本。root/global全文读并核primary符号；尚无无穷不同p的violation。
+
+
+## R57.211：原Gaussian素数指标提升的无限Kummer秩
+
+[完整证明](results/R57-two-hundred-eleventh-supplement-infinite-kummer-rank-of-the-original-gaussian-lifts-at-split-prime-indices.md)。对每个固定大study p及任有限K×列表，正密度q≡1mod4p的规范Eλ(q)给新mod-p幂类，逐项归纳得无限Kummer秩。真实old全unit非零由73 Paley删两star，完整合数壳独占L的48c；finite probe Brandt completion保3处quartic类型，四共轭正字只除2并保全部abelian像，因而保q同余。任固定ℓ≡5mod12的完整log系数亦在正密度split q不同于任何固定trivial-nebentype weight2 classical form。root/global全文读，一次有限checker已核；不同probe的检测尚未成为自身𝔮处first-digit非零。
