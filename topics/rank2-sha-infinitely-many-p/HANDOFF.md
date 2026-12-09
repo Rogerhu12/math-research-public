@@ -39,3 +39,9 @@
 在同一固定点的全塔定义维数零的真实仿射减线性 Artin 对象。完整 Frobenius 各幂迹给 prime-to-p Dirichlet 系数全被 $p^2$ 整除且该界尖锐；全部旧位抵消，局部 different 在每一分量精算为虚导子 $2c_m$，$c_m=(p^{2m}-1)/(p^2-1)$。Shapiro 的真整仿射函数子模恰实现 R1543 的指定严格像。原两 Hecke 商在 $s=1,2$ 的复周期由同 signature 和同 determinant character 消掉；Kufner 的精确系数域定理给两值为正有理数，函数方程给 $A_n(1)=p^{2c_m}A_n(2)$。这是真实算术量，尚缺任一值的 p 分母上界及对指定像的整 Fitting 比较。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 15:17:42 UTC，Actions run 48334414986 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b6d1a2e29c2e6f42718162cec83a6ed3c3892578**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 运行与继续推进记录（2026-12-09 15:40 UTC）
+
+15:01 UTC 因 API 409 立即尝试本地 git pull --rebase，但执行环境在启动进程前失效；随后重新读取同路径并正常重试，提交成功。15:20:13 UTC GitHub 返回实际速率限制，15:20:52 再试本地 pull 仍在启动前失败；退避期间继续手工证明并保留完整稿件，15:38 单次探测恢复成功。15:40 再核私有 QUEUE，本课题仍为本会话“进行中”，未覆盖其他课题。
+
+已读取 run 48334414986 的真实完整日志：15:17:42 UTC pull 至 b6d1a2e29c2e6f42718162cec83a6ed3c3892578，根与课题 README 均无差异；R1543 仿射 Artin 补证实际已推 9fa2035967689cac5e2feab37eca2fdf5b244f20。正在补交并登记原五因子径向极、同旧角色有限阶比较、全混合层原测度、普通全七族真实 theta 两环及固定除点的实际 Hecke 解式。另已写出普通单边分歧下临界值整性证明，继续原全局有限性目标。
