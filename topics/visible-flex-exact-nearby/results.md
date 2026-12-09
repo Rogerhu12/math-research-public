@@ -100,3 +100,10 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - **已证明 [R623两真实转向截面的完整迹范数](notes/2026-12-09-e68bc6c3-R623-the-two-physical-turning-trace-norms.md)** 8239bddb，4119实际piecewise W及两个真root bracket；原压力球W²13.988668/10.276865仍不足，北mean与高角皆须新输入。此为上界不足，不是实际误差下界。run48272946166/art16268227661。
 - **新的实际计算，尚非DtN证明**：北355个P4候选场7858eea5/run48275196914已全部成功，208元/23块、原4952母片与5159交叠，母矩art16269690664/全场16269620905；其两高×355 signed mixed与全355共同误差Gram正在独立认证。
 - **新的实际联合弱源测量**：8085ef8a/run48275983081保原五场身份、完整弱Gauss/原三load/既成Q与cubic尾，中心与强式独立一致。原slopes身份费仍主导，未改善总Γ；新物理缓存与两个原唯一ZIP已续存。继续同场对偶残差重价，不重原PDE。
+
+## 10:34接续：整个physical根与全北355真实输入
+
+- **已证明 [整个北根双时间首项](notes/2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.md)** 908f6fd7/47b87746将pure a₀hτττ根值也纳入；实导<2364、全Fourier矩<669100，J2^22/24/26负余>.4704/1.4253/1.7747。41有向门经48280533162/job148221588140独审全部通过。完整时间/足差和真正边值匹配仍独立。
+- **已证明 [全部北355材料压力观察](notes/2026-12-09-e68bc6c3-R623-all-northern-material-pressure-observations.md)** 1768b64d和[真实系数共同Gram、完整weak Gauss/极帽](notes/2026-12-09-e68bc6c3-R623-northern-material-coefficient-grams-and-the-weak-Gauss-test.md)2d1f5bc1，保355×355交叉、两高×355 signed中心、原b₀/true bracket/完整P4及两cut。全true low-error四K<15.247393/15.250442/16.114779/16.116629；同原两high完整DWR四费<.000796917/.000858870/.000842252/.000907651。mixed评价费继续收紧，不能由此宣布真S已非奇异。
+- **已完成新的两高P4候选**：93d9976c/a5df1fef、48281684559全部16job成功，near355与remote2049+原尾，208×5×2097×2，26piece合并face/jump精确0，art16272372806；真实后验误另测，未重原23低field或射波。
+- **已证明 [两原窗口同场联合弱Gauss测量](notes/2026-12-09-e68bc6c3-R628-joint-weak-measurement-on-two-meridian-windows.md)** 49a773ec。56实际stencil、全部355×11紧支形/五control/Q/κ/full weak cubic，最坏原R596扰动允许集下南两Γ<2.217451e−15/2.527567e−15、北<2.255358e−15/2.907814e−15，改善>190倍，无首pivot假设。全4119及真实cut/aux仍须共同合成，不把局部上界当总Γ。
