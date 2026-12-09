@@ -60,3 +60,5 @@
 - [The independent material lattice exposes a focal violation and raises the free-tensor floor on the selected 241-phase torus](results/R940-a-second-spatial-lattice-finds-a-new-focal-violation-and-a-larger-common-metric-floor-on-the-actual-241-phase-torus.md). The two genuinely marked harmonic-coordinate differences were differentiated in all actual world directions.
 
 - [整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。该格漏原百万足的焦1.002406，整管仍欠。
+
+- [R940 全真弧长芯的实际连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)：5210112连续矩形、318层无失败；同一3e8位置到真GC的C0<6.908e−11、一阶<3.548e−8、二阶已逐项包围，归一化Gram转移<1.004e−7；外帽与闭族不随之完成。
