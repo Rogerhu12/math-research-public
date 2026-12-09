@@ -309,3 +309,5 @@
 - 2026-12-09 [真实高余经长固定g与同一下壳](results/R940-one-high-excess-fixed-harmonic-metric-has-a-thick-realization-with-the-same-shallow-stationary-shell-as-the-moving-cap.md)。完整参照D<3.35、reach≥.34；同132物/同68992足完整谱由低高靶峰911改为[.370712,2.429635]，实际物形余门分开。
 
 - [Wide first Morse cell and larger thick closure budget](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md): actual d1=3 head, new two cut directions, finite head prices; analytic R1.45/pipe.4 class has D<3.862. New continuous geometry and pole matching remain required.
+
+- [Gamma20第34物全正材图与全径曲率，第40物真双剪的六个新物形步](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
