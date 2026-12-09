@@ -38,3 +38,58 @@ The signed segment counters distinguish two internal changes from the later inte
 The lower and upper counts differ by one within each of the original half-open cell ranges \([1677,1717)\) and \([2790,2834)\), with the lower count larger in both. The other 95 corresponding internal counts agree. Only \([2790,2834)\) changes its internal negative count between the new and earlier lower faces, and that count increases by one. The three remaining units of the new lower-minus-upper difference occur in the aggregate of the common merges and both outer cuts. These are facts about the ordered comparison factors. The counts leave open which physical fields detect the extra directions and whether a four-dimensional physical projection passes the continuous inverse test.
 
 The reader first matches all 194 new and 97 older segment SHA-256 identities to the actual directed elimination records and checks the common consecutive partition. It then subtracts the resulting 97 internal counts from each signed terminal total. It uses both complete terminal manifests and reads the original job logs without recomputing any physical slab, factor or pivot. Run 48412490971, job 148691573272, made its actual pull at 21:44:25.390132 UTC on 9 December 2026 at `a3796a8d23f5e7823e75436a2db52b2e7ad66256`. It read the unchanged root and topic rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Artifact 16337632827 has ZIP SHA-256 `a3ce8137369f94a63d354fc9ab2712f43e578296757ffc1c9d4dfe8fa250f835`, and its member `signed-material-segment-counts.json` has SHA-256 `11a619f716ffe1785a3e021da56482b1b4dfcfbf28583d9d3b9200cc2680ec0e`. The member retains every individual count and both terminal identities. [Segment comparison](r508_physical_material_integral/r633_compare_material_segment_counts.py) · [Measured artifact](https://github.com/Rogerhu12/math-research-public/actions/runs/48412490971)
+
+
+## Two particular material node observations
+
+Run 48418059837 read and expanded just the two changed internal intervals on both directed faces, preserving the original polar and physical borders and all 355 angular orders. The remaining 95 interval graphs still have their previously certified counts. Within each changed interval the difference of one is localized at exactly one binary-interface pivot. The scalar pivot count uses the original directed arithmetic. The proposed additional covector uses the floating centers and has its full binary64 representation in the identified NPZ.
+
+| Original interval | Negative lower/upper | Binary join (left, node, right) | Pivot negative lower/upper | Leading orders of normalized trace trial |
+|---|---:|---|---:|---|
+| 1677–1717 | 1514/1513 | 1677, **1709**, 1717 | 155/154 | 57, 58, 61, 85, 56 |
+| 2790–2834 | 449/448 | 2790, **2822**, 2834 | 136/135 | 338, 151, 337, 152, 339 |
+
+At 1709 the material time is 4.962686395682186. At 2822 it is 5.9356921158156615. On each pivot the center is scaled by the positive diagonal obtained from the flat material Dirichlet energy for the given height at the internal node. The original signed inertia selects the two negative-subspace dimensions. A numerical vector in the larger negative trial space is chosen perpendicular to the smaller one in these scaled coordinates. Returning through the two inverse diagonal scales produces a physical height and a physical covector on the unnormalized material cosine coefficients. For the first candidate, the two numerical conditional quadratic centers are \(-3.128643\,10^{-5}\) and \(3.335240\,10^{-5}\). For the second candidate they are \(-9.739688\,10^{-6}\) and \(4.616772\,10^{-5}\). The numerical pairings with the original two signed nodal traces are respectively (0.00008124089,0.024808895) and (0.069240918,0.001482372). Each new point covector acts exactly as zero on the original continuous derivative-complement space, since that space has zero material height at every mesh node. Neither a physical spectral sign nor a new gap follows from the numerical quadratic centers. The complete directed terminal needs both actual node covectors, all four original physical borders and both free caps.
+
+The two proposal artifacts are 16342140878 for 1709 and 16340109582 for 2822. Their NPZ member hashes are `a3de5f0e20de2a5215701ae16059709e49dba3e9e5cc51b6eda30262f9b25099` and `ed92ef93030d2ae2167780d3039e6707ea24aa5edb1df5794e6b7f5a546554cc`. Their JSON member hashes are `53cb020607919c1781feb25fe864e0516bba8bc84fe627430334b897c7cc5c93` and `779cf2b0a2ae64cccdae815a5147c04dfdee2a9cb3d3e1088207e6d43b0a8480`. Original leaf archives, in lower/upper order by interval, are 16341733318, 16341238988, 16340299343 and 16340832699. Each includes every computed leaf graph and its charges, as well as the original index count on every internal pivot. [Local consumer](r508_physical_material_integral/r633_changed_material_pivots.py)
+
+Each row below recorded its own actual pull and read the root and topic README blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
+
+| Step | Job | Actual UTC on 9 December 2026 | HEAD |
+|---|---|---|---|
+| side--1-packet-16 | 148711456143 | 22:14:56.035527239Z | `c0f2037d62b4ee705428601115de51da4efa3387` |
+| side--1-packet-09 | 148711455503 | 22:14:56.752098148Z | `c0f2037d62b4ee705428601115de51da4efa3387` |
+| side-1-packet-16 | 148711456086 | 22:14:59.044313412Z | `f144e701880f66a6934f79bf3c04b105767a5383` |
+| side-1-packet-09 | 148711456018 | 22:14:59.614177130Z | `f144e701880f66a6934f79bf3c04b105767a5383` |
+| compare-16 | 148715797370 | 22:21:32.147584577Z | `17c342ff6302d6b8054f4ca2bb1e6c69b6a8e2e1` |
+| compare-09 | 148715797490 | 22:21:32.164979341Z | `17c342ff6302d6b8054f4ca2bb1e6c69b6a8e2e1` |
+
+[All six jobs and artifacts](https://github.com/Rogerhu12/math-research-public/actions/runs/48418059837)
+
+
+## Complete four-observation terminal
+
+Both proposed functionals were then inserted together with the two original flat-material Riesz rows of \(q_1,q_3\). Each new functional acts on the true 355-component nodal height. The two changed intervals were closed from their recovered element graphs and all charges. The other 95 certified interval matrices on each face acquired two exactly zero passive axes, leaving their existing field actions intact. Their global composition includes the eight original comparison columns, the two physical parameters, both gauges, both free polar maps and the continuous zero-end allowance. Each new nodal row vanishes on that continuous zero-end space; the two old wave rows retain their nonzero continuous error.
+
+Let \(L\) contain the four observations. The diagonal blocks in its Hilbert Gram upper bound \(\overline G\) come from the established two-wave Gram and from two disjoint Neumann intervals at the new nodes. For one trace \(p\) at distances \(l,r\) from its interval ends, minimizing the scalar modal energy at fixed height gives the squared norm bound
+\[
+  D=\sum_{j=0}^{354}\frac{|p_j|^2}{
+    m_j k_j [\tanh(k_j l)+\tanh(k_j r)]},\qquad
+  k_j=\sqrt{1+9j^2}.
+\]
+The intervals are disjoint, so the two-node block is bounded above in positive-semidefinite order by \(\operatorname{diag}(D_1,D_2)\). The off-diagonal blocks use exact rational pairings with the two original stored nodal traces. The measured update is the positive contraction \(L^*\overline G^{-1}L\). It is bounded above by the orthogonal projector onto the span of the four Riesz representatives. The error of the two old finite rows and of their radial complements uses the top-left block of \(\overline G^{-1}\); a lower bound on the Schur complement **of the chosen upper Gram** suffices for that charge. This upper-Gram construction alone gives no lower bound on the true Gram.
+
+The original scalar counts remain 50,589 and 50,584. The final joint terminal is \(10\times10\), and its comparison count is \(8,773,830+\operatorname{neg}(T_{10})-6\). Both projection orientations gave the following excesses over 8,773,827. All three source reserves give the same counts because the reserve enters the separate continuous margin. No listed count reaches the required value.
+
+| Directed test \(c\) | \(s/c=1\) | 4 | 16 | 64 | 256 | 1024 | 16384 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| \(10^{-6}\) | 4 | 2 | 2 | 2 | 2 | 2 | 2 |
+| \(6\,10^{-7}\) | 4 | 3 | 2 | 2 | 2 | 2 | 2 |
+| \(3\,10^{-7}\) | 4 | 4 | 2 | 2 | 2 | 2 | 2 |
+| \(10^{-7}\) | 4 | 4 | 4 | 2 | 2 | 2 | 2 |
+
+The two physical trial covectors are therefore insufficient for this particular complete ordered test at the measured amplitudes. This failure gives no spectral lower or upper bound for untested observations and does not narrow the existing \(10^{-8}\) result. Twenty-one of the 98 global merge and cap pivots had different individual counts, with total difference three. In the original merge order their node indices and signed lower-minus-upper differences are \(1589:+1,\ 1677:-1,\ 1761:+1,\ 2491:+1,\ 2834:-1,\ 3178:+1,\ 1633:-1,\ 1805:-1,\ 1976:+1,\ 2447:-1,\ 2790:+1,\ 3134:-1,\ 1202:+1,\ 1888:-1,\ 2878:-1,\ 1717:+1,\ 2364:+2,\ 3050:+4,\ 1373:-2,\ 2707:-2\) and the final northern polar pivot \(4119:+1\). A local pivot change thus need not produce a new global sign after the other interfaces have been eliminated. [Four-observation consumer](r508_physical_material_integral/r633_four_material_trace_observations.py)
+
+Each trace also has an explicit physical trial supported on four original elements. A cubic B-spline is normalized to height one at its selected interior knot, multiplied by the saved actual height vector and extended by zero. The consumer checks all five joins through the second radial derivative and returns the two endpoint and five bubble coordinates, full flat energy, six derivative upper bounds and both original-wave Riesz pairings. Both physical cut heights and both gauge values vanish. These are physical trial fields. Their original phase action, weak equation and relation to a nonlinear complementary solution require separate estimates.
+
+Run 48420120053 rechecked both applicable README blobs at the following three pulls. The lower job 148718771023 pulled at 22:26:02.392374127 UTC, and the upper job 148718771608 at 22:26:03.660942095 UTC, both at `38696942bca1d9f55e273af49937c46dd6a092a3`. The terminal job 148720209330 pulled at 22:28:14.397773870 UTC at `f24921101cc127db05e45b63dd5b28e8dfd59c26`. The lower and upper artifacts are 16343610196 and 16343375429. The complete terminal artifact is 16343290690, ZIP SHA-256 `5653553f33fe2597f576f3c8c5c6d2453f1dba00aba6b34dab5e04773f45c2c9`, member `four-observations-complete-meridian.json` SHA-256 `1029a8f6fc009b565da07990f40032f9b11aae4d40751164ad7b12a02d4887ee`. [All three jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48420120053)
