@@ -25,3 +25,18 @@ $$
 The quotient decreases in $p$ and increases in $m$, so its extremal values over a separated rectangle are obtained at two opposite vertices. Together with $\det S=K<0$ this encloses the entire true focal price on the actual surface.
 
 The initialization uses the integer Laurent polynomials $n=(F_s\times F_u)\cdot F_{uu}$ and $m_0=(F_s\times F_u)\cdot F_{su}$ of the previous rim. If $g=|F_u|^2$, $f=F_s\cdot F_u$, and $\delta=|F_s\times F_u|^2$, the signed old orthonormal entries are $c_o=n/(g\sqrt\delta)$ and $b_o=m_0/\delta-fc_o/\sqrt\delta$. The already directed differences of the true new entries from these old entries supply the initial $p,m$ intervals. Dyadic box refinement of the characteristic fields is a new predicate on that physical seam. It does not project the positive-curvature cap as a forward Cauchy problem.
+
+
+## Directed result on the complete actual circle
+
+The twelve signed slab tests used 8,192 angular cells each, with dyadic denominator $2^{39}$. The negative and positive characteristic problems share the same original periodic world, normal and two-jet. The smooth exact warped-metric immersion exists for every $-1/16\le s\le1/4$, including every angular label. In particular its complete true second form satisfies
+$$
+  1.01\,\|S\|_{\rm op}\ \le\
+  \begin{cases}
+    421132576953/2^{39}<0.766036,&-1/32\le s\le0,\\
+    507670155549/2^{39}<0.923447,&0\le s\le1/8 .
+  \end{cases}
+$$
+There are zero unresolved signed separations on both closed domains. At $[0,1/8]$ the invariant gap is at least $183532256314/2^{39}$. At $[-1/32,0]$ it is at least $221350600840/2^{39}$. The larger tested intervals $[0,1/4]$ and $[-1/16,0]$ still have positive gap, but their curvature upper estimates are respectively $1.607903$ and $1.155356$ after multiplication by $1.01$. Neither larger estimate gives a lower bound for the actual curvature.
+
+The complete positive $1/64$ and negative $1/64$ intervals have focal price below $0.763103$ and $0.763479$. These widths fit the open plateau of the frozen comparison field. They provide true data for the transition into the actual complete cap on each side. A focal estimate here controls the local normal differential. The nonlocal ball inequalities, transition and remaining positive-curvature cap are separate physical conditions. Native 48376289128, job 148561787603, artifact 16322940992 (1,230 B, SHA-256 8d582ee7a8e3efd3d3771a9eb4a7634b1c8ce05bdb6e47989868a139e5d86a83) ran source 3400b65d with input 8ab98f69.
