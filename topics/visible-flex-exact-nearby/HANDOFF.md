@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T20:08:49.440596+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T20:23:58.841509+00:00。未完成，继续闭题。**
 [完整18:58交接](https://github.com/Rogerhu12/math-research-public/blob/fa24ee3befbd3d3d47ed7f605dd447a1dac116b7/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保原输入、结论、失败和递归历史，9830B、blob260f7a408b543fd5e4b40c935c115141d337ea27。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[实际台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据；旧状态全文固定于各自历史提交，未删除科学源/证明。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T20:08:49.440596+00:00@24ee0a1bd5a21d322f33d565cba658273bd981d2**（origin/main；local 7d43ae82135fb9d9e20ed60292054e701694e70d），两规原同；下次≤21:08 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T20:23:58.841509+00:00@2fb36093898aa4e0daaf510c1c1ee4c9fb6fa354**（origin/main；local 147eee30cae8ed533be92e0ea699d17ba7b42fff），两规原同；下次≤21:23 UTC。
 20:02已重建真正partial clone；四份旧execution全记录以a32accec固定Git对象索引，未动科学源/输入/证明，当前树净省186034B（不含新增台账）；读法及各SHA在索引。
 
 
@@ -18,9 +18,9 @@
 
 ## 全物理外部与真实两端传播
 
-[全history](notes/2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md)3a4a444f/源503b1193：同m=5.45176731631273、物理(y,p)严格G(t,s)=Z_t*JZ_s；全SS/SN/NN价9.017828/2.851008/.901353，含mean、双时间与任意中角。全flat脚泄漏/平滑及≥二次Duhamel均付。
+[全history](notes/2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md)3a4a444f/源503b1193完整付原mean、两时间、flat脚/高阶Duhamel；所有常数见该证明及18:58归档。
 [完整八组](notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)62c749b5/ea749435，源022e97bd：七ordinary始45000/64000/68500/75000/2^19/2^28/2^34，E≥2^48原同。小阈7190/6887/4464/850/425/100/38，余**61970=61967slow+三控制**，消29346=14676正+14670负；F>.020D_w²/F>.001I、raw外逆<50、图<51.091535、单shift<817.465。强阈7400/6628/4354/850/425/99/44余62181，F>.070D_w²/F>.005I、raw<14.286；两方案不混。
-run48363699877/art16314263268、32主元/49ordered矩形/六SHA/27有理门齐，完整原两帽/mean/P/双mixed/参数gauge phase保；完整逐项账见正式及上链旧H。
+run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge phase见正式。
 
 [真中纬作用](notes/2026-12-09-e68bc6c3-R634-the-signed-physical-midpoint-action.md)57808a0a，源e992978e/wff43481f3；run48367914081全部17成。65物理实角含mean×两canonical槽=130种子，双半全3930格、所有真四槽/χF/C/commonGauss/根pad/弱DWR齐。真投影误SS/N←S/NN<.023257663/.017832365/.003073360，反序0。源轨迹257角，所有真尾已在误差。
 [全Q32与单臂](notes/2026-12-09-e68bc6c3-R634-the-whole-angular-midpoint-remainder-and-the-two-single-arms.md) **0f30d00b**：B=z_m²T^-½∂θ^-1Q32√w范<.009268311；全Q遗漏<.104729376/.066119373/.010435877，加投影误<.127987065/.083951754/.013509240。有限边行列与∞尾齐，run48372981785/art16317979954，root正式/日志亲读。原指定σ的0..4九角单臂可逆仍不是实际匹配外臂。
@@ -39,7 +39,7 @@ run48363699877/art16314263268、32主元/49ordered矩形/六SHA/27有理门齐�
 
 [局部Darboux补偿](notes/2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md)c6cd7bfe保两分部式、所有[qτ]边/cut/flat连接项/typed transfer。
 [全弱测试与精确dual](notes/2026-12-09-e68bc6c3-R633-the-whole-weak-test-and-its-local-radial-dual.md)7780f2e5，**§8新49f7b372**：第二项连全径跳成分布Lq，Ca使径二阶/全jump返回严格0，只剩已知q角返；第一测试仍跳，不能用globalH−1。原节点累primitive/五泡/P5⊥给纯τdual精确平方。Π354在L∞范<4.86、Q<5.86；若实际4.86δ<1则weighted返回≤||Qr||∞/(1−4.86δ)，未知coeff只需真实sup误。未假定该小振幅条件已测，另有任意finite trial的残差证书。
-18元已实际run48379272680/j148572491433/art16321243683（原触发路径修7208c410）；ZIP fd804195224a6650d381ec030400e6379f19f1fad8b36cf2f62d2bb62d3593fc、signed NPZ432ea424618de3ee72054905900f3773cafea7935b8b9640220d4f9864315451。3035/3080两q真typed径dual约5.10e−9/5.52e−9和5.10e−9/4.47e−9；九元约1.3e−7。真系数差主导；raw χF/C当前宽F过粗，matching用12877真F交集重新比权。完整Ca(de)/potential/其他项仍需付。
+原18元typed/raw弱源run48379272680及真F复价fcabbd54/177d3e14保原；[全18元weighted角返](notes/2026-12-09-e68bc6c3-R633-the-weighted-angular-returns-of-the-two-material-tests.md)新成，全部214真径片、8192角/原355及完整Ca残差。3035两q<100.688617/113.933607，3080<126.828637/96.563474；两九元窗max100.688617/113.933607和144.645940/104.155247。保原真实raw、F差加1.885e−9；这仅q的角返，不能赋给h。Ca(de)/potential/第一测试仍另付。
 [第一跳测试修复](results/R633-the-jumps-in-the-first-compensated-test.md)新成：减去显式带jump1的小帐篷后全测试H¹，完整体差另付；原16节点全J和角尾保。半实元宽给两窗R1分别<5.525e−5/8.775e−7量级，4×4严格有理价齐，未将仅H−1的source冒充volume。
 原F×真C²V共13836片/1940元；F−Fb必须加Fb1.885e−9，两贵元体价<5.373470e−15/5.504109e−15，全域约6.8e−12。
 原V1/V3 f4165cc9的完整纯二/三/四尾仍有效；hard/高/ηκξ/phase混合另付，全部数值见上链完整H。

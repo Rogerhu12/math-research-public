@@ -120,3 +120,15 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T20:08:33.173643+00:00，origin/main 8323a3833eb1259b0dc0993f9c7f5bd56c58737c；local rebased HEAD 9dea5b9eecf6da4f976d172695becb345b50b563。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T20:08:49.440596+00:00，origin/main 24ee0a1bd5a21d322f33d565cba658273bd981d2；local rebased HEAD 7d43ae82135fb9d9e20ed60292054e701694e70d。两README逐blob核原同，无新差异。
+
+原18元真weighted角返源码/全部表已恢复；正文新10606B SHA256bb60a25b858941f12af3f0acd3d6cbf4ca16acb601b5de87c2df668163a12270，同18行数值及JSON SHA2572f993…保，3B格式差按实记。20:12再次offline终端502；native未push的matching/mean/projection均未记成功。connector source尝试CAS409且0/2；随即纯pull job148630090093实际20:14:35.419499@792755236984a6de6e1ba93c61f01c30015eb322、job148631665580实际20:16:58.422026@e7a73ada73cdeee42b9fcaac207da4dfec3623cc，两规原同root亲读；精确题199745058B/余254942B。20:18:57.837416新native partial clone/pull@dad299f0f8e291b43fad2d12cc555e3e5c880794双规原同。另前epoch20:10:53.540499@a7a7ef8a67bae700b12e098369bf70b07e71f445及20:11:38.115546@d87315e12f1160d760c3cc7cff147f13f868353a（localafa2fe343ae307a97d244b2695e172f08d505404）实际pull亦已亲读原规，后该临时checkout丢失；现按规则8回native。
+
+原生actualpull 2026-12-09T20:22:46.864714+00:00，origin/main 7413c34415268014828a3b49fec5e285b9f52ec3；local rebased HEAD 7413c34415268014828a3b49fec5e285b9f52ec3。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:23:08.467153+00:00，origin/main 5ee1b643f1bda4458df5f990f7717344a6350da9；local rebased HEAD 962a848ec76228dd5b3bcec633ca52c011a53c39。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:23:27.100295+00:00，origin/main 5ffff04d2aafa7e99421d8b49d96a1639b83e47e；local rebased HEAD 7d93f1ad45424cb4b6e7d7a548dd94d06ac9ba44。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:23:45.586285+00:00，origin/main d3f232a150a48ce00f4d3795fc0adc0c70a4130d；local rebased HEAD 55198f794481a356778bf8192c29cbd42d92f74a。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:23:58.841509+00:00，origin/main 2fb36093898aa4e0daaf510c1c1ee4c9fb6fa354；local rebased HEAD 147eee30cae8ed533be92e0ea699d17ba7b42fff。两README逐blob核原同，无新差异。
