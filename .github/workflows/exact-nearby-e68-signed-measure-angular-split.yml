@@ -1,0 +1,99 @@
+name: Read the angular split and material intervals of the signed Jost measure
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-signed-measure-angular-split.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_signed_action_mass.py
+      - name: Read both current rule files after synchronization
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48192736273
+          artifact-ids: '16231924979'
+          path: inputs/basis
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48106058654
+          artifact-ids: '16189166166,16188551445,16189716045,16186899873,16186904142,16188826552,16188219303,16189167104,16188044540,16189745230,16188678553,16189690375,16187988088,16189500469,16188264293,16187209004,16190130417'
+          path: inputs/tapes
+      - name: Integrate all stored signed linear pieces
+        env:
+          PYTHONPATH: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+        run: |
+          python -m pip install -q numpy
+          python - <<'PY'
+          from pathlib import Path
+          from fractions import Fraction as F
+          import hashlib, json, math
+          import numpy as np
+          from r607_signed_action_mass import Box, ROOT, box, read, side_price
+          r = Path("inputs")
+          p, = r.rglob("signed-optical-measure.npz")
+          assert hashlib.sha256(p.read_bytes()).hexdigest() == "76a5c234d6e85b70c7f51c669f3984e1985409b5c1f142fac7c5fe67d49f9de5"
+          with np.load(p, allow_pickle=False) as f:
+              a=f["real"]; assert a.shape==(129,17) and not np.any(f["imag"])
+              assert np.array_equal(f["clock"], np.arange(129)/128)
+          def absolute(a,b):
+              if a*b>=0: return (abs(a)+abs(b))/2
+              return (a*a+b*b)/(2*(abs(a)+abs(b)))
+          def interval(x):
+              l,h=sorted((x*F(68584564320159,10**14),x*F(68584564320161,10**14)))
+              return [math.nextafter(float(l),-math.inf),math.nextafter(float(h),math.inf)]
+          cells=[[F(float(x)) for x in c] for c in a.T]
+          A=[sum(absolute(a,b) for a,b in zip(c,c[1:]))/128 for c in cells]
+          TV=[sum(abs(a-b) for a,b in zip(c,c[1:])) for c in cells]
+          peak=[float(max(map(abs,c))) for c in cells]
+          model=dict(integrals=[interval(x) for x in A], nonzero=interval(2*sum(A[1:])), total=interval(A[0]+2*sum(A[1:])), peaks=peak,
+                     signed=[interval(sum((a+b)/2 for a,b in zip(c,c[1:]))/128) for c in cells],
+                     TVupper=[math.nextafter(float(x),math.inf) for x in TV],meanShare=float(A[0]/(A[0]+2*sum(A[1:]))))
+          print("EXACT_OPTICAL_SPLIT",json.dumps(model),flush=True)
+          Path("result").mkdir()
+          Path("result/optical-split.json").write_text(json.dumps(model))
+          sides=read(r,json.loads(next(Path("topics").rglob("*R617-reflected-ad-receipt.json")).read_text()))
+          for side,rows in enumerate(sides):
+              far=sorted(sides[1-side],key=lambda v:v[0][0])
+              far=sum(((box(w[1])-box(w[0]))*box(w[3]).sqrt() for w,_ in far[1:-1] if w[3]>0),box(0))/box("1.370091")
+              order=sorted(rows,key=lambda row:(1-2*side)*row[0][0])
+              spans=iter([(w[0],w[1]) for w,_ in order if ((box(ROOT[side])-box(w[0]) if side else box(w[1])-box(ROOT[side]))+Box("-3e-12","3e-12")).hi>=box(".0008").lo])
+              out=[]; cost=[box(0) for i in range(4)]
+              def receive(As,z,dt,v):
+                  c=box(float((v.hi+v.lo)/2))
+                  for i,x in enumerate(((v-c).mag(),c.mag(),max(0,v.lo,-v.hi),v.mag())): cost[i]+=dt*x
+                  l,r=next(spans)
+                  out.append([l,r,str(dt.hi),str(v.lo),str(v.hi),str(c.lo)])
+              side_price(rows,side,box(far.lo),observe=receive)
+              assert next(spans,None) is None
+              print("MATERIAL_SIGNED_SLABS",side,len(out),[str(cost[0].hi),str(cost[1].hi),str(cost[2].lo),str(cost[3].hi)],flush=True)
+              Path(f"result/material-{side}.json").write_text(json.dumps(out,separators=(",",":")))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: existing-signed-optical-split-${{ github.run_id }}
+          path: result/
+          retention-days: 5
+          if-no-files-found: error
