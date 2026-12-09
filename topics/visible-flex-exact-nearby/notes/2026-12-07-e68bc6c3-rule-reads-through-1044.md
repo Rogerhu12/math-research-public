@@ -126,3 +126,18 @@ matching亲读run48250759159/job148120270641实际pull **07:17:40.215241362 @309
 matching与root均亲读run48253150768/job148128254547实际pull **07:34:38.722113595 @a68f402735410d7e8e4e714d1bd0d47c03f5f0f1**。日志同时输出原根b9484a599d60e395cafa7258690df32bca330fc2与题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；均未变。该新全频Cauchy回落在[526f3290完整证明](https://github.com/Rogerhu12/math-research-public/blob/526f3290db76d2ead0784edef731b1a4592d3c4b/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R628-closed-cauchy-response.md)保全部实际输入、每个失败宽度及完整两层SHA，产物art16259403301。root下一次actual pull须≤08:34 UTC。
 
 共享GitHub core403在07:24:13/07:24:47两agent出现；全部agent暂停API，由root单探针于07:33恢复，期间继续离线证明与新consumer。native07:21及随后本轮pwd仍unavailable，未把失败命令算作pull；继续在已授权Actions实际Git/科学执行。
+
+
+## 07:33–08:08已成原有序源与新实际方向
+
+amp亲读新7次actual pull及双原README的完整UTC/head表见[01d6e5c3正式收据](https://github.com/Rogerhu12/math-research-public/blob/01d6e5c399337e8a26f81d13105b04abf9d1269b/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R623-ordered-material-inverse-on-the-two-turning-pressures.md)：4新段于07:33:44.892423369–07:33:52.684391817@7fff89fa1efc71d757ff53964754360e4d3d21a2；两全域终端07:47:40.557341178/07:47:42.471826701@020cfcebdc0e850c00f75556e216b2df135c7bb8；join148135231431于07:49:23.271970837@a7e8def7cd52d628084fa8ffc27551e24333fc4a。只新凝聚4段及其12小图，全部104旧段按SHA复用。
+
+其后各执行均由对应agent亲读双README仍原blob：
+- amp整角轻核48255403767/job148135766671：07:50:35.202554634@c28b336a066b0a167b8cec2b1f9dbd1d6a2c69d1；art16260212433，完整1*num与条件.1*num分开。
+- matching真实raw−typed48255760560/job148136946363：07:52:54.031096331@1a4cb4ca1f99990f192f9e57f12fb0efc08c00de；e44fbdf85385b5ba5f9b2513da189f850fffa9cc/art16259074892。
+- matching两完整Darboux作用48257708052/job148143439193：08:06:09.104681227@8f87a861480ec57fc7424648170a99e5e1c93d85；310a7a8f758b76a37cb140123d0919aed30ae808/art16261951320。
+- amp原8个literal装配误48258122941/job148144827774：08:08:53.550985802@2df317fe419f984c46197e9e2b43651f527ad481；art16260804747。其浮点组装中心不冒作真连续算术证书。
+
+root/global均亲读pure48227060959/job148142312934实际pull **08:03:53.676537@f1a8c82d6c4b44889e4ffdc6878f987c774f20d0**，根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12原同。08:03:55.917058容量tree4419d8d7096653ba976e052b0daee7f9fab9f7f1，18405blobs/199666339B/余333661B，R631和随后小笔另计；下一actual pull≤09:03。
+
+约07:58 V8再次替换。尚未推的beta长稿从对话恢复，正有理交叉核通过后立即落d1e272bb，随后完整edge实际价格即推edc07774；原已推科学和真实artifact均保全。native本轮pwd仍不可用，不计pull。R630/R631有理源码由root另行执行，全门通过，没有重任何旧物理producer。
