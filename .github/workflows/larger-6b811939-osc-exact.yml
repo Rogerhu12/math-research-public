@@ -1,4 +1,4 @@
-name: Certify uniform S4 Hopf splitting at every distinct time pair
+name: Continue finite S4 spin opening while measuring the actual signed physical collars
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,6 +8,10 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
+    strategy:
+      fail-fast: false
+      matrix:
+        length: ['0.016','0.025','0.04']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -38,9 +42,6 @@ jobs:
             echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
             sha256sum "$p"
           done
-      - name: Inspect existing theorem filenames for the signed-jet and winding topic
-        run: |
-          git ls-tree -r --name-only HEAD -- topics/visible-flex-larger-amplitude/results | grep -Ei 'glancing|hopf|winding|normal.?jet|signed-order|ruled.*split' || true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -54,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('35b3e6b0eb2179dbd70712f803e9826c23b82553',10373)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('778e3511dc95b96772720cccea38680bd8288528',5004),('de51e8bd8f5d94274f703ac8cb33c632f8184188',7364),('842d9b1fd5090fc8c8947f43f980a261305c5ca4',4697)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -63,9 +64,9 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile *.py
-      - name: Enclose all root secants and thin-layer extrinsic shape norms
+      - name: Develop the two earned full-world rim words on both native grids
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -75,11 +76,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_uniform_pair.py | tee runtime/registered-scalars.log
+          python quarter_screw_finite_split.py '${{ matrix.length }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-every-pair-${{ github.run_id }}
+          name: osc-s4-finite-split-${{ matrix.length }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
