@@ -1,4 +1,4 @@
-name: Preserve exact second resonance while reshaping the entire meridian and certify both Jost signs
+name: Recover eight original meridian searches from their exact completed parent words
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -54,26 +54,6 @@ jobs:
             seed: 0
             job: 148439888250
             type: shape
-          - level: 0
-            parent: 0
-            seed: 0
-            job: 0
-            type: certify
-          - level: 1
-            parent: 0
-            seed: 5
-            job: 0
-            type: certify
-          - level: 2
-            parent: 0
-            seed: 0
-            job: 0
-            type: certify
-          - level: 3
-            parent: 0
-            seed: 5
-            job: 0
-            type: certify
     env:
       LEVEL: ${{ matrix.level }}
       PARENT: ${{ matrix.parent }}
@@ -105,8 +85,20 @@ jobs:
             node --max-old-space-size=6500 r1493_whole_positive_k2_jost_mode_range.js
           else
             python3 - <<'PY'
-          import json,os,pathlib,subprocess
-          data=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/jobs/'+os.environ['PARENT_JOB']+'/logs'],text=True)
+          import json,os,pathlib,urllib.request as req,urllib.error as err,urllib.parse as parse
+          class Stop(req.HTTPRedirectHandler):
+              def redirect_request(self,*args): return None
+          url='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/jobs/'+os.environ['PARENT_JOB']+'/logs'
+          request=req.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'native-meridian-reader'})
+          try:
+              response=req.build_opener(Stop).open(request)
+          except err.HTTPError as resp:
+              if resp.code not in [301,302,303,307,308]: raise RuntimeError('log endpoint status '+str(resp.code)) from None
+              location=resp.headers['Location']; parsed=parse.urlparse(location)
+              if parsed.scheme!='https' or not parsed.hostname: raise RuntimeError('invalid log transfer protocol')
+              try: response=req.urlopen(req.Request(location,headers={'User-Agent':'native-meridian-reader'}))
+              except Exception as problem: raise RuntimeError('signed log transfer failed, '+type(problem).__name__) from None
+          data=response.read().decode('utf-8-sig')
           body=[json.loads(s.split('Z ',1)[1]) for s in data.splitlines() if 'Z {"level":' in s][-1]
           assert body['level']==int(os.environ['PARENT'])
           pathlib.Path('inverse-strong-parent.json').write_text(json.dumps({'level':body['level'],'fine':[{'o':body['fine'][0]['o']}]}))
