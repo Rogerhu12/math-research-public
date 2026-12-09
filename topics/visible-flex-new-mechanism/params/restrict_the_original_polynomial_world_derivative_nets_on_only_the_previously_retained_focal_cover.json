@@ -1,0 +1,14 @@
+{
+  "world": 48331458362,
+  "original_annular_checks": 48332730094,
+  "polar_patch_already_complete": true,
+  "previous_successful_leaves_retained": true,
+  "raw_residual_rows": [
+    1712082,
+    1709504,
+    1708882,
+    1711717
+  ],
+  "maximal_sibling_collapse": true,
+  "source": "339dba71764d2461f12cb217b71033e600103ca9"
+}
