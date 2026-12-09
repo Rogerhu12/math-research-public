@@ -21,3 +21,9 @@
 在所有充分大惯性p，原N_p(0)模p准确为固定germ fW√A/B²的[v^{(p−2)/3}]单位倍；真a=1,2采样另给完整六项Eisenstein平方的整权判据且相减常数不消。保留所有旧theta标相并将原Cartier全式扩到全惯性集合。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
 
 实际同步：2026-12-09 18:39:04 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **51cddcc764c86d2ee4733fb4216e86f43439d10a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1551补证：Joint logarithmic independence and a fixed family of nondegenerate rank-three mixed heights
+
+同时Poincaré扩张和真idèle sigma公式给全部3+2n个原高度模代数对数的代数线性独立；固定37个秩一辅助域中至少一域的全rank3真实混合高度非退化，保留原Sha quotient作为仍缺的上界。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
+
+实际同步：2026-12-09 18:39:06 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8228d892e25cbf725dc9b97b345f56b20fea7981**；相对前次已读提交，根 README 与本课题 README diff 均为空。
