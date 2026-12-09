@@ -1,0 +1,12 @@
+{
+  "source": "d3566483b7ce9997890477a2a79d56ce6e9680b0",
+  "iterations": 36,
+  "real_nonround_world": 48249465131,
+  "frozen_reference_input": 48255008509,
+  "unchanged_shoulder": 48245546560,
+  "measured_free_annulus_area": 81.09912299667543,
+  "nominal_radius": 0.95,
+  "comparison_radius": 0.975,
+  "polygon_sides": 24,
+  "terminal_flat_spans": 1
+}

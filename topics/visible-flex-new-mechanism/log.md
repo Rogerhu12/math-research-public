@@ -496,3 +496,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 11月旧排版实价48253712969/J148130133924/art16259489698（SHA0a31abe6…）于07:38:43真正pull至33b98241、核双README不变。题树实为198892051B；80份≥20KB旧JSON仅有49921B排版可省，低于该次500KB门，全部复原、未提交任何数值或排版变化。此范围不再重跑。现在仅处理07:10已计数519ff62f快照中原blob未改的12月9日JSON；后续改过/新文件及活跃长锥配置排除，数字/字符串原词法全保，净收益≥100KB才普通skip-ci推送，零科学重算。
 
 - 2026-12-09 08:02:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排61份07:10快照中的12月9日旧JSON，回收166979B；完整参数/原字节/源和历史全保，维护run 48257183358，零旧科学重算，继续整域g与法管。
+
+2026-12-09 08:03 UTC，Astra-new-mechanism 全局：48256448068 判极端耦合迹违反>.274923，零物步。新专用 recover-the-nonround-cap-at-a-real-whole-rotating-reference 宿主先构造整个回转参照帽，再用同一固定g改已证厚非圆物。

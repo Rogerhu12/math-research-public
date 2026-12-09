@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[非凸椭圆整球与同相电影](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)由3503170正叶等证D₀<9.50、全时reach≥.95、同一quarter材幅≥3.05且去标差>0。宽.08有限肩全Gram≤3.568e−7。[两端Codazzi](results/R940-two-ended-codazzi-fluxes-exclude-the-thick-elliptic-spheres-first-target-and-admit-a-different-frozen-radial-metric.md)严格排旧32步g；新固定C曲率≤1.016、两个Q通量门过，50物重新价最高.295496。整软帽共同g与冻结精化仍欠。
+[非凸椭圆整球与同相电影](results/R940-the-current-entire-elliptic-waist-world-has-a-continuous-metric-and-reach-test-on-its-actual-spline-and-periodic-shoulder-functions.md)由3503170正叶等证D₀<9.50、全时reach≥.95、同一quarter材幅≥3.05且去标差>0。宽.08有限肩全Gram≤3.568e−7。[两端Codazzi](results/R940-two-ended-codazzi-fluxes-exclude-the-thick-elliptic-spheres-first-target-and-admit-a-different-frozen-radial-metric.md)严格排旧32步g；第二靶过两Q门仍被极端耦合迹>.274923严排；替换为给整张回转参照帽的g。整软帽共同g与冻结精化仍欠。
 
 ## C exact jet extension
 
