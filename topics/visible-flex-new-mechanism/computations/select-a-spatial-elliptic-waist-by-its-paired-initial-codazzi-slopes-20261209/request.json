@@ -1,0 +1,14 @@
+{
+  "preceding_torsion_selected_run": 48274504599,
+  "new_constraint": "opposite angular-curvature derivatives at both real antipodal material points",
+  "relative_rates": [
+    0.12,
+    0.2,
+    0.4
+  ],
+  "true_periodic_check": 4096,
+  "transport_grids": [
+    128,
+    256
+  ]
+}
