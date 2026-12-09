@@ -27,3 +27,9 @@
 用原导子 24300、系数支持与 Hasse 界给纯手证 $\Lambda_E''(1)>0$；原曲线的符号和已知非挠点另给前两零，故解析秩准确为二。唯一一次已完成的整数区间 Actions 另给 $352385849/10^6\le\Lambda_E''(1)\le353008874/10^6$。原相反普通位 Fourier 核的完整残数 Mellin 和恰为固定非零倍的 $L(E,s)$；其二阶径向周期在每个 primitive CM 除点层的真实迹非零。该复径向二导尚须与原代数系数的绝对高度或原非整性相接；未当作通常 Sha 的无穷结论。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
 
 实际同步：2026-12-09 15:02:26 UTC，Actions run 48331194270 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f8b08754c9138878e9101643c883ab2b408bb4de**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1540补证：两个原普通角系数在固定两穿孔直线上的整原函数
+
+把 $h_j=D^{p-1-j}((D^p-aD)/p)^jG^\circ$ 的真整有理函数完整推出到固定 $\mathbf P^1$。范数七核与原完整 distribution 给可逆三角读取；原两零等价于两张全局微分存在真整多项式原函数，单次 Cartier 恰读取仅剩的对数留数。所有旧极经固定 $[90]$ 与六次商压缩后原函数次数严格小于 $p$，无逐点恢复假设。另由实际旧角色零迹把同一坏条件传播到三十个固定挠点。输入 $h_j$ 仍随 $p$ 变化，未据此声称固定连接的 $p$-curvature 已零；跨素数非零继续。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 15:09:01 UTC，Actions run 48332588070 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **34ce3ca16c57aac1e813c4749f99a5c88e3165b4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
