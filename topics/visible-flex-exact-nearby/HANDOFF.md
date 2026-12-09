@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T23:50:26.901896+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T23:54:07.739476+00:00。未完成，继续闭题。**
 [完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/7db12c24511f69fcb94f3e250469c8e0b92e9341/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:50:26.901896+00:00@7aa4c9576c6a4ae9b65267d7c2ccf8343043265f**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-09T23:54:07.739476+00:00@17ba399e6fb7216bd2103cb3a40b13be94144f82**，两规diff空；下次实际pull不迟于一小时。
 host22:17、23:13、23:35中断均经重试恢复；23:37再重建blob:none sparse并回terminal git，源以原Git对象恢复。pure实际pull23:37:38.038394@dcd9d7fb双规同，完整收据入台账。0c0799a8固定树精确199889228B；0a9031eb将4旧execution按完整Git对象索引净省148050B，后题约199748KB。完整原对象/字节/读法保每索引，科学输入与证明不改。
 
 ## 固定对象与真正缺口
@@ -35,7 +35,7 @@ run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对�
 
 [局部Darboux](notes/2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md)c6cd7bfe与[全弱测试/dual](notes/2026-12-09-e68bc6c3-R633-the-whole-weak-test-and-its-local-radial-dual.md)7780f2e5/49f7b372保全jump/cut/连接/型差，Ca消第二项径二阶及jump返回而非删原弱源jump。
 [原q全18角返](notes/2026-12-09-e68bc6c3-R633-the-weighted-angular-returns-of-the-two-material-tests.md)保原355/真F/全Ca，patch max100.688617/113.933607及144.645940/104.155247，仅对q。
-[同h全18对称角返](notes/2026-12-09-e68bc6c3-R633-coupled-exterior-angular-returns.md)run48417714668/art16340108456，原2+新16全LL/LH/HH与同E²给q1/q3<2.088e−15/2.050e−15，不假未知高带小。两补偿角返已在同七Bern控制合2first−second矩阵后取界，second HH主项因355..386×32支持严格为零；所有真尾/α/力/原PaP仍付，六片run48430878229因默认Python无旧NumPy wheel而未入science，现固定Python3.12重投，未改数学源。
+[同h全18对称角返](notes/2026-12-09-e68bc6c3-R633-coupled-exterior-angular-returns.md)run48417714668/art16340108456，原2+新16全LL/LH/HH与同E²给q1/q3<2.088e−15/2.050e−15，不假未知高带小。两补偿角返已在同七Bern控制合2first−second矩阵后取界，second HH主项因355..386×32支持严格为零；所有真尾/α/力/原PaP仍付，run48432630153全251片/18元/七Bern已成，完整joint角返上界10170.382/10003.224，同实际E给5.133819e−15/5.049441e−15；其余Taylor源另付。
 [第一跳修复](results/R633-the-jumps-in-the-first-compensated-test.md)、[平滑同g替换](notes/2026-12-09-e68bc6c3-R633-a-smooth-first-test-for-the-fixed-raw-material-operator.md)、[第一投影源](notes/2026-12-09-e68bc6c3-R633-the-first-projected-source-in-both-material-tests.md)：原16jump/36袖及所有真参数保；q1/q3 source+repair<8.960642e−19/8.283519e−19，连真实Ũ替换<2.341933e−18/2.254595e−18。
 [第二平滑投影源](results/R633-the-second-projected-material-source.md)与[全部真替换/真4Gram](notes/2026-12-09-e68bc6c3-R633-the-physical-second-material-test-and-the-four-observation-gram.md)：run48422799118/art16342847524真正复算成。smooth源<1.923055e−17/1.892919e−17，全部18体+16jump替换≤7.5e−21/7.1e−21，合<1.923805e−17/1.893629e−17。同E一次，原势强L²直接槽平方和；q-only角返/余cut/uniform球另付。
 [实际响应/两测试](notes/2026-12-09-e68bc6c3-R633-bands-of-the-actual-response-and-its-two-material-tests.md)保251片，N_L²<1.138566e−9/1.680900e−9；同响应|δκ|<1.155323e−15、|δη|<6.177084e−15，κaux只计一次。原V1/V3纯二三四尾、全原Γ与强域八槽仍见归档，hard/高/参数混合及uniform强球仍另付。
@@ -43,5 +43,5 @@ run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对�
 ## 新闭C²高场后验及同族几何
 
 [同闭场全账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)保两高/四低/六真行/四BK/全节点/phase/ηκξ。旧弱S/source/y不能转给新C²场。
-先前run48408120918/48417077410/48428068943全部普通/Z费用仍未过；完整原表与失败保同闭场全账及固定前交接。H#仍同C²，低ζ仅H¹ form-domain逼近，强恢复另付。[G†同20元/全六行/真phase](notes/2026-12-09-e68bc6c3-R633-a-positive-closed-meridian-direction-with-the-full-phase-row.md)已实成，完整S5正>.0000493757858/.0000424863602；负与skew未过。P10未过；原H1低纠正不冒充C²。两母片真全角误已收紧，负支继续。
+先前run48408120918/48417077410/48428068943全部普通/Z费用仍未过；完整原表与失败保同闭场全账及固定前交接。H#仍同C²，低ζ仅H¹ form-domain逼近，强恢复另付。[G†同20元/全六行/真phase](notes/2026-12-09-e68bc6c3-R633-a-positive-closed-meridian-direction-with-the-full-phase-row.md)已实成，完整S5正>.0000493757858/.0000424863602；负与skew未过。P10未过；原H1低纠正不冒充C²。两母片真全角误已收紧，原4119元同源合账/全六行phase新workflow已投，未重旧波及11906裸F。
 R628原全512+3607/33043叶/八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后仍必须同一完整raw零和固定g全时精确族。

@@ -1,0 +1,304 @@
+name: Apply the measured physical coefficients to both five-port meridian rays
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-fitted-physical-cubic-borders.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48369882676
+          artifact-ids: '16318390729'
+          path: ${{ runner.temp }}/material/prev
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/material/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249397514
+          artifact-ids: '16258440697'
+          path: ${{ runner.temp }}/material/extra
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48358705600
+          artifact-ids: '16313035437,16314850200'
+          path: ${{ runner.temp }}/material/high
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48363984588
+          artifact-ids: '16314467691,16315187355'
+          path: ${{ runner.temp }}/material/low
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48366351567
+          artifact-ids: '16315950126,16312604805'
+          path: ${{ runner.temp }}/material/active
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48341063272
+          artifact-ids: '16302483082'
+          path: ${{ runner.temp }}/material/collar
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48375851391
+          artifact-ids: '16322205644'
+          path: ${{ runner.temp }}/material/riesz
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          artifact-ids: '16225684784'
+          path: ${{ runner.temp }}/material/geo
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48399009251
+          artifact-ids: '16331642796,16334135492'
+          path: ${{ runner.temp }}/material/proj
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48384778392
+          artifact-ids: '16325292195'
+          path: ${{ runner.temp }}/material/paid
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48353309315
+          name: closed-bk-traces-south-48353309315
+          path: ${{ runner.temp }}/material/south/traces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48353309315
+          name: closed-bk-interiors-south-48353309315
+          path: ${{ runner.temp }}/material/south/bubbles
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48353309315
+          name: closed-bk-traces-north-48353309315
+          path: ${{ runner.temp }}/material/north/traces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48353309315
+          name: closed-bk-interiors-north-48353309315
+          path: ${{ runner.temp }}/material/north/bubbles
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48184080967
+          artifact-ids: '16228436549'
+          path: ${{ runner.temp }}/material/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48403891098
+          artifact-ids: '16335650357'
+          path: ${{ runner.temp }}/compact
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48428068943
+          pattern: bare-meridian-material-*-48428068943
+          path: ${{ runner.temp }}/material/bareleaves
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48154960773
+          artifact-ids: '16212781065'
+          path: ${{ runner.temp }}/material/bank
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48430879484
+          artifact-ids: '16347625472'
+          path: ${{ runner.temp }}/material/P10
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48430879349
+          artifact-ids: '16346103792'
+          path: ${{ runner.temp }}/material/fitted
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48297225414
+          artifact-ids: '16281650406'
+          path: ${{ runner.temp }}/material/obs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48300569983
+          artifact-ids: '16283880096'
+          path: ${{ runner.temp }}/material/phase
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48268854733
+          artifact-ids: '16266371545'
+          path: ${{ runner.temp }}/material/native
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48307761249
+          artifact-ids: '16286591637'
+          path: ${{ runner.temp }}/material/dual
+      - name: Reprice all seven signed rows on the complete field and return through the physical borders
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          science="$RUNNER_TEMP/science"
+          cp -a "$PHYS" "$science"
+          python -m py_compile "$science/r633_material_grid_on_closed_fields.py" "$science/r633_fitted_closed_port_responses.py" "$science/r633_closed_active_diagnostic.py"
+          mv "$RUNNER_TEMP/material/bareleaves" "$RUNNER_TEMP/material/bare"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 requests==2.32.4
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343" --jq .digest)" = sha256:3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183
+          python - "$GITHUB_REPOSITORY" "$RUNNER_TEMP/material/features" <<'PY'
+          from pathlib import Path
+          def fetch_member(repo,artifact,folder):
+              # Read only the original feature member of the retained archive.
+              import io
+              import os
+              import zipfile
+              import requests
+              ses=requests.Session()
+              response=ses.get(f'https://api.github.com/repos/{repo}/actions/artifacts/{artifact}/zip',
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']},
+                  allow_redirects=False,timeout=60)
+              if response.status_code not in (302,307):
+                  raise ValueError(('artifact redirect', response.status_code))
+              url=response.headers['Location']
+          
+              def part(a,b):
+                  with ses.get(url,headers={'Range':f'bytes={a}-{b}','Accept-Encoding':'identity'},
+                               stream=True,timeout=90) as r:
+                      if r.status_code!=206:
+                          raise ValueError(('missing range',r.status_code))
+                      prefix,size=r.headers['Content-Range'].split('/')
+                      if prefix!=f'bytes {a}-{b}':
+                          raise ValueError(('wrong byte range',prefix,a,b))
+                      buf=r.content
+                      if len(buf)!=b-a+1:
+                          raise ValueError('short ZIP range')
+                      return buf,int(size)
+          
+              _,length=part(0,0)
+          
+              class RangeFile(io.RawIOBase):
+                  def __init__(self):
+                      self.pos=0
+          
+                  def seekable(self):
+                      return True
+          
+                  def seek(self,offset,whence=0):
+                      self.pos=(0,self.pos,length)[whence]+offset
+                      if self.pos<0:
+                          raise ValueError('negative archive offset')
+                      return self.pos
+          
+                  def tell(self):
+                      return self.pos
+          
+                  def read(self,size=-1):
+                      stop=length if size<0 else min(length,self.pos+size)
+                      if self.pos>=stop:
+                          return b''
+                      if stop-self.pos>16000000:
+                          raise ValueError('unexpected archive metadata length')
+                      data,n=part(self.pos,stop-1)
+                      if n!=length:
+                          raise ValueError('archive changed')
+                      self.pos=stop
+                      return data
+          
+              folder.mkdir(parents=True,exist_ok=True)
+              with zipfile.ZipFile(RangeFile()) as z:
+                  for target in ('features.zip',):
+                      names=[i for i in z.infolist() if Path(i.filename).name==target]
+                      if len(names)!=1 or names[0].file_size>16_000_000:
+                          raise ValueError(('ambiguous archive member',target))
+                      (folder/target).write_bytes(z.read(names[0]))
+          import hashlib
+          import sys
+          import zipfile
+          folder=Path(sys.argv[2])
+          fetch_member(sys.argv[1],16222497343,folder)
+          data=(folder/'features.zip').read_bytes()
+          if hashlib.sha256(data).hexdigest()!='a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d':
+              raise ValueError('different signed physical meridian features')
+          with zipfile.ZipFile(folder/'features.zip') as z:
+              paths=[n for n in z.namelist() if Path(n).name=='energies.bin']
+              if len(paths)!=1:
+                  raise ValueError('ambiguous meridian energy member')
+              (folder/'energies.bin').write_bytes(z.read(paths[0]))
+          PY
+          profile=$(find "$RUNNER_TEMP/compact" -name compact-material-profile.npz)
+          test "$(sha256sum "$profile" | cut -d' ' -f1)" = 8b2038e5ddb1c13e0555be97cb52c16e16544af8ec045f9d269ea80472beecb3
+          python -u "$science/r633_material_grid_on_closed_fields.py" "$RUNNER_TEMP/material" "$profile" "$RUNNER_TEMP/out" "$science/r633-two-northern-cubic-radii.json"
+          src="$RUNNER_TEMP/out/bare-reference-force-and-signed-stress-sectors.json"
+          cp "$src" "$RUNNER_TEMP/material/bare/"
+          pin="$(sha256sum "$src" | cut -d' ' -f1)"
+          python -u "$science/r633_fitted_closed_port_responses.py" "$RUNNER_TEMP/material" "$RUNNER_TEMP/out/complete" --bare-sha "$pin"
+          sha256sum "$RUNNER_TEMP/out/complete/fitted-complete-five-physical-borders.json" "$RUNNER_TEMP/out/complete-material-stress-sums.npz"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measured-cubic-five-port-meridian-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7

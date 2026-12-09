@@ -78,7 +78,7 @@ def joint_energy(f,v,lo,hi,ar,nodes):
     return out
 
 
-def run(root,out,compact=None):
+def run(root,out,compact=None,grid_report=None):
     old=read_json(root/'prev','physical-closed-scalar-posterior.json',PREVIOUS)
     worn=read_json(root/'paid','all-principal-closed-responses.json',PAID)
     rb=read_json(root/'riesz','complete-weighted-material-riesz.json',RIESZ)
@@ -87,6 +87,10 @@ def run(root,out,compact=None):
     f,identity=whole_envelopes(root,nodes)
     h,reg,wm,W=regular_value(root,nodes)
     c,comp=coefficients(root,nodes,W,include_peak=True)
+    if grid_report is not None:
+        from r633_material_grid_on_closed_fields import grid_coefficients
+        comp=grid_coefficients(root,nodes,comp,grid_report)
+        all_stresses={}
     _,_,sh,ds=choices(nodes,c);et,ce,de=taper(nodes)
     # Use true uniform coefficient bounds on cells since joint_energy contains
     # time L2, while the alternative weak split uses cutoffs shared across cells.
@@ -180,6 +184,10 @@ def run(root,out,compact=None):
                     if side=='north' and (sum(inside)!=20 or nodes[3141]>compact["edges"][0] or nodes[3161]<compact["edges"][-1]):
                         raise ValueError('free-end Riesz block does not contain the true compact load')
                     squared=(bulk+rr)**2/w[s]
+                    if grid_report is not None:
+                        tag=f'{key}_{side}_{k}'
+                        all_stresses[tag+'_sums']=squared.astype(float)
+                        all_stresses[tag+'_energy']=en[:,:,k].astype(float)
                     near=np.sqrt(np.sum(squared[inside],axis=0))*UP+TINY
                     far=np.sqrt(np.sum(squared[~inside],axis=0))*UP+TINY
                     pulse=D(extra['ordinary'][k]) if side=='north' else D(0)
@@ -232,6 +240,11 @@ def run(root,out,compact=None):
     if compact is not None and compact.get("bareForce") is not None:
         body['bareForce']=compact['bareReceipt']
         p=out/'bare-reference-force-and-signed-stress-sectors.json'
+    if grid_report is not None:
+        payload=out/'complete-material-stress-sums.npz'
+        np.savez_compressed(payload,nodes=nodes,**all_stresses)
+        body['physicalGrid']=dict(source=hashlib.sha256(grid_report.read_bytes()).hexdigest(),
+            cellSums=hashlib.sha256(payload.read_bytes()).hexdigest())
     p.write_text(json.dumps(body,allow_nan=False,sort_keys=True)+'\n')
     print('SIGNED_COMBINED_RESPONSES',json.dumps(result,sort_keys=True),'PULLS',json.dumps(rules),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
 

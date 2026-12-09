@@ -63,7 +63,7 @@ def original_force(folder,nodes):
     return maxima,receipts,pulls
 
 
-def measure(root,profile,out):
+def measure(root,profile,out,grid_report=None):
     checkpoint=Path(__file__).with_name('r633-compact-stress-receipt.json')
     record=checkpoint.read_bytes()
     if hashlib.sha256(record).hexdigest()!=STRESSES or hashlib.sha256(profile.read_bytes()).hexdigest()!=PROFILE:
@@ -76,7 +76,7 @@ def measure(root,profile,out):
         price(root,out,dict(rows=previous['rows'],edges=f['edges'],bareForce=force,
               bareReceipt=dict(state=STATE,clock=CLOCK,shards=receipts,globalPeak=float(np.max(force)),
                                representativeCells={str(i):float(force[i]) for i in (1216,3035,3080,3142,3158,3159)}),
-              rules=previous['rules']+pulls))
+              rules=previous['rules']+pulls),grid_report=grid_report)
 
 
 if __name__=='__main__':

@@ -85,3 +85,57 @@ The common unweighted eigenvalue bounds on the full first patch are 4073.444 and
 At the previously isolated central elements the high/high comparison still has substantial contributions from both the signed center and its enclosure. On the controlling physical subpieces at 3035 the separate maxima of the center and radius are below (486.961,535.535) and (407.119,576.117). At 3080 they are below (385.574,413.929) and (534.998,372.125). The sums in the actual price use the two terms from the **same** time control. The low/high centers on those same two elements are already of order 2500–2800 in the reported operator-norm upper bounds.
 
 Run 48417714668, job 148710244608, pulled `c1858fc2aa9ceccca490738faa07ca50f6746913` at 22:13:11.596930 UTC on 9 December. It read the two original README blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Artifact 16340108456 has ZIP SHA-256 `676b31b5abca376c9bcab3f9532f44e6474e26c84ea3b6f4e887245cb66cb643`. The complete `coupled-material-returns.jsonl` has SHA-256 `cc8450f85c7f2ab62a5d10cdec47f53fffafc6a7cdc561ffe27f9a82c7ff467a`. [Complete measurement workflow](https://github.com/Rogerhu12/math-research-public/actions/runs/48417714668)
+
+
+## Signed combination of both exterior angular terms
+
+On the union \(\mathcal P\) of cells 3031–3039 and 3076–3084, define \(e_v=a(I-C_a)(R(v)/a)\) with the full weighted projection onto all 355 angular orders. For the original R628 response and original tests, the complete contribution from the two exterior angular terms of the Hessian identity satisfies
+\[
+ \left|2\langle e_h,\,\chi\alpha\widetilde U\nabla q\cdot\nabla h\rangle
+       -\langle e_q,\,\chi\alpha\widetilde U\nabla h\cdot\nabla h\rangle\right|
+ \le C_q\int_{\mathcal P}|\nabla h|^2,\qquad
+ (C_{q_1},C_{q_3})=(10170.382,10003.224).
+\]
+The radial cutoff obeys \(|\chi|\le1\). Both terms include their displayed signs and factors. The compact held displacement vanishes on these patches, where the total bare gradient norm is below \(7.104796\,10^{-10}\). The two absolute contributions are consequently below \(5.133819\,10^{-15}\) and \(5.049441\,10^{-15}\). The other projected and replacement sources, the other cells and the outer Taylor coefficient retain their own factors and charges. [Original complete gap and response](2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)
+
+Write \(P=P_{354}\), \(Q=I-P\). On each true time interval, multiply each degree-64 ratio approximant by the degree-32 weight \(a_0\), truncate the resulting **material numerator** to degree 32 in \(3\theta\), and contract the four resulting polynomials with the signed derivatives of the original \(q\) to form \(R_0\). Choose \(u\) by solving \(Pa_0Pu=PR_0\) in all 355 modes. The finite residual of this numerical choice is included. Then \(e_0=Q(R_0-a_0u)\) has support in 355–386. Multiplication by a degree-32 entry of \(\widetilde U_0\) gives support in 323–418. Two gradient modes in 227–354 have difference at most 127 and sum at least 454. Thus the second high/high center is exactly zero for both parities.
+
+Let \(p\) contract the unmultiplied four degree-64 ratio trials with the original derivatives of \(q\). The full error obeys \(e_q-e_0=\xi-a(PaP)^{-1}P\xi\), where
+\[
+ \xi=a(R(q)/a-p)+(a-a_0)(p-u)+(a_0p-R_0)+P(R_0-a_0u).
+\]
+For the last two finite known terms \(k\), write \(\|\xi-k\|_\infty\le b\). The true normalized angular norm gives
+\[
+ \|e_q-e_0\|_\infty\le
+ \sum_{j>354}|k_j|+5.86 b+
+ 5.86\,\frac{a_+-a_-}{2}\frac{\sqrt{709}}{a_-}(\|Pk\|_2+b).
+\]
+Indeed \(P(e_q-e_0)=0\), \(\|Q\|_{\infty\to\infty}<5.86\), and \(Q(ay)=Q((a-(a_++a_-)/2)y)\) for the finite \(y=(PaP)^{-1}P\xi\). The unknown ratio and weight errors use the actual uniform norm. Coefficient absolute sums apply to explicitly known finite trigonometric polynomials. The computation also takes the smaller direct uniform estimate, retains the original true force and \(\alpha\), and includes coefficient tails, time radii, the finite equation residual and arithmetic. [Original weighted test](2026-12-09-e68bc6c3-R633-the-weighted-angular-returns-of-the-two-material-tests.md)
+
+The 709-coordinate physical cosine/sine gradient matrix has signed blocks \(-S_{LL}\), \(A_{HL}-S_{HL}\), and \(A_{HH}+A_{HH}^{\mathsf T}\). Here \(A\) is the first center and \(S\) the second. The norm of this symmetric center, its matrix residual and separate model radii are evaluated at each common time control. The program also evaluates a two-block quadratic upper bound and takes the smaller of the complete new and previously certified separate prices on each interval. The maximum of these local prices on each cell, rounded outward to three decimals, follows.
+
+| Cell | \(q_1\) | \(q_3\) | Cell | \(q_1\) | \(q_3\) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 3031 | 9275.390 | 8090.954 | 3076 | 6695.059 | 6115.795 |
+| 3032 | 9378.498 | 9080.600 | 3077 | 6706.779 | 6089.046 |
+| 3033 | 10170.382 | 10003.224 | 3078 | 6615.843 | 6044.734 |
+| 3034 | 6730.261 | 6477.754 | 3079 | 6469.181 | 5995.752 |
+| 3035 | 6753.525 | 6751.594 | 3080 | 6332.672 | 5967.812 |
+| 3036 | 6591.134 | 6926.735 | 3081 | 6231.402 | 5940.502 |
+| 3037 | 6920.195 | 7499.143 | 3082 | 6360.299 | 5995.263 |
+| 3038 | 5322.593 | 5928.890 | 3083 | 6286.196 | 5904.450 |
+| 3039 | 5107.034 | 5612.343 | 3084 | 6385.793 | 5987.458 |
+
+The comparison improves the separate bound on 142 of 251 intervals for \(q_1\) and 144 for \(q_3\). Both worst complete prices occur in 3033 on the interval from 6.120384615384616 to 6.1207692307692305. Across all intervals the full signed center norms are below 2959.503 and 2884.913. The largest second-term model charges in the new trial are bounded above by 68242.289 and 66519.183, before the comparison with the separate complete bound. The separate full maxima are below 10170.802 and 10003.640. This measurement leaves the nonlinear contraction question open.
+
+The successful run 48432630153 covers 251 original time intervals and seven common Bernstein controls per test on each interval. Artifact 16348530753 has ZIP SHA-256 **3fafeb3c180a5e953ef5e4c82d56dd86d83dfc3bf735945b329a7065d50eb293**. Its sorted 18-line member joint-exterior-material-returns.jsonl has SHA-256 **0be9871862cc10b26e3ba404c1313220d143eaf83309f149cfc0d1607f1f819e**. All seven jobs below read the original README blobs b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 after their actual pulls on 2026-12-09. [Source](r508_physical_material_integral/r633_joint_exterior_material_returns.py) · [Measured run](https://github.com/Rogerhu12/math-research-public/actions/runs/48432630153)
+
+| Part | Job | Actual pull UTC | HEAD | JSONL member SHA-256 |
+| --- | ---: | --- | --- | --- |
+| 0 | 148763027900 | 23:40:14.061558 | 9f291ba6aeab57796ece930d5bae0c27f23e87cd | 6a29493329c9d891abc95fd7937631b6a8041497794d09f0b1ca87b1ce7e177c |
+| 1 | 148763028054 | 23:40:14.192662 | 9f291ba6aeab57796ece930d5bae0c27f23e87cd | 656402f5d10c96a98eba154482cb28191b13956c078d3ea736ac3207e8706035 |
+| 2 | 148763028046 | 23:40:14.027720 | 9f291ba6aeab57796ece930d5bae0c27f23e87cd | efa43d38d69a44cc154a15aa2e0b90ecceba086881a8eaf3bd797d8338439a31 |
+| 3 | 148763028050 | 23:41:10.461184 | 8d1080ddf1327b9f572004bd04e18b8579b6b4cb | 7368dddd022523b095d40583090856c3d5a10d5b7a47a496d558193cbefe7fb9 |
+| 4 | 148763027880 | 23:41:39.765628 | 9500da2f3e1c4f9f21e7d64ffecf4f45f838ef50 | 12edbc164cd332ea7d59f7dc342b27c7028d771d28311e6cd860ee5f2a54dc07 |
+| 5 | 148763027547 | 23:42:28.959812 | 2256d727a6ed5704e82411f81e87c380e545bb79 | d2a8ad587000c6cf605b76a3447a4bdfc6e6192a1e951bd94fc85bc37e67eb86 |
+| join | 148765294377 | 23:44:24.242898 | 280d4f4eeffea9eb9f943f18b7d6c22eedbed0c4 | 0be9871862cc10b26e3ba404c1313220d143eaf83309f149cfc0d1607f1f819e |
