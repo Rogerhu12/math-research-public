@@ -124,7 +124,7 @@ def shape_ratio(m, M, B, C, half):
     return Box(max(1/sq(M/m).hi,low.lo).next_minus(), min(sq(M/m).hi,high.hi))
 
 
-def side_price(rows, side, far):
+def side_price(rows, side, far, observe=None):
     # Distances use the exact binary64 reference center; the R612 root
     # displacement from it is strictly smaller than 3e-12 on both sides.
     sign = 1 if side == 0 else -1
@@ -179,6 +179,8 @@ def side_price(rows, side, far):
             rterm=coeff*(1-ratio)
             # ell/z = D/r <= 1/.8139352; 1/r <=1.370091.
             v=z*(p0+rterm)*Box('.8139352','1.370091')-z*Box(0,(box('1.230')*rad).hi)
+            if observe is not None:
+                observe(As, z, dt, v)
             b=dt*v.mag()
             base+=b; weighted+=b/z.sqrt()
             plus+=dt*max(D(0),v.hi); minus+=dt*max(D(0),-v.lo)
