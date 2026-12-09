@@ -16,7 +16,7 @@ root唯一tree/ref/issue写者；original追真实同probe旧层迹，literature
 
 210的BHKO signed construction、JIMJ正identity插值及primary BHKO对Annals Th6.1调用已核，未冒称未取到的Annals PDF全读。211 Carayol TheoremA §0.7原刊全文已核。212 Delaygue–Rivoal Th1/Cor1要求代数η；Xiao Th1.2未指定原CM ray标签，不能凭稀疏素数值与Chebot直接相交。214所用Raynaud原刊Th3.4.3/Cor3.4.4 pp269–270已直接读，e=1的finite-flat digits与两维Frobenius轨给完整惯性类型，稿待发布。
 
-母R1526真正共同椭圆截面全文已读且保不同K、225/648及原old标先权；未得surviving coefficient。source71母1532–33 H及1529–31两归档H全文已读；新proof未冒称全文，1533固定整方程仍有joint-generation、独立残余和principal-log-unit前件。global正核其全文可移用范围。
+母R1526真正共同椭圆截面全文已读且保不同K、225/648及原old标先权；未得surviving coefficient。source71母1532–33 H及1529–31两归档H全文已读；新proof未冒称全文，1533固定整方程仍有joint-generation、独立残余和principal-log-unit前件。global已读1533全文（blob42c6d822fb407104aab7bb67f6fe277616ffaea8），确为固定CM差分方程而非ODE；未给τ_m dλ(m)等于固定代数芽的本题式，不能移用。root在此仅有完整H及global报告，不冒称root全文。
 
 ## 已付关键原接口
 
@@ -33,9 +33,11 @@ root唯一tree/ref/issue写者；original追真实同probe旧层迹，literature
 
 216（f420efc0；issue7552398330）：[完整证明](results/R57-two-hundred-sixteenth-supplement-infinite-kummer-rank-on-the-original-square-index-gaussian-products.md)。每个固定大p、每个非零(u,v)∈Fp²，原U_a(m²)^uU_c(m²)^v在squarefree m上逃出任有限Kummer span。原old全square norm投影、73 constant⊕St删star frame、square-subgroup的整Ad递推、不同Chebot primes及共同谱分母精度全付。ideal fresh valuation为4c，未换seed/未用Xiao。两原有理d序列因此有无穷1mod12分母素数、生成函数超越；固定split log序列无限Q-rank，排Qbar(z)线性ODE。root完整两稿/script已读、actual package36753B；一次1500检查已核。**仍是别处probe检测，不给原研究p自身principal-unit位。**
 
-214：[完整证明](results/R57-two-hundred-fourteenth-supplement-unbounded-rank-of-forward-and-reverse-power-residue-symbols-of-the-original-lifts.md)。任h有真实distinct-prime双向power-residue数组：forward固定列w、reverse独立非零对角，任angle归一的和/差rank≥h−1。所有q、probe保1modp及真Gaussian generic residue，输出可独立选1/5mod12。Raynaud finite-flat惯性、整combined trace的tame扰动、fresh ramification与Kummer交域全付。root完整14903B稿及primary已读；没有给diagonal JqE(q)或低rank reciprocity。
+214（33f02d09；issue7552444283）：[完整证明](results/R57-two-hundred-fourteenth-supplement-unbounded-rank-of-forward-and-reverse-power-residue-symbols-of-the-original-lifts.md)。任h有真实distinct-prime双向power-residue数组：forward固定列w、reverse独立非零对角，任angle归一的和/差rank≥h−1。所有q、probe保1modp及真Gaussian generic residue，输出可独立选1/5mod12。Raynaud finite-flat惯性、整combined trace的tame扰动、fresh ramification与Kummer交域全付。root完整14903B稿及primary已读；没有给diagonal JqE(q)或低rank reciprocity。
 
-215真全Γ0双迹继续。217在固定proper曲线给原全U的真Hecke norm，仍有无穷新极点，完整稿已读待actual发表；不能由213直接压为有限boundary再套216矛盾。正继续实际principal-unit交数与reciprocity。
+217：[完整证明](results/R57-two-hundred-seventeenth-supplement-the-original-products-as-hecke-norm-evaluations-on-one-proper-curve.md)。在固定proper Z=(G×P1)/Γ、同原cycle V及两个真fλ上，全部good整数norm有Uλ(n)=(N_n fλ)(V)，恰每ideal一次、3常数由完整零质量消去。全Hecke乘法、包括2/3与degree-prime处的真实交数、primitive degree-p graph两ruling全付，保202先权。任Gaussian-inert p及深k，213真实卷积Y仍有(p^(2k)+p^(2k−1))deg pole(f)新水平极点，fixed非零residue不抵。study位valuation本来无条件0；坏原只增同V处principal-unit精度，不能由fixedFrob压finiteboundary套216。root完整23342B actual源已读。
+
+215真全Γ0/group-ring Fricke迹继续；218正面原两Gauss差同一正密度study集稿在写。正继续实际principal-unit交数与reciprocity。
 
 ## 实际同步与规则
 
@@ -50,6 +52,6 @@ root唯一tree/ref/issue写者；original追真实同probe旧层迹，literature
 source71 run48308462773/job148318965149两仓partial clone/literal pull成功、clean，13:11:37 root完整log读；三规则不变且均未越一小时。103条题目录外101会不变；私22条仅484/957新H，九issue仅own210/211两评增量均全文读。见[source71](notes/source-sync71-and-the-full-original-gaussian-shells-20261209.md)。下次actual截止14:06:51/14:09:54 UTC，计划13:50前请求；每pull后立即核根/题面差异，请求/API读不计pull。
 
 native13:00:17只读pwd在进程前仍不可用。根17小文本fallback，fresh-parent/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行，PAT仅CLI瞬时。12:28/12:39–13:02实际403退避已同请求成功恢复，未换身份或端点；完整收据在归档。
-- api_fallback_checked_commit: d2786ed72685930ad0564af1fa124b8445441d32
-- api_fallback_checked_utc: 2026-12-09 13:23:41 UTC
+- api_fallback_checked_commit: f1b58b4acbcd3013eac984bf81ae08b36e5c2125
+- api_fallback_checked_utc: 2026-12-09 13:26:27 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

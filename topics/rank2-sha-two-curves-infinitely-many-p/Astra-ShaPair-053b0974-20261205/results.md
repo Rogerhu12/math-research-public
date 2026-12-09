@@ -12,3 +12,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.214：两原提升的正反power-residue矩阵无界秩
 
 [完整证明](results/R57-two-hundred-fourteenth-supplement-unbounded-rank-of-forward-and-reverse-power-residue-symbols-of-the-original-lifts.md)。任固定大研究p、任h，选择h个真实probe与h个disjoint正密度输出类，forward读数固定列w、reverse读数为任指定坐标；任angle归一的和/差rank≥h−1。保全部prime同余、Gaussian generic条件、原3处norm sign及study两型。fresh ramification使完整forward Galois场与Kummer场在Kζp上线性不交。root完整定本及Raynaud原刊finite-flat惯性已读；原finite trace整而非逐谱整的精度保持。结论限不同prime的交叉读数，不得转成原diagonal JqE(q)或套R209得到新NV。
+
+
+## R57.217：同一proper曲线的真Hecke乘法、原标点交数与principal-unit问题
+
+[完整证明](results/R57-two-hundred-seventeenth-supplement-the-original-products-as-hecke-norm-evaluations-on-one-proper-curve.md)。保202三标fixed-function先权，明确构造固定proper Z、单一原V及两个fλ，在全部good整数norm给Uλ(n)=(N_n fλ)(V)，每ideal一次且常数完整。给全Hecke乘法、所有finite places的primitive-coordinate交数及degree-prime graph的两ruling。原213卷积在每个Gaussian-inert p深层仍有精确数量新水平极点与固定非零residue，因此源函数/deRham/Kummer类不落固定finiteboundary。其study位valuation本来无条件0，坏原条件仅给同V处额外principal-unit精度。root完整原稿/actual blob已核；未由新分母或源独立性推原无穷p非消失。

@@ -1,0 +1,151 @@
+# The two original norm-shell products as evaluations of Hecke norms on a fixed proper curve
+
+Put \(K=\mathbf Q(i)\), \(L=K(\sqrt{-3})\), \(S=\{2,3,73,137\}\), \(\mathcal D=K+Kj\), \(jz=\bar z j,\ j^2=-3\), and use the maximal class-number-one order \(\mathcal O=\mathbf Z[\omega]+i\mathbf Z[\omega]\), \(\omega=(-1+j)/2\). For \(x=X+Yj\) write \(N x=X\bar X+3Y\bar Y\) and use the fixed splitting
+\[
+ A(x)=\begin{pmatrix}X&-3Y\\\bar Y&\bar X\end{pmatrix},\qquad
+ Q(x)=X^2+3Y^2 .
+\]
+A matrix acts on points by its usual fractional linear transformation, in the coordinate \(z=z_1/z_2\). Write \(x^\#\) for its reduced conjugate, so \(x^\#=Nx\,x^{-1}\). The two target rows use the original \(e=\lambda\theta\), \(\lambda=\chi_{137}\circ N_{K/\mathbf Q},\chi_{73}\circ N_{K/\mathbf Q}\), \(\theta=\delta_{-3}^{-1}\). Keep the actual single integral rational vector \(v=v_0+R(e_3)T_{137}v_0+T_{73}v_0\) of R199 (4) for \(E':y^2=x^3+3x\), and the complete finite list \(H\) of its old projective torus unit labels, before dividing by any global Gaussian units. For \(n\) prime to \(S\), write
+\[
+ F_\lambda(x)=\operatorname{Im}\sum_{b\in H}e(b)v\big((x_\ell^{-1}b_\ell)_{\ell\in S},1^S\big),\qquad
+ U_\lambda(n)=\prod_{x\mathcal O:\,Nx=n}
+                      \left(Q(x)/\overline{Q(x)}\right)^{F_\lambda(x)}.
+\]
+Every integral right ideal, including an imprimitive ideal of this norm, occurs once. R212 gives \(\sum_{x\mathcal O:Nx=n}F_\lambda(x)=0\): the full spherical \(T_n\) carries the unmarked toric mass to \(a_n(E')\) times that mass, and both original masses vanish. The pointwise factors, the zero weights and this precise mass convention will all be used below.
+
+There is a fixed smooth proper curve \(Z\) over \(K\), a single fixed integral zero-cycle \(\mathcal V\) over \(K\), two fixed rational functions \(f_\lambda\in K(Z)^\times\) and actual finite Hecke correspondences on the same \(Z\), for which
+\[
+                    U_\lambda(n)=(\mathcal N_n f_\lambda)(\mathcal V)
+                    \qquad ((n,S)=1).                                  \tag{1}
+\]
+Here \(K(Z)\) denotes the product of the function fields of the finitely many components. The operation \(\mathcal N_n\) pulls a function back along one projection and takes its field norm along the other. Thus (1) preserves constants, including the normalization before evaluation. It holds in characteristic zero and at all norms, independently of the choice or splitting type of a study prime. R199 supplies the precise auxiliary-prime square; R210, R212 and R213 supply the ordinary and supersingular tests on these numbers. This construction puts all their evaluations on one proper algebraic curve. We also compute the horizontal residues of the actual R213 Frobenius combination and its local intersection numbers, including at the primes of its correspondence degree.
+
+**1. The finite old level and the two functions.** Take the product of the projective local unit groups \(\mathcal O_\ell^\times/\mathbf Z_\ell^\times\) for \(\ell\in S\). Divide by a sufficiently deep fixed open normal subgroup \(J\); call the resulting finite group \(G\). We impose the following elementary conditions when shrinking \(J\). The function \(g\mapsto v(g,1^S)\) is defined on \(G\), the old torus characters under consideration factor through the reduction of their unit groups, and the projective global units
+\[
+                       \Gamma=\mathcal O^\times/\{\pm1\}
+\]
+inject into \(G\). Moreover any \(\gamma\in\Gamma\) lying in the reduction of the compact Gaussian unit torus belongs to \(\{1,i\}\) in \(\Gamma\). To arrange the latter, for each global unit outside \(K\) its image at an old place is outside the closed projective \(K\)-torus; a sufficiently small principal kernel separates all of this finite set from its compact unit subgroup. The inverse images of central scalars cause no problem since the center belongs to that torus. The remaining conditions follow from smoothness, finite order, and the finiteness of \(\Gamma\). The projective group has order six. Choose representatives of the actual list \(H\) in the old unit group and use their reductions in \(G\), with the same multiplicity and the same values \(e(b)\). This allows a finer \(G\) without replacing \(H\) by a normalized average or introducing a level index. The choices give the same original \(F_\lambda\). In subsequent formulas \(v(g)\) means \(v(g,1^S)\). It is invariant under left multiplication by \(\Gamma\), by rational translation and spherical invariance away from \(S\).
+
+Form
+\[
+             Z=(G\times\mathbf P^1_K)/\Gamma,\qquad
+             \gamma(g,z)=(\gamma g,A(\gamma)z).
+\]
+The action on \(G\) is free. Choosing representatives of \(\Gamma\backslash G\) identifies \(Z\) with a finite disjoint union of projective lines over \(K\); its definition is independent of these representatives. Let \(\beta_\pm=\pm\sqrt{-3}\). They are the two eigenpoints of \(A(j)\). The global units generated by \(\omega\) and \(i\) preserve the unordered pair: \(\omega\) fixes each point and \(i\) interchanges them. The same pair is stable under \(\operatorname{Gal}(L/K)\). Consequently
+\[
+        \mathcal V=\sum_{g\in\Gamma\backslash G}v(g)
+                        \big([g,\beta_+]+[g,\beta_-]\big)
+\]
+is an integral zero-cycle over \(K\), independent of the choice of \(g\) in each orbit. It may have nonzero degree on individual components. A function on it is evaluated as the product of its values raised to the signed multiplicities. This is why a rational function with its actual scalar is retained throughout.
+
+Let \(l(z)=z\) with divisor \([0]-[\infty]\). Define
+\[
+       f_\lambda([g,z])=
+              \prod_{b\in H}\ \prod_{\substack{\delta\in\Gamma\\g=\delta b\ \mathrm{in}\ G}}
+                        l(A(\delta^{-1})z)^{\,\operatorname{Im}e(b)}.     \tag{2}
+\]
+This descends to \(Z\) by direct reindexing, is defined over \(K\), and is \(1\) on an empty product component. Only the two prescribed old characters distinguish these functions. On a component represented by a torus label \(b\), any second label on that component differs from \(b\) projectively by a Gaussian global unit. Such units act by \(z\mapsto z\) or \(z\mapsto-z\). The values \(e\) on the two labels are identical: the global finite Hecke character \(e\) is trivial on a diagonal Gaussian unit, all its good factors are unramified, and its finite-order infinite factor is trivial. Thus the nonconstant instances on this component are signed monomials in \(z\), with nonzero exponent of absolute value equal to the number of terms with this sign. Some such component exists for each row because \(H\) is the full old compact list and the character at 3 has a primitive quartic value. This argument retains the finite signs in (2); their cancellation after evaluation is not assumed in defining the functions.
+
+**2. The correspondence, its multiplication and the evaluation.** Let \(S_n^\circ=\{x\in\mathcal O:Nx=n\}/\{\pm1\}\). It has commuting free left and right \(\Gamma\)-actions. Its right \(\Gamma\)-orbits parametrize the integral right ideals of norm \(n\). Every representative acts on \(G\) by its projective old reduction since \(n\) is prime to \(S\). Define
+\[
+ Z_n=\big(G\times\mathbf P^1_K\times(S_n^\circ/\Gamma)\big)/\Gamma,
+ \quad \gamma(g,z,x\Gamma)=(\gamma g,A(\gamma)z,\gamma x\Gamma).
+\]
+The two projections are \(p_1([g,z,x])=[g,z]\) and \(p_2([g,z,x])=[x^{-1}g,A(x^{-1})z]\). Both are finite étale: on each line in any component charts they are fractional linear isomorphisms to a component line; alternatively \(x^\#\) exchanges the projections. The norm in (1) is
+\[
+          \mathcal N_n f([g,z])
+             =\prod_{x\in S_n^\circ/\Gamma} f([x^{-1}g,A(x^{-1})z]).   \tag{3}
+\]
+Every factor is invariant under changing the generator of its own right ideal. A change of the source representative permutes the ideals. The Hecke relation is literal in this multiplicative group:
+\[
+       \mathcal N_m\mathcal N_n f
+                =\prod_{d\mid(m,n)}(\mathcal N_{mn/d^2}f)^d.           \tag{4}
+\]
+At coprime norms the local lattice choices factor uniquely. For one prime \(q\notin S\) the chains of an index-\(q\) and a subsequent index-\(q^r\) lattice are counted according to their last lattice \(D\). If \(D\not\subset q\mathbf Z_q^2\), there is just one possible first lattice. If \(D\subset q\mathbf Z_q^2\), all \(q+1\) first lattices work, and \(D/q\) is a lattice of index \(q^{r-1}\). Central \(q\) acts trivially on both \(G\) and \(\mathbf P^1\). This proves the adjacent spherical recurrence, including its extra \(q\) copies, and multiplication of these recurrences gives (4). It applies to every Hecke norm appearing in R213.
+
+To verify (1) expand (2) and (3). For each generator \(y=X+Yj\) a direct calculation gives
+\[
+       l(A(y)\beta_+)\,l(A(y)\beta_-)
+                =\frac{9Y^2+3X^2}{\bar X^2+3\bar Y^2}
+                =3\,Q(y)/\overline{Q(y)}.                             \tag{5}
+\]
+No numerator or denominator of either evaluation at an individual end is zero in characteristic zero: an element of \(\mathrm{PGL}_2(K)\) cannot send an element of \(\mathbf P^1(L)\setminus\mathbf P^1(K)\) to \(0\) or \(\infty\).
+
+Here is the complete orbit count. A term after pairing both signs is indexed by \(g\) modulo left \(\Gamma\), \(x\) modulo right \(\Gamma\), \(b\in H\), and \(\delta\in\Gamma\) with \(x^{-1}g=\delta b\). Equivalently, lift \(g,x\) to \(G,S_n^\circ\) and take the quotient of these tuples by the free actions
+\[
+  (g,x,\delta)\mapsto(\epsilon g,\epsilon x,\delta),\qquad
+  (g,x,\delta)\mapsto(g,x\gamma,\gamma^{-1}\delta).
+\]
+The first action permutes the two input signs together through \(A(\epsilon)\); the second leaves each evaluation unchanged. Set \(y=(x\delta)^\#\). The second action fixes \(y\), the first takes \(y\) to \(y\epsilon^{-1}\); moreover \(g=x\delta b=n y^{-1}b\) gives \(v(g)=v(y^{-1}b)\). For each \(b,y\Gamma\) there is exactly one such double orbit: set \(\delta=1,\ x=y^\#,\ g=xb\), and the two actions account for all representatives. Both old residues and both fractional linear arguments in the exponents are therefore those in (5). The resulting exponent for each \(y\mathcal O\) is precisely \(F_\lambda(y)\). The factor \(3^{\sum F_\lambda(y)}\) is one by the complete zero-mass computation above. This proves (1) with no twelfth power, no unresolved root of unity and no horizontal omission in the evaluated characteristic-zero product.
+
+**3. The intersection at each finite place.** Let \(\mathfrak L\) be any finite place of \(L\) above \(\mathfrak l\) of \(K\), with ramification index \(e_{\mathfrak L/\mathfrak l}\); use integer-valued valuations. For \(P=[u:v]\in\mathbf P^1(L)\) away from \(0,\infty\), put
+\[
+  I_{\mathfrak L}(P,0)=v_{\mathfrak L}(u)-\min(v_{\mathfrak L}(u),v_{\mathfrak L}(v)),\quad
+  I_{\mathfrak L}(P,\infty)=v_{\mathfrak L}(v)-\min(v_{\mathfrak L}(u),v_{\mathfrak L}(v)).
+\]
+These are precisely the local intersection multiplicities of the closures of the two sections on the fixed model \(\mathbf P^1_{\mathcal O_{L,\mathfrak L}}\). Indeed, after primitive scaling of the two coordinates, the determinants against \([0:1]\) and \([1:0]\) have those orders. This computation also gives the orders when the original matrix has nonunit determinant or denominators. Write \(P_\pm(x)=A(x)\beta_\pm\). Then
+\[
+ e_{\mathfrak L/\mathfrak l}\,v_{\mathfrak l}U_\lambda(n)
+  =\sum_{x\mathcal O:\,Nx=n} F_\lambda(x)
+       \sum_{\pm}\big(I_{\mathfrak L}(P_\pm(x),0)
+                      - I_{\mathfrak L}(P_\pm(x),\infty)\big).           \tag{6}
+\]
+This is the pairing of the same Hecke orbit and the two Gaussian marks. Each \(I\) is explicitly computed from the homogeneous pair
+\[
+       (X\beta_\pm-3Y,\ \bar Y\beta_\pm+\bar X).
+\]
+Equation (5) subtracts \(v_{\mathfrak L}(3)\sum F_\lambda(x)=0\) in (6). In particular at \(3\) one may have intersecting reductions among the individual marks; at \(2\) the half-integral presentation of \(X,Y\) may also matter. The minimum in both local intersection numbers and the full constant computation account for these places. At a prime dividing the correspondence degree \(n\), the specialization of a fractional linear map need not be an automorphism of the special fiber. The formula uses the closure of its characteristic-zero image section with primitive coordinates and works there without requiring étaleness of an integral model of \(Z_n\). At any good place away from \(nS\) the matrices in these charts have determinant a unit and the correspondence extends directly through these models. At old places the range of \(n\) in (1)–(6) remains the coprime range.
+
+For example at \(\ell\equiv1\bmod12\), \(\ell\nmid nS\), choose \(\mathfrak L\); all the displayed ends are split local points. Each \(I(P,0)\) equals \(\sum_{s\ge1}{\bf1}_{P=0\pmod{\mathfrak L^s}}\) in projective integral coordinates and likewise for \(\infty\). Thus (6) is an exact difference of two finite sums of coincidences at the successive integral levels, counted with the original \(F_\lambda\). Finiteness for an individual shell follows from the disjoint generic points, and no uniform truncation of \(s\) over \(n\) is implicit. One can bound the individual depths away from \(2,3\) by \(O(\log(2n)/\log\ell)\): for example \(2(X\beta_\pm-3Y)\) and \(2(\bar Y\beta_\pm+\bar X)\) are nonzero algebraic integers of degree at most four with each archimedean absolute value \(O(\sqrt n)\), using \(NX+3NY=n\). Their nonzero absolute norms are \(O(n^2)\). This also shows explicitly why a bounded analytic value of the final Gaussian number at infinity does not bound all its finite denominator supports.
+
+There is a compatible special-fiber calculation over a good study place \(p\) for the degree-\(p\) branches. The closure of the graph of a primitive matrix \(A(x)\), \(Nx=p\), in \(\mathbf P^1\times\mathbf P^1\) is cut out by \(Y\wedge A(x) X=0\), where \(X,Y\) are respectively source and target homogeneous coordinates. On reducing at the study place the matrix has rank one. Indeed its entries are integral and its determinant has valuation one, at both splitting types of the unramified good prime. The equation factors into the two distinct ruling equations given by \(X=\ker\overline{A(x)}\) and \(Y=\operatorname{im}\overline{A(x)}\), each with multiplicity one. The primitive bilinear equation gives the entire flat closure (it has no vertical factor over the discrete valuation ring). The corresponding statement for the model using \(x^{-1}\) follows using \(x^\#\). Finite old chart changes at a good prime preserve this calculation. It explains why a comparison with a Frobenius polynomial on values in (1) cannot be justified simply by asserting that this special fiber consists of graphs of Frobenius and its inverse: here the two projections on these components have a constant coordinate.
+
+**4. New poles on every primitive inert sphere.** For either original row let \(D_\lambda\) be the total degree of the pole divisor of the fixed \(f_\lambda\) on the disjoint union \(Z_{\bar K}\). It is positive by §1. Fix a good rational prime \(p\) inert in \(K\). For \(r\ge1\), the primitive sphere of norm \(p^r\) consists of the right ideals with \(x\notin p\mathcal O\). Its size is \(p^r+p^{r-1}\), by the primitive projective-line parametrization at \(p\). For the product in (3) restricted to this sphere, its pole divisor has total degree exactly
+\[
+                         (p^r+p^{r-1})D_\lambda .                     \tag{7}
+\]
+Its support and its zero support together are disjoint from the supports, of either sign, contributed by all the lower spheres of the same parity. For different good inert primes the positive-depth primitive supports at even exponents are also disjoint. These assertions are in the generic fiber, before specialization at the cycle.
+
+To prove them, work on a component represented by \(g\). All possible supports have the form \(A(x\delta)0\) or \(A(x\delta)\infty\) with \(x^{-1}g=\delta b\). If two such points have the same type, their quotient element \(u=(x'\delta')^{-1}(x\delta)\) fixes \(0\) or \(\infty\), so \(u\in K^\times\). This follows at once from the two conjugate off-diagonal entries of \(A(u)\). For equal norms \(p^r\), \(Nu=1\). It is an integral unit at every prime away from \(p\), since \(x,x'\) are units there and \(\mathcal O\cap K=\mathbf Z[i]\); and also at \(p\), since \(K_p\) is a field and its norm has valuation zero. Therefore \(u\) is a Gaussian global unit and \(x\mathcal O=x'\mathcal O\). If instead the comparison interchanges \(0,\infty\), \(u\in K^\times j\), whose reduced norm belongs to \(3N_{K/\mathbf Q}(K^\times)\). This cannot have valuation zero at \(3\), an inert prime in \(K\), whereas the quotient of the two sphere norms has valuation zero there. For an individual right ideal on a fixed output component (2) gives one signed monomial in a single transformed coordinate, with no opposite signs at the same point. Thus distinct ideals cause no cancellation. Both projections of the primitive correspondence have degree \(p^r+p^{r-1}\); for the second this follows also because \(x\leftrightarrow x^\#\) preserves primitivity. Pulling back the pole divisor and then pushing forward along those projections proves the exact degree (7).
+
+For a lower norm \(p^{r-2j}\), \(j>0\), the same-type element \(u\) must be \(p^j\) times a Gaussian unit, by its norm and integrality away from \(p\). This would make the larger-norm generator divisible by \(p\), contrary to primitivity. The opposite-type comparison is excluded as before by its valuation at \(3\). A central factor in any imprimitive ideal does not change its projective action, so this also treats all lower ideals of those norms. For two different inert primes \(p,p'\) and positive even exponents \(2k,2k'\), the same-type quotient must be \(p^k/(p')^{k'}\) times a Gaussian unit. Since the generator of norm \((p')^{2k'}\) is a unit at \(p\), the generator of norm \(p^{2k}\) would again be imprimitive there. The argument works in the same finite components with the same labels.
+
+It follows that the Hecke orbit of these actual rational functions cannot be carried by one generalized Jacobian with a fixed finite geometric boundary via its logarithmic functions. More precisely, for each primitive pole at the largest depth the residue of \(d\log\mathcal N_{p^r}f_\lambda\) equals the negative of the corresponding positive multiplicity in \(f_\lambda\), and zero residues occur from all lower even shifts. The possible absolute values of these positive multiplicities belong to one fixed finite set. For fixed \(p\) the differentials at unbounded even depths therefore give infinitely many independent classes in the direct limit of \(H^1_{\rm dR}\) over opens obtained by removing finite sets from \(Z_{\bar K}\). In any proposed finite relation take a pole first appearing at the largest depth with nonzero coefficient. The residue of an exact differential is zero, whereas the residue of this relation there is nonzero. The same independence test in the function-field Kummer group uses the order of vanishing modulo a prime greater than all these fixed multiplicities, in the product of the component function fields. This concerns the functions themselves; evaluation at a fixed zero-cycle need not be injective on this group.
+
+**5. The all-prime Frobenius test on this curve.** Use exactly \(\mathscr P_p(Z)=\sum_{j=0}^b c_{p,j}Z^j\) of R213 (7), \(b=d_0+5,\ c=2d_0+10\). In particular \(c_{p,0}=1\). For clarity its factors are
+\[
+ (1-Z^{\operatorname{ord}g_p})^{d_0/\operatorname{ord}g_p}
+ (1-\chi_{-3}(p)Z)(1-\chi_{12}(p)Z)(1-Z)
+ \left(1-p^2[a_p(E')^2-(1+\chi_{-4}(p))p]Z+\chi_{-4}(p)p^6 Z^2\right);
+\]
+\(g_p\) is Frobenius of the fixed Eisenstein ring class extension of R213 over \(\mathbf Q\), of degree \(d_0\). The arithmetic Frobenius eigenvalues in the last quadratic factor are those of the induction of the squared CM character of \(E'\), multiplied by \(p^2\). Define an actual rational function on \(Z\) by
+\[
+              Y_{\lambda,p,k}=
+                     \prod_{j=0}^{b}
+                      (\mathcal N_{p^{2k-2j}} f_\lambda)^{c_{p,j}}
+                     \qquad(2k>c+4).
+\]
+For all sufficiently large \(p\), for the same study completion as R213 and all \(n\) prime to \(pS\), (1), (4) and R213 (8) give the original implication
+\[
+ \#\Sha(E_{d_\lambda}/\mathbf Q)[p^\infty]=\infty
+       \quad\Longrightarrow\quad
+      (\mathcal N_n Y_{\lambda,p,k})(\mathcal V)
+                  \in1+p^{2k-c}\mathcal O_{K_\mathfrak p}.             \tag{8}
+\]
+At \(n=1\), (8) for every sufficiently large \(k\) is equivalent to vanishing of the same original ordinary or signed first derivative, by the converse in R213. This statement uses the function with the full constant specified by (2), not a representative of its divisor up to scalar.
+
+There are two distinct consequences about the geometry of (8). First, at every good inert study prime and for every such \(k\), the contribution to the horizontal pole divisor of \(Y_{\lambda,p,k}\) already from the outer primitive sphere has exact degree \((p^{2k}+p^{2k-1})D_\lambda\). Its residues are those of the fixed original \(f_\lambda\), because its coefficient in \(Y\) is exactly one. Every factor assigned to a lower sphere has disjoint horizontal support there. Consequently even these actual Frobenius combinations retain infinitely many independent de Rham classes and, in each sufficiently large residue-characteristic Kummer group of the function fields, infinitely many independent Kummer classes. This holds at fixed inert \(p\), independently of its usual group and of whether (8) holds at the marked cycle. In particular the characteristic polynomial is not an annihilator of the actual horizontal functions up to a single fixed boundary or up to powers in the source function fields.
+
+Second, the valuations at the study place on the left of (8) vanish at these depths even before the usual-group assumption, including at split primes where individual factors may have poles. Indeed R213 §4 factors that expression in shifts into \(B_p(V^2)(1-\sigma_pV^2)D_p(V)R_p(V^2)C\). If \(p\) splits in the Eisenstein input field, the first factor \(1-V^{2d_p}\) of \(R_p(V^2)\) forms the unit \(C_r/C_{r-2d_p}\) by R213 (3); all the shifts in the indicated range retain that unit property. If \(p\) is inert in the input field, the \(C_r\) are already units by R212 (3). This applies to the same arbitrary \(n\) away from \(pS\). Hence the extra information in (8) is the order of a principal unit. Formula (6), while exact at every prime, by itself concerns the valuation. A new denominator prime in a different square-shell evaluation is consistent with these zero study-place valuations of the combined evaluations. The passage from a scalar congruence at \(\mathcal V\) to a bound on the horizontal residues is specifically ruled out by (7); this does not rule out additional arithmetic constraints on the evaluated units. Equation (1) supplies a fixed algebraic correspondence pairing for studying those constraints. A proof that (8) fails at infinitely many \(p\), or a compatible finite-dimensional extension controlling these values irrespective of their moving supports, remains open.
+
+## Root verification, prior scope and the remaining arithmetic reading
+
+The root read both complete ordered parts of this proof, then fetched the actual UTF-8 source b3e0988ebbd19b9e928ffbe706fd45eebd9b53b5 (23342 bytes). The original fixed rational Hecke-norm interpretation on the three-mark space was already established in R202 and remains prior work. The present addition supplies an explicit proper curve, the two actual functions with their constants, one original zero-cycle, all good integer norm correspondences, and their exact local intersection and horizontal-residue calculations. It does not claim that the earlier fixed rational-function interpretation was missing.
+
+The old finite group is chosen once, and only prime-to-\(S\) norms act through its unit reductions. The freeness of the projective global-unit action on its finite factor makes the quotient a smooth proper disjoint union of projective lines. In (2), repeated old labels and their signs are retained; evaluation is therefore of the specified function, not merely of a divisor class. The double free-orbit count in §2 was checked using \(y=(x\delta)^\#\). It gives exactly one copy of each right ideal; the only scalar in the paired endpoint calculation is \(3^{\sum F_\lambda}\), which is one by the full mass-zero Hecke identity.
+
+The intersection formula uses primitive homogeneous coordinates and integer-valued valuations over \(L\), including the ramification multiplier. The common minimum cancels only in the difference of the two intersections; it is not omitted from either intersection. The separate constant at 3 cancels only after the entire weight sum. At a study prime dividing a primitive norm-\(p\) degree, the graph has the stated rank-one special-fiber equation and the two rulings. No integral étaleness or Frobenius graph is substituted there.
+
+For a good Gaussian-inert prime the collision test is carried out in the actual quaternion algebra. Equal-type collisions force a Gaussian element; opposite-type collisions force an element in \(K^\times j\), excluded by its norm valuation at 3. Primitivity then separates all smaller spheres. The leading coefficient of the exact R213 convolution is one, so its outer poles and their fixed nonzero residues survive. This proves the stated independence for the source functions even when the congruence of their values is assumed.
+
+The final unit assertion is separate from this source independence. The old ring-class period and both closed legs already make the complete evaluated convolution a unit without any hypothesis about the usual group. The bad-group information is the additional principal-unit precision at the same original cycle. Neither a new denominator elsewhere nor the horizontal residue computation supplies its bound. The next use of this source must keep these actual functions, constants, moving poles and marked evaluations while establishing that arithmetic precision.
