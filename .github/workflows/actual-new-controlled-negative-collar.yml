@@ -2,7 +2,7 @@ name: Resolve the same new negative collar with a full angular operator on new f
 on:
   push:
     paths:
-      - '.github/workflows/actual-new-full-mode-negative-collar.yml'
+      - '.github/workflows/actual-new-controlled-negative-collar.yml'
   workflow_dispatch:
 permissions:
   contents: read
