@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：relative_class
+
+**R2119-large-relative-ordinary-class-character-spaces-at-the-original-eisenstein-prime**（已证明）：[完整证明](results/R2119-large-relative-ordinary-class-character-spaces-at-the-original-eisenstein-prime.md)。任实际K=M、任整/非整J及无界ω(p+1)，half或实际full odd的正根数支强制同一普通类群中≫_a(log p)^a个指定不同字符，对每个ℓ≥5、ℓ∤p+1成立，含原ℓ=p及坏约化。Nekovář2018 ThC+逐CM型Shapiro把每个真实MW角升到BK Selmer至少2；完整局部正规基每χ仅占1，故strict类α_λχ⁻¹必非零。own p的SS formal分母p²−1大于全部好化e≤2(p+1)；split7另用原J整和真实二扭排coef1mod6。原p时X=H_p M(A[p])其实=M(A[p])，在固定ray M_(p)上度≤6、绝对度≤2(p²−1)，全强制类反实际−I且在ray相对norm核；外ℓ落两字段的双norm核。无3导子或Sha有限前提，仍缺这些变化相对类群的全称上界/消失。
+
+亲读Nekovář2018完整ThC/8.7与官方刊录；逐型central character、Tate convention及global/local Shapiro、compact饱和格到finite Selmer的注入、own p ramified local normal basis均在正文付清。CM第一主定理亦以Hecke主理想生成元mod μ6和Chebotarev重述，未假定H与division field独立；−I由norm determinant满射确在实际image。新增实际split7局部论证，故所有ℓ≥5。2026-12-09 00:48:11原生环境仍不可用，退避至01:18；00:50实际pull已完成并按精确提交重新取公根/题/私根README核无变，私QUEUE仍本会话进行中。
+
+本次实际同步：run48167530304/job147948352674 actual git pull --rebase：公2026-12-09T00:50:53Z已读b85a24a544b14aff76f3bcc27cb2020f57912d78，私2026-12-09T00:50:58Z已读e68a6a0d56bc2c7b8efb0c07d564eecfebb993f3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
