@@ -1,5 +1,5 @@
 {
- "entry": "cover_released_conformal.py",
+ "entry": "next_anisotropic_torus.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1120,13 +1120,21 @@
   "cover_released_conformal.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_cover_every_time_and_material_pair_of_the_released_endpoint_conformal_torus_at_its_actual_diameter_and_area_scale.py",
    "26831bd2c1a346445be8e0870452e3b7e86846b1"
+  ],
+  "affine_conformal_rows.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_differentiate_period_energy_and_both_normalized_spectral_ends_under_anisotropic_world_changes_before_the_released_torus_conformal_maps.py",
+   "b20a7658ca8691f96cf9f2ba59a2a6b96d4b561b"
+  ],
+  "next_anisotropic_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_nonconformal_periods_and_the_actual_generalized_metric_spectrum_of_the_released_endpoint_torus_with_a_coherent_anisotropic_spline_step.py",
+   "10e938a00776398e6fad21877143ebed0d814d1b"
   ]
  },
  "previous": [
   16328537404,
   "aad78986a7bb0fdd955a93455dfa6541d453470ef4111cc55e42f77092186754"
  ],
- "subject": "Cover the actual 80/256 conformal family at its own initial diameter using signed focal pencils and changed double-foot tangents",
+ "subject": "Nonconformal physical descent of both actual torus period and frozen tensor, with released end shapes re-audited at their own diameter",
  "additional_previous": [
   [
    16329231463,
