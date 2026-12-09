@@ -105,6 +105,7 @@ jobs:
               actual=subprocess.check_output(['git','hash-object','topics/visible-flex-new-mechanism/scripts/'+name],text=True).strip()
               if actual!=sha:raise ValueError((name,sha,actual))
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('run='+str(int(cfg['source_run'])),file=f)
+          Path('topics/visible-flex-new-mechanism/centered-physical-upstream-identity.json').write_text(json.dumps(dict(centered_run=int(cfg['source_run']),root_physical_run=48180737026)))
           PY
       - uses: actions/download-artifact@v4
         with:
@@ -124,5 +125,6 @@ jobs:
           path: |
             topics/visible-flex-new-mechanism/complete-log-normal-equation-proposals.npz
             topics/visible-flex-new-mechanism/material-coordinate-progress.json
+            topics/visible-flex-new-mechanism/centered-physical-upstream-identity.json
             topics/visible-flex-new-mechanism/true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz
             topics/visible-flex-new-mechanism/full-matrix-normal-equation-material-coordinate-torus-step.json
