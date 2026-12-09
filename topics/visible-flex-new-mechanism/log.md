@@ -249,3 +249,5 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：真径向GC加权梯度的显式续延
 
 新正文results/R940-a-common-gradient-weight-gives-explicit-classical-continuation-of-the-true-radial-Gauss-Codazzi-shoulder.md逐项消掉w=r+s加权后两个梯度二次项。η=1−M0²λ⁴z⁶/9>0时M≤M0J/√η、max|w r_x,w s_x|≤Y0J²/η²；已有正则出生解的正性、幅度、梯度均可续。条件κ0≥833/250000、λ3/25、Z9/20的纯整数检验给M<303、梯度乘数<1.036，不以示例反推入口，不重旧PDE。H完整无损转存notes/2026-12-09-handoff-before-the-directed-whole-core-enclosures-and-gradient-continuation.md，仅压A并保并行段。App#64首03:14:46、末在途03:15:33，四员停App；根03:27:41单探仍403，03:39:43单探成功且根README不变。真实双pull03:37:56继续，两README仍同pin；私QUEUE仍本会话进行中。
+
+- 2026-12-09 03:40 UTC C：97相5265+162全控真物已返，双宏独证；48218972674/J148013948331/art16244982797 补37实际材站发现中时数值半径.951438。只从当前物接几何/张量完整更新。[完整回执](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)

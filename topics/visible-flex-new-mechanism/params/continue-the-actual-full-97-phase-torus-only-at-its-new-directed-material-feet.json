@@ -1,0 +1,27 @@
+{
+  "actual_parent_run": 48216376570,
+  "accepted_step_artifact": {
+    "id": 16244416638,
+    "sha256": "42ea3255dc2c75b8a16ddf16757a22c84192af5aa6eb88f79ecc1ac3b2ca67cc"
+  },
+  "endpoint_certificate": {
+    "id": 16244556412,
+    "sha256": "7aafc8b902f4cacc32334c5aa0bc92e353a0805873cebe81eeff32f6a87fc387"
+  },
+  "added_material_run": 48218972674,
+  "times": 97,
+  "physical_coefficients": 5265,
+  "shared_tensor_coefficients": 162,
+  "maximum_new_steps": 3,
+  "working_radius": "191/200",
+  "maximum_initial_diameter": "191/20",
+  "maximum_component_of_initial_cumulative_control": "33/20000",
+  "maximum_component_of_terminal_pair_relative_displacement": "1/50",
+  "maximum_component_of_terminal_cumulative_control": "3/25",
+  "endpoint_control_interpretation": "Cumulative bounds are relative to the actual 97-phase returned coefficient family. The terminal pair is constrained only in its difference. Other terminal controls retain the ordinary local trust and a broad cumulative verification box.",
+  "added_material_artifact": {
+    "id": 16244982797,
+    "sha256": "fd638f3b55e93673a867557b0f4d182a8544fbad5d8f00baaf5f97c5f16fbb19"
+  },
+  "source_blob": "fbecfc3e90a67e60ef3d2af67b8defda60c9a490"
+}

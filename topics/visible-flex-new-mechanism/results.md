@@ -480,3 +480,5 @@
 - [完整初径、远足及49相真实中心材图](results/R940-the-whole-initial-diameter-and-all-remote-bottlenecks-of-the-third-torus-are-enclosed-and-its-new-global-material-chart-exposes-a-middle-phase-focal-deficit.md)。初径≤9.53457566，.954下远足0余。真实半时有限焦.9505955及共同g峰仍欠。
 
 - [第三物中时焦严格退役及真实非零新物](results/R940-a-directed-middle-phase-focal-contact-excludes-the-third-torus-and-a-returned-material-spline-step-changes-the-registered-surface.md)。真实半时焦≤.94802475低于真需求.953342345，新物3/8步固定H峰.213298，继续新物实价。
+
+- [97相实际闭环面全物理/共度量步及37个漏足](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)

@@ -33,7 +33,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 ## C exact jet extension
 
-[中时真焦与非零后继](results/R940-a-directed-middle-phase-focal-contact-excludes-the-third-torus-and-a-returned-material-spline-step-changes-the-registered-surface.md)：第三物 $D_0\in[9.53342345,9.53457566]$、同末双宏已证，但 $t=1/2$ 真焦半径≤.94802475<.953342345，任注册均退。新物理步 $3/8$ (48216183280) 的49×1127固定H log峰.221037→.213298，有限最小半径.951872、初采径9.523547。97时全物控48216376570及真漏足专项29e45a9f继续；新物全时管和1ppm共g未付。[原49相超时工件为空](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。
+[97相完整世界及度量更新](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)：5265个物理控与162个共g控同时求解，1584材点峰log .213298→.180874；同一新物 $D_0≤9.543845,\delta_{\rm mat}≥2.913892,\delta_E≥1.225995$。另37个定向材站97相全返，原中时险足上新数值焦半径.951438；全时严格管和1ppm未获。继续以 $r=.955$ 补实际漏足。
 
 ## D cap　Bour 闭环的全局共同度量
 
