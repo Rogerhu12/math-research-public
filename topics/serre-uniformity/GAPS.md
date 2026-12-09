@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-real_resolvent_fermat_class.md](notes/2026-12-08-GAPS-before-real_resolvent_fermat_class.md)；未付量词均保留。
+
+**R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent**（已证明）：[完整证明](results/R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent.md)。自己的 $p$ 有非三倍正J接触、实际二分分裂域L全实时，k为实际实二次预解域且p在k未歧惰。若同一原λ与1−λ在L内均为p^s次幂，用六个真实标签的交替积及ω投影构造k(ζ_p)普通类群χ_k·ω分量的精确p^s阶元；它在minus部且对Q(ζ_p)范数零，圆分导子只用p。核心首π位为非Fp的6(2Ybar−1)，与CM单位/自身共轭比只能为根单位相撞，付精确阶。class-field/Kummer配对把首层降回k，迫p|h(k)或实基本单位ε_k^(p²−1)≡1 modp²。结合变化小F的真实类群/局地单位核及ordinary dyadic条件，给只检查度≤3域的明确原首层排除。所有k/F可无界；不假设这四个测试自动通过。
+
 **R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496**（已证明）：[完整证明](results/R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496.md)。任实际M商，令 $J_*=287496$、$X=(J-J_*)/(J-1728)$、$\mathcal C=\{q\ge5:(3/q)=-1,\ v_q(J-J_*)>0\ {\rm odd}\}$。真极点在X中消去，原正奇1728接触的(3/q)=+1，故精确 $(-1)^{|\mathcal C|}=(3,X)_2(3,X)_3$。d=sf(−3(J−1728))偶且v3(J−1728)<6或d在Q3平方时，C非空。每个q5(12)的固定Gaussian曲线迹满足2P_M|a_q*、q≥P_M²；q7(12)的非零Eisenstein整数t_q=(π⁶−barπ⁶)/√−3被P_M整除，且每层p^h|π−ζbarπ，4q≥max(L_M,P_M^{1/D})²，D≤3由真实角数付。偶d行所有这些q同时在每个Q√−p分裂。无ray/秩/固定三次幂类；旧p8共同三次域范围不重计。只迫真实新正接触和共同gcd测试，任大移分子尚未受控。
 
 **R2119-one-ordinary-kummer-quotient-for-all-cubic-contact-levels-and-original-poles**（已证明）：[完整证明](results/R2119-one-ordinary-kummer-quotient-for-all-cubic-contact-levels-and-original-poles.md)。在任意变化的实际二分域 $F\subset L$，选全部满足自己的 $v_pJ>0,3\nmid v_pJ$ 的已达层积 $N=\prod p^{a_p}$。对原三标 $w_i=-1/T_i$ 令 $t_p=\max\{t\le a_p:w_1\in F^{\times p^t}\}$、$M=\prod p^{a_p-t_p}$。同一个 $B=L(\mu_N,2^{1/N})$ 上真扩张 $B(w_i^{1/N})/B$ 为普通 everywhere-unramified 商 $(\mathbf Z/M)^2$，且2、3、所有选定p和所有真实极点全split。原极点的局地类恰由同一个16生成；加根2一次消掉全部，标准二生成类不被该有理根或圆分底吞没。$v_2J<8$ 无额外前提即 $M=N$；极点处2的实际全阶也整除M。小F内另付 $a_p-t_p\le c_p+e_p$ 的普通理想类与p局地单位核损失；类数p互素且单位映射模p单射时，真pole的2非p幂或实际split-L/inert-K的有限Frobenius条件排除该层。一般大类群/单位缺陷仍无上界，未冒充绝对p界。
@@ -19,14 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-prescribed_fermat_jacobians.md](notes/2026-12-08-GAPS-before-prescribed_fermat_jacobians.md)；未付量词均保留。
 
 **R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels**（已证明）：[完整证明](results/R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels.md)。固定正奇三次幂类 $b>1$、有限 $S_0$ 及实际 $\sqrt[3]{J}/4\equiv5\bmod8$，先定 Frobenius 与射线类域后，允许任多正奇 $1728$ 接触素数在该域完全分裂。消去它们在纯三次域的二下降类而保所有指定局地类；同一个非零原迹整除全部实际异常整层积。进一步令 $A=\prod_{q\mid b,q\ge5}q$，把全部 $q\le C(S_0)A\log^5(3A)$ 加入射线模，按原商负根移去新接触后的 $d_0$ 分组得 $P_{d_0}^2\ll_{S_0}A\log^5(3A)$。特别 $b=p,p^2$ 的任意实际 Cartan 商下，原 $p$ 有只依赖 $S_0$ 的有效界。新增接触素数的数量、乘积及原分母不进入界。较弱的聚合射线平方条件目前只付 $M=\mathbf Q(\sqrt{-3})$；未证明任意原支持满足这些射线条件。
-
-此前完整页面保存在[2026-12-08-GAPS-before-pure_cubic_dyadic.md](notes/2026-12-08-GAPS-before-pure_cubic_dyadic.md)；未付量词均保留。
-
-**R2119-bounded-fundamental-unit-exponents-for-integral-original-invariants**（已证明）：[完整证明](results/R2119-bounded-fundamental-unit-exponents-for-integral-original-invariants.md)。整原J、真实二除三次域F为signature(1,1)，且规范T真ordinary unit（含2唯一place或v₂J>8）时，T=±ε^n的指数|n|有有效绝对界，故H≪R_F。以λ⁶=(ε₂/ε₃)^(2n)和两个复对数直接控制log n，再用3h(T)=|n|R_F=H+O1消R，去掉此前logR_F。原period全实际层N/d_T≪R_F+logd_T中，d_T≤N^(log2/log41)使后项可吸，得N/d_T≪R_F、h_FN/d_T≪√Δlog²Δ、Δ≫(N/d_T)²/log⁴N；单素幂或有界真实商域次数遂将log⁶改为log⁴。一般dyadic S-unit、totally real及非整分支未擅自套用，regulator任大仍保留。
-
-**R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound**（已证明）：[完整证明](results/R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound.md)。对原全部实际层积N与任变不可约二除三次域F，规范T满足Norm T=−1、J=256(T+1)³/T²、3h(T)=H+O1；在2外(T)=a^N且a只由实际pole给定，m=ord[a]|gcd(N,h_S)。加入a^m生成元的真实对数格以covol R_S logD/(N/m)重选基，得arch及任固定target接近≤C H(mR_S/N)logN，无额外logΔ或logH损失。任何正比例接近强N≪h_FR_F logN，故非整原Δ_F≫N²/log⁶N，涵盖全部混合已达层；整J给Δ_F≫εN^(2−ε)，单素幂保log⁶。S₃情形a的三共轭在真实S-class群内生成标准(Z/m)²且范数至二次子域为零，m²|h_L。有限处Σ只依target不含变动Δ；选T cubic最小残数度把1728及所有非零有理2-isogeny target的q代价一律降为q，mR_S≤N^(τ+o1)时其shifted numerator几乎全部高度在q>N^((1−τ)/2−ε)；一般target保最小f=1/3窗口，c0可选原F的degree-one位。允许class或regulator大、全部高度落大素窗的余支继续保留，不把判别式增长当绝对排除。
-
-此前完整页面保存在[2026-12-08-GAPS-before-odd_pole_group.md](notes/2026-12-08-GAPS-before-odd_pole_group.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 

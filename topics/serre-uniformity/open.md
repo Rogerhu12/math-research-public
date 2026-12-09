@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent**（已证明）：[完整证明](results/R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent.md)。自己的 $p$ 有非三倍正J接触、实际二分分裂域L全实时，k为实际实二次预解域且p在k未歧惰。若同一原λ与1−λ在L内均为p^s次幂，用六个真实标签的交替积及ω投影构造k(ζ_p)普通类群χ_k·ω分量的精确p^s阶元；它在minus部且对Q(ζ_p)范数零，圆分导子只用p。核心首π位为非Fp的6(2Ybar−1)，与CM单位/自身共轭比只能为根单位相撞，付精确阶。class-field/Kummer配对把首层降回k，迫p|h(k)或实基本单位ε_k^(p²−1)≡1 modp²。结合变化小F的真实类群/局地单位核及ordinary dyadic条件，给只检查度≤3域的明确原首层排除。所有k/F可无界；不假设这四个测试自动通过。
+
 **R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496**（已证明）：[完整证明](results/R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496.md)。任实际M商，令 $J_*=287496$、$X=(J-J_*)/(J-1728)$、$\mathcal C=\{q\ge5:(3/q)=-1,\ v_q(J-J_*)>0\ {\rm odd}\}$。真极点在X中消去，原正奇1728接触的(3/q)=+1，故精确 $(-1)^{|\mathcal C|}=(3,X)_2(3,X)_3$。d=sf(−3(J−1728))偶且v3(J−1728)<6或d在Q3平方时，C非空。每个q5(12)的固定Gaussian曲线迹满足2P_M|a_q*、q≥P_M²；q7(12)的非零Eisenstein整数t_q=(π⁶−barπ⁶)/√−3被P_M整除，且每层p^h|π−ζbarπ，4q≥max(L_M,P_M^{1/D})²，D≤3由真实角数付。偶d行所有这些q同时在每个Q√−p分裂。无ray/秩/固定三次幂类；旧p8共同三次域范围不重计。只迫真实新正接触和共同gcd测试，任大移分子尚未受控。
 
 此前完整页面保存在[2026-12-08-open-before-moving_twofield_ordinary_kummer.md](notes/2026-12-08-open-before-moving_twofield_ordinary_kummer.md)；未付量词均保留。
