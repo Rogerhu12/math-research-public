@@ -1,0 +1,22 @@
+{
+  "previous_independently_realized_candidate": 48271604551,
+  "physical_entrance": 48245546560,
+  "maintain": [
+    "true elliptic period",
+    "shared quartic shoulder",
+    "all-angle Q and Y filters",
+    "entire physical flat donor",
+    "both polar terminal traces"
+  ],
+  "new_signed_curvature_intervals": [
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2
+  ],
+  "score": "furthest admissible physical full-circle periodic frame"
+}
