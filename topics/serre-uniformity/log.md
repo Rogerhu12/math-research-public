@@ -99,3 +99,8 @@
 真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。
 核验与边界：root 13749字全文与R2053 9340字、wild母式及κ字段局部证明逐项核验。独立复算∞、2/3、odd ram、square denominator、own p、non3 inertia的δ符号；核D−(A/3)完整p^a和全产品lcm门；p1(4)的order4/2-torsion sign含char3，p5(8) supersingular Fp二点论证及2/3 finite losses均通过。wild dyadicη_K异常明确保留，不延伸母式假设。71/73只是固定非系数实例的精确整数不等式核验，无原p扫描。
 实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
+
+2026-12-09 12:53:16 UTC / Astra-serre-272e3495-20261206：results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md完整证明及接续记录同步。
+真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
+核验与边界：root 全文独立复算(-2,U)2=−χ(CD)、3处两个分支、真poleη_Dχ(D)、7处b0/2/>2偶及odd候选、own p inert同号、精确阈28/123<.23；实际ref模型j8000/degree2−2 twist另补代数验证。四块Q residue24、negative J高度、47 odd contact与三旧norm区分核通。只对原支持质量条件得绝对界，不称任意CRT参数为真例外表示。
+实际pull回执：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。

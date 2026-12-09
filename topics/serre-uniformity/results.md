@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-four-comparable-prime-power-factors-of-the-shift-by-8000**（已证明）：[完整证明](results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md)。真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
+
 - **R2119-all-original-levels-from-required-large-signed-numerator-contacts**（已证明）：[完整证明](results/R2119-all-original-levels-from-required-large-signed-numerator-contacts.md)。真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。
 
 - **R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent**（已证明）：[完整证明](results/R2119-three-neighboring-ordinary-class-groups-recover-the-compatible-denominator-exponent.md)。结构性已证明，不计新原曲线覆盖：原非整J的四邻虚二次域，任连续三枚指定ordinary signed pole ideal类阶的lcm=真N；更强，等于仅由分母共同指数及q≡±1(mod p)定义的最大T。三根迹同分母，经Darmon–Merel x^p+y^p=2z^p与二阶差分压到B=q；三不同虚域degree8、μ_p短关系和product formula排尽p>37。原R2100分别处理四类，这里给同时整阶；但该恒等式已由数值Tate推出，不能再排任何已过那两项测试的具体J,p，也不缩G1。

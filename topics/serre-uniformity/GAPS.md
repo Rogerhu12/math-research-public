@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md](notes/2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md)；未付量词均保留。
+
+**R2119-four-comparable-prime-power-factors-of-the-shift-by-8000**（已证明）：[完整证明](results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md)。真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
+
 **R2119-all-original-levels-from-required-large-signed-numerator-contacts**（已证明）：[完整证明](results/R2119-all-original-levels-from-required-large-signed-numerator-contacts.md)。真全p消费者：AD prime6、任J符号/任D时，Hilbert给δ在v_qA≡3(6)的总积η_D(A/3)，且真全层Tate D≡η_D modL。若这些所有候选块各≥.49H，新共同CM半图迫足大L|D−(A/3)；D平方且A≡2mod3则全体p>37真层的乘积有效绝对有界。包括两枚任大且log近等的3e次分子素块，以及一枚≥H/2候选加任多sixth因子；原unsigned Tate可以逐项通过，旧.94单处界/非3惯性/仅存在mismatch未给此排除。另p1(4)真K=Q√(κε(A−1728D))，A odd或p5(8)时κ1，得无需预选K的weighted squareclass测试。wild扩展只用母式原dyadic行；仍仅子族，G1全体未闭。
 
 此前完整页面保存在[2026-12-08-GAPS-before-coherent_cm_contacts-6f73ff844df4.md](notes/2026-12-08-GAPS-before-coherent_cm_contacts-6f73ff844df4.md)；未付量词均保留。
@@ -19,12 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass**（已证明）：[完整证明](results/R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass.md)。固定原 c4 平方类 F（允许有理分裂）、任非整原 J=A/D 及真全层 N，任固定有理位移 Z_c 的几乎全部高度质量，在删全体 q|N 后仍落 q>√N·exp(b log N/loglog(3N))；甚至可再删至多 exp(bΦN) 个 ≤N exp(bΦN) 的素数。用全极点唯一变高度因子、所有饱和独立子集的余域群 O(q)、Yu2013 允许零指数的多辅助因子估计，保留真实位移指数。各固定位移大素支撑互异；不限原分母。旧固定二分域位移窗和普通极点类未有此结论；任大 F 与大/多位移素支撑仍未排。
 
 此前完整页面保存在[2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md](notes/2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md)；未付量词均保留。
-
-**R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic**（已证明）：[完整证明](results/R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic.md)。在真实 $F_t,t=9u$ 奇、$D_0=12u^2-1$ 全奇赋值条件下，允许独立任深块 $D_1=3t+8$、$13\nmid D_1$，原分母 $D_0^eD_1^{2f}$。新块每q的原positive标须为 $\theta\equiv2$（$(13/q)=-1$ 自动，完全split保显式真实标条件）。norm-one $W=(2-\theta)^3/D_1$ 同步主化第二块，四log Yu在两块都有 $q^{f_q}\ll t^2$；五函数degree8 Padé矩阵恒det $S^{40}$，原全体q给同五整数 $D_0^{10}$ 整除，固定坏素全部支付，迫充分大t有e≤19。ST遂给全 $N\mid e$，排所有 $p>37$；余有限t亦全N有效有界。不要求两块同比例/质量或 $p\mid t$、class条件。根 $\theta_i^2+(t+2)\theta_i$ 的真实双块例已核exact denominator；其固定root-position本已覆，不重计，新增量词为全部真实位置及独立f任大。
-
-**R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level**（已证明）：[完整证明](results/R2119-the-small-prime-cubic-contacts-on-the-whole-original-cartan-level.md)。原全层 $N$ 的positive-contact determinant新增真实小位权重：$L_2=v_2J-9$（$v_2J>12,3\nmid v_2J$），$L_3=v_3J-9/2$（$v_3J\ge5,[2J]_{\mathbf Q_3^3}\ne1$，含三倍赋值的noncube unit）。两真good模型与同一惯性平方在整个truncation给order3图，故与全部旧 $q\nmid6N$ 正接触同时满足 $G_N(X+L_2\log2+L_3\log3)\le3\cdot2^{\omega(N)-1}C(H,d_N)$；任何固定正质量比例迫全 $N$ 有效有界。新消费者为全部真实 $F_t$、$t=6^{3k+1}$ 内任意整原 $J$，其全 $N$ 绝对有效有界，含 $p\nmid t$：非canonical由既证整值唯一性，canonical的2/3真接触共同支付几乎全部height。旧single-prime已覆盖单处主导的canonical $2^n,3^n,5\cdot3^n$，明确不重计；未判一般少质量输入消失。
-
-此前完整页面保存在[2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md](notes/2026-12-08-GAPS-before-moving_root_position-784449bfd0b3.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
