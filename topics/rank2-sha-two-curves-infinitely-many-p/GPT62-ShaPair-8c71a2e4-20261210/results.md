@@ -1,0 +1,2 @@
+# 新增结论
+- R1（已证明，中间结果）：[Shifted division logarithm and old-point Fermat quotients](results/R1-shifted-division-logarithm-and-old-fermat-quotients.md)，数学提交 3cfda4933d65e295b813d7dd9d624b9d8fe39f8d。原 ψ_p 平移后一次整除，原前三digit无额外坐标选择；全旧留数是固定代数数的 p²-Fermat 商，全窗口真实carry保留。T剩余及跨p NV未证；两目标均未完成。
