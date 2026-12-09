@@ -1,5 +1,5 @@
 {
- "entry": "conformal_equal_area_physical_family.py",
+ "entry": "period_return_before_conformal_area.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -692,13 +692,17 @@
   "conformal_equal_area_physical_family.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_fit_actual_world_conformal_maps_after_exact_total_area_normalization_while_testing_the_same_torus_curvatures_chords_and_common_metric.py",
    "87a6bd119531b1292e5f25847d2cc2811787faad"
+  ],
+  "period_return_before_conformal_area.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_return_the_two_marked_harmonic_periods_of_the_actual_five_step_torus_before_spending_independent_world_conformal_freedom_on_its_exact_area_and_tube.py",
+   "71b9ca195a5457980681344c32c6951b3323e5ec"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Price the actual changing physical images after matching the entire area at every phase",
+ "subject": "Return both marked physical periods on the new surface before its independent conformal area and tube change",
  "additional_previous": [
   [
    16179384245,
@@ -859,6 +863,10 @@
   [
    16246842596,
    "0cc78f919eecc0c7d744ef443bf9f56aab64f8d2887def0875b9324766901379"
+  ],
+  [
+   16247543327,
+   "348e9403383fc1a389f5111ea92086d119650a6b86a3d487e42d08235e7a6028"
   ]
  ],
  "restore_members": [
@@ -968,6 +976,7 @@
   "fixed-mark-first-jet-material-charts-on-the-fourteen-step-physical-torus.npz",
   "two-new-initial-diameter-bounds-from-true-physical-anchor-matching-and-real-world-chords.json",
   "coupled-nonuniform-world-strains-on-both-registered-torus-endpoints.npz",
-  "between-grid-focal-and-ordered-ball-foot-search-on-the-five-step-physical-world.npz"
+  "between-grid-focal-and-ordered-ball-foot-search-on-the-five-step-physical-world.npz",
+  "moving_conformal_physical_maps_with_whole_area_integral_normalization.npz"
  ]
 }
