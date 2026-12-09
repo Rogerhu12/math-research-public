@@ -92,3 +92,38 @@ Run 48377426831, job 148565873600, actual pull/rebase 2026-12-09T18:44:21.559128
 | physical-true-root-1-1.npz | 199607cff8583147a309f549f5424fa181f00ace07a96b685b7487d62c6230da |
 
 The outstanding physical finite Schur problem, its three original parameters and its nonlinear use have the scope in the eight-group reduction and the current GAPS file.
+
+## Joint physical Cauchy and two-boundary reads
+
+On the same 130 exact solutions one can test two simultaneous physical conditions. Take the material projection through order \(K\) at the indicated ends, and prescribe both midpoint slots through that same \(K\). Thus each side of the square matrix has \(2(2K+1)\) real coordinates. The first two choices read both canonical coordinates at a single physical endpoint. The last four read one coordinate at each physical endpoint. These use the same midpoint inputs on both halves, the common \(+\tau\) momentum, and both conserved real parities.
+
+| True physical observation pair | \(\sigma_{\min}\), \(K=2\), 10 coordinates | \(\sigma_{\min}\), \(K=4\), 18 coordinates |
+|---|---:|---:|
+| South height and south pressure | \(>.1935328\) | \(>.01715098\) |
+| North height and north pressure | \(>.2761731\) | \(>.08400279\) |
+| South height and north height | \(>.2437594\) | \(>.00205573\) |
+| South height and north pressure | \(>.0860316\) | \(>.02998755\) |
+| South pressure and north height | \(>.3325661\) | \(>.12012060\) |
+| South pressure and north pressure | \(>.2463029\) | \(>.03203987\) |
+
+Here is an independently checkable inverse bound for each complete pair. For a given parity let \(A\) be the physical matrix, \(A_0\) the dyadic centers in the corresponding four NPZ files, and \(R\) a literal binary64 inverse candidate. An input group indexes disjoint midpoint coordinates. An observational slot indexes one fixed endpoint and one of its height and pressure rows. For an input column \(j\), write \(u_{ktj}\) for its true Euclidean error through order \(k\) in observational slot \(t\). For each output group \(i\) of \(R\), split each slot into consecutive shells \(I\), drawn from the saved cutoff endpoints. The squared error on an entire shell is bounded by \(u_{\max I,t,j}^2\). Therefore
+\[
+ d_{ij}=\sum_t\min_{\mathcal P_t}\sum_{I\in\mathcal P_t}
+             \|R_{i,tI}\|\,u_{\max I,t,j}
+ \quad\Longrightarrow\quad \|(R(A-A_0))_{i,j}\|_2\le d_{ij}.
+\]
+A finite dynamic program minimizes this upper bound over all allowed disjoint consecutive partitions. For an input group \(l\) take the Hilbert–Schmidt price \((\sum_{j\in l}d_{ij}^2)^{1/2}\) and add the block norm of the verified arithmetic residual \(I-RA_0\). This gives the nonnegative matrix \(B\) bounding all blocks of \(I-RA\). Write \(D_{it}\) for an upper bound for \(\|R_{i,t}\|_2\).
+
+The verifier computes candidates and checks, componentwise, \(x>0,\ Bx\le\rho x,\rho<1,\ Y\ge0,\ Y\ge D+BY\). Thus \(\|A^{-1}\|\le\|Y\|_2\) by the Neumann series and the Euclidean orthogonal decomposition. In particular the verification of the two simultaneous conditions includes every cross-slot block of \(R(A-A_0)\). Zero-order odd coordinates are absent; at other cutoffs the least bound over the two parity subspaces is valid for their orthogonal direct sum. The test runs both the two-slot grouping and the finer shell grouping and uses either valid comparison. A candidate whose componentwise tests fail supplies no claimed bound.
+
+All operator norm upper bounds use \(\|M\|_2^2\le\max_i\sum_j|(M^T M)_{ij}|\). Each computed Gram product receives the entrywise error \(10^{-13}|M|^T|M|+10^{-60}\). Dot products have length at most 66, so the standard binary64 dot-product bound \(66u/(1-66u)\) is below \(10^{-13}\) for unit roundoff \(u=2^{-53}\). The direct residual has the analogous absolute-product price. All other positive reductions and norm comparisons have relative margin \(10^{-11}\) and absolute padding \(10^{-60}\); the final singular floor rounds downward. This certifies the displayed bounds independently of the accuracy of the inverse candidate itself.
+
+The [joint reader](r508_physical_material_integral/r634_joint_physical_turns.py) verifies each of the four input hashes and all dimensions before any comparison. The native read produced joint-physical-turn-reads.json, SHA-256 2f042f6ebab7e1e7356fb78c9b066112fd3bf0fc380fd3ab7ab524a7ffb265ff, from the exact members of artifact 16322696546. It records 54 attempted projections including the larger cutoffs whose two-parity certificates did not close.
+
+These are genuine finite boundary matrices for the material height/conormal reads. They also give certified invertible coordinate maps for the corresponding part of a midpoint trace construction. To use a material height \(g\) as an original cap input, equation (3) first forms its slow trace \(D^{-1/2}c_1\). Its second trace uses the entire true Dirichlet graph. For example, set \(F_e g=(g,\epsilon_e{\cal D}_e g)\), where \({\cal D}_e=a^{-1}\Lambda_e\) is the positive-cap Dirichlet-to-conormal map in normalized material measure and \(\Lambda_e\) is the inward height derivative from R530. For a midpoint test seed \(v\), the corresponding middle coefficient satisfies exactly
+\[
+ \omega(T(m,e)F_eg,v)
+ =\omega(F_e g,T(e,m)v)
+ =\langle g,p_v(e)\rangle-\epsilon_e\langle{\cal D}_e g,y_v(e)\rangle .
+\]
+Thus the first measured term is already available for all physical low \(g\); the second requires the full true cap action, including the angular tail of \(y_v\). Restricting both arguments of \(\Lambda_e\) to the tabulated finite height space would change this formula. Composition of both end maps still includes the complementary middle Wronskian and the three original parameters, gauges and independent phase. The optical finite set and the material projection \(|j|\le4\) are distinct spaces.
