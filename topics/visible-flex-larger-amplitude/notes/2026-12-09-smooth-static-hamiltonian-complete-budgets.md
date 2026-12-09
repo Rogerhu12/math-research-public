@@ -49,3 +49,19 @@ Native48265670827/job148170331077 returned BOTH original32/40 attempts and every
 Both fail the metric task. The second also exceeds the chosen9.97 curvature-diameter gate at its independent samples,despite the last training value9.969993225519527. Both minimum sampled support ratios are.279777904721733. These actual Cartesian fields retain the entire waist and hard patches but change the rest of the physical input;no previous body tube is transferred.
 
 The SAME-PROCESS native body/waist identities and directed waist proof agree with the immediately preceding weighted reconstruction. Runtime words are5588B/SHA256b11648f8aafb54543f3ce0adece8296be5c999b5b3d59a29c3b58ed77b115eab and9746B/SHA256df02975ccb0a69dd76a1d15c93612b4c3458fadae5f84e1c9df6fe6f3d5d8f1b. Artifact16265672565 is20255B/SHA25680cd35c12382c4d6f9f54c70eb29ad9cfe47001e2d730ea68b9dedb2e780b6cf;the complete trace and actual coefficient words remain runtime artifacts,not Git data. The sampled centered derivative check.00012986898 remains distinct from the separate analytic-sphere1.61234e-10 test;neither is an interval derivative proof.
+
+## New actual input: release the first transverse waist jet
+
+Pure000452ae59ee7d5a288f2f666197a8cad9e327b7 is a complete pure cold source,not saved coefficient arrays. It changes the physical family rather than repeating either completed Cartesian design. Native48268992022 declares L13/36 original attempts and L21/44,with all98980-point final/feedback audits. These originals are pending until their full terminal returns.
+
+Previously every Z column had a t^2 factor,t=sin(pi*s/(2*tip)),so even Z_s on the entire waist was fixed. Now odd-l/even-m normalized spherical harmonics modify Z by tip*(1-circleMask)*P_l^m(t)*cos(mq). X/Y keep t^2. The waist curve stays identical because these Z harmonics vanish at t=0;all hard-patch jets remain fixed. Actual first and second derivatives come from the same product.
+
+For each new physical column impose the simultaneous Hamiltonian variation du=-R*dZ. Independent potential variations still vanish to order3 on the waist. Thus exactly u_s(0,q)=-R*Z_s(0,q),u_q(0,q)=0. When Z_s>0,the true oriented Hamiltonian field has V_s=0 and V_q=R/|Gamma'|. The finite waist curve and its already proved chord/arc-time data are therefore retained by this new family. The rest of the body has changed and needs its OWN full metric,diameter and tube proof.
+
+For an odd-l/even-m normalized harmonic,put k=(l-m-1)/2 and
+L_lm=(pi/2)*sqrt((2l+1)*(m?2:1)*(l-m)!/(l+m)!)*(l+m+1)!/[2^l*k!*((l+m+1)/2)!].
+This is an exact all-angle bound on its waist derivative. Since0<=1-circleMask<=1 and P_l^m(0)=0,
+sum |x_j| L_j<=9/20 implies11/20<=Z_s<=29/20 everywhere on the waist.
+The numerical optimizer evaluates this as a fourth gate;that evaluation still requires outward rounding before being called a certificate. Its joint normal columns differentiate BOTH the position and the coupled potential. Geometry thresholds are CD9.94,D1.635,support.1005D.
+
+An independent analytic-sphere check gives six-jet error8.640e-11 at spatial step2e-6,waist coupling error3.34e-16,waist speed error6.67e-16,and coupled-control derivative disagreement1.12e-11 at control step1e-5. These diagnose the implementation,not full-space estimates or success. Mathematical pi defines the exact material circles;captured floating words only fix the finite coefficients.
