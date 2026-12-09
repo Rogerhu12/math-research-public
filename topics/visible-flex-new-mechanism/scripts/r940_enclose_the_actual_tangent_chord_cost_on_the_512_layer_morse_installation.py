@@ -20,7 +20,7 @@ def span(x):
 
 def main():
     cp,out=map(Path,sys.argv[1:]);cfg=json.loads(cp.read_text());out.mkdir(exist_ok=True)
-    ctx.prec=cfg['bits'];c=a('.985');R=a('1.52')
+    ctx.prec=cfg['bits'];c=a(cfg.get('cut_radius','.985'));R=a(cfg.get('mount_radius','1.52'))
     totals={};integral=arb(0)
     def weight(t):
         if t==0:return arb(0)
@@ -42,12 +42,12 @@ def main():
         t=1-x*x;sl=S[i].union(S[i+1])
         flat.append(flat[-1]-d/n*a('2.4')*(1-sl)/(t*t.sqrt()))
     add('original slope cutoff',arb(0),d,flat)
-    t=d;r0=a('1.066');h0=a('.09');H0=a('.0001');L0=H0*(h0/r0)**2
+    t=d;entry=a(cfg.get('entry_width','.08'));r0=c+d+entry;h0=a(cfg.get('first_h','.09'));H0=a(cfg.get('high_scale','.0001'));L0=H0*(h0/r0)**2
     def blend(x,y,steps):
         gap=(y/x).log()
         return [x*(gap*z).exp() for z in steps]
-    add('initial logarithmic fall',t,a('.08'),blend(flat[-1],L0,S))
-    t+=a('.08');k=cfg['per_blend_panels'];S=[step(i,k) for i in range(k+1)]
+    add('initial logarithmic fall',t,entry,blend(flat[-1],L0,S))
+    t+=entry;k=cfg['per_blend_panels'];S=[step(i,k) for i in range(k+1)]
     for j in range(1,513):
         r=c+t;h=h0/j**2;H=H0*(1-arb(j).sqrt()).exp();L=H*(h/r)**2
         if j==512:
@@ -55,10 +55,11 @@ def main():
             nextL=a('1e-29').union(a('1e-28'))
         else:
             nextL=H0*(1-arb(j+1).sqrt()).exp()*(h0/((j+1)**2*(r+3*h)))**2
+        rule=(lambda x,y,z: [1/((1-v)/x+v/y) for v in z]) if j<=cfg.get('reciprocal_layers',0) else blend
         add('finite cell plateaus',t,h,[L,L]);t+=h
-        add('finite cell blends',t,h/2,blend(L,H,S));t+=h/2
+        add('finite cell blends',t,h/2,rule(L,H,S));t+=h/2
         add('finite cell plateaus',t,h,[H,H]);t+=h
-        add('finite cell blends',t,h/2,blend(H,nextL,S));t+=h/2
+        add('finite cell blends',t,h/2,rule(H,nextL,S));t+=h/2
     # The constant plateau, the sub-ulp join and entire remaining literal tail
     # obey w<1e-26 by s7<2, lambda7=1e-7, V_n<1.001 A_n, and endpoint hulls.
     remaining=arb(0).union((R-c-t)*a('1e-52'))
@@ -71,7 +72,7 @@ def main():
         report[key]=dict(full_displacement_upper=str(dist.upper()),
             tangential_displacement_upper=str((((factor-1)*d*d+factor*d*integral)/(2*d)).upper()),
             two_mode_cut_coefficient_norm_upper=str((arb(2).sqrt()*dist).upper()),
-            necessary_combined_normalized_cap_field_gain_for_a_pure_two_mode_seed_at_D_min_3_8=str((a('.15')*a('3.8')/(arb(2).sqrt()*dist)).lower()))
+            necessary_combined_normalized_cap_field_gain_for_a_pure_two_mode_seed=str((a('.15')*a('2.5')*R/(arb(2).sqrt()*dist)).lower()))
     assert integral>0 and integral<a('.0001')
     print("ACTUAL_TANGENT_CONFINEMENT",json.dumps(report),flush=True)
     (out/'actual-weighted-slope-cost-and-whole-cut-confinement.json').write_text(json.dumps(report,indent=2)+'\n')

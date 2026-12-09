@@ -105,6 +105,10 @@ def coeffs_matrices(leg,tcent,dt,w0,j,Q,left,proxy,N):
             w=arb_series([w0]+[dt*deriv[k]/(k+1) for k in range(N)])
     elif proxy:
         w=arb_series([wL if proxy=='first' else wR])
+    elif kind=="reciprocal":
+        u0=1/wL;u1=1/wR
+        inv=u0+(u1-u0)*step(t,True) if left else u1+(u0-u1)*step(1-t,True)
+        w=1/inv
     else:
         w=wL*((wR/wL).log()*step(t,left)).exp()
     d=length*dt
@@ -136,14 +140,19 @@ def one_leg(leg,j,Q,knots,flat,N):
             low=c*(1-A("1e-50"));high=c*(1+A("1e-50"))
         else:
             S=step(series(tI,0),left)[0]
-            box=wL*((wR/wL).log()*S).exp()
+            if kind=="reciprocal":
+                sa=step(series(A(a),0),left)[0];sb=step(series(A(b),0),left)[0]
+                wa=1/((1-sa)/wL+sa/wR);wb=1/((1-sb)/wL+sb/wR)
+                box=wa.union(wb)
+            else:
+                box=wL*((wR/wL).log()*S).exp()
             low=arb(box.lower());high=arb(box.upper())
         d=abs(length*dt);rmin=r0+length*A(a)
         D=d*m/rmin;U=d*Q/low;V=d*m*(m-1)*high/(Q*rmin**2)
         check(D<1 and U*V<1,'exponential comparison')
         e=1/((1-D)*(1-U*V))
         bound=(e,e*U,e*V,e)
-        if proxy and kind=='blend':
+        if proxy and kind in ('blend','reciprocal'):
             Mloc=constant_matrix(rmin,d,wL if proxy=='first' else wR,j,Q)
         elif proxy=='last':
             Mloc=constant_matrix(rmin,d,wR,j,Q)
@@ -192,16 +201,17 @@ def main():
     report={}
     for j in ([int(sys.argv[3])] if len(sys.argv)>3 else [2,3]):
         m=j*j;lm=m*(m-1)
-        c=A(".985");r=A("1.066");wc=flat[0];rows=[]
+        c=A(cfg.get("cut_radius",".985"));entry=A(cfg.get("entry_width",".08"));r=c+A(".001")+entry;wc=flat[0];rows=[]
         for n in range(1,cfg['last_layer']+2):
-            h=A(".09")/n**2;H=A(".0001")*(1-arb(n).sqrt()).exp()
+            h=A(cfg.get("first_h",".09"))/n**2;H=A(cfg.get("high_scale",".0001"))*(1-arb(n).sqrt()).exp()
             L=H*(h/r)**2;rows.append((r,h,H,L));r+=3*h
         stages=[([(c,A(".001"),wc,flat[-1],'flatten')],flat[-1]),
-                ([(A(".986"),A(".08"),flat[-1],rows[0][3],'blend')],(flat[-1]*rows[0][3]).sqrt())]
+                ([(c+A(".001"),entry,flat[-1],rows[0][3],'blend')],(flat[-1]*rows[0][3]).sqrt())]
         for n in range(cfg['last_layer']):
             r,h,H,L=rows[n];LL=rows[n+1][3]
-            legs=[(r,h,L,L,'constant'),(r+h,h/2,L,H,'blend'),
-                  (r+3*h/2,h,H,H,'constant'),(r+5*h/2,h/2,H,LL,'blend')]
+            kind='reciprocal' if n<cfg.get('reciprocal_layers',0) else 'blend'
+            legs=[(r,h,L,L,'constant'),(r+h,h/2,L,H,kind),
+                  (r+3*h/2,h,H,H,'constant'),(r+5*h/2,h/2,H,LL,kind)]
             stages.append((legs,arb(lm).sqrt()*H*h/r**2))
         if 'proved_ninth_flux_intervals' in cfg:
             z=cfg['proved_ninth_flux_intervals'][str(j)]

@@ -53,7 +53,7 @@ def main():
         t = (arb(i)/nstep).union(arb(i+1)/nstep)
         v = tstep[i].union(tstep[i+1])
         slope.append(hi(v*(1-v)*(1/t**2+1/(1-t)**2)))
-    rcut, d, width = map(rational, [".985", ".001", ".08"])
+    rcut, d, width = map(rational, [cfg.get("cut_radius",".985"), ".001", cfg.get("entry_width",".08")])
     nu = rational(".03")
     wcut = nu/(1-nu**2).sqrt()
     flat = [wcut]
@@ -65,8 +65,8 @@ def main():
     cells = []
     r = rcut+d+width
     for n in range(1, 513):
-        h = rational(".09")/n**2
-        high = rational(".0001")*(1-arb(n).sqrt()).exp()
+        h = rational(cfg.get("first_h",".09"))/n**2
+        high = rational(cfg.get("high_scale",".0001"))*(1-arb(n).sqrt()).exp()
         low = high*(h/r)**2
         cells.append((r,h,high,low))
         r += 3*h
@@ -86,7 +86,8 @@ def main():
     stages = [[(rcut,d,wcut,flat[-1],2)], [(rcut+d,width,flat[-1],cells[0][3],1)]]
     for i,(cr,h,H,L) in enumerate(cells):
         L1=cells[i+1][3] if i<511 else w7
-        stages.append([(cr,h,L,L,0),(cr+h,h/2,L,H,1),(cr+3*h/2,h,H,H,0),(cr+5*h/2,h/2,H,L1,1)])
+        blend=4 if i<cfg.get("reciprocal_layers",0) else 1
+        stages.append([(cr,h,L,L,0),(cr+h,h/2,L,H,blend),(cr+3*h/2,h,H,H,0),(cr+5*h/2,h/2,H,L1,blend)])
     stages.extend([[(r,constant,w7,w7,0)],[(r+constant,germ_width,w7,w7,3)]])
     with tempfile.TemporaryDirectory() as temp:
         temp=Path(temp)
@@ -119,6 +120,9 @@ def main():
                         if kind==1:
                             gap=(w1/w0).log()
                             ws=[w0*(gap*t).exp() for t in tstep]
+                        elif kind==4:
+                            gap=abs(1/w1-1/w0)
+                            ws=[1/((1-t)/w0+t/w1) for t in tstep]
                         else:
                             ws=flat
                         table=array("d")
@@ -126,11 +130,13 @@ def main():
                             wrange=ws[i].union(ws[i+1])
                             # The log-step derivative is bounded on the entire subinterval.
                             wr=hi(abs(gap)*slope[i]*wrange/length) if kind==1 else 2.41
+                            if kind==4:
+                                wr=hi(gap*slope[i]*wrange**2/length)
                             table.extend([lo(wrange),hi(wrange),wr])
                         table.tofile(f)
         report={}
         for mode in (2,3):
-            v=subprocess.run([str(exe),str(dat),str(nstep),str(mode)],text=True,capture_output=True)
+            v=subprocess.run([str(exe),str(dat),str(nstep),str(mode),str(lo(rcut)),str(hi(rcut))],text=True,capture_output=True)
             if v.returncode:
                 raise RuntimeError(v.stderr+v.stdout)
             row=json.loads(v.stdout)
@@ -143,7 +149,7 @@ def main():
             row["inverse_attenuation_log10_lower"]=lo(product.log()/arb(10).log())
             row["radial_heights_then_horizontal_amplitudes_through_order_two"]=[hi(x) for x in maxima]
             f,fr,frr,a,da,dda=maxima
-            rmin=rational(".985")
+            rmin=rcut
             # World polar vector entries through two, followed by Cartesian conversion.
             p0=f+2*a; pr=fr+2*da; pu=mode*f+2*(mode+1)*a
             prr=frr+2*dda; pru=mode*fr+2*(mode+1)*da; puu=mode**2*f+2*(mode+1)**2*a
@@ -153,6 +159,12 @@ def main():
             assert row["inverse_attenuation_log_lower"]>hi(arb(600)*arb(10).log())
             assert row["cut"][0]>3 and row["cut"][1]<12
             report[str(mode)]=row
+        if cfg.get("sharp_prefix"):
+            tail_input={**cfg,**cfg["sharp_prefix"],"proved_ninth_flux_intervals":{}}
+            for mode,row in report.items():
+                aa,bb=row["ninth_physical_ratio"]
+                tail_input["proved_ninth_flux_intervals"][mode]=[str(math.nextafter(aa,-math.inf)),str(math.nextafter(bb,math.inf))]
+            (dest/"new-ninth-for-the-same-physical-tail.json").write_text(json.dumps(tail_input))
         (dest/"complete-directed-finite-filter-transfer.json").write_text(json.dumps(report,indent=2)+"\n")
 
 

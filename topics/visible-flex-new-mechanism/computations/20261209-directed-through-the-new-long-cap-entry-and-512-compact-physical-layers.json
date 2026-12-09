@@ -1,0 +1,23 @@
+{
+  "bits": 192,
+  "panels": 2048,
+  "cut_radius": "1.285",
+  "mount_radius": "1.49",
+  "entry_width": ".10",
+  "first_h": ".02",
+  "high_scale": ".00002",
+  "reciprocal_layers": 4,
+  "entry_panels": 8192,
+  "per_blend_panels": 64,
+  "sharp_prefix": {
+    "bits": 256,
+    "order": 24,
+    "base_panels": 512,
+    "last_layer": 8
+  },
+  "actual_source": "0d62814fd824568793d084f70865df4682dbe48a",
+  "actual_configuration": "42d8cd8896b328ca97256df96e4f20bd7d3a4893",
+  "actual_run": 48376110382,
+  "reference_artifact": 16322470597,
+  "scope": "New finite installation and its physical hypersurface tail. Direct all changed material layers, then use its own saved ninth enclosure to refine only the first eight. Uniform infinite-tail proof applies at its true scale."
+}

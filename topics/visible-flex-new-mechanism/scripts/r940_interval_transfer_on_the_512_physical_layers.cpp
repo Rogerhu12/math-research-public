@@ -40,7 +40,7 @@ int main(int argc,char** argv){
  const int n=std::atoi(argv[2]),j=std::atoi(argv[3]),m=j*j,lam=m*(m-1);
  const I w7=readI(in),A7=readI(in),r7=readI(in),wc=readI(in);
  I physical=w7/r7*lam*A7*I(.79,.91);
- std::vector<Stage> stages;
+ std::vector<Stage> stages; I ninth;
  for(int si=515;si>=0;--si){
   I unit=readI(in);
   // Q is a chosen, exactly represented change of units, not a physical datum.
@@ -93,10 +93,12 @@ int main(int argc,char** argv){
   const I bymid=(total.c+total.d*mid)/at;
   const double extent=ub(I(rad)/(I(out.gainlo)*out.gainlo));
   physical=Q*(bymid+sym(extent));
+  if(si==10)ninth=physical;
   stages.push_back(out);
  }
- const I cut=m+(I(.9849999999999999,.9850000000000001)/wc)*physical;
- std::cout<<std::setprecision(17)<<"{\"cut\":["<<cut.a<<","<<cut.b<<"],\"stages\":[";
+ const I cutrad=argc>5?I(std::stod(argv[4]),std::stod(argv[5])):I(.9849999999999999,.9850000000000001);
+ const I cut=m+(cutrad/wc)*physical;
+ std::cout<<std::setprecision(17)<<"{\"cut\":["<<cut.a<<","<<cut.b<<"],\"ninth_physical_ratio\":["<<ninth.a<<","<<ninth.b<<"],\"stages\":[";
  for(int i=stages.size()-1;i>=0;--i){if(i!=(int)stages.size()-1)std::cout<<",";
  const auto &s=stages[i];std::cout<<"["<<s.gainlo<<","<<s.gainhi;
  for(auto z:s.peaks)std::cout<<","<<z;std::cout<<"]";}
