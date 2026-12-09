@@ -1,0 +1,101 @@
+name: E68 exact northern return and wide physical audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-northern-and-wide-exact-audit.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs'
+permissions:
+  contents: read
+jobs:
+  exact-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-effective-matching.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-jost-layer-bounds.mjs
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Run all four complete exact verifiers
+        run: |
+          python - <<'PY'
+          import datetime, hashlib, json, pathlib, shutil, subprocess
+          root=pathlib.Path('topics/visible-flex-exact-nearby/notes')
+          out=pathlib.Path('audit-output')
+          out.mkdir(exist_ok=True)
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          reports=[]
+          names=["2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs","2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs"]
+          for name in names:
+              path=root/name
+              raw=path.read_bytes()
+              blob=subprocess.check_output(['git','rev-parse','HEAD:'+path.as_posix()],text=True).strip()
+              run=subprocess.run(['node',str(path)],text=True,capture_output=True)
+              report={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                      'head':head,'path':path.as_posix(),'blob':blob,
+                      'sha256':hashlib.sha256(raw).hexdigest(),
+                      'returncode':run.returncode,'stdout':run.stdout,'stderr':run.stderr}
+              reports.append(report)
+              shutil.copy2(path,out/name)
+              (out/(name+'.stdout.txt')).write_text(run.stdout+run.stderr)
+              print('E68_EXACT_SOURCE',json.dumps({k:report[k] for k in ['head','path','blob','sha256','returncode']},sort_keys=True),flush=True)
+              print(run.stdout,flush=True)
+              if run.stderr:
+                  print(run.stderr,flush=True)
+          (out/'receipt.json').write_text(json.dumps({'head':head,'reports':reports},indent=2)+'\n')
+          if any(row['returncode'] for row in reports):
+              raise SystemExit('At least one exact verifier failed')
+          print('E68_ALL_FOUR_EXACT_CERTIFICATES_PASSED',flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e68-northern-wide-exact-${{ github.run_id }}-${{ github.run_attempt }}
+          path: audit-output
+          retention-days: 7
