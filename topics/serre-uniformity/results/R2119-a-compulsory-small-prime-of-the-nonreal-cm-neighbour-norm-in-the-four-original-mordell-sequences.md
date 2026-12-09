@@ -108,3 +108,49 @@ The curve has $j=J$, $v_q(h-1)\ge v_q(J-j_0)-O_{d,q}(1)$, and good reduction; th
 One has $h(R_\alpha)\le C_d(1+N\alpha)$, as in §2. Thus if $N\alpha<c_{d,D}\log p$ for a sufficiently small positive constant, then $R_\alpha$ actually equals one of those finitely many elements $\lambda\in k^\times$ in characteristic zero. For $\lambda=1$ the ordinate argument of §2 gives $N\alpha=1$, since $\alpha$ divides $\beta$ and $(\beta,\bar\beta)=1$. For every $\lambda\ne1$ there are only finitely many such $\alpha$, even without this norm bound. Indeed the pair $P=[\alpha]G,\ Q=[\bar\alpha]G$ is rational over the fixed field $kK_0$ and satisfies $w(P)=\lambda w(Q)$. Over the algebraic closure, the degree-three map $M\to\mathbf P^1,\ P\mapsto w(P)$ is cyclic and has branch set $\{0,1,\infty\}$, since $x^3=4c^2w/(1-w)^2$. On the line with coordinate $w(P)$, the two degree-three covers now have branch sets $\{0,1,\infty\}$ and $\{0,\lambda,\infty\}$. Their cyclic cubic function fields are distinct, hence linearly disjoint, and the compositum has group $C_3^2$. Each of the four geometric branch points has ramification index three: inertia in characteristic zero is cyclic and the group has exponent three. Riemann–Hurwitz gives $2g-2=-18+4\cdot6=6$. Our pair meets the unramified locus except for finitely many branch fibres, so it gives a rational point on the smooth genus-four normalization over the same fixed field. Faltings' theorem gives finitely many such pairs. The map $\alpha\mapsto[\alpha]G$ is injective because $G$ is nontorsion. This proves the divisor-norm gap.
 
 Every positive rational divisor $v$ of $V_r$ is a divisor norm of $\beta$: all its supporting rational primes split, and only one prime ideal above each occurs in $(\beta)$; the Eisenstein integers are principal. Increase the fixed upper bound $B_{d,D}$ to cover the finitely many possible small norms as well as the constant $W$ of (1) for this bounded-ratio range. If the full $B_{d,D}$-smooth part of $V_r$ exceeded $B_{d,D}$, the first partial product of its prime factors exceeding that bound would be at most $B_{d,D}^2<c_{d,D}\log p$ for large $p$, contradicting the gap. This smooth part is nontrivial by (1). Since $V_r\to\infty$, its complement is nontrivial as well, and every prime therein is at least $c_{d,D}\log p$. This proves (4). In particular the bounded divisor $\gamma$ in the finite test of §2 may always be taken to be the entire small part as an Eisenstein divisor, up to a unit. Neither (3) nor (4) excludes the remaining norm values having both kinds of factor.
+## 4. Oriented prime supports and an explicit congruence when the complementary index is prime
+
+Fix $D$ as in §3. Take $\gamma\mid\beta$ to contain exactly the bounded prime-ideal part from (4), with all multiplicities, and $s,\alpha_s$ from §2. Then
+
+$$
+       \operatorname{rad}((\gamma))=\operatorname{rad}((\alpha_s))
+            \quad\hbox{as oriented ideals of }\mathbf Z[\zeta],\qquad
+                         \operatorname{rad}(V_s)\mid r-s,\qquad
+           V_s=N\alpha_s=1+6b+12b^2 .
+\tag{5}
+
+$$
+In particular if $r=6l-1$ with $l>3$ prime, every bounded-ratio family of genuine pairs must eventually satisfy
+
+$$
+ \begin{array}{c|c|c}
+  l\bmod3&s&\text{necessary congruence}\\ \hline
+  1&5&l\equiv1\bmod7\\
+  -1&-7&l\equiv-1\bmod19 .
+ \end{array}                                                         \tag{6}
+
+$$
+This is independent of the number or size of the other prime factors of $V_r$. Indeed $n=l,\ n_0=1,\ s=-1+6(l/3)$, and the two $V_s$ equal 7 and 19.
+
+**Proof.** Sections 2 and 3 give the exact identity
+
+$$
+                        R_{\alpha_s}=\pm R_\gamma^e,\qquad
+                           e=(\beta/\gamma)\bmod\pi .
+\tag{7}
+
+$$
+The displayed unit is positive: $w([\xi]G)$ reduces to $-1$ at $d$ for each odd $\xi$, by the fixed good-model two-torsion calculation of §2, so every $R_\xi$ reduces to 1. The divisor argument alone suffices for (5) even with either global sign.
+
+For every prime element $\xi$ of split prime norm $\ell\ne2,3$, there is a good place of $L=kK_0$ with $[\xi]\bar G=\pm T$ and $\operatorname{Ann}_{\mathbf Z[\zeta]}(\bar G)=(\pi\xi)$. Indeed $R_\xi\ne1$ by the ordinate and coprimality argument, and $R_\xi\ne-1$ by reducing at $d$. Since $k$ has only the units $\{\pm1\}$, some $k$-place has nonzero valuation. Its rational $q$ splits in $k$. Choose a conjugate place over it so that $w([\xi]G)$ contributes; interchanging the two $K_0$-embeddings in $L$ exchanges the two contributions. If $q$ is inert in $K_0$, Frobenius would force both $[\pi\xi]\bar G=[\pi\bar\xi]\bar G=O$. Coprimality gives $[\pi]\bar G=O$, impossible for the finite rational $\bar G$ since $c\notin\mathbf F_q$. Hence $q$ splits in both fields. Moreover $q\nmid x(G)=3d A_d^\circ$: the odd factors of the four $A_d^\circ$ are among $5,11,23,29$, all inert in $K_0$, and $d$ ramifies in $k$. Thus $[\pi]\bar G\ne O$. Since $(\xi)$ is prime, the annihilator must be exactly $(\pi\xi)$. At the selected place only the $\xi$ factor contributes, since $(\xi,\bar\xi)=1$ and $[\pi]\bar G\ne O$.
+
+Both $\beta$ and $\alpha_s$ reduce to $\delta$ modulo $\pi$: their rational coefficients $r,s$ are $\delta\bmod3$ and $(1-\zeta)/\pi\equiv1\bmod\pi$. Fix a divisor $\xi\mid\alpha_s$ of norm $>1$ having a primitive place as above, and at that place put $\sigma=\operatorname{sgn}v_w(w([\xi]G))$. Since $(\alpha_s,\bar\alpha_s)=1$, precisely its indicated factor contributes to $R_{\alpha_s}$, with sign $\sigma(\alpha_s/\xi\bmod\pi)$. Equality (7) forces $\xi\mid\gamma$ or $\xi\mid\bar\gamma$, according to which factor meets $T$ or $-T$. Both cannot hold. In the latter case the sign of $v_w(R_\gamma^e)$ would be
+
+$$
+      -\sigma\,(\bar\gamma/\xi\bmod\pi)\,(\beta/\gamma\bmod\pi)
+                         =-\sigma\,(\alpha_s/\xi\bmod\pi),
+
+$$
+because conjugation acts trivially modulo $\pi$. This contradicts (7), so $\xi\mid\gamma$ in the same orientation. Interchanging the two sides, every divisor of $\gamma$ with a primitive place must divide $\alpha_s$, with the same sign calculation since $\beta\equiv\alpha_s\bmod\pi$. Applying the threshold-free prime-ideal assertion gives the radical equality in (5).
+
+Finally $\beta-\alpha_s=(r-s)/\pi$. Every common oriented prime ideal divides this difference, so its rational prime divides $r-s$, since $\pi$ is a unit there. This completes (5) and (6). The two congruences still permit genuine arithmetic progressions of prime candidates; no existence of perfect powers in them, or unconditional exclusion of them all, is implied.
