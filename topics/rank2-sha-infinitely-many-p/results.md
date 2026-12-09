@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1526（全部平衡七角色强制的共同整椭圆截面）**。固定有限old Schwartz字母表通过同一有限Heisenberg标架代数化；源norm-one环面积分在真实Gaussian与unit角色上逐项抵消，七处加性Fourier只除七幂。任意七幂挠点的同向对称theta提升给联合p整值。以R=[Dp^m]Z将p^m q^-1化为真整映射D adj(q)，再用[2]消去对称Pic0二挠，使整壳所有项落同一刚体线丛。原通常主部无限迫使完整角对数section H_m属于p^{2m}，由prime-to-p挠点稠密推出全部系数的整除。完整division/Jacobi矩阵已列明；各项自身核极先消去，尚须找无穷研究p上的一个存活系数，零因子不同不自动给线性独立。[完整证明](results/R1526-a-common-integral-elliptic-section-for-all-balanced-seven-tests.md)。
+
 - **R1525（保留原225曲线的平衡七角色与有限层有向同余）**。取AI(ψ300ν)与Ων=Ω/ν，primitive因子严格为ψ225和ψ400ν²；原2、3、5及惯研究p的全部测试不变。七处两单位Schwartz函数给完整wild Fourier筛；真实normalizer/intertwiner比值z^e(1−z′)/(1−z)将Hermitian两Euler因子转为有向(1−ψ225(λ)[λ]/7)²。故原通常Sha_p无限迫使每个新族的首导数为零，并逐ν、逐m给整权norm-p^{2m}壳角对数和属p^{2m}。新结论不假设统一斜率误差；联合全局整theta标架与存活壳系数仍需证明，局部矩阵值不代替全局theta值。[完整证明](results/R1525-balanced-seven-characters-fix-the-original-curve-and-its-finite-signed-congruences.md)。
 
 - **R1524（三个固定有理映射与原全纯迹的四层整同余）**。原648旧标的两约化型角分量经三个非平E[2]角色，真实下降为P1上固定simple-pole微分；三个四次Jacobi映射统一到同一个B(X)=Σ[X^n](1+12X+48X²)^−1/2·X^n/(2n+1)。Lagrange留数给648个互异固定45-division坐标上的精确迹。普通支先用各G_i(0)=0精确消去唯一p分母项；惯支由Cartier付整性。原Frobenius残数的常数和exact为零，得模p⁴的真Fermat商与三截断log项。测试仍需无穷研究p的非消；挠点Coleman log的正则化不替代截断边界项。[完整证明](results/R1524-three-fixed-rational-pencil-maps-and-four-integral-digits-of-the-native-trace.md)。

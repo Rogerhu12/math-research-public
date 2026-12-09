@@ -405,3 +405,7 @@
 2026-12-09 11:31:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1525。取AI(ψ300ν)与Ων=Ω/ν，primitive因子严格为ψ225和ψ400ν²；原2、3、5及惯研究p的全部测试不变。七处两单位Schwartz函数给完整wild Fourier筛；真实normalizer/intertwiner比值z^e(1−z′)/(1−z)将Hermitian两Euler因子转为有向(1−ψ225(λ)[λ]/7)²。故原通常Sha_p无限迫使每个新族的首导数为零，并逐ν、逐m给整权norm-p^{2m}壳角对数和属p^{2m}。新结论不假设统一斜率误差；联合全局整theta标架与存活壳系数仍需证明，局部矩阵值不代替全局theta值。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 11:31:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 11:39:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1526。固定有限old Schwartz字母表通过同一有限Heisenberg标架代数化；源norm-one环面积分在真实Gaussian与unit角色上逐项抵消，七处加性Fourier只除七幂。任意七幂挠点的同向对称theta提升给联合p整值。以R=[Dp^m]Z将p^m q^-1化为真整映射D adj(q)，再用[2]消去对称Pic0二挠，使整壳所有项落同一刚体线丛。原通常主部无限迫使完整角对数section H_m属于p^{2m}，由prime-to-p挠点稠密推出全部系数的整除。完整division/Jacobi矩阵已列明；各项自身核极先消去，尚须找无穷研究p上的一个存活系数，零因子不同不自动给线性独立。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 11:39:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
