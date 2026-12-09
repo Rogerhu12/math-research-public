@@ -152,3 +152,73 @@ Here $p\equiv5\bmod6$. This is the origin of the estimate rather than an assumpt
 To bound the dimension, take the base function $f$ and the functions $f(a\,\cdot)-f$ for each integer $a\equiv1\bmod6,\ 7\le a\le\sqrt p$, with the argument always reduced modulo $p$ before evaluation. The difference vanishes at all positive representatives $j<p/a$. At $j=\lceil p/a\rceil$ and $j=\lceil p/a\rceil+1$ the argument wraps around exactly once; indeed $a\ge7$, $p\ge41$, $a\le\sqrt p$. Its residue modulo 6 is now $j+1$. From the six displayed values, $f(j+1)-f(j)$ cannot vanish at two successive integers. Thus the first nonzero position is one of those two. For two successive allowed indices $a,a+6\le\sqrt p$, the difference of the thresholds is $6p/(a(a+6))>6$. The corresponding first nonzero positions are distinct; the functions are linearly independent by ordering them by these positions. The base function adds one dimension since its value at $j=2$ is nonzero, while every difference vanishes there. If there is no such $a$, the same base gives one dimension. This proves (3). Distinct $m$'s have distinct characters modulo $p$, hence yield independent cyclic summands of order $p^s$ in the subgroup they generate, by the integral character idempotents over $\mathbf Z_p$.
 
 The resulting test on the relative minus group uses only the one real quadratic resolvent and $p$. For instance its relative $p$-rank below (3) excludes the original Fermat branch already with $s=1$, and a smaller relative $p$-valuation than the displayed lower bound excludes that value of $s$. It does not presume that a moving relative class group has bounded rank.
+
+## 5. A linear number of characters and a second quadratic test
+
+Under the hypotheses of §§1–4 write $h=(p-1)/2$, $K=k(\zeta_p)$. The number of distinct relative minus characters in which §4 gives an ordinary ideal class of order $p^s$ is at least
+
+$$
+   \left\lceil h-\frac{h}{2\log p}
+                  \log\!\left(\frac{4(p-2)}{3}\right)\right\rceil
+                   =\left(\frac14+O(1/\log p)\right)p.                \tag{5}
+
+$$
+This is uniform in the moving cubic and its resolvent. When $p\equiv5\bmod12$, one of the characters is always
+$\chi_k\widetilde\omega^{(p+1)/2}$. This gives a second test on a quadratic number field in addition to (2). For the real quadratic field
+
+$$
+                   k'=\mathbf Q\!\left(\sqrt{p\,\operatorname{disc}k}\right)
+
+$$
+and its ramified prime $\mathfrak p$ over $p$, there is the necessary condition
+
+$$
+     p\mid h(k')\quad\text{or}\quad
+                \varepsilon_{k'}^{\,p-1}\equiv1\bmod\mathfrak p^3.    \tag{6}
+
+$$
+In particular one can exclude the original Fermat branch using (6) even when both tests on $k$ in (2) are inconclusive. More explicitly, in the ordinary dyadic case with $p\nmid h(F)$ and the unit map of the moving cubic injective modulo $p$, failure of either necessary disjunction (2), (6) excludes the original first layer. The two quadratic fields here are determined by the same original $E,p$.
+
+For the proof let $f_0(j)=f(j)/(1+z_0^{-1})$ be the six-periodic integer array from §4, on positive representatives $j=1,\dots,p-1$. For $u(j)={\boldsymbol 1}_{j\equiv1\bmod3}$ on these representatives the identity
+
+$$
+          f_0(j)=1-u(j)-2u(j/2\bmod p)                                \tag{7}
+
+$$
+is exact: the three terms separate the residue classes $1,4$, the classes $2,3$, and the classes $0,5$ modulo 6. In $u(j/2\bmod p)$ the argument is first reduced to the same positive interval; $p\equiv5\bmod6$ is used in the wrap for odd $j$.
+
+Let $\kappa$ be a nontrivial even complex character modulo $p$. Its full sum is zero. Write $\chi_{-3}$ for the nontrivial character modulo 3. Equation (7) gives
+
+$$
+ H_\kappa:=\sum_{j=1}^{p-1}\kappa(j)f_0(j)
+       =-(1+2\kappa(2))\sum_{\substack{1\le j<p\\j\equiv1\bmod3}}\kappa(j)
+       =-(1+2\kappa(2))L(0,\kappa\chi_{-3}).                           \tag{8}
+
+$$
+For the last equality use the finite special-value identity
+$L(0,\xi)=-(3p)^{-1}\sum_{n=1}^{3p}n\xi(n)$ for the primitive odd
+$\xi=\kappa\chi_{-3}$. Group the terms $n=j+bp$, $b=0,1,2$. The coefficient of $j$ sums to zero and $\sum b\chi_{-3}(j+bp)$ is $1,-2,1$ for $j=0,1,2\bmod3$, respectively. The conductor of $\xi$ is $3p$ because both component characters are primitive of coprime conductors. The Dirichlet functional equation for an odd primitive character identifies the nonvanishing of $L(0,\xi)$ with the classical nonvanishing of $L(1,\bar\xi)$. Consequently every complex $H_\kappa$ in (8) is nonzero, as $|2\kappa(2)|=2$. The value for the trivial character is $-2$, by the six-term table and $p\equiv5\bmod6$.
+
+The product of the $H_\kappa$ for all $h$ even characters is a nonzero rational integer: the factors are algebraic integers and the whole collection is Galois-stable. Embed their coefficient field $\mathbf Q(\mu_{p-1})$ at one prime above $p$. This prime has local degree and ramification index one. Every factor reducing to zero contributes at least one to the valuation of the integer product. For the archimedean absolute value use Parseval on $\mathbf F_p^\times$; the odd characters have zero coefficients because $f_0$ is even. Exactly $2(p-2)/3$ of its entries have absolute value one. Hence
+
+$$
+ \frac1h\sum_{\kappa\ \mathrm{even}} |H_\kappa|^2
+   =\frac{p-1}{h}\sum_{1\le j<p}|f_0(j)|^2
+   =\frac{4(p-2)}{3}.
+
+$$
+The arithmetic-geometric mean inequality bounds the product by
+$(4(p-2)/3)^{h/2}$. Its valuation therefore bounds the number of zero residual moments from above by $h\log(4(p-2)/3)/(2\log p)$. Reduction of all complex characters at this single prime gives every character $j\mapsto j^e$ with $0\le e<p-1$ even exactly once. Each surviving $e>0$ gives $m=e+1$ by (4), and the trivial character is paid by §2. This proves (5).
+
+Now suppose $p\equiv5\bmod12$, so the quadratic character
+$\kappa=(\cdot/p)$ is even. Then $\kappa\chi_{-3}$ is the quadratic character of the fundamental discriminant $-3p$. Dirichlet's imaginary quadratic class number formula at zero gives
+$L(0,\kappa\chi_{-3})=h(\mathbf Q(\sqrt{-3p}))$, because the only units are $\pm1$. This positive integer is strictly less than $p$ for every $p>37$ here. Indeed the same formula at one bounds it by
+$\sqrt{3p}(\log(3p)+2)/\pi$: for a nonprincipal character of conductor $d$ the first $d$ terms of $L(1)$ are bounded by $1+\log d$, and summation by parts with the period sum zero bounds the remaining tail by one. The claimed strict inequality follows from $\log(3p)+2<\pi\sqrt{p/3}$ at 41 and the increasing difference thereafter. The other factor $1+2\kappa(2)$ is $3$ or $-1$. Thus the Legendre moment never vanishes modulo $p$. This proves the stated individual character, even at depth one.
+
+Apply the ordinary class field and Kummer pairing argument of §3 to a one-dimensional quotient of this component. Its radical character is $\chi_k\omega^{1-(p+1)/2}=\chi_k\kappa$, which cuts out $k'$. Since $[K:k']=p-1$, a representative of the nontrivial radical line descends by norm to $k'^\times$, with all finite valuations divisible by $p$. At the ramified prime of $k'$, the extension $K_p/k'_{\mathfrak p}$ is abelian and has degree prime to $p$. Its unramified extension of degree at most $p$ is contained in its composite with the unramified degree-$p$ extension of $k'_{\mathfrak p}$. A nontrivial pure $p$-th root of an element of $k'_{\mathfrak p}$ cannot lie in this abelian composite: the field it generates would be a nonnormal degree-$p$ extension, as $[k'_{\mathfrak p}(\mu_p):k'_{\mathfrak p}]>1$ divides $p-1$. Thus the representative is a $p$-th power at $\mathfrak p$. If $p\nmid h(k')$, the class is represented by an ordinary unit, forcing the fundamental unit to be a $p$-th power there. The residue field is $\mathbf F_p$, the absolute ramification index is two, and the logarithm is an isomorphism on the principal units since $p>3$. Multiplication by $p$ on $\mathfrak p$ has image $\mathfrak p^3$, giving (6).
+
+The complex evaluations in this argument certify nonvanishing of the integer product before estimation; an individual complex nonzero value does not suffice for its residual moment. Estimate (5) allows the relative class group to grow with $k,p$.
+
+### References for the classical analytic inputs in §5
+
+The finite value at zero, functional equation and nonvanishing at one are used in their primitive-character forms; see [NIST DLMF, §25.15, equations (5), (9), (10)](https://dlmf.nist.gov/25.15). The quadratic class number formula follows by specializing the analytic class number formula to signature (0,1), regulator one and two roots of unity; see [A. V. Sutherland, 18.785 Lecture 19 (2017), p. 1](https://math.mit.edu/classes/18.785/2017fa/LectureNotes19.pdf). The finite-sum identity, Parseval estimate and the bound below p needed here are derived above; no conjectural nonvanishing is assumed.

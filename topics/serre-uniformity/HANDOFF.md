@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：real_resolvent_linear_rank
+
+**R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent**（已证明）：[完整证明](results/R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent.md)。自己的 $p$ 有非三倍正J接触、实际二分分裂域L全实时，k为实际实二次预解域且p在k未歧惰。若同一原λ与1−λ在L内均为p^s次幂，用六个真实标签的交替积及ω投影构造k(ζ_p)普通类群χ_k·ω分量的精确p^s阶元；它在minus部且对Q(ζ_p)范数零，圆分导子只用p。核心首π位为非Fp的6(2Ybar−1)，与CM单位/自身共轭比只能为根单位相撞，付精确阶。class-field/Kummer配对把首层降回k，迫p|h(k)或实基本单位ε_k^(p²−1)≡1 modp²。结合变化小F的真实类群/局地单位核及ordinary dyadic条件，给只检查度≤3域的明确原首层排除。所有k/F可无界；不假设这四个测试自动通过。 §4另付至少 $1+\lfloor(\sqrt p-1)/6\rfloor$ 个不同奇角色χ_k·ω^m，各有精确p^s阶的独立ordinary类。有限矩C_m(y0)及6周期乘法平移首非零位置给符号性√p下界；relative p-rank或p-valuation不足即可排对应原全局幂层，未预设变化类群上界。 §5再将独立角色数加强到 $\lceil h-h\log(4(p-2)/3)/(2\log p)\rceil=(1/4+O(1/\log p))p$，其中h=(p−1)/2。有限6周期和等于Dirichlet L(0)后，整数乘积及Parseval控制模p零矩；p5(12)的Legendre矩由h(−3p)<p必非零，再迫k′=Q√(p disc k)有p|h(k′)或ε_k′^(p−1)≡1 mod𝔭³。各条件仍作用于同一原全局幂分支，不假设变化普通类群或单位核自动小。
+
+根全文独核 b3ba24a 的6周期精确式、原始奇角色L(0)有限和、非零整数乘积在p完全分裂处的valuation计数、Parseval/AMGM及ceil。Legendre行用标准类数公式自行付h(−3p)<p；Kummer反射角色、下降度p互素、局地纯根非正规与ramification e=2给𝔭³阈值均核。补核NIST和MIT原始公式。未把复非零当模p非零，不假设Leopoldt或变化类群上界。
+
+本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
