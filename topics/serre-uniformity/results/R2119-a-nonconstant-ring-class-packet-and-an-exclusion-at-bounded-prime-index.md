@@ -48,6 +48,8 @@ $$
 $$
    At integral $J$ the same assertion holds with the additional fixed threshold $P_0(4)$. These tests apply to any actual $B$ in the indicated $K$-isogeny class. The hypotheses are compatible with positive Mordell–Weil rank for infinitely many distinct rational target twists.
 
+Section 5 also removes the class-number-one and unit-index equality in (1) when the original ideal class group has exponent at most two, with the stated local conditions at its ramified primes. It covers every odd fundamental discriminant and both actual quotient indices; the additional dyadic case at index two retains its explicit Artin condition. The true aggregation over the entire kernel is constructed there, with the bound obtained by replacing $b_X$ by $b_XJ_K$.
+
 ## 1. From the original marks to a period array
 
 The full projective image gives $\operatorname{Gal}(D_E/K)=C_n$. The original principal-ideal/inertia theorem gives $D_E^{C_n[d]}\subset H_p(K)$, with cyclic degree $t$ over $K$. On the other hand the ring-class formula at the inert prime gives $[H_p(K):K]=h_K(p+1)/u_K=t$ under (1). Thus these are the same field, and $T=\operatorname{Gal}(H_p(K)/K)=C_n/C_n[d]$. The full rotation inertia at $p$ has order $n/e$ with $e\mid3,n$, hence $e=1$; every nontrivial subextension over $K$ of this packet is ramified at $p$. Since $p>3,\ p\equiv1\bmod3$, $KM/K$ is unramified there, and $M$ is not contained in any of the character fields $K_\chi$.
@@ -136,3 +138,60 @@ $$
 For $p>\max(36I_m^2,64)$, $4\|f_m\|_\infty<\sqrt p$. For $m=1$ this follows from $\|f_1\|_\infty=2$; otherwise each $q\mid m$ is at least 5 and $(q+1)/(q(q-1))\le3/10$, so $8\prod_{q\mid m}(q+1)\le(12/5)I_m$. The displayed identity implies $|a+b|<1$ by Hasse. Thus $a+b=0$, and $a_p(A_{16m^3})\ne0$ because $p$ splits in $M$, is good and ordinary. Hence $a=b=0$. Every class would then have $f_m=0$, contrary to the construction. This proves (4). If $J$ is integral, the order-$\ell$ projection is still nonzero for $p>P_0(4)$ by the fixed-short-sum theorem. See [a faithful rotation character at the coefficient prime of every original curve](R2119-a-faithful-rotation-character-at-the-coefficient-prime-of-every-original-curve.md).
 
 Finally take $K=\mathbf Q(\sqrt{-7})$ and positive $x\equiv1\bmod12$. Set $r=x^3+16=mz^2$ with $m>0$ squarefree. Then $r\equiv1\bmod4,\ r\equiv2\bmod3,\ 7\nmid r$ (the cubes mod 7 are $0,1,-1$); hence all the stated odd twist and coprimality conditions hold. The rational point $(rx,r^2)$ on $A_{16r^3}$ transfers to $A_{16m^3}(\mathbf Q)$. Over $\mathbf Q(\sqrt r)$ its image on $A_{16}$ has abscissa $x$. Only finitely many such points can be torsion: they have degree at most two and canonical height zero on the fixed curve, so Northcott applies. Infinitely many distinct $m$ occur since, for each fixed $m$, $x^3+16=mz^2$ has only finitely many integral solutions by Siegel. Each positive-rank target permits infinitely many distinct rational pairs $c_4,c_6$ with $c_6^2=c_4^3+16m^3$, using multiples of its point. The associated smooth rational curves $y^2=x^3-(c_4/48)x-c_6/864$ realize these source invariants; $J$ varies, and hence all but finitely many choices have non-CM rational $J$. This verifies compatibility with a nontorsion rational source point. Exceptional primes or a prescribed rotation field for any of those curves have not been asserted. Bounds (2)–(4) concern those inputs for which the original exceptional-prime hypothesis actually holds. The variable-level bound retains its displayed dependence on $I_m$; it gives no absolute bound on exceptional primes as $m$ varies freely.
+
+
+## 5. Every class fixed by complex conjugation, both original quotient indices, and the full aggregation over the true kernel
+
+The degree equality (1) is unnecessary in the following setting. Let $K=\mathbf Q(\sqrt{d_K})\ne M,\mathbf Q(i)$, with $d_K<0$ squarefree, and suppose every ideal class has order dividing two. Let $\mathcal R$ be the set of primes ramified in $K$ and put
+
+$$
+                     J_K=\prod_{q\in\mathcal R}(q+1).
+
+$$
+Keep the actual $p,E,B,A,C_n,d,t$ and the definite transfer data in the theorem. Suppose in addition that $A,\mathcal B,U$ are unramified or split-maximal as appropriate at every $q\in\mathcal R$: $A$ is good, $\mathcal B_q=M_2(\mathbf Q_q)$, and $U_q$ is maximal. In particular the characteristic of such a place is distinct from the inert prime $p$. Any one of the following hypotheses suffices:
+
+* $d=1$;
+* every ramified prime divides $d_K$ (all odd fundamental discriminants and also even squarefree $d_K$);
+* $d=2,\ d_K$ is odd and $2$ ramifies in $K$, and the unramified Artin symbol of the dyadic ramified prime ideal of $K$ is trivial in $F=D_E^{C_n[2]}$.
+
+Then **parts 1 and 2 hold with $b_XJ_K$ in place of $b_X$**, for every such actual rotation field and transfer. In particular the results apply to every odd fundamental $D_K$ of ideal class group exponent at most two and both genuine indices $d=1,2$; the order of that class group does not replace the norm index in the bound. The maximum in (3) uses a good split $v\nmid D_K$ outside the given levels. For the explicit $A_{16m^3}$ transfers, retain $3$ inert, $(m,6D_K)=1$ and use $b_X\le3 I_m$ as before. This gives the upper alternatives $p\le36I_m^2 J_K^2$ or a missing nontrivial order, and the bound $\max\{v,P_0(2s),36I_m^2J_K^2 I_v(s)^2\}$ when $p+1=s\ell$. These include fixed positive-rank targets with the true $p\equiv7\bmod12$ and $u_K=1$; for instance $K=\mathbf Q(\sqrt{-7})$ has $J_K=8$. Under the same hypotheses and $p+1=2\ell$, a nonintegral input satisfies the effective upper bound
+
+$$
+                p\ \le\ \max\{36I_m^2J_K^2,\
+                                  64(2^{|\mathcal R|}I_m)^2\}.       \tag{10}
+
+$$
+The dyadic Artin condition in the third case is an explicit extra condition on $F$, not a claimed consequence of its degree.
+
+Here is the proof. Normalize $x_0$ to the identity by conjugating the level/embedding as in §1. Write $\mathcal P=\operatorname{Pic}(\mathbf Z+p\mathcal O_K)$, $T=C_n/C_n[d]$ as before; this time the restriction $\mathcal P\longrightarrow T$ is a **surjection**, not in general an isomorphism. There are no extra units, so the local subgroup $P_p=\mathcal O_{K,p}^\times/(\mathbf Z_p^\times(1+p\mathcal O_{K,p}))$ inserts as a cyclic group of order $n$ in $\mathcal P$. It surjects onto $T$ by the full actual $p$-inertia, with kernel of order $d$. The kernel $H$ of $\mathcal P\to T$ has order $dh_K$, and $P_p$ surjects onto $\mathcal P/H$.
+
+Choose for each $q\in\mathcal R$ a local uniformizer $w_q\in K_q$ of the quadratic ramified field, and view it as a finite idele supported only there. If $q\mid d_K$, choose $w_q=\sqrt{d_K}$ at $q$. In the ring class group $[w_q]$ has order at most two, since the square of the ramified ideal is the rational ideal $(q)$, and all local units at $q\ne p$ are ignored. The subgroup $G_0$ generated by these classes is elementary abelian of order $2^{|\mathcal R|}$; its image in the maximal-order class group is all of that group, and its kernel there is the unique involution $z$ in $P_p$. For clarity, in this assertion the product giving $z$ is over primes dividing $d_K$, omitting 2 when it ramifies but $d_K$ is odd. To verify the assertion, conjugation fixes every ideal class since it acts by inversion. If $\mathfrak a/\bar{\mathfrak a}=(\alpha)$, then $N\alpha=1$ (positive rational unit), so $\alpha=\delta/\bar\delta$ by Hilbert 90. Dividing $\mathfrak a$ by $(\delta)$ gives a conjugation-stable fractional ideal. Outside the ramified factors such an ideal is rational up to rational scalars; at the ramified factors squares are rational. For any principal product of distinct ramified primes its generator $z'$ has $z'/\bar z'\in\{\pm1\}$. It is either rational, giving the empty subset, or a rational multiple of $\sqrt{d_K}$, giving exactly the primes dividing $d_K$. These are the only relations in the maximal-order group. In $\mathcal P$ the latter product equals the class of the $p$-component $(\sqrt{d_K})^{-1}$ by division by this global element and by units at the other places. Its reduction is trace zero and noncentral at the odd inert $p$, so is the unique nontrivial involution on the $n$ directions. Thus this relation has not become an identity in $\mathcal P$. In particular $h_K=2^{|\mathcal R|-1}$.
+
+If $d=1$, the image of $G_0$ in $T$ has order two: all its elements have order at most two and $z$ remains nontrivial. Its kernel in $G_0$ has order $h_K$, so
+
+$$
+                  H=\ker(G_0\longrightarrow T)
+
+$$
+in this case. Its precise index-two subgroup may depend on $E$.
+
+If $d=2$, use also the true faithful projective character $\gamma$ of $\operatorname{Gal}(D_E/K)=C_n$, prior to quotienting. It is trivial on embedded rational ideles. Indeed the inclusion of rational ideles is the transfer from $G_{\mathbf Q}^{\rm ab}$ to $G_K^{\rm ab}$ under reciprocity. In a dihedral group with rotations $C_n$, transfer of a rotation is its product with its conjugate inverse, and transfer of a reflection is its square; both are identities. Hence for $q\mid d_K$ the actual $\gamma(w_q)$ has order dividing two **even if $\gamma$ ramifies at that prime**, because $w_q^2$ is a rational local idele. Its image in $T$ vanishes. When there is an extra dyadic prime not dividing $d_K$ we use exactly the trivial Artin condition stated above: $F/K$ is unramified there as a subextension of $H_p(K)/K$. We now have $G_0\subset H$, with both orders $2h_K$, so here $H=G_0$. In all the indicated cases **every term in the true aggregation** over the kernel can therefore be represented away from $p$ by a distinct subset of the fixed $w_q$. No class representatives of high or varying $p$-conductor have been silently inserted.
+
+Let $f$ be a pure nonzero transfer vector, spherical at the ramified rational places $q\in\mathcal R$. Set
+
+$$
+              f_H=\sum_{S:\ [\prod_{q\in S}w_q]\in H}
+                             \pi\!\left(\prod_{q\in S}w_q\right)f .     \tag{11}
+
+$$
+There is exactly one term for every member of $H$. For each $q$, $w_q$ carries the base local lattice to an index-$q$ sublattice, since $\mathcal O_{K,q}$ acts on it and $v_q(Nw_q)=1$. A spherical vector and its translate by this particular neighbor are linearly independent. If they were proportional, so would all $q+1$ translates be with the same scalar: the maximal compact acts transitively on the neighbors and fixes the base vector. Unitarity gives that scalar absolute value one, contrary to $ |a_q(A)|\le2\sqrt q<q+1$. Taking tensor products of these independent pairs proves independence of all the subset translates in (11). In particular $f_H\ne0$, regardless of the selected index-two subgroup or of the value of the untwisted maximal-order period. It is a cuspidal vector in the same representation. The level $U'$ which preserves every old vertex and its $w_q$-neighbor at $q\in\mathcal R$ has index $J_K$ in $U$. Each local edge stabilizer is conjugate to an Iwahori subgroup, contains all $\mathcal O_{K,q}^\times$ in the chosen embedding, and still has full determinant on units. Thus $b_{X'}\le b_XJ_K$.
+
+For $u\in P_p$, commutativity of the torus and the disjoint supports of $u,w_q,x_1$ give the exact equality
+
+$$
+           f_H(u x_1)=\sum_{a\in H} f(a u x_1).
+
+$$
+Here $x_1$ has its only nonidentity component at $p$. In particular these $n$ local neighbor values factor through $T$, with equal fibers $d$. Their Fourier series on $T$ is exactly that of the original toric array aggregated over every class in the true $H$. Its coefficients are the full toric periods of $f$ for those $\chi$ factoring through the actual field $F$, up to a nonzero scalar. We have not replaced the sum on the right by a single value in an unobserved ideal class. If all nontrivial periods vanished, these neighbor values would be constant. By one-step positivity for $U'$ they include every value of the nonconstant function $f_H$. This proves (2) and the second-layer exclusion above the new threshold.
+
+The auxiliary split segment in §3 is disjoint from $\mathcal R$, so (11) carries the $k+1$ independent split translates to $k+1$ independent vectors: their common complementary tensor is the same nonzero subset sum. At the doubly refined level one-step evaluation from $x_0$ again sees every class. The map into functions on $T$ given by these aggregated values is therefore injective on this $k+1$ dimensional space. The same argument with all orders divisible by $\ell$ yields (3). For (10), $p+1=2\ell$ forces $d=1$. The signed integer vector of §4 remains spherical at every $q\in\mathcal R$, and (11) is integer valued, with $\|f_H\|_\infty\le 2^{|\mathcal R|}\,2\prod_{q\mid m}(q+1)\le 2^{|\mathcal R|+1}I_m$ for $m>1$, with the same bound at $m=1$. It still has Hecke eigenvalue $a_p(A)$. Apply the even/odd argument of §4 to $f_H$ across the $n$ raw directions; this time the valid Fourier coordinates were obtained by (11). This proves (10). No assumption on the size of the original Mordell–Weil group or on the prior existence of an exceptional curve for a given $K,m,p$ enters these estimates.
