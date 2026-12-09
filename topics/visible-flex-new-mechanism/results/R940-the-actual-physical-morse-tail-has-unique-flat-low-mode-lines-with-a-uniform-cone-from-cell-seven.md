@@ -354,6 +354,8 @@ Zero extension across the outer flat annulus is C-infinity. This statement conce
 
 The exact complete-tail parameters are frozen in computations/20261209-explicit-low-mode-infinite-morse-tail-and-directed-constants.json. The scalar verification script is scripts/r940_check_uniform_constants_for_the_actual_low_mode_infinite_morse_tail.py. It uses 256-bit directed Arb arithmetic for the explicit inequalities in this proof, and exact rational cancellation for the constant and first-order coefficients.
 
-The native run receipt will be added after it returns. The analytic estimates above quantify all n≥7; the native job checks the reduced scalar bounds, not finitely many n as a substitute for that quantifier.
+All 36 directed scalar checks returned successfully in run 48329805753, job 148394815980, triggered by 5834a72849b24edd6e6942521d551e92a331b524. The exact reduced lower bound for Q is enclosed near 91254.46203132955, strictly above 80000. Source blob: 6aa6d6dc3adafbfabc81b77f471fdccf8cba4cbf; configuration blob: f85f5edf78bdf661b2350cd118fbdc468a9d8f69. Configuration SHA-256: 8155938bf2fe53cc5d21ca6b6f1c40513b24da6d8be94c1fe23d8578fd38db2e. Output SHA-256: a0429ebfe3671fdd46958483eec2d1568696f2bd5c654857eebc211772d1b98a. Artifact 16297378599 is 3138 bytes, archive SHA-256 e2cd1ade51fce12094e5916789a21b058279672c58799c0023615fe897839233. Actual check runtime was .000732959 seconds; the native receipt also verifies source/config blobs against the triggering tree.
+
+The analytic estimates above quantify all n≥7; the native job checks the reduced scalar bounds, not finitely many n as a substitute for that quantifier.
 
 The actual infinite line lies between the two cone terminal data already used at depth 7 in the physical-prefix computation. The displayed finite-prefix agreement remains numerical until the finite transfer and initial-germ remainder are enclosed. The fixed-metric macroscopic closed family remains open.
