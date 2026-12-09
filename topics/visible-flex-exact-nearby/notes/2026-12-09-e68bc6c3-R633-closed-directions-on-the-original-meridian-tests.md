@@ -80,3 +80,25 @@ Run 48353884255 used source 78d512b707a0425e372b471d0f0c1ff018624873 and workflo
 | 148481617977 north | 16:49:33.101136703 | 5d4608d754e8e2242a070643251a96dd1e7f5e14 |
 | 148481618935 south | 16:49:31.868131893 | 5d4608d754e8e2242a070643251a96dd1e7f5e14 |
 | 148482867908 collect | 16:51:14.788366162 | aa68b16832297e2f4d3a465c5897bb20a1a141da |
+
+## The interior coalescence on every retained material test
+
+Let \(I\) be only the change in the original negative waves from coalescing short P7 cells and selecting their common end jets. Both fixed endpoint heights remain unchanged. Extend \(I\) by zero from the two fixed wave faces. For either unnormalized ray let \(I_t,I_a,I_v\) bound the radial, physical angular and value norms. They are given by the absolute ray coefficients times the three original measured rows \((3.387552\,10^{-8},1.084239\,10^{-8}), (3.629207\,10^{-13},9.588506\,10^{-14}), (1.890324\,10^{-16},8.273984\,10^{-17})\). This extension is continuous in \(H^1\). On the 1944 complete material elements meeting its support, \(h_{\min}>.00043684536\), and
+\[
+ \sum_e\sup_{\tau\in e}\|I(\tau)\|_2^2
+ \le I_v^2/h_{\min}+2I_v I_t .
+\]
+Indeed in each cell there is a time whose squared height is at most the cell average. Integrating the time derivative of the squared norm and summing proves the estimate.
+
+Integrate the two terms in \(I_\tau D_b q_\tau\) and \(I_\tau S_b q_\theta\) by parts against the original, retained P6 test \(q\). On each cell the endpoint and internal-variation contributions cost at most its supremum of \(\|I\|_2\) times \((2\sup|D_b|+\operatorname{TV}D_b)\sup\|q_\tau\|_2+(2\sup|S_b|+\operatorname{TV}S_b)\sup\|q_\theta\|_2\). Thus the two traces at every material node are paid separately even if \(q_\tau\) jumps. The cubic total variations use the full signed 709 coefficients, the derivative of each cubic, and the complete Fourier difference of its one-sided limits at every internal native junction. The two polynomial endpoint factors are \(6/\sqrt h, 7/\sqrt h\). The volume derivatives cost \(\sqrt{1260}\sup|D_b|\|q_\tau\|_2/h+1062\sup|S_b|\|q_\tau\|_2\), since the maximum physical angular frequency is 1062 and the squared Hilbert-Schmidt norm of differentiation from normalized \(P_5\) is \(1260/h^2\).
+
+The difference between the true and cubic \(D,S\) uses the complete mother-bank allowance, twice its Fourier tail, and the R608 differences of \(C,M,W\) with \(J=W^{-3/2}\). All other physical slots retain the full \(M\) bound above. The ordinary dual uses the three installed \(W_t,W_a,W_v\) under their individual square roots, followed by one Euclidean sum. The following are upper bounds after division by the corresponding ray norm.
+
+| Floor | Positive ray | Negative ray |
+|---|---:|---:|
+| \(4.79154174\,10^{-10}\) | .000060510398 | .000079961744 |
+| \(2.43\,10^{-10}\) | .000063141206 | .000083438340 |
+
+For arbitrary zero-node tests the independent **unweighted \(H^1\) dual** bounds from the original three slots are \(7.302672\,10^{-7},1.048655\,10^{-6}\) before ray normalization. A comparison using the pure derivative norm requires its own Poincaré or \(J\) transfer. The derivative-only representative and its signed scalar cross term are independent quantities. The two restored shoulders, the positive fields, and the new four meridian responses are outside this estimate.
+
+Run 48357312986, job 148493980843, artifact 16310394792. The ZIP SHA-256 is ce53ebdc8017fdc382e7fbddf911536ea5a9ab673e87363040c33f7b768e896e and the per-element member SHA-256 is ae87378735ea75e86b996d27a5a35bbd473d69e6e86fc20e803916ec121688fc. The actual pull at 17:05:58.172443295 UTC read main 39705b0648ab17787ec0a16c040f4354faf7e513 and the unchanged two rule texts above. [Signed coefficient-variation source](r508_physical_material_integral/r633_interior_material_variation.py) · [Measurement](https://github.com/Rogerhu12/math-research-public/actions/runs/48357312986/job/148493980843)
