@@ -1,0 +1,36 @@
+name: Larger 6b811939 read bounded static receipt
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-small-static-receipt.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Read ZIP metadata and only the bounded terminal receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,zipfile
+          out=pathlib.Path(os.environ["RUNNER_TEMP"])/"static-receipt.zip"
+          with out.open("wb") as f:
+              subprocess.run(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/16262221820/zip"],stdout=f,check=True)
+          assert out.stat().st_size==21543
+          assert hashlib.sha256(out.read_bytes()).hexdigest()=="22f723a776277ae236af31af0da426852c5a674364e26db172ffd1083bfc40df"
+          with zipfile.ZipFile(out) as z:
+              rows=[{"path":i.filename,"bytes":i.file_size} for i in z.infolist()]
+              print("ARTIFACT_MEMBERS",json.dumps(rows,separators=(",",":")))
+              names=[i for i in z.infolist() if i.filename.endswith("/feasible-complete-receipt.json")]
+              assert len(names)==1 and names[0].file_size<100000
+              raw=z.read(names[0])
+              print("COMPLETE_RECEIPT_IDENTITY",len(raw),hashlib.sha256(raw).hexdigest())
+              print("COMPLETE_RECEIPT",raw.decode().strip())
+          PY
