@@ -98,9 +98,11 @@ def power(a,n):
     return x**n,n*x**(n-1)*x1,n*(n-1)*x**(n-2)*x1*x1+n*x**(n-1)*x2
 
 
-def surface_grid(nrad,nang,offset,cfg):
-    t=(np.arange(nrad)+.5+offset*.19)*PI/(2*nrad)
-    u=(np.arange(nang)+offset*.37)*2*PI/nang
+def surface_grid(nrad,nang,offset,cfg,t=None,u=None):
+    if t is None:
+        t=(np.arange(nrad)+.5+offset*.19)*PI/(2*nrad)
+    if u is None:
+        u=(np.arange(nang)+offset*.37)*2*PI/nang
     r,r1,r2,s,s1,s2,h,h1,h2=reference(t)
     phase=primitive_phase(u)
     T,curv=exact_waist(u)

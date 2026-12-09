@@ -1,0 +1,25 @@
+{
+  "section_twist": 0.95,
+  "polar_drop": 0.51,
+  "basis_functions": 11,
+  "max_frequency": 9,
+  "old_basis": {
+    "basis_functions": 7,
+    "max_frequency": 7
+  },
+  "working_grid": [
+    52,
+    128
+  ],
+  "geo_iterations": 12,
+  "joint_iterations": 15,
+  "rounds": 2,
+  "radial_scan": 113,
+  "angular_scan": 288,
+  "kept_feet": 1152,
+  "radius": 0.284,
+  "diameter": 2.84,
+  "physical_radius_target": 0.949,
+  "source_run": 48400975858,
+  "source_artifact": 16332044228
+}

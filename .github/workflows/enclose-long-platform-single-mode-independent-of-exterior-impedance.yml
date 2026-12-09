@@ -1,37 +1,38 @@
-name: Advance the actual chiral cap with its rotational target curvature and angular flux
+name: Exchange dense physical focal contacts and price marked three-dimensional phases
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-free-radial-curvature-and-true-physical-geometry-on-the-forty-ninth-chiral-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261209-new-true-chiral-focal-exchange-on-the-ninety-third-physical-cap.json
 permissions:
   contents: read
   actions: read
 jobs:
-  advance:
+  exchange:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
-            /topics/visible-flex-new-mechanism/computations/20261209-free-radial-curvature-and-true-physical-geometry-on-the-forty-ninth-chiral-cap.json
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-true-chiral-focal-exchange-on-the-ninety-third-physical-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48400244966
-          name: new-chiral-world-with-free-radial-comparison
+          run-id: 48400975858
+          name: chiral-cap-and-its-actual-rotational-curvature
           path: parent
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py topics/visible-flex-new-mechanism/computations/20261209-free-radial-curvature-and-true-physical-geometry-on-the-forty-ninth-chiral-cap.json parent report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py topics/visible-flex-new-mechanism/computations/20261209-new-true-chiral-focal-exchange-on-the-ninety-third-physical-cap.json parent report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: chiral-cap-and-its-actual-rotational-curvature
+          name: dense-exchanged-chiral-world-and-actual-markers
           path: report/
