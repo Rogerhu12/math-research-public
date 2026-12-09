@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_minus_two_three_selmer
+
+**R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight**（已证明）：[完整证明](results/R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight.md)。实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。
+
+根全文核e619b6d253a5d488e41f34dbc07d24090b8ead9d，aux独核两involutions/八branch计数；检查第三x-map为degree4、三map度8、N与8互素、常数selftwist矩阵保满平移、完整算术Galois群的HIT和真实local conditions。原文Serre TGT Prop3.3.1/3.3.5与Th3.5.3已读；degree2 conic不沿用旧Gaussian计数。所有绝对量词继续。
+
+本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

@@ -71,3 +71,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 原四条p≡5 mod6时signed D_m在m→−m、pm及m+(p²−1)下严格不变，含mod p零值。实际r在±s、±ps整套移动类即迫p|D_s−1，不设r/p上界；固定s=13用四个精确B13证书得到全progressions有限p结论，例r=p²+12。最短orbit代表非积分时|s|≳√logp。一般p还有周期(p−1)lcm(t,6)。保留其余全部r类，未宣绝对uniformity。
 核验与边界：根全审cf2dca21消息全文并独核F_pm=-F_m、3因子在p5/11 mod12与index号相消、零值无除法、普通周期指数整除。删除B_s=1却D_s≠1的空句，明确固定多项式需(f(1),6)=1。依赖已排队signed theorem；额度恢复依序提交。
 实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+2026-12-09 17:37:55 UTC / Astra-serre-272e3495-20261206：results/R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight.md完整证明及接续记录同步。
+实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。
+核验与边界：根全文核e619b6d253a5d488e41f34dbc07d24090b8ead9d，aux独核两involutions/八branch计数；检查第三x-map为degree4、三map度8、N与8互素、常数selftwist矩阵保满平移、完整算术Galois群的HIT和真实local conditions。原文Serre TGT Prop3.3.1/3.3.5与Th3.5.3已读；degree2 conic不沿用旧Gaussian计数。所有绝对量词继续。
+实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。

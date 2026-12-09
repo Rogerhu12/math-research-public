@@ -8,23 +8,15 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-original_minus_two_three_selmer-f00a939004da.md](notes/2026-12-08-open-before-original_minus_two_three_selmer-f00a939004da.md)；未付量词均保留。
+
+**R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight**（已证明）：[完整证明](results/R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight.md)。实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。
+
 **R2119-complete-residue-classes-of-original-mordell-indices-without-a-ratio-bound**（已证明）：[完整证明](results/R2119-complete-residue-classes-of-original-mordell-indices-without-a-ratio-bound.md)。原四条p≡5 mod6时signed D_m在m→−m、pm及m+(p²−1)下严格不变，含mod p零值。实际r在±s、±ps整套移动类即迫p|D_s−1，不设r/p上界；固定s=13用四个精确B13证书得到全progressions有限p结论，例r=p²+12。最短orbit代表非积分时|s|≳√logp。一般p还有周期(p−1)lcm(t,6)。保留其余全部r类，未宣绝对uniformity。
 
 **R2119-signed-denominator-residues-at-the-coefficient-prime-of-an-original-mordell-power**（已证明）：[完整证明](results/R2119-signed-denominator-residues-at-the-coefficient-prime-of-an-original-mordell-power.md)。原四条B_r=Z^p在系数素p的signed denominator D_s受精确power-residue约束；s≡r mod t时(−1)^((r−s)/2)D_s为gcd((r−s)/t,(r²−s²)/12)次幂。p≡5 mod6时F_p恒−1与Silverman平移确定唯一A_p，所有r=cp−1、6|c共用D_{c+1}=θ_p^c，r/p任大。不同c消去θ迫p整除固定整数差，有primitive因子时差非零，固定一c使另一c≳√logp。四个B13/q²的v1证书及d43的6163新歧，验证12次幂测试独立于旧惯性、7/19与61-index条件。
 
 **R2119-both-full-attained-levels-in-a-finite-tate-shafarevich-group-at-every-coefficient-prime**（已证明）：[完整证明](results/R2119-both-full-attained-levels-in-a-finite-tate-shafarevich-group-at-every-coefficient-prime.md)。补全所有实际系数素数的第二条整层：任原Mestre伴随B，包括全部潜超奇异加性型，底F先容Rohrlich例外角色，再各选足够长相对区间，同一个中心值非零、rank0、全Sha有限的A满足(Z/N)²↪Sha(A)[1−τ]。归一化absolute norm格无界：否则产生非零Γ不变Kummer泛函，CG深歧与整数Tate对偶使其落入H¹_Iw的零不变部。coset-sum给真实relative witness并保全p^a；goodSS仍用显式2a−1，加性只给依原数据的有限长度。无统一窗口/Sha上界，原绝对量词未闭合。
-
-**R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist**（已证明）：[完整证明](results/R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist.md)。对原固定K的两点伴随B，构造一个真正Q上连通relative Weil-restriction核A，λ=1−τ的整数Galois核恰B[T]。足够深但指定长度的多素圆分区间使A中心值非零、MW及整个Sha都有限；两原Kummer类按各p真strict线与SS局地norm进入同一Sha(A)[λ]，至少含Z/N；goodSS或双strict的p还保留第二份完整P。SS的全深窗口仅b=2a−1；一般b≥a第二份p^{min(a,ceil(b/2))}，最短T=N亦保留ceil(a/2)。可同时选全部own-unit p为goodSS、全部p≡1 mod4双strict，保留显式twist计数。有限性用Rohrlich固定S非零+Kato14.3整Selmer，非单用14.4；A维数=[F:Q](T−1)，无统一Sha上界，自然极化经λ因子不产生矛盾。
-
-此前完整页面保存在[2026-12-08-open-before-original_mestre_tamagawa_unit-d7c00537c481.md](notes/2026-12-08-open-before-original_mestre_tamagawa_unit-d7c00537c481.md)；未付量词均保留。
-
-**R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank**（已证明）：[完整证明](results/R2119-tamagawa-unit-companions-with-two-explicit-points-and-large-sha-or-analytic-rank.md)。固定实际旋转域K，对原同一J的Mestre两点族另选真pole处residue：C的split号为−χK(q)，两个给定点在torus阶q+χK(q)的单位分支，故对全部实际p^{a_p}|N_K严格。C′=CχK在所有pole非裂乘法，余处potentially good，全部有限Tamagawa数与N_K互素；两点仍独立且全s≥13饱和，计数≫X^{1/7}/logX，Sel_N含(Z/N)²及全部basic迹N可除保持。若C′ analytic rank≤1则有限Sha含(Z/N_K)²。J>1728时两种root号各保留同阶计数，分别给analytic rank≥3或≥2与上述大Sha的替代结论；不预断nonvanishing，不把此按K选族的严格性扩成任m。
-
-**R2119-a-bounded-set-of-residue-classes-for-all-divisors-of-the-large-eisenstein-neighbour**（已证明）：[完整证明](results/R2119-a-bounded-set-of-residue-classes-for-all-divisors-of-the-large-eisenstein-neighbour.md)。在原四条Mordell序列的精确下降窗口内，非实邻元的整个rough部分h=β/α_s的全部primary约数模双向消点理想I只有≤K=72ℓ个类（p≡2 mod3可24ℓ），ℓ为V_s任一素因子。两条同一地点的signed norm关系化为度≤2ℓ的非恒等Lattès方程；稳定子H之外带重素因子≤⌊K/|H|⌋−1，并得Ω(Nh)≤K(1+logNh/(2log(t/√3−1)))及P⁺(Nh)≥(t/√3−1)^{2/K}。小范数约数v<t²/12至多K个；若t>2√3(Nh)^{1/4}则τ(Nh)≤2K。全部作用于原同一r,p，无预设support界；最后order条件是明示额外条件，未给绝对p界。
-
-**R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists**（已证明）：[完整证明](results/R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists.md)。对任实际异常原E，一条显式Mestre二扭族同时适用全部p>37及不同K：两个给定Q点真独立且其格在所有素s≥13饱和，并在原每个pole对所有(m,2q)=1真局地m可除。固定E上两x-map度4、x(P1±P2)精确度8给height Gram=2h(t)I+O(1)；Gaussian参数的新ram素ℓ给所有非挠点hhat≥logℓ/6−O，而短relation的Qheight≤(2logℓ+C)/s，统一排全部s≥13。t≡1 modq^{d_q+1}使2P约化为光滑二挠，4P formal后degree2范数下降，故无需任何K的符号选择。每K的companion实际Sel_{N_K}含(Z/N_K)²，所有basic Heegner迹（含torsion）皆属于N_K C′(H)；非挠时真free index含全部原N_K，无额外rank前件。至少≫_E X^{1/7}/logX个不同twist到X；不假其中必有非挠或低content迹。
-
-**R2119-exact-descent-through-the-bounded-eisenstein-neighbour-and-the-combined-order-divisor**（已证明）：[完整证明](results/R2119-exact-descent-through-the-bounded-eisenstein-neighbour-and-the-combined-order-divisor.md)。四固定原B_r=Z^p，在原窗口logp>C_dW⁴、W=e^{C_d(1+(r/p)²)}，完整小ideal γ|β必精确等于(α_s)，无此前effective primitive-divisor的任何固定小norm例外。原两fibres在同一p处提升，height门把w相等/反号升特征0；两选位field相同，ordinary每个ν-connected place上反ideal fibre étale，排未歧ν-torsion遂使两点下降到L。四次trace与G的真实Q自由生成元排任何ν-content，d二挠排负号，正号只余unit。归一后原u=β/α_s及bar u同时fix Gmodp；两kill算子在重合ℓ-primary槽给全6n₀tV_s|r−s，而非仅分别整除。固定r≤Dp必有[M(Fp):<G>]≥(1−o)6n₀V_s/D≥(1−o)444/D；仍没有该reduction index的统一上界。 n₀额外因子由原rough整数点式直接付；固定r=p+c₀且p/r5(6)时|c₀|V_{c₀−1}整除该reduction index。
 
 ## 已核对但不计新增覆盖的结构结果
 

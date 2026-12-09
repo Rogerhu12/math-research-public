@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_index_residue_exclusions-486096041dea.md](notes/2026-12-08-GAPS-before-mordell_index_residue_exclusions-486096041dea.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_minus_two_three_selmer-b9db7e459bca.md](notes/2026-12-08-GAPS-before-original_minus_two_three_selmer-b9db7e459bca.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-complete-residue-classes-of-original-mordell-indices-without-a-ratio-bound.md)：原四条p≡5 mod6时signed D_m在m→−m、pm及m+(p²−1)下严格不变，含mod p零值。实际r在±s、±ps整套移动类即迫p|D_s−1，不设r/p上界；固定s=13用四个精确B13证书得到全progressions有限p结论，例r=p²+12。最短orbit代表非积分时|s|≳√logp。一般p还有周期(p−1)lcm(t,6)。保留其余全部r类，未宣绝对uniformity。
+[本次完整消费者](results/R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight.md)：实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。
 
 ## 2. 仍须证明的原命题
 
