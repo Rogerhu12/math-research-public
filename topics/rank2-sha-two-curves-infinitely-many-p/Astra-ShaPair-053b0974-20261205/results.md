@@ -158,3 +158,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.241 — exact degree at the original CM fiber
 
 [Full proof](results/R57-two-hundred-forty-first-supplement-the-residue-degree-of-the-original-cm-point-on-a-connected-abelian-cover.md). A genuine connected \(E_d[p^h]\)-cover over fixed \(H\) has least closed degree \(p^{2\max(h-t_d/2,0)}\) above the original point. The two original covers are jointly connected, with product degree. The congruence tower has no positive common geometric subcover and its actual cyclic fiber adds an independent \(p^h\). No height gain or unbounded-prime nondivision follows.
+
+## R57.246 — actual finite-flat Serre–Tate reading
+
+[Full proof](results/R57-two-hundred-forty-sixth-supplement-the-finite-serre-tate-reading-at-the-actual-study-place.md). The full study-prime star of the original CM point reads the actual scalar times the Mordell–Weil logarithm by the inverse unit moment, retaining all p/Euler factors. The same primitive differential gives mu=0 and lambda at most \(2g_\ell-1\). Deep CM values are nonzero with exact zero sibling trace; the origin value remains unproved.

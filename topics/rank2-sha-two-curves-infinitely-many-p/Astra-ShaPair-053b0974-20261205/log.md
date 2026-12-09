@@ -1,6 +1,6 @@
 # log
 
-241实际connected cover、精确fiber degree及同点独立cyclic factor全文核完，fixedH与原whole长度保。
-两原joint geometric/arith independence分别付73-type及3-inertia，未假设height gain。
-250已发e140f923/#85:7560735725；246的241依赖现注册，继续真正second-field mixed class。
-两目标均开，actual截止18:38:54/18:41:01，native≤18:23:27。
+246actual finite-flat/ST读取全文核，原scalar/normalizations保；deep CM非零不付originNV。
+241已发7b9752c5/#85:7560897961，Katz Th2.1原作者版直接读。
+继续fixed one-motive与true N-BSV混合方向，原两目标均开。
+source77 actual截止18:38:54/18:41:01，native≤18:23:27。
