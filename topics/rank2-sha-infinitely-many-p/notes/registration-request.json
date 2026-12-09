@@ -1,30 +1,38 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "e3ee1835062a42be9b384163b0f804d757aba077",
+  "reviewed_commit": "4f42dc41457c820caae02881229d0eac845b9a7a",
   "supplements": [
     {
-      "number": 1549,
-      "source": "notes/2026-12-09-the-single-marked-theta-angle-and-an-integral-reduction-on-its-jacobi-double-cover.md",
-      "source_blob": "0a7429a987193e9e25a709895ea7a544f0e14b5c",
-      "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
-      "title": "原单theta角与Jacobi双覆盖上的整两位约化",
-      "summary": "真热方程保留u_{2j}/j!的准确阶乘，给原单槽的固定半权代数函数。首Cartier在原点普遍为零，下一位才是原N_p端点；含补周期log(A/B)的全部p²校正已写成一个整超椭圆微分。整Hermite减法清掉所有移动Jacobi极，保留fixed old、无穷远及除p后不可丢的精确导数边界。"
-    },
-    {
-      "number": 1550,
-      "source": "notes/2026-12-09-the-integral-trace-of-the-original-ordinary-moments-in-a-fixed-space-of-old-elliptic-functions.md",
-      "source_blob": "c51cc5f22b489312e23f3a600ce03ebbc7948e9c",
-      "result": "results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md",
-      "title": "全部原普通矩的固定3889维整旧函数迹",
-      "summary": "两极Kronecker核的完整p^n迹是单位，故每个原有限标签有真整椭圆插值。与原G相乘后trace落在固定3889维旧Riemann–Roch空间，O值准确为原普通矩。完整旧射线上底section严格等于(ρ^n−ρ^{n−1})G，全部旧留数为单位；相反connected处有无条件整系数界和精确logarithm wrap边界，未由section非零偷换O非零。"
+      "number": 1551,
+      "source": "notes/2026-12-09-thirteen-fixed-rank-one-twists-detect-the-strict-mordell-weil-line-by-anticyclotomic-heights.md",
+      "source_blob": "b1e173cdcb185fa6f317edbd07a0584a4f205f7d",
+      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
+      "title": "Thirteen fixed rank-one twists detect the strict Mordell–Weil line",
+      "summary": "以固定十三个解析秩一扭曲和三维半阿贝尔群，证明每个充分大普通研究素数上实际反圆周高度至少命中原严格 Mordell–Weil 线；保留非单位整尺度，尚未消去 Sha。"
     },
     {
       "number": 1551,
-      "source": "notes/2026-12-09-two-norm-ideals-in-the-same-one-sided-class-group-and-their-evaluation-on-the-strict-mordell-weil-line.md",
-      "source_blob": "c9afd58b5a5aa4ffe5297766c4ec7c2758c40e44",
+      "source": "notes/2026-12-09-a-classical-anticyclotomic-boundary-whose-kernel-is-the-rational-tate-module-of-the-original-tate-shafarevich-group.md",
+      "source_blob": "086e63f533459d8424b84c6498d16400721b5595",
       "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
-      "title": "同一单侧类群中的两枚norm理想及真strict行",
-      "summary": "原点塔ideal与F=Q√−2环类塔ideal均落入同一eωA_{V_n}/pⁿ；后者用h(u_n)/u_n实际解全局norm，所有p位的permutation obstruction按真decomposition角色消去。共同kernel精确为除两ideal轨后的Λ-Hom，原点塔较小norm image仍保留。对唯一已知strict MW线写出两真Frobenius读数，主理想变化只在局部Kummer线上，未据两裸行宣称非零determinant。"
+      "title": "A classical anticyclotomic boundary with kernel equal to the original rational Tate–Shafarevich module",
+      "summary": "用真实局部 Tate 模分裂扩展检测到每个充分大好素数；所选单一反圆周 cup 的核经原 Kummer 商典范同构于 V_p Sha，未假任何有限层整单位。"
+    },
+    {
+      "number": 1550,
+      "source": "notes/2026-12-09-higher-integral-galois-differences-of-a-fixed-elliptic-function-in-the-opposite-division-tower.md",
+      "source_blob": "9b245b4436b3e8f135e15d8fc4fb38c5b9d91fa1",
+      "result": "results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md",
+      "title": "Higher integral Galois differences of the original function in the opposite division tower",
+      "summary": "原普通 h_p≥k 等价每层同一 A_n 属于 (σ−1)^k O_{L_n,S}；构造真正代数且 trace-zero 的相容原像，支付相反两位下降和边界，并求首非消阶 canonical 原像的准确分母。"
+    },
+    {
+      "number": 1551,
+      "source": "notes/2026-12-09-a-rank-one-robert-norm-ideal-and-the-full-graded-class-group-dual-to-the-original-rational-sha.md",
+      "source_blob": "c63b0250558f8a2948a1bf50c8edb218e67b287b",
+      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
+      "title": "A rank-one Robert norm ideal and the full class-group quotient dual to the original rational Sha",
+      "summary": "真正直接加权 transfer 的 Robert 单位由共轭 Katz 值和秩一公式证明非零，在原单侧塔给 norm-compatible ideal 及准确 p^{n−O_p(1)} 的严格 MW 读数；保留全部 ambiguous norm unit 后的完整 first-augmentation 商，其有理对偶恰为原 V_p Sha。"
     }
   ],
   "entries": []
