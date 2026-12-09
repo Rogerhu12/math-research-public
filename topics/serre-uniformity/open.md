@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve**（已证明）：[完整证明](results/R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve.md)。任实际非CM E/Q 若有原异常p>37，则每个辅助素数ℓ（含p）的全部循环ℓ核均为单一Q-Galois轨，故Φℓ(j(E),Y)不可约。Lemos先排有理同源及split normalizer，Zywina小素完整分类中5的index3群亦在split normalizer；13的S4三个仅存非CM j各有−13负估值，与原p整除负估值矛盾；≥17再用Furiò–Lombardo排index3。满像ℓ≥5在任可解Galois扩张仍传递（SL2完美）；满像3在原二面体D_p及D_pM仍传递（GL2(F3)二次导群Q8）。只限裸循环核，不混六根标记相位；两个非满辅助域的非二次交域及小2/3层仍可能分轨，未排这些第二向量或原全部p。
+
 **R2119-power-sized-rotation-indices-and-a-density-zero-set-of-actual-eisenstein-coefficients**（已证明）：[完整证明](results/R2119-power-sized-rotation-indices-and-a-density-zero-set-of-actual-eisenstein-coefficients.md)。真实Eisenstein系数轨允许power-sized kernel：每δ<1/4及η>0，a≤18p^δ、C≤p^{1−2δ−η}时，在每[P,2P)外仅一套O(P^{4δ+ε})有效exceptional p，两sign同时分别rank0/multiplicity1；例外集独立全部E、导子、CM向。用短向量projective阶h的整数Norm(α^h−barα^h)与min(1,A/h)加权总预算，把旧union的6δ改4δ；保全部dyadic层与真实rational-multiple取消。固定k真primary projector后，BT控制p+1小素幂部分；先P→∞后k→∞，推出存在任原E及正号family且C≤p^{1−ε0}的系数p并集自然相对密度零，无ω/height门。两faithful向皆通过时，密度一的p上每个真输入U′>p^{2−ε0}；ω(U′)≤1的全族系数p密度零，允许任大单contact及bad自身p。这是实际输入的统一密度约束，未证明有限，更未排单个孤立大p。
 
 此前完整页面保存在[2026-12-08-open-before-deleted_rows.md](notes/2026-12-08-open-before-deleted_rows.md)；未付量词均保留。

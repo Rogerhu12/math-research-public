@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：auxiliary_orbits
+
+**R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve**（已证明）：[完整证明](results/R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve.md)。任实际非CM E/Q 若有原异常p>37，则每个辅助素数ℓ（含p）的全部循环ℓ核均为单一Q-Galois轨，故Φℓ(j(E),Y)不可约。Lemos先排有理同源及split normalizer，Zywina小素完整分类中5的index3群亦在split normalizer；13的S4三个仅存非CM j各有−13负估值，与原p整除负估值矛盾；≥17再用Furiò–Lombardo排index3。满像ℓ≥5在任可解Galois扩张仍传递（SL2完美）；满像3在原二面体D_p及D_pM仍传递（GL2(F3)二次导群Q8）。只限裸循环核，不混六根标记相位；两个非满辅助域的非二次交域及小2/3层仍可能分轨，未排这些第二向量或原全部p。
+
+root逐段读完proof；亲开Lemos刊本Th1.4、Zywina各小ℓ群生成元/Th1.11/Prop1.13、Furiò–Lombardo v2 Th1.6，及BDMTV2019刊本Cor1.3和2023刊本Th1.1/§5.1三j。逐项核13分母无抵消、潜Tate至多二次惯性仍含p幺幂；非CM同Hom秩一付Φℓ根互异；满GL的SL2完美与3的Q8射影V4付可解/亚交换下降。不存在额外原p扫描，也未声称加权Hecke相位无关。
+
+本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
