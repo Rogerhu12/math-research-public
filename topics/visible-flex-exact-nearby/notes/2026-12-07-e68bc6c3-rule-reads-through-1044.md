@@ -270,3 +270,11 @@ Root完整读18元正式与原18 JSON（e67293f1），并独立Fraction复核κ<
 原生actualpull 2026-12-09T22:11:28.643394+00:00，origin/main 194187ce8f5cb6d31cbe98e8136c94b3c71eabca；local rebased HEAD d6cb178b2215cd7ddfa2d5836c867ff6fbb8d8bf。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T22:11:48.045637+00:00，origin/main 4901510b7353fa5a112625e7b4fb15609e8f5f09；local rebased HEAD 152ddf3d8d3b901fc708acb649924f3ab026d782。两README逐blob核原同，无新差异。
+
+root完整读已成两元6412B正式：whole a−a0经两个least-square延拓付，355完整P逆，HH对称核及原m0规范保。实际run48412490762/j148691571778于21:44:24.494123@a3796a8d双规原同；HH799..1023系数仍乘未知高能，未假其小。余16wf只量未计算16元，原两中心行按SHA18c2183a字面合并，未重测。
+
+原生actualpull 2026-12-09T22:12:03.115055+00:00，origin/main 71b95053620e07fa798262bfe322539884999387；local rebased HEAD 71b95053620e07fa798262bfe322539884999387。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:12:24.848972+00:00，origin/main 3ceae489f192b825dae45820a67bfa17e49d1dae；local rebased HEAD 8208b2ca2b82866b769a6ded5d8fc14631332852。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:12:45.101629+00:00，origin/main aab217ecaa3932c60e77d8184a6375a9e772714c；local rebased HEAD 4de40c20055e4b5eab48228c08b501fa21355350。两README逐blob核原同，无新差异。

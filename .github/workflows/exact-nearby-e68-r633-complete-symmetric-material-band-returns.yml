@@ -1,0 +1,123 @@
+name: R633 complete symmetric material band returns
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-complete-symmetric-material-band-returns.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bands:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      STEM: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            README.md
+            topics/visible-flex-exact-nearby/README.md
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          sparse-checkout-cone-mode: false
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('MATERIAL_BANDS_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - name: Check the measured-source consumers and install NumPy
+        run: |
+          set -euo pipefail
+          python -m py_compile "$STEM/r633_band_returns_of_the_material_response.py" "$STEM/r633_symmetric_material_band_return.py"
+          python -m pip install --only-binary=:all: numpy
+      - name: Restore only the original measured ingredients
+        run: |
+          set -euo pipefail
+          export DATA="$RUNNER_TEMP/r633-bands"
+          mkdir -p "$DATA"
+          python - <<'PY'
+          import hashlib,io,os,shutil,subprocess,zipfile
+          from pathlib import Path
+          root=Path(os.environ['DATA']);repo=os.environ['GITHUB_REPOSITORY']
+          def get(i,n):
+              dest=root/n
+              with dest.open('wb') as f:subprocess.run(['gh','api',f'repos/{repo}/actions/artifacts/{i}/zip'],stdout=f,check=True)
+              return dest
+          def extract(src,wanted):
+              with zipfile.ZipFile(src) as z:
+                  for key in z.namelist():
+                      n=Path(key).name
+                      if n in wanted:
+                          data=z.read(key)
+                          if hashlib.sha256(data).hexdigest()!=wanted[n]:raise ValueError(n)
+                          (root/n).write_bytes(data)
+                      elif n.endswith('.zip'):
+                          extract(io.BytesIO(z.read(key)),wanted)
+          package=get(16274223312,'retained-r624.zip')
+          if hashlib.sha256(package.read_bytes()).hexdigest()!='fcbc5e8f216686ef5726bab573c31e71e134ef3aed68591a1a2de18e9b5b0650':raise ValueError('R624 archive')
+          physical={'meta.json':'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b','jets.bin':'55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5'}
+          extract(package,dict(physical,**{'actual-r607-bivariate-jets.npz':'d15767269365d312b06b2f8c374a9e2910b4649476f700a91b12fa644a9b8a59','r607-wave-clock.json':'c6eb28248e8b582c2bbd546b21d5eede6c5f9ac228fc6a8135ea1b2e409ca599'}))
+          if not all((root/n).is_file() for n in physical):extract(get(16202371315,'original-physics.zip'),physical)
+          for i,n in [(16225684784,'geo.zip'),(16334807046,'bands.zip'),(16301137593,'two-tests17.zip')]:get(i,n)
+          with zipfile.ZipFile(get(16242140711,'true-clock.zip')) as z:
+              data=z.read('all-clock.ndjson')
+              if hashlib.sha256(data).hexdigest()!='279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a':raise ValueError('original physical clock')
+              (root/'all-clock.ndjson').write_bytes(data)
+          PY
+      - name: Measure the remaining sixteen material cells and retain the two original signed rows
+        run: |
+          set -euo pipefail
+          export DATA="$RUNNER_TEMP/r633-bands"
+          mkdir result
+          cp rules.json result/
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16338526758/zip" > "$DATA/first-two.zip"
+          python "$STEM/r633_symmetric_material_band_return.py" "$DATA" 3031 3032 3033 3034 3036 3037 3038 3039 3076 3077 3078 3079 3081 3082 3083 3084 > "$DATA/final-sixteen.jsonl"
+          python - <<'PY'
+          import hashlib,json,os,pathlib,zipfile
+          root=pathlib.Path(os.environ['DATA'])
+          with zipfile.ZipFile(root/'first-two.zip') as z:
+              first=z.read('coupled-material-returns.jsonl')
+          if hashlib.sha256(first).hexdigest()!='18c2183afecfdf6e81bffcee77caec524c3d08aca4df7ceb402da1f5b4ac045e':
+              raise ValueError('different two measured cell rows')
+          rows={}
+          for batch,expected in [(first,[3035,3080]),((root/'final-sixteen.jsonl').read_bytes(),[3031,3032,3033,3034,3036,3037,3038,3039,3076,3077,3078,3079,3081,3082,3083,3084])]:
+              seq=[]
+              for line in batch.splitlines(keepends=True):
+                  result=json.loads(line)
+                  n=result['cell']
+                  if n in rows or result['band']!=128 or not line.endswith(b'\n'):raise ValueError('foreign or duplicated cell')
+                  rows[n]=line
+                  seq.append(n)
+              if seq!=expected:raise ValueError('incomplete ordered region')
+          out=pathlib.Path('result/coupled-material-returns.jsonl')
+          out.write_bytes(b''.join(rows[n] for n in sorted(rows)))
+          for n in sorted(rows):
+              result=json.loads(rows[n])
+              print('ACTUAL_SYMMETRIC_MATERIAL_RETURN',n,json.dumps(result['combined'],separators=(',',':')),flush=True)
+          PY
+          sha256sum result/*.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-symmetric-material-band-returns-${{ github.run_id }}
+          path: result
+          retention-days: 7
