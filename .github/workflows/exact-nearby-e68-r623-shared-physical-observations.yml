@@ -1,0 +1,164 @@
+name: Measure six original physical rows on the two shared corrected trials
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-shared-physical-observations.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          name: 'two-meridian-physical-interiors-${{ matrix.side }}-48222798908'
+          path: ${{ runner.temp }}/active/fields
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48222798908
+          name: 'two-meridian-physical-traces-${{ matrix.side }}-48222798908'
+          path: ${{ runner.temp }}/active/fields
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48229793236
+          artifact-ids: '16249881685,16250060546'
+          path: ${{ runner.temp }}/active/corrector
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/active/w
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/active/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48094981290
+          artifact-ids: '16182307750,16182363684,16183862109,16184185580'
+          path: ${{ runner.temp }}/active/phase
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48133135976
+          artifact-ids: '16198549766,16201760735,16200142723,16202060115'
+          path: ${{ runner.temp }}/active/refined
+      - name: Contract the original physical control columns
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m py_compile "$PHYS/r623_shared_scalar_physical_observations.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$t/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $t/geometry.zip" | sha256sum -c -
+          unzip -q "$t/geometry.zip" -d "$t/active/geometry"
+          python "$PHYS/r623_shared_scalar_physical_observations.py" "$RULE_SIDE" "$t/active" "$t/results"
+          cp "$t/bk-rules/"*.jsonl "$t/results/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: six-original-observations-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/results
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: sample
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      RULE_SIDE: both
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: six-original-observations-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/results
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48231037165
+          artifact-ids: '16250547097'
+          path: ${{ runner.temp }}/active/previous
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48231037165
+          artifact-ids: '16249243758'
+          path: ${{ runner.temp }}/active/compact
+      - name: Enclose all six original rows in their physical units
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          cp -a "$t/results" "$t/active/halves"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$PHYS/r623_shared_scalar_physical_observations.py" join "$t/active" "$t/merged"
+          jq -sc 'sort_by(.utc)' "$t/results"/*/*.jsonl "$t/bk-rules/"*.jsonl | tee "$t/merged/actual-pulls.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: both-complete-original-observations-${{ github.run_id }}
+          path: ${{ runner.temp }}/merged
+          if-no-files-found: error
+          retention-days: 7
