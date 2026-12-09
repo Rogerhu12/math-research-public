@@ -39,3 +39,9 @@
 已核 run165、166、167、168 均成功，最新一次实际pull为上面的2026-12-09 19:06:18 UTC、已读main b52ff7eae96927b9d8573704408849ab163c914e；两README差异为空。根README blob b9484a599d60e395cafa7258690df32bca330fc2，本课题README blob b886e004cde6a04de19351954aca986d939db3bb。下一次实际同步不得晚于20:06 UTC，新登记会提前触发并逐项记录。
 
 继续的三个数学入口：惯性侧在保原系数的解析坐标内补整个单输入Frobenius窗及真实矩阵的坏专属秩/分母账；普通侧用固定整二指标Hecke值表、真实两方向总次数与非中央临界值外推回原二阶读数；全局侧用真实未稳定Heegner点的整差分与有理trace residue，并研究完整supersingular reduction后仍需的中间p层trace。三名原代理已接续，global_gap_review保持专做全局输入与缺口工作。非零子式和解析半径本身不推出横向非零；人为增加分母后省回一层亦不计为净收益。
+
+### R1552补证：Fixed row excess and an unchanged Hankel determinant bound
+
+原两实核的jump有限变号，给每个m在m+d行内的真正非零子式；双变量unitdiag变基保持原有理行列式，准确得−log4 m²复上界且无新增dyadic成本。Euler两次积分同样成立，原坏条件杀掉完整反对角最高分母层。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 19:20:15 UTC，Actions run 48384620787 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b4c9a4752865f910704f7874e813b4babb4aad66**；相对前次已读提交，根 README 与本课题 README diff 均为空。
