@@ -242,3 +242,5 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 ## 2026-12-09 — Wide physical first Morse cell
 
 48342426791/J148440251075 actually returns d1=3, first outer1.418853 and seventh outer1.444030353, height.0111032553, new cut lines−651.123954487125/−6.703956136260447. Full head prices expose later growth and are labelled partial. Independently proved a larger complete closure class R1.45/pipe.4/D<3.862 with exact squared margins; no sample-to-continuum inference. Source, input and output hashes are in [the formal result](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md). Continue whole first-head geometry and changed actual pole matching; change finite bridge input if full-tail prices remain expensive.
+
+- 2026-12-09 16:06 UTC D。48343588788在96/256实物接受32/256全域正双剪、重拟同一靶后独立误差.6780912；原证母选零剪。新自由初末实物48344508393正求真实全三Gram和几何，均见[同物记录](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。
