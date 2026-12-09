@@ -29,3 +29,9 @@ literature_and_alternative继续full-parent列与原低Hankel真defect；root核
 同一Katz measure/CM微分及真旧sign给水平T_p²=D_p(Y)D_p(ιY)，二阶平方精确相等且无未知c_p。modp原二阶是单个深度二球面Fermat商平方和；父项保留后才在p孩子平方和消失。四原twist的普通Stark 2×2 determinant因同一Artin商恒零，未提供独立非消失。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
 
 实际同步：2026-12-09 21:53:12 UTC，Actions run 48414075845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **22582358ac99bcf0e03c7c66886a0b741c03e049**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1557补证：Explicit Gauss determinants and exact native first-pole lattices
+
+两Gauss比较det有固定乘积公式，全部正负赋值可逐项支付。真P₁首圈残数比精确为±3T(α)，前两digit说明固定常数相减仅省总length一；m≥h的整个pure-pole trace lattice给精确Smith两相邻指数，仍需支付analytic tail。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 21:53:15 UTC，Actions run 48414075845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **57ca033dfa62d2db8e6ad99fe9b51d0c12d8a5b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。

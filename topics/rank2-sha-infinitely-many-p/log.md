@@ -303,3 +303,5 @@
 2026-12-09 21:53:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：Exact integral weighted corners and the true small Schur block。原weighted中心通过整monic根基在同一principal determinant全部反对角精确保精度；h=n+2仍有真p⁻¹极点。消去完整负格后small Schur modp恰原低Hankel，native高角本身未给其rank；ordinary原R与f₂W的真J-shift同时保留Euler零因子。完整源稿已逐字收录正式证明。
 
 2026-12-09 21:53:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：Rotary symmetry and the original horizontal quadratic sphere。同一Katz measure/CM微分及真旧sign给水平T_p²=D_p(Y)D_p(ιY)，二阶平方精确相等且无未知c_p。modp原二阶是单个深度二球面Fermat商平方和；父项保留后才在p孩子平方和消失。四原twist的普通Stark 2×2 determinant因同一Artin商恒零，未提供独立非消失。完整源稿已逐字收录正式证明。
+
+2026-12-09 21:53:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：Explicit Gauss determinants and exact native first-pole lattices。两Gauss比较det有固定乘积公式，全部正负赋值可逐项支付。真P₁首圈残数比精确为±3T(α)，前两digit说明固定常数相减仅省总length一；m≥h的整个pure-pole trace lattice给精确Smith两相邻指数，仍需支付analytic tail。完整源稿已逐字收录正式证明。
