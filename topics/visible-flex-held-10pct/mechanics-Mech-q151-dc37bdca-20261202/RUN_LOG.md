@@ -453,3 +453,12 @@ R20实际public/private main pull02:16:57.292253/02:17:00.945719 UTC，三README
 525实际STOP761 B/60dda7fa…、catalog1718 B/1e51e525…、manifest2267 B/56d2de2f…在固定857a89c8e7dc64912cb9aa9170cc5557224dec15整读。K12_M8/A raw不等，stages为空，没有已恢复整阵；四几何SHA相同。排除了已读whitener对A原位规范化和D来源不同，尚无已证原因，不猜差量或平台来源。526新H2已在run48218520726/job148012457104/source5f58320d…自03:24:54进入Step7，原owner单查。
 
 03:14:41出现真实API403，统一退避后03:30:21恢复；native03:19:51仍不可用。R22实际公/私main pull03:37:52.464390/03:37:59.689586 UTC成功，三README未变；1548 B/430dfdb3…原件固定e06ffdc3aa4642ab205036c6d603824225d77058。下一04:17请求job148025150087，公开期限04:37:52.464。原七门及265/275仍开放，REPORT值不变。
+
+
+## 528：按原seed完整构造继续参考输入恢复
+
+新38112 B/12aca39a…入口与旧30290 B/44d7569c…逐函数比较，原矩阵检查、checkpoint、径向/角向映射不改；原函数只改core_contract、frozen_model与run，新增failed_predecessor、original_seed_frame。首级原完整Namespace由固定seed原parameters提供；FreeShell先构造，再赋显式Q151Geometry，Contact48×1536/radius10，最后Experiment。临时实例whitener只观测同rows并转原bound方法，finally移除。实际runtime在任何矩阵恢复/检查前落盘；实际首A只作诊断NPZ、只放归档，任何不等不纳入reference_frames。新计划绑定525真实零阶段停止，continued仍null。root与428整文静态审过，未本地Python执行。[完整来源](notes/H060_reference_recovery_after_the_actual_525_seed_A_mismatch_4f20805d.json)。
+
+527已推2d30222801cac2c797642efb889f9cebcf25db25、run48223076918；H080纯读job148027981528、H040纯读job148027981561，03:44:39 UTC起Step6，尚无新场结论。265在03:45:05仍Step7，下04:20单查；native03:50:54仍不可用，下04:20。R22实际pull及下一04:17计划保持。
+
+为后续小结果留出目录容量，515–523九份旧运行快照（共82898 B）完整保留于固定5f58320d009c79f600b0ed958c5ccf9c7478a661；原path/bytes/SHA256/blob已逐字验证，当前小索引与总目录共10212 B，释放72686 B。科学数据、代码和来源回执不变。[固定版本索引](notes/older_engineering_runtime_checkpoints_retained_in_fixed_git_after_526_4f20805d.json)。

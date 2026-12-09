@@ -1,0 +1,125 @@
+{
+  "schema": "q151-historical-runtime-checkpoint-retention-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "fixed_commit": "5f58320d009c79f600b0ed958c5ccf9c7478a661",
+  "records": [
+    {
+      "original": {
+        "path": "notes/batch515_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 9544,
+        "sha256": "fd2ed9a274e9fc26b2042ad2bf063244c763de38a3a3b691d0f0037c9fb172c3",
+        "git_blob": "e705f5b6b105ec2ea8dbad0a737ac4624ca19040"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "bf7835f5d4f8a66f757541deef3da4f240de686d3b466c4626f4cc5bddaa7cb7",
+        "git_blob": "973b68661400ea3b390db5c64bf2ea2b1648acc8"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch516_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 17031,
+        "sha256": "4200ee68776fd99ea9152a5f8db2a50e96e5c033d41cc40c7f8cadd88c15ae3c",
+        "git_blob": "6f90f40b7359ad5c179e98b91ab75bfcd8031967"
+      },
+      "current_pointer": {
+        "bytes": 594,
+        "sha256": "926dcce1ed9906ba0dd7ac58c188cc504f69f7f48ffd9ff9daff02c7c56dc303",
+        "git_blob": "a6c40f4c28bd8dfd7ca33716d054716d77d080ab"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch517_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 8374,
+        "sha256": "c6b8fa94576149394b7366fd1863f8ba1b64d8f55f223b6f196f14e7d2ad6549",
+        "git_blob": "a22edd31119fa74e50e7ae9a4e15d3f0231a856c"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "c92535d12522cbe103cb781bac434602e6b01d4b61bca08457b0289bd40c2cd7",
+        "git_blob": "768627530ea8ed83c773899c49cc6e8cae5e78a8"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch518_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 12993,
+        "sha256": "9f5fd82bc6393ec3673f9ac45e20eeab1090c2803f6dfdb97045d71dc8800600",
+        "git_blob": "1b3979e38913b3501924e9df7138d5d37545098e"
+      },
+      "current_pointer": {
+        "bytes": 594,
+        "sha256": "5f7b76ef53686feae5093d3875f52e349abcc9091efceb21448acd4a4372bd9c",
+        "git_blob": "11c6246c4e79df2a201e4d58d622098dda7bade9"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch519_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 9937,
+        "sha256": "9f4355f03cf5dc9e9f71de23d5dfe364d2a91b3ec3dd653d24dc6bd3b6627eb9",
+        "git_blob": "fcc6c7c193034e0f8aed97fbe98edf485c356827"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "566f0c69410531245ae891737ed546992a9ab64caa25b2266a046f572e9bdc45",
+        "git_blob": "a12ac95ac401ad08713b2b00338b801d7264efc4"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch520_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 8415,
+        "sha256": "bc6e3cbcaece54e9e5f3cc419d3da67ff6278f12fe0a2e4453ee6f8b04303ec4",
+        "git_blob": "a5b1c0a02334e912ba00acfe7af36c3295f78331"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "9909d9dceeed906f5b841b7aab2709c2db6c5efe22a1c9c2b896d54874e41b52",
+        "git_blob": "eaa114b9b17d543172fbbe8875a83bdf65ff6bd5"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch521_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 8005,
+        "sha256": "466c3f87de12059831f318cf6b3466106fcc1069f1975daf24f4a11af53d33a5",
+        "git_blob": "1ab73069657afe9971f72981cd3f30e9b18ed6fb"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "09e0fa6cd2a31d5cbb60ba12225bf6e253000ac93b3537dca121c25fc6a9149c",
+        "git_blob": "70fb91a65e3488b69892892b887d4e919d004e64"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch522_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 6088,
+        "sha256": "0e568b3ceb2e82bbe9e7e484ab067871fbec1fa14b9938f87f55cb2179f9daea",
+        "git_blob": "f0bc63447e531fbc1a8c8aaa5d0c02c856d7a92a"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "7bd75110345e3dfb8fedbfed7cc05f31c6d4a78a24e6165b2d1ed4934c48c348",
+        "git_blob": "23b12871b93d7b7365a231a2d7043750d6d33cc8"
+      }
+    },
+    {
+      "original": {
+        "path": "notes/batch523_root_runtime_incremental_checkpoint_4f20805d.json",
+        "bytes": 2511,
+        "sha256": "3cddab29f92cec19a8c4e4076707c510b988e5c67a7374bce0c4585487b64382",
+        "git_blob": "5e1e7fb8c2c28efb3093175c2a8805c853e4f698"
+      },
+      "current_pointer": {
+        "bytes": 593,
+        "sha256": "42728a65d0483b4b05c9e437fe6686da5dbbad9e92841b361ce830376e4e0c2d",
+        "git_blob": "fd9510e419b4a54a407465a4e86e5b2895a14424"
+      }
+    }
+  ],
+  "scope": "Retain old runtime notes at their verified immutable commit. No numerical result, execution source, script, or model is replaced."
+}

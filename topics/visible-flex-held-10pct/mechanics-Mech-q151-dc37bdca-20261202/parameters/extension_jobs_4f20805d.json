@@ -1,33 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 527,
+  "batch": 528,
   "jobs": [
     {
-      "name": "read-H080-fixed-free50-after-the-510-recent-total-gradient-continuation",
-      "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "name": "restore-H060-reference-matrices-with-original-seed-construction",
+      "script": "rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_fixed_free50_after_the_510_recent_total_gradient_continuation_4f20805d.json",
+        "{task}/parameters/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.json",
         "--plan-sha256",
-        "4b7e63640d34987d39806f1f00bf090c46c4e13681e8e5092cc313d76397abdb",
+        "a9a41080c7a97f79516bd2ed33d8a28aae355a2aef46fbcefb5b5cdd71110d5e",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H040-return105-after-the-510-quality-continuation",
-      "script": "read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_return105_after_the_510_quality_continuation_4f20805d.json",
-        "--plan-sha256",
-        "2d62f94708d38a153a9fee16db9569403f65e5456fa492080ce24c4effd8ba53",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

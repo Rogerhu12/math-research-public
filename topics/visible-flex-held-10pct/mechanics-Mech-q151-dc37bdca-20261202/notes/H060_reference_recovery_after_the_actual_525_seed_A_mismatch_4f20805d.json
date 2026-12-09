@@ -1,0 +1,128 @@
+{
+  "schema": "q151-H060-original-seed-constructor-recovery-change-v1",
+  "status": "static source change prepared; no new matrix execution yet",
+  "previous_actual": {
+    "fixed_git_commit": "857a89c8e7dc64912cb9aa9170cc5557224dec15",
+    "run_id": 48216267964,
+    "job_id": 148004838879,
+    "source_commit": "bf172b52e3d434efd12fffbc417a9716a394431e",
+    "manifest": [
+      "results/runs/48216267964/extension-1-restore-H060-original-K12-to-M28-reference-matrices-only/run.json",
+      2267,
+      "56d2de2f6b576cc7a6726cc713a7d382598c5e98828c97c411d5d2a68d3c0ac4"
+    ],
+    "catalog": [
+      "results/runs/48216267964/extension-1-restore-H060-original-K12-to-M28-reference-matrices-only/output/H060_reference_matrix_recovery.json",
+      1718,
+      "1e51e525e603796dc2d980404dc6416a9397476d9505a14d4ccab8c0520c6fe2"
+    ],
+    "stop": [
+      "results/runs/48216267964/extension-1-restore-H060-original-K12-to-M28-reference-matrices-only/output/H060_reference_matrix_recovery_stop.json",
+      761,
+      "60dda7fa9408ebcd58b364a5e14d919813d6761c38fcfc6f8214cc83922ba739"
+    ],
+    "archive": {
+      "archive_id": 16244616558,
+      "archive_bytes": 5095,
+      "archive_sha256": "ccc0b240de61a0b1ebc38fc42d3aa972f49599ceee0f3f417a864b22e4263e80",
+      "archive_name": "q151-extension-48216267964-1-restore-H060-original-K12-to-M28-reference-matrices-only",
+      "run_id": 48216267964,
+      "job_id": 148004838879,
+      "source_commit": "bf172b52e3d434efd12fffbc417a9716a394431e"
+    },
+    "failure": {
+      "error": "Rebuilt reference matrix differs from its original: A",
+      "observations": {
+        "dtype": "<f8",
+        "expected_sha256": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+        "matches_original": false,
+        "original_rows": [],
+        "raw_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+        "shape": [
+          6,
+          627
+        ]
+      },
+      "stage": "K12_M8",
+      "trace": [
+        {
+          "file": "rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+          "function": "run",
+          "line": 576
+        },
+        {
+          "file": "rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+          "function": "put",
+          "line": 374
+        },
+        {
+          "file": "rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+          "function": "require_original",
+          "line": 286
+        }
+      ],
+      "type": "MatrixMismatch"
+    },
+    "verified_matrix_stages": 0,
+    "new_equilibria": 0,
+    "new_material_source_tiles": 0
+  },
+  "sources": {
+    "previous_worker": [
+      "scripts/rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+      30290,
+      "44d7569c9909b374aaa1a09df29553a6a395a8a53a4517b7fcff6ef13e94bceb"
+    ],
+    "original_seed": [
+      "scripts/contact_F15_physical_extrema_source_4f20805d.py",
+      12063,
+      "20b29c237c11c0467a68edc2a95dea7ce789fd4b9e9365ebde5e7b1c01f28f95"
+    ],
+    "original_seed_receipt": {
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c",
+      "file": "results/runs/47067350701/extension-1-contact-F15-outgoing80-true-surface-peak-source-read/output/physical_peaks_shared.json",
+      "bytes": 18533,
+      "sha256": "84c604673c20c38d4aafbb522898a0e317509eae383c314c006c179f708e83a0",
+      "git_blob": "6d9b525c7ba7ba9c91767e2613db048de1294e90"
+    },
+    "original_parameter_location": "stream_performance.identity.source.parameters",
+    "parameters_equal_to_signed_radial_registration": true,
+    "new_worker": [
+      "scripts/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.py",
+      38112,
+      "12aca39a777be4c3cabbeebf0fc6c4ae949f7ddcb3efd8e3e11f642859b5ed7d"
+    ],
+    "new_plan": [
+      "parameters/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d.json",
+      3628,
+      "a9a41080c7a97f79516bd2ed33d8a28aae355a2aef46fbcefb5b5cdd71110d5e"
+    ],
+    "new_job": [
+      "parameters/rebuild_H060_original_reference_matrices_using_the_complete_seed_constructor_4f20805d_job.json",
+      539,
+      "d193650e773e39a02a2138a664157ac658f08f4d4754159210759a9b0afe4d81"
+    ]
+  },
+  "changes": [
+    "First fresh seed executes original FreeShell, explicit Q151Geometry assignment, Contact, Experiment, then retrieves A/W/H0.",
+    "The original complete parameter dictionary, including radius 10, comes from the signed radial registration and exactly matches the original measured receipt.",
+    "A real current runtime profile is written before matrix checks; the Experiment whitener observation writes the actual small A to an artifact NPZ before forwarding the unchanged rows to the original whitener.",
+    "The actual A observation remains separate from verified reference_frames and is never an accepted matrix checkpoint.",
+    "Only matrices matching the original whole and row raw digests enter the existing checkpoint catalog. Original radial/angular assembly and fresh-coarse policy are unchanged.",
+    "A continuation reuses already verified complete matrices; the first retry has continued=null because the actual 525 catalog contains no saved matrix stage."
+  ],
+  "limits": [
+    "The omitted constructor sequence is an observed implementation difference, not a proved cause of the original A digest mismatch.",
+    "No numerical equality is claimed for the new execution before it runs.",
+    "The original A body is unavailable here; elementwise error to that original is not reported.",
+    "The old runtime receipt records Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and thread settings, with no loaded BLAS library description. The new runtime record describes only the new execution.",
+    "No old accepted displacement field, contact equilibrium, independent material source, or convergence threshold is recomputed or changed."
+  ],
+  "validation": {
+    "exact_source_reverse_to_previous_worker": true,
+    "reference_matrix_core_changed": false,
+    "python_compile_or_execution": false,
+    "physical_job_dispatched": false,
+    "original_seed_parameter_copy_checked_against_complete_receipt": true
+  }
+}

@@ -137,3 +137,8 @@ H020原i10方向、两候选和1994/2218积分逐字保留，旧owner的projecte
 510 H040返105°和H080自由50°的Step7分别于03:35:24、03:32:26 UTC以failure结束，10/11成功、12失败；不凭退出标签判物理结果。真档16246146017（5069402 B/313d5aa0…）和16244414810（12983023 B/415295cb…）均已按实际run/job/source/name/digest核对，本批只纯读，不重复平衡或材料积分。未回读前继续沿用旧35/34步结果。
 
 525 H060在K12/M8首个A（6×627、<f8）原raw核验处停止；expected06292176…、actual1a744be7…，零完整阶段，未生成H0/W或新平衡。四几何输入仍为原SHA；当前未证差异原因。原seed完整构造顺序和首次失败时的运行环境记录正在恢复，原raw门不放宽。[实际停止](../../results/runs/48216267964/extension-1-restore-H060-original-K12-to-M28-reference-matrices-only/output/H060_reference_matrix_recovery_stop.json)。
+
+
+### 528 首级采用原完整构造；未声明差异已消除
+
+H060新恢复入口逐行执行原seed的FreeShell→几何赋值→Contact→Experiment→A/W/H0，原全参数与radius=10均来自已签原登记。原whitener收到同一个未改写rows；在调用它前先写实际运行环境和首A观察件，原raw通过后才记入已恢复矩阵。后八级与原行哈希检查保持。构造调用顺序仅是已见实现差异，尚未证为525失败原因；实际执行待读。[改动与原失败](../H060_reference_recovery_after_the_actual_525_seed_A_mismatch_4f20805d.json)。527两项纯读正在run48223076918进行，原未收敛数不先更新。
