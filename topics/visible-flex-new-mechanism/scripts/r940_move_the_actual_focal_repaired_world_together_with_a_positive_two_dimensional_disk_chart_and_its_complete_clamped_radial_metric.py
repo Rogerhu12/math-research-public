@@ -1,4 +1,5 @@
 """Couple actual world jets, a positive full two-dimensional material chart and one curvature-limited radial target."""
+from r940_compose_two_exactly_monotone_annular_material_coordinates_without_the_old_cubic_outer_rim_attenuation import Annular
 from pathlib import Path
 import json,time
 import numpy as np
@@ -68,6 +69,37 @@ class World:
         return np.concatenate([self.geometry(y,c,z,i,False) for i in np.array_split(np.arange(len(self.x)),max(1,(len(self.x)+1999)//2000))])
     def attach(self,sites,radii):
         self.dp,self.dj=chart_fields(self.x,sites,radii)
+
+def port_material(bank,L,coef,scale,store_result):
+    original=(bank.x,bank.P,bank.D);xyz=[];p=[];d=[];zr=scale*coef[:L.nr];zt=scale*coef[L.nr:]
+    for ix in np.array_split(np.arange(len(bank.x)),max(1,(len(bank.x)+499)//500)):
+        xy=bank.x[ix];r=np.linalg.norm(xy,axis=1);e=xy/r[:,None];n=rotation(e)[:,:,1];t=np.arctan2(xy[:,1],xy[:,0])
+        a,b,g=L.basis(r,t,0);R=r+a@zr;DR=(1+b@zr)[:,None]*e+((g@zr)/r)[:,None]*n
+        a,b,g=L.basis(R,t,1);ang=t+a@zt;dt=(b@zt)[:,None]*DR+((1+g@zt)/r)[:,None]*n
+        en=np.c_[np.cos(ang),np.sin(ang)];nn=rotation(en)[:,:,1];J=DR[:,:,None]*en[:,None,:]+(R[:,None]*dt)[:,:,None]*nn[:,None,:]
+        if np.linalg.det(J).min()<=0:raise ArithmeticError("lost actual annular support chart")
+        inv=np.linalg.inv(J);xyz.append(R[:,None]*en);p.append(inv@bank.P[ix]);d.append(apply(inv,bank.D[ix]))
+    bank.x,bank.P,bank.D=np.concatenate(xyz),np.concatenate(p),np.concatenate(d)
+    return original
+
+def search_focal(F,r,u,y):
+    F.weight=y
+    kv=abs(parent.sr(F.field(F.S*(1-r),u))).max(axis=1);xy=r[:,None]*np.c_[np.cos(u),np.sin(u)]
+    chosen=[]
+    for i in np.argsort(-kv):
+        if all(np.linalg.norm(xy[i]-xy[j])>.04 for j in chosen):chosen.append(i)
+        if len(chosen)>=20:break
+    loc=np.c_[r[chosen],u[chosen]];peak=kv[chosen];step=np.repeat([[.004,.022]],len(chosen),axis=0)
+    dirs=np.array([[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,1],[1,-1],[-1,-1]])
+    for _ in range(30):
+        z=loc[:,None,:]+step[:,None,:]*dirs;z[:,:,0]=np.clip(z[:,:,0],.00030,.999999);z[:,:,1]%=2*np.pi
+        zr,zt=z.reshape(-1,2).T
+        a=abs(parent.sr(F.field(F.S*(1-zr),zt))).max(axis=1).reshape(len(peak),8)
+        j=a.argmax(1);v=a[np.arange(len(peak)),j];advance=v>peak+2e-13
+        loc[advance]=z[np.arange(len(peak)),j][advance];peak=np.maximum(v,peak);step[~advance]*=.5
+        if step.max()<2e-6:break
+    j=int(peak.argmax());return [float(peak[j]),float(loc[j,0]),float(loc[j,1])]
+
 def scaled_random(rng,n):
     a=rng.normal(size=n);return a/max(np.linalg.norm(a),1.)
 def test_jvp(B,y,c,z):
@@ -78,8 +110,8 @@ def test_jvp(B,y,c,z):
         ep=2e-6;direct=(B.geometry(y+ep*Y,c+ep*C,z+ep*Z,i,False)-B.geometry(y-ep*Y,c-ep*C,z-ep*Z,i,False))/(2*ep);pred=jw@Y+jz@Z+jc*(M@C)[:,None];out.append(float(abs(pred-direct).max()))
     if max(out)>8.e-5:raise ArithmeticError(("separate physical, radial, two-dimensional material, and joint spectrum differential",out))
     return out
-def save(y,c,z,sites,radii):
-    np.savez_compressed(OUT+".npz",world_weights=y,circumference=c,material_coefficients=z,material_sites=sites,material_radii=radii)
+def save(y,c,z,sites,radii,scale):
+    np.savez_compressed(OUT+".npz",world_weights=y,circumference=c,material_coefficients=z,material_sites=sites,material_radii=radii,annular_scale=scale)
 
 def main():
     st=time.perf_counter();w,x,H,q0,q1,q,h,reg,pa,clk,K,sh,jet=prepare();K=float(K)
@@ -94,16 +126,32 @@ def main():
     F=Local(base,modes);F.weight=y.copy();warp=Warp(w,H,h,clk,K);model=TrueTable(w,F,H,h,clk,K,reg,q0,q1,q,inner)
     r0,u0=parent.grid(83,143);r1,u1=parent.grid(121,193);rh,uh=parent.grid(183,287)
     banks=[World(model,F,warp,r,u) for r,u in ((r0,u0),(r1,u1),(rh,uh))]
+    f,=Path("returned-chart").rglob("*.npz");L=Annular(w.S)
+    with np.load(f) as a:
+        coeff=a["correction"]
+        if not np.array_equal(a["radial_centers_widths"],L.ch):raise ArithmeticError("different base support discs")
+    options=[]
+    for scale in (0.,.5,1.):
+        val=[]
+        for b in banks:
+            previous=port_material(b,L,coeff,scale,False) if scale else None
+            val.append(float(abs(b.all(y,c,None)).max()))
+            if previous is not None:b.x,b.P,b.D=previous
+        options.append([scale,val])
+    scale,selected=min(options,key=lambda pair:max(pair[1]))
+    if scale:
+        for b in banks:port_material(b,L,coeff,scale,True)
+    print("RESTORED ANNULAR CHART ON THIS NEW ACTUAL WORLD",options,scale,flush=True)
     start=[b.all(y,c,None) for b in banks];sites,radii=disk_modes(banks[-1].x,np.max(abs(start[-1]),axis=1));z=np.zeros(5*len(sites));ny=len(y);nz=len(z);nc=len(c)
     for b in banks:b.attach(sites,radii)
-    save(y,c,z,sites,radii);fd=test_jvp(banks[0],y,c,z);print("FULL WORLD AND TWO MATERIAL DIRECTIONS VERIFIED",len(sites),fd,flush=True)
+    save(y,c,z,sites,radii,scale);fd=test_jvp(banks[0],y,c,z);print("FULL WORLD AND TWO MATERIAL DIRECTIONS VERIFIED",len(sites),fd,flush=True)
     rr,uu=parent.grid(107,173);s=F.S*(1-rr)
     def sixbank(s,u):
         dv=[];v=[]
         for ids in np.array_split(np.arange(len(s)),max(1,(len(s)+175)//176)):
             dv.append(F.new(s[ids],u[ids]));v.append(parent.raw(w,x,1-s[ids]/F.S,u[ids]))
         return np.concatenate(v),np.concatenate(dv)
-    raw,DV=sixbank(s,uu);f0=full_focal(F,rh,uh,y);extra=[tuple(f0[1:])];current_f=float(f0[0]);history=[];held0=[float(abs(v).max()) for v in start];y0=y.copy()
+    raw,DV=sixbank(s,uu);f0=search_focal(F,rh,uh,y);extra=[tuple(f0[1:])];current_f=float(f0[0]);history=[];held0=[float(abs(v).max()) for v in start];y0=y.copy()
     for it in range(5):
         full=[b.all(y,c,z) for b in banks];p0=[float(abs(v).max()) for v in full];rows=[];rhs=[]
         for b,L in zip(banks,full):
@@ -130,15 +178,15 @@ def main():
             if max(p)>max(p0)-1e-7:continue
             k=float(abs(parent.sr(rawk+dk@yn)).max());row["focal"]=k
             if k>max(.999995,current_f-.00002*a):continue
-            F.weight=yn;focal=full_focal(F,rh,uh,yn);row["refined_focal"]=focal;extra.append(tuple(focal[1:]))
+            F.weight=yn;focal=search_focal(F,rh,uh,yn);row["refined_focal"]=focal;extra.append(tuple(focal[1:]))
             if focal[0]>max(.999995,current_f-.00002*a):continue
             geom=edge.two_geometry(F,np.zeros(1),sh,jet);ball=max(geom["four_sampled_ball_ratios"]);D=geom["sampled_centered_diameter"];row.update(ball=ball,D=D)
             if max(ball,geom["cap"]["max_focal"])>=1 or D>=10.09998:continue
             y,c,z=yn,cn,zn;current_f=focal[0];accepted=True;break
         F.weight=y;history.append(dict(predicted=float(sol.fun),accepted=accepted,work=p0,trials=tries,physical_l2=float(np.linalg.norm(y-y0))))
-        save(y,c,z,sites,radii);print("FINITE POSITIVE LEAF AND GENUINE WORLD UPDATE",json.dumps(history[-1],separators=(",",":")),flush=True)
+        save(y,c,z,sites,radii,scale);print("FINITE POSITIVE LEAF AND GENUINE WORLD UPDATE",json.dumps(history[-1],separators=(",",":")),flush=True)
         if not accepted and not any("refined_focal" in t for t in tries):break
-    final_log=[float(abs(b.all(y,c,z)).max()) for b in banks];final_geom=edge.two_geometry(F,np.zeros(1),sh,jet);final_focal=full_focal(F,rh,uh,y)
-    out=dict(parent=48396273519,independent_shape=[183,287],initial_log=held0,jacobian_test=fd,initial_focal=f0,history=history,final_log=final_log,final_focal=final_focal,final_geometry=final_geom,warp=warp.audit(c),world_l2=float(np.linalg.norm(y-y0)),chart_lip=chart_lip(z),elapsed=time.perf_counter()-st)
+    final_log=[float(abs(b.all(y,c,z)).max()) for b in banks];final_geom=edge.two_geometry(F,np.zeros(1),sh,jet);final_focal=search_focal(F,rh,uh,y)
+    out=dict(annular_scale=scale,annular_candidates=options,parent=48396273519,independent_shape=[183,287],initial_log=held0,jacobian_test=fd,initial_focal=f0,history=history,final_log=final_log,final_focal=final_focal,final_geometry=final_geom,warp=warp.audit(c),world_l2=float(np.linalg.norm(y-y0)),chart_lip=chart_lip(z),elapsed=time.perf_counter()-st)
     Path(OUT+".json").write_text(json.dumps(out,separators=(",",":"),allow_nan=False));print("JOINT ACTUAL CAP POSITION AND TWO DIMENSIONAL LEAF RETURN",json.dumps(out,separators=(",",":")),flush=True)
 if __name__=="__main__":main()

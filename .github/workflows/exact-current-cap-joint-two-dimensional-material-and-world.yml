@@ -80,6 +80,7 @@ jobs:
             /topics/visible-flex-new-mechanism/params/transport_the_actual_fourth_cap_angle_with_a_regular_pole_and_release_its_complete_radial_metric.json
             /topics/visible-flex-new-mechanism/scripts/r940_bring_the_reconstructed_whole_disk_Darboux_positions_and_coframes_back_into_a_single_clamped_C2_world_and_reprice_both_rolls.py
             /topics/visible-flex-new-mechanism/scripts/r940_place_true_second_order_normal_releases_and_first_order_tangent_strains_at_the_measured_focal_and_spectral_feet_of_the_fourth_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compose_two_exactly_monotone_annular_material_coordinates_without_the_old_cubic_outer_rim_attenuation.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_focal_repaired_world_together_with_a_positive_two_dimensional_disk_chart_and_its_complete_clamped_radial_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_follow_the_true_angular_orthogonal_flow_on_the_fourth_world_cap_and_price_a_jointly_released_radial_length_and_circumference.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_clamped_sublength_warp_during_the_physical_world_projection_of_the_global_regular_pole_solution.py
@@ -191,6 +192,12 @@ jobs:
           run-id: '48396273519'
           name: fourth-cap-and-local-physical-focal-and-spectral-fields
           path: topics/visible-flex-new-mechanism/local-world
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48381081595'
+          name: actual-positive-annular-material-factors-after-the-new-physical-source
+          path: topics/visible-flex-new-mechanism/returned-chart
       - run: python -m py_compile scripts/r940_move_the_actual_focal_repaired_world_together_with_a_positive_two_dimensional_disk_chart_and_its_complete_clamped_radial_metric.py
       - run: python scripts/r940_move_the_actual_focal_repaired_world_together_with_a_positive_two_dimensional_disk_chart_and_its_complete_clamped_radial_metric.py
       - uses: actions/upload-artifact@v4
