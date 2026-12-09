@@ -25,3 +25,9 @@ R1500 formal commit cd861a666d1d46d05c408e3f6cfce6b45fd4509b，blob a77b8a3cf8b0
 根 README blob b9484a599d60e395cafa7258690df32bca330fc2；课题 README blob b886e004cde6a04de19351954aca986d939db3bb。最近原生工作树拉取尝试仍为07:25，命令开始前环境 unavailable；实际拉取由上述 Actions 连续完成。07:24 API 限流于07:42恢复；本次请求遇409后重新读取未变的请求文件并重试成功。私库 QUEUE 于07:49:51 UTC 再核，blob a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2，仍为本会话进行中。
 
 继续输入：R1500 指定四系数尚无无穷研究素数非零证明。正在以原固定 old 有理微分的 Cartier 降阶、导子 p² 的完整 CM 环类迹及其弱分歧第三数字继续；这些推导未冻结者不作既得结论。普通路线新23658B源 c98baf89eaeed4cffa7045d06569d7e85f99a354 / e24817428683e9a5cfda48def681ca264099a429 已根全文读核，给原两图整有限商 (O/p^n)^25、统一 primitive shell 逆及被迫平移支撑，正交审；仍须证明实际首导条件对所用平移保持。
+
+### R1501：原两theta图的整有限商、统一频带逆与不可省略的真实平移
+
+原两图除共同X−1后构成次数(5,5)的整平坦完交，给每层精确商(X−1)R_n/(μ_X,μ_S)≅(O/p^n)^25，且X−1恰有阶p^n。全部primitive shell上用整determinant和两图Bezout得与n无关的p分母。真正相对cyclotomic整基证明任意正精度逆必须碰几乎所有第一坐标类，较高固定精度必须碰全部类。Weierstrass除法另给任意连续整测试的整连续preimage，原两个pencil及E225实际轴上的两处余极也逐项付清。所有结论仍要求所实现的平移另有原log条件；未由加法理想整除偷换为首导非零。[完整证明](results/R1501-the-exact-common-index-and-the-required-translations-of-the-original-theta-graphs.md)。
+
+实际同步：2026-12-09 08:13:23 UTC，Actions run 48258801523 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **559f0cadf154210903d04581d28caf7cdfafbe2b**；相对前次已读提交，根 README 与本课题 README diff 均为空。

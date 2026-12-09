@@ -323,3 +323,7 @@
 2026-12-09 08:05:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1500。由BKO整局部正负直和及严格全局首导证明实际Robert类局部t²整除；二次群环权给同一完整旧标的两根式，Hamilton系统仅差固定单位幂。Sah注入、残余CM标量和两条Kummer滤层给精确次数、纯分歧及首次非零层的全部跳跃，区分完整层与最后有理单位范数层。首次层单位判据进一步化为原乘积的唯一可检单位数字，保留全部old、tame、wild权后，经Honda整坐标与有限域逐项求和，等价于原固定有理对数导数的四个明确Taylor系数组合非零。仅给单位首导的精确测试；尚未证明该组合在无穷研究p上非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 08:05:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 08:13:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1501。原两图除共同X−1后构成次数(5,5)的整平坦完交，给每层精确商(X−1)R_n/(μ_X,μ_S)≅(O/p^n)^25，且X−1恰有阶p^n。全部primitive shell上用整determinant和两图Bezout得与n无关的p分母。真正相对cyclotomic整基证明任意正精度逆必须碰几乎所有第一坐标类，较高固定精度必须碰全部类。Weierstrass除法另给任意连续整测试的整连续preimage，原两个pencil及E225实际轴上的两处余极也逐项付清。所有结论仍要求所实现的平移另有原log条件；未由加法理想整除偷换为首导非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 08:13:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
