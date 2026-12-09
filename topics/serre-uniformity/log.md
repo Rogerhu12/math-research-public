@@ -86,3 +86,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 原四条p≡5 mod6的所有移动类都有精确D_{s+v(p+1)}=D_s θ_p^{v(s+v)}，含零值。每个(p−1)的prime-power槽独立取u=0或−1，e_u=1+(p+1)u给保D的反射；加符号得2^{1+ω(p−1)}个对称，unit小s的整套不同r类均迫p|D_s−1。一般类以e=(p−1)/gcd(p−1,v(s+v))迫p|D_s^e−1及logp≤e(hhat(G)s²+O_d1)+log2；s,e有界即有限p，不设r/p上界。其余指数仍开放。
 核验与边界：根全文核732b77aff067699d5cb2ad30425a642e5134b8b4；逐核Δ/2、Δ/3、Δ/4三normalization指数与p5/11 mod12符号消去，u的CRT群律u+u′+2uu′、其作用模p²−1单射、额外负号独立。开头补齐实际原曲线与已提交signed/index依赖，避免孤立(8)指代。
 实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+2026-12-09 17:40:53 UTC / Astra-serre-272e3495-20261206：results/R2119-short-intervals-and-four-equally-spaced-original-mordell-indices.md完整证明及接续记录同步。
+四条原序列在任actual p（含ordinary）上，必要条件D_m=1的指标于任长H区间至多O(H min(H,t)^{-1/4})，常数绝对、t为G真约化阶；三shift的Miller函数度≤span及积分模型给triple-fiber界，再以k≈H^{1/4}计数。若四个同p原指标构成步长6|h的等差列，则logp≪_d h²，固定h只余可算有限p表，与中心及r/p无关。三D=1迫中心x=(A_h−1)/B_h²；四项使此等于hG的半点x，char0不等由二次共轭和原dup gcd仅含3⁶d⁴严格证出。仍不排单一孤立大r,p。
+核验与边界：根全文核6ad0e9f20ea6d1d5a709620e43af4cc83a4a9ded，亲读R1553原blob43158190728f047ecf3ef94ecbb35ad682dd4f2c §1 bad scale/depth，逐核6|h式4无缺常数。积分模型去vertical后nonconstant divisor保持、候选点避零极；dup gcd的2、3、d赋值、A<0及严格大小矛盾均手核。非有理2-torsion半点用共轭，有限p表用真实非零norm，不依未核integral-point表。
+实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。

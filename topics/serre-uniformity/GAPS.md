@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_complete_index_symmetries-8984e240863c.md](notes/2026-12-08-GAPS-before-mordell_complete_index_symmetries-8984e240863c.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_short_intervals_and_four_progression-30a8ca692d70.md](notes/2026-12-08-GAPS-before-mordell_short_intervals_and_four_progression-30a8ca692d70.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-all-independent-reflections-of-the-original-mordell-index-at-the-coefficient-prime.md)：原四条p≡5 mod6的所有移动类都有精确D_{s+v(p+1)}=D_s θ_p^{v(s+v)}，含零值。每个(p−1)的prime-power槽独立取u=0或−1，e_u=1+(p+1)u给保D的反射；加符号得2^{1+ω(p−1)}个对称，unit小s的整套不同r类均迫p|D_s−1。一般类以e=(p−1)/gcd(p−1,v(s+v))迫p|D_s^e−1及logp≤e(hhat(G)s²+O_d1)+log2；s,e有界即有限p，不设r/p上界。其余指数仍开放。
+[本次完整消费者](results/R2119-short-intervals-and-four-equally-spaced-original-mordell-indices.md)：四条原序列在任actual p（含ordinary）上，必要条件D_m=1的指标于任长H区间至多O(H min(H,t)^{-1/4})，常数绝对、t为G真约化阶；三shift的Miller函数度≤span及积分模型给triple-fiber界，再以k≈H^{1/4}计数。若四个同p原指标构成步长6|h的等差列，则logp≪_d h²，固定h只余可算有限p表，与中心及r/p无关。三D=1迫中心x=(A_h−1)/B_h²；四项使此等于hG的半点x，char0不等由二次共轭和原dup gcd仅含3⁶d⁴严格证出。仍不排单一孤立大r,p。
 
 ## 2. 仍须证明的原命题
 

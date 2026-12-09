@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_short_intervals_and_four_progression
+
+**R2119-short-intervals-and-four-equally-spaced-original-mordell-indices**（已证明）：[完整证明](results/R2119-short-intervals-and-four-equally-spaced-original-mordell-indices.md)。四条原序列在任actual p（含ordinary）上，必要条件D_m=1的指标于任长H区间至多O(H min(H,t)^{-1/4})，常数绝对、t为G真约化阶；三shift的Miller函数度≤span及积分模型给triple-fiber界，再以k≈H^{1/4}计数。若四个同p原指标构成步长6|h的等差列，则logp≪_d h²，固定h只余可算有限p表，与中心及r/p无关。三D=1迫中心x=(A_h−1)/B_h²；四项使此等于hG的半点x，char0不等由二次共轭和原dup gcd仅含3⁶d⁴严格证出。仍不排单一孤立大r,p。
+
+根全文核6ad0e9f20ea6d1d5a709620e43af4cc83a4a9ded，亲读R1553原blob43158190728f047ecf3ef94ecbb35ad682dd4f2c §1 bad scale/depth，逐核6|h式4无缺常数。积分模型去vertical后nonconstant divisor保持、候选点避零极；dup gcd的2、3、d赋值、A<0及严格大小矛盾均手核。非有理2-torsion半点用共轭，有限p表用真实非零norm，不依未核integral-point表。
+
+本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
