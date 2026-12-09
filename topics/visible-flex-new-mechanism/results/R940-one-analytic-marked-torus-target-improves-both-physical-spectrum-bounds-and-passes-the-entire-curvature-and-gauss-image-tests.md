@@ -84,3 +84,21 @@ $$
 Differentiating the normalized complex area integral uses both $\dot U$ and the physical area-density variation. This gives all 40 complex responses for each of the three source directions, including at times that did not support an active wave in the previous exchange. The old registered complex table reproduces to $1.37\times10^{-14}$. Four independent centered differences through true nonlinear returns give a maximum absolute derivative discrepancy of $5.56\times10^{-8}$. In the open parameter box above, the target can move with these same three invariant values while keeping its full intrinsic curvature and positive-curvature bounds.
 
 [Actual three-invariant shape and character derivatives](../scripts/r940_transport_three_new_shared_period_and_area_variations_into_all_actual_harmonic_characters_of_the_corrected_local_torus_world.py), blob `9064965721028eefcdfa508c76bac2f867501317`, trigger `efe5d6a9c6ed9fcec421f4423aaee54cae68a6b1`, run `48190119776`, job `147915433628`, artifact `16232066811`, 234754 bytes, SHA-256 `55f1d53fe6d111d317e7711d2b89dd82cc93717731fe7084cc508162f69c70ca`.
+
+## Nonlinear test on 112 physical times and 5705 material sites
+
+The complete returned field was evaluated on 112 actual times, three registered material sets totaling 5705 sites, and 7672 geometry sites. On this enlarged set the parent target error is $0.42037243$. All four nonzero trials failed simultaneous acceptance.
+
+| Fraction of the physical direction | Full sampled metric error | Sampled focal ratio | Sampled signed-ball ratio |
+|---:|---:|---:|---:|
+| 0 | 0.42037243 | 0.99937334 | 0.99845887 |
+| 1/32 | 0.42048302 | 0.99861524 | 0.99848383 |
+| 1/8 | 0.42087419 | 1.00042528 | 0.99947871 |
+| 3/8 | 0.42223227 | 1.00743535 | 1.00646203 |
+| 1 | 0.42647530 | 1.02929754 | 1.02766836 |
+
+The $1/32$ physical trial still admits a directed entire initial diameter bound of $2.636239172$, unmarked motion above $0.09572503$, and both marked bounds above $0.30254476D_0$ and $0.46559040D_0$. The proposed threshold in the table used diameter $2.635743482$. Increasing that *test budget* to $2.63623918$ to cover the rigorous diameter upper multiplies the two finite ratios by less than $1.00018807$, leaving them below $0.998804$ and $0.998673$. This separate radius is covered by the intrinsic target's open parameter box. A whole-time global reach certificate still requires the continuous surface and every pair of true feet.
+
+For 112 phases the explicit positive-measure upper was $0.00105991045$ at the parent and $0.00084955865$ at $1/32$. The inherited fixed mixture on the old 93 phases gave $0.00105826637$ and $0.00105831734$. These are feasible upper witnesses; their values alone do not establish an ordering of the two optimal physical discrepancies. The enlarged-grid failure locates missing times and material sites in the metric direction. The original actual fields, including every forward coefficient frame and its endpoint returns, were saved for that repair.
+
+[Nonlinear physical trial with the intrinsic target](../scripts/r940_evaluate_the_same_actual_nonlinear_torus_world_steps_with_a_complete_intrinsically_verified_positive_curvature_budget_and_target_chart.py), original blob `dec0df877fd8167556287a72a46a21fbd17a6352`, trigger `a7bc1288472a9d3fa0d59326a73c9b565a804dad`, run `48189743128`, job `147914121827`, artifact `16231707019`, 41312168 bytes, SHA-256 `59024ae8b11d17d2a6c931202fd3ba42f2398ff3af06c8174ebb5bd667b994c1`.
