@@ -249,3 +249,58 @@ R1543 原有理正 \(A_n(1),A_n(2)\) 的函数方程、实际仿射 Kummer 角�
 R1548 的 projective Kummer 子模已保持全阶注入。原严格类也已经是全非循环仿射 translation 扩张的真正 norm，并能使原像在所有 \(\Sigma\) 处为 \(p^n\) 次方。剩余是 \(\Sigma\) 外的除子整倍；全局 norm 存在没有证明这一点。inflated Bockstein 障碍只余一位、下半线性塔的 decomposable 项全部消去；任意上层项还需处理。
 
 新增原稿用**共轭首列**把原 \(M_n\) 映到 cyclotomic 中心，紧支 cup 只占两行，核在同一单点域 \(Y_n\) 的严格普通乘法 Kummer 群中单射，给自由秩至少 \(b_p-1\)，没有 \(e_p(R)\) 损失。ordinary 素数全裂于固定 \(K(E[2])\) 时，单侧伴随构造已在 degree \(p^n\) 的 \(Y_{\pi,n}\) 上保留 \(b_pn-\min(e_\pi(R),n)\)；共轭首列又在每一个 \(Y_{\pi,n}\)、\(Y_{\bar\pi,n}\) 本身给 \(b_p-1\) 个全 \(p^n\) 乘法方向。**当前须独立控制这些真实域的局部可开根单位与理想类的合并 Kummer 群。** 可用同一域的 p-ramified torsion/Leopoldt 信息；不得把大自由单位秩或基底 adjoint vanishing 当上界。[R1548](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)；[共轭首列源稿](notes/2026-12-09-the-conjugate-first-column-and-two-local-unit-pairings-on-the-field-of-a-single-division-point.md)。
+
+
+## R1548–R1551 的准确剩余任务
+
+### 同一 norm 理想商的上界
+
+普通侧已有一个来自真正 Robert 单位的范数理想 \(\mathfrak d_{R,n}\)，其全 \(\Gamma_n\) 轨准确生成完整 first-augmentation presentation 中的单位关系；惯性侧已有两个实际循环 norm 理想准确读取同一二维 CM cup。继续需约束这些**指定**商在无穷研究 \(p\) 上的大小。单位是全局 norm、伴随基底类群消失和单位格自由秩一，均不控制剩余的原 \(\omega\)-类群分量。
+
+对同一个实际有限模 \(\mathfrak m=p^{n+1}\mathcal O_Y\)，已证
+\[
+ t_n(\mathrm{Cl}_{\mathfrak m})\ge1+[Y:K]+\max(b_p-1,0).
+\]
+若取得某层 \(t_n\le[Y:K]+2\)，则正偶数 \(b_p\) 被排除。实除点域的 Q 版本对 rank two 给门槛 \(t_n\ge1+r_2(J_n)+b_p\)，所以 \(t_n\le r_2(J_n)+2\) 同样足够。尚无这样的独立上界。不能将非正规 \(p^n\) 单点域当成基域的 Galois pro-p 子塔而直接套 p-rational 上升。
+
+### 原两个 Hermite 角与固定 Cauchy 矩的联系
+
+已证原平方矩准确读取 \(A(t)F_2(t)\) 在 \(Z=tB/A\) 坐标中的指定系数。\(F_2\) 是固定代数函数，已有六个真实旧标记 Eisenstein 项；\(A,tB\) 满足同一二阶方程。**Z 仍是周期比，不能当作代数坐标而直接套固定有限维 Frobenius 非零。**
+
+原惯性首位已化为完整的
+\[
+ [t^{p+1}]F_2W A_*^{p+1}(K_*/t)^{-p-2}\pmod{p^2},
+\]
+其中两位 \(A_*,K_*\) 可由同一固定双边矩
+\[
+ b_j(\beta)=(-1/3-\beta)_j/(2/3)_j,\qquad b_j(0)=1/(1-3j)
+\]
+及其一阶导数的有限子式给出。Jacobi 大小为 \(m=\lfloor p/12\rfloor\)，所有所需参数变分余项真在 \(p^2\)。原 \(F_2\) 的高极和所取系数仍随 \(p\) 变化。需要一个对**此完整加权对象**的实际非零、秩亏或估值结果；固定三 cusp 对数的出现本身未给这一结果。
+
+新读 Bachmann, arXiv:2612.09531 的具体有限矩阵法：在该文自己的 interval sums 上，\(2m\) 阶矩阵于 \(6m<p<24m\) 有 rank \(\le p/12+1\)，清分母后的真实 determinant 上下界是 \(13m^2\) 与 \(13.5m^2\)。此前一般 Hankel 估计未用过这个具体构造。继续检验原固定 Cauchy 子式是否能建立相应矩阵恒等式；不能直接引用其非-Wolstenholme 或非-Wieferich结论代替原 Sha 判据。
+
+首位零时仍可回到完整 restricted interpolation \(N_p(0)\)。有限性只要求这个原端点非零，不要求它为单位；已证的全精度原判据继续保留。
+
+### 普通两个系数的跨 p 同零问题
+
+原首槽 \(\mu=0\) 已证明；原四参考在临界 tame 槽的确切赋值给 \(d_{\omega^{-1},p}<4\) 这个充分门。整 p-typical 参数已把此门化为
+\[
+ A_3\ne0\quad\hbox{或}\quad A_4\ne0,\qquad
+ A_j=(jk)^{-1}[t^{jk-1}]g'(t)Z(t)^j,\quad Z=V^\circ-Ht^k\log Z.
+\]
+现在需证明原固定 \(g\) 的这两项在无穷 ordinary \(p\) 上至少一个非零，或直接证明原特征零 logarithmic moment 非零。只证明约化阶有限，仍未证明它小于四。
+
+五个真正移动 jet 在 split-7 深层的原非平单边角色上有明确 Fp 线性独立界，首两行满足 \(U_1=G^p-HG\)。完整无权 sphere 在原坏条件下却全零。需要一个保持固定225因子和全部旧标记的比较式，才能把这些非平投影接回原门。不得互换完整迹与某个非平角色。
+
+外部逆的分母素数必须随深度逃逸，且满足 \(m\ll_p1+v_p(\ell^{D_p}-1)\)。这里固定的是研究 \(p\)，逃逸的是其他 \(\ell\)。外部素数的原 \(p\)-除点读数非零并不自动成为该 \(\ell\) 自身的通常主部证书。
+
+### 固定 rank-zero 扭曲的严格二层
+
+令 \(F=\mathbf Q(\sqrt{-2})\)、\(E'=E_{-1800}\)。反圆周首列给原 \(b_p\) 个自由方向到 degree \(p^n\) 实子域 \(J_n\) 上的 strict \(E'[p^n]\) 群，并有全塔精确二层等式。剩下的真实上界位于
+\[
+ \mathrm{Hom}_{\mathbf F_p[C]}
+  \big(\mathrm{Cl}^{\Sigma}(F_1\mathbf Q(E[p]))/p,\ E[p]\big)
+\]
+之反射负部、\((\gamma-1)^2\) 核。其维数若在无穷研究 \(p\) 上至多一，则通常余秩为零。标量 p-rational 性仅管这个 tame cover 的平凡角色；fixed-p 的 \(\mu=0\)、cotorsion 或层间增长公式也未控制此指定二层的跨 \(p\) 上界。
+
+完整证明见 [R1548](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)、[R1549](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)、[R1550](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)、[R1551](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。最新两个源稿及其 formal 登记见 open 和 log。
