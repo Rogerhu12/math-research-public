@@ -60,3 +60,32 @@ Intersect the 12,877 original negative-time density cells, the true curvature cl
 The test takes the squared time coefficient against the true gradient-energy budget \(7.158933\,10^{-10}\). The two named parents carry a combined force integral below \(6.003864\,10^{-12}\). The other multiplier from \(w_A^2(2K_AJ_A+3F_AJ_A/W_A)h\) on the same pair costs \(1.137715\,10^{-16},1.101289\,10^{-16}\). Remaining terms include the cutoff derivative, the projected angular return, other sources and the true endpoints. These measurements are upper bounds on the given source functional.
 
 [Run 48367757083](https://github.com/Rogerhu12/math-research-public/actions/runs/48367757083) completed both independent computations. The [terminal consumer](r508_physical_material_integral/r633_shifted_material_source_reserve.py) returned artifact 16314294889, member SHA-256 `a89028554a9914adc426f8b2fc48fb1b3c5beafd77020e2b2208c3048300cb05`. The [physical time intersections](r508_physical_material_integral/r628_projected_gauss_source_overlap.py) returned artifact 16313289496, member SHA-256 `e4fd3de9d47577e3e84ddeaa1f635ca1dbc76c138d8bda90b7cf9597663ff2c9`. Jobs 148531249750 and 148531250490 pulled main at 17:56:39.539033724 and 17:56:42.981555393 UTC respectively on 9 December 2026. Each reached `e140f923e0e4d1f0ee59e30dfc3c156fb79e1c7a` and verified the original root and topic README blobs.
+
+## The two physical Darboux variations in the joint state
+
+We apply the preceding simultaneous state bound to the entire Taylor segment of the original held R628 response. On a meridian cell of width \(h_i\), order the three scalar slots as value, radial derivative, angular derivative. Let \(M_i\) be the symmetric entrywise nonnegative Hessian and lower-order majorant of the [complete twice integrated variations](2026-12-09-e68bc6c3-R628-two-complete-darboux-second-variations.md). With \(W_i\) in the same order and \(p=\Pi_6u,\ z=u-p\), use the four local coordinates
+\[
+ x_i=\big(\sqrt{W_v}\|p\|,\sqrt{W_t}\|p_\tau\|,\sqrt{W_a}\|p_\theta\|,
+                 \|z_\tau\|/\sqrt\beta\big),\qquad
+ R_i=\left[\operatorname{diag}(W_i^{-1/2})\ \middle|\
+        \sqrt\beta\, (.061151 h_i,1,1062\cdot .061151 h_i)^T\right].
+\]
+The norms on the right integrate the whole cell and normalized real angle. The simultaneous estimate above gives \(\sum_i|x_i|^2\le\Gamma^2\) for the remaining unknown field. Thus \(R_i^T M_iR_i\) prices the three slots of that field together. The comparison and pulse calibration add an ordinary field norm \(<1.863550\,10^{-14}\). In addition the known held pulse has local component norms bounded by \(\sqrt{h_i}|\xi|(2.32\ell^2,2.32\ell,.789\ell^2)\) on elements 3142 through 3158, with \(\ell=7/2048\), and vanishes elsewhere.
+
+The angular derivative of \(z\) has zero trace at each knot. On the retained polynomial, the endpoint angular trace squared is at most
+\[
+ \min\!\left(\frac{1062}{\sqrt{W_t W_a}}+\frac1{h_iW_a},\
+                  \frac{49}{h_i W_a}\right)\sum_{j=1}^3x_{ij}^2 .
+\]
+The first price follows from the one-dimensional energy trace inequality for each nonzero frequency and \(\coth s\le1+1/s\). The second uses the degree-six Legendre endpoint kernel. Each of the 4118 signed jumps enters with its measured absolute amplitude, split in half between its adjacent elements. The comparison field uses its own ordinary trace price. Both free endpoints and the full polar terms retain their original prices.
+
+For a symmetric entrywise nonnegative matrix \(M\), every positive vector \(v\) bounds its largest eigenvalue by \(\max_i(Mv)_i/v_i\). The computation tests this quotient and also the full row sum. It splits each local form between the joint metric, the independent \(7.158933\,10^{-10}\) ordinary field bound and the eight-jet cell caps. Each split uses nonnegative fractions, prices all mixed comparison and pulse products and accounts for the metric contribution separately.
+
+| Original test | Scalar and jumps, before the Taylor factor \(1/2\) | Scalar–metric term | All terms | Divided by the original norm |
+|---|---:|---:|---:|---:|
+| \(q_1\) | \(1.196355\,10^{-13}\) | \(9.060872\,10^{-19}\) | \(5.981878\,10^{-14}\) | \(7.441841\,10^{-15}\) |
+| \(q_3\) | \(1.130590\,10^{-13}\) | \(9.238416\,10^{-19}\) | \(5.653053\,10^{-14}\) | \(7.226433\,10^{-15}\) |
+
+All figures are upper bounds. The complete price includes the metric self-pair, both free cuts and the polar variation. The largest joint coefficients occur at cells 3080 and 3035. The separate physical force observation on these two cells remains tighter under the previous whole-field estimate. Existence for the nonlinear system still requires control of its complete response.
+
+[Source](r508_physical_material_integral/r628_joint_material_state_prices.py) f3bc872e and [run 48375981939](https://github.com/Rogerhu12/math-research-public/actions/runs/48375981939), job 148560696652. The actual pull at 18:37:11.525132732 UTC reached bf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b with both original rule blobs. Artifact 16320791449 has ZIP SHA-256 e43beabe0b9a052bfa4ca6f2c2007739b946c08886b983ed8946e819cdaf085f and element member SHA-256 368b6980a08fe0a341b45fbf4388de419076c44e1cbe57ab80107b068a59134d.
