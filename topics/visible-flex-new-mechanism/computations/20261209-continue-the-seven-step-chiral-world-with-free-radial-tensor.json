@@ -1,0 +1,23 @@
+{
+  "section_twist": 0.95,
+  "polar_drop": 0.51,
+  "basis_functions": 11,
+  "max_frequency": 9,
+  "old_basis": {
+    "basis_functions": 7,
+    "max_frequency": 7
+  },
+  "working_grid": [
+    40,
+    84
+  ],
+  "independent_grid": [
+    69,
+    132
+  ],
+  "restoration": 18,
+  "joint": 24,
+  "source_run": 48399521676,
+  "source_artifact": 16332027904,
+  "source_artifact_digest": "2d8bd5cbae1ae6d53c11f4548684a12b9a25abc305f6180253ac66816d9966ee"
+}
