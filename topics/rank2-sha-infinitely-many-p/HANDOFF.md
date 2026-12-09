@@ -27,3 +27,9 @@
 将原五因子定义在同一全混合 residue 系统，若某 ordinary 标记的原 $h_p\ge4$，则每个混合层和每个索引在该位都整。完整 gcd 分层及自由变量计数支付非单位、零格和 $p\mid\varphi(Q)$，未除去未付的辅助群阶。任固定辅助单位格的有界性反过来已等价原坏条件，其真实两类 Euler 在极点均非零。这给共同的多素数算术测度；复有限阶极限仍继续构造。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
 
 实际同步：2026-12-09 15:42:05 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **22657b20c1316b447bff70e19fe3f70e86780e59**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1543补证：固定除点上的两张原椭圆解式矩阵与真 Hecke 分子
+
+把原虚 Artin 周期定为整数基下 $p^{-c_m}$。固定648旧点函数的乘性 group determinant 恰等原线性塔临界值，并给其完整 local different 加 normal-basis index。仿射矩阵的所有本原 additive resolvent 满足 $v_p(q^{-n}S)\le-p/(p+1)$，一级取等且 determinant 赋值为 $p^2+p$；由同一原角色得到 $D=(q^{-j}S)^{-p^j}$，逐 prime 的真实幂剩余 Euler 恰为原 Hecke 分子。尚须估计此 L 值并与指定严格像的整 Fitting 比较。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
+
+实际同步：2026-12-09 15:42:08 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5672fdb461e7e81ab9bb800bf148401e0b144cf4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
