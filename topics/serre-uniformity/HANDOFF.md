@@ -17,3 +17,15 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 本次去除原Φ读回的非quad系数素ν限制；strict商本身仍要求split，新τ商仅多至一个W。marked whole-ray已推712e9b136dfdca044b3fdb1469e9d7bc31df19ca。下一条局部reference/virtual-unit稿5997e5151497f20190ee6a74287e4d6bd2b673c7：非零真实unit读数才会强制更深字面J，没有假定总存在。两物理width/普通node双坐标、多S同Mordell靶及pole-type母阶稿均已完整读，按依赖继续逐条登记。global已排−2D0作为多S原K的空分支，−3D0的大变化判别式仍真开。
+
+## 本次完成：virtual_unit_literal_own_depth
+
+**R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth**（已证明）：[完整证明](results/R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth.md)。在真实投影域F，V_S取所有finite价为p倍且每S位为local p次幂的virtual units。own-p单位idele映射的核精确loc_pV_S；实际弱τ切线的独立局部行ℓ由每p至多12条明确参考曲线的p²扭点给出，非零且只差scalar。新τ-ray比strict商多一个W当且仅当ℓ杀全部V_S。若一个原virtual unit读数非零，真实Φ即p-split，迫v_pJ≥3(h+1)或v_p(J−1728)≥2(h+1)。证明不假定总有这样的unit，变化普通类群/单位仍未控。
+
+根端已全文核R1743的实际finite Honda格、1743.9截断、.13 CM比较及.22残像，参考曲线按δ和首单位6/4次幂类同步闭纤维/Frob/tame下降，不仅比较导子。核参考ν=1与两同型点差的非零；单位idele核正反及G半单延拓给exact iff，local valuation方向因W无rotation不变量无贡献。条件性字面深度消费者明确保留非零输入。
+
+本次实际同步：run48414366706/job148718328460 actual git pull --rebase：公2026-12-09T22:25:17Z已读c753c151282e9e3f6552f7d157f5252d3f08cbb3，私2026-12-09T22:25:22Z已读7c870d632713eb6e96e69cc05fbf8a7af62acbd7；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+own-type实际恢复已推003a9c25f5b0451a3a15b88230a522b128c22af6；本次虚单位判据已核，但非零见证未统一获得。height已发现仅以旧127三条相位作有限筛不会矛盾（gcd127,6=1与CRT），正在加入原二分子域/Weil pairing条件；不扩p范围。aux奇偶与双width稿12aad24066088ba99e0419234aa810d5cbeaf1fa已完成，先登记所依赖的两width和多S靶母稿。global维持完整G1与变化D0界量词。

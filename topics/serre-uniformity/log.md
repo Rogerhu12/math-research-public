@@ -286,3 +286,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 非quadratic own-p的原Φ不需ν_p>h：在全p-ray有限模数上只容Savitt实际τ的一维非framed切线，定义最大type-W商。它到strict p-split商的核≤一个W；用ρ与χ_K JρJ^{-1}这两个真实同型点的差除p^h再modπ，精确得2Φ，故原Φ无条件在新商。ν_p=h时其局部非零线补strict空间；所有raw/AL/split-St/marked-inert小惰素生成证明照用，因为非quad U_p恒0。未把原strict商改名或误称所有p-ray类都可模。
 核验与边界：已核R2118§9实际绝对不可约level-two inertia、Savitt corrected6.23(2) O[[B]]及固定det；先在同一framed型环上作真实差商，含ramified coefficient DVR的p^h尺度，再过unframed。C+模数n=1+floor(pe/(p−1))由log/exp囊括全部局部p字符；Fp独立局部类扩到k仍独立，余维≤1有效。已证生成扩大不提供变化class/units的无条件消失。
 实际pull回执：run48414366706/job148717008452 actual git pull --rebase：公2026-12-09T22:23:15Z已读0adda4ae6be3504b13542f64246d957ace7ee2ad，私2026-12-09T22:23:24Z已读aa240b322e4518bae0ee146014799eb168fe5376；根/题/私根README blob核对无变。
+
+2026-12-09 22:26:28 UTC / Astra-serre-272e3495-20261206：results/R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth.md完整证明及接续记录同步。
+在真实投影域F，V_S取所有finite价为p倍且每S位为local p次幂的virtual units。own-p单位idele映射的核精确loc_pV_S；实际弱τ切线的独立局部行ℓ由每p至多12条明确参考曲线的p²扭点给出，非零且只差scalar。新τ-ray比strict商多一个W当且仅当ℓ杀全部V_S。若一个原virtual unit读数非零，真实Φ即p-split，迫v_pJ≥3(h+1)或v_p(J−1728)≥2(h+1)。证明不假定总有这样的unit，变化普通类群/单位仍未控。
+核验与边界：根端已全文核R1743的实际finite Honda格、1743.9截断、.13 CM比较及.22残像，参考曲线按δ和首单位6/4次幂类同步闭纤维/Frob/tame下降，不仅比较导子。核参考ν=1与两同型点差的非零；单位idele核正反及G半单延拓给exact iff，local valuation方向因W无rotation不变量无贡献。条件性字面深度消费者明确保留非零输入。
+实际pull回执：run48414366706/job148718328460 actual git pull --rebase：公2026-12-09T22:25:17Z已读c753c151282e9e3f6552f7d157f5252d3f08cbb3，私2026-12-09T22:25:22Z已读7c870d632713eb6e96e69cc05fbf8a7af62acbd7；根/题/私根README blob核对无变。
