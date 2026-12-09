@@ -19,7 +19,7 @@ def directed_initial(P,name):
         a,b=[fr(Fraction(float(y))) for y in v[0,:,j]@U[0]]
         dx,dy,xx,xy,yy=[np.array(at(P,z,DEN,o),object) for o in ((1,0),(0,1),(2,0),(1,1),(0,2))]
         n=np.array([dx[(i+1)%3]*dy[(i+2)%3]-dx[(i+2)%3]*dy[(i+1)%3] for i in range(3)],object)
-        det=n@n;n=n/det.sqrt();ds=a*dx+b*dy
+        det=n@n;n=n/det.sqrt();ds=dx*a+dy*b
         kn=(a*a*(n@xx)+2*a*b*(n@xy)+b*b*(n@yy))/(ds@ds)
         kg=((n@xx)*(n@yy)-(n@xy)**2)/det
         out.append(dict(uv=z.tolist(),tangent=list(map(str,[a,b])),curvature=str(kn),gauss=str(kg),
