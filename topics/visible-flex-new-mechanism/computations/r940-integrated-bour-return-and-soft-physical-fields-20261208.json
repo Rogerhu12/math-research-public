@@ -1,5 +1,5 @@
 {
-  "entry": "genuine_joint_inside_reach_reserve.py",
+  "entry": "special_conformal_after_periods_and_area.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -885,20 +885,28 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_diameter_by_area_neutral_gauss_supports_while_preserving_the_actual_period_return_and_its_two_endpoint_witnesses.py",
       "f00f4abbbc0d2da5c69f2dea42f5451c98ab4a52"
     ],
-    "register_both_after_gauss_support.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_reduce_the_full_common_metric_error_on_the_thick_released_torus_and_its_period_return_by_four_exactly_anchored_material_shears.py",
-      "d83ec287e143b0e9039bf9c1d2fbf484cb97f8e1"
+    "two_gauss_radius_experiments.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_measure_two_distinct_gauss_support_responses_on_the_saved_return_without_repeating_its_physical_construction.py",
+      "47f6459fa837bf56ce9493a412030584ce3df304"
     ],
-    "genuine_joint_inside_reach_reserve.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_a_whole_positive_tensor_and_released_world_affines_together_with_six_exactly_marked_charts_inside_the_proved_rolling_reserve.py",
-      "f97064121ac5a9c3239c4e93d1b44c0ee0613079"
+    "odd_initial_width.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_change_every_initial_width_by_the_same_amount_while_an_odd_gauss_normal_support_preserves_the_actual_area.py",
+      "e7841caf39863642da02e0af046e37172971b208"
+    ],
+    "anchored_anisotropic_radius.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_both_true_principal_radii_by_anisotropic_gauss_supports_that_fix_every_certified_terminal_material_point.py",
+      "adafee836f11bef73570cb248907418b62e200b3"
+    ],
+    "special_conformal_after_periods_and_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_hold_the_actual_marked_periods_and_area_exactly_while_moving_the_gauss_supported_torus_by_global_special_conformal_maps.py",
+      "851d9d083c582f98f614444333809af0b5d90c50"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "True shape controls and positive common metric with six globally anchored material shears inside the continuous reach margin",
+  "subject": "Change the actual supported torus conformally with fixed true periods, fixed area, and active mean curvature and physical contact constraints",
   "additional_previous": [
     [
       16261019652,
@@ -983,10 +991,6 @@
     [
       16281286525,
       "a7540bce49ef8b6aa56ed9b62d6469b1c913f38db3b7eea6de724b3ff87e4a30"
-    ],
-    [
-      16283049433,
-      "a0b379b5ec33f12cc9f4dd95b65eb81cfc1ce20532176c0894c8fd325504c36e"
     ]
   ],
   "restore_members": [
@@ -997,7 +1001,6 @@
     "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
     "first_world_and_common_tensor_on_the_released_equal_area_torus.npz",
     "period_shooting_and_geometry_on_the_released_torus.npz",
-    "exactly_area_neutral_gauss_supports_after_the_two_period_return.npz",
-    "four_spatially_and_temporally_global_anchored_layers_on_two_saved_physical_tori.npz"
+    "exactly_area_neutral_gauss_supports_after_the_two_period_return.npz"
   ]
 }
