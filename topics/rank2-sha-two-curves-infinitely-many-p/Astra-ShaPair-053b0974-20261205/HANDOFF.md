@@ -50,6 +50,6 @@ native最近2026-12-09 02:33 UTC重试仍不可用、pwd未执行；恢复优先
 
 151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936；153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报7538475397；152已提交67251e2b381c6858c90a8c0b8a1047b7a5f8e2a9并报7538570955。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。02:12全题九issue，84仍205条且增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 6e25a6786cd6fcbdd5b59e58d36e32423d00fa7b
-- api_fallback_checked_utc: 2026-12-09 02:56:59 UTC
+- api_fallback_checked_commit: 9db6d80a8eceb30b39fe961a766a51bf1afa4e6d
+- api_fallback_checked_utc: 2026-12-09 03:33:54 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
