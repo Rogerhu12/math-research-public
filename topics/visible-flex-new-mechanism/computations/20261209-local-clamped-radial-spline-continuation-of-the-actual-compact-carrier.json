@@ -1,0 +1,31 @@
+{
+  "restored_state": "restored-frozen-compact/integral-amplitude-0-K-16-N-256.npz",
+  "restored_state_sha256": "d0d4c4dee80e8fe06efe796495addde5a89759dd0d2cfa74f3ceeb845c4e3fc0",
+  "expected_beta": 0.08342353875070287,
+  "artifact_id": 16341697960,
+  "artifact_zip_sha256": "f3f27bfc955d025623e6bbf77f5c8d583efa14b8993a10b4b841aec45cded3e3",
+  "degree": 7,
+  "orders": [
+    [
+      16,
+      256
+    ],
+    [
+      16,
+      384
+    ]
+  ],
+  "target_amplitudes": [
+    0.0725,
+    0.075,
+    0.08,
+    0.085,
+    0.09,
+    0.1
+  ],
+  "construction_tolerance": 1e-9,
+  "corrector_steps": 24,
+  "maximum_physical_gauss_defect": 0.003,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "scope": "direct physical height and two-jet transfer from saved native d0d4; separate actual Cartesian gate; no isometric time claim"
+}
