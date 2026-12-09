@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-rotation-character-quotients-of-ordinary-class-groups-at-deep-original-poles**（已证明）：[完整证明](results/R2119-rotation-character-quotients-of-ordinary-class-groups-at-deep-original-poles.md)。任意真实K、符号及ω(p+1)的非整J，去掉order≤18后的同一邻点轨道秩≥⌈√(2p)⌉−∑_{d≤18}φ(d)。5处有界惯性与dihedral Frobenius给所有B(DM)非扭点绝对正高度；每个深真pole q取k_q=⌊(v_qdenJ/p−1)/6⌋、X_q=DM(B[q^{k_q}])，真实q^k局部除法与Sah单元保证ordinary Kummer注入。高rotation CM类分量同时落在到DM及KM(B[q^k])的两个实际范数核，无prime-to-q扩张假设。小整系数组合计数给m log a≤2Σr_q log(q^{k_q})，条件m(a−1)√(1+hJ+logp)<c∏q^{k_q}。全部pole≥7p且hJ≪logdenJ时强一个r_q≫√p/log^{3/2}p；乘积≥p²则≫√p，attained depth≥2且任固定多项式arch高度亦得≫√p。浅pole、任意arch高度及这些ordinary类分量的上界仍未支付。
+
 此前完整页面保存在[2026-12-08-GAPS-before-faithful_cubic.md](notes/2026-12-08-GAPS-before-faithful_cubic.md)；未付量词均保留。
 
 **R2119-faithful-cubic-orientations-at-every-actual-eisenstein-prime-including-a-bad-coefficient**（已证明）：[完整证明](results/R2119-faithful-cubic-orientations-at-every-actual-eisenstein-prime-including-a-bad-coefficient.md)。Δ类−3、K=M且pole阶三倍的任实际p，直接用原faithful γ，不再要求3∥p+1或B在p好。四个CM-weighted短和分别强制primitive order n/n2、b≡±1(3)的真CM向；以ψ=φγ^{b*}先约并保已取消Euler因子，沿γ⁶/γ¹²作Möbius均值。真实prime-to-p支撑互素分为U+U−=U′=U/p^f；每向e3偶或明确Z号+给p≪_kU±loglog²(3U±)，k界ω(p+1)。3处局部类仍[z±1]，z∈9Z₃两向皆过、得√U′；若ω(U′)≤1则p≪_k1，独立可移动单素与自身p是否bad。亲付原γ在3 uniformizer值−1、dyadic−2号及badp乘积(-1)^f，不虚构两全球有理cubic twists。一般多素U′、ω无界和负号组合仍需新消费。

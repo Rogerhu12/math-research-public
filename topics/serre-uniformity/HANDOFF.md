@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147948352674 actual git pull --rebase：公2026-12-09T00:50:53Z已读b85a24a544b14aff76f3bcc27cb2020f57912d78，私2026-12-09T00:50:58Z已读e68a6a0d56bc2c7b8efb0c07d564eecfebb993f3；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：deep_rotation
+
+**R2119-rotation-character-quotients-of-ordinary-class-groups-at-deep-original-poles**（已证明）：[完整证明](results/R2119-rotation-character-quotients-of-ordinary-class-groups-at-deep-original-poles.md)。任意真实K、符号及ω(p+1)的非整J，去掉order≤18后的同一邻点轨道秩≥⌈√(2p)⌉−∑_{d≤18}φ(d)。5处有界惯性与dihedral Frobenius给所有B(DM)非扭点绝对正高度；每个深真pole q取k_q=⌊(v_qdenJ/p−1)/6⌋、X_q=DM(B[q^{k_q}])，真实q^k局部除法与Sah单元保证ordinary Kummer注入。高rotation CM类分量同时落在到DM及KM(B[q^k])的两个实际范数核，无prime-to-q扩张假设。小整系数组合计数给m log a≤2Σr_q log(q^{k_q})，条件m(a−1)√(1+hJ+logp)<c∏q^{k_q}。全部pole≥7p且hJ≪logdenJ时强一个r_q≫√p/log^{3/2}p；乘积≥p²则≫√p，attained depth≥2且任固定多项式arch高度亦得≫√p。浅pole、任意arch高度及这些ordinary类分量的上界仍未支付。
+
+主线逐段核对：g^12在sextic closure上恒等且所有5-Frobenius共轭为u±1，固定B1形式群给绝对高度下界；F在真pole q不分歧，split两惯性/惰性CM惯性给中央s−1可逆，Sah覆盖q^j全层。高χ在自身p惯性order>6，与torsion场≤6矛盾，第二norm非平凡性成立；两个范数用prime-to-q Hall整幂等元，不假设延拓类群注入。盒计数及Q≤p²/Q≥p²/原深度≥2三个渐近分别核同。Pazuki Th1.1原式9.204+12logdeg直接核读。
+
+本次实际同步：run48167530304/job147948352674 actual git pull --rebase：公2026-12-09T00:50:53Z已读b85a24a544b14aff76f3bcc27cb2020f57912d78，私2026-12-09T00:50:58Z已读e68a6a0d56bc2c7b8efb0c07d564eecfebb993f3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
