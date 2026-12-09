@@ -1,57 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 577,
+  "batch": 579,
   "jobs": [
     {
-      "name": "read-H060-M28-complete-84-natural-batches-and-33-final-blocks",
-      "script": "read_H060_M28_original_ordered_natural_tangent_checkpoint_4f20805d.py",
+      "name": "preserve-H080-fixed-free50-original-K32-and-K36-measured-archives",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_M28_complete_84_ordered_batches_and_33_final_blocks_4f20805d.json",
+        "{task}/parameters/preserve_H080_fixed_free50_original_K32_and_K36_measured_archives_4f20805d.json",
         "--plan-sha256",
-        "a2e0ea8227d2af697ebd915c0af2d6c990c7be3d60edf10f0ac887559251160b",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-free265-stored-same-point-replay-forces",
-      "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
-        "--plan-sha256",
-        "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-free275-stored-same-point-replay-forces",
-      "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free275_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
-        "--plan-sha256",
-        "516fe3cae9bbe12ac567aaec23162f1c310cc52e1a3c6bcea655d3a1c72d9fc2",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-return310-after-557-preserved-M20-frame-and-thirteen-tiles",
-      "script": "read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_return310_after_the_557_preserved_M20_frame_continuation_4f20805d.json",
-        "--plan-sha256",
-        "67ba6d06f8ff700ce32220d7586384233a5698278cc0fd00eedb39e6fe3c11fd",
+        "5b42962a224ac77125cc7647153fe2f9bdc3940de7a808e24c80f3169c7a848f",
         "--out",
         "{out}",
         "--grid-dir",
@@ -59,17 +17,43 @@
       ]
     },
     {
-      "name": "read-H040-soft-free270-after-557-seven-step-and-1082-tile-continuation",
-      "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+      "name": "H080-return310-twelve-steps-781-short-tiles-preserved-M20-frame",
+      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H040_soft_free270_after_the_557_seven_steps_and_1082_tiles_4f20805d.json",
-        "--plan-sha256",
-        "2a6b373e023100c8cd1a6b9cb42d2397b855a7e718be2bb117498dce1ce53121",
+        "--request",
+        "{task}/parameters/H080_fixed_sync_return310_continue_twelve_steps_and_781_short_trial_tiles_with_preserved_M20_frame_4f20805d.json",
+        "--request-sha256",
+        "3102c3c6aaa2bb51a1ff2370b95687c4af51f0cffd46de0730f860f76b72852f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+      "script": "contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+        "--plan-sha256",
+        "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2",
+        "--cache",
+        "{cache}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

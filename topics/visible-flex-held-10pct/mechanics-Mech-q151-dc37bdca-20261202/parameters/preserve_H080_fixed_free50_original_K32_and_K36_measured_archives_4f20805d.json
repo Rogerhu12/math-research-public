@@ -1,0 +1,45 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47533966593,
+      "job_id": 145717192649,
+      "source_commit": "a2dfb438bebe44a833b8a09c04159710fa238dd8",
+      "archive_id": 15942438955,
+      "archive_name": "q151-extension-47533966593-1-contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256",
+      "archive_bytes": 39173434,
+      "archive_sha256": "f73227ad4fe77e56cbc091f47b765f985da16f7cf99ee94dd4ef9e0092f706b1",
+      "observed_expires_at": "2026-12-10T16:44:12Z",
+      "original_registration": [
+        "parameters/contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.json",
+        "e91170947da9e0171c48317df9c44413acac4c31d36c2c2c92bcf332f2107850"
+      ]
+    },
+    {
+      "run_id": 47565662588,
+      "job_id": 145816782411,
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed",
+      "archive_id": 15957079978,
+      "archive_name": "q151-extension-47565662588-1-contact-H080-fixed-free-out50-actual1653-to1857-K32-K36-fine-kp256",
+      "archive_bytes": 47574910,
+      "archive_sha256": "b4c7a97bed19b6d88106fdffdbc9e1be176233ac5619d033c2d4d9194e6d311e",
+      "observed_expires_at": "2026-12-10T22:56:12Z",
+      "original_registration": [
+        "parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
+        "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07"
+      ]
+    }
+  ]
+}

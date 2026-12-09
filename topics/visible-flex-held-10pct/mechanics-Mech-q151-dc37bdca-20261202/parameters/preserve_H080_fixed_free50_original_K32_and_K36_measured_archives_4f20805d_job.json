@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-fixed-free50-original-K32-and-K36-measured-archives",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_fixed_free50_original_K32_and_K36_measured_archives_4f20805d.json",
+    "--plan-sha256",
+    "5b42962a224ac77125cc7647153fe2f9bdc3940de7a808e24c80f3169c7a848f",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

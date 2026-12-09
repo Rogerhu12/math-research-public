@@ -93,3 +93,7 @@ Free50仍用573原job；精确geometry输入现在与native一样分有token准�
 [本批逐件三签](notes/batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)登记15份历史汇总正文的完整固定Git来源；正常Step6先执行page3恢复器，数值脚本仍在原路径读取原bytes/SHA/blob。本次只追加确切名字，旧224项及原规则不变。没有从定位说明推导新的数值。
 
 H8同步返310°的新实场来自557物理归档16313551091，经577原reader逐件读回；完整12步历史、i12方向和短试步781块保持。H6完成档16307489998经577原pure核84批及全部66块；新的搜索参考矩阵与历史H0分开登记。两邻点577已产出JSON，后续只交付既成文件；Step12失败不触发重新积分。
+
+## 579 续算入口
+
+[579登记](notes/batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json)列出三份完整job的script与CLI、全部参数三签和实际父归档。H8以577的43714 B原读回为父；H6以577的15709 B完整自然矩阵核验为父，只读33个final块。每个原材料游标在自身field/operator签下恢复，不能把另一个点的积分游标拼入。正式运行结果仍按原readers另行回收；本次没有本地Python执行或新的数值结果。
