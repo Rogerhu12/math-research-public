@@ -1,0 +1,100 @@
+name: Signed angular conormal products on the two original caps
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-angular-conormal-products.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_recalibrated_cut_prices.py
+  GEO: topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R628-physical-conormal-product.mjs
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify both current rule files and the two active sources
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+          node --check "$GEO"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Verify matching archive identities
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16263876127 --jq .digest)" = sha256:1979616bada7d117f38ae33243f8ac14a80cde7a75a70afacf718db97f7874e8
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16272197177 --jq .digest)" = sha256:1485af238ea39c3420b008a1e763ddb40121e2ae78a88a60d91862563e537370
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16145912776 --jq .digest)" = sha256:852fb708876a99798954fee7f45212776d06784135b2ce89882835642ee0d3e3
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16202371315 --jq .digest)" = sha256:9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16274093478 --jq .digest)" = sha256:57a0c40f9c7e564566fbdff91a1a82d5f57e770cb39cbff49b71f419735f1577
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288526509
+          artifact-ids: 16274093478
+          path: ${{ runner.temp }}/witness
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48262051428
+          artifact-ids: 16263876127
+          path: ${{ runner.temp }}/inputs/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48282257017
+          artifact-ids: 16272197177
+          path: ${{ runner.temp }}/inputs/mask
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48013300790
+          artifact-ids: 16145912776
+          path: ${{ runner.temp }}/inputs/three
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48135495290
+          artifact-ids: 16202371315
+          path: ${{ runner.temp }}/inputs/physics
+      - name: Resolve the signed products at the two saved witnesses
+        run: |
+          inp="$RUNNER_TEMP/inputs"
+          mkdir -p "$inp/caps" "$RUNNER_TEMP/price"
+          field="$(find "$inp/physics" -name jets.bin -print -quit)"
+          test -n "$field"
+          node --max-old-space-size=6200 "$GEO" "$(dirname "$field")" "$RUNNER_TEMP/witness" "$inp/caps"
+          python "$SCI" "$inp" "$RUNNER_TEMP/price"
+          cp "$inp/caps/"*.json "$RUNNER_TEMP/price/"
+          cd "$RUNNER_TEMP/price"
+          sha256sum calibrated-cap-*.json free-polar-increment.* > member-sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: angular-conormal-rows-${{ github.run_id }}
+          path: ${{ runner.temp }}/price
+          if-no-files-found: error
+          retention-days: 7
