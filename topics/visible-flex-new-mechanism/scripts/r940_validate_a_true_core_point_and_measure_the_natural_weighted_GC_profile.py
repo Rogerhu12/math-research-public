@@ -52,12 +52,14 @@ def point_waist(curve,numerator,denominator):
 def directed_fourier_point(coeff,nodes,iz,tn,td,un,ud):
     h=binary(nodes[iz+1])-binary(nodes[iz]);t=arb(tn)/td
     z=binary(nodes[iz])+h*t;u=2*arb.pi()*un/ud
-    cu=u.cos();su=u.sin();cm=arb(1);sm=arb(0)
+    # Each Fourier phase is enclosed independently; repeated rectangular
+    # interval rotations would accumulate exponential wrapping.
     orders=[(oz,ou) for oz in range(3) for ou in range(4-oz)]
     delta={order:np.array([arb(0) for _ in range(3)],dtype=object) for order in orders}
     nf=coeff.shape[2]
     weights={n:[arb(math.comb(n,k))*t**k*(1-t)**(n-k) for k in range(n+1)] for n in (3,4,5)}
     for mode in range(nf):
+        angle=u*mode;cm=angle.cos();sm=angle.sin()
         factor=1 if mode in (0,nf-1) else 2
         for component in range(3):
             rows=[]
@@ -78,7 +80,6 @@ def directed_fourier_point(coeff,nodes,iz,tn,td,un,ud):
                 for ou in range(4-oz):
                     value=(even,-odd,-even,odd)[ou]*(mode**ou)
                     delta[(oz,ou)][component]+=factor*value
-        cm,sm=cm*cu-sm*su,sm*cu+cm*su
     return delta,z
 
 def directed_point_defects(delta,base,z,R,scaled_proxy=False):
@@ -267,7 +268,8 @@ def main():
             no_point_immersion_or_GC_certificate_claimed=True)
     save(out/"actual-natural-and-scaled-GC-directed-point.json",point)
     emit("ACTUAL_NATURAL_GC_DIRECTED_POINT_RESULT",**point)
-    finite=finite_weighted_profile(coeff,nodes,cfg,root,out)
+    finite=(dict(not_repeated_here=True,original_finite_weighted_run=cfg["finite_weighted_run"])
+            if cfg.get("only_directed_point") else finite_weighted_profile(coeff,nodes,cfg,root,out))
     result=dict(status="completed" if point["status"]=="enclosed" else "finite_profile_completed_with_unresolved_directed_point",actual_frozen_position_sha256=cfg["position_sha256"],
         directed_point=point,finite_weighted_profile=finite,
         directed_point_sha256=sha(out/"actual-natural-and-scaled-GC-directed-point.json"),
