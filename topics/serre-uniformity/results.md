@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-explicit-conductor-and-depth-bound-from-all-wild-character-averages**（已证明）：[完整证明](results/R2119-an-explicit-conductor-and-depth-bound-from-all-wild-character-averages.md)。实际Eisenstein p的每个固定tame角色都可一次平均全部primitive wild角色，无ω(p+1)限制。对任CM靶B、f≤1、N′=N_B/p^{2f}、C=√N′、D=1+loglog3N′，有效绝对A给X=max(A C p²D²,(A pD²)^{φ(p+1)})；若p^j>X且(−1)^{j−f}W(B)=+，整个exact conductor p^j秩为零。关键old模数仍用同一Mellin权，p+1条Teichmüller线上的非中央最短向量由p^i|Φ_d(a,abar)给长度≥½p^{i/φ(p+1)}。真6迹强制新wild，故任可用奇偶支有p^h≤pX；整J另有p^h≤p max(X,P0)，只P0未称有效。坏p、全部tame和两个CM型均保留；深度界不替代残余素绝对界。
+
 - **R2119-the-full-two-primary-selmer-support-at-every-original-prime**（已证明）：[完整证明](results/R2119-the-full-two-primary-selmer-support-at-every-original-prime.md)。任实际p>37、任整/非整J、每ℓ≥5且ℓ^a∥p+1，令F=D^{Cℓa}、T=C_m和z为其二阶元，则Selℓ(B/F)^−≅(Selℓ(B/D)^{Cℓa})^−，局部缺陷全为z正号。故无阈值dim≥2^{v₂(m)−1}；ω(m)≤k时大p强制全primitive T，固定偶m则强制全部minus、dim≥m/2。每固定奇d的p=2dℓ^a−1因此给指定第二Q-pair非零，包含p2mod3、B_−及整J。对同一X=M(B[λ],√p,√dK)，两真实twist均有sℓ≤1+rχ，含坏ℓ、惰5及split7；7由原惯性排coef valuation1mod6。两root+迫指定ordinary类分量非零及ℓ|hX。未证明这些变化类群必消失，未控制增长d。
 
 - **R2119-fields-of-short-sums-on-the-entire-attained-cartan-modulus-and-wild-rank-for-integral-invariants**（已证明）：[完整证明](results/R2119-fields-of-short-sums-on-the-entire-attained-cartan-modulus-and-wild-rank-for-integral-invariants.md)。任整/非整原J、全部实际N=∏p_i^{h_i}，固定r<min p_i的不同真N邻点非零整系数和Z满足[Q(Z):Q]≫N^{1−δ}，常数不依赖层数、素数个数或原高度；全部合成二面体域上的靶挠指数统一|720。保同一真中心的有理矩阵恒等式处理深层相邻核，无需虚设两两同源度N²；CRT共cusp及各素幂少于p项的线性独立排弱特殊块。故每个实际p^j>P0、j≥2，即使整J，也有规定H_pj/H_pj−1（M时L_j/L_j−1）新秩≥φ(p^{j−1})。P0未称有效，旧非整所有层结论保留；尚无变化域秩上界以排全体N或原p。
