@@ -1,0 +1,81 @@
+name: Read joint angular rounding on the two signed material volume loads
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-smooth-angular-rounding.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check new Python entry point
+        run: python -m py_compile "$PHYS/r623_smooth_angular_rounding.py"
+      - name: Install the array reader
+        run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/weights
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199049729
+          artifact-ids: '16234818390'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/signed
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48249397514
+          artifact-ids: '16258440697'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/reserve
+      - name: Enclose signed centers and joint seven-row arithmetic
+        run: |
+          set -euo pipefail
+          test "$(git hash-object "$PHYS/r623_negative_material_loads.py")" = 648d253c812c0b4822f2a25c033b5fdb16e3bccd
+          test "$(git hash-object "$PHYS/r623_adaptive_reference_residual.py")" = 1f19ddcbdb53c688994478cacf94a0a4b9cd89b7
+          test "$(git hash-object "$PHYS/r607_negative_wave_reference_residual.py")" = b3971a1bd7b118c5a537c09a6c3de15431c1e859
+          test "$(git hash-object "$PHYS/r623_verified_cap_synthesis.cpp")" = 514b141c809b6931f62a69d9d1ab48156e1fa523
+          python "$PHYS/r623_smooth_angular_rounding.py" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/results"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/results/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-material-volume-angular-arithmetic-${{ github.run_id }}
+          path: ${{ runner.temp }}/results/
+          if-no-files-found: error
+          retention-days: 7
