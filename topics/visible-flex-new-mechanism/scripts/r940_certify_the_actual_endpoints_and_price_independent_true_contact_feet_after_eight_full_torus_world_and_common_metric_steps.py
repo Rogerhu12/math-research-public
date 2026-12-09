@@ -41,7 +41,7 @@ def marked_witnesses(mark,layers,coeff):
             return terms
         bx=basis(z[0],coeff.shape[0]);by=basis(z[1],coeff.shape[1])
         d=[sum((b*c*rat(coeff[i,j,axis]) for i,b in bx for j,c in by),arb(0)) for axis in range(3)]
-        rows.append(sum((x*x for x in d),arb(0)).sqrt())
+        rows.append(sum((x.abs_upper() for x in d),arb(0)))
     return max(float(x.abs_upper()) for x in rows),all(x<arb(1)/10**9 for x in rows)
 
 
