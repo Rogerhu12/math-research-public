@@ -95,3 +95,4 @@
 - [固定全g有严厚度的回转参照与已改131步非圆物](results/R940-the-frozen-elliptic-target-has-one-exact-thick-closed-revolution-sphere-and-a-separate-nonround-physical-realization-problem.md)；[平盘完整梯度绕数与可微单谐分支的端口限制](results/R940-a-flat-disk-cannot-carry-a-single-nonrigid-angular-mode-in-both-height-traces-on-its-entire-circular-boundary.md)。
 
 - [301时完整物形的独立加点与两个真实修复步](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)，另给新混合喷空间物的有理双宏和独立焦失效。 [真实紧支世界步上的初径与滚动半径导数](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)。
+- [四个不交真柱弯给出同一冻结平帽的非平全边界二喷](results/R940-disjoint-cylindrical-bends-realize-a-whole-flat-polar-disk-with-a-fixed-open-seat-and-variable-noncircular-boundary-jets.md)，可直接换入完整非回转帽的物理端条件。
