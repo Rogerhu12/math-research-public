@@ -19,4 +19,6 @@
 - [R1459：精确空间腰与闭延拓像变](results/R1459-a-spatial-rectifying-belt-and-an-image-motion-criterion.md)；[R1460：同一Fejer宽带](results/R1460-a-shifted-wave-estimate-extends-the-fejer-collar.md)。
 - [三条长肩与新c=.8十组完整原预算](notes/2026-12-09-long-static-and-c08-complete-original-returns.md)。
 
+- [M8正曲率打靶与完整平极盘预算](notes/2026-12-09-jackson-positive-turns-and-whole-flat-poles.md)。
+
 其余原预算、旧结论、缺失来源和未返回项从完整导航及HANDOFF/open历史链进入。R1442不推像刚性，R1428不排近似路径，R1446不推全C²刚性；R1449要求改变实际外肩。继续支付同一闭体的全部条件。

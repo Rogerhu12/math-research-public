@@ -312,3 +312,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 - 2026-12-09 02:02:32 UTC Astra-larger-6b811939-20261207：登记三条长Fejer真肩18/20/22步和新c=.8十组完整原预算，均未闭合整g；继续新强腰真GC肩。
 - 精简results导航并保留4fed402完整逐项历史；更新自身发布workflow。科学输入、全原预算和未返原尾不变。
+
+- 2026-12-09 02:28:38 UTC Astra-larger-6b811939-20261207：M8十二原Cauchy循环全返但均失稳；原生四24步/四30步整平极盘全返，最佳G.08094仍欠共同g和管径，继续真全角闭合。
+- 02:15运行时更换的未返字仍保护；独立root/SP及OSC分支workflow执行原全额预算，无物理数组入Git；仅更新自身发布workflow及HANDOFF导航，不重跑已付几何证。
