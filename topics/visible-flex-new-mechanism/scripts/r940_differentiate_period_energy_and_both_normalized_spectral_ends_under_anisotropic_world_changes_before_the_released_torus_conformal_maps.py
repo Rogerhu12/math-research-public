@@ -113,7 +113,7 @@ def cuts(sheet):
         print('actual class derivative residual',err,flush=True)
     return rows,[np.array(x).T for x in d],z[3],z[4]
 
-def propose(data,tn,trust):
+def propose(data,tn,trust,motion=(),period_weight=.75,geometric_margin=.9990):
     n=len(tn);nbase=5*n;em=nbase;eg=em+1;dg=eg+1;low=dg+1;high=low+1;npv=high+1+n
     I=[];J=[];V=[];rhs=[]
     def add(k,d,c,r):
@@ -127,12 +127,19 @@ def propose(data,tn,trust):
     for k,(vv,ds,h,dh) in enumerate(data):
         for x,d in zip(vv[0],ds[0]):
             add(k,d,[(em,-1)],-x);add(k,d,[(high+1+k,-1)],-x)
-        for x,d in zip(vv[1],ds[1]):add(k,d,[(dg,x),(eg,-1)],.9990-x)
+        for x,d in zip(vv[1],ds[1]):add(k,d,[(dg,x),(eg,-1)],geometric_margin-x)
         add(k,dh,[(high,-1)],-h);add(k,-dh,[(low,1)],h)
         if k==0:
             for x,d in zip(vv[2],ds[2]):add(k,d/Dmax,[(dg,-1)],1-x/Dmax)
+    # Each signed endpoint RMS is measured in initial diameter units. The same
+    # relative diameter variable changes the required motion on the right.
+    for value,grad0,grad1,threshold in motion:
+        row=len(rhs)
+        add(0,-grad0,[(dg,threshold)],value-threshold)
+        for j,h in enumerate(grad1):
+            if h:I.append(row);J.append(5*(n-1)+j);V.append(-h)
     A=coo_matrix((V,(I,J)),shape=(len(rhs),npv)).tocsr()
-    costs=np.zeros(npv);costs[em]=1;costs[eg]=26;costs[low]=-.75;costs[high]=.75;costs[high+1:]=.14/n
+    costs=np.zeros(npv);costs[em]=1;costs[eg]=26;costs[low]=-period_weight;costs[high]=period_weight;costs[high+1:]=.14/n
     bounds=[(-trust,trust)]*nbase+[(0,None),(0,None),(-.03,.03),(None,None),(None,None)]+[(0,None)]*n
     fit=linprog(costs,A_ub=A,b_ub=rhs,bounds=bounds,method='highs')
     if not fit.success:raise ArithmeticError(fit.message)
