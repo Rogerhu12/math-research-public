@@ -15,3 +15,9 @@
 在真正π−2、Ωj=η2η5^j中，三原对为(−8,−32)、(−200,−20000)、(−5000,−800)。首行非零质量及中行正六倍权矩分别校准其原split树正genus；2处三真高导线相同，3处norm-one正规化子将首行完整角色反转，5处两非平立方在全六邻上各有非零1/5范数且改变genus。故第三行在原研究素整树点态恒零，所有角、父项及搬动测试同时消失。未将此全零移给另两行，完整好5式仍须保其它五处角色和实际p核。[完整证明](results/R1462-an-alternating-rank-zero-input-and-one-original-rank-two-output.md)。
 
 实际同步：2026-12-09 00:55:33 UTC，Actions run 48200327228 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e47ee822c2d09242552793c332ded90e7f259d15**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1463：两个原参考周期之间的范数十六全算子
+
+在同一π750及实际72/360原框架，以h=δ+j(4+ω)枚举全部32×3×4旧项，逐项给2处真Fourier、3处全相位、5处四角色及研究素Möbius核。标准平凡角留65项，其中17真有理sextic对、48高导；目标重叠ω²/16、反序原参考1/16均带真实尺度，逆向公式仍保全部384个后复合角核。另以固定辅助7的35·6!严格赋值，构造同时趋零于7和任意研究p的正权非零子列，补齐E225原完整树非零校准，不假所有正六倍权均非零。单重叠和已知质量尚未给原首导非零。[完整证明](results/R1463-the-complete-norm-sixteen-operator-on-two-reference-periods.md)。
+
+实际同步：2026-12-09 01:03:05 UTC，Actions run 48201410752 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a5662db6aa85d8c74a1fa73b537d9aa611d3df36**；相对前次已读提交，根 README 与本课题 README diff 均为空。
