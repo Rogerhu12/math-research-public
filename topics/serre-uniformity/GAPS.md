@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_rotation_self_twist_heegner-6920012e4488.md](notes/2026-12-08-GAPS-before-original_rotation_self_twist_heegner-6920012e4488.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_partial_theta_all_fields-5252d693cf69.md](notes/2026-12-08-GAPS-before-original_partial_theta_all_fields-5252d693cf69.md)；未付量词均保留。
 
-**R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character**（已证明）：[完整证明](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)。任K、全部原P和全部own SS类型，同导子原C/C^χK有全Hilbert规范log数组同余；负mult pole给两边相反权零因子。I空含整J时逐点可除阶相同；一侧rank≥2迫对侧basic全P局地可除。未歧additive格O、Manin p-unit与p²两定向已付，仍须实际不匹配digit。
+**R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field**（已证明）：[完整证明](results/R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field.md)。任K含p|h_K、任原P、所有own潜在SS：部分theta整级数无损保留模P，全部Hilbert点log/p^b落∏mult(1−sX)的实际整像。任split pole完整循环迹及nonsplit偶类阶交错迹全P局地可除；无类数或二扭好化门。S为空时无新约束，冲突digit仍开。
 
 ## 2. 仍须证明的原命题
 
@@ -18,7 +18,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 原K=M输入的2/3局部号不同时，已由[规定的奇数极点集](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)排整J，并把全部真实N压到同一d所给gcd(q²−1)、M部分gcd(q−χM(q))。仍须处理两号相等、B为空或全部指定q随d增长的原曲线；这不是绝对p界。
 
-已新增[逐点Heegner同余](results/R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles.md)：own good SS的任K首层、九类数一域全P均付全部Hilbert CM点、真实循环迹与交错迹的p处必要条件，包含类群p部分。另已付[原旋转自扭两曲线](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)的任K全P/全部own潜在SS逐点比较，整J也包含；非零检测digit仍未强制。不能从split pole的Euler零推出companion basic trace零，G1仍需继续。
+[部分CM theta全深同余](results/R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field.md)已把逐点必要条件扩到任K、两类群均可含p、全实际P及全部own潜在SS类型；任split pole完整循环迹全P可除，nonsplit偶类阶亦有交错迹。无mult时该像条件无新限制。另[实际旋转自扭比较](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)给整J在内的同导子两原Q曲线规范digit关系。尚须原点的实际冲突digit，不能从split Euler零推回CM basic trace零，G1仍开。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 

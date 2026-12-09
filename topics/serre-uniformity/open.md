@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field**（已证明）：[完整证明](results/R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field.md)。任原K（含p|h_K）、任真实P=p^a、全部own potentially SS类型：把实际λ的每处有限12相位Teich提升，principal理想等式无损延成ψ；ψ的普通类差d按各class取整unit系数，partial theta V=Σt_c g_c给真模P ideal-sum。不假单一CM eigen lift，Katz Prop2.7.1的饱和整q-exp原则清特征0的h_K分母无精度损；真bad conductor及q全幂递推给全部Hilbert点Néron log/p^b落∏mult(1−sX)的整像。Smith下降回实际未歧O/P、p²定向用原f的W回送。因此任split pole的完整循环迹、nonsplit偶类阶交错迹在每个p处全P可除；两类群p部分及全部pole残号均含。没有mult时像条件无新约束；实际冲突digit仍未强制。
+
 **R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character**（已证明）：[完整证明](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)。任原K、任实际P=p^a及任有理二扭C，原旋转自扭C′=C^χK真P同模且导子完全相同，trace-zero Cartan unit显式给同构。仅真实负余数multiplicative集合I的系数换号；全部Hilbert点规范log数组满足∏I(1+sX)L_C≡∏I(1−sX)L_C′ modP，无两类数门。own good SS用log/p，所有additive potential SS用log；未歧完成域Néron格分别pO/O、最小参数化Manin p-unit，故准确检测真实P可除性。p²-level两embedding由同号W_p²和共同class shift回同一原orbit。I空包括整J时全部逐点digit相等；一侧analytic rank≥2使对侧所有basic trace局地P可除；有孤负split pole时真全循环迹强P可除。不声称必有不匹配digit。
 
 此前完整页面保存在[2026-12-08-open-before-original_heegner_pointwise_all_poles-c93f551e7daf.md](notes/2026-12-08-open-before-original_heegner_pointwise_all_poles-c93f551e7daf.md)；未付量词均保留。

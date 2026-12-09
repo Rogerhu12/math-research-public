@@ -35,3 +35,13 @@ root全文核显式d共轭算子、全level导子（2/3/p均含）、q=±1识别
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_partial_theta_all_fields
+
+**R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field**（已证明）：[完整证明](results/R2119-partial-cm-theta-series-and-full-depth-heegner-traces-for-every-actual-rotation-field.md)。任原K（含p|h_K）、任真实P=p^a、全部own potentially SS类型：把实际λ的每处有限12相位Teich提升，principal理想等式无损延成ψ；ψ的普通类差d按各class取整unit系数，partial theta V=Σt_c g_c给真模P ideal-sum。不假单一CM eigen lift，Katz Prop2.7.1的饱和整q-exp原则清特征0的h_K分母无精度损；真bad conductor及q全幂递推给全部Hilbert点Néron log/p^b落∏mult(1−sX)的整像。Smith下降回实际未歧O/P、p²定向用原f的W回送。因此任split pole的完整循环迹、nonsplit偶类阶交错迹在每个p处全P可除；两类群p部分及全部pole残号均含。没有mult时像条件无新约束；实际冲突digit仍未强制。
+
+root全文审17k候选及R2118-full-depth全母稿，亲核其(1)/(2)可取有限相位而无12次损失；BN Th3.5的Hecke theta exact level/neb，Katz原文Th2.5.1+Prop2.7.1的complete ring/k0/x|p^N与每component cusp均核。共坏素的各theta系数0、整数series除h后饱和、p^a ideal精度、Smith contraction及additive格O均复核。末段严格限旧marked theorem的两域/e≤2，不冒充一般K rational mark。全原P必要trace新扩展；尚无普遍非零digit，继续rank/Sha与四固定真实指标。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
