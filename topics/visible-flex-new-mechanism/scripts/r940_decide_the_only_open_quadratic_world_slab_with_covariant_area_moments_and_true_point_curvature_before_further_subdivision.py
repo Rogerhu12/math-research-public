@@ -41,8 +41,9 @@ def main():
     orig={int(r[1]):int(r[2]) for r in old if int(r[0])==1}
     for i in active:
         i=int(i);lo=(ar(areas[i])/A0);prior=arb(earlier['area_ratios'][str(i)])
-        if not lo.overlaps(prior):raise ArithmeticError('two independent area enclosures disagree')
-        rates[i]=lo.intersection(prior)
+        left=max(lo.lower(),prior.lower());right=min(lo.upper(),prior.upper())
+        if left>right:raise ArithmeticError('two independent area enclosures disagree')
+        rates[i]=left.union(right)
         rad=(cap*rates[i].upper().sqrt()/10).upper();n=int(np.ceil(float(rad)*2**42))+2
         if arb(n)/2**42<rad:raise ArithmeticError('rational upper')
         n=min(n,orig[i//16],next(int(r[1]) for r in z['bins'] if int(r[0])==i))
