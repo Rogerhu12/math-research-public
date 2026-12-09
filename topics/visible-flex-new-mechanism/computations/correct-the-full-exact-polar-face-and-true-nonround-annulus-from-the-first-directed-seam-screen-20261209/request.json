@@ -1,0 +1,9 @@
+{
+  "iterations": 64,
+  "seam_screen_run": 48265496702,
+  "artifact": 16265706101,
+  "archive_sha256": "bcb06bfa3254fbb7f727c68525175ad94295e3d1186139feb6c737cc29ab148b",
+  "seam": 0.95,
+  "frozen_target_run": 48257862020,
+  "source_world": 48263299600
+}
