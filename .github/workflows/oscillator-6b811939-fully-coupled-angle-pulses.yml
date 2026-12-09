@@ -1,0 +1,53 @@
+name: Vary the full negative-turn profile with waist curvature and metrically registered cap Neumann data
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-fully-coupled-angle-pulses.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read actual current project and both subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          base=399122ec09e684825d76d850988b2650ded6e9c2
+          old=10b9cbfe8c56c2c4825030966ad510e10c6c83cc
+          for sha in "$base" "$old"; do git -C rules fetch --depth=1 --filter=blob:none origin "$sha"; done
+          for rev in "$base" "$old" HEAD; do
+            git -C rules rev-parse "$rev"
+            for line in 'README.md b9484a599d60e395cafa7258690df32bca330fc2' 'topics/visible-flex-larger-amplitude/README.md ae89a2f979b9505f32f3c8fe44a30b97d63e249e' 'topics/visible-flexible-closed-surface/README.md 0fcd0958b4c11d310601a8add083087d6c038b90'; do
+              read -r file expected <<< "$line"
+              actual=$(git -C rules rev-parse "$rev:$file")
+              echo "$rev $file $actual"
+              if [ "$actual" != "$expected" ]; then git -C rules diff "$base" "$rev" -- "$file"; exit 9; fi
+            done
+          done
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Fit all fifteen directions and verify both refined full disk solutions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, urllib.request
+          p=pathlib.Path('disk'); p.mkdir()
+          for oid,sz in [('9e18e573e3c5df36f119df23e998b1e058aba5df',43454),('250f241c7fffa1c407bed2c1f1829dac3e443d2b',17766)]:
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'joint-pulse-and-cap'})
+              with urllib.request.urlopen(req,timeout=90) as res: body=base64.b64decode(json.load(res)['content'])
+              assert len(body)==sz and hashlib.sha1(b'blob '+str(len(body)).encode()+b'\0'+body).hexdigest()==oid
+              for name,data in json.loads(body)['files'].items():
+                  assert pathlib.PurePath(name).name==name
+                  if name.endswith('.js'): ((pathlib.Path('.') if name=='r389_receiver_core.js' else p)/name).write_text(data)
+          b=subprocess.check_output(['node','disk/coupled_two_window_return.js','10'])
+          obj=json.loads(b); assert obj['iterations']==10 and len(obj['history'])==10 and obj['independentHigh'] is not None
+          print(b.decode().strip()); print('Full cold stdout',len(b),hashlib.sha256(b).hexdigest())
+          PY
