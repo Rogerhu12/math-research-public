@@ -1,0 +1,144 @@
+{
+  "native": {
+    "run": "48210940950",
+    "trigger": "7cc30652e4aa110dbd3999ce31d9986f426feee0",
+    "attempt": "1",
+    "source_blob": "8612f20ffa2a9fd05fbe8d5e5fc4390894ef2318",
+    "config_sha256": "6f75633d75b4a5034c468c50bdf33a0b67de26d7f42e2da18840ecbf9a7f9d1d",
+    "status": "completed",
+    "outer_wall_ns_including_import": 6650913433
+  },
+  "artifact": {
+    "id": 16241630162,
+    "bytes": 46193641,
+    "sha256": "e8865c93094f09a788a754549f0189d0f57e8977044fe31ada5e8700d7fd36d2"
+  },
+  "result": {
+    "status": "completed",
+    "actual_new_position_member": "actual-position-consistent-Fourier-shared-depth-core.npz",
+    "actual_new_position_sha256": "f386df30d2bbe8bbcf37e3d559e321451a42c5804280487c4beafd29c5ae44b9",
+    "original_direct_six_jets_sha256": "30de681bbfe67d07452bb102a39376880d53cae8f1a1ae176800f2a1d27bc94c",
+    "all_original_Fourier_modes_retained": true,
+    "all_angular_derivatives_from_the_same_actual_position": true,
+    "exact_shared_depth_C2_and_exact_angular_periodicity_by_definition": true,
+    "exact_initial_correction_twojet_is_zero": true,
+    "actual_material_evaluations": 3932160,
+    "angular_nodes": 8192,
+    "depth_intervals": 80,
+    "minimum_measured_reciprocal": 0.9582095899862444,
+    "maximum_measured_reciprocal": 300.2578991530004,
+    "finite_maxima": {
+      "r": 300.2578991530004,
+      "s": 300.2578991522721,
+      "r_x": 40858.44580547626,
+      "s_x": 40858.44580556256,
+      "residual_r": 254.75731735948244,
+      "residual_s": 254.757318749656,
+      "frame_residual": 0.0000023355977396332627,
+      "position_z_residual": 6.2785708446413936e-12,
+      "first_x_residual": 3.9925649081501266e-11,
+      "second_xx_residual": 5.44206246414914e-8,
+      "second_xz_residual": 8.558052348791645e-9,
+      "second_zz_residual": 0.000001651516999541845
+    },
+    "new_to_previous_finite_peak_ratios": {
+      "r": 0.9931741013354277,
+      "s": 0.9931741014691972,
+      "r_x": 0.8587857591888965,
+      "s_x": 0.8587857354656135,
+      "residual_r": 0.0011318832676868833,
+      "residual_s": 0.0011318832738634055,
+      "frame_residual": 0.20270545491874045,
+      "position_z_residual": 573.2502863997448,
+      "first_x_residual": 1649.5360416519943,
+      "second_xx_residual": 2495.03214706452,
+      "second_xz_residual": 445.1200278719714,
+      "second_zz_residual": 0.20270545483885355
+    },
+    "actual_new_worst_addresses": {
+      "residual_r": {
+        "depth_cell": 79,
+        "angular_cell": 699,
+        "depth_offset": 0.875,
+        "angular_offset": 0.75,
+        "z": 0.01996875,
+        "u": 0.5367015281614888,
+        "value": -254.75731735948244
+      },
+      "residual_s": {
+        "depth_cell": 79,
+        "angular_cell": 3396,
+        "depth_offset": 0.875,
+        "angular_offset": 0.25,
+        "z": 0.01996875,
+        "u": 2.6048911254283045,
+        "value": -254.757318749656
+      },
+      "frame_residual": {
+        "depth_cell": 79,
+        "angular_cell": 3396,
+        "depth_offset": 0.875,
+        "angular_offset": 0.75,
+        "z": 0.01996875,
+        "u": 2.6052746206252757,
+        "value": 0.0000023355977396332627
+      },
+      "second_zz_residual": {
+        "depth_cell": 79,
+        "angular_cell": 3396,
+        "depth_offset": 0.875,
+        "angular_offset": 0.75,
+        "z": 0.01996875,
+        "u": 2.6052746206252757,
+        "value": 0.000001651516999541845
+      }
+    },
+    "previous_polynomial_worst_addresses": {
+      "residual_r": {
+        "depth_cell": 0,
+        "angular_cell": 3398,
+        "depth_offset": 0.125,
+        "angular_offset": 0.75,
+        "z": 0.00003125,
+        "u": 2.6068086014131615,
+        "value": -225073.84341859256
+      },
+      "residual_s": {
+        "depth_cell": 0,
+        "angular_cell": 3398,
+        "depth_offset": 0.125,
+        "angular_offset": 0.75,
+        "z": 0.00003125,
+        "u": 2.6068086014131615,
+        "value": 225073.84341859253
+      },
+      "frame_residual": {
+        "depth_cell": 74,
+        "angular_cell": 694,
+        "depth_offset": 0.125,
+        "angular_offset": 0.75,
+        "z": 0.01853125,
+        "u": 0.5328665761917746,
+        "value": 0.000011522125739386469
+      },
+      "second_zz_residual": {
+        "depth_cell": 74,
+        "angular_cell": 694,
+        "depth_offset": 0.125,
+        "angular_offset": 0.75,
+        "z": 0.01853125,
+        "u": 0.5328665761917746,
+        "value": 0.000008147373245849577
+      }
+    },
+    "maximum_normalized_singular_cancellation_audit": 9.091758941197622e-10,
+    "finite_profiles_sha256": "7bfc64340ab7dc4dbcbbaedd5541fdb772038e940ea60f341cab72346e337ef3",
+    "worst_addresses_sha256": "aea9b980bbc97780a405dbdb9e41922e3694a456894ef08d91d2d64a74330a47",
+    "no_Cauchy_evolution_or_previous_point_defect_calculation_repeated": true,
+    "no_continuous_residual_or_exact_GC_distance_certificate_claimed": true,
+    "old_Gram_certificate_does_not_automatically_transfer_to_this_new_object": true,
+    "no_outer_world_changed": true,
+    "no_completion_claimed": true,
+    "wall_seconds": 6.000106628999987
+  }
+}

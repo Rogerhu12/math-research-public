@@ -25,7 +25,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [共享C²芯1ppm证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)48188239046/shared713ad11e：4096胞未决0、Gram<3.158060e−7；已证实际正残差>2.4440721172228e−10，精化须换表示。原三喷GC点残5124已付，不重跑。
 
-[真GC全六喷桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)及[可达区间权](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)已证；须付实际全胞残差及局部正分母。新直接偏差短芯48207665863/shared18dba171/art16237679104的GC点残225073、入口uu投影3.3356e−6，非成功桥。[同源Fourier位置](notes/2026-12-09-one-position-primitive-defines-all-angular-jets-of-the-new-short-core.md)**48210940950/J147986680770**已实返：δX/δXz/δXzz同源角导，全模保留，3932160点GC254.757、zz1.6515e−6，坏点移末深过渡；不重PDE。新位置f386df30/art16241630162，下一继续实际缺陷与加权包络。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
+[真GC全六喷桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)及[可达区间权](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)已证；须付实际全胞残差及局部正分母。新直接偏差短芯48207665863/shared18dba171/art16237679104的GC点残225073、入口uu投影3.3356e−6，非成功桥。[同源Fourier位置](notes/2026-12-09-one-position-primitive-defines-all-angular-jets-of-the-new-short-core.md)**48210940950/J147986680770**已实返：δX/δXz/δXzz同源角导，全模保留，3932160点GC254.757、zz1.6515e−6，坏点移末深过渡；不重PDE。新位置f386df30/art16241630162，[结果/换输入](notes/2026-12-09-the-position-consistent-core-removes-the-entry-defect-but-retains-a-terminal-transition-error.md)已记；下一真弧长Gauss坐标令入口P=p·jmap恒R，只插值演化偏差，续加权包络。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
 
 ## B global：完整变弯曲腰与全闭指标
 

@@ -197,3 +197,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：34物/67层真正恢复成功
 
 [48210193741/J147984134432](notes/2026-12-09-the-actual-thirty-fourth-world-and-sixty-seven-comparison-layers-are-recovered-without-a-new-direction.md)用唯一α1/64及旧/新state双hash恢复第六真实步，物99f97b5a字节未动、比较a9c5c55e/art16239854547。982328首次独立点焦1.067899、Gram.208652，仍未过。完整覆盖后继48210656227/J147985711971已进科学步；未重原方向。H全文无损转存notes/2026-12-09-handoff-before-the-recovered-thirty-fourth-world-and-position-consistent-core.md，仅根A压缩，其他代理及真pull记录保留。
+
+## 2026-12-09：同源位置芯实际GC降至254.76
+
+[48210940950实际结果](notes/2026-12-09-the-position-consistent-core-removes-the-entry-defect-but-retains-a-terminal-transition-error.md)6秒后处理无PDE：f386df30/art16241630162，3932160点GC254.757（前值的.00113188）、zz1.6515e−6；一喷和xx/xz实际变大也如实列出。坏点从入口移末深过渡。接续改成入口真弧长Gauss坐标jmap=RκΓ、恒入口P=R，p0真评价而只插值演化偏差，仍短.02与同源位置；不是重演旧输入。
