@@ -107,3 +107,12 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - **已证明 [全部北355材料压力观察](notes/2026-12-09-e68bc6c3-R623-all-northern-material-pressure-observations.md)** 1768b64d和[真实系数共同Gram、完整weak Gauss/极帽](notes/2026-12-09-e68bc6c3-R623-northern-material-coefficient-grams-and-the-weak-Gauss-test.md)2d1f5bc1，保355×355交叉、两高×355 signed中心、原b₀/true bracket/完整P4及两cut。全true low-error四K<15.247393/15.250442/16.114779/16.116629；同原两high完整DWR四费<.000796917/.000858870/.000842252/.000907651。mixed评价费继续收紧，不能由此宣布真S已非奇异。
 - **已完成新的两高P4候选**：93d9976c/a5df1fef、48281684559全部16job成功，near355与remote2049+原尾，208×5×2097×2，26piece合并face/jump精确0，art16272372806；真实后验误另测，未重原23低field或射波。
 - **已证明 [两原窗口同场联合弱Gauss测量](notes/2026-12-09-e68bc6c3-R628-joint-weak-measurement-on-two-meridian-windows.md)** 49a773ec。56实际stencil、全部355×11紧支形/五control/Q/κ/full weak cubic，最坏原R596扰动允许集下南两Γ<2.217451e−15/2.527567e−15、北<2.255358e−15/2.907814e−15，改善>190倍，无首pivot假设。全4119及真实cut/aux仍须共同合成，不把局部上界当总Γ。
+
+
+## 11:14新增
+
+- [原physical根第四阶和全部两缝](notes/2026-12-09-e68bc6c3-R624-original-physical-root-fourth-jets.md) **1c7b0aaf/deeca77b**：两.0003 core共114片无sleeve/held，北D0²H<72.914600、θD0H<10.615455、D0pureB<.031862285，原模型q4<3.284294e−47；只有原两quintic缝，jump逐项给出，原ZIP逐字续存。用于真实time余，不把根冻结当传播。
+- [真北label/sine完整费用](notes/2026-12-09-e68bc6c3-R624-true-northern-label-and-sine-charge.md) **d096bd51/c493653b**：双ρ/双角/实际两foot，J2^22/24/26费.189191/.087344/.039683；连whole根余>.281209/1.337956/1.735017。root独跑20有理门过。
+- [北完整压力半径及两新high](notes/2026-12-09-e68bc6c3-R623-northern-pressure-radii-and-two-high-extensions.md) **561b9684**：同原center四范降至.002928807/.003706720/.003123975/.003957776；新near355/remote全2049+外尾完整P4的实际energy 9.356202e−6/2.433472e−6，不能套旧中心。
+- [南全355真系数/可观测两极均值](notes/2026-12-09-e68bc6c3-R623-southern-material-coefficient-grams-and-the-observable-polar-means.md) **c2eef70b**：779原库2243闭交叠/weakχ/真极帽全部，四K约10.237–10.372；两端direct mixed和DWR精确共用μL₀U_H,0，去μ后真实ΔGram南<.299、北<3.345。余非mean/帽项全保。
+- [原七段512格的完整费用分配](notes/2026-12-09-e68bc6c3-R628-retained-source-costs-on-seven-meridian-intervals.md) **1eb5cb6c**：原33043叶与全4119×355重新正项重加补集，未相减上界，四旧格保SHA；新七区actual g/g′及联合源是后续计算，分配证书不宣称inside residual为零。
