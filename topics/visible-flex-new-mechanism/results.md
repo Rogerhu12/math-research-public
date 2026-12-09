@@ -287,3 +287,5 @@
 - [All 332 intervals of the full-step harmonic torus meet the tube and motion conditions](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md).
 
 - [变短相位区间的共同g硬界及109实物](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。103实盘任意连续圆界钟在1 ppm内只容许小于.000036641弧度的行程。另记真实初装相位与109末物。
+
+- [无穷Morse真cut线的完整有向前缀](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)：48333244819把n7整锥经精确胞/实际germ/全接缝传回，j2/3宽<1.524e−17/4.399e−16；严格排每段projective pole，非有限末端稳定代理。

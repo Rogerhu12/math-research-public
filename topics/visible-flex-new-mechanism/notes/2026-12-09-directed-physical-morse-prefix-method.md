@@ -1,6 +1,6 @@
 # Directed physical Morse prefix: the next finite certificate
 
-This new calculation starts from the already fixed actual cells and joins in R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md. It is not a rerun of the numerical Magnus convergence test. The output is pending until its own native job returns.
+This new calculation starts from the already fixed actual cells and joins in R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md. It is not a rerun of the numerical Magnus convergence test. The directed computation completed in run48333244819/J148407175942. Its strict infinite cut intervals and complete receipt are in [the result](../results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md).
 
 ## Input and exact cells
 
