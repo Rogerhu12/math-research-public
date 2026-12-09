@@ -1142,7 +1142,10 @@ def main():
                           immutable_donors_fetched=len(missing), numerical_recomputations=0)))
 
 if __name__ == "__main__":
-    with record_failure("archived_run_manifests"):
-        main()
-        from preload_preserved_H080_native_inputs_at_registered_paths_4f20805d import install
-        install()
+    if os.environ.get("CASE") == "rules-refresh":
+        print("Rules-only sparse pulls do not consume historical numerical manifests or native arrays.")
+    else:
+        with record_failure("archived_run_manifests"):
+            main()
+            from preload_preserved_H080_native_inputs_at_registered_paths_4f20805d import install
+            install()

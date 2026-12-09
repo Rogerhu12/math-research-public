@@ -1,0 +1,94 @@
+{
+  "schema": "q151-fresh-rules-pull-after-startup-failure-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 594,
+  "scope": "Only a fresh real rules-refresh job and its two irrelevant numerical-restore entry guards. Scientific jobs and original restore function bodies are unchanged.",
+  "previous_actual_pull": {
+    "logical_refresh": 50,
+    "public_completed_utc": "2026-12-09T23:14:42.365799+00:00",
+    "private_completed_utc": "2026-12-09T23:14:47.613843+00:00",
+    "readme_diffs_empty": true
+  },
+  "failed_rerun_request": {
+    "previous_job": 148748200205,
+    "requested": "2026-12-09 23:51:32 UTC",
+    "result": {
+      "success": true
+    }
+  },
+  "actual_failed_run": {
+    "run_id": 48067951205,
+    "head_sha": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "observed_utc": "2026-12-09T23:54:02Z",
+    "status": "completed",
+    "conclusion": "startup_failure",
+    "run_attempt": 50,
+    "run_started_at": "2026-12-09T23:51:32Z",
+    "updated_at": "2026-12-09T23:51:41Z",
+    "jobs_returned": 0,
+    "new_pull_receipt": null,
+    "reason": null
+  },
+  "new_job": {
+    "name": "rules-refresh",
+    "script": "rules_pull_private_sparse_index_4f20805d.py",
+    "args": [
+      "--work",
+      "{grid}/rules-checkout",
+      "--out",
+      "{out}/rules.json"
+    ]
+  },
+  "rules_worker": {
+    "path": "scripts/rules_pull_private_sparse_index_4f20805d.py",
+    "bytes": 5128,
+    "sha256": "b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0",
+    "scope": "Only stdlib Git sparse clone/pull, README object and status reads; no numerical archives consumed; private token remains only in process environment/arguments."
+  },
+  "entry_guards": {
+    "condition": "os.environ.get(\"CASE\") == \"rules-refresh\"",
+    "effect": "Skip historical numerical-body restoration in the two direct CLI entry blocks. All other case names and unset CASE execute the identical original with-record_failure/main/install blocks. Main function bodies, all source/array verification and science acceptance logic are unchanged.",
+    "old": [
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 8914,
+        "sha256": "0556fc4fd6b08461b3248ca050bc408ef039dd999e010aa20ed7364a1ef8cacb",
+        "git_blob": "00b80a109c6f9da410d58f2b9c1595cedc397c87"
+      },
+      {
+        "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+        "bytes": 98685,
+        "sha256": "e2adfc8443fe6a53ded9f03e1191e3d590ce2bb9f52d751e9bcd96dee5b10372",
+        "git_blob": "215dae1a0683f321c99c6c8a6b47482cdf85cd00"
+      }
+    ],
+    "new": [
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 9074,
+        "sha256": "29bd5a9e2f60b19a12b2586085b4d4831deab9bce830714ac9903e81da68d226",
+        "git_blob": "6e5d434f76d2001fb0b280fa5e042b423239e21c"
+      },
+      {
+        "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+        "bytes": 98866,
+        "sha256": "57c845b51ef66f4886f328a3b40a98f153ea8211753b1753062513f731f4e336",
+        "git_blob": "070d7431e7b97c3a8cd7d6a2193146518825d7f6"
+      }
+    ],
+    "reverse_literal_original_verified": true
+  },
+  "verification": {
+    "complete_rules_worker_read": true,
+    "new_python_execution": false,
+    "actual_new_pull": null,
+    "reuse_failed_request_as_success": false
+  },
+  "publication": {
+    "only_engineering_directory": true,
+    "master_replaces_job_list": true,
+    "existing_592_and_other_running_jobs_not_restarted": true,
+    "scope_does_not_add_any_new_scientific_gate": true,
+    "source_commit": "The containing Git commit and actual Actions run identify the new execution."
+  }
+}

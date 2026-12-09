@@ -1,6 +1,7 @@
 """Restore original optimizer progress and first-level contact cycle records."""
 import csv
 import hashlib
+import os
 import re
 from pathlib import Path
 import tarfile
@@ -124,5 +125,8 @@ def main():
 
 
 if __name__ == "__main__":
-    with record_failure("completed_optimizer_diagnostics"):
-        main()
+    if os.environ.get("CASE") == "rules-refresh":
+        print("Rules-only sparse pulls do not consume numerical archive bodies.")
+    else:
+        with record_failure("completed_optimizer_diagnostics"):
+            main()
