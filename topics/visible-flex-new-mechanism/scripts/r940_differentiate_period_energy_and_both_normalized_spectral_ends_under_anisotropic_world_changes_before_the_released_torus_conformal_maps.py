@@ -10,7 +10,8 @@ import numpy as np
 from flint import arb,ctx
 from scipy.optimize import linprog
 from scipy.sparse import coo_matrix
-from end_fixed_conformal import receiver,coordinates,time_row,Basis,points,SH,DEN,compiled,mapped,mix,reference,area_and_gradient,Periods
+from end_fixed_conformal import receiver,coordinates,time_row,Basis,points,SH,DEN,compiled,mapped,mix,reference,area_and_gradient
+from exact_periods import Periods
 from endpoint_conformal_proof import end_proof
 from conformal_weighted_area import actual
 from constant_area_parallel_repair import report
