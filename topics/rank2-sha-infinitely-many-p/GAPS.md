@@ -1,9 +1,34 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1500及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1507及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1507：固定导数数列与完整通常 Selmer 上界
+
+另有一条不局限于 $p\equiv-1\pmod{90}$ 的惯性路线。固定原曲线 $C:y^2=x^3+225$、其648个 primitive 标点 $\mathcal A$ 和导子
+$$
+Dx=2y,\qquad Dy=3x^2,\qquad DZ=-x,
+$$
+令
+$$
+J_m=\delta^{-1}\sum_{A\in\mathcal A}
+D^m(Z^2-x)\bigl(x(A),y(A),E_1^*(A)\bigr)
+\in\mathbf Z[1/30],\qquad m\equiv5\pmod6 .
+$$
+对每个惯素数 $p>11$，原非中心临界值满足
+$$
+V_{p,1}=\frac{\delta J_p}{2u(p-1)!},\qquad
+2a+\log_p\#\Sha(C/\mathbf Q)[p^a]\le v_p(V_{p,j})
+\quad(p^{a-1}\mid j).
+$$
+这里 $u=-a_p/(p+1)$ 是已固定的局部单位；证明直接控制完整通常 Selmer 群，保留原旧轨和全部归一。特别地
+$$
+v_p(J_p)\le3\quad\Longrightarrow\quad
+\Sha(C/\mathbf Q)[p^\infty]=0 .
+$$
+每个 $J_p$ 非零并且 $p^2\mid J_p$ 已证。当前需要在无穷多个惯研究素数上排除 $p^4\mid J_p$。绝对收敛 Euler 乘积只保证特征零非零；不得把它当作上述赋值界。将这条原递推与实际标点的一元分式联系、以及用第二枚非中心值读取更高系数，仍在核证。[R1507完整证明](results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md)
 
 ## R1505–R1506：全权固定有理数列及其完整局部约化
 
