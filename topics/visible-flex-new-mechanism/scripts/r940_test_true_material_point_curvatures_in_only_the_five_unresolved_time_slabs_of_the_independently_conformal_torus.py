@@ -1,6 +1,7 @@
 """Test actual marked directions only in the five remaining conformal focal slabs."""
 from fractions import Fraction as F
 from pathlib import Path
+import io,zipfile
 import numpy as np
 from scipy.optimize import minimize
 from flint import arb,ctx
@@ -58,7 +59,10 @@ def main():
     ctx.prec=182;o=Path('world');o.mkdir(exist_ok=True);p=Path('previous')
     K,ts,maps,proof=actual()
     g=np.load(p/'slab_input_bounds_for_the_actual_released_physical_eighty_over_256_conformal_world.npz')
-    R=np.loadtxt(p/'remaining-full-step-focal.txt',dtype=np.int64,ndmin=2)
+    with zipfile.ZipFile(Path('..')/'saved.zip') as parent:
+        names=[n for n in parent.namelist() if Path(n).name=='remaining-full-step-focal.txt']
+        if len(names)!=1:raise ValueError('missing unique focal address file in the pinned first archive')
+        R=np.loadtxt(io.BytesIO(parent.read(names[0])),dtype=np.int64,ndmin=2)
     phases=np.unique(R[:,0])
     if len(R)!=29425 or phases.tolist()!=[0,1,2,327,328] or np.any(g['counts'][:,-1]):raise ArithmeticError('wrong original residual')
     tree=proof['diameter_tree'];Dlo=(arb(int(tree['sq'])).sqrt()/2**24-2*arb(float(tree['rounding']))).lower()
