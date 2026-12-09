@@ -16,11 +16,11 @@ EXTRA=r'''
 struct Both{int od,ld;long long oa,la;int depth()const{return od+ld;}
  int code(int l)const{return l<od?int((oa>>(3*(od-l-1)))&7):int((la>>(3*(ld-(l-od)-1)))&7);}};
 long long vis=0,direct_done=0,new_done=0,new_left=0;int tile0;
-I num,den,j1,j2;long long bins0[128];ofstream output;
+I num,den,area_linear_factor,area_quadratic_factor;long long bins0[128];ofstream output;
 void use_radius(double a,double b){
     int l=max(0,min(127,int(floor(a*128)))),h=max(l,min(127,int(ceil(b*128))-1));
     long long lo=bins0[l];for(int i=l+1;i<=h;i++)lo=min(lo,bins0[i]);
-    I u(b);I corr=root(I(1)/(I(1)+u*j1+sq(u)*j2));
+    I u(b);I corr=root(I(1)/(I(1)+u*area_linear_factor+sq(u)*area_quadratic_factor));
     I previous=I(double(lo))/I(4294967296.);
     r=num/(den*I(10)*I(max(previous.l,corr.l)));radius_upper=r.h;
 }
@@ -56,7 +56,7 @@ void follow(const Net&p,double a,double b,const vector<Both>&z,int level){
 }
 int main(int argc,char**argv){
     setup();is_chart=false;num=I(double(stoll(argv[1])));den=I(double(stoll(argv[2])));
-    ifstream f("phase-zero-correlation.txt");double x,y;f>>x>>y;j1=I(x);j2=I(y);
+    ifstream f("phase-zero-correlation.txt");double x,y;f>>x>>y;area_linear_factor=I(x);area_quadratic_factor=I(y);
     for(auto &v:bins0){f>>v;if(v<=0)throw runtime_error("missing blend scale");}
     ifstream g("previous/remaining-blend-refined-focal-addresses.txt");map<int,vector<Both>> grouped;Both z;int t,i;long long ct=0;
     while(g>>t>>i>>z.od>>z.oa>>z.ld>>z.la){if(t||z.od>16||z.ld>17||i<0||i>=n*m)throw runtime_error("different retained shape");
@@ -91,21 +91,21 @@ def main():
     d=json.loads((p/'actual_spline_initial_diameter_and_curvature_at_the_persistent_cell_centers_of_the_full_physical_step.json').read_text())
     num,den=d['new_cap']
     if [num,den]!=[42716328,16777216] or d['strict_failure']:raise ArithmeticError('different sharp physical diameter or actual forbidden point')
-    A=moments(I(K[0]/DEN),gauss10(),4);j1,j2=ratio_bound(K[0],K[1]-K[0],A[0]);row=S['area'][0]
+    A=moments(I(K[0]/DEN),gauss10(),4);area_linear_factor,area_quadratic_factor=ratio_bound(K[0],K[1]-K[0],A[0]);row=S['area'][0]
     x,y,z=[ab(a) for a in row[2::2]]
     def blossom(a,b):return (1-a)*(1-b)*x+(a*(1-b)+b*(1-a))*y+a*b*z
     bins=[]
     for j in range(128):
         a=arb(j)/128;b=arb(j+1)/128;up=max(t.upper() for t in (blossom(a,a),blossom(a,b),blossom(b,b)))
         bins.append(max(int(S['lower'][0]),int(((A[0]/up).sqrt()*2**32).lower().floor().unique_fmpz())))
-    Path('phase-zero-correlation.txt').write_text(f'{j1:.17g} {j2:.17g}\n'+' '.join(map(str,bins)))
+    Path('phase-zero-correlation.txt').write_text(f'{area_linear_factor:.17g} {area_quadratic_factor:.17g}\n'+' '.join(map(str,bins)))
     (o/'world-time-spline-sites.bin').write_bytes((K[:2]/DEN).astype('<f8').tobytes())
     Path('rem.cpp').write_text('#include <map>\n'+''.join(strings())+NET+EXTRA)
     subprocess.run(['g++','-O3','-std=c++17','-fno-fast-math','-ffp-contract=off','rem.cpp','-o','rem'],check=True)
     try:subprocess.run(['./rem',str(num),str(den)],check=True)
     finally:(o/'world-time-spline-sites.bin').unlink(missing_ok=True)
     cnt=np.loadtxt(o/'counts-at-the-actual-physical-diameter.txt',dtype=np.int64).tolist()
-    print('registered 24/256 world correlated initial scale and complete residual',j1,j2,cnt,flush=True)
+    print('registered 24/256 world correlated initial scale and complete residual',area_linear_factor,area_quadratic_factor,cnt,flush=True)
     report(o,'true_initial_diameter_and_complete_focal_remainder_with_correlated_time_zero_area.json',
-           dict(raw_D=[num,den],area_initial=list(map(str,A)),J_over_A=[j1,j2],counts=cnt))
+           dict(raw_D=[num,den],area_initial=list(map(str,A)),J_over_A=[area_linear_factor,area_quadratic_factor],counts=cnt))
 if __name__=='__main__':main()
