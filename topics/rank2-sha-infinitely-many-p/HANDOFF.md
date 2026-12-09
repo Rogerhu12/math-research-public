@@ -15,3 +15,9 @@
 完整原五因子的理想卷积谱为 $L(E,w)((1-3^{-w})\zeta_K(w))^4$，其 $w=1$ 双极首项由已证非零 $L''(E,1)$ 给出。保留原相反位 unit 截除的全部 Euler 后，四重零把它变成精确双零，二导为固定非零倍的 $(\log p)^4$；完整 Mellin 平滑均值及可控余项均已给出。仍须把这个复径向数据接到同一跨素数代数整性系统。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
 
 实际同步：2026-12-09 15:41:58 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1544补证：同一完整旧角色的有限阶比较分布及其精确高度
+
+以完成 Kronecker 核构造保留原全部旧角色的固定有限阶分布，反全纯三导恢复原 $D^2G$。若单个复分布同时满足所有原 isogeny 迹及完整旧频率支持，其 Fourier 系数唯一；实际比较除点值仍有 $3m\log p/2+O(1)$ 高度，含 étale 侧 $Z$ 分母的真实支付。其谱支撑在五次理想、径向为 $L(E,5w-2)$，与真正五乘积的双极不同；逐塔迹与低高度本身尚不能产生所需单一全局分布。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
+
+实际同步：2026-12-09 15:42:02 UTC，Actions run 48339565045 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **18207a2f37f64ec3e6dcfc4f5c30fd95352989e4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
