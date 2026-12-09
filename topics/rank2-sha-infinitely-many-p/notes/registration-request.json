@@ -1,40 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "4f35498fd8cac47095ecb9da0cb5e642d7318101",
+  "reviewed_commit": "db0e8ecddb534e27bd93ec22308a56907a1656a6",
   "supplements": [
     {
-      "number": 1538,
-      "source": "notes/2026-12-09-shifted-hankel-matrices-of-the-actual-elliptic-moments-and-their-ordinary-diagonal-blocks.md",
-      "source_blob": "5a1491657c13b17ce0fcd903a2eb7725c6167300",
-      "result": "results/R1538-the-exact-denominator-growth-threshold-for-the-original-ordinary-moments.md",
-      "title": "原Hankel矩阵的实际非零、临界高度和普通完整块",
-      "summary": "对原648点函数区分a_n与n!a_n两套真Hankel。后者在线性大shift由Laguerre Gram及真实Euler余项证明非零；前者由完整理想格Vandermonde给−3m(s+m)log m，恰抵普通半密度的阶乘分母首项。计入全部factorial carries后，逐项四阶content相较二阶带来的总改进仅O(m^{3/2})。更强，m=kp,s=Cp时真大矩阵模p分块公式以两个固定小Hankel给准确阶乘界，k可任意大固定；非trivial角分量不能被原四阶零删除。仍须剩余块的真实相消或另一全局输入。"
+      "number": 1540,
+      "source": "notes/2026-12-09-two-full-scheme-traces-on-the-ordinary-etale-kernel-for-the-second-and-third-teichmuller-coefficients.md",
+      "source_blob": "cda870fc881ee2f76003a7d3b824fe3e319f3cd7",
+      "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
+      "title": "原二阶与三阶系数的两个完整概形迹",
+      "summary": "在原 $E[\\bar\\pi]\\setminus\\{O\\}$ 的秩 $p-1$ 整 étale 代数上，$K_p=J_{p+1}$ 为单位且 $W_p=(K_p^{p-1}/a_p-1)/p$ 真整。用同一旧除子的四个固定有理函数 $F_s$，原二、三系数模 $p$ 恰由完整迹 $T_j=\\operatorname{Tr}\\sum_{s\\le j}\\binom js(-W_p)^{j-s}F_s/K_p^s$ 读取。证明从真正 $p^2$ 层和完整 Teich 轨出发，原 Fermat 商被准确吸收到同一个 $W_p$，全部旧标与低矩都保留。$T_2=T_3=0$ 仅等价 $C_p\\in(p,X^4)$，不等价特征零四阶消失；尚待无穷研究素数处至少一迹非零。"
     },
-    {
-      "number": 1539,
-      "source": "notes/2026-12-09-the-top-formal-group-of-a-fivefold-and-its-integral-differential-action-on-the-original-elliptic-factors.md",
-      "source_blob": "ffb1cf1c9ab595292e38e24fa9d96ffe7e36df56",
-      "result": "results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md",
-      "title": "真实五维顶形式群、原微分作用与Borel首分母",
-      "summary": "显式双覆盖Y→(P¹)^5的顶乘法形式上同调给L_Y(T)=Σd_m⁵T^m/m，d_{6j+1}=binom(3j,j)225^j，与原Néron log逐项校准，并与Hecke l₅在两种约化型均严格整同参。D₁⋯D₅的真实线性heat作用在全部好位整，准确产生四重平滑原H；它不是derivation，参数的秩5超几何方程也不冒充H的方程。有限部给固定K=−675/(xy)与准确非零平支augmentation。四次Borel虽改善复增长，在每个大ordinary p的p+4次已有准确−5赋值，普通半径恰p^{-5/(p−1)}；复格σ²清极另含未代数化的weight5周期。故仍须对原四次除法证明新增分母素数无穷。"
-    }
-  ],
-  "entries": [
     {
       "number": 1540,
-      "source": "notes/2026-12-09-the-ordinary-residue-masses-as-values-of-one-fixed-elliptic-function-and-the-integral-addition-kernel-at-all-depths.md",
-      "source_blob": "424351894de35d72bc40e122502dcd7dcc0fd0d4",
+      "source": "notes/2026-12-09-a-cm-isogeny-of-degree-linear-in-p-for-the-full-ordinary-scheme-traces.md",
+      "source_blob": "e434c9b97bf67d7420ecd0066c1fe1574752db8a",
       "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
-      "title": "全部普通层原质量的同一固定椭圆函数",
-      "summary": "对原G的connected→étale完整Fourier计算，保留π^h∈kerη、全部旧标及两种Weil兼容选择，得到μ(a+p^h Z_p)=barπ^{-h}F([90]^{-1}[a]Q_h)，F为同一固定有理函数。除每dyad O(√X)个普通素数之外，所有h的每个非零原质量均为单位；有限平坦加法张量恰一个零Smith因子，真Néron Taylor矩阵模p亏恰1。第一层另有≫p^{1/3}个非零tame谱分量。完整原平支仍是全部Teich轨的和，augmentation恰零；质量单位及互补分支多不等于原二阶非零。"
-    },
-    {
-      "number": 1541,
-      "source": "notes/2026-12-09-a-marked-heisenberg-quotient-of-the-unramified-tower-and-the-square-of-the-original-cm-character.md",
-      "source_blob": "11b97f1226e8149e63010f1c3c98f97c7cf2b3e8",
-      "result": "results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md",
-      "title": "整个通常主部无限强制的原Heisenberg层",
-      "summary": "用固定E225伴随模及其Tate twist的Diamond–Flach–Guo定理，在全部大inert p同时排除α²及其对偶的finite Selmer。原严格MW线x切出的X_n/V_n保持唯一标记；若通常Sha余秩b>0，则以同一x及b−1列真实strict lift给兼容、处处未分歧且旧位与p全裂的Heisenberg_d(O/p^n)。其中心准确给S_n⊗_{G_n,α²}I_x Cl(X_n)↠S_n^{b−1}，而基底V_n的同平方字符类群商为零。基域随n增长，inhomogeneous中心不受基底伴随消失直接排除。仍需无穷研究p上这条真实augmentation类群商的独立上界。"
+      "title": "线性次数 CM 返回核与真实 Frobenius 差",
+      "summary": "取 $k=90$ 或 $180$ 使 $\\alpha=1+k\\bar\\pi$ 为单位，原 $K_p/(p+1)$ 在整个目标核和全部旧点上等于 $H=\\bar\\pi J_\\alpha/(k\\alpha)=-pZ$，而 $N\\alpha=O(p)$。四个原函数满足特征零完整迹递推；乘入 $H^{p-1}/a_p$ 后消掉零除子，原两个迹只剩同一 $E[\\alpha]$ 的完整留数，旧极点项准确模 $p$ 消失。$\\Phi_\\pi=J_\\pi/p$ 真整且其约化是 $x\\nu$ 的唯一奇 primitive，已给有限递推式。真实 $W_H$ 的 Frobenius 差式保留下一 Witt 位；低阶递推本身未求出含高幂及 $p^{-j}$ 的完整留数，也未证明跨素数非零。"
     }
-  ]
+  ],
+  "entries": []
 }
