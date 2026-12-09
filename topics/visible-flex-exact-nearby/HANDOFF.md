@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T21:20:43.678459+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T21:24:57.627032+00:00。未完成，继续闭题。**
 [完整20:58交接](https://github.com/Rogerhu12/math-research-public/blob/eff1370689409508dcf41af1eb2d9fcc24a1dd52/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证结论、原输入/失败与递归历史，9921B/blobd0824c9a65b0a80c4ad54056b71c2c6bf363a721。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T21:20:43.678459+00:00@3cb92b59dec63acc18deaee9a6ac6bec9d37fa22**（origin/main；local 3cb92b59dec63acc18deaee9a6ac6bec9d37fa22），两规原同；下次≤22:20 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T21:24:57.627032+00:00@4278b56fdeea0bab85e5e1bbc946c4271fe9fa17**（origin/main；local 4278b56fdeea0bab85e5e1bbc946c4271fe9fa17），两规原同；下次≤22:24 UTC。
 20:02已重建真正partial clone；四份旧execution全记录以a32accec固定Git对象索引，未动科学源/输入/证明，当前树净省186034B（不含新增台账）；读法及各SHA在索引。
 
 
@@ -19,7 +19,7 @@
 ## 全物理外部与真实两端传播
 
 [全history](notes/2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md)3a4a444f/源503b1193完整付原mean、两时间、flat脚/高阶Duhamel；所有常数见该证明及18:58归档。
-[完整八组](notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)62c749b5/ea749435，源022e97bd：七ordinary始45000/64000/68500/75000/2^19/2^28/2^34，E≥2^48原同。小阈7190/6887/4464/850/425/100/38，余**61970=61967slow+三控制**，消29346=14676正+14670负；F>.020D_w²/F>.001I、raw外逆<50、图<51.091535、单shift<817.465。强阈7400/6628/4354/850/425/99/44余62181，F>.070D_w²/F>.005I、raw<14.286；两方案不混。
+[完整八组](notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)62c749b5/ea749435、源022e97bd：原全部高频组/参数/双mixed/mean/真帽已付，余**61970=61967slow+三控制**，消29346=14676正+14670负；F>.020D_w²/.001I、raw外逆<50、图<51.091535。全阈值与单shift及62181强方案见正式/完整归档，两方案不混。
 run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge phase见正式。
 
 [真中纬作用](notes/2026-12-09-e68bc6c3-R634-the-signed-physical-midpoint-action.md)57808a0a，源e992978e/wff43481f3；run48367914081全部17成。65物理实角含mean×两canonical槽=130种子，双半全3930格、所有真四槽/χF/C/commonGauss/根pad/弱DWR齐。真投影误SS/N←S/NN<.023257663/.017832365/.003073360，反序0。源轨迹257角，所有真尾已在误差。
@@ -33,7 +33,7 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 [同原两测试/全状态](notes/2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md)5de0c73f、最新1089fcda：¼R623强源实过，a<2940016.551、旧p<.034803794、|Sξ|>.00547921447066；产品逆<5.495434e8/held<5.499637e8。指定原Gauss whole unheld<7.104796e−10、held<7.158933e−10；不要换源定义。
 两个完整q的H1投影<5.078041e−10，非38..46整带；q主能量257..354、Gram≥57.19330967I。原W联合||DΠ6u||²_W+β^-1||(Zu)′||²≤(Γr+Aγcr)²，β2955.1410513、Γr6.035906e−14、Aγ.068610431、cr2.241002e−20；未知Z′<3.281192e−12，校准后unheld<3.299828e−12/held<8.713446e−12。3035/3080不在held3142..3158。
 原全局4×4 run48375981939/art16320791449及全jumps/metric/polar已存同状态正式；两规范价7.441841e−15/7.226433e−15，未达2.6e−18门。
-**c=1e−6新两面48片run48370656076仍真算**，位移2.13e−6、maxparallel6；源c55c4ec0/reader e249301b/wf50ff4e56，原默认不动。20:58实45/48工件（24lower+21upper），30条分页非全48。未获新gap；只s=c时rank2结论能作全补逆，s>c须另补有限块。
+[48面完整失败](notes/2026-12-09-e68bc6c3-R633-two-directed-faces-at-one-millionth.md)：run48370656076/art16334238510，whole计8773831、rank2最佳8773829，目标8773827；72门全未过。同面仅改两幅不可过，原c=1e−8全证保留，转实际接口/软方向诊断。
 
 ## 完整局部弱测试与非线性
 
