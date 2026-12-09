@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: e1aace9c94a1d2fd0f69322eb7ff6cd367dbb85a
+      LARGER_EDIT_BLOB: 251c045cca0c0af1fac9a26273ed1f1898e76519
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -110,18 +110,6 @@ jobs:
           for p,o,n in changes:
               path=pathlib.Path(p);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
               print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
-          for p in obj.get("restore_inline",[]):
-              preceding=next(o for name,o,n in changes if name==p)
-              reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
-              expected=preceding
-              previous=json.loads(preceding)
-              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records"):
-                  prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
-                  prior.write_bytes(preceding)
-                  expected=subprocess.check_output(["node",reader,str(prior)])
-              restored=subprocess.check_output(["node",reader,p])
-              assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
-              print("RESTORED_CURRENT_ADMIN",p,len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
           reader_seen=set()
           changed_paths={e["path"] for e in obj["files"]}
           def materialize_reader(name):
@@ -138,6 +126,19 @@ jobs:
               assert len(body)<100000
               for match in re.finditer(rb"from ['\"](\./[^'\"]+)['\"]",body):
                   materialize_reader(posixpath.normpath(posixpath.join(posixpath.dirname(name),match[1].decode())))
+          for p in obj.get("restore_inline",[]):
+              preceding=next(o for name,o,n in changes if name==p)
+              reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
+              materialize_reader(reader)
+              expected=preceding
+              previous=json.loads(preceding)
+              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records"):
+                  prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
+                  prior.write_bytes(preceding)
+                  expected=subprocess.check_output(["node",reader,str(prior)])
+              restored=subprocess.check_output(["node",reader,p])
+              assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
+              print("RESTORED_CURRENT_ADMIN",p,len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
           for index,e in enumerate(obj.get("restore_ended",[])):
               current=e["path"]
               for stage,s in enumerate(e["stages"]):
