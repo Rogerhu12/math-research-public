@@ -114,3 +114,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.235：双CM除子的原mixed角与完整rank0因子
 
 [完整证明](results/R57-two-hundred-thirty-fifth-supplement-two-cm-divisors-and-the-full-rank-zero-factor.md)，[frame脚本](scripts/r235-two-inert-gaussian-cm-frames.mjs)。两inert辅助l,r的同原S由两个实际Shimura Jacobian的CM除子读取；component群含p时也给真angular homomorphism。rank0 usual/dual0产生唯一off-r singular类，实际三行wedge和globalTate杯给donor因子为finite读数平方。S²完整价为t_d+2vMWdet+2vfinite donor，截至e；用真实ramified donor和四CM残余modules可同时校准后两项unit，仍留下原通常Sha长度或∞。nonzero模p^e与unit模p的整除结论严格区分。root完整actual包及一次frame报告核，未重跑已登记有限检验，未提供原无穷study p。
+
+
+## R57.236：六原数列的height及两个层次的整性
+
+[完整证明](results/R57-two-hundred-thirty-sixth-supplement-heights-and-integral-multiplicative-primitives-of-the-six-gaussian-sequences.md)。全原weight1卷积给平方height总和O(X³)、固定处radius1与保subpower的共同denom界；固定t的split单位只在其(t/l)+子集。固定Q乘法series及其逆在每大惯p无条件整、复系数≤1；两实坐标的下一2-function条件 iff原D0，所有正价亦能在深层识别。完整A-analytic norm-one稀疏反例证明这些一般界不补BCL严格正capacity，未把反例称modular shell。root完整actual稿/primary核，原目标仍开。

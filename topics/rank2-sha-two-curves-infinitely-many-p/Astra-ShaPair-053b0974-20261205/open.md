@@ -139,3 +139,8 @@ R234已完整证明两原target的经典有限窗全在E′ old投影核内，�
 ## 双inert mixed角的绝对值与原study jet
 
 R235已把双aux原S²的未知价精确隔成原whole usual t_d；MWdet和rank0 donor finite读数可在两原行同时取unit。指定S的unit或char0非零仍须独立证明，不能用已校准因子反推。实际CM类、全signed核及ordinary finite-flat/ST inverse moment正在逐式构造，必须保全旧角色、分支相位、全部高阶trace和原study local conditions；辅助类独立与主目标不同。
+
+
+## 原数列的实际全处延拓与非齐次几何
+
+R236给了原六数列逐处radius、全height、共同denom与惯p真整乘法primitive；下一层仍精确等价原D0。其A-analytic反例说明一般低height/完整惯Gauss/无限Kummer秩不保证代数性。继续用原weight2产品及指定proper类的额外结构，或证明同一原source严格正capacity的adelic延拓；不能把固定l的o_l(n)先与全l求和交换，也不能把可随l挑t变成一个全处对象。

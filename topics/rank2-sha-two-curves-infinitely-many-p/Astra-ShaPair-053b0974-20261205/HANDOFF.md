@@ -48,8 +48,8 @@ source75 run48347509568/job148458590111实际sparse partial clone/literal pull�
 
 根8/17整小UTF8 fallback，fresh-parent/own-H lease/force:false；非快进立刻重建。H<10KB/open<30KB/每件<100KB/log≤四内容行。待审235/239/241真实CM类，236/237全处single-Y，238/240混合log及242几何secant；243普通MW高度候选actual全文与原刊逐式审，**未作为已证结论，更未据其声称Sha有限**。全Selmer余项及跨研究p非零继续。
 
-- api_fallback_checked_commit: 4bb398da2dc3a78162289b3d08183f516d8171aa
-- api_fallback_checked_utc: 2026-12-09 16:43:14 UTC
+- api_fallback_checked_commit: 3e69cf8ee53cf57f53eeeb026c06ee8924b2c859
+- api_fallback_checked_utc: 2026-12-09 16:46:02 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 
@@ -58,3 +58,10 @@ API fresh parent and rule-blob check; this is not counted as a git pull.
 [完整证明与精度复核](results/R57-two-hundred-thirty-fifth-supplement-two-cm-divisors-and-the-full-rank-zero-factor.md)，[一次frame检查](scripts/r235-two-inert-gaussian-cm-frames.mjs)。单inert odd-order星全零；两aux l,r的原mixed实角S在X_l/X_r实际K=Qi CM除子上读作−2τS。两个l+1±T_l component块可含p，真coefficient Frobenius给全local Jacobian angular extension，不假component p-free。nonzero modp^e只阻p^e倍，unit才阻p倍，均限实际ring-class rational group。
 
 同usual-off-r唯一donor类x_r,b由rank0 usual/dual0及PT给，实际Robert/Betti三行wedge和两Tate杯使donor mixed价=2v fin_l(x_r,b)。因此v_e(S²)=min(e,t_d+2vD_MW+2v fin_l x_r,b)，t_d为原Q whole usual Sha长度或∞。固定r再用真实singular inertia、distinct CM modules及same-isotypic完整Kummer独立，给两个known因子同时units的正密度l；剩余恰min(e,t_d)，未逼原S非零。root actual29833B package/proof/script全文读；contributor一次14400 generators、1200 ideals、两14400 frame检查，不重复跑。R234已cfd552e9/issue85评7558507955。
+
+
+## R236：原六single-Y数列的全height及真整乘法原函数
+
+[完整证明](results/R57-two-hundred-thirty-sixth-supplement-heights-and-integral-multiplicative-primitives-of-the-six-gaussian-sequences.md)。实际两weight1 cusp的逐split-place Euler卷积给Σ_(n≤X)h(Z_n)²≪X³、mean≪X；固定l价o_l(n)，全部local Taylor radius恰1，共同denom logD_X仍X·exp(O(logX/loglogX))。固定t在(t/l)+的split l全部n无pole，不冒一t覆盖全l。
+
+原S(n²)的Re/Im给固定Q系列E_b=expΣb_nx^n/n及其逆，所有大惯p无条件整，复系数≤1。下一2-function层两坐标同时整 iff D0；D非零任正价在大k有min v(e_p^k)=vD。明确norm-one稀疏square反例有真实A-analytic、低height、全惯关系及无限Kummer秩而GF超越；BCL需严格正capacity，逐处radius1只给0。root actual15633B及BCL/SVW primary scope完整核，无数值。235已8eb2218e/评7558653373。
