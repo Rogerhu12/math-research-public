@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-split_p_global_division-eaaf7cfcaa3a.md](notes/2026-12-08-GAPS-before-split_p_global_division-eaaf7cfcaa3a.md)；未付量词均保留。
+
+**R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles**（已证明）：[完整证明](results/R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles.md)。任原曲线/任K/任平方与立方类，实际p≡1(mod3)、原R=[p^t]G时有绝对有效阈值：每0≤j<i≤t各有不同真pole q_ij split M=Q(ζ3)，原G好约化的CM annihilator恰(π^iπ̄^j)；j>0还q≡1(mod p^a)、split真K。半place全深给12ĥG≥(N/p)log max(2p^a−1,√(N+1))−O(1/p)，故H及log denJ均≥(1/2−o(1))p^{2t}logp，完全不要求own p接触，包含p∤J(J−1728)。与3∤p+1时缺任何旋转角色的旧1/4上界冲突，故任缺角色/适用quarter分支原R必p-primitive；若R可p除则两个CM型全非平凡旋转角色皆出现。未迫一般R可除，不把full Kummer或普通p类商当矛盾。
+
 此前完整页面保存在[2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md](notes/2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md)；未付量词均保留。
 
 **R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-coherent_cm_contacts-6f73ff844df4.md](notes/2026-12-08-GAPS-before-coherent_cm_contacts-6f73ff844df4.md)；未付量词均保留。
 
 **R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters**（已证明）：[完整证明](results/R2119-a-common-list-for-all-cm-contacts-with-different-actual-local-characters.md)。真局地χK≠χk（包括两种方向、全部惯性）强原匹配γ=u+vτ的2u=s。所有地点/同一CM endomorphism order多靶共享完整norm fibre的半清单，非逐处另选orbit；单真层L的总∑v_q(J−j)logq/w_j≤((1+1/p)√(2m)/9+η)H。含任大q、任估值、2/3和own q；后者总损≤2logL。不同K_p的全N仍只有一次取逆商、精确NV_N/2图，先除V_NH得相同常数。已付新首层字符排除、−43/−67靶、even和old odd quartic共预算；K=k全空且未绝对排一般原p。
-
-**R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields**（已证明）：[完整证明](results/R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields.md)。允许原 c4 二次域 F、判别式、分母支撑全部变化：若实际 u=g^n∈F、n|真N，则三个非branch位移 432/864/1296 各有 exact order hn 的本原素质量 ≥H(φ(n)/n−C e^{-bΦn})，且 q>n exp(bΦn)、q≡±1(mod hn)，三组互异；n=N 时全避原系数素数。固定目标二次域提供所有低高度辅助因子，常数绝对。无根条件时任非branch固定位移也保准整窗，仅损 (h_F max(1,R_F))³。虚F的μ与最高根N/μ及旧branch本原族原已R2100；这里新增非branch三移位、全质量、无判别式阈和显式变域预算。仍容许三处同时有任意大素支撑，未绝对排原p。
-
-此前完整页面保存在[2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md](notes/2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
