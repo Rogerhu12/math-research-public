@@ -129,6 +129,7 @@ jobs:
           path: topics/visible-flex-new-mechanism/directed-circle
       - run: python scripts/r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: actual-seventy-fifth-complete-positive-cap-with-corrected-circle-and-negative-shoulder
           path: topics/visible-flex-new-mechanism/actual-gamma20-complete-corrected-circle-and-seventy-fifth-cap.json

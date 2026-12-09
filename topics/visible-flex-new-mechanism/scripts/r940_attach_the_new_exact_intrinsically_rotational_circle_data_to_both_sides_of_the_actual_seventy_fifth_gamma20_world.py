@@ -224,53 +224,62 @@ def directed_rim_defects(C,K):
        "registered_Gauss_numerator_minus_K_det_squared":moments(defect,8,K.denominator)}
     dlo=(1-ans["E_minus_1"][0])*(dc-ans["G_minus_mean"][0])-ans["F"][0]**2
     if dlo<=0:raise ArithmeticError("original induced metric determinant bound")
-    return dict(absolute_angular_derivative_majorants={k:[exact.dm(exact.rat(c)) for c in v] for k,v in ans.items()},
+    return dict(mean_speed_squared_rational=str(dc),absolute_angular_derivative_majorants={k:[exact.dm(exact.rat(c)) for c in v] for k,v in ans.items()},
        true_minimum_rim_gram_determinant=exact.rm(exact.rat(dlo)),whole_old_gauss_deviation_from_new_constant=exact.dm(exact.rat(ans["registered_Gauss_numerator_minus_K_det_squared"][0]/dlo**2)))
 
 
 def uniform_two_sided_position_transfer(C,K,proof,inv):
-    from flint import arb
-    B={k:[exact.rat(x) for x in v] for k,v in inv["absolute_angular_derivative_majorants"].items()}
-    # Magnitudes of spatial vector derivatives, using the sum of coordinate Fourier magnitudes.
+    # Every input is a directed binary endpoint or an exact dyadic coefficient.
+    # Use positive rational majorants and an integer-square-root enclosure.
+    from math import isqrt
+    scale=1<<192
+    def root(x,upper):
+        if x<0:raise ArithmeticError("negative square-root radicand")
+        n=isqrt((x.numerator*scale**2)//x.denominator)
+        return Fraction(n+int(upper and n*n*x.denominator < x.numerator*scale**2),scale)
+    def output(x):return exact.dm(exact.rat(x))
+    V={k:list(map(Fraction,v)) for k,v in inv["absolute_angular_derivative_majorants"].items()}
+    mean=Fraction(inv["mean_speed_squared_rational"]);kg=Fraction(exact.KG)
+    # A=gamma_uu dot Fs. The stored derivative majorants include all angles.
+    de,dep=V["E_minus_1"][:2];df,dfp=V["F"][:2]
+    dg,dgp,dgpp=V["G_minus_mean"][:3];a,ap=V["Fu_u_dot_Fs_minus_kg_meanG"][:2]
+    glo=mean-dg;ghi=mean+dg
+    if glo<=0:raise ArithmeticError("positive speed-squared lower bound required")
+    dev=de+df**2/glo
+    if dev>=1:raise ArithmeticError(f"nonpositive orthogonalization lower bound: de={float(de)}, f={float(df)}, G={float(glo)}")
+    d=root(1-dev,False);dhi=root(1+de,True);rg=root(glo,False)
+    hd=dev/(1+d);dp=(dep+2*df*dfp/glo+df**2*dgp/glo**2)/(2*d)
+    delta=(a+df*dgp/(2*glo)+abs(kg)*(dg+ghi*hd))/(glo*d)
+    kg0=abs(kg)+delta
+    kgp=(ap+dfp*dgp/(2*glo)+df*dgpp/(2*glo)+df*dgp**2/(2*glo**2))/(glo*d)+kg0*(dgp/glo+dp/d)
+    ka=Fraction(proof["curvature_lower"]);kh=Fraction(proof["curvature_upper"]);kn=Fraction(proof["new_absolute_normal_curvature_lower"])
+    cb2=max(ka**2-kg0**2,kn**2-delta*(2*abs(kg)+delta))
+    if cb2<=0:
+        return dict(complete_closed_position_change_upper=None,reason="old normal curvature unresolved",full_old_geodesic_curvature_deviation=output(delta))
+    cb=root(cb2,False);dc=delta*(2*abs(kg)+delta)/(kn+cb)
+    rot=root(delta**2+dc**2,True)/ka
     def zbound(ds,du):
-        m=arb(0)
-        for k,a in enumerate(C[:,ds]):
-            for z in a:m+=k**du*(abs(exact.rat(float(z.real)))+abs(exact.rat(float(z.imag))))
-        return m
-    def sym(a):return arb(0,exact.dm(a))
-    def ab(a):return exact.rat(exact.dm(abs(a)))
-    # Gbar is computed again from the exact dyadic one-sided spectrum. The Nyquist
-    # mode is a real cosine coefficient in this continuous curve and has the same factor 1/2.
-    mean=sum((Fraction(k*k,2)*(Fraction(float(z.real))**2+Fraction(float(z.imag))**2)
-             for k,a in enumerate(C[:,0]) for z in a),Fraction(0))
-    G=exact.rat(mean)+sym(B["G_minus_mean"][0]);Gp=sym(B["G_minus_mean"][1]);Gpp=sym(B["G_minus_mean"][2])
-    E=arb(1)+sym(B["E_minus_1"][0]);Ep=sym(B["E_minus_1"][1]);F0=sym(B["F"][0]);Fp=sym(B["F"][1])
-    a=exact.rat(exact.KG*mean)+sym(B["Fu_u_dot_Fs_minus_kg_meanG"][0]);ap=sym(B["Fu_u_dot_Fs_minus_kg_meanG"][1])
-    d2=E-F0**2/G;d=d2.sqrt();d2p=Ep-2*F0*Fp/G+F0**2*Gp/G**2;dp=d2p/(2*d)
-    num=a-F0*Gp/(2*G);nump=ap-Fp*Gp/(2*G)-F0*Gpp/(2*G)+F0*Gp**2/(2*G**2)
-    kg=num/(G*d);kgp=nump/(G*d)-kg*(Gp/G+dp/d);delta=ab(kg-exact.rat(exact.KG))
-    ka=exact.rat(proof["curvature_lower"]);ka_hi=exact.rat(proof["curvature_upper"]);kn=exact.rat(proof["new_absolute_normal_curvature_lower"])
-    cb2=exact.rat(max(Fraction(exact.rm(ka**2-ab(kg)**2)),Fraction(exact.rm(kn**2-delta*(2*ab(exact.rat(exact.KG))+delta)))))
-    if not cb2>0:return dict(complete_closed_position_change_upper=None,reason="current intervals do not separate the old normal curvature",full_old_geodesic_curvature_deviation=exact.dm(delta))
-    cb=cb2.sqrt();dc=delta*(2*ab(kg)+delta)/(kn+cb)
-    rotation=(delta**2+dc**2).sqrt()/ka
-    ds=ab(1/d-1)*E.sqrt()+ab(F0)/(G.sqrt()*d)+rotation
-    normprime=(zbound(1,1)*G.sqrt()+E.sqrt()*zbound(0,2))/(G*d2).sqrt()
-    cpu=(zbound(0,3)+zbound(0,2)*normprime)/G+zbound(0,2)*ab(Gp)/G**2
-    db=(ab(kgp)+cpu*rotation)/(kn*G.sqrt())
-    bm=(zbound(1,1)+ab(F0/G)*zbound(0,2))/(d*G.sqrt())
-    kdiff=exact.rat(inv["whole_old_gauss_deviation_from_new_constant"])
-    amax=(ab(exact.rat(K))+kdiff+bm**2)/cb
-    da=(kdiff+2*bm*db+db**2+amax*dc)/kn
-    n0=amax*ab(1-d2)+2*d*bm*ab(F0)/G.sqrt()+ka_hi*ab(F0)**2/G
-    t1=B["Fss_dot_Fu"][0]/G.sqrt()
-    t2=(B["Fss_dot_Fs"][0]+ab(F0/G)*B["Fss_dot_Fu"][0])/d
-    dss=da+(amax+da)*rotation+n0+t1+t2
-    width=exact.rat(float(WIDTH));pos=width*ds+width**2*dss/2
-    return dict(full_old_geodesic_curvature_deviation=exact.dm(delta),
-        full_old_kg_angle_derivative_upper=exact.dm(ab(kgp)),complete_rim_tangent_change_upper=exact.dm(ds),
-        complete_rim_second_meridional_jet_change_upper=exact.dm(dss),complete_closed_position_change_upper=exact.dm(pos),
-        full_centered_diameter_increase_upper=exact.dm(2*pos))
+        return sum((k**du*(abs(Fraction(float(z.real)))+abs(Fraction(float(z.imag))))
+                    for k,v in enumerate(C[:,ds]) for z in v),Fraction(0))
+    es=root(1+de,True);dss0=zbound(0,2);dsu=zbound(1,1)
+    ds=hd*es/d+df/(rg*d)+rot
+    normp=(dsu*root(ghi,True)+es*dss0)/(rg*d)
+    cpu=(zbound(0,3)+dss0*normp)/glo+dss0*dgp/glo**2
+    db=(kgp+cpu*rot)/(kn*rg)
+    bm=(dsu+(df/glo)*dss0)/(d*rg)
+    kdiff=Fraction(inv["whole_old_gauss_deviation_from_new_constant"])
+    am=(abs(K)+kdiff+bm**2)/cb
+    da=(kdiff+2*bm*db+db**2+am*dc)/kn
+    n0=am*dev+2*dhi*bm*df/rg+kh*df**2/glo
+    t1=V["Fss_dot_Fu"][0]/rg
+    t2=(V["Fss_dot_Fs"][0]+df/glo*V["Fss_dot_Fu"][0])/d
+    dss=da+(am+da)*rot+n0+t1+t2
+    width=Fraction(float(WIDTH));pos=width*ds+width**2*dss/2
+    return dict(full_old_geodesic_curvature_deviation=output(delta),
+        full_old_kg_angle_derivative_upper=output(kgp),old_frame_normal_curvature_lower=exact.rm(exact.rat(cb)),
+        shape_entry_change_abc_upper=[output(v) for v in (da,db,dc)],
+        complete_rim_tangent_change_upper=output(ds),complete_rim_second_meridional_jet_change_upper=output(dss),
+        complete_closed_position_change_upper=output(pos),full_centered_diameter_increase_upper=output(2*pos))
 
 def main():
     start=time.perf_counter();w,H,x,q0,q1,q,h,reg=restore();old=w.C;sh,cfg=sleeve()
@@ -295,12 +304,20 @@ def main():
     G=(co[:,0]*co[:,2]-co[:,1]**2)/np.linalg.det(gg)
     arr=two_geometry(w,x,shnew,jet)
     j=jet.call(np.linspace(0,WIDTH,91),np.linspace(0,2*np.pi,91))
-    inv=directed_rim_defects(C,K);transfer=uniform_two_sided_position_transfer(C,K,rp["directed"],inv)
-    out=dict(whole_two_sided_position_transfer=transfer,chart_definition="additional positive radius-preserving angular postcomposition of the actual clamped disk diffeomorphism",parent=48355993188,source_stiefel_artifact=16309578696,source_corrected_rim=rp,clock_quadrature=clock.agreement,exact_whole_arclength_clock=exact_circle_clock(C),whole_original_to_new_circle_invariant_bounds=inv,
+    out=dict(chart_definition="additional positive radius-preserving angular postcomposition of the actual clamped disk diffeomorphism",parent=48355993188,source_stiefel_artifact=16309578696,source_corrected_rim=rp,clock_quadrature=clock.agreement,
        radial_target_curvature=target_curvature(H,h,w.S,clock,K),cutoff_width=WIDTH,shear_derivative_proof=cs,actual_gram_149_248=gram,geometry=arr,meridional_k_samples=[float(min(G)),float(max(G))],
        common_jet_error=np.max(abs(cr-nr),axis=(0,2)).tolist(),unit_speed_defect=float(abs(gg[:,0,0]-1).max()),
        perpendicular_defect=float(abs(gg[:,1,0]).max()),kg_error=float(abs((D*ee).sum(1)/vv**2-float(exact.KG)).max()),
        sampled_max_true_world_jet_increment=np.max(abs(j),axis=(0,2)).tolist(),seconds=time.perf_counter()-start)
-    Path(OUT+".json").write_text(json.dumps(out,separators=(",",":"),allow_nan=False))
+    def save(stage):
+        out["last_completed_stage"]=stage
+        Path(OUT+".json").write_text(json.dumps(out,separators=(",",":"),allow_nan=False))
+        print("COMPLETED",stage,flush=True)
+    save("complete actual amended world, chart and comparison prices")
+    out["exact_whole_arclength_clock"]=exact_circle_clock(C);save("whole clock")
+    inv=directed_rim_defects(C,K)
+    out["whole_original_to_new_circle_invariant_bounds"]=inv;save("exact scalar invariants")
+    out["whole_two_sided_position_transfer"]=uniform_two_sided_position_transfer(C,K,rp["directed"],inv)
+    save("whole bicollar position transfer")
     print("ACTUAL CORRECTED FULL CAP AND BOTH NEGATIVE SHOULDER SIDES",json.dumps(out,separators=(",",":")),flush=True)
 if __name__=="__main__":main()
