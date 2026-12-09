@@ -1,0 +1,50 @@
+{
+  "source_script": "scripts/r940_form_one_position_consistent_Fourier_core_from_the_actual_saved_short_core.py",
+  "dependency_blobs": {
+    "scripts/fixed_material_gc_defects.py": "72216e9c2cdb31836c5c560f5bbb3d2e064724ef"
+  },
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "original_source_blob": "15f7838b2195fb4a94e715532b574c9927893ca9",
+  "original_trigger": "b4e51ef02b8d431faeedcbfdad0f0c9cc761849c",
+  "original_config_sha256": "aa4c1169248be3e17d4e44e9bdd09cab33a13690e96ab0aa6c39e24f30cedb34",
+  "original_shared_sha256": "18dba1714ff35958774d4cb679d97e924c0a59b61f201a66397b98145be22855",
+  "direct_data_member": "actual-new-short-core-direct-correction-six-jets.npz",
+  "material_angles": 8192,
+  "depth_intervals": 80,
+  "diagnostic_angular_offsets": [
+    0.25,
+    0.75
+  ],
+  "diagnostic_depth_offsets": [
+    0.125,
+    0.5,
+    0.875
+  ],
+  "scope": "Use only actual saved delta X, delta X_z and delta X_zz from the new 8192-material/80-depth short-core run. Define one exact-binary-coefficient Fourier position correction and common quintic depth jets. Derive every angular derivative of that same position; retain all 4097 nonnegative modes including the proper real Nyquist cosine. Measure the new function's own third jets and fixed-material GC/frame/algebraic defects. Preserve old maxima and actual worst-address comparisons, regardless of improvement or failure. No Cauchy evolution or old polynomial diagnostic is repeated. This new approximation is not a true-GC or whole-metric certificate and changes no running outer world.",
+  "restore": [
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48207665863,
+      "trigger": "b4e51ef02b8d431faeedcbfdad0f0c9cc761849c",
+      "artifact_id": 16237679104,
+      "artifact_bytes": 197558545,
+      "artifact_sha256": "217b1f986fbb9bd7875027da4c5b56569840c31de207a38d821b7fe6b2798fb9",
+      "members": [
+        "actual-new-short-core-direct-correction-six-jets.npz",
+        "actual-new-direct-deviation-short-core-summary.json",
+        "actual-new-short-core-each-worst-defect-material-address.json",
+        "receipt.json"
+      ]
+    }
+  ]
+}

@@ -183,3 +183,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：覆盖后继转接真实恢复对
 
 原覆盖48203104036科学skipped，现只等待恢复48210193741返回的34物/67层实际对。逆界exact向下dyadic先序列化，全套snapshot准备完成后配对清单最后发布；物理覆盖/Hessian约束和3000s预算保持。此次配置变更触发唯一新科学后继，失败原方向不重放。
+
+## 2026-12-09：从已存位置作同源全周期三喷
+
+[新位置定义](notes/2026-12-09-one-position-primitive-defines-all-angular-jets-of-the-new-short-core.md)只取已完成短芯δX/δXz/δXzz，以全部4097非负Fourier模和共享深度quintic定义同一C²函数，角导/混合导全从它求出；实际Nyquist余弦保留，未滤模。新3932160点测自身GC及frame缺陷并保原地址比较，无PDE或旧点表重跑。待原生。
