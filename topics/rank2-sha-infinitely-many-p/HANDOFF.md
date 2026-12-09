@@ -33,3 +33,9 @@
 同一二阶周期方程在λ₀=−4d(d+2)有真实degree d<p/4 Jacobi解，两条归一期及其一阶λ变分完整写成固定三cusp的log与一条迭代积分。m=floor(p/12)的移动多项式全由固定双边Cauchy矩b_j(β)及一阶对数矩子式读取；所需窗中参数变分余项真落p²。完整F₂加权留数及高极原样保留。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
 
 实际同步：2026-12-09 17:45:09 UTC，Actions run 48365414131 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4d47d74ac89711e986fcc57816bff54e595f6019**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1550补证：原有理函数的两个普通系数与split-7移动jet
+
+原648标记给固定g(t)，整p-typical参数把唯一p分母准确化为Z=V°−Ht^k logZ。A_j=(jk)⁻¹[t^{jk−1}]g′Z^j的前两零和后两非零准确检测原首槽约化阶2或3，足以给通常有限。五个同源移动jet在足够深split-7非平单边投影上Fp独立，首两行U₁=G^p−HG；完整无权sphere仍在原坏条件下全零。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
+
+实际同步：2026-12-09 17:45:12 UTC，Actions run 48365414131 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e3ee1835062a42be9b384163b0f804d757aba077**；相对前次已读提交，根 README 与本课题 README diff 均为空。
