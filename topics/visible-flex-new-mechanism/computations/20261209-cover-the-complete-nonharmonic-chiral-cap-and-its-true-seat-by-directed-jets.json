@@ -1,0 +1,22 @@
+{
+  "parent_run": 48413854940,
+  "parent_artifact": 16337528405,
+  "zip_sha256": "363e473071c1cddc961085d8d06d02b45458b7d631416b817a620e9c2554a3ff",
+  "base_spline": [
+    7,
+    7
+  ],
+  "correction_spline": [
+    11,
+    9
+  ],
+  "cylinder": "1/40",
+  "radius": "71/250",
+  "diameter": "71/25",
+  "profile_blocks": 32768,
+  "waist_blocks": 8192,
+  "first_level": 4,
+  "last_level": 14,
+  "budget": 450000,
+  "local_batch": 128
+}
