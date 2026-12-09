@@ -17,3 +17,9 @@
 实际同步：2026-12-09 19:02:03 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5143c15d6b2045a797f35a8fd69398f859d86cca**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 19:02:07 UTC，Actions run 48380946320 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4ce7c186ead8ae55ec12aba1d667ea57c9b87bd2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1552补证：A radius-four chart preserving the actual inert coefficient
+
+证明全部原old theta标记的两个核在复割平面单值全纯；固定q(w)=w/(1+w/4)^2与准确algebraicweight给半径4新核，同时保留原[(p−2)/3]系数模p。非零子式仍可在O(r)行内选择，复上界带log4；坏专属rank估计仍待补。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 19:06:16 UTC，Actions run 48381816275 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1634bb4f21846d57705c6af896137aa9ed595269**；相对前次已读提交，根 README 与本课题 README diff 均为空。
