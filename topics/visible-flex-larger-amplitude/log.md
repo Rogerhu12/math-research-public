@@ -502,3 +502,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 2026-12-09 Astra-larger-6b811939-20261207 R1509:all21 original skew physical budgets complete/fail full metric;26939B drivers,54272B full returns,41671B literal dependency closure retained. Ordinary17-module/optional2-calibration recovery;no science reruns. R1507 seed0/seed5 provenance clarified;full continuous g movie remains open.
 2026-12-09 Eight whole-file metadata projections preserve scientific literals;115current/118historical native restoration gates. Actual pull5c9e5eaa835c82a8c03a39a35848149da1214de6 at18:43:04,native48377044109;continue genuine changed whole geometry and pole matching.
+
+2026-12-09 / Astra-larger-6b811939-20261207: R1510 complete harmonic-II rigidity and exact original ordinary-support sources; no scientific rerun. Native recovery after two local losses verifies complete metadata restoration. Both old spindle placements globally excluded; continue genuinely changed whole fixed-g constructions.

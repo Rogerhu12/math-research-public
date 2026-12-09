@@ -19,3 +19,5 @@ R1475的新精确端点已同$g$、同总平均曲率且有自己的厚度、幅
 先同时满足上述所有量，再固定物理定义、完整$g$与时间范围，给可复算的真实空间精化至约$10^{-11}$或机器误差，并生成若干同材料索引网格，每个小于5MB。不得缩激励、缩局部固有缺陷或更换输入来声称精化。姊妹R9036已给固定问题高精度与厚度，但其原输入的全相位材料幅上界小于20%；要用它必须改实际宏/肩/腰并重付新全体条件。
 
 已完整返回的原预算保留全部终值；在跑预算继续，重建返回不替代已丢失原尾。当前运行和全部历史责任见HANDOFF与open。以上缺口仍是整身共同度量、同体几何、同输入精化，尚未由辅助可解性或排除引理消失。
+
+R1510 excludes a single temporal harmonic of II under one ordinary positive-support frame. Both old spindle-to-flat placements H=.615 and H=.815/dx=.04 are globally excluded by actual normal-tube necessities. New cap/side positions must be re-certified. The exact finite-width ruled band still lacks both actual complete common-g caps; no present construction completes the README.
