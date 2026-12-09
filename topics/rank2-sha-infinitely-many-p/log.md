@@ -425,3 +425,5 @@
 2026-12-09 12:33:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1530。完整首壳在连通theta群的整格中满足 H1/p mod p=48δ[p]^*(g1/ξ1)，ξ1为实际Weil配对给的单位，g1属于固定次数的第二槽空间。无角权整壳在特征零恒零；有限平坦trace的像为(p)，对称theta提升与CM不变量环精确付清分母。原全匹配旧投影的一维性使S=U225⊗V400^(6)，故g1仅为原第一槽p+1阶除阶乘Hermite系数乘同一个非零参考section；七处cutoff与原signed导数的倍率已逐项校准。它没有给第二个独立非零条件，也不把此前全六角平方公式已含的单I_(p+1)判据再报为新结论；无穷研究素数的非消仍待证明。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 12:33:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 12:37:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1529补证：真实higher norm保留的一次二次标与固定纤维的准确对数。对原θ的每个MW纤维和P∈I^d，d=1,2，Sano higher norm精确为θ(A′+Q_i)⊗P mod I^(d+1)。完整旧标的分裂检测位使每个非零graded标仍非零，普通norm杀I的损失因而可由真实higher norm保留。固定有限S与原赋值阵另给每个纤维所有p-adic logs的代数线性独立。Huber–Kings的Kummer extension及torsion splitting明确说明首因子仍为非挠端点，未成为原primitive torsion θ值；准确log非零也没有提供随层数的赋值上界。完整源稿已逐字收录正式证明。
