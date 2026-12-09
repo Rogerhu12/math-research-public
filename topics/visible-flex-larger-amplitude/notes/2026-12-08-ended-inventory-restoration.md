@@ -134,3 +134,16 @@ All1239 role labels and every scientific field remain literal. Only complete sou
 | fixed-fejer-r725-current-complete-runtime-binding.json | 50140 | 15b4f41ba0cf5eb7ed7f0c09a1652ac72b2d4c509510b71b2f73b570deda8653 | 8f2d14a6c1b18c436e47f7ffb52c2d42427728cd | 34297 |
 
 The source-role documents shrink143811B; reader growth2034B and table growth7101B give134676B net before this note. No coefficient, code body, result, condition, budget or command is encoded. For any existing consumer which names one of these whole original documents, first run the ordinary reader and verify the original full identity above, then supply those restored bytes. Preserve every prior restoration stage and the previously documented archive-role dependencies. The table is scripts/reviewed_whole_source_identity_tables.mjs; the reader is scripts/restore_inline_review_identity_columns.mjs.
+
+## Four further reviewed source registries — R1503
+
+Only whole source path/SHA256 pairs are shared; all558 role names and scientific fields remain literal. Twenty-four reviewed whole-file identities extend the unchanged431-row prefix to455. The ordinary reader restores all44 affected old/new family lengths and both hashes in V8, with full original string comparisons wherever retained. Both modules remain below100000B. Native publication checks53 current documents and56 historical stages.
+
+| File in computations/ | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| fixed-fejer-paired-halfwave-curvature-cache-current-runtime-binding.json | 44998 | 7d41040e6c0ab8ac9eb3321935d40d219fe9b1aa24d43b103841569b0bd159b4 | 7b1de7e50f695772403d651da9c4fd7162943faf | 29019 |
+| fixed-fejer-r726-current-complete-runtime-binding.json | 48314 | 29b01687fa7b497071b7d0c6baf22c57a416df8063fec1aa4547710bbb819191 | cd7dd24bd0175d7e8edb6613ef4dcc8902456f64 | 32475 |
+| fixed-fejer-r728-R729-common-slack-current-runtime-binding.json | 43619 | 8e9c8c2e373ff90db6f3c997c0a1b0b446b56a32ce27f8356f1bf65a771ef4fb | b6aa48805148c3298056af5f5aacc1cb43d36865 | 27576 |
+| fixed-fejer-R723-compatible-complete-same-field-phase-mesh-delivery.json | 46088 | 93843cc1a0250cb066e10852cb072fbc4099f65bd0f334f04a6adb101517798d | 69bab843fed03a678a65a107e81255332ebe9644 | 29104 |
+
+Document saving64845B minus reader growth1013B and table growth1748B gives62084B net before this note. No scientific values or code bodies are encoded. A consumer naming a whole original document must receive that document after ordinary restoration and verification of the full identity above; all preceding restoration layers and archive-role dependencies remain intact.
