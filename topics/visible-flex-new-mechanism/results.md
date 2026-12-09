@@ -289,3 +289,5 @@
 - [变短相位区间的共同g硬界及109实物](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。103实盘任意连续圆界钟在1 ppm内只容许小于.000036641弧度的行程。另记真实初装相位与109末物。
 
 - [无穷Morse真cut线的完整有向前缀](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)：48333244819把n7整锥经精确胞/实际germ/全接缝传回，j2/3宽<1.524e−17/4.399e−16；严格排每段projective pole，非有限末端稳定代理。
+
+- [真双模/高度共同校正仍未通过](results/R940-coupled-true-modal-and-height-corrections-retain-a-residual-and-an-expensive-outer-field.md)：48327591992十个真步后独立残差−5.10e−7/3.11e−6、h2.5499664，完整cut高度−1/.8526；下一唯一续该物，真双向内点匹配并核物理导数。
