@@ -1,0 +1,83 @@
+name: Enclose both complete remote positive energies and their 355 signed conormals
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-measured-remote-positive-ports.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199049729
+          name: two-negative-material-loads-48199049729
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/neg
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48204135912
+          name: full-remote-positive-trial-${{ matrix.side }}-48204135912
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/trial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48204135912
+          name: original-outer-means-48204135912
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/means
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48190295890
+          name: seventeen-physical-trace-pairings-48190295890
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ports
+      - name: Verify the complete earlier physical geometry and integrate the saved field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          phys=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$RUNNER_TEMP/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $RUNNER_TEMP/geometry.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/geometry.zip" -d "$RUNNER_TEMP/geometry"
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$phys/r623_verified_cap_synthesis.cpp" -o "$RUNNER_TEMP/fft.so"
+          python "$phys/r623_remote_positive_ports.py" "$RUNNER_TEMP/bank" "$RUNNER_TEMP/trial/remote-positive-trial.npz" "$RUNNER_TEMP/neg/two-negative-material-loads.npz" "$RUNNER_TEMP/ports" "$RUNNER_TEMP/geometry" "$RUNNER_TEMP/means/both-original-cut-means.json" "$RUNNER_TEMP/fft.so" "$RUNNER_TEMP/results"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-direct-positive-ports-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/results
+          retention-days: 7
+          if-no-files-found: error
