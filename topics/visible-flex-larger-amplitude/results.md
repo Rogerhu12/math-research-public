@@ -133,3 +133,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1512 — exact spindle cap and two global closure exclusions
 
 [Complete proof](results/R1512-explicit-spherical-metric-cap-and-global-normal-tube-obstructions.md) and scripts/r1512 retain all original literal sources/returns. The full regular spherical-metric disk has a genuine nonextrinsic angular response. Its H=.615 mirrored placement forces reach<.281 independently of any shoulder metric;raising only to H=.815,dx=.04 makes the prescribed inside/outside .382-normal balls intersect. Neither old placement can satisfy the whole closed-surface reach target. All unresolved component/coarse returns remain. Different placements and later metric-shortcut obstructions are separate inputs. Full task still open.
+
+## R1513 — finite true-q spectrum preserves the original rotation action
+
+[Complete proof](results/R1513-finite-true-angular-spectrum-axis-continuation.md). A C² immersion of ds²+r²dq² with locally uniform finite Cartesian true-q bandwidth that is equivariant on an open ring remains equivariant throughout its connected positive-radius annulus. Complex highest-mode zero-extension and finite-dimensional weak-Codazzi uniqueness handle both r' cases,without radial analyticity or a finite flatness order. Exact inverse-arclength charts with infinite spectrum and all approximate-metric questions remain outside scope. The distinct R622/R1241 statements were read and are explicitly related. Full task open.

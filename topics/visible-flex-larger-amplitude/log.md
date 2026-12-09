@@ -508,3 +508,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 2026-12-09 / Astra-larger-6b811939-20261207 R1511: exact compact opposite-phase SMALL branch has full-E(3) material witness and genuine image change without a side dent; finite20% remains open. Four complete packages retained; source assembler executes no science. d1200 producer explicitly cold-reconstructed, not original bytes. Actual pullb7fda8586682ddd6087e638280b19da6ae06d048 at20:26:36,native48397579307;continue true closed common-g goal.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1512 exact full spindle donor and two whole-closure reach exclusions;five original packages,all coarse UNKNOWNs and exact source-only assembly retained;three README diffs read at57b0b7f52483eac42584c1adfe94d5c67fb9086f;full task OPEN.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1513 full finite true-q axis continuation,complex top-mode/Codazzi proof;R622/R1241 scopes checked;R1512 extraction count clarified;README readsbdb465756df6476be333ad8d63d4a3045ba42d4c;full task OPEN.
