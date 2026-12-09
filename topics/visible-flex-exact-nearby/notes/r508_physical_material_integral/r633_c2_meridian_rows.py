@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from r508_material_scalar import Ball
-from r602_c2_meridian_frames import center_jets, hermite_delta, derivative, power_legendre, stack
+from r602_c2_meridian_frames import center_jets, hermite_delta, derivative, power_legendre
 from r623_material_probe_phase import cards
 from r623_native_reference_material_defects import (
     BANK_SHA, CollarBank, Synthesis, bank_slice, dual_polynomials, gauss, ld, native_coeff, tenor)
@@ -50,7 +50,8 @@ def delta_shapes(z,left,right,pt,at,first,last):
     d=hermite_delta(Ball(z),h,pt,at,first,last)
     q=power_legendre(derivative(d))
     zz=Ball(np.zeros_like(z[0]))
-    c=stack([(-Ball(z[0]) if first else zz),(-Ball(z[1]) if last else zz)]+[f/2 for f in q[1:]]+[zz])
+    entries=[(-Ball(z[0]) if first else zz),(-Ball(z[1]) if last else zz)]+[f/2 for f in q[1:]]+[zz]
+    c=Ball(np.stack([b.c for b in entries]),np.stack([np.broadcast_to(b.r,b.c.shape) for b in entries]))
     if c.c.shape!=z.shape:raise ValueError('incorrect P6 coordinates')
     return c.c,c.r
 
