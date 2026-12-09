@@ -1,5 +1,5 @@
 {
- "entry": "continue_rational_curvature.py",
+ "entry": "complete_true_rational_two_feet.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -829,16 +829,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_restore_selected_true_rational_torus_slabs_and_translate_the_single_shared_weight_into_covariant_focal_control_intervals.py",
    "88c4a7c2d4ee3ac8818f58d7cc82b53dea318f6d"
   ],
-  "continue_rational_curvature.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_close_only_the_pending_full_rational_torus_focal_boxes_with_tighter_true_section_areas_and_their_original_dyadic_addresses.py",
-   "adf1b19da6b41e661f809c02ed07f00a365a43c5"
+  "complete_true_rational_two_feet.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_cover_all_material_pairs_and_times_of_the_actual_208_positive_rational_torus_pieces_in_their_own_co_moving_world_coordinates.py",
+   "fd756e8c52648369e0cf46112cfb13cdd260f8a7"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Refine only the 3584 unresolved rational focal boxes with incident-knot area certificates",
+ "subject": "Check self-intersection and short double normals on every rational material and time pair",
  "additional_previous": [
   [
    16261019652,
@@ -863,10 +863,6 @@
   [
    16263787099,
    "45c75e8b149e71ed0baba55bc3dda99f118d55415513bcb16ce39edcb133621d"
-  ],
-  [
-   16265331159,
-   "bf576342573d164f9bae342cb2660c7afb3ac4cc05c01fbf2ae0029ffd695319"
   ]
  ],
  "restore_members": [
@@ -876,7 +872,6 @@
   "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
   "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json",
   "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
-  "all_true_raw_area_bounds_on_the_208_unbowed_material_rational_pairs.json",
-  "all-pending-rational-focal-boxes.txt"
+  "all_true_raw_area_bounds_on_the_208_unbowed_material_rational_pairs.json"
  ]
 }
