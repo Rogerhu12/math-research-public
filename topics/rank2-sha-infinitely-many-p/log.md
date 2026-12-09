@@ -339,3 +339,5 @@
 2026-12-09 22:51:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：Two fixed split primes at every flag depth and the full global old projection。同两固定aux任意深K0真Gram正交并显式投Π，所有分母固定。深度在p主同余类可任意大，既隔离任意长mixed norm块又使原投影有限jets回深1；marked后再次投影与原unmarked measure区别保留。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:51:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：All sufficiently high characters of the fixed anticyclotomic tower, with the entire finite torsion trace。原q首导及Heegner点在固定Z_t塔每个充分高χ非零，CV真联合约化付全部Hilbert与有限torsion迹，余有限投影以固定Hasse因子排零；同χusual Selmer为点线、Sha主部零。阈值依p,q；同超奇中心另有d_F²t^(2a)/4≥p−1，未付底层χ1。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:51:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：Supersingular divisor generation and full-depth derivatives at every sufficiently large study prime。Ihara–Prasad真实超奇差生成与q²图同色强近似，把同固定塔构造扩至E17和389a1每个充分大p、每个p^j和指定可容q；充分高χ的原q导有精确p^j阶。未将高角非零回传成原曲χ1通常主部有限。完整源稿已逐字收录正式证明。
