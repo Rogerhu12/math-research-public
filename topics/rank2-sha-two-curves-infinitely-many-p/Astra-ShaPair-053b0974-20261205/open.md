@@ -179,3 +179,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 202为199的global Dλ(q)给固定有理函数、固定空间、固定评价点的Hecke范数实现。一般乘法Hecke/Borcherds兼容或复等分布不供应其模q乘法阶不tight；须有该精确complete norm的新算术估计。
+
+
+201提供两真实pure-endpoint序列和共同固定norm分母，各single coefficient价≥h，原坏行的实际minor价≥3h。一个固定t可用素数总权只为t^{o(1)}log(t+1)，未超过新height。须构造这些具体sections的全素数整矩阵与非零minor，或找到另一种实际跨p非消失供给；不能由四section的形式数目删掉旧九块成本。

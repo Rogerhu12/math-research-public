@@ -767,3 +767,8 @@
 ## R57.202：一个固定三标有理函数的两个Hecke乘法范数
 
 [完整证明](results/R57-two-hundred-second-supplement-two-multiplicative-hecke-norms-of-a-fixed-rational-function-on-three-marked-points.md)；[相关Borcherds来源范围](notes/fixed-rational-hecke-norm-and-borcherds-source-scope-20261209.md)。同199真实权，在固定有限旧分量×三点空间上用同R_j和同点(0,∞,1)，完整Hecke norm字面等于原Dλ(q)，不另取幂。先特征零处理三标再还原q处值；原global数的有限支撑限ℓ≡1mod12。R114第二ray给无Euler比的9JBc²=A0²J旧B²。仍未得到这些完整值的乘法阶增长；未冒套CM值定理。
+
+
+## R57.201：两个pure endpoints与原一阶的固定低权读取
+
+[完整证明](results/R57-two-hundred-and-first-supplement-two-pure-endpoints-for-the-original-first-moments.md)。保持195原quartic表示和同ordinary root，由权3的实际ordinary projection读首digit，并以两个相反单轴的固定权t+2 Gaussian序列读全Θ′。两迹计算保全三个Euler和右旧标修正，原两个单轴各有h无条件价；新minor在坏原时有3h，相同共同分母下height≤2tlogt+O(t)。完整实norm、两个不同unitary曲线与Gauss–Manin frame已付；不据此重用旧九块native矩阵的成本。root/global全文独审。仍未证明无穷原研究p的一阶非零。
