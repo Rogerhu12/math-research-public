@@ -29,3 +29,9 @@ Actions run 184（48420156114；job 148718895255）已实际完成五条补证�
 22:27起的GitHub API配额限制已恢复，原生终端在22:35和22:45均于进程启动前报exec-server WebSocket 502。保持原生工作树/workspace/scratch/rank2-sha-root-2132；在终端恢复前按根README使用已授权的小文本API及执行真实partial clone/pull的Actions。私有QUEUE本课题仍为本会话进行中，未改动其他行。
 
 继续登记限流期间冻结的完整稿：R1561的完整惯性角平方负整数值和有限Fourier精度；R1562的固定两辅助素数任意深flag投影；R1560的固定反圆塔全部充分高字符。原未标记范数13壳的精确Actions输出已报非零，待将数学读数和原端点传递分别写全。目标仍未完成：高字符的通常Sha、加标记读数、移位插值值和未投影的非零壳均须真正返回同一固定有理曲线的通常主部；不把这些非零性自行升级。
+
+### R1561补证：The complete inert angular square and its actual negative-integer interpolation values
+
+完整B_p(X,λ)双restricted插值及真实μ_(p+1)平均逐项给N_p(X−d)^2；X=0留下全部负整数值。原坏只杀常项并加各d精度，平均完整germ仍非零；尚需同一物理theta图的回传，不把负移当原端点。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 22:51:01 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17d055aea312d294180a99bb8be1b3bc3a11231f**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -331,3 +331,5 @@
 2026-12-09 22:26:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562。原global Π四维old空间真Gram反演付两split flag投影，其study measure为原measure乘显式两平移多项式；c=−1仅增一阶。投影源在再插双incidence的三shell可非零，有限p^d块有真norm分离与双CM角；aux在深度后选，未将marked读取冒作unmarked原端点。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 22:26:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 22:51:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The complete inert angular square and its actual negative-integer interpolation values。完整B_p(X,λ)双restricted插值及真实μ_(p+1)平均逐项给N_p(X−d)^2；X=0留下全部负整数值。原坏只杀常项并加各d精度，平均完整germ仍非零；尚需同一物理theta图的回传，不把负移当原端点。完整源稿已逐字收录正式证明。
