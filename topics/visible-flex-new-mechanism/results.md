@@ -1,5 +1,6 @@
 # results：最近结论与完整历史索引
 
+- [两张新环面初径的全材料质量配对证](results/R940-both-released-physical-torus-endpoints-have-stricter-initial-diameters-by-matching-their-actual-anchor-masses.md)：十四物步初径在 $(2.6344548359149123,2.634827109431)$；七物步初径在 $(2.6345546110379082,2.634810188634)$。全部2880矩形及十个真实锚直接入界。
 - [整正盘与完整三阶反射条件](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：48218591652对另一完整旋转基球有向证reach≥.85、D₀<7.031216及非刚首弯。48219169950真改整正盘的4/6/8高模，固定g下τ=.018细网末圈m峰7.57415e−6、m₂=−3.56082e−6；τ=.035高模峰.00035243。三阶共振化成全经线一个积分，显式极盘贡献可在真边精确求。新的a=.55、宽1.30固定径规由同一触发d69f28b3分别做整三阶有向价48222694013与五个真极模全trace 48222694080。尚欠连续幅段全阶闭合、该族的全管及同相双宏。
 
 - [两张真实正帽、正极与反向镜腰](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)：显式正盘可过半球，固定g的全帽已知；反推共享J终点J_v=0，完整m_t(s)=0即使横向切向量恒定，全圈共面及六喷可镜倍合。新原生48217341540六控制后τ=.08三宽终m峰仍约.091。直接从真实首弯反选径规的9fdcb3a0已发，后续须同一g闭合全相、付整管及同相宏。另在原大幅变腰支已[同时固定整个正极开盘和两过抛物芯](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)，仍欠一张全环；48216063518实改斜率后全部细网截面正，末log峰2.23760。
