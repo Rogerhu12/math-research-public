@@ -1,0 +1,296 @@
+{
+  "schema": "actual-frozen-core-directed-point-and-finite-weighted-profile-v1",
+  "frozen_position_sha256": "3e8d96dc3007e2d62d22ef9b7bdf3409668c31f6aea6c960c9c75e8211491d80",
+  "directed_point_run": {
+    "run": 48217127860,
+    "job": 148007706615,
+    "receipt": {
+      "run": "48217127860",
+      "trigger": "0b4059df337d193a6bbf8857f84ccc5b35b72a8e",
+      "attempt": "1",
+      "source_blob": "6c2cbc7da9b972ef6406bcf1610108c06e3e87b0",
+      "config_sha256": "b514d67bdd23b7bb221ef31c36e6825598c0259e03ab77b38a6a323e18959be0",
+      "status": "completed",
+      "outer_wall_ns_including_import": 2480165762
+    },
+    "artifact": {
+      "id": 16243518004,
+      "name": "actual-independent-phase-core-point-48217127860-1",
+      "size_in_bytes": 5822,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16243518004",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16243518004/zip",
+      "expired": false,
+      "created_at": "2026-12-09T02:58:01Z",
+      "expires_at": "2027-01-08T02:58:00Z",
+      "updated_at": "2026-12-09T02:58:01Z",
+      "digest": "sha256:c47d4dc5341f8f543ae7bb9cded8d9a2694177f694babba7c3d4fed671e9def5",
+      "workflow_run": {
+        "id": 48217127860,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "0b4059df337d193a6bbf8857f84ccc5b35b72a8e"
+      }
+    },
+    "point": {
+      "status": "enclosed",
+      "exact_material_address": {
+        "depth_cell": 79,
+        "depth_fraction": [
+          7,
+          8
+        ],
+        "angular_turn_fraction": [
+          27165,
+          65536
+        ]
+      },
+      "depth": {
+        "lower": 0.019968749999999997,
+        "upper": 0.019968750000000004,
+        "arb": "0.0199687500000000003885780586188047891482710838317871093750"
+      },
+      "precision_bits": 192,
+      "natural_coordinate_cross_form": {
+        "r": {
+          "lower": 299.66262126289666,
+          "upper": 299.662621262897,
+          "arb": "[299.662621262897 +/- 2.66e-13]"
+        },
+        "s": {
+          "lower": 285.4376371593192,
+          "upper": 285.43763715931954,
+          "arb": "[285.437637159319 +/- 4.86e-13]"
+        },
+        "k": {
+          "lower": 0.003418217598114223,
+          "upper": 0.0034182175981142264,
+          "arb": "[0.00341821759811422 +/- 5.84e-18]"
+        },
+        "m": {
+          "lower": 0.00005825773902427534,
+          "upper": 0.0000582577390242754,
+          "arb": "[5.82577390242754e-5 +/- 5.91e-20]"
+        },
+        "n": {
+          "lower": -0.0016788340512639355,
+          "upper": -0.0016788340512639338,
+          "arb": "[-0.00167883405126393 +/- 5.31e-18]"
+        },
+        "residual_r": {
+          "lower": 1.9855584157951074,
+          "upper": 1.9855584166344202,
+          "arb": "[1.985558416 +/- 6.35e-10]"
+        },
+        "residual_s": {
+          "lower": -1.985558416403224,
+          "upper": -1.9855584155176509,
+          "arb": "[-1.985558416 +/- 4.83e-10]"
+        },
+        "residual_r_divided_by_initial_weight": {
+          "lower": 0.000022061845566291574,
+          "upper": 0.000022061845575617325,
+          "arb": "[2.206184557e-5 +/- 5.62e-15]"
+        },
+        "residual_s_divided_by_initial_weight": {
+          "lower": 0.000022061845563208713,
+          "upper": 0.000022061845573048468,
+          "arb": "[2.206184557e-5 +/- 6.80e-15]"
+        },
+        "frame_residual": {
+          "lower": 7.592418550645197e-9,
+          "upper": 7.592418555628946e-9,
+          "arb": "[7.59241855e-9 +/- 5.63e-18]"
+        },
+        "first_x_residual": {
+          "lower": 2.518078165433172e-16,
+          "upper": 1.2007612092053246e-15,
+          "arb": "[+/- 1.21e-15]"
+        },
+        "position_z_residual": {
+          "lower": -3.9843759599331455e-25,
+          "upper": 5.125192062783708e-16,
+          "arb": "[+/- 5.13e-16]"
+        },
+        "second_xx_residual": {
+          "lower": 2.279894879886778e-12,
+          "upper": 2.2798950202005474e-12,
+          "arb": "[2.279895e-12 +/- 1.21e-19]"
+        },
+        "second_xz_residual": {
+          "lower": 5.211596237906376e-13,
+          "upper": 5.211596260427146e-13,
+          "arb": "[5.2115962e-13 +/- 6.05e-21]"
+        },
+        "second_zz_residual": {
+          "lower": 5.368650642433119e-9,
+          "upper": 5.368650644465355e-9,
+          "arb": "[5.36865064e-9 +/- 4.47e-18]"
+        },
+        "initial_weight": {
+          "lower": 89999.65165329832,
+          "upper": 89999.65165329841,
+          "arb": "[89999.6516532984 +/- 6.51e-11]"
+        }
+      },
+      "old_scaled_proxy_coefficients": {
+        "r": {
+          "lower": 299.6626212615396,
+          "upper": 299.6626212615399,
+          "arb": "[299.662621261540 +/- 3.49e-13]"
+        },
+        "s": {
+          "lower": 285.4376371606763,
+          "upper": 285.4376371606766,
+          "arb": "[285.437637160676 +/- 5.70e-13]"
+        },
+        "k": {
+          "lower": 0.003418217598114223,
+          "upper": 0.0034182175981142264,
+          "arb": "[0.00341821759811422 +/- 5.84e-18]"
+        },
+        "m": {
+          "lower": 0.000058257739013159595,
+          "upper": 0.000058257739013159656,
+          "arb": "[5.82577390131596e-5 +/- 4.85e-20]"
+        },
+        "n": {
+          "lower": -0.0016788340512643143,
+          "upper": -0.0016788340512643126,
+          "arb": "[-0.00167883405126431 +/- 4.21e-18]"
+        },
+        "residual_r": {
+          "lower": 1.9855568729119362,
+          "upper": 1.985556873751249,
+          "arb": "[1.985556873 +/- 7.52e-10]"
+        },
+        "residual_s": {
+          "lower": -1.9855581369611228,
+          "upper": -1.9855581360755497,
+          "arb": "[-1.985558137 +/- 9.25e-10]"
+        },
+        "residual_r_divided_by_initial_weight": {
+          "lower": 0.000022061828423078872,
+          "upper": 0.000022061828432404623,
+          "arb": "[2.206182843e-5 +/- 6.93e-15]"
+        },
+        "residual_s_divided_by_initial_weight": {
+          "lower": 0.00002206184245828446,
+          "upper": 0.000022061842468124215,
+          "arb": "[2.206184246e-5 +/- 8.13e-15]"
+        },
+        "frame_residual": {
+          "lower": 7.592419086504154e-9,
+          "upper": 7.592419091487902e-9,
+          "arb": "[7.59241909e-9 +/- 3.50e-18]"
+        },
+        "first_x_residual": {
+          "lower": 2.518078165433172e-16,
+          "upper": 1.2007612092053246e-15,
+          "arb": "[+/- 1.21e-15]"
+        },
+        "position_z_residual": {
+          "lower": -3.9843759599331455e-25,
+          "upper": 5.125192062783708e-16,
+          "arb": "[+/- 5.13e-16]"
+        },
+        "second_xx_residual": {
+          "lower": 2.279894879886778e-12,
+          "upper": 2.2798950202005474e-12,
+          "arb": "[2.279895e-12 +/- 1.21e-19]"
+        },
+        "second_xz_residual": {
+          "lower": 5.212781533109296e-13,
+          "upper": 5.212781556245751e-13,
+          "arb": "[5.2127815e-13 +/- 5.63e-21]"
+        },
+        "second_zz_residual": {
+          "lower": 5.368651021331114e-9,
+          "upper": 5.368651023363349e-9,
+          "arb": "[5.36865102e-9 +/- 3.37e-18]"
+        },
+        "initial_weight": {
+          "lower": 89999.65165329832,
+          "upper": 89999.65165329841,
+          "arb": "[89999.6516532984 +/- 6.51e-11]"
+        }
+      },
+      "natural_residual_s_absolute_lower": 1.9855584155176509,
+      "old_scaled_proxy_residual_s_absolute_lower": 1.9855581360755497,
+      "all_actual_Fourier_modes_and_binary_coefficients_used": true,
+      "true_waist_primitive_and_third_jet_remainders_used": true,
+      "exact_quartic_lambda_is_three_over_twenty_five": true,
+      "directed_outward_float_endpoints": true,
+      "this_is_one_exact_material_point_not_a_full_cell_certificate": true
+    },
+    "point_sha256": "5ca224da7e3bfae29c32fe17a488b361488c00839cb25b864500d8eb714db768"
+  },
+  "finite_profile_run": {
+    "run": 48216824178,
+    "job": 148006669384,
+    "receipt": {
+      "run": "48216824178",
+      "trigger": "f24b15d56c95e41ee34fd456b1d3ab2c0846fad5",
+      "attempt": "1",
+      "source_blob": "bca3b5b245cb03c55d5da0ef8ae14281b9fadd85",
+      "config_sha256": "3653f91c66f59fa13a8023b8fa9b5d816bd29224ef0110555f64dda4dd73eeaf",
+      "status": "completed",
+      "outer_wall_ns_including_import": 10277321216
+    },
+    "artifact": {
+      "id": 16243492627,
+      "bytes": 10056,
+      "sha256": "86c97cf7cd78d3c33ca44dc38feebef6c78b68deef1bd340181295950a52bfac"
+    },
+    "result": {
+      "actual_material_evaluations": 7864320,
+      "natural_coordinate_cross_form_used": true,
+      "minimum_finite_reciprocal": 0.9582124616687236,
+      "maximum_finite_reciprocal": 300.00104016777505,
+      "finite_raw_residual_peak": 1.9855584157908797,
+      "finite_residual_divided_by_initial_weight_peak": 0.00010280614375332235,
+      "finite_B": 41768.92651739377,
+      "trial_reciprocal_envelope": 304,
+      "final_prototype_weighted_error": 5.618432378180315e-7,
+      "minimum_prototype_denominator": 0.9582119661823905,
+      "prototype_applicable_at_every_sampled_depth": true,
+      "first_prototype_failure": null,
+      "finite_prototype_physical_bounds": {
+        "position": 9.028278227359483e-12,
+        "first_x": 4.82275650201434e-9,
+        "first_z": 4.822755573032309e-9,
+        "second_xx": 0.00001528159988491115,
+        "second_xz": 0.0000015302948337511634,
+        "second_zz": 5.889125427574726e-7,
+        "relative_Gram_transfer": 1.3640814037772921e-8
+      },
+      "all_profile_sha256": "e559e8b9236ed22f43447cb37da230660be99200346e9bbd47583c9bd1dd2a3c",
+      "finite_samples_are_not_continuous_residual_envelopes": true,
+      "discrete_reachable_weights_are_not_continuous_interval_maxima": true,
+      "no_certified_true_GC_distance_or_completion_claimed": true,
+      "wall_seconds": 7.77411159799999
+    }
+  },
+  "preserved_failures": [
+    {
+      "run": 48215755213,
+      "job": 148003005440,
+      "conclusion": "failure",
+      "artifact_id": 16243182176,
+      "reason": "Unresolved immersion from exponentially wrapping real-component interval phase rotation; no point certificate or finite profile."
+    },
+    {
+      "run": 48216824178,
+      "point_status": "unresolved",
+      "overall_status": "finite_profile_completed_with_unresolved_directed_point",
+      "reason": "The diagnostic preserved the unresolved jets and uniquely completed the new finite weighted calculation."
+    }
+  ],
+  "repair": "Every Fourier mode uses an independent Arb enclosure of its exact rational multiple of 2*pi. All binary position coefficients, exact depth nodes, actual true-waist primitive and third-jet remainders are unchanged. The finite table and PDE were not repeated.",
+  "limitations": [
+    "One exact material point has directed enclosures; it is not a full-cell certificate.",
+    "The nonzero residual rules out treating this particular frozen approximate position and its induced approximate coefficients as an exact GC solution.",
+    "Finite weighted profiles and discrete reachable maxima are not certified continuous envelopes.",
+    "No actual true-GC distance, closed all-time reach, common full-surface one-ppm metric, frozen machine-level refinement or complete visible-flex result is claimed."
+  ]
+}
