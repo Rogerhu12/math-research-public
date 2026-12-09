@@ -40,12 +40,12 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期和真实�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source61 run48244196802/job148098512376真实partial clone/pull两库成功，root 2026-12-09 06:34:09 UTC全文读，clean，三规则不变。[完整收据与Taylor定理范围](notes/source-sync61-and-the-actual-cm-taylor-congruences-20261209.md)。下次actual pull截止07:31:14/07:33:48 UTC；source62拟07:12前请求。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source61 run48244196802/job148098512376真实partial clone/pull两库成功，root 2026-12-09 06:34:09 UTC全文读，clean，三规则不变。[完整收据与Taylor定理范围](notes/source-sync61-and-the-actual-cm-taylor-congruences-20261209.md)。下次actual pull截止07:31:14/07:33:48 UTC；source62已于2026-12-09 07:10:16 UTC请求；实际完成另记。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
 06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近06:27:35 UTC重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
 
 175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 4ed0c161980c30bdb231b9354a18e43a1ffdec1a
-- api_fallback_checked_utc: 2026-12-09 07:04:46 UTC
+- api_fallback_checked_commit: 519ff62f14ac683d3edc2eb49822e5a2b1b0d2b2
+- api_fallback_checked_utc: 2026-12-09 07:10:17 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
