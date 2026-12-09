@@ -75,12 +75,50 @@ def make_step(d,v,b,g,x,q,h):
     if not sol.success:return None,sol.message
     z=sol.x;return (z[:k],z[k:k+nc],z[k+nc:-2],z[-2:].tolist()),sol.message
 
+def repair_parent(w,x,sh,q,h,reg,q0,q1,shear):
+    truth=current.short.Geometry(w,sh,301);first=truth.values(x);su=first["worst_focal_s_u"]
+    uu=float(np.arctan2(abs(np.sin(su[1])),abs(np.cos(su[1]))))
+    bank=latest.Bank(w,x)
+    # Include the two material axes and nearby rays at the current quintic polar-gate radii.
+    # The final 301-angle price identified an extremum missed by the old uniform interstitial cloud.
+    rad=np.unique(np.r_[np.linspace(.070,.32,141),np.linspace(.004,.07,25),1.-su[0]/w.S])
+    edge=np.unique(np.r_[np.linspace(0,.052,14),np.pi/2-np.linspace(0,.052,14),uu,np.linspace(0,np.pi/2,81)])
+    rr,ang=np.meshgrid(rad,edge,indexing="ij");bank.add(w,x,w.S*(1-rr.ravel()),ang.ravel())
+    ss,us,ks=bank.top(120);ss,us,ks=latest.refine(w,x,np.r_[su[0],ss],np.r_[uu,us],14);bank.add(w,x,ss,us)
+    centers=latest.centerlist(w,x,ss,us,ks);near=latest.World(w,centers);X=np.r_[x,np.zeros(len(centers))]
+    ge=current.short.Geometry(near,sh,241);current.local.append_stations(ge,ss,us);current.local.append_stations(ge,np.array([su[0]]),np.array([uu]))
+    acts=[];held=current.Evaluator(near,h[0],reg,q0,q1,shear,82,140,False);base_metric=held.evaluate(X,q,h[1])["log_peak"]
+    initial_peak=max(first["focal"],float(max(ks)),float(max(latest.pointscore(bank.F))))
+    for it in range(7):
+        g0=ge.values(X);v=latest.pointscore(bank.F);p0=max(float(max(v)),g0["focal"])
+        if p0<.9955:break
+        rows,b=current.parent.repair.repair_rows(ge,X,.9895);n=len(X)
+        lim=np.r_[np.full(w.base.n,.00025),np.full(w.prior.n-w.base.n,.0009),np.full(w.n-w.prior.n,.0025),np.full(n-w.n,.22)]
+        sol=linprog(np.r_[np.zeros(n),1],A_ub=np.c_[rows,-np.ones(len(rows))],b_ub=b,bounds=list(zip(-lim,lim))+[(0,None)],method="highs")
+        if not sol.success:acts.append(dict(ok=False,status=sol.message));break
+        A=np.vstack((np.c_[rows,np.zeros(len(rows))],np.c_[np.eye(n),-lim],np.c_[-np.eye(n),-lim]))
+        trust=linprog(np.r_[np.zeros(n),1.],A_ub=A,b_ub=np.r_[b+sol.x[-1]+2.e-5,np.zeros(2*n)],bounds=list(zip(-lim,lim))+[(0,1.00001)],method="highs")
+        dx=(trust if trust.success else sol).x[:-1];Y=bank.delta(near,dx);ok=False;trials=[]
+        for j in range(12):
+            a=2.**-j;xx=X+a*dx;y=bank.F+a*Y;fs=latest.pointscore(y);pk=float(max(fs))
+            if pk>=p0-1.e-5:continue
+            ix=latest.feet(bank.s,bank.u,fs,65);s,u,k=latest.refine(near,xx,bank.s[ix],bank.u[ix],10);current.local.append_stations(ge,s,u)
+            z=ge.values(xx);z["balls"]=ge.balls();met=held.evaluate(xx,q,h[1])["log_peak"];score=max(pk,float(max(k)),z["focal"])
+            ok=score<p0-1.e-5 and z["centered_diameter"]<10.0996 and max(z["balls"])<1 and met<base_metric+.011
+            trials.append(dict(a=a,peak=score,metric=met,geo=z,ok=bool(ok)))
+            if ok:X=xx;bank.F=y;bank.add(near,X,s,u);break
+        acts.append(dict(i=it,ok=bool(ok),trials=trials));print("ACTUAL FORTY EIGHTH CURVATURE RECOVERY",json.dumps(acts[-1]),flush=True)
+        if not ok:break
+    return near,X,bank,ge,centers,dict(initial_true_focal=initial_peak,reported_independent_foot=su,probe_registration_radius=1.-su[0]/w.S,
+      actual_final_focal=max(ge.values(X)["focal"],float(max(latest.pointscore(bank.F)))),steps=acts)
+
 def main():
     t=time.perf_counter();w,sh,H,x,q0,q1,q,h,reg,data=restore();shear=parent.Shears()
+    original=w;w,x,bank,g,new_centers,rep=repair_parent(w,x,sh,q,(H,h),reg,q0,q1,shear)
     d=current.Evaluator(w,H,reg,q0,q1,shear,53,100,True);v=current.Evaluator(w,H,reg,q0,q1,shear,85,148,False)
     b=BoundaryEnergy(w,H.rad,42,80,6);held=BoundaryEnergy(w,H.rad,58,116,6)
     initial=v.evaluate(x,q,h);initialb=held.eval(x)
-    g=current.short.Geometry(w,sh,249);bank=latest.Bank(w,x);ss,uu,k=bank.top(85);ss,uu,k=latest.refine(w,x,ss,uu,9);current.local.append_stations(g,ss,uu)
+    ss,uu,k=bank.top(85);ss,uu,k=latest.refine(w,x,ss,uu,12);current.local.append_stations(g,ss,uu)
     bm,be,J=b.eval(x,True);rng=np.random.default_rng(9883);dx=rng.normal(size=w.n);dx/=np.linalg.norm(dx)
     ep=1.e-6;vp=np.log(b.eval(x+ep*dx)["relative_eigenvalues"]);vm=np.log(b.eval(x-ep*dx)["relative_eigenvalues"])
     gap=np.min(np.abs(be[:,None]-be[None,:])+np.eye(len(be))*20,axis=1);ids=gap>3e-6
@@ -88,7 +126,7 @@ def main():
     if fd>2e-5:raise ArithmeticError(("complete generalized boundary energy variation",fd))
     print("ACTUAL NEW QUINTIC POSITIONS FIXED RIM BOUNDARY ENERGY LOAD",initial,initialb,fd,flush=True)
     history=[]
-    for i in range(8):
+    for i in range(8 if rep["actual_final_focal"]<.9997 else 0):
         dm=d.evaluate(x,q,h);vv=v.evaluate(x,q,h);bt=b.eval(x);bh=held.eval(x)
         dr,msg=make_step(d,v,b,g,x,q,h)
         if dr is None:history.append(dict(ok=False,status=msg));break
@@ -115,9 +153,9 @@ def main():
     final=current.Evaluator(w,H,reg,q0,q1,shear,139,232,False).evaluate(x,q,h)
     both=BoundaryEnergy(w,H.rad,81,156,8).eval(x);g=current.short.Geometry(w,sh,305);ss,uu,k=bank.top(90);ss,uu,k=latest.refine(w,x,ss,uu,12);current.local.append_stations(g,ss,uu)
     geom=g.values(x);geom["balls"]=g.balls()
-    report=dict(parent=48346064075,initial=initial,initial_boundary=initialb,final=final,boundary_eight_modes=both,geometry=geom,
+    report=dict(parent=48346064075,physical_repair=rep,initial=initial,initial_boundary=initialb,final=final,boundary_eight_modes=both,geometry=geom,
       actual_focal_search=float(max(k)),det_second_pair_lower=shear.directed_lower(q),derivative_fd=fd,curvature=H.curvature(h)[0],history=history,seconds=time.perf_counter()-t)
-    data.update(world=x[:w.prior.n],quintic_world=x[w.prior.n:],second_pair_disk_shears=q,target=h)
+    data.update(world=x[:original.prior.n],quintic_world=x[original.prior.n:original.n],latest_curvature_centers=new_centers,latest_curvature_coefficients=x[original.n:],second_pair_disk_shears=q,target=h)
     np.savez_compressed(OUT+".npz",**data);Path(OUT+".json").write_text(json.dumps(report,separators=(",",":"),allow_nan=False))
     print("REAL FIXED RIM BOUNDARY ENERGY AND POSITIVE FULL TENSOR CAP",json.dumps(report,separators=(",",":"),allow_nan=False),flush=True)
 if __name__=="__main__":main()
