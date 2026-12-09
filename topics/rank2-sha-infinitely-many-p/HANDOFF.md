@@ -37,3 +37,9 @@ R1473、R1474、R1475、R1476、R1477 的全文、四方复核与 Actions 完整
 已完整核准并排队：指数一的积分值格及真 Hecke 递推源 f16aa7380c4d558dff3745b595d7a671b2e55d9c（15121B）；固定 E1296 一阶角矩非零和五进无界频率源稿（22143B）。全旧 split 射线的坐标对换又严格去掉 R1477 端点的安全坐标限制，并给完整辅助素幂塔，另稿正审。未提交的“全旧射线上非零私素塔”推测已撤回：精确对换证明该射线的所有原 V_N 赋值皆零，R1442 私素须在别的旧射线。所有这些结论均未证明跨研究素的原 C_H,p 非零。
 
 [两额外候选的非挠点](notes/2026-12-09-nontorsion-points-on-two-additional-hamilton-reference-candidates.md) 已推 5c519cb4d30d585a6f8bf766440bad1897b14de6 并全文核对：E80、E2000 各有显式非挠有理点，故不能把 (1125,80)、(45,2000) 用作两中心值非零的参照。继续实际两点 Kummer 与联合 2/3/5 标记变换；不以非原分支的非零角矩代替题目结论。
+
+### R1478：无需取幂的原Hamilton分子与两种真Hecke递推
+
+实际值格在Z上张量精确保留帽根单位，D_m=H_m/H_(m−2)无torsion损失。真球递推末系数p，杀完整残余用末系数1的Q，其unit-root响应(1−p)/α²仍非零。所有偶惯深V_n本身≡1模p，左μ6轨给每个原G_n精确primitive A/Ā，故直接c=gcd虚部系数、trace content3c²，不再取六次或随n增大的幂。rad(n)^8及原odd mask给全n与pure塔等价的两原导数零测试和同参absolute Frobenius式，原几何次数O(n^(1+ε))；还须横向content/非零输入。[完整证明](results/R1478-the-unpowered-hamilton-numerator-and-the-two-hecke-recurrences.md)。
+
+实际同步：2026-12-09 03:45:14 UTC，Actions run 48223229927 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e65991393b1d7677815dd29e1d9f5093dbc8e7a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。

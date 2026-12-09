@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1478（无需取幂的原Hamilton分子与两种真Hecke递推）**。实际值格在Z上张量精确保留帽根单位，D_m=H_m/H_(m−2)无torsion损失。真球递推末系数p，杀完整残余用末系数1的Q，其unit-root响应(1−p)/α²仍非零。所有偶惯深V_n本身≡1模p，左μ6轨给每个原G_n精确primitive A/Ā，故直接c=gcd虚部系数、trace content3c²，不再取六次或随n增大的幂。rad(n)^8及原odd mask给全n与pure塔等价的两原导数零测试和同参absolute Frobenius式，原几何次数O(n^(1+ε))；还须横向content/非零输入。[完整证明](results/R1478-the-unpowered-hamilton-numerator-and-the-two-hecke-recurrences.md)。
+
 - **R1477（混合Hamilton壳的两个真端点与同一个环类）**。全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。[完整证明](results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md)。
 
 - **R1476（原本原系数格与其环类的精确阶）**。primitive系数的两行Smith因子为(1,Δ)，局部unit pivot给M=x(Z_p+p^rO)，幂content精确为min(v((x/xbar)^e−1),r+v(e))，同阶因非恒首约化不能抵消。原左μ6全轨给真F=A/Abar且A=B^6。惯壳系数格I_n=M(A)+nO是proper可逆O_n理想，其环类是同V_n的各局部norm-one值模全局diagonal μ3；pure n=p^(2m)的平方类阶恰p^max(0,m−v(A_p))，非零原导数等价于这些阶无界。普通CM除点field读取是linear，尚须原affine MW方向的额外关系。[完整证明](results/R1476-the-primitive-coefficient-lattice-and-the-order-of-its-native-ring-class.md)。
