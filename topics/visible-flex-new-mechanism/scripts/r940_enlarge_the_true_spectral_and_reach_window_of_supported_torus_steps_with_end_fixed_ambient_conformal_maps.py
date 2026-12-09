@@ -49,8 +49,8 @@ class Station:
         st=Stage(W,None,raw,raw,G,np.zeros((*TARGET,3)),r,fun)
         self.x=W[:,0]/self.s;self.n=st.N
         self.k=np.column_stack((st.k,st.edge))
-        if t==0.:self.audit(W/self.s,st)
         self.rn=np.einsum('ij,ij->i',self.n,self.x)
+        if t==0.:self.audit(W/self.s,st)
         if abs(self.r*np.max(abs(self.k))-max(st.price[2:]))>2.e-8:
             raise ArithmeticError('wrong signed curvature or chord convention')
 
