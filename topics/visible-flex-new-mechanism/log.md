@@ -356,3 +356,5 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 ## 2026-12-09 05:30 UTC：单相真肩与整帽的两个端荷
 
 [单相整圈接帽](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)可直接借R300真座装片，免裸族逐阶全时闭合；全新物仍须连续管及同相双宏。48234780033两缩放帽各12步，64角末圈k差>.72，普通.9接缝Gram>7，128角未成；改短帽及双边配点。 两向刚性传播与同一C²高斯接缝已经给出全圈误差界。另一三转点经线补记七阶数值实价，保持与两个分离作用的有向母分账。
+
+2026-12-09，D。48233281320实收840真物控＋37共密度的4步；第二独立54时、7172点/相全Gram从.412414至.413560、焦1.00039370、双号球.99899685。归档[同一物实测](results/R940-four-broad-physical-and-density-steps-change-the-registered-torus-but-a-second-independent-bank-finds-an-unresolved-focal-contact.md)，另证[全时真物相似＋共同尺度精确消元](results/R940-the-exact-time-dependent-similarity-and-common-metric-scale-on-a-registered-closed-movie-are-determined-by-four-scalar-inequalities.md)，含真两足率连续性和同相位末运动窗。新漏焦/尺度两个不同物输入各唯一693d2dd3/c0e74638。
