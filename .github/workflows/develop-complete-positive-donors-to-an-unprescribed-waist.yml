@@ -1,0 +1,32 @@
+name: Develop exact positive disks outward to a free reflection waist
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/develop-the-complete-isometric-positive-disks-to-a-free-reflection-waist-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  actual_developments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_complete_superhemispherical_isometric_disks_outward_to_a_free_reflection_waist.py
+            /topics/visible-flex-new-mechanism/computations/develop-the-complete-isometric-positive-disks-to-a-free-reflection-waist-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: numpy scipy
+      - name: Price the whole isometric disks and continue their true three-dimensional Cauchy data
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_complete_superhemispherical_isometric_disks_outward_to_a_free_reflection_waist.py' 'topics/visible-flex-new-mechanism/computations/develop-the-complete-isometric-positive-disks-to-a-free-reflection-waist-20261209/request.json' outward-positive-disks
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-positive-disks-and-free-reflection-boundaries
+          path: outward-positive-disks/
