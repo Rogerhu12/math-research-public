@@ -1,7 +1,7 @@
 """Minimize the complete-disk Killing stream residual with a clamped boundary trace and differentiate its true position jets."""
 import numpy as np
 from scipy.interpolate import BSpline
-from scipy.linalg import cho_factor,cho_solve
+from scipy.linalg import lstsq
 
 def flat_jets(jets,r,S):
     # jets may carry an extra trailing world direction; divide the radial/angular tensor by r only on the open quadrature grid.
@@ -37,8 +37,8 @@ def potential(jets,r,th,w,S,rim,knots,modes):
         e=np.stack(((A[:,0,0]-A[:,1,1])/np.sqrt(2),np.sqrt(2)*A[:,0,1]),axis=1)
         coef.append((e*np.sqrt(mu[ids])[:,None,None]).reshape(-1,free+1));d0.append(f[:,:2]);h0.append(H);B0.append(f[:,2:])
     R=np.concatenate(coef);q=R[:,0];D=R[:,1:];sc=1/np.maximum(np.sqrt(np.sum(D*D,axis=0)),1e-15);A=D*sc
-    # The fixed diagonal only regularizes the solution of its consistent normal equations. Evaluate the unregularized energy below.
-    M=A.T@A;c=-sc*cho_solve(cho_factor(M+1e-13*np.eye(len(sc))),A.T@q)
+    # The envelope derivative uses the unregularized least-squares solution. Keep its actual numerical rank.
+    vfree,_,rank,singular=lstsq(A,-q,cond=None,lapack_driver="gelsd");c=sc*vfree
     z=np.r_[1.,c];df=np.concatenate(d0)@z;H=sympack(np.concatenate(h0)@z);Hflat=np.concatenate(B0)@z
     W=I@H;tr=np.trace(W,axis1=1,axis2=2);e=np.trace(W@W,axis1=1,axis2=2)-.5*tr*tr
     # Recompute pointwise by the square to avoid cancellation near an exact axisymmetric solution.
@@ -52,7 +52,7 @@ def potential(jets,r,th,w,S,rim,knots,modes):
     load2=-2*mu[:,None,None]*pp[:,:,None]*g[:,None,:]
     E=float(mu@e);res=q+D@c
     out=dict(energy=E,normalized=E/(S*rim)**2,area=float(mu.sum()),max_pointwise=float(e.max()),
-             basis=len(c),unregularized_normal_residual=float(np.linalg.norm(A.T@res)),positive_minimum_area=float(J.min()))
+             basis=len(c),rank=int(rank),smallest_scaled_singular=float(singular[-1]),unregularized_normal_residual=float(np.linalg.norm(A.T@res)),positive_minimum_area=float(J.min()))
     return out,c,load1,load2
 def quadrature(nr,nt):
     from numpy.polynomial.legendre import leggauss
