@@ -4,6 +4,7 @@ from fractions import Fraction
 from pathlib import Path
 import json
 import numpy as np
+import r940_search_both_rigid_parities_for_material_macro_slack_on_the_actual_returned_world_positions as dual_macro
 import r940_change_the_actual_two_time_physical_gram_rays_while_fixing_both_landmark_positions_and_releasing_their_tangent_jets as marked
 
 radius=marked.radius;finite=marked.finite;base=marked.base;critical=marked.critical;joint=marked.joint
@@ -102,7 +103,7 @@ def main():
     reserve=min(.006,max(.00065,2*miss+.0004))
     evolve=stage_with_reserve(1-reserve)
     result=dict(complete=False,accepted=0,initial=measured,history=[],
-        parent_rational_pair=certified_two_time_ray(w,h,z,t),
+        parent_rational_pair=certified_two_time_ray(w,h,z,t),parent_many_mark_table=dual_macro.price(w,z,ep),
         new_real_knots=knots.tolist(),insertions=choice,working_reserve=reserve,
         true_phases=len(t),true_materials=len(z),
         physical_requirement="all actual rolling ratios <= 1 at r=D_upper/10",
@@ -122,6 +123,7 @@ def main():
         layers["stage_"+str(j)+"_real_knot_times"]=knots.copy()
         result["history"][-1]["selected"]=rec;result["accepted"]+=1;save()
     result.update(complete=True,final=base.stats(lr,fc,o,x),endpoint_certificate=ep);save()
+    result["returned_many_mark_table"]=dual_macro.price(w,z,ep)
     result["returned_rational_pair"]=certified_two_time_ray(w,h,z,t)
     gap,lo,hi,_,_=marked.pair_rays(w,h,z);k=int(gap.argmax())
     result["independent_post_pair_price"]=dict(material=k,phase=[float(t[lo[k]]),float(t[hi[k]])],log_floor=float(gap[k]),

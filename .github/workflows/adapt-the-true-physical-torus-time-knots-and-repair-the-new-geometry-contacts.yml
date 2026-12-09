@@ -20,6 +20,9 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_search_both_rigid_parities_for_material_macro_slack_on_the_actual_returned_world_positions.py
+            /topics/visible-flex-new-mechanism/scripts/torsion_helix_native_closed_phase_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r935_displacement_for_two_cartesian_endpoint_arrays_and_the_davenport_pencils.py
             /topics/visible-flex-new-mechanism/scripts/r940_use_new_off_grid_contacts_to_change_the_true_physical_time_knots_and_buy_a_measured_geometry_margin.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_time_physical_gram_rays_while_fixing_both_landmark_positions_and_releasing_their_tangent_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_to_every_focal_and_rolling_row_and_release_the_two_principal_tangent_stretches.py
