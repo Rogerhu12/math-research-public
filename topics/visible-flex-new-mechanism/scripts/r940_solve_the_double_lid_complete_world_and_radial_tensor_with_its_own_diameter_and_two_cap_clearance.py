@@ -2,6 +2,7 @@
 import hashlib
 import json
 import sys
+import time
 from pathlib import Path
 import numpy as np
 from scipy.interpolate import BSpline
@@ -255,17 +256,25 @@ def main():
         if hashlib.sha256(f.read_bytes()).hexdigest()!=cfg[k]:raise ValueError(k)
     ref=core.FrozenProfile(refp,cfg['reference_parameters']);raw=np.load(wp);saved=np.load(chartp)
     chart=(Layer(len(saved['knot'])-7,int(saved['modes'])),saved['layers'])
-    base=raw['base_coefficients'];pose=raw['pose'].copy();co=raw['coefficients'].copy()
+    enriched='base_coefficients' in raw
+    base=raw['base_coefficients'] if enriched else raw['coefficients']
+    pose=raw['pose'].copy()
+    co=raw['coefficients'].copy() if enriched else None
     if len(pose)==4:pose=np.r_[pose,0.]
     def state(grids):
-        samples=[ref.bank(*g) for g in grids];r,t=(np.concatenate(a) for a in zip(*samples))
+        samples=[ref.bank(*g) for g in grids]
+        samples.append((np.array([182/256,23/64,39/64,39/64]),np.array([np.pi,np.pi,6*np.pi/32,54*np.pi/32])))
+        r,t=(np.concatenate(a) for a in zip(*samples))
         return Caps(ref,r,t,cfg,base,chart)
     w=state([(134,152,.671),(148,168,.757),(198,216,.287)])
+    if co is None:co=np.zeros(len(w.soft))
     t=raw['tensor_coefficients'].copy() if 'tensor_coefficients' in raw else np.zeros((w.k.shape[1],3))
     j=w.evaluate(pose,co);dirs=directions(cfg['cube']);side=fixedside(216)
-    m,v,last=measure(w,j,pose,t,dirs,side,cfg);history=[];keep=[set() for _ in range(4)]
+    m,v,last=measure(w,j,pose,t,dirs,side,cfg);history=[];start=time.monotonic();keep=[set(range(len(j)-4,len(j))) for _ in range(4)]
     print('RESTORED_TRUE_DOUBLE_CAP_WORLD',len(j),json.dumps(last),flush=True)
     for it in range(cfg['iterations']):
+        if time.monotonic()-start>cfg['direction_seconds']:
+            print('RESERVE_TIME_FOR_INDEPENDENT_RETURN',len(history),flush=True);break
         dx,ix,msg=direction(w,j,pose,co,t,v,m,last,keep,dirs,side,cfg)
         if dx is None:print('LP_STOP',msg,flush=True);break
         done=False
@@ -283,6 +292,15 @@ def main():
                             coefficients=co,tensor_coefficients=t,tensor_knots=w.knots,history=json.dumps(history))
     audit=state([(cfg['audit_radial'],cfg['audit_angles'],.472)]);J=audit.evaluate(pose,co)
     _,_,report=measure(audit,J,pose,t,dirs,fixedside(cfg['audit_angles']),cfg)
+    report['original_focal_witness_repriced']=float(report['radius']*abs(core.evaluate(J[-4:-3],audit.r[-4:-3],ref.dh(audit.r[-4:-3]))['curv']).max())
+    R,keys=np.unique(audit.r[:-4],return_inverse=True)
+    density=.5*J[:,0,0]**2*np.cross(J[:,2],J[:,1])[:,0]
+    by_radius=np.bincount(keys,weights=density[:-4])/np.bincount(keys)
+    a,d,tx,ty,tau=pose;h=audit.h0;angle=a*d*h
+    B=(1-np.cos(angle))/a+tx;tilt=angle+tau;r0=.02
+    polar=np.pi*np.sin(tilt)*(.5*B**2*r0**2+.125*np.cos(tilt)**2*r0**4)
+    if R[0]!=r0 or R[-1]!=1:raise ValueError('moment audit must include both fixed boundaries')
+    report['signed_horizontal_volume_moment_numerical']=float(polar+2*np.pi*np.trapezoid(by_radius,R))
     fp=out/'double-cap-physical-world-and-orbit-tensor.npz'
     np.savez_compressed(fp,pose=pose,base_coefficients=base,coefficients=co,tensor_coefficients=t,tensor_knots=w.knots,
                         history=json.dumps(history),audit=json.dumps(report),construction_chart=cfg['chart_sha'])
