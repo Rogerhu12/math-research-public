@@ -223,3 +223,5 @@
 2026-12-09 19:27:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555。把原六项Eisenstein平方的共振删除和全部短log准确合为单一固定核 P=W/(AB)(3θ+5)^−1(f₂WA/B²)；在n=(p−5)/3，其系数整且为原N_p(0)^2的明确单位倍。唯一除p由真实原Cartier支付，给同一实际primitive的全精度对象，继续求其跨素数非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 19:27:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 19:44:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：An exact Bezout kernel for the original quotient determinants。真正unit Toeplitz变基保持原J=N/D的Hankel行列式；逐prime-power区分A惯性层和B分裂层，外固定S给保守15m²分母预算，固定row excess额外仅O(m logm)。此预算没有替代完整Euler积分，也尚不足闭合。完整源稿已逐字收录正式证明。
