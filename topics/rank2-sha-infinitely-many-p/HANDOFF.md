@@ -21,3 +21,14 @@
 原389模参数化在ss点的q-log权定义实际三元coset theta，全部定向、old trace、非optimal conductor升降和p^a Sturm窗均付清；任一系数非零迫通常有限，不需新twist秩一。局部Cartan权张满augmentation仍未证明全局theta非零。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:57:42 UTC，Actions run 48391983315 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dbe4804b41a44957f508fb0f3d98817c124608fc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+
+## 20:03 UTC 持续工作状态
+
+Actions run172、173均成功；最后实际 git pull 为2026-12-09 19:57:42 UTC，已读 main 为 dbe4804b41a44957f508fb0f3d98817c124608fc。run173最后发布 ce5732f6c8fef04d241d715cd22e9296dc303e66。每次 pull 后两份 README diff 均空；根/课题 README blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。下一次实际拉取最迟20:57 UTC，继续登记时提前执行。
+
+原生执行服务20:01 UTC重试 pwd 仍在创建进程前报 exec-server No such file or directory；未运行任何本地数学程序。小文本完整证明先经已授权API提交，Actions实际部分克隆、pull、README diff及正常推送继续成功。非快进回执和自动rebase重推完整保存在登记日志；无force push。私有QUEUE在20:01 UTC再次核对，本课题仍为本会话进行中，blob 750ecfb0532a304770792b3d4346fe96301995bd。
+
+open 已更新至 db6fa28a6726db979750be94eab025a981105bb3，GAPS至022b871e51c8a5b3ee97a1e3b5f63ea89b21a604，加入全普通积分行与两Hessian的区别、389各辅助域共同通常Sha偏移、真实变化辅助域三元theta窗。前三项均已正式登记，不重做；仍无无穷研究p非零证明。
+
+当前继续：literature_and_alternative已推真level2→level1逐parent degree-p trace与h维codifferent配对，源cbc92a417aa8b91887139cbc1b28b5a152a9ae11（待下一登记）；在算parent首两位Frobenius修正与原固定P矩阵的准确转移。audit_frontier继续把anti低量回固定Hamilton表并付周期单位、全部层Smith指数。global_gap_review继续变化辅助域theta的全局非零并核查one-prime见证对supersingular的充分方向。根处理原trace低权的Newton递推及跨p固定矩阵；h维parent矩阵还不等于固定Hankel，不扩大已证结论。
