@@ -1,5 +1,5 @@
 {
-  "entry": "telescoped_second_curvature_slab.py",
+  "entry": "selected_embedded_reference.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1123,7 +1123,7 @@
     ],
     "affine_conformal_rows.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_period_energy_and_both_normalized_spectral_ends_under_anisotropic_world_changes_before_the_released_torus_conformal_maps.py",
-      "cbb0d49f14035009be2b66f4e7cba0635e9b0afe"
+      "c02c41b297295982e34a56c764648a0dba659aa6"
     ],
     "next_anisotropic_torus.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_move_the_nonconformal_periods_and_the_actual_generalized_metric_spectrum_of_the_released_endpoint_torus_with_a_coherent_anisotropic_spline_step.py",
@@ -1191,7 +1191,7 @@
     ],
     "spatial_quadratic_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_both_marked_harmonic_periods_the_full_tensor_and_all_geometric_rows_through_twenty_three_integrable_quadratic_world_fields.py",
-      "cf59e270ec5255154904d624af4f1a9482713ce9"
+      "9370e96d74e0102cb28111ba50d4b914d15b99c9"
     ],
     "real_quadratic_world_trial.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_apply_spatially_varying_quadratic_world_controls_to_the_actual_returned_torus_while_lowering_its_full_period_spectrum_and_fixed_material_strain.py",
@@ -1205,20 +1205,36 @@
       "topics/visible-flex-new-mechanism/scripts/r940_test_true_directed_curvature_on_each_remaining_selected_world_slab_before_replaying_only_its_unresolved_focal_and_tangent_pairs.py",
       "9b43cc7c30aeba4f9145f1d41a5a5675c9fdf983"
     ],
-    "telescoped_second_curvature_slab.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_finish_the_second_torus_time_slab_by_telescoping_actual_conformal_area_differences_from_its_identical_first_surface.py",
-      "bf0ef0f6f337746f0133a59b123d97734e7b9f07"
+    "embedded_affine_candidate.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fit_an_area_normalized_affine_embedding_of_a_single_actual_torus_section_to_the_entire_true_material_gram_bank.py",
+      "7d00994f9fc94d0bc082a374155319c4c9ebba6d"
+    ],
+    "selected_embedded_reference.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_choose_one_fixed_equal_area_embedded_reference_from_the_actual_quadratic_torus_and_compare_all_registered_grams_on_independent_grids.py",
+      "36963332199f95d2ada6fb9041726b4e2885c243"
+    ],
+    "off_knot_physical_rows.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_return_off_knot_torus_contact_loads_to_every_actual_world_control_and_preserve_signed_material_supports_under_positive_charts.py",
+      "cead3441c49c7c4f1d1eeb8865ed9d309b1052ed"
+    ],
+    "after_positive_chart_physics.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_step_the_world_after_positive_material_registration_with_true_off_knot_tangential_focal_and_both_signed_material_constraints.py",
+      "e9cc039a604578edc63b0a9a21d206f43496d1aa"
+    ],
+    "positive_registered_final_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_successive_anisotropic_torus_with_two_globally_positive_shears_cut_off_only_at_its_true_signed_material_landmarks.py",
+      "993077f18fc784ead6a5835e5323f0a50e5bde35"
     ]
   },
   "previous": [
-    16337232970,
-    "b890b591de197f54331ec6a5f05c2cc2810036d28392732543d26f15bb373b9e"
+    16338725776,
+    "e7938c3e4c92d311400adb238cdbc76646619f7392d32b67dd57c3c2a08c15a3"
   ],
-  "subject": "Cover just the 32463 residual descendants in slab 1 of the true quadratic torus. Reuse the certified physical hull and all other directed slabs.",
+  "subject": "Hold out registered material/time grids and choose a single equal area physical comparison metric from an actual embedded torus section",
   "additional_previous": [
     [
-      16338725776,
-      "e7938c3e4c92d311400adb238cdbc76646619f7392d32b67dd57c3c2a08c15a3"
+      16339723006,
+      "a8b880b902ca314da719cbcf050beab2a682088649572bdc4c54d92f4832a5a0"
     ],
     [
       16336715014,
