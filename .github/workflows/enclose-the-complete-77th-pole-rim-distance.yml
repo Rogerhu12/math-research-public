@@ -1,0 +1,48 @@
+name: Enclose the complete meridian and rigid pole-rim jets of the reflected seventy-seventh world
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-enclose-the-near-radial-pole-rim-geodesic-on-the-reflected-77th-lid.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261209-enclose-the-near-radial-pole-rim-geodesic-on-the-reflected-77th-lid.json
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_complete_77th_pole_and_rim_jets_against_near_radial_shortest_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_77th_lid_by_material_secants_and_enclose_its_horizontal_volume_moment.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_four_pole_mark_motion_and_diameter_of_the_actual_reflected_77th_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_finite_high_excess_annulus_with_a_free_pose_and_its_own_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_material_marks_of_the_first_finite_high_excess_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_actual_high_excess_annulus_at_finite_amplitude_and_fit_all_three_metric_entries_on_its_world.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the seventy-seventh actual world
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48306929354
+          name: actual-free-pose-high-excess-world-and-measured-initial-diameter
+          path: parent
+      - name: Price actual finite bending, all three Gram entries and signed normal-ball contacts
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py')" = c6d048d634038f0ee6d3f8881309b76d9f445862
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_test_the_complete_77th_pole_and_rim_jets_against_near_radial_shortest_paths.py' 'topics/visible-flex-new-mechanism/computations/20261209-enclose-the-near-radial-pole-rim-geodesic-on-the-reflected-77th-lid.json' parent/free-pose-outward-world-at-its-own-diameter.npz fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-directed-nearly-radial-pole-rim-exclusions
+          path: fitted/
