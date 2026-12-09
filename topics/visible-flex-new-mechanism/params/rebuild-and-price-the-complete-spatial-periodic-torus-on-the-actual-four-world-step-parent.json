@@ -1,0 +1,15 @@
+{
+  "actual_parent": 48248867071,
+  "artifact": 16258600637,
+  "sha256": "b6c8a0ff78e6720c1dc77401d96685ea4f0fd4ca6c9e1c5d2c56436773ed82f7",
+  "spatial_grid": [
+    49,
+    31
+  ],
+  "normalized_dyadic_bits": 35,
+  "mixed_fill_factors": [
+    0,
+    1,
+    2
+  ]
+}
