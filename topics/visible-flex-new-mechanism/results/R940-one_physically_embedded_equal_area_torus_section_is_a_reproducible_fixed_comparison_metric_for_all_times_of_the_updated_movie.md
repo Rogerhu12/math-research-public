@@ -145,3 +145,19 @@ On this proved unspliced world the ten-layer positive material clock gives prope
 The solver's additional preference for at least $0.00002$ improvement in the already admissible focal ratio kept its recorded selected increment at zero. The nonzero trial above is independently and reproducibly defined by its saved integer gain 24, the saved unit update, the exact integer rounding rule and its own successful initial-diameter tree. It is a physical trial for full tube and directed period testing. The larger $56/256$ trial had finite focal and far-foot ratios $1.000450$ and $1.005582$. The full-time tube just proved in the preceding section pertains to the first physical update. Comparing two finite harmonic energy discrepancies also requires directed physical integration before attributing a rigorous improvement to the second update.
 
 [Physical solve](https://github.com/Rogerhu12/math-research-public/actions/runs/48371921424), job 148546156764, source blob `f1b2b21d648fa1776c6f10f55f2799d71bb1e458`, trigger `32b12c17d234de173c9632632fb033e40babf63b`, artifact 16318708984, 27148990 bytes, SHA-256 `b5526ffb8d32edf89034577caaf9354dcbc317d7105c8d5fe571428667e96ad8`. [Physical trial decoder](../scripts/r940_restore_the_actual_nonlinear_twenty_four_over_256_trial_on_the_period_driven_physical_torus.py), blob `d96842c9f1ebdb03433195146b310e6216a12774`.
+
+## Directed decrease of the obstructing physical period
+
+Four full spline integrations (27,870 positive leaves) compared the same material cycle $(11,12)$ at physical knots 140 and 0 before and after the second $24/256$ change. The variational trial matrix $M$ of the two coordinate classes bounds their true harmonic energy matrix $H$ by $M/\det M\preceq H\preceq M$. Both estimates use the same orientation and marking. The true class-energy ratios lie in the following outward-rounded intervals.
+
+| Quantity | First physical update | Second physical update |
+| --- | --- | --- |
+| Energy of $(11,12)$ at knot 140 divided by its energy at knot 0 | $[1.20917761653,1.20918050448]$ | $[1.19940144158,1.19940428522]$ |
+| Largest generalized energy ratio over all real classes at the same two knots | $[1.20916837974,1.20918220568]$ | $[1.19939386177,1.19940810363]$ |
+| Largest generalized energy ratio between knot 0 and the fixed reference | $[1.20464179757,1.20465928095]$ | $[1.19526404047,1.19528206592]$ |
+
+For the all-class rows, $\det H_a=\det H_b=1$, so the larger generalized eigenvalue solves $\lambda+1/\lambda=\operatorname{tr}(H_a\operatorname{adj}H_b)$. Orthogonal conjugation preserves matrix order for the adjugate in dimension two. Hence the trial bounds enclose this trace, and scalar interval arithmetic gives both ends of the eigenvalue interval. The old fixed reference trial matrix was reused.
+
+The old lower bound minus the new upper bound for the same named class exceeds $0.00977333131$. This proves physical progress across one actual world step independently of the chosen material charts. It also rules out any material registration attaining $\epsilon\le0.09468573$ on the first physical update or $\epsilon\le0.09066168$ on the second one, for any common metric. The one-factor test for the particular fixed reference and prescribed marking still gives an error greater than $0.17649930$ on the second update.
+
+[Directed comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48376870259), job 148563875202, [source](../scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py), blob `ec617d5c1fc48245ed74bb0cadef283a131c5c86`, trigger `a791f4b8214571b23a7efa17932eaada741c1b2f`, artifact 16320832223, 2050 bytes, SHA-256 `595f7fd6deb892976a4e42f53451b2bbb8251c2bae609fa2a7f01f29322c9a38`.
