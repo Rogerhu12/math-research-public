@@ -1,15 +1,56 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "34ce3ca16c57aac1e813c4749f99a5c88e3165b4",
+  "reviewed_commit": "b6d1a2e29c2e6f42718162cec83a6ed3c3892578",
   "supplements": [
     {
+      "number": 1544,
+      "source": "notes/2026-12-09-the-exact-double-pole-of-the-five-native-fourier-factors-and-the-double-zero-on-their-unit-coordinates.md",
+      "source_blob": "db8aa4a6a9017654e8b7e1c538cd7111e3e1b322",
+      "result": "results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md",
+      "title": "原五 Fourier 因子的径向双极及 unit 坐标的精确双零",
+      "summary": "完整原五因子的理想卷积谱为 $L(E,w)((1-3^{-w})\\zeta_K(w))^4$，其 $w=1$ 双极首项由已证非零 $L''(E,1)$ 给出。保留原相反位 unit 截除的全部 Euler 后，四重零把它变成精确双零，二导为固定非零倍的 $(\\log p)^4$；完整 Mellin 平滑均值及可控余项均已给出。仍须把这个复径向数据接到同一跨素数代数整性系统。"
+    },
+    {
+      "number": 1544,
+      "source": "notes/2026-12-09-a-finite-order-distribution-with-the-original-marked-character-and-the-spectral-test-distinguishing-the-native-five-factors.md",
+      "source_blob": "5b45a6653c8920f128bd291505f609d656332b3a",
+      "result": "results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md",
+      "title": "同一完整旧角色的有限阶比较分布及其精确高度",
+      "summary": "以完成 Kronecker 核构造保留原全部旧角色的固定有限阶分布，反全纯三导恢复原 $D^2G$。若单个复分布同时满足所有原 isogeny 迹及完整旧频率支持，其 Fourier 系数唯一；实际比较除点值仍有 $3m\\log p/2+O(1)$ 高度，含 étale 侧 $Z$ 分母的真实支付。其谱支撑在五次理想、径向为 $L(E,5w-2)$，与真正五乘积的双极不同；逐塔迹与低高度本身尚不能产生所需单一全局分布。"
+    },
+    {
+      "number": 1544,
+      "source": "notes/2026-12-09-integral-interpolation-of-every-mixed-fourier-coefficient-from-the-native-condition-at-one-ordinary-prime.md",
+      "source_blob": "2d1ccec2ac48fbd72c9455585d1f05eb883babb4",
+      "result": "results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md",
+      "title": "原坏条件在全部混合 Fourier 层上的联合整性测度",
+      "summary": "将原五因子定义在同一全混合 residue 系统，若某 ordinary 标记的原 $h_p\\ge4$，则每个混合层和每个索引在该位都整。完整 gcd 分层及自由变量计数支付非单位、零格和 $p\\mid\\varphi(Q)$，未除去未付的辅助群阶。任固定辅助单位格的有界性反过来已等价原坏条件，其真实两类 Euler 在极点均非零。这给共同的多素数算术测度；复有限阶极限仍继续构造。"
+    },
+    {
       "number": 1543,
-      "source": "notes/2026-12-09-the-affine-artin-quotient-of-the-fixed-division-point-and-its-two-rational-critical-values.md",
-      "source_blob": "378f92d156dc3a0bec9225f47bf8d9ced9683956",
+      "source": "notes/2026-12-09-the-two-elliptic-resolvent-matrices-on-the-fixed-division-fiber-and-the-integral-period-of-the-artin-quotient.md",
+      "source_blob": "9609819ca00b87a7aec22554823c02af5a1b28d2",
       "result": "results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md",
-      "title": "固定除点的仿射 Artin 商及两个正有理临界值",
-      "summary": "在同一固定点的全塔定义维数零的真实仿射减线性 Artin 对象。完整 Frobenius 各幂迹给 prime-to-p Dirichlet 系数全被 $p^2$ 整除且该界尖锐；全部旧位抵消，局部 different 在每一分量精算为虚导子 $2c_m$，$c_m=(p^{2m}-1)/(p^2-1)$。Shapiro 的真整仿射函数子模恰实现 R1543 的指定严格像。原两 Hecke 商在 $s=1,2$ 的复周期由同 signature 和同 determinant character 消掉；Kufner 的精确系数域定理给两值为正有理数，函数方程给 $A_n(1)=p^{2c_m}A_n(2)$。这是真实算术量，尚缺任一值的 p 分母上界及对指定像的整 Fitting 比较。"
+      "title": "固定除点上的两张原椭圆解式矩阵与真 Hecke 分子",
+      "summary": "把原虚 Artin 周期定为整数基下 $p^{-c_m}$。固定648旧点函数的乘性 group determinant 恰等原线性塔临界值，并给其完整 local different 加 normal-basis index。仿射矩阵的所有本原 additive resolvent 满足 $v_p(q^{-n}S)\\le-p/(p+1)$，一级取等且 determinant 赋值为 $p^2+p$；由同一原角色得到 $D=(q^{-j}S)^{-p^j}$，逐 prime 的真实幂剩余 Euler 恰为原 Hecke 分子。尚须估计此 L 值并与指定严格像的整 Fitting 比较。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1545,
+      "source": "notes/2026-12-09-the-full-seven-adic-family-and-the-two-surviving-split-ordinary-annuli-on-every-even-hamilton-shell.md",
+      "source_blob": "aa6655ab2431faf8ad79373fb44fc6823fda9b05",
+      "result": "results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md",
+      "title": "普通素数的完整七族 theta 与精确剩余两环",
+      "summary": "在全部原 balanced 七族上保留每个真实 ordinary Euler、共同旧测试和周期，给单个 unit 筒的原 global Godement 公式。中心 logarithm 代表使全内层逐行精确抵消，仅剩两条 outer annuli；下层七相位给实际 $\\pi^2$ column，同一整对称线上的完整 section 满足 $\\min(2m,\\mathrm{cont}\\,\\mathcal H_m)=\\min(2m,\\inf_\\nu v_pJ_\\nu)$。无界层全部 $p^{2m}$ 整除与原通常主部无限等价；同时明确共同源投影的 carry，未把两个单槽先当独立有界周期。跨 study primes 的真实 section 非零继续。"
+    },
+    {
+      "number": 1546,
+      "source": "notes/2026-12-09-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md",
+      "source_blob": "4451b13dcdcc1d45cfb2e91962507a8af6ae9123",
+      "result": "results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md",
+      "title": "普通单边分歧除点塔上的临界值整性",
+      "summary": "重新支付 Eisenstein–Kronecker integral cocycle 中的分歧因子：$\\det M/\\sqrt{|\\mathrm{disc}F|}$ 在标记位的赋值恰为负半个共轭侧 discriminant 指数；$l=1$ 时 codifferent 的多项式幂消失。固定点的 $\\pi$ 除点及 torsion 塔在共轭侧不分歧，全部大辅助 conductor Euler 和 smoothing 因子可显式选择，遂有 $v_\\pi Z_{Y_{\\pi,n}}\\ge0$、$v_\\pi Z_{V_{\\pi,n}}\\ge-n$，原 CM 周期不改精度。它们是实际下赋值界，尚未当作比值上界或通常 Sha 有限性。"
+    }
+  ]
 }
