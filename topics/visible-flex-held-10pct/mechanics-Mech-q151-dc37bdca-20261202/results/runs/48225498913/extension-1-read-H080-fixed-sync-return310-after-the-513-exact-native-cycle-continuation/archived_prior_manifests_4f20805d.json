@@ -1,0 +1,8 @@
+{
+  "source_commit": "c54ac9c092f947273d1fffdbbf478035bf84a3a8",
+  "retained_current_manifest": "results/runs/48225498913/extension-1-read-H080-fixed-sync-return310-after-the-513-exact-native-cycle-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199858060,
+  "registry_sha256": "7bc928a59ae23823638658d15afd620dbca55c71d1dccf938519481fdb0d6ea1"
+}
