@@ -64,3 +64,5 @@
 - [R1485](results/R1485-a-global-second-order-bending-on-the-thick-sphere.md): SAME R1484 exact native mother admits a global analytic second-order correction of Y2+cY6; all pole/compatibility conditions proved, c nonzero; finite common-g movie remains open.
 
 - [R1486](results/R1486-a-strict-metric-floor-for-the-frozen-hodge-midpoint.md): original finite Hodge midpoint/two fixed marks force common-g operator error>.04203017 (fixed-I0>.08774843), by complete112bit path/chord bounds; corrected paths remain separate.
+
+- [R1488](results/R1488-height-independent-two-mode-compatibility.md): for the SAME exact closed r and polar normalization, a(H),b(H) scale exactly H^-2 and c is height independent; global second-order correction exists at every H>0, with new geometry unpaid.
