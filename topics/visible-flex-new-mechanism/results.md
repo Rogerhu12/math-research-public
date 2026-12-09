@@ -324,3 +324,4 @@
 - [Sharper complete Morse-cell curvature](results/R940-every-small-physical-morse-cell-has-principal-curvatures-below-two-point-zero-four-lambda.md): three-region analytic bound2.04λ, allowing larger finite weights while leaving all new joining and nonlinear obligations explicit.
 
 - Γ20第60个真实帽面经4次焦修复与8次完整边能量/Gram物理联步，独立log峰.14399233；第34严格闭球固定图靶的全域量另有$>1/7$的有向点证。[同物证与后继](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
+- [首个负曲率物理开条带严排旧弯曲物的精确半转](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)：在.997<r<.998所有旧世界修正为零，两镜法测地的同距K首系数差4ad²。已付有限g/宏仍属原物；新物须释放出生带或换肩，冻结轴对称负领也不给局部非轴核。

@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[首个负曲率物理开条带严排旧弯曲物的精确半转](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)：在.997<r<.998所有旧世界修正为零，两镜法测地的同距K首系数差4ad²。已付有限g/宏仍属原物；新物须释放出生带或换肩，冻结轴对称负领也不给局部非轴核。
+
 [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
 
 [77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)同相双宏已证，reach/D₀<.07956；椭圆50物全管双宏。103旧物任内部重标的1ppm边钟扫角<.000036641。[147双帽与156单帽](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)各有新真15/24步。单帽固定高经长g本身同底壳可实现（D<3.35、reach≥.34）；非圆真物独立D3.03872，两号材标下界.30495/.41337D，完整g误.96690、焦1.10167、球穿.000311。双帽另一相两号.30315/.36848D、焦1.29675。连续同g和全管均欠。
