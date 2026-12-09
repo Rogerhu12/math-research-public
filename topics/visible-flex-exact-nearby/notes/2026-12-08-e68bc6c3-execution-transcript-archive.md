@@ -257,3 +257,49 @@ former schema to older consumers.
 | 2026-11-28-target-B-Gram-inputs.json | 268303214744efd2c8ff359f7436b90c6fb9f11a / 0205e488d6932e2348725306f7be7e13d9829461b84cdedfe170e3cadeab24d3 | 51 |
 
 The net release is 71899 bytes. No mathematical producer was repeated.
+
+## Four further exact input-receipt projections
+
+The two normalized-strict-nu files below were audited and pushed by
+global. Their historical_restoration.complete_receipts arrays are
+exactly the 51 historical_inputs rows of their own manifests, in the
+same order, with whole_original_bytes_restored=true and
+new_numerical_computation=false. Every other byte is retained. Their
+compact array SHA256 is
+8090c9bccf36774b3dccd5733edfb9b03baa5390f9e2da075ce70b90878919ac.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Replacement commit / blob / bytes | Released |
+|---|---|---|---:|
+| target_normalized_strict_nu_ci/run-46117248905-1/execution.json | f20aa04f99d3c88f05dc3f6e92956de0530b6db5 / 36848 / 081c3c4b491e9d43281a93fbc59689b0969025b95c449b1bb7ae38d36d9b33cd | b2676004d71311dc6eff71f188b1691b1a5b7ed6 / 52a175dd222d33182734383c755b51e9f8d65153 / 13435 | 23413 |
+| target_normalized_strict_nu_ci/run-45941963989-1/execution.json | ad809e76818a7f288c45ee2c887e56e2475e7123 / 36228 / fa598e7342496c5bd8321a8a09d9ee1dc3d52c68432677f0740dba008bc61cb6 | ab2053642e1cdd459e1c6ce43271abf1bee77c73 / 46a2895adef3092fb7612adcd090c1a80edf9aaf / 12802 | 23426 |
+
+Their source manifests under notes are:
+
+| Manifest | Unchanged blob / SHA256 |
+|---|---|
+| 2026-11-28-target-normalized-strict-nu-native-paths-inputs.json | 5d3a576c98cc3e036955c7a69bbb9a1e90b6b614 / 74bb82d9c9640d8ffd3a6350c3d56a0fa34b6bd7d7b451775f428786a5e35b9e |
+| 2026-11-27-target-normalized-strict-nu-inputs.json | 376d0d1a22e7c939d658f7eeafad5f5a8d6aa67e / a6655051c571970a407fad139fa9485251f4091835db7b6e5e2468ea181ef42b |
+
+Root independently read both following original execution files and
+their source manifests at main and at the fixed ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Both pairs were byte-identical
+at the two refs. The entire current_input_receipts array in each
+execution is exactly its own manifest.files array, with the original
+compact ASCII key order. Root replaced only that array value with its
+complete fixed-original and source descriptor. Substituting the
+manifest array back reconstructs the entire original execution
+byte for byte, with the recorded SHA256. No byte outside that value
+changed; this includes all scientific observations and original
+failure fields.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Replacement commit / blob / bytes | Released |
+|---|---|---|---:|
+| unit_disk_operator_Theta_low_square_ci/run-45933303391-1/execution.json | 4bc4b29818010c30a61f8225fd449ed1343066ec / 52265 / de2b9e0f2a1f424cd4c644ab23839bf715590e4153058517e66706a3d79b768c | be1e2fc5d49fbd05aa4d87cb2ec81ca5fa98029a / 53159131c685814bc443e00e37a4cef0c4de7a72 / 16423 | 35842 |
+| complete_original_Theta_rows_ci/run-45924861985-1/execution.json | 08672366a891af35293e381dc24883cdcc08c668 / 41158 / d5459cb2743393b485d3c43dc2330ebfa3d00952b72f7c72eb6dbf7d96d4df27 | 0538e92cfda6e7f42eb7d98626e90088023876e8 / 7bdc90aaa2b1f02ce919ed6360ecbe69896196e8 / 12602 | 28556 |
+
+| Exact source manifest under notes | Unchanged blob / SHA256 | Rows / compact-array SHA256 |
+|---|---|---|
+| 2026-11-27-unit-disk-operator-Theta-low-square-inputs.json | 57c68ea50d44391f7c1a4132a927cdb64add20b6 / 80dbfdf33a39c180159f930a288813ef16fabe04e61c81f175154f012b99dcee | 130 / e3547da6a1c12564fb0fbd8137df0b4212ce328f012a84011d0a76f863dd86f3 |
+| 2026-11-27-complete-original-Theta-rows-inputs.json | 6d8cd8cce97bb86f8f1fde2b722b5b095cee201e / a0daf3f0a8516095f76bbe0c4dbfa5acca0b06b7c3d7510c0a04ceebe6d75b0e | 105 / c55702fa5aa3128ba56b8882ff1216db780f2d539277dc836656eb0c41a1eb62 |
+
+The four full originals are fixed at 20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Their combined release is 111237 bytes: 46839 from the first pair and 64398 from the second. Restore the original array schema before an older consumer is run. No scientific producer was repeated.
