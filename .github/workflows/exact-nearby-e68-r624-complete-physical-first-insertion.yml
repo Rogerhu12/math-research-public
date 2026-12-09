@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: write
 jobs:
   independently-check-physical-core:
     runs-on: ubuntu-latest
@@ -14,6 +15,18 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Stop only the prior stalled metadata attempt
+        run: |
+          python - <<'PY'
+          import urllib.request,urllib.error,os
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/48292798097/cancel'
+          request=urllib.request.Request(url,data=b'',method='POST',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+          try:
+              with urllib.request.urlopen(request,timeout=45) as response:print('Prior metadata attempt cancellation status',response.status,flush=True)
+          except urllib.error.HTTPError as error:
+              if error.code!=409:raise
+              print('Prior metadata attempt already completed',flush=True)
+          PY
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -54,11 +67,10 @@ jobs:
               got=g('rev-parse','HEAD:'+prefix+path)
               if got!=want:raise SystemExit('Reviewed source changed '+path)
               print('E68_REVIEWED_SOURCE',path,got,flush=True)
-          records=[]
-          for line in g('ls-tree','-rl','HEAD','--',prefix).splitlines():
-              before,path=line.split('\t',1)
-              mode,kind,blob,size=before.split()
-              if kind=='blob':records.append((path,mode,blob,int(size)))
+          topic_tree=g('rev-parse','HEAD:'+prefix[:-1])
+          metadata=api('/git/trees/'+topic_tree+'?recursive=1')
+          if metadata.get('truncated'):raise SystemExit('Truncated topic metadata')
+          records=[(prefix+r['path'],r['mode'],r['sha'],int(r['size'])) for r in metadata['tree'] if r['type']=='blob']
           total=sum(x[3] for x in records)
           print('E68_TOPIC_CAPACITY',json.dumps({'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'commit':head,'tree':g('rev-parse','HEAD:'+prefix[:-1]),'files':len(records),'bytes':total,'remaining':200000000-total}),flush=True)
           if total>200000000:raise SystemExit('Topic capacity exceeded')
