@@ -85,3 +85,17 @@ For the actual physical retraction at step $h$, the numerical return target in e
 The moment interval compares the area measure of the **same** analytic tensor used to measure all three Gram entries with the actual harmonic area measure of each physical phase. The lower estimate uses translation-invariant coefficients and the upper estimate uses a constructed translation at each sampled time. The bounds concern these measured complex coefficients. The focal and normal-ball columns use the proposed step-specific radius. The full step fails both sampled tests. The endpoint diameter, signed and unmarked motions and radius fixed by the true initial body require the separate world-specific evaluation. This new family leaves the historical 112-phase field and its eight-step descendant intact.
 
 [World-specific 112-phase run](../scripts/r940_apply_the_actual_shared_hodge_and_area_increment_in_each_physical_torus_retraction_and_match_the_same_metrics_area_measure.py), run `48204133856`, job `147963609451`, artifact `16237617549`, SHA-256 `6a12df9e42da05e5570ced45c2711a93b7169e7e765d989fac7c0cf76b17171f`. [Three independent return derivatives](../scripts/r940_check_each_independent_released_torus_period_and_area_target_against_true_symmetric_world_two_jet_differences.py), run `48204354519`, job `147964352821`, artifact `16237214918`, SHA-256 `5209e129f1656fe1f0b417689bac593afe33d8d05d03e6663e45f259be1040e1`.
+
+
+### Diameter and motion on the released physical branch
+
+For the actual $h=3/8$ surface with added $(\Delta H_{00},\Delta H_{01},\Delta\log A)$ in every physical retraction, directed endpoint pricing gives
+$$
+2.6358208924653 < D_0 < 2.6358533173921,\qquad
+\delta_{\rm mat}^{+}>0.3032941952D_0,\qquad
+\delta_{\rm mat}^{-}>0.4666647366D_0,\qquad
+\delta_E>0.09773156 .
+$$
+The two superscripts restrict the rigid motion to its two determinant components. Both endpoint bounds use the same registered material labels and the actual new initial diameter. The first and last diameter comparisons in the source bound the terminal image diameter below and the initial image diameter above, giving the stated absolute Hausdorff displacement. The native field and its base-pointed Hodge retraction are defined by source b0df9953.
+
+Using the upper diameter endpoint divided by ten, the largest observed focal and two-point normalized ratios are 0.999327416 and 0.998505511 across the 223-time bank and ten higher-resolution slices. These are finite geometric checks. At $h=1$ the new initial diameter exceeds 2.6399631530 and the coarse normalized focal and ball ratios exceed 1.00504 and 1.00495. Run [48210127123](https://github.com/Rogerhu12/math-research-public/actions/runs/48210127123), job 147983918607, artifact 16241266204, SHA-256 b166c9abddcd9cf513e42c00c29ee52205f46f904732d9f9a12d6809193fb7ab.
