@@ -1,15 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "92d0355716f5b61cafa88e394acf64beff782c7a",
-  "entries": [],
-  "supplements": [
+  "reviewed_commit": "c2346d26c9a94d3079928fb69a2a3814da9d5956",
+  "entries": [
     {
-      "number": 1467,
-      "source": "notes/2026-12-09-the-six-neighbour-centered-logarithm-at-thirteen-and-the-two-primitive-sextic-components-of-the-native-plane.md",
-      "source_blob": "fffe71b3b20b5702320a5b52f18dbccec30ab6e0",
-      "result": "results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md",
-      "title": "一个原辅助十三向量及两个真正非零sextic中央分量",
-      "summary": "原13单个λ六邻向量对pure A给确切非零中心化对数，对bad D同时给零质量/零对数；接raw二维平面后须保其余旧角。只取13偶号，非轴Fourier恰留primitive sextic并给三固定真有理对；完整14表与split13开轨局部pairing严格认证(73125,100·13^5)、(−585000,−800·13^5)四曲中心非零及秩零，第三(−11250·13^5,−650)只证中心乘积零。a=yω²=w(2+3h/4)把原K与共边Gaussian两13平移放在同一真实至多120维旧空间，所有研究p核仍须保留；未将双参考非零冒作原ranktwo首导。"
+      "number": 1468,
+      "source": "notes/2026-12-09-the-ordinary-hamilton-logarithm-from-a-second-endpoint-and-a-rational-frobenius-test-at-both-reduction-types.md",
+      "source_blob": "2ef9f84d93049045f8fc9b36f909961e0e5fecee",
+      "result": "results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md",
+      "title": "同一固定有理级数对两类归约的原Hamilton对数检测",
+      "summary": "奇数次全实循环域的第二端积同时保原inert signed导数与split ordinary原对数。两轴保真实旧相得到S_m−s_pS_(m−1)+S_(m−2)=C_m−C_(m−2)，α-stabilization保parent的p因子；任意mixed壳精度与纯塔反向齐全。所有非完全分裂于KL的大素数均无积的分母，并给同一个Q系数Li₂级数的Frobenius整性等价于原A_p或J_w为零。完全分裂集合密度可小，但其总半径损失尚未受控。"
+    },
+    {
+      "number": 1469,
+      "source": "notes/2026-12-09-the-ordinary-hamilton-logarithm-and-the-usual-primary-group-of-the-curve-with-coefficient-225.md",
+      "source_blob": "401a0a4661f61d2f0f132b75118199d990e8a365",
+      "result": "results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md",
+      "title": "原Hamilton普通首对数与E225整个通常主部",
+      "summary": "对全部充分大split p，primitive球两Gauss和给p^nα300^(−2n)，两个Katz CM型经ε函数方程得到纯Θ_f²=c[u]A225·ιA400；先付零质量再由normalizer得J_w=J_f/δ。AH正号通常Selmer主猜想及基域限制注入给2ordΘ_f≥usual有理Selmer余秩，A400(1)非零，故J_w非零推出固定秩二E225整个通常Sha[p∞]有限，不预设Sha有限。保满旧射线与π750反序的无除零cross-square独立核对，尚缺无穷不同p的原对数非零。"
     }
   ]
 }
