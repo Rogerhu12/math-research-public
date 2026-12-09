@@ -102,3 +102,59 @@ The difference between the true and cubic \(D,S\) uses the complete mother-bank 
 For arbitrary zero-node tests the independent **unweighted \(H^1\) dual** bounds from the original three slots are \(7.302672\,10^{-7},1.048655\,10^{-6}\) before ray normalization. A comparison using the pure derivative norm requires its own Poincaré or \(J\) transfer. The derivative-only representative and its signed scalar cross term are independent quantities. The two restored shoulders, the positive fields, and the new four meridian responses are outside this estimate.
 
 Run 48357312986, job 148493980843, artifact 16310394792. The ZIP SHA-256 is ce53ebdc8017fdc382e7fbddf911536ea5a9ab673e87363040c33f7b768e896e and the per-element member SHA-256 is ae87378735ea75e86b996d27a5a35bbd473d69e6e86fc20e803916ec121688fc. The actual pull at 17:05:58.172443295 UTC read main 39705b0648ab17787ec0a16c040f4354faf7e513 and the unchanged two rule texts above. [Signed coefficient-variation source](r508_physical_material_integral/r633_interior_material_variation.py) · [Measurement](https://github.com/Rogerhu12/math-research-public/actions/runs/48357312986/job/148493980843)
+
+## Signed material flux and zero-node representatives of the two closed directions
+
+For the two closed fields in [the four material regions](2026-12-09-e68bc6c3-R633-four-material-regions-with-shared-physical-turning-jets.md), evaluate the four original signed time-cubic coefficient channels on all 4119 elements. The calculation covers both complete positive quintics, the coalesced negative P7 field, both changes on the fixed turning collars and the common quadratic across each true-root bracket. The value and first two jets vanish on both original cuts, so the continuation through both polar disks is zero. The independent changes from the signed cubic model to the true R607 coefficients retain their original physical cost.
+
+Write $g=-Dh_\tau-Sh_\theta$, $A=-Sh_\tau-Gh_\theta$, and let $q_j=(-Vh)_j-3j A^{\sin}_j$ be weak moments in the ordinary material cosine coordinates. The angular masses are $m_0=1$ and $m_j=1/2$ for $1\le j\le354$. All harmonics of the complete trial which couple to these 355 coordinates through the signed 709-harmonic coefficient are included. On each material element $e=[a,b]$, put
+\[
+\Phi_j(\tau)=g_j(\tau)-\int_a^\tau q_j(s)\,ds,\qquad
+$z_H$'_j=(I-\Pi_{P_5})\Phi_j/m_j,\qquad $z_H$_j(a)=0 .
+\]
+The polynomial projection is across the complete material element. It gives $z_H(b)=0$ and derivative orthogonality against every retained radial derivative. For every zero-node test with the same derivative orthogonality, the signed bulk functional equals $\sum_jm_j\int$z_H$'_jv'_j$. Its norm in this derivative inner product bounds the corresponding full spatial $H^1$ dual from above. On an ordered comparison the conversion to the original zero-node account must still use its designated fraction and angular/meridional weights.
+
+Within each refined time panel, $h,h_\theta,h_\tau$ have degrees at most $7,7,6$, respectively. Thus $g,A,q$ have degree at most ten and $\Phi$ has degree at most eleven, including the accumulated primitive from preceding panels. Twelve-point Gauss integration is exact in exact arithmetic for the squared derivative, for all seven shape moments, and for the material action of $z_H$ on every P6 test. The implementation encloses coefficient synthesis, field control and true-root offsets, angular projection, primitive, P5 fit and storage errors. The signed nodal and five-bubble output includes both original node sides before summation. For each source the archive stores $A_b(H,\cdot)$, $A_b(z_H,\cdot)$, and the per-cell representative norm and its numerical radius. The three arithmetic-error slots remain distinct from the physical coefficient comparison.
+
+| Trial | Refined panel count | Upper derivative norm | Radial, angular, value error of the seven-moment source |
+|---|---:|---:|---|
+| Forward | 23559 | .001304960199 | 4.462313e−6, 1.917590e−6, 1.178084e−9 |
+| Reverse | 28602 | .000608137526 | 1.781434e−6, 1.162799e−6, 7.898691e−10 |
+
+For the reverse trial the same derivative norm is strictly greater than .000450884117. The returned source and signed representative rows permit a common-element evaluation of $\langle z_H,z_X\rangle_{\partial\tau}=A_b(z_H,X)$ for each literal normal or transposed meridian trial $X$, since the scalar signed form is symmetric and $z_H$ is zero at all nodes. The true coefficient, active-control and phase errors, together with the fifth bordered elimination, must be charged in forming the new Schur matrix.
+
+The successful forward job 148498959409 pulled main at 17:12:33.581950527 UTC on 2026-12-09. The reverse job 148498960170 did so at 17:12:32.705731759 UTC. Both actual pulls were at 107ff939b6f1682399f82769ae02239857206b30. The root and topic rule blobs were b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 at both pulls. In run 48358705600, forward artifact 16313035437 has member SHA-256 22b440dc08c140fd0981711118cbced9d6e77186aa0c41e29954c617f49f9df6 and ZIP 82e1685330eb4837eff1ec83ea2a303a14eeabdd39d32a08cee60ac8d476243b. Reverse artifact 16314850200 has member c2f7f6747a20d3a0e5c8fa21d15b10b5b1e678eded0fa3fc9525cc5f8db3c2ea and ZIP c1bede6865ab34feddbf3e0322f51bd635697a2b6a020bc9c013e9862a7b6053. [Complete field representation](r508_physical_material_integral/r633_closed_material_flux_frames.py) · [Native flux and derivative projection](r508_physical_material_integral/r633_signed_material_zero_nodes.py) · [Both successful calculations](https://github.com/Rogerhu12/math-research-public/actions/runs/48358705600)
+
+
+### Original four material responses to the closed-direction sources
+
+The two normal and two transposed Bunch–Kaufman back substitutions used both complete 355-mode halves, all five interior bubbles, the common 357-coordinate matching solve, the two original exterior multipliers, both physical parameter columns and the two different gauges. The four explicit active right-hand sides were zero in these solves. The previously recovered four unit-border responses remain available independently. The new signed scalar source on the 4119 elements has SHA-256 2b44a7ab737a74cf4cdbfb218c93ebd96276bf0dbfe693acf584b6b53d3d6f53. It includes the two native conormals in increasing material time, both changes on the negative shoulders and the two complete positive-domain loads. Its internal coalescence and the true coefficients have the separate bounds given above.
+
+| Reference source | Normal forward | Normal reverse | Transpose forward | Transpose reverse |
+|---|---:|---:|---:|---:|
+| Forward | .0016698344609663 | −.0007649347579077 | .0016698344609722 | −.0007649347579066 |
+| Reverse | −.0007649347578657 | .0004259098890858 | −.0007649347578748 | .0004259098890867 |
+
+Every displayed action has absolute floating evaluation error below \(1.835\,10^{-10}\). Each normal and transpose forward field has \(H^1\) norm below 92.507816. For each reverse field the bound is 47.565897. The two normal \((16\dot\eta,\dot\kappa)\) coordinates are \((-9.39493619\,10^{-12},3.34887583\,10^{-14})\) and \((6.95870506\,10^{-12},-2.02064688\,10^{-14})\), reported to the shown digits. The two transposed multiplier pairs are \((1.03492554\,10^{-14},4.72951712\,10^{-14})\) and \((-6.20164580\,10^{-15},-3.61294938\,10^{-14})\). The reference border residual has maximum absolute entry below \(2.86\,10^{-16}\). These are computations on the explicit dyadic trials. In particular, the small border residual only measures the reference discretization. The true operator requires the material and zero-node errors, the physical active rows and the original phase.
+
+Run 48353309315 archived the southern and northern trace bundles as 16313362212 and 16314485072, the five-bubble interiors as 16313022656 and 16312344737, and the complete collection as 16312683151. Its ZIP SHA-256 is 120a40fbc79c9b918b6fd6f9e683e9ea759687af838aa1016617ac9b6fb441ec. The signed result JSON is 7e7eb36619907a43b982d57ed611bf65bcea2aa57510b1956a4fc3e5f4e67148. The collection preserves the seven actual pull records in full. Both rule blobs match those above in every record.
+
+| Job | Actual pull UTC | Main commit |
+|---|---|---|
+| assemble joint | 16:46:44.339992013 | e50629c3da6598f28b40d4dc2451dbc9e4983c48 |
+| forward south | 16:47:20.413248209 | 010a0e7447a2f1249ea960f90924dde1636d1a9b |
+| forward north | 16:47:25.120418877 | 9a629658a8e1854aac4ba58dfb6076d0260d6a55 |
+| meet joint | 17:10:35.444588823 | 7cb00e921194801fc2a0cd5b752a20a1f1f69642 |
+| recover north | 17:11:00.597981744 | 62b9ddc2bde2b04e9f3cc8d749c600fa0d6ab140 |
+| recover south | 17:11:01.980616343 | 62b9ddc2bde2b04e9f3cc8d749c600fa0d6ab140 |
+| collect joint | 17:40:00.593011367 | e4cad6b70ff8667e1eb2cbe2cd052809c785b63f |
+
+[Signed sources and four responses](r508_physical_material_integral/r633_closed_four_meridian_responses.py) · [Complete collection and pull records](https://github.com/Rogerhu12/math-research-public/actions/runs/48353309315/job/148519287958)
+
+Using the earlier true scalar Gram of the two Poisson-extended directions, add the complete negative-domain change from the four-region calculation and bound the positive-domain change by its positive semidefinite error Gram. The closed fields have
+\[
+ .00068323839<G^\#_{FF}<.00071819950,\quad
+ .00013953127<G^\#_{RR}<.00014840057,\quad
+ .00000190795<G^\#_{FR}=G^\#_{RF}<.00000774149 .
+\]
+Subtracting solely the *reference* signed reactions in the table gives normalized directional intervals \((.00019126958,.00021037159)\) and \((-.00148444647,-.00145157040)\). This comparison retains the true high-field Gram but uses the specified nominal low load and unshifted low operator. For the actual bordered matrix the mixed loads, true low field form, both gauges, the parameter columns and the phase must be combined on these same low responses. [Original high-field Gram](2026-12-09-e68bc6c3-R623-original-probe-actions-and-two-measured-positive-energies.md)
