@@ -1,0 +1,18 @@
+{
+  "name": "restore-H060-verified-K12-and-replay-original-K16-reference-order",
+  "script": "restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.json",
+    "--plan-sha256",
+    "5ab495e83137957fdacff163e9f220718da9a6f52934a89bfaa80b341252a93b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

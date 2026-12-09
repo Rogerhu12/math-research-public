@@ -6,9 +6,9 @@
 
 沿用H150/D150、PA12 E=1300 MPa、ν=.38和几何非线性/材料线弹性Koiter；原驻定2e−5及相邻2%门槛保持。每个物理计划绑定真实脚本、参数、run/job/source与归档三签，未发生的执行/归档留空。大数组只在运行归档，Git为生成代码、参数、小JSON/CSV/PNG；不提交PDF。
 
-## 本批539实际输入
+## 539保留的实际输入
 
-当前 `parameters/extension_jobs_4f20805d.json` 只有H040软270°六步/1555块续算。入口仍 `scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py` /476b0b40…；job为 `parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d_job.json`。命令中的outer、transport、inner逐级SHA绑定，原4 rings、270 min、0 cache保持。未来pure模板保存，但actual execution/archive均为null。
+539的 `parameters/extension_jobs_4f20805d.json` 只有H040软270°六步/1555块续算。入口仍 `scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py` /476b0b40…；job为 `parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d_job.json`。命令中的outer、transport、inner逐级SHA绑定，原4 rings、270 min、0 cache保持。未来pure模板保存，但actual execution/archive均为null。
 
 actual/restore直接来自538原字节交付目录 `results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/original_532_reader/`。该目录的三个H040_original_radial_and_angular_archive附件与原consumer记录完全相符，继续同目录解引用。真正数值来源是516物理ZIP，原纯读是532；538只是交付，不是重算。不要改变这三者的来源角色。
 
@@ -18,6 +18,14 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 
 执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复164历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表48856 B/7237df4b…、恢复器5116 B/beefb52e…，具体完整签名见固定复现说明。
 
-15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。现有科学文件、恢复目录表及所有程序保持。
+15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。其完整科学来源与原数值契约保持。
 
 两库规则任务仍做实际部分克隆及main pull，每次核根README、有变才读差异；不更改课题README、QUEUE或研究会话。令牌只在原生CLI环境使用，不进入源码/提交。GitHub限流时统一退避，数据保留在原归档/固定Git，恢复后续算。
+
+## 本批540的准确入口
+
+当前master含四项job，完整参数/SHA、对应原作业和静态核验见 `notes/batch540_registered_continuations_and_original_input_recovery_4f20805d.json`：H040返105°唯一完整行锚修复、H060已真K12后原K16顺序、265°原522档纯读、275°原537失败pure JSON交付。每个job的args可按原workflow替换{task}/{cache}/{grid}/{out}执行；future pure模板的实际新run/archive留空。
+
+第一Step6新增 `scripts/restore_H080_soft_sync90_657_historical_semantic_pages_4f20805d.py`（6708 B/41279506…），按 `parameters/H080_soft_sync90_657_historical_semantic_page_locations_4f20805d.json`（4576 B/32f4d598…）还原旧516九页。完整原文固定Git、原/定位bytes/SHA/blob和原actual签名均在表中；只操作对应九条工作树路径，前后索引须相等。可单独执行恢复器的 `--verify-only`，或正常运行后使用旧消费者。当前537页面不在表中。
+
+275纯交付准确CASE加入两个Step6的现有早退集合，其它CASE恢复顺序保持。交付仍核原run/job/source、步骤结论、ZIP三签和真实成员，不运行原pure或物理求解。R26实pull和规则记录见run48067951205的extension-26-rules-refresh；README无差异。

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free265-live-decisions-after-the-522-six-step-continuation",
+  "script": "read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free265_saved_tiles_and_live_decisions_after_the_522_six_step_continuation_4f20805d.json",
+    "--plan-sha256",
+    "862406ee438f325df7220b2f8d434038069e1841898de6ca1bedd2d32fb3f43e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

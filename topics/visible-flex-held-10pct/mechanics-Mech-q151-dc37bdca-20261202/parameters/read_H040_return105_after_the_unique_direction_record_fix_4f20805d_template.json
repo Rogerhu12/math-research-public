@@ -1,0 +1,45 @@
+{
+  "schema": "q151-return105-recent-total-producer-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_recent_total_gradients_after_the_unique_direction_record_fix_4f20805d.py",
+    "05106875f342a64fa8677d6c88cc00e9b7fb8950a6c6f6329ee25cc3e855d785"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
+    "bc996027687b5737a867a1059a10b4f8f6dafce0dd4f6bd92dca2e5d53dd030d"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d.json",
+    "25e043a6c6f03ff0ca1da2e734a552beb5a0845777aa53717543fad494195288"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d_job.json",
+    "3da47b24d79835831cd8ecd626bd6c7046d36b0c0c88d41bd54c74bc04399cf8"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 89519,
+    "sha256": "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+  },
+  "source_commit": null,
+  "run_id": null,
+  "job_id": null,
+  "archive": null
+}

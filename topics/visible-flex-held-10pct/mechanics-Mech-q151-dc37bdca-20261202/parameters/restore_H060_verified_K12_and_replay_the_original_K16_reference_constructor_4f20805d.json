@@ -1,0 +1,55 @@
+{
+  "schema": "q151-H060-K16-from-verified-K12-reference-input-v1",
+  "entry": [
+    "scripts/restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.py",
+    "d7a63d04d09f523bef395b1b41f8bc14ee845ac96151e9939111b8ec68641066"
+  ],
+  "seed_worker": [
+    "scripts/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.py",
+    "a07cd54b37999501f9a27f798a51648b4705081448a8e4576660a5e2a7391560"
+  ],
+  "seed_request": [
+    "parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+    "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7"
+  ],
+  "original_verified_seed": {
+    "archive": {
+      "run_id": 48238457698,
+      "job_id": 148079356067,
+      "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "archive_id": 16253833476,
+      "archive_name": "q151-extension-48238457698-1-observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+      "archive_bytes": 12055666,
+      "archive_sha256": "cf40ffb61306f6cc3c1dd4d74d998624badc24ae1ba74b66d88623c18636e75d"
+    },
+    "catalog": {
+      "file": "H060_reference_matrix_recovery.json",
+      "bytes": 2167,
+      "sha256": "db9c1a81b37d56b1c2060d86b5fa4f636f03c0d79c1ed3cc2a0ba8b24d4d2a43"
+    },
+    "request": [
+      "parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+      "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7"
+    ]
+  },
+  "continued": {
+    "archive": {
+      "run_id": 48238457698,
+      "job_id": 148079356067,
+      "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "archive_id": 16253833476,
+      "archive_name": "q151-extension-48238457698-1-observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+      "archive_bytes": 12055666,
+      "archive_sha256": "cf40ffb61306f6cc3c1dd4d74d998624badc24ae1ba74b66d88623c18636e75d"
+    },
+    "catalog": {
+      "file": "H060_reference_matrix_recovery.json",
+      "bytes": 2167,
+      "sha256": "db9c1a81b37d56b1c2060d86b5fa4f636f03c0d79c1ed3cc2a0ba8b24d4d2a43"
+    },
+    "request": [
+      "parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+      "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7"
+    ]
+  }
+}

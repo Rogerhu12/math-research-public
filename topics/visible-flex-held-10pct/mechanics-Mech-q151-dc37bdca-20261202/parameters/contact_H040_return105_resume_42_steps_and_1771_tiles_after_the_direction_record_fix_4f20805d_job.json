@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-42-steps-1771-tiles-total-gradient-source-anchor-fix",
+  "script": "contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d.json",
+    "--plan-sha256",
+    "25e043a6c6f03ff0ca1da2e734a552beb5a0845777aa53717543fad494195288",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

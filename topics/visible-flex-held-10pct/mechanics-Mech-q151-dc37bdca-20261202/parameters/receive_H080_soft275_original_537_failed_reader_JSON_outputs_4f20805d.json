@@ -1,0 +1,57 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "entry": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "case": "receive-H080-soft275-original-537-failed-reader-JSON",
+  "original_execution": {
+    "run_id": 48238457698,
+    "job_id": 148079356042,
+    "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+    "attempt": 1,
+    "case": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient"
+  },
+  "original_step_conclusions": {
+    "7": "failure",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48238457698,
+    "job_id": 148079356042,
+    "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+    "archive_id": 16254422755,
+    "archive_name": "q151-extension-48238457698-1-read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+    "archive_bytes": 10562,
+    "archive_sha256": "6072fb201e2f761c59a547bf9d0af4cd84152fd203e149091060f20f9ca2fe99"
+  },
+  "original_request": {
+    "entry": [
+      "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+    ],
+    "plan": [
+      "parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+      "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04"
+    ],
+    "job": {
+      "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+      "script": "read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_preserved_trials_after_519_4f20805d.json",
+        "--plan-sha256",
+        "9d51f55061d1f3d5f787e385425059496403f18de635a27303bfd4d9ed398c04",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "required_members": [],
+  "output_prefix": "original_537_reader",
+  "publication_budget_bytes": 150000
+}

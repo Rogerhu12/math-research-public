@@ -1,0 +1,130 @@
+{
+  "schema": "q151-H040-537-exact-direction-record-source-fix-v1",
+  "actual_failure": {
+    "execution": {
+      "run_id": 48238457698,
+      "job_id": 148079356150,
+      "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159"
+    },
+    "stop": {
+      "commit": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+      "path": "results/runs/48238457698/extension-1-H040-return105-42-steps-1771-tiles-recent-total-gradient-directions/output/H040_return105_recent_total_gradient_epoch_stop.json",
+      "bytes": 1552,
+      "sha256": "5f99329ec0530633d92bfa33b6260df7da36227976f13c7c5fbc9541ee0f6dd5",
+      "git_blob": "55a3618ccbbc9ee77a0d7231b7ac888805b22253",
+      "type": "ValueError",
+      "error": "Different original direction-record boundary"
+    },
+    "outer_origin": {
+      "commit": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+      "path": "results/runs/48238457698/extension-1-H040-return105-42-steps-1771-tiles-recent-total-gradient-directions/output/H040_return105_recent_total_gradient_epoch_origin.json",
+      "bytes": 8887,
+      "sha256": "a69a378754fe27f457d070ee033c02d3ccdc45794a20ffdd649c8a37cce775f6",
+      "git_blob": "456370c117a20a33790af6a980ec9ebdfb0ebf31"
+    },
+    "stage": "Constructing the new search class, before the original physical.run invocation. The failed execution does not supply a new accepted field."
+  },
+  "original_sources": [
+    {
+      "path": "scripts/propose_H040_return105_from_recent_total_gradients_with_scalar_inverse_seed_4f20805d.py",
+      "bytes": 21026,
+      "sha256": "1625cd44dcf78a6ad4268c97bb3b907d6a549b89e949cf3f61e04993880397d7",
+      "git_blob": "803d172ff7b167bf093a1cb55555e4806f6f7fe8",
+      "commit": "0a525079b7afa9ec5786033477fac1d4853b0159"
+    },
+    {
+      "path": "scripts/contact_H040_return105_continue_with_recent_total_gradient_proposals_4f20805d.py",
+      "bytes": 14408,
+      "sha256": "8adc5d324be90acc591274502be37e91a7bcbb21ebda459205fd4506017b22c6",
+      "git_blob": "562d24205bdee01e4df8a092fe7215d2c669ef55",
+      "commit": "0a525079b7afa9ec5786033477fac1d4853b0159"
+    },
+    {
+      "path": "scripts/read_H040_return105_recent_total_proposals_and_original_material_sources_4f20805d.py",
+      "bytes": 26151,
+      "sha256": "f67cf58b6e699aece95a51437785373defff2dbaef552ea81e5f2d948ed2f0f5",
+      "git_blob": "6847f03b83a09d5e2a476cbf72146aa701b90ab0",
+      "commit": "0a525079b7afa9ec5786033477fac1d4853b0159"
+    },
+    {
+      "path": "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "bytes": 14586,
+      "sha256": "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132",
+      "git_blob": "e0591efb2680fc44a27441deae200e78c4a99d59",
+      "commit": "5f58320d009c79f600b0ed958c5ccf9c7478a661"
+    }
+  ],
+  "exact_helper_edit": {
+    "old_line": "    anchor=\"    check(step.shape==(650,)\"",
+    "new_line": "    anchor=\"    check(step.shape==(650,) and np.isfinite(step).all() and meta['slope_Nmm']<0,'Non-descent trial direction')\"",
+    "source": "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132",
+    "old_occurrences_in_dedented_choose": 2,
+    "new_occurrences_in_dedented_choose": 1,
+    "old_matched_lines": [
+      {
+        "line": 9,
+        "text": "        check(step.shape==(650,) and raw(bank['x'])==parent['x'] and raw(bank['d'])==parent['d'] and"
+      },
+      {
+        "line": 54,
+        "text": "    check(step.shape==(650,) and np.isfinite(step).all() and meta['slope_Nmm']<0,'Non-descent trial direction')"
+      }
+    ],
+    "check_count_equals_one_preserved": true,
+    "original_saved_direction_return_preserved": true,
+    "original_final_direction_check_preserved": true
+  },
+  "source_changes": {
+    "helper": "Only the exact source anchor literal changes. All numerical functions and policy checks are byte-for-byte unchanged.",
+    "worker": "Only the helper path and SHA change in the original source; the new actual entry is obtained from its real __file__.",
+    "reader": "Only the imported actual worker and its path/SHA change; scientific and source checks are unchanged.",
+    "request": "Only entry/helper change from the published 537 request.",
+    "job": "Only real case/script/request path/hash change; original minutes, tile rings and cache remain.",
+    "future": "Only real reader/producer/request/job references change; actual execution/archive remain null."
+  },
+  "valid_parent": {
+    "receipt": [
+      "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+    ],
+    "root_received": [
+      "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+    ],
+    "archive": {
+      "run_id": 48180510588,
+      "job_id": 147881974477,
+      "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+      "archive_id": 16246146017,
+      "archive_name": "q151-extension-48180510588-1-H040-fixed-sync-return105-35-steps-385-short-trial-tiles-quality",
+      "archive_bytes": 5069402,
+      "archive_sha256": "313d5aa0077d53134bc990e646680fa4790d77ab84601b5df08de377f2488322"
+    },
+    "expected_parent_execution": [
+      48180510588,
+      147881974477,
+      "dda9c533c66134377701a5b26f9508019682d2a1"
+    ],
+    "accepted_steps": 42,
+    "pending_iteration": 42,
+    "pending_alpha": 1,
+    "uniform_done": 1771,
+    "uniform_total": 2218,
+    "direction": "00d45bb525cc11d5ae082e2a426671ee028abfd4355a3c870c53c23823f22666",
+    "trial_x": "5482a41ddb0e79f01165b4a19ff2bdcaff49626eaa8fbb85a0fb3e54dae636f0",
+    "new_current_claimed": false
+  },
+  "validation": {
+    "complete_source_SHA256_and_sizes_verified": true,
+    "exact_helper_edit_reversed_to_published_source": true,
+    "old_partial_anchor_matches_two_real_checks": true,
+    "new_full_final_check_matches_once": true,
+    "worker_and_reader_changes_limited_to_actual_implementation_references": true,
+    "original_policy_and_physics_unchanged": true,
+    "original_Armijo_stationarity_and_space_thresholds_unchanged": true,
+    "Python_compilation_performed": false,
+    "physical_computation_performed": false,
+    "numerical_probe_performed": false,
+    "independent_static_review": "Agent 428 confirmed the full final-line anchor leaves the original saved-vector return and final guard unchanged; no Python execution."
+  }
+}

@@ -1,27 +1,73 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 539,
+  "batch": 540,
   "jobs": [
     {
-      "name": "H040-soft-free270-continue-6-steps-and-1555-tiles-with-K20-ancestry",
-      "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+      "name": "H040-return105-42-steps-1771-tiles-total-gradient-source-anchor-fix",
+      "script": "contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d.json",
+        "{task}/parameters/contact_H040_return105_resume_42_steps_and_1771_tiles_after_the_direction_record_fix_4f20805d.json",
         "--plan-sha256",
-        "7dc4ee324b0e99097f2ca53ef0d36188c25a8c9b85a319c088e14d1098fb2539",
+        "25e043a6c6f03ff0ca1da2e734a552beb5a0845777aa53717543fad494195288",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
         "270",
+        "--tile-rings",
+        "4",
         "--kernel-cache-mib",
         "0"
+      ]
+    },
+    {
+      "name": "restore-H060-verified-K12-and-replay-original-K16-reference-order",
+      "script": "restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/restore_H060_verified_K12_and_replay_the_original_K16_reference_constructor_4f20805d.json",
+        "--plan-sha256",
+        "5ab495e83137957fdacff163e9f220718da9a6f52934a89bfaa80b341252a93b",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free265-live-decisions-after-the-522-six-step-continuation",
+      "script": "read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free265_saved_tiles_and_live_decisions_after_the_522_six_step_continuation_4f20805d.json",
+        "--plan-sha256",
+        "862406ee438f325df7220b2f8d434038069e1841898de6ca1bedd2d32fb3f43e",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "receive-H080-soft275-original-537-failed-reader-JSON",
+      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/receive_H080_soft275_original_537_failed_reader_JSON_outputs_4f20805d.json",
+        "--plan-sha256",
+        "ff76b57fa8c59e9ccf194df3eb4bfc33b124f6608b8f043db8c162bded04a64f",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

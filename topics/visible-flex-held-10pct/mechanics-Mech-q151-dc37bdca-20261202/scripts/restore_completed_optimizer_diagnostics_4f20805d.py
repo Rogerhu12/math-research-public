@@ -47,9 +47,12 @@ def main():
     import os
     if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures",
                                   "receive-H040-soft270-pure-JSON-from-original-532-archive",
-                                  "receive-rules-R25-JSON-from-original-successful-archive"):
+                                  "receive-rules-R25-JSON-from-original-successful-archive",
+                                  "receive-H080-soft275-original-537-failed-reader-JSON"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
+    from restore_H080_soft_sync90_657_historical_semantic_pages_4f20805d import run as restore_h080_historical_semantic_pages
+    restore_h080_historical_semantic_pages()
     from restore_original_H080_fixed_free_native_cycle_location_4f20805d import run as restore_h080_fixed_free_native_cycle
     restore_h080_fixed_free_native_cycle()
     from restore_original_H080_soft_free_native_cycle_location_4f20805d import run as restore_h080_soft_free_native_cycle
