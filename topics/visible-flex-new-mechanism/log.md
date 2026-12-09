@@ -123,3 +123,6 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - 2026-12-09 B：外突77真物松端姿45步后按自己D重价半转四标.302021、焦1.081944，固定g误.436552；双反射同尺度双时相.337444、焦1.2766。新反射势充分门及实际两矩网见完整正文。
 
 - [复合平行面在487个独立时刻通过两侧有限管检验](results/R940-a-second_signed_parallel_clears_every_sampled_ordered_cut_after_the_special_conformal_period_return.md)，全有序弦.995576、真焦.999635，原固定张量误差.598850，两分量周期漂移.020081/.006252。
+
+- [复合平行面全域正材图](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md) 全时行列式守住.7358，413时完整谱.50372至1.50862。
+- [三种新初形独立回真周期](results/R940-three-independent-initial-parallels-match-their-own-two-physical-periods-and-expose-higher-focal-curvature.md)，各自面积/直径/全初度量重付，三者独立曲率均超限。

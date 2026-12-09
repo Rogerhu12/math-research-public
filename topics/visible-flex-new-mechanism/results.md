@@ -217,3 +217,6 @@
 - [Open-chart ordinary and opposite rolling balls from the actual two-jet and the interior first-contact reduction](./results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md). Equal triangle integrals give a continuous near-pair certificate up to an open cap boundary.
 
 - [复合平行面在487个独立时刻通过两侧有限管检验](results/R940-a-second_signed_parallel_clears_every_sampled_ordered_cut_after_the_special_conformal_period_return.md)，全有序弦.995576、真焦.999635，原固定张量误差.598850，两分量周期漂移.020081/.006252。
+
+- [复合平行面全域正材图](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md) 全时行列式守住.7358，413时完整谱.50372至1.50862。
+- [三种新初形独立回真周期](results/R940-three-independent-initial-parallels-match-their-own-two-physical-periods-and-expose-higher-focal-curvature.md)，各自面积/直径/全初度量重付，三者独立曲率均超限。

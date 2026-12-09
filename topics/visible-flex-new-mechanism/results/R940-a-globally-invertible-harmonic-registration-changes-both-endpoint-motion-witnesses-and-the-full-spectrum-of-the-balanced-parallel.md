@@ -1,0 +1,15 @@
+# A globally invertible material registration on the balanced parallel
+
+The [physical surface](R940-a-second_signed_parallel_clears_every_sampled_ordered_cut_after_the_special_conformal_period_return.md) stays fixed. At 167 times we compute two harmonic lifts on a $41\times49$ torus and represent the periodic part of each lift by a cardinal quintic spline with dyadic control values of denominator $2^{36}$. Smoothstep interpolation is a convex combination between consecutive times. The fixed data define the material chart $Z_t(q)=q+u_t(q)$, whether or not the finite approximation is exactly harmonic. No shrinkage of the control field was needed.
+
+On each continuous spatial knot cell, each first derivative is a convex combination of the relevant grid-scaled adjacent control differences. We take the two neighboring time controls together, round the derivative bounds outward to denominator $2^{18}$ and bound both products in the $2\times 2$ determinant with signed integer arithmetic. All intermediate integers fit in the checked range. This proves
+$$
+\det DZ_t\ \geq\frac{50563819036}{68719476736}>0.7358
+$$
+on the entire material torus and every real time. The identity linear part makes the local diffeomorphism a degree-one covering. Thus its inverse is globally single-valued.
+
+The new world movie in the material coordinates $z$ is $F_t(Z_t^{-1}(z+\tau_t))$. We choose a continuous lifted translation path and a single positive comparison tensor $\rho(z)H_0^{-1}$, with $\rho$ the exponential of a periodic quintic. At the endpoints we tried every one of 725 discrete translations and found 390 with both finite signed motion witnesses above $.302D_0$. The selected translation at the last time is approximately $(.04,-.03448275862)$. Its two weighted world Procrustes distances are $.3250538968D_0$ and $.3608298298D_0$, evaluated anew after the inverse maps. These are numerical material bounds pending the individual directed position enclosures. The unmarked motion retains the strict old absolute bound $.06738584$ because the endpoint images are unchanged.
+
+The full generalized eigenvalues measured at 413 times and 1,833 independent sites span $[.5037227684,1.5086194420]$. The defining-node peak is .4913526181. This comparison includes the complete inverse-chart Jacobian, with maximal observed inverse residual $1.99\cdot10^{-12}$. The target and registration leave a substantial metric error. The physical focal and ball prices of the balanced parallel remain finite tests.
+
+[Actual chart, inverse, continuous determinant and fixed-metric source](../scripts/r940_register_the_balanced_post_conformal_torus_by_globally_positive_harmonic_charts_one_fixed_density_and_motion_checked_translations.py), blob 9840b838078df937961b869a7084ccd64652e7c2. Native 48310994763, job 148327801360, artifact 16288781876, 3,019,935 bytes, SHA-256 e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075. The artifact contains the defining integer material controls, the translation path, positive density, period matrices and both new motion weights.
