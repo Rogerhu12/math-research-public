@@ -88,3 +88,12 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 [561b9684北新high及tight mixed](notes/2026-12-09-e68bc6c3-R623-northern-pressure-radii-and-two-high-extensions.md)已给原high四北范.002928807/.003706720/.003123975/.003957776；新两high实际energy 9.356202e−6/2.433472e−6，须配对应新signed中心。[c2eef70b南全355真系数/两端极mean](notes/2026-12-09-e68bc6c3-R623-southern-material-coefficient-grams-and-the-observable-polar-means.md)已证明μL₀U_H,0在direct mixed与DWR间精确共用，非mean/帽余仍全部付。新的两端mixed与完整南4097 high已产，继续同一S的负域、root移动、参数/phase、Z及skew；南名义157–159大项正在同P4逐频分能，不能把单项上界当实际下界。
 
 [1eb5cb6c七区费用](notes/2026-12-09-e68bc6c3-R628-retained-source-costs-on-seven-meridian-intervals.md)已精确分配512原格并重加补集；run48285954951已完成Q160实际g/g′/原输入prepare，32个真联合弱源包运行，原四格按SHA复用。辅助极帽d,A的重选也已进入同Dirichlet回价新reader；必须重算整个geom并经R484两差分回到同一准确P(V_b)，不得改变真实场、Cauchy、帽、北η或gauges。
+
+
+## 11:54接续：实际北首项与共同355物理压力已闭
+
+[7032d706完整北physical首插入](notes/2026-12-09-e68bc6c3-R624-complete-physical-northern-first-insertion.md)在共同s0=.0000038249、四时间块/双空间交叉中保同一incident foot，N−N0、两真密度、foot、label/sine和全部固定s缝均入。J2^22/24/26负余>.1056/1.2547/1.6959，47+29门Actions全过。该core的实际time/密度缺口移除；下一是其全ordered histories、其余光程、原端口和真正finite边值，首项符号不是全逆。
+
+[57291e4e南全频pressure](notes/2026-12-09-e68bc6c3-R623-fourier-weighted-pressures-for-all-southern-material-traces.md)同原P4名义+rootpad全355核<17.432；[405bdea6共同355矩阵](notes/2026-12-09-e68bc6c3-R623-common-bernstein-bounds-for-the-complete-material-pressures.md)保完整403×355/mean/六权/两signed列，细档35Σ两翼单位平方四档<.000053458/.000062368/.000059426/.000070394，粗FFT档亦过物理子门。全负域、4+8边框、正常规范/转置参数、phase、连续Z及真实skew仍须接同一S；R581的35和R按同一见证付，不复用正额，两ray不自动控制非对称S。
+
+[6fe72e91真实帽conormal](notes/2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md)闭两cut2.430166e−14/3.141865e−14、held H1<7.10479e−9，仍为非零方程的后验；七区508新格/4复用全部signed源、补集/两帽/aux继续，23片不能冒作32片全Γ。完整uniform强Gauss球与同g双真开握族仍待。
