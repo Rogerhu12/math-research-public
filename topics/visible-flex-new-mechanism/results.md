@@ -191,3 +191,5 @@
 - [椭圆腰439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：405母的整平片真实移动与34步，独立上下Gram误.162508/.160999，焦<.98520；芯外精确解与此物整管另欠。
 
 - [Shallow rigid shell for a tall outward annulus and a finite-phase material witness](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md). The three chord bounds give the new outward closure. A stationary diameter and a true latitude centroid yield an all-isometry displacement test.
+
+- [The complete joined cap, finite world Gram cones and the rationally curvature-bounded meridian target](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md).
