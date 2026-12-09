@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-actual-539-field-and-saved-material",
+  "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_actual_539_field_and_saved_material_after_K20_recovery_4f20805d.json",
+    "--plan-sha256",
+    "7c7d4cabcd38fc7efb6d4e167cd00381d69ed40725c7c2f2215da66ebe52dcee",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "q151-exact-historical-batch-record-page3-review-v1",
+  "immutable_source": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+  "scope": "14 complete historical administrative JSON records, batches 539 through 553; batch 544 is smaller than 10000 bytes and batch 554 remains unchanged",
+  "original_files": 14,
+  "original_bytes": 327814,
+  "locator_bytes": 9358,
+  "registry": [
+    "parameters/registered_historical_batch_record_locations_page3_4f20805d.json",
+    5508,
+    "5f271d13a60f30199f9cf1dbcb1d9444d282e47a6aba0e2c3422956cd5cb60b5",
+    "3638c159f517dbc3f4d209e4b557caaa126e0782"
+  ],
+  "helper": [
+    "scripts/restore_registered_historical_batch_records_page3_4f20805d.py",
+    5120,
+    "bc85fcfc1520a11b90bb923e70390109ade73862f291df033922cab5d37ac021",
+    "e0f5bc24a15f2ab556f39f03b8704d4844fa902f"
+  ],
+  "unchanged_page2_registry": [
+    "parameters/registered_historical_reception_source_locations_page2_4f20805d.json",
+    51457,
+    "9f6ebd802e2f3842dd8ffc6aa720bab462e6074d7c1226a4cfc3c3441d067906"
+  ],
+  "helper_template": [
+    "scripts/restore_registered_historical_reception_sources_page2_4f20805d.py",
+    5122,
+    "c1e9434ee0d8ba08aa597c6cf82b2386a68cc6851c4113abea030d3e72a7bee3",
+    "214572ab17027195e7899877769e67fab3cf33ec"
+  ],
+  "helper_exact_replacements": [
+    [
+      "\"\"\"Restore the exact registered historical reception sources; no program is executed.\"\"\"",
+      "\"\"\"Restore exact registered historical batch records; no program is executed.\"\"\""
+    ],
+    [
+      "REGISTRY = \"parameters/registered_historical_reception_source_locations_page2_4f20805d.json\"",
+      "REGISTRY = \"parameters/registered_historical_batch_record_locations_page3_4f20805d.json\""
+    ],
+    [
+      "REGISTRY_BYTES = 51457",
+      "REGISTRY_BYTES = 5508"
+    ],
+    [
+      "REGISTRY_SHA256 = \"9f6ebd802e2f3842dd8ffc6aa720bab462e6074d7c1226a4cfc3c3441d067906\"",
+      "REGISTRY_SHA256 = \"5f271d13a60f30199f9cf1dbcb1d9444d282e47a6aba0e2c3422956cd5cb60b5\""
+    ],
+    [
+      "table[\"schema\"] == \"q151-immutable-historical-reception-source-locations-v1\"",
+      "table[\"schema\"] == \"q151-immutable-historical-batch-record-locations-v1\""
+    ],
+    [
+      "require((BASE / \"scripts\").is_dir() and not (BASE / \"scripts\").is_symlink(),\n            \"Different receiving-program parent\")",
+      "require((BASE / \"notes\").is_dir() and not (BASE / \"notes\").is_symlink(),\n            \"Different batch-record parent\")"
+    ],
+    [
+      "require(len(parts) == 2 and parts[0] == \"scripts\"\n                and re.fullmatch(r\"[A-Za-z0-9_][A-Za-z0-9_.-]*\\.(?:mjs|py)\", parts[1])",
+      "require(len(parts) == 2 and parts[0] == \"notes\"\n                and re.fullmatch(r\"batch(?:539|54[0-9]|55[0-3])_[A-Za-z0-9_.-]+_4f20805d\\.json\", parts[1])"
+    ],
+    [
+      "help=\"One registered task-relative script path; repeat as needed.\"",
+      "help=\"One registered task-relative batch-record path; repeat as needed.\""
+    ]
+  ],
+  "first_hook_original": [
+    "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+    7721,
+    "fb2a492668b6e25c78c045c1d36420bac6c413f83755d448959a7691d8eb81b3",
+    "38c1fbb4acca9abc5f0a317256a6aae06f4eae3d"
+  ],
+  "first_hook_added": "    from restore_registered_historical_batch_records_page3_4f20805d import run as restore_historical_batch_records_page3\n    restore_historical_batch_records_page3()\n",
+  "first_hook_inverse_matches_original": true,
+  "front_direct_reference_checks": {
+    "paths": [
+      "notes/batch543_original_275_readback_and_preserved_reference_inputs_4f20805d.json",
+      "notes/batch545_signed_material_cursor_and_original_H020_readback_4f20805d.json",
+      "notes/batch541_preserved_grip_work_and_total_gradient_continuations_4f20805d.json",
+      "notes/batch542_same_point_gate_and_original_work_recovery_4f20805d.json",
+      "notes/batch553_actual_H060_F51_relaxation_from_the_complete_primary_field_4f20805d.json",
+      "notes/batch546_H020_complete_original_JSON_publication_budget_4f20805d.json",
+      "notes/batch540_registered_continuations_and_original_input_recovery_4f20805d.json",
+      "notes/batch539_original_grip_readbacks_and_active_continuations_4f20805d.json",
+      "notes/batch551_completed_H060_primary_and_eleven_step_sync310_with_exact_H020_owner_4f20805d.json",
+      "notes/batch547_eleven_step_contact_continuation_and_original_matrix_inputs_4f20805d.json",
+      "notes/batch549_original_H020_summary_and_total_secants_with_sync310_readback_4f20805d.json",
+      "notes/batch550_H080_two_neighbours_in_the_same_physical_space_4f20805d.json",
+      "notes/batch552_original_historical_readback_locations_for_current_output_capacity_4f20805d.json",
+      "notes/batch548_actual_free50_47_steps_and_preserved_historical_dependencies_4f20805d.json"
+    ],
+    "consumers": [
+      "scripts/recover_inputs.py",
+      "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py"
+    ],
+    "matching_current_original_blobs": [
+      "e3a8cf32a1038d95b361950ee1b612e83f37c2bb",
+      "17fbb0c5076be2a8f7f84665ae93087e7a9fb5c8"
+    ],
+    "found": []
+  },
+  "workflow_change": false,
+  "early_return_sets_changed": false,
+  "worktree_restoration": "exact fixed Git bytes, SHA256 and Git blob checked; Git index remains each locator",
+  "checks": [
+    "Each of 14 original files was obtained as one complete UTF-8 JSON object below 100000 bytes and matched the current/fixed-554 Git blob.",
+    "Registry original and location identities are verified before restoration; all restored originals are verified again afterwards.",
+    "No numerical source, accepted state, physical parameter, trial, artifact or threshold is changed."
+  ],
+  "runtime_execution_performed": false,
+  "new_job": false,
+  "new_integrations": 0
+}

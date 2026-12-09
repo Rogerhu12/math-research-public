@@ -25,8 +25,8 @@ ORIGINAL_REQUEST = ['parameters/contact_H080_fixed_sync_return310_continue_seven
 NATIVE = ['scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py',
           'a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a']
 
-FRAME_ACCESS = ["scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py","132c9a63784384416d6436f1b3132eb8bb0e22afa6b2de5127694b89922228c5"]
-FRAME_REQUEST = ["parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json","1f427b91de9e73f6156ed3b9f5d74296217ac79c9089f708396359ac1ebd4fad"]
+FRAME_ACCESS = ["scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py","f3c59d0b64b5c777e740f756df1986a06393162b4702e2adfacb24655641c06d"]
+FRAME_REQUEST = ["parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json","93d916134527370b9a61fded6076cceded293cf7ec2296bf7a456e722f19c550"]
 
 
 def check(ok, message):

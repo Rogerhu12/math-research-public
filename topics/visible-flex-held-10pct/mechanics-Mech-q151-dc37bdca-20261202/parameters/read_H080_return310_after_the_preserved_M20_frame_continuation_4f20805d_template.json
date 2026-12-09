@@ -2,11 +2,11 @@
   "schema": "q151-H080-return310-real-preserved-M20-frame-readback-v1",
   "entry": [
     "scripts/read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
-    "b40b8b7679ec005e355c67bc3d5a5c21284b548a9ef291ab146d63b685d83e50"
+    "e6cd61680ea13b072c7a2e9dc89e9c86908e507c7286b779579c5dd33886b20b"
   ],
   "producer": [
     "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
-    "debff22666c37b647612da0a891d4b68d5aef9aaf05fafcb46ec5d68ec15cdcf"
+    "a97afc3f3234a7a93e66ae9e3e8e89afd445a2d3fb3b281460723bf8aed9fd2e"
   ],
   "inner_reader": [
     "scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
@@ -22,11 +22,11 @@
   ],
   "physical_request": [
     "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json",
-    "ed75014750343c3c01ad745f69cfdb44bf77d172222d3ec7196fb79224e4d4bf"
+    "be51a7d7aac9d65738d9fabf446a504a8c1eaf255cdc0cb944961674ce880b62"
   ],
   "physical_job": [
     "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d_job.json",
-    "a99a7576632663cc4d2aaac9944b73a84e2f9eaace363500d04c8db7c330e195"
+    "f6c33a451782b6fafa8552e0eb43f1f9117efd1aa2e4a3ab68697fac2bda4210"
   ],
   "previous_receipt": [
     "results/runs/48275867704/extension-1-read-H080-fixed-sync-return310-after-the-532-native-cycle-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",

@@ -2,7 +2,7 @@
   "schema": "q151-H080-return310-signed-M20-frame-access-v1",
   "entry": [
     "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
-    "132c9a63784384416d6436f1b3132eb8bb0e22afa6b2de5127694b89922228c5"
+    "f3c59d0b64b5c777e740f756df1986a06393162b4702e2adfacb24655641c06d"
   ],
   "consumer": [
     "scripts/contact_H080_measured_M20_phase_parent_4f20805d.py",
@@ -776,6 +776,10 @@
     {
       "before": "              and sf['original']==base['final'] and sf['augmented']==t['initial'] and raw(base_x)==origin['x_sha256']\n",
       "after": "              and sf['original']==base['final'] and sf['augmented']==t['initial'] and endpoint_registration['x_sha256']==origin['x_sha256']\n"
+    },
+    {
+      "before": "              raw(d)==q['d_sha256']==end['d_sha256']==raw(base_d) and np.array_equal(d,np.zeros(2)),'Different true M20 source equilibrium')\n",
+      "after": "              raw(d)==q['d_sha256']==end['d_sha256']==endpoint_registration['d_sha256'] and np.array_equal(d,np.zeros(2)),'Different true M20 source equilibrium')\n"
     }
   ],
   "scope": "Deliver only the actually verified unchanged A/W/H0 frame. The original endpoint and four old force arrays are not reread; their signed metadata remains source provenance. The actual phase field and its current derivatives are still read and checked by the unchanged remainder of read_parent. This does not reconstruct or verify archive 15831115267."

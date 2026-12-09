@@ -1,6 +1,6 @@
 {
   "schema": "q151-H080-return310-158311-frame-only-recovery-source-review-v1",
-  "status": "Prepared for review; no Python, material integration or physical execution was performed by this preparation.",
+  "status": "Minimal follow-up after actual 554 initialization NameError; the amended implementation has not been run.",
   "actual_failure": {
     "run_id": 48281265843,
     "job_id": 148224247495,
@@ -161,7 +161,7 @@
   },
   "why_the_consumer_can_be_narrowed": {
     "base_x_use": "Only raw(base_x)==origin['x_sha256'] in one source-registration check; no downstream numerical use.",
-    "base_d_use": "No downstream use in read_parent.",
+    "base_d_use": "The original read_parent has one historical raw(base_d) identity comparison against its actual phase d. The 554 adaptation omitted that replacement and raised NameError. It now compares the actual phase d raw hash to the old endpoint d payload hash from the signed original manifest; no old base_d array is invented or returned.",
     "old_gradient_use": "No downstream numerical use in read_parent.",
     "numerical_inputs_delivered": "The same A/W/H0 arrays, verified from each original NPZ, each raw payload and each assembled whole-array hash.",
     "historical_endpoint": "Exact original manifest payload identity, explicitly not a freshly read endpoint array.",
@@ -175,6 +175,10 @@
     {
       "before": "              and sf['original']==base['final'] and sf['augmented']==t['initial'] and raw(base_x)==origin['x_sha256']\n",
       "after": "              and sf['original']==base['final'] and sf['augmented']==t['initial'] and endpoint_registration['x_sha256']==origin['x_sha256']\n"
+    },
+    {
+      "before": "              raw(d)==q['d_sha256']==end['d_sha256']==raw(base_d) and np.array_equal(d,np.zeros(2)),'Different true M20 source equilibrium')\n",
+      "after": "              raw(d)==q['d_sha256']==end['d_sha256']==endpoint_registration['d_sha256'] and np.array_equal(d,np.zeros(2)),'Different true M20 source equilibrium')\n"
     }
   ],
   "runtime_scope": {
@@ -244,45 +248,97 @@
   "files": [
     {
       "path": "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
-      "bytes": 24820,
-      "sha256": "132c9a63784384416d6436f1b3132eb8bb0e22afa6b2de5127694b89922228c5",
-      "git_blob": "56e15eacb1974606aa3f5872cb0098c620f9b8fc"
+      "bytes": 25091,
+      "sha256": "f3c59d0b64b5c777e740f756df1986a06393162b4702e2adfacb24655641c06d",
+      "git_blob": "1dc016f53d16ff28ed873e591077c6357fb2b644"
     },
     {
       "path": "parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json",
-      "bytes": 28467,
-      "sha256": "1f427b91de9e73f6156ed3b9f5d74296217ac79c9089f708396359ac1ebd4fad",
-      "git_blob": "5df6911582e841f9c9a2627f98929b4b41356dd9"
+      "bytes": 28824,
+      "sha256": "93d916134527370b9a61fded6076cceded293cf7ec2296bf7a456e722f19c550",
+      "git_blob": "11b69fe33c8ea13bd101ae63c46e027cfa6fb802"
     },
     {
       "path": "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
       "bytes": 8208,
-      "sha256": "debff22666c37b647612da0a891d4b68d5aef9aaf05fafcb46ec5d68ec15cdcf",
-      "git_blob": "b63ec2bf9a9073b462e59ac08ff8ed922d976a62"
+      "sha256": "a97afc3f3234a7a93e66ae9e3e8e89afd445a2d3fb3b281460723bf8aed9fd2e",
+      "git_blob": "cf6df5eafa0f988c559b2eb7b4fddf025aa1d78c"
     },
     {
       "path": "scripts/read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
       "bytes": 12684,
-      "sha256": "b40b8b7679ec005e355c67bc3d5a5c21284b548a9ef291ab146d63b685d83e50",
-      "git_blob": "2f29710bd23b6269b50e86da92eca299096093aa"
+      "sha256": "e6cd61680ea13b072c7a2e9dc89e9c86908e507c7286b779579c5dd33886b20b",
+      "git_blob": "57a5736acd4dc1b40fd28305f2e0c112d9dcc1a7"
     },
     {
       "path": "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json",
       "bytes": 1930,
-      "sha256": "ed75014750343c3c01ad745f69cfdb44bf77d172222d3ec7196fb79224e4d4bf",
-      "git_blob": "e7e0920223c2935055d681272a7c2f74fb10caaf"
+      "sha256": "be51a7d7aac9d65738d9fabf446a504a8c1eaf255cdc0cb944961674ce880b62",
+      "git_blob": "2d4ad7c2c6d722d15d17883ac05d91a84b0d9663"
     },
     {
       "path": "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d_job.json",
       "bytes": 610,
-      "sha256": "a99a7576632663cc4d2aaac9944b73a84e2f9eaace363500d04c8db7c330e195",
-      "git_blob": "30ed69f944f38c1b024fd1c6daa31a8a4390a2eb"
+      "sha256": "f6c33a451782b6fafa8552e0eb43f1f9117efd1aa2e4a3ab68697fac2bda4210",
+      "git_blob": "478f97b91979b78e1286cf2fc015cb8244f33584"
     },
     {
       "path": "parameters/read_H080_return310_after_the_preserved_M20_frame_continuation_4f20805d_template.json",
       "bytes": 1880,
-      "sha256": "3af25108c363fea26324afe2928aedbbb21c1e64b34edc355ed3d03b2d1f5434",
-      "git_blob": "00b1c154ffffd4b43f0fe7b3a4786ccf4dd6752e"
+      "sha256": "b935c8e5485a0d610c6c5b00239de2076d32ec7992208c3eab628416cd2a3f5a",
+      "git_blob": "50259b80435ba91d2764fbdd6fd185a3afb07e9b"
     }
-  ]
+  ],
+  "followup_after_554": {
+    "actual_execution": {
+      "run_id": 48290685984,
+      "job_id": 148257149374,
+      "source_commit": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+      "case": "H080-return310-eleven-steps-13-tiles-preserved-M20-frame"
+    },
+    "archive": {
+      "run_id": 48290685984,
+      "job_id": 148257149374,
+      "source_commit": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+      "archive_id": 16277721890,
+      "archive_name": "q151-extension-48290685984-1-H080-return310-eleven-steps-13-tiles-preserved-M20-frame",
+      "archive_bytes": 4263272,
+      "archive_sha256": "9d4e59e7116b8af9591682af5c9cddfdcd01c84cbd9f8757b60fc0c0fe1bb5aa",
+      "expired": false
+    },
+    "official_log": {
+      "bytes": 553594,
+      "sha256": "ce50e6601e4a6e43cd3f7cca7d2d1c12dd7e82aa77b5da7f1443a8bd65dd5181",
+      "step7_started_at": "2026-12-09T11:32:11Z",
+      "step7_completed_at": "2026-12-09T11:32:24Z"
+    },
+    "actual_exception": {
+      "time": "2026-12-09T11:32:24.2809851Z",
+      "type": "NameError",
+      "message": "name 'base_d' is not defined",
+      "source": "access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py::actual_phase_parent",
+      "function": "read_parent",
+      "line": 30
+    },
+    "new_consumer_replacement": {
+      "before": "              raw(d)==q['d_sha256']==end['d_sha256']==raw(base_d) and np.array_equal(d,np.zeros(2)),'Different true M20 source equilibrium')\n",
+      "after": "              raw(d)==q['d_sha256']==end['d_sha256']==endpoint_registration['d_sha256'] and np.array_equal(d,np.zeros(2)),'Different true M20 source equilibrium')\n"
+    },
+    "unchanged": [
+      "The actual phase d array is still read through raw_arrays with its original archive/payload identity.",
+      "raw(d)==q['d_sha256']==end['d_sha256'] and np.array_equal(d,np.zeros(2)) remain exact original checks.",
+      "The original endpoint d hash is taken from the genuine original run manifest payload table, already checked against the signed original registration.",
+      "No old endpoint or old force array is reconstructed; the 49 actual preserved frame members and their checks are unchanged.",
+      "The next physical request retains the original valid eleven accepted steps and thirteen material tiles; failed 554 is not a new numerical predecessor."
+    ],
+    "static_validation": {
+      "three_original_consumer_anchors_unique": true,
+      "inverse_restores_original_consumer": true,
+      "remaining_base_x_or_base_d_references": false,
+      "helper_only_replacement_tuple_changed": true,
+      "outer_only_helper_request_identity_changes": true,
+      "pure_only_outer_identity_changed": true,
+      "runtime_or_compile_test_performed": false
+    }
+  }
 }

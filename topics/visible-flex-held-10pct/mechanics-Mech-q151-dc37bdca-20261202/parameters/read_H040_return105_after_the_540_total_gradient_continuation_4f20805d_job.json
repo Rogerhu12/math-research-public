@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-the-540-total-gradient-continuation",
+  "script": "read_H040_return105_recent_total_gradients_after_the_unique_direction_record_fix_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_540_total_gradient_continuation_4f20805d.json",
+    "--plan-sha256",
+    "3759c74cbcabf67f34552d54a5435e2caf011482a24981efa329f77b221c72e2",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
