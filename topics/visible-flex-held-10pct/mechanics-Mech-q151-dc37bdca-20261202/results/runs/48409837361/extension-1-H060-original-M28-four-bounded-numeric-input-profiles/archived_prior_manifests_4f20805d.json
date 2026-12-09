@@ -1,0 +1,8 @@
+{
+  "source_commit": "772ecec49928e7176577e2dc7bba0f89119aa7dc",
+  "retained_current_manifest": "results/runs/48409837361/extension-1-H060-original-M28-four-bounded-numeric-input-profiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3075,
+  "tracked_directory_before_bytes": 199755936,
+  "registry_sha256": "d18299d9e830e57acd30a3856342fcae531771f74251efd9b4c6d562fae8371d"
+}
