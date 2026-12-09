@@ -1,0 +1,14 @@
+{
+  "parent_field_audit": 48253374329,
+  "parent_world": 48248867071,
+  "finite_metric": "both signed Loewner supports (linear full three-entry common tensor)",
+  "active_rediscovery": "all 301 held times; add true trial rays and all rejected large-step focal/rolling sites",
+  "stages": 2,
+  "coefficient_time_knots": 13,
+  "required_working_radius": [
+    9531,
+    10000
+  ],
+  "geometry_first_if_new_sites_violate": true,
+  "all_reported_trials_repriced": true
+}

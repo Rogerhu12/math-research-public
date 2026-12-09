@@ -1,0 +1,43 @@
+name: Fit the missing periodic mixed jets on the actual expanded torus with physical curvature reserve
+on:
+  workflow_run:
+    workflows: ["Audit the actual supported torus on the 301-phase expanded time and material bank"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    if: ${{ github.event.workflow_run.id == 48253374329 && github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 646bd62058f7940b0cb763bf44e85b6e5f5b6f19
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_rebuild_one_complete_periodic_spatial_torus_from_the_selected_four_physical_steps_and_enclose_its_own_endpoint_diameters.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_missing_mixed_jets_of_a_complete_periodic_torus_to_true_irregular_spatial_data_and_a_curvature_reserve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_true_marked_intrinsic_paths_on_a_periodic_biquintic_torus_by_rational_restriction_to_degree_ten_curves.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: actual-expanded-301-phase-world-fields-and-independent-geometry-after-four-anchored-full-tensor-steps
+          run-id: '48253374329'
+          path: parent
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_fit_the_missing_mixed_jets_of_a_complete_periodic_torus_to_true_irregular_spatial_data_and_a_curvature_reserve.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fitted-301-phase-spatial-torus-with-a-curvature-reserve-and-independent-endpoint-bounds
+          path: closed-spatial-torus-with-fitted-mixed-jets-and-a-normal-curvature-reserve*

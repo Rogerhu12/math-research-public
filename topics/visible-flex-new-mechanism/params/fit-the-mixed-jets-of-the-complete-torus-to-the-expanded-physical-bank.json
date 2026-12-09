@@ -1,0 +1,22 @@
+{
+  "true_parent_run": 48253374329,
+  "quantization": 34359738368,
+  "radius": 0.9531,
+  "nodal_curvature_target": 1.0292728989612843,
+  "retained_irregular_fraction": "six sevenths",
+  "held_sites": "one seventh plus five off-nodal positions per spatial cell",
+  "normalized_mixed_orders": [
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ]
+}
