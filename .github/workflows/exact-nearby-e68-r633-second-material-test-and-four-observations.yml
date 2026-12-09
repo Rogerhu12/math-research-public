@@ -1,0 +1,103 @@
+name: Price the second original material test and recover the true four-observation Gram
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-second-material-test-and-four-observations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      STEM: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull current main and read both applicable rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          rec={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()}
+          for name,path,old in [('root','README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topic','topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              actual=open(path,'rb').read()
+              rec[name]=now
+              if now!=old:
+                  subprocess.run(['git','diff',old,now],check=False)
+                  raise SystemExit('applicable README changed')
+          print('SECOND_MATERIAL_ACTION_ACTUAL_PULL',json.dumps(rec,sort_keys=True),flush=True)
+          open('rules.json','w').write(json.dumps(rec,sort_keys=True)+'\n')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check source and retrieve the six preserved input packages
+        run: |
+          set -euo pipefail
+          python -m py_compile "$STEM/r633_four_true_material_gram.py" "$STEM/r633_second_material_replacement.py" "$STEM/r633_first_projected_material_source.py" "$STEM/r633_second_projected_material_source.py"
+          echo "32e44a76d46c8c3e08340d688382a1d3f60f78a682f9b2c8c1e7d13c4b05b70a  $STEM/r633_first_projected_material_source.py" | sha256sum -c -
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          mkdir input result
+          cp rules.json result/
+          python - <<'PY'
+          import os,pathlib,subprocess
+          inputs={'smooth':16301137593,'bands':16334807046,'compact':16321243683,'terminal':16343290690,'proposal09':16342140878,'proposal16':16340109582}
+          for name,artifact in inputs.items():
+              with pathlib.Path('input',name+'.zip').open('wb') as f:
+                  subprocess.run(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{artifact}/zip"],stdout=f,check=True)
+          PY
+      - name: Evaluate the actual second test and the disjoint trace Gram
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,pathlib,zipfile
+          with zipfile.ZipFile('input/bands.zip') as z:
+              p,=[m for m in z.namelist() if m.split('/')[-1]=='two-band-material-returns.jsonl']
+              data=z.read(p)
+          assert hashlib.sha256(data).hexdigest()=='e67293f1e9434f003f9fa54d621bef7fe3d1c95d783c0d3803f9fa6c17e9a528'
+          pathlib.Path('input/bands.jsonl').write_bytes(data)
+          PY
+          python "$STEM/r633_second_projected_material_source.py" input/bands.jsonl > result/second-projected-source.json
+          python "$STEM/r633_second_material_replacement.py" input/smooth.zip input/bands.zip > result/second-material-replacement.json
+          python "$STEM/r633_four_true_material_gram.py" input/compact.zip input/terminal.zip input/proposal09.zip input/proposal16.zip > result/four-true-trace-gram.json
+          python - <<'PY'
+          import json,pathlib
+          from fractions import Fraction as F
+          root=pathlib.Path('result')
+          source=json.loads((root/'second-projected-source.json').read_text())
+          print('FULL_SECOND_PROJECTED_SOURCE',json.dumps(source,sort_keys=True))
+          extra=json.loads((root/'second-material-replacement.json').read_text())
+          for i,row in enumerate(extra['totals']):print('SECOND_ACTUAL_REPLACEMENT',i,{k:float(F(v)) for k,v in row.items()})
+          for patch in extra['patches']:
+              print('SECOND_LOCAL_TRUE_JUMPS',patch['start'],[float(F(v)) for v in patch['jumps']])
+              for x in patch['records']:
+                  print('TRUE_COSINE_VALUE_BOUND',x['cell'],[float(F(v)) for v in x['wiener']])
+          gram=json.loads((root/'four-true-trace-gram.json').read_text())
+          print('FOUR_ORIGINAL_OBSERVATIONS_LOWER',float(F(gram['lowerEigen'])),[[float(F(s)) for s in a] for a in gram['lowerGram']])
+          for x in gram['candidates']:
+              print('EXPLICIT_C2_MATERIAL_TRIAL',x['node'],float(F(x['H1Squared'])),float(F(x['traceSelf'])),[float(F(v)) for v in x['oldMaterialRieszCenter']],[float(F(v)) for v in x['oldMaterialRieszError']])
+          PY
+          sha256sum result/*.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: second-material-action-and-four-observations-${{ github.run_id }}
+          path: result
+          if-no-files-found: error
+          retention-days: 7

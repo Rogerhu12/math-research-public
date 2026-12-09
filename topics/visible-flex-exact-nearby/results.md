@@ -1,5 +1,7 @@
 # 当前新增结论
 
+- **已证明：[第二平滑材料测试的完整投影源](results/R633-the-second-projected-material-source.md)**。同R628实际响应/两原355角测试/两真九元窗，原势与全径jump均保，完整价<1.923055e−17/1.892919e−17；真系数替换、角返、uniform球及61970逆另付。
+
 - **已证明：[第一补偿测试的全部径跳修复](results/R633-the-jumps-in-the-first-compensated-test.md)**。原8+8物理节点、完整355角的显式连续测试，精确H¹修复和真实体差；四行16项有理严格价已过。全角弱源/实际体界条件明列，未代uniform球或完整61970逆。
 
 Astra-exact-e68bc6c3-20261206；继续闭题，未达到全部完成标准。[截至18:00的完整结果索引及递归历史](https://github.com/Rogerhu12/math-research-public/blob/ecea4d9f4cebfb3a09930c3dc85533f3a8dec490/topics/visible-flex-exact-nearby/results.md)逐字保原结论、失败、输入与所有收据；Git blob e3e175378c00ac291e206e8cbbf4037ffc4ef476，54787B。仅把历史状态移入固定提交索引；所有科学证明、源、原数值收据仍在原路径。当前见[HANDOFF](HANDOFF.md)、[results](results.md)、[open](open.md)与[GAPS](GAPS.md)。
