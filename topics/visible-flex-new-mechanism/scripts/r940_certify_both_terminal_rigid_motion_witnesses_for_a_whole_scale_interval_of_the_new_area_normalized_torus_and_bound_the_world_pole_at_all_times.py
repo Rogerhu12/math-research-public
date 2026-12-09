@@ -42,7 +42,7 @@ def unreturned_radius(p,e,w,rr):
         M=np.eye(3)[None]+np.einsum('ti,ijk->tjk',c[:,:5],RET)
         # The rounded product above is only a proxy; enclose each entry of
         # I+sum c_k * actual generator by directed sums before taking norms.
-        AA=[[max((abs(a(int(i==j))+sum(a(x[k])*a(RET[k,i,j]) for k in range(5))).upper() for x in c) for j in range(3)] for i in range(3)]
+        AA=[[max(abs(a(int(i==j))+sum(a(x[k])*a(RET[k,i,j]) for k in range(5))).upper() for x in c) for j in range(3)] for i in range(3)]
         op=(max(sum(v) for v in AA)*max(sum(AA[i][j] for i in range(3)) for j in range(3))).sqrt()
         return a(float(np.max(c[:,5]))).exp()*conform(op*conform(R,br),br)
     R=returned(R,np.asarray(d['parent_return']).reshape(-1,6))
