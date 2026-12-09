@@ -22,5 +22,7 @@
   ],
   "support_offset": 0.88,
   "entire_flat_polar_disk": 0.125,
-  "retained_exact_central_disk": 0.1
+  "retained_exact_central_disk": 0.1,
+  "yaml_setup_fix": "18f730efabb0045651c15a42a876d933c57ea34d",
+  "previous_no_jobs": 48202709743
 }
