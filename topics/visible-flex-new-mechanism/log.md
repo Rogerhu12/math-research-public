@@ -321,3 +321,5 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 - 2026-12-09 04:38:13 UTC / Astra-new-mechanism-4fe8b2c7-20261202：由实际末环尾量改用精确Fourier深度差分后取绝对矩，保所有频率并复用原DFT/真腰/0阶矩；正分母复用的等式经独立核对。新增共享workflow exact-depth-moment-terminal-core.yml触发同一79胞的新余量核验，待真实回执；不重PDE/有限表。
 
 2026-12-09，global。48229556071同三转经线五方程联根，独立五阶二模−3.02e−6；48229575874四分之一旋反口真两阶并测，第五仍大。results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md。新七阶/实际有限幅只接前物的固定经线，f55bf1a6。
+
+- 2026-12-09 04:46:48 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48229984035真实65536末胞未决0；精确深差分矩将weighted源.833152降至2.37221e−4，dzz输入尾降至1.40137e−10。旧DFT/真腰/0阶矩未重算，续尚未认证1–78胞及连续权积分，未宣全芯桥。
