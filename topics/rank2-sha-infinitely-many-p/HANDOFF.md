@@ -39,3 +39,9 @@
 原648标记给固定g(t)，整p-typical参数把唯一p分母准确化为Z=V°−Ht^k logZ。A_j=(jk)⁻¹[t^{jk−1}]g′Z^j的前两零和后两非零准确检测原首槽约化阶2或3，足以给通常有限。五个同源移动jet在足够深split-7非平单边投影上Fp独立，首两行U₁=G^p−HG；完整无权sphere仍在原坏条件下全零。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
 
 实际同步：2026-12-09 17:45:12 UTC，Actions run 48365414131 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e3ee1835062a42be9b384163b0f804d757aba077**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1549补证：原单theta角与Jacobi双覆盖上的整两位约化
+
+真热方程保留u_{2j}/j!的准确阶乘，给原单槽的固定半权代数函数。首Cartier在原点普遍为零，下一位才是原N_p端点；含补周期log(A/B)的全部p²校正已写成一个整超椭圆微分。整Hermite减法清掉所有移动Jacobi极，保留fixed old、无穷远及除p后不可丢的精确导数边界。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
+
+实际同步：2026-12-09 17:58:13 UTC，Actions run 48368061748 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **95f6d369b16deefdc608e715d911805751285f60**；相对前次已读提交，根 README 与本课题 README diff 均为空。
