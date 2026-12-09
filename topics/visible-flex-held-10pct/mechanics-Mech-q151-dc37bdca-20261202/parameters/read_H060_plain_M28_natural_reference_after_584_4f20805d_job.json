@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-plain-M28-ordered-reference-after-584",
+  "script": "read_H060_plain_M28_natural_reference_and_original_input_comparisons_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_plain_M28_natural_reference_after_584_4f20805d.json",
+    "--plan-sha256",
+    "68a142f02fef6483805eb8e0697bb18b61d02272b27380dc040713cbd56f4b98",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

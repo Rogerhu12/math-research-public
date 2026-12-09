@@ -132,7 +132,22 @@ def geometry_capture(row):
     return registration, original, helper, scope, backup
 
 
+SYNC310_CASE = "H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase"
+SYNC310_GEOMETRY = ["scripts/preload_H080_return310_preserved_geometry_at_the_original_M24_consumer_4f20805d.py","5216ca07f39d22421a5155d55a7ffcebf2d1056268d4054620305cb9c1859b14"]
+
+
+def sync310_geometry(stage, cache=None):
+    if os.environ.get('CASE') != SYNC310_CASE:
+        return False
+    helper = materializer(dict(materializer=SYNC310_GEOMETRY))
+    selector = [str(HERE.relative_to(BASE)), digest(HERE.read_bytes())]
+    helper.run(stage, cache, BASE, selector, local, geometry_capture, save, digest, check, STORAGE)
+    return True
+
+
 def prepare(cache):
+    if sync310_geometry('prepare', cache):
+        return
     selection = selected()
     if selection is None:
         return
@@ -169,6 +184,8 @@ def prepare(cache):
 
 
 def install():
+    if sync310_geometry('install'):
+        return
     selection = selected()
     if selection is None:
         return

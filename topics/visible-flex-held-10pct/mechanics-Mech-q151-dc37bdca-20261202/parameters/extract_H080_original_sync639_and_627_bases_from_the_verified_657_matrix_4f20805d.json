@@ -1,0 +1,72 @@
+{
+  "schema": "q151-H080-original-sync-bases-from-saved657-v1",
+  "entry": [
+    "scripts/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.py",
+    "69b31b4b9eba6326f5e0193f5534ec8574ef2f001a8a3c37c0938d05c0187295"
+  ],
+  "case": "extract-H080-original-sync639-W-from-saved657",
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "actual": [
+    "results/runs/48350524652/extension-1-read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry/output/H080_657_saved_arrays_and_full_projection_after_positive16_32.json",
+    "ecaae600c5a1ea70ff066e29a28d47357c54a01c7c6c061b53b828d4fd479f3c"
+  ],
+  "original_frame": [
+    "results/runs/47336326796/extension-1-contact-H080-soft-sync-seven-real-fields-phase-force-and-prerelease/output/frame.json",
+    "a36223dbcb52b0cf69840bd4696c4218ad2a084ddd59f7b1c687c2c731bcdc3f"
+  ],
+  "embedding_sources": [
+    [
+      "scripts/contact_H080_sync_seven_held_fields_material_phases_4f20805d.py",
+      "f49af0bc3e1923be66d8e5f5facb6b29553cb39c7c8fbff5c34ae6e716979b4d"
+    ],
+    [
+      "scripts/contact_H080_soft_sync_actual_90_hand_and_surface_peaks_in_a_larger_material_space_4f20805d.py",
+      "128bf5bfc34313674d98a274d569430e822dcf00883eedc4d81b5d46b0a49014"
+    ],
+    [
+      "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+      "bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0"
+    ],
+    [
+      "scripts/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+      "8fe0906636faf79fc147bdbcf6f18b1193b85135939eb2e88e2d893eb0854a55"
+    ]
+  ],
+  "expected_raw": {
+    "W639": "d819611c1ab6b061a7f09b67a88fba1c0e79fcb64ad64385374581db78716bca",
+    "W627": "4eb4cd32522887bd4a5684952e7cfb1e1e449e51f973994c28a4f2eb3deaafa0"
+  },
+  "original_execution": {
+    "run_id": 48350524652,
+    "job_id": 148469610529,
+    "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+    "attempt": 1,
+    "case": "read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  },
+  "archive": {
+    "run_id": 48350524652,
+    "job_id": 148469610529,
+    "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+    "archive_id": 16309951806,
+    "archive_name": "q151-extension-48350524652-1-read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry",
+    "archive_bytes": 3207020,
+    "archive_sha256": "51fc7aac988dedf22af2a78bf01503c142ed09cb44e37583bbcf776c2a09654b"
+  },
+  "fixed_registration_source": "de48002a9d8b1e88a22c479a539826a28416134d",
+  "scope": {
+    "original_639_W": "Literal first 639 rows and 632 columns of the saved 657 W; exact registered raw required.",
+    "original_627_W": "Literal first 627 rows and 620 columns; exact original parent raw required.",
+    "no_reconstruction": "No new shell, contact, geometry, Hessian, material integration or equilibrium.",
+    "remaining_input": "Original A and H0 are not recovered by this extraction.",
+    "container_identity": "New containers identify copied original array values; no claim of reconstructing expired ZIP or NPZ bytes."
+  }
+}

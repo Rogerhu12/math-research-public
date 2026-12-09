@@ -132,3 +132,8 @@ H6普通输入入口仅20分钟阶段，按原M24先、M28后的构造创建空g
 ### 587 历史发布记录恢复
 
 54份历史行政/发布记录的完整原文位于固定提交 `113e2681ce64965140ebb32643e57209ee2e246b`。现有Step6分别由 `restore_registered_historical_batch_records_page3_4f20805d.py` 和 `restore_archived_run_manifests_4f20805d.py` 按注册表恢复并验三签，再进入数值消费者；原数值结果和已接受状态保持。清单、容量差及实际核对见[587记录](notes/batch587_historical_receipt_capacity_and_current_engineering_handoff_4f20805d.json)。
+
+
+### 588 原输入与续算入口
+
+`parameters/extension_jobs_4f20805d.json` 的588批包含七个完整作业参数。两项保全只复制各自登记的原ZIP，原3d259逐字验签；三项续算保留原已受场、试探方向和材料游标。H4的两个新pure模板只待实际执行身份填入，不能预填成功；H8返310沿用585原pure模板。H6回读不改原尺度，W提取器不求新平衡。文件签名、输入来源及已执行/静态验证边界见[588记录](notes/batch588_restore_original_H040_H080_inputs_and_continue_retained_work_4f20805d.json)。

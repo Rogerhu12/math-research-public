@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame",
+  "script": "contact_H040_soft_free270_resume_the_fine_gram_field_with_the_original_M16_phase_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_seven_steps_and_1824_tiles_with_recovered_M16_phase_4f20805d.json",
+    "--plan-sha256",
+    "4847911aaa4fe9a665f5e34d150c30f7f0f306f7e237faf800d67d3eec4d48ed",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

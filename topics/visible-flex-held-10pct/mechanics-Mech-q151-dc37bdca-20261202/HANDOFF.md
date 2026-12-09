@@ -52,3 +52,5 @@ H6已读84/84批新自然矩阵，raw0067751b…不同于原2f452338…；现有
 R44实际公开/私有pull19:13:13.076274/19:13:17.435438，固定859d49f02d8848971a100f86c18f3fdf935c7633，原19:53:13请求/20:13:13期限已由R45接续。R45固定0dfc805bf6e9bbec47e2d3db676dd69c7c903fab，`results/runs/48067951205/extension-45-rules-refresh/output/rules.json`，1548 B/SHA256 `8cdc2fb08b917b8edf279f26a2aa3b35fecfbdddc4411e55433dae2a362272fe`；双pull19:54:16.815266/19:54:24.855733，三README未变。下一请求20:34:16、实际pull截止20:54:16。
 
 本次阅稿基线3ac32b98…；根原生公开pull于19:58:32.971547到0dfc805b，规则无diff，私有pull尚未返回。工作仅本工程目录，不强推、不重写历史。单件Markdown<100KB，本HANDOFF≤8500 B；大数组仅Actions及生成脚本/哈希，不能经连接器分块传输。历史正文由既有恢复器还原，当前科学输入/已受数据不改。共享API限流由root统一退避；/workspace满时用各自临时目录，不删他人文件。
+
+588已登记七入口：[原输入与作业清单](notes/batch588_restore_original_H040_H080_inputs_and_continue_retained_work_4f20805d.json)。H4两场/310场仍以上表为最后有效物理场；新输入恢复不记作驻定。两组保全先于今晚原档到期；H6纯读与旧W提取只处理输入。R46已重新请求，真实双pull待回执。原生发布多次重基后环境离线，587经整件UTF8接口已到main；588同法接续，执行环境恢复后再同步本地。

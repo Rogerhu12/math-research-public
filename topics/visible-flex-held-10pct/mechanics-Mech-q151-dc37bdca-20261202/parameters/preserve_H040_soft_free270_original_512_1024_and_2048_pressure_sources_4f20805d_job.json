@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H040-soft-free270-original-pressure-512-1024-2048-sources",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H040_soft_free270_original_512_1024_and_2048_pressure_sources_4f20805d.json",
+    "--plan-sha256",
+    "d2eba996f7495e0281422d9efcb74e3f051a0e441204c3f6f6ba11877e21ed65",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

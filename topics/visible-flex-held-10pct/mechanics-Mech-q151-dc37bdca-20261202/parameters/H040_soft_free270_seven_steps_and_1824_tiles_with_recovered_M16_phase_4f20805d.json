@@ -1,0 +1,27 @@
+{
+  "schema": "q151-H040-fine-gram-M16-phase-recovery-v1",
+  "entry": [
+    "scripts/contact_H040_soft_free270_resume_the_fine_gram_field_with_the_original_M16_phase_frame_4f20805d.py",
+    "bbb7d3336a4669981f513a9cc73d17bbe3a7ca3ee798dadf201a5d01378cd557"
+  ],
+  "earlier_worker": [
+    "scripts/contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+    "476b0b40dc0b4d6f48ce2440c96e9ea30162367c8467f472729447accff826b3"
+  ],
+  "earlier_request": [
+    "parameters/H040_soft_free270_continue_7_steps_and_1824_short_trial_tiles_with_K20_ancestry_4f20805d.json",
+    "c355beba2d42b6e9c6666acc879605cf50f654aae8ebac60a94e1d1bd7626577"
+  ],
+  "phase_input": [
+    "scripts/access_H040_original_M16_phase_and_pressure_frame_at_the_measured_1024_consumer_4f20805d.py",
+    "d3a4880c600ca3c816a789e67c9153e62fda2cd1710abcc7d6b1b1fcd7ecd681"
+  ],
+  "phase_helper": [
+    "scripts/recover_H040_soft_free270_original_twelve_phase_columns_from_the_preserved_M16_parent_4f20805d.py",
+    "cd0ba58f5db8ec800b8fbe65c9c184730c5a0c611d78ca9618e72ef4b52248b3"
+  ],
+  "timing_observer": [
+    "scripts/observe_H040_existing_uniform_material_stages_at_the_original_scalar_cursor_4f20805d.py",
+    "6897298caee8b6c52d9095a31188c390d9026b10a2c26aa6849a88b4f297e32d"
+  ]
+}

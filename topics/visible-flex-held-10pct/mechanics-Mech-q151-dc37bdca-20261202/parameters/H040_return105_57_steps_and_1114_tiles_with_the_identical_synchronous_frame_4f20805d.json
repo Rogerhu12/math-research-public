@@ -1,0 +1,74 @@
+{
+  "schema": "q151-H040-return105-total-radius-continuation-v1",
+  "entry": [
+    "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+    "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b"
+  ],
+  "quality_worker": [
+    "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+    "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4"
+  ],
+  "quality_reader": [
+    "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+    "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac"
+  ],
+  "quality_request": [
+    "parameters/contact_H040_return105_quality_after_35_accepted_steps_and_385_short_trial_tiles_4f20805d.json",
+    "853d4cc8ceb46e7415d0c2a2c83bd53cc85b72b8249cf97ca73a2a469cd0a36e"
+  ],
+  "quality_readback": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/H040_return105_actual_quality_producer_and_records.json",
+    "a8fd1f86d2751032161ff815f1c76f41f8e9a1188647ee956f9b3dde94e3d891"
+  ],
+  "helper": [
+    "scripts/propose_H040_return105_recent_total_gradients_at_the_unique_new_direction_record_4f20805d.py",
+    "88a6b6a4e537571ab54e554624e44a16044026318cb616839beaf6ce8289cfab"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_recent_total_gradient_policy_4f20805d.json",
+    "0db517aea70ed17b647af097f2c387f570bbb111b6527d755829408e8de0fce5"
+  ],
+  "native_access": [
+    "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+    "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed"
+  ],
+  "received": [
+    "results/runs/48376989883/extension-1-read-H040-return105-after-561-future-radius-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "b2ad19625da920834be1292b7051d3adcb03c69b084871ec9820da88d037ce4f"
+  ],
+  "root_received": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+  ],
+  "archive": {
+    "archive_bytes": 7510876,
+    "archive_id": 16318370861,
+    "archive_name": "q151-extension-48314064338-1-H040-return105-50-steps-1036-tiles-and-future-model-quality-radii",
+    "archive_sha256": "988bad111dc77f0a40e067b362bd89114346bb7b51d451ee237086e939c22566",
+    "job_id": 148338711286,
+    "run_id": 48314064338,
+    "source_commit": "eeee12a7f73d5f8d900fc9d4b61771d45fd63967"
+  },
+  "expected_parent_execution": [
+    48314064338,
+    148338711286,
+    "eeee12a7f73d5f8d900fc9d4b61771d45fd63967"
+  ],
+  "previous_readback": [
+    "results/runs/48376989883/extension-1-read-H040-return105-after-561-future-radius-continuation/output/H040_return105_actual_total_gradient_producer_and_records.json",
+    "2c795ed33867e049489ef47655d2c499174bc4695f34a38eafc2200c5132afb2"
+  ],
+  "radius_policy": [
+    "parameters/contact_H040_return105_allow_measured_radius_expansion_after_direction50_policy_4f20805d.json",
+    "b3aa5aef40dbe23330b4789b4f59c8e862e353bc460c7a56fb841b6b8fd4ee8d"
+  ],
+  "frame_reader": [
+    "scripts/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.py",
+    "be514a055984c4a0f7691b0a97b3a71e93275a030e7f6a23c56404eb3f1c94f7"
+  ],
+  "frame_source": [
+    "parameters/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.json",
+    "a43dba06eabb27447a6e976be687a4a30ad29e82a304506796890ff943b3eaa5"
+  ],
+  "preserved_input": null
+}

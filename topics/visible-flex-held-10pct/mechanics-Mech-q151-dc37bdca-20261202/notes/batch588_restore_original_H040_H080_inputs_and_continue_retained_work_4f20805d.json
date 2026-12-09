@@ -1,0 +1,301 @@
+{
+  "schema": "q151-engineering-original-input-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 588,
+  "source_commits": [
+    {
+      "ref": "8d093b81c7ac34d661b8bea05f64055bffa8fa1f",
+      "files": 7
+    },
+    {
+      "ref": "d25ca5d2e996ed2ae5a2ca1ac9455c334448551b",
+      "files": 7
+    },
+    {
+      "ref": "75d966c95d31a5ac4f62f5f737ff202217eaeb66",
+      "files": 2
+    },
+    {
+      "ref": "3a9fb6266ab421347ed1e02851bd0d40b7c78796",
+      "files": 2
+    },
+    {
+      "ref": "1dc92de8874db149ea03433cde2cfb7e5c3988cb",
+      "files": 2
+    },
+    {
+      "ref": "0288bfd7bd698d729327e3ff8b467f5fa8c52abc",
+      "files": 3
+    },
+    {
+      "ref": "1d862e0f33b0dd9b4b75159977c1a10096e97fdf",
+      "files": 2
+    }
+  ],
+  "jobs": [
+    "preserve-H040-soft-free270-original-pressure-512-1024-2048-sources",
+    "preserve-H040-sync-frame-and-accepted-fixed-return105-field",
+    "H040-return105-57-steps-1114-tiles-with-identical-frame",
+    "H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame",
+    "H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase",
+    "read-H060-plain-M28-ordered-reference-after-584",
+    "extract-H080-original-sync639-W-from-saved657"
+  ],
+  "execution_status": "Requested by the committed matrix; actual run, job and results must be read separately.",
+  "scope": "Continue the original seven held-field gaps and the two neighbouring controls. No accepted numerical result is recomputed by the input delivery or relabelled as converged.",
+  "original_thresholds": {
+    "projected_stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02
+  },
+  "H040_fixed": {
+    "retained_accepted_steps": 57,
+    "retained_residual": 0.0032688817411991736,
+    "pending_uniform_tiles": 1114,
+    "total_uniform_tiles": 2218,
+    "current_x": "3e4610329b07b7f29fc4f31cf932e748ccc554098ae3b0f6f3b7bfa513a53dfd",
+    "parent_actual": [
+      "0b05fb8a4a73588166d9a23ef1462c5896115a42",
+      "results/runs/48376989883/extension-1-read-H040-return105-after-561-future-radius-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      42563,
+      "b2ad19625da920834be1292b7051d3adcb03c69b084871ec9820da88d037ce4f"
+    ],
+    "input_repair": "The actual 84 material arrays and A_sync/W_sync/H0 match the original fixed frame in donor15897957702; the accepted coarse field15907997506 remains its own source. The actual original822a.parent path was exercised natively with only original_frame supplied: its original five-gradient and projection checks passed without material integration. No historical fixed-field array is fabricated.",
+    "algorithm": "Original cbd2 radius epoch and69a1 reader retained; first continuation preserves the57-step field and1114-tile trial."
+  },
+  "H040_soft": {
+    "retained_accepted_steps": 7,
+    "retained_residual": 0.23648004337323303,
+    "pending_uniform_tiles": 1824,
+    "total_uniform_tiles": 2218,
+    "current_x": "bae99e8c7087eac5f8cb63c07c5dd0c9a860a19656281e91a90897359c0ea159",
+    "input_repair": "Recover the original12 natural phase columns from the preserved2391-coordinate parent through the original4ef0 constructor. All original border/mode/frame identities must match. The true512-point x,d and five forces are supplied by the original1024 consumer; unused historical embedding arguments are not invented.",
+    "validation": "Four new Python files compiled natively. The actual original pressure source was compiled with its five narrow substitutions, including the runtime-local stationary_field import. The live source closure and all document identities were checked. Matrix restoration and subsequent physical continuation still require actual Actions output."
+  },
+  "H080_return310": {
+    "retained_accepted_steps": 12,
+    "retained_residual": 0.00006922745806443195,
+    "pending_uniform_tiles": 781,
+    "total_uniform_tiles": 2218,
+    "actual_stop": [
+      "0dfc805bf6e9bbec47e2d3db676dd69c7c903fab",
+      "results/runs/48382204806/extension-1-H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase/output/H080_return310_preserved_M20_frame_outer_stop.json",
+      6481,
+      "9dd44337c22f2b90b297089b60e5262364eceb32f77b712a50b0c5643f969fe5"
+    ],
+    "original_geometry": {
+      "archive_id": 15857421710,
+      "bytes": 86712983,
+      "sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+      "target": "replay_grid/retained_inputs/parent_inputs/geometry/15857421710.zip"
+    },
+    "backup": {
+      "archive_id": 16265678089,
+      "bytes": 87489326,
+      "sha256": "0d45a261e9fc94a9e4a6c28682e54a781825eca473c5dd368dfb1a571b987c4c"
+    },
+    "validation": "The new exact-case prepare/install branch restores that original ZIP before its original M24 reader. Removing only the added branch reproduces the previous12103-byte shared helper, SHA40ca9542eaf9f4caef4b2757cfa95dc3c21bd542ce942836819b16b9dd0c6b44. All16 existing native rows, the physical worker, physical request, job and pure reader remain unchanged. This geometry branch has static source checks; no physical execution is claimed."
+  },
+  "H060_plain_readback": {
+    "run_id": 48379651504,
+    "job_id": 148573935263,
+    "source": "de48002a9d8b1e88a22c479a539826a28416134d",
+    "completed_batches": 84,
+    "observed_natural_H0": "0067751b701ef1ccba58cf73867938b38f00f0f3e51ef7308880384e726cb16a",
+    "original_expected_H0": "2f45233884373a56529cc5150bdaffd98efe507b2cadf0c52b003c8c00d1a808",
+    "scope": "Read the original261630317-byte archive only in Actions. The matrix agrees with574 but not with the historical original; it does not authorize replacing the original residual scale."
+  },
+  "H080_input_only": {
+    "original_run": 48350524652,
+    "original_job": 148469610529,
+    "archive_id": 16309951806,
+    "archive_sha256": "51fc7aac988dedf22af2a78bf01503c142ed09cb44e37583bbcf776c2a09654b",
+    "operation": "Copy the true657x650 W subarrays[:639,:632] and[:627,:620], require both original raw hashes and zero appended old-column rows, and save separately identified new containers. No geometry, shell, contact, Hessian or equilibrium is evaluated.",
+    "A_and_H0_recovered": false,
+    "validation": "Source and original download interface reviewed by root and contact_restore_428; no extraction output or Python execution claimed before the actual job."
+  },
+  "preservation": {
+    "original_archives": [
+      15896626214,
+      15908842509,
+      15920823451,
+      15897957702,
+      15907997506
+    ],
+    "scope": "Original ZIP bytes checked by the existing3d259 preservation code. Only these two exact preservation cases bypass unrelated numerical history restoration; all physical and readback jobs retain their ordinary restoration path.",
+    "earliest_observed_expiry_UTC": "2026-12-09T22:22:47Z"
+  },
+  "rules": {
+    "R46_requested_from_job": 148586195165,
+    "actual_R46_pull_pending": true
+  },
+  "files": [
+    {
+      "path": "parameters/H040_soft_free270_seven_steps_and_1824_tiles_with_recovered_M16_phase_4f20805d_job.json",
+      "bytes": 609,
+      "sha256": "806078bffd98107cb08a566cd5ae960fcb95b6c06035fa31441f90942fe57481",
+      "git_blob": "f4628282f0ae33fe85ab4c38efdcc926a6f46e1c"
+    },
+    {
+      "path": "parameters/H040_soft_free270_seven_steps_and_1824_tiles_with_recovered_M16_phase_4f20805d.json",
+      "bytes": 1283,
+      "sha256": "4847911aaa4fe9a665f5e34d150c30f7f0f306f7e237faf800d67d3eec4d48ed",
+      "git_blob": "854f0bd52e26ee0e6c384bccc9be3b07066076f8"
+    },
+    {
+      "path": "parameters/read_H040_soft_free270_after_the_recovered_M16_phase_frame_4f20805d_template.json",
+      "bytes": 2787,
+      "sha256": "5e042eab2499ce005de44d569772614a43e139ba550969f11aa33f6247d7be77",
+      "git_blob": "f91f51c70f9cb64d2ad77c546de3aa4cbe4f9e8f"
+    },
+    {
+      "path": "scripts/access_H040_original_M16_phase_and_pressure_frame_at_the_measured_1024_consumer_4f20805d.py",
+      "bytes": 12381,
+      "sha256": "d3a4880c600ca3c816a789e67c9153e62fda2cd1710abcc7d6b1b1fcd7ecd681",
+      "git_blob": "0786cf46d81d09249edd760617b6de9eb2635016"
+    },
+    {
+      "path": "scripts/contact_H040_soft_free270_resume_the_fine_gram_field_with_the_original_M16_phase_frame_4f20805d.py",
+      "bytes": 5598,
+      "sha256": "bbb7d3336a4669981f513a9cc73d17bbe3a7ca3ee798dadf201a5d01378cd557",
+      "git_blob": "dc1a336e3254ff3485fce064fff60204dbfd461d"
+    },
+    {
+      "path": "scripts/read_H040_soft_free270_fine_gram_and_recovered_M16_phase_frame_4f20805d.py",
+      "bytes": 3318,
+      "sha256": "3aa103dbe091200435bc3f6df9f04f4ea377375e822f0027891edbf0a20fbb9e",
+      "git_blob": "1d5f66368436041e45e2fc6d3801ac74f6edf90d"
+    },
+    {
+      "path": "scripts/recover_H040_soft_free270_original_twelve_phase_columns_from_the_preserved_M16_parent_4f20805d.py",
+      "bytes": 5107,
+      "sha256": "cd0ba58f5db8ec800b8fbe65c9c184730c5a0c611d78ca9618e72ef4b52248b3",
+      "git_blob": "3ddec67437c95ca9521cea497c30e81a4a332cf8"
+    },
+    {
+      "path": "parameters/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.json",
+      "bytes": 4026,
+      "sha256": "a43dba06eabb27447a6e976be687a4a30ad29e82a304506796890ff943b3eaa5",
+      "git_blob": "aed94921ac7d810bfe572366785bb031fd0be643"
+    },
+    {
+      "path": "parameters/H040_return105_57_steps_and_1114_tiles_with_the_identical_synchronous_frame_4f20805d_job.json",
+      "bytes": 595,
+      "sha256": "45507967572a4788316af7948a04f0152a5ef8b7a0aadf72e7ced5a3393c6c9c",
+      "git_blob": "b0fc9150c1ac879a902fef00b7fc5ea8bd4b0d96"
+    },
+    {
+      "path": "parameters/H040_return105_57_steps_and_1114_tiles_with_the_identical_synchronous_frame_4f20805d.json",
+      "bytes": 3681,
+      "sha256": "ad18a57bc6187e662d584bdbca1b05ca2976a1d5f91f5a0e765c6930fbbca137",
+      "git_blob": "1ae493ed0a39ca108f2c34538dd6d9073d05a9c0"
+    },
+    {
+      "path": "parameters/read_H040_return105_after_the_57_step_identical_frame_continuation_4f20805d_template.json",
+      "bytes": 2196,
+      "sha256": "2da757ee2a8734cf0dc35c74a1f720c8e62a4683a3e180bc544014588fa2359f",
+      "git_blob": "2c1514f11e05ea0e4f7a12a16fd284fc62d29e93"
+    },
+    {
+      "path": "scripts/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.py",
+      "bytes": 10856,
+      "sha256": "be514a055984c4a0f7691b0a97b3a71e93275a030e7f6a23c56404eb3f1c94f7",
+      "git_blob": "710f3a8c48c8ebcd14cc7c734a2b569d3bea8142"
+    },
+    {
+      "path": "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+      "bytes": 4639,
+      "sha256": "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b",
+      "git_blob": "11fd36233ad4badcb7a3469e6eed1c35a532ab42"
+    },
+    {
+      "path": "scripts/read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+      "bytes": 4511,
+      "sha256": "7724adae3b4efd8d89bd2f8966a35d07f3b63d89f540aca005ebef8a8b5c5abd",
+      "git_blob": "e4d51db55916e12af7c6b43fc6c16ff56c381c7f"
+    },
+    {
+      "path": "parameters/preserve_H040_soft_free270_original_512_1024_and_2048_pressure_sources_4f20805d_job.json",
+      "bytes": 461,
+      "sha256": "1a24fed82a837e7df3c896c71220c7b900a7b37ace539b79a16c4d3a89142899",
+      "git_blob": "c06611916bc0f159c2f4fb9d6a7de593f2652755"
+    },
+    {
+      "path": "parameters/preserve_H040_soft_free270_original_512_1024_and_2048_pressure_sources_4f20805d.json",
+      "bytes": 2643,
+      "sha256": "d2eba996f7495e0281422d9efcb74e3f051a0e441204c3f6f6ba11877e21ed65",
+      "git_blob": "ee93b6b00a7d7bd86e07956953ac4454847dd625"
+    },
+    {
+      "path": "parameters/preserve_H040_original_sync_frame_and_accepted_fixed_return105_field_4f20805d_job.json",
+      "bytes": 452,
+      "sha256": "7fb6fbf632dd6573651ac95de368f126ef8927fd21cf76727879cbc3fc94ceaf",
+      "git_blob": "4d6c118a9cc57145e175d9ee6d77d1fa0273aaed"
+    },
+    {
+      "path": "parameters/preserve_H040_original_sync_frame_and_accepted_fixed_return105_field_4f20805d.json",
+      "bytes": 1987,
+      "sha256": "2a9e5591953f55770d75f4da993984449c6b3c7686495d739551ce15f1f51d5e",
+      "git_blob": "2d4e5138b2b9fd1da096625673a855b58479ed96"
+    },
+    {
+      "path": "parameters/read_H060_plain_M28_natural_reference_after_584_4f20805d_job.json",
+      "bytes": 428,
+      "sha256": "c8a94a29afab3e01324344f34ca1de3105cf7b3a89db38608a364a67c1da9df8",
+      "git_blob": "93a1fbd152b7b76c484c96128c78441b668709dd"
+    },
+    {
+      "path": "parameters/read_H060_plain_M28_natural_reference_after_584_4f20805d.json",
+      "bytes": 1488,
+      "sha256": "68a142f02fef6483805eb8e0697bb18b61d02272b27380dc040713cbd56f4b98",
+      "git_blob": "15492fd184bcde4b88a66c0f9692dcceb3d487d1"
+    },
+    {
+      "path": "parameters/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d_job.json",
+      "bytes": 455,
+      "sha256": "06ad6dad793ce5606488593c1f72c9f43e61c82cca5a9e379b7262d00d90078b",
+      "git_blob": "d3cf20612b43330d08057bb5311792cbf0f89351"
+    },
+    {
+      "path": "parameters/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.json",
+      "bytes": 3383,
+      "sha256": "3bd038ecd47b69b701ef61422e8d9bf8aea3b05a0cbb382c247d6d53e44e013c",
+      "git_blob": "eab99a838766ff994267e2fe0adf1e23b7e3e618"
+    },
+    {
+      "path": "scripts/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.py",
+      "bytes": 12515,
+      "sha256": "69b31b4b9eba6326f5e0193f5534ec8574ef2f001a8a3c37c0938d05c0187295",
+      "git_blob": "dce68e8c49a8d5ce6bab6b8303bda873b9456523"
+    },
+    {
+      "path": "scripts/preload_H080_return310_preserved_geometry_at_the_original_M24_consumer_4f20805d.py",
+      "bytes": 5575,
+      "sha256": "5216ca07f39d22421a5155d55a7ffcebf2d1056268d4054620305cb9c1859b14",
+      "git_blob": "ea6b6c891ad40815289b4f793acdcedc4dd074bd"
+    },
+    {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 12842,
+      "sha256": "234264965a3bce245fcaf0612f543b8ea14efaa83eb272bf40e3d5cd8b841a09",
+      "git_blob": "91f9b7cd09c44eaf68ff46ae6f73f06f355ceb06"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 8818,
+      "sha256": "1902f524b9b8e2572cdf331cd866e026ad1e101b6dea5394239a53dcff1879df",
+      "git_blob": "4582ca0bf3083b566f5e1f1d4107c11e98167930"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 97831,
+      "sha256": "5002ad8324ec942c1c92b28ebb38ecbd47cbbe1ff135746db236f921e27f942b",
+      "git_blob": "329e6aa32d39dccda4465d6a8f524f46b462e1c5"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 4224,
+      "sha256": "76898dba2e1dcbc0bf678d1f024832a1773d5ebc0d0d27f01120babe1fa1a96a",
+      "git_blob": "855705741ba960d70c81f6221fa64b8b2a56de1d"
+    }
+  ]
+}

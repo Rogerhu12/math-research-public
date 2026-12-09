@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H040-sync-frame-and-accepted-fixed-return105-field",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H040_original_sync_frame_and_accepted_fixed_return105_field_4f20805d.json",
+    "--plan-sha256",
+    "2a9e5591953f55770d75f4da993984449c6b3c7686495d739551ce15f1f51d5e",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

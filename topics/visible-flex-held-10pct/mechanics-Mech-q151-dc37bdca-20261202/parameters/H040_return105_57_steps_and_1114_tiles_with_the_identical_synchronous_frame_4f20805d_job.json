@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-57-steps-1114-tiles-with-identical-frame",
+  "script": "contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_return105_57_steps_and_1114_tiles_with_the_identical_synchronous_frame_4f20805d.json",
+    "--plan-sha256",
+    "ad18a57bc6187e662d584bdbca1b05ca2976a1d5f91f5a0e765c6930fbbca137",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

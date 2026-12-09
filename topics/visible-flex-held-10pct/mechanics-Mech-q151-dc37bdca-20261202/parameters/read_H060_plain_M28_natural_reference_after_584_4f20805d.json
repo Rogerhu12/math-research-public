@@ -1,0 +1,35 @@
+{
+  "schema": "q151-H060-plain-M28-natural-reference-readback-v1",
+  "entry": [
+    "scripts/read_H060_plain_M28_natural_reference_and_original_input_comparisons_4f20805d.py",
+    "373d3af5029ec8026229f088bcfe960c3ef65b7abbaa4ba24069caab1c9fe3e3"
+  ],
+  "physical_entry": [
+    "scripts/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.py",
+    "bdee2b286be97eefb4476203f1632bccc27bb2291cdfa647b519c46bd99ae6f1"
+  ],
+  "physical_plan": [
+    "parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.json",
+    "c03f4d8b0828db85071446c4493992836154e2094d579fb33404ee8392e928d6"
+  ],
+  "physical_job": [
+    "parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d_job.json",
+    "9186dd8de1d95076649b6303d745983703ea78f376f80df888abe4fce09e0a9c"
+  ],
+  "expected_execution": [
+    48379651504,
+    148573935263,
+    "de48002a9d8b1e88a22c479a539826a28416134d"
+  ],
+  "archive": {
+    "archive_id": 16326760002,
+    "archive_name": "q151-extension-48379651504-1-H060-plain-M28-original-shell-ordered-natural-reference",
+    "archive_bytes": 261630317,
+    "archive_sha256": "657add1523a0a7dff9ea37cad7bfba0a1d74486738be478107d36bd280402163",
+    "run_id": 48379651504,
+    "job_id": 148573935263,
+    "source_commit": "de48002a9d8b1e88a22c479a539826a28416134d"
+  },
+  "solver_step": "success",
+  "reader_case": "read-H060-plain-M28-ordered-reference-after-584"
+}

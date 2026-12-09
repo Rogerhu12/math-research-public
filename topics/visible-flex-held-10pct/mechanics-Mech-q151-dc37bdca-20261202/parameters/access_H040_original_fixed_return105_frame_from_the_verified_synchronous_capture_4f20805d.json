@@ -1,0 +1,78 @@
+{
+  "schema": "q151-H040-return105-coincident-native-frame-source-v1",
+  "source_registration": [
+    "parameters/contact_H040_fixed_sync_return105_actual_639_G5_Newton_4f20805d.json",
+    "51d95cccc401ccceb48096fc56d4872450692f91deafd8c1f89b20647350f832"
+  ],
+  "coarse_registration": [
+    "parameters/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.json",
+    "b5472b4cb086563e9a9c4ae0547cf6990281985df1a57e3eb411eb33e7b3bd04"
+  ],
+  "donor_registration": [
+    "parameters/contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.json",
+    "f864f5807d8efb50831dbb197aea852920683d4cc3efd5a6fac5eb3c2c787df8"
+  ],
+  "actual_consumer": [
+    "scripts/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.py",
+    "822a71c27383520efa37fe955759c90cb61494378b7a0f17c26c575b38276077"
+  ],
+  "original_reader": [
+    "scripts/contact_sync_budget_captured_state_4f20805d.py",
+    "fc320e529ae7715dbbab1071d8250dd8f4d1365a90eab964b360cbab76251e0b"
+  ],
+  "old_manifest": {
+    "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/run.json",
+    "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+    "bytes": 32054,
+    "sha256": "8dae7739877e17a2da8da8accbd8585e5d8b573e9024452f83e38e60ae480bfe",
+    "git_blob": "498b3ca17ebcf457b3b099924cd30f51ba1b7c30"
+  },
+  "history": {
+    "status": {
+      "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/output/single_force_progress.json",
+      "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+      "bytes": 5353,
+      "sha256": "8c709e4b886914c6247862fba46053b7d2e1b081fd14df3fb41791f0dd33e182",
+      "git_blob": "a3ab2b57bdc4ae3c0507052b6eb1b8f105fd8dc2"
+    },
+    "failure": {
+      "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/output/failure_small.json",
+      "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+      "bytes": 2373,
+      "sha256": "1cd4c39c9703afc57b033f8b1880fe208c250fbbb7a5fb727965c97006a89383",
+      "git_blob": "eacc1fb03942faf70e87e8b04b4b139430cdc719"
+    },
+    "frame": {
+      "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/output/frames.json",
+      "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+      "bytes": 7216,
+      "sha256": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+      "git_blob": "bee7cbd4eceefdbd35255f04565bef59e46be446"
+    },
+    "capture": {
+      "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/output/captured_native/capture.json",
+      "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+      "bytes": 31064,
+      "sha256": "4bbe9f62ad586d54019d4ac240495746164cddcc0c1d0bcebc7a30b26e59b58c",
+      "git_blob": "06292567571e75a2014935d9f990205873988cc2"
+    },
+    "audit": {
+      "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/output/frame_identity_audit.json",
+      "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+      "bytes": 6719,
+      "sha256": "c184ff7dafd605f0e6d0513d90f7117903bc8204d2fc12be0e1d64c510d7b6b3",
+      "git_blob": "64e4224a267d04ddb675ecd7e0b7f7a8c6489f4e"
+    },
+    "pointer": {
+      "path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/output/fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/progress.json",
+      "ref": "5051f296ca31ac12b1598a52f76b6b8f511721b1",
+      "bytes": 7949,
+      "sha256": "6ee5a04fb3e6ff047c49560ca097e580539d912ece76b57ab19e622db61bd1bb",
+      "git_blob": "73b8ff4291171590b9af5aa4de3112eadab5b2ed"
+    }
+  },
+  "preservation_request": [
+    "parameters/preserve_H040_original_sync_frame_and_accepted_fixed_return105_field_4f20805d.json",
+    "2a9e5591953f55770d75f4da993984449c6b3c7686495d739551ce15f1f51d5e"
+  ]
+}

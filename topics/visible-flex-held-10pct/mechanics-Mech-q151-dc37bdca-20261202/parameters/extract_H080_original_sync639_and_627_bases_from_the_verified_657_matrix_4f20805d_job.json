@@ -1,0 +1,14 @@
+{
+  "name": "extract-H080-original-sync639-W-from-saved657",
+  "script": "extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.json",
+    "--plan-sha256",
+    "3bd038ecd47b69b701ef61422e8d9bf8aea3b05a0cbb382c247d6d53e44e013c",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
