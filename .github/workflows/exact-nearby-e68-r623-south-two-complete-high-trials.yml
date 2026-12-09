@@ -1,0 +1,244 @@
+name: Solve the true southern P4 lifts for the complete remote height and e355
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-south-two-complete-high-trials.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  heights:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the consumer and install the pinned numerical libraries
+        run: |
+          python -m py_compile "$PHYS/r623_north_two_complete_high_trials.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48199049729
+          artifact-ids: '16234818390'
+          path: ${{ runner.temp }}/new/input
+      - name: Extract exact forward turning data from the original negative field
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python "$PHYS/r623_north_two_complete_high_trials.py" prepare "$t/input" "$t/out" --side south
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-high-turn-heights-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
+  low:
+    needs: heights
+    strategy:
+      fail-fast: false
+      matrix:
+        packet: [0,1,2,3,4,5,6,7]
+    env:
+      RULE_SIDE: ${{ matrix.packet }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the consumer and install the pinned numerical libraries
+        run: |
+          python -m py_compile "$PHYS/r623_north_two_complete_high_trials.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-high-turn-heights-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/heights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          artifact-ids: '16274530488'
+          path: ${{ runner.temp }}/new/basis
+      - name: Locate the archived low material group
+        id: group
+        run: echo "first=$((3*RULE_SIDE))" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          name: south-material-turn-fields-${{ steps.group.outputs.first }}-48284810513
+          path: ${{ runner.temp }}/new/fields
+      - name: Contract the existing 355 low P4 columns with the actual remote height
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python "$PHYS/r623_north_two_complete_high_trials.py" low "$t" "$t/out" "$RULE_SIDE" --side south
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-two-high-low-part-${{ matrix.packet }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
+  high:
+    needs: heights
+    strategy:
+      fail-fast: false
+      matrix:
+        packet: [0,1,2,3,4,5,6,7,8,9,10,11,12]
+    env:
+      RULE_SIDE: ${{ matrix.packet }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the consumer and install the pinned numerical libraries
+        run: |
+          python -m py_compile "$PHYS/r623_north_two_complete_high_trials.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-high-turn-heights-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/heights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          artifact-ids: '16272817948'
+          path: ${{ runner.temp }}/new/moments
+      - name: Solve three new complementary angular blocks with all signed coefficient moments
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          for ((i=3*RULE_SIDE; i<3*RULE_SIDE+3; ++i)); do
+            python "$PHYS/r623_north_two_complete_high_trials.py" high "$t" "$t/out" "$i" --side south
+          done
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-two-high-new-part-${{ matrix.packet }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
+  join:
+    needs: [low, high]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the consumer and install the pinned numerical libraries
+        run: |
+          python -m py_compile "$PHYS/r623_north_two_complete_high_trials.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-high-turn-heights-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/heights
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: south-two-high-*-part-*-${{ github.run_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/pieces
+      - name: Assemble the literal two complete traces and verify the 23 distinct rule reads
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python "$PHYS/r623_north_two_complete_high_trials.py" join "$t" "$t/out" --side south
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          t=Path(os.environ["RUNNER_TEMP"])
+          allrows=[]
+          for loc in (t/"new/heights",t/"new/pieces",t/"bk-rules"):
+              for p in sorted(loc.rglob("*.rules.jsonl")):
+                  allrows.extend(json.loads(s) for s in p.read_text().splitlines())
+          assert len({(r["job"],r["side"]) for r in allrows})==23
+          assert all(r["rootReadme"]=="b9484a599d60e395cafa7258690df32bca330fc2" and r["topicReadme"]=="7e2b93d66ee7dc61b0962cd6f2545dceb01daf12" for r in allrows)
+          (t/"new/out/high-pulls.json").write_text(json.dumps(allrows,sort_keys=True))
+          print("HIGH_FIELD_PULLS",json.dumps(allrows,sort_keys=True))
+          PY
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: south-two-complete-high-trials-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
