@@ -63,7 +63,8 @@ class Patch:
     def __init__(self,K,t,g,vs):
         self.g=g;self.sheet=Sheet(K/DEN,t,g)
         self.K=K;self.raw=knot_fields(K)
-        y,_=mapped(g['q'],t,g['f'],g['c'],g['ix'],g['chart'])
+        if 'material_map' in g:y,_=g['material_map'](g['q'],t)
+        else:y,_=mapped(g['q'],t,g['f'],g['c'],g['ix'],g['chart'])
         bases=(g['BA'],Basis(y,*SH,1),g['BG'],g['BH'])
         self.origin=(self.sheet.wa,self.sheet.wm,self.sheet.wg,self.sheet.wh)
         self.variation=[]
