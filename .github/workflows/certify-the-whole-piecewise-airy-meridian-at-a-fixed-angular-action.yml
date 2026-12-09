@@ -1,0 +1,35 @@
+name: Certify a complete piecewise Airy meridian with fixed angular action
+
+on:
+  push:
+    paths:
+      - "topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json"
+
+permissions:
+  contents: read
+
+jobs:
+  directed-meridian:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_certify_the_piecewise_airy_meridian_and_its_fixed_high_frequency_action.py
+            topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_third_order_reflection_load_and_both_nonresonant_modes_of_a_thick_closed_base.py
+            topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json
+      - name: Install directed arithmetic
+        run: python -m pip install 'python-flint==0.8.0'
+      - name: Certify the polar load and continue both meridian responses
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_piecewise_airy_meridian_and_its_fixed_high_frequency_action.py topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-piecewise-airy-base-certificate
+          path: piecewise-reflection-certificate.json
+          if-no-files-found: warn
