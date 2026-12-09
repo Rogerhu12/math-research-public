@@ -132,3 +132,17 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T20:23:45.586285+00:00，origin/main d3f232a150a48ce00f4d3795fc0adc0c70a4130d；local rebased HEAD 55198f794481a356778bf8192c29cbd42d92f74a。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T20:23:58.841509+00:00，origin/main 2fb36093898aa4e0daaf510c1c1ee4c9fb6fa354；local rebased HEAD 147eee30cae8ed533be92e0ea699d17ba7b42fff。两README逐blob核原同，无新差异。
+
+原R530 slow/fast真label means源8182B/正文10331B实成；实际JSON1355B SHA2564994db16d1b2ee125452e832db82ca12b725caa7716279660d1428baec8b0fae。六det全离0，同端S(.51405806,1.60544218)、N(−1.35927270,−.63067954)。root亲读全文和读核，保同shear/同输入组合、整个角空间DWR；全帽E_e/余label/3参数继续，不冒充61970完整逆。
+
+原生actualpull 2026-12-09T20:24:16.790261+00:00，origin/main e4790189164ec5188a074e8935495f8f261b81b0；local rebased HEAD e4790189164ec5188a074e8935495f8f261b81b0。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:24:41.978542+00:00，origin/main 09f4a2e2fbeec7dde54049858a5d6287b574e293；local rebased HEAD b560e7aadda01af08ea73c6006eb56a8ccc6613d。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:25:00.732516+00:00，origin/main 356f30900480c083c8a55c1a2758c481bbd1265d；local rebased HEAD 5d2a6569fb9ec3c7c9364c4b8d3a8777af07bdb8。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:25:21.820112+00:00，origin/main a7ca6bd6f76fd8c540a836f371aa84c5e92bc5b7；local rebased HEAD 54561dd867f521cbd001dfa3536472907a2ab2bb。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:25:51.176908+00:00，origin/main 7f998c330fd16c04e16f69311f2567f0e074fc87；local rebased HEAD bc3fda6ac162c265bdc6088642b8dc829ec321e1。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:26:15.756758+00:00，origin/main 3dd93fbfe7d772aa27cf552ce972df98389700ad；local rebased HEAD eb16de3737744028ec4aa13ecb194d9420474550。两README逐blob核原同，无新差异。

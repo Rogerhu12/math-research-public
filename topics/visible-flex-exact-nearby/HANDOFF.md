@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T20:23:58.841509+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T20:26:15.756758+00:00。未完成，继续闭题。**
 [完整18:58交接](https://github.com/Rogerhu12/math-research-public/blob/fa24ee3befbd3d3d47ed7f605dd447a1dac116b7/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保原输入、结论、失败和递归历史，9830B、blob260f7a408b543fd5e4b40c935c115141d337ea27。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[实际台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据；旧状态全文固定于各自历史提交，未删除科学源/证明。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T20:23:58.841509+00:00@2fb36093898aa4e0daaf510c1c1ee4c9fb6fa354**（origin/main；local 147eee30cae8ed533be92e0ea699d17ba7b42fff），两规原同；下次≤21:23 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T20:26:15.756758+00:00@3dd93fbfe7d772aa27cf552ce972df98389700ad**（origin/main；local eb16de3737744028ec4aa13ecb194d9420474550），两规原同；下次≤21:26 UTC。
 20:02已重建真正partial clone；四份旧execution全记录以a32accec固定Git对象索引，未动科学源/输入/证明，当前树净省186034B（不含新增台账）；读法及各SHA在索引。
 
 
@@ -25,7 +25,7 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 [真中纬作用](notes/2026-12-09-e68bc6c3-R634-the-signed-physical-midpoint-action.md)57808a0a，源e992978e/wff43481f3；run48367914081全部17成。65物理实角含mean×两canonical槽=130种子，双半全3930格、所有真四槽/χF/C/commonGauss/根pad/弱DWR齐。真投影误SS/N←S/NN<.023257663/.017832365/.003073360，反序0。源轨迹257角，所有真尾已在误差。
 [全Q32与单臂](notes/2026-12-09-e68bc6c3-R634-the-whole-angular-midpoint-remainder-and-the-two-single-arms.md) **0f30d00b**：B=z_m²T^-½∂θ^-1Q32√w范<.009268311；全Q遗漏<.104729376/.066119373/.010435877，加投影误<.127987065/.083951754/.013509240。有限边行列与∞尾齐，run48372981785/art16317979954，root正式/日志亲读。原指定σ的0..4九角单臂可逆仍不是实际匹配外臂。
 
-**真实根h,p已实成**：源968a63ba/wf85beffff，run48377426831/j148565873600/art16322696546，ZIP c524a926358542b5bf754e93a0b479b6d06dd92f9db504c1db92c2fa87184e20。actualpull18:44:21.559128@d0047e4b9c9af123df1be9c9e864f4792d3beef6，两规原同，root/global日志亲读。两边j≤2五角、4个h/p压缩均严格可逆；南j≤4四σmin>.1186679/.0361743/.4482057/.0446690；北j≤2>.1368576/.8341353/.0568377/.3282119。不是σ测试。全130列全角H^-1误保，原mean块非不变子空间；完整正式e8f5a6a1/5358b808已成，global继续接R530/615根slow/fast两变基、north adjoint、真帽与3控制。固定j根极限不能冒充uniform谱界。
+**真实根h,p已实成**：源968a63ba/wf85beffff，run48377426831/j148565873600/art16322696546，ZIP c524a926358542b5bf754e93a0b479b6d06dd92f9db504c1db92c2fa87184e20。actualpull18:44:21.559128@d0047e4b9c9af123df1be9c9e864f4792d3beef6，两规原同，root/global日志亲读。两边j≤2五角、4个h/p压缩均严格可逆；南j≤4四σmin>.1186679/.0361743/.4482057/.0446690；北j≤2>.1368576/.8341353/.0568377/.3282119。不是σ测试。全130列全角H^-1误保，原mean块非不变子空间；完整正式e8f5a6a1/5358b808；[原slow/fast双mean](notes/2026-12-09-e68bc6c3-R634-both-original-mean-frobenius-rows.md)六对全可逆，同端detS(.51405806,1.60544218)、N(−1.35927270,−.63067954)，原sigma/label/全角DWR齐。真帽E_e、余label/高反馈与3控制仍待闭合。
 
 ## 原355连续B4与两原材料测试
 
