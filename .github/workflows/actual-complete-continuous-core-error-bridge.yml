@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 60
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261209-bound-the-entire-true-hard-region-from-the-certified-waist-cache.json
+      CFG: computations/20261209-bound-the-entire-true-hard-region-with-the-original-direct-waist-configuration.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -29,7 +29,7 @@ jobs:
             /README.md
             /topics/visible-flex-new-mechanism/README.md
             /topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_true_Cauchy_column_and_shoulder_from_the_actual_waist_cache.py
-            /topics/visible-flex-new-mechanism/computations/20261209-bound-the-entire-true-hard-region-from-the-certified-waist-cache.json
+            /topics/visible-flex-new-mechanism/computations/20261209-bound-the-entire-true-hard-region-with-the-original-direct-waist-configuration.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -90,6 +90,12 @@ jobs:
                       pp=PurePosixPath(member);assert not pp.is_absolute() and '..' not in pp.parts
                   for member in entry['members']:z.extract(member,dest)
               archive.unlink()
+              if 'original_direct_configuration_blob' in entry:
+                  original_blob=entry['original_direct_configuration_blob']
+                  original=subprocess.run(['git','cat-file','blob',original_blob],capture_output=True,check=True).stdout
+                  assert hashlib.sha1(b'blob '+str(len(original)).encode()+b'\0'+original).hexdigest()==original_blob
+                  assert hashlib.sha256(original).hexdigest()==entry['config_sha256']
+                  (dest/entry['direct_configuration_restore_member']).write_bytes(original)
               native=json.loads((dest/'receipt.json').read_bytes())
               assert native['status']=='completed' and native['trigger']==entry['trigger'] and int(native['attempt'])==entry['run_attempt']
               for key in ('source_blob','config_sha256'):assert native[key]==entry[key]

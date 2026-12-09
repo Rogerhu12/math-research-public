@@ -1,0 +1,101 @@
+{
+  "source_script": "scripts/r940_bound_the_entire_true_Cauchy_column_and_shoulder_from_the_actual_waist_cache.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+    "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+    "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+    "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+    "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+    "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+    "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205",
+    "scripts/directed_waist_primitives.py": "b928e8c68e9ee2feccf56c27515961ed0b75804b",
+    "scripts/direct_core_certificate.py": "69f715e131e382eb7897addc72614dcaca1aecad",
+    "scripts/natural_cross_form_gc_defects.py": "57f7a6793fcf3e5704cc0c81ccd7d79166fb7676",
+    "scripts/directed_core_ring.py": "26afe3656053b8754ad4a804ceff03db63e85f1a"
+  },
+  "precision_bits": 192,
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "position_sha256": "3e8d96dc3007e2d62d22ef9b7bdf3409668c31f6aea6c960c9c75e8211491d80",
+  "waist_Taylor_member": "waist_parent/actual-true-waist-common-variable-Taylor-models.npz",
+  "waist_Taylor_sha256": "25862aa60df444385a47c1c00db4ef9a77e02d19dbed6f6c8bc55b86d45513a9",
+  "waist_summary_member": "waist_parent/actual-common-variable-terminal-ring-summary.json",
+  "first_bounds_member": "first_parent/actual-desingularized-first-core-continuous-bounds.npz",
+  "first_bounds_sha256": "f2298dcb8d08d479e0556049a005d86d4bec30d102403dcfad3da7b52860acca",
+  "first_summary_member": "first_parent/actual-desingularized-first-core-summary.json",
+  "world_member": "world_parent/actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+  "world_sha256": "4710d2f319b89551fd003755f3d033f0a70fef0dd9572a42f0fefda07716d289",
+  "restore": [
+    {
+      "run": 48225016827,
+      "trigger": "bf65b9aaa65ab62c37ca5106f7cbfc80b6192722",
+      "run_attempt": 1,
+      "artifact_id": 16247976821,
+      "artifact_bytes": 17573625,
+      "artifact_sha256": "c32afb3fba042f5152b114268393a8f7432bbe09888c7ee76aa0fec3ce5c1e48",
+      "destination_subdir": "waist_parent",
+      "members": [
+        "actual-true-waist-common-variable-Taylor-models.npz",
+        "actual-common-variable-terminal-ring-summary.json",
+        "receipt.json"
+      ],
+      "source_blob": "67686135baea990edebe861f45927af5d2961099",
+      "config_sha256": "dc3318d761b6d6bb8364cc6656e366239bc12eb05f3a1095380f0a3288fc910c",
+      "original_direct_configuration_blob": "9c24d90f4dee6da641b40c877c8f2e36026d4796",
+      "direct_configuration_restore_member": "resolved-effective-input.json"
+    },
+    {
+      "run": 48227441124,
+      "trigger": "b883dab4b66697c3bdc512218403b620fde05c88",
+      "run_attempt": 1,
+      "artifact_id": 16247489745,
+      "artifact_bytes": 20237729,
+      "artifact_sha256": "7f80772eb2465d4c506aede55c49ad4133872f3554409be3760890b0205afdfc",
+      "destination_subdir": "first_parent",
+      "members": [
+        "actual-desingularized-first-core-continuous-bounds.npz",
+        "actual-desingularized-first-core-summary.json",
+        "resolved-effective-input.json",
+        "receipt.json"
+      ],
+      "source_blob": "9b9b6af81fb49512eb7e859ceaf14310932d0505",
+      "config_sha256": "901c34261f2fa7c103712478ae5c55f2a07815b1641899abcda7207520d0a874",
+      "original_configuration_sha256": "900f71b8ce286231411ee4c7ee622fcb5046e6055f38d02dc51fe3ce9498b010"
+    },
+    {
+      "run": 48223200090,
+      "trigger": "864f92f522eb70d7249c9e1c735eb4ba9fb2a209",
+      "run_attempt": 1,
+      "artifact_id": 16249882660,
+      "artifact_bytes": 15859133,
+      "artifact_sha256": "88636026165b9ad3c4e51d9a3a1b2894cd2bf871e7c8b7916cf5c099634ce147",
+      "destination_subdir": "world_parent",
+      "members": [
+        "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+        "resolved-effective-input.json",
+        "receipt.json"
+      ],
+      "source_blob": "2337e8a7473da20e9c1b3e2a7b49e5b21c073bf3",
+      "config_sha256": "6ca5b1765aef2f24801c4e578740369870475ff0f54f10df8b00475c5a26696f",
+      "original_configuration_sha256": "cbc538ce3e2e10a7d110421937a430340ee2282cc983c6c6a6c0a2dbbc306608"
+    }
+  ],
+  "scope": "Measure only the whole true waist radius from its previously certified 16384 Taylor cells, read the actual unchanged world height, and apply the already proved positive-reciprocal GC continuation and the V_z-only position budget to the bare cylinder plus both true shoulders through z=9/20. No old PDE, DFT, curvature cover, solver direction, cap or independent point table is rerun. This is not the diameter of the free outer cap and is not a reach certificate.",
+  "registration_only_commit": "928ed07554f36df1f8a8af8c5d19e912833c4060",
+  "expected_workflow_path": ".github/workflows/whole-true-hard-region-diameter-from-waist-cache.yml",
+  "expected_workflow_name": "Bound the entire true hard region from the retained continuous waist cache",
+  "activation_reason": "Neither original registration nor the combined host-and-configuration activation produced a target run; direct run collections confirmed this. Change only this configuration now that the host definition is registered and unchanged. The existing preflight refuses duplicate science if the preceding activation target unexpectedly exists.",
+  "initial_registration_commit": "bbd03b50c6722785001ffb659b020945e593fd37",
+  "workflow_definition_unchanged_since_commit": "928ed07554f36df1f8a8af8c5d19e912833c4060",
+  "actual_unexecuted_host_failure": {
+    "run": 48244543210,
+    "job": 148099640192,
+    "trigger": "8322a4d628187fa70e5558ef914b2a1db1d2ad2d",
+    "cause": "The original direct-config waist-cache producer never wrote resolved-effective-input.json. Its frozen original config bytes, rather than a fabricated effective file, must be recovered by exact blob and checked against its native receipt.",
+    "science_steps_started": 0
+  }
+}

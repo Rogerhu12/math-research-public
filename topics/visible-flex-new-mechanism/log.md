@@ -438,3 +438,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 06:35 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新父物场1200秒锥后继已备并接入自身原直径宿主.github/workflows/actual-returned-world-diameter-reward.yml（当前运行仍读原冻结commit）。仅等待48238514602真实改变配对后求新方向；此前480s/32迭代的MaxTime非最优不重演。四步/3900s入口，所有实际非线性门与原坏足全保留；新独验797×1583+.583。#67末403 06:19:44，06:31:53根唯一探恢复，完整全芯桥f4b70866已补推。
 
 2026-12-09 06:34 UTC. [两张面积归一的目标](results/R940-two-registered-torus-densities-have-directed-global-curvature-and-positive-gauss-mass-after-exact-area-normalization.md)全域过曲率与正质量门，最细目标有限谱 $[.62072841,1.53697738]$。对同一四步世界另取[圆环与已证初嵌入作为参照](results/R940-two-embedded-reference-metrics-tested-against-the-full-registered-four-step-torus.md)；后者全局材图及尺度优化后原物谱 $[.37742943,1.78756686]$。继续真实面积物理归一和逐相精确保17足配准。
+
+2026-12-09 06:37 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新独有配置路径恢复未启动硬区。48244543210/J148099640192于恢复器KeyError、科学skipped，父bf65从未写effective文件；改按原直接配置blob9c24d90f恢复并核原生SHA。前一多文件ref更新报Action failed且新源未上main，现仅更本组core复用宿主和独有新cfg，原unused宿主及其触发路径不改，避免任何双触；原PDE/连续胞零重跑。
