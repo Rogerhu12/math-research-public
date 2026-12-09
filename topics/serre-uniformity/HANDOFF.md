@@ -35,3 +35,13 @@ root 10701字全文与BHV作者原PDF印页2定义/primitive exclusion、印页4
 本次实际同步：run48167530304/job148302482790 actual git pull --rebase：公2026-12-09T12:38:45Z已读669fcd2b28b405da5cdca3fab22b450346700c74，私2026-12-09T12:38:51Z已读04a3e5482ebaf28f3deb9a5207ba8340fbe73ebb；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：split_prime_mordell_index
+
+**R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
+
+根逐段复核原分母无坏位、r阶与有理二挠迫q>r、coprime CM annihilator与norm无隐藏平方、形式群单位导数保完整深度；独立补入|a|,|b|≪√r的小Bézout/共轭距离证明，强化半指标误差为O(logr)。亲读Streng2008 Main/Cor1.2，既有primitive witness不重计；亲读Bosser–Surroca4.1/4.2核loglog误差，读R1336§§2/5及旧全旋转稿0006632全文核消费者。无原p扫描；rank≥p不是矛盾。
+
+本次实际同步：run48167530304/job148320368824 actual git pull --rebase：公2026-12-09T13:07:46Z已读774abe1444bd20ed1e0f35884a378a14e0e75563，私2026-12-09T13:07:52Z已读a28191787c79b47c1e2db3edc8897e359f0e9202；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

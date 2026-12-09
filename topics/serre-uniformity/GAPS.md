@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md](notes/2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md)；未付量词均保留。
+
+**R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
+
 此前完整页面保存在[2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md](notes/2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md)；未付量词均保留。
 
 **R2119-four-comparable-prime-power-factors-of-the-shift-by-8000**（已证明）：[完整证明](results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md)。真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields**（已证明）：[完整证明](results/R2119-three-primitive-shifted-numerators-and-a-class-budget-over-varying-quadratic-fields.md)。允许原 c4 二次域 F、判别式、分母支撑全部变化：若实际 u=g^n∈F、n|真N，则三个非branch位移 432/864/1296 各有 exact order hn 的本原素质量 ≥H(φ(n)/n−C e^{-bΦn})，且 q>n exp(bΦn)、q≡±1(mod hn)，三组互异；n=N 时全避原系数素数。固定目标二次域提供所有低高度辅助因子，常数绝对。无根条件时任非branch固定位移也保准整窗，仅损 (h_F max(1,R_F))³。虚F的μ与最高根N/μ及旧branch本原族原已R2100；这里新增非branch三移位、全质量、无判别式阈和显式变域预算。仍容许三处同时有任意大素支撑，未绝对排原p。
 
 此前完整页面保存在[2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md](notes/2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md)；未付量词均保留。
-
-**R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass**（已证明）：[完整证明](results/R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass.md)。固定原 c4 平方类 F（允许有理分裂）、任非整原 J=A/D 及真全层 N，任固定有理位移 Z_c 的几乎全部高度质量，在删全体 q|N 后仍落 q>√N·exp(b log N/loglog(3N))；甚至可再删至多 exp(bΦN) 个 ≤N exp(bΦN) 的素数。用全极点唯一变高度因子、所有饱和独立子集的余域群 O(q)、Yu2013 允许零指数的多辅助因子估计，保留真实位移指数。各固定位移大素支撑互异；不限原分母。旧固定二分域位移窗和普通极点类未有此结论；任大 F 与大/多位移素支撑仍未排。
-
-此前完整页面保存在[2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md](notes/2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 

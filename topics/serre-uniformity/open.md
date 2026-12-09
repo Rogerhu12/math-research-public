@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
+
 **R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family**（已证明）：[完整证明](results/R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family.md)。精确p37改进，不计主绝对界新增覆盖：原norm-one根u=γ^n可造一个真正coprime Lehmer pair，BHV n>30对每e|n给3e/4e/6e三种互异本原指标，落实J−1296、J−864、J−432真实分子。F=−19 class1且2/3 inert使任何异常p成为全局根；U+V√57=(8+√57)^m(151+20√57)^j、J=1728U²/(U²+19V²)的位移U²−57V²=7^m不容order3p，故全部p>37满。全族非整、无限不同J、任有限pole集可避；11上无primitive integral short/cubic c6的子族也覆盖。先前固定F位移定理已给本族某C，这里严明只消去剩余有限未知素数范围；一般G1不缩。
 
 **R2119-four-comparable-prime-power-factors-of-the-shift-by-8000**（已证明）：[完整证明](results/R2119-four-comparable-prime-power-factors-of-the-shift-by-8000.md)。真全p四块子族：A,D odd，C=A−8000D，χ=χ−8；若η_Dχ(C)=+，Hilbert(dK·−2,(J−8000)/(1728−8000))强至少一个q≥5奇赋值位移素的实际局地角色不等，且非own p。新同图m2,w1预算给某真候选权重≤((1+1/p)2/9+η)H。若每候选≥.23H，则足大层L|D+χ(C)；D平方且χ(C)=+时全体层乘积有效绝对有界。包括四枚任大近等log块、任分母深度的显式负J族；2/3/7含v7C=2消去支全部处理，不借预选K。旧.455单处界和三旧norm检验未付此四块；无原p扫描，任多细碎接触仍未排。
