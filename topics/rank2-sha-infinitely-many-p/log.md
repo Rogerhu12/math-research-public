@@ -61,3 +61,5 @@
 2026-12-09 14:34:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1542。对原 $DG,J,J,J,J$ 在真实 connected $p^m$ 核做有限 Fourier 后取完整乘法卷积，得到反侧射线域中的代数数组 $R_m$。$h_p\ge4$ 时全部 raw residue 均在 connected 位整；在原 tame 权的单个固定剩余类 $r_m(0)$，若 $h_p<4$，则 $p^{m-1}r_m(0)\to A\ne0$ 且最终赋值恰 $1-m+v_p(A)$。非零来自真实本地 Frobenius 的非扭平移，它排除了二阶极在此单类读数中的偶然抵消。五个因子、四次平滑逆、全部 tame 和非unit residue 都保留；对侧位另有分母，复高度上界及乘积公式本身尚不能证明无穷研究素数非整。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 14:34:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 14:47:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1540补证：全部原幂迹的固定极点留数与精度窗。用在 $w$ 上真正 elliptic 的 sigma 生成核，一次性把全部 $N_{s,k}=\sum F_s(y)(-pZ(y))^k$ 化为原固定旧点及原点的精确留数。原点在目标窗有至少 $6-s$ 位，全部 higher-old 项经完整二项式合并和 $D^p\equiv aD$ 的真差分消失。剩余项准确为同一原普通矩的 divided Cartier 算子，没有新设另一个无穷素数门；新增的是全权恒等式、原点精度及全部补偿项的实际支付。完整源稿已逐字收录正式证明。

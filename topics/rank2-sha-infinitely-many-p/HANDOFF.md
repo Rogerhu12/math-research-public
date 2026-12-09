@@ -25,3 +25,9 @@
 同次读取私有 QUEUE.md 的 blob 为 a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2，本课题仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”。未改动其他课题状态。
 
 当前主要横向工作：固定对角的两个具体模 p 系数非消；原五乘积代数点的独立高度下界；原相对类群中真实零位移方向的独立上界。Bost 的 solvable 连接定理需要完整固定连接的 p-curvature，现有两个原点标量尚未提供此桥；原 Mordell–Weil 高度非退化也未控制额外 Sha 方向。须继续使用能区分当前恰二秩数据与更高偶秩的原输入，不从通用 CM 极点或高权 Euler product 非零宣称终局。
+
+### R1540补证：全部原幂迹的固定极点留数与精度窗
+
+用在 $w$ 上真正 elliptic 的 sigma 生成核，一次性把全部 $N_{s,k}=\sum F_s(y)(-pZ(y))^k$ 化为原固定旧点及原点的精确留数。原点在目标窗有至少 $6-s$ 位，全部 higher-old 项经完整二项式合并和 $D^p\equiv aD$ 的真差分消失。剩余项准确为同一原普通矩的 divided Cartier 算子，没有新设另一个无穷素数门；新增的是全权恒等式、原点精度及全部补偿项的实际支付。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 14:47:50 UTC，Actions run 48328208145 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bc74975f5f8997197a4030a951dd0331f425269f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
