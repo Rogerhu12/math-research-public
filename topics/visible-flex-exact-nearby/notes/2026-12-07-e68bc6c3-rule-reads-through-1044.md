@@ -117,3 +117,49 @@ full common-sturm-columns.json SHA e9e9e494868e01d31755da9ba9b981785c3bc38e907e2
 当前正式主索引仍79939；global已将新物理表/全部ordered返回接7组有向比较，待最终源/实际名单/全门固定后同步新维数。不得把只过的一对角或片段价格当整块逆。
 新lower c任务48342800994首6片均成，下一6片在跑；最终24原pull/全源reserve/两q rank2/原upper与连续Z将以实际全输出验收。旧6/8纯V不会替代补场/两高/ηκξ/gauges/phase的联合余。
 根与matching对变量系数Darboux分部的新候选保持点态/统一域区别；未把旧方向上1.563137e−11的弱范当全LS矩形范，也未把P Lh当完整Lh。原raw精确零、aux消除、同固定g全时族、双真开握和全部可见/reach门仍未完成。
+
+## 2026-12-09 17:01：冲突后真实同步、新完整七组及六原物理行
+
+### 两次真实拉取及三个物理行job的规则
+
+16:47 amp第二笔被并发main拒绝，第一笔压缩BK wf804a3e0549cdba8831d1dddcd4473b8c7087a8f7已成，余observer源/wf尚未写。全员停突变，root触发pure48227060959；job148480406556实际git pull --rebase后于 **2026-12-09T16:47:51.597027Z** 到 **56b0f10348a6739708ee5e0af9025a705b546d57**。root和amp均亲读输出，两规则分别 **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**，原同、无差异可读。amp随后实际重推78d512b707a0425e372b471d0f0c1ff018624873和39bb8a2471b5c5c3bf3e9dce5ee4217248108bce成功。
+
+该pure于16:47:53.684276实际计完整题tree **d64e3a31e8a14ac2285877ad0a6454e618190111**：199556347B、18568文件、余443653B；未截断。此后六观测源12555B、七组源/证31312B、六行正文3832B和七组CI附章1522B合49221B，入口与本台账后增另计。没有删科学输入或把工件数组塞题内。HANDOFF逐字9920B旧版存3ca7a94c3d794a8abaa987b575b79e1480d68072/blob180f4fef036e2a19c5ab3a3dd507df00b3a0063e，现短版保递归历史。
+
+| UTC actual pull | HEAD | job | 阅读 |
+|---|---|---|---|
+|2026-12-09T16:49:33.101136703Z|5d4608d754e8e2242a070643251a96dd1e7f5e14|physical/north|root与amp亲读join实际三条；双README均上述原blob|
+|2026-12-09T16:49:31.868131893Z|5d4608d754e8e2242a070643251a96dd1e7f5e14|physical/south|root与amp亲读join实际三条；双README均上述原blob|
+|2026-12-09T16:51:14.788366162Z|aa68b16832297e2f4d3a465c5897bb20a1a141da|collect/joint|root与amp亲读join实际三条；双README均上述原blob|
+|2026-12-09T16:54:45.139043Z|8397e8776a8fa6aa3ad4ab7e8fc8745539b8f423|48354891718/148485260356|root/global亲读actualpull与两原blob，无规变|
+
+### 真七组joint外部、实际有限清单和独立再算
+
+正式ac3f6f2d2334003c8179329bc9d8f364e9c3becf，CI追加de66029b9919a280c003aac44f0f086d0727f8ae，最终blob76b0cbed070e681371d18f796f91b00a71fae26e；源24814b348c2a7e25aa267991f9e98c9b40b2b91a/blobc0bcfe01275a56839502ab987d057a403c5991f1，wf4ed6aae0b71651a9a7e5c8f8e5ed3b20e58ca894。
+[证明与范围](2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.md)把完整两polar帽/双时间波/角mean/全部中间谱/原无限P/三控与gauge/phase接入同一7×7比较。ordinary下沿64000/68500/75000/2^19/2^28/2^34、原E≥2^48不变：
+- 阈6888/6298/850/425/100/45：F>.020D_w²且F>.001I，消14942=7477正+7465负，含旧11377并新增3565，余**76374=76371slow+3**；raw外部逆<50。
+- 阈7047/6299/850/425/100/45：F>.070D_w²且F>.005I，消14920=7466正+7454负，余**76396**，raw外部逆<14.286。
+- 两者四导图范<51.091535、单shift<817.465，原剩finite的逆未因此得到。原2126只在前四组联合裸first中付一次；每single、double、原双mixed臂独立，原mean×100与两无限尾保全。
+
+实际run **48354891718** / job **148485260356** / artifact **16310136161** 成功；ZIP **a7c1ad3edd6f3e5538ea7dba1549eb706c907947222766f8efec6f47bf68ed3e**，12/16到期。
+Root从已亲读的10个原blob、上次实际run恢复的46帽有向上端和64矩形Q160行，独立V8重放科学源；与CI全部28正主元及36有向矩形逐值一致。对四张自行重枚举的清单和完整比较JSON另独立SHA256，5文件逐字节相同。没有用返回计数替代实际名单。源SHA **09946dd125c351f83cfcf6710626ae53d3c5b2f192a3d707f811c381933e7ad4**。
+| 文件 | SHA256 |
+|---|---|
+|full-joint-material-exterior.json|533a73d1035faa1897701fe23fbbf76c4251032c994de9b4e62305e10626541b|
+|smaller-removed-signed-optical-traces.txt|49756de6094f627944699eb680efc248c09c174914721833c103c1953388b9e5|
+|smaller-retained-optical-traces.txt|f9da1a3d35383d019b8e0b9f964efcd4d12d02649dfa8936a05209098120532f|
+|strong-removed-signed-optical-traces.txt|72ac08323c914591fc05ee267b9e8dad7574263bcbae5e6f86ed5426ba37ddc8|
+|strong-retained-optical-traces.txt|8267e098694a86d14cdc01dbc831ad1dd2a29cfea522c4a9ec7f0bdbca69dc0c|
+原CAP parts本来由toFloat(q)[1]产生；Q160总界和64反应整数直接来自此前actual摘要，与生产工件原核SHA相同。旧11377及其包含1575不重证，剩余finite自身仍开。
+
+### 六个原物理高行
+
+源78d512b707a0425e372b471d0f0c1ff018624873/blob0080b8d6d0fb99bf7f95decf6421c4772dcc95cb，wf39bb8a2471b5c5c3bf3e9dce5ee4217248108bce；实际 **48353884255/join148482867908/art16308808585** 成功。root完整读源及join三实际规则；正式3832B追加 **68132cf84e6c63a2628034d146fe2ba7559222a7** 于[原X/Y上的闭场说明](2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)。
+ZIP **0e37d977bbae7ce3a7aba4c52d4c09b146a7e2e644a7bba597ee630cbf749ce8**；
+完整JSON **a95ee35ec2a8431475ab2b600506b86d09598d9409a4dc4fb3aa69de4ce0f031**；
+南分片16310001560，北16309936696。
+新原F/R高字段的实体16η <.000275870/.000097218、κ <.000661825/.000345877，G1严格0；原幅锚G2 <6.104e−12/2.285e−12，compact Pξ <3.426e−9/3.728e−9，原四cycles <.008965473/.004578154。原三槽phase全密度范<.510189/.071490/.655544，两袖真实中心合−1.219447213921812e−20/+2.733472849860688e−15。只在这两高字段上，真正新低响应仍需自己的有号物理行；不称新完整Schur逆。
+
+新BK正常run48353309315已完成完整4119×7×355×2 signed装配SHA2b44a7ab737a74cf4cdbfb218c93ebd96276bf0dbfe693acf584b6b53d3d6f53，南forward成功、北尚在回代。原unit/控制/规范/phase保；内部coalescence I和连续Z必须有真实后验。此前原wf6f9acd0f的合成startup BuildFailed/zerojobs特定rerun403不是共同限流，压缩相同检查后wf804a3e05实际启动成功；未少科学门。
+
+新c24lower48342800994目前至少13片成功，后续尚在运行；未拿预测c或条件源界冒充已证。完整原raw零、uniform强域、同g全时族及真开握/可见/reach全验收仍未闭。
