@@ -53,7 +53,7 @@ def exact_elimination(points,shape):
     A=Matrix(a);P=A[:,pivot.tolist()];Z=-P.inv()*A[:,free.tolist()];exact=A[:,free.tolist()]+P*Z
     if not exact.is_zero_matrix:raise ArithmeticError('endpoint mark elimination')
     E=np.zeros((n*m,len(free)));E[free,np.arange(len(free))]=1;E[pivot]=np.asarray(Z,float)
-    return E,pivot,free
+    return E,pivot,free,Z
 
 
 def physical(f,t,x,c):
@@ -134,7 +134,7 @@ class Site:
 class Controls:
     def __init__(self,marks,shape,tshape,nt):
         self.shape=shape;self.tshape=tshape;self.n=np.prod(shape);self.tem=np.linspace(0.,1.,nt)
-        self.E,self.piv,self.free=exact_elimination(marks,shape)
+        self.E,self.piv,self.free,self.Z=exact_elimination(marks,shape)
         self.sizes=[0]+[self.n*2]*(nt-2)+[self.E.shape[1]*2]
         self.starts=np.cumsum([0]+self.sizes)
         self.nm=self.starts[-1];self.size=self.nm+3*np.prod(tshape)
@@ -149,6 +149,33 @@ class Controls:
     def bound(self,x):
         C,P=self.fields(x)
         return self.lip(C),float(np.linalg.eigvalsh(np.eye(2)+np.einsum('nc,cij->nij',P,SY)).min())
+    def exact_bounds(self,x):
+        # The coefficients are dyadic except for the rationally reconstructed
+        # terminal pivots. A matrix equality on the marks holds over Q.
+        from sympy import Matrix
+        y=[Fraction(float(z)) for z in x]
+        n,m=self.shape;C,_=self.fields(x)
+        fx=[[list(map(Fraction,row)) for row in state] for state in C]
+        free=Matrix(fx[-1])[self.free.tolist(),:]
+        for i,row in zip(self.piv,(self.Z*free).tolist()):
+            fx[-1][i]=[Fraction(int(a.p),int(a.q)) for a in row]
+        maxima=[Fraction(0),Fraction(0)]
+        for state in fx:
+            for i in range(n):
+                for j in range(m):
+                    a=state[i*m+j]
+                    for k,index in enumerate((((i+1)%n)*m+j,i*m+(j+1)%m)):
+                        b=state[index];v=sum((a[z]-b[z])**2 for z in (0,1))
+                        maxima[k]=max(maxima[k],v)
+        from math import isqrt
+        D=2**40
+        g=[Fraction(isqrt((a.numerator*D**2+a.denominator-1)//a.denominator)+1,D) for a in maxima]
+        L=n*g[0]+m*g[1];lower=Fraction(47,100)
+        for q in range(self.nm,len(y),3):
+            a,b,c=y[q:q+3];a+=1-lower;c+=1-lower
+            if not (a>0 and c>0 and a*c>b*b):raise ArithmeticError('exact common target minor')
+        if not L<Fraction(3,4):raise ArithmeticError(('exact material derivative bound',float(L)))
+        return str(L),float(L),str(lower)
     def place(self,j,grad):
         if j==0:return np.empty((len(grad),0))
         if j==len(self.tem)-1:return np.einsum('pkc,kl->plc',grad,self.E).reshape(len(grad),-1)
@@ -186,6 +213,13 @@ def main():
     train=Dataset(world,cs,times,(41,47),.327,extras)
     check=Dataset(world,cs,np.unique(np.r_[0,1,(np.arange(39)+.645)/39]),(49,57),.711,extras)
     original=train.price(x)[0];other=check.price(x)[0];history=[];trust=1.
+    st=train.s[len(train.s)//2];i,h=time_pair(st.t,cs.tem)
+    rng=np.random.default_rng(722601);dc=rng.normal(size=(cs.n,2))*.003;dp=rng.normal(size=(np.prod(cs.tshape),3))*.015
+    l,wm,wp,v=st.evaluate(0*dc,0*dp,True)
+    direct=np.einsum('nij,ij->n',wm,dc)+np.einsum('nij,ij->n',wp,dp);eh=2**-20
+    dv=(st.evaluate(eh*dc,eh*dp,True)[-1]-st.evaluate(-eh*dc,-eh*dp,True)[-1])/(2*eh)
+    ferr=float(np.max(abs(direct-dv)))
+    if ferr>2e-5:raise ArithmeticError(('registered tensor derivative failed',ferr))
     for it in range(10):
         q,A,rhs=train.price(x,True);g=peak(q);v=peak(check.price(x)[0])
         M=csr_matrix(A[:,:-1]);mat=hstack((M,-M,csr_matrix(A[:,-1:])),format='csr')
@@ -208,7 +242,7 @@ def main():
     material=independent.price(np.r_[x[:cs.nm],np.zeros(cs.size-cs.nm)])[0]
     target=independent.price(np.r_[np.zeros(cs.nm),x[cs.nm:]])[0];L,gmin=cs.bound(x)
     ends=[st.X[-len(extras)+len(marks):] for st in (independent.s[0],independent.s[-1])]
-    info=dict(unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
+    info=dict(exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
         independent_before=peak(zero),independent_after=peak(f),material_only=peak(material),target_only=peak(target),
         fixed_mark_residual=float(abs(spatial(marks,cs.shape,False)@C[-1]).max()),endpoint_pivot=cs.piv.tolist(),
         uniform_displacement_lipschitz_estimate=L,uniform_relative_control_target_floor=gmin,
