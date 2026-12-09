@@ -1,0 +1,49 @@
+{
+  "reference_parameters": "topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json",
+  "world_sha": "ff0fe419c1882f1dd438153fea27d0a5bad9eff4a42bfe7ff71c70a515fcd6af",
+  "marks_sha": "8f57283720e512496ccc62153fc7489d7be019725b3567761e0fd3aac8cf8982",
+  "angular_modes": 9,
+  "radial_spans": 24,
+  "radial": 115,
+  "angles": 144,
+  "audit_radial": 198,
+  "audit_angles": 216,
+  "chart_spans": 20,
+  "chart_modes": 7,
+  "chart_trust": 0.005,
+  "layers": 28,
+  "chart_sha": "368d2070a775594982b12490cd55bb19c2233cbd252802758092298d809b54d0",
+  "ratio": 0.1002,
+  "safe_focal": 0.977,
+  "macro_margin": 0.302,
+  "focal_cost": 4,
+  "ball_cost": 4,
+  "macro_cost": 14,
+  "trust": 0.009,
+  "iterations": 36,
+  "tol": 2e-7,
+  "source_world_run": 48310752664,
+  "parent_artifact": 16292929828,
+  "parent_archive_sha256": "c00c40cb31745b5e1c51744ee81288f36d6f45d98c77829c7027231fa8371c7b",
+  "harmonic_meshes": [
+    [
+      42,
+      72
+    ],
+    [
+      85,
+      144
+    ]
+  ],
+  "boundary_meshes": [
+    [
+      54,
+      88
+    ],
+    [
+      113,
+      176
+    ]
+  ],
+  "boundary_frequencies": 7
+}
