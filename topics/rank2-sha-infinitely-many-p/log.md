@@ -13,3 +13,5 @@
 2026-12-09 13:07:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1534。把原完整torsion Robert单位真正norm到F_n=K(E[p^n])D_n；其物理η共轭格自由，两个真实权X=χ、Y=jχ的Kummer像分别为0及原d_p的准确尺度。令h=min(n,vp(d_p))，则e(U/C)[p^n]含O/p^n⊕O/p^h；所有old惯性和根单位均付清。保持同一wild群，仅对p′ tame子域作Möbius组合的class-number formula，给有理本原单位指数等于本原普通类群阶，故k_n≥2(n+h)。任一n的k_n<4n足证整个usual主部有限；它也读取d_p有限但非单位的估值。无wild度数清分母，未将总阶等式变成类群的elementary-divisor等式；仍需无穷研究p的实际上界。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 13:07:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 13:29:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1534补证：原Robert角色的实际类群Fitting线性系数。在原分歧条件与全部old区分下使用椭圆单位的真实Rubin–Stark评价理想，得到对偶数环上的Fitt₀恰为p^{min(n,vp(d_p))}ε，而不是仅有单位总指数。在n=1处，实际较大分裂域的物理类群维数恰为1当且仅当原d_p为单位；保留了原导数有限但非单位的完整尺度。完整源稿已逐字收录正式证明。
