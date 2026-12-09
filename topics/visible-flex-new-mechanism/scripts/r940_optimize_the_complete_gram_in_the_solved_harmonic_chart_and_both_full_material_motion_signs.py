@@ -121,7 +121,10 @@ def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
     rings=np.r_[np.geomspace(.0005,.10,7),np.linspace(.15,.965,12)]
     ang=2*np.pi*np.arange(counts)/counts
     z=(rings[:,None]*np.exp(1j*ang)).ravel()
-    x,error=inverse(z)
+    if cfg.get("robust_mark_inverse"):
+        from r940_vary_the_true_single_moving_cap_over_its_stationary_shell_at_the_fixed_thick_high_excess_metric import inverse_marks
+        x,error=inverse_marks(inverse,z)
+    else:x,error=inverse(z)
     w=branch.state(ref,cfg,base,np.maximum(abs(x),1.e-13),np.angle(x))
     jets=w.evaluate(p,co)
     pos=jets[:,0]
@@ -144,14 +147,20 @@ def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
             _,ids,weight=marks.lower(X,Y,sign,seeds)
         else:
             ids,weight=frozen[k]
-        val,R,b=marks.align(X,Y,ids,weight,sign);d=np.sqrt(val)
+        tau=cfg.get('signed_quaternion_smoothing',0.)
+        if tau:
+            from r940_smooth_both_signed_rigid_motion_lower_bounds_by_quaternion_log_trace_exp import signed_lower
+            d,gx,gy,_=signed_lower(X,Y,ids,weight,sign,tau,need_grad)
+        else:
+            val,R,b=marks.align(X,Y,ids,weight,sign);d=np.sqrt(val)
+            if need_grad:
+                err=X[ids]@R+b-Y[ids]
+                f=weight[:,None]*err/d
+                gx=np.zeros_like(X);gy=np.zeros_like(Y)
+                gx[ids]=f@R.T;gy[ids]=-f
         choices.append((ids,weight))
         if not need_grad:
             responses.append((float(d),None,None));continue
-        err=X[ids]@R+b-Y[ids]
-        f=weight[:,None]*err/d
-        gx=np.zeros_like(X);gy=np.zeros_like(Y)
-        gx[ids]=f@R.T;gy[ids]=-f
         refl=np.array([1.,-1.,1.])
         n=len(x);load=gx[:n]+gx[n:2*n]*refl
         np.add.at(load,i1,marks.compensate(gy[:n],-phase1))
@@ -169,7 +178,7 @@ def full_marks(mesh,N,m,v,ref,p,co,base,cfg,need_grad,frozen):
     return responses,choices,float(error)
 
 
-def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_price=None,fixed_density=None,solution_capture=None):
+def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_price=None,fixed_density=None,solution_capture=None,orbit_price=None):
     r,theta,quad,vid,B,DB=mesh
     F=w.evaluate(p,co)[:,1:3]
     def reduced(area,inv,factor,v,U,grad):
@@ -206,6 +215,11 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
                  area=float(total),quadrature=len(wn),least_harmonic_jac_coordinate=float(jac.min()))
         mk,choices,inverse_error=(marker_price or full_marks)(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient,weights)
         rep['true_signed_mark_witness']=[a[0] for a in mk];rep['inverse_error']=inverse_error
+        orbit=None
+        if orbit_price is not None:
+            orbit=orbit_price(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient)
+            rep['registered_orbit']=orbit[1]
+            rep['merit']+=cfg['orbit_weight']*orbit[0]**2
         if not gradient:return rep,choices,coeff
         slope=np.divide(hi_log-lo_log,disc,out=2/t.copy(),where=disc>1.e-10*t)
         identity=np.eye(2)[None,:,:]
@@ -224,6 +238,8 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
             return metric_load(F,inv,aw,-(prod+prod.transpose(0,2,1))/2)
         load=(2*wn[:n,None,None]*(-2*log[:n]@inv+.5*(val[:n]-norm2)[:,None,None]*inv))@F
         deriv=scatter_world(w,p,load+adj_force(nodal),slice(1,3))
+        if orbit is not None:
+            deriv+=2*cfg['orbit_weight']*orbit[0]*(orbit[2]+scatter_world(w,p,adj_force(orbit[3]),slice(1,3)))
         signed=[(d,direct+scatter_world(w,p,adj_force(src),slice(1,3))) for d,direct,src in mk]
         return rep,choices,coeff,deriv,signed
     return disk.functional(mesh,N,m,inner,F,False,solved_callback=reduced)
