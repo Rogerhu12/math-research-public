@@ -309,3 +309,5 @@
 2026-12-09 21:53:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560。固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 21:53:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 22:06:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：Three fixed horizontal shells and the actual holomorphic sphere reading。原B3旧表给12S_p,2=F_p[p²]+F_p[p]，保缺首列的p补项。三个固定good norm shells经固定radial插值或一固定aux双flag读取，二差精确2h²log_p(2)²非零；完整µ6²、72相位及去标投影均支付，尚需全局原π投影/移动p端传递。完整源稿已逐字收录正式证明。

@@ -44,3 +44,9 @@ literature_and_alternative继续full-parent列与原低Hankel真defect；root核
 固定CM秩二E17及13^e真Heegner迹，在正比例q的dyadic窗给p∥q+1、p>x^γ且模p非零；真p-Sylow中间迹在某固定有界阶α槽产生饱和O[C_p]格，所有αη的L′非零。α在13^e惯性非平，原p导数的平凡范数会杀掉该槽，尚未转回通常Sha。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
 
 实际同步：2026-12-09 21:53:18 UTC，Actions run 48414075845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d509d8636cd4afeb70a4cc8acb810e8af0d4575f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1559补证：Three fixed horizontal shells and the actual holomorphic sphere reading
+
+原B3旧表给12S_p,2=F_p[p²]+F_p[p]，保缺首列的p补项。三个固定good norm shells经固定radial插值或一固定aux双flag读取，二差精确2h²log_p(2)²非零；完整µ6²、72相位及去标投影均支付，尚需全局原π投影/移动p端传递。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
+
+实际同步：2026-12-09 22:06:41 UTC，Actions run 48416565338 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **28f7c072fe9a9a085a1be96c0370bb97544c2561**；相对前次已读提交，根 README 与本课题 README diff 均为空。
