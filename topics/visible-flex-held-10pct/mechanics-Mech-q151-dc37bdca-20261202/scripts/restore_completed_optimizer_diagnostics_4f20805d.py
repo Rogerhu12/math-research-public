@@ -60,6 +60,8 @@ def main():
                                   "preserve-H080-native-phase-border-and-geometry-capture"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
+    from restore_registered_historical_reception_sources_page2_4f20805d import run as restore_historical_reception_sources_page2
+    restore_historical_reception_sources_page2()
     from restore_H080_soft_sync90_657_historical_semantic_pages_4f20805d import run as restore_h080_historical_semantic_pages
     restore_h080_historical_semantic_pages()
     from restore_H080_soft_sync90_657_487_semantic_pages_4f20805d import run as restore_h080_487_semantic_pages

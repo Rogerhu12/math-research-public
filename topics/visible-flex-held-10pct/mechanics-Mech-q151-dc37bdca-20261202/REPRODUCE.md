@@ -85,3 +85,9 @@ M20新保全档16262888201（108078409 B，dfefdabab23cd8a1c0ebf9ca0abb8e518e8f2
 M20入口9e358ff1…通过原f691520e…materializer的四个原函数字节码载入544保全的107978860 B原ZIP，仅在独立命名空间绑定这个原件及其真实保全请求。24个H0原NPZ逐字保留，按原12个自由行块和whole raw核定；A取同步原矩阵前六行并核原自由A raw。此作业不构造自由W、不做材料积分或平衡，任何不符保留已核输出并明确停止。
 
 H8free纯读使用原ed2ba867…，actual run48226643053/job148039945346/source de90998d…和ZIP16265935159的真实三签；物理TimeoutError不丢原工作。保全两原档沿9303 B/3d259dea…入口，全部原字节仅进Actions，Git只有小JSON。
+
+## 548：47步的同场接续
+
+[参数](parameters/contact_H080_fixed_free50_continue_47_accepted_steps_and_913_uniform_tiles_4f20805d.json)仅更新received、archive、expected_parent_execution、previous_outer_request。使用原f0bf2436…worker，已签当前场、旧方向、全部历史游标逐字保留；i47α1从913/2218继续。未来pure模板执行号、ZIP及结果保留null，待真正运行才填。[本轮完整来源](notes/batch548_actual_free50_47_steps_and_preserved_historical_dependencies_4f20805d.json)。
+
+历史依赖第二页只改变存放方式：125原程序仍在固定de90998d5c5f67f8eaebc627ba095501d972a193，原bytes/SHA/blob与小位置记录逐项在表中。第一Step6于原精确早退后调用新helper恢复worktree，随后原读取顺序不变；不运行被恢复程序、不改索引或科学结果。H2过期原summary另按原JSON签名恢复，不把其当成旧ZIP。

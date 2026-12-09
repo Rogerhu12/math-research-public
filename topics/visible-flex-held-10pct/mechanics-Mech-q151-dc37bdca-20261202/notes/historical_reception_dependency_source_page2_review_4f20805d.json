@@ -1,0 +1,176 @@
+{
+  "schema": "q151-historical-dependency-source-page2-static-review-v1",
+  "immutable_source": "de90998d5c5f67f8eaebc627ba095501d972a193",
+  "comparison_parent": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+  "purpose": "Reduce tracked source bytes while preserving exact original historical dependencies in Git and restoring them before existing first Step 6 consumers.",
+  "classification": "Historical dependencies; no claim that every source is completed, unused or unreferenced.",
+  "unchanged_page1": {
+    "registry": {
+      "path": "parameters/registered_historical_reception_source_locations_4f20805d.json",
+      "ref": "4203e2686d6f71eecacb819a3c368957827c5c1a",
+      "bytes": 99409,
+      "sha256": "07e6c4af8cf6715ac816953ddf38e8f2e4d874d63f57e2452792f5538cddbf2b",
+      "git_blob": "2ab7ad021ed135183fb72147d461b3439bc4b9ca"
+    },
+    "helper": {
+      "path": "scripts/restore_registered_historical_reception_sources_4f20805d.py",
+      "ref": "4203e2686d6f71eecacb819a3c368957827c5c1a",
+      "bytes": 5116,
+      "sha256": "762dce351333155ee29246faa4d95df720378983f72547760cdd257574950edf",
+      "git_blob": "45a37f9cb60a994dd0988770fd14d260dc63d6ca"
+    },
+    "registered_entries": 322
+  },
+  "selection": {
+    "count": 125,
+    "python": 76,
+    "javascript_modules": 49,
+    "original_bytes": 890398,
+    "location_bytes": 91380,
+    "rule": "Ordinary nonexecutable read_/receive_ files present with exactly the same Git blob at the immutable source and comparison parent, individually below 100000 UTF-8 bytes, not already registered on page 1.",
+    "original_files_whole_read_and_rehashed": 125,
+    "entry_and_transport_exclusions": [
+      "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+      "scripts/read_H020_soft_free295_saved_candidates_and_live_decision_gradients_4f20805d.py",
+      "scripts/read_H040_soft_free270_fine_gram_field_after_the_original_cycle_from_fixed_git_4f20805d.py",
+      "scripts/read_H040_soft_free270_fine_gram_material_field_and_measured_model_quality_4f20805d.py",
+      "scripts/read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+      "scripts/read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+      "scripts/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+      "scripts/read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py"
+    ],
+    "other_exclusions": "All explicitly identified restoration, recovery, transport, preservation, materialization and preload infrastructure, both Step 6 entry files, and the exact M20/preservation early-return dependencies remain unchanged. The selected historical readers may remain downstream scientific dependencies.",
+    "later_sources": "Files absent or changed since the immutable source were not candidates.",
+    "byte_limits": "Each original, location and new source/table is ordinary complete UTF-8 below 100000 bytes; no original is split, encoded or discarded."
+  },
+  "restoration": {
+    "registry": {
+      "path": "parameters/registered_historical_reception_source_locations_page2_4f20805d.json",
+      "bytes": 40216,
+      "sha256": "64045ea56c69414fce33b0aeed7f872e1aac1a454e2bda06b0f589db2accd26d",
+      "git_blob": "b76725479e901d30b7e3bef7d6dec18b5b7893db"
+    },
+    "helper": {
+      "path": "scripts/restore_registered_historical_reception_sources_page2_4f20805d.py",
+      "bytes": 5122,
+      "sha256": "c00e965c6648d4ad0c596646773dd4569c7d5ecb413c64a32a294574835ce025",
+      "git_blob": "67340ca0fa081a70f541a4f4e0d8d127324f9e17"
+    },
+    "helper_changes": [
+      "REGISTRY",
+      "REGISTRY_BYTES",
+      "REGISTRY_SHA256"
+    ],
+    "helper_body": "All functions, source/path/type/mode/identity checks and git restore --worktree behavior are unchanged from the original page 1 helper.",
+    "ordering": "The page 2 helper is called immediately after the existing exact first Step 6 early-return block, before the first semantic-page restore or any subsequent legacy recovery. Existing early returns are unchanged.",
+    "first_step6": {
+      "original": {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "ref": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "bytes": 7543,
+        "sha256": "f92a61696e9fe0f2afc139e3158d733d282ed89993f4814aa7d3a067eecb950c",
+        "git_blob": "32cd7e6e212287e2336d1d1edd44ffbf50dd8cf9"
+      },
+      "updated": {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 7721,
+        "sha256": "fb2a492668b6e25c78c045c1d36420bac6c413f83755d448959a7691d8eb81b3",
+        "git_blob": "38c1fbb4acca9abc5f0a317256a6aae06f4eae3d"
+      }
+    },
+    "hook": {
+      "anchor": "    from restore_H080_soft_sync90_657_historical_semantic_pages_4f20805d import run as restore_h080_historical_semantic_pages\n",
+      "insert_before": "    from restore_registered_historical_reception_sources_page2_4f20805d import run as restore_historical_reception_sources_page2\n    restore_historical_reception_sources_page2()\n",
+      "occurrences": 1
+    },
+    "page1_order": "The original page 1 table/helper and its existing later Step 6 call are unchanged.",
+    "index": "Only the worktree receives the exact fixed originals. The index remains the small locations; no receiver or numerical function is executed by either helper.",
+    "mismatch": "An unexpected original/location, path, mode or immutable blob fails restoration; no approximate or substituted body is accepted."
+  },
+  "before_hook_review": {
+    "sources": [
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "ref": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "bytes": 7543,
+        "sha256": "f92a61696e9fe0f2afc139e3158d733d282ed89993f4814aa7d3a067eecb950c",
+        "git_blob": "32cd7e6e212287e2336d1d1edd44ffbf50dd8cf9"
+      },
+      {
+        "path": "scripts/recover_inputs.py",
+        "ref": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "bytes": 5565,
+        "sha256": "0082387742484725fc6eb7d194408b2817e78c9668e6f5bce2f3392359891e8c",
+        "git_blob": "e3a8cf32a1038d95b361950ee1b612e83f37c2bb"
+      },
+      {
+        "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        "ref": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "bytes": 8360,
+        "sha256": "b758a4ce881dcc8fa93bf4f078521bb7dd648f693fd524f4138e15fcbd3cea72",
+        "git_blob": "17fbb0c5076be2a8f7f84665ae93087e7a9fb5c8"
+      },
+      {
+        "path": "scripts/archive_restore_diagnostics_4f20805d.py",
+        "ref": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+        "bytes": 4400,
+        "sha256": "d9939c5fc9444eca50d761fbc1e6af1b4846d1eeee0f04c3da5c72e5f893a68e",
+        "git_blob": "1a954f5361aa0bf98b62bc63e3d44ccc6693bb38"
+      }
+    ],
+    "selected_script_literal_hits": [],
+    "original_diagnostic_helper": "The top-level archive_restore_diagnostics import is unchanged, uses standard-library dependencies and has no selected receiver import.",
+    "early_return_dependencies": [
+      {
+        "path": "scripts/read_H080_free_M20_original_A_and_H0_from_preserved_sync_bytes_4f20805d.py",
+        "cached": true,
+        "bytes": 16077,
+        "sha256": "9e358ff1cca81c351680e4491a6659ba9677505612459a74de57d6f7ee6905e7",
+        "ref": "bdcb6b3aa284dd67de9665d2624af055e60d004e",
+        "hits": []
+      },
+      {
+        "path": "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+        "cached": true,
+        "bytes": 9303,
+        "sha256": "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875",
+        "ref": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+        "hits": []
+      },
+      {
+        "path": "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+        "cached": true,
+        "bytes": 8436,
+        "sha256": "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819",
+        "ref": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+        "hits": []
+      },
+      {
+        "path": "scripts/materialize_preserved_H040_original_archives_from_signed_byte_chunks_4f20805d.py",
+        "cached": true,
+        "bytes": 18936,
+        "sha256": "f691520e8493956b8e9fba2d3df3818e20430771b9fe49d96ad29982ae8969b0",
+        "ref": "2743bcc0205d64fd027dad4af606ba430c1f4b5d",
+        "hits": []
+      }
+    ],
+    "limit": "These checks cover the identified before-hook entry points and signed early-return dependencies. They do not claim a repository-wide proof of absent dynamic consumers; downstream references remain valid because exact originals are restored first."
+  },
+  "validation": {
+    "static_only": true,
+    "originals_complete": 125,
+    "compiled_or_executed": false,
+    "numerical_recomputations": 0,
+    "new_jobs": 0,
+    "main_or_ref_updated": false
+  },
+  "accounting": {
+    "new_registry_bytes": 40216,
+    "new_helper_bytes": 5122,
+    "first_step6_added_bytes": 178,
+    "review_note_included_in_final_delivery_accounting": true
+  },
+  "human_review_note_not_an_execution_input": true
+}

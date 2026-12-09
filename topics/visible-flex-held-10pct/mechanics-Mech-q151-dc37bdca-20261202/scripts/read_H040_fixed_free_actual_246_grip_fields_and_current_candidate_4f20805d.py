@@ -1,50 +1,12 @@
-"""Receive the real H040 fixed-gap first-return prefix and its unfinished original candidate."""
-import argparse
-import inspect
-from pathlib import Path
-from unittest.mock import patch
-
-import read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d as original
-
-
-CASE = 'H040_fixed_free'
-expected = {CASE: (.4, 'fixed', 'free_yaw', 'H040-fixed-free', 633, 0, 256, 17)}
-require = original.require
-
-
-def fixed_registration(z, cfg, reg, resume, model, nodes):
-    require(model['pad'] == [96,3072,256] and reg['gap'] == 'fixed' and reg['target_penalty'] == 256 and
-            resume['allowed_shell'] == 633 and model['spring_coordinates'] == 0,
-            'Different original fixed-gap control, reference pressure or penalty')
-    incoming, ref = original.checked.recorded(z, 'resolved_original_held_registration.json')
-    require(incoming['original_archive_request_sha256'] == cfg['producer_request'][1] and
-            incoming['physical_model'] == resume['physical_model'] == model and
-            incoming['archive_id'] == resume['archive_id'] and incoming['archive_sha256'] == resume['archive_sha256'] and
-            incoming['pointer_sha256'] == resume['pointer_sha256'] and
-            incoming['accepted_count'] == resume['accepted_count'] == 17 and
-            all(nodes.get(k) == v for k, v in incoming['previous_nodes'].items()) and
-            incoming['previous_nodes'] == resume['previous_nodes'],
-            'Different signed numerical predecessor for the original H040 grip')
-    return incoming['accepted_count'], ref
-
-
-def run(a):
-    source = inspect.getsource(original.originals)
-    start = "    if key=='H020_soft_sync':"
-    end = "    require(first<=incoming_count<=count,"
-    require(source.count(start) == source.count(end) == 1, 'Different archive receiver')
-    begin, finish = source.index(start), source.index(end)
-    require(begin < finish, 'Different fixture readback')
-    body = source[:begin] + '    incoming_count,incoming_reference=fixed_registration(z,cfg,reg,resume,model,nodes)\n' + source[finish:]
-    env = dict(original.originals.__globals__, CASES=expected, fixed_registration=fixed_registration)
-    exec(compile(body, str(Path(__file__).resolve()) + '::original_history', 'exec'), env)
-    with patch.object(original, 'originals', env['originals']), patch.object(original, 'CASES', expected):
-        original.main(a)
-
-
-if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
-    for key in ('plan','out','grid-dir'):
-        parser.add_argument('--'+key,type=Path,required=True)
-    parser.add_argument('--plan-sha256',required=True)
-    run(parser.parse_args())
+{
+  "schema": "q151-immutable-historical-reception-source-location-v1",
+  "original": {
+    "ref": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "scripts/read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.py",
+    "bytes": 2663,
+    "sha256": "440c44cd00028da248c7c3cf5befc23c228bce221dd7d0e04e7216c78cb2c01d",
+    "git_blob": "39923a6a6c4bc7797c4cf016510def08753acc9f"
+  },
+  "restore": "scripts/restore_registered_historical_reception_sources_page2_4f20805d.py",
+  "scope": "Exact historical dependency retained in immutable Git; restored after the exact first Step 6 early returns and before existing downstream consumers. This location does not assert completion or absence of references."
+}

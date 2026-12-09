@@ -1,25 +1,12 @@
-import {readFileSync, writeFileSync} from 'node:fs';
-import {createHash} from 'node:crypto';
-import {resolve} from 'node:path';
-import {fileURLToPath} from 'node:url';
-
-function collect(p,read){const s=read('fixed_sections.json'),id=read('identity.json');function must(v){if(!v)throw Error('Different source, tangent, field or physical sign interval')}
-must(id.contract===s.contract&&s.h_mm===.00218&&s.K===65&&s.M===9&&s.angle_deg===90&&s.fixed_section_coordinates===3736&&s.critical_h_mm===null&&s.measured_barrier_J===null);
-const sections=[];
-for(const [label,sign] of [['adaptive',1],['middle',-1],['upper',1]]){
-  const m=s.measured[label];const by_rule={};
-  must(m.same_x&&m.measured_reaction_sign===sign&&(sign>0?m.measured_force_interval_N[0]>0:m.measured_force_interval_N[1]<0));
-  for(const [order,blocks] of [['G3',328],['G5',556]]){
-    const path='points/'+label+'/'+order+'/progress.json',pointer=read(path),row=m.by_rule[order],ob=pointer.latest_observation;
-    must(pointer.status==='solved'&&pointer.mode==='section'&&pointer.profile_contract===id.contract&&row.fixed_section_positive&&row.source_blocks===blocks&&row.x_sha256===ob.x_sha256&&pointer.x_sha256===row.x_sha256&&row.C_mm===m.C_mm&&row.force_N===ob.force_N&&row.k_N_per_mm===ob.k_N_per_mm&&ob.fixed_section_minimum_resolved&&ob.negative===0&&ob.near_zero===0&&ob.all_fixed_coefficients===3736&&pointer.checkpoint_sha256===row.state_sha256);
-    by_rule[order]={field:row.x_sha256,state:row.state,state_sha256:row.state_sha256,progress:path,force_N:row.force_N,relaxed_force_N:row.relaxed_force_N,k_N_per_mm:row.k_N_per_mm,dr_dh_N_per_mm:ob.dr_dh_N_per_mm,section_g_inf:row.section_g_inf,projected_l2:row.fixed_gradient_l2,minimum_fixed_eigenvalue:row.minimum_fixed_eigenvalue,source_blocks:blocks,linear_force_uncertainty_N:row.linear_force_uncertainty_N,observables:row.source_observables,full_section: pointer.source_block_coverage.full_section,predecessor:pointer.parent};
-  }
-  sections.push({label,C_mm:m.C_mm,force_sign:sign,force_interval_N:m.measured_force_interval_N,slope_interval_N_per_mm:m.measured_slope_interval_N_per_mm,by_rule});
+{
+  "schema": "q151-immutable-historical-reception-source-location-v1",
+  "original": {
+    "ref": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "scripts/receive_a90_h00218_joint_three_measured_sections_and_reaction_brackets_4f20805d.mjs",
+    "bytes": 3629,
+    "sha256": "5c5b0e4a2d21aaba625571ae40f1c7be9d0143975ea90255ecb60594f2f57e2a",
+    "git_blob": "adb83189eaa159927d886dd3fbd409035a810a5c"
+  },
+  "restore": "scripts/restore_registered_historical_reception_sources_page2_4f20805d.py",
+  "scope": "Exact historical dependency retained in immutable Git; restored after the exact first Step 6 early returns and before existing downstream consumers. This location does not assert completion or absence of references."
 }
-return {source:p.producer,source_sha:p.source_sha,manifest:p.manifest,source_document_sha256:p.files['fixed_sections.json'].sha256,angle_deg:90,h_mm:s.h_mm,K:s.K,M:s.M,native_grid:s.native_grid,physical_coordinates:3744,fixed_section_coordinates:3736,old_label_count:s.material_registration.old_seed_labels.length,added_true_directions:s.material_registration.added_physical_labels.length,old_label_maximum_by_jet:s.material_registration.old_label_maximum_by_jet,all35_native_independent:s.material_registration.all35_native_independent,sections,opposite_sign_intervals_mm:s.opposite_sign_intervals_mm,scope:'The three fixed-C sections were reached separately from their respective .005-mm fields. The measured sign changes bracket two candidate roots if the sections connect on the same relaxed branch. The .005-mm positive reaction minimum was local to the tracked branch.',measured_stationary_root_pair:false,measured_barrier_J:null,critical_h_mm:null};
-}
-
-const base=fileURLToPath(new URL('../',import.meta.url));
-const p=JSON.parse(readFileSync(resolve(base,'parameters/a90_h00218_joint_three_measured_sections_and_reaction_brackets_4f20805d.json')));
-const doc=collect(p,name=>{const b=readFileSync(resolve(base,p.run_directory,'output',name)); const e=p.files[name]; if(b.length!==e.bytes||createHash('sha256').update(b).digest('hex')!==e.sha256)throw Error('Changed hash-registered input '+name);return JSON.parse(b)});
-writeFileSync(resolve(base,p.output),JSON.stringify(doc,null,2)+'\n');

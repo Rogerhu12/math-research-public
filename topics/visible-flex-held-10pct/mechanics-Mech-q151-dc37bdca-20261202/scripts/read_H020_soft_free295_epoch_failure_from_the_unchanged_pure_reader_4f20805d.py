@@ -1,48 +1,12 @@
-"""Capture an exception from the exact existing H020 epoch pure reader."""
-import argparse
-from hashlib import sha256
-import importlib
-import json
-from pathlib import Path
-import traceback
-
-HERE = Path(__file__).resolve()
-BASE = HERE.parents[1]
-READER = ("scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
-          "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27")
-OUTPUT = "H020_soft_free295_original_epoch_reader_exception.json"
-
-
-def run(a):
-    a.out.mkdir(parents=True, exist_ok=True)
-    verified = False
-    try:
-        path = BASE / READER[0]
-        if sha256(path.read_bytes()).hexdigest() != READER[1]:
-            raise ValueError("Different original epoch reader source")
-        original = importlib.import_module(path.stem)
-        if Path(original.__file__).resolve() != path.resolve():
-            raise ValueError("Different imported original epoch reader")
-        verified = True
-        original.run(a)
-    except Exception as exc:
-        report = dict(schema="q151-original-epoch-reader-exception-v1",
-            entry=[str(HERE.relative_to(BASE)), sha256(HERE.read_bytes()).hexdigest()],
-            original_reader=list(READER), original_reader_verified=verified,
-            requested_plan=[str(a.plan.resolve().relative_to(BASE)), a.plan_sha256],
-            type=type(exc).__name__, error=str(exc)[:2000], trace=traceback.format_exc()[-12000:],
-            new_integrations=0, new_equilibria=0,
-            scope="Only the unchanged pure reader is called; no physical worker is invoked.")
-        data = (json.dumps(report, separators=(",", ":"), allow_nan=False) + "\n").encode()
-        if len(data) >= 100000:
-            raise ValueError("Oversize exception receipt") from exc
-        (a.out / OUTPUT).write_bytes(data)
-        raise
-
-
-if __name__ == "__main__":
-    cli = argparse.ArgumentParser(description=__doc__)
-    for name in ("plan", "out", "grid-dir"):
-        cli.add_argument("--" + name, type=Path, required=True)
-    cli.add_argument("--plan-sha256", required=True)
-    run(cli.parse_args())
+{
+  "schema": "q151-immutable-historical-reception-source-location-v1",
+  "original": {
+    "ref": "de90998d5c5f67f8eaebc627ba095501d972a193",
+    "path": "scripts/read_H020_soft_free295_epoch_failure_from_the_unchanged_pure_reader_4f20805d.py",
+    "bytes": 2098,
+    "sha256": "2dab65093618ddac8ccf45ecf732067518e48183fe17bfc16c94b0fa8a7d6d1d",
+    "git_blob": "501d15e3929728ea219200ace7345bf76b6a3a96"
+  },
+  "restore": "scripts/restore_registered_historical_reception_sources_page2_4f20805d.py",
+  "scope": "Exact historical dependency retained in immutable Git; restored after the exact first Step 6 early returns and before existing downstream consumers. This location does not assert completion or absence of references."
+}
