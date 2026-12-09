@@ -460,3 +460,9 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 ## 2026-12-09 07:07 UTC 真肩与非凸整帽
 
 [变形双经线及全弯曲纬圈](results/R940-two-changed-meridians-and-an-unblended-elliptic-shoulder-give-a-complete-nonconvex-sphere-with-a-smaller-metric-defect.md)在宽.08真肩直接接自由帽。18真实步后独立Gram .37209854、焦1.0213039、正流>.81156，镜路差.009885。首改形已将原短路提高至6.34196，超过长弦5.83067，原凸母的[ε>.4139极距门](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)已越过；新整管及同g均待付。56/89独立球线ε.1145483/焦1.0039008。 已记两个原生末件及各自的完整输入。
+
+## 2026-12-09 07:13 UTC：实际新路径恢复与真实题树计数
+
+519ff62f触发的新极腰检查48249676933/J148116685997已完成唯一56/89配对恢复与五点逆图，但在首次物面端点求值遇到旧CanonicalNegativeCoordinates对空内部索引无条件调用SciPy dense output的ValueError，四条路径尚未积分。只给该新程序加空数组接口，全部非空调用原样委托固定依赖；在首次物面求值前保存五逆点检查点。没有旧锥、旧全网或旧GC方程重算。长锥恢复48247543299已通过真正父配对校验并进入新方向。
+
+同提交的只读metadata计数48249677511/J148116689141于07:10:13.116710 UTC返回：题树7cb1da86，198749388字节、17333文件，仍小于200000000；没有读取科学正文或重算科学。剩余1250612字节，后续仅做数值/字符串词法全保的无损排版维护。

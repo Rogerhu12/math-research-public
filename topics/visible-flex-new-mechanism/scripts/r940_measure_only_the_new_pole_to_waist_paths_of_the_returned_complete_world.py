@@ -36,6 +36,15 @@ def restore_same_pair(cfgpath,root,out):
     chart=CompleteMaterialChart(data,layers)
     construction_target,R=load_target(root,cfg,data)
     coordinates=CanonicalNegativeCoordinates(construction_target,R,cfg["lambda"],.45)
+    # SciPy's dense solution cannot concatenate an empty query. The original
+    # formula legitimately asks for it when all selected shoulder points lie
+    # on the exact cylindrical part. Return the mathematically empty result;
+    # every nonempty value is delegated unchanged to the pinned dense solver.
+    original_dense_output=coordinates.primitive.sol
+    def dense_output_including_empty(value):
+        if np.asarray(value).size==0:return np.empty((1,0),float)
+        return original_dense_output(value)
+    coordinates.primitive.sol=dense_output_including_empty
     target=FreeRadialComparison(construction_target,int(bundle["metric_control_count"]),.97)
     target.parameter=bundle["metric_parameter"].copy()
     if not np.array_equal(target.controls(),bundle["metric_control_matrices"]) or not np.array_equal(target.knots,bundle["metric_control_knots"]):
@@ -107,6 +116,7 @@ def curve_prices(objects,z,parts,order):
 def run(cfgpath,root,out):
     began=time.perf_counter();objects=restore_same_pair(cfgpath,root,out);cfg=objects["cfg"]
     z,history=actual_inverse_five(objects)
+    (out/"actual-five-inverse-points-checkpoint.json").write_text(json.dumps(dict(material_points=[[float(q.real),float(q.imag)] for q in z],inverse_history=history),indent=2)+"\n")
     W=objects["carrier"].evaluate(z);X=W[:,0]
     chords=np.linalg.norm(X[1:]-X[0],axis=1)
     curves=[curve_prices(objects,z,int(parts),int(cfg["path_Gauss_order"]))

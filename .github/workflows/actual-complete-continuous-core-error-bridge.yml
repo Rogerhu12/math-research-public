@@ -1,4 +1,5 @@
 name: Measure only new pole and waist paths of the actual returned world
+run-name: Recover the empty dense-output query before measuring new physical paths
 on:
   push:
     paths:
