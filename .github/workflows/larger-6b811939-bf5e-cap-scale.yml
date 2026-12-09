@@ -1,0 +1,199 @@
+name: Larger 6b811939 complete cap scale and true profile
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-bf5e-cap-scale.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  S: ${{ github.workspace }}/frozen/topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  PROFILE_SOURCE: da1052328100f57e6d34b219dbe4211397b403a2
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  design:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+    - name: Actual partial clone and main pull with README guards
+      env:
+        GH_TOKEN: ${{ github.token }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        TASK_READ_REPO="$RUNNER_TEMP/bf5e-profile-main"
+        git clone --quiet --depth=1 --filter=blob:none --sparse "https://github.com/$GITHUB_REPOSITORY.git" "$TASK_READ_REPO"
+        cd "$TASK_READ_REPO"
+        git sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+        git pull --rebase origin main
+        printf 'MAIN_READ_HEAD '
+        git rev-parse HEAD
+        printf 'MAIN_READ_UTC '
+        date -u +%Y-%m-%dT%H:%M:%SZ
+        python - <<'PY'
+        import subprocess
+        expected={"README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-larger-amplitude/README.md":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+        different=[]
+        for p,sha in expected.items():
+            now=subprocess.check_output(["git","rev-parse","HEAD:"+p],text=True).strip()
+            print("README_GUARD",p,sha,now)
+            if now!=sha:different.append(p)
+        if different:
+            subprocess.run(["git","fetch","--depth=1","origin","399122ec09e684825d76d850988b2650ded6e9c2"],check=True)
+            for p in different:subprocess.run(["git","diff","399122ec09e684825d76d850988b2650ded6e9c2:"+p,"HEAD:"+p],check=False)
+            raise RuntimeError("Changed rules: root must read this actual difference before resuming")
+        PY
+    - uses: actions/checkout@v4
+      with:
+        ref: ada3ae3181ad6d49a66c7fdd1e6c43969816d715
+        path: frozen
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - name: Materialize new physical-metric pure sources
+      env:
+        GH_TOKEN: ${{ github.token }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP/bf5e-profile"
+        TASK_SOURCE_OK=0
+        for TASK_ATTEMPT in 1 2 3 4 5 6 7 8; do
+          if gh api "repos/$GITHUB_REPOSITORY/git/blobs/$PROFILE_SOURCE" --jq .content > "$RUNNER_TEMP/bf5e-profile/source-base64.txt"; then
+            base64 --decode "$RUNNER_TEMP/bf5e-profile/source-base64.txt" > "$RUNNER_TEMP/bf5e-profile/source.json"
+            TASK_SOURCE_OK=1
+            break
+          fi
+          sleep 15
+        done
+        test "$TASK_SOURCE_OK" = 1
+        python - <<'PY'
+        import hashlib,json,os,pathlib,py_compile
+        p=pathlib.Path(os.environ["RUNNER_TEMP"])/"bf5e-profile/source.json"
+        b=p.read_bytes()
+        assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()==os.environ["PROFILE_SOURCE"]
+        d=json.loads(b)
+        assert d["original_source_commit"]=="ada3ae3181ad6d49a66c7fdd1e6c43969816d715"
+        root=pathlib.Path(os.environ["S"])
+        for name,text in d["files"].items():
+            assert name in ["bf5e_profile_basis12.cjs","bf5e_profile_basis.cjs","bf5e_movable_true_cut.cjs","bf5e_true_cut_check.cjs","bf5e_frenet_port.js","bf5e_profile_core.cjs","three_waist_moments.cjs","bf5e_profile_driver.cjs","bf5e_profile_design.py","bf5e_profile_basis13.cjs","bf5e_homothetic_complete_cap.cjs"]
+            (root/name).write_text(text)
+        py_compile.compile(str(root/"bf5e_profile_design.py"),doraise=True)
+        print("ORIGINAL_DECLARED_BUDGET",json.dumps(d["original_budget"]))
+        PY
+        node --check "$S/bf5e_profile_core.cjs"
+        node --check "$S/bf5e_profile_driver.cjs"
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/bf5e-profile/original
+        merge-multiple: true
+    - name: Restore and verify complete original field and cap
+      run: python -u "$S/bf5e_profile_design.py" prepare "$S" "$RUNNER_TEMP/bf5e-profile"
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '48290997520'
+        artifact-ids: '16278065370'
+        path: ${{ runner.temp }}/bf5e-profile/prior-direction
+        merge-multiple: true
+    - name: Complete new cap scale column with all original thirteen response columns
+      run: node --max-old-space-size=5200 "$S/bf5e_profile_driver.cjs" tangent "$RUNNER_TEMP/bf5e-profile"
+    - name: Three bounded physical candidates with all six Cartesian joins
+      run: python -u "$S/bf5e_profile_design.py" fit "$S" "$RUNNER_TEMP/bf5e-profile"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-profile-direction-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf5e-profile/out
+        retention-days: 90
+  actual:
+    needs: design
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        weight: ['0.1','1','10']
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: ada3ae3181ad6d49a66c7fdd1e6c43969816d715
+        path: frozen
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - name: Materialize new physical-metric pure sources
+      env:
+        GH_TOKEN: ${{ github.token }}
+      shell: bash
+      run: |
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP/bf5e-profile"
+        TASK_SOURCE_OK=0
+        for TASK_ATTEMPT in 1 2 3 4 5 6 7 8; do
+          if gh api "repos/$GITHUB_REPOSITORY/git/blobs/$PROFILE_SOURCE" --jq .content > "$RUNNER_TEMP/bf5e-profile/source-base64.txt"; then
+            base64 --decode "$RUNNER_TEMP/bf5e-profile/source-base64.txt" > "$RUNNER_TEMP/bf5e-profile/source.json"
+            TASK_SOURCE_OK=1
+            break
+          fi
+          sleep 15
+        done
+        test "$TASK_SOURCE_OK" = 1
+        python - <<'PY'
+        import hashlib,json,os,pathlib,py_compile
+        p=pathlib.Path(os.environ["RUNNER_TEMP"])/"bf5e-profile/source.json"
+        b=p.read_bytes()
+        assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()==os.environ["PROFILE_SOURCE"]
+        d=json.loads(b)
+        assert d["original_source_commit"]=="ada3ae3181ad6d49a66c7fdd1e6c43969816d715"
+        root=pathlib.Path(os.environ["S"])
+        for name,text in d["files"].items():
+            assert name in ["bf5e_profile_basis12.cjs","bf5e_profile_basis.cjs","bf5e_movable_true_cut.cjs","bf5e_true_cut_check.cjs","bf5e_frenet_port.js","bf5e_profile_core.cjs","three_waist_moments.cjs","bf5e_profile_driver.cjs","bf5e_profile_design.py","bf5e_profile_basis13.cjs","bf5e_homothetic_complete_cap.cjs"]
+            (root/name).write_text(text)
+        py_compile.compile(str(root/"bf5e_profile_design.py"),doraise=True)
+        print("ORIGINAL_DECLARED_BUDGET",json.dumps(d["original_budget"]))
+        PY
+        node --check "$S/bf5e_profile_core.cjs"
+        node --check "$S/bf5e_profile_driver.cjs"
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/bf5e-profile/original
+        merge-multiple: true
+    - name: Restore and verify complete original field and cap
+      run: python -u "$S/bf5e_profile_design.py" prepare "$S" "$RUNNER_TEMP/bf5e-profile"
+    - uses: actions/download-artifact@v4
+      with:
+        name: bf5e-profile-direction-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf5e-profile/direction
+    - name: Four complete nonlinear whole-cap-scale trials and independent readback
+      env:
+        PROFILE_WEIGHT: ${{ matrix.weight }}
+      run: node --max-old-space-size=5200 "$S/bf5e_profile_driver.cjs" actual "$RUNNER_TEMP/bf5e-profile" "$PROFILE_WEIGHT"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-profile-${{ matrix.weight }}-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf5e-profile/out
+        retention-days: 90
