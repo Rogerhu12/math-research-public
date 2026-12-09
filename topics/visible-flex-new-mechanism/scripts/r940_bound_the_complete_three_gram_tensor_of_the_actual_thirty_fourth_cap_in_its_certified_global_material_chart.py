@@ -130,8 +130,8 @@ def source():
     else{for(int i=0;i<na-1;i++)for(int j=group;j<nu;j+=8){
          Rem e{};auto p=patch(i,j,e);delta_table.clear();DerNet d{};d[5]=p;for(int k=0;k<5;k++)d[k]=deri(p,ords[k][0],ords[k][1]);
          gcheck(d,e,{i,j,0,0,0,0});}}
-    ofstream f("whole-three-gram-result-"+to_string(group)+".txt");
-    for(ostream *o:{(ostream*)&f,(ostream*)&cout})*o<<"TRUE COMPLETE DISK GRAM AT THE FIXED CERTIFIED REGISTRATION "<<group<<" "<<ngv<<" "<<ngok<<" "<<ngopen<<" "<<npolarok<<" "<<npolaropen<<" "<<witness<<" "<<witness_q.i<<" "<<witness_q.j<<" "<<witness_q.a<<" "<<witness_q.b<<" "<<witness_q.ai<<" "<<witness_q.bi<<endl;
+    ofstream receipt_out("whole-three-gram-result-"+to_string(group)+".txt");
+    for(ostream *o:{(ostream*)&receipt_out,(ostream*)&cout})*o<<"TRUE COMPLETE DISK GRAM AT THE FIXED CERTIFIED REGISTRATION "<<group<<" "<<ngv<<" "<<ngok<<" "<<ngopen<<" "<<npolarok<<" "<<npolaropen<<" "<<witness<<" "<<witness_q.i<<" "<<witness_q.j<<" "<<witness_q.a<<" "<<witness_q.b<<" "<<witness_q.ai<<" "<<witness_q.bi<<endl;
 }
 '''
 def main():
