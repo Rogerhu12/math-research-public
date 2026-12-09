@@ -440,3 +440,128 @@ rule blobs. At 00:58:00.888347Z the complete topic tree
 469d545c9fe8393e8d90c16d14ba46332670f7f9 had 199970950 bytes / 18274
 files, with 29050 bytes remaining. This is the new read-only pull
 entry point; old startup-failed attempts are preserved as failures.
+
+## The two physical cut gates and the new whole-material consumers
+
+All times in this section are 2026-12-09 UTC. Each identified reader
+inspected the actual job's pull and the unchanged rule pair
+b9484a599d60e395cafa7258690df32bca330fc2 /
+7e2b93d66ee7dc61b0962cd6f2545dceb01daf12.
+
+| Actual UTC | Complete HEAD | Run/job and reader |
+|---|---|---|
+|00:53:34.232453280Z|575b14b712e6e9297ae8e78bc2761608d31e6ba9|48199768551/147949440564, matching, refined south primitive0|
+|00:53:20.579977799Z|575b14b712e6e9297ae8e78bc2761608d31e6ba9|48199768551/147949440626, matching, refined south primitive1|
+|00:53:25.507848851Z|575b14b712e6e9297ae8e78bc2761608d31e6ba9|48199768551/147949440669, matching, refined south primitive2|
+|00:54:16.405320116Z|26372e85999127780558654e9f9551de5718b681|48199768551/147949440588, matching, refined north primitive0|
+|00:56:11.234733299Z|7d02d777110765735db54681ba7f6d817215be94|48199768551/147949440549, matching, refined north primitive1|
+|00:55:57.843164710Z|7d02d777110765735db54681ba7f6d817215be94|48199768551/147949440592, matching, refined north primitive2|
+|00:59:56.757986191Z|3cc2dc9b4ecb8be0e325cf013e0659cb549d75c9|48199768551/147952697197, matching, refined north cut budget|
+|01:00:37.703601581Z|5a5acaf7f51e71056d1c8a988abf2033e0f85526|48199768551/147952697287, matching, refined south cut budget|
+|01:02:36.538647565Z|5d14a8963513bef6517dae1a72d1655d7e61fa7e|48201334034/147954121923, amp, whole scalar columns|
+|01:04:46.487152326Z|4f32153750df17a27063cb3ede2920276fb69099|48201643895/147955193419, matching, north local cut energy|
+|01:05:22.135255916Z|539f1bf52bd225e58f433bbd7176b8071e4fee68|48201643895/147955193853, matching, south local cut energy|
+|01:07:30.857610320Z|aa51267ebaa15f223b88986032a287ec6ca3897e|48202072911/147956637911, global, complete true-sector preparation|
+|01:08:00.892797709Z|f847bd219b6ebf593ed5d616ea62f81d1d66466c|48202072911/147956896965, global, successful sector4|
+|01:08:02.622987410Z|f847bd219b6ebf593ed5d616ea62f81d1d66466c|48202072911/147956896951, global, initial sector0 failure|
+|01:10:32.275365136Z|ee13593aca52a7414c0d6f8c864ec189083d95c2|48202502790/147958118656, root, complete signed ray prefixes|
+|01:12:59.784135Z|ed7698d34b0c81cdded52ef2e660379e9ca3a9ed|48200682197/147959343658, global and root independently, actual pull after archive CAS|
+|01:13:19.207620789Z|ed7698d34b0c81cdded52ef2e660379e9ca3a9ed|48202072911/147959514514, global, final16/16 true-sector join|
+|01:21:00.513047812Z|3c4d523af765588be75186641efc4945d4996cfc|48204051012/147963330851, root, newly correlated signed prefixes|
+|01:21:36.395943818Z|dfbc500b88e05be9d8075c5a8fd2b788b0316333|48204135912/147963615717, amp, original complete outer means|
+|01:22:02.931915Z|588a59ae22338429a4ca9a2799e508c07bc17808|48200682197/147963851494, global, actual pull after core-source CAS|
+|01:23:33.925159Z|614b1014f19afaf5b90b087a63fb340a8f6b9b18|48200682197/147964564586, global, actual pull after repeated core-source CAS|
+|01:37:25.516916632Z|c0d3836ea87f6fbc75eef8b41aa6157259d1009b|48206365596/147971156929, global, true root masses and second-derivative primitives|
+|01:38:24.856384389Z|b5149201e06e8033e065f5768c95c0d3469b6662|48206459880/147971475977, matching, complete4119 local-energy consumer|
+
+The first refined southern cut passed both stated gates, whereas its
+northern companion still failed. Formal07a9ff90594d62da4c43803935d2c39caf784f63
+retains both results and every continuous/source fee. The subsequent
+local Caccioppoli comparison passed both gates on both true physical
+cuts: south U<.000026409929, eight-slot maximum<.000028167478; north
+U<.000145159659, maximum<.000591774252. Formal
+65a01e77fb88435b1aebdf1b715fd73d66de49f7 was pushed immediately.
+These are actual boundary values of the R618 response; whole-annulus
+and nonlinear uniform bounds remain separate.
+
+The complete scalar load consumer and the five signed mixed entries were
+published at dfbc500b88e05be9d8075c5a8fd2b788b0316333 and
+186440c6915e0e6351fc3e4f96ad50e807eab675. The full positive-wing
+comparison remained the dominant uncertainty. The next two new Ritz
+fields use the two complete already recorded remote terminal inputs;
+the successful original waves and seventeen old columns were not
+repeated. The genuine original first-gauge intervals were independently
+bounded by the full positive ground-state identity and published at
+a4cf9bce6542220dc7a3e8a1b8190ba243128035. The new whole709 posterior
+consumer 6d1a0a3b6a327f5bd59f98676bb3ab0999cfef28 reads only those saved
+fields and preserves the original gauges, phase and mean.
+
+The first true-sector workflow48201775717 failed YAML parsing with zero
+jobs. Repairaa51267ebaa15f223b88986032a287ec6ca3897e converted the two
+pip commands into block scalars before any scientific calculation.
+In the executable run, six pieces succeeded and ten first attempts
+stopped when interval multiplication of a positive sine interval by
+itself crossed zero. Fixbc6b957533079ea49c62ec4e94ef87aca7393f5c uses
+the monotone positive endpoint inverse-square. Only those failed new
+pieces and their join resumed. All18545 material rows and256 complete
+angular sectors then finished. The new coarse comparison to the old
+17-harmonic design is worse than the earlier bound, so no improved
+model error is claimed. The new second-derivative primitive data and
+root masses are separate useful results.
+
+The initial ray-prefix certificate24d76b867cf54116b2cb6f47d53d2cc8ac256dc9
+gave708.716147 on the whole band. The new positive weighted-average
+correlation of action and foot density, sourcebc8607c170477c14a0394e9d0a63530a056acc89,
+reduced this to297.264202 and was published at
+97fa3609f4dde5bffe264c1b862016d76520f563. The two source/consumer versions
+and all original output hashes remain in that proof. The old body,
+all16 potential tapes, their clock and all complete Gauss inputs were
+preserved unchanged in artifact16237197415, ZIP SHA256
+c12b247ee93e6e59ed758408bba9dc12d53283a681308a06e0da8a8457b719e5.
+Their complete saved manifest is identical in the two consumers.
+No wave, characteristic, body trial or metric producer was repeated.
+
+## Capacity, concurrent main changes and the temporary working-memory loss
+
+At01:10:33.435Z the complete tree49c95268070332226e4e1dfe966822a3966e94c8
+measured199988076 bytes/18281 files.
+At01:13:01.459417Z tree246790f4d07c979afe6d0d6802c10cb0a0440c97
+measured199993811 bytes/18282 files, leaving6189 bytes.
+The three subsequent exact strict-nu manifest projections released72889
+bytes. Together with the preceding two projections, the net release was
+134526 bytes; all full originals and reverse metadata are in index
+39058f75ed7b3616ebf5d45336cb56802ace29f0.
+
+At01:21:01.555Z tree8952207520c1a8cf6e5752e42ffecc4b9a484f90
+measured199929995 bytes/18283 files. At01:23:35.649205Z the full tree
+5fdcb5a28d3c31b059bc3b745552aeaf95836871 measured199946944 bytes/18285
+files, leaving53056 bytes. Every later write is tracked by its net size.
+
+Global's archive write conflicted with external main at01:12:42; the
+native immediate pull was unavailable, then the01:12:59 actual pull
+and rule reading preceded the successful retries. The core source
+again encountered external-main CAS at01:21:47 and after the01:22
+pull. Its second actual pull at01:23:33 preceded the successful source
+57809a42f97177e79dab73969d3cceaf7cc7393c and workflow
+0d3f7f543e440550b57069fe09122f03518e9bdd. No rejected write is counted
+as a commit or a scientific run.
+
+At approximately01:25 the in-memory working caches were lost and the
+three ongoing auxiliary tasks were interrupted. Root recovered the
+current four administrative files directly from main; all committed
+science and Actions artifacts remained available. The same three tasks
+resumed from their existing text and saved inputs. Their unpushed code
+was restored from the existing source text, not by repeating completed
+science. Native execution at01:21 was still unavailable. The old
+R524 trial artifact16015817559 later returned404; it is not represented
+as a currently available input. A failed artifact lookup is neither
+an actual pull nor evidence that the original result was invalid.
+
+The first complete4119 local-energy consumer retained every original
+cell and every real/complex slot. With its currently available coarse
+angular data it passed no additional open-cell R600 gate; the previously
+proved2032 element and both genuine cuts remain valid independently.
+The large remaining bounds at elements11 and4116 are preserved as
+failed prices. Matching continues by joining the already completed
+true covariance pieces for those regions, while the original six-way
+full observation run progresses without restarting successful work.
