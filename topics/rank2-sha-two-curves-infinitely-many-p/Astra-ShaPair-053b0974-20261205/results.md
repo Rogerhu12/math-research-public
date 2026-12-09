@@ -74,3 +74,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.228：惯P四实际period的signed比较与整个旧整格
 
 [完整证明](results/R57-two-hundred-twenty-eighth-supplement-a-four-period-comparison-on-the-balanced-supersingular-branches.md)。两个fixed/two moving源以完整primitive中央乘积矩形相消，第二quartic源的2/3/active-l test及两次独立disc3 17校准均付；原中央零不作分母。study四源同sphere和signed P_k，两个companion augmentation单位，使balanced signed ideal与原210相等，首导价及有限深测试精确保留。未扩张BHKO的Q-curve Rubin插值假设。再以真实old torus局部比、高17 unit target与有限域Gauss范数证明：同πν全old-level整class functions的ordinary/signed输出ideal恰由W生成，首导同。root全文actual34209B读；未知仍是原first coefficient非零。
+
+
+## R57.227：实际CM除子的原角与保原截距的cycle
+
+[完整证明](results/R57-two-hundred-twenty-seventh-supplement-the-same-angular-coordinate-on-the-reduction-of-a-cm-divisor-on-a-shimura-curve.md)及[一次有限checker](scripts/r227-two-colour-cm-gluing.mjs)。实际B_(3l)两色CD模型中F=Q√−3的两最优CM点、垂直项及node smoothing给原h(C)的精确torus读取。固定vertex projector使两原Dλ成为真cycles且保原d；两sign和四Kummer修正合读8M dλ,l。另在全fixed quartic谱非raising的辅助l给两CM类modp独立，检测cycles却杀原d，故不等于指定原读数非零。旧84/86一般几何接口先权保留；root全文proof/script和指定primary均核。无原study infinitude。

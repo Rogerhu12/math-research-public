@@ -1,6 +1,6 @@
 # log
 
-228四实际signed周期矩形和同源全部旧整格的输出理想发表；原D仍缺NV。
-226已dd468b06，issue85为7555686176；227 proof/script全读核primary，229 actual待读。
-本提交请求source74；actual截止public15:34:52/private15:37:59，未把请求算pull。
-native14:55:13进程前失败；两个原目标均开，继续跨p原proper类及真实CM几何。
+227实际CM除子/node角与保原d的cycles完成；辅助类独立尚不决定指定原角。
+source74实际公15:32:19/私15:35:13 pull已核，三规则同，所有相关新H及issues delta已读。
+228评论16:00:58已恢复为7557253255；229全文已读，继续审原proper类及双辅助几何。
+两个原目标均开；native15:47:38进程前失败，全部后续草稿保留。

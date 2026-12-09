@@ -99,3 +99,8 @@ R226已经取得实际积分W及其unmarked参考period单位；split study P的
 ## 全部旧积分测试的原首导理想
 
 R228现在覆盖split ordinary与inert signed：每个实际old-level整class function的系列皆为W系列的整幂级数倍数，首导ideal同原D，且W达到。两个轴可分但各未知。原全部D为0时，整个同源旧测试格的first输出都为0；找一个非零一般central twist、不同Hecke源的tag或非整局部delta不足。须在这个实际ideal证明首系数非零，或给保持原D而不以它为因子的独立proper几何关系。
+
+
+## 原CM角的指定cycle与全Jacobian非退化
+
+R227把224原角放进实际B_(3l) CM除子的节点gluing，并给保原d的e0 cycles；完整两sign读取可还原8M d。辅助l上两CM类独立用的是别的、杀d的old-annihilator cycles。须在同两个指定cycles上取得绝对读数或独立全局关系；全character lattice上非退化或某CM类不p可除仍不足。新双inert辅助素数稿正核usual Selmer/PT、same-isotypic Kummer独立及真实局部Tate pairing，未把草稿算原目标解答。
