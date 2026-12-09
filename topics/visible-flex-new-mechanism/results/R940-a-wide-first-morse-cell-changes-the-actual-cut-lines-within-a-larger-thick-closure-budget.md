@@ -182,3 +182,116 @@ Artifact **16304146298**, 9,863 bytes, SHA256
 The complete numerical report is 30,081 bytes, SHA256
 **bf53bd3cc792be88df662a4b1b2f4e26800fa443932470733205e2de80c3b151**.
 Actual scientific runtime: **35.65745726 seconds**.
+
+
+## 5. The same wide head now has a complete continuous geometry certificate
+
+The missing continuous checks in Section 3 have now passed on the same
+physical input, without changing its cells or joins. The new directed
+run is **48345137642 / J148450018643**. It proves
+
+\[
+ R_\infty<1.444237927,\quad
+ 0<w<.04,\quad
+ \Delta h<.018369518,\quad
+ H_{\mathrm{new}}<2.541734163.
+\]
+
+The whole new upper graph has absolute principal curvature below
+**2.428958230**. The entry curvature is below 2.400041253, and the
+two exceptional wide joins have |w_r| below .505969468 and
+.001153316. Thus the class proved in Section 2 applies to this actual
+new reference:
+
+\[
+ \boxed{\operatorname{reach}\ge .4,\qquad D_0<3.862.}
+\]
+
+This is a complete closed reference certificate. It is not a matched
+regular-pole kernel or an isometric motion.
+
+### Directed method and coverage
+
+The signed hypergeometric series now permits -1<a with b>a>−1 and b>0,
+instead of assuming the positive-term small-z case used by the old thin
+prefix. At every call, 0≤z<6 and N=320. After that index the absolute
+term ratio is at most z/(N+2). The explicit geometric-series remainder
+encloses the entire tail, including the first negative term when a<0.
+All exact radius fundamental solutions have Wronskian one.
+
+For the first two positive/initial-negative wells, a degree-20 Taylor
+scheme covers every X interval of width at most1/128, using 2,048-bit
+Arb arithmetic. On each interval, a whole linear-ODE Gronwall tube
+encloses r and V. Taylor coefficients evaluated on that tube give the
+Lagrange remainder. The entire polynomial interval, not just its
+endpoint, is used to certify positivity and |lambda rho r/V|.
+The two wells require **1,184 and 4,156** cells. The computed right
+endpoint enclosures contain exactly r=1 and V=.01 A^5.
+
+The entire long negative ramp uses rho in [−B,0], r≤r_o and
+V≥.01 A^5. Its derivative bound is lambda B r_o/(.01 A^5).
+The first whole cell has |w_r|<.245451256 and w<.037407581;
+the second has |w_r|<.003178959 and w<.000020751.
+
+At the entry, the original affine normal slope is exact. The other germ
+has an analytic disk of radius7/4 in its scaled radial coordinate.
+Its degree-160 expansion has whole real value error below7.803e−41
+and physical derivative error below1.267e−34. Derivatives of the
+discarded Cauchy tail are bounded by
+M R^(−N−1)[(N+1)/(1−1/R)+(1/R)/(1−1/R)^2].
+Both real germs and the smooth step are enclosed on **4,096 complete
+entry intervals**. This is the source of the continuous entry bound,
+not an extrapolation from the earlier 192-panel samples.
+
+For the two exceptional wide joins, the left negative-potential germ
+satisfies
+
+\[
+ V_o\le V(r)\le
+ \sqrt{V_o^2+B\,\Delta r(2r_o+\Delta r)}.
+\]
+
+For the right germ, a first-exit argument on
+[X_i−delta,X_i] uses delta=.1 and .01, respectively.
+With rho_* the explicit absolute negative-potential bound, put
+V_*=V_i−rho_*r_i delta. Both V_*>0 and
+delta V_*>A_next² hold strictly. They enclose the entire required
+right radial extension. The smooth blend obeys
+
+\[
+ |w_r|\le\max(|w_{L,r}|,|w_{R,r}|)
+       +5\sup|w_R-w_L|/\ell .
+\]
+
+The rest of the tail begins at the unchanged n=3 Morse model.
+Its exact new lambda is below7.726e−8. The already proved uniform
+n≥3 hypotheses and the literal deep joins apply with these new
+scales. The radius product and scalar derivative estimates are
+evaluated with the actual new cell-three entry. They give the
+displayed finite R_infinity and a remaining-wide-join derivative
+below1e−5. No infinite number of finite samples is invoked.
+
+Finally the conservative height bound is .04(R_infinity−.985);
+adding it to the old directed upper-graph height still gives H<2.55.
+For every r≥1, the remaining upper height is below.02.
+The unchanged platform lower slope and rising-ramp inequalities
+complete every hypothesis of Section2.
+
+### Actual certificate receipt
+
+Trigger **a8fc16eaf4ea3b3419ccf3217dfafcd547637f15**.
+Source
+**6a9814c8332d89e3e361e03bb3d5e5d9ddab9cca**:
+scripts/r940_enclose_the_wide_first_morse_head_and_its_entire_thick_reference.py.
+Input
+**875742a35bd247ea0d380b37a3b1108cd0bd79d1**:
+computations/20261209-directed-wide-first-morse-head-and-entire-thick-reference.json,
+SHA256 **f5753e3ff832dd7fbb281c1928552457cead55c003321fd603a25e3ad6f53b8e**.
+The directed Morse definitions are pinned at
+**6cb1d9e3bab786a3d614b7ab0063cf363d54e171**.
+
+Artifact **16306201118**, 11,930 bytes, SHA256
+**3c99186d3e411dce851b154473d1fa713d8ff0c64c3491f662275e659742261b**.
+The complete certificate report is 50,030 bytes, SHA256
+**139e660f56a879273ade73c9d1bd46f7b34999fbd1372b047317f0a37336b2a2**.
+Actual scientific runtime: **3.893512973 seconds**.

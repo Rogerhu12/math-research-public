@@ -246,3 +246,7 @@ B核全尾连续几何，指出若只固定安装圆r1，近等距cut高度须�
 - 2026-12-09 16:06 UTC D。48343588788在96/256实物接受32/256全域正双剪、重拟同一靶后独立误差.6780912；原证母选零剪。新自由初末实物48344508393正求真实全三Gram和几何，均见[同物记录](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。
 
 2026-12-09 16:10 UTC C independently certified the entire new 34th material chart and radial comparison curvature; the 40th world attained finite log peak .15067798. [Sources, return hashes and scope](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md).
+
+## 2026-12-09 — Whole wide-head geometry passed
+
+48345137642/J148450018643/art16306201118 encloses every actual first/second well (5340 Taylor cells), the full entry (4096 intervals), both exceptional joins and the uniform remainder. R∞<1.444237927, added h<.018369518, whole H<2.541734163 and κ<2.428958230. The new complete reference now strictly has reach≥.4 and D<3.862. No matched pole or nonlinear branch is claimed. Full proof and source/output hashes are appended to [the wide-head result](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md).
