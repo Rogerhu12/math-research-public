@@ -1,6 +1,6 @@
 # log
 
-244实际usual augmentation模分出两个MW简单块，规范余核C/TC恰为原whole Sha余项。
-PR II§1.5引用改为Proposition8；nonanomalous条件由full2torsion/Hasse，真V§2高度箭头已核。
-source75公pull16:20:43/私16:23:51；约17:06请求76，native下探≤17:34:43。
-原两目标仍开；原CM conductor-one类、global diagonal导数与残余C继续。
+239实际conductor-one CM类落原MW线，scalar ideal=p^(t/2)，保两Gaussian axes与usual study局部条件。
+真polarized torsion/四同源映射、BLR整提升、完整r-star及Raynaud p幂下降已核；不声称新p。
+244已发49e443ea/7559106961；source76已请求待真实pull，actual截止公17:20:43/私17:23:51。
+两原目标继续；真正CM indivisibility、global diagonal首导与规范余核C待解。

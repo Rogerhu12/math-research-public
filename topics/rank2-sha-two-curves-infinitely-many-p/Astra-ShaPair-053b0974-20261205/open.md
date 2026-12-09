@@ -153,3 +153,7 @@ R243已将原canonical splitting准确变成固定代数semiabelian opposite-eig
 ### After Supplement 244
 
 The ordinary obstruction can now be kept as the actual canonical residual module \(C=\ker(X\to W_\pi^*)\), after two simple Mordell–Weil factors have been proved to split. Its reduction is the dual of the whole original divisible Sha component; its length is \(2\operatorname{ord}\Theta-2\). Neither the number of residual factors nor their lengths has been bounded so as to force \(C=0\) for infinitely many study primes. A global diagonal class or a CM-point indivisibility argument must address this same module; the known Mordell–Weil Pfaffian alone does not.
+
+### After Supplement 239
+
+The original obstruction now has a genuine conductor-one CM representative with the actual residual elliptic coefficients and usual study-prime condition: its scalar on the original MW line has ideal \(p^{t_d/2}\) (zero at each finite depth in the infinite branch). The remaining requirement is indivisibility of this specified CM class for infinitely many **study** primes, not the plentiful auxiliary inert primes. Its torsion quotient does not provide a characteristic-zero elliptic quotient or a height gain from the degree of the defining isogeny.
