@@ -19,7 +19,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [此前完整H](notes/2026-12-09-handoff-before-the-actual-whole-hard-region-diameter.md)沿链保留全部源/配置/工件与失败，不重付。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[51物/84层](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)48231662050/J148056740634/art16254266334，配对d0e15aa1+85df7ac7/state2350418e，D9.5085146305/r.95085146305；1098768独立Gram.12198827/焦1.00240594仍失败，永久25304足。第六锥MaxTime32迭代非最优、8α全拒。真实直径激励后继48238514602仍在算；[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)48244768426/J148100394039仅候它真正新父，1200s/锥、四步/3900s入口、新797×1583+.583，全部旧足与实际门保留。
+[56物/89层实际](notes/2026-12-09-the-actual-fifty-sixth-world-and-eighty-nine-comparison-layers.md)48238514602/J148079496947/art16255579714，配对f51620e5+1342f1b8/state9e72ee82；D9.41372873355/r.94137287335，五真步。1174224独立Gram.1145482633/焦1.003900799仍失败，35910永久足；末锥MaxTime33迭代、8α全拒。[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)48244768426仅找父工件名失败、0科学，现按实际名/回执修复，只接56/89；1200s/锥、四步/3900s入口，新797×1583+.583，旧全部足/门保留。
 
 [全芯连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；位置3e8d96dc对同真GC，80胞318层5210112矩形全过，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。首/末/全部内部证书与DFT/ΓTaylor全复用，入口零二喷，自然m=IIxz；真肩续延至.45且r/s<303，旧整肩焦b2924aef不重证。
 

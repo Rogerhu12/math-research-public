@@ -90,7 +90,7 @@
     "run": 48238514602,
     "trigger": "11630fbe95300d86bcd1cb49f97314d285daeb1f",
     "run_attempt": 1,
-    "artifact_name": "actual-true-joint-covered-world-48238514602-1",
+    "artifact_name": "actual-true-joint-diameter-reward-world-48238514602-1",
     "world_member": "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
     "comparison_member": "actual-complete-fixed-core-comparison-chart-and-metric.npz",
     "summary_member": "actual-true-joint-XIQgD-summary.json",
@@ -111,9 +111,6 @@
     "source_blob": "ff3cd632400b2c2f0101c6e6e7b2a00e3b883604",
     "configuration_blob": "97fb25e378216d8e527d94f2433e41a5be3de488",
     "expected_dependency_blobs": {
-      "scripts/fixed_core_comparison_maps.py": "562815901103a8d9f284dbc4ee1a0f00a7d5196b",
-      "scripts/actual_rejected_trial_feet.py": "420048e31464c9f48e3e67839c8bc145aaafce66",
-      "scripts/prior_physical_world.py": "e70807d741004ae407d5e47ebaf1ad16cc04930f",
       "scripts/actual_joint_diameter_comparison.py": "4633034a7f33fe1d25e6ad2c24b9a5d44c69ae77"
     },
     "forbidden_unchanged_joint_state_sha256": "2350418e44d24431dedd0b1ea5a4f7142d0d69258c262f4ee65879724e13f7ce"
@@ -194,5 +191,12 @@
     "independent-new-Cauchy-cap-witnesses.npz"
   ],
   "expected_driver_source_blob": "ff3cd632400b2c2f0101c6e6e7b2a00e3b883604",
-  "diameter_objective_weight": 0.1
+  "diameter_objective_weight": 0.1,
+  "recovery_of_unstarted_attempt": {
+    "run": 48244768426,
+    "job": 148100394039,
+    "trigger": "3b1e3dd14e882cf1bd63c2e87a77a877a3d208ca",
+    "cause": "The parent actually uploaded its distinct diameter-reward artifact name; the initial collector requested the previous generic name and stopped before scientific work.",
+    "scientific_steps_started": 0
+  }
 }
