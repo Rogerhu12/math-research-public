@@ -1,0 +1,11 @@
+{
+  "from_physical_step": 18,
+  "parent_run": 48248729176,
+  "parent_artifact": 16257582340,
+  "parent_sha256": "aa3d55d4ae50a85287d4ac8365de0f60fcb3df9d87a8ebd9be199b96ed58d28e",
+  "radial_count": 7,
+  "angle_modes": 4,
+  "iterations": 32,
+  "rows": 120,
+  "scope": "One same radial tensor at every continuous material latitude, represented by fixed positive angular quadrature. Preserve all earlier fitting/validation rows and spline knots. On rejected larger trials retain their actual new feet. Pay a 3.7 percent raw-curvature design margin."
+}
