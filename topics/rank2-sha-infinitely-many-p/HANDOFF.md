@@ -23,3 +23,5 @@
 真有理四元数I逐坐标交换λ/λbar赋值，保Hurwitz格、primitive及完整旧权，故全旧split射线的V_N在所有N上均为unit。J=b I b^-1保每个坐标赋值、翻w并固定−Nx/(2Ny)，全部异常右列因而逐项相消，去掉R1477安全坐标假设。两left帽保真初值和零总权，任意n⊥ℓ、d≥1给V_nℓ^d/V_n²=Vℓ^[c(n)B_d]于完整Fℓ×；B_d模ℓ−1就是#E(Fℓ^d)/#E(Fℓ)。全混合塔仍同一个native残余，非零私素必在别的旧射线。[完整证明](results/R1480-all-depth-mixed-hamilton-residues-and-the-full-ray-coordinate-involution.md)。
 
 实际同步：2026-12-09 03:56:21 UTC，Actions run 48224621128 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **47ecc2f10b313f92c8de1a49c12d8ccc33329b43**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 03:56:25 UTC，Actions run 48224621128 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **216aa22085c532678ac5c1087036ec8ad938b021**；相对前次已读提交，根 README 与本课题 README diff 均为空。
