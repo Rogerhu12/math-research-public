@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_two_neighbour_small_primes-b5bbd4950b9a.md](notes/2026-12-08-GAPS-before-mordell_two_neighbour_small_primes-b5bbd4950b9a.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_heegner_pointwise_all_poles-bffd33b37985.md](notes/2026-12-08-GAPS-before-original_heegner_pointwise_all_poles-bffd33b37985.md)；未付量词均保留。
 
-**R2119-two-excluded-cubic-neighbour-primes-and-a-required-prime-factor-of-the-linear-neighbour**（已证明）：[完整证明](results/R2119-two-excluded-cubic-neighbour-primes-and-a-required-prime-factor-of-the-linear-neighbour.md)。四固定原B_r=Z^p>1在全部r/p范围均有7,19∤V_r：八个固定辅助q、每q两根的j与trace平方证书，连p=q亦由ordinary/SS惯性排。与阈值无例外的定向rad比较合用，logp>CW⁴时线性邻元n=|δr−1|/6的完整W-smooth部分n₀必>1，得min(loglogp,logP⁻n)≪1+(r/p)²。n为任意素数幂或P⁻n≥(logp)^α均强r≫p√loglogp；前述n素数的7/19两条残类全部闭合。固定ratio内互素n、V_r各须有有界小素与增长大素，共四个不同素因子；双种支仍开。
+**R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles**（已证明）：[完整证明](results/R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles.md)。own good SS、任K首层及九h_K=1域全P的全部Hilbert点有整逐点同余l_f/p≡∏(1−sX)l_g/p；split真pole全循环迹、nonsplit偶类阶交错迹皆在全部p处p^k可除。无类数p′门或pole残号门。已有匹配曲线给m_H≥o_p(R)；检测非零digit及其余原全量词未付。
 
 ## 2. 仍须证明的原命题
 
@@ -17,6 +17,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 固定二分域的实尖点部分现已由[全实际层积的实处界](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)支付，含任变非整分母：若仍有任大N，则log⁺|J|/h(J)≪_FlogN/N，分母必须占几乎全部height。剩余需处理该有限实区域以及变化的原F，不能把固定正实份额当作所有原曲线。
 
 原K=M输入的2/3局部号不同时，已由[规定的奇数极点集](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)排整J，并把全部真实N压到同一d所给gcd(q²−1)、M部分gcd(q−χM(q))。仍须处理两号相等、B为空或全部指定q随d增长的原曲线；这不是绝对p界。
+
+已新增[逐点Heegner同余](results/R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles.md)：own good SS的任K首层、九类数一域全P均付全部Hilbert CM点、真实循环迹与交错迹的p处必要条件，包含类群p部分。它尚未强制实际非零检测digit；不能从split pole的Euler零推出companion basic trace零，G1仍需继续。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 

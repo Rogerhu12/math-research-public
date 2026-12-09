@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_heegner_pointwise_all_poles
+
+**R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles**（已证明）：[完整证明](results/R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles.md)。任原Nns曲线可二扭为own-p good SS时，任K首层、九个h_K=1域全实际P=p^a：精确CM companion level=N_C/∏mult q。逐个q全幂系数恒等给权零U_f=∏(1−s_qV_q)U_g，单p算子p+X_p²在完整类群整群环可逆，故全部Hilbert CM点l_f/p≡∏(1−s_qX_q)l_g/p，不删类群p部分、不除q−1。任split pole沿其完整循环类群的真迹在每个p处p^k可除；nonsplit且类阶偶给真alternating trace同结论。实际匹配两Q曲线任一已有split pole时，所有非挠basic指数m_H≥原mark局地阶o_p(R)。不假检测digit存在，不把basic Euler零推回CM companion。
+
+root逐点核已刊Kriz–Li Lem3.4/Th3.8/§3.6(14)(15)，BN Cor1.3精确level及CNS p574 Manin整性；复核1−sqT的全幂系数、多q乘法、完整群环的p+X²逆与未歧log格。九域全P直接用已登记R2118§1，不限两特殊域、不假满像；首层允许companion系数歧但原log未歧取整。未将条件trace/非零digit扩成已知普遍排除；其余own additive SS由下一原曲线自扭比较继续。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

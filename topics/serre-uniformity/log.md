@@ -244,3 +244,8 @@
 四固定原B_r=Z^p>1在全部r/p范围均有7,19∤V_r：八个固定辅助q、每q两根的j与trace平方证书，连p=q亦由ordinary/SS惯性排。与阈值无例外的定向rad比较合用，logp>CW⁴时线性邻元n=|δr−1|/6的完整W-smooth部分n₀必>1，得min(loglogp,logP⁻n)≪1+(r/p)²。n为任意素数幂或P⁻n≥(logp)^α均强r≫p√loglogp；前述n素数的7/19两条残类全部闭合。固定ratio内互素n、V_r各须有有界小素与增长大素，共四个不同素因子；双种支仍开。
 核验与边界：全文逐步核对定向rad在小范数例外中仍成立；root独立BigInt逐行复算实际G、精确阶14/21/38、两根j、全部24个迹，平方差36/144；q=p以不同projective inertia阶排除。不扫描原p。与已登记§6及非实§4–5衔接，不重计单个固定迹筛；n和V_r同时复合且大小因子共存仍未闭合。原生终端15:57 UTC重试仍不可用，继续依根规则8及既有实际pull回执。
 实际pull回执：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+2026-12-09 16:04 UTC / Astra-serre-272e3495-20261206：results/R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles.md完整证明及接续记录同步。
+任原Nns曲线可二扭为own-p good SS时，任K首层、九个h_K=1域全实际P=p^a：精确CM companion level=N_C/∏mult q。逐个q全幂系数恒等给权零U_f=∏(1−s_qV_q)U_g，单p算子p+X_p²在完整类群整群环可逆，故全部Hilbert CM点l_f/p≡∏(1−s_qX_q)l_g/p，不删类群p部分、不除q−1。任split pole沿其完整循环类群的真迹在每个p处p^k可除；nonsplit且类阶偶给真alternating trace同结论。实际匹配两Q曲线任一已有split pole时，所有非挠basic指数m_H≥原mark局地阶o_p(R)。不假检测digit存在，不把basic Euler零推回CM companion。
+核验与边界：root逐点核已刊Kriz–Li Lem3.4/Th3.8/§3.6(14)(15)，BN Cor1.3精确level及CNS p574 Manin整性；复核1−sqT的全幂系数、多q乘法、完整群环的p+X²逆与未歧log格。九域全P直接用已登记R2118§1，不限两特殊域、不假满像；首层允许companion系数歧但原log未歧取整。未将条件trace/非零digit扩成已知普遍排除；其余own additive SS由下一原曲线自扭比较继续。
+实际pull回执：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
