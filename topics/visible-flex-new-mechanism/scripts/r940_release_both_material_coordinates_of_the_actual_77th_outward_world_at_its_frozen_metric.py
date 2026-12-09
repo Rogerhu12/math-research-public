@@ -12,7 +12,7 @@ import r940_bend_the_actual_high_excess_annulus_at_finite_amplitude_and_fit_all_
 from r940_continue_the_actual_finite_high_excess_annulus_with_a_free_pose_and_its_own_diameter import World
 
 
-def metric_profile(p,r):
+def metric_profile(p,r,raw=False):
     nu=np.full_like(r,p.p);dn=np.zeros_like(r)
     for mask,v,sgn in [(r<p.peakleft,r,1.),(r>p.peakright,p.left+p.right-r,-1.)]:
         ld=v-p.left;off=mask&(ld<=0)
@@ -44,6 +44,7 @@ def metric_profile(p,r):
             S=expit(-1/qq+1/(1-qq))
             cut[part]=S;cd[part]=np.where(good,sgn*S*(1-S)*(1/qq**2+1/(1-qq)**2)/p.blend,0.)
         nu[m]=p.p+cut*(n-p.p);dn[m]=cd*(n-p.p)+cut*d
+    if raw:return nu,dn
     E=1/(1-nu*nu)
     return E,2*nu*dn*E**2
 
