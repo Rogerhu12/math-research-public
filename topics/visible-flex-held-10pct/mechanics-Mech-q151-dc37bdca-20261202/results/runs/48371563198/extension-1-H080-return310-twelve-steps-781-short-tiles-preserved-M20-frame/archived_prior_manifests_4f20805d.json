@@ -1,0 +1,8 @@
+{
+  "source_commit": "8527bebb45553c668c53064a748b21f858782b98",
+  "retained_current_manifest": "results/runs/48371563198/extension-1-H080-return310-twelve-steps-781-short-tiles-preserved-M20-frame/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9481,
+  "tracked_directory_before_bytes": 199719348,
+  "registry_sha256": "6444230f05ef8853f470b39787814599275f5a3736825efb32583bf9d8d45af1"
+}
