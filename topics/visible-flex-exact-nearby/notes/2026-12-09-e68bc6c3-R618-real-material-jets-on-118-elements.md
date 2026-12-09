@@ -127,3 +127,39 @@ Six newly complete intersections, numbered 82 through 87, contain 255 further el
 The collected cover is artifact 16250681404, ZIP SHA256 `6832f199f773735a8cbf27068986836689b9bf07371dd6257173ff8e3f3fab3d`. The six individually hashed prices in increasing interval order are 16250742547, 16251320160, 16251160169, 16250845888, 16251325179, 16250850727. The four jobs checked both original instruction files after pulling the current tree. The plan pulled 77ac3168a7c2b2f96f829ffae509fd5b006aa9a7 at 04:57:57.454484682 UTC, the two price jobs pulled c891c74dcf3d693a435a88cdacb542fea722b359 at 04:58:19.524299485 and 04:58:21.930955553, and collection pulled c067e57c841051e989057081faabdc77a17d756f at 04:59:09.929592426 on 2026-12-09. [Verified set difference, six prices and collection](https://github.com/Rogerhu12/math-research-public/actions/runs/48232380813).
 
 Long collars ending at the physical northern cut reduce the respective real bounds for \((H_{ss},H_{s\theta},H_{\theta\theta})\) to (.001404256, .001443411, .001076969) on 4116 and (.000950764, .001111659, .000759243) on 4117. These bounds retain the original Robin error, the northern metric variation, all 355 Fourier modes and the true height at the interior end. The interior height term in the mixed pressure for the longest interval is below \(1.9\,10^{-12}\) at either target. The radial and angular coefficient terms still exceed it. The full eight bounds and five contributions on each interval are in archives 16250629087 and 16251095963. Jobs 148061667954 and 148061667691 both pulled 652fdf073bdc0fcc46bb0356ea384f86b26b9337 at 05:03:59.928243229 and 05:04:00.060648103 UTC, respectively, with both rule files unchanged. [Complete positive collar observations](https://github.com/Rogerhu12/math-research-public/actions/runs/48233142989).
+
+## Long northern collars and varying real principal coefficients
+
+Use the material coordinate \(x=\tau_N-\tau\) on the northern positive wing. For \(n=3j\) the diagonal comparison equation on each time block is
+\[
+ -(a u')'+d n^2u=-r'+f-in s,\qquad p=a u'-r .
+\]
+The model for the actual northern Robin row, its constant and nonconstant error, the metric column, and the finite trial subtraction enter at \(x=0\). The height at the other boundary is that of the actual R618 response, bounded by the measured traces and independently by the free \(H^1\) trace kernel. True flux, rather than a one-sided derivative divided by the local coefficient, is the continuous interior boundary variable. Grouping original elements takes the maximum of every original coefficient and source bound on the group. For each homogeneous comparison coefficient its group representative is a chosen positive dyadic number.
+
+Let \(\phi(0)=1,\ a\phi'(0)=a_N n\), and \(\psi(L)=0,\ -a\psi'(L)=1\). Extend both positive solutions through every internal interface by matching their heights and fluxes. Their positive Wronskian is \(W=\phi(L)\). The Green kernel is
+\[
+ G(t,s)=\phi(\min(t,s))\psi(\max(t,s))/W .
+\]
+The four volume kernels for \(u,p\) are \(G,\partial_sG,a(t)\partial_tG\) and the ordinary part of \(a(t)\partial_t\partial_sG\). The delta in the last expression cancels the explicit \(-r(t)\). For \(j=0\), \(G(t,s)=\int_{\max(t,s)}^L a(x)^{-1}\,dx\). Its regular mixed derivative vanishes, both boundary variables and the direct source remain.
+
+For a block of length \(h\), put \(k=n\sqrt{d/a}\), \(\lambda=n\sqrt{ad}\), and \(z=e^{-kh}\). Scale each positive transfer by \(z\). Its diagonal entries are \(C=(1+z^2)/2\), and the off-diagonal entries are \(S/\lambda,\lambda S\), with \(S=(1-z^2)/2\). The scaled integral and increment of a forward homogeneous height with initial data \(y,p\) are
+\[
+ k^{-1}\bigl(yS+p(1-z)^2/(2\lambda)\bigr),\qquad
+ y(1-z)^2/2+pS/\lambda .
+\]
+The backward analogues use the right endpoint and \(-p\). Disjoint source and target blocks therefore use exact positive integrals and the maximum endpoint factor on the complete target block. Inside the same block both reflection coefficients are \((\lambda y-|p|)/(\lambda y+|p|)\) for the outgoing solution at the corresponding end. Their interval boxes give upper Green factors before the integral of \(e^{-k|t-s|}\) is estimated. All exponentials in this new transfer use the alternating series for \(1-e^{-u/2^{20}}\) through order eleven, enclosure of the next term and twenty applications of \(v\mapsto v(2-v)\) with outward floating guards. This avoids cancellation in the Wronskian and accounts for variation in both positive principal coefficients across interfaces.
+
+The residual convolution retains the true three material coefficients and the ordinary sources. Thirty-two successive intersections with the prior full bounds propagate the actual field and its flux. No assertion of spectral contraction is needed for this finite monotone enclosure. The proof uses the same \(\eta,\kappa\), two original physical boundaries, trial and polar restoration, and Codazzi recovery as the four-element comparison.
+
+The sixth graph receipt covers 3,777 original elements in addition to the independent element 2032. Its four new disjoint material intervals are 3605–3686, 3687–3689, 3690–3772 and 3773–3774. The real eight-component test passes on 3605–3676. The remaining 98 new elements have an upper bound above .001. This gives 3,276 passes by the original graph observations. The 401 previously certified distinct positive elements and the independent 2032 still apply. Archives 16253165236, 16252930534, 16252098885 and 16252601916 contain the four intervals. The complete inventory is archive 16253110260, ZIP SHA256 `17c87ebd9d3adf1f5ab0f9d3c6d9b73b195fb8977b542108155b1acf71ace3a2`. [Sixth graph observations](https://github.com/Rogerhu12/math-research-public/actions/runs/48236836334).
+
+On the true northern Robin collars, each of two complementary sets of lengths certifies element 4117. Taking the smaller verified bound for each slot gives the following complete real-element upper bounds. The last two columns are the first derivatives divided by squared material scale.
+
+| Element | Height | Radial first | Angular first | Radial Hessian | Mixed Hessian | Angular Hessian | Scaled radial first | Scaled angular first |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4116 | 1.222149e−11 | 4.578325e−7 | 2.711269e−8 | .001091602 | .001114960 | .000771080 | .000046495 | .000002754 |
+| 4117 | 1.184715e−11 | 4.461340e−7 | 2.188820e−8 | .000706952 | .000857219 | .000516612 | .000045571 | .000002236 |
+
+Each run retained the eight components across its entire domain. Among elements lacking a previous fifth-layer certificate, its newly passing set is exactly `[4117]` in both archives. These are 16251114645 and 16252721510, ZIP SHA256 `83e81aa9f8f8dba74ea40aeda99ea856b57380e3b5a5db6fa81067c7656f265c` and `2835faa6f63256f5aab09c3aafbd87c0d324d390a8f3f2c1ad72a1626a695ec1`. The resulting count is **3,679 of 4,119**. Among the original graph elements 99 upper bounds still exceed .001. Another 341 elements await the corresponding pair of graph sections. Element 4116 still exceeds the bound in its radial and mixed Hessians. [Varying-coefficient Robin observations](https://github.com/Rogerhu12/math-research-public/actions/runs/48236842401).
+
+The sixth-layer plan, measurement and assembly pulls on 2026-12-09 occurred at 05:33:02.429104285 UTC on 9ad6351138a4256b2561abf7157c6acdf6cb9ac6, 05:33:28.504473516 on 573f4717fa66b4ee1e1bceeacf19c1e319767d57 and 05:34:20.531264192 on 89f4c5483c63f2127e120df4c4238e77c7f58166. The two Robin jobs 148073924433 and 148073924771 pulled 9ad6351138a4256b2561abf7157c6acdf6cb9ac6 at 05:33:01.724882176 and 05:32:59.963847015 UTC. All five compared both instruction blobs successfully.
