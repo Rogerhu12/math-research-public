@@ -1,5 +1,5 @@
 {
-  "entry": "covariance_on_the_five_remaining_429_contact_slabs.py",
+  "entry": "compare_a_fixed_metric_from_registered_product_sections.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1253,45 +1253,29 @@
       "topics/visible-flex-new-mechanism/scripts/r940_continue_the_accepted_periodic_world_step_with_new_material_extrema_true_slab_contacts_and_one_frozen_h16_torus_metric.py",
       "901316f16cc21d448fa52977617e9a39e9936938"
     ],
-    "selected_integrable_world_residual_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_replay_only_the_open_curvature_addresses_and_corresponding_short_path_thresholds_of_the_429_control_torus_world.py",
-      "633876e0b67ea7d1e28e7dc35edb1832ce9dc43f"
+    "intrinsic_gauss_of_fixed_reference.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_intrinsic_gauss_curvature_of_the_fixed_affinely_embedded_section_on_its_actual_material_torus.py",
+      "85c131f5074aac1cb12925fca536868b0acad7d6"
     ],
-    "telescoped_second_curvature_slab.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_finish_the_second_torus_time_slab_by_telescoping_actual_conformal_area_differences_from_its_identical_first_surface.py",
-      "bf0ef0f6f337746f0133a59b123d97734e7b9f07"
+    "joint_world_and_material_rows.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_same_registered_spectral_rows_in_both_integrable_world_and_positive_material_shear_controls.py",
+      "eec9148a7bc57ca359a488b85e9dcc0d301c3b08"
     ],
-    "conformal_weight_covariance.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_integrate_the_covariance_of_the_actual_conformal_weight_and_area_vector_in_every_cell_of_the_last_quadratic_torus_slab.py",
-      "700a4a478364dd9f996d8b3803848186e032396e"
+    "one_fixed_affine_metric_joint_world_and_shears.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_change_integrable_periodic_world_controls_against_one_frozen_affinely_embedded_torus_metric_and_its_actual_marked_harmonic_matrix.py",
+      "94c7b3a622f6db875d60c519c79c25b27b8fd04a"
     ],
-    "covariance_slab_verdict.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_decide_the_only_open_quadratic_world_slab_with_covariant_area_moments_and_true_point_curvature_before_further_subdivision.py",
-      "59c1b2d0d528ea4afd628b0bc079a96792adb350"
-    ],
-    "true_synchronized_point_tests.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_separate_the_two_physical_clocks_at_actual_curvature_maxima_of_the_only_remaining_quadratic_torus_slab.py",
-      "182e4d3147af53078ccd14c28dd748cfbc7c3d59"
-    ],
-    "physical_clock_coupled_curvature_replay.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_follow_the_actual_linear_conformal_clock_inside_only_the_remaining_curvature_contact_boxes_of_the_quadratic_torus.py",
-      "d73e0c0ffcccfe2ab1737bcd4b9dec5e87c67be0"
-    ],
-    "covariance_on_the_five_remaining_429_contact_slabs.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_remaining_five_physical_time_slabs_with_covariance_area_bounds_on_the_same_integrable_torus_world.py",
-      "f7fb4d1d679441da6c80e4eafee3117a503428d7"
+    "compare_a_fixed_metric_from_registered_product_sections.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_curvature_priced_comparison_metric_from_the_registered_real_torus_sections_and_one_common_conformal_density.py",
+      "cc076a47fb70cc411ce0f3e9dbf515889a1c7c94"
     ]
   },
   "previous": [
-    16345016337,
-    "d036447211ed5dd796af265c76779125b532671d369f8ca554cc062504eed888"
+    16340882369,
+    "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"
   ],
-  "subject": "The five remaining curvature contact slabs of the same 429-control moving torus after matching its actual area and conformal clock",
+  "subject": "One complete area-normalized comparison tensor from multiple registered sections of the actual 429-control torus, its intrinsic curvature and both marked periods",
   "additional_previous": [
-    [
-      16340882369,
-      "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"
-    ],
     [
       16338869364,
       "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"
@@ -1423,6 +1407,10 @@
     [
       16326517390,
       "c8ee63d4ab08ade3ec6e0a69e1480f86059bee7faf2d6982fffd2b869e90d417"
+    ],
+    [
+      16340112531,
+      "c663338d132c344c5974a09f76602bdb48f9b02c0746d9ee93122660e2463e32"
     ]
   ],
   "restore_members": []
