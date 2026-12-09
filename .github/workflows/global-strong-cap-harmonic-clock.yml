@@ -1,0 +1,43 @@
+name: Whole-hemisphere conformal Green function on a closed strong-waist physical body
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-strong-cap-harmonic-clock.yml]
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [0, 1, 2]
+        level: [0, 1]
+    env:
+      LEVEL: ${{ matrix.level }}
+      CASE_ID: ${{ matrix.input }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Load independently frozen code and run the full physical problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ray-native"
+          cd "$RUNNER_TEMP/ray-native"
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          inputs=['06713bfe1d9e7f157c80492272a804ebb4c74157','366092580601735a2b20b7b3211a0c941e9d1946','bfd524050aa00dda95b0c26be3284aac2cdb8618','573add0085dd2f021891bec75d12e5cd3e07b11d','dd97004a1db41be9394118ebe117b60051305259','4ffc7294ebe36764dd6a59bb59b754fc8bf4f906','f7cc88188026d3ebaa97d721b61c75fda4fd63a2','5bc9a8c25327260f71eef1c3963caddc66eb2aea','b0edbaf7a48dbd025eaa5de1bdef3179b4d52480','74ce96800d7557778ea291d1d1282f0b694c024f','256a60a03ff672459b58ebe5877794bbe787bdaf','b99eaab65e1e9571ebe57e99e55e28609cb58153','adeae64316f3e46440fa0d5d4c608a427a57fa84','74f686b476ad7a08f1e12202b332e9ab951b2caa','fe93ce93d6d394d63fdda8e8e2fd69440022bb7b','1120ce358e6e1e7e6a5dca7bb171fb4b1a596bd4','77621f3dccfaa043ba29ab5c35eed46b18219b16','a29d23066c3f0baaf3bf00a28414c8ab91dc8e29']
+          for sha in inputs:
+              s=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'--jq','.content'])
+              data=base64.b64decode(s)
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              for name,src in json.loads(data)['files'].items():
+                  assert name==pathlib.Path(name).name and name.endswith('.js')
+                  pathlib.Path(name).write_text(src)
+          PY
+          node - <<'JS'
+          const F=require('./free_positive_disk_all'), n=Number(process.env.CASE_ID), f=Number(process.env.LEVEL);
+          const o={cut:.4696280605222449,hardShape:n===2,edgeWeight:n===1?4:2.5,poseWeight:2,Cgoal:2.78,cWeight:1,Rgoal:1.76,Rweight:1.5,Sgoal:.36,Sweight:.6,hardQ:f?1536:768,hardSteps:f?1700:900,band:f?210:124,liftK:f?170:95,K:n===0?2:(f?4:3),L:n===0?3:(f?5:4),deg:n===0?4:(f?7:5),nr:n===0?7:(f?18:10),nq:n===0?12:(f?24:16),pq:n===0?4:(f?8:5),pn:n===0?24:(f?72:42),it:n===0?2:(f?12:8),amplitudes:n===0?[0,.5,1]:[0,.1,.25,.45,.65,.82,1],world:true,worldQ:f?256:128,worldNr:f?192:112,waistReference:.71664663,weld:true,weldHardNr:f?132:76,weldDamp:n===1?.6:1,weldPower:n===2?4:3,cartesian:{K:f?6:4,L:f?7:5,it:f?36:28,nr:f?48:32,nq:f?32:16,Cgoal:2.765,Cweight:n===1?.35:.8,Rgoal:1.744,Rweight:1.4,Sgoal:.36,Sweight:.6,Kweight:n===2?.004:.0015}};
+          o.cartesian.clock=n!==0;o.cartesian.it=f?40:26;o.cartesian.nr=f?58:36;o.cartesian.nq=f?32:16;o.cartesian.Cweight=n===2?1.3:.8;o.green={angles:f?64:32,orders:f?[[4,8],[7,13],[10,18]]:[[3,6],[5,9],[7,12]],extra:2,levels:256};
+          const r=F.solve(o);console.log(JSON.stringify({word:n,o,ampCount:r.done.length,polar:r.validation.world,weld:r.validation.weld}));
+          JS
