@@ -38,3 +38,38 @@ At 20 angular orders and 288 radial unknowns per order the unadjusted Cartesian 
 The analytic Jacobian agreed with an independent complex perturbation to relative $2.70\,10^{-15}$. The final raw scaled equation peaked at 0.240046 at collocation and 0.257257 on independent radii, with omitted scaled modes as large as $7.85\,10^{17}$. The independent full Gauss defect was $1.16446\,10^{-7}$, the minimum projected-area ratio squared exceeded 0.88864 and the sampled principal curvature reached 3.18238. The conditional material chord quantity was 0.0308591. These are separate tests of the same object. The original scaled threshold $3\,10^{-9}$ failed.
 
 Lifting these coefficients to 24 angular orders and 320 radial unknowns preserved the waist jets. Five small accepted Newton increments reduced the working physical merit from $2.55482\,10^{-7}$ to $2.55259\,10^{-7}$. The held physical modal peak grew to $4.4314\,10^{-4}$; the independent full Gauss defect was $5.40827\,10^{-4}$. Literal Cartesian relative Gram peaked at $7.44241\,10^{-7}$ on 781 by 488 sites. This larger truncation does not refine the saved 20-order cap. The measured 20-order result is a finite-grid test of one frozen cap, and supplies neither a uniform error enclosure nor the problem's macroscopic motion.
+
+
+## The physical cap after three compact Cartesian corrections
+
+Run 48415122206, job 148700998835, restored the 20-order integrated coefficients and both actual spatial meshes by their original digests. Artifact 16338998089 (16,870,056 bytes, SHA-256 48336243ec7ad5e052829f6df3f0191d66fcb5bab7ed82c40ccbe8c805b2c277) contains the three accepted correction layers and independent physical tangents. The source at 949f7419 uses compact quintic radial splines and full radial, azimuthal and vertical Fourier vector fields. All fields vanish on the waist and pole collars, including their first two derivatives. The same frozen metric was used at every step. After selecting all three layers on three grids, a new 905 by 532 grid reduced the measured relative spectral defect from $7.20549\,10^{-11}$ to $3.96389\,10^{-11}$. The final three component maxima were $3.81389\,10^{-11}$, $2.80085\,10^{-11}$, $6.401\,10^{-12}$. The conditional chord quantity there was 0.03085950. The three changes act directly on the embedded position. The scalar Darboux residual reported above describes their uncorrected parent. Independently bounding the full material domain and the actual second derivatives remains a separate obligation.
+
+## A curvature-form bound for a centered, literally closed spatial reconstruction
+
+There is also an axis-free reconstruction of the horizontal position. On $0<y<1$ put $h=g-dz^2$, write $h_{\theta\theta}=b^2$, $h_{y\theta}=ab$, and $h_{yy}=a^2+c^2$ with $b,c>0$. For a unit horizontal tangent $T=e^{i\alpha}$ the sought horizontal derivatives are $bT$ and $(a+ic)T$. Define
+$$
+\Omega=(a_\theta-b_y)/c,\qquad \gamma=(a\Omega+c_\theta)/b .
+$$
+The two equalities of mixed derivatives for a flat $h$ are $\alpha_\theta=\Omega$, $\alpha_y=\gamma$. On any curved $h$ the curvature form satisfies $|\Omega_y-\gamma_\theta|=bc|K_h|$. Let $\nu^2=\det h/\det g$ and $S$ be the formal height shape tensor with $\det S=\det(\nabla_g^2z)/(\nu^2\det g)$. The graph of $z$ over $(M,h)$ in the Riemannian product gives $K_g=\nu^2 K_h+\det S$ even when the desired Euclidean development does not exist. Thus
+$$
+bc|K_h|={\sqrt{\det g}\over\nu}|\det S-K_g|
+ ={m\over 2D^{3/2}}\left|\sum_{k=0}^{2K}s^kR_k\cos(2k\theta)\right|.
+$$
+Here $s=1-y^4$, $\nu^2=y^6D/(y^6+m^2s)$, $\sqrt{\det g}=2\sqrt{y^6+m^2s}$, and $R_k$ have the scaling in the exact Gauss equation conversion in 89c7e1a. In particular the final formula has no inverse power of $y$ at the waist.
+
+Choose $\alpha=\theta+\pi/2+p$, where $p$ is a smooth sine series in $2\theta$, for example the finite series of the preceding literal construction. Define
+$$
+Z(y,\theta)=\int_0^\theta bT\,dt-\tfrac12\int_0^\pi bT\,dt .
+$$
+This new position obeys $Z(\theta+\pi)=-Z(\theta)$ and dispenses with the horizontal axis integral. With $d=\alpha_\theta-\Omega$ and $W=Z_y-(a+ic)T$ one has
+$$
+\partial_\theta W=(c-ia)dT+i bT(\alpha_y-\gamma),\qquad
+\partial_\theta(\alpha_y-\gamma)=\Omega_y-\gamma_\theta+d_y .
+$$
+The second expression has a primitive vanishing at each multiple of $\pi/2$ by mirror parity, so the supremum of that primitive is at most $\pi/4$ times the supremum of its derivative. The antiperiodicity of $W$ gives $\|W\|_\infty\le(\pi/2)\|\partial_\theta W\|_\infty$. At each $y$ a sufficient relative tangent bound is therefore
+$$
+\eta(y)={\pi\over 2\sqrt{g_{yy}}}
+\left(\|\sqrt{a^2+c^2}\|_\infty\|d\|_\infty+
+ {\pi\over4}\|b\|_\infty(\|bcK_h\|_\infty+\|d_y\|_\infty)\right).
+$$
+The angular derivative of $(Z,z)$ has exactly the prescribed length. The radial derivative differs from one completing the prescribed $g$ by $(W,0)$. The relative Gram operator has error at most $2\eta+\eta^2$. This argument applies on each interior latitude. Bounds uniform to the endpoints extend by the proven waist and polar jets. The $d$ and $d_y$ contributions include the full angular projection and mean. No interval evaluation of their supremum on this specific new centered cap has yet been supplied.
