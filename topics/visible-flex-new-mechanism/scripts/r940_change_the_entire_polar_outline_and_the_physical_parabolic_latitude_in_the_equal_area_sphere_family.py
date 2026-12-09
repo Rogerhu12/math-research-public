@@ -102,7 +102,7 @@ def world(t,curve,area,n,nu,nv,wave):
     # The exact common polar disk has radius B. Use a flat annulus down
     # to .10 for canonical-angle registration on an actual open plane collar.
     vectors={'return':np.linspace(0,.2,n+1),
-             'bowl':np.unique(np.r_[np.linspace(0,1,4*n+1),np.linspace(.78,1,2*n+1)]),
+             'bowl':np.unique(np.r_[50*np.arange(4*n+1),156*n+22*np.arange(2*n+1)])/(200*n),
              'face':np.linspace(0,B-.10,n//4+1)}
     pieces={}
     total_curved=0.
@@ -127,6 +127,8 @@ def world(t,curve,area,n,nu,nv,wave):
     cur=0.; jac_error=0.; min_speed=1e20
     for seg,(V,acc) in pieces.items():
         pick=np.flatnonzero((depths>=cur)&(depths<cur+acc[-1]))
+        if np.any(np.diff(V)<=0) or np.any(np.diff(acc)<=0):
+            raise ArithmeticError((seg, np.min(np.diff(V)), np.min(np.diff(acc))))
         vals=PchipInterpolator(acc,V)(depths[pick]-cur)
         for idx,v in zip(pick,vals):
             mass,au,g=prefix_curve(seg,v,curve,wave)
@@ -134,8 +136,10 @@ def world(t,curve,area,n,nu,nv,wave):
             m1,u1,_=prefix_curve(seg,v+ds,curve,wave)
             m2,u2,_=prefix_curve(seg,v-ds,curve,wave)
             Uv=(u1-u2)/(2*ds)
-            if np.any(np.diff(au)<=0): raise ValueError("area-angle inverse not increasing")
-            pos=np.interp(U,au,s)
+            if np.any(g[3] <= 0) or np.any(np.diff(au) < 0):
+                raise ValueError("physical area-angle inverse lost orientation")
+            keep=np.r_[np.diff(au)>0, True]
+            pos=np.interp(U,au[keep],s[keep])
             at=tuple(np.interp(pos,s,val) for val in curve)
             sp,ta,tr,_,_=geometry(seg,v,at,wave)
             if tr.min()<=0:raise ArithmeticError("transverse derivative vanished")
