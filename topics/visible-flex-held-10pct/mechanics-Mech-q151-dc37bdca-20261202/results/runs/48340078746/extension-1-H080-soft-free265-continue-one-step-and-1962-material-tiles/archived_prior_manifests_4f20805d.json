@@ -1,0 +1,8 @@
+{
+  "source_commit": "a8fc16eaf4ea3b3419ccf3217dfafcd547637f15",
+  "retained_current_manifest": "results/runs/48340078746/extension-1-H080-soft-free265-continue-one-step-and-1962-material-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2549,
+  "tracked_directory_before_bytes": 199839465,
+  "registry_sha256": "42f13a990c1d50f05de7a343e87b3752a6aec2d5cf7d509051b6f59e75121b29"
+}
