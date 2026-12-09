@@ -1,0 +1,8 @@
+{
+  "source_commit": "fca6afce806fda292e88892b5cd735d3ba531a22",
+  "retained_current_manifest": "results/runs/48304325804/extension-1-receive-rules-R34-JSON-from-original-successful-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2260,
+  "tracked_directory_before_bytes": 199973137,
+  "registry_sha256": "a3f05d36b7910a3c78a22fefabe98bc5ae1d1bde9887e06c92c75fbeef0a051f"
+}
