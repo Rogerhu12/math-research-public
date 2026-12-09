@@ -73,3 +73,22 @@ $$
  {\pi\over4}\|b\|_\infty(\|bcK_h\|_\infty+\|d_y\|_\infty)\right).
 $$
 The angular derivative of $(Z,z)$ has exactly the prescribed length. The radial derivative differs from one completing the prescribed $g$ by $(W,0)$. The relative Gram operator has error at most $2\eta+\eta^2$. This argument applies on each interior latitude. Bounds uniform to the endpoints extend by the proven waist and polar jets. The $d$ and $d_y$ contributions include the full angular projection and mean. No interval evaluation of their supremum on this specific new centered cap has yet been supplied.
+
+
+## Exact centering and independent physical height corrections
+
+On the three-layer physical cap the 112-bit-significand evaluation of the unrounded integrated radial polynomial changed world points by at most $1.64\,10^{-13}$ and normalized radial derivatives by $1.41\,10^{-11}$ on the same 905 by 532 network. Run 48415861133, job 148703613459, then accepted three further genuine compact physical corrections with 130, 246 and 372 possible radial intervals. A fresh 1283 by 604 net gave a relative Gram peak $3.62340\,10^{-11}$ and RMS $3.63913\,10^{-12}$. The coefficient and result artifact 16338878678 has 482,359 bytes, SHA-256 bfe542e48f6e8151133540851f689b29d0810083c76765acd4f26512e57e23e2. Angular Fourier frequency one alone reached $1.812\,10^{-11}$ in a component of the relative tensor.
+
+The exact horizontal midpoint of the antipodal pair at a latitude, minus that same midpoint at the waist, can be subtracted from the physical position. The waist value and its first two radial jets are unchanged. The polar correction is a constant plus $O(r^3)$, hence remains $C^2$ in the two Cartesian pole coordinates. Run 48416841262, job 148707158935 (artifact 16341556093, 27,135,894 bytes, SHA-256 54185fc4c48671a0f656d4c4f7df686c4c34117a5606a5d54626b9331f85e820) measured a horizontal displacement of at most $7.26\,10^{-13}$ but a normalized radial derivative correction as large as $2.68\,10^{-11}$. After all six preceding compact physical changes, literal centering gave the following actual relative Gram peaks.
+
+| Independent grid | Before centering | After centering |
+|---|---:|---:|
+| $669\times388$ | $3.64517\,10^{-11}$ | $7.53886\,10^{-12}$ |
+| $984\times524$ | $3.64429\,10^{-11}$ | $7.42385\,10^{-12}$ |
+| $1290\times612$ | $3.62568\,10^{-11}$ | $7.39231\,10^{-12}$ |
+
+The last-grid RMS is $3.54545\,10^{-13}$. The remaining largest angular component is frequency 40. This actual midpoint correction is an additional choice of position. The measured curvature values on an earlier field are not a certificate for all its spatial derivatives.
+
+A separate branch starts with the *centered 20-order height*, before those six arbitrary Cartesian changes. It adds true height in world units through compact clamped quintic radial functions times $\cos(2k\theta)$ and evaluates the entire unscaled Gauss defect at all sampled angles. The resulting height field uses a prescribed pole and waist, the original material and the original $\beta$. Run 48417127322, job 148708192765 (artifact 16341266851, 50,439 bytes, SHA-256 cd46a365c6d23e19952242f15febcf2471c9476a0053a26a01f60af35b9ec494) accepted the first two height levels; the third gave a smaller sampled Gauss error but increased the actual spatial metric error and was rejected. On 1320 by 399 previously unused points, the complete physical Gauss peak changed from $1.15767\,10^{-7}$ to $3.34439\,10^{-8}$, with minimum projected area ratio squared above 0.88863. On a separately reconstructed 1033 by 528 grid the actual spectral Gram defect changed from $3.61465\,10^{-11}$ to $3.42429\,10^{-11}$. The centered six-layer value in the table refers to a different physical branch.
+
+The controlled version of the native radial basis now accepts an arbitrary controlled Profile, a free $\beta$, and a prescribed true pole amplitude. The source in 9d137c69 retains the derivative of the physical weight in the $\beta$ and six shape columns, as well as all omitted angular rows for held evaluation. The independent check 48416229925, job 148704953589, found relative errors $8.69\,10^{-16}$ in the full state direction and $2.54\,10^{-10}$ in the six-control centered derivative, with the polar amplitude row matching directly.
