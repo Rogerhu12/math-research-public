@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：all_j_faithful
+
+**R2119-faithful-rotation-on-the-actual-marked-neighbors-including-integral-invariants**（已证明）：[完整证明](results/R2119-faithful-rotation-on-the-actual-marked-neighbors-including-integral-invariants.md)。所有原非CM E/Q、包括整J且无高度门槛，实际C_{p+1}在原eta邻点MW空间的核只可能是3群；j=0靶在实际二面体域的tors指数|72，自身p好化专化排除二号核。若核有至少三元，三个真p邻点经固定72-tors平移落有限条Hodge-generic曲线，各真j的度p+1给LGO≫(p²)^{1/2}，直接填入已发表Habegger–Pila计数证明，故绝对大p时作用忠实。实际支持阶lcm=p+1，每个ℓ^a∥p+1给相应固定域之上增秩≥φ(ℓ^a)，R≥Σ_{ℓ^a>2}φ(ℓ^a)及R≫(log p)²/loglog p。忠实不等于全部或单一primitive角色；仍缺指定角色消失或秩上界以排原p。
+
+完整核原eta任J构造、不同kernel的非CM Hom秩一与循环p²同源、DM二号abelianization给72、H的仿射忠实作用。p≡1(4)用Hasse1728和c6²恒等式直接证Δ偶。直接读HP原刊§5.2全部计数证明；明确其asymmetry仅为Lem4.2的LGO，此处用原轨替换，并写出block/低维归纳。固定曲线定义域Q(B1[72])绝对不变，未引用未证一般ZP。
+
+本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

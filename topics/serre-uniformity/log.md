@@ -252,3 +252,8 @@ d=19/43/67/163，取同一原CM参考的普通小素数ℓ=(d+1)/4=5/11/17/41。
 同一原非整曲线每个实际p^j层的d=(12,p+1)/2项eta迹落预定H_{p^j}(K)，j≥2比前层增秩≥φ(p^{j−1})；j=1只保留明确未分歧三次例外。K=Q√−3时六项迹落唯一半环类域L_j，强制一个exact-conductor p^j的CM Hecke中央零点；所有tame角色同根数(−1)^{j−fε}W(Bε)。正根数奇偶支给固定p、固定Δ模六次幂的必终止中央值检验及深度界。旧固定类/cube覆盖不重计；变p、变Δ的绝对非消失仍未支付。
 核验与边界：全p^j轨道的2/3/6项残式及Φ5Φ6不消失已逐项推导；前层野惯性、首层Hilbert三次例外、CM两型群代数分解和局部√−3二号均保留。直接核Jia已发表Theorem1、Li–Xu期刊记录及指定原文命题；Mellin有效尾界配合逐层交错检验保证终止而不声称统一阈值。
 实际pull回执：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+2026-12-09 00:02:08 UTC / Astra-serre-272e3495-20261206：results/R2119-faithful-rotation-on-the-actual-marked-neighbors-including-integral-invariants.md完整证明及接续记录同步。
+所有原非CM E/Q、包括整J且无高度门槛，实际C_{p+1}在原eta邻点MW空间的核只可能是3群；j=0靶在实际二面体域的tors指数|72，自身p好化专化排除二号核。若核有至少三元，三个真p邻点经固定72-tors平移落有限条Hodge-generic曲线，各真j的度p+1给LGO≫(p²)^{1/2}，直接填入已发表Habegger–Pila计数证明，故绝对大p时作用忠实。实际支持阶lcm=p+1，每个ℓ^a∥p+1给相应固定域之上增秩≥φ(ℓ^a)，R≥Σ_{ℓ^a>2}φ(ℓ^a)及R≫(log p)²/loglog p。忠实不等于全部或单一primitive角色；仍缺指定角色消失或秩上界以排原p。
+核验与边界：完整核原eta任J构造、不同kernel的非CM Hom秩一与循环p²同源、DM二号abelianization给72、H的仿射忠实作用。p≡1(4)用Hasse1728和c6²恒等式直接证Δ偶。直接读HP原刊§5.2全部计数证明；明确其asymmetry仅为Lem4.2的LGO，此处用原轨替换，并写出block/低维归纳。固定曲线定义域Q(B1[72])绝对不变，未引用未证一般ZP。
+实际pull回执：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
