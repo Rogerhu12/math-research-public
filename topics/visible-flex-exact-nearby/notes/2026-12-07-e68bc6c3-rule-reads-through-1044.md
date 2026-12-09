@@ -118,3 +118,11 @@ amplitude逐次亲读两种新消费的actual pull，双规则原同：
 104个原ZIP逐字SHA与登记一致，共833863409B；上51件405057121B在art16258104877，ZIP **78be800954add562458962f961199fb15139ca9774ae280d3999c254a9684d04**；下53件428806288B在art16258591158，ZIP **3e4beff68058051bad2e65ba88b13fd73eafdd9e8fdaba82db0baf07273cdd82**。各manifest有每个原ZIP及全部segment.npz成员SHA；两原面连覆盖0..4119及4个2032替换全核，12/16才到期。只为实际新RHS保存将失效的唯一有号中段输入，没有重任何科学结论。
 
 约07:12所有代理V8缓存被替换。R629精确脚本和完整证明从原工具稿恢复，独立原始读数/正有理核通过后分别即推77da8194/89c07b6d；已推正文和外部工件均未丢。没有将失败缓存访问计为pull，也没有把恢复文字计为新科学计算。
+
+## 07:17以后：完整二次载荷与全频Cauchy回落
+
+matching亲读run48250759159/job148120270641实际pull **07:17:40.215241362 @3094be62e894f1ebc59b0fc9f7bbcdd406fe469b**，双README为已读原blob。它只消费4119原元/原两q及原Taylor表，未重解PDE。
+
+matching与root均亲读run48253150768/job148128254547实际pull **07:34:38.722113595 @a68f402735410d7e8e4e714d1bd0d47c03f5f0f1**。日志同时输出原根b9484a599d60e395cafa7258690df32bca330fc2与题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；均未变。该新全频Cauchy回落在[526f3290完整证明](https://github.com/Rogerhu12/math-research-public/blob/526f3290db76d2ead0784edef731b1a4592d3c4b/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R628-closed-cauchy-response.md)保全部实际输入、每个失败宽度及完整两层SHA，产物art16259403301。root下一次actual pull须≤08:34 UTC。
+
+共享GitHub core403在07:24:13/07:24:47两agent出现；全部agent暂停API，由root单探针于07:33恢复，期间继续离线证明与新consumer。native07:21及随后本轮pwd仍unavailable，未把失败命令算作pull；继续在已授权Actions实际Git/科学执行。
