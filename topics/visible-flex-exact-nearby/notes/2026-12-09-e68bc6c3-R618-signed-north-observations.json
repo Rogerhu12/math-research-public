@@ -1,0 +1,130 @@
+{
+  "pulls": [
+    [
+      "spectra",
+      148079831311,
+      "2026-12-09T05:46:58.065725027Z",
+      "2d42635eb0e778640d47f1eb9cc13e4024d97a9c"
+    ],
+    [
+      "green (1)",
+      148080033566,
+      "2026-12-09T05:47:29.312335130Z",
+      "101d3ed9badba746246c643434baea130bcfbe31"
+    ],
+    [
+      "green (2)",
+      148080033581,
+      "2026-12-09T05:47:25.852900385Z",
+      "101d3ed9badba746246c643434baea130bcfbe31"
+    ],
+    [
+      "green (4)",
+      148080033606,
+      "2026-12-09T05:48:20.684945309Z",
+      "afeb86f61514092466196f1ecdca82adf6207b3d"
+    ],
+    [
+      "green (3)",
+      148080033617,
+      "2026-12-09T05:47:26.013713661Z",
+      "101d3ed9badba746246c643434baea130bcfbe31"
+    ],
+    [
+      "green (5)",
+      148080033623,
+      "2026-12-09T05:48:26.764302554Z",
+      "afeb86f61514092466196f1ecdca82adf6207b3d"
+    ],
+    [
+      "green (0)",
+      148080033631,
+      "2026-12-09T05:47:27.403460753Z",
+      "101d3ed9badba746246c643434baea130bcfbe31"
+    ],
+    [
+      "plan",
+      148079840011,
+      "2026-12-09T05:46:57.172924100Z",
+      "2d42635eb0e778640d47f1eb9cc13e4024d97a9c"
+    ],
+    [
+      "price (92, 93, -1, -1)",
+      148079982333,
+      "2026-12-09T05:47:24.529158528Z",
+      "101d3ed9badba746246c643434baea130bcfbe31"
+    ],
+    [
+      "collect",
+      148080411789,
+      "2026-12-09T05:48:20.281705764Z",
+      "afeb86f61514092466196f1ecdca82adf6207b3d"
+    ]
+  ],
+  "archives": [
+    [
+      "signed-north-material-2-48238613823",
+      16254055824,
+      "633d407601ae8cc0460938f4ad4e51a88cb75638cc7e392b387716d546e54168"
+    ],
+    [
+      "signed-north-material-0-48238613823",
+      16253751045,
+      "2b9cd0d7241a883bc0c07e673b41ae56c1fa372d324ed11d79e899ab992ee2e2"
+    ],
+    [
+      "signed-north-material-5-48238613823",
+      16253541766,
+      "211d0f59368f98a27fa745b81f1b63f4e2b3b459984b803c9ff96163a9b2133d"
+    ],
+    [
+      "signed-north-material-3-48238613823",
+      16253508666,
+      "c3ee55ab3f4364f8e2a020d96c14614f1f04a0211ee35a708328ad587d706c54"
+    ],
+    [
+      "signed-north-material-1-48238613823",
+      16253308835,
+      "55a22d4438c8a909d683d0fa71530dde4ee500d24a6d01c24962d40d67d0e10d"
+    ],
+    [
+      "signed-north-material-4-48238613823",
+      16253202445,
+      "b961dd331ac6defa1bc2c7553e9e93edc89221d5da485f52664589967484f1d9"
+    ],
+    [
+      "true-signed-north-coefficients-48238613823",
+      16252914146,
+      "cafb7aed452fff13902e5e972f4dcf3ca798feae3a81686f8e88b840cba30196"
+    ],
+    [
+      "paired-physical-plan-48238616112",
+      16254185409,
+      "7a15b6c7c876c0f0ce1ac94f9202b9913f269879b24e21b1ad1e3456637fef8d"
+    ],
+    [
+      "paired-material-jet-prices-v1-93",
+      16254145684,
+      "2ea73b644e2a77fc90d873a08e6a7a953807afa865274cbade02172835356630"
+    ],
+    [
+      "paired-material-jet-prices-v1-92",
+      16253910920,
+      "c13040092ec6d12323e7ebd938404f4bc260949ea0e3e096e7c666908440e48e"
+    ],
+    [
+      "physical-material-jet-cover-48238616112",
+      16253488907,
+      "062798949f62bf59072a796bbaf91c0af4ccf9d725e4815a6c9fb4e90f33addc"
+    ]
+  ],
+  "ruleBlobs": [
+    "b9484a599d60e395cafa7258690df32bca330fc2",
+    "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  ],
+  "consumers": {
+    "signedSpectrum": "fa5d6b83c400e40fbe7a7e3d8ac08d1e39e35697",
+    "pressure": "ccd0f7217e078b14f01e59f58a437dbb859fdd33",
+    "local": "d0581e2c4a997b7344c20e198e99848f7e8d4352"
+  }
+}
