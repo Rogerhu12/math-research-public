@@ -89,6 +89,8 @@ class Base:
         self.f.tp,self.f.offset=self.at['times'],self.at['translations']
         self.S=patches(self.at['target_log_control'])/14400;self.B=self.at['base_tensor']
         lam,U=np.linalg.eigh(self.B);self.root=(U*np.sqrt(lam))@U.T
+        self.repairfile=p/'localized_actual_focal_repair_after_the_broad_world_density_return.npz'
+        self.fix=np.load(self.repairfile) if self.repairfile.exists() else None;self.fixframes={}
         self.d=d['density'];self.ka=np.array([(i,j) for i in range(4) for j in range(-3,4)
                         if 0<i*i+j*j<=10 and (i>0 or j>0)],dtype=float)*2*np.pi
         self.f.codes,self.f.weights=self.at['extra_material_coordinates'],self.at['extra_weights']
@@ -97,10 +99,27 @@ class Base:
         l,g=spline(p,self.S);th=p@self.ka.T
         co=self.d[1:len(self.ka)+1];si=self.d[len(self.ka)+1:]
         return l[:,0]+density_basis(p)@self.d,g[:,0,:]+(-np.sin(th)*co+np.cos(th)*si)@self.ka
+    def raw(self,t,x):
+        c=mix(t,self.shape['times'],self.shape['control'])
+        W=physical(self.f,t,x,c)
+        if self.fix is None:return W
+        if t not in self.fixframes:
+            P=physical(self.f,t,self.fix['centers'],c)
+            N=np.cross(P[:,1],P[:,2]);N/=np.linalg.norm(N,axis=1)[:,None]
+            E=P[:,1]/np.linalg.norm(P[:,1],axis=1)[:,None];G=np.cross(N,E);angles=self.fix['angles']
+            T=np.cos(angles)[:,None]*E+np.sin(angles)[:,None]*G;U=np.cross(N,T)
+            w=mix(t,self.fix['time'],self.fix['control']).reshape(-1,4)
+            self.fixframes[t]=[(X[0],n,h,d,k) for X,n,v,u,aa in zip(P,N,T,U,w) for h,d,k in
+                zip((.14,.22,.17,.27),(v,v,u,(v+u)/np.sqrt(2)),aa) if k]
+        Y=W.copy();kd=cKDTree(W[:,0])
+        for P,n,h,d,k in self.fixframes[t]:
+            ids=np.array(kd.query_ball_point(P,h),int)
+            Y[ids]+=k*bowl(W[ids],P,d,h)[:,:,None]*n
+        return Y
     def at_time(self,t,u):
         B=mix(t,self.f.tp,self.f.R);off=mix(t,self.f.tp,self.f.offset)
         x,J=lift_inverse(u+off,B)
-        W=physical(self.f,t,x,mix(t,self.shape['times'],self.shape['control']))
+        W=self.raw(t,x)
         T=np.linalg.solve(J.transpose(0,2,1),W[:,1:3]);return W[:,0],T@T.transpose(0,2,1)
 
 
@@ -235,6 +254,7 @@ def curvature_screen(world,P,shape,n=233):
 
 def main():
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);world=Base(p);marks=world.at['anchors']
+    if world.fix is None:raise ArithmeticError('the repaired physical parent was not restored')
     cs=Controls(marks,(7,9),(7,9),9);x=np.zeros(cs.size)
     times=np.unique(np.r_[np.linspace(0,1,33),(np.arange(15)+.437)/15])
     extras=np.vstack((world.at['anchors'],world.at['extra_material_coordinates']))
