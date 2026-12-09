@@ -17,7 +17,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上严格付固定g、全相reach>0.1D₀、同一相δE>0及δmat>0。达到0.30D₀的有限幅、固定参数的有效精化与网格仍欠。两平尾、所有整数谱和小幅非线性均已接；长截参考的内板系数不迁紧窗。[椭圆腰第439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由405再改34个真实世界和配准步，329×311独立上下Gram误.162508/.160999、焦.985195/.984107、正流>.129218。全极平片仍同g；439物外环与连续管未付。
+[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上付固定g、全相reach>0.1D₀及同相δE>0、δmat>0；有限幅0.30D₀、有效冻结精化和网格仍欠。[外突环及真材宏判据](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md)用于高经长余量的新参考；64095246只对实物48303880953首次作有限幅全三Gram及真实球足，不移其回转管。[椭圆腰464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由439物释放两对起弯距离再改25步，347×337上下Gram误.153505/.153095、两焦.981520/.981988、支持>.100893。整平分量同g；464物外环和连续管另欠。
 
 ## C exact jet extension
 

@@ -107,3 +107,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - 2026-12-09 12:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48303880953真实新高q短核/完整外突参考已返，384bit整域陷阱与积分比较证明reach≥.4,D<3.729102,E>1.70233005；真h2.22270345,E1.72862993，完整f2/f3到w=1e−6切面未匹配，源与工件SHA入新结果。B接同物全幅，root续真尾线路/幅值，未完成。
 
 - [48303595258的四层真材剪](results/R940-four_exactly_anchored_material_shears_reduce_both_spectral_ends_on_the_continuously_thick_released_torus.md)在六步全厚闭母把独立整谱峰降至.456733，保原双宏。另一[48303740083的两项](results/R940-odd_initial_width_control_and_anisotropic_terminal_radius_repair_give_two_different_contact_outcomes.md)分别0步、516步后独立焦1.030711，不能转用材步的物理证明。
+
+## 2026-12-09 12:48 UTC　464物及不同高E固定参考的真全幅场
+
+[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上付固定g、全相reach>0.1D₀及同相δE>0、δmat>0；有限幅0.30D₀、有效冻结精化和网格仍欠。[外突环及真材宏判据](results/R940-an-outward-annular-lid-can-keep-the-complete-rolling-ball-tube-and-its-half-turn-has-an-explicit-material-witness.md)用于高经长余量的新参考；64095246只对实物48303880953首次作有限幅全三Gram及真实球足，不移其回转管。[椭圆腰464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由439物释放两对起弯距离再改25步，347×337上下Gram误.153505/.153095、两焦.981520/.981988、支持>.100893。整平分量同g；464物外环和连续管另欠。 464物真实原件48300896130/art16284413605。

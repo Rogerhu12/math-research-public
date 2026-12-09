@@ -199,3 +199,5 @@
 - [R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)：新短高q核的完整外突参考全域reach≥.4、D<3.729102、E>1.70233005；实际未匹配两模场全保，仍欠非线性同物宏与g精化。run 48303880953。
 
 - [十标精确材剪与完整相对谱](results/R940-four_exactly_anchored_material_shears_reduce_both_spectral_ends_on_the_continuously_thick_released_torus.md)、[奇支撑与主率定向修正](results/R940-odd_initial_width_control_and_anisotropic_terminal_radius_repair_give_two_different_contact_outcomes.md)：同一六步厚母仍达双宏，独立谱 $[.560879,1.456733]$；另改物形的611时接触未过。
+
+- [Elliptic world 464 with genuinely moving ear-start lines](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md). Independent upper/lower Gram errors 0.153505/0.153095 after 25 further physical steps.
