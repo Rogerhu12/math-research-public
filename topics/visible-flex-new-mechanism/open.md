@@ -18,7 +18,7 @@
 
 ## C exact jet extension
 
-[真实新物与跨时两标](results/R940-a-new-affine-and-local-world-step-after-material-relabeling-moves-the-true-cross-phase-metric-floor-on-the-composed-closed-torus.md)，48234142864/art16251958474。121时1612材，最大绝对log降至.13980634，分布RMS .04549234；严格初径≤9.548093094、同末材料/像幅≥2.900450618/1.152964940。中时123真焦过、15006滚球弦过13464。首末isometry材料23在固定喷表迫任意共同SPD相对误差>.1296784485。唯一48236667424从真源算120个新中时与513个新材，独测完整六喷、两真实宏标的两谐坐标差和实际物理导。整时管与共同g仍欠。
+[同一实体的241时、2125材独验](results/R940-a-second-spatial-lattice-finds-a-new-focal-violation-and-a-larger-common-metric-floor-on-the-actual-241-phase-torus.md)，48236667424/art16254621806。严格初径≤9.5478533321，同末材料/像幅≥2.9004506189/1.1530848211。新材1829在1/6时的采样焦比1.003710越.955工作半径，32相越界。新材1724的首末二进切向证使保存表上任共同SPD的相对误差>.14184412269。两独立谐网同选3/8与1为两真标谐差最远相，五项物理导FD≤4.57e−11。全XYZ与共靶续算48241234598；整时管与1ppm仍欠。
 
 ## D cap　Bour 闭环的全局共同度量
 
