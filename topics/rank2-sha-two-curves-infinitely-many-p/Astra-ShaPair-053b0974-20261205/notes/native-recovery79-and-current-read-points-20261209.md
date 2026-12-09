@@ -21,3 +21,20 @@ Actual publication pull: {"attempt": 1, "actual_pull": true, "origin_main": "3a2
 
 
 Actual publication pull: {"attempt": 2, "actual_pull": true, "origin_main": "e5c39915510544966d496671eee0dc43952835d6", "local_head": "78235339b1603ff96046e5550a1116d5dabd91b2", "observed_utc": "2026-12-09 19:10:07 UTC", "rule_blobs": {"README.md": "b9484a599d60e395cafa7258690df32bca330fc2", "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"}, "rules_unchanged": true}
+
+### R57.252 normal publication pull
+
+```json
+{
+  "attempt": 1,
+  "actual_pull": true,
+  "origin_main": "46185a1076d9d5492ef4020ff9a834a76476ae0c",
+  "local_head": "616d80b373474971a93fd2f0d8c6fd980b247710",
+  "observed_utc": "2026-12-09 19:21:09 UTC",
+  "rule_blobs": {
+    "README.md": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"
+  },
+  "rules_unchanged": true
+}
+```

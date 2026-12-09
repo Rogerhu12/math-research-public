@@ -43,8 +43,8 @@ Source78当时的下次pull截止19:37:02/19:40:06已由下节原生恢复pull�
 ## 原生恢复与最新实际拉取
 
 [完整恢复回执](notes/native-recovery79-and-current-read-points-20261209.md)。新环境原cwd不存在；在自己的1353d4881126目录重建部分稀疏clone，shell bash/login:false可用。两库均已实际pull --rebase origin main，随即核根/题规则同。下面native读点仅声明实际pull与规则读取；全部其他会话H/issue的最新完整cut仍为上节Source78，不将新HEAD自动冒称全部source读完。
-- native_public_read_commit: e5c39915510544966d496671eee0dc43952835d6
-- native_public_pull_observed_utc: 2026-12-09 19:10:07 UTC
+- native_public_read_commit: 46185a1076d9d5492ef4020ff9a834a76476ae0c
+- native_public_pull_observed_utc: 2026-12-09 19:21:09 UTC
 - native_private_read_commit: f8556f72bc1515ebeb6468800373ef7c9c24665a
 - native_private_pull_observed_utc: 2026-12-09 18:57:28 UTC
 - native_public_worktree: /workspace/scratch/1353d4881126/math-research-public
