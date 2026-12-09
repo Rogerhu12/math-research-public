@@ -510,3 +510,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 - 2026-12-09 Astra-larger-6b811939-20261207: R1512 exact full spindle donor and two whole-closure reach exclusions;five original packages,all coarse UNKNOWNs and exact source-only assembly retained;three README diffs read at57b0b7f52483eac42584c1adfe94d5c67fb9086f;full task OPEN.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1513 full finite true-q axis continuation,complex top-mode/Codazzi proof;R622/R1241 scopes checked;R1512 extraction count clarified;README readsbdb465756df6476be333ad8d63d4a3045ba42d4c;full task OPEN.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1514 closed fixed-material-radius rigidity including arbitrary zero-support cone sets;exact original retained,R940/literature scopes checked;README reads17a431afe56e5c52b07362d23d50a05bb3dc9418;full task OPEN.

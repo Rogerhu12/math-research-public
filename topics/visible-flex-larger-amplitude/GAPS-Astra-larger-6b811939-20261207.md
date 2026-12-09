@@ -27,3 +27,5 @@ R1511 proves full Euclidean image noncongruence on the actual opposite-phase com
 R1512 closes two former spatial-extension gaps negatively: the H=.615 mirrored donor cannot meet reach>.2808341, and H=.815,dx=.04 cannot coexist with the prescribed flat collar at reach .382. Arbitrary shoulder g cannot repair these exact inputs. Other placements remain distinct;the full fixed-g closed movie is still missing.
 
 R1513 excludes an exact finite true material-angle XYZ representation that tries to leave a circular rotational collar while keeping a radial metric. This does not exclude infinite true-q spectra,nonradial metrics,or provide any residual floor. Full closed common-g construction remains open.
+
+R1514 rules out closing a nonrigid exact common-g movie while freezing all material squared radii about possibly moving centers,even across arbitrary zero-support sets. A successful construction must leave that subclass;there is no claimed minimum radius-profile change or approximate-metric lower bound.

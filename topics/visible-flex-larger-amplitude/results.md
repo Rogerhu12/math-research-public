@@ -137,3 +137,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1513 — finite true-q spectrum preserves the original rotation action
 
 [Complete proof](results/R1513-finite-true-angular-spectrum-axis-continuation.md). A C² immersion of ds²+r²dq² with locally uniform finite Cartesian true-q bandwidth that is equivariant on an open ring remains equivariant throughout its connected positive-radius annulus. Complex highest-mode zero-extension and finite-dimensional weak-Codazzi uniqueness handle both r' cases,without radial analyticity or a finite flatness order. Exact inverse-arclength charts with infinite spectrum and all approximate-metric questions remain outside scope. The distinct R622/R1241 statements were read and are explicitly related. Full task open.
+
+## R1514 — fixed material distance profile gives closed-family rigidity
+
+[Complete proof](results/R1514-fixed-material-radius-profile-rigidity-including-zero-support.md). For a connected closed C² common-g family continuous in spatial C1,one fixed labelwise squared radius about moving centers forces a continuous ambient SO3 motion. The signed support is constant at each label;finite escape of its intrinsic gradient flow propagates frame rigidity through arbitrary open zero-support cone regions. Centers are automatically unique/continuous. No K sign,convexity,starshape or time derivative is assumed. Changing material radius functions and approximate metrics remain open. R940 and primary literature hypotheses are explicitly distinguished;no priority claim.
