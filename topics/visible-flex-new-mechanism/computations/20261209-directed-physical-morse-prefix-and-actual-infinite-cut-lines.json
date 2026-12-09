@@ -1,0 +1,22 @@
+{
+  "precision_bits": 2048,
+  "hypergeometric_terms": 220,
+  "entry_germ_degree": 160,
+  "original_germ_degree": 96,
+  "wide_germ_degree": 24,
+  "join_taylor_order": 28,
+  "initial_join_panels": 512,
+  "maximum_subdivision_depth": 22,
+  "exact_cell_integers": {
+    "3": "8104",
+    "4": "8886111",
+    "5": "72004899338",
+    "6": "4311231547115196",
+    "7": "1907346572495099690526"
+  },
+  "positive_cut_radius": "0.9978126519505377",
+  "initial_bridge_length": "1/1000000",
+  "infinite_tail_proof_commit": "4bbc07b0eab46855711775462703bc07ba5a1c4e",
+  "infinite_tail_config": "20261209-explicit-low-mode-infinite-morse-tail-and-directed-constants.json",
+  "scope": "Enclose the original exact falling germ, physical C-infinity joins and exact Morse cells up to the rigorous cell-seven infinite cone. No numerical Magnus convergence is used as a rigorous error bound."
+}
