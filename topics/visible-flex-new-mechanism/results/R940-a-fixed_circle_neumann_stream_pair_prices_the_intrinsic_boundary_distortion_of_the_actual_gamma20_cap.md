@@ -1,0 +1,12 @@
+# Fixed-circle Neumann streams on the actual Gamma20 cap
+
+Consider the full closed sphere of the [Gamma20 construction](R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md), with the angular label on the joining circle held fixed up to a rotation and reflection. A radial disk with this boundary label has a conformal map onto the unit disk with boundary data $f=(\cos u,\sin u)$. If an arbitrary interior registration brought the physical metric within relative error $\epsilon<1$ of that metric, the harmonic extension energy on the true physical disk would obey $E\le\pi/\sqrt{1-\epsilon^2}$. The [complete disk criterion](R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md) and [physical Dirichlet dual](R940-a-physical-Dirichlet-flux-gap-can-validate-one-signed-complete-disk-shape-step.md) give these general estimates.
+
+Here the trial pair $V$ is defined by a single binary coefficient table on the original complete $326\times256$ material mesh. The test streams interpolate bilinearly in physical meridian and angle. Each extends linearly in radius to its common zero at the planar pole. Three-point spatial Gaussian assembly of the two Neumann equations chooses the table. The later lower bound uses only the defining coefficient values and independently directed physical integrals.
+
+Write $a=V_u,b=V_s$, $e=|F_u|^2$, $\alpha=(F_u\cdot F_s)/e$ and $\gamma=|F_u\times F_s|/e$. For orientation $(u,s)$ and $J(x,y)=(-y,x)$ the energy density in excess of oriented area is exactly $|b-\alpha a-\gamma Ja|^2/(2\gamma)$. Thus the dual lower value is
+$$
+\oint f\cdot dV-\frac12\oint(V_1dV_2-V_2dV_1)
+-\int\frac{|b-\alpha a-\gamma Ja|^2}{2\gamma}\,du\,ds .
+$$
+The first two terms involve only the saved rim polygon and exact trigonometric coefficients. The integral on the flat centre sector is $\tfrac14\int|W'-JW|^2du$, where $W$ is the boundary polygon of that sector. The rest of the disk uses the actual Hermite–Fourier surface derivatives and the bilinear stream derivatives on each subrectangle. A broad terminal enclosure still contributes its entire upper bound. The four parts add the exterior boundary and the centre exactly once. Any positive resulting lower bound on relative error is specific to this physical cap with these boundary labels. Physical changes to its interior are being solved separately.
