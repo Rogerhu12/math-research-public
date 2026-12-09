@@ -213,3 +213,5 @@
 - [有厚度余的70个世界步与六正材剪](results/R940-seventy_physical_steps_and_a_positive_common_tensor_on_the_thick_six_shear_torus_have_a_larger_independent_spectral_peak.md)、[精确保两周期的特殊共形接触变化](results/R940-a_special_conformal_world_change_exactly_preserves_the_periods_and_reduces_both_signed_contact_extrema_on_the_returned_torus.md)，前者独立上谱继续偏大，后者全有限球过线而中期焦仍超限。
 
 - [两个初形真平行面及全部小仿射/同调配准的有向门](results/R940-the_initial_parallel_interval_excludes_every_marking_and_every_reach_safe_small_affine_correction_by_over_18811_ppm.md)，整类共同g误差严格超过18811ppm；六步、70步的几何双宏结果仍成立。
+
+- [Open-chart ordinary and opposite rolling balls from the actual two-jet and the interior first-contact reduction](./results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md). Equal triangle integrals give a continuous near-pair certificate up to an open cap boundary.

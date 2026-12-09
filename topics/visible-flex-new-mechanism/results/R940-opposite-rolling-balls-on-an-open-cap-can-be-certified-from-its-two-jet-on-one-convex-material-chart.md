@@ -1,0 +1,33 @@
+# Rolling an open cap on both sides in one material chart
+
+Let $F:U\longrightarrow\mathbb R^3$ be a regular $C^2$ immersion on a convex planar material chart, including a one-sided chart at a boundary. Choose its unit normal $N$ continuously on the chart. The following finite tests certify every distinct pair whose material segment stays in the prescribed cell. They require no extension across the boundary. A common regular $C^2$ coordinate suffices across a patch seam.
+
+For endpoints $p,q$, write $v=q-p$, $x_t=p+tv$, $E_t=DF(x_t)$, $B_t=DN(x_t)$, and $d=F(q)-F(p)=\bar E v$, where the bar denotes the average for $0\le t\le1$. Also $N(q)-N(p)=\bar B v$. Since $N(x_t)\cdot E_tv=0$, the fundamental theorem on the segment gives
+$$
+ d\cdot N(p)=-\int_{0<s<t<1}(B_sv)\cdot(E_tv)\,ds\,dt,\quad
+ d\cdot N(q)=\int_{0<s<t<1}(B_tv)\cdot(E_sv)\,ds\,dt .
+$$
+The two triangles have equal area. The sum of the two normal terms is the integral of the antisymmetrized integrand $(E_sv)\cdot B_tv-(E_tv)\cdot B_sv$ on the same triangle.
+
+Let $S(A)=(A+A^T)/2$. A sufficient interval test for the two ordinary signs at both feet is
+$$
+ \bar E^T\bar E\ \pm r S(E_t^TB_s)\succeq0
+$$
+for all $s,t$, including their exchange. For the two opposite open radius-$r$ balls it is sufficient to have
+$$
+ \bar E^T\bar E-r^2\bar B^T\bar B
+ \ \pm r S(E_s^TB_t-E_t^TB_s)\succeq0 .
+$$
+Indeed integration against $2\,ds\,dt$ on the triangle, with $v$ on both sides of the matrices, gives the ordinary inequalities $|d|^2\ge2r|d\cdot N(p)|,2r|d\cdot N(q)|$. The second test gives $|d|^2-r^2|N(p)-N(q)|^2\ge2r|d\cdot(N(p)+N(q))|$. Expanding both squared distances of the opposite centers gives the claimed separation by $2r$.
+
+Every interior or one-sided regular point with $r\|S_F\|_{op}<1$ has an open material neighborhood on which both interval tests succeed. At a point the ordinary limiting matrices are $G\pm r\,II$ up to the normal sign. The opposite limiting matrix is $G-r^2 III$ and the antisymmetric difference vanishes. These matrices are positive definite by the strict focal bound. All entries are continuous. One may therefore enclose $E$ and $B$ independently over a small rectangular hull and even allow their occurrences to vary separately. This works with a fixed invertible material basis chosen separately for each tested box. The normal derivative is obtained from the first and second derivatives only, by $DN=-DF\,G^{-1}II$ with the corresponding orientation convention. The flat regular pole uses ordinary Cartesian disk coordinates.
+
+## Interior first-contact reduction
+
+Let the entire compact material disk be an embedded $C^2$ cap with a continuous normal and strict focal margin throughout for $r$. The same argument proves a uniform neighborhood of the diagonal free of ordinary or opposite-ball violations for every radius $0<t\le r$. Use finitely many convex material neighborhoods and the limiting matrices uniformly in $t$; the least limiting focal eigenvalue over the compact product is positive. Compactness and embedding bound $|F(q)-F(p)|$ below away from the diagonal. Hence a first contact which would lead to any violation occurs at positive $t$ and at distinct feet. Pairs already touching at the final radius satisfy the closed inequalities.
+
+In an interior first ordinary contact, the radius-$t$ center at $p$ is at distance $t$ from $F(q)$. The squared distance to the center is stationary in both variables. Its derivative in $p$ has the invertible tangential factor $I\pm t S_F$, so the joining vector is normal at $p$. The derivative in $q$ makes it normal at $q$. It follows that $d$ is normal to both tangent spaces. At an opposite-ball contact the two centers are $2t$ apart. Both tangential derivatives have invertible focal factors. The center difference is nonzero and normal to both planes, hence $N(p)$ and $N(q)$ are parallel and $d$ is also normal to both planes. The possibility $d=0$ has already been excluded by embedding. For a first contact at a boundary foot, these two full-plane stationarity conditions need not hold. Such pairs must receive their own boundary or direct distance test.
+
+Consequently, after proving embedding, a cap can be certified by the direct ordinary and opposite-ball inequalities for all pairs with at least one boundary foot and all distinct interior chords normal to both tangent spaces. For a specified pair the tests at $r$ imply all earlier radii. Ordinary clearance is affine after the constant $|d|^2$ term, and the smaller of the opposite clearances is $|d|^2-2t|d\cdot(N(p)+N(q))|-t^2|N(p)-N(q)|^2$. A stationary pair touching sooner and then failing therefore cannot escape detection. The assertion concerns this cap, its boundary and the selected orientation. Mixed feet with a different attached surface require their own check.
+
+The canonical soft cap in the [physical return](./R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md) has the required strict focal bound on every material cell. Its two-jet proof, the already separated cross-reflection contacts, and this algebraic reduction are distinct from a completed same-side rolling or embedding certificate. The fixed-radius negative shoulder remains separate.
