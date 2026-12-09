@@ -1,0 +1,65 @@
+{
+  "schema": "q151-H080-original-sync-W-from-actual-588-input-library-v1",
+  "entry": [
+    "scripts/materialize_verified_H080_original_sync_bases_from_the_588_array_archive_4f20805d.py",
+    "97132e20661b628cc980a9c6a384a1e0bb9cbb9b3e35e8553a62ebee52013daf"
+  ],
+  "extractor": [
+    "scripts/extract_H080_original_sync639_and_627_bases_from_the_verified_657_matrix_4f20805d.py",
+    "69b31b4b9eba6326f5e0193f5534ec8574ef2f001a8a3c37c0938d05c0187295"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "actual": [
+    "results/runs/48399218635/extension-1-extract-H080-original-sync639-W-from-saved657/output/H080_original_sync639_and_627_W_extracted_from_saved657.json",
+    "183749a63be8604cca4eb8d6db5a38d65413fe856f28a394f12665a8a82ac20a"
+  ],
+  "run": [
+    "results/runs/48399218635/extension-1-extract-H080-original-sync639-W-from-saved657/run.json",
+    "f50a958e8b85e1fd69214135a0d60ab0cedd9ace32fefad89931eba7af093b91"
+  ],
+  "raw": {
+    "W627": "4eb4cd32522887bd4a5684952e7cfb1e1e449e51f973994c28a4f2eb3deaafa0",
+    "W639": "d819611c1ab6b061a7f09b67a88fba1c0e79fcb64ad64385374581db78716bca"
+  },
+  "publication": {
+    "source_commit": "28eaa24c7d4a807463102e0ea3ea332a0de83a17",
+    "actual": {
+      "path": "results/runs/48399218635/extension-1-extract-H080-original-sync639-W-from-saved657/output/H080_original_sync639_and_627_W_extracted_from_saved657.json",
+      "bytes": 6990,
+      "sha256": "183749a63be8604cca4eb8d6db5a38d65413fe856f28a394f12665a8a82ac20a",
+      "git_blob": "667f8bbb723ac01f98ad29af60c9a028ecd83905"
+    },
+    "run": {
+      "path": "results/runs/48399218635/extension-1-extract-H080-original-sync639-W-from-saved657/run.json",
+      "bytes": 3367,
+      "sha256": "f50a958e8b85e1fd69214135a0d60ab0cedd9ace32fefad89931eba7af093b91",
+      "git_blob": "478f3ee48683169c6c976b7e10a9c7358a33306d"
+    }
+  },
+  "original_execution": {
+    "run_id": 48399218635,
+    "job_id": 148644062283,
+    "attempt": 1,
+    "case": "extract-H080-original-sync639-W-from-saved657",
+    "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0"
+  },
+  "archive": {
+    "run_id": 48399218635,
+    "job_id": 148644062283,
+    "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+    "archive_id": 16333399326,
+    "archive_name": "q151-extension-48399218635-1-extract-H080-original-sync639-W-from-saved657",
+    "archive_bytes": 9326480,
+    "archive_sha256": "24437002e154ae025bb5d949b4b4ac46820c261abf1dcaac1331090e725585cd"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  },
+  "scope": "Input library only. Copy the verified actual 588 containers and original raw W627/W639 arrays into a future caller's output. No physical hook is installed; original A/H0 and native capture remain separate required inputs. No accepted field, material tile, pending direction or scientific threshold is changed."
+}

@@ -2,6 +2,8 @@
 
 ## 当前已核增量
 
+590已核589 H2的13步，r=.0002085956022992736仍未驻；i13两候选432/2218直接接续。H6四profile的A均不匹配旧raw，均未调用H0；H8原627自然A/H0重建不等旧raw，在639前停止，原门不变。REPORT同步三个当前实场。[590来源](../batch590_actual_H020_continuation_reference_diagnostics_and_report_fields_4f20805d.json)。
+
 H4固定返105°已由582纯读确认57步，H4软指仍七步但当前是i7短试1824块；H8固定同步返310°已实读12步，三场均未驻。H6的588独立pure已核84/84完整，与574输入及33终块全同、554的12项grid全同，旧33块仍0匹配；0新场、0当前积分，原尺度及共同中面门继续开放。[588输入读回](https://github.com/Rogerhu12/math-research-public/blob/49258dae403bbc28fb3ac3aac70b2861c4366d55/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48399218635/extension-1-read-H060-plain-M28-ordered-reference-after-584/output/actual_H060_plain_M28_natural_reference_and_inputs.json)。580已原样收回577两邻点数组诊断JSON；585沿实际父场与原部分工作继续，尚无新接受场回读。其余原七项及两邻点门不变。[57步及短试来源](https://github.com/Rogerhu12/math-research-public/blob/3ac32b98b715bfd5bdd70ee71a561fdf213d84c5/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch586_H040_actual_57_steps_and_preserved_1114_tile_trial_4f20805d.json) · [12步三签记录](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)。以下标为历史的记录保留当时含义，不作当前运行状态。
 
 会话 Mech-q151-4f20805d-20261202。原2e−5驻定、相邻2%门槛不变。[完整固定原件](https://github.com/Rogerhu12/math-research-public/blob/a4460e23d04dd6bca90cb9c297e4860c256e104f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md)（33536 B，SHA256 `9d51345121e65250c079cdddd01ae980191a126aae44811f74f23dd61f5e8f1d`）保存截至532全部分项、原数值和历史；[工程报告](../../REPORT.md)、[当前运行](../../HANDOFF.md)、[复现](../../REPRODUCE.md)。
@@ -10,7 +12,7 @@ H4固定返105°已由582纯读确认57步，H4软指仍七步但当前是i7短�
 
 | 工况 | 当前有效记录 | 未通过的原门 |
 |---|---|---|
-| H020软/自由295° | 570实读12步，r=.00020966231368585927；i12两候选1896/2218，原worker续 | 驻定、独立源及共同中面空间11.99% |
+| H020软/自由295° | 589实读13步，r=.0002085956022992736；i13两候选432/2218，590沿原worker续 | 驻定、独立源及共同中面空间11.99% |
 | H040固定/同步返105° | 582实读57步，旧50前缀同；r8=.0032688817411991736、r4=.0032720593736312144；i57 α1为1114/2218 | 驻定、源及外/内空间44.0873%/45.9637%；原i≥51条件扩张已用于真实方向，原i57方向与1114块保留 |
 | H040软/自由270° | 577实读七步，旧六前缀同；r=.23648004337323303；当前i7短试1824/2218；1082块是更早另一试点的游标 | 驻定、源及旧外/内空间17.75%/17.48%；2453仍待相邻核对 |
 | H060固定/自由80° | 551纯读核全4436块与78/78原输入；原4197三源已驻，F51新增24方向余力.07721800997229379；553在原A身份处停止，0新场；554原上下文A仍同8b2a69cc…，未到H0；558完整观测六姿态最大1.33193e−15；可比列差很小但1152原高列未恢复，561完整4221续算被平台取消且无上传；574已完成84/84自然批、final raw0067751b…；577独立pure核全66块，588再核原有序构造84/84完整，全部574 numeric_inputs及33终块、554全12项grid均真同，旧33块仍0匹配；0新场/0当前积分；新矩阵可作搜索种子，原尺度预算仍未认证 | 历史4185→4197中面2.0489539%；须松弛4221，再核4197→4221共同中面及原源/面门 |

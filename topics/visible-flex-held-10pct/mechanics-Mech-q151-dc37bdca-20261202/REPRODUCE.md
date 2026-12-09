@@ -145,3 +145,9 @@ H6普通输入入口仅20分钟阶段，按原M24先、M28后的构造创建空g
 H8检查先按原顺序建立627自然输入并核A/H0，再执行原12列扩展与2个自然作用检查。空allowed_frames只省W扩展，已提取的原W另行绑定。新NPZ记本轮身份，raw不符即不作物理续算输入；20分钟预算不算收敛条件。H6的四个请求profile各300秒，计入constructor及可能的H0计算；A命中而H0超时会保存实际诊断继续下一profile。仅两矩阵均命中才提前停；实际运行配置以child记录为准，不能从profile名字推断历史CPU。
 
 H4备份登记只连接原消费者；H020 donor只贡献原38积分权重。三个压力ZIP物化器已原生往返核对，可供后续续算使用。本轮不更改正在运行的588握持作业，不导出大数组到仓库，继续按原2e−5和相邻2%验收。
+
+### 590：接续已核13步及432块
+
+batch590只启动H020软/自由295°的十三步续算job。参数8915 B/0d05a577…仅替换旧plan的received和parent_reader_request，仍用原0aed8add入口、1931允许坐标、270分钟、4环块、零kernel缓存；原i13方向和配对块恢复后接算。pure模板未来run/job/archive保持null，必须真实回读绑定。
+
+H4实际589备份绑定及H8原W物化库同时登记，后者未绑定物理job。589 H6四profile未到H0，H8在627 raw差异停止；负结果及固定来源见[590](notes/batch590_actual_H020_continuation_reference_diagnostics_and_report_fields_4f20805d.json)。16旧发布merge由Step6原分支验三签还原，只增加一表及摘要；科学消费者和index不动。REPORT只同步当前场，不修改已接受数值或原门。

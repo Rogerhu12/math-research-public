@@ -1,0 +1,50 @@
+{
+  "schema": "q151-H040-preserved-original-input-binding-v1",
+  "preserved_input": {
+    "archive": {
+      "run_id": 48409837361,
+      "job_id": 148682203050,
+      "source_commit": "c812b8e15d01c03307884bf84ae535f2b427874d",
+      "archive_id": 16335794093,
+      "archive_name": "q151-extension-48409837361-1-preserve-H040-return105-fine-pad-weights-and-penalty-field",
+      "archive_bytes": 10697965,
+      "archive_sha256": "b95a7ccec8148cb4b0157120b81f26f952cdda3f3d8af18d5330dd3b16c0c1e4"
+    },
+    "receipt": {
+      "member": "preserved_registered_original_archive_byte_chunks.json",
+      "bytes": 5557,
+      "sha256": "5c275d94887cd9c045da2330491c77696ac396491099f49c2966d5558c6d0934"
+    }
+  },
+  "registered_originals": [
+    "parameters/preserve_H040_return105_fine_pad_parent_exact_quadrature_weights_and_penalty256_field_4f20805d.json",
+    "b03b14e3b9339b1306cb1ba956765fd09b5db9f09a0cd3551bd7f32980fde5e6"
+  ],
+  "receipt_fixed_commit": "fb03c541afa1dc3f0282153d538a3b9ff8591887",
+  "receipt_path": "results/runs/48409837361/extension-1-preserve-H040-return105-fine-pad-weights-and-penalty-field/output/preserved_registered_original_archive_byte_chunks.json",
+  "receipt_git_blob": "51613a7c59d936d3d7fd9c432aee6e01f9d9a74d",
+  "observed_expires_at": "2026-12-14T21:30:55Z",
+  "archives": [
+    {
+      "archive_id": 15912824799,
+      "bytes": 63749,
+      "sha256": "96389e3fb2dc5ceb9885e35aebe40c826df206f3c6f22b62adb7b551eb4a6b93",
+      "chunk_count": 1,
+      "all_bytes_verified": true
+    },
+    {
+      "archive_id": 15920243646,
+      "bytes": 5313568,
+      "sha256": "d3c6e48b84512737f09e912abf27133c2136ac4918e67fb4bd27e6e025c07ced",
+      "chunk_count": 2,
+      "all_bytes_verified": true
+    },
+    {
+      "archive_id": 15923469630,
+      "bytes": 5313180,
+      "sha256": "651b632308ea4ae8d991909c1be14ebec8d647992b8372f99e3e336131c25827",
+      "chunk_count": 2,
+      "all_bytes_verified": true
+    }
+  ]
+}

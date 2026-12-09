@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-thirteen-steps-and-432-paired-material-tiles",
+  "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_continue_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "0d05a577c6c42aaa684b87953219158608a1d839538576a5c3bb72aff2df022d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

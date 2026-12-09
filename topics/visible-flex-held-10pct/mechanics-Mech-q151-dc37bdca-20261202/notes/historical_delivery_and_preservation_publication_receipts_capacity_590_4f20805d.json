@@ -1,0 +1,81 @@
+{
+  "schema": "q151-historical-publication-receipt-capacity-review-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "c812b8e15d01c03307884bf84ae535f2b427874d",
+  "scope": "Only immutable administrative publication merge receipts. No scientific result, current field, source array, accepted step, input archive, run manifest, rule receipt, REPORT or figure is modified.",
+  "registry": [
+    "results/source_receipts/archived_historical_delivery_and_preservation_merge_receipts_590_4f20805d.json",
+    8751,
+    "31e5f8af88ec1fa98414bc7ccf379375331606a1fdb2ffca4c8672c405bd16ec",
+    "70b75e8c13a82a3cd1b8aa7ed2b7a43f04ca4588"
+  ],
+  "original_count": 16,
+  "original_receipts_bytes": 351824,
+  "original_schema": "q151-owned-manifest-publication-v1",
+  "original_facts": {
+    "publication": "with_deferred_items",
+    "deferred_receipts": 84,
+    "added_keys": 0,
+    "identical_keys": 2,
+    "retained_different_keys": 0,
+    "original_manifest_equals_result_manifest": true,
+    "identical_after_removing": [
+      "parent_main",
+      "original_manifest_sha256",
+      "result_manifest_sha256"
+    ]
+  },
+  "prior_42_registry": {
+    "path": "results/source_receipts/archived_historical_publication_merge_receipts_through_R42_4f20805d.json",
+    "bytes": 24424,
+    "sha256": "02b6c3315a3809808e4e80e5d4d196c5902dd3d8f2b3e4c23345d0f7b90ef1dc",
+    "excluded_all": true,
+    "modified": false
+  },
+  "administrative_note_locations_modified": false,
+  "original_helper": {
+    "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "ref": "c812b8e15d01c03307884bf84ae535f2b427874d",
+    "bytes": 97927,
+    "sha256": "27a7be73d6ed7715e2e6d3edc466765225e424b8d6fc8aa8635d2c2b9c131b06",
+    "git_blob": "638e05806c23d1d3374b739553ca1ab23e681898"
+  },
+  "revised_helper": {
+    "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+    "bytes": 98299,
+    "sha256": "bb1d7f4fe0a818245e9ca1697ea55e85db0cf7dbe969d3b9f43e77fb59433b1c",
+    "git_blob": "904c20f802b45069b60839532b8a040655851e96"
+  },
+  "helper_change": {
+    "added_catalog_rows": 1,
+    "added_fixed_filename_digest": 1,
+    "additions_utf8_bytes": 372,
+    "reverse_delete_yields_original_bytes": true,
+    "pointer_verification_unchanged": true,
+    "full_git_path_restore_unchanged": true,
+    "early_returns_unchanged": true,
+    "workflow_unchanged": true,
+    "scientific_consumers_unchanged": true
+  },
+  "restoration_semantics": "The original closed_source_statistics publication_merge_receipt branch recognizes only the new signed table rows, verifies the locator bytes/SHA256/Git blob, restores from the fixed source commit using the full B-prefixed original path into the worktree, then verifies the original bytes/SHA256/Git blob. It does not alter the index.",
+  "validation": {
+    "whole_utf8_read_each_original": true,
+    "metadata_and_computed_git_blobs_match": true,
+    "computed_sha256_per_original": true,
+    "duplicate_paths": false,
+    "prior_42_overlap": false,
+    "all_originals_less_than_100000_bytes": true,
+    "all_new_files_less_than_100000_bytes": true,
+    "python_runtime_executed": false
+  },
+  "capacity": {
+    "old_receipts_plus_helper_bytes": 449751,
+    "new_receipts_registry_helper_bytes": 117607,
+    "decrease_before_this_note_bytes": 332144,
+    "final_decrease_excludes_future_batch_docs": true
+  },
+  "large_json_whitespace_change": {
+    "performed": false,
+    "reason": "Native environment went offline before the explicitly requested local parse/statistics could run; no large text was read through the connector."
+  }
+}

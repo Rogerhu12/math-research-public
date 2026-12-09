@@ -1,41 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 589,
+  "batch": 590,
   "jobs": [
     {
-      "name": "preserve-H040-return105-fine-pad-weights-and-penalty-field",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "name": "H020-soft-free295-thirteen-steps-and-432-paired-material-tiles",
+      "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H040_return105_fine_pad_parent_exact_quadrature_weights_and_penalty256_field_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_continue_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
         "--plan-sha256",
-        "b03b14e3b9339b1306cb1ba956765fd09b5db9f09a0cd3551bd7f32980fde5e6",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H020-free295-after-the-573-twelve-step-total-secant-continuation",
-      "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H020_free295_after_the_573_twelve_step_total_secant_continuation_4f20805d.json",
-        "--plan-sha256",
-        "74def6a21e37570c61cf4c2a47e911b6eeba7879e00a7f8278ca69228be0af89",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/rebuild_H080_original_sync627_and_639_natural_reference_inputs_4f20805d.json",
-        "--plan-sha256",
-        "d801a59ea1a201d99cff132db94ca259c9093be675b598459c30884cacf3926b",
+        "0d05a577c6c42aaa684b87953219158608a1d839538576a5c3bb72aff2df022d",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -43,25 +17,11 @@
         "--out",
         "{out}",
         "--minutes",
-        "20"
-      ],
-      "name": "rebuild-H080-original-sync627-and-639-natural-inputs",
-      "script": "rebuild_H080_original_sync627_and_639_natural_reference_inputs_4f20805d.py"
-    },
-    {
-      "name": "H060-original-M28-four-bounded-numeric-input-profiles",
-      "script": "diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/diagnose_H060_original_M28_A_and_H0_in_four_numeric_dispatch_profiles_4f20805d.json",
-        "--plan-sha256",
-        "5af1f5bd697064ecaa4ae2c51e8a479798030e5821dc9f22ef10a324222c67e4",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

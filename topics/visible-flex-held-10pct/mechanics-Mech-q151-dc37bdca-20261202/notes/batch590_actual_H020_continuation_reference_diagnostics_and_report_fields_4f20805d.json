@@ -1,0 +1,283 @@
+{
+  "schema": "q151-actual-fields-reference-diagnostics-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 590,
+  "parent_implementation_commit": "c812b8e15d01c03307884bf84ae535f2b427874d",
+  "scope": "Continue the preserved H020 material transaction. Report actual completed diagnostics, preserve original inputs, and synchronize only this session's three current-field rows. Original stationarity 2e-5 and adjacent 2% gates remain; no new acceptance gate.",
+  "H020": {
+    "source_commit": "6ed7c6f11553f00f0b9cf0251690463cc41f5cab",
+    "path": "results/runs/48409837361/extension-1-read-H020-free295-after-the-573-twelve-step-total-secant-continuation/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    "bytes": 77420,
+    "sha256": "24a024f5bd8ecf2e40a8e3927c7eb46ad4d0580085c50a68d63ec994731aff82",
+    "git_blob": "8d1dd79bab5a03c626736c327b43ab511ac58c40",
+    "reader_run": 48409837361,
+    "reader_job": 148682203005,
+    "accepted_steps": 13,
+    "stationary": false,
+    "field_json_path": "current_field.actual",
+    "actual": {
+      "source_rule": "g5t4096",
+      "projected_inf": 0.0002085956022992736,
+      "x_sha256": "5984f78449c7d660c602b1770f91ecacfa1ae631c1af8e20f06b6e6508cee24f",
+      "d_sha256": "84c39f446287a3c4fcbdd16a06b202315c42fce8e85ac3dc8542115ed6131407",
+      "membrane_J": 0.00009288163373382416,
+      "bending_J": 0.0036525992182309965,
+      "shell_J": 0.0037454808519648206,
+      "contact_J": 0.0000014736540495106313,
+      "finger_J": 0.00009058357756314526,
+      "total_potential_J": 0.0038375380835774767,
+      "finger_N": [
+        0.3010243489107749,
+        0.30102434870122
+      ],
+      "upper_drive_torque_Nm": -0.007864165163156732,
+      "amplitude_ratio": 1.2727537923383774,
+      "constraint_residual": 3.469446951953614e-16
+    },
+    "retained_transaction": {
+      "iteration": 13,
+      "alphas": [
+        1,
+        0.5
+      ],
+      "completed_tiles": 432,
+      "total_tiles": 2218,
+      "remaining_tiles": 1786,
+      "acceptance_decision_available": false
+    },
+    "physical_source": {
+      "run": 48348392794,
+      "job": 148461897080,
+      "source": "ca0ebbf1955d69571cdf1e33a46e786db63d6f5a",
+      "artifact_id": 16335462481,
+      "bytes": 3660301,
+      "sha256": "f80d110e5f6d4205f1abdfcd375210ec13cbdc23e354c68ee2250780b63a421b"
+    },
+    "plan_only_changed_fields": [
+      "received",
+      "parent_reader_request"
+    ],
+    "allowed_dimension": 1931,
+    "shell_dimension": 1929,
+    "independent_fingers": 2,
+    "unchanged": "Original worker 0aed8add and pure reader dc424cd9; current x/d and pending i13 direction; 270 minutes, tile-rings 4, kernel cache 0. Original paired-work acceptance and projected residual. No accepted point or completed tile is recomputed.",
+    "new_physical_run": null,
+    "new_physical_result": null
+  },
+  "H060_profiles": {
+    "source_commit": "538d69c775c1b95068f2911047968fe853302e78",
+    "path": "results/runs/48409837361/extension-1-H060-original-M28-four-bounded-numeric-input-profiles/output/H060_M28_four_numeric_input_profiles.json",
+    "bytes": 4405,
+    "sha256": "b31154007a701e8bb42306e1b31b889982032016d294d41d99ba2eb94a8411a7",
+    "git_blob": "6550d7d60dd701c96a4fd10363ea55015d769bd9",
+    "run": 48409837361,
+    "job": 148682202945,
+    "expected_A_raw": "d071877045664d7197ae115be3936cb402fb1a18504281f9609f854223568376",
+    "actual_A_raw": {
+      "haswell": "7e1c6e13805264701d9fdaaa5b2fab5fef2c80631b637001ff9d4ad7c5f617e4",
+      "sandybridge": "2485ac6d136f0d4b980ea4a24bd948d38e8db7b63f9655051107b8b80b39e959",
+      "nehalem": "21ef9f466a238253c352e270852513f6d35d2e5c4fc6aa430412bbf0e9f9c031",
+      "haswell_numpy_avx2_fma3_disabled": "2732e4db64f08fca604e411d6d577de3709293d10ec91a46eff23d753d63d507"
+    },
+    "diagnostic_complete": true,
+    "all_return_codes": 1,
+    "timeouts": 0,
+    "any_H0_reconstruction_called": false,
+    "original_matrices_recovered": false,
+    "original_W_recovered": false,
+    "new_current_field_integrations": 0,
+    "new_equilibria": 0,
+    "interpretation": "All four requested profiles failed old A raw identity before H0. This does not identify the historical CPU or establish the cause of the difference. The original residual-scale gate remains open."
+  },
+  "H080_natural": {
+    "source_commit": "6ed7c6f11553f00f0b9cf0251690463cc41f5cab",
+    "path": "results/runs/48409837361/extension-1-rebuild-H080-original-sync627-and-639-natural-inputs/output/H080_original_sync627_and_639_natural_input_recovery.json",
+    "bytes": 28303,
+    "sha256": "4f4be49407d2e1a5a437dadefa16306068b9dceb71bc48347b1887bc9ced5902",
+    "git_blob": "aa657e5018614e4c34007c3c20e633892812be41",
+    "stop": {
+      "path": "results/runs/48409837361/extension-1-rebuild-H080-original-sync627-and-639-natural-inputs/output/H080_original_natural_input_recovery_stop.json",
+      "bytes": 1169,
+      "sha256": "44821a57fb9a75bcc00a1f8c6dd3f80eaf72d57e8aace75836b3319dd69433a0"
+    },
+    "run": 48409837361,
+    "job": 148682203132,
+    "step7_conclusion": "failure",
+    "steps10_11_12": "success",
+    "A627_expected_raw": "fd01f19d2163c35d61d76691220195548afbc50170c79499c8551093d87b3699",
+    "A627_actual_raw": "a8aa43a3f9e9517e980f6cddab8bc33ff2505b22267b4f2b9bcfea2ce546cbb3",
+    "H627_expected_raw": "4c31afbf1d7b853ad86e2bfda3293cc616b767196c1a6d624d20fead709f7e07",
+    "H627_actual_raw": "bb6e21d0a2ca080a48d65530bea0bbf6763f0dc9da7cdfe10e0d1c908f448f56",
+    "recovered": {},
+    "stage639_executed": false,
+    "complete_original_84_input_identity_verified": false,
+    "five_grid_hashes_match_original_639_receipt": true,
+    "six_frozen_implementations_match": true,
+    "historical_and_actual_versions": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    },
+    "artifact": {
+      "id": 16339366853,
+      "bytes": 2979802,
+      "sha256": "f75f3d7672c46d108cc3637c8b88dd2dc8cae9e661872cb85180b3ca59e20fd1",
+      "expires_utc": "2026-12-14T21:48:54Z"
+    },
+    "accepted_fields_evaluated": 0,
+    "new_equilibria": 0,
+    "interpretation": "The actual 627 reconstruction failed historical raw identity, before 639; neither a missing-input nor a timeout stop. Newly saved matrices are not relabeled historical arrays."
+  },
+  "H040_preservation": {
+    "source_commit": "fb03c541afa1dc3f0282153d538a3b9ff8591887",
+    "path": "results/runs/48409837361/extension-1-preserve-H040-return105-fine-pad-weights-and-penalty-field/output/preserved_registered_original_archive_byte_chunks.json",
+    "bytes": 5557,
+    "sha256": "5c275d94887cd9c045da2330491c77696ac396491099f49c2966d5558c6d0934",
+    "run": 48409837361,
+    "job": 148682203050,
+    "original_archive_ids": [
+      15912824799,
+      15920243646,
+      15923469630
+    ],
+    "all_original_ZIP_bytes_verified": true,
+    "backup": {
+      "id": 16335794093,
+      "bytes": 10697965,
+      "sha256": "b95a7ccec8148cb4b0157120b81f26f952cdda3f3d8af18d5330dd3b16c0c1e4",
+      "expires_utc": "2026-12-14T21:30:55Z"
+    },
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "H020_donor_scope": "Only the 38 weights used by the original H040 consumer; not a H040 field."
+  },
+  "H080_W_library": {
+    "review_commit": "66e119087d4b5e641b96a75f90cd479d37a6d548",
+    "source_commit": "28eaa24c7d4a807463102e0ea3ea332a0de83a17",
+    "actual_report": [
+      "results/runs/48399218635/extension-1-extract-H080-original-sync639-W-from-saved657/output/H080_original_sync639_and_627_W_extracted_from_saved657.json",
+      6990,
+      "183749a63be8604cca4eb8d6db5a38d65413fe856f28a394f12665a8a82ac20a"
+    ],
+    "actual_archive": {
+      "id": 16333399326,
+      "bytes": 9326480,
+      "sha256": "24437002e154ae025bb5d949b4b4ac46820c261abf1dcaac1331090e725585cd"
+    },
+    "runtime_array_materialization_in_this_batch": false,
+    "scope": "Verified reusable W input reader only. No physical-job binding, fabricated A/H0, placeholder field or reconstructed-expired-ZIP claim."
+  },
+  "report": {
+    "original": {
+      "bytes": 99933,
+      "sha256": "db715b1257970a6d3d8bcd6776ebef89dd9b3743631db3a967371ff9fbb111b2"
+    },
+    "revised": {
+      "bytes": 99872,
+      "sha256": "eb0ef33f3a63f73895ac0411db6bdbf57ee52d4a4fd29ac0c6ac3b69c9cf7029",
+      "git_blob": "ff9b186326ea4645ef43cb2b2145dbd48ee8bddc"
+    },
+    "changed": "Current H020/H040-fixed-sync/H080-fixed-sync rows and direct sources; remove stale progress-only text and unused definitions.",
+    "original_sections_before_11_preserved": true,
+    "later_session_11_7_preserved": true,
+    "unchanged_figure_links": 25,
+    "new_pass_flags": 0,
+    "accepted_results_modified": false
+  },
+  "capacity": {
+    "review_commit": "8e0e0d2c1213a773c2af7e3e638baf81dd2e2eae",
+    "original_source": "c812b8e15d01c03307884bf84ae535f2b427874d",
+    "originals": 16,
+    "files": 19,
+    "net_decrease_bytes": 328567,
+    "registry": "results/source_receipts/archived_historical_delivery_and_preservation_merge_receipts_590_4f20805d.json",
+    "registry_sha256": "31e5f8af88ec1fa98414bc7ccf379375331606a1fdb2ffca4c8672c405bd16ec",
+    "scope": "Immutable administrative publication receipts only. Original exact three-signature restore branch unchanged; no scientific input or result removed."
+  },
+  "rules": {
+    "round": 48,
+    "source_commit": "538d69c775c1b95068f2911047968fe853302e78",
+    "path": "results/runs/48067951205/extension-48-rules-refresh/output/rules.json",
+    "bytes": 1548,
+    "sha256": "dd01d54bc457c71eb1f5835d3c2c68b7ad3a196b296ec949bc911fc580ed4ede",
+    "public_actual_pull_utc": "2026-12-09T21:54:36.327627",
+    "private_actual_pull_utc": "2026-12-09T21:54:40.158284",
+    "three_READMEs_unchanged": true,
+    "current_job": 148697905064,
+    "next_request_utc": "2026-12-09T22:34:36",
+    "actual_pull_deadline_utc": "2026-12-09T22:54:36",
+    "native_public_actual_pull_utc": "2026-12-09T22:07:07.935991+00:00",
+    "native_public_head": "5ee7ef8fd088f5bb0654835ddf26fa151da040db",
+    "native_README_diff": "",
+    "native_private_attempt_utc": "2026-12-09T22:07:25.324455+00:00",
+    "native_private_returncode": 128,
+    "missing_private_commit": "2da4eafed26a44d0bab42f52edc5a262ad2eef61",
+    "successful_dual_pull_remains_R48": true
+  },
+  "publication": {
+    "native_public_pull_succeeded": true,
+    "subsequent_native_environment": "offline",
+    "rule17_small_whole_UTF8_fallback": true,
+    "force_push": false,
+    "new_physical_job_count": 1
+  },
+  "validation": {
+    "H2_only_two_plan_fields_changed": true,
+    "H2_new_three_signatures_verified": true,
+    "capacity_19_three_signatures_verified": true,
+    "helper_reverse_delete_exact_old_bytes": true,
+    "protected_REPORT_sections_and_images_checked": true,
+    "new_physical_execution_before_publication": false,
+    "W_input_library_Python_AST_parse_prior": true,
+    "capacity_helper_minimal_registration_reverse_exact": true
+  },
+  "new_input_signatures": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_soft_free295_continue_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+      "bytes": 8915,
+      "sha256": "0d05a577c6c42aaa684b87953219158608a1d839538576a5c3bb72aff2df022d",
+      "git_blob": "9239175181772155631ce5746ef5b837c327f675",
+      "ref": "f1c00fbbac35e4ae85901ea38fbdae0818295d1f"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H020_soft_free295_continue_thirteen_steps_and_432_paired_material_tiles_4f20805d_job.json",
+      "bytes": 605,
+      "sha256": "a3dc50dcb0d5e03e63d1ada6c72e5ecf3c9c88307ec454adc7ba558220d80070",
+      "git_blob": "36176b666738cfc3e7a78687d9fb35e5f3ef2b06",
+      "ref": "f1c00fbbac35e4ae85901ea38fbdae0818295d1f"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H020_soft_free295_after_thirteen_steps_and_432_paired_tiles_template_4f20805d.json",
+      "bytes": 1160,
+      "sha256": "ea9f07f15139e5e80bc8c0be432a752e7258423a6986a7f8a93c99739db8ded3",
+      "git_blob": "88e00e4a53129c4d88c489ffbffb64ff3f91c624",
+      "ref": "f1c00fbbac35e4ae85901ea38fbdae0818295d1f"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/materialize_verified_H080_original_sync_bases_from_the_588_array_archive_4f20805d.py",
+      "bytes": 12062,
+      "sha256": "97132e20661b628cc980a9c6a384a1e0bb9cbb9b3e35e8553a62ebee52013daf",
+      "git_blob": "f69ba24a15ec05652d4378539fa6126a828b614d",
+      "ref": "66e119087d4b5e641b96a75f90cd479d37a6d548"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/materialize_verified_H080_original_sync_bases_from_the_588_array_archive_4f20805d.json",
+      "bytes": 3048,
+      "sha256": "60f0afd76559653e505f26eed48445996039e90f7b38d132eca8cc13c0ba3f66",
+      "git_blob": "3001fead0ae15ea629790b3a5846d779fda9d2c4",
+      "ref": "66e119087d4b5e641b96a75f90cd479d37a6d548"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/H040_return105_fine_pad_weights_and_penalty_field_preserved_by_589_4f20805d.json",
+      "bytes": 1950,
+      "sha256": "4c61c998c5ad27570bc2db0f7111ff003cd3d12be9c445368f481cde0263ea8a",
+      "git_blob": "f33dd0b4d0fbd07aa8e6bad589a70184e6c5955c",
+      "ref": "90d2a33237e2ebe20f8afed4fc9511df43ff130f"
+    }
+  ],
+  "master": {
+    "bytes": 773,
+    "sha256": "c68ebd86181c1eae5aaa9da889f740bca3485e91d6630c171cd72c5f1d3a9982",
+    "git_blob": "86d626535bdc5a0670c968fbdac5003a1aa62064"
+  }
+}
