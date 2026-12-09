@@ -25,3 +25,11 @@
 本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 在研与实际同步：2026-12-09 04:36 UTC
+
+run48167530304/job148049242230 actual git pull --rebase：公2026-12-09T04:34:07Z已读8045a993977f630edab894bb8aecab6f65e7ead3，私2026-12-09T04:34:14Z已读82eda8850a7113f1db60e2edea881209a3d0edba；根/题/私根README blob核对无变。
+
+已完成two_regulators（875532e）、third_frey（b57da97）与integral_owncontact（f134877），各不可变提交的全部文件复读一致。04:20 core限流后继续数学，04:30退避重试恢复，预备结论已逐条提交。
+
+正在全文核global的实际平方对端11进双高度证书（e40a276，未正式登记）；根已独算11处同t过滤仅留四boundary盘，三rank1、bad2/3 cancellation、校准与coefficientwise整性继续审。height的未扭toric正P0应用因原(c4,c6)基点已覆盖而暂不登记，改核真正p*扭支的原order2消失及同实际pole/height消费者。完整主问题的任意squareclass、D/U与孤立大p仍未排，继续。
