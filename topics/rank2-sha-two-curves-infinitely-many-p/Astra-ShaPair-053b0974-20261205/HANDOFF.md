@@ -44,10 +44,10 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source62 run48249745698/job148116896793真实partial clone/pull两库成功，root 07:15:05 UTC全文读，clean，三规则不变。[完整收据](notes/source-sync62-and-the-two-actual-arithmetic-frames-20261209.md)。下次actual pull截止08:11:34/08:13:59 UTC；source63拟07:52前请求。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。07:14九issue及全题比较仅本会变化；母题1493–1496属Q√−3的E225，跨p缺口未闭，不代本题。
+source62 run48249745698/job148116896793真实partial clone/pull两库成功，root 07:15:05 UTC全文读，clean，三规则不变。[完整收据](notes/source-sync62-and-the-two-actual-arithmetic-frames-20261209.md)。下次actual pull截止08:11:34/08:13:59 UTC；source63已于2026-12-09 07:48:44 UTC请求现有只读同步workflow；待实际pull日志，未把请求算完成。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。07:14九issue及全题比较仅本会变化；母题1493–1496属Q√−3的E225，跨p缺口未闭，不代本题。
 
 native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: f9c145dc63ac866acefa814853dbda75b72fdf96
-- api_fallback_checked_utc: 2026-12-09 07:45:26 UTC
+- api_fallback_checked_commit: 49af636ca57ad79ab4c5b49b3a97988b07e9641b
+- api_fallback_checked_utc: 2026-12-09 07:48:44 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
