@@ -1,6 +1,6 @@
 # The returned 97-phase torus improves the maximum log-metric error and retains both endpoint motions
 
-Run 48216376570 changed the physical surface and its single smooth comparison metric. The largest absolute log eigenvalue over the tested phases and materials fell from 0.21329801145 to 0.18087404850. The endpoint proofs for this same new surface give $D_0<9.543845$, $\delta_{\rm mat}>2.913892$, and $\delta_E>1.225995$. The complete reach bound and the one-ppm common metric remain open for this surface.
+Run 48216376570 changed the physical surface and its single smooth comparison metric. The largest absolute log eigenvalue over the tested phases and materials fell from 0.21329801145 to 0.18087404850. The endpoint proofs for this same new surface give $D_0<9.543845$, $\delta_{\rm mat}>2.913892$, and $\delta_E>1.225995$. Its physical thickness was subsequently excluded at three middle-phase points. [Directed position proof](R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)
 
 ## Actual parent and field
 

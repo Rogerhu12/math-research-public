@@ -38,3 +38,14 @@ $$
 
 This proves existence and uniqueness of $s(p+lU)=17/625$ on $[0,.03]$. At a dyadic proposal $l_0$, divide the certified signed-distance residual by $.973$ for a conservative interval containing the true parameter, provided $l_0$ belongs to this interval of transversality. The remaining physical maps and the actual material spline displacements must each be enclosed on the same registered points. This argument uses neither a presumed exact normal on the final moved surface nor numerical differentiation of its material chart.
 
+## Application to the returned full 97-phase torus
+
+Run 48223380611 applied the test to the changed physical surface in [the complete 97-phase update](R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md). The true initial diameter of that surface is at least ten times
+
+$$
+r_*=56220685560026860130553775089/59029581035870565171200000000>0.95241545973133.
+$$
+
+The bound subtracts the exact covering diameter of the combined initial material-spline control hull from the previous surface's directed lower diameter. At $t=1/2$, three distinct raw material centers each supplied a 41-position set, comprising the center and 40 surrounding positions. Their full interval enclosures, the corresponding registered material boxes, and all rational vertex maxima are stored in the output. At each center the enclosing slab polytope has rank three and its maximum squared Euclidean norm is strictly below one at the displayed rational $r_*$. This excludes reach $D_0/10$ on the returned full-step image in any registration. Each center also excludes $191/200$. At $19/20$ the outer polytopes admit length-one vectors, which leaves that smaller radius undecided.
+
+The proposed three centers had numerical focal radii 0.95143807587, 0.95147740782 and 0.95149226818. These values selected the points. The strict exclusions use only true positions, the true lower diameter and integer arithmetic. The rigorous endpoint motion results for this full step continue to hold. Job 148028915715 returned artifact 16245848480, 11,766 bytes, SHA-256 `0e1ca53d226093ef89acef9f24e62066a7c422598d7b44f0a354b1f9ef513766`. The original input and implementations are in `fff0bbb6`. The native import failed before any point was evaluated in 48222994770. Commit `46a320ec` supplied the missing packaged dependency and the corrected run performed the complete point test.

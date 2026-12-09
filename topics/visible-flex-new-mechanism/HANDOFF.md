@@ -33,7 +33,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 ## C exact jet extension
 
-[97相完整世界及度量更新](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)：5265个物理控与162个共g控同时求解，1584材点峰log .213298→.180874；同一新物 $D_0≤9.543845,\delta_{\rm mat}≥2.913892,\delta_E≥1.225995$。另37个定向材站97相全返，原中时险足上新数值焦半径.951438；全时严格管和1ppm未获。继续以 $r=.955$ 补实际漏足。
+[三点全法向整数证](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)：97相全列物的 $D_0/10\ge0.95241545973133$，中时3点各41个真实世界位置均排该阈值。该物同末 $\delta_{\rm mat}≥2.913892,\delta_E≥1.225995$、有限log .180874。真实后继48222779415在97相/1612材点、$r=.955$下更新全部5265世界控及162共g控；其厚度与1ppm须各自验证。
 
 ## D cap　Bour 闭环的全局共同度量
 

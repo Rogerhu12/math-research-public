@@ -485,3 +485,5 @@
 - [第三物中时焦严格退役及真实非零新物](results/R940-a-directed-middle-phase-focal-contact-excludes-the-third-torus-and-a-returned-material-spline-step-changes-the-registered-surface.md)。真实半时焦≤.94802475低于真需求.953342345，新物3/8步固定H峰.213298，继续新物实价。
 
 - [97相实际闭环面全物理/共度量步及37个漏足](results/R940-the-returned-all-column-97-phase-torus-step-lowers-the-peak-log-metric-error-and-preserves-both-directed-endpoint-motions.md)
+
+- [97相全列闭环面三个中时点由实位置严格排全部球法线](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)
