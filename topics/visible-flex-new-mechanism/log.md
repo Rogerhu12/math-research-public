@@ -344,3 +344,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 18:18 UTC：真实cut两线48371190348两模只精算前8层达6.23e−27/4.70e−26；整物实际角切弦48371849457给exact cut位移<.001519394。对固定外口/纯两模相位，内放大合范需>265；实帽样点仅约1.62。
 
 - 2026-12-09 18:21 UTC　D：48370937717仅接一个真实新过渡，初径<2.546088937、全时等面积与reach≥.1D₀、同末两签>.30857832/.48577447D₀、去标>.23308065；原128世界十层真材钟降至.403164，仍受严格9.6399%任注册障碍。
+
+- Proved the installation-circle height ceiling and complete closed diameter for the compact positive collar and genuinely longer platform. The high budget R≤1.49/H≤2.78 gives D<3.97544. Started a distinct directed whole-class estimate for the two regular modes between the former fixed ramps. It uses the already certified true cut impedances and runs no cap optimization.

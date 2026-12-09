@@ -1,0 +1,52 @@
+{
+  "bits": 160,
+  "outer_panels": 4096,
+  "whole_height_upper": "2.588",
+  "true_cut": {
+    "2": [
+      "4.27218993393256457289211721",
+      "4.27218993393256457289211723"
+    ],
+    "3": [
+      "10.87310454017396115199949008",
+      "10.87310454017396115199949014"
+    ]
+  },
+  "roots": [
+    "22891c299e2e1565ec44c6e9dd9132ac5e007675",
+    "a18755d708d2c25d8a43314ae51bde8e00b7f1e5"
+  ],
+  "scope": "Three universal platform gain bounds with endpoint curvature, unchanged rising and falling ramps, genuine physical low-mode tail. No reoptimization of the matched cap.",
+  "norms": {
+    "0": {
+      "2": [
+        ".160",
+        ".426"
+      ],
+      "3": [
+        ".241",
+        ".32"
+      ]
+    },
+    ".95": {
+      "2": [
+        ".133",
+        ".526"
+      ],
+      "3": [
+        ".201",
+        ".38"
+      ]
+    },
+    ".85": {
+      "2": [
+        ".158",
+        ".432"
+      ],
+      "3": [
+        ".237",
+        ".32"
+      ]
+    }
+  }
+}

@@ -374,3 +374,5 @@
 - [Joined quintic torus with a new whole-time tube at its true diameter and both terminal material motions](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#a-complete-change-of-the-physical-transition-and-a-sharp-initial-diameter)
 
 - [Weighted derivatives and directed characteristic cones for the full negative-curvature rim](results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md)
+
+- [Installation-circle height ceiling and complete diameter of two new outward-reference classes](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md).
