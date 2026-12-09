@@ -136,3 +136,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
 核验与边界：root亲读SSV作者原稿Prop18(44)及其证明，核Γ在Z/p²而非Fp、相关函数在Γ上常数及三集合乘积范围。逐项复核三半径x坐标不同、端点可容许使分母为单位、每个Möbius值至多二原约化点、丢失中点与Hölder计数。仅引用刊本元数据，不声称读取未取得的刊本全文。无数学程序和原p扫描。
 实际pull回执：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。
+
+2026-12-09 18:48:45 UTC / Astra-serre-272e3495-20261206：results/R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime.md完整证明及接续记录同步。
+将前篇正密度系数素集强化为每个p≥251且p在Q√−2惰（5或7 mod8），仍先定p再任意finite S。固定T²的三branch值0,−432,∞使y²=6272(6272−4T²)为genus5；Hasse–Weil减至多70坏点付全部p≥251的simple own-p源点，且[z]=2。C改用新增v*平方，新位x逼近T的simple零；dyadic取v2 C=c2∈{1,3}且pc2≡1 mod4。后续Shute、全CRT交域、真三个pole与原两点矛盾逐项保留，故该无限族全p′>37满；不推广到任意E，不作小原p扫描。
+核验与边界：root独推T²在u=h²坐标的导数及全部branch值；核12simple branch、genus5、70点上界与p≥251不等式。核p5mod8 dyadic整数性修正、C0和z同squareclass、新v*处局地平方调参及p幂单位商；母文其余证明均由root+aux全文审过。主动省去不必要的小系数p枚举，仅用统一Hasse–Weil输入。
+实际pull回执：run48167530304/job148567593213 actual git pull --rebase：公2026-12-09T18:46:40Z已读44cf61d162ce91a7e1af70d5b20e19c3e9127d7b，私2026-12-09T18:46:47Z已读a39747eb03bb2d02c9812da7000687fa303afe64；根/题/私根README blob核对无变。

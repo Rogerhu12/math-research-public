@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime.md)。将前篇正密度系数素集强化为每个p≥251且p在Q√−2惰（5或7 mod8），仍先定p再任意finite S。固定T²的三branch值0,−432,∞使y²=6272(6272−4T²)为genus5；Hasse–Weil减至多70坏点付全部p≥251的simple own-p源点，且[z]=2。C改用新增v*平方，新位x逼近T的simple零；dyadic取v2 C=c2∈{1,3}且pc2≡1 mod4。后续Shute、全CRT交域、真三个pole与原两点矛盾逐项保留，故该无限族全p′>37满；不推广到任意E，不作小原p扫描。
+
 - **R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes**（已证明）：[完整证明](results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md)。把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
 
 - **R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index**（已证明）：[完整证明](results/R2119-a-quadratic-condition-on-the-next-coefficient-prime-digit-of-an-original-mordell-index.md)。四条原Mordell列在实际p及t=ord(G mod p)上，令L=lcm(6,t)、h=v_p B_L。Ward恒等式给整个s+kL行的精确二阶差分 mod p^{2h}；原带符号p幂因此在新增k mod p位满足a_s+k b_s+binom(k,2)c=0，与旧mod p周期位CRT独立。非零行至多两位；h=1时三平移Miller函数的非零dlog至多三零点，全部恒零行只有O(t^{2/3})，总允许对O(t+p t^{2/3})。实际p^e标记与逐极点q≡χ_d(q) mod p^e时扩至h<2e；裸p^e幂自身只付较弱深度。无r/p或周期交叠上界，整合整个合指标亦适用；不把稀疏当无解。
