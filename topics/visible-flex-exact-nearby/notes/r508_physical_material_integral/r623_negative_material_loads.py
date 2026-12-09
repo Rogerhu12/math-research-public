@@ -16,12 +16,10 @@ from r607_negative_wave_trials import NORTH, SOUTH
 from r607_south_physical_dtn import CollarBank, digest
 from r623_adaptive_cap_wave import BANK_SHA
 from r623_adaptive_reference_residual import Cubic, ENDPOINT, Synthesis, signature
-from r623_actual_body_transfer import compression, geometry, overlap
 
 
 MESH_SHA = '83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff'
 WEIGHTS_SHA = '3b722cd74c8817af821c1a154a2fd195e2625374f7814d920f07c919e7a15231'
-CLOCK_SHA = '6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e'
 UP = 1.00000001
 TINY = 1e-100
 ORDER = 355
@@ -182,24 +180,44 @@ def packet(bank_path,tape,checkpoint,lib,weight_path,out):
     f.with_suffix('.json').write_text(json.dumps(summary,sort_keys=True)+'\n')
     print('SIGNED_INTERIOR_LOW_PACKET',json.dumps(summary,sort_keys=True),flush=True)
 
-def coefficient_transfer(row, nv, left, right, G, bank, wt):
-    i=int(row[0]); a,b,w=row[1:4]
-    h,ht,ha=row[[11,13,15]]
+ACTUAL_SHA = {
+    'sn':'ee52d7660f37b4e9ed67c7f4e67053eec1bd25bcf267f1dcee58099734ae065a',
+    'ns':'e685ed788521d7eed35fbba2684f9d5af9ed90dfc669248fdd3cb7af571fe189',
+}
+
+
+def coefficient_transfer(row, receipt, nv, wt):
+    # The column-3/4/5 positive sums contain the same represented w*gn,
+    # w*gan, w*rn from the verified packet. These products are subtracted
+    # exactly as rationals. No lower bound on a mathematical residual norm
+    # is inferred from its upper bound. All encoded products are normal.
+    f=Fraction
+    a,b=map(float,row[1:3]);w=f(row[3])
+    gn,gan,rn=map(f,row[4:7])
+    h,ht,ha,hta,haa=map(f,row[[11,13,15,16,17]])
+    raw=[f(v) for v in receipt[3:6]]
+    if not (w>f(1e-100) and min(h,ht,ha,hta,haa,gn,gan,rn)>f(1e-101)):
+        raise ValueError('unverified normal positive products')
+    rest=[v-w*u for v,u in zip(raw,(gn,gan,rn))]
+    if min(rest)<0:raise ValueError('negative remainder of an original positive sum')
+    def full(positive):
+        g,ga,r=positive
+        s=min(g/ha,ga/haa,r/hta)
+        angular=r*ha/haa+max(f(0),ht-ha*hta/haa)*s
+        # The sup of each degree <=7 Hilbert-valued field on a P7
+        # step is at most 8 times its stored time RMS. Squaring
+        # cancels the square root of the original represented width.
+        return [64*v*v/w for v in (g,angular,r)]
+    price=full(rest)
+    coarse=full(raw)
+    if any(q>ref for q,ref in zip(price,coarse)): raise ArithmeticError('bad literal decomposition')
     first=max(0,np.searchsorted(nv,a-2e-14,side='right')-1)
     last=min(len(nv)-2,np.searchsorted(nv,b+2e-14,side='left'))
-    compression_error=compression(bank.rows[i][0])[0]
+    # For a step crossing a material node, give both intersecting elements
+    # its complete L2 cost. No pointwise density is inferred from its integral.
+    upper=UP*np.array(list(map(float,price)))+TINY
     for e in range(first,last+1):
-        low=max(a-2e-14,nv[e]); high=min(b+2e-14,nv[e+1])
-        if low>=high: continue
-        loc,dt=overlap(left,right,low,high)
-        real=G[loc]+compression_error
-        # Full degree-seven vector evaluation: sup ||state||^2 <= 64 RMS^2.
-        # Each coefficient has a distinct time window. Bound the norm of
-        # delta_i*state by the smaller of two rigorous integral estimates.
-        peak=UP*np.max(real,axis=0)+TINY
-        scale=UP*np.sqrt(np.minimum(w*peak**2,64*UP*(dt@(real**2))))+TINY
-        wt[e]+=UP*np.square([scale[0]*ht+scale[1]*ha,
-                            scale[1]*ht+scale[2]*ha,scale[3]*h])+TINY
+        if max(a-2e-14,nv[e])<min(b+2e-14,nv[e+1]):wt[e]+=upper
 
 
 def turn_port(nodes,t,p):
@@ -231,13 +249,8 @@ def checked_packets(base,direction,new):
     return found
 
 
-def join(weights,bundles,verified,bank_path,tape,metric,notes,checkpoints,out):
+def join(weights,bundles,verified,actual,checkpoints,out):
     nval,nodes=mesh_from(weights)
-    clock=list(metric.rglob('metric.json'))
-    if len(clock)!=1 or digest(clock[0])!=CLOCK_SHA:raise ValueError('wrong original clock')
-    group=notes/'2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json'
-    l,r,real,_=geometry(tape,json.loads(clock[0].read_text()),json.loads(group.read_text()))
-    bank=CollarBank(bank_path,SOUTH[1],NORTH[0])
     state=(4119,7,ORDER,2)
     center=np.zeros(state); turns=np.zeros(state)
     rad=np.zeros((4119,7,2)); abs_sum=np.zeros_like(rad)
@@ -247,12 +260,16 @@ def join(weights,bundles,verified,bank_path,tape,metric,notes,checkpoints,out):
     for col,(short,dirn) in enumerate([('sn','south-to-north'),('ns','north-to-south')]):
         ck=checkpoints/short/'checkpoint.json';ep=ck.with_name('endpoints.npz')
         ckinfo=json.loads(ck.read_text())
-        if digest(ep)!=ENDPOINT[dirn] or bank.files!=ckinfo['identity']['bank']:
+        if digest(ep)!=ENDPOINT[dirn] or ckinfo['end']!=3930 or set(ckinfo['identity']['bank'].values())!=set(BANK_SHA):
             raise ValueError('changed terminal or bank')
         old=checked_packets(verified,dirn,False)
         new=checked_packets(bundles,dirn,True)
         if [(a['first'],a['end']) for a,_ in old]!=[(b['first'],b['end']) for b,_ in new]:
             raise ValueError('reference and signed packets differ')
+        positive=actual/(short+'-physical-source.npz')
+        if digest(positive)!=ACTUAL_SHA[short]:raise ValueError('wrong original actual transfer receipt')
+        with np.load(positive) as z: times=z['times'];fees=z['fees']
+        cursor=0
         for (od,op),(nd,npz) in zip(old,new):
             if nd['input']!=od['input'] or nd['steps']!=od['cells']:
                 raise ValueError('wave identity differs across measurements')
@@ -263,7 +280,11 @@ def join(weights,bundles,verified,bank_path,tape,metric,notes,checkpoints,out):
                 rad[k,:,col]+=z['radius']
                 energy[k,:,col]+=z['energy']
             with np.load(op) as z:
-                for row in z['rows']:coefficient_transfer(row,nval,l,r,real,bank,coeff_sq[:,:,col])
+                measured=z['rows'];end=cursor+len(measured)
+                if not np.array_equal(measured[:,1:4],times[cursor:end]):raise ValueError('different P7 substeps')
+                for row, fee in zip(measured,fees[cursor:end]):coefficient_transfer(row,fee,nval,coeff_sq[:,:,col])
+                cursor=end
+        if cursor!=len(times) or cursor!=len(fees):raise ValueError('incomplete positive comparison')
         with np.load(ep) as z:
             for name,side in [('initial',short[0]),('terminal',short[1])]:
                 span=SOUTH if side=='s' else NORTH
@@ -320,7 +341,7 @@ if __name__=='__main__':
     p=sub.add_parser('packet')
     for name in ('bank','tape','checkpoint','lib','weights','out'):p.add_argument(name,type=Path)
     j=sub.add_parser('join')
-    for name in ('weights','bundles','verified','bank','tape','metric','notes','checkpoints','out'):
+    for name in ('weights','bundles','verified','actual','checkpoints','out'):
         j.add_argument(name,type=Path)
     arg=vars(parser.parse_args()); command=arg.pop('command')
     (packet if command=='packet' else join)(*arg.values())
