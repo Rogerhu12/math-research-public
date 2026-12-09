@@ -29,7 +29,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## B global：完整变弯曲腰与全闭指标
 
-[高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)的完整Gram独验.350089，原提案r=.29013焦1.23691。另实价全部材标，半转四正权真足下界.8970227455、同网刚姿上界.8970227466，除当前D诊断3.383985得.265079。续程c809858e释放真端姿、逐物计D/r。[紧窗全角等距支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)付同物全g、管及两正宏，.3D和有效冻结仍缺；[独立椭圆464物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)保全平盘，独验上下Gram误.153505/.153095。
+[外突77真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)从32末物真实释放端姿45步，54720独立点D3.178082、半转四材足W/D=.302021、焦1.081944/球亏.013548、固定g误.436552。[双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)同尺度终相π与5π/6数值W/D=.337444、焦1.27660；相对钟＋反射体势可在同一相付δE，实际管/g另欠。55bb8c34开始同物完整材图。[精确紧窗闭支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)仍缺.3D和有效冻结；独立椭圆464物误.153505/.153095。
 
 ## C exact jet extension
 
