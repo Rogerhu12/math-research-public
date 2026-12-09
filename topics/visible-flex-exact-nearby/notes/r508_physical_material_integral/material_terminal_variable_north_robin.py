@@ -77,7 +77,7 @@ def reflection(lam0,lam1,y,p):
             np.minimum(1.,(x1-p[0])/(x1+p[0])+5*PAD))
 
 
-def variable_kernels(X,radial,angular,far,cap):
+def variable_kernels(X,radial,angular,far,cap,dirichlet=False):
     count=len(radial)
     h=np.diff(X);a=radial[:,None];d=angular[:,None]
     k=J[1:]*np.sqrt(d/a);lam=J[1:]*np.sqrt(a*d)
@@ -93,8 +93,11 @@ def variable_kernels(X,radial,angular,far,cap):
     # are C, S and (1-exp(-u))**2/2. All transfer entries are positive.
     hh=[np.zeros((2,count+1,354)) for _ in range(4)]
     phi,pp,psi,ps=hh
-    phi[:,0]=1.
-    pp[:,0]=.143429934*J[1:]*np.array([1-PAD,1+PAD])[:,None]
+    if dirichlet:
+        pp[:,0]=1.
+    else:
+        phi[:,0]=1.
+        pp[:,0]=.143429934*J[1:]*np.array([1-PAD,1+PAD])[:,None]
     ps[:,-1]=1.
     def advance(y,p,i,o,n):
         y[0,n]=(C0[i]*y[0,o]+S0[i]*p[0,o]/lm1[i])*(1-4*PAD)
@@ -137,6 +140,20 @@ def variable_kernels(X,radial,angular,far,cap):
                 rr=reflection(lm0[i],lm1[i],psi[:,i+1],ps[:,i+1])
                 tensor[:,i,j,1:]=diagonal(k0[i],k1[i],lm0[i],radial[i],h[i],*rl,*rr,z0[i],z1[i])
                 tensor[:,i,j,0]=[resistance[i]*H[i],0.,H[i]/radial[i],H[i]]
+    if dirichlet:
+        # For the mean mode the resistance coordinate is exactly affine for
+        # homogeneous solutions. K is the smooth part of the mixed kernel.
+        lower=np.sum(np.maximum(0.,h-3e-13)/radial)/PAY
+        if lower<=0:raise ArithmeticError('zero resistance')
+        cumulative=np.r_[0.,np.cumsum(H/radial)]*PAY
+        fw[0,:,0]=np.minimum(1.,cumulative[1:]/lower);fw[1,:,0]=1/lower
+        bc[0,:,0]=np.minimum(1.,resistance[:-1]/lower);bc[1,:,0]=1/lower
+        for i in range(count):
+            for j in range(count):
+                small=min(i,j);large=max(i,j)
+                tensor[:,i,j,0]=[H[j]*cumulative[small+1]*resistance[large]/lower,
+                                 H[j]/(radial[j]*lower),H[j]/radial[j],H[j]]
+        return tensor*PAY+1e-200,fw*far*PAY,bc*cap*PAY,fw*PAY,bc*PAY
     return tensor*PAY+1e-200,fw*far*PAY,bc*cap*PAY,fw*PAY
 
 
