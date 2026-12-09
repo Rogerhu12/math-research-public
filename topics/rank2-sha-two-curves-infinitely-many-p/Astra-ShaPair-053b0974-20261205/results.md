@@ -69,3 +69,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.226：同disc3实际积分向量的第二辅助素数标定
 
 [完整证明](results/R57-two-hundred-twenty-sixth-supplement-a-discriminant-three-integral-calibration-at-a-second-split-auxiliary-prime.md)。对每个大good study P（任splitting）及cofinite高5字符ν，正norm primitive w的residual irreducibility与CV 17-isogeny全product equidistribution给同实际向量的高17单位period；Finis及full polarized Wald把它校准回unmarked Ω0 mass。全old orbit、reflected dual、ramified5边界−1/4及尾积分均保，未换canonical quaternion period。共同整W保两old目标。split P时完整bounded-series比较给两Theta平方ideals等于各原positive Katz ideal，首导估值等于原195，包括∞。central校准可惯P，后半ordinary比较仅split P。root完整actual34782B与CV实际empty-set setup等原文已读；没有原first NV。
+
+
+## R57.228：惯P四实际period的signed比较与整个旧整格
+
+[完整证明](results/R57-two-hundred-twenty-eighth-supplement-a-four-period-comparison-on-the-balanced-supersingular-branches.md)。两个fixed/two moving源以完整primitive中央乘积矩形相消，第二quartic源的2/3/active-l test及两次独立disc3 17校准均付；原中央零不作分母。study四源同sphere和signed P_k，两个companion augmentation单位，使balanced signed ideal与原210相等，首导价及有限深测试精确保留。未扩张BHKO的Q-curve Rubin插值假设。再以真实old torus局部比、高17 unit target与有限域Gauss范数证明：同πν全old-level整class functions的ordinary/signed输出ideal恰由W生成，首导同。root全文actual34209B读；未知仍是原first coefficient非零。

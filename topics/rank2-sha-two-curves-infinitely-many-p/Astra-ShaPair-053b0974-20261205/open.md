@@ -78,7 +78,7 @@ R222已给同两原行同一lift的完整整数分布及唯一peak，位置正�
 
 ## 真实balanced源的整period与两首矩
 
-R223已消5处两local quotient的conductor依赖分母，并用真实相反uniformizer符号分离两行；full global image仍是各原首矩生成的两principal ideals。Finis辅助rank0因子对每fixed好P的充分高ν可为单位，R226已用同17 CV/Finis比较校准同一实际disc3 integral vector的global period，尚须original first moment非零。惯P只有所述finite-moment reindexing，不预借208的split ordinary比较给移动ν signed结论。
+R223已消5处两local quotient的conductor依赖分母，并用真实相反uniformizer符号分离两行；full global image仍是各原首矩生成的两principal ideals。Finis辅助rank0因子对每fixed好P的充分高ν可为单位，R226已用同17 CV/Finis比较校准同一实际disc3 integral vector的global period，尚须original first moment非零。R228另以四实际period矩形证明惯P signed比较，未借208普通根或一般moving Rubin插值。
 
 
 ## 保留原截距的真实level-raising传递
@@ -93,4 +93,9 @@ R225已在四quadratic条件的正密度p集合上把完整原D变成同fixed mo
 
 ## 同disc3单位标定之后的原首导非零
 
-R226已经取得实际积分W及其unmarked参考period单位；split study P的两原Theta平方ideals与原positive Katz ideals完全相同，首导估值精确保留。继续改变高5字符ν、增深17校准或取得更多central unit不自动改变此未知原首导。须在全target first moment上给真正非零，或将225的原proper类与同W比较后证明指定投影非零。惯P的moving signed比较单独待核，不能沿用普通根。
+R226已经取得实际积分W及其unmarked参考period单位；split study P的两原Theta平方ideals与原positive Katz ideals完全相同，首导估值精确保留。继续改变高5字符ν、增深17校准或取得更多central unit不自动改变此未知原首导。须在全target first moment上给真正非零，或将225的原proper类与同W比较后证明指定投影非零。R228已独立给惯P四period signed比较，并证明整个旧积分测试格的输出理想恰由W生成；同源换向量不能绕过未知原首导。
+
+
+## 全部旧积分测试的原首导理想
+
+R228现在覆盖split ordinary与inert signed：每个实际old-level整class function的系列皆为W系列的整幂级数倍数，首导ideal同原D，且W达到。两个轴可分但各未知。原全部D为0时，整个同源旧测试格的first输出都为0；找一个非零一般central twist、不同Hecke源的tag或非整局部delta不足。须在这个实际ideal证明首系数非零，或给保持原D而不以它为因子的独立proper几何关系。

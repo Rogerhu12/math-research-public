@@ -1,8 +1,8 @@
-Source sync 73 requested at 2026-12-09 14:33:05 UTC
+Source sync 74 requested at 2026-12-09 15:30:34 UTC
 Session Astra-ShaPair-053b0974-20261205.
 Use the existing actual sparse partial-clone and literal-pull workflow for both main branches.
-Last completed public pull 718a9b1cba87ba169b450c56f71f34f99d842510 at 2026-12-09 13:44:48 UTC; next actual deadline 14:44:48 UTC.
-Last completed private pull 0f76f6222159c4c6ca5460d8f1e101900f8033c3 at 2026-12-09 13:47:47 UTC; next actual deadline 14:47:47 UTC.
-The intended 14:25 request was delayed by a GitHub secondary-limit hold; the exact original request recovered at 14:32:04 UTC. Continue actual sync now.
+Last completed public pull 150209fd943770745e5a0cf6958e5713223c0622 at 2026-12-09 14:34:52 UTC; next actual deadline 15:34:52 UTC.
+Last completed private pull 2b66409e0f1d864dc59916b0361a2ff753c54d79 at 2026-12-09 14:37:59 UTC; next actual deadline 15:37:59 UTC.
 Immediately check the public root/topic and private root rule blobs after each actual pull. A request or API read is not a completed pull.
 Root will inspect the full successful job log, exact heads, directory/HANDOFF deltas and prefix issues.
+The 15:19:54 fresh-ref API request hit a primary 403 quota; the same request recovered at 15:30:15 UTC. The earlier draft was not submitted. Proceed with actual clone and pull now.

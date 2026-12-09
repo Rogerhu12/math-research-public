@@ -1,6 +1,6 @@
 # log
 
-226同disc3实际primitive向量的17校准与split ordinary原首导估值比较发表。
-225已0f9cbdb4，issue85为7555600505；227/228 actual逐节核中。
-source73 public14:34:52/private14:37:59；约15:20请求74，规则不变。
-native14:55:13进程前失败；两个原目标均开，继续原proper类跨p非零。
+228四实际signed周期矩形和同源全部旧整格的输出理想发表；原D仍缺NV。
+226已dd468b06，issue85为7555686176；227 proof/script全读核primary，229 actual待读。
+本提交请求source74；actual截止public15:34:52/private15:37:59，未把请求算pull。
+native14:55:13进程前失败；两个原目标均开，继续跨p原proper类及真实CM几何。
