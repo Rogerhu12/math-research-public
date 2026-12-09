@@ -2,11 +2,11 @@
 
 Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见[HANDOFF](HANDOFF.md)，全局接口见[GAPS](GAPS.md)。[19:34完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/98cd9f80aa05e522befaa38e8e0b4e18aa7ede1f/topics/visible-flex-exact-nearby/open.md)逐字保全部原范围、失败和路线；Git blob dab8d3c3f683668fa0b5a399d14b15884800501d，8544B，SHA256 13efc6b4677772a2e50f24d0b92c9344f0063c2e756b084de3b429d28cf9f86b。下列只列真实剩余，不重做已成科学。
 
-## 2026-12-09 15:54 的实际剩余工作
+## 2026-12-09 16:12 的实际剩余工作
 
 [联合全物理R634](notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.md)已在原91316矩阵同时消去11377真迹（原1575包含其中），保完整两帽/双时间/原无限P和全部控制观测。**当前是79939=79936slow+3控制的原实际Schur问题**；新完整raw外部逆<14.286、graph<51.091535，不是余finite逆。两实际名单、包含/sign/完整partition与72个有向门均已独立CI。下一直接改善真实physical T12夹帽和同谱径向乘子的交臂，而非继续只改筛阈。完整余矩/有效同域存在替代仍须闭。
 
-两高已构造完整闭C²场，原P7导数跳已判明；恢复原P4非零turn jets并围绕真root共同二次桥后，四域消费者正给全部ΔG/ΔF/ΔC及355七载、连续Z、ηκ/规范/phase和五带八槽。**旧R633弱trial的S、原源和y不可赋给新trial**。保原四高trace的.005带强条件只给必要y上界，没有非零下界；继续同场精确矩形和适合的强域，不能以大粗上界宣称无解。
+两高完整闭C²场的四区域作用已经完成，[40726a23](notes/2026-12-09-e68bc6c3-R633-four-material-regions-with-shared-physical-turning-jets.md)保同一true-root桥、全内部/两袖/两正翼/两极盘。真实自然Poisson误差Gram为PSD，内部×袖交项、typed→raw的独立χFJ/C角转账均明列。现需用已存355七载及Z在同新场重组完整K/r/s、ηκξ/双gauge/phase并求新源系数；**旧R633 S/source/y不可转赋**。中间.00114/.0012带仍由负R内部插值绑定，run48344700133只直接细测这些原材料元、不重波。保四高trace的.005条件只给必要y上界，没有非零下界；继续同场强域和原raw零。
 
 真实Q*AV可逆和Q*A补分解已闭；纯V两变量的全部6二次/8三次及第四阶后余也已实成，原R628该纯软二次<8.74606e−22/8.11838e−22。当前缺的是**zc、两高、真实参数与phase的全部联合反应**。原q完整H1/连续Z′ Gram及Riesz已可直接作为新c比较输入；原2.43e−10/4.79154174e−10是源Young reserve，不能充谱移位。正复用原upper图、重新计算lower全连续物理惯性/真实四port，检验c=1e−8和两q有限正更新。额外负数或门失败只能说明此认证不足，要继续换有效输入。
 
