@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1500（原Robert系统的局部二次导数、完整分歧及四个Honda系数判据）**。由BKO整局部正负直和及严格全局首导证明实际Robert类局部t²整除；二次群环权给同一完整旧标的两根式，Hamilton系统仅差固定单位幂。Sah注入、残余CM标量和两条Kummer滤层给精确次数、纯分歧及首次非零层的全部跳跃，区分完整层与最后有理单位范数层。首次层单位判据进一步化为原乘积的唯一可检单位数字，保留全部old、tame、wild权后，经Honda整坐标与有限域逐项求和，等价于原固定有理对数导数的四个明确Taylor系数组合非零。仅给单位首导的精确测试；尚未证明该组合在无穷研究p上非零。[完整证明](results/R1500-the-local-quadratic-robert-derivative-and-its-four-coefficient-test.md)。
+
 - **R1499（固定Mordell–Weil点在正密度研究素数上的精确幂阶约化及完整Robert标记）**。对原E225的固定反实非挠点δP，使用全部648个真导子90标记的奇除法多项式，12个实因子的符号和Rhin素数多项式等分，证明对任意固定D有正密度惯研究p及D个不同惯辅助素ℓ_j，使点精确阶90p^j、ℓ_j+1被90p^j除。坏处固定二次赋值已剔除，supersingular常数令各整primitive quotient模p为1，负号迫惯素因子。p与p²两层在同一处同时给整个Miller及Vélu表的真实r_g多倍输入，所有χ和j权保留。未强迫v_p(ℓ_j+1)=j，亦未由此推出完整Robert乘积非p次幂。[完整证明](results/R1499-prime-power-reductions-of-a-fixed-point-with-the-full-robert-marking.md)。
 
 - **R1498（原两theta图的全部平移椭圆分量及primitive Fourier逆的精确整分母）**。在原完整有限相位下分类全部仿射椭圆零分量：两图共有27条原轴纤维，S在其中3条为二重，X另有且仅有3条斜纤维；原两个bad条件在这些真旧标逐项保留。除去相应sigma因子后得到无任何平移椭圆分量、原点阶四的正Hermitian截面，并用实际辅助惯素Frobenius及Hurwitz限制其torsion零点。MST原普通sigma与固定有限Taylor射影理想给所有深度的完整加法Fourier零点和精确赋值。每一exact conductor p^n的完整primitive Galois轨上，原theta逆及该轨idempotent都恰需p^{n+1}整分母。任意加法平移仍须另证保留原乘法log条件；此谱计算未给无穷研究p的非零。[完整证明](results/R1498-all-translated-elliptic-components-and-the-exact-primitive-fourier-inverse.md)。
