@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_whole_composite_index-d67cb05932d6.md](notes/2026-12-08-GAPS-before-mordell_whole_composite_index-d67cb05932d6.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-sieved_three_poles_all_rotation_fields-d45f90280742.md](notes/2026-12-08-GAPS-before-sieved_three_poles_all_rotation_fields-d45f90280742.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-the-whole-composite-mordell-index-and-the-spacing-of-all-its-divisors.md)：对四条裸原列B_m=Z^p>1，统一大p下m=a或唯一d19,m=2a，(a,6)=1；在整个a上重建同一非CM F_a[6p]≈A_d[6p]。固定辅助位若为Tate，p必除非零范数Norm(a_l(f)²−(l+1)²)，先统一排除，故不循环预设分母素因子同余。所有u|a同时D_u≡1，即使B_u非p次幂；短区间稀疏和四约数等差步长h给log p≪_d h²。因此每个固定h、起点及素因子支撑均可变化的指标族只有有限真完幂；如(z+1)(z+7)(z+13)(z+19)、z≡0 mod6。旧R1343的SF.1随同一真标记转移至裸列，P⁻(a)≫p^η (η<.1738)。R1605整点表、固定整除指标有限性均只引用；不断增长的单素指标仍留。
+[本次完整消费者](results/R2119-a-sieved-three-pole-family-excluding-every-rotation-field-after-prescribed-local-comparisons.md)：先固定一正密度素集内任充分大p≡23 mod24，再任意finite S和局地精度，构造无穷原非CM J，真den J=q^{2p}r^pℓ^{2p}，S∪{p,q,r,ℓ}的projective p-module逐位匹配同一j8000 CM曲线、own p goodSS。三个固定二次式的Shute筛令额外T分母避1modp，再以r≈C^{-1}与ℓ的CRT全部消分母；原two-division号域Q√−2r随任大r变化，但r是负极点，Zywina分歧限制只留Qi/−2，q排Qi，实际R/Q单非零局地配对排−2，depth p同时排所有p′≠p。故全体p′>37满像，并可Faltings删有限参数避所有Q素度同源。只是原量词的无限排除族，未给全局绝对界。
 
 ## 2. 仍须证明的原命题
 
