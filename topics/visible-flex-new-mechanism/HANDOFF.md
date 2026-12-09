@@ -39,7 +39,7 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 ## C exact jet extension
 
-Γ20第60球已证 reach≥1.01、D<10.099882590。宽带87母四个正材步的独网log峰.1338604；另四实体步后北法支撑真收半步，第五物独网log峰.14656726、24,552站焦.9995133、D10.096265，整管与共同g仍欠；32局域世界方向原run48396273519另续。[第五物及原证](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。独立冻结β=.09176558865438002的同一完整C²闭球：512整胞/全角/极/圆柱的三Gram算子误≤2.110546e−10，reach≥.2313824，D≤2.16064179。该证给一个真像，连续同g双宏未付。[固定材料整域证](results/R940-a-literal-closed-finite-Fourier-and-Hermite-polar-sphere-admits-a-whole-domain-three-Gram-certificate-at-the-original-frozen-material.md) · [整双侧管](results/R940-the-regular-polar-covariant-second-jet-and-radial-support-control-the-complete-frozen-spheres-normal-tube.md)。
+Γ20整圈同极框的真经长≥5.37863385。48396273519九试两收，独网log峰.145681，细寻焦比1.0006385仍超；新夹持流世界收1/8，点径10.099043。[真实帽和极框](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。第五闭球6294025b有全域管与1.205e−7静态Gram；空间闭腰给真像变，但所有S¹相位材幅≤.026793D。原两标宏观扩张要求ε≥.43909，收缩被reach排；全角双帽在新远标上做实体压缩。[双帽、相位、原两标严格门](results/R940-a-spatially-closed-material-waist-on-the-fifth-sphere-supplies-nonrigid-loads-on-both-full-caps-and-a-strict-image-witness.md)。冻结β首球的整域误≤2.111e−10，仍缺连续固定g双宏。
 
 ## D cap　Bour闭环的全局共同度量
 
