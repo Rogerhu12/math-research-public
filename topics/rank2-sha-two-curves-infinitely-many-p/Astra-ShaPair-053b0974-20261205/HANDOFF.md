@@ -50,8 +50,8 @@ main 4d2392e84211a281be8efc71445261455b5e32da，#85/7568475243。
 - public Actions actual read: 6bc0b90fda67dff6fe5b403d1b7822396d73bcdd，2026-12-09 22:44:56 UTC
 - private_read_commit: 7772227eed1a41042d94bd565066954a260621e2
 - private_pull_observed_utc: 2026-12-09 22:47:29 UTC
-- native_public_read_commit: f2e65a4afa15a315ba364375927c071edf2e800f
-- native_public_pull_observed_utc: 2026-12-09 22:56:37 UTC
+- native_public_read_commit: ab9049092bf63c82f1c11f7f180d78dca8073149
+- native_public_pull_observed_utc: 2026-12-09 22:59:30 UTC
 - current API rule check cut: 7582d554da649b94eddb734deb08e4c81a0ddc7d；两公开规则blob同，API不是pull。
 
 Source82 run48415263726/job148701511486双actual pull成功、clean、三rules同；root已读全部7377B日志。public从Source81至889ab的110项/109会审计仅新增d3a94f21及own，d3 H/log root全读、R1 global全读；后续public cut差异待补。private533的22会仅484/d05树变：484至B106 H、B105归档92cf01b3全文、B104–106 log增量已读；d05 H debe4be7全文和ET–EW log增量已读，EW正号同余仍无独立违背值。QUEUE blob0a078716未变。母H49b3470a及新归档316b1de7全文已读：R1560真unbounded p非零在非平凡α槽，原平凡norm杀掉，root已读13556B完整证明。九issues在22:51:33重新搜全仍九条，counts14/16/17/52/53/55/84/85/86为88/95/132/50/44/60/226/550/97；84三评、85六条含一重叠全文已读，另七条无改。Route原REPORT在Source81/82均57da5ce4，whole route树变化不冒目标报告变化。public非递归tree增量已核完：Source82与889ab/5ee7三点同tree、109会；Source83仅own及新1c382928，110会，108个旧外会不变。新会H/log/R1由global全读，root全文读2614B短审计，见notes/source82-to-source83-public-session-audit.md。
