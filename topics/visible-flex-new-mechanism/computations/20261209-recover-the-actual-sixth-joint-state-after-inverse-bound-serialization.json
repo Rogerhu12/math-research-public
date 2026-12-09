@@ -1,0 +1,116 @@
+{
+  "source_script": "scripts/r940_recover_the_actual_sixth_joint_state_after_inverse_bound_serialization.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+    "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+    "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+    "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+    "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+    "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+    "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205",
+    "scripts/fixed_core_comparison_maps.py": "562815901103a8d9f284dbc4ee1a0f00a7d5196b",
+    "scripts/actual_rejected_trial_feet.py": "420048e31464c9f48e3e67839c8bc145aaafce66",
+    "scripts/prior_physical_world.py": "e70807d741004ae407d5e47ebaf1ad16cc04930f"
+  },
+  "failed_source_blob": "92a57bb957d6d27e3eca1a604a029565252f37ca",
+  "failed_trigger": "e64f5d4a520ecedea20b0966c538e032b3095ccc",
+  "failed_run": 48197626254,
+  "failed_job": 147941443626,
+  "original_recorded_initial": {
+    "maximum_focal_ratio": 1.080831726472504,
+    "minimum_support": 0.09278865595851055,
+    "maximum_centered_point_diameter": 9.48133860916619,
+    "minimum_gram_eigenvalue": 5.869129986853335,
+    "relative_eigenvalue_min": 0.784843438771646,
+    "relative_eigenvalue_max": 1.1986768279072217,
+    "complete_relative_Gram_error": 0.21515656122835403,
+    "complete_relative_log_error": 0.2422710221459687,
+    "geometry_merit": 0.08083172647250403
+  },
+  "scope": "Recover only the sixth already accepted XYZ/Q/g/D state interrupted by Python decimal integer serialization. Restore the failed artifact's newer actual world, older 66-layer comparison bundle, complete fifth-state manifest and saved sixth direction. Determine the unique dyadic alpha by bitwise world-coefficient equality and exact D/r equality. Verify both old and new state identities, reconstruct only the missing 67th comparison layer and metric increment, retain the actual world bytes, and represent its certified inverse lower by exact downward dyadic rounding. No proposal or rejected trial is rerun. The original 3000-second science budget was already exhausted. Complete only the original missing independent 677x1451+.683 bank and final summary, then allow the genuinely new coverage successor to continue.",
+  "restore": [
+    {
+      "run": 48139897327,
+      "trigger": "431135c267eb58960bbbe7ac60a93ade41a01441",
+      "artifact_id": 16207929784,
+      "artifact_bytes": 2834887,
+      "artifact_sha256": "9949aed760affd7570f2d19c30e20296a4009eeb29945855574230ec914bfbb2",
+      "members": [
+        "latest-actual-world-against-the-fixed-negative-collar-metric.npz"
+      ]
+    },
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48138168988,
+      "trigger": "b3ce3d64e57bc450c71094c829934bfeb2e181a9",
+      "artifact_id": 16202169924,
+      "artifact_bytes": 949299,
+      "artifact_sha256": "19ad952509f4585d1abcc52301c90e4c001b12be7a63d8bee450cee7df19c368",
+      "members": [
+        "actual-area-coordinate-complete-metric-candidate.npz"
+      ]
+    },
+    {
+      "run": 48148062642,
+      "trigger": "7a8588e93d18958c170f54ba79c100bc01a026ff",
+      "artifact_id": 16209418640,
+      "artifact_bytes": 1164980,
+      "artifact_sha256": "1eedf73d4aa1f0145c1db2be0e08461ef3d6bcc772731549492f78bf0a515b32",
+      "members": [
+        "actual-complete-material-registration-layers.npz"
+      ]
+    },
+    {
+      "run": 48158288629,
+      "trigger": "80a983487b3aa8a9083a6b7e2bfcd3335d46396f",
+      "artifact_id": 16214442891,
+      "artifact_bytes": 2554477,
+      "artifact_sha256": "804ee8519e1bc17cebb7cf31ce70d01779116ac5e672f0d64dce2d14af73b457",
+      "members": [
+        "actual-compact-arbitrary-Q64-plus-sixteen-layers-coordinate-bridge.npz"
+      ]
+    },
+    {
+      "run": 48158130571,
+      "trigger": "099c4a871f19a475f5d8debbaf4c0ddab5460e3a",
+      "artifact_id": 16213413331,
+      "artifact_bytes": 15486652,
+      "artifact_sha256": "6d754b8bc81f98a353d1b74d5f7eac19cbf6d275cb97a83e09c078debafb3d83",
+      "members": [
+        "actual-nineteenth-waist-concentrated-area-law-131072.npz"
+      ]
+    },
+    {
+      "run": 48197626254,
+      "trigger": "e64f5d4a520ecedea20b0966c538e032b3095ccc",
+      "expected_conclusion": "failure",
+      "artifact_id": 16239785694,
+      "artifact_bytes": 14863013,
+      "artifact_sha256": "688e520da2b67e4b2fc12a3b8ae7329eba4299d0fd2456641b8999f1d702680d",
+      "destination_subdir": "failed-parent",
+      "members": [
+        "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+        "actual-complete-fixed-core-comparison-chart-and-metric.npz",
+        "actual-true-joint-world-and-comparison-pair.json",
+        "actual-true-joint-XIQgD-history.json",
+        "actual-true-joint-diameter-direction-005.npz",
+        "resolved-effective-input.json",
+        "receipt.json"
+      ]
+    }
+  ]
+}

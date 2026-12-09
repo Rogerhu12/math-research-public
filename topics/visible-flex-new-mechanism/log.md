@@ -171,3 +171,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09 — New short-core input changes the actual material, depth and position representation
 
 [Actual new definition](notes/2026-12-09-new-short-core-data-evolves-small-corrections-directly-on-finer-material-and-depth-grids.md): only z≤.02, 131072 concentrated Gauss angles, 8192 material rays, 80 depth intervals and RK4 maximum step .0000625. Integrate the small position/frame deviations directly; save literal new shared jets and price their own 3,932,160 third-jet/GC/frame points. The original .45 evolution and running outer worlds are unchanged. Native metadata-only 48207073345/J147973548987 separately counted the actual ecb7c817 topic tree: 196,619,273B/16,970 files at 01:42:27UTC, below200MB, no scientific evaluations or file-body reads.
+
+## 2026-12-09：恢复真实第六联合状态，禁重放方向
+
+原 D/r native48197626254 在第六 snapshot 的 Fraction 十进制转换失败，物先写而66层比较/五历史尚旧；原失败工件16239785694保留。覆盖48203104036在父成功门失败且科学步skipped。现提交[唯一实际状态恢复](notes/2026-12-09-recover-the-saved-sixth-joint-state-after-inverse-bound-serialization.md)：以dir005逐位唯一α和旧/新双state哈希重建缺失Q/g，原物字节不动，exact向下dyadic逆界，补尚未执行的独立677×1451+.683；不重新求方向/拒试，原失败状态不掩盖。待native结果。
