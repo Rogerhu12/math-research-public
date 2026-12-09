@@ -191,3 +191,5 @@
 2026-12-09 18:39:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553。准确计算full orbit格两CM位的差分指数、含全部mixed素塔的总归一成本可和；区分真正原tame和的6/p小量与固定W的非平tame首项，并给depth2独立R参数的全部矩冗余恒等式。后续须增加真双方向输入。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 18:39:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 18:55:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552补证：Infinite monodromy span and nonzero Hankel minors of the fixed inert kernels。原两个固定惯性核的解析延拓空间均无限维，故不满足任何有限阶代数系数线性微分方程；其有理系数Hankel矩阵有任意大的非零子式。给Cauchy上界，同时保留所选行号控制与坏素数统一秩下降为尚缺命题。完整源稿已逐字收录正式证明。

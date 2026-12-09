@@ -33,3 +33,9 @@
 准确计算full orbit格两CM位的差分指数、含全部mixed素塔的总归一成本可和；区分真正原tame和的6/p小量与固定W的非平tame首项，并给depth2独立R参数的全部矩冗余恒等式。后续须增加真双方向输入。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
 
 实际同步：2026-12-09 18:39:09 UTC，Actions run 48376344040 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17bc01594a5c5971094a34efe7a9d6fca8edc896**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1552补证：Infinite monodromy span and nonzero Hankel minors of the fixed inert kernels
+
+原两个固定惯性核的解析延拓空间均无限维，故不满足任何有限阶代数系数线性微分方程；其有理系数Hankel矩阵有任意大的非零子式。给Cauchy上界，同时保留所选行号控制与坏素数统一秩下降为尚缺命题。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
+
+实际同步：2026-12-09 18:55:22 UTC，Actions run 48379625206 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **de48002a9d8b1e88a22c479a539826a28416134d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
