@@ -13,3 +13,8 @@ root亲读04:04:24.077894@71d1e28a823506587062958378c607e8b997ac01/148036532741�
 题外新增 canonical-process-receipts workflow 仅规范化已存在的重复证据并核规推送；原 producer 与科学数组没有重算。
 本轮 actual pull d609fe043e6da15762bf384bf6ef2305be556541，双 README 仍原 blob；完整路径/哈希见 execution-transcript-archive 索引与本提交 diff。
 继续：真实根部 signedD–Bessel 算子证明、完整低边框反馈和原连续零解。
+
+## 2026-12-09 05:17 UTC — Astra-exact-e68bc6c3-20261206
+R624完整signed-K/Mellin与北355负参考门96c45b50；R625 adfa7712保两真足角函数、完整尾界和南16384负门>.0714，精确BigInt d3ca84b3。实际全势余和全部history仍独立。
+R618负1944域已闭；第五层新255使全实八槽3606/4119，北长Robin两元仍超门。真高Gram>.00013970611，参考Schur正隙>.00020786223，常数相位右逆<7.41480；连续Schur误仍须闭合。
+题外signed-turn-profiles、north-robin-transport及probe/remote-energy workflow只消费旧输入；99153583仅修失败嵌套路径。root最新actual pull05:05:41@5352d1fc，双规未变，详台账。V8 05:01失效/native05:02不可用，已成来源保留；继续完整零与真双握族。
