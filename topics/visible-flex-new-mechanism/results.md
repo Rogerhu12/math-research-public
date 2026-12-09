@@ -327,3 +327,5 @@
 - [首个负曲率物理开条带严排旧弯曲物的精确半转](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)：在.997<r<.998所有旧世界修正为零，两镜法测地的同距K首系数差4ad²。已付有限g/宏仍属原物；新物须释放出生带或换肩，冻结轴对称负领也不给局部非轴核。
 
 - [Actual wide-head mismatch and larger complete height budget](results/R940-the-first-wide-head-polar-match-fails-and-a-larger-proven-height-budget-allows-new-controls.md): failed nine-control return, independent limit overshoots, and a new proven R≤1.47/H≤2.7/pipe.4 class feeding thirteen actual controls.
+
+- [整嵌入截面给定固定共同张量与固定实际面积；九次同一参考配准后独立峰误差.691963，另一正靶物试.648781](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
