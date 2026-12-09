@@ -409,3 +409,7 @@
 2026-12-09 11:39:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1526。固定有限old Schwartz字母表通过同一有限Heisenberg标架代数化；源norm-one环面积分在真实Gaussian与unit角色上逐项抵消，七处加性Fourier只除七幂。任意七幂挠点的同向对称theta提升给联合p整值。以R=[Dp^m]Z将p^m q^-1化为真整映射D adj(q)，再用[2]消去对称Pic0二挠，使整壳所有项落同一刚体线丛。原通常主部无限迫使完整角对数section H_m属于p^{2m}，由prime-to-p挠点稠密推出全部系数的整除。完整division/Jacobi矩阵已列明；各项自身核极先消去，尚须找无穷研究p上的一个存活系数，零因子不同不自动给线性独立。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 11:39:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 11:57:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1527。将完整三dyadic微分在1、δ基底清固定分母，得到四个固定M(E)×函数。用原全90标的固定点约化定理一次选择Q和额外固定好素位，使两权的真实原极留下同一非零valuation；p-adic AST的irrational-slope排除对数相消，所以所有大研究p在Q、[ω]Q的原积分矩阵非退化。另对全E微分有C(G_sν)=G_1ν，原中心零与μ6排前六位，而绝对收敛第七幂Hecke Euler积证第六位非零；故Néron参数原函数首个p分母严格在7p。此固定正面端点含额外ramification，尚未等于原Robert导数；7p项也不替代T_p的第三、四位。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 11:57:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1527（同一固定MW端点的两个原对数原函数及精确首个Cartier分母）**。将完整三dyadic微分在1、δ基底清固定分母，得到四个固定M(E)×函数。用原全90标的固定点约化定理一次选择Q和额外固定好素位，使两权的真实原极留下同一非零valuation；p-adic AST的irrational-slope排除对数相消，所以所有大研究p在Q、[ω]Q的原积分矩阵非退化。另对全E微分有C(G_sν)=G_1ν，原中心零与μ6排前六位，而绝对收敛第七幂Hecke Euler积证第六位非零；故Néron参数原函数首个p分母严格在7p。此固定正面端点含额外ramification，尚未等于原Robert导数；7p项也不替代T_p的第三、四位。[完整证明](results/R1527-two-original-logarithmic-primitives-at-one-fixed-mordell-weil-endpoint.md)。
+
 - **R1526（全部平衡七角色强制的共同整椭圆截面）**。固定有限old Schwartz字母表通过同一有限Heisenberg标架代数化；源norm-one环面积分在真实Gaussian与unit角色上逐项抵消，七处加性Fourier只除七幂。任意七幂挠点的同向对称theta提升给联合p整值。以R=[Dp^m]Z将p^m q^-1化为真整映射D adj(q)，再用[2]消去对称Pic0二挠，使整壳所有项落同一刚体线丛。原通常主部无限迫使完整角对数section H_m属于p^{2m}，由prime-to-p挠点稠密推出全部系数的整除。完整division/Jacobi矩阵已列明；各项自身核极先消去，尚须找无穷研究p上的一个存活系数，零因子不同不自动给线性独立。[完整证明](results/R1526-a-common-integral-elliptic-section-for-all-balanced-seven-tests.md)。
 
 - **R1525（保留原225曲线的平衡七角色与有限层有向同余）**。取AI(ψ300ν)与Ων=Ω/ν，primitive因子严格为ψ225和ψ400ν²；原2、3、5及惯研究p的全部测试不变。七处两单位Schwartz函数给完整wild Fourier筛；真实normalizer/intertwiner比值z^e(1−z′)/(1−z)将Hermitian两Euler因子转为有向(1−ψ225(λ)[λ]/7)²。故原通常Sha_p无限迫使每个新族的首导数为零，并逐ν、逐m给整权norm-p^{2m}壳角对数和属p^{2m}。新结论不假设统一斜率误差；联合全局整theta标架与存活壳系数仍需证明，局部矩阵值不代替全局theta值。[完整证明](results/R1525-balanced-seven-characters-fix-the-original-curve-and-its-finite-signed-congruences.md)。
