@@ -4,6 +4,31 @@
 
 [本页在R1484前的完整归档](notes/2026-12-09-open-before-R1484-93f20194e93e.md)保留全部此前公式、未决入口及更早归档，只有相对链接基准作了调整。以下把当前最直接的任务放在前面；归档中的未决命题仍可继续使用。
 
+## R1507：固定导数数列与完整通常 Selmer 上界
+
+另有一条不局限于 $p\equiv-1\pmod{90}$ 的惯性路线。固定原曲线 $C:y^2=x^3+225$、其648个 primitive 标点 $\mathcal A$ 和导子
+$$
+Dx=2y,\qquad Dy=3x^2,\qquad DZ=-x,
+$$
+令
+$$
+J_m=\delta^{-1}\sum_{A\in\mathcal A}
+D^m(Z^2-x)\bigl(x(A),y(A),E_1^*(A)\bigr)
+\in\mathbf Z[1/30],\qquad m\equiv5\pmod6 .
+$$
+对每个惯素数 $p>11$，原非中心临界值满足
+$$
+V_{p,1}=\frac{\delta J_p}{2u(p-1)!},\qquad
+2a+\log_p\#\Sha(C/\mathbf Q)[p^a]\le v_p(V_{p,j})
+\quad(p^{a-1}\mid j).
+$$
+这里 $u=-a_p/(p+1)$ 是已固定的局部单位；证明直接控制完整通常 Selmer 群，保留原旧轨和全部归一。特别地
+$$
+v_p(J_p)\le3\quad\Longrightarrow\quad
+\Sha(C/\mathbf Q)[p^\infty]=0 .
+$$
+每个 $J_p$ 非零并且 $p^2\mid J_p$ 已证。当前需要在无穷多个惯研究素数上排除 $p^4\mid J_p$。绝对收敛 Euler 乘积只保证特征零非零；不得把它当作上述赋值界。将这条原递推与实际标点的一元分式联系、以及用第二枚非中心值读取更高系数，仍在核证。[R1507完整证明](results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md)
+
 ## R1505–R1506：全权固定有理数列及其完整局部约化
 
 R1505把上述水平系数精确联系到同一原始中心 Hecke 值：经固定纯虚周期的代数归一，得到对每个 $n\ge0$ 都属于 $\mathbf Z[1/30]$ 的固定数列 $I_n$。这是两个实际除法函数、全旧标记和整 Gauss–Manin 向量场给出的全权整性。令 $r=p+1$，则
