@@ -1,0 +1,12 @@
+{
+  "source_run": 48179323042,
+  "source_artifact": 16225958217,
+  "source_archive_sha256": "6d7ddf9b67bb1f861bf18b9c8b3b3684e2edbc437ca0d36d240187a674567617",
+  "sources": {
+    "r940_check_every_sparse_relative_log_signed_focal_rolling_and_distance_row_on_the_real_torus_jets_before_the_next_full_world_solve": "ca52ec2a34d0b0aff50c925511ee32ef05dc24db",
+    "r940_assemble_all_material_coordinate_world_and_free_metric_columns_for_each_actual_log_focal_and_rolling_contact": "7078068d1a6fe6bd68458a127c239a7f819a7d02",
+    "r940_differentiate_the_full_log_tensor_of_physical_material_splines_in_the_proved_global_torus_chart_with_a_shared_free_metric": "33c6625278297e3fb80b7627d80efb582d919de4",
+    "r940_fit_a_single_smooth_periodic_common_metric_to_the_registered_torus_with_positive_coefficients_and_full_matrix_cuts": "623d6f450ea478c97a84d8faebb3ebd09dc3692d",
+    "r940_compute_three_true_material_derivatives_of_the_composed_parallel_torus_and_check_its_three_scalar_residuals": "a5233dc72047715592745efbf30fdc70f42af9cd"
+  }
+}
