@@ -55,6 +55,55 @@ def payload(artifact,summary,centered):
     return artifact["physical_material_coefficients"],artifact["shared_metric_coefficients"],artifact["accepted_world_six"],True
 
 
+def geometrically_selected_materials(model, centered, saved):
+    """Locate certified initial curvature stations in the actual global material chart."""
+    from scipy.spatial import cKDTree
+
+    with np.load(saved) as archive:
+        rows = archive["integer_stations"]
+        radii = archive["focal_bounds"]
+        denom = int(archive["coordinate_denominator"])
+        unit = int(archive["focal_radius_unit"])
+    midpoints = (rows[:, 5:11:2] + rows[:, 6:11:2]) / (2 * denom)
+    station_ids = []
+    for i in np.argsort(radii[:, 1], kind="stable"):
+        if all(np.linalg.norm(midpoints[i] - midpoints[k]) > .085 for k in station_ids):
+            station_ids.append(int(i))
+            if len(station_ids) == 16:
+                break
+    desired = midpoints[station_ids]
+    reference = centered["registered_six"][0]
+    labels = centered["material"]
+    tree = cKDTree(reference[:, 0])
+    initial = tree.query(desired, k=3)[1]
+    trials = labels[initial].reshape(-1, 2).copy()
+    targets = np.repeat(desired, 3, axis=0)
+    best_error = np.full(len(trials), np.inf)
+    best = trials.copy()
+    for _ in range(15):
+        shape, tangent, _ = model.at(Fraction(0), trials)
+        delta = shape[:, 0] - targets
+        error = np.linalg.norm(delta, axis=1)
+        improved = error < best_error
+        best[improved] = trials[improved]
+        best_error[improved] = error[improved]
+        if np.max(best_error.reshape(-1, 3).min(axis=1)) < 6e-8:
+            break
+        rhs = np.einsum("nij,nj->ni", tangent, delta)
+        step = np.linalg.solve(tangent @ tr(tangent), rhs[:, :, None])[:, :, 0]
+        scale = np.maximum(1., np.linalg.norm(step, axis=1) / .035)
+        trials = (trials - step / scale[:, None]) % 1.
+    chosen = 3 * np.arange(len(station_ids)) + np.argmin(best_error.reshape(-1, 3), axis=1)
+    distances = best_error[chosen]
+    labeling = best[chosen]
+    if distances.max() > 2e-6:
+        raise ArithmeticError(("failed true registered-point match", station_ids, distances.tolist()))
+    details = dict(station_rows=station_ids, raw_labels=rows[station_ids, :5].tolist(),
+                   point_radius_uppers=(radii[station_ids, 1] / unit).tolist(),
+                   material_labels=labeling.tolist(), world_center_residuals=distances.tolist())
+    return labeling, details
+
+
 def main():
     ctx.prec=144
     part=int(os.environ.get("PHASE_PART","0"));parts=int(os.environ.get("PHASE_PARTS","1"))
@@ -78,7 +127,14 @@ def main():
     ids=np.unique(np.r_[0,1,receipt["weighted_markers"]["stations"],
                         np.argsort(-final_log.max(axis=0))[:32],np.argsort(-focal.max(axis=0))[:32]]).astype(int)
     grid=surface.family.chart.grid(49,31,(.2717,.8179))
-    z=np.vstack((f["material"][ids],grid))
+    original_focal=np.max(abs(centered["curvatures"][24]),axis=-1)
+    ids=np.unique(np.r_[ids,np.argsort(-original_focal)[:12]])
+    source_net=next(Path("verified-initial-cover").rglob("directed-initial-position-normal-and-material-grid.npz"))
+    contact_labels,contact_record=geometrically_selected_materials(model,centered,source_net)
+    contact_record["base_intermediate_focal_labels"]=np.argsort(-original_focal)[:12].tolist()
+    if len(contact_labels)!=16:raise ValueError("incomplete curvature-driven material selection")
+    grid_start=len(ids)+len(contact_labels)
+    z=np.vstack((f["material"][ids],contact_labels,grid))
     if len(np.unique(z,axis=0))!=len(z):raise ArithmeticError("duplicate physical material test")
     h=surface.complete_target_jet(model,z)
     h=surface.metric_correction(h,z,shared.reshape(9,6,3),True)
@@ -112,7 +168,7 @@ def main():
         active=np.unravel_index(abs(lg).argmax(),lg.shape)
         k=np.unravel_index(abs(cur).argmax(),cur.shape)
         computed=dict(j=int(j),time=float(t),log=float(abs(lg[active])),
-              relative_gram=float(abs(np.expm1(lg)).max()),rms=float(np.mean(lg[len(ids):]**2)**.5),
+              relative_gram=float(abs(np.expm1(lg)).max()),rms=float(np.mean(lg[grid_start:]**2)**.5),
               active_metric=[int(i) for i in active],curvature=float(cur[k]),focal_radius=float(1/abs(cur[k])),
               active_curvature=[int(i) for i in k],rolling_negative_radius=float(1/pairs[2]),rolling_positive_radius=float(1/pairs[1]),
               signed_rolling_pairs=pairids[1:].tolist(),diameter=float(pairs[0]),diameter_pair=pairids[0].tolist(),
@@ -124,8 +180,8 @@ def main():
         Path(target_prefix+".tmp.npz").replace(target_prefix+".npz")
         print("HELD FULL-TIME TORUS",j,computed["log"],computed["focal_radius"],computed["rolling_positive_radius"],flush=True)
     out=dict(part=part,parts=parts,accepted_reduced_update=accepted_update,certified_source_controls=domains,indices=actual_t,independent_materials=len(grid),
-        retained_old_labels=len(ids),fitted_tensor_global_control_gershgorin=float(positive.min()),
-        actual_target_curvature=[float(K.min()),float(K.max())],true_target_area_finite=float(area[len(ids):].mean()),
+        retained_old_labels=len(ids),retained_directed_initial_stations=contact_record,fitted_tensor_global_control_gershgorin=float(positive.min()),
+        actual_target_curvature=[float(K.min()),float(K.max())],true_target_area_finite=float(area[grid_start:].mean()),
         max_log=max(a["log"] for a in report),max_relative=max(a["relative_gram"] for a in report),
         smallest_focal=min(a["focal_radius"] for a in report),
         smallest_rolling=min(min(a["rolling_positive_radius"],a["rolling_negative_radius"]) for a in report),

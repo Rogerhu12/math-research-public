@@ -291,6 +291,12 @@ jobs:
           github-token: ${{ github.token }}
           name: full-49-phase-world-affine-local-and-material-tensor-correction
           path: topics/visible-flex-new-mechanism/fourth-real
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48215384430
+          github-token: ${{ github.token }}
+          name: latest-entire-initial-torus-intrinsic-grid-and-width
+          path: topics/visible-flex-new-mechanism/verified-initial-cover
       - name: Reconstruct the actual interstitial times and changed material grid
         timeout-minutes: 305
         working-directory: topics/visible-flex-new-mechanism
