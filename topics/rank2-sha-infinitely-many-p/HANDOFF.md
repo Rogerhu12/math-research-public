@@ -21,3 +21,9 @@
 顶层weighted transfer在全部pⁿ精度上满射，所有decomposable norm tests精确读取r∪y、共轭r∪y两行。严格乘法Kummer像强迫唯一具体模p^{n+1}O_Y的射线类群至少1+[Y:K]+max(b_p−1,0)个长度≥n的因子；实际超额正是Leopoldt缺陷加p-ramified torsion的长因子数，未预设Leopoldt。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 17:38:08 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4d5d7d741cf4e38d764f46d8ffdae165be20e2ff**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1548补证：有理Weil首列与实除点域的射线门槛
+
+在Q上用真正Weil首列把cup核单射进一个实除点域J_n=Q(R_n)的严格µ_{pⁿ}群。全Galois交换子与Sah引理支付投影单射；J_n的signature为(pⁿ,(p^{2n}−pⁿ)/2)，原rank-r曲线强迫至少1+r₂(J_n)+r−2+b_p个长射线类群因子。rank2时≤r₂+2的独立上界将给通常有限性。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
+实际同步：2026-12-09 17:38:11 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c7f4b000b40f03cba594fc546e0d19cae93cd39b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
