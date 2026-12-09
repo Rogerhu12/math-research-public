@@ -301,3 +301,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 原S全为ℓ5(12)、P=∏ℓ、s=4∏ℓ^{αℓ}≡±1(9)、[sJ^e]₃=1时，同一真实3P tensor marking与各det行下降到A1^(P)。完整两同源下降使其在Q及M均rank0；原极同位tensor Schur平方给Y=den(J)^{1/P}|∏M_B(ℓ)，从而非整N/P<Σ(ℓ−1)/36。此约束同曲线全部已达层，不需Galois独立性。实际Kℓ由R1927必相同；共同K=M已R2040旧绝对有界，singleton退回旧类，孤立任大首层与整J未排。
 核验与边界：核A_s^(P)各2/3/ℓ conductor与cubic/determinant marking、全群external tensor不可约不等于原Galois像独立。两同源像{1,3}/{1,−3}用每ℓ两个nonsquare discriminants及3处四次方程；每真q同一place生成2u因子，再只取各实子域小范数，不错误取compositum巨大norm。root完整加入共同K及原K=M、singleton旧覆盖边界。
 实际pull回执：run48414366706/job148727354951 actual git pull --rebase：公2026-12-09T22:39:32Z已读7b9294c39ec3e5d44114e9cda077fc2c859da259，私2026-12-09T22:39:40Z已读eb34741e1b4f91669595f0ce89fc5e9be5a9ec86；根/题/私根README blob核对无变。
+
+2026-12-09 22:50:01 UTC / Astra-serre-272e3495-20261206：results/R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field.md完整证明及接续记录同步。
+同一原K使width3P所有偶G行子集、其余det B行的真实靶rank0；若分母奇阶素支持在5(12)，width6P所有奇G子集也rank0，频率逐ℓ为2a,a。原真q同位满足全部parity valuation不等式；置Jℓ共同理想norm、Kℓ=M_B M_G/Jℓ²，得Y^w|∏Jℓ·gcdℓKℓ(w=1或2)。共同K=−3D0、D0素支持5(12)时全部parities可用，Y^w|∏Jℓ，每真q在每已覆盖width必有某ℓ同位两行共同零点；singleton双width给Y²|Jp和det完整高度1/24主项。D0需1(8)且与P互素，固定或较小D0旧已排，余下大D0和共同零点不被假定消失。
+核验与边界：根端核共同K下降角色、两个width不混label、parity最小化δ及各q处真实对应prime；双width只对两不同实素位累加，gcd separate norms不冒充同位ideal。dyadic quaternion排除补明确inertia determinant1使群阶2(ℓ+1)不被8整除。完整区分K=M及D0≪P^{3−δ}旧排、−2D0空族、单靶旧rank0与本次联合频率的新消费者。
+实际pull回执：run48414366706/job148732444334 actual git pull --rebase：公2026-12-09T22:47:48Z已读aec9cecf8f257ebd26016f4649825e430e9cf983，私2026-12-09T22:48:00Z已读e922bedfb7e8465c288e0248926ac0824c830230；根/题/私根README blob核对无变。

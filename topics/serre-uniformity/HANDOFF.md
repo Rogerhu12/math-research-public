@@ -17,3 +17,15 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 two-width已推7b9294c39ec3e5d44114e9cda077fc2c859da259并回读。本次多S母稿完成，紧接parity/doubled-frequency稿12aad24066088ba99e0419234aa810d5cbeaf1fa已读完整。它的−3D0支须(D0,P)=1、D0≡1(8)，D0=1或D0≪P^{3−δ}是旧覆盖；−2D0由原2惰直接空。API恢复，native仍offline。height唯一127具体诊断即将收束，后转J立方辅助mod3字符的变量p子族；global专职查旧覆盖和真正全局缺口。
+
+## 本次完成：common_rotation_parities_two_physical_widths
+
+**R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field.md)。同一原K使width3P所有偶G行子集、其余det B行的真实靶rank0；若分母奇阶素支持在5(12)，width6P所有奇G子集也rank0，频率逐ℓ为2a,a。原真q同位满足全部parity valuation不等式；置Jℓ共同理想norm、Kℓ=M_B M_G/Jℓ²，得Y^w|∏Jℓ·gcdℓKℓ(w=1或2)。共同K=−3D0、D0素支持5(12)时全部parities可用，Y^w|∏Jℓ，每真q在每已覆盖width必有某ℓ同位两行共同零点；singleton双width给Y²|Jp和det完整高度1/24主项。D0需1(8)且与P互素，固定或较小D0旧已排，余下大D0和共同零点不被假定消失。
+
+根端核共同K下降角色、两个width不混label、parity最小化δ及各q处真实对应prime；双width只对两不同实素位累加，gcd separate norms不冒充同位ideal。dyadic quaternion排除补明确inertia determinant1使群阶2(ℓ+1)不被8整除。完整区分K=M及D0≪P^{3−δ}旧排、−2D0空族、单靶旧rank0与本次联合频率的新消费者。
+
+本次实际同步：run48414366706/job148732444334 actual git pull --rebase：公2026-12-09T22:47:48Z已读aec9cecf8f257ebd26016f4649825e430e9cf983，私2026-12-09T22:48:00Z已读e922bedfb7e8465c288e0248926ac0824c830230；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+多S母稿2d96ad849aeb85d2bcb353e6ac001350d84f78bb已回读，本次parities继续同位G12必要条件。尚未证明Jp=1一般p，也未排孤立大p。队列：pole-type母阶a223bb58...、canonical节点939cca...均根端已读；mirror Cl/3稿27b47fee...、cubic resolvent Cl/2稿725ead6c...根端刚读完；无类数假设ray稿9fbf28f4...与唯一127稿ab28a715...已缓存待读。height转原局部τ交比首项，目前ν≥2及部分ν1型可能全零，未把可能性写已证；global继续全局查重。
