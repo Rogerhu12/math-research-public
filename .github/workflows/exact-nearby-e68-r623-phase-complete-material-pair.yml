@@ -1,0 +1,91 @@
+name: Combine the measured compact phase and both signed material reactions
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-phase-complete-material-pair.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_parameter_and_field_skew.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_joint_material_reaction.py
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48297225414
+          artifact-ids: '16281650406'
+          path: ${{ runner.temp }}/material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48300569983
+          artifact-ids: '16283880096'
+          path: ${{ runner.temp }}/material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48299338984
+          artifact-ids: '16282431780'
+          path: ${{ runner.temp }}/material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48268854733
+          artifact-ids: '16266371545'
+          path: ${{ runner.temp }}/material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48307872722
+          artifact-ids: '16285984416'
+          path: ${{ runner.temp }}/material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48307761249
+          artifact-ids: '16286591637'
+          path: ${{ runner.temp }}/material
+      - name: Combine both sharper direct phase observations and their whole dual prices
+        run: |
+          set -euo pipefail
+          python "$PHYS/r623_joint_material_reaction.py" "$RUNNER_TEMP/material" "$RUNNER_TEMP/result" 'ebe886c1cedb3d9cd82df94d036d184b3adc38a153de47bca87f19c0c356475e' --retained-dual-prices
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/result/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-physical-material-pair-and-phase-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
