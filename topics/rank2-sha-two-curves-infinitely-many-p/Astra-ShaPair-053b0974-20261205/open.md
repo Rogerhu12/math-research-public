@@ -63,6 +63,22 @@ R150已付完整原T²的有限scalar读取：同一个48(p+1)维Manin矩阵经�
 
 R153把两个原T²读数提升为全Qp的规范普通二阶primitive，并在全部p^h精度保持同一scalar系统和单位minor。其cochain obstruction因真整族存在已经exact，不能将这个必灭的类当非零输入。绝对period与唯一Euler相匹配后，两个原读数等于CLS原单素H系列在X=p的二阶导数乘明确单位；main conjecture仍只给特征理想。还须证明至少一个完整primitive的值对无穷研究p非零；已知两个有理点不自动给所需derived class或Selmer dimension。
 
+## 同一原Robert函数的反向一次log读数
+
+R155的完整reverse Katz branch满足
+$
+ B'_d(1)=-\frac{1-\delta/\pi}{4d\lambda}
+ \int_{\mathbf Z_p^\times}\frac{\log_p y}{y}\,d\mathcal U_d(y),
+ \qquad
+ \mathcal U_d(a+p^n\mathbf Z_p)=\delta^n\log_p g_d(aS_n).
+$
+这是同R6原函数的bounded unramified measure，保完整old marks、Igusa投影、两Euler因子及明确的Katz符号约定。Agboola2007控制直接给
+$
+ \operatorname{ord}_{s=1}B_d(s)\ge1+\operatorname{corank}_{\mathbf Z_p}\Sha(E_d/\mathbf Q)[p^\infty].
+$
+所以无穷不同研究p上至少一个完整一次log积分非零也足够，允许有限正估值。已另证明所有充分大split p、所有深度及每个unit label的真odd-pair mass非零：它是$\delta^n/(2p)\log(u^p/\sigma u)$，其零等价g_d的该torsion值为根unity，Hindry定理排除除固定有限torsion集以外的情形。这个逐pair非零仍不控制指定一次log权的整体极限；不得将个别代数数log的单射性或一般derived-unit存在性当成所需完整非零。
+
+
 ## 超奇异素数的另一准确入口
 
 Pollack–Rubin Th7.3与Lemma8.3使某个原signed特征级数的实际T阶恰2足以推出通常完整Sha[p∞]有限。仍须对无穷不同inert p证明这一精确阶，或直接usual Selmer corank=2。Castella arXiv2502.19618v2的leading-vector等式已假设Sha有限和strict regulator非零，不能从该等式反推其假设；strict秩1核是p进线，非单个有理点。详[本轮原文范围](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。

@@ -525,3 +525,8 @@
 ## 第154补篇
 
 [154：整个未投影的原radial theta严格等于J(B_q)·f₃₂(X^(219q))。每个q-residue line上的32个mod8状态均布使全部齐次尺度log消去；两类odd Hecke素数及3/73、q本身都处理。q幂用真两坐标(x′,y′)=(a_qx−y,qx)，初值y₁=0由全部projective行因子积4dk²付清。保实际非零J75=6 mod13。原scalar仍未供非零；该肯定式说明完整raw输入也在E1 cusp线，不能靠‘未先投影’绕过旧Eisenstein障碍。](results/R57-one-hundred-fifty-fourth-supplement-the-complete-radial-theta-is-the-original-level-thirty-two-form.md)
+
+
+## 第155补篇
+
+[155：两原曲真正reverse Katz整支精确为同R6 Robert函数g_d的étale p-power点log测度之逆坐标Mellin；U_d(a+pⁿ)=δⁿ log g_d(aS_n)全层bounded，B′_d(1)=−(1−δ/π)/(4dλ)∫log(y)/y dU_d。全有限角色插值、Igusa unit投影、两Euler因子、BK printed sign与绝对period均付。Agboola2007控制给ord B≥1+corank通常Sha，完整积分非零即有限。Hindry半阿贝尔torsion定理另使所有充分大split p的每个真odd residue mass非零，但这不排完整一次log加权相消。](results/R57-one-hundred-fifty-fifth-supplement-the-reverse-katz-derivative-on-the-original-robert-function.md)
