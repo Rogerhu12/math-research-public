@@ -17,3 +17,9 @@
 实际同步：2026-12-09 07:19:43 UTC，Actions run 48251034282 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b34a5e9177312eac0a7612c14a6392deeaa6c8a3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 07:19:45 UTC，Actions run 48251034282 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c7c793ab63b3a91230f39617bc1360c5d3d5ee5c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1498：原两theta图的全部平移椭圆分量及primitive Fourier逆的精确整分母
+
+在原完整有限相位下分类全部仿射椭圆零分量：两图共有27条原轴纤维，S在其中3条为二重，X另有且仅有3条斜纤维；原两个bad条件在这些真旧标逐项保留。除去相应sigma因子后得到无任何平移椭圆分量、原点阶四的正Hermitian截面，并用实际辅助惯素Frobenius及Hurwitz限制其torsion零点。MST原普通sigma与固定有限Taylor射影理想给所有深度的完整加法Fourier零点和精确赋值。每一exact conductor p^n的完整primitive Galois轨上，原theta逆及该轨idempotent都恰需p^{n+1}整分母。任意加法平移仍须另证保留原乘法log条件；此谱计算未给无穷研究p的非零。[完整证明](results/R1498-all-translated-elliptic-components-and-the-exact-primitive-fourier-inverse.md)。
+
+实际同步：2026-12-09 07:22:18 UTC，Actions run 48251405087 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f2e7c7dfc5b69a54561acf92cc77cbe5dc3deaf7**；相对前次已读提交，根 README 与本课题 README diff 均为空。

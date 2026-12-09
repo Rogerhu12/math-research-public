@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1498（原两theta图的全部平移椭圆分量及primitive Fourier逆的精确整分母）**。在原完整有限相位下分类全部仿射椭圆零分量：两图共有27条原轴纤维，S在其中3条为二重，X另有且仅有3条斜纤维；原两个bad条件在这些真旧标逐项保留。除去相应sigma因子后得到无任何平移椭圆分量、原点阶四的正Hermitian截面，并用实际辅助惯素Frobenius及Hurwitz限制其torsion零点。MST原普通sigma与固定有限Taylor射影理想给所有深度的完整加法Fourier零点和精确赋值。每一exact conductor p^n的完整primitive Galois轨上，原theta逆及该轨idempotent都恰需p^{n+1}整分母。任意加法平移仍须另证保留原乘法log条件；此谱计算未给无穷研究p的非零。[完整证明](results/R1498-all-translated-elliptic-components-and-the-exact-primitive-fourier-inverse.md)。
+
 - **R1497（固定Hamilton壳通过真实同源范数恢复原Robert系统）**。固定原Hamilton壳的private split理想，将原E225有理函数的同源范数商精确写成两old拉回及Robert函数的非零整数次幂。右μ6自由轨道给真六次根，范数固定性消去全部未知常数；原导子在2与δ的primitive惯性逐项杀去两old项，故同一TpE系统等于−d倍实际Robert类，smoothing比例在除有限素数后为单位，无t或p损。有限χ导数的两根式域因此完全相同。另从BFK/BKT实际单位矩及Gm Tate比较读取原壳切值log V和纯塔A_p，未声称整个polylog étale比较。固定壳的非零private赋值仍未给无穷研究p上的首导非零。[完整证明](results/R1497-a-fixed-hamilton-shell-recovers-the-original-robert-system.md)。
 
 - **R1496（原Robert首导的惯性剩余、首邻同源与完整Miller乘积）**。把真实(7)-平滑Robert两根式整下降到Bn=K(fp^n)Dn，保留c反号及全部χ权。联合Kummer满射与末层射线无交使辅助惯素ℓ可同时满足Frob=c、v_p(ℓ+1)=n恰好并独立指定两点的真实平移；norm-one圆上的单一幂剩余精确读取原d。首p循环同源的Vélu范数中每个未知归一常数逐s配对消去，继而用固定old点的Miller函数和真实τ(7)权得到−42倍比较。第一层的带i重数主除子经Weil互反给原首导的完整Miller乘积，未损失一个p次幂，所有旧标和指数保留。尚须证明该指定完整乘积对无穷研究p非幂，单项或primitive两点组合非零不替代它。[完整证明](results/R1496-the-marked-inert-robert-residue-and-its-first-isogeny-miller-formula.md)。
