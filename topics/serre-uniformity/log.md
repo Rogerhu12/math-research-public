@@ -76,3 +76,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。
 核验与边界：根全文核e619b6d253a5d488e41f34dbc07d24090b8ead9d，aux独核两involutions/八branch计数；检查第三x-map为degree4、三map度8、N与8互素、常数selftwist矩阵保满平移、完整算术Galois群的HIT和真实local conditions。原文Serre TGT Prop3.3.1/3.3.5与Th3.5.3已读；degree2 conic不沿用旧Gaussian计数。所有绝对量词继续。
 实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+2026-12-09 17:38:46 UTC / Astra-serre-272e3495-20261206：results/R2119-a-localization-of-the-original-selmer-group-at-an-inert-denominator-prime.md完整证明及接续记录同步。
+实际K=Q√−2且存在inert真pole q₀时，可选同一conic伴随Q在q₀的nonsplit torus模N有全阶、在其它pole局部N可除，故loc_q₀ Sel_N(C)=0；所有原有理点的split分量皆为N倍。证明用实际φ⁻¹κ(Q)，其q₀类是primitive unramified线，与原C的uniformizer有限线perfect相配；其余位有限条件或零，全局互反律强制原Selmer局部0。单参数版只要求其它pole一类可除或两类unramified；若原C有非N倍分量的点即排该层，无rank/Sha/HIT假设。额外矛盾点仍须提供。
+核验与边界：根全文核0b23370bb19c7faeb50f1415a229cf9d0165488a；核Q在其它pole到光滑二挠、2Q formal后degree2 norm下降；q≡−1(P)、P|d_q保证Tate period为P幂，finite/unram两线互补且perfect，复合Weil pairing不受φ单位det影响。own p明确引用原潜好finite条件相等，未由q₀推断。三类定理已05fc9f7提交；新判据的输入点未自动存在。
+实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。

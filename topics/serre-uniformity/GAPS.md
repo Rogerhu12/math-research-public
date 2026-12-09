@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_minus_two_three_selmer-b9db7e459bca.md](notes/2026-12-08-GAPS-before-original_minus_two_three_selmer-b9db7e459bca.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_minus_two_component_localization-b805d1636701.md](notes/2026-12-08-GAPS-before-original_minus_two_component_localization-b805d1636701.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight.md)：实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。
+[本次完整消费者](results/R2119-a-localization-of-the-original-selmer-group-at-an-inert-denominator-prime.md)：实际K=Q√−2且存在inert真pole q₀时，可选同一conic伴随Q在q₀的nonsplit torus模N有全阶、在其它pole局部N可除，故loc_q₀ Sel_N(C)=0；所有原有理点的split分量皆为N倍。证明用实际φ⁻¹κ(Q)，其q₀类是primitive unramified线，与原C的uniformizer有限线perfect相配；其余位有限条件或零，全局互反律强制原Selmer局部0。单参数版只要求其它pole一类可除或两类unramified；若原C有非N倍分量的点即排该层，无rank/Sha/HIT假设。额外矛盾点仍须提供。
 
 ## 2. 仍须证明的原命题
 
