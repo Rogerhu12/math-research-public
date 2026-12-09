@@ -303,3 +303,38 @@ failure fields.
 | 2026-11-27-complete-original-Theta-rows-inputs.json | 6d8cd8cce97bb86f8f1fde2b722b5b095cee201e / a0daf3f0a8516095f76bbe0c4dbfa5acca0b06b7c3d7510c0a04ceebe6d75b0e | 105 / c55702fa5aa3128ba56b8882ff1216db780f2d539277dc836656eb0c41a1eb62 |
 
 The four full originals are fixed at 20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Their combined release is 111237 bytes: 46839 from the first pair and 64398 from the second. Restore the original array schema before an older consumer is run. No scientific producer was repeated.
+
+
+## 2026-12-09 02:49 UTC — exact repeated historical restoration values
+
+The actual sparse checkout and pull at 02:46:43.485504 UTC read main
+24e59efa2394f4be22d51e2fc2e776dac4ad4304. Both rule blobs were unchanged.
+The complete topic tree b992d93d98baa02123eddc039557b87e854f212c had
+18305 blobs / 199995780 bytes. Its current execution inventory identified
+the following byte-identical repeated value tokens. No old scientific
+producer was run.
+
+The unchanged primary is notes/complete_FBc_raw_ci/run-44734581045-1/execution.json at that fixed commit, blob 7088c82867e7e3ab1ab3edfb5891b7eeade5ed9f, 52746 bytes, whole-file SHA256 25f2078a75919a0b9562429b7d76aa9cd0f38f0a2f4b2b06d75a18ac37388145. Its historical_restoration JSON value is exactly 15032 bytes, SHA256 acae684c643307130233b34342ad6f610eee5db364f36c7cffac53d98d9a0cba. Root read it both at main and at the fixed commit and checked equality.
+
+Root replaced only the value token of historical_restoration in each
+following file by an explicit archival descriptor. Every descriptor gives
+the immutable primary, the complete original file locator, blob, size and
+SHA256, and the reconstruction instruction. Inserting the primary value
+back into the descriptor's exact position restores the whole original
+byte for byte. Root checked that inversion and parsed-object equality in
+all seven cases before writing. All current input manifests, unique
+observations, failure fields, old receipt references and README checks
+remain literally unchanged. Restore the value before any old schema
+consumer reads it; do not interpret the descriptor as a fresh experiment.
+
+| Execution under notes | Original blob / bytes / SHA256 | Replacement commit / blob / bytes | Released |
+|---|---|---|---:|
+| collar_volterra_dual_readonly_ci/run-44712172133-1/execution.json | c0ce66ce84fcdab345abaf38678dd941b6f08968 / 46655 / 8ecb283521697c136dc6b9e6e2849f8dda1411531ba13af8997b4034821e74e2 | 009329f2479fe6a3ecfba4f4fa529807ff68362d / e22e6c35cb50d409167cddd74397b857b3d11734 / 32526 | 14129 |
+| low193_signed_loop_ci/run-45917913526-1/execution.json | f13763badd0010bcbad9b4d97d6f1584ef20be5e / 33969 / cd5f70482ff6d133e07f5e8eb21bbb223322f8df3d92f6e6ade0b3453fd47db1 | 7aed3dcd36e51474ffe2d8cb52a89583b5d6bdb7 / 3b2f3ef4b7320be48cf6c49d45ffde5a36f23750 / 19829 | 14140 |
+| low193_parent_moment_ci/run-45761859526-1/execution.json | 412df0c5445a71ef25ff6eb79292466a2c1b29f7 / 33834 / 35a7ec51e3eb1f550ca0d0e628623d12beb3bcb9f0a8fd83f8296f9cef44bc32 | 8fa86c8fc62f0e4137b6f3945c2e0dc658f83050 / 43d60a7387a54c376cace456daa5f66c87610e75 / 19696 | 14138 |
+| low193_verified_green_ci/run-44730452579-1/execution.json | 1b7429fbd7f25cfa08ea9d1fa84593bd2e8757f3 / 33718 / e80f3f6b0702c10a98c11b5ab1acf484caab6e427c6d7754a026ba73dcf68d20 | c47eb901690519f3eadd21e5fa9993aab6d90a1f / 93d89de87cb4f21e95cb28e406f4a3047a4b6f3d / 19581 | 14137 |
+| low193_streamed_defect_ci/run-45802396138-1/execution.json | 128af35dee7ac233f436961170b67550eac71749 / 33601 / 055b698cddfb371be4eb96c594ddbd84c36938e97ea5040916915df1279ac661 | 249382729970af231e4d04cecc5185124a360f25 / c73431abde9aeed70b98640156905e10d12ed417 / 19465 | 14136 |
+| low193_streamed_defect_ci/run-45880363964-1/execution.json | 21bd0092d1caa2014d3bb49eab7ab9f241122e2d / 33154 / 95042f68bad8264aa443c65b67bf59fec02e127192bf65038b6e761b50597afc | 90e12e4a56e29f288ad177bdd9d33eeee398a233 / 7156c08db2ad822a910563f2419115191e184622 / 19018 | 14136 |
+| low_family_budget_ci/run-44723722475-1/execution.json | 1eaf00412f48d8186d44273151c32f0acb4a8e44 / 32610 / 94d2c257a26804f446931907cf891c497525baaba1fec4170e86304b9d680b8b | d3b0916b1ac9fac5381d998b5a6a151773464f91 / f3fc8dc8283a3197f562e4595abac08d2a19d400 / 18469 | 14141 |
+
+The seven replacements release 98957 bytes in total. They remove no unique scientific record. The full originals remain fixed at 24e59efa2394f4be22d51e2fc2e776dac4ad4304.
