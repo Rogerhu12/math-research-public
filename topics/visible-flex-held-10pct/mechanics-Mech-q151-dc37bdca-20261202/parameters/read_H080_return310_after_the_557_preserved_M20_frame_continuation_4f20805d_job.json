@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-return310-after-557-preserved-M20-frame-and-thirteen-tiles",
+  "script": "read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_return310_after_the_557_preserved_M20_frame_continuation_4f20805d.json",
+    "--plan-sha256",
+    "67ba6d06f8ff700ce32220d7586384233a5698278cc0fd00eedb39e6fe3c11fd",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "q151-H060-M28-natural-tangent-checkpoint-readback-v1",
+  "entry": [
+    "scripts/read_H060_M28_original_ordered_natural_tangent_checkpoint_4f20805d.py",
+    "121f07767cffbe69f8dce09aef7ccbff76d4efe3e9b1de221e6bf1b4fe24a713"
+  ],
+  "physical_entry": [
+    "scripts/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py",
+    "7f6d2707d907b2c31b93a7066d0d0515a2cdb53038f4b0d39fd904cd4c4bf0d2"
+  ],
+  "physical_plan": [
+    "parameters/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.json",
+    "42c87fe5d0a67ba65f94117e4cd965039142eeead49e561136253b2bd97de124"
+  ],
+  "physical_job": [
+    "parameters/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d_job.json",
+    "7d5de0198efb71e8dcb3574b1944db28fb85793f971063f2ab3f7f791f71a4e4"
+  ],
+  "expected_execution": [
+    48350524652,
+    148469610462,
+    "44edd46e38812ee552de3153f0cd11f59c7cca0a"
+  ],
+  "archive": {
+    "run_id": 48350524652,
+    "job_id": 148469610462,
+    "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+    "archive_id": 16307489998,
+    "archive_name": "q151-extension-48350524652-1-H060-M28-original-natural-tangent-first-ordered-20-minute-stage",
+    "archive_bytes": 261627793,
+    "archive_sha256": "256af206cf1e2311ad237ae0741e24d4c0e1cea248d137b8b7475e73c83deb63"
+  },
+  "solver_step": "success",
+  "reader_case": "read-H060-M28-complete-84-natural-batches-and-33-final-blocks"
+}

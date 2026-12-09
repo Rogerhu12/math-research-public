@@ -1,0 +1,64 @@
+{
+  "schema": "q151-H080-saved-same-point-replay-force-array-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+    "c8c6082b7145ec6ee3e0b3d22191fa77117ee38def5cb0d724f346153a4aa039"
+  ],
+  "observer": [
+    "scripts/diagnose_H080_neighbour_same_point_physical_replay_4f20805d.py",
+    "2dcaf47efd3d966cc449b83dc870020304d23b14cd65ad6102a8f661dc5469c6"
+  ],
+  "archive_transport": [
+    "scripts/materialize_preserved_H040_original_archives_from_signed_byte_chunks_4f20805d.py",
+    "f691520e8493956b8e9fba2d3df3818e20430771b9fe49d96ad29982ae8969b0"
+  ],
+  "stiffness_N_per_mm": 1,
+  "stiffness_source": [
+    "scripts/contact_H080_neighbour_new_allowed_coordinates_in_the_signed_material_basis_4f20805d.py",
+    "e47288258c1ac3e9b98c99517a9886f0ae7ec1f5224b4c55226cb107f780139d"
+  ],
+  "source_fixed_git": {
+    "diagnostic_source": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+    "original_origin_and_stop": "39705b0648ab17787ec0a16c040f4354faf7e513",
+    "saved_readback": "21e4d88bbb4b92368f0eef31533bf40fc0ab372a"
+  },
+  "stop": {
+    "bytes": 2167,
+    "sha256": "1787841de4aed90246faa8b196125b4a257f2df5ffdca20a463df09051e8ed66"
+  },
+  "scope": "Read only the 17 force arrays already written by the actual original diagnostic job. Preserve its exact NPZ bytes; no contact/frame/material evaluation, no new search or acceptance, and no energy or original W inference.",
+  "case": "read-H080-free275-stored-same-point-replay-forces",
+  "degree": 275,
+  "diagnostic_request": [
+    "parameters/diagnose_H080_soft_free275_same_point_physical_replay_4f20805d.json",
+    "5dce0abd451d079db7d9faa67b5bc67445f3f858578e9bb834d7e2d4c054fcb1"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free275_continue_one_accepted_coordinate_step_and_1567_material_tiles_4f20805d.json",
+    "4b9763eca042feb4cbadba3aab37132007c5724e62e494711675aec2b6442ec9"
+  ],
+  "saved_readback": [
+    "results/runs/48329898832/extension-1-read-H080-soft-free275-after-the-550-physical-coordinate-continuation/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+    "c3f4f7cdaa60f6482926dee1f4e1e9b07fda6fff4ff6d832c4fa07b270a17a81"
+  ],
+  "original_execution": {
+    "run_id": 48350524652,
+    "job_id": 148469610554,
+    "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+    "attempt": 1,
+    "case": "read-H080-free275-saved-force-and-same-point-contact-replay"
+  },
+  "archive": {
+    "run_id": 48350524652,
+    "job_id": 148469610554,
+    "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+    "archive_id": 16309347195,
+    "archive_name": "q151-extension-48350524652-1-read-H080-free275-saved-force-and-same-point-contact-replay",
+    "archive_bytes": 238066,
+    "archive_sha256": "b0eec03174697bf71c358f557f59fe3d3199b512b986b33891bdf6c40e0f3dbb"
+  },
+  "origin": {
+    "bytes": 976,
+    "sha256": "509728cdb2d6fb5af68fa9f875721706d0964efa02a4bc980e7444fe8dfbcf02"
+  }
+}

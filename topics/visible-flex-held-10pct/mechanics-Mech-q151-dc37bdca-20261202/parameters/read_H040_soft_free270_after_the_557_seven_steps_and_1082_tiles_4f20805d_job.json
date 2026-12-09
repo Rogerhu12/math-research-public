@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-557-seven-step-and-1082-tile-continuation",
+  "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_557_seven_steps_and_1082_tiles_4f20805d.json",
+    "--plan-sha256",
+    "2a6b373e023100c8cd1a6b9cb42d2397b855a7e718be2bb117498dce1ce53121",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

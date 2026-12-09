@@ -1,37 +1,75 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 576,
+  "batch": 577,
   "jobs": [
     {
-      "name": "H080-free50-53steps-i53-288tiles-future-radius-growth",
-      "script": "contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py",
+      "name": "read-H060-M28-complete-84-natural-batches-and-33-final-blocks",
+      "script": "read_H060_M28_original_ordered_natural_tangent_checkpoint_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.json",
+        "{task}/parameters/read_H060_M28_complete_84_ordered_batches_and_33_final_blocks_4f20805d.json",
         "--plan-sha256",
-        "8e79d55f83cf9a317fbf2d829fd3b3bdae536ed4c8a17ae01241f260947d51d6",
-        "--cache",
-        "{cache}",
+        "a2e0ea8227d2af697ebd915c0af2d6c990c7be3d60edf10f0ac887559251160b",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     },
     {
-      "name": "plot-six-complete-Q3-C-alpha-histories",
-      "script": "plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.py",
+      "name": "read-H080-free265-stored-same-point-replay-forces",
+      "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.json",
+        "{task}/parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
         "--plan-sha256",
-        "10384d48a635804711d5a5b353f9048a7e1663e3c30ad3d2a71aaf2b65ed398c",
+        "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-free275-stored-same-point-replay-forces",
+      "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free275_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
+        "--plan-sha256",
+        "516fe3cae9bbe12ac567aaec23162f1c310cc52e1a3c6bcea655d3a1c72d9fc2",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-return310-after-557-preserved-M20-frame-and-thirteen-tiles",
+      "script": "read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_return310_after_the_557_preserved_M20_frame_continuation_4f20805d.json",
+        "--plan-sha256",
+        "67ba6d06f8ff700ce32220d7586384233a5698278cc0fd00eedb39e6fe3c11fd",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-after-557-seven-step-and-1082-tile-continuation",
+      "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_after_the_557_seven_steps_and_1082_tiles_4f20805d.json",
+        "--plan-sha256",
+        "2a6b373e023100c8cd1a6b9cb42d2397b855a7e718be2bb117498dce1ce53121",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

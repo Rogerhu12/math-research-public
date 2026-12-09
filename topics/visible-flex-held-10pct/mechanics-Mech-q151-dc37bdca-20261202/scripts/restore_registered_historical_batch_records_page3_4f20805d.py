@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 69296
-REGISTRY_SHA256 = "dd72f427b91fa0ff52c82d89353f1d6ffa63cd9498b636b8eeb42af7824a4ee9"
+REGISTRY_BYTES = 71122
+REGISTRY_SHA256 = "bdfacff32f88a48c56fb4a26462461a22a7a97309b1fc119d43ae32730e05df9"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -206,6 +206,10 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
 ))
 
 HISTORICAL_ADMINISTRATIVE_NOTES = frozenset((
+    "batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json",
+    "batch573_actual_models_and_retained_H020_H080_continuations_4f20805d.json",
+    "batch574_ordered_natural_tangent_and_exact_same_point_diagnostics_4f20805d.json",
+    "batch576_exact_original_capture_input_and_six_complete_phase_histories_4f20805d.json",
     "H080_soft_sync90_657_recent_total_gradient_source_review_4f20805d.json",
     "batch557_actual_H040_fields_and_preserved_contact_continuations_4f20805d.json",
     "batch559_actual_model_scale_and_pose_evidence_with_output_capacity_4f20805d.json",

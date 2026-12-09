@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free265-stored-same-point-replay-forces",
+  "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
+    "--plan-sha256",
+    "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

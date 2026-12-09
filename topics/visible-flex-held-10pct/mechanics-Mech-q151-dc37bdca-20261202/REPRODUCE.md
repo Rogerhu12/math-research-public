@@ -52,17 +52,17 @@ H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job4
 
 唯一job receive-H080-free50-original-570-saved-model-JSON（49字符）直接调用scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py（9381 B/6d95206a…）。plan2252 B/a65f3fca…、job422 B/415d9d1e…只绑定原570实际job、archive和source，原模型worker21769 B/70002cee…及plan3368 B/fbbe2870…登记不变。原JSON复制到original_570_model_reader，附每件完整大小/哈希；required主件是H080_free50_actual_saved_recent_models_and_ordinary_decisions.json。两个既有恢复守卫仅再添这个精确只读CASE，反向去除逐字等8175/e9b73398…和96129/92725bad…，其它CASE不变。
 
-第三页表56674 B/0a46b5bd…、helper17054 B/8826a998…，新增15个历史根级收据的完整dd403来源；原164行及单件来源不变。历史数值、unfinished/prefix标签与已接受结论均按原件保留。完整三签、当前运行和原门限见[572记录](notes/batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json)。
+第三页表56674 B/0a46b5bd…、helper17054 B/8826a998…，新增15个历史根级收据的完整dd403来源；原164行及单件来源不变。历史数值、unfinished/prefix标签与已接受结论均按原件保留。完整三签、当前运行和原门限见[572记录](https://github.com/Rogerhu12/math-research-public/blob/39705b0648ab17787ec0a16c040f4354faf7e513/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json)。
 
 ## 573 已存模型与原工作续算
 
-`export_H080_free50_recorded_model_scalars_573_4f20805d.js`接受工程目录内原模型JSON路径及目标CSV路径，先核5fc21814…全文SHA；输入固定在run48342876840的original_570_model_reader，输出`results/H080_free50_saved_model_scalars_573_4f20805d.csv`（3922 B/ba2aa70e…）。只抽取原19行，无新积分。新H8真实外层`contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py`保留53接受步及未决i53，独立pure核原ed2记录和未来radius记录；H2原0aed入口续12步/1896块。完整请求和哈希见[573清单](notes/batch573_actual_models_and_retained_H020_H080_continuations_4f20805d.json)。
+`export_H080_free50_recorded_model_scalars_573_4f20805d.js`接受工程目录内原模型JSON路径及目标CSV路径，先核5fc21814…全文SHA；输入固定在run48342876840的original_570_model_reader，输出`results/H080_free50_saved_model_scalars_573_4f20805d.csv`（3922 B/ba2aa70e…）。只抽取原19行，无新积分。新H8真实外层`contact_H080_fixed_free50_restore_conditional_radius_growth_after_direction53_4f20805d.py`保留53接受步及未决i53，独立pure核原ed2记录和未来radius记录；H2原0aed入口续12步/1896块。完整请求和哈希见[573清单](https://github.com/Rogerhu12/math-research-public/blob/39705b0648ab17787ec0a16c040f4354faf7e513/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch573_actual_models_and_retained_H020_H080_continuations_4f20805d.json)。
 
 ## 574 有序自然切线与只读定位
 
 H6 `accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py`用固定20分钟软阶段，保存`natural_M28/ordered_checkpoint.json`所指未对称33行块；阶段时间含setup，只在完整两meridian批后退出，可能超过20分钟一个批和写盘时间。实际归档交独立pure核后，下一请求的continued仅引用真实前档，跳过已完成原批。完整84批的final_matrix再接回原物理框架；各数组仅Actions和哈希。
 
-657 `read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py`先恢复登记原geometry ZIP，随后原已完成16/32数组观察。两邻点`diagnose_H080_neighbour_same_point_physical_replay_4f20805d.py`仅比较原saved/live/repeat力；其5件与20分钟CLI明确注册，无search。主清单四job均符合原80字符CASE规则。历史41正文经第三页220项完整恢复，定位不替代原JSON。源码/参数/实际来源见[574记录](notes/batch574_ordered_natural_tangent_and_exact_same_point_diagnostics_4f20805d.json)。
+657 `read_H080_sync657_full_W_and_saved_arrays_with_preserved_geometry_4f20805d.py`先恢复登记原geometry ZIP，随后原已完成16/32数组观察。两邻点`diagnose_H080_neighbour_same_point_physical_replay_4f20805d.py`仅比较原saved/live/repeat力；其5件与20分钟CLI明确注册，无search。主清单四job均符合原80字符CASE规则。历史41正文经第三页220项完整恢复，定位不替代原JSON。源码/参数/实际来源见[574记录](https://github.com/Rogerhu12/math-research-public/blob/39705b0648ab17787ec0a16c040f4354faf7e513/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch574_ordered_natural_tangent_and_exact_same_point_diagnostics_4f20805d.json)。
 
 ## 575 完成H0后的接回
 
@@ -72,4 +72,18 @@ H6 `accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py`�
 
 Free50仍用573原job；精确geometry输入现在与native一样分有token准备和无token安装，backup与目标原ZIP两层全签，原消费检查保持。657自带同原件物化的入口不变。
 
-`plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.py`从原6个完整CSV抄index/degree/leg/C_mm/C_over_C0；每组145行均核原双源驻定标记，原2.5°顺序和转向节点。画线只连接原值，不补点或重新归一化。PNG及小表待实际Actions回读后链接到原六组曲线note；原空间/角步限定仍在REPORT。完整源与哈希见[576](notes/batch576_exact_original_capture_input_and_six_complete_phase_histories_4f20805d.json)。
+`plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.py`从原6个完整CSV抄index/degree/leg/C_mm/C_over_C0；每组145行均核原双源驻定标记，原2.5°顺序和转向节点。画线只连接原值，不补点或重新归一化。PNG及小表待实际Actions回读后链接到原六组曲线note；原空间/角步限定仍在REPORT。完整源与哈希见[576](https://github.com/Rogerhu12/math-research-public/blob/39705b0648ab17787ec0a16c040f4354faf7e513/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch576_exact_original_capture_input_and_six_complete_phase_histories_4f20805d.json)。
+
+## 577 已完成自然矩阵的纯读
+
+自然矩阵job为read-H060-M28-complete-84-natural-batches-and-33-final-blocks；原reader121f0776…不变，plan1451 B/a2e0ea82…、job445 B/3638c3fd…只填574真实执行三元组、正式归档和实际Step7结论。输出actual_H060_original_ordered_natural_tangent_checkpoint.json与restore回执，完整84批才给final_raw。它读取66块并核原对称化，不重新积分原自然H0或545场。
+
+两邻角的诊断NPZ保留17个力/状态数组，后续pure不得从缺失的能量标量补推等式。657未来源epoch将把旧i48原工作完整保留并明确标识，不覆盖旧接受史；新paired接受必须由真实新试点功产生。旧模板/未绑定实现均不算执行结果。
+
+四行政原文经第三页224项精确恢复；本次helper只四个明确admin名称与两表常量变化。完整源码、参数、数组来源、容量逆改与执行边界见[577记录](notes/batch577_completed_natural_matrix_readback_and_saved_diagnostic_vectors_4f20805d.json)。
+
+六组实际绘图结果由run48357331095/job148494178246生成；sources登记原8输入、6CSV、PNG及matplotlib3.10.8。原6CSV和2.5°顺序已完整核对，图可从[当前附图页](notes/actual_phase_history_figures_4f20805d.md#完整往返曲线)打开。未重算任何方位平衡。
+
+本批另派四个纯读：两邻角用21130 B/c8c6082b…直接读取574已存17数组；每个2978 B的plan绑定原567六个raw、原1 N/mm刚度断言、真实job/origin/STOP和完整238 KB归档。np.generic递归转成原生标量修JSON输出类型；保存原NPZ逐字副本，material/contact/frame调用均0。活能量、旧投影、W和原尺度oracle未存或未加载，全部留null，不能补成通过结果。
+
+557两原pure入口保持：H8 sync ba9741b0…、H4 soft e8ab4657…；仅将真实run/job/source及七项ZIP填入原模板，不填模板不存在的manifest/solver字段。两参数2343 B/67ba6d06…与3028 B/2a6b373e…。H4 Step12失败不改变其10/11已成功的正式档。五job名称和argv已逐项按原workflow预检，max-parallel4允许第五项排队。

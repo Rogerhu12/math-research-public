@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-M28-complete-84-natural-batches-and-33-final-blocks",
+  "script": "read_H060_M28_original_ordered_natural_tangent_checkpoint_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_M28_complete_84_ordered_batches_and_33_final_blocks_4f20805d.json",
+    "--plan-sha256",
+    "a2e0ea8227d2af697ebd915c0af2d6c990c7be3d60edf10f0ac887559251160b",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
