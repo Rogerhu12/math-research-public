@@ -87,6 +87,8 @@ R157已证明每一étale层的全部primitive odd有限角色和非零，而且
 
 R159将此提高到真反中心完整二维F∈(X,Z)^(1+s)，且F=ZG、G∈(X,Z)^s。两原critical值E21/E32均非零，E_tl的v≤2已足够；原有限层R还等于H⁻¹(z0/z1)(3E21−2E32) modp⁴。bad通常主部迫完整G∈m²，所以可继续寻找完整G的常数或任一一次jet非零，而非只某条轴。所有值仍依研究p，published固定p/变化另一辅助扭的水平非消失不给这两个指定原值的估值界；精确范围见[当前非消失量词](notes/the-quantifiers-in-current-horizontal-hecke-nonvanishing-20261209.md)。
 
+R160现在用同一未扭二阶矩规范为1的level32临界plus symbol，精确读取原χ137及χ876的全Qp二阶矩；它们分别与原reverse B′同零。旧2位quarter-translation、最小level、全twisted symbol非零与LLZ切向因子均已付。Theta转置又将两个实际读数改写为同伴权symbol上一次log/z测试。尚须证明无穷不同split p上这两个指定读数至少一个非零。全twisted symbol非零、m_p(1)=1或两个不相同twist operator的可逆返回trace均不单独排除该指定测试同时为零。
+
 ## 超奇异素数的另一准确入口
 
 Pollack–Rubin Th7.3与Lemma8.3使某个原signed特征级数的实际T阶恰2足以推出通常完整Sha[p∞]有限。仍须对无穷不同inert p证明这一精确阶，或直接usual Selmer corank=2。Castella arXiv2502.19618v2的leading-vector等式已假设Sha有限和strict regulator非零，不能从该等式反推其假设；strict秩1核是p进线，非单个有理点。详[本轮原文范围](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。

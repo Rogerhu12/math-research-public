@@ -550,3 +550,5 @@
 ## 第159补篇
 
 [159：同一ωψ*真反中心的完整二维Katz F属于(X,Z)^(1+s)，s=通常Sha corank；AH原反圆分零线给F=ZG、G∈(X,Z)^s。Kataoka真X_S的pd≤1方阵det，原usual strict核注入及2/d/barπ逐惯性杀shifted-Fitting因子均付，无Sha有限/height假设。t>l真critical E_tl非零且v≥1+s；任一v≤2即有限。原第一层R≡H⁻¹(z0/z1)(3E21−2E32) modp⁴，全部period/Euler留原值，无新辅助导子；仍缺跨p上界。](results/R57-one-hundred-fifty-ninth-supplement-the-full-reverse-centre-and-two-classical-critical-values.md)
+
+- [160：两原reverse B′由同一个level32 θ-critical plus eigensymbol的χ137/χ876真二次扭路径读取。AH真零线使reverse→cyclotomic切向因子2，LLZ真Kato二阶导数为4Ωp u(0)B′；不把crystalline period或Qp×比例当p-unit。Agboola2011 rank-zero E1给未扭二阶矩非零，唯一规范为1。twist全symbol以各坏导子prime的真实球面返回trace证非零；219在旧2位用u(1/4)及U2=0落回最小level32·219²。Theta转置另把相同路径精确写为伴权symbol的一次log/z读数；两指定矩同时为零尚未排除。](results/R57-one-hundred-sixtieth-supplement-the-critical-kato-derivative-and-two-original-quadratic-twist-paths.md)
