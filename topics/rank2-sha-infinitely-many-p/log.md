@@ -241,3 +241,7 @@
 2026-12-09 19:55:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Joint auxiliary-prime densities for the three fixed points。真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:55:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：The common usual Sha factor for all ordinary study primes of 389a1。Zhang原定理覆盖研究p在辅助场任意分裂型；全部ordinary p除有限例外，所有固定BFH场的orbit阶偏移同为H_p=半个usual Sha阶或无穷。完整两sign积分结构与M∞=0付清，密度一适用范围未被当作密度一有限性。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556。全部充分大ordinary p上的同一weight行以真正norm twists与原双Katz测度比较，Gauss、两endpoint Euler和scaled Fricke完整保留；坏usual Sha强迫W0∈p⁴、W2∈p²，深层至少p−2项二阶增长当且仅当有限侧。无穷p非零仍未完成。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 19:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
