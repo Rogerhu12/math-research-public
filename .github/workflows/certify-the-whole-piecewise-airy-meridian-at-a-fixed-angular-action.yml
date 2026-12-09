@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   directed-meridian:
@@ -22,6 +23,14 @@ jobs:
             topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json
       - name: Install directed arithmetic
         run: python -m pip install 'python-flint==0.8.0'
+      - name: Restore the exact parent certificate and its remaining mode addresses
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48225376068
+          artifact-ids: 16248120325
+          path: prior
+          merge-multiple: true
       - name: Certify the polar load and continue both meridian responses
         env:
           PYTHONUNBUFFERED: "1"

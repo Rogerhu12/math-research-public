@@ -190,8 +190,9 @@ def spectrum(x,q,cfg):
         E+=abs(slope[i]-slope[i-1])/(4*a*a.sqrt())
     E+=abs(slope[-1])/(4*q[-1]*q[-1].sqrt())
     target=2*Q.pi()/15
-    cutoff=None
-    for n in range(80,1002,2):
+    prior=cfg.get('restored_spectrum')
+    cutoff=prior['all_modes_above'] if prior else None
+    for n in ([] if prior else range(80,1002,2)):
         nu=Q(n*n-1).sqrt()
         X=-q[crossing]*(nu/m)**(Q(2)/3)
         ai,aip,bi,bip=X.airy()
@@ -203,7 +204,7 @@ def spectrum(x,q,cfg):
             cutoff=n
             break
     if cutoff is None:raise ArithmeticError('the global high-mode error bound does not close')
-    print('UNIFORM_ANGULAR_TAIL',cutoff,'error',str(err),'pi/60',str(Q.pi()/60),flush=True)
+    if not prior:print('UNIFORM_ANGULAR_TAIL',cutoff,'error',str(err),'pi/60',str(Q.pi()/60),flush=True)
     def riccati(r,w,dt,nu):
         k=w.sqrt()
         z=(nu*k*dt).tanh()
@@ -241,12 +242,13 @@ def spectrum(x,q,cfg):
         return slope_exit.abs_lower()/(slope_exit.abs_upper()+val_exit.abs_upper())
     misses=[]
     worst=(Q(1),None)
-    for n in range(4,cutoff,2):
+    for n in (prior['finite_misses'] if prior else range(4,cutoff,2)):
         out=trace(n,16)
         if not out>0:out=trace(n,128)
+        if not out>0 and prior:out=trace(n,1024)
         if not out>0:misses.append(n)
         elif out.lower()<worst[0]:worst=(out.lower(),n)
-    return {'all_modes_above':cutoff,'tail_angle_error_upper':str(err.upper()),'strict_tail_gap_lower':str((Q.pi()/60-err).lower()),'finite_misses':misses,'finite_minimum_normalized_derivative':[str(worst[0]),worst[1]]}
+    return {'all_modes_above':cutoff,'tail_angle_error_upper':(prior['tail_angle_error_upper'] if prior else str(err.upper())),'strict_tail_gap_lower':(prior['strict_tail_gap_lower'] if prior else str((Q.pi()/60-err).lower())),'finite_misses':misses,'finite_minimum_normalized_derivative':[str(worst[0]),worst[1]]}
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text())
@@ -255,17 +257,25 @@ def main():
     q=list(map(Q,cfg['potential']))
     q[0]=-B*(1-a*a)/(8*a**3*(1-2*a*a)**2*R)
     ids=cfg['indices']
+    prior=None
+    if cfg.get('only_finite_misses'):
+        prior=json.loads(Path('prior/piecewise-reflection-certificate.json').read_text())
+        if len(prior['spectrum']['finite_misses'])!=32 or not prior['physical']['passes']:
+            raise ValueError('unexpected first-stage certificate')
+        cfg['restored_spectrum']=prior['spectrum']
     out={}
     thick=certificate(cfg,x,q,ids,out)
     path.write_text(json.dumps(out,indent=2))
     if thick is None:
         print('FOUR_PARAMETER_CERTIFICATE_UNRESOLVED',flush=True)
         return
-    geo=physical(x,thick,cfg)
+    geo=prior['physical'] if prior else physical(x,thick,cfg)
     out['physical']=geo
     path.write_text(json.dumps(out,indent=2))
     print('WHOLE_AIRY_MERIDIAN_GEOMETRY',geo,flush=True)
     out['spectrum']=spectrum(x,thick,cfg)
+    path.write_text(json.dumps(out,indent=2))
+    if prior:out['prior_finite_positive']=prior['spectrum']['finite_minimum_normalized_derivative']
     path.write_text(json.dumps(out,indent=2))
     print('ALL_INTEGER_EVEN_HOMOGENEOUS_MODES',out['spectrum'],flush=True)
 
