@@ -37,3 +37,12 @@
 固定最小R=T=Z_p经忠实像环与两列模型，完整支付 finite-flat、determinant、389最小条件及非交换nilpotent切空间；真 q-unram E块准确为 T_pE⊗有限trivial乘数群，允许全部非自由初等因子。仍需实际Heegner迹在乘数空间中的非零。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
 
 实际同步：2026-12-09 20:47:35 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dc0e07e77404a4c48d306118ce94db914dc578b6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+
+### 持续工作位置及执行恢复记录（2026-12-09 20:47 UTC 后）
+
+本机工作树仍为 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717。20:17的原生重试仍为exec-server启动失败；20:45的原生状态调用也未启动成功，20:47:06再次实际重试得到exec-server WebSocket HTTP 502。继续按根授权通过小文本提交保存完整源，Actions已在20:47:21、24、32、35实际partial clone/pull，非快进均立即rebase后再推至成功，非只调用API声称pull。两README差异持续为空；当前已读提交是上列 **dc0e07e77404a4c48d306118ce94db914dc578b6**。
+
+私有QUEUE本课题进行中行在20:01已核，仍为本会话/2026-12-07；未改动其他课题。原open页逐字归档提交 da895e7a916d839a3527d2757d6ea928648be2c5，现页更新提交 1c99f0132e4f9e0cce0bef5cbc7c9dccb436f01c（15837字节），GAPS补记提交33ecafe76a889758e57bb1dc5a733138d6f62661。特别纠正坏惯性端点只给 N_p∈pX，不能令所有非零参数值恒零。
+
+继续分工：literature_and_alternative 正把两固定Euler阶梯与真实首圈残数/同v-Hankel整格接合；audit_frontier 的固定Hecke边界和权二projective首导已写完整源（17a431afe56e5c52b07362d23d50a05bb3dc9418），下一结果号 **R1559** 已保留给此线；global_gap_review 正处理全Cartan乘数坐标的真实q-transverse条件与共同Sha因子。根端比较同矩阵全prime分母账，并检验相对arithmetic-leaf新输入。裸第二primitive在首A/B圈的新增log尚有无条件非零残数，不得用中心坏条件宣称整个p-curvature为零。目标仍未完成，继续实际证明，不停于本交接。
