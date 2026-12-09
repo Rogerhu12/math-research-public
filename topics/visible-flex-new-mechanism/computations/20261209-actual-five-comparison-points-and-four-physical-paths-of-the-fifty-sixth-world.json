@@ -1,0 +1,206 @@
+{
+  "actual_run": 48250025307,
+  "actual_job": 148117835817,
+  "trigger": "3ac94d1205e4835106acca75c8b6e240e1a4bea3",
+  "artifact": {
+    "id": 16258448150,
+    "name": "actual-new-pole-waist-paths-48250025307-1",
+    "size_in_bytes": 8842,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16258448150",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16258448150/zip",
+    "expired": false,
+    "created_at": "2026-12-09T07:13:02Z",
+    "expires_at": "2027-01-08T07:13:01Z",
+    "updated_at": "2026-12-09T07:13:02Z",
+    "digest": "sha256:8f74ef6d17b5f80b285fc37dddb432175ee74814e8a5345f58cd44d1e4653525",
+    "workflow_run": {
+      "id": 48250025307,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "3ac94d1205e4835106acca75c8b6e240e1a4bea3"
+    }
+  },
+  "native_receipt": {
+    "run": "48250025307",
+    "trigger": "3ac94d1205e4835106acca75c8b6e240e1a4bea3",
+    "attempt": "1",
+    "source_blob": "31884b3c95b4723973872531d697bc2ff9aadb58",
+    "config_sha256": "0ddcf6f03bbdf0204f71c34c4357b795c6a467599b185238ee7cc09486c95b53",
+    "original_configuration_sha256": "c763f005203d1b4b44786b0c3fa25c05b7311701553b041d458e1747fdabd7c5",
+    "current_dependency_blobs": {},
+    "status": "completed",
+    "outer_wall_ns_including_import": 2015151809
+  },
+  "actual_new_result": {
+    "status": "actual_new_path_diagnostic_complete",
+    "actual_world_sha256": "f51620e57991c34d1cfa47607363c9d7d5b7ec8ac2c2ce90f98454644c171701",
+    "actual_comparison_sha256": "1342f1b8a7393a0f86b41a277e42058556d1dd99331973c3253bd80402c661f9",
+    "actual_state_sha256": "9e72ee82445758c164a181bde4027b3fa5e74c710b79854c47d0187e224cee29",
+    "actual_comparison_layers": 89,
+    "actual_diameter_bound": 9.413728733549455,
+    "actual_normal_radius": 0.9413728733549456,
+    "inverse_history": [
+      {
+        "iteration": 0,
+        "maximum_actual_residual": 0.0016315188432189458
+      },
+      {
+        "iteration": 1,
+        "maximum_actual_residual": 0.0000013372370616225973
+      },
+      {
+        "iteration": 2,
+        "maximum_actual_residual": 1.2327599376982508e-12
+      },
+      {
+        "iteration": 3,
+        "maximum_actual_residual": 1.6889540143038759e-18
+      }
+    ],
+    "actual_material_points": [
+      [
+        -0.0007483617083586247,
+        0.0012143545995347614
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "actual_world_endpoints": [
+      [
+        -0.010300880568819632,
+        4.446662673823114,
+        -0.01054407465215415
+      ],
+      [
+        4.138237111797755,
+        1.0800000000000003,
+        0
+      ],
+      [
+        6.657001339060997e-16,
+        1.0800000000000003,
+        1.022438215359652
+      ],
+      [
+        -4.138237111797755,
+        1.0800000000000003,
+        0
+      ],
+      [
+        -1.1106567054941507e-15,
+        1.0800000000000003,
+        -1.022438215359652
+      ]
+    ],
+    "pole_to_waist_chord_lengths": [
+      5.342742386727341,
+      3.5215871533915393,
+      5.326761329918641,
+      3.5154592046349302
+    ],
+    "physical_path_quadratures": [
+      {
+        "subintervals": 64,
+        "Gauss_order": 16,
+        "new_curve_samples": 4096,
+        "physical_path_lengths": [
+          6.046875095779239,
+          5.672643457556671,
+          6.027871182307165,
+          5.657444315233847
+        ],
+        "minimum_sampled_speed": [
+          2.5868080905629123,
+          2.749719701680293,
+          2.5849874073684833,
+          2.7573595154682433
+        ],
+        "maximum_sampled_acceleration": [
+          90.50441653402893,
+          82.83838794499398,
+          90.1058710213399,
+          78.42956111516779
+        ],
+        "no_directed_quadrature_claimed": true
+      },
+      {
+        "subintervals": 128,
+        "Gauss_order": 16,
+        "new_curve_samples": 8192,
+        "physical_path_lengths": [
+          6.046875098385295,
+          5.6726434482928445,
+          6.027871184534654,
+          5.6574443096697395
+        ],
+        "minimum_sampled_speed": [
+          2.5868755929741667,
+          2.749258184001239,
+          2.585133605678356,
+          2.757351693669188
+        ],
+        "maximum_sampled_acceleration": [
+          90.87548196967407,
+          82.8634612560079,
+          90.36589966236212,
+          78.35662983294134
+        ],
+        "no_directed_quadrature_claimed": true
+      },
+      {
+        "subintervals": 256,
+        "Gauss_order": 16,
+        "new_curve_samples": 16384,
+        "physical_path_lengths": [
+          6.04687509874963,
+          5.6726434456782755,
+          6.027871184379928,
+          5.657444309437516
+        ],
+        "minimum_sampled_speed": [
+          2.586717471061413,
+          2.749243927619681,
+          2.584924857555489,
+          2.7571834596164173
+        ],
+        "maximum_sampled_acceleration": [
+          90.6864885373514,
+          82.82283640443258,
+          90.23243762083445,
+          78.42579943823986
+        ],
+        "no_directed_quadrature_claimed": true
+      }
+    ],
+    "changes_between_last_two_quadratures": [
+      3.6433522865308987e-10,
+      -2.6145690057433058e-9,
+      -1.5472600978228002e-10,
+      -2.3222312961479474e-10
+    ],
+    "longest_chord_waist_index": 0,
+    "shortest_trial_path_waist_index": 3,
+    "numerical_pole_to_equal_radius_distance_obstruction": 0,
+    "comparison_orbit_scope": "The current complete comparison pole and equal-radius waist orbit only; an unrelated future registration may move its pole.",
+    "no_finite_quadrature_promoted_to_a_strict_distance_or_metric_lower_bound": true,
+    "no_optimization_no_PDE_no_old_full_grid_no_prior_inverse_grid_repeated": true,
+    "point_array_sha256": "bb1c1f6b7ecb02a34370c6dcf87c9ca3c55ebddd1972d48a782a92108f127b30",
+    "wall_seconds": 1.478277501999969
+  },
+  "scope": "Numerical new paths of the one saved 56/89 pair only. The returned quadratures do not establish directed lengths, and the zero chord-path diagnostic does not rule out a shorter path or a different obstruction."
+}
