@@ -1,7 +1,7 @@
 """Measure intrinsic systolic tests for the current spatially nonconformal comparison tensor, without changing its physical parent or its material chart."""
 import numpy as np
 from flint import ctx,arb
-from directed_terminal_point import a
+from directed_terminal_point import a as enclosure
 from exact_periods import Periods
 from scipy.optimize import minimize
 from registered_wide_world import gfield
@@ -16,10 +16,10 @@ def measure(w):
     # The smallest eigenvalue of each spline coefficient bracket has the simple
     # Gershgorin lower bound below. All entries defining S are binary controls.
     ctx.prec=160
-    E=min((1+a(c[i])-abs(a(c[1]))).lower() for c in coeff for i in (0,2))
+    E=min((1+enclosure(c[i])-abs(enclosure(c[1]))).lower() for c in coeff for i in (0,2))
     v,b=np.split(par['logdensity'],2)
-    f=a(w.base.f.A)/(.5*sum(a(j) for j in w.base.f.Z))*(-sum((a(p)**2+a(q)**2).sqrt() for p,q in zip(v,b))).exp()
-    S=[[a(k) for k in rr] for rr in par['S']]
+    f=enclosure(w.base.f.A)/(.5*sum(enclosure(j) for j in w.base.f.Z))*(-sum((enclosure(p)**2+enclosure(q)**2).sqrt() for p,q in zip(v,b))).exp()
+    S=[[enclosure(k) for k in rr] for rr in par['S']]
     M=[[sum(S[i][k]*S[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
     det=M[0][0]*M[1][1]-M[0][1]*M[1][0];mineig=det/(M[0][0]+M[1][1])
     N=2+int(np.ceil(np.sqrt(float((min(M[0][0],M[1][1])/mineig).upper()))))

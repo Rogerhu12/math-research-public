@@ -164,10 +164,11 @@ def main():
                  world_grams=[[[str(v) for v in row] for row in g] for g in G])
         record.append(rec)
     ans=dict(material_label=z.tolist(),endpoint_times=[0,1],evaluations=record)
+    report(out,'two-directed-registered-endpoint-first-forms-and-the-common-metric-lower-bound.json',ans)
+    print('directed physical endpoint Gram conflict at the very same exact material point',record,flush=True)
     from intrinsic_torus_length_gates import measure
     ans['complete_target_intrinsic_length_tests']=measure(w)
     report(out,'two-directed-registered-endpoint-first-forms-and-the-common-metric-lower-bound.json',ans)
-    print('directed physical endpoint Gram conflict at the very same exact material point',record,flush=True)
     u=ans['complete_target_intrinsic_length_tests'];print('full target intrinsic length tests',u['global_length_lower'],u['measured_area_modulus_upper'],[x['held_length'] for x in u['candidates']],flush=True)
 
 
