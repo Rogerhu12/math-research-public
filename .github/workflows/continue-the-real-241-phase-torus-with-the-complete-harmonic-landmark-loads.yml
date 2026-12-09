@@ -8,6 +8,9 @@ on:
       harmonically_relabel:
         type: boolean
         default: false
+      adaptive_contact_run:
+        type: string
+        default: ''
       returned_world_run:
         type: string
         default: ''
@@ -32,6 +35,10 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_search_the_actual_returned_torus_for_off_grid_spatial_and_temporal_contacts_and_rebuild_their_complete_material_bank.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_time_physical_gram_rays_while_fixing_both_landmark_positions_and_releasing_their_tangent_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_to_every_focal_and_rolling_row_and_release_the_two_principal_tangent_stretches.py
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_both_finite_loewner_sides_on_the_actual_supported_torus_while_repairing_new_geometry_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_and_reprice_the_actual_six_physical_layers_and_whole_free_tensor_at_sixty_new_times_and_new_torus_coordinates.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_returned_full_torus_with_local_ambient_tangent_stretches_and_curvature_compensation_on_its_actual_worst_patches.py
             /topics/visible-flex-new-mechanism/scripts/r940_solve_for_supported_physical_torus_deformations_using_the_true_normalized_critical_radius_of_every_opposite_normal_pair.py
@@ -451,11 +458,41 @@ jobs:
           github-token: ${{ github.token }}
           path: topics/visible-flex-new-mechanism/full-four
       - name: Reconstruct the actual physical field on each newly added time and material
-        if: ${{ inputs.audit_returned_world }}
+        if: ${{ inputs.audit_returned_world && !inputs.adaptive_contact_run }}
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_reconstruct_and_reprice_the_actual_six_physical_layers_and_whole_free_tensor_at_sixty_new_times_and_new_torus_coordinates.py
       - uses: actions/upload-artifact@v4
-        if: ${{ always() && inputs.audit_returned_world }}
+        if: ${{ always() && inputs.audit_returned_world && !inputs.adaptive_contact_run }}
         with:
           name: actual-expanded-301-phase-world-fields-and-independent-geometry-after-four-anchored-full-tensor-steps
           path: topics/visible-flex-new-mechanism/complete-independent-301-phase-torus-and-all-supported-world-and-tensor-layers*
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.adaptive_contact_run }}
+        with:
+          github-token: ${{ github.token }}
+          name: expanded-physical-torus-under-verified-finite-loewner-rays-and-new-geometry-contacts
+          run-id: '48261160693'
+          path: topics/visible-flex-new-mechanism/physical-pair-support
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.adaptive_contact_run }}
+        with:
+          github-token: ${{ github.token }}
+          name: actual-radius-and-two-principal-stretches-on-the-301-phase-physical-torus
+          run-id: '48263243285'
+          path: topics/visible-flex-new-mechanism/physical-radius
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.adaptive_contact_run }}
+        with:
+          github-token: ${{ github.token }}
+          name: cross-time-world-rank-and-two-released-material-mark-jets-on-the-actual-301-phase-torus
+          run-id: ${{ inputs.adaptive_contact_run }}
+          path: topics/visible-flex-new-mechanism/physical-latest
+      - name: Search for off-grid focal and tensor defects and recover the complete true control bank
+        if: ${{ inputs.adaptive_contact_run }}
+        working-directory: topics/visible-flex-new-mechanism
+        run: python scripts/r940_search_the_actual_returned_torus_for_off_grid_spatial_and_temporal_contacts_and_rebuild_their_complete_material_bank.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.adaptive_contact_run }}
+        with:
+          name: true-off-grid-contact-and-complete-rectangular-bank-on-the-released-marked-torus
+          path: topics/visible-flex-new-mechanism/true-adaptive-time-and-material-contacts-on-the-returned-cross-time-physical-torus*
