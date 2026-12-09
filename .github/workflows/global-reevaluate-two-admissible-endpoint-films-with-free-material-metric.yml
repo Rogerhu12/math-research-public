@@ -1,0 +1,36 @@
+name: Release both endpoint figures and the full material metric in a thick polarized movie
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-reevaluate-two-admissible-endpoint-films-with-free-material-metric.yml]
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        word: [0,1]
+        level: [0,1]
+    env:
+      WORD: ${{ matrix.word }}
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Run the complete global frame and material-grid budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python3 - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess
+          for p in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","0217a30502532a6d3c1d243f8d77d5343b3b852d","b8b55d2341fe02dee0ef37461d5139119eb8c94f","af2026acd2305350f3330f7995a067aeaa96f97b","be8eecefacdbbf6751098dc9f50cb8e81b3b854d","4b4d487b5bd9e1856e17464ce3ca5c67eef8cd0c"]:
+              b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
+              for n,s in json.loads(b)['files'].items():
+                  if n.endswith('.js'):
+                      assert pathlib.Path(n).name==n
+                      pathlib.Path(n).write_text(s)
+          PY
+          node --max-old-space-size=5280 r1470_free_surface_metric_consensus.js "$WORD" "$LEVEL"
