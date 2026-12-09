@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 46337
-REGISTRY_SHA256 = "80497dce18f8cd3ab8ee3221813f8bf66b1611e8dd98650944d9f654d49c8ab3"
+REGISTRY_BYTES = 48544
+REGISTRY_SHA256 = "d11f8519d565fb0cacea0be3d955e43727e0d67e6e2f0ab3238c1d44829ccebc"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -149,6 +149,14 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
     "free_shell_nested_smoke_4f20805d.json",
 ))
 
+HISTORICAL_ADMINISTRATIVE_NOTES = frozenset((
+    "H080_soft_sync90_657_recent_total_gradient_source_review_4f20805d.json",
+    "batch557_actual_H040_fields_and_preserved_contact_continuations_4f20805d.json",
+    "batch559_actual_model_scale_and_pose_evidence_with_output_capacity_4f20805d.json",
+    "batch561_future_H040_radius_updates_and_full_H060_physical_motion_4f20805d.json",
+    "batch562_actual_657_field_and_local_source_precision_4f20805d.json",
+))
+
 def require(ok, reason):
     if not ok:
         raise ValueError(reason)
@@ -191,7 +199,8 @@ def run(args=None):
         parts = PurePosixPath(name).parts
         batch_record = len(parts) == 2 and parts[0] == "notes" and (
             re.fullmatch(r"batch(?:539|54[0-9]|55[0-6])_[A-Za-z0-9_.-]+_4f20805d\.json", parts[1])
-            or parts[1] == "H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json")
+            or parts[1] == "H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json"
+            or parts[1] in HISTORICAL_ADMINISTRATIVE_NOTES)
         require((batch_record or (len(parts) == 2 and parts[0] == "results" and parts[1] in HISTORICAL_RESULT_RECEIPTS))
                 and name not in entries and all(type(v) is int and 0 < v < 100000 for v in (size, psize))
                 and all(re.fullmatch("[0-9a-f]{64}", v) for v in (digest, pdigest))
