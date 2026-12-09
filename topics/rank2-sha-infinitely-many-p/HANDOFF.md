@@ -45,3 +45,9 @@
 Mehler公式在两个独立Hermite槽上准确给u_n²=35²·6!·(−540)^{n−6}n![Z^n](AF₂)，其中F₂∈t⁶Q[[t³]]是固定代数函数，A、B满足同一rank2 Picard–Fuchs方程而Z=tB/A。Lagrange将每个原层的平方矩变成真代数t中的留数；保留逆周期坐标，不把它假定为代数。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
 
 实际同步：2026-12-09 17:38:19 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **111bc51c15b2bdd89402bd5569ff74a2ab52ced7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1549补证：四个实际Hasse系数与首联合Hermite位的完整Frobenius校正
+
+用H_p、H_{5p}、H_{7p}、H_{11p}构成真整J≡A、K/t≡B模p²，先付除p之前所需模p³精度。原联合首位准确为Res F₂WJ^{p+1}/K^{p+2}dt模p²；Wdt/K₀²在全部超奇异双极处无留数，但完整原高极仍保留，尚未得跨p非零。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
+
+实际同步：2026-12-09 17:38:22 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ad3c49e865e3a9d13c447037da44ecee01718261**；相对前次已读提交，根 README 与本课题 README diff 均为空。
