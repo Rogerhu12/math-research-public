@@ -1,0 +1,38 @@
+{
+  "attempt": "1",
+  "case": "preserve-H040-soft-free270-original-pressure-512-1024-2048-sources",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/preserve_H040_soft_free270_original_512_1024_and_2048_pressure_sources_4f20805d.json",
+      "--plan-sha256",
+      "d2eba996f7495e0281422d9efcb74e3f051a0e441204c3f6f6ba11877e21ed65",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "preserve-H040-soft-free270-original-pressure-512-1024-2048-sources",
+    "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1445, "sha256": "caf4dda9f859a0978b9002870aa88d2dcd9c7147c360bf10bcd323150a140d53"},
+    "original_archive_15896626214_part_0000.npz": {"bytes": 1463009, "npy_raw_payload_sha256": {"archive_bytes.npy": "b18fbfc13222a169b61822c84c1b154c0a315ef3ec905f89085507d9a841e191", "metadata.npy": "1485b170e793d43f11f9fb066311abdbb03f5207ab434d9b1f8e9d2540bea17e"}, "sha256": "839e0d1220c62e3c889e575786e00397656f7b34b1ba4e68065aca6ebb172bac"},
+    "original_archive_15908842509_part_0000.npz": {"bytes": 188304, "npy_raw_payload_sha256": {"archive_bytes.npy": "73eae17620ef32c4ac7cd8a8df80bc477c72c8331e28e9af155dd2525e0a2805", "metadata.npy": "2d63631756bad15a361580b102a7e8f307cb62f38785a72b41f5b90b066cbf8c"}, "sha256": "639347429f26c11900c47846f9bbb944b4b945e09631d10b5fc7b3f7c8756b86"},
+    "original_archive_15920823451_part_0000.npz": {"bytes": 140410, "npy_raw_payload_sha256": {"archive_bytes.npy": "4a8710d8939b310ed365a097909bd10a21fee28d75a2bc36447ca2251be1bb82", "metadata.npy": "7bb1ed4dee5cfd1b4cdf6f272d9a815b876dc462aa682b7126ab8cf39dc41d77"}, "sha256": "6dfcf97a59fb07820d43c8d2e6ccbefe7e1c16c7714eae16738684d2e909ac55"},
+    "preserved_registered_original_archive_byte_chunks.json": {"bytes": 4766, "sha256": "1afe1e725ca62e6ce007e9c37102590e37f86124575c6ee564d9f0d6cac63426"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "76898dba2e1dcbc0bf678d1f024832a1773d5ebc0d0d27f01120babe1fa1a96a",
+  "run_id": "48399218635",
+  "script_sha256": "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "7692afbf9ec9983c474e271a3791457f90bf48c0"
+}
