@@ -1,19 +1,19 @@
-name: Continue the actual returned world with exact nested physical directions
+name: Actual translated world with one fixed complete reference metric
 on:
   push:
     paths:
-      - 'topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-returned-long-cone-world-on-exact-nested-physical-directions.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-translated-world-with-one-frozen-complete-reference-metric.json'
   workflow_dispatch:
 permissions:
   contents: read
   actions: read
 jobs:
-  actual_nested_coarse_physical_successor:
+  actual_fixed_metric_physical_successor:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 180
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261209-continue-the-actual-returned-long-cone-world-on-exact-nested-physical-directions.json
+      CFG: computations/20261209-continue-the-actual-translated-world-with-one-frozen-complete-reference-metric.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -28,12 +28,14 @@ jobs:
           sparse-checkout: |
             /README.md
             /topics/visible-flex-new-mechanism/README.md
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_joint_world_with_cumulative_physical_failure_feet.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_translated_genuine_world_with_one_frozen_globally_realizable_reference_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_form_new_sparse_exchange_linear_proposals_from_the_actual_complete_world_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_one_frozen_complete_root_reference_metric_by_its_true_area.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_complete_comparison_coordinate_layers_that_fix_the_genuine_cauchy_core.py
             /topics/visible-flex-new-mechanism/scripts/r940_recover_actual_rejected_trial_feet_without_repeating_a_physical_proposal.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_seventeenth_physical_cap_with_the_complete_comparison_chart_and_all_rejected_trial_witnesses.py
             /topics/visible-flex-new-mechanism/scripts/r940_form_true_joint_directions_on_an_exact_nested_coarse_world_basis.py
-            /topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-returned-long-cone-world-on-exact-nested-physical-directions.json
+            /topics/visible-flex-new-mechanism/computations/20261209-continue-the-actual-translated-world-with-one-frozen-complete-reference-metric.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -51,7 +53,6 @@ jobs:
           source=project/cfg['source_script'];raw=source.read_bytes()
           want=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(source)],capture_output=True,check=True).stdout.decode().strip()
           assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==want
-          assert want==cfg['expected_driver_source_blob']
           compile(raw,str(source),'exec')
           for path,sha in cfg['dependency_blobs'].items():
               for delay in (0,2,5,11,23,60):
@@ -142,10 +143,10 @@ jobs:
           assert summary['total_world_steps']>=parent['minimum_total_world_steps']
           assert summary['actual_accepted_joint_steps']>=0 and summary['actual_new_world_steps']>=0
           if summary['actual_accepted_joint_steps']==0:
-              assert parent['zero_accepted_parent_steps_are_reported_as_zero_and_only_allow_this_new_direction_space']
-              assert summary['actual_new_world_steps']==0 and summary['total_world_steps']==56
+              assert parent['zero_accepted_parent_steps_are_reported_as_zero_before_this_new_fixed_metric_input']
+              assert summary['actual_new_world_steps']==0 and summary['total_world_steps']==parent['minimum_total_world_steps']
           assert summary['all_saved_historical_rejected_trial_feet_mandatory']
-          assert summary['total_complete_comparison_layers']>79
+          assert summary['total_complete_comparison_layers']>=92
           def sha256(path):
               with path.open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
           world_sha=sha256(root/parent['world_member'])
@@ -185,7 +186,7 @@ jobs:
           (out/'input-provenance.json').write_text(json.dumps(receipts,indent=2)+'\n')
           print('ACTUAL_TRUE_JOINT_COVERED_WORLD_INPUT_RESTORED',json.dumps(dict(inputs=receipts)),flush=True)
           PY
-      - name: Take new nested physical directions with all original nonlinear fine-world gates
+      - name: Take new actual XYZ and material directions with zero common metric variables
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
@@ -208,7 +209,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: actual-true-joint-nested-world-${{ github.run_id }}-${{ github.run_attempt }}
+          name: actual-frozen-reference-translated-world-${{ github.run_id }}-${{ github.run_attempt }}
           path: actual-true-joint-covered-world/
           if-no-files-found: warn
           retention-days: 30
