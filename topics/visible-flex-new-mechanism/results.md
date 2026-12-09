@@ -263,3 +263,5 @@
 - [Actual physical Morse-prefix cut lines and the failed first localization](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md): 48320810644 returns 4.0012617001434357/9.007573582022148, finite-prefix numerical stability only; 48319291647 retains no physically matched improvement. New actual smooth-partition/equality-projected descent starts from those actual prefix targets.
 
 - [精确世界尺度与两侧张量锥降低六截形闭环独立焦与有序球超限](results/R940-continuous_world_scales_reduce_the_geometric_excess_of_the_six_section_harmonic_torus_under_exact_full_tensor_constraints.md)
+
+- [实际103物的全圈共同张量最小误](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md). 152圈的全三分量独立中心只将.417367降至.415151，准许任径靶后仍须改变物形或配准。
