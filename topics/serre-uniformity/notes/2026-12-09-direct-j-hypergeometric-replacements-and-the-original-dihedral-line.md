@@ -224,3 +224,179 @@ This statement concerns the **geometric** fundamental group. It does not assert 
 The lemma does **not** cover cusp monodromy whose semisimple part has several distinct eigenvalues. In that case $z(C)\ge n^2/2$ need not hold: its Jordan blocks must be grouped by eigenvalue, and the preceding bound can decrease. Nor does it cover extra punctures, a ramified parameter cover with additional preimages of the distinguished values, or higher-weight cohomology with unipotent blocks of size greater than two.
 
 These exclusions matter arithmetically. For example, on a cube-$J$ branch a rational cube-root parameter changes the marked base curve and its punctures. Such a construction must be analyzed on that actual base; it is not excluded by the direct-$j$, three-point lemma. Likewise a non-scalar finite cusp part can disappear at particular original pole orders only after proving the required divisibility for those orders. The conclusion here is a precise boundary for a direct weight-one replacement, not the nonexistence of all auxiliary abelian families and not a new bound for an original Serre prime.
+
+
+## 补充：在同一个原参数曲线上更换椭圆族的范围
+
+以下为完整失败路线边界，不计新原素数排除。它分别固定原单极点 Mordell 源与变化二分域的三尖点参数线，并保留所有算术及几何二扭。root 直接核读 Shioda–Schütt 原稿 §§2–4 的模型、唯一奇纤维和三个额外几何二扭；下文 Riemann–Hurwitz、六字母 monodromy、扭函数及原点专门化均自足证明。
+
+## Appendix: an elliptic replacement over the original one-pole Mordell curve
+
+This is a boundary for one proposed replacement of the original elliptic curve. It is not an exclusion of an original exceptional prime.
+
+Let $k$ be a field of characteristic zero and let $C/k$ be a smooth projective genus-one curve with a specified $k$-point $O$. Suppose that an elliptic curve $\mathcal F/k(C)$ has nonconstant $j$-invariant and has good reduction at every geometric point of $C-\{O\}$. Then $C_{\bar k}$ has $j$-invariant zero. On a short model
+
+$$
+             C:\quad y^2=x^3+b,\qquad b\ne0,
+
+$$
+with origin $O$, its $j$-map is necessarily
+
+$$
+             j(\mathcal F)=-\frac{1728x^3}{b}.                 \tag{A1}
+
+$$
+In particular, on the actual invariant curve
+
+$$
+ C_\Delta:\ y^2=x^3-1728\Delta,\qquad
+ R=(c_4,c_6),\qquad c_4^3-c_6^2=1728\Delta,
+
+$$
+it is the original map $x^3/\Delta$. The conclusion concerns a family over the whole original pointed curve; it does not assume that the point $R$ is integral.
+
+## A1. The degree and all ramification indices
+
+Work first over $\bar k$, and embed a field of definition into $\mathbf C$ when using covering monodromy below. Set $f=j(\mathcal F)$ and $d=\deg f$. Good reduction off $O$ makes $f$ regular there. Since $f$ is nonconstant, its unique pole is $O$, of order $d$.
+
+At a zero of $f$, a good integral minimal equation gives
+$f=c_4^3/\Delta_{\mathcal F}$ with $\Delta_{\mathcal F}$ a unit. Its zero order is a positive multiple of three. Likewise every zero of $f-1728=c_6^2/\Delta_{\mathcal F}$ has positive even order. Neither fiber contains $O$. Therefore $3\mid d$, $2\mid d$, and the numbers of distinct points in these two fibers are at most $d/3$ and $d/2$.
+
+Riemann--Hurwitz for $f:C\to\mathbf P^1$ says that the total ramification is $2d$. The three fibers over $0,1728,\infty$ already contribute at least
+
+$$
+       (d-d/3)+(d-d/2)+(d-1)=\frac{13d}{6}-1.
+
+$$
+Consequently $d\le6$. Since $6\mid d$, we have $d=6$, equality in each estimate, and no ramification elsewhere. The three cycle partitions are exactly
+
+$$
+                       (3,3),\quad(2,2,2),\quad(6).           \tag{A2}
+
+$$
+
+This is a function-field argument. It has introduced no statement about the sizes of finite residue characteristics or about the height of a specialization.
+
+## A2. A six-letter verification of the unique map
+
+Let $A,B$ be the branch permutations above $0,1728$. Normalize
+$A=(1\,2\,3)(4\,5\,6)$; $B$ is a matching of the six letters, and $AB$ is a six-cycle.
+
+No pair of $B$ can lie inside one of the three-cycles of $A$: such a pair gives a fixed point of $AB$ (one of its endpoints is mapped to its predecessor by $B$). Thus $B$ matches the first three-cycle to the second. A bijection between two oriented three-cycles either preserves their cyclic orders or reverses them. In the reversing case $BAB=A^{-1}$, so $(AB)^2=1$, contrary to (A2). In the preserving case $A$ and $B$ commute. Hence the transitive monodromy group is the regular group
+$\langle A,B\rangle\simeq C_6$.
+
+It follows that the degree-six map is a cyclic Galois cover. Its deck group fixes $O$, the unique point above infinity. An elliptic curve in characteristic zero with a pointed automorphism of order six has a short equation $y^2=x^3+b$. Indeed a pointed automorphism of a short equation is
+$(x,y)\mapsto(u^2x,u^3y)$; an element of order six forces its coefficient of $x$ to vanish. The invariant field of the order-six group is $\bar k(x^3)$. Thus $f$, which also has degree six, is a fractional linear function of $x^3$. Its unique pole at $O$ makes that function affine.
+
+The points with ramification index three have $x=0$, so the affine function takes zero to zero. The points with ramification index two have $y=0$, hence $x^3=-b$, and they map to $1728$. This proves (A1). In particular it proves uniqueness on the specified pointed curve, not just uniqueness after changing the source curve.
+
+If the pointed curve and the family are over $k$, the equality of functions just obtained descends to $k$. Any short model of the pointed curve over $k$ has its linear coefficient zero. No arithmetic assertion about a chosen sixth root of $b$ is needed.
+
+## A3. The residual representation is the original one up to a quadratic twist
+
+On $C:y^2=x^3+b$ consider
+
+$$
+       \mathcal E_0:\quad v^2=u^3-27xu-54y.                    \tag{A3}
+
+$$
+Its discriminant is $-2^6 3^9 b$, a nonzero constant, and its $j$-invariant is the right side of (A1). Thus it has good reduction at every geometric point off $O$.
+
+Since the common $j$-invariant is nonconstant, it is neither $0$ nor $1728$ in $k(C)$. The usual classification of twists consequently gives
+
+$$
+                    \mathcal F\simeq\mathcal E_0^{(D)}
+          \quad\text{for some }D\in k(C)^\times/k(C)^{\times2}. \tag{A4}
+
+$$
+This twist need not be a constant twist. At any geometric point away from $O$, both curves have good reduction. An odd valuation of $D$ would give a ramified quadratic twist of a good elliptic curve, hence nontrivial inertia $-1$ on its characteristic-zero Tate module and bad reduction. Therefore every such valuation of $D$ is even. The degree-zero condition on the principal divisor of $D$ makes its valuation at $O$ even as well.
+
+Thus the geometric quadratic twisting cover is etale over the complete curve $C_{\bar k}$. There are four such geometric classes, including the trivial one, corresponding to $C[2]$; the nontrivial three must not be discarded. Over $k$ there can also be arithmetic twisting data. We assert neither that the twist is constant nor that its arithmetic character is preassigned.
+
+For $C=C_\Delta$, (A3) has invariants
+$6^4x,6^6y,6^{12}\Delta$. At the actual point $R=(c_4,c_6)$, it is therefore rationally isomorphic to the original $E$, after the usual change from a rational Weierstrass equation to a short one. For every specialization at which the two generic twists are represented by smooth fibers, and every odd prime $p$,
+
+$$
+          \mathcal F_R[p]\simeq E[p]\otimes\chi_R              \tag{A5}
+
+$$
+for the specialized quadratic twisting character $\chi_R$. Hence their projective representations are identical. In particular the original nonsplit-normalizer condition is preserved. Restriction to the original rotation field retains the same pair of projective characters. This family replacement has not supplied a projectively independent residual representation.
+
+The same conclusion applies after a fixed extension of the ground number field: it is a geometric uniqueness statement followed by the genuine arithmetic twist (A4), not a choice of new mod-$p$ phase.
+
+## A4. Exact scope and the classical model
+
+The model (A3) is classical. Shioda--Schutt, *An interesting elliptic surface over an elliptic curve*, Proceedings of the Japan Academy, Series A **83** (2007), 40--45, Sections 2--4, exhibit it on $y^2=x^3-12^3$, with one fiber of type $I_6^*$, and explicitly retain the three extra twists arising from the base's two-torsion. The primary text is [arXiv:math/0611103](https://arxiv.org/pdf/math/0611103); the published DOI is [10.3792/pjaa.83.40](https://doi.org/10.3792/pjaa.83.40). Sections A1--A3 above supply the required uniqueness and specialization argument directly; they do not invoke a new classification theorem.
+
+The hypothesis is good reduction of the generic family away from the single original pole. It is not automatic merely because one specialization happens to have controlled conductor. The argument does not cover:
+
+* a family with additional bad points, whose specialization valuations would need separate control;
+* a nontrivial cover of the base with several points above $O$, including the full level-six curve;
+* higher-dimensional abelian fibers, or higher-weight motives;
+* an isotrivial family;
+* an auxiliary family defined only after a moving extension rather than over this fixed pointed source.
+
+In particular, the elementary Riemann--Hurwitz computation does not prove the needed valuation control at any added bad point. Conversely, using a different elliptic formula on the same original Mordell curve while retaining good reduction everywhere off its sole pole cannot by itself avoid the original projective mod-$p$ representation. This is a completed route audit, with no change to the original uniformity gaps.
+
+
+## A5. The same obstruction on the moving cubic two-division parameter line
+
+There is also a genus-zero version which does not require a fixed Mordell target or a cube $J$.
+
+Let $C=\mathbf P^1_k$, and let $S$ be a reduced divisor of three geometric points forming one Galois orbit over $k$. If a nonisotrivial elliptic curve $\mathcal F/k(C)$ has good reduction off $S$, its $j$-map is the unique Legendre $j$-map with cusp set $S$. In particular, it is the original $j$-map on the parameter line of elliptic curves with one specified irreducible two-division module. Any other such family has the same projective residual representations at its genuine specializations.
+
+Here is the complete verification. All poles of $f=j(\mathcal F)$ lie in $S$. Transitivity and the nonconstancy of $f$ show that all three occur and that their orders are equal. The fibers over $0$ and $1728$, being disjoint from $S$, again have ramification orders divisible by three and by two. Thus $6\mid d=\deg f$. The total ramification for a map from a genus-zero curve is $2d-2$, while the three specified fibers contribute at least
+
+$$
+              (d-d/3)+(d-d/2)+(d-3)=13d/6-3.
+
+$$
+It follows that $d\le6$, hence $d=6$. All the inequalities are equalities. The branch partitions are
+
+$$
+                         (3,3),\quad(2,2,2),\quad(2,2,2).     \tag{A6}
+
+$$
+The six-letter argument from A2 applies with $AB$ now of type $(2,2,2)$. Again $B$ has no pair inside a three-cycle of $A$, because that would give a fixed point of $AB$. It must now reverse the orientations of the two three-cycles: the preserving case gives a six-cycle. Thus
+$BAB=A^{-1}$, and the monodromy is the regular group $S_3$.
+
+The map is therefore the quotient by an $S_3$ subgroup of $\operatorname{Aut}(\mathbf P^1_{\bar k})$. This group permutes the three poles faithfully, so it is exactly the full group of fractional linear transformations preserving their unordered set. Choose a coordinate $\lambda$ taking those three poles to $0,1,\infty$. The invariant field is generated by
+
+$$
+          j_{\mathrm{Leg}}(\lambda)=
+            \frac{256(\lambda^2-\lambda+1)^3}
+                        {\lambda^2(1-\lambda)^2}.
+
+$$
+Both this function and $f$ have degree six. Hence $f$ is a fractional linear function of $j_{\mathrm{Leg}}$. The pole fiber and the distinct ramification indices three and two force that fractional linear function to fix $\infty,0,1728$, respectively. It is the identity. Permuting the three choices of cusp coordinate leaves $j_{\mathrm{Leg}}$ unchanged, so this is uniqueness on the specified parameter line, and the resulting function descends to $k$.
+
+For explicit connection with the original input, take any irreducible separable cubic over $k$, translate its generator so that its roots satisfy
+$\theta_1+\theta_2+\theta_3=0$, and use the three abscissas
+
+$$
+                         r_i(s)=\theta_i-s\theta_i^2.
+
+$$
+Their differences are
+
+$$
+                   r_i(s)-r_j(s)
+                     =(\theta_i-\theta_j)(1+s\theta_k).
+
+$$
+After a common translation to make the sum of the abscissas zero, these define an elliptic curve $\mathcal E/k(s)$ with the prescribed two-division module. Its $c_4,c_6$ have degrees at most two and three, and its discriminant is a nonzero constant times
+
+$$
+                       q(s)^2,\qquad
+                       q(s)=\prod_i(1+s\theta_i).
+
+$$
+The three roots of $q$ are distinct and Galois-transitive; the irreducibility also ensures that none of the $\theta_i$ is zero. At each such root precisely two abscissas coincide, so the fiber has type $I_2$. At infinity this equation has potentially good reduction: the abscissas after dividing by $s$ have distinct limits $-\theta_i^2$. They are distinct because
+$\theta_i=-\theta_j$ would force the third root to be zero. The quadratic twist $\mathcal E^{(q)}$ has good reduction at infinity and type $I_2^*$ at the three roots of $q$. One can see this without a fiber table by multiplying $c_4,c_6,\Delta$ by $q^2,q^3,q^6$: their degrees become at most $8,12,24$, with degree $24$ and nonzero leading coefficient for the discriminant. Thus the model with fundamental line bundle $\mathcal O(2)$ is good at infinity; away from the roots of $q$ it is a unit twist of a good model.
+
+This gives an actual family good off $S$, so the uniqueness assertion is not about an empty family class. Its $j$-map is also the $j$-map of $\mathcal E$. An arbitrary elliptic curve over $k$ with this two-division algebra arises, up to a common affine change of the three abscissas and a quadratic twist, from a point of this parameter line: an abscissa generator in the cubic field has the form
+$a+b\theta+c\theta^2$, and the common translation and scale leave the ratio $[b:c]$. The displayed chart has $b\ne0$, and $b=0$ is its point at infinity.
+
+For completeness, there is no overlooked geometric twisting freedom between two families already good off the same transitive $S$. Their quadratic twisting function has even order at every point outside $S$. Its three orders at $S$ have the same parity by Galois invariance. If this parity were odd, the degree of its principal divisor would be odd, a contradiction. Thus its divisor is everywhere even. On $\mathbf P^1$ the half divisor is a principal divisor defined over $k$, because $\operatorname{Pic}^0(\mathbf P^1_k)=0$. After division by its square the twisting function is in $k^\times$. The two good-off-$S$ families therefore differ only by a constant quadratic twist. The original chart $\mathcal E$ itself need not be good at infinity; its explicit twist by $q$ above accounts for this and must be retained. At an individual actual specialization the comparison with the original curve is still a genuine quadratic twist, so their projective $p$-torsion representations agree.
+
+This second version covers arbitrary moving irreducible cubic two-division fields. Its restriction is the same geometric one as before: all bad points of the generic auxiliary elliptic family must be among the original cusps. It supplies no conductor control for an additional bad point, no conclusion for a single exceptional specialization of such a family, and no restriction on higher-dimensional or higher-weight replacements. It is therefore another route audit, not an original-prime consumer.

@@ -41,13 +41,13 @@ function createSerreContinuation(tools,store,load,text){
   }
   files["open.md"]=insert(base["open.md"].content,"## 已付的新消费者",false);
   files["GAPS.md"]=insert(base["GAPS.md"].content,"## 1. 新缩小的覆盖范围",false);
-  for(const [n,start,end] of [["open.md","## 已付的新消费者","## 正在处理"],["GAPS.md","## 1. 新缩小的覆盖范围","## 2."]]){
+  for(const [n,start,end] of [["open.md","## 已付的新消费者","## 已核对但不计新增覆盖的结构结果"],["GAPS.md","## 1. 新缩小的覆盖范围","## 2."]]){
    if(bytes(files[n])<29000)continue;
    const archive="notes/2026-12-08-"+n.replace(".md","")+"-before-"+kind+".md",body=files[n];
    files[archive]="# 完整接续档\n\n源页："+n+"。正文保留，相对链接按目录调整。\n\n"+base[n].content.replace(/\]\((?!https?:|#|mailto:|sandbox:)([^)]+)\)/g,(_,p)=>"](../"+p+")");
    const a=body.indexOf(start)+start.length,b=body.indexOf(end,a);
    if(a<start.length||b<0)throw Error("Missing archive sections");
-   files[n]=body.slice(0,a)+"\n\n此前完整页面保存在["+archive.split("/").pop()+"]("+archive+")；未付量词均保留。\n\n"+body.slice(a,b).trim().split("\n\n").filter(Boolean).slice(0,12).join("\n\n")+"\n\n"+body.slice(b);
+   files[n]=body.slice(0,a)+"\n\n此前完整页面保存在["+archive.split("/").pop()+"]("+archive+")；未付量词均保留。\n\n"+body.slice(a,b).trim().split("\n\n").filter(Boolean).slice(0,8).join("\n\n")+"\n\n"+body.slice(b);
   }
   const r=load("last_read_rules_commit");if(!r)throw Error("Missing actual pull receipt");
   const sync="run"+(load("current_actual_pull_run_id")||47995037155)+"/job"+r.jobId+" actual git pull --rebase：公"+r.publicUtc+"已读"+r.public+"，私"+r.privateUtc+"已读"+r.private+"；根/题/私根README blob核对无变。";
@@ -99,4 +99,5 @@ function createSerreContinuation(tools,store,load,text){
  }
  return {unwrap,bytes,normalize,getHead,hydrate,readBlob,prepare,publish,audit};
 }
+
 
