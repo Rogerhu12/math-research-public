@@ -15,3 +15,5 @@
 保真右period方向Γ=Ω^-1τ，在旧2/3/5紧群内用完整矩阵元和δ全局相位构造实际非零DFT行；双CM因子在物理Y槽，选定(δ,δ²)层给N=n_X+6n_Y。两个旁中央值为28125/50000，连同400使固定CS三元组在密度1/4的regular素集适用；全裂KJ时四CM分支同点，两prime-to-p反向切线与额外Vp切向均精确。原Y的J反向系数首项103非零，逐个旧筛和genus保留，但尚须原ordinary/isotypic投影；不据此宣原J或几何κ非零。三处400导子δ²用两条独立局部证明付清。[完整证明](results/R1488-a-visible-doubly-cm-factor-and-its-four-ordinary-branches.md)。
 
 实际同步：2026-12-09 05:35:31 UTC，Actions run 48237145365 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **63d3ec0d6bf291f304bd2fde6191fb0419e7fa3a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 05:35:35 UTC，Actions run 48237145365 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4c32475e76cfea9db7c863f414b51d9e658b2539**；相对前次已读提交，根 README 与本课题 README diff 均为空。
