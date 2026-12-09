@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1564（Fixed rank-two first-character families and their genuine local transfers）**。三条真rank2曲的四section同到degree2664，端点精确为三个原未知数；同度old mass-log正输入由真Hecke角色隔开。完整3696模型证书列尽小导数8组二次coset，split109两真rank2给square/nonsquare单支；仍须完整study-prime功能的非对角非零返回。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
 - **R1563（Fixed rational binomial returns and exact Smith lattices of the original signed derivative）**。同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 - **R1562（The global old component and fixed flagged readings of the original theta kernel）**。原global Π四维old空间真Gram反演付两split flag投影，其study measure为原measure乘显式两平移多项式；c=−1仅增一阶。投影源在再插双incidence的三shell可非零，有限p^d块有真norm分离与双CM角；aux在深度后选，未将marked读取冒作unmarked原端点。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。

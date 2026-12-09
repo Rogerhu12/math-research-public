@@ -365,3 +365,7 @@
 2026-12-09 23:49:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Simultaneous integer values retaining the original derivative at every native prime。有理Cayley节点与逐项CRT构造真整数序列：乘法版保完整原ideal，加法Z²版精确保一导且全前缀log高度O(X²)。二项返回仅余lcm(1,…,K)分母，Pascal标度及共深度det乘积均付；实际高度与坏新增亏的比较仍开放。完整源稿已逐字收录正式证明。
 
 2026-12-09 23:49:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：The exact mean interpolation constant and the native-column budget。全CRT预算/X²准确趋(1/2)Σp log p/[(p−1)(p+1)²]；原返回E_p(K,b)给显式有限极小窗及(1+v_pb)K+O(logK)。逐native列最后模量斜率bp/(p−1)更大，指出需用实际代表值/消去而不能把预算当已得矛盾。完整源稿已逐字收录正式证明。
+
+2026-12-09 23:49:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564。三条真rank2曲的四section同到degree2664，端点精确为三个原未知数；同度old mass-log正输入由真Hecke角色隔开。完整3696模型证书列尽小导数8组二次coset，split109两真rank2给square/nonsquare单支；仍须完整study-prime功能的非对角非零返回。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 23:49:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

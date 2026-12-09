@@ -27,3 +27,9 @@
 全CRT预算/X²准确趋(1/2)Σp log p/[(p−1)(p+1)²]；原返回E_p(K,b)给显式有限极小窗及(1+v_pb)K+O(logK)。逐native列最后模量斜率bp/(p−1)更大，指出需用实际代表值/消去而不能把预算当已得矛盾。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-09 23:49:20 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1be86ca49bd349d1b9fbf2826066c42aef9ea434**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1564：Fixed rank-two first-character families and their genuine local transfers
+
+三条真rank2曲的四section同到degree2664，端点精确为三个原未知数；同度old mass-log正输入由真Hecke角色隔开。完整3696模型证书列尽小导数8组二次coset，split109两真rank2给square/nonsquare单支；仍须完整study-prime功能的非对角非零返回。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
+实际同步：2026-12-09 23:49:22 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cc0ec30428408b606c726e93a083edebc3213312**；相对前次已读提交，根 README 与本课题 README diff 均为空。
