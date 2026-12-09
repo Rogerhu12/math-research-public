@@ -249,3 +249,5 @@
 - [同一已证嵌入和两宏的77双帽原材钟，任取共同张量仍严需误差>.426657959；三转钟把自由度量化为完整径纤维Loewner交](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)。
 
 - [两张真谐图环面以实际初径下界及有理子胞见证严格排厚度](results/R940-directed_initial_chords_and_reproducing_subcell_witnesses_exclude_the_actual_reach_of_two_harmonic_world_tori.md)
+
+- [同一77双帽曲面的径向单足给严格reach/$D_0<.07956$](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)，整时嵌入和同相两宏照旧。
