@@ -1,0 +1,14 @@
+{
+  "input_reference": 48271604551,
+  "input_reference_artifact": 16268360131,
+  "input_shoulder": 48245546560,
+  "angular_resolutions": [
+    128,
+    256,
+    512
+  ],
+  "start_true_arc": ".08",
+  "requested_endpoint": "outer flat boundary .95",
+  "continuation": "all angular modes and all physical world positions",
+  "stop": "required .938 focal ratio 1.025 or angular curvature below .0001"
+}
