@@ -27,3 +27,9 @@
 本轮原生git restore仅恢复已另行成功提交的两份重复本地修改，随后实际git pull --rebase --no-stat成功；22:20复核最新已读origin/main为**85fd66844ccd5af06d2fb2676bd2da27c84b5dd5**，相对c0729f5092622e75746d8574a7f59694aebed9dd根README和本课题README的diff均空。run183三条已各自push，最后R1561主文为5ee7ef8fd088f5bb0654835ddf26fa151da040db。终端随后再offline，继续已授权小文本源及Actions实际partial clone/pull/push，不覆盖别的课题。
 
 open已更新为d501bc5eda977a54ffe9f1376b3493a416b6b826（23778B），GAPS补入原矩阵余块、正规frame第一次除p、原Hecke输出与固定环类塔底迹四个明确任务。正登记R1561正period、真正regular frame和同一五场/原det剪切，R1559完整Hecke输出及两split轴，R1560固定塔真实未扭q导数；最新global双flag原Π投影为新R1562主文，留给audit_frontier继续。R1557约94KB、R1559本轮后也近95KB，不再加大；R1561和R1560仍有空间。全局独立上界或原常数跨p非零仍未完成，不能把新非平usual Sha消失或有限shell log²非零当作完成。
+
+### R1559补证：The complete weight-two Hecke output and two split-axis markings
+
+同一原W的全q展T_p(T_p+1)F=12S_p,2 Ha⁴ f225^(30)模p，所有n与p层及缺首列补项均付。两固定split axis在三shell给36相位log²2二差，完整非紧toric factor=(ℓ+1)/(ℓ+1+aℓ)，未将raw shell非零视作原Hecke像非零。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
+
+实际同步：2026-12-09 22:26:14 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **38696942bca1d9f55e273af49937c46dd6a092a3**；相对前次已读提交，根 README 与本课题 README diff 均为空。

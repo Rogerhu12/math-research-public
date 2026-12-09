@@ -317,3 +317,5 @@
 2026-12-09 22:06:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561。原native P₁扣全部真首圈极点后，在r=p^(-4/M)有完整tail界p^{δ−4(p−2)/M}，δ惯1普0。p>17,m≥2h时原矩阵h个最大负Smith精确保留pure-pole两指数，其余块有明确全norm上界。没有把两native符号合成一核或忽略反类log圈。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 22:06:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 22:26:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：The complete weight-two Hecke output and two split-axis markings。同一原W的全q展T_p(T_p+1)F=12S_p,2 Ha⁴ f225^(30)模p，所有n与p层及缺首列补项均付。两固定split axis在三shell给36相位log²2二差，完整非紧toric factor=(ℓ+1)/(ℓ+1+aℓ)，未将raw shell非零视作原Hecke像非零。完整源稿已逐字收录正式证明。
