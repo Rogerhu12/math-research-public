@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-all-independent-reflections-of-the-original-mordell-index-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-all-independent-reflections-of-the-original-mordell-index-at-the-coefficient-prime.md)。原四条p≡5 mod6的所有移动类都有精确D_{s+v(p+1)}=D_s θ_p^{v(s+v)}，含零值。每个(p−1)的prime-power槽独立取u=0或−1，e_u=1+(p+1)u给保D的反射；加符号得2^{1+ω(p−1)}个对称，unit小s的整套不同r类均迫p|D_s−1。一般类以e=(p−1)/gcd(p−1,v(s+v))迫p|D_s^e−1及logp≤e(hhat(G)s²+O_d1)+log2；s,e有界即有限p，不设r/p上界。其余指数仍开放。
+
 **R2119-a-localization-of-the-original-selmer-group-at-an-inert-denominator-prime**（已证明）：[完整证明](results/R2119-a-localization-of-the-original-selmer-group-at-an-inert-denominator-prime.md)。实际K=Q√−2且存在inert真pole q₀时，可选同一conic伴随Q在q₀的nonsplit torus模N有全阶、在其它pole局部N可除，故loc_q₀ Sel_N(C)=0；所有原有理点的split分量皆为N倍。证明用实际φ⁻¹κ(Q)，其q₀类是primitive unramified线，与原C的uniformizer有限线perfect相配；其余位有限条件或零，全局互反律强制原Selmer局部0。单参数版只要求其它pole一类可除或两类unramified；若原C有非N倍分量的点即排该层，无rank/Sha/HIT假设。额外矛盾点仍须提供。
 
 此前完整页面保存在[2026-12-08-open-before-original_minus_two_three_selmer-f00a939004da.md](notes/2026-12-08-open-before-original_minus_two_three_selmer-f00a939004da.md)；未付量词均保留。

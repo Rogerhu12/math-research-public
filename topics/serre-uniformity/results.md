@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-all-independent-reflections-of-the-original-mordell-index-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-all-independent-reflections-of-the-original-mordell-index-at-the-coefficient-prime.md)。原四条p≡5 mod6的所有移动类都有精确D_{s+v(p+1)}=D_s θ_p^{v(s+v)}，含零值。每个(p−1)的prime-power槽独立取u=0或−1，e_u=1+(p+1)u给保D的反射；加符号得2^{1+ω(p−1)}个对称，unit小s的整套不同r类均迫p|D_s−1。一般类以e=(p−1)/gcd(p−1,v(s+v))迫p|D_s^e−1及logp≤e(hhat(G)s²+O_d1)+log2；s,e有界即有限p，不设r/p上界。其余指数仍开放。
+
 - **R2119-a-localization-of-the-original-selmer-group-at-an-inert-denominator-prime**（已证明）：[完整证明](results/R2119-a-localization-of-the-original-selmer-group-at-an-inert-denominator-prime.md)。实际K=Q√−2且存在inert真pole q₀时，可选同一conic伴随Q在q₀的nonsplit torus模N有全阶、在其它pole局部N可除，故loc_q₀ Sel_N(C)=0；所有原有理点的split分量皆为N倍。证明用实际φ⁻¹κ(Q)，其q₀类是primitive unramified线，与原C的uniformizer有限线perfect相配；其余位有限条件或零，全局互反律强制原Selmer局部0。单参数版只要求其它pole一类可除或两类unramified；若原C有非N倍分量的点即排该层，无rank/Sha/HIT假设。额外矛盾点仍须提供。
 
 - **R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight**（已证明）：[完整证明](results/R2119-three-independent-selmer-classes-on-the-elliptic-companion-for-the-rotation-field-of-discriminant-minus-eight.md)。实际旋转域K=Q√−2的同一Mestre伴随B，通过有理conic t²+1=2s²得到第三个真有理点Q。参数双覆盖H的三图各degree8，两involutions令Jacobian上u u†=diag8，故全部奇N联合除点cover平移群为B[N]³；HIT带真pole局地近似给无穷不同twist、Sel_N(B)含(Z/N)³，含D=1。前两类在所有原pole严格；B rank1时两类进Sha，rank2时Sha含阶N、有限时含平方。若指定inert pole，八简单分歧点的torus Kummer计数能同时令Q局地阶N。无rank上界或原X^{1/7}计数主张。

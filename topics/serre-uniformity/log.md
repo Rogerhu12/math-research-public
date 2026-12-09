@@ -81,3 +81,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 实际K=Q√−2且存在inert真pole q₀时，可选同一conic伴随Q在q₀的nonsplit torus模N有全阶、在其它pole局部N可除，故loc_q₀ Sel_N(C)=0；所有原有理点的split分量皆为N倍。证明用实际φ⁻¹κ(Q)，其q₀类是primitive unramified线，与原C的uniformizer有限线perfect相配；其余位有限条件或零，全局互反律强制原Selmer局部0。单参数版只要求其它pole一类可除或两类unramified；若原C有非N倍分量的点即排该层，无rank/Sha/HIT假设。额外矛盾点仍须提供。
 核验与边界：根全文核0b23370bb19c7faeb50f1415a229cf9d0165488a；核Q在其它pole到光滑二挠、2Q formal后degree2 norm下降；q≡−1(P)、P|d_q保证Tate period为P幂，finite/unram两线互补且perfect，复合Weil pairing不受φ单位det影响。own p明确引用原潜好finite条件相等，未由q₀推断。三类定理已05fc9f7提交；新判据的输入点未自动存在。
 实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+2026-12-09 17:39:28 UTC / Astra-serre-272e3495-20261206：results/R2119-all-independent-reflections-of-the-original-mordell-index-at-the-coefficient-prime.md完整证明及接续记录同步。
+原四条p≡5 mod6的所有移动类都有精确D_{s+v(p+1)}=D_s θ_p^{v(s+v)}，含零值。每个(p−1)的prime-power槽独立取u=0或−1，e_u=1+(p+1)u给保D的反射；加符号得2^{1+ω(p−1)}个对称，unit小s的整套不同r类均迫p|D_s−1。一般类以e=(p−1)/gcd(p−1,v(s+v))迫p|D_s^e−1及logp≤e(hhat(G)s²+O_d1)+log2；s,e有界即有限p，不设r/p上界。其余指数仍开放。
+核验与边界：根全文核732b77aff067699d5cb2ad30425a642e5134b8b4；逐核Δ/2、Δ/3、Δ/4三normalization指数与p5/11 mod12符号消去，u的CRT群律u+u′+2uu′、其作用模p²−1单射、额外负号独立。开头补齐实际原曲线与已提交signed/index依赖，避免孤立(8)指代。
+实际pull回执：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
