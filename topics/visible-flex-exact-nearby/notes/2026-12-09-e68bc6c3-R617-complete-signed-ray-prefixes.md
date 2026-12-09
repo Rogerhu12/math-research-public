@@ -3,12 +3,12 @@
 For either characteristic direction of the true R607 field, let
 \(p_\sigma(s,\xi)=\int_0^s U(v,\xi+\sigma v)\,dv\), with the complete
 cosecant-subtracted potential, both true labels and all narrow sleeves.
-The first directed consumer of the saved physical covers proves
+The refined directed consumer of the saved physical covers proves
 \[
- \sup_{\sigma,s,\xi}|p_\sigma(s,\xi)|<708.716147.
+ \sup_{\sigma,s,\xi}|p_\sigma(s,\xi)|<297.264202.
 \]
 On the physical southern and northern half-intervals the corresponding
-inward primitives are bounded by \(200.568250\) and \(669.797809\).
+inward primitives are bounded by \(104.976666\) and \(258.345864\).
 The complete integral along either ray is separately \(<38.918339\).
 These are bounds on the actual potential, including its pure third
 time derivative. They do not identify material time with optical time
@@ -168,6 +168,59 @@ On the northern physical half, subtract its inward tail from that
 whole integral. This gives the claimed complete southern prefix bound.
 The same formulas cover the opposite ray by the established reflection
 relation.
+
+## Preserve the action and density correlation
+
+The first calculation used independent interval values of \(A,Z,k\).
+A stronger interval follows from their exact positive weighted average:
+\[
+ {Z(t)\over A(t)k(t)}
+ ={1\over A(t)}\int_0^t z(v)\exp(L(v)-L(t))\,dv .
+\]
+Consequently intersect the original quotient with
+\[
+ \exp([\inf_{v\le t}L(v)-\sup L(t),
+        \sup_{v\le t}L(v)-\inf L(t)]) .
+\]
+The cumulative range includes zero and every complete closed cell up
+to the current point. It encloses both possible foot histories. If the
+two \(k\)'s belong to different feet, this is a range-difference argument;
+it does not identify their difference with an integral along one path.
+The limit at \(A=0\) is handled by the separate root collar.
+
+Use the same improved quotient for the first primitive pole and for the
+retained potential's \((kA/Z)^2\) term. All other physical inputs and their
+hashes are identical. This gives:
+
+| Complete bound | Initial consumer | Correlated consumer |
+|---|---:|---:|
+| Southern inward prefix | 200.568250 | 104.976666 |
+| Northern inward prefix | 669.797809 | 258.345864 |
+| Prefix from the south on the whole band | 708.716147 | 297.264202 |
+| Southern retained ray absolute mass outside .0008 | 953.144217 | 507.340578 |
+
+The southern bulk prefix alone is below 97.989815. The larger southern
+bound in the table still pays the whole pure-third mass on the root
+collar. In the north the independent previously proved exterior mass
+remains better than this consumer's absolute sum, so it is retained for
+the mass-times-prefix alternative.
+
+The correlated source is commit
+bc8607c170477c14a0394e9d0a63530a056acc89, SHA256
+a572b42fc4bd62473e3fbff4946f279e384c1fcd0445645e525fa54d99bfd9de.
+Workflow3c4d523af765588be75186641efc4945d4996cfc completed
+[run48204051012](https://github.com/Rogerhu12/math-research-public/actions/runs/48204051012),
+job147963330851. It actually pulled that same commit at
+01:21:00.513047812Z; root personally read both unchanged README blobs.
+The new output is artifact16237518319, ZIP SHA256
+c4604e9cebeb900da71089e0d7f966595ef41b7d68a18cc856aeb402d4c000c2.
+The result JSON has SHA256
+4d8c10f38403151b0f24c2bf0e97d4e655fc7e818796fdfab7e00cda697230a1
+and its complete per-row output has SHA256
+ac7a6882c954303a71dc9f0b4caa93f20204058121e71b06641b2f6a66b2879c.
+The saved input manifest is byte-identical to the initial consumer.
+Only this newly correlated inequality was evaluated; no old producer
+or completed trial was repeated.
 
 ## Reproducible receipt and scope
 
