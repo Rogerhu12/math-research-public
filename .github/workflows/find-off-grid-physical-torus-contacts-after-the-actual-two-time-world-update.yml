@@ -1,0 +1,16 @@
+name: Search the actual returned torus for unseen space and time contacts
+on:
+  workflow_run:
+    workflows: ["Exchange true two-time metric rays on the returned torus with movable marked tangent jets"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  targeted:
+    if: ${{ github.event.workflow_run.id == 48265145849 && github.event.workflow_run.conclusion == 'success' }}
+    uses: ./.github/workflows/continue-the-real-241-phase-torus-with-the-complete-harmonic-landmark-loads.yml
+    with:
+      audit_returned_world: true
+      returned_world_run: '48241234598'
+      adaptive_contact_run: '48265145849'

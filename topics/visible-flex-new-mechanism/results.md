@@ -97,3 +97,5 @@
 - [301时完整物形的独立加点与两个真实修复步](results/R940-independent-material-sites-reveal-a-focal-violation-and-two-new-world-and-common-tensor-steps-repair-the-expanded-torus-table.md)，另给新混合喷空间物的有理双宏和独立焦失效。 [真实紧支世界步上的初径与滚动半径导数](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)。
 - [四个不交真柱弯给出同一冻结平帽的非平全边界二喷](results/R940-disjoint-cylindrical-bends-realize-a-whole-flat-polar-disk-with-a-fixed-open-seat-and-variable-noncircular-boundary-jets.md)，可直接换入完整非回转帽的物理端条件。
 - [R940：59/92完整径向靶违反严格腰通量，所有r≥.4被排除](results/R940-the-fifty-ninth-complete-radial-target-violates-a-directed-whole-waist-codazzi-flux-bound.md)：复用真Af，仅新增896短径胞；指定腰任务r>.61998，改靶后保留实际物初值。
+
+- [初径自由后两个真三维/共同张量步](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，新r=.953522767、有限谱峰.142354343；[纯物理双时间射线与固定位置标的切喷释放](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)。

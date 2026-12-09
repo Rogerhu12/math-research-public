@@ -1,0 +1,15 @@
+{
+  "source_commit": "3a002e3347cbd370be911dcfcbcf573a29c1d11a",
+  "physical_parents": [
+    48248867071,
+    48261160693,
+    48263243285,
+    48265145849
+  ],
+  "parent_must_finish": true,
+  "adaptive_start": "7 separated focal contacts and 7 metric contacts",
+  "spatial_time_pattern": "one center and eight spatial offsets at up to three rational times in each of four shrinking passes",
+  "time_denominator": 12288,
+  "retention": "previous 301*3094 bank plus complete cross product of the newly selected real contacts and time slices",
+  "geometry": "both signed rolling rates and focal recomputed on the complete enlarged table"
+}
