@@ -1,0 +1,75 @@
+name: Price the known C2 collar in the actual material comparison
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r628-known-collar-trial.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_known_collar_trial.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull and verify the original problem statements and archive identities
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_known_collar_trial.py
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158474961" --jq .digest)" = sha256:4f1a681ab80ed2815c56d449ec4e281c4995e004c4fd515b9ef91002a95429fe
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16198068494" --jq .digest)" = sha256:2949ec86fc791502fb1495fa5ff79986f5f39c8de72c1be281b953c76fcdc99e
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48044857846
+          name: narrow-physical-meridian-collars-48044857846
+          path: ${{ runner.temp }}/short
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          name: common-physical-meridian-traces-48129777096
+          path: ${{ runner.temp }}/weights
+      - name: Measure all 4119 actual collar differences and both material weights
+        run: |
+          set -euo pipefail
+          sp=$(find "$RUNNER_TEMP/short" -name short-collars.json -print -quit)
+          wp=$(find "$RUNNER_TEMP/weights" -name installed-weights.npz -print -quit)
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_known_collar_trial.py "$(dirname "$sp")" "$wp" "$RUNNER_TEMP/out"
+          python - "$sp" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          h=Path(sys.argv[1])
+          for name,sha in json.loads(h.read_text())['files'].items():
+              assert hashlib.sha256((h.parent/name).read_bytes()).hexdigest()==sha,name
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: known-actual-collar-trial-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-narrow-collar-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/short/
+          retention-days: 7
+          if-no-files-found: error
