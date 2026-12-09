@@ -208,3 +208,17 @@ root新独审workflow6848b7e7a50b9b967a0f07d20778ecc16191caf7逐一核源blob：
 root写本轮H首笔遇外部main CAS，立即停止后续四笔，重跑pure48227060959/job148212929354；亲读actual pull **10:08:50.836671@99458965d0614cb8841c1ff6db9fac5b1f8f14de**及根/题原两blob。10:08:52.607349容量仍同tree ddf7bb9c1216e3b8e19f4329e9b33f754ec3be42、18447blobs、199395695B。题文件未被并发改写，按原blob重推；下一actual pull≤11:08 UTC。
 
 第二次H重推仍遇其他课题的main并发CAS，停止后续笔并立即再actual pull。root亲读pure48227060959/job148213621268：**10:10:01.636005@c03696bf15040d6dac58ef59d441a66f984f5081**、两README原blob。10:10:03.446676实题tree/字节仍同上。下一actual pull≤11:10 UTC。
+
+## 10:12–10:34：全北355共同误差与整个physical根
+
+root亲读新41门audit48280533162/job148221588140：actual partial fetch blob:none及pull **10:23:05.598440@fc640b1e9a2161f6c3554ef7c22c44b1fde3be78**，两README仍原blob。10:23:07.834419容量tree7107d0733bd1f39e5ef361a9b28ffa9059082c92、18452blobs、199477716B。核整个根source **cb7edb03138a6a44c7d87caff3d15449cc36cd7b**后41个Q10^70门全过，追加pure三径导的完整J2^22/24/26负余>.4704/1.4253/1.7747。R632 source429d0c96亦按原blob核后全过。完整证明908f6fd7，不重物理波producer。
+
+amp新增两高源前两笔1768b64d/93d9976c成功，第三workflow遇外部main CAS。立即native pull仍unavailable，root当场10:28:25触发纯Git并由amp/root先后亲读pure48227060959/job148224931054：**10:28:40.589807@b09a33f0f202ae3b3aacd3dbc3e60de35e3b88b3**，根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12原同；随后唯一workflow重推a5df1fef成功，未force。实容量10:28:43.025465 tree70414d446b4cbb50ac641bd63a668706410c4e57、18455blobs、**199508602B**、余491398B。其后global论文13932B、matching reader6912B及后笔另计；下一root actual pull≤11:28 UTC。
+
+[北355完整观察1768b64d](2026-12-09-e68bc6c3-R623-all-northern-material-pressure-observations.md)保两个新run的35条真实pull UTC/fullHEAD/双原规则，及所有原24个709母输入、23个新P4场块、2×355有号mixed、共同零turn残量与true-root pad。目录入口错一层导致8个read-only消费者先失败，7866742c只修递归定位后rerun失败消费者，未重两个成功母矩或原场。各数组与ZIP SHA全部在正式证。
+
+[真实系数/完整极帽/weak Gauss2d1f5bc1](2026-12-09-e68bc6c3-R623-northern-material-coefficient-grams-and-the-weak-Gauss-test.md)保两个新run：global亲读48278630140/job148214942347 actual **10:12:09.688093058@be54f45dd0b18e485d502798e22bfbc317637d7a**，及48280787542/job148222484809 **10:24:37.213745717@dda9ccfe88afb5770b0eac5ed2e393c1166df3b0**，双规原同。原10200..10659是付全真实差的过宽上界；真实分账后四价7.741161/7.731845/8.078140/8.069824，不把失败上界当下界。新art16272491103，NPZ6102dc97a6dcec79972c400d7785745f2b27d2c28bbc707710271c2a9b4e3f92。
+
+matching亲读新同场stencil run48278941495/job148216026319 actual **10:13:55.216884403@5d52b544bac966be7eae15b547d7ca342586c542**，两规原同。正式[49a773ec两原窗口弱式](2026-12-09-e68bc6c3-R628-joint-weak-measurement-on-two-meridian-windows.md)记录与既成R596转置法的区别：新56实际stencil、完整五control/两权/355×11紧支测试及去重复算术，无首pivot条件的原扰动集已将旧界降>190倍；没有重报旧方法为新结论。art16271027817 ZIP3abe2ba274072a308df65ad270afd437181fc622ff6d3d2053e4d8f120245426。
+
+root10:26再试native仍unavailable，不计pull。原root wave rectangle art16189166166实际未过期（至12/10 16:28），field SHA d15767269365d312b06b2f8c374a9e2910b4649476f700a91b12fa644a9b8a59；后续只提取未定价的第四导/全根time余，不重新生成原波或低阶包。
