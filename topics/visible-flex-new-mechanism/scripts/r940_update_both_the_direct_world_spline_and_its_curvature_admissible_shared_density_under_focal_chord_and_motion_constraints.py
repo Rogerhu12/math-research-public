@@ -27,7 +27,12 @@ def orient(x,y,rec):
 class Scene:
     def __init__(self,p):
         a=np.load(p/FILE);self.raw=a['controls'];self.den=int(a['denominator']);self.X=self.raw.astype(float)/self.den
-        self.time=a['time'];self.shape=self.X.shape[1:3];self.D=int(a['dnum'])/int(a['dden']);self.r=self.D/10
+        self.time=a['time'];self.shape=self.X.shape[1:3];self.d_num,self.d_den=int(a['dnum']),int(a['dden'])
+        certified=p/'full_initial_diameter_of_the_direct_dyadic_torus.json'
+        if certified.exists():
+            n0,d0=json.loads(certified.read_text())['practical_rational_upper']
+            if n0*self.d_den<self.d_num*d0:self.d_num,self.d_den=n0,d0
+        self.D=self.d_num/self.d_den;self.r=self.D/10
         proof=json.loads((p/'globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json').read_text())
         self.mark=np.asarray(proof['exact_material_labels']);self.chord=a['raw_chord_labels'];self.B=a['base_tensor'];self.log=a['log_coefficients'];self.u=a['log_increment']
         self.inv=np.linalg.inv(np.linalg.cholesky(self.B))
@@ -197,7 +202,7 @@ def main():
     audit=Table(f,np.unique(np.r_[f.time,(f.time[1:]+f.time[:-1])*.5,(np.arange(37)+.248)/37]),(67,83),.849,
                np.unique(np.round(np.vstack((extra,ft[:,1:].reshape(-1,2))),10),axis=0))
     true=audit.price(C,u,physical=fields.astype(float)/f.den);zero=audit.price(C*0,f.u);z0=np.load(p/FILE)
-    D={k:z0[k] for k in z0 if k not in ('controls','log_increment','sampled','source_approximation')};D.update(controls=fields,log_increment=u,sampled=true[0],new_active_feet=true[1])
+    D={k:z0[k] for k in z0 if k not in ('controls','log_increment','sampled','source_approximation')};D.update(controls=fields,log_increment=u,sampled=true[0],new_active_feet=true[1],dnum=f.d_num,dden=f.d_den)
     np.savez_compressed(out/'constrained_cartesian_and_common_density_steps_on_one_quantized_world_torus.npz',**D)
     result=dict(accepted=sum(a.get('accepted',False) for a in hist),shape=f.local,world_dofs=n,common_dofs=len(u),fd=float(fd),independent_parent=summ(zero).tolist(),independent_final=summ(true).tolist(),
                 parent_two_periods_and_character=np.ptp(zero[-1][:,1:],axis=0).tolist(),final_two_periods_and_character=np.ptp(true[-1][:,1:],axis=0).tolist(),
