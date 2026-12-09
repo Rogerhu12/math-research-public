@@ -320,3 +320,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 48366506608/J148526795389/art16313609518返回8行：512层全部正germ含4.14958e−43终接头，常w台精确流。13项256bit有向封新尾R<1.511/H<.002477/κ≤2.4；双cut4.272189933917116/10.873104539386542，有限场C2样本904.302/1244.281、610/1031位衰减。完整无穷余尾e^1100|f7|已由B另严证；有限传递和场范数仍须有向，B接此窄任务。root续同一实际十三末帽配新端口，并已严格核R1.52/H2.59/rho.4类D<3.994。[结论及SHA](results/R940-a-genuine-smooth-finite-installation-suppresses-the-old-tail-amplitude-and-has-directed-complete-reference-geometry.md)。
 
 2026-12-09 UTC：新R1.52/H2.59闭合类的第一跨域数值为3.82521700048，文中严格取整界纠为3.826；主整径D<3.994及全部管余量不变。后继真实帽匹配源将独立Arb核全六个闭合界。
+
+- 2026-12-09 17:59 UTC，[五层全管闭环的Dirichlet下界及真实物步](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48367334703以20,660叶证(11,12)能量140/0>1.21336643584，任材图任共g误>.09639905638。48365612544的24/256世界物步降同网.471398→.452622。5/32真初相的三条路径有正像动，尚未给足两签。新物全管独验48367633057。

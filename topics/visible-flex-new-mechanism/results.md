@@ -360,3 +360,5 @@
 - [R940：真512物理层与Morse7接头已实际跑通，完整新尾几何严格封闭](results/R940-a-genuine-smooth-finite-installation-suppresses-the-old-tail-amplitude-and-has-directed-complete-reference-geometry.md) — 48366506608：尾R<1.511/H<.002477/κ≤2.4；cut4.27219/10.87310，数值衰减610/1031位，有限C2样本904/1244。原无穷二喷≤e^1100|f7|另严证；有限传递有向证在做。
 
 - [The complete revised seventy-fifth cap, exact seam and positive global chart bounds](results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)
+
+- [Complete harmonic energy bounds for the thick five-clock torus](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md). Every continuous material registration and common metric has error above 0.09639905638. A physical update lowers the sampled error against the frozen target.
