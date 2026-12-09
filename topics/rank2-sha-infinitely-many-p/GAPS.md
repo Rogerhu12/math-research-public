@@ -44,6 +44,18 @@ $
 
 实际字母 $\alpha,\beta$ 的首双输入 $\alpha\beta\beta$ 已化为完整非平角色 $\eta\otimes\eta^{-1}$ 的trace，原两个分别平凡投影不含它。不能把所有低权迭代残数均零当作已知。[保原槽解析坐标](notes/2026-12-09-the-slit-continuation-of-the-marked-theta-kernels-and-a-radius-four-transform-preserving-the-inert-test.md)；[线性行号](notes/2026-12-09-linear-row-bounds-for-the-nonzero-hankel-minors-of-the-fixed-inert-kernels.md)。
 
+### 命题 A 现在可直接作用于完整原 primitive
+
+R1555 的固定整数权核
+$
+\mathfrak P=\frac{W}{AB}(3\theta+5)^{-1}\!\left(\frac{f_2WA}{B^2}\right)
+$
+在 $n=(p-5)/3$ 的系数整且模 $p$ 为原 $N_p(0)^2$ 的单位倍；原全部短log、共振删除与唯一 $p$ 分母都已合入并支付。无穷非零模 $p$ 是一个足够但更强的完成入口。完整 $\mathfrak P$ 非代数；其真实jump由两次Rolle消元证明有限变号，所以每个 $m$ 均在 $m+d$ 行内有非零原有理子式。同det解析上界为 $-\log4\,m^2+o(m^2)$；保原系数的第一修正chart有 $-\log8\,m^2+o(m^2)$，不另付第二次dyadic成本。
+
+**仍缺的矩阵命题**现在是：假设全部充分大研究素数坏，给这些完整primitive子式一个足以胜过上界的实际全prime分母/整除账。商 $J=f_2WA^2/B^3$ 的Bézout同det预算仅给外固定S的保守 $15m^2$，没有覆盖Euler积分；原primitive的前缀分母 $3N\log N+O(N)$ 也不能直接视为其det成本。
+
+已付精确局部内容包括：惯性p首A圈有 $h=(p+1)/3$ 个真简单极，首B圈度 $M=ph$ 的所有原留数均非零；完整加权trace才读 $N_p(0)^2$，其导数权不可删。全横带给所有 $L\ge0$ 的原指标 $n+phL$ 额外一位，另外 $jh$ 行却无条件非零。需要把实际wild trace/p下降到有用的低节点矩阵，不能将 $M\asymp p^2$ 个辅助节点数当成线性于研究p。[R1555](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)
+
 ## 命题 B：原普通整差分在无穷塔上失败
 
 在固定 ordinary 旧射线上，设 $\Theta_{\pi,p}$ 是原平 tame Mellin，$h_p=\operatorname{ord}_{X=1}\Theta_{\pi,p}$。证明无穷研究 $p$ 有 $h_p<4$ 即足够；原通常主部无限迫 $h_p\ge4$，但不把反向当作定理。
@@ -85,6 +97,8 @@ $
 
 固定 $W(P,R)=G(P+R)-G(P)$ 的全除点整像已去tame分母，但完整格指数归一后对所有单塔和混合素数塔均可和；depth2的额外网格矩已证明冗余。该一般格成本不是缺失的横向矛盾。[R1553](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)
 
+原固定整 $C(h)=4M^hJ_{4h,2h}-J_{5h,h}$ 已有同一形式的真实Fricke比较 $C(h)\equiv3M^{2h}I_{3h}\bmod p^{4(1+v_ph)}$，并有不剥阶乘的线性窗非零Hankel矩阵。对应完整tame支撑的近线性密度下界没有控制其principal低log和。原stride矩阵二阶极限rank3恰等价有限，坏为rank0；这精确化了需要跨p证明的原矩阵，仍未给其非零研究p的数量。
+
 ## 命题 C：真实经典反圆分类群商的独立上界
 
 固定十三个解析秩一扭曲 $E^{\epsilon_i}$、虚二次域 $F_i$ 和非挠负点 $S_i$。R1551 已证明对每个充分大好 $p$，至少一个经典反圆分坐标 $x_i$ 满足
@@ -120,6 +134,17 @@ $
 非零时从充分深层起阶准确为 $p^{n-d_i}$。已发表BCS的**有理**主猜想、Howard导出高度和整饱和支付了此双向等价；它没有假定高层Sha有限。坏主部还迫所有非零高度行对应的 $Y_{i,n}$ 落在 $(\gamma_i-1)^2$ 的整数像。
 
 **所需新命题：** 对至少一条固定曲线，无穷不同 $p$ 有上述实际非零trace residue。更灵活的充分形式可让辅助Heegner域随 $p$ 变：任一合格域一个first-derivative实际点在 $p^n$ 商非零已足够，即使新twist的Sha未知。Chebotarev条件只保证构造与比较的合法性；本身不提供非零证据。已证37域的MW混合高度非退化也未使 $R_{i,n}$ 自动非零。[R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
+
+### 同一缺口的全单素类形式
+
+所有原prime-conductor类已有同一个 $\lambda_p\in\mathbf Z_p$ 的交替MW公式；$h_p^{\mathrm{Hg}}=v_p\lambda_p$ 的有限性恰等价原通常主部有限。原整数阶 $L_q$ 的全辅助素变化是
+$
+v_pL_q=\max(0,v_pJ_q-h_p^{\mathrm{Hg}}),\quad
+J_q=U_qV_q/\gcd(d_q,U_qV_q),\quad d_q=\gcd(q+1,a_q).
+$
+这里 $U_q,V_q$ 是一个固定反点和两固定有理基点的真有限域像阶，$h_p^{\mathrm{Hg}}$ 由原系统的最小缺陷定义。其对p的支持尚未被控制。CM双惯性辅助q上，$J_q$ 有独立有限Chebotarev密度 $p^{-j}/(1-p^{-3})$，不同合格素因子数在密度上趋无穷；$L_q$ 对应的是 $j+h_p^{\mathrm{Hg}}$，不能套用未shift的结论。
+
+此处可取的准确新目标是 $\lambda_p\ne0$ 对无穷不同p，或更强的 $\sum_p p^{-1-h_p^{\mathrm{Hg}}}=\infty$。把所有已见p幂同步放大到一个新辅助素q、完整ss约化下任意固定窗口满秩、或 $J_q$ 的素因子无穷，都不代替这个目标。[交替公式](notes/2026-12-09-one-alternating-mordell-weil-formula-for-all-prime-conductor-heegner-classes.md)；[精确联合密度](notes/2026-12-09-joint-prime-divisor-densities-for-the-three-fixed-points-in-the-heegner-orbit-formula.md)
 
 ## 命题 D：同点域的射线类群或秩零扭曲的指定上界
 
