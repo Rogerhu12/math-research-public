@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-whole_projective_ray_small_generators-b9f37e7dbd2c.md](notes/2026-12-08-open-before-whole_projective_ray_small_generators-b9f37e7dbd2c.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-open-before-hasse_actual_virtual_rows-892509c05228.md](notes/2026-12-08-open-before-hasse_actual_virtual_rows-892509c05228.md)；未付量词均保留。
 
 **R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window**（已证明）：[完整证明](results/R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window.md)。同一原首逃有限Hecke点的全部特征零槽，在每个正偶数潜好导子处有共同Atkin–Lehner号；包括2、3和非quadratic own-p的p²型。若e计这些处，原B_p可全体替换为⌊[SL₂:Γ0(L_p)]/(6·2^e)⌋。完整coset norm在2^e个不同cusps累加首项，即使p|L仍通过逐因子DVR正规化保住全p^{h+1}精度；原全异常层乘积与平方改进同步加强。不把变化的导子界当绝对界。
@@ -22,9 +24,9 @@
 
 此前完整页面保存在[2026-12-08-open-before-ordinary_off_diagonal_quotients-b2f419299540.md](notes/2026-12-08-open-before-ordinary_off_diagonal_quotients-b2f419299540.md)；未付量词均保留。
 
-**R2119-ordinary-off-diagonal-quotients**（已证明）：[完整证明](results/R2119-ordinary-off-diagonal-quotients.md)。任原异常p>37及首projective域P，指定真offdiagonal V的任指数pole-ray与完整T=Q(E_tors)之交只能P或R2118唯一首逃C/P=V。选s个split、i个inert真pole、a≤min v_p(q−χK(q))，原D=Q(E[p^{a+max s_q}])及每个D⊂L⊂T都有同一norm相容的p-split ordinary class quotient：未吸收C时含V_a^{2s+i−1}商；吸收C仍至少V_a^{2s+i−2}⊕V_{a−1}。特别一个split pole且p²|q−1也给真V类。全abelian ray交还只加有理cyclotomic因子；P的整个ordinary pro-p tower与T交恰未歧时的C或P，非Ab后续由Λ²V=χK及真实wild反toral惯性排。旧2s+i−1初阶ray秩仅引用；此为实际高层普通指定型及全交域，不闭合G1/G5。
-
 ## 已核对但不计新增覆盖的结构结果
+
+**R2119-small-inert-prime-generators-for-the-entire-projective-ray-component**（已证明）：[完整证明](results/R2119-small-inert-prime-generators-for-the-entire-projective-ray-component.md)。任S真极的p-split exponent-p ray群C_S，其整个W-isotypic（包括T(E_tors)之外的类域商）由r≤⌊[SL₂:Γ0(N_pg∏S q²)]/(6·2^e)⌋、r∤pL且K惰的理想类W投影生成。每r至多供一个W，无GRH/类数前件。任ray ψ给真实dual-number全局变形，p-split使局部strict常值；good-p用FL底层cokernel、长度与Nakayama给全系数trace=T_p且导数零，非quadratic用实际weak type Rτ→k→k[ε]、CDT/Savitt与Up0。Hecke导数、共同AL号及Sturm检测整个Hom空间。恢复实际Φ另需Φ在p split（非quadratic为ν_p>h）；原导子仍可变，不计绝对排除。
 
 **R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form**（已证明）：[完整证明](results/R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form.md)。原最高P=p^h首逃Φ在每个惰真极的uniformizer值精确为−q^{-1}ε_q((q+1)/P)Ā，其行在反射正线；与浅极负线惯性分离，得浅极分解维数1+1_{v_p(q−χ_K(q))=h}、深惰极维数1_{v_p(q+1)=h}及深split极的q≡1 modpP和原Tate单位pP次幂判据。同一实际ray群上Q_E=det∘Φ为秩2 anisotropic pullback，所有惰极与好素同时满足q Q_E(u_q)=((q+1)/P)²或r Q_E(u_r)=(a_r/P)²；相同ray类给真实平方digits关系。固定F,S,T后的条件cyclotomic提升仅一支能为deep pole，但不是原异常曲线极的分布断言。
 

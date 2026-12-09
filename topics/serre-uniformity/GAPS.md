@@ -42,7 +42,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form**（已证明）：[完整证明](results/R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form.md)。原最高P=p^h首逃Φ在每个惰真极的uniformizer值精确为−q^{-1}ε_q((q+1)/P)Ā，其行在反射正线；与浅极负线惯性分离，得浅极分解维数1+1_{v_p(q−χ_K(q))=h}、深惰极维数1_{v_p(q+1)=h}及深split极的q≡1 modpP和原Tate单位pP次幂判据。同一实际ray群上Q_E=det∘Φ为秩2 anisotropic pullback，所有惰极与好素同时满足q Q_E(u_q)=((q+1)/P)²或r Q_E(u_r)=(a_r/P)²；相同ray类给真实平方digits关系。固定F,S,T后的条件cyclotomic提升仅一支能为deep pole，但不是原异常曲线极的分布断言。
 
+## 整个原W类群的已证生成定理（绝对消失未付）
+
+**R2119-small-inert-prime-generators-for-the-entire-projective-ray-component**（已证明）：[完整证明](results/R2119-small-inert-prime-generators-for-the-entire-projective-ray-component.md)。任S真极的p-split exponent-p ray群C_S，其整个W-isotypic（包括T(E_tors)之外的类域商）由r≤⌊[SL₂:Γ0(N_pg∏S q²)]/(6·2^e)⌋、r∤pL且K惰的理想类W投影生成。每r至多供一个W，无GRH/类数前件。任ray ψ给真实dual-number全局变形，p-split使局部strict常值；good-p用FL底层cokernel、长度与Nakayama给全系数trace=T_p且导数零，非quadratic用实际weak type Rτ→k→k[ε]、CDT/Savitt与Up0。Hecke导数、共同AL号及Sturm检测整个Hom空间。恢复实际Φ另需Φ在p split（非quadratic为ν_p>h）；原导子仍可变，不计绝对排除。
+
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-whole_projective_ray_small_generators-b7de12ed7a3e.md](notes/2026-12-08-GAPS-before-whole_projective_ray_small_generators-b7de12ed7a3e.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-true_pole_frobenius_values-ef16c5e7cf39.md](notes/2026-12-08-GAPS-before-true_pole_frobenius_values-ef16c5e7cf39.md)；未付量词均保留。
 
@@ -57,8 +63,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-tame_torsion_abelian_sylows-ef15e92f7384.md](notes/2026-12-08-GAPS-before-tame_torsion_abelian_sylows-ef15e92f7384.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md](notes/2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md](notes/2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 

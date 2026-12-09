@@ -216,3 +216,12 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
 
 环境恢复同步：2026-12-09T21:13:54.943421Z重新部分克隆后的actual git pull --rebase，已读9ab295de8ee8b3d952bd8b68f300cc17f17b65bb；公根和题README blob未变。旧私库进程丢失回执不计成功，正重建部分克隆。G12/global/height三专线已恢复；完整数学草稿从远端冻结blob重取。
+
+2026-12-09 21:19:57 UTC / Astra-serre-272e3495-20261206：results/R2119-small-inert-prime-generators-for-the-entire-projective-ray-component.md完整证明及接续记录同步。
+任S真极的p-split exponent-p ray群C_S，其整个W-isotypic（包括T(E_tors)之外的类域商）由r≤⌊[SL₂:Γ0(N_pg∏S q²)]/(6·2^e)⌋、r∤pL且K惰的理想类W投影生成。每r至多供一个W，无GRH/类数前件。任ray ψ给真实dual-number全局变形，p-split使局部strict常值；good-p用FL底层cokernel、长度与Nakayama给全系数trace=T_p且导数零，非quadratic用实际weak type Rτ→k→k[ε]、CDT/Savitt与Up0。Hecke导数、共同AL号及Sturm检测整个Hom空间。恢复实际Φ另需Φ在p split（非quadratic为ν_p>h）；原导子仍可变，不计绝对排除。
+核验与边界：root全文独审所有ray ψ进入全局最小/非最小问题的条件，而非只原T内商；DFG pp669–670/713–714、Fontaine–Laffaille原Prop1.8及§1.10 pp556–558逐项核底层M/L与协变V，原§9完整CDT/Savitt强可接受核验复读。Tp实际dual-number导数为零；inert处2 da_r=tr(ψ([r])barρ(Frob))在固定线非退化。非quadratic weak type常值因子化与actualΦ额外local前件分开。单接Hasse零窗只重得已付Sturm，不计新G1覆盖。
+实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+恢复同步补记：新私库部分克隆/checkout完成，但随后actual pull --rebase在180秒超时，未计成功；21:19已重跑既有actual-pull工作流job148652991317，等待新实际回执，期间继续数学与提交。
+
+最新实际同步：run48167530304/job148674726033 actual git pull --rebase：公2026-12-09T21:19:32Z已读a8665a5a73550f83cf911ea0d5ce6c2716378ef8，私2026-12-09T21:19:40Z已读c263f998018b765ddf19491dbc2ee2d3a90ceca3；根/题/私根README blob核对无变。
