@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：two_regulators
+
+**R2119-two-coefficient-place-regulators-and-the-exact-small-ray-test-at-an-original-non-eisenstein-field**（已证明）：[完整证明](results/R2119-two-coefficient-place-regulators-and-the-exact-small-ray-test-at-an-original-non-eisenstein-field.md)。所有真p>37且旋转域K≠M，同一L=KM H_p(K)D_E(⁶√b)M(A₁[p])、同一原分母S，在两个p位分别给一条Fp²加权top-unit函数，不能逐位任换比例。p≡1(6)真break (p²+1)/2、反CM位全裂；p≡5(6)真break p²−p+1，错误角色a的break≤p²−a(p−1)，特殊a=p亲付恰1。各G等变top Hom维恰1，任何满足原S条件的全局主关系必须同时落两函数的核。进一步付完整局部符号：p5每端一局部秩1格，p1 ordinary formal角色有恰两份；每个真实方向均存在一个固定z∈Fp²，使全部同一有限Selmer组x的两列满足Φ₀(x)+zΦ₁(x)=0，而非每条关系换z；两行非零行列式即严格排该原输入。去掉H_p(K)的p部分得到L_min后，p′平均与idele核给必要充分的指定局部class-field实现检验，余自由恰为删p,S的普通class Hom。该iff只指类域商实现，不声称通过测试便有原E，也未证明任意原输入必失败。
+
+根全文38106字符cd2226803亲读，母稿27053与§5完整10921逐段核验，global全审母稿并补签§5。独核两模6类的真实惯性、primitive uniformizer与错端a=p的B<p再tame exponent得B=1；p整除类群时不误平均，只有L_min的G_min为p′才平均。局部诱导Hom的固定相对权及pth-power不能产生top-depth已付。§5核ordinary好formal首系数p/n>1/n、Qp normal basis两regular份与integral idempotent模p、formal quotient注入整体Kummer，既不删ordinary étale p-torsion也不把错误端独立参数逐关系重选。有限Selmer组列、全idele核、普通class延伸歧义均精确，不把检验升级成普遍失败。
+
+本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
