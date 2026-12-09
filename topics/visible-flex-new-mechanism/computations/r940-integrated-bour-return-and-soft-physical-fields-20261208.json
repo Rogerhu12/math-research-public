@@ -1,5 +1,5 @@
 {
-  "entry": "all_world_modes_at_released_start.py",
+  "entry": "fit_changed_start_positive_common_tensor.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -988,13 +988,17 @@
     "all_world_modes_at_released_start.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_integrate_all_periodic_world_modes_of_the_released_initial_equal_area_carrier_toward_its_actual_fixed_initial_metric.py",
       "2603ee498b4127e1df3c63da0f98c5ef1a386e82"
+    ],
+    "fit_changed_start_positive_common_tensor.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fit_one_global_positive_tensor_to_every_complete_material_gram_on_the_new_exact_area_thick_torus_and_its_actual_world_step.py",
+      "d4f2fcf4144b656b3269d667ef8381ad5795b6e2"
     ]
   },
   "previous": [
-    16304315275,
-    "ec7c618b96e34d52a4115b74e656d720f6966630d73310d97f0d3b823f1581af"
+    16303476900,
+    "17b2f1addc19e6d4bc08fc8df97993a0490ae2d1bf0f4530becf6c1f43d43352"
   ],
-  "subject": "Fully integrated periodic world changes toward the fixed realizable starting Gram on the new exactly equal-area thick torus",
+  "subject": "Exchange both full Loewner inequalities for a single smooth positive tensor in the fixed initial material frame on two actual physical torus movies",
   "additional_previous": [
     [
       16301719874,
@@ -1007,10 +1011,6 @@
     [
       16294218799,
       "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
-    ],
-    [
-      16288781876,
-      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
   "restore_members": []
