@@ -1,0 +1,43 @@
+name: Global compact waist and two genuine caps
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-compact-two-cap-rays.yml]
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [0, 1, 2]
+    env:
+      CASE_ID: ${{ matrix.input }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Load independently frozen code and run the full physical problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ray-native"
+          cd "$RUNNER_TEMP/ray-native"
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          inputs=['06713bfe1d9e7f157c80492272a804ebb4c74157','366092580601735a2b20b7b3211a0c941e9d1946','16d31e202daa8997acd651910b3d5d129d8aa402','4ef470e4b2ace9d479ca57d651f910acc493f7c3','cbe446585f9f629911ef497d3b0303c067beffaf']
+          for sha in inputs:
+              s=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'--jq','.content'])
+              data=base64.b64decode(s)
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              for name,src in json.loads(data)['files'].items():
+                  assert name==pathlib.Path(name).name and name.endswith('.js')
+                  pathlib.Path(name).write_text(src)
+          PY
+          node - <<'JS'
+          const A=require('./compact_axis_arc'), F=require('./compact_tangent_fit'), P=require('./compact_ray_price');
+          const opts=[[.20,.62,4,.00007,.09],[.22,.62,5,.00009,.11],[.22,.25,5,.00013,.15]];
+          const [y,v,J,lambda,cw]=opts[Number(process.env.CASE_ID)];
+          const o={y,v,J,lambda,cw,filter:[2,1],passes:[[32,24,8],[64,48,10],[128,80,10]],fine:[512,300],rayN:8,hardN:24};
+          const h=A.front(),z=F.run(h,o),full=P.finish(h,o,z.x,512,300);
+          console.log(JSON.stringify({o,calls:z.calls,coefNorm:z.coefNorm,train:z.train,fine:z.fine,full}));
+          JS
