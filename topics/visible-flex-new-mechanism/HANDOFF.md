@@ -23,7 +23,7 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 此前[积分.070恢复](notes/2026-12-09-integral-compact-continuation-and-the-first-curvature-minimax-trial.md)48417365891/d0d4是不同g；.075K16/K20失败、K24旧零行错误无末态，均保。局部样条[物理拟合失败](notes/2026-12-09-the-physical-height-only-spline-transfer-loses-its-degenerate-endpoint-control.md)与[完整V转移](notes/2026-12-09-the-complete-radial-greville-transfer-preserves-the-actual-cap-but-not-the-square-newton-step.md)已分清：后者48424936643 N256/384真实投影>.886、闭三Gram约1.3e−7，但平方LU两次零接收。
 
-下一改 **0093a27c正局部积分基**：P为七次局部B样条，V=a+∫(y−t)t²Pdt，六点Gauss逐结点正累积，严格腰前三导零；只恢复81789f38，不重旧Newton。继承完整实际Cartesian/J门，平方校正附线性真残，失败可作完整物理LSMR下降，1e−9/.003/1ppm门不改。另85213290从同81789f38真末物同时求幅与六径控：完整J加−e_amp列，LP幅单步≤.2×控信赖半径；全非线性/真实闭XYZ门不变，不重旧单独增幅。.0093正局部积分原生48427982760并行研究表示。C已提供任六控/β/position的整域三Gram/真管接口，须每个新物各自重算质量和系数，不能迁旧证。
+下一改 **0093a27c正局部积分基**：P为七次局部B样条，V=a+∫(y−t)t²Pdt，六点Gauss逐结点正累积，严格腰前三导零；只恢复81789f38，不重旧Newton。继承完整实际Cartesian/J门，平方校正附线性真残，失败可作完整物理LSMR下降，1e−9/.003/1ppm门不改。[联合幅/六径控第一轮](notes/2026-12-09-the-first-joint-amplitude-and-six-material-control-correctors-have-no-accepted-increase.md)48428715226六个目标q=.070625至.09均未过corrector，接收0，祖态81789f38不变；大两步残仍明显，小步约1e−9停滞，后续几何门未执行。0093正局部P积分48427982760仍研究新表示，原门不变。C已提供任六控/β/position的整域三Gram/真管接口，须每个新物各自重算质量和系数，不能迁旧证。
 
 同一最终物仍欠宏观同g非恒像全时族、全时管及最终冻结精化；小幅静态像不完成。
 

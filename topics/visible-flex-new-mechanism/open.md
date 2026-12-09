@@ -10,7 +10,7 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
-**当前根的真实输入**：[五个完整两主率径控步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263的81789f38，β=.0838538890451812、K16/N256、q=.070，已付新1063×504实际闭三Gram8.40645e−8；宏观仍小。下一先消除完整corrector约1e−9的数值平台，再续真实幅度/径控；不重旧尾或旧双线匹配。另局部样条转移分支保留原d0d4，全失败与后继均在H，任何新表示须重新付真实坐标门。以下旧尾/端口为已登记历史入口，不能当作当前尚待重算的任务。
+**当前根的真实输入**：[五个完整两主率径控步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263的81789f38，β=.0838538890451812、K16/N256、q=.070，已付新1063×504实际闭三Gram8.40645e−8；宏观仍小。[联合幅/六径控](notes/2026-12-09-the-first-joint-amplitude-and-six-material-control-correctors-have-no-accepted-increase.md)48428715226实际六候选零接收，未报幅度增加。下一先消除完整corrector约1e−9的数值平台，再续真实幅度/径控；不重旧尾或旧双线匹配。另局部样条转移分支保留原d0d4，全失败与后继均在H，任何新表示须重新付真实坐标门。以下旧尾/端口为已登记历史入口，不能当作当前尚待重算的任务。
 
 [旧细尾实际后继已数值匹配](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md)：48337819899在三个独立内截面真残差<4.2e−13，h2.5495；完整前射p/f差仍1.83e−7/2.65e−6，未作区间根证。cut幅−1/.853309仍付很高薄尾成本，不再重跑已配的数值问题。实际无穷尾[唯一低模锥](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)、[严格有限前缀线](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)及[整尾几何](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)均保留。
 
