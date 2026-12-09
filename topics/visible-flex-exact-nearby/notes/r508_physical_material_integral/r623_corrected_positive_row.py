@@ -105,6 +105,14 @@ def prices(models,trial,geometry_path,library,bubble,prior,out):
     with np.load(bubble,allow_pickle=False) as b:
         if not np.array_equal(b['nodes'],nodes) or str(b['trialSHA'])!=TRIAL[side]:raise ValueError('wrong P2 base')
         off=b['offsets'];bc=b['bubbles']
+        if 'updatedField' in b:
+            field=b['updatedField'];turnnode=0 if side=='north' else len(nodes)-1
+            outer=len(nodes)-1-turnnode
+            if (field.shape!=(starts[-1],) or not np.isfinite(field).all()
+                    or not np.array_equal(field[starts[turnnode]:starts[turnnode+1]],root)):
+                raise ValueError('new nodal field changed the turning datum')
+            cut=field[starts[outer]:starts[outer+1]]
+
     if str(prior.name)!=side+'-complete-remote-ports.npz':raise ValueError('wrong prior port file')
     if not np.array_equal(np.diff(off),np.maximum(counts[:-1],counts[1:])) or not np.isfinite(bc).all():
         raise ValueError('invalid finite enrichment')
