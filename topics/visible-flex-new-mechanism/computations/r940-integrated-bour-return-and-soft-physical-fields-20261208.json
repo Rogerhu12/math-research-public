@@ -1,5 +1,5 @@
 {
-  "entry": "reprice_specific_failed_trial_contacts_and_area.py",
+  "entry": "full_coverage_of_selected_free_initial_torus.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1004,14 +1004,22 @@
     "reprice_specific_failed_trial_contacts_and_area.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_area_scale_and_revisit_the_actual_large_step_contact_locations_on_the_selected_free_initial_torus.py",
       "8be90df5ee0282b8ccc4b756ef882120b0040eaf"
+    ],
+    "full_coverage_of_selected_free_initial_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_closed_equal_area_torus_of_the_selected_free_initial_world_and_its_two_positive_material_shears.py",
+      "d11cc1318a6800770a055f322ef946373cbb3a76"
     ]
   },
   "previous": [
-    16306165127,
-    "7e25585954128b40e454a0555e8ea5869470e1d6af60460296e9313b69db493b"
+    16305997831,
+    "7bee51c8f36502c1ad8435562a0ae94884c6b251da1048e017420504aa6f3537"
   ],
-  "subject": "Directed full area enclosures and genuinely off-grid initial-diameter curvature and ordered raw ball witnesses for the selected 16/256 world using all retained large-trial locations",
+  "subject": "Every material pair and both focal signs on every new closed time slab of the actual 16/256 equal-area torus with its own new initial diameter",
   "additional_previous": [
+    [
+      16306165127,
+      "7e25585954128b40e454a0555e8ea5869470e1d6af60460296e9313b69db493b"
+    ],
     [
       16303476900,
       "17b2f1addc19e6d4bc08fc8df97993a0490ae2d1bf0f4530becf6c1f43d43352"
