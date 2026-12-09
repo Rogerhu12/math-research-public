@@ -105,3 +105,7 @@ H8同步返310°的新实场来自557物理归档16313551091，经577原reader�
 ## 582 两个H4原合同
 
 [582登记](notes/batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json)列出五个软指参数/读回模板和两个固定返程读回参数的完整三签。软指原job为H040-soft-free270-seven-steps-and-1824-short-trial-tiles-with-K20-ancestry，270分钟、tile-rings4、cache0；当前唯一未完field游标1824/2218，不重算7个已接受点。固定返程纯读绑定561真实run/job/source/ZIP，原69a1 reader和原cbd2生产者保持。新软指pure的执行和archive继续留空，待真实结束再绑定。
+
+## 583 历史正文与已核原档
+
+[583表](notes/batch583_historical_capacity_and_verified_original_free50_input_preservation_4f20805d.json)登记34个固定完整原件、当前定位说明及旧/新page3三签。page3按273条逐一在原位置恢复完整正文，数值消费者继续核原SHA；所有旧239项保持。free50 K32/K36的原字节已分别保存在正式Actions备份16321070794中，恢复必须核整个备份、每个容器和最终原ZIP的bytes/SHA，不能把小回执当作数组本身。

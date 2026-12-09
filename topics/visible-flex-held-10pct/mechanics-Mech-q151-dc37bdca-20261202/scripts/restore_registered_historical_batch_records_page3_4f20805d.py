@@ -10,10 +10,44 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 75622
-REGISTRY_SHA256 = "9453ab27ea51f19bd85d183f9c8d1a9d08395a612e49910ddb6cc83b7a1e6f41"
+REGISTRY_BYTES = 85887
+REGISTRY_SHA256 = "0e37602a8c392711785756cc0f32c361d8f1a8704050f9a9c431bc3bf2ffa3c1"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
+    "contact_H060_eleven_actual_parents_direct_phase_work_4f20805d.json",
+    "contact_h020_compliant_free_held_4f20805d.json",
+    "contact_H080_soft_sync_measured_half_steps_on_70_to_90_4f20805d.json",
+    "contact_H040_actual_fixed_105_sync_and_75_free_4f20805d.json",
+    "contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json",
+    "contact_family5_h020_fixed_free_4f20805d.json",
+    "contact_H020_released_actual_phase_run66_4f20805d.json",
+    "contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.json",
+    "contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json",
+    "contact_family5_h060_compliant_free_4f20805d.json",
+    "contact_saved_branch_chord_4f20805d.json",
+    "contact_family5_h060_fixed_free_4f20805d.json",
+    "contact_H040_fixed_75_K24_matched_physical_received_4f20805d.json",
+    "contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json",
+    "contact_h040_compliant_sync_full_cycle_received_4f20805d.json",
+    "contact_h040_compliant_free_full_cycle_received_4f20805d.json",
+    "contact_h080_fixed_sync_full_cycle_received_4f20805d.json",
+    "contact_h040_fixed_free_full_cycle_received_4f20805d.json",
+    "contact_h020_fixed_sync_full_cycle_received_4f20805d.json",
+    "contact_h020_fixed_free_full_cycle_received_4f20805d.json",
+    "contact_H060_fixed_free_out30_M28_received_4f20805d.json",
+    "contact_H060_fixed_sync_out300_actual632_penalty256_received_4f20805d.json",
+    "contact_h020_fixed_free_archive_recovery_4f20805d.json",
+    "contact_H060_fixed_out30_M28_finer_pad_received_4f20805d.json",
+    "contact_h040_fixed_sync_full_cycle_received_4f20805d.json",
+    "contact_h080_compliant_sync_full_cycle_received_4f20805d.json",
+    "contact_h080_compliant_free_full_cycle_received_4f20805d.json",
+    "contact_h080_fixed_free_full_cycle_received_4f20805d.json",
+    "contact_H040_fixed_free_75_K16_measured_4f20805d.json",
+    "contact_H040_fixed_free_75_source_received_4f20805d.json",
+    "contact_H020_soft_sync_out65_actual_phase634_4f20805d.json",
+    "contact_H020_soft_sync65_fine_pads_penalty256_actual_4f20805d.json",
+    "contact_L2_end_control_4f20805d.json",
+    "contact_H080_soft_sync45_actual_634_waist_and_polar_release_received_4f20805d.json",
     "contact_three_fixed_gap_measured_axes_4f20805d.json",
     "contact_phase_nested_common_n8_t64_4f20805d.json",
     "contact_L2_observed_4f20805d.json",

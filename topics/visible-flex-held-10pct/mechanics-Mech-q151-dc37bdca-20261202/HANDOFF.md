@@ -107,3 +107,7 @@ H2实读12步/r=.00020966231368585927，当前i12两候选1896/2218；原worker�
 本清单仅派H4固定561原档纯读及H4软指7步/i7短试1824块续算。每项从本批source取得真实run/job再监看；不要重复派仍在运行的H2、H6、free50。579 H8同步Step7 18:32:51–18:33:42失败、10/11/12成功，先读STOP；581原K32/K36保全全步成功，先读实际回执。两邻点saved/live浮点差已收回，能量和旧尺度仍null，恢复兼容修正须单独审原search和direction owner。
 
 R43实际pull公开18:32:08.077455、私有18:32:12.694084 UTC；三README不变。下次19:12:08.077向job148556662684请求，实际pull最晚19:32:08.077；原生下一18:54:19。全部来源见[582](notes/batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json)。
+
+## 583 容量与原输入
+
+34旧收据的完整正文固定dd403，page3现273条；原路径由既有恢复器取得同一原bytes/SHA。本批未改master582，H4两作业继续。free50原K32/K36已真保存至run48374987218/job148557290958/ZIP16321070794，SHA082c8213…、86827718 B，完整登记见[583](notes/batch583_historical_capacity_and_verified_original_free50_input_preservation_4f20805d.json)。657新32源、H6普通自然输入和H8旧phase恢复尚在源码审阅，不能算执行结果。
