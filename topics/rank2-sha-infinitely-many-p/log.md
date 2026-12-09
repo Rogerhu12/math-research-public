@@ -257,3 +257,7 @@
 2026-12-09 20:14:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The actual Frobenius correction and the fixed complete primitive moments。原Φ_p严格给parent首修正(3p/c)v^{2h−1}U；全relative Newton列及固定H卷积得到原P反Hankel矩阵，corner真读τNp²。旧权完整保留，坏prime只消corner，反对角仍为单位。完整源稿已逐字收录正式证明。
 
 2026-12-09 20:14:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：Exact Smith factors of the full relative trace and the original primitive weight。归一Tr/p在全部p维子格上整且σ型严格为1^(h+1),b1^(2h−2)；同一原Qp权给1^(h−1),b1^(2h)，different与Norm(Qp)成本逐项支付。原corner消失不提高这些实际Smith指数，物理heat residue仍须独立比较。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557。真正两次Cartier在整个d<n窗返回同一固定R_d；首次p³+1边界完整保留B_<末block的A_<h尾项和除p主项。全原binary标记及两套Pochhammer阈值已付，外部R的读数未冒充物理GU^a。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 20:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

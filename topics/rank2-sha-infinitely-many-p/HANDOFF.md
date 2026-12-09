@@ -15,3 +15,9 @@
 归一Tr/p在全部p维子格上整且σ型严格为1^(h+1),b1^(2h−2)；同一原Qp权给1^(h−1),b1^(2h)，different与Norm(Qp)成本逐项支付。原corner消失不提高这些实际Smith指数，物理heat residue仍须独立比较。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
 
 实际同步：2026-12-09 20:14:29 UTC，Actions run 48395294287 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1638a7cf51a95b2300dabcd93ddd149781e7f938**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1557：The full parent trace and successive Cartier returns of the original kernel
+
+真正两次Cartier在整个d<n窗返回同一固定R_d；首次p³+1边界完整保留B_<末block的A_<h尾项和除p主项。全原binary标记及两套Pochhammer阈值已付，外部R的读数未冒充物理GU^a。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 20:14:32 UTC，Actions run 48395294287 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **072182a42374801ada778d340e17c41c5ceb9936**；相对前次已读提交，根 README 与本课题 README diff 均为空。
