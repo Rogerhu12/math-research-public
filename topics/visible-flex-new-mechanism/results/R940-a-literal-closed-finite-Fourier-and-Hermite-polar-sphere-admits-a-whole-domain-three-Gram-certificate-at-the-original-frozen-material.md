@@ -58,3 +58,25 @@ With precisely those coefficients, run 48423446155 covered the entire 512 radial
 | 128–256 | 148730613633 | 3.0464492181432496e-11 | 16343346947 | ec853c13f37e95e71d4f2d9577ac6c329e585e4e3b7a2ba12b480838714e109c |
 | 256–384 | 148730614028 | 3.442915183890478e-11 | 16344011385 | 1490d60f2a78363cca57da86877ac5029c20c1aa5eacc2cb2282a1a176c8c450 |
 | 384–512 | 148730614158 | 2.110545408052738e-10 | 16341929035 | 2bbe47ee5f29bce3bb73b269247bf281e0f01a3414568f680b0dad256cfc2b81 |
+
+
+## An exact revolution reference and a resolved separation of the two unregistered images
+
+The very same frozen material has the exact revolution position $X^0=(rE,h)$ on each reflected cap and a circular waist cylinder. Its complete checked bounds are $D_0<2.1545520$, outward support $>0.8020790$, all principal curvatures in absolute value $<2.871875$, and reach $>0.3482046$. Its area is $<12.39788111$. The finite Hermite–Fourier position above is denoted by $X^1$.
+
+Let $a=\det(A,A_\theta)-1$ and use the outward cap orientation $(\theta,y)$ in the upper half. The flux of the vector field $(0,0,X_z)$ gives the full solid volume, since its divergence is one. The vertical cylinder has zero flux. Reflection doubles the upper contribution. Angular integration by parts gives $\int\det(A_\theta,A_y)\,d\theta=-\frac12\partial_y\int\det(A,A_\theta)\,d\theta$. A further integration in $y$ eliminates the complete primitive $h$ and leaves the signed difference
+$$
+V_1-V_0=\frac1{40}\int a(0,\theta)\,d\theta+
+\int_0^1\!\!\int_0^{2\pi}
+\bigl\{2ms\,a+
+2y^7 Z[2y^3(1+a)-s\det(A_y,A_\theta)]\bigr\}\,d\theta\,dy .
+$$
+Replacing $m$ by its degree-40 approximation makes the integrand a polynomial of radial degree at most 54 and angular degree at most 210 on each material cell. Uniform angular averaging on 1024 points and 65-point Clenshaw–Curtis quadrature are then exact in exact arithmetic. The code prices all arithmetic with enclosures. For the true mass remainder, apply the certified absolute mass error to the continuous supremum of $|a|$ using the trigonometric Bernstein estimate.
+
+Run 48425124107, job 148736546829, returned $-0.005999715287 < V_1-V_0 < -0.005999715284$. The artifact is 16344596643 (459 bytes), ZIP SHA-256 `b4aba88a2fe8f02e62dc0727ff9a0e878e8f1d6a5d01c702cb334f0230b1a47c`. These are two genuinely different compact images even after both components of the Euclidean group are allowed. The same position file and common material as in the preceding spatial certificates were used. [Directed volume source](../scripts/r940_compare_the_true_enclosed_volumes_of_the_literal_frozen_sphere_and_its_exact_revolution_material_reference.py)
+
+There is also a quantitative unregistered Hausdorff lower bound. If the reference boundary were within $h=0.00048$ of a rigid copy of the smaller-volume boundary, the reference solid would lie in the latter solid's closed $h$-offset. In fact the exterior of that offset is connected to infinity, is disjoint from the reference boundary and therefore is outside the reference solid. The proved radial normal tube gives this exterior connectivity and the ordinary normal-volume formula. The smaller surface has area $A_1\le (1+2.110546\cdot10^{-10})A_0<12.397882$, and its absolute principal curvatures are below $4.321849$. Hence the added volume is at most
+$$
+h A_1(1+4.321849\,h)^2 <0.00597570,
+$$
+which is strictly below the directed volume difference in magnitude. This proves $\delta_E\ge 0.00048$ for these two endpoints. The calculation gives a static pair and does not supply the continuous fixed-material motion or the required macroscopic material displacement.
