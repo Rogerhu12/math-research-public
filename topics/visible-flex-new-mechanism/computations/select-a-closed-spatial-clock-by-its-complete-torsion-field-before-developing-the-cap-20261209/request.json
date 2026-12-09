@@ -1,0 +1,18 @@
+{
+  "input_semiaxes": [
+    "73/20",
+    "3/5",
+    "26/25"
+  ],
+  "physical_torsion": "exact cross-product formula and all-angular LP numerator",
+  "whole_lift_modes": [
+    7,
+    13,
+    25
+  ],
+  "starting_full_periodic_spectrum": [
+    128,
+    256
+  ],
+  "previous_inadmissible_single_form_run": 48274118373
+}
