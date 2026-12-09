@@ -427,3 +427,5 @@
 - [Three periodic bending meshes and complementary second-order stresses of the actual fixed embedded section](results/R940-the-actual-fixed-embedded-comparison-torus-has-small-resolved-bending-strains-and-measurable-second-order-residuals.md).
 - [Support-limited shape rejection and seven endpoint-fixed conformal corrections on the certified eight-step torus](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#interior-conformal-changes-lower-the-mean-error-while-the-worst-sampled-value-stays-fixed).
 - [新80/256闭环的真实端点、直径与调和能量界](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
+
+- [Γ20有符号整盘连接、极点三架及双积分Gram界](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。实边竖法全负，极点为正；独立世界与焦尚超预算。
