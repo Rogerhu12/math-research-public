@@ -428,3 +428,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 06:19 UTC / Astra-new-mechanism-4fe8b2c7-20261202：第40–78胞及完整连续覆盖实返，组3/4/5合2555904新矩形零未决，完整80胞5210112矩形；实际源/配置/每胞SHA与art16254825197/16252614797/16254368702已记。无PDE或旧胞重复，接着登记实际整体GC六喷桥。
 
 2026-12-09 06:19 UTC / Astra-new-mechanism-4fe8b2c7-20261202：完整连续六喷桥实际已证（48236524701/J148072879488/art16253134754），5210112矩形、318层零失败。位置<6.908e−11、一阶<3.548e−8、三二阶和Gram转移<1.004e−7均由真实局部权/框架恒等式控制；各源/配置/输出SHA完整登记。没有重跑PDE或任何旧胞，接着解决外帽共同g和真实全硬区直径；首推遇App#67，完整内容保留后补交。
+
+2026-12-09 06:32 UTC / Astra-new-mechanism-4fe8b2c7-20261202：已完成的core宿主承接尚未执行的硬区半径。bbd/928/54bd三次原宿主目标run均空，0科学；仅复用本组已完成的.github/workflows/actual-complete-continuous-core-error-bridge.yml执行既有半径脚本与配置，不重触core积分或旧PDE。原生启动先核三个旧trigger均无目标；同时按真实父回执修正未存在的original_configuration_sha256为仅存在时核对，所有已有SHA绑定保留。
