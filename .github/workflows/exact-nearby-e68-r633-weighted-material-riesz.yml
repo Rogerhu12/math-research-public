@@ -1,0 +1,157 @@
+name: Price the global weighted Riesz representative of the smooth material residual
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-weighted-material-riesz.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48369882676
+          artifact-ids: '16318390729'
+          path: ${{ runner.temp }}/material/prev
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/material/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249397514
+          artifact-ids: '16258440697'
+          path: ${{ runner.temp }}/material/extra
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48358705600
+          artifact-ids: '16313035437,16314850200'
+          path: ${{ runner.temp }}/material/high
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48363984588
+          artifact-ids: '16314467691,16315187355'
+          path: ${{ runner.temp }}/material/low
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48366351567
+          artifact-ids: '16315950126,16312604805'
+          path: ${{ runner.temp }}/material/active
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48353309315
+          artifact-ids: '16307679116'
+          path: ${{ runner.temp }}/material/bk
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48199049729
+          artifact-ids: '16234818390'
+          path: ${{ runner.temp }}/material/volume
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48341063272
+          artifact-ids: '16303257067,16302453966'
+          path: ${{ runner.temp }}/material/pos
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48341063272
+          artifact-ids: '16302667679,16301759513'
+          path: ${{ runner.temp }}/material/neg
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48331358318
+          artifact-ids: '16298916981,16298392515'
+          path: ${{ runner.temp }}/material/flat
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48341063272
+          artifact-ids: '16302483082'
+          path: ${{ runner.temp }}/material/collar
+      - name: Evaluate the same signed source on all original weighted nodal and interior shapes
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PHYS/r633_weighted_material_riesz_residual.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          PYTHONPATH="$PHYS" python - "$RUNNER_TEMP/material" <<'PY'
+          import json,sys
+          from pathlib import Path
+          import numpy as np
+          from r633_closed_scalar_response_posterior import HFILES,LFILES,high_geometry,weights,loc,WEIGHTS
+          base=Path(sys.argv[1])
+          with loc(base/'weights','installed-weights.npz',WEIGHTS) as f:nodes=f['nodes']
+          for si,(s,a,b) in enumerate([('south',0,2032),('north',2032,4119)]):
+              g=high_geometry(base,s,nodes,a,b)
+              he=[]
+              for di,sha in zip(('sn','ns'),HFILES):
+                  with loc(base/'high',di+'-closed-material-flux.npz',sha) as f:
+                      he.append(np.sqrt(f['fieldSlotErrorSquared'][a:b]))
+              he=np.stack(he,axis=-1)
+              with loc(base/'low',f'closed-response-{a}-{b}.npz',LFILES[si]) as f:
+                  L=f['actualCoefficient2'];en=f['componentEnergy2'];num=f['nativeArithmetic2']
+              for key,j,v,w in weights(base,nodes):
+                  sel=4+j;ww=w[a:b]
+                  components={'trueCoefficientHigh':(g@abs(v))**2,'modelArithmeticHigh':(he@abs(v))**2,
+                              'trueCoefficientLow':L[:,:,sel],'modelArithmeticLow':num[:,:,sel]}
+                  costs={}
+                  for name,y in components.items():
+                      t=y/ww;h=t.sum(axis=1)
+                      costs[name]=dict(slotNorm=np.sqrt(t.sum(axis=0)).astype(float).tolist(),
+                          principalCells=[[int(a+i),float(h[i]),np.asarray(t[i],dtype=float).tolist()] for i in np.argsort(-h)[:4]])
+                  print('ACTUAL_LOCAL_SCALAR_SOURCE_COMPONENTS',s,key,json.dumps(costs,sort_keys=True),flush=True)
+          PY
+          python -u "$PHYS/r633_weighted_material_riesz_residual.py" "$RUNNER_TEMP/material" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-material-riesz-residual-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
