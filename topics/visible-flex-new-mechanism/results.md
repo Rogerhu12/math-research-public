@@ -187,3 +187,5 @@
 - [新紧窗整核连续法管与旧陡坡的严格闭面预算排除](results/R940-the-changed-compact-cores-have-continuous-normal-pipes-and-the-old-steep-cores-fail-the-closed-port-budget.md)：48296659910真Arb两核全管.27、真L/E；原两坡4各真足κ>4.86，违反外平圆强制rho≥R/4。当前改低坡并实际补经长，非闭物完成。
 
 - [Compact thick two-frequency annulus with an all-angular inverse and a closed isometric bending](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md). A uniform high-mode gap and the weighted two-tail inverse give an exact thick isometric family with distinct images. The same-phase $0.30D_0$ displacement remains unproved.
+
+- [椭圆腰439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：405母的整平片真实移动与34步，独立上下Gram误.162508/.160999，焦<.98520；芯外精确解与此物整管另欠。

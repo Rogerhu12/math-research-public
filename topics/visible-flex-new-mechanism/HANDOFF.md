@@ -25,7 +25,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## B global：完整变弯曲腰与全闭指标
 
-[椭圆腰同一固定g的第405物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：完整半径.589856887欧氏分量上Gram误3e−15。367物28次纯配准后新281×277点发现焦1.002592；收全该银行再改世界及材图38步，307×293全域独立谱误.188038/.188738、两焦.981591/.983641、正流>.050276。50物有连续全管与双宏，405物仍须另证全管及外环完整共同g。[Hu双模刚板分支](results/R940-a-two-frequency-annular-height-branch-has-a-truly-tilted-and-displaced-inner-rigid-plate.md)给长截参考的局部非零倾斜及位移，达标宏幅只在同一有限厚实体上才有效。[短径窗任意有限模精确传递](results/R940-any-finite-list-of-angular-height-transfers-can-be-matched-exactly-on-a-logarithmically-short-annulus.md)可把2、3同时接到真平尾，余高频、同物非线性支和几何代价。
+[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上严格付固定g、全相reach>0.1D₀、同一相δE>0及δmat>0。达到0.30D₀的有限幅、固定参数的有效精化与网格仍欠。两平尾、所有整数谱和小幅非线性均已接；长截参考的内板系数不迁紧窗。[椭圆腰第439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由405再改34个真实世界和配准步，329×311独立上下Gram误.162508/.160999、焦.985195/.984107、正流>.129218。全极平片仍同g；439物外环与连续管未付。
 
 ## C exact jet extension
 

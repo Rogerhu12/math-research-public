@@ -45,3 +45,10 @@ Run 48291633138, job 148260322592, trigger 6c9464d0365b341c0f3701a190f246c578e77
 | Complete Euclidean component, Gram error | $2.998\times10^{-15}$ |
 
 Artifact 16279297160 is 18916 bytes, SHA256 4fc3ccc688599a4a4d686b4518cb273f5ef869e64cadfa40a1305f8a6e98c0dd. Its complete incremental state restores the 38 physical changes and all comparison maps. The geometric tests are still finite for this latest position. The continuous tube of world 50, the realization of the target by a different rotational reference, and the machine-scale error on the open flat component do not bound the full nonround metric residual.
+
+
+## Moving the complete flat polar component on world 439
+
+Starting with the two actual saved fields at world 405, the exterior position, the comparison chart, the common vertical translation of the entire flat component and the turning functions of its four disjoint cylindrical ears changed together. The first variation of the world was checked against actual perturbed positions, with error $9.93\times10^{-11}$. After 34 further accepted physical and material steps the five polar parameters were $(0.09964347005156186,0.2513027681914721,-0.6966600238227811,2.2892616792765517,-1.1351250505477306)$. On the independent $329\times311$ bank the upper and lower cap ordinary relative Gram errors were $0.1625084771605636$ and $0.16099929817907$. The focal ratios were $0.9851949101513133$ and $0.9841069696932816$, the point-radius ratio was $0.9948510521495096$, and the minimum linear-flow support was $0.12921862402737716$. On the whole flat component the sampled Gram error was $3.22\times10^{-15}$, consistent with its exact unit-speed construction. The continuous tube certificate for world 50 refers to an earlier surface. World 439 has sampled geometry and a substantial exterior metric residual.
+
+Run 48296519068, job 148277264225, trigger 3b4431f54d884d60f4d34d3b683f7ae221a94293, artifact 16282006133, 19814 bytes, SHA256 def274969908956946c03721fefe522bf33bbb69324aaeac6f289ae8493af06e.

@@ -93,3 +93,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 ## 2026-12-09 12:06:33 UTC — 全核法球、真经长与旧陡坡的单足严格排除
 
 48296659910有向全核返回；坡1/4的两核均有.27完整法管，T23/20真κmer<2.624626101、L<.463114861、E在[.0012340580829283236,.001234058082928324]。图形子午线ν_r曲率界经切圆导数比较给全弦，角商两端完成整旋转片；不是采样证书。旧坡4的两个确切有理X点κ>4.86，违反真闭平圆要求reach≥R/4。八真实短接段数据保留但无旧坡4几何继承。B局部混合非线性支083e1f8的新算子与二次余已独核，不把定性小幅结论移给紧窗大幅。
+
+## 2026-12-09 12:15 UTC　紧窗整谱厚闭族与439物
+
+[紧窗真非圆等距闭族](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)在同一光滑闭球上严格付固定g、全相reach>0.1D₀、同一相δE>0及δmat>0。达到0.30D₀的有限幅、固定参数的有效精化与网格仍欠。两平尾、所有整数谱和小幅非线性均已接；长截参考的内板系数不迁紧窗。[椭圆腰第439物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)由405再改34个真实世界和配准步，329×311独立上下Gram误.162508/.160999、焦.985195/.984107、正流>.129218。全极平片仍同g；439物外环与连续管未付。 真件48296519068/art16282006133，各项原运行均未回放。
