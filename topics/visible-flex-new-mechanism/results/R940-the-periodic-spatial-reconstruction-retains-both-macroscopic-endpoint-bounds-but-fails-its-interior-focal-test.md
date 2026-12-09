@@ -9,3 +9,13 @@ The complete finite evaluation visited 1,976,441 time-and-material rows. The lar
 Run 48250666708/J148119964393, artifact 16258499034 (36,226,752 bytes, SHA-256 661b08f55ec992ec9f9d928b76ee28aea87fc03bfada7d1b8188f1c21d65e75f). The new independent audit separately reconstructs all six world updates on the original four-step body and its genuinely selected common tensor. It measures only newly added time/material combinations while retaining the original table and checking its reconstruction at a small reference sample.
 
 [Spatial reconstruction definition and original parent](R940-four-actual-supported-world-and-free-tensor-steps-reduce-both-metric-errors-and-retain-the-normalized-rolling-tests.md). [Independent original-world audit source](../scripts/r940_reconstruct_and_reprice_the_actual_six_physical_layers_and_whole_free_tensor_at_sixty_new_times_and_new_torus_coordinates.py).
+
+## An exact focal obstruction at the required radius
+
+At phase index 221, the center of cell $(13,25)$ has material coordinates $(137717/490000,263179/310000)$. All its quintic Bernstein coefficients are fixed integers divided by a known denominator. At the cell center the Bernstein jets are rational. With $T=(X_u,X_v)$, $n_0=X_u\times X_v$, $G=TT^\top$ and $B_{ij}=n_0\cdot X_{ij}$, the squared normal curvature on the integer material ray $v=(-7096,1000000)$ equals
+$$k_v^2=\frac{(v^\top Bv)^2}{(n_0\cdot n_0)(v^\top Gv)^2}.$$
+The numerator and denominator are evaluated exactly at that single point. The initial parameters also contain all $49\times31$ integral initial position samples. Their largest squared chord is $106683308662128623062753/1180591620717411303424$, a lower bound on the squared diameter of the complete initial image. Together these yield
+$$D_0\ge9.506012695,\qquad |k_v|\ge1.0581963817,\qquad \frac{D_0|k_v|}{10}\ge1.0059228238>1.$$
+For this complete spatial reconstruction there is no radius satisfying both $r\ge D_0/10$ and the focal condition $r|k_v|\le1$. Refining its sampling or choosing another common metric leaves this conclusion intact. The underlying four-step physical torus is a different surface between those spatial nodes.
+
+Native run 48253374962, job 148129002384, portable one-point result 16259791660, 745 bytes, SHA-256 9fe871c47ed92b5f2f28af2c49a24e5465b3c71645246027c1c4842cdbcee13a. Source commit `2d4d8ec976bfdda0a28c631d07aced376ce2fbfd`; input 48250666708, artifact 16258499034. Floating diagonalization only proposed an integer ray. The rejection itself compares two positive rational numbers.

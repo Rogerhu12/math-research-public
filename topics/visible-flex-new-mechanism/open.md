@@ -18,7 +18,7 @@
 
 ## C exact jet extension
 
-[实际连续两步世界更新](results/R940-the-normalized-opposite-radius-passes-the-measured-smaller-diameter-torus-and-guides-an-actual-second-world-step.md)，48247405760/art16257551005。新体真初径≤9.530642522，同末材料/像幅≥2.880295169/1.146614064；241×2125表log峰.1398705743、RMS.0452746218；按r=.9531，焦/普通/双序异号比.99929748/.99783601/.99842733。[近足整图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)已加强至内距≤2r，无需∇S或全reach前提。全SPD/两端真标支撑/真实全RMS后继48248867071，1ppm和整时管未证。
+[四次真实三维更新和完整共同张量](results/R940-four-actual-supported-world-and-free-tensor-steps-reduce-both-metric-errors-and-retain-the-normalized-rolling-tests.md)，48248867071/art16258600637。此体真初径≤9.530759448，末材料/像幅≥2.879964993/1.132196149；241×2125站log峰.13805966、RMS .04462176，r=.9531三几何比.998564/.997003/.997430。[独立空间重建](results/R940-the-periodic-spatial-reconstruction-retains-both-macroscopic-endpoint-bounds-but-fails-its-interior-focal-test.md)真初径与内胞法曲率给D₀|κ|/10≥1.0059228238，已严格退役。[中点图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)处理内距≤2r的异号足。原四步体的301时复验48253374329运行中；连续全管、1ppm及固定g精化仍待完成。
 
 ## D cap　Bour 闭环的全局共同度量
 
