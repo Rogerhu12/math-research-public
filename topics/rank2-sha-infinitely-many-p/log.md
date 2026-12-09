@@ -349,3 +349,5 @@
 2026-12-09 23:16:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The full Rubin characteristic ideal and exact integral graph degree。全部真奇导图标与原degree360 primitive-square、rank-zero reference及七cutoff相接，得完整整Λ理想(ℒ225)=(Y²Δ²)；BHKO Th1.5付μΔ=0，λℒ=2+2ord_s(F* modp)无小窗限制。实际有限负移采样给ℓ+vp(ℓ!)界，原Δ0非零仍须证。完整源稿已逐字收录正式证明。
 
 2026-12-09 23:31:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The norm-seven involution and a spherical-seven return to the original quadratic reading。真实十三邻居有限置换给两个群环单位，将非零mass邻居的指定Möbius读数送回原二阶；完整七Hecke方程进一步恢复七处spherical输入并保留旧3、5与单位指示。仍须该混合log²核的独立非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 23:31:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：Exact fixed-prime Smith lattices of the original first and sixth Euler kernels。Actions由完整degree90原多项式与Gauss变元重建56个有理Hankel矩阵，给p=17,19,23,31、m≤48的精确Smith证书；第六核有第一极圆之外的真实负因子。有限数据不代替同一非零行列式的全p渐近估计。完整源稿已逐字收录正式证明。
