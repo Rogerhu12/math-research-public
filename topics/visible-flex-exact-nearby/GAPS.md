@@ -1,6 +1,6 @@
 # 同一可见精确闭等距族的剩余缺口
 
-**截至 2026-12-09 11:44 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
+**截至 2026-12-09 13:25:54 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
 
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
@@ -72,3 +72,14 @@ R621 允许释放两数值规范并在南极及北根附近选择真正径向度
 09:08 复查相关课题。R1475 已得一对精确保同一度量、总有向平均曲率相等且包围体积不同的光滑闭嵌入，reach 至少 .153、初始直径小于 1.53、材料位移大于 .30876。连接两个端面的完整 Codazzi 与位置路径仍待。新机制课题第 59 个指定径向靶已由真实全腰 Codazzi 通量排除，换靶的厚参考面需另证过渡环。此处的通量 R940 与前述厚椭圆腰一环结果属于不同正文。[R1475 精确双端及未闭路径](../visible-flex-larger-amplitude/results/R1475-thick-polarized-endpoints-with-matched-total-mean-curvature.md) · [第 59 靶的腰通量](../visible-flex-new-mechanism/results/R940-the-fifty-ninth-complete-radial-target-violates-a-directed-whole-waist-codazzi-flux-bound.md)
 
 11:35 复查另外两条新输入。R1481 的一对射影端面严格共用一个度量并满足两端厚度、位移与总平均曲率条件，七维局部经线族则同时改变初始度量，尚无全时同度量路径。新机制课题的中央双模算子已在整条实轴上定出倾斜和移位的符号，其径向端为零和无穷，仍需有限端口匹配及非线性闭族。[R1481 射影双端](../visible-flex-larger-amplitude/results/R1481-a-projective-pair-of-thick-mean-matched-isometric-endpoints.md) · [中央双模有号端口](../visible-flex-new-mechanism/results/R940-the-new-central-two-mode-rigid-port-has-strictly-positive-whole-line-tilt-and-shift-coefficients.md)
+
+
+## 2026-12-09 13:25:54 UTC：以此处的完整边界为当前接续
+
+完整原R618空间加两真实独立物理波的逆已经由[R633](results/R633-the-two-physical-waves-after-the-full-meridian-and-phase-elimination.md)7af1e410闭合：原F/R σmin>.00006857068950、逆<14584，原ξ相位主元<−.00547921447066。其所有scalar/active/encoded/phase/skew和正常/转置项均已入账，前述各时刻的“真S待结”现已完成。**剩余的是其它有限匹配方向及其全部反馈，而不是这两个方向的符号。** 新[完整3×3源传递](notes/2026-12-09-e68bc6c3-R623-physical-pulse-and-phase-after-the-two-high-eliminations.md)8db38de0给真实(f,b)输出，正在消费R607原有号残源；不能把任意两ray或14,584直接当全Q逆。
+
+[6fccdc39全原允许集](notes/2026-12-09-e68bc6c3-R628-axial-polar-columns-and-the-original-material-source.md)的最新完整heldH1<4.240191e−9、δξ<5.356319e−9、Gr<8.422551e−14；原stencil吸收、真T1帽、母P6细Z和同裸库已完成，不重32分片。两q的完整二次价仍约3.158915e−13/2.965142e−13，尚非Newton。下一是512有号源与原五泡、η、真实两q/phase的直接作用；先合signed中心后付完整共同误，原Γ是N_A−J₄a，不能当未除比较场a的N_A。实际两高源尚需直接N_A[H]和C_i a，并保真翼弱energy到物理测试的费用。
+
+[cb4d7d75全非零北增量](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md)已保每个1≤|j|<J返回；J2^28/30/32的压后原增量逆<2.195/.930/.650。低返缺口现在只对该固定s局部算子的零模及真实物理端口留置；同一原全边值仍须包括材料叶换叶、其它光程和完整有限矩阵。Global接真正双foot第一插入的Poisson/beta-CDF界；现有94546筛用的已是1.079e13 exp(−.00042J+.00084k)，不得重做旧5.13e20门。
+
+R632一阶连续场列在4-port高Schur精确消，完整phase剩b=−aℓ_A(1)，详[21df1fb5](notes/2026-12-09-e68bc6c3-R632-radial-column-elimination-and-the-original-phase.md)。纯载充分|a|<2.0837e−10，真实选择器和相关phase作用仍要实核。完整强Gauss球、非mean原零、aux消除、同g双真开握及全部可见几何均未结束；继续原有输入或有效替代直到验收。
