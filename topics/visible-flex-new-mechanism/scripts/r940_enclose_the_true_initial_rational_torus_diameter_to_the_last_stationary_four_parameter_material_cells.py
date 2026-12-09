@@ -11,7 +11,7 @@ import spline,pairs
 from continuous_rational_high_points import jet
 from certify_complete_areas_and_material_motion import at
 CPP=r'''
-I cap2;long long blocks,separated,nostat,taylor,deep,remain;
+I cap2;long long blocks,separated,nostat,taylor,diameter_subvisits,remain;
 V middle(const P&p){int c[6]={1,5,10,10,5,1};V x{};for(int i=0;i<6;i++)for(int j=0;j<6;j++)
  x=addv(x,scalev(I(c[i]*c[j])/I(1024),p[i][j]));return x;}
 bool reject_box(const SpatialBounds&a,const SpatialBounds&b){
@@ -25,10 +25,10 @@ bool bound_stationary(const P&a,const P&b,const SpatialBounds&A,const SpatialBou
     sum=sum+I(mag(k));
  }return (c+sum/I(8)).h<=cap2.l;
 }
-ofstream pending;
+ofstream diameter_unfinished;
 void close_cell(const P&a,const P&b,int aidx,int bidx,string path){
- deep++;auto A=spatial(a,a),B=spatial(b,b);if(reject_box(A,B))return;if(bound_stationary(a,b,A,B)){taylor++;return;}
- if(path.size()>=57){remain++;pending<<aidx<<" "<<bidx<<" "<<path<<"\n";return;}
+ diameter_subvisits++;auto A=spatial(a,a),B=spatial(b,b);if(reject_box(A,B))return;if(bound_stationary(a,b,A,B)){taylor++;return;}
+ if(path.size()>=57){remain++;diameter_unfinished<<aidx<<" "<<bidx<<" "<<path<<"\n";return;}
  double lens[]={length_upper(A.u),length_upper(A.v),length_upper(B.u),length_upper(B.v)};
  int d=max_element(lens,lens+4)-lens;P l,h;if(d<2){divideP(a,l,h,d);close_cell(l,b,aidx,bidx,path+char('0'+2*d));close_cell(h,b,aidx,bidx,path+char('1'+2*d));}
  else{divideP(b,l,h,d-2);close_cell(a,l,aidx,bidx,path+char('0'+2*d));close_cell(a,h,aidx,bidx,path+char('1'+2*d));}
@@ -43,9 +43,9 @@ void visit_d(int ai,int bi){
 int main(){
  setup();long long num,den;if(!(ifstream("diameter-rational-bound.txt")>>num>>den)||num<=0||den<=0)return 2;cap2=sq(I(double(num))/I(double(den)));
  early=loadphase(0);tiles.resize(n*m);for(int k=0;k<n*m;k++)tiles[k]=spatial(early[k],early[k]);hierarchy(0,0,n,m);
- pending.open("world/pending-initial-stationary-diameter-regions.txt");visit_d(0,0);
- ofstream ans("world/initial-diameter-stationary-coverage.txt");ans<<num<<" "<<den<<" "<<blocks<<" "<<separated<<" "<<nostat<<" "<<taylor<<" "<<deep<<" "<<remain<<endl;
- cout<<"entire-initial-diameter-stationary "<<num<<" "<<den<<" "<<blocks<<" "<<separated<<" "<<nostat<<" "<<taylor<<" "<<deep<<" "<<remain<<endl;return 0;
+ diameter_unfinished.open("world/diameter_unfinished-initial-stationary-diameter-regions.txt");visit_d(0,0);
+ ofstream ans("world/initial-diameter-stationary-coverage.txt");ans<<num<<" "<<den<<" "<<blocks<<" "<<separated<<" "<<nostat<<" "<<taylor<<" "<<diameter_subvisits<<" "<<remain<<endl;
+ cout<<"entire-initial-diameter-stationary "<<num<<" "<<den<<" "<<blocks<<" "<<separated<<" "<<nostat<<" "<<taylor<<" "<<diameter_subvisits<<" "<<remain<<endl;return 0;
 }
 '''
 def main():
