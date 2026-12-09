@@ -1,12 +1,14 @@
 # 离完成还缺什么
 
+[整正盘与完整三阶反射条件](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：48218591652对另一完整旋转基球有向证reach≥.85、D₀<7.031216及非刚首弯。48219169950真改整正盘的4/6/8高模，固定g下τ=.018细网末圈m峰7.57415e−6、m₂=−3.56082e−6；τ=.035高模峰.00035243。三阶共振化成全经线一个积分，显式极盘贡献可在真边精确求。新的a=.55、宽1.30固定径规由同一触发d69f28b3分别做整三阶有向价48222694013与五个真极模全trace 48222694080。尚欠连续幅段全阶闭合、该族的全管及同相双宏。
+
 [两张真实正帽、正极与反向镜腰](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)：显式正盘可过半球，固定g的全帽已知；反推共享J终点J_v=0，完整m_t(s)=0即使横向切向量恒定，全圈共面及六喷可镜倍合。新原生48217341540六控制后τ=.08三宽终m峰仍约.091。直接从真实首弯反选径规的9fdcb3a0已发，后续须同一g闭合全相、付整管及同相宏。另在原大幅变腰支已[同时固定整个正极开盘和两过抛物芯](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)，仍欠一张全环；48216063518实改斜率后全部细网截面正，末log峰2.23760。
 
 [从真腰跨整抛物圈的共同g](results/R940-a-single-registered-metric-crosses-the-complete-parabolic-circle-of-the-moving-waist-and-reaches-inside-both-positive-caps.md)：变腰经正解析核平滑，完整圆柱、负K环及圈外真宽正K环共用J(s,v)²ds²+dv²；软补盘用正曲率加高调全面积，小固定强度下全族reach≥.82、初D<7.85、同相δmat>2.425及δE>0。实际有限强度10的48212993486细场整肩Gram<2.24e−10，负质量.00085959。剩余相同边数据之外两整个正盘的共同g未得；η趋零受双凸刚性阻挡。新ae00f4c3由原肩末场接全盘并在固定边调和坐标比较。
 
 [整正帽Gauss质量与Hu活动区](results/R940-the-spherical-area-of-a-complete-positive-curvature-component-obstructs-a-changing-transverse-shear-and-a-Hu-donor.md)：新共同圆端、整径收缩及物理横剪的全族reach≥.82、D₀<7.97、同相δmat>2.4443349及δE>0。48210468907全帽细网末log7.6203，均迹13.6108。初末剪幅不同使唯一大正分量质量严格改变，任重标不能精确等距；原Hu移动供盘整正分量质量<2π，也不能代这整帽。后继真实空间须使抛物圈的全弧长κg函数与分量质量同时相同，仍欠跨缝完整共同g。
 
-根现真28物/61层同返，独立完整相对Gram .21515656、rκ1.08083173，尚未同时达标（df98ef4f）；真C²芯已有整片1ppm证，但固定Hermite残量下界2.444072e−10，机器精化须更换近似阶层或接真Cauchy场。
+根34物/67层已逐位恢复，982328独立点相对Gram .208652、rκ1.067899，几何与共同g仍欠；真C²芯的整片1ppm证及固定Hermite残量下界2.444072e−10并存，冻结机器精化须换近似阶层或接真Cauchy场。
 
 [固定光滑g的有限阶混型纬缝](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：在完整负区有实际k≥c与强输入肩时，下降端R=q+dp的非扩张交换控制出缝全二形；斜投影、Savin 2.6与秩一跳跃给正侧至缝C²。k锥在旧BLW极限封闭。静球还须该类真正inf=0与全几何；直接时间族另须C²时间连续。
 

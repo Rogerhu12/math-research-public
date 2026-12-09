@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-两真支分账。大幅变腰小固定强度的整管.82/初D<7.85/同相材幅>2.425及像动，精确g覆盖腰、两过抛物肩及两开正极，余两环；真λ10的48216063518四整帽细网截面正，末全张量log2.23760。[正文](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)。新整超半球正donor不预设腰，终J_v=m=0即真镜倍合；48217341540三短宽仍欠m全零，9fdcb3a0接已聚焦首弯新径规。[整圈判据](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)。不可迁原全管与宏。
+大幅变腰支的小固定强度已证整管.82/初D<7.85/同相材幅>2.425及像动，g覆盖腰、两过抛物之肩及两正极；余两完整环（48216063518末log2.23760）。[整正盘与完整三阶反射条件](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：另一旋转母有向管.85/D<7.031216与整首弯；48219169950在τ=.018真调三极模使整末m峰7.57415e−6，仍有m₂三次共振。新同一径规a=.55真五模48222694080、三阶有向48222694013在算；全幅闭合和这族的宏/管未付。
 
 ## C exact jet extension
 
