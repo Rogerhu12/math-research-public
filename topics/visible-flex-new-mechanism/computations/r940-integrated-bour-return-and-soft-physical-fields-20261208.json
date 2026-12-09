@@ -1,5 +1,5 @@
 {
-  "entry": "physical_period_character_and_frozen_target_step.py",
+  "entry": "time_dependent_material_clocks_of_frozen_section.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1028,14 +1028,22 @@
     "physical_period_character_and_frozen_target_step.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_move_the_whole_periodic_world_against_one_frozen_embedded_reference_with_two_periods_three_harmonic_magnitudes_and_covariant_focal_constraints.py",
       "8352c837d5476fb2e0d73c8dd4c82de4ba50b85e"
+    ],
+    "time_dependent_material_clocks_of_frozen_section.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_material_clocks_of_every_physical_time_against_the_same_embedded_torus_metric_and_certify_the_actual_new_landmark_images.py",
+      "0f162d77f6f93e91423e6a5e2d3f6e52f08da426"
     ]
   },
   "previous": [
-    16309951168,
-    "682d217365fd3a77afa58f5d762ea18141eb85451993809e7c39f60403473341"
+    16309921807,
+    "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
   ],
-  "subject": "Use one frozen embedded torus section and global physical area across revisions while moving all actual world fields with full Gram and shape-intrinsic harmonic constraints",
+  "subject": "Move all physical-time material maps on the selected fixed-target world and bound its actual signed motions through the new charts",
   "additional_previous": [
+    [
+      16309951168,
+      "682d217365fd3a77afa58f5d762ea18141eb85451993809e7c39f60403473341"
+    ],
     [
       16308004246,
       "a35414561793a2c42f1d8938cb2f10503fe24def36c5367535e58c21f0c3a48a"
