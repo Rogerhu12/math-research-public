@@ -1,6 +1,6 @@
 # log
 
-- R57.253：两原strict角色迫第一层全非分歧S-split塔无限，含所有大split/inert p；独立上界仍缺。
-- R252已推616d80b3、issue85/7563073914；真实Pfaffian/local row仍允许纯Sha首项。
-- 新7518 H/R1全文接读，母1553/1554交接链继续读；Source79实际拉取与全source范围分记。
-- Newton–Thorne交叉Hom消失及fixed-S primitive正在全文审；原两完成标准仍OPEN。
+- Source79 actual public5c850c58/private51710964、规则同；全部source增量与九issues已读。
+- R251/252/253已推，原usual全Selmer与跨p非零缺口保留。
+- 83a R1/R8/R9先权已精确重核，取消旧Hom/absolute-cup结论重登记。
+- 继续actual target-donor over N、整primitive/规范尺度与指定norm ideal；两目标OPEN。

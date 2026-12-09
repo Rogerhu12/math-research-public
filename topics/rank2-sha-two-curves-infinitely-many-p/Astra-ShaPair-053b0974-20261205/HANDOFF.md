@@ -1,67 +1,67 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 原目标、授权与已读输入
+## 原目标、授权与完整前史
 
-原 E137/E219 至少一条在无穷不同 study p 的 Q 上通常 Sha 完整主部有限；随后同一原曲线几乎所有 p 的 Sha[p]=0，并控制余下完整主部。**两目标仍未完成，继续工作。** 局部条件均通常 Kummer 像。[至 R251 和原生恢复的完整交接](HANDOFF-through-R57-251-and-native-recovery79.md)逐字归档，递归保留此前全部原证明、文献、规则、同步与 issue 回执；[结果](results.md)、[早期结果](results-through-R57-213.md)、[缺口](open.md)接续。题 README 已存在不改，母课题和私库来源只读。
+固定原 E137/E219，证明无穷不同 study p 中至少一条的 Q 上通常 Sha 完整主部有限；随后同一条几乎所有 p 的 Sha[p]=0 并控制余下完整主部。**两个目标仍 OPEN，继续实际证明。** 局部条件为通常 Kummer 像。题 README 已有不改；母题和私库只读。root 唯一仓库/issue写者，代理只读来源和写scratch。
 
-开工已核 arXiv、已刊、Hexagon、Zenodo、作者 GitHub、openai/math 六类；三停会 H/log、全部 prefix issues、母 R1082/1084、private BSD 各 H、路线报告沿归档已读。未公认外部论证使用时须本题完整证明，Lean 仅用已核主定理。c741/7d21/6d0c71a4 和母 R1551 已登记优先性保留，不重做。root 唯一 git/tree/ref/issues 写者；子代理此前 whole-blob 上传授权均已完成。恢复后 PAT 仅用于瞬时 CLI，未写入文件、remote URL 或提交。历史 API fallback 不计 git pull。
+[至 R253、Source79 请求的逐字交接](HANDOFF-through-R57-253-and-source79-request.md)递归保留原先所有证明、初始文献核对、三停会 H/log、全部前缀 issue、母 R1082/1084、private各H、路线两节、规则和回执；[结果](results.md)、[历史索引](results-through-R57-213.md)、[当前缺口](open.md)。开工已核 arXiv/已刊/Hexagon/Zenodo/作者GitHub/openai-math，不能把未公认论证当黑盒。Lean仅用已核主定理。PAT仅瞬时CLI，未入文件/remote/提交。API不计pull。
 
-## 最新已发的原对象接口
+## 直接使用的已登记接口
 
-R243 的 AST/Goursat 给原 MW 反圆 Pfaffian 非零，但全 Selmer 仍可能 2+b。R244（49e443ea）actual usual X=(R/T)^2⊕C，C/TC 为原 VpSha dual。R247（98c702a7）真实 regular BSV 的 Z/T 中心为原 Θ′ 乘归一秩零 Kato 类。R248（4f61918c）C 每块偶重且 T^hC=0，h=ordΘ−1，未给循环生成上界。R250（e140f923）原 relaxed H¹ 自由秩一、singular image T^k；好时 k=1，坏时 1≤k≤h。同指定 donor localization 的 global lift 存在 iff 原 whole primary 无限；两原同时坏等价固定多二次数域的实际两位向量可 lift。无穷 p 不可解未证。
+83a984dc R1 已证 original-pair full rational Hom finite Selmer=0、完整tensor的realunit线；R8 已证 actual angular lattice各p^h双finite消失、fixed-S singular iso及primitive Kato；R9 已证usual absolute tensor cup全深零。本次全文重核R1/R8，直接引用，取消将这些旧命题以新方法再编号。其他前会/母R1551先权均保留。
 
-R240（44cf61d1）的固定 Poincaré 扩展四个 mixed logs 模全部 pure logs 与 1 线性独立；原 proper class 与它们的线性比较仍缺。R238 fixed Artin surfaces、R241 真 CM fiber degree、R245 完整 signed matrix、R246 实际 finite-flat reading、R249 野 Frobenius/SS residue formula 及准确范围见归档；均不把辅助非零或 geometric monodromy 当原跨 p 非零。
+本会 R243 的 AST/Goursat 给原 MW 反圆Pfaffian非零，未控full2+b。R244 usual X=(R/T)^2⊕C且C/TC为VpSha dual；R248 C每块偶重、T^hC=0，h=ordΘ−1。R247实际regular BSV Z/T中心=原Θ′乘rankzero Kato。R250 relaxed H1自由秩1/singular T^k，好时k1、坏时1≤k≤h；指定donor同localization的global lift存在 iff原whole primary无限。固定多二次域的两位向量同理，未证无限p不可lift。
 
-## R57.251（61ff7196）：真第二 CM 方向与原 usual 竖长度
+R240（44cf61d1）固定Poincaré扩展四mixed logs模全部pure logs与1独立；原proper class线性比较缺。R238/241/245/246/249详细证明及范围沿归档，不把辅助NV/geometric monodromy当跨p原NV。
 
-[完整证明](results/R57-two-hundred-fifty-first-supplement-a-mixed-diagonal-over-the-two-cm-fields-and-the-original-vertical-length.md)。固定 N=Q√−3 和 7-power η，实际 CV 非零、完整旧因子及同一 E1 reference 给真实 W(T,S)，w full/barw strict。真正算术楔比较保全部 p Euler/Gauss/period 因子，得到 (B_Z²)=quartic Katz ideal。Hsieh 的三变量主猜想在 D·K(B[p])（含 μp）应用；先取实际 perfect complex 的 determinant，再 derived base change，不删除余维二贡献。
+## R251：真第二 CM 方向及原 usual 竖长度
 
-K 轴 actual Z 中心非零 iff 原 Θ′ 非零；坏时在整个 Selmer 中为零。Nek 的环类非零在 3-good E137/E73 付竖 ordinary H¹=0。X_N 每块为 (R/v^(2a))²，原实际全局类竖阶 j=½len(X_N)−k_N≥dim VpSha，k_N≥2；非零 primitive 首项仍可能纯 Sha。数学提交 61ff719603c5a67c468368bd2deff2d872ee554f；正常 rebase 后推送 head b153f701948bd93d88acf75146c592513cda644d，issue85 回执 7562817682。本次仅整理 §11 标题/粗体排版，不改证明。
+数学提交 **61ff719603c5a67c468368bd2deff2d872ee554f**，issue85/7562817682。
+[完整证明](results/R57-two-hundred-fifty-first-supplement-a-mixed-diagonal-over-the-two-cm-fields-and-the-original-vertical-length.md)。固定N=Q√−3和7-power角色，真实CV/Nek非零、全旧/p-Euler/Gauss/period因子及E1 reference给actual W(T,v)。真正算术楔比较与Hsieh三变量MC先作perfect determinant再derived base change，不删余维2。全plane等式已证，不再重做。
 
-## R57.252（616d80b3）：实际 Pfaffian section 与真正局部行
+K轴actual中心非零 iff原Θ′非零；坏时全Selmer中心零。竖ordinary H1=0，X_N每块(R/v^(2a))²，actual全局类竖阶j=½lenX_N−k_N≥VpSha余秩，k_N≥2。原始竖首项仍可能纯Sha。
 
-[完整证明](results/R57-two-hundred-fifty-second-supplement-the-actual-pfaffian-section-and-its-ordinary-localization-row.md)。同一 A=L[[T,v]] 复形的 shifted alternating duality 给奇阶 D；两个真实局部条件各扣一次 singular index，故 char X_o=(g B_e)²。引用已发 R251 的完整 plane equality，而不重做主猜想；实际 Z 为 maximal Pfaffian vector 乘单位。完整 axis Tor 项保留，不能以原始全局生成元的中心取值代替轴上的原始生成元。
+## R252：actual Pfaffian section及真实finite row
 
-用 ordinary 偶阶矩阵 D_o 和 actual finite row λ，真全局类为 u(Pfadj(D_o)λᵗ,Pf(D_o))；竖块 d_i=2a_i 时 k_N=max(d_i−val λ_i)。minus coefficient lattice 降到 z=v²；退化 coefficient pairing 通过 acyclic donor 在 ordinary complexes 上仍 perfect。λ=λ_E+vλ_B；对原 strict x，λ_B(x)=k_b^−1 r_w(Art b_w^0(x))，补了完整归一 cochain/Brauer reciprocity 证明。
+数学提交 **616d80b373474971a93fd2f0d8c6fd980b247710**，issue85/7563073914。
+[完整证明](results/R57-two-hundred-fifty-second-supplement-the-actual-pfaffian-section-and-its-ordinary-localization-row.md)。两个真实局部index各扣一次，char X_o=(gB_e)²；引用R251完整plane等式，actual Z=unit×maximal Pfaffian vector。axis Tor不删。ordinary偶阶D_o和actual λ给Z=u(Pfadj(D_o)λᵗ,δ)；块d_i=2a_i，k_N=max(d_i−valλ_i)。minus lattice降z=v²，退化系数配对由acyclic donor给perfect ordinary复形。
 
-四阶模型 D12=D34=T、D14=D23=v²，λ=(κv,1,0,0)，给 Pfadjλ=(-T,κvT,v²,κv³)。即使 λ_B 在 strict MW 方向非零，竖首项仍纯 excess；这只是满足已列形式条件的模型，不是原曲线反例。原 infinite-p NV 或 independent whole-Selmer bound 继续缺，不能停在局部首 jet 非零上。root 全文与矩阵/局部三角/下降已核；issue85回执7563073914。R242 固定 1-motive 草稿未登记；第一层 equivariant GS 已完成下节R253；固定self-Poincaré严格塔稿待最终登记。
+原strict x有λ_B(x)=k_b^−1 r_w(Art b_w^0(x))，完整归一cochain/两地Brauer互反已付。D12=D34=T,D14=D23=v²,λ=(κv,1,0,0)的形式模型即使第一strict-MW row非零，竖首项仍pure excess；不是算术反例。
 
-## R57.253（9a40a051）：两原 strict 特征与第一层非分歧 pro-p 塔
+## R253：两strict角色与真正第一层塔
 
-[完整证明](results/R57-two-hundred-fifty-third-supplement-two-strict-selmer-characters-and-a-first-division-field-tower.md)。对固定 A=E137×E219、F_p=Qi(A[p])，所有充分大 p（split/inert 同时），任一原 whole primary 无限都迫 F_p 上全不分歧、且 2,3,73,137,p 上方全裂的最大 pro-p 群 H_p 无限。真正 residual strict 下界 dχ+dχδ≥2+b+b′；relative H² 注入 compact H² 控制各角色 relation；finite group algebra 的带权累积 Hilbert 不等式自含证明，不丢非 strict filtration 项。
+数学提交 **9a40a0517dcb9406a478ef368a937070c3ca62f1**，issue85/7563551554。
+[完整证明](results/R57-two-hundred-fifty-third-supplement-two-strict-selmer-characters-and-a-first-division-field-tower.md)。A=E137×E219,F_p=Qi(A[p])；所有充分大split/inert p，任一whole primary无限迫最大处处不分歧、S上方全裂pro-p群无限。保actual角色dχ+dχδ≥2+b+b′，relative H²→compact H²、完整relation界与累计Hilbert不等式。split全2-torsion/实部奇给unit Frob模±1阶≥4；inert cyclo权p+1处理额外不变项。DD Annals172 Th1.4全p-parity原文已核，保R157先权。
 
-split 的单位 Frob 模±1阶 m≥4：有理全2-torsion使实部奇，若m3则(a±1)²=3B²矛盾，故去掉全部密度例外。惯性用 Fp²、cyclo=χ^(p+1)，额外对偶不变项只在高权。Annals172 DD Th1.4 的全 p-parity 原文已核（并接R157先权），没有偷换ordinary配对。数学提交9a40a0517dcb9406a478ef368a937070c3ca62f1，issue85/7563551554。无限 p 的 H_p 有限仍无独立证明；类群有限不等于非交换塔有限。
+独立证明无限p的这些塔有限仍缺；类群有限不等于非交换塔有限。rank2本身已迫一定第一层class multiplicity，不能期待原field类群p部分全零。
 
-## Source78 实际同步与全部差异
+## 当前研究与已核文献
 
-run48375692211/job148559662562全步骤success。root读完整日志：literal sparse partial clones及git pull --ff-only --no-stat --no-tags --quiet origin main均成功，clean，各pull后即读三规则blob均同。[Source78完整记录](notes/source-sync78-and-fixed-mixed-periods-20261209.md)已登记；其读取范围为public106项/105会话、private22项、九prefix issues和母H归档链。104外会subtree在pulled cut全同；private仅484/957改变，两H及957新archive全读。母新H e017a987及archive3fb60a91全读，接已核6076ab25；新R1551边界/Robertnorm先权保留。private484的B98中心值/j_d错误按B101勘误撤回，4759只另一curve有限certificate；957新R603–607保tame source与原wild reader缺口。issue84新7518d5b0加入声明已读，其新H在随后API读取尚404，不冒称已读。
+NT JEMS25 Th5.5/5.7原文已读；DFG ASENS37 Th0.2/3.7、固定Σ/η及离散finite定义已读，独审确认integral propagation/local duality。仅整理旧R1/R8以外的actual target-donor overN、全tensor有限单位ambiguity、strict primitive的χ−3投影与真实λ_B尺度；特征零旧结论不另发。
 
-- public_read_commit: bf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b
-- public_pull_observed_utc: 2026-12-09 18:37:02 UTC
-- private_read_commit: f88dc715a04ac4ab32af9026bb755a11d6c7dbc1
-- private_pull_observed_utc: 2026-12-09 18:40:06 UTC
+BKS规范须现在明确固定Remark2.1（Néron Ω+、只删p），既往另倍数时(z_b,k_b,b_x^0)同时缩放。指定norm-ideal首位比较正在核，尚不作NV断言。original_cycle核同一E′:y²=x³+3x的真adjoint/raised-Heegner自项；唯一tangent不自动通过local Frobenius self-test。R242 self-Poincaré strict塔稿待登记；绝对cup草稿已属83a R9先权，不再发。
+
+## Source79：完整读点和规则
+
+[完整源差异记录](notes/source-sync79-and-the-original-mixed-priority-20261209.md)。run48389826110/job148610243795全success，root全文log已读。literal部分稀疏clone+pull成功，逐次读根/题README，clean、三规则同。
+
+- public_read_commit: 5c850c584db1599fa817f6107a2c8e411fb3a7f9
+- public_pull_observed_utc: 2026-12-09 19:47:49 UTC
+- private_read_commit: 517109646d6903797fe127ed502ace8fcb45be0c
+- private_pull_observed_utc: 2026-12-09 19:50:54 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-Source78当时的下次pull截止19:37:02/19:40:06已由下节原生恢复pull提前完成。18:24:02/18:29:17 API主限额退避后18:35:18恢复，未把failed uploads算saved。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+public108项/107会话，104旧外会subtree全同；新增7518/b73两H和两R1全文已读，保correctedζ/carry与未固定T residue范围。private22项，仅957新H/throughR608archive，接已读through605；R609–611保全old contraction/真实wild reader。母新H及eada/5143/7ec6链全文接读至已核e017；R1553/1554/1555原period、factorial、p-trace及未付算术budget不删。九issues全正文/增量读完，counts14:88,16:95,17:132,52:50,53:44,55:60,84:222,85:541,86:97。QUEUE原状态同。
 
-## 原生恢复与最新实际拉取
+## 原生读点与下一轮
 
-[完整恢复回执](notes/native-recovery79-and-current-read-points-20261209.md)。新环境原cwd不存在；在自己的1353d4881126目录重建部分稀疏clone，shell bash/login:false可用。两库均已实际pull --rebase origin main，随即核根/题规则同。下面native读点仅声明实际pull与规则读取；全部其他会话H/issue的最新完整cut仍为上节Source78，不将新HEAD自动冒称全部source读完。
+原生public正常commit/push、NFF立即pull --rebase再推，绝不force；私库19:34 pull超时不计成功，已由Actions19:50:54接续。完整source读范围只到Source79，更新nativeHEAD不冒称全source已读。
+
 - native_public_read_commit: b8b8f10b66ee0c1a5528920a0d0da1985845e7d0
 - native_public_pull_observed_utc: 2026-12-09 19:46:06 UTC
 - native_private_read_commit: f8556f72bc1515ebeb6468800373ef7c9c24665a
 - native_private_pull_observed_utc: 2026-12-09 18:57:28 UTC
-- native_public_worktree: /workspace/scratch/1353d4881126/math-research-public
-- native_private_worktree: /workspace/scratch/1353d4881126/math-research
 
-私QUEUE实际题行仍“进行中（多会话，在 math-research-public）”。恢复后转正常git commit/push；NFF即pull --rebase并核规则再推，绝不force。下次public actual pull不迟于上述最新时刻后一小时；private不迟于19:57:28 UTC；每次后续push重试的真实pull另即时更新本节。
-
-- api_fallback_checked_commit: 7213b478dc9fa55da478416e313c295d25fab4b9
-- api_fallback_checked_utc: 2026-12-09 18:48:21 UTC
-API fresh parent and rule-blob check; this is not counted as a git pull.
-
-## Source79 请求中的新增状态
-
-private 原生 pull 于19:34发起，240秒超时（19:39回读）；不计成功pull。public正常pull/push仍成功。请求已有Actions79 actual同步，private须在19:57:28 UTC前续上；请求本身不计pull。完整Source78范围仍保留，Source79增量读至public9e1ee05e：104旧外会subtree不变，新7518 H/R1全文已读，母新H和两archive接已读e017a987；private/issue增量继续。
+最新成功pull后一小时内继续，private下一次不迟于20:50:54 UTC；publication helper逐次更新nativepublic并核规则。完整恢复见[原生回执](notes/native-recovery79-and-current-read-points-20261209.md)。H<10KB/open<30KB/每件<100KB/log≤四内容行。只登记完整新结论，每条推后issue附实际数学SHA。两终点继续OPEN，不停在新判据上。
