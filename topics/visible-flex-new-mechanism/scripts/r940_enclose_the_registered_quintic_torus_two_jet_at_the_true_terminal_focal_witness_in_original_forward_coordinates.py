@@ -45,7 +45,7 @@ class J:
 
 
 def asjet(v):return v if isinstance(v,J) else J(v)
-def dot(x,y):return sum((xx*yy for xx,yy in zip(x,y)),J(0))
+def dot(x,y):return sum((asjet(xx)*asjet(yy) for xx,yy in zip(x,y)),J(0))
 def cross(x,y):return [x[(j+1)%3]*y[(j+2)%3]-x[(j+2)%3]*y[(j+1)%3] for j in range(3)]
 def adot(x,y):return sum((u*v for u,v in zip(x,y)),a(0))
 
