@@ -670,3 +670,233 @@ Root's independently checked two current-input projections be1e2fc5/0538e92c
 release 64398 bytes. All four full originals are fixed at
 20d5dd003c204cbd7b86a9837c3b0f2191ffa425; all inverse byte checks, manifests,
 unique values and failures are retained in the complete archive index.
+
+
+## 2026-12-09 03:03 UTC — common-time result, all phase reads and two positive refinements
+
+Every actual pull below checked root blob
+b9484a599d60e395cafa7258690df32bca330fc2 and topic blob
+7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. They were unchanged.
+All dates are 2026-12-09 UTC. Rows attributed to a route reader are that
+reader's personal inspection of the actual logs, not an assumption from
+the final workflow status.
+
+Root personally read:
+
+| UTC | Run / job | Actual HEAD |
+|---|---|---|
+| 02:25:45.680387270 | 48212975793 / 147993614879 | e764c21c96c961520cdb871ae7b510296b24e065 |
+| 02:46:43.485504 | 48215766996 / 148003045320 | 24e59efa2394f4be22d51e2fc2e776dac4ad4304 |
+| 02:56:01.592056 | 48215766996 / 148007122649 | 971f883273958945a8c3049ea34770e123983d79 |
+
+The new correlated regular consumer succeeded: all 18545 material rows,
+18532 interior and 13 independently paid core rows, common-time mass
+101485.586095, centered remainder 91504.899186. The previous 172008.349014
+price remains valid. Artifact16241741828, ZIP
+d4e309ec3bc77d9e889365fe0ff2adfbb277255c53c8200be1e2c14b3f5146c0,
+table86a8c9ac77b53188241f4352894b5ff45b8eb77baab462220e4c2877e7374fff.
+The complete exact input mapping and proof are appended to the signed-ray
+prefix note; neither this improvement nor the new pure generator closes
+the full matching inverse.
+
+At 02:46:45.682724 the complete tree
+b992d93d98baa02123eddc039557b87e854f212c had 18305 / 199995780 bytes.
+The seven byte-identical historical-restoration references subsequently
+released 98957 bytes; primary and all originals are fixed at 24e59efa.
+Their exact token inversions, original SHA256 values and unique failures
+are preserved in the archive index. At 02:56:03.150695 the complete tree
+f4cd3ec0d6d5f79b530632e91982bd9f95d5d836 had 18308 / 199923049 bytes.
+Later writes are counted by net bytes. The native executor was retried
+at 02:57 and still returned selected environment unavailable.
+
+Matching personally read every job of the 16-part positive Green run
+48213961462:
+
+| Part | Job | UTC | HEAD prefix |
+|---:|---:|---|---|
+| 0 | 147996924814 | 02:32:57.022191784 | 8f7ea8db |
+| 1 | 147996924892 | 02:32:59.136295486 | 8f7ea8db |
+| 2 | 147996924778 | 02:32:56.884920717 | 8f7ea8db |
+| 3 | 147996924852 | 02:33:41.424708413 | da2c4805 |
+| 4 | 147996924951 | 02:33:48.302027564 | da2c4805 |
+| 5 | 147996924906 | 02:33:53.098371391 | da2c4805 |
+| 6 | 147996924839 | 02:34:45.732770019 | da2c4805 |
+| 7 | 147996924842 | 02:34:46.195074464 | da2c4805 |
+| 8 | 147996924755 | 02:34:49.640574990 | da2c4805 |
+| 9 | 147996925078 | 02:35:36.062957062 | fd15da01 |
+| 10 | 147996924847 | 02:35:37.934200363 | fd15da01 |
+| 11 | 147996924750 | 02:35:46.830661881 | fba3015a |
+| 12 | 147996925363 | 02:36:21.363149815 | fba3015a |
+| 13 | 147996926951 | 02:36:28.484280935 | fba3015a |
+| 14 | 147996927297 | 02:36:35.954697845 | fba3015a |
+| 15 | 147996927092 | 02:37:06.138376160 | e7349d5f |
+
+Full HEADs: 8f7ea8db1b7de925fd0044d2824a24e9bde425f2,
+da2c480578c44d058e231e15a6699f20322f8611,
+fd15da01ae88a7dc527024a8b30977d9a9183b32,
+fba3015a50ec44fee458db8a680df56be6981817,
+e7349d5f3fbc27462f52b112a0ccbd758898cc39.
+The formal proof0187ff9f records all sixteen artifacts and ZIP hashes.
+324 previously failed real whole elements now pass; 2240 measured plus
+the separately proved original2032 give 2241 total. The 79 remaining
+measured failures and 1799 cells still lacking their two graph estimates
+are stated explicitly. Complex strips and the nonlinear ball remain open.
+
+Amp personally read the phase run48211534546's effective 22 logs and the
+first attempt's sixteen failed-wave logs, including both literal rule
+blobs. The five successful original input/center jobs were carried into
+the retry's UI; the alias IDs below describe the same old logs, not five
+new pulls or recomputations.
+
+| Job / retry alias | UTC | Actual HEAD |
+|---|---|---|
+| 147988714547 / 147992319742 inputs | 02:15:20.399754569 | 57cf91482fd8b2cff3f346415e7757460376c7e1 |
+| 147989678771 / 147992320205 c0 | 02:17:20.812074973 | 9555c9c0f2287fd0d16a1942cd7acb0f569a1970 |
+| 147989678716 / 147992363515 c1 | 02:17:23.820636720 | 9555c9c0f2287fd0d16a1942cd7acb0f569a1970 |
+| 147989678767 / 147992369389 c2 | 02:17:20.902611851 | 9555c9c0f2287fd0d16a1942cd7acb0f569a1970 |
+| 147989678794 / 147992320598 c3 | 02:17:17.721999118 | 9555c9c0f2287fd0d16a1942cd7acb0f569a1970 |
+
+| First failed wave | Job | UTC | HEAD prefix |
+|---|---:|---|---|
+| sn0 | 147990193774 | 02:18:27.215070781 | 3d17330b |
+| sn1 | 147990193829 | 02:18:23.828137917 | 3d17330b |
+| sn2 | 147990193849 | 02:18:24.472351194 | 3d17330b |
+| sn3 | 147990193784 | 02:18:25.348705368 | 3d17330b |
+| sn4 | 147990193812 | 02:18:33.152501732 | 3d17330b |
+| sn5 | 147990193763 | 02:18:24.495235371 | 3d17330b |
+| sn6 | 147990193825 | 02:18:23.995873916 | 3d17330b |
+| sn7 | 147990193767 | 02:18:29.945461492 | 3d17330b |
+| ns0 | 147990193683 | 02:18:53.802782527 | b55c211f |
+| ns1 | 147990193773 | 02:19:03.258176571 | b55c211f |
+| ns2 | 147990193727 | 02:18:55.277981093 | b55c211f |
+| ns3 | 147990193894 | 02:19:01.034708312 | b55c211f |
+| ns4 | 147990193861 | 02:19:01.443876074 | b55c211f |
+| ns5 | 147990193925 | 02:19:08.560310194 | b55c211f |
+| ns6 | 147990193739 | 02:19:21.846677167 | c42094ad |
+| ns7 | 147990193872 | 02:19:22.770444574 | c42094ad |
+
+Full first-attempt HEADs:
+3d17330bcd74ed800e1e61464db70541fa88300b,
+b55c211fdc0e3a2c202c2d2f0f85e735f3091200,
+c42094ad7374e376ba1857d0e717d8aae2f135fa.
+Its skipped total147990993510 made no pull. The locator-only repair
+reused all five already successful jobs and resumed the sixteen unfinished
+wave readers; none of the original P7 wave producers was repeated.
+
+| Resumed wave | Job | UTC | HEAD prefix |
+|---|---:|---|---|
+| sn0 | 147992319992 | 02:22:59.073381212 | 47e502bc |
+| sn1 | 147992319807 | 02:23:07.993303776 | 24606470 |
+| sn2 | 147992319677 | 02:23:05.099515763 | be1e2fc5 |
+| sn3 | 147992319700 | 02:23:00.278422305 | 47e502bc |
+| sn4 | 147992319862 | 02:23:00.885860349 | 47e502bc |
+| sn5 | 147992319693 | 02:22:58.535747044 | 47e502bc |
+| sn6 | 147992319711 | 02:23:04.774237710 | be1e2fc5 |
+| sn7 | 147992319912 | 02:22:58.717335101 | 47e502bc |
+| ns0 | 147992319779 | 02:23:35.368888854 | b01408a8 |
+| ns1 | 147992319788 | 02:23:41.002095927 | b01408a8 |
+| ns2 | 147992319965 | 02:23:37.498629570 | b01408a8 |
+| ns3 | 147992319818 | 02:23:50.414697512 | b01408a8 |
+| ns4 | 147992319657 | 02:23:54.456770199 | b01408a8 |
+| ns5 | 147992319928 | 02:23:54.373578121 | b01408a8 |
+| ns6 | 147992319935 | 02:24:16.814724089 | 67e99050 |
+| ns7 | 147992319996 | 02:24:21.404984261 | d7835240 |
+| total | 147994655975 | 02:27:56.814225463 | 05f66dbc |
+
+Full resumed HEADs:
+47e502bc70a979bf2fb780b7ff7af4a8d8fa9d8e,
+be1e2fc5d49fbd05aa4d87cb2ec81ca5fa98029a,
+24606470c8293316ecdf1c53f304198dd42876a7,
+b01408a8310d5d1d730e801a8b72c7f5d8dacc0d,
+67e990508a517518944fec04cd368ad2465e54f2,
+d783524052a320fdbab5134bc10db32c5d4897c2,
+05f66dbcc736092d4138b78a9c8cbbe2a5a53eec.
+Both complete phase intervals contain zero. The literal restored clock,
+4096-rectangle density, original sinc folding, all high P7 modes and the
+two turning pads remain in aecc1aee and artifact16242581927.
+
+Amp personally read the positive-wing and CAS recovery pulls:
+
+| Run / job | UTC | Actual HEAD |
+|---|---|---|
+| 48213716439 / 147996109989 north | 02:31:15.865217862 | 9cf00eac935c5e47e7df5a133cfb50ac985dbcd4 |
+| 48213716439 / 147996109474 south | 02:31:16.777796596 | 9cf00eac935c5e47e7df5a133cfb50ac985dbcd4 |
+| 48215766996 / 148004316748 recovery | 02:49:39.143085 | 146b11bc6739ec02d33485e158afee4962d94017 |
+| 48215766996 / 148005379034 recovery | 02:52:02.421134 | 717a7a0a0c157887a0b995b6cf8a502216a51839 |
+| 48216680836 / 148006185585 full southern operator | 02:53:54.656268719 | cedda589283aa3f9155e8d1853caaf211965777f |
+
+The first two recoveries followed two real 409 main-ref races on the
+454-byte verifier extension. Native pull was attempted but remained
+unavailable; the actual sparse-checkout pull/rebase was then read before
+each retry. The third pure pull148007122649 above was personally read by
+matching after its new source CAS, and independently by root.
+The northern corrected full column radius is .000112411622. The new
+southern full-709 operator improved its own independently verified true
+material column radius to .00004715173 and zero-turn energy to .00002999759.
+The tiny discrete residuals are recorded separately, not used as a
+continuous certificate. All previous different-center and failed wider
+bounds remain valid records.
+
+
+Global personally read the next immediate CAS recovery:
+48215766996/job148008479607, 02:59:14.416751 UTC at
+d1315e7e1760e27c6d31c59c9a854b531c257248, both rule blobs unchanged.
+The full tree4dcf42677668fac9db0b2a75af394261f8030a36 held
+199945092 bytes / 18310 files, leaving54908 bytes.
+The one unsucceeded workflow write was retried after that actual pull.
+Same-foot proof5fe33808 adds2558 bytes; the new antiphasic consumerbd7ae0b7
+adds13143 bytes. Workflowa0b87b84 also measures the previously unpriced
+plane-to-Jost comparison using exactly the same inputs in this new run.
+No physical producer or successful scientific consumer is repeated.
+
+The southern full-coefficient proof01bf494962bffdefbfc92ae5ba5924379884ab1f
+adds4417 bytes. For that job the rule comparisons are the personally read
+literal expected hash-object assertions and the successful actual-pull
+step; the job prints the actual HEAD but not separate blob-result lines.
+The 38 phase pulls above do print both hashes separately. This distinction
+is retained rather than reporting output that was not printed.
+
+
+Matching personally read all eight actual pulls of the new, restricted
+79-element centered-pressure run48217106680. Both original README blobs
+were checked unchanged:
+
+| Part | Job | UTC | HEAD prefix |
+|---:|---:|---|---|
+| 0 | 148007632911 | 02:57:15.459565011 | 0b4059df |
+| 1 | 148007632627 | 02:57:14.921796228 | 0b4059df |
+| 2 | 148007633079 | 02:57:17.409863617 | 0b4059df |
+| 3 | 148007632866 | 02:57:53.911467442 | b0e4b7c4 |
+| 4 | 148007632865 | 02:57:54.772657034 | b0e4b7c4 |
+| 5 | 148007632970 | 02:58:03.223329770 | 579e6b77 |
+| 6 | 148007633001 | 02:58:38.434689381 | bd7ae0b7 |
+| 7 | 148007632930 | 02:58:44.176120362 | 2f357a56 |
+
+Full HEADs:
+0b4059df337d193a6bbf8857f84ccc5b35b72a8e,
+b0e4b7c4bd68b165566b3971e466d6f37c451647,
+579e6b7789138c9a0f7e0659b772df82c39598b4,
+bd7ae0b704688bf3355898239686f6a996b0179d,
+2f357a567bf28354919c99f61a3b067a6b983ebb.
+It passes another69 entire real elements, including0 and11; total2310.
+Only85,86,88,396--399,4116--4118 of the already measured graph cells
+remain. The 1799 missing graph cells, complex strips, foot derivatives
+and the uniform nonlinear ball are still separate.
+
+The first antiphasic pilot48217565543/job148009213360 stopped at
+py_compile before any new scientific calculation. Source80a84103 adds
+the missing one closing parenthesis; workflowc7fcd494 changes its expected
+source hash and launches only this unfinished new target.
+
+
+Root's next archive-index write hit an external-main 409 after the
+scientific common-time note9b68ec47 had succeeded. Root immediately
+requested the current pure actual-pull job and personally read the result:
+48215766996/job148010817151 at 03:04:34.896678 UTC,
+HEAD5c519cb4d30d585a6f8bf766440bad1897b14de6, both original rule blobs
+unchanged. At 03:04:36.575562 the complete tree
+7b5cb9ea45c088830607de272edc5c47aae040be held199953140 bytes /18311 files.
+The four unsucceeded metadata files were reread at current main; their
+blobs were still the last read originals, so the already prepared edits
+were applied to those exact current bytes. No completed conclusion was
+recomputed or silently replaced during conflict recovery.
