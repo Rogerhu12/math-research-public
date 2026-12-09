@@ -38,7 +38,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
           test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_dictionary.py)" = 96dc359241f823579fa5721c2a2837ad918134f3
-          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py)" = ee872df51359c68375a46287cbf4ed4f50a70d10
+          test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py)" = cb3bfb796a28e25acba72702c03667d283273baa
           test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py)" = 322b0ca4b4756f047186e44ed46eb88c2927bbdc
           test "$(git hash-object topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py)" = 8f880eba0da33e125f861e80bce17a86f991cde1
           python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_dictionary.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_moments.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_jost_diagonal_segments.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
