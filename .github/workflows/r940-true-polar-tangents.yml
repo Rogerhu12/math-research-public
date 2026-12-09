@@ -1,0 +1,45 @@
+name: Actual polar tangent columns after the material wave
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/polar-waist-direct-full-physical-tangent-columns-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  direct-calculus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_polar_area_map_at_the_true_moved_points_in_the_same_two_tangent_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py
+            /topics/visible-flex-new-mechanism/computations/polar-waist-direct-full-physical-tangent-columns-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical integration dependencies
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48196687726
+          artifact-ids: 16233763123
+          path: saved
+      - name: Price the retained maps at the actual integrated rays
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          input=$(find saved -name complete-annular-shear-and-material-maps.json -print -quit)
+          test -n "$input"
+          python 'topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_polar_area_map_at_the_true_moved_points_in_the_same_two_tangent_frames.py' 'topics/visible-flex-new-mechanism/computations/polar-waist-direct-full-physical-tangent-columns-20261209/request.json' "$input" --out direct-whole-polar-tensors.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-complete-polar-tangent-prices
+          path: direct-whole-polar-tensors.json

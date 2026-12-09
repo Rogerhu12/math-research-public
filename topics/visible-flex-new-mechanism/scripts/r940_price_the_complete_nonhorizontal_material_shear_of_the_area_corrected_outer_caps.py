@@ -35,7 +35,7 @@ def clock_initial(x):
     return x-d,x+d
 
 
-def make_oval(t,n):
+def make_oval(t,n,with_theta=False):
     e=.00025
     x=np.unique(np.r_[np.linspace(-1,1,n+1),np.concatenate(
         [a+np.linspace(-e,e,41) for a in [-1+2*e,0,1-2*e]])])
@@ -76,6 +76,8 @@ def make_oval(t,n):
     p=x*np.cos(theta)+z*np.sin(theta)
     h=x*np.sin(theta)-z*np.cos(theta)
     area=np.trapezoid(h,s)/2
+    if with_theta:
+        return s,k,p,h,theta,area,half_error
     return s,k,p,h,area,half_error
 
 
