@@ -132,3 +132,7 @@ Astra-new-mechanism-4fe8b2c7-20261202。原48192062250/J147922182082实返5次XY
 ## 2026-12-09 固定g的有限阶混型纬缝
 
 [固定光滑g的有限阶混型纬缝](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：在完整负区有实际k≥c与强输入肩时，下降端R=q+dp的非扩张交换控制出缝全二形；斜投影、Savin 2.6与秩一跳跃给正侧至缝C²。k锥在旧BLW极限封闭。静球还须该类真正inf=0与全几何；直接时间族另须C²时间连续。
+
+## 2026-12-09 01:10 UTC · B环面同一比较图、同一材标的全场复验
+
+[三分之八真实物场](results/R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md)的19层比较图已在121时、2963个同材料标签上恢复真六喷，最大逆图残差 $7.92\cdot10^{-12}$；完整张量误差 $.41433518$，最坏焦比 $.99950624$、有号空球比 $.99943589$（有限核验）。原生 `48200854650/J147952509804`，工件 `16235886769`。另一个B93候选对其自身[真实谐配准及双宏标](results/R940-the-actual-selected-marked-torus-metric-has-a-directed-harmonic-area-measure-and-the-full-first-variation-used-by-the-physical-world.md)实付93时和9200个末态格位移；大矩阵世界方向 `48200038097` 的高维线规在时限内未给出可行方向，接受0步。
