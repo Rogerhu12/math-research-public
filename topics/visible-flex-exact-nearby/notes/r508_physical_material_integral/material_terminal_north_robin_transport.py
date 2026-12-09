@@ -71,11 +71,11 @@ def propagate(nodes,en,edges,mean,start):
         mean[j,0]=np.minimum(mean[j,0],(np.minimum(edges[j,0],edges[j+1,0])+cost[j-start])*PAY)
 
 
-def groups(left):
-    end=LAST
+def groups(left,right=LAST):
+    end=right
     blocks=[]
     while end>left:
-        dist=LAST-end
+        dist=right-end
         size=1 if dist<12 else 2 if dist<32 else 4 if dist<64 else 8 if dist<128 else 16 if dist<256 else 32
         begin=max(left,end-size)
         blocks.append(np.arange(begin,end))
@@ -83,8 +83,10 @@ def groups(left):
     return blocks
 
 
-def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None):
-    blocks=groups(left)
+def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None,right=LAST,diagnostics=False):
+    interior=(right!=LAST)
+    if interior and kernel is None:raise ValueError('an interior trace requires its measured transfer')
+    blocks=groups(left,right)
     count=len(blocks);a=base[target]['a'];d=base[target]['d']
     radial=np.full(count,a);angular=np.full(count,d)
     if kernel is not None:
@@ -97,7 +99,7 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
                 radial[z]=(L[0]+R[0])/2;angular[z]=(L[2]+R[2])/2
                 if min(radial[z],angular[z])<=0:raise ValueError('invalid signed positive median')
     k=J[1:]*np.sqrt(d/a);rho=.143429934/np.sqrt(a*d);b=(1-rho)/(1+rho)
-    X=nodes[-1]-nodes[np.r_[LAST,[ii[0] for ii in blocks]]]
+    X=nodes[right]-nodes[np.r_[right,[ii[0] for ii in blocks]]]
     L=X[-1];den=1+b*np.exp(-2*k*L)
     if L<1e-6 or min(np.diff(X))<1e-6:raise ValueError('degenerate integration interval')
     ht=np.empty((count,355));dt=ht.copy();h12=np.empty((count,2));t01=h12.copy()
@@ -142,9 +144,17 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
     # At a positive order the complex coefficient is half the cosine amplitude.
     far=np.minimum(mode_bounds(edge[left,0]),FIELD_H1*np.sqrt(MATERIAL_MASS*geom)*PAY)
     if extra is not None:far+=mode_bounds(extra[left])
-    cap=cut_modes(1,q is not None,base[LAST-1],radial[0])
+    if interior:
+        rightgeom=trace_kernel(nodes,right)
+        cap=np.minimum(mode_bounds(edge[right,0]),FIELD_H1*np.sqrt(MATERIAL_MASS*rightgeom)*PAY)
+        if extra is not None:cap+=mode_bounds(extra[right])
+    else:
+        cap=cut_modes(1,q is not None,base[LAST-1],radial[0])
     if kernel is not None:
-        tensor,bf,bc,far_weight=kernel(X,radial,angular,far,cap)
+        if interior:
+            tensor,bf,bc,far_weight,near_weight=kernel(X,radial,angular,far,cap,dirichlet=True)
+        else:
+            tensor,bf,bc,far_weight=kernel(X,radial,angular,far,cap)
         divisor=1.
     else:
         divisor=a
@@ -180,6 +190,12 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
     sw=np.array([FIELD_H1*np.sqrt(np.sum((far_weight[o,j]*J**n)**2*geom/MATERIAL_MASS))*PAY
              for o,n in ((0,0),(0,1),(0,2),(1,0),(1,1))])
     if q is not None:sw+=slots(far_weight*mode_bounds(extra[left]))
+    bc_slots=slots(bc)
+    if interior:
+        near=np.array([FIELD_H1*np.sqrt(np.sum((near_weight[o,j]*J**n)**2*rightgeom/MATERIAL_MASS))*PAY
+                       for o,n in ((0,0),(0,1),(0,2),(1,0),(1,1))])
+        if q is not None:near+=slots(near_weight*mode_bounds(extra[right]))
+        bc_slots=np.minimum(bc_slots,near)
     logs=[]
     for step in range(10 if kernel is None else 32):
         P=np.empty_like(ht);A=P.copy()
@@ -201,7 +217,7 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
         hp=(bf+bc+rf+af+vf)*PAY
         ht=np.minimum(ht,hp[0])
         dt=np.minimum(dt,(hp[1]+P)/radial[:,None]*PAY)
-        components=np.array([np.minimum(slots(bf),sw),slots(bc),slots(rf),slots(af),slots(vf)])
+        components=np.array([np.minimum(slots(bf),sw),bc_slots,slots(rf),slots(af),slots(vf)])
         s=components.sum(axis=0)*PAY
         # Recover the true slopes after summing far trace, cap and bulk budget.
         # The joint H1 trace inequality is used after angular summation.
@@ -220,10 +236,24 @@ def closure(nodes,rows,base,bank,q,extra,edge,prior,old,target,left,kernel=None)
     sw=np.array([FIELD_H1*np.sqrt(((far_weight[o]*J**n)**2)@(geom/MATERIAL_MASS)) for o,n in
                  ((0,0),(0,1),(0,2),(1,0),(1,1))]).T*PAY
     if q is not None:sw+=observe(far_weight*mode_bounds(extra[left]))
-    all_slots=(np.minimum(observe(bf),sw)+observe(bc)+observe(rf)+observe(af)+observe(vf))*PAY
+    near=observe(bc)
+    if interior:
+        cap_bound=np.array([FIELD_H1*np.sqrt(((near_weight[o]*J**n)**2)@(rightgeom/MATERIAL_MASS)) for o,n in
+                            ((0,0),(0,1),(0,2),(1,0),(1,1))]).T*PAY
+        if q is not None:cap_bound+=observe(near_weight*mode_bounds(extra[right]))
+        near=np.minimum(near,cap_bound)
+    all_slots=(np.minimum(observe(bf),sw)+near+observe(rf)+observe(af)+observe(vf))*PAY
     all_slots[:,3:]=(all_slots[:,3:]+np.stack([P@MASS,P@(MASS*J)],axis=1)*PAY)/radial[:,None]*PAY
     modes=np.stack([ht@MASS,ht@(MASS*J),ht@(MASS*J**2),dt@MASS,dt@(MASS*J)],axis=1)*PAY
-    return result+(np.minimum(all_slots,modes),)
+    result=result+(np.minimum(all_slots,modes),)
+    if diagnostics:
+        # Keep the six separate contributions before intersection with the
+        # independent Fourier norm and the earlier physical operator bound.
+        parts=np.stack([np.minimum(observe(bf),sw),near,observe(rf),observe(af),observe(vf),np.zeros_like(near)])
+        parts[:-1,:,3:]/=radial[None,:,None]
+        parts[-1,:,3:]=np.stack([P@MASS,P@(MASS*J)],axis=1)/radial[:,None]
+        result+=(parts*PAY,np.stack([ht,dt]))
+    return result
 
 
 
@@ -243,10 +273,10 @@ def physical_slots(g,v,previous,h):
     return c
 
 
-def run(root,out,part,kernel=None,spectrum=False):
+def run(root,out,part,kernel=None,spectrum=False,return_inputs=False):
     nodes,rows,ix,old,en,prior,mean,edges,sup,hull,packets,lower=inputs(root,previous(root))
     target=TARGETS[part]
-    if target not in ix and not (spectrum and np.isfinite(old[target]).all()):
+    if not return_inputs and target not in ix and not (spectrum and np.isfinite(old[target]).all()):
         raise ValueError('different remaining target')
     original=old[target].copy()
     eligible=(np.max(old,axis=1)>=.001)
@@ -275,6 +305,8 @@ def run(root,out,part,kernel=None,spectrum=False):
     centered,q,extra=shifted(nodes,rows,base,tails(root))
     admissible=LAST
     while admissible>0 and admissible-1 in base:admissible-=1
+    if return_inputs:
+        return nodes,rows,old,prior,edges,base,centered,q,extra,admissible
     out.mkdir(exist_ok=True,parents=True)
     values=np.minimum(original,old[target]);record=[]
     g=rows[target]['G'];v=base[target];wi=g['iw'];u=g['u'];m=v['d']/v['a']
