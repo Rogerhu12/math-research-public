@@ -183,6 +183,12 @@ jobs:
           run-id: '48390010861'
           name: actual-polar-return-with-a-free-clamped-curvature-limited-sublength-warp
           path: topics/visible-flex-new-mechanism/fourth
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48398384280'
+          name: positive-angular-flow-and-released-meridian-on-actual-fourth-cap
+          path: topics/visible-flex-new-mechanism/source-gram
       - run: python -m py_compile scripts/r940_follow_the_true_angular_orthogonal_flow_on_the_fourth_world_cap_and_price_a_jointly_released_radial_length_and_circumference.py
       - run: python scripts/r940_follow_the_true_angular_orthogonal_flow_on_the_fourth_world_cap_and_price_a_jointly_released_radial_length_and_circumference.py
       - uses: actions/upload-artifact@v4
