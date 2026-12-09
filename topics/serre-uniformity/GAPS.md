@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_rational_index_fibre_exclusions-1d1f56a45bc4.md](notes/2026-12-08-GAPS-before-mordell_rational_index_fibre_exclusions-1d1f56a45bc4.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_denominator_five_all_primes-34a0a1b942a6.md](notes/2026-12-08-GAPS-before-mordell_denominator_five_all_primes-34a0a1b942a6.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-rational-index-classes-excluded-by-the-original-mordell-multiplication-fibres.md)：原四条真正单指标的新排除：任(j,6dv)=1、(v,6)=1，若[jr]G=±[v]G且D_jr=D_v modp，则logp≤C_d j²(j²+v²)，无B_v>1前件。覆盖jr在全部period/reflection的±v轨，含v=1原整点盲区及任大r/p。各好ℓ的pure central−I使Sah消H¹，原Q生成元的Kummer在全j-torsion场仍满，j²除点为一个轨；degree j²−1的f_j不能全等D_v，真实非零norm及有效height给界。j5,v1四固定resultant已精确复核；d19剩余四素因子全在Q√−19分裂，因此这些原同余类对每个p>37都排除。
+[本次完整消费者](results/R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime.md)：把固定j5,v1的finite例外全部清掉：四原Mordell曲线对每个实际p>37均不可能同时[5r]G=±G及D_5r=D_r=1。故ordinary的完整period类与SS的5r≡±e_u modp²−1全部为空，不只充分大p。四个固定division resultant完全分解后，d19/43因子皆小或在原CM域分裂；d67/163仅余四factor，gcd各强制唯一原J，其good模型有显式点P满足[p+1]P≠O，违原own潜超奇异。完整58素数递归Lucas/试除、4gcd和4点乘证书均根独立精确核。
 
 ## 2. 仍须证明的原命题
 

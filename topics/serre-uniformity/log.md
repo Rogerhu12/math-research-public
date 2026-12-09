@@ -96,3 +96,8 @@ run48167530304/job148487291659 actual git pull --rebase：公2026-12-09T16:57:00
 原四条真正单指标的新排除：任(j,6dv)=1、(v,6)=1，若[jr]G=±[v]G且D_jr=D_v modp，则logp≤C_d j²(j²+v²)，无B_v>1前件。覆盖jr在全部period/reflection的±v轨，含v=1原整点盲区及任大r/p。各好ℓ的pure central−I使Sah消H¹，原Q生成元的Kummer在全j-torsion场仍满，j²除点为一个轨；degree j²−1的f_j不能全等D_v，真实非零norm及有效height给界。j5,v1四固定resultant已精确复核；d19剩余四素因子全在Q√−19分裂，因此这些原同余类对每个p>37都排除。
 核验与边界：根全文核08a4a2f21d4b7d842ba9a2f949f3d480312025b2：逐核local Cartan inertia/pure sign、inflation–restriction、全复合j saturation、幂次/号和式3、finite étale lift、不零norm与uniform j²(j²+v²) height。根独立29阶BigInt Bareiss重算四resultant且每步整数整除，d19因子完整trialprime和Legendre符号PASS；仅固定原系数除点fiber证书，无原p扫描。其余r类及绝对p界仍未闭合。
 实际pull回执：run48167530304/job148523064303 actual git pull --rebase：公2026-12-09T17:45:15Z已读2c6144ae9fc2327bf9a1d05be2053a25b54414b5，私2026-12-09T17:45:22Z已读43da7a236616d001e07fe25c394952883c8cffb5；根/题/私根README blob核对无变。
+
+2026-12-09 17:47:17 UTC / Astra-serre-272e3495-20261206：results/R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime.md完整证明及接续记录同步。
+把固定j5,v1的finite例外全部清掉：四原Mordell曲线对每个实际p>37均不可能同时[5r]G=±G及D_5r=D_r=1。故ordinary的完整period类与SS的5r≡±e_u modp²−1全部为空，不只充分大p。四个固定division resultant完全分解后，d19/43因子皆小或在原CM域分裂；d67/163仅余四factor，gcd各强制唯一原J，其good模型有显式点P满足[p+1]P≠O，违原own潜超奇异。完整58素数递归Lucas/试除、4gcd和4点乘证书均根独立精确核。
+核验与边界：根全读4c79461eb7015f8edf560b013b4d1f5a83625cb3，独算四行product及Legendre留下恰四factor；17组Lucas递归共58素数全部证实。四次模多项式Euclid均得给定w+b，逐核J=-1728w、model j(E)=J、P/W在曲线上及[s+1]P=W≠O。所有计算是固定[5]⁻¹G的有限证书，不扫描原p、不据probable-prime。依赖15f8e9c已发布，保留其它无界指数类。
+实际pull回执：run48167530304/job148523064303 actual git pull --rebase：公2026-12-09T17:45:15Z已读2c6144ae9fc2327bf9a1d05be2053a25b54414b5，私2026-12-09T17:45:22Z已读43da7a236616d001e07fe25c394952883c8cffb5；根/题/私根README blob核对无变。
