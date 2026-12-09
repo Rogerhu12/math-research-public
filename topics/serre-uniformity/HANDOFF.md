@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：general_rotation_ordinary
+
+**R2119-an-ordinary-class-group-test-for-every-original-rotation-field-at-an-inert-eisenstein-prime**（已证明）：[完整证明](results/R2119-an-ordinary-class-group-test-for-every-original-rotation-field-at-an-inert-eisenstein-prime.md)。推广普通类群消费者到每个真实p>37且p≡5(6)、任意实际旋转域K、任意j（含整j），不需E[p]≅CM、root门或h(K)限制。K≠M时只依p先选一实际代数点P及其全部共轭：D₁在p完成d₀=Qp²(p^{1/(p+1)})，O_p[C_{p+1}]局部点格自由rank1；弱逼近与全共轭square roots给p处全split的多二次U/D₁，一点共轭的division塔V_t吸收两个p-place全部当地除点。原first-depth平移仍满：先用i¹²交换子保全部KM-abel底含H_p(K)的p部分，再用固定aux域平方交换子h分离原平移与所有aux高层的简单因子。K=M无CM比较时局地Ξ=χ由δ(p+1)/12整性精确付，选两固定CM源之一使global字符异。最终H_t⁰=V_tKMH_p(K)，F_t=H_t⁰D_E(⁶√b)，最后degree|6d_p≤36，Cl(F_t)/〈p和所有真分母位〉↠(Z/p^t)²，各层兼容。固定参考塔可大，未虚报总degree或类群上界；至少一个原测试必须通过，不保证测试不能通过。
+
+根全文23125字符9d4c40db逐节核；global全文独审通过，重点确认h只需稳定H_p(K)不必逐点固定，aux未饱和子群的ambient p过滤仍使h−λ幂零，原残模该算子可逆。原局部d₀containment用Fr²项目标量，非忽略unramified twist；单P在唯一D₁ p位的全共轭及sign确保所有U位、两个k位同时满。K=M各原embeddinglocal同格首grade，global两个源只一可等，先残分离再Nakayama；有限群基变与普通Artin均保S全集。旧commonCM普通商为较小底的特例不重计；p≡1(6)及同域rank4继续另证。
+
+本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

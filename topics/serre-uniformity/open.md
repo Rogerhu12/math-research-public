@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-an-ordinary-class-group-test-for-every-original-rotation-field-at-an-inert-eisenstein-prime**（已证明）：[完整证明](results/R2119-an-ordinary-class-group-test-for-every-original-rotation-field-at-an-inert-eisenstein-prime.md)。推广普通类群消费者到每个真实p>37且p≡5(6)、任意实际旋转域K、任意j（含整j），不需E[p]≅CM、root门或h(K)限制。K≠M时只依p先选一实际代数点P及其全部共轭：D₁在p完成d₀=Qp²(p^{1/(p+1)})，O_p[C_{p+1}]局部点格自由rank1；弱逼近与全共轭square roots给p处全split的多二次U/D₁，一点共轭的division塔V_t吸收两个p-place全部当地除点。原first-depth平移仍满：先用i¹²交换子保全部KM-abel底含H_p(K)的p部分，再用固定aux域平方交换子h分离原平移与所有aux高层的简单因子。K=M无CM比较时局地Ξ=χ由δ(p+1)/12整性精确付，选两固定CM源之一使global字符异。最终H_t⁰=V_tKMH_p(K)，F_t=H_t⁰D_E(⁶√b)，最后degree|6d_p≤36，Cl(F_t)/〈p和所有真分母位〉↠(Z/p^t)²，各层兼容。固定参考塔可大，未虚报总degree或类群上界；至少一个原测试必须通过，不保证测试不能通过。
+
 此前完整页面保存在[2026-12-08-open-before-unit_nondegenerate.md](notes/2026-12-08-open-before-unit_nondegenerate.md)；未付量词均保留。
 
 **R2119-the-shared-unit-exponent-is-prime-to-every-original-coefficient**（已证明）：[完整证明](results/R2119-the-shared-unit-exponent-is-prime-to-every-original-coefficient.md)。完整消去原Eisenstein有理半点的共享单位退化：每个真p>37、全部P=p^h及任意原N，K=2k+1均p∤K，不需missing界、单位Wieferich限制或有限p扫描。若p|K，旧整descent给3^jW^{4P}−Y^{4P/p}=2z₁²且W|X，于同一C:y²=x³−12x构造Q=[N₁]H；所有真q|Y的两formal深相减得Y^{P−P/p}|N。取Y最大q使q³|N，den整除+Hasse+有理2扭迫D_q=D_{q²}=D_{q³}；显式dup高度误差<2.59、2hhat(H)>.08使x(q²H)>(10q)²，实积分[q]仍在原点小弧却令x(q³H)<x(q²H)，与相同分母下的高度增长矛盾。因此全部实际tested端点b=XY的每一素数均须满足其固定Lucas整数：X为V_Cq，Y为U_Cq；旧可仅退到opposite a的p|K例外彻底删除，a=1也无空端点。非退化p∤K本身仍可能，未推全体异常p绝对界。
