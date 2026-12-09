@@ -27,7 +27,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[完整物理凸合满步](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)的332个闭时间段全域严证嵌入和两号管，$D_0\le11224846/4194304$、$r=11224846/41943040\ge D_0/10$。同一终相两签材料幅$>.31725187/.37898470D_0$、绝对去标$>.09695768$；但[初末整面积](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md)严迫任注册、任共同g误差$>.02136097547$。原75段与208片其它厚母各有46 ppm及1519 ppm的独立障碍。新逐时真实等面积母保持已证初面，终相两签$>.31325457/.37417354D_0$且绝对去标$>.06616229$。正用全部面积导同时改变真实物形、焦/远足与三Gram；原满步的动态管不迁。1 ppm及固定精化仍欠。
+[完整物理凸合满步](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)的332个闭时间段全域严证嵌入和两号管，$D_0\le11224846/4194304$、$r=11224846/41943040\ge D_0/10$。同一终相两签材料幅$>.31725187/.37898470D_0$、绝对去标$>.09695768$；但[初末整面积](results/R940-complete-endpoint-areas-quantify-the-global-metric-error-of-the-full-step-harmonic-world-and-determine-a-new-equal-area-torus.md)严迫任注册、任共同g误差$>.02136097547$。原75段与208片其它厚母各有46 ppm及1519 ppm的独立障碍。新逐时真实等面积母保持已证初面，终相两签$>.31325457/.37417354D_0$且绝对去标$>.06616229$。真实初径现夹在$(2.66697284749,2.66697378457)$。这个等面积基线在15号与318号时段被真焦/有序弦严格排管（比值$>1.02475293/1.00396052$）。下一物步在真实面积约束下改变全形与三Gram。1 ppm及固定精化仍欠。
 
 ## 共同完成门
 

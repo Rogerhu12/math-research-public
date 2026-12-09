@@ -33,3 +33,15 @@ The implementation isolates the Gauss nodes with Arb and checks the combined coe
 The 332 complete intervals have strictly positive area. Their area lower bounds exceed 14.36011279 and their upper bounds are below 15.43282111. At scale denominator $2^{32}$ all lower numerator bounds are at least 4270080682 and all upper numerator bounds are at most 4427499816. Each slab retains its three separate lower/upper area coefficients so the sharper local bound at any specified dyadic time can be evaluated before certifying curvature or a nonlocal chord.
 
 [Complete directed polynomial moments and normalized physical scales](../scripts/r940_enclose_the_actual_whole_area_of_every_intermediate_torus_on_all_quintic_time_intervals_with_three_quadratic_area_vectors.py), blob 95876f28c071f0c7aeeb166cf53044815f5c51e9. Run 48332844161, job 148405748566, artifact 16298423239 (33658 bytes), SHA-256 eb9f8786ace0f19638bd7f9480d47d5f70faafa99639c9f56b4994e1742d5f15.
+
+## The normalized world misses the required tube at two true interior times
+
+Transfer the old certificate on a raw time interval only when its previously verified raw radius dominates the newly required raw radius. With the sharper true initial diameter upper bound and complete area brackets this licenses one interval. We used the actual initial lower chord for the following failures, so changing the initial diameter estimate cannot remove them.
+
+At blend zero of interval 15, material point $(0.5249803401529789,0.784053266979754)$, the raw tangent direction $(-0.04932467266917229,1)$ gives
+$$
+ |k_{\mathrm n}(F_t^A)|D_0/10>1.02475293216.
+$$
+At blend $5.459412932395935\cdot10^{-6}$ inside interval 318, the ordered source and target materials are $(0.8521827226504683,0.9299508221447468)$ and $(0.852204174734652,0.9308468904346228)$. The exact signed chord expression $2|N_x\cdot(F_y-F_x)|/|F_y-F_x|^2$ on the normalized world, times $D_0/10$, exceeds $1.00396052916$. Each printed material value names an exact $2^{-30}$ dyadic in the saved witness. The scales at the two tested blends were enclosed using the three time-area coefficients above. Thus the precisely equal-area movie retains its strict motion results but fails the thickness requirement. It must change shape before a joint solution for this carrier can succeed.
+
+[Time-specific true world checks and radius transfer](../scripts/r940_verify_actual_time_specific_tube_witnesses_and_transfer_only_dominated_raw_radii_to_the_equal_area_harmonic_torus.py). First run 48333448883 stopped on a missing pinned world-module import before science. Corrected configuration dfdcb24a6088c01e488e9a2ed164b08df054ab3c, run 48333812467, job 148409210653, artifact 16299917258 (4811 bytes), SHA-256 957189fd68fc68e99143f310578afdf826ad2f99fd397280fd9050d7d5be8f37.
