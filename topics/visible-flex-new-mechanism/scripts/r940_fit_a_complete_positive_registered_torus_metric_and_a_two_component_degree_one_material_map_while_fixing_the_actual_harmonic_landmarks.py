@@ -41,7 +41,6 @@ def rational_values(x,n):
 
 
 def exact_elimination(points,shape):
-    from sympy import Matrix
     n,m=shape;a=[]
     for x,y in points:
         row=[Fraction(0)]*(n*m)
@@ -50,8 +49,17 @@ def exact_elimination(points,shape):
         a.append(row)
     _,_,order=qr(np.array(a,float),pivoting=True,mode='economic')
     pivot=order[:len(a)];free=order[len(a):]
-    A=Matrix(a);P=A[:,pivot.tolist()];Z=-P.inv()*A[:,free.tolist()];exact=A[:,free.tolist()]+P*Z
-    if not exact.is_zero_matrix:raise ArithmeticError('endpoint mark elimination')
+    M=[[row[i] for i in pivot]+[-row[i] for i in free] for row in a]
+    for j in range(len(a)):
+        k=next((i for i in range(j,len(a)) if M[i][j]),None)
+        if k is None:raise ArithmeticError('terminal material rank')
+        M[j],M[k]=M[k],M[j];scale=M[j][j];M[j]=[v/scale for v in M[j]]
+        for k in range(len(a)):
+            if k==j or not M[k][j]:continue
+            d=M[k][j];M[k]=[x-d*y for x,y in zip(M[k],M[j])]
+    Z=[row[len(a):] for row in M]
+    if any(row[free[j]]+sum(row[i]*v[j] for i,v in zip(pivot,Z)) for row in a for j in range(len(free))):
+        raise ArithmeticError('exact endpoint interpolation')
     E=np.zeros((n*m,len(free)));E[free,np.arange(len(free))]=1;E[pivot]=np.asarray(Z,float)
     return E,pivot,free,Z
 
@@ -106,7 +114,7 @@ class Site:
         X,G=w.at_time(t,u);area=np.mean(np.sqrt(np.linalg.det(G[:n])))
         self.A=area;self.s=np.sqrt(A0/area) if A0 is not None else 1.
         self.G=self.s**2*G;self.X=X*self.s
-    def evaluate(self,c,P,der=False):
+    def evaluate(self,c,P,der=False,fixed=None):
         W,Wx,Wy=self.aff;p=self.u+W@c
         J=np.eye(2)+np.stack((Wx@c,Wy@c),axis=-1)
         B,Bx,By=spatial(p,self.tgtsh)
@@ -120,9 +128,10 @@ class Site:
         low=float(ev[:,0].min());hi=float(ev[:,1].max());det=float(np.linalg.det(J).min())
         if not der:return [self.t,low,hi,det]
         dh=np.stack([h*ell_d[:,ax,None,None]+(R@denmat(b,P)@R)*l[:,None,None] for ax,b in enumerate((Bx,By))],axis=1)
-        dm=[];dt=[];val=[]
+        dm=[];dt=[];val=[];self.last_active=[]
         for k,sg in ((0,-1),(1,1)):
-            peak=sg*(ev[:,k]-1);idx=np.argsort(peak)[-14:]
+            peak=sg*(ev[:,k]-1);idx=np.argsort(peak)[-14:] if fixed is None else fixed[k]
+            self.last_active.append(idx)
             for i in idx:
                 v=V[i,:,k];z=J[i]@v;hz=h[i]@z;dv=Wx[i]*v[0]+Wy[i]*v[1]
                 scale=-sg*ev[i,k];dmat=W[i,:,None]*np.einsum('i,kij,j->k',z,dh[i],z)[None,:]+2*dv[:,None]*hz[None,:]
@@ -152,13 +161,12 @@ class Controls:
     def exact_bounds(self,x):
         # The coefficients are dyadic except for the rationally reconstructed
         # terminal pivots. A matrix equality on the marks holds over Q.
-        from sympy import Matrix
         y=[Fraction(float(z)) for z in x]
         n,m=self.shape;C,_=self.fields(x)
         fx=[[list(map(Fraction,row)) for row in state] for state in C]
-        free=Matrix(fx[-1])[self.free.tolist(),:]
-        for i,row in zip(self.piv,(self.Z*free).tolist()):
-            fx[-1][i]=[Fraction(int(a.p),int(a.q)) for a in row]
+        free=[fx[-1][j] for j in self.free]
+        for i,weights in zip(self.piv,self.Z):
+            fx[-1][i]=[sum(w*row[k] for w,row in zip(weights,free)) for k in (0,1)]
         maxima=[Fraction(0),Fraction(0)]
         for state in fx:
             for i in range(n):
@@ -217,7 +225,8 @@ def main():
     rng=np.random.default_rng(722601);dc=rng.normal(size=(cs.n,2))*.003;dp=rng.normal(size=(np.prod(cs.tshape),3))*.015
     l,wm,wp,v=st.evaluate(0*dc,0*dp,True)
     direct=np.einsum('nij,ij->n',wm,dc)+np.einsum('nij,ij->n',wp,dp);eh=2**-20
-    dv=(st.evaluate(eh*dc,eh*dp,True)[-1]-st.evaluate(-eh*dc,-eh*dp,True)[-1])/(2*eh)
+    fixed=st.last_active
+    dv=(st.evaluate(eh*dc,eh*dp,True,fixed)[-1]-st.evaluate(-eh*dc,-eh*dp,True,fixed)[-1])/(2*eh)
     ferr=float(np.max(abs(direct-dv)))
     if ferr>2e-5:raise ArithmeticError(('registered tensor derivative failed',ferr))
     for it in range(10):
