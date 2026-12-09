@@ -95,4 +95,38 @@ for(const [power,target] of [[22,".4667"],[24,"1.4874"],[26,"1.8505"]]){
  angularUpperNumerator:angular[1].toString(),tailUpperNumerator:tail[1].toString(),betaUpperNumerator:beta[1].toString()});
 }
 
-console.log(JSON.stringify({allGatesPassed:true,gates,denominator:Q.toString(),gamma:gamma.map(String),CB:CB.map(String),CP:CP.map(String),twoTemporalGap:gap.map(String),firstFourierMomentUpper:M1[1].toString(),table,fullLeadingFirstMomentUpper:fullM1[1].toString(),fullTable},null,2));
+
+// The designated pure third-radial derivative at the same actual root.
+function expUpper(x,N){
+ let t=q(1),s=t;
+ for(let k=1;k<=N;k++){t=div(mul(t,x),q(k));s=add(s,t);}
+ const first=div(mul(t,x),q(N+1)),ratio=div(x,q(N+2));
+ if(ratio[1]>=Q)throw Error("exponential tail ratio");
+ return add(s,div(first,sub(q(1),ratio)));
+}
+const pureComplex=mul(dec("1.41"),expUpper(mul(q(1062),dec(".00114")),48));
+lt(pureComplex,dec("4.75"),"actual pure root complex coefficient");
+lt(add(add(q(120),dec(".135")),dec("4.75")),q(125),"entire root coefficient analytic bound");
+const thetaPrime=div(mul(dec("2.353704"),dec("1.139416560")),q(3));
+lt(thetaPrime,dec(".895"),"actual northern physical angular derivative");
+const aPrime=div(mul(q(2,3),dec("3.364")),dec(".9015611125"));
+const pureDerivative=add(mul(aPrime,dec("2.82")),mul(mul(q(1,2),dec(".895")),add(q(564),mul(dec("2.82"),q(1062)))));
+lt(pureDerivative,q(1602),"entire pure coefficient real derivative");
+lt(add(q(762),pureDerivative),q(2364),"whole physical root real derivative");
+const entireTail=mul(q(25,24),tailFourier);
+lt(entireTail,q(5),"entire root complete Fourier tail");
+const entireM1=add(mul(q(283),q(2364)),entireTail);
+lt(entireM1,q(669100),"entire root first Fourier moment");
+const entireLead=div(mul(gap,dec("35.91868")),c3),entireTable=[];
+for(const [power,target] of [[22,".4704"],[24,"1.4253"],[26,"1.7747"]]){
+ const J=q(1n<<BigInt(power)),CH=add(dec("57.232"),div(q(2364),J));
+ const angular=div(mul(dec("1.68"),q(669100)),J);
+ const tail=div(mul(q(5,36),CH),sq(root(mul(J,s0),3)));
+ const beta=div(mul(mul(mul(q(6),root(s0,3)),gp),mul(add(q(2),div(gp,J)),CH)),sq(root(J,3)));
+ const margin=sub(sub(sub(entireLead,angular),tail),beta);
+ gt(margin,dec(target),"whole physical leading root J=2^"+power);
+ entireTable.push({J:"2^"+power,marginLowerNumerator:margin[0].toString(),claimed:target,
+ angularUpperNumerator:angular[1].toString(),tailUpperNumerator:tail[1].toString(),betaUpperNumerator:beta[1].toString()});
+}
+
+console.log(JSON.stringify({allGatesPassed:true,gates,denominator:Q.toString(),gamma:gamma.map(String),CB:CB.map(String),CP:CP.map(String),twoTemporalGap:gap.map(String),firstFourierMomentUpper:M1[1].toString(),table,fullLeadingFirstMomentUpper:fullM1[1].toString(),fullTable,pureCoefficientComplexUpper:pureComplex[1].toString(),pureCoefficientDerivativeUpper:pureDerivative[1].toString(),wholeRootFirstMomentUpper:entireM1[1].toString(),entireTable},null,2));
