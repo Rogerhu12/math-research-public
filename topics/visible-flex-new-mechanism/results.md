@@ -269,3 +269,5 @@
 - [新有限尺度族共享的完整初始真环面满足题目厚度且嵌入](results/R940-the_complete_initial_world_of_the_jointly_scaled_harmonic_torus_is_embedded_and_meets_the_required_reach.md)
 
 - [103物的无内图调和方向与任时内重标边界能量门](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。两网实际形导得到同向真形变，双盖宏与全管仍须在新物兼得。
+
+- [已证整闭厚Γ20初球的原正帽在固定硬角下任内材图/任径规误差严格至少.077102302；全部真Neumann能量有向下界](results/R940-a-fixed_circle_neumann_stream_pair_prices_the_intrinsic_boundary_distortion_of_the_actual_gamma20_cap.md)。
