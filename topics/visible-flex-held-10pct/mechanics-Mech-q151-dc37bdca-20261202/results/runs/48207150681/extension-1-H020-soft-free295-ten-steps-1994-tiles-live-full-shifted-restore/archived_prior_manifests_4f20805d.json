@@ -1,0 +1,8 @@
+{
+  "source_commit": "7cc30652e4aa110dbd3999ce31d9986f426feee0",
+  "retained_current_manifest": "results/runs/48207150681/extension-1-H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199309486,
+  "registry_sha256": "1f76ee4ed7c02b246996c3450c85c544405ef3911d8cd76bdc6e30adff55d70c"
+}
