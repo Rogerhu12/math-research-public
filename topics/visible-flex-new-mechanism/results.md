@@ -75,3 +75,6 @@
 
 - [完整曲面两序近足球的中点图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)，在内距<πr/2、全焦≤1/r下直接分离。
 - [241相实际局部世界步与新初径](results/R940-the-first-supported-tangent-and-curvature-step-on-the-expanded-torus-reduces-its-certified-initial-diameter-and-stands-a-new-opposite-radius-test.md)及[上一步真实光滑共同密度](results/R940-the-new-smooth-common-density-nearly-attains-the-fixed-table-optimum-and-the-next-tangent-stretch-can-leave-focal-curvature-stationary.md)。
+
+- [两步真实等总面积物形与另一张已嵌入比较面](results/R940-an-exact-total-area-law-on-the-changed-world-torus-and-an-embedded-reference-with-seventeen-fixed-landmarks.md)，两物分别标价。
+- [23552站证明实际初始面积及正配准后共同靶的全域曲率](results/R940-the-true-initial-area-of-the-changed-torus-exceeds-14-56498-and-certifies-the-physical-scale-of-a-registered-common-curvature-budget.md)，含59独立时三Gram及17标在任意末尺度的两符号门。
