@@ -1,4 +1,4 @@
-name: Match complete broad polar modes to compact infinite impedance tails
+name: Build counter-rotating strong elliptical disks on a free static shoulder
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["4daa9afcf967229946e2bfc9fea690b581eadee3","4a4c7c3d786eb1d64e8690a90456358363e179ac"]:
+          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -59,8 +59,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile broad_polar_compact_modes.py
-      - name: Evaluate all 144 Cartesian cap words and all twelve independent higher resolution bodies
+          python -m py_compile static_true_caps_free_shoulder.py
+      - name: Evaluate 432 cap positions and all six free-shoulder fits with independent sampling
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -69,4 +69,11 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python broad_polar_compact_modes.py
+          python static_true_caps_free_shoulder.py
+
+      - name: Preserve actual six optimized shape coefficient files
+        uses: actions/upload-artifact@v4
+        with:
+          name: actual-static-cap-shoulders
+          path: ${{ runner.temp }}/sp-snapshot/*.npy
+          if-no-files-found: error
