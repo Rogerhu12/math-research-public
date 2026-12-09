@@ -1,0 +1,198 @@
+name: Measure both positive-wing actions on the common 355-dimensional test
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-common-bernstein-pressures.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  part:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [north, south]
+        section: [0, 1, 2, 3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      RULE_SIDE: ${{ matrix.side }}-${{ matrix.section }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288157868
+          artifact-ids: '16275825675'
+          path: ${{ runner.temp }}/new/previous
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288157868
+          artifact-ids: '16276275598'
+          path: ${{ runner.temp }}/new/previous
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288157868
+          pattern: 'true-material-moments-north-*-48288157868'
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/moments
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275196914
+          artifact-ids: '16269620905'
+          path: ${{ runner.temp }}/new/basis
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275196914
+          pattern: 'north-material-turn-fields-*-48275196914'
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/fields
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288157868
+          pattern: 'true-material-moments-south-*-48288157868'
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/moments
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          artifact-ids: '16274530488'
+          path: ${{ runner.temp }}/new/basis
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48284810513
+          pattern: 'south-material-turn-fields-*-48284810513'
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/fields
+      - name: Validate expression shapes and install the pinned numerical libraries
+        run: |
+          python -m py_compile "$PHYS/r623_common_bernstein_material_forms.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Enclose the full 355-column Bernstein test on 52 material cells
+        env:
+          SIDE: ${{ matrix.side }}
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python "$PHYS/r623_common_bernstein_material_forms.py" part "$SIDE" "$t" "$t/out" --section "$SECTION"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bernstein-material-${{ matrix.side }}-${{ matrix.section }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
+  join:
+    needs: part
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [north, south]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'north'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288157868
+          artifact-ids: '16275825675'
+          path: ${{ runner.temp }}/new/previous
+      - uses: actions/download-artifact@v4
+        if: matrix.side == 'south'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48288157868
+          artifact-ids: '16276275598'
+          path: ${{ runner.temp }}/new/previous
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bernstein-material-${{ matrix.side }}-*-${{ github.run_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/new/parts
+      - name: Validate expression shapes and install the pinned numerical libraries
+        run: |
+          python -m py_compile "$PHYS/r623_common_bernstein_material_forms.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Reassemble the complete test and both physical pressure columns
+        env:
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP/new"
+          python "$PHYS/r623_common_bernstein_material_forms.py" join "$SIDE" "$t" "$t/out"
+          cat "$RUNNER_TEMP/bk-rules/"*.jsonl "$t/parts/"*.rules.jsonl > "$t/out/rules.jsonl"
+          test "$(wc -l < "$t/out/rules.jsonl")" -eq 5
+          cat "$t/out/rules.jsonl"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: common-material-form-pressures-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/new/out
+          retention-days: 7
+          if-no-files-found: error
