@@ -1,0 +1,61 @@
+{
+  "actual_cap_config": "20261209-genuinely-longer-cap-platform-with-the-actual-compact-morse-filter.json",
+  "actual_tail_config": "20261209-compact-physical-filter-for-a-genuinely-longer-cap-platform.json",
+  "actual_cap_parent_run": 48377886867,
+  "actual_cap_coefficients": [
+    -12.324775525214946,
+    11.945005169968333,
+    8.420827414145776,
+    0.7931797451332967,
+    -11.117584976997813,
+    2.280776662091636,
+    2.67212583990955,
+    2.3122103018544364,
+    -0.11289433129473989,
+    1.835408775837173,
+    1.7128969139629928,
+    1.5853560130112174,
+    1.6624227646745295,
+    0.3196676618339387,
+    -0.7041670380515856,
+    0.373927874375432,
+    -0.14489300107050865,
+    0.3978654426284796,
+    -0.36812907747190315,
+    0.3863686535434506,
+    -0.40619546080950775,
+    0.44389097972835867,
+    0.08269401034313635,
+    0.09662244131195452,
+    0.09580571948798411
+  ],
+  "true_tail_cut_centers": [
+    "4.232250024186470496985",
+    "10.560249637998554701765"
+  ],
+  "single_true_kernel_tolerance": 2e-12,
+  "morse_cone_center": "0.85",
+  "maximum_log_contrast": 0.1,
+  "meshes": [
+    [
+      8192,
+      96
+    ],
+    [
+      16384,
+      192
+    ]
+  ],
+  "pricing_stride": 4,
+  "actual_polynomial_parameters": [
+    1e-8,
+    1e-7,
+    0.000001,
+    0.00001,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "scope": "Actual single j2 root on the existing longer cap, complete finite-layer quadratic forcing, natural j4 endpoint and exact mean. The infinite forced inverse and finite nonlinear branch are not certified; both source and returned actual responses are retained."
+}
