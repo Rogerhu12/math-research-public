@@ -175,3 +175,5 @@
 
 - [释放真实初形、增大面积后的闭环面](results/R940-a-new-equal-area-torus-movie-has-a-larger-initial-body-a-uniform-rolling-reserve-and-both-strict-endpoint-motions.md)。每时同一面积，reach $>.2670418922>D_0/10+.0015199092$，同末两签 $>.3065979790/.4717844755D_0$，绝对像动 $>.0835356647$。
 - [十步真实物形、正定共同靶及十二真标有向尺度窗](results/R940-ten-world-and-positive-tensor-steps-and-twelve-directed-anchor-balls-on-the-twice-offset-moving-torus.md)。406时完整三Gram $.457679\to.446188$，但独立焦球超限。
+
+- [A mixed annular branch with a tilted and displaced inner rigid plate](results/R940-a-two-frequency-annular-height-branch-has-a-truly-tilted-and-displaced-inner-rigid-plate.md).
