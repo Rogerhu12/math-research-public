@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-Γ20第60静球已严证reach≥1.01、D<10.099882590。修订边喷后，真负K径规闭圈带已覆盖$-1/16\le s\le1/4$，两侧1/64整带已严证所有有序±法球半径1.01、法管单射。[整带法球](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。其中$-1/32\le s\le1/8$全焦$1.01\|S\|<.923447$。第75物实装微带，完整材图Jac>.017446，细盘log峰.142557。此后54新世界列与材图、径靶联解，12步实收；独立151×252峰.144044，RMS .085106，有限焦.998296、点D10.092896。当前物的完整管及1ppm仍待证；新物上正核1/64实体宽带、Fermi射线、正环材图。[真带](./results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md)、[实体与原生回执](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。
+Γ20第60静球有连续reach≥1.01及D<10.099882590。修订真边的负K闭带覆盖$-1/16\le s\le1/4$，其中两侧1/64的所有有序法球已严过。[真负带法管](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。第87实体安装宽带后，独立盘log峰约.1483，有限点径10.092896。整盘以实边形算子、正则极点和六圈世界闭合联解，自由径规使独立极点散度1.48383降到.098255，Codazzi峰仍2.768。其八列C²实体回投有15级全拒，径靶细网|K|=1.170879；20模边矩仅部分符号支分离。当前从实际场逐角解三维端点方程，整帽共长子午线和剩余两项Gram另价。完整共同径规、混合全管仍欠。[整盘与真实回执](./results/R940-the-actual-corrected-spatial-rim-gives-regular-pole-Codazzi-moments-and-one-Gauss-equation-on-the-whole-cap.md)。
 
 
 ## D cap　Bour闭环的全局共同度量
