@@ -192,3 +192,76 @@ The two right sides range over a fixed finite set **independent even of $W$**. S
 
 Suppose $W<v\le W^2$. The fixed ordinate height estimate
 $h(y([v]G))=3v^2\widehat h(G)+O_d(1)$ bounds it above by $O_d(W^4)$ and below by more than $W$, by ensuring $W$ exceeds a fixed minimum. Two distinct rational projective coordinates reducing to the same point at $p$ have sum of heights at least $\log p-\log2$, by the determinant of primitive integral coordinates. If $\log p>C'_dW^4$ with the displayed constant sufficiently large, the two coordinates must coincide over $\mathbf Q$, contradicting their heights. If $n_{\le W}>W$, multiply its prime factors with repetition until first exceeding $W$; the resulting divisor lies in the forbidden interval. This proves the first two conclusions of (6). Finally $\log p\le t^2\widehat h(G)+O_d(1)$ and $t/\gcd(t,n)\le6L_p(r)$, as before, prove the third. If the size premise of (6) fails, $\log\log p\le 4C_dX+O_d(1)$; otherwise take logarithms in its last bound. This yields (7). For the fixed-$\beta$ assertion apply the two cases of (6) directly, using $(1/2-\beta)\log\log p\le C_dX+O_d(1)$ in its large-$p$ case.
+
+## 7. A growing interval of indices and a uniform counting bound for the exponents
+
+For the four sequences of this theorem together, there are constants $c,\eta>0$ for which
+
+$$
+ \#\{p\le x:\ B_r(G_d)=Z^p>1\ \text{for some }d
+       \text{ and prime }r\le c p\sqrt{\log\log p}\}
+       \ll \frac{x}{(\log x)^{1+\eta}}.                                      \tag{9}
+
+$$
+Here $p>37$ is prime. In particular this set of coefficient primes has relative density zero. The ratio allowed in (9) tends to infinity. The estimate concerns the union over the four sequences and every index in the interval. It gives no absolute bound on its own for an isolated exponent.
+
+**Supersingular fibres.** Write $r=6n+s$ with $s=\pm1$ and $n=|\epsilon r-1|/6$ as above. Use $W_p=\exp(C_d(1+(r/p)^2))$. When $\log p>C'_d W_p^4$, (5) and (6) give
+
+$$
+ a=n_{\le W_p}\le W_p,\qquad n=au,\qquad [u]\bar G=[(u/3)]\bar G.
+
+$$
+Thus $[r]\bar G=[b]\bar G$, $b=6a(u/3)+s$, $5\le |b|\le6W_p+1$. At a sufficiently large such $p$ the reconstructed original $j$ has supersingular reduction, as in the own-prime fibre argument above. Consequently its residue
+
+$$
+                 j_b=(-4x([b]G_d)/d)^3                                      \tag{10}
+
+$$
+is a supersingular $j$-invariant. This assertion uses only a residue when it is finite. The possible ramification and bad reduction of a rational model of (10) are charged separately below. The rational $j_b$ are non-CM: by the rational singular moduli check in the fixed-fibre argument the only CM possibility of this cube and squareclass is the value at $\pm G_d$. Equality of the rational cubes would then give $[b]G_d=\pm G_d$, contrary to $|b|\ge5$ and the infinite order of $G_d$. Both the input and the singular moduli check concern the actual family. In particular one cannot apply (9) to arbitrary unrelated Mordell sequences. The canonical height on the fixed source gives
+
+$$
+                        h(j_b)\ll_d 1+b^2.                                 \tag{11}
+
+$$
+Any bounded collection of small indices not covered by the reconstructed family contributes only finitely many $p$, since each fixed $B_r$ is fixed.
+
+**Uniformity for the division fields.** For a reduced $j=A/H\ne0,1728$, put $D=A-1728H$. Use the integral model
+
+$$
+                  E_j:\quad y^2=x^3-3AD^3x-2AD^5 .
+
+$$
+Its invariant is $j$, and its integral discriminant is $1728^2 A^2 H D^9\ne0$. Its logarithmic absolute value is therefore $O(1+h(j))$, directly from the displayed coefficients. For $|b|\le6W+1$ the product of its bad primes thus has logarithm $O_d(W^2)$. Use one auxiliary prime $\ell$ for all these curves. By the main theorem (a),(b) of Masser and Wüstholz, the image over $\mathbf Q$ is ${\rm GL}_2(\mathbf F_\ell)$ for $\ell>C\max(1,h(j))^{\gamma}$, with absolute $C,\gamma$; their $h$ is explicitly the logarithmic height of the rational $j$. Take $\gamma\ge1$. Put $B=2\gamma+2$. For $W$ large, a prime between $W^B$ and $2W^B$ satisfies the simultaneous image bound. No assertion about independence between distinct $b$'s is required.
+
+Let $L_b=\mathbf Q(E_{j_b}[\ell])$, $n_b=[L_b:\mathbf Q]\le\ell^4$, $D_b=|{\rm disc}(L_b)|$. By the criterion of Néron--Ogg--Shafarevich it is unramified outside $\ell$ and primes of bad reduction. In a Galois extension of degree $n_b$, the discriminant exponent at $v$ is at most $n_b(1+v_v(n_b))$, with $v$ here a rational prime. Indeed, after removing the unramified local part, the derivative of an Eisenstein minimal polynomial for a uniformizer has valuation at most $e-1+e v_v(e)$: the valuations of its nonzero derivative terms are distinct modulo $e$, and the leading term attains this upper bound. Sum over the primes above $v$ and use $e\mid n_b$. Summing over ramified primes now gives
+
+$$
+          \log(D_b n_b^{\,n_b})\ll_d
+             \ell^4(W^2+\log\ell)\ll_d W^{4B+2}.                           \tag{12}
+
+$$
+
+**Summing individual trace bounds.** Choose $0<\delta<1/(4B+4)$. Set $W=(\log x)^\delta$. Since the four $C_d,C'_d$ are fixed, one may choose $c>0$ so small that throughout the range of (9), for every sufficiently large $p\le x$,
+
+$$
+             W_p\le(\log p)^\delta\le W,\qquad C'_d W_p^4<\log p .
+
+$$
+A prime of good reduction of $E_{j_b}$ with supersingular invariant has $a_p(E_{j_b})=0$ for $p>3$, by divisibility by $p$ and the Hasse bound. For $p\ne\ell$ its Frobenius therefore belongs to the trace-zero locus in ${\rm GL}_2(\mathbf F_\ell)$. This conjugacy-stable set contains at most $\ell^3$ matrices since three entries determine the fourth. Its proportion is $O(1/\ell)$.
+
+Use the unconditional uniform Theorem 1.1 of Thorner and Zaman, for $L_b/\mathbf Q$. Once $x\ge(D_b n_b^{n_b})^{c_2}$, that theorem gives for each conjugacy class $C$ the upper bound
+
+$$
+             \pi_C(x,L_b/\mathbf Q)\ll
+                   \frac{|C|}{[L_b:\mathbf Q]}\operatorname {Li}(x).
+
+$$
+The constants are absolute. Its possible exceptional term enters the main term as $-\theta_1(C)\operatorname{Li}(x^{\beta_1})$, with $|\theta_1(C)|\le1$; the resulting main term is at most $2\operatorname{Li}(x)$ before multiplying by the class proportion. Both relative exponential errors in the theorem are bounded. No lower estimate for $1-\beta_1$ is needed. Condition (12) and $\delta(4B+2)<1$ give the required range uniformly. Sum over the conjugacy classes in the trace-zero set for each $b$, and then over $O(W)$ integers $b$ and four values of $d$. The excluded prime $\ell$ and the union of bad primes of the models contribute $O_d(1+W^3)$ exceptions by (11). Altogether the bound is
+
+$$
+             O\big(W^3+W\ell^{-1}\operatorname{Li}(x)\big).
+
+$$
+This proves (9) with $\eta=\delta(B-1)>0$. In particular no uniform Lang--Trotter conjecture, independence of division fields, or hypothesis on their zeros is involved.
+
+The height-dependent image theorem is D. W. Masser and G. Wüstholz, *Galois properties of division fields of elliptic curves*, Bull. London Math. Soc. **25** (1993), 247--254, theorem on p. 247, [DOI](https://doi.org/10.1112/blms/25.3.247), [institutional copy](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/135234/blms0247.pdf). The uniform upper estimate is J. Thorner and A. Zaman, *A unified and improved Chebotarev density theorem*, Algebra Number Theory **13** (2019), 1039--1068, Theorem 1.1, [DOI](https://doi.org/10.2140/ant.2019.13.1039), [authors' text](https://arxiv.org/pdf/1803.02823#page=2).
