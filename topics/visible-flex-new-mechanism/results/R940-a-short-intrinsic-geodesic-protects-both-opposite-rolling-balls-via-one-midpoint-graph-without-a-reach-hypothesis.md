@@ -25,3 +25,11 @@ $$B\ge\min\{k_{pq},\pi/(2L)\}.$$
 A short ambient chord alone does not upper-bound $d_M$. The local result does not remove the need to check remote material pairs.
 
 [Opposite critical radius formula and actual torus](R940-the-first-supported-tangent-and-curvature-step-on-the-expanded-torus-reduces-its-certified-initial-diameter-and-stands-a-new-opposite-radius-test.md). [Earlier single-arc ordinary criterion](R940-one-short-material-arc-bounds-both-endpoint-rolling-balls-on-the-actual-selected-torus.md).
+
+## The distance cutoff extends to $2r$
+
+For $d_M(p,q)=2ar$ with $0<a<1$, let $P_m$ project onto the tangent plane at the geodesic midpoint. The acceleration of a unit-speed surface geodesic is normal. Its normal turns by at most $|s|/r$ from $n_m$, so $|P_m\gamma''(s)|\le\sin(|s|/r)/r$ on $|s|\le ar$. Its centered second difference now satisfies
+$$\left|P_m\left(\frac{p+q}{2}-m\right)\right|\le\int_0^{ar}(ar-s)\frac{\sin(s/r)}r\,ds=r(a-\sin a).$$
+The normal difference in the projected center midpoint contributes at most $r\sin a$. Thus that midpoint lies at projected radius at most $ar<r$. Both feet and their subarcs to $m$ also project within this radius. Each point in the midpoint graph is at intrinsic distance less than $(\pi/2+a)r<\pi r$ from either foot. The same graph and ball-side argument proves both opposite inequalities. The endpoint $d_M(p,q)=2r$ follows by continuity along this minimizing geodesic. Consequently every connecting path of length at most $L$ gives
+$$\sup_M\|S\|_{\rm op}\ \ge\ \min\{k_{pq},2/L\}.$$
+The comparison uses the normal acceleration of the minimizing geodesic. The path supplying the upper length estimate may be arbitrary.

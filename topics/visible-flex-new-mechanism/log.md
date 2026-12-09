@@ -454,3 +454,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 06:55 UTC / exact_jet_extension：实际局部物理步48246307709/J148105533529/art16256667739、真D0上界9.530285044及双宏完成。全相.9531稳定异号临界半径物理续唯一21e88946。新[完整曲面中点图近足定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)补两相反球的同张覆盖和方向。
 
 2026-12-09 07:06 UTC / cap_metric_completion：两步真实面积归一物、15步正材料图与共同密度、末17标全尺度判别、23552站有向初始面积已收。全初 $A_0>14.56498960208$，实际共同靶 $|K|<13.349052522$；59独立时度量峰 $.49622785$。接该射影的新物形与全三Gram/两周期/面积模/焦/球联合计算唯一触98e7e32d。
+
+2026-12-09 07:06 UTC / exact_jet_extension：第二真实世界步与全对稳定异号倒半径48247405760/J148109188456/art16257551005，后继48248867071使用全3项共同SPD及真正全域RMS导。中点切投影二差由r(1−cos a)收紧至r(a−sin a)，连续近足达2r。

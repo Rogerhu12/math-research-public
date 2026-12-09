@@ -18,7 +18,7 @@
 
 ## C exact jet extension
 
-[实际局部切伸缩/调焦环面](results/R940-the-first-supported-tangent-and-curvature-step-on-the-expanded-torus-reduces-its-certified-initial-diameter-and-stands-a-new-opposite-radius-test.md)，48246307709/art16256667739。完整241×2125表log峰.1408964672/RMS.0448795279；连续初径≤9.530285044、同末材料/像幅≥2.885781179/1.151249961。按本体半径.9531，样本焦与普通球过，异号临界半径需独价。[近足整图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)：全焦界下内距<πr/2的两序异号滚球自动分离。当前仍欠全部时材的同一g、全焦及远足。
+[实际连续两步世界更新](results/R940-the-normalized-opposite-radius-passes-the-measured-smaller-diameter-torus-and-guides-an-actual-second-world-step.md)，48247405760/art16257551005。新体真初径≤9.530642522，同末材料/像幅≥2.880295169/1.146614064；241×2125表log峰.1398705743、RMS.0452746218；按r=.9531，焦/普通/双序异号比.99929748/.99783601/.99842733。[近足整图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)已加强至内距≤2r，无需∇S或全reach前提。全SPD/两端真标支撑/真实全RMS后继48248867071，1ppm和整时管未证。
 
 ## D cap　Bour 闭环的全局共同度量
 

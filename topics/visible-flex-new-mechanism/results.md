@@ -78,3 +78,5 @@
 
 - [两步真实等总面积物形与另一张已嵌入比较面](results/R940-an-exact-total-area-law-on-the-changed-world-torus-and-an-embedded-reference-with-seventeen-fixed-landmarks.md)，两物分别标价。
 - [23552站证明实际初始面积及正配准后共同靶的全域曲率](results/R940-the-true-initial-area-of-the-changed-torus-exceeds-14-56498-and-certifies-the-physical-scale-of-a-registered-common-curvature-budget.md)，含59独立时三Gram及17标在任意末尺度的两符号门。
+
+- [稳定异号临界半径和真实第二世界步](results/R940-the-normalized-opposite-radius-passes-the-measured-smaller-diameter-torus-and-guides-an-actual-second-world-step.md)使新体三项有限几何量同时低于1；[中点图近足条件](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)已达内距≤2r。
