@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：cubic_orientations
+
+**R2119-the-two-actual-cubic-orientations-partition-the-positive-cubic-support**（已证明）：[完整证明](results/R2119-the-two-actual-cubic-orientations-partition-the-positive-cubic-support.md)。Δ类−3、K=M、pole阶三倍、p对B_-好且3∥p+1时，实际D的三次商M(∛b)给两真实CM向A±：y²=x³+(24b^{±1}/s)²。以固定Eisenstein系数短和分别强制两CM向的half/full primitive，非只Q维正性。原正cubic支撑分为互素U+U−=U，每向满足W(A)=+或v3N_A偶即得p≪_kU±loglog²(3U±)，k界ω((p+1)/3)；两向皆过则√U。3处真实无歧anti cubic必平，故unordered local classes恰[z±1]，z=c6/(72s)。z∈9Z₃两向都过，若ω(U)≤1则p≪_k1，费用独立可移动单素U。z≡±2 mod9或W(B)+、v3J1、3∤v2J也至少一向过。未全局混认D三次商与E[2]，9|p+1、一般支撑与符号仍另待消费。
+
+全文核固定O_M系数短和的HP家族和cusp系数域、C3与2t直积下每个真实CM向/奇偶projector、各q立方valuation一边0一边非0及own p真ram（此处B good不可删）。根数用已推bad-p均值的N_A/p²，−2比较对新A±不改号。Cardano两radicands乘积c4³、3处unram rational cubic必平给准确[z±1]；逐VA表核D₂,D₃和v3J1特例，双正与单正的U/√U界分开。已读取原cubic angles §1以核2处真实惯性准则。更一般9|p+1方向正在继续，未冒充本稿覆盖。
+
+本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
