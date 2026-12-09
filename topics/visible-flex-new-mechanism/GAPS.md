@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[原长平台的任阻抗真单模材幅](results/R940-the-long-platform-and-small-exterior-slopes-limit-any-pure-twofold-mode-even-with-a-free-cut-impedance.md)≤.812370，所需≥1.1175。现转真实非线性或换大经长外坡；[正规极二阶边值](results/R940-the-regular-polar-twofold-mode-has-an-exact-mean-response-and-two-additional-natural-morse-tail-lines.md)给一核二/三级方程与完整外尾边界。第二24新等面积T²也独立全管，双签>.32123920/.58891799D₀，δE>.23331732，任共同g仍>.09066168（2199d9ab）。
+
 [整相位循环对称门](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md)：长平台真纬长与外降坡固定时，C3及更高对称全部材相位<1.068329，门≥1.1175；C2宏足限.503051<r<.8835。[真正新尾与272内圈](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md)已关两模全二喷，r=1.361使纯二模中的单一j2系数exact<1.132134e−6。可释放j3等式，保一核与固定不对称外座；完整非线性g、整时管及冻结精化仍欠。
 
 [新长平台闭径与原短平台统一增益](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)改变了可行输入：原短平台任控制的[两模合增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)严低于切弦门；全局尚需同一新帽的非线性完整g、其真管以及冻结后精化。另一个真实等面积T²初物与过渡（b37cf419）全时管过、同相两签>.30857/.48577D₀、δE>.23308；其指定靶采样.452077，前物任注册.096399门不移。

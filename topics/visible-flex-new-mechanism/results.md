@@ -404,3 +404,6 @@
 - [Full regular-pole Codazzi boundary problem on the actual broad cap](./results/R940-the-actual-corrected-spatial-rim-gives-regular-pole-Codazzi-moments-and-one-Gauss-equation-on-the-whole-cap.md).
 
 - [The wider signed negative-curvature band is installed into the actual twelve-step cap and globally repriced](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md).
+
+- [原长平台任小外坡与任入阻抗的单模材幅](results/R940-the-long-platform-and-small-exterior-slopes-limit-any-pure-twofold-mode-even-with-a-free-cut-impedance.md)。48384164876真两列，统一≤.812370。
+- [正规极二阶响应、三阶调参与四/六谐真外边界](results/R940-the-regular-polar-twofold-mode-has-an-exact-mean-response-and-two-additional-natural-morse-tail-lines.md)。含完整尾强迫和两新自然线。
