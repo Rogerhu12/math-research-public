@@ -41,12 +41,12 @@ root唯一tree/ref/issue写者；original推进完整原四色积与原Miller目
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source55 run48208785771/job147979378799两库真实partial clone/pull，root 02:00:47 UTC全文读：clean、三规则不变；[回执](notes/source-sync55-and-the-actual-ordinary-symbols-20261209.md)。下次actual pull截止02:55:59/02:58:00 UTC；56提前触发。每次pull后只读规则差异并立即遵守。
+source55 run48208785771/job147979378799两库真实partial clone/pull，root 02:00:47 UTC全文读：clean、三规则不变；[回执](notes/source-sync55-and-the-actual-ordinary-symbols-20261209.md)。下次actual pull截止02:55:59/02:58:00 UTC；source56请求于2026-12-09 02:35:35 UTC提交；此请求尚不算成功pull。每次pull后只读规则差异并立即遵守。
 
-native最近01:43 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
+native最近2026-12-09 02:33 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。02:12全题九issue，84仍205条且增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。02:12全题九issue，84仍205条且增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 29e724b6c6634d8ab42341286fa3e5607129d4d8
-- api_fallback_checked_utc: 2026-12-09 02:26:32 UTC
+- api_fallback_checked_commit: fd15da01ae88a7dc527024a8b30977d9a9183b32
+- api_fallback_checked_utc: 2026-12-09 02:35:37 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
