@@ -276,3 +276,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 16:47 UTC. Γ20第34严格厚球两个反射软帽的连续三Gram误差在 $(1/7,1/5]$。原48348217991与关联48352368649全部未决归零。第60新物独立log峰.14399233，其物理后继48352936532、空间焦证48353324222分别续。根README b9484a59与题README 54ea7190。[全式、原始父和回执](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)。
 
 2026-12-09 16:48 UTC · Astra B：由真实物理出生带及同距K渐近，严退旧非零弯曲基的精确半转；有限末物保作新裸形种，下一让物理自由度及任意靠近平端，不冒精确存在或ppm否证。
+
+## 2026-12-09 — Wide-head pole match actually fails; new physical class continues
+
+48351392924/J148472627959/art16307397883 retains true residual(.7607085274,−.2342780898) and no accepted true correction. Independent ν/κ slightly exceed working limits, explicitly retained. The larger complete class R≤1.47,H≤2.7,κ≤2.49 gives reach≥.4,D<3.992 by the full radial-height cross-distance proof. Thirteen controls start from the actual nine terminal coefficients plus zeros; working H2.699/κ2.485 has real room. [Full result and exact receipt](results/R940-the-first-wide-head-polar-match-fails-and-a-larger-proven-height-budget-allows-new-controls.md).
