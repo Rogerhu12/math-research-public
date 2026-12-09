@@ -229,8 +229,12 @@ def variational(t,x,y,z):
     s=theta.sin()
     fd=-s/c
     fdd=-k/c**3
+    invf=1/f
+    invc=1/c
     def response(df,dA,dU,dt,dk):
-        return [-c*dt,c*dU-s*dt*U,3*(dk*A+k*dA-k*A*df/f+2*k*A*s*dt/c)/(f*c**2)]
+        # python-flint 0.8.0 cannot divide an identically zero power series
+        # by another series. Form the nonzero coefficient reciprocals once.
+        return [-c*dt,c*dU-s*dt*U,3*(dk*A+k*dA-k*A*df*invf+2*k*A*s*dt*invc)*invf*invc**2]
     return [-s,c*U,3*k*A/(f*c**2),
             *response(fY,AY,UY,6*v*v*w*w,12*v*w*(1-2*v)/V),
             *response(fZ,AZ,UZ,4*v**3*w,4*v*v*(3-4*v)/V),
@@ -283,6 +287,9 @@ def main():
     def save():
         output.write_text(json.dumps(records,indent=2))
     edge=polar(a)
+    prior=Path('prior/reflection-cubic-certificate.json')
+    if cfg.get('resume_certificate'):
+        return resume_rectangle(cfg,edge,output,prior)
     IB,IH=exact_polar_integrals(a)
     report('CERTIFIED_POLAR_CUBIC_INTEGRALS',{'particular':IB,'unit_fourth':IH})
     records['polar']=[str(IB),str(IH)]
@@ -319,6 +326,9 @@ def main():
     ul=shoot(first_only,xmode,y1,z0,ns,order)[2]
     ur=shoot(first_only,xmode,y0,z1,ns,order)[2]
     report('CERTIFIED_MONOTONE_CORNER_SIGNS',{'left_U':ul,'right_U':ur})
+    certify_rectangle(cfg,records,save,xvar,y0,y1,z0,z1,ul,ur,endpoints)
+
+def certify_rectangle(cfg,records,save,xvar,y0,y1,z0,z1,ul,ur,endpoints):
     # A monotone connected focus branch suffices. Verify positive U_Y and U_Z
     # and fourth/sixth nonresonance on the whole box by adaptive subdivision.
     pending=[(y0,y1,z0,z1,0)]
@@ -350,6 +360,34 @@ def main():
                    positive_jet_bounds={k:str(v) for k,v in bounds.items()})
     save()
     print('CUBIC_AND_LINEAR_COMPLETE_REFLECTION_ZERO',proof,'boxes',accepted,'unresolved',len(unresolved),flush=True)
+
+def resume_rectangle(cfg,edge,output,prior):
+    records=json.loads(prior.read_text())
+    if 'endpoints' not in records or len(records['endpoints'])!=2:
+        raise ValueError('incomplete source certificate')
+    def save():
+        output.write_text(json.dumps(records,indent=2))
+    ends=[(Q(r['left_U']),Q(r['right_U']),Q(r['I3'])) for r in records['endpoints']]
+    if not all(l<0 and h>0 for l,h,I in ends):
+        raise ValueError('the restored second-mode intervals do not bracket a root')
+    y0,y1=map(Q,cfg['Y_bounds'])
+    z0,z1=map(Q,cfg['Z_bounds'])
+    ul,ur=map(Q,cfg['directed_corner_log'])
+    xvar=[R,edge[0],edge[1],*([Q(0)]*6),edge[4],edge[5],edge[8],edge[9]]
+    if not records['whole_geometry']['passed']:
+        G={}
+        for i in range(4):
+            for j in range(4):
+                yy=box(y0+(y1-y0)*i/4,y0+(y1-y0)*(i+1)/4)
+                zz=box(z0+(z1-z0)*j/4,z0+(z1-z0)*(j+1)/4)
+                maxmin(G,geometry(yy,zz,cfg['geometry_cells']))
+        r=Q('.62')
+        passed=bool(G['norm']<5*r and r*G['abs_curvature']<1 and G['support']>r)
+        records['whole_geometry']={k:[str(v.lower()),str(v.upper())] for k,v in G.items()}
+        records['whole_geometry']['passed']=passed
+    print('RESTORED_DIRECTED_CUBIC_ENDPOINTS_AND_BASE_GEOMETRY',records['endpoints'],records['whole_geometry'],flush=True)
+    save()
+    certify_rectangle(cfg,records,save,xvar,y0,y1,z0,z1,ul,ur,ends)
 
 if __name__=='__main__':
     main()
