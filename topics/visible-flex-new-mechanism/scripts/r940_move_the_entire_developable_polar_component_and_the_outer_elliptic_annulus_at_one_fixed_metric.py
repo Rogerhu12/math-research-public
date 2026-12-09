@@ -74,11 +74,21 @@ def polar_bound(shape):
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text())
-    sd,wd,td,cd,old,prev=[np.load(v) for v in sys.argv[2:8]]
-    out=Path(sys.argv[8]);out.mkdir(exist_ok=True,parents=True)
-    A=Actual(sd,wd,td,cd);kc=prev['comparison_knots'];p=prev['comparison'].copy()
+    sd,wd,td,cd,old,prev,target=[np.load(v) for v in sys.argv[2:9]]
+    out=Path(sys.argv[9]);out.mkdir(exist_ok=True,parents=True)
+    from copy import copy
+    from r940_move_the_full_elliptic_annulus_and_its_two_material_shears_at_one_fixed_curvature_and_flux_screened_metric import fixed_target
+    A=Actual(sd,wd,td,cd);physical=A;A=copy(physical)
+    nt,nc=fixed_target(target,A.E)
+    if nt.L!=A.t.L or not np.array_equal(nt.kt,A.t.kt) or not np.array_equal(nt.vs,A.t.vs):
+        raise ValueError('the frozen construction and new comparison disagree on the common meridian coordinates')
+    # All six dependent terminal controls are specified by the exact affine polar disk.
+    for i in range(len(nc)-6,len(nc)):
+        nc[i]=.30+nt.L*(1.-np.mean(nt.kt[i+1:i+6]))
+    A.c=nc
+    kc=prev['comparison_knots'];p=prev['comparison'].copy()
     def bank(nr,nu,off):
-        local=make_grid(A,old,nr,nu,off,prev['new_knots'],int(prev['angular_count']))
+        local=make_grid(physical,old,nr,nu,off,prev['new_knots'],int(prev['angular_count']))
         return Released(local.s,local.u,local.field(prev['new_world']),A)
     small=bank(103,112,.371);large=bank(187,160,.653)
     G=Released.__new__(Released);G.s=np.r_[small.s,large.s];G.u=np.r_[small.u,large.u]
