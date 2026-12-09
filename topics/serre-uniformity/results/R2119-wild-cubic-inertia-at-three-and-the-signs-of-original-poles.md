@@ -128,3 +128,63 @@ At $b=12$ the quadratic algebra splits. At $b\ge15$ divisible by three it is unr
 **An exact exclusion of two local classes.** Suppose in addition that $b=6$, $u\equiv5\bmod8$, $n$ is a square, and $T=1$. In (12), both $B$ and $(n/3)$ equal one. Since $P_K$ is odd and exceeds $2$, the equality of residues forces the integer sign $\eta_K=+1$. The ramified alternatives at two are impossible for every actual $K$, so the surviving local algebra is unramified inert, of squareclass $5$. In particular no $p\equiv5\bmod8$ survives by the same R2102 table. More generally the argument applies to any field for which $(\chi_K\chi_M)(T)=1$, without a condition on the number or size of primes in $T$.
 
 For $J>1728$, the original dyadic table alone had left the local class $-[J-1728]_2$ outside its fourth-power estimate. The positive-contact supplement already incorporated in R2102 proves that estimate for all indicated attained levels when there is wild cubic inertia at three, for arbitrary denominators. It treats both ramified classes without showing them impossible. Under the extra hypotheses above, (12) gives the stronger exact conclusion that neither ramified class can occur; the entire surviving product belongs to the old inert local class. The simultaneous bound $N^2\ll_\delta|\operatorname{disc}k|^{1/2+\delta}$, when $k=\mathbf Q(\sqrt{J-1728})\ne\mathbf Q,\mathbf Q(i)$, is therefore already covered by the latest R2102 and supplies no additional range here. As rational parameters, $J=64\cdot21s^6/n$ with $(s,42)=1$, $n$ a square coprime to $42s$ and $J>1728$ exhibit the hypotheses of the exact exclusion; no existence of an exceptional representation is claimed.
+
+
+## A single cubic residue test for every numerator contact that could change the pole sign
+
+Use the wild-three hypotheses of the original pole-sign theorem. In particular every actual coefficient prime $p>37$ is $2\bmod3$, since the order-three inertia must lie in the cyclic projective rotation group of order $p+1$. The variable $a$ below is any attained exponent of $p$. No second exceptional prime, bound on the numerator, or specified Cartan field is needed.
+
+Put $M=\mathbf Q(\omega)$, $\omega^2+\omega+1=0$, and $h=(p+1)/3$. For a rational number $g$ with $3\mid v_qg$, its cubic residue at $q\equiv1\bmod3$ means the cubic residue of $gq^{-v_qg}$, as a unit. It does not depend on the representative of $[g]\in\mathbf Q^\times/\mathbf Q^{\times3}$. Define the common rational cubeclass
+$$
+                            C_{p,J}=[pJ^h].                         \tag{15}
+$$
+Let $T$ be as in (1). If $q\mid T$ is an actual disagreement at $p$, namely $\chi_K(q)\ne\chi_M(q)$ for the original Cartan field, then $q\ne p$ and
+$$
+ \left(\frac{-q}{p}\right)=-1,\qquad
+ q\equiv1\bmod3\ \Longrightarrow\
+             C_{p,J}\text{ is a cubic residue at }q.                \tag{16}
+$$
+In particular the latter is the test on $p$, $pJ^2$, or $pJ$ according as $p$ is $8$, $5$, or $2$ modulo nine. When there are arbitrarily many contacts, a single rational number still specifies the cubic character at all of them. This tests the original numerator contacts, as distinct from the residue labels at poles in the simultaneous fixed CM comparison.
+
+There is also an exact trace before taking (15). At $q=1\bmod3$, choose a place $\mathfrak q$ of $M$ over $q$ and let $\pi$ generate $\mathfrak q$ with $\pi=1\bmod3\mathcal O_M$. Since $\mathcal O_M$ has class number one and its six units map bijectively to the units modulo $3\mathcal O_M$, this specifies $\pi$. Set $\eta=(J/\mathfrak q)_3\in\mu_3$ with the unit convention above. An actual disagreement at the attained level implies
+$$
+                     p^a\mid A_q(J),\qquad
+      A_q(J)=\eta\pi+\bar\eta\bar\pi\in\mathbf Z\setminus\{0\}.      \tag{17}
+$$
+Conjugating the chosen prime conjugates both entries and leaves $A_q(J)$ fixed.
+
+**Proof.** At $q=p$ positive reduction requires $p=2\bmod3$ and $p$ is inert in its own quotient, so its signs agree. At $q\ne p$ in $T$ there is a good quadratic twist over $\mathbf Q_q$. One can see this by writing a short equation $y^2=x^3+c x+b$. Since $v_qJ>0$, one has $3v_qc>2v_qb$ and $v_qJ=3v_qc-2v_qb$. Thus $3\mid v_qb$, and multiplication of $b$ by a cube and $c$ by the corresponding square gives $v_q b'=0$, $v_q c'>0$. This is a quadratic twist and scaling if necessary. Its reduction is $y^2=x^3+b'$. Quadratic twisting leaves the projective representations and the property of trace divisibility unchanged.
+
+At $q=2\bmod3$ the reduction has integer trace zero because cubing permutes the residue field. A disagreement means split in $K$, so its degree-one Frobenius is inside the nonsplit Cartan. It squares to $-qI$ on $E[p]$ by Cayley–Hamilton. A trace-zero element of $\mathbf F_{p^2}^\times$ acting by multiplication has nonsquare square in $\mathbf F_p^\times$: it is not rational, whereas the two square roots of a rational square are rational. This gives the first part of (16) here.
+
+At $q=1\bmod3$ use $A:y^2=x^3-432$ over $M$ with CM by $\mathcal O_M$, with the embedding of $\mathcal O_M$ given by its action on the tangent. The reduction is ordinary. Frobenius commutes with the CM action, hence is an Eisenstein integer $\alpha$ with norm $q$. Its tangent map is zero in characteristic $q$, so $\alpha$ lies in $\mathfrak q$ for this embedding. All of $A[3]$ is rational over $M$: its affine coordinates have $x=0$ or $x=12\omega^i$, and $y=\pm12\sqrt{-3}$ or $\pm36$, respectively. Their good reductions are distinct for $q\ge5$. It follows that $\alpha=1\bmod3\mathcal O_M$ and $\alpha=\pi$. This fixes the unit in the Frobenius element.
+
+Write $w^6=b'/(-432)$ in $\overline{\mathbf F}_q^\times$ and let $\lambda=w^{q-1}\in\mu_6$. The map $(x,y)\mapsto(w^2x,w^3y)$ carries $A$ to our good reduction. Transporting arithmetic Frobenius through this map gives the Frobenius $\lambda^{-1}\pi$. Indeed the residual coordinate scaling by $(\lambda^2,\lambda^3)$ has tangent multiplier $\lambda^{-1}$; this fixes the direction of the CM twist. Its square character is
+$$
+              \lambda^2=(b'/(-432)\,/\,\mathfrak q)_3
+                         =(c_6(E)/\mathfrak q)_3
+                         =(J/\mathfrak q)_3=\eta .
+$$
+For the middle equality $b=-c_6(E)/864$ and $864\cdot432=72^3$. The good twist changes $b$ by a rational local cube. For the last equality use the rational model with $c_6=-J/(J-1728)$, as in R2053 (2). Every rational model with the same non-CM invariant changes $c_6$ only by a cube. At the positive contact $1-J/1728$ is a $q$-adic cube by Hensel, and $1728=12^3$. Thus the unit classes of $c_6$ and $J$ agree. Since $\lambda^{-1}=\pm\eta$, the trace is $\pm A_q(J)$, which is nonzero by ordinarity.
+
+If the two characters disagree at $q=1\bmod3$, the actual Frobenius is outside the nonsplit Cartan. Its trace is zero modulo $p^a$; this proves (17). On the other hand $\lambda^{-1}\pi$ belongs to the coefficient algebra $\mathcal O_M/p=\mathbf F_{p^2}$ and its action has trace zero modulo $p$. It is a unit of norm $q$, hence its square is $-q$ and the same nonsquareness argument proves the first part of (16). Its trace condition can also be written
+$$
+                          \pi/\bar\pi=-\eta\bmod p .
+$$
+The exponent $h$ is even, and $\bar\pi=\pi^p\bmod p$. Raising to $h$ gives
+$$
+              (\pi/p)_3^{-1}
+                 =(\pi/\bar\pi)^h=\eta^h .
+$$
+This is an equality in $\mu_3$, since reduction at $p\ne3$ is injective there. Cubic reciprocity for the coprime primary Eisenstein primes $\pi,-p$, and the fact that $-1$ is a cube, give $(\pi/p)_3=(p/\mathfrak q)_3$. This proves (15)–(16). The convention for primary elements and the full equality of cubic characters are recorded in [D. A. Cox, *Primes of the form $x^2+ny^2$*, Theorem 4.12, printed p. 79](https://www.math.utoronto.ca/~ila/Cox-Primes_of_the_form_x2%2Bny2.pdf#page=91).
+
+**Use at all actual poles.** For a candidate $p^a$ retain from $T$ only the places $q\ne p$ with $(-q/p)=-1$ and, at the split primes of $M$, with $p^a\mid A_q(J)$. Alternatively use the weaker necessary cubic test in (16) in place of (17). If none remain, (12) holds there with the product over $T$ replaced by one. Thus whenever the true poles force $B$ to have the opposite sign to $(n/3)\eta_K\bmod p^a$, one retained place is compulsory. On the dyadic rows where $\eta_K=1$ this is a certificate involving only $J,p^a$; it requires no identification of $K$. At a single odd-order pole $r$ it suffices that $r\not\equiv(r/3)\bmod p^a$. On those same rows, for any number of poles one can test $d-(n/3)B/d\bmod p^a$ for any $d\mid B$. The exponent $a$ in these statements is either a candidate to be excluded or an already attained exponent, never inferred from the other endpoints.
+
+**An unrestricted ordinary numerator and a single pole.** Fix $p>37$, $p=2\bmod3$. Let $m$ be any odd signed numerator with $v_3m>0$ prime to three and $p\nmid m$. At the primes $q\mid T$ with $q=2\bmod3$ assume $(-q/p)=+1$. The primes in $T$ that split in $M$ are wholly unrestricted, including their sizes, number, and prescribed values. Let $a\ge1$. There are infinitely many primes $r$ for which $J=m/r^{p^a}$ has all coefficient primes above $37$ surjective, while its complete set of poles satisfies the separate unsigned Tate divisibility and residue tests for $p^a$. Choose $r\equiv1\bmod p^a$, $r\equiv2\bmod3$ and $r\nmid 6m$. The baseline at its single pole demands a disagreement at the first layer, since $(r/3)=-1$. At each split prime $q\mid T$ the unit of $J$ has cubic character
+$$
+              \eta=(m/q^{v_qm}\,/\,\mathfrak q)_3
+                         (r/\mathfrak q)_3^{-p^a}.
+$$
+As the unit residue of $r\bmod q$ varies, this takes all three values. For at most one of them can $\pi/\bar\pi=-\eta\bmod p$, since $q\ne p$ and $\mu_3$ injects. Choose any other value at each such $q$. These conditions have pairwise coprime moduli away from $3p$, so CRT and Dirichlet give the asserted $r$. Then every possible triple-contact disagreement is eliminated already modulo $p$. The pole depth $p^a$ excludes every possible coefficient prime different from $p$ by the genuine Tate valuation condition. All parameters are nonintegral and hence non-CM, without a claimed global exceptional example.
+
+For a version using just the cubic readout, one may make the same choices using $(pJ^h/\mathfrak q)_3\ne1$ when $p=2,5\bmod9$; the variation exponent $-p^ah$ is then prime to three. When $p=8\bmod9$, the cubic-only criterion instead needs $p$ noncubic at each selected split contact. There are arbitrarily many such primes of arbitrary size, even after requiring $(-q/p)=-1$: $M(\sqrt[3]p)$ has group $S_3$, with unique quadratic subfield $M$, and is disjoint from $\mathbf Q(\sqrt{p^*})$, $p^*=(-1)^{(p-1)/2}p$. Specify a three-cycle on the first extension and the sign $-(-1/p)$ on the second. Chebotarev realizes both. For every fixed $m$ the finitely many $q=2\bmod3$ restrictions on $p$ in the single-pole construction can also be met by infinitely many $p$: the quadratic fields $\mathbf Q(\sqrt{-q})$ for distinct such $q\ge5$ and $M$ have independent squareclasses, so choose splitting in the former fields and inertness in $M$. The independent requirement $(-7/p)=-1$ from the dyadic unit test can be included since $7=1\bmod3$. These constructions verify the exact exclusion for the parameters given. They do not show that every wild-three original curve meets the residue criteria, or that earlier height windows fail on all these constructed curves.

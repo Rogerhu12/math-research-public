@@ -27,3 +27,13 @@ root逐字核e800c5be3b23facc9217f2c9f4a3d0630346cacf全部：Newton总歧三次
 本次实际同步：run48167530304/job148237760027 actual git pull --rebase：公2026-12-09T10:50:04Z已读9ce48aa0d6034685982b27b02fbced493e24b676，私2026-12-09T10:50:11Z已读b07b0c1d66cc8cab45347bb40fc3aebfbca5f74c；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：wild_three_pole_signs
+
+**R2119-wild-cubic-inertia-at-three-and-the-signs-of-original-poles**（已证明）：[完整证明](results/R2119-wild-cubic-inertia-at-three-and-the-signs-of-original-poles.md)。在原三处真 wild $C_3$ 下，以旧同时惯性号 $\chi_K|D_3=\chi_{k_2}|D_3$ 支付 Hilbert 因子，原奇深度极点积 $B$ 在每个实际完整层积 $P_K$ 满足 $B\equiv(n/3)\eta_K(\chi_K\chi_{-3})(T)$；$T$ 是原分子三模六正接触，$\eta_K$ 按完整二处表精确计算。常规二处行 $T=1$ 时所有层 $N\mid d-(n/3)B/d$；两个奇极点的独立 CRT 族排全部 $p>37$，且可令全部原极点通过任意预选整层的 unsigned Tate 测试。$b=6,u\equiv5(8)$、平方分母、$T=1$ 时真排二处两分歧类及 $p\equiv5(8)$；全 $N$ 四次界已由 R2102 支付，不重计。另给旧普通处符号法内 $2u^2+Hv^2$ 的显式范数证书，$H=7$ 两符号族均全排。R2053 的三单位分子公式及无立方因子族均归旧；Pell 变体仅核旧两高度窗口可失，未声称全部额外偶极点通过 Tate。 新附同一原分子三模六接触的精确读数：$h=(p+1)/3,\ C_{p,J}=[pJ^h]$；每个实际不合号 $q\in T$ 均须 $(-q/p)=-1$，$q\equiv1(3)$ 时又须同一 $C_{p,J}$ 在 $q$ 为立方且整层 $p^a\mid\mathrm{Tr}(\eta_q\pi_q)$，$\eta_q=(J/\mathfrak q)_3$，$\pi_q\equiv1\bmod3$ 唯一定向。该读数使任意预定的普通三次分子接触都可用单一真极点的CRT选择同时否决不合号；构造的完整极点通过指定 $p^a$ 的 unsigned Tate 测试，而全部 $>37$ 系数满像。一般非零迹/Hasse/主理想是旧输入；新增为统一有理立方类与所述精确输入证书，未声称全体原曲线自动满足。
+
+root逐字核381ec251c283de649d64f0d04adad40860ee2e40：E0=y²=x³−432的全部3挠、primary π、六扭Frobenius方向λ⁻¹π、J与c6当地cubeclass、p为M惰时tracezero的非平方条件、cubic reciprocity及所有CRT互素条件。直接检索读取Cox原Th4.12 printed p79全文（primary±1及unequal norm）；global复核R2118与R2053及各旧pole-cubic消费者，root文本检索重读相关旧范围，未将旧trace成本计新。单pole深度p^a排其它系数，固定任意多普通分子接触无大小假设；不声称通过全部旧原条件或所有高度窗均失。
+
+本次实际同步：run48167530304/job148237760027 actual git pull --rebase：公2026-12-09T10:50:04Z已读9ce48aa0d6034685982b27b02fbced493e24b676，私2026-12-09T10:50:11Z已读b07b0c1d66cc8cab45347bb40fc3aebfbca5f74c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
