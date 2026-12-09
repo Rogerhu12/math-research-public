@@ -135,3 +135,8 @@ The complete mixed response of the two conjugate auxiliary places is now exactly
 ## After R57.189: the actual nonzero rational sequences are now available
 
 Both specified right Fourier numerators are nonzero at every sufficiently large t divisible by four, with their exact Brandt and local toric proof. The former high-weight nonvanishing gap is closed for these two rows. The unresolved step is a net bound on their original second p-adic coefficients at unbounded study primes. The same nonzero reduced gcd now carries all p^{3(1+v_p(t))} factors on p-1 dividing t; their proved sum is still far below the 2t log t height allowance. Bounds from entire Mellin functions, chosen higher coefficients or changed auxiliary characters must not be substituted for this second coefficient. The six-variable-log expansion does not alter the already registered nine inverse-difference blocks.
+
+
+## After R57.190: original fixed columns and the rational averaged determinant
+
+The true s=1 rows, one fixed old shifted determinant and its conjugation-stable rational average are now nonzero at the proved weights. Calibration exceptions are at most O(sqrt(X)); outside them the determinant valuation is exactly the sum of the two original first-column valuations, which equal the two designated right-mean valuations without truncation. At all remaining large study primes a fixed additional depth suffices with bounded calibration cost. This closes the former nonzero-column and right-column-cost gates. It leaves the actual original left second-moment valuations unresolved. The fixed Gaussian determinant must not be represented as a rational integer; only its stated rational average has that numerator.
