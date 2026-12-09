@@ -1,0 +1,8 @@
+{
+  "source_commit": "1940b0353ee698e35784d5e9fbb12ccdfe6a3483",
+  "retained_current_manifest": "results/runs/48295360203/extension-1-read-H040-return105-after-the-540-total-gradient-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199857625,
+  "registry_sha256": "5ff03fbd377f3e167b4c41f426960840f05cf6e2c25bef07e980a8933af076d8"
+}
