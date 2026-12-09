@@ -46,3 +46,5 @@
 - [R1477](results/R1477-rigidity-of-conformal-changes-of-the-actual-material-rays.md): closed endpoints,infinitesimal deformations and continuous local patches with round-conformal actual rays are rigid in the stated classes;isolated local endpoint pairs can be noncongruent. No quantitative approximate-isometry exclusion.
 
 - [R1478](results/R1478-all-shift-signed-order-on-a-finite-analytic-ring.md): every nonzero half-period shift has degree+2 and every maximizing equal-m pair has a uniform positive signed n-order. The exact finite ring is certified;its disk/closed extension is not.
+
+- [R1479](results/R1479-one-meridian-obstruction-and-a-physical-endpoint-change.md): a complete actual meridian yields strict operator metric floors for one fixed endpoint arrangement;an explicit neighboring position family clears that one obstruction and increases its four-point witness. Whole metric and geometry remain open.
