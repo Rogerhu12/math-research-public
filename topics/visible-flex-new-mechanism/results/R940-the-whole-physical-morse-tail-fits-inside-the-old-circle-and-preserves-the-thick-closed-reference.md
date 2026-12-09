@@ -178,4 +178,8 @@ Equation (11) does not prove that every nonlinear continuation is small. It does
 
 The analytic inequalities are reduced to explicit upper-endpoint and monotonicity checks in scripts/r940_check_whole_physical_morse_tail_geometry_and_preserve_the_closed_reference.py. Its configuration points to the already completed directed-prefix certificate and uses wider rational bounds from it. No old finite-prefix or optimization run is replayed.
 
-The new scalar native receipt will be recorded after the run returns. This reference theorem does not assert a successfully matched full kernel or a completed nonlinear family.
+All 21 directed scalar checks passed in run 48338004541, job 148424290095, triggered by 9eb869a72882da70bc1050dd311cd9b7ae7b547c. Their actual majorants give radius<.998076029964, tail arclength<.000263378013401, height<7.124e-10, entry derivative<1.764233 and every finite wide-join derivative<.290309.
+
+Source blob: dde0c87a0140cbe1a94198ff59422758a3a9dd1f. Configuration blob: 3851ef19e962ca10117e0eb565b7702fadf80ff0. Configuration SHA-256: 1427fe169225d23104f47d3bca0eee2f631cf78e03a0c483bd444100b5d36aab. Output SHA-256: e142261f43a70e10fba9773d293bbaa5d747060897be98ac010cf1281b52a4b9. Artifact 16301482011 is 2563 bytes, archive SHA-256 8a8d9479d5044d7f18c5b69469fcbb946ddebb9419431459662c52fdd7db3205. Actual scalar runtime was .000516084 seconds. Source/config bytes are checked against the triggering git tree.
+
+The native calculation checks the scalar endpoints to which the analytic estimates and monotonicity arguments reduce all cells and joins. This reference theorem does not assert a successfully matched full kernel or a completed nonlinear family.
