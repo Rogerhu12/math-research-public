@@ -1,5 +1,7 @@
 """Continue a saved physical surface with exact developable polar sectors and smooth whole-annulus fields."""
 import json
+from r940_align_two_different_complete_meridian_lengths_at_both_real_arclength_ends import physical_price, world_rows, comparison_columns
+from r940_fit_the_actual_rotating_cap_height_and_free_length_together_with_the_nonround_weak_entrance import height_rows, angular_recheck
 import sys
 from pathlib import Path
 
@@ -83,18 +85,24 @@ def main():
     from r940_move_the_full_elliptic_annulus_and_its_two_material_shears_at_one_fixed_curvature_and_flux_screened_metric import fixed_target
     A=Actual(sd,wd,td,cd);physical=A;A=copy(physical)
     nt,nc=fixed_target(target,A.E)
-    if nt.L!=A.t.L or not np.array_equal(nt.kt,A.t.kt) or not np.array_equal(nt.vs,A.t.vs):
-        raise ValueError('the frozen construction and new comparison disagree on the common meridian coordinates')
+    if nt.L<A.t.L or not np.array_equal(nt.kt,A.t.kt):
+        raise ValueError('the changed meridian requires the certified prolongation map and common normalized knots')
     # All six dependent terminal controls are specified by the exact affine polar disk.
     for i in range(len(nc)-6,len(nc)):
         nc[i]=.30+nt.L*(1.-np.mean(nt.kt[i+1:i+6]))
     A.c=nc.copy()
-    family_rows=family(target)
+    A.target_length=nt.L
+    family_rows=family(target,.6)
+    hr,hb=height_rows(target,nt.L,target,0.)
+    family_rows['rows']+=hr;family_rows['rhs']+=hb
     admissible=np.vstack(family_rows['rows'])
     certificate_rhs=np.concatenate(family_rows['rhs'])
-    negative=family_rows['right']<=.025+1e-10
-    admissible=np.vstack((admissible,-family_rows['H'][negative]))
-    certificate_rhs=np.r_[certificate_rhs,np.zeros(negative.sum())]
+    left=nt.L*family_rows['left'];right=nt.L*family_rows['right'];early=left<2.
+    cap=np.minimum(.75,.008+.11*np.maximum(left-.32,0.)**2);cap[right<=.32]=0.
+    low=-.022-.010*np.minimum(left,2.)**2
+    C,H=family_rows['C'],family_rows['H']
+    admissible=np.vstack((admissible,-H[early]-cap[early,None]*C[early],H[early]+low[early,None]*C[early]))
+    certificate_rhs=np.r_[certificate_rhs,np.zeros(2*early.sum())]
     variable=np.arange(3,len(nc)-6)
     controls=A.c.copy()
     kc=prev['comparison_knots'];p=prev['comparison'].copy()
@@ -115,7 +123,7 @@ def main():
     keep=[set() for _ in range(6)];trust=1.;accepted=0
     def price(aa,bb,cc,profile):
         field=G.world(aa,bb)
-        return field,measurements(field,G.s,G.u,A.C,profile,kc,cc,A.A)
+        return field,physical_price(field,G.s,G.u,A,kc,cc,profile)
     w,v=price(shape,z,p,controls);start=v.max(0)
     limit=np.r_[np.maximum(.991,start[2:4]+.0004),max(.999,start[4]+.00001),-.025]
     if max(limit[:2])>=1. or limit[2]>=1. or start[5]>=limit[3]:
@@ -123,14 +131,14 @@ def main():
     def save(alpha):
         peaks=[v[i:j].max(0).tolist() for i,j in zip(G.cuts,G.cuts[1:])]
         print('ACTUAL_MOVING_DEVELOPABLE_CAP',accepted,alpha,peaks,shape.tolist(),float(z[0]),polar_bound(shape),flush=True)
-        np.savez_compressed(out/'actual-developable-cap-and-wide-annulus-increments.npz',profile=shape,wide_world=z,comparison=p,comparison_knots=kc,radius_controls=controls)
+        np.savez_compressed(out/'actual-developable-cap-and-wide-annulus-increments.npz',profile=shape,wide_world=z,comparison=p,comparison_knots=kc,radius_controls=controls,comparison_meridian_length=nt.L,construction_meridian_length=physical.t.L)
     save(0.)
     for it in range(cfg['iterations']):
         ids=samples(v,G,keep);sel=np.unique(np.concatenate(ids));rem=[np.searchsorted(sel,a) for a in ids]
         ss,uu=G.s[sel],G.u[sel];sub=Released(ss,uu,G.base[sel],A)
         A.c=controls
-        ker,lam,V,aux=first_jet_rows(w[sel],ss,uu,A,kc,p)
-        mj=material_columns(ss,uu,kc,p,V,lam,aux,free)
+        ker,lam,V,aux,xx=world_rows(w[sel],ss,uu,A,kc,p,controls)
+        mj=comparison_columns(ss,uu,kc,p,V,lam,aux,free)
         def jac_column(field):
             return np.concatenate([np.einsum('nas,nsa->n',ker[idx,j],field[idx]) for j,idx in enumerate(rem)])
         columns=[];h=1e-5
@@ -139,8 +147,7 @@ def main():
         for ax,col in sub.columns:
             columns.append(np.concatenate([np.sum(ker[idx,j,ax]*col[idx],axis=1) for j,idx in enumerate(rem)]))
         dm=np.concatenate([mj[idx,j] if j<2 else np.zeros((len(idx),len(free))) for j,idx in enumerate(rem)])
-        theta,theta_s,theta_u,rv,rs,ru=material_basis(ss,uu,kc,p)
-        basis=BSpline.design_matrix(np.clip(ss+rv/A.t.L,0.,1.),A.t.kt,5).toarray()[:,variable]
+        basis=BSpline.design_matrix(xx,A.t.kt,5).toarray()[:,variable]
         dc=[]
         for j,idx in enumerate(rem):
             if j>=2:
@@ -153,13 +160,19 @@ def main():
         if it==0:
             perturb=np.zeros_like(controls);perturb[variable]=np.sin(variable+.17)
             hh=1e-6
-            plus=measurements(w[sel],ss,uu,A.C,controls+hh*perturb,kc,p,A.A)
-            minus=measurements(w[sel],ss,uu,A.C,controls-hh*perturb,kc,p,A.A)
+            plus=physical_price(w[sel],ss,uu,A,kc,p,controls+hh*perturb)
+            minus=physical_price(w[sel],ss,uu,A,kc,p,controls-hh*perturb)
             difference=(plus-minus)/(2*hh)
             numerical=np.concatenate([difference[idx,j] for j,idx in enumerate(rem)])
             derivative_error=np.max(abs(dc@perturb[variable]-numerical))
             print('RADIAL_FULL_GRAM_DIFFERENTIAL',float(derivative_error),flush=True)
-            if derivative_error>4e-6:
+            direction=np.zeros_like(p);direction[free]=np.sin(free+.4)*.013
+            lo=physical_price(w[sel],ss,uu,A,kc,p-hh*direction,controls)
+            hi=physical_price(w[sel],ss,uu,A,kc,p+hh*direction,controls)
+            fd=(hi-lo)/(2*hh)
+            mat_error=np.max(abs(dm@direction[free]-np.concatenate([fd[idx,j] for j,idx in enumerate(rem)])))
+            print('NEW_ARCLENGTH_MATERIAL_DIFFERENTIAL',float(mat_error),flush=True)
+            if max(derivative_error,mat_error)>4e-6:
                 raise ArithmeticError('complete radius differential failed at actual selected feet')
         jj=np.column_stack(columns+[dm,dc]);ng=len(ids[0])+len(ids[1]);orig=np.concatenate([v[a,j] for j,a in enumerate(ids)])
         jac=np.c_[jj,np.r_[-np.ones(ng),np.zeros(len(orig)-ng)]]
@@ -193,7 +206,7 @@ def main():
     newfile=out/'actual-radial-reference-after-joint-world-and-material-updates.npz'
     np.savez_compressed(newfile,**output_target)
     if np.any(controls[variable]!=nc[variable]):
-        report=prove(output_target,exact_perimeter())
+        report=prove(output_target,exact_perimeter(),angular_recheck)
         print('SELECTED_COMPLETE_REFERENCE',json.dumps(report),flush=True)
         sys.argv=[sys.argv[0],str(newfile),str(out/'whole-selected-reference-geometry.json')]
         certify_geometry()
@@ -201,7 +214,7 @@ def main():
         print('UNCHANGED_REFERENCE', 'initial directed radius and closed geometry certificate applies',flush=True)
     del G,w,v
     independent=bank(239,231,.271)
-    v=measurements(independent.world(shape,z),independent.s,independent.u,A.C,A.c,kc,p,A.A)
+    v=physical_price(independent.world(shape,z),independent.s,independent.u,A,kc,p,controls)
     print('INDEPENDENT_ENTIRE_POLAR_AND_ANNULUS',v.max(0).tolist(), 'exact_polar_gram',abs(v[independent.s>=SEAM,:2]).max(),flush=True)
 if __name__=='__main__':
     main()

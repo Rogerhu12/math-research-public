@@ -15,7 +15,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[椭圆腰50物及极凹片](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)已证全时reach≥.95、D₀<9.50、同相材幅≥3.05/δE>0。第三g与真腰精确厚配对受[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排；249物保真平极域。[第五完整g与空间腰](results/R940-the-actual-periodic-elliptic-entrance-improves-with-a-delayed-curvature-return-and-the-spatial-waist-has-an-opposite-angle-slope-test.md)：两端全部角通量通过，回转参考D<8.437194/reach≥.95；非圆256/512角延至ξ=.07168/.06544后焦超限。不同的非平腰256角推进1.755后曲率区间空。两者仍欠整非圆帽和冻结精化。
+[椭圆腰50物及极凹片](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)已证全时reach≥.95、D₀<9.50、同相材幅≥3.05/δE>0。第三g与真腰精确厚配对受[局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)严排；249物保真平极域。[第五完整g与空间腰](results/R940-the-actual-periodic-elliptic-entrance-improves-with-a-delayed-curvature-return-and-the-spatial-waist-has-an-opposite-angle-slope-test.md)：两端全部角通量通过，回转参考D<8.437194/reach≥.95；非圆256/512角延至ξ=.07168/.06544后焦超限。不同的非平腰256角推进1.755后曲率区间空。[新经长与整帽高度](results/R940-the-entire-height-of-a-longer-rotating-reference-can-be-bounded-during-the-nonround-entrance-fit-and-its-two-arclength-ends-can-be-aligned.md)给L=5.79714的回转参照，整域D<8.892963、reach≥.95、流支持>2.4959；同g非圆512角的真实位置自由深.711处Gram4.675e−7、焦1.025074。真非圆整帽未闭。
 
 ## C exact jet extension
 

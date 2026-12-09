@@ -134,3 +134,5 @@
 
 - [全厚208段原环的任注册模数门](results/R940-every-marking-of-the-continuously-thick-208-piece-torus-has-a-directed-endpoint-energy-obstruction.md)。两端有向能量和全整标识给共同g误差下界1519.276629ppm。
 - [改变末形环面的七层正材料图](results/R940-seven-time-dependent-anchored-material-shears-reduce-the-full-spectral-error-of-the-compact-parallel-torus.md)。全程锁10标，586时3979站的完整普通应变峰从.47715638降至.44852587。
+
+- [新经长与整帽高度](results/R940-the-entire-height-of-a-longer-rotating-reference-can-be-bounded-during-the-nonround-entrance-fit-and-its-two-arclength-ends-can-be-aligned.md)给L=5.79714的回转参照，整域D<8.892963、reach≥.95、流支持>2.4959；同g非圆512角的真实位置自由深.711处Gram4.675e−7、焦1.025074。真非圆整帽未闭。

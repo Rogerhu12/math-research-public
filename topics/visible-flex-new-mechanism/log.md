@@ -13,3 +13,5 @@
 2026-12-09 C: Fourteen-layer true amplitude and diameter recovered in 48277098467, global two-integral normal family rejected on the full physical bank. The new independent three-component world update keeps rigorous endpoint and whole-space Lipschitz budgets and both sampled rolling systems.
 
 2026-12-09 D：48277828670 对全管208段母物的两端真实Dirichlet矩阵和所有整标识证明至少1519.276629ppm。另一改末物的48275700990七正剪把独立误差减至.44852587。48277892812逐地址复原旧C++换行字面量，3971个末态焦格续验后剩1213。
+
+- 2026-12-09 10:17 UTC：同一椭圆腰释放参考经长并同时付全闭高度、双焦/点径。原48278023781仅有过高参考，48278673966的真L5.79714参考恢复D<8.893；不同长度用两端真弧长对齐，独立做物面谱比较。
