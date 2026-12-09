@@ -1,22 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "e33814ac18a7fbb70c70292d269a8d8fcdc5325d",
+  "reviewed_commit": "da5e4363f81adcbf40534f71d8abcbf140abf153",
   "entries": [
     {
-      "number": 1512,
-      "source": "notes/2026-12-09-pure-holomorphic-values-from-the-actual-local-elliptic-unit-and-two-finite-sums-over-its-original-marks.md",
-      "source_blob": "62ea96a5db19691b0f8e85254fe5f0f052ae45a8",
-      "result": "results/R1512-pure-holomorphic-selmer-bounds-and-two-explicit-residues-over-the-original-648-marks.md",
-      "title": "纯全纯值的通常Selmer下界及原648旧标上的两个显式余数",
-      "summary": "在真实Honda参数与原椭圆单位上构造积分全纯系数行；完整范数关系使这些行在指定深度与原有限Kummer行同余，故出版basic-element方阵给通常Selmer下界。两次Cartier下降及原90等分多项式的zeta值，把首四个Honda读数化为同一648旧标上的有限和；其中前两项无条件为零，后二项任一非零即推出整个通常 Sha 主部为零。高阶非零不能代替这两项；它们在无穷研究素数上不同时为零仍待证明。"
+      "number": 1514,
+      "source": "notes/2026-12-09-the-vanishing-odd-angular-component-and-the-complete-ring-class-projections-of-the-original-marked-curve.md",
+      "source_blob": "2322aad78102b7f00f6a8f589e01a62a0b8a5429",
+      "result": "results/R1514-the-vanishing-odd-component-and-complete-native-ring-class-projections.md",
+      "title": "原奇层角分量全消与完整环类投影",
+      "summary": "奇准典范同源的Frobenius交换源靶CM标架，真实微分倍率把原完整奇层迹读成 n≡−1 mod(p+1) 角分量；由全部奇层确定其整函数恒零。两曲原μ3饱和标相同，故另一完整槽与秩零参考共享，并给保旧标混合返回的首角非零。全部optimal核的真实范数与理想Möbius反演给精确环类算子；原导子17的六个固定环类字符投影均在native偶盘消失。移动非零在这些完整投影中抵消，尚未回到原二次项。"
     },
     {
-      "number": 1513,
-      "source": "notes/2026-12-09-one-fixed-old-exponent-for-the-native-hamilton-residues-and-their-comparison-with-fixed-kummer-coordinates.md",
-      "source_blob": "0a1acfcc9876222affc58d86c80ce3ee925be9d3",
-      "result": "results/R1513-one-fixed-old-exponent-for-the-native-hamilton-residue-and-its-deep-kummer-comparison.md",
-      "title": "原Hamilton余数的单一固定旧指数与真实深射线Kummer比较",
-      "summary": "原全旧射线上真实Hamilton余数因原全局单位与物理对合而为144次幂。若成功研究素数只有有限个，一致小矩尾界及有限CRT给正密度辅助素数，其余数阶整除仅由固定旧模数决定的 m/gcd(m,144)，该指数不依赖未知例外集合。另在原深辅助射线上，以真局部惯性和赋值满秩子式证明固定代数数的Kummer指标可独立任取，而原Hamilton指标已被原范数关系强制深整除。固定指数关系的零密度或原余数阶的实际下界仍待证明。"
+      "number": 1515,
+      "source": "notes/2026-12-09-one-coates-liang-sujatha-critical-value-at-both-reduction-types-of-the-curve-with-coefficient-225.md",
+      "source_blob": "81a21f4c65cbd0e874f759da6645268939780da8",
+      "result": "results/R1515-one-rational-critical-value-for-both-reduction-types-and-the-full-inert-selmer-bound.md",
+      "title": "同一个有理临界值在两种约化下的通常Sha判据",
+      "summary": "在BKO原Z_p张量局部单位上，仅共轭真实Coleman系数而保留Hom槽的O线性，构造character为 bar(v)^p/v 的积分行。Cartier固定dlog使它模p等于原有限Kummer行；同一出版basic-element方阵给惯p处 v_p(c_p^+)≥2+dim Sha[p]。原648标点的固定导数数列T_p与此值严格等赋值，普通p则由CLS已出版定理控制：所有充分大p处v_p(T_p)≤3均足以通常有限，惯p更为主部零。Katz跨惯素数整除另给线性p规模上界，尚未给无穷p的常数三上界。"
     }
   ]
 }
