@@ -93,3 +93,5 @@
 2026-12-09 15:42:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 15:42:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1546。重新支付 Eisenstein–Kronecker integral cocycle 中的分歧因子：$\det M/\sqrt{|\mathrm{disc}F|}$ 在标记位的赋值恰为负半个共轭侧 discriminant 指数；$l=1$ 时 codifferent 的多项式幂消失。固定点的 $\pi$ 除点及 torsion 塔在共轭侧不分歧，全部大辅助 conductor Euler 和 smoothing 因子可显式选择，遂有 $v_\pi Z_{Y_{\pi,n}}\ge0$、$v_\pi Z_{V_{\pi,n}}\ge-n$，原 CM 周期不改精度。它们是实际下赋值界，尚未当作比值上界或通常 Sha 有限性。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 15:51:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1546补证：惰性除点域上未拆分的整 norm 张量。直接在 Serre tensor 好 abelian scheme 的完整整 Eisenstein–Kronecker class 上取 norm 多项式收缩，TSym 对 Sym 的配对准确为一，未反演扩张判别式或 $d!$。只用 $K$ 的两个整 Hodge idempotent，真实周期成本来自 exterior determinant；原惰性塔遂有 $v_p Z_{Y_n}\ge-d_{Y_n}/2$、$v_p Z_{V_n}\ge-d_{V_n}/2-2n$。仿射塔保留原5处惯性，可用实际 conductor 和 unit smoothing；线性塔的一个删 Euler 与另一个 smoothing 各精确损 $n$，全部因子已付。继续合并原临界值矩阵的上界以控制 Artin 商。完整源稿已逐字收录正式证明。
