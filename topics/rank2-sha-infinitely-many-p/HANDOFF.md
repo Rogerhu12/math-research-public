@@ -29,3 +29,9 @@
 真实 Y_n 上 old-prime 分母逐项控制为固定常数乘域度，使用未拆分整 norm 收缩、固定平滑与实际 Euler；函数方程和凸性给出复值界，再由二次代数性与乘积公式得到标记分子界。与上一条合成实际有理商的双边估计，仍保留随域度增长的余项。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 16:30:17 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1dbe6247c21bc36a46f1b1ad40c095e89b3ad343**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1543补证：任意深度单个反分圆 torsion resolvent 的统一界
+
+按 primitive projective line 的最短格向量计数并作 tame block 的平方和，得到所有深度 primitive wild 角色的真实线性临界值标记上界 log(C log(2p))/log p，趋于零且与深度无关。所控制的是原线性 CM 扭曲，未把它换成仿射 Kummer 分子。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
+
+实际同步：2026-12-09 16:30:20 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9f06c340cba66a7d21fd79f0cf31d4e20099007a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
