@@ -623,14 +623,14 @@
   ],
   "convex_physical_world.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_and_intermediate_torus_images_by_convex_combinations_of_real_material_points_while_pricing_the_whole_common_tensor.py",
-   "2c5d9267ca15a6bd59e8acdc4a89168db8e3f8a8"
+   "356aef71b1b4f72c7ac1a4002fbe4170c7d79a01"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Allow the actual initial torus surface to move inside its own hull and jointly check its spectrum and physical contact bank",
+ "subject": "Continue the convex initial surface after removing coincident material coordinates from the exchanged contact bank",
  "additional_previous": [
   [
    16179384245,
