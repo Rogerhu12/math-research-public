@@ -1,0 +1,156 @@
+{
+  "native": {
+    "run": "48210193741",
+    "trigger": "65b2e71510e6416c398284ecfae523c07f78e258",
+    "attempt": "1",
+    "source_blob": "c80cfa8340b1ab7205f844040307408a466478a7",
+    "config_sha256": "7e39d8e6ff7598e13ddab26eda106ddda19be9792ebc2686963196f2759f6bad",
+    "status": "completed",
+    "outer_wall_ns_including_import": 348720541673
+  },
+  "artifact": {
+    "id": 16239854547,
+    "bytes": 12345511,
+    "sha256": "0cb37b54fa9eeb753e8c054aadd082b0372f8c783cadfac28019d10ad23f7e2b"
+  },
+  "recovery": {
+    "actual_pair": {
+      "actual_joint_state_sha256": "833fc6219e818db9bca6ff9512b987851652f23c501fd148c3bd3b9871630d0b",
+      "world_member": "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+      "world_sha256": "99f97b5aae154287548ddf8d2b89b5a201ab29dc06fce2be60c5e5feb93fada5",
+      "comparison_member": "actual-complete-fixed-core-comparison-chart-and-metric.npz",
+      "comparison_sha256": "a9c5c55e63cd6fd5c9692b919c56b2e46e6257f42cd086be711d4d322be6cad0",
+      "actual_diameter_bound": 9.523962707314388,
+      "actual_normal_radius": 0.9523962707314388,
+      "the_world_and_complete_comparison_bundle_must_be_restored_together": true,
+      "recovered_the_already_accepted_state_without_a_new_direction": true
+    },
+    "accepted_step": 0.015625,
+    "previous_state_id": "b9ae0d52f7668b2486109229218965b198f5f4183c2981762a6f002cf655037a",
+    "complete_layers": 67,
+    "full_prices": {
+      "maximum_focal_ratio": 1.0668906257984256,
+      "minimum_support": 0.09280345143989847,
+      "maximum_centered_point_diameter": 9.479505229256787,
+      "minimum_gram_eigenvalue": 5.887575455475796,
+      "relative_eigenvalue_min": 0.791347864183824,
+      "relative_eigenvalue_max": 1.1936370610612557,
+      "complete_relative_Gram_error": 0.20865213581617603,
+      "complete_relative_log_error": 0.2340176301591326
+    },
+    "directed_inverse_lower": {
+      "dyadic_bits": 256,
+      "positive_certified_lower": true,
+      "no_upward_rounding": true,
+      "strict_absolute_loss_below_two_to_minus_bits": true,
+      "exact_product_numerator_bits": 14426,
+      "exact_product_denominator_bits": 14447
+    },
+    "no_physical_or_metric_parameter_changed_by_recovery": true
+  },
+  "result": {
+    "initial": {
+      "maximum_focal_ratio": 1.080831726472504,
+      "minimum_support": 0.09278865595851055,
+      "maximum_centered_point_diameter": 9.48133860916619,
+      "minimum_gram_eigenvalue": 5.869129986853335,
+      "relative_eigenvalue_min": 0.784843438771646,
+      "relative_eigenvalue_max": 1.1986768279072217,
+      "complete_relative_Gram_error": 0.21515656122835403,
+      "complete_relative_log_error": 0.2422710221459687,
+      "geometry_merit": 0.08083172647250403
+    },
+    "final": {
+      "maximum_focal_ratio": 1.0668906257984256,
+      "minimum_support": 0.09280345143989847,
+      "maximum_centered_point_diameter": 9.479505229256787,
+      "minimum_gram_eigenvalue": 5.887575455475796,
+      "relative_eigenvalue_min": 0.791347864183824,
+      "relative_eigenvalue_max": 1.1936370610612557,
+      "complete_relative_Gram_error": 0.20865213581617603,
+      "complete_relative_log_error": 0.2340176301591326
+    },
+    "final_geometry_merit": 0.06689062579842564,
+    "actual_accepted_joint_steps": 6,
+    "actual_new_world_steps": 6,
+    "actual_new_comparison_layers": 6,
+    "actual_new_global_metric_steps": 6,
+    "actual_new_diameter_steps": 6,
+    "actual_diameter_bound": 9.523962707314388,
+    "actual_normal_radius": 0.9523962707314388,
+    "minimum_allowed_diameter_bound": 8.9,
+    "radius_is_not_smaller_than_one_tenth_of_the_same_saved_D": true,
+    "total_world_steps": 34,
+    "total_complete_comparison_layers": 67,
+    "whole_material_bank": 404184,
+    "selected_last_proposal_points": 18000,
+    "independent_points": 982328,
+    "independent": {
+      "maximum_focal_ratio": 1.067898948824224,
+      "minimum_support": 0.09280496991637625,
+      "maximum_centered_point_diameter": 9.479499257863624,
+      "minimum_gram_eigenvalue": 5.887979184439016,
+      "relative_eigenvalue_min": 0.7913483898399986,
+      "relative_eigenvalue_max": 1.1936476043823139,
+      "complete_relative_Gram_error": 0.20865161016000144,
+      "complete_relative_log_error": 0.2340169659051126
+    },
+    "independent_geometry_merit": 0.06789894882422409,
+    "actual_pair": {
+      "actual_joint_state_sha256": "833fc6219e818db9bca6ff9512b987851652f23c501fd148c3bd3b9871630d0b",
+      "world_member": "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
+      "world_sha256": "99f97b5aae154287548ddf8d2b89b5a201ab29dc06fce2be60c5e5feb93fada5",
+      "comparison_member": "actual-complete-fixed-core-comparison-chart-and-metric.npz",
+      "comparison_sha256": "a9c5c55e63cd6fd5c9692b919c56b2e46e6257f42cd086be711d4d322be6cad0",
+      "actual_diameter_bound": 9.523962707314388,
+      "actual_normal_radius": 0.9523962707314388,
+      "the_world_and_complete_comparison_bundle_must_be_restored_together": true,
+      "recovered_the_already_accepted_state_without_a_new_direction": true
+    },
+    "actual_complete_positive_control_certificate": {
+      "control_matrices": 48,
+      "all_actual_dyadic_leading_minors_positive": true,
+      "uniform_eigenvalue_lower_numerator": "82063898007452631571802239169375183",
+      "uniform_eigenvalue_lower_denominator": "165162918810373542199425434946371584",
+      "uniform_eigenvalue_lower_decimal": 0.496866358372315,
+      "scalar_pole_control": true,
+      "last_five_controls_exact_identity": true
+    },
+    "full_historical_bank_preserved": true,
+    "actual_last_target_curvature_min": -0.9174869129214592,
+    "actual_last_target_curvature_max": 0.7481330539750803,
+    "directed_inverse_bound_numerator": "40139807288546716617791893145359442174036231077907519027991002231451791",
+    "directed_inverse_bound_denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "inverse_bound_rounding": {
+      "dyadic_bits": 256,
+      "positive_certified_lower": true,
+      "no_upward_rounding": true,
+      "strict_absolute_loss_below_two_to_minus_bits": true,
+      "exact_product_numerator_bits": 14426,
+      "exact_product_denominator_bits": 14447
+    },
+    "restored_failed_native_receipt": {
+      "run": "48197626254",
+      "trigger": "e64f5d4a520ecedea20b0966c538e032b3095ccc",
+      "attempt": "1",
+      "source_blob": "92a57bb957d6d27e3eca1a604a029565252f37ca",
+      "config_sha256": "c3f0013772c604cf60ea4acc7cb6458c9f36ffc8f24663088484e062ac622603",
+      "original_configuration_sha256": "b435a85fbe5090a70004cfe8c36308669d5bcccf78e6a1083ac4982cf19498fe",
+      "current_dependency_blobs": {
+        "scripts/fixed_core_comparison_maps.py": "562815901103a8d9f284dbc4ee1a0f00a7d5196b",
+        "scripts/actual_rejected_trial_feet.py": "420048e31464c9f48e3e67839c8bc145aaafce66",
+        "scripts/prior_physical_world.py": "e70807d741004ae407d5e47ebaf1ad16cc04930f",
+        "scripts/actual_joint_diameter_comparison.py": "663a91243f6788388f03180f69e01f1699bc0b41"
+      },
+      "status": "failed",
+      "outer_wall_ns_including_import": 3356730438287
+    },
+    "original_parent_status_remains_failed": true,
+    "original_sixth_unserialized_trial_reports_not_invented": true,
+    "accepted_sixth_state_recovered_exactly_without_a_new_proposal": true,
+    "final_independent_bank_is_new_and_was_not_repeated": true,
+    "no_continuous_full_Gram_or_closed_reach_certificate_claimed": true,
+    "no_completion_claimed": true,
+    "recovery_wall_seconds": 347.986426237
+  }
+}

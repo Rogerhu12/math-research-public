@@ -15,17 +15,17 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真联合末物与GC误差桥
+## A root：真实34物/67层与GC误差桥
 
-[此前根完整记录](notes/2026-12-09-handoff-before-complete-physical-coverage-and-the-true-GC-residual-bridge.md)保留全部源/工件/退役结论。Γ06a3eaff、构造g55053572/Q64+16与真肩core/end=.02/.45固定；旧19+2整管/双宏不迁新物。17物35拒试和94649漏足已补，23物b794、56层7123已付，不重解/提取。
+[此前完整H](notes/2026-12-09-handoff-before-the-recovered-thirty-fourth-world-and-position-consistent-core.md)保全部原源、工件和退役记录。Γ06a3eaff、构造g55053572/Q64+16及core/end=.02/.45固定；旧19+2闭管/双宏不迁新物；17物漏足恢复和23/28物均已付。
 
-[真28物/61层](notes/2026-12-09-five-true-joint-steps-return-the-twenty-eighth-world-and-sixty-one-comparison-layers.md)：**48192062250/J147922182082**，5共同步均1/64；**物12c81266＋比较c1fe72ea/art16235467964**须整对恢复，931832独立误.215157、焦1.080832。六全步g曲率先拒、半步物焦也拒。D/r **48197626254/J147941443626** 第六snapshot逆界整数串>4300位失败：34物已写、66层/五历史仍旧。art16239785694原样保留；[唯一实际恢复](notes/2026-12-09-recover-the-saved-sixth-joint-state-after-inverse-bound-serialization.md)以dir005逐位α＋双state哈希补67层/g，exact下舍dyadic逆界、原物不动；只补原独立677×1451+.683，不重方向；恢复native **48210193741**（65b2e715）已启动。
+[真实34物/67层](notes/2026-12-09-the-actual-thirty-fourth-world-and-sixty-seven-comparison-layers-are-recovered-without-a-new-direction.md)：原48197626254第六snapshot十进制逆界失败，物先写。恢复**48210193741/J147984134432**逐位唯一α1/64及旧/新双state哈希成功，无方向重跑；**物99f97b5a＋比较a9c5c55e/art16239854547**须整对恢复。D9.5239627073/r.9523962707，982328独立点Gram.208652、焦1.067899，未过门。原failure和缺失拒试明细不掩盖。
 
-[完整试探覆盖后继](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)：**48203104036/J147960169023，trigger a5b5a538**因父failure停在restore、科学步skipped；配置已改只等恢复48210193741；新科学触发待取，逆界下舍＋snapshot预备后清单末发；每试先全物理价再判Q/g、当前物理分区焦峰必入并保拒试各区坏足。原XYZ二差SOC T=1给全域方向二阶≤2T，非混合曲率证；48区、3000s/7方向、新701×1429+.371，原数据/方向不重跑。
+[完整试探覆盖](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)原48203104036科学skipped；唯一后继**48210656227/J147985711971**（f85ebc17）已恢复上对进科学步。先全物理价再Q/g门，48区焦峰/拒试坏足必入；原XYZ二差SOC T1给方向二阶≤2，非混合曲率证；3000s/7方向、新701×1429+.371。逆界exact下舍dyadic，整套snapshot备好后清单末发。
 
-[共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272，art16230161606/shared713ad11e**，4096矩形未决0，Gram<3.158060e−7、局部几何有余。其[真正残差下界](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)48197912919证>2.4440721172228e−10；精化低于此数须先改表示，旧1ppm上证仍真。
+[共享C²芯1ppm证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)48188239046/shared713ad11e：4096胞未决0、Gram<3.158060e−7；已证实际正残差>2.4440721172228e−10，精化须换表示。原三喷GC点残5124已付，不重跑。
 
-[真GC全六喷误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)已证固定x的r/s残差界、入口非扩张交换及skew框架传递，尚需全胞缺陷输入；[可达区间权](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)新增ρ/W比较和局部分母六喷传递，无权梯度罚。[新三喷/GC缺陷量](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md)原生**48205816035，trigger b70fca73**只读同shared/Γ，61440点已返：r/s317.227、GC残5124、frame6.06e−4、zz4.28e−4，非小误差桥；旧Gram证仍真。见[实际结果](notes/2026-12-09-the-frozen-one-ppm-core-needs-new-high-order-data-for-the-true-GC-bridge.md)。[新短芯实返](notes/2026-12-09-new-short-core-position-defects-improve-but-the-GC-residual-requires-consistent-angular-jets.md)48207665863/J147975559308，shared18dba171/art16237679104：8192材/80深度，3932160点zz缺陷8.1474e−6改善52倍，但GC残差225073更坏、入口uu投影3.3356e−6；保留直接六喷，接续δX/δXz/δXzz的Fourier×共享zquintic同源角导，不重任何PDE；[同源位置实现](notes/2026-12-09-one-position-primitive-defines-all-angular-jets-of-the-new-short-core.md)已触发。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
+[真GC全六喷桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)及[可达区间权](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)已证；须付实际全胞残差及局部正分母。新直接偏差短芯48207665863/shared18dba171/art16237679104的GC点残225073、入口uu投影3.3356e−6，非成功桥。[同源Fourier位置](notes/2026-12-09-one-position-primitive-defines-all-angular-jets-of-the-new-short-core.md)**48210940950/J147986680770**已实返：δX/δXz/δXzz同源角导，全模保留，3932160点GC254.757、zz1.6515e−6，坏点移末深过渡；不重PDE。新位置f386df30/art16241630162，下一继续实际缺陷与加权包络。闭管、全时固定g1ppm、冻结机器与真mesh仍欠。
 
 ## B global：完整变弯曲腰与全闭指标
 
