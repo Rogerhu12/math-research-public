@@ -459,3 +459,5 @@
 - [三步末物的严格Hodge与二十三个空间物控后的同物有向运动幅度](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 - [带质量的整盘边界能量与159实体](results/R940-the-screened-boundary-energy-prices-radial-metrics-under-all-interior-registrations-of-a-disk.md)，任内部配准必要门及变分双边界。
+
+- [Γ20原87母四步正材料图的独立补价](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)，独立157×258材网谱峰.1338603743，两个全域有向导数下界。

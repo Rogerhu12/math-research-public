@@ -420,3 +420,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 - 2026-12-09 21:32 UTC　[整Hodge与空间物控](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48404164339确认真能量比降>.003141833；48404066162的1/8增量验收，两个大步实超焦。786443b1、22f6f8df接其正材图、真实管与积分。
 
 - 2026-12-09 21:32 UTC：B在147→159真物接五种带质量的边界谱及XYZ物理导，登记变分门。此前共享workflow只换本支新物输入。接同159物正材料图与全域尖峰。
+
+C组恢复48381081595已存4个真材步，只执行遗缺的独立全盘及有向Bernstein导数，48410602143成功；原材料系数与87物几何分开记录。[结果](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。
