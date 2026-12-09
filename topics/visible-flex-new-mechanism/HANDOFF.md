@@ -33,7 +33,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 ## C exact jet extension
 
-Γ20第60静球已严证reach≥1.01、D<10.099882590。修订边喷后，真负K径规闭圈带已覆盖$-1/16\le s\le1/4$，其中$-1/32\le s\le1/8$全焦$1.01\|S\|<.923447$。第75物实装微带，完整材图Jac>.017446，细盘log峰.142557。此后54新世界列与材图、径靶联解，12步实收；独立151×252峰.144044，RMS .085106，有限焦.998296、点D10.092896。当前物的完整管及1ppm仍待证；新物上正核1/64实体宽带、Fermi射线、正环材图。[真带](./results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md)、[实体与原生回执](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。
+Γ20第60静球已严证reach≥1.01、D<10.099882590。修订边喷后，真负K径规闭圈带已覆盖$-1/16\le s\le1/4$，两侧1/64整带已严证半径1.01的全有序法球及法管单射。[整带法球](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。其中$-1/32\le s\le1/8$全焦$1.01\|S\|<.923447$。第75物实装微带，完整材图Jac>.017446，细盘log峰.142557。此后54新世界列与材图、径靶联解，12步实收；独立151×252峰.144044，RMS .085106，有限焦.998296、点D10.092896。当前物的完整管及1ppm仍待证；新物上正核1/64实体宽带、Fermi射线、正环材图。[真带](./results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md)、[实体与原生回执](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。
 
 
 ## D cap　Bour闭环的全局共同度量

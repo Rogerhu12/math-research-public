@@ -398,3 +398,5 @@
 - [Every finite threefold phase on the actual longer cap falls short of the material threshold](results/R940-every-finite-compensated-threefold-phase-on-the-longer-cap-misses-the-required-material-motion.md).
 
 - [Whole-time reach of the physically period-improved torus with its own sharp initial diameter](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#complete-normal-tube-for-the-world-with-the-rigorously-improved-period)
+
+- [Every ordered foot pair of the complete true signed 1/64 annulus is certified at radius 1.01](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md).

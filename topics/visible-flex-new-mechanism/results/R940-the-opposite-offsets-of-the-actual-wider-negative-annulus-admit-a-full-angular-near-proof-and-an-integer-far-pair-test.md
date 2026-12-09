@@ -20,3 +20,16 @@ Here the signed intervals enclose all averages on the segment from zero. The vec
 
 
 The initial full pair cover discharged 103,394 path nodes and 4,242,556 integer-distance nodes, leaving 24,816,280 undecided atomic pairs. Native 48381778127/J148581422784, artifact 16323249519 (427 B, SHA-256 dc1ff82f7cb4e24e00951551a3b385dd7885ba9cfe78491d533a7c33d3a4f466). For a stronger path estimate let $h=\operatorname{tr}S$. The maximal two signed offset rotations have sines $r\sqrt{h^2+4|K|}/(2\pm rh)$. For fixed $|K|$ each squared sine has only one interior stationary point in the regular range, a minimum. Use the upper $|K|$ and the two directed trace endpoints on each entire angular cell, separately for each offset. The two angular maxima over a path neighborhood plus $0.77$ times the largest material-line length bound the angle between the two offset tangents at any two feet of that path. The initial distance and 63-cell tests are retained.
+
+## Complete actual normal-ball certificate
+
+Native 48382781256/J148585033499, artifact 16324441590 SHA-256 d2199cd652e3b6c67c3cd381870a499e5dd1cedb423111a11ae99a6cbc0f7b1e, completed the full ordered-pair test at source 3b6ef9e4. The directed angular ranges cover 279 to 519 cells, according to the region on the real rim. Among 2,955 visited node pairs, 412 were concluded by the path derivative inner product and 1,066 by outward dyadic coordinate separation. There were **zero unresolved pairs**. The integer test is strict on these boxes since $40804\,(2^{26})^2/10000$ is nonintegral. For distinct near feet, nonzero tangent speed and the strict acute-angle bound also give strict separation. Thus for every two distinct material points $p,q$ in the entire true periodic annulus $-1/64\le s\le1/64$,
+$$
+ |(X(p)+rN(p))-(X(q)-rN(q))|>2r,\qquad r=1.01 .
+$$
+Reversing the order controls the other sign. In particular, coincident world positions at distinct material points are impossible. Every normal segment $X(p)+hN(p)$ with $|h|<r$ has $p$ as its unique nearest foot in this annulus. Indeed each ordinary rolling inequality gives
+$$
+ |X(q)-X(p)-hN(p)|^2
+ \ \ge\ h^2+(1-|h|/r)|X(q)-X(p)|^2 .
+$$
+This proves global injectivity of the straight normal tube on the specified annulus. The open-annulus edges carry additional ambient normal-cone directions if one studies the reach of the annulus as a closed subset. Agreement with the rest of the closed cap and transition still requires cross-foot estimates on the particular installed world.
