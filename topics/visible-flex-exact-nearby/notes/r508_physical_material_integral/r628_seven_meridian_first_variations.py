@@ -328,8 +328,7 @@ def join(root,out):
         if not np.array_equal(stored['cells'],PILOT):raise ValueError('four original rows')
         force=np.zeros((4,7,355));force[:,:,:25]=stored['low'];force[:,:,47:]=stored['high']
     for side,part,offset in [('south',4,0),('north',26,2)]:
-        obs=root/'pilot'/side
-        p=unique(obs,'joint-weak-meridian.npz');shas.append(digest(p))
+        p=unique(root/'pilot',side+'/joint-weak-meridian.npz');shas.append(digest(p))
         with np.load(p) as t, np.load(unique(root/'stencils',side+'-quintic-identities.npz')) as st:
             cells=np.asarray(PILOT[offset:offset+2]);at=np.array([i0[i] for i in cells]);seen[at]+=1
             if not np.array_equal(t['cells'],cells) or not np.array_equal(st['nodes'],nodes[cells[0]:cells[-1]+2]):raise ValueError('incorrect four pilot IDs')
