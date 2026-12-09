@@ -89,3 +89,9 @@ helper的原tile/span检查点同时提交E/g/极值与真正配对功，重入�
 唯一job read-H080-free50-548-total-gradient-field-and-material-cursors；原reader ed2ba867…不改，plan为parameters/read_H080_fixed_free50_after_the_548_total_gradient_continuation_4f20805d.json（1960 B/8bce500d…），job465 B/12243407…。与原1516 B模板543592a9…相比，严格仅expected_execution和archive改为官方实际值。CLI沿原530 job保持--plan、--plan-sha256、--out、--grid-dir，恢复项与原548 physical plan2709 B/f21e65ad…不变。原STOP、原始接受历史和材料游标以此次实际JSON为准，不由workflow failure推断。
 
 565同合同H6实际run48325872868/job148380780371已进入恢复；本批纯读不取消H6、561 H4、557两工况、550两邻点或563同点观察。各完整来源见[566记录](notes/batch566_read_original_H080_free50_archive_4f20805d.json)。
+
+## 567：原265°/275°新坐标归档的纯读
+
+两个job为read-H080-soft-free265-after-the-550-physical-coordinate-continuation及对应free275，均调用原scripts/read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py（19888 B/0e1350b2…）。参数为parameters/read_H080_soft_free265_physical_coordinate_field_after_550_4f20805d.json（1315 B/5d608566…）及free275同名参数（1315 B/41fe43a2…）。完整CLI见同stem _job.json。与原756 B模板逐字段核，只有运行号、官方档、step和case被填写，原physical plan/job保持。
+
+真实STOP、original_scale_support及current指针固定在8b7d91fd…的原550输出。这里只读原档，不重建自然H0、不做新材料积分或平衡；原2e−5和相邻2%不变。[567记录](notes/batch567_read_actual_H080_two_neighbour_archives_4f20805d.json)给出每件完整bytes/SHA256/blob及真实输入。566 free50、563高阶源、565 H6和其余物理任务继续。

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free265-after-the-550-physical-coordinate-continuation",
+  "script": "read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free265_physical_coordinate_field_after_550_4f20805d.json",
+    "--plan-sha256",
+    "5d6085662d02f16c906c7f84cc3dcb52575d3a369af048978d145d8813a855bc",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

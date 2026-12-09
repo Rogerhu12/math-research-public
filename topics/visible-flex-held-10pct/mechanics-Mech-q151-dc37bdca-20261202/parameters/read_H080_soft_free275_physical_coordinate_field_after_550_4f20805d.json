@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+    "0e1350b26f25c08f5b9f4267d57ade9a738282ccc459cd4ff3c4d3ff217a6673"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d.json",
+    "82748f31764383b7ffd57e34152233c96fa0601bd0592eeec5d5b303046f912d"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d_job.json",
+    "e9f524ac80b06650c92f36f375029d14a5769f1c85ef7d2876dbb02e7b8ce22d"
+  ],
+  "expected_execution": [
+    48277348273,
+    148210554321,
+    "8ff0861c85173299e943c0105905c97ff1c9ec9b"
+  ],
+  "archive": {
+    "run_id": 48277348273,
+    "job_id": 148210554321,
+    "source_commit": "8ff0861c85173299e943c0105905c97ff1c9ec9b",
+    "archive_id": 16296538849,
+    "archive_name": "q151-extension-48277348273-1-H080-soft-free275-continue-the-retained-field-in-explicit-physical-coordinates",
+    "archive_bytes": 230814550,
+    "archive_sha256": "574703686927bbe9e806d67f2c8fcfa16377ee0d8dc166c32eb0cd2072f90a4c"
+  },
+  "solver_step": "failure",
+  "reader_case": "read-H080-soft-free275-after-the-550-physical-coordinate-continuation"
+}

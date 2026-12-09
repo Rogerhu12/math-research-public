@@ -1,19 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 566,
+  "batch": 567,
   "jobs": [
     {
-      "name": "read-H080-free50-548-total-gradient-field-and-material-cursors",
-      "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "name": "read-H080-soft-free265-after-the-550-physical-coordinate-continuation",
+      "script": "read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_fixed_free50_after_the_548_total_gradient_continuation_4f20805d.json",
+        "{task}/parameters/read_H080_soft_free265_physical_coordinate_field_after_550_4f20805d.json",
         "--plan-sha256",
-        "8bce500d5046d1534fa1a6da6f55b68f9929be5523a44dd5715e3e378fabf44d",
-        "--out",
-        "{out}",
+        "5d6085662d02f16c906c7f84cc3dcb52575d3a369af048978d145d8813a855bc",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free275-after-the-550-physical-coordinate-continuation",
+      "script": "read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_physical_coordinate_field_after_550_4f20805d.json",
+        "--plan-sha256",
+        "41fe43a24453f0fa0a686acb3ac2f0da73c09ad0bd9ec2158492f261352563b1",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]
