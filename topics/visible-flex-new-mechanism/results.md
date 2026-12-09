@@ -226,3 +226,5 @@
 - [变注册后两号真材料宏动均严格超过.32417D0](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md)，31个有向真足、两组各18个正权。另[9物控修谐模](results/R940-nine_joint_world_controls_at_the_balanced_parallel_improve_the_marked_periods_but_violate_the_independent_signed_cut_constraints.md)，1271步后独立焦/球仍超限。
 
 - [Regular polar double shooting on a physically constrained high-excess lid](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md): 48312120665, independent two-line residuals below 1e-11, actual h2.50899045 and sampled κ2.40001; positive-cut target only, no flat tail or nonlinear family.
+
+- [An implicit physical bend equalizes every cap meridian and exposes its remaining shear](results/R940-a-physical-cap-can-equalize-every-meridian-length-by-one-periodic-implicit-bend-and-retains-a-measurable-shear.md).
