@@ -32,6 +32,9 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_restore_the_true_full_flat_cap_and_reduce_its_outer_focal_defect_with_whole_metric_and_reach_guards.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_complete_flat_cap_world_with_local_periodic_physical_splines_and_the_analytic_full_tensor_derivative.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_developable_polar_component_and_the_outer_elliptic_annulus_at_one_fixed_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_fourth_fixed_radial_metric_forward_from_its_actual_saved_elliptic_shoulder_over_the_full_angular_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_search_complete_realized_references_with_a_delayed_curvature_return_and_the_actual_periodic_elliptic_initial_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_point_diameter_and_isotropic_offset_support_of_the_complete_elliptic_target_reference_sphere.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -74,14 +77,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48271604551
-          name: new-all-angular-compatible-reference-for-the-developable-polar-disk
+          run-id: 48275479176
+          name: realized-new-elliptic-reference-and-its-actual-developed-shoulder
           path: angular-reference
       - name: Release the real polar boundary height and each exact developable ear
         run: |
           python -m pip install --only-binary=:all: numpy scipy
           export OPENBLAS_NUM_THREADS=1
-          python -u 'topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_developable_polar_component_and_the_outer_elliptic_annulus_at_one_fixed_metric.py' 'topics/visible-flex-new-mechanism/computations/release-the-whole-developable-polar-component-on-the-sparse-elliptic-world-20261209/request.json' shoulder/elliptic-common-shoulder-one-position.npz parent131/actual-moving-polar-height-world-at-the-fixed-realized-radial-metric.npz actual83/frozen-radial-target-with-a-whole-rotating-reference-cap.npz parent185/actual-canonical-world-perturbation-and-second-material-chart.npz parent249/remaining-annulus-physical-controls-and-third-material-chart.npz sparse-parent/local-world-on-the-complete-sewn-cap-and-real-comparison.npz angular-reference/all-angular-compatible-radial-reference-with-the-same-complete-flat-component.npz moving-polar
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_developable_polar_component_and_the_outer_elliptic_annulus_at_one_fixed_metric.py' 'topics/visible-flex-new-mechanism/computations/release-the-whole-developable-polar-component-on-the-sparse-elliptic-world-20261209/request.json' shoulder/elliptic-common-shoulder-one-position.npz parent131/actual-moving-polar-height-world-at-the-fixed-realized-radial-metric.npz actual83/frozen-radial-target-with-a-whole-rotating-reference-cap.npz parent185/actual-canonical-world-perturbation-and-second-material-chart.npz parent249/remaining-annulus-physical-controls-and-third-material-chart.npz sparse-parent/local-world-on-the-complete-sewn-cap-and-real-comparison.npz angular-reference/complete-new-reference-selected-with-its-true-periodic-entrance.npz moving-polar
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -4,10 +4,13 @@ import sys
 from pathlib import Path
 
 import numpy as np
+from scipy import sparse
+from scipy.interpolate import BSpline
+from r940_search_complete_realized_references_with_a_delayed_curvature_return_and_the_actual_periodic_elliptic_initial_frame import family, prove, exact_perimeter, certify_geometry
 from scipy.optimize import linprog
 
 from r940_continue_the_complete_flat_cap_world_with_local_periodic_physical_splines_and_the_analytic_full_tensor_derivative import (
-    Actual, make_grid, material_columns, first_jet_rows, measurements, monotone, samples
+    Actual, make_grid, material_basis, material_columns, first_jet_rows, measurements, monotone, samples
 )
 from r940_sew_a_complete_developable_polar_disk_to_the_actual_185_step_sphere_using_only_jets_from_one_side import J, jvars, step, pack
 
@@ -85,7 +88,15 @@ def main():
     # All six dependent terminal controls are specified by the exact affine polar disk.
     for i in range(len(nc)-6,len(nc)):
         nc[i]=.30+nt.L*(1.-np.mean(nt.kt[i+1:i+6]))
-    A.c=nc
+    A.c=nc.copy()
+    family_rows=family(target)
+    admissible=np.vstack(family_rows['rows'])
+    certificate_rhs=np.concatenate(family_rows['rhs'])
+    negative=family_rows['right']<=.025+1e-10
+    admissible=np.vstack((admissible,-family_rows['H'][negative]))
+    certificate_rhs=np.r_[certificate_rhs,np.zeros(negative.sum())]
+    variable=np.arange(3,len(nc)-6)
+    controls=A.c.copy()
     kc=prev['comparison_knots'];p=prev['comparison'].copy()
     def bank(nr,nu,off):
         local=make_grid(physical,old,nr,nu,off,prev['new_knots'],int(prev['angular_count']))
@@ -102,21 +113,22 @@ def main():
     free=np.flatnonzero(np.tile(np.repeat(kc[np.arange(3,len(kc)-7)+4]<=SEAM,m),2))
     shape=ZERO.copy();z=np.zeros(len(G.columns))
     keep=[set() for _ in range(6)];trust=1.;accepted=0
-    def price(aa,bb,cc):
+    def price(aa,bb,cc,profile):
         field=G.world(aa,bb)
-        return field,measurements(field,G.s,G.u,A.C,A.c,kc,cc,A.A)
-    w,v=price(shape,z,p);start=v.max(0)
+        return field,measurements(field,G.s,G.u,A.C,profile,kc,cc,A.A)
+    w,v=price(shape,z,p,controls);start=v.max(0)
     limit=np.r_[np.maximum(.991,start[2:4]+.0004),max(.999,start[4]+.00001),-.025]
     if max(limit[:2])>=1. or limit[2]>=1. or start[5]>=limit[3]:
         raise ValueError('actual parent outside the physical working tube guards '+str(start))
     def save(alpha):
         peaks=[v[i:j].max(0).tolist() for i,j in zip(G.cuts,G.cuts[1:])]
         print('ACTUAL_MOVING_DEVELOPABLE_CAP',accepted,alpha,peaks,shape.tolist(),float(z[0]),polar_bound(shape),flush=True)
-        np.savez_compressed(out/'actual-developable-cap-and-wide-annulus-increments.npz',profile=shape,wide_world=z,comparison=p,comparison_knots=kc)
+        np.savez_compressed(out/'actual-developable-cap-and-wide-annulus-increments.npz',profile=shape,wide_world=z,comparison=p,comparison_knots=kc,radius_controls=controls)
     save(0.)
     for it in range(cfg['iterations']):
         ids=samples(v,G,keep);sel=np.unique(np.concatenate(ids));rem=[np.searchsorted(sel,a) for a in ids]
         ss,uu=G.s[sel],G.u[sel];sub=Released(ss,uu,G.base[sel],A)
+        A.c=controls
         ker,lam,V,aux=first_jet_rows(w[sel],ss,uu,A,kc,p)
         mj=material_columns(ss,uu,kc,p,V,lam,aux,free)
         def jac_column(field):
@@ -127,25 +139,66 @@ def main():
         for ax,col in sub.columns:
             columns.append(np.concatenate([np.sum(ker[idx,j,ax]*col[idx],axis=1) for j,idx in enumerate(rem)]))
         dm=np.concatenate([mj[idx,j] if j<2 else np.zeros((len(idx),len(free))) for j,idx in enumerate(rem)])
-        jj=np.column_stack(columns+[dm]);ng=len(ids[0])+len(ids[1]);orig=np.concatenate([v[a,j] for j,a in enumerate(ids)])
+        theta,theta_s,theta_u,rv,rs,ru=material_basis(ss,uu,kc,p)
+        basis=BSpline.design_matrix(np.clip(ss+rv/A.t.L,0.,1.),A.t.kt,5).toarray()[:,variable]
+        dc=[]
+        for j,idx in enumerate(rem):
+            if j>=2:
+                dc.append(np.zeros((len(idx),len(variable))));continue
+            ei=1-j
+            angular=np.sum(aux[3][idx]*V[idx,:,ei],axis=1)
+            scale=(2*j-1)*2*lam[idx,ei]*aux[0][idx]*angular**2
+            dc.append(scale[:,None]*basis[idx])
+        dc=np.vstack(dc)
+        if it==0:
+            perturb=np.zeros_like(controls);perturb[variable]=np.sin(variable+.17)
+            hh=1e-6
+            plus=measurements(w[sel],ss,uu,A.C,controls+hh*perturb,kc,p,A.A)
+            minus=measurements(w[sel],ss,uu,A.C,controls-hh*perturb,kc,p,A.A)
+            difference=(plus-minus)/(2*hh)
+            numerical=np.concatenate([difference[idx,j] for j,idx in enumerate(rem)])
+            derivative_error=np.max(abs(dc@perturb[variable]-numerical))
+            print('RADIAL_FULL_GRAM_DIFFERENTIAL',float(derivative_error),flush=True)
+            if derivative_error>4e-6:
+                raise ArithmeticError('complete radius differential failed at actual selected feet')
+        jj=np.column_stack(columns+[dm,dc]);ng=len(ids[0])+len(ids[1]);orig=np.concatenate([v[a,j] for j,a in enumerate(ids)])
         jac=np.c_[jj,np.r_[-np.ones(ng),np.zeros(len(orig)-ng)]]
         rhs=-orig+np.r_[np.zeros(ng),*[np.full(len(ids[j+2]),l) for j,l in enumerate(limit)]]
-        bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(len(z)-1,.019),np.where(free<len(p)//2,.016,.005)]
+        geom_columns=jj.shape[1]-len(variable)
+        radial_rows=sparse.hstack((sparse.csr_matrix((len(admissible),geom_columns)),
+                                   sparse.csr_matrix(admissible[:,variable]),
+                                   sparse.csr_matrix((len(admissible),1))))
+        jac=sparse.vstack((sparse.csr_matrix(jac),radial_rows),format='csr')
+        rhs=np.r_[rhs,certificate_rhs-admissible@controls+5e-12]
+        bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(len(z)-1,.019),np.where(free<len(p)//2,.016,.005),np.full(len(variable),.025)]
         fit=linprog(np.r_[np.zeros(len(bound)),1.],A_ub=jac,b_ub=rhs,bounds=[(-d,d) for d in bound]+[(0,None)],method='highs')
         if not fit.success:
             print('POLAR_AND_WIDE_PROPOSAL',fit.message,flush=True);break
-        d=fit.x[:-1];dp=np.zeros_like(p);dp[free]=d[4+len(z):];oldpeak=v[:,:2].max()
+        d=fit.x[:-1];dp=np.zeros_like(p);dp[free]=d[4+len(z):4+len(z)+len(free)];dcontrols=np.zeros_like(controls);dcontrols[variable]=d[-len(variable):];oldpeak=v[:,:2].max()
         ok=False
         for a in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
             sh=shape+a*d[:4];zz=z+a*d[4:4+len(z)];pp=p+a*dp
             if polar_bound(sh)>.978 or min(monotone(kc,pp,A.C.vs))<.12:continue
-            nw,nv=price(sh,zz,pp);hi=nv.max(0)
+            cc=controls+a*dcontrols
+            if np.max(admissible@cc-certificate_rhs)>2e-8:continue
+            nw,nv=price(sh,zz,pp,cc);hi=nv.max(0)
             if max(hi[:2])<oldpeak-7e-8 and np.all(hi[2:]<=limit+2e-12):
-                shape,z,p,w,v=sh,zz,pp,nw,nv;accepted+=1;save(a);trust=min(1.,trust*1.15);ok=True;break
+                shape,z,p,w,v,controls=sh,zz,pp,nw,nv,cc;accepted+=1;save(a);trust=min(1.,trust*1.15);ok=True;break
             for j in range(6):keep[j].update(map(int,np.argpartition(nv[:,j],-10)[-10:]))
         if not ok:
             trust*=.5
             if trust<.003:break
+    A.c=controls
+    output_target=dict(target);output_target['radius_controls']=controls.copy()
+    newfile=out/'actual-radial-reference-after-joint-world-and-material-updates.npz'
+    np.savez_compressed(newfile,**output_target)
+    if np.any(controls[variable]!=nc[variable]):
+        report=prove(output_target,exact_perimeter())
+        print('SELECTED_COMPLETE_REFERENCE',json.dumps(report),flush=True)
+        sys.argv=[sys.argv[0],str(newfile),str(out/'whole-selected-reference-geometry.json')]
+        certify_geometry()
+    else:
+        print('UNCHANGED_REFERENCE', 'initial directed radius and closed geometry certificate applies',flush=True)
     del G,w,v
     independent=bank(239,231,.271)
     v=measurements(independent.world(shape,z),independent.s,independent.u,A.C,A.c,kc,p,A.A)
