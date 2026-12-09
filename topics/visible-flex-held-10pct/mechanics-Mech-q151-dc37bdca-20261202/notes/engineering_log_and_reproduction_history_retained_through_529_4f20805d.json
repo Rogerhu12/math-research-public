@@ -1,0 +1,25 @@
+{
+  "schema": "q151-fixed-engineering-prose-history-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "fixed_commit": "c0d2500143c827cc55c6c2d7daed33d8d89a01aa",
+  "files": [
+    {
+      "k": "log",
+      "bytes": 82019,
+      "sha256": "eda5f83864a30535536f78063c054a06f0c477010ef34c72941372c2282e6fc9",
+      "blob": "254fcaf01f50ae4c211fb170286924d6a6d38a18",
+      "commit": "c0d2500143c827cc55c6c2d7daed33d8d89a01aa",
+      "path": "RUN_LOG.md"
+    },
+    {
+      "k": "reproduce",
+      "bytes": 71258,
+      "sha256": "b73ecc3d84df41fba4b940d39a61a0d8dcafe5fe4a850b4450a5fcac538b82f3",
+      "blob": "22340c1c7d10a3c3c8843f4ba093628c854d0f26",
+      "commit": "c0d2500143c827cc55c6c2d7daed33d8d89a01aa",
+      "path": "REPRODUCE.md"
+    }
+  ],
+  "purpose": "Retain complete chronological log and reproduction instructions at an immutable Git commit while keeping current entry pages small. Scientific source programs, parameters, accepted numeric results and original acceptance criteria are unchanged.",
+  "no_new_numeric_calculation": true
+}

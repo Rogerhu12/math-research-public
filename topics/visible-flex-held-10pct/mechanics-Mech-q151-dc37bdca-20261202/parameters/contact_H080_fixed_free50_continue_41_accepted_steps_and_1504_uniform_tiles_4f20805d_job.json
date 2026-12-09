@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-continue-41-accepted-steps-and-1504-uniform-tiles",
+  "script": "contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_continue_41_accepted_steps_and_1504_uniform_tiles_4f20805d.json",
+    "--plan-sha256",
+    "d764f156929bc68cc485d010c33aa777435347e1eb77937c1b0c50e202bdf034",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

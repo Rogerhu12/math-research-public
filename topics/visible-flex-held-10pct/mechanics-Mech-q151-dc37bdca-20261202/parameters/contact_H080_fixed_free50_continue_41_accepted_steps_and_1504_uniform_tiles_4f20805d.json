@@ -1,0 +1,55 @@
+{
+  "schema": "q151-H080-free50-recent-total-gradient-physical-epoch-v1",
+  "entry": [
+    "scripts/contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+    "f0bf2436645a28c2764ee8f0b15d241fdcd7f4a48e90bab48b0983e3d618418c"
+  ],
+  "inner_worker": [
+    "scripts/contact_H080_fixed_free50_restart_the_scaled_total_gradient_search_at_accepted_step_17_4f20805d.py",
+    "4158c88fd465d6c77c02266737caf363ea918d09cb9d5cba5b0800c3d958c6fb"
+  ],
+  "proposal_helper": [
+    "scripts/propose_H080_fixed_free50_from_recent_positive_total_gradient_pairs_4f20805d.py",
+    "9261e062b93a0111a7056c0b0bba46b45a457f9335033b28716d0e1a4ff91da9"
+  ],
+  "policy": [
+    "parameters/contact_H080_fixed_free50_recent_positive_total_gradient_policy_4f20805d.json",
+    "47a8986aa19a3ac5f81b1e20d31914af5dfc82f7bfeb7fba54b36f2fda72c395"
+  ],
+  "native_registration": [
+    "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+    "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+    "native_cycle"
+  ],
+  "native_grid_relative": "original_frame/original_grid/prior_grid/retained_frame/native/15722124435.zip",
+  "inner_request": [
+    "parameters/contact_H080_fixed_free50_continue_30_accepted_steps_and_308_material_tiles_4f20805d.json",
+    "75fec5a3c1a1688fdca8e3bae026af1578cec1bf144b806955b7c28ca8f3ea28"
+  ],
+  "root_received": [
+    "results/runs/48172032814/extension-1-read-H080-fixed-free50-after-the-491-preserved-scaled-gradient-search/output/current_H080_free50_scaled_gradient_field_and_retained_441_search.json",
+    "84c825fdd56871a438d9dd72d34bb5a31a2c18255aa057b9e29f39dc4f364699"
+  ],
+  "received": [
+    "results/runs/48223076918/extension-1-read-H080-fixed-free50-after-the-510-recent-total-gradient-continuation/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+    "24784a57fc2fc57ba1afbd1697f09a7845b60f770f0b2635084a1b4be67a2290"
+  ],
+  "archive": {
+    "run_id": 48180510588,
+    "job_id": 147881974417,
+    "source_commit": "dda9c533c66134377701a5b26f9508019682d2a1",
+    "archive_id": 16244414810,
+    "archive_name": "q151-extension-48180510588-1-H080-fixed-free50-continue-the-491-field-with-recent-total-gradient-directions",
+    "archive_bytes": 12983023,
+    "archive_sha256": "415295cb30c999fbde452dbc3e86bb9ae622ddf455a04b9efea02250407ba40e"
+  },
+  "expected_parent_execution": [
+    48180510588,
+    147881974417,
+    "dda9c533c66134377701a5b26f9508019682d2a1"
+  ],
+  "previous_outer_request": [
+    "parameters/contact_H080_fixed_free50_continue_the_491_field_with_recent_total_gradient_directions_4f20805d.json",
+    "4b45a262ef823eb05b3acf0d95ada219486cf901fed6fc8eeb84ad6e037c8a61"
+  ]
+}
