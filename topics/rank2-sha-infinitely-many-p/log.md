@@ -371,3 +371,7 @@
 2026-12-09 10:09:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 10:09:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1515。在BKO原Z_p张量局部单位上，仅共轭真实Coleman系数而保留Hom槽的O线性，构造character为 bar(v)^p/v 的积分行。Cartier固定dlog使它模p等于原有限Kummer行；同一出版basic-element方阵给惯p处 v_p(c_p^+)≥2+dim Sha[p]。原648标点的固定导数数列T_p与此值严格等赋值，普通p则由CLS已出版定理控制：所有充分大p处v_p(T_p)≤3均足以通常有限，惯p更为主部零。Katz跨惯素数整除另给线性p规模上界，尚未给无穷p的常数三上界。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 10:17:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1516。仅用正式GitHub Actions run 48277818655在原模型的真正648旧标上作精确有限环计算。两条无极加法链恢复完整zeta值，原非中心与全纯系数分别由截断级数和Weierstrass微分多项式相互核合，保留除89所需额外精度；输出精度3、4均给两值赋值2。由R1507在a=j=1的完整通常Selmer下界，得 Sha(E225/Q)[89^∞]=0。先前本地探索不作证据；脚本、参数、run及输出hash保留，未存可重算输出。此为一个研究素数，主目标仍未完成。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 10:17:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

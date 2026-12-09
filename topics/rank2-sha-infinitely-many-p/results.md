@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1516（原曲线E225的整个通常89主部为零）**。仅用正式GitHub Actions run 48277818655在原模型的真正648旧标上作精确有限环计算。两条无极加法链恢复完整zeta值，原非中心与全纯系数分别由截断级数和Weierstrass微分多项式相互核合，保留除89所需额外精度；输出精度3、4均给两值赋值2。由R1507在a=j=1的完整通常Selmer下界，得 Sha(E225/Q)[89^∞]=0。先前本地探索不作证据；脚本、参数、run及输出hash保留，未存可重算输出。此为一个研究素数，主目标仍未完成。[完整证明](results/R1516-the-usual-89-primary-group-of-the-curve-with-coefficient-225-is-zero.md)。
+
 - **R1515（同一个有理临界值在两种约化下的通常Sha判据）**。在BKO原Z_p张量局部单位上，仅共轭真实Coleman系数而保留Hom槽的O线性，构造character为 bar(v)^p/v 的积分行。Cartier固定dlog使它模p等于原有限Kummer行；同一出版basic-element方阵给惯p处 v_p(c_p^+)≥2+dim Sha[p]。原648标点的固定导数数列T_p与此值严格等赋值，普通p则由CLS已出版定理控制：所有充分大p处v_p(T_p)≤3均足以通常有限，惯p更为主部零。Katz跨惯素数整除另给线性p规模上界，尚未给无穷p的常数三上界。[完整证明](results/R1515-one-rational-critical-value-for-both-reduction-types-and-the-full-inert-selmer-bound.md)。
 
 - **R1514（原奇层角分量全消与完整环类投影）**。奇准典范同源的Frobenius交换源靶CM标架，真实微分倍率把原完整奇层迹读成 n≡−1 mod(p+1) 角分量；由全部奇层确定其整函数恒零。两曲原μ3饱和标相同，故另一完整槽与秩零参考共享，并给保旧标混合返回的首角非零。全部optimal核的真实范数与理想Möbius反演给精确环类算子；原导子17的六个固定环类字符投影均在native偶盘消失。移动非零在这些完整投影中抵消，尚未回到原二次项。[完整证明](results/R1514-the-vanishing-odd-component-and-complete-native-ring-class-projections.md)。
