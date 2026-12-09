@@ -1,0 +1,77 @@
+name: Measure the source complement and two complete test budgets on their original cells
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r628-local-residual-rankings.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull and verify the original problem statements and archive identities
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_local_residual_rankings.py
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16256655921" --jq .digest)" = sha256:f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16225684784" --jq .digest)" = sha256:07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48244898832
+          name: all-material-real-jets-48244898832
+          path: ${{ runner.temp }}/inputs/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/inputs/geometry
+      - name: Verify the two new input identities
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16261951320" --jq .digest)" = sha256:137c214cbeab52eff75df40fbbe26fa29a568fd94d1a1bae669a32d45ac9f74c
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16160758041" --jq .digest)" = sha256:26f9ca92f09e112d25f402ee8ec4c6f3a032e52adf522fa0aec22caac8f329ba
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48257708052
+          name: true-two-wave-null-lagrangian-48257708052
+          path: ${{ runner.temp }}/inputs/part-0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48046589602
+          name: signed-physical-complement-low-48046589602
+          path: ${{ runner.temp }}/inputs/part-1
+      - name: Rank original cells by their positive costs
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_local_residual_rankings.py "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/rankings"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: local-two-wave-and-source-rankings-${{ github.run_id }}
+          path: ${{ runner.temp }}/rankings/
+          if-no-files-found: error
+          retention-days: 7
