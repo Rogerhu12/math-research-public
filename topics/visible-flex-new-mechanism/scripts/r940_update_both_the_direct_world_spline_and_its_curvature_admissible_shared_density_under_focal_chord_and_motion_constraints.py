@@ -173,7 +173,7 @@ def main():
     # actual sites and partners. The sparse derivative includes area terms.
     small=Table(f,[1.],(25,31),.385,extra[:11]);g=small.price(C,u,True);rng=np.random.default_rng(73)
     d=rng.normal(size=len(x))*.001;d[:3*f.n]=0;hh=2**-18
-    def branch(a):return small.price((x[:n]+a*d[:n]).reshape(C.shape),x[n:]+a*d[n:],True,forced=g[-1])[4]
+    def branch(a):return small.price((x[:n]+a*d[:n]).reshape(C.shape),x[n:]+a*d[n:],True,forced=g[5])[4]
     fd=np.max(np.abs((branch(hh)-branch(-hh))/(2*hh)+g[3][:,:-1]@d))
     if fd>4e-5:raise ArithmeticError(('complete spectrum/focal/chord/motion differential',fd))
     for i in range(10):
