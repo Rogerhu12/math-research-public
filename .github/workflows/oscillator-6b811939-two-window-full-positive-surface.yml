@@ -1,0 +1,58 @@
+name: Develop the positive cap above the complete two-window negative band
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-two-window-full-positive-surface.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    strategy:
+      fail-fast: false
+      matrix:
+        word: [0, 1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read actual current project and both subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          base=399122ec09e684825d76d850988b2650ded6e9c2
+          old=10b9cbfe8c56c2c4825030966ad510e10c6c83cc
+          for sha in "$base" "$old"; do git -C rules fetch --depth=1 --filter=blob:none origin "$sha"; done
+          for rev in "$base" "$old" HEAD; do
+            git -C rules rev-parse "$rev"
+            for line in 'README.md b9484a599d60e395cafa7258690df32bca330fc2' 'topics/visible-flex-larger-amplitude/README.md ae89a2f979b9505f32f3c8fe44a30b97d63e249e' 'topics/visible-flexible-closed-surface/README.md 0fcd0958b4c11d310601a8add083087d6c038b90'; do
+              read -r file expected <<< "$line"
+              actual=$(git -C rules rev-parse "$rev:$file")
+              echo "$rev $file $actual"
+              if [ "$actual" != "$expected" ]; then git -C rules diff "$base" "$rev" -- "$file"; exit 9; fi
+            done
+          done
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Run signed shoulders and all full positive caps
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORD: ${{ matrix.word }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, urllib.request
+          oid='8078b214a4dfa21a22acfb69d861776c549bfcd9'
+          req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'whole-positive-receiver'})
+          with urllib.request.urlopen(req,timeout=90) as res: body=base64.b64decode(json.load(res)['content'])
+          assert len(body)==42984 and hashlib.sha1(b'blob '+str(len(body)).encode()+b'\0'+body).hexdigest()==oid
+          p=pathlib.Path('disk'); p.mkdir()
+          for name,data in json.loads(body)['files'].items():
+              assert pathlib.PurePath(name).name==name
+              if name.endswith('.js'): ((pathlib.Path('.') if name=='r389_receiver_core.js' else p)/name).write_text(data)
+          b=subprocess.check_output(['node','disk/two_true_disk_inputs.js',os.environ['WORD'],'2048','3072'])
+          obj=json.loads(b); assert obj['hard']['Q']==2048 and len(obj['ans'])==6
+          print(b.decode().strip()); print('Full cold stdout',len(b),hashlib.sha256(b).hexdigest())
+          PY
