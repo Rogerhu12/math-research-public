@@ -70,3 +70,5 @@
 - [完整241相的新物理更新](results/R940-the-expanded-241-time-torus-accepts-a-world-and-metric-update-and-retains-a-two-phase-fourteen-percent-obstruction.md)：误差峰 .15779025，初径/同末双宏有向过，细焦比1.002146。另有[保两个真标的解析谐坐标修正与严格扁平代价](results/R940-a-single-positive-rank-one-map-matches-both-marked-points-of-two-harmonic-torus-charts-and-admits-a-sharp-flat-distortion-bound.md)，实际正材剪作业48244742795。
 
 - [R940 整个真实Cauchy硬区直径<8.862209](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)：同一Γ、固定高、两侧真肩至z9/20；16384真实连续角胞与解析框架预算，严格低于8.9，不含自由外帽。
+
+- [椭圆腰的两个标记极距](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)严格分离，同一凸母及其真短负肩追加任意软区重标仍须相对谱误>.4139。
