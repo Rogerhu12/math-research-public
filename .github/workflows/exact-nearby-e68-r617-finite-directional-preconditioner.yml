@@ -1,0 +1,75 @@
+name: Apply and invert the signed direction on all three full physical trace sets
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r617-finite-directional-preconditioner.yml']
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PY: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_finite_directional_preconditioner.py
+jobs:
+  finite:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        selection: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_finite_directional_preconditioner.py
+      - name: Pull main and inspect the two applicable rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          stamp=$(date -u +%FT%T.%NZ)
+          head=$(git rev-parse HEAD)
+          rules=$(git hash-object README.md)
+          topic=$(git hash-object topics/visible-flex-exact-nearby/README.md)
+          printf 'R617_ACTUAL_RULE_PULL %s %s %s %s\n' "$stamp" "$head" "$rules" "$topic"
+          test "$rules" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md; exit 1; }
+          test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md; exit 1; }
+          test "$(git hash-object "$PY")" = d192edf6ca742fb6ccc60e1289338084aaed18a7
+          mkdir -p "$RUNNER_TEMP/out"
+          printf '%s %s %s %s\n' "$stamp" "$head" "$rules" "$topic" > "$RUNNER_TEMP/out/rules.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48131636226
+          artifact-ids: '16198344205'
+          path: ${{ runner.temp }}/poly
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48321813157
+          artifact-ids: '16292799209'
+          path: ${{ runner.temp }}/indices
+      - name: Compute the two signed Schur actions and their inverse applications
+        env:
+          SELECTION: ${{ matrix.selection }}
+        run: |
+          python -m py_compile "$PY"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          poly=$(find "$RUNNER_TEMP/poly" -type f -name midpoint-signed-phase-center.json -print -quit)
+          indices=$(find "$RUNNER_TEMP/indices" -type f -name "finite-indices-$SELECTION.txt" -print -quit)
+          test -s "$poly" && test -s "$indices"
+          python -u "$PY" "$poly" "$indices" "$SELECTION" "$RUNNER_TEMP/out"
+          cp "$poly" "$indices" "$RUNNER_TEMP/out/"
+          (cd "$RUNNER_TEMP/out" && sha256sum *.txt *.json *.npz > hashes.sha256)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-finite-directional-preconditioner-${{ matrix.selection }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
