@@ -39,3 +39,9 @@
 真实q-Cartan cover的Dq映射下降为E[p^a] torsor，给Q上degree p^{2a}有限isogeny。原rational Heegner trace的连接类准确等κq且阶相同；所有充分大好p含supersingular，一次非零即迫通常有限。几何满射不替代实际MW余核非零。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
 
 实际同步：2026-12-09 20:23:09 UTC，Actions run 48396976051 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **53bd13014fc0807cfb657c9584bcfe01ee06aaad**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1558补证：The ordinary reciprocity function on the original Cartan Heegner traces
+
+Buium–Poonen 的原 ordinary-locus 函数逐项等真实算术微分 character；完整 Picard/q-log trace 非零即给通常 Sha 有限，所有深度仍准确保留共同 λ_p，不由局部 Fourier 单位替代全局非零。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
+
+实际同步：2026-12-09 20:36:30 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6baf2eb8aa4be74fe279c90eefdd3422cb198d5c**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -269,3 +269,5 @@
 2026-12-09 20:23:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558。真实q-Cartan cover的Dq映射下降为E[p^a] torsor，给Q上degree p^{2a}有限isogeny。原rational Heegner trace的连接类准确等κq且阶相同；所有充分大好p含supersingular，一次非零即迫通常有限。几何满射不替代实际MW余核非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 20:23:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 20:36:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：The ordinary reciprocity function on the original Cartan Heegner traces。Buium–Poonen 的原 ordinary-locus 函数逐项等真实算术微分 character；完整 Picard/q-log trace 非零即给通常 Sha 有限，所有深度仍准确保留共同 λ_p，不由局部 Fourier 单位替代全局非零。完整源稿已逐字收录正式证明。
