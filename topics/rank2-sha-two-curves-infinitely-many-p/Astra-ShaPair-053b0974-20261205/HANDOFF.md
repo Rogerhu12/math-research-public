@@ -39,7 +39,11 @@ Nek10.7.6(iii)使每个X elementary divisor的multiplicity偶，剥244两个R/T�
 primitive r0非零strict。d1是X[T]→X/TX且MW∩ker d1=0；k≥2时r0真给Sha非零line，ordinary depth至少k但可更深。反向positive BSV Z_E的global ord=h+1−k，center非零iffh0，始终在strict MW line；仍缺NV。固定good q的augmentation local complex acyclic。
 在L=Qi(√3,√10001)、p全split且(89/p)=−（密度1/16）上，四true角色137/411/73/219有image T^k137B,B,B,T^k219B。actual donor A,B′给两位y(g)=(1+α(g))(A+β(g)B′)；它有global lift iff两原whole均无限。无限p的non-solvability未证。BSV只用247regular ray，reflected变量不作identity同构。
 
-246/249 SS/Witt及238/240–242仍核；246关键241依赖先完整注册，不借冻结稿当已证引用。
+## R241：原CM fiber的真实cover与精确最小degree
+
+[完整证明](results/R57-two-hundred-forty-first-supplement-the-residue-degree-of-the-original-cm-point-on-a-connected-abelian-cover.md)。固定H与actual old f:Cℓ→Jℓ²、finite u给degree p^(2h) geometrically connected étale cover；同component两Gaussian axes以fixed square-root table付，同ℓ两label用73 spherical/zero-sum分离。原P0最小closed degree=p^(2 max(h−t_d/2,0))，所有degree被其整除；joint两原取乘积，算术独立用3-inertia。h1测试primary为0。full cover noncongruence；真正cyclic congruence fiber额外贡献独立ℓ-ramified p^h。lift整map的cover degree须p^h整除，无automatic height gain。只依已发227/235/239/211/216。
+
+246/249及238/240/242仍逐篇核，不借冻结稿当已证引用。
 
 ## Source77、同步与执行
 
@@ -55,6 +59,6 @@ primitive r0非零strict。d1是X[T]→X/TX且MW∩ker d1=0；k≥2时r0真给Sh
 
 run48363963513/job148517779443 literal sparse partial clone/pull成功clean；各pull后即读规则均同，root full7377char/84line log和全部delta已读。下次actual截止18:38:54/18:41:01，约18:25请求78。native17:23:27进程前仍不可用，下探≤18:23:27。17:20:25/17:26:09 GitHub额度403后统一退避，17:36:40恢复，未把失败upload算saved。现无hold；root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: 1d0088b62c4400a4cbdb09a95f20cb4cb612fb92
-- api_fallback_checked_utc: 2026-12-09 17:56:35 UTC
+- api_fallback_checked_commit: a18755d708d2c25d8a43314ae51bde8e00b7f1e5
+- api_fallback_checked_utc: 2026-12-09 18:01:29 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

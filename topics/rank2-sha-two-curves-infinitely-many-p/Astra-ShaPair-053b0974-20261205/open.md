@@ -177,3 +177,5 @@ R245 gives one exact \(C_{p,d}\) on all oriented auxiliary packets and depths, w
 
 
 R250's fixed-field two-place vector lifts globally exactly when both original whole primaries are infinite. No independent obstruction for infinitely many study primes is proved. Primitive target membership in Mordell–Weil is not implied by the nonprimitive diagonal specialization's membership.
+
+R241 identifies the exact original CM fiber degree, but connectedness, gonality and the separate congruence factor do not force nondivision for varying study primes. The base H stays fixed.
