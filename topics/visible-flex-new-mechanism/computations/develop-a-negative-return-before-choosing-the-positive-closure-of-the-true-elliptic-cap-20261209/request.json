@@ -1,0 +1,13 @@
+{
+  "input_development": 48272667923,
+  "input_artifact": 16267949727,
+  "input_archive_sha256": "f5e5eedec5b5843c605db7d9911b4c3c6e6768ca03f3534648459faae100dffb",
+  "reference": 48271604551,
+  "source_state": "first saved positive-curvature complete angular frame",
+  "physical_variables": [
+    "circumference",
+    "meridional slope",
+    "whole angular second form",
+    "actual 3D positions and frames"
+  ]
+}
