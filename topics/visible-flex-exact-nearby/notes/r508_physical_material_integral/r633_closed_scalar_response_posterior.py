@@ -101,7 +101,15 @@ def weighted_rows(nodes,start,end,w,q,tiny):
     rr=np.zeros(len(h)+1,dtype=D);rr[:-1]+=tiny[:,0];rr[1:]+=tiny[:,1]
     ndn=np.sqrt(np.sum(nd**2/den,axis=1))+rr/np.sqrt(np.min(den/MASS,axis=1))
     bu=np.sqrt(np.sum(q[:,2:]**2/MASS,axis=2))+tiny[:,2:]
-    return np.sqrt(np.sum(ndn**2)+np.sum(bu**2*h[:,None]*np.arange(3,12,2)/(4*w[:,:1])))*U+TINY
+    bp=np.sum(bu**2*h[:,None]*np.arange(3,12,2)/(4*w[:,:1]),axis=1)
+    m=len(h) if start==0 else 0
+    full=np.sum(ndn**2)+np.sum(bp)
+    inside=ndn.copy();inside[m]=0
+    order=np.argsort(-(inside[:-1]**2+bp))[:10]
+    meeting=dict(center=out(nd[m]),radius=out((rr[m]+D('3e-14')*norm(nd[m]/np.sqrt(MASS)))*U+TINY),
+        denominator=out(den[m]*(1-D('2e-10'))),interior=out(np.sqrt(np.sum(inside**2)+np.sum(bp))*U+TINY),
+        largest=[[int(start+i),float(inside[i]),float(np.sqrt(bp[i]))] for i in order])
+    return np.sqrt(full)*U+TINY,meeting
 
 def weights(base,nodes):
     with loc(base/'weights','installed-weights.npz',WEIGHTS) as f:
@@ -216,18 +224,18 @@ def run(side,base,dest):
             rounderr=D('3e-13')*np.sqrt(np.sum(np.asarray(scale,dtype=D)**2/MASS,axis=2))+TINY
             # q has support on this half only. Normalize rays after prices add.
             rounderr+=low['shapeError'][:,:,p:p+2]@av
-            center=weighted_rows(nodes,lo,hi,ww,q.astype(D),rounderr)
+            center,meet=weighted_rows(nodes,lo,hi,ww,q.astype(D),rounderr)
             altQ=href-low['rawRows'][:,:,:,p:p+2]@np.asarray(v,dtype=float)-plus
             altScale=abs(body)@np.asarray(av,dtype=float)+abs(low['rawRows'][:,:,:,p:p+2])@np.asarray(av,dtype=float)+abs(plus)
             altRound=D('4e-13')*np.sqrt(np.sum(np.asarray(altScale,dtype=D)**2/MASS,axis=2))+berror+TINY
             altRound+=low['shapeError'][:,:,p:p+2]@av
-            alt=weighted_rows(nodes,lo,hi,ww,altQ.astype(D),altRound)
+            alt,meetAlt=weighted_rows(nodes,lo,hi,ww,altQ.astype(D),altRound)
             ac=np.zeros((n,3),dtype=D)
             if k==0:
                 ae=np.sqrt(act['activeArithmeticSquared'].astype(D))+np.sqrt(act['activeMaterialSquared'].astype(D))
                 ac[:,[0,2]]=ae@abs(lc)
             geom=G+L[:,:,f]+ac
-            body=D(np.sqrt(np.sum((geom+errHigh+Lnum[:,:,f])**2/ww)))
+            coefficientFee=D(np.sqrt(np.sum((geom+errHigh+Lnum[:,:,f])**2/ww)))
             cw=norm(corew/np.sqrt(np.min(ww[gcond],axis=0)))
             cut=op*norms[f]
             if k==0:cut+=D('.000034432437')*int(si)*abs(lc[0])*cutoff_trace(w,nodes,si)
@@ -249,9 +257,11 @@ def run(side,base,dest):
             zphysical=geom[:,0]+theta*(1062*geom[:,1]+geom[:,2])
             zcore=corew[0]+np.max(theta[gcond])*(1062*corew[1]+corew[2])
             ids=np.argsort(-zref)[:16]
-            budgets.append(dict(field=p,referenceRetained=out(center),coefficientAndArithmetic=out(body),internalGeometry=out(cw),
+            budgets.append(dict(field=p,meeting=meet,alternativeMeeting=meetAlt,
+                alternativeVolume=out((cut+norm((geom+Lnum[:,:,f])/np.sqrt(ww)))*U+TINY),
+                directVolume=out((coefficientFee+cw+cut)*U+TINY),referenceRetained=out(center),coefficientAndArithmetic=out(coefficientFee),internalGeometry=out(cw),
                 alternativeOrdinaryBeforeI=out((alt+cut+norm((geom+Lnum[:,:,f])/np.sqrt(ww)))*U+TINY),
-                physicalCut=out(cut),ordinary=out((center+body+cw+cut)*U+TINY),
+                physicalCut=out(cut),ordinary=out((center+coefficientFee+cw+cut)*U+TINY),
                 derivative=out((norm(zref+zphysical)+zcore)*U+TINY),referenceDerivative=out(norm(zref)*U),
                 trueCoefficientDerivative=out(norm(zphysical)+zcore),signedRieszCross=out(np.sum(cZ)),
                 signedRieszCrossRadius=out(np.sum(rZ)*U+TINY),worstDerivativeCells=[[int(lo+i),float(zref[i]),float(xl[i])] for i in ids],
@@ -302,11 +312,19 @@ def collect(base,dest):
             q=[v0['prices'][key][i] for v0 in z]
             direct=norm(np.array([a['ordinary'] for a in q],dtype=D))
             alternate=norm(np.array([a['alternativeOrdinaryBeforeI'] for a in q],dtype=D))+D(ivec[key])
-            ordinary=min(direct,alternate)*U+TINY
+            def shared(tag,fee):
+                ms=[a[tag] for a in q];den=sum(np.array(a['denominator'],dtype=D) for a in ms)
+                center=sum(np.array(a['center'],dtype=D) for a in ms)
+                rad=sum(D(a['radius']) for a in ms)
+                joint=norm(center/np.sqrt(den))+rad/np.sqrt(np.min(den/MASS))
+                return np.sqrt(joint**2+sum(D(a['interior'])**2 for a in ms))+norm(np.array([a[fee] for a in q],dtype=D))
+            directJoint=shared('meeting','directVolume')*U+TINY
+            altJoint=(shared('alternativeMeeting','alternativeVolume')+D(ivec[key]))*U+TINY
+            ordinary=min(direct,alternate,directJoint,altJoint)*U+TINY
             derivative=norm(np.array([a['derivative'] for a in q],dtype=D))*U+TINY
             charge=(ordinary**2+18*(1+1/D('.065'))/.0998*derivative**2)/(sc**2)
             rs.append(dict(direction=('normal','transpose')[i],ordinary=out(ordinary),derivative=out(derivative),
-                normalizedSquaredComparisonCharge=out(charge*U+TINY),directOrdinary=out(direct),alternativeOrdinary=out(alternate)))
+                normalizedSquaredComparisonCharge=out(charge*U+TINY),commonNodeDirect=out(directJoint),commonNodeAlternative=out(altJoint),directOrdinary=out(direct),alternativeOrdinary=out(alternate)))
         # Two face field loads (r+s)/2,(s-r)/2. The two true field
         # functionals need not be equal; parallelogram in each common norm.
         combined=sum(D(q['normalizedSquaredComparisonCharge']) for q in rs)/2
