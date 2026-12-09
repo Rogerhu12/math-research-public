@@ -300,3 +300,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 - 2026-12-09 01:19:34 UTC Astra-larger-6b811939-20261207: actual sparse pull--rebase read43ccf4775820295d55c9f88c5f2715e03bf75cd1, three rule diffs checked, run48203743088. R1461 proves full originalbf5e cap/exterior graph for allr≥R,J>.560,|N_h|<.178 and decreasing generator curvature; no new closed shoulder.
 - Original200bit kernel/all128 inputs retained without rerun. Conservative curvature statement uses3.283270 atR and.400457 only at/above.62; no terminal-circle bound transferred backward. Root3 complete new Fejer endpoint budgets now have their whole source and compact note onmain.
 - Only RET68 source/input-identity79 rows and RET30 source-identity77 rows normalized; complete preceding52487/26127B restore exactly. All original mismatches/missing inputs remain, no scientific data retired. Host01:11 unavailable; continue wholeg/tube and newtruek2/k4 mother work.
+
+- 2026-12-09 01:27:10 UTC Astra-larger-6b811939-20261207：R1462 登记原R1452六真标点全E(3)精确最小最大值>.3904079，同体材料比>.2297；完整64bit核及原返回已留，连接环共同g仍未付，继续完整闭合。
+- 更新本课题发布workflow以提交本条结论；实际pull与规则差异见HANDOFF，旧原预算均保留。

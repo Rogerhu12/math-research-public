@@ -21,6 +21,7 @@
 | [R1459](results/R1459-a-spatial-rectifying-belt-and-an-image-motion-criterion.md) | 全时空间可展带精确同g、C<2.84、带直径<2.952、材料>.64006；任意真中心对称闭延拓必有像变，肩仍缺。 |
 | [R1460](results/R1460-a-shifted-wave-estimate-extends-the-fejer-collar.md) | 同一Fejér浸入带严格延至全Fermi宽.95，C≤2.672；原138240时空盒全覆盖，扩大部分嵌入与闭体法管未付。 |
 | [R1461](results/R1461-the-original-bf5e-cap-has-an-unbounded-embedded-frenet-exterior.md) | 同一完整旧帽的真Frenet外延对所有r≥R为全平面图：J>.560、法向横分量<.178，沿母线曲率递减；新肩未接。 |
+| [R1462](results/R1462-six-real-marks-improve-the-thick-two-cap-motion-bound.md) | 原R1452同一闭体的六真材料标点精确刚体商>.3904079，材料比>.2297；全部平移与反射已覆盖，整环共同g仍欠。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 
