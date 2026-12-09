@@ -69,3 +69,20 @@ root[全弱测试、内部跳与局部精确dual](2026-12-09-e68bc6c3-R633-the-w
 matching完整4×4状态消费源f3bc872e93f99e597ee9ccf48b8e566f40d34fbd（11656B），题外wfbf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b（3236B）已成，实际run48375981939成功。其18:37:11.525132732Z@bf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b/job148560696652由matching亲读双原README。原全两q完整弱余含4118跳/metric/帽，归一<7.441841e−15/7.226433e−15；仍超过两原源约2.6e−18，只是严格上价，不能宣告无解。原局部F项仍旧H1更紧，没有将新joint强行报成改善。
 
 global原Q32/两σ单臂实run48372981785/job148549978540已成，actual18:22:24.819959Z@025d44d35ea36edf1f331a688387b16d0fba7be0由global亲读双原README。完整Q角核范<.009268311；SS/NS/NN全遗漏<.104729376/.066119373/.010435877，合全部原130真误<.127987065/.083951754/.013509240。所有有限边行列和∞尾在内，原σ单臂0..4九维可逆不代真两端边值。正式和真实canonical端/Γ外臂继续接。root最新HANDOFF46baf36ac3424bd629ddcc9d3b819fe18247dfb4为9917B/blob2107fca53cdd645a552714f7aa04bbe071abd71b，递归保18:14旧全文。
+
+
+## 2026-12-09 19:00：实际新pull、真根与18元弱源、全弱Gauss收费
+
+root再次触发真正部分checkout/pull，pure48227060959/job148572587422于 **18:53:39.094351Z@7208c410bf2d7fd0b6d8fc4fbde84c3ad2607454**。root亲读两原README blob b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12未变；global也已亲读。18:53:41.245290实际题tree d214d9645cc6b53377bc127d2e145ab9396800ec，18597文件/199819930B/余180070B；之后逐笔增量另计。下次actualpull不晚于19:53UTC。
+18:51对旧/workspace/scratch/273ae71315f0的native重试仍失败；随后matching发现/tmp可运行，root本轮亲试成功并确认旧cwd已不存在，故**此前失败不能再表述为整个执行服务不可用**。root缓存曾重置，三原代理通过followup恢复；从Git真实重读，不以失缓存内容推断已提交。现已开始在/tmp重新部分clone，仍继续现有数学和Actions结果核算。
+
+global真转根原source968a63baef38ec4c730fa246942fbf7ee987aaab/wf85beffffb4fd2d1f6e3fa67f56ee52a822875659，run48377426831/job148565873600成功，actualpull **18:44:21.559128Z@d0047e4b9c9af123df1be9c9e864f4792d3beef6**，双规原同。root已亲读完整log和72条科学读数。art16322696546，ZIP c524a926358542b5bf754e93a0b479b6d06dd92f9db504c1db92c2fa87184e20。4 signed NPZ为2dc8a9d9fbe33f76ea6fafca068a57ac1cc32b7705cca1678a55e01676b55b96 / 9f3ba3d85b29530655319e3edaaeaefbecb86a5e8530c3f4d57dfbe041b01f3a / c6daa26aaade5d182a0b9bfac2ad84d2d021c383d5a56e6c455f9aacd594eda1 / 199607cff8583147a309f549f5424fa181f00ace07a96b685b7487d62c6230da。
+这些是**真实根h,p**而非σ积分。两边j≤2五个角的4种canonical压缩全可逆；南j≤4四σmin>.1186679/.0361743/.4482057/.0446690，北j≤2>.1368576/.8341353/.0568377/.3282119。均值块有真实角混合，不能当2×2不变子空间。global接原R530/615两有向慢快Γ行、真帽和全部控制，全61970自身逆仍未闭。全Q32正式0f30d00bed2ee620ec106420a8b8ba528c435823已由root完整读。
+
+matching原18元wf2256dc1的push筛路径误为r628，因此未触发。唯一净0B修复 **7208c410bf2d7fd0b6d8fc4fbde84c3ad2607454**（blob3d975c6dfa54a375f0994697e4d2bfa18ba2b6d0）后首次实际 **run48379272680/job148572491433** 成，actualpull **18:53:32.599368558Z@7208c410**，root亲读全源/日志两规原同。
+art16321243683，ZIP fd804195224a6650d381ec030400e6379f19f1fad8b36cf2f62d2bb62d3593fc，signed NPZ432ea424618de3ee72054905900f3773cafea7935b8b9640220d4f9864315451。保所有355角、7形/内部signed共享节点/P5⊥。3035的typedDerivativeDual<5.094170e−9/5.510971e−9，3080<5.096040e−9/4.465479e−9；ordinary H1与纯τdual在原JSON分开。九元真系数差约1.3e−7主导，宽F的raw差过粗，真实12877 F交集后另价。
+root wholeweak正式新增§8 **49f7b3721bd5dbc7d7021d0e536d23dde7b2dcb4**，总20239B/blob bdd6b7d43a97e342c367d9385e8ba2ebe5647733。精确有理H177<5.757给Π354∞<4.86/Q∞<5.86；weighted近常数返回需真实4.86δ<1，未将条件当已测。matching读取真实geometry在两窗口已有包给δ≈.403/.393，**未通过此充分条件**；任意finite试场的真实weighted残差证书(20)仍可用。未知sup系数误不能直接求导，保flat Codazzi。
+
+amp实际新三笔为 **32bb804423e35045299e883ee77bdc72881d1cf6**（原测试正式净6583B）、weakN源 **f62c76083bff2142af8565cf1beff3e0062ae72c**（10406B）、题外wf **9c1209ed92c39be2b87e265cd00e0cc35dc83178**（9872B）；之前三笔0/3的真实状态已更正。全P6-Riesz旧run48375851391确实先成，真P6普通77.99237/106.19576与双源参考中心2e−7/1.656e−6在正式32bb完整保留。
+新完整未投影弱N_A消费 **run48380093260/job148575427681/art16323438440** 实成，actualpull **18:57:40.777009754Z@9c1209ed**，root/amp亲读双规原同；ZIP e0ff9a40810b3178748a08c2eb2ac3c66ae62010301c1520adc474fabbbbef08，JSON d822b69c41de3df2c3c28a93b96671ceb2d0c0a4e4c57760c0bdf857552316d8。
+原整角N_A H1′<1.220e−15以3H#/W测试，含乘子导数/真H1范，无P354或Γ_f冒充；2KJ真实差/709压缩、其余三槽、四真物理边/phase及Z全保。ρ_A两ray ordinary降至 **.366737/.606436**；phase前scalar fee仍 **.107106/.265411**，真实K′+∈(.00014088132,.00026075985)、负∈(−.004165368,.001229351)。当前绑定是真D/S/G误、FFT/低X差，完整S仍未闭，不能将大上界称无解。global和amp均准备完整新正式，继续同原有限匹配与uniform非线性；c=1e−6的48面后台仍继续。
