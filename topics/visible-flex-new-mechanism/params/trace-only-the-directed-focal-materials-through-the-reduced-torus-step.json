@@ -1,0 +1,13 @@
+{
+  "source_commit": "158372c4df43cbb2c15dff0e7a09c4108c2ec336",
+  "actual_reduced": 48216183280,
+  "entire_initial_diameter": 48215384430,
+  "known_focal_failure": 48217319585,
+  "prepare_for_full_parent": 48216376570,
+  "held_phases": 97,
+  "new_station_subgroups": [
+    16,
+    9,
+    12
+  ]
+}
