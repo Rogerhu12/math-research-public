@@ -1,0 +1,42 @@
+name: Finite waist amplitude and actual positive donor
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-finite-waist-amplitudes.yml]
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [0, 1, 2]
+    env:
+      CASE_ID: ${{ matrix.input }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Load independently frozen code and run the full physical problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ray-native"
+          cd "$RUNNER_TEMP/ray-native"
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          inputs=['06713bfe1d9e7f157c80492272a804ebb4c74157','366092580601735a2b20b7b3211a0c941e9d1946','bfd524050aa00dda95b0c26be3284aac2cdb8618','573add0085dd2f021891bec75d12e5cd3e07b11d','dd97004a1db41be9394118ebe117b60051305259','4ffc7294ebe36764dd6a59bb59b754fc8bf4f906','f7cc88188026d3ebaa97d721b61c75fda4fd63a2','5bc9a8c25327260f71eef1c3963caddc66eb2aea','b0edbaf7a48dbd025eaa5de1bdef3179b4d52480','74ce96800d7557778ea291d1d1282f0b694c024f']
+          for sha in inputs:
+              s=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'--jq','.content'])
+              data=base64.b64decode(s)
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              for name,src in json.loads(data)['files'].items():
+                  assert name==pathlib.Path(name).name and name.endswith('.js')
+                  pathlib.Path(name).write_text(src)
+          PY
+          node - <<'JS'
+          const F=require('./compact_amplitude_design');
+          const starts=[[1.2,1.23,.44,.4637718749353519],[1.65,1.03,.44,.40952863257802447],[1.2,1.03,.5,.47747375681079346]];
+          const [A,T,y,t0]=starts[Number(process.env.CASE_ID)], word={A,T,y,t0,d:.10,aw:.45,awidth:.16};
+          const o={J:6,N:52,Q:64,it:20,phases:16,ctrl:8,steps:6,reg:1e-7,trust:.8,Cgoal:2.85,n4:.20,amplitudes:[.40,.56,.70,.82,.94],worldQ:256,fine:{J:10,N:112,Q:128,phases:24,it:26}};
+          const result=F.solve(word,o);console.log(JSON.stringify({word,o,result}));
+          JS
