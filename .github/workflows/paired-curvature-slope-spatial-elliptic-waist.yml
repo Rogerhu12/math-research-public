@@ -1,0 +1,45 @@
+name: Select the spatial waist using its opposite meridional curvature slopes
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/select-a-spatial-elliptic-waist-by-its-paired-initial-codazzi-slopes-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclosure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_analytic_elliptic_waist_and_round_polar_disk_with_its_own_soft_physical_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_deform_two_complete_meridians_and_the_whole_nonplanar_annulus_between_an_elliptic_waist_and_a_round_pole.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_changed_elliptic_meridians_directly_from_the_true_shoulder_with_focal_support_and_full_angular_metric_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_one_curvature_compatible_rotational_metric_and_two_certifiably_invertible_shears_on_the_real_elliptic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_screen_the_true_two_ended_gauss_codazzi_flux_and_freeze_a_matched_area_bounded_curvature_target_on_the_elliptic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_full_elliptic_annulus_and_its_two_material_shears_at_one_fixed_curvature_and_flux_screened_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_a_whole_rotating_reference_for_the_frozen_g_before_bending_the_actual_elliptic_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_start_two_centrally_reflected_caps_from_one_closed_spatial_elliptic_waist_with_real_torsion_and_unchanged_quarter_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_choose_a_closed_spatial_waist_by_the_complete_torsion_operator_before_developing_its_two_reflected_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_a_spatial_waist_with_both_actual_opposite_meridional_angular_curvature_derivatives_under_control.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48245546560
+          name: actual-new-analytic-elliptic-waist-and-complete-rotational-polar-seed
+          path: shoulder
+      - name: Constrain the initial angular-curvature derivatives at both antipodal feet
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_select_a_spatial_waist_with_both_actual_opposite_meridional_angular_curvature_derivatives_under_control.py' shoulder/elliptic-common-shoulder-one-position.npz spatial
+      - uses: actions/upload-artifact@v4
+        with:
+          name: slope-selected-periodic-nonround-waist-and-actual-cap
+          path: spatial/
