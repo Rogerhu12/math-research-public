@@ -1,0 +1,50 @@
+{
+  "run": 48197912919,
+  "job": 147942436166,
+  "receipt": {
+    "run": "48197912919",
+    "trigger": "36da2967c0cfc116b9646a5df8d95921ae77013e",
+    "attempt": "1",
+    "source_blob": "18d467b56ec81f571b1ff6ab9a91e346aff3d580",
+    "config_sha256": "0d5cbb1f7ec1950ea0c859c99052de47ab0166b2e61ee78a5a1299d84bafc28d",
+    "status": "completed",
+    "outer_wall_ns_including_import": 3496174276
+  },
+  "artifact": {
+    "id": 16234836521,
+    "bytes": 174282,
+    "sha256": "1569f6f4374f3c51ff48374c6dd0e522936d1704f87a4d7a5b8b3bbc9f5b73c9"
+  },
+  "result": {
+    "exact_frozen_shared_jet_member_sha256": "713ad11e459444ab7d63d68c5595e105bc5c4de6cf0868848d9a6af7cfabdeb6",
+    "exact_primitive_member_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+    "precision_bits": 224,
+    "tested_exact_interior_points": 4096,
+    "best_actual_point": {
+      "angular_cell": 427,
+      "depth_cell": 3,
+      "exact_angle_over_two_pi_numerator": 855,
+      "exact_angle_over_two_pi_denominator": 2048,
+      "exact_depth_numerator": "10088063165309911",
+      "exact_depth_denominator": "576460752303423488",
+      "exact_depth_expression": "(binary(left_saved_z_node)+binary(right_saved_z_node))/2",
+      "original_left_z": 0.015,
+      "original_right_z": 0.02,
+      "full_relative_Gram_entries": [
+        "[6.306204429267e-11 +/- 9.43e-24]",
+        "[-2.444072117223e-10 +/- 2.88e-23]",
+        "[-3.0331135640939706636625628166952070433198056715470732676702281080e-13 +/- 4.75e-78]"
+      ],
+      "entry_absolute_value_strict_lower": 2.444072117222869e-10,
+      "spectral_norm_at_this_actual_exact_point_strict_lower": 2.444072117222869e-10
+    },
+    "whole_core_error_has_this_strict_lower": 2.444072117222869e-10,
+    "the_existing_whole_core_one_ppm_upper_certificate_is_unchanged": true,
+    "exact_shared_Hermite_definition_not_modified": true,
+    "no_Cauchy_PDE_or_old_direction_repeated": true,
+    "no_pointwise_lower_bound_transferred_to_all_other_material_registrations": true,
+    "no_claim_against_the_exact_analytic_Gauss_Codazzi_solution": true,
+    "sample_enclosures_sha256": "66e89fbe81790c9b1bbb24d06449845002aabb554441ceb042a325f1839c9474",
+    "wall_seconds": 2.978298799000001
+  }
+}

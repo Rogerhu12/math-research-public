@@ -448,3 +448,5 @@
 - [R940 共享喷C²芯的4096整块直接证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：全芯完整相对Gram误差<3.158060e−7，双焦/正流/点径有严格余量；不转移PDE误差，不声称外帽或全时完成。
 
 - [B环面旧靶的真测地球面积下界](results/R940-the-smooth-shared-comparison-metric-of-the-endpoint-corrected-torus-exceeds-its-permitted-intrinsic-curvature-at-a-certified-material-point.md)严排3.8992522 ppm，见 `48188324571`。[同一真实物形的新解析比较靶](results/R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md)在17时3426点取误差.40894602、完整内禀曲率与正曲率面积均严格过，见 `48188192251`/`48188494629`。
+
+- [R940：冻结共享喷芯有向Gram正下界2.4440721172228e−10，原整域1ppm上证保留](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)：48197912919，精确中心点与有限深度多项式的非精确性；只限制同一冻结表示，不排其他配准／精确GC。
