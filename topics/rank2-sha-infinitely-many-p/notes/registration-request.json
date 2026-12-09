@@ -1,32 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "90042b80450bce5444599795d4bc5c2547406e2e",
+  "reviewed_commit": "4ce7c186ead8ae55ec12aba1d667ea57c9b87bd2",
   "supplements": [
     {
       "number": 1552,
-      "source": "notes/2026-12-09-the-first-two-input-iterated-period-and-the-tame-trace-of-the-original-unary-theta-section.md",
-      "source_blob": "fd90570798bfc41e6aac1ad26aa3756d0522c34e",
+      "source": "notes/2026-12-09-the-slit-continuation-of-the-marked-theta-kernels-and-a-radius-four-transform-preserving-the-inert-test.md",
+      "source_blob": "d4b9ffeb50cf259065869007f8419580f83517b5",
       "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
-      "title": "The actual first two-input iterated period and its tame trace",
-      "summary": "实际α=dZ/Z²、β=YdZ/Z的长度≤6全部p次残数归为五个字母计数；首新αββ准确为原theta Hadamard平方的完整有限tame trace，保留非平η与η逆配对，说明须补对角输入才能由原坏门推此消失。"
+      "title": "A radius-four chart preserving the actual inert coefficient",
+      "summary": "证明全部原old theta标记的两个核在复割平面单值全纯；固定q(w)=w/(1+w/4)^2与准确algebraicweight给半径4新核，同时保留原[(p−2)/3]系数模p。非零子式仍可在O(r)行内选择，复上界带log4；坏专属rank估计仍待补。"
     },
     {
-      "number": 1552,
-      "source": "notes/2026-12-09-linear-row-bounds-for-the-nonzero-hankel-minors-of-the-fixed-inert-kernels.md",
-      "source_blob": "df1889db847a27f978a76cfe2a168dc6a0e6cd39",
-      "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
-      "title": "Linear row bounds for the actual nonzero Hankel minors",
-      "summary": "直接Wronskian零点重数界与真正旧代数因子的field norm，证明两个固定惯性核的Pade接触阶O(N)；因此每阶r的非零Hankel子式可在O(r)行内找到，常数在研究p之前固定。仍须建立同一矩阵的坏素数秩下降与分母成本。"
+      "number": 1554,
+      "source": "notes/2026-12-09-integral-differences-of-unstabilized-heegner-points-and-traces-in-the-original-rational-mordell-weil-group.md",
+      "source_blob": "09dfd0654786cdb6b874d66612670a2c19b2b38a",
+      "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
+      "title": "Integer differences of actual unstabilized points and rational Mordell-Weil traces",
+      "summary": "去除ordinary根与p-adic形式点：原Y_n在整数MW格中确有第一差分原像Q_n，真trace residue在E(Q)/p^n内且阶准确为p^{max(0,n-d_F)}；原主部无限时非零高度行还迫整二阶像。任意合格辅助域的一次有限层first-derivative witness均足以排除原Sha余秩。"
     }
   ],
-  "entries": [
-    {
-      "number": 1554,
-      "source": "notes/2026-12-09-finite-layer-heegner-points-and-the-usual-primary-groups-of-two-fixed-rank-two-curves.md",
-      "source_blob": "46fcef6cfa61e1cfc082f512c4afc99adf2b7f5e",
-      "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "Actual finite-layer Heegner points and the usual primary groups of two fixed curves",
-      "summary": "对E225与非CM389a分别固定13个秩一Heegner域；BCS已发表有理主猜想含CM、Howard导出高度及整t饱和给通常Sha有限当且仅当某实际有限层D_n Z_n不被p^n整除，给原点商中准确阶p^{max(0,n-d)}。未证明无穷研究p通过检验。"
-    }
-  ]
+  "entries": []
 }
