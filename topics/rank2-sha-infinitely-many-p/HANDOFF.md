@@ -66,3 +66,9 @@
 固定点除法多项式的新稿已完整交审：固定D、正密度研究惯p上供D个不同惯性辅助素数，原点精确阶90p^j且整张Robert表同步移标；尚不推出完整乘积非幂。另正复核局部t²整除、真实二次群环双根式、全部分歧、原单位数字和四个Honda Taylor系数；普通路线正付Weierstrass整除及原两图共同理想的真实平移。未登记草稿不作完成结论。
 
 Chang–Xiao 2611.38422官方全文已核，仅逐一验证E:y²=x³+39x的1632个惯p至30000；Prop.3.5/Lemma3.7有限判据，§8高度比较仍为数值猜想。Zhang 2506.09139的p-adic Stark比较仍为Conjecture 2。相邻q-bsd及selmer-to-analytic-rank交接亦未提供可直接移入的无穷研究p非零定理。
+
+### R1499：固定Mordell–Weil点在正密度研究素数上的精确幂阶约化及完整Robert标记
+
+对原E225的固定反实非挠点δP，使用全部648个真导子90标记的奇除法多项式，12个实因子的符号和Rhin素数多项式等分，证明对任意固定D有正密度惯研究p及D个不同惯辅助素ℓ_j，使点精确阶90p^j、ℓ_j+1被90p^j除。坏处固定二次赋值已剔除，supersingular常数令各整primitive quotient模p为1，负号迫惯素因子。p与p²两层在同一处同时给整个Miller及Vélu表的真实r_g多倍输入，所有χ和j权保留。未强迫v_p(ℓ_j+1)=j，亦未由此推出完整Robert乘积非p次幂。[完整证明](results/R1499-prime-power-reductions-of-a-fixed-point-with-the-full-robert-marking.md)。
+
+实际同步：2026-12-09 07:49:47 UTC，Actions run 48255293357 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4bcf8dc6a13fabaf5b0d65a9a3a70c00dd8b6783**；相对前次已读提交，根 README 与本课题 README diff 均为空。
