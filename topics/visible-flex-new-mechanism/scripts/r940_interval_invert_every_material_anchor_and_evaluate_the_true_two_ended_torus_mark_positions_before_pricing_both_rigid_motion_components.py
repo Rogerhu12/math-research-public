@@ -23,14 +23,20 @@ def sumabs(x):return sum(q.abs_upper() for q in x)
 
 def inverse(fun,target,init,name):
     """Interval Krawczyk inclusion for the true two-coordinate inverse near the numerical seed."""
-    mid=[a(x) for x in init];radius=a(1)/2**22
-    E=[(-radius).union(radius)]*2
-    D0=[]
-    for i in range(2):
-        f=fun([J(x,int(i==k)) for k,x in enumerate(mid)])
-        D0.append([float(u.d.mid()) for u in f])
-    R=np.linalg.inv(np.array(D0).T)
+    mid=[a(x) for x in init]
     def pre(v):return [sum(a(R[i,j])*v[j] for j in range(2)) for i in range(2)]
+    for central in range(3):
+        D0=[]
+        for i in range(2):
+            f=fun([J(x,int(i==k)) for k,x in enumerate(mid)])
+            D0.append([float(u.d.mid()) for u in f])
+        R=np.linalg.inv(np.array(D0).T)
+        err=pre([v.x-s for v,s in zip(f,target)])
+        if central<2:mid=[(m-d).mid() for m,d in zip(mid,err)]
+    # First re-center the approximate inverse at high precision. The directed
+    # truncated-power spline overestimates interval derivatives on wide boxes.
+    radius=max(a(1)/2**40,8*max(x.abs_upper() for x in err))
+    E=[(-radius).union(radius)]*2
     for it in range(5):
         f=fun([J(x) for x in mid]);delta=pre([v.x-s for v,s in zip(f,target)])
         cols=[]
@@ -38,7 +44,7 @@ def inverse(fun,target,init,name):
             p=fun([J(x+e,int(i==k)) for k,(x,e) in enumerate(zip(mid,E))])
             h=pre([xx.d for xx in p]);cols.append([a(int(i==k))-h[k] for k in range(2)])
         if it==0 and any(sumabs([cols[j][i] for j in range(2)])>=1 for i in range(2)):
-            raise ArithmeticError(('uncontracted two-coordinate lift',name))
+            raise ArithmeticError(('uncontracted two-coordinate lift',name,str(radius),[str(sumabs([cols[j][i] for j in range(2)])) for i in range(2)]))
         K=[-delta[i]+sum(cols[j][i]*E[j] for j in range(2)) for i in range(2)]
         if it==0 and any(q.abs_upper()>=radius for q in K):raise ArithmeticError(('uncertified chart root',name))
         E=K
