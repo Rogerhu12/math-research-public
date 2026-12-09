@@ -1,0 +1,46 @@
+name: Bound the true material displacement of every circle phase on the fifth closed sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-fifth-entire-circle-relabeling-with-the-same-physical-sphere.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  respond:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 140
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_every_circle_registration_phase_of_the_actual_fifth_sphere_by_its_nonequivariant_position_coefficients.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          set -eu
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+      - name: Restore only the actual finite fifth sphere and its own material
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
+          echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
+          python -m zipfile -e finite.zip finite
+      - run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_bound_every_circle_registration_phase_of_the_actual_fifth_sphere_by_its_nonequivariant_position_coefficients.py finite responses
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: all-circle-phases-fifth-sphere-${{ github.run_id }}
+          path: responses/
+          retention-days: 30
