@@ -62,6 +62,25 @@ class Mesh:
         dv=self.inv@self.field(v)[:,1:3];A=dv@dv.swapaxes(1,2)
         return np.concatenate([A[:,0,0],A[:,1,1],np.sqrt(2)*A[:,0,1]])*np.tile(np.sqrt(self.mu),3)
 
+    def complementary_witness(self,v):
+        if not hasattr(self,'least_solve'):
+            self.least_solve=factor((self.L.T@self.L).tocsc()+2.e-12*self.M,self.C)
+            self.mass_solve=splu(self.M)
+            self.minv_c=self.mass_solve.solve(self.C.T)
+            self.cs=self.C@self.minv_c
+        f=self.force(v);z=self.least_solve(-(self.L.T@f));rem=f+self.L@z
+        size=float(np.linalg.norm(rem))
+        if size<1.e-15:return dict(residual=size,conditional_lower=[0.,0.,0.,0.])
+        w=rem/size;pair=float(w@f)
+        if pair<0:w=-w;pair=-pair
+        p=self.L.T@w;im=self.mass_solve.solve(p);eta=np.linalg.solve(self.cs,self.C@im)
+        dual=p-self.C.T@eta;leak=float(np.sqrt(max(0.,dual@self.mass_solve.solve(dual))))
+        acc=float(np.sqrt(max(0.,z@(self.M@z))))
+        limits=[1.,5.,20.,acc]
+        return dict(residual=size,forcing_pair=pair,adjoint_mass_dual_leak=leak,
+                    acceleration_limits=limits,conditional_lower=[max(0.,pair-a*leak) for a in limits],
+                    independent_optimized_acceleration_norm=acc)
+
     def stiffness(self):
         B=self.B.b
         # Regularization is reported separately. It controls the physical
@@ -144,6 +163,7 @@ def main():
                 entry.update(level=level,size=size,alpha=alpha,mode=i,work=sw,held=sh,
                              held_rms_velocity=float(np.sqrt(np.sum(test.mu*np.sum(vh[:,0]**2,axis=1)))),
                              held_rigid_leak=float(np.max(abs(test.C@v))),rigid_row_rank_floor=float(rigidity_floor))
+                entry['finite_adjoint_test']=test.complementary_witness(v)
                 log.append(entry)
                 for s in (-1.,1.):
                     for h in (.032,.10,.22,.33):
