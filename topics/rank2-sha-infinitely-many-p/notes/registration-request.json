@@ -1,22 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "db0e8ecddb534e27bd93ec22308a56907a1656a6",
+  "reviewed_commit": "ab3a060d6ee364cf9e50b0f160b88055ce48c8a6",
   "supplements": [
     {
       "number": 1540,
-      "source": "notes/2026-12-09-two-full-scheme-traces-on-the-ordinary-etale-kernel-for-the-second-and-third-teichmuller-coefficients.md",
-      "source_blob": "cda870fc881ee2f76003a7d3b824fe3e319f3cd7",
+      "source": "notes/2026-12-09-the-two-ordinary-angular-traces-on-a-sextic-quotient-using-the-canonical-frobenius-lift-modulo-p-squared.md",
+      "source_blob": "f22ab15afca2544377705c3ac427ac76ad2cc4b3",
       "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
-      "title": "原二阶与三阶系数的两个完整概形迹",
-      "summary": "在原 $E[\\bar\\pi]\\setminus\\{O\\}$ 的秩 $p-1$ 整 étale 代数上，$K_p=J_{p+1}$ 为单位且 $W_p=(K_p^{p-1}/a_p-1)/p$ 真整。用同一旧除子的四个固定有理函数 $F_s$，原二、三系数模 $p$ 恰由完整迹 $T_j=\\operatorname{Tr}\\sum_{s\\le j}\\binom js(-W_p)^{j-s}F_s/K_p^s$ 读取。证明从真正 $p^2$ 层和完整 Teich 轨出发，原 Fermat 商被准确吸收到同一个 $W_p$，全部旧标与低矩都保留。$T_2=T_3=0$ 仅等价 $C_p\\in(p,X^4)$，不等价特征零四阶消失；尚待无穷研究素数处至少一迹非零。"
+      "title": "原完整迹的两位 Frobenius 与六次商系数式",
+      "summary": "将全部原旧标经固定 $r^6=900$ 搬到 $Y^2=X^3+1/4$，明确保留 $\\sigma(r)/r$ 的半线性、原 CM 素元的六次单位差及 $W$ 的共同常数。以极阶 $p$ 和 $2p-1$ 的唯一奇 primitive 求出 $\\Phi=J_\\pi/p\\bmod p^2$；实际 $X\\circ[\\pi]=X^p+pP(X)$ 的唯一可能 $X^p$ 修正由二挠取值给出，$c=1/4$ 时 harmonic 项与固定 Fermat 商准确相消。真正 étale 核由 $[a]P=\\varphi P$ 的两条坐标等式保留；商 $S=X^3$ 秩为 $(p-1)/6$，原每个完整迹为 $6[S^{b-1}](f_jD'_b\\bmod D_b)$。仍须证明这些完整系数在无穷研究素数上不同时为零。"
     },
     {
-      "number": 1540,
-      "source": "notes/2026-12-09-a-cm-isogeny-of-degree-linear-in-p-for-the-full-ordinary-scheme-traces.md",
-      "source_blob": "e434c9b97bf67d7420ecd0066c1fe1574752db8a",
-      "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
-      "title": "线性次数 CM 返回核与真实 Frobenius 差",
-      "summary": "取 $k=90$ 或 $180$ 使 $\\alpha=1+k\\bar\\pi$ 为单位，原 $K_p/(p+1)$ 在整个目标核和全部旧点上等于 $H=\\bar\\pi J_\\alpha/(k\\alpha)=-pZ$，而 $N\\alpha=O(p)$。四个原函数满足特征零完整迹递推；乘入 $H^{p-1}/a_p$ 后消掉零除子，原两个迹只剩同一 $E[\\alpha]$ 的完整留数，旧极点项准确模 $p$ 消失。$\\Phi_\\pi=J_\\pi/p$ 真整且其约化是 $x\\nu$ 的唯一奇 primitive，已给有限递推式。真实 $W_H$ 的 Frobenius 差式保留下一 Witt 位；低阶递推本身未求出含高幂及 $p^{-j}$ 的完整留数，也未证明跨素数非零。"
+      "number": 1541,
+      "source": "notes/2026-12-09-the-weight-four-summand-and-the-character-deformation-in-the-first-relative-class-group-of-the-strict-mordell-weil-field.md",
+      "source_blob": "6b4b7685cdd55463914749cc32dae9a9a4c3b363",
+      "result": "results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md",
+      "title": "固定权四消失与原相对类群的字符位移",
+      "summary": "$\\alpha^2/\\bar\\alpha=\\alpha^3/\\chi_{\\rm cyc}$ 的原纯三次 twist 被立方消掉；对应固定 $\\eta(3z)^8$ 的正中央值。Kato 14.2(2) 的整离散 Selmer 消失经真正 old/p 局部下降，在所有层排掉相对类群中的反槽。剩余 $\\alpha\\times\\alpha$ 是 $x\\wedge y$，wild 不半单误差由真实 $c:G_n\\to S_n$ 读取，并必给原 strict $x$ 的双数字符提升。纯 anti 位移的阶由原 MW 高度统一控制；$c=0$ 的真 Heisenberg 方向仍保留，其有界性等价原通常主部有限。"
+    },
+    {
+      "number": 1541,
+      "source": "notes/2026-12-09-the-exact-compact-support-cup-equation-for-the-first-relative-class-group-characters-with-zero-displacement.md",
+      "source_blob": "4e1e489726f2160e79a7b10a24f12f75d578bce9",
+      "result": "results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md",
+      "title": "零字符位移部分的准确紧支撑 cup 方程",
+      "summary": "先用 residual 消失与 wild 群环 Nakayama 杀掉基底类群的整个所需 tame 块，再用真交换子 transgression、Ext 的 tame 消失及全部局部 strict 条件证明 $\\ker c\\simeq\\ker(\\partial_x:M_n\\to S_n)/S_nx$。因此长度恰为 $\\ell M_n-n-\\ell\\operatorname{im}\\partial_x$，最后一项至多 $n$。这是一条准确的单行 cup 方程；若原 strict rank 为 $1+b\\ge3$，它仍留下至少 $b-1$ 个真方向，不能靠已知 MW 高度或高阶提升障碍把它们排除。继续求独立的跨研究素数上界。"
     }
   ],
   "entries": []
