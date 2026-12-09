@@ -11,7 +11,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。#63首/末403为12-09 00:17:55，根00:29:59独探恢复、根blob同；真双pull00:17:51/52继续。#64首03:14:46、末在途03:15:33；唯一03:27:41仍403，03:39:43恢复、根blob同；真双pull03:37:56照常。#65末在途04:18:54，全组退避，根04:30:55后唯一探恢复，根README同；原生继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48225183127/J148035010490于04:00:57UTC核c84d7a73题树197553617B/17097文件，<200MB；余2446383B，新增约1MB后再核。计数沿真git差量，无旧科学重跑。
 
-[此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
+[此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
