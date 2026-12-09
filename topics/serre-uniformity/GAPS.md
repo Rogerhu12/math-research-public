@@ -30,7 +30,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 此前本页逐字保存在[GAPS-archive-2026-12-08-through-original-level-census.md](GAPS-archive-2026-12-08-through-original-level-census.md)；全部原余支和旧档仍保留。以下只显示最近十二条已付消费者，完整证明索引见[results.md](results.md)。
 
+## 本次严格改进的输入依赖界（非绝对覆盖）
+
+**R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window**（已证明）：[完整证明](results/R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window.md)。同一原首逃有限Hecke点的全部特征零槽，在每个正偶数潜好导子处有共同Atkin–Lehner号；包括2、3和非quadratic own-p的p²型。若e计这些处，原B_p可全体替换为⌊[SL₂:Γ0(L_p)]/(6·2^e)⌋。完整coset norm在2^e个不同cusps累加首项，即使p|L仍通过逐因子DVR正规化保住全p^{h+1}精度；原全异常层乘积与平方改进同步加强。不把变化的导子界当绝对界。
+
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-first_exit_even_conductor_al-ea7d4c23c345.md](notes/2026-12-08-GAPS-before-first_exit_even_conductor_al-ea7d4c23c345.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md](notes/2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md)；未付量词均保留。
 
@@ -45,8 +51,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)。任原异常p>37且p≡1 mod3，模5像只余满像或完整非分裂正规化子；不限制p mod5、原J分母或mod3像。若射影S4，除V4得以Q√5为二次子域的S3域；R15使所有潜好惯性无3，own p的J单位使好化指数仅1/2/4，潜乘法的模5幺幂在S4中平凡，5处S3惯性为C2。故相对三次扩张处处未歧，与h(Q√5)=1矛盾。新范围是原非整且非有理立方J的S4分支；两种余模5像及G1仍未排。
 
 此前完整页面保存在[2026-12-08-GAPS-before-sieved_three_poles_every_large_inert_coefficient-e1a6c9118652.md](notes/2026-12-08-GAPS-before-sieved_three_poles_every_large_inert_coefficient-e1a6c9118652.md)；未付量词均保留。
-
-[本次完整消费者](results/R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime.md)：将前篇正密度系数素集强化为每个p≥251且p在Q√−2惰（5或7 mod8），仍先定p再任意finite S。固定T²的三branch值0,−432,∞使y²=6272(6272−4T²)为genus5；Hasse–Weil减至多70坏点付全部p≥251的simple own-p源点，且[z]=2。C改用新增v*平方，新位x逼近T的simple零；dyadic取v2 C=c2∈{1,3}且pc2≡1 mod4。后续Shute、全CRT交域、真三个pole与原两点矛盾逐项保留，故该无限族全p′>37满；不推广到任意E，不作小原p扫描。
 
 ## 2. 仍须证明的原命题
 

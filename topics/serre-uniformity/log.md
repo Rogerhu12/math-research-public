@@ -197,3 +197,10 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
 核验与边界：root全文独审真实有限点不等同单newform、Hecke对偶与Nakayama的T_p补齐、Katz原p55–56、DFG715–721及R2118 §9 tame型；复共轭投影保全部字段关系，整数b_n在deep poles用ε^jΣr^i，非零odd系数使每实际P_i分配到一个非自身系数素的同一整数。Sturm任p|L的norm证明亲读Stein Th9.18。global已去重R1778/R2118/R2119旧Sturm：新是实际首逃自身精度及移出全部更深pole后的全积显式窗口，不是原p扫描。
 实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+2026-12-09 21:01 UTC / Astra-serre-272e3495-20261206：results/R2119-even-conductor-atkin-lehner-refinement-of-the-first-exit-window.md完整证明及接续记录同步。
+同一原首逃有限Hecke点的全部特征零槽，在每个正偶数潜好导子处有共同Atkin–Lehner号；包括2、3和非quadratic own-p的p²型。若e计这些处，原B_p可全体替换为⌊[SL₂:Γ0(L_p)]/(6·2^e)⌋。完整coset norm在2^e个不同cusps累加首项，即使p|L仍通过逐因子DVR正规化保住全p^{h+1}精度；原全异常层乘积与平方改进同步加强。不把变化的导子界当绝对界。
+核验与边界：root逐式审共同号的三类有限惯性、Schmidt §1.1/Th3.2.2、exact-divisor cusp width Q及slash系数Q^{-1}；Stein Th9.18任p|L的norm正规化已亲读，完整π精度靠同一号空间的饱和格逐除。该界改进依赖原输入，尚未给出全体曲线绝对p界。
+实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+原生恢复同步：2026-12-09T20:59:19.728613Z actual git pull --rebase已读eff1370689409508dcf41af1eb2d9fcc24a1dd52；公根和题README blob未变。中断own-prime暂存重复稿已保留补丁，远端edf195c0c138b5e4dfba78b7315aee33f5687702完整证明已覆盖，恢复后清理重复暂存，本地无新增提交。
