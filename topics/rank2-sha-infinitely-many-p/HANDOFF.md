@@ -33,3 +33,9 @@
 $\alpha^2/\bar\alpha=\alpha^3/\chi_{\rm cyc}$ 的原纯三次 twist 被立方消掉；对应固定 $\eta(3z)^8$ 的正中央值。Kato 14.2(2) 的整离散 Selmer 消失经真正 old/p 局部下降，在所有层排掉相对类群中的反槽。剩余 $\alpha\times\alpha$ 是 $x\wedge y$，wild 不半单误差由真实 $c:G_n\to S_n$ 读取，并必给原 strict $x$ 的双数字符提升。纯 anti 位移的阶由原 MW 高度统一控制；$c=0$ 的真 Heisenberg 方向仍保留，其有界性等价原通常主部有限。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
 
 实际同步：2026-12-09 14:25:56 UTC，Actions run 48323690911 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **61f64081be0b37ada2ea814ea913f51d25f844e9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1541补证：零字符位移部分的准确紧支撑 cup 方程
+
+先用 residual 消失与 wild 群环 Nakayama 杀掉基底类群的整个所需 tame 块，再用真交换子 transgression、Ext 的 tame 消失及全部局部 strict 条件证明 $\ker c\simeq\ker(\partial_x:M_n\to S_n)/S_nx$。因此长度恰为 $\ell M_n-n-\ell\operatorname{im}\partial_x$，最后一项至多 $n$。这是一条准确的单行 cup 方程；若原 strict rank 为 $1+b\ge3$，它仍留下至少 $b-1$ 个真方向，不能靠已知 MW 高度或高阶提升障碍把它们排除。继续求独立的跨研究素数上界。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
+
+实际同步：2026-12-09 14:25:59 UTC，Actions run 48323690911 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ecb878c7dbe2f7a834c62e3b043345f9fa714638**；相对前次已读提交，根 README 与本课题 README diff 均为空。
