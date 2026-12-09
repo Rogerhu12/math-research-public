@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：gaussian_fixed_content
+
+**R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions**（已证明）：[完整证明](results/R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions.md)。任一固定有理 Mordell 源 G 的原 Gaussian 标记 rational content 满足 m_I(J_r)=o_G(r)：小除点固定第三平方类，与原 [z]₃、[z−1]₂ 合成有限个光滑 genus2，Northcott–Faltings给有限性；更一般变化 J 的两标同时除数 m_M,m_I 必须 H/min(m_M²,m_I²)→∞。四原 B_r=Z^p、r≤Dp 因而在全部 p 同余下 Gaussian 标记最终 p-primitive。双惰 r=p 行另付有效 p>2^128：两套精确 Lattès doubling 高度误差47/23、四固定两次迭代证件使两canonical heights差>1；SS模p匹配与小源高度强同一源值，矛盾。r≠p 两原点全primitive；r=p 换固定G并在torsion底多一层，付所有真实pole的全split，得到full4 Kummer；p11单位行普通full2，固定c=2深1参考给普通full4，均pD分裂。普通类群不预设消失，不能作为整体排p。
+
+根全文核对且global独审显式高度部分；根以精确BigInt得到 M=(80,236,354,686)、I=(144,304,422,754)，最小差下界63log2/16−70/48>1，完整整数算法附文。补明prime-index r,p量词，核对坏位与额外torsion层的真实pole全split。
+
+本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

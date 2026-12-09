@@ -6,13 +6,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[完整接续档](notes/2026-12-08-GAPS-before-fixed_mordell_inert_order-5cab01f974bc.md)；旧覆盖及全部未付量词保留。
+此前完整页面保存在[完整接续档](notes/2026-12-08-GAPS-before-gaussian_fixed_content-71ec330b04df.md)；旧覆盖及全部未付量词保留。
+
+**R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions**（已证明）：[完整证明](results/R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions.md)。任一固定有理 Mordell 源 G 的原 Gaussian 标记 rational content 满足 m_I(J_r)=o_G(r)：小除点固定第三平方类，与原 [z]₃、[z−1]₂ 合成有限个光滑 genus2，Northcott–Faltings给有限性；更一般变化 J 的两标同时除数 m_M,m_I 必须 H/min(m_M²,m_I²)→∞。四原 B_r=Z^p、r≤Dp 因而在全部 p 同余下 Gaussian 标记最终 p-primitive。双惰 r=p 行另付有效 p>2^128：两套精确 Lattès doubling 高度误差47/23、四固定两次迭代证件使两canonical heights差>1；SS模p匹配与小源高度强同一源值，矛盾。r≠p 两原点全primitive；r=p 换固定G并在torsion底多一层，付所有真实pole的全split，得到full4 Kummer；p11单位行普通full2，固定c=2深1参考给普通full4，均pD分裂。普通类群不预设消失，不能作为整体排p。
 
 **R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field**（已证明）：[完整证明](results/R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field.md)。四固定 CM 真同指标 B_p(G_d)=Z^p>1 的点阶 t=ℓ 或2ℓ 中，进一步完整排掉 ℓ≡1 mod3，故剩余大素 ℓ 必须在 Eisenstein 域惰。取 αᾱ=ℓ，P=αG、P′=ᾱG 的两个 norm-one V 值及 doubling/有理2扭平移积；任何非单位因子都令同一原 [6n]G 形式化、故 J_p 接触同一 j(A_d)。π_q² 非标量时优化 jet 迫因子总深度有界，余因子在模 p 只给±号，得到固定有限 k 值表。精确双矩恒等式恢复有限几何点表；用 p 处两相反非零 ℓ-CM 线与 rational2扭平移迫所有 G_Q 仅置换 [3]P、[3]P′，因此其和下降到固定有限 M_d(Q) 表。Tr α 与 Tr(ζα) 同时有界，矛盾 Nα=ℓ→∞。此处 ℓ 非另一个异常系数；不假 fine6 局部取向，不扫原 p。仍保留惰性 ℓ、一般 r/p 无界与全部 G1 变化输入。
 
 **R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md)。四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。
-
-**R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks.md)。两原有理 CM 标记的新分裂极点在实际好约化处有 w_LN|d_q，故原 p^t 除法的高度首常数由 1/2 提升为 Mordell 3、Gaussian 2。进一步任 m、任充分大分裂 r|m，找到同一 G 约化精确阶 r 的真极点 q_r，精确 d_q/w_L=u+v_q(m)、(N−⟨v_q(m)⟩_N)log q_r≤2r ĥ(G)+C；不同 r 给不同 q_r，含 q=r 时 étale 腿证明。Gaussian 最大分裂 r 强 q_r>r 且 q_r∤m，故任惯性素因子、任指数都满足 N log max(r,Q_N)≤2r ĥ(G)+C。直接排除 h(J₀)<(w_L/2−η)log p 的真实 Lattès_m(J₀) 的 split p（p|m，P⁺m<2p−1 或 m 平方自由），无 missing-character/秩前提；并给任 N 次幂×squarefree 指数及高余数补偿消费者。一般大源高度与无合适分裂指数仍未排。
 
 ## 2. 仍须证明的原命题
 
