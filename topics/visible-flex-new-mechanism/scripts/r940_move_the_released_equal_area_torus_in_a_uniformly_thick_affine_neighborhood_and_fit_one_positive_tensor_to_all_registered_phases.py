@@ -38,7 +38,7 @@ E=orth()
 class Base:
     def __init__(self,p):
         self.f=Physical(p)
-        a=np.load(p/'exactly_anchored_material_shears_and_one_endpoint_midpoint_tensor_on_the_positive_pairs.npz')
+        a=np.load(p/'exactly_anchored_material_shears_and_one_endpoint_midpoint_tensor_on_the_positive_physical_pairs.npz')
         self.layers=list(zip(a['axes'],a['decimal_controls']))
     def fields(self,t,q):
         u,d=sync(t);z,J=map_at(u,q,self.layers);W=self.f.at(u,z)
