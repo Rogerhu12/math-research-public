@@ -64,3 +64,24 @@ amp亲读run48236780204：05:32:31.393149423@9582a642a1259bf4109c0a54324bef26c44
 matching亲读48236836334：05:33:02.429104285@9ad6351138a4256b2561abf7157c6acdf6cb9ac6 (148073903948)，05:33:28.504473516@573f4717fa66b4ee1e1bceeacf19c1e319767d57 (148074129239)，05:34:20.531264192@89f4c5483c63f2127e120df4c4238e77c7f58166 (148074490246)。48236842401两part：05:33:01.724882176/05:32:59.963847015@9ad6351138a4256b2561abf7157c6acdf6cb9ac6 (148073924433/148073924771)。五次双规均同。此前第五层及北长领完整接于9ce070593d7b793bfe0974cb0d17d468636ee79e原118note。
 
 05:17–05:31共享core403只root退避探针，05:31:41恢复；native05:30及public raw/blob仍不可用，不计pull，期间继续完整推导。
+
+## 05:38以后接续
+
+下列pure均是真正重新checkout/pull后的读规；两blob仍为上方原值。
+
+| UTC | 完整HEAD | Run / job | 读者 |
+|---|---|---|---|
+|05:46:18.299498|11630fbe95300d86bcd1cb49f97314d285daeb1f|48227060959 / 148079514724|matching/global|
+|05:57:06.292433|bbd03b50c6722785001ffb659b020945e593fd37|48227060959 / 148084093025|root，复系数WF CAS后|
+|06:02:41.307631|c611150dfcd8337084d618cc77bf1eb01fb8a131|48227060959 / 148086386528|matching，3776收据CAS后|
+|06:06:15.814272|c76a0d12d41f25cb73b6ee8c6405e38b16c215f9|48227060959 / 148087966986|root/amp/global，amp新WF CAS后|
+
+新13364片复系数的5次actual pull由root逐次亲读，完整job/纳秒UTC/HEAD及两不变blob见[3ace776c固定证明](https://github.com/Rogerhu12/math-research-public/blob/3ace776cab4bb1d658e727a2499e62c2aa104782/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R627-direct-complex-material-coefficients.md)。四part于05:58:15–16@b4c70fbe、join06:01:28@01f614d27dd9b0dd9412152279d566a19eaaa30d。初版YAML零job不计pull，也未有科学执行。
+
+matching10次新有号谱/第7层的实际pull和12件artifact完整HEAD、UTC、两规核对见[6465fa3a原始收据](https://github.com/Rogerhu12/math-research-public/blob/6465fa3a226d37537b7a0b88d323c1e5b165b83d/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R618-signed-north-observations.json)，由matching全部亲读。此前实际3776正式5d0ae0fd，不把旧job回读重复计。
+
+amp正翼首次4syntax失败attempt确有pull（原科学未执行），修后4+1actual及其HEAD完整见[6e5a4b3f固定证明](https://github.com/Rogerhu12/math-research-public/blob/6e5a4b3f3f068cfe763bf75cfd0f18fdf5e75a97/topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R623-two-positive-wing-forms-on-the-original-material-trials.md)，amp逐次读规。新Gram/DWR48241154175的两part06:06:57.525007446/06:06:58.281832744均@331de60743de2dba6346e641dd4335d4033a1563；join148088713367于06:07:59.561141796@a99dc731，amp亲读双规同，完整HEAD将随该科学正式稿登记，未将短号冒作完整收据。
+
+matching第8层run48240711618四次亦亲读双规原同：148086790191于06:03:35.195685260@0ce09e792a55ea64c4d7141571b73e391999df93；148086955029/148086955129于06:04:02.286907094/06:04:02.774528081@33bf1994d8edd89f60227ceadbb5780cdf75b6a7；148087552551于06:05:22.094618604@91a3cab40fd2d3cf227bf600288fec8d2c89a977。其完整100对图只新增94–98缺图，已成原图没有重跑。
+
+06:06:17.954781实际容量tree6925d46c567d460f067665291d3c559315fdcc9b、18372 blobs、199345926B、余654074B。根复系数证明及之后小笔另计。native05:46与amp06:04:21继续不可用；Git实际拉取在已授权runner完成。旧job返回“Only jobs from the current attempt”的403是尝试选择错误，改用最新job后成功，非共享限流；未记作新的科学失败。
