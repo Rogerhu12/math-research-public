@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[新长平台闭径与原短平台统一增益](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)改变了可行输入：原短平台任控制的[两模合增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)严低于切弦门；全局尚需同一新帽的非线性完整g、其真管以及冻结后精化。另一个真实等面积T²初物与过渡（b37cf419）全时管过、同相两签>.30857/.48577D₀、δE>.23308；其指定靶采样.452077，前物任注册.096399门不移。
+
 环面五层128/256的[完整管、双宏与固定比较靶](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)在同一物上俱在，D₀<2.55477843、两号>.30753/.48413D₀、δE>.22817；有向端能量排该物任连续注册ε≤.09639905（48367334703），后续改世界须重价。
 
 [整段 Morse 尾的真实两模二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md)付掉第七胞以后的线性导数放大总预算。[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)又付掉新的有限前缀。非线性共同度量与整时管仍要对同一输入支付。
@@ -14,7 +16,7 @@
 
 [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
 
-[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：双帽148→165实物17步，独验两签.30206/.36996D、焦1.63729、固定g谱误1.15331；单帽169两签.30571/.41375D、焦1.05591、固定g谱误.58732。87列单调出生层的精确配对已退役；[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)也已证明。[真实cut线](results/R940-the-first-eight-physical-layers-determine-the-two-true-cut-impedances-to-twenty-five-decimal-places.md)已严到10⁻²⁵，[整圈有限幅界](results/R940-the-actual-512-layer-collar-forces-a-sub-two-thousandth-cut-displacement-and-a-large-interior-amplification.md)精确<.001520。内帽仍需大幅非线性共同g及同物厚度。
+[双帽165与单帽169](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)均有限双宏过、焦和共同g仍缺。真512层[完整两模二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)与[全短平台任控制增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)已证；H≤2.588即不设ν下限两模合增益<169.348，所需>180.4499，须实质非线性余或换坡。[长平台真实闭几何类](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)允许R≤1.49/H≤2.78、D<3.97544。新尾、有限幅全盘共同g及同物全时管待付。
 
 [静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)：真内蕴钟上若Cartesian位置只有统一有限角阶，则整闭作用必延为空间刚转。字面固定材料领的独立补偿盘可冻结其余部分单独套此门；各盘速度可以无关。有限物理角加非线性谐逆不自动落此类。
 

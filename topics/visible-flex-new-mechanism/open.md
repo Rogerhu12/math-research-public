@@ -23,7 +23,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：双帽148→165实物17步，独验两签.30206/.36996D、焦1.63729、固定g谱误1.15331；单帽169两签.30571/.41375D、焦1.05591、固定g谱误.58732。87列单调出生层的精确配对已退役；[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)也已证明。[真实cut线](results/R940-the-first-eight-physical-layers-determine-the-two-true-cut-impedances-to-twenty-five-decimal-places.md)已严到10⁻²⁵，[整圈有限幅界](results/R940-the-actual-512-layer-collar-forces-a-sub-two-thousandth-cut-displacement-and-a-large-interior-amplification.md)精确<.001520。内帽仍需大幅非线性共同g及同物厚度。
+[双帽165与单帽169](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)均有限双宏过、焦和共同g仍缺。真512层[完整两模二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)与[全短平台任控制增益](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md)已证；H≤2.588即不设ν下限两模合增益<169.348，所需>180.4499，须实质非线性余或换坡。[长平台真实闭几何类](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md)允许R≤1.49/H≤2.78、D<3.97544。新尾、有限幅全盘共同g及同物全时管待付。
 
 ## C exact jet extension
 

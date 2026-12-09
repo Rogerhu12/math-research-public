@@ -376,3 +376,5 @@
 - [Weighted derivatives and directed characteristic cones for the full negative-curvature rim](results/R940-weighted-angular-derivatives-and-signed-characteristic-cones-continue-the-new-negative-curvature-gamma20-band-toward-the-soft-cap.md)
 
 - [Installation-circle height ceiling and complete diameter of two new outward-reference classes](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md).
+
+- [Uniform interior gain for every control on the former short polar platform](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md).
