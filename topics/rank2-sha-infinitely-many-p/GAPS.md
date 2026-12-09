@@ -1,11 +1,11 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1525 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1526 及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
 
-## R1524–R1525：当前继续推进的两个固定输入
+## R1524–R1526：当前继续推进的两个固定输入
 
 R1524 将原全纯迹准确下降到三个固定四次有理映射
 $$
@@ -49,7 +49,22 @@ B_\nu^2\mathscr L_{400}^{\iota}
 $$
 所以原通常主部无限会迫使每个 $B_\nu'(0)=0$。更具体地，若 $f_\nu$ 是这一真实全局测试的整有限类向量，则对每个 $\nu,m$，完整范数 $p^{2m}$ 壳上的角对数加权和属于 $p^{2m}$；直接的有限 signed 同余给此精度，不需要对变动角色假设统一斜率误差。
 
-七处完整 wild Fourier 组合精确筛出第二 split 坐标，所除的仅为七的幂。**正在证明这些全局 theta 向量能在共同的 $p$ 整标架中相加，以及所得完整壳截面有可读的非零系数。** 局部 induced 向量在一个矩阵上的值不等于相应全局 theta 值；单独把每个角色缩放为整，也未建立联合整归一。[R1525完整证明](results/R1525-balanced-seven-characters-fix-the-original-curve-and-its-finite-signed-congruences.md)
+七处完整 wild Fourier 组合精确筛出第二 split 坐标，所除的仅为七的幂。[R1525完整证明](results/R1525-balanced-seven-characters-fix-the-original-curve-and-its-finite-signed-congruences.md)
+
+R1526 已补齐联合全局整归一。固定的有限旧 Schwartz 向量通过同一个 Heisenberg 标架成为一张 CM 曲面上的代数 theta 截面；任意七幂挠点的对称提升兼容拉回。对完整范数 $N=p^{2m}$ 壳，取真整映射
+$$
+\iota_q(Z)=D\,\operatorname{adj}(M(q))(0,Z)^{\mathrm t}.
+$$
+固定的 $D$ 清旧格分母并含因子二，所有拉回于是属于同一刚体线丛 $\mathcal M_N$，其次数为 $D^2N\deg(\mathcal L|_C)$。原通常主部无限会迫使
+$$
+\mathcal H_m=\sum_{q\in\mathcal P_N}
+ \left(\log_p(Y/\bar Y)-\log_p(X/\bar X)\right)
+ \sum_{\epsilon\in\mu_6}(\iota_q\circ[\epsilon])^*s_q
+ \ \in\ p^{2m}H^0(\mathcal C,\mathcal M_N).
+$$
+这是整张截面的系数条件，由七幂挠点的稠密约化推出；没有除一个研究素数的插值行列式。每项的实际 division/Jacobi 有理矩阵已经写出，各自核上的极点先由同项除法函数消去，保留的只有共同原点极。
+
+**当前任务是从这个真实完整矩阵抽出一个低于 $2m$ 的系数赋值，并使研究素数无穷。** 各项零因子不同不自动给线性独立。无角对数权的整壳本来有精确质量抵消，因此不能借一个未经原投影的高权中心值替代最后加权读取。[R1526完整证明](results/R1526-a-common-integral-elliptic-section-for-all-balanced-seven-tests.md)
 
 ## R1518：先保持整个通常主部“有限”的目标
 
