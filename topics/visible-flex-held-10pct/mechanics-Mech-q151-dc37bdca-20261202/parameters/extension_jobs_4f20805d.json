@@ -1,39 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 532,
+  "batch": 533,
   "jobs": [
     {
-      "name": "H080-fixed-sync-return310-ten-steps-493-short-trial-tiles-native-cycle",
-      "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d.json",
-        "--request-sha256",
-        "004f40f2f8f851e2cfcc11df31a848c09b9dce4663b56d0b2cdbff3d7c5198f7",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "read-H040-soft-free270-after-the-516-K20-ancestry-continuation",
-      "script": "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+      "name": "retain-historical-reception-source-signatures",
+      "script": "measure_registered_historical_reception_source_signatures_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_soft_free270_after_the_516_K20_ancestry_continuation_4f20805d.json",
+        "{task}/parameters/measure_registered_historical_reception_source_signatures_4f20805d.json",
         "--plan-sha256",
-        "3a1ed613bfbf755c52ac6979510a11ab71984cb13ac19da8040071af8115cc4e",
-        "--grid-dir",
-        "{grid}",
+        "7ba10ac563b7bdcd5250cf2998e49543a605620d577aeeee50f0e6bc29034a13",
         "--out",
         "{out}"
       ]

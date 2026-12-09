@@ -241,8 +241,8 @@ def restore_catalog_locations(task):
     return len(pending)
 
 def main():
-    if os.environ.get("CASE") == "rules-refresh":
-        print("rules-refresh: no numerical archive restoration requested")
+    if os.environ.get("CASE") in ("rules-refresh", "retain-historical-reception-source-signatures"):
+        print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return
     from argparse import Namespace
     from restore_additional_completed_reception_programs_4f20805d import run as restore_additional_receivers
