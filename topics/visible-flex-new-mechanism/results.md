@@ -185,3 +185,5 @@
 - [真实紧窗23/20核心及两个平端的闭厚回转参考](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：reach≥.36、D<3.60、两线性角模与实经长余>.0188同时成立；非线性宏幅仍欠。
 
 - [新紧窗整核连续法管与旧陡坡的严格闭面预算排除](results/R940-the-changed-compact-cores-have-continuous-normal-pipes-and-the-old-steep-cores-fail-the-closed-port-budget.md)：48296659910真Arb两核全管.27、真L/E；原两坡4各真足κ>4.86，违反外平圆强制rho≥R/4。当前改低坡并实际补经长，非闭物完成。
+
+- [Compact thick two-frequency annulus with an all-angular inverse and a closed isometric bending](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md). A uniform high-mode gap and the weighted two-tail inverse give an exact thick isometric family with distinct images. The same-phase $0.30D_0$ displacement remains unproved.
