@@ -460,3 +460,5 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 - 2026-12-09 23:11 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记完整Greville转移与未通过的平方校正；新增.github正局部径积分工作流，从第五个六控末态81789f38实际续接，目的为消除非局部系数相消，完整物理及闭XYZ门不放宽。H已按真实末物缩写并全文归档，继续全幅与全域共同g。
 
 - 2026-12-09 23:16 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增.github联合幅/六径控原生工作流；直接恢复第五真末物81789f38并在完整J加入幅约束响应列，保持原物理/全Gauss/实际闭XYZ接受门，继续幅度而不重复旧固定幅选择。
+
+2026-12-09 23:26 UTC. Native 48425949758 completed all 512 cells on the fifth 81789f38 state: actual static relative error ≤1.204165e−7, reach ≥.24828448, D<2.078080. [Certificate](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md).

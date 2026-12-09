@@ -503,3 +503,5 @@
 - [Verified first controlled material on a whole embedded sphere](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md). The true d0d4 material and finite world yield all-point relative Gram error ≤1.850332e−7 and reach ≥.2308328; the earlier fixed-beta mass is independently replaced.
 
 - [The actual negative shoulder past the protected circular characteristic interval](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)
+
+- [Whole fifth minimax sphere on its own frozen material](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md). The continuous relative Gram operator error is ≤1.204165e−7 and the whole two-sided reach exceeds its own D/10 by .04047656, from native state 81789f38.
