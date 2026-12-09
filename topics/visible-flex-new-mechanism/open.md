@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[全相同面积真物形及两网全外盘](results/R940-the-complete-polar-shear-is-priced-in-two-actual-tangent-frames-and-the-curvatures-can-vary-with-the-whole-tube-and-area-preserved.md) D₀<8.096、全t管.82、同末相δmat>.3019D₀、δE>0；真负肩/平极盘共同g。48197556375的实际位置列面积漂≤4.45e−16，旧6材图全拒；48198230925的6相真实空间高度双网均降，末整面积能7.9570736→7.9569766，完整剪切仍大。 下一实物需改高误所在整个平面边界/曲率分布，不能将改变材料纬标签计作新的物理位形。
+[两最大内禀平盘的严格面积障碍](results/R940-the-maximal-intrinsically-flat-disks-in-the-two-thick-moving-spheres-have-different-areas-under-every-registration.md)：48199209111将原同面积厚球两端各平盘面积差封为>.65166428，任意重注册不能精确等距；未给1ppm下界。保留全管.82、同相双宏、两个真共同负肩和既有六步。下一输入须实改完整极盘/连接环。
 
 ## C exact jet extension
 [第三物真实同相双宏](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)：$D_0<9.657117$，$\delta_{mat}>2.9162103$，$\delta_E>1.1973787$。已证六层全时嵌入；49时同991材共同谱 .212382，任SPD有限表下界 .156207。48180737026续全49实形/材；[六signed-distance全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)已证。[双剪二阶材链](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)已修正；[旧三物负曲率质量](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)有向分离。[真实环面5,427列微分](results/R940-all-5427-shape-and-common-metric-columns-differentiate-the-signed-focal-pencils-rolling-pairs-and-log-metric-on-the-real-torus-data.md)在七相93材上逐行核了7,812行，两号焦、滚动、整log、弦的一次差分归一误均小于 $1.46\times10^{-10}$。全管阈与1ppm仍开。

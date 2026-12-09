@@ -113,3 +113,8 @@ Astra-new-mechanism-4fe8b2c7-20261202。原48197912919/J147942436166在2.978秒�
 Astra-new-mechanism-4fe8b2c7-20261202。原文复核Hwang2003 Prop2.3及Engman2006 pp.227–229 Prop2.1/Cor2.2：斜率／极盘总曲率充要判据限定经典旋转像／等变嵌入；Engman2002 v1较宽字面陈述不可据此排本题非旋转内在S1载体。直接公式定位额外空间假设，文献链接及范围已入新笔记；不重复已核撤稿，不把未获全闭解写成否证。继续原联合及真实D/r后继。
 
 2026-12-09 00:44 UTC　[全相同面积真物形及两网全外盘](results/R940-the-complete-polar-shear-is-priced-in-two-actual-tangent-frames-and-the-curvatures-can-vary-with-the-whole-tube-and-area-preserved.md) D₀<8.096、全t管.82、同末相δmat>.3019D₀、δE>0；真负肩/平极盘共同g。48197556375的实际位置列面积漂≤4.45e−16，旧6材图全拒；48198230925的6相真实空间高度双网均降，末整面积能7.9570736→7.9569766，完整剪切仍大。
+
+
+## 2026-12-09 00:50 UTC 完整平盘分量的端点有向证
+
+[两最大内禀平盘的严格面积障碍](results/R940-the-maximal-intrinsically-flat-disks-in-the-two-thick-moving-spheres-have-different-areas-under-every-registration.md)：48199209111将原同面积厚球两端各平盘面积差封为>.65166428，任意重注册不能精确等距；未给1ppm下界。保留全管.82、同相双宏、两个真共同负肩和既有六步。下一输入须实改完整极盘/连接环。

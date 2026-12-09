@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[两最大内禀平盘的严格面积障碍](results/R940-the-maximal-intrinsically-flat-disks-in-the-two-thick-moving-spheres-have-different-areas-under-every-registration.md)：48199209111将原同面积厚球两端各平盘面积差封为>.65166428，任意重注册不能精确等距；未给1ppm下界。保留全管.82、同相双宏、两个真共同负肩和既有六步。下一输入须实改完整极盘/连接环。
+
 [全相同面积真物形及两网全外盘](results/R940-the-complete-polar-shear-is-priced-in-two-actual-tangent-frames-and-the-curvatures-can-vary-with-the-whole-tube-and-area-preserved.md) D₀<8.096、全t管.82、同末相δmat>.3019D₀、δE>0；真负肩/平极盘共同g。48197556375的实际位置列面积漂≤4.45e−16，旧6材图全拒；48198230925的6相真实空间高度双网均降，末整面积能7.9570736→7.9569766，完整剪切仍大。 仍余真正外帽；近期物理波只改圆角，平极外轮廓未变。
 
 [全闭逐材同面积新族](results/R940-one-exact-material-area-form-on-the-whole-large-motion-sphere-preserves-the-two-negative-annuli-and-both-macroscopic-bounds.md)保两张各宽.04的共同负肩和两个真平极盘，D₀<8.088、全时reach≥.82、同相δmat>.30221D₀及δE>0。48193729920/J147927929535/A16233335266复用491相盒。两完整环的余剪切等价于det=1下tr−2≤10⁻¹²/(1+10⁻⁶)，尚无此界。 原8.2228分离包未过，联合横半径和高度后的有向价支付的是同一族。
