@@ -1,0 +1,29 @@
+name: Complete Mordell torus cosets
+on:
+  push:
+    paths:
+      - '.github/workflows/rank2-complete-mordell-cosets.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/scan_complete_mordell_torus_cosets.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  published-ranks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read the comparison script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+          persist-credentials: false
+      - name: Read the fixed complete generator tables
+        uses: actions/checkout@v4
+        with:
+          repository: JohnCremona/ecdata
+          ref: 6fedd3ab463a70e52061ebc0b04832ad19fd2e01
+          path: cremona-data
+          sparse-checkout: allgens
+          persist-credentials: false
+      - name: Classify complete quadratic and cubic cosets
+        run: python topics/rank2-sha-infinitely-many-p/scripts/scan_complete_mordell_torus_cosets.py cremona-data/allgens
