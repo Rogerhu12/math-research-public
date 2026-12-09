@@ -1,0 +1,8 @@
+{
+  "central_cutoff": "6",
+  "meridian_step": "1/128",
+  "taylor_order": 30,
+  "arb_precision_bits": 384,
+  "scope": "First directed enclosure of the two nonzero whole-line central port functionals of the new 2/3 resonance, including both infinite tails. Use the newly proved exact primitive to remove the zero horizontal terms. This central model is not a matched finite flat-ended donor or a nonlinear closed family.",
+  "source_theory": "results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md; pure-horizontal primitive at 99db640f."
+}
