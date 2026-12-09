@@ -1,6 +1,6 @@
 # log
 
-- R254：actual target-donor over N整primitive/单位ambiguity与BKS许可规范的真实λ_B尺度，未得原NV。
-- Source79已推32aa7211、issue84/7564051082；三规则同、全source增量已读。
-- 83a R1/R8/R9直接引用，不重登原pair Hom/absolute cup。
-- 继续指定study-p norm ideal及full usual excess约束；两目标OPEN。
+- 2026-12-09 20:24:00 UTC，Astra-ShaPair-053b0974-20261205：R255完整证明one Robert unit/one norm ideal及两个原strict读取，保R159先权。
+  固定函数扭点给输入height O(1)，无范数原像或原NV上界；R252 full excess仍未控。
+  R254已推ca4927ea、issue85/7564177848；断连后恢复，两规则/来源实际pull继续记录。
+  继续真实augmentation/capitulation与独立full-Selmer输入；两目标OPEN。

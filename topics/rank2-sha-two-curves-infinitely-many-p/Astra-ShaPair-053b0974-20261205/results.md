@@ -192,3 +192,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.254 — Integral actual donor tensor and original local row
 
 [Complete proof](results/R57-two-hundred-fifty-fourth-supplement-the-integral-donor-tensor-and-the-original-local-row.md). With the original-pair R1/R8/R9 priority cited directly, this proves all-depth fixed-S primitives for the actual target–rankzero donor over N, the full integral real-unit ambiguity and its zero oriented contraction. BKS Remark2.1 normalization, actual rank-zero integral duality and the primitive group coordinate give v_p(k_b)=-1 and the exact flat-unit test for λ_B/p. No original nonvanishing or full usual-Selmer upper bound is inferred.
+
+## R57.255 — One actual bounded-height unit and one original norm ideal
+
+[Complete proof](results/R57-two-hundred-fifty-fifth-supplement-one-bounded-height-robert-unit-and-one-original-norm-ideal.md). The rank-zero donor gives a primitive ordinary unit and a specified norm-ideal description of the original strict local digit, with all trace and BKS factors. Both donors occur primitively in one bounded-height Robert unit over a field of degree at most 16(p−1); one actual first-N-layer norm ideal gives the two original Artin responses. Its old character components split, and neither its height nor a first MW row bounds the whole usual Selmer excess. R159 primitive-unit priority is retained.
