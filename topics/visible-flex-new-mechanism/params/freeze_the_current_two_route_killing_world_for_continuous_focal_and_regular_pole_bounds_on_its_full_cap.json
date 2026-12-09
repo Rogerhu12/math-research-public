@@ -1,0 +1,15 @@
+{
+  "current": 48331458362,
+  "world_artifact": 16300005519,
+  "sha256": "7c746f55bf3b4f24471d4096a37723485fa089da47ed548e2abfd090ac1c84a5",
+  "source": "e00292cc8ccb9c344467a1d3e4df7379fa4184f7",
+  "groups": [
+    0,
+    1,
+    2,
+    3,
+    "pole and output material boxes"
+  ],
+  "radius": "101/100",
+  "dense_physical_parent_is_continuous_proof": false
+}
