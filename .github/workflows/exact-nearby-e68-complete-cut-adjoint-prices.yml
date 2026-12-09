@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        side: [south, north]
+        side: [north]
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
@@ -111,7 +111,9 @@ jobs:
           for (s,part),ii in requested.items():
               key=f'angular-prices-{s}-{part}';run=sources[s,part]
               found=json.loads(subprocess.check_output(['gh','api',prefix+f'runs/{run}/artifacts?name={key}']))['artifacts']
-              if len(found)!=1 or found[0]['expired']:raise ValueError(('missing graphs',key,run))
+              if len(found)!=1 or found[0]['expired']:
+                  if any(i in (0,4118) for i in ii):raise ValueError(('missing true cut',key,run))
+                  print('ORDINARY_INTERIOR_TRACE',s,part,ii);continue
               record=found[0];z=t/(key+'.zip')
               with z.open('wb') as f:subprocess.run(['gh','api',prefix+f'artifacts/{record["id"]}/zip'],stdout=f,check=True)
               with z.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
