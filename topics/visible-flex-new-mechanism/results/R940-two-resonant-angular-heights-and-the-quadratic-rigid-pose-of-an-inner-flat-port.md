@@ -48,3 +48,29 @@ $$
 =\int (|Du|^2-|Dz|^2).
 $$
 At angular phase $\phi$ the compensated displacement of this horizontal plate is $(R_{-\phi}-I)c_0$, since $R_\gamma$ commutes with a planar rotation. This concerns the material displacement of this plate. The entire installed closed body still needs both signed material comparisons, unmarked image motion and its own uniform tube.
+
+## Exact cancellation of the horizontal products
+
+Write $a=A_2$ and $b=A_3$ for the two radial coefficients of the first-order horizontal fields. Their equations give $a''=(w'/w)(a'+3a/r)$ and $b''=(w'/w)(b'+8b/r)$. For the contribution from the horizontal dot products alone, angular projection of the two polar derivatives gives
+$$
+P_h=-7a'b'/12,\quad 2Q_h=(4a'b/3-3ab'/4)/r,\quad T_h=-2ab/r^2.
+$$
+For $S=(-4a'b/3+3ab'/4)/(rw)+2ab/(r^2w)$, differentiation using the two preceding equations yields
+$$
+(P_h+2Q_h-rT_h')/(rw)=S',\qquad 2Q_h+T_h=-wS .
+$$
+Thus this entire contribution to $(\tau,c)$ on a truncated interval $[a_0,b_0]$ is $(S(a_0)-S(b_0),-[u(b_0)-u(a_0)]S(b_0))$. On true flat ends $S$ tends to zero if $f_j,f'_j$ are bounded: both $A_j$ and $A'_j$ are $w$ times bounded factors. The only surviving terms come from the vertical products:
+$$
+ P_v=-f'_2 f'_3/2,\qquad 2Q_v=(3f'_2f_3-2f_2 f'_3)/(2r),\qquad T_v=-3f_2 f_3/r^2 .
+$$
+Consequently replacing $w$ by $\lambda w$ at the radial **linearized reference** gives $\tau(\lambda)=\tau(1)/\lambda$ and $c(\lambda)=c(1)$ for these normalized height variations. These identities give coefficients of a possible two-parameter branch. They do not grant an interval of nonlinear amplitudes.
+
+## A lever limit independent of the size of the attached rigid cap
+
+For a genuine inclined inner plate with unit normal $n$ at angle $\alpha\le\pi/2$ to the outer axis $e$, let $b_0$ be its center and $c_0$ the horizontal component of $b_0$ relative to the axis. Under the compensated angular phase $\phi$ the relative rigid rotation is $R_e(-\phi)R_n(\phi)$. Its quaternion has scalar part $1-2\sin^2(\phi/2)\sin^2(\alpha/2)\ge0$. Its angle $\delta$ therefore satisfies $\sin(\delta/4)=|\sin(\phi/2)|\sin(\alpha/2)$. The center translates by a distance $2|c_0\sin(\phi/2)|$. Choose as a comparison rigid motion the half-angle rotation about $b_0$ followed by half the center translation. Every inner and outer rigid material point lies within initial diameter $D$ of $b_0$, since this center is in the convex hull of its joining circle. If $\eta_\phi$ bounds the actual compensated material displacement on the active annulus, then
+$$
+ \frac{\delta_{\mathrm{mat}}(\phi)}D\le
+ \frac{\eta_\phi}D+
+ |\sin(\phi/2)|\left[\frac{|c_0|}D+2\sin(\alpha/2)\right].
+$$
+This upper bound uses one actual ambient rigid comparison. It applies with an arbitrarily large rigid cap. In the limit of negligible relative eccentricity and active-annulus displacement, a relative tilt of at least $2\arcsin(0.15)$ is necessary for the required material ratio.
