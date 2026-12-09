@@ -1,28 +1,29 @@
-name: Price the whole terminal oval and the two axial polar geodesics
+name: Test all folded mirror-axis paths on the first inverse polar reference
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-free-cylinder-reference-with-a-two-curvature-macroscopic-terminal-waist.json
+      - topics/visible-flex-new-mechanism/computations/20261209-k-sign-regions-and-fold-budget-for-the-inverse-polar-cap.json
 permissions:
   contents: read
 jobs:
-  price:
+  fold:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_whole_oval_waist_flux_and_both_axial_polar_paths_of_the_free_cylinder_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_sign_regions_and_backward_projection_budget_of_the_actual_mirrored_polar_path.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-free-cylinder-reference-with-a-two-curvature-macroscopic-terminal-waist.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_whole_oval_waist_flux_and_both_axial_polar_paths_of_the_free_cylinder_reference.py
+            /topics/visible-flex-new-mechanism/computations/20261209-k-sign-regions-and-fold-budget-for-the-inverse-polar-cap.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: python-flint==0.8.0
-          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_whole_oval_waist_flux_and_both_axial_polar_paths_of_the_free_cylinder_reference.py topics/visible-flex-new-mechanism/computations/20261209-free-cylinder-reference-with-a-two-curvature-macroscopic-terminal-waist.json report
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_sign_regions_and_backward_projection_budget_of_the_actual_mirrored_polar_path.py topics/visible-flex-new-mechanism/computations/20261209-k-sign-regions-and-fold-budget-for-the-inverse-polar-cap.json report
       - uses: actions/upload-artifact@v4
         with:
-          name: terminal-oval-and-axial-polar-tests
+          name: complete-mirrored-path-fold-budget
           path: report/
