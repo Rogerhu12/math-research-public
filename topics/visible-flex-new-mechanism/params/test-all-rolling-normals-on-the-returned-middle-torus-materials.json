@@ -14,5 +14,11 @@
     "19/20"
   ],
   "source": "34cea85fe03c3c207f84fa9fa61a7bef12de46a0",
-  "cpp": "bf2b64cd1ec98b301725a6dad497ae0711ab6dbc"
+  "cpp": "bf2b64cd1ec98b301725a6dad497ae0711ab6dbc",
+  "source_load_receipt": {
+    "run": 48222994770,
+    "job": 148027620495,
+    "completed_scientific_points": 0,
+    "reason": "clarabel import required by the original registered material loader"
+  }
 }

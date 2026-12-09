@@ -283,7 +283,7 @@ jobs:
         run: |
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_enclose_true_middle_phase_positions_of_the_moved_material_torus_and_test_all_rolling_normals_by_rational_chord_slabs.py)" = 34cea85fe03c3c207f84fa9fa61a7bef12de46a0
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_enclose_true_middle_phase_positions_of_the_moved_material_torus_and_test_all_rolling_normals_by_rational_chord_slabs.cpp)" = bf2b64cd1ec98b301725a6dad497ae0711ab6dbc
-          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
       - name: Evaluate dyadic raw feet and the two-sided normal inequalities
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_enclose_true_middle_phase_positions_of_the_moved_material_torus_and_test_all_rolling_normals_by_rational_chord_slabs.py
