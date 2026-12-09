@@ -19,8 +19,8 @@ vector<EB> read_boxes(string file,int count){
     char extra;if(f.read(&extra,1))throw runtime_error("unexpected extra certified boxes");return ans;
 }
 bool excludes0(I x){return x.l>0||x.h<0;}
-struct Cell{int a,b,j,k,l=-1,h=-1,tag=0;EB f;};
-vector<EB> cells;vector<Cell> world_tree;vector<int> heads;
+struct FootBlock{int a,b,j,k,l=-1,h=-1,tag=0;EB f;};
+vector<EB> cells;vector<FootBlock> world_tree;vector<int> heads;
 const int NC=8,NA=48,NS=337,NU=256,NH=NC+NA+NS,NR=2*NH;
 int make_tree(int a,int b,int j,int k,int tag){
     int p=world_tree.size();world_tree.push_back({a,b,j,k,-1,-1,tag});
@@ -38,7 +38,7 @@ bool positive_chart(const EB&e){
 }
 bool strict_projection(const V&d,const EB&e){return excludes0(dot3(d,e.es))||excludes0(dot3(d,e.eu));}
 map<array<int,4>,bool> chart_cache;
-bool chart(const Cell&a,const Cell&b,int i,int j){
+bool chart(const FootBlock&a,const FootBlock&b,int i,int j){
     if(i==j)return positive_chart(a.f);
     int lo=min(a.a,b.a),hi=max(a.b,b.b);if(hi-lo>68)return false;
     int left=0,right=NU*3;for(int c:{-NU,0,NU}){
@@ -54,7 +54,7 @@ bool chart(const Cell&a,const Cell&b,int i,int j){
 }
 long long calls=0,ordinary=0,direction_count=0,jacobian=0,leftover=0;ofstream residual;
 void inspect(int p,int q){
-    calls++;const Cell &a=world_tree[p],&b=world_tree[q];V d=subv(b.f.x,a.f.x);I D=length_sq(d);
+    calls++;const FootBlock &a=world_tree[p],&b=world_tree[q];V d=subv(b.f.x,a.f.x);I D=length_sq(d);
     if(D.l>0){
         if(D.l>(4*sq(r)).h||(D-2*r*I(max(mag(dot3(d,a.f.n)),mag(dot3(d,b.f.n))))).l>=0){ordinary++;return;}
         V n=cross3(a.f.n,b.f.n);

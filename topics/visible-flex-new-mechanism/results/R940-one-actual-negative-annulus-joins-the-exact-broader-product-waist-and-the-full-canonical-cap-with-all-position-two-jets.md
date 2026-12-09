@@ -35,3 +35,9 @@ For an already embedded closed $C^2$ hypersurface with strict focal margin, the 
 The exact-curve correction and both signed focal matrices were enclosed on all $48\times256=12,288$ closed rectangles. All passed at $r=1.01$ on their first test. The centred diameter upper bound for this entire piece is $9.860228109035676$. The two already certified soft disks have the larger upper bound $10.045003$. The product waist and the mixed nonlocal pairs use the new directed boxes at this identical join.
 
 Run 48320036704, job 148359730577, artifact 16293447810 (9,559,345 bytes, SHA-256 `3a3e29139c3b07bd88bc1f758718a4f6e2ef166065a738336590dd50ad87e9d1`). Source commit `b045da8202800ff6270ef931fb54b91e45f92082`, trigger `41bb6cfbc696da43d2d580e141d315957acaf684`.
+
+### The prescribed shoulder metric in the single physical position
+
+On each defining rectangle, express the two derivative vectors of the biquintic position in the same Bernstein bidegree $(5,5)$. The scalar products then have bidegree $(10,10)$. Subtract the target entries $1,0,C(s)^2$ in that coefficient representation before taking their ranges. The computations enclose the exact radial profile by a ninth-order Taylor polynomial and a uniform tenth-order remainder on each original radial cell, with the incomplete-beta ramp evaluated in its Bernstein basis. The exact Fourier-edge difference and the compact true-waist correction are added to both tangent vectors before testing the two positive matrices $10^{-6}g\pm(G-g)$. Any unresolved subrectangle is saved with its address and interval for all three relative residuals.
+
+The first nonlocal executable (48320521457) stopped during compilation due to a name collision with the shared interval geometry library. No pair assessment ran in any of its four parts. The next executable changes the local record name and consumes the identical 12,288 certified shoulder rectangles.
