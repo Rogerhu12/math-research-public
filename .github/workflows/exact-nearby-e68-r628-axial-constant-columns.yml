@@ -1,0 +1,94 @@
+name: Evaluate the true polar Jacobi fields from axial translation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-axial-constant-columns.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_axial_constant_columns.py
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify current rules and parse the price reader
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Check the existing physical inputs
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16277541760 --jq .digest)" = sha256:70e23565604705e26579e15a920eb0e1c8c7dfc8aea219cecbbd034fe20c6872
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16280875303 --jq .digest)" = sha256:cf8b036aec45bd2cd217238f1bc785a58b00fb92823242d46aebcfc75097ea14
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16272197177 --jq .digest)" = sha256:1485af238ea39c3420b008a1e763ddb40121e2ae78a88a60d91862563e537370
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16263876127 --jq .digest)" = sha256:1979616bada7d117f38ae33243f8ac14a80cde7a75a70afacf718db97f7874e8
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16281137145 --jq .digest)" = sha256:809db9d2b67ce3de9a0daf03b0eb4d0fde4500c9fee9b503b080d358386d274e
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16283469403 --jq .digest)" = sha256:d38796e38b0a427c600e8b0df26f20119741789ef01a763fb38d512d26d66c3c
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48290726169
+          artifact-ids: 16277541760
+          path: ${{ runner.temp }}/data/caps
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48295941269
+          artifact-ids: 16280875303
+          path: ${{ runner.temp }}/data/segment
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48282257017
+          artifact-ids: 16272197177
+          path: ${{ runner.temp }}/data/rank
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48262051428
+          artifact-ids: 16263876127
+          path: ${{ runner.temp }}/data/fields
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48300654656
+          artifact-ids: 16283469403
+          path: ${{ runner.temp }}/data/stencil
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48285954951
+          artifact-ids: 16281137145
+          path: ${{ runner.temp }}/data/meridian
+      - name: Price both full constant columns and the three polar controls
+        run: |
+          python "$SCI" "$RUNNER_TEMP/data" "$RUNNER_TEMP/axial-polar-columns.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-axial-polar-columns-${{ github.run_id }}
+          path: ${{ runner.temp }}/axial-polar-columns.json
+          if-no-files-found: error
+          retention-days: 7
