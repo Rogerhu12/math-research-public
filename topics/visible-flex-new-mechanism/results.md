@@ -111,3 +111,5 @@
 - [Complete waist-to-waist distance over all cap depths](results/R940-the-whole-radial-distance-between-the-two-long-waist-points-exceeds-their-extrinsic-chord-and-two-tangent-budget.md).
 
 - [Short-cylinder two-marker motion, removed inertia and tube margin](results/R940-a-shorter-cylinder-still-carries-the-two-material-marks-and-a-positive-removed-inertia-variation.md).
+
+- [局部弱弧通量](results/R940-an-angular-interval-of-the-actual-waist-controls-every-later-positive-latitude-through-the-two-sided-codazzi-flux.md)给任角区间同一正纬圈的完整二阶必要式，并严退第三实际候选。
