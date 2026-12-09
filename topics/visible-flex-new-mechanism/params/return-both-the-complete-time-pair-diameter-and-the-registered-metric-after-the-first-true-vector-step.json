@@ -1,0 +1,9 @@
+{
+  "actual_parent": 48279781125,
+  "job": 148218955483,
+  "artifact": 16271232894,
+  "artifact_sha": "5953d9f0f72453f24f394181759643bb5277c62f50ece25cf4462a54aaf7864c",
+  "source_revision": "a3eea0f6d4256e28cd2b4a89ac798dc98b345d90",
+  "acceptance": "strict decreases in all-time-pair half log and measured complete metric peak with both rolling systems, curvature and directed macro",
+  "recompute_prior_solver": false
+}
