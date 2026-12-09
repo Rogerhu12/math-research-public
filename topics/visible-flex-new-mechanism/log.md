@@ -75,3 +75,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 48291602747/J148260214152/art16278695882全完成，最大半径比仅2.028667，区别旧全线>1e28。T1.1/f1/4/左坡4有限焦.974743、T1.15/f0/左坡4为.948834，实际核高.300413/.316584；两模端线与未平端传递力均保存，不冒实际刚座。接下来实际新连接控制同时追两模和真世界几何，不能把有余的中央核算成完整厚环。
 
 - 2026-12-09 11:35 UTC / C：[新宽肩完整帽](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)实际11步48291436721，独立焦1.311411、两号球1.132849/1.139172、log1.467114，曲率与度量仍需下降。后继锁实际11步系数与同一负段。
+
+## 2026-12-09 11:37 UTC — 真实改变初形并保同面积、全管与双宏
+
+[有向新族](results/R940-a-new-equal-area-torus-movie-has-a-larger-initial-body-a-uniform-rolling-reserve-and-both-strict-endpoint-motions.md) 的初径上界2.65521983、全时厚度>.2670418922、同末两签>.3065979790/.4717844755D 与绝对像动>.0835356647。两端的有向面积/平均曲率积分与真标均来自48292271109。另一个[十步物形与297控制共同靶](results/R940-ten-world-and-positive-tensor-steps-and-twelve-directed-anchor-balls-on-the-twice-offset-moving-torus.md)独立完整g降到.446188，尚有焦/球1.008294/1.007922；已按所存真热足进入连续物理回退48292558379。新初形上的共同g另付。
