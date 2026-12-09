@@ -35,6 +35,9 @@ jobs:
             echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
             sha256sum "$p"
           done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
           name: registered-pair-chord-boost-48322536883
@@ -60,7 +63,7 @@ jobs:
               assert len(b)==raw['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
               pathlib.Path(name).write_text(json.loads(b)['files'][name])
           PY
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python true_antiparallel_chord_endpoint_search.py
       - uses: actions/upload-artifact@v4
         if: always()
