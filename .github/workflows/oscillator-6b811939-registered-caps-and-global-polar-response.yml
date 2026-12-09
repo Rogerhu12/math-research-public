@@ -1,0 +1,55 @@
+name: Use two registered exact polar and flat local geometries on the entire physical hemisphere
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-registered-caps-and-global-polar-response.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read actual current project and both subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules sparse-checkout set --no-cone /README.md /topics/visible-flex-larger-amplitude/README.md /topics/visible-flexible-closed-surface/README.md
+          git -C rules checkout main
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Fetch the original immutable native physical word
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48286288017
+          artifact-ids: 16274595875
+          repository: Rogerhu12/math-research-public
+          merge-multiple: true
+          path: archived
+      - name: Verify pure code and evaluate both the whole training and independent check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, urllib.request
+          oid="98d084fb0d309c38a35919e664c68119d7e40e09"
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+oid,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"User-Agent":"flat-cylinder-registered"})
+          with urllib.request.urlopen(req,timeout=90) as res:
+              body=base64.b64decode(json.load(res)["content"])
+          assert len(body)==44170 and hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()==oid
+          for name,data in json.loads(body)["files"].items():
+              assert pathlib.PurePath(name).name==name
+              if name.endswith(".js"):
+                  pathlib.Path(name).write_text(data)
+          w=list(pathlib.Path("archived").rglob("physical-word.json"))
+          assert len(w)==1
+          ans=subprocess.check_output(["node","--max-old-space-size=3400","new_both_ends.js",str(w[0]),"6","8"])
+          result=json.loads(ans)
+          assert result["whole"]["steps"]==8 and result["gauge"]["steps"]==6 and result["word"]=="57fdb5fe926d48194da6ca03c86d1459b415cee978c1024471bad4499891751c"
+          print(ans.decode().strip())
+          print("full terminal stdout",len(ans),hashlib.sha256(ans).hexdigest())
+          PY
