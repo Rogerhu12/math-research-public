@@ -17,3 +17,16 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 23:07原生磁盘满、git add无法写loose object；已推结论的临时manifest清理后仍0bytes。当前ray完整稿和五记录仍保留；用根规则8小文本API继续，恢复后同步原生。双仓actual pull最新23:07:37/43且三README无变。密度稿无点态绝对结论；随后全τ交比限制和唯一127诊断，持续原open。
+
+## 本次完成：type_character_kills_torsion_crossratios
+
+**R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants**（已证明）：[完整证明](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)。全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。
+
+根端逐项核CM→LT严格坐标、实际E[p²]两次深校正、upper break界、低权线及log/exponential误差。Flórez已刊JNT213(2020)Th5.5.1和§5.4(60)给所有单位的原导数，输入v_M≥2已满足；trace仅N倍角、误差trace∈pO_K。neighbor的12次central norm通过Siegel乘积及明确非零W系数生成，不除p。
+
+本次实际同步：run48414366706/job148744320129 actual git pull --rebase：公2026-12-09T23:07:37Z已读0e91c1a645ade3b6e0b7e9c448d3580420daefbe，私2026-12-09T23:07:43Z已读f2f6b9993a3c2b579d5035227d0103036934501c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+合并ray稿已用API推527fa7f7d317766a94ecc2481d3ee18fa11ba508。23:09仅清理已确认clean且无未推提交的私仓临时克隆，恢复约877MB；已将API提交的原生临时副本核对后清理，现接回native public pull/push。private最新实际回执23:07:43工作流，旧私仓本地路径已删除可重建，QUEUE远程进行中保持。本条明确放弃原交比/neighbor作为τ非零来源；height转非几何unit，aux转原r点态或孤立p，global专职原全量词。
+终端补充回执：2026-12-09T23:11:20.267794+00:00 actual git pull --rebase；public 已读8fca1a050c3c2ced263894efb6124ee51aed51a3；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。

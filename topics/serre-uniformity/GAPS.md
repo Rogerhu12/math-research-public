@@ -58,6 +58,8 @@
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 
+[原交比与neighbor的类型读数](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)现已证：全原Nns像和非quadratic own-p型中，这整批几何units的W分量在实际τ行上恒零；ν≥2更为local p次幂。故它们不能支付virtual-unit非零输入。仍须其他原virtual units的非零读数，或独立排除相容的ordinary/type-ray商；此结论没有把所有全局单位的读数一并判零。
+
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
@@ -103,6 +105,8 @@
 **R2119-rational-polarization-degrees-detecting-the-original-cartan-levels**（已证明）：[完整证明](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)。同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。 
 
 ## 3. 路线判断与登记边界
+
+**R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants**（已证明）：[完整证明](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)。全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。
 
 任大D/U、原浅极、变化原projective域的指定类群分量及原点特殊增秩仍未全面排除。最新全部层积已可用rad(T)，真正首逃/整个W只已在selected split处降低费用；selected-inert共振cusps的完整后续稿正核。外q窗内仍需同β同s同位排除，不得以别的频率或单独范数替代。
 

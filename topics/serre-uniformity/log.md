@@ -334,3 +334,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 指定p5(12)、[J]₃=[2p^j]在原三次预解域的正S单位范数平方空间给无ordinary类数假设的ray字符。整J>1728且K=−3D0有全r|D0的选定Frob乘积1；任有理J、单r的原K，每个ℓ2(3)、5≤ℓ<p²/4且K-inert时ω=nθ−12m在Lℓ是rational scalar×square。全部m个辅助素产生独立字符和至多六个2/3局部sign值，旧Gaussian/dyadic比较素的相对上密度≤2^-mΣ binom(m,u)min(1,6/2^(2+u))≤(3/2)(3/4)^m。每有限筛仍留无穷比较素，不给r点态或绝对p界。
 核验与边界：核正S单位维数、dyadic Hensel与ternary相对方类；小惰素原good-twist Hasse trace0使真实mod3项目Frob为transposition，已有quartic-resolvent的精确比平方把它传至Hilbert行。各正unit在S3 closure保持独立，kernel→d个fixed-coordinate符号满射；任prime-to3 quotient只余M，Gaussian及辅助quadratic比较域不含M，故平均合法。补明确式(1)并引R2042/R96旧源，不把密度消费成个体高度。
 实际pull回执：run48414366706/job148744320129 actual git pull --rebase：公2026-12-09T23:07:37Z已读0e91c1a645ade3b6e0b7e9c448d3580420daefbe，私2026-12-09T23:07:43Z已读f2f6b9993a3c2b579d5035227d0103036934501c；根/题/私根README blob核对无变。
+
+2026-12-09 23:10:37 UTC / Astra-serre-272e3495-20261206：results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md完整证明及接续记录同步。
+全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。
+核验与边界：根端逐项核CM→LT严格坐标、实际E[p²]两次深校正、upper break界、低权线及log/exponential误差。Flórez已刊JNT213(2020)Th5.5.1和§5.4(60)给所有单位的原导数，输入v_M≥2已满足；trace仅N倍角、误差trace∈pO_K。neighbor的12次central norm通过Siegel乘积及明确非零W系数生成，不除p。
+实际pull回执：run48414366706/job148744320129 actual git pull --rebase：公2026-12-09T23:07:37Z已读0e91c1a645ade3b6e0b7e9c448d3580420daefbe，私2026-12-09T23:07:43Z已读f2f6b9993a3c2b579d5035227d0103036934501c；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:11:20.267794+00:00 actual git pull --rebase；public 已读8fca1a050c3c2ced263894efb6124ee51aed51a3；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
