@@ -1,5 +1,5 @@
 {
-  "source_commit": "9044dda40d4db8bf93edb00a2995d4c20584f546",
+  "source_commit": "cc8614f3a958a491374affa8b5565d94da6af666",
   "parent_run": 48212993486,
   "parent_artifact": 16242417064,
   "archive_sha256": "baa24e9d6edc4d4f7e6ccc6030802031fed8930e516dca1149227822bbb6b4cb",
@@ -100,5 +100,58 @@
       -0.018
     ]
   ],
-  "recovery": "intrinsic Delaunay triangulation of the same physical PL metric; initial original P1 chart had negative faces in run 48215213638, so no common-chart comparison existed"
+  "recovery": "intrinsic Delaunay triangulation of the same physical PL metric; initial original P1 chart had negative faces in run 48215213638, so no common-chart comparison existed",
+  "shapes": [
+    [
+      4,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      5,
+      0,
+      0,
+      0.018
+    ],
+    [
+      5,
+      5,
+      0,
+      0,
+      0.018
+    ],
+    [
+      3,
+      18,
+      0.8,
+      0.7853981633974483,
+      0.018
+    ]
+  ],
+  "spacers": [
+    [
+      0.0005,
+      0.001
+    ],
+    [
+      0.002,
+      0.001
+    ],
+    [
+      0.0075,
+      0.001
+    ],
+    [
+      0.025,
+      0.001
+    ],
+    [
+      0.0075,
+      0.01
+    ]
+  ],
+  "changed_physical_field": "strictly concave exponential relaxation of the physical slope from the original Cauchy variation to one constant value; both initial jets retained"
 }
