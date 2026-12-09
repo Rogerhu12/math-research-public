@@ -208,3 +208,7 @@ The fixed Bernoulli multiplier and two integer Mahler corrections remove the mov
 ### After R57.208
 
 The balanced auxiliary 5-power family preserves each original positive target factor. The original vanishing implies all first derivatives in every genuine finite dihedral packet vanish, with the actual varying ordinary root included. The full source Fourier fiber and the integral two-Hecke construction now fix the meaning of the joint congruences. What remains is a surviving target first-log sum in such a genuine packet, with its actual vector content; Finis controls the moving Katz donor units but does not supply that survival. Arbitrary delta functions of the full quaternion class space cannot be substituted for vectors in V_A.
+
+### After R57.209
+
+For every finite collection of ordinary Gaussian auxiliary primes with unit donor masses, the entire target quadratic tensor is the rank-one square of the genuine original one-prime first digits. A nonzero quadratic coefficient in a larger horizontal product already requires one of those digits. The compatible measure may be nonzero at finite-order characters while all its first augmentation coordinates vanish. The two-place fixed-level trace retains its two norm-line terms. Prove actual first-digit survival or an unbounded small order moment; adding auxiliary axes alone gives no such inference.

@@ -802,3 +802,7 @@
 ## R57.208：平衡Gaussian角色、真实共同源纤维及整Hecke投影
 
 [完整证明](results/R57-two-hundred-eighth-supplement-balanced-gaussian-ring-class-characters-and-the-two-original-first-moments-on-a-common-source-fiber.md)。在同disc3原target上变5幂辅助角色，primitive两因子、真实ordinary root及同一finite-list Katz校准均明列。原一阶零迫所有辅助分支、任意代数old vector的一阶零；同一theta源的Fourier反演只冻结inner source class，保完整target sum。两个真good Hecke算子在V_A内给整角色投影与全深整数测试。Finis在实际study p给cofinite donor单位和共同τ单位。root核Chan原TeX无bar的非prime定义后修正草稿kernel；尚无同一原一阶在无穷study p非零。
+
+## R57.209：全horizontal二次平方与两个辅助处的完整迹
+
+[完整证明](results/R57-two-hundred-ninth-supplement-the-horizontal-square-root-of-the-two-gaussian-tame-hessians-and-the-complete-two-place-trace.md)；[四sector整数证书](scripts/r209-two-norm-kernels-and-euler-signs.mjs)。任有限Gaussian辅助集合保真partial augmentation与水平Euler signs，全original target二次tensor是原各单素数JB的一个rank-one平方，含全部对角及mixed项。两个独立局部迹的完整四项恒等有两个必要norm-line修正，双kernel仍恰12右单位；先降固定层后证明全q^i r^j系数。root全文读，唯一一次完整25-bin checker核两个壳；无新的无限研究p非消失。外部ordinary projection与rational horizontal定理的精确范围见[来源核对](notes/fixed-probe-diagonal-derivative-and-horizontal-nonvanishing-source-scope-20261209.md)。
