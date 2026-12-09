@@ -1,0 +1,6 @@
+{
+  "precision_bits": 160,
+  "cells_each_bend": 40000,
+  "waist": "positive oval at t=-399/401 and t=49/50",
+  "source_commit": "ff5bc6a6785a8b5c49c6f80a154fd233dbd3e35b"
+}
