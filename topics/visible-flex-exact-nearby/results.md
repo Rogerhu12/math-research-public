@@ -27,3 +27,5 @@ actualpull18:05:33.448415Z@d46c50a2d0a7c1efed2984ef79b4fc3fa38ec4b5（CAS后pure
 - **[局部Darboux补偿](notes/2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md)** c6cd7bfe已证明两原分部式、全部[qτ]边及cut过渡、正权投影的合法性与高返回、flat连接项和typed行列式导数。原P6导跳不能直接充H−1测试，换C²V仍须全盒价；不声称uniform数门已成。
 - **新闭高列真实回代已经完成**：run48353309315全7job、四normal/transposed参考响应；内部I/P6两端全价和同源ZH已成。[同场完整账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)追加62b9ddc2/99902dd1。真G#减设计反应两ray已分正负，仍需真实X/Y/同连续Z/六原低物理行与phase的联合后验；低ZX实小，不能假设抵消高ZH。四低native动作已双成、六低实体行已投。旧S/source/y不转赋。
 - 最新root亲读actualpull17:40:00.593011367Z@e4cad6b70ff8667e1eb2cbe2cd052809c785b63f，两README原同；新c全部25次和BK7次逐次原记录见台账。**余61970自身逆、uniform强Gauss球、完整raw零/aux消除及同一固定g全时族的双真开握/可见/全Euclid/reach门继续。**
+
+- **R634 已证明：完整双轮廓材料钟传播**，原R607两向/两角号/mean全部保，输入带.0023749到末端压力/高度带.0018024，范<1.30e7；真实帽输入与61970仍另接。[定理与完整证明](results/R634-two-contour-material-clock-propagation.md)。
