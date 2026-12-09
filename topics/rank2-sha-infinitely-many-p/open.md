@@ -4,6 +4,19 @@
 
 [本页在R1484前的完整归档](notes/2026-12-09-open-before-R1484-93f20194e93e.md)保留全部此前公式、未决入口及更早归档，只有相对链接基准作了调整。以下把当前最直接的任务放在前面；归档中的未决命题仍可继续使用。
 
+## R1499–R1500：完整原标记的正密度约化与惯性局部的四系数入口
+
+R1499 对原 $E_{225}$ 的固定反实非挠点 $P'=[\delta]P$ 证明：任取固定 $D$，有正密度的惯研究素数 $p$，每个配有 $D$ 个不同惯辅助素数 $\ell_j$，使 $\operatorname{ord}(\widetilde P')=90p^j$ 且 $90p^j\mid\ell_j+1$。全部 $648$ 个真导子 $90$ 标记、$12$ 个实因子的符号和整 primitive quotient 均已处理；$j=1,2$ 时整张 Miller/Vélu 表同时给固定点的实际 CM 多倍值。未强迫 $v_p(\ell_j+1)=j$，也未判定这个完整加权乘积的幂剩余。[R1499](results/R1499-prime-power-reductions-of-a-fixed-point-with-the-full-robert-marking.md)
+
+R1500 在整 BKO 局部直和中证明原 Robert 类局部被 $t^2$ 整除。令原二次系数相对整本原基的赋值为 $s_p$；$s_p<\infty$ 等价于原首导非零及通常主部有限。权 $\binom{j(g)}2\chi(g)$ 给实际两单位根式，Hamilton 范数输入仅差固定单位幂；全局余陪集完成后才取局部，保留全部 old、tame、wild 权。首次非零层的次数、纯分歧及 Kummer 跳跃已算清，完整层与最后有理单位范数层分别处理。[R1500](results/R1500-the-local-quadratic-robert-derivative-and-its-four-coefficient-test.md)
+
+目前最具体的充分条件是 $s_p=0$。设 $q=p^2,\ Q=q-1$，在所述整 Honda 坐标上，$J(T)=\sum g_nT^n$ 为原固定 Robert 有理对数导数的完整 old 迹。则
+$
+s_p=0\quad\Longleftrightarrow\quad
+g_{3Q}-2g_{(p+2)Q}+g_{(2p+1)Q}+2g_{(p+1)Q}\not\equiv0\pmod p.
+$
+这不是任意替代序列：四项来自原单位数字、实际平滑标记和精确有限域权和。须证明其在无穷研究 $p$ 上非零，或改在更深层证明 $s_p$ 有限。正在将该完整迹作固定有理微分的 Cartier 降阶，并比较真实环类 CM 迹；未完成的转换与整体形式函数非零均不充当指定数字非零。
+
 ## R1496–R1498：已完成的原Miller比较、固定壳范数及全部平移零分量
 
 R1496把原$(7)$平滑Robert首导的完整两根式整下降到$B_n=K(\mathfrak f p^n)D_n$，在辅助惯素数保留恰好的$p$进余量和真正两点平移。其首邻Vélu范数的常数逐配对消去，得到完整带$\chi$权的old标Miller乘积。第一层的$i$重数主除子经Weil互反给出原首导的完整剩余；没有丢掉一个$p$次幂，也没有将单项替代全乘积。须证这一个指定乘积在无穷研究$p$处非幂。[R1496](results/R1496-the-marked-inert-robert-residue-and-its-first-isogeny-miller-formula.md)
