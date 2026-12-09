@@ -68,3 +68,12 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - [R628两原危险方向的完整Gauss二次作用](notes/2026-12-09-e68bc6c3-R628-directional-polar-response.md)d2a5751a末节：全4119body、两free-cut、两完整polar和真实metric，原未归一q作用<1.859465e−11/1.802771e−11，范数归一<2.313290e−12/2.304520e−12；run48250759159/art16257669457。相对于原2.6e−18线性投影，这仍未证明收缩。
 - [R623原有序主型余量](notes/2026-12-09-e68bc6c3-R623-physical-principal-weights-for-the-two-material-reactions.md)51b2869c：1942真元，Q*RQ/35 debit<5.999995e−8、旧lower pivot>3.21135e−9；正/负原ray未消负源平方<9.258640e−7/.0002869961。完整两维有向反应另由新4段有序RHS继续，未把源范数充作Schur。
 - [R630完整物理双时间返回buffer](results/R630-a-two-temporal-buffer-for-the-complete-physical-negative-wave.md)c8e33f92/有理aff462ec：同R607的未shear波含双ρ/双角/两mean及每次U3；P≥1024，含两W半权/两Γ，J600000/700000的全部返回误<6e−6/1.31e−17。实际原物理负带传播、两短根层及宽.000093曲率源→.000135真label配反置双Duhamel；不假设反ρ指数相似有界。前N30/36/42个材料有序项的额外截断误<1.694e−7/2.812e−12/1.8e−17，各项仍在全P上，finite矩和polar匹配未省。
+
+
+## 08:11接续：实际线性差、两q二次与同metric均值
+
+- [R628全角raw−typed真实方向](notes/2026-12-09-e68bc6c3-R628-actual-raw-to-type-linear-response.md)e44fbdf8：用原完整弱N_A作乘积测试和两解析尾，全H1′<1.243669e−16、原355<3.160742e−17、两q归一<8.474224e−19/8.488304e−19。原参数/北比例/χ及两cut全保，原constant与面积密度和高shoot另列；48255760560/art16259074892。
+- [R628两完整Darboux二次作用](notes/2026-12-09-e68bc6c3-R628-two-complete-darboux-second-variations.md)310a7a8f：真正双分部、全部4118个P6 qτ内跳与free/polar边界，把两q归一上界降至2.049113e−12/1.923028e−12；48257708052/art16261951320。真实body ∇h²×q Hess仍主导，未证明Newton收缩；原完整q Hess/jumps轻件已留。
+- [R623两个encoded压力的完整有序逆](notes/2026-12-09-e68bc6c3-R623-ordered-material-inverse-on-the-two-turning-pressures.md)01d6e5c3：4新段、104原signed段、全部物理边框/2witness/8passive，给两ray有号区间[.00004644540698,.00008788078360]和[.00042054434965,.01090106606204]。这是其明确定义的encoded源。原X/Y装配已包含这些中心，不能从bf421f1d的K再扣一次；实际双残差按完整b₀恒等式继续。48253021863/art16259793483保全部7次pull。
+- [真beta频率换位及完整单足edge](notes/2026-12-09-e68bc6c3-R617-true-beta-frequency-commutators.md)d1e272bb/edc07774：真正CDF的L∞导换位界3.274/L，准确6j≤Wj<6j+2.55；实际Φ<23400/Ψ<1.92e9产生L^-2非交换费。完整single-Hardy-foot Galerkin U与exp(i∫A)的两W半权误在J2^29/L2^28<.000732614511、J2^32/L2^31<.000011447102；全Fourier complement已价，没有换成I+i∫A或完整双时间矩。
+- [R631同metric、同规定旋数的精确面积mean](results/R631-an-exact-area-mean-at-the-prescribed-rotation-on-the-same-metric.md)2dfad286/有理5caec45b：在原R607南正翼以真实紧支scalar φ、唯一|e|<4.2e−9令全Gauss面积mean=0，原g、negative全波/feet/phase、两gauge/两真帽不变。原mean<1.952e−12、有号导>.0004775、增Hess<.000177。只闭该一行，正翼其余Jac与源改变；原完整1.220e−15不搬到新点。Root独跑20项有理门通过。
