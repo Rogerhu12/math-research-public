@@ -29,3 +29,9 @@
 原Gauss方程的水平本原分母有8n log n+O(n)的Mahler高度；固定有理特化后至少7n log n量级不能被原a_n分子吸收。用奇p几何测度的非零有理极限和p=2的准确估值，证明同一1/2特化在原Néron坐标确有无穷非整素数。它们仍可能来自inert或移动水平因子，不能算作原Mellin判据的无穷p。并给处处竖直Gauss整且复1/8阶整的明确超越反例，固定Bost入口尚缺的水平条件。[完整证明](results/R1535-two-fixed-tests-for-the-fourth-order-zero-of-the-original-ordinary-mellin-transform.md)。
 
 实际同步：2026-12-09 13:32:46 UTC，Actions run 48313438642 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2de2e8d5acb82ae639df72efbc4b7ba4d9359be8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1536：三条原环面线的有理对合及完整中心化系统
+
+在固定π1296上保留原(-648,-2592)、(2500,225)、(-200,-180000)三对，范数60元素q²=-60的完整投影权为1/240与1/720。算尽2、3、5位及19位真轴，六维压缩满足W*W=1−T²；加正规化子成十二维。非平凡old射线上确有非零移动质量及原标下一阶对数，但中心化后该右端为零，任意三条补空间读数均可延拓。故已算的真实算子关系不强制三条native导数之一非零，保留所有参考项后仍需新算术输入。[完整证明](results/R1536-a-rational-involution-and-its-full-centered-system-on-three-native-toric-lines.md)。
+
+实际同步：2026-12-09 13:32:49 UTC，Actions run 48313438642 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ce0ca68f53b7fa0fa07b5db6907dc0a87c2fdd5a**；相对前次已读提交，根 README 与本课题 README diff 均为空。

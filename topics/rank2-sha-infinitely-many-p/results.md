@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1536（三条原环面线的有理对合及完整中心化系统）**。在固定π1296上保留原(-648,-2592)、(2500,225)、(-200,-180000)三对，范数60元素q²=-60的完整投影权为1/240与1/720。算尽2、3、5位及19位真轴，六维压缩满足W*W=1−T²；加正规化子成十二维。非平凡old射线上确有非零移动质量及原标下一阶对数，但中心化后该右端为零，任意三条补空间读数均可延拓。故已算的真实算子关系不强制三条native导数之一非零，保留所有参考项后仍需新算术输入。[完整证明](results/R1536-a-rational-involution-and-its-full-centered-system-on-three-native-toric-lines.md)。
+
 - **R1535（两个固定构造读取原ordinary Mellin四阶零）**。对同一完整648点原G构造K(Z,W)上的固定Gauss方程及Q上的固定Bernoulli标量级数。任一充分大ordinary p处，两者各自整性均与原C_p在X=0有四阶零等价，不需Artin生成或非Wieferich假设。Gauss方程在inert p的半径损失O(p^{-2})可求和，复加法坐标为1/8阶整函数，但有移动水平分母；标量Bernoulli级数确实消去周期和Euler因子，却是Gevrey四阶、复收敛半径零。任一原ordinary非整性足证整个通常主部有限；尚需这种研究p无穷。[完整证明](results/R1535-two-fixed-tests-for-the-fourth-order-zero-of-the-original-ordinary-mellin-transform.md)。
 
 - **R1534（原Robert导数的全局单位饱和与本原类数）**。把原完整torsion Robert单位真正norm到F_n=K(E[p^n])D_n；其物理η共轭格自由，两个真实权X=χ、Y=jχ的Kummer像分别为0及原d_p的准确尺度。令h=min(n,vp(d_p))，则e(U/C)[p^n]含O/p^n⊕O/p^h；所有old惯性和根单位均付清。保持同一wild群，仅对p′ tame子域作Möbius组合的class-number formula，给有理本原单位指数等于本原普通类群阶，故k_n≥2(n+h)。任一n的k_n<4n足证整个usual主部有限；它也读取d_p有限但非单位的估值。无wild度数清分母，未将总阶等式变成类群的elementary-divisor等式；仍需无穷研究p的实际上界。[完整证明](results/R1534-the-original-robert-derivative-in-the-global-unit-lattice-and-the-primitive-class-group.md)。
