@@ -128,3 +128,29 @@ distinct literal inputs plus 40 AST entries. Both failed prechecks,
 tracebacks and every byte outside the two replaced arrays are unchanged.
 The complete net saving is 84453 bytes. Each replacement retains its full
 pin, hashes, paths, index mapping and restoration schema.
+
+## Four further exact duplicate receipts, before the new optical consumers
+
+The four full originals remain pinned at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Each original was also equal to
+its current file immediately before replacement. Its complete
+current_input_receipts array equals complete_current_file_receipts in its
+own unchanged scientific sibling; AST_receipts is the exact ordered
+projection recorded in the replacement. Global checked the entire
+byte-for-byte reverse reconstruction before each sequential push.
+There are zero discarded unique inputs. All other bytes, scientific
+results and recorded failures are unchanged.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Unchanged scientific sibling blob | Replacement commit / blob / bytes | Net bytes released |
+|---|---|---|---|---:|
+| low193_balanced_endpoint_ci/run-44721851908-1/execution.json | 743dcf6b22358a8a49f74f4d675f29355bc6b578 / 52500 / 8036e47a2c3ae6bd6a159ea70f3bcd4e6f0f484ca19ab96cde8b48a3bef9a0a9 | 19127d901a70e5ab3f7d022adb06e72aab5be192 | 4a885910ee5ff829d1a35a486cacafc66119e209 / 1c539815af069b8db7cd75078450ed4c4bc34319 / 29166 | 23334 |
+| low_family_atom_floor_ci/run-44721682192-1/execution.json | 99e4bfa4466f7350780e26120bfdadfdaac381d7 / 54394 / 0270e1f67c700372dfbb1d29ef6c5974ad335a15093ba3ee3c3e266e1da3aa70 | aa6356ebf961b0ca90993bfe2daee0efde408a73 | 931fcb1f5a0d6fbbdfd0fe0fed5769aca94e7356 / 6d76edb74fc4508e5ff6c445a242aebb6e8da254 / 29635 | 24759 |
+| low_family_budget_ci/run-44716804300-1/execution.json | 7d462027d0e367608f348e3da18e152b1de36f3e / 53896 / 0226f5dbd51dc39b15baf0f9ced827830e120953d881dff04c91fa95a82aefb8 | dcbf1c93052b903b79c4ba1c84e03451e45c8686 | e92b528bb5aa85fa67e580ca26206a1906e458b5 / a278c334403c62e766fb233cdcf6bdf666d1dbdf / 31765 | 22131 |
+| low_family_budget_ci/run-44724797559-1/execution.json | 650f90812b00f96c7aeb5da032f38e765bc7708d / 54537 / bf1c7ca033bbf42ede66a9affb79e497cdd78a2aa7f044420f3a3353617b8682 | a84b85fa13d017ca1e5c7a1187c34a9e5c1f3b09 | 6f5546ba0b4b712b12776a29127403ba2199a1fe / 2b88ad3fa123e5db18e2c4f16ffcd794c821193f / 29354 | 25183 |
+
+The net release is 95407 bytes. Each replacement preserves the full old
+path, ordinary pin, byte count, SHA256, sibling path/blob, complete array
+hashes, field schema and zero-based index mapping. Restore the old schema
+from that fixed original or its exact sibling projection before using an
+older consumer. No mathematical producer or completed calculation was
+repeated.
