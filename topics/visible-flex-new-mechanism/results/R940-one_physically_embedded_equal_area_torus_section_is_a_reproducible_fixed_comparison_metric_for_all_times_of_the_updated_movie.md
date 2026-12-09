@@ -92,7 +92,7 @@ The second reference at knot 26 can itself be taken as the initial image with ex
 
 Let $H$ denote the Dirichlet energy matrix of harmonic representatives of the two unit-period cohomology generators of a torus. It is positive definite with $\det H=1$. For any periodic trial corrections of the same generators, their measured energy matrix $M$ gives $H\preceq M$. Taking the inverse and conjugating by the quarter-turn gives $M/\det M\preceq H$. Both estimates apply to every real linear combination of the generators. A constant rescaling of the world leaves this two-dimensional energy unchanged. A continuous family of material registrations induces one constant action on integral cohomology, so the same class can be compared at two physical phases.
 
-The actual quintic splines of the $128/256$ world at knots 140 and 0 and the reference at knot 150 were integrated using dyadic periodic trial corrections of both unit-period classes. The directed tensor Gauss rule with its full cell remainder used respectively 6,699, 7,262 and 6,699 terminal cells in the recorded order (physical 140, physical 0, reference 150). For $v=(11,12)$ it gives
+The actual quintic splines of the $128/256$ world at knots 140 and 0 and the reference at knot 150 were integrated using dyadic periodic trial corrections of both unit-period classes. The directed tensor Gauss rule with its full cell remainder used 20,660 terminal cells across the three integrations. For $v=(11,12)$ it gives
 
 $$
 \frac{v^T H_{140} v}{v^T H_0 v}>1.21336643584,
