@@ -25,6 +25,33 @@ def accepted_controls(data, accepted):
     return controls
 
 
+def transfer_weighted_certificate(note, reduced, full_controls):
+    import r940_certify_the_full_orthogonal_procrustes_lower_bound_from_interval_coordinates_by_a_rational_positive_matrix as score
+    ids = np.asarray(note["stations"], dtype=int)
+    labels = np.asarray(note["coordinates"])
+    if len(set(ids.tolist())) != len(ids) or not np.array_equal(reduced["material"][ids], labels):
+        raise ValueError("the stored weighted material labels belong to another reduced state")
+    numerators = note["numerators"]
+    den = note["denominator"]
+    if not np.array_equal(reduced["real_macro_weights"][ids], np.asarray(numerators)/den):
+        raise ValueError("the reduced state and its certified material masses disagree")
+    labels = [[endpoint.exact(v) for v in row] for row in labels]
+    out = []
+    for t in (0, 1):
+        if full_controls is None:
+            shifts = [[Q(0)]*3 for _ in labels]
+        else:
+            C = [list(map(endpoint.exact, array)) for array in full_controls[-1 if t else 0]]
+            shifts = endpoint.value(C, labels, 15, 9)
+        base = note["complete_endpoint_boxes"][t]
+        if len(base) != len(labels):
+            raise ValueError("partial certified weighted position table")
+        out.append([dict(center_box=[[str(Q(a)+d),str(Q(b)+d)] for (a,b),d in zip(box["center_box"], delta)],
+                         euclidean_error=box["euclidean_error"]) for box,delta in zip(base, shifts)])
+    bounds = score.certified_score(out, numerators, den, endpoint.sqrt_enclosure)
+    return dict(**bounds,labels=note["coordinates"], world_boxes=out,numerators=numerators,denominator=den)
+
+
 def main():
     baseline = read_json("current-centered-materials-and-affine-image-motion.json")
     cover = read_json("entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json")
@@ -96,6 +123,16 @@ def main():
                D0_upper=str(initial), terminal_diameter_lower=str(terminal), delta_E_lower=str(image),
                delta_mat_lower=str(material), macro_margin=str(margin),
                display=[float(v) for v in (initial, terminal, material, image, margin)])
+    weighted_paths = list(Path(".").rglob("enclosed-endpoint-markers-and-full-orthogonal-motion.json"))
+    if len(weighted_paths)>1:
+        raise ValueError("ambiguous reduced-phase rational multi-marker certificate")
+    if weighted_paths:
+        weighted = json.loads(weighted_paths[0].read_text())
+        out["weighted_witness"] = transfer_weighted_certificate(weighted, reduced, full_controls)
+        material = max(material, Q(out["weighted_witness"]["delta_material_lower"]))
+        margin = material-3*initial/10
+        out.update(delta_mat_lower=str(material),macro_margin=str(margin),both_proved=bool(margin>=0 and image>0),
+                   display=[float(v) for v in (initial,terminal,material,image,margin)])
     names_to_hash = ["current-centered-materials-and-affine-image-motion.json",
                      "entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json",
                      "full-matrix-normal-equation-material-coordinate-torus-step.json",
@@ -103,7 +140,7 @@ def main():
                      "full-sparse-material-tensor-actual-97-phase-result.npz",
                      "true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz"]
     out["sha256"] = {}
-    for filename in [endpoint.unique(v) for v in names_to_hash]+held_paths:
+    for filename in [endpoint.unique(v) for v in names_to_hash]+held_paths+weighted_paths:
         with filename.open("rb") as stream:
             out["sha256"][filename.name] = hashlib.file_digest(stream,"sha256").hexdigest()
     Path("two-actual-material-updates-directed-endpoint-motion.json").write_text(json.dumps(out, indent=2))
