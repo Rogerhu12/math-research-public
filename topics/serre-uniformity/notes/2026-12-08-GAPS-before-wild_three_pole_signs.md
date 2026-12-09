@@ -10,7 +10,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](../notes/2026-12-08-GAPS-before-wild_three_pole_signs.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-wild_three_pole_signs.md](../notes/2026-12-08-GAPS-before-wild_three_pole_signs-dbbf4cde.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-moving_cubic_joint_depth.md](../notes/2026-12-08-GAPS-before-moving_cubic_joint_depth.md)；未付量词均保留。
 

@@ -34,7 +34,7 @@ function createSerreContinuation(tools,store,load,text){
   }
   files["results.md"]=insert(base["results.md"].content,"# Serre uniformity 已证明结果",true);
   if(bytes(files["results.md"])>=96000){
-   const archive="results-archive-2026-12-08-before-"+kind+".md";
+   const archive="results-archive-2026-12-08-before-"+kind+"-"+base["results.md"].sha.slice(0,12)+".md";
    files[archive]=base["results.md"].content;
    const entries=files["results.md"].split("\n\n").filter(s=>s.startsWith("- **")).slice(0,24);
    files["results.md"]="# Serre uniformity 已证明结果\n\n本页保留最近的完整结论索引。此前完整页面及更早归档链保存在["+archive+"]("+archive+")；旧结论不重计，按需要读取对应证明。\n\n"+entries.join("\n\n")+"\n";
@@ -43,7 +43,7 @@ function createSerreContinuation(tools,store,load,text){
   files["GAPS.md"]=insert(base["GAPS.md"].content,"## 1. 新缩小的覆盖范围",false);
   for(const [n,start,end] of [["open.md","## 已付的新消费者","## 已核对但不计新增覆盖的结构结果"],["GAPS.md","## 1. 新缩小的覆盖范围","## 2."]]){
    if(bytes(files[n])<29000)continue;
-   const archive="notes/2026-12-08-"+n.replace(".md","")+"-before-"+kind+".md",body=files[n];
+   const archive="notes/2026-12-08-"+n.replace(".md","")+"-before-"+kind+"-"+base[n].sha.slice(0,12)+".md",body=files[n];
    files[archive]="# 完整接续档\n\n源页："+n+"。正文保留，相对链接按目录调整。\n\n"+base[n].content.replace(/\]\((?!https?:|#|mailto:|sandbox:)([^)]+)\)/g,(_,p)=>"](../"+p+")");
    const a=body.indexOf(start)+start.length,b=body.indexOf(end,a);
    if(a<start.length||b<0)throw Error("Missing archive sections");
@@ -54,13 +54,13 @@ function createSerreContinuation(tools,store,load,text){
   const now=load("current_work_utc")||"2026-12-08 UTC";
   files["log.md"]=base["log.md"].content.trimEnd()+"\n\n"+now+" / Astra-serre-272e3495-20261206："+formal+"完整证明及接续记录同步。\n"+summary+"\n核验与边界："+validation+"\n实际pull回执："+sync+"\n";
   if(bytes(files["log.md"])>=96000){
-   const archive="log/log-archive-2026-12-09-before-"+kind+".md";
+   const archive="log/log-archive-2026-12-09-before-"+kind+"-"+base["log.md"].sha.slice(0,12)+".md";
    files[archive]="# 完整日志接续档\n\n正文保留；相对链接按目录调整。\n\n"+base["log.md"].content.replace(/\]\((?!https?:|#|mailto:|sandbox:)([^)]+)\)/g,(_,p)=>"](../"+p+")");
    const fresh=files["log.md"].slice(base["log.md"].content.trimEnd().length).trimStart();
    files["log.md"]="# Serre uniformity 工作日志\n\n此前完整日志及更早归档链保存在["+archive+"]("+archive+")。本页续记，所有原结论和接续历史均保留。\n\n"+fresh;
   }
   let h=base["HANDOFF.md"].content;
-  if(bytes(h)>6700){const archive="HANDOFF-archive-2026-12-08-before-"+kind+".md";files[archive]=h;
+  if(bytes(h)>6700){const archive="HANDOFF-archive-2026-12-08-before-"+kind+"-"+base["HANDOFF.md"].sha.slice(0,12)+".md";files[archive]=h;
    h="# Serre uniformity 接续\n\n会话Astra-serre-272e3495-20261206。全体非CM E/Q绝对异常素界或完整无界反例族尚未完成，持续原任务。此前完整接续在["+archive+"]("+archive+")。\n\n## 规则与同步\n\n公根/题/私根README已读blob依次 "+ruleRoot+"、"+ruleTopic+"、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生环境仍不可用，按根规则8用GitHub小文本及既有实际pull工作流继续。接续脚本见notes/2026-12-08-github-text-continuation.js。\n";
   }
   h+="\n## 本次完成："+kind+"\n\n"+entry+"\n\n"+validation+"\n\n本次实际同步："+sync+"\n\n继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。\n";
@@ -99,5 +99,4 @@ function createSerreContinuation(tools,store,load,text){
  }
  return {unwrap,bytes,normalize,getHead,hydrate,readBlob,prepare,publish,audit};
 }
-
 
