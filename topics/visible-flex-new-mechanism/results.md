@@ -168,3 +168,5 @@
 - [新2/3中央双模端口严格整线倾斜与平移](results/R940-the-new-central-two-mode-rigid-port-has-strictly-positive-whole-line-tilt-and-shift-coefficients.md)：48289742128真384bit ODE/积分及两∞尾给τ∈[.10654745669360881,.10654745669361185]/λ、c∈[.23368534106579242,.23368534106579247]；两个水平项精确零。仅新中央模型，有限真尾/非线性闭物仍待付。
 
 - [新宽负肩全圈两喷、完整平极帽与已定位的实际屋面曲率失败](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)。
+
+- [新紧窗中央真半径、两模端线和必要整角几何](results/R940-new-compact-central-radius-fields-have-moderate-diameter-and-explicit-unmatched-two-mode-boundary-data.md)：48291602747的15新输入×9真实坡，r比1.78–2.03，保尚未匹配的真实两模边线；部分坡4核有限焦/两足<.975，尚非完整管或有限双平座。
