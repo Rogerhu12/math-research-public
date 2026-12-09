@@ -1,0 +1,60 @@
+# Both full physical cap graphs in a 91316-dimensional matching problem
+
+At the same R607 rotation lock, one may impose **both complete polar graph equations before eliminating the exterior**. With the first mask below the remaining phase-bordered physical matrix has dimension **91316**: 91313 southern slow coefficients and the three coordinates \(16\delta\eta,\delta\kappa,\delta\xi\). The inverse estimate \(39.321250\) is for the eliminated infinite exterior. The finite matrix still needs an inverse or another existence argument.
+
+| First exterior order \(L\) | Ordinary thresholds | Sparse finite orders in the three ranges | Width below 49152 | Exterior margin \(>\) | Exterior inverse \(<\) | Complete finite dimension |
+|---:|:---|:---|---:|---:|---:|---:|
+|75000|850,135,65|13936,1118,1259|1024|.0271997|39.321250|91316|
+|75500|850,135,75|13927,1118,1462|1024|.04752950|22.333681|92010|
+|75000|1150,155,90|18822,1293,1740|512|.09610192|10.836720|96858|
+
+The endpoints, normalized Fourier convention, original physical force classes, compensator and all remaining source observations are those of [the independently cut physical port system](2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.md). The former best system there had 186984 coordinates. The reduction uses a bound for the transfer through a complete cap between separated angular bands, including its constant input and both directions. The two cap forms in this proof retain every internal angular mode. The negative propagator retains both temporal signs and every intervening angular order at every time.
+
+## Rectangles for the two true cap-wave interfaces
+
+Let \(D_j=\max(1,|j|)\), \(C_e=I+D^{-1/2}B_eD^{-1/2}\) in the inward Wronskian pair, and \(T=(T_{ij})\) be the true negative-band canonical transfer. The matching operator before the exterior row changes is \(R=(-C_N,I)T(I,C_S)^t\), where the column notation means \(x\mapsto(x,C_Sx)\). Tests at the north use the adjoint of the same \(C_N\). Write \(P_i\) for an exterior group from the three-band proof, \(I_i\) for its lower cutoff. Divide the entire angular line into the finite shells
+\[
+ A_b=\{b\Delta\le |j|<(b+1)\Delta\},\qquad (b+1)\Delta\le49152,
+\]
+and the remaining shell \(A_\infty=\{|j|\ge49152\}\). These are disjoint diagonal projections whose sum includes the mean and equals the identity. With \(m_b=\min\{|j|:j\in A_b\}\), use \(d_b=\max(1,m_b)\). On finite shells define
+\[
+ n_{ib}\ge\|P_iB_N A_b\|,\qquad s_{bj}\ge\|A_bB_S P_j\|
+\]
+by the [translated complete physical graph estimate](2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.md), using the upper magnitude \(m_b+\Delta-1\). The high-cut argument can be weakened to \(\min(I_i,L+100000)\) by subspace inclusion. Both signs of the high Fourier output are included; taking the adjoint gives the other orientation. This is a simultaneous analytic displacement of the arguments of the genuine Dirichlet-to-conormal map. Its common shift is .00075 in the normalized optical angle, or .000250 on the physical collar. On \(A_\infty\) use the full R616 prices \(32.569,17.780\) north and south. If the other index is in the exceptional group above \(2^{48}\), use .653126 and .111099 respectively. These four prices bound the complete unshifted rectangles by nesting.
+
+Let \(R_{IJ}^{(2)}\) denote the repeated interaction majorant (4) of the independently cut proof, expressed in terms of the three one-sided edge prices \(u,v,w\). On a finite shell with \(m_b>0\) bound its edges by those of \(\Pi_{\ge m_b}\), taking \(k_b=\max(1,\lfloor m_b/10\rfloor)\) for the [wide physical rectangles](2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.md). At \(m_\infty=49152\) use the same rule. At the first actual exterior edge use \(k=10500\); the remaining outer edges are unchanged.
+
+There is also an absolute edge bound through any angular input or output, including \(m_b=0\):
+\[
+ u_*=X^2/2,\qquad v_*=X,\qquad w_*=96.086Y^2/2,\qquad
+ X=1.21582^2(2150),\quad Y=1.21582(8827).                    \tag{1}
+\]
+All three edges in this calculation are initially in midpoint Sonin coordinates. The first free edge has norm at most one at every order, including zero, by the midpoint Wronskian factorization. The two-insertion integral over the ordered triangle of the identical unweighted majorant is at most \(X^2/2\); removing just the first free edge costs at most \(X\). For the remaining two genuine outer insertions around the *full* retarded kernel, the material estimate is \(96.086/\sqrt{z_sz_t}\) without angular projections. Integrating the identical weighted majorant on the ordered triangle gives the last term of (1). Restricting either time interval or reversing the oriented argument preserves these absolute costs. This proves (1) with no angular regularity assumption on the intermediate solution. On each shell take the smaller valid upper bound for each edge separately. [Complete reference factorization](../results/R564-all-repeated-wave-interactions-between-the-two-actual-turning-circles.md) · [Exact physical retarded read](2026-12-08-e68bc6c3-R617-explicit-optical-impulse.md) · [R607 signed masses and shells](2026-12-08-e68bc6c3-R617-signed-action-and-shells.md)
+
+The transition of the *external* Sonin coordinates of each such rectangle to the endpoint Frobenius coordinates requires attention at low order. For \(|j|\ge1024\) the original R523 midpoint estimate \(e^{5/(144\mu^2)}<1.000001,\ \mu=3|j|/\Omega,\ \Omega<6\), applies to the R584 endpoint change. Thus the previous \(V_{IJ}=6000+3R_{IJ}^{(2)}\), the .817 single-cap normalization and the unit free two-cap price apply there. On each shell starting below 1024 put \(t_b=100\); put \(t_b=1\) elsewhere, including all exterior groups. Multiply \(V_{IJ}\) by \(t_I t_J\), writing the result as \(\widehat V_{IJ}\). For two caps joined by the free propagation use \(t_b^2\) on their common shell.
+
+Here is a verification of this allowance, independent of a large-frequency estimate for the mean. In the exact beta representation the individual amplitude at the real midpoint \(s=\pi/(2\Omega)\) is an average of \(F=[(1-z)/(1-vz)]^{1/6}\), \(z=e^{2i\rho\Omega s}=-1\). Thus \(|F|\le2^{1/6}\) and \(|\partial_s F|\le(\Omega/6)2^{1/6}\), since \(|\partial_s\log F|=(\Omega/6)(1-v)/(1+v)\) at that point. Including the carrier, the derivative divided by \(\lambda_n=\sqrt{n^2+5\Omega^2/36}\) costs at most \(\sqrt{6/5}\,2^{1/6}\), also for \(n=0\). The two temporal columns in the midpoint pair \((Y,Y_s/\lambda_n)\) therefore have joint matrix norm below \(2^{1/6}\sqrt{2(1+6/5)}\). Halfweighting the Wronskian-normalized columns adds at most \(\sqrt{D_j/W_j}\le1/\sqrt{.63}\), since \(W_j\ge6|j|\) for \(j\ne0\) and \(W_0>.63\). The Frobenius-to-Jost basis change costs \(3^{1/4}\) at either end by the [actual canonical trace calculation in R630](../results/R630-a-two-temporal-buffer-for-the-complete-physical-negative-wave.md). The combined one-end bound is below 4. A first or repeated transfer rectangle with a low endpoint consequently costs at most \(16\) times its unscaled Sonin integral before the fixed boundary row normalization. The latter is of modulus at most 2 in R518, and the high order on its other side may use the same bound 4. In the displayed \(V\), the first term \(6000>X\), while \(3R^{(2)}\) already has coefficient \(3(2/3)1.000003>2\) on the two ordered products. Multiplication by 100 covers this whole low-end conversion, also after the .817 single-cap coefficient. If both ends are low the verifier charges \(100^2\). Free endpoint transmission is diagonal in angular orders; the two free Jost carriers connect by unit modulus phases and temporal exchange, with the two canonical basis changes costing at most \(\sqrt3\) in total. The larger free two-cap allowance certainly covers the small orders. [Actual signed beta representation and root changes](../results/R629-the-complete-analytic-regular-parent-and-its-returning-history-buffer.md) · [Normalized midpoint waves](../results/R523-finite-reference-waves-and-the-first-interaction-on-the-locked-negative-band.md)
+
+With this convention the added normal and transposed cap products are bounded, on every output-input rectangle \(i,j\), by
+\[
+\begin{split}
+ p_{ij} \le {}&.817\sum_b
+ \frac{n_{ib}\widehat V_{bj}+\widehat V_{ib}s_{bj}}{d_b}
+ +\sum_b\frac{n_{ib}s_{bj}t_b^2}{d_b}\\
+ &+\sum_{b,c}
+ \frac{n_{ib}\widehat V_{bc}s_{cj}}{d_bd_c}.                 \tag{2}
+\end{split}
+\]
+Each reciprocal is the norm of the adjacent restricted \(D^{-1}\). The free reference commutes with every angular projection; only coincident shells occur in its sum. The last term uses **all** shell pairs, with the full Green operator between the two outside insertions. Each leg bound is independent of the sign or size of its unknown input. For the first table row, at \(i=j=0\) (the lowest ordinary *exterior* group), the two single sums before .817 cost at most 193.884060 and 76.187644; the free and nonfree double sums cost at most .011895 and 20.233171. The comparable quantities for the other rectangles are computed separately. Ordinary-to-exceptional and exceptional-to-ordinary charges stay distinct. The outer leading single-cap terms still use \(L\ge65536\), so their complete R616 cost is unchanged.
+
+Adding (2) to the original bare row proves the table by the same ordinary coercivity and exceptional Schur bound, keeping the entire outer column sum in the R548 correction. The sieve tests the whole R612 phase interval on each original dyadic range. In particular the 91313 finite magnitudes in the first row include zero and every exceptional order not retained in the exterior. No finite geometric or dynamical feedback has been set to zero.
+
+## Complete finite operator and physical reconstruction
+
+For clarity write \(x\) for the complete southern slow datum. Given it, the external force and \(\lambda=(16\delta\eta,\delta\kappa,\delta\xi)\), set
+\[
+ p_S=C_Sx+d_S,\qquad (y,p)=T(x,p_S)+f,\qquad r=p-C_N y-d_N. \tag{3}
+\]
+Solve both full positive Dirichlet problems at \(x,y\) and use their actual cut loads and polar solutions. Read the two original gauges and the phase, including their direct parameter terms. The actual mean is a coordinate in the finite \(Qx\). The canonical changes from physical height and shifted conormal are exactly those of the independently cut proof. Equations (3) construct matching heights on the entire three-piece surface at *every* input. The remaining jump is its northern conormal. All \((q,\lambda)\) columns, observations, projected body forces and transposes now use this same full causal pass.
+
+Split \(x=x_P+x_Q\) at the stated arithmetic mask. After the prescribed invertible R518 halfweight and R548 compensated operations on the exterior, denote the complete matrix with input \(x_P,(x_Q,\lambda)\) and output \(Pr,(Qr,o)\) by \(\left(\begin{smallmatrix}M&B\\ C&D_f\end{smallmatrix}\right)\). Its finite operator is \(D_f-CM^{-1}B\); its right side is \(g_f-CM^{-1}g_h\), and \(x_{P,\rm norm}=M^{-1}(g_h-B(x_Q,\lambda))\). On the R615 forced graph domain this is equivalent to the full shooting problem. There are no independent fast or northern slow unknowns left. The norm bounds and integer checks are reproduced by the [Q160 source](2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs). The source verifies the separated-cap and upstream wave sources by Git blob, not by a new field approximation. To emit the finite southern slow indices for the first row, run the verifier with `--emit-finite 0`; arguments 1 and 2 select the second and third rows. The output is strictly ascending, one integer per line. Append the three physical controls in the order above. Only the explicitly retained finite indices are stored in a matrix-vector application.
