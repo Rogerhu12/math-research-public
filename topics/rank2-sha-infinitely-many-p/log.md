@@ -343,3 +343,7 @@
 2026-12-09 08:40:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 08:41:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1506。逐个单双步组合证明完整GH坐标在x=u^(p+1)/p上整，约化精确为L0=1−x、L1=1。原全角投影的正式反演给每个m≥1的p^(m−2)h_(m(p+1))整性及完整闭式，保留m+pm的全部Lucas/Kummer进位。m<p时归一系数为同一A、B的仿射列，B正是原Robert单位判据；因此固定特征零K_n=3h_(2n)²−4h_nh_(3n)在n=p+1处为单位恰当原二次首导为单位，更一般有精确3m⁴a_p^(8m)B²剩余。原全scaled函数的三阶极与B非零相同，尚未证明这些研究素数无穷。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 09:17:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1507。对原曲线 $y^2=x^3+225$ 的全部648个原导子90标点，独立构造非中心临界值 $V_{p,j}$ 及整局部泛函，逐项保留平滑、原Euler因子与共轭CM作用。依据已出版Kataoka–Sano的basic-element定理核完所有假设，直接用真实全局自由复形与局部末行的余子式矩阵，证明 $2a+\log_p\#\Sha[p^a]\le v_p(V_{p,j})$（$p^{a-1}\mid j$），不预设Sha有限。固定整导子递推给 $J_m\in\mathbf Z[1/30]$；精确首值 $V_{p,1}=\delta J_p/(2u(p-1)!)$，故惯素数 $p>11$ 上 $v_p(J_p)\le3$ 蕴含整个通常 $\Sha[p^\infty]=0$。每个 $J_p$ 非零且被 $p^2$ 整除；仍须证明 $p^4\nmid J_p$ 在无穷多个研究素数成立。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 09:17:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

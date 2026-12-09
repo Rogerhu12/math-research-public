@@ -27,3 +27,9 @@ R1505与R1506均经根、作者及两位其他协作分别全读并独立核算�
 当前继续：原全权平方与R1506的仿射系数强制比例正在核定固定实系数域与精确原标；一般的更深平方约束仍容许真实同源四阶消失，故必须用原导子90及primitive旧型。另在计算高层二次Robert迹的首个不被幂坐标抵消的位，并核读新发表的tame theta文章是否给出真正额外输入。未读完的外文与未冻结推导均未登记为已证。
 
 08:25原生工作树恢复尝试在命令开始前environment unavailable，仍不计实际同步。08:25的GitHub单文件写入403已恢复，未提交源冻结后成功写回。open与GAPS已更新到R1504，分别为24379B与59628B。QUEUE最近核验仍为本会话进行中；下一次核验与原生恢复按既有节奏继续。
+
+### R1507：固定有理导数数列与完整通常Selmer群的非中心临界值上界
+
+对原曲线 $y^2=x^3+225$ 的全部648个原导子90标点，独立构造非中心临界值 $V_{p,j}$ 及整局部泛函，逐项保留平滑、原Euler因子与共轭CM作用。依据已出版Kataoka–Sano的basic-element定理核完所有假设，直接用真实全局自由复形与局部末行的余子式矩阵，证明 $2a+\log_p\#\Sha[p^a]\le v_p(V_{p,j})$（$p^{a-1}\mid j$），不预设Sha有限。固定整导子递推给 $J_m\in\mathbf Z[1/30]$；精确首值 $V_{p,1}=\delta J_p/(2u(p-1)!)$，故惯素数 $p>11$ 上 $v_p(J_p)\le3$ 蕴含整个通常 $\Sha[p^\infty]=0$。每个 $J_p$ 非零且被 $p^2$ 整除；仍须证明 $p^4\nmid J_p$ 在无穷多个研究素数成立。[完整证明](results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md)。
+
+实际同步：2026-12-09 09:17:41 UTC，Actions run 48269203623 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5e318802d4f51ab37125a4acc281b4721025b42e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
