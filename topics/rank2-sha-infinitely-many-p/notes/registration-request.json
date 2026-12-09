@@ -1,47 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "b52ff7eae96927b9d8573704408849ab163c914e",
+  "reviewed_commit": "b5aeadd58ca0100464ee2373571379a1feaaeb71",
   "supplements": [
     {
-      "number": 1552,
-      "source": "notes/2026-12-09-the-real-jump-and-the-fixed-row-excess-for-the-original-inert-kernels-with-an-unscaled-hankel-bound.md",
-      "source_blob": "cbdc8ea28404640c1ee9819d8a8f676102d7067a",
-      "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
-      "title": "Fixed row excess and an unchanged Hankel determinant bound",
-      "summary": "原两实核的jump有限变号，给每个m在m+d行内的真正非零子式；双变量unitdiag变基保持原有理行列式，准确得−log4 m²复上界且无新增dyadic成本。Euler两次积分同样成立，原坏条件杀掉完整反对角最高分母层。"
-    },
-    {
-      "number": 1552,
-      "source": "notes/2026-12-09-algebraic-landen-charts-for-the-marked-inert-test-and-the-dyadic-cost-of-the-radius-eight-chart.md",
-      "source_blob": "3c0842ad7bc90efb7c41427c3e265b4ed4f9bf2d",
-      "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
-      "title": "Finite algebraic Landen charts and the exact dyadic comparison",
-      "summary": "任意固定R<16有真实代数chart保原惯性系数；显式8-chart逐系数2-adic陡度已付。第一修正核在双割平面全纯，原矩阵经单叶双变量变基有−log8 m²上界，不增加第二次dyadic分母，保留第一chart实际成本。"
-    },
-    {
-      "number": 1553,
-      "source": "notes/2026-12-09-linear-size-full-rank-minors-of-the-integral-two-index-table-of-critical-values-of-the-coefficient-225-curve.md",
-      "source_blob": "938195cd3b4a9c05f3c2bc35c3b222e0464652f7",
-      "result": "results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md",
-      "title": "Integral two-index critical values with actual linear-size full-rank minors",
-      "summary": "以原有限轨道双微分给J_ab∈Z[1/30]，全原CM权复插值证明O(d)索引矩阵真满秩；固定2×2子式在每个足够大权非零并给原7主项。任阶有理整数外推从非中央绝对收敛值返回原二阶读数，保全部period、Euler及tame条件。"
-    },
-    {
-      "number": 1553,
-      "source": "notes/2026-12-09-fricke-symmetry-and-two-noncentral-values-of-one-period-polynomial-for-the-original-ordinary-quadratic-coefficient.md",
-      "source_blob": "bea54d016d505402cf180fe07a0ff5c2797a1078",
-      "result": "results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md",
-      "title": "Two critical coefficients of one original CM period polynomial",
-      "summary": "原level24300形式的Fricke对称与真实两槽测度给中心2k阶差分。固定C(h)=4M^h J_4h,2h−J_5h,h准确等于3M^2h I_3h模p^{4e}；其二阶极限非零等价通常Sha有限。剥(5h)!后的生成函数具有原理想索引的无穷真单极，保阶乘p损。"
-    },
-    {
       "number": 1554,
-      "source": "notes/2026-12-09-simultaneous-supersingular-reduction-of-the-thirteen-heegner-traces-and-their-finite-translates.md",
-      "source_blob": "0b7e2d50d03c10668454cc2da06bdc8889f9b0e1",
+      "source": "notes/2026-12-09-the-saturation-of-the-cyclic-heegner-orbit-and-simultaneous-exchange-at-auxiliary-primes.md",
+      "source_blob": "36194d0d0e983ea9c32a1d06ca7f0ce20d1afe2b",
       "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "Common supersingular reductions and the full span of fixed Heegner windows",
-      "summary": "一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。"
+      "title": "Saturation of one cyclic Heegner orbit and simultaneous prime exchange",
+      "summary": "原单素Heegner类的整数阶精确为f_q(1)/#C_q[t]再作gcd修正；BCGS真vanishing order给有限通常主部恰由这些真整数的研究p因子检测。全深度有限素交换可把所有已见研究p的任意高幂同步到同一辅助ℓ，保准确饱和损失；仍须产生无穷不同研究p。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1555,
+      "source": "notes/2026-12-09-a-single-integral-weight-coefficient-of-the-original-six-term-primitive-for-the-complete-inert-theta-angle.md",
+      "source_blob": "8bc1e4c463291f303687ec3cb11d6b26a3ff639b",
+      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
+      "title": "One fixed integer-weight primitive for the complete inert endpoint",
+      "summary": "把原六项Eisenstein平方的共振删除和全部短log准确合为单一固定核 P=W/(AB)(3θ+5)^−1(f₂WA/B²)；在n=(p−5)/3，其系数整且为原N_p(0)^2的明确单位倍。唯一除p由真实原Cartier支付，给同一实际primitive的全精度对象，继续求其跨素数非零。"
+    }
+  ]
 }
