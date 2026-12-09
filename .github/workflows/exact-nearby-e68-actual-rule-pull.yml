@@ -63,5 +63,13 @@ jobs:
           print('E68_OLD_GENERATED_PHASE_DATA',json.dumps(sorted(phase,key=lambda row:row['size'],reverse=True)[:12],sort_keys=True),flush=True)
           large=[row for row in blobs if row['path'].startswith('data/') and row['size']>50000]
           print('E68_LARGE_DATA_METADATA',json.dumps(sorted(large,key=lambda row:row['size'],reverse=True)[:60],sort_keys=True),flush=True)
+          by_sha={}
+          for row in blobs:
+              by_sha.setdefault(row['sha'],[]).append(row)
+          copies=[]
+          for digest,rows in by_sha.items():
+              if len(rows)>1 and rows[0]['size']>=1024:
+                  copies.append({'sha':digest,'size':rows[0]['size'],'copies':len(rows),'possible_saved_bytes':(len(rows)-1)*rows[0]['size'],'first_paths':[row['path'] for row in rows[:16]]})
+          print('E68_EXACT_DUPLICATE_BLOBS',json.dumps(sorted(copies,key=lambda row:row['possible_saved_bytes'],reverse=True)[:25],sort_keys=True),flush=True)
           if size>200000000: raise RuntimeError('Topic size exceeds the current rule')
           PY
