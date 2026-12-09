@@ -1,0 +1,14 @@
+{
+  "source": "f22abf6ce8f063cf2b3a2eb91a15cf1f2a945349",
+  "parent": 48337766892,
+  "artifact": 16300304650,
+  "sha256": "f947adf4eec520ee2c7863868dd49957eef511b62d6e1d1ab9ee51b6b70b6d5b",
+  "preserve_all_geometry_feet": true,
+  "true_short_arc_quadrature": [
+    8,
+    12
+  ],
+  "sampled_short_cut": 0.0003,
+  "independent_rings": 70,
+  "relative_chart_target_two_functions": true
+}
