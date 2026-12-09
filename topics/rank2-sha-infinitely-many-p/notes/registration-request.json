@@ -1,22 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "6e3d9ff4ddea585c63e9b1d466c35d69d90e6acf",
+  "reviewed_commit": "771d83c347e6a53f88a9cbd74aeeb415c81ec114",
   "supplements": [
     {
-      "number": 1561,
-      "source": "notes/2026-12-09-the-complete-signed-finite-flat-spectrum-and-all-principal-character-values-of-the-original-inert-theta-graph.md",
-      "source_blob": "3f13d304c0c1e11f5cadc498ba14f688816c3fd1",
-      "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
-      "title": "The complete integral spectrum and every principal-character value of the original inert graph",
-      "summary": "原T=ρ(g)的formal invariant line为Λ整自由秩一，有限图整商的谱恰0及所有奇导primitive字符；原首槽Δ的主字符值精确给N_p(−d)乘已付单位，并由全部非平图标整Cauchy插值以p^m逼近。没有增设第二Jacobi变量或将移位值认成原点。"
+      "number": 1562,
+      "source": "notes/2026-12-09-a-norm-seven-involution-carrying-the-thirteen-neighbor-measures-to-the-native-quadratic-row.md",
+      "source_blob": "5832a5775e02fe0e5ae78b56b788dfce3c298c2e",
+      "result": "results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md",
+      "title": "The norm-seven involution and a spherical-seven return to the original quadratic reading",
+      "summary": "真实十三邻居有限置换给两个群环单位，将非零mass邻居的指定Möbius读数送回原二阶；完整七Hecke方程进一步恢复七处spherical输入并保留旧3、5与单位指示。仍须该混合log²核的独立非零。"
     },
     {
       "number": 1561,
-      "source": "notes/2026-12-09-the-complete-rubin-characteristic-ideal-as-the-square-of-the-integral-graph-coordinate-for-the-original-curve.md",
-      "source_blob": "d6366ddff19f66390327aff4a68a0aaedcbf29a5",
+      "source": "notes/2026-12-09-exact-fixed-prime-denominator-lattices-of-the-original-first-and-sixth-euler-kernels.md",
+      "source_blob": "ff25186147ffae2491743dc62a5497c6a42f684b",
       "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
-      "title": "The full Rubin characteristic ideal and exact integral graph degree",
-      "summary": "全部真奇导图标与原degree360 primitive-square、rank-zero reference及七cutoff相接，得完整整Λ理想(ℒ225)=(Y²Δ²)；BHKO Th1.5付μΔ=0，λℒ=2+2ord_s(F* modp)无小窗限制。实际有限负移采样给ℓ+vp(ℓ!)界，原Δ0非零仍须证。"
+      "title": "Exact fixed-prime Smith lattices of the original first and sixth Euler kernels",
+      "summary": "Actions由完整degree90原多项式与Gauss变元重建56个有理Hankel矩阵，给p=17,19,23,31、m≤48的精确Smith证书；第六核有第一极圆之外的真实负因子。有限数据不代替同一非零行列式的全p渐近估计。"
+    },
+    {
+      "number": 1562,
+      "source": "notes/2026-12-09-the-norm-one-logarithm-in-the-original-ordinary-sphere-and-its-fixed-norm-nineteen-coefficient.md",
+      "source_blob": "1b9fda6bfe13536194d557eefad0ebd26ae5fb2f",
+      "result": "results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md",
+      "title": "The true norm-one kernel on the original sphere and its fixed nonzero norm-nineteen shell",
+      "summary": "原p²壳精确分解为p²、p范数一对数平方及显式径向余项；真实N19两旧轨道证同一anti核固定log²非零。固定weight6 K₂及divided U_p K_{p−3}精确读取余项，未将模p身份擅自提升或固定19壳代作移动p壳。"
     }
   ],
   "entries": []
