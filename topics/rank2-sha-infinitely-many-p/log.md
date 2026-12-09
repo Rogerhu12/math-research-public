@@ -293,3 +293,5 @@
 2026-12-09 20:57:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559。固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 20:57:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 21:10:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：One fixed even Euler kernel detects both ordinary and inert pole-lattice savings。单一固定B=v⁻²(D_Z²−1)⁻⁶Y在两类研究p的同一非零near-principal矩阵给精确负格：inert 5L降至≤3L，ordinary 4L降至≤2L，总允许分母节省(3+o(1))m²。完整低阶Hurwitz块回归保留非native单位，仍未闭合全部p的分母账。完整源稿已逐字收录正式证明。

@@ -27,3 +27,9 @@ q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian 
 固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
 
 实际同步：2026-12-09 20:57:48 UTC，Actions run 48403560891 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d3911785999dbd491b81663ef377966960f43322**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1557补证：One fixed even Euler kernel detects both ordinary and inert pole-lattice savings
+
+单一固定B=v⁻²(D_Z²−1)⁻⁶Y在两类研究p的同一非零near-principal矩阵给精确负格：inert 5L降至≤3L，ordinary 4L降至≤2L，总允许分母节省(3+o(1))m²。完整低阶Hurwitz块回归保留非native单位，仍未闭合全部p的分母账。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 21:10:15 UTC，Actions run 48405967296 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b452e63a097c3ad3bd32f223a560d00c4b64038e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
