@@ -437,3 +437,5 @@
 - [真实各向异性半步的固定谱下降及两端有向几何](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)，48394852183。
 
 - [真实材料纬圈的完整两项约束](results/R940-an-arclength-clock-reduces-the-complete-fixed-latitude-disk-metric-to-a-normal-speed-and-one-periodic-shear.md)。逐圈弧长规范后只余共用径速、单相位导数；完整Loewner条件化为两凸二次不等式，给定圆周可直接检验。
+
+- [全宏腰的径路门](results/R940-the-short-axis-geodesic-of-a-large-oval-forces-horizontal-detours-and-excludes-every-mirror-axis-fold-on-the-first-inverse-polar-metric.md)：静相半轴差≥.3D时，双镜单平图对任径规有>.03416D真缺口。原自由腰g接2.8/.25凸腰时65536径胞过全部角弧通量，但即使轴径回折，整K符号强迫短轴长<1.481768对实际>1.56260；须真三维绕行、换g或改材标。

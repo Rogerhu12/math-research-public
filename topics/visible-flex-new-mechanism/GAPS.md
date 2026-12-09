@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[全宏腰的径路门](results/R940-the-short-axis-geodesic-of-a-large-oval-forces-horizontal-detours-and-excludes-every-mirror-axis-fold-on-the-first-inverse-polar-metric.md)：静相半轴差≥.3D时，双镜单平图对任径规有>.03416D真缺口。原自由腰g接2.8/.25凸腰时65536径胞过全部角弧通量，但即使轴径回折，整K符号强迫短轴长<1.481768对实际>1.56260；须真三维绕行、换g或改材标。
+
 [新自由柱腰整球](results/R940-an-inverse-designed-polar-height-mode-and-both-horizontal-components-close-on-a-free-cylindrical-waist-with-a-directed-whole-tube.md)有显式正则极二次高度场与两水平分量。48394197638全16384帽胞给D<2.156281、|κ|<2.829408、N·F>.80239284，整球reach≥.35。闭腰一阶非刚且A_R>.07；非线性整帽、同相双宏及冻结精化仍欠。
 
 [真实宽倒坡](results/R940-the-reciprocal-slope-head-controls-the-complete-normalized-twofold-field-through-its-unchanged-infinite-suffix.md)在r=1截原落坡，至原第九层止。83247个有向胞给整新头笛卡尔二喷<2380.111、子午加速度<1815.229；按原末存截面重新归一，第九层后504段及无穷末端二喷<7.475。原尖头加速度>500000。全闭固定g与真宏仍缺；常w台的四次响应由f=ar+b的截距b决定。
