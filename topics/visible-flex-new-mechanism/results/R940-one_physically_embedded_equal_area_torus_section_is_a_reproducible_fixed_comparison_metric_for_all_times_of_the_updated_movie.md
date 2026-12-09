@@ -432,3 +432,13 @@ Three area-normalized Cartesian shears of the affine section 144 were accepted o
 [Independent comparison of three frozen embedded metrics](https://github.com/Rogerhu12/math-research-public/actions/runs/48416825755), job 148707107371, trigger 1a81f913647fa823708ded35dec53c8cfa44a02e, artifact 16341578964, 42316 bytes, SHA-256 ccd9f0c288b7f8c61d1a6f4ca58d916c6dde0ee09afc1b9407852d1c2ef79ebf.
 
 [The continuous eighth-step thickness certificate](./R940-the-spatially-quadratic-eighth-step-has-a-complete-continuous-torus-tube-after-its-two-physical-clocks-are-matched.md) closes its final 148,698 curvature descendants with a matched physical clock. The same report gives the independent 429-control comparison $0.40062928954$ against $h_{16}$ and $0.38920209373$ against the single fixed affine section 144.
+
+### Intrinsic curvature of the single affine reference
+
+Let $Y$ be the conformal image of the fixed raw section 144, $P=LL^T$ the positive matrix of the frozen physical affine change, and $N$ the unit normal of $Y$. The Gaussian curvature of $YL$ is $\det(P)K_Y/(N^T\operatorname{adj}(P)N)^2$. The equal-area target and the moving 429-control world are scaled separately. If $d_0$ and $A_0$ denote the unnormalized initial diameter and area of that moving world, and $A_L$ denotes the area of $YL$, the exact quantity to test is
+$$
+\frac{D_0^2}{100}|K_{\mathrm{target}}|=\frac{d_0^2 A_L}{100 A_0}|K_{YL}|.
+$$
+The scale factor lies in $[0.05619670846,0.05740198906]$. A direct two-jet comparison at 14,351 material points checks the conformal curvature transformation independently. The rigorous whole-domain test encloses the spline positions and their first two derivatives on each material cell, using the local derivative-control hulls and a checked positive cofactor bound. Of 21,871 visits, 18,078 leaves cover the entire reference. The largest accepted enclosure is $0.99998531415$, strictly below one. At actual raw material point $(0.60740707965,0.57981889764)$ the normalized absolute curvature exceeds $0.56037188$. Thus this fixed metric satisfies the intrinsic Gaussian curvature threshold associated with the actual initial diameter. Its realization along an entire thick, visibly moving family still requires the full fixed metric and the two-foot checks.
+
+[Whole-domain fixed target curvature](https://github.com/Rogerhu12/math-research-public/actions/runs/48423471647), job 148730706020, trigger d85c59771dd2e6bee0e29972219d9926c31b3cd5, artifact 16343344491, 1228 bytes, SHA-256 665ad59db71c4db5ee70127d385057996a2f9cbda1ea13717a30295dd6d13c58.

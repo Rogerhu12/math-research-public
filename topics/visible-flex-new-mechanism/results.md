@@ -493,3 +493,5 @@
 - [Complete continuous tube of the quadratic eighth-step torus](results/R940-the-spatially-quadratic-eighth-step-has-a-complete-continuous-torus-tube-after-its-two-physical-clocks-are-matched.md). All 332 time slabs, equal area and both large signed motions; separate harmonic lower bound.
 
 - [Frozen compact material and the literal entire sphere](results/R940-a-literal-closed-finite-Fourier-and-Hermite-polar-sphere-admits-a-whole-domain-three-Gram-certificate-at-the-original-frozen-material.md). All three relative Gram entries give operator error ≤2.110546e−10 and the same sphere has reach ≥.2313824 and D ≤2.16064179. [Whole tube](results/R940-the-regular-polar-covariant-second-jet-and-radial-support-control-the-complete-frozen-spheres-normal-tube.md).
+
+- [Intrinsic curvature of the fixed affine reference](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md) — 48423471647 encloses every material point at the true initial scale of the 429-control world.

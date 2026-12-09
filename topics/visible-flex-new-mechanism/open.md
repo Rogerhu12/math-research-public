@@ -31,7 +31,7 @@
 
 ## D cap　Bour闭环的全局共同度量
 
-[23场1/8真物全管](results/R940-the-spatially-quadratic-eighth-step-has-a-complete-continuous-torus-tube-after-its-two-physical-clocks-are-matched.md)：此物在332连续时间段始终闭嵌、等面积、reach≥D₀/10，D₀<2.570402342，末两签>.31416101/.58005876D₀、像幅>.21098422563；48419889109将最后148698胞精确合并成3917矩形、22实际b段、55786检全过。其任身份连续登记共同误>.08656116838。此前80/256及各向异性半步亦有各自全管。新429控制真半步D₀<2.575910610、两签>.31472408/.58053639D₀、像幅>.20630619993；48417438000定(11,12)比[1.17594076674985,1.17594354257903]，任登记共同误>.08160962632，远双足73805739次零余，14段97760焦胞独立复核中。48417457979同大网原h16误.40768990→.40062929，单一固定静144仿射面.39602197→.38920210。[世界与材料回执](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)；持续从真429物按各自固定靶推进。1ppm与固定精化未闭。
+[23场1/8真物全管](results/R940-the-spatially-quadratic-eighth-step-has-a-complete-continuous-torus-tube-after-its-two-physical-clocks-are-matched.md)：此物在332连续时间段始终闭嵌、等面积、reach≥D₀/10，D₀<2.570402342，末两签>.31416101/.58005876D₀、像幅>.21098422563；48419889109将最后148698胞精确合并成3917矩形、22实际b段、55786检全过。其任身份连续登记共同误>.08656116838。此前80/256及各向异性半步亦有各自全管。新429控制真半步D₀<2.575910610、两签>.31472408/.58053639D₀、像幅>.20630619993；48417438000定(11,12)比[1.17594076674985,1.17594354257903]，任登记共同误>.08160962632，远双足73805739次零余，14段97760焦胞独立复核中。48417457979同大网原h16误.40768990→.40062929，单一固定静144仿射面.39602197→.38920210。[世界与材料回执](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)；48423471647以429物真初径验静144靶全材|K|D₀²/100<.999985315；保持该靶继续联合形/材。1ppm与固定精化未闭。
 
 ## 共同完成门
 
