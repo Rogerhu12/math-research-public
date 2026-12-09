@@ -1,4 +1,4 @@
-name: Larger 6b811939 released transverse-waist static feasible designs
+name: Larger 6b811939 mode-combined transverse-waist physical designs
 on:
   workflow_dispatch:
   push:
@@ -16,13 +16,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Restore complete pure source and run both original released-waist physical designs
+      - name: Restore complete pure source and run both original mode-combined physical designs
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          oid="000452ae59ee7d5a288f2f666197a8cad9e327b7"
+          oid="64484c6dacf85206065e8be9f25edb14beb603af"
           raw=base64.b64decode(subprocess.check_output(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,"--jq",".content"]))
           assert len(raw)<100000
           assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
@@ -35,11 +35,20 @@ jobs:
               target=root/name
               assert len(source.encode())<100000
               target.write_text(source)
+          import io,zipfile
+          archive=subprocess.check_output(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/16267685748/zip"])
+          assert len(archive)==19371 and hashlib.sha256(archive).hexdigest()=="e2208150ad6eea2da553f6ff92ecdae45ef0c336cf8f424f573c8ccaf8808b5d"
+          with zipfile.ZipFile(io.BytesIO(archive)) as z:
+              chosen=[e for e in z.infolist() if pathlib.PurePosixPath(e.filename).name=="feasible-runtime-21.json"]
+              assert len(chosen)==1 and chosen[0].file_size==8312
+              word=z.read(chosen[0])
+          assert hashlib.sha256(word).hexdigest()=="0b82b2dd440c0d0d37f46bc1c40bcfc91d60cec276fb6b85983c67c8830a34df"
+          (folder/"registered-transverse-waist-start.json").write_bytes(word)
           PY
           cd "$RUNNER_TEMP/larger-short-static-feasible/circle_front"
           node - <<'JS'
           const fs=require('fs'),trace=fs.createWriteStream('../complete.log');
-          console.log=(...args)=>{const s=args.join(' ');trace.write(s+'\n');if(s.startsWith('FEASIBLE_INPUT ')||s.startsWith('FEASIBLE_COMPLETE ')||s.startsWith('FEASIBLE_ALL_COMPLETE '))process.stdout.write(s+'\n');};
+          console.log=(...args)=>{const s=args.join(' ');trace.write(s+'\n');if(s.startsWith('FEASIBLE_WARM ')||s.startsWith('FEASIBLE_INPUT ')||s.startsWith('FEASIBLE_COMPLETE ')||s.startsWith('FEASIBLE_ALL_COMPLETE '))process.stdout.write(s+'\n');};
           require('./static_window_feasible_fit').main();
           trace.end();
           JS
@@ -47,7 +56,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-released-waist-static-original-budgets
+          name: actual-mode-combined-waist-static-original-budgets
           path: |
             ${{ runner.temp }}/larger-short-static-feasible/complete.log
             ${{ runner.temp }}/larger-short-static-feasible/circle_front/feasible-runtime-*.json
