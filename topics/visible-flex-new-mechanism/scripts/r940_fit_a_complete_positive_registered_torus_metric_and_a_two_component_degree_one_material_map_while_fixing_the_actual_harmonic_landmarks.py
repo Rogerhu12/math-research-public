@@ -1,0 +1,222 @@
+"""Allow all three components of one comparison tensor and both coordinates
+of the global material registration. Eliminate the endpoint interpolation
+constraints at the exact binary positions of the seventeen material marks."""
+from pathlib import Path
+from fractions import Fraction
+import json
+import numpy as np
+from scipy.linalg import qr
+from scipy.optimize import linprog
+from scipy.sparse import csr_matrix,hstack
+from scipy.spatial import cKDTree
+from actual_bowl_harmonic_atlas import LocalWorld
+from coupled_broad_physical_world_and_density import Fields,broad_patch,density_basis
+from moving_quadratic_world_recovery import bowl
+from registered_period_return import lift_inverse,patches,spline,mix
+from wide_physical_endpoints import time_pair
+from canonical_joint_normal import material,report
+from period_focal_repair import CAP
+
+
+def cardinal(q,n):
+    x=(q%1)*n;i=np.floor(x).astype(int);u=x-i
+    val=np.array([(1-u)**3,3*u**3-6*u*u+4,-3*u**3+3*u*u+3*u+1,u**3]).T/6
+    der=np.array([-3*(1-u)**2,9*u*u-12*u,-9*u*u+6*u+3,3*u*u]).T*n/6
+    return (i[:,None]+np.arange(-1,3))%n,val,der
+
+
+def spatial(u,sh,need_grad=True):
+    n,m=sh;ix,ax,dx=cardinal(u[:,0],n);iy,ay,dy=cardinal(u[:,1],m)
+    idx=(ix[:,:,None]*m+iy[:,None,:]).reshape(-1,16)
+    def expand(x,y):
+        z=np.zeros((len(u),n*m))
+        np.put_along_axis(z,idx,(x[:,:,None]*y[:,None,:]).reshape(-1,16),axis=1)
+        return z
+    return (expand(ax,ay),expand(dx,ay),expand(ax,dy)) if need_grad else expand(ax,ay)
+
+
+def rational_values(x,n):
+    q=Fraction(float(x))%1*n;i=q.numerator//q.denominator;v=q-i
+    return [((i+j-1)%n,w/6) for j,w in enumerate(((1-v)**3,3*v**3-6*v*v+4,-3*v**3+3*v*v+3*v+1,v**3))]
+
+
+def exact_elimination(points,shape):
+    from sympy import Matrix
+    n,m=shape;a=[]
+    for x,y in points:
+        row=[Fraction(0)]*(n*m)
+        for i,u in rational_values(x,n):
+            for j,v in rational_values(y,m):row[i*m+j]=u*v
+        a.append(row)
+    _,_,order=qr(np.array(a,float),pivoting=True,mode='economic')
+    pivot=order[:len(a)];free=order[len(a):]
+    A=Matrix(a);P=A[:,pivot.tolist()];Z=-P.inv()*A[:,free.tolist()];exact=A[:,free.tolist()]+P*Z
+    if not exact.is_zero_matrix:raise ArithmeticError('endpoint mark elimination')
+    E=np.zeros((n*m,len(free)));E[free,np.arange(len(free))]=1;E[pivot]=np.asarray(Z,float)
+    return E,pivot,free
+
+
+def physical(f,t,x,c):
+    W=f.world.physical(t,x);Y=W.copy();kd=cKDTree(W[:,0]);a=f.world.physical(t,np.vstack((f.broad,f.contact)))
+    e=a[:,1].copy();e/=np.linalg.norm(e,axis=1)[:,None];n=np.cross(a[:,1],a[:,2]);n/=np.linalg.norm(n,axis=1)[:,None];v=np.cross(n,e);j=0
+    for i,p in enumerate(a[:,0]):
+        choices=[(.45,None),(.91,None)] if i<len(f.broad) else [(.19,e[i]),(.19,v[i]),(.19,(e[i]+v[i])/np.sqrt(2))]
+        for h,d in choices:
+            k=c[j];j+=1
+            if not k:continue
+            ids=np.asarray(kd.query_ball_point(p,h),int)
+            y=broad_patch(W[ids],p,h) if d is None else bowl(W[ids],p,d,h)
+            Y[ids]+=k*y[:,:,None]*n[i]
+    return Y
+
+
+class Base:
+    def __init__(self,p):
+        self.f=Fields.__new__(Fields);self.f.world=LocalWorld(p)
+        self.shape=np.load(p/'broad_moving_world_fields_and_the_registered_common_positive_density_after_contact_recovery.npz')
+        d=self.shape;self.f.world.parent.correction=lambda t:mix(float(t),d['affine_times'],d['affine'])
+        self.f.broad,self.f.contact=d['broad_centers'],d['contact_centers']
+        self.at=np.load(p/'actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz')
+        self.f.R=patches(self.at['integer_periodic_quintic_controls'].astype(float))/(14400*2**32)
+        self.f.tp,self.f.offset=self.at['times'],self.at['translations']
+        self.S=patches(self.at['target_log_control'])/14400;self.B=self.at['base_tensor']
+        lam,U=np.linalg.eigh(self.B);self.root=(U*np.sqrt(lam))@U.T
+        self.d=d['density'];self.ka=np.array([(i,j) for i in range(4) for j in range(-3,4)
+                        if 0<i*i+j*j<=10 and (i>0 or j>0)],dtype=float)*2*np.pi
+        self.f.codes,self.f.weights=self.at['extra_material_coordinates'],self.at['extra_weights']
+        self.f.sign=json.loads((p/'two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json').read_text())['measures']
+    def scalar(self,p):
+        l,g=spline(p,self.S);th=p@self.ka.T
+        co=self.d[1:len(self.ka)+1];si=self.d[len(self.ka)+1:]
+        return l[:,0]+density_basis(p)@self.d,g[:,0,:]+(-np.sin(th)*co+np.cos(th)*si)@self.ka
+    def at_time(self,t,u):
+        B=mix(t,self.f.tp,self.f.R);off=mix(t,self.f.tp,self.f.offset)
+        x,J=lift_inverse(u+off,B)
+        W=physical(self.f,t,x,mix(t,self.shape['times'],self.shape['control']))
+        T=np.linalg.solve(J.transpose(0,2,1),W[:,1:3]);return W[:,0],T@T.transpose(0,2,1)
+
+
+SY=np.array([[[1.,0],[0,0]],[[0,1],[1,0]],[[0,0],[0,1]]])
+def denmat(w,C):
+    return np.einsum('nk,kc,cij->nij',w,C,SY)
+
+class Site:
+    def __init__(self,w,t,u,n,matsh,tgtsh,aff,A0):
+        self.w=w;self.t=t;self.u=u;self.n=n;self.matsh=matsh;self.tgtsh=tgtsh;self.aff=aff
+        X,G=w.at_time(t,u);area=np.mean(np.sqrt(np.linalg.det(G[:n])))
+        self.A=area;self.s=np.sqrt(A0/area) if A0 is not None else 1.
+        self.G=self.s**2*G;self.X=X*self.s
+    def evaluate(self,c,P,der=False):
+        W,Wx,Wy=self.aff;p=self.u+W@c
+        J=np.eye(2)+np.stack((Wx@c,Wy@c),axis=-1)
+        B,Bx,By=spatial(p,self.tgtsh)
+        M=np.eye(2)+denmat(B,P);R=self.w.root
+        ell,ell_d=self.w.scalar(p);l=np.exp(ell)
+        h=(R@M@R)*l[:,None,None]
+        A=J.transpose(0,2,1)@h@J
+        if np.any(np.linalg.det(A)<=0):raise ArithmeticError('nonpositive target')
+        whiten=np.linalg.inv(np.linalg.cholesky(A))
+        ev,V=np.linalg.eigh(whiten@self.G@whiten.transpose(0,2,1));V=whiten.transpose(0,2,1)@V
+        low=float(ev[:,0].min());hi=float(ev[:,1].max());det=float(np.linalg.det(J).min())
+        if not der:return [self.t,low,hi,det]
+        dh=np.stack([h*ell_d[:,ax,None,None]+(R@denmat(b,P)@R)*l[:,None,None] for ax,b in enumerate((Bx,By))],axis=1)
+        dm=[];dt=[];val=[]
+        for k,sg in ((0,-1),(1,1)):
+            peak=sg*(ev[:,k]-1);idx=np.argsort(peak)[-14:]
+            for i in idx:
+                v=V[i,:,k];z=J[i]@v;hz=h[i]@z;dv=Wx[i]*v[0]+Wy[i]*v[1]
+                scale=-sg*ev[i,k];dmat=W[i,:,None]*np.einsum('i,kij,j->k',z,dh[i],z)[None,:]+2*dv[:,None]*hz[None,:]
+                zz=R@z;dtarget=B[i,:,None]*np.array([zz[0]**2,2*zz[0]*zz[1],zz[1]**2])*l[i]
+                dm.append(scale*dmat);dt.append(scale*dtarget);val.append(peak[i])
+        return [self.t,low,hi,det],np.array(dm),np.array(dt),np.array(val)
+
+
+class Controls:
+    def __init__(self,marks,shape,tshape,nt):
+        self.shape=shape;self.tshape=tshape;self.n=np.prod(shape);self.tem=np.linspace(0.,1.,nt)
+        self.E,self.piv,self.free=exact_elimination(marks,shape)
+        self.sizes=[0]+[self.n*2]*(nt-2)+[self.E.shape[1]*2]
+        self.starts=np.cumsum([0]+self.sizes)
+        self.nm=self.starts[-1];self.size=self.nm+3*np.prod(tshape)
+    def fields(self,x):
+        C=[np.zeros((self.n,2))]
+        for a,b in zip(self.starts[1:-1],self.starts[2:]):C.append(x[a:b].reshape(-1,2))
+        C[-1]=self.E@C[-1]
+        return np.stack(C),x[self.nm:].reshape(-1,3)
+    def lip(self,C):
+        n,m=self.shape;c=C.reshape(len(C),n,m,2)
+        return float(n*np.linalg.norm(c-np.roll(c,1,1),axis=-1).max()+m*np.linalg.norm(c-np.roll(c,1,2),axis=-1).max())
+    def bound(self,x):
+        C,P=self.fields(x)
+        return self.lip(C),float(np.linalg.eigvalsh(np.eye(2)+np.einsum('nc,cij->nij',P,SY)).min())
+    def place(self,j,grad):
+        if j==0:return np.empty((len(grad),0))
+        if j==len(self.tem)-1:return np.einsum('pkc,kl->plc',grad,self.E).reshape(len(grad),-1)
+        return grad.reshape(len(grad),-1)
+
+
+class Dataset:
+    def __init__(self,w,ctrl,times,sh,offset,extras):
+        base=material(sh,offset);u=np.vstack((base,extras));A0=None
+        aff=spatial(u,ctrl.shape);self.s=[];self.ctrl=ctrl
+        for t in times:
+            st=Site(w,float(t),u,len(base),ctrl.shape,ctrl.tshape,aff,A0);self.s.append(st)
+            if A0 is None:A0=st.A
+        self.n=len(base)
+    def price(self,x,grad=False):
+        C,P=self.ctrl.fields(x);rows=[];rhs=[];summary=[]
+        for st in self.s:
+            i,h=time_pair(st.t,self.ctrl.tem);c=(1-h)*C[i]+h*C[i+1]
+            a=st.evaluate(c,P,grad)
+            if not grad:summary.append(a);continue
+            s,m,p,v=a;summary.append(s)
+            M=np.zeros((len(v),self.ctrl.size+1))
+            for j,g in ((i,1-h),(i+1,h)):
+                M[:,self.ctrl.starts[j]:self.ctrl.starts[j+1]]=self.ctrl.place(j,m)*g
+            M[:,self.ctrl.nm:-1]=p.reshape(len(v),-1);M[:,-1]=-1;rows.extend(M);rhs.extend(-v)
+        return np.asarray(summary),np.asarray(rows),np.asarray(rhs)
+
+def peak(table):return float(max(1-table[:,1].min(),table[:,2].max()-1))
+
+def main():
+    p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);world=Base(p);marks=world.at['anchors']
+    cs=Controls(marks,(7,9),(7,9),9);x=np.zeros(cs.size)
+    times=np.unique(np.r_[np.linspace(0,1,33),(np.arange(15)+.437)/15])
+    extras=np.vstack((world.at['anchors'],world.at['extra_material_coordinates']))
+    train=Dataset(world,cs,times,(41,47),.327,extras)
+    check=Dataset(world,cs,np.unique(np.r_[0,1,(np.arange(39)+.645)/39]),(49,57),.711,extras)
+    original=train.price(x)[0];other=check.price(x)[0];history=[];trust=1.
+    for it in range(10):
+        q,A,rhs=train.price(x,True);g=peak(q);v=peak(check.price(x)[0])
+        M=csr_matrix(A[:,:-1]);mat=hstack((M,-M,csr_matrix(A[:,-1:])),format='csr')
+        limits=trust*np.r_[np.full(cs.nm,.0018),np.full(cs.size-cs.nm,.023)]
+        reg=np.r_[np.full(cs.nm,.025),np.full(cs.size-cs.nm,.004)]
+        sol=linprog(np.r_[reg,reg,1.],A_ub=mat,b_ub=rhs,bounds=[(0,b) for b in np.r_[limits,limits]]+[(0,.6)],method='highs')
+        if not sol.success:
+            history.append(dict(it=it,failure=sol.message));break
+        dx=sol.x[:cs.size]-sol.x[cs.size:-1];good=False;attempt=[]
+        for h in (1.,.5,.25,.125,.0625,.03125):
+            y=np.rint((x+h*dx)*2**40)/2**40;L,gmin=cs.bound(y)
+            if L>.70 or gmin<.48:continue
+            a=peak(train.price(y)[0]);b=peak(check.price(y)[0]);attempt.append([h,a,b])
+            if a<g-5e-7 and b<v-5e-7:x=y;good=True;break
+        history.append(dict(step=it,accepted=good,attempt=attempt))
+        if not good:trust*=.46
+        if trust<.04:break
+    independent=Dataset(world,cs,np.unique(np.r_[np.linspace(0,1,17),(.193+np.arange(56))/56]),(61,71),.531,extras)
+    f=independent.price(x)[0];zero=independent.price(x*0)[0];C,P=cs.fields(x)
+    material=independent.price(np.r_[x[:cs.nm],np.zeros(cs.size-cs.nm)])[0]
+    target=independent.price(np.r_[np.zeros(cs.nm),x[cs.nm:]])[0];L,gmin=cs.bound(x)
+    ends=[st.X[-len(extras)+len(marks):] for st in (independent.s[0],independent.s[-1])]
+    info=dict(unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
+        independent_before=peak(zero),independent_after=peak(f),material_only=peak(material),target_only=peak(target),
+        fixed_mark_residual=float(abs(spatial(marks,cs.shape,False)@C[-1]).max()),endpoint_pivot=cs.piv.tolist(),
+        uniform_displacement_lipschitz_estimate=L,uniform_relative_control_target_floor=gmin,
+        working_tensor_range=[float(f[:,1].min()),float(f[:,2].max())],sampled_material_det=float(f[:,3].min()),unchanged_witness_lower=world.f.signed(ends).tolist(),
+        initial_diameter_upper=CAP,independent_points=len(independent.s[0].u),independent_times=len(independent.s))
+    np.savez_compressed(out/'complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz',
+        time=cs.tem,material_shape=cs.shape,target_shape=cs.tshape,free_coefficients=x,terminal_pivots=cs.piv,terminal_free=cs.free,reference_marks=marks,
+        physical_parent_times=world.shape['times'],independent=f,independent_before=zero,target_only=target,material_only=material)
+    report(out,'full-gram-fit-to-the-same-moving-physical-torus-with-positive-material-registration-and-exact-anchor-elimination.json',info)
+    print('complete positive harmonic registration and tensor',info,flush=True)
+if __name__=='__main__':main()
