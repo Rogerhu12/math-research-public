@@ -17,3 +17,5 @@
 - 2026-12-09 10:17 UTC：同一椭圆腰释放参考经长并同时付全闭高度、双焦/点径。原48278023781仅有过高参考，48278673966的真L5.79714参考恢复D<8.893；不同长度用两端真弧长对齐，独立做物面谱比较。
 
 - 2026-12-09 10:17:46 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排342份10:12快照中未变的旧notes JSON，回收1074016B；完整参数/原字节/源和历史全保，维护run 48279598922，零旧科学重算，继续整域g与法管。
+
+2026-12-09 C: Honest zero update on 48278178414 after a 360-second LP limit, with four independent world derivatives checked. The new physical calculation retains all inequalities in a strictly convex reduced direction space and saves every proposal.

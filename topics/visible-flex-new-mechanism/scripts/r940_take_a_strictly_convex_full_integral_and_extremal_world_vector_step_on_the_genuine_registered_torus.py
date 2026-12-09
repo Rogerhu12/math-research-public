@@ -12,6 +12,7 @@ field=pressure.field;base=field.base;joint=field.joint;critical=field.critical
 OUT="whole-integrated-and-active-world-vector-step-with-true-returned-torus-geometry"
 def file(folder,suffix):
     hits=list(Path(folder).glob("*"+suffix))
+    if suffix==".npz":hits=[p for p in hits if "-proposal-" not in p.name]
     if len(hits)!=1:raise ValueError((folder,suffix,hits))
     return hits[0]
 def source():

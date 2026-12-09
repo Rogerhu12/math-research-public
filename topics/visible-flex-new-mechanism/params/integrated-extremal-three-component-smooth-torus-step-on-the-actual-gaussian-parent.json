@@ -1,0 +1,28 @@
+{
+  "original_unrestricted_run": 48278178414,
+  "original_actual_world": 48274102493,
+  "strict_endpoint_source": 48277098467,
+  "retained_bank": [
+    303,
+    3108
+  ],
+  "require_original_completion": true,
+  "original_model_row_count": [
+    3030,
+    1818,
+    606,
+    606,
+    120
+  ],
+  "physical_knots": 17,
+  "original_world_unknowns": 4488,
+  "original_metric_unknowns": 75,
+  "strictly_convex_quadratic": true,
+  "unrestricted_auxiliary_variables": 2,
+  "near_active_metric_directions": 58,
+  "near_active_geometry_directions": 37,
+  "full_matrix_inequalities": true,
+  "original_zero_explicitly_checked": true,
+  "step_snapshots": true,
+  "full_nonlinear_world_repricing": true
+}

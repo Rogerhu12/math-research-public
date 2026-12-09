@@ -95,11 +95,45 @@ class IntegralPressure:
         A=kw["A_ub"].tocsc();b=np.asarray(kw["b_ub"]);n=len(c);bounds=kw["bounds"]
         upper=np.array([x[1] for x in bounds]);lower=np.array([x[0] for x in bounds])
         I=sparse.eye(n,format="csc");AA=sparse.vstack((A,I,-I),format="csc");bb=np.r_[b,upper,-lower]
-        settings=clarabel.DefaultSettings();settings.verbose=False;settings.time_limit=590.;settings.max_iter=130
-        s=clarabel.DefaultSolver(sparse.triu(self.P,format="csc"),c+self.gradient,AA,bb,[clarabel.NonnegativeConeT(len(bb))],settings).solve()
-        status=str(s.status)
+        # The original 4500-dimensional LP hit its time limit without returning a
+        # direction. Pull the near-active rows and integrated load back through
+        # the spatial-temporal smoothing matrix. All inequalities are retained.
+        from scipy.sparse.linalg import splu
+        nc=n-2
+        col=np.asarray(A.getcol(n-1).todense()).ravel()
+        metric=np.flatnonzero(col<-.5)
+        geometric=np.flatnonzero((abs(col)<1e-12)&(b>0)&(b<.08))
+        def choose(ids,number):
+            if not len(ids):return ids
+            order=ids[np.argsort(b[ids])]
+            tight=order[:min(520,len(order))]
+            sampled=tight[np.unique(np.rint(np.linspace(0,len(tight)-1,min(number,len(tight)))).astype(int))]
+            return np.unique(np.r_[order[:5],sampled])
+        mi,gi=choose(metric,58),choose(geometric,37)
+        # Whiten the Riesz directions so the reduced positive quadratic is well
+        # scaled, and leave both auxiliary variables wholly free.
+        R=np.column_stack([A[np.r_[mi,gi],:nc].toarray().T,self.gradient[:nc]])
+        factor=splu(self.P[:nc,:nc].tocsc())
+        X=factor.solve(R)
+        gram=(R.T@X+X.T@R)/2
+        ev,U=np.linalg.eigh(gram)
+        keep=ev>max(1e-12,ev[-1]*3e-11)
+        if not keep.any():return SimpleNamespace(x=None,status=4,message="empty constrained response space")
+        V=X@(U[:,keep]/np.sqrt(ev[keep]))
+        basis=np.zeros((n,V.shape[1]+2));basis[:nc,:V.shape[1]]=V
+        basis[-2,-2]=1.;basis[-1,-1]=1.
+        basepoint=np.zeros(n);basepoint[-1]=max(0.,float(-np.min(b[metric])))+1e-8
+        zero_gap=float(np.max(AA@basepoint-bb))
+        if zero_gap>2e-7:raise ArithmeticError(("zero physical update is not feasible",zero_gap))
+        obj=c+self.gradient
+        def run(B):
+            P=B.T@(self.P@B);P=(P+P.T)/2
+            ar=sparse.csc_matrix(AA@B)
+            settings=clarabel.DefaultSettings();settings.verbose=False;settings.time_limit=165.;settings.max_iter=110
+            return clarabel.DefaultSolver(sparse.triu(sparse.csc_matrix(P),format="csc"),B.T@obj,ar,bb,[clarabel.NonnegativeConeT(len(bb))],settings).solve()
+        s=run(basis);status=str(s.status)
         if s.x is None or status not in ("Solved","AlmostSolved","MaxIterations","MaxTime"):
             return SimpleNamespace(x=None,status=2,message=status)
-        x=np.array(s.x)
+        x=basis@np.asarray(s.x)
         if not np.all(np.isfinite(x)) or np.max(AA@x-bb)>2e-6:return SimpleNamespace(x=None,status=3,message=status)
-        return SimpleNamespace(x=x,status=0,message=status)
+        return SimpleNamespace(x=x,status=0,message=f"{status}, {V.shape[1]} independent smooth directions, all {len(bb)} inequalities, feasible zero gap {zero_gap}")
