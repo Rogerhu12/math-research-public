@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-first_exit_all_levels_sturm-fcbba7745a31.md](notes/2026-12-08-open-before-first_exit_all_levels_sturm-fcbba7745a31.md)；未付量词均保留。
+
+**R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
+
 此前完整页面保存在[2026-12-08-open-before-tame_torsion_abelian_sylows-af990f472d24.md](notes/2026-12-08-open-before-tame_torsion_abelian_sylows-af990f472d24.md)；未付量词均保留。
 
 **R2119-tame-torsion-abelian-sylows**（已证明）：[完整证明](results/R2119-tame-torsion-abelian-sylows.md)。任实际异常p>37，原完整T=Q(E_tors)去掉own p全部wild inertia正规闭包后的最大tame子域，其所有p-Sylow都是阿贝尔，不限制其它位置分歧。真实wild首grade的反toral分量，经complex conjugation、rotation平均和与原满K_h的comm，在闭包中给纯p槽SL₂^(h+1)；所有别系数的p-Sylow在交换torus内，故任adelic p-Sylow的comm正落被杀纯槽。因而任有限B⊂T在p tame时，其T内且p未歧的整个pro-p扩张已abelian，B可非正规且度可含p。前两ray交式遂对任S直接升到最大非Ab pro-p对象；不能把原T本身当tame，也未给绝对p界。
@@ -21,10 +25,6 @@
 **R2119-own-prime-ray-intersection**（已证明）：[完整证明](results/R2119-own-prime-ray-intersection.md)。任原异常p>37及最高Cartan深h，B⊂Q(E_tors)为p′度阿贝尔底，允许own p及真pole集S歧时，最大abelian pro-p ray的原挠点交精确为B·Q∞^(p)·各q∈S cyclotomic p部分，且仅当K⊂B时另乘原doubledη的唯一H_k，k=min(2h−1,min_{q不在S}(s_q−1))。全别系数last-escape先排，真实最高h的offdiagonal commutators在2h打满sl₂，使所有anti字符被p^{2h−1}杀；own p惯性restriction由前篇无p-ray交保证单射，signed local单位秩一与η达到全阶付唯一性。精确保留每个遗漏pole，不把最高h扩成更深normalizer。
 
 **R2119-true-pole-ray-intersection**（已证明；全挠点交与普通类结构）：[完整证明](results/R2119-true-pole-ray-intersection.md)。任实际异常p>37、原T=Q(E_tors)、其中任p′度阿贝尔B/Q及任真pole集S，所有指数的p-primary S-ray与T之交精确为B乘各q∈S的有理cyclotomic p部分；own p仍未歧。有限坐标last-escape保留全部entanglement，异ℓ的纯惯性与own p真实wild反toral方向排全部非trivial character。故原840层上此前一pole ordinary class商的四维损失改为ε∈{0,1}，并在每个更深有限L⊂T同时保留固定非trivial quotient，所有ideal norms相容；p位全裂条件只再损m。不把阿贝尔底的一维型当作G5指定二维型，不给G1排除。
-
-**R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point**（已证明；指定点field结构，非G1排除）：[完整证明](results/R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point.md)。任原异常p>37及其K，若有两个真惰pole或一个真split pole，可在同一Mestre族取无穷twist C，使第一真点P₁在所选位primitive分量、own p及其余pole局部p可除。L=Q(C[p])上X=L(p⁻¹P₁)的平移群恰C[p]；对每条line H，M=X^H的ordinary p-class rank≥g(1/2−3/(p+1))−1（g=[L:Q]），满N时≥p²−2p，均越过GS而有无穷ordinary p塔。Chevalley后除去extended classes的商被p杀，故此为真p-rank而非仅类数指数。基域是真有理点的division field，不重计旧单惰pole Selmer商或原840-torsion塔；未提供G1/G5所需反向上界。
-
-**R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field**（已证明；原field结构，非G1排除）：[完整证明](results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md)。任原异常p>37及任一真pole q，s=v_p(−v_qJ)≥1，原D=Q(E[840p^{s+1}])有无穷ordinary pro-p未歧塔且全部p位全裂，不要求更深normalizer或浅极。固定T=Q(√2,√3,√5,√7)，q全裂子域T′度m≥8，B=KT′μp的CM单位在惰q残余行只占一维；ray惯性若全消则B已过GS，否则平均取循环p商在足够多位真歧，marked GS与原Tate惯性吸收把塔送到D。原D的p位商类群秩≥m(p−2)−5（无split要求≥m(p−1)−5），四生成同余核付全深交域损失；惰q且v_p(q+1)≤s时首阶还在同一q全裂。s=1另有度2mp(p−1)的真实BH⊂D已无穷塔。整座构造塔的分层绝对simple因子皆来自阿贝尔B/Q，不含G5指定非阿贝尔二维型；不提供绝对p界。
 
 ## 已核对但不计新增覆盖的结构结果
 

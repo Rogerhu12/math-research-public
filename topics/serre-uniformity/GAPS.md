@@ -32,6 +32,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md](notes/2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md)；未付量词均保留。
+
+**R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
+
 此前完整页面保存在[2026-12-08-GAPS-before-tame_torsion_abelian_sylows-ef15e92f7384.md](notes/2026-12-08-GAPS-before-tame_torsion_abelian_sylows-ef15e92f7384.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md](notes/2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md)；未付量词均保留。
@@ -141,3 +145,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 原p扫描DONE，不扩有限扫描。Chebotarev辅助素不是原pole；共同幂并不自动提升Galois层；generic零秩不排特化；局部可相容不证明全球谱非零。2509.18275v1 §3 Lem6未修好，不当作外部定理。
 
 global继续对照全部原量词、其他会话和新文献作整体审视。root将完整证明按实际量词逐条登记；尚有证明缺口的内容明确留在open.md。做完一个消费者继续下一个，绝不以子族或阶段报告收尾。
+
+
+本次首逃Sturm剩余：N_pg及T_p的真pole可任大；所有大p若有真实浅极，L_p仍付q²。对固定潜好导子的deep支给显式全积界，但尚未排任大的原浅极族，G1/G2仍开。
