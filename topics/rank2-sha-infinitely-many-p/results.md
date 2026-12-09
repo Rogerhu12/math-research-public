@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1509（若成功研究素数仅有限则原Hamilton余数阶具有一致小矩上界）**。对原完整Hamilton表在其自身辅助素数 $q$ 的真余数 $v_q$，以出版basic-element矩阵及两种CM系数槽证明：充分大 $p\mid q-1$、$p\nmid\#E(\mathbf F_q)$ 且 $\Sha[p]\ne0$ 时 $v_q$ 为 $p$ 次幂。因而若仅有限研究素数有 $\Sha[p]=0$，同一固定全旧射线上 $o_q=\operatorname{ord}(v_q)$ 受 $C(q-1)/\operatorname{rad}(q-1)\cdot g(\lambda-1)$ 控制。两段Brun–Titchmarsh与格点尾界严格给所有 $0<\theta<1/2$ 的条件平均 $o_q^\theta$ 一致有界，并给全部有限局部Euler概率。证明某个原小矩无界即可推出无穷研究素数上完整通常主部为零；该下界仍待证明。[完整证明](results/R1509-a-uniform-moment-bound-for-native-hamilton-residue-orders-if-only-finitely-many-study-primes-succeed.md)。
+
 - **R1508（两条固定有理迹完整读取首层非中心检验）**。原非中心值 $V_{p,j}$ 延成restricted整幂级数；真实Selmer下界使其常数与一次项为零，整Kronecker展开在 $p^4$ 下只剩二、三次项。因此全部首层检验严格归结于原 $V_{p,1},V_{p,2}$。固定648次实数域及原 $\psi_{90}$ 二阶根公式恢复每个真旧标点的完整zeta值，给两项读数在同一 $G,H,C$ 有理迹与固定超几何 $D,U,V$ 上的精确系数公式，保留第二项的唯一 $p$ 分母。尚需两项至少一项赋值不超过三在无穷研究素数成立。[完整证明](results/R1508-two-fixed-rational-traces-reading-all-first-layer-noncentral-tests.md)。
 
 - **R1507（固定有理导数数列与完整通常Selmer群的非中心临界值上界）**。对原曲线 $y^2=x^3+225$ 的全部648个原导子90标点，独立构造非中心临界值 $V_{p,j}$ 及整局部泛函，逐项保留平滑、原Euler因子与共轭CM作用。依据已出版Kataoka–Sano的basic-element定理核完所有假设，直接用真实全局自由复形与局部末行的余子式矩阵，证明 $2a+\log_p\#\Sha[p^a]\le v_p(V_{p,j})$（$p^{a-1}\mid j$），不预设Sha有限。固定整导子递推给 $J_m\in\mathbf Z[1/30]$；精确首值 $V_{p,1}=\delta J_p/(2u(p-1)!)$，故惯素数 $p>11$ 上 $v_p(J_p)\le3$ 蕴含整个通常 $\Sha[p^\infty]=0$。每个 $J_p$ 非零且被 $p^2$ 整除；仍须证明 $p^4\nmid J_p$ 在无穷多个研究素数成立。[完整证明](results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md)。

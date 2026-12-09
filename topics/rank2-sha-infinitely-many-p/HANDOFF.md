@@ -25,3 +25,9 @@
 实际同步：2026-12-09 09:39:22 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **332110f0aa3d134496eb177afc71c4b9ad5ddb5d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 09:39:45 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0ccc7aaaf0b1d0969cc58850aaa7c2f7974497d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1509：若成功研究素数仅有限则原Hamilton余数阶具有一致小矩上界
+
+对原完整Hamilton表在其自身辅助素数 $q$ 的真余数 $v_q$，以出版basic-element矩阵及两种CM系数槽证明：充分大 $p\mid q-1$、$p\nmid\#E(\mathbf F_q)$ 且 $\Sha[p]\ne0$ 时 $v_q$ 为 $p$ 次幂。因而若仅有限研究素数有 $\Sha[p]=0$，同一固定全旧射线上 $o_q=\operatorname{ord}(v_q)$ 受 $C(q-1)/\operatorname{rad}(q-1)\cdot g(\lambda-1)$ 控制。两段Brun–Titchmarsh与格点尾界严格给所有 $0<\theta<1/2$ 的条件平均 $o_q^\theta$ 一致有界，并给全部有限局部Euler概率。证明某个原小矩无界即可推出无穷研究素数上完整通常主部为零；该下界仍待证明。[完整证明](results/R1509-a-uniform-moment-bound-for-native-hamilton-residue-orders-if-only-finitely-many-study-primes-succeed.md)。
+
+实际同步：2026-12-09 09:39:48 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4e8909e277c69b14c36485411240596f8d35b69b**；相对前次已读提交，根 README 与本课题 README diff 均为空。

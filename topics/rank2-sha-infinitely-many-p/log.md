@@ -351,3 +351,5 @@
 2026-12-09 09:38:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1508。原非中心值 $V_{p,j}$ 延成restricted整幂级数；真实Selmer下界使其常数与一次项为零，整Kronecker展开在 $p^4$ 下只剩二、三次项。因此全部首层检验严格归结于原 $V_{p,1},V_{p,2}$。固定648次实数域及原 $\psi_{90}$ 二阶根公式恢复每个真旧标点的完整zeta值，给两项读数在同一 $G,H,C$ 有理迹与固定超几何 $D,U,V$ 上的精确系数公式，保留第二项的唯一 $p$ 分母。尚需两项至少一项赋值不超过三在无穷研究素数成立。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 09:38:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 09:39:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1509。对原完整Hamilton表在其自身辅助素数 $q$ 的真余数 $v_q$，以出版basic-element矩阵及两种CM系数槽证明：充分大 $p\mid q-1$、$p\nmid\#E(\mathbf F_q)$ 且 $\Sha[p]\ne0$ 时 $v_q$ 为 $p$ 次幂。因而若仅有限研究素数有 $\Sha[p]=0$，同一固定全旧射线上 $o_q=\operatorname{ord}(v_q)$ 受 $C(q-1)/\operatorname{rad}(q-1)\cdot g(\lambda-1)$ 控制。两段Brun–Titchmarsh与格点尾界严格给所有 $0<\theta<1/2$ 的条件平均 $o_q^\theta$ 一致有界，并给全部有限局部Euler概率。证明某个原小矩无界即可推出无穷研究素数上完整通常主部为零；该下界仍待证明。由稀疏 Git 工作流登记完整源稿。
