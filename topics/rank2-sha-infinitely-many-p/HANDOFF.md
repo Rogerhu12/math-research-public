@@ -33,3 +33,9 @@ open已更新为d501bc5eda977a54ffe9f1376b3493a416b6b826（23778B），GAPS补�
 同一原W的全q展T_p(T_p+1)F=12S_p,2 Ha⁴ f225^(30)模p，所有n与p层及缺首列补项均付。两固定split axis在三shell给36相位log²2二差，完整非紧toric factor=(ℓ+1)/(ℓ+1+aℓ)，未将raw shell非零视作原Hecke像非零。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
 
 实际同步：2026-12-09 22:26:14 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **38696942bca1d9f55e273af49937c46dd6a092a3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1561补证：Positive-period differential identities for both original coefficient tests
+
+固定整数插值在同p导数阶保两原系数任意p^k精度，并同读有界degree多项式测试；D₊=T−US₀完全去A且原weighted角精确有(p+1)因子。Gauss对照首带完整正负Smith可算，未赋原marked低块虚设满秩。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 22:26:17 UTC，Actions run 48420156114 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b656a76fa36a31a4ff4d9f5044cccfff542401bc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
