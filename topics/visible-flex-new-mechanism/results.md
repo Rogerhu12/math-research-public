@@ -242,3 +242,6 @@
 - [Whole regular-polar normal pipe and sharper complete closure](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md): actual48315338222 certifies full lid κ<2.42895823/h<2.52336465; changed shell r=.35 gives entire class D<3.462 with κ allowed2.82. Actual cut-field amplitudes expose the thin-tail price; new actual outer-profile localization follows.
 
 - [Whole physical polar geodesics and their transverse Jacobi fields on the certified cap](results/R940-the-intrinsic-polar-geodesic-fan-and-its-transverse-jacobi-fields-test-the-whole-certified-gamma20-cap.md).
+
+- [七个独立世界闭环的双签、初径与六个物理切向校正](results/R940-seven_direct_harmonic_world_tori_retain_strict_large_signed_motions_but_the_integrated_tangent_steps_lose_contact_reserve.md)
+- [八组世界自由度与一张正共同靶的六个真实步](results/R940-eight_world_directions_and_one_globally_positive_tensor_reduce_two_unresolved_contacts_on_the_same_harmonic_torus.md)
