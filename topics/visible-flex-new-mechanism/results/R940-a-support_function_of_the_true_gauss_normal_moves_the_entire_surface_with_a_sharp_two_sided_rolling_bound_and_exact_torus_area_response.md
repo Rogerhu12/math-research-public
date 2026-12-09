@@ -1,0 +1,30 @@
+# Changes of a closed surface specified by one function of its true normal
+
+Let $X$ be a closed connected embedded surface with outward normal $n$ and two-sided reach at least $r>0$. Suppose the Gauss lift $(X,n)$ is spatially $C^2$. Let $h\in C^3(S^2)$, write $Z_h(n)=h(n)n+\nabla_{S^2}h(n)$, and put $C_h=\nabla^2_{S^2}h+hI$. Tangent planes of the surface and the normal sphere at $n$ are identified as the same vector subspace of $\mathbb R^3$. For $\sup\|C_h\|_{\rm op}\le u<r$, the actual registered map
+$$
+Y=X+Z_h(n)
+$$
+is an embedding with the same outward normal at every material point and with reach at least $r-u$. The statement applies uniformly to time-dependent maps and functions that are continuous in the indicated spatial norms.
+
+## Both rolling balls at every material point
+
+A function $k$ with $C_k\succeq0$ is the support of a compact convex body $W(k)$: its positive homogeneous extension is convex by the spherical Hessian condition, and $Z_k(n)$ is a supporting point in direction $n$. A linear $k$ represents a translation. For each old point let $a=X-rn$, $b=X+rn$. Every old inner center is at distance at least $2r$ from every old outer center, since their open balls belong to disjoint sides. The bodies $W(r+h)$ and $W(r-h)$ exist and their Minkowski sum is the ball of radius $2r$ centered at zero. Thus for **every** inner and outer center the interiors of $a+W(r+h)$ and $b-W(r-h)$ are disjoint. At the pair associated to one point the supporting points $a+Z_{r+h}(n)$ and $b-Z_{r-h}(n)$ coincide at $Y$. Each body has a tangent ball of radius $r-u$ there: split its support function as $(r-u)+(u\pm h)$. No other image point can enter either open ball, since that point has its own convex supporting body on the opposite side with interior approaching the point.
+
+With the convention $S=dn$, the differential is $dY=(I+C_h S)dX$. Since $\|S\|\le1/r$ and $u<r$, this is nonsingular continuously from the identity along the path $th$. Two coincident image points must have the same normal, since an inner and an outer tangent ball there have disjoint interiors. Subtracting the common vector $Z_h(n)$ then gives identical original points. The two empty open tangent balls at every point imply the claimed reach by the normal secant inequality. Equality of the bound is attained locally on a sphere with a constant inward offset.
+
+## Exact area and signed total mean curvature
+
+Use $H=\operatorname{tr}S/2$ so that a convex outward sphere has positive mean curvature. Write $K=\det S$, and $dA$ for the original area element. The new area multiplier and the new mean curvature density are
+$$
+J=\det(I+C_hS)=1+\operatorname{tr}(C_hS)+K\det C_h,\qquad
+2H_YJ=2H+K\operatorname{tr} C_h .
+$$
+Indeed $S_Y=S(I+C_hS)^{-1}$ and the second identity follows by taking the adjugate in two dimensions. The integral of $K f(n)dA$ equals the degree of the Gauss map times $\int_{S^2} f\,d\sigma$. On a torus that degree is zero. Therefore
+$$
+A_Y=A_X+\ell_X(h),\qquad
+\ell_X(h)=\int_X\operatorname{tr}(C_h S)\,dA,\qquad
+\int_Y H_Y\,dA_Y=\int_X H\,dA .
+$$
+These identities concern the displayed actual perturbations with their full amplitudes. If $M_X=\int H\,dA\ne0$ then $h-\ell_X(h)/(2M_X)$ gives an exactly area-preserving world perturbation. Its corrected $C_h$ is the tensor used in the radius bound. A prior affine image gives another exact specialization. For a determinant-one $L$ the area of $L(X+d n)$ is $\int |L^{-T}n|(1+2dH)\,dA$ on a torus and its signed total mean curvature is independent of $d$ as long as the normals remain regular. This follows by applying the normal-support result on $LX$ to the ellipsoid with support $d|L^T n'|$.
+
+On the [released equal-area torus](R940-a-new-equal-area-torus-movie-has-a-larger-initial-body-a-uniform-rolling-reserve-and-both-strict-endpoint-motions.md) the unperturbed all-time radius surplus is greater than $0.0015199092$. Thus a continuous area-neutral family with corrected $\sup\|C_h\|\le0.0015$ retains the required tube without any new far-foot subdivision. For example it can be supported in time strictly between the simultaneous motion witnesses, leaving the endpoint data exact. This supplies intrinsic area-neutral world directions beyond five affine coefficients. It does not by itself prove any common first fundamental form. A general normal-preserving correction could depend on the material sheet over one normal. This construction uses the same $h$ on all such sheets.
