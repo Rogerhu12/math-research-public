@@ -1,5 +1,5 @@
 """Enclose all three relative Gram entries on every material cell of one literal Hermite/Fourier sphere. Numerical grids are used only through explicit polynomial norm inequalities."""
-import json,sys,time
+import hashlib,json,sys,time
 from pathlib import Path
 import numpy as np
 from flint import arb,ctx
@@ -79,22 +79,41 @@ def evaluate(field,j,M,Mr):
         m=M[:,i,None];mr=Mr[:,i,None];u=rows[i];b=er[i]
         cen+=m*u;s+=abs(m)*abs(u);rr+=abs(m)*b+mr*(abs(u)+b)
     return I(cen,(rr+3e-14*s+tiny)*(1+3e-14))
+def material_layout(path,z,mass):
+    if hashlib.sha256(path.read_bytes()).hexdigest()!=mass['real_coefficients_sha256']:
+        raise ValueError("coefficient file does not match the directed material certificate")
+    H=z['H'];Z=z['Z'];co=z['mass'];k=z['horizontal_modes'];P=len(co);K=Z.shape[-1]-1
+    if K<1 or P<8 or co.shape!=(P,41) or Z.shape!=(P+1,3,K+1) or H.shape!=(P+1,3,len(k)):
+        raise ValueError("inconsistent material array shapes")
+    if not np.issubdtype(k.dtype,np.integer) or not len(k) or np.any(k%2==0) or len(set(k.tolist()))!=len(k):
+        raise ValueError("horizontal modes must be distinct odd integers")
+    if not all(np.isfinite(a).all() for a in (H,Z,co,k)) or np.any(H[-1,0]) or np.any(H[0,1:]) or np.any(Z[-1,0,2:]):
+        raise ValueError("the actual coefficient file fails a pole or waist jet identity")
+    if 'controls' in z.files:
+        if mass.get('material_definition')!='free-waist-base-six-smooth-controls-v1' or not np.array_equal(z['controls'],mass['controls']) or float(z['beta'])!=mass['beta']:
+            raise ValueError("material control mismatch")
+    err=mass['complete_mass_absolute_error']
+    if not np.isfinite(err) or err<0:raise ValueError("invalid mass enclosure")
+    hmax=int(max(abs(k)));gdeg=2*max(hmax,2*K,1);sdeg=max(2*hmax+2*K,gdeg)
+    nt=1<<(max(64,(49*int(sdeg)+9)//10)-1).bit_length()
+    return P,K,gdeg,sdeg,nt
+
 def table(path,split,parts,checkpoint):
     z=np.load(path);H=z['H'];Z=z['Z'];co=z['mass'];k=z['horizontal_modes'];P=len(co)
-    if P!=512 or co.shape[1]!=41 or max(abs(k))!=85 or Z.shape!=(513,3,21):raise ValueError("unexpected bounds or polynomial degree")
-    start,stop=(P*split)//parts,(P*(split+1))//parts;angles=1024;dep=176
+    mass=json.loads((path.parent/'certified-frozen-mass.json').read_text());P,K,gdeg,sdeg,angles=material_layout(path,z,mass)
+    start,stop=(P*split)//parts,(P*(split+1))//parts;dep=176
     c,s=lookup(angles);E=(I(c[None,:],3e-16),I(s[None,:],3e-16));Et=(-E[1],E[0])
     hz=(angular(H,k,c,angles),angular(H,k,s,angles));ht=(angular(H,k,s,angles,-1),angular(H,k,c,angles,+1))
-    jj=2*np.arange(1,21);B=angular(Z[:,:,1:],jj,c,angles);Bt=angular(Z[:,:,1:],jj,s,angles,-1)
+    jj=2*np.arange(1,K+1);B=angular(Z[:,:,1:],jj,c,angles);Bt=angular(Z[:,:,1:],jj,s,angles,-1)
     V=(Z[:,:,:1],np.zeros_like(Z[:,:,:1]));M,Mr,u,cm=decode(P,dep,40)
-    mass=json.loads((path.parent/'certified-frozen-mass.json').read_text());me=mass['complete_mass_absolute_error']
+    me=mass['complete_mass_absolute_error']
     # Along a cell affine z=cos(v) change, a degree-64 radial polynomial becomes a bounded degree-64 trigonometric polynomial.
     # Maximal sampling distances are pi/(2*dep) and pi/angles. Bounding successively gives the product constant.
     pi=arb.pi()
     def factor(angular_degree):
         # The derivative is zero at a real scalar absolute extremum. Apply Bernstein twice and Taylor once.
         return out(1/((1-(pi*64/(2*dep))**2/2)*(1-(pi*angular_degree/angles)**2/2)))
-    fac=factor(170);facs=factor(210);qtime=time.perf_counter()
+    fac=factor(gdeg);facs=factor(sdeg);qtime=time.perf_counter()
     hlo=arb(1)/40;hhi=arb(1)/40;rows=[];worst=[0,0,0];max_sample=0.;support=np.inf;diam=0.;maxr=0.;imax=0;unit_support=np.inf
     for j in range(stop):
         norm=sum(abs(ex(a)) for a in co[j,1:]);mn=ex(co[j,0])-norm-ex(me);mx=ex(co[j,0])+norm+ex(me)

@@ -3,7 +3,7 @@ import json,sys,time
 from pathlib import Path
 import numpy as np
 from flint import arb,ctx
-from r940_enclose_all_three_Gram_entries_of_the_literally_closed_frozen_cap_on_every_Fourier_and_Hermite_material_point import I,ex,out,low,lookup,angular,evaluate,midpoint,decode,det,bil,upward,tiny
+from r940_enclose_all_three_Gram_entries_of_the_literally_closed_frozen_cap_on_every_Fourier_and_Hermite_material_point import I,ex,out,low,lookup,angular,evaluate,midpoint,decode,det,bil,upward,tiny,material_layout
 
 def weights2(v,step):
     rows=((1,0,0,-10,15,-6),(0,0,0,10,-15,6),(0,1,0,-6,8,-3),(0,0,0,-4,7,-3),(0,0,.5,-1.5,1.5,-.5),(0,0,0,.5,-1,.5))
@@ -37,15 +37,15 @@ def centered_upper(x,fac):
     c=float(.5*np.max(x.a)+.5*np.min(x.a))
     return abs(ex(c))+fac*ex((x-c).absmax())
 
-def certify(path,split,parts,checkpoint):
+def certify(path,split,parts,checkpoint,metric_error=1e-6):
     z=np.load(path);H=z['H'];Z=z['Z'];co=z['mass'];modes=z['horizontal_modes'];P=len(co)
-    if P!=512 or co.shape[1]!=41 or max(abs(modes))!=85 or Z.shape!=(513,3,21):raise ValueError("degrees")
-    em=json.loads((path.parent/'certified-frozen-mass.json').read_text())['complete_mass_absolute_error']
-    deg=40;radius=arb(1)/160;half=arb(1)/(2*P);q=half/radius;large=arb(10)**15
+    mass_record=json.loads((path.parent/'certified-frozen-mass.json').read_text());P,K,gdeg,sdeg,nt=material_layout(path,z,mass_record)
+    em=mass_record['complete_mass_absolute_error']
+    deg=40;radius=arb(1)/160;half=arb(1)/(2*P);q=half/radius;large=ex(mass_record.get('disk_absolute_mass_upper',1e15))
     tay=large*q**(deg+1)/(1-q)
     tprime=large/radius*q**deg*((deg+1)-deg*q)/(1-q)**2
     emp=out(tprime+deg**2/half*(tay+ex(em)))
-    nt=1024;nr=384;cs,si=lookup(nt);e=(I(cs[None,:],3e-16),I(si[None,:],3e-16));et=(-e[1],e[0])
+    nr=384;cs,si=lookup(nt);e=(I(cs[None,:],3e-16),I(si[None,:],3e-16));et=(-e[1],e[0])
     def four(c,k,table,ord,sgn=1):
         if ord==0:return angular(c,k,table,nt)
         if ord==1:return angular(c,k,table,nt,sgn)
@@ -53,7 +53,7 @@ def certify(path,split,parts,checkpoint):
         v,er=angular(c1,k,table,nt)
         er=er+1.e-14*(np.sum(abs(c1),axis=-1,keepdims=True)+tiny)
         return v,er*(1+1e-14)+tiny
-    j2=2*np.arange(1,21)
+    j2=2*np.arange(1,K+1)
     hh=(four(H,modes,cs,0),four(H,modes,si,0))
     ht=(four(H,modes,si,1,-1),four(H,modes,cs,1,1))
     htt=(four(H,modes,cs,2),four(H,modes,si,2))
@@ -61,8 +61,9 @@ def certify(path,split,parts,checkpoint):
     v0=(Z[:,:,:1],np.zeros_like(Z[:,:,:1]))
     M,Mr,uu,mc=decode(P,nr,40);v2,er2=second_lookup(uu,P);M.append(v2);Mr.append(er2)
     # E11, E12 and E22 have degree at most 160 in y and 210 in theta for every constant choice of both error parameters.
-    fac=1/((1-(arb.pi()*160/(2*nr))**2/2)*(1-(arb.pi()*210/nt)**2/2))
-    gs=arb(1)-arb(1)/1000000;start,stop=P*split//parts,P*(split+1)//parts;rows=[];t0=time.perf_counter()
+    fac=1/((1-(arb.pi()*160/(2*nr))**2/2)*(1-(arb.pi()*int(sdeg)/nt)**2/2))
+    if not 0<=metric_error<1:raise ValueError("a verified relative lower metric eigenvalue is required")
+    gs=arb(1)-ex(metric_error);start,stop=P*split//parts,P*(split+1)//parts;rows=[];t0=time.perf_counter()
     for j in range(start,stop):
         yl=arb(j)/P;yu=arb(j+1)/P;masslo=ex(co[j,0])-sum(abs(ex(v)) for v in co[j,1:])-ex(em)
         if not masslo>0:raise ArithmeticError(("mass",j))
@@ -91,7 +92,7 @@ def certify(path,split,parts,checkpoint):
         rows.append([j,kap,out(b1),out(b2),out(b3)])
         if j%8==7:
             checkpoint.write_text(json.dumps(rows,separators=(',',':'),allow_nan=False));print("CERTIFIED CAP CURVATURE CELL",j,max(v[1] for v in rows),flush=True)
-    return dict(cells=[start,stop],count=len(rows),max_abs_principal_curvature=max(v[1] for v in rows),maximum_cell=max(rows,key=lambda a:a[1])[0],first_metric_error_required=1e-6,mass_error=em,mass_derivative_error=emp,degree=[160,210],sample=[nr+1,nt],norm_factor=out(fac),elapsed=time.perf_counter()-t0),rows
+    return dict(cells=[start,stop],count=len(rows),max_abs_principal_curvature=max(v[1] for v in rows),maximum_cell=max(rows,key=lambda a:a[1])[0],first_metric_error_required=metric_error,mass_error=em,mass_derivative_error=emp,degree=[160,int(sdeg)],sample=[nr+1,nt],norm_factor=out(fac),elapsed=time.perf_counter()-t0),rows
 
 if __name__=='__main__':
     base,outdir=map(Path,sys.argv[1:3]);part,parts=map(int,sys.argv[3:5]);outdir.mkdir(exist_ok=True)
