@@ -1,4 +1,4 @@
-name: E68 exact northern return and wide physical audit
+name: E68 exact northern return complete caps and finite indices
 on:
   workflow_dispatch:
   push:
@@ -7,6 +7,9 @@ on:
       - '.github/workflows/exact-nearby-e68-northern-and-wide-exact-audit.yml'
       - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs'
       - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs'
 permissions:
   contents: read
 jobs:
@@ -30,6 +33,10 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-effective-matching.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-jost-layer-bounds.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-four-head-conjugacy-and-positive-ports.mjs
       - name: Actual pull and read changed instruction text
         env:
           GH_TOKEN: ${{ github.token }}
@@ -62,7 +69,7 @@ jobs:
           if changed:
               raise SystemExit('Changed rules must be read and applied before scientific execution')
           PY
-      - name: Run all four complete exact verifiers
+      - name: Run all seven exact verifiers and emit all finite indices
         run: |
           python - <<'PY'
           import datetime, hashlib, json, pathlib, shutil, subprocess
@@ -71,7 +78,7 @@ jobs:
           out.mkdir(exist_ok=True)
           head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
           reports=[]
-          names=["2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs","2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs"]
+          names=["2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs","2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R624-all-angular-northern-relative-increment.mjs","2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs","2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs","2026-12-09-e68bc6c3-R617-asymmetric-physical-cap-port-cuts.mjs","2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs"]
           for name in names:
               path=root/name
               raw=path.read_bytes()
@@ -88,10 +95,34 @@ jobs:
               print(run.stdout,flush=True)
               if run.stderr:
                   print(run.stderr,flush=True)
+          finite_source=root/'2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs'
+          for selection,expected in enumerate([91313,92007,96855]):
+              run=subprocess.run(['node',str(finite_source),'--emit-finite',str(selection)],text=True,capture_output=True)
+              name='finite-indices-'+str(selection)+'.txt'
+              raw=run.stdout.encode()
+              (out/name).write_bytes(raw)
+              error=''
+              values=[]
+              try:
+                  values=[int(line) for line in run.stdout.splitlines()]
+                  assert run.returncode==0, 'index process failed'
+                  assert len(values)==expected, 'index count differs'
+                  assert values[0]==0, 'first index differs'
+                  assert values[-1]==281081592480598, 'last index differs'
+                  assert all(a<b for a,b in zip(values,values[1:])), 'indices are not strictly increasing'
+              except Exception as exc:
+                  error=type(exc).__name__+': '+str(exc)
+              report={'head':head,'path':finite_source.as_posix(),'selection':selection,
+                      'artifact_file':name,'sha256':hashlib.sha256(raw).hexdigest(),
+                      'expected':expected,'count':len(values),
+                      'first':values[0] if values else None,'last':values[-1] if values else None,
+                      'returncode':0 if not error else 1,'error':error,'stderr':run.stderr}
+              reports.append(report)
+              print('E68_COMPLETE_FINITE_INDEX',json.dumps(report,sort_keys=True),flush=True)
           (out/'receipt.json').write_text(json.dumps({'head':head,'reports':reports},indent=2)+'\n')
           if any(row['returncode'] for row in reports):
               raise SystemExit('At least one exact verifier failed')
-          print('E68_ALL_FOUR_EXACT_CERTIFICATES_PASSED',flush=True)
+          print('E68_ALL_SEVEN_EXACT_CERTIFICATES_AND_THREE_FINITE_LISTS_PASSED',flush=True)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
