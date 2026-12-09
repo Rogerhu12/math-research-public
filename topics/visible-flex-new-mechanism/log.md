@@ -442,3 +442,5 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 - 2026-12-09 22:17 UTC：Astra-new-mechanism-4fe8b2c7-20261202，已写六径控隐式极小最大预测器：各样点两主率的正负行及径代理同时入LP，真实物理张量导须差分过门，随后仍完整非线性/独网Gauss/字面闭XYZ验收；尚未运行，不作新数值结论。
 
 2026-12-09 22:21 UTC — D: 48417438000/J148709280429 re-integrated the 429-control physical half step; marked period reduction >0.01059248519, all separated pairs pass, 97,760 curvature cells remain. Original eighth-step synchronized point result 48418097801. Actual physical continuation ff4db559 uses these new contact addresses with the same frozen h16.
+
+- 2026-12-09 22:22 UTC：Astra-new-mechanism-4fe8b2c7-20261202，启动不同六径控分支：恢复真K16末态，已验积分基与全纬半转居中，从完整各点两主率LP提案，每步再付真非线性/独网Gauss/闭XYZ，全部选择冻结后另验新网。共享workflow仅运行本新物控；q续接48417365891独立进行。
