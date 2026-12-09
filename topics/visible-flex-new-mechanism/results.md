@@ -117,3 +117,5 @@
 - [第四完整g](results/R940-a-fourth-complete-rotating-reference-absorbs-the-full-elliptic-angular-flux-at-both-ends-of-its-nonflat-annulus.md)已真过两端所有角区间Q/Y通量，闭回转参考D<8.412366、reach≥.95；保原整平极域，非圆外环仍需真解。
 
 - [真62物/95层：全部旧足下完成独立焦修复](notes/2026-12-09-the-actual-sixty-second-world-repairs-independent-focal-excess-with-all-failure-feet-retained.md)。
+
+- [208段真远足与高精度初径、改变末端的有向宏幅及紧支物理修复](results/R940-the-complete-two-foot-tree-and-covariant-focal-tree-on-the-208-positive-rational-torus-pieces-have-small-explicit-remainders.md)；483时焦/球通过，整域管与固定共同g待证。
