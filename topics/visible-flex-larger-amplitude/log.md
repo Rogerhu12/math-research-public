@@ -315,3 +315,6 @@ Publication recovery: secondary PR-creation limits and an unapplied nonforced re
 
 - 2026-12-09 02:28:38 UTC Astra-larger-6b811939-20261207：M8十二原Cauchy循环全返但均失稳；原生四24步/四30步整平极盘全返，最佳G.08094仍欠共同g和管径，继续真全角闭合。
 - 02:15运行时更换的未返字仍保护；独立root/SP及OSC分支workflow执行原全额预算，无物理数组入Git；仅更新自身发布workflow及HANDOFF导航，不重跑已付几何证。
+
+- 2026-12-09 03:00:55 UTC Astra-larger-6b811939-20261207：R1465 全连接残差给非径g的真三Gram/曲率积分界；登记四40步平极、20+2空间平均和六个自由腰全预算，仍未闭合目标。
+- 原native旧字不冒新认证；只共享RET34九个来源哈希身份图，完整原文逐字恢复，科学数值/命令/预算不变；精简已完管理导航，更新自身发布workflow及独立科研分支workflow记录。

@@ -10,6 +10,7 @@
 | [R1462](results/R1462-six-real-marks-improve-the-thick-two-cap-motion-bound.md) | 原R1452六真标点精确全E(3)商>.3904079，材料比>.2297；整环共同g未付。 |
 | [R1463](results/R1463-continuous-diameter-and-material-motion-for-the-complete-spatial-family.md) | 同一100控闭C²映射D0<3.198、材料比>.2001438；原207294盒全返。 |
 | [R1464](results/R1464-registered-cap-jets-tighten-the-same-spatial-diameter.md) | 同一物面D0<2.992、材料比>.21392379；原358612盒全返，整身g、嵌入和reach未付。 |
+| [R1465](results/R1465-full-connection-defects-control-the-actual-metric-and-curvature.md) | 全Gauss/Codazzi残差的绝对积分控制真XYZ三Gram与曲率，适用于非径Fermi g；帽、闭体与管仍另付。 |
 
 ## 当前构造入口
 
@@ -20,5 +21,7 @@
 - [三条长肩与新c=.8十组完整原预算](notes/2026-12-09-long-static-and-c08-complete-original-returns.md)。
 
 - [M8正曲率打靶与完整平极盘预算](notes/2026-12-09-jackson-positive-turns-and-whole-flat-poles.md)。
+
+- [紧凑平极、20+2空间平均和六条自由腰完整原返回](notes/2026-12-09-compact-poles-and-spatial-average-complete-native-returns.md)。
 
 其余原预算、旧结论、缺失来源和未返回项从完整导航及HANDOFF/open历史链进入。R1442不推像刚性，R1428不排近似路径，R1446不推全C²刚性；R1449要求改变实际外肩。继续支付同一闭体的全部条件。

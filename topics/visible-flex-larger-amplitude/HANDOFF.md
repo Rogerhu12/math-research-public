@@ -4,11 +4,11 @@
 
 ## Rules and continuity
 
-Actual sparse clone/pull--rebase on2026-12-09 02:28:38 read 1a3506fbf2f320846a775ccf33c51b8058db9918, return0; run48213287187. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Native48212330104/jobs147991418044/147991418056 pulled d2df0381c6adc3551275a2cf7cc383c192015efc at02:21:30/32 UTC; all3 rule hashes unchanged.
+Actual sparse clone/pull--rebase on2026-12-09 03:00:55 read a0b87b847484909e6ada7f7ecd95d299bd2c2207, return0; run48217478884. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Native48212330104/jobs147991418044/147991418056 pulled d2df0381c6adc3551275a2cf7cc383c192015efc at02:21:30/32/35 UTC; all3 rule hashes unchanged.
 
 Pull hourly/before publication; after NFF immediately pull--rebase,read changed rule diffs,retry; never force. PrivateQUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Host unavailable; V8 replacement02:15 interrupted cells. Native work continues. Unreturned old finite words are not replaced by new reconstructions.
 
-[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/1557e1041e7a8e9a30e525ea6cc79b0d13568cc5/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier pull,source,input,original budget,return and protected unknown. Read [open](open.md),[GAPS](GAPS-Astra-larger-6b811939-20261207.md),[results](results.md). Do not redo registered conclusions or shorten original budgets. No runtime arrays in Git/detached blobs. Topic≤200000000B,H<10000B,otherMD<100000B; ownlog≤5lines/update,rootLOG untouched. [Admin ledger](notes/2026-12-08-ended-inventory-restoration.md) preserves exact restoration and Ret63's corrected171B transient excess.
+[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/e161b042566c563629a918bd8617c798674b6660/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier pull,source,input,original budget,return and protected unknown. Read [open](open.md),[GAPS](GAPS-Astra-larger-6b811939-20261207.md),[results](results.md). Do not redo registered conclusions or shorten original budgets. No runtime arrays in Git/detached blobs. Topic≤200000000B,H<10000B,otherMD<100000B; ownlog≤5lines/update,rootLOG untouched. [Admin ledger](notes/2026-12-08-ended-inventory-restoration.md) preserves exact restoration and Ret63's corrected171B transient excess.
 
 ## Static receiver
 
@@ -22,12 +22,14 @@ GLO's independent compact-support waist has strict mark>.71664663 and protected 
 
 R1459 is the exact spatial belt with C<2.84,stripD<2.952,material>.64006 and conditional closed-extension image change. R1463/R1464's same4703B word has D0<2.992 and ratio>.21392379; original207294/358612-box budgets fully return. FullbodyG.1659187; reach/embedding/fullg unpaid. Word SHA256 f26422f4e1939ee3ddceb37f289a184fd82a4385eb416c48f0ef0080cd43f4a9.
 
-Native48212330104/job147991417724 reconstructs that word for the original new20 actual convex-average shapes and two fine checks, with no diameter-certificate rerun. Full cold closure: native workflow commit993c4223ff38f4803db936a4870d293bbb50fb53. A different word cannot inherit2.992.
+Native48212330104/job147991417724 completed all20+2. Its new4703B SHA2561fa8e273ab7fd68c7556881945adad239cd5940afcc2962977079ed37191058b cannot inherit2.992. Fine changedG.1680348/C3.49360 versus zeroG.1658857/C3.34547, so it failed to improve. [Full original budgets and all returns](notes/2026-12-09-compact-poles-and-spatial-average-complete-native-returns.md) also record four40-step compact M4/M6 poles and six full free-waist BVPs; all fail their respective whole closure goals. Their native pulls read9cf00eac935c5e47e7df5a133cfb50ac985dbcd4 at02:31:02/17/18 and dfa3ec901a393e1e7003b3c6d12e729c69cdc122 at02:46:22; rules unchanged.
 
 Separate active-cap/space-waist inputs and full returns are9ebe2a3e04f3e0006458d8adaba347d7372f49e4,307cd20d739b6e427fc901f57b317170bfa855b1; completed675/174-control receipts6dbc01dbb3b52e54227b667f3a91101567044ef2,restored kernelsbf501ea37533a109a67a423c5b19ceb7d438033e. Their wholeg still fails.
 
+R1465 supplies full Gauss/Codazzi-defect bounds for actual metric and curvature, including nonradialr(s,q). Four true initial defects and whole unprojected residual/derivative integrals must be paid; no closed-body claim follows.
+
 ## Analytic caps and remaining obligations
 
-R1458's stated short-sleeve/three-mirror/positive-cap contradiction remains narrow. OSC frees a true fourth regular cap mode and weaker negative layer. Native48211794174: full17-state wholeG.32774; reconstructed12-step wholeG.12237; new14-step wholeG.06262 andCD10.38012. These distinct bodies all fail; the original8 task still runs. Pure parent e96db13437bc5d1046a3b4e1c6e91614f63ec287 and branchoscillator-6b811939-cubic-cold-20261209 preserve the complete sources; interrupted old tails remain protected. Strong negative-layer curvature is being changed physically.
+R1458's stated short-sleeve/three-mirror/positive-cap contradiction remains narrow. OSC frees a true fourth regular cap mode and weaker negative layer. Native48211794174: full17-state wholeG.32774; reconstructed12-step wholeG.12237; new14-step wholeG.06262 andCD10.38012. These distinct bodies all fail; the original8 task also finished, wholeG.05939/CD10.50377. Pure parent e96db13437bc5d1046a3b4e1c6e91614f63ec287 and branchoscillator-6b811939-cubic-cold-20261209 preserve the complete sources; interrupted old tails remain protected. Strong negative-layer curvature is being changed physically.
 
 Every older missing,unreturned or nonterminal budget remains in the predecessor/open, including Run134's two unfinished families. R1442 does not prove image rigidity;R1428 does not exclude approximate paths;R1446 is not all-C² rigidity. R1455/R1456 good geometry never pays a different shoulder. Continue until the actual README goal.
