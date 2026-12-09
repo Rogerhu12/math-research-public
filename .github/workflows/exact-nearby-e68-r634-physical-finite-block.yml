@@ -1,0 +1,168 @@
+name: E68 R634 complete physical finite blocks and both actual coordinate lists
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-physical-finite-block.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-signed-physical-finite-block.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.mjs'
+permissions:
+  contents: read
+jobs:
+  physical-block:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-four-head-conjugacy-and-positive-ports.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-effective-matching.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-jost-layer-bounds.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-signed-physical-finite-block.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.mjs
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Verify the full physical block and its exact position in the original finite system
+        run: |
+          python - <<'PY'
+          import datetime, hashlib, json, pathlib, shutil, subprocess
+          root=pathlib.Path('topics/visible-flex-exact-nearby/notes')
+          out=pathlib.Path('physical-block-output')
+          out.mkdir(exist_ok=True)
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          names=["2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs","2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.mjs","2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs","2026-12-08-e68bc6c3-R607-four-head-conjugacy-and-positive-ports.mjs","2026-12-08-e68bc6c3-R617-effective-matching.mjs","2026-12-08-e68bc6c3-R617-jost-layer-bounds.mjs","2026-12-09-e68bc6c3-R617-wide-physical-jost-rectangles.mjs","2026-12-09-e68bc6c3-R634-signed-physical-finite-block.mjs","2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.mjs"]
+          pins=[]
+          for name in names:
+              source=root/name
+              raw=source.read_bytes()
+              blob=subprocess.check_output(['git','rev-parse','HEAD:'+source.as_posix()],text=True).strip()
+              pins.append({'path':source.as_posix(),'blob':blob,'sha256':hashlib.sha256(raw).hexdigest()})
+              shutil.copy2(source,out/name)
+          def run(name,args,outname):
+              result=subprocess.run(['node',str(root/name),*args],text=True,capture_output=True)
+              (out/outname).write_text(result.stdout+result.stderr)
+              if result.returncode:
+                  print(result.stdout,result.stderr,flush=True)
+                  raise SystemExit('Physical certificate invocation failed: '+outname)
+              return result.stdout
+          source='2026-12-09-e68bc6c3-R634-signed-physical-finite-block.mjs'
+          report=run(source,[],'physical-block-gates.txt')
+          prefix='R634_PHYSICAL_FINITE_BLOCK '
+          assert report.startswith(prefix)
+          gates=json.loads(report[len(prefix):])
+          assert len(gates['gates'])==47
+          assert gates['originalDimension']==91316 and gates['reducedDimension']==89741
+          selected_raw=run(source,['--emit'],'physical-selected-indices.txt')
+          selected=[(int(line.split()[0]),line.split()[1]) for line in selected_raw.splitlines()]
+          assert len(selected)==1575
+          assert sum(s=='+' for j,s in selected)==786
+          assert sum(s=='-' for j,s in selected)==789
+          assert all(72000<=j<75000 and s in ['+','-'] for j,s in selected)
+          assert all(a[0]<b[0] for a,b in zip(selected,selected[1:]))
+          original_raw=run('2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.mjs',
+                           ['--emit-finite','0'],'original-finite-indices.txt')
+          original=[int(line) for line in original_raw.splitlines()]
+          assert len(original)==91313 and original[0]==0 and original[-1]==281081592480598
+          assert hashlib.sha256(original_raw.encode()).hexdigest()=='d01e7dda0a2e7969672087d28b7055a247e983392f261485a1ca846036c9fd81'
+          assert all(a<b for a,b in zip(original,original[1:]))
+          removed={j for j,s in selected}
+          assert removed<=set(original)
+          remaining=[j for j in original if j not in removed]
+          assert len(remaining)+3==89741 and remaining[0]==0
+          remaining_raw=''.join(str(j)+'\n' for j in remaining)
+          (out/'remaining-finite-indices.txt').write_text(remaining_raw)
+          receipt={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':head,
+                   'pins':pins,'physical_certificate':gates,
+                   'original_sha256':hashlib.sha256(original_raw.encode()).hexdigest(),
+                   'selected_sha256':hashlib.sha256(selected_raw.encode()).hexdigest(),
+                   'remaining_sha256':hashlib.sha256(remaining_raw.encode()).hexdigest(),
+                   'selected_first':selected[0],'selected_last':selected[-1],
+                   'remaining_trace_count':len(remaining),'original_parameter_count':3,
+                   'remaining_full_dimension':len(remaining)+3}
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(report,flush=True)
+          print('E68_R634_PHYSICAL_FINITE_RECEIPT',json.dumps(receipt,sort_keys=True),flush=True)
+          source2='2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.mjs'
+          report2=run(source2,[],'simultaneous-physical-block-gates.txt')
+          prefix2='R634_RAW_SCHUR '
+          assert report2.startswith(prefix2)
+          gates2=json.loads(report2[len(prefix2):])
+          assert len(gates2['gates'])==25
+          assert gates2['counts']==[1144,3312,5286,827,867]
+          assert gates2['originalDimension']==91316 and gates2['remainingDimension']==79939
+          eliminated_raw=run(source2,['--emit-eliminated'],'simultaneous-eliminated-indices.txt')
+          eliminated=[(int(line.split()[0]),line.split()[1]) for line in eliminated_raw.splitlines()]
+          assert len(eliminated)==11377 and all(s in ['+','-'] for j,s in eliminated)
+          assert sum(s=='+' for j,s in eliminated)==5693
+          assert sum(s=='-' for j,s in eliminated)==5684
+          assert all(a[0]<b[0] for a,b in zip(eliminated,eliminated[1:]))
+          enlarged={j for j,s in eliminated}
+          assert removed<=enlarged and enlarged<=set(original)
+          signed_map=dict(eliminated)
+          assert all(signed_map[j]==s for j,s in selected)
+          retained_raw=run(source2,['--emit-retained'],'simultaneous-retained-indices.txt')
+          retained=[int(line) for line in retained_raw.splitlines()]
+          assert len(retained)==79936 and retained[0]==0
+          assert all(a<b for a,b in zip(retained,retained[1:]))
+          assert retained==[j for j in original if j not in enlarged]
+          receipt2={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':head,
+                    'pins':pins,'physical_certificate':gates2,
+                    'original_sha256':hashlib.sha256(original_raw.encode()).hexdigest(),
+                    'eliminated_sha256':hashlib.sha256(eliminated_raw.encode()).hexdigest(),
+                    'remaining_sha256':hashlib.sha256(retained_raw.encode()).hexdigest(),
+                    'eliminated_first':eliminated[0],'eliminated_last':eliminated[-1],
+                    'remaining_trace_count':len(retained),'original_parameter_count':3,
+                    'remaining_full_dimension':len(retained)+3,
+                    'contains_previous_1575':True}
+          (out/'simultaneous-receipt.json').write_text(json.dumps(receipt2,indent=2)+'\n')
+          print(report2,flush=True)
+          print('E68_R634_SIMULTANEOUS_FINITE_RECEIPT',json.dumps(receipt2,sort_keys=True),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e68-r634-physical-finite-${{ github.run_id }}-${{ github.run_attempt }}
+          path: physical-block-output
+          retention-days: 7
