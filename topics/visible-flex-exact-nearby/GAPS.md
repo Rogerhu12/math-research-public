@@ -1,6 +1,6 @@
 # 同一可见精确闭等距族的剩余缺口
 
-**截至 2026-12-09 15:54 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
+**截至 2026-12-09 16:12 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
 
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
@@ -8,6 +8,12 @@
 | 2. 真握、可见位移与全刚体分离 | 在这张面上执行 R473 的握持相位构造，在共同静止的开片内安装 R576 的三个不等标记。须同时兑现 $\operatorname{diam}F_0(H)\ge .2D$、固定握持状态下的整像 Hausdorff 位移 $\delta_{\rm hold}\ge .05D$，以及允许反射的全欧氏配准量 $\delta_E>0$。 |
 | 3. 全时 reach | 将静态解放入 R494 的加权一阶两项各 $\le2.5\,10^{-5}$ 及 Hessian 误差 $\le.23$ 的管内，并满足两端捐献领、曲率和支撑条件。已有证明据此给全时法向层和 reach。 |
 
+
+## 2026-12-09 16:12：新场接口已经具体化
+
+[四区域40726a23](notes/2026-12-09-e68bc6c3-R633-four-material-regions-with-shared-physical-turning-jets.md)给同一闭C²双列的全五物理角带八槽及全部ΔG/F/C数据，两正域与真实Poisson的误差Gram正半定；负内部×袖和moving-root费用均已入。它仍须通过完整低块、参数、规范和phase消元后重新确定源系数。旧R633的逆和y仅属原弱代表。新true-turn无原子不消除袖体源或旧X/Y的Z_t修补；typed→raw转账另保χFJ/C，不以已计3w²FJ/W代替。
+全纯V六二/八三已成，不代zc/高波/metric等混合余。新真实c=1e−8比较正消费全24lower分片并复用原upper，所有谱/源门通过之前不采用预测的逆范数。剩79939原真实有限匹配、uniform强Gauss球、原raw零、aux消除及同族全部握持/可见/reach门继续。
+原R616更紧real-curvature完整帽结果可用于当前物理有限块，同谱双列使用已有分段核并补实际有限带所缺的高阶伴随列，保全Sturm和mean。
 
 ## 2026-12-09 15:54 的当前主接口
 
