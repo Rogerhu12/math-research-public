@@ -213,6 +213,26 @@ class Dataset:
 
 def peak(table):return float(max(1-table[:,1].min(),table[:,2].max()-1))
 
+def curvature_screen(world,P,shape,n=233):
+    """Coordinate-invariant Gaussian curvature of the chosen target, estimated
+    on a full grid. Centered differences are used only as a diagnostic."""
+    xx=np.indices((n,n)).reshape(2,-1).T/n
+    def tensor(x):
+        ell=world.scalar(x)[0];S=world.root;M=np.eye(2)+denmat(spatial(x,shape,False),P)
+        return np.exp(ell)[:,None,None]*(S@M@S)
+    g=np.concatenate([tensor(z) for z in np.array_split(xx,18)]).reshape(n,n,2,2)
+    def d(a,i):return .5*n*(np.roll(a,-1,i)-np.roll(a,1,i))
+    def dd(a,i):return n*n*(np.roll(a,-1,i)+np.roll(a,1,i)-2*a)
+    dg=[d(g,i) for i in (0,1)]
+    def gamma(i,j):
+        return .5*np.stack([dg[i][:,:,j,k]+dg[j][:,:,i,k]-dg[k][:,:,i,j] for k in (0,1)],axis=-1)
+    I=np.linalg.inv(g);v=gamma(0,1);lhs=gamma(0,0);rhs=gamma(1,1)
+    det=np.linalg.det(g)
+    K=(d(d(g[:,:,0,1],0),1)-.5*(dd(g[:,:,0,0],1)+dd(g[:,:,1,1],0))+
+        np.einsum('...i,...ij,...j->...',v,I,v)-np.einsum('...i,...ij,...j->...',lhs,I,rhs))/det
+    return [n,float(K.min()),float(K.max()),float(np.mean(np.maximum(0,K)*np.sqrt(det))),float(np.mean(K*np.sqrt(det)))]
+
+
 def main():
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);world=Base(p);marks=world.at['anchors']
     cs=Controls(marks,(7,9),(7,9),9);x=np.zeros(cs.size)
@@ -251,7 +271,8 @@ def main():
     material=independent.price(np.r_[x[:cs.nm],np.zeros(cs.size-cs.nm)])[0]
     target=independent.price(np.r_[np.zeros(cs.nm),x[cs.nm:]])[0];L,gmin=cs.bound(x)
     ends=[st.X[-len(extras)+len(marks):] for st in (independent.s[0],independent.s[-1])]
-    info=dict(exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
+    screens=[curvature_screen(world,q,cs.tshape,n) for q in (P*0,P) for n in (151,233,307)]
+    info=dict(target_gaussian_curvature_diagnostics=screens,necessary_exact_gauss_magnitude_upper=(10/CAP)**2,exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
         independent_before=peak(zero),independent_after=peak(f),material_only=peak(material),target_only=peak(target),
         fixed_mark_residual=float(abs(spatial(marks,cs.shape,False)@C[-1]).max()),endpoint_pivot=cs.piv.tolist(),
         uniform_displacement_lipschitz_estimate=L,uniform_relative_control_target_floor=gmin,
