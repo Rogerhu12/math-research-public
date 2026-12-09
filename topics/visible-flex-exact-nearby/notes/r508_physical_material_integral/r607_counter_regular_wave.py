@@ -16,7 +16,7 @@ from r607_negative_gauss_time import one
 
 ROOT=(4.671418214845624,6.230920331077978)
 
-def coefficient(V,e,metric):
+def coefficient(V,e,metric,material=None):
     # d1 A3 belongs to the fixed reference when the pure new h''' is removed.
     u,q,qt,q2,q3,w=[bp(metric[k]) for k in ("u","q","qt","q2","q3","w")]
     xi=1.699863e-7
@@ -66,6 +66,8 @@ def coefficient(V,e,metric):
     gd=2*((pp+drift*pa)*T+p*td-p*T*Wd/W)/W-q
     volume=w*ww*(-2*q/(ww*sw)+3*F/(W*sw))/Q
     B=-gd/2-g*g/4-H*g/2+q*L+volume
+    if material is not None:
+        material(*(x.a[0] for x in (Q,H,B,W,p,pp,pa,wa,Wd,drift,w,u,q,qp,qpp)))
     return H,B,q,qp,qpp
 
 def measure(root,shards,part):
