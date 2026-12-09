@@ -174,3 +174,6 @@ The original ordinary residual module now has paired elementary divisors, and th
 
 
 R245 gives one exact \(C_{p,d}\) on all oriented auxiliary packets and depths, with ideal \(p^{t_d/2}\). Its nonvanishing for infinitely many study primes is still missing. The alternating matrices and Plücker relations do not supply it.
+
+
+R250's fixed-field two-place vector lifts globally exactly when both original whole primaries are infinite. No independent obstruction for infinitely many study primes is proved. Primitive target membership in Mordell–Weil is not implied by the nonprimitive diagonal specialization's membership.

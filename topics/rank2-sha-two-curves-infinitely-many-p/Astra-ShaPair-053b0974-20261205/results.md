@@ -150,3 +150,7 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.245 — one signed scalar on the full oriented packet
 
 [Full proof](results/R57-two-hundred-forty-fifth-supplement-one-signed-scalar-for-all-oriented-two-inert-mixed-coefficients.md). A single compatible Weil/tame frame gives \(S_\lambda(\ell,r)=C_{p,d}D_d(\ell,r)L_b(\ell,r)\) at every depth and on every oriented pair. Both \(D,L\) are alternating. A third-prime connection and additive Chebotarev/Sah detection extend the auxiliary-independent scalar to nonprimitive rows. Its ideal is \(p^{t_d/2}\), or zero for infinite whole primary. The four-prime Plücker identity requires no division by nonunits. No varying-study-prime nonvanishing is proved.
+
+## R57.250 — the actual donor boundary and one two-place lifting problem
+
+[Full proof](results/R57-two-hundred-fiftieth-supplement-the-actual-donor-boundary-and-one-two-place-global-lifting-problem.md). The original relaxed line localizes as \(T^{k_d}B\), with \(k_d=1\) for \(h_d=0\), and \(1\le k_d\le h_d\) otherwise. The actual donor's boundary is nonzero exactly when the original whole primary is finite. The primitive target is strict, and \(k_d\ge2\) gives a genuine Sha line by the first ordinary Bockstein. The inverse-character positive BSV class has order \(h_d+1-k_d\). Over the fixed biquadratic extension of \(K\), a specified two-place vector built from the actual donors has a global lift exactly when both original whole primaries are infinite. Non-solvability for infinitely many study primes remains unproved.

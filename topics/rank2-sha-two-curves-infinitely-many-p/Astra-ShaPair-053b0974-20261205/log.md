@@ -1,6 +1,6 @@
 # log
 
-245全oriented mixed系数的同一signed scalar已完整核，nonprimitive与nonunit均保，跨study p非零仍缺。
-235/239完整旧对象、Frob-before-twist及原usual局部条件保留。
-source77 e445b2a7/#84:7560594263实际双pull完成，下一截止18:38:54/18:41:01。
-原两目标未完成；继续250actual lift和fixed one-motive，native下探≤18:23:27。
+250actual donor boundary、primitive strict Bockstein及固定域双位lift全文核完，未付无限p non-solvability。
+245已发ebd9e0be/#85:7560645668；source77双actual pull和全部delta完成。
+246实际稿在读，241依赖先注册；继续fixed one-motive及true N-BSV deformation。
+两目标均开，actual截止18:38:54/18:41:01，native下探≤18:23:27。
