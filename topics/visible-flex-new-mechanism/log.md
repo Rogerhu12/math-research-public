@@ -39,3 +39,5 @@
 2026-12-09 10:42 UTC C：48283085035在科学前的Git sparse-checkout add误用--no-cone退出129；删该额外命令，让同一原始checkout直接取定义源码。只重触未执行的独立格间实体回放。
 
 - B 2026-12-09 10:45 UTC — Original 249 continuation 48268258817/J148179112254 accepted twelve actual steps and timed out inside a later proposal. Artifact 16271773571 (10453 bytes, SHA256 571478d50790e578aeb18cfc947c63f00a81fb68906d01addc3e650325050560) retains the last physical and material coefficients. End working Gram .21477474/.21514450. [The mixed inner-port test](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md) gives the two rigid-pose coefficients and a simultaneous central oscillator seed. The new sixth-reference physical continuation uses the saved 261st object.
+
+- 2026-12-09 10:44 UTC / root：48283477448在原工件签名重定向处401，0条新尾进入科学；已将API授权限于初请求，唯一重接此前未开始的8个尾控制，未重负段或腰证明。

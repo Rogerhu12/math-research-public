@@ -1,3 +1,4 @@
+# Recover only the eight previously unstarted tails after fixing artifact redirect headers.
 name: Continue only new negative curvature controls from the actual saved collar
 on:
   push:

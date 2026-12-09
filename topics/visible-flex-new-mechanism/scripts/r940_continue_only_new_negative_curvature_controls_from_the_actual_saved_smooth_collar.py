@@ -21,7 +21,10 @@ def restore(cfg,out):
     archive=root/"source.zip";a=cfg["actual_source_artifact"]
     if not archive.exists():
         req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/"+str(a["id"])+"/zip",
-            headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"})
+            headers={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"})
+        # The artifact redirects to its signed blob URL; API authentication
+        # belongs only to the original GitHub request, never to that redirect.
+        req.add_unredirected_header("Authorization","Bearer "+os.environ["GH_TOKEN"])
         for attempt in range(6):
             try:
                 with urllib.request.urlopen(req,timeout=180) as r,archive.open("wb") as f:
