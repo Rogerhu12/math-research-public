@@ -135,3 +135,5 @@
 2026-12-09 16:48:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1549。原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 16:48:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 17:38:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1547补证：原十因子正相关与每个兼容首槽的统一下界。对同一原五因子保留完整primitive角色，证明每个兼容首槽满足N/log¹⁰N≪|S_f|≪NlogN，并构造真正正的十因子相关W_N(1)，上下界为N⁶/log²⁰N和N^{7−4Δ+ε}。原第四极条件给的2m斜率同时也是无条件primitive polar cancellation所给，故不把这个共同斜率当成Sha证书。完整源稿已逐字收录正式证明。
