@@ -39,9 +39,27 @@ def values(w,c,profile,L,A):
     if area.min()<1e-7:raise ArithmeticError('rank of the world field was lost')
     return np.c_[met,plus,minus,point,-support]
 
+def restore_joint(restore,obj,past,L,profile,state):
+    c,w,s,u,y,flat=collect(restore,obj,past,L,profile)
+    if state is not None:
+        cols=meridian_fields(s,u,y,L)+field_columns(s,u,y,.95*L,state['centers'])
+        if len(cols)!=len(state['world']):
+            raise ArithmeticError('complete saved joint columns are missing')
+        w+=delta_field(w.shape,cols,state['world'])
+        for layer in state['layers']:
+            c=shear(c,state['knots'],layer)
+    return c,w,s,u,y,flat
+
 def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
     past=np.load(Path(out).parent/cfg['shear_member'])
-    grid=[collect(restore,g,past,L,profile) for g in (G,bank(245,253,.535),bank(263,271,.459),bank(281,277,.569))]
+    moving=cfg.get('release_polar_pose',False)
+    parent=np.load(Path(out).parent/cfg['joint_parent_member']) if moving else None
+    banks=[G,bank(245,253,.535),bank(263,271,.459),bank(281,277,.569)]
+    if moving:
+        from r940_release_the_entire_flat_component_height_and_its_cylindrical_bending_angles_on_the_actual_405th_sphere import PolarMotion
+        banks.append(bank(307,293,.627))
+    grid=[restore_joint(restore,g,past,L,profile,parent) for g in banks]
+    del banks
     c,w,s,u=[np.concatenate([q[i] for q in grid]) for i in range(4)]
     y=J.raw(tuple(np.concatenate([q[4].q[i] for q in grid]) for i in range(6)))
     flat=np.concatenate([q[5] for q in grid])
@@ -49,8 +67,19 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
     if np.max(abs(v[-len(grid[-1][0]):].max(0)-cfg['new_parent']))>3e-9:raise ArithmeticError('the last independent parent did not reproduce')
     knots=past['knots'];nmode=4;nbase=len(knots)-10;keep=[set() for _ in range(6)]
     centers=[];cols=meridian_fields(s,u,y,L);nwide=len(cols);z=np.zeros(nwide);layers=[];hist=[]
+    npose=5 if moving else 0
+    pose=np.zeros(npose)
+    if moving:
+        old=np.load(Path(out).parent/cfg['transport_member'])
+        motion=PolarMotion(s,u,k,p,old,L,cfg)
+        polar=motion.eval(pose)
+        if np.max(abs(polar))>1e-14:
+            raise ArithmeticError('zero change of the polar body was not the parent')
+        saved_name='released-flat-component-and-joint-exterior-after-world-405.npz'
+    else:
+        saved_name='joint-exterior-physical-and-registration-increments-after-28-layers.npz'
     def save():
-        np.savez_compressed(out/'joint-exterior-physical-and-registration-increments-after-28-layers.npz',centers=centers,world=z,wide_count=nwide,knots=knots,layers=np.array(layers),history=np.array(hist))
+        np.savez_compressed(out/saved_name,polar_pose=pose,centers=centers,world=z,wide_count=nwide,knots=knots,layers=np.array(layers),history=np.array(hist))
     for it in range(cfg['iterations']):
         if it in (0,9,22):
             new=seeds(s,u,y.v,v,.95*L,np.ones(len(s),dtype=bool),centers)
@@ -62,44 +91,68 @@ def solve(restore,G,bank,A,k,p,profile,L,out,cfg):
         for j,i,sign in ((0,1,1),(1,0,-1)):
             e=vec[:,:,i];direction=np.sum(tang*e[:,:,None],axis=1)
             ker[:,j,:,1:3]=2*sign*direction[:,:,None]*e[:,None,:]
+        if moving:
+            dc=np.stack([motion.eval(pose,sel,d) for d in range(npose)],axis=-1)
+            dpole=np.einsum('njai,niad->njd',ker,dc)
+            if it==0:
+                direction=np.array([.12,.7,-.31,-.54,.29])
+                h=1e-5
+                vp=values(w[sel]+motion.eval(h*direction,sel),c[sel],profile,L,A)
+                vm=values(w[sel]+motion.eval(-h*direction,sel),c[sel],profile,L,A)
+                # Match simple actual eigenvalues only; the polar component has an exact double eigenvalue.
+                smooth=(abs(lam[:,1]-lam[:,0])>1e-5)&(abs(v[sel,2]+v[sel,3])>1e-5)
+                discrepancy=np.max(abs((vp-vm)[smooth]/(2*h)-(dpole@direction)[smooth]))
+                print('POLAR_ACTUAL_COMPLETE_JET_DERIVATIVE',float(discrepancy),flush=True)
+                if discrepancy>3e-5:raise ArithmeticError('new physical differential disagrees with actual repricing')
         allrows=[]
         nmat=2*nbase*nmode
         for j,ii in enumerate(ids):
-            loc=np.searchsorted(sel,ii);m=np.zeros((len(ii),len(cols)+nmat+2))
+            loc=np.searchsorted(sel,ii);m=np.zeros((len(ii),len(cols)+npose+nmat+2))
             for col,(index,axis,b) in enumerate(cols):
                 _,a0,a1=np.intersect1d(ii,index,assume_unique=True,return_indices=True)
                 if len(a0):m[a0,col]=np.sum(ker[loc[a0],j,axis]*b[a1],axis=1)
-            if j<2:m[:,len(cols):-2]=mat[j][loc];m[:,-2]=-1
+            if moving:m[:,len(cols):len(cols)+npose]=dpole[loc,j]
+            if j<2:m[:,len(cols)+npose:-2]=mat[j][loc];m[:,-2]=-1
             if j in (2,3):m[:,-1]=-1
             allrows.append(m)
+        pose_bounds=[(-.11,.11),(-.9,.9),(-.6,.6),(-.9,.9),(-.6,.6)] if moving else []
         pre=v.max(0);g0=max(pre[:2]);f0=max(pre[2:4])
         repairing=f0>.986
         rhs=np.concatenate([-v[a,j]+(0. if j<2 else (.974 if j<4 else (.999 if j==4 else -.040))) for j,a in enumerate(ids)])
-        bounds=[(-.028,.028)]*nwide+[(-.011,.011)]*(len(cols)-nwide)+[(-.009,.009)]*(nmat//2)+[(-.004,.004)]*(nmat//2)+[(0,None),(0,None if repairing else .008)]
-        res=linprog(np.r_[np.zeros(len(cols)+nmat),.10 if repairing else 1.,1. if repairing else 0.],A_ub=csr_matrix(np.vstack(allrows)),b_ub=rhs,bounds=bounds,method='highs-ipm',options={'time_limit':120})
+        bounds=[(-.028,.028)]*nwide+[(-.011,.011)]*(len(cols)-nwide)+pose_bounds+[(-.009,.009)]*(nmat//2)+[(-.004,.004)]*(nmat//2)+[(0,None),(0,None if repairing else .008)]
+        res=linprog(np.r_[np.zeros(len(cols)+npose+nmat),.10 if repairing else 1.,1. if repairing else 0.],A_ub=csr_matrix(np.vstack(allrows)),b_ub=rhs,bounds=bounds,method='highs-ipm',options={'time_limit':120})
         if not res.success:
             print('NO_JOINT_PROPOSAL',it,res.message,flush=True);break
-        dw=res.x[:len(cols)];ds=res.x[len(cols):-2].reshape(2,nbase,nmode)
+        dw=res.x[:len(cols)];dh=res.x[len(cols):len(cols)+npose];ds=res.x[len(cols)+npose:-2].reshape(2,nbase,nmode)
         delta=delta_field(w.shape,cols,dw);ok=False
         for mult in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125,.0009765625):
             co=mult*ds
             if min(derivative_margin(knots,co))<.20:continue
-            cc=shear(c,knots,co);ww=w+mult*delta;vv=values(ww,cc,profile,L,A);q=vv.max(0)
+            cc=shear(c,knots,co);ww=w+mult*delta
+            if moving:
+                proposed_polar=motion.eval(pose+mult*dh)
+                ww+=proposed_polar-polar
+            vv=values(ww,cc,profile,L,A);q=vv.max(0)
             for j in range(6):keep[j].update(map(int,np.argpartition(vv[:,j],-9)[-9:]))
             if q[4]>.999 or q[5]>-.040:continue
             if repairing:
                 if max(q[2:4])>=f0-1e-6 or max(q[:2])>max(g0,cfg['new_parent'][1])+.008:continue
             elif max(q[2:4])>.985 or max(q[:2])>=g0-1e-7:continue
+            if moving:
+                pose+=mult*dh
+                polar=proposed_polar
             c,w,v=cc,ww,vv;z+=mult*dw;layers.append(co);hist.append(q.tolist());save();ok=True
-            print('ACTUAL_OUTER_WORLD_AND_SHEAR',len(layers),mult,q.tolist(),flush=True);break
+            print('ACTUAL_OUTER_WORLD_AND_SHEAR',len(layers),mult,q.tolist(),pose.tolist(),flush=True);break
         if not ok:
             missing=sum(len(keep[j]-set(map(int,ids[j]))) for j in range(6))
             if not missing:break
     save()
-    q0,ww,ss,uu,yy,ff=collect(restore,bank(307,293,.627),past,L,profile)
+    test=bank(329,311,.763) if moving else bank(307,293,.627)
+    q0,ww,ss,uu,yy,ff=restore_joint(restore,test,past,L,profile,parent)
     cc=meridian_fields(ss,uu,yy,L)+field_columns(ss,uu,yy,.95*L,centers)
     if len(cc)!=len(z):raise ArithmeticError('a final support had no independent samples')
     ww+=delta_field(ww.shape,cc,z)
+    if moving:ww+=PolarMotion(ss,uu,k,p,old,L,cfg).eval(pose)
     for layer in layers:q0=shear(q0,knots,layer)
     vv=values(ww,q0,profile,L,A)
-    print('INDEPENDENT_JOINT_EXTERIOR',len(layers),vv.max(0).tolist(),'full_flat',float(abs(vv[ff,:2]).max()),flush=True)
+    print('INDEPENDENT_JOINT_EXTERIOR',len(layers),vv.max(0).tolist(),'full_flat',float(abs(vv[ff,:2]).max()),'polar_pose',pose.tolist(),flush=True)
