@@ -1,0 +1,82 @@
+name: Test two truly displaced poles and full spatial meridian moments
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-offset-three-moments.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=f5a6774cd815418ba84dc9d05fe2751458f6dcd2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff --exit-code "$base" HEAD -- "$p"
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - name: Check registered result titles using only Git tree metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for p in topics/visible-flex-larger-amplitude/results topics/visible-flex-new-mechanism/results topics/visible-flex-exact-nearby/results topics/visible-flexible-closed-surface/results; do
+            tree=$(git rev-parse --verify "HEAD:$p" 2>/dev/null) || continue
+            gh api "repos/$GITHUB_REPOSITORY/git/trees/$tree" --jq '.tree[] | [.size,.sha,.path] | @tsv' | awk -v p="$p" 'tolower($0) ~ /killing|concircular|area-clock|proper-length|arclength-preserving|circle-action|fixed-equator|fixed-circle|planar-meridians|planar-meridian|vertical-meridians|displaced-pole|two-pole/ {print "TITLE",p,$0}'
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load the checked cold source closure
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/sp-snapshot"
+          cd "$RUNNER_TEMP/sp-snapshot"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          for oid in ["1747d459d6959f123a00a6d96df0fc37f860a538"]:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert 0<meta['size']<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  if name.endswith(('.py','.js')):
+                      assert pathlib.Path(name).name==name
+                      pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile sp_offset_poles.py
+      - name: Test all 2187 endpoint placements and the full shape and metric refinements
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/sp-snapshot"
+          python sp_offset_poles.py
