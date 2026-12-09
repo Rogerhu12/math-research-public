@@ -117,3 +117,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - 2026-12-09 B：[高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)真32步及独立全材价已登记。程序与原工件索引见正文；仅在真实末物上联动端姿、当前处D/r。
 
 - [六剪全厚母48305656428](results/R940-seventy_physical_steps_and_a_positive_common_tensor_on_the_thick_six_shear_torus_have_a_larger_independent_spectral_peak.md)工作全谱.42990、独立.511184；[特殊共形近周期母48306808001](results/R940-a_special_conformal_world_change_exactly_preserves_the_periods_and_reduces_both_signed_contact_extrema_on_the_returned_torus.md)349时焦1.003335/全有序有限球.999645、g.632231。原物及新物独立回执按实保存。
+
+- [初形平行段H严格障碍](results/R940-the_initial_parallel_interval_excludes_every_marking_and_every_reach_safe_small_affine_correction_by_over_18811_ppm.md)48308112518；10714/7606叶与全部GL₂Z，整个.00155仿射窗、任材图和面积相似的共同g误 $>.01881158780$。初段不作偏移的不同周期返物保留。
