@@ -1,5 +1,5 @@
 {
- "entry": "true_high_accuracy_rational_area_feet.py",
+ "entry": "joint_terminal_world_and_induced_target_curvature.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -809,16 +809,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_locate_continuous_focal_and_two_distinct_normal_ball_material_feet_on_the_positive_rational_aligned_torus.py",
    "8ca0d8df1f6738867af6baa3252e2363bc3402f7"
   ],
-  "true_high_accuracy_rational_area_feet.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_normalization_at_the_nearly_active_rational_torus_feet_by_local_complex_gauss_bounds.py",
-   "26a9eb2b9d55d9055f7c6a91590273c766afb8b4"
+  "joint_terminal_world_and_induced_target_curvature.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_terminal_and_intermediate_torus_shapes_under_the_full_registered_endpoint_tensor_curvature_area_and_thickness_constraints.py",
+   "aa8919956600a128bbfe4bb5437c23653cd0fb7c"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Direct high-accuracy total areas and actual curvature ratios at the two genuine active material feet",
+ "subject": "Physically move the terminal torus and intermediate surfaces with a registered shared tensor and its Gauss curvature",
  "additional_previous": [
   [
    16261019652,
@@ -835,6 +835,10 @@
   [
    16262492200,
    "99c8a1a06e9ca425acfbee4f340c2c4c9c4f7fd3268f33c81c2751a996e8532d"
+  ],
+  [
+   16262416810,
+   "84d935bae832e91eb4d8e65f87bbc033e11b16e4c8ceba9eb734c98e3d0ad1de"
   ]
  ],
  "restore_members": [
@@ -842,6 +846,7 @@
   "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz",
   "positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz",
   "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
-  "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json"
+  "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json",
+  "exactly_anchored_material_shears_and_one_endpoint_midpoint_tensor_on_the_positive_physical_pairs.npz"
  ]
 }
