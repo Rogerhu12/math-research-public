@@ -1,0 +1,27 @@
+name: E225 completed central second derivative
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-e225-central-second-derivative.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/certify_e225_central_second_derivative.py
+
+permissions:
+  contents: read
+
+jobs:
+  interval:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/rank2-sha-infinitely-many-p/scripts/certify_e225_central_second_derivative.py
+      - name: Enclose the original completed second derivative
+        run: |
+          echo '2e3abd5de86cd4ddb79221dafb5cc5f4582273244c9d802723cc698786c75d3d  topics/rank2-sha-infinitely-many-p/scripts/certify_e225_central_second_derivative.py' | sha256sum --check
+          python3 topics/rank2-sha-infinitely-many-p/scripts/certify_e225_central_second_derivative.py
