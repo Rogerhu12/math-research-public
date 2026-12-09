@@ -1,0 +1,18 @@
+{
+  "source": "eafead2bbd538797120a7f833262aa2ed80beaab",
+  "whole_physical_parent": 48368042985,
+  "previous_shape_parent": 48383325024,
+  "previous_actual_artifact": 16324473880,
+  "previous_sha256": "7fe1da2fb7cbc8317b1a7edaf2f8467b290196009cd8b59fdb8953c0913c2eae",
+  "harmonic_boundary_nodes": 2048,
+  "axis_cubic_control_count": 19,
+  "free_metric_coefficients": 11,
+  "working_grid": [
+    47,
+    92
+  ],
+  "independent_grid": [
+    103,
+    212
+  ]
+}
