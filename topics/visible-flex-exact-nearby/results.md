@@ -5,6 +5,11 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 ## 本轮新增完整结论
 
+- **已证明 [R628：同一实际响应的完整材料定义域](results/R628-the-complete-material-domain-of-the-actual-phase-bordered-response.md)** 0e5ff825。全部4119闭元、全355径向函数与原ηκξ/gauges/phase保留，八实槽全小于.000999135335；全部1944负带复域和两真极帽输入同时过门。仅2032的五个一阶表项用了全槽统一上界，不冒作实际峰。特定方向成立，uniform球与非线性零独立。
+- **已证明 [R623：完整有号二维材料试矩阵](notes/2026-12-09-e68bc6c3-R623-the-signed-two-dimensional-material-trial-matrix.md)** bf421f1d。原双侧校正的K=G−CX−YF+YJX保全部ηκξ/两gauge/phase；det K<−1.41385627e−7、最小奇异值>.00017133907。真正Schur还差完整2×2反应(C−YJ)J⁻¹(F−JX)，该结论不替代全finite。
+- **已证明 [实际R618步之后的指定真实转角](notes/2026-12-09-e68bc6c3-R626-an-actual-prescribed-rotation-after-the-meridional-response.md)** 475467d1。真正北端return误<.000014841，唯一常移|a*|<.000258取得同一指定α；另有固定实际metric的无限角五槽1e−8邻域，唯一|a*|<.00033并连续选取。Yoccoz定理给定性解析共轭，未冒已证旧宽度/逆界；raw/帽/同一最终几何仍须闭。
+- **已证明 [真实复端点jets及精确label极点消去](notes/2026-12-09-e68bc6c3-R627-complex-endpoint-jets-and-the-exact-label-pole.md)** 40aea7e9。两原端点ψ在宽.00028/.00056的三阶与secant-kernel界由BigInt2cfd5472核验；真实参考极点差严格等于5Kψ，振幅k与q_e精确抵消。与3ace776c全复材料表共同作为完整解析父体的实际输入；其余足/mean/真beta振幅仍须装配。
+
 - **已证明 [完整原材料片上的直接复角系数](notes/2026-12-09-e68bc6c3-R627-direct-complex-material-coefficients.md)** 3ace776c。原3483clock/13364片于物理角带.00114，以复disc而非实interval clip覆盖；两芯B<45.003137/3.852408、H<.043090815/.036445105，真D±H/角导与全表已存。全解析父体的足cross/label/真Jost仍待装配。
 - **已证明 [R623两完整正翼的真实双残差价格](notes/2026-12-09-e68bc6c3-R623-two-positive-wing-forms-on-the-original-material-trials.md)** 6e5a4b3f。原两试方向的G−CX正/转同门改进至>.000178089652/<−.001233226258；完整真低逆余与有向skew仍独立，非已闭全finite。
 
