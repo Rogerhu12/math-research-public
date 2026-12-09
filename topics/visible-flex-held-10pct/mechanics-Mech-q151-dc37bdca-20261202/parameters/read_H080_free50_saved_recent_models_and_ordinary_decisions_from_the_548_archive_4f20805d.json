@@ -1,0 +1,65 @@
+{
+  "schema": "q151-H080-free50-saved-model-scalars-v1",
+  "entry": [
+    "scripts/read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.py",
+    "70002ceeed11f34f6c330419fabac12703cf6f15eb4ae8c9cc182cedfed12d70"
+  ],
+  "received": [
+    "results/runs/48327497445/extension-1-read-H080-free50-548-total-gradient-field-and-material-cursors/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+    "0cb0dfa82cb3f500a41c6fc9d5a763bd9a47588db06cf9aae0dc901a2ba4c782"
+  ],
+  "previous_received": [
+    "results/runs/48267852095/extension-1-read-H080-free50-530-total-gradient-field-and-material-cursors/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+    "6cae5256c71fdabe87dc2a1796d9b6296ec53987c8c71e5eea33f430bb398fac"
+  ],
+  "received_fixed_commit": "6ae5aa2cc72b58eacdd50a2ebe87ac4e3c69fc4c",
+  "complete_readback": [
+    "results/runs/48327497445/extension-1-read-H080-free50-548-total-gradient-field-and-material-cursors/output/complete_H080_free50_recent_total_gradient_readback.json.gz",
+    20247,
+    "cbdf03bc1ff52ecea22cb213666573d343dfda513d1f575f4db40194d76aeb8a"
+  ],
+  "archive": {
+    "run_id": 48273504952,
+    "job_id": 148197242752,
+    "source_commit": "fe4d0e9457f9d009ee6fbd9ff80a0f1a9d046e7e",
+    "archive_id": 16294886282,
+    "archive_name": "q151-extension-48273504952-1-H080-fixed-free50-continue-47-accepted-steps-and-913-uniform-tiles",
+    "archive_bytes": 17341725,
+    "archive_sha256": "1a941471f403d4fc2edbc3d699f59184f24213b6450e8c39204dc9da59fd68bb"
+  },
+  "producer_request": [
+    "parameters/contact_H080_fixed_free50_continue_47_accepted_steps_and_913_uniform_tiles_4f20805d.json",
+    "f21e65add8169771b3b27db8eb4ab74e5557f1b0298bfcdba1f310dfe9132844"
+  ],
+  "original_sources": [
+    [
+      "scripts/contact_H080_fixed_free50_new_directions_from_recent_positive_total_gradient_pairs_4f20805d.py",
+      "f0bf2436645a28c2764ee8f0b15d241fdcd7f4a48e90bab48b0983e3d618418c"
+    ],
+    [
+      "scripts/propose_H080_fixed_free50_from_recent_positive_total_gradient_pairs_4f20805d.py",
+      "9261e062b93a0111a7056c0b0bba46b45a457f9335033b28716d0e1a4ff91da9"
+    ],
+    [
+      "parameters/contact_H080_fixed_free50_recent_positive_total_gradient_policy_4f20805d.json",
+      "47a8986aa19a3ac5f81b1e20d31914af5dfc82f7bfeb7fba54b36f2fda72c395"
+    ],
+    [
+      "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+    ],
+    [
+      "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+    ]
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "scope": "Read all 19 registered model/direction records and their actual decisions from the exact original 548 archive. Preserve the 47-to-53 accepted history and current i53/288 cursor; no original equilibrium, integral or pure readback is rerun."
+}

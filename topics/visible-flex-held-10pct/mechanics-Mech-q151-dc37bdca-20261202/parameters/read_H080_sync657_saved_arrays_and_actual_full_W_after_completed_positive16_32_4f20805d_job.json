@@ -1,0 +1,22 @@
+{
+  "name": "read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays",
+  "script": "read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_saved_arrays_and_actual_full_W_after_completed_positive16_32_4f20805d.json",
+    "--plan-sha256",
+    "ab63fb5b1ecc57e1beba9d6780bab0f2f21c21cad8bdbf4b4941564f2d9eef41",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

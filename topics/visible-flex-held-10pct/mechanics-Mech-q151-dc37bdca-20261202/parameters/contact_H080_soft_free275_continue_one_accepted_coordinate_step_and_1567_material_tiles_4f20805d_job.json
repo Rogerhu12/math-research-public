@@ -1,0 +1,18 @@
+{
+  "name": "H080-soft-free275-continue-one-accepted-coordinate-step-and-1567-of-4436-material-tiles",
+  "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free275_continue_one_accepted_coordinate_step_and_1567_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "4b9763eca042feb4cbadba3aab37132007c5724e62e494711675aec2b6442ec9",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

@@ -27,3 +27,15 @@ helper的原tile/span检查点同时提交E/g/极值与真正配对功，重入�
 563实际源/参数为2e9bf0f4…/290f570a…，run48319388235/job148357542866；ZIP16296193798为8604326 B，SHA256 b4f77d5138f7e1bd072b2a9bcea148aaec71f29b105a2506bc2967235875aae6。当前16/32结果、原740身份、保存的H650尺度及可选读取错误均在[同点来源](results/source_receipts/H080_sync657_same_48_steps_positive16_32_568_4f20805d.json)列完整三签。保持原uniform/4/8及当前16/32，不再调用积分器重做已完成量。后续只读方向/试点的命名payload，并存实际W的数组哈希；新脚本/参数尚未派发，本批无新job。
 
 第三页151→156，表48544 B/d11f8519…、恢复器15315 B/42ae00cf…；原151行、默认dd403及既有来源不改。五新notes完整原文固定b2de4ee9…，恢复器仅两表常量和五名明确白名单变化，逆补丁逐字等原14794 B/b241884a…。只恢复原文到工作树，不执行旧计算。原数、PNG、科学actual/restore均保持。完整文件和校验见[568记录](notes/batch568_actual_positive_sources_and_preserved_historical_records_4f20805d.json)。
+
+## 569：真实工作续接及两个纯数组观察器
+
+两个物理job沿原scripts/contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py，参数分别contact_H080_soft_free265_continue_one_accepted_coordinate_step_and_1962_material_tiles_4f20805d.json（17011 B/a0c8e477…）和275对应1567文件（17027 B/4b9763ec…）。原270分钟、材料规则、坐标及尺度预算不变；只增加原restore给出的continued对象。未来pure模板尚不填未发生的run/archive。
+
+H020纯读沿原17967 B/dc424cd9…reader，参数1624 B/2154c87b…、job486 B/e42ab7b5…；只绑定真实551档3147167 B/57366129…。不会重积原物理场。
+
+657只读worker22749 B/79a3df06…、参数6698 B/ab63fb5b…、job610 B/bddf2847…。原563 run的16/32 shell/projected数组直接按ZIP及payload核；唯一named payload适配局限试步代数读取，原list材料校验保持。完整W先保存并核raw/文件哈希，随后原i43/i48实际Δx/Δd/ULP和全W、末三列投影尺度分开统计；abs-product比值不是舍入上界。native表12行保留前11行，仅新worker签名增加，helper仅对应REQUEST SHA变化。
+
+H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job489 B/1d525bf6…；从566原完整gzip获得19条来源，再核548正式ZIP、model/direction/trial payload和决定。原scale/R/unscaled_norm与本观察器重算delta范数分列；由同一inverse-BFGS模型推得的预测只是模型诊断，实际paired_work留null，不新增source或方向。本批全部完整签名、实际来源与CLI见[569记录](notes/batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json)。
+
+两个既有恢复入口只给read-H080-free50-548-saved-model-scalars-and-ordinary-decisions增加一个精确CASE，反向去除逐字等原文件；新两件8175 B/e9b73398…、96129 B/92725bad…。该观察器的原source、前后readback、下载器都已在最新树按SHA整件核对，完整gzip与固定原提交同Git blob，所以该CASE无需数值档恢复；其余CASE保持。

@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-verified-native-restore-and-total-secants-after-551",
+  "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_free295_after_the_551_verified_native_restore_and_total_secant_continuation_4f20805d.json",
+    "--plan-sha256",
+    "2154c87ba22ce32f7e20e5b81af2e6d1ee5bf1a135d9ffeffd726fc04c723289",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

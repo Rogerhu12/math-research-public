@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d.json",
+    "67bf131fa6c98e4fde86c04dd1c40b293d34ce9f63564e14e78b216b044fd348"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d_job.json",
+    "c7f9a0fa09a91e432efa6bd97fa40bf05ca2f8fb6ab293b69686e5eedc32f2cd"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": [
+    48281265843,
+    148224247446,
+    "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d"
+  ],
+  "archive": {
+    "run_id": 48281265843,
+    "job_id": 148224247446,
+    "source_commit": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d",
+    "archive_id": 16300292164,
+    "archive_name": "q151-extension-48281265843-1-H020-soft-free295-eleven-steps-verified-native-summary-owner",
+    "archive_bytes": 3147167,
+    "archive_sha256": "5736612978f673fde16a6171774c3007f361ca5af269a10adae2b612bc2273ea"
+  },
+  "solver_step": "failure",
+  "original_manifest": null
+}

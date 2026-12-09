@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+  "script": "read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.json",
+    "--plan-sha256",
+    "fbbe287089202ec1fec7aa5676bb80aa5457d5c2e39456abb409b3de5b19def6",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
