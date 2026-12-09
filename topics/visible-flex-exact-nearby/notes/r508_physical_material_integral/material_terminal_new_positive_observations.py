@@ -23,7 +23,37 @@ def prior_elements(root):
     return np.setdiff1d(np.setdiff1d(new,old),ledger['realPassed'])
 
 
-def observe(nodes,rows,base,adjusted,known,extra,prior,sup,edge,original,target):
+def due_elements(root):
+    # The previous published complete real inventory consists of exactly
+    # 0..3772 and 4116..4118. Verify the next source against the full set
+    # of original graph rows, including independent cell 2032.
+    cover=root/'cover'
+    ledger=json.loads((cover/'coverage.json').read_text())
+    with np.load(cover/'physical-material-jet-cover.npz',allow_pickle=False) as f:
+        idx=f['indices'];c=f['physical'];nodes=f['nodes']
+        if len(nodes)!=4120 or c.shape!=(len(idx),4,8):
+            raise ValueError('different physical-cover layout')
+        passing=idx[c[:,0].max(axis=1)<.001]
+    if passing.tolist()!=ledger['realPassed'] or idx.tolist()!=ledger['indices'] or ledger['separatelyVerified']!=[2032]:
+        raise ValueError('different angular graph receipt')
+    mask=np.zeros(4119,bool);mask[idx]=True;mask[2032]=True
+    if not mask[:3775].all() or not mask[4116:].all():
+        raise ValueError('incomplete sixth-layer ancestor')
+    due=set(idx.tolist())-set(passing.tolist())-set(range(3773))-{4116,4117,4118}
+    # For later arrivals evaluate only genuine changes since an equally
+    # priced set. A later enlarged right trace creates a new input for the
+    # previous interval whose boundary window was clipped.
+    seen=root/'previous-observations'
+    if seen.exists():
+        for fn in seen.rglob('additional-positive-pressures.npz'):
+            with np.load(fn,allow_pickle=False) as f:
+                if not np.array_equal(f['nodes'],nodes):raise ValueError('different previous meridian cells')
+                keep=f['indices'][f['physical'].max(axis=1)<.001]
+                due.difference_update(keep.tolist())
+    return np.array(sorted(due),dtype=int),mask
+
+
+def observe(nodes,rows,base,adjusted,known,extra,prior,sup,edge,original,target,observed=None):
     g=rows[target]['G'];v=base[target];z=known[target];x=adjusted[target]
     wi=g['iw'];w=g['w'];u=g['u']
     current=original.copy();components=[]
@@ -32,8 +62,20 @@ def observe(nodes,rows,base,adjusted,known,extra,prior,sup,edge,original,target)
     for state,kernel in enumerate((base,adjusted)):
         best=np.full(2,np.inf)
         widths=np.zeros(2,int)
+        options=set()
         for width in (4,8,12,20,32,48,64):
             lo=max(0,target-width);hi=min(4119,target+1+width)
+            options.add((lo,hi))
+            if observed is not None:
+                left=target
+                while left>lo and observed[left-1]:left-=1
+                right=target+1
+                while right<hi and observed[right]:right+=1
+                options.add((left,right))
+                options.add((max(left,target-max(2,width//3)),right))
+                options.add((left,min(right,target+1+max(2,width//3))))
+        for lo,hi in sorted(options):
+            width=(hi-lo-1)//2 if observed is None else hi-lo
             if any(i not in kernel for i in range(lo,hi)):
                 continue
             endpoint=extra if state else None
@@ -56,34 +98,72 @@ def observe(nodes,rows,base,adjusted,known,extra,prior,sup,edge,original,target)
     return current,components
 
 
-def run(root,out,part):
-    new=prior_elements(root)
+def run(root,out,part,parts,later=False):
+    if later:
+        new,observed=due_elements(root)
+    else:
+        new=prior_elements(root);observed=None
+        if not np.array_equal(new,np.arange(3677,3775)):
+            raise ValueError('different sixth-layer observations')
     nodes,rows,ids,old,en,prior,mean,edges,sup,hull,_,lower=inputs(root,previous(root),outer_radius=2.8)
     working=np.intersect1d(ids,new)
-    # The sixth layer has exactly these 98 new original upper bounds. This
-    # receipt is confined to it, without repeating the earlier 401 positives.
-    if not np.array_equal(new,np.arange(3677,3775)) or not np.array_equal(working,new):
-        raise ValueError(('unpriced or changed sixth-layer indices',np.setdiff1d(new,working)))
-    ix=np.array_split(working,4)[part]
+    if not np.array_equal(working,new):
+        raise ValueError(('missing true positive source',np.setdiff1d(new,working)))
+    ix=np.array_split(working,parts)[part]
     base=local_rows(nodes,rows,ix,en,mean,hull,lower,outer_radius=2.8)
     adjusted,q,additional=shifted(nodes,rows,base,tails(root))
     physical=[];details=[]
     for i in ix:
         if i not in base:
             physical.append(old[i]);details.append(np.full((2,4),np.inf));continue
-        v,charges=observe(nodes,rows,base,adjusted,q,additional,prior,sup,edges,old[i],i)
+        v,charges=observe(nodes,rows,base,adjusted,q,additional,prior,sup,edges,old[i],i,observed)
         physical.append(v);details.append(charges)
-    values=np.asarray(physical)
+    values=np.asarray(physical).reshape(-1,8)
     if values.shape!=(len(ix),8) or not np.isfinite(values).all():raise ValueError('invalid whole-element observation')
     out.mkdir(parents=True,exist_ok=True)
     passed=ix[values.max(axis=1)<.001]
     np.savez_compressed(out/'additional-positive-pressures.npz',nodes=nodes,indices=ix,physical=values,
                         windowCharges=np.asarray(details))
     print('NEW_POSITIVE_ELEMENT_OBSERVATIONS',part,json.dumps(dict(indices=ix.tolist(),passed=passed.tolist(),
-          max=values.max(axis=0).tolist(),exceeded=ix[values.max(axis=1)>=.001].tolist())),flush=True)
+          max=values.max(axis=0).tolist() if len(values) else [],exceeded=ix[values.max(axis=1)>=.001].tolist())),flush=True)
+
+
+def collect(root,out):
+    due,observed=due_elements(root)
+    with np.load(root/'cover'/'physical-material-jet-cover.npz',allow_pickle=False) as f:
+        nodes=f['nodes'];idx=f['indices'];c=f['physical'][:,0]
+    known=set(range(3773))|{4116,4117,4118}|set(idx[c.max(axis=1)<.001].tolist())
+    for prior in (root/'previous-observations').rglob('additional-positive-pressures.npz'):
+        with np.load(prior,allow_pickle=False) as data:
+            if not np.array_equal(nodes,data['nodes']):raise ValueError('different previous observation')
+            known.update(data['indices'][data['physical'].max(axis=1)<.001].tolist())
+    covered=[];rows=[];sources=[]
+    from hashlib import sha256
+    for target in sorted((root/'jobs').rglob('additional-positive-pressures.npz')):
+        with np.load(target,allow_pickle=False) as data:
+            ii=data['indices'];v=data['physical']
+            if v.shape!=(len(ii),8) or not np.array_equal(nodes,data['nodes']) or not np.isfinite(v).all() or (v<0).any():
+                raise ValueError('unpriced positive interval')
+            covered.extend(ii.tolist());rows.extend(v.tolist());known.update(ii[v.max(axis=1)<.001].tolist())
+            sources.append([target.parent.name,sha256(target.read_bytes()).hexdigest()])
+    if len(covered)!=len(set(covered)) or set(covered)!=set(due.tolist()):
+        raise ValueError('different observed residual set')
+    measured=set(np.flatnonzero(observed).tolist())
+    remaining=sorted(measured-known)
+    details=dict(verified=sorted(known),over=remaining,pending=sorted(set(range(4119))-measured),files=sources)
+    out.mkdir(exist_ok=True,parents=True)
+    (out/'current-positive-inventory.json').write_text(json.dumps(details,separators=(',',':'))+'\n')
+    indices=np.asarray(covered,int);values=np.asarray(rows).reshape(-1,8);order=np.argsort(indices)
+    np.savez_compressed(out/'new-positive-prices.npz',nodes=nodes,indices=indices[order],physical=values[order])
+    print('COMPLETE_RETAINED_POSITIVE_COVER',len(known),'MEASURED',len(measured),'OVER',remaining,
+          'WAITING',len(details['pending']),'PRICED',len(covered),flush=True)
 
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser()
     cli.add_argument('root',type=Path);cli.add_argument('out',type=Path);cli.add_argument('--part',type=int,required=True)
-    v=cli.parse_args();run(v.root,v.out,v.part)
+    cli.add_argument('--parts',type=int,default=4)
+    cli.add_argument('--later',action='store_true');cli.add_argument('--collect',action='store_true')
+    v=cli.parse_args()
+    if v.collect:collect(v.root,v.out)
+    else:run(v.root,v.out,v.part,v.parts,v.later)
