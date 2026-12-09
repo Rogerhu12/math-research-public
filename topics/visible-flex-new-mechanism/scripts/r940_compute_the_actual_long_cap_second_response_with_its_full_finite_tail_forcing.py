@@ -272,7 +272,9 @@ def main():
     eps=1e-5;r=.02;C=.7;w=eps*r;Q=w;f=C*r*r;b=-2*C*r
     source,mean,_=second_coefficients(r,w,eps,Q)
     t=np.array([f*f,f*b,b*b])
-    assert abs(float(source@t))<1e-18
+    roundoff=128*np.finfo(float).eps*float(abs(source)@abs(t))
+    emit("POLAR_QUADRATIC_IDENTITY",dict(source4=float(source@t),roundoff_budget=roundoff,mean=float(mean@t)))
+    assert abs(float(source@t))<=roundoff
     assert abs(float(mean@t)+2*C*C*r/eps)<1e-9
     tcfg=json.loads((path.parent/cfg["actual_tail_config"]).read_bytes())
     tcfg["maximum_adjacent_log_contrast"]=cfg["maximum_log_contrast"]

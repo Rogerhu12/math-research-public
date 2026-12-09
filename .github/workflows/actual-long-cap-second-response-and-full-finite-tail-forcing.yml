@@ -1,4 +1,4 @@
-name: Compute the actual long cap second response and complete finite forcing
+name: Compute the actual long cap second response with polar roundoff accounting
 on:
   push:
     paths:
