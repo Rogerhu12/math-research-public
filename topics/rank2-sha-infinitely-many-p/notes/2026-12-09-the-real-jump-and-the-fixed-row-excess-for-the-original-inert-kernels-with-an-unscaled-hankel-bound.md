@@ -45,3 +45,19 @@ $$
  |(L^{-1})_{ij}|=|[u^{i-j}]V(u)^j|\le C_0(c(m+d))^{i-j}
 $$
 for a fixed $C_0$. In any nonzero Leibniz term of an $m$-row minor of this row change the sum of nonnegative index differences is at most $dm$, the difference between the largest and smallest possible sums of $m$ distinct indices in the rectangle. Thus each minor costs $\exp(O_d(m\log(m+1)))$ and there are only $\binom{m+d}{d}$ intermediate row sets. Finally Cauchy's estimate on the bidisk of radius $R<4$ and Hadamard's inequality give $|\det C_{I,J}|\le m^{m/2}M_R^m R^{-m(m-1)}$ for the first $m$ columns and any $m$ increasing rows, where $M_R$ is finite. Combining these estimates proves (1). No $2$-adic denominator from $q$ has been assigned to the original rational matrix. While the true nonzero minors now have a fixed excess of rows and a common archimedean saving, the bad-prime rank bound for these same entries is still an independent arithmetic question.
+
+
+## Dividing the native sequence by the two linear factors
+
+The conclusions about rank and the unscaled estimate (1) also hold for the rational coefficient sequence $b_n=a_n/(3n+2)^2$ of either original kernel. Let $F_0=F$ and $(3v\partial_v+2)F_j=F_{j-1}$ for $j=1,2$, taking the solution holomorphic at zero. On the slit these solutions may equivalently be defined by
+$$
+ F_j(v)=\int_0^1 t\,F_{j-1}(t^3v)\,dt .
+$$
+Compact uniform convergence gives the single-valued holomorphic solutions and the exact coefficient divisors. At any point of the open cut each bank extends holomorphically through its own neighborhood by the regular ordinary differential equation. Taking an antiderivative at $1$ or infinity preserves moderate sectorial growth, including the possible additional logarithm. On $u>1$ the real jumps $J_j(u)=\operatorname{Im}F_{j,+}(u)$ satisfy
+$$
+ \frac{d}{du}\big(u^{2/3}J_j(u)\big)
+              =\tfrac13 u^{-1/3}J_{j-1}(u).
+$$
+Since $J_0$ has finitely many zeros, Rolle's theorem gives the same conclusion successively for $J_1,J_2$. Neither divided germ is rational: applying its Euler differential operator back to a rational function would make $F$ rational. Their jumps are nonzero as well. The signed moment argument now applies with fixed endpoint powers and sign polynomial appropriate to each divided germ, and the very same bidisk composition proves (1) for their rational minors.
+
+For example, take the original $\mathcal H$ and an inert $p$, with $n_0=(p-2)/3$ and $h=n_0+1$. In $0\le n<2h-1$, the coefficients $a_n$ have at most one $p$ in their denominators. Indeed $A$ has only the denominator resonance starting at $h$ in this window, its coefficients have valuation at least $-1$, and $B$ is integral with unit constant in this window. In taking $\sqrt A$, a product with two factors of negative valuation would have degree at least $2h$, and binomial coefficients of exponent $1/2$ are $p$-integral. The other fixed factors are integral outside finitely many primes. The same argument gives integrality of $a_n$ for $n<h$. Within that range of matrix entries $p^2 b_n\bmod p$ is supported at $n=n_0$, where it equals $a_{n_0}\bmod p$. There is no second multiple of $p$ among the values $3n+2$ in this window. If $0\le i,j<m$ and $2m-2<2h-1$, the rank of the matrix $(p^2b_{i+j})\bmod p$ is therefore either zero, or exactly the number of pairs $(i,j)$ with $i+j=n_0$, according as this native coefficient vanishes or is a unit. The same statement with its actual pair count holds in any allowed rectangle. The original bad-prime hypothesis forces the zero case by the native coefficient test. This comparison saves an entire anti-diagonal of leading denominator terms of the divided matrix relative to its own unconditional bound. It gives no automatic improvement relative to the undivided matrix: the archimedean bound has the same leading constant, and at $n_0$ the divided coefficient may still have a simple denominator even when $a_{n_0}$ is divisible by $p$.
