@@ -50,3 +50,5 @@
 - [R1479](results/R1479-one-meridian-obstruction-and-a-physical-endpoint-change.md): a complete actual meridian yields strict operator metric floors for one fixed endpoint arrangement;an explicit neighboring position family clears that one obstruction and increases its four-point witness. Whole metric and geometry remain open.
 
 - [R1480](results/R1480-a-thick-two-integral-movie-and-its-intrinsic-obstruction.md): one full-time thick displaced movie exactly conserves area and total mean curvature;negative-K mass strictly excludes every exact re-registration to a common metric. Registered operator error>.011;no arbitrary-registration ppm threshold.
+
+- [R1481](results/R1481-a-projective-pair-of-thick-mean-matched-isometric-endpoints.md): a new projective pair has exact common g,matched total mean curvature,compatible elliptic signs,and all endpoint amplitude/tube/image bounds. The complete physical-position budgets still fail the intermediate metric.
