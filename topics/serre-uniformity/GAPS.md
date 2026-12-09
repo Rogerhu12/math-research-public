@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-deep_real_unit_kernel_boundary.md](notes/2026-12-08-GAPS-before-deep_real_unit_kernel_boundary.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-GAPS-before-two_special_values_power_index.md](notes/2026-12-08-GAPS-before-two_special_values_power_index.md)；未付量词均保留。
 
 **R2119-two-special-values-for-the-full-original-legendre-power-index**（已证明）：[完整证明](results/R2119-two-special-values-for-the-full-original-legendre-power-index.md)。全实真实S₃二分域、own正非三倍接触p^a及ordinary dyadic marks下，设t为同一w的真实global p-root指数。C_a=L(μp^a)/k实二次为abelian CM；完整ordinary Kummer翻译商给a−t≤dA，dA为已刊Brumer–Stark整Θ在有限环角色γ·cyclo modp^a的valuation，无复角色替代高层。已开根端的各χkω^m精确p^t类给t≤dB，dB是明确floor整数和的最小valuation；full cyclotomic norm在minus分量满，即使扩域degree含p也无损。遂a≤dA+dB，一阶两端非零modp就排原p，不需预设h_F或单位injectivity；A少一层又强真root，实际匹配pole质量≤2/3即反排。平滑Euler选χ₃非平凡故为unit，ordinary/ray接口与所有原量词均保；没有假设这些指定特殊值普遍非零。
@@ -19,10 +21,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-real-trace-rigidity-for-integral-original-two-division-marks**（已证明）：[完整证明](results/R2119-real-trace-rigidity-for-integral-original-two-division-marks.md)。原J整、真实二分分裂域全实时，规范w=−1/T的三共轭一正二负、范数1迹3。若v₂J≥8，其在rank2普通norm-one单位群的指数content恰为1或3：任何奇m>3根β的实迹严格在(−1,0)与整性矛盾；低dyadic行用≤24的非零赋值。故每p>37都有w∉F^p，原全部own正非三倍接触层的ordinary Kummer商直接为(Z/N)²无root-loss。ordinary-unit行原w在cubic单位局地映射核中有精确p^a阶，模p单射即排首层，不需h(F)、二次类数或Wieferich前提；实际trace-zero局地log矩阵det被p^a整除，允许det=0不假设Leopoldt。一般变化regulator仍可能有缺陷，未给全体绝对p界。
 
 此前完整页面保存在[2026-12-08-GAPS-before-real_resolvent_fermat_class.md](notes/2026-12-08-GAPS-before-real_resolvent_fermat_class.md)；未付量词均保留。
-
-**R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent**（已证明）：[完整证明](results/R2119-a-relative-ideal-class-from-the-original-fermat-coordinates-over-the-real-quadratic-resolvent.md)。自己的 $p$ 有非三倍正J接触、实际二分分裂域L全实时，k为实际实二次预解域且p在k未歧惰。若同一原λ与1−λ在L内均为p^s次幂，用六个真实标签的交替积及ω投影构造k(ζ_p)普通类群χ_k·ω分量的精确p^s阶元；它在minus部且对Q(ζ_p)范数零，圆分导子只用p。核心首π位为非Fp的6(2Ybar−1)，与CM单位/自身共轭比只能为根单位相撞，付精确阶。class-field/Kummer配对把首层降回k，迫p|h(k)或实基本单位ε_k^(p²−1)≡1 modp²。结合变化小F的真实类群/局地单位核及ordinary dyadic条件，给只检查度≤3域的明确原首层排除。所有k/F可无界；不假设这四个测试自动通过。 §4另付至少 $1+\lfloor(\sqrt p-1)/6\rfloor$ 个不同奇角色χ_k·ω^m，各有精确p^s阶的独立ordinary类。有限矩C_m(y0)及6周期乘法平移首非零位置给符号性√p下界；relative p-rank或p-valuation不足即可排对应原全局幂层，未预设变化类群上界。 §5再将独立角色数加强到 $\lceil h-h\log(4(p-2)/3)/(2\log p)\rceil=(1/4+O(1/\log p))p$，其中h=(p−1)/2。有限6周期和等于Dirichlet L(0)后，整数乘积及Parseval控制模p零矩；p5(12)的Legendre矩由h(−3p)<p必非零，再迫k′=Q√(p disc k)有p|h(k′)或ε_k′^(p−1)≡1 mod𝔭³。各条件仍作用于同一原全局幂分支，不假设变化普通类群或单位核自动小。
-
-**R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496**（已证明）：[完整证明](results/R2119-a-compulsory-positive-contact-with-the-gaussian-invariant-287496.md)。任实际M商，令 $J_*=287496$、$X=(J-J_*)/(J-1728)$、$\mathcal C=\{q\ge5:(3/q)=-1,\ v_q(J-J_*)>0\ {\rm odd}\}$。真极点在X中消去，原正奇1728接触的(3/q)=+1，故精确 $(-1)^{|\mathcal C|}=(3,X)_2(3,X)_3$。d=sf(−3(J−1728))偶且v3(J−1728)<6或d在Q3平方时，C非空。每个q5(12)的固定Gaussian曲线迹满足2P_M|a_q*、q≥P_M²；q7(12)的非零Eisenstein整数t_q=(π⁶−barπ⁶)/√−3被P_M整除，且每层p^h|π−ζbarπ，4q≥max(L_M,P_M^{1/D})²，D≤3由真实角数付。偶d行所有这些q同时在每个Q√−p分裂。无ray/秩/固定三次幂类；旧p8共同三次域范围不重计。只迫真实新正接触和共同gcd测试，任大移分子尚未受控。
 
 ## 2. 仍须证明的原命题
 
@@ -63,6 +61,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 3. 路线判断与登记边界
+
+**2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields**（已证明）：[完整证明](notes/2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields.md)。已证路线边界，不新增异常p覆盖：任N=∏p^a、p>37且p2(3)，令C=m rad(N)、(m,N)=1，J=256N³C，θ³−NCθ−C=0、w=1+Nθ。F=Qθ确为该原J所有曲线的真实全实S₃二分三次域；w普通norm1 unit content1或3，却在每个selected p完成域真为整个N次幂，深a+1/3。B=L(μN)上同三标N根生成普通未歧(Z/N)²商，6N全split，complex conjugation为−1；不依任何原异常表示假设。全实唯一实N根证明圆分增底全注入，避免[B:L]含p陷阱；CRT让F真变化且保无限非CM J。因此真实小域unit核及大ordinary标准商可以任深存在，其消灭元也必须容许相应整除。没有构造异常E或无界反例族；下一排除须有额外原E[p]全局输入。
 
 **2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch**（已证明）：[完整证明](notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md)。覆盖纠正，不计新结论：实际 $F=\mathbf Q(\sqrt[3]p)$ 的全体原 $K$ 已由 R1318（固定二挠号判别式3、非共域）、R1947+R2065（Gaussian 商、正导12），及 R2087（同M、二分三角在p歧、去p导子含2/3且绝对有界）合成绝对 $p$ 界。纯三次单位、预定 Fermat 扭曲秩及原 Frobenius 检验保留为结构性必要条件，移出新增大p消费者和未关支。整体存在阈值承继R2087无效性；固定r的∛(rp^j)亦只是旧固定导子支。继续真正无界的去p导子、变化F/D/U。
 

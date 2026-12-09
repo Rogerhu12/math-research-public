@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：deep_real_unit_kernel_boundary
+
+**2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields**（已证明）：[完整证明](notes/2026-12-09-arbitrarily-deep-unit-kernels-in-actual-real-two-division-fields.md)。已证路线边界，不新增异常p覆盖：任N=∏p^a、p>37且p2(3)，令C=m rad(N)、(m,N)=1，J=256N³C，θ³−NCθ−C=0、w=1+Nθ。F=Qθ确为该原J所有曲线的真实全实S₃二分三次域；w普通norm1 unit content1或3，却在每个selected p完成域真为整个N次幂，深a+1/3。B=L(μN)上同三标N根生成普通未歧(Z/N)²商，6N全split，complex conjugation为−1；不依任何原异常表示假设。全实唯一实N根证明圆分增底全注入，避免[B:L]含p陷阱；CRT让F真变化且保无限非CM J。因此真实小域unit核及大ordinary标准商可以任深存在，其消灭元也必须容许相应整除。没有构造异常E或无界反例族；下一排除须有额外原E[p]全局输入。
+
+根全文独核6e1b259：逐p Eisenstein、S₃实判别式与inert resolvent、实际w covariant和同J二分域识别；whole-N local exp、标准模各深独立、实N根的abelian增底注入、ordinary unram及6N全裂、CRT新ram位排同构。Milne VII A.3/V3.9原文接口核对；本条放入结构边界区，明确free selected primes不是attained exceptional levels。
+
+本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
