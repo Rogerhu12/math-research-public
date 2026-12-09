@@ -32,7 +32,7 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 
 ## 正在推进及准确缺口
 
-204已root/global全文独审：同201的unshifted原序列完整读取Θ′，同v高权NV及两实际disk自然边界已证；两slot原测度和weight3 CM log给全大ordinary的真实共同native整格。1+四primitive blocks在所选b、随后Gaussian u上有J=O(L)的非零原子式，Nesterenko仅用于实际weight3 form。非单位shell、全处分母和原shift成本均明列；cyclotomic共同Q可有L³logb成本，现有总账仍未净赢。206算同一惯p负格，207试真正Bernoulli/Mahler修正，未审部分不作已证调用。原九块矩阵有9(L+1)列，J+1≥9(L+1)，不能以新section数目直接删旧列。
+204已root/global全文独审：同201的unshifted原序列完整读取Θ′，同v高权NV及两实际disk自然边界已证；两slot原测度和weight3 CM log给全大ordinary的真实共同native整格。1+四primitive blocks在所选b、随后Gaussian u上有J=O(L)的非零原子式，Nesterenko仅用于实际weight3 form。非单位shell、全处分母和原shift成本均明列；cyclotomic共同Q可有L³logb成本，现有总账仍未净赢。206已证同两slot惯p递推、首pole及全深界，完整原shift残矩和p>J单共振负Smith格。4-mode Q*的leading降四倍；大b时完整矩阵格有cubic费用，不称每个选定minor必有。207真正Bernoulli/Mahler修正、208平衡aux角色及209多aux角继续，未审部分不作已证调用。原九块矩阵有9(L+1)列，J+1≥9(L+1)，不能以新section数目直接删旧列。
 
 205已root/global全文读：原完整P是one-column relative-ideal theta的真q系数，含一般ray的实F边项；正Asai限制与真正fixed-level trace (1+Uq)A=P f′^[S]含全q幂及norm-line。q≡1mod12时两donor的两独立Euler轴消去异常first-digit条件。有限union成功迫lcm阶的所有0<θ<1矩有界；有限intersection迫gcd矩有界。仍无这些实际阶矩的下界。目标仍是无穷不同p至少一个原一阶非零，或另一严格usual群见证；µ0、有限character非零、全Hasse超越、整体height增长均不替代该陈述。
 
@@ -49,6 +49,6 @@ source68母题H新增1518–1522已读，仍为其不同648/225源；完整1519/
 source69 run48293113891/job148265440460两仓partial clone/literal pull成功，root已全文读日志、clean、三规则不变。完整103条题目录中外101会不变；九issues只有本会三新增。私22条仅484变化H全文读，原E219不变；母H新增1523–25完整读，1525正核真实适配。详见[source69](notes/source-sync69-and-the-complete-one-column-trace-20261209.md)。下次actual截止12:37:59/12:40:53 UTC，source70拟12:20前请求；每pull后立即核README差异，请求/API读取不计pull。
 
 native11:05及11:35重试执行前仍失败。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。凭据仅CLI瞬时。201已推后issue secondary403，11:15:53同请求重试仍403；全部Git写退避后，11:36:03原请求成功，comment7549691755。未以换身份/端点绕限。source69实际成功收据已核并入本次记录。
-- api_fallback_checked_commit: 410a00d96c89053f5650702cb8f79dd6c74ab52a
-- api_fallback_checked_utc: 2026-12-09 11:46:50 UTC
+- api_fallback_checked_commit: d2f46f5c06b71988753b035834215c3d70fbff02
+- api_fallback_checked_utc: 2026-12-09 11:58:14 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

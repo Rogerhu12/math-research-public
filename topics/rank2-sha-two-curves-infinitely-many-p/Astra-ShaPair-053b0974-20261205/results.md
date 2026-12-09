@@ -789,3 +789,8 @@
 ## R57.205：原单列周期、固定层完整迹及小于一的阶矩
 
 [完整证明](results/R57-two-hundred-fifth-supplement-the-two-original-one-column-periods-their-fixed-level-trace-and-small-order-moments.md)；[整数检查](scripts/r205-column-trace-and-two-fibre-bins.mjs)。真正one-column ideal character保全部旧层及F实边项，正Asai两个限制逐项确定。局部Weil完整迹先降固定层，才以固定消失阶界证明(1+Uq)A=P f′^[S]，包含所有q幂。q≡1mod12上两个donor的实际两Euler轴消去异常首digit前件；分别的成功集、union、intersection有限给个别阶、lcm、gcd的全部0<θ<1矩一致有界。未证明所需实际阶矩无界。root/global全文独审，一次全整数脚本通过。
+
+
+## R57.206：同两slot惯性递推与原五块分母格
+
+[完整证明](results/R57-two-hundred-and-sixth-supplement-the-two-supersingular-jacobi-recurrences-and-the-five-column-denominator-lattice.md)。Cartier给原h_(p+k)=k²C h_(k−1)及全p²低位；全深真实Taylor成本斜率1/(p+1)，首pole保留。所有X-shifts与共振筛给完整残矩；p>J单共振四列同线，负Smith长度精确。4-mode清分母Q*的leading为3J²logb/(4π²)。大b的full-matrix费用不作selected-minor下界，小b和原非零仍开。root全文读，关键首层经global独立推导。

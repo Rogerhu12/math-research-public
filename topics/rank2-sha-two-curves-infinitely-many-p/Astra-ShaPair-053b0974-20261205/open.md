@@ -195,3 +195,8 @@ The exact unshifted original first-moment reader, two nonzero pure-disk series a
 ## After R57.205: prove growth of the actual small order moments
 
 The complete one-column relative-ideal formula and full fixed-level trace are proved, including the real boundary and q-power terms. On q=1 mod12, a surviving first digit implies the corresponding whole usual primary group is zero even without the old donor-unit exception: the singular donor has augmentation order at least two. Finitely many successful study primes therefore force bounded means of the actual order raised to every exponent 0<theta<1. The same holds for the lcm under a finite union, and the gcd under a finite intersection, of successful sets. Prove an unbounded moment of one of these actual full products. A nonzero Fourier component or a fixed-level scalar identity does not supply this bound.
+
+
+## After R57.206: exact local costs still require a net bound
+
+The actual two-slot supersingular recurrence and first pole are proved. All original shifted rows have an explicit first normalized residue below p². The negative module at p>J depends only on the actual resonant coefficients, with an exact single-resonance formula. The reduced four-mode clearing factor still has quadratic logarithm in J; its main cost lies at p>J. A full-matrix denominator lower bound is not a lower bound on a selected nonzero minor. No extra Jacobi congruence follows from the two-tame-prime usual-group theorem without a comparison.
