@@ -722,3 +722,8 @@
 ## R57.192 — All sufficiently large ordinary study primes
 
 [R57-one-hundred-ninety-second-supplement-the-two-hamilton-tests-and-the-joint-integer-test-at-all-ordinary-primes.md](results/R57-one-hundred-ninety-second-supplement-the-two-hamilton-tests-and-the-joint-integer-test-at-all-ordinary-primes.md) proves the two individual Hamilton usual-primary tests and the joint discriminant-three integer test for every sufficiently large p split in Q(i). The conjugated CM Selmer module, mixed quartic roots, local factors and full precision are explicit. The R165 weight-one refinement hypotheses and R183 extra subray retain their own scope; no new ordinary density is added to the native exterior budget.
+
+
+## R57.193 — Integral comparison with the positive Katz branch
+
+[R57-one-hundred-ninety-third-supplement-the-integral-comparison-with-the-positive-anticyclotomic-katz-branch.md](results/R57-one-hundred-ninety-third-supplement-the-integral-comparison-with-the-positive-anticyclotomic-katz-branch.md) proves (n_d)=(r_d K_m) in the full integral Iwasawa algebra for both original rows at all sufficiently large ordinary split primes. The true old local forms, periods, Euler terms and calibration are retained. The calibration is a unit outside O(√X) primes; every branch has the same finite order as its positive Katz series. The original quadratic coefficient across p remains open.

@@ -150,3 +150,8 @@ Both true right Fourier Mellin functions are nonzero on every sufficiently large
 ### After R57.192
 
 The individual and discriminant-three joint tests now cover all sufficiently large ordinary split p. The main remaining assertion is unchanged: prove an original second moment nonzero for infinitely many distinct p, allowing any finite valuation. A nonzero joint second moment suffices for both curves. Mixed Frobenius signs use the genuine quartic root α′, not either individual quadratic root. The native full-ordinary density had already been included in its registered budget.
+
+
+### After R57.193
+
+The complete integral Hamilton-to-positive-Katz comparison is proved. Outside the O(√X) calibration exception their principal ideals agree; at every sufficiently large ordinary p their orders agree. The remaining assertion is nonzero original [T²]K_m at infinitely many p. Neither mu=0 nor finite-character nonvanishing controls it. Private R553/R556 remain on their distinct inverse-y branch until a full comparison is supplied.

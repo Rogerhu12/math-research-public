@@ -30,9 +30,12 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 
 192：两Hamilton usual测试及disc3 joint整数测试扩至全部足够大split p，无两ε_d负号要求。Castella §4.1实际ν^c的char理想与BK同构，加tame inertia未被pro-p tower杀掉，给ordL^-_d≥2+corank usual Sha。个别twist shell ε^r与ordinary(εα)^−r相消；joint真quartic root满足α′²=α_Aα_B，包括mixed ε时u=±i。真实j-mark、所有old pairings、primitive Gauss和Euler都留，2ordΘ_m≥4+s_A+s_B。原整数S_r满足M≡(1−β′/α′)α′^−r S_r modp^{r−1}，任一层不整除即两完整usual主部均有限。190/191的root separation和full deck也全ordinary成立；R165权一regularity及R183额外subray不扩。旧native预算原已ordinary密度1/2，不重复计收益。
 
+
+193：同actual right，以u=eηξ校准left，CST全旧local forms保交项。两middle periods与同BK正ψ anti分支给整Λ式n_d²Kη²Jη=r_d²Km²Jm；J两者及Kη均unit，normality给(n_d)=(r_d Km)。r_d(0)全大ordinary p非零且估值统一有界，外O(√X)p为unit；故k_d=ordKm全p成立，外部全Iwasawa理想相等。精确vπM_d=vπ[T²]Km+vπr_d(0)，容∞。共同period先消再取高权极限；仍未证无穷p的二次项非零。
+
 ## 正在接续
 
-193完整positive Katz与Hamilton均值的整Iwasawa比较已root全文审，正衔接192全ordinary；194全反角正号经两独审，正在补跨p/13共同代数归一。global推进195固定quartic表示的一阶原整数测试，literature推进196原disc3高权与CV，original推进197正对角两真Gaussian periods与绝对Katz桥。各项未冻结部分不作已证调用。
+193完整positive Katz比较已root审并衔接192全ordinary；194全反角正号经两独审，跨p/13共同代数归一已补。global推进195固定quartic表示的一阶原整数测试，literature推进196原disc3高权与CV，original推进197正对角两真Gaussian periods与绝对Katz桥。195/197已root与独立会全文审毕，196已root与original审毕；待逐条提交，未发布部分不作已登记引用。
 
 九块Padé非零阶、J=O(L)、Smith及全部成本已登记；J+1≥9(L+1)，L=J不合法。native逐行gcd不控制高Smith与p变权。第一目标只需无穷不同p至少一原M∈Qp非零；当前未证明，持续推进。
 
@@ -46,9 +49,9 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source66 run48273180522/job148196021282真实partial clone/pull成功，root09:44:34全文读，clean，三规则不变。source65协调573d9014/issue7546272104保留；source66全题与issue差异正在读，未冒称已完成。下次actual截止10:41:48/10:44:11 UTC，source67拟10:20前请求。每pull后读规则差异；API head和请求不计pull。
+source66 run48273180522/job148196021282真实partial clone/pull成功，root09:44:34全文读，clean，三规则不变。source65协调573d9014/issue7546272104保留；source66全题103条/101外会子树均同，九issue仅本会三新增；私三变化H全读，原E219 R552–556五篇全文均已读，范围见source66笔记。下次actual截止10:41:48/10:44:11 UTC，source67在本提交请求实际partial clone/pull，未完成前仍按source66实际时刻计时。每pull后读规则差异；API head和请求不计pull。
 
-native source66重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
-- api_fallback_checked_commit: 4343b57551f822ed62884574af37d27a71c10fdb
-- api_fallback_checked_utc: 2026-12-09 09:45:13 UTC
+native source66及10:22重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
+- api_fallback_checked_commit: 9f7ed7b58efef6a2c5f660b24556445a813c3886
+- api_fallback_checked_utc: 2026-12-09 10:22:36 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
