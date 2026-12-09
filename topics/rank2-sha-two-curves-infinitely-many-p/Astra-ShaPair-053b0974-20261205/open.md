@@ -160,3 +160,8 @@ original继续完整有色余积及固定弦的原值；literature继续真实�
 ## R171：同一有理函数上的两周期和与八个真实参考标
 
 171：在同一真实Hilbert向量及同一个有理Hamilton群内，两个F=Q√−3周期之和与K′=Q√−146周期满足(I_F+I_F,b)/I_K′=ξ(−2/3)(A+B)/(6P_M)。真Cl(K′)=C16、Cl(M)=C8，辅助q的prime真生成八类；全部Jacobi平均与二次伴侣已付。固定primitive两参考为1与−16/72；完整局部Waldspurger比较给P_M/(A−B)为研究单位。dyadic与反射给P_M=2(D0+2D1+D2)。norm25右移在Hilbert树是一条非有理水平边，不能套有理距离二Hecke公式。仍缺原和在无穷研究p的严格一阶估值。 [完整证明](results/R57-one-hundred-seventy-first-supplement-two-rational-tori-and-eight-marked-hilbert-reference-values.md)。需真正控制I_F+I_F,b；同一分母已非零且为原参考的研究单位。I_F,b的5处顶点不在有理Q5树，未用错误的有理球平均抹去这一项。
+
+
+## R172：原全深二阶矩只余真正middle CM产品
+
+172：在同一固定旧向量上，把完整原𝓜精确读成两个Gaussian CM theta的middle ordinary投影。实际左右torus先消全部可能Eisenstein旧行；EPW全tame控制和有理2torsion排p-new，使整投影只留F_t=AI(ψ′λ^(2t))的全部真实旧复制。两端分别字面含L(E219,1)=0与L(E137,1)=0，故特征零消失。全原范数层及双坐标给𝓜=−(α−β)/(12α²)·lim J_(p^j)/(p^j log(1+p))²；若𝓜=0则每j有v_pJ_(p^j)≥3(j+1)。首层是weight4，未除未知CM/Petersson period；仍缺无穷研究p的真实middle非消失或严格估值上界。 [完整证明](results/R57-one-hundred-seventy-second-supplement-the-original-joint-moment-from-the-middle-cm-theta-product.md)。这已是同一Qp原量的完整极限，不再缺从首层到全深的比较。下一输入必须对这些实际J_t证明无穷研究p的严格估值或非零；其它右torus的rankzero参照只给归一，不能代原middle。

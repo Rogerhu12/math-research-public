@@ -38,6 +38,8 @@ Rosen已刊固定递推/Frobenius结论与本题尚缺的比较见[source60](not
 
 [171完整证明](results/R57-one-hundred-seventy-first-supplement-two-rational-tori-and-eight-marked-hilbert-reference-values.md)：171：在同一真实Hilbert向量及同一个有理Hamilton群内，两个F=Q√−3周期之和与K′=Q√−146周期满足(I_F+I_F,b)/I_K′=ξ(−2/3)(A+B)/(6P_M)。真Cl(K′)=C16、Cl(M)=C8，辅助q的prime真生成八类；全部Jacobi平均与二次伴侣已付。固定primitive两参考为1与−16/72；完整局部Waldspurger比较给P_M/(A−B)为研究单位。dyadic与反射给P_M=2(D0+2D1+D2)。norm25右移在Hilbert树是一条非有理水平边，不能套有理距离二Hecke公式。仍缺原和在无穷研究p的严格一阶估值。
 
+[172完整证明](results/R57-one-hundred-seventy-second-supplement-the-original-joint-moment-from-the-middle-cm-theta-product.md)：172：在同一固定旧向量上，把完整原𝓜精确读成两个Gaussian CM theta的middle ordinary投影。实际左右torus先消全部可能Eisenstein旧行；EPW全tame控制和有理2torsion排p-new，使整投影只留F_t=AI(ψ′λ^(2t))的全部真实旧复制。两端分别字面含L(E219,1)=0与L(E137,1)=0，故特征零消失。全原范数层及双坐标给𝓜=−(α−β)/(12α²)·lim J_(p^j)/(p^j log(1+p))²；若𝓜=0则每j有v_pJ_(p^j)≥3(j+1)。首层是weight4，未除未知CM/Petersson period；仍缺无穷研究p的真实middle非消失或严格估值上界。
+
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须无穷不同p至少一份完整M₂∈Qp非零，允许正估值。九块Padé真非零贪心子式及全分母已登记，缺同一子式净全局预算。逐行native gcd不控制逆差分高Smith和p依赖权，L=J不合九块约束。171的新参考单位和170的共同分母各自不足以证明原值无穷p非零。
 
 ## 同步、规则与写入
@@ -54,8 +56,8 @@ source60 run48238339145/job148078905996真实partial clone/pull两库成功；ro
 
 03:15与04:19两次API配额耗尽及退避/恢复细节见归档；05:23:53单blob请求403前置拒绝，保留完整稿并用会话传读/运行；05:30:10单次探测恢复，未丢内容；04:30:57恢复后先完成source58。native最近05:41:54 UTC重试仍在执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试。01:28 V8缓存重置已由提交恢复，无丢失。
 
-170提交29e0f3fa594074b0fc1af21a7354e646766abf16已报issue85 7541703309；168提交494a899e2b1c3b00b781c9e4aa1c7ecbde127341已报issue85 7541613172；169提交5f5c57685a6bdd6ede1d47dfd0905c5005b64402已报issue85 7541596858；166/167及此前提交、脚本执行和issue回执见归档。168全文root核对：模p全q展开、Cartier及杯积符号、Legendre Wronskian/selector、各cusp真实lift均已检查。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+171提交48e0486ce4676753ad23c9e3562d1a988eeb7819已报issue85 7541987906；170提交29e0f3fa594074b0fc1af21a7354e646766abf16已报issue85 7541703309；166/167及此前提交、脚本执行和issue回执见归档。168–172均root全文核对。172亲读EPW最终Th2.1.1与Harris–Kudla§§2/5，并独立核全深log/提升精度。05:14全题九issue及103个会话目录与04:09快照比较，仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: bfb3cc2564f029f637e5d76a8c45dcdb118a7ff2
-- api_fallback_checked_utc: 2026-12-09 06:00:08 UTC
+- api_fallback_checked_commit: 2d9b15df7b8ae57e89e1efa3d412f549de4ecb41
+- api_fallback_checked_utc: 2026-12-09 06:13:51 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

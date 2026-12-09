@@ -612,3 +612,10 @@
 171：在同一真实Hilbert向量及同一个有理Hamilton群内，两个F=Q√−3周期之和与K′=Q√−146周期满足(I_F+I_F,b)/I_K′=ξ(−2/3)(A+B)/(6P_M)。真Cl(K′)=C16、Cl(M)=C8，辅助q的prime真生成八类；全部Jacobi平均与二次伴侣已付。固定primitive两参考为1与−16/72；完整局部Waldspurger比较给P_M/(A−B)为研究单位。dyadic与反射给P_M=2(D0+2D1+D2)。norm25右移在Hilbert树是一条非有理水平边，不能套有理距离二Hecke公式。仍缺原和在无穷研究p的严格一阶估值。
 
 [Complete proof](results/R57-one-hundred-seventy-first-supplement-two-rational-tori-and-eight-marked-hilbert-reference-values.md) · [Exact finite verification script](scripts/r171-the-second-rational-cm-circle-and-its-eight-reference-marks.mjs).
+
+
+## R57.172 — The original joint moment from the middle CM theta product
+
+172：在同一固定旧向量上，把完整原𝓜精确读成两个Gaussian CM theta的middle ordinary投影。实际左右torus先消全部可能Eisenstein旧行；EPW全tame控制和有理2torsion排p-new，使整投影只留F_t=AI(ψ′λ^(2t))的全部真实旧复制。两端分别字面含L(E219,1)=0与L(E137,1)=0，故特征零消失。全原范数层及双坐标给𝓜=−(α−β)/(12α²)·lim J_(p^j)/(p^j log(1+p))²；若𝓜=0则每j有v_pJ_(p^j)≥3(j+1)。首层是weight4，未除未知CM/Petersson period；仍缺无穷研究p的真实middle非消失或严格估值上界。
+
+[Complete proof](results/R57-one-hundred-seventy-second-supplement-the-original-joint-moment-from-the-middle-cm-theta-product.md) · [Independent exact precision script](scripts/r172-local-logarithmic-and-imprimitive-precision.mjs).
