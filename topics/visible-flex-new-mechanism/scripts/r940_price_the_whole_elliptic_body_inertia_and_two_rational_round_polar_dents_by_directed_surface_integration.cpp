@@ -6,9 +6,9 @@
 I integrand(int k,double l,double h,double bl,double bh){
  singular=false;const RC&r=radial(k,l,h);const AC&t=angular(bl,bh);D ang=t.phi+r.blend*(t.u-t.phi);
  auto ss=sc(ang);D sn=ss.first,cs=ss.second;D vs=sr(D(sq(bz))+(D(sq(ax)-sq(bz))*sn)*sn);
- D X=(r.main[0]+r.turn*(D(bz)/vs-1))*cs;
- D Z=(r.main[1]+r.turn*(D(ax)/vs-1))*sn;
- D Y=r.main[2]+(r.main[3]-r.main[2])*sn*sn;
+ D X=(r.original_elliptic_enclosure_main[0]+r.turn*(D(bz)/vs-1))*cs;
+ D Z=(r.original_elliptic_enclosure_main[1]+r.turn*(D(ax)/vs-1))*sn;
+ D Y=r.original_elliptic_enclosure_main[2]+(r.original_elliptic_enclosure_main[3]-r.original_elliptic_enclosure_main[2])*sn*sn;
  D fourth=sc(4*ang).second;auto third=sc(3*ang);D q=2*r.s-1;
  X=X+r.envelope*(D(add[0])+D(add[1])*q)*third.second;
  Z=Z+r.envelope*(D(add[2])+D(add[3])*q)*third.first;

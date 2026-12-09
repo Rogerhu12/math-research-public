@@ -10,5 +10,6 @@
   "radius": "1/32",
   "height": "1/262144",
   "power": 3,
-  "ambient_angle": "pi/2"
+  "ambient_angle": "pi/2",
+  "corrects_compile_only_job": 148142865246
 }
