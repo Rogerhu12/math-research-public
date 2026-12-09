@@ -1,0 +1,86 @@
+name: Measure the two exact C2 meridian directions against the original rows
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-c2-meridian-rows.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_c2_meridian_rows.py
+jobs:
+  pair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R602-c2-meridian-frames-receipt.json
+      - name: Pull the current rules and compile the complete signed functional
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+          c++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off -fPIC -shared "$(dirname "$SCI")/r623_verified_cap_synthesis.cpp" -o "$RUNNER_TEMP/c2synthesis.so"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Verify every existing physical input at its original byte identity
+        run: |
+          set -eu
+          base="$RUNNER_TEMP/data"
+          mkdir -p "$base"
+          while read -r tag id sha; do
+            mkdir -p "$base/$tag"
+            zip="$RUNNER_TEMP/$id.zip"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$zip"
+            echo "$sha  $zip" | sha256sum -c -
+            if [[ "$tag" == waves ]]; then
+              unzip -p "$zip" lower.zip > "$RUNNER_TEMP/lower.zip"
+              unzip -p "$RUNNER_TEMP/lower.zip" lower.tar | tar -x -C "$base/$tag" trace interior
+              rm "$RUNNER_TEMP/lower.zip"
+            else
+              unzip -q "$zip" -d "$base/$tag"
+            fi
+            rm "$zip"
+          done <<'PHYSICS'
+          waves 16222497343 3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183
+          bank 16212781065 83d4cc596b97e52d71a8a7bd3af39e1a5fd9e1bd2b25ace5933488f2ebd5a987
+          geo 16256655921 f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469
+          geo 16225684784 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          phase/16184185580 16184185580 030b526a9898a5c74c51e9bf91d0191ae8a4bd7ce167dec949a83073daf61924
+          phase/16183862109 16183862109 4b84dd03818a2923052d7656ef3fdd8aaed1dd9436e01791359142d217054b07
+          phase/16182363684 16182363684 14c28ec7cbd4c244b9d3ca3609a2152d8a3c4564ae14daf728caf205c21fa543
+          phase/16182307750 16182307750 64cbaa1064dbcc59fefb9806a1a0e6ba1410bdc7dcf0d90e7beb067699ab1de4
+          phase/16202060115 16202060115 2ca300170d36d80f9b8b8b85a0628b23ca4575a383e1d3b91ecaabaf888eae38
+          phase/16201760735 16201760735 4a9d7e6ba4ec73970fd411f89a615ee6f54dd82fd67c837dab4f23d3a652150b
+          phase/16200142723 16200142723 eeff19258773faa3bc20189bc821c17321f9b4d214b6f47662db396d1a8ec568
+          phase/16198549766 16198549766 1482f739262106f1b3e574ab4e622306911a96a74687115fa681cbebd29057de
+          PHYSICS
+      - name: Pair the two closed C2 directions with the original Gauss, gauge and phase rows
+        run: |
+          python "$SCI" "$RUNNER_TEMP/data" "$RUNNER_TEMP/c2synthesis.so" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-c2-meridian-rows-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
