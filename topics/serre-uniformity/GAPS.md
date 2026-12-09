@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-own-prime-ray-intersection**（已证明）：[完整证明](results/R2119-own-prime-ray-intersection.md)。任原异常p>37及最高Cartan深h，B⊂Q(E_tors)为p′度阿贝尔底，允许own p及真pole集S歧时，最大abelian pro-p ray的原挠点交精确为B·Q∞^(p)·各q∈S cyclotomic p部分，且仅当K⊂B时另乘原doubledη的唯一H_k，k=min(2h−1,min_{q不在S}(s_q−1))。全别系数last-escape先排，真实最高h的offdiagonal commutators在2h打满sl₂，使所有anti字符被p^{2h−1}杀；own p惯性restriction由前篇无p-ray交保证单射，signed local单位秩一与η达到全阶付唯一性。精确保留每个遗漏pole，不把最高h扩成更深normalizer。
+
+本条确定原doubled字符的最大性；G1/G5仍须实际矛盾。
+
 **R2119-true-pole-ray-intersection**（已证明；全挠点交与普通类结构）：[完整证明](results/R2119-true-pole-ray-intersection.md)。任实际异常p>37、原T=Q(E_tors)、其中任p′度阿贝尔B/Q及任真pole集S，所有指数的p-primary S-ray与T之交精确为B乘各q∈S的有理cyclotomic p部分；own p仍未歧。有限坐标last-escape保留全部entanglement，异ℓ的纯惯性与own p真实wild反toral方向排全部非trivial character。故原840层上此前一pole ordinary class商的四维损失改为ε∈{0,1}，并在每个更深有限L⊂T同时保留固定非trivial quotient，所有ideal norms相容；p位全裂条件只再损m。不把阿贝尔底的一维型当作G5指定二维型，不给G1排除。
 
 本条精确化原域交与必要类群结构；G1/G5剩余量词保持。
@@ -19,6 +23,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前本页逐字保存在[GAPS-archive-2026-12-08-through-original-level-census.md](GAPS-archive-2026-12-08-through-original-level-census.md)；全部原余支和旧档仍保留。以下只显示最近十二条已付消费者，完整证明索引见[results.md](results.md)。
 
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md](notes/2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md)；未付量词均保留。
 
 **R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)。任原异常p>37且p≡1 mod3，模5像只余满像或完整非分裂正规化子；不限制p mod5、原J分母或mod3像。若射影S4，除V4得以Q√5为二次子域的S3域；R15使所有潜好惯性无3，own p的J单位使好化指数仅1/2/4，潜乘法的模5幺幂在S4中平凡，5处S3惯性为C2。故相对三次扩张处处未歧，与h(Q√5)=1矛盾。新范围是原非整且非有理立方J的S4分支；两种余模5像及G1仍未排。
 

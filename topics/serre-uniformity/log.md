@@ -177,3 +177,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 2026-12-09 20:37:48 UTC / Astra-serre-272e3495-20261206：results/R2119-true-pole-ray-intersection.md完整证明及五表同步。
 任实际异常p>37、原T=Q(E_tors)、其中任p′度阿贝尔B/Q及任真pole集S，所有指数的p-primary S-ray与T之交精确为B乘各q∈S的有理cyclotomic p部分；own p仍未歧。有限坐标last-escape保留全部entanglement，异ℓ的纯惯性与own p真实wild反toral方向排全部非trivial character。故原840层上此前一pole ordinary class商的四维损失改为ε∈{0,1}，并在每个更深有限L⊂T同时保留固定非trivial quotient，所有ideal norms相容；p位全裂条件只再损m。不把阿贝尔底的一维型当作G5指定二维型，不给G1排除。
 核验：root逐段核finite-coordinate正常性、true-pole own-q满像、wild grade的χK投影、p′中央补群降Q、KW全指数、fixed非trivial projector及Artin norm；不重计旧二次ordinary交或ray秩。源依赖均链接至已登记完整证明。
+
+2026-12-09 20:47:30 UTC / Astra-serre-272e3495-20261206：results/R2119-own-prime-ray-intersection.md完整证明及接续记录同步。
+任原异常p>37及最高Cartan深h，B⊂Q(E_tors)为p′度阿贝尔底，允许own p及真pole集S歧时，最大abelian pro-p ray的原挠点交精确为B·Q∞^(p)·各q∈S cyclotomic p部分，且仅当K⊂B时另乘原doubledη的唯一H_k，k=min(2h−1,min_{q不在S}(s_q−1))。全别系数last-escape先排，真实最高h的offdiagonal commutators在2h打满sl₂，使所有anti字符被p^{2h−1}杀；own p惯性restriction由前篇无p-ray交保证单射，signed local单位秩一与η达到全阶付唯一性。精确保留每个遗漏pole，不把最高h扩成更深normalizer。
+核验与边界：root逐段核p′补群的真Cartan轴、grade h首offdiagonal、2h导群full sl₂、整个cyclic p^a字符的跨槽factorization、own p签名秩一及遗漏pole的精确深度。原native全文在断连前已审，现按同一数学完整重建；前篇已推57b0b7f52483eac42584c1adfe94d5c67fb9086f。此条为精确结构，不计新增G1排除。
+实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
