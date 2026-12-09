@@ -1,0 +1,72 @@
+name: Local retained source costs on the R628 meridian
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r628-retained-cell-squares.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cells:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TOPIC: topics/visible-flex-exact-nearby
+      SOURCE: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_retained_source_intersections.py
+      RECEIPT: topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-complete-angular-force-receipt.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read both current rules and syntax-check the new observer
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object "$TOPIC/README.md")" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SOURCE"
+      - name: Extract the original two lower bands, installed weights, joint model and sixteen intersection lists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']); out=tmp/'retained-cell-inputs';out.mkdir()
+          rows=json.loads(Path(os.environ['RECEIPT']).read_text())['rows']
+          parts=[(r[5],r[6],[f'weighted-{r[0]}.json',f'summary-{r[0]}.json']) for r in rows]
+          parts.extend([
+              (16158487197,'55db57eb8bb95ae1aab57b9a2227b737298f9ffae3a41b3fce7e58acb262ed03',['signed-q-integrals-low.npz']),
+              (16147549265,'0155e1e6ed0a7b57bccf686f7cc64cee2cf348d192191ff1a4a4b681d9c9028f',['signed-q-integrals-middle.npz']),
+              (16198068494,'2949ec86fc791502fb1495fa5ff79986f5f39c8de72c1be281b953c76fcdc99e',['installed-weights.npz']),
+              (16263123043,'c4a18aec9a0d918f71d6e7cd7b14c26a1ada1b8bef56f2cadc1c4c1a77331d62',['all-physical-model-errors.npz'])])
+          for art,expected,members in parts:
+              packet=tmp/f'source-{art}.zip'
+              with packet.open('wb') as target:
+                  subprocess.run(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{art}/zip"],stdout=target,check=True)
+              with packet.open('rb') as source:
+                  if hashlib.file_digest(source,'sha256').hexdigest()!=expected:
+                      raise ValueError(('original archive identity',art))
+              with zipfile.ZipFile(packet) as z:
+                  for name in members:
+                      (entry,)=[entry for entry in z.namelist() if Path(entry).name==name]
+                      (out/name).write_bytes(z.read(entry))
+              packet.unlink()
+          PY
+      - name: Price the complements of the original contiguous P6 intervals
+        run: |
+          python -m pip install 'numpy<3' --quiet
+          python "$SOURCE" "$RUNNER_TEMP/retained-cell-inputs" "$RECEIPT" "$RUNNER_TEMP/retained-cell-squares"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: retained-physical-source-squares-${{ github.run_id }}
+          path: ${{ runner.temp }}/retained-cell-squares
+          if-no-files-found: error
+          retention-days: 7
