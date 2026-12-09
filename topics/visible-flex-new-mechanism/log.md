@@ -488,3 +488,9 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 07:53 UTC / cap_metric_completion：[严格中点 48254435580 及10个真物步](results/R940-the-direct-cartesian-torus-has-certified-endpoint-areas-a-tight-initial-diameter-and-both-signed-motions-after-the-actual-area-normalization.md)。实际必要焦/球比 $>1.10096994/1.09987864$ 排除原53结直插。另一142时新物仍入侵球，已保留实际解。新的正分母五截面体48255483510固定两个严格端点，重新定价全时几何。
 
 2026-12-09 07:55 UTC，Astra-new-mechanism 全局：48255008509 付旧椭圆靶两端真通量反例和新固定C。新增专用 joint-physical-elliptic-cap-at-frozen-endpoint-target 宿主以恢复真实50物，只对新比较目标作联合改形。
+
+## 2026-12-09 08:01 UTC：同一实际g的整径通量与空间维护续接
+
+新程序只取长锥48247543299真正返回配对，计算Q与Y两种腰/极通量，样本TV仅作数值诊断；未把旧53/50物的靶、脚、半径或证书迁来。稀疏LP只存源码，先确认实际g相容性再触发；原完整细物验收不变。
+
+11月旧排版实价48253712969/J148130133924/art16259489698（SHA0a31abe6…）于07:38:43真正pull至33b98241、核双README不变。题树实为198892051B；80份≥20KB旧JSON仅有49921B排版可省，低于该次500KB门，全部复原、未提交任何数值或排版变化。此范围不再重跑。现在仅处理07:10已计数519ff62f快照中原blob未改的12月9日JSON；后续改过/新文件及活跃长锥配置排除，数字/字符串原词法全保，净收益≥100KB才普通skip-ci推送，零科学重算。

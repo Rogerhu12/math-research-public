@@ -1,0 +1,23 @@
+{
+  "operation": "Preserve every unchanged December 9 JSON token already in the actual 07:10 counted snapshot, while removing only string-exterior layout whitespace",
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_reclaim_only_layout_from_unchanged_json_in_the_actual_0710_snapshot.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261209-preserve-all-earlier-nine-json-tokens-after-the-actual-0710-count.json",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "minimum_input_bytes": 2000,
+  "minimum_gain_bytes": 100000,
+  "maximum_topic_bytes": 200000000,
+  "scientific_runs_repeated": false,
+  "malformed_originals_preserved": true,
+  "ordinary_fast_forward_skip_ci_commits_only": true,
+  "exact_size_baseline_commit": "519ff62f14ac683d3edc2eb49822e5a2b1b0d2b2",
+  "exact_size_baseline_bytes": 198749388,
+  "exact_size_baseline_native_run": 48249677511,
+  "exact_size_baseline_native_job": 148116689141,
+  "original_lexical_transform_source_blob": "91348539fb7f078469dd3adf3f763bba451f1780",
+  "scope": "Reuse the already executed lexical-preserving maintenance, now limited to December 9 computation JSONs whose blob is unchanged from the exact 07:10 snapshot 519ff62f. All later or subsequently edited files are excluded. The active longer-cone parent and dual-pull keeper inputs are explicitly protected. No scientific program runs. All numeric tokens, strings, key and array order are preserved. Real partial pull/rebase and both README checks remain mandatory; skip-ci commits do not replay old workflows. The existing native authorization and credential identity are unchanged.",
+  "protected_paths": [
+    "topics/visible-flex-new-mechanism/computations/20261207-actual-dual-partial-pull-continuation-during-the-free-positive-cap-joint.json",
+    "topics/visible-flex-new-mechanism/computations/20261209-continue-only-the-returned-diameter-reward-world-with-longer-cone-solves.json"
+  ]
+}

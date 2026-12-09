@@ -1,5 +1,4 @@
-name: Measure only new pole and waist paths of the actual returned world
-run-name: Recover the empty dense-output query before measuring new physical paths
+name: Measure four new whole-radial Codazzi fluxes of the actual returned target
 on:
   push:
     paths:
@@ -9,12 +8,12 @@ permissions:
   contents: read
   actions: read
 jobs:
-  actual_new_pole_to_waist_paths:
+  actual_returned_target_radial_flux:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 180
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261209-measure-only-the-new-pole-to-waist-paths-of-the-actual-fifty-sixth-world.json
+      CFG: computations/20261209-measure-four-new-radial-fluxes-of-the-actual-longer-cone-return.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -29,12 +28,12 @@ jobs:
           sparse-checkout: |
             /README.md
             /topics/visible-flex-new-mechanism/README.md
-            /topics/visible-flex-new-mechanism/scripts/r940_measure_only_the_new_pole_to_waist_paths_of_the_returned_complete_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_four_new_gauss_codazzi_fluxes_of_the_actual_returned_radial_target.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_complete_comparison_coordinate_layers_that_fix_the_genuine_cauchy_core.py
             /topics/visible-flex-new-mechanism/scripts/r940_recover_actual_rejected_trial_feet_without_repeating_a_physical_proposal.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_seventeenth_physical_cap_with_the_complete_comparison_chart_and_all_rejected_trial_witnesses.py
             /topics/visible-flex-new-mechanism/scripts/r940_form_actual_joint_world_comparison_metric_and_diameter_reward_cones.py
-            /topics/visible-flex-new-mechanism/computations/20261209-measure-only-the-new-pole-to-waist-paths-of-the-actual-fifty-sixth-world.json
+            /topics/visible-flex-new-mechanism/computations/20261209-measure-four-new-radial-fluxes-of-the-actual-longer-cone-return.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -141,7 +140,10 @@ jobs:
           pair=json.loads((root/parent['pair_member']).read_bytes())
           assert pair==summary['actual_pair'] and summary['full_historical_bank_preserved']
           assert summary['total_world_steps']>=parent['minimum_total_world_steps']
-          assert summary['actual_accepted_joint_steps']>0 and summary['actual_new_world_steps']>0
+          assert summary['actual_accepted_joint_steps']>=0 and summary['actual_new_world_steps']>=0
+          if summary['actual_accepted_joint_steps']==0:
+              assert parent['zero_accepted_parent_steps_are_reported_as_zero']
+              assert summary['actual_new_world_steps']==0 and summary['total_world_steps']==56
           assert summary['all_saved_historical_rejected_trial_feet_mandatory']
           assert summary['total_complete_comparison_layers']>79
           def sha256(path):
@@ -149,9 +151,9 @@ jobs:
           world_sha=sha256(root/parent['world_member'])
           comparison_sha=sha256(root/parent['comparison_member'])
           assert world_sha==pair['world_sha256']
-          assert world_sha!=parent['expected_immediate_parent_world_sha256']
+          if summary['actual_new_world_steps']>0:assert world_sha!=parent['expected_immediate_parent_world_sha256']
           assert comparison_sha==pair['comparison_sha256']
-          assert pair['actual_joint_state_sha256']!=parent['forbidden_unchanged_joint_state_sha256']
+          if summary['actual_accepted_joint_steps']>0:assert pair['actual_joint_state_sha256']!=parent['forbidden_unchanged_joint_state_sha256']
           import numpy as np
           with np.load(root/parent['world_member'],allow_pickle=False) as physical:
               assert str(physical['immediate_parent_world_sha256'])==parent['expected_immediate_parent_world_sha256']
@@ -183,7 +185,7 @@ jobs:
           (out/'input-provenance.json').write_text(json.dumps(receipts,indent=2)+'\n')
           print('ACTUAL_TRUE_JOINT_COVERED_WORLD_INPUT_RESTORED',json.dumps(dict(inputs=receipts)),flush=True)
           PY
-      - name: Measure only five true comparison inverse points and four new physical paths
+      - name: Measure only four new radial flux profiles of the actual returned shared tensor
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
@@ -199,14 +201,14 @@ jobs:
               current_dependency_blobs={alias:subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(project/path)],capture_output=True,check=True).stdout.decode().strip() for alias,path in cfg.get('dependency_source_paths',{}).items()},
               status='completed' if p.returncode==0 else 'failed',outer_wall_ns_including_import=time.perf_counter_ns()-began)
           Path('actual-true-joint-covered-world/receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
-          print('ACTUAL_SAME_PAIR_POLE_PATH_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          print('ACTUAL_RETURNED_TARGET_NEW_RADIAL_FLUX_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
           raise SystemExit(p.returncode)
           PY
       - name: Preserve the actual coupled world comparison bundle and every independent witness
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: actual-new-pole-waist-paths-${{ github.run_id }}-${{ github.run_attempt }}
+          name: actual-returned-target-radial-flux-${{ github.run_id }}-${{ github.run_attempt }}
           path: actual-true-joint-covered-world/
           if-no-files-found: warn
           retention-days: 30

@@ -17,19 +17,15 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 ## A root：真实配对场与连续 GC 核验
 
-[此前完整H](notes/2026-12-09-handoff-before-the-actual-whole-hard-region-diameter.md)沿链保留全部源/配置/工件与失败，不重付。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
+[最新完整归档](notes/2026-12-09-handoff-before-the-new-whole-radial-flux-check.md)沿链保留全部旧源/工件/失败。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[56物/89层实际](notes/2026-12-09-the-actual-fifty-sixth-world-and-eighty-nine-comparison-layers.md)48238514602/J148079496947/art16255579714，配对f51620e5+1342f1b8/state9e72ee82；D9.41372873355/r.94137287335，五真步。1174224独立Gram.1145482633/焦1.003900799仍失败，35910永久足；末锥MaxTime33迭代、8α全拒。[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)48244768426仅找父工件名失败、0科学，现按实际名/回执修复，只接56/89；1200s/锥、四步/3900s入口，新797×1583+.583，旧全部足/门保留。
+[56物/89层](notes/2026-12-09-the-actual-fifty-sixth-world-and-eighty-nine-comparison-layers.md)48238514602/J148079496947/art16255579714；f51620e5+1342f1b8/state9e72ee82，D9.41372873355/r.94137287335。1174224独立Gram.1145482633/焦1.003900799，35910永久足，仍未过。[长锥](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)恢复48247543299/J148109649412真在运行，1200s/锥、四步/3900s入口；0科学父名错误48244768426已修。
 
-[新极腰路径](notes/2026-12-09-the-actual-comparison-pole-and-four-new-physical-waist-paths.md)48250025307/J148117835817/art16258448150，五逆点与四新路径实算；最长弦5.342742<最短试路5.657444，简单门无数值正下界，非严格距离证。旧空dense-output失败修复，非空值不变。长锥恢复48247543299仍真运行。07:10:13原生题树198749388B/17333文件，仍<200MB。
+[粗方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)48251202412/J148121743733等唯一长锥末态；16胞精确回原细阵、焦余.01、全部旧足/门保留。[新四通量检查及LP草案](notes/2026-12-09-four-new-whole-radial-flux-checks-before-selecting-the-next-physical-target.md)也只取长锥实返g；样本TV不冒严格上界，LP暂不触发，先确认靶的整体相容性。
 
-[粗尺度新方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)只接长锥48247543299真正返回末态，16胞cardinal二倍细分回原细阵、原全部足/门保留；粗仿射完整六喷先核，预测焦余加强至.01。父若零步如实继承其新增足，不重做旧方向；实际原生48251202412已启动等唯一父。
+[80胞全芯六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/art16253134754，位置3e8d96dc对同真GC，5210112矩形已全证，C0<6.908e−11、一阶<3.548e−8、Gram转移<1.004e−7；不重付。真肩至.45且r/s<303。[整真硬区D<8.862209](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/art16256319297也已实证；不含外帽。
 
-[全芯连续六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/J148072879488/art16253134754，源6b601b20；位置3e8d96dc对同真GC，80胞318层5210112矩形全过，C0<6.908e−11、一阶<3.548e−8、xx<1.757e−4/xz<1.224e−5/zz<2.788e−6，Gram转移<1.004e−7。首/末/全部内部证书与DFT/ΓTaylor全复用，入口零二喷，自然m=IIxz；真肩续延至.45且r/s<303，旧整肩焦b2924aef不重证。
-
-[整理想硬区直径](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/J148101667558/art16256319297，源7b4d8fd4，整柱和两真肩至z9/20严格D<8.862209<8.9。半径用16384胞旧ΓTaylor新计，M303位移预算5963949/400000000；未借当前舍入外帽或闭体。旧宿主三trigger空、恢复器缺父effective文件的0科学失败均已记，改取真父原配置blob后首次实算成功。
-
-外帽/闭族全g1ppm、全时管、同相双宏、冻结机器精化和真mesh仍欠；新椭圆母由B统一实现，避免把上述Γ和工件的证书迁给它。
+[极腰新路径](notes/2026-12-09-the-actual-comparison-pole-and-four-new-physical-waist-paths.md)48250025307/art16258448150：最长弦5.342742<最短试路5.657444，简单门无数值正下界，不是严格距离证。外帽共同g1ppm、固定靶机器精化、全时管/同相双宏与真mesh仍欠；B的新椭圆厚物独立推进。
 
 ## B global：完整变弯曲腰与全闭指标
 
