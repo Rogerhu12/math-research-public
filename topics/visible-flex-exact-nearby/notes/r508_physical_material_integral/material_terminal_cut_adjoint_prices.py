@@ -106,6 +106,16 @@ def tube(hull,nodes,i,south):
 
 
 def residual_slots(graph,i):
+    if not all((graph/f'graph-{k}-{i}.npz').is_file() for k in (-1,1)):
+        if i in (0,4118):
+            raise ValueError('the true cut requires both computed exterior graphs')
+        # Free H1 point trace for every Fourier coefficient, all physical
+        # points in [0,T] with T>11.9. Its diagonal trace norm is bounded
+        # by coth(T*omega)/omega, including both natural boundaries.
+        freq=np.sqrt(1+NTHETA**2)
+        slots=YH*np.sqrt(np.max((NTHETA[None,:]**(2*np.arange(3)[:,None]))/
+                                (freq*np.tanh(11.9*freq)),axis=1))*UP
+        return slots,np.stack((slots,slots))
     q=price_local(graph,int(i))
     r=np.array(q['meanTrace'])[:,0,:]
     marg=np.array(q['shift'])[:,None]
