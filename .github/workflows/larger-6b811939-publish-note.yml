@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: da7a7e357e737e77c83118f54bf946df9a7fda1f
+      LARGER_EDIT_BLOB: 476461bcab312ece5200209ab3fa9bc4d90f0337
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
