@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-two_local_digits_ordinary-d340268de928.md](notes/2026-12-08-GAPS-before-two_local_digits_ordinary-d340268de928.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-GAPS-before-six_marked_cm_divisor_gap-8bb291964689.md](notes/2026-12-08-GAPS-before-six_marked_cm_divisor_gap-8bb291964689.md)；未付量词均保留。
 
 **R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md)。四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。
@@ -19,10 +21,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks.md)。同一任J的两个真Q-CM标：B_M:y²=x³−1728Δ与B_I:y²=x³−(1728Δ/c4)x，皆R=(c4,c6)，分支指数(3,2,6)/(4,2,4)。若R_B=p^tG，任一endpoint中e不整除深度、B坏位或p惰且q≠χ_CM(q)modp的全接触质量≤H/p^{2t}+C。一个保留真pole给H≥p^{2t}(Nlog(2p^a−1)−C)；有missing-orbit小高度时，奇pole使两标都p-primitive，K=M且2/3 bits不等已自动给此pole。p1(4)另无预定pole地证H≥½p^{2t}log(2p−1)−Cp^{2t−1}，精确½p²log2排包括K=M,p5(12)缺半轨在内的所有missing CM orbit，故Gaussian标本原；p1(12)两标同时本原。两标本原后同一F_b=Q(ζ12)(B_M[p^b],B_I[p^b])上联合translation(Z/p^b)^4、全部true poles分裂；满足v_p(J−1728)>2b或v_pJ>4b时真ordinary class quotient并p全split。own units不偷加局地p除；一般primitive和moving class商仍非矛盾。
 
 此前完整页面保存在[2026-12-08-GAPS-before-two_cubic_trace_fourier-af612f72a181.md](notes/2026-12-08-GAPS-before-two_cubic_trace_fourier-af612f72a181.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md](notes/2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md)；未付量词均保留。
-
-**R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative**（已证明）：[完整证明](results/R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative.md)。四固定CM参考A_d，任非CM原E真E[p]≅A_d[p]、p惰时，若s=v_p(J−j_d)≥2则H+1≫_d(s−1)p²logp。关键[p]两formal series线性项同为pz，故s=2也能唯一匹配全部p挠；局地惯性满Cartan使该配对比原全局f落CM Cartan，从而一条G_k固定graph在全部p位支付，免旧O(p)共轭列表。真B_r=Z^p由此迫r≫p√((s−1)logp)；任r≤Cp窗口皆s≤1。同指标r=p,p≡5(mod6)于是v_pB_{p+1}=1，全部椭圆Wieferich/标量c=1支及R1387增长候选被有效排除，旧半截对数条件无条件成立；c∈F_p\{0,1}、h(z)=0、L≠0余支和任大r仍开放。
 
 ## 2. 仍须证明的原命题
 
@@ -63,6 +61,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 3. 路线判断与登记边界
+
+**R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant**（已证明）：[完整证明](results/R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant.md)。结构结果，未新增 G1 排除：原 own-unit 残值 u≠0,1728 的每个 CM 标记至多一个 p² 特殊位，精确 R_L∈p^bB_L(Q_p)⇔J≡j*_L(u) mod p^(b+1)，其余至少 p−2 个位使两原点全局 p-primitive，含 ordinary anomalous 分支的 étale CM 补空间。p≡11 mod12 时，两原好超奇异形式群的 [−p] 同属统一 Lubin–Tate 系，唯一 derivative-one 比较下降 Z_p；由较小局地指数的实际除点域为基，另一实际点给普通不分歧 full2、pD 全分裂。另从两个只依 p 的显式 rational CM 锚点选一个与两原模非同构，得到普通 Cl(T_b)/⟨pD⟩↠(Z/p^b)^4。此普通化也适用任给 CM 点，非原像专属矛盾；不把移动类群可非零或残值比例当排除。
 
 **2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构恒等式，不计G1/G2新增排除：同一cubic cuspidal表示的两真实C角色1/δ，T₀(a)=p+Σ_z a_C(z)ζ_p^{az}，T₁(a)=p+Σ_z a_E(z)ζ_p^{az}。明确两椭圆族E_z:w²=D(X−1)²(X−4)+z²及C_z:v²=(z²−4D)Y³+9DY²−6DY+D，奇异z0均split nodal trace1。平面三次显式双有理、四个删除点、平方变量点数恒等式同时付N_z=p−1−a_C与W_z=−2−a_E。两j映射次数4/8，非泛型同源；原q≡±1modp处同频同prime ideal两值不同时零仍未证，不能从semisimple/正定性或单行norm冒推。无新增原p扫描。
 

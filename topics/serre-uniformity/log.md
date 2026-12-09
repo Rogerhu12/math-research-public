@@ -144,3 +144,8 @@
 四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。
 核验与边界：根逐节核对原方向喷射母稿、整模型与全局图权重、fine6 中央化下降、U∘η=V³、两 ordinate 反演及固定有理群生成元；height 另独审 §§2–4。完整消费者只在 r≤Dp（特别 r=p）范围，明确保留 ℓ/2ℓ 大素数阶。
 实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+2026-12-09 13:56:42 UTC / Astra-serre-272e3495-20261206：results/R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant.md完整证明及接续记录同步。
+结构结果，未新增 G1 排除：原 own-unit 残值 u≠0,1728 的每个 CM 标记至多一个 p² 特殊位，精确 R_L∈p^bB_L(Q_p)⇔J≡j*_L(u) mod p^(b+1)，其余至少 p−2 个位使两原点全局 p-primitive，含 ordinary anomalous 分支的 étale CM 补空间。p≡11 mod12 时，两原好超奇异形式群的 [−p] 同属统一 Lubin–Tate 系，唯一 derivative-one 比较下降 Z_p；由较小局地指数的实际除点域为基，另一实际点给普通不分歧 full2、pD 全分裂。另从两个只依 p 的显式 rational CM 锚点选一个与两原模非同构，得到普通 Cl(T_b)/⟨pD⟩↠(Z/p^b)^4。此普通化也适用任给 CM 点，非原像专属矛盾；不把移动类群可非零或残值比例当排除。
+核验与边界：根及 auxiliary 全文复核；根亲读 Lubin–Tate (1965) Lemma1、Th1、p383 的有限扩张兼容，并核对 Pollack–Rubin (2004) §1 的 supersingular uniformizer −p。精确异构、ordinary étale 退化、实际全局非同构与塔内交均逐项检查；只登记结构接口。
+实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
