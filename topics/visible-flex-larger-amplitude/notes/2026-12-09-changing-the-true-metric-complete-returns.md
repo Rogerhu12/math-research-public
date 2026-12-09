@@ -80,3 +80,88 @@ The243-control true ball-Mobius field completed all seven steps,seven accepted a
 The V8 runtime was replaced around11:30UTC. Root's original profile and cut budgets live in native Actions and continue;no native tail is inferred from a reconstructed V8 word. The original20-degree/110-step meridian search tail,two longitude-correction tails and two spatial velocity-projection tails were not obtained and remain UNRETURNED. A subsequent regeneration is a distinct request and physical word. The old V8-only spatial coefficients likewise cannot be claimed retrievable merely from their hash. The independently certified R1482 native word57fdb5fe926d48194da6ca03c86d1459b415cee978c1024471bad4499891751c remains in artifact16274595875. New words must pay their own bounds.
 
 No conclusion here supplies a continuous closed C2 common-g movie,all-time reach,or same-input1e-11 refinement. Continue with actual new cap/meridian inputs and literal full geometric audits.
+
+
+## 7. Final returns of all three native changed-input continuations
+
+This supersedes only the pending status in section2. All three original complete requests below ended naturally, including every failed fraction. Each weight.1/1/10 retains its full four fractions.25/.5/.75/1,16 Newton iterations at each original homotopy stage,K48,1024 rays/sub6 Cartesian returns and the independent2048 rays/sub9 return on the last successful fraction. No early stop or smaller replacement request is counted as a completed original. Gap means the actual waist x0-y0; it is not divided by a whole-body diameter. All fine results below are shoulder/interior computations, with unmatched six-jet joins; none gives a smooth closed common-g movie.
+
+The13-control experiment keeps the true moving cut and convective angular derivative described above. The14-control experiment adds actual cap scale sigma=exp(.15*z13), with the true target cut rb/sigma and all convective derivatives. It uses all14 full256-ray/sub3 response columns; the old13 response matches d03ce4111dc47212e88ee303744e7a3e4eede8205a6c797bc2ba23f3501a2084. The independent ports.85/1/1.1/1.2 use all256 six-jet labels,64 nonaxial central differences at h=1e-4 and Simpson512 per quadrant, with original2e-10 jet/2e-12 Gram/2e-7 difference gates. All three original300-iteration bounded design budgets and all actual fractions are retained.
+
+The330-node experiment makes a genuinely new conic open collar at r=.50: old298 nodes plus32, end1.7107915166735854, whole baseline0c90597a057352903d241cb7af29331dd0d46e2650e29b8662db1544921ac34b. Baseline gap.2997712007897091,Gram1.1584e-9 and maximum six-jet mismatch2.6152e-7 are already imperfect joins. Its four true central-difference columns use h=2^-11 and256 rays/sub3; moment singular values are1.842915e-5,2.05494e-15,5.98297e-18. The bounded designs naturally accept zero optimizer steps. The subsequent actual fractions are nevertheless all executed in full.
+
+### Cut — original run48290997520
+
+Complete immutable sourcef01d44e78ef07afdda12c4758d1cff032e9183f7. Each row gives all four original fractions in order; `FAIL` is a returned original nonconvergence, not a missing tail.
+
+|weight|actual gap at .25/.5/.75/1|endpoint-II maximum at .25/.5/.75/1|
+|---|---|---|
+|.1|0.29982253717047436,0.299891409351035,0.2999779106367063,0.30008213591729327|0.0000014660145946088221,0.000005861453943455108,0.000013201174738651511,0.00002350032487350752|
+|1|0.30059741197425427,0.30229566926084495,0.30489728835033514,0.3084391369632459|0.00007156234012430963,0.0002889550976669583,0.0006571247723581777,0.001182042063854325|
+|10|0.3017286689323442,0.306387107792537,0.31378959616233826,FAIL|0.00022645749615933606,0.0009034244810594855,0.0020353408685778243,FAIL|
+
+Weight.1, independent fraction1: Gram8.950902065132227e-10,compatibility4.5249323113625336e-10,sampled maximum curvature3.0387975051694562,support0.4571579090569683,radius1.489502854309782. Six translated Cartesian position/first/second-jet discrepancies in source order: [0.000002618403012485858,0.000019836039087062486,0.000004813958354701437,0.000005776340249035721,0.00003108187832052328,0.00000977184913940189]. Whole actual field SHA256 19f9c2be277186617035a921dd9d983fd12dd968010a1243331fddafdcf8775e.
+
+Weight1, independent fraction1: Gram9.039003328409179e-10,compatibility4.5703616374349257e-10,sampled maximum curvature3.0920530089599487,support0.4440336715500346,radius1.486343666109017. Six translated Cartesian position/first/second-jet discrepancies in source order: [0.00013074537708326425,0.0009963630340205942,0.00024071482608911075,0.00033001264567942217,0.001568506513154368,0.0004868948548428413]. Whole actual field SHA256 58c748cb5bd9d7f184e10f48674ae28c9c971a76a5d5d1fbe51d116fe9afaf6c.
+
+Weight10, independent fraction0.75: Gram9.248921521261465e-10,compatibility4.676321618694138e-10,sampled maximum curvature3.1871195636653935,support0.43377474515481507,radius1.4804658881186492. Six translated Cartesian position/first/second-jet discrepancies in source order: [0.00022160195681249017,0.0017015170093802455,0.00040948868689702603,0.0006259830750602629,0.0027080618612831927,0.0008202490834915097]. Whole actual field SHA256 3284a49fbae81f2bae9b28e0b4729101f51df0dc473ff904d4731526840fd23c.
+Original fraction1 returned `Error: The original local stages did not converge.`.
+
+Complete Actions artifacts (ID,zip bytes,SHA256), including the design response:
+
+- 16280116888, 6169664B, 44e3d8fd034db024e8b59b3caaea23d7fdb884d12414fbb93d6b364dd645ca78; bf5e-profile-10-48290997520.
+- 16279181875, 7611687B, 942f61fdfce233919594d681df0ea97d74a5b4a5a4473bbca625e426e0cd3b11; bf5e-profile-1-48290997520.
+- 16278966302, 7623832B, 215ebd46e92da234dba45430424831159916fcc3a086ae0ef46695f983b976e4; bf5e-profile-0.1-48290997520.
+- 16278065370, 604701B, 43f25f3343deef12dd12c924ed53ea237ca769b313bdf0cf957841f69438e725; bf5e-profile-direction-48290997520.
+
+### CapScale14 — original run48293224746
+
+Complete immutable sourceda1052328100f57e6d34b219dbe4211397b403a2. Each row gives all four original fractions in order; `FAIL` is a returned original nonconvergence, not a missing tail.
+
+|weight|actual gap at .25/.5/.75/1|endpoint-II maximum at .25/.5/.75/1|
+|---|---|---|
+|.1|0.2998301858620097,0.29991310787990877,0.3000201196619592,0.3001513775872986|0.000001998811926515187,0.000008001527970018067,0.000018032817824825513,0.00003211800768745596|
+|1|0.3023825579645073,0.30817305580609,FAIL,0.3295333145299105|0.00026613139126462244,0.0010613269547010418,FAIL,0.004268690796513784|
+|10|0.30395874752850727,FAIL,FAIL,FAIL|0.0003103778280892939,FAIL,FAIL,FAIL|
+
+Weight.1, independent fraction1: Gram8.94228043429572e-10,compatibility4.5214699179299485e-10,sampled maximum curvature3.0377959978578293,support0.4570525932151891,radius1.4895283509768276. Six translated Cartesian position/first/second-jet discrepancies in source order: [0.0000035776046343578616,0.000027072637595694084,0.00000658060471680023,0.0000079106720514548,0.00004251550188496078,0.000013334056972486134]. Whole actual field SHA256 cf89b62c66cde3c84071832ca13f7e822a610ccecef290540d32a7f061ca4299.
+
+Weight1, independent fraction1: Gram9.611142922751347e-10,compatibility4.860524381969304e-10,sampled maximum curvature3.3105024197109385,support0.41281340627251606,radius1.4768592430663388. Six translated Cartesian position/first/second-jet discrepancies in source order: [0.00046287753875900317,0.0036223458226296505,0.0008510796411252556,0.0015531761020405386,0.005664379798458912,0.001727144992059233]. Whole actual field SHA256 315165bb421e760e042be9d9344b3bb560b786fc1c6702bca227d628f10840d7.
+Original fraction0.75 returned `Error: Incomplete original interior homotopy.`.
+
+Weight10, independent fraction0.25: Gram9.27406792667371e-10,compatibility4.688905571222695e-10,sampled maximum curvature3.0883279305406957,support0.4503111143166079,radius1.4862126723608415. Six translated Cartesian position/first/second-jet discrepancies in source order: [0.00003525578055678665,0.00028527725833818197,0.00006338250675889987,0.00008368694767069787,0.0004425130535435935,0.0001423329693933634]. Whole actual field SHA256 2c8d3bd302bcc0878027325dcd323847af90cc2b08031b96f3e6f93cb6a4b1cd.
+Original fraction0.5 returned `Error: Incomplete original interior homotopy.`.
+Original fraction0.75 returned `Error: Incomplete original interior homotopy.`.
+Original fraction1 returned `Error: Incomplete original interior homotopy.`.
+
+Complete Actions artifacts (ID,zip bytes,SHA256), including the design response:
+
+- 16286497811, 3281961B, eafab0f01c6a445fcc61c7e887d3a674bd09cb072c6abd8170bcfc4ebe13de67; bf5e-profile-10-48293224746.
+- 16284643254, 6176995B, f41769b84149d6ed2ac682c33c5b9d06a20fed009394eea3f8ee9e9f92e854cd; bf5e-profile-1-48293224746.
+- 16279732686, 648684B, 9093634c966fbd7151207a63e8f591ce6e6c29214a2027bdca0a7fc8aa9b0e81; bf5e-profile-direction-48293224746.
+- 16277483638, 7618890B, de1fda1f21617f69c6915f2fd7c594b6e9d9383d525de5628f0a9c59630630ec; bf5e-profile-0.1-48293224746.
+
+### NewCollar — original run48300003042
+
+Complete immutable sourcef9b438c241b660daad376967a950c6871106c2356. Each row gives all four original fractions in order; `FAIL` is a returned original nonconvergence, not a missing tail.
+
+|weight|actual gap at .25/.5/.75/1|endpoint-II maximum at .25/.5/.75/1|
+|---|---|---|
+|.1|0.2997712008653929,0.29977120094111553,0.2997712010168444,0.2997712010925484|1.856101979839351e-10,1.8559715145524337e-10,1.8558409677652607e-10,2.299683178261236e-10|
+|1|0.2997712082763109,0.29977121576094756,0.299771223245594,0.2997712307299555|6.037670059982729e-9,1.2067844857091559e-8,1.80757385857171e-8,2.4061352832589235e-8|
+|10|0.29977194838108434,0.2997726941812724,0.29977343794233835,0.29977417942669515|4.950889083692612e-7,7.68626081091542e-7,8.217107386732352e-7,8.35199891948725e-7|
+
+Weight.1, independent fraction1: Gram1.157942029555421e-9,compatibility5.823984070852431e-10,sampled maximum curvature3.0364761774793783,support0.45808807712923816,radius1.4898624482649192. Six translated Cartesian position/first/second-jet discrepancies in source order: [1.507652742512602e-11,2.156443553384652e-10,2.920751594521378e-10,3.4216253276119484e-10,1.2814166185741397e-9,2.6140757434197457e-7]. Whole actual field SHA256 358d0a2ad68b5b2dddaa5e924f6b339181684d82607f2f7d327eb418ef9c68f4.
+
+Weight1, independent fraction1: Gram1.158149113669965e-9,compatibility5.827371796982439e-10,sampled maximum curvature3.0364763152776546,support0.4580880462247081,radius1.4898624494578971. Six translated Cartesian position/first/second-jet discrepancies in source order: [1.5535348039533232e-9,2.121081685375519e-8,2.8183029648038117e-9,1.2276574769367462e-8,4.9744623773040664e-8,2.6168103101340703e-7]. Whole actual field SHA256 c09670bb62478f32b5781ba74ed9e4a4d34f1fff6f6f679ff904da268d73b296.
+
+Weight10, independent fraction1: Gram1.160614662459635e-9,compatibility5.843493359838668e-10,sampled maximum curvature3.036490025192786,support0.458084971460909,radius1.489862568138398. Six translated Cartesian position/first/second-jet discrepancies in source order: [7.719030446746017e-8,8.163919752346187e-7,1.549683301665923e-7,8.03784547181131e-7,0.0000025442204738985844,4.3506904347648506e-7]. Whole actual field SHA256 740a1ec196677eefa81d1b6be6f192b08a82e3099c10f148ad55343136c860d8.
+
+Complete Actions artifacts (ID,zip bytes,SHA256), including the design response:
+
+- 16284540911, 8213184B, 399b7deb2bbac538464b45c2dd7b6e7ed8d44a1b4dc6266efff50d04adabdd75; bf5e-profile-10-48300003042.
+- 16283801349, 8211213B, 9b51af06955aa6a7284788dd4d1950754131c2402f71512a50ea6624f6cef092; bf5e-profile-1-48300003042.
+- 16283435980, 2454343B, df64b8b8e452d5611d4b203bf1640d48054a1ed326c5383f11c03cfcfffb164c; bf5e-profile-direction-48300003042.
+- 16283306863, 8206978B, 92b5f5e39eb68037ea902ec43e91872f9607a4e78370fed9ac5039159098583d; bf5e-profile-0.1-48300003042.
+
+These terminal returns do not exclude arbitrary changed shoulders or caps. The ruled-band exact obstruction R1490 has its own explicit hypotheses; it is not enlarged by these finite failed searches. The new global analytic sphere and closed Cartesian families continue independently.

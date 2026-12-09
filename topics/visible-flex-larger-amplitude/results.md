@@ -76,3 +76,8 @@
 - [R1490](results/R1490-actual-bf5e-ruling-response-with-independent-rim-poses.md): SAME actualBF5E nonradialrulings detecteverycompactradialmetricvariation,evenwithindependentrimposes/clocks;strictwordwitnesses and128-bitall-angleweak-responsebound. Newcapshapes/fullBVP remainopen.
 
 - **R1492** [Three exact finite endpoint pairs](results/R1492-three-finite-endpoint-pairs-with-continuous-diameter-and-material-bounds.md): continuous initial diameters<1.54/1.544 and full-E(3) material>.2D0; all-time common metric and tube remain open.
+
+
+## R1493 — exact fixed-metric four-jet on a thick analytic sphere
+
+[Proof and complete corrected certificates](results/R1493-fourth-order-fixed-metric-bending-on-a-thick-analytic-sphere.md): the true 2/5 shooting root and unique H in (3.824,3.826) pay both cubic Fredholm rows; all fourth orders are strictly nonresonant. Global Cartesian analytic fields, ONE fixedg, remainder O(e^5), initial reach>=.805,D0<7.85. Full corrected 52/16,64/28 native budgets and exact integer quadrature moments checked. No macroscopic flex or fifth-order assertion.

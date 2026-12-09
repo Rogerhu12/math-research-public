@@ -39,3 +39,20 @@ Ret69 historicalreader thenrestores86886B/Gitaf7e461066ad938d4ba168e6ea9bd8f0cc0
 ## R1492: additional complete identity prefixes
 
 Encoder91e8ec02ded3ed0f55d7920d212f54671b685dfc sharesonlywhole-fileidentities: Ret53 62prefixes,69143->61507B;Ret27 60prefixes/56identities,50584->46723B. All scientific/config/command/result tails remainliteral. Ret53 additional layer firstrecovers69143B/SHA2568dcff194ebd1085931dbca369e17df774edd1701ffdaf7049678fdde7a912add,thenexisting73529/80168B layers. Ret27 exact50584B/SHA256ecae21c1d11adc6aa583aecf35c771aadd6daf29ade7977ab3def954d3b7a864 includesitsliteralexponentleadingzeros. Rootstrictwholebyte/SHA256/Gitchecksallpassed;nativeordinaryreaderchecksallpreviouslayersagain. No scientific value or original budget removed.
+
+
+## Seven reviewed Run10 whole-source-role identity tables
+
+Only 118 distinct complete [filename,SHA256] identities from 712 literal role entries across seven whole files share one ordinary-reader table. Every role label remains a literal object key; every scientific parameter, result, source text, budget, command, boolean and numeric lexeme remains unchanged. The additional three files use only identity pairs already reviewed in the first four; exact set inclusion was checked, not inferred from similar names. This is administrative whole-file identity sharing, not encoding scientific arrays. The new reader adds a guarded named table, two-field array validation and explicit object-group locations. All prior tables and locks remain intact.
+
+Each row gives original UTF8 bytes,SHA256,Git blob and new bytes. The ordinary command node scripts/restore_inline_review_identity_columns.mjs FILE reconstructs the entire original and checks all three identities before returning it:
+
+- computations/run10-radial-J1845-complete-parameter-and-source-provenance.json: 45124B, cbd2e79f1a9acf79b30555239a2374ada58523255335c336e69c31e2796e4530, 7935ff2c35c7595a4665c29f5b04df1c2f284b8a -> 33991B.
+- computations/run10-detached-closure-values-complete-parameter-and-source-provenance.json: 29493B, 38d290b088a61759e1d87c8b8a2a2064008f98d564841cb80bc96917716034a2, a3275d01445c17023792d46471b77a7fd318d751 -> 20817B.
+- computations/same-run10-immutable-point-complete-parent-complete-parameter-provenance.json: 31575B, db98bb62d52142c3351f6091c8422698875fca0b996df1bb46dcf6f5f2ae4c81, d7f260855452b1a77484d92c715e7eb7ce095884 -> 20094B.
+- computations/same-run10-immutable-point-independent-complete-parameter-provenance.json: 30719B, a8cbef1ef1385bd28cbf91c285fdfae061a8fe597c8f1a41263237c0d9705d3d, cf576e380178dc0a81a5f53b5cfad0f443adf03e -> 19234B.
+- computations/run10-reference-seed-fee-source-lock.json: 23341B, 314e36fb797fada8467525708f0930389cf112ba40be39db84c912e8a3629bbb, 50071e1b4ab1e2aba0417359cd2c87f53d2cb3c7 -> 14631B.
+- computations/run10-radial-J1845-complete-source-delivery.json: 73552B, 074ed9f9b813a2c67562200c4da39bfa290be5ec830386149e61a77bfddebd74, 4d173660168e8dad7cfcbf1495e43f0806d7a7a3 -> 52639B.
+- computations/run10-complete-immutable-point-source-family-delivery.json: 32949B, 1d934717145c38fc73fdaff76ba91a1c9180e25625109812c17683cca2d0dfdf, ed7f53ec92a20d0f0ba14691f86593b033b18c0a -> 22501B.
+
+Root executed the actual complete updated reader in V8 with UTF8/base64/hash-compatible adapters and compared all seven entire original byte strings, including native Git SHA1 framing. The publication independently runs the ordinary Node reader and every prior nine-file/historical-layer gate. The shared metadata table has 118 rows; the new reader is 83775B. Net saving before this explanatory ledger is 70704B. No mathematical evidence was deleted, inferred or replaced.
