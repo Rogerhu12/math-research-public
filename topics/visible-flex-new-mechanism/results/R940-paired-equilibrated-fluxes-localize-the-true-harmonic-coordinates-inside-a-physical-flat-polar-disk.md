@@ -1,0 +1,16 @@
+# Recording a polar harmonic point through two equilibrated fluxes
+
+Let $D$ be the unit material disk and $A=\sqrt{\det G}\,G^{-1}$ the actual positive Dirichlet tensor density. In polar coordinates all integrals here use $dr\,d\theta$ and the tensor density in these coordinates. In $r<a$, assume that the physical metric is the Euclidean polar metric, allowing a rigid pose of that flat patch. For the harmonic component $U$ with given rim trace define a bounded goal functional on $H^1(D)$ by
+$$L_p(v)=\int_0^{2\pi} v(a,\theta)\frac{1-|p/a|^2}{2\pi|e^{i\theta}-p/a|^2}\,d\theta,\qquad |p|<a.$$
+Then $L_p(U)=U(p)$ by the flat Poisson formula. Write $a_A(f,g)=\int\nabla f\cdot A\nabla g$, and $J(\alpha,\beta)=(\beta,-\alpha)$. An admissible primal flux is $D_u=J\nabla\psi$. An admissible goal flux is $D_z=D_0+J\nabla\chi$, where $D_0=0$ inside $r=a$, and outside it has radial component minus the displayed Poisson weight and angular component zero. Consequently $\int D_u\cdot\nabla w=0$ and $\int D_z\cdot\nabla w=L_p(w)$ for every zero-rim test $w$, including across the interface. The stream potentials are single-valued and conforming across the polar circle. No pointwise PDE for them is required.
+
+Take a primal trial $u$ with the true rim values and a zero-rim adjoint trial $z$. Define
+$$P=A^{1/2}\nabla u-A^{-1/2}D_u,\qquad Z=A^{1/2}\nabla z-A^{-1/2}D_z.$$
+With the usual real $L^2$ inner product in this representation the rigorous interval is
+$$\left|U(p)-\left[L_p(u)-a_A(u,z)+\frac12\langle P,Z\rangle\right]\right|
+ \le\frac12\|P\|\|Z\|.$$
+In particular the two residual norms enter multiplicatively, and all quantities to the right of $U(p)$ can be evaluated from the trial functions, the physical first jet and the two explicit flux divergences.
+
+To prove this let $z_*$ solve $a_A(z_*,w)=L_p(w)$ at zero rim. Put $e=A^{1/2}\nabla(U-u)$ and $d=A^{1/2}\nabla(z_*-z)$. Let $s=A^{-1/2}(D_u-A\nabla U)$ and $t=A^{-1/2}(D_z-A\nabla z_*)$. Both flux discrepancies annihilate all zero-trace gradients, so $e,d$ are orthogonal to both $s,t$. We have $P=-e-s$, $Z=-d-t$ and $U(p)=L_p(u)-a_A(u,z)+\langle e,d\rangle$. The claimed centered error is $(\langle e,d\rangle-\langle s,t\rangle)/2$. Cauchy–Schwarz on the orthogonal direct sum gives the bound.
+
+For the physical single-lid implementation the Dirichlet trial is the already saved independent solution with exact affine rim trace. Each piecewise linear correction on the inner circle has an explicit harmonic extension. Its Fourier coefficients are the nodal Fourier sums multiplied by the cardinal hat factor $\operatorname{sinc}^2(k/m)$. Inner energies use the exact Dirichlet-to-Neumann quadratic form and the cross term $\int u\,d\psi$ on the polar circle. The Neumann stream and adjoint solves use trial data from the actual world. Validating the bounds for a specific field requires directed enclosure of **all** residual and center integrals; convergence between two ordinary quadratures by itself leaves the claimed interval unverified. Combined with the [uniform registration displacement bound](R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md) this formula connects measurements on the true polar region to arbitrary boundary-preserving registrations against the specified conformal target.

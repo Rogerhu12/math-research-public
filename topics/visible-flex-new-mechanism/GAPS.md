@@ -8,7 +8,7 @@
 
 [整盘最大剪切等于真边界最大剪切](results/R940-the-two-first-harmonic-flux-functions-give-the-exact-worst-conformal-shear-everywhere-in-a-complete-physical-disk.md)：第一圆谐的两条完整通量与绝对面积密度足以严上包全三Gram；保形领上的两份全盘能量误差经显式级数直接控制两通量的连续上确界。
 
-[148双帽实物及四项导数核对](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：独验同相双签.30257/.36821D、固定g谱误1.19005、焦1.28642，旧首曲带已排精确半转。87个新物理列可在出生圈任意近处改形。156单帽独验谱误.96690、焦1.10167；椭圆50物另有全管双宏。 [圆盘配准位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)逐点限制所有1ppm候选；完整同g、合格全管与冻结精化仍欠。
+[148双帽与163单帽实物及分导数核对](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：单帽新7步；独验双签.30562/.41357D、焦1.06354、球穿.003148、固定g谱误.97763。双帽独验双签.30257/.36821D、固定g谱误1.19005、焦1.28642。椭圆50物另有全管双宏。[真配准位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)限制所有1ppm候选；两核真实共同g及冻结精化仍欠。
 
 [静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)：真内蕴钟上若Cartesian位置只有统一有限角阶，则整闭作用必延为空间刚转。字面固定材料领的独立补偿盘可冻结其余部分单独套此门；各盘速度可以无关。有限物理角加非线性谐逆不自动落此类。
 
@@ -166,135 +166,6 @@ B93修正端图的新闭环面已分别覆盖两个端点的完整真实材域�
 
 另一张跑道闭球电影在原宽 $.50$ 的周期平带两侧各保 $.50$ 宽的真实共同负曲率肩，$K(v)=-(.055v)^2$。这整个宽 $1.50$ 的有边实体已证全时精确同 $g$、reach 至少 $.978$。九相两网的细格 Gram 偏差 $<3.911\cdot10^{-11}$。接入完整高帽与空间返回后，整球有 $D_0<9.101$、全时 reach $\ge.925$、$\delta_{\rm mat}>3.045$、$\delta_E>.00008$，两弱材料线的真初内距 $>8.55$ 而全时裸弦 $<8.35$。$1{,}248$ 个真实硬标的 $778{,}128$ 对闭面路径定价未检出未来裸弦超出已知初路。自然材注册下整返回区和软帽的实际度量峰分别为 $.00322951$ 与 $4.891\cdot10^7$，补全同一度量仍是实质任务。[双肩的完整证明及全部六迹](results/R940-the-wide-racetrack-strip-continues-through-two-half-unit-common-saddle-shoulders-with-an-entire-normal-tube.md) · [整个闭球、严格几何与全部材料路径](results/R940-an-entire-thick-racetrack-sphere-carries-both-half-unit-isometric-saddles-and-the-macroscopic-closed-strip.md)
 
-## 2026-12-08 完整静球与全时运动
+[极盘谐坐标的成对原始/对偶通量证](results/R940-paired-equilibrated-fluxes-localize-the-true-harmonic-coordinates-inside-a-physical-flat-polar-disk.md)把真实极点值的不确定性化为两份能量误差的乘积；对具体物仍需有向积分。
 
-单正流实物已补入真非平径规极盘。全部ρ≤.046连过渡已严证|κ|<.402968、内偏支撑>.37536；890287足双焦det余1.93e−5。两完整Q2价.12523009/.12518489。剩余软环须实现同一径规并付全体连续管。[真实整物与有向证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md) · [全闭球谱高度](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md)
-
-原18冻肩物已由有向弦/径严排。19物的五个全闭价均降。放宽同一物的真极区到.00060后，两条真实裁截线拟合的35841/98817维全域价为.12762185/.12763329；.030高度步虽降两价，真径窗空。带全足焦/径、七高度系数的原生续程只恢复已存双PDE。裸原极帽全角双焦已证|κ|<.90，世界变形后的全管及冻结同g仍开。 [有向18/19对照](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md) · [拟合双价与工件](results/R940-both-genuine-polar-clipping-edges-are-fitted-to-the-two-closed-sphere-Green-fields-and-the-first-height-correction-is-too-curved.md)
-
-八步真环面与旧五步物也已经能分别定量。八步物整时满足确定目标张量夹$0.35g\prec G_t\prec1.65g$，初末全真面积区间[14.78513879,14.78513964]/[14.81242127,14.81242187]不相交，故任重注册仍需至少921.753 ppm；该证保留其已证全时管与双宏，不足以达题。[八步受证物](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md) · [任意注册的面积下界与全连续固定张量夹界](results/R940-one-fixed-positive-material-metric-has-a-uniform-error-on-the-complete-thick-torus-and-two-actual-areas-force-a-registration-independent-lower-bound.md)。 把同一物逐相以真实全面积归一后获得新几何族，比例≥.999029583906，原管补证到.266738使新全管仍>.26647915，δmat>.30839615D₀且δE>.06978903；该物等面积，任意重注册的完整共形能量仍需另证。[面积归一实际原件](https://github.com/Rogerhu12/math-research-public/actions/runs/48064042881)。
-
-五步闭环面已在同一族上证得所有时刻 reach≥.2658、初径≤2.658、材料幅>.313656D₀、去标幅>.06754。该指定影像族的端面无法承载题设精度的共同度量。方向 (95,96) 的两端调和能量比>1.00528748254587，连续同位重注册仍需误差>2636.77033437 ppm。最短整数格能量另给任意两端映射类下>2636.584 ppm。原指定同材图的更大误差>.46121210仅属该图；更改真实空间形状要重新付这些量。 [全时法管与两宏](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md) · [两端真实调和能量](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)
-
-另一个实际改变XYZ后的八步五次样条闭环面已在完整 88×82×68 时材结点并集上严证同一 D₀≤2.66478、全时 reach≥.266478，两法向符号的材料幅>.30862622D₀/.44992944D₀，去标距离>.07016445（绝对单位）。该受证物原注册单点真误差>.376383。前一五步物的任重标调和能量下界不能迁移到这八步物。 [新全时全材料体及其完整归档](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)
-
-在第19物真实极区把宽度从.00012扩大到.00060，16095材点的焦峰1.076566→.907218，两全闭价微降。随后按在同一原材料盘解出的两条裁截线铺整个曲域，实测共同度量的连续误差仍开。 [八物及唯一新任务](results/R940-opening-the-genuine-polar-clipping-width-reduces-the-focal-peak-on-the-nineteenth-physical-sphere.md)
-
-第18冻结物的极盘五个真实位置已严格排除原d，并将必要d窗收至[9.285656508598,9.286520124050]。新窗宽.000863615452，全reach下界仍缺。[有向回执](results/R940-an-interval-enclosure-of-the-actual-outer-pole-chords-tests-the-diameter-selected-before-curved-mesh-refinement.md)。
-
-在第18闭球上，五个真实材料位置和一对反足已严格给出 D₀≥9.285656508598、reach≤.928874652834。[区间回执](results/R940-five-directed-free-side-positions-and-one-antipodal-pair-give-a-narrow-necessary-radius-window-for-the-eighteenth-carrier.md)。历史上同期另一个独立的五次样条Bour环面已严格具备全时reach≥.2658、D₀≤2.658、δmat>.313656D₀及δE>.06754，最后8,534,489个近对区间全部封闭。该同一对象的指定材料注册仍需误差>.46121210；任意重新注册及新八步物形另计。[同一环面的完整证明](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)。
-
-第18物真实两坐标嵌套后的数值、独立外顶焦足及新直径窗，见[完整受验证的计算](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md)。连续误差可由[局部各向异性控制](results/R940-the-sharp-cellwise-transfer-of-a-Green-and-conjugate-flux-residual-only-requires-the-metric-anisotropy.md)。任何有限活跃点的法向/切向喷能否修复，取决于[整个活跃接触系统](results/R940-a-finite-set-of-regular-active-reach-contacts-can-be-preserved-while-decreasing-integral-shape-prices.md)，当前采样仍未给出这一全域前提。
-
-新的全局构造可只固定原平柱和真实圆座。在其上下以Cartesian物理盘 $F_\pm(p)$ 接正宽开领，软区的物形及材坐标都可变。存在保原钟的内在圆作用等价于能选择盘参数使 $G_{xx}=G_{yy}=\Lambda_\pm(|p|^2)$、$G_{xy}=0$。这个规范覆盖具上述平柱延拓的真解。每个新形仍须独立证明秩、全管和直径。四个完整C²实物47963022321均保硬平领且极点满秩；64格全场D点9.41017，胶囊支持+.08026，最大曲率1.19525与异号球−.006660未过。根正用其48局部列做真实几何phase-I。独立的显式圆角、平帽与负曲率鼓条球已严格证D<8.856、reach≥.89，原硬座完全保持；当前固定盘径规对数峰9.56156。其整半球单Green与全曲level正价从已实现的初面出发。即使在几何有余的完整自由层上排除正缺陷局部极小，降量仍可能趋零、极小列也可能触及曲率或全管约束，尚无冻结度量后的收敛列。 [独立严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) 。 [完整充要式与试函数空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [物形增量的真实全材定价](notes/2026-12-08-two-whole-material-area-rules-detect-the-first-global-pressure-step-in-a-shared-smooth-plane-registration.md) · [整球一致注册误差](results/R940-a-certified-plane-residual-above-exponent-two-controls-everywhere-the-smooth-sphere-registration-and-all-of-its-area-moments.md)
-
-20步裸球加真实移动凹片的五相在两张实际独立细网上均得完整正球图；一次同实物改动使两离散方差各降 $.00001477$、$.00001255$，全部有限几何过。静球应将双极Möbius变换作用在整个已定向的球三角形内。十组互不交的八镜物理支撑分别按真实管余定幅，同一20步父的细静态面积目标 $.58885620\to .58858257$。对26步新物独立求解后，细目标 $.59314281$、实试 $.59300071$；同一方向的前向切Poisson与反传物理功差 $5.14\times10^{-14}$。其135426/270594点粗细功差约19%，上列数是离散实物定价。两个26步原始材点载荷见工件16119520675，根可在自己的有限焦锥内逐试重价。同一540930点物理网的三级势空间已实返，目标2.021792/.793323/.605319，至满PL解的能差平方1.949554/.431670/0。第27步的实际两网压力较26步各降约3.2%。独立于上述PL注册，从两个紧支欧氏盘恢复26校正后只解实际增量，在原1081856材面的两种面积积分下分别下降.02229071/.02289572。连续源及真实面积积分仍须有向定证。
-
-静态几何的全域目标是所有非轴面积矩为零；沿有界管、直径的序列使它趋零可抽出一个固定旋转度量。恰当规范和进一步正则紧性仍须付。带符号真Gauss图给每个非恒对数密度谐系数，热核给整个未算角谱的明确余量。具几何余的自由极域可造真球片，其面积矩一阶矩阵等于正Gram乘真实非零曲率；有限个局部校正不保证全阶可达。面片在双弱座、凸腰与连续裸管下允许 $d=9.62$；新的全场尚须连续裸管与精确同度量的同一个实现。[五动两个真网和首次实物下降](results/R940-two-finer-whole-sphere-registrations-admit-one-real-five-phase-physical-descent-and-a-verified-static-two-pole-shape-load.md) · [十七整图双曲率交叉价](results/R940-the-stored-static-and-moving-sphere-maps-have-independent-signed-Gauss-and-true-shape-operator-log-metric-prices.md) · [20步父真静球下降](results/R940-the-two-pole-Mobius-map-inside-positive-spherical-faces-and-ten-independent-physical-orbit-budgets-give-a-real-static-area-descent.md) · [26步父的重新求图与准确物理载荷](results/R940-the-twenty-six-step-physical-sphere-has-two-actual-polar-area-loads-with-an-exact-raw-material-scatter-and-an-independent-forward-Poisson-audit.md) · [真曲率矩和可认证的全角对数尾](results/R940-the-physical-Gauss-map-prices-every-nonconstant-log-metric-mode-and-a-finite-heat-weighted-spectrum-controls-the-uniform-relative-error.md) · [真实球片和有限矩一阶改形](results/R940-a-small-real-umbilic-patch-can-be-built-inside-a-thick-free-carrier-and-gives-an-explicit-first-order-control-of-finitely-many-global-area-moments.md)
-
-在同一正定指数流下，所有横截闭球都能用一个物理高度和一张材料配准图完整表示。配准与目标度量固定时，高度由单调谱根逐点唯一确定；零误差仍须全域一阶等式、正则性与连续管。独立的 .9482 有理环面在其原材图中，两端分别放开任意环境仿射后仍由 3072 个有向切足给共同误差下界 .095499926。该下界随实际物形和注册而变。[闭球谱根与 ppm 窗](results/R940-a-complete-transverse-sphere-is-one-exponential-flow-height-and-a-fixed-registered-metric-determines-that-height-pointwise.md) · [两状态仿射切空间](results/R940-principal-angles-between-two-affine-tangent-metric-response-spaces-bound-the-error-for-every-pair-of-world-affinities-and-every-common-metric.md)
-
-另一条等面积闭环面实物现对一个显式固定正定 $g$ 已给同一完整时间和材料域的 $.52g\prec G_t\prec1.48g$，42900个最后细胞全通过；距1ppm仍甚远。此前原材图和原五步物的数值门各属原对象。[同一完整材图的固定张量](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)
-
-### 此前全局判据与工件
-
-整腰仍凸且两反映R300弱座不动时，面片管增至 $\min(r_{\rm bare},.965)$，邻4时的中心惯量与双标允许 $d=9.62$。16步物的独立3个全球Riesz步降16.625%；两PL半盘的连续Sobolev调和能各落在 [3.1441616202401,3.1445064953213]，未移成光滑物能界。
-
-新整S²路用正则硬边点、其有向切线和硬内极规范每相U，比较全部球谐面积矩；正确保硬注册自动满足该规范。自由像有同一开球从边界几何推出。在全部几何容许双侧变分的真实局部极小上，六欧氏正余弦波的合压迫所有相位密度相同，由真边缘1-jet延拓即可固定硬材料。有限基与高阶预算活跃的极小列尚缺此性质。20步父的五张动panel完环球首次求图并付12实变，45314点/相的方差 .706866、自由负压−.104764；真实物理有限守卫过，但球图各有2–3个反面，0步接受。新Hu整图盘首幅可按 $2\max\sqrt{a^2+\phi^2}/D$ 排序；有限幅与全管未达。
-
-[五幅真球的第一批全域Poisson价格](results/R940-five-whole-moving-panel-spheres-reveal-negative-global-pressure-and-a-small-fold-in-the-first-two-discrete-uniformizers.md) · [六个世界波的有限步公式](results/R940-six-world-coordinate-waves-give-a-finite-physical-descent-test-for-the-whole-spherical-area-functional.md) · [全S²归一和应力](results/R940-one-normalized-hard-boundary-tangent-gives-a-common-free-spherical-patch-for-the-full-time-area-variance.md) · [三步Riesz及PL双通量](results/R940-three-global-geometric-Riesz-steps-and-a-nested-primal-dual-flux-enclosure-on-the-complete-physical-half-spheres.md) · [全panel半径.965](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [Hu真幅首导](results/R940-the-leading-full-rigid-motion-quotient-on-a-new-Hu-graph-disk-is-an-explicit-radial-profile-functional.md) · [全物球谐矩误界](results/R940-the-true-whole-sphere-area-moments-admit-a-flux-and-volume-certificate-even-at-the-simple-material-pole.md)
-
-静态中心对称实物可用两实际极点和中心反演规范，完整条件只剩所有真面积非轴球谐矩为零。保管与有界直径给规范密度统一 $W^{2,p}$ 界，故整缺陷趋零能实际冻结一个 $g_*$ 并使全域 Gram 趋零。对应的 $C^2$ 正则升级仍需平均曲率等额外紧性。有限个非轴矩在有真实管余的穿孔极环可以由单一真物形局部改到任意邻值；统一可达半径与整列构造尚欠。原生47946313641已返回，详见上文。 [两实际极的全域条件](results/R940-the-flat-waist-clock-is-a-cotangent-in-the-whole-sphere-simple-pole-chart-and-paired-world-twists-preserve-the-physical-volume-witness.md) · [全域度量的物理紧性与有界角尾](results/R940-bounded-thickness-controls-the-entire-angular-density-tail-and-zero-whole-area-defect-converges-to-one-fixed-axisymmetric-metric.md) · [真实有限物理矩的可控区间](results/R940-every-finite-set-of-nonaxis-area-moments-is-locally-controllable-on-a-free-polar-annulus-of-a-genuinely-thick-static-sphere.md) · [当前整球形导运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47946313641)
-
-## 闭环面上的一个标量度量条件
-
-现有一族完整光滑、同共形类、同总面积的闭环面，初径为 $3$，全时法半径 $>.362$，两标在全体刚体下的材料幅 $>.9984$。两端包围的体积不同，故去标签的像也发生了变化。把两条周期均规范成 $2\pi$，在同一等温坐标里，仍须使各时材料面积密度成为同一函数。允许初末的实际环面分别改形时，还须匹配两项共形模数；唯一剩余的坐标自由是一个全域材平移。此前强加上下镜面且四标在末态分到两条镜面纬圈的分支已由调和周期严格排除精确等距。新两标的同镜面端态仍需承担另一闭面约束：即使只有一个材料标跨到另一嵌套镜圈也迫整两纬交换，而平面法管和凸包周长严格禁止它；该结论不约束真正破镜的两个端形。三网实算的新共形基准末密度比范围 $[.113480,8.84741]$，五个自由形独立九时求解的全度量峰仍为 $3.69400$，且采样法球相穿。 [厚闭环面两镜圈定理](results/R940-a-thick-closed-torus-cannot-interchange-its-two-nested-plane-sections-even-if-only-the-endpoints-have-a-mirror.md)[完整面积保持基准](results/R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md) · [共形族的实际公式、几何预算与规范周期](results/R940-the-full-torus-harmonic-registration-and-a-conformal-closed-movie-with-two-material-marks-leave-one-scalar-density-to-match.md)
-
-另一个完整环面有宽 $.5$、绕一整个长子午圈的平材料条。每相从完整环面到这条带有长不增回缩，故带上任意两标的全闭面内距完全一致。九个完整实物有 $D_0<9.769$、全时法管 $>.98408$，两材标真实位移下界 $3.045$，体积严格改变。整闭初形与所有高阶迹都确定。弯曲的中心线四角仍有真实相位相关的横向系数 $[1+\kappa(u)y_t(s+tP/4)]^2$，两网的整度量峰约 $7.949$。[真实完整几何和回缩](results/R940-a-thick-closed-racetrack-torus-preserves-the-whole-distance-metric-on-a-wide-periodic-material-strip-through-a-macroscopic-chord-change.md) · [全时网格和六迹](https://github.com/Rogerhu12/math-research-public/actions/runs/47803937245)
-
-对一般两张闭环面，若归一期矩阵特征值在 $[.5,2]$，则 $1$ ppm 的任材料换标与一个规范平移的全域平坐标误差小于 $.000073$，并能独立约束实际面积密度的低阶傅里叶系数。上一组自由空间中心线的两标初短路 $2.00344$ 已低于其终弦 $2.83150$，且两组有限格所有规范平移均遇到某个两端路径违例。[近等距的全材规范](results/R940-every-nearly-isometric-marking-of-two-closed-tori-is-uniformly-close-to-one-canonical-period-translation.md) · [整组真实路径核](https://github.com/Rogerhu12/math-research-public/actions/runs/47802445260)
-
-## 当前的完整初面与真实运动检验
-
-非实参数的扭转盘有一个确定的相对 $C^4$ 闭初面，保留真实上盘开集 $P\le3.999$，全初径 $<8.110931$、reach $\ge.814$。若保持这张初面的度量，给上盘指定 $F_t(P,u)=F_0(P,u+t)$，整初面二形向量的最大变化率下极限必须 $>15.16883$，原上盘的解析首速只需 $<4.474$。该必要量在没有全族时间导数的情况下仍成立。它给出补帽必须承担的弯曲变化量，留下真正构造或排除快速弯曲的任务。[明确的光滑初面](results/R940-a-fixed-relative-box-spline-regularization-defines-the-complete-smooth-nonreal-initial-metric-with-explicit-geometric-error.md) · [有向材料足、全域整数功和时间连续情形](results/R940-measured-edge-work-on-a-smooth-closed-reference-gives-a-continuum-lower-bound-for-the-spatial-second-derivative-of-an-isometric-velocity.md)
-
-另一种设计把整盘释放，只固定八条真实标记轨道，同时让闭初形决定共同度量。解析熵参考的局部世界坐标基在 5008 个真实位置上能精确消去八标位置。原整时测试 47774994308 在相位 $.05$ 的独立度量误差为 $.1486$、曲率峰 $2.19$；到 $\pi/4$ 为 $2.7875$ 和 $2124$。当前分支改由已有厚几何出发，初形与等距首速联动后仍须检验完整非线性时间段。该八标问题与上一个严保上盘的参考有不同约束。
-
-Enneper 的两个较宽侧翼已有严格连续硬源。$q=1.075$ 的相对光滑完整初体有法管 $>.4299$、$D_0<4.28508$；$q=1.10$ 的独立物体有法管 $>.4449$、$D_0<4.426511$。对第一物的完整连续硬盘，现已证明任何一对硬标的真初内距至少为所有相位 $0\le t\le .60$ 的对应裸弦；终端全刚体材料幅 $>1.305029916$。随后，一个真实自由材标的两条内路上球与一条应用法管的下弦球已在原固定光滑初度量上排除指定整硬盘的 $.59$ 至 $.61$ 运动；仅锁八标的熵参考和改变初度量的分支应另行检验。第二物的 541 标与实际缩短路径有限检验在 $.65$ 未发现违例，在 $.70$ 有违例。[连续硬盘长度证书](https://github.com/Rogerhu12/math-research-public/actions/runs/47792693965)另一个与之区分的 $q=1.075$、熵宽 $.0001$ 的完整解析初面有严格法管 $>.435189$、$D_0<4.28717$。八个真实初足的注册误差 $<2\cdot10^{-9}$，预设终标的全刚体材料幅 $>1.3047019$。放开初形取七次实步后 $.05$ 时的整面度量误差仍为 $.2471$；在原证明的解析初面上逐时改速，五次实步到 $.016301875$，5008 站度量误差 $.0873743$。没有获得同一闭面度量的达标运动。[连续硬初体](https://github.com/Rogerhu12/math-research-public/actions/runs/47778729500) · [宽熵初面、八个真足和两种完整延拓](results/R940-eight-true-material-stations-on-the-broadened-analytic-Enneper-reference-retain-the-full-motion-budget-at-entropy-width-one-ten-thousandth.md) · [非实盘的整初形一二阶消元](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)
-
-## 已知完整族与缩放检验
-
-若一个闭环面的整个提升都是 $X(u,v)=a(u)+b(v)$，则不能嵌入。任一格周期给 $a',b'$ 各自坐标方向的周期；投影周期稠密时相应导数常量，而紧像只容零导数。两个投影周期都离散时存在只含坐标平移的矩形有限覆盖，$a,b$ 在其上分别闭合。有符号体积积分 $\frac13\int(a+b)\cdot(a'\times b')$ 的两项分别含 $\int b'=0$ 或 $\int a'=0$，故体积为零，与闭嵌入矛盾。此结论仍容许局部平移片经不同坐标的曲面接合。
-
-对任何真正同一度量的闭连通 $C^2$ 弯曲族，若一个固定仿射变换后仍有全族共用的另一度量，且原材料运动扣除刚体后非零，该仿射变换必须是相似变换。因此各向异性的整体缩放不能将既有精确族放大到本题比例；有限 1ppm 物仍须单独定量。对 R1373/74/76 的实际共转闭环面，任线性缩放均有整时材料幅小于新初径的 $.05075$：相同材料的原位移 $<.027913$，初内球半径 $.275$。其完整固定度量等距群有限。[全闭仿射定理与有限环面量价](results/R940-a-fixed-affine-rescaling-preserves-a-genuine-closed-isometric-motion-only-when-it-is-a-similarity.md)
-
-08:53 UTC 已重新核对四个邻题的最新交接。闭球 R9036 在同一输入的材料位移上界仍为 $.171259D$，法管可达 $.1022D$。larger-amplitude 的完整 R1377 有 $.2017D$、正去标差及足够厚度，Gram 误差约 $.003807$；R1373/74/76 的同物体通过 1ppm 及全管门但原幅小于 $.01015D$。新 R1381/83 是精确全宽负曲率环带，有全时材料幅、法管和两个局部刚转盘，还缺静态接收体的完整闭面和全管；其绝对标记下界 $.53295$。exact-nearby 新 R559/560 仍在全体非线性闭合前。 [闭球 R9036](../visible-flexible-closed-surface/HANDOFF.md) · [新静态闭口归约 R1383](../visible-flex-larger-amplitude/results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md) · [精确邻题现状](../visible-flex-exact-nearby/HANDOFF.md)
-
-## 正曲率出口的真实进展与决定性全闭障碍
-
-$C=.20,d=.17,P_b=2.05$ 的上盘、弯平下盖和第二正曲率 CMC 下盘都有实际材标和二阶迹；双正盘甚至通过半径 $.390$ 的全部硬片自球与跨球。其非径共同度量正曲率领和平尾是确切等距材料。**这张上盘本身的指定大幅运动已在两个法向选择下严格排除任意厚闭补，包括 $10^{-6}$ 相对度量误差。** 闭面必须容许两条从弱轴真口向外发出的初测地线，各取 $.21$ 后初外弦 $<.652259$；末态原两材标裸弦 $>2.66939$，扣两路后仍与初内距冲突。更换下盘、补自由帽或在原纬圈增加空间自由度均不能消除此特定输入的矛盾。 [任闭补的去向、厚度与弦长全证](results/R940-two-unprescribed-geodesics-rule-out-every-closed-completion-of-the-large-side-positive-exit-disk-in-either-normal-orientation.md) · [原双盘的独立全管与直径](results/R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md) · [精确非径共同度量与可展延伸](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)
-
-全闭共同度量给出两条三维法向通量与一条标量 Herglotz 恒等式。原 $P_b=2.05$ 的真实边界通量两相均 $>5.64642$；四个边点和极点同时排任何内外选择下的全正支撑中心。另有完整严格等距的负曲率平移方片，原尺度法半径 $.49$、两态无权二形差行列式积分 $>9.23$。已实际试的四个空间组件中，跨球均正的摆放初径却为 $3.99278$，未取得闭面。 [四足和真实全圈通量](results/R940-four-true-rim-feet-exclude-every-positive-support-center-for-the-eccentric-positive-outlet.md) · [闭面恒等式与显式有限方片](results/R940-a-whole-exact-translation-saddle-can-supply-the-opposite-sign-in-the-closed-common-metric-herglotz-identity.md)
-
-新母盘先检查裸上盘的自洽初径、全刚体标幅、两侧法球与不指定补面形状的双端测地飞行。256 组预设径向参数中，3204 个有正出口且进入相应初筛的截面/法向组合，16 行、9 个不同参数与朝向通过首个有限网。保留的四张实际整盘都有独立的 $97\times256$ 六迹和真实曲率；例如 $C=.26,d=.23,P_b\simeq1.71124$ 的飞行检验有 $.07468$ 的有限余量，工作半径 $.31030$，32 标 RMS $1.03376$。四个新物的原圈 2692608 个点对与两种半径，在全飞行长度估计中长弦区均无未决，短弦区仍有 34.5–37.9 万项单向充分估计未决；全部有限的真实飞行矛盾数为零。完整闭面仍需构造。对于 $C=.31,d=.27$ 的新整补帽，三相联合空间图与整初形/一二时间导的独立尝试均失败；最佳几何阶段只在训练网上接近曲率门，未获连续的共同度量。 [整帽真实时空场和独立核](notes/2026-12-07-three-complete-free-caps-on-the-new-positive-outlet-before-the-temporal-jet-solve.md) · [新真正自由飞行筛选与物理场](scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py)
-
-## 大幅圆盘的两次完整否证
-
-$q=23/20$ 的 Enneper 盘仍有九标严格位移 $>1.666443295447$ 和全盘半径 $.5$ 的异号球。静下极 $z=-2.50, a=.25$ 虽满足所有跨件法球和内球直径，两个固定材料点的短测地延伸已经严排该配对的一切厚共同度量闭补。进一步缩到 $z=-1.80,a=.12$ 的下极也被一个初末裸弦严排。盘本身及其它真正改姿的接收器分别检查。[整盘和三个硬窗](results/R940-the-scale-one-radius-twenty-three-twentieths-Enneper-disk-passes-full-phase-movement-two-focal-balls-and-two-flat-receiver-windows.md) · [原低极双端全半径否证](results/R940-two-short-initial-geodesics-rule-out-every-completion-of-the-large-enneper-and-original-lower-disk-at-the-required-diameter-scaled-radius.md)
-
-实二谐 $C=.25,d=.13,c_0=2,P=2.23$ 的整盘有严格正曲率出口，沿整圈 $II_{uu}/P^2>.07553$，并已保存全部物理二阶数据。其运动本身使同一对盘上材料点从 $<.616$ 分开到 $>2.84$。内球将所需半径压到 $>.32$，中心焦半径给上界 $4/9$，故这张盘的整相运动不能出现在合格的闭补中。静接收件的改姿无助于此单盘矛盾。新盘先按真实内球推所需半径，再对每一对半径和相对角检查全相位短弦与宏标，只有过门才造肩。[全正出口和二阶场](results/R940-a-large-two-harmonic-polar-disk-reaches-a-noncharacteristic-positive-curvature-rim-with-macroscopic-orbit-displacement.md) · [有向两标实证](https://github.com/Rogerhu12/math-research-public/commit/7a84045e)
-
-## 另一条已登记的固定对象
-
-取 $d=.18$ 的负曲率腰带、$v=.30$ 的实硬口、材料弧长移相 $\eta=.32\tau/.95$ 和 $y=1.34$ 以上的完整不对称正帽 $D$。初帽使用未经轴旋的 $B=3.72$ 柱和一侧斜平切口。原初径满足 $9.4634552<D_0<9.4634604$，完整几何闭族有 $.955$ 的法半径。负带上已经精确保持同一度量。自然回程的高斯曲率随相变，其原空间电影不能靠单纯重标统一。远期宏标和无标像条件对于任何合格的共同度量闭补已有实际证据和条件定理。
-
-## 尚待证明的命题
-
-1. 给出同一 $C^2$ 材料标记的连续闭嵌入 $F_\tau$，从指定初物出发，在相同硬带外构造两侧回程和正帽，使 $F_\tau^*e=g_0$。允许与已否证的自然回程不同的空间形状。等价的全闭标量方案需在同一 $g_0$ 上解 $f_\tau=|F_\tau|^2/2$ 的 Darboux 方程和真实边/周期条件，在极图与硬口保住全部二阶迹；已登记的正支撑条件可同时给嵌入与全法管。[整体标量等价](results/R940-one-squared-radial-distance-controls-the-whole-common-metric-development-and-the-global-normal-tube.md)
-2. 对整个正帽，任何从初态连续出发的精确 $C^2$ 等距族都满足 $N_{\rm out}\cdot F_{ij}\preceq0$，包括开平片。在真材料短测地线上，切向符号和两端法向变差还满足定量关系。下一次完整帽构造必须让所用单位法向来自同一光滑空间场，并和负腰、回程在同一空间姿态接合。[完整正帽定号及法向比较](results/R940-the-actual-asymmetric-positive-stadium-cap-stays-locally-convex-through-every-exact-fixed-metric-bending.md)
-3. 证明整个同一固定度量族（或数值实现）的全域最大相对误差至多 $10^{-6}$ 并随加密继续下降，给出全时 reach、$\delta_{\rm mat}\ge.3D_0$、同相 $\delta_E>0$ 和所需小型网格。当前全物几何、真共同负带和完整凸帽的单独实现尚未在同一族上达成。[负腰的有限等距轨道与同相无标变化](results/R940-a-complete-common-metric-extension-of-the-negative-curvature-stadium-belt-changes-unmarked-shape-at-all-but-finitely-many-macroscopic-phases.md)
-
-## 哪一步真正缩小
-
-连续固定度量的整个凸上帽已经有大幅标记变化。实际三组空间精化均可实现给定离散上帽度量，但相位 $.95$ 的四个真接收材料点须位于同一宽度 $<.486$ 的平板，最细原三个凸实物需移动至少 $.78$。全物硬口到正帽的 1024 条初测地脚已实算，四轴接收必须满足 $D_z>6.655675$、$D_x<4.563$。[真实材料足和方向](results/R940-a-hard-geodesic-controls-the-forward-receiver-direction-at-one-ppm-and-tightens-both-upper-stadium-cap-chords.md)
-
-新的联合场以同一离散上帽的 58 个实际空间点和单位方向同时满足两弦（6.77540、3.07979）、平板宽 $.368514$、全部正材料星符号和所有异号球。相对三角形 Gram 误 $4.44\cdot10^{-15}$。方向与实际入射面法的最大偏差为 $1.57508$ 弧度。不能从该场推出一张光滑可接帽。源把相邻多边形弦定为真材料弧长；保住所有这种弦而完全不移动这些顶点无法光滑实现。同一物体已在17个离散源之间连续校正，末源由真实测量的初物标点建立。该源的全部子面Gram误差 $6.67\cdot10^{-15}$；保留原方向时有向球超额 $+.03113$、相邻材料真局部支持超额 $+.58024$。全16条硬接收脚的共同姿态搜索仍有 $+.71703$ 的超额。进一步工作须同时改变空间场、可积分的rim框和整帽法向。[三个真实精化、修正后的全帽与所有价格](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md)
-
-一阶全局时间谐波只能给闭面刚体运动；这个严格排除不限制当前非谐波实物。已作的空间双盘、螺旋通道、固定平口和其他机制有不同适用范围，不能把某个旧物的否证挪用到新物。[时间一谐波排除](results/R940-a-single-temporal-fourier-mode-on-a-closed-isometrically-moving-surface-can-only-give-a-rigid-motion.md)
-
-
-## 新闭球与原上帽的整圈检验
-
-原强腰的完整上帽重新按原采样代码加回 $1.34e_y$，独立腰线与 16/32 个材标误差小于 $5\cdot10^{-14}$。两个初网的整圈四道真实测地脚价格均通过。在保持初始内蕴三角边长、只准四边形真正展平后换对角线的连续求解中，末态仍有 $+.98686/ +1.81476$ 的超额。因此现有这两条空间上帽路径还不能接回原负腰。另已证真闭体所有非凸部分以上的各个连通截部均凸，只有已核为同一分支的点才能据此共用支撑平面。[测量初物、换边与整圈接收](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md) · [闭体截部凸性](results/R940-every-component-above-the-whole-soft-stadium-return-is-convex-in-the-closed-solid.md)
-
-单位圆半球给出另一张完整正帽。在固定整半球度量和正宽圆领上，任有限个 $m\ge2$ 傅里叶边界高度都有光滑真实非线性族，完整边界的位置与外法线首导由同一高度的圆周 Hilbert 变换和 $|D_\theta|$ 决定。用于产生这些嵌入的辅助南半球度量随参数改变。把两个整圆帽接在混合曲率旋转环带两头，已找到严格的 $m=3$ 全闭非刚性首速，初面 reach 至少 $.60$、直径至多 $3.6$；原 $L=0.6108744883$ 的二阶零/六模两口匹配，但三网三阶共振余量收敛到 $10.592705$。仍要在**同一个选定度量**上得到有限幅闭族。该输入与体育场腰的实际初面、指标和宏标数据分开。[整圆帽边界控制及非平测地边](results/R940-a-thick-smooth-positive-disk-with-a-nonplanar-closed-geodesic-boundary-can-bend-at-one-fixed-metric.md) · [两整帽和混合曲率带的全闭匹配](results/R940-two-complete-round-hemispheres-have-a-transversely-matched-three-wave-infinitesimal-bending-through-a-regular-mixed-curvature-belt.md)
-
-一个不同初物已把两个不等完整正半球的二谐首变形经混合曲率肩与真平圆柱接通。初 $D_0<3.46124$、reach 至少 $.60$；中柱在连续 $0\le A\le.06$ 精确共用平度量，实际 $J>.55042$、$|\kappa|<2.64096$。两端完整帽还需满足同一个固定度量的非线性全二迹匹配。[28b6821c 的输入和定向证明](results/R940-two-unequal-round-caps-match-a-two-wave-field-on-both-edges-of-a-finite-exact-developable-cylinder.md)。旧短镜三谐帽在 $A=.0005$ 的独立细场相对谱误差 $5.6449\,10^{-8}$，短镜几何本身把其赤道高度幅限制于 $.047$ 以下。Hu 和 bf5e 的两块明文平领逐材都静止，简单更换偏心刚帽不能增大 bf5e 的材料幅度。[两端的刚姿与模组面积门](results/R940-the-two-fixed-planar-ports-of-the-phase-construction-carry-the-same-material-rigid-motion.md)
-
-两不等整帽在同一完整空间场实解了各自正负曲率预算，$A=.06$ 的独立北/南帽仍有 $.1183/.2016$ 的相对谱误。指定二波首切经四次加密给三阶回投 $-47.8770$。另一个真反对径三波中柱在 $0\le H\le.028$ 已有完整 $.385$ 法管；其完整正半球和混合肩给指定首切的三阶回投 $-7908.81$。这些是两个具体分支的数值相容性结果。[二波全帽](results/R940-two-unequal-round-caps-match-a-two-wave-field-on-both-edges-of-a-finite-exact-developable-cylinder.md) · [反对径三波整柱和完整帽](results/R940-an-antipodally-centered-nonplanar-cylinder-matches-a-complete-three-wave-linear-cap-and-keeps-a-full-positive-normal-radius.md)
-
-新滚动冠的真初卷积在每条正宽直翼接触处给十阶单侧离平。该真实初物的可微等距首速，其墙法向接触迹必沿弧解析。两非平行翼若都用有限角频，它们在同一连通球顶只能接受同一个空间刚速；高墙平材料仍可沿圆弓内弦作完整等距柱弯。另对整翼保持平刚姿、且新高度在曲侧单侧达到 $C^{12}$ 的实际有限嵌入，径向 Darboux 方程的强唯一延拓给接触锁定。一般空间 $C^2$ 族及只保低硬口的自由高墙仍须解。[真直翼与整个球顶](results/R940-the-exact-smoothed-crown-has-a-tenth-order-contact-on-each-straight-wing-and-two-distinct-axes-constrain-its-whole-spherical-roof-velocity.md) · [末端 $.817$ 的整圈材料门](results/R940-the-whole-crown-rim-still-forces-both-motion-margins-at-point-eight-one-seven-while-the-earlier-four-fifths-seed-enters-hard-normal-balls.md)
-
-此前所有数学命题、邻题检查、文献和旧对象的明确限制均保存在[完整前一版缺口清单](notes/GAPS-2026-12-06-2320-before-the-complete-cap-normal-and-rim-test.md)。完整已有结论可在[索引](results.md)定位。
-
-### 宽初体同时容纳真共同负肩和整块非平极盘（2026-12-08）
-
-[38caae1e](results/R940-the-same-wide-closed-macroscopic-carrier-contains-a-genuine-common-negative-shoulder-and-two-exact-radial-polar-plates.md) 给同一完整物形D₀<9.315242、全时reach>.9329764、真负肩 v≤.0149、.39整径规硬极盘；完全可变宽环须真实补g。对完整径规，每个离轴经线满足[有符号混合第二形的端条件](results/R940-the-mixed-second-form-on-a-whole-radial-cap-controls-the-off-axis-waist-to-pole-displacement.md)。插肩前另一已证厚初体8径层×24次凸支撑选择的完整两网实价为10.352864/10.073322（[79f3102f](results/R940-eight-physical-curvature-distributions-and-a-wide-polar-variation-lower-the-complete-hemisphere-Green-defect.md)），未得零。Hu原平口全补[9b8adeed](results/R940-two-quantitative-profile-and-port-screens-for-the-full-smooth-Hu-phase-mechanism.md) 有L/D≥.414159及其RMS(w)必要条件，不能由这两个筛排所有重新设计的初始profile。
-
-[同一真负肩接入的双网](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md) 已实价10.31233956/10.03321198。新的[强极完整初体](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)在半径.08保κ±.24的精确径规盘，在两极间保真负肩和活动片；C²初D<9.314、全时reach>.939。完整软环内有[可实际双侧外形变化的统一化开纬带](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)。全几何严格余量下，无穷维可行物形的实际局部极小具有径规；未证全局近极小序列保持该余量或具有精确C²极限。新实际球47996328209独立于根主线各父。
-
-[新极体实价](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md)：47996328209在取得配置前因installation API限流停止，47996705304完成。两网初价10.3138232/10.0346678，八层支撑与单片极过渡实变后10.2418425/10.0228045。两端原开领保真。完整软环的精确径规、冻结同一g后的求解与C²精化仍开放。独立的[双真端检验](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)保材边与真硬g；归一化通量在该项为零仍须价全体密度。
-
-[全环两真硬边](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md) 原47998864486成功，约.04的腰二阶模在两网一致，归一能.002296/.002274；强极小过渡法形一阶不同号，中环全镜两侧波却在两网均实际下降。连续通量夹、全软环内部密度、C²达成仍欠。[可实际构造的非等温曲率线开片](results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md)使任意有限独立非恒边迹在真实物形空间局部可控。无限多模式无统一逆界。
-
-[已登记的分支生成函数](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)：三波静物A=.04曾在网格上有Gram峰2.26268e−7；同L精化至4.67e−8。通过静态伪弧长改变L的第七步附近已有Dκ>10，原六分之一周材料钟的未标像恒定。近ppm的静形、不同L之间的伪弧长与真正同g的运动是三个量词。.03827与.05514为特定标的RMS下量，不能给所有材料计的上界。
-
-[真实全宽8层有限改形](results/R940-eight-complete-curvature-distributions-reduce-the-measured-hard-waist-flux-on-the-thick-strong-polar-sphere.md)给J约8.5%下降，腰m2仍.03792。[新原腰曲率的4维整物](results/R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md)已严证全盒唯一共长根L∈[2.25,2.309]，初D<9.34076、全reach>.93456。同一物[有限边迹和面积矩](results/R940-one-genuine-umbilic-patch-and-one-nonisothermic-patch-control-hard-Green-traces-and-interior-spherical-area-moments-together.md)局部可控，真实球片只作用于其规范像；没有高频一致逆。[自由鞍密度主符号](results/R940-the-linearized-entire-spherical-density-has-a-characteristic-direction-at-every-free-saddle-point.md)的零方向排L²无损全域右逆，其他有损或受限解法仍开放。
-
-[四测度真实Green后继](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)在同一厚宏体令两网边迹能下降52%，残腰m2仍.02590。[新全高三次收缩与椭圆支撑](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)的初D<9.315361、全时管>.93456已证。现在连续T（两端非恒通量）＋I（同一Green全内域层速度Cauchy差）=0为这完整半球径规的充分必要式，数值正残和极小元存在性仍是缺口。
-
-[48006314470的真实T与I](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)在同一宽宏载体上全域同时下降；fine T/2=.00092324、I=2.003075，仍未正证共同g。可达方向不应只改硬端，新的全环高度/角向支持使两目标共同价，曲率及全D的有限步充分约束在此真实物上为半空间。
-
-[完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。 整体径规仍须两真价同归零。为恢复可大步调节的全域圈长自由，应同时改变完整收缩/椭圆扩展两高度律，并使两完整镜线的长度差恢复为零。
-
-宽带径向律自由时不可先过曲率锥再其外恢复镜长。[两轴后补偿的实际弱镜焦点](results/R940-an-external-axial-length-correction-loses-the-actual-tube-and-a-length-bracket-inside-one-convex-rolling-set-avoids-that-loss.md)把看似两目标皆降的载体排除，仅其真实物理载荷保留。两可行终点包住长度根并以凸内门覆盖整段是新的可执行修法。
+[12月8日的完整静球、历史对象与全局缺口](notes/GAPS-2026-12-08-prior-full-geometry-metrics-and-object-specific-obstructions.md)收存此前各节及原引用。

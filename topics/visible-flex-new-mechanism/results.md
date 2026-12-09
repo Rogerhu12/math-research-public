@@ -340,3 +340,5 @@
 - [Γ20冻结边的精确轨道障碍和有向误差](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)：实际两材点的内禀测地曲率差$>5.57337\,10^{-10}$；同材方向直接三Gram误差$>9.28085\,10^{-12}$。
 
 - [R940：完整十二胞场价格暴露头部样本漏掉的过渡代价](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md) — 48347782437八条实际逆传；原宽尾二导样本约1e265，新正germ有限头仍约1e183，不能据头部模态宣称可用幅度。
+
+- [极盘谐坐标的成对原始/对偶通量证](results/R940-paired-equilibrated-fluxes-localize-the-true-harmonic-coordinates-inside-a-physical-flat-polar-disk.md)给六个真实物点的可验证误差接口。

@@ -21,7 +21,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[148双帽实物及四项导数核对](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：独验同相双签.30257/.36821D、固定g谱误1.19005、焦1.28642，旧首曲带已排精确半转。87个新物理列可在出生圈任意近处改形。156单帽独验谱误.96690、焦1.10167；椭圆50物另有全管双宏。 [圆盘配准位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)逐点限制所有1ppm候选；完整同g、合格全管与冻结精化仍欠。
+[148双帽与163单帽实物及分导数核对](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)：单帽新7步；独验双签.30562/.41357D、焦1.06354、球穿.003148、固定g谱误.97763。双帽独验双签.30257/.36821D、固定g谱误1.19005、焦1.28642。椭圆50物另有全管双宏。[真配准位移界](results/R940-a-nearly-isometric-registration-of-a-physical-disk-lies-uniformly-close-to-its-harmonic-coordinate-map.md)限制所有1ppm候选；两核真实共同g及冻结精化仍欠。
 
 ## C exact jet extension
 

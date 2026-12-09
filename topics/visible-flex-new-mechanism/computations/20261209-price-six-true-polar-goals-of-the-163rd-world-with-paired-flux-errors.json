@@ -1,0 +1,51 @@
+{
+  "radial_spans": 24,
+  "angular_modes": 9,
+  "reference_parameters": "topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json",
+  "physical_run": 48346175219,
+  "physical_artifact": 16311391775,
+  "physical_archive_sha256": "9e1046eb80950d030b1dbd9202fc94cb0cfe0cf8c3b2db9f6148aa0ce38d905c",
+  "polar_goals": [
+    [
+      0,
+      0
+    ],
+    [
+      0.004,
+      0
+    ],
+    [
+      0.008,
+      0
+    ],
+    [
+      0.011,
+      0
+    ],
+    [
+      -0.008,
+      0
+    ],
+    [
+      0,
+      0.008
+    ]
+  ],
+  "goal_orders": [
+    2,
+    4,
+    6
+  ],
+  "chart_modes": 7,
+  "chart_spans": 20,
+  "radial_metric_spans": 28,
+  "cube": 5,
+  "ratio": 0.1002,
+  "safe_focal": 0.974,
+  "trust": 0.009,
+  "center_weight": 0.12,
+  "geometry_weight": 3.5,
+  "stationary_rounding": 0.34,
+  "tensor_spans": 18,
+  "reference_parameters_sha": "55faac162067cdad5dfc5dbf8414d1ba3c9b2465f2e44ac9f6e66b1656c6c8ad"
+}
