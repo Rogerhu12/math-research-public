@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：four_ordinary
+
+**R2119-four-ordinary-class-group-directions-at-every-original-non-eisenstein-rotation-field**（已证明）：[完整证明](results/R2119-four-ordinary-class-group-directions-at-every-original-non-eisenstein-rotation-field.md)。补齐真实p≡1(6)并在所有K≠M支同时取得四个普通类群方向。p1时仅用p构造两小虚二次k′≠M,Qi、p惰、|disc|≤4p、h<p，选k′≠实际K；ringclass加固定noncube unit使所有p完成Qp⁶(p^{1/(p+1)})。有限固定点在每处覆盖formal格（不误删ordinary étale p-torsion）。真θ+θ⁻¹整数projector给两Fp独立首项，以两普通CM素分别除点；一侧用connected kernel精确非div，另一侧由真复共轭与同两行取得。i^{6n}分开两simple平移模块，平方comm与synthetic塔分离，故同一F及同S必有Cl/〈p,S〉↠(Z/p^t)^4；普通class norm下降在同一cyclic degree|6底仍保四向。p5且K≠M用G_M中真reflection取另θ行，排等同与p-conjugate后同样四向，联合中间degree|18、单方向cyclic|6；K=M,p5仅已付两向cyclic|6。全部p>37已有普通class必要测试，但未假定普通类群商或relative norm kernel必须小。
+
+根全文25324字符5bc0e2d6亲核，global全文独审通过。小k′选择明确半数Legendre与每squareclass≤√p，Minkowski divisor sum<p不靠least-nonresidue猜测。弱逼近覆盖所有p-place仅用formal组，自身etale除核由全部[p^t]预像覆盖；原两行在复共轭下整数可逆基变，四向由两个不同真实connected地方付，非擅取四参考点。p5两η在i¹²均非Fp且公共扭非Fp，故不可能Frob等价；最后degree下降用p′norm/extension及averaging，未删真实S。该结果覆盖所有p与K的必要条件仍未排任大D/U、普通类数、孤立大p；下一继续类群/真分母的约束消费者。
+
+本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

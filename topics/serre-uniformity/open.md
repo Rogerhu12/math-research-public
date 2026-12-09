@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-four-ordinary-class-group-directions-at-every-original-non-eisenstein-rotation-field**（已证明）：[完整证明](results/R2119-four-ordinary-class-group-directions-at-every-original-non-eisenstein-rotation-field.md)。补齐真实p≡1(6)并在所有K≠M支同时取得四个普通类群方向。p1时仅用p构造两小虚二次k′≠M,Qi、p惰、|disc|≤4p、h<p，选k′≠实际K；ringclass加固定noncube unit使所有p完成Qp⁶(p^{1/(p+1)})。有限固定点在每处覆盖formal格（不误删ordinary étale p-torsion）。真θ+θ⁻¹整数projector给两Fp独立首项，以两普通CM素分别除点；一侧用connected kernel精确非div，另一侧由真复共轭与同两行取得。i^{6n}分开两simple平移模块，平方comm与synthetic塔分离，故同一F及同S必有Cl/〈p,S〉↠(Z/p^t)^4；普通class norm下降在同一cyclic degree|6底仍保四向。p5且K≠M用G_M中真reflection取另θ行，排等同与p-conjugate后同样四向，联合中间degree|18、单方向cyclic|6；K=M,p5仅已付两向cyclic|6。全部p>37已有普通class必要测试，但未假定普通类群商或relative norm kernel必须小。
+
 **R2119-an-ordinary-class-group-test-for-every-original-rotation-field-at-an-inert-eisenstein-prime**（已证明）：[完整证明](results/R2119-an-ordinary-class-group-test-for-every-original-rotation-field-at-an-inert-eisenstein-prime.md)。推广普通类群消费者到每个真实p>37且p≡5(6)、任意实际旋转域K、任意j（含整j），不需E[p]≅CM、root门或h(K)限制。K≠M时只依p先选一实际代数点P及其全部共轭：D₁在p完成d₀=Qp²(p^{1/(p+1)})，O_p[C_{p+1}]局部点格自由rank1；弱逼近与全共轭square roots给p处全split的多二次U/D₁，一点共轭的division塔V_t吸收两个p-place全部当地除点。原first-depth平移仍满：先用i¹²交换子保全部KM-abel底含H_p(K)的p部分，再用固定aux域平方交换子h分离原平移与所有aux高层的简单因子。K=M无CM比较时局地Ξ=χ由δ(p+1)/12整性精确付，选两固定CM源之一使global字符异。最终H_t⁰=V_tKMH_p(K)，F_t=H_t⁰D_E(⁶√b)，最后degree|6d_p≤36，Cl(F_t)/〈p和所有真分母位〉↠(Z/p^t)²，各层兼容。固定参考塔可大，未虚报总degree或类群上界；至少一个原测试必须通过，不保证测试不能通过。
 
 此前完整页面保存在[2026-12-08-open-before-unit_nondegenerate.md](notes/2026-12-08-open-before-unit_nondegenerate.md)；未付量词均保留。
