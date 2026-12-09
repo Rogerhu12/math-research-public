@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1504（同一特征零水平序列的两项精确给出原Robert单位判据）**。以完整level90及真平滑循环子群在fine elliptic变形曲线上构造整权一函数。Gross准典范升起、逐对象的Fr_q旧标识别及实际同源微分的tame不变性，把ξ_p第三数字精确降为第2(p+1)项。经Howe/Mazur–Messing整带过滤晶体比较、原曲面的universal extension两图和GH quasilog基，计算规范第二类方向的残余比例为−a_p；GH水平Hodge两坐标保留1−u^(p+1)/p。最终用独立于p的原固定水平germ H=Σh_n w^n 得h_(p+1)∈pO、h_(2p+2)∈O，且原首导为单位当且仅当h_(2p+2)+2a_p²h_(p+1)/p模p非零。仍需该固定组合的横向非零证明。[完整证明](results/R1504-two-fixed-characteristic-zero-coefficients-for-the-actual-robert-unit-test.md)。
+
 - **R1503（第一个反圆分层中的完整原标角迹及精确第三数字判据）**。在p≡−1模90的原固定曲线上，把完整old对数导数按所有循环p²子群的实际角度聚合为全局ξ_p∈D_1。两级真实同源范数及Néron微分证明正赋值，父项逐线付清。二次群环权模p等于σ²(σ−1)^(p−3)，结合D_1,p唯一weak break一，严格得ν_D(ξ_p)≥3，且等于3恰当原局部首导为单位；对p|k的高阶情形保留正确单向界。原norm分布、逆different及无穷固定射线还给真无权迹为零。判据仍未证明在无穷研究p取到最小值。[完整证明](results/R1503-the-full-anticyclotomic-trace-and-its-exact-third-digit-test.md)。
 
 - **R1502（固定旧挠点的Cartier微分与实际全权Robert形式函数的非消失）**。在原648标及真平滑下构造有理C_p和规范第二类Z_p，证明其加法、真实旧torsion值及三个完整Cartier下降式；用Lin–Wang已刊五临界点定理保证每个实际旧极的Z(B)非零，六元轨三留数列逐p保持满秩。Honda参数及Z_p在k(E)上超越，三个全形式微分因而独立。进一步对真正全部tame×wild加权函数取形式子群的阿贝尔闭包，区分42个全局标签与其余满投影，找到不被任何行抵消的实际极，证明全函数在每个充分大惯p非零。原指定第p²(p²−1)项及无穷p上的非幂仍须证明。[完整证明](results/R1502-fixed-old-torsion-differentials-and-the-nonzero-complete-weighted-robert-germ.md)。
