@@ -1,22 +1,46 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "4ce7c186ead8ae55ec12aba1d667ea57c9b87bd2",
+  "reviewed_commit": "b52ff7eae96927b9d8573704408849ab163c914e",
   "supplements": [
     {
       "number": 1552,
-      "source": "notes/2026-12-09-the-slit-continuation-of-the-marked-theta-kernels-and-a-radius-four-transform-preserving-the-inert-test.md",
-      "source_blob": "d4b9ffeb50cf259065869007f8419580f83517b5",
+      "source": "notes/2026-12-09-the-real-jump-and-the-fixed-row-excess-for-the-original-inert-kernels-with-an-unscaled-hankel-bound.md",
+      "source_blob": "cbdc8ea28404640c1ee9819d8a8f676102d7067a",
       "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
-      "title": "A radius-four chart preserving the actual inert coefficient",
-      "summary": "证明全部原old theta标记的两个核在复割平面单值全纯；固定q(w)=w/(1+w/4)^2与准确algebraicweight给半径4新核，同时保留原[(p−2)/3]系数模p。非零子式仍可在O(r)行内选择，复上界带log4；坏专属rank估计仍待补。"
+      "title": "Fixed row excess and an unchanged Hankel determinant bound",
+      "summary": "原两实核的jump有限变号，给每个m在m+d行内的真正非零子式；双变量unitdiag变基保持原有理行列式，准确得−log4 m²复上界且无新增dyadic成本。Euler两次积分同样成立，原坏条件杀掉完整反对角最高分母层。"
+    },
+    {
+      "number": 1552,
+      "source": "notes/2026-12-09-algebraic-landen-charts-for-the-marked-inert-test-and-the-dyadic-cost-of-the-radius-eight-chart.md",
+      "source_blob": "3c0842ad7bc90efb7c41427c3e265b4ed4f9bf2d",
+      "result": "results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md",
+      "title": "Finite algebraic Landen charts and the exact dyadic comparison",
+      "summary": "任意固定R<16有真实代数chart保原惯性系数；显式8-chart逐系数2-adic陡度已付。第一修正核在双割平面全纯，原矩阵经单叶双变量变基有−log8 m²上界，不增加第二次dyadic分母，保留第一chart实际成本。"
+    },
+    {
+      "number": 1553,
+      "source": "notes/2026-12-09-linear-size-full-rank-minors-of-the-integral-two-index-table-of-critical-values-of-the-coefficient-225-curve.md",
+      "source_blob": "938195cd3b4a9c05f3c2bc35c3b222e0464652f7",
+      "result": "results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md",
+      "title": "Integral two-index critical values with actual linear-size full-rank minors",
+      "summary": "以原有限轨道双微分给J_ab∈Z[1/30]，全原CM权复插值证明O(d)索引矩阵真满秩；固定2×2子式在每个足够大权非零并给原7主项。任阶有理整数外推从非中央绝对收敛值返回原二阶读数，保全部period、Euler及tame条件。"
+    },
+    {
+      "number": 1553,
+      "source": "notes/2026-12-09-fricke-symmetry-and-two-noncentral-values-of-one-period-polynomial-for-the-original-ordinary-quadratic-coefficient.md",
+      "source_blob": "bea54d016d505402cf180fe07a0ff5c2797a1078",
+      "result": "results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md",
+      "title": "Two critical coefficients of one original CM period polynomial",
+      "summary": "原level24300形式的Fricke对称与真实两槽测度给中心2k阶差分。固定C(h)=4M^h J_4h,2h−J_5h,h准确等于3M^2h I_3h模p^{4e}；其二阶极限非零等价通常Sha有限。剥(5h)!后的生成函数具有原理想索引的无穷真单极，保阶乘p损。"
     },
     {
       "number": 1554,
-      "source": "notes/2026-12-09-integral-differences-of-unstabilized-heegner-points-and-traces-in-the-original-rational-mordell-weil-group.md",
-      "source_blob": "09dfd0654786cdb6b874d66612670a2c19b2b38a",
+      "source": "notes/2026-12-09-simultaneous-supersingular-reduction-of-the-thirteen-heegner-traces-and-their-finite-translates.md",
+      "source_blob": "0b7e2d50d03c10668454cc2da06bdc8889f9b0e1",
       "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "Integer differences of actual unstabilized points and rational Mordell-Weil traces",
-      "summary": "去除ordinary根与p-adic形式点：原Y_n在整数MW格中确有第一差分原像Q_n，真trace residue在E(Q)/p^n内且阶准确为p^{max(0,n-d_F)}；原主部无限时非零高度行还迫整二阶像。任意合格辅助域的一次有限层first-derivative witness均足以排除原Sha余秩。"
+      "title": "Common supersingular reductions and the full span of fixed Heegner windows",
+      "summary": "一组真Kummer Chebotarev素数同时把13域检验嵌入原E(Q)/p^b的有限域两维群；Cornut全tame trace及固定任意Laurent窗口的差张满全部坐标。准确保留从任意后层传回指定本层的额外p层trace，未把前者满秩误作目标非零。"
     }
   ],
   "entries": []
