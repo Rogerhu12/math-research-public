@@ -1,0 +1,8 @@
+{
+  "source_commit": "51616652017fe6dbbdd387e784032787ab271184",
+  "retained_current_manifest": "results/runs/48284952707/extension-1-H060-fixed-free80-mobile-F51-after-the-545-complete-8192-gradient/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2266,
+  "tracked_directory_before_bytes": 199846529,
+  "registry_sha256": "e1fa6df2e90b47184515c1e3c968db4c0a7760e3ca56833ef67021153945688a"
+}
