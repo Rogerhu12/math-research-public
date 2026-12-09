@@ -64,3 +64,28 @@ $$
 $$
 
 For $h_p\ge4$ add (6), half of (4), and the fixed bad-place contribution. Dividing by $\log N$ and letting $\varepsilon$ decrease proves the first line of (1). For $h_p<4$, half of (2) as a denominator contribution and half of (4) already give $2\log N+O_p(1)$, and the archimedean terms are nonnegative. This proves the second line. The finite-place signs used here are the usual signs in the definition of a projective height and involve no assumption on the support of a numerator. To deduce finiteness at infinitely many study primes from this dichotomy one would still need an independent lower estimate excluding the smaller height growth along infinitely many of these native towers.
+
+## A comparison on the same elliptic curve at exactly the lower geometric scale
+
+The formal trace law, the fifth-power Galois action and the opposite denominator alone allow height growth $3/2$. Here is an actual elliptic example, retaining the curve and old division grid, on split primes with $5\nmid p-1$. It uses a different finite character from the one in the native convolution. For $M_0=90$, $B=b\Omega/M_0$ and the same primitive $\chi=\eta^{-1}$ set
+$$
+       G_4(z)=\frac16\sum_{b\bmod M_0}\chi(b)^4 Z(z+B),\qquad F=D^2G_4 .
+$$
+As above extend the character by zero off the original units, even if its fourth power has smaller minimal conductor. Its sum on the units is zero by its nontrivial restriction to $\mu_6$, so $G_4$ is elliptic. In fact $F=-\frac16\sum_b\chi(b)^4\wp'(z+B)$ is algebraic over $K$ with its original marking: Galois permutes the old points by multiplication by an element of $\ker\eta$. This follows also from the CM action $\eta(a)a$ modulo $90$ and $\eta(v)=v^{-1}$ on units. Its triple poles at the distinct old support have nonzero principal parts. At the origin it is regular and not identically zero. Since $G_4(vz)=v^3G_4(z)$ for $v\in\mu_6$, we have $F(vz)=vF(z)$. Its order $j$ at zero is positive, and its first coefficient in the algebraic parameter is a unit outside finitely many primes.
+
+Put $\rho=\bar\pi$ and choose primitive $Q_m\in E[\rho^m]$ with $[\rho]Q_{m+1}=Q_m$. For a unit index $u\bmod p^m$ its fifth root $s$ is unique. In the same division field as the native opposite coefficient put
+$$
+       x_m(u)=\chi(\rho)^{4m}\rho^{-3m}F([s]Q_m).
+$$
+For each $u$, summing this over the $p$ lifts of $u$ at the next layer gives $x_m(u)$ exactly. Indeed their fifth roots give every lift of $s$. For the shifted zeta function the unweighted isogeny distribution is $\sum_{T\in E[\rho]}Z(z+B+T)=\rho Z(\rho(z+B))$: residues and the antiholomorphic terms agree and oddness fixes the constant in the untranslated formula. Changing $b$ to $\rho b$ and differentiating twice therefore gives
+$$
+             \sum_{T\in E[\rho]} F(z+T)
+                       =\chi(\rho)^{-4}\rho^3 F(\rho z).
+$$
+Over $K$ the Galois action on $u$ is the same fifth-power shift as before. The six actual rotations match as well. In the native row, for a global unit $v$ with marked residue $v_{\mathfrak p}$, both input functions $DG,J$ have weight $-1$, so changing the argument of each Fourier coefficient by $v_{\mathfrak p}$ multiplies it by $v$. Hence $R_m(v_{\mathfrak p}^5 u)=v^5R_m(u)$. In the comparison, the integer index $v_{\mathfrak p}$ acts on the opposite $Q_m$ as $[\bar v]$, and $F([\bar v]Q_m)=\bar v F(Q_m)=v^5F(Q_m)$. This is why the fourth power of the old character occurs in this example.
+
+At the marked place, $[s]Q_m$ reduces injectively on the étale $p$-torsion and cannot meet an old pole. The comparison is integral there. At the opposite place its valuation is $-3m+j/\varphi(p^m)$ for all sufficiently large split primes and $m$: a primitive formal ordinary torsion parameter has valuation $1/\varphi(p^m)$, and the remaining factor of $F$ is an integral unit near zero. This holds over every embedding at the opposite place. Finally $h_{\rm abs}(F([s]Q_m))=O(1)$ uniformly in these torsion points. Indeed the $x$-coordinate height differs from twice the canonical height by a bounded term, the latter vanishes on torsion, and a fixed rational function on a fixed elliptic curve has height bounded above by a fixed multiple of $1+h(x)$. The projective height inequalities for a product and its inverse factor then give
+$$
+                 h_{\rm abs}([1:x_m(u)])=\tfrac32 m\log p+O(1),
+$$
+since $h_{\rm abs}(\rho)=\frac12\log p$ and the multiplier $\chi(\rho)$ is a root of unity. These points realize the same trace and rotation laws with height below the upper cutoff in (1). Any use of the geometry to establish the larger growth for the native row must distinguish its original first-slot character and all five factors.
