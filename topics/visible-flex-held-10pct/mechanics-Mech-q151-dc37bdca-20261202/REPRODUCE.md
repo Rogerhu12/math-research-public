@@ -121,3 +121,9 @@ H6普通输入入口仅20分钟阶段，按原M24先、M28后的构造创建空g
 [585来源及逐项核验](notes/batch585_original_pending_H080_searches_with_preserved_phase_and_measured_parent_replay_4f20805d.json)登记16件源文件及三个job三签。H8同步phase只从原547备份恢复707117 B原ZIP，整个备份、单容器与原payload各自核bytes/SHA，放回原registered-ritz路径；原M20 ZIP未恢复字段只指15831115267，phase记录单列。
 
 265/275继续原1962/1567配对材料块而非重积已接受场；注册父态保存原delta/owner/gradient和部分work，实际新力另记。原恢复边界以外仍逐位核验；旧点能量差与原尺度投影须真实测得，模板不能预填。未来pure逐项重新打开受保护数组后才认可恢复记录；实际run/job/source/archive等待真实结果绑定。
+
+## 586 H4固定原57步继续
+
+[586完整来源](notes/batch586_H040_actual_57_steps_and_preserved_1114_tile_trial_4f20805d.json)列当前42563 B实际读回、60569 B真实生产者回执、原物理ZIP16318370861与三个新参数。待定i57 α1保留原1114块，不重做已接受57场。cbd2只在真实前态/历史/归档/半径epoch签全部符合时恢复；模板的未来run/job/source/archive仍null。
+
+被动计时helper仅记录原2457坐标、4096角点标量遍历和原NPZ提交边界，每128块或退出留小JSON；本次只保存脚本，未绑定任何物理job。历史557真实新增2960块不能用不同场游标之差742替代；实际tile耗时仍未知。

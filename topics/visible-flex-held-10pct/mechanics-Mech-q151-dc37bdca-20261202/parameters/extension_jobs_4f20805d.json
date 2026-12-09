@@ -1,63 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 585,
+  "batch": 586,
   "jobs": [
     {
+      "name": "H040-return105-57-steps-and-1114-uniform-tiles",
+      "script": "contact_H040_return105_expand_only_new_total_direction_radii_after50_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/H080_fixed_sync_return310_continue_twelve_steps_and_781_short_trial_tiles_with_preserved_M20_frame_and_phase_4f20805d.json",
-        "--request-sha256",
-        "f0d29ac49d4a5c570d5f33c29dfd424a955eb7231b93ca1691d8da291de42355",
+        "--plan",
+        "{task}/parameters/contact_H040_return105_continue_57_steps_and_1114_uniform_tiles_4f20805d.json",
+        "--plan-sha256",
+        "24990c9dc6e1272273dc0cac96013800bfe581894afd36d78157e792b86cf82c",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
         "270",
+        "--tile-rings",
+        "4",
         "--kernel-cache-mib",
         "0"
-      ],
-      "name": "H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase",
-      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py"
-    },
-    {
-      "name": "H080-free265-same-parent-force-replay-and-1962-tiles",
-      "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_free265_resume_the_registered_parent_with_measured_replay_4f20805d.json",
-        "--plan-sha256",
-        "1306a2f57af634e32053ceb86bb25d37faf050ccf52d6a8fbb9d61ec5f0d8bbd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-free275-same-parent-force-replay-and-1567-tiles",
-      "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_free275_resume_the_registered_parent_with_measured_replay_4f20805d.json",
-        "--plan-sha256",
-        "3b0b43cacc234769197801b6337d7a827385b63d790375eebcb582e621689e10",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
       ]
     }
   ]

@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-57-steps-and-1114-uniform-tiles",
+  "script": "contact_H040_return105_expand_only_new_total_direction_radii_after50_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_return105_continue_57_steps_and_1114_uniform_tiles_4f20805d.json",
+    "--plan-sha256",
+    "24990c9dc6e1272273dc0cac96013800bfe581894afd36d78157e792b86cf82c",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

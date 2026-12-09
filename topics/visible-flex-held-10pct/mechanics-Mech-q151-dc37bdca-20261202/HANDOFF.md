@@ -121,3 +121,7 @@ R43实际pull公开18:32:08.077455、私有18:32:12.694084 UTC；三README不变
 清单为H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase，以及H080-free265/275-same-parent-force-replay-and-1962/1567-tiles。三者原270分钟；共享native/Step6不改。完成后绑定各自新pure模板，先核实际输入交付和同点恢复，再读驻定/2%。[585来源及逐项核验](notes/batch585_original_pending_H080_searches_with_preserved_phase_and_measured_parent_replay_4f20805d.json)。
 
 H4两作业已结束，428读取固定pure与软指STOP；H6旧579取消且输出步骤跳过，447读原因并监看584普通M28与657。H2归428，下一19:33；free50仍独立。R43下一19:12:08.077请求，实际pull期限19:32:08.077；原生下一19:27:38。不能以取消或恢复成功代替新的物理结果。
+
+## 586 固定H4继续
+
+单job H040-return105-57-steps-and-1114-uniform-tiles，原cbd2/270/4/0；本次source真实run就绪后继续监看，结束按原69a1模板绑定。父场57步、r8=.00326888，原i57 α1剩1104块；所有原验收仍开。计时helper只保存未接入，软指旧phase输入修复仍由428处理。[586完整来源](notes/batch586_H040_actual_57_steps_and_preserved_1114_tile_trial_4f20805d.json)。R44请求成功，实际pull未确认；R43公开期限仍19:32:08.077。
