@@ -337,3 +337,5 @@
 2026-12-09 22:51:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1561补证：The actual analytic angular loss and the integral finite Fourier extraction of both orientations。真高度二torsion双盘上裸解析角乘子需rn量级精度，原p^(2n)不足。有限Weil相位的Teich筛与主单位Vandermonde可精确分离u^(d(p+1))，成本d+v_p(d!)并付有限Fourier最多一位；原H_m可用调制接口明确待核。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:51:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：Two fixed split primes at every flag depth and the full global old projection。同两固定aux任意深K0真Gram正交并显式投Π，所有分母固定。深度在p主同余类可任意大，既隔离任意长mixed norm块又使原投影有限jets回深1；marked后再次投影与原unmarked measure区别保留。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:51:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：All sufficiently high characters of the fixed anticyclotomic tower, with the entire finite torsion trace。原q首导及Heegner点在固定Z_t塔每个充分高χ非零，CV真联合约化付全部Hilbert与有限torsion迹，余有限投影以固定Hasse因子排零；同χusual Selmer为点线、Sha主部零。阈值依p,q；同超奇中心另有d_F²t^(2a)/4≥p−1，未付底层χ1。完整源稿已逐字收录正式证明。

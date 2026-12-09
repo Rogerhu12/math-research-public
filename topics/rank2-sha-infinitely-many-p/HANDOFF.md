@@ -47,3 +47,9 @@ Actions run 184（48420156114；job 148718895255）已实际完成五条补证�
 同两固定aux任意深K0真Gram正交并显式投Π，所有分母固定。深度在p主同余类可任意大，既隔离任意长mixed norm块又使原投影有限jets回深1；marked后再次投影与原unmarked measure区别保留。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
 
 实际同步：2026-12-09 22:51:08 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fcdd846f64fac05f031429b7f4938f03c25debf1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1560补证：All sufficiently high characters of the fixed anticyclotomic tower, with the entire finite torsion trace
+
+原q首导及Heegner点在固定Z_t塔每个充分高χ非零，CV真联合约化付全部Hilbert与有限torsion迹，余有限投影以固定Hasse因子排零；同χusual Selmer为点线、Sha主部零。阈值依p,q；同超奇中心另有d_F²t^(2a)/4≥p−1，未付底层χ1。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
+
+实际同步：2026-12-09 22:51:11 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **997920d2da2d1b06f70bb250837afda1d7295d45**；相对前次已读提交，根 README 与本课题 README diff 均为空。
