@@ -27,3 +27,13 @@
 在E[p^h]上Tr/p^h给完美整配对，辛Weil Fourier为整对合；原G_s(P+Q)的固定Néron参数矩阵有O(m²)行列式高度，其m=p^(2h)惯性约化亏恰4或6，由固定Kronecker函数的primitive Gauss与绝收Hecke首系数支付。有限平坦商环的整Smith因子另精确为一个0、j−1个p^h和其余单位；固定Taylor截断仅在mod p与其同格，不免费继承高Smith。原二层binom(j,2)角权的Fourier均值修正由原零质量全消，给完整p⁻¹原Robert读数与同旧标Kronecker读数的特征零恒等式；任深primitive角权同样自对偶，全部低层端点修正已计。尚需这些原角读数的无穷研究素数非零，常数秩亏或别处首系数非零不替代它。[完整证明](results/R1531-the-complete-original-angular-weight-under-integral-elliptic-fourier-transform.md)。
 
 实际同步：2026-12-09 12:37:23 UTC，Actions run 48303453504 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c0da3e1d79c6830ecdcc9b8651b9f255e5842cd2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 当前继续位置与运行状态
+
+open与GAPS已推进至R1530；R1531及R1529补证的真实拉取、两README空diff与正常推送日志亦已读取。R1529正式提交为e8faf0dec6c153f47beb9e9eb56faacd3a2790f0，R1530为cf5d0e09de3a041254b745b8bf52f99f5d504568，R1529补证为c0da3e1d79c6830ecdcc9b8651b9f255e5842cd2，R1531为f2e308875c4d7ee867983df4021640dcfeee204a。最近已读实际pull提交是上列12:37:23 UTC的c0da3e1d79c6830ecdcc9b8651b9f255e5842cd2。
+
+本轮原生重试仍在进程启动前报告环境不可用；恢复工作树路径保持/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717。12:24:39 UTC GitHub API额度耗尽，退避期间继续手推与正文核实，12:32后已恢复正常读写；未将限流或终端故障作为停止理由。私有QUEUE最近12:04:26 UTC核实为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，blob a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2。
+
+AUDIT已把首壳固定空间付清为原单一Hermite行，现转共同360标架的三组实际theta配对，构造同一固定四次角色表示并计算2/3/5局部测试及固定七操作；尚不把字符恒等视为导数已传播。LIT继续原完整角权的全深对偶，正在用固定CM pullback及Sylvester块表达真实Teich平均的大亏；需要支付固定矩阵高度及研究素数的生成条件。根已从Cohen原文发现其筛参数选择不满足所列阈值，已给改用指数1/10、增加固定生成元的修复路线，未采用有问题的1/8断言。GLOBAL继续全局定理与非挠motivic符号，真实higher norm的首因子仍是固定MW端点，原χ下的增广读取还须保留全部权与tame角色。
+
+新数学程序仍只可在Actions运行。作者直接推独立完整源稿，根维护共享页；不设置冻结、多人复审、机械全文等同比较或重复运行作为发表门槛。继续原始无穷研究素数问题。
