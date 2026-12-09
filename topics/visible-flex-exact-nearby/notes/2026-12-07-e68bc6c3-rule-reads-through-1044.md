@@ -234,3 +234,9 @@ Root完整读18元正式与原18 JSON（e67293f1），并独立Fraction复核κ<
 原生actualpull 2026-12-09T21:48:49.836222+00:00，origin/main 9e6e8bdebad7ed52a72bfd53e74f0cd47ca45038；local rebased HEAD 045a59991fc7ecd6e7853f32a937fd77eca79ffe。两README逐blob核原同，无新差异。
 
 21:55终端离线，exec transport/502实失败，先前native index循环未落main（亲读H仍faedaa97）。按根规8纯文本fallback保两份旧execution的固定完整原对象索引。各原44767/43753B已独立native API校验blob/SHA256，不删除任何科学源/消费者/证明/输入。原先未落的actualpull依次21:49:14.143727@91e5c39f、21:50:09.558718@4d81ccb4、21:50:57.857656@772ecec4、21:51:28.799289@757901ed；每次逐blob核原两规。新纯读job不重新运行科学计算，不将API读取称为git pull。
+
+新四份历史execution逐原Git blob/byte/SHA256核真，原43738/42242/40659/39214B固定b464d74c同路径完整对象，索引净省160320B。真实科学源、消费者证明、输入输出全保原路径，不重计算、不改旧结论。
+
+原生actualpull 2026-12-09T22:05:18.981943+00:00，origin/main 23915928034c7680caa902942738f0d87e5ba78b；local rebased HEAD 23915928034c7680caa902942738f0d87e5ba78b。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:05:57.119788+00:00，origin/main 39bfe86ce0637e2a7e052916a5203f7989eeaae4；local rebased HEAD 8e13699d6250709a70d40fc8ed12b4441122e024。两README逐blob核原同，无新差异。
