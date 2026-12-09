@@ -287,6 +287,8 @@ def main():
     def save():
         output.write_text(json.dumps(records,indent=2))
     edge=polar(a)
+    if cfg.get('new_eighth_mode_only'):
+        return eighth_mode(cfg,output)
     prior=Path('prior/reflection-cubic-certificate.json')
     if cfg.get('resume_certificate'):
         return resume_rectangle(cfg,edge,output,prior)
@@ -388,6 +390,49 @@ def resume_rectangle(cfg,edge,output,prior):
     print('RESTORED_DIRECTED_CUBIC_ENDPOINTS_AND_BASE_GEOMETRY',records['endpoints'],records['whole_geometry'],flush=True)
     save()
     certify_rectangle(cfg,records,save,xvar,y0,y1,z0,z1,ul,ur,ends)
+
+def eighth_mode(cfg,output):
+    n=8
+    h,hp=factor(a,n)
+    u=a**(n+1)*h
+    d_r=4*a*(1-2*a*a).sqrt()/B
+    ud=a**n*((n+1)*h+4*a*a*hp)/d_r
+    fd=(1-3*a*a)/(2*a*(1-2*a*a).sqrt())
+    x=[R,u,(fd*u-R*ud)/(n*n)]
+    def derivative(t,x,y,z):
+        f,b,p=x
+        ph,k,_,_=profile(t,y,z)
+        c=ph.cos()
+        invf=1/f
+        invc=1/c
+        return [-ph.sin(),(-ph.sin()*b-n*n*c*p)*invf,-k*b*invc**2]
+    y0,y1=map(Q,cfg['Y_bounds'])
+    z0,z1=map(Q,cfg['Z_bounds'])
+    pending=[(y0,y1,z0,z1,0)]
+    bins=0
+    combined=None
+    unresolved=0
+    while pending:
+        yl,yh,zl,zh,depth=pending.pop()
+        try:
+            final=shoot(derivative,x,box(yl,yh),box(zl,zh),cfg['variational_steps'],cfg['variational_order'])
+            positive=final[2]>0
+        except ArithmeticError:
+            positive=False
+        if positive:
+            combined=final[2] if combined is None else combined.union(final[2])
+            bins+=1
+        elif depth>=cfg['parameter_depth']:
+            unresolved+=1
+        elif depth%2==0:
+            m=(yl+yh)/2
+            pending.extend([(yl,m,zl,zh,depth+1),(m,yh,zl,zh,depth+1)])
+        else:
+            m=(zl+zh)/2
+            pending.extend([(yl,yh,zl,m,depth+1),(yl,yh,m,zh,depth+1)])
+    result={'parameter_cells_proved':bins,'unresolved':unresolved,'p8_bound':None if combined is None else [str(combined.lower()),str(combined.upper())]}
+    output.write_text(json.dumps(result,indent=2))
+    print('DIRECTED_NEW_EIGHTH_MODE_ONLY',json.dumps(result),flush=True)
 
 if __name__=='__main__':
     main()
