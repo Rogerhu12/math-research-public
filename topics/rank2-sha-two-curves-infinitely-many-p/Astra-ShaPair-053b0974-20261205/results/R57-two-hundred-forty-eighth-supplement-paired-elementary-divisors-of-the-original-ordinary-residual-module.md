@@ -54,7 +54,7 @@ Let \(G\) denote the actual cyclic donor quotient of R247,
 \[
        G=H/R\zeta,\qquad H=H^1(G_{\mathbf Q,S},\mathcal V_d),\quad \zeta=\mathcal Z_d/T,
 \]
-with the corresponding donor (mathcal V_d) and notation of R247 (its labels (d=137,73) correspond to the original targets (E_{137},E_{219})). Put \(h=\operatorname{ord}_T\Theta_\lambda-1\). The donor computation gives \(\mathrm{Fitt}_0(G)=(T^h)\) and \(\mathrm{Fitt}_0(C)=(T^{2h})\). In fact
+with the corresponding donor \(\mathcal V_d\) and notation of R247 (its labels \(d=137,73\) correspond to the original targets \(E_{137},E_{219}\)). Put \(h=\operatorname{ord}_T\Theta_\lambda-1\). The donor computation gives \(\mathrm{Fitt}_0(G)=(T^h)\) and \(\mathrm{Fitt}_0(C)=(T^{2h})\). In fact
 \[
                        \mathrm{Fitt}_0(G)\, C=0.                 \tag{4}
 \]

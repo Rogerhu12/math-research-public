@@ -1,6 +1,6 @@
 # log
 
-248原usual余核逐块偶重、T^h湮灭已完整核；Fitt平方不造cyclic upper，原两目标均开。
-247已发98c702a7/#85:7560217723，真实global首derivedNV仍未付。
-source77已在247请求；等actual双repo sparse pull和全部差异，76截止18:05:41/18:07:43。
-native17:23:27仍失效；Git17:36:40恢复，root fresh-parent小文本独立发布。
+source77实际公b4248e10@17:38:54/私a8143dc7@17:41:01成功，三规则同，所有目录/H/issue增量已读。
+247/248已发，原Theta首导与canonical C的消失仍未付；本批修两处显示记号。
+母R1551 single second-field构造归先；继续真正两原lift、fixed one-motive与finite-flat/SS-Witt。
+两原目标均开；下次actual≤18:38:54/18:41:01，native≤18:23:27，现无GitHub hold。
