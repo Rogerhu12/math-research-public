@@ -330,3 +330,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 18:06 UTC：[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md) 实际48369066958/J148535944987/A16317440306，全域证明j2/j3振幅抑制超过610.00955/1031.02059个十进数量级；单帽163的新6物步及独立真径钟结果见[实物记录](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)。
 
 - 2026-12-09 18:08 UTC　[新真实周期GC开带已实际装入第75完整闭帽](results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)。全角关联迹和两侧特征给严格焦 .914092，独立4096角真六喷转接价保留；全帽log .143186仍需改变物形。原生48368464372、48369428133。
+
+- 2026-12-09 18:10 UTC：以512层整域已证高度界为边界输入，仅在第1–8和第9–24层做新18阶有向Dirichlet矩阵，精化实际cut及可单独复用的第9层边值；第25层至无穷不再计算。
