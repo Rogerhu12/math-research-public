@@ -619,3 +619,10 @@
 172：在同一固定旧向量上，把完整原𝓜精确读成两个Gaussian CM theta的middle ordinary投影。实际左右torus先消全部可能Eisenstein旧行；EPW全tame控制和有理2torsion排p-new，使整投影只留F_t=AI(ψ′λ^(2t))的全部真实旧复制。两端分别字面含L(E219,1)=0与L(E137,1)=0，故特征零消失。全原范数层及双坐标给𝓜=−(α−β)/(12α²)·lim J_(p^j)/(p^j log(1+p))²；若𝓜=0则每j有v_pJ_(p^j)≥3(j+1)。首层是weight4，未除未知CM/Petersson period；仍缺无穷研究p的真实middle非消失或严格估值上界。
 
 [Complete proof](results/R57-one-hundred-seventy-second-supplement-the-original-joint-moment-from-the-middle-cm-theta-product.md) · [Independent exact precision script](scripts/r172-local-logarithmic-and-imprimitive-precision.mjs).
+
+
+## R57.173 — One unshifted edge for the original and eight-mark periods
+
+173：同一个真实3-edge向量f⁺给I_F(f⁺)/I_K′(f⁺)=ξ(−2/3)(A+B)/(12P_M)，不再需5处平移的两个F周期。实际3-prime在Cl(M)=C8生成，四端全卷积付齐。Gaussian全局非零参考标定selftwist符号，两个2处必须耦合，原F与primitive K′读数具有不同的真实dyadic类型。5处两个六邻圈的全部26条系数保留；χ5χq双伴侣不以根号消掉，只在完整K′边求和消失。原F的真两处旧平移平均给𝒜I_F(𝒯f⁺)−a5²I_F(f⁺)/6=ξ(−73)c_d Z_L,5(ε)/9，固定quartic旧值−2i使右端为原参考的研究单位。仍需控制这一具体trace或原period的严格一阶估值。
+
+[Complete proof](results/R57-one-hundred-seventy-third-supplement-one-unshifted-edge-for-the-original-and-eight-mark-periods.md) · [Exact finite verification script](scripts/r173-the-common-three-edge-two-dyadic-sectors-and-the-six-neighbor-trace.mjs).
