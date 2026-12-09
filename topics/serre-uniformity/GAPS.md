@@ -64,6 +64,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 3. 路线判断与登记边界
 
+**R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity**（已证明；路线边界）：[完整证明](results/R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity.md)。路线边界，非G1新增覆盖：C own-good、p>3，独立Heegner域H上残像p′且绝对不可约时，任split multiplicative q有p|c_q即迫basic y_H全球p可除，SS亦适用。亲验Jetchev connected条件与Howard比较，Matar–Nekovář primitive定理给一维Selmer，level-p component quotient直接为Fp，不误用高层m>v_p(c_q)。Poitou–Tate产生反号dual类，prime-to-p残像下显式双class Chebotarev及单非零局地pairing矛盾。两原rotation curves若各有primitive basic迹，其multiplicative poles必须K-split且两支nonsplit；同为additive的pole不受此推论限制。只给首层全球可除，不声称全P或全Tamagawa乘积整除。
+
 **2026-12-04-global-gap-audit**（已证明）：[完整证明](notes/2026-12-04-global-gap-audit.md)。§8 已逐条核对 Kisin–Mocz 原文：其 Northcott 定理固定原阿贝尔簇及高度；大素数斜率估计先需固定对象的 adelic 大像，原非分裂 Cartan 异常不满足该前件；实际有理图核又落在定理允许的基域定义分支。该文未提供变化原曲线的共同阈值，属于全局输入边界核定，不计 G1/G2 新覆盖。
 
 **2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构结果，未新增原 p 排除：两条三次 cuspidal Cartan 行仍由显式 E_z、C_z 的 Frobenius 迹 Fourier 和表示；新附 X:x³=y^p−y 的实际 PGL₂ 作用、C² 商 H:Y²=T⁶+4 及 F_p 下降，准确两椭圆商为 E16 的 D 二扭和 E4。固定点公式直接恢复同一 cubic cuspidal 角色；degree (p+1)/2 与 (2,2) 同源在允许 pole q 上整分裂。X/F_p² maximal 给 Fr²=−p，cup∘Fr 产生完美对称格，反射使 T_ε(a) 是原始投影坐标平方乘单位。由此两行同位共同单位精确等价 N 平移生成 e_C²Λ 全格（G12）；整个商的饱和、正定性和表示不可约均未证明该 N 生成，保留为明确缺口。
