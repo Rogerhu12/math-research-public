@@ -1,12 +1,23 @@
 # 同一可见精确闭等距族的剩余缺口
 
-**截至 2026-12-09 14:22 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
+**截至 2026-12-09 15:54 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
 
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
 | 1. 闭面、精确等距、全时嵌入与空间 $C^2$ 连续 | 求得一张完整、正则、三重对称的静态原 Gauss 零面，具有同一径向度量、同时植入的两个水平开圆盘及两边的完整 Cauchy 拼接。在这张面上一次选定共同的空间和材料相位，才能构造所有 $t$ 的等距嵌入。 |
 | 2. 真握、可见位移与全刚体分离 | 在这张面上执行 R473 的握持相位构造，在共同静止的开片内安装 R576 的三个不等标记。须同时兑现 $\operatorname{diam}F_0(H)\ge .2D$、固定握持状态下的整像 Hausdorff 位移 $\delta_{\rm hold}\ge .05D$，以及允许反射的全欧氏配准量 $\delta_E>0$。 |
 | 3. 全时 reach | 将静态解放入 R494 的加权一阶两项各 $\le2.5\,10^{-5}$ 及 Hessian 误差 $\le.23$ 的管内，并满足两端捐献领、曲率和支撑条件。已有证明据此给全时法向层和 reach。 |
+
+
+## 2026-12-09 15:54 的当前主接口
+
+原两帽先消的91316实际finite现在已经通过[完整有号联合11377块](notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.md)严格等价为**79939=79936slow+原16ηκξ**，全部mean、双gauge/phase及混合回代保留。新完整raw外部逆<14.286、R619图范<51.091535；它们不代剩余有限逆。root及独立CI48339584003对72个有向门、原1575包含、11377全sign及两张完整剩余名单均核过。
+
+原两弱高P7的强接缝问题已由[闭C²重建](notes/2026-12-09-e68bc6c3-R633-two-coalesced-closed-physical-fields.md)与[有号turn共jet](notes/2026-12-09-e68bc6c3-R633-signed-one-sided-turning-jets.md)改成明确同场重价问题。全root/两翼/真极盘及五强带都保；旧S、y不能搬给新C²代表。新4域真实B、355载、规范/phase继续接完整逆。
+
+[两真闭材料软坐标的原全域Taylor](notes/2026-12-09-e68bc6c3-R633-two-closed-material-directions.md)已给全部6二次/8三次，原R628纯软二次<8.74606e−22/8.11838e−22，纯四阶后<4.513e−28。补场/两高/metric/aux/pulse及phase的联合非线性独立。新c真实连续惯性验证须包括原Z、四实体端口和全部参数；源Young reserve不等于谱间隙。
+
+前述进展均尚未产生完整原Gauss零。最终必须在同一闭面上满足两真开握、.05D未配准整像位移、模含反射全Euclid正分离及全时reach，再以同一固定g连接全族；不能用各路线不同的对象拼门。下文旧日期条目保各原输入，以本节为最新边界。
 
 ## 1. 完整线性匹配和有限部分
 
