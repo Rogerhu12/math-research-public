@@ -284,3 +284,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 2026-12-09 16:55 UTC：同一B闭环已付真实嵌入截面整g与独立全时物场价格，九次正材剪1.163057→.691963；固定其实际单位与共同面积继续改真实世界。[结果](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
 
 2026-12-09 16:56 UTC · Astra B：证明实际极盘组成独立平分量时的完整真内迹，双谐物理荷已入源b68cd252，独立148父split实核62afb337。
+
+### 2026-12-09 UTC — 十三控实际结果与首胞实体自由
+
+48353947613/J148481846924/art16309316284返回：三格SLSQP均不可行，四真步仅1/4096至1/65536，末残差(.759854,−.234569)，h2.56411814、独立采样κ2.484921；完整系数/源/参数/SHA已入[结论](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)。同文严格将R1.47/H2.7/rho.4类的r≥1上帽高度放宽到1.6，仍D<3.992。继续冻结这顶实际十三末帽，在首宽Morse胞内改log w并保入口/出口全germ及n≥2尾；不是再跑同一饱和平台空间。
