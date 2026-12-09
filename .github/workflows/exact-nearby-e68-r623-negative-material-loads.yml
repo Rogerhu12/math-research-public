@@ -1,0 +1,185 @@
+name: Measure both complete physical waves against all original material tests
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-negative-material-loads.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        direction: [sn, ns]
+        piece: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-${{ matrix.direction }}-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/checkpoint
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: 16198068494
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/weights
+      - name: Integrate the signed low volume moments of every registered packet
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIECE: ${{ matrix.piece }}
+        run: |
+          set -euo pipefail
+          phys=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$phys/r623_verified_cap_synthesis.cpp" -o "$RUNNER_TEMP/cap-synth.so"
+          mkdir -p "$RUNNER_TEMP/result"
+          python - "$phys/r623_negative_material_loads.py" <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,shutil,subprocess,sys,zipfile
+          base=Path(os.environ['RUNNER_TEMP'])
+          cp=base/'checkpoint/checkpoint.json'
+          doc=json.loads(cp.read_text())
+          if len(doc['identity']['edges'])!=9:raise ValueError('wrong native edges')
+          p=int(os.environ['PIECE'])
+          left,right=doc['identity']['edges'][p:p+2]
+          rows=[r for r in doc['ledger'] if left<=r['first']<r['end']<=right]
+          if not rows or rows[0]['first']!=left or rows[-1]['end']!=right or any(a['end']!=b['first'] for a,b in zip(rows,rows[1:])):
+              raise ValueError('incomplete checkpoint chain')
+          for row in rows:
+              art=row['artifact']
+              name=base/'packet.zip'
+              endpoint='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(int(art['id']))+'/zip'
+              with name.open('wb') as f:
+                  subprocess.run(['gh','api',endpoint],stdout=f,check=True)
+              with name.open('rb') as f:
+                  if hashlib.file_digest(f,'sha256').hexdigest()!=art['digest']:
+                      raise ValueError('archived data digest differs')
+              tape=base/'single-packet';tape.mkdir()
+              with zipfile.ZipFile(name) as archive:
+                  for entry in archive.infolist():
+                      path=Path(entry.filename)
+                      if path.name!=entry.filename or (path.name!='blocks.json' and not (path.name.startswith('wave-') and path.suffix=='.npz')):
+                          raise ValueError('unexpected data archive member')
+                      with archive.open(entry) as src,(tape/path.name).open('wb') as out:shutil.copyfileobj(src,out)
+              name.unlink()
+              wf=list((base/'weights').rglob('installed-weights.npz'))
+              if len(wf)!=1:raise ValueError('missing unique material grid')
+              subprocess.run([sys.executable,sys.argv[1],'packet',base/'bank',tape,cp,base/'cap-synth.so',wf[0],base/'result'],check=True)
+              shutil.rmtree(tape)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-negative-material-${{ matrix.direction }}-${{ matrix.piece }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    runs-on: ubuntu-24.04
+    needs: verify
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-sn-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ck/sn
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48177949606
+          name: cap-wave-ck-ns-3930-48177949606-1
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ck/ns
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          name: negative-gauss-time-budgets-48066353946
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/gauss
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          name: r592-p46-complex-inputs
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/metric
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48181474794
+          pattern: adaptive-reference-residual-*
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: 16198068494
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/weights
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: signed-negative-material-*
+          path: ${{ runner.temp }}/bundles
+      - name: Join signed columns and the actual R607 coefficient transfer on the full material mesh
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          weights=$(find "$RUNNER_TEMP/weights" -name installed-weights.npz -type f -print -quit)
+          test -n "$weights"
+          python "$notes/r508_physical_material_integral/r623_negative_material_loads.py" join "$weights" "$RUNNER_TEMP/bundles" "$RUNNER_TEMP/verified" "$RUNNER_TEMP/bank" "$RUNNER_TEMP/gauss/negative-gauss-time-budgets.npz" "$RUNNER_TEMP/metric" "$notes" "$RUNNER_TEMP/ck" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-negative-material-loads-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 7
+          if-no-files-found: error
