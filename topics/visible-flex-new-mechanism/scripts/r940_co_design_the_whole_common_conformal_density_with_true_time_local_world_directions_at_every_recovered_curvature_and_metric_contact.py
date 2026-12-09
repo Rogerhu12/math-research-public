@@ -40,7 +40,7 @@ def quadratic(v):
 
 def add_pair_nodes(rows,ids,j,f,raw,world,n):
     # raw is the physical-site covector before the shared period retraction.
-    for d in range(2):
+    for d in range(len(world)):
         for side,w in ((0,1-f),(1,f)):
             coefficient=w*np.einsum('ni,ni->n',raw,world[d,j+side,:raw.shape[-1]])
             rows[ids,d*n+j+side]+=coefficient
@@ -61,8 +61,41 @@ class Data:
         self.t=bank['times'];n=self.n=len(self.t);self.shape=tuple(bank['shape'])
         self.nm=3*np.prod(self.shape);nw=self.nm+3
         self.world=np.array([np.c_[d['xyz'].transpose(0,3,1,2).reshape(n,-1),d['return_derivative']] for d in (self.raw,second)])
+        # Add real smooth directions from the measured near-contact and spectral cones.
+        # The extra columns depend on the local curved shape and cover their entire spatial support.
+        g=self.geo;jt=g['times'][g['time_index']];ht=held['times'][held['time_index']]
+        K1,K2=np.meshgrid(np.arange(self.shape[0]),np.arange(self.shape[1]),indexing='ij')
+        filt=(1+3*np.sin(np.pi*K1/self.shape[0])**2+3*np.sin(np.pi*K2/self.shape[1])**2)**-1.5
+        def smooth(rows):
+            v=rows.reshape(-1,3,*self.shape)
+            return np.fft.ifft2(np.fft.fft2(v,axes=(-2,-1))*filt,axes=(-2,-1)).real.reshape(-1,self.nm)
+        lifted=[]
+        rawgj=g['jacobian'];rg=g['value'];kin=g['kind'];hg=held['A'];hh=held['jacobian']
+        for i,t in enumerate(self.t):
+            width=max(t-self.t[max(0,i-1)],self.t[min(n-1,i+1)]-t)
+            gi=np.flatnonzero(abs(jt-t)<=width+.00000001);hi=np.flatnonzero(abs(ht-t)<=width+.00000001)
+            blocks=[]
+            for kind in (0,1):
+                ids=gi[kin[gi]==kind]
+                if len(ids):
+                    ids=ids[np.argsort(-rg[ids])[:40]]
+                    blocks.append(smooth(rawgj[ids,:self.nm]))
+            lam,U=np.linalg.eigh(hg[hi]);score=np.max(abs(lam-1),axis=1)
+            ii=np.argsort(-score)[:80];sid=hi[ii];vv=U[ii,:,np.argmax(abs(lam[ii]-1),axis=1)]
+            metric_rows=np.einsum('nk,nki->ni',quadratic(vv),hh[sid,:,:self.nm])
+            blocks.append(smooth(metric_rows))
+            A=np.vstack([v/np.maximum(np.linalg.norm(v,axis=1,keepdims=True),1e-12) for v in blocks])
+            _,sing,V=np.linalg.svd(A,full_matrices=False);P=smooth(V[:5])
+            maxabs=np.max(abs(P),axis=1)
+            if np.min(maxabs)<=1e-12:raise ArithmeticError('degenerate measured geometry basis')
+            P=.0024*P/maxabs[:,None]
+            a=np.load(p/f'sparse-actual-phase-{i:02d}-metric-frame-and-global-multipliers.npz')
+            ret=-np.linalg.solve(a['eq'][:,-3:],a['eq'][:,:self.nm]@P.T).T
+            lifted.append(np.c_[P,ret])
+        self.world=np.concatenate((self.world,np.array(lifted).swapaxes(0,1)),axis=0)
+        self.nd=len(self.world)
         self.k=self.c['density_frequencies'];self.nc=len(self.c['density_coefficients'])
-        self.d0=2*n;self.sc=self.d0+self.nc;self.chart=self.sc+3;self.translation=self.chart+1
+        self.d0=self.nd*n;self.sc=self.d0+self.nc;self.chart=self.sc+3;self.translation=self.chart+1
         self.capcol=self.translation+2;self.eps=self.capcol+1;self.wave=self.eps+1;self.size=self.wave+1
         g,ch,props=forward_forms(self.raw,self.c,self.z)
         Q=np.linalg.inv(np.linalg.cholesky(g));Qt=Q.swapaxes(1,2)
@@ -87,10 +120,10 @@ class Data:
             ret=np.zeros((nw,3));ret[-3:]=np.linalg.inv(a['eq'][:,-3:])
             self.Wmat.append([pack(true_velocity(st,a,v,Q[:self.n0])) for v in self.world[:,i]])
             self.Rmat.append([pack(true_velocity(st,a,v,Q[:self.n0])) for v in ret.T])
-            for d in range(2): self.P[i*nw:(i+1)*nw,d*n+i]=self.world[d,i]
+            for d in range(self.nd): self.P[i*nw:(i+1)*nw,d*n+i]=self.world[d,i]
             self.P[i*nw:(i+1)*nw,self.sc:self.sc+3]=ret
         self.P[-4:-2,self.translation:self.translation+2]=np.eye(2);self.P[-2,self.capcol]=1
-        self.Wmat=np.array(self.Wmat).transpose(0,2,3,1).reshape(-1,3,2)
+        self.Wmat=np.array(self.Wmat).transpose(0,2,3,1).reshape(-1,3,self.nd)
         self.Rmat=np.array(self.Rmat).transpose(0,2,3,1).reshape(-1,3,3)
         self.threshold=np.max(abs(np.linalg.eigvalsh(self.A[:,[0,1,1,2]].reshape(-1,2,2))-1))
         L,wr,_,_,_=fixed_constraints(self.ep,self.phases,self.cap,
@@ -134,7 +167,7 @@ class Data:
             D=np.zeros((len(w),self.size),complex)
             for i in ids:
                 j=m['knots_index'][i]
-                for d in range(2):
+                for d in range(self.nd):
                     for s in range(2):
                         D[i,d*self.n+j+s]=m['knots_weights'][i,s]*(m['derivative'][i,h]@self.world[d,j+s,:self.nm])
                 D[i,self.sc:self.sc+3]=self.me['derivative'][i,h]
@@ -143,8 +176,8 @@ class Data:
 
     def tensor_delta(self,x):
         n=self.n;old=n*self.n0
-        alpha=x[:2*n].reshape(2,n)
-        first=np.einsum('npkd,dn->npk',self.Wmat.reshape(n,self.n0,3,2),alpha).reshape(-1,3)
+        alpha=x[:self.d0].reshape(self.nd,n)
+        first=np.einsum('npkd,dn->npk',self.Wmat.reshape(n,self.n0,3,self.nd),alpha).reshape(-1,3)
         first+=self.Rmat@x[self.sc:self.sc+3]
         j,f=split(self.t,self.time[old:])
         q=np.einsum('dn,dni->ni',alpha,self.world[:,:,:self.nm])
@@ -160,7 +193,7 @@ class Data:
         row=np.zeros((len(ids),self.size));a=np.flatnonzero(ids<old);b=np.flatnonzero(ids>=old)
         if len(a):
             i=ids[a];t=i//self.n0
-            for d in range(2):row[a,d*self.n+t]=sign*np.einsum('np,np->n',v3[a],self.Wmat[i,:,d])
+            for d in range(self.nd):row[a,d*self.n+t]=sign*np.einsum('np,np->n',v3[a],self.Wmat[i,:,d])
             row[a,self.sc:self.sc+3]=sign*np.einsum('nk,nki->ni',v3[a],self.Rmat[i])
         if len(b):
             j,f=split(self.t,self.time[ids[b]]);r=np.einsum('nk,nki->ni',v3[b],self.Jbig[ids[b]-old])
@@ -176,7 +209,7 @@ class Data:
     def solve(self,prefix):
         n=self.n;x=np.zeros(self.size);x[self.wave]=1;e0=self.threshold
         objective=np.zeros(self.size);objective[self.eps]=1;objective[self.wave]=.08
-        bounds=[(-.2,.7)]*(2*n)+[(-.0018/(1+np.linalg.norm(k)**2),.0018/(1+np.linalg.norm(k)**2)) for k in np.tile(self.k,(2,1))]
+        bounds=[(-.2,.7)]*(2*n)+[(-.42,.42)]*((self.nd-2)*n)+[(-.0018/(1+np.linalg.norm(k)**2),.0018/(1+np.linalg.norm(k)**2)) for k in np.tile(self.k,(2,1))]
         bounds += [(-1/512,1/512)]*2+[(-1/256,1/256),(-.8,1.)]+[(-.0005,.0005)]*2+[(-.0015,.0015),(-.08,.001),(.5,1.)]
         if len(bounds)!=len(x):raise AssertionError('inconsistent decision variable count')
         fixed=vstack(self.M,format='csr');fr=np.concatenate(self.b);self.M=[fixed];self.b=[fr]
@@ -199,7 +232,7 @@ class Data:
             history.append([it,metric,actualwave,rv])
             if it and metric<e0 and actualwave<1 and rv<3e-7 and (best is None or cost<best[0]):
                 best=cost,metric,actualwave
-                a=self.raw.copy();physical=np.einsum('dn,dni->ni',x[:2*n].reshape(2,n),self.world)
+                a=self.raw.copy();physical=np.einsum('dn,dni->ni',x[:self.d0].reshape(self.nd,n),self.world)
                 a['xyz']=physical[:,:self.nm].reshape(n,3,*self.shape).transpose(0,2,3,1);a['return_derivative']=physical[:,-3:]
                 a['shared_period_area_increment']=x[self.sc:self.sc+3];a['relative_cap']=x[self.capcol]
                 a['extra_chart_coefficients']=a['extra_chart_coefficients']*x[self.chart]
@@ -213,7 +246,7 @@ class Data:
                 print('actual joint solve terminated',sol.message,flush=True);break
             x=sol.x
         return dict(retained=best is not None,best=best,history=history,original=e0,
-            actual_geometry_rows=len(self.geo['value']),full_density_coefficients=self.nc,
+            actual_geometry_rows=len(self.geo['value']),full_density_coefficients=self.nc,independent_physical_clock_blocks=self.nd*self.n,
             fixed_intrinsic_work_curvature=self.curvature_work,full_metric_matrices=len(self.A),physical_wave_rows=len(self.waveD))
 
 
