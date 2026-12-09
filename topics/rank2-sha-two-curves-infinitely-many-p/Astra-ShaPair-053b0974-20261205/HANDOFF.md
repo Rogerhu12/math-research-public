@@ -4,7 +4,7 @@
 
 原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并控制剩余完整主部。**两个目标均未完成，持续研究。** 局部条件始终为通常Kummer像。
 
-root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真正usual桥；literature推进Hamilton原行与共同算术源；global依根18独审并推进全jet比较。完整旧结论、所有文献与规则收据在[截至194交接](notes/handoff-through-the-integral-positive-katz-comparison-194-20261209.md)及其逐级归档。[完整证明索引](results.md)、[准确未解项](open.md)。新证明在results/，旧122–134 proofs路径保留；不重做已登记结果。
+root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真正usual桥；literature推进Hamilton原行与共同算术源；global依根18独审并推进全jet比较。完整旧结论、所有文献与规则收据在[截至199交接](notes/handoff-through-the-two-complete-original-norm-products-199-20261209.md)及其逐级归档。[完整证明索引](results.md)、[准确未解项](open.md)。新证明在results/，旧122–134 proofs路径保留；不重做已登记结果。
 
 ## 开工文献核查与新来源
 
@@ -18,27 +18,25 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 
 ## 当前可直接使用的原接口
 
-176/182/187/192：原两Hamilton rows的通常二阶矩M_d非零即对应Q上usual完整p主部有限，正估值允许；192把个别与disc3 joint测试扩至全部足够大ordinary p。Castella真实ν^c、BK局部条件、tame inertia及混合符号quartic根α′²=α_Aα_B都保。原joint整数S_r有全深p^{r−1}比较；R165权一regularity与R183的额外subray未扩。
+176/182/187/192：原两Hamilton通常二阶矩M_d非零即对应Q上usual完整p主部有限，正价允许；192把两原及disc3 joint测试扩至全部大ordinary p。真实ν^c/BK/tame inertia、混合quartic root和全old/primitive因子保留。原joint整数有p^{r−1}全深比较。R165权一和R183额外subray不扩。
 
-187/189–191：原left A与η-right mean B是固定有理数；全部imprimitive、old labels、真实(t,2t,t)热导数及共同period保留。两B对全大4|t同时非零，既约分子高度各≤2tlogt+O(t)，坏usual迫p^{3h}整除。固定calibration外O(√X)为unit，例外估值统一有界，薄集不冒称Sha例外集。191真全jet给精确vpB=vpNhat，逐p有限2≤k_d≤2(p−1)+O(p/logp)，仍不知k_d=2。共同κ消去不减少已支付的九块native预算。
+189–193：原固定有理A、右均值B对全大4|t非零，height各≤2tlogt+O(t)，坏usual迫3h；真full jet给有限k_d但不知等2。193保持actual right、完整旧交项及先消共同period，整Λ理想(n_d)=(r_d Km)，全ordinary k_d=ordKm且vM_d=v[T²]Km+v r_d(0)，容∞。r_d(0)非零、估值统一有界，外O(√X)为unit，calibration薄集不是Sha例外集。共同κ不减已付九块native成本。
 
-193（178d40e7）：保持同actual right，仅校准left；CST完整旧形式保交项、BK共同complex/p-adic periods先消。整Λ式n_d²Kη²Jη=r_d²Km²Jm及正常性给(n_d)=(r_d Km)。全大ordinary k_d=ordKm，且vπM_d=vπ[T²]Km+vπr_d(0)，容∞；r_d(0)非零、估值统一有界且外O(√X)为unit。
+195（e303a75c，f95b69bf尾注明确local）：固定E′:y²=x³+3x、同一j_S-plus整向量和sphere阵，两旧±号给两原一阶。三个旧local functional products非零；只有donor global period非零，两target global sums全零。完整Λ理想(Θ_a²)=(K137ι)、(Θ_c²)=(K219)，原M价=calibration+2vΘ′。j反射使中心一阶和除i为整数S_{λ,r}；Θ′≡i(1−p/α²)α^{−r}S modp^{r−1}。任一层不整除给对应原whole usual有限。正Katz阶偶数不强迫Θ阶1。
 
-184/186/188/194（457b64e5）：真实Hilbert Π_T与D=Qζ12、全old norm shell与双auxiliary完整trace保留。194在p≡1 mod12及13通过两个真实ordinary竖直塔和共同代数归一定原反角正号3H(X,X⁻¹)=P_F73(X)P_F73(X⁻¹)，故保p^e全精度；CV任意compact-level和CH5.1–2已亲读。固定157/13有限数据只定共同源的号，不凭样本推广非零。
+196（937c5726）：原R167:+30003x、非pure old向量和两个不等宽chart保留；全compact类型无重先给共同toric scalar，两个真参考中心与BK范数unit，固定有理原chart精确读joint整数一阶。实际j137运载、reachable fibers、T5/CV给全大ordinary whole joint μ0。Tate typeIII/导子2^5和Hansen含residue2已补核；未给中心一阶非零。
 
-195：共同固定有理quartic曲线E′:y²=x³+3x及一j_S-plus整向量，以同一sphere array的两旧±号得到两个原测试。θ与λ=1,a,c对应(E3,E1)、(E411,E137)、(E219,E73)三个Artin product，reference均以Tunnell值证非零。完整Λ理想(Θ_a²)=(K137ι)、(Θ_c²)=(K219)；原通常M的价=calibration价+2vΘ′(0)。实际j反射将中心一阶和除i变成整数S_{λ,r}，真ordinary递推给Θ′(0)≡i(1−p/α²)α^{−r}S_{λ,r} modp^{r−1}。任一层不整除即对应原whole usual primary有限；全大ordinary的正Katz阶为偶数。未证无穷p一阶非零。
+197（f28cbb32）：原219 full Hilbert正对角4H=3S73T219，T219²=16qK219K219*，S73的明确norm-line在target乘积消去，给H+²=(12q)²(K73K219)(K73K219)*。同一fixed13塔、三套norm169 arrays及12根排坏界定所有原generic study型的正/反角号，含惯性p；mixed与原Θ[x²]=3T219[x²]保全p^e深度。有限certificate只定号。
 
-196：保持原R167的disc3表示E′:+30003x、原非pure向量及两个不等宽chart；全old compact类型无重与toric Hom唯一性先给同一H_t。真实参考中心都是有限P(1/barπ)，非零常数，外O(√X)为unit；同一BK范数b_t为unit。由真热导数与197以前的192 joint桥，原固定有理A_t、B_t,1及αA_t+B_t,c的截断价同原joint整数一阶测试。实际old j137运载、reachable norm fiber、T5和CV还给全大ordinary原joint测度μ=0；未给指定一阶非零。dyadic conductor5补了Tate完整小计算，Hansen含p2。
+198（f95b69bf）：同原odd测度、同α和center在每角开球模p独立，四旧norm扭由T5/T97分开；CV全纤维和非p-rational整数平移给全部Hasse导数在Fp(T)独立/超越。原中心首项仍可能零。
 
-197：原219 Hilbert正对角4H(X,X)=3S(X)T3(X)，两者是真Gaussian full periods；T3²=16qK219K219*，S²带明确norm-line项，乘target后消去给H+²=(12q)²(K73K219)(K73K219)*。同一fixed13塔和三组真实norm169数组定两完整号，原反角3H(X,X⁻¹)=PF73(X)PF73(X⁻¹)现覆盖所有原generic study型，包括惯性p。12个primitive13点中至多4+2坏点的准确界保全p^e精度；mixed与Θ[x²]=3T3[x²]读取原usual接口。代码与独立精确certificate已核，有限数据只定号，不证明跨p非零。
+199（5fb40ca1）：同一quartic三项j_S-plus整向量，给p-independent B_a,q、B_c,q∈Fq×；完整中心平方4A0²q K_{λκ}K_λ*。ordinary全usual长≤v_m(JB²)，inert首digit非零给对应原whole primary零。每norm-q右理想γ=X+Yj取同Q=X²+3Y²∈Z[i]，B²=∏(Q/Qbar)^F；十二right units、两horizontal零权、0/0时Q=qζ及µ4/j反号零权均核。旧219精确9N1 JB_c²=A0²N219 J旧B²。joint order非tight足够，尚未证明。
 
-198：R195同一α下四真字符行及共同中心−h，给两原odd测度在每个角开球均非零且互相独立。旧norm扭σ/ρ由T5、T97四联合特征值分离；CV真compact-open与非p-rational有限整数平移给全部Hasse导数在Fp(T)上线性独立，故任非零常数线性组合超越。原Θ′(0)完全未换，但超越、μ0和每开球满秩都未给它在中心非零。195审阅尾注已明确‘三旧local functionals非零’，原两个global target unshifted sums仍全零。
-
-199：同一原quartic有理表示上的三summand j_S-plus向量，给两个与study p无关的B_a,q、B_c,q∈Fq×。完整中心平方=4A0²q K_{λκ}K_λ*；ordinary全usual长度≤v_m(JB²)，inert首digit非零给对应原whole primary零。固定O_disc3每norm-q右理想取γ=X+Yj，Q=X²+3Y²∈Z[i]；右units不改Q/Qbar，0/0行由Q=qζ及真µ4/j对称迫整权0，水平两行亦零。故B_λ,q²=∏(Q/Qbar)^{Fλ(γ)}，两行完全同sphere/范数式，仅旧±权不同。旧219完整9N1 JB_c²=A0²N219 J旧B²全精度。joint order非tight足够但未证明。
+200：原137在同一Hilbert源用一个norm137²旧星；Gaussian两个split137星与F的138-neighbor惰性星各raw因子137。4H137+=3S137T411、3H137anti=PF137PF137*及绝对Katz范数全成立；同fixed13塔及q′61符号+的真实−12水平因子定全号。mixed=3(a+2)[x²]S137(x+y)²，Θ137[x²]=3S137[x²]，与197在同q ray给两原usual首digit接口。F3 ramified新符号经a3=0 spherical self-twist明证抵消；新表/全部67,564,800项和独立norm证书核过。仍无inf-p非零。
 
 ## 正在接续
 
-193/194已推且source67两仓实际pull已成功。195全文经root/literature独审后发布；196经root/original独审后发布，197经root/global独审及独立有限证书核算后发布。198已root/global独审发布；199共同真实Gaussian二次范数乘积和两型usual桥已root/original审毕发布，200原137 Hilbert两角全文独审，201继续同源较低权端点；未冻结部分不作已证调用。
+193/194已推且source67两仓实际pull已成功。195全文经root/literature独审后发布；196经root/original独审后发布，197经root/global独审及独立有限证书核算后发布。198已root/global独审发布；199共同真实Gaussian二次范数乘积和两型usual桥已root/original审毕发布，200原137 Hilbert两角全文与新certificate独审后发布，201继续同源较低权端点，202核固定三标有理Hecke范数；未冻结部分不作已证调用。
 
 九块Padé非零阶、J=O(L)、Smith及全部成本已登记；J+1≥9(L+1)，L=J不合法。native逐行gcd不控制高Smith与p变权。第一目标只需无穷不同p至少一原M∈Qp非零；当前未证明，持续推进。
 
@@ -55,6 +53,6 @@ root唯一tree/ref/issue写者；original推进原辅助周期、全谱及其真
 source67 run48280503698/job148221481712真实partial clone/pull成功，root10:29:35全文读日志，clean，三规则不变；精确收据见[source67](notes/source-sync67-and-the-two-original-integral-first-moments-20261209.md)。source66全题103条/101外会子树同，九issue仅本会三新增；私三变化H与原E219 R552–556全文已读。source67全题目录/九issue/私两变化H全读，外101会与原E219子树不变；母R1515全文只作异曲线输入，未用300文件截断作全目录。下次actual截止11:24:14/11:27:19 UTC，source68拟11:05前请求。每pull后读规则差异；API head和请求不计pull。
 
 native source66及10:22重试仍执行前失败。根17小文本fallback，fresh-head/own-H lease/force:false；非快进立即fresh-parent重建，不改他会。根12不添审批门；H<10KB、MD<100KB、log≤四内容行；凭据仅CLI瞬时。
-- api_fallback_checked_commit: a5ad2310b671c55669eed92d1bde791bf2c4feac
-- api_fallback_checked_utc: 2026-12-09 10:38:43 UTC
+- api_fallback_checked_commit: ca3f443eb8df42a461c236f143ee0eca5852c369
+- api_fallback_checked_utc: 2026-12-09 10:43:54 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

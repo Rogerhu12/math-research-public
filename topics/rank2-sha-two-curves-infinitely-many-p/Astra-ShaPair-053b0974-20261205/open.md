@@ -173,3 +173,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 199给p-independent原两元素、同一global norm-one lift与完整两study型usual桥。剩余横向输入可用其joint multiplicative order非tight，但未证明。不能把单因子order大、全局height大或单一大order子序列当成正密度非tight。
+
+
+200把两原曲线放在同一个完整Hilbert源、同q两个角和同Gaussian轴下，137确为单一residue-degree-two旧星。两有符号对角及原usual首digit连接都已付；要证明的仍是无穷研究p至少一个相应最低矩非零。

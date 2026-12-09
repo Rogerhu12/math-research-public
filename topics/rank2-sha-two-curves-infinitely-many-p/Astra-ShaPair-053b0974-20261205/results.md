@@ -757,3 +757,8 @@
 ## R57.199：两原完整辅助乘积与一个整四元数范数球面
 
 [完整证明](results/R57-one-hundred-ninety-ninth-supplement-two-complete-auxiliary-prime-products-on-one-integral-quaternion-norm-shell.md)。同一固定原quartic表示、同一norm-q右理想阵以两old signs产生真实B_a,q、B_c,q；绝对平方4A0²q K_{λκ}K_λ*给两型通常Selmer控制。其平方皆为同一个Gaussian二次范数Q=X²+3Y²的完整权乘积∏(Q/Qbar)^F；所有0/0与水平行的整权确零，十二right units不影响定义。原219旧完整乘积有9N1/A0²N219精确平方接口。只将目标转成真实joint order不紧性，未证该不紧性。
+
+
+## R57.200：单一137度二旧星与两原同Hilbert源的Hessian
+
+[完整证明](results/R57-two-hundredth-supplement-one-degree-two-137-star-and-the-two-original-hilbert-hessians.md)；[新有限证书代码](scripts/r200-the-inert-in-real-quadratic-137-star-and-the-two-gaussian-frames.mjs)。原137只取一个norm137² Hilbert旧星，Gaussian两split137与F惰性138-neighbor测试保绝对raw因子。完整4H+=3S137T411、3Hanti=PF137PF137*与mixed/one-axis读取在所有good study型成立；固定13²和q61新表仅定号。F3实际新角色的符号由a3=0自扭补明。root/literature全文独审，新67,564,800项、整数四元数各表和独立cyclotomic norm核算通过。
