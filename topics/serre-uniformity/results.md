@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows**（已证明）：[完整证明](notes/2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows.md)。固定β、s及同一两C行，p+1=6k，h+三trace集精确为D_k(X,D)=0,±a（a²=3D^k），各k个不同Fp根，合并D_{3k}全裂简单。Newton首差给同一cyclotomic p位vπC=k、vπB=2k，B/C²≡binom(2k,k)^{-1} modπ；早期coeff仅modp零而vπ(p)=p−1>2k，故首位严格。此只付base-p结构，不把Fp矩或p-adic赋值移至external q；G12同频ideal(B,C)单位仍开，不新增原p覆盖。
+
 - **R2119-rational-polarization-degrees-detecting-the-original-cartan-levels**（已证明）：[完整证明](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)。同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。
 
 - **R2119-small-inert-prime-generators-for-the-entire-projective-ray-component**（已证明）：[完整证明](results/R2119-small-inert-prime-generators-for-the-entire-projective-ray-component.md)。任S真极的p-split exponent-p ray群C_S，其整个W-isotypic（包括T(E_tors)之外的类域商）由r≤⌊[SL₂:Γ0(N_pg∏S q²)]/(6·2^e)⌋、r∤pL且K惰的理想类W投影生成。每r至多供一个W，无GRH/类数前件。任ray ψ给真实dual-number全局变形，p-split使局部strict常值；good-p用FL底层cokernel、长度与Nakayama给全系数trace=T_p且导数零，非quadratic用实际weak type Rτ→k→k[ε]、CDT/Savitt与Up0。Hecke导数、共同AL号及Sturm检测整个Hom空间。恢复实际Φ另需Φ在p split（非quadratic为ν_p>h）；原导子仍可变，不计绝对排除。

@@ -50,7 +50,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **R2119-rational-polarization-degrees-detecting-the-original-cartan-levels**（已证明）：[完整证明](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)。同一原E及χ、真实已达N上的tracezero graph给Q面Bτ，全部Q极化精确对应a,b>0且a≡ub modN、degλ=(ab)²；每p处u非平方，故有deg=m⁴极化当且仅N|m，整个原同χ层积由该未标记Q面内在恢复。可选同原E,p的τ使最小sqrt(deg)≫p/logp；同K=Q√−d可同时选τ²=−d给≥(N−1)/d，p3mod4及p5mod8分别有精确p−1、(p−1)/2。Serre uniformity反向用Arai全小素深度与旧c(B)|2M²造有界第四幂度Q极化，得到新的数值等价接口。几何主极化/二次扩域不付Q上界；R上显式反例和GR高度依赖均已保留，未解决G1。
 
+## G12固定行的已证特征p结构（外素共同单位未付）
+
+**2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows**（已证明）：[完整证明](notes/2026-12-09-the-three-fixed-dickson-fibers-behind-the-two-cartan-rows.md)。固定β、s及同一两C行，p+1=6k，h+三trace集精确为D_k(X,D)=0,±a（a²=3D^k），各k个不同Fp根，合并D_{3k}全裂简单。Newton首差给同一cyclotomic p位vπC=k、vπB=2k，B/C²≡binom(2k,k)^{-1} modπ；早期coeff仅modp零而vπ(p)=p−1>2k，故首位严格。此只付base-p结构，不把Fp矩或p-adic赋值移至external q；G12同频ideal(B,C)单位仍开，不新增原p覆盖。
+
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-fixed_dickson_fibers_and_first_digits-9ce7aa407dc5.md](notes/2026-12-08-GAPS-before-fixed_dickson_fibers_and_first_digits-9ce7aa407dc5.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-rational_polarization_degree_spectrum-e4fbb3f7823d.md](notes/2026-12-08-GAPS-before-rational_polarization_degree_spectrum-e4fbb3f7823d.md)；未付量词均保留。
 
@@ -65,8 +71,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md](notes/2026-12-08-GAPS-before-first_exit_all_levels_sturm-2e29d9124338.md)；未付量词均保留。
 
 **R2119-first-exit-and-all-levels-at-the-lowered-sturm-window**（已证明）：[完整证明](results/R2119-first-exit-and-all-levels-at-the-lowered-sturm-window.md)。任原异常p的最高h，以E0在全真pole乘法归一，N_pg为全部潜好导子，T_p={q:v_p(−v_qJ)=h}，L_p=N_pg∏_{T_p}q²、B_p=⌊[SL₂:Γ0(L_p)]/6⌋。真实E0及旋转自扭的有限Hecke点在p^{h+1}同一L_p；Katz weight2 θ无核与饱和对偶格补齐good-p系数，非quadratic类型由既付CDT/Savitt的p²型和U_p=0付。首退出强≤B_p惰素：good trace精确h或已移出的deep pole有v_p(q+1)=h。对全部实际K的真实复共轭sign投影，首逃在联合2幂域仍满，得全部最高层乘积N_all<B_p；若小的遗漏pole在所有K split，再得N_all≤2^{ω(N_all)}√B_p。同K有2N_K−1≤B_p及无小共振pole时N_K²≤4B_p。允许任多deep poles、任K和类数；不把变化的B_p当绝对界。
-
-此前完整页面保存在[2026-12-08-GAPS-before-tame_torsion_abelian_sylows-ef15e92f7384.md](notes/2026-12-08-GAPS-before-tame_torsion_abelian_sylows-ef15e92f7384.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
