@@ -1,0 +1,69 @@
+name: E68 complete two-temporal roots and signed constraint columns audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/exact-nearby-e68-r624-two-temporal-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-pull-and-directed-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R632-the-two-signed-columns-in-the-continuous-material-equation.mjs
+      - name: Actual pull and immediate rule-difference gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import subprocess,datetime,urllib.request,os,json,base64,difflib
+          def g(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          def api(path):
+              request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(request,timeout=45) as response: return json.load(response)
+          head=g('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=g('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  old=base64.b64decode(api('/git/blobs/'+want)['content']).decode()
+                  new=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(old.splitlines(True),new.splitlines(True),fromfile='last-read/'+path,tofile='current/'+path)),flush=True)
+                  raise SystemExit('Changed instructions: read differences before proceeding')
+          tree=api('/git/commits/'+head)['tree']['sha']
+          for name in ['topics','visible-flex-exact-nearby']:
+              tree=next(x['sha'] for x in api('/git/trees/'+tree)['tree'] if x['path']==name and x['type']=='tree')
+          items=api('/git/trees/'+tree+'?recursive=1')
+          if items.get('truncated'): raise SystemExit('Topic capacity response truncated')
+          blobs=[x for x in items['tree'] if x['type']=='blob']
+          size=sum(x['size'] for x in blobs)
+          print('E68_TOPIC_CAPACITY',json.dumps({'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'commit':head,'tree':tree,'files':len(blobs),'bytes':size,'remaining':200000000-size}),flush=True)
+          if size>200000000: raise SystemExit('Topic size exceeds rule')
+          checks=[
+            ('notes/2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.mjs','ed924e054b9b49775301ffc8fe5fcc58b4d83f9d'),
+            ('notes/2026-12-09-e68bc6c3-R632-the-two-signed-columns-in-the-continuous-material-equation.mjs','429d0c96ca7b0eec73ef18ab906c8e2a76d4446c')]
+          for path,want in checks:
+              got=g('rev-parse','HEAD:topics/visible-flex-exact-nearby/'+path)
+              print('E68_AUDIT_SOURCE',path,got,flush=True)
+              if got!=want: raise SystemExit('Reviewed source changed')
+          PY
+      - name: Audit the two newly proved kernels
+        run: |
+          set -euo pipefail
+          node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.mjs
+          node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R632-the-two-signed-columns-in-the-continuous-material-equation.mjs
