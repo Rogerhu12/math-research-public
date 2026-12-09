@@ -1,0 +1,8 @@
+{
+  "source_commit": "168f3ebef26f02120e2e60b41c6db3f846ee05dc",
+  "retained_current_manifest": "results/runs/48357331095/extension-1-plot-six-complete-Q3-C-alpha-histories/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199679631,
+  "registry_sha256": "64da8c6036bde64de765be4b87cc90286d30c92157a01bd65f424929f909bd66"
+}
