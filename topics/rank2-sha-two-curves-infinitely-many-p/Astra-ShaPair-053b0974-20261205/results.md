@@ -490,3 +490,8 @@
 ## 第147补篇
 
 [第147：原Miller Y在两个完整P±上分别为固定S/S′普通值比的四次幂及反向四次幂，真νS=νS′=T0使全部碰撞导数、倍点常数消去。八sheet Frobenius resultant付joint根值比μ4；六旧零极的完整双格积恰−1/(s0G(−1))。完整差=(3395/31501)^(48N)乘同一全domain上真color与Lang两个有号因子的48次；仅无权部分已固定，联合有号余积尚未落146有限候选。](results/R57-one-hundred-forty-seventh-supplement-both-complete-doubled-lang-grids-and-the-whole-signed-residue.md)
+
+
+## 第148补篇
+
+[148：原d=1完整Mellin的常数(1−barπ⁻¹)f1(O)为整单位，故R_d=F_d/(√d F1)是真Zp[[T]]比，保完整M₂非零与估值。primitive野角色以全部dyadic常数精确对应同一ordinary CM gν；两比为固定闭plus cusp cycles C137/C0、C876/(2C0)。full localized ordinary Hecke与signed homology均秩1，C0经固定T97−98及ordinary degeneracy原始性测试确为整基。quarter weights的真原比在K且非零，有完整Euler-product大小式；变分母未控，仍允许T⁴。](results/R57-one-hundred-forty-eighth-supplement-two-fixed-even-cusp-symbols-for-the-complete-original-mellin-numerators.md)
