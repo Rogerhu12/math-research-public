@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-F51-complete-primary-material-work-and-projected-forces-after-545",
+  "script": "read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_embedded_4197_field_after_completing_4436_primary_tiles_4f20805d.json",
+    "--plan-sha256",
+    "c4545ee144be3ae9a9b6edaa1fe76ead1feef770fafabe1f03aba8af691e01ba",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

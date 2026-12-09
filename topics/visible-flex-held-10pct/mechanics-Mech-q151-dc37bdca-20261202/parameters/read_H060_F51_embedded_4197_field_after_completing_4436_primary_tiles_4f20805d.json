@@ -1,0 +1,35 @@
+{
+  "schema": "q151-H060-F51-embedded-4197-point-read-v1",
+  "entry": [
+    "scripts/read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+    "f46e68c9c366c357faff1d810131f50d473039589786647837cd172bce2ef172"
+  ],
+  "physical_entry": [
+    "scripts/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+    "e0be361829ce30d2fc7809c41f1511444933bba6c19c987e9a7c09986cf5f52e"
+  ],
+  "physical_request": [
+    "parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.json",
+    "84685282b667ba3b2351d96f78247bc03020713a01c08108b13cb737ef914295"
+  ],
+  "physical_job": [
+    "parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d_job.json",
+    "93c65185fc107b25b739f2cfcd54342989044c656faa101cdebb89c83cf59957"
+  ],
+  "reader_case": "read-H060-F51-complete-primary-material-work-and-projected-forces-after-545",
+  "archive": {
+    "run_id": 48264755481,
+    "job_id": 148167279814,
+    "source_commit": "c3db2bd0d80a0e8e8389db08df2d972e90c2e0f4",
+    "archive_id": 16269416083,
+    "archive_name": "q151-extension-48264755481-1-H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint",
+    "archive_bytes": 147058375,
+    "archive_sha256": "e1832664398c4a211c4e0301bc9d8b9ead7e925f96e42c4fefc65c83fd47415e"
+  },
+  "expected_execution": [
+    48264755481,
+    148167279814,
+    "c3db2bd0d80a0e8e8389db08df2d972e90c2e0f4"
+  ],
+  "solver_step": "failure"
+}

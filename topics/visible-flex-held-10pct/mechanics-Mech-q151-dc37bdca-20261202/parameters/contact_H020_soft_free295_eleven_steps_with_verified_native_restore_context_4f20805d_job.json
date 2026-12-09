@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-eleven-steps-verified-native-summary-owner",
+  "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d.json",
+    "--plan-sha256",
+    "67bf131fa6c98e4fde86c04dd1c40b293d34ce9f63564e14e78b216b044fd348",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

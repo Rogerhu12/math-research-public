@@ -1,0 +1,22 @@
+{
+  "name": "H080-fixed-sync-return310-eleven-steps-and-13-tiles-exact-native-cycle",
+  "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_trial_tiles_with_exact_native_cycle_4f20805d.json",
+    "--request-sha256",
+    "b8350479de02e20d69dbe1fa15f7b696c9ead75cf0dc1836fe09386a55587b2f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

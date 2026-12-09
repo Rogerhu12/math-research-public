@@ -1,0 +1,276 @@
+{
+  "schema": "q151-H080-fixed-sync-return310-actual-eleven-steps-and-thirteen-trial-tiles-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 551,
+  "actual_original_receipt": {
+    "ref": "0884f274f7d6565c3ad3dd34aef273f1822d9bd5",
+    "path": "results/runs/48275867704/extension-1-read-H080-fixed-sync-return310-after-the-532-native-cycle-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "bytes": 37647,
+    "sha256": "fd8391656b0a61c647790113cb98d3522800e918b4a2bbc75a7ad0de9fda08b0",
+    "git_blob": "1220b897a59624bccee1f53e4b4f5a9bf0e4de77"
+  },
+  "physical_execution": {
+    "run_id": 48231524558,
+    "job_id": 148056342223,
+    "source_commit": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+    "archive_id": 16268630751,
+    "archive_name": "q151-extension-48231524558-1-H080-fixed-sync-return310-ten-steps-493-short-trial-tiles-native-cycle",
+    "archive_bytes": 4254541,
+    "archive_sha256": "5d0dd1bf298d149efbb4ef6453ae9b6ec055eee9d788bc73ad84e9275a3d3e77"
+  },
+  "reader_execution": {
+    "run_id": 48275867704,
+    "job_id": 148205459779,
+    "source_commit": "867cb3e8e61516f345643712b9d35bcfa23b0076",
+    "physical_request": [
+      "parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d.json",
+      "004f40f2f8f851e2cfcc11df31a848c09b9dce4663b56d0b2cdbff3d7c5198f7"
+    ],
+    "physical_job": [
+      "parameters/H080_fixed_sync_return310_continue_ten_steps_and_493_short_trial_tiles_with_exact_native_cycle_4f20805d_job.json",
+      "1ac0122b5b98b345efffc34723aaad23a141983840898c87693b33f9928e2a1b"
+    ]
+  },
+  "accepted_updates": 11,
+  "accepted_field": {
+    "x": "c85a3424d8d65be208ade5d8e990a82858eea8af4031f95507aca035c6d2aff0",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "history": [
+      {
+        "i": 0,
+        "x": "c69e8235ceddf3f87f3415c0ac9f4f9c3c39735a8d218ae506835472a574c869",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 0.000002643194593183197,
+        "residual": 0.0002790546199706752,
+        "shift": 0.00019538809879163403
+      },
+      {
+        "i": 1,
+        "x": "e80c44647f5aadbc3a6712782985df854a7763863555bd8c2b7a0ce0f32e1c21",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.00026974842008835114,
+        "shift": 27.79538029059121
+      },
+      {
+        "i": 2,
+        "x": "36b33180e8bd5831fe1c9d5aac1989d010c2931f63ad819030090cb98b106893",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.0002514862325888529,
+        "shift": 13.200200673629062
+      },
+      {
+        "i": 3,
+        "x": "f10b5c6d8705d6b9da596cff9905bb141e557310e040d379734995b7870868b3",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.00021515516839623058,
+        "shift": 6.222110123870881
+      },
+      {
+        "i": 4,
+        "x": "c49b4d5f2f7a3293fd1e4e05dba6915aac492faa2dd1375dfa7f3cd1ef4188b0",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 0.20577492781154644,
+        "residual": 0.00033378931405099417,
+        "shift": 2.6902842113381187
+      },
+      {
+        "i": 5,
+        "x": "d6bd6774671e8b6c864afa55c229830819c769eae5e8ed09613f02cb1492fca3",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.00017291757153942757,
+        "shift": 6.030203490284386
+      },
+      {
+        "i": 6,
+        "x": "749878ec6a0d2a4d9a5b961d177d2866023fff501dccedf4afb53eb0ac4b872c",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.0004883353018426263,
+        "shift": 2.0160595553954543
+      },
+      {
+        "i": 7,
+        "x": "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.0005166916127152329,
+        "shift": 1.2170973689096112
+      },
+      {
+        "i": 8,
+        "x": "1027830ec4d407f886e2199ee6a56a822818a0383f49ee16bf3c4983fefe3772",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 0.024035155112202316,
+        "residual": 0.0004558387513123626,
+        "shift": 0.07322634843373939
+      },
+      {
+        "i": 9,
+        "x": "d991e233bbee3d8f1905b0693cc7f7123dc6b8a38c37fd864787a1de72c04b2e",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 1,
+        "residual": 0.0001348164614848905,
+        "shift": 25.534564998434107
+      },
+      {
+        "i": 10,
+        "x": "c85a3424d8d65be208ade5d8e990a82858eea8af4031f95507aca035c6d2aff0",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "alpha": 0.4020857831302595,
+        "residual": 0.000040120283310410914,
+        "shift": 0.8104024462704471
+      }
+    ],
+    "state": {
+      "source": [
+        "accepted_material_field.npz",
+        676058,
+        "73cf51a8987849e0b66087f033c48f62fb3b30122c4f81827d72ebf8140977d1"
+      ],
+      "payload": [
+        "c85a3424d8d65be208ade5d8e990a82858eea8af4031f95507aca035c6d2aff0",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "bb953edcfb706e279551a67d787cbb1ee1d6397c5b2aca1e30d38a8cf0382db6",
+        "f3f3c302c3405062e1c778ceb8316aaa85d47ed13882921f4bc3ea100db26216"
+      ],
+      "radius": 0.000021279295400992608
+    }
+  },
+  "actual_measurement": {
+    "source_rule": "g5t4096",
+    "x_sha256": "c85a3424d8d65be208ade5d8e990a82858eea8af4031f95507aca035c6d2aff0",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator_identity": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+    "proper_pose": true,
+    "constraint_residual": 1.6653345369377348e-16,
+    "projected_inf": 0.000040120283310410914,
+    "membrane_J": 0.009940271530067919,
+    "bending_J": 0.09246685238471158,
+    "shell_J": 0.1024071239147795,
+    "finger_J": 0,
+    "contact_J": 0.0002924779592664854,
+    "total_potential_J": 0.10269960187404599,
+    "finger_N": [
+      13.270699397238419,
+      13.265591634018858
+    ],
+    "finger_travel_mm": [
+      0,
+      0
+    ],
+    "amplitude_ratio": 1.3959242519541866,
+    "upper_drive_torque_Nm": -0.19891783700616023,
+    "lower_drive_torque_Nm": -0.20544570220141256,
+    "drive_torque_Nm": -0.4043635392075728,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0013750043741709481,
+      "middle_max": 0.002657943142817488,
+      "exterior_min": -0.014681505752497733,
+      "exterior_max": 0.007581022543218562,
+      "interior_min": -0.008667057611297418,
+      "interior_max": 0.01930029599487043
+    }
+  },
+  "matches_accepted_field": true,
+  "pending_trial": [
+    {
+      "x": "718638de184770a7c8be239642290bc1d2056e2ec5ea155fa48ac9550c8628ce",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "rule": "g5t4096",
+      "role": "trial",
+      "uniform": {
+        "source": [
+          "original_uniform_tiles/current_source_partial.npz",
+          50732,
+          "ba64954d007b0baaa53917218308cf6a4080702d7e8aa521f047aaa239692f42"
+        ],
+        "done": 13,
+        "total": 2218,
+        "remaining": 2205,
+        "array_sha256": [
+          "23a6960a2e484be6fd75868917d57ef414a4a1697dc5e0f0fae194145ea9c1ee",
+          "c131d535ee22b9562fd48c3bbfdadf89b485e75659f8991f2e12b46698923ad9",
+          "800bf6f04eb7cb6b170139ea66121e5538e9a1c459376e4a42f6944c38deac8c"
+        ]
+      }
+    }
+  ],
+  "pending_direction": {
+    "source": [
+      "material_search_after_measured_trials/11/registered_fine_gram.npz",
+      84815,
+      "67814ffb570a8a61704bf9945326b49350e1ef1a5792769c0bb46b997fb0a0c8"
+    ],
+    "x": "c85a3424d8d65be208ade5d8e990a82858eea8af4031f95507aca035c6d2aff0",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "delta": "8c247cb2a0b7c5073a4787b001956fdddc00511f3c17f52f151b62fc9ea11fdd",
+    "projected": "530a4c810f2b1778584a8ea20e3e13bd0a8d00d29183275f1d744a1ecc28dd89",
+    "mode": "registered_fine_gram",
+    "iteration": 11,
+    "projected_work_Nmm": -1.05227362884348e-9,
+    "radius": 0.000021279295400992608
+  },
+  "pending_trial_registration": {
+    "columns": [
+      "alpha",
+      "x",
+      "d",
+      "source"
+    ],
+    "rows": [
+      [
+        1,
+        "718638de184770a7c8be239642290bc1d2056e2ec5ea155fa48ac9550c8628ce",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        [
+          "material_search_after_measured_trials/11/8c247cb2a0b7c5073a4787b001956fdddc00511f3c17f52f151b62fc9ea11fdd/trial_0x1.0000000000000p+0.npz",
+          29412,
+          "791fbfeeb258f02c60d084948baf348a5c2732141544bf2622d9e939a104c952"
+        ]
+      ]
+    ]
+  },
+  "native_cycle_delivery": {
+    "source": [
+      "H080_fixed_sync310_original_native_cycle_delivery.json",
+      3093,
+      "40e5cc36d8d2be8a6b3af79af426106669c3ef2f321ac7b5cc529480563989a4"
+    ],
+    "member_supplied": true,
+    "old_zip_recovered": false
+  },
+  "producer_stop": {
+    "H080_return310_native_cycle_outer_stop.json": {
+      "source": [
+        "H080_return310_native_cycle_outer_stop.json",
+        6192,
+        "e2b37ff1de3f338ed25c17910105b13a7ae05a63cc22082bc9f6e39e460fae35"
+      ],
+      "stop": {
+        "type": "TimeoutError",
+        "error": "Saved accepted state and any completed reference border are retained"
+      }
+    }
+  },
+  "final_comparisons": {},
+  "face_grids": {},
+  "face_comparison": null,
+  "gates": {
+    "stationarity_threshold": 0.00002,
+    "adjacent_relative_threshold": 0.02,
+    "primary_stationary": false,
+    "independent_sources_present": false,
+    "face_comparisons_present": false,
+    "complete": false
+  },
+  "next_request": [
+    "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_trial_tiles_with_exact_native_cycle_4f20805d.json",
+    "b8350479de02e20d69dbe1fa15f7b696c9ead75cf0dc1836fe09386a55587b2f"
+  ],
+  "continuation": "Use the unchanged 00f55599 worker and original three-column numerical request. Continue the saved i11 alpha=1 trial from 13/2218 material tiles; retain all previously accepted fields and completed work.",
+  "numerical_status": "Numerical evidence only; the current primary residual is above the original gate. No new convergence claim."
+}

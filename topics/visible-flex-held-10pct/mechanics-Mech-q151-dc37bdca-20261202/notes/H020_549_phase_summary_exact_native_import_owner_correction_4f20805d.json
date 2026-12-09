@@ -1,0 +1,67 @@
+{
+  "schema": "q151-H020-exact-native-import-owner-correction-v1",
+  "failed_execution": {
+    "run_id": 48275867704,
+    "source_commit": "867cb3e8e61516f345643712b9d35bcfa23b0076",
+    "case": "H020-soft-free295-eleven-steps-original-summary-and-measured-total-secants"
+  },
+  "observed_stop": {
+    "ref": "287542ddab2d06788ffce55f5daedc40c15247e2",
+    "path": "results/runs/48275867704/extension-1-H020-soft-free295-eleven-steps-original-summary-and-measured-total-secants/output/H020_full_shifted_direction_epoch_stop.json",
+    "bytes": 5625,
+    "sha256": "86dbcf7f0198ba3a7da70e8319f1493534f11e80b4e61b93ada2f27bcb05347a",
+    "git_blob": "db0aad5a390a5135c97cb1d7d70cd80d5ce3f8a8"
+  },
+  "previous_adapter": {
+    "path": "scripts/access_H020_original_839_phase_summary_from_fixed_git_4f20805d.py",
+    "bytes": 10159,
+    "sha256": "5b57cb568c10d0986bebbc67a87e4bc3150e3eee1232710e9c450c9f6d4c768f",
+    "git_blob": "aa805d7a44a6e3ca5d19f62edf9e25307d19d6a8"
+  },
+  "actual_outer": {
+    "path": "scripts/contact_H020_soft_free295_new_directions_from_verified_accepted_and_rejected_total_secants_4f20805d.py",
+    "bytes": 31368,
+    "sha256": "08a6fea430085d6606c607a63a83651475cb929eb8635ccc3779ad7693e0b231"
+  },
+  "exact_git_reader": [
+    "scripts/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "80ce9e31064ef3d2f8f55df173b10a06e67bfc294a1caf95244370c95e9cd355"
+  ],
+  "actual_native_cycle_owner": {
+    "path": "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+    "bytes": 27758,
+    "sha256": "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f",
+    "git_blob": "0a4369f00922c3ece37eb2e1be2614ac7ca321b7"
+  },
+  "evidence": [
+    "The actual outer imports the c506 worker as legacy, aliases legacy.original_cycle_access and keeps that function in the copied legacy namespace.",
+    "The c506 source itself defines original_cycle_access and its delayed_import callback. The callback code filename is c506; it is not the file of the separately reused 80ce exact_git_member reader.",
+    "The previous helper compared the intermediate delayed_import frame with 80ce and therefore did not advance to the signed K36 caller. The real stop entered the original archive downloader for 15814346332 and no summary delivery was produced.",
+    "The new parameter signs c506 independently. Runtime registration verifies that the loaded native module and the wrapped context definition have that exact source file; the hook skips only that one actual code filename and the original delayed_import function name."
+  ],
+  "unchanged": [
+    "The old 5b57 adapter and its request remain preserved; the correction has new paths and signatures.",
+    "The exact Git reader remains 80ce; original manifest and summary refs, bytes, SHA256 and Git blobs are unchanged.",
+    "The original full archive registration, member bytes/SHA, 839 target, producer, plan and endpoint checks are unchanged.",
+    "The assembly compiled filename, run function and complete archive/member fromlist remain exact; no wider stack scan or canonical archive mutation is introduced.",
+    "The same private module proxy, native aliases, one-member view and exit delegation are retained. Original scientific fields, trial arrays, cursors, acceptance and numerical algorithms are not edited."
+  ],
+  "new_helper": {
+    "path": "scripts/access_H020_original_839_phase_summary_through_the_verified_restore_context_4f20805d.py",
+    "bytes": 10876,
+    "sha256": "6de231d83b891f26e29c1a61a977e6d1efa6df29270d4f2c3952aa9698c65e0f",
+    "git_blob": "a56f1e3660f60626acb4b714337dd13b7eb578a2"
+  },
+  "new_request": {
+    "path": "parameters/access_H020_original_839_phase_summary_through_the_verified_restore_context_4f20805d.json",
+    "bytes": 4091,
+    "sha256": "8fdfa3e9559ada6062ea638e9a81df786d7460c5558f8e7f1b75ff2887fa1995",
+    "git_blob": "21ffcb16309469d79922f56fb60a05f8f8aac841"
+  },
+  "validation": {
+    "static_source_comparison": true,
+    "python_execution": false,
+    "new_numerical_work": false,
+    "main_or_dispatch_changed": false
+  }
+}

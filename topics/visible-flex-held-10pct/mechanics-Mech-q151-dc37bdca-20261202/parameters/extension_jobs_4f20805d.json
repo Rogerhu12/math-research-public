@@ -1,33 +1,51 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 550,
+  "batch": 551,
   "jobs": [
     {
-      "name": "H080-soft-free265-continue-the-retained-field-in-explicit-physical-coordinates",
-      "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+      "name": "read-H060-F51-complete-primary-material-work-and-projected-forces-after-545",
+      "script": "read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free265_from_retained_field_in_explicit_physical_coordinates_4f20805d.json",
+        "{task}/parameters/read_H060_F51_embedded_4197_field_after_completing_4436_primary_tiles_4f20805d.json",
         "--plan-sha256",
-        "7100134dc56590dcd33e2bdbc2da1fa3b6b691384bccf950a91526cc7c5fd2e4",
-        "--cache",
-        "{cache}",
+        "c4545ee144be3ae9a9b6edaa1fe76ead1feef770fafabe1f03aba8af691e01ba",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     },
     {
-      "name": "H080-soft-free275-continue-the-retained-field-in-explicit-physical-coordinates",
-      "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+      "name": "H080-fixed-sync-return310-eleven-steps-and-13-tiles-exact-native-cycle",
+      "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_trial_tiles_with_exact_native_cycle_4f20805d.json",
+        "--request-sha256",
+        "b8350479de02e20d69dbe1fa15f7b696c9ead75cf0dc1836fe09386a55587b2f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H020-soft-free295-eleven-steps-verified-native-summary-owner",
+      "script": "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_eleven_steps_with_verified_native_restore_context_4f20805d.json",
         "--plan-sha256",
-        "82748f31764383b7ffd57e34152233c96fa0601bd0592eeec5d5b303046f912d",
+        "67bf131fa6c98e4fde86c04dd1c40b293d34ce9f63564e14e78b216b044fd348",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -35,7 +53,11 @@
         "--out",
         "{out}",
         "--minutes",
-        "270"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]
