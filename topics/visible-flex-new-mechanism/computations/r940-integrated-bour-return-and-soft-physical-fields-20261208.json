@@ -933,6 +933,14 @@
       "topics/visible-flex-new-mechanism/scripts/r940_scale_each_actual_world_section_and_solve_its_complete_positive_common_tensor_with_unlinearized_spectral_and_contact_constraints.py",
       "c649dfd1cce1bc7cf95c99ee96065faf597e964d"
     ],
+    "full_physical_mixture_simplex.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_a_single_convex_combination_of_actual_world_tori_at_each_time_and_bound_the_entire_material_gram_on_both_sides_before_the_finite_step.py",
+      "0dafa70f0a254f34e1c247be21726850dcc7fa4e"
+    ],
+    "world_covector_harmonic_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_both_ends_and_the_full_registered_torus_with_preconditioned_world_covectors_for_strain_focal_and_nonlocal_contact_rows.py",
+      "158e0aadc490dbe2b744724e4fe3aa7680e8f59d"
+    ],
     "complete_static_harmonic_torus_reach.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_surface_of_the_new_jointly_scaled_harmonic_torus_by_actual_bernstein_focal_and_global_double_normal_covers.py",
       "f3cca74e60ffb3f229db5b21d5404bd297bda937"
