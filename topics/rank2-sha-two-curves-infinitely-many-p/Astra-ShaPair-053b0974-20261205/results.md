@@ -99,3 +99,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.230：任宽shifted square Kummer列和实际CM Hecke矩阵
 
 [完整证明](results/R57-two-hundred-thirtieth-supplement-a-shifted-square-index-kummer-theorem-and-its-full-hecke-matrix-on-the-cm-jacobian.md)及[有限checker](scripts/r230-leading-shift-prime-and-four-ideal-multiplicities.mjs)。fresh最大shift范数及gcd(k,z)隔离所有低shell；结合已登记square subgroup，任有限two-row shifts的非零组合有无限Kummer秩。有限old kernels给任宽独立列，在实际同J_l上所有Hecke CM点/character pairing显式保原d。列差满秩可证点族modp独立，但杀原d；两固定specified characters的raw读数在H=1+xR1+yR2全满，修正后全部仍同8M²原d。root全actual包24768B及script读，不把辅助prime定量当原study无限非零。
+
+
+## R57.233：原第一tame商与single-Y固定幂Gauss关系
+
+[完整证明](results/R57-two-hundred-thirty-third-supplement-the-tame-conductor-one-quotient-and-fixed-power-gauss-congruences-for-the-two-single-slot-sequences.md)。直接local Gauss及完整old conductor给conductor-one ε=−ν((1+i))，C_p^1/μ4上全period零，故first/odd bins具四旋转反号；even zero为212先权。forward/reverse原seed使single-Y primitive quotient平方tame为1。S=Z²在三个t、所有大惯p均有精确全深exp关系，主项仅同原D；未选t不假几何。固定t-ratios全深无条件相消，但两原曲线之间不相消。rootactual13685B全文读，尚无原NV。

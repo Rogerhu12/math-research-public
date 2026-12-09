@@ -124,3 +124,8 @@ R231已经将一次选定u的balanced首导平方与原首导平方按同一非�
 ## 同原characters的Hecke span及未定绝对值
 
 R230已经使两原specified characters在同一实际CM点Hecke span的raw readings满Fp²，连同任宽点族独立；每个H的完整fixed-radical修正仍给a(H)倍原d。可控所有raw差并不固定原H=1校正值。下一输入必须约束该校正后的绝对坐标或其真实global class，不能只再增加shifted Kummer秩。新的双inert CM/原usual Kummer及固定混合动机稿正逐式审，尚未拿到原跨p非零。
+
+
+## 固定single-Y二次幂的tame与跨t消项
+
+R233已在所有大惯p消真正tame，包括原第一星及odd深；同S=Z²的全深exp主项精确保原D。三个t的固定ratio无条件满足两次Gauss整性，因为同一个D相消。须在某个原绝对S而非这些ratio上证明违反完整条件；不能以此把unselected t的形式序列视为overconvergent源，也不能把不同t可局部选优合成未构造的single全处代数对象。

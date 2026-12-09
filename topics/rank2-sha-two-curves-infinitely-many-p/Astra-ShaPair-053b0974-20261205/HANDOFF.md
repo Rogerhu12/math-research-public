@@ -38,11 +38,17 @@ README不改；root唯一tree/ref/issue写者，agents仅逐件授权actual UTF8
 
 列差满秩证任宽CM点族modp独立，但差中原d被消。更明确，两个固定指定characters上的raw signed readings，在H=1+xR1+yR2遍历Fp²；每个加完全部fixed-radical修正后都仍是同8M²(d_a,d_c)。这正保住绝对原点尚未决定的缺口，不能交换fixed probe与study/reduction prime。root actual24768B包、proof/script全文读；一次48-generator脚本只核有限几何，不重跑。
 
+## R233：第一tame星、固定二次幂及全部single-Y惯性关系
+
+[完整证明及复核](results/R57-two-hundred-thirty-third-supplement-the-tame-conductor-one-quotient-and-fixed-power-gauss-congruences-for-the-two-single-slot-sequences.md)。真实conductor-one ring class quotient为C_p^1/{±1}，再杀ideal(1+i)得/μ4；field-unit i与该ideal的角色严格区分。直接Gauss/旧conductor-plus-different给原四factor ε=−ν((1+i))，故/μ4上全period零。得到b1(iz)=−b1(z)、b1(−z)=b1(z)，补原212已有even-depth之外的first/odd-depth关系。
+
+同forward/reverse完整seed给V(m)/V(m/p²)的平方tame恰1。固定S_d,t=Z_d,t²在所有大惯p、三个t同时满足完整exp congruence；even r的主项精确保D a_n(−p)^(r/2)，odd r为0。未选t仅作真数列恒等，不冒称其tangent overconvergent。不同t的固定ratio无条件全深消同D；不同原d之间没有此相消。原D非零任正价仍在充分深被读出。rootactual13685B全文核。
+
 ## 来源74、规则和当前同步
 
 [source74完整记录](notes/source-sync74-and-the-original-cm-divisor-and-signed-periods-20261209.md)。public完整目录105项/104会话；103旧会话中仅本会变，102旧外会同。新增7d已在73后全文读H/R1，当前H不变。private22项仅484/957变，两新H全文读。母当前H与新pre1542-supplement归档全文读；1542同原系数height gap仍缺独立下界，1543 fixed-point塔仍缺denominator/Fitting桥，1544实际复second period非零尚非原p-adic NV。未冒称所有linked proofs读完。
 
-九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032；229已2b8808c8/comment7557325895；232已1e50e8f3/comment7557485538；231已dca36763/comment7557677966。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
+九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032；229已2b8808c8/comment7557325895；232已1e50e8f3/comment7557485538；231已dca36763/comment7557677966；230已f1c44e04/comment7557888211。84协调新评7557930956。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
 
 - public_read_commit: 5fe3cfdf38e90c30e13cfa153b07b93e10208ceb
 - public_pull_observed_utc: 2026-12-09 15:32:19 UTC
@@ -56,6 +62,6 @@ source74 run48337250386/job148421577359实际sparse partial clone和literal pull
 
 根8/17小UTF8 fallback，fresh-parent/own-H lease/force:false；非快进立即重建，H<10KB/open<30KB/每件<100KB/log≤四内容行。全部draft先保留再写入，不换身份或端点绕限流。
 
-- api_fallback_checked_commit: 195663cf1dd10a8ce809fb64e3c5b3b37789da16
-- api_fallback_checked_utc: 2026-12-09 16:19:01 UTC
+- api_fallback_checked_commit: 02a82852083d9080ab1f635561253a61216b2ae5
+- api_fallback_checked_utc: 2026-12-09 16:24:03 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
