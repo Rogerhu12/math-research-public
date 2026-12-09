@@ -37,3 +37,9 @@ $$
 D\phi_s(a)=\sqrt{\mu_0(a)/\mu_s(a)}\exp(sB).
 $$
 At $s=1$ this is $L$. At physical time zero the entire flux vanishes and the registration is the identity. The new maps $X_t\circ\phi_1$ give the asserted area form and pointwise full tensors while preserving every image and every original witness. For this specific registration the relative tensor eigenvalues on the rest of the surface have product one. Controlling their ratio globally would control all three Gram entries.
+
+## Independent prices of the remaining anisotropy
+
+The area flow and its differential were integrated at 23 physical times. At the terminal time a second $101\times113$ grid and 112 auxiliary RK steps gave maximum area discrepancy below $8.48\times10^{-5}$, zero displacement at the eight numerical anchors and maximum anchor-metric discrepancy below $9.75\times10^{-6}$. The sampled eigenvalues away from the anchors ranged from $0.0129831$ to $77.02058$. The version with the anchor conditions removed still had a sampled upper eigenvalue above $10.8803$ against the initial metric. The exact identities above settle the area form and the protected differentials. This particular transport leaves a large residual in the remaining anisotropy.
+
+[Run 48347236548](https://github.com/Rogerhu12/math-research-public/actions/runs/48347236548), job 148457588777, trigger `d1f8d3ff43af13404a8a38986f786388e9a649d3`, artifact 16305484320, 905341 bytes, SHA-256 `baa8d43bc1fb0834e9dc20bc61bd434ecc616798ef884f9bece3131afbbd0a8b`. The subsequent physical world changes and their direct full three-Gram prices are recorded [with their respective input fields](R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md).
