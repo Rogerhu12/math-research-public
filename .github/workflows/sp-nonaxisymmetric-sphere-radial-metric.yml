@@ -1,0 +1,79 @@
+name: Continue the whole meridian to a nonaxisymmetric sphere with a rotational intrinsic metric
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-nonaxisymmetric-sphere-radial-metric.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=f5a6774cd815418ba84dc9d05fe2751458f6dcd2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff --exit-code "$base" HEAD -- "$p"
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load the checked cold source closure
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/sp-snapshot"
+          cd "$RUNNER_TEMP/sp-snapshot"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          for oid in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","0217a30502532a6d3c1d243f8d77d5343b3b852d","b8b55d2341fe02dee0ef37461d5139119eb8c94f","af2026acd2305350f3330f7995a067aeaa96f97b","de2c10ac99cd068f690e49197d14f7107bc9c3c9","4756cb9a33c87ff6c5f172587f65a7485bfb953a","c0a3bb745b328f09e0e2b6a932cf2791765f7d3d","8417ad3012c22f0333feeef88220b4ae44ab87f2","9359b1b6b57cf6299b4d47a8c39aa55cc50f6432","2ead208754f656ea3d7c9746bbb50fc4ab77e2bc","bf0af271a881d667af46b3530c13e28c306c95ca","0a8a35f342097339e11e336b4179e70f89cc29d9","0ff2f754ece6fa10ecea14dbc2fda663dea5ca6b","c9d216c78a05edca908e7d573effd2addf2fb085","03676b7f99a60bf5fa8a1ba05aab6efe4a55f223","6986399a048159c6ff8ce77c0efcde6cd60dab8e","469529de76ff7c41d717efe04fc6dd150d8cdc3f","188577696fa39df629c2e3146088f29d84adf987"]:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert 0<meta['size']<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  if name.endswith(('.py','.js')):
+                      assert pathlib.Path(name).name==name
+                      pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile branch_to_axial_metric.py
+      - name: Complete all seven amplitudes and three nested physical Cartesian resolutions
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/sp-snapshot"
+          node extract_original_radial_basis.js
+          python branch_to_axial_metric.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-radial-branch-amplitudes-${{ github.run_id }}
+          path: ${{ runner.temp }}/sp-snapshot/runtime/
+          if-no-files-found: warn
+          retention-days: 30
