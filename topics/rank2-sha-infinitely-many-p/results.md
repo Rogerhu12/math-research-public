@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1558（The nonsplit Cartan visibility map and the original Heegner classes）**。真实q-Cartan cover的Dq映射下降为E[p^a] torsor，给Q上degree p^{2a}有限isogeny。原rational Heegner trace的连接类准确等κq且阶相同；所有充分大好p含supersingular，一次非零即迫通常有限。几何满射不替代实际MW余核非零。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
+
 - **R1557（The full parent trace and successive Cartier returns of the original kernel）**。真正两次Cartier在整个d<n窗返回同一固定R_d；首次p³+1边界完整保留B_<末block的A_<h尾项和除p主项。全原binary标记及两套Pochhammer阈值已付，外部R的读数未冒充物理GU^a。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 - **R1556（The modular-symbol row and its native ordinary conditions）**。全部充分大ordinary p上的同一weight行以真正norm twists与原双Katz测度比较，Gauss、两endpoint Euler和scaled Fricke完整保留；坏usual Sha强迫W0∈p⁴、W2∈p²，深层至少p−2项二阶增长当且仅当有限侧。无穷p非零仍未完成。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。

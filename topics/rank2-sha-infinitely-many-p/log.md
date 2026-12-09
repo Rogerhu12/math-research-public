@@ -265,3 +265,7 @@
 2026-12-09 20:23:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：The complete parent trace and its true supersingular derivative weights。原degree-p trace的全部h位由真实U_p/Cartier给出，低多项式像恰为J⁻¹F_p[v]≤m+1。完整Qp端点等cusp值减m个实际root导数和；全trace零另需J|Qp′及Qp(1)=0，未把corner零当全零。完整源稿已逐字收录正式证明。
 
 2026-12-09 20:23:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556补证：One real quadratic geodesic and a fixed rank-zero normalization。两真实F=Q√5 torus旧型在不定B15上，三rank0参考严付并消共同JL/arch因子；原中央读数化为同一形式在1,5,24,120四固定路径族的正有理比24^(2n+1)S1S5/(S24S120)，在普通p上带完整usual Sha Smith下界。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:23:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558。真实q-Cartan cover的Dq映射下降为E[p^a] torsor，给Q上degree p^{2a}有限isogeny。原rational Heegner trace的连接类准确等κq且阶相同；所有充分大好p含supersingular，一次非零即迫通常有限。几何满射不替代实际MW余核非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 20:23:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

@@ -33,3 +33,9 @@
 两真实F=Q√5 torus旧型在不定B15上，三rank0参考严付并消共同JL/arch因子；原中央读数化为同一形式在1,5,24,120四固定路径族的正有理比24^(2n+1)S1S5/(S24S120)，在普通p上带完整usual Sha Smith下界。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
 
 实际同步：2026-12-09 20:23:06 UTC，Actions run 48396976051 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e4414071708e44c9d2cf3dd980d7e89049cd8a8c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1558：The nonsplit Cartan visibility map and the original Heegner classes
+
+真实q-Cartan cover的Dq映射下降为E[p^a] torsor，给Q上degree p^{2a}有限isogeny。原rational Heegner trace的连接类准确等κq且阶相同；所有充分大好p含supersingular，一次非零即迫通常有限。几何满射不替代实际MW余核非零。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
+
+实际同步：2026-12-09 20:23:09 UTC，Actions run 48396976051 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **53bd13014fc0807cfb657c9584bcfe01ee06aaad**；相对前次已读提交，根 README 与本课题 README diff 均为空。
