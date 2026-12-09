@@ -444,3 +444,12 @@ R20实际public/private main pull02:16:57.292253/02:17:00.945719 UTC，三README
 524故障实际是原direction.npz身份检查失败；保留原检查的其它字段和材料payload，新增显式现场梯度来源，不把旧owner的projected改成现场值。新入口32444 B/318949d2…保524已奏效的调用时globals修复；原Proposal、reference、selection_context、direction_context和_clone逐段相同。原计划只改entry并增加saved_candidate_policy与observed_failure，519十步/i10/1994来源不动。现场父点x/d/g及试点g各存不可变NPZ；pure验证原候选及积分、实际梯度、原左结合Armijo表达式和实际s/y。已完成拒步按原登记更新步长，不覆盖或重放旧决策；已选未安装事务若来源不全则保据停止。root与428完成独立静态核对，本地Python仍不可用，运行结果待实际回读。[精确来源](notes/H020_524_saved_candidate_and_live_gradient_source_contract_4f20805d.json)。
 
 525 H060仅输入恢复已在bf172b52e3d434efd12fffbc417a9716a394431e触发run48216267964/job148004838879；03:03:54 UTC Step6进行中、Step7待定，尚未观察原矩阵重建结果。R21真实公/私pull于02:57:39.096077/02:57:42.195400 UTC完成，三README未变、差异为空；固定a0b87b84…的1548 B/e9c89889…已整读。下一03:37请求job148007578971，公开期限03:57:39.096。native03:00:49仍不可用，下03:30。原七项与265/275继续；REPORT 99702 B及原科学值不变。
+
+
+## 527：回读510两个已保存物理档
+
+03:40:04 UTC实际run48180510588显示：H080自由50° job147881974417 Step7 23:02:16→03:32:26 failure；H040返105° job147881974477 Step7 23:04:51→03:35:24 failure；两者10/11成功、12失败。官方真档分别16244414810/12983023/415295cb30c999fbde452dbc3e86bb9ae622ddf455a04b9efea02250407ba40e，16246146017/5069402/313d5aa0077d53134bc990e646680fa4790d77ab84601b5df08de377f2488322；source同dda9c533c66134377701a5b26f9508019682d2a1、attempt1，未过期。本批两项pure只绑定已核执行和真档；实际停止原因、受理步/游标、源/面/空间比较要待纯读，不先当超时或收敛。
+
+525实际STOP761 B/60dda7fa…、catalog1718 B/1e51e525…、manifest2267 B/56d2de2f…在固定857a89c8e7dc64912cb9aa9170cc5557224dec15整读。K12_M8/A raw不等，stages为空，没有已恢复整阵；四几何SHA相同。排除了已读whitener对A原位规范化和D来源不同，尚无已证原因，不猜差量或平台来源。526新H2已在run48218520726/job148012457104/source5f58320d…自03:24:54进入Step7，原owner单查。
+
+03:14:41出现真实API403，统一退避后03:30:21恢复；native03:19:51仍不可用。R22实际公/私main pull03:37:52.464390/03:37:59.689586 UTC成功，三README未变；1548 B/430dfdb3…原件固定e06ffdc3aa4642ab205036c6d603824225d77058。下一04:17请求job148025150087，公开期限04:37:52.464。原七门及265/275仍开放，REPORT值不变。

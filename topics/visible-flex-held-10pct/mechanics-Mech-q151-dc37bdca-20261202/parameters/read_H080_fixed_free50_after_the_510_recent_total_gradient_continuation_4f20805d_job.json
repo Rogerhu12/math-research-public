@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-free50-after-the-510-recent-total-gradient-continuation",
+  "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_free50_after_the_510_recent_total_gradient_continuation_4f20805d.json",
+    "--plan-sha256",
+    "4b7e63640d34987d39806f1f00bf090c46c4e13681e8e5092cc313d76397abdb",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

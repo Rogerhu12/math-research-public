@@ -1,27 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 526,
+  "batch": 527,
   "jobs": [
     {
-      "name": "H020-soft-free295-i10-1994-tiles-with-explicit-live-decision-gradient",
-      "script": "contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py",
+      "name": "read-H080-fixed-free50-after-the-510-recent-total-gradient-continuation",
+      "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_soft_free295_keep_i10_candidates_and_bind_live_gradient_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_free50_after_the_510_recent_total_gradient_continuation_4f20805d.json",
         "--plan-sha256",
-        "5df301aa413234443156de6300e2fb5c0d5045f51f969735c725982fd576526d",
-        "--cache",
-        "{cache}",
+        "4b7e63640d34987d39806f1f00bf090c46c4e13681e8e5092cc313d76397abdb",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H040-return105-after-the-510-quality-continuation",
+      "script": "read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_return105_after_the_510_quality_continuation_4f20805d.json",
+        "--plan-sha256",
+        "2d62f94708d38a153a9fee16db9569403f65e5456fa492080ce24c4effd8ba53",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]
