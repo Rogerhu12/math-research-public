@@ -32,8 +32,8 @@ R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a1
 - public Actions actual read: 6bc0b90fda67dff6fe5b403d1b7822396d73bcdd，2026-12-09 22:44:56 UTC
 - private_read_commit: 7772227eed1a41042d94bd565066954a260621e2
 - private_pull_observed_utc: 2026-12-09 22:47:29 UTC
-- native_public_read_commit: 9f291ba6aeab57796ece930d5bae0c27f23e87cd
-- native_public_pull_observed_utc: 2026-12-09 23:40:37 UTC
+- native_public_read_commit: 2256d727a6ed5704e82411f81e87c380e545bb79
+- native_public_pull_observed_utc: 2026-12-09 23:42:36 UTC
 
 Source83 run48423288350/job148730015072双actual成功、7379B全日志读、三规则同。Source84 run48432196844/job148761482020已触发仍进行中；需全日志后再记实际成功，private下一hour23:47:29 UTC。公开110会增量已审仅own和新1c382928；九issue22:51:33旧cut全读，root新263–267评论已补。Source83私有内容审计完成且新细节保本地。公开母R1560新补证去高层q非平角色，但原底trace和系数到两原curve的转移仍缺。
 
