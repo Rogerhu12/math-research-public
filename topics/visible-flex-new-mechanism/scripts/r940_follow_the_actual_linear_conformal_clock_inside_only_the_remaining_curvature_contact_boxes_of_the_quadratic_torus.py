@@ -5,8 +5,7 @@ import io,json,subprocess,zipfile
 import numpy as np
 from flint import ctx,arb
 from conformal_weight_covariance import integrate
-from telescoping_second_slab import segment_box
-from covariance_slab_verdict import centers
+from telescoped_second_curvature_slab import segment_box
 from cover_released_conformal import source,edit
 from verify_selected_anisotropic_world import actual_selected
 from conformal_weighted_area import DEN
