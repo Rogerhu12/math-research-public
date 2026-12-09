@@ -1,5 +1,5 @@
 {
- "entry": "continue_true_rational_remote.py",
+ "entry": "stationary_initial_true_diameter.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -809,40 +809,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_locate_continuous_focal_and_two_distinct_normal_ball_material_feet_on_the_positive_rational_aligned_torus.py",
    "8ca0d8df1f6738867af6baa3252e2363bc3402f7"
   ],
-  "true_high_accuracy_rational_area_feet.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_normalization_at_the_nearly_active_rational_torus_feet_by_local_complex_gauss_bounds.py",
-   "26a9eb2b9d55d9055f7c6a91590273c766afb8b4"
-  ],
-  "true_complete_rational_area_scales.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_rational_torus_area_scale_from_true_endpoint_areas_and_correlated_spatial_spline_mass_bounds.py",
-   "81fc1ad7891d2682cd22976c3fd57d47032665b8"
-  ],
-  "whole_critical_sections.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_check_both_signed_principal_radii_on_the_entire_two_nearly_active_curvature_slices_with_their_directed_true_areas.py",
-   "04d761d81fad91aff537748e7e9da694e7a6c437"
-  ],
-  "complete_rational_geometry.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_verify_continuous_focal_cells_of_every_physical_positive_rational_torus_piece_with_the_same_material_weight_and_true_area.py",
-   "51539b815a7905c68e32cf15d0e150a57306110f"
-  ],
-  "real_rational_slabs.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_restore_selected_true_rational_torus_slabs_and_translate_the_single_shared_weight_into_covariant_focal_control_intervals.py",
-   "88c4a7c2d4ee3ac8818f58d7cc82b53dea318f6d"
-  ],
-  "complete_true_rational_two_feet.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_cover_all_material_pairs_and_times_of_the_actual_208_positive_rational_torus_pieces_in_their_own_co_moving_world_coordinates.py",
-   "fd756e8c52648369e0cf46112cfb13cdd260f8a7"
-  ],
-  "continue_true_rational_remote.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_only_the_remaining_true_rational_remote_torus_pairs_using_correlated_time_chords_and_both_physical_tangent_balls.py",
-   "86e018f48160494f674612c7dedbb7f171a2baad"
+  "stationary_initial_true_diameter.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_initial_rational_torus_diameter_to_the_last_stationary_four_parameter_material_cells.py",
+   "d8c4d7d8bcd9936e882c5abe66f4d8aa0c8cadcb"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Check the previous 3121 outstanding distant material pair cells with correlated chords and local tangent clearance",
+ "subject": "Bound the true extremal initial chord by stationarity and a complete continuous material-pair tree",
  "additional_previous": [
   [
    16261019652,
@@ -855,37 +831,12 @@
   [
    16259048135,
    "b888fef0fb473465c6e35361be1770531c738d4b7b872a387114c2fd3ebeac60"
-  ],
-  [
-   16262492200,
-   "99c8a1a06e9ca425acfbee4f340c2c4c9c4f7fd3268f33c81c2751a996e8532d"
-  ],
-  [
-   16264536422,
-   "9cb205e405591320c3e2db5fb1fe4b174015d87bcf6ebd234511adbf2f6eda0f"
-  ],
-  [
-   16263787099,
-   "45c75e8b149e71ed0baba55bc3dda99f118d55415513bcb16ce39edcb133621d"
-  ],
-  [
-   16265117650,
-   "9130ee5e849685b1cf9b728747d80b6da15c1612f6be5e41f5f451e36b6133ba"
-  ],
-  [
-   16265394701,
-   "a05554e399b86fcba9be90b99f27e1b287fa218860dca65d1d5c75a45138d909"
   ]
  ],
  "restore_members": [
   "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz",
   "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz",
   "positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz",
-  "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
-  "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json",
-  "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
-  "all_true_raw_area_bounds_on_the_208_unbowed_material_rational_pairs.json",
-  "complete-tight-areas-of-the-incident-actual-rational-focal-knots.json",
-  "remaining-positive-rational-pair-addresses.txt"
+  "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json"
  ]
 }
