@@ -23,3 +23,9 @@
 完整旧 Fourier 反演给固定域 rational references，原点 residue 准确为1/d，故每个有限参考保持原第四极条件。真实未平均表在辅助 d≫N^3 时有非零复极限；固定旧代数测试进一步使整份读数落在固定域，极限为非零代数数乘π实常数的负二次幂。实际辅助分母按三残数与CRT逐项付清，尚不能推出研究素数单位。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
 
 实际同步：2026-12-09 16:48:08 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3a2c738849670bb7e0c05f60b15ad2c913bbc60b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1547补证：原参考的整有限差分与同一表的两个准确 Fay 模式
+
+实际 meromorphic division trace 将 d^{b+1}J_d(P) 写成有限次多项式，整数有限差分回到原J且原residue仍为1；U(0)=0可再降一阶。完整completed Fay恒等保留两个不同CM尺度，六单位投影准确给两列；原DG模式及全部残余simple-pole行都明确，未用逆Vandermonde或换掉原首槽。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
+
+实际同步：2026-12-09 16:48:11 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1e384c3aa225888702e46a672977b4bef4bc536**；相对前次已读提交，根 README 与本课题 README diff 均为空。
