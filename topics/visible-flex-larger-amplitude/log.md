@@ -343,3 +343,5 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 -2026-12-09 Astra-larger-6b811939: R1471 exact equal-area curve now has its OWN full .153 tube; all original wide,narrow,area budgets retained. Common pointwise g unpaid.
 
 -2026-12-09 Astra-larger-6b811939: R1473 proves a qualitative positive strain gap for fixed sign-incompatible ends under uniform curvature. No numerical1ppm/1e-11 exclusion; originalR1470 compatibility gate passes.
+
+-2026-12-09 Astra-larger-6b811939: all static Hamiltonian24+32 steps and two103020-point audits returned;dense Lie.577609/.442493,geometry also fails. Actual sources/receipts retained;continue changed input.
