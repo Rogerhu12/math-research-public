@@ -1,0 +1,198 @@
+name: Enclose the signed R607 flat wave density on the original material rectangles
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-material-jost-coordinate-rows.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  NOTES: topics/visible-flex-exact-nearby/notes
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+jobs:
+  inputs:
+    timeout-minutes: 22
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+      - name: Synchronize main and check both rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48192736273
+          artifact-ids: '16231924979'
+          path: ${{ runner.temp }}/parents/basis
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48198340207
+          artifact-ids: '16235225280'
+          path: ${{ runner.temp }}/parents/slabs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48106058654
+          artifact-ids: '16189166166'
+          path: ${{ runner.temp }}/parents/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/parents/charts
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48135495290
+          artifact-ids: '16202371315'
+          path: ${{ runner.temp }}/parents/base
+      - name: Collect the certified input members without reconstructing their producers
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          src=Path(os.environ["RUNNER_TEMP"])/"parents"
+          dst=src.parent/"common"
+          dst.mkdir()
+          receipt=json.loads(next(Path("topics").rglob("*R617-reflected-ad-receipt.json")).read_text())
+          required={
+             "signed-optical-measure.npz":"76a5c234d6e85b70c7f51c669f3984e1985409b5c1f142fac7c5fe67d49f9de5",
+             "graded-physical-charts.npz":"d3cd50b4da1bb4b886fbec59c02adcc21055b4b4b2ddcee01c73602ec1407186",
+             "meta.json":"ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b",
+             "jets.bin":"55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5",
+             "actual-r607-bivariate-jets.npz":receipt["fieldSHA256"],
+             "r607-wave-clock.json":receipt["metricSHA256"],
+             "material-0.json":None,"material-1.json":None}
+          for name,want in required.items():
+              entries=list(src.rglob(name))
+              if want:
+                  entries=[p for p in entries if hashlib.sha256(p.read_bytes()).hexdigest()==want]
+              else:
+                  entries=[p for p in entries if (src/"slabs") in p.parents]
+              if not entries:raise ValueError(name)
+              if len(entries)>1 and not want:raise ValueError("duplicate material tape")
+              shutil.copyfile(entries[0],dst/name)
+              print(name,hashlib.sha256((dst/name).read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-density-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/common/
+          retention-days: 7
+          if-no-files-found: error
+  rows:
+    needs: inputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+      - name: Synchronize main and check both rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: material-density-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/common/
+      - name: Enclose the actual angular density and both material feet
+        env:
+          PART: ${{ matrix.part }}
+        run: python "$SCI/r617_material_first_insertion.py" "$RUNNER_TEMP/common" "$NOTES" "$RUNNER_TEMP/out" "$PART"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-material-density-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/*.npz
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-density-receipt-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/*.json
+          retention-days: 7
+          if-no-files-found: error
+  join:
+    needs: rows
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+      - name: Synchronize main and check both rule files
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: material-density-receipt-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/receipts/
+          merge-multiple: true
+      - run: python "$SCI/r617_material_first_insertion.py" join "$RUNNER_TEMP/receipts" "$RUNNER_TEMP/out" 16
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-material-density-reading-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error
