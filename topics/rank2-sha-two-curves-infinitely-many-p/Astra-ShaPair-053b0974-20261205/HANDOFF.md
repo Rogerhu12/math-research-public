@@ -14,6 +14,8 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 新核Greenberg Invent.79(1985) Th1 p79：root读原论文OCR及publisher metadata，未称读到publisher扫描。对真m_Aψ₁^(2t+1)、m_Bψ₁^(2t+1)，4|t时导子固定、root sign+，除固定有限t外两个复中央值均非零。BDP2012 Lem3.29原PDF另核。[完整适用证明与缺口](notes/greenberg-bounded-conductor-and-the-actual-two-row-scope-20261209.md)。尚未把真A_B,t Σ_c B_A,t,c识别成单一非零L乘积；有限packet相消和固定权1因子必须继续计算。
 
+今日Jaswal Hexagon2612.00903v1/Zenodo24993588已核引言及§5.3准确范围，未作黑盒；其固定p常数未有跨p非零。[新文献与source63协调](notes/december-nine-tame-theta-preprint-and-source63-coordination.md)。外会H/log仍未变；母1497–1499不直接传原两曲线。
+
 ## 当前可直接使用的接口
 
 165/167的原二阶矩与168/170的共同区间分母均保留，完整接口见截至181归档；不是同一非零整数。
@@ -52,6 +54,6 @@ source63 run48255203117/job148135100874真实partial clone/pull两库成功，ro
 
 native最近source63期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 646bd62058f7940b0cb763bf44e85b6e5f5b6f19
-- api_fallback_checked_utc: 2026-12-09 07:56:21 UTC
+- api_fallback_checked_commit: f21c0785f25ceb3afe2dcb790014b8502989a587
+- api_fallback_checked_utc: 2026-12-09 08:02:07 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
