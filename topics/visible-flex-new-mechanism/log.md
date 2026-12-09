@@ -142,3 +142,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - [真实有限步法球锥与两焦矩阵在新谐配准的实测](results/R940-the_finite_signed_cut_cone_accepts_harmonic_material_support_steps_but_the_fixed_endpoints_retain_the_worst_full_metric.md)，445步后全g峰.509077未动、新焦1.001950超限，已另开两端整形。
 
 - 13:48 UTC，48316430481以完整极盘和真实双端喷严格排除77截面原靶误差≤.003，见[加权角作用与两端曲率预算](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)。下一物形与完整径靶都自由。
+
+## 2026-12-09 — Root: continuous regular-polar reference and the actual outer-field price
+
+48315338222/J148343104472/art16290813574 strictly enclose every reference cell: full closed r.4/D<3.95086316. The same upper lid satisfies a sharper r.35-shell class D<3.462, κ allowance2.82 by an analytic rising-height subtraction and a rational strict square comparison. Both actual outer cut heights remain comparable to the full mode maxima, so a thin tail alone does not pay macro amplitude. [Full result](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md). This commit starts a different 21-control physical outer-profile optimization preserving the two explicit positive-cut lines while reducing their amplitudes. The true flat tail and nonlinear family remain open. App#71 last13:50:37; root necessary H probe14:02:38 succeeded after the shared pause; actual keeper dual pulls/README checks14:02:09 continued during it.

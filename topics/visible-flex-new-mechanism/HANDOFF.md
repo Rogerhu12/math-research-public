@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完成真实双partial-pull与双README bootstrap，退旧步骤亦成功；继续8ae463c0/2470ecfe每20min双pull、320min，约17:40 UTC到期，**17:00前续接**，先新bootstrap成功再退旧。
 
-无电脑/attach，依根§8小文本connector＋native。App#70末12:23:28、根12:36:00唯一必要H探恢复；再403全组退避≥12min根独探。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，真全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#71为内容secondary限流，末13:50:37；全组停App后根14:02:38唯一必要H探通过，本条结论实写恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
@@ -19,7 +19,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 [高E参考](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)48303880953/J148303072838：全域Arb证h<2.250624、E>1.70233005、闭D<3.729102、reach≥.4；真h2.22270345/E1.72862993。q0=3.5、X±.02；指定f2/f3左端实放大4.77e10，尚无平尾匹配，不能借中央小q冒全局宏。
 
-[新正则极点双射击](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md)48312120665/J148331736869/art16291675659：13真实起点后双线独立残差7.85e−13/−9.55e−12，实际h2.50899045、κ采样2.40001、闭径公式3.938998，2×9Jac奇值32.79796/.08771397。中心w=1e−5 r、平台9个C∞ν控；外坡1e−6处目标p/f=4/9**尚非Hu真平尾**。先前48311528666的JSON bool失败保回执；新全域参考Arb、全场幅值/真尾和非线性继续，未借旧证书。
+[新正则极点双射击](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md)48312120665/J148331736869/art16291675659：13真实起点后双线独立残差7.85e−13/−9.55e−12，实际h2.50899045、κ采样2.40001、闭径公式3.938998，2×9Jac奇值32.79796/.08771397。中心w=1e−5 r、平台9个C∞ν控；外坡1e−6处目标p/f=4/9**尚非Hu真平尾**。[同物整参考](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md)48315338222/J148343104472/art16290813574严证κ<2.428959/h<2.523365/r.4管/D<3.950864；改外壳r.35并利用原升坡扣高，整类D<3.462可容κ≤2.82。实际cut高度占整场−1/.948，故先改真外降坡压幅，21ν控新原生已触；不把薄尾接合或正坡双线当宏解。
 
 [新宽Γ腰与完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252/J148240407807/art16273522963：强半径1.3/弱20、过渡1.2、弱半长3.1，严格整腰r1.01/D<9.479；完整D<10.1则材>3.10238388和惯量>3.9245e−12。真2048负肩Gram9.389e−12/焦.762948，NPZ SHA6af6ab61cd25d620019ce1f20cfea6c08b84d92ae8d7b1c26038b16ded26e28a，C继续真帽。
 

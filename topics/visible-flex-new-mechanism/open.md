@@ -10,6 +10,8 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
+当前先续[正则极点全参考与新外降坡局域化](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md)：21真实ν控以两线为等式压cut幅，利用整类r.35/D<3.462/κ≤2.82预算；正坡目标不算真Hu尾。旧指定核/当前双射击场直接接极薄尾均未付可用宏幅。新返回后付连续约束、真实自然尾与非线性，不能以几何参考收尾。
+
 [旧A及全部已付证明](https://github.com/Rogerhu12/math-research-public/blob/c847da9944195f7b52262d5ee7c7156d840d3d70/topics/visible-flex-new-mechanism/open.md)保原母19+2、真芯5210112矩形及整硬区径界，不重做。真实62物/95层及63设置物保种；原59靶和短柱回转靶已被全腰/局部弧通量严格排除其与原Γ的厚配对，不冒有限C0误差下界。
 [新宽弧长圆座20腰与完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252采用强半径1.3、过渡弧长1.2、弱半长3.1。全柱腰严证D<9.479/r1.01法管；未来完整D<10.1时同相材幅>3.10238388、惯量差>3.9245e−12。两新角格1024/2048均真完成指定ell1.2负肩；2048实际Gram9.389e−12、焦.762947764、法向角残差2.29e−10。全部末圈六喷已交C，正帽以一个周期位置场的完整边值问题继续，允许完整径向g和世界位置共同变化，仍须付真闭合、全域三Gram、两号管及冻结精化。可用D<10.3/r1.03的稍大外预算，但材余仅>.01238。
 先前窄弧长腰的八个新负尾以及法角过渡的两大角格均未得到合格整肩；全部状态保工件，不重做、不移植几何证书。

@@ -238,3 +238,5 @@
 - [真实有限步法球锥与两焦矩阵在新谐配准的实测](results/R940-the_finite_signed_cut_cone_accepts_harmonic_material_support_steps_but_the_fixed_endpoints_retain_the_worst_full_metric.md)，445步后全g峰.509077未动、新焦1.001950超限，已另开两端整形。
 
 - [真实刚极至圆边的近径最短路排除77双帽原冻结度量的3000 ppm窗](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)。仅需已指定的两开端数据，内部物面及注册均可改变。
+
+- [Whole regular-polar normal pipe and sharper complete closure](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md): actual48315338222 certifies full lid κ<2.42895823/h<2.52336465; changed shell r=.35 gives entire class D<3.462 with κ allowed2.82. Actual cut-field amplitudes expose the thin-tail price; new actual outer-profile localization follows.
