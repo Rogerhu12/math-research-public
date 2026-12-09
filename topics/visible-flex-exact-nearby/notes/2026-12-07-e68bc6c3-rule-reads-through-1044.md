@@ -166,3 +166,7 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T20:32:15.479868+00:00，origin/main 83b3ea07a238c04bdf954fe01bf962c36de0c6c6；local rebased HEAD 54b39f0abc65326be23ef5f63216d3781e3758fb。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T20:32:40.817040+00:00，origin/main 05738de400cad8f4e0be91456fbecba44dc646b1；local rebased HEAD 79c493c6b8205f081be360af1b7d0b69ba71703f。两README逐blob核原同，无新差异。
+
+题外新增.github/workflows/exact-nearby-e68-r633-signed-projection-prices.yml，两个原全谱job及一个join consumer；原工件全哈希、两README实际pull核规，长读35分钟再次pull核规，科学副本保初次checkout。新工件只在Actions留7日，Git只入源码与参数/收据。
+
+原生actualpull 2026-12-09T20:33:03.578974+00:00，origin/main 5c23310baa066dda4762029edb50b5fb8cd383c3；local rebased HEAD 5c23310baa066dda4762029edb50b5fb8cd383c3。两README逐blob核原同，无新差异。
