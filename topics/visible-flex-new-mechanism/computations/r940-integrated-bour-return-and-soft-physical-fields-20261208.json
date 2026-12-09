@@ -1,5 +1,5 @@
 {
-  "entry": "directed_rational_interior_areas.py",
+  "entry": "terminal_marks_from_signed_integrals.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -809,40 +809,32 @@
       "topics/visible-flex-new-mechanism/scripts/r940_locate_continuous_focal_and_two_distinct_normal_ball_material_feet_on_the_positive_rational_aligned_torus.py",
       "8ca0d8df1f6738867af6baa3252e2363bc3402f7"
     ],
-    "true_high_accuracy_rational_area_feet.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_normalization_at_the_nearly_active_rational_torus_feet_by_local_complex_gauss_bounds.py",
-      "26a9eb2b9d55d9055f7c6a91590273c766afb8b4"
+    "joint_terminal_world_and_induced_target_curvature.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_terminal_and_intermediate_torus_shapes_under_the_full_registered_endpoint_tensor_curvature_area_and_thickness_constraints.py",
+      "aa8919956600a128bbfe4bb5437c23653cd0fb7c"
     ],
-    "true_complete_rational_area_scales.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_every_continuous_rational_torus_area_scale_from_true_endpoint_areas_and_correlated_spatial_spline_mass_bounds.py",
-      "81fc1ad7891d2682cd22976c3fd57d47032665b8"
+    "physical_witness_exchange.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_six_world_steps_with_all_independent_material_and_time_witnesses_and_global_area_responses.py",
+      "2681bdff1dfa19e00ed0ae1463b5daa57faba6e4"
     ],
-    "whole_critical_sections.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_check_both_signed_principal_radii_on_the_entire_two_nearly_active_curvature_slices_with_their_directed_true_areas.py",
-      "04d761d81fad91aff537748e7e9da694e7a6c437"
+    "constant_area_parallel_repair.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_changed_torus_by_a_continuous_area_preserving_parallel_surface_schedule_and_a_single_curvature_controlled_positive_density.py",
+      "fedb6561838f078d166495f67650e15daff2d261"
     ],
-    "complete_rational_geometry.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_verify_continuous_focal_cells_of_every_physical_positive_rational_torus_piece_with_the_same_material_weight_and_true_area.py",
-      "51539b815a7905c68e32cf15d0e150a57306110f"
+    "true_changed_terminal_and_parallel_motion.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_terminal_area_and_signed_mean_curvature_of_the_changed_world_and_both_marked_motions_after_its_normal_parallel_repair.py",
+      "275a392c27f6ab09809790e5c94af0e51d4b7f33"
     ],
-    "remaining_true_physical_diagnostics.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_material_and_time_midpoints_left_by_the_global_rational_curvature_and_double_normal_trees.py",
-      "78e0576354ffa1929f932b5a9f3785c487d0428b"
-    ],
-    "remaining_actual_focal_losses.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_distinguish_the_actual_curvature_and_area_envelope_from_material_box_overestimation_on_every_remaining_rational_torus_cell.py",
-      "1f8e7bc047611b39806ace85732a2fb577745c41"
-    ],
-    "directed_rational_interior_areas.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_rational_areas_at_interior_times_by_positive_common_knot_quadrature_and_a_time_semiconvexity_remainder.py",
-      "6e13291f1d7c6db3697003556a4310739287a32e"
+    "terminal_marks_from_signed_integrals.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_reprice_both_actual_terminal_signed_motions_from_the_completed_world_integrals_with_directed_positive_error_radii.py",
+      "066e05af93e8bb6511a3be6bb1a439233e659a0a"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "Bound the real area at 390 new rational interior time nodes and its inter-node semiconvex envelope",
+  "subject": "Restore the 33057005-cell terminal integral proof and correct the upper position radii in both signed motion lower bounds",
   "additional_previous": [
     [
       16261019652,
@@ -857,24 +849,32 @@
       "b888fef0fb473465c6e35361be1770531c738d4b7b872a387114c2fd3ebeac60"
     ],
     [
+      16262492200,
+      "99c8a1a06e9ca425acfbee4f340c2c4c9c4f7fd3268f33c81c2751a996e8532d"
+    ],
+    [
+      16262416810,
+      "84d935bae832e91eb4d8e65f87bbc033e11b16e4c8ceba9eb734c98e3d0ad1de"
+    ],
+    [
+      16263159268,
+      "f1cf3e1c026849c73921ed8fb56d019c96d198abc244c0b9aadf95b6b0b2bfdd"
+    ],
+    [
+      16264949833,
+      "6e9eadf6cd3ccd322783c89bfd43db944a1506b461032ffd8cf99afcfda31781"
+    ],
+    [
       16264536422,
       "9cb205e405591320c3e2db5fb1fe4b174015d87bcf6ebd234511adbf2f6eda0f"
     ],
     [
-      16263787099,
-      "45c75e8b149e71ed0baba55bc3dda99f118d55415513bcb16ce39edcb133621d"
+      16266861090,
+      "34ad34eb97bdb104d28cd4365f9dbd57a46297e59b65408611d4e2c64beb9985"
     ],
     [
-      16265117650,
-      "9130ee5e849685b1cf9b728747d80b6da15c1612f6be5e41f5f451e36b6133ba"
-    ],
-    [
-      16267735756,
-      "3ac38b3d4372ab3b6cb6fa26f24b4bb7b98a0ec76aa28159379aa72177fb6664"
-    ],
-    [
-      16268450454,
-      "db10b65dca0588b90e92a3d51a936618cf4f211610bccc9135feaeeb7b057d41"
+      16268387149,
+      "aad7cd1605e8a56b4385ea47c36c0a89cdd5d7fe32915a04190641fd60d4b4db"
     ]
   ],
   "restore_members": [
@@ -882,9 +882,12 @@
     "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz",
     "positive_pairwise_aligned_torus_and_actual_curvature_reserved_world_bows.npz",
     "globally-bounded-initial-and-terminal-areas-of-the-direct-cartesian-torus.json",
+    "localized-continuous-geometry-high-points-on-the-unbowed-positive-rational-torus.json",
+    "exactly_anchored_material_shears_and_one_endpoint_midpoint_tensor_on_the_positive_physical_pairs.npz",
+    "actual_world_endpoint_strains_curvature_pressure_and_the_registered_endpoint_mean.npz",
+    "actual_endpoint_physical_controls_after_all_time_peak_feedback_and_true_area_derivatives.npz",
     "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
-    "all_true_raw_area_bounds_on_the_208_unbowed_material_rational_pairs.json",
-    "complete-tight-areas-of-the-incident-actual-rational-focal-knots.json",
-    "source_of_loss_in_the_remaining_actual_rational_curvature_enclosures.json"
+    "true_area_preserving_parallel_torus_schedule_and_one_positive_common_density.npz",
+    "complete-terminal-physical-integrals.txt"
   ]
 }
