@@ -386,3 +386,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 2026-12-09 B：新宽正坡48387080333真全域高度/1→9传递、逐纬切弦及同一物的测地加速度门已登记；邻题18:58/18:43仍无可移全闭电影，issue18已通报。
 
 2026-12-09 B：对原新首喉|f_ss|>500000的同边真改坡，Φ(ν)将每个倒坡变分放到正宽。低ν真取10^−16以减小未改九层之后的物理场（并取该原运行已存九层振幅归一）；只重价新头完整C²与曲率，不重积分另504层。
+
+## Root: exact width costs for positive head joins
+
+[The new smooth-clock/Φ join](results/R940-a-smooth-normal-slope-interpolant-spends-separate-width-budgets-on-curvature-and-inverse-slope.md) controls both normal curvature and reciprocal-slope speed on the entire interval. Its clock costs exactly 1/(1−ε), avoiding the factor two of a single logistic S interpolation. New physical transfers and their nonlinear responses retain separate obligations.

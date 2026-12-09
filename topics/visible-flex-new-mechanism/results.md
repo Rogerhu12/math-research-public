@@ -417,3 +417,5 @@
 - [真早宽首头与测地加速度](results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)。首喉切弦改善，完整纵向场曲率仍需实改。
 
 - [Γ20整帽逐角共长端点方程与剩余两Gram窗](results/R940-the-corrected-gamma20-rim-and-one-flat-pole-are-joined-by-a-smooth-unit-tangent-endpoint-equation-at-every-cap-angle.md)。真边领与平极共存，256角端点余量已实价，独立焦与全Gram仍超限。
+
+- [Smooth positive joins with separate curvature and inverse-slope width budgets](results/R940-a-smooth-normal-slope-interpolant-spends-separate-width-budgets-on-curvature-and-inverse-slope.md): explicit flat endpoint germs, necessary width and constructive width, and the complete physical height-acceleration bound.
