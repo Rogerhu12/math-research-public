@@ -15,3 +15,9 @@
 用两实primitive的Rolle消元严付完整Euler积分的jump有限变号；每m均在m+d行内有真正非零有理子式，同det复上界−log4 m²。保原n=(p−5)/3的修正核权−13/3在双割平面给同样−log8 m²且不新增第二次dyadic成本。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
 
 实际同步：2026-12-09 19:44:43 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7ec6e998dcd9b73b6c4c002ebeaddf24470248bb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1553补证：Integral original Hankel matrices and their actual tame support
+
+未剥factorial的原C(6k)有线性窗正定Hankel块；物理双推测度原tame支撑得到全p增长与密度1近线性下界、完整Frobenius轨。原principal stride极限rank3恰usualSha有限，坏为rank0；不把多非零tame格之和视为非零，并注明Banwait先例。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
+
+实际同步：2026-12-09 19:44:45 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0fadc5c723aba35502aebac42b2d6ddf290fe7d8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
