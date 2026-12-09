@@ -6,11 +6,11 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[完整接续档](notes/2026-12-08-GAPS-before-gaussian_finite_content-45dedc2b73c1.md)；旧覆盖及全部未付量词保留。
+此前完整页面保存在[2026-12-08-GAPS-before-compact_gaussian_content-297f422a9ea4.md](notes/2026-12-08-GAPS-before-compact_gaussian_content-297f422a9ea4.md)；未付量词均保留。
+
+**R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index**（已证明）：[完整证明](results/R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index.md)。在实际0<J<1728的非挠Gaussian标记上，完整有理除数m必奇，先行值也在同一有界实区间；非整先行值的原pole精确d_q=b_q+4v_q(m)，故logdenJ≥m²(NlogQ_N−4logm−C)。整先行值只余1至1727；固定[J]₃用共享平方/四次类及genus2 Faltings排尽，变立方类保留。四固定Mordell正J支利用真q>r及m_I=o(r)，得m_I²(Nlogmax(Q_N,r+1)−C)≤6r²ĥ(G)+O(1)，扩展p本原范围至r=o(p^(3/2)√logp)。另任大奇素ℓ|m均有互异真新pole q_ℓ>ℓ、Sbar精确阶ℓ；ℓ=P⁺(m)给4Nlogmax(Q_N,ℓ+1)≤ℓ²ĥ_I(J₀/1728)+C，首次包含Gaussian惰性独立指标，允许p∤m及双p本原。H≪p²logp下非整源迫m≪√p，有限整源只余有界因子乘至多一个大惰性素数；不宣称后支排空。
 
 **R2119-the-full-odd-rational-content-of-the-original-gaussian-point-and-the-finite-denominator-of-its-invariant**（已证明）：[完整证明](results/R2119-the-full-odd-rational-content-of-the-original-gaussian-point-and-the-finite-denominator-of-its-invariant.md)。任有理 quartic Gaussian twist 的非挠 R、每个literal有理除法R=[n]S，绝对有效 n²≤A(1+logden(1728x(R)²/d))；并界全部odd free content。独立于Cartan/缺角色，归一到degree≤4固定y²=x³−x；finite pole单调与固定环面两case先界h(S)，再按Bosser–Surroca/David明确两点/period参数得界。n≥2且logD=O(n²logn)时H−logD=O(log⁹n)；n=1 recovery不成立，正文明确剔除并处理其余有限小n。连同旧M腿，任何原整J或logD=o(p²)的两个真标记最终均p-primitive；p11 own-unit因而无需extra primitive前提即有规定参考上的ordinary full4、pD全split。odd倍还保持原J四次类，真实positive U₄=∏q^(v_qJ mod4)整除小Gaussian先行，给H/finite单腿logU₄门，含squarefree numerator漏掉的q²块。类群非零本身仍非原p排除。
-
-**R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime.md)。全变化原曲线双除法强至 H、logdenJ≥p^(2t)(2logp−C)（所有实际p）；p11且p|d₂时系数3。两腿odd倍法保持[J−1728]₂；Gaussian用真实2-isogeny descent。两整数平方根在p处相同至符号，ramified branch以odd formal log付b/p^t修正，小根迫同源而矛盾。每单腿另有H/p^(2t)≥log|d₂|+2log L_p(b或b/p^t)−C。二挠符号域k₂≠原K时，M单腿还承载原U；消费R1325 VL.1得H和finite den≥(12/11+η)p^(2t)logp，故此整支任适用missing半轨必真M-primitive；D₂≫p^(1/2+ε)再迫真Gaussian primitive。任一own正接触v_pJ>0或v_p(J−1728)>0又直接使每一惰性腿的整数先行≡0或1728 modp，付单腿系数1，连同split腿得全K/全p的missing支两标均primitive。保留同源全height及原finite界；own-unit、k₂=K四CM和普通类群非零仍未排。
 
 ## 2. 仍须证明的原命题
 

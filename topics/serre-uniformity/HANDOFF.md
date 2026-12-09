@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：compact_gaussian_content
+
+**R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index**（已证明）：[完整证明](results/R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index.md)。在实际0<J<1728的非挠Gaussian标记上，完整有理除数m必奇，先行值也在同一有界实区间；非整先行值的原pole精确d_q=b_q+4v_q(m)，故logdenJ≥m²(NlogQ_N−4logm−C)。整先行值只余1至1727；固定[J]₃用共享平方/四次类及genus2 Faltings排尽，变立方类保留。四固定Mordell正J支利用真q>r及m_I=o(r)，得m_I²(Nlogmax(Q_N,r+1)−C)≤6r²ĥ(G)+O(1)，扩展p本原范围至r=o(p^(3/2)√logp)。另任大奇素ℓ|m均有互异真新pole q_ℓ>ℓ、Sbar精确阶ℓ；ℓ=P⁺(m)给4Nlogmax(Q_N,ℓ+1)≤ℓ²ĥ_I(J₀/1728)+C，首次包含Gaussian惰性独立指标，允许p∤m及双p本原。H≪p²logp下非整源迫m≪√p，有限整源只余有界因子乘至多一个大惰性素数；不宣称后支排空。
+
+主代理全文核对精确形式群深度、quartic惯性消去（含候选q=ℓ）、真有理二挠给q>ℓ、相同原点的pole保留及whole-content界。四固定M_d明确有(−3d,0)，其q>r不外推一般Mordell扭曲。有限1727源、变cube类与ordinary非零商仍按准确量词保留；无原p扫描。
+
+本次实际同步：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

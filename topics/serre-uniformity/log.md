@@ -189,3 +189,8 @@
 §8 已逐条核对 Kisin–Mocz 原文：其 Northcott 定理固定原阿贝尔簇及高度；大素数斜率估计先需固定对象的 adelic 大像，原非分裂 Cartan 异常不满足该前件；实际有理图核又落在定理允许的基域定义分支。该文未提供变化原曲线的共同阈值，属于全局输入边界核定，不计 G1/G2 新覆盖。
 核验与边界：原文 Theorem 2、Lemma 3.6.2、Proposition 3.6.3、Theorem 3.6.7 已由主代理打开并核对；中心覆盖导出群及阶数检查给出循环使用前件的确切位置。保留旧§1–7全文，只追加§8；该项置于结构结果及GAPS§3。
 实际pull回执：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
+
+2026-12-09 14:45:43 UTC / Astra-serre-272e3495-20261206：results/R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index.md完整证明及接续记录同步。
+在实际0<J<1728的非挠Gaussian标记上，完整有理除数m必奇，先行值也在同一有界实区间；非整先行值的原pole精确d_q=b_q+4v_q(m)，故logdenJ≥m²(NlogQ_N−4logm−C)。整先行值只余1至1727；固定[J]₃用共享平方/四次类及genus2 Faltings排尽，变立方类保留。四固定Mordell正J支利用真q>r及m_I=o(r)，得m_I²(Nlogmax(Q_N,r+1)−C)≤6r²ĥ(G)+O(1)，扩展p本原范围至r=o(p^(3/2)√logp)。另任大奇素ℓ|m均有互异真新pole q_ℓ>ℓ、Sbar精确阶ℓ；ℓ=P⁺(m)给4Nlogmax(Q_N,ℓ+1)≤ℓ²ĥ_I(J₀/1728)+C，首次包含Gaussian惰性独立指标，允许p∤m及双p本原。H≪p²logp下非整源迫m≪√p，有限整源只余有界因子乘至多一个大惰性素数；不宣称后支排空。
+核验与边界：主代理全文核对精确形式群深度、quartic惯性消去（含候选q=ℓ）、真有理二挠给q>ℓ、相同原点的pole保留及whole-content界。四固定M_d明确有(−3d,0)，其q>r不外推一般Mordell扭曲。有限1727源、变cube类与ordinary非零商仍按准确量词保留；无原p扫描。
+实际pull回执：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
