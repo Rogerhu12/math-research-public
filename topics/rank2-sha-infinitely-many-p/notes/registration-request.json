@@ -1,23 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "14b063dbd08a5f6c3fa4ad155209eea02e9f0c18",
+  "reviewed_commit": "dc0e07e77404a4c48d306118ce94db914dc578b6",
   "supplements": [
     {
       "number": 1557,
-      "source": "notes/2026-12-09-the-two-fixed-euler-ladders-their-ordinary-parent-trace-and-nonzero-block-hankel-minors-of-linear-size.md",
-      "source_blob": "ae34e42ebf293af885799cd57e4550f3f5f6443f",
+      "source": "notes/2026-12-09-a-quadratic-saving-in-the-denominator-lattice-of-fixed-near-principal-hankel-minors-of-the-ordinary-marked-primitive.md",
+      "source_blob": "5bd171655d224b92f7602f0816a3d941c48037f6",
       "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
-      "title": "Two fixed Euler ladders and the exact native coefficient valuation",
-      "summary": "逐次分部在 p=3n+5/7 精确给 [v^n]P_s U^p=x₀⁻ⁿy_r/p^s；两符号坏主部各多两枚固定中心零。ordinary 原 parent 全迹也降为同类实际 Jacobi 根导数；两符号所有有限阶核在C(v)上线性独立并有O(N)行的非零block Hankel，未把单角零当整块秩亏。"
+      "title": "A quadratic saving in the denominator lattice of the same ordinary primitive minors",
+      "summary": "同一固定P₆,−的near-principal非零Hankel，在3m至6m的ordinary带有精确负Smith：e_p=1为p⁴的L份，e_p=2为p²的L份，e_p≥3至多L个p。原bad的同矩阵允许分母预算因此节省(3/2+o(1))m²；未把该带节省当全prime闭合。"
     },
     {
       "number": 1558,
-      "source": "notes/2026-12-09-the-integral-mordell-weil-representation-on-the-entire-unramified-cartan-block.md",
-      "source_blob": "14ac427916829f57bfb3c38c37a52e715404d0b7",
+      "source": "notes/2026-12-09-every-cartan-multiplicity-coordinate-is-constrained-by-the-strict-rational-selmer-line.md",
+      "source_blob": "30e4d3a77fb01190315fce1d09a67116ef1dc4e8",
       "result": "results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md",
-      "title": "The entire integral unramified Cartan block is the original Tate representation with multiplicity",
-      "summary": "固定最小R=T=Z_p经忠实像环与两列模型，完整支付 finite-flat、determinant、389最小条件及非交换nilpotent切空间；真 q-unram E块准确为 T_pE⊗有限trivial乘数群，允许全部非自由初等因子。仍需实际Heegner迹在乘数空间中的非零。"
+      "title": "Every Cartan multiplicity coordinate lies in each primitive strict rational Selmer line",
+      "summary": "任意Galois-equivariant μ 都有两真实辅助素的norm、整descent和finite–singular公式，无须μ升精度；原坐标落每个primitive q-strict Selmer循环线，任非零即迫通常有限，先给有限Sha exponent共同下界。"
+    },
+    {
+      "number": 1558,
+      "source": "notes/2026-12-09-the-transverse-cartan-kummer-image-and-the-full-common-half-length-for-all-multiplicity-coordinates.md",
+      "source_blob": "893ef11cc1ee2aee1694b99849c50d41fc38c1fc",
+      "result": "results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md",
+      "title": "The exact transverse Cartan Kummer image and the common full Sha half-length",
+      "summary": "q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian vertex用两辅助素直接付free cyclic line，完成stub半长度归纳。所有乘数坐标同被½len usual Sha[p^a]压低；ordinary深q原Ψ达等号，因此扩大Hom仍不能降低共同H_p。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1559,
+      "source": "notes/2026-12-09-a-fixed-hecke-boundary-and-the-first-ordinary-weight-derivative-on-the-original-real-quadratic-cycles.md",
+      "source_blob": "db464d69d1b515c9d5968067412b0c6a16547613",
+      "result": "results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md",
+      "title": "Fixed boundaries and weight-two readings of the original ordinary geodesic derivatives",
+      "summary": "固定tame Hecke projector给实际有限2-chain边界，逐simplex先除weight参数消去未知eigencocycle首导；深旧level integral ordinary control及forward父点均付。原signed geodesic首导准确为固定weight2 projective log配对，非零等价整个通常Sha主部有限。"
+    }
+  ]
 }
