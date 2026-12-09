@@ -167,3 +167,14 @@ root新独审workflowa46c520b、run48265097770/job148168372376实际partial chec
 matching新known sleeve consumer48265650833/job148170257501实际pull **08:56:27.265680238@a4a39bdef37b571ccb72730554d978cc859ace8c**，亲读双规原同；source89ec7f54/wfe68eea78。新工件16264707090及64MB六成员逐SHA续存16263524240。它只把同一解的已知d改列试场并计(B_A−B_b)d，不改实际问题或重旧5列。
 
 root还按21ab7c83的逆平方根上取整公式独跑6个加权Legendre偶行，均严格低于4(.061151)^2；奇行逐项更小，常权尾单调。此独审不作为新物理计算。
+
+
+## 09:04–09:30：同点联合约束、共享有号余量与第二次无损去重
+
+amp逐次亲读双README原blob：48266868416/job148174418153实际pull **09:04:00.958350743@c133538746bc933f61c3fca5a8afe7ef57184866**，真实两根材料系数/原8被动共同差列证55071b58，art16265259848；48268854733/job148181159632实际pull **09:15:40.898941420@5f2ad0456d76d617522756de546695e382940a13**，角点及native turn行5f812646/art16266371545；48270700294/job148187521222实际pull **09:26:31.137427907@4b33f08481a621833f8e8b7c9e29fe12daa62cc0**，完整正翼/真cut四列source ed464eb6/art16267072029。各输入和ZIP/成员SHA由对应正式证书保全，未重原PDE或709母库。
+
+root独审更新workflow8162150f05b987b66899c6804fda95c1a680d39c，run48268692716/job148180607470。actual partial fetch blob:none及pull **09:14:33.296707@8162150f05b987b66899c6804fda95c1a680d39c**；root亲读根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12均原同。09:14:35.059411容量tree2ef37f6c1fdc40259c8ef69ef167fb6e1c50d3fc、18431blobs、199929994B，余70006B。核对四source blob后逐一执行：修clock有限phase、24真实轨道平均、完整fixedρ beta二十有理门，以及最新R632 a1546583be136c73332509af924b990944c7a4f6。R632保5703真片，两个面积导数区间、三项二次、全metric/annulus/两帽及L梯度均过；最后forced-mean端点余门亦在该source。完整证明eb17758486f427aacd47ca4b799b9fed831d4b6e；root另已解析审查闭Bochner、投影分母/192界和原接收领支持。
+
+root再次native pwd仍报环境unavailable，不计pull。已授权Actions继续真实Git/科学执行。为保持题≤200000000B，新workflow **bb27f428475838cee8cb8152fa5c73831fb8ad20**仅将另六组完全同Git blob/字节的旧过程收据保留完整canonical，其余路径换同题内相对mode120000链接；每个路径读回原字节/SHA256。run48270055258/job148185302333第一次actual pull **09:22:34.519125@f284a1b8f1699a9f75147c51b8ef4d5cf595e715**双规同。首push遭外部main并发拒绝，立即真正pull --rebase，**09:22:42.320910@5ac4d3461e807f3971ad27c7f6ba25a8ef7bcf26**再核双规同，09:22:46推成功，未force。这个head含已重放的本次普通提交。
+
+全部49个原收据路径的完整canonical/link清单与原SHA见[archive索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)及该Git diff。原重复字节省700749B，计入索引净增和log改为严格五非空行后估199252400B；旧log完整在输入f284a1b8。没有删除任何独特科学数组或改变JSONschema，未重新科学生产。随后GAPS59b8533d净增6089B，amp正式5f812646/正翼源ed464eb6净增18869B；后续每笔另计。root下一actual pull≤10:22 UTC。
