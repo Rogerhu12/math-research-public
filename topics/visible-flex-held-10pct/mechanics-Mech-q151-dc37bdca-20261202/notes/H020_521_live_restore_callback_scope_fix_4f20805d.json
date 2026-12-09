@@ -1,0 +1,141 @@
+{
+  "schema": "q151-H020-521-live-signed-restore-callback-fix-v1",
+  "actual_failed_execution": {
+    "run_id": 48203066248,
+    "job_id": 147960102426,
+    "source_commit": "32502ccc2d18ba9d44e5ca2950feb001e53f49af",
+    "step7": {
+      "started_at": "2026-12-09T01:31:16Z",
+      "completed_at": "2026-12-09T01:31:19Z",
+      "conclusion": "failure"
+    },
+    "manifest": {
+      "ref": "38bdb74e1c793701e1dfd77bef664993e8f401dc",
+      "path": "results/runs/48203066248/extension-1-H020-soft-free295-ten-steps-1994-tiles-then-full-shifted-directions/run.json",
+      "bytes": 2397,
+      "sha256": "525a271f34beeeb01f0ff163505643d976e20adeea14ab369f71a2d58000ccaf",
+      "git_blob": "7338bebbe2a73625fb68e046e70f618e02bb3e9d"
+    },
+    "stop": {
+      "ref": "38bdb74e1c793701e1dfd77bef664993e8f401dc",
+      "path": "results/runs/48203066248/extension-1-H020-soft-free295-ten-steps-1994-tiles-then-full-shifted-directions/output/H020_full_shifted_direction_epoch_stop.json",
+      "bytes": 2200,
+      "sha256": "ff284f4c1ed057d5cfbdf3c6071c39d42a3f805a12aaa1a01edbe9e0ab365ec8",
+      "git_blob": "7de226b00330f5330e4ed1acc5bb1478b27a83d5"
+    },
+    "error": {
+      "type": "KeyError",
+      "message": "'physical_job_name'"
+    },
+    "archive": {
+      "archive_id": 16238905267,
+      "archive_bytes": 8156,
+      "archive_sha256": "8bfd48645c35ef327c97b7d4508039f26c68b540d9d144b37d5d94b4c5007437"
+    }
+  },
+  "valid_parent": {
+    "ref": "539f1bf52bd225e58f433bbd7176b8071e4fee68",
+    "path": "results/runs/48198843510/extension-1-read-H020-free295-501-current-and-minimum-measured-paired-work/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    "bytes": 87940,
+    "sha256": "34ab80e6d431a499b05db60981bc26cb718a05c4d4de20962f969d8f8f53c8cc",
+    "git_blob": "db22747125586d2624096642c32ed87c14ba8771"
+  },
+  "source_contracts": [
+    {
+      "path": "scripts/contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
+      "sha256": "6c595dea6333d00a1b282b1a9f6437892c3c40d311b639e7bca2624e4375d962"
+    },
+    {
+      "path": "scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+      "bytes": 27758,
+      "sha256": "c506a022ea12b9bb3cd6198a846ee593338a6f743684fe9e363282cd67dee57f"
+    },
+    {
+      "path": "scripts/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py",
+      "bytes": 15087,
+      "sha256": "b4b839d94d4adb7ac513a8110b0389c1a2b4fa0c589ecbc8b7c44a887e8babdd"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py",
+      "bytes": 19773,
+      "sha256": "be99bb0bf352ef080af5c5199f9944aa91394b638e20fecd6714882b3ab1d8e3"
+    },
+    {
+      "path": "scripts/read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d.py",
+      "bytes": 12419,
+      "sha256": "c0140ce6573afb7cfcb6bc62fb2230d18b70b96196c50f66b9d5bcfce424b44c"
+    }
+  ],
+  "diagnosis": {
+    "original_501_restore": "The unchanged 501 run verifies the complete received parent and its physical ZIP, then installs download_parent and verify_inherited immediately around inner.run.",
+    "captured_before_patch": "The original full-direction adapter copied inner.run.__globals__ before entering the 501 restoration contexts. Its compiled run therefore called the old inner download_parent and would also retain the old historical verifier.",
+    "actual_old_reader_fields": [
+      "archive",
+      "physical_job_name",
+      "solver_step",
+      "original_manifest"
+    ],
+    "new_parent_contract": "The actual 519 reader request binds physical_request, physical_job, expected_execution and the real 501 archive. It is not an old 400 registration and is not converted into one.",
+    "fix": "Keep the translated code and its original new-direction callback. At each actual invocation, create FunctionType using the original module globals after the signed 501 contexts have been installed; preserve positional defaults, keyword defaults and closure.",
+    "old_schema_defaults_added": false,
+    "current_archive_selection": "The already reproduced 519 physical archive is returned by the unchanged 501 parent callback; no current field is read from the 8156-byte failed 521 archive."
+  },
+  "exact_worker_replacements": [
+    {
+      "old": "    scope = dict(original.__globals__, full_proposal=proposal)\n    exec(compile(body, str(HERE) + '::new_direction_only', 'exec'), scope)\n    with patch.object(inner, 'run', scope['run']):\n        yield\n",
+      "new": "    scope = dict(original.__globals__, full_proposal=proposal)\n    exec(compile(body, str(HERE) + '::new_direction_only', 'exec'), scope)\n    translated = scope['run']\n\n    def live_run(*args, **kwargs):\n        # The verified parent and historical-member callbacks are installed by\n        # the unchanged 501 run after this context is entered.\n        active = dict(original.__globals__, full_proposal=proposal)\n        call = FunctionType(translated.__code__, active, original.__name__,\n                            original.__defaults__, original.__closure__)\n        call.__kwdefaults__ = original.__kwdefaults__\n        return call(*args, **kwargs)\n\n    with patch.object(inner, 'run', live_run):\n        yield\n"
+    },
+    {
+      "old": "PARENT_READERS = legacy.PARENT_READERS + (\n    'read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d',)",
+      "new": "PARENT_READERS = legacy.PARENT_READERS + (\n    'read_H020_soft_free295_full_shifted_directions_and_original_paired_work_4f20805d',\n    'read_H020_soft_free295_full_shifted_directions_with_live_restore_callbacks_4f20805d',)"
+    }
+  ],
+  "reader_change": "Only the adapter import changes to the real new physical worker; all material, direction-input, accepted-prefix and paired-work predicates are unchanged.",
+  "physical_binding_change": "Only entry differs from the original ten-step/1994-tile physical plan. The new job name/script/plan signature identify this actual entry.",
+  "preserved": {
+    "accepted_steps": 10,
+    "current_iteration": 10,
+    "direction_sha256": "4767623d96baa2481dcfac2aeda1403ac74ed822e914670ff9b752b0c7ddb608",
+    "delta_sha256": "aae7f2f1c2a918a8088c91b9a3b0e442228e5f8de2c9af18241738596f608d78",
+    "points_sha256": "4da1ae78622042eb695b872ee75420fe093b95a6cf3cb4da590ad7bc401207a5",
+    "work_sha256": "267708815f5c08f9ba87431b92746e877486c4c20e893be49f07f015c2d03a95",
+    "done": 1994,
+    "total": 2218,
+    "remaining": 224,
+    "selector_and_21_historical_member_contracts_unchanged": true,
+    "full_shifted_direction_and_original_diagonal_fallback_unchanged": true,
+    "material_source_pose_armijo_equilibrium_and_space_thresholds_unchanged": true
+  },
+  "native_preloader": {
+    "source_commit": "32502ccc2d18ba9d44e5ca2950feb001e53f49af",
+    "implementation": [
+      "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "704d5198879cd3629471fae22a753fb763c9d8b123f4f93736972479a4f45c9e"
+    ],
+    "registration": [
+      "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "98d981e61b218a2e43ee8a2f6efa8c9c41c2ac200ba290daeef31619d94e0959"
+    ],
+    "registered_cases": 9,
+    "old_h2_matches": 0,
+    "new_h2_matches": 0,
+    "change_required": false,
+    "native_cycle": "The unchanged original_cycle_access/cycle_contract functions still use the same signed H020 native15699112427 fixed Git cycle and manifest; no worker-name selector is added."
+  },
+  "validation": {
+    "static_source_anchors_unique": true,
+    "original_plan_values_unchanged_except_entry": true,
+    "reader_other_bytes_unchanged": true,
+    "python_execution": {
+      "executed": false,
+      "reason": "No execution environment is selected for this turn.",
+      "attempts": 1,
+      "python_compilation_performed": false,
+      "physical_computation_performed": false
+    },
+    "new_material_integrations": 0,
+    "new_equilibrium_solves": 0,
+    "main_updated": false,
+    "dispatched": false
+  }
+}

@@ -1,22 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 522,
+  "batch": 524,
   "jobs": [
     {
+      "name": "H020-soft-free295-ten-steps-1994-tiles-live-full-shifted-restore",
+      "script": "contact_H020_soft_free295_full_shifted_directions_with_live_restore_callbacks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_resume_ten_steps_and_1994_tiles_with_live_restore_callbacks_4f20805d.json",
         "--plan-sha256",
-        "2f528f0f0c745a63d5a5dbc093a720ba0628635162dbacefea181af970935e7b",
+        "728462d78fa692172e1bb8d36b8b2a22894a4c99e0125e61e4f2ad9790edcda8",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ],
-      "name": "H080-soft-free265-continue-six-accepted-decisions-and-448-shared-tiles",
-      "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
     }
   ]
 }
