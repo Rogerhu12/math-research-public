@@ -479,3 +479,5 @@
 - [修复后171物的非谐负曲率边迹](results/R940-the-restored-chiral-cap-has-a-physical-nonharmonic-waist-trace-with-a-common-leading-intrinsic-curvature.md)。真实共同腰曲率首项与不同网的三Gram/两号焦价。
 
 - [真.070坐标及高阶失败](results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。
+
+- [固定实际嵌入截面144的新比较度量](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。718时、5704材点上原h16为.40768991，独立新靶为.39602197，未改原物族。
