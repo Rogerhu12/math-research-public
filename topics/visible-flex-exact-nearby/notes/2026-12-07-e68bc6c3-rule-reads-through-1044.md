@@ -259,3 +259,32 @@ root 11:11亲读最后pure完整日志，双README原blob无变。实容量11:08
 
 
 root本轮H首笔遭外部main并发CAS（非文件正文变更），已停止余四笔，11:14:40立即触发pure。root亲读48227060959/job148252588574 actual pull **11:14:56.832394@10b47866f9e83bc283b225a5a5fec283521bd020**，根/题双原README blob同。实际容量11:14:58.788922：tree **41ff693b7d2ba17495e87ffabb7eea3356f27911**、18472blobs、**199687577B**、余312423B。随即重推本组，未force。下一root实际pull≤12:14 UTC。
+
+
+## 11:17–11:54：完整北physical首项、两翼全355与真帽有号费用
+
+以下实际pull的根/题README均为 b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。对应agent逐次亲读，root另亲读两次audit和11:40pure；语法/路径失败不计科学结论，不重原PDE。
+
+|UTC|完整HEAD|run / job|用途|
+|---|---|---|---|
+|11:17:33.298162|313e1f0c46b427ae92f42db6ab40f643689f9b4b|48227060959 / 148254182372|amp energy workflow CAS后真pull|
+|11:24:04.621643428|51ade2206b158e6eeaec6a235f163ae6378c6936|48290676432 / 148257942572|global南剩19块频率pressure join|
+|11:25:16.514894526|9ed58ddf3060d2b978b2ffa3a8000248860801c2|48291169172 / 148258700328|amp南新high同场频率后验|
+|11:26:27.664341506|0a5e4e972e55adb5c795a13cb122b993133e1ae7|48290726169 / 148259351004|matching展开Db路径预检|
+|11:30:15.782824146|dac2442cd42d179b3481feecee5ae984636a6af5|48290726169 / 148261594931|matching真实Db/非mean Poisson全成功|
+|11:34:51.000090|a951d0c59397b6f091f741ee96ad23afced435ac|48292798097 / 148264359438|root首audit，停在容量查询、未入科学|
+|11:39:35.337675|0d3006b6d6bbc2d16d8a71dc3412278f6f0f8baa|48293592909 / 148267104894|root独立47+29门全成功|
+|11:40:06.725534|4d452b39b42d0cb791317213f4207bdcc342b3f3|48227060959 / 148267412881|matching附证CAS后真实pull，root亲读|
+
+11:17:36实tree d7dbad2f8cbdf14266253e18ba94ca78a809dd1b、18472/199700974B。root独审11:39:36.386384和pure11:40:08.730348同题tree **0232a40ebc2d31416c450ebc67cfdb8b7422627d**，18482blobs、**199798712B**、余201288B。随后matching附证5594/root正文21427/GAPS净4132/amp正式13027/新帽reader5997，以及本元数据净增另计；约余151111B尚未计元数据，非新tree实测。下一root actualpull须≤12:40 UTC。
+
+[完整北physical首插入7032d706](2026-12-09-e68bc6c3-R624-complete-physical-northern-first-insertion.md)合原root/label/114patch/D₂全部真数据，新源81650d82207a876df04fcb48e206f214157ede63/blob69943d4e19658014d7856f96ad374fccc5e2f1c6的47精确有理门root/global各独跑，Actions48293592909再核。D₂最终源4cea5296/blobfa9d030aa935e18c16a1b49418df8cedc6ef1f83的18+11门也全过。J2^22/24/26全部physical core负余>.1056/1.2547/1.6959，完整双ρ/双角、真密度/固定s缝与同一incident foot全保。
+首次audit用partial-clone的git ls-tree -l查大小，触发promisor对象下载，在metadata步骤阻塞；fef469ed只改完整Git树metadata API，11:39:32仅取消自己的旧run48292798097。旧日志无科学核输出，两个source blob完全未改；成功run实际partial fetch blob:none、pull、双规/源码hash、容量和两个核全过。没有用API读tree替代actualpull。
+
+[两翼完整有号票c36241b6](2026-12-09-e68bc6c3-R623-complete-material-pressures-on-both-positive-wings.md)保新北2097 high/原南完整4097 high各自对应center、direct mixed、全K6、真实G1和两帽。[57291e4e南全355频率压力](2026-12-09-e68bc6c3-R623-fourier-weighted-pressures-for-all-southern-material-traces.md)先四块实际成功再只续19，原P4不重解，六核17.175049/17.175049/17.431964/17.431964/.000265224495/.000265224628；art16275959308 ZIP87d659008c1731ef61d8079c21e1cb1e7c21c1a2850719fa6b22c46e69db4288，完整输入/每块SHA在证。
+
+[405bdea6共同355 Bernstein](2026-12-09-e68bc6c3-R623-common-bernstein-bounds-for-the-complete-material-pressures.md)在全部208元5顶点测403×355真矩阵/六权/mean；run48292569137的8片和两join全成功。南148265916572/art16279652859成员ae1dad4d3a5f28b43bd005a7480dfc14d22bdff4644a8c8e724854b3ab734439，北148265916653/art16279611781成员19230805c74f639fd80fa653e3c0c2d8cbe7494db4611f1426ec836e14723654；10条真实pull完整UTC/fullHEAD在正文/各rules。转换矩阵漏一右括号先被py_compile拦住，aaed9f36净+1修后只续failedjobs，全部科学均在整源预检之后。
+同原signed中心的35Σ两翼单位平方，原FFT/10档<.000059832/.000069786/.000066278/.000078645；细FFT加足额高试场插值/聚合后<.000053458/.000062368/.000059426/.000070394。未将各23块误重复付同一个source范。完整参数/相位/skew及其余finite仍另接。新南P4两种后验仍弱于旧已证南试场，保旧center和旧真energy，不把新宽上界当实际误差下界。
+
+[固定Dirichlet帽9020eafd→6fe72e91](2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md)先核原数据/辅助d,A/全部R484回转，再对真实D_b与已知normal中心取24谱/完整4阶余/560谱产品，全部355输出含mean/未知传播。art16277541760 ZIP70e23565604705e26579e15a920eb0e1c8c7dfc8aea219cecbbd034fe20c6872，signed[2,355,3] SHA548171722c4f0ff40c43dd7da4da31d0024d9d539a557ed52a1c9e4aef89152f。两true primitive/两DtN/北η/原normal误全保，cut价2.430166e−14/3.141865e−14；完整G_r1.466416e−13、u H1 7.07237e−9、held H1 7.10479e−9、δξ9.00485e−9，未计七区新测收益。
+Db展开同名变量与artifact多一级目录，70d1a444/c4cb9daf按全模块/真路径修复，原失败均未入科学，只续失败job。南mean主价仍是R484 qV→mean行；新的同一height段reader80f2759f/wfb832fb8b保原Dirichlet/零迹Schur。该workflow零jobs的inline pip冒号错误由7bada762仅改block修复，不计pull、不重任何图。七区32包独立运行，11:50已23片、无失败；原四格SHA复用。
