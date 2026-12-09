@@ -1,6 +1,6 @@
 # log
 
-198：原两odd测度全开集独立及全部Hasse超越已独审；中心首项仍待证。
-195审阅尾注明确三旧local functionals；两个target unshifted global sums仍零。
-source67完整目录/九issue/两私H与母R1515已读；规则不变，同原E219无新改。
-199已完整独审待刊，200复核，201较低权原端点继续；两目标未完。
+199：两原完整finite-angle乘积与同一个Gaussian二次范数球面已完整独审发布。
+198已推f95b69bf，全开集/Hasse独立保同原一阶；195尾注local/global已澄清。
+source67完整协调读毕，规则不变；200新137两对角复核，201低权端点继续。
+继续真实joint order或原首项的跨p非零，两个目标均未完。

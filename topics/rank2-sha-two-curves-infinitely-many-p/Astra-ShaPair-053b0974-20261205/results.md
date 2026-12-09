@@ -752,3 +752,8 @@
 ## R57.198：原两中心奇部在每个开集与全部Hasse导数
 
 [完整证明](results/R57-one-hundred-ninety-eighth-supplement-the-two-original-centered-first-moment-measures-on-every-open-set.md)。保持195同α、同center和真实一阶读取，两个原odd测度在每角开球模p独立。两good Hecke算子分四旧norm扭，CV全纤维同时作用与非p-rational整数平移给全部Hasse导数在Fp(T)上线性独立；各非零常数线性组合超越。该结论排一些有限秩模型，仍不保证原中心首项非零。195审阅尾注中的‘periods’明确为local toric functionals，原正文与结论不变。
+
+
+## R57.199：两原完整辅助乘积与一个整四元数范数球面
+
+[完整证明](results/R57-one-hundred-ninety-ninth-supplement-two-complete-auxiliary-prime-products-on-one-integral-quaternion-norm-shell.md)。同一固定原quartic表示、同一norm-q右理想阵以两old signs产生真实B_a,q、B_c,q；绝对平方4A0²q K_{λκ}K_λ*给两型通常Selmer控制。其平方皆为同一个Gaussian二次范数Q=X²+3Y²的完整权乘积∏(Q/Qbar)^F；所有0/0与水平行的整权确零，十二right units不影响定义。原219旧完整乘积有9N1/A0²N219精确平方接口。只将目标转成真实joint order不紧性，未证该不紧性。

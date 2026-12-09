@@ -170,3 +170,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 198在同一原odd测度给每角开集独立与全Hasse超越，仍允许首非零奇次数≥3。须继续读取中心的一阶系数；不能把开集满秩换成中心矩满秩。
+
+
+199给p-independent原两元素、同一global norm-one lift与完整两study型usual桥。剩余横向输入可用其joint multiplicative order非tight，但未证明。不能把单因子order大、全局height大或单一大order子序列当成正密度非tight。
