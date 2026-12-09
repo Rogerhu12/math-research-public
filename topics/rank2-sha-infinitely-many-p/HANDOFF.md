@@ -29,3 +29,13 @@
 去除ordinary根与p-adic形式点：原Y_n在整数MW格中确有第一差分原像Q_n，真trace residue在E(Q)/p^n内且阶准确为p^{max(0,n-d_F)}；原主部无限时非零高度行还迫整二阶像。任意合格辅助域的一次有限层first-derivative witness均足以排除原Sha余秩。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:06:18 UTC，Actions run 48381816275 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b52ff7eae96927b9d8573704408849ab163c914e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 当前继续点与执行回执（2026-12-09 19:14 UTC）
+
+主目标仍未完成；open.md 已在 0a0015cd1e5eff1b2bf80d41ae3592a28f3d7da0 更新，GAPS.md 已在 0a3505f47e118ea6aeb44e9e777fec464f8be527 更新。保留此前全部问题与归档；新增R1554并没有宣称通常Sha在无穷素数有限。
+
+原生exec在本轮恢复尝试中仍于进程创建前报exec-server缺失；登记请求遇到GitHub并发409后，已立即尝试在工作树 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717 执行 git pull --rebase origin main，仍因同一进程错误失败，随后刷新文件blob并正常重试成功（1634bb4f21846d57705c6af896137aa9ed595269）。Actions登记继续使用实际部分克隆、pull、普通commit/push；run167首次推送非快进后已实际rebase并成功，未强推。原生环境恢复后回到终端git。
+
+已核 run165、166、167、168 均成功，最新一次实际pull为上面的2026-12-09 19:06:18 UTC、已读main b52ff7eae96927b9d8573704408849ab163c914e；两README差异为空。根README blob b9484a599d60e395cafa7258690df32bca330fc2，本课题README blob b886e004cde6a04de19351954aca986d939db3bb。下一次实际同步不得晚于20:06 UTC，新登记会提前触发并逐项记录。
+
+继续的三个数学入口：惯性侧在保原系数的解析坐标内补整个单输入Frobenius窗及真实矩阵的坏专属秩/分母账；普通侧用固定整二指标Hecke值表、真实两方向总次数与非中央临界值外推回原二阶读数；全局侧用真实未稳定Heegner点的整差分与有理trace residue，并研究完整supersingular reduction后仍需的中间p层trace。三名原代理已接续，global_gap_review保持专做全局输入与缺口工作。非零子式和解析半径本身不推出横向非零；人为增加分母后省回一层亦不计为净收益。
