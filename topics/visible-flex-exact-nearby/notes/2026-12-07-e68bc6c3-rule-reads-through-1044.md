@@ -282,3 +282,161 @@ began. Workflow-only repair 15e910fc34d720199705376c425a1e4e1d8ef1b0 uses
 the available Python pathlib locator. The 5718-byte scientific source
 284319c5d69a90354171b0a5e3a64360b7ec974a is unchanged. This startup failure
 is preserved, and no midpoint producer was rerun.
+
+## Successful gauge, retained adjoints and the 00:18 shared limit
+
+2026-12-09T00:06:07.007857271Z, run48192877539/job147924964379 actually
+pulled fae050ac524df23823d6154631c21a737351674a. Root personally read both
+unchanged rule blobs and all directed results. The complete 64-mode
+true-label/gauge certificate was pushed immediately at
+041315b93f62bf4a0c4c52ce3d67c5ff4806ae0f.
+
+The original six new primitive consumers in run48192787817 stopped before
+their first integration because response() already returns Ball and the
+consumer wrapped it once more. Matching read every original job's actual
+pull and the two unchanged rules:
+- job147924641910, 00:05:51.866283999Z, 15e910fc34d720199705376c425a1e4e1d8ef1b0;
+- job147924642292, 00:06:13.987172979Z, 7f776598af521ab5df6b9ba2b1e690928af124e0;
+- job147924642481, 00:06:18.817971730Z, 7f776598af521ab5df6b9ba2b1e690928af124e0;
+- job147924642534, 00:06:13.922823149Z, 7f776598af521ab5df6b9ba2b1e690928af124e0;
+- job147924642554, 00:06:06.275636780Z, fae050ac524df23823d6154631c21a737351674a;
+- job147924642614, 00:05:45.080341359Z, 8bbf63d62d2b12f2acd4c1dcc4cda8d021f3cbe6.
+
+Source2889fb43db8f5ef3ab76cb8a01c8a323be9e187a removed only that redundant
+wrapper, reducing the source by 26 bytes. Only the six failed new
+consumers resumed; the two successful original-P6 adjoint solves were not
+repeated. All six complete directed primitive integrations then succeeded.
+Matching personally read the unchanged rule pair after their actual pulls:
+- job147926168598, 00:08:26.424561422Z, d448da4945865a8a0441188232ad5b1896606c99;
+- job147926168928, 00:08:35.229537026Z, d448da4945865a8a0441188232ad5b1896606c99;
+- job147926169019, 00:08:25.831405511Z, d448da4945865a8a0441188232ad5b1896606c99;
+- job147926168970, 00:08:44.548749353Z, 1a449436164590af2df38cdab671b18ab21e5223;
+- job147926169023, 00:09:36.550517225Z, 15e01895f3eba26c11e3b00c48a23e14213341bd;
+- job147926169095, 00:09:50.790502018Z, 041315b93f62bf4a0c4c52ce3d67c5ff4806ae0f.
+
+At 00:06:58.277614054Z, the complete new negative-load workflow
+run48193010469/job147925427525 actually pulled
+43e988d4db8688f22c9d90a859368af4e00c7ee5. Amp personally read both unchanged
+rule blobs. All sixteen original signed-load integrations later completed;
+the join stopped before its science when its old 2952-cell metric
+artifact had expired. The sixteen completed loads and original waves stay
+valid. A consumer of the already certified positive source summands is
+being prepared without substituting an unrelated metric denominator.
+
+At 00:07:56.300521430Z, the final check of the signed finite-Jost workflow
+run48192736273/job147925987221 actually pulled
+4c44326a52688d2fcb6cd70bd9cb70efe47dd1b0. Global read both unchanged rules.
+All eleven new jobs completed. Their literal design matrix and independent
+forward/adjoint pairing remain observations of that specified design; its
+current true-coefficient error is too large to certify the finite inverse.
+
+The new full cut-price workflow run48194091672 actually pulled
+410700075506ebe7fd4600c789ec990940968a5d at
+00:14:05.244441946Z in southern job147929189411 and at
+00:14:04.930229103Z in northern job147929189049. Matching read both unchanged
+rules in both logs. The south completed with U below .000417040, still
+above the required .0002. The north stopped while retrieving a missing
+old non-cut interior graph leaf, before its new scientific calculation.
+Its planned H1 trace fallback keeps both actual cut graphs and all
+successful southern work.
+
+Two further byte-exact duplicate-array replacements
+410700075506ebe7fd4600c789ec990940968a5d and
+a311f0ca64e26d14586c0c8d5575618f3841b289 released 54331 bytes. The separate
+archive index retains their full original pins and exact reverse data.
+
+At 00:18:11 UTC root's next two independent necessary source reads hit
+the shared user199914264 API limit. Amp and global saw the same 403 at
+00:18:13. All agents stopped connector reads and writes; root's sole
+00:28:15 probe still returned 403. Native execution at 00:18 remained
+unavailable. Root's read-only public-web fallback could not access the
+two source URLs. Existing checked inputs, signed integration identities,
+new consumer code and the remaining proofs continued offline. Failed
+API probes, failed public reads and old logs are not counted as actual
+pulls. The next single quota probe is scheduled within this active turn
+for 00:39 UTC; this is a retry of ongoing work, not a claim of a new pull.
+
+## Recovery and retained consumers after the shared API limit
+
+Root's single probe at 00:39:15 UTC succeeded. At 00:39:50.348830Z,
+pure run47969585632 actually pulled
+200e4475c17ecebdc45c9455859423dd113e9cb0. Root personally read the
+unchanged two rule blobs. At 00:39:52.182970Z its complete topic tree
+2d5c013beee6439ab105e1a9d738e2390d9006ce contained 199946269 bytes /
+18272 files, with 53731 bytes remaining.
+
+The broadband low-turn and actual amplitude-gauge consumer
+run48194727452/job147931398491 actually pulled
+012cd00ba3184603b0ba8597e86d1c1f901adc4e at
+00:18:00.164581963Z, before the shared limit. Amp read both unchanged
+rule blobs. Its new original-wave gauge and genuine polar-load data
+are in artifact16233136210, ZIP SHA256
+966fe2c5ff0a913685dcda69476f50d0f482cd95fd2542eba72f9f2b6ecfc351.
+The operator conjugating gauge and this physical amplitude functional
+remain different objects.
+
+At 00:42:06.344739539Z, run48198340207/job147943882294 actually pulled
+35858ee31ad586d68964bf7d851c8b6d4a117ce9. Global read both unchanged
+rule blobs. This is a new read-only harmonic/time diagnostic of the
+already saved signed optical model, not another nine-band action.
+Its mean is only 6.44750 percent of the complete piecewise-linear
+Wiener mass. The new formal first-insertion comparison was pushed at
+4b93a3411eb228e66e5c18335c2b44afad65047a; its error remains too large.
+
+At 00:43:26.900396424Z, the repaired northern cut-price consumer
+run48198393915/job147944064612 actually pulled
+518db8eb244375c275b31a67d39538b216b32fe7. Root, amp and matching each
+read the actual pull and unchanged rule pair. Its complete directed
+U bound .007371772 fails the .0002 gate and is worse than the old
+.005516120 bound. Both are retained; the stronger old bound is used.
+The repair substitutes a valid H1 trace bound only for missing
+non-cut interior leaves, retaining the actual two cut graphs and all
+completed southern work.
+
+The pure run47969585632 rerun requested at 00:43 reached attempt50
+and completed with startup_failure and zero jobs. It performed no
+actual pull and is not counted as one. Root inspected that status.
+After matching's final-workflow contents CAS conflict following
+3abc6363c364281c7db682c247dde407a9eb1e39 and external f459390b, its
+native immediate pull attempt was again unavailable. Root requested
+a new actual pull at 00:49:40 using the previously failed locator job.
+At 00:49:55.040868302Z, run48192663794/job147947833767 actually pulled
+35759767ade36467de997d6156672b950fabefbd. Root and matching independently
+read both unchanged rules. The old locator then failed at its known
+missing rg before any scientific computation; no completed gauge
+calculation was rerun. Matching's retry93f7091eafa8f6c4b3e380a5286b37398d517c39
+succeeded. Root refreshed the separate read-only pure-pull workflow at
+aeff733b05c7ef880cf5b2f3cfc9af579b57d209 so later rule checks do not
+depend on that failed locator or the startup-failed old run.
+
+At 00:46:57.362596700Z, the repaired negative-material-load join
+run48199049729/job147946303002 actually pulled
+d56851f970f244c3a95cf904dbbf6d79ff966c42. Amp read the unchanged rule
+pair. All sixteen previous physical integrations were reused exactly.
+The expired old 2952-cell metric was not replaced by an unrelated
+clock: the consumer uses the already certified positive source
+summands, with exact-rational subtraction and the original directed
+rounding guard, and also preserves a no-subtraction bound.
+Artifact16234818390 has ZIP SHA256
+8c0e09f443932c8a0cbca1b110bfbf7b8cdbb00718bb2c5f29cc5330142549e2;
+the complete joined NPZ SHA256 is
+9bc9004f43bea2ee75404746de8c0fcbf484cdf04a841c96344e429dc1ec6276.
+
+The genuinely refined positive-collar adjoints in run48199768551
+retain all original physical cuts and the fourth-element matching
+face; only the first four elements are subdivided. Matching read
+00:52:08.114752283Z in southern job147948792239 and
+00:51:54.569106344Z in northern job147948792699, both at
+93f7091eafa8f6c4b3e380a5286b37398d517c39 with both rules unchanged.
+The new derivative-orthogonal source fee is retained. The eight
+unchanged outer primitive pieces and original successful solves
+were not repeated; no claim that a cut or strong gate has passed
+is made before the complete new consumers finish.
+
+Root personally read the new pure run48200682197/job147951923963:
+at 00:57:58.964851Z it actually pulled
+7b8f6a9d21b8464eeae3f146cd91feb81620a6e9 and printed the same two
+rule blobs. At 00:58:00.888347Z the complete topic tree
+469d545c9fe8393e8d90c16d14ba46332670f7f9 had 199970950 bytes / 18274
+files, with 29050 bytes remaining. This is the new read-only pull
+entry point; old startup-failed attempts are preserved as failures.
