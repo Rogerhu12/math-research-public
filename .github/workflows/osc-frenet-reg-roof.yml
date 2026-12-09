@@ -1,0 +1,83 @@
+name: Measure all three metric components on smooth registered and deformed closed spheres
+on:
+  push:
+    branches: [osc-frenet-first-positive-caps-20261209]
+    paths: [.github/workflows/osc-frenet-reg-roof.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue_physical_movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Read current project instructions and compare all three documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            old=$(git rev-parse "$base:$p")
+            now=$(git rev-parse "HEAD:$p")
+            if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; exit 1; fi
+            cat "$p" >/dev/null
+            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            sha256sum "$p"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore and verify the two independent source packages
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/osc-frenet"
+          cd "$RUNNER_TEMP/osc-frenet"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          for oid,size in [('6c826da6c0ae4d0593d481a56c907a5241eee023',6523),('1322d53ff998d1522b770caadb206e00493f650a',7906)]:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert meta['size']==size<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==size and hashlib.sha1(b'blob '+str(size).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  assert pathlib.Path(name).name==name and name.endswith('.py')
+                  pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile *.py
+      - name: Complete the full angular registration and Cartesian outer shape budgets
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/osc-frenet"
+          mkdir -p runtime
+          python frenet_complete_roof_world.py | tee runtime/baseline.log
+          python frenet_registered_shape.py | tee runtime/registered-scalars.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: registered-roof-world-${{ github.run_id }}
+          path: ${{ runner.temp }}/osc-frenet/runtime/
+          if-no-files-found: warn
+          retention-days: 30
