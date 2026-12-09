@@ -3,6 +3,19 @@
 Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准。[截至19:34的完整结果索引及递归历史](https://github.com/Rogerhu12/math-research-public/blob/56a97ce8dcde93be786be1ce074e46ce17be3ff9/topics/visible-flex-exact-nearby/results.md)逐字保全部原索引、范围、失败与收据；Git blob 0cdb9a926a0ae0689f6c284081626a6b15b104f5，12467B，SHA256 bef520358d8c9c09989f51f1c836162d78916aa8d1f7212b18d551e0c49d1661。这里只更新索引，原科学证明/源/数值回执均保原路径；当前工作见[HANDOFF](HANDOFF.md)与[open](open.md)。
 
 
+
+## 2026-12-09 15:16：完整有限匹配的真消元与闭材料方向
+
+以下更新覆盖旧进度中“未构造C²高场”“两软方向尚未测K”等状态；旧数仍只属于其原指定试场，不能直接赋新场。
+
+- **已证明 [R634：完整物理有限匹配中的有号1575块](results/R634-a-signed-block-of-the-physical-finite-matching-matrix.md)** 8ccd8535/源8a87a715。原91316矩阵先保两完整极图、双时间负波及全部P返回，再选72000≤j<75000、|2j cos(πjα)|≥100000的786正/789负实际坐标。真块左单位相位/符号后实部>14984.36438，逆<.000066737；全误<85015.635618，含普通17971.976893与exceptional62033.662371回代。完整P⊕1575补偿逆<191.630562、图范<203.415，余**89741**实际有限方程保mean、16ηκξ、两gauge/phase及全部新Schur反应。root独立读证/原6pins并实际重放47有向门全过。剩余全逆与统一强球未闭。
+- **已证明 [真有号方向模板及其所有外部返回](notes/2026-12-09-e68bc6c3-R617-signed-directional-preconditioning-of-the-complete-finite-lists.md)** 1765b8e2。完整64谐波模板的所有压缩/Schur逆<6.342804；实际paired同向行在14433/14633/18708真near坐标有号实部>.1047359/.1053972/.1047359。三列表已实际apply/transpose/inverse/inverse-transpose；此处仅同方向row，不代全物理wave/caps。R634独立用了全部真矩形。
+- **已证明 [原P7精确导数跳](notes/2026-12-09-e68bc6c3-R633-exact-derivative-jumps-of-the-original-two-waves.md)** 65804695与[最优物理H1接缝](notes/2026-12-09-e68bc6c3-R633-optimal-conforming-hermite-seams.md)0c38ebed。两旧高一阶/二阶jump矩阵det精确非零，旧两波非零组合不能由P355+3控变C1；未证明实际y非零。最优共jet保原height，完整径/角/value能量及交项均付。直接平均失败的上界只针对该构造，后续短格聚合已成功。
+- **已构造 [两个完整闭C²物理场](notes/2026-12-09-e68bc6c3-R633-two-coalesced-closed-physical-fields.md)** 2eaace0f/a86ae190，接[两完整正翼及真极盘](notes/2026-12-09-e68bc6c3-R633-quintic-extensions-through-both-polar-disks.md)0282e0d7。全原3930格短步聚合后，负内差H1 F/R<3.387552e−8/1.084239e−8；共literal jet及两整208格正翼、整true-root窗和两极零盘严格C²。六种pad全4119×3角带×8物理槽已保存。pad1e−4实unitpair八槽<9.977673e7，.0009带<2.526295e8；宽.005价格很大。**旧S、y和source不转给新场**。完整新K/r/s、低载、参数、规范和phase重价继续。
+- **已测新闭场的两完整正域4×4有号Gram与全部355载**，source b7a33d3f，run48331358318两job成功。新−原P4的真zero-turn正DWR范南F/R<.001598/.001414、北<.002193/.000601，双polar/movingturn都保。真实root的高角尾说明此pair+P355若在.005带八槽<.001，则必须|y_R|<4.68e−20；这不是实际y_R非零下界，不能推出无解。完整数及art16298916981/16298392515见台账；有号端jet及跨格root桥继续。
+- **已证明 [两真实有号q观测和Darboux频带](notes/2026-12-09-e68bc6c3-R633-two-signed-meridian-tests-and-the-darboux-frequency-bands.md)** 6001bd6b。原全高HF对q1严格负、对q3严格正；完整Q>354低泄漏仍单独保。真soft38..46平方只到0..8或76..92，回soft须真实系数≥30；全部hard/cross、J差、metric/caps保。纯软二次上界8.19889e−15/8.19534e−15仍不证明收缩。
+- **已证明 [两个闭C²材料方向的实际K与精确补分解](notes/2026-12-09-e68bc6c3-R633-two-closed-material-directions.md)** 04da392b。原R602 V1,V3与原q测试的Q*AV有typed/raw最小奇异值>9.99695e−6/9.98940e−6；两规范、四arc原phase保。z=Vα+zc、Q*A zc=0，原R628 α1/3<2.10727e−12/3.69040e−13，R633 low部分<1.68612e−9/2.62911e−10；未假设补场H1小或正交。固定g纯两变量Cauchy半径.00065给四阶后余<1.20e19 t⁴/(1−t/.00065)，原R628该项<4.513e−28。补场、两高、真实参数和phase另计，6二次/8三次有号计算继续。
+
 ## 本轮新增完整结论
 
 - **已证明 [完整固定时间符号的真 beta 指数比较](notes/2026-12-09-e68bc6c3-R617-complete-fixed-temporal-beta-exponential.md)** 088ecc6b/有理54e138b2。保两不同真足的全部cross及所有低频返回；原始全regular U与完整矩阵exp(i∫A)的两Γ误在J=2L、J2^29/2^32分别<.001269620946939/.000019837827253。不同ρ/pure及完整finite另需。root/global独审，48265097770全有理门过。
