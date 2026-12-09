@@ -277,3 +277,5 @@
 - [全空间共用截形凸权、真完整步双谱上下锥与双宏之联合实算](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)
 
 - [103号双盖任内重标仍需42,845 ppm](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。同一物两相、固定圆边界的完整Dirichlet能量比>1.0895265，6971536有向实胞。
+
+- [实际Morse无穷尾的唯一平坦2/3模态](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)：从n≥7的真实物理锥，Q>80000、归一导≤1e6 A²/Q<1e−38，27/32首系数及全阶平坦衰减；深接缝常数/截断已明确。有限前缀数字/all-j/非线性仍另欠。

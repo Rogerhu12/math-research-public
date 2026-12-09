@@ -1,0 +1,24 @@
+{
+  "precision_bits": 256,
+  "first_cell": 3,
+  "proved_uniform_first_cell": 7,
+  "deep_join_first_index": 200,
+  "modes": [
+    2,
+    3
+  ],
+  "cell_right_derivative_factor": "1/100",
+  "long_ramp_factor": "1/100",
+  "cell_integer": "least nonsquare integer >= exp(n^2)",
+  "A_formula": "d_n^(-1)*(1+2*d_n^(-4))^2",
+  "B_formula": "d_n^(-9)",
+  "lambda_ratio": "exp(-((n+1)^(5/2)-n^(5/2)))",
+  "wide_join_length": "s_(n+1)*A_(n+1)^2 for n<200",
+  "deep_join_length": "(1/100)*r_outer_physical_n*A_(n+1)^12 for n>=200",
+  "deep_join_cutoffs": "chi_L(t)=1-S(4t-1); chi_R(t)=S(4t-2); middle=1-chi_L-chi_R; integrate the log derivative and impose the exact right value",
+  "positive_cut_radius": "0.9978126519505377",
+  "initial_bridge_length": "1/1000000",
+  "lambda_3_definition": "exact original falling-germ slope at cut divided by s_3*V_i,3",
+  "numerical_prefix_certified": false,
+  "all_angular_inverse_certified": false
+}
