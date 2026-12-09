@@ -5,6 +5,12 @@ unchanged during this physical step. All cut derivatives act on the same
 periodic control net. Final prices recompute the actual normalized images.
 """
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from contextlib import chdir
+import hashlib,subprocess
+from sharp_world_diameter_and_persistent_focal_points import DIAM
+from actual_between_site_two_contacts import dlower
+import spline
 import json
 import numpy as np
 from scipy.optimize import minimize,brentq
@@ -45,6 +51,26 @@ from area_of_full_step_and_unique_equal_area_endpoint import motion_interval
 from forward_bounds import I
 from constant_area_parallel_repair import report
 
+cap_cache={}
+def true_cap(P):
+    key=hashlib.sha256(P.tobytes()).hexdigest()
+    if key in cap_cache:return cap_cache[key]['upper']
+    program=Path('sharp_diam').resolve()
+    if not program.exists():
+        src=spline.CPP.replace('int main(int argc,char**argv){','int original_spline_main(int argc,char**argv){')
+        src=src.replace('constexpr int n=81,m=73;',f'constexpr int n={SH[0]},m={SH[1]};')
+        Path('sharp_diam.cpp').write_text(src+DIAM)
+        subprocess.run(['g++','-O3','-std=c++17','-fno-fast-math','-ffp-contract=off','sharp_diam.cpp','-o',str(program)],check=True)
+    d,_=dlower(P);Q=2**24
+    caps=[int(np.ceil((float(d.mid())+a)*Q)) for a in (.00012,.0007,.002)]
+    with TemporaryDirectory() as tmp, chdir(tmp):
+        w=Path('world');w.mkdir();(w/'world-time-spline-sites.bin').write_bytes((P[:,:].astype('<f8')/DEN).tobytes())
+        subprocess.run([str(program),*map(str,caps)],check=True)
+        table=np.loadtxt(w/'directed-actual-initial-diameter-caps.txt',dtype=np.int64,ndmin=2)
+    passed=[int(r[0]) for r in table if r[-1]==0]
+    cap=[passed[0],Q] if passed else list(map(int,direct_diameter(P)))
+    cap_cache[key]=dict(upper=cap,lower=str(d),complete=table.tolist())
+    return cap
 N=SH[0]*SH[1]
 k=2*np.pi*np.fft.fftfreq(SH[0])*SH[0]
 l=2*np.pi*np.fft.fftfreq(SH[1])*SH[1]
@@ -229,12 +255,14 @@ def main():
     u=read('new_time_dependent_positive_material_clocks_of_the_frozen_embedded_metric_world.npz')
     old=read('whole_harmonic_material_atlas_and_positive_common_density_on_the_balanced_parallel.npz')
     geo=json.loads((p/'the_actual_all_time_geometric_status_of_the_24_of_256_full_cartesian_world.json').read_text())
-    marks=json.loads((p/'the_same_frozen_embedded_torus_metric_and_its_actual_full_world_after_global_positive_clock_steps.json').read_text())['accepted'][-1]['support']
+    point_gate=json.loads((p/'actual_spline_initial_diameter_and_curvature_at_the_persistent_cell_centers_of_the_full_physical_step.json').read_text())
+    geo['strict_obstruction']=bool(geo['strict_obstruction'] or point_gate['strict_failure'])
+    geo['contacts']+= [dict(kind=0,coordinates=row['coordinates'],ratio=row['true_ratio_lower']) for row in point_gate['sites'][:8]]
     added=read('all_preserved_positive_material_clocks_and_actual_new_weighted_endpoint_witnesses.npz')
     ts=f['time'];ix=int(h['shear_parent']);kt=c['time'];mc=c['chart'][ix]/int(c['chart_denominator'])
     BA=Basis(points((79,87),.452),*SH,1);Astar=area_and_gradient(K0[0]/DEN,BA)
     tau=float(g['section']);root=g['layers']/int(g['denominator']);Pstar=mix(ts,tau,K0)/DEN
-    dn,dd=direct_diameter(K[0]);r=dn/(10*dd)*np.sqrt(Astar/area_and_gradient(K[0]/DEN,BA))
+    dn,dd=true_cap(K[0]);r=dn/(10*dd)*np.sqrt(Astar/area_and_gradient(K[0]/DEN,BA))
     # Compare the physical 24/256 child with either existing clock bank, valuing both actual endpoints.
     gs0=gauss10();a0=moments(I(K[0]/DEN),gs0,2);a1=moments(I(K[-1]/DEN),gs0,2)
     low=(a0[0]/a1[1]).sqrt().lower();high=(a0[1]/a1[0]).sqrt().upper();DD=arb(int(dn))/int(dd)
@@ -255,7 +283,9 @@ def main():
     vals=u['final_prices'] if 'final_prices' in u else u['prices'][-1];hot=np.unique(np.r_[np.argsort(vals[:,0])[:7],np.argsort(-vals[:,1])[:7]])
     times=np.unique(np.r_[np.linspace(0,1,38),hit,u['checks'][hot],ts[[0,1,2,138,139,140,141,142]],tau])
     q=points((39,45),.19);H=reference(K0,f,tau,kt,mc,q,root,Astar,BA)[0]
-    qg=np.unique(np.vstack((points((37,43),.335),x)),axis=0)
+    hot=np.asarray(point_gate['sites'][0]['coordinates'][2:4])
+    local=np.asarray([(hot+np.array([i,j])/np.asarray(SH)/7.)%1 for i in (-2,-1,0,1,2) for j in (-2,-1,0,1,2)])
+    qg=np.unique(np.vstack((points((39,45),.335),x,local)),axis=0)
     grid=(33,39);HB=Basis(points(grid),*SH,1);goal=invariants(Pstar,grid,HB)
     dirs=[];diagnostics=[];fun=compiled()
     for i,t in enumerate(times):
@@ -267,12 +297,12 @@ def main():
     increment=np.asarray([np.rint(DEN*mix(times,t,dirs)).astype(np.int64) for t in ts])
     # Endpoint locks constrain the differential. All final signed witnesses use actual positions.
     qh=points((49,55),.619);HH=reference(K0,f,tau,kt,mc,qh,root,Astar,BA)[0]
-    raw=np.unique(np.vstack((points((49,55),.771),x)),axis=0);BB=Basis(raw,*SH,2)
+    raw=np.unique(np.vstack((points((49,55),.771),x,local)),axis=0);BB=Basis(raw,*SH,2)
     test=np.unique(np.r_[times,ts[::5],(np.arange(68)+.43)/68,1.]);part=np.unique(np.r_[hit[::3],np.linspace(0,1,27),tau])
     hg=(43,47);bh=Basis(points(hg),*SH,1);target=invariants(Pstar,hg,bh);gs=gauss10();frozen=moments(I(K0[0]/DEN),gs,2)
     rec=[];allp=[];curves=[];gains=[]
     def evaluate(hstep,gain):
-        cand=K+(gain[:,None,None,None]*increment+128)//256;dn,dd=direct_diameter(cand[0]);D=arb(int(dn))/int(dd)
+        cand=K+(gain[:,None,None,None]*increment+128)//256;dn,dd=true_cap(cand[0]);D=arb(int(dn))/int(dd)
         rr=dn/(10*dd)*np.sqrt(Astar/area_and_gradient(cand[0]/DEN,BA));vv=[]
         for t in test:
             P=mix(ts,t,cand)/DEN;s=np.sqrt(Astar/area_and_gradient(P,BA));y,J=mapped(qh,t,f,c,ix,u)
@@ -330,5 +360,5 @@ def main():
                         class_histories=curves,clock_layers=u['layers'],clock_nodes=u['nodes'],weights=wts,denominator=Q)
     report(o,'the_new_world_costs_with_measured_obstructing_class_energy_and_time_local_physical_gains.json',
            dict(world_variables=3*N,material_torus_shape=SH,time_controls=len(times),target_time=tau,
-                class_vector=[11,12],clock=chosen_clock,clock_banks=bank,parent_strict_obstruction=geo.get('strict_obstruction'),selection=kind,positive_area=str(pos),trials=rec,selected=sel))
+                actual_diameter_certificates=cap_cache,class_vector=[11,12],clock=chosen_clock,clock_banks=bank,parent_strict_obstruction=geo.get('strict_obstruction'),selection=kind,positive_area=str(pos),trials=rec,selected=sel))
 if __name__=='__main__':main()
