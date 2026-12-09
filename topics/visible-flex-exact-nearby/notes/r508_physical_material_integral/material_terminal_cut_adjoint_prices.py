@@ -82,7 +82,7 @@ def tube(hull,nodes,i,south):
     if dist>.51:raise ValueError('collar exceeds original polar estimates')
     # The global positive physical frame has P=1.512 and A=.513.
     w=(.01831563,.00973327)[iz]*1.000005*np.exp(1.002*dist)*UP
-    cf=(2.88,1.398)[iz];W=(.6444,1.1246)[iz];K=(.999,2.51)[iz]
+    cf=(2.88,1.398)[iz];W=(.6444,1.1246)[iz];K=(.999,2.511)[iz]
     metric=0 if south else 2.00001*1.236*8.450e-13
     # |X|<8.206, |M|<1.475 are R539/R608 real bounds.
     X=8.206;mm=1.475
@@ -130,21 +130,70 @@ def residual_slots(graph,i):
     return np.max(full,axis=0)*UP,samples[[0,-1]]*UP
 
 
+def physical_cut_jets(graph,south,high,known):
+    """True height, natural pressure and projected equation at the original cut."""
+    side=int(not south);i,edge=(0,0) if south else (4118,-1)
+    tab=price_local(graph,i)
+    freq=np.arange(355)*3
+    weights=np.array([[freq**(2*d)*np.cosh(2*freq*b) for d in range(3)]
+                      for b in (0.,.0009,.00225,.005)])
+    ordinary=np.sqrt(np.max(weights/np.sqrt(1+freq**2),axis=2))*UP
+    direct=sample_residual(np.asarray(tab['meanTrace'])[edge],ordinary,
+                             tab['shift'][edge],tab['reserve'][edge])
+    Dminus=(.000698,.0001255)[side];Dplus=(.000712,.000128)[side]
+    qminus=(.99798,.63428)[side];qplus=(.99801,.63471)[side]
+    wminus=(.0183156,.0097332)[side];K=(.999001,2.511)[side]
+    j=np.arange(1,355);n=3*j;boxes=.5*weights.reshape(12,-1)[:,1:97]/direct.reshape(12,1)**2
+    principal=1.01**j*n*(n-1.003)
+    target=np.stack((np.ones_like(n),n,n*n,1.01**j*n,1.01**j*n*(n+1.003)))
+    low=np.full(5,np.inf)
+    for a in range(12):
+        for b in range(a+1):
+            for k in range(33):
+                den=((32-k)*boxes[a]+k*boxes[b])/32
+                low=np.minimum(low,np.sqrt(np.sum(target[:,:96]**2/den,axis=1))/Dminus)
+    ranges=np.max(target[:,96:]/principal[None,96:],axis=1)
+    mom=(low+known*np.max(target[:,:96]/principal[None,:96],axis=1)+ranges*high)*UP
+    h0,h1,h2,h1w=mom[:4];U=min(low[4]+known, (.00002184,.000106)[side])+high
+    mean=(2.891e-15+direct[0,0]/2.09**2)*UP;gamma=1.236*1.85154e-12*side
+    # R484 bounds |D|(dP^o-|D|dH^o), plus the true mean divided by u.
+    # Compress the actual complete polar multiplier and pay its commutator.
+    p=(h1w+(.0431/3+.0141/.9997)*U+(.00027/3+1.001/.9997)*mean+4.53*gamma)*UP
+    t=(h2+.0431*U+.00027*mean+.024533*gamma+.010021*p)*UP
+    C=qplus*2.12;de=.0000012;ea=.003039;jm=.0030945/(1-de)**2
+    jx=(.0030945**2+K/qminus**2)/((1-ea)*(1-de)**2)
+    j0=1/(qminus*2.09*(1-de)**3)
+    height=2.12**2*mean+Dplus*h0;st=C*(t+h1);tt=C*(h2+p)
+    first=C*Dplus*(1.7571*p+.00296745*h1/2)
+    gm=2*gamma*(jx+1.003042+2*K*j0*(2.12**2*.502+Dplus*.00296745/6))
+    frozen=np.sqrt(709.)*4.0001*2.12**2/qminus*1.826561e-12
+    ss=(2*jm*st+jx*tt+2*K*j0*(first+height)+gm+frozen)/(1-.003041408)
+    jets=np.array([height,Dplus*p/wminus,Dplus*h1/wminus,ss,st,tt,C*p,C*h1])*UP
+    return dict(realPhysicalJets=jets.tolist(),slope=p,angularSlope=t,
+                mean=mean,weightedHeight=U*UP,observations=mom.tolist())
+
 def merge(root,data,graph,name,out):
     south=name=='south'
-    summary=json.loads((data/'summary.json').read_text())
+    refined=(data/'refined.json').is_file()
+    desc=data/('refined.json' if refined else 'summary.json')
+    summary=json.loads(desc.read_text())
     if summary['side']!=name:raise ValueError('wrong side')
-    p=data/'signed-collar-test-prices.npz'
+    p=data/('fine-costs.npz' if refined else 'signed-collar-test-prices.npz')
     if digest(p)!=summary['pricesSha']:raise ValueError('different recovered field')
     ref=np.load(p,allow_pickle=False)
     e=ref['cells'];nodes,bank=inputs(root)
     if not np.array_equal(nodes,ref['nodes']):raise ValueError('cut clock')
-    mass=ref['fieldMass2'];H=summary['h1'];mcut=ref['cutCoefficients']
-    force,W=directed_force(root,e,mass)
-    wnorm=float(np.sqrt(np.sum(mass.sum(axis=2)*W))*UP)
+    mass=ref['fieldMass2'];mcut=ref['cutCoefficients']
+    projected=ref['projectedMass2'] if refined else mass
+    H=summary['projectedH1'] if refined else summary['h1']
+    force,W=directed_force(root,e,projected)
+    wnorm=float(np.sqrt(np.sum(projected.sum(axis=2)*W))*UP)
+    zsource=GAMMA*np.sqrt(.0998/306)*summary.get('sourceComplementDerivative',0.)*UP
     # The last ordinary alternative already includes the complete installed force.
     source_options=[(np.sum(force)+2.206065e-18*H+(7.129289e-15+3.104920e-14)*wnorm
              +1.349704e-8*3.99031e-10*H)*UP,H*1.644e-17*UP]
+    retained_options=source_options
+    if refined:source_options=[(u+zsource)*UP for u in retained_options]
     actual=np.zeros((len(e),8));test=np.sqrt(mass.sum(axis=2))*UP
     deriv2=0.
     hull=load_tube(root,nodes)
@@ -154,14 +203,19 @@ def merge(root,data,graph,name,out):
         # Original signed finite Fourier bank vs exact R497, including all
         # signed modes up to 708. Fixed finite compression only.
         bad=np.max([np.array(bank.rows[g][0][2:6]) for g in subset(bank.starts,*nodes[i:i+2])],axis=0)
-        a,bc,d,v=np.array([a,bc,d,v])+8.63*bad+2e-13
-        ds+=8.63*bad[2]+2e-13
+        # P355 times P355 sees only the 708-mode signed grid. The original
+        # bank includes the isometric-grid, FFT and alias charges.
+        bank_error=(1. if refined else 8.63)*bad+2e-13
+        a,bc,d,v=np.array([a,bc,d,v])+bank_error
+        ds+=bank_error[2]
         sv,se=residual_slots(graph,i);v0,v1=sv[:2]
         if k==0:cut_01=se[0 if south else 1,:2]
-        shp=np.load(data/f'physical-collar-{i}.npy',mmap_mode='r')
-        cc,cr=shape_coefficients(shp)
-        # |P_k(x)|<=1 on [-1,1].
-        capmode=np.ldexp((abs(cc)+cr).sum(axis=(0,2))*UP,EXP)
+        if refined:
+            capmode=ref['modalSup'][k]
+        else:
+            shp=np.load(data/f'physical-collar-{i}.npy',mmap_mode='r')
+            cc,cr=shape_coefficients(shp)
+            capmode=np.ldexp((abs(cc)+cr).sum(axis=(0,2))*UP,EXP)
         amax=np.linalg.norm(np.sqrt(M)*NTHETA*capmode)*UP
         dcost=min(d*zA*np.sqrt(h),ds*zA*np.sqrt(h)+sx*amax)
         deriv2+=(a*zN+bc*zA)**2
@@ -186,7 +240,7 @@ def merge(root,data,graph,name,out):
     q=list(map(lambda f:np.load(f,allow_pickle=False),groups))
     if len(q)!=3 or not np.array_equal(np.sort(np.concatenate([v['order'] for v in q])),np.arange(FIRST,N)):
         raise ValueError('incomplete continuous observation family')
-    if any(str(v['trialSummarySha'])!=digest(data/'summary.json') or
+    if any(str(v['trialSummarySha'])!=digest(desc) or
             not np.array_equal(v['cells'],np.sort(e)) for v in q):raise ValueError('changed test cover')
     tr=sum(v['trace'] for v in q);bb=sum(v['bubbles'] for v in q)
     zero=sum(np.sqrt(v['complementMass2'])*UP for v in q)
@@ -200,10 +254,13 @@ def merge(root,data,graph,name,out):
     known=1.945e-17 if south else 2.333e-18
     low=2.184e-5 if south else .000106
     high=(known+1.00691*(min(source_options)+ret_fee+zfee+sum(body)+cap+sum(ports))/den)*UP
-    result=dict(side=name,retainedSource=source_options,measured16Force=np.sum(force,axis=0).tolist(),
+    result=dict(side=name,sourceOnZ=zsource,retainedSource=retained_options,measured16Force=np.sum(force,axis=0).tolist(),
         referenceFieldRetained=[retained,ret_fee],referenceFieldComplement=[np.linalg.norm(zero),zfee],
         fieldDifference=body,parameterDifference=ports,cap=cap,low=low,high=high,
         total=(high+low)*UP,goal=.0002)
+    if refined:
+        result['retainedPlusComplement']=source_options
+        result['actualPhysicalCut']=physical_cut_jets(graph,south,high,known)
     if not all(np.isfinite([high,retained,cap,*body,*ports])):raise ValueError('nonfinite endpoint price')
     out.mkdir(parents=True,exist_ok=True)
     np.savez_compressed(out/'actual-error-by-cell.npz',cells=e,model=actual,force=force,
