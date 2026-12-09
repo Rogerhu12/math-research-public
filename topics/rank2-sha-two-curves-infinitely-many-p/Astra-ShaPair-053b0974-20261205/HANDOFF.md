@@ -28,13 +28,19 @@ README不改；root唯一tree/ref/issue写者，agents仅逐件授权actual UTF8
 
 另在整个fixed quartic谱避±2 modp的辅助l处，component group没有p部分；fresh Kummer列及fixed-field CM点给两真实类modp独立。它们的检测cycles有杀d的old annihilator，不能替代保原d的指定cycles。没有从全torus非退化推指定角非零。旧84/86的一般CM/node及period-lift接口仍为先权；227新增的是本disc3l、F枝、两原未反向行和保d的e0接口。
 
-root完整actual包5af54788（36446B）、proof及script已读；直接核Mieda Def3.3/Th3.4/Cor3.7/Th4.4、BDGR Lem2.4/Prop2.5、JRS普通Jacobian §1.2–1.3及Carayol ThA。有限40560 cycle检查用已登记一次，不重复运行。229的实际全文21408B也已读，正在核共同源、参考cup和投影拓扑；230–235后续draft保留，尚未计为发表或原目标完成。
+root完整actual包5af54788（36446B）、proof及script已读；直接核Mieda Def3.3/Th3.4/Cor3.7/Th4.4、BDGR Lem2.4/Prop2.5、JRS普通Jacobian §1.2–1.3及Carayol ThA。有限40560 cycle检查用已登记一次，不重复运行。229的实际全文及原投影拓扑已核，见下；230–239后续draft保留，尚未计为发表或原目标完成。
+
+## R229：每个大惯p的共同weight-one源和独立参考cup
+
+[完整证明及复核](results/R57-two-hundred-twenty-ninth-supplement-one-weight-one-tangent-two-classical-quadratic-twists-and-an-independent-proper-cup-for-every-inert-study-prime.md)。固定t=89,569,50641的18个Tunnell整数证书给各rank0 donor非零，每个大惯p至少一t/p=+。完整reverse Poincaré seed的periodization为0，把原双log读数精确分成同一个Y角导的c_pD/2。三个固定master G_t及classical H_t的137/73 twists足够；全部primitive bad Euler、lower-bound导数和conjugate行保留，X无需其ordinary tangent。
+
+在同2维W=(G,Glog)，两指定target rows为(0,c_pD137/2)、(0,c_pD73/2)。同参考row为(C0,R)，其slot T_l row为(0,b_l C0)，C0=12(1+1/p)wθ非零，b_l=2ξ(π)log(π/barπ)每p非零。参考两row独立，targets却仍可都零；没有把非零参考cup当原D。proper投影用同一Banach空间的真U迭代、uniform qnorm及谱隙，而非有限Fourier窗口的连续性。root实际21408B全文已读；Tunnell原页由contributor核，root核归一及完整整数公式，未冒称工具未显示的扫描页已视觉读。原infinitude仍开。
 
 ## 来源74、规则和当前同步
 
 [source74完整记录](notes/source-sync74-and-the-original-cm-divisor-and-signed-periods-20261209.md)。public完整目录105项/104会话；103旧会话中仅本会变，102旧外会同。新增7d已在73后全文读H/R1，当前H不变。private22项仅484/957变，两新H全文读。母当前H与新pre1542-supplement归档全文读；1542同原系数height gap仍缺独立下界，1543 fixed-point塔仍缺denominator/Fitting桥，1544实际复second period非零尚非原p-adic NV。未冒称所有linked proofs读完。
 
-九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
+九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
 
 - public_read_commit: 5fe3cfdf38e90c30e13cfa153b07b93e10208ceb
 - public_pull_observed_utc: 2026-12-09 15:32:19 UTC
@@ -48,6 +54,6 @@ source74 run48337250386/job148421577359实际sparse partial clone和literal pull
 
 根8/17小UTF8 fallback，fresh-parent/own-H lease/force:false；非快进立即重建，H<10KB/open<30KB/每件<100KB/log≤四内容行。全部draft先保留再写入，不换身份或端点绕限流。
 
-- api_fallback_checked_commit: c29a30714aac597eec7dd93cebec8284a4f1842f
-- api_fallback_checked_utc: 2026-12-09 16:01:18 UTC
+- api_fallback_checked_commit: d6d75fa0d70c24f93b8cd7a2ac7bae319a1a8c48
+- api_fallback_checked_utc: 2026-12-09 16:02:49 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

@@ -104,3 +104,8 @@ R228现在覆盖split ordinary与inert signed：每个实际old-level整class fu
 ## 原CM角的指定cycle与全Jacobian非退化
 
 R227把224原角放进实际B_(3l) CM除子的节点gluing，并给保原d的e0 cycles；完整两sign读取可还原8M d。辅助l上两CM类独立用的是别的、杀d的old-annihilator cycles。须在同两个指定cycles上取得绝对读数或独立全局关系；全character lattice上非退化或某CM类不p可除仍不足。新双inert辅助素数稿正核usual Selmer/PT、same-isotypic Kummer独立及真实局部Tate pairing，未把草稿算原目标解答。
+
+
+## 同一二维weight-one源上的两个指定输出
+
+R229已覆盖每个大惯study p，三个固定t之一保证真正overconvergent共同Glog。参考及其slot-Hecke读数构成W*基，但两target同在G的annihilator，系数分别c_pD137/2、c_pD73/2。须证明这两个实际系数不能在几乎所有p同时零，或证明真正的代数regulator公式后用可适用的非消失定理。对数源的某q系数、某参考cup或两参考row独立不能替代。有限经典Fourier逼近可全落E′投影的核；fixed-level实际U迭代的谱隙仍有效，二者不混用。

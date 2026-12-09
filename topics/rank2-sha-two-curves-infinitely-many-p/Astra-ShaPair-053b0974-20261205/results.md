@@ -79,3 +79,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.227：实际CM除子的原角与保原截距的cycle
 
 [完整证明](results/R57-two-hundred-twenty-seventh-supplement-the-same-angular-coordinate-on-the-reduction-of-a-cm-divisor-on-a-shimura-curve.md)及[一次有限checker](scripts/r227-two-colour-cm-gluing.mjs)。实际B_(3l)两色CD模型中F=Q√−3的两最优CM点、垂直项及node smoothing给原h(C)的精确torus读取。固定vertex projector使两原Dλ成为真cycles且保原d；两sign和四Kummer修正合读8M dλ,l。另在全fixed quartic谱非raising的辅助l给两CM类modp独立，检测cycles却杀原d，故不等于指定原读数非零。旧84/86一般几何接口先权保留；root全文proof/script和指定primary均核。无原study infinitude。
+
+
+## R57.229：所有大惯p的同一weight-one tangent与两指定proper tests
+
+[完整证明](results/R57-two-hundred-twenty-ninth-supplement-one-weight-one-tangent-two-classical-quadratic-twists-and-an-independent-proper-cup-for-every-inert-study-prime.md)。三固定t的18个精确Tunnell donor证书及quadratic符号覆盖，使每个大惯p的两原D都由同G_t角tangent和classical137/73 partners读取c_pD/2。完整reverse seed消失、全部primitive Euler及old导数保留。另在同W上构造参考(C0,R)及其slot Hecke row(0,bC0)，两row独立且b每p非零；两原target同在annihilator of G，未知乘数仍原D。固定Banach谱隙证明proper类，不误用有限窗投影连续性。root全文actual21408B及归一核；没有原跨p非零。
