@@ -4,6 +4,24 @@
 
 [本页在本次更新前的完整归档](notes/2026-12-09-open-before-R1512-fc5e326f7851.md)逐字保留截至R1507的全部入口、此前公式与更早归档链，只有相对链接基准作了调整。归档中的未决命题仍有效；下列是目前正在推进的实际输入。
 
+## R1532–R1533：同一固定表示与原普通整解
+
+R1532 用导子16的明确四次角色 $\lambda$，把 $(-648,324)$、$(-20000,225)$、$(-200,22500)$ 三组原配对放进同一 $\pi^\sharp=\operatorname{AI}_K(\theta_{1296}\lambda)$ 和 $\mathcal B=(-3,-1)$。范数5操作的旧3位偶部在正确右 $\Omega^{-1}$ 约定下为 $-\delta(e_1-e_{-1})/(2\sqrt6)$；旧2、5的角色和固定7轴深度亦已算清。两种实际非零质量平移满足完整互补变量上的超奇异中心化恒等式，但换坐标的总次数 $r=p+1$ 项为
+$$
+D_i=\sum_{j=0}^{r}K_{ij}C_j+\pi_iF(0,0).
+$$
+这保留全部低 Taylor 乘积。$p\equiv11\bmod12$ 时内角 $\pi_i$ 为单位；未平移原图的质量为零，平移图的其余 $C_j$ 尚须控制。继续同一表示内真实 Hecke/双环面操作，不能删去这些项后声称非零。[R1532](results/R1532-one-fixed-quartic-cm-representation-and-the-complete-supersingular-mixed-coefficient.md)
+
+R1533 对原 $G$ 给出准确 ordinary Euler 及 Mellin 比较：
+$$
+G^\circ=G-(\pi/p)G\circ[\pi],\qquad
+C_p(X)=\frac{90}{\Omega_p}[\,\langle90\rangle\,]
+ H_p((1+p)(1+X)-1).
+$$
+坏通常主部使 $C_p\in X^4I[[X]]$，故原 Teich 平均模 $p$ 的阶至少 $5(p-1)$。固定 Néron jet 的 CM Sylvester 块确实读取这些系数；全行列式恒零，最大 minors 中已强制的 CM 因子须扣除。两套无条件生成元筛仅给 $X/\log^2X$ 或 $X/\log^3X$，没有付清 $O(m^2)$ 高度。
+
+此外在已写明的 joint generation、残差独立和至少一个 principal log 为 $p$ 单位的条件下，固定四阶 CM 方程 $Lf=G,\ f(0)=0$ 的整个特征零解在该 $p$ 整，当且仅当 $C_p\in X^4I[[X]]$。继续去掉生成条件并研究固定解的真实分母；这些额外条件的数量及无穷非整尚未证明。[R1533](results/R1533-the-original-ordinary-average-in-fixed-cm-jet-matrices-and-one-fixed-integral-equation.md)
+
 ## R1524–R1531：当前继续推进的固定输入
 
 R1524 将原全纯迹准确下降到三个固定四次有理映射
