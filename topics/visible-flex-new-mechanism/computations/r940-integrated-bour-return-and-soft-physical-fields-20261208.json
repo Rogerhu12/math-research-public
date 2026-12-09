@@ -1,5 +1,5 @@
 {
- "entry": "certify_full_marked_world_positions.py",
+ "entry": "fixed_landmark_differentials.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -641,24 +641,24 @@
    "topics/visible-flex-new-mechanism/scripts/r940_improve_the_full_registered_metric_on_the_wider_two_ended_torus_with_globally_invertible_material_maps_protecting_its_actual_witnesses.py",
    "e0debb81266de7723bd6174d6405a0351a3c3a6f"
   ],
-  "certify_full_marked_world_positions.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_interval_invert_every_material_anchor_and_evaluate_the_true_two_ended_torus_mark_positions_before_pricing_both_rigid_motion_components.py",
-   "20c0b57330c41ec4afc01ee1c1f7b198d99a569c"
+  "independent_registered_wide_torus.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_test_the_wider_registered_torus_on_entirely_new_fine_physical_grids_and_invert_its_two_maps_before_comparing_any_material_across_time.py",
+   "795ee61f91026c376c36e6988dccc1ad2f35d6b6"
+  ],
+  "fixed_landmark_differentials.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_full_endpoint_material_differentials_at_exactly_fixed_torus_landmarks_and_price_the_independent_pairwise_metric_obstruction.py",
+   "60a32e6214443d154ac3d0d95574b03981ed19cf"
   ],
   "directed_terminal_point.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_registered_quintic_torus_two_jet_at_the_true_terminal_focal_witness_in_original_forward_coordinates.py",
    "e3af022ea1ffab0bc84f2928986c5e24b05cb8a3"
-  ],
-  "affine_seven_step.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_seven_step_torus_area_and_both_periods_by_a_whole_physical_affine_strain_and_price_the_resulting_geometry.py",
-   "9b3f9fc58bdb370997650c499e602a4e91e89b57"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Certify both actual endpoint fields using recentered interval inverse maps",
+ "subject": "Correct the true endpoint-to-endpoint metric using full first jets at exactly fixed registered labels",
  "additional_previous": [
   [
    16179384245,
@@ -797,12 +797,12 @@
    "a91e243d16d25800b44b9d8a3c370e5dfcf56d6e42e6779da7fd919524228231"
   ],
   [
-   16242009796,
-   "46214d40b5ff22b8e40ab38bfeef27ff3230baa9205c556b84c0ca2c661cc36e"
+   16244077179,
+   "51bcb921c30ac4f5c837697f51a4bd32a223ac81599e8dff7cbcc8aed489d35b"
   ],
   [
-   16243661605,
-   "365baf9ae3c72e22388330696562ad96b107e09e7a592e2eea7b6abe75337d98"
+   16243519115,
+   "627ae94d802e3300e43240c05e844243f3072bc2bb649a200604a53bc5ddc545"
   ]
  ],
  "restore_members": [
@@ -907,7 +907,7 @@
   "two-ended-saturated-convex-material-secant-torus-physical-controls.npz",
   "two-free-physical-endpoints-independent-full-metric-and-contact-feet.npz",
   "wider-convex-secant-torus-with-individually-protected-true-material-witnesses.npz",
-  "area-and-period-affine-correction-of-the-current-two-ended-physical-torus.npz",
-  "continuously-evaluated-affine-period-and-area-return-with-true-shape-kernel-controls.npz"
+  "wider-physical-torus-with-a-protected-global-material-clock.npz",
+  "wide-two-ended-physical-and-registered-torus-after-held-contact-and-metric-exchange.npz"
  ]
 }
