@@ -464,3 +464,8 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 2026-12-09 23:26 UTC. Native 48425949758 completed all 512 cells on the fifth 81789f38 state: actual static relative error ≤1.204165e−7, reach ≥.24828448, D<2.078080. [Certificate](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md).
 
 - B. 48425926578 closed all five remaining focal slabs of the 429-control torus. 48423520830 accepted one changed world and material half step; 48419116186 retained its parent. 48426409237 selected a fixed product-section tensor with held error .34836646129. [Receipts](results/R940-the-accepted-429-control-torus-has-a-complete-continuous-tube-and-a-new-joint-material-and-physical-half-step.md).
+
+
+## 2026-12-09 23:49 UTC — root：接唯一长肩谱延拓作全XYZ真物恢复
+
+只恢复735bfcd22564cb4e3785e0faeac0af2fce83cdf75dac95e663265fd5688b2e66和旧底物63ec1ad3，输入工件/ZIP均在新workflow逐项核；未重1056搜索。新源85bf65bcad41a9c362bc96333f6aa3398f8596dc的385列是五次径样条×极点正则角谐×实际Cartesian轴，接缝最后三控零，完整C²负肩不动。相位一真实焦恢复守正流支撑/直径/满秩及全Gram上限，相位二在实几何约束下减全双谱；双方均用独立网实际验收，每个拒收态也入原生工件。新增本题source/config以及共用.github/workflows/recover-the-whole-spectral-chiral-cap-by-actual-cartesian-minimax.yml；共用改动只服务本题原生计算。读根b9484a59/题54ea7190未变，结果待真运行，未宣称完成。
