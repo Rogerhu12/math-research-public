@@ -1,0 +1,8 @@
+{
+  "source_commit": "91e5c39f203d4ed8036b5c48eada69c88be68e2a",
+  "retained_current_manifest": "results/runs/48409837361/extension-1-rebuild-H080-original-sync627-and-639-natural-inputs/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2673,
+  "tracked_directory_before_bytes": 199708812,
+  "registry_sha256": "9b73e03bab3fb80569ca70a4f1e7c55966cfcbd1908bafb64c1088f91858da33"
+}
