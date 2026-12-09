@@ -43,3 +43,29 @@ The original meridional mesh, real scalar and two parameter bounds, and the exis
 | 13 | 147996926951 | 16242214953 | 82f331a56816f8bf0370cc106c0a0e822dd17322b409ec53cec0bded96ed0fa3 |
 | 14 | 147996927297 | 16242790781 | 35cbb112938b29b76669f388da18d23145ca1d6d71b87e514c39a23eb11f143e |
 | 15 | 147996927092 | 16243150356 | 0a460fe713c6414d743a608a1307d56cf5d560a3ab50a131baffce7dca8f6c0d |
+
+
+## Subtracting the known field in the positive collars
+
+A second estimate certifies 69 of the 79 remaining elements in this layer. This gives 2,309 of the 2,319 elements, and 2,310 with the independent certificate on element 2032. The ten outstanding indices in this layer are 85, 86, 88, 396–399 and 4116–4118. On the complete first element the real bounds for \((H_{ss},H_{s\theta},H_{\theta\theta})\) are \((.000928617,.000258276,.000628011)\). On element 11 they are \((.000602456,.000261786,.000560915)\). On complete element 4118 they are still \((.003834015,.004257662,.002439479)\). The real-angle calculation covers every time and physical angle of each passing element.
+
+Fix the actual collar metric and write \(q=v_A-v_b\), including the complete polar lift. The field differential of the scalar Gauss numerator at the new field satisfies
+\[
+ F_A-D_vF_A[q]=F_{g_A}(v_b)-\det H(q)-K|\nabla q|^2 .
+\]
+Indeed, the two Hessian factors and the mixed entry depend affinely on \(q\). The quadratic part of \(-KW\) is \(K|\nabla q|^2\). Subtracting the differential at the final field reverses the entire quadratic part. Differentiating \(J=W^{-3/2}\) adds \(3F_ADW_A[q]/(2W_A)\) inside the resulting bracket for \(FJ\). Price \(F_{g_A}(v_b)\) by the genuine original \(1.885\,10^{-9}\) bound and the constant metric scaling in the collar. Keep the separate scaled metric and frozen-profile output terms.
+
+Apply the Dirichlet formula above to \(x=h-Pq\). Add the actual \(q\) trace, first derivative and second angular derivative allowances at both ends of each interval. Subtract the complete field differential first and return \(B_A(I-P)q\) as all three weak sources. Its only nonzero angular tail in these collars comes from the polar restoration on the first and last elements. With the stored width \(s=.015\) in \(X=3\theta\), two shifted Parseval bounds give a factor \(\sqrt2e^{-355s}\) for each tail in \(L^2_\theta\). Summing the positive and negative coefficient tails gives the factor \(2e^{-355s}/\sqrt{1-e^{-2s}}\) for the corresponding point bound. Return \(Pq\) at the evaluation point. The radial Hessian uses the original projected equation with the improved slope and mixed derivative. The three parameters, polar boundary terms and unrestricted radial complement remain included through the original response and trace measurements. [Centered source and actual polar prices](r508_physical_material_integral/material_terminal_positive_centered_pressure.py) · [Physical cut extension](2026-12-08-e68bc6c3-R606-explicit-polar-family.md).
+
+[Run 48217106680](https://github.com/Rogerhu12/math-research-public/actions/runs/48217106680) contains the eight complete outputs.
+
+| Part | Job | Artifact | ZIP SHA256 |
+|---:|---:|---:|---|
+| 0 | 148007632911 | 16243497954 | fad3445f4cb7594da6a102dfad49f43603be506a0eb778c20cd276ed56a7dcfa |
+| 1 | 148007632627 | 16243721607 | 1a35fd544474f335ef44a36157e815ae58b15134a16294ab7923de2e27edaffa |
+| 2 | 148007633079 | 16244091236 | 3601652e467a2871e7ec1541e466b6a1694193c0ff6854f8667c0e3dd174554b |
+| 3 | 148007632866 | 16244635161 | 1426064c562495ea06df160fced9629ee512f04372950c1cc5b4e80d35aec1c8 |
+| 4 | 148007632865 | 16243591740 | 37e61253b496b5532bd09aa5e9d2986577473e677aa09e41a5655f5d9b61d4a0 |
+| 5 | 148007632970 | 16243721732 | 35190174bf6dccb61b31009539d7ceeaf4bb4b9e6631a3cdd885de6df6737b36 |
+| 6 | 148007633001 | 16243558154 | 3d2aa3f9c03155e02fc16eb5d51946c7ab669071c8e8d8b97b139a289086177d |
+| 7 | 148007632930 | 16244290874 | 4df2bb894173a776b895ad3a1dd93870b3bf5374615aa4ffbfdafc25ecf297ed |
