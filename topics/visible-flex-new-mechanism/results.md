@@ -485,3 +485,5 @@
 - [圆弧在有限阶正曲率出腰的刚性](results/R940-a-smooth-finite-type-positive-curvature-exit-at-a-true-circular-seat-forces-the-entire-waist-to-be-round.md)。从帽侧平滑或有单侧比较高度时，整个嵌入腰必须为同一圆。
 
 - [Directed integrable world, complete marked harmonic response and remaining geometric cells](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md) — 48417438000: ratio $[1.17594076674985,1.17594354257903]$, common error $>0.08160962632$ under isotopic registration; complete separated pairs and 14 pending curvature slabs.
+
+- [Γ20北法向支撑的实际第五实体，48416711231](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。同一真方向半步通过独立log峰及有限四球、焦和径门。

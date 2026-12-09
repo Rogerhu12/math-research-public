@@ -27,8 +27,8 @@
 
 ## C exact jet extension
 
-Γ20第60球已证 reach≥1.01、D<10.099882590；修订边界后，真负K带两侧各1/64的全部有序法球已另证。宽带87母的4个实体步使独立log峰.1508764降至.1464502，有限焦.9999883/球.995757；新物全管待证。在原87母另以4个正材料步保持图像，独网.1419803降至.1338604，两因子全域有向导数>.9788129/.9927560。[实体与材料实值](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。真边8192段迫北极有向度为−1，每个北球冠的带号曲率积分恰为对应球面积；已登记保整边开领的真实C²北法支撑图。[全法向积分](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。正继续实际实体＋径规＋二维材料图，尚欠同一完整g及精化。
 
+Γ20第60球已证 reach≥1.01、D<10.099882590；改边界后的真负K带两侧各1/64已证全部有序法球。宽带87母独立四个正材步使log峰.1419803→.1338604，全域导数>.9788129/.9927560。[实际材图](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。另四个实体步后，真北法支撑取保存方向1/2又使独网log峰.14656942→.14656726、RMS下降；24,552站焦.9995133、球.99575673、D10.096265。全步在新增真足1.002143。新第五物仍缺全域管与同一g。[全边曲率与第五实体](results/R940-the-complete-zonal-gauss-measure-and-two-signed-area-fluxes-on-a-cap-are-fixed-by-its-actual-spatial-rim.md)。32个局域世界方向另从第四物续。
 
 ## D cap　Bour闭环的全局共同度量
 

@@ -57,3 +57,14 @@ $$
 (b_t)_{ij}=\frac{\langle S_t(\widehat X_t)_i,(\widehat X_t)_j\rangle-n\cdot X_{ij}}{n\cdot e}.
 $$
 The fixed-label time derivative is $\partial_t b_t=h(n)/(n\cdot e)$. These formulas apply on the active hemisphere and the position equals $X$ outside. At the join the support and its needed derivatives vanish. Continuity in time in the $C^2$ topology follows from the displayed second derivative formula, compactness and uniform transversality on the support. The topological Gauss-degree calculation supplies the strict support separation for this actual rim. A nonconstant support function alone does not establish the common metric or the tube for the deformed whole cap.
+
+
+## A nonzero northern support returns the fifth physical cap
+
+The 32 northern support axes and cuts, and the single solved direction, were stored by run 48412981147, job 148693303865, artifact 16339741669 (2,352 bytes, SHA-256 08e28002f34a58d6e420459bd653e04bbe967234a597166d3a0bf07aa2edfac5). The least supported vertical normal component is above 0.101823. The complete field uses the horizontal graph and its actual C² material lift described above. The annular chart scale in this instance is zero.
+
+The original work-grid rule stopped all four fractions before the independent check. Run 48413940073, job 148696753260, artifact 16340865543 (2,647 bytes, SHA-256 de3b3a2c946f2cc5b8da5b99d81ff39d335e5c792627bb7774f71b2ec58be100), recovered all four missing independent spectra from that very direction without recomputing it. Full scale reduced both the independent log peak and RMS, but the extra material at $(s,\theta)=(0.5650684931506849,6.072869480997843)$ had focal ratio 1.00214286177.
+
+Run 48416711231, job 148706688967 (artifact 16341733654, 970 bytes, SHA-256 7269e13a8aedd87d4cb65094fc273fe57c7767f305734eb579d97001be83fe75) recovered the partial fractions at that actual omitted site. In order $0,1/8,1/4,1/2,1$, the ratios were 0.99590430, 0.99667903, 0.99745521, 0.99901191, 1.00214286. At half scale the complete extra focal check reached 0.99951330; the four sampled ordinary/opposing ball ratios were 0.99446655, 0.99446655, 0.99575673, 0.99575673 on 24,552 world sites. The sampled centered diameter was 10.09626486. The independent 103 by 167 log peak was 0.14656726483 instead of the same parent's 0.14656942381, and RMS was 0.08380330051 instead of 0.08381205201.
+
+This fifth physical cap is defined by exactly one half of the archived `attempted_ray` on the fourth physical cap, with the same archive's axes and cuts. It improves the independent measure and passes the stated finite geometric checks. Its all-material tube and one-ppm common metric remain open. The distinct continuation that placed 32 localized world directions on its fourth parent has a different coefficient state.
