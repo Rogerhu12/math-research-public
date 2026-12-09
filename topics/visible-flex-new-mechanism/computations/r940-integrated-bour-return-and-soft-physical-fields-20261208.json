@@ -1,5 +1,5 @@
 {
- "entry": "dynamic_diameter.py",
+ "entry": "certify_shared_hot_label.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -664,13 +664,21 @@
   "dynamic_diameter.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_new_actual_initial_diameter_of_both_endpoint_released_tori_by_matching_their_positive_anchor_masses_and_certifying_real_chords.py",
    "a0938c921bd375f838a939137351c3b73d31cae8"
+  ],
+  "intrinsic_torus_length_gates.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_short_noncontractible_geodesic_trials_and_the_area_modulus_thickness_gate_for_the_current_full_three_component_torus_target.py",
+   "e72d188e8b95788bc746283e603df7586e42ea72"
+  ],
+  "certify_shared_hot_label.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
+   "e77d914ec14b1451d4326d1215a37dd2704454fa"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Compute the initial diameters on both genuinely changed physical tori using transported anchor masses",
+ "subject": "Certify both endpoint Gram matrices at the identical registered point for the old and changed material charts",
  "additional_previous": [
   [
    16179384245,
@@ -815,6 +823,10 @@
   [
    16243519115,
    "627ae94d802e3300e43240c05e844243f3072bc2bb649a200604a53bc5ddc545"
+  ],
+  [
+   16244702051,
+   "89393ccbda0540527cfd092b0976b95be954864d6b2a6264c44c2ab739ba3a00"
   ]
  ],
  "restore_members": [
@@ -920,6 +932,7 @@
   "two-free-physical-endpoints-independent-full-metric-and-contact-feet.npz",
   "wider-convex-secant-torus-with-individually-protected-true-material-witnesses.npz",
   "wider-physical-torus-with-a-protected-global-material-clock.npz",
-  "wide-two-ended-physical-and-registered-torus-after-held-contact-and-metric-exchange.npz"
+  "wide-two-ended-physical-and-registered-torus-after-held-contact-and-metric-exchange.npz",
+  "fixed-mark-first-jet-material-charts-on-the-fourteen-step-physical-torus.npz"
  ]
 }
