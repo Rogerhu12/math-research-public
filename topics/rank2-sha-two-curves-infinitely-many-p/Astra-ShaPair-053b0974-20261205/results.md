@@ -762,3 +762,8 @@
 ## R57.200：单一137度二旧星与两原同Hilbert源的Hessian
 
 [完整证明](results/R57-two-hundredth-supplement-one-degree-two-137-star-and-the-two-original-hilbert-hessians.md)；[新有限证书代码](scripts/r200-the-inert-in-real-quadratic-137-star-and-the-two-gaussian-frames.mjs)。原137只取一个norm137² Hilbert旧星，Gaussian两split137与F惰性138-neighbor测试保绝对raw因子。完整4H+=3S137T411、3Hanti=PF137PF137*与mixed/one-axis读取在所有good study型成立；固定13²和q61新表仅定号。F3实际新角色的符号由a3=0自扭补明。root/literature全文独审，新67,564,800项、整数四元数各表和独立cyclotomic norm核算通过。
+
+
+## R57.202：一个固定三标有理函数的两个Hecke乘法范数
+
+[完整证明](results/R57-two-hundred-second-supplement-two-multiplicative-hecke-norms-of-a-fixed-rational-function-on-three-marked-points.md)；[相关Borcherds来源范围](notes/fixed-rational-hecke-norm-and-borcherds-source-scope-20261209.md)。同199真实权，在固定有限旧分量×三点空间上用同R_j和同点(0,∞,1)，完整Hecke norm字面等于原Dλ(q)，不另取幂。先特征零处理三标再还原q处值；原global数的有限支撑限ℓ≡1mod12。R114第二ray给无Euler比的9JBc²=A0²J旧B²。仍未得到这些完整值的乘法阶增长；未冒套CM值定理。

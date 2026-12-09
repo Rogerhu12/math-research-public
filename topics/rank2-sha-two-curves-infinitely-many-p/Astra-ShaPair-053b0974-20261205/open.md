@@ -176,3 +176,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 200把两原曲线放在同一个完整Hilbert源、同q两个角和同Gaussian轴下，137确为单一residue-degree-two旧星。两有符号对角及原usual首digit连接都已付；要证明的仍是无穷研究p至少一个相应最低矩非零。
+
+
+202为199的global Dλ(q)给固定有理函数、固定空间、固定评价点的Hecke范数实现。一般乘法Hecke/Borcherds兼容或复等分布不供应其模q乘法阶不tight；须有该精确complete norm的新算术估计。
