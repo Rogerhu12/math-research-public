@@ -461,3 +461,5 @@
 - [带质量的整盘边界能量与159实体](results/R940-the-screened-boundary-energy-prices-radial-metrics-under-all-interior-registrations-of-a-disk.md)，任内部配准必要门及变分双边界。
 
 - [Γ20原87母四步正材料图的独立补价](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)，独立157×258材网谱峰.1338603743，两个全域有向导数下界。
+
+- [同一冻结紧腰的K16/K20实际Cartesian高分辨重建](results/R940-refining-the-frozen-compact-material-to-twenty-angular-modes-gives-a-developed-Cartesian-cap-and-its-measured-returns.md)，保全两圈返回，独立Gram与缩放残差各自计价。
