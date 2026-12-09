@@ -178,3 +178,33 @@ root独审更新workflow8162150f05b987b66899c6804fda95c1a680d39c，run4826869271
 root再次native pwd仍报环境unavailable，不计pull。已授权Actions继续真实Git/科学执行。为保持题≤200000000B，新workflow **bb27f428475838cee8cb8152fa5c73831fb8ad20**仅将另六组完全同Git blob/字节的旧过程收据保留完整canonical，其余路径换同题内相对mode120000链接；每个路径读回原字节/SHA256。run48270055258/job148185302333第一次actual pull **09:22:34.519125@f284a1b8f1699a9f75147c51b8ef4d5cf595e715**双规同。首push遭外部main并发拒绝，立即真正pull --rebase，**09:22:42.320910@5ac4d3461e807f3971ad27c7f6ba25a8ef7bcf26**再核双规同，09:22:46推成功，未force。这个head含已重放的本次普通提交。
 
 全部49个原收据路径的完整canonical/link清单与原SHA见[archive索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)及该Git diff。原重复字节省700749B，计入索引净增和log改为严格五非空行后估199252400B；旧log完整在输入f284a1b8。没有删除任何独特科学数组或改变JSONschema，未重新科学生产。随后GAPS59b8533d净增6089B，amp正式5f812646/正翼源ed464eb6净增18869B；后续每笔另计。root下一actual pull≤10:22 UTC。
+
+## 09:32–10:08：新完整弱源、北355物理场与双时间首项
+
+以下actual pull由对应agent亲读，两README仍为根b9484a599d60e395cafa7258690df32bca330fc2和题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12：
+|UTC|HEAD|run / job|读取者与实际用途|
+|---|---|---|---|
+|09:32:20.228290|782864cfbb4ecbde3efe4a3b72d8a5548ca99687|48227060959 / 前次pure尝试|matching，原弱源接续；job按该run尝试记录|
+|09:33:51.166713|7f3c0e6f0b8535420ac19645fba4562d58d8b4b8|48227060959 / 148191963676|matching，CAS后立即真实pull/rebase|
+|09:35:54.890382743|e08d5a640a294c2560847b11c649b749de0c3634|48272361670 / 148193194051|matching，新的联合强源|
+|09:39:22.415093149|332110f0aa3d134496eb177afc71c4b9ad5ddb5d|48272946166 / 148195220610|amp，真实两turn迹权|
+|09:48:21.219376|f409c01deece12310cfa4be3a2cc600fb97ae0f7|48227060959 / 148200661873|root，源码CAS后立即真实pull/rebase|
+|09:52:31.186758|a62a4edda6eb8659739b305b0d9dfaa13f6d85f9|48227060959 / 148203166186|amp/matching，原样规则|
+|09:56:54.623720684|38ae36cfe0eadad2c80024847ad7466071374b17|48275983081 / 148205748068|matching，联合第一弱变分|
+|09:58:46.234650|d1c0107ffaa3fc5fb0894c52b8ebfe34912a0d9b|48276298576 / 148206857661|root，两个新有理核独审|
+
+root亲读09:48及09:58完整日志。09:48:23.202521实际容量tree37241e1482b6439298639e6ead0e5831db37511b、18441blobs、199338237B；amp09:52:33.019368实际容量tree73065a7d226e5e769076df2fb5bb7033ed0883b1、18443blobs、199352356B。root最新09:58:48.606225实际容量tree**ddf7bb9c1216e3b8e19f4329e9b33f754ec3be42**、18447blobs、**199395695B**、余604305B；随后正文/源与本元数据按净字节续计。下一root实际pull须≤10:58 UTC。
+
+新的北355场run48275196914有10次actual pull，amp逐次亲读双规原blob：共同709母矩09:52:17.497805962@6774fc0d…；8场块09:52:39.774124759–09:52:45.021836945@a62a4edda6eb8659739b305b0d9dfaa13f6d85f9；join148203612076于09:53:22.306296718@9d0db2ff…；完整HEAD/UTC/job在各job日志与产物收据，短HEAD此处不作完整身份。母矩art16269690664、join16269620905。新208×P4/23块保355个物理Dirichlet迹及全部有号系数，尚未把名义响应宣布为true DtN；正在给同一355×355共同误差Gram和两高×355 mixed定价。
+
+原three/full-five两个唯一ZIP在48272361670/art16267829775逐字续存，ZIP **58801a974e75f3380d5c1c41e31bcddfdf2a19f35649451180deda53ddd26fe8**，908733482B，12/16 09:36:08UTC到期。内original-three.zip/full-five.zip分别核原SHA，未重求参考场。新第一弱式输出art16269687062 ZIP **5485ce6dd557f9887b61b3d2dfd7f175897aa6c70897c32ace9cee6a8f696cc8**；同次真实参考缓存art16269661957 ZIP **fef69353a759196e5243e7b047072c7e7a6338cf818dd5b46b9b6b269a8eea22**，reference.bin SHA **39cda35820d3ce2a2090ed735c1c0c1f7f8f45906bc58e9a17623fc9b0b23247**。新弱中心小而slopes身份半径仍主导，后续只针对其真实对偶残差重价。
+
+root新独审workflow6848b7e7a50b9b967a0f07d20778ecc16191caf7逐一核源blob：
+- 北根完整双时间source ed924e054b9b49775301ffc8fe5fcc58b4d83f9d：31个Q10^70有向门全部过，完整regular首项J2^22/24/26负余分别>.4667/1.4874/1.8505。Gamma/Mellin、双角/双ρ及第一Fourier矩已在36ec5cfa逐式证明，未把根冻结参考当完整传播。
+- R632原连续方程两有号列source429d0c96ca7b0eec73ef18ab906c8e2a76d4446c：全raw余<7.161e−11、非mean<7.376e−12、原type归一<4.12e−8及moving test<.0151全过；约1e−6的两signed列仍明留。
+
+此前新真根迹权8239bddb只证明旧压力球给出的上界仍不足，绝非实际误差下界。新全北355输入因该具体不足启动，不重已登记波/主母库。所有实际源、独立几何和两端边框继续使用同一材料场。
+
+root写本轮H首笔遇外部main CAS，立即停止后续四笔，重跑pure48227060959/job148212929354；亲读actual pull **10:08:50.836671@99458965d0614cb8841c1ff6db9fac5b1f8f14de**及根/题原两blob。10:08:52.607349容量仍同tree ddf7bb9c1216e3b8e19f4329e9b33f754ec3be42、18447blobs、199395695B。题文件未被并发改写，按原blob重推；下一actual pull≤11:08 UTC。
+
+第二次H重推仍遇其他课题的main并发CAS，停止后续笔并立即再actual pull。root亲读pure48227060959/job148213621268：**10:10:01.636005@c03696bf15040d6dac58ef59d441a66f984f5081**、两README原blob。10:10:03.446676实题tree/字节仍同上。下一actual pull≤11:10 UTC。
