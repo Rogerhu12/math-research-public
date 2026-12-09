@@ -129,3 +129,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 - [R1510: single temporal harmonic second-form rigidity](results/R1510-single-temporal-harmonic-second-form-rigidity.md) — complete proof under one ordinary positive-support frame; all original support sources/returns retained; unrestricted fixed-g movies remain open.
 
 - [R1511: genuine image change from counterrotating compact disks](results/R1511-counterrotating-compact-disks-genuine-image-change.md) — one exact frozen-g small branch with whole-body image noncongruence and thick geometry; no side decoration; finite twenty-percent amplitude still open. Original and cold-reconstructed producer identities are explicitly separated.
+
+## R1512 — exact spindle cap and two global closure exclusions
+
+[Complete proof](results/R1512-explicit-spherical-metric-cap-and-global-normal-tube-obstructions.md) and scripts/r1512 retain all original literal sources/returns. The full regular spherical-metric disk has a genuine nonextrinsic angular response. Its H=.615 mirrored placement forces reach<.281 independently of any shoulder metric;raising only to H=.815,dx=.04 makes the prescribed inside/outside .382-normal balls intersect. Neither old placement can satisfy the whole closed-surface reach target. All unresolved component/coarse returns remain. Different placements and later metric-shortcut obstructions are separate inputs. Full task still open.

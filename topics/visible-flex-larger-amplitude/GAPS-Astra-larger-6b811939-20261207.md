@@ -23,3 +23,5 @@ R1475的新精确端点已同$g$、同总平均曲率且有自己的厚度、幅
 R1510 excludes a single temporal harmonic of II under one ordinary positive-support frame. Both old spindle-to-flat placements H=.615 and H=.815/dx=.04 are globally excluded by actual normal-tube necessities. New cap/side positions must be re-certified. The exact finite-width ruled band still lacks both actual complete common-g caps; no present construction completes the README.
 
 R1511 proves full Euclidean image noncongruence on the actual opposite-phase compact two-disk small branch, with no decoration. Its asymptotic material slope does not certify a finite twenty-percent input. The exact original producer of the separate twelve finite meridian runs remains unrecovered; their original printed returns and an explicitly identified cold reconstruction are preserved separately.
+
+R1512 closes two former spatial-extension gaps negatively: the H=.615 mirrored donor cannot meet reach>.2808341, and H=.815,dx=.04 cannot coexist with the prescribed flat collar at reach .382. Arbitrary shoulder g cannot repair these exact inputs. Other placements remain distinct;the full fixed-g closed movie is still missing.
