@@ -18,7 +18,7 @@
 
 212同原全norm U在p≡2mod3两型的全深关系与原D=0等价，保tame指数、Euler项和4loggp；11mod12的原d满足二阶Gauss当且仅当原signed D=0。213付输入闭腿、ring-class周期、全good p固定Frobenius卷积，带固定c=2d0+10损失；n=1 eventual条件等价D=0。固定表示不自动给有限boundary或代数η。
 
-214（33f02d09）原cross-probe forward固定列/reverse独立对角给和差任意大秩；Raynaud原Th3.4.3/Cor3.4.4、combined trace整性及fresh ramification已付，不给diagonal JqE(q)。215完整稿已全文读，待219后按依赖发表；全Fricke旧level作用不被擅自删去。
+214（33f02d09）原cross-probe forward固定列/reverse独立对角给和差任意大秩；Raynaud原Th3.4.3/Cor3.4.4、combined trace整性及fresh ramification已付，不给diagonal JqE(q)。215完整稿已全文读并按219依赖发表；全Fricke旧level作用不被擅自删去。
 
 217（4b8ce415）同proper Z、原V和fλ给Uλ(n)=(N_nfλ)(V)，恰每ideal一次。全部place的primitive交数与degree-prime graph两ruling已付。213卷积保无穷新水平极点，study位valuation本来无条件0；坏原只增同V处principal-unit精度。
 
@@ -30,7 +30,7 @@
 G(−1/p)=0，G′(−1/p)=−4ε_loc p log(g_p)/i·(Θ⁻λθ)′(0)。
 这是真原首导而非改变变量的period。坏usual原主部迫double zero；仍须证明无穷p有simple zero。G(1)非零或源Kummer无限秩都不替代该斜率。root完整actual21183B稿已读，直接primary范围见[来源](notes/the-marked-modulus-and-the-primary-period-realization-hypotheses-20261209.md)。
 
-220完整带标签原P壳稿待root全文读取，尚不登记为已证；物理P处NV若成立仍须付R208真实source匹配。新self-contact jet回到212同S2，不作为独立非零输入。
+220完整15469B原P壳稿、away-Hecke附录及root核验均已全文读，待下一提交登记；完整带标签系数与208平衡源在保Hecke响应下有具体不匹配。新self-contact jet回到212同S2，不作为独立非零输入。
 
 ## 最新读源范围
 
@@ -49,10 +49,16 @@ source72母H1538–39及pre1538完整archive已读：原648分母增长/原Hurwi
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source72 run48315456502/job148343516227 actual partial clone/literal pull成功且clean，root13:49:25完整log读，三规则不变。104条题目录/103会话，外101旧会不变、新c741 H/R1读；私22条仅484/d05 H变；9issues仅84两新评与85六own评变，完整增量已读。[完整来源/回执](notes/source-sync72-and-the-original-radial-green-derivative-20261209.md)。下次actual截止14:44:48/14:47:47 UTC，source73于14:25前请求；每pull后立即核根/题面差异，API读不计pull。
+source72 run48315456502/job148343516227 actual partial clone/literal pull成功且clean，root13:49:25完整log读，三规则不变。104条题目录/103会话，外101旧会不变、新c741 H/R1读；私22条仅484/d05 H变；9issues仅84两新评与85六own评变，完整增量已读。[完整来源/回执](notes/source-sync72-and-the-original-radial-green-derivative-20261209.md)。下次actual截止14:44:48/14:47:47 UTC，source73原拟14:25前请求，因secondary 403全队暂停写入，现于2026-12-09 14:33:05 UTC恢复后请求；每pull后立即核根/题面差异，API读不计pull。
 
-native13:55:58只读pwd在进程前仍不可用。根17小UTF8 fallback；fresh-parent/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。PAT仅CLI瞬时，native未启动未用。此前403均已按原请求退避成功，无换身份/端点。
+native13:55:58只读pwd在进程前仍不可用。根17小UTF8 fallback；fresh-parent/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。PAT仅CLI瞬时，native未启动未用。219 issue原请求13:59:43与14:10:16遇secondary403，全队暂停GitHub/native网络写读；14:32:04同一请求退避成功，comment7554378553。期间继续证明并保存完整稿，无换身份/端点。
 
-- api_fallback_checked_commit: 8a4cc30f7340b0d0e32b3832283c240b0b9d8148
-- api_fallback_checked_utc: 2026-12-09 13:58:27 UTC
+- api_fallback_checked_commit: 68d44f97970605de9ef687eab61cccf58b398e4b
+- api_fallback_checked_utc: 2026-12-09 14:33:13 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+## R215：完整同probe Fricke家族和真实旧层迹
+
+[完整证明](results/R57-two-hundred-fifteenth-supplement-the-full-probe-fricke-family-and-the-original-fixed-level-trace.md)及[有限checker](scripts/r215-two-anisotropic-row-transforms.mjs)。两真anisotropic rows的全部l幂、两horizontal轴、overlap及old action给UC=2d_l f，UI+κR=d_l f，TrR=κd_l f，TrI=Z_l。有限nonsplit tangent是1与St的不裂extension，不删l-new部分。完整Z[C_(p^e)] Fricke保Gauss norm-line与X逆，augmentation为0才消norm-line，无除非unit投影；W²仅在这两原theta上用L(lγ)=Lγ付旧作用，不泛称whole old level central。
+
+与219同函数的真读数为J_l H_l(T_nDλ)=2a_n d_l−a_l J_lUλ(n)，centered响应=−a_l J_lUλ(n)。216给同一个probe处任意多独立centered响应；仍不决定untranslated d_l。root完整27508B proof/1870B script与实际31246B包读，一次l41/p5的1681 dualrows、1640 nonsplitpoints、rank42已核。even H_l^ev与219几何H_n明确分开。新self-contact jet消真Teich项后仍是同S2，不另当NV。

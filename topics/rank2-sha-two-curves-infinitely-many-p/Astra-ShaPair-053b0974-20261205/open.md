@@ -54,3 +54,8 @@ R218证明真实Δλ,k(M;P)在Q非零，可同时两行、固定两cofactors、�
 R219的同一H_n把原U写成固定Dλ处的值，完整Weil互反/cocycle保所有移动标点。固定generalized Jacobian存在不意味着Hecke保持modulus或K点有限生成。
 
 在每个充分大p≡11mod12，真实完整cross-ratio级数Gλ,p有v_p b_k≥2k−2，并满足G(−1/p)=0；其在−1/p的一阶导数恰为−4ε_loc p log(g_p)/i乘原signed首导。现需证明无穷不同p至少一原行在该点为simple zero。G(1)是另一真实收敛norm-one群乘积的log，却不决定该斜率。215的同probe运输除子响应和220待核的带标签壳必须继续保这个原目标，而不能以移动cycle的新非零替换原Dλ。
+
+
+## 同probe的完整Fricke与原diagonal
+
+R215已给完整group-ring及所有l幂的Iwahori trace，TrR=κd_l f而TrI=Z_l；fullGauss修正、两轴与old action均保留。其新层/可能residual unipotent部分没有被消去。219原H_l的centered Hecke运输除子可有任意独立读数，却仍容untranslated d_l=0。新same-prime contact首jet经两Teich余项相消后等于212同S2，不能用为独立lower bound。继续精确同源trace或真正study Green简单零，须在同一个原读数上取得NV。

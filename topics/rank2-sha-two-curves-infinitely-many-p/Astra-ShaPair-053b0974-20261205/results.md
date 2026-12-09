@@ -27,3 +27,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.219：同一互反Hecke函数与原signed导数的径向Green读数
 
 [完整证明](results/R57-two-hundred-nineteenth-supplement-one-reciprocal-hecke-function-and-the-original-principal-unit-green-derivative.md)；[三份primary来源的精确假设](notes/the-marked-modulus-and-the-primary-period-realization-hypotheses-20261209.md)。在217同一proper源上构造H_n，div H_n=T_nB−a_nB、H_n(Dλ)=Uλ(n)，给完整乘法cocycle及Weil互反。固定marked torus逐个读同源cycle，但Hecke运输modulus必须保真。p≡11mod12时，同研究位H_(p²)的全primitive cross-ratio级数G在|T|_p<p²收敛，有固定−1/p零，且该处导数精确等于−4ε_loc p log(g_p)/i乘原signed首导。坏whole usual原主部迫double zero；缺的是无穷p的simple zero供给。root完整actual21183B稿与指定primary章节已读，没有把G(1)或其它probe的非零冒充该斜率。
+
+
+## R57.215：完整probe Fricke家族、两horizontal轴与原fixed-level trace
+
+[完整证明](results/R57-two-hundred-fifteenth-supplement-the-full-probe-fricke-family-and-the-original-fixed-level-trace.md)；[有限变换检查](scripts/r215-two-anisotropic-row-transforms.mjs)。全部l幂的两anisotropic rows给真Iwahori迹TrR=κd_l f、TrI=Z_l，保两horizontal轴和overlap。full cyclic group-ring Fricke保Gauss相位、norm-line和旧level作用；不裂tangent不自动消new部分。用219同原H_l的centered Hecke-divisor响应精确为−a_l J_lUλ(n)，216新Kummer支撑使这些响应可任意指定。原untranslated diagonal d_l仍未得到非零。root完整27508B proof及1870B checker已读，有限l41/p5检查一次通过；新self-contact首jet回同S2，未另算新非零输入。
