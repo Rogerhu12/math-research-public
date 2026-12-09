@@ -9,13 +9,13 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新真实双bootstrap/README检查与退旧step均success，旧48137397255已cancelled，23:42逐step核。每20min真双partial pull，320min约12-09 04:58 UTC结束，**12-09 04:25 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App故障与#57–59恢复详见log；#60首403为21:23:46，全员停App，根21:35:58独探恢复、根README不变；native真双pull全程继续。#61首403为22:19:28、末在途22:20:00，全组停App，根22:32:20独探恢复且根blob同；真实双pull22:23:41/42照常。#62首403为23:18:21，四代理停App，根23:34:20唯一探恢复、根blob同；真双pull23:23:38继续。#63首/末403为12-09 00:17:55，根00:29:59独探恢复、根blob同；真双pull00:17:51/52继续。再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，已核题树194016761B。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真17物、56比较层与共享喷芯
+## A root：真23物、56比较层与共享喷芯
 
 [原输入与真肩](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)：Γ06a3eaff、构造g55053572/Q64+16，core/end=.02/.45。旧19+2整管/双宏不迁新物；H³领严退役、e2c8debb不启。理想GC肩全几何48170127923已付，非Hermite误差。
 

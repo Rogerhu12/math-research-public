@@ -10,7 +10,7 @@
 
 ## A root：三次混合领退役，真全圈负曲率肩接续
 
-母19+2整管/同相双宏已付。实际8世界d51c1aa0、16完整材料d16a0674的有限Gram.1486036903及Q全域σmin>.0014仍真；[实际H³领圈严格不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)禁止再把旧e2c8debb续算作为负四次g的精确路线，未宣称量化1ppm谱障碍。现在以全非恒Γ的真正宽GC负肩保Cauchy芯，接自己的实际八步外世界与十六图；完整W+b椭圆门仍可用，全部新物需重价管。与global不同母物不混参。解除额外中心冻结后的原48174585887已实际走到17物258abab5，独立666113点焦1.347093/完整g误.255685，仍不达标；[全方向覆盖与原试探热点续接](notes/2026-12-08-the-seventeenth-genuine-cauchy-world-releases-the-formerly-blocked-physical-feet.md)已登记，比较Q/g原48180328626只改这同一17物的比较对象。
+母19+2整管/同相双宏已付。实际8世界d51c1aa0、16完整材料d16a0674的有限Gram.1486036903及Q全域σmin>.0014仍真；[实际H³领圈严格不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)禁止再把旧e2c8debb续算作为负四次g的精确路线，未宣称量化1ppm谱障碍。现在以全非恒Γ的真正宽GC负肩保Cauchy芯，接自己的实际八步外世界与十六图；完整W+b椭圆门仍可用，全部新物需重价管。与global不同母物不混参。解除额外中心冻结后的原48174585887已实际走到17物258abab5，独立666113点焦1.347093/完整g误.255685，仍不达标；[全方向覆盖与原试探热点续接](notes/2026-12-08-the-seventeenth-genuine-cauchy-world-releases-the-formerly-blocked-physical-feet.md)已登记，比较Q/g原48180328626只改这同一17物的比较对象。其后48183354547将完整比较层续至56层、独立误.164431；48184037820恢复原35拒试的5265漏足后6真物步，实际23物b794ebef的903170独立焦降至1.086772，尚超限。原48192062250现对这同一23物及完整56层束联合改XYZ/Q/g，完整历史银行保留；不得把17物上的比较误直接迁给23物。共享喷C²芯713ad11e已在4096全矩形有向证Gram<3.158060e−7与局部几何，但不替代外帽/全时/机器门。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
