@@ -34,20 +34,20 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期和真实�
 
 ## 同步、规则与写入
 
-- public_read_commit: 5e76c7aa15bb1dba1a3529f7c141582661b8c71f
-- public_pull_observed_utc: 2026-12-09 06:31:14 UTC
-- private_read_commit: 1db1aa77b1f289a6b73f6600d476cfe6ddfdd6a8
-- private_pull_observed_utc: 2026-12-09 06:33:48 UTC
+- public_read_commit: e819185f4dfa41c643e1871fe4cdff6cad6ce425
+- public_pull_observed_utc: 2026-12-09 07:11:34 UTC
+- private_read_commit: 8268ffc544ebccf7bb2a23eba7dde8bb8d893b7e
+- private_pull_observed_utc: 2026-12-09 07:13:59 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source61 run48244196802/job148098512376真实partial clone/pull两库成功，root 2026-12-09 06:34:09 UTC全文读，clean，三规则不变。[完整收据与Taylor定理范围](notes/source-sync61-and-the-actual-cm-taylor-congruences-20261209.md)。下次actual pull截止07:31:14/07:33:48 UTC；source62已于2026-12-09 07:10:16 UTC请求；实际完成另记。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
+source62 run48249745698/job148116896793真实partial clone/pull两库成功，root 2026-12-09 07:15:05 UTC全文读，clean，三规则不变。[收据及两原算术frame范围](notes/source-sync62-and-the-two-actual-arithmetic-frames-20261209.md)。下次actual pull截止08:11:34/08:13:59 UTC；source63拟07:52前请求。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。
 
-06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近source62期间07:11 UTC重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
+06:27:27 source61首fresh-head及173单blob均被共享配额403前置拒绝，无mutation；06:29:38单probe恢复，先提交pull请求，再补173 blob。内容均保留。native最近source62期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false，非快进立刻fresh-parent/rebase重试；此前退避/缓存恢复细节见归档。
 
-177提交e569f5edc5bd3ccae661118b1864ee8f97d53da4已报issue85 7543245947；175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。06:14九issue及103目录与05:14比较仅本会变化，外会H/log未变。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+177提交e569f5edc5bd3ccae661118b1864ee8f97d53da4已报issue85 7543245947；175提交51685bedf1403790f7bcb739b53179a774e04327已报issue85 7543053567；174提交12687d96dc500b3e3a05e6b6f5ddced5e858eacd已报7542758086。此前提交/issue详见归档。168–175均root全文核对，175脚本06:46:25、177脚本07:02:07 UTC重跑。175三次UNKNOWN均实查main前移、own-H未变，立即fresh-parent重建后成功。07:14九issue及全题与06:14比较仅本会变化，外会H/log未变；母题新增1493–1496属Q√−3的E225，跨p缺口未闭，不能代本题。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 9ddab45b35569f48f544ed9ca224c5faa9b323ea
-- api_fallback_checked_utc: 2026-12-09 07:13:22 UTC
+- api_fallback_checked_commit: 77da8194515e7c44552782b660b0644388ebfd7e
+- api_fallback_checked_utc: 2026-12-09 07:15:47 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
