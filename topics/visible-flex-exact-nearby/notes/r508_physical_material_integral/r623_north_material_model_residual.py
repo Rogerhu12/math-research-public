@@ -83,11 +83,11 @@ def left_multiply(a,B):
     return (a @ B.reshape(5,-1)).reshape((len(a),)+B.shape[1:])
 
 
-def g_values(model,l,r,x,w,integ,grids,cell,previous):
+def g_values(model,l,r,x,w,integ,grids,cell,previous,north=True):
     dx=r-l;a,b=cell
     # The quadrature nodes increase in cut-to-turn x=-tau. The original
     # low polynomial and its derivative are evaluated in increasing tau.
-    u=1-x
+    u=1-x if north else x
     d=((l-a)+(l-b)+2*dx*u)/(b-a)
     P=leg.legvander(d,4)
     value=P@VALUES.T;slope=(P@SLOPES.T)/(b-a)
@@ -95,7 +95,7 @@ def g_values(model,l,r,x,w,integ,grids,cell,previous):
     h,ha,haa=grids
     H=left_multiply(value,h);Ht=left_multiply(slope,h)
     A=left_multiply(value,ha);HtA=left_multiply(slope,ha);AA=left_multiply(value,haa)
-    radial=D*Ht+S*A
+    radial=(D*Ht+S*A)*(1 if north else -1)
     q=-V*H+Sa*Ht+S*HtA+Ga*A+G*AA
     span=q.shape[1:]
     q=q.reshape(len(x),-1)
@@ -132,56 +132,71 @@ def spectral_upper(G,scale,absolute=False):
     return math.sqrt(max(0,top)+floor)*UP+TINY
 
 
-def measure(base,number,lib,out):
-    fields=base/"fields"; receipt=json.loads(only(base/"basis","north-material-turn-trials.json").read_text())
-    p=only(fields,f"north-material-turn-trials-{number:02d}.npz",receipt["bands"][number]["sha256"])
+def measure(base,number,lib,out,side="north"):
+    # x increases from the outer cut toward the turning latitude.
+    # The archived tau and angular bases remain physical in both wings.
+    north=side=="north"
+    if not north and side!="south":raise ValueError("unknown physical side")
+    if north:
+        wing_mesh=mesh
+    else:
+        from r623_south_material_turn_basis import mesh as wing_mesh
+    zeta=ZETA if north else 1.276
+    reserve=RESERVE if north else .00275
+    face=FACE[side]
+    cut_index=(-1,1) if north else (0,0)
+    face_index=(0,0) if north else (-1,1)
+    inward=-1 if north else 1
+    fields=base/"fields"; receipt=json.loads(only(base/"basis",f"{side}-material-turn-trials.json").read_text())
+    p=only(fields,f"{side}-material-turn-trials-{number:02d}.npz",receipt["bands"][number]["sha256"])
     with np.load(p,allow_pickle=False) as f:
         nodes,ms,J,y=f["nodes"],f["modes"],f["launches"],f["coefficients"]
-    if not np.array_equal(nodes,mesh()) or not np.array_equal(y[0,0],np.eye(len(ms))[:,J-ms[0]]):
+    if not np.array_equal(nodes,wing_mesh()) or not np.array_equal(y[face_index],np.eye(len(ms))[:,J-ms[0]]):
         raise ValueError("different turning basis")
     bank=CollarBank(base/"model",nodes[0],nodes[-1])
     if sorted(bank.files.values())!=sorted(BANK_SHA):raise ValueError("incorrect signed model")
-    transfer=real_geometry(base/"geometry","north")
+    transfer=real_geometry(base/"geometry",side)
     x,w,integ=quadrature()
-    K=material_kernels(base)
+    K=material_kernels(base,int(north))
     with np.load(only(base/"weights","installed-weights.npz",WEIGHTS),allow_pickle=False) as f:
         old_nodes=f["nodes"].astype(np.longdouble)
-    ti=np.searchsorted(old_nodes,TURN[1][0],side="right")-1
-    zd,zh=complement_trace(old_nodes,ti,*np.asarray(TURN[1],dtype=np.longdouble))
+    ti=np.searchsorted(old_nodes,TURN[int(north)][0],side="right")-1
+    zd,zh=complement_trace(old_nodes,ti,*np.asarray(TURN[int(north)],dtype=np.longdouble))
     K=np.vstack((K,np.asarray(zd,dtype=float)*UP,np.asarray(zh,dtype=float)*UP))
     highest=int(ms[-1])+708;n=1<<(2*(highest+1)-1).bit_length()
     model=Model(bank,ctypes.CDLL(str(lib.resolve())),n)
     fft=model.fft;nc=len(J)
-    grams=np.zeros((4,nc,nc));corrected=np.zeros((6,nc,nc));pad=PADS["north"]
+    grams=np.zeros((4,nc,nc));corrected=np.zeros((6,nc,nc));pad=PADS[side]
     adjustment=np.zeros((highest+1,nc));adjust_grid=np.zeros((n,nc));scratch=TemporaryDirectory()
     # The initial auxiliary pressure is exactly the complete model cap on
     # the dyadic outside trace. Synthesis of that polynomial is enclosed.
-    c=np.zeros((nc,int(ms[-1])+1)); c[:,ms]=(3*CAP["north"]*ms[:,None]*y[-1,1]).T
+    c=np.zeros((nc,int(ms[-1])+1)); c[:,ms]=(3*CAP[side]*ms[:,None]*y[cut_index]).T
     prev=cosgrid(fft,c).T
     prev_error=1.e-10*1.415*np.sum(abs(c),axis=1)+TINY
     radmag=np.max(abs(prev),axis=0)*UP+prev_error
-    gates=np.array([FACE["north"]+GATE,FACE["north"]+.005997,FACE["north"]+.06249,7.11])
+    gates=np.r_[face-inward*np.array([GATE,.005997,.06249]),7.11 if north else 4.29]
     near_length=0.;worst=np.zeros(4);steps=skipped=0
-    for e in range(len(nodes)-2,-1,-1):
+    for e in (range(len(nodes)-2,-1,-1) if north else range(len(nodes)-1)):
         a,b=nodes[e:e+2]
         H,A,AA,T,TA,_=triangle(y[e],ms,b-a)
         low=float(max(np.max(A),np.max(T),np.max(AA),np.max(TA),np.max(H)))<1.e-13
         grids=None if low else basis_grids(fft,y[e],ms)
         records=[]
-        overlaps=list(reversed(list(loop_rows(bank,a,b,gates))))
+        overlaps=list(loop_rows(bank,a,b,gates))
+        if north:overlaps.reverse()
         to_disk=len(overlaps)*len(x)*n*nc*8>150000000
         for l,r,row in overlaps:
             dx=r-l;model.set_row(row);D,S,G,V,Sa,Ga=model.mag
             mp=(D*T+S*A)*UP+TINY
             mq=(V*H+Sa*T+S*TA+Ga*A+G*AA)*UP+TINY
-            dmax=(r-FACE["north"]+pad)*UP
+            dmax=(max(abs(l-face),abs(r-face))+pad)*UP
             near=dmax<.06249
-            _,dmin,cmax,ell,_,_=bound_coeff(model.raw,model.hdr,l,r,near,"north",transfer)
-            small=l<FACE["north"]+GATE
+            _,dmin,cmax,ell,_,_=bound_coeff(model.raw,model.hdr,l,r,near,side,transfer)
+            small=l<face+GATE if north else r>face-GATE
             if not small and ell<=0:
-                _,dmin,cmax,ell,_,_=geometry(fft,model.raw,model.hdr,l,r,"north",transfer,near)
+                _,dmin,cmax,ell,_,_=geometry(fft,model.raw,model.hdr,l,r,side,transfer,near)
             if not small and ell<=0:raise ArithmeticError("unresolved true angular lower bound")
-            mult=1/dmin+ZETA**2/(RESERVE*dmin)
+            mult=1/dmin+zeta**2/(reserve*dmin)
             hard=0.
             if small:
                 if dmax>1.0001e-5:raise ValueError("wrong weak root region")
@@ -196,7 +211,7 @@ def measure(base,number,lib,out):
                 err=(mp+radmag+prev_error+inc)*UP+TINY
                 g=None;gg=np.zeros((nc,nc));skipped+=1
             else:
-                g,newprev=g_values(model,l,r,x,w,integ,grids,(a,b),prev)
+                g,newprev=g_values(model,l,r,x,w,integ,grids,(a,b),prev,north)
                 gg=gram(g,w)
                 inc=dx*3.e-10*mq+5.e-14*(radmag+dx*mq)+TINY
                 err=(5.e-10*(mp+3*dx*mq)+prev_error+inc+1.e-13*radmag)*UP+TINY
@@ -210,7 +225,7 @@ def measure(base,number,lib,out):
             saved=g
             if to_disk and g is not None:
                 saved=Path(scratch.name)/f"{len(records)}.npy";np.save(saved,g,allow_pickle=False)
-            u=((b-r)+dx*x)/(b-a)
+            u=((b-r if north else l-a)+dx*x)/(b-a)
             records.append((saved,u,dx,mult,hard,err,small,ell,dmax))
             steps+=1
         # A second admissible pressure resets only off-block harmonics >=8.
@@ -219,10 +234,11 @@ def measure(base,number,lib,out):
         if low:
             endpoint=np.zeros_like(prev)
         else:
-            D,S,*_=model.grid_at(a,a,np.array([0.]))
+            edge=a if north else b
+            D,S,*_=model.grid_at(edge,edge,np.array([0.]))
             h,ha,haa=grids
-            left=leg.legvander(np.array([-1.]),4)
-            endpoint=(D[0,:,None]*left_multiply(left@SLOPES/(b-a),h)[0]+
+            left=leg.legvander(np.array([-1. if north else 1.]),4)
+            endpoint=-inward*(D[0,:,None]*left_multiply(left@SLOPES/(b-a),h)[0]+
                       S[0,:,None]*left_multiply(left@VALUES.T,ha)[0])
         chosen=analyse(fft,(endpoint-prev).T,highest+1,False).T.copy()
         chosen[:8]=0.;chosen[ms]=0.
@@ -259,7 +275,7 @@ def measure(base,number,lib,out):
         endp=spectral_upper(finalG,scale)+np.linalg.norm(prev_error*scale)*UP+TINY
         pd=endp+.451*a1
         pdt=3*highest*endp+3e5*a1+.451*a2
-        deriv=3e5*a1+3*a2+10*pdt+2e4*pd+66*a0+ZETA*pd
+        deriv=3e5*a1+3*a2+10*pdt+2e4*pd+66*a0+zeta*pd
         root=math.sqrt(pad/.05)*pd+1.2*pad*math.sqrt(pad/.05)*deriv
         padded.append(root*UP+TINY)
         parts=[spectral_upper(g,scale,absolute=(k>=2)) for k,g in enumerate(grams)]
@@ -268,14 +284,14 @@ def measure(base,number,lib,out):
         pc=spectral_upper((endcor.T@endcor)/n,scale)+np.linalg.norm((prev_error+da)*scale)*UP
         pdc=pc+.451*a1
         pdtc=3*highest*pc+3e5*a1+.451*a2
-        rc=math.sqrt(pad/.05)*pdc+1.2*pad*math.sqrt(pad/.05)*(3e5*a1+3*a2+10*pdtc+2e4*pdc+66*a0+ZETA*pdc)
+        rc=math.sqrt(pad/.05)*pdc+1.2*pad*math.sqrt(pad/.05)*(3e5*a1+3*a2+10*pdtc+2e4*pdc+66*a0+zeta*pdc)
         alts=[spectral_upper(g,scale,absolute=(k in (2,3))) for k,g in enumerate(corrected)]+[rc*UP+TINY]
         originals=parts+[padded[-1]]
         q0=sum(originals)*UP+TINY;q1=sum(alts)*UP+TINY
         choices.append(int(q1<q0));both.append([q0,q1])
         prices.append((alts if q1<q0 else originals)+[min(q0,q1)])
     out.mkdir(parents=True,exist_ok=True)
-    dest=out/f"north-model-residual-gram-{number:02d}.npz"
+    dest=out/f"{side}-model-residual-gram-{number:02d}.npz"
     np.savez_compressed(dest,launches=J, signedCenterGrams=grams[:2], errorGramsOnAbsoluteCoefficients=grams[2:], kernels=K[:,J], prices=[v[-1] for v in prices], both=both,
                         actualPad=padded, endPressureSquare=finalG, endPressureError=prev_error,
                         adjustedCenterGrams=corrected[[0,1,4,5]], adjustedErrorGramsOnAbsoluteCoefficients=corrected[2:4])
@@ -283,7 +299,7 @@ def measure(base,number,lib,out):
            grid=n,nearLength=near_length,largest=worst.tolist(),prices=prices,both=both,chosen=choices,sha256=digest(dest),
            fixedWing="whole signed 709 model",pad="true fixed-face to turning time",
            excluded="physical coefficient differences on fixed wing and true outer cap variation")
-    (out/f"north-model-residual-gram-{number:02d}.json").write_text(json.dumps(q,sort_keys=True))
+    (out/f"{side}-model-residual-gram-{number:02d}.json").write_text(json.dumps(q,sort_keys=True))
     print("NORTH_SIGNED_MODEL_GRAM",json.dumps(q,sort_keys=True),flush=True)
 
 
@@ -291,4 +307,5 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("base",type=Path);p.add_argument("block",type=int)
     p.add_argument("library",type=Path);p.add_argument("out",type=Path)
-    a=p.parse_args();measure(a.base,a.block,a.library,a.out)
+    p.add_argument("--side",choices=("north","south"),default="north")
+    a=p.parse_args();measure(a.base,a.block,a.library,a.out,a.side)
