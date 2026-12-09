@@ -1,6 +1,6 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [569来源](notes/batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json) · [复现](REPRODUCE.md)。
+完成Q0–5、原验收及报告代码推送后才结束。修改仅本工程目录。原2e−5驻定、相邻2%及已受结果不变。[缺口](notes/global_4f20805d/GAPS.md) · [570来源](notes/batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json) · [复现](REPRODUCE.md)。
 
 ## 当前实场：657局部源精度
 
@@ -37,3 +37,7 @@ native selector第11行只替worker，旧10行、15734418475原ZIP路径和来�
 helper20327 B/8c2c5240…已保存，source/seed/frame仍未选，无job和新接受决定；旧E/g不能反推配对功。root/447核trial−parent符号、Nmm单位、同节点、双移动中心、单次簧项、12个sum/error最终求和与tile/span恢复，未数值执行。
 
 H6取消原因未明，原workflow350/310分钟、fail-fast=false、无cancel组；Step7仅29分46秒。自然H0需完成84批与末sym才存33块，此次0artifact不提供任何新H0或平衡证据。新run仍原545场/78输入/完整4221坐标；若再停，按真实归档和平台记录处理，不凭取消推断OOM或修改验收。
+
+## 570实际派发修正
+
+569/run48339288493在plan阶段因两个87字符CASE违反原80字符上限而未进入任何数值任务。570仅将两名缩为59字符，并同步future里的job签名；所有plan/CLI/worker和已存块不变。三纯读先列、两个原物理延续随后，遵守原max-parallel4。须按570真实run/job回收，不把569失败当物理计算失败。R39已15:41:33请求原rules job148399098186，实际pull待读。

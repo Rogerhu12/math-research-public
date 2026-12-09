@@ -1,5 +1,5 @@
 {
-  "name": "H080-soft-free265-continue-one-accepted-coordinate-step-and-1962-of-4436-material-tiles",
+  "name": "H080-soft-free265-continue-one-step-and-1962-material-tiles",
   "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
   "args": [
     "--plan",

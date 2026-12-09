@@ -39,3 +39,7 @@ H020纯读沿原17967 B/dc424cd9…reader，参数1624 B/2154c87b…、job486 B/
 H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job489 B/1d525bf6…；从566原完整gzip获得19条来源，再核548正式ZIP、model/direction/trial payload和决定。原scale/R/unscaled_norm与本观察器重算delta范数分列；由同一inverse-BFGS模型推得的预测只是模型诊断，实际paired_work留null，不新增source或方向。本批全部完整签名、实际来源与CLI见[569记录](notes/batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json)。
 
 两个既有恢复入口只给read-H080-free50-548-saved-model-scalars-and-ordinary-decisions增加一个精确CASE，反向去除逐字等原文件；新两件8175 B/e9b73398…、96129 B/92725bad…。该观察器的原source、前后readback、下载器都已在最新树按SHA整件核对，完整gzip与固定原提交同Git blob，所以该CASE无需数值档恢复；其余CASE保持。
+
+## 570：原workflow任务名预检
+
+两邻点job现为H080-soft-free265-continue-one-step-and-1962-material-tiles与275对应1567（各59字符）；job分别542 B/ec22364d…及542 B/d651fb7b…。原plan的a0c8e477…/4b9763ec…和全部CLI保持，future仅更新physical_job SHA（774 B/1a71dc7c…及774 B/edd10e15…），execution/archive仍null。master570含同五个任务，按原workflow的非空不重复名称、CASE/script正则与字符串argv逐项预检。原569计划失败没有可恢复的新数值产物；本批原工作继续，不改workflow或模型。详见[570记录](notes/batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json)。

@@ -1,0 +1,154 @@
+{
+  "schema": "q151-batch570-original-case-name-contract-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 570,
+  "previous_main": "c13ed843f2274fc899b6782f37c23b6160b9eb71",
+  "failed_dispatch": {
+    "source_commit": "c13ed843f2274fc899b6782f37c23b6160b9eb71",
+    "run_id": 48339288493,
+    "plan_job": 148428922008,
+    "plan_step": "Read requested numerical cases",
+    "failed_at": "2026-12-09T15:40:34Z",
+    "skipped_matrix_job": 148429045987,
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "original_names": [
+      {
+        "case": "H080-soft-free265-continue-one-accepted-coordinate-step-and-1962-of-4436-material-tiles",
+        "length": 87
+      },
+      {
+        "case": "H080-soft-free275-continue-one-accepted-coordinate-step-and-1567-of-4436-material-tiles",
+        "length": 87
+      }
+    ],
+    "evidence": "Original source workflow rejects names longer than 80 before emitting the matrix. Both other plan requirements and all five current names/argv are checked below."
+  },
+  "validation": {
+    "workflow": {
+      "path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+      "bytes": 17483,
+      "sha256": "f355044e92e4a9476b66c92d2295126e0e7e520bfc24534f1fe8892847f88d2e",
+      "git_blob": "afff7586c0c5c7e1a470a31cadd7a0fe8a4a6903",
+      "ref": "c13ed843f2274fc899b6782f37c23b6160b9eb71"
+    },
+    "case_regex": "[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}",
+    "script_regex": "[a-zA-Z0-9_-]+\\.py",
+    "jobs": [
+      {
+        "name": "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+        "length": 63,
+        "valid": true
+      },
+      {
+        "name": "read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays",
+        "length": 66,
+        "valid": true
+      },
+      {
+        "name": "read-H020-free295-verified-native-restore-and-total-secants-after-551",
+        "length": 69,
+        "valid": true
+      },
+      {
+        "name": "H080-soft-free265-continue-one-step-and-1962-material-tiles",
+        "length": 59,
+        "valid": true
+      },
+      {
+        "name": "H080-soft-free275-continue-one-step-and-1567-material-tiles",
+        "length": 59,
+        "valid": true
+      }
+    ],
+    "distinct_nonempty": true,
+    "args_are_string_lists": true,
+    "physical_plans_and_all_cli_unchanged": true,
+    "future_execution_archive_unfilled": true
+  },
+  "changed_input_files": [
+    {
+      "path": "parameters/contact_H080_soft_free265_continue_one_accepted_coordinate_step_and_1962_material_tiles_4f20805d_job.json",
+      "bytes": 542,
+      "sha256": "ec22364d9daca202ecc4721af699666ef34f566b7e77881f4fd3ecb65d3d2a20",
+      "git_blob": "53eb8ad09051ec902f90985914aaf9522bc7c967"
+    },
+    {
+      "path": "parameters/read_H080_soft_free265_equilibrium_after_567_coordinate_field_4f20805d_template.json",
+      "bytes": 774,
+      "sha256": "1a71dc7cfe6ef2aee8fec515e5b3de879dba8e7d923c1b9e75daa87a6d1505c9",
+      "git_blob": "c2d9512ee01ccf7be81379437a1cd7f8d916f605"
+    },
+    {
+      "path": "parameters/contact_H080_soft_free275_continue_one_accepted_coordinate_step_and_1567_material_tiles_4f20805d_job.json",
+      "bytes": 542,
+      "sha256": "d651fb7b0b52d76f6ce4b63b0518cc5378326bc480f25e41b20cf64e418d33c5",
+      "git_blob": "ab8521bf53ff64ae56a5bab7acf8b7bb8246eea3"
+    },
+    {
+      "path": "parameters/read_H080_soft_free275_equilibrium_after_567_coordinate_field_4f20805d_template.json",
+      "bytes": 774,
+      "sha256": "edd10e1509fb0f4e37aa4cb426904fb93d37269a5265665f946fb9824a02bdd1",
+      "git_blob": "53b1325296a4d3bb810f315677a9641f485674fe"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 3097,
+      "sha256": "919aa39fcffeee71b82b1e4808f39fba0f6796f4bf91846a665cdc5a61b555a0",
+      "git_blob": "7da612d2224842f2f8f35abd3e10a4deefcb8da9"
+    }
+  ],
+  "actual_scientific_fields": {
+    "path": "results/source_receipts/held_fields_after_566_567_4f20805d.json",
+    "bytes": 19485,
+    "sha256": "d10cce9384f1192d2c456c3505f52abc1b6c5a4b6855b403c19b2267cd43cb1a",
+    "ref": "c13ed843f2274fc899b6782f37c23b6160b9eb71"
+  },
+  "unchanged_scientific_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02
+  },
+  "scientific_acceptance_changes": [],
+  "rules_actual": {
+    "run_id": 48067951205,
+    "job_id": 148399098186,
+    "attempt_output": "extension-38-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T15:01:46.458134+00:00",
+    "private_completed_utc": "2026-12-09T15:01:53.117859+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T16:01:46.458Z",
+    "next_request_target_job_id": 148399098186,
+    "next_request_utc": "2026-12-09T15:41:46.458Z",
+    "source": {
+      "ref": "f3379475831789b9cb7d477db4106e1453503eee",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-38-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "6938dd109873fffac9e74f3c83f273bc2f2150d25862c6ea8d23aca881858500",
+      "git_blob": "b2be09c541a899a2ce3be022b8e8d4c9f06847d5"
+    },
+    "root_readme_blobs": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "blob": "b9484a599d60e395cafa7258690df32bca330fc2"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "blob": "f91824ac60d4bc6180e9920d249caacfde83f714"
+      }
+    ],
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "rules_refresh_requested": {
+    "at": "2026-12-09T15:41:33Z",
+    "run_id": 48067951205,
+    "previous_job_id": 148399098186,
+    "actual_pull_not_yet_read": true
+  },
+  "native": {
+    "recorded_utc": "2026-12-09T15:37:23Z",
+    "status": "unavailable_before_command",
+    "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable.",
+    "next_utc": "2026-12-09T16:09:23.000Z"
+  }
+}

@@ -41,3 +41,7 @@ R38实际公开/私有pull15:01:46.458134/15:01:53.117859 UTC，三README未变�
 551 H020物理Step7于15:11:10 UTC标failure，10/11成功，12失败；正式ZIP16300292164为3147167 B/57366129…已实核。569原纯读模板只填真实execution/archive/step，original_manifest仍null，不猜新步数或停止原因。
 
 657诊断79a3df06…只克隆原读取函数修named payload，保存实际657×650 W及原最后三列；16/32直接读563已完成数组。原740副本放grid，避免重复发布历史正文；原自然frame/材料缺件即失败，不补算或改源。全部原2e−5/2%不变，本地执行器不可用，仅源码和合同静审。[实际场来源](results/source_receipts/held_fields_after_566_567_4f20805d.json)与[569完整记录](notes/batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json)。
+
+## 570 — 修正原任务名长度合同
+
+569已推c13ed843…，但实际run48339288493的plan job148428922008在15:40:34 UTC读取清单时失败，matrix job148429045987为skipped；五个数值任务均未开始。完整原workflow17483 B/f355044e…规定CASE为[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}，本次两个新邻点名各87字符。570将它们缩为59字符，只改两个job的name及两个future模板内对应job SHA；原worker、plan、CLI、材料块和所有物理数不变。五名、script和args现按原plan全部逐项核对；max-parallel=4允许第五项排队，并无四任务清单上限。三个只读job排前便于先收到诊断，不重派仍在算的旧工况。[完整记录](notes/batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json)。
