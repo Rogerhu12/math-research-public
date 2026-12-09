@@ -21,7 +21,7 @@
 
 ## C exact jet extension
 
-[新宽肩整帽实物](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)已在真实2048末圈六喷与平极间接成完整位置。25个XYZ/径向靶接受步的独立log为1.152861、焦1.638284、普通/异号1.040964/1.041499、点径10.035570；双轴长5.638/3.853。八次曲率限同长轴拟合无合格根，延全帽无接受。现从原25实物修复格间曲率峰；全管与共同g未过。[前环面第16物](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)已保种。
+[新宽肩整帽实物](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)从同一2048角真边界及25物得到两分支。格间极值交换收12步至37，636径×512角实测焦1.08858、log1.03064、异号足1.05111、点径10.03494。另407个同弧长两轴程序有405个末端数值吻合、68个轴半径>1.01；其整帽0.75实步log.494354、焦1.26939、两号足1.19339/1.19548、点径10.05920。正联立两返回的实际XYZ与完整自由径向靶；全管与1ppm仍欠。[此前环面第16物](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)已归档。
 
 ## D cap　Bour 闭环的全局共同度量
 

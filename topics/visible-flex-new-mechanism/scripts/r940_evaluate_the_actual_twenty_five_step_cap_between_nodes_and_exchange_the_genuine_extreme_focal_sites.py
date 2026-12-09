@@ -71,6 +71,8 @@ class Points:
                 for j,(k,du) in enumerate(ORDER):
                     if k == dr:
                         jets[sl,j] = np.einsum("nf,nfc->nc",phase*(1j*self.freq)**du,f).real
+        if hasattr(d,"fixed_displacement"):
+            jets += d.fixed_displacement(s,u,jets,B)
         return jets,H,B,D
 
     def value(self, fields, x):

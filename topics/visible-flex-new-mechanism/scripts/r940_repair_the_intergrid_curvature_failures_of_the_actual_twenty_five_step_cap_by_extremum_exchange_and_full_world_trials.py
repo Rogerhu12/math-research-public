@@ -46,18 +46,24 @@ def unique(s,u):
     return s[idx],u[idx]
 
 
-def main():
+def main(parent_factory=original.Parent,steps=12,carry_held_rolling=False):
     t0=time.perf_counter()
-    p=original.Parent()
+    p=parent_factory()
     d=p.d
     initial_coefficients=p.x.copy()
     x=initial_coefficients.copy()
     state=p.front[1]
     grid=solve.Grid(d,state,np.unique(np.r_[np.linspace(0,d.stop,51),np.linspace(0,1.65,37),
         np.linspace(1.65,1.695,9),d.S-d.ri/2]),64)
+    grid.tip+=getattr(p,"tip_bias",0.)
     local.install(grid)
     ordinary_extra=grid.additional_rows
     balls=solve.Grid(d,state,np.unique(np.r_[np.linspace(0,d.stop,38),np.linspace(1.60,1.72,10),d.S-d.ri/2]),128)
+    balls.tip+=getattr(p,"tip_bias",0.)
+    held_balls=None
+    if carry_held_rolling:
+        held_balls=solve.Grid(d,state,np.unique(np.r_[np.linspace(0,d.stop,69),np.linspace(1.54,1.79,16),d.S-d.ri*.31]),128)
+        held_balls.tip+=getattr(p,"tip_bias",0.)
     points=between.Points(d)
     s=np.unique(np.r_[d.nodes[:-1],(d.nodes[:-1]+d.nodes[1:])/2,np.linspace(0,d.stop,113),
                       np.linspace(0,1.65,72),np.linspace(1.65,1.695,15),d.S-d.ri/2])
@@ -70,7 +76,7 @@ def main():
     err=np.max(abs(W[np.arange(len(W)),probe_i]-ww),axis=(0,2))
     if err.max()>2e-6 or abs(h-hh).max()>2e-10:
         raise ArithmeticError(("actual Fourier and compact physical parent disagreement",err.tolist()))
-    rec=dict(complete=False,parent_run=48293064464,parent_steps=25,accepted=0,history=[],
+    rec=dict(complete=False,parent_run=getattr(p,"parent_run",48293064464),parent_steps=getattr(p,"parent_steps",25),accepted=0,history=[],
              independent_pair_evaluation_world_jet_max_errors=err.tolist(),retained_previous_actual_features=len(d.feature),
              original_dense_radial_points=len(s),original_dense_angular_stations=256,old_target_coefficients_locked=False)
     reta=np.empty((0,2));trust=.032
@@ -78,7 +84,7 @@ def main():
         Path(OUT+".json").write_text(json.dumps(rec,separators=(",",":"),allow_nan=False))
         np.savez_compressed(OUT+"-checkpoint.npz",accepted_coefficients=x,original_coefficients=initial_coefficients,
                exact_local_features=p.features,new_steps=rec["accepted"],retained_extreme_pairs=reta)
-    for it in range(12):
+    for it in range(steps):
         sh,cl,pair,st=grid.geometry(x)
         bs,bc,bp,bt=balls.geometry(x)
         ww,hh=dense.value(x)
@@ -87,6 +93,11 @@ def main():
         a,b=unique(np.r_[a,reta[:,0]],np.r_[b,reta[:,1]])
         bank,rows,mx=between.to_rows(points,a,b,x)
         shsummary=jets_stats(ch,dense)
+        held_extras=[]
+        if held_balls is not None:
+            hs,hc,hp,ht=held_balls.geometry(x)
+            held_extras=[(cap.foot_row(d,hs,held_balls.B,hc,y),1,y[0]) for fam in hp for y in fam[:32]]
+            bt=combined(bt,ht)
         st=combined(st,bt,shsummary,envelope(mx))
         if not it:
             rec.update(initial=st,initial_maxima_rates_depths_angles=mx,retained_global_start=local.measures(grid,sh))
@@ -96,7 +107,7 @@ def main():
         keep=np.unique(np.concatenate([np.argsort(pv[:,k])[-28:] for k in range(4)]))
         reta=np.stack((a[keep],b[keep]),axis=1)
         further=[(cap.foot_row(d,bs,balls.B,bc,y),1,y[0]) for fam in bp for y in fam[:24]]
-        grid.additional_rows=lambda part:ordinary_extra(part)+rows+further
+        grid.additional_rows=lambda part:ordinary_extra(part)+rows+further+held_extras
         dx,solver=solve.propose(grid,x,sh,cl,pair,st,trust)
         row=dict(solver=solver,old=st,old_maxima=mx,trials=[]);rec["history"].append(row);save()
         if dx is None:
@@ -112,11 +123,13 @@ def main():
             try:
                 qt=dense.shell((ww+alpha*dW,hh+alpha*dH))
                 site=cap.shell((w0+alpha*(w1-w0))[:,None],h0+alpha*(h1-h0),a,d.S)
-                env=combined(jets_stats(qt,dense),jets_stats(site,None))
+                site_stats=jets_stats(site,None)
+                env=combined(jets_stats(qt,dense),{k:site_stats[k] for k in ("focal","peak")})
                 trial["fine_focal"]=env["focal"];trial["fine_peak"]=env["peak"]
                 if env["focal"]>st["focal"]+.002 or env["peak"]>st["peak"]+.12:continue
                 nxt=x+alpha*dx
                 work=grid.geometry(nxt)[-1];finer=balls.geometry(nxt)[-1]
+                if held_balls is not None:finer=combined(finer,held_balls.geometry(nxt)[-1])
                 merged=combined(work,finer,env)
                 trial["full_work"]=merged
                 if merged["diameter"]>10.0999 or solve.risk(merged)>solve.risk(st)+.001:continue
@@ -161,6 +174,7 @@ def main():
         maxD=max(maxD,2*np.linalg.norm(w[:,:,0],axis=-1).max());minA=min(minA,form["rank"].min())
         sumlog+=np.sum(form["log"]**2);nn+=form["log"].size
     fh=solve.Grid(d,state,np.unique(np.r_[np.linspace(0,d.stop,69),np.linspace(1.54,1.79,16),d.S-d.ri*.31]),128)
+    fh.tip+=getattr(p,"tip_bias",0.)
     held=fh.geometry(x)[-1]
     rec.update(complete=True,independent_full_angle=512,independent_radial=len(held_s),
        independent_focal_both_and_log_both=best.tolist(),independent_extreme_points=who.tolist(),
