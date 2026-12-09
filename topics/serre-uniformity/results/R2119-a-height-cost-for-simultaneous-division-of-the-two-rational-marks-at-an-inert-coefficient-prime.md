@@ -169,3 +169,74 @@ $$
 
 $$
 a contradiction. The incompatibility uses the larger ramification index six for the first archimedean height correction, but the smaller index four for the actual size of the common output. It applies to arbitrarily large original height under the explicit common-input condition.
+
+## Recovering the same small square root and testing each mark separately
+
+Write $d_2$ for the signed squarefree integer with $J-1728=d_2 b^2,\ b\in\mathbf Q^\times$, and $D_2$ for the absolute discriminant of its quadratic field, taking $D_2=1$ for the trivial character. Put $U=\prod_{q\ge5,\ v_qJ>0,\ 3\nmid v_qJ}q$. Let $n=p^t$, where $p>37$ is an actual coefficient prime. The following conclusions concern each individual candidate before making a simultaneous comparison.
+
+If $R_L=[n]S$, put $J_L=1728z_L(S)$. Always $h(J_L)\le H/n^2+26$ by the canonical comparisons (2). In every fixed range $H/n^2\le C_0\log p$ and for all sufficiently large $p$, $J_L$ is an **integer**. To check the strengthened denominator control, a pole of $z_L(S)$ at $q\notin\{2,3,p\}$ is preserved with its exact exponent: use the integral formal group with $q$-unit multiplier $n$ as in §1. Its exponent is therefore that of a true pole of $J$, a multiple of the entire attained product and in particular at least $p$. Such a pole would contribute at least $p\log(2p-1)$ to $h(z_L(S))$, beyond the stated range. The primes $2,3,p$ are treated exactly as in (3). This integral assertion does not require that $p$ be inert in either CM field.
+
+For the Mordell leg the two squareclasses of $J_M-1728$ and $J-1728$ agree, and the two cube classes of $J_M,J$ agree, directly by (3) of the Gaussian-content theorem on the same twist. On the Gaussian twist $y^2=x(x^2-d')$, one has $z_I-1=y^2/(d'x)$. The map $P\mapsto[x(P)]_2$ to rational squareclasses on this curve is the usual two-isogeny descent homomorphism, with the customary separate values at $O,(0,0)$. This follows also by intersecting a line with the cubic: the product of the three $x$-coordinates is the square of its intercept, with the tangent and torsion cases by the same two-isogeny formula. Thus the odd multiplier $n$ preserves $[x(P)]_2$. In particular **both** legs satisfy
+
+$$
+                     J_L-1728=d_2 u_L^2,\qquad u_L\in\mathbf Z\setminus\{0\}.
+\tag{9}
+
+$$
+Integrality of $u_L$ follows prime by prime from squarefreeness of $d_2$ and integrality of $J_L-1728$. In particular $D_2\le4|J_L-1728|\le\exp(H/n^2+C)$. In addition $U\mid J_M$ on the Mordell leg, since a prime contributing to $U$ has nonzero valuation modulo three on the integer $J_M$.
+
+Suppose now $p\equiv11\bmod12$. As before $J_L\equiv J\bmod p$, with this relation valid independently for each leg at every original residue. At an invariant with $v_p(J-1728)=0$, (9) gives $u_L\equiv\pm b\bmod p$. If $v_p(J-1728)>0$, division along either leg implies $b/p^t\in\mathbf Z_p$ and
+
+$$
+                       u_L\equiv\pm b/p^t\bmod p.
+\tag{10}
+
+$$
+Indeed the source reduces to $z_L=1$. On both fixed normalized good models every point over this value is a nonzero two-torsion point; lift the reduced point to its unique two-torsion section $P_*$ over the unramified field of its definition. Around $P_*$ use the odd parameter $T=-x/y$ of the formal difference from $P_*$. The normalized function has expansion $z_L(P_*+T)-1=aT^2(1+O(T^2))$ with a unit $a$ and integral coefficients: the quotient is tame with ramification two also on the special fibre, and negation fixes $P_*$. Since the source $z_L-1$ is rational, $v_p(T)=v_p(z_L-1)/2\ge1/2$. The odd formal logarithm has coefficients of degree $j$ integral after multiplying by $j$, by integrating its integral invariant differential. For odd $j\ge3$,
+$(j-1)/2-v_p(j)\ge1$. Thus its ratio to $T$ is $1\bmod p$, with valuation normalized absolutely. It preserves the valuation here, and the same estimates after multiplication give $[n]T/(nT)\equiv1\bmod p$. The odd multiple fixes $P_*$, so
+
+$$
+       \frac{z-1}{p^{2t}(z_L(S)-1)}\ \equiv\ 1\bmod p
+
+$$
+as units. In particular $b/(p^t u_L)$ is a unit whose square reduces to one. This proves (10), including the case $p\mid d_2$.
+
+For $x\in\mathbf Z_p$ let $L_p(x)$ be the least strictly positive absolute value of a nonzero integer congruent to $x$ or $-x\bmod p$: in particular $L_p(0)=p$. Put $x=b$ in the nonbranch case and $x=b/p^t$ in the branch case, where a nonintegral $x$ already precludes the division. Every individual leg in the logarithmic range then satisfies
+
+$$
+                 H/n^2\ \ge\ \log|d_2|+2\log L_p(x)-C .
+\tag{11}
+
+$$
+For instance, a known full height upper bound violating (11) makes **both** true points $p$-primitive when $t=1$, rather than just leaving the choice of a primitive mark. The residue test reads the rational invariant itself, including the correcting factor at a branch.
+
+If both legs are divisible, (9) and (10) impose the same sign pair on $u_M,u_I$. For $|u_M|,|u_I|<p/2$ this forces $u_M^2=u_I^2$, hence a common rational predecessor $s$. In the logarithmic range it has bounded denominator by (3), so the no-common-predecessor proof above rules it out uniformly for large $p$, even when $t$ exceeds the attained local depth. Thus at a doubly inert prime
+
+$$
+          H\ge p^{2t}(2\log p-C);
+       \quad \text{if }p\mid d_2,\quad H\ge p^{2t}(3\log p-C).
+\tag{12}
+
+$$
+To see the constants directly, below either proposed bound $|1728(z_L(S)-1)|\le\exp(H/n^2+C_1)$; in the second case $|d_2|\ge p$. Enlarging $C$ forces $|u_L|<p/2$. The first bound now holds for simultaneous division at **all** sufficiently large actual primes by the earlier split-place inequality, which has coefficient at least two. It holds for $\log D_J$ as well after an absolute additive change in $C$: when $\log D_J$ is below the proposed bound the finite Mordell-height calculation in the preceding section again gives $H-\log D_J=o(n^2)$. The same applies to the second bound under its additional doubly inert premise.
+
+Finally the single-mark estimates couple to an existing witness on a different representation. Suppose the quadratic two-division sign field $k_2$ differs from the original rotation field $K$. For $k_2$ quadratic, [R1325, (VL.1)](R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md) gives an absolute $\delta>0$ with
+
+$$
+ p^2\ll_\epsilon
+ D_2^{5/6-2\delta+\epsilon}U^{1-4\delta+\epsilon}.
+
+$$
+Taking $\delta$ smaller if necessary, both exponents are positive. If the Mordell mark alone is divisible by $p^t$, (9) and $U\mid J_M$ give $\log D_2,\log U\le H/n^2+C$ throughout the logarithmic range. For a sufficiently small fixed $\epsilon>0$ this proves, with some absolute $\eta>0$,
+
+$$
+       H,\ \log D_J\ \ge\
+         (12/11+\eta)\,p^{2t}\log p
+       \qquad (p\text{ sufficiently large}).
+\tag{13}
+
+$$
+For the finite version first assume $\log D_J\le2n^2\log p$ and recover the full height as above, decreasing $\eta$ if needed. If $k_2=\mathbf Q$, R1325 gives $U\gg_\epsilon p^{6-\epsilon}$, so (13) holds here as well. A nonlogarithmic $H/n^2$ already exceeds the full-height threshold under discussion. Consequently at **every** $k_2\ne K$ input with a missing actual CM coefficient orbit as in the opening theorem, the *Mordell mark itself* must be $p$-primitive, including the previously undetermined doubly inert row. If $D_2\gg p^{1/2+\epsilon_0}$ for any fixed $\epsilon_0>0$, (9) makes the Gaussian mark $p$-primitive as well under that same missing-orbit premise. In particular both are primitive in the $k_2\ne K$ quadratic cases where R1325 unconditionally gives $D_2\gg p^{12/5+\eta_0}$ (namely $p\equiv1\bmod3$ or $U=1$). These statements reuse R1325's original curve and its effectiveness limitations; they do not infer a trivial ordinary class group or impose $k_2\ne K$ on (11)–(12).
+
+
+There is also a single-leg conclusion at either positive contact of the coefficient prime. Suppose $v_pJ>0$ or $v_p(J-1728)>0$. If $p$ is inert in a chosen CM field, the source invariant satisfies $J_L\equiv J\bmod p$ by the same fixed supersingular quotient calculation. In a bounded logarithmic range it is an integer; it is neither zero nor $1728$, since those sources are torsion. Thus respectively $|J_L|\ge p$ or $|J_L-1728|\ge p$, and single-leg division forces $H\ge p^{2t}(\log p-C)$. Outside that logarithmic range the bound already holds. If the field splits at $p$, the exact split-place theorem supplies its stronger lower bound. It follows that at either positive contact, in every congruence class and every rotation field, the missing-orbit height upper bound forces **both** actual marked points to be $p$-primitive. The unit branch is not covered by this last argument.
