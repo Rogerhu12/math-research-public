@@ -1,9 +1,39 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1475及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1487及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1480–R1487之后的三个实际待证命题
+
+**普通原非零。** R1484已经付清指定混合CM高度的非零性、反循环Mordell–Weil高度非退化和两个one-sided Leopoldt条件。因此在普通比较的适用范围，原 $J_{w,p}\ne0$ 与整个通常 $\Sha(E_{225}/\mathbf Q)[p^\infty]$ 有限等价。尚须证明前者对无穷多个不同研究素成立；高度非退化本身并不计算原Katz/Hamilton首导。[精确判据](results/R1484-the-nonzero-mixed-height-and-the-exact-ordinary-finiteness-criterion-for-e225.md)
+
+R1483的周期有限差已把**同一个原标量**接到每个good split研究素，而不只全旧射线。原非unit浅层和完整left-old shifts由固定 $1-Y^e$ 消清；纯深塔极限为 $24(1-\alpha^{-e})(1-\alpha^{-2})J_{w,p}$。再施 $1-a_pY+Y^2$ 的响应为 $(1-p)\alpha^{-2}$。所有这些响应非零，但全系数的Frobenius整性在非全旧射线仍不能无条件宣称。[全split标量](results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md)
+
+**实际几何专化。** R1487给原对数的真正超收敛双CM族表达。全旧有限傅里叶表中存在一对固定真实cuspidal角色，三个伴随中心值均非零；至少密度 $2/9$ 的有理素数满足Castella普通regular条件。在这集合，指定 $\kappa_p$ 非零、原 $J_{w,p}$ 非零和通常主部有限三者等价。母类非扭、适用素数正密度和固定非零DFT行均已支付；未支付的是母类在指定 $W_1=0$ 处的非零专化。不能把这三件事混为同一结论。[双CM与类](results/R1487-the-ordinary-hamilton-logarithm-in-two-cm-families-and-a-geometric-class-on-a-fixed-ray.md)
+
+一个精确待比较对象为 $e_p=(\log_E(P)Q-\log_E(Q)P)/H_p(P,Q)$，其中 $H_p(P,Q)=b^-_{\mathfrak p}([\delta]P,Q)\ne0$。它独立于基，满足 $H_p(R,e_p)=\log_E(R)$ 并落在strict局部核。真正需要的是计算 $\kappa_p=t_pe_p$ 的比例 $t_p$ 并证其非零。若某个高阶互反公式先假定Selmer维二或通常Sha有限，或只作用在与已知Mordell–Weil平面交零的高派生Selmer层，则仍未给出所需的计算。第二虚二次CM结构、Bol伴随权和不同dominant区域须逐个保原Tate twist、Euler因子及固定零中心因子，不可按形式同源直接替换。
+
+**惯性原投影。** R1485在原 $E_{225}$ 上构造有理除点范数，原点的刚性化值恰是 $V_N$。真Lubin–Tate坐标和Robert常数给
+$$
+p^{-1}U_p^2\Theta_{p^2-1}\equiv-12A_p\,f_{300}^{(30p)}/\delta\pmod p .
+$$
+这把同一原 $A_p$ 识别为指定高权整theta的原投影；尚须证这个指定投影在无穷研究素非零。高权theta本身非零、私素系数或某个非本原content项非零都不足够。[除点与高权](results/R1485-division-norms-on-e225-and-the-native-positive-weight-hamilton-coefficient.md)
+
+## 旧环算子的已知非零源及实际整控制
+
+R1479的 $M_1(e_0)\ne0$ 与R1482的norm10四个完整环分量是已证输入。前者在真实非平tame分支；后者保所有rank-zero $J/M$，其二进深尾未消。R1486新给两个自对角非零质量：$(E_6,E_6)$ 的 $-3(1-\alpha^{-1})^2$ 与 $(E_{-6000},E_{-6000})$ 的 $2\delta(1-\alpha^{-1})^2$。两个native $J$ 均因真实 $j$ 正号为零，完整trivial toric线则在全研究树为零。最短norm2/6移位因三处uniformizer号不合无法落原225，深二进源也不能单移塞入第一层；仍可研究有明确权重的全移位组合。[R1486](results/R1486-two-nonzero-diagonal-masses-and-the-complete-trivial-ordinary-line.md)
+
+原 $\pi_{1296}$ 的225/2500配对与 $\pi_{300}$ 的225/400配对是不同的完整旧表。任何算子比较须先说明使用哪张表，并保全部非compact辅助处。
+
+当前有限级整控制有两项必须同时付清。第一，$H_r=T_p^0K(p^r)$ 单轨保留有限character障碍；已知 $M_1$ 源和正mass源不能凭近对角高精度被视为在原坏向量的整轨闭包中。第二，换成同tame轴差后，即使在所有有限character上匹配，原点的一阶与二阶零仍不同。真实有限群环插值所产生的 $X^{p^n}-1$ 余项，其导数贡献为 $p^nS_n(0)$；只有实际非交换旧算子对这个质量项的控制才能多得精度。局部jet模型小、模 $p$ Serre weights少、单一普通Hida分支可控，都不能替代剩余companion分支、升模 $p^n$ 的extension指数和辅助旧深度的分母预算。
+
+## 已解决的部分不再重做
+
+R1480已去掉全旧split原端点的安全坐标假设：所有 $V_N$ 均unit，异常两列在 $K^\times$ 中精确相消。R1481让同一个原标量同时检测惯 $A_p$ 与全旧split $J_{w,p}$。R1482完成四个norm10旧分量及其质量、相位；R1483完成任意split周期补偿；R1484完成指定混合高度；R1485完成原除点范数；R1486完成两个对角mass和全平凡线；R1487完成两CM族及固定几何专化的非零等价。后续应直接使用这些输入，继续上面的原非零，而非重新证明它们。
+
+以下保留早期各条的原公式；其中已在上文付清的步骤不再作为当前待办。
 
 ## 原Hamilton首残余与同一个通常Sha标量（R1475）
 
