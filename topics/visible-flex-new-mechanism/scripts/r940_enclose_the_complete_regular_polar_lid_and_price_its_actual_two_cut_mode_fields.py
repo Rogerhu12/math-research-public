@@ -91,11 +91,7 @@ def directed(cfg,coeff):
     require(N*h==2*extent,"Exact cell count")
     R,V=c.point(-extent,h);height=arb(0);selected=0
     numax=arb(0);curvmax=arb(0);parmax=arb(0)
-    for i in range(N):
-        x=-ar(extent)+i*ar(h)
-        Rnext,Vnext,(X,rb,vb)=c.take(x,R,V,ar(h));R,V=Rnext,Vnext
-        if rb.upper()<l.lower() or rb.lower()>u.upper():continue
-        selected+=1
+    def profile(X,rb,vb):
         w=lam*(-2*c.a*X).exp()*vb
         wc_r=lam*(-2*c.a*X).exp()*(X*X-c.A)*rb/vb
         root=(1+w*w).sqrt();nc=w/root;dc=wc_r/(root**3)
@@ -112,7 +108,18 @@ def directed(cfg,coeff):
             C+=aa[2*j-1]*cs+aa[2*j]*sn
             dC+=2*arb.pi()*j*(-aa[2*j-1]*sn+aa[2*j]*cs)
         n+=scale*E*C;dn+=scale*(dE*C+E*dC)/(u-l)
-        require(n.lower()>0 and n.upper()<1,"Entire controlled normal slope strictly in (0,1)")
+        return n,dn
+    for i in range(N):
+        x=-ar(extent)+i*ar(h)
+        oldR,oldV=R,V
+        Rnext,Vnext,(X,rb,vb)=c.take(x,R,V,ar(h));R,V=Rnext,Vnext
+        if rb.upper()<l.lower() or rb.lower()>u.upper():continue
+        selected+=1
+        n,dn=profile(X,rb,vb)
+        Rm,Vm,_=c.take(x,oldR,oldV,ar(h)/2)
+        nm,_=profile(x+ar(h)/2,Rm,Vm)
+        n=n.intersection(nm+sym(arb(dn.abs_upper())*arb((rb-Rm).abs_upper())))
+        require(n.lower()>0 and n.upper()<1,("Entire controlled slope unresolved",i,str(X),str(n),str(dn)))
         numax=arb(max(numax.upper(),n.upper()))
         curvmax=arb(max(curvmax.upper(),dn.abs_upper()))
         parmax=arb(max(parmax.upper(),(n/rb).abs_upper()))
@@ -140,7 +147,7 @@ def directed(cfg,coeff):
       whole_complete_reference_reach_minus_tenth_diameter_lower=bd(rho-diameter/10)[0],
       whole_reference_focal_product_upper=bd(rho*whole_k)[1],taylor_order=c.N,
       arb_precision_bits=ctx.prec,x_step=cfg["x_step"],
-      full_profile_is_new=True,positive_cut_lines_only=True,nonlinear_isometry=False)
+      validated_midpoint_mean_value_slope_enclosures=True,full_profile_is_new=True,positive_cut_lines_only=True,nonlinear_isometry=False)
 
 def field_prices(cfgpath,cfg,a,out):
     parentdir=cfgpath.parent
