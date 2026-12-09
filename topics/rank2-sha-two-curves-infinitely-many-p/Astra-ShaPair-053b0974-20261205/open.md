@@ -24,7 +24,7 @@ R260 已完整证明的 angular/scalar 全深同一范数理想把实际 obstruc
 
 R261完整证明actual BB rank2 primed quotient支持raw BF；ordinary和critical地面全类零，u除法合法，两个Artin精化泛点独立且其饱和plane接触原usual。实际cyclotomic格上ord(z_C)=ord(L_C′)+len X_strict(C)，未消去strict excess。更强LZ Hyp(τ)在临界邻域失败。
 
-需要一个独立的原whole严格维数上界，或对无穷study p证明实际angular/原Θ′非零。任一真类、plane、weight pole、全分支Katz函数非零、primitive首项或辅助q无限都不足。R262已完整证明pole≤e−1和唯一bounded residue，原ordinary地面NV不是其假设。R263完整比较稿已读审、保存待发表。即使最高weight-pole非零，原完整strict长度仍需独立控制。
+需要一个独立的原whole严格维数上界，或对无穷study p证明实际angular/原Θ′非零。任一真类、plane、weight pole、全分支Katz函数非零、primitive首项或辅助q无限都不足。R262已完整证明pole≤e−1和唯一bounded residue，原ordinary地面NV不是其假设。R263已完整证明真实权零ordinary companion比较，并在指定Artin精化给pole恰e−1。最高留数乘log后原地面仍为零，原完整strict长度仍需独立控制。另一Artin精化的整轴导数非零/µ=0也不足原ground单位。
 
 R172固定tame ordinary packet与R259Gaussian balanced全层零已登记，避免重做。惯性p的非zero usual类保原Kummer条件，但其全群生成未证。
 
@@ -34,4 +34,6 @@ R172固定tame ordinary packet与R259Gaussian balanced全层零已登记，避�
 
 ## 同步与操作状态
 
-R259 main 889ab637219fa07c2c50df06455260c61fd37f2b / #85-7567189926；R260数学d8d5c2d9809f4ebb5605791dd0559bce6ddc2d5a、push09e8ea73656fa64a78d03f173c2b7107628be11b / #85-7568256457。Source82双actual pull成功且全日志读，private actual读点22:03:21；精确未读增量见H。22:17起host又offline，secondary backoff后22:40:33评论恢复，依根8/17逐条发表完整R261、R262。Source83 run48423288350在进行中，不是成功回执。继续完整原群的独立输入，两终点OPEN。
+R259 main 889ab637219fa07c2c50df06455260c61fd37f2b / #85-7567189926；R260数学d8d5c2d9809f4ebb5605791dd0559bce6ddc2d5a、push09e8ea73656fa64a78d03f173c2b7107628be11b / #85-7568256457。Source82双actual pull成功且全日志读，private actual读点22:03:21；精确未读增量见H。22:17起host又offline，secondary backoff后22:40:33评论恢复，依根8/17逐条发表完整R261、R262。Source83 run48423288350/job148730015072双actual成功，root全日志已读，public22:44:56、private22:47:29三规则同；source增量按H明确范围继续。继续完整原群的独立输入，两终点OPEN。
+
+22:55 native恢复、22:56:37实际public pull规则同；完整R263按原生git发表，R264全局Kato线精确长度及惯性来源继续，原两终点不变。

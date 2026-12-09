@@ -227,3 +227,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.262 — The critical cyclotomic pole bound and its bounded residue
 
 [Complete proof](results/R57-two-hundred-sixty-second-supplement-the-critical-cyclotomic-pole-bound-and-its-bounded-residue.md). The actual j=0,1,2 projection maps and the order-one distribution estimates give a meromorphic cyclotomic BF family with weight pole at most e−1. Its top possible coefficient vanishes at all finite characters in the original component and is the cyclotomic logarithm times a unique bounded global class. The division is proved on normalized continuous cocycles, including weak continuity and uniform boundedness, without assuming a nonzero residue or a companion comparison. This bound alone provides no original whole-Sha conclusion.
+
+
+## R57.263 — The ordinary companion and the exact critical pole
+
+[Complete proof](results/R57-two-hundred-sixty-third-supplement-the-ordinary-companion-and-the-exact-critical-pole.md). The genuine primed étale BGG quotient and the two-isogeny Clebsch–Gordan map identify the shifted bounded residue with the ordinary weight-zero companion BF class. The proof retains the conductor powers and derives the cross-multiplied Rankin–Katz factorization with every Euler and period factor. For the selected Artin refinement, the rank-zero donor's reverse Katz simple zero and the positive target factor prove the residue is nonzero, so the weight pole is exactly e−1. The original j=0 finite-character specializations still vanish, and no full original usual-Selmer bound follows.
