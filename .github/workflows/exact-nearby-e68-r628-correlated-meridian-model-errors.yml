@@ -1,0 +1,216 @@
+name: Measure the actual combined material model on the two common weights
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r628-correlated-meridian-model-errors.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull and verify the original problem statements and archive identities
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_correlated_meridian_model_errors.py
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16244027785" --jq .digest)" = sha256:c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158884550" --jq .digest)" = sha256:40860939af366870b393c1b8d0ba423ed3bc42199aaee8a6b9c1da9ca6b9b46f
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16198068494" --jq .digest)" = sha256:2949ec86fc791502fb1495fa5ff79986f5f39c8de72c1be281b953c76fcdc99e
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/inputs/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48045497802
+          name: five-quadratic-inputs-48045497802
+          path: ${{ runner.temp }}/inputs/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          name: common-physical-meridian-traces-48129777096
+          path: ${{ runner.temp }}/inputs/weights
+      - name: Measure all signed physical and parameter inputs together
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_correlated_meridian_model_errors.py part "$RUNNER_TEMP/inputs" "${{ matrix.part }}" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: combined-physical-model-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Preserve the five read and hash-verified literal fields
+        if: matrix.part == 0
+        run: |
+          mkdir "$RUNNER_TEMP/original-five"
+          find "$RUNNER_TEMP/inputs/five" -type f \( -name 'negative-newton.bin' -o -name 'unit-shell.bin' -o -name 'newton-increment-*.bin' \) -exec cp -t "$RUNNER_TEMP/original-five" -- {} +
+          test "$(find "$RUNNER_TEMP/original-five" -name '*.bin' | wc -l)" = 5
+      - uses: actions/upload-artifact@v4
+        if: matrix.part == 0
+        with:
+          name: five-original-meridian-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/original-five/
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: measure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull and verify the original problem statements and archive identities
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_correlated_meridian_model_errors.py
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: combined-physical-model-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/parts
+      - run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_correlated_meridian_model_errors.py join "$RUNNER_TEMP/parts" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-combined-physical-model-errors-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: error
+          retention-days: 7
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull and verify the original problem statements and archive identities
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_correlated_meridian_model_errors.py topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_joint_low_force_primitive.py
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16244027785" --jq .digest)" = sha256:c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158884550" --jq .digest)" = sha256:40860939af366870b393c1b8d0ba423ed3bc42199aaee8a6b9c1da9ca6b9b46f
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16149849698" --jq .digest)" = sha256:e047677f93527a5947050873c7a7f79add1bd7491e4e2c9a26b2075913211a40
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16152875997" --jq .digest)" = sha256:c73eb7ae7b2d2c2fe1940ccea5c117368f0e0f4a81c9d58b6bc06f861fc857bc
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158474961" --jq .digest)" = sha256:4f1a681ab80ed2815c56d449ec4e281c4995e004c4fd515b9ef91002a95429fe
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157332576" --jq .digest)" = sha256:246bfcd347dc18b8c25579e856425eeef3a11f23b3df2ccd241656431b005a24
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157102461" --jq .digest)" = sha256:0fc2f46ecf65dee8cc97badadd3e793b5b11128d21e071d1c7cefccf3d33122d
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157298323" --jq .digest)" = sha256:e4559340b4f77f40be2f96039904ee41eba589772ef26f0ba251a4409a48e21a
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158560797" --jq .digest)" = sha256:1b0f4e8286872c5fc138fcdbdd5a14aaf125a1e48bc89d82a84c5d7812a28fc9
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157672500" --jq .digest)" = sha256:61112cc7ce4f341aca5b90cdbe81ec5efddfb931600eec4ddb0a7a2611916fa7
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158626705" --jq .digest)" = sha256:04e9f1b0b627754f58554bfe3244dbf59cb4dc7840f65c5bd967d5a53d34a84c
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16156339589" --jq .digest)" = sha256:675ba45ce5f17404814a47918a057029486481f2c07b43008c18cce8e94e306a
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157622485" --jq .digest)" = sha256:b892fc9809c56d2c6eaf29d3e3d43ddb07e65bd38c06498dacba600f864a39cd
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16159355023" --jq .digest)" = sha256:fca7144e5833711b9447bad691cd73a152b1e9d716af19e5ed50ff01ff7f0108
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16159220051" --jq .digest)" = sha256:f4ca2383f349ff7d73c1943eb167b08cdcfe8402b324ef46b5bfa03ff1cb5513
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158541664" --jq .digest)" = sha256:ea71def976df73f6dad19122d2ea18ec1166ede1c29f2af43b83d8349a04e30d
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16158343038" --jq .digest)" = sha256:d70e8e8993a02f9af3c4ab2c086e1a794776dd36c7da927dd9ef5ee647ad86f5
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16156592010" --jq .digest)" = sha256:0ecc517a1b6d8f2dce12a1aa9b6227edc5bc66a45c6a3dd43b4d7a229c37b24f
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16156319538" --jq .digest)" = sha256:922dfdc0bf11b0108cad1b75e11cbbf611e1acbadb9b2d057ce7371682e5babd
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157235702" --jq .digest)" = sha256:7c034524db4cdf8837c9a539b551843505cad83a4ee51235ad7525ec3e5f6c70
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16157317461" --jq .digest)" = sha256:6940b899e8a47d1efc04615cccbfe689ea2b263ffdef246754023383eccf38d6
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/inputs/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48045497802
+          name: five-quadratic-inputs-48045497802
+          path: ${{ runner.temp }}/inputs/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48018531793
+          name: unshifted-signed-source-traces-48018531793
+          path: ${{ runner.temp }}/inputs/trace
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48025282499
+          name: source-response-interiors-6-48025282499
+          path: ${{ runner.temp }}/inputs/interior
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48044857846
+          name: narrow-physical-meridian-collars-48044857846
+          path: ${{ runner.temp }}/inputs/short
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48033266594
+          pattern: low-force-native-*-48033266594
+          path: ${{ runner.temp }}/inputs/force
+      - name: Certify the common signed primitive on the two identified physical cells
+        run: |
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_joint_low_force_primitive.py "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/two"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-physical-primitive-two-cells-${{ github.run_id }}
+          path: ${{ runner.temp }}/two/
+          if-no-files-found: error
+          retention-days: 7
