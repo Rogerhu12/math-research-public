@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-three-term-descent-and-the-exact-first-ray-conductor-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-three-term-descent-and-the-exact-first-ray-conductor-of-the-original-eisenstein-comparison.md)。任原K=M、E[p]≅A_d[p]，c=−1728d²/ΔE真实满足12|vp c，故A_c自身p良好超奇，common2p两Cardano候选同一符号须在每个系数p有3|vp(z±1)。三个真实eta标记按CM三单位整投影后真降到固定D=Q(PA₁[p])，χ首formal grade非零且每个真pole局部p^t可除，无root/导子/ω/秩门槛。L_t=M(A₁[p],A_c[p^t])上原e-point division群恰O/p^t，所有p位全歧、其他位未歧、全部原pole皆全裂，conjugation λcχ⁻¹且与M^ab不交。残余首跳恰b=p²−p+1，射线模∏w|p w^{b+1}可替旧粗模。其η等型最深unit像维≤1；真比较迫固定线D(c,p)维1且不含于全部真实pole prime类span，即使普通classgroup/MW秩任大仍为有限明确检验。只在旧有效negative-sign multiplicity-one范围，整个tower进一步仅由c,p决定。未证明任原pole必覆盖此线，未得绝对界。
+
 此前完整页面保存在[2026-12-08-GAPS-before-same_index.md](notes/2026-12-08-GAPS-before-same_index.md)；未付量词均保留。
 
 **R2119-the-same-mordell-weil-index-at-both-endpoints-of-an-original-rational-half**（已证明）：[完整证明](results/R2119-the-same-mordell-weil-index-at-both-endpoints-of-an-original-rational-half.md)。原实际半点u=a^{2P},v=b^{2P}的同一奇指数N，在每个q|a经t⁴=3真实正二同源lift满足[N]φt(6,12)=±(18,72) mod q^{P vqa}且下一层不等；q|Y趋O、q|X趋T，均为精确深度。各端点order/gcd与真正discrete-log CRT合成一个可算指数系统；缺秩小N窗口中单q除明确高Wieferich例外至多给两个|N|候选，q≡3 mod4至多一个。固定两点在Q(i,⁴√3)上End独立，Perucca给兼容任有限全裂条件却同N失配的素数，保持指定2-primary和m-primary阶及真普通三次域消费者。自身p旧lifting给m=ord_{E(Z/p²)}G与N≡±1,±3 modm；独立十二固定倍点分母证书证所有p>37有m>12，故每个真实q|a必须落入四个m〈H〉陪集。单一q即可失配并排半点，适用于每个预指定p及其任他端点；未证明真实分母必含失配q，无绝对界。
