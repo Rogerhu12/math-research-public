@@ -1,0 +1,40 @@
+{
+  "schema": "q151-H080-return310-original-search-with-preserved-M20-frame-v1",
+  "entry": [
+    "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
+    "debff22666c37b647612da0a891d4b68d5aef9aaf05fafcb46ec5d68ec15cdcf"
+  ],
+  "inner_worker": [
+    "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  ],
+  "original_request": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+  ],
+  "native_access": [
+    "scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py",
+    "a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a"
+  ],
+  "inner_request": [
+    "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_trial_tiles_inner_4f20805d.json",
+    "c861b424112d55cf6124b19bbcf101c423777c6914cd925492fb791bfd75d226"
+  ],
+  "received": [
+    "results/runs/48275867704/extension-1-read-H080-fixed-sync-return310-after-the-532-native-cycle-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "fd8391656b0a61c647790113cb98d3522800e918b4a2bbc75a7ad0de9fda08b0"
+  ],
+  "expected_parent_execution": [
+    48231524558,
+    148056342223,
+    "a4460e23d04dd6bca90cb9c297e4860c256e104f"
+  ],
+  "frame_access": [
+    "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
+    "132c9a63784384416d6436f1b3132eb8bb0e22afa6b2de5127694b89922228c5"
+  ],
+  "frame_request": [
+    "parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json",
+    "1f427b91de9e73f6156ed3b9f5d74296217ac79c9089f708396359ac1ebd4fad"
+  ]
+}

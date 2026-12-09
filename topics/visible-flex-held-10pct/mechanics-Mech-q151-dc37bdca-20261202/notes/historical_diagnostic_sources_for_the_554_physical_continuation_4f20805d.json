@@ -1,0 +1,125 @@
+{
+  "schema": "q151-historical-diagnostic-source-locations-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "The measured main tree has 140623 bytes remaining before the new 93785-byte return310 continuation and the already active calculation outputs. Keep existing complete sources at their immutable Git location and restore them by the existing page2 mechanism.",
+  "baseline": {
+    "commit": "f8a8836df7204266077fe6584df0da9d4ab47a85",
+    "engineering_bytes": 199859377
+  },
+  "source": "de90998d5c5f67f8eaebc627ba095501d972a193",
+  "registry_previous": [
+    48318,
+    "8de249cebc622278be5e7c38c5d6ed781472f3decb0e047e6f2d9dac99a68fe1"
+  ],
+  "registry_current": [
+    51457,
+    "9f6ebd802e2f3842dd8ffc6aa720bab462e6074d7c1226a4cfc3c3441d067906"
+  ],
+  "rows_previous": 152,
+  "rows_current": 163,
+  "all_previous_entries_unchanged": true,
+  "additional_sources": [
+    {
+      "path": "scripts/audit_remaining_completed_receiver_source_references_4f20805d.py",
+      "bytes": 24989,
+      "sha256": "da75f9442d5a5598da040c512de6239168863edc9cea860e1d04882366d8aeb5",
+      "git_blob": "3ee5d43f12a6e79877159fdc5fc5a843bc383123",
+      "location_bytes": 718,
+      "location_sha256": "7131ded3858f7c060d8dc24b189925785836d2e64630e9d8826bce6904209d3d"
+    },
+    {
+      "path": "scripts/contact_archive_audit_4f20805d.py",
+      "bytes": 18419,
+      "sha256": "d397e21b8e3f4cb2a69f40a8fc0ee7a189c2c0500863b268b9c3f6b4820bca99",
+      "git_blob": "77ecce446752222acd6375988637ca072cb5d679",
+      "location_bytes": 687,
+      "location_sha256": "40c76fb7b27504ea41a5167585666f20088e71c625fd0222d0cc84e2c49f8d96"
+    },
+    {
+      "path": "scripts/contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.py",
+      "bytes": 16989,
+      "sha256": "56a0af85113e99b29e85ce1c732ba518ddb4974ffc6cdba6d6dcd2cd816b58a2",
+      "git_blob": "0ff00b11d1ce9ebd59ea3fc99e472dcf253bc40d",
+      "location_bytes": 733,
+      "location_sha256": "1175b16d9ce292db9a05166a3a027be451ab2ebfb5c92427e9c0abccf71d97df"
+    },
+    {
+      "path": "scripts/extension_audit_4f20805d.py",
+      "bytes": 16072,
+      "sha256": "edbe64c911cab0850e6218d170f4dd1f4aba09ef4f0dcd82245c8023f2ac769f",
+      "git_blob": "f9a2e4edcbea0dc674653c5cf9c5f01941658f4c",
+      "location_bytes": 681,
+      "location_sha256": "a18c5e771075aed2ef6bd3801e8c3e5de258f28480bd2a11dee32db5bd749e8c"
+    },
+    {
+      "path": "scripts/audit_fixed_sample_storage_4f20805d.py",
+      "bytes": 14286,
+      "sha256": "680382dbde302d4e94c59be979ee7dc3aaff3b282c3b8612617c5018a6364eda",
+      "git_blob": "4dbdbb51ff76b3ae83a10b9872926181efd7669d",
+      "location_bytes": 692,
+      "location_sha256": "0653ce45b85b1746746b34ddd7e930d6082f25965069568628db2de09cb76c21"
+    },
+    {
+      "path": "scripts/contact_phase_nested_audit_4f20805d.py",
+      "bytes": 14007,
+      "sha256": "34a05484e4fce4dd3fa4fca9799f11ccf38760ec1068ab480609140d1e2f257f",
+      "git_blob": "0f368328f150e72e230d683e682a93a7d8d6a4d8",
+      "location_bytes": 692,
+      "location_sha256": "2909a00a0ee6fb5c7c49f901d9fcb7ad06e41ae812e3a6cedc1a5deab2e685bc"
+    },
+    {
+      "path": "scripts/free_paths_archive_fine_gate_4f20805d.py",
+      "bytes": 13549,
+      "sha256": "3cbda417b8c9061507e8688231e310bd7399fe9b123cf0c68102eea20ba65be6",
+      "git_blob": "82ceb70ff508571cdb88c7653e5d3355334bc99f",
+      "location_bytes": 694,
+      "location_sha256": "93b33a80cf1ec610c7f9f4eeb4912f79f12579f1b454dc59dca676cf08dcecea"
+    },
+    {
+      "path": "scripts/contact_yaw_pose_audit_4f20805d.py",
+      "bytes": 13464,
+      "sha256": "f78f635f9e6d832fe90153fa5446c7d06553c7309b6bb9653079c2b8fcf39ad5",
+      "git_blob": "e38829cfa7f528adc4bcd6e62d88a2ce9fe0ab99",
+      "location_bytes": 688,
+      "location_sha256": "da6bd3497acdcdbd9a9b998671a9b4b11a848f6a854b0cb75e0186c83bfdfa0b"
+    },
+    {
+      "path": "scripts/contact_fixed_sync_binary_reaudit_4f20805d.py",
+      "bytes": 8614,
+      "sha256": "7837bd5182972a757383466001f7b327ae259f6087f20687e1c2b9a12f7110d3",
+      "git_blob": "3a010c3de6c9f88a28e1d7afe47c000ef81915b5",
+      "location_bytes": 698,
+      "location_sha256": "ace5949b7f7c9f80f48701a4767ce08c6fa74c083ed450e827f345c865cca1e7"
+    },
+    {
+      "path": "scripts/contact_cycle_work_audit_4f20805d.py",
+      "bytes": 8605,
+      "sha256": "13fed7675383b57b082f3868b96bfbfddde3abd92c1c8d060ddde6784b5cd8a2",
+      "git_blob": "ac738eca9c573de4e20cf77739b0627f09b770fb",
+      "location_bytes": 689,
+      "location_sha256": "eae3a58df7597e4e900683b8b88a17b7fb16afec57771adfa27848f93911287e"
+    },
+    {
+      "path": "scripts/software_receipt_checks_4f20805d.py",
+      "bytes": 8792,
+      "sha256": "0dcd2b28e44bef5936661732af1c9b0cb4e68e0e0bc5da60229a1ea0a770411a",
+      "git_blob": "a5357731daf6b5f83564d37c3e95160ec68a0317",
+      "location_bytes": 688,
+      "location_sha256": "cbdb8d82e0066cdaaac7c1f244ba165f1b1bc99014a3355b80ec4d2d29f2c85b"
+    }
+  ],
+  "validation": {
+    "original_whole_small_UTF8_read": true,
+    "current_baseline_blobs_equal_original": true,
+    "workflow_explicit_source_mentions": false,
+    "workflow_blob": "afff7586c0c5c7e1a470a31cadd7a0fe8a4a6903",
+    "helper_changed_only_registry_bytes_and_sha256": true,
+    "original_322_entry_registry_unchanged": true,
+    "first_Step6_unchanged": true,
+    "actual_physical_workers_and_current_readers_unchanged": true,
+    "live_transport_receive_a45_left_unchanged": true,
+    "new_calculations": false,
+    "numerical_acceptance_changes": false
+  },
+  "scope": "Ordinary small text locations; no old source body is deleted from Git history, no file is split or encoded, no array is transmitted, and no scientific quantity is changed."
+}

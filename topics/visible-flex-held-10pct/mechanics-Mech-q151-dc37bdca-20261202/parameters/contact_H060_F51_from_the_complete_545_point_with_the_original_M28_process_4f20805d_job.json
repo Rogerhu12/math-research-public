@@ -1,0 +1,18 @@
+{
+  "name": "H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid",
+  "script": "contact_H060_F51_equilibrate_the_nonstationary_point_in_saved_physical_directions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json",
+    "--plan-sha256",
+    "025e173520e5cd797b85969a3120a3272623839e894e543fbc719959417ba407",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

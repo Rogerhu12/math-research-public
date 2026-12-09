@@ -1,15 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 553,
+  "batch": 554,
   "jobs": [
     {
-      "name": "H060-fixed-free80-mobile-F51-after-the-545-complete-8192-gradient",
+      "name": "H080-return310-eleven-steps-13-tiles-preserved-M20-frame",
+      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json",
+        "--request-sha256",
+        "ed75014750343c3c01ad745f69cfdb44bf77d172222d3ec7196fb79224e4d4bf",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid",
       "script": "contact_H060_F51_equilibrate_the_nonstationary_point_in_saved_physical_directions_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d.json",
+        "{task}/parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json",
         "--plan-sha256",
-        "61cf9faa442d872fc349ff07a5626cf482b4beb9ec43ebc4ec7631442d2f9487",
+        "025e173520e5cd797b85969a3120a3272623839e894e543fbc719959417ba407",
         "--cache",
         "{cache}",
         "--grid-dir",

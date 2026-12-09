@@ -1,0 +1,288 @@
+{
+  "schema": "q151-H080-return310-158311-frame-only-recovery-source-review-v1",
+  "status": "Prepared for review; no Python, material integration or physical execution was performed by this preparation.",
+  "actual_failure": {
+    "run_id": 48281265843,
+    "job_id": 148224247495,
+    "source_commit": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d",
+    "case": "H080-fixed-sync-return310-eleven-steps-and-13-tiles-exact-native-cycle",
+    "archive_id": 16272871612,
+    "archive_bytes": 4249345,
+    "archive_sha256": "4266d07cb7136891c8d94c9955831038b0c6eb9c798582b9c2e98c17c47df23d",
+    "reported_stop": "Original measured M20 input 15831115267 expired at load_field; no new material work was reported.",
+    "metadata_source": "Root official job/archive read, shared with this implementation owner."
+  },
+  "actual_continuation_binding": {
+    "baseline": [
+      "results/runs/48275867704/extension-1-read-H080-fixed-sync-return310-after-the-532-native-cycle-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "fd8391656b0a61c647790113cb98d3522800e918b4a2bbc75a7ad0de9fda08b0"
+    ],
+    "inner_request": [
+      "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_trial_tiles_inner_4f20805d.json",
+      "c861b424112d55cf6124b19bbcf101c423777c6914cd925492fb791bfd75d226"
+    ],
+    "parent_execution": [
+      48231524558,
+      148056342223,
+      "a4460e23d04dd6bca90cb9c297e4860c256e104f"
+    ],
+    "accepted_steps": 11,
+    "pending_trial_tiles": 13,
+    "failed_551_is_not_used_as_a_new_field": true,
+    "inner_request_unchanged": true,
+    "numerical_options_unchanged": true
+  },
+  "original_inputs": {
+    "original_manifest": {
+      "path": "results/runs/47309669649/extension-1-contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame/run.json",
+      "bytes": 19615,
+      "sha256": "819bbaff3a9e47e73eab7b8ce0dbd110e7a17ecfed67022a79260ef9b8db852c",
+      "git_blob": "d23748d25434e85dda51e69d9f8a9c48c58dbb47",
+      "ref": "4df9ca5679c831605dd8ee949b29d5231c1411e7"
+    },
+    "original_summary": {
+      "path": "results/runs/47309669649/extension-1-contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame/output/ritz_summary.json",
+      "bytes": 74438,
+      "sha256": "31fccbf6c0eadeb8137494022673c78ee3ec183451f5a528835ec2ebfeceb67a",
+      "git_blob": "5ddc2afb6ada0e144b63783ba7d3b649e11d1e4f",
+      "ref": "62be35c03c21b1729a9e89955b3b2e8e54d56ef8"
+    },
+    "phase_registration": {
+      "path": "parameters/contact_H080_sync_M20_return310_direct_material_phases_4f20805d.json",
+      "bytes": 5474,
+      "sha256": "2d25e4959c42f9977a787978bc3a467dfbbcaab9189fc463891eb34367de4226",
+      "git_blob": "ce6ca1e2a8ef316122ede387b1ac1fa785f532ba",
+      "ref": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d"
+    },
+    "consumer": {
+      "path": "scripts/contact_H080_measured_M20_phase_parent_4f20805d.py",
+      "bytes": 5622,
+      "sha256": "bf2f00e6b5e0ff3202fa7d6f4b39246e03ae551cc0765873a6bc1a1a22fac41a",
+      "git_blob": "0d443d9072a21caad0582538acd815af6096ef72",
+      "ref": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d"
+    },
+    "original_field_reader": {
+      "path": "scripts/contact_measured_finer_pad_field_4f20805d.py",
+      "bytes": 7969,
+      "sha256": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+      "git_blob": "f7eaab1299d19668830e441cf4a828f27bc0a90d",
+      "ref": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+    },
+    "donor_summary": {
+      "path": "results/runs/47303600032/extension-1-contact-H080-fixed-sync-return310-kp256-M16-to-M20/output/ritz_summary.json",
+      "bytes": 29207,
+      "sha256": "f2d47fc79c21570848fda3f565a839c22c8d16b868bff5d1d67992073b261a74",
+      "git_blob": "22b52c7103a3dc4fc2df8a634e112a8c6818c538",
+      "ref": "ee86c9704f5a3f457013fb6de7a0d0810e67d478"
+    },
+    "donor_manifest": {
+      "path": "results/runs/47303600032/extension-1-contact-H080-fixed-sync-return310-kp256-M16-to-M20/run.json",
+      "bytes": 16242,
+      "sha256": "c96ad19f1851791d72b297e16a7fda681434eeeb4dbcdd20c344eb877751cdc7",
+      "git_blob": "14944defa44660b01497a549aa0a859b21ca9962",
+      "ref": "ee86c9704f5a3f457013fb6de7a0d0810e67d478"
+    },
+    "later_phase_manifest": {
+      "path": "results/runs/47320763566/extension-1-contact-H080-fixed-sync-return310-M20-twelve-real-material-directions/run.json",
+      "bytes": 5873,
+      "sha256": "3522ca0c3152e3b6ffc17a760cceaa8805a623bad438fff8305f900776df59ec",
+      "git_blob": "141203478fce29be3495a559875c27419d186405",
+      "ref": "df575b3c2a00cd3c5d70800e93193d9885949227"
+    }
+  },
+  "bounded_evidence": {
+    "original_loader_readset": 59,
+    "unchanged_frame_files": 49,
+    "frame_file_total_bytes": 107976855,
+    "frame_members_registered_file_raw_shape_and_path_all_identical": true,
+    "whole_frame_identity": {
+      "A_sha256": "a3c52413ee804484107a2a3b8482a3376f6f3667120b632e675742f507922241",
+      "W_sha256": "b5ec45a8432db19d5c9cba7dbf84887b0bdc2f34b165d535db1aef77c0511bf4",
+      "H0_sha256": "748229e48a9c0e6537552689b7c35c2dfa074fc8beed18bbfa16174db9847123"
+    },
+    "donor_is_the_explicit_failed_registration_in_the_original_M20_producer_plan": true,
+    "donor_archive_is_actually_preserved_by_544": true,
+    "original_field_four_JSONs_fixed_git": true,
+    "large_detail_metadata_only": {
+      "path": "ritz_result.json",
+      "bytes": 103336,
+      "sha256": "e3c8c5534b25d686e16b81a3fb80a881dbf642f4f6039726c6befc857d2cf90c",
+      "connector_body_read": false,
+      "actions_reads_and_hashes_complete_original": true
+    },
+    "missing_endpoint_and_four_forces": [
+      {
+        "member": "completed/1b1646b35564fdd25cc1b0d70b6953e055f3d9ac5a94b0bc75c06ace66f1c11a.npz",
+        "bytes": 29540,
+        "npy_raw_payload_sha256": {
+          "d.npy": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "metadata.npy": "d4e5ea6a5838c636ce7b3d9d7da8c69da13dabdbd27c063a455c95d9cedfc481",
+          "x.npy": "0700257abad1b138a1009386523125e15ab7c8e3c9bc09e7c062dae7f37ad281"
+        },
+        "sha256": "1b1646b35564fdd25cc1b0d70b6953e055f3d9ac5a94b0bc75c06ace66f1c11a"
+      },
+      {
+        "member": "reference_arrays/shell_gradient.npz",
+        "bytes": 23404,
+        "npy_raw_payload_sha256": {
+          "values.npy": "d7bcf20c734227f95b26333ed48a8ed5e60da50a849b370cef0a599a4e052218"
+        },
+        "sha256": "7c9bf625d129a046b46675d9459213af843e6aa786cedb4fc53c0d4d5211ccc0"
+      },
+      {
+        "member": "reference_arrays/contact_gradient.npz",
+        "bytes": 16805,
+        "npy_raw_payload_sha256": {
+          "values.npy": "b655629e84c2e846a2be355f6bfaa44c90c686dc5bd56ef3fa5259413a9e97fe"
+        },
+        "sha256": "6c872a81caa0d350f8985cb68548bb39ac2ab44c3a8a837fec2b410fdd973110"
+      },
+      {
+        "member": "reference_arrays/contact_travel_gradient.npz",
+        "bytes": 219,
+        "npy_raw_payload_sha256": {
+          "values.npy": "29e81e97f9cff1eb4ce11717d972ca8678dd8f5c29a2751bed92489642d62990"
+        },
+        "sha256": "8184c0b3193486de15ef6d83ae635652a1151ad30740dc0f680b04fa4c3738a0"
+      },
+      {
+        "member": "reference_arrays/projected_total.npz",
+        "bytes": 23182,
+        "npy_raw_payload_sha256": {
+          "values.npy": "ed337c588b5f5b9a02e8804a10778c2cf1612a317c8dd38b80d7df894d2d1409"
+        },
+        "sha256": "12f275ab473c19bf54e505ab0371923bf7629744cf04b4f32cdc1261343b5ef2"
+      }
+    ],
+    "phase_archive_no_original_endpoint": true,
+    "phase_final_field_changed": true,
+    "phase_original_fixed_gap_travel_file_equal": true,
+    "all_49_live_array_reads_still_require_actual_new_execution": true
+  },
+  "why_the_consumer_can_be_narrowed": {
+    "base_x_use": "Only raw(base_x)==origin['x_sha256'] in one source-registration check; no downstream numerical use.",
+    "base_d_use": "No downstream use in read_parent.",
+    "old_gradient_use": "No downstream numerical use in read_parent.",
+    "numerical_inputs_delivered": "The same A/W/H0 arrays, verified from each original NPZ, each raw payload and each assembled whole-array hash.",
+    "historical_endpoint": "Exact original manifest payload identity, explicitly not a freshly read endpoint array.",
+    "current_field": "The original remainder reads the actual phase archive endpoint, d, current derivatives and natural borders; all those checks remain unchanged."
+  },
+  "consumer_replacements": [
+    {
+      "before": "    base,origin,root,prior,phys,base_x,base_d,frm,_,_=load_field(phase_plan,folder)\n",
+      "after": "    base,origin,root,prior,phys,frm,endpoint_registration=frame_access(phase_plan,folder)\n"
+    },
+    {
+      "before": "              and sf['original']==base['final'] and sf['augmented']==t['initial'] and raw(base_x)==origin['x_sha256']\n",
+      "after": "              and sf['original']==base['final'] and sf['augmented']==t['initial'] and endpoint_registration['x_sha256']==origin['x_sha256']\n"
+    }
+  ],
+  "runtime_scope": {
+    "installation": "After the original signed contact_H080_measured_M20_phase_parent import; patch only its read_parent module attribute in a context. If already imported, patch that exact same signed module.",
+    "caller": "The actual signed M24 pressure36 run imports read_parent locally; it therefore receives the scoped replacement.",
+    "other_registrations": "The wrapper delegates to the original function unless the original phase-plan path matches; the matching path also requires the exact original SHA.",
+    "exit": "Restore original module function; retained aliases call the original function after the context becomes inactive.",
+    "native_cycle": "The existing a8cc1407 context remains active outside this frame context. The actual original cycle is still supplied through its original archive/member boundary.",
+    "numpy": "No numerical module is imported by the new context before the original consumer import.",
+    "materializer": "Clone only original_identity/settings/check_backup/materialize. Globals differences are HERE, SCHEMA, ORIGINALS, REQUESTS. The original module is not changed."
+  },
+  "source_diff": {
+    "original_outer": {
+      "path": "scripts/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "bytes": 7339,
+      "sha256": "00f555994febb17209fe0cb5d0d702870d20f90eee9417a339f24d3e1568ee4f",
+      "git_blob": "9add01b3d1d5a0f0a1304c7c82c85a37d0cff6bf",
+      "ref": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d"
+    },
+    "original_pure": {
+      "path": "scripts/read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "bytes": 9914,
+      "sha256": "bee77307fb4298b2043e90c810c335183d917c060ab57238317ce52437f42f76",
+      "git_blob": "d3886efbf337fd6cb17bcce9f40b490bd51ac7a9",
+      "ref": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d"
+    },
+    "outer_context": {
+      "before": "    with native.original_cycle_access(a.out):\n        return legacy.run(child)\n",
+      "after": "    owner=dict(entry=entry(),request=ref,execution=mark['execution'])\n    with native.original_cycle_access(a.out), frame.original_frame_access(a.out,FRAME_REQUEST,owner):\n        return legacy.run(child)\n"
+    },
+    "outer_other_changes": [
+      "New actual schema/ORIGIN/STOP and helper/request references",
+      "settings validates the signed frame-access request and returns its module",
+      "origin separately records the true frame-access sources",
+      "No change to inner numerical request, legacy numerical function, options, previous field or marker"
+    ],
+    "pure_changes": [
+      "Actual new producer/schema/import and physical settings tuple",
+      "Validate actual frame delivery and donor proof with their original complete bytes; copy those two JSONs to the readback output",
+      "Keep a bounded provenance summary in the current-field receipt",
+      "The original inner checked_job/receive, accepted prefix, numerical sources and all scientific checks are unchanged"
+    ]
+  },
+  "outputs": {
+    "frame_delivery": "H080_return310_actual_M20_frame_delivery.json",
+    "donor_proof": "H080_return310_preserved_M20_donor_ZIP_proof.json",
+    "copied_frame_arrays_in_new_output": false,
+    "pure_copies_exact_complete_delivery_and_proof_JSONs": true,
+    "pure_actual_receipt_keeps_a_compact_summary": true,
+    "original_158311_zip_recovered": false,
+    "original_158311_zip_hash_verified": false,
+    "old_endpoint_bytes_reread": false,
+    "old_force_arrays_reread": false,
+    "original_load_field_executed": false,
+    "new_integrations_in_access": 0,
+    "new_equilibria_in_access": 0
+  },
+  "unchanged": [
+    "Original 11 accepted fields and their exact prefix",
+    "Original current direction and 13 saved material tiles",
+    "14979/11c966 three-column numerical worker and original request",
+    "Actual phase source, physical operator, current x/d and current derivatives",
+    "All original trial/Armijo/source/stationarity/face checks",
+    "2e-5 and 2% thresholds",
+    "Original native 15761737653 cycle registration"
+  ],
+  "files": [
+    {
+      "path": "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
+      "bytes": 24820,
+      "sha256": "132c9a63784384416d6436f1b3132eb8bb0e22afa6b2de5127694b89922228c5",
+      "git_blob": "56e15eacb1974606aa3f5872cb0098c620f9b8fc"
+    },
+    {
+      "path": "parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json",
+      "bytes": 28467,
+      "sha256": "1f427b91de9e73f6156ed3b9f5d74296217ac79c9089f708396359ac1ebd4fad",
+      "git_blob": "5df6911582e841f9c9a2627f98929b4b41356dd9"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
+      "bytes": 8208,
+      "sha256": "debff22666c37b647612da0a891d4b68d5aef9aaf05fafcb46ec5d68ec15cdcf",
+      "git_blob": "b63ec2bf9a9073b462e59ac08ff8ed922d976a62"
+    },
+    {
+      "path": "scripts/read_H080_fixed_sync_return310_with_preserved_M20_frame_and_native_cycle_4f20805d.py",
+      "bytes": 12684,
+      "sha256": "b40b8b7679ec005e355c67bc3d5a5c21284b548a9ef291ab146d63b685d83e50",
+      "git_blob": "2f29710bd23b6269b50e86da92eca299096093aa"
+    },
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d.json",
+      "bytes": 1930,
+      "sha256": "ed75014750343c3c01ad745f69cfdb44bf77d172222d3ec7196fb79224e4d4bf",
+      "git_blob": "e7e0920223c2935055d681272a7c2f74fb10caaf"
+    },
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eleven_steps_and_13_tiles_with_preserved_M20_frame_4f20805d_job.json",
+      "bytes": 610,
+      "sha256": "a99a7576632663cc4d2aaac9944b73a84e2f9eaace363500d04c8db7c330e195",
+      "git_blob": "30ed69f944f38c1b024fd1c6daa31a8a4390a2eb"
+    },
+    {
+      "path": "parameters/read_H080_return310_after_the_preserved_M20_frame_continuation_4f20805d_template.json",
+      "bytes": 1880,
+      "sha256": "3af25108c363fea26324afe2928aedbbb21c1e64b34edc355ed3d03b2d1f5434",
+      "git_blob": "00b1c154ffffd4b43f0fe7b3a4786ccf4dd6752e"
+    }
+  ]
+}
