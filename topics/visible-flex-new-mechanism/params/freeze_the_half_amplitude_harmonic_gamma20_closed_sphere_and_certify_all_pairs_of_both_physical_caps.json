@@ -1,0 +1,22 @@
+{
+  "source": "f888bec475f71e687c3acc549f66c06dd6e992cb",
+  "world_parent": 48324299863,
+  "original_capsule": 48304160070,
+  "exact_shoulder": 48316132272,
+  "uncertain_focal_replay": false,
+  "annular_focal_results": 48327135523,
+  "supported_amplitude": "1/2",
+  "comparison_radius": "101/100",
+  "include_planar_pole": true,
+  "all_changed_footpairs": true,
+  "actual_radial_comparison": [
+    [
+      48,
+      80
+    ],
+    [
+      89,
+      160
+    ]
+  ]
+}
