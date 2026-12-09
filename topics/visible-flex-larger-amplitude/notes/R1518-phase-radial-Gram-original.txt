@@ -1,0 +1,16 @@
+# The radial metric row costs finite material motion on a compensated angular orbit
+
+Let F0 be a registered initial closed immersion, D0 its image diameter. On a material polar disk 0<=r<=R, with q of period 2pi, take a reference radial graph S=(r e_r(q),f(r)) and
+Y=-k B(r)cos(kq)e_r+B(r)sin(kq)e_theta+u(r)cos(kq)e_z, k>=2.
+Let F_h(r,q)=Rot(-h)(S+beta Y)(r,q+h), including any fixed rigid placement; using -h in place of h also works. Assume the phase interval contains 0 and pi/(2k); a full sign exchange at pi/k includes them. Assume B=u=0 at r=0,R and kB'=f'u'. The latter equality makes the linear radial metric variation vanish, as it does for a radial Jacobi mode. The limiting r=0 quantities are taken in a smooth pole chart.
+
+Suppose one positive form g on the material surface obeys (1-epsilon)g<=I_h<=(1+epsilon)g for every h, with epsilon<1. Put e=2epsilon/(1-epsilon), and assume e<k^2-1. At any fixed r>0 evaluate the radial direction at q=0 at the two indicated times. Write t=f'. Its two squared lengths are
+ E_hi=1+t^2+beta^2(k^2 B'^2+u'^2),
+ E_lo=1+t^2+beta^2 B'^2.
+Indeed d_r S=(e_r+t e_z) before applying the constant ambient rotation, and its cross term with d_rY vanishes by kB'=tu'. Hence the variation is nonnegative and E_hi<=(1+e)E_lo. It gives pointwise
+ beta^2[(k^2-1-e)B'^2+u'^2]<=e(1+t^2).
+This argument requires just the two inequalities on this one material radial direction, including under a componentwise tolerance stated directly for the radial diagonal entry. Under a norm or chart convention controlling all directions only after comparison, use its effective quadratic-form tolerance in this statement.
+
+Let V=(beta sqrt(k^2-1-e) B,beta u); its Euclidean speed is bounded by sqrt(e) sqrt(1+t^2). Since V vanishes at both ends, integrating from the nearer end, in reference meridian arclength, bounds |V| by sqrt(e) L_ref/2 where L_ref=int_0^R sqrt(1+f'^2)dr. At every q, |beta Y|<=|beta|sqrt(k^2 B^2+u^2)<=k|V|/sqrt(k^2-1-e). The reference part is unchanged in the compensated motion, so every registered material displacement relative to F0 is at most k sqrt(e/(k^2-1-e)) L_ref. This bound also controls the full closed movie if the complement is fixed, or if the only moving pieces are disks of the specified type: take the largest bound over them. Taking the identity in E(3) proves the same upper bound for the material quotient.
+
+If f is monotone on [0,R], the triangle inequality gives L_ref<=R+|f(R)-f(0)|. The entire outer circle and the pole belong to the initial image with their exact reference positions since V vanishes at both ends. Therefore 2R<=D0 and R^2+|f(R)-f(0)|^2<=D0^2. On 0<=x=R/D0<=1/2 the function x+sqrt(1-x^2) is increasing, so L_ref/D0<=(1+sqrt(3))/2. For epsilon=10^-6 and k=2 these inequalities give delta_mat/D0<.002231. Larger k lower the factor. At general slope the bound in terms of L_ref still applies. The cost concerns the specified physical disk and its specified material phases only. An alternative whole movie joining the two polarized ends need not consist of these phases; a change of the material clock depending on the phase would also require a new argument.

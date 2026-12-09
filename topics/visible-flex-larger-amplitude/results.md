@@ -153,3 +153,7 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 ## R1517 — signed-curvature compatibility bounds a compact angular mode
 
 [Complete proof](results/R1517-single-mode-signed-curvature-and-phase-displacement-bounds.md),exact original9803b627. Polarized Jacobi endpoints have explicit II signs,including t=0;an exterior positive-K anchor handles improper ambient registration. Last-maxima inequalities bound the vertical k2 witness by.125D0 and the entire SPECIFIED compensated k>=3phase by<.137D0. Other k2 marks,approximate-g families and arbitrary other intermediate paths are not excluded. Nonlinear finite compact branches are outside the pure-mode physical ansatz. Full task open.
+
+## R1518 — two actual angular Gram values bound the complete pure-mode phase
+
+[Complete proof](results/R1518-two-phase-angular-Gram-bound-for-pure-mode-motion.md),unaltered radial original notes/R1518-phase-radial-Gram-original.txt. At the same label q=0 the phases0 andpi/(2k) give Glo=r²,Ghi=r²+beta²[(k²−1)²B²+k²u²]. One frozen angular row withrelativeepsilon implies entire materialquotient/D0<=k sqrt(2epsilon/(1−epsilon))/(k²−1),hence<.000943 at1ppm for everyk>=2. This needs noJacobiODE,monotonef,endpointvanishing orcurvaturesign. Different nonlinear immersions,time-dependent clocks andotherpaths remain outside scope. No scientific budget run/rerun;full task open.

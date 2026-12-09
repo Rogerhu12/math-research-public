@@ -74,6 +74,18 @@
           "d12a64ac78212ffaa5bb824eed38de16b3001986"
         ]
       ]
+    },
+    "R1517": {
+      "commit": "aef5cf349244fcd5759c5f073a806534a2badf5c",
+      "run": 48405690019,
+      "job": 148667195685,
+      "topic_bytes": 199885592,
+      "reads": [
+        [
+          "2026-12-09T21:09:13Z",
+          "5f30722a33fa6af8438f017b9101b1af8e57026e"
+        ]
+      ]
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -102,7 +114,9 @@
     "translated_meridian_pulse_source": "07e4492e6c936c4c14e0b94d4282e0ec6f9214b2",
     "translated_meridian_pulse_full4800plus18": "bb16cccb22b6713ba90a72af8ff81a837992612b",
     "translated_pulse_scope": "E=1 only;2204samplemarks>.2,zero combined sampledcurvature/support/macro passes;macro minCD16.6587.",
-    "next_speed_redistribution": "Fixed support and three exact moments integral f=integral f cosalpha=integral f sinalpha=0;full F/G and whole geometry remain unpaid."
+    "next_speed_redistribution": "Fixed support and three exact moments integral f=integral f cosalpha=integral f sinalpha=0;full F/G and whole geometry remain unpaid.",
+    "R1518_angular_proof": "7510cf77b0a3ed45c02f6e0f4824ff8f25763975",
+    "R1518_scope": "Two actual angular Gram rows alone bound whole specified pure-mode phase by<.000943D0 at1ppm;no Jacobi or monotonef assumption. Arbitrary nonlinear paths/clocks remain open."
   },
   "osc": {
     "whole_roof_proof_and_volume_source": "5273aaf13c35752f3ab6517f7abc57eedb2239b8",
@@ -194,5 +208,31 @@
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {
     "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun."
+  },
+  "administrative_second_extension": {
+    "prepared_blob": "cb99f6b7830fc960fc01d7154559b63972894c79",
+    "run": 48406453976,
+    "job": 148669938925,
+    "read": [
+      {
+        "head": "28eaa24c7d4a807463102e0ea3ea332a0de83a17",
+        "utc": "2026-12-09T21:12:42.103880+00:00",
+        "three_diffs_empty": true,
+        "returncode": 0
+      }
+    ],
+    "files": 93,
+    "old_rows": 1916,
+    "new_rows": 2572,
+    "validation": {
+      "current_previous": 175,
+      "new_whole_originals": 80,
+      "historical_stages": 118,
+      "all_passed": true,
+      "scope": "Administrative complete-byte restoration only; no scientific producer executed"
+    },
+    "metadata_recovery_bytes": 238321,
+    "topic_before": 199885592,
+    "topic_after_metadata": 199647271
   }
 }

@@ -518,3 +518,5 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 - 2026-12-09 Astra-larger-6b811939-20261207: R1516 exact global Gauss-normal/curvature-weight necessary tests;all4 original diagnostics explicitly numerical,six-module source closure retained;README readsd12a64ac78212ffaa5bb824eed38de16b3001986;full task OPEN.
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1517 exact single-mode endpoint sign/phase-size restrictions incl t=0 and improper-motion anchor;original proof retained,other paths left open;README reads5f30722a33fa6af8438f017b9101b1af8e57026e;full task OPEN.
+
+- 2026-12-09 Astra-larger-6b811939-20261207: R1518 two-phase angularGram bound givespuremode material<.000943D0 at1ppm;original radialproof retained;80whole-file identity restorations verified withzero science;README readc80ad0a59e67fe2b66d93586d6e71e0543949ae6;full task OPEN.

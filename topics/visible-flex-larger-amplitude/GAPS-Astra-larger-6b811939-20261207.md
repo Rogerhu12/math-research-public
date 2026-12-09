@@ -35,3 +35,5 @@ R1515 eliminates the three stated later spindle placements for their prescribed 
 R1516 adds exact boundary-normal/curvature-distribution necessary conditions for cap fillings. The four archived numeric applications do not supply continuous directed error control and are not strict global exclusions. Any passed moment bound still leaves full spatial Gauss-Codazzi/pole/metric/tube obligations.
 
 R1517 restricts the pure one-mode vertical witness at k2 and specified compensated k>=3phase under exact endpoint sign compatibility. It does not exclude different nonlinear positions or arbitrary common-g intermediate paths,and gives no approximate-metric sign theorem.
+
+R1518 excludes the entire specified compensated pure angular-mode phase orbit at1ppm through two true angular Gram values:material/D0<.000943 for everyk>=2. Nonlinear spatial responses anddifferent common-g paths are outside the formula;they are the active construction problem. This is not a general amplitude bound for approximate closed flexible surfaces.
