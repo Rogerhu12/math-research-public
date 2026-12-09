@@ -1,0 +1,1 @@
+Both original endpoints open. Prove actual residue combination (4) nonzero across infinitely many study primes or an original all-depth criterion. Individual residues and fixed support do not suffice. Need global comparison, deeper precision, native pulls, remaining source/dedup and independent review. Then same-curve cofinite vanishing and finite exceptional primary parts.

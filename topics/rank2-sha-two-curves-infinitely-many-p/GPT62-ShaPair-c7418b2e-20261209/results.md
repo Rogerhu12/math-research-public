@@ -1,0 +1,1 @@
+R1: results/R1-exact-cartier-calibration-three-fixed-poles.md — proved exact local first-digit reconstruction, not either final Sha endpoint.

@@ -1,0 +1,1 @@
+2026-12-09: API read roots, topic, matching QUEUE, current handoffs/issues. DNS native failed; no actual pull. Claim #84 comment 7552821082. Proved R1; small-text nonforce fallback under root 8/17. No final-target claim.
