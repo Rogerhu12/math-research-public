@@ -21,3 +21,9 @@
 未剥factorial的原C(6k)有线性窗正定Hankel块；物理双推测度原tame支撑得到全p增长与密度1近线性下界、完整Frobenius轨。原principal stride极限rank3恰usualSha有限，坏为rank0；不把多非零tame格之和视为非零，并注明Banwait先例。[完整证明](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)。
 
 实际同步：2026-12-09 19:44:45 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0fadc5c723aba35502aebac42b2d6ddf290fe7d8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：One alternating rational-point formula for every original one-prime class
+
+真两地Tate互反与任意深Kummer测试给同一λ_p交替MW公式，覆盖全部one-prime class及有限非零Sha；全q整数阶=v_pJ_q−h_p的正部，J_q只用三固定点约化，h_p=v_pλ_p仍由原系统定义。h_p无穷的研究p集合尚需独立上界。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:44:48 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **43a75d788b4638e770b096f6bfd182583d8a167d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
