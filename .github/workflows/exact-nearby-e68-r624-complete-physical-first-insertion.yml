@@ -1,0 +1,76 @@
+name: E68 complete physical northern first insertion
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/exact-nearby-e68-r624-complete-physical-first-insertion.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  independently-check-physical-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-complete-physical-northern-first-insertion.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-northern-signed-second-moment.mjs
+      - name: Actual partial checkout and pull, then immediate rule differences
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import subprocess,datetime,urllib.request,os,json,base64,difflib,collections
+          def g(*a):return subprocess.check_output(['git',*a],text=True).strip()
+          def api(path):
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=45) as r:return json.load(r)
+          head=g('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=g('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  old=base64.b64decode(api('/git/blobs/'+want)['content']).decode()
+                  new=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(old.splitlines(True),new.splitlines(True))),flush=True)
+                  raise SystemExit('Read changed rule differences before continuing')
+          prefix='topics/visible-flex-exact-nearby/'
+          expected={
+            'notes/2026-12-09-e68bc6c3-R624-complete-physical-northern-first-insertion.mjs':'69943d4e19658014d7856f96ad374fccc5e2f1c6',
+            'notes/2026-12-09-e68bc6c3-R624-northern-signed-second-moment.mjs':'fa9d030aa935e18c16a1b49418df8cedc6ef1f83'}
+          for path,want in expected.items():
+              got=g('rev-parse','HEAD:'+prefix+path)
+              if got!=want:raise SystemExit('Reviewed source changed '+path)
+              print('E68_REVIEWED_SOURCE',path,got,flush=True)
+          records=[]
+          for line in g('ls-tree','-rl','HEAD','--',prefix).splitlines():
+              before,path=line.split('\t',1)
+              mode,kind,blob,size=before.split()
+              if kind=='blob':records.append((path,mode,blob,int(size)))
+          total=sum(x[3] for x in records)
+          print('E68_TOPIC_CAPACITY',json.dumps({'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'commit':head,'tree':g('rev-parse','HEAD:'+prefix[:-1]),'files':len(records),'bytes':total,'remaining':200000000-total}),flush=True)
+          if total>200000000:raise SystemExit('Topic capacity exceeded')
+          groups=collections.defaultdict(list)
+          for path,mode,blob,size in records:
+              if mode=='100644' and ('receipt' in path or 'execution' in path or 'transcript' in path) and size>=10000:groups[(blob,size)].append(path)
+          duplicates=sorted([(size*(len(paths)-1),blob,size,paths) for (blob,size),paths in groups.items() if len(paths)>1],reverse=True)
+          print('E68_REMAINING_IDENTICAL_RECEIPTS',json.dumps(duplicates[:8]),flush=True)
+          PY
+      - name: Check the new exact first-insertion arithmetic
+        run: |
+          node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-complete-physical-northern-first-insertion.mjs
+      - name: Check the new signed-moment and physical-derivative arithmetic
+        run: |
+          node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R624-northern-signed-second-moment.mjs
