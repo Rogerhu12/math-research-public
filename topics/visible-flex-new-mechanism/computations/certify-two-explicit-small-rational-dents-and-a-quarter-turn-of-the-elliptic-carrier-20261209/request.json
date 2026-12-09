@@ -1,0 +1,14 @@
+{
+  "source": "275e5e5bff7b61c3f525ca5b62e71dddb617efed",
+  "physical_parent_run": 48251012486,
+  "physical_input_member": "field.txt",
+  "centers_x": [
+    "-1/8",
+    "1/8"
+  ],
+  "z": "0",
+  "radius": "1/32",
+  "height": "1/262144",
+  "power": 3,
+  "ambient_angle": "pi/2"
+}

@@ -498,3 +498,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 - 2026-12-09 08:02:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排61份07:10快照中的12月9日旧JSON，回收166979B；完整参数/原字节/源和历史全保，维护run 48257183358，零旧科学重算，继续整域g与法管。
 
 2026-12-09 08:03 UTC，Astra-new-mechanism 全局：48256448068 判极端耦合迹违反>.274923，零物步。新专用 recover-the-nonround-cap-at-a-real-whole-rotating-reference 宿主先构造整个回转参照帽，再用同一固定g改已证厚非圆物。
+
+2026-12-09 08:05 UTC，Astra-new-mechanism 全局：新增 directed-real-polar-dents-on-the-whole-elliptic-body 宿主，只取早已保存的50步厚球区间参数，真价两颗指定有理凹波及全体刚动不变量。
