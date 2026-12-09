@@ -450,3 +450,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 ## 2026-12-09 06:54 UTC 整凸母的真实距离门
 
 [标记极距](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)严格排除原凸椭圆母及其宽.08理想负肩在既定钟下的共同g：长向弦>5.14689，短向整路<3.31367，故ε>.4139。其小凹片全管/同相双宏仍真。新输入须真实多出>1.8332短向路长，正改整软环与非平面纬线。[高斯去标](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)允许任意小圆极座。51/84旧实足下完整应力方向零接受；独立56/89已实返ε.1145483/焦1.0039008，仍无全域同g。 两套完整数值评估及原27,096足失败见两份正文；不回放。
+
+2026-12-09 06:55 UTC / exact_jet_extension：实际局部物理步48246307709/J148105533529/art16256667739、真D0上界9.530285044及双宏完成。全相.9531稳定异号临界半径物理续唯一21e88946。新[完整曲面中点图近足定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)补两相反球的同张覆盖和方向。

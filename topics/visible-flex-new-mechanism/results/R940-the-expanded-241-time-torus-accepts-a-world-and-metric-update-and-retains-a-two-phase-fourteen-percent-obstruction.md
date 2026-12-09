@@ -4,7 +4,7 @@ The saved geometric parent is run 48234142864. Run 48236667424 supplied an indep
 
 The selected update is the second exchange proposal at step $1/16$. Its largest world and shared-metric coefficient changes are 0.0015437500 and 0.0019500000. The observed focal factor for working radius 0.955 fell from 1.0037100426 to 1.0021461484 and remains above one. The sampled ordered rolling factor is 0.9998251829. The separate 123 directed focal tests still pass, with upper bound 0.9971303835. The two harmonic-load pairs used phase indices (20,198) and (0,240), and their aggregate discrepancy fell from 0.0065807409 to 0.0035388061. The world-load directional derivative test had absolute error $1.76\,10^{-10}$.
 
-The endpoint certificate for this selected body gives $D_0\le9.5493838111$, $\delta_{\rm mat}\ge2.8979486282$ and $\delta_E\ge1.1443186431$. Thus its certified material-motion excess over $0.3D_0$ is at least 0.03313348487. The analytic positivity certificate for the added map gives a minimum correction factor of $1148425110878065401/1152921504606846976$.
+The endpoint certificate for this selected body gives $D_0\le9.5493838111$, $\delta_{\rm mat}\ge2.8979486282$ and $\delta_E\ge1.1443186431$. Thus its certified material-motion excess over $0.3D_0$ is at least 0.03313348487. The shared-metric correction has a recorded positivity lower bound of $1148425110878065401/1152921504606846976$.
 
 For the two endpoint phases at material 1724, use the rational tangent direction $(-67108864,-35694371)/67108864$. Direct contraction of the saved binary derivatives gives the ratio
 $$\frac{192884093981162792457088161442689651490821684832756}{145485680114027583155186895316521169679632008418961}.$$

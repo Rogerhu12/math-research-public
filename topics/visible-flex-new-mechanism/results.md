@@ -72,3 +72,6 @@
 - [R940 整个真实Cauchy硬区直径<8.862209](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)：同一Γ、固定高、两侧真肩至z9/20；16384真实连续角胞与解析框架预算，严格低于8.9，不含自由外帽。
 
 - [椭圆腰的两个标记极距](results/R940-the-pole-and-two-marked-waist-tips-force-a-large-distance-gap-on-the-otherwise-thick-elliptic-sphere.md)严格分离，同一凸母及其真短负肩追加任意软区重标仍须相对谱误>.4139。
+
+- [完整曲面两序近足球的中点图定理](results/R940-a-short-intrinsic-geodesic-protects-both-opposite-rolling-balls-via-one-midpoint-graph-without-a-reach-hypothesis.md)，在内距<πr/2、全焦≤1/r下直接分离。
+- [241相实际局部世界步与新初径](results/R940-the-first-supported-tangent-and-curvature-step-on-the-expanded-torus-reduces-its-certified-initial-diameter-and-stands-a-new-opposite-radius-test.md)及[上一步真实光滑共同密度](results/R940-the-new-smooth-common-density-nearly-attains-the-fixed-table-optimum-and-the-next-tangent-stretch-can-leave-focal-curvature-stationary.md)。
