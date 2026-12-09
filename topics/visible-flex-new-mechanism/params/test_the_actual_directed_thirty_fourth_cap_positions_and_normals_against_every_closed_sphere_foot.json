@@ -1,0 +1,13 @@
+{
+  "world": 48342171454,
+  "input_run": 48345040787,
+  "input_job": 148449676206,
+  "directed_input_artifact": 16306241127,
+  "sha256": "da5b098a5cc469e42d751afb7edbf316220bf4dafa2fab6e5acd5065e71855ca",
+  "source_commit": "7ae341f183875c7b20f5f10317360e22151d70fc",
+  "source": "r940_enclose_every_nonlocal_contact_of_the_thirty_fourth_gamma20_cap_and_check_each_retained_pair_by_an_integer_length_path.py",
+  "unchanged_rest": 48320036704,
+  "radius": "101/100",
+  "parts": 4,
+  "integer_material_denominator": 1048576
+}
