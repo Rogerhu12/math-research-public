@@ -1,5 +1,5 @@
 {
- "entry": "actual_coupled_area_physics.py",
+ "entry": "all_time_embedded_reference.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -748,13 +748,25 @@
   "actual_coupled_area_physics.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_price_true_area_normalization_on_both_the_new_registered_torus_world_and_the_shared_curvature_compatible_metric_while_repairing_actual_tube_contacts.py",
    "b8467dca703e15e9144448ce971998fc3604faec"
+  ],
+  "embedded_torus_realizable_metric.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compare_the_actual_area_normalized_four_step_torus_against_metrics_of_embedded_ring_tori_in_multiple_integral_markings.py",
+   "1058042b93ed29fe428098ab8fc2d457e03c56dc"
+  ],
+  "realizable_quartic_initial_comparison.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_fit_a_single_globally_realizable_reference_tensor_from_the_proved_initial_quartic_embedding_to_the_changed_torus_in_all_three_components.py",
+   "9591a3556177c2babd0a9fe70380a5769b6c6ebb"
+  ],
+  "all_time_embedded_reference.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_register_every_changed_torus_phase_to_one_area_constrained_embedded_quartic_reference_with_a_shared_affine_shape.py",
+   "c519780108684e536daddc210ce2f306da3524b2"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Normalize the full changed torus to its true initial area and repair the measured contact feet against the curvature-compatible comparison tensor",
+ "subject": "Fit one area constrained embedded torus and register every actual phase under exact endpoint material interpolation",
  "additional_previous": [
   [
    16179384245,
@@ -953,8 +965,12 @@
    "d8c461af061ab39e580f4bf97c5fa78eac08357956975a3c404da78eef4f9354"
   ],
   [
-   16256146504,
-   "9d9cc4811e3a2f1a6724a9bb12f65048598db5edc5a46b1518af068cdd2b88d7"
+   16254696750,
+   "cdb56a16ad1879ee450e70ab8dc4656468baa3459b06eef6310200f893f81ec6"
+  ],
+  [
+   16254104971,
+   "93528295a6652f1d1f4d942f122fc38b9553883907b71b25e652ed92aaf0a82d"
   ]
  ],
  "restore_members": [
@@ -1075,8 +1091,7 @@
   "complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz",
   "independent_new_physical_time_scale_and_normal_contacts_before_the_free_registration.npz",
   "bounded_ambient_world_and_the_complete_common_tensor_after_registered_material_elimination.npz",
-  "actual_independent_harmonic_character_periods_and_focal_normal_feet_after_the_registered_joint_world_step.npz",
-  "curvature_and_signed_gauss_compatible_registered_harmonic_targets.npz",
-  "full-positive-harmonic-targets-with-directed-gauss-and-positive-curvature-tests.json"
+  "full_three_grams_and_registered_coordinates_on_the_area_compared_four_step_torus_for_realizable_metric_design.npz",
+  "a_proved_embedded_single_torus_as_the_common_tensor_with_one_global_material_pullback.npz"
  ]
 }
