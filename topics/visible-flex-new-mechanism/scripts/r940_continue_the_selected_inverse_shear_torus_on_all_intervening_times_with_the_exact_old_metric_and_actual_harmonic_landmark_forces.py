@@ -21,7 +21,7 @@ def full_target(z):
     def correction(g,co):return surface.metric_correction(g,z,co.reshape(9,6,3),True)
     with np.load(one("true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz")) as c:
         h=correction(h,c['shared_metric_coefficients'])
-    with np.load(one("full-sparse-material-tensor-actual-97-phase-result.npz")) as c:
+    with np.load(Path("actual-first-full-tensor-step")/"full-sparse-material-tensor-actual-97-phase-result.npz") as c:
         h=correction(h,c['shared_metric_coefficients'])
     for tag in ("post-interval-contact-torus-continuation",join.shear.DISTRIBUTED):
         with np.load(one(tag+".npz")) as c:
