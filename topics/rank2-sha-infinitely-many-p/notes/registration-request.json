@@ -1,15 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "6afdfae5ab5abf7f0fcbe23db9239bee1650f743",
-  "supplements": [
+  "reviewed_commit": "1765b8e205a50096a503beba049122cf115a57c6",
+  "supplements": [],
+  "entries": [
     {
-      "number": 1542,
-      "source": "notes/2026-12-09-a-strict-gap-in-the-absolute-heights-of-at-most-five-native-coefficients-at-an-ordinary-prime.md",
-      "source_blob": "7033f792d532cd525eb41b5369c25172a6b174fc",
-      "result": "results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md",
-      "title": "原系数绝对高度的严格间隔与同曲线校准",
-      "summary": "对 $U/U^5$ 至多五个原系数形成绝对 projective 点，原单极的 Frobenius 平移给所有 raw 索引一致的 connected 赋值；反侧完整 measure 在每个 Galois 嵌入提供 $3m+O_p(1)$ 的分母。Wu 的 Hecke subconvexity 与原第四矩平均给平均 arch 损益：若 $h_p\\ge4$，高度/logN 的 limsup 至多 $2-2\\Delta$；若 $h_p<4$，liminf 至少 $2$，$\\Delta>0$ 无条件。另在同一E225/90上以不同旧字符的 $D^2G_4$ 构造同 trace、同 fifth-shift、同六旋及反侧分母但高度恰 $3\\log N/2+O(1)$ 的真校准。故尚须针对原五乘积及原角色的独立高度下界，通用trace性质不够。"
+      "number": 1543,
+      "source": "notes/2026-12-09-the-strict-adjoint-classes-over-one-division-point-of-a-fixed-rational-point.md",
+      "source_blob": "c8423d50d43256aee70ea3083d8603b742dad85e",
+      "result": "results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md",
+      "title": "固定有理点单个除点域上的原严格伴随类",
+      "summary": "固定 $R=(-6,3)$，在每个充分大 inert $p$ 的 $Y_{p,n}=K(p^{-n}R)$ 上，把原严格类经紧支撑扩张提升后投到 $\\alpha^2$。投影的核恰为 $M_n\\cap S_n[r_R]$，并含局部可消而 $r_R$ 本身不严格的情形。由固定点有限的局部 Kummer 深度 $e_p(R)$，所得像的长度至少 $b_pn-\\min(n,e_p(R))$，故第一层至少 $b_p-1$，渐近斜率至少 $b_p$。这把横向问题置于同一固定 1-motive 的除点塔；尚须对这一指定像给无穷 study primes 的独立上界。"
+    },
+    {
+      "number": 1544,
+      "source": "notes/2026-12-09-the-complex-analytic-rank-of-the-curve-with-coefficient-225-and-the-second-radial-period-of-its-native-fourier-kernel.md",
+      "source_blob": "6d07954b50c44ee3e32162e9bc26f0395bc391ab",
+      "result": "results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md",
+      "title": "原曲线解析秩二及原 Fourier 核的二阶径向周期",
+      "summary": "用原导子 24300、系数支持与 Hasse 界给纯手证 $\\Lambda_E''(1)>0$；原曲线的符号和已知非挠点另给前两零，故解析秩准确为二。唯一一次已完成的整数区间 Actions 另给 $352385849/10^6\\le\\Lambda_E''(1)\\le353008874/10^6$。原相反普通位 Fourier 核的完整残数 Mellin 和恰为固定非零倍的 $L(E,s)$；其二阶径向周期在每个 primitive CM 除点层的真实迹非零。该复径向二导尚须与原代数系数的绝对高度或原非整性相接；未当作通常 Sha 的无穷结论。"
     }
-  ],
-  "entries": []
+  ]
 }
