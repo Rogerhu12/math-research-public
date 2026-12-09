@@ -1,0 +1,22 @@
+{
+  "operation": "Preserve every December 7 and 8 JSON byte token while removing only string-exterior layout whitespace",
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_reclaim_only_layout_bytes_in_december_seven_and_eight_definitions.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261209-preserve-december-seven-and-eight-json-tokens-without-layout-whitespace.json",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "minimum_input_bytes": 2000,
+  "minimum_gain_bytes": 250000,
+  "maximum_topic_bytes": 200000000,
+  "scientific_runs_repeated": false,
+  "malformed_originals_preserved": true,
+  "ordinary_fast_forward_skip_ci_commits_only": true,
+  "exact_size_baseline_commit": "c8da8a3fc6f05504348a19f6d988e9b7004e110b",
+  "exact_size_baseline_bytes": 198529423,
+  "exact_size_baseline_native_run": 48236963113,
+  "exact_size_baseline_native_job": 148074328261,
+  "original_lexical_transform_source_blob": "91348539fb7f078469dd3adf3f763bba451f1780",
+  "scope": "Reuse the actual former lexical-preserving maintenance, now selecting only dated December 7 and 8 computation JSONs; all December 9 live configurations are excluded. No scientific program runs. No parameters, numeric tokens, strings, key order or array order change. Original bytes stay in the recorded ordinary parent. Real partial pull/rebase and both README checks remain mandatory. The existing native authorization and credential identity are unchanged; no connector quota is bypassed. The currently running dual-pull keeper configuration is explicitly protected even though its filename is dated December 7. Every actual pull head and README identity is retained even for a no-op.",
+  "protected_paths": [
+    "topics/visible-flex-new-mechanism/computations/20261207-actual-dual-partial-pull-continuation-during-the-free-positive-cap-joint.json"
+  ]
+}
