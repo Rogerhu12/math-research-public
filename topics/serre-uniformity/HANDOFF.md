@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148057238035 actual git pull --rebase：公2026-12-09T04:53:13Z已读bdb863966c98b79c4ab4d356f91c11a0fcb21580，私2026-12-09T04:58:03Z已读0e754dfc1d15672c44e6eed64944e26db61e23c2；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：endpoint_effective
+
+**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。在同一原half、同一signed F=Q(√εa)及真实已达共同指数m上，将sf(a)的8−δ无效下界加强为有效绝对C,c>0的sf(a)≥C m^(8+c)。共同marked四扭模中97的Frob=I+2E12给固定正密度β=+1类，非裂λ须q≥4m²；实际bad primes逐个用q≡±1(modm)删去。对非负A=1*(βλ)及有号B=β*λ，cube-free Burgess与固定β hyperbola给有效B(x)=o(x/logx)。三不交prime窗口和u≤x^θ使分解唯一，正计数增益log(1/θ)压过负项，固定域有效Chebotarev含例外实零界，无Siegel下界。全部常数可计算；仍仅为移动sf(a)下界，不把大端点或绝对p界说成完成。
+
+根完整读审6ec58b92e92b69f996839c6eb243cfaaa9d61686，另两位全文复核；97三二扭点的half criterion独立模运算确认。核对Burgess cube-free参数、星删Euler因子、u/r0/r1/r2的唯一分解、真实±1坏素数删除及三窗口常数对θ的依赖；根已读Heath-Brown arXiv1203.5219式(1)/one-interval theorem、Lagarias–Odlyzko无条件Th1.3–1.4固定域有效阈值，主文补精确primary链接。旧4与8−δ保留为中间步骤。
+
+本次实际同步：run48167530304/job148077214810 actual git pull --rebase：公2026-12-09T05:40:49Z已读993253e819efd0a796df95cf3242b76b0e5401f5，私2026-12-09T05:40:57Z已读366a881a2b1af90fda3094fde8d3609880a7c465；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
