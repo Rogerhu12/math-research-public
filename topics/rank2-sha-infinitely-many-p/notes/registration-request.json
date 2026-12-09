@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "e65991393b1d7677815dd29e1d9f5093dbc8e7a6",
+  "reviewed_commit": "e2f304c1e3e2083e43d728e68a0d3bfb702afacc",
   "entries": [
     {
-      "number": 1479,
-      "source": "notes/2026-12-09-a-nonzero-first-angular-moment-in-the-split-ordinary-table-and-its-derivatives-along-the-quinary-apartment.md",
-      "source_blob": "6dc5b420f667375d2878c31667c105975a8b09a0",
-      "result": "results/R1479-a-nonzero-physical-first-moment-and-unbounded-quinary-logarithmic-frequencies.md",
-      "title": "真实一阶角矩非零与无界五进对数频率",
-      "summary": "固定π1296=π−48的完整12维旧三型e0/e′0，真tame ±1分支保ω、δ号和普通parent；手工E1尾界证E1296解析rank1，P0非挠，η(3z)^8高因子中心正。CST双原始Gauss与同Katz分支接BDP，得M1(e0)=−M−1(e′0)≠0，仅保origin非零单位不宣称代数比例。qs=1+sj的真实J′(0)=−M1，norm5固定q的深偶幂给非零除幂极限；若5环频率有限则smooth contragredient与a5=0迫even值零或定模，矛盾，故真实5导子无界。此M1在非平tame分支，仍须原225标记的真正桥接。"
+      "number": 1480,
+      "source": "notes/2026-12-09-the-angular-residues-of-all-mixed-hamilton-shells-on-the-full-split-ray.md",
+      "source_blob": "6164cd59724395dab3a45f7d2ed418d0a22a3ed7",
+      "result": "results/R1480-all-depth-mixed-hamilton-residues-and-the-full-ray-coordinate-involution.md",
+      "title": "全旧射线坐标对换与所有混合层的真角残余",
+      "summary": "真有理四元数I逐坐标交换λ/λbar赋值，保Hurwitz格、primitive及完整旧权，故全旧split射线的V_N在所有N上均为unit。J=b I b^-1保每个坐标赋值、翻w并固定−Nx/(2Ny)，全部异常右列因而逐项相消，去掉R1477安全坐标假设。两left帽保真初值和零总权，任意n⊥ℓ、d≥1给V_nℓ^d/V_n²=Vℓ^[c(n)B_d]于完整Fℓ×；B_d模ℓ−1就是#E(Fℓ^d)/#E(Fℓ)。全混合塔仍同一个native残余，非零私素必在别的旧射线。"
     }
   ]
 }
