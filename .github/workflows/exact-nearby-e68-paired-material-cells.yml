@@ -48,6 +48,7 @@ jobs:
           github-token: ${{ github.token }}
           name: signed-angular-sweep-partition
           path: ${{ runner.temp }}/original
+      # Pin each previous measured interval before pricing its newly available neighbors.
       - id: inventory
         run: python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_layered_cell_cover.py plan "$RUNNER_TEMP/original" "$RUNNER_TEMP/new-map"
       - uses: actions/upload-artifact@v4
