@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_nonreal_neighbour_norm-5909b4fcffb2.md](notes/2026-12-08-GAPS-before-mordell_nonreal_neighbour_norm-5909b4fcffb2.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_heegner_marked_line-90197efc260a.md](notes/2026-12-08-GAPS-before-original_heegner_marked_line-90197efc260a.md)；未付量词均保留。
 
-**R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences**（已证明）：[完整证明](results/R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences.md)。四固定原B_r=Z^p>1令δ=r mod3、V_r=(r²+δr+1)/3，原非实邻元β=(r−δζ)/√−3给reference k内真norm-one R_α。所有α|β的非scalar-square污染有原单图预算；rough u逐位同相位，R_{γu}≡±Rγ^(u mod√−3)。与先前整数邻元的精确小剩余合用、在d处以奇CM端保非零二挠排负号，得min(loglogp,logP⁻V_r)≪1+(r/p)²。固定r≤Dp时V_r必有非平凡有界全小因子m₀及互素m₁>1、P⁻m₁≥c logp，所有中间divisor norms禁；因此V_r为任意素数幂的全部固定比例支排。小范数有限值由固定genus4 fibre product完整证明，当前该强化常数可无效。原R1418高阶scalar质量不重计；双种因子都在的余支未排。
+**R2119-an-original-heegner-trace-at-every-strict-place-of-its-marked-selmer-class**（已证明）：[完整证明](results/R2119-an-original-heegner-trace-at-every-strict-place-of-its-marked-selmer-class.md)。原K=L∈{Q√−3,Q(i)}、实际P=p^a的真mark，经order e|12比较角色，在指定degree e域上给原E及L-twist两有限Selmer类，exact阶p^{a−t}、全部真pole处strict0。e≤2时落原有理两twist：任合格basic Heegner迹满足p^t y在strict处P可除；rank C(Q)=0强p^{a−t}|index。更强p^mTδ(R)=u p^tδ(y)在全局以同一unit成立，付所有地方的clipped exact order及实际除点域相同，未假塔或Sha=0。首层两twist的真Heegner点若在共同局地商中皆非零却共线，迫R全局p可除，故在已付primitive行排p，含D=1、own-unit；局地非零自证两点非挠及primitive。BFH/GZ在analytic rank0/1付可指定有限split集合的非挠迹，未付modp单位。§6原估值/固定方向惯性表精确识别e>2，保留该余支；仅用normalizer包含，own-p惯性给Cartan index≤3与−I平方，未假满像。
 
 ## 2. 仍须证明的原命题
 
@@ -45,6 +45,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 
 [两个三次式的精确分母](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)给所述秩一与原点指标假设下的局部深度等式和独立素值型；R2054已排全部非整输入并给该整支绝对p界，R1837的R=p亦处理整支，故不新增首层覆盖。
+
+
+
+[原Heegner迹的同一Kummer线](results/R2119-an-original-heegner-trace-at-every-strict-place-of-its-marked-selmer-class.md)现给K=Q√−3/Q(i)的真finite-Selmer消费者。e≤2时原两twist的真实Heegner点受全局同一unit及每处阶测试；非零共线两点在primitive行排p，包括整J/own-unit。e>2、所有basic迹高p含量、未有局地冲突及analytic rank≥2仍保留；finite Sha本身未将首层类提升为Mordell–Weil类。
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 
