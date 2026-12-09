@@ -1,0 +1,59 @@
+name: Price true flux from both physical edges and select a compatible frozen radial metric
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/screen-and-refit-the-two-physical-end-fluxes-before-freezing-the-elliptic-target-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_analytic_elliptic_waist_and_round_polar_disk_with_its_own_soft_physical_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_deform_two_complete_meridians_and_the_whole_nonplanar_annulus_between_an_elliptic_waist_and_a_round_pole.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_changed_elliptic_meridians_directly_from_the_true_shoulder_with_focal_support_and_full_angular_metric_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_one_curvature_compatible_rotational_metric_and_two_certifiably_invertible_shears_on_the_real_elliptic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_screen_the_true_two_ended_gauss_codazzi_flux_and_freeze_a_matched_area_bounded_curvature_target_on_the_elliptic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_read_the_directed_perimeter_of_the_actual_elliptic_clock.cpp
+            /topics/visible-flex-new-mechanism/computations/screen-and-refit-the-two-physical-end-fluxes-before-freezing-the-elliptic-target-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48245546560
+          name: actual-new-analytic-elliptic-waist-and-complete-rotational-polar-seed
+          path: shoulder
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249465131
+          name: actual-knot-checked-nonconvex-elliptic-waist-sphere
+          path: world
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48253422435
+          name: actual-curvature-compatible-radial-target-and-globally-positive-material-chart
+          path: compare
+      - name: Recover the exact length and screen the frozen comparison before refitting its physical area
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          export OPENBLAS_NUM_THREADS=1
+          g++ -std=c++17 -O2 -ffp-contract=off 'topics/visible-flex-new-mechanism/scripts/r940_read_the_directed_perimeter_of_the_actual_elliptic_clock.cpp' -o perimeter
+          ./perimeter > R.txt
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_screen_the_true_two_ended_gauss_codazzi_flux_and_freeze_a_matched_area_bounded_curvature_target_on_the_elliptic_sphere.py' 'topics/visible-flex-new-mechanism/computations/screen-and-refit-the-two-physical-end-fluxes-before-freezing-the-elliptic-target-20261209/request.json' world/latest-complete-knot-checked-elliptic-sphere.npz compare/actual-reach-compatible-elliptic-cap-target-and-two-material-shears.npz shoulder/elliptic-common-shoulder-one-position.npz R.txt frozen-selection
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-end-flux-screen-and-the-selected-frozen-elliptic-cap-target
+          path: frozen-selection/
