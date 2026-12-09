@@ -115,6 +115,8 @@ def main():
         val,loc=extrema(data,q,J)
         # This single dyadic scalar is shared by the whole domain/time.
         scale=(val[0]+val[1])/2;C=np.rint(Q*scale*J).astype(np.int64)
+        reserve=int(np.minimum(C[:,0]-abs(C[:,1]),C[:,2]-abs(C[:,1])).min())
+        if reserve<=0:raise ArithmeticError('rounded integer SPD control failed')
         eig=np.linalg.eigvalsh(sym(C.astype(float)/Q))
         if eig[:,0].min()<=.001:raise ArithmeticError('nonpositive common control')
         wr,wl=extrema(data,q,C.astype(float)/Q)
@@ -123,7 +125,7 @@ def main():
         print('true full positive fixed-material tensor after physical step',step,wr,hv,hist[-1],
               eig[:,0].min(),sites,flush=True)
         records.append(dict(step=step,work=wr,held=hv,exchange=hist,material_witness=sites,
-                            min_control_eigenvalue=float(eig[:,0].min())))
+                            min_control_eigenvalue=float(eig[:,0].min()),integer_diagonal_dominance=[reserve,Q]))
         coeff.append(C.reshape(*SIZE,3));witness.append(sites);groups.append(hist)
     np.savez_compressed(o/'one_common_positive_dyadic_metric_per_actual_released_start_world_step.npz',
       step=starts,C=coeff,denominator=Q,size=SIZE,working_time=tt,held_time=hh,witness=witness)
