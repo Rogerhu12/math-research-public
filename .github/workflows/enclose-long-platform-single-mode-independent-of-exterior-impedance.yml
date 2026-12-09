@@ -1,8 +1,8 @@
-name: Verify the selected chiral polar cap at arbitrary material locations
+name: Resolve one complete position on the chiral negative shoulder
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-verify-the-arbitrary-point-jet-interface-of-the-selected-spectral-chiral-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261209-resolve-the-whole-free-chiral-shoulder-by-one-angular-primitive-position.json
 permissions:
   contents: read
   actions: read
@@ -14,7 +14,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_spectrally_extended_chiral_cap_at_arbitrary_material_points.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_actual_periodic_angular_tangent_before_differentiating_the_single_chiral_shoulder_position.py
             /topics/visible-flex-new-mechanism/scripts/r940_extend_the_actual_chiral_terminal_two_jet_by_angular_decay_before_solving_the_complementary_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_develop_the_long_chiral_terminal_curve_and_its_free_waist_variations_before_filling_the_complete_polar_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py
@@ -28,27 +28,15 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
-            /topics/visible-flex-new-mechanism/computations/20261209-verify-the-arbitrary-point-jet-interface-of-the-selected-spectral-chiral-cap.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48423399787
-          name: chiral-cap-with-a-periodic-developed-negative-strip
-          path: parent
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48431743326
-          name: angle-resolved-all-jet-physical-chiral-cap
-          path: parent/terminal
+            /topics/visible-flex-new-mechanism/computations/20261209-resolve-the-whole-free-chiral-shoulder-by-one-angular-primitive-position.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_spectrally_extended_chiral_cap_at_arbitrary_material_points.py topics/visible-flex-new-mechanism/computations/20261209-verify-the-arbitrary-point-jet-interface-of-the-selected-spectral-chiral-cap.json parent report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_integrate_the_actual_periodic_angular_tangent_before_differentiating_the_single_chiral_shoulder_position.py topics/visible-flex-new-mechanism/computations/20261209-resolve-the-whole-free-chiral-shoulder-by-one-angular-primitive-position.json report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: arbitrary-chiral-location-jet-and-member-provenance
+          name: angular-primitive-physical-chiral-shoulder
           path: report/
