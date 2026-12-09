@@ -177,3 +177,7 @@
 2026-12-09 18:11:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：A rank-one Robert norm ideal and the full class-group quotient dual to the original rational Sha。真正直接加权 transfer 的 Robert 单位由共轭 Katz 值和秩一公式证明非零，在原单侧塔给 norm-compatible ideal 及准确 p^{n−O_p(1)} 的严格 MW 读数；保留全部 ambiguous norm unit 后的完整 first-augmentation 商，其有理对偶恰为原 V_p Sha。完整源稿已逐字收录正式证明。
 
 2026-12-09 18:18:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：The original integral Galois difference on simultaneous opposite division towers。用同一固定 G 和共同相容 CRT 除点，将全体单塔四阶门准确提升为真正混合塔的对角整差分；支付全部 parent Euler 因子、其他 wild 分量的整可逆性及真实 ρ_i 迹，相容三级原像均为实际 S 整数。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:18:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552。原完整 unary theta 的 canonical isogeny trace 给原中心准确6p阶 Cartier 零；节点极界、Riccati 方程及真实 trace 第一变分消去所有未知 Frobenius/Hodge 项。原 N_p(0) mod p 成为同一固定旧标记函数、单个 Jacobi–Padé 行、短补周期对数的两个明确有限域系数之差，所有除p边界保留。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 18:18:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
