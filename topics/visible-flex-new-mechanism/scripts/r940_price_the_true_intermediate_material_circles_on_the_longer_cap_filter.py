@@ -50,18 +50,25 @@ def main():
     for j in (2,3):
         m=j*j; coeff=arb(m*(m-1)).sqrt();aa,bb=cfg['ninth'][str(j)]
         ratio=A(aa).union(A(bb));right=arb(1)
-        for r,h,w0,w1,kind,si in reversed(legs):
+        for si in range(9,-1,-1):
             if si<2: Q= wf if si==0 else (wf*rows[0][3]).sqrt()
             else:
                 rs,hs,H,L=rows[si-2];Q=coeff*H*A(hs)/A(rs)**2
-            sec={}
-            M=core.one_leg((A(r),A(h),w0,w1,kind),j,Q,knots,flat,N,sec)
-            x=ratio/Q;mid=x.mid();den=M[0]+M[1]*x
-            assert abs(den).lower()>0
-            for k,matrix in sec.items():
-                rad=r+h*F(k,8)
-                addresses.setdefault(rad,{})[j]=right*(matrix[0]+matrix[1]*x)
-            ratio=Q*((M[2]+M[3]*mid)/(M[0]+M[1]*mid)+core.symmetric(core.arabs(x-mid)/abs(den).lower()**2))
+            stage=core.ident()
+            x=ratio/Q;mid=x.mid()
+            for r,h,w0,w1,kind,idx in reversed(legs):
+                if idx!=si:continue
+                sec={}
+                M=core.one_leg((A(r),A(h),w0,w1,kind),j,Q,knots,flat,N,sec)
+                for k,matrix in sec.items():
+                    rad=r+h*F(k,8)
+                    part=core.product(matrix,stage)
+                    addresses.setdefault(rad,{})[j]=right*(part[0]+part[1]*x)
+                stage=core.product(M,stage)
+            den=stage[0]+stage[1]*x
+            if not(abs(den).lower()>0):
+                raise ArithmeticError(f"nonzero whole stage {si}, mode {j}: {den}")
+            ratio=Q*((stage[2]+stage[3]*mid)/(stage[0]+stage[1]*mid)+core.symmetric(core.arabs(x-mid)/abs(den).lower()**2))
             right*=den
         for rad,vs in addresses.items():vs[j]/=right
     outrows=[];best={}
