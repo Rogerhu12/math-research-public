@@ -278,3 +278,11 @@ root完整读已成两元6412B正式：whole a−a0经两个least-square延拓�
 原生actualpull 2026-12-09T22:12:24.848972+00:00，origin/main 3ceae489f192b825dae45820a67bfa17e49d1dae；local rebased HEAD 8208b2ca2b82866b769a6ded5d8fc14631332852。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T22:12:45.101629+00:00，origin/main aab217ecaa3932c60e77d8184a6375a9e772714c；local rebased HEAD 4de40c20055e4b5eab48228c08b501fa21355350。两README逐blob核原同，无新差异。
+
+原97段完整291个SHA逐记录齐：新L/U与旧L段内42730/42728/42729，合并双帽7859/7856/7859。仅1677–1717和2790–2834段内各L−U=1；新旧lower仅2790段增1。实际run48412490971/j148691573272于21:44:25.390132@a3796a8d双规原同，root原文/新正式已读；这不是actual B的近核数结论。
+
+原生actualpull 2026-12-09T22:12:59.430293+00:00，origin/main f6585dc4b254c4781c1441e0b3511159ea59ae3d；local rebased HEAD f6585dc4b254c4781c1441e0b3511159ea59ae3d。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:13:23.615359+00:00，origin/main c1858fc2aa9ceccca490738faa07ca50f6746913；local rebased HEAD 65139861b31ba66576d419c0df492d28ffb3ffc8。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T22:13:40.518482+00:00，origin/main b638099b58c20e1ca0f79e23e6444a7ae802ccea；local rebased HEAD 92af8a26c34451a2964ed77e809ffa332101e14e。两README逐blob核原同，无新差异。
