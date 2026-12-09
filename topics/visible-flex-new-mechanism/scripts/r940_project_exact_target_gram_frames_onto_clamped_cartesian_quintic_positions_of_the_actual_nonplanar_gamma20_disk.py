@@ -124,8 +124,22 @@ def proposal(d,v,g,x,q,h,learned):
     y=u.x if u.success else z.x
     return (y[:k],y[k:k+nc],y[k+nc:N],float(z.x[-1])),z.message
 
+def whole_axes(bank,w,x):
+    # Retain the entire material radius on both actual mirror curves, neighbouring rays on
+    # both sides, and every radial polynomial seam. The previously missed point had r=.47444.
+    rr=np.unique(np.r_[np.linspace(.0006,.9999,813),np.clip(1-w.C.s/w.S,.0002,.99995)])
+    u0=np.unique(np.r_[0.,.001,.003,.006,.012,.022,.035,.052,.074,.1])
+    u0=np.r_[u0,np.pi/2-u0];r,u=np.meshgrid(rr,u0,indexing="ij")
+    bank.add(w,x,w.S*(1-r.ravel()),u.ravel())
+
 def main():
-    start=time.perf_counter();w0,sh,H,x,q0,q1,q,h,reg,data=restore();shear=prior.parent.Shears()
+    start=time.perf_counter();original,sh,H,x,q0,q1,q,h,reg,data=restore();shear=prior.parent.Shears()
+    [r]=list(Path("actual-moment").rglob(physical.OUT+".json"));saved=json.loads(r.read_text())
+    active=saved["geometry"]["worst_focal_s_u"]
+    w0,x,oldbank,oldg,newcenters,recovery=prior.repair_parent(original,x,sh,q,(H,h),reg,q0,q1,shear,
+                                                              known_foot=active,additional_bank=whole_axes)
+    del oldbank,oldg
+    print("INITIAL GLOBAL AXIS FOCAL RECOVERY",json.dumps(recovery,separators=(",",":")),flush=True)
     base=current.Evaluator(w0,H,reg,q0,q1,shear,48,88,False)
     fields,report=fit(base,Quintic(),x,q,h)
     del base
@@ -138,12 +152,12 @@ def main():
     f=F(s,u);fd=float(max(np.max(abs(ds[:,[0,1,2]]-f[:,[1,3,4]])),np.max(abs(du[:,[0,1,2]]-f[:,[2,4,5]]))))
     if fd>2.e-5:raise ArithmeticError(("true C2 projected shape",fd))
     d=current.Evaluator(w,H,reg,q0,q1,shear,58,108,True);v=current.Evaluator(w,H,reg,q0,q1,shear,91,158,False)
-    bank=latest.Bank(w,x);physical.radial_bank(bank,w,x)
+    bank=latest.Bank(w,x);physical.radial_bank(bank,w,x);whole_axes(bank,w,x)
     g=current.short.Geometry(w,sh,313);s,u,k=bank.top(100);s,u,k=latest.refine(w,x,s,u,12);bank.add(w,x,s,u);current.local.append_stations(g,s,u)
     money=physical.CompleteDisk(w,H.rad,48,92)
     initial=v.evaluate(x,q,h);am=money.evaluate(x);g0=g.values(x);g0["balls"]=g.balls();hist=[]
     print("COMPLETE CLAMPED STIEFEL RESTORATION",json.dumps(report,separators=(",",":")),fd,initial,flush=True)
-    for it in range(8):
+    for it in range(8 if recovery["actual_final_focal"]<.9998 else 0):
         b=d.evaluate(x,q,h);bh=v.evaluate(x,q,h);delta,msg=proposal(d,v,g,x,q,h,len(fields))
         if delta is None:hist.append(dict(ok=False,status=msg));break
         dx,dq,dh,pred=delta;Y=bank.delta(w,dx);accepted=False;trials=[]
@@ -170,11 +184,12 @@ def main():
     ms=physical.CompleteDisk(w,H.rad,79,154).evaluate(x)
     geo=current.short.Geometry(w,sh,323);s,u,k=bank.top(96);s,u,k=latest.refine(w,x,s,u,14);current.local.append_stations(geo,s,u)
     stats=geo.values(x);stats["balls"]=geo.balls()
-    n0=w0.prior.prior.n;n1=w0.prior.n
-    data.update(world=x[:n0],quintic_world=x[n0:n1],latest_curvature_coefficients=x[n1:w0.n],
+    n0=original.prior.prior.n;n1=original.prior.n
+    data.update(world=x[:n0],quintic_world=x[n0:n1],latest_curvature_coefficients=x[n1:original.n],
+                curvature_repair68_centers=newcenters,curvature_repair68_coefficients=x[original.n:w0.n],
                 stiefel_clamped_cap_coefficients=fields,stiefel_amplitudes=x[w0.n:],second_pair_disk_shears=q,target=h)
     np.savez_compressed(OUT+".npz",**data)
-    record=dict(parent=48352936532,initial=initial,initial_geom=g0,final=final,area_and_flux=ms,geometry=stats,
+    record=dict(parent=48352936532,geometric_recovery=recovery,initial=initial,initial_geom=g0,final=final,area_and_flux=ms,geometry=stats,
        minimum_shear=shear.directed_lower(q),target_K=H.curvature(h)[0],geometry_search=float(max(k)),spatial_difference=fd,
        inner_projection_iterations=report,accepted_history=hist,seconds=time.perf_counter()-start)
     Path(OUT+".json").write_text(json.dumps(record,separators=(",",":"),allow_nan=False))

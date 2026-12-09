@@ -75,8 +75,9 @@ def make_step(d,v,b,g,x,q,h):
     if not sol.success:return None,sol.message
     z=sol.x;return (z[:k],z[k:k+nc],z[k+nc:-2],z[-2:].tolist()),sol.message
 
-def repair_parent(w,x,sh,q,h,reg,q0,q1,shear):
+def repair_parent(w,x,sh,q,h,reg,q0,q1,shear,known_foot=None,additional_bank=None):
     truth=current.short.Geometry(w,sh,301);first=truth.values(x);su=first["worst_focal_s_u"]
+    if known_foot is not None:su=known_foot
     uu=float(np.arctan2(abs(np.sin(su[1])),abs(np.cos(su[1]))))
     bank=latest.Bank(w,x)
     # Include the two material axes and nearby rays at the current quintic polar-gate radii.
@@ -84,6 +85,7 @@ def repair_parent(w,x,sh,q,h,reg,q0,q1,shear):
     rad=np.unique(np.r_[np.linspace(.070,.32,141),np.linspace(.004,.07,25),1.-su[0]/w.S])
     edge=np.unique(np.r_[np.linspace(0,.052,14),np.pi/2-np.linspace(0,.052,14),uu,np.linspace(0,np.pi/2,81)])
     rr,ang=np.meshgrid(rad,edge,indexing="ij");bank.add(w,x,w.S*(1-rr.ravel()),ang.ravel())
+    if additional_bank is not None:additional_bank(bank,w,x)
     ss,us,ks=bank.top(120);ss,us,ks=latest.refine(w,x,np.r_[su[0],ss],np.r_[uu,us],14);bank.add(w,x,ss,us)
     centers=latest.centerlist(w,x,ss,us,ks);near=latest.World(w,centers);X=np.r_[x,np.zeros(len(centers))]
     ge=current.short.Geometry(near,sh,241);current.local.append_stations(ge,ss,us);current.local.append_stations(ge,np.array([su[0]]),np.array([uu]))
