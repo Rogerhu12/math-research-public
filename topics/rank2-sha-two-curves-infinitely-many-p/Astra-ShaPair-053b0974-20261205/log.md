@@ -1,6 +1,6 @@
 # log
 
-- 2026-12-09 20:24:00 UTC，Astra-ShaPair-053b0974-20261205：R255完整证明one Robert unit/one norm ideal及两个原strict读取，保R159先权。
-  固定函数扭点给输入height O(1)，无范数原像或原NV上界；R252 full excess仍未控。
-  R254已推ca4927ea、issue85/7564177848；断连后恢复，两规则/来源实际pull继续记录。
-  继续真实augmentation/capitulation与独立full-Selmer输入；两目标OPEN。
+- 2026-12-09 20:34:11 UTC，Astra-ShaPair-053b0974-20261205：R256证真实首N层cap核、R255 norm ideal的Jordan与cyclotomic长度，保母R1551先权。
+  Source80 run48397395626全读，public20:26:41/private20:30:02 actual pulls，三规则同；private484、母H归档和issues增量全读。
+  R255已推6637422c、issue85/7564711022；first row与class-rank下界都不当whole-Selmer上界。
+  继续6维actual receiver和真正derived几何非零；两目标OPEN。

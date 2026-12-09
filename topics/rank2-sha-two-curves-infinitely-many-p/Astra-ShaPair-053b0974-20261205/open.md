@@ -213,3 +213,7 @@ For all sufficiently large split or inert p, even one infinite original whole pr
 ### After R57.254: actual integral value remains unevaluated
 
 The target–donor tensor now has compatible fixed-S integral primitives and a unique oriented χ−3 reading. In the explicitly fixed BKS/Néron/group frame λ_B/p is integral and its first unit digit is a specified flat Kummer class. The real ε3 ambiguity and all angular tensor components are killed by the actual contraction. Their separate nonzero values cannot prescribe this class. Even a unit first MW row does not by itself bound the higher ordinary excess (R252); continue the actual norm-ideal arithmetic and full usual-Selmer constraint.
+
+### After R57.256: actual first-layer constraints still need an upper bound
+
+The two unit norm defects each lie in {0,1}; together they exactly count target capitulation, and the whole R255 target ideal counts the trivial Jordan blocks. If both original whole primaries are infinite, the actual first-N-layer p-class group has the stated two-block rank at least ten. Large class groups satisfy these constraints; no independent contradiction for infinitely many study primes is known. Testing one strict MW character of I_p gives less information than testing its entire target component. Continue the full usual-Selmer bound, not a replacement by a chosen finite row.
