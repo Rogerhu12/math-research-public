@@ -172,3 +172,20 @@ Actual publication pull: {"attempt": 2, "actual_pull": true, "origin_main": "e5c
   "rules_unchanged": true
 }
 ~~~
+
+### R257 normal publication pull
+
+~~~json
+{
+  "publication": "R257",
+  "attempt": 1,
+  "actual_pull": true,
+  "origin_main": "aef5cf349244fcd5759c5f073a806534a2badf5c",
+  "observed_utc": "2026-12-09 21:09:38 UTC",
+  "rule_blobs": {
+    "README.md": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"
+  },
+  "rules_unchanged": true
+}
+~~~
