@@ -88,6 +88,13 @@ class IntegralPressure:
         for i,per in enumerate(mom):
             for k,a,dA,dM in per:
                 self.gradient[model.kcols[k]]+=.30*dt[i]*a*(dif[i,0]*dA/avg[0]+dif[i,1]*dM/avg[1]).ravel()
+        if getattr(self,"retain_global_differentials",False):
+            self.measured_integrals=mass.copy()
+            self.integral_rows=np.zeros((len(t),2,model.nw))
+            for i,per in enumerate(mom):
+                for k,a,dA,dM in per:
+                    self.integral_rows[i,0,model.kcols[k]]+=a*dA.ravel()/mass[i,0]
+                    self.integral_rows[i,1,model.kcols[k]]+=a*dM.ravel()/mass[i,1]
         self.report=dict(weighted_log_rms=float(rms),average_integrals=avg.tolist(),ranges=np.ptp(mass,axis=0).tolist(),
                          FD=checks,maximum_objective_gradient=float(max(abs(self.gradient))))
         self.P=graph_penalty(model,.006)
