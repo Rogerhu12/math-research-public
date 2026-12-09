@@ -489,3 +489,5 @@
 - [97相全列闭环面三个中时点由实位置严格排全部球法线](results/R940-finitely-many-enclosed-world-positions-test-every-possible-rolling-normal-of-the-same-surface-point.md)
 
 - [真实三次更新、全域双宏与独立时间检查](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)
+
+- [五个真实非均匀世界步、严格同相双宏与固定材图的端点度量下界](results/R940-five-nonuniform-world-steps-on-both-endpoints-preserve-an-initial-diameter-bound-and-reduce-the-full-registered-torus-metric-error.md)
