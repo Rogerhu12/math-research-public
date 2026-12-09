@@ -217,3 +217,29 @@ The helper retains all previous identity locks. The ordinary reader chooses the 
 | fixed-fejer-r725-bhalf-complete-parameter-binding.json | 47684 | 5abc72b77a2eb51064239e49a5e90fcc9fd230fc4883a925e19461ae701ef7eb | b81215714615e663d537f7d0d8c7341aadb453c9 | 35902 |
 
 Gross document saving91658B minus helper/reader/record-table growth9096B gives82562B net before this note. No original byte is discarded: restore the complete document with the ordinary reader, verify its original full identity, then pass it to any earlier whole-document consumer. The new format choice is an explicit path-bound serialization rule, not scientific data encoding. All modules remain below100000B.
+
+## R1508: fifteen more complete whole-file identity projections
+
+Only the path, byte count, whole-file SHA256 and whole Git blob identity fields of635 original objects are shared. All role labels, scientific numbers, formulas, code, commands and budget fields remain literal. The185 new identity rows extend the existing438 without changing its prefix; the total is623. Six source documents preserve their original two-space format; the others preserve their original compact JSON format. No original scientific artifact is encoded or relocated.
+
+The shared record module, projection helper and ordinary reader remain below100000 bytes each. The V8 ordinary-reader check restores98 entire families byte for byte, with all original byte counts, SHA256 and Git identities. The publication gate checks107 current administrative paths and110 historical stages, including the previous92/95. Exact original file identities and field order are enforced in the helper. Restore a preceding original using the same ordinary Node reader as earlier sections; its stdout is the complete original file, not a locator or digest-only substitute.
+
+| Original relative path | Original bytes | Stored bytes | Shared whole-file objects |
+|---|---:|---:|---:|
+|computations/fixed-fejer-meridian-batched-bhalf-first-R723-complete-R716-moment-ready.json|97718|87876|45|
+|computations/fixed-fejer-halfwave-demanded-bhalf-complete-parameter-binding.json|45365|38609|30|
+|computations/early-terminal-public-actions-retention-63-complete-provenance.json|44189|37008|33|
+|computations/run72-complete-two-shoulder-macroscopic-middle-delivery.json|43155|31145|52|
+|computations/run88-complete-prepared-unit-meridian-sphere-delivery.json|42955|30398|54|
+|computations/R723-directional-closed-grip-R716-complete-delivery.json|41703|34340|32|
+|computations/fixed-fejer-bhalf-mu001-complete-moment-mesh-parameter-delivery.json|40799|33310|34|
+|computations/fixed-fejer-stage-observed-complete-R716-moment-delivery.json|39816|32752|31|
+|computations/fixed-fejer-bhalf-R722-complete-post-parameter-delivery.json|37955|23351|59|
+|computations/fixed-fejer-r725-bfiveeighths-complete-parameter-binding.json|37316|30253|34|
+|computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-complete-parameter-binding.json|36381|27515|41|
+|computations/fixed-fejer-r730-R729-complete-parameter-binding.json|36310|29422|31|
+|computations/fixed-fejer-paired-halfwave-seed-and-lower-complete-delivery.json|35655|22123|57|
+|computations/run28-R729-explicit-final-complete-delivery.json|35238|20062|63|
+|computations/fixed-fejer-r728-demanded-bhalf-complete-parameter-binding.json|35050|26239|39|
+
+Gross reduction145202B; shared helpers/tables grow27058B; net118144B before this documentation and new research. Original source and return identities are retained at their original references. This change supplies space for the R1508 complete motion source, proof and original80-bit return; it does not alter any scientific result. Actual publication rule check:64214a73d594abcd7db0523f27200cc10d1c7328 at18:15:02 UTC, run48371350613.

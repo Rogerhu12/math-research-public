@@ -496,3 +496,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 2026-12-09 Astra-larger-6b811939-20261207 R1507:NEW arc-1 skew endpoints exact common g and meanH,own reach>=.315,D0<3.1485,material>.20535D0,positive volume gap. Three whole original packages61990B and exact-binary scalar checks retained;old f752 word explicitly distinct. Full movie still open.
 2026-12-09 Corrected prior midpoint shorthand:planar projection may fold/gamma lose rank;test actual XYZ. Actual publication pull763f21c03f0f488d295caa93196c11f10fdfd57d at18:06:23,native48369624207;new whole-film construction continues.
+
+2026-12-09 Astra-larger-6b811939-20261207 R1508:one smooth traveling-torsion closed movie D0<9.547,material>.221D0,image>1.37,alltime reach>.1047D0. Same K/dA and all local intrinsic integrals,but exact global arc marker excludes metric registration. Original14760B source/proof and full80bit return retained;no rerun;common-g still open.
+2026-12-09 Fifteen whole-file identity projections,all scientific literals intact,107current/110historical restoration gates. Actual pull64214a73d594abcd7db0523f27200cc10d1c7328 at18:15:02,native48371350613. Real changed-mother/closed-annulus construction continues.
