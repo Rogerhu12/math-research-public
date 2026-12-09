@@ -32,3 +32,14 @@ check(1693n*dN*dN*1000n*10000n + 6n*1733n*955n*dD*dD
 check(333n*4665974n*10000n > 14658n*106n*10000000n, 'mean slope exceeds 1.4658')
 console.log(JSON.stringify({smallIndices:49,minLowerNumerator:String(best),
   denominator:String(q),index:String(index),allScaledSinesAbove:'3/10'}))
+
+const dl = q-hi
+const ln = 666n*dl, ld = 106n*q     // 2*pi*distance bounded from below
+const mn = 7369748n, md = 10000000n, Mn = 1216867n, Md = 1000000n
+check(ln*100000n>216805n*ld, 'angular lift displacement > 2.16805')
+check(ln*Md*100000n>29694n*ld*6n*Mn, 'root-to-root integral > 0.29694')
+check(mn*ln*Md*1000n*10000n>1804n*md*ld*Mn*7278n, 'pointwise twist > 0.1804')
+check(634n**2n * 100000n > 4n * 100000n**2n, 'metric integral loss < 0.00634')
+check(3n*70n*2906n*10n*1000n > 82n*100n*10000n*74n, 'conditional rate > 0.082')
+check(10n*720n*1000n<3n*1957n*1227n, 'Wiener shift bound')
+check(40n*720n**2n*1000n<3n*1957n**2n*1805n, 'Wiener derivative bound')
