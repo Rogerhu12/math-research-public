@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [整球四阶非刚变形](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：同一真实旋转闭球D₀<6.090376、管≥.62；有向29盒封同一径规上一/三次共振同零，独立302盒封p₈>4.74768e−5，合成真C²物路Gram=O(t⁵)。新五段真物计算的m₂/t⁵仍同正号；宽1.60、a=.53的τ=.05有限焦比.99829、末m峰.00019859。欠同一冻结g全阶与大幅。
+
 - [两张新环面初径的全材料质量配对证](results/R940-both-released-physical-torus-endpoints-have-stricter-initial-diameters-by-matching-their-actual-anchor-masses.md)：十四物步初径在 $(2.6344548359149123,2.634827109431)$；七物步初径在 $(2.6345546110379082,2.634810188634)$。全部2880矩形及十个真实锚直接入界。
 - [整正盘与完整三阶反射条件](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：48218591652对另一完整旋转基球有向证reach≥.85、D₀<7.031216及非刚首弯。48219169950真改整正盘的4/6/8高模，固定g下τ=.018细网末圈m峰7.57415e−6、m₂=−3.56082e−6；τ=.035高模峰.00035243。三阶共振化成全经线一个积分，显式极盘贡献可在真边精确求。新的a=.55、宽1.30固定径规由同一触发d69f28b3分别做整三阶有向价48222694013与五个真极模全trace 48222694080。尚欠连续幅段全阶闭合、该族的全管及同相双宏。
 

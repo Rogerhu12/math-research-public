@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-大幅变腰支的小固定强度已证整管.82/初D<7.85/同相材幅>2.425及像动，g覆盖腰、两过抛物之肩及两正极；余两完整环（48216063518末log2.23760）。[整正盘与完整三阶反射条件](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：另一旋转母有向管.85/D<7.031216与整首弯；48219169950在τ=.018真调三极模使整末m峰7.57415e−6，仍有m₂三次共振。新同一径规a=.55真五模48222694080、三阶有向48222694013在算；全幅闭合和这族的宏/管未付。
+大幅变腰的.82整管/初D<7.85/同相材幅>2.425与像动已付，g覆盖腰、两跨抛物肩及两正极，余两环。[整球四阶非刚变形](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：同一真实旋转闭球D₀<6.090376、管≥.62；有向29盒封同一径规上一/三次共振同零，独立302盒封p₈>4.74768e−5，合成真C²物路Gram=O(t⁵)。新五段真物计算的m₂/t⁵仍同正号；宽1.60、a=.53的τ=.05有限焦比.99829、末m峰.00019859。欠同一冻结g全阶与大幅。
 
 ## C exact jet extension
 

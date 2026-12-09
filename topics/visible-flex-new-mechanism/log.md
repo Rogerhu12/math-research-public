@@ -279,3 +279,5 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 - 2026-12-09 03:53 UTC C：48222779415/J148026892962/art16246344227，三次实际物理/度量联动接受，峰log到.155625，独立新增相与新物严格球法转移已接续。[记录](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)
 
 - 2026-12-09 03:54 UTC D：48223005888五个新物理步；48224057701/J148031215012定向证双签 $.30326416925/.46651097063D_0$、绝对去标 $.06749997$ 与指定注册下完整共同谱误差 $>.39930704789365$。独立焦/球过有限网，连续全管仍待付。[记录](results/R940-five-nonuniform-world-steps-on-both-endpoints-preserve-an-initial-diameter-bound-and-reduce-the-full-registered-torus-metric-error.md)
+
+- 2026-12-09 03:57 UTC B。[整球四阶非刚变形](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：同一真实旋转闭球D₀<6.090376、管≥.62；有向29盒封同一径规上一/三次共振同零，独立302盒封p₈>4.74768e−5，合成真C²物路Gram=O(t⁵)。新五段真物计算的m₂/t⁵仍同正号；宽1.60、a=.53的τ=.05有限焦比.99829、末m峰.00019859。欠同一冻结g全阶与大幅。
