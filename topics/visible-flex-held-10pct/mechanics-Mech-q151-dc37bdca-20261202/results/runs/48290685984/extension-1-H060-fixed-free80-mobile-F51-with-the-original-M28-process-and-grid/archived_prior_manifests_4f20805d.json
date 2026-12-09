@@ -1,0 +1,8 @@
+{
+  "source_commit": "86a5393c79fc07b37dcb32effc919342b378e89f",
+  "retained_current_manifest": "results/runs/48290685984/extension-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199939086,
+  "registry_sha256": "2561f5f5ab7234927e6fb2459014aa2a77e840d6396389ff385668a55df1aa58"
+}
