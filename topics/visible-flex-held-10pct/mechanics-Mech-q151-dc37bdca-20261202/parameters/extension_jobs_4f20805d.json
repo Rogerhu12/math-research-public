@@ -1,46 +1,22 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 521,
+  "batch": 522,
   "jobs": [
     {
-      "name": "H020-soft-free295-ten-steps-1994-tiles-then-full-shifted-directions",
-      "script": "contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_soft_free295_resume_ten_steps_and_1994_tiles_before_new_full_shifted_directions_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d.json",
         "--plan-sha256",
-        "a37f226d03cf98e69643571c7c3f32227ad5ba01141287a46932dea8b398b53d",
+        "2f528f0f0c745a63d5a5dbc093a720ba0628635162dbacefea181af970935e7b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H060-fixed-free80-F51-continue-saved-columns-and-4192-source-tiles",
-      "script": "contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_free80_F51_continue_saved_columns_and_4192_source_tiles_4f20805d.json",
-        "--plan-sha256",
-        "724283f378a0ec358d91a0e89ddefa14716d4eefcca0057f9ed5639ad6bccb3d",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
+        "{out}"
+      ],
+      "name": "H080-soft-free265-continue-six-accepted-decisions-and-448-shared-tiles",
+      "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py"
     }
   ]
 }

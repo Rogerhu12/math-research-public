@@ -1,0 +1,16 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d.json",
+    "--plan-sha256",
+    "2f528f0f0c745a63d5a5dbc093a720ba0628635162dbacefea181af970935e7b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ],
+  "name": "H080-soft-free265-continue-six-accepted-decisions-and-448-shared-tiles",
+  "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py"
+}

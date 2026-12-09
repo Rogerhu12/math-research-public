@@ -1,0 +1,561 @@
+{
+  "schema": "q151-H080-free265-actual-six-decisions-and-material-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 522,
+  "physical_archive": {
+    "archive_bytes": 983939,
+    "archive_id": 16235850611,
+    "archive_name": "q151-extension-48149666592-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient",
+    "archive_sha256": "2bdfc9e64b49d832b6670841fe0f779a92ca2d0eed1d5bc616dcaa2fc7f63cd0",
+    "job_id": 147773148252,
+    "run_id": 48149666592,
+    "source_commit": "6cc08ebd8b814b0627356a4454484e72e86a5928"
+  },
+  "physical_execution": {
+    "id": 147773148252,
+    "name": "H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient",
+    "step": {
+      "completed_at": "2026-12-09T00:48:23Z",
+      "conclusion": "failure",
+      "name": "Run the requested shell calculation",
+      "number": 7,
+      "started_at": "2026-12-08T20:18:11Z",
+      "status": "completed"
+    }
+  },
+  "physical_manifest": {
+    "path": "results/runs/48149666592/extension-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient/run.json",
+    "bytes": 13591,
+    "sha256": "7cc4433b71084caf9f28acabb340cdcd8c6327138f8268ac423ee588a3ff0468",
+    "git_blob": "13d1b2e0f3f6497c977df1505e007118426e7e30",
+    "fixed_commit": "35759767ade36467de997d6156672b950fabefbd"
+  },
+  "physical_stop": {
+    "path": "results/runs/48149666592/extension-1-H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient/output/H080_free265_donor_proposal_epoch_stop.json",
+    "bytes": 6195,
+    "sha256": "5f7bcb3631cb78cd7986498ab14a19bb460a937dcf62a049e14b9d13cd251b50",
+    "git_blob": "81afdd9691a97eb73dd387fe8576044c9c80def6",
+    "fixed_commit": "35759767ade36467de997d6156672b950fabefbd"
+  },
+  "reader_execution": {
+    "run_id": 48200274405,
+    "job_id": 147950598796,
+    "source_commit": "07a7fd1cdbbc50f8a3907444a00dcd631ae3cc9c",
+    "case": "read-H080-soft-free265-saved-material-and-live-decisions-after-503",
+    "solver_started_at": "2026-12-09T01:09:23Z",
+    "solver_completed_at": "2026-12-09T01:09:26Z",
+    "solver_conclusion": "success",
+    "array_upload": "success",
+    "hash_record": "success",
+    "small_result_publication": "success"
+  },
+  "previous_actual": {
+    "path": "results/runs/48143960122/extension-1-read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497/output/actual_H080_free265_donor_proposals_field_and_material_progress.json",
+    "bytes": 23162,
+    "sha256": "66f130bef9affcae4c4236f71ac20cdea6a706d2628c77b7df41267d8c960e25",
+    "git_blob": "9027c231ffe55c9388a777d5f1411a85be458255",
+    "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+  },
+  "actual": {
+    "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/actual_H080_free265_preserved_shared_tiles_and_live_decisions.json",
+    "bytes": 24599,
+    "sha256": "3c8b05a1cdf04791af0a3e0ea8ca00dd76ea41a91a6e6fb884c506bab2001967",
+    "git_blob": "873b690bd1e1ffc8d131ec4695c544ff7231342e",
+    "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+  },
+  "restore": {
+    "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/restore_H080_free265_donor_proposals_and_current_material_sources.json",
+    "bytes": 1204,
+    "sha256": "13a7a43b4fb8da15bf9b4c05b8b7fa35301eb4920335a916975eb4d35343cbab",
+    "git_blob": "28657e690d5b08d4e61b8c01ccc9f0c52abda5ce",
+    "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+  },
+  "reader_request": {
+    "path": "parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d.json",
+    "bytes": 1893,
+    "sha256": "a3af1272ab25d8592db65aaac78db22fae2f1eae694c4c4fd6290f3510f18d72",
+    "git_blob": "0dd445384ce45a733c28daf5503354a1eff1772d",
+    "fixed_commit": "58e20cde24528fdf4f08d7222891bc1587346ac7"
+  },
+  "reader_job": {
+    "path": "parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d_job.json",
+    "bytes": 473,
+    "sha256": "7f3288e7e2dd33de3c622a5a170b4e1def373386e3cd4d79ef2921d0885af9c7",
+    "git_blob": "a5ee6e6ebb576ed235ecf7c2e5f0be16170783d0",
+    "fixed_commit": "58e20cde24528fdf4f08d7222891bc1587346ac7"
+  },
+  "group_pages": [
+    {
+      "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/free265_epoch_group_0.json",
+      "bytes": 7265,
+      "sha256": "1b5838b6eb297216d0c9746e408c1d24c3efc43dc4af5093db795b66b1a32d27",
+      "git_blob": "bfcdea7042cb9278e4af3e3fde1ac329928ba751",
+      "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+    },
+    {
+      "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/free265_epoch_group_1.json",
+      "bytes": 7508,
+      "sha256": "1241cb8a2ce2c6f0358f4343885275e52dc5ff2de10803476bcf78eee462dd63",
+      "git_blob": "2c51c0ddcb7736cdf1c9dd80d67adeae60942c5b",
+      "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+    },
+    {
+      "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/free265_epoch_group_2.json",
+      "bytes": 5227,
+      "sha256": "f417b20f7a4a451bd4dc860bbc11a40e9e7877e2a648444f3759d5ac5b56bc77",
+      "git_blob": "08ecfeb695816ee796dbcadecea32236106c6a8c",
+      "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+    },
+    {
+      "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/free265_epoch_group_3.json",
+      "bytes": 8089,
+      "sha256": "214048b591c10f28801642cd7dd67f453ee3b4cdde025b252161bfc83ab91473",
+      "git_blob": "2441095cd6cfc42c0d3f20e7de8673b2c48953b8",
+      "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+    }
+  ],
+  "current": {
+    "actual": {
+      "C_over_C0": 0.1578287717401112,
+      "amplitude_ratio": 0.33606166762905193,
+      "bending_J": 0.08373718308012894,
+      "constraint_residual": 2.7755575615628914e-16,
+      "contact_J": 0.00030098895062535597,
+      "d_sha256": "ae4dadb47541c528d7ad00b30ce22ee91381dcc8a3ad8083dbdfbe4d6eea1999",
+      "drive_torque_Nm": 0.12006637433604776,
+      "finger_J": 0.09127281242014146,
+      "finger_N": [
+        9.55141162954383,
+        9.551410072564527
+      ],
+      "finger_area_mm2": [
+        3.2235073859637984,
+        3.231388541150985
+      ],
+      "finger_travel_mm": [
+        9.55368044310907,
+        9.55368069548267
+      ],
+      "lower_drive_torque_Nm": 0,
+      "lower_yaw_correlation": 1.0000406744486219,
+      "membrane_J": 0.004052396668323557,
+      "min_area_ratio": 0.9986556473926661,
+      "operator_identity": "f20cd79915c7bc3395b1c57d255d99fa2c65aeff4c36112b63819ba9433e3e7a",
+      "projected_C_mm": 1.416873238456632,
+      "projected_S_mm": -2.6635083470928884,
+      "projected_inf": 0.076912490316156,
+      "projected_l2": 0.10615895848374472,
+      "proper_pose": true,
+      "quadrature_strain_extrema": {
+        "exterior_max": 0.0058755338309708595,
+        "exterior_min": -0.00898968126608762,
+        "interior_max": 0.008464722270391634,
+        "interior_min": -0.005479691959010213,
+        "middle_max": 0.0014018431910698234,
+        "middle_min": -0.0018159527569331525
+      },
+      "shell_J": 0.0877895797484525,
+      "source_rule": "g5t4096",
+      "total_potential_J": 0.1793633811192193,
+      "upper_drive_torque_Nm": 0.12006637433604776,
+      "upper_pose_min_correlation": 0.9998682698038541,
+      "x_sha256": "be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca"
+    },
+    "point": [
+      "be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca",
+      "ae4dadb47541c528d7ad00b30ce22ee91381dcc8a3ad8083dbdfbe4d6eea1999"
+    ],
+    "pointer": [
+      "peak_field/progress.json",
+      11324,
+      "b7859494b08fe5ac8ebe874940f35dce2409360f277e37c5c34b66efb07cb93e"
+    ],
+    "previous": "b41e9f72c18543b4d9a72fa7b3fcb6efeb3a2b047b471654dde896df5274e50b",
+    "saved_shell_gradient": {
+      "energy_Nmm": 87.7895797484525,
+      "raw": "0dce68c113fd7f76a09616432dba9024a175659099117af52f7220de249378b2",
+      "source": [
+        "peak_field/saved_g5_be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca.npz",
+        24628,
+        "f927da2519b48c12bb74785a31f5c84149a97cb65a178440678b78b87235ef25"
+      ]
+    },
+    "source_stationary": false,
+    "state": [
+      "peak_field/states/d6870abdd1f66a7c3825758fdabc307d4a1413b70740b0d860d838ceb89d8cb2.npz",
+      28595,
+      "d6870abdd1f66a7c3825758fdabc307d4a1413b70740b0d860d838ceb89d8cb2"
+    ]
+  },
+  "source_progress": {
+    "candidate": [
+      "peak_field/signed_265_proposal_epoch/joint_trials_be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca/candidates.npz",
+      78354,
+      "2cc5d6f4d422e9f018860f0aa686d27e8e0c97a4e7d177351d21c864c019bffd"
+    ],
+    "point": [
+      "be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca",
+      "ae4dadb47541c528d7ad00b30ce22ee91381dcc8a3ad8083dbdfbe4d6eea1999"
+    ],
+    "points": [
+      [
+        "46cad0c4097719e6a37f3670d3ddeab8277bc2f58e60ca55567ac0b9fa8cd548",
+        "492efab130bf6168e09eff5104e5993a253c348416be43c460b76b3fe7f326bc"
+      ],
+      [
+        "d86e5c86d5307977ed0e011cb14c842af9a1ed6186a3c6a6c5daee9af09797b4",
+        "9592121646764b0a57653a0fab01f59cb0eb2e103fa361090940fba2b495fbd7"
+      ],
+      [
+        "df7054da163ff81b184de1dccd1d2a12ac33c4b1c5d3528eaaaafa4a2f93e7ee",
+        "abb888760e0c533052a73210b1cbd5e049b6f5e1eacc3699e4cf744845202d4e"
+      ],
+      [
+        "009db8e77b1a782dcaf7ab1ee19d503f9839c92c4da8a8b958ec7c9e30916c5a",
+        "b8e310f40ec52374fd33e10f6745541df9d18f025f2c090d7b585198e5c13d00"
+      ],
+      [
+        "fcc9382f8e27051281e01a1a5103812c0b611bf58926faac1bfaa425971db291",
+        "5c8cda358ee2841ed204b5f32850e8de682a39af0738b84daac411f07cf19f3d"
+      ]
+    ],
+    "parent_gradient": "7874b4a3990929d7c37927dfaf6b7e5a4b69dbcbb1331916785c6284832a7cb7",
+    "source": {
+      "cursor": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca/actual_tiles.npz",
+        121728,
+        "2977c28f1432a05fc531dd11b4ebebf2cf239ad7ef03d7d5c4ddd812341181a0"
+      ],
+      "done": 448,
+      "total": 4436,
+      "remaining": 3988,
+      "payload": {
+        "parents": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1",
+        "vectors": "550c041fa2aae446a4c5af51d5627bdd81ff7d983f0b9860532aa086a3923139"
+      },
+      "accumulator_sha256": {
+        "G": "029472f6908d434ecf2c5550c091e5394804ab9a9aee4756fbb3d8d4eecf281c",
+        "U": "68fa43178082f08f39ca6d89f4a858f724c31d71b0bae6fe0813ee6641ac8e26",
+        "area": "1808bed4449ccd6fae0ab767c4fe4a9bfe6c85e99834c4df8e3a382ac3cf670f",
+        "hi": "3d6568bb22104308ec82d88d9bc6a8b4c361872b20a82addab66fead71eb8bd7",
+        "lo": "70f74f9a8c86c3da587e159ae120b831ec3208564b552792ef3738f41f0193a2",
+        "valid": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      },
+      "primary_rule": "g5t4096",
+      "search_rule": "g5t512",
+      "trial_parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    }
+  },
+  "accepted_in_this_proposal_epoch": 6,
+  "newly_accepted": 4,
+  "chronological_decisions": [
+    {
+      "accepted": true,
+      "actual_projected_inf": 1.3080086413980991,
+      "base_Nmm": 179.981306950585,
+      "candidate": 0,
+      "constraint_residual": 3.608224830031759e-16,
+      "finite_gradient": true,
+      "from_point": [
+        "7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131",
+        "99944f2174c0010f24713ea96a78ad55b9424927bbf9c556e5dc1bd8f3ff1797"
+      ],
+      "member": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/decision_0.json",
+        801,
+        "c87854db9063990359b654aa78b7cc5eeab68ef8a0b1ba69f2785286ddb3cecd"
+      ],
+      "parent": -1,
+      "parent_gradient": "2743bdde739e4b61e8cc440bad3d124b3edf59fc8ec5250f44c91d1186708fcf",
+      "point": [
+        "aab7dfb7338999ea262679303bfaa38d33d82a6a3d085911df53ff5099ca2c68",
+        "5040cb690e03639b5ae009064c525629b47f77e63c116d2be287b3c6300c351e"
+      ],
+      "proper_pose": true,
+      "slope_Nmm": -0.2257110654233242,
+      "trial_Nmm": 179.78606073210256,
+      "trial_gradient": "784a706f78d02d02d00677d675b03e73f62d18a0fe2e2a8345a0655edd086f5f",
+      "vector": "32f5599b932ddd52846f1f18c5b1f69a6a0c8db557975219aa84b7a0240efc10"
+    },
+    {
+      "accepted": true,
+      "actual_projected_inf": 1.7523111633041848,
+      "base_Nmm": 179.78606073210256,
+      "candidate": 3,
+      "constraint_residual": 3.608224830031759e-16,
+      "finite_gradient": true,
+      "from_point": [
+        "aab7dfb7338999ea262679303bfaa38d33d82a6a3d085911df53ff5099ca2c68",
+        "5040cb690e03639b5ae009064c525629b47f77e63c116d2be287b3c6300c351e"
+      ],
+      "member": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/decision_3.json",
+        803,
+        "897cd1eed72528fa13399599a58f421351463b2cea3de723f848746a9ab1d624"
+      ],
+      "parent": 0,
+      "parent_gradient": "784a706f78d02d02d00677d675b03e73f62d18a0fe2e2a8345a0655edd086f5f",
+      "point": [
+        "e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2",
+        "9a40e0cebfb99b021c321df1ad44fb139253ef2c8db3d62567dab316c9cbe8c3"
+      ],
+      "proper_pose": true,
+      "slope_Nmm": -0.17800775692415144,
+      "trial_Nmm": 179.64159489382337,
+      "trial_gradient": "785996dd941dcd0aaf77e61baf6aa27242bfc36773cc44debf9634b8d1bf9d63",
+      "vector": "91d46c54312866cea47209f5a0f4d47662fc71d7692de0d3108b09ec8f695913"
+    },
+    {
+      "accepted": true,
+      "actual_projected_inf": 0.37936522158832997,
+      "base_Nmm": 179.64159489382337,
+      "candidate": 0,
+      "constraint_residual": 3.608224830031759e-16,
+      "finite_gradient": true,
+      "from_point": [
+        "e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2",
+        "9a40e0cebfb99b021c321df1ad44fb139253ef2c8db3d62567dab316c9cbe8c3"
+      ],
+      "member": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/decision_0.json",
+        1146,
+        "6bf99e94257326b58b40d27d32e28ec9c3f52993ff02fdb9ef8ef2b6177540e4"
+      ],
+      "parent": -1,
+      "parent_gradient": "f8c27979e1f579c93f34235b2db7c420548d013212082cb4021cce3f94f85652",
+      "point": [
+        "de0b2b6ca073a70d3344927cd58221c66207c16ceb6fa328a77bee8c5dffc4ff",
+        "51d24b9e60f83bd297b6fcd07ac35a7ad27990bc14761f5ab84d1cae676dc788"
+      ],
+      "proper_pose": true,
+      "proposal_parent_gradient": "785996dd941dcd0aaf77e61baf6aa27242bfc36773cc44debf9634b8d1bf9d63",
+      "restart_source": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/restart_sources/run_48149666592_1.json",
+        10481,
+        "1eb56c8a67db1f1aad949c7aaa8728d01d2b11457ebc030410ae3ed0eb481193"
+      ],
+      "slope_Nmm": -0.2264897811416081,
+      "trial_Nmm": 179.47847406259655,
+      "trial_gradient": "8519b52c9a999191bafe821f44ea0d160bf740c45bd6d8e611ce69d07111b2b5",
+      "vector": "379b5f1f2e2d22702bf2b11d2d14e374131bea74a679118cb0b01c7c8177245f"
+    },
+    {
+      "accepted": true,
+      "actual_projected_inf": 0.8316357402826131,
+      "base_Nmm": 179.47847406259655,
+      "candidate": 3,
+      "constraint_residual": 3.0531133177191805e-16,
+      "finite_gradient": true,
+      "from_point": [
+        "de0b2b6ca073a70d3344927cd58221c66207c16ceb6fa328a77bee8c5dffc4ff",
+        "51d24b9e60f83bd297b6fcd07ac35a7ad27990bc14761f5ab84d1cae676dc788"
+      ],
+      "member": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/decision_3.json",
+        1146,
+        "ccd2bad3f3ade712c4a496a1dde0492dd6f449f249d2580b2f00d14ca7c4a48d"
+      ],
+      "parent": 0,
+      "parent_gradient": "8519b52c9a999191bafe821f44ea0d160bf740c45bd6d8e611ce69d07111b2b5",
+      "point": [
+        "33c87836b2319f5895ab4d836a44d2e7c9a4db6ee8f41e7ab0f311b46fe651e5",
+        "ec4318589dbc41581bb39ee3d0113dfba3b9f2376e85e9655064bf32a6e9e42b"
+      ],
+      "proper_pose": true,
+      "proposal_parent_gradient": "785996dd941dcd0aaf77e61baf6aa27242bfc36773cc44debf9634b8d1bf9d63",
+      "restart_source": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/restart_sources/run_48149666592_1.json",
+        10481,
+        "1eb56c8a67db1f1aad949c7aaa8728d01d2b11457ebc030410ae3ed0eb481193"
+      ],
+      "slope_Nmm": -0.09947169305097463,
+      "trial_Nmm": 179.40679159804154,
+      "trial_gradient": "131e853933be001ab0d5c485509551988e62d60ecf23b6431af618bdbda48faf",
+      "vector": "a2e9ea55bb2408520e5b5f28456371b6b79773ba878f3dce79e74eae90cce268"
+    },
+    {
+      "accepted": true,
+      "actual_projected_inf": 0.35344773406638547,
+      "base_Nmm": 179.40679159804154,
+      "candidate": 0,
+      "constraint_residual": 3.3306690738754696e-16,
+      "finite_gradient": true,
+      "from_point": [
+        "33c87836b2319f5895ab4d836a44d2e7c9a4db6ee8f41e7ab0f311b46fe651e5",
+        "ec4318589dbc41581bb39ee3d0113dfba3b9f2376e85e9655064bf32a6e9e42b"
+      ],
+      "member": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_33c87836b2319f5895ab4d836a44d2e7c9a4db6ee8f41e7ab0f311b46fe651e5/decision_0.json",
+        806,
+        "099af4410ff88b8e330559b72498ca1f5e386dc36dec19dce84c98af1662f0d6"
+      ],
+      "parent": -1,
+      "parent_gradient": "131e853933be001ab0d5c485509551988e62d60ecf23b6431af618bdbda48faf",
+      "point": [
+        "b3e6592aedd9d6e052c3f6fb1a45327d491834b1fcc725b86bb874ba56a2adc9",
+        "4bd83fca2ab6de2140cd415b1211bda5cc3c321dddf0091d423c4eec3dc0c9f3"
+      ],
+      "proper_pose": true,
+      "slope_Nmm": -0.07303452989719489,
+      "trial_Nmm": 179.36545948659983,
+      "trial_gradient": "748f2f43e6ba4e91110e387f73a25a8e29571ed726f721ea2bc939cb9c18c279",
+      "vector": "da5cd97337dcb7f4c9c3a2ef32bad2feef1c8205e4e9778dadbe0f7a063183b5"
+    },
+    {
+      "accepted": true,
+      "actual_projected_inf": 0.076912490316156,
+      "base_Nmm": 179.36545948659983,
+      "candidate": 3,
+      "constraint_residual": 2.7755575615628914e-16,
+      "finite_gradient": true,
+      "from_point": [
+        "b3e6592aedd9d6e052c3f6fb1a45327d491834b1fcc725b86bb874ba56a2adc9",
+        "4bd83fca2ab6de2140cd415b1211bda5cc3c321dddf0091d423c4eec3dc0c9f3"
+      ],
+      "member": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_33c87836b2319f5895ab4d836a44d2e7c9a4db6ee8f41e7ab0f311b46fe651e5/decision_3.json",
+        804,
+        "f1c0579dfad9925b53c8f358aeb0b8243366bc176d7aa9bda771d135b40b5087"
+      ],
+      "parent": 0,
+      "parent_gradient": "748f2f43e6ba4e91110e387f73a25a8e29571ed726f721ea2bc939cb9c18c279",
+      "point": [
+        "be67c77491bc085228cb56c15cca7dcf947ffb5e34966e974fc539c41eed47ca",
+        "ae4dadb47541c528d7ad00b30ce22ee91381dcc8a3ad8083dbdfbe4d6eea1999"
+      ],
+      "proper_pose": true,
+      "slope_Nmm": -0.0030611692200638754,
+      "trial_Nmm": 179.3633811192193,
+      "trial_gradient": "7874b4a3990929d7c37927dfaf6b7e5a4b69dbcbb1331916785c6284832a7cb7",
+      "vector": "abc69449ec6fa2d021a72985f64fd00730519db0a47b8d50f3f3d5323c0c6c46"
+    }
+  ],
+  "completed_original_group": {
+    "point": [
+      "e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2",
+      "9a40e0cebfb99b021c321df1ad44fb139253ef2c8db3d62567dab316c9cbe8c3"
+    ],
+    "previous_done": 3648,
+    "done": 4436,
+    "source_cursor": [
+      "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/actual_tiles.npz",
+      121772,
+      "da283055632fc534bf9bf8c1141c34039b9cd80800f1c2230324184f745596dd"
+    ]
+  },
+  "completed_next_group": {
+    "point": [
+      "33c87836b2319f5895ab4d836a44d2e7c9a4db6ee8f41e7ab0f311b46fe651e5",
+      "ec4318589dbc41581bb39ee3d0113dfba3b9f2376e85e9655064bf32a6e9e42b"
+    ],
+    "done": 4436,
+    "source_cursor": [
+      "peak_field/signed_265_proposal_epoch/joint_trials_33c87836b2319f5895ab4d836a44d2e7c9a4db6ee8f41e7ab0f311b46fe651e5/actual_tiles.npz",
+      121783,
+      "7cb9276fcee629db9268035d270e77c86e39938f6444dfb0885c3e3aabaaf0a9"
+    ]
+  },
+  "live_gradient_evidence": {
+    "source": {
+      "path": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/output/free265_live_decision_identity_0.json",
+      "bytes": 10741,
+      "sha256": "1e8828cb56cebb687fe7a224f50ccdc61f7c5aba1e2662efd9ecc1f375c7dc38",
+      "git_blob": "ab4f5421d22d8464ed3b76dbd766f8858b1fc236",
+      "fixed_commit": "acf5c9885ec57010539700075a04f57097f20db2"
+    },
+    "physical_member": [
+      "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/restart_sources/run_48149666592_1.json",
+      10481,
+      "1eb56c8a67db1f1aad949c7aaa8728d01d2b11457ebc030410ae3ed0eb481193"
+    ],
+    "different_fields": [
+      "g"
+    ],
+    "material_owner_checked": true,
+    "original_accepted_gradient": {
+      "candidate": 3,
+      "decision": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/decision_3.json",
+        803,
+        "897cd1eed72528fa13399599a58f421351463b2cea3de723f848746a9ab1d624"
+      ],
+      "field": [
+        "e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2",
+        "9a40e0cebfb99b021c321df1ad44fb139253ef2c8db3d62567dab316c9cbe8c3"
+      ],
+      "group": [
+        "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/candidates.npz",
+        78341,
+        "8a30ded1f96b4415d1a66c8530bc747d94a61cf40da894db103a654feecfc502"
+      ],
+      "parent": 0,
+      "trial_gradient": "785996dd941dcd0aaf77e61baf6aa27242bfc36773cc44debf9634b8d1bf9d63"
+    },
+    "saved_g": "785996dd941dcd0aaf77e61baf6aa27242bfc36773cc44debf9634b8d1bf9d63",
+    "live_g": "f8c27979e1f579c93f34235b2db7c420548d013212082cb4021cce3f94f85652",
+    "all_other_nine_owner_fields_equal": true,
+    "all_five_points_unchanged": true,
+    "current_group_gradient_from_last_accepted_decision": true
+  },
+  "preservation": {
+    "count_missing_or_regressed": 0,
+    "missing_or_regressed": [],
+    "previous": [
+      "results/runs/48143960122/extension-1-read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497/output/restore_H080_free265_donor_proposals_and_current_material_sources.json",
+      "f88abf5290c731d0b5fd35b18ad7188623196ecdc68a48e2472ad4a0222666ba"
+    ],
+    "verified": true
+  },
+  "source_stationary": false,
+  "terminal": null,
+  "independent_sources": {},
+  "face_grids": {},
+  "next": {
+    "worker": {
+      "path": "scripts/contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py",
+      "bytes": 14444,
+      "sha256": "f67dec31c038f94defe409b7a33d80f34750028a2c8d16a81b2686c80864de39",
+      "git_blob": "efc5278494829991b176de18a164f0fe43d908af",
+      "fixed_commit": "6cc08ebd8b814b0627356a4454484e72e86a5928"
+    },
+    "plan": {
+      "path": "parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d.json",
+      "bytes": 1283,
+      "sha256": "2f528f0f0c745a63d5a5dbc093a720ba0628635162dbacefea181af970935e7b",
+      "git_blob": "a3e7484dfc7ebc39a7a525ecf801dd510af79903",
+      "fixed_commit": "a827bdc1de332faefe954431e4ba379fa4b393c1"
+    },
+    "job": {
+      "path": "parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d_job.json",
+      "bytes": 541,
+      "sha256": "28d0b49a51b8e6bdafdde827e1a529ca28886e47d95025e6fa3bb4e69dba7db5",
+      "git_blob": "93a31a8941e8710cbdb3d781b07ef5ab64ced67f",
+      "fixed_commit": "a827bdc1de332faefe954431e4ba379fa4b393c1"
+    },
+    "future_reader_template": {
+      "path": "parameters/read_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d_template.json",
+      "bytes": 1190,
+      "sha256": "af8c0bee5bff86df19869d5bd510ab3b51d8cb736c6eac011660da25c7756bfd",
+      "git_blob": "b3cad8de86168f620e2844a34ffad15a7e1da2c3",
+      "fixed_commit": "a827bdc1de332faefe954431e4ba379fa4b393c1"
+    },
+    "changed_plan_fields": [
+      "continued",
+      "prior_receipt"
+    ],
+    "unchanged_original_cli_except_plan_reference": true,
+    "new_run_or_archive": null
+  },
+  "conclusions": {
+    "converged": false,
+    "seven_original_gates_and_265_275_remain_open": true,
+    "retain_accepted_270_and_604_cycle_peaks": true,
+    "quadrature_extrema_are_not_converged_surface_envelopes": true
+  }
+}
