@@ -38,8 +38,8 @@ $$X_{0,B}=0,\qquad \operatorname{ord}_{H_A}X_{0,A}=2+\operatorname{length}X_s(A)
 - public Actions actual read: 6bc0b90fda67dff6fe5b403d1b7822396d73bcdd，2026-12-09 22:44:56 UTC
 - private_read_commit: 7772227eed1a41042d94bd565066954a260621e2
 - private_pull_observed_utc: 2026-12-09 22:47:29 UTC
-- native_public_read_commit: 6fd362dc872168c0ef8b09aa447f0802b2fec823
-- native_public_pull_observed_utc: 2026-12-09 22:59:41 UTC
+- native_public_read_commit: 68f1197e065a6f37d749f208aa135e76c7d675fb
+- native_public_pull_observed_utc: 2026-12-09 23:10:48 UTC
 
 Source83 run48423288350/job148730015072两actual成功、clean、三rules同，root7379B全日志读。private下一actual不迟23:47:29 UTC。public110会非递归增量审完，仅own和新1c382928；新会全文global读、短审计root读。九issues22:51:33仍九条；84/85增量全读，另七条未变；R263新评论已补。详见notes/source-sync82-83-and-critical-sources-20261209.md及notes/source82-to-source83-public-session-audit.md。
 
