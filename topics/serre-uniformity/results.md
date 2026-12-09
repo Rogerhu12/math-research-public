@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation**（已证明）：[完整证明](results/R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation.md)。整个原p-split W-ray允许惰浅极q的无分歧/St±三支局部商O[[t,x,y]]/(xy,(t−q−1)x,(t+q+1)y)，经z=t+x+y成秩3自由CM代数，保全部W切线。原理想类Frob加至多每q一个W的标记u_w=Frob_q²，统一生成阈值B=⌊I(L)/(6·2^{e0+|D|}∏Z(q+1))⌋；只需标记q≤B。给三支共用的cusp积分trace多项式及同一O线性λ，标记零恰杀非∞cusps的额外正指数项。无单ray multiplicity假设；原Φ在该strict商的读回仍守原own-p条件，后续type扩大商另证。
+
 - **R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp**（已证明）：[完整证明](results/R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp.md)。每个浅St极的∞/中间/0三种局部Fourier乘子统一为显式η无关表。选定K的非共振惰浅极J精确贡献Σ_{B⊂J}(∏B q)min({s}∪B)，共振极贡献∏(q+1)；因此小窗可能检测真浅极而不是界住good首逃。全实际sign fibres允许任D,Z互斥，把此前加权sum再乘∏_{Z}(q+1)，无需共振深度。保全部split浅极、消其余后有效因子为split(q+1)/2、其余q。逐cusp最低π阶与原Tate M|q+1保证适用于原p^{h+1}，仍为原导子依赖界。
 
 - **R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window**（已证明）：[完整证明](results/R2119-resonant-inert-shallow-poles-in-the-genuine-first-exit-window.md)。同一原首逃p^{h+1}，split浅极D保留St，惰浅极R满足v_p(q+1)>h时其q²中间与两端cusps全部保留相同最低π阶和首单位项。因而B*=⌊I(L)/(6·2^{e0+|D|}∏_{q∈R}(q+1))⌋，真实good惯性首逃或深pole共振必在此窗，同K层积2N_K−1≤B*，小pole被排时N_K²≤4B*。给出任U⊂R的同时中间cusp矩阵、翻转误差在p|L时的积分控制及全部width，未把inert St商误当整个W切空间；原导子和浅极仍变化。

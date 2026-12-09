@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生在22:01已恢复；当前用终端git push，GitHub小文本与实际pull工作流保留作故障通道。最新双仓actual-pull为run48414366706/job148701278087，21:59:17/23 UTC；旧run48167530304第50次startup_failure不再使用。接续脚本见notes/2026-12-08-github-text-continuation.js。
+公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生22:01恢复，22:15短暂磁盘满后22:16终端push恢复，随后环境再次offline；当前按根规则8用GitHub小文本及实际pull工作流。最新双仓actual-pull见下文。旧run48167530304第50次startup_failure不再使用。接续脚本见notes/2026-12-08-github-text-continuation.js。
 
 ## 本次完成：resonant_inert_first_exit_cusps
 
@@ -33,3 +33,15 @@
 
 本次resonant稿已推aab217ecaa3932c60e77d8184a6375a9e772714c，遇4次非快进均立即actual pull --rebase、核根/题hash再推成功。下一项marked全W稿已根端完整读，随后own-p实际两点差稿7037c8e5f8f70114273635e02d9fa42b0f661364将去掉非quad系数素ν限制；其局部型切线仅多至一个W，原strict商边界不改变。全局覆盖仍按GAPS.md，不计绝对p已解。
 终端补充回执：2026-12-09T22:16:06.651303+00:00 actual git pull --rebase；public 已读85fd66844ccd5af06d2fb2676bd2da27c84b5dd5；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+## 本次完成：marked_inert_uniformizer_ray_generation
+
+**R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation**（已证明）：[完整证明](results/R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation.md)。整个原p-split W-ray允许惰浅极q的无分歧/St±三支局部商O[[t,x,y]]/(xy,(t−q−1)x,(t+q+1)y)，经z=t+x+y成秩3自由CM代数，保全部W切线。原理想类Frob加至多每q一个W的标记u_w=Frob_q²，统一生成阈值B=⌊I(L)/(6·2^{e0+|D|}∏Z(q+1))⌋；只需标记q≤B。给三支共用的cusp积分trace多项式及同一O线性λ，标记零恰杀非∞cusps的额外正指数项。无单ray multiplicity假设；原Φ在该strict商的读回仍守原own-p条件，后续type扩大商另证。
+
+根端核三支局部ring、reflection固定uniformizer的无选择性及trace pairing；逐式核unram/St共同H_j表，所有cusp系数均在同一有限平坦R'中，故λ可同用且整，未偷把任意Fourier lift当处处整。原生22:15遇No space left on device，随后重试22:16实际pull并完成上一结论终端push；当前环境再offline，按根规则8用小文本API，新的双仓actual-pull已成功且三README未变。
+
+本次实际同步：run48414366706/job148715067668 actual git pull --rebase：公2026-12-09T22:20:15Z已读0b9645544d82ae6f936b701650a59710c0c5f857，私2026-12-09T22:20:20Z已读5386e2a33bae2b30bd0f763a9fe20a1a6bdd8ad6；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+当前原生offline，已保留全部正文和终端manifest；按根规则8小文本API续写。各浅极cusp稿已推5f29c45a1c5250ac4d410492476e8190d29749d5。下一条own-prime type tangent 7037c8e5f8f70114273635e02d9fa42b0f661364已核完整；以实际两同型点之差去ν条件。虚单位测试5997e5151497f20190ee6a74287e4d6bd2b673c7待读。global专职量词，aux在共同K的多S parity/3P-6P同位消费者，height在指定127/k=−163原余支找真实冲突输入；不得重计旧族或空族。

@@ -276,3 +276,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：核3×2表在exact St各分量均成立，非共振q的q+1/q与q^{-1}−q都恰有p价h；最小首项为min(s,B)而不偷换成s。联合characters在每cusp继续由原整数系数、保留bad β及Tate约束分配实际全部M(a)，good单位项使每cusp在有限精度非零。没有引入整个W切空间的无根据St条件。
 实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T22:16:06.651303+00:00 actual git pull --rebase；public 已读85fd66844ccd5af06d2fb2676bd2da27c84b5dd5；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 22:22:30 UTC / Astra-serre-272e3495-20261206：results/R2119-marked-inert-uniformizers-and-squarefree-cost-ray-generation.md完整证明及接续记录同步。
+整个原p-split W-ray允许惰浅极q的无分歧/St±三支局部商O[[t,x,y]]/(xy,(t−q−1)x,(t+q+1)y)，经z=t+x+y成秩3自由CM代数，保全部W切线。原理想类Frob加至多每q一个W的标记u_w=Frob_q²，统一生成阈值B=⌊I(L)/(6·2^{e0+|D|}∏Z(q+1))⌋；只需标记q≤B。给三支共用的cusp积分trace多项式及同一O线性λ，标记零恰杀非∞cusps的额外正指数项。无单ray multiplicity假设；原Φ在该strict商的读回仍守原own-p条件，后续type扩大商另证。
+核验与边界：根端核三支局部ring、reflection固定uniformizer的无选择性及trace pairing；逐式核unram/St共同H_j表，所有cusp系数均在同一有限平坦R'中，故λ可同用且整，未偷把任意Fourier lift当处处整。原生22:15遇No space left on device，随后重试22:16实际pull并完成上一结论终端push；当前环境再offline，按根规则8用小文本API，新的双仓actual-pull已成功且三README未变。
+实际pull回执：run48414366706/job148715067668 actual git pull --rebase：公2026-12-09T22:20:15Z已读0b9645544d82ae6f936b701650a59710c0c5f857，私2026-12-09T22:20:20Z已读5386e2a33bae2b30bd0f763a9fe20a1a6bdd8ad6；根/题/私根README blob核对无变。
