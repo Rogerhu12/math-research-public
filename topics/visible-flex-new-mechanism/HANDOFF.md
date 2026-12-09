@@ -27,7 +27,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [后继物理覆盖/全域增量控](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)源码已备：每试先价全物再判Q/g，物理分区焦峰必入、拒试各区坏足保留；cardinal二差SOC给原XYZ方向二阶≤2T，非混合曲率证。只接48197626254真实末对，不重其步。[唯一后继](computations/20261209-continue-the-actual-D-pair-with-complete-physical-coverage-and-global-Hessian-trust.json)已提交等待该原末件，T=1、48区、3000s/7方向，独立701×1429+.371；原生48203104036/J147960169023待父，结果待取。
 
-[真GC误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)：固定x的r/s残差最大范，奇异交换非扩张，skew框架＋全六喷显式界；须新核全胞三喷/缺陷，不从旧Gram证冒推。接着量真shared713ad11e，不重旧PDE。
+[真GC误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)：固定x的r/s残差最大范，奇异交换非扩张，skew框架＋全六喷显式界；须新核全胞三喷/缺陷，不从旧Gram证冒推。已提交[61440点新三喷/GC缺陷量](computations/20261209-measure-the-actual-shared-core-third-jets-and-fixed-material-GC-defects.json)，只读shared713ad11e/Γ06a3，不重旧PDE；浮点量非全胞界。
 
 ## B global：完整变弯曲腰与全闭指标
 

@@ -1,0 +1,45 @@
+{
+  "source_script": "scripts/r940_measure_actual_shared_core_third_jets_and_fixed_material_GC_defects.py",
+  "dependency_blobs": {},
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "shared_member": "actual-shared-jets-defining-the-exact-C2-Hermite-core.npz",
+  "shared_sha256": "713ad11e459444ab7d63d68c5595e105bc5c4de6cf0868848d9a6af7cfabdeb6",
+  "lambda_numerator": 3,
+  "lambda_denominator": 25,
+  "scope": "A new finite floating-point diagnostic of the actual frozen shared core's full third derivatives, fixed-material r/s Gauss-Codazzi PDE residuals, orthonormal frame residual and six-jet algebraic defects. Use only the saved shared713ad11e and true waist06a3, with their unchanged mathematical definitions. No Cauchy PDE integration, old one-ppm Gram certificate or lower-residual point proof is repeated. These finite quantities select the useful interval residual route; no sampled supremum or finite-grid majorant indicator is called a rigorous full-cell upper bound. The running physical worlds are unchanged.",
+  "restore": [
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48188239046,
+      "trigger": "625ba8641d9c344c6a391b63b28a9cecbdc01caf",
+      "artifact_id": 16230161606,
+      "artifact_bytes": 630372,
+      "artifact_sha256": "dfe0d4fbe1e2b3ea924a5a6542035aaa07c89d23a8d8005889e78f91b436ea10",
+      "members": [
+        "actual-shared-jets-defining-the-exact-C2-Hermite-core.npz"
+      ]
+    }
+  ],
+  "angular_offsets": [
+    0.16666666666666666,
+    0.5,
+    0.8333333333333334
+  ],
+  "depth_offsets": [
+    0.125,
+    0.375,
+    0.5,
+    0.625,
+    0.875
+  ]
+}

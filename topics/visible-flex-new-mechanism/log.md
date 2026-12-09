@@ -151,3 +151,8 @@ The [coverage/Hessian successor](computations/20261209-continue-the-actual-D-pai
 ## 2026-12-09 — Fixed material residual bridge to the true GC solution
 
 [Full proof](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md). From the paid full-period exact development, direct r/s equations in fixed waist arclength yield a maximum-norm residual majorant. The 1/(2z) exchange is contractive, C=(d/J²)B+β(1+3d²M²) uses only known approximate derivatives, and skew-frame stability transfers to every world two-jet. The literal first-cell δ=z³A factors the incoming quotients. This is a new a posteriori theorem, not an error inferred from the old one-ppm Gram certificate. Full-cell third-jet/defect inputs remain to measure. Covered XYZ/Q/g/D successor is 48203104036/J147960169023, waiting only for original 48197626254.
+
+
+## 2026-12-09 — Actual third-jet/GC-frame diagnostic submitted
+
+[New input and scope](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md). On the retained shared713ad11e/waist06a3, 61,440 actual same-position third-jet evaluations price both fixed-material GC residuals, orthonormal frame residuals and all algebraic two-jet defects. No PDE evolution or old Gram certificate is repeated. Midpoint primitive and quintic evaluations are floating point; neither finite maxima nor the illustrative majorant is a continuous error bound. Unique native execution pending.
