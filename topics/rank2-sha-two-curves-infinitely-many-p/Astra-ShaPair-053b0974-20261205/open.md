@@ -24,7 +24,7 @@ R212已把同一Q全norm序列的p≡2mod3两型全深关系与原D=0精确相�
 
 ## 真正共同源与首log系数
 
-R208 balanced五幂packet保同一个原positive target与真实α ξ(barp)。原D零迫全部该packet首导数零；Fourier fiber和V_A内两Hecke整投影已付。Finis控制moving donor在实际p的unit，仍须证明一项真实target first-log survive且控制该vector的content。任意全class-space delta不代替V_A向量。
+R208 balanced五幂packet保同一个原positive target与真实α ξ(barp)。原D零迫全部该packet首导数零；Fourier fiber和V_A内两Hecke整投影已付。Finis控制moving donor在实际p的unit；R226已校准同disc3实际积分向量的central period，仍须证明真实target first-log survive。任意全class-space delta不代替V_A向量。
 
 母题R1526共同椭圆截面是已登记先权，原源为不同K=Q√−3与225曲线；它付共同线丛和完整addition matrix，但没有surviving coefficient。Gaussian适配须付本题disc3、old73/137、five/source phases，且最终在同一实际系数上证明低于规定p精度的valuation。特征零非零或不同零除子不足。
 
@@ -78,7 +78,7 @@ R222已给同两原行同一lift的完整整数分布及唯一peak，位置正�
 
 ## 真实balanced源的整period与两首矩
 
-R223已消5处两local quotient的conductor依赖分母，并用真实相反uniformizer符号分离两行；full global image仍是各原首矩生成的两principal ideals。Finis辅助rank0因子对每fixed好P的充分高ν可为单位，尚须同一实际disc3 automorphic integral vector的global period标定，再付original first moment非零。惯P只有所述finite-moment reindexing，不预借208的split ordinary比较给移动ν signed结论。
+R223已消5处两local quotient的conductor依赖分母，并用真实相反uniformizer符号分离两行；full global image仍是各原首矩生成的两principal ideals。Finis辅助rank0因子对每fixed好P的充分高ν可为单位，R226已用同17 CV/Finis比较校准同一实际disc3 integral vector的global period，尚须original first moment非零。惯P只有所述finite-moment reindexing，不预借208的split ordinary比较给移动ν signed结论。
 
 
 ## 保留原截距的真实level-raising传递
@@ -89,3 +89,8 @@ R224两sign的exact old annihilator已有真l-new toric NV，但也消原d；且
 ## 原signed首导的实际proper类跨p非零
 
 R225已在四quadratic条件的正密度p集合上把完整原D变成同fixed modular curve的proper de Rham投影；两refinements平均和全bad Euler使常数精确，D0等价于dagger primitive。需对无穷不同study p证明这两个原proper类至少一个非零。它们仍含p-adic log、study depletion和p处refinement，尚未给一个固定代数类或有限固定代数log线性组合。单个q系数非零、其它slope非零或已有无限Kummer秩不能直接排指定E′投影为0。
+
+
+## 同disc3单位标定之后的原首导非零
+
+R226已经取得实际积分W及其unmarked参考period单位；split study P的两原Theta平方ideals与原positive Katz ideals完全相同，首导估值精确保留。继续改变高5字符ν、增深17校准或取得更多central unit不自动改变此未知原首导。须在全target first moment上给真正非零，或将225的原proper类与同W比较后证明指定投影非零。惯P的moving signed比较单独待核，不能沿用普通根。

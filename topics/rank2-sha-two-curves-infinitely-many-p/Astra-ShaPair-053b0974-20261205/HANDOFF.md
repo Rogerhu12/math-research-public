@@ -36,7 +36,14 @@ README不改；root唯一tree/ref/issue写者，agents只逐件授权actual UTF8
 
 每slot有两个regular weight1 refinements；明确ordinary fixed-det cocycles的平均恰原Gaussian log，BD全Hecke环付bad Euler项，所有old translations及log导数保留。小slope投影与q-norm估计严格区分；boundary Fr=p×permutation使residue U slope0，故类真正落proper H1。固定E′ projector的两slope1/2部分精确等于c_pD乘固定非零旧微分；原D=0等价于该投影有dagger weight0 primitive。此为完整char0原导数，而非221首位。
 
-root已全文读actual124ef76e/35280B并直接核BD Def2.1/Lem2.3/Th6.2/7.2/Prop7.1、DLR tangent与Coleman§5指定原文。log、refinement及study depletion仍随p变；未把它假定为一个固定代数de Rham类或有限固定代数log表，跨p NV尚缺。R226全文actual已读，正在最后核同disc3全period标定；227/228取得actual待逐节读，未登记未核结论。
+root已全文读actual124ef76e/35280B并直接核BD Def2.1/Lem2.3/Th6.2/7.2/Prop7.1、DLR tangent与Coleman§5指定原文。log、refinement及study depletion仍随p变；未把它假定为一个固定代数de Rham类或有限固定代数log表，跨p NV尚缺。R226的全disc3整period已核并见下；227/228 actual逐节核中，未登记未核结论。
+
+
+## R226：同disc3实际积分向量的全局单位标定
+
+[完整证明](results/R57-two-hundred-twenty-sixth-supplement-a-discriminant-three-integral-calibration-at-a-second-split-auxiliary-prime.md)。对每个充分大good study P（split/inert均可）及cofinite高5字符ν，在同一πν、同一实际disc3 integral primitive function上，用CV的17-isogeny全product equidistribution取得真高17 unit period，再以Finis两rank0 central unit和polarized Wald比较回unmarked Ω0=θ/ν mass，证明后者为unit。正norm projection、全old quotient、17-rational classes、reflected arithmetic dual及5处−1/4边界尾均显式保留；未认同不同代数的canonical period。
+
+同一个W=(1+E73+E137)(1+j23)w保两old目标与同5线。在split study P，full ordinary bounded-series比较给(Θ_d,ν(W)^2)=(K_md)，首导估值等于195原首导，包括0/∞。全study Gauss、ordinary roots及old Euler均保。最初central校准适用惯P，但最后ordinary identity未借给惯P。root全文actual34782B及CV §2.1/Def2.8/Th2.9/Cor2.10直接核；没有原D的跨P非零。225 issue85为7555600505。
 
 ## 最新来源、规则与实际同步
 
@@ -56,6 +63,6 @@ source73 run48325277896/job148378549710 actual sparse partial clone及literal pu
 
 根8/17小UTF8 fallback，fresh-parent/own-H lease/force:false；非快进立即重建，H<10KB/open<30KB/每件<100KB/log≤四内容行。219原issue secondary403全队统一暂停后14:32:04原请求恢复7554378553；当前无hold。未换身份/端点绕限流。
 
-- api_fallback_checked_commit: 8ccd8535453447abaaa29d9a93500b69f1b7da2c
-- api_fallback_checked_utc: 2026-12-09 15:10:25 UTC
+- api_fallback_checked_commit: 6f671ff1ee201c3d457f2b9a809e1f326ba8f19c
+- api_fallback_checked_utc: 2026-12-09 15:12:57 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

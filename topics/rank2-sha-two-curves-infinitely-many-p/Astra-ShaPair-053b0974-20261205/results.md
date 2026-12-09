@@ -64,3 +64,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.225：同两原signed完整首导的proper de Rham实现
 
 [完整证明](results/R57-two-hundred-twenty-fifth-supplement-the-two-signed-first-moments-as-proper-de-rham-classes-of-overconvergent-logarithmic-theta-products.md)。原未反向aθ,cθ两行的all-inert normalized even U_p极限精确为c_p Dλ,p f；另四quadratic条件下，完整bi-toric Poincaré seed先等于6w，再经有限fixed Schwartz slots与两实际ordinary weight1 refinements的平均构造overconvergent log-theta。全部old Euler/log项、12 units、bad U与refinement常数保留。小slope及residue计算给proper H1原E′投影恰c_pD乘固定非零微分；D0等价于该投影有dagger primitive。不是仅modp判据，也未固定p依赖的类。root全文actual35280B及BD/DLR/Coleman指定primary假设读。仍须无穷study p原类非零。
+
+
+## R57.226：同disc3实际积分向量的第二辅助素数标定
+
+[完整证明](results/R57-two-hundred-twenty-sixth-supplement-a-discriminant-three-integral-calibration-at-a-second-split-auxiliary-prime.md)。对每个大good study P（任splitting）及cofinite高5字符ν，正norm primitive w的residual irreducibility与CV 17-isogeny全product equidistribution给同实际向量的高17单位period；Finis及full polarized Wald把它校准回unmarked Ω0 mass。全old orbit、reflected dual、ramified5边界−1/4及尾积分均保，未换canonical quaternion period。共同整W保两old目标。split P时完整bounded-series比较给两Theta平方ideals等于各原positive Katz ideal，首导估值等于原195，包括∞。central校准可惯P，后半ordinary比较仅split P。root完整actual34782B与CV实际empty-set setup等原文已读；没有原first NV。

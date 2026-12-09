@@ -1,6 +1,6 @@
 # log
 
-225原signed完整首导的actual overconvergent log-theta/proper de Rham实现发表；跨p NV仍缺。
-224已d2e2e73e，issue85为7555046388；226全文读，227/228 actual待核。
-source73 actual public14:34:52/private14:37:59，规则不变，约15:20请求74。
-native14:55:13进程前仍失败；两原目标均开，继续原类跨p及真实几何比较。
+226同disc3实际primitive向量的17校准与split ordinary原首导估值比较发表。
+225已0f9cbdb4，issue85为7555600505；227/228 actual逐节核中。
+source73 public14:34:52/private14:37:59；约15:20请求74，规则不变。
+native14:55:13进程前失败；两个原目标均开，继续原proper类跨p非零。
