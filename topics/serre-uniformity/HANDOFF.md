@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：primitive_horizontal
+
+**R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime**（已证明）：[完整证明](results/R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime.md)。任实际K_p=Q√−3、任整/非整J，若靶B_−根数−1且ω((p+1)/6)≤k，则p≪_k√N_B(1+loglog(3N_B))²，包含bad p。解析部分逐个CM系数轨给primitive环类中央值非零：index-p格最短线用χ−3有符号抵消，其余行给√(√N_B/p)；Möbius和、3整除时两个轨分别估，阈值解析上有效。与真实6·2^k项短和强制primitive组合矛盾，整体常数未称有效。[Δ]=[−3]且全部pole阶被3整除时变U得p≪_kU(1+loglog(3U))²。删掉旧t素/3互素限制，但k、U和相反根数仍未全部控制。
+
+完整推了每条余数线最短向量、非中央a^{rs}−ξabar^{rs}的p整除、倒长packing及同一正交1/(rs)；确认trivial人工项在Möbius后消失，两个CM型均有对应非零值。直接组合已推15e01895固定d=6且任J的角色结论；p|N_B用导子指数≥2，U·D_pole导子等价保持原pole信息。没有把固定k阈值当对ω无界一致。
+
+本次实际同步：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

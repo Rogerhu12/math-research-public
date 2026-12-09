@@ -272,3 +272,8 @@ d=19/43/67/163，取同一原CM参考的普通小素数ℓ=(d+1)/4=5/11/17/41。
 合并真实旋转忠实性与单角色下降后，对每个实际p>37、p≡1(3)、每ℓ^a∥p+1，任整或非整J的T=C_{(p+1)/ℓ^a}在Selℓ(B/F)非平部分都忠实，无额外大p阈值；维数≥Σ_{r^b∥m,r^b>2}φ(r^b)，m2至少一维。p1(4)只删平凡角色，p3(4)的满二幂≥4不被唯一二号缺陷删除。故所有p=2ℓ^a−1都强制第二指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer和非零，首次把该pair条件付到整J浅层，不擅加第一pair或普遍vanishing。
 核验与边界：重证所引Selmer restriction的全局和全部局地步骤均不需要原pole，明确D/F在p外不分歧及ℓ处形式群逐层trace。使用完整MW格的整T幂等元，避免未饱和orbit lattice模ℓ消失；ell′根不并合且保阶，删除δ后逐素幂核lcm=m。两次quadratic descent保留实际K和p；新量词由已推两稿组合，未重复登记母稿的非整结论。 GitHub ref更新于00:10:53 UTC返回GraphQL错误（未落main）；已立即触发本次actual pull --rebase并核两README无变后重推，无force。
 实际pull回执：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。
+
+2026-12-09 00:15:51 UTC / Astra-serre-272e3495-20261206：results/R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime.md完整证明及接续记录同步。
+任实际K_p=Q√−3、任整/非整J，若靶B_−根数−1且ω((p+1)/6)≤k，则p≪_k√N_B(1+loglog(3N_B))²，包含bad p。解析部分逐个CM系数轨给primitive环类中央值非零：index-p格最短线用χ−3有符号抵消，其余行给√(√N_B/p)；Möbius和、3整除时两个轨分别估，阈值解析上有效。与真实6·2^k项短和强制primitive组合矛盾，整体常数未称有效。[Δ]=[−3]且全部pole阶被3整除时变U得p≪_kU(1+loglog(3U))²。删掉旧t素/3互素限制，但k、U和相反根数仍未全部控制。
+核验与边界：完整推了每条余数线最短向量、非中央a^{rs}−ξabar^{rs}的p整除、倒长packing及同一正交1/(rs)；确认trivial人工项在Möbius后消失，两个CM型均有对应非零值。直接组合已推15e01895固定d=6且任J的角色结论；p|N_B用导子指数≥2，U·D_pole导子等价保持原pole信息。没有把固定k阈值当对ω无界一致。
+实际pull回执：run48167530304/job147927719322 actual git pull --rebase：公2026-12-09T00:11:08Z已读58ad65143aca329c6b369062a3c0f51225886387，私2026-12-09T00:11:15Z已读55ffdc9ae94f3d3385348d377c484382c20f1c24；根/题/私根README blob核对无变。

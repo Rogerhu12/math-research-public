@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime**（已证明）：[完整证明](results/R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime.md)。任实际K_p=Q√−3、任整/非整J，若靶B_−根数−1且ω((p+1)/6)≤k，则p≪_k√N_B(1+loglog(3N_B))²，包含bad p。解析部分逐个CM系数轨给primitive环类中央值非零：index-p格最短线用χ−3有符号抵消，其余行给√(√N_B/p)；Möbius和、3整除时两个轨分别估，阈值解析上有效。与真实6·2^k项短和强制primitive组合矛盾，整体常数未称有效。[Δ]=[−3]且全部pole阶被3整除时变U得p≪_kU(1+loglog(3U))²。删掉旧t素/3互素限制，但k、U和相反根数仍未全部控制。
+
 此前完整页面保存在[2026-12-08-open-before-all_j_selmer.md](notes/2026-12-08-open-before-all_j_selmer.md)；未付量词均保留。
 
 **R2119-faithful-selmer-rotation-for-integral-invariants-and-the-specified-second-quadratic-pair**（已证明）：[完整证明](results/R2119-faithful-selmer-rotation-for-integral-invariants-and-the-specified-second-quadratic-pair.md)。合并真实旋转忠实性与单角色下降后，对每个实际p>37、p≡1(3)、每ℓ^a∥p+1，任整或非整J的T=C_{(p+1)/ℓ^a}在Selℓ(B/F)非平部分都忠实，无额外大p阈值；维数≥Σ_{r^b∥m,r^b>2}φ(r^b)，m2至少一维。p1(4)只删平凡角色，p3(4)的满二幂≥4不被唯一二号缺陷删除。故所有p=2ℓ^a−1都强制第二指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer和非零，首次把该pair条件付到整J浅层，不擅加第一pair或普遍vanishing。

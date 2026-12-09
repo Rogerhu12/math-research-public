@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime**（已证明）：[完整证明](results/R2119-primitive-ring-class-central-values-on-each-coefficient-orbit-at-an-actual-eisenstein-prime.md)。任实际K_p=Q√−3、任整/非整J，若靶B_−根数−1且ω((p+1)/6)≤k，则p≪_k√N_B(1+loglog(3N_B))²，包含bad p。解析部分逐个CM系数轨给primitive环类中央值非零：index-p格最短线用χ−3有符号抵消，其余行给√(√N_B/p)；Möbius和、3整除时两个轨分别估，阈值解析上有效。与真实6·2^k项短和强制primitive组合矛盾，整体常数未称有效。[Δ]=[−3]且全部pole阶被3整除时变U得p≪_kU(1+loglog(3U))²。删掉旧t素/3互素限制，但k、U和相反根数仍未全部控制。
+
 **R2119-faithful-selmer-rotation-for-integral-invariants-and-the-specified-second-quadratic-pair**（已证明）：[完整证明](results/R2119-faithful-selmer-rotation-for-integral-invariants-and-the-specified-second-quadratic-pair.md)。合并真实旋转忠实性与单角色下降后，对每个实际p>37、p≡1(3)、每ℓ^a∥p+1，任整或非整J的T=C_{(p+1)/ℓ^a}在Selℓ(B/F)非平部分都忠实，无额外大p阈值；维数≥Σ_{r^b∥m,r^b>2}φ(r^b)，m2至少一维。p1(4)只删平凡角色，p3(4)的满二幂≥4不被唯一二号缺陷删除。故所有p=2ℓ^a−1都强制第二指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer和非零，首次把该pair条件付到整J浅层，不擅加第一pair或普遍vanishing。
 
 **R2119-large-fields-for-short-sums-of-original-neighbors-and-simultaneous-primary-support**（已证明）：[完整证明](results/R2119-large-fields-for-short-sums-of-original-neighbors-and-simultaneous-primary-support.md)。任原非CM E/Q、任整/非整J，固定r及非零整数系数的不同真p邻点短和W满足[Q(W):Q]≫p^{1−δ}，故绝对大p时非挠。固定原有理j作为HP2016参数，让全部真共轭共用中心；uniform计数给经过真tuple的弱特殊块，同源树迫该块仍是真p邻点星，cusp六根日志首项产生少于p项的Φp矛盾。故任固定k个(p+1)素因子的完整幂同时出现在一个真角色，所有原输入R≫_A(log p)^A；ω(p+1)≤k强制primitive(p+1)，固定d的C[d]迹亦强制primitive((p+1)/d)当该商ω有界。没有令k随p增长，没有闭合全体原p。
