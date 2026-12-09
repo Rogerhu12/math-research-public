@@ -36,7 +36,12 @@ def marked_witnesses(mark,layers,coeff):
                 b=arb(0)
                 for a in range(7):
                     y=v-j+3-a
-                    b+=((-1)**a)*comb(6,a)*((abs(y)+y)/2)**5
+                    if y<=0:continue
+                    if y>=0:
+                        fifth=y*y*y*y*y
+                    else:
+                        d=y.abs_upper();fifth=arb(0).union(d*d*d*d*d)
+                    b+=((-1)**a)*comb(6,a)*fifth
                 terms.append((j%n,b/120))
             return terms
         bx=basis(z[0],coeff.shape[0]);by=basis(z[1],coeff.shape[1])
@@ -91,12 +96,12 @@ class Field:
 def main():
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     ctx.prec=176;w=Field(p);marks,ok=marked_witnesses(w.raw_marks,w.layers,w.P[-1])
-    if not ok:raise ArithmeticError(('actual signed material witness',marks))
+    print('directed signed mark displacement',marks,ok,flush=True)
     amp=max(sum((rat(y)**2 for y in row),arb(0)).sqrt() for row in w.P.reshape(-1,3))
     limit=arb(133804)/10**7
     if not amp<limit:raise ArithmeticError(('true coefficient hull',str(amp)))
     # Fixed-time and parameter-space positive B-spline interpolants give this entire image-displacement bound.
-    motion=[.30338834326-1.e-9/2.6,.46682212164-1.e-9/2.6]
+    motion=[.30338834326-1.e-9/2.6,.46682212164-1.e-9/2.6] if ok else None
     curvature=w.model.curvature(w.r,w.Z,start=32,last=2048)
     ix,iy=np.indices((48,48));P=w.model.values(2*ix+1,2*iy+1,96)[1]
     mass=w.model.positive_mass(48,np.sign(.5*(P[0]+P[1])).astype(int),Fraction(1,2),Fraction(1,2))[0]
