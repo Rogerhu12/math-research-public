@@ -1,0 +1,107 @@
+name: Assemble both complete physical mixed scalar columns and the two true mean gauges
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-full-scalar-material-columns.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-24.04
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Verify both rule blobs and the original physical readers
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --quiet 'numpy<3' 'scipy<2'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199049729
+          name: two-negative-material-loads-48199049729
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/neg
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48194727452
+          name: actual-broadband-low-turn-loads-48194727452
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/wing
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48190295890
+          name: seventeen-physical-trace-pairings-48190295890
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/terminal
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48159608795
+          name: south-angular-pressure-48159608795
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pc/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48163368834
+          name: physical-north-conormal-48163368834
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pc/north
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          name: negative-gauss-time-budgets-48066353946
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/gauss
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48181474794
+          pattern: adaptive-reference-residual-*
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prev
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48022573471
+          name: two-graded-null-trials
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/charts
+      - name: Verify the original graded characteristic for the full phase functional
+        run: |
+          chart=$(find "$RUNNER_TEMP/charts" -name graded-physical-charts.npz -type f -print -quit)
+          test -n "$chart"
+          echo "d3cd50b4da1bb4b886fbec59c02adcc21055b4b4b2ddcee01c73602ec1407186  $chart" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/grids"
+          cp "$chart" "$RUNNER_TEMP/grids/graded-physical-charts.npz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-graded-phase-input-${{ github.run_id }}
+          path: ${{ runner.temp }}/grids/graded-physical-charts.npz
+          retention-days: 7
+          if-no-files-found: error
+      - name: Certify both original material columns including their two whole caps
+        run: |
+          set -eu
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_full_scalar_material_columns.py "$RUNNER_TEMP/neg/two-negative-material-loads.npz" "$RUNNER_TEMP/wing" "$RUNNER_TEMP/pc" "$RUNNER_TEMP/terminal" "$RUNNER_TEMP/bank" "$RUNNER_TEMP/gauss/negative-gauss-time-budgets.npz" "$RUNNER_TEMP/prev" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-scalar-material-columns-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 7
+          if-no-files-found: error
