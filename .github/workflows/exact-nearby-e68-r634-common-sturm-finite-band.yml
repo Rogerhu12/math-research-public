@@ -1,0 +1,135 @@
+name: E68 R634 common Sturm radial columns and saved full physical cap inputs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-common-sturm-finite-band.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-common-sturm-finite-band.mjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-common-spectrum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-angular-and-radial-columns.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-high-derivative-finite-leakage.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-radial-in-label-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R593-forty-seven-low-mixed-caps.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R616-real-curvature-and-subcollar-prices.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R616-sturm-to-material-and-label-heads.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-common-sturm-finite-band.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R634-common-sturm-finite-band.md
+      - name: Actual pull followed by both instruction comparisons
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,datetime,difflib,json,os,pathlib,subprocess,urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          record={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':head,'rules':{}}
+          print('E68_ACTUAL_RULE_PULL',record['utc'],head,flush=True)
+          changed=False
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              record['rules'][path]=got
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req,timeout=45) as response:
+                      before=base64.b64decode(json.load(response)['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Read and apply changed rules before continuing')
+          out=pathlib.Path('same-sturm-output');out.mkdir(exist_ok=True)
+          (out/'actual-pull-and-rules.json').write_text(json.dumps(record,sort_keys=True)+'\n')
+          PY
+      - name: Read the already completed two physical cap tables and all 64 material reactions
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48346825216
+          artifact-ids: 16305342573
+          path: saved-material-input
+      - name: New directed columns and exact saved-input readout
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,shutil,subprocess
+          root=pathlib.Path('topics/visible-flex-exact-nearby/notes')
+          out=pathlib.Path('same-sturm-output')
+          script=root/'2026-12-09-e68bc6c3-R634-common-sturm-finite-band.mjs'
+          blob=subprocess.check_output(['git','rev-parse','HEAD:'+str(script)],text=True).strip()
+          assert blob=='60a33876144be30a3856d60cca05513b8d8937b4',blob
+          with (out/'common-sturm-columns.json').open('w') as f, (out/'common-sturm-digest.json').open('w') as e:
+              subprocess.run(['node',str(script)],stdout=f,stderr=e,check=True,timeout=300)
+          data=json.loads((out/'common-sturm-columns.json').read_text())
+          wanted=['236419647742872612894314380363327520356706514808','39323485963076290157994728327783117498257623734','324006776276477416830180181485315950706977611355','1780594440728513006958585095618948777307613293389']
+          assert len(data['rows'])==4
+          for row,want in zip(data['rows'],wanted):
+              assert row['Q160'][1]==want,(row['J'],row['L'],row['Q160'])
+              assert len(row['bands'])==60 and row['bands'][0]['lo']==0 and row['bands'][-1]['hi']==65536
+              assert all(a['hi']==b['lo'] for a,b in zip(row['bands'],row['bands'][1:]))
+              assert row['tail']['start']==65536
+          inputs={
+              'two-complete-cap-price-tables.json':'e1bd42aa577d9db22ac6a91e43db2d8a497f8c9e609dc254ba3dacf1102b3829',
+              'actual-three-cap-reactions.json':'b1111559f7508677507875e3f8cbe66f09accfa8c1424fca07e2e161db981f77',
+              'signed-radial-boxes.json':'aa21e896c6870e899d484327f452a15f1d7878f0d8aaccda780c3dacbf5cd2c8'
+          }
+          saved={}
+          dest=out/'physical-input';dest.mkdir(exist_ok=True)
+          for name,want in inputs.items():
+              found=list(pathlib.Path('saved-material-input').rglob(name))
+              assert len(found)==1,(name,found)
+              raw=found[0].read_bytes()
+              got=hashlib.sha256(raw).hexdigest()
+              assert got==want,(name,got)
+              shutil.copy2(found[0],dest/name)
+              saved[name]=json.loads(raw)
+          cap=saved['two-complete-cap-price-tables.json']
+          assert len(cap['single'])==46
+          cap_rows=[]
+          for row in cap['single']:
+              assert row['h']==row['l'] and len(row['parts'])==5
+              cap_rows.append([row['side'],row['h'],row['parts'],row['totalQ160'],row['upper']])
+          material=saved['actual-three-cap-reactions.json']
+          assert len(material['rectangles'])==64
+          rects=[[r['northBand'],r['southBand'],r['northHybrid'],r['southHybrid'],r['double']] for r in material['rectangles']]
+          (out/'saved-cap-row-summary.json').write_text(json.dumps(cap_rows,separators=(',',':'))+'\n')
+          (out/'saved-material-rectangle-summary.json').write_text(json.dumps(rects,separators=(',',':'))+'\n')
+          srcdir=out/'pinned-sources';srcdir.mkdir(exist_ok=True)
+          for name in ["2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs","2026-12-08-e68bc6c3-R607-angular-and-radial-columns.mjs","2026-12-07-e68bc6c3-R557-high-derivative-finite-leakage.mjs","2026-12-07-e68bc6c3-R557-nonlinear-radial-in-label-fourier.mjs","2026-12-08-e68bc6c3-R593-forty-seven-low-mixed-caps.mjs","2026-12-08-e68bc6c3-R616-real-curvature-and-subcollar-prices.md","2026-12-08-e68bc6c3-R616-sturm-to-material-and-label-heads.mjs","2026-12-09-e68bc6c3-R634-common-sturm-finite-band.mjs","2026-12-09-e68bc6c3-R634-common-sturm-finite-band.md"]:
+              shutil.copy2(root/name,srcdir/name)
+          digests={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.rglob('*')) if p.is_file()}
+          receipt={'pull':json.loads((out/'actual-pull-and-rules.json').read_text()),'sourceBlob':blob,
+              'parentRun':48346825216,'parentArtifact':16305342573,
+              'parentArchiveSHA256':'d1e50e28ff15121d27d7a162a2e00e8068008174ff47801792e9031c9ec07270',
+              'allSavedInputSHA256':inputs,'files':digests,'rows':[{'J':r['J'],'L':r['L'],'Q160':r['Q160'],'upper':r['upper'],'tail':r['tail']} for r in data['rows']]}
+          (out/'execution-receipt.json').write_text(json.dumps(receipt,sort_keys=True)+'\n')
+          print('R634_COMMON_STURM_CERTIFICATE',json.dumps(receipt,sort_keys=True),flush=True)
+          print('R634_COMPLETE_CAP_ROWS',json.dumps(cap_rows,separators=(',',':')),flush=True)
+          print('R634_ORDERED_MATERIAL_REACTIONS',json.dumps(rects,separators=(',',':')),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r634-common-sturm-${{ github.run_id }}
+          path: same-sturm-output/
+          retention-days: 7
+          if-no-files-found: error
