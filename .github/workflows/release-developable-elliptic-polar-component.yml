@@ -39,6 +39,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_choose_the_complete_elliptic_meridian_length_from_the_actual_weak_angular_bending_budget.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_rotating_cap_height_and_free_length_together_with_the_nonround_weak_entrance.py
             /topics/visible-flex-new-mechanism/scripts/r940_align_two_different_complete_meridian_lengths_at_both_real_arclength_ends.py
+            /topics/visible-flex-new-mechanism/scripts/r940_use_the_saved_full_periodic_positions_as_actual_soft_world_directions_on_the_closed_cap.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

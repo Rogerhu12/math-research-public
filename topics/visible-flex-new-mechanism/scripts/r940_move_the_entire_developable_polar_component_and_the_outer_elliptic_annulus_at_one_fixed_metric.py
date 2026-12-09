@@ -1,5 +1,6 @@
 """Continue a saved physical surface with exact developable polar sectors and smooth whole-annulus fields."""
 import json
+from r940_use_the_saved_full_periodic_positions_as_actual_soft_world_directions_on_the_closed_cap import SavedPosition
 from r940_align_two_different_complete_meridian_lengths_at_both_real_arclength_ends import physical_price, world_rows, comparison_columns
 from r940_fit_the_actual_rotating_cap_height_and_free_length_together_with_the_nonround_weak_entrance import height_rows, angular_recheck
 import sys
@@ -106,9 +107,13 @@ def main():
     variable=np.arange(3,len(nc)-6)
     controls=A.c.copy()
     kc=prev['comparison_knots'];p=prev['comparison'].copy()
+    frozen_comparison=p.copy()
+    front=SavedPosition(np.load(Path(sys.argv[8]).parent/'actual-height-and-length-reference-front-512.npz'),nt.L)
     def bank(nr,nu,off):
         local=make_grid(physical,old,nr,nu,off,prev['new_knots'],int(prev['angular_count']))
-        return Released(local.s,local.u,local.field(prev['new_world']),A)
+        body=Released(local.s,local.u,local.field(prev['new_world']),A)
+        body.columns.extend(front.local_columns(body.s,body.u,body.base,kc,frozen_comparison,physical.t.L,nt.L))
+        return body
     small=bank(103,112,.371);large=bank(187,160,.653)
     G=Released.__new__(Released);G.s=np.r_[small.s,large.s];G.u=np.r_[small.u,large.u]
     G.cuts=np.cumsum([0,len(small.s),len(large.s)])
@@ -130,12 +135,13 @@ def main():
         raise ValueError('actual parent outside the physical working tube guards '+str(start))
     def save(alpha):
         peaks=[v[i:j].max(0).tolist() for i,j in zip(G.cuts,G.cuts[1:])]
-        print('ACTUAL_MOVING_DEVELOPABLE_CAP',accepted,alpha,peaks,shape.tolist(),float(z[0]),polar_bound(shape),flush=True)
+        print('ACTUAL_MOVING_DEVELOPABLE_CAP',accepted,alpha,peaks,shape.tolist(),float(z[0]),polar_bound(shape), 'front_factors',z[-6:].tolist(),flush=True)
         np.savez_compressed(out/'actual-developable-cap-and-wide-annulus-increments.npz',profile=shape,wide_world=z,comparison=p,comparison_knots=kc,radius_controls=controls,comparison_meridian_length=nt.L,construction_meridian_length=physical.t.L)
     save(0.)
     for it in range(cfg['iterations']):
         ids=samples(v,G,keep);sel=np.unique(np.concatenate(ids));rem=[np.searchsorted(sel,a) for a in ids]
         ss,uu=G.s[sel],G.u[sel];sub=Released(ss,uu,G.base[sel],A)
+        sub.columns.extend((axis,col[sel]) for axis,col in G.columns[len(sub.columns):])
         A.c=controls
         ker,lam,V,aux,xx=world_rows(w[sel],ss,uu,A,kc,p,controls)
         mj=comparison_columns(ss,uu,kc,p,V,lam,aux,free)
@@ -183,7 +189,7 @@ def main():
                                    sparse.csr_matrix((len(admissible),1))))
         jac=sparse.vstack((sparse.csr_matrix(jac),radial_rows),format='csr')
         rhs=np.r_[rhs,certificate_rhs-admissible@controls+5e-12]
-        bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(len(z)-1,.019),np.where(free<len(p)//2,.016,.005),np.full(len(variable),.025)]
+        bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(len(z)-7,.019),np.full(6,.38),np.where(free<len(p)//2,.016,.005),np.full(len(variable),.025)]
         fit=linprog(np.r_[np.zeros(len(bound)),1.],A_ub=jac,b_ub=rhs,bounds=[(-d,d) for d in bound]+[(0,None)],method='highs')
         if not fit.success:
             print('POLAR_AND_WIDE_PROPOSAL',fit.message,flush=True);break
