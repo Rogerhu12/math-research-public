@@ -1,0 +1,33 @@
+name: Change the full polar outlines and the physical curvature transition
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/replace-both-complete-polar-faces-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  full_caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_polar_outline_and_the_physical_parabolic_latitude_in_the_equal_area_sphere_family.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py
+            /topics/visible-flex-new-mechanism/computations/replace-both-complete-polar-faces-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: numpy scipy
+      - name: Price the full corrected moving caps and new world proposals
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_polar_outline_and_the_physical_parabolic_latitude_in_the_equal_area_sphere_family.py' 'topics/visible-flex-new-mechanism/computations/replace-both-complete-polar-faces-20261209/request.json' --out changed-entire-polar-outlines.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-whole-polar-outlines-and-changed-return
+          path: changed-entire-polar-outlines.json
