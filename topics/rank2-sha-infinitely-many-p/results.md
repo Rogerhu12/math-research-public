@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1460（范数七的完整Hecke关系及全部旧位与研究素角分量）**。对原B5∞两period实枚举两个轴与两组三邻，逐项算π−50的二进五行和π10的两低六高、三进共同相及五进乘子。完整Hecke式保留每个旧toric角色对应的研究素μ6投影，且投影在两实际Möbius核复合之后；原曲线名单只占平凡角块。两个轴扣除后系数2、−3，额外角核的十二微分严格独立，非平角需要至少9或16阶tame角色。因此已有原坏条件和普通wild零不能删掉这些真实项；仍须对完整原积分取得非零。[完整证明](results/R1460-the-complete-good-seven-relation-with-all-old-and-study-prime-angular-components.md)。
+
 - **R1459（第一输出槽的三分选择与两坐标系中不可删的双项恒等式）**。取Q=Ω/9仅移第一输出槽，原E225第二槽条件保持，native仍是E−8的同一中心。真实E3两选择各留六支，完整Weyl相位精确给同一s0⊗E324+ω²E−648⊗E4，不能用两选择消掉第二项。输出两个第一低标变高标，真曲线为E−180000、E−1800，第二槽仍E225、E22500。非零共同质量给另一个三周期恒等式，其余项恰是两个原秩二导数，全部尺度与负号保留；尚未证明无穷研究素数上的非零。[完整证明](results/R1459-the-first-output-selector-and-the-two-complete-native-and-output-ordinary-rows.md)。
 
 - **R1458（两组三进秩一旁分支的完整普通纯wild分布恒零）**。在R1457实际B5∞提升及固定2、3、5旧标上，负高列(-72,-1620000)、(36,2025)的整个trivial-tame普通分布严格为零。原primitive球的n/n+1指数与全部父项精确保留；各纯wild扭曲在old位及split研究位保持四曲的负根号，真正完整toric周期故为零。有限层Fourier与有界性进一步杀掉平凡角色和所有低层。该结论缩小了完整普通谱，但正高列的原秩二因子及π10低半项仍在，尚未证明横向非零。[完整证明](results/R1458-vanishing-of-the-complete-ordinary-wild-distributions-in-the-two-rank-one-ternary-sectors.md)。

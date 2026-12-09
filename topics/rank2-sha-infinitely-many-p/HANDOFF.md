@@ -33,3 +33,9 @@ R1458 正式推送头为 `6e5909092ffecc064a17274fcef9319516445698`；完整证�
 取Q=Ω/9仅移第一输出槽，原E225第二槽条件保持，native仍是E−8的同一中心。真实E3两选择各留六支，完整Weyl相位精确给同一s0⊗E324+ω²E−648⊗E4，不能用两选择消掉第二项。输出两个第一低标变高标，真曲线为E−180000、E−1800，第二槽仍E225、E22500。非零共同质量给另一个三周期恒等式，其余项恰是两个原秩二导数，全部尺度与负号保留；尚未证明无穷研究素数上的非零。[完整证明](results/R1459-the-first-output-selector-and-the-two-complete-native-and-output-ordinary-rows.md)。
 
 实际同步：2026-12-09 00:14:15 UTC，Actions run 48194137987 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **894a702f9c8002fa01087efb7018a8cc84d0f58c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1460：范数七的完整Hecke关系及全部旧位与研究素角分量
+
+对原B5∞两period实枚举两个轴与两组三邻，逐项算π−50的二进五行和π10的两低六高、三进共同相及五进乘子。完整Hecke式保留每个旧toric角色对应的研究素μ6投影，且投影在两实际Möbius核复合之后；原曲线名单只占平凡角块。两个轴扣除后系数2、−3，额外角核的十二微分严格独立，非平角需要至少9或16阶tame角色。因此已有原坏条件和普通wild零不能删掉这些真实项；仍须对完整原积分取得非零。[完整证明](results/R1460-the-complete-good-seven-relation-with-all-old-and-study-prime-angular-components.md)。
+
+实际同步：2026-12-09 00:41:53 UTC，Actions run 48198295604 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9726cca5fa98126f0312dc51e9e05ee3328b49a7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
