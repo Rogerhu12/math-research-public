@@ -9,5 +9,8 @@
     16,
     9,
     12
-  ]
+  ],
+  "full_physical_parent": 48216376570,
+  "saved_endpoint_proof": 48218037117,
+  "corrected_duplicate_selection": "compare binding fields; retain both records under distinct names"
 }

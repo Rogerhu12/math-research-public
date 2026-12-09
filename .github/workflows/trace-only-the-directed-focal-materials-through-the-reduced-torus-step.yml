@@ -92,7 +92,7 @@ jobs:
           python-version: '3.12.14'
       - name: Authenticate the independent source and new material-only evaluation
         run: |
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_follow_the_two_directed_focal_materials_and_their_neighbors_on_the_true_registered_torus_without_replaying_the_97_phase_grid.py)" = 5ae8751ea5574efe185307fc2e47c271ee7ef095
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_follow_the_two_directed_focal_materials_and_their_neighbors_on_the_true_registered_torus_without_replaying_the_97_phase_grid.py)" = 341eca7da624e0d9d7750c188c10da9cff824de9
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_recompute_the_new_material_coordinate_torus_on_all_97_real_phases_and_an_independent_grid_with_every_rolling_pair_and_one_fixed_metric.py)" = facba17048400b642fe769cfacaa5ad054acc564
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_both_registered_endpoint_displacements_of_the_complete_material_spline_torus_by_exact_cardinal_weights_and_control_diameters.py)" = b8b06cb0b5bdfe594c861252e6c9ccdfeb52b8da
       - uses: actions/download-artifact@v4
@@ -258,7 +258,19 @@ jobs:
           github-token: ${{ github.token }}
           name: all-the-same-materials-on-49-times-of-the-third-actual-torus
           path: topics/visible-flex-new-mechanism/same-materials-parent
-      - name: Enclose both endpoint motions and evaluate only the new physical material rows
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48218037117
+          github-token: ${{ github.token }}
+          name: only-the-new-directed-curvature-materials-and-both-torus-endpoint-motions
+          path: topics/visible-flex-new-mechanism/retained-reduced-endpoints
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48216376570
+          github-token: ${{ github.token }}
+          name: complete-sparse-97-phase-physical-and-common-metric-step
+          path: topics/visible-flex-new-mechanism/authentic-complete-physical
+      - name: Evaluate the missing material rows on the actual reduced and complete shapes
         working-directory: topics/visible-flex-new-mechanism
         timeout-minutes: 225
         run: python scripts/r940_follow_the_two_directed_focal_materials_and_their_neighbors_on_the_true_registered_torus_without_replaying_the_97_phase_grid.py

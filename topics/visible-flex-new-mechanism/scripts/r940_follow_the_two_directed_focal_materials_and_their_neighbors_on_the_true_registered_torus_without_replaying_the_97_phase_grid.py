@@ -56,12 +56,26 @@ def at_certified_middle_patch(model, witness):
 
 def main():
     ctx.prec=144
-    markers.main()
+    transferred=json.loads(markers.unique("registered-material-spline-endpoint-motion.json").read_text())
+    if not transferred["both_proved"] or not transferred["reconstructed_physical_update"]:
+        raise ValueError("the actual registered endpoint proof was not restored")
+    first=Path("centered-world/actual-centered-torus-physical-source-selection.json")
+    second=Path("verified-initial-cover/actual-centered-torus-physical-source-selection.json")
+    a,b=json.loads(first.read_text()),json.loads(second.read_text())
+    for key in ("attempted_root_run","attempted_head","use_returned_result","root_conclusion","verified_230_minute_receipt",
+                "selected_third_artifact_id","named_root_artifact_ids"):
+        if a[key]!=b[key]:
+            raise ValueError(("conflicting physical source identities",key))
+    second.rename(second.with_name("original-initial-cover-physical-source-decision.json"))
     centered=np.load(markers.unique("genuine-global-centered-distance-torus-with-complete-material-tangent-fields.npz"))
     receipt=json.loads(markers.unique("full-matrix-normal-equation-material-coordinate-torus-step.json").read_text())
     saved=np.load(markers.unique("true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz"))
     witness=json.loads(markers.unique("middle-phase-third-torus-certified-focal-witness.json").read_text())
     controls,shared,prior,accepted=held.payload(saved,receipt,centered)
+    sparse=np.load(markers.unique("full-sparse-material-tensor-actual-97-phase-result.npz"))
+    end=json.loads(markers.unique("full-sparse-material-tensor-actual-97-phase-result.json").read_text())
+    if not end["complete"] or not end["best"] or "final_six" not in sparse:
+        raise ValueError("the completed all-column update is missing")
     if not accepted or not witness["strict_physical_exclusion"] or witness["phase"]!="1/2":
         raise ValueError("missing required physical parent or witness")
     model=surface.Model()
@@ -74,6 +88,17 @@ def main():
     if len(np.unique(z,axis=0))!=len(z):raise ValueError("new witness labels repeat")
     h=surface.complete_target_jet(model,z)
     h=surface.metric_correction(h,z,shared.reshape(9,6,3),True)
+    hbase=h
+    h=surface.metric_correction(h,z,sparse["shared_metric_coefficients"].reshape(9,6,3),True)
+    dco=sparse["physical_material_coefficients"]
+    if dco.shape!=controls.shape:raise ValueError("changed physical material basis")
+    common={tuple(row):k for k,row in enumerate(sparse["material"])}
+    pairs=[(j,common[tuple(row)]) for j,row in enumerate(z) if tuple(row) in common]
+    if pairs:
+        vi,vo=map(np.asarray,zip(*pairs))
+        reference=sparse["final_common_two"][vo]
+        if np.max(abs(h[vi]-reference)/(1+abs(reference)))>1e-9:raise ArithmeticError("common target reproduction")
+        reference_world=sparse["final_six"][:,vo]
     basis=surface.real.fit.spline_all(z,15,9)[:6]
     world=[];records=[];indices=[];name="supplemental-directed-curvature-materials-on-the-actual-torus"
     for j in range(97):
@@ -81,18 +106,24 @@ def main():
         W,T,_=model.at(t,z)
         Y,_=surface.registered_six(model,t,z,W,T)
         co=sum(float(a)*controls[k] for k,a in surface.real.time_weights(t,len(controls)))
-        Y=Y+np.stack([b@co for b in basis],axis=1)
+        YC=Y+np.stack([b@co for b in basis],axis=1)
+        w_D=sum(float(a)*dco[k] for k,a in surface.real.time_weights(t,len(dco)))
+        Y=YC+np.stack([b@w_D for b in basis],axis=1)
+        if pairs and np.max(abs(Y[vi]-reference_world[j])/(1+abs(reference_world[j])))>2e-7:
+            raise ArithmeticError(("the saved all-column shape was not reproduced",j))
+        kC=physics.curvature_frame(YC)[5]
+        rC=1/np.max(abs(kC),axis=1)
         rates=physics.curvature_frame(Y)[5]
         logs=held.norms(h[None,:,0],Y[None,:,1:3])
-        entry=dict(j=j,min_focal=float(1/abs(rates).max()),world_witness_middle_label_focal=float(1/max(abs(rates[len(initial)]))),
+        entry=dict(j=j,reduced_min_focal=float(rC.min()),reduced_at_directed_label=float(rC[len(initial)]),min_focal=float(1/abs(rates).max()),world_witness_middle_label_focal=float(1/max(abs(rates[len(initial)]))),
                    log_peak=float(abs(logs).max()))
         world.append(Y);indices.append(j);records.append(entry)
         if j%8==0 or j==96:
             np.savez_compressed(name+".tmp.npz",material=z,H_two=h,registered_six=world,indices=indices,
-                                reduced_controls=controls,source_stage=3)
+                                reduced_controls=controls,complete_controls=dco,source_stage=3)
             Path(name+".tmp.npz").replace(name+".npz")
             print("SUPPLEMENT",j,entry["min_focal"],entry["log_peak"],flush=True)
-    result=dict(parent_reduced_run=48216183280,strict_witness_parent_run=48217319585,
+    result=dict(parent_complete_run=48216376570,registered_common_label_checks=len(pairs),parent_reduced_run=48216183280,strict_witness_parent_run=48217319585,
                 certified_initial_stations=irec,known_middle_station=mrec,base_middle_grid_labels=published.tolist(),
                 minimum_new_focal=min(x["min_focal"] for x in records),worst_new_log=max(x["log_peak"] for x in records),
                 on_prior_strict_middle_witness=records[48],whole_material_count=len(z),held=97,complete=True)
