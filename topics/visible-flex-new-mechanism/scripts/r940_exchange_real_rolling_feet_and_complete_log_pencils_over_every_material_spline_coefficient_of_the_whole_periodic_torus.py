@@ -4,6 +4,7 @@ from fractions import Fraction
 import json
 
 import clarabel
+import r940_certify_a_global_dyadic_dual_lower_bound_for_each_actual_bounded_sparse_torus_cone_direction_and_locate_its_material_loads as finite_dual
 import numpy as np
 from scipy import sparse
 from scipy.spatial import ConvexHull,cKDTree
@@ -140,6 +141,18 @@ def solve(system,keys,p,scale):
     b=np.r_[b,hi,-lower]
     Aall=sparse.vstack([A,J],format="csc");ball_cones=[clarabel.SecondOrderConeT(3) for _ in range(J.shape[0]//3)]
     cones=[clarabel.NonnegativeConeT(A.shape[0]),*ball_cones]
+    linear_names=[]
+    cone_names=[]
+    for name in sorted(keys):
+        if name[0]=="log":
+            cone_names.extend([(*name,-1),(*name,1)])
+        elif name[0]=="focal":
+            cone_names.append(name)
+        else:
+            linear_names.append(name)
+    linear_names.append(("macro",))
+    linear_names.extend(("upper",i) for i in range(N))
+    linear_names.extend(("lower",i) for i in range(N))
     def step(weight,rows,col,extra):
         P=sparse.diags(np.r_[np.full(n,weight),1.e-7,1.e-7],format="csc")
         q=np.zeros(N);q[col]=1.
@@ -153,7 +166,10 @@ def solve(system,keys,p,scale):
         sc=slack[A.shape[0]:].reshape(-1,3)
         infeas=max(0.,float(-linear.min()),float(np.max(np.linalg.norm(sc[:,1:],axis=1)-sc[:,0])))
         if not np.all(np.isfinite(x)) or infeas>1.e-5:raise ArithmeticError(("raw physical cone residual",infeas))
-        return x,dict(status=str(obj.status),time=float(obj.solve_time),iters=int(obj.iterations),solver_reported_solved=str(obj.status)=="Solved",
+        certified=None
+        if obj.z is not None and np.all(np.isfinite(obj.z)):
+            certified=finite_dual.objective_bound(rows,extra,q,lower,hi,obj.z,A.shape[0],linear_names,cone_names)
+        return x,dict(exact_linearized_epigraph_lower=certified,status=str(obj.status),time=float(obj.solve_time),iters=int(obj.iterations),solver_reported_solved=str(obj.status)=="Solved",
                       max_constraint_violation=infeas,geometry=float(x[-2]),log=float(x[-1]))
     x,first=step(2.e-6,Aall,-2,np.r_[b,h])
     b[A.shape[0]-2*N+n]=min(hi[n],max(0.,x[n])+5.e-6)
