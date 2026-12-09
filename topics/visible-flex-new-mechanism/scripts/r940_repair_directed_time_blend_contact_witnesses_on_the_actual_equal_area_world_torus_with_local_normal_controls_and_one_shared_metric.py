@@ -20,7 +20,7 @@ from world_covector_harmonic_torus import covectors,addrow
 from full_physical_mixture_simplex import target,AXES
 from joint_true_area_material_torus import area_and_gradient,price_rows,peaks
 from area_of_full_step_and_unique_equal_area_endpoint import motion_interval
-from certify_complete_areas_and_material_motion import moments,gauss10
+from certify_complete_areas_and_material_motion import moments,gauss10,positive_area_every_time
 from forward_bounds import I
 from actual_between_site_two_contacts import foc,pair,directed,dy,ar
 from joint_after_post_parallel import compiled
@@ -198,11 +198,12 @@ def main():
     ix=min(range(len(sequence)),key=merit)
     idx=np.argsort(-hot[ix])[:5]
     directed_rows=directed_fixed(K+(sequence[ix]*delta+128)//256,[records[i] for i in idx],I0[1],arb(item['lower']),gs)
+    certified_area=positive_area_every_time(dict(controls=K+(sequence[ix]*delta+128)//256,denominator=DEN))
     np.savez_compressed(out/'physical_equal_area_harmonic_torus_on_local_normal_supports_and_one_metric.npz',
         time=ts,parent_step=num,steps=sequence,selected=ix,increment=delta,tensor=ct,tensor_delta=dc,
         checks=tx,values=vs,feet=fs,motion=mx,original_contact_prices=hot)
     report(out,'equal_area_supported_physical_steps_on_actual_interior_time_contact_witnesses.json',
         dict(parent=mb,parent_step=num,number= nf,work_times=len(work),rows=len(rhs),shape_coefficients=co.tolist(),
              source_points=[[t,*z] for t,z in owners],log_area_fd=tests,epigraph=sol.x[-2:].tolist(),
-             raw_selection=ix,finite_area_spectral_envelopes=envelopes,directed_inherited_feet=directed_rows))
+             raw_selection=ix,all_time_positive_area_anchor=str(certified_area),finite_area_spectral_envelopes=envelopes,directed_inherited_feet=directed_rows))
 if __name__=='__main__':main()
