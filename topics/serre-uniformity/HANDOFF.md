@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：prescribed_poles
+
+**R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three**（已证明）：[完整证明](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)。任原K=M槽、任J/U/rank，令d=sf(−3(J−1728))、B={q≥5|d:(3/q)=−1}，每q必是真pole。新dyadic 3-line两二次因式证明even d迫p11(12)、v2J6、v2(J1728)7、d/2=1(4)；与Hilbert reciprocity合成|B|≡r₂+r₃(2)，r₂为原E[2] sign在2分歧，r₃为d的Q3平方类−1或3。r₂≠r₃即B奇非空，直接排任整J，无height/class前件。非整上同曲线全部实际层N整除gcd_B(q²−1)，M部分N_M整除gcd_B(q−χM(q))且q≥2N_M−1，logden≥NΣ_Blogq；四width6 cubeclass行再有3N倍pole。旧tame/Tate只复用；奇偶强非空及全N消费者新增。任大d/gcd和相等两局部号仍未全排。
+
+完整核even d的本征Δ好化e=4、char2 cyclic表、E[3] Frobenius二个2-orbit、显式quartic因式与c²式，再核三个Hilbert处及∞。q=原p一项仅从B中排，未误断p∤d；原p5(12)时1728普通与SS冲突。全部实际层仅乘已有Tate整除，不提升Galois深度。08:34:25/31Z实际公私pull均成功；三README blob无变且QUEUE仍本会话进行中，精确已读提交记录于本HANDOFF。
+
+本次实际同步：run48167530304/job148158278311 actual git pull --rebase：公2026-12-09T08:34:25Z已读2bba29b06e6676dbc8d5e3ad7a2a113e1ffca84f，私2026-12-09T08:34:31Z已读4b7daf2d30339b3ec0af9e263e1852e5fbad3131；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

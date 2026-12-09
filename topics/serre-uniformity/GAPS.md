@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-prescribed_poles.md](notes/2026-12-08-GAPS-before-prescribed_poles.md)；未付量词均保留。
+
+**R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three**（已证明）：[完整证明](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)。任原K=M槽、任J/U/rank，令d=sf(−3(J−1728))、B={q≥5|d:(3/q)=−1}，每q必是真pole。新dyadic 3-line两二次因式证明even d迫p11(12)、v2J6、v2(J1728)7、d/2=1(4)；与Hilbert reciprocity合成|B|≡r₂+r₃(2)，r₂为原E[2] sign在2分歧，r₃为d的Q3平方类−1或3。r₂≠r₃即B奇非空，直接排任整J，无height/class前件。非整上同曲线全部实际层N整除gcd_B(q²−1)，M部分N_M整除gcd_B(q−χM(q))且q≥2N_M−1，logden≥NΣ_Blogq；四width6 cubeclass行再有3N倍pole。旧tame/Tate只复用；奇偶强非空及全N消费者新增。任大d/gcd和相等两局部号仍未全排。
+
 **R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist**（已证明）：[完整证明](results/R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist.md)。原K=M、width6四行b=4p,4p²,p,p²、[J]=[b]=[s²]，保任实际d=sf(−3(J−1728))。若指定C:y²=x³+d³b² rank≤1，原小指数p∤n迫全部有理点在p局部去3挠后闭包恰A_k，k=floor(vpJ/3)≥h_p；对dV²=U³+b²的非零U，精确最小深度由w<0时−w/2、w=0或j时0、w>j时w−j给出。故一个独立p-unit U或ds²=1+br³且p∤r的有理解即排原首层，含移动d且局部3挠无需有理。p8两行负偶squarefree d、3∤d、d在p裂、3∤h(Q√d)时，逐位下降及Scholz/parity给Sel3恰1，免rank前件；仍需同一原数据上的实际p-unit点。旧d1二式判据不重计，高秩和全群深局部像仍开。
 
 **R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field**（已证明）：[完整证明](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)。固定任意原E[2]三次域F，任变化Cartan域、任多任大真pole及所有实际p^a的共同积N，实处份额L∞=log⁺|J|满足L∞≪_F(1+H/N)log(2N)。真pole上原γ理想赋值皆N倍，扣除范数只依Δ_F的非pole小理想后主化，仅一变量β高度O_F(1+H/N)，单位指数<N，BW保logN而无logH。非整D>1还直接有H≥Nlogq≥(N/2)log(N+1)，遂L∞/H≪_Flog(2N)/N，无Cartan合成域次数损失。任何固定正实处份额因此绝对界全N，含非整首层；每个F给真实无限非整曲线族份额≥2/3−o(1)。保变化R_F,h_F,Δ_F费用；实份额≥α的单层N迫Δ_F≫α,εN^(2/3−ε)。旧整J与四固定rank1实估计不重计；任大F和分母占几乎全height仍开。 精确去重：固定F的非共同CM各层及整J已由R2118的DU界排清，新增固定F实份额消费者只按旧未闭same-CM余支计；M的固定Cardano类不固定J cubeclass或单一Mordell纤维，仍保无rank前提。 进一步去重R1300：五固定同CM二分域、p1(3)、全原标量已有L∞/H≪logp/p，非仅四个cube/rank1支；新增在M及其他原量词、全部共同N、变化域费用，不重计该旧单p实界。
@@ -28,21 +32,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-quarter-leading-height-bound-for-a-specified-rank-zero-mordell-target.md)。任一实际指定Mordell靶rank0，完整原height统一 h(J)≤L(p)/2+Cp²=(1/4+o(1))p²log p（含整J，C有效绝对）。固定D_(3,∞) Brandt系数空间的短闭步迹、stabilizer权与6正则树球多项式给a5=0系统O(p/log p)；T5先消其余系统，整Hecke对应范数exp(Cp)，归一周期≥exp(−Cp)。全部真实输入平移的Schur–Plancherel给实处首系数平方，和各有限pole的同一Norm精确抵消，无重复算范数。接旧sharp cubic/Gaussian full-layer lower bound，整J的非三倍v_pJ或δ3/9排足够大p的二层；任另一异常r与p若一者有非三倍正接触则不许r≥p，p有接触时r≤(1/√2+o)p、两者皆有时≤(1/(2√2)+o)p。新3同源变量m消费者必有own cubic接触，故其整/非整二层均排且p为唯一最大；第一层孤立p仍未绝对界。
 
-此前完整页面保存在[2026-12-08-GAPS-before-full_six_sign.md](notes/2026-12-08-GAPS-before-full_six_sign.md)；未付量词均保留。
-
-**R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons**（已证明）：[完整证明](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)。路线范围核对：四固定CM d=19/43/67/163、p惰时，真实E[6p]规定模曲线的所有自对偶不可约自动形式因子仍根号−1。独立2/3/p惯性给全Cartan乘积与同一reflection；保持CM transfer的−号和各uniformizer相位。非不变角色各有限处有真实toric向量、仅无穷处取division故负号；不变角色以真实reflection乘积选择二扭，含2/3旧式及低导子逐项根号仍负。CM形式潜在进一步分裂由ramified自扭和有限Cartan遗漏角色排。只加入原有2/3标记不能制造中央非零的rank0商；不声称MW秩公式、不删除任何原p或有理点，G2继续。
-
-**R2119-three-isogeny-selmer-ranks-and-a-variable-cube-class-on-the-specified-mordell-targets**（已证明）：[完整证明](results/R2119-three-isogeny-selmer-ranks-and-a-variable-cube-class-on-the-specified-mordell-targets.md)。两实际Mordell靶的3同源下降已完整付清：J为cube且d₂=dK、K负奇基本D并与6p互素时，twisted行d₃≤2r₃(ClK)+1；untwisted行d₃=2含真3挠点。3∤hK则两靶3∞-Selmer corank均恰1，log den(J)>L(p)/2由原点迫两rank恰1且Sha[3∞]=0；四CM d=19/43/67/163皆在此范围，不能误由奇偶推出小高度的正MW秩。另给真实扩大：p2/5 mod9、width3 A_(4m)^(D_K)，m=[p^jJ]正cube-free，p∤6Dm、每q|m为1mod3且惰K、3∤hK，原d₂任意；两下降的valuation总维≤1，明确mod9/(D/3)的W+行迫full Sel₃=0。真log den≤L/2、全N/p<(p−1)/4，且每q|m必为原pole，m^p|den，m≤[p(p+1)/(p−1)]^((p−1)/4)。D及m素支撑可任大但孤立p仍未界。 新§6补实际source范围：变量m的三W+行在3处分别迫m1时tame C4、p3mod4、v3J≥6，m4时ordinary good二扭且v3J=0与−11/−8非剩余，m7允许两号；wild3的原K/E2共轭号逐项排除。以D=−7/−47、同一J=(m/p^j)u³弱近似构造2/3/p/D/m全部指定处相容的局部模型，证明这些有限局地检查不自行清空新输入；未构造全局非满表示，不计G1/G2完成。
-
-**R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole**（已证明）：[完整证明](results/R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole.md)。同一母表实际Q靶rank0时，把每个g∈PGL₂(Fp)的真实输入平移在同一pole、同一Tate frame上同时积分；Schur反演给e_a e_C∈q^(n_q/p)O[ρ(G)]，N(C)中固定尖点的反射及自对偶反算子再给e_C e_a同除性，故原正迹整数T_a有v_q≥2n_q/p。所有pole共用一个范数，得den(J)²|Norm(T_a)^p及log den(J)≤L(p)/2。对同曲线所有已达大素幂积N，非整支N/p<(p−1)/4，真六重pole支<(p−1)/24；原三次/2-Selmer两个消费者都继承，无q在标记域惰性的假设。整J有限位断言空泛，孤立第一层和双正秩仍在。
-
-**R2119-the-full-height-at-either-specified-rational-mordell-target**（已证明）：[完整证明](results/R2119-the-full-height-at-either-specified-rational-mordell-target.md)。任意实际 p>37、任一母表指定有理 Mordell 靶秩零，均给原 J 的完整高度 h(J)≪p²log p，包含整 J；不假设 Manin 常数。用固定有限型 O(p) 重数、整 Hecke 对应给归一化周期 exp(−Cp log p) 下界，真实 CM 投影与多项式挠阶先迫同一路径复积分为零，再用原首系数正范数矛盾。接 R1838 真合成域次数界，充分大 p 时所有 ≥p 的实际异常层重数和≤2，即整 J 的 p 深度≤2。非整已有深度一；仍保留第一层、整二层与两指定靶均正秩。
-
 ## 2. 仍须证明的原命题
 
 **G1：任意非CM原曲线的全部异常素绝对有界。** 须存在绝对C，使所有非CM E/Q 的每个异常p≤C。现有P(E)≪(6DU)^C、含真实浅pole的界及UR界中的D/U/R可任大，尚不能推出此命题。整J、固定导子、固定接触支撑分别有限或有效也不能替代全部量词。 有理立方J已进一步归为P_all≪(2+D₂)^C，外加下述四个固定CM全层余支；D₂的任大增长仍未控制。 已另排所述固定三次norm分子、真实3处三循环的全p子族，允许U₃任大；任意分子是否通过这些norm测试仍是实际限制。 对|num J|奇平方的全族，原p≡1(12)已在两外实区间全部排，中间区间仅余五个固定非CM值的degree-one超奇异素；这种密度零尚不排孤立任大p，其他分子和p剩余类仍在。 新三CM接触另完整排0<J<1728、A=5x²的全部p≡1(12)，并把A=10x²限于p≡13(24)、3∤A的两条固定有理值同余；此子族缩小不覆盖一般分子。
 
 固定二分域的实尖点部分现已由[全实际层积的实处界](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)支付，含任变非整分母：若仍有任大N，则log⁺|J|/h(J)≪_FlogN/N，分母必须占几乎全部height。剩余需处理该有限实区域以及变化的原F，不能把固定正实份额当作所有原曲线。
+
+原K=M输入的2/3局部号不同时，已由[规定的奇数极点集](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)排整J，并把全部真实N压到同一d所给gcd(q²−1)、M部分gcd(q−χM(q))。仍须处理两号相等、B为空或全部指定q随d增长的原曲线；这不是绝对p界。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 

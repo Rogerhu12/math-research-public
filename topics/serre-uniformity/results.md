@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three**（已证明）：[完整证明](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)。任原K=M槽、任J/U/rank，令d=sf(−3(J−1728))、B={q≥5|d:(3/q)=−1}，每q必是真pole。新dyadic 3-line两二次因式证明even d迫p11(12)、v2J6、v2(J1728)7、d/2=1(4)；与Hilbert reciprocity合成|B|≡r₂+r₃(2)，r₂为原E[2] sign在2分歧，r₃为d的Q3平方类−1或3。r₂≠r₃即B奇非空，直接排任整J，无height/class前件。非整上同曲线全部实际层N整除gcd_B(q²−1)，M部分N_M整除gcd_B(q−χM(q))且q≥2N_M−1，logden≥NΣ_Blogq；四width6 cubeclass行再有3N倍pole。旧tame/Tate只复用；奇偶强非空及全N消费者新增。任大d/gcd和相等两局部号仍未全排。
+
 - **R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist**（已证明）：[完整证明](results/R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist.md)。原K=M、width6四行b=4p,4p²,p,p²、[J]=[b]=[s²]，保任实际d=sf(−3(J−1728))。若指定C:y²=x³+d³b² rank≤1，原小指数p∤n迫全部有理点在p局部去3挠后闭包恰A_k，k=floor(vpJ/3)≥h_p；对dV²=U³+b²的非零U，精确最小深度由w<0时−w/2、w=0或j时0、w>j时w−j给出。故一个独立p-unit U或ds²=1+br³且p∤r的有理解即排原首层，含移动d且局部3挠无需有理。p8两行负偶squarefree d、3∤d、d在p裂、3∤h(Q√d)时，逐位下降及Scholz/parity给Sel3恰1，免rank前件；仍需同一原数据上的实际p-unit点。旧d1二式判据不重计，高秩和全群深局部像仍开。
 
 本页保留最近的完整结论索引。此前完整页面及更早归档链保存在[results-archive-2026-12-08-before-real_cusp.md](results-archive-2026-12-08-before-real_cusp.md)；旧结论不重计，按需要读取对应证明。
