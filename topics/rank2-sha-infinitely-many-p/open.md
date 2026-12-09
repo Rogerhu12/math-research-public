@@ -4,6 +4,33 @@
 
 [截至R1447的完整原页](notes/2026-12-08-open-through-r1447-4eb6371501b5.md)逐字保存本次整理前的全部公式、已证输入和更早归档；原相对链接以课题根为基准。
 
+## 同一Hamilton积的两类归约和普通通常主部
+
+R1468在任意奇数次全实循环域 $L$ 选择固定正整数端点 $\tau$，把原 $F_N$ 的共轭积 $Y_N$ 留在 $K^1$。在 $p$ 分裂于 $K$ 而不完全分裂于 $L$ 时，两条轴的真实有限相位给
+$$
+ Z_m=S_m-s_pS_{m-1}+S_{m-2}=C_m-C_{m-2},\qquad
+ \alpha^{-m}(Z_m-\beta Z_{m-1})\longrightarrow
+ 24[L:\mathbf Q]c(M)(1-\alpha^{-2})J_w .
+$$
+这里 $S_m=\log_pY_{p^mM}$，$s_p$ 是原旧角色和其逆的迹，$\beta=p/\alpha$；所有 mixed $M$、单位域、parent 和两阶精度损失都已支付。惯素上同一积仍读原 $A_p$。其固定有理系数级数满足
+$$
+ D_L(X)-p^{-2}D_L(X^p)\in\mathbf Z_p[[X]]
+ \ \Longleftrightarrow\
+ \begin{cases}A_p=0,&p\text{ 惯于 }K,\\J_w=0,&p\text{ 分裂于 }K,\end{cases}
+$$
+适用于不完全分裂于 $KL$ 的全部充分大素数。[完整双归约证明](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md)
+
+R1469已把这里的原 $J_w$ 直接接到固定曲线 $E_{225}$ 的整个通常主部：对全部充分大 ordinary split $p$，纯 toric 测度满足
+$\Theta_f^2=c_p[u_p]A_{225}\,\iota A_{400}$，先付零质量后才有 $J_w=J_f/\delta$。两个 primitive Gauss 因子、全旧相和相反 CM 型都保留；Agboola–Howard 的正号通常 Selmer 主猜想给 $2\operatorname{ord}_1\Theta_f\ge\operatorname{corank}\operatorname{Sel}_{p^\infty}(E_{225}/\mathbf Q)$。故 $J_w\ne0$ 已足原通常有限性，不需要原全射线限制，也没有有限 Sha 前提。[普通算术比较](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)
+
+当前继续同一固定序列的跨素数非零问题。完全分裂于 $KL$ 的可能分母集合密度虽可任意小，不能由此推其半径损失总和小；泛参数的 Gauss 赋值亦须支付水平零极。尚未得到无穷不同研究素上的非零。
+
+## 辅助十三的原质量、残留曲线与完整新空间
+
+R1467的真实三进根泛函和完整十四邻表，给原二维行 $b_2$ 的指定 $\lambda$ 十三边质量恰为 $-M_A/12\ne0$。对应两项对数和的 primitive 导数逐角色严格相消，非零来自质量。其六邻补证给 pure 原参考 $A$ 的中心化对数 $\log_p(a/\bar a)M_A/6\ne0$，并认证两对新有理曲线 $(73125,100\cdot13^5)$、$(-585000,-800\cdot13^5)$ 的四个中心值非零；第三对 $(-11250\cdot13^5,-650)$ 只知中心乘积为零。不能再把已付清的前四个中心值作为缺口；需保真实至多120维旧空间与全部移动研究素核，完成原坏条件的闭合。[十四邻与六邻补证](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)
+
+R1466另把分裂私素的完整固定旧空间估成 $O(\sqrt N\,\tau(N)/\ell)$，并在正密度射线上得到整 $\ell$-new Steinberg 非零见证。固定旧 Hecke 特征多项式的平方可整地消去整个旧空间，但它的 $P(0)=0$ 也杀掉原 CM 首导通道。这里的新空间非零尚未完成通常主部的原非零比较。[完整旧空间与整新见证](results/R1466-the-full-split-oldspace-and-an-integral-steinberg-witness-in-the-private-valuation.md)
+
 ## 同一辅助素数的两个有限域指数
 
 R1450及补证固定 $C=E_{225}$、参考 $R=E_{-1800}$ 和原四次旧行。对任一好有理素数 $q$ 分裂于 $K=\mathbf Q(\sqrt{-3})$，先计算 $n_q=\#C(\mathbf F_q)$，并使用完整非轴第一球上的原整数权。
