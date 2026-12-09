@@ -605,3 +605,10 @@
 170：Gaussian基本方格的真carry乘积给q_p(A)=Lπ(A)/barπ mod𝔭。对全部P<p<2P，一个J_P=lcm(1,…,floor P)同时清除所有Lπ(A)分母。逐个保168的两坐标、各cusp旧Fourier、Cartier抽系数及宽度，得到同一固定数域中的Tπ≡barπ²·96dφκ²S₂/a_p mod𝔭；共同D_P=D^O(P)J_P^d对区间研究p全为单位，D_PTπ整且所有复嵌入对数大小O_X(P)。改善的是完整低窗特征零lift，原S₂早已有多项式界。Tπ仍随π变化，尚无共同非零子式的跨p整除结论。
 
 [Complete proof](results/R57-one-hundred-seventieth-supplement-a-common-gaussian-carry-denominator-for-the-original-joint-coefficient.md) · [Exact arithmetic verification script](scripts/r170-gaussian-carry-common-window.mjs).
+
+
+## R57.171 — Two rational tori and eight marked Hilbert reference values
+
+171：在同一真实Hilbert向量及同一个有理Hamilton群内，两个F=Q√−3周期之和与K′=Q√−146周期满足(I_F+I_F,b)/I_K′=ξ(−2/3)(A+B)/(6P_M)。真Cl(K′)=C16、Cl(M)=C8，辅助q的prime真生成八类；全部Jacobi平均与二次伴侣已付。固定primitive两参考为1与−16/72；完整局部Waldspurger比较给P_M/(A−B)为研究单位。dyadic与反射给P_M=2(D0+2D1+D2)。norm25右移在Hilbert树是一条非有理水平边，不能套有理距离二Hecke公式。仍缺原和在无穷研究p的严格一阶估值。
+
+[Complete proof](results/R57-one-hundred-seventy-first-supplement-two-rational-tori-and-eight-marked-hilbert-reference-values.md) · [Exact finite verification script](scripts/r171-the-second-rational-cm-circle-and-its-eight-reference-marks.mjs).
