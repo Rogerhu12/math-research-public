@@ -1,5 +1,5 @@
 {
- "entry": "released_harmonic_clock.py",
+ "entry": "saturated_two_endpoint_world.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -621,16 +621,20 @@
    "topics/visible-flex-new-mechanism/scripts/r940_release_all_three_spatial_components_of_the_smooth_common_torus_metric_on_the_focally_corrected_physical_world.py",
    "8bcc424d8ec706a5e61777dcce779932562cf260"
   ],
-  "released_harmonic_clock.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_solve_both_actual_harmonic_coordinates_on_the_focally_corrected_torus_and_test_its_entire_positive_registered_material_clock.py",
-   "288087ceb21cbec6db74b9d5f15a49b7e97b6aa8"
+  "convex_physical_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_and_intermediate_torus_images_by_convex_combinations_of_real_material_points_while_pricing_the_whole_common_tensor.py",
+   "356aef71b1b4f72c7ac1a4002fbe4170c7d79a01"
+  ],
+  "saturated_two_endpoint_world.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_release_both_torus_endpoint_images_using_bounded_smooth_convex_secants_to_actual_material_points_and_the_complete_target_metric.py",
+   "a6fc5a6e63855affcfa2425aef694a17b9be0305"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Restore the repaired physical field and re-register it using its newly solved complete harmonic coordinates",
+ "subject": "Release the terminal metric bottleneck and the actual initial image together with pointwise length-bounded, smooth secants",
  "additional_previous": [
   [
    16179384245,
@@ -751,6 +755,10 @@
   [
    16241360018,
    "f59bb98923c0f3bef28010a3024b0a3c432545d450a089ccefbcdc2feb03479b"
+  ],
+  [
+   16240292821,
+   "52349f5fe4d3f4191b74758d7a2fb456c8d932df7de15aff11deed4d910ccec8"
   ]
  ],
  "restore_members": [
@@ -850,6 +858,7 @@
   "complete-three-eighths-torus-after-actual-compact-world-and-density-steps.npz",
   "actual-new-eight-step-torus-missed-feet-and-measured-extrema.npz",
   "new-positive-periodic-material-clock-on-the-actual-eight-step-world-torus-with-equal-endpoint-charts.npz",
-  "physical-terminal-focal-patch-for-the-eight-step-torus.npz"
+  "physical-terminal-focal-patch-for-the-eight-step-torus.npz",
+  "full-three-component-positive-comparison-tensor-on-the-corrected-eight-step-torus.npz"
  ]
 }
