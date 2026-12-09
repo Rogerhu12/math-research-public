@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_index_residue_exclusions
+
+**R2119-complete-residue-classes-of-original-mordell-indices-without-a-ratio-bound**（已证明）：[完整证明](results/R2119-complete-residue-classes-of-original-mordell-indices-without-a-ratio-bound.md)。原四条p≡5 mod6时signed D_m在m→−m、pm及m+(p²−1)下严格不变，含mod p零值。实际r在±s、±ps整套移动类即迫p|D_s−1，不设r/p上界；固定s=13用四个精确B13证书得到全progressions有限p结论，例r=p²+12。最短orbit代表非积分时|s|≳√logp。一般p还有周期(p−1)lcm(t,6)。保留其余全部r类，未宣绝对uniformity。
+
+根全审cf2dca21消息全文并独核F_pm=-F_m、3因子在p5/11 mod12与index号相消、零值无除法、普通周期指数整除。删除B_s=1却D_s≠1的空句，明确固定多项式需(f(1),6)=1。依赖已排队signed theorem；额度恢复依序提交。
+
+本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

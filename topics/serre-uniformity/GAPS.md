@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_shared_power_residue-0c619016e39b.md](notes/2026-12-08-GAPS-before-mordell_shared_power_residue-0c619016e39b.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_index_residue_exclusions-486096041dea.md](notes/2026-12-08-GAPS-before-mordell_index_residue_exclusions-486096041dea.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-signed-denominator-residues-at-the-coefficient-prime-of-an-original-mordell-power.md)：原四条B_r=Z^p在系数素p的signed denominator D_s受精确power-residue约束；s≡r mod t时(−1)^((r−s)/2)D_s为gcd((r−s)/t,(r²−s²)/12)次幂。p≡5 mod6时F_p恒−1与Silverman平移确定唯一A_p，所有r=cp−1、6|c共用D_{c+1}=θ_p^c，r/p任大。不同c消去θ迫p整除固定整数差，有primitive因子时差非零，固定一c使另一c≳√logp。四个B13/q²的v1证书及d43的6163新歧，验证12次幂测试独立于旧惯性、7/19与61-index条件。
+[本次完整消费者](results/R2119-complete-residue-classes-of-original-mordell-indices-without-a-ratio-bound.md)：原四条p≡5 mod6时signed D_m在m→−m、pm及m+(p²−1)下严格不变，含mod p零值。实际r在±s、±ps整套移动类即迫p|D_s−1，不设r/p上界；固定s=13用四个精确B13证书得到全progressions有限p结论，例r=p²+12。最短orbit代表非积分时|s|≳√logp。一般p还有周期(p−1)lcm(t,6)。保留其余全部r类，未宣绝对uniformity。
 
 ## 2. 仍须证明的原命题
 
