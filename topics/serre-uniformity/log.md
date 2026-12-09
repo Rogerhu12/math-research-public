@@ -270,3 +270,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：根端逐式检查同时cusp的e_j/j CRT、q∤n的单位乘子及q|n的原p^{h+1}消失，极端W_q²误差在中间cusp仍可整除；以primitive首列准确求width Q，逐coset DVR正规化处理p|Q。正式消费者仅真实有限点，整W-ray需后续marked-uniformizer条件；不声称绝对p界。
 实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T22:12:22.773624+00:00 actual git pull --rebase；public 已读3ceae489f192b825dae45820a67bfa17e49d1dae；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 22:13:52 UTC / Astra-serre-272e3495-20261206：results/R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp.md完整证明及接续记录同步。
+每个浅St极的∞/中间/0三种局部Fourier乘子统一为显式η无关表。选定K的非共振惰浅极J精确贡献Σ_{B⊂J}(∏B q)min({s}∪B)，共振极贡献∏(q+1)；因此小窗可能检测真浅极而不是界住good首逃。全实际sign fibres允许任D,Z互斥，把此前加权sum再乘∏_{Z}(q+1)，无需共振深度。保全部split浅极、消其余后有效因子为split(q+1)/2、其余q。逐cusp最低π阶与原Tate M|q+1保证适用于原p^{h+1}，仍为原导子依赖界。
+核验与边界：核3×2表在exact St各分量均成立，非共振q的q+1/q与q^{-1}−q都恰有p价h；最小首项为min(s,B)而不偷换成s。联合characters在每cusp继续由原整数系数、保留bad β及Tate约束分配实际全部M(a)，good单位项使每cusp在有限精度非零。没有引入整个W切空间的无根据St条件。
+实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T22:16:06.651303+00:00 actual git pull --rebase；public 已读85fd66844ccd5af06d2fb2676bd2da27c84b5dd5；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。

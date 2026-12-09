@@ -20,3 +20,16 @@
 
 原结点及统一低秩消费者已推60fcd9baf4c5e4a812f77d3175a6419bf2c227f0；外q两行乘积窗已推5b92d68cc3fb973356a3d3ced05dd5f0a1dd3669。下一条为各浅极全部cusps精确表75bba2205f636beb6f35ec1d20ffafb86a14f20b，marked inert整W稿869ea3287922fbe305dd4b547a1ef36fe7348324；原两物理宽度32b995c646a8e91f3bcc1b3adca428f458f773dc；canonical doubled节点双坐标939cca7610ed55b4c346c67a9931ac0bf880267c。新多S同Mordell靶a781ad14335ba47465ee0eea3001b3a610a1e83d与多pole-type母阶a223bb58b843de0f29c5113acaea71e6d9b481c2待根端读取。height继续own-p类型一维切线接回无ν限制的原首逃；aux继续一般p外q共同单位/真极冲突；global专职全局，三槽均显式gpt-6.2-astra/ultra，变化域秩上界及孤立p未付。
 终端补充回执：2026-12-09T22:12:22.773624+00:00 actual git pull --rebase；public 已读3ceae489f192b825dae45820a67bfa17e49d1dae；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+## 本次完成：all_shallow_cusp_coefficients
+
+**R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp**（已证明）：[完整证明](results/R2119-the-first-nonzero-coefficient-at-every-shallow-steinberg-cusp.md)。每个浅St极的∞/中间/0三种局部Fourier乘子统一为显式η无关表。选定K的非共振惰浅极J精确贡献Σ_{B⊂J}(∏B q)min({s}∪B)，共振极贡献∏(q+1)；因此小窗可能检测真浅极而不是界住good首逃。全实际sign fibres允许任D,Z互斥，把此前加权sum再乘∏_{Z}(q+1)，无需共振深度。保全部split浅极、消其余后有效因子为split(q+1)/2、其余q。逐cusp最低π阶与原Tate M|q+1保证适用于原p^{h+1}，仍为原导子依赖界。
+
+核3×2表在exact St各分量均成立，非共振q的q+1/q与q^{-1}−q都恰有p价h；最小首项为min(s,B)而不偷换成s。联合characters在每cusp继续由原整数系数、保留bad β及Tate约束分配实际全部M(a)，good单位项使每cusp在有限精度非零。没有引入整个W切空间的无根据St条件。
+
+本次实际同步：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+本次resonant稿已推aab217ecaa3932c60e77d8184a6375a9e772714c，遇4次非快进均立即actual pull --rebase、核根/题hash再推成功。下一项marked全W稿已根端完整读，随后own-p实际两点差稿7037c8e5f8f70114273635e02d9fa42b0f661364将去掉非quad系数素ν限制；其局部型切线仅多至一个W，原strict商边界不改变。全局覆盖仍按GAPS.md，不计绝对p已解。
+终端补充回执：2026-12-09T22:16:06.651303+00:00 actual git pull --rebase；public 已读85fd66844ccd5af06d2fb2676bd2da27c84b5dd5；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
