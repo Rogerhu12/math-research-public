@@ -1,4 +1,4 @@
-name: Fit actual regular S4 disks with fixed physical seam jets and common world Gram
+name: Certify the two-sided true normal tube of the complete S4 hard core
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,11 +8,6 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
-    strategy:
-      fail-fast: false
-      matrix:
-        length: ['0.025','0.04']
-        depth: ['0.85','1.10','1.35']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -56,7 +51,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('9ad1d0738b9be7c70e8765e7294888cd4846155e',8719)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('43a0970549b0121570b7f1d2c20ed0463c971374',9476)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -65,19 +60,9 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          if [[ '${{ matrix.length }}' == '0.025' ]]; then
-            artifact=16348450848
-            digest=fff35090af42c9b24c0d96e7244990bfd6af5bcbdf611ee2a4352c809224ab1a
-          else
-            artifact=16348176165
-            digest=21c455acc7b14c0609c8acee2c11edb085ef565d9547e1b73ae020a2983a0a45
-          fi
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > original.zip
-          echo "$digest  original.zip" | sha256sum --check
-          unzip -q original.zip -d seeds
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
-      - name: Test actual physical support and fit two regular full-world cap spaces
+      - name: Enclose all ordered material chords on the actual hard core
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -87,11 +72,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_free_hermite.py '${{ matrix.depth }}' | tee runtime/registered-scalars.log
+          python quarter_screw_true_tube.py | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-world-Hermite-${{ matrix.length }}-${{ matrix.depth }}-${{ github.run_id }}
+          name: osc-s4-core-normal-tube-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
