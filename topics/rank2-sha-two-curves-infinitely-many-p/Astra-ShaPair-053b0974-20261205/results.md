@@ -119,3 +119,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.236：六原数列的height及两个层次的整性
 
 [完整证明](results/R57-two-hundred-thirty-sixth-supplement-heights-and-integral-multiplicative-primitives-of-the-six-gaussian-sequences.md)。全原weight1卷积给平方height总和O(X³)、固定处radius1与保subpower的共同denom界；固定t的split单位只在其(t/l)+子集。固定Q乘法series及其逆在每大惯p无条件整、复系数≤1；两实坐标的下一2-function条件 iff原D0，所有正价亦能在深层识别。完整A-analytic norm-one稀疏反例证明这些一般界不补BCL严格正capacity，未把反例称modular shell。root完整actual稿/primary核，原目标仍开。
+
+
+## R57.243：原ordinary MW反圆Pfaffian及whole usual首矩等价
+
+[完整证明、实际原刊归一与root复核](results/R57-two-hundred-forty-third-supplement-the-ordinary-mordell-weil-pfaffian-and-the-original-first-moment.md)。固定原Pj/iPj半阿贝尔扩张及真ordinary canonical splitting给8M_ji≡ηj(log xi) mod纯logs；j1728两sigma修正均0，actual opposite-eigen covector代数。完整Goursat/torus-fullness及AST给两曲线八entries模纯logs线性独立，从而每原反圆MW 2×2 Pfaffian非零。PR full usual height仍有2+n_K维；结合同place positive Katz/main ideal和195真Theta²得所有大split p的whole usual Sha有限 iff 原D非零。MW块不排额外n_K，未得无穷p。root actual25759B及MT/MST/PR/AH/AST精确primary核；不套sign−tower或cyclotomic regulator猜想。

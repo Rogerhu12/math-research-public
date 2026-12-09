@@ -144,3 +144,8 @@ R235已把双aux原S²的未知价精确隔成原whole usual t_d；MWdet和rank0
 ## 原数列的实际全处延拓与非齐次几何
 
 R236给了原六数列逐处radius、全height、共同denom与惯p真整乘法primitive；下一层仍精确等价原D0。其A-analytic反例说明一般低height/完整惯Gauss/无限Kummer秩不保证代数性。继续用原weight2产品及指定proper类的额外结构，或证明同一原source严格正capacity的adelic延拓；不能把固定l的o_l(n)先与全l求和交换，也不能把可随l挑t变成一个全处对象。
+
+
+## 原ordinary反圆MW非退化后的full Selmer余项
+
+R243已将原canonical splitting准确变成固定代数semiabelian opposite-eigen log，并证明每原curve的MW反圆Pfaffian非零；同prime的通常full Selmer仍可能有额外n_K维。PR的augmentation order按整个2+n_K算，故ordinary D非零现在与whole usual primary有限等价，但没有排n_K>0。下一步须给原usual余核的独立消失/上界，或真正global diagonal class的原origin非零；不得把MW非退化、某辅助周期或generic tower非零当作穷尽full Selmer。新的244 actual module分裂稿仍须完整control核，不借不满足bad-place前件的Howard简化。
