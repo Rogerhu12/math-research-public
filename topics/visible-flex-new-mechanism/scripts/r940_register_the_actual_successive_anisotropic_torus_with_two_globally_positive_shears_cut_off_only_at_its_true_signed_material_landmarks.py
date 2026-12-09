@@ -29,13 +29,16 @@ class FixedMarks:
         strength=max(0.,1-min(t,1-t)/.10)
         a=1-strength*w**3;b=strength*6*(w*w/r2)[:,None]*d
         dd=strength*(6*(w*w/r2)[:,None,None]*np.eye(2)-24*(w/r2**2)[:,None,None]*d[:,:,None]*d[:,None,:])
-        return a,b,dd
+        return a,b,dd,k
 
 def layer(z,J,U,control,marks,t):
     for k in range(2):
         s=Basis(z,*SIZE,2).jets(control[:,:,k:k+1])[:,:,0];f=s[:,0];df=s[:,1:3];h=s[:,[3,4,4,5]].reshape(-1,2,2)
-        a,b,dd=marks.mask(z,t);v=a*f;g=b*f[:,None]+a[:,None]*df
-        second=dd*f[:,None,None]+a[:,None,None]*h+b[:,:,None]*df[:,None,:]+df[:,:,None]*b[:,None,:]
+        a,b,dd,nearest=marks.mask(z,t)
+        anchored=Basis(marks.q,*SIZE,0).jets(control[:,:,k:k+1])[:,0,0][nearest]
+        # Subtract the value at each anchor; its actual differential is free.
+        v=f-(1-a)*anchored;g=df+b*anchored[:,None]
+        second=h+dd*anchored[:,None,None]
         jj=(J@g[...,None])[...,0];hh=J@second@J.swapaxes(-1,-2)+np.einsum('pija,pa->pij',U,g)
         z[:,k]+=v;J[:,:,k]+=jj;U[:,:,:,k]+=hh
 
@@ -62,9 +65,10 @@ def actual_error(G,L):
 def propose(t,K,ts,gs,q,layers,marks,trust):
     G,dG=regs(t,K,ts,gs,q,layers,marks,2);L=gs['Hinv']
     e,w=np.linalg.eigh(L@G@L.swapaxes(-1,-2));vectors=L.swapaxes(-1,-2)@w
-    B=Basis(q,*SIZE,1);eta,grad,_=marks.mask(q,t)
-    value=B.b[0].multiply(eta[:,None]).tocsr()
-    derivative=[(B.b[0].multiply(grad[:,i,None])+B.b[i+1].multiply(eta[:,None])).tocsr() for i in range(2)]
+    B=Basis(q,*SIZE,1);eta,grad,_,closest=marks.mask(q,t)
+    anchor=Basis(marks.q,*SIZE,0).b[0].tocsr()[closest]
+    value=(B.b[0]-anchor.multiply((1-eta)[:,None])).tocsr()
+    derivative=[(B.b[i+1]+anchor.multiply(grad[:,i,None])).tocsr() for i in range(2)]
     rows=[];bounds=[];n=SIZE[0]*SIZE[1]
     for i,sg in ((0,-1),(1,1)):
         v=vectors[:,:,i];sp=sg*(e[:,i]-1);ids=np.argsort(-sp)[:325]
