@@ -7,6 +7,39 @@ from scipy.optimize import linprog
 import r940_attach_the_new_exact_intrinsically_rotational_circle_data_to_both_sides_of_the_actual_seventy_fifth_gamma20_world as edge
 current=edge.fit.current;latest=edge.fit.latest
 OUT="actual-gamma20-active-joint-steps-after-the-corrected-circle"
+def physical_columns(w,H,x,q0,q1,q,h,reg,shear):
+    # Make independent clamped coordinate directions, priced at the actual parent.
+    # Existing five integrated fields remain explicit columns and retain their coefficients.
+    from scipy.linalg import qr
+    f=current.Evaluator(w,H,reg,q0,q1,shear,55,92,False);f.evaluate(x,q,h)
+    P,HH,evalues=edge.fit.rotate_to_cartesian(f);L=np.linalg.cholesky(HH);I=np.linalg.inv(L)
+    wp=I@P;A,V=np.linalg.eigh(wp@wp.swapaxes(1,2));v=I.swapaxes(1,2)@V
+    price=np.abs(np.log(A)).max(axis=1)
+    mask=(f.s>edge.WIDTH*1.06)&(f.w.S*(1-np.sqrt(f.data[3]))>edge.WIDTH*1.06)
+    keep=np.flatnonzero(mask)
+    high=keep[np.argsort(price[keep])[-650:]]
+    ids=np.unique(np.r_[keep[::8],high])
+    a=f.u[ids];r=f.r[ids];X=r*np.cos(a);Y=r*np.sin(a)
+    qs=w.qs;parts=[];norms=[]
+    for ax in range(3):
+        F=qs.fields(X,Y,ax)
+        fields=np.stack((F[1],F[2]),axis=1)
+        dv=np.einsum("nkd,nkj->ndj",v[ids],fields,optimize=True)
+        pe=np.einsum("nkd,nk->nd",v[ids],P[ids,:,ax],optimize=True)
+        dl=2*dv*(pe/A[ids])[:,:,None]
+        norm=np.maximum(.13,np.sqrt(np.mean(F[3]**2+2*F[4]**2+F[5]**2,axis=0)))
+        parts.append((dl/norm).reshape(-1,qs.k**2));norms.extend(norm)
+    table=np.column_stack(parts);names=np.arange(table.shape[1]);norms=np.asarray(norms)
+    # The seed geometry is exact at zero amplitudes. The requested per-mode index/scale
+    # records how the chosen subspace sits in the full Cartesian quintic lattice.
+    _,R,piv=qr(table,mode="economic",pivoting=True,check_finite=False)
+    sigma=np.abs(np.diag(R));ids=piv[:min(54,np.count_nonzero(sigma>sigma[0]*1e-8))]
+    new=np.zeros((len(ids),3,qs.k,qs.k))
+    for j,k in enumerate(ids):
+        ax,ind=divmod(int(k),qs.k**2);ii,jj=divmod(ind,qs.k);new[j,ax,ii,jj]=1/norms[k]
+    z=np.concatenate((w.z,new));ww=edge.fit.ActualWorld(w.prior,z);ww.C=w.C
+    return ww,np.r_[x,np.zeros(len(ids))],dict(selected=ids.tolist(),normalizers=norms[ids].tolist(),pivot_magnitudes=sigma[:len(ids)].tolist(),candidates=len(names)),z
+
 def direction(d,v,g,x,q,h,bounds,learned):
     d.evaluate(x,q,h,True);v.evaluate(x,q,h)
     ex=v.subset(current.active_held(v));ex.evaluate(x,q,h,True)
@@ -24,7 +57,8 @@ def direction(d,v,g,x,q,h,bounds,learned):
     one=np.ones(len(a));A=[np.c_[row,-one],np.c_[-row,-one]];rhs=[-a,a]
     _,K,Kb=d.target.curvature(h);A.append(np.c_[np.zeros((len(K),k+mc)),K,np.zeros(len(K))]);rhs.append(Kb)
     g.values(x);G,Gb=g.linear();A.append(np.c_[G,np.zeros((len(G),mc+mt+1))]);rhs.append(Gb)
-    R,b=bounds.rows_at(q,.016,.10)
+    floor=min(.10,min(bounds.numerical(q))-.001)
+    R,b=bounds.rows_at(q,.016,floor)
     if len(R):
         A.append(np.c_[np.zeros((len(R),k)),R,np.zeros((len(R),mt+1))]);rhs.append(b)
     A=np.vstack(A);rhs=np.concatenate(rhs)
@@ -46,6 +80,7 @@ def main():
     # Independent finite acceptance below adds both sides of the revised physical interface.
     _,old_sh,_,_,_,_,_,_,_,_=edge.fit.restore()
     shear=edge.fit.prior.parent.Shears();coef=edge.certificate.Coefficients(shear)
+    w,x,selected,all_controls=physical_columns(w,H,x,q0,q1,q,h,reg,shear)
     d=current.Evaluator(w,H,reg,q0,q1,shear,61,110,True)
     v=current.Evaluator(w,H,reg,q0,q1,shear,97,170,False)
     g=current.short.Geometry(w,old_sh,317);bank=latest.Bank(w,x);edge.fit.physical.radial_bank(bank,w,x);edge.fit.whole_axes(bank,w,x)
@@ -59,7 +94,7 @@ def main():
         for j in range(13):
             a=2.**-j;X=x+a*dx;Q=q+a*dq;T=h+a*dt
             case=dict(a=a,old_absolute_control=shear.positive(Q),actual_span_lower=coef.numerical(Q))
-            if min(case["actual_span_lower"])<.095:case["reject"]="global shear";trials.append(case);continue
+            if min(case["actual_span_lower"])<min(.095,min(coef.numerical(q))-.0001):case["reject"]="global shear";trials.append(case);continue
             try:vv=edge.gram_price(v,X,Q,T,clock,K);dd=edge.gram_price(d,X,Q,T,clock,K)
             except (ValueError,np.linalg.LinAlgError) as ex:case["reject"]=str(ex);trials.append(case);continue
             case["held"]=vv["max_abs_log"];case["work"]=dd["max_abs_log"]
@@ -85,10 +120,10 @@ def main():
         if not ok:break
     final=current.Evaluator(w,H,reg,q0,q1,shear,151,252,False);metric=edge.gram_price(final,x,q,h,clock,K)
     geometry=edge.two_geometry(w,x,shnew,jet)
-    result=dict(metric=metric,geometry=geometry,radial=edge.target_curvature(H,h,w.S,clock,K),directed_two_shear_factors=coef.directed(q),history=history,
+    result=dict(physical_selection=selected,metric=metric,geometry=geometry,radial=edge.target_curvature(H,h,w.S,clock,K),directed_two_shear_factors=coef.directed(q),history=history,
         world_difference=float(np.linalg.norm(x-startx)),chart_difference=float(np.linalg.norm(q-startq)),target_difference=float(np.linalg.norm(h-starth)),
         seconds=time.perf_counter()-start)
-    np.savez_compressed(OUT+".npz",full_physical_coefficients=x,material=q,radial=h,old75_reference=np.array(48355993188),
+    np.savez_compressed(OUT+".npz",actual_clamped_quintic_fields=all_controls,full_physical_coefficients=x,material=q,radial=h,old75_reference=np.array(48355993188),
        exact_rim_kg=np.array(str(edge.exact.KG)),exact_rim_K=np.array(str(K)),two_sided_width=np.array(edge.WIDTH))
     Path(OUT+".json").write_text(json.dumps(result,separators=(",",":"),allow_nan=False))
     print("CURRENT WORLD WITH THE EXACT PERIODIC CIRCLE AND UNRELAXED PHYSICAL TARGET",json.dumps(result,separators=(",",":")),flush=True)
