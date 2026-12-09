@@ -1,0 +1,65 @@
+name: Correct both global integrals on the actual nonuniform physical torus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/normalize-both-global-torus-integrals-through-actual-ambient-world-fields-after-the-nonuniform-steps.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 125
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: physically-adapted-time-knots-and-working-geometry-reserve-on-the-real-torus
+          run-id: '48274102493'
+          path: parent
+      - name: Inspect the returned number of physical steps
+        id: physical_state
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          [p]=Path('parent').glob('*.json')
+          r=json.loads(p.read_text())
+          assert r['complete']
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('accepted='+str(r['accepted']),file=f)
+          PY
+      - uses: actions/download-artifact@v4
+        if: steps.physical_state.outputs.accepted == '0'
+        with:
+          github-token: ${{ github.token }}
+          name: true-off-grid-contact-and-complete-rectangular-bank-on-the-released-marked-torus
+          run-id: '48267197065'
+          path: previous-world
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: enclosed-middle-material-sites-on-the-released-cross-time-physical-torus
+          run-id: '48274574302'
+          path: directed-parent
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_correct_both_the_area_and_total_mean_curvature_of_the_actual_torus_with_regular_ambient_fields_and_reprice_the_shared_tensor.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: area-and-total-mean-curvature-corrected-physical-torus-and-directed-endpoint-positions
+          path: |
+            simultaneous-global-area-and-total-mean-curvature-physical-torus*
+            directed-endpoint-positions-and-rolling-radius-after-the-nonuniform-world-torus-steps.json

@@ -127,3 +127,5 @@
 - [十二个实际世界层后两真材料点仍超过材料宏阈值0.05615212，中时123处焦过](results/R940-both-monotone-inverse-shears-transfer-complete-directed-physical-torus-jets-through-all-later-world-layers.md)。48274574302严得δmat>2.91711250、δE>1.15284042；全时reach和共同度量另待证。
 
 - [新半径20圆座腰：严格整腰厚度与quarter同相双宏余量](results/R940-a-new-twenty-radius-circular-seat-waist-has-strict-thickness-and-quarter-phase-macro-reserves.md)。
+
+- [总平均曲率和固定材料Newton张量总变差给同度量误差下界；两个全域积分的正规环境变形](results/R940-total-mean-curvature-bounds-the-common-metric-error-through-the-registered-newton-tensor-and-an-ambient-world-test-corrects-both-global-integrals.md)。时间分片可微时适用，非时间可微族另待证。
