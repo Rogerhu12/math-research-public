@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：rotation_discriminant
+
+**R2119-the-rotation-field-discriminant-at-a-second-layer-with-a-rank-zero-mordell-target**（已证明）：[完整证明](results/R2119-the-rotation-field-discriminant-at-a-second-layer-with-a-rank-zero-mordell-target.md)。同一实际p若有母表指定Mordell靶rank0又达到p²，则原J必整；新¼高度与正接触质量给U≪p^(1/(2√2))、K外奇接触V≪p^(1/(3√2))、D₂≪|discK|V。own cubic/Gaussian二层已排，剩δ0/6且p∤UD₂。原k₂≠K用R1325真三轮换与全p²外coset同一Frobenius，迫|discK|≫εp^(24/5−14/(15√2)−ε)；k₂=K用首脱m=2/3/4实际S4，保所有U的三循环惯性，Qσ≪D₂U²、Qσsign≪D₂²U²，真实四循环q≪ε(D₂U)^(1+ε)及p²|非零偶trace，迫|discK|≫εp^(4−1/(2√2)−ε)。平凡k₂排。故每个固定K的全部own reduction与整/非整J，在rank0前件下充分大p均无第二层；变化K保真实判别式增长，BS常数无效，孤立第一层仍未界。
+
+主代理全文10800字核验，重读R1325全证明VL.2–5及§5、R2094 §§1/2.2实际first-escape满S4和迹valuation、positive-contact(1)精确GX/GY。重算u=1/(2√2),v=1/(3√2)及(6/5)(4−u)−v。S4群商杀scalar，tameI4→transposition，I3→3-cycle；不假原mod4满或U=1。Artin三维是D8一维诱导、两侧degree4 Mellin且保normal-field BS无效性。好约化扩张保同一Frobenius与Fq、q=p用SS零迹排，q≠p真trace被p²整除；未将未达到的p层提高。
+
+本次实际同步：run48167530304/job148100759078 actual git pull --rebase：公2026-12-09T06:35:04Z已读28057c8fd999649197cd03df0689f2e159221f95，私2026-12-09T06:35:09Z已读35235d562d2349caa8547b6ad2680283ea5970ce；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
