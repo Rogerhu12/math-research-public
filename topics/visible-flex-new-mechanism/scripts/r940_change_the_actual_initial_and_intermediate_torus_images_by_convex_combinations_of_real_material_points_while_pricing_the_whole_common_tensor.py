@@ -2,6 +2,7 @@
 from pathlib import Path
 import numpy as np
 from scipy.optimize import linprog
+from scipy.spatial import cKDTree
 from scipy.sparse import csr_matrix, hstack, vstack, kron, eye
 from geometry import Basis
 from repair_terminal_focal import Repair, principal, bump, time_weight
@@ -87,7 +88,16 @@ class World:
         vals=w.old
         rows=vals[np.unique(np.concatenate([np.argsort(vals[:,i])[-18:] for i in (1,2,3)]))]
         extra=np.unique(np.vstack((rows[:,4:6],rows[:,6:8],rows[:,8:10],rows[:,10:12])),axis=0)
-        src=data['site'];self.z=np.vstack((src,extra));self.ns=len(self.z);self.r=w.r
+        src=data['site']
+        src_tree=cKDTree(src%1.,boxsize=1.)
+        extra=extra[src_tree.query(extra%1.)[0]>2.e-6]
+        filtered=[]
+        for z in extra:
+            if all(np.linalg.norm((z-p+.5)%1.-.5)>2.e-6 for p in filtered):filtered.append(z)
+        extra=np.asarray(filtered).reshape(-1,2)
+        self.z=np.vstack((src,extra));self.ns=len(self.z);self.r=w.r
+        if len(extra)==0:raise ArithmeticError('no independent exchanged physical feet')
+        print('periodic material feet retained at the existing and exchanged sites',len(src),len(extra),flush=True)
         B=Basis(self.z,*self.shape,2)
         self.B=[a.toarray() for a in B.b];self.nb=self.B[0].shape[1]
         sp=Basis(src,*w.f.P.shape[1:3],2);chart=Basis(self.z,*w.ctr_shape,1)
@@ -123,6 +133,10 @@ class World:
             A=O[self.ids,0];W=mix(O,A,self.B,ct)
             if rows:
                 rr=differentiated_rows(W,Q,self.r);sv=[];gv=[]
+                for typ,val,i,L,j,Lj in rr:
+                    if np.max(abs(val))<1.5 or typ!='geometry':continue
+                    at=int(np.argmax(abs(val)));jfar=None if j is None else self.z[j[at]].tolist()
+                    raise ArithmeticError(('unexpected large physical ratio',float(t),float(val[at]),self.z[i[at]].tolist(),jfar))
                 phase=[];col=[]
                 for typ,val,i,L,j,Lj in rr:
                     M=local_rows(O,A,self.B,i,L)
