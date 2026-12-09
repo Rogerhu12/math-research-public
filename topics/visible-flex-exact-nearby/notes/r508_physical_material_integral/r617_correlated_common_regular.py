@@ -112,9 +112,14 @@ def run(data,prefix,notes,out):
                 if distance>=.0008:raise ValueError(("uncovered exterior",l,r,side))
                 skipped+=1;continue
             v=np.array([np.min(selected[:,3]),np.max(selected[:,4])])
-            g=geom[j];q=bb(rad[j,0])
-            rp,rm=bb(g[10]),bb(g[11])
-            ell=2*q.sqrt()*rp*rm/(rp+rm)
+            g=geom[j]
+            # ell is positive and increasing in q, r_plus and r_minus.
+            # Enclose its endpoints monotonically, before any centered quotient.
+            q=rad[j,0];rp,rm=g[10],g[11]
+            if min(q[0],rp[:,0].min(),rm[:,0].min())<=0:raise ValueError("positive material lapse")
+            elo=2*np.sqrt(q[0])/(1/rp[:,0]+1/rm[:,0])*(1-1e-10)
+            ehi=2*np.sqrt(q[1])/(1/rp[:,1]+1/rm[:,1])*(1+1e-10)
+            ell=bb(np.stack((elo,ehi),axis=-1))
             old=ends(bb(g[12])/ell)
             new=ends(bb(v)/ell)
             lo=np.maximum(old[:,0],new[:,0]);hi=np.minimum(old[:,1],new[:,1])
