@@ -1,0 +1,210 @@
+name: Apply the signed first optical insertion on the R607 finite mask
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-signed-jost-first-matrix.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  NOTES: topics/visible-flex-exact-nearby/notes
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-effective-matching.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+      - name: Synchronize main and read the two rule identities
+        run: |
+          set -eu
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48045497802
+          artifact-ids: '16158884550'
+          path: ${{ runner.temp }}/input/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/input/charts
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48106058654
+          artifact-ids: '16189166166'
+          path: ${{ runner.temp }}/input/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48044857846
+          artifact-ids: '16158474961'
+          path: ${{ runner.temp }}/input/collars
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48018531793
+          artifact-ids: '16149849698'
+          path: ${{ runner.temp }}/input/trace
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48025282499
+          pattern: 'source-response-interiors-*-48025282499'
+          path: ${{ runner.temp }}/input/interiors
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48106058654
+          artifact-ids: '16188551445,16189716045,16186899873,16186904142,16188826552,16188219303,16189167104,16188044540,16189745230,16188678553,16189690375,16187988088,16189500469,16188264293,16187209004,16190130417'
+          path: ${{ runner.temp }}/input/true-signed-time
+      - name: Generate the signed field measure, input list and reference end factors
+        run: |
+          set -euo pipefail
+          python -m py_compile "$SCI/r617_signed_optical_measure.py" "$SCI/r617_signed_jost_action.py"
+          dir="$RUNNER_TEMP/bulk"
+          mkdir -p "$dir"
+          python "$SCI/r617_signed_optical_measure.py" "$RUNNER_TEMP/input" "$NOTES" "$dir"
+          sieve="$NOTES/2026-12-08-e68bc6c3-R617-effective-matching.mjs"
+          node "$sieve" --emit 80000 750 48 80000 268435456 > "$dir/mask-0.txt"
+          node "$sieve" --emit 80000 135 48 268435456 17179869184 > "$dir/mask-1.txt"
+          node "$sieve" --emit 80000 65 48 17179869184 281474976710656 > "$dir/mask-2.txt"
+          python "$SCI/r617_signed_jost_action.py" prepare "$dir" "$dir"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-bulk-reference-${{ github.run_id }}
+          path: ${{ runner.temp }}/bulk/
+          retention-days: 5
+          if-no-files-found: error
+  finite:
+    needs: reference
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_action.py
+      - name: Synchronize main and read the two rule identities
+        run: |
+          set -eu
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: signed-bulk-reference-${{ github.run_id }}
+          path: ${{ runner.temp }}/basis
+      - name: Apply both orientations and all four Jost time-branch pairs
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          for k in "$((2*PART))" "$((2*PART+1))"; do
+            if [ "$k" -le 16 ]; then
+              python "$SCI/r617_signed_jost_action.py" act "$RUNNER_TEMP/basis" "$RUNNER_TEMP/out" --shift "$k"
+            fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finite-jost-bands-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/jost-difference-*.npz
+          retention-days: 5
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finite-jost-images-${{ matrix.part }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/out/jost-image-*.npz
+            ${{ runner.temp }}/out/readout-*.json
+          retention-days: 5
+          if-no-files-found: error
+  join:
+    needs: finite
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_signed_jost_action.py
+      - name: Synchronize main and read the two rule identities
+        run: |
+          set -eu
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: signed-bulk-reference-${{ github.run_id }}
+          path: ${{ runner.temp }}/join/basis
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: finite-jost-images-*-${{ github.run_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/join/images
+      - name: Accumulate the complete signed finite-mask first action
+        run: python "$SCI/r617_signed_jost_action.py" merge "$RUNNER_TEMP/join" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-finite-mask-first-insertion-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 5
+          if-no-files-found: error
