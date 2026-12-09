@@ -68,6 +68,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation**（已证明）：[完整证明](results/R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation.md)。对所有整 $J$、满 Nns、非二次自身 p 型，候选原 projective 域的同一批普通单位给两个实际角色对数 $A_\pm$；Baker–Brumer 使其比 $\lambda_F$ 非代数。有限局部表仅依 p：原邻接模函数的两角色解析比 $R(T)$ 非常数，$R_0,R_m$ 代数且 $1\le m\le p(p^2-1)/12$。每个实际深原点精确满足 $m(\nu+\theta)=v_p(\lambda_F-R_0)-v_p(R_m)$，并来自至多 m 个同一 p 位的具体根。故固定标记 F 每表项至多一种深 ν；阈值 D 不随 F 漂移，浅支仍保留，未给变化域上监管量的统一界。
+
 **R2119-the-actual-coefficient-prime-in-simultaneous-ring-classes-of-the-imaginary-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-simultaneous-ring-classes-of-the-imaginary-mirror-field.md)。整 $J>1728$、指定 $p\equiv5(12)$ 与 $[J]_3=[2p^j]$、原 $K=\mathbf Q\sqrt{-3D_0}$ 支中，同一 $\mathfrak p\mid p$ 在全部小惰探针的乘积 conductor 上属于 $3\operatorname{Pic}(\mathbf Z+f\mathcal O_{\mathbf Q\sqrt{-D_0}})$。由 $(p,D_0)$ 列出至多 $|\mathrm{Cl}(\mathbf Q\sqrt{-D_0})[3]|$ 个真实二分域候选，类数不被3除时唯一显式；每个须通过既有普通 p 类群平面商。每候选三次域的真实整元满足 $(u)=\mathfrak l_2^2\mathfrak P_p^j$，在该理想的迹零格上得到一条整二元三次 $H=1$，每域至多十个原 $J$。实际三次域内 p 是唯一≥5全歧素，故每域十个的界跨所有系数素仍成立；变化域尚未界。
 
 **R2119-ordinary-mirror-class-ranks-giving-a-nonzero-virtual-type-value**（已证明）：[完整证明](results/R2119-ordinary-mirror-class-ranks-giving-a-nonzero-virtual-type-value.md)。整 $J$ 原曲线令 $r=\mathrm{mult}_W\mathrm{Cl}(F)[p]$、$r'=\mathrm{mult}_{W^\vee(1)}\mathrm{Cl}(\mathbf Q(E[p]))[p]$，则 $\mathrm{mult}_W\operatorname{loc}_pV=1+r-r'$、$|r-r'|\le1$。$r>r'$ 保证一个真实理想幂生成元的非零类型读数，强 $\nu\ge h+1$；孤立自身首层必须 $r=r'$。同一生成元的精确本位读数为 $c_\tau[Z^{N-\theta N-p}](\bar U'/\bar U)$，按原标记跨 p 位相加，上分歧 break 恰 $N-\theta N-p+1$。另付规范单位可除性给同一 cyclotomic 底上的普通 $p^b$ 平面商，及与小 Gaussian 分歧素的指定 ordinary class 关系合用的点态排除。

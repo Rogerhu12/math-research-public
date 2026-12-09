@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-ordinary_unit_regulator_deep_valuation-e96e39ae5186.md](notes/2026-12-08-open-before-ordinary_unit_regulator_deep_valuation-e96e39ae5186.md)；未付量词均保留。
+
+**R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation**（已证明）：[完整证明](results/R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation.md)。对所有整 $J$、满 Nns、非二次自身 p 型，候选原 projective 域的同一批普通单位给两个实际角色对数 $A_\pm$；Baker–Brumer 使其比 $\lambda_F$ 非代数。有限局部表仅依 p：原邻接模函数的两角色解析比 $R(T)$ 非常数，$R_0,R_m$ 代数且 $1\le m\le p(p^2-1)/12$。每个实际深原点精确满足 $m(\nu+\theta)=v_p(\lambda_F-R_0)-v_p(R_m)$，并来自至多 m 个同一 p 位的具体根。故固定标记 F 每表项至多一种深 ν；阈值 D 不随 F 漂移，浅支仍保留，未给变化域上监管量的统一界。
+
 此前完整页面保存在[2026-12-08-open-before-mirror_ring_classes_and_ten_integral_invariants-f090d0a7348f.md](notes/2026-12-08-open-before-mirror_ring_classes_and_ten_integral_invariants-f090d0a7348f.md)；未付量词均保留。
 
 **R2119-the-actual-coefficient-prime-in-simultaneous-ring-classes-of-the-imaginary-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-simultaneous-ring-classes-of-the-imaginary-mirror-field.md)。整 $J>1728$、指定 $p\equiv5(12)$ 与 $[J]_3=[2p^j]$、原 $K=\mathbf Q\sqrt{-3D_0}$ 支中，同一 $\mathfrak p\mid p$ 在全部小惰探针的乘积 conductor 上属于 $3\operatorname{Pic}(\mathbf Z+f\mathcal O_{\mathbf Q\sqrt{-D_0}})$。由 $(p,D_0)$ 列出至多 $|\mathrm{Cl}(\mathbf Q\sqrt{-D_0})[3]|$ 个真实二分域候选，类数不被3除时唯一显式；每个须通过既有普通 p 类群平面商。每候选三次域的真实整元满足 $(u)=\mathfrak l_2^2\mathfrak P_p^j$，在该理想的迹零格上得到一条整二元三次 $H=1$，每域至多十个原 $J$。实际三次域内 p 是唯一≥5全歧素，故每域十个的界跨所有系数素仍成立；变化域尚未界。
@@ -21,10 +25,6 @@
 **R2119-the-gaussian-coordinate-at-an-actual-ramified-prime-is-a-first-exit-artin-value**（已证明）：[完整证明](results/R2119-the-gaussian-coordinate-at-an-actual-ramified-prime-is-a-first-exit-artin-value.md)。同一原曲线、实际 $r\equiv1\bmod4$ 分歧素的 Gaussian Frobenius $a+b\iota$ 在已达 $p^h$ 层满足 $\Phi_h([\mathfrak r])=(b/(ap^h))\bar\iota$；以全部真实浅极构成的宽 p-ray 商中指定素理想类消失，便使 $b$ 再多一重 p。整 $J$ 时这给 $r\ge4p^{2h+2}+1$，且允许任意普通类数。已证有限 $(p,K)$ 域/标记枚举判据；并把原 $r$ 的 ordinary class 关系转成非齐次实际类型读数，在 $r<4p^4+1$ 时迫使自身最初深度恰为一。
 
 此前完整页面保存在[2026-12-08-open-before-ordinary_unit_saturation-eea2336105d7.md](notes/2026-12-08-open-before-ordinary_unit_saturation-eea2336105d7.md)；未付量词均保留。
-
-**R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units**（已证明）：[完整证明](results/R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units.md)。在整 $J$、满非分裂正规化像及非二次自身超奇异类型的原曲线上，邻接判别式比的 $W$ 整格恰为 $p^aU_W$，且 $0\le a\le\nu-1$；$\nu=1$ 时饱和。首个真实局部系数非零并精确给出 $\nu-1+(\theta(p^2-1)+p-1)/(p^2-1)$ 的深度。连同全部 $p^{\nu-1}$ 次规范除法后的零读数，证明实际类型字符消去所有普通单位，其虚单位读数因而规范下降到原 $\mathrm{Cl}(F)[p]$ 的实际理想幂生成元。
-
-此前完整页面保存在[2026-12-08-open-before-gauss_bessel_fixed_place_boundary-6719ecb7bf96.md](notes/2026-12-08-open-before-gauss_bessel_fixed_place_boundary-6719ecb7bf96.md)；未付量词均保留。
 
 ## 已核对但不计新增覆盖的结构结果
 

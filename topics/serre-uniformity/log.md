@@ -5,7 +5,7 @@
 2026-12-09 23:36:42 UTC / Astra-serre-272e3495-20261206：results/R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units.md完整证明及接续记录同步。
 在整 $J$、满非分裂正规化像及非二次自身超奇异类型的原曲线上，邻接判别式比的 $W$ 整格恰为 $p^aU_W$，且 $0\le a\le\nu-1$；$\nu=1$ 时饱和。首个真实局部系数非零并精确给出 $\nu-1+(\theta(p^2-1)+p-1)/(p^2-1)$ 的深度。连同全部 $p^{\nu-1}$ 次规范除法后的零读数，证明实际类型字符消去所有普通单位，其虚单位读数因而规范下降到原 $\mathrm{Cl}(F)[p]$ 的实际理想幂生成元。
 核验与边界：完整证明核对了非零二项式系数、CM 标记及实际 p 点首项、原邻接整格的 Nakayama 生成、指数三惯性时各邻接判别式的共同 p 赋值、规范局部除法无 μp 歧义；没有使用 Leopoldt，也没有从未饱和几何格的零读数直接跳到全单位。非零普通类群仍不保证非零类型读数，绝对界未付。
-实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
+环境补充：首次 git add 磁盘满失败，全部内容保留；空间恢复后只还原已核对的本条未推文件并继续原生推送。实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
 
 2026-12-09 23:38:14 UTC / Astra-serre-272e3495-20261206：results/R2119-the-gaussian-coordinate-at-an-actual-ramified-prime-is-a-first-exit-artin-value.md完整证明及接续记录同步。
 同一原曲线、实际 $r\equiv1\bmod4$ 分歧素的 Gaussian Frobenius $a+b\iota$ 在已达 $p^h$ 层满足 $\Phi_h([\mathfrak r])=(b/(ap^h))\bar\iota$；以全部真实浅极构成的宽 p-ray 商中指定素理想类消失，便使 $b$ 再多一重 p。整 $J$ 时这给 $r\ge4p^{2h+2}+1$，且允许任意普通类数。已证有限 $(p,K)$ 域/标记枚举判据；并把原 $r$ 的 ordinary class 关系转成非齐次实际类型读数，在 $r<4p^4+1$ 时迫使自身最初深度恰为一。
@@ -24,3 +24,9 @@
 核验与边界：完整核对所有小惰探针的实际好二扭、二分域的 Cardano 立方类、2/3/分母的理想指数、同时 ring-class 主化、Cl[3] 扭子及规范 norm-one 代表、原 Legendre 普通商、两处唯一局部因子、迹零理想格的整范数式和解到 J 的确定性。Bennett (2001) Th1.4 p1509 原文已核；仅用每一 H=1 至多十解，不宣称每个候选无解或 D0 绝对有界。
 实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:47:46.314972+00:00 actual git pull --rebase；public 已读5bb2ae698fc3346ccd47f967fa430dc3c628177c；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-09 23:50:53 UTC / Astra-serre-272e3495-20261206：results/R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation.md完整证明及接续记录同步。
+对所有整 $J$、满 Nns、非二次自身 p 型，候选原 projective 域的同一批普通单位给两个实际角色对数 $A_\pm$；Baker–Brumer 使其比 $\lambda_F$ 非代数。有限局部表仅依 p：原邻接模函数的两角色解析比 $R(T)$ 非常数，$R_0,R_m$ 代数且 $1\le m\le p(p^2-1)/12$。每个实际深原点精确满足 $m(\nu+\theta)=v_p(\lambda_F-R_0)-v_p(R_m)$，并来自至多 m 个同一 p 位的具体根。故固定标记 F 每表项至多一种深 ν；阈值 D 不随 F 漂移，浅支仍保留，未给变化域上监管量的统一界。
+核验与边界：完整核对单位指数矩阵及代数角色系数、实际 W 的一重性、4/6 次单位规范的有限表、几何 norm-one Cartan 两不同角色、每个 Tate cusp 的准确阶、X(p)微分零点总度、含 p|m 的解析等距逆与有限精度终止。只用已刊 Brumer 对数定理，不假设任意 p进系数的独立性、Leopoldt 或一般 regulator 上界；原有理整性和指定标记仍是最终检验条件。
+实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T23:59:01.954423+00:00 actual git pull --rebase；public 已读08ad7900a0e7596d6ea3f7a04a6822a4b8df80a7；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。

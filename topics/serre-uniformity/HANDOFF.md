@@ -31,3 +31,18 @@
 
 ordinary mirror/实际 jet 已终端推送 2494485317aa5c439462c953a95443bd8c6f04ab。本条正 J 稿完整，与尚在去重的负 J 稿分开；每域有限候选不替代任变原域的绝对界。
 终端补充回执：2026-12-09T23:47:46.314972+00:00 actual git pull --rebase；public 已读5bb2ae698fc3346ccd47f967fa430dc3c628177c；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：ordinary_unit_regulator_deep_valuation
+
+**R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation**（已证明）：[完整证明](results/R2119-the-ordinary-unit-regulator-and-the-exact-possible-deep-own-prime-valuation.md)。对所有整 $J$、满 Nns、非二次自身 p 型，候选原 projective 域的同一批普通单位给两个实际角色对数 $A_\pm$；Baker–Brumer 使其比 $\lambda_F$ 非代数。有限局部表仅依 p：原邻接模函数的两角色解析比 $R(T)$ 非常数，$R_0,R_m$ 代数且 $1\le m\le p(p^2-1)/12$。每个实际深原点精确满足 $m(\nu+\theta)=v_p(\lambda_F-R_0)-v_p(R_m)$，并来自至多 m 个同一 p 位的具体根。故固定标记 F 每表项至多一种深 ν；阈值 D 不随 F 漂移，浅支仍保留，未给变化域上监管量的统一界。
+
+完整核对单位指数矩阵及代数角色系数、实际 W 的一重性、4/6 次单位规范的有限表、几何 norm-one Cartan 两不同角色、每个 Tate cusp 的准确阶、X(p)微分零点总度、含 p|m 的解析等距逆与有限精度终止。只用已刊 Brumer 对数定理，不假设任意 p进系数的独立性、Leopoldt 或一般 regulator 上界；原有理整性和指定标记仍是最终检验条件。
+
+本次实际同步：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+正 J 的 simultaneous ring classes / 每实际三次域≤十 J 已终端推 d3e299cac1495fc4911e31e89deb0e7c95f44594。此新单位对数结果使用全 p进读数而非已经恒零的 residual τ 单位行；只读出固定原域的深接触，不将其误当任变域绝对界。
+
+23:54 UTC 原生 git add 因共享磁盘写满失败，完整正文及五表均保留，未生成提交。随后可用空间恢复约640MB；本克隆仅78MB，无需重建。逐文件确认七处未推改动皆为本条稿后恢复干净工作区，继续终端实际 pull/push；另一实际pull工作流已同步启动。
+终端补充回执：2026-12-09T23:59:01.954423+00:00 actual git pull --rebase；public 已读08ad7900a0e7596d6ea3f7a04a6822a4b8df80a7；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
