@@ -91,6 +91,9 @@ class Base:
         lam,U=np.linalg.eigh(self.B);self.root=(U*np.sqrt(lam))@U.T
         self.repairfile=p/'localized_actual_focal_repair_after_the_broad_world_density_return.npz'
         self.fix=np.load(self.repairfile) if self.repairfile.exists() else None;self.fixframes={}
+        sf=p/'explicit_whole_torus_similarity_and_common_scale_after_all_measured_raw_metric_and_tube_constraints.npz'
+        self.sim=np.load(sf) if sf.exists() else None;self.extra_scale=0.
+        if self.fix is not None and self.sim is not None:raise ArithmeticError('two different physical parents were mixed')
         self.d=d['density'];self.ka=np.array([(i,j) for i in range(4) for j in range(-3,4)
                         if 0<i*i+j*j<=10 and (i>0 or j>0)],dtype=float)*2*np.pi
         self.f.codes,self.f.weights=self.at['extra_material_coordinates'],self.at['extra_weights']
@@ -98,7 +101,12 @@ class Base:
     def scalar(self,p):
         l,g=spline(p,self.S);th=p@self.ka.T
         co=self.d[1:len(self.ka)+1];si=self.d[len(self.ka)+1:]
-        return l[:,0]+density_basis(p)@self.d,g[:,0,:]+(-np.sin(th)*co+np.cos(th)*si)@self.ka
+        return l[:,0]+density_basis(p)@self.d+(np.log(float(self.sim['common_scale'])) if self.sim is not None else 0.),g[:,0,:]+(-np.sin(th)*co+np.cos(th)*si)@self.ka
+    def taper(self,t):
+        u=min(1.,max(0.,t/.026));v=min(1.,max(0.,(1-t)/.026))
+        return (u*u*(3-2*u))*(v*v*(3-2*v))
+    def scale(self,t):
+        return float(mix(t,self.sim['time'],self.sim['scale']))+self.extra_scale*self.taper(t)
     def raw(self,t,x):
         c=mix(t,self.shape['times'],self.shape['control'])
         W=physical(self.f,t,x,c)
@@ -131,7 +139,7 @@ class Site:
     def __init__(self,w,t,u,n,matsh,tgtsh,aff,A0):
         self.w=w;self.t=t;self.u=u;self.n=n;self.matsh=matsh;self.tgtsh=tgtsh;self.aff=aff
         X,G=w.at_time(t,u);area=np.mean(np.sqrt(np.linalg.det(G[:n])))
-        self.A=area;self.s=np.sqrt(A0/area) if A0 is not None else 1.
+        self.A=area;self.s=w.scale(t) if w.sim is not None else (np.sqrt(A0/area) if A0 is not None else 1.)
         self.G=self.s**2*G;self.X=X*self.s
     def evaluate(self,c,P,der=False,fixed=None):
         W,Wx,Wy=self.aff;p=self.u+W@c
@@ -252,9 +260,34 @@ def curvature_screen(world,P,shape,n=233):
     return [n,float(K.min()),float(K.max()),float(np.mean(np.maximum(0,K)*np.sqrt(det))),float(np.mean(K*np.sqrt(det)))]
 
 
+def verify_new_similarity(world):
+    from raw_similarity_common_metric_scale import Reader
+    from period_focal_repair import RAD
+    rr=(2632816509409/10**12/10)/RAD;sim=world.sim
+    foot=np.vstack((sim['working'],sim['first_exchange'],sim['independent']))
+    extra=np.vstack((foot[:,5:7],foot[:,7:9],foot[:,9:11],foot[:,11:13],foot[:,13:15]))
+    tc=np.unique(np.r_[0,1,(np.arange(48)+.813)/48,sim['time'][np.argsort(sim['scale'])[:10]]);start=Reader(world,(57,67),.311,extra).prices(tc)
+    def ratios(d):return np.max(d[:,3:5]*rr/np.array([world.scale(t) for t in d[:,0]])[:,None],axis=0)
+    original=ratios(start)
+    if max(original)>1:
+        for row in start:
+            t=row[0];h=world.taper(t)
+            if h>0:world.extra_scale=max(world.extra_scale,(rr*max(row[3:5])/.9997-float(mix(t,sim['time'],sim['scale'])))/h)
+    if world.extra_scale>.025:return False,dict(raw_minimum_widening=world.extra_scale),start
+    te=np.unique(np.r_[0,1,(np.arange(46)+.429)/46])
+    final=Reader(world,(67,79),.715,np.vstack((extra,start[:,5:7],start[:,7:9],start[:,9:11]))).prices(te)
+    end=ratios(final);keep=ratios(start)
+    return max(keep.max(),end.max())<1,dict(older_gauge_independent=original.tolist(),training_actual=keep.tolist(),independent_actual=end.tolist(),
+        endpoint_preserving_scale_addition=world.extra_scale,sufficient_radius=rr*RAD),np.vstack((start,final))
 def main():
-    p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);world=Base(p);marks=world.at['anchors']
-    if world.fix is None:raise ArithmeticError('the repaired physical parent was not restored')
+    p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);world=Base(p);marks=world.at['anchors'];geometric={}
+    if world.sim is None and world.fix is None:raise ArithmeticError('explicit physical parent missing')
+    if world.sim is not None:
+        ok,geometric,foot=verify_new_similarity(world)
+        np.savez_compressed(out/'independent_new_physical_time_scale_and_normal_contacts_before_the_free_registration.npz',rows=foot,extra=world.extra_scale)
+        if not ok:
+            report(out,'unresolved_independent_physical_geometry_before_material_fitting.json',geometric)
+            print('unresolved positive-gauge geometry before the registered solve',geometric,flush=True);return
     cs=Controls(marks,(7,9),(7,9),9);x=np.zeros(cs.size)
     times=np.unique(np.r_[np.linspace(0,1,33),(np.arange(15)+.437)/15])
     extras=np.vstack((world.at['anchors'],world.at['extra_material_coordinates']))
@@ -292,7 +325,7 @@ def main():
     target=independent.price(np.r_[np.zeros(cs.nm),x[cs.nm:]])[0];L,gmin=cs.bound(x)
     ends=[st.X[-len(extras)+len(marks):] for st in (independent.s[0],independent.s[-1])]
     screens=[curvature_screen(world,q,cs.tshape,n) for q in (P*0,P) for n in (151,233,307)]
-    info=dict(target_gaussian_curvature_diagnostics=screens,chosen_radius_gauss_magnitude_upper=(10/CAP)**2,necessary_exact_gauss_magnitude_upper=(10/2.63131654)**2,exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
+    info=dict(independent_physical_geometry_before_material_fit=geometric,target_gaussian_curvature_diagnostics=screens,chosen_radius_gauss_magnitude_upper=(10/CAP)**2,necessary_exact_gauss_magnitude_upper=(10/2.63131654)**2,exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
         independent_before=peak(zero),independent_after=peak(f),material_only=peak(material),target_only=peak(target),
         fixed_mark_residual=float(abs(spatial(marks,cs.shape,False)@C[-1]).max()),endpoint_pivot=cs.piv.tolist(),
         uniform_displacement_lipschitz_estimate=L,uniform_relative_control_target_floor=gmin,
@@ -309,10 +342,10 @@ def main():
         lam=np.linalg.eigvalsh(flat@G@flat.T)
         registered.append(np.column_stack(((st.u+B0@c)%1,lam)))
     np.savez_compressed(out/'saved_positive_flat_comparison_spectrum_at_every_new_material_site_for_curvature_constrained_density_design.npz',
-        data=np.stack(registered),times=f[:,0],base_tensor=world.B,parent_area=independent.s[0].A,material_count=independent.n)
+        data=np.stack(registered),times=f[:,0],physical_scale=np.array([st.s for st in independent.s]),base_tensor=world.B,parent_area=independent.s[0].A,material_count=independent.n)
     np.savez_compressed(out/'complete_three_component_common_field_and_positive_two_coordinate_registration_with_exact_terminal_anchor_elimination.npz',
         time=cs.tem,material_shape=cs.shape,target_shape=cs.tshape,free_coefficients=x,terminal_pivots=cs.piv,terminal_free=cs.free,reference_marks=marks,
-        physical_parent_times=world.shape['times'],independent=f,independent_before=zero,target_only=target,material_only=material)
+        physical_parent_times=world.shape['times'],extra_physical_scale=world.extra_scale,independent=f,independent_before=zero,target_only=target,material_only=material)
     report(out,'full-gram-fit-to-the-same-moving-physical-torus-with-positive-material-registration-and-exact-anchor-elimination.json',info)
     print('complete positive harmonic registration and tensor',info,flush=True)
 if __name__=='__main__':main()
