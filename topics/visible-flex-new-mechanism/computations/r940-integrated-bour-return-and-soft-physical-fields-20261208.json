@@ -1,5 +1,5 @@
 {
- "entry": "actual_physical_radius_and_residual_cell_replay.py",
+ "entry": "directed_actual_twentyfour_class_step.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1057,17 +1057,45 @@
    "topics/visible-flex-new-mechanism/scripts/r940_price_the_true_spline_diameter_and_the_actual_focal_points_inside_the_persistent_24_of_256_time_cells.py",
    "ad772ef8de8d480f07733c649c8464f90ca1b53f"
   ],
-  "actual_physical_radius_and_residual_cell_replay.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_cover_only_the_actual_remaining_curvature_boxes_at_the_sharp_physical_initial_diameter_with_correlated_area_at_time_zero.py",
-   "79dd9acf421b812bed36344d4da68e6d59a04a8f"
+  "actual_world_pressure_from_obstructing_period.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_actual_torus_control_net_against_its_obstructing_harmonic_class_with_geometry_checked_time_dependent_gains.py",
+   "f1b2b21d648fa1776c6f10f55f2799d71bb1e458"
+  ],
+  "period_world_trial.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_nonlinear_twenty_four_over_256_trial_on_the_period_driven_physical_torus.py",
+   "d96842c9f1ebdb03433195146b310e6216a12774"
+  ],
+  "measured_class_world_step.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_actual_torus_control_net_against_its_obstructing_harmonic_class_with_geometry_checked_time_dependent_gains.py",
+   "f1b2b21d648fa1776c6f10f55f2799d71bb1e458"
+  ],
+  "directed_actual_twentyfour_class_step.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py",
+   "ec617d5c1fc48245ed74bb0cadef283a131c5c86"
+  ],
+  "full_earlier_world_hodge.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_marked_dirichlet_energy_on_the_certified_period_corrected_world_and_its_actual_frozen_reference_metric.py",
+   "3c53bb029c98bf0389f9807819927325b388a50f"
   ]
  },
  "previous": [
-  16317711198,
-  "210d08df198cb6c42c1eb492701ad0ee66042d7edacdcc66cc85b40d3dbccf95"
+  16313024728,
+  "17fef56eefe7c52b0fc302317f80573493fa30a92f8817f0a4425664c373c52b"
  ],
- "subject": "Cover only the persistent original two-tree cells at the true 24/256 initial diameter with correlated scale",
+ "subject": "Enclose the new real trial and its parent on the same true harmonic class",
  "additional_previous": [
+  [
+   16318708984,
+   "b5526ffb8d32edf89034577caaf9354dcbc317d7105c8d5fe571428667e96ad8"
+  ],
+  [
+   16315577802,
+   "2809ac45ca80e8096e2549ef58308038634e74e9d5c167d82a862bef7437cd4e"
+  ],
+  [
+   16317711198,
+   "210d08df198cb6c42c1eb492701ad0ee66042d7edacdcc66cc85b40d3dbccf95"
+  ],
   [
    16318170294,
    "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
@@ -1133,7 +1161,5 @@
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
   ]
  ],
- "restore_members": [
-  "remaining-blend-refined-focal-addresses.txt"
- ]
+ "restore_members": []
 }
