@@ -1,4 +1,4 @@
-name: Audit the full Jacobian before finite compact Darboux continuation
+name: Continue finite compact Darboux in stable polar and waist charts
 on:
   push:
     paths:

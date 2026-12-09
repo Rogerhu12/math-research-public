@@ -32,7 +32,7 @@ def coefficient_fields(y,V,Vy,Vyy):
     return Z,Zs,Zss
 
 
-def nonlinear_bilinear(y,m,Ms,left,right):
+def nonlinear_bilinear_polar(y,m,Ms,left,right):
     """Ordered polarization. Its diagonal is the complete scaled quadratic RHS.
     All signed angular convolutions and radial powers are retained through 2K.
     """
@@ -94,6 +94,54 @@ def nonlinear_bilinear(y,m,Ms,left,right):
                 low=-2*Hm*Ba*Tb+4*b*b*Ccurv*Ba*Wb+2*a*b*Ccurv*Za*Wb
                 add(abs(a-b),a+b-1-abs(a-b),low)
     return ans*(4*(yy**3/mm+mm*s/yy**3))[None,:,:]
+
+
+def nonlinear_bilinear_waist(y,m,Ms,left,right):
+    """The original five Darboux products, without cancellation at y=0.
+    Here s stays bounded away from zero. Exact cosine/sine convolution is safe.
+    """
+    Z,Zs,Zss=left;W,Ws,Wss=right
+    K=len(Z)-1
+    s=((1-y)*(1+y)*(1+y*y))[:,None]
+    yy=y[:,None];mm=m[:,None];ms=Ms[:,None]
+    batches=max(Z.shape[-1],W.shape[-1])
+    ans=np.zeros((2*K+1,len(y),batches),dtype=np.result_type(Z,W,m,Ms))
+    den=yy**6+mm*mm*s
+    inverse_E=yy**6/den
+    Hm=mm*mm/den
+    cr=s*Hm*(1+2*s*(ms+.75/yy**4))
+    for a in range(K+1):
+        Za,Zsa,Zssa=Z[a],Zs[a],Zss[a]
+        Ba=a*Za+s*Zsa
+        Ta=a*(2*a-1)*Za+(4*a+1)*s*Zsa+2*s*s*Zssa
+        Ca=(2*a-1)*Za+2*s*Zsa
+        for b in range(K+1):
+            Wb,Wsb,Wssb=W[b],Ws[b],Wss[b]
+            Bb=b*Wb+s*Wsb
+            Tb=b*(2*b-1)*Wb+(4*b+1)*s*Wsb+2*s*s*Wssb
+            Cb=(2*b-1)*Wb+2*s*Wsb
+            cos_part=-8*b*b*Ta*Wb+4*inverse_E*Ba*Tb+8*b*b*cr*Ba*Wb
+            sin_part=-4*a*b*Ca*Cb+4*a*b*cr*Za*Wb
+            high=a+b;low=abs(a-b)
+            ans[high]+=.5*s**(a+b-1-high)*(cos_part-sin_part)
+            ans[low]+=.5*s**(a+b-1-low)*(cos_part+sin_part)
+    return ans*(4*(yy**3/(mm*s)+mm/yy**3))[None,:,:]
+
+
+def nonlinear_bilinear(y,m,Ms,left,right):
+    # The chart choice is independent of every unknown. It is also used for the
+    # complete polarized Jacobian, so both charts see identical physical fields.
+    K=len(left[0])-1
+    batches=max(left[0].shape[-1],right[0].shape[-1])
+    ans=np.zeros((2*K+1,len(y),batches),dtype=np.result_type(left[0],right[0],m,Ms))
+    for mask,function in [(y<.6,nonlinear_bilinear_waist),
+                          (y>=.6,nonlinear_bilinear_polar)]:
+        if not np.any(mask):
+            continue
+        l=tuple(v[:,mask,:] for v in left)
+        r=tuple(v[:,mask,:] for v in right)
+        ans[:,mask,:]=function(y[mask],m[mask],Ms[mask],l,r)
+    return ans
 
 
 class FiniteProblem:
