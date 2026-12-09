@@ -27,6 +27,8 @@ C已从原固定β真K12续得K16/20实际XYZ，独立全三Gram约1.01e−9/2.1
 
 [实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 主源r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py；固定方程e2ab8cfc、Profile1bdf5c06、母面f18d0d00。本支改g仅为选构造，非等距时间。
 
+[物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。
+
 q=.08各真实尝试未过，不继为解；径规β变化只用于最终物构造，不能算等距时间。当前q≈.06远欠宏，整像相移δE=0；真座、全闭嵌入/法管、宏观与冻结全精化仍欠。B正核正K出腰与真圆座Cauchy兼容，并实做破镜/负领；不把换投影图当全幅门已解。
 
 ## B global：完整变弯曲腰与全闭指标

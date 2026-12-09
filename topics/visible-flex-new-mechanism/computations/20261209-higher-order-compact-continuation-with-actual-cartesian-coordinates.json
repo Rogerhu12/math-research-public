@@ -1,0 +1,38 @@
+{
+  "restored_state": "restored-frozen-compact/accepted-amplitude-2.npz",
+  "restored_state_sha256": "2f4a564bbe5572042b20915c80153af78c4634f431ed33daf968de5a5ca12a71",
+  "expected_beta": 0.08342402093668691,
+  "artifact_id": 16338427851,
+  "artifact_zip_sha256": "89a370512a6685039e125807dec6237caefb8080ef4f35df8ac9b8cba9185f3f",
+  "resolutions": [
+    [
+      16,
+      256
+    ],
+    [
+      20,
+      288
+    ],
+    [
+      24,
+      320
+    ]
+  ],
+  "amplitudes": [
+    0.075,
+    0.08,
+    0.09,
+    0.1,
+    0.12,
+    0.15,
+    0.2,
+    0.3,
+    0.45,
+    0.6,
+    0.9,
+    1.2
+  ],
+  "nonlinear_tolerance": 3e-12,
+  "corrector_steps": 24,
+  "maximum_physical_gauss_defect": 0.003
+}
