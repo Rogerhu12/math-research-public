@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148195584868 actual git pull --rebase：公2026-12-09T09:39:57Z已读b09a7b33592d92080f42dd21ab9653a4c4be823e，私2026-12-09T09:40:05Z已读e0288f07709cea309f21db5e9736b6f49564589c；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：prescribed_fermat_jacobians
+
+**R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level**（已证明）：[完整证明](results/R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level.md)。原实际二分域 $F=\mathbf Q(\sqrt[3]p)$、已达 $p^a$、非整 $J$，由已付二进制单位方程先定至多 $5p^{\min(a,\delta)}$ 个 $D=(\kappa^\nu\epsilon^m)^{(3h)^{-1}\bmod p^a}$。同一原点给 $\operatorname{Tr}_{F/\mathbf Q}(\theta D Z^{p^a})=0$ 上有理点，及 $R=p^a[P]-\mathcal H$：在每个真实分母素数的形式群中非挠。对每个 $p^j$ 的全部可用斜率用真实对角群核及新部投影，并按 $S_3$ 轨道下降，得有理秩至少 $\sum_{j=1}^{a}((p-2)p^{j-1}+3)/6$，各投影独立且同时在全部原极点形式核中。$\delta=0$ 时至多五条预定扭曲，含未必全局 $p$ 次幂的非零二进制相位。没有以正根数推出不消失，也没有假定变化 Jacobian 的秩上界。
+
+根逐式核对源3aab94f：迹方程为实际1+sθ，真极点处单坐标消失、Hessian证R非零、未歧形式群无挠；每个商的甲板阶p差类非挠强制exact p^j新部；S3轨道投影在全Galois下固定，扭曲的对角Kummer相位在共轭中消去；Burnside计数和各层正交已核。R1375裸Fermat旧迹不重计，删除将R1287误泛化至j=0的比较。原K任意，结论为真实必要秩条件；全局rank-zero消费者未付，立即继续。
+
+本次实际同步：run48167530304/job148195584868 actual git pull --rebase：公2026-12-09T09:39:57Z已读b09a7b33592d92080f42dd21ab9653a4c4be823e，私2026-12-09T09:40:05Z已读e0288f07709cea309f21db5e9736b6f49564589c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

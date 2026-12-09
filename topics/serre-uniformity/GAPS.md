@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-prescribed_fermat_jacobians.md](notes/2026-12-08-GAPS-before-prescribed_fermat_jacobians.md)；未付量词均保留。
+
+**R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level**（已证明）：[完整证明](results/R2119-rational-formal-points-on-the-prescribed-fermat-twists-at-every-attained-level.md)。原实际二分域 $F=\mathbf Q(\sqrt[3]p)$、已达 $p^a$、非整 $J$，由已付二进制单位方程先定至多 $5p^{\min(a,\delta)}$ 个 $D=(\kappa^\nu\epsilon^m)^{(3h)^{-1}\bmod p^a}$。同一原点给 $\operatorname{Tr}_{F/\mathbf Q}(\theta D Z^{p^a})=0$ 上有理点，及 $R=p^a[P]-\mathcal H$：在每个真实分母素数的形式群中非挠。对每个 $p^j$ 的全部可用斜率用真实对角群核及新部投影，并按 $S_3$ 轨道下降，得有理秩至少 $\sum_{j=1}^{a}((p-2)p^{j-1}+3)/6$，各投影独立且同时在全部原极点形式核中。$\delta=0$ 时至多五条预定扭曲，含未必全局 $p$ 次幂的非零二进制相位。没有以正根数推出不消失，也没有假定变化 Jacobian 的秩上界。
+
 **R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels**（已证明）：[完整证明](results/R2119-ray-split-positive-contacts-and-a-common-frobenius-bound-for-the-original-levels.md)。固定正奇三次幂类 $b>1$、有限 $S_0$ 及实际 $\sqrt[3]{J}/4\equiv5\bmod8$，先定 Frobenius 与射线类域后，允许任多正奇 $1728$ 接触素数在该域完全分裂。消去它们在纯三次域的二下降类而保所有指定局地类；同一个非零原迹整除全部实际异常整层积。进一步令 $A=\prod_{q\mid b,q\ge5}q$，把全部 $q\le C(S_0)A\log^5(3A)$ 加入射线模，按原商负根移去新接触后的 $d_0$ 分组得 $P_{d_0}^2\ll_{S_0}A\log^5(3A)$。特别 $b=p,p^2$ 的任意实际 Cartan 商下，原 $p$ 有只依赖 $S_0$ 的有效界。新增接触素数的数量、乘积及原分母不进入界。较弱的聚合射线平方条件目前只付 $M=\mathbf Q(\sqrt{-3})$；未证明任意原支持满足这些射线条件。
 
 此前完整页面保存在[2026-12-08-GAPS-before-pure_cubic_dyadic.md](notes/2026-12-08-GAPS-before-pure_cubic_dyadic.md)；未付量词均保留。
@@ -27,12 +31,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three**（已证明）：[完整证明](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)。任原K=M槽、任J/U/rank，令d=sf(−3(J−1728))、B={q≥5|d:(3/q)=−1}，每q必是真pole。新dyadic 3-line两二次因式证明even d迫p11(12)、v2J6、v2(J1728)7、d/2=1(4)；与Hilbert reciprocity合成|B|≡r₂+r₃(2)，r₂为原E[2] sign在2分歧，r₃为d的Q3平方类−1或3。r₂≠r₃即B奇非空，直接排任整J，无height/class前件。非整上同曲线全部实际层N整除gcd_B(q²−1)，M部分N_M整除gcd_B(q−χM(q))且q≥2N_M−1，logden≥NΣ_Blogq；四width6 cubeclass行再有3N倍pole。旧tame/Tate只复用；奇偶强非空及全N消费者新增。任大d/gcd和相等两局部号仍未全排。
 
 **R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist**（已证明）：[完整证明](results/R2119-the-full-local-image-of-the-rational-group-on-a-moving-width-six-mordell-twist.md)。原K=M、width6四行b=4p,4p²,p,p²、[J]=[b]=[s²]，保任实际d=sf(−3(J−1728))。若指定C:y²=x³+d³b² rank≤1，原小指数p∤n迫全部有理点在p局部去3挠后闭包恰A_k，k=floor(vpJ/3)≥h_p；对dV²=U³+b²的非零U，精确最小深度由w<0时−w/2、w=0或j时0、w>j时w−j给出。故一个独立p-unit U或ds²=1+br³且p∤r的有理解即排原首层，含移动d且局部3挠无需有理。p8两行负偶squarefree d、3∤d、d在p裂、3∤h(Q√d)时，逐位下降及Scholz/parity给Sel3恰1，免rank前件；仍需同一原数据上的实际p-unit点。旧d1二式判据不重计，高秩和全群深局部像仍开。
-
-**R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field**（已证明）：[完整证明](results/R2119-the-real-cusp-and-all-the-exceptional-levels-over-a-fixed-two-division-cubic-field.md)。固定任意原E[2]三次域F，任变化Cartan域、任多任大真pole及所有实际p^a的共同积N，实处份额L∞=log⁺|J|满足L∞≪_F(1+H/N)log(2N)。真pole上原γ理想赋值皆N倍，扣除范数只依Δ_F的非pole小理想后主化，仅一变量β高度O_F(1+H/N)，单位指数<N，BW保logN而无logH。非整D>1还直接有H≥Nlogq≥(N/2)log(N+1)，遂L∞/H≪_Flog(2N)/N，无Cartan合成域次数损失。任何固定正实处份额因此绝对界全N，含非整首层；每个F给真实无限非整曲线族份额≥2/3−o(1)。保变化R_F,h_F,Δ_F费用；实份额≥α的单层N迫Δ_F≫α,εN^(2/3−ε)。旧整J与四固定rank1实估计不重计；任大F和分母占几乎全height仍开。 精确去重：固定F的非共同CM各层及整J已由R2118的DU界排清，新增固定F实份额消费者只按旧未闭same-CM余支计；M的固定Cardano类不固定J cubeclass或单一Mordell纤维，仍保无rank前提。 进一步去重R1300：五固定同CM二分域、p1(3)、全原标量已有L∞/H≪logp/p，非仅四个cube/rank1支；新增在M及其他原量词、全部共同N、变化域费用，不重计该旧单p实界。
-
-**R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level**（已证明）：[完整证明](results/R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level.md)。原E[2]实际不可约三次域F的普通调节子R_F直接控制完整原高度：令R=1+R_F、B=log(2|discF|denJ)，则h(J)≪RB log(2+RB)，绝对有效且无MW秩或K前件。以原不变量三次式的导数γ扩充maximal-order单位格，余体积R_F log|Normγ|；有界指数的successive-minima基给BW高度乘积线性R_F与系数O(logM)，保全部分母。整J时unit rank r=1/2给每个实际p^a≪R^(1+1/r)log(2+R)；r个独立小unit高度≤L给p^a≪(1+L)^(r+1)log(2+L)。原F=Qroot(x³+ux+1)例得log²u·loglogu层界。所有实际层积N保真Cartan合成域次数d_T；类数公式另给h_F h(J)≪sqrt|discF|·log⁴|discF|。旧纯判别式排除不重计；任大原调节子与孤立首层仍开。
-
-**R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。 精确去重：该支整J已由R1837以R=p排所有充分大p，故本条新首层排除只计非整分母支；非整R1837还含全部pole，未自行清空。
 
 ## 2. 仍须证明的原命题
 
