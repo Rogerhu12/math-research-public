@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1469（原Hamilton普通首对数与E225整个通常主部）**。对全部充分大split p，primitive球两Gauss和给p^nα300^(−2n)，两个Katz CM型经ε函数方程得到纯Θ_f²=c[u]A225·ιA400；先付零质量再由normalizer得J_w=J_f/δ。AH正号通常Selmer主猜想及基域限制注入给2ordΘ_f≥usual有理Selmer余秩，A400(1)非零，故J_w非零推出固定秩二E225整个通常Sha[p∞]有限，不预设Sha有限。保满旧射线与π750反序的无除零cross-square独立核对，尚缺无穷不同p的原对数非零。[完整证明](results/R1469-the-ordinary-hamilton-logarithm-and-the-whole-usual-primary-group-of-e225.md)。
+
 - **R1468（同一固定有理级数对两类归约的原Hamilton对数检测）**。奇数次全实循环域的第二端积同时保原inert signed导数与split ordinary原对数。两轴保真实旧相得到S_m−s_pS_(m−1)+S_(m−2)=C_m−C_(m−2)，α-stabilization保parent的p因子；任意mixed壳精度与纯塔反向齐全。所有非完全分裂于KL的大素数均无积的分母，并给同一个Q系数Li₂级数的Frobenius整性等价于原A_p或J_w为零。完全分裂集合密度可小，但其总半径损失尚未受控。[完整证明](results/R1468-one-rational-frobenius-test-for-the-original-hamilton-logarithms-at-both-reduction-types.md)。
 
 - **R1467（真实三进根泛函与辅助十三的十四个标记质量）**。全球χ−10扭把π750变为仅3坏的π−48，完整12维三型的共同不变泛函唯一且精确给出。保原2/5共尺、真root/parent及固定720·13射线，Actions整算全部14邻，每格12右生成元一致并验证a13=−7。原二维b₂在λ投影的指定13边质量恰为−原a₂正质量/12，给真非零对数两项和；进一步逐toric角色证明这两项的primitive J恰相消，非零来自加权质量，仍需单项独立算术比较。[完整证明](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)。

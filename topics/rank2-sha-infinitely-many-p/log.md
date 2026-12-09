@@ -201,3 +201,5 @@
 2026-12-09 02:07:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1468。奇数次全实循环域的第二端积同时保原inert signed导数与split ordinary原对数。两轴保真实旧相得到S_m−s_pS_(m−1)+S_(m−2)=C_m−C_(m−2)，α-stabilization保parent的p因子；任意mixed壳精度与纯塔反向齐全。所有非完全分裂于KL的大素数均无积的分母，并给同一个Q系数Li₂级数的Frobenius整性等价于原A_p或J_w为零。完全分裂集合密度可小，但其总半径损失尚未受控。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 02:07:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 02:07:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1469。对全部充分大split p，primitive球两Gauss和给p^nα300^(−2n)，两个Katz CM型经ε函数方程得到纯Θ_f²=c[u]A225·ιA400；先付零质量再由normalizer得J_w=J_f/δ。AH正号通常Selmer主猜想及基域限制注入给2ordΘ_f≥usual有理Selmer余秩，A400(1)非零，故J_w非零推出固定秩二E225整个通常Sha[p∞]有限，不预设Sha有限。保满旧射线与π750反序的无除零cross-square独立核对，尚缺无穷不同p的原对数非零。由稀疏 Git 工作流登记完整源稿。
