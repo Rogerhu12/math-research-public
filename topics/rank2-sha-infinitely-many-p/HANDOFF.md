@@ -27,3 +27,9 @@
 用真实局部 Tate 模分裂扩展检测到每个充分大好素数；所选单一反圆周 cup 的核经原 Kummer 商典范同构于 V_p Sha，未假任何有限层整单位。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
 
 实际同步：2026-12-09 18:11:26 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **92886f6a2b9c03930f5dc4d4c16a9ed22db4b387**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1550补证：Higher integral Galois differences of the original function in the opposite division tower
+
+原普通 h_p≥k 等价每层同一 A_n 属于 (σ−1)^k O_{L_n,S}；构造真正代数且 trace-zero 的相容原像，支付相反两位下降和边界，并求首非消阶 canonical 原像的准确分母。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
+
+实际同步：2026-12-09 18:11:29 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a6a4d3c4d086439d020c6805997591a3d8a56a10**；相对前次已读提交，根 README 与本课题 README diff 均为空。

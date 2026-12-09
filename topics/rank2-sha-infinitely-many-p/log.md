@@ -171,3 +171,5 @@
 2026-12-09 18:11:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：Thirteen fixed rank-one twists detect the strict Mordell–Weil line。以固定十三个解析秩一扭曲和三维半阿贝尔群，证明每个充分大普通研究素数上实际反圆周高度至少命中原严格 Mordell–Weil 线；保留非单位整尺度，尚未消去 Sha。完整源稿已逐字收录正式证明。
 
 2026-12-09 18:11:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：A classical anticyclotomic boundary with kernel equal to the original rational Tate–Shafarevich module。用真实局部 Tate 模分裂扩展检测到每个充分大好素数；所选单一反圆周 cup 的核经原 Kummer 商典范同构于 V_p Sha，未假任何有限层整单位。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:11:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：Higher integral Galois differences of the original function in the opposite division tower。原普通 h_p≥k 等价每层同一 A_n 属于 (σ−1)^k O_{L_n,S}；构造真正代数且 trace-zero 的相容原像，支付相反两位下降和边界，并求首非消阶 canonical 原像的准确分母。完整源稿已逐字收录正式证明。
