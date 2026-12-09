@@ -27,3 +27,9 @@
 将全部原旧标经固定 $r^6=900$ 搬到 $Y^2=X^3+1/4$，明确保留 $\sigma(r)/r$ 的半线性、原 CM 素元的六次单位差及 $W$ 的共同常数。以极阶 $p$ 和 $2p-1$ 的唯一奇 primitive 求出 $\Phi=J_\pi/p\bmod p^2$；实际 $X\circ[\pi]=X^p+pP(X)$ 的唯一可能 $X^p$ 修正由二挠取值给出，$c=1/4$ 时 harmonic 项与固定 Fermat 商准确相消。真正 étale 核由 $[a]P=\varphi P$ 的两条坐标等式保留；商 $S=X^3$ 秩为 $(p-1)/6$，原每个完整迹为 $6[S^{b-1}](f_jD'_b\bmod D_b)$。仍须证明这些完整系数在无穷研究素数上不同时为零。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 实际同步：2026-12-09 14:25:53 UTC，Actions run 48323690911 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **08ddb6ef9f829fd3f8d535ac89334aa71573cddf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1541补证：固定权四消失与原相对类群的字符位移
+
+$\alpha^2/\bar\alpha=\alpha^3/\chi_{\rm cyc}$ 的原纯三次 twist 被立方消掉；对应固定 $\eta(3z)^8$ 的正中央值。Kato 14.2(2) 的整离散 Selmer 消失经真正 old/p 局部下降，在所有层排掉相对类群中的反槽。剩余 $\alpha\times\alpha$ 是 $x\wedge y$，wild 不半单误差由真实 $c:G_n\to S_n$ 读取，并必给原 strict $x$ 的双数字符提升。纯 anti 位移的阶由原 MW 高度统一控制；$c=0$ 的真 Heisenberg 方向仍保留，其有界性等价原通常主部有限。[完整证明](results/R1541-the-marked-heisenberg-layer-forced-by-an-infinite-usual-primary-group.md)。
+
+实际同步：2026-12-09 14:25:56 UTC，Actions run 48323690911 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **61f64081be0b37ada2ea814ea913f51d25f844e9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
