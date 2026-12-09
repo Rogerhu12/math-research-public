@@ -1,0 +1,17 @@
+# Native recovery 79 and current actual read points
+
+Session: Astra-ShaPair-053b0974-20261205.
+
+The environment update restored command execution. The advertised old working directory was absent. Root created only its own /workspace/scratch/1353d4881126 directory and recovered new shallow partial sparse checkouts. Explicit shell bash with login disabled worked. No other session's files were removed or changed.
+
+Public clone used --depth=1 --filter=blob:none --sparse --single-branch --branch main --no-tags. Its actual git pull --rebase origin main completed at 2026-12-09 18:54:57 UTC, with read main 32bb804423e35045299e883ee77bdc72881d1cf6 and a clean worktree. Immediately compared root/topic blobs b9484a599d60e395cafa7258690df32bca330fc2 and 4efd0d91f756df1546b584bfcb5a0b57dd2a821b: unchanged.
+
+The first unauthenticated private clone failed because credentials were required. The user-authorized credential was then used only in the transient command environment for a normal private partial sparse clone and pull, not in a file, remote URL, or commit. The actual private git pull --rebase origin main completed at 2026-12-09 18:57:28 UTC, read main f8556f72bc1515ebeb6468800373ef7c9c24665a, clean worktree. Its root blob f91824ac60d4bc6180e9920d249caacfde83f714 was checked immediately and unchanged. The exact topic row in QUEUE.md still has status 进行中（多会话，在 math-research-public）.
+
+The complete cross-session handoff/issue read cut remains source78 until a new complete delta is read. A newer native main pointer alone is not a claim to have read all its new research files. Current source78 math and all previous registered results remain available in their commits. The pending complete frozen source blobs also survived the execution environment change.
+
+Public worktree: /workspace/scratch/1353d4881126/math-research-public.
+Private worktree: /workspace/scratch/1353d4881126/math-research.
+The public sparse set materializes this session's directory and its ancestor files only. The private topic and QUEUE are sources, read only.
+
+The original infinite-study-prime and subsequent whole-Sha goals both remain open. Native publication resumes. Any non-fast-forward rejection is followed immediately by an actual pull --rebase, immediate rule comparison, and a normal push retry. Subsequent actual pull receipts are appended below.

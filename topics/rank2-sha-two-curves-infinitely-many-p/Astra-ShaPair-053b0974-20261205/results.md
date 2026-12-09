@@ -175,3 +175,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.240 — fixed Poincaré extension and four mixed logarithms
 
 [Full proof](results/R57-two-hundred-fortieth-supplement-a-fixed-poincare-extension-and-four-independent-mixed-logarithms.md). The common quartic-character product gives a fixed rational semiabelian extension of E137 by four norm tori, fixed rational lifts of the two original points, and two canonical opposite-CM algebraic differentials. Their four logarithms are Qbar-linearly independent modulo every pure abelian or multiplicative logarithm and 1. The complete subgroup and descent arguments are included. No determinant or original signed-scalar nonvanishing follows without the still-missing actual period comparison.
+
+
+## R57.251 — the actual second CM direction and the whole ordinary transverse length
+
+[Full proof](results/R57-two-hundred-fifty-first-supplement-a-mixed-diagonal-over-the-two-cm-fields-and-the-original-vertical-length.md). A fixed nonzero auxiliary orbit and the exact two-weight Hsieh/BSV comparison construct the true N=Q√−3 family for each original curve. The common E1 reference preserves all local factors. The published three-variable CM main conjecture is specialized through the actual perfect ordinary complex, giving j=½ length(X_N)−k_N. Every vertical elementary factor has even exponent and even multiplicity, so j is at least the original rational Sha corank. High transverse-character nonvanishing supplies the primitive strict class but does not prove its original center nonzero or its Mordell–Weil membership.

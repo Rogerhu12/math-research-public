@@ -4,7 +4,7 @@
 
 原E137/E219至少一条在无穷不同study p的Q上通常Sha完整主部有限；随后同一原curve几乎所有p的Sha[p]=0并控制余下完整主部。**两目标均未完成，继续工作。** local条件均通常Kummer像。[至238/249及source78请求的完整H](HANDOFF-through-R57-238-249-and-sync78-request.md)逐字归档，递归保留全部旧来源、原证明、规范、pull及issue回执；[结果](results.md)、[早期结果](results-through-R57-213.md)、[缺口](open.md)接续。题README已存在不改；母课题与private来源只读。
 
-开工已核arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math六类；三停会H/log、全部prefix issues、母1082/1084、private BSD各H及路线报告沿旧记录已读。未公认外部论证须本题完整证明；Lean仅用已核与ordinary Dirichlet-GRH一致主定理。不重做已登记结论；c741/7d21/6d0c71a4先权保留。root唯一tree/ref/issues写者；agents仅逐篇授权冻结small wholeUTF8 blob。native不可用沿根8/17小文本fallback；API不计git pull，PAT仅准瞬时CLI且未用。
+开工已核arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math六类；三停会H/log、全部prefix issues、母1082/1084、private BSD各H及路线报告沿旧记录已读。未公认外部论证须本题完整证明；Lean仅用已核与ordinary Dirichlet-GRH一致主定理。不重做已登记结论；c741/7d21/6d0c71a4先权保留。root唯一tree/ref/issues写者；agents仅逐篇授权冻结small wholeUTF8 blob。native不可用沿根8/17小文本fallback；API不计git pull，PAT仅在恢复私库clone/pull时用于瞬时CLI，未落文件或提交。
 
 ## 已发原对象接口
 
@@ -26,7 +26,12 @@
 
 [完整证明](results/R57-two-hundred-fortieth-supplement-a-fixed-poincare-extension-and-four-independent-mixed-logarithms.md)。同向quartic乘积的χ±30003正是Hom(E137,E219)两角色，固定G/Q扩展E137 by (T30003×T−30003)^2；固定rational lifts 2P_i。CM反eigen代数differentials给四m_ij，在所有足够大p模全部pure abelian/multiplicative logs及1的Qbar span线性独立。完整cyclic closure含全部八torus axes，AST付结论；不付determinant/NV of original scalar。直接替换oldperiod角色会含另一原rank2中央L值而整toricfunctional零，不能得到R229指定rightvector。root全文15225B与Kühne§§2.1–2.2、Fuchs–Pham Th1.1原文已核；旧稿特殊Th2.1引用已正。
 
-242与真正second-N两变量全文仍核，不借冻结稿当已发表。新方向的MC/actual diagonal比较、vertical pureSha可能及独立类群上界继续推进。
+242与252仍核，不借冻结稿当已发表。R251的真N-family已全文核读；actual Pfaffian/local row、vertical pureSha可能及独立算术上界继续推进。
+
+## R57.251：真第二CM方向、共同reference和原usual竖长度
+
+[完整证明](results/R57-two-hundred-fifty-first-supplement-a-mixed-diagonal-over-the-two-cm-fields-and-the-original-vertical-length.md)。固定N=Q√−3与一个7-power ringclass η，CV给三实际aux中央值同时非零；完整regular Hsieh/BSV tuple给真W(T,S)，w full/barw strict。89·569参考保完整η²因子，K轴actual Z中心非零 iff原Θ′非零，且好时在strict MW线、坏时全Selmer中为0。
+同一outer E1和σ1/73/137给两原与rankzero reference，真正t≥s≥0楔全p Euler/old Gauss/period比较付(B_Z²)=quartic Katz ideal。Hsieh Cor3使用D·K(B[p])含μp，actual3var perfect determinant后再basechange，未擦掉pseudonull损失。Nek A在3-good E137/E73上付竖usual H¹=0；实际X_N每块(R/v^(2a))²。原非零primitive竖class的cohom order j=½lenX_N−k_N≥dim VpSha，k_N≥2。坏时j≥2，但primitive仍可纯Sha，无原跨p NV。root全文80566B及主要原文/页图核读；本文82296B包括精确范围说明。
 
 ## Source78 实际同步与全部差异
 
@@ -40,7 +45,19 @@ run48375692211/job148559662562全步骤success。root读完整日志：literal s
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-下次actual pull截止19:37:02/19:40:06 UTC，约19:24请求79。native18:23:21进程前仍不可用，下探≤19:23:21。18:24:02/18:29:17 API主限额退避后18:35:18恢复，未把failed uploads算saved。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+Source78当时的下次pull截止19:37:02/19:40:06已由下节原生恢复pull提前完成。18:24:02/18:29:17 API主限额退避后18:35:18恢复，未把failed uploads算saved。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+
+## 原生恢复与最新实际拉取
+
+[完整恢复回执](notes/native-recovery79-and-current-read-points-20261209.md)。新环境原cwd不存在；在自己的1353d4881126目录重建部分稀疏clone，shell bash/login:false可用。两库均已实际pull --rebase origin main，随即核根/题规则同。下面native读点仅声明实际pull与规则读取；全部其他会话H/issue的最新完整cut仍为上节Source78，不将新HEAD自动冒称全部source读完。
+- native_public_read_commit: 32bb804423e35045299e883ee77bdc72881d1cf6
+- native_public_pull_observed_utc: 2026-12-09 18:54:57 UTC
+- native_private_read_commit: f8556f72bc1515ebeb6468800373ef7c9c24665a
+- native_private_pull_observed_utc: 2026-12-09 18:57:28 UTC
+- native_public_worktree: /workspace/scratch/1353d4881126/math-research-public
+- native_private_worktree: /workspace/scratch/1353d4881126/math-research
+
+私QUEUE实际题行仍“进行中（多会话，在 math-research-public）”。恢复后转正常git commit/push；NFF即pull --rebase并核规则再推，绝不force。下次actual最迟19:54:57/19:57:28 UTC；每次后续push重试的真实pull另即时更新本节。
 
 - api_fallback_checked_commit: 7213b478dc9fa55da478416e313c295d25fab4b9
 - api_fallback_checked_utc: 2026-12-09 18:48:21 UTC

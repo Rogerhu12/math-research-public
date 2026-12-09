@@ -190,3 +190,8 @@ R238 fixes the Artin factor as an abelian surface and computes its complete rati
 ### R57.240: the precise mixed-period comparison still required
 
 The four fixed Poincaré-extension logarithms are independent modulo pure logarithms, but the original signed scalar has not been identified with an algebraic linear combination having a nonzero mixed coefficient. Its proposed direct old-character substitution is actually zero because the opposite original rank-two central L-value occurs. Neither Poincaré symmetry nor a bilinear height determinant supplies the missing linear comparison. Continue with the actual proper class or a different arithmetic input.
+
+
+### R57.251: actual transverse order and original nonvanishing
+
+The fully calibrated N=Q√−3 class is nonzero on the transverse axis and yields a nonzero primitive usual strict class at every allowed study prime. Its unscaled center is nonzero exactly when the original Θ′ is nonzero. The proved identity j=½ length(X_N)−k_N and paired even exponents force j≥dim VpSha, but do not give j=0. The remaining task is a genuinely independent upper bound or an actual period comparison detecting the Mordell–Weil projection. Neither a common nonzero reference nor nonvanishing at high ring-class characters gives this bound.
