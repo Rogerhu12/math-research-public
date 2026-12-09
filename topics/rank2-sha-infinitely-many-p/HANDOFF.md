@@ -45,3 +45,9 @@ Actions run48431276651/job148758228382三条完整登记均成功：R7返回 d1c
 同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-09 23:35:06 UTC，Actions run 48431808173 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **06e2b10f5db7a7e6a6f748d2b945553e73699057**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 原生同步已恢复及登记188回执
+
+2026-12-09 23:45:29 UTC，在本地部分克隆 /workspace/scratch/rank2-sha-root-2132 实际完成 git pull --rebase origin main，HEAD为 **2e5418ccbbb1c70861bc8af2aa4a8280154a6b93**，工作树干净。磁盘失败遗留的两份未入index文件先逐一hash比对origin/main，确认完全相同才移除并由正常checkout恢复。此次相对b66c344a的根README与本课题README diff均为空；两blob仍b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。失联会话6119未推进HEAD，本次才补足原生恢复。
+
+登记188 run48431808173/job148760114080成功，三壳正式提交06e2b10f5db7a7e6a6f748d2b945553e73699057，R1563正式提交471f7488e8ddb5465230bd3b4bd7b00e58cd0ab8。实际pull/read23:35:02的28a0230077869fa7ce8f374ce54e601cd0186db8及23:35:06的06e2b10f5db7a7e6a6f748d2b945553e73699057两README无变化。

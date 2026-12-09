@@ -1,24 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "edbbf71a449b6e5d6a29764309b57d7c11c13120",
+  "reviewed_commit": "2e5418ccbbb1c70861bc8af2aa4a8280154a6b93",
   "supplements": [
     {
       "number": 1562,
-      "source": "notes/2026-12-09-recovering-the-complete-native-ordinary-measure-from-three-norm-one-shells.md",
-      "source_blob": "0e7926a2baa7bdc769d1d928001e35dff53227ac",
+      "source": "notes/2026-12-09-the-spherical-trace-of-the-weight-two-norm-one-theta-product-and-its-conductor-dependent-denominator.md",
+      "source_blob": "22204ccb6b1457e88137ae2560039e2e97a38055",
       "result": "results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md",
-      "title": "The complete native ordinary measure from three true norm-one shells",
-      "summary": "保留全部π与共轭右公因子和old normal ray，给每个有限Γ_s的精确三壳群环身份；原二阶在每深度径向余项全部消去，n=2首digit只由p²、p³两壳读取，α−1的单位性由真实3挠点校准。仍须移动壳差非零。"
+      "title": "The genuine weight-two spherical trace and its exact wild-conductor denominator",
+      "summary": "完整四Gauss与先Fricke后U的归一给原norm-one theta的真固定球投影；全部M尾项与实共轭消去其余球型成分，probability trace准确亏2a−1，未归一整迹为原P_a乘单位。原19系数与投后−7λ均已分开支付。"
+    },
+    {
+      "number": 1563,
+      "source": "notes/2026-12-09-simultaneous-integer-normalizations-of-the-original-angular-values-and-their-binomial-returns.md",
+      "source_blob": "fa20ba79009b6a2b1d0c8453b98b0defad3a38b6",
+      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
+      "title": "Simultaneous integer values retaining the original derivative at every native prime",
+      "summary": "有理Cayley节点与逐项CRT构造真整数序列：乘法版保完整原ideal，加法Z²版精确保一导且全前缀log高度O(X²)。二项返回仅余lcm(1,…,K)分母，Pascal标度及共深度det乘积均付；实际高度与坏新增亏的比较仍开放。"
+    },
+    {
+      "number": 1563,
+      "source": "notes/2026-12-09-the-exact-mean-interpolation-budget-and-the-cost-of-an-original-binomial-return.md",
+      "source_blob": "4bc3c681badc90eea7ae4600e39f43f94b37e03a",
+      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
+      "title": "The exact mean interpolation constant and the native-column budget",
+      "summary": "全CRT预算/X²准确趋(1/2)Σp log p/[(p−1)(p+1)²]；原返回E_p(K,b)给显式有限极小窗及(1+v_pb)K+O(logK)。逐native列最后模量斜率bp/(p−1)更大，指出需用实际代表值/消去而不能把预算当已得矛盾。"
     }
   ],
   "entries": [
     {
-      "number": 1563,
-      "source": "notes/2026-12-09-a-fixed-rational-matrix-of-binomial-returns-to-the-original-signed-derivative.md",
-      "source_blob": "64000ca5449bcd57aa5260e3f6c233d854b2f791",
-      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
-      "title": "Fixed rational binomial returns and exact Smith lattices of the original signed derivative",
-      "summary": "同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。"
+      "number": 1564,
+      "source": "notes/2026-12-09-three-rank-two-first-characters-in-degree-2664-and-complete-mordell-twist-cosets.md",
+      "source_blob": "d2338d13096d377ac8a04e158d622661ca56656d",
+      "result": "results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md",
+      "title": "Fixed rank-two first-character families and their genuine local transfers",
+      "summary": "三条真rank2曲的四section同到degree2664，端点精确为三个原未知数；同度old mass-log正输入由真Hecke角色隔开。完整3696模型证书列尽小导数8组二次coset，split109两真rank2给square/nonsquare单支；仍须完整study-prime功能的非对角非零返回。"
     }
   ]
 }
