@@ -60,9 +60,9 @@ def gradients(ph,field_tangent,vs):
     return np.array(logs),np.array(out)
 
 class Patch:
-    def __init__(self,K,t,g,vs):
+    def __init__(self,K,t,g,vs,field_ticks=None):
         self.g=g;self.sheet=Sheet(K/DEN,t,g)
-        self.K=K;self.raw=knot_fields(K)
+        self.K=K;self.raw=knot_fields(K) if field_ticks is None else field_ticks
         if 'material_map' in g:y,_=g['material_map'](g['q'],t)
         else:y,_=mapped(g['q'],t,g['f'],g['c'],g['ix'],g['chart'])
         bases=(g['BA'],Basis(y,*SH,1),g['BG'],g['BH'])
