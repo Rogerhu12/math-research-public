@@ -146,6 +146,8 @@ def prices(rows,rmin,rmax):
     return out
 def main():
     ctx.prec=200
+    base_weights=[(i,v) for i,v in shears.raw.surface.real.time_weights(Q(1,2),13) if v]
+    if base_weights!=[(6,1)]:raise ArithmeticError(("incompatible physical midpoint knot",base_weights))
     raw=metadata("actual-complete-site-bank")
     if raw["phase"]!="1/2" or raw["physical_parent"]!=48229319216 or len(raw["sources"])!=123:
         raise ArithmeticError("wrong directed source")
@@ -168,6 +170,8 @@ def main():
     if len(before)!=2:raise ArithmeticError("two original world layers must be recovered")
     z,minimum=inverse_all(q,marks,co)
     array=[];orientations=[]
+    partial=Path(OUT+"-partial.jsonl")
+    partial.write_text("")
     for i,(source,old,reg) in enumerate(zip(entries,q,z,strict=True)):
         determinant=reg[0].a[1]*reg[1].a[2]-reg[0].a[2]*reg[1].a[1]
         if determinant.contains(0):raise ArithmeticError(("registered shear orientation is unresolved",i))
@@ -177,6 +181,8 @@ def main():
         for c in after:w=affine(w,reg,c)
         for ctl,a,s,anchor in layers:w=physical_layer(w,ctl,a,s,anchor)
         array.append(w)
+        with partial.open("a") as ck:
+            ck.write(json.dumps(dict(label=source["label"],raw=source["raw"],world_jet=bank.boxes(list(zip(*(a.a for a in w)))),inverse_registered_jet=bank.boxes([a.a for a in reg])),separators=(",",":"))+"\n")
         if (i+1)%20==0:print("ENCLOSED REAL WORLD AND INVERSE REGISTRATION",i+1,flush=True)
     if len(set(orientations))!=1:raise ArithmeticError("inconsistent common material orientation")
     summary=prices(array,rmin,rmax)
@@ -188,6 +194,7 @@ def main():
             inverse_material_jet_in_raw_coordinates=bank.boxes([v.a for v in reg])) for e,w,reg in zip(entries,array,z,strict=True)],
         directed_results=summary)
     Path(OUT+".json").write_text(json.dumps(result,separators=(",",":")))
+    partial.unlink()
     print("DIRECTED PHYSICAL MIDDLE FOCAL AND ROLLING RETURNS",json.dumps(summary),flush=True)
 if __name__=="__main__":
     main()
