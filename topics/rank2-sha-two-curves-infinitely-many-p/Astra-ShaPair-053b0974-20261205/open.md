@@ -157,3 +157,7 @@ The ordinary obstruction can now be kept as the actual canonical residual module
 ### After Supplement 239
 
 The original obstruction now has a genuine conductor-one CM representative with the actual residual elliptic coefficients and usual study-prime condition: its scalar on the original MW line has ideal \(p^{t_d/2}\) (zero at each finite depth in the infinite branch). The remaining requirement is indivisibility of this specified CM class for infinitely many **study** primes, not the plentiful auxiliary inert primes. Its torsion quotient does not provide a characteristic-zero elliptic quotient or a height gain from the degree of the defining isogeny.
+
+### After Supplement 237
+
+The same fixed \(S=Z^2\) now has an ordinary as well as inert comparison, with a fixed six-dimensional Frobenius polynomial and its full tame value removed without raising to \(p-1\). To force new original successful study primes, an additional theorem must use more than those congruences, local unit charts, cusp valuation series, heights and \(A\)-analyticity: the explicit comparison sequence satisfies all of them. Its valuation source is only a single weight-one theta dilation; the original two-theta convolution and proper projection are not ruled out as new inputs.

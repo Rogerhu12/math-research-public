@@ -17,6 +17,12 @@ root唯一tree/ref/issues写者；agents仅逐篇授权small wholeUTF8 actual bl
 
 234（cfd552e9/7558507955）有限q窗可经典实现但全E′old投影0（原中央零、完整HK）；实际Euler截断非q-sup Cauchy，同strictU的RR exact微分可匹配任意有限jet，不反驳229真Banach谱隙。236（c8bc8530/7558747206）原weight1卷积给Σh(Z)²≪X³、固定l价o(n)、每处radius1及subpower共同denom；固定t只在(t/l)+ split处全列无pole。E_b及逆在大惯p无条件整，下一2-function整性iffD0；完整A-analytic低height/无限Kummer反例保边界。
 
+## R237：同一固定Gaussian列在全部素数的真Frobenius算子
+
+[完整证明](results/R57-two-hundred-thirty-seventh-supplement-two-ordinary-torus-deletions-and-the-fixed-six-dimensional-frobenius-operator.md)。同232/233的六个S=Z²，ordinary四row/column删项在r≥3精确为全entries-unit原shell减中央p倍shell；true z z′=3Y/barY及两closed input腿recurrence，reverse完整零，给P_eP_e′ S的真unit与48M原D读数，保r1初值及全部tame residue。Q_p=1−p a_p(E′)V+p³V²用真实整数指数modp−1消tame，没有改成(p−1)次幂。与惯p合成固定AIe⊕AIe′⊕E′(roots乘p)的6维polynomial；whole原Sha无限⇒全深r≥5同余1modp^(r−4)，n1全深反向识别D0。
+
+每fixed t在(t/l)+split全列unit，三t局部覆盖非单列全局整。保CM weight1 cusp dilation/Frobenius全端点/lowheight/A-analytic/无限Kummer的真norm-one comparison仍可全满足；它不是原two-theta shell，未排除用原几何额外输入。原D或规范C非零/消失的无穷p供给仍缺。
+
 ## 235及239：真CM点、完整有限局部向量及原MW线
 
 235（8eb2218e/7558653373）两inert原S在X_l/X_r的真Qi-CM除子读−2τS；保p-divisible component群。rankzero usual/dual0+PT给唯一off-r donor，原三行wedge及Tate杯：
@@ -35,7 +41,7 @@ v_e(S²)=min(e,t_d+2vMWdet+2vfinite donor)。
 
 244（49e443ea/7559106961）R=Qp[[T]]，X实际usual anti dual augmentation；canonical q:X→X/TX≅groundSelmer*→MWπ*，PR真V§2diagrams5–7使height过X[T]→X/TX，243给q(X[T])=MW*。因此X≅(R/T)^2⊕C，C=kerq规范而split不规范；C/TC≅VπSha(K)[π∞]*维数等原Q whole corank，cyclic块数如此、长度未定。len C=2ordΘ−2，C0iffwhole有限且容有限非零Sha。PRII§1.5是Proposition8；nonanomalous由full rational2torsion+Hasse；usual控制/dual箭头均原刊核，无Howard坏素数有限分解附加条件。
 
-真正剩余是无穷不同p至少一原C0。247真rankzero donor global diagonal类、248逐因子自对偶结构正在纯稿核，尚未发布不得当定理；几何首derived类NV未付。237/238/240–242/245–246冻结稿逐篇核，不按编号声称已发。
+真正剩余是无穷不同p至少一原C0。247真rankzero donor global diagonal类、248逐因子自对偶结构正在纯稿核，尚未发布不得当定理；几何首derived类NV未付。238/240–242/245–246冻结稿逐篇核，不按编号声称已发。
 
 ## Source75全差异及当前执行
 
@@ -53,6 +59,6 @@ v_e(S²)=min(e,t_d+2vMWdet+2vfinite donor)。
 
 run48347509568/job148458590111 actual sparse partial clone/literal pull成功clean，每pull后立即三规则同；root16:25:28 full log、16:37:04 full delta读完。下次actual截止17:20:43/17:23:51 UTC，source76已于2026-12-09 17:04:30 UTC请求、待实际run/pull回执，未记作完成。native16:34:43 pwd进程前不可用，下探≤17:34:43。fresh parent/own-H lease/force:false，NFF fresh重建；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: a91b2ed737e67a320c98db5e900718f4683f770f
-- api_fallback_checked_utc: 2026-12-09 17:04:31 UTC
+- api_fallback_checked_commit: a5bc1c21c46d42b7542241f96b9a7cfea3d0bb9e
+- api_fallback_checked_utc: 2026-12-09 17:06:30 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
