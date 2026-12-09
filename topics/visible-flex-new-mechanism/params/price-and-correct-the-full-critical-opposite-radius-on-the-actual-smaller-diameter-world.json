@@ -1,0 +1,15 @@
+{
+  "actual_parent_run": 48246307709,
+  "artifact": 16256667739,
+  "sha256": "b42a6fb6e71d66a0ff0809a6a7299ec6bb8b22f9fd4e15af17306986e216d28a",
+  "radius": [
+    9531,
+    10000
+  ],
+  "initial_diameter_limit": [
+    9531,
+    1000
+  ],
+  "phases": 241,
+  "materials": 2125
+}
