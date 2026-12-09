@@ -10,7 +10,7 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
-当前先续[实Morse首线与投影局域化](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md)：真有限前缀首线已替原4/9代理；先付n≥7的无限锥与全导平坦，再用新的C∞近线性分割基/全物理门接受局域化真步。原21钟形控无保留的合格改进，已退该次优化。锐径整类r.35/D<3.462/κ≤2.82可用，非线性完整共同g/宏仍欠。
+当前[分割基89真物](results/R940-a-physical-partition-basis-localizes-the-two-modes-but-its-true-equations-need-a-coupled-height-correction.md)已实返，外幅22.844/26.674但真ODE残差1.776e−5；先从本物同时校正双线和高度，再价全场。并续[实Morse首线与投影局域化](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md)：真有限前缀首线已替原4/9代理；先付n≥7的无限锥与全导平坦，再用新的C∞近线性分割基/全物理门接受局域化真步。原21钟形控无保留的合格改进，已退该次优化。锐径整类r.35/D<3.462/κ≤2.82可用，非线性完整共同g/宏仍欠。
 
 [旧A及全部已付证明](https://github.com/Rogerhu12/math-research-public/blob/c847da9944195f7b52262d5ee7c7156d840d3d70/topics/visible-flex-new-mechanism/open.md)保原母19+2、真芯5210112矩形及整硬区径界，不重做。真实62物/95层及63设置物保种；原59靶和短柱回转靶已被全腰/局部弧通量严格排除其与原Γ的厚配对，不冒有限C0误差下界。
 [新宽弧长圆座20腰与完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252采用强半径1.3、过渡弧长1.2、弱半长3.1。全柱腰严证D<9.479/r1.01法管；未来完整D<10.1时同相材幅>3.10238388、惯量差>3.9245e−12。两新角格1024/2048均真完成指定ell1.2负肩；2048实际Gram9.389e−12、焦.762947764、法向角残差2.29e−10。全部末圈六喷已交C，正帽以一个周期位置场的完整边值问题继续，允许完整径向g和世界位置共同变化，仍须付真闭合、全域三Gram、两号管及冻结精化。可用D<10.3/r1.03的稍大外预算，但材余仅>.01238。

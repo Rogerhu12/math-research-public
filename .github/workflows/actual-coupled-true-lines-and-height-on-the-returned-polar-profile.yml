@@ -1,0 +1,76 @@
+name: Couple true boundary lines and height on the actual returned polar profile
+on:
+  push:
+    paths:
+      - '.github/workflows/actual-coupled-true-lines-and-height-on-the-returned-polar-profile.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual_coupled_true_polar_profile:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_project_true_two_mode_equalities_while_changing_a_smooth_partition_of_the_outer_profile.py
+            /topics/visible-flex-new-mechanism/computations/20261209-equality-projected-physical-outer-profile-and-finite-morse-lines.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_true_mode_lines_and_height_on_the_actual_89th_polar_profile.py
+            /topics/visible-flex-new-mechanism/computations/20261209-coupled-true-lines-and-height-on-the-actual-89th-polar-profile.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned directed and numerical runtimes
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0 numpy==2.3.5 scipy==1.16.3
+      - name: Correct the true ODE and height at the actual returned profile
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_couple_the_true_mode_lines_and_height_on_the_actual_89th_polar_profile.py');config=Path('topics/visible-flex-new-mechanism/computations/20261209-coupled-true-lines-and-height-on-the-actual-89th-polar-profile.json');pins={}
+          parent=source.with_name('r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py')
+          parent_config=config.with_name('20261209-new-high-excess-outward-lid-with-short-high-q-core.json')
+          projected=source.with_name('r940_project_true_two_mode_equalities_while_changing_a_smooth_partition_of_the_outer_profile.py')
+          projected_config=config.with_name('20261209-equality-projected-physical-outer-profile-and-finite-morse-lines.json')
+          for path in (source,config,parent,parent_config,projected,projected_config):
+              data=path.read_bytes()
+              actual=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(path)],capture_output=True,check=True).stdout.decode().strip()
+              assert actual==hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              pins[str(path)]=actual
+          assert pins[str(parent)]=='c6d048d634038f0ee6d3f8881309b76d9f445862'
+          assert pins[str(parent_config)]=='4eb64bd284c82be083bb9c8daee0bd1c6f417d21'
+          assert pins[str(projected)]=='c0b49b0d4b74c2476cf7e94f1102a96bbd0f8f79'
+          assert pins[str(projected_config)]=='f94afb7a30adfbaab06c3f652bba1b66c8ddc39d'
+          compile(source.read_bytes(),str(source),'exec')
+          out=Path('actual-coupled-true-polar-profile');out.mkdir()
+          began=time.perf_counter_ns()
+          result=subprocess.run([sys.executable,str(source),str(config),str(out)])
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],pins=pins,
+              status='completed' if result.returncode==0 else 'failed',wall_ns=time.perf_counter_ns()-began)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_REGULAR_POLAR_LOCALIZATION_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(result.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-coupled-true-polar-profile-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-coupled-true-polar-profile/
+          retention-days: 30
+
+# Receipt scalar correction: preserve actual NumPy truth values as JSON booleans.

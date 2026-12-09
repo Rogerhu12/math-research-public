@@ -271,3 +271,5 @@
 - [103物的无内图调和方向与任时内重标边界能量门](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。两网实际形导得到同向真形变，双盖宏与全管仍须在新物兼得。
 
 - [已证整闭厚Γ20初球的原正帽在固定硬角下任内材图/任径规误差严格至少.077102302；全部真Neumann能量有向下界](results/R940-a-fixed_circle_neumann_stream_pair_prices_the_intrinsic_boundary_distortion_of_the_actual_gamma20_cap.md)。
+
+- [真实89步分割基局域化](results/R940-a-physical-partition-basis-localizes-the-two-modes-but-its-true-equations-need-a-coupled-height-correction.md)：外幅22.284/31.499→22.844/26.674；工作网两线虽匹配，独立真ODE仍2.97e−7/−1.776e−5，续本物同时投影真双线与高度。

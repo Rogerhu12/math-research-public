@@ -15,19 +15,15 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真实厚盖、Morse尾与有约束模态局域化
+## A root：真实厚盖、Morse尾与模态局域化
 
-[原高E参考](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)48303880953已严E>1.70233/r.4/D<3.729102；指定中央解向左实放大4.77e10，未借作宏。
-[正则极点双线](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md)48312120665独立残差7.85e−13/−9.55e−12，原正坡p/f=4/9并非真平尾。
-[完整新参考及锐径预算](results/R940-the-regular-polar-lid-has-a-whole-normal-pipe-and-a-sharper-closure-frees-its-outer-curvature-budget.md)48315338222严κ<2.428959/h<2.523365，原壳r.4/D<3.950864；同上盖改壳r.35、利用升坡扣高得到整类D<3.462，允许κ≤2.82。实际外cut高度占整场−1/.948，极薄尾不能自动付宏幅。
+Whole reference 48315338222 has directed κ<2.428959, h<2.523365, old shell r=.4/D<3.950864. The sharper r=.35 closure permits κ≤2.82, h≤2.55 and proves D<3.462 under its continuous hypotheses. Old full mode cut heights −1/.948 expose the thin-tail amplitude price.
 
-[真实Morse前缀](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md)48320810644/J148362491874/art16294018148：220位解析3..7胞＋实C∞接缝、48/96两阶、D/N及两cone末线，cut p/f≈4.0012617001434357、9.007573582022148；不是4/9，**有限稳定不是无限尾证**。27/32首系数已复核；n≥7的锥/真实归一导/全导平坦衰减待严格闭合，前199宽A²、深尾恢复Hu A12不能偷换。
+[Physical Morse prefix](results/R940-physical-morse-prefix-joins-give-new-polar-cut-lines-and-the-first-localization-retains-no-matched-improvement.md) 48320810644/J148362491874/art16294018148 returns cut lines 4.0012617001434357 and 9.007573582022148 from actual smooth joins. Finite stability is not an infinite-tail proof. The n≥7 cone, physically normalized contraction and all-order flatness remain under proof; first 199 wide joins/deep Hu joins must be fixed literally.
 
-原21钟形ν控48319291647/J148357093276实际320+100+100步无保留的物理/双线合格改进，末报d变量碰撞，保art16293411853和实日志。新输入改C∞近线性分割基，先投影上述实前缀两线，再接受全物理约束下真下降；源r940_project_true_two_mode_equalities_while_changing_a_smooth_partition_of_the_outer_profile.py本次触发。共同g、全时管/宏及冻结mesh仍欠。
+[New 89-step world](results/R940-a-physical-partition-basis-localizes-the-two-modes-but-its-true-equations-need-a-coupled-height-correction.md) 48324272499/J148374975604/art16297385545 changes cut/incoming22.284/31.499→22.844/26.674 at h2.549999994. Its 4096-panel match is not true: independent ODE residual2.97e−7/−1.776e−5. New r940_couple_the_true_mode_lines_and_height_on_the_actual_89th_polar_profile.py continues these exact 21 controls, solving true modal lines and h2.549 together, then pricing whole fields. Original bell optimization failed and is retired. Neither old geometry nor infinite-tail status transfers.
 
-新宽Γ腰/2048负肩48285914252：沿[原完整负肩入口](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)由C续明确闭帽；旧全线2/3端口、紧窗核、闭平圆必要门与各退役输入沿[本次前完整H](notes/2026-12-09-handoff-before-the-physical-morse-tail-and-projected-localization.md)及其链，禁重算已登结论。
-
-元数据共享48304284608实推84d71997：189历史回执逐字可还原，186真改净省4067357B，当时全题195663099B；源/输入/证明均保。
+C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual source/run/output hashes, failed inputs and exact metadata recovery are retained in [the complete preceding H](notes/2026-12-09-handoff-before-the-coupled-true-polar-height-correction.md) and its archive chain. Full common g, all-time pipe/macro and frozen meshes remain missing.
 
 ## B global：完整变弯曲腰与全闭指标
 

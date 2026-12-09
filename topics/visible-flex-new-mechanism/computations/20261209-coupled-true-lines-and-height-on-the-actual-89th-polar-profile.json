@@ -1,0 +1,33 @@
+{
+  "projected_parent_config": "20261209-equality-projected-physical-outer-profile-and-finite-morse-lines.json",
+  "actual_parent_run": 48324272499,
+  "actual_parent_artifact": 16297385545,
+  "actual_parent_source_blob": "c0b49b0d4b74c2476cf7e94f1102a96bbd0f8f79",
+  "actual_parent_coefficients": [
+    0.17760166865850716,
+    0.14181674403911357,
+    -0.12469547027088049,
+    0.19991955852629217,
+    -0.0330142735520365,
+    0.2369634985148424,
+    -0.35747222286252633,
+    0.0031846858015113864,
+    -0.22239665266690706,
+    -0.5885947463703066,
+    -0.5083870601183372,
+    -0.44243679348325415,
+    -0.3934405002989625,
+    -0.3553873472690633,
+    -0.3252141145588431,
+    -0.3014111842820867,
+    -0.28361308860704715,
+    -0.272758651401851,
+    -0.2719367228352805,
+    -0.2891469249796853,
+    -0.22761426974073676
+  ],
+  "height_target": 2.549,
+  "normal_slope_reserve": 5e-7,
+  "maximum_coupled_steps": 16,
+  "scope": "Continue the actual returned physical profile without replaying its 89 accepted steps; use the true variational ODE and height gradient simultaneously."
+}
