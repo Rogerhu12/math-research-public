@@ -5,6 +5,37 @@
 
 
 
+## R1501–R1504：实际完整迹、固定水平序列和剩余非零问题
+
+普通路线的两张原 theta 图现在有精确共同商：除共同轴因子后的两五次首项构成正则列，原主理想中的商为 $(\mathcal O/p^n)^{25}$。完整最外 Fourier 带的两图逆可用统一 $p^6$ 付清，但任何正精度的实际轴逆都需要跨越几乎全部剩余类；两图的共同原轴和剩余真极点已分别核清。因此这个逆的存在尚不提供所需的原条件平移。[R1501](results/R1501-the-exact-common-index-and-the-required-translations-of-the-original-theta-graphs.md)
+
+惯性路线中，原导子 $90$ 的固定挠点微分经过 Cartier 降阶仍保留全部极点；其系数由固定的完整 zeta 值给出，原 primitive 标记上的这些值均非零。原完整二次加权 Robert 形式函数亦已证明在每个充分大的惯素处非零。不过它在指定低阶项之前恒消失，其首次非零项仍可能更深，故整体非消还没有给出原导数非消。[R1502](results/R1502-fixed-old-torsion-differentials-and-the-nonzero-complete-weighted-robert-germ.md)
+
+在固定射线 $p\equiv-1\pmod{90}$，按真实角度将所有循环 $p^2$ 子群的原对数导数聚合，得到第一个反圆分层中的 $\xi_p$。完整同源范数、父项和 Néron 微分给出
+$$
+\nu_{D_1}(\xi_p)\ge3,\qquad
+s_p=0\ \Longleftrightarrow\ \nu_{D_1}(\xi_p)=3.
+$$
+这里 $s_p$ 仍是 R1500 的原二次系数赋值。真实无权迹为零；须控制第三数字，不能由非平凡角或无权迹替代。[R1503](results/R1503-the-full-anticyclotomic-trace-and-its-exact-third-digit-test.md)
+
+R1504 已进一步去掉上述系数序列随研究素数变化的问题。在原完整 level $90$ 和固定平滑子群的椭圆变形曲线上，取特征零水平参数 $w$、原权一函数
+$$
+H(w)=\sum_{n\ge0}h_n w^n .
+$$
+这是独立于 $p$ 的同一个 germ。令
+$$
+a_p=\binom{(p-1)/2}{(p-2)/3}\,225^{(p+1)/6}\pmod p .
+$$
+经准典范升起、完整旧标识别及整晶体比较，严格有
+$$
+h_{p+1}\in p\mathcal O,\qquad h_{2p+2}\in\mathcal O,\qquad
+s_p=0\ \Longleftrightarrow\
+h_{2p+2}+2a_p^2\,\frac{h_{p+1}}p\not\equiv0\pmod p.
+$$
+相对于 R1500 的四个 Honda 系数，这是两个固定特征零系数的精确检验，仍未证明它在无穷多个研究素数成立。[R1504](results/R1504-two-fixed-characteristic-zero-coefficients-for-the-actual-robert-unit-test.md)
+
+当前继续核查该固定水平序列与原中心 Hecke 值、全权阶乘整性和已有原 theta 平方公式的联接，并研究完整权展开给出的长系数关系。待证的是指定研究素位的非零或任意有限估值；特征零系数非零、整体形式函数非零及辅助素数无穷性均不填补这一点。
+
 ## R1499–R1500：完整原标记的正密度约化与惯性局部的四系数入口
 
 R1499 对原 $E_{225}$ 的固定反实非挠点 $P'=[\delta]P$ 证明：任取固定 $D$，有正密度的惯研究素数 $p$，每个配有 $D$ 个不同惯辅助素数 $\ell_j$，使 $\operatorname{ord}(\widetilde P')=90p^j$ 且 $90p^j\mid\ell_j+1$。全部 $648$ 个真导子 $90$ 标记、$12$ 个实因子的符号和整 primitive quotient 均已处理；$j=1,2$ 时整张 Miller/Vélu 表同时给固定点的实际 CM 多倍值。未强迫 $v_p(\ell_j+1)=j$，也未判定这个完整加权乘积的幂剩余。[R1499](results/R1499-prime-power-reductions-of-a-fixed-point-with-the-full-robert-marking.md)
@@ -12,10 +43,10 @@ R1499 对原 $E_{225}$ 的固定反实非挠点 $P'=[\delta]P$ 证明：任取�
 R1500 在整 BKO 局部直和中证明原 Robert 类局部被 $t^2$ 整除。令原二次系数相对整本原基的赋值为 $s_p$；$s_p<\infty$ 等价于原首导非零及通常主部有限。权 $\binom{j(g)}2\chi(g)$ 给实际两单位根式，Hamilton 范数输入仅差固定单位幂；全局余陪集完成后才取局部，保留全部 old、tame、wild 权。首次非零层的次数、纯分歧及 Kummer 跳跃已算清，完整层与最后有理单位范数层分别处理。[R1500](results/R1500-the-local-quadratic-robert-derivative-and-its-four-coefficient-test.md)
 
 目前最具体的充分条件是 $s_p=0$。设 $q=p^2,\ Q=q-1$，在所述整 Honda 坐标上，$J(T)=\sum g_nT^n$ 为原固定 Robert 有理对数导数的完整 old 迹。则
-$
+$$
 s_p=0\quad\Longleftrightarrow\quad
 g_{3Q}-2g_{(p+2)Q}+g_{(2p+1)Q}+2g_{(p+1)Q}\not\equiv0\pmod p.
-$
+$$
 这不是任意替代序列：四项来自原单位数字、实际平滑标记和精确有限域权和。须证明其在无穷研究 $p$ 上非零，或改在更深层证明 $s_p$ 有限。正在将该完整迹作固定有理微分的 Cartier 降阶，并比较真实环类 CM 迹；未完成的转换与整体形式函数非零均不充当指定数字非零。
 
 ## R1496–R1498：已完成的原Miller比较、固定壳范数及全部平移零分量
