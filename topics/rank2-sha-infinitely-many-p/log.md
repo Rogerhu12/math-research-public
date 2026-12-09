@@ -209,3 +209,7 @@
 2026-12-09 02:31:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 02:31:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1471。对纯惯N=p0^(2m)及q>1300N²+2、q≡3 mod4，primitive线性因子的det界和奇局部度严格排专化分子母共同整除，所有真分母仅在split K且r≡±1 modq。b的真对称保pole，区间[1,5]的Jensen势给按域次已归一的高度≥(arcosh(3/2)/2−CN/q)degF_N。真实absolute Frobenius两系数D_N、D_(N/p0)由σ_p0对齐，其分母height和至少再乘2(p0²−1)。这是同一个q的低指标全窗，未以小密度推出小半径损失，亦未忽略Norm后可能抵消。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 02:49:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1472。两处分离λ投影构成真实D12不变G，M=−M_A/12非零、原J=0；(wc)^2=−21给三态原J=(1,−1,0)log(z7)M。完整7相位的X7精确消一个自由参考J，留3J_+−δlog(z7)M_A/12；左边未被原坏条件迫零。原13奇角的四个primitive12逐个中心乘积非零，Hecke域恰Q√3，不能删除或当有理椭圆twist。全部7/13好球有明确代表，旧格真降60维；7全8邻无λ只消完整study投影，n-even仍逐inverse角色抵消J_+。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 02:49:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
