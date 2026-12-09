@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: af49147e63e5d1f30f07f56c6075648b6e8a4cf8
+      LARGER_EDIT_BLOB: 99a2e1953bf122701865919e132c738e274896e5
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -138,7 +138,7 @@ jobs:
                   expected=subprocess.check_output(["node",reader,str(prior)])
               restored=subprocess.check_output(["node",reader,p])
               assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
-              print("RESTORED_CURRENT_ADMIN",p,len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
+              print("RC",p.removeprefix("topics/visible-flex-larger-amplitude/"),len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
           for index,e in enumerate(obj.get("restore_ended",[])):
               current=e["path"]
               for stage,s in enumerate(e["stages"]):
@@ -146,7 +146,7 @@ jobs:
                   restored=subprocess.check_output(["node",s["reader"],current])
                   assert len(restored)==s["bytes"] and hashlib.sha256(restored).hexdigest()==s["sha256"]
                   assert hashlib.sha1(("blob "+str(len(restored))+"\0").encode()+restored).hexdigest()==s["git_blob_sha"]
-                  print("RESTORED_OLDER_ADMIN",e["path"],stage,len(restored),hashlib.sha256(restored).hexdigest())
+                  print("RO",e["path"].removeprefix("topics/visible-flex-larger-amplitude/"),stage,len(restored),hashlib.sha256(restored).hexdigest())
                   current=str(pathlib.Path(os.environ["LARGER_WORK"],"old-"+str(index)+"-"+str(stage)+".json"))
                   pathlib.Path(current).write_bytes(restored)
           pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
