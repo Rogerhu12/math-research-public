@@ -433,3 +433,10 @@
 第138：原完整unit Mellin无条件T²使M₂恰由真实(p−1)阶矩除δ²读取；固定[1+i]商上原两行的全部系数精确为原旧标w(P)^(4j+1)有号和。以同一固定椭圆积分Z的截断log/log²给完整M₂模p读数，双usual无限再付log³及模p⁴；反号旧ray上Fermat商只在整个轨道相消后除p。剩两个完整指定迹的水平非零，非首系数或无权M0。
 
 [完整证明](results/R57-one-hundred-thirty-eighth-supplement-the-complete-quadratic-mellin-digit-on-the-original-old-marks.md)。
+
+
+## 第139补篇：同一genus2函数的原物理点与Miller全范数
+
+第139：在125/127同一真Frobenius包上以−i图的六标完整unit证书，使固定H对两原图的全除子配对只读原W*、jW*，值L^−16，全部闭纤及tame符号逐项消去。同一H的L₂范数与系数共轭的全rational Lang积读C^−N，仅剩一个明确even线性比；其有理/反Lang两额外点的leading值、负号和倍点常数皆付。两种moving cycle的比较及原B非零仍缺。
+
+[完整证明](results/R57-one-hundred-thirty-ninth-supplement-the-two-original-points-and-the-miller-norm-on-one-genus-two-curve.md)。

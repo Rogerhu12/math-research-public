@@ -4,7 +4,7 @@
 
 原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 局部条件为通常Kummer像。
 
-root唯一tree/ref/issue写者；original追完整原四色积和同弦，literature追真实Mellin及两原生行，global专职全局文献、量词、缺口和跨会协调，不承担局部推导。[截至134完整交接](notes/handoff-through-the-two-lang-subsets-134-20261208.md)保留全文及前归档链接；[完整结果索引](results.md)；[准确缺口](open.md)。
+root唯一tree/ref/issue写者；original追完整原四色积和同弦，literature追真实Mellin及两原生行，global专职全局文献、量词、缺口和跨会协调，不承担局部推导。[截至138完整交接](notes/handoff-through-the-fixed-logarithmic-traces-138-20261209.md)保留全文及前归档链接；[完整结果索引](results.md)；[准确缺口](open.md)。
 
 ## 文献与来源
 
@@ -14,13 +14,7 @@ root唯一tree/ref/issue写者；original追完整原四色积和同弦，litera
 
 ## 最新完整结论
 
-R123–134证明、证书、实际提交和issue85评论逐一在归档/索引；R129–134实际提交依次fb675b9fe9f8888eb4a48a50422d91699618fb8f、6bb049a3023ae3a70a1171f8816ccddfc53e6684、5a65d4d600ecbd8536f1b6ed9a000a8307e0f89e、dfe4282a082bbc8ae7f635e87d55fb0f125c79d8、e6ea43c9389a425dc8fc3463600327ff7a72f432、04fe17bf62b10599a3df87524e01428d27fadc84。131–134评论为7533891333/7533973698/7534154593/7534183147。
-
-R129原两Robert极点严格分离、固定代数关系的二次系数非零；真实共同理想有unit矩形角，但单place区间unit不界全部行估值。R130真norm3/11换色与完整反Lang多项式保全部2挠。R131把原四标与完整反格放进同一固定E1′的X坐标，支撑及quartic重数准确，但原色权不同。R132真Dickson核和Weil半迹统一两套滤波，整Paley逆无研究p分母；切片联合满Fq×和支持下界仍不排原指定点积相消。
-
-R133同一Igusa参数把原代数换元变成真实加法卷积，二阶Mellin最高Mahler指数3(p−1)；Cartier分解保全部219主块、137互补jets及double项。真实有限稳定子排除表证137逐一分离41472个219极点，两函数生成整个偶商域；仍须保整个低块及相消。
-
-R134原色h=k在i和全部E1[2]下保持，真实两次二同源即倍点。完整规范96根B*=−35/97乘固定G在K±全部±点对的乘积，K±位于两真Lang群，只有K+的T0为短轨。另一号群及全常数不能删除。
+R123–134的完整证明、脚本、实际提交及issue85评论均在归档和索引。129付原Robert极点分离、固定代数关系与真实理想；130–132把完整原四色/反Lang值放在共同坐标并付全部滤波谱，指定权和仍可相消。133付原Igusa加法卷积、全部Cartier补项及两个函数生成全偶商域。134把完整B的规范96根降至两真Lang子集K±，唯一短轨−35/97与全部原色保留。
 
 R135（14ff735de780373343816fa9b2569e588c484140，issue85评论7534813958）：固定V=u²投影保两条完整unit Mellin级数；四低阶测试只用n<p，真射线上两行有不同倒数折叠。经固定整归一的两实际原生行满足log gcd(B137(m),B219(n))=o(max(m,n))，故对角累计o(M²)。证明使用全部有限处的频率unit、分离CM除域、独一最大复频率及Grieve–Wang。它尚未控制非对角换元、r≥1逆差分层的高阶子式或p依赖完整权和。
 
@@ -30,13 +24,15 @@ R135（14ff735de780373343816fa9b2569e588c484140，issue85评论7534813958）：�
 
 第138（9dc097fc91dfc183fca8b18a721e935e1ab244f1，issue85评论7535038535）：原完整unit Mellin无条件T²使M₂恰由真实(p−1)阶矩除δ²读取；固定[1+i]商上原两行的全部系数精确为原旧标w(P)^(4j+1)有号和。以同一固定椭圆积分Z的截断log/log²给完整M₂模p读数，双usual无限再付log³及模p⁴；反号旧ray上Fermat商只在整个轨道相消后除p。剩两个完整指定迹的水平非零，非首系数或无权M0。
 
+第139：在125/127同一真Frobenius包上以−i图的六标完整unit证书，使固定H对两原图的全除子配对只读原W*、jW*，值L^−16，全部闭纤及tame符号逐项消去。同一H的L₂范数与系数共轭的全rational Lang积读C^−N，仅剩一个明确even线性比；其有理/反Lang两额外点的leading值、负号和倍点常数皆付。两种moving cycle的比较及原B非零仍缺。
+
 ## 正在继续的准确接口
 
 原E219、Φ=−π、P=(−144,1980)、Q=(507,10296)、D=iP，div fq=(q−1)D_Q−2bD_iQ，Cq=fq(P)/fq(−P)。R107–108完整式(jB/12)²=γp^mark·jC²，generic πmodp≠±1，γ的估值读通常完整Sha长度（允许∞）。须在无穷不同研究p供给原γ非零。R109已付完整阶的充分计数：≫X/log^(3/2)X个原q≤X满足ord B>log^6X即可；尚未供给。
 
 R128同一弦c(Q,D)给A+=h(−D)、h(D)h(−D)=363^N、(A+A−/K*)^N=1；仅p∤N可消N指数。R134的真点集坐标须保全部有色余积。有限参考Kummer角及删项积可由其余项补偿，不能当完整B非零。
 
-两原Mellin无条件T²，双通常无限迫T⁴。R135的真低块折叠与原生gcd现接向完整二阶测试；未把无权M0或首native jet当M2。1d6e R1已给同一九块贪心子式的native非零阶J=O(L)及复上界；9c7e R1已给全有限分母和单共振层分子扣除；f8 R1又给真实移位分母压缩，直接沿用。剩同一子式的净全局预算；阶乘、固定坏素、ordinary/inert和实际study位均须同账。R135逐行gcd不能直接传到高Smith因子或非对角行变换；即使n≈p的一行有固定次p整除，其O(log p)亦与o(n)上界相容，尚需在同一对象凝聚足够多处/深度。[来源与适用范围](notes/source-sync51-and-the-native-determinant-budget-20261208.md)。
+两原Mellin无条件T²，双通常无限迫T⁴；第一目标只需在无穷不同p至少一个完整M₂在Qp非零，允许任意有限p估值，模p单位是更强入口。R135的真低块折叠与原生gcd现接向完整二阶测试；未把无权M0或首native jet当M2。1d6e R1已给同一九块贪心子式的native非零阶J=O(L)及复上界；9c7e R1已给全有限分母和单共振层分子扣除；f8 R1又给真实移位分母压缩，直接沿用。剩同一子式的净全局预算；阶乘、固定坏素、ordinary/inert和实际study位均须同账。R135逐行gcd不能直接传到高Smith因子或非对角行变换；即使n≈p的一行有固定次p整除，其O(log p)亦与o(n)上界相容，尚需在同一对象凝聚足够多处/深度。[来源与适用范围](notes/source-sync51-and-the-native-determinant-budget-20261208.md)。
 
 ## 同步与规则
 
@@ -54,7 +50,7 @@ native最近23:37:06仍不可用；恢复即重建两库partial checkout并优�
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。23:09全题前缀仍九issue；23:45:31 issue84复读仍204条，无新评论。root全文重读1d6e/9c7e原证明并接用f8；f8确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: a566fc07e386608e9b68ed6ab4bf9ef299bb61c4
-- api_fallback_checked_utc: 2026-12-08 23:58:15 UTC
+- api_fallback_checked_commit: 5a072656489dfc90572da606f00a8986ef226a28
+- api_fallback_checked_utc: 2026-12-09 00:02:25 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
