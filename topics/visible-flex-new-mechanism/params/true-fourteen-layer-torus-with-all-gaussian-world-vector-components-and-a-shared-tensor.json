@@ -1,0 +1,25 @@
+{
+  "physical_parent": 48274102493,
+  "physical_artifact": 16270466412,
+  "certified_endpoint": 48277098467,
+  "endpoint_sha": "4b8652b8b4d99e162566b42940dc3dcaccb09c65cb1afaec1f6c406399498b3d",
+  "grid": [
+    11,
+    8
+  ],
+  "gaussian_width": 0.86,
+  "physical_time_knots": 17,
+  "finite_difference_scale": 0.00002,
+  "metric_anchor_grid": [
+    6,
+    4
+  ],
+  "coupled_system": [
+    "three ambient vector components",
+    "varying common SPD",
+    "curvature at changed upper diameter",
+    "ordinary and opposite normals",
+    "true material-motion constraints"
+  ],
+  "passed_only_after_full_nonlinear_repricing": true
+}

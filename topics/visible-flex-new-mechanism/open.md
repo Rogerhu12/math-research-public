@@ -19,7 +19,7 @@
 
 ## C exact jet extension
 
-[真实环面十二物理层及严格标位回放](results/R940-both-monotone-inverse-shears-transfer-complete-directed-physical-torus-jets-through-all-later-world-layers.md)：9.46901725<D0<9.53653459，δmat>2.91711250、超过.3D0至少.05615212，δE>1.15284042。48274574302中时123点焦均严过，普通/异号还余455/562未决。独立303时×3108材仍有工作焦1.00077322、log峰.14431077（48267197065）；材料2060原表相对误差>.12950。下一非均匀时间物理/共张量48274102493沿这些真越界点续算。全时真管与1ppm未成。
+[真实14层环面与两个全域积分](results/R940-total-mean-curvature-bounds-the-common-metric-error-through-the-registered-newton-tensor-and-an-ambient-world-test-corrects-both-global-integrals.md)。有向回放两标：D0<9.53870442、δmat>2.92001606、超过.3D0至少.05840474，δE>1.15352769。真实303时×3108材焦.99951224、普通/异号.99676051/.99677814，log峰.14670113；材914固定首末表要求任共H相对误>.12969476。单法向幅度归正面积和总平均曲率，8混合全拒（48277098467）。后继在真实17时节放开每个世界节点三分量和光滑共张量，重价全部球/谱。全时管与1ppm未成。
 
 ## D cap　Bour 闭环的全局共同度量
 
