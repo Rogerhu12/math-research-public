@@ -1,0 +1,12 @@
+{
+  "parent": 48222779415,
+  "additional_24_times_and_endpoints": 48224347181,
+  "directed_initial_diameters": 48225271587,
+  "physical_phases": 121,
+  "materials": 1612,
+  "integral_materials": 1519,
+  "weight": 0.75,
+  "working_radius": 0.955,
+  "endpoints": "relative to the third actually accepted field",
+  "maximum_new_steps": 3
+}
