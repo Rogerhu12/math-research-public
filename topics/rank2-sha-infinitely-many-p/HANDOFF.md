@@ -29,3 +29,9 @@
 实际 meromorphic division trace 将 d^{b+1}J_d(P) 写成有限次多项式，整数有限差分回到原J且原residue仍为1；U(0)=0可再降一阶。完整completed Fay恒等保留两个不同CM尺度，六单位投影准确给两列；原DG模式及全部残余simple-pole行都明确，未用逆Vandermonde或换掉原首槽。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
 
 实际同步：2026-12-09 16:48:11 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1e384c3aa225888702e46a672977b4bef4bc536**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1548补证：整 norm 的 inflated 障碍与下半线性塔
+
+真实 R_(2n) 给 Bockstein 的整 cocycle 公式，corestriction 把全部 inflated 阻碍压到p^{n-1}的一位；对来自第k层的实际decomposable mixed项给p^{min(n,2(n-k))}整除，下半塔全消。未把一般 Hochschild–Serre mixed 项当成这些乘积。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
+实际同步：2026-12-09 16:48:14 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **adec6b3dce36caea6eb1a200554333e79cabb958**；相对前次已读提交，根 README 与本课题 README diff 均为空。

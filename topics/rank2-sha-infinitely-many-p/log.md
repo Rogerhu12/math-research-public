@@ -127,3 +127,5 @@
 2026-12-09 16:48:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1547补证：四个保原极的真代数参考与未平均非零复极限。完整旧 Fourier 反演给固定域 rational references，原点 residue 准确为1/d，故每个有限参考保持原第四极条件。真实未平均表在辅助 d≫N^3 时有非零复极限；固定旧代数测试进一步使整份读数落在固定域，极限为非零代数数乘π实常数的负二次幂。实际辅助分母按三残数与CRT逐项付清，尚不能推出研究素数单位。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:48:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1547补证：原参考的整有限差分与同一表的两个准确 Fay 模式。实际 meromorphic division trace 将 d^{b+1}J_d(P) 写成有限次多项式，整数有限差分回到原J且原residue仍为1；U(0)=0可再降一阶。完整completed Fay恒等保留两个不同CM尺度，六单位投影准确给两列；原DG模式及全部残余simple-pole行都明确，未用逆Vandermonde或换掉原首槽。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:48:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1548补证：整 norm 的 inflated 障碍与下半线性塔。真实 R_(2n) 给 Bockstein 的整 cocycle 公式，corestriction 把全部 inflated 阻碍压到p^{n-1}的一位；对来自第k层的实际decomposable mixed项给p^{min(n,2(n-k))}整除，下半塔全消。未把一般 Hochschild–Serre mixed 项当成这些乘积。完整源稿已逐字收录正式证明。
