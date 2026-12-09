@@ -1,4 +1,4 @@
-name: Match independent equal-speed physical meridians between hard caps
+name: Search ordinary outward cuffs with shallow convex asymmetric stationary receivers
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,25 +48,19 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","dde6d8bf442cd85e010c94344715328719422a3e","e3503b7cd2ef0e4f9fc436aa18fd9693661d66ac","8ebb74a546e597e7e014fbe2e398eaf94435dbb4"]:
+          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","74e5a01fd0dde93f5f042699385f68d4f32c21cc"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
               assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
-              if oid=='e3503b7cd2ef0e4f9fc436aa18fd9693661d66ac':
-                  pathlib.Path('rawframe.json').write_bytes(b)
-                  continue
-              if oid=='8ebb74a546e597e7e014fbe2e398eaf94435dbb4':
-                  pathlib.Path('rawconvex.json').write_bytes(b)
-                  continue
               for name,text in json.loads(b)['files'].items():
                   if name.endswith(('.py','.js')):
                       assert pathlib.Path(name).name==name
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile equal_speed_physical_meridians.py
-      - name: Fit true equal-speed meridians with full endpoint moments and actual local Gram rows
+          python -m py_compile ordinary_cuff_shallow_receiver.py
+      - name: Search new ordinary outward circular ports with a convex shallow asymmetric receiver
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -75,13 +69,13 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python equal_speed_physical_meridians.py
+          python ordinary_cuff_shallow_receiver.py
 
 
-      - name: Preserve actual fitted frame and metric words
+      - name: Preserve actual admitted hard placements
         uses: actions/upload-artifact@v4
         with:
-          name: sp-equal-speed-physical-meridians
+          name: sp-shallow-asymmetric-hard-parts
           path: |
-            ${{ runner.temp }}/sp-snapshot/equal_speed_*.npy
+            ${{ runner.temp }}/sp-snapshot/shallow_hard.json
           if-no-files-found: error
