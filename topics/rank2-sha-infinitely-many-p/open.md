@@ -4,6 +4,22 @@
 
 [本页在R1484前的完整归档](notes/2026-12-09-open-before-R1484-93f20194e93e.md)保留全部此前公式、未决入口及更早归档，只有相对链接基准作了调整。以下把当前最直接的任务放在前面；归档中的未决命题仍可继续使用。
 
+## 当前前沿：R1488–R1492已付清的投影与仍需的非零
+
+**第二虚二次CM分支已经实际检验。** R1488选出了原旧表中具有两个虚二次CM结构的真实非零傅里叶行，物理第二槽的膨胀是 $6$。第二CM场的角导数乘积，其第 $103$ 个系数非零。R1490保留旧 $2,3,5$ 的真实局部向量，证明两条第二CM场普通分支的整条线性Petersson族相同，因而这个差的原普通投影恰为零。不能把该系数非零或四条分支的存在用作原 $J_{w,p}$ 非零。[R1488](results/R1488-a-visible-doubly-cm-factor-and-its-four-ordinary-branches.md)、[R1490](results/R1490-the-two-second-cm-field-branches-have-the-same-ordinary-projection.md)
+
+**高度提供了更强的指定比较对象。** R1489证明每个良好分裂研究素数的指定混合高度 $b_{\mathfrak p}([\delta]P,Q)$ 不属于任何有限的 $\overline{\mathbf Q}+\sum_i\overline{\mathbf Q}\log_p u_i$，$u_i\in\overline{\mathbf Q}^{\times}$。这是有限线性张成空间的结论，不涉及对数乘积或商。若能从原投影消失导出这个高度属于该空间，就会得到矛盾；目前尚未构造这样的实际关系。[R1489](results/R1489-the-mixed-cm-height-outside-all-finite-algebraic-logarithm-spans.md)
+
+**辅助轴滤子与完整旧格已能整控制。** R1491在原 $\pi_{1296}$ 的普通表上构造真实有限有理轴算子，保持原质量和首导，杀掉指定有限双向矩。若 $u=\lfloor(H-1)/(p-1)\rfloor$，精确最优分母代价是 $e_H=2(u+v_p(u!))$；$H=p-1$ 时无分母。双根滤子保持原两变量条件零。辅助素数可同时使所有Artinian提升不新分歧、整个树球旧格自对偶且球投影系数为单位。仍须证明真实非对角研究旋转后的原首导受控；只对原向量或对角平移的条件恒等式不够。[R1491](results/R1491-finite-axis-filters-and-the-integral-auxiliary-oldspace.md)
+
+**惯素数的超收敛和完整投影缺口已经补上。** 对惯于 $K$ 且分裂实际有限组实二次自扭场的研究素数，集合密度至少 $1/16$，R1492把完整原Hamilton角导数级数 $\mathscr D$ 构造成真正权二超收敛尖点形式，并证明
+$
+\mathcal P_{<1}\mathscr D=-24A_p f_{300}^{(30)}/\delta.
+$
+两个signed根、全部prime-to-$p$ contents、旧三处Euler因子和原未细分球向量均保留。其微分无超奇异环带留数；在proper modular cohomology的完整原 $f_{300}$ 旧分量中，右边就是整个类，不留额外unit-root方向。每个Fourier系数还等于原 $E_{225}[p]$ 固定端点上的实际除点范数相对积分之和。单个绝对 $d\log$ 在穿孔椭圆曲线上只有Tate斜率一，不能丢掉端点后替代这个比较。[R1492](results/R1492-the-supersingular-hamilton-derivative-as-the-complete-small-slope-projection.md)
+
+现在惯性路线要付的是这一**原分量**对无穷多个研究素数非零，或把它与已知非零混合高度的真实标记扩张连接。超收敛源本身非零、相对路径的存在、适用素数正密度均不单独完成任务。普通路线同时继续检查原测度在实际Igusa塔及有限CM分支投影下的条件零是否保持；任何尚未付清的真作用或共同相位都不得作为已证输入。
+
 ## 一、普通原导数已成为精确的通常有限性判据
 
 对所有适用的充分大良好分裂研究素数 $p$，原 $\pi_{300}$ 完整旧标记给出的 $J_{w,p}$ 满足
