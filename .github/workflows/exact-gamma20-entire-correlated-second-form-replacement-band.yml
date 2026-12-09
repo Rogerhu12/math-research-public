@@ -1,0 +1,62 @@
+name: Transfer the full correlated second form to the executed corrected circle and its actual open analytic continuation
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/propagate_the_true_principal_curvatures_of_the_realized_gamma20_open_seam_by_the_correlated_second_form.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  step:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 145
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_transfer_the_correlated_second_form_to_the_executed_gamma20_seam_and_propagate_its_true_principal_curvatures.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_curvature_of_the_true_two_sided_analytic_replacement_band_from_its_correlated_frenet_invariants.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_frozen_gamma20_boundary_jet_by_exact_arclength_and_gauss_codazzi_compatible_circle_data.py
+            /topics/visible-flex-new-mechanism/params/propagate_the_true_principal_curvatures_of_the_realized_gamma20_open_seam_by_the_correlated_second_form.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48304160070'
+          name: exact-boundary-biquintic-cap-and-directed-soft-focal-matrices
+          path: topics/visible-flex-new-mechanism/canonical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48365132421'
+          name: corrected-gamma20-circle-noncharacteristic-data
+          path: topics/visible-flex-new-mechanism/directed-circle
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48365550219'
+          name: genuine-two-sided-corrected-periodic-gc-width
+          path: topics/visible-flex-new-mechanism/true-width
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48367203778'
+          name: actual-seventy-fifth-complete-positive-cap-with-corrected-circle-and-negative-shoulder
+          path: topics/visible-flex-new-mechanism/actual-corrected-world
+      - run: python scripts/r940_transfer_the_correlated_second_form_to_the_executed_gamma20_seam_and_propagate_its_true_principal_curvatures.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-focal-radius-from-the-complete-actual-correlated-second-form
+          path: topics/visible-flex-new-mechanism/actual-focal-curvature-and-positive-width-of-the-analytic-corrected-gamma20-circle.json
