@@ -104,7 +104,7 @@ def moments(u,weight,total):
     return terms, area_load, u_load
 
 
-def functional(mesh,N,m,inner,F,need_gradient):
+def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.):
     r,t,w,vid,B,DB = mesh
     fk,C,ui0,wi = inner
     face = F @ F.transpose(0,2,1)
@@ -139,15 +139,16 @@ def functional(mesh,N,m,inner,F,need_gradient):
     aw = np.r_[w*area,wi]
     Z,da,du=moments(all_u,aw,aw.sum())
     mom = sum(abs(a)**2 for a in Z.values())
-    value = E/np.pi-1 + mom
+    pole_value = v[:m].mean()
+    value = E/np.pi-1 + mom + pole_weight*abs(pole_value)**2
     jac = (grad[:,0].conjugate()*grad[:,1]).imag / area
     report = dict(upper=float(E/np.pi-1),dual=float(lower/np.pi-1),moments=float(mom),
                   merit=float(value),max_moment=float(max(abs(a) for a in Z.values())),
                   worst_moment=max(Z,key=lambda k:abs(Z[k])),signed_jac_min=float(jac.min()),
-                  area=float(aw.sum()))
+                  area=float(aw.sum()),pole_offset=float(abs(pole_value)))
     if not need_gradient:return report
     src = scatter(vid,du[:len(r),None]*B,N)
-    src[:m] += C.T@du[len(r):]
+    src[:m] += C.T@du[len(r):] + (2*pole_weight/m)*pole_value
     adj = np.r_[solve_complex(factor,src[:-m]),np.zeros(m)]
     pgrad = np.einsum('nka,nk->na',DB,adj[vid])
     prod = grad[:,:,None]*grad[:,None,:].conj()/(2*np.pi)
