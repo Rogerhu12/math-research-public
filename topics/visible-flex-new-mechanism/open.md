@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-大幅变腰支有整管/双宏，余两共g环。[三转号真厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)的独立两作用、f′/U₂′/I₃同一有向根已证，D<6.785378、管≥.73，全偶n≥4无共振（尾n≥140，余68模全过），已有固定g四阶路。另一同经线八模/七阶数值联根，细网m7=−.002474，尚待极盘全g及同相全幅宏。 [单相整圈接帽](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)可直接借R300真座装片，免裸族逐阶全时闭合；全新物仍须连续管及同相双宏。48234780033两缩放帽各12步，64角末圈k差>.72，普通.9接缝Gram>7，128角未成；改短帽及双边配点。
+大幅变腰的同管/双宏仍余两共g环；[三转号厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)有固定g四阶路/全偶非2模有向门，有限七阶与真实大幅不等价。[单相整帽接真实面片座](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)只需一相闭合全圈两迹，改帽仍须新整管/双宏。[整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。该格漏原百万足的焦1.002406，整管仍欠。
 
 ## C exact jet extension
 

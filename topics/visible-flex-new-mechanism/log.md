@@ -415,3 +415,7 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 - 2026-12-09 06:05 UTC. Actual runs `48238075020`, `48239701513`, `48239261905` and `48240274716` give the nine-step registered state, intrinsic disk obstruction, four true ambient updates, and rigorous endpoint motion on that updated world. [Complete physical receipt](results/R940-four-world-and-comparison-tensor-steps-on-the-registered-torus-preserve-both-material-signs-and-improve-the-independent-metric-and-character.md).
 
 - 2026-12-09 06:04 UTC. Physical torus 48234142864 on 241 true phases and 2125 materials. Independent material 1829 has sampled focal ratio 1.003710 at 1/6; material 1724 forces finite-table epsilon above 0.14184412269. Run 48236667424, artifact 16254621806. [Full audit](results/R940-a-second-spatial-lattice-finds-a-new-focal-violation-and-a-larger-common-metric-floor-on-the-actual-241-phase-torus.md).
+
+### 2026-12-09 06:06 UTC　同一实际51物/84层上的全域物理四生成器
+
+[整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。该格漏原百万足的焦1.002406，整管仍欠。 原恢复48240224176，新物48240881871。

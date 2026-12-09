@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。该格漏原百万足的焦1.002406，整管仍欠。
+
 [单相整圈接帽](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)可直接借R300真座装片，免裸族逐阶全时闭合；全新物仍须连续管及同相双宏。48234780033两缩放帽各12步，64角末圈k差>.72，普通.9接缝Gram>7，128角未成；改短帽后真实中心径有限量8.989，双边配点的独立Codazzi仍19.15/8.21、实际闭缝Gram4.57；双向实物160步后512角实际Gram3.197/焦8.173、中心径8.975，能量下降未闭整环。
 
 大幅变腰支有整管/双宏，余两共g环。[三转号真厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)的独立两作用、f′/U₂′/I₃同一有向根已证，D<6.785378、管≥.73，全偶n≥4无共振（尾n≥140，余68模全过），已有固定g四阶路。若此两镜母在每个小相位都有统一宽真圆边弧，所有非轴时阶必零；这不排最终才保硬座的单相构造。另一同经线八模/七阶数值联根，细网m7=−.002474，尚待极盘全g及同相全幅宏。
