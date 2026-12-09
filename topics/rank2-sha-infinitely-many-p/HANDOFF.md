@@ -17,3 +17,9 @@
 实际同步：2026-12-09 16:47:55 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **569df6689dd4b55d92ce8bfe3ac94829fe255119**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 16:48:00 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d94722b02c7f41f15c36f4595c84de45c002d89c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1547补证：四个保原极的真代数参考与未平均非零复极限
+
+完整旧 Fourier 反演给固定域 rational references，原点 residue 准确为1/d，故每个有限参考保持原第四极条件。真实未平均表在辅助 d≫N^3 时有非零复极限；固定旧代数测试进一步使整份读数落在固定域，极限为非零代数数乘π实常数的负二次幂。实际辅助分母按三残数与CRT逐项付清，尚不能推出研究素数单位。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
+
+实际同步：2026-12-09 16:48:08 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3a2c738849670bb7e0c05f60b15ad2c913bbc60b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
