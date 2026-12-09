@@ -1,0 +1,50 @@
+name: Larger actual geodesic field input 15
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-actual-geodesic-field.yml]
+permissions:
+  contents: read
+concurrency:
+  group: larger-6b811939-actual-geodesic-field
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_PURE_BLOB: 4fdb66197cf389303094ccb6c037d7d066e3c87f
+    steps:
+      - name: Run the original complete 85-variable 24-step physical budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_GEODESIC_WORK="$RUNNER_TEMP/larger-geodesic-15"
+          mkdir -p "$LARGER_GEODESIC_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PURE_BLOB" > "$LARGER_GEODESIC_WORK/pure.json"
+          python3 - <<'PY'
+          import base64,json,os,pathlib
+          root=pathlib.Path(os.environ["LARGER_GEODESIC_WORK"])
+          raw=(root/"pure.json").read_bytes()
+          p=json.loads(raw)
+          if p.get("encoding")=="base64":raw=base64.b64decode(p["content"]);p=json.loads(raw)
+          assert len(raw)<100000
+          for name,content in p["files"].items():
+              assert "/" not in name and name.endswith(".js") and len(content.encode())<100000
+              (root/name).write_text(content)
+          print("PURE_SOURCE",os.environ["LARGER_PURE_BLOB"],"bytes",len(raw))
+          print("ORIGINAL_BUDGET",json.dumps(p["originalBudgets"]["optimizer"]))
+          PY
+          cd "$LARGER_GEODESIC_WORK"
+          node runner.js > stdout.txt 2>&1
+          cat stdout.txt
+      - name: Preserve the runtime result and exact continuation word
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: larger-geodesic-15-complete-runtime
+          path: ${{ runner.temp }}/larger-geodesic-15/*.json
+          if-no-files-found: error
+          retention-days: 30
