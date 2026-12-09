@@ -1,0 +1,8 @@
+{
+  "source_commit": "6f9cee5b38fa712f678ab761a89dde71542fadc6",
+  "retained_current_manifest": "results/runs/48223076918/extension-1-read-H080-fixed-free50-after-the-510-recent-total-gradient-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 55845,
+  "tracked_directory_before_bytes": 199795017,
+  "registry_sha256": "fb9fc6c3298fa089857e593a3a897a851b2d96204aa86ba3850e6b79e92a7c24"
+}
