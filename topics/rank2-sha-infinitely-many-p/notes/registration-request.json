@@ -1,48 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "43a75d788b4638e770b096f6bfd182583d8a167d",
+  "reviewed_commit": "8b354509392181316807493567c8bfb68a94e296",
   "supplements": [
     {
-      "number": 1555,
-      "source": "notes/2026-12-09-the-complete-trace-at-the-first-wild-period-zeros-reads-the-physical-inert-coefficient.md",
-      "source_blob": "1ff9ce45fd88b90a29051b6cf368967d9d1ca04a",
-      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "The complete wild trace reads the original inert coefficient",
-      "summary": "所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。"
-    },
-    {
-      "number": 1555,
-      "source": "notes/2026-12-09-a-full-rational-column-beyond-the-first-nonzero-exterior-trace-and-its-first-return-to-a-native-heat-index.md",
-      "source_blob": "b62ae65907f9519e2d70221468f2c14a369f8cf3",
-      "result": "results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md",
-      "title": "The full rational column beyond the first exterior return",
-      "summary": "完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。"
+      "number": 1556,
+      "source": "notes/2026-12-09-the-integral-modular-symbol-measure-and-two-hessian-entries-on-the-original-ordinary-row.md",
+      "source_blob": "c3e2223c3a46d1f1f6feb858daab8edd9f5d8bc4",
+      "result": "results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md",
+      "title": "The integral modular-symbol measure and the two original Hessian entries",
+      "summary": "全部有限character及两Euler使CM归一MTT轴严格等同一双Katz测度推送；整行mod p⁴精确化为W0 mod p⁴及W2 mod p²。固定weight2的p²-cusp二次Fermat和读cyclotomic，W0/p²−(d/2)W2以同单位读原anti Hessian，未混同二者。"
     },
     {
       "number": 1554,
-      "source": "notes/2026-12-09-joint-prime-divisor-densities-for-the-three-fixed-points-in-the-heegner-orbit-formula.md",
-      "source_blob": "6bd4d9789a66d8bd2f1ce169156318daad2b6f34",
+      "source": "notes/2026-12-09-ternary-theta-series-for-the-first-heegner-derivative-as-the-imaginary-quadratic-field-varies.md",
+      "source_blob": "af1cc4317b997044126754f0e9fe24865c67aeef",
       "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "Joint auxiliary-prime densities for the three fixed points",
-      "summary": "真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。"
-    },
-    {
-      "number": 1554,
-      "source": "notes/2026-12-09-the-common-shafarevich-tate-factor-in-the-heegner-orbit-orders-of-the-conductor-389-curve.md",
-      "source_blob": "174d21be3c95e61cda334f83ebddda20a4278b7d",
-      "result": "results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md",
-      "title": "The common usual Sha factor for all ordinary study primes of 389a1",
-      "summary": "Zhang原定理覆盖研究p在辅助场任意分裂型；全部ordinary p除有限例外，所有固定BFH场的orbit阶偏移同为H_p=半个usual Sha阶或无穷。完整两sign积分结构与M∞=0付清，密度一适用范围未被当作密度一有限性。"
+      "title": "An integral ternary theta test with a varying imaginary quadratic field",
+      "summary": "原389模参数化在ss点的q-log权定义实际三元coset theta，全部定向、old trace、非optimal conductor升降和p^a Sturm窗均付清；任一系数非零迫通常有限，不需新twist秩一。局部Cartan权张满augmentation仍未证明全局theta非零。"
     }
   ],
-  "entries": [
-    {
-      "number": 1556,
-      "source": "notes/2026-12-09-a-modular-symbol-polynomial-for-all-the-norm-twists-on-one-ordinary-weight-row.md",
-      "source_blob": "18e5d45091ef121331e432f8e69d53423ad45230",
-      "result": "results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md",
-      "title": "The modular-symbol row and its native ordinary conditions",
-      "summary": "全部充分大ordinary p上的同一weight行以真正norm twists与原双Katz测度比较，Gauss、两endpoint Euler和scaled Fricke完整保留；坏usual Sha强迫W0∈p⁴、W2∈p²，深层至少p−2项二阶增长当且仅当有限侧。无穷p非零仍未完成。"
-    }
-  ]
+  "entries": []
 }
