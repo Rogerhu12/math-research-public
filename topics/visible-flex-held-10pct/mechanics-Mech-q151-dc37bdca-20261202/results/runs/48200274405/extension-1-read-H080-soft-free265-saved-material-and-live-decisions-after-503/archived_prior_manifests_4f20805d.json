@@ -1,0 +1,8 @@
+{
+  "source_commit": "2e25567fa07c11af2a6d276be8f88699939c7f2c",
+  "retained_current_manifest": "results/runs/48200274405/extension-1-read-H080-soft-free265-saved-material-and-live-decisions-after-503/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2246,
+  "tracked_directory_before_bytes": 198878975,
+  "registry_sha256": "2e0f4b47be08d0c15b3c060c760e2ae4a9b5d86b19d805b46362df0d4f3be805"
+}
