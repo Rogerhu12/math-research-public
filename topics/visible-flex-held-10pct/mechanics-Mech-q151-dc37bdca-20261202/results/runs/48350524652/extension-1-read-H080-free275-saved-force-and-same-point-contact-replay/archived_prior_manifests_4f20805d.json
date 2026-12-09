@@ -1,0 +1,8 @@
+{
+  "source_commit": "e9361fb26d39d37ade3c5540761a0d63c1466ae0",
+  "retained_current_manifest": "results/runs/48350524652/extension-1-read-H080-free275-saved-force-and-same-point-contact-replay/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3936,
+  "tracked_directory_before_bytes": 199232450,
+  "registry_sha256": "a7465d12ed188094c8220d8050993645216e87bc2f22b1f1f248623c8d18b485"
+}
