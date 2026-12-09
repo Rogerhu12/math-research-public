@@ -1,0 +1,52 @@
+name: Close both actual finite-phase cap traces with the complete annular physical field
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/solve-the-entire-waist-and-polar-boundaries-together-on-short-caps-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_positive_caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_whole_positive_darboux_disk_with_higher_boundary_modes_and_shoot_its_actual_material_reflection_trace.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_two_entire_boundary_traces_and_the_interior_codazzi_equations_on_a_short_physical_polar_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_one_actual_darboux_disk_at_finite_amplitude_to_the_entire_preserved_circular_seat_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_a_complete_polar_to_polar_position_on_the_seventh_order_reflection_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_finite_phases_and_the_seventh_reflection_load_on_the_fifth_order_closed_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_shoot_the_complete_fifth_order_positive_disk_and_mixed_annulus_on_the_certified_airy_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_actual_complete_superhemispherical_isometric_disks_outward_to_a_free_reflection_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_focus_the_actual_second_angular_mode_of_isometric_positive_disks_and_develop_their_full_nonlinear_rims.py
+            /topics/visible-flex-new-mechanism/computations/certify-the-whole-piecewise-airy-meridian-at-a-fixed-angular-action-20261209/request.json
+            /topics/visible-flex-new-mechanism/computations/solve-the-entire-waist-and-polar-boundaries-together-on-short-caps-20261209/request.json
+      - name: Restore once the two real concentrated shoulder traces
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/16213413331/zip > actual-shoulders.zip
+          echo '6d754b8bc81f98a353d1b74d5f7eac19cbf6d275cb97a83e09c078debafb3d83  actual-shoulders.zip' | sha256sum -c -
+          unzip -j actual-shoulders.zip '*area-law-65536.npz' '*area-law-131072.npz'
+          gh api repos/${{ github.repository }}/actions/artifacts/16251292987/zip > predecessor.zip
+          echo '80ba63b6c86b78c7c7fec7b48fccfab5999a7dedff5709d14af1c74b21ecf1c4  predecessor.zip' | sha256sum -c -
+          unzip -q predecessor.zip -d predecessor
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy numba
+          export OPENBLAS_NUM_THREADS=1
+          for sample in 0 1; do
+            python 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_two_entire_boundary_traces_and_the_interior_codazzi_equations_on_a_short_physical_polar_cap.py' 'topics/visible-flex-new-mechanism/computations/solve-the-entire-waist-and-polar-boundaries-together-on-short-caps-20261209/request.json' predecessor positive-cap-fields/case-$sample $sample
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-ended-Codazzi-and-actual-world-disks-on-the-complete-genuine-waist
+          path: positive-cap-fields/
