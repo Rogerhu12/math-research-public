@@ -354,3 +354,5 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 2026-12-09 Astra-larger-6b811939-20261207: all three two-sided static budgets and audits returned;Lie1.93458/1.88882/1.88863,failed. Same-process weighted originals active. Ret28 shares only verified whole-file identities;all other bytes unchanged and full57232B offline restoration required. README readc3db2bd0d80a0e8e8389db08df2d972e90c2e0f4.
 
 2026-12-09 Astra-larger-6b811939-20261207: weighted40/48 and both417/600-column full-XYZ originals completely returned,failed. Exact conditional parallel/scale two-integral correction and all6 direct physical audits retained;new Cartesian and whole-latitude originals active. README readc133538746bc933f61c3fca5a8afe7ef57184866.
+
+2026-12-09 Astra-larger-6b811939-20261207: both original Cartesian32/40 attempts and all98980-point audits returned;Lie1.158153/1.071724 fails,second denseCD9.970047 exceeds chosen9.97. Complete receiptc88ca5a66499bfff65495763f9166fecc6d1b5f6;09:07 V8 lost tails remain explicitly UNRETURNED. README readeb17758486f427aacd47ca4b799b9fed831d4b6e.

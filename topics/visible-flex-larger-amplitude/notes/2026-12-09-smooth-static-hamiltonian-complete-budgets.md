@@ -35,4 +35,17 @@ Native48262796897/job148160641291 returned ALL40/48 attempts,25/31 accepted,all9
 
 Its SAME-PROCESS finite body is8961577ad4c37d113456e9680b83f6ac8c83d280c5a44f5f5d30fdfd7cabcbc4,waista372f5d3936879b3f4c6edd4b579651957e0ae837eb238d082a441517c6676d4. The directed92-bit calculation on those exact waist coefficients gives material chord>.3282832769299941 and exact travelT in[1.07821726037347,1.08162768896951]. These are fixed-waist facts,not a new full metric or tube certificate. The full-body identity differs from earlier V8 reconstruction;no older identity is substituted.
 
-NEW Cartesian pure36755d215c9c7c178a2ec0047466c02bebcb4354 declares L15/32 attempts with108 actual position+45 potential controls,and L23/40 with234+91. These release independent XYZ directions while keeping the entire waist and hard patches. Triggera4a39bdef37b571ccb72730554d978cc859ace8c. Both remain pending until their original complete returns.
+NEW Cartesian pure36755d215c9c7c178a2ec0047466c02bebcb4354 declares L15/32 attempts with108 actual position+45 potential controls,and L23/40 with234+91. These release independent XYZ directions while keeping the entire waist and hard patches. Triggera4a39bdef37b571ccb72730554d978cc859ace8c. Their initial pending registration is resolved by the complete original returns below.
+
+## Independent Cartesian originals completed
+
+Native48265670827/job148170331077 returned BOTH original32/40 attempts and every scheduled98980-point feedback/final audit. The153/325 independent real controls contain108/234 actual XYZ modes and45/91 potential modes. Accepted24/28. Complete scalar receiptc88ca5a66499bfff65495763f9166fecc6d1b5f6 preserves every original setting,all phase-I contractions,terminal numbers and runtime word identities.
+
+| Degree | Dense Lie | Dense C | Dense2R | Dense C*2R | minimum relative area |
+|---|---:|---:|---:|---:|---:|
+|15|1.1581522651107088|6.127206227875645|1.6258070149289534|9.961654867196595|.46993958557828397|
+|23|1.0717230483148381|6.1386533079825405|1.6241422741546114|9.970046343873491|.5099566874248677|
+
+Both fail the metric task. The second also exceeds the chosen9.97 curvature-diameter gate at its independent samples,despite the last training value9.969993225519527. Both minimum sampled support ratios are.279777904721733. These actual Cartesian fields retain the entire waist and hard patches but change the rest of the physical input;no previous body tube is transferred.
+
+The SAME-PROCESS native body/waist identities and directed waist proof agree with the immediately preceding weighted reconstruction. Runtime words are5588B/SHA256b11648f8aafb54543f3ce0adece8296be5c999b5b3d59a29c3b58ed77b115eab and9746B/SHA256df02975ccb0a69dd76a1d15c93612b4c3458fadae5f84e1c9df6fe6f3d5d8f1b. Artifact16265672565 is20255B/SHA25680cd35c12382c4d6f9f54c70eb29ad9cfe47001e2d730ea68b9dedb2e780b6cf;the complete trace and actual coefficient words remain runtime artifacts,not Git data. The sampled centered derivative check.00012986898 remains distinct from the separate analytic-sphere1.61234e-10 test;neither is an interval derivative proof.
