@@ -23,7 +23,7 @@ def measure(side,model,base,extra,geometry,prior,library,out):
     if side!=actual:raise ValueError('different incident direction')
     pr=Primal(side,False,model,geometry,base,extra)
     if digest(extra)!=REMOTE[side][1]:raise ValueError('uncertified P2 witness')
-    old=json.loads((prior/(side+'.json')).read_text())
+    src,=prior.rglob(side+'.json');old=json.loads(src.read_text())
     if old['trialEndpoint']!=ENDPOINT[side]:raise ValueError('different opposite trace')
     lib=ctypes.CDLL(str(library.resolve()));x,w,_=quadrature();fft_cache={}
     center=[];cost=[];ar=[];absolute=[];steps=0;face=FACE[side]
@@ -68,7 +68,7 @@ def measure(side,model,base,extra,geometry,prior,library,out):
     zl,zh=(Fraction(tr['completeOppositeQuadratic'][s]) for s in ('lower','upper'))
     il=max(ol,ol-zl+Fraction(qlo));iu=min(oh,oh-zh+Fraction(qhi))
     if il>iu:raise ArithmeticError('different genuine signed diagonals')
-    result=dict(side=side,physicalTrials=steps,trialSHA=digest(extra),originalAction=digest(prior/(side+'.json')),
+    result=dict(side=side,physicalTrials=steps,trialSHA=digest(extra),originalAction=digest(src),
         positiveTrialCenter=mid,arithmetic=rnd,coefficients=geom,actualPolar=capfee,constantRootPad=pad,
         trialEnergyError=rnorm,capLower=qlo,capUpper=qhi,
         genuineGalerkinDiagonal=[math.nextafter(float(il),-math.inf),math.nextafter(float(iu),math.inf)])
