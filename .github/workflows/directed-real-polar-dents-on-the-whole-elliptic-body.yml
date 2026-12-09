@@ -1,0 +1,36 @@
+name: Certify two explicit polar dents and the quartic invariant of the elliptic body
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/certify-two-explicit-small-rational-dents-and-a-quarter-turn-of-the-elliptic-carrier-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_whole_elliptic_body_inertia_and_two_rational_round_polar_dents_by_directed_surface_integration.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48251012486
+          name: directed-full-elliptic-physical-sphere-envelope
+          path: original-physical-surface
+      - name: Integrate the true horizontal second-moment difference and verify the two explicit dents
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off 'topics/visible-flex-new-mechanism/scripts/r940_price_the_whole_elliptic_body_inertia_and_two_rational_round_polar_dents_by_directed_surface_integration.cpp' -o moment
+          set -o pipefail
+          ./moment original-physical-surface/field.txt | tee two-explicit-dents.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-quartic-invariant-for-two-explicit-polar-dents
+          path: two-explicit-dents.txt
