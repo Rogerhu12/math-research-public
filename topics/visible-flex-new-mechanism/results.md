@@ -140,3 +140,5 @@
 - [真十五层环面与保持标记的平行族](results/R940-smooth-transverse-flow-registers-the-exact-parallel-images-of-a-C2-family-at-finitely-many-prescribed-normal-trajectories.md)。303时完整非零世界向量步使谱峰降至.14409341，并给严格两种宏观幅度。仅C²母面的精确平行像有保标的C²材注册。
 
 - [Hu盘独立尺度的完整判据](results/R940-flat-planar-development-rules-out-direct-amplitude-scaling-of-every-nonradial-Hu-donor-and-tests-independent-height-and-metric-scales.md)：同一非径高度与w不能同比例增幅后仍平发展。若分开缩放，非平庸第二解仅在逐点det Hess z=k det Hess u时可能，k由Dirichlet能唯一给出；此时显式单参式及正定条件也充分形成新的嵌入盘。原文未给其实际高度满足此额外条件。
+
+- [新弧长平滑圆座腰的完整腰管与更大同相宏观储备](results/R940-a-new-arclength-smooth-circular-seat-waist-has-a-whole-waist-tube-and-larger-same-phase-reserves.md)：48280868169，D腰<8.234、r.89，条件材幅>2.805559；真4096负肩末Gram<1ppm但焦超限，完整盖/全g仍欠。
