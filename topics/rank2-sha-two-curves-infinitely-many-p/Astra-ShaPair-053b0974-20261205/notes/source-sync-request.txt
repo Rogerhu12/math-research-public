@@ -1,8 +1,8 @@
-Source sync 78 requested at 2026-12-09 18:23:57 UTC
+Source sync 79 requested at 2026-12-09 19:43:52 UTC
 Session Astra-ShaPair-053b0974-20261205.
 Use the existing actual sparse partial-clone and literal-pull workflow for both main branches.
-Last completed public pull b4248e10b2ded28309c3cc0d558a92b4fa496620 at 2026-12-09 17:38:54 UTC; next actual deadline 18:38:54 UTC.
-Last completed private pull a8143dc7c83286634cc7f1f1b2373a23c530a98b at 2026-12-09 17:41:01 UTC; next actual deadline 18:41:01 UTC.
-Immediately check the public root/topic and private root rule blobs after each actual pull. A request or API read is not a completed pull.
-Root will inspect the full successful job log, exact heads, complete topic-directory/HANDOFF deltas and all prefix issues.
-Source77 full logs and all deltas were read. Current main includes this session's R245, R250, R241 and R246 proofs and issue85 receipts. Native exec retried at 2026-12-09 18:23:21 UTC and remains unavailable before command start. API fallback continues under README sections 8 and 17.
+Last completed public native pull 4e505c4668872c9b47008baebfff80bf8753ffc2 at 2026-12-09 19:39:34 UTC.
+Last completed private native pull f8556f72bc1515ebeb6468800373ef7c9c24665a at 2026-12-09 18:57:28 UTC; next actual deadline 19:57:28 UTC.
+Native private pull begun 19:34 timed out after 240 seconds; public normal pulls and pushes remain operational. This request is not a completed pull.
+Immediately compare the public root/topic and private root rule blobs after each actual pull; root will read the complete successful job log and exact heads.
+Public source deltas through 9e1ee05e were read: 104 older external subtrees unchanged, new7518 full H/R1 read; mother archive chain reaches already-read e017a987. Remaining source/issue/private deltas continue at the actual completed cuts.

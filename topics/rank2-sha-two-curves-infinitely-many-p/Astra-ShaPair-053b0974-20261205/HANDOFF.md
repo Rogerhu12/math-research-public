@@ -26,11 +26,11 @@ K 轴 actual Z 中心非零 iff 原 Θ′ 非零；坏时在整个 Selmer 中为
 
 四阶模型 D12=D34=T、D14=D23=v²，λ=(κv,1,0,0)，给 Pfadjλ=(-T,κvT,v²,κv³)。即使 λ_B 在 strict MW 方向非零，竖首项仍纯 excess；这只是满足已列形式条件的模型，不是原曲线反例。原 infinite-p NV 或 independent whole-Selmer bound 继续缺，不能停在局部首 jet 非零上。root 全文与矩阵/局部三角/下降已核；issue85回执7563073914。R242 固定 1-motive 草稿未登记；第一层 equivariant GS 已完成下节R253；固定self-Poincaré严格塔稿待最终登记。
 
-## R57.253：两原 strict 特征与第一层非分歧 pro-p 塔
+## R57.253（9a40a051）：两原 strict 特征与第一层非分歧 pro-p 塔
 
 [完整证明](results/R57-two-hundred-fifty-third-supplement-two-strict-selmer-characters-and-a-first-division-field-tower.md)。对固定 A=E137×E219、F_p=Qi(A[p])，所有充分大 p（split/inert 同时），任一原 whole primary 无限都迫 F_p 上全不分歧、且 2,3,73,137,p 上方全裂的最大 pro-p 群 H_p 无限。真正 residual strict 下界 dχ+dχδ≥2+b+b′；relative H² 注入 compact H² 控制各角色 relation；finite group algebra 的带权累积 Hilbert 不等式自含证明，不丢非 strict filtration 项。
 
-split 的单位 Frob 模±1阶 m≥4：有理全2-torsion使实部奇，若m3则(a±1)²=3B²矛盾，故去掉全部密度例外。惯性用 Fp²、cyclo=χ^(p+1)，额外对偶不变项只在高权。Annals172 DD Th1.4 的全 p-parity 原文已核（并接R157先权），没有偷换ordinary配对。无限 p 的 H_p 有限仍无独立证明；类群有限不等于非交换塔有限。
+split 的单位 Frob 模±1阶 m≥4：有理全2-torsion使实部奇，若m3则(a±1)²=3B²矛盾，故去掉全部密度例外。惯性用 Fp²、cyclo=χ^(p+1)，额外对偶不变项只在高权。Annals172 DD Th1.4 的全 p-parity 原文已核（并接R157先权），没有偷换ordinary配对。数学提交9a40a0517dcb9406a478ef368a937070c3ca62f1，issue85/7563551554。无限 p 的 H_p 有限仍无独立证明；类群有限不等于非交换塔有限。
 
 ## Source78 实际同步与全部差异
 
@@ -61,3 +61,7 @@ Source78当时的下次pull截止19:37:02/19:40:06已由下节原生恢复pull�
 - api_fallback_checked_commit: 7213b478dc9fa55da478416e313c295d25fab4b9
 - api_fallback_checked_utc: 2026-12-09 18:48:21 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
+
+## Source79 请求中的新增状态
+
+private 原生 pull 于19:34发起，240秒超时（19:39回读）；不计成功pull。public正常pull/push仍成功。请求已有Actions79 actual同步，private须在19:57:28 UTC前续上；请求本身不计pull。完整Source78范围仍保留，Source79增量读至public9e1ee05e：104旧外会subtree不变，新7518 H/R1全文已读，母新H和两archive接已读e017a987；private/issue增量继续。
