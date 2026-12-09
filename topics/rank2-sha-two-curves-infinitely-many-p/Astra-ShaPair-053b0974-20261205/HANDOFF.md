@@ -36,6 +36,8 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 185：full U的similitude节和好split最大Satake根固定共同det角色；3处112点的1+90/21分解与line空间1/≤81严格分离A→d′1、B→d′3。真Brandt projector的左右核证明每个old s中心零；所有p的slot旋转在固定compact有限商，同时组件Fourier线性系统给同一代数lift。四Jacobi轴degree16同源与完整deck符号确保全部8个partial-M origin收缩精确为0。新lift给原N(z)字面相同，裸T换H的明确unit已付。反tame k=−1额外一位，v_barπ T≥−3−4/(p−1)，仅这一嵌入；未给原二阶非零。Li编号已按亲读ICM归位，Mínguez原Cor6.3亲核。
 
+186：在新增J_q(2+√3)=0的相容auxiliary ray上，一侧ideal角色Λ_ξ逐单位构造，第二真腿Λ_ξ^{-c}给τ_ξ∨。四态dyadic只依Nz,Nw，可作固定有限additive Fourier和。局部modular Weil trace逐rank算出三marked image tests，唯一hN_m/q误差由完整old73周期零积分消；含所有marked素数幂、narrow两类的全式Tr_S G=Θ73 F_Π，Petersson因子(q+1)74²。固定horizontal边界9984斜率的4177 contraction=96而移动norm-one补项未受同一Kummer控制。新q9829/p13真unitray上50,948,352项完整second8（双角6），独立9830原行J(B)=4相符；有限例不推inf p。继续两个不同辅助位的真mixed系数，未冒作derived-Hecke cup。
+
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须完整二阶系数Qp非零，允许正估值。九块Padé、native gcd、高Smith及L=J不合法等既有结论保留，不重做。
 
 ## 同步、规则与写入
@@ -52,6 +54,6 @@ source64 run48260415661/job148152579185真实partial clone/pull两库成功，ro
 
 native最近source64期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。08:28:11共享403期间保留草稿继续推导，08:34:23单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 4e5b924e0413f072988a8f3d2e4d63349a7d9289
-- api_fallback_checked_utc: 2026-12-09 08:41:24 UTC
+- api_fallback_checked_commit: 00751d09a58730e1dd19164f9c600c9dc5c9d337
+- api_fallback_checked_utc: 2026-12-09 08:46:48 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

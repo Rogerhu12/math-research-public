@@ -115,3 +115,8 @@ A fixed cuspidal base change over Q(sqrt3), with the explicitly determined four-
 ## After R57.185: the full-component zero centers are now fixed
 
 The determinant ambiguity on SU has been resolved on full U, and the compatible lift has every partial old center zero. Thus the former opposite-place d′^4 polynomial is identically zero; it is not an available nonvanishing input. Continue with the exact, oriented full three-slot reflection and the genuine positive-order original rows. The proof only identifies centers; a claimed identity of whole Schwartz vectors needs an equivariant section or an independent full-moment proof. The original first target is nonzero second coefficient over Qp at infinitely many study primes, allowing positive valuation. A first-layer algebraic triple being nonzero does not establish it. On the Hilbert route keep the full trace, including both old marks and every residual-rank branch; the fixed nonzero horizontal boundary is not the full period.
+
+
+## After R57.186: the entire trace is available
+
+Use Tr_S G=Theta73 F_Pi, including both73 marks, the fixed dyadic norm function, all prime-power coefficients, the second narrow component and the cancelled norm line. The one-sided ideal character requires J_q(2+sqrt(3))=0, compatible with the original auxiliary ray; q157 does not satisfy it, while q9829 does. The finite Kummer tensor from the two horizontal right kernels is nonzero but does not control the moving norm-one complement. Continue the exact two-auxiliary-place mixed response of this full trace, with its genuine norm-line corrections. A degree-zero tame deformation response is not automatically a nonzero primary derived-Hecke cup or an arithmetic regulator.
