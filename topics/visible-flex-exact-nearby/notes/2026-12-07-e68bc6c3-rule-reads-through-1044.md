@@ -228,3 +228,57 @@ two rule blobs before retrying with the exact SHA from the prior successful
 ledger tool receipt. At 23:45:31.198378Z the topic tree
 6c1640f24c9cd6ec4777fbe35506b31d7627dcbf measured 199906902 bytes / 18256
 files, with 93098 bytes remaining.
+
+## Complete-body result and the new consumers across 2026-12-09 UTC
+
+| Actual UTC | Complete HEAD | Run/job and reader |
+|---|---|---|
+|2026-12-08 23:46:19.103304471Z|5850e2677540739f13b40c63d7e0c0a1024253fe|48189829923/147914419721, root personally read, completed renormalized full body|
+|2026-12-08 23:49:19.915275839Z|04b1d5a844b8e7a6ddb634f003164a545b7eac5e|48190295890/147916037829, amp, seventeen neighbouring terminal pairs and true two-dimensional form|
+|2026-12-09 00:00:14.124763758Z|961d361588ad081a3936a11c7fc53d1621df2bc5|48191925756/147921734653, matching, southern original-P6 high-cut adjoints|
+|2026-12-09 00:00:24.558673802Z|dcbdff7c3f866672b9d711590ae1039218b4da1c|48191925756/147921734022, matching, northern original-P6 high-cut adjoints|
+|2026-12-09 00:01:16.481984Z|f85217a876f076280851da4fca284d775b079e13|47969585632/147922369121, root and global independently read, actual pull after contents CAS|
+|2026-12-09 00:03:39.547258Z|18ace3248c6e8326caa81f756674f9ce14e3f6fd|47969585632/147923652756, global, actual pull after the next contents CAS|
+
+Every listed job printed the same two read-rule blobs,
+b9484a599d60e395cafa7258690df32bca330fc2 and
+7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Each listed reader inspected
+that actual job's output; the matching and global entries identify those
+agents as readers and are not represented as additional root reads.
+
+At 23:46:20.423Z the complete topic tree
+7afcb611eb6146f7f6b1f4c5c4d512bcda790191 had 199906908 bytes / 18256 files.
+The successful body result was published immediately at
+9e13c1bfa9590639218ef82b616a3d305dcc009f. Four further byte-exact duplicate
+receipt projections released 95407 bytes; their full reverse data is in
+the separate archive index. At 00:01:19.103210Z the complete topic tree
+8a1d1f4bb9158e9dd1143a46b67e7196e66422b8 had 199914360 bytes / 18264 files,
+with 85640 bytes remaining. At 00:03:41Z tree
+8ce652a377102c299036d6445a6d45f3d057d96b had 199929340 bytes / 18265 files,
+with 70660 bytes remaining.
+
+During global's new signed optical source writes, external main advances
+caused contents CAS conflicts at 00:00:32 and 00:02:30 UTC. Each was
+followed immediately by a native pull attempt; native execution still
+reported no selected environment. The actual pure pulls at 00:01:16 and
+00:03:39 followed, with both rule blobs read before retrying. The source
+retry dd821d96df322dabbdd325f6d3432420fd0de0f3 and workflow retry
+ac6ca15e248b1050ed98b59aee2da6db74e04d2a then succeeded. The first workflow
+had no executable jobs because three unquoted YAML command lines ended
+in a colon; only those command scalars are being changed to block scalars.
+No scientific run had begun, and no completed producer was repeated.
+
+Global's YAML-only repair was pushed as
+98bb78c6db2020e4225f06e8872114f992db9523. Matching then committed the
+directed P6 primitive/Z consumer 33de8ea850f8fee0646e1c87fd45d46e86ed2d3b
+and its workflow b2c9f0f050eda3733f52983b1ce608a5cf759ec9.
+
+2026-12-09T00:04:53.913745241Z, the saved-midpoint consumer
+run48192663794/job147924230486 actually pulled
+353628aa0c60b2060bfd0311f6d7275548b3eaec. Root personally read both unchanged
+rule blobs and the successful old-artifact SHA256 check. This host has no
+rg; the file locator failed before the new directed gauge computation
+began. Workflow-only repair 15e910fc34d720199705376c425a1e4e1d8ef1b0 uses
+the available Python pathlib locator. The 5718-byte scientific source
+284319c5d69a90354171b0a5e3a64360b7ec974a is unchanged. This startup failure
+is preserved, and no midpoint producer was rerun.
