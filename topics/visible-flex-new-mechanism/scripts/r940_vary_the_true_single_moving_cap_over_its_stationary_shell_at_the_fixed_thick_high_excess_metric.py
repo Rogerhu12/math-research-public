@@ -286,8 +286,38 @@ def main():
         cache=cfg['completed_cached_gram_price']
         if abs(fixed.center-cache['whole_thick_reference_center_density'])>1e-7:raise ValueError('reference recovery')
         print('RESTORED_PREVIOUSLY_RETURNED_COMPLETE_GRAM',sha,cfg['cached_price_run'],flush=True)
+    survey=None;extra_feet=[];seen=set()
+    if cfg.get('focal_survey'):
+        from r940_resolve_every_radial_knot_and_the_true_angular_curvature_of_the_single_active_lid import FocalSurvey
+        survey=FocalSurvey(ref,cfg,base,*cfg['focal_survey'])
+        actual_parent_geometry=json.loads(str(raw['geometry']))
+        if 'focal_material' in actual_parent_geometry:
+            a,b,_=actual_parent_geometry['focal_material'];extra_feet.append((a,b))
+
+    def retain_feet(positions):
+        for r0,t0 in positions:
+            key=(round(float(r0),13),round(float(t0%(2*np.pi)),12))
+            if key not in seen:
+                seen.add(key);extra_feet.append((r0,t0))
+
+    def apply_survey(report,pp,cc,verify=False,scanner=None):
+        scanner=survey if scanner is None else scanner
+        if scanner is None:return None
+        check,contacts=scanner.inspect(pp,cc,verify)
+        peak=report['radius']*check['curvature']
+        if peak>report['focal']:
+            report['defect']+=max(0.,peak-cfg['safe_focal'])-max(0.,report['focal']-cfg['safe_focal'])
+            report['focal']=peak
+        if peak>report['cap_focal']:
+            report['cap_focal']=peak
+            rr,tt,_,kk=check['worst'];report['focal_material']=[rr,tt,kk]
+        report['radial_survey']=check
+        return contacts
+
     def geomgrid(specs):
         pts=[ref.bank(*spec) for spec in specs]
+        if extra_feet:
+            pts.append(tuple(np.asarray(extra_feet).T))
         r,t=(np.concatenate(x) for x in zip(*pts));return branch.state(ref,cfg,base,r,t)
     def shell(n):
         R,Y,S,SN=shell_model.shell(cfg['stationary_rounding'],n)
@@ -300,8 +330,12 @@ def main():
     def ratio(h,g):return min(h['true_signed_mark_witness'])/g['diameter']
     def value(h,g):
         return cfg['geometry_weight']*g['defect']+np.sqrt(h['merit'])+cfg['harmonic_macro_weight']*max(0.,cfg['harmonic_macro_target']-ratio(h,g))
+    if survey is not None:
+        seed,feet=survey.inspect(p,co,True);retain_feet(feet)
+        print('ACTUAL_KNOT_AND_ANGULAR_FOCAL_PARENT',sha,json.dumps(seed),flush=True)
     sh=shell(96);bank=geomgrid(cfg['geometry_banks']);hf=tensor(cfg['training_mesh'])
     j=bank.evaluate(p,co);met,g,chords,contacts=geometry(bank,j,cfg,sh)
+    apply_survey(g,p,co)
     keep=[set() for _ in range(4)];trust=cfg['physical_trust'];start=time.monotonic();history=[]
     def save(h,chosen,independent=False,capture=None):
         np.savez_compressed(out/'actual-single-moving-lid-at-the-fixed-thick-high-excess-metric.npz',
@@ -327,10 +361,14 @@ def main():
         dx,msg=propose(bank,j,p,co,met,g,chords,contacts,sh,cfg,keep,trust,h,grad,signed)
         if dx is None:print('SINGLE_LP_STATUS',msg,flush=True);break
         ok=False
+        discoveries=[]
         for it in range(13):
             a=.67**it;pp=p+a*dx[:5];cc=co+a*dx[5:]
             if min(pp[:2])<=.1:continue
             newj=bank.evaluate(pp,cc);mm,gg,ch,ct=geometry(bank,newj,cfg,sh)
+            if survey is not None:
+                newfeet=apply_survey(gg,pp,cc)
+                discoveries.extend(newfeet)
             vv=core.calc_values(mm,gg['radius'])
             for k in (2,3):keep[k].update(map(int,np.argpartition(vv[:,k],-35)[-35:]))
             if gg['rank']<.055 or gg['minimum_y']<=-.30 or cfg['geometry_weight']*gg['defect']>=current:continue
@@ -343,12 +381,22 @@ def main():
             history.append(dict(factor=a,box=trust,geometry=g,known_fixed_g=hh,marked_ratio=ratio(hh,gg)))
             save(hh,sel);print('NEW_SINGLE_LID_TRUE_PHYSICAL_STEP',len(history),json.dumps(history[-1]),flush=True)
             trust=min(cfg['physical_trust'],trust*(1.18 if a>.3 else .8));ok=True;break
+        if discoveries:
+            held=len(extra_feet);retain_feet(discoveries)
+            if len(extra_feet)>held:
+                # Base grids and old added addresses retain their indices.
+                del bank,j,met
+                bank=geomgrid(cfg['geometry_banks']);j=bank.evaluate(p,co)
+                met,g,chords,contacts=geometry(bank,j,cfg,sh);apply_survey(g,p,co)
         if not ok:
             trust*=.48
             if trust<.00012:break
     del hf,bank,j,met
     f=geomgrid(cfg['independent_banks']);sj=shell(160);_,g,_,_=geometry(f,f.evaluate(p,co),cfg,sj)
     del f
+    if survey is not None:
+        audit=FocalSurvey(ref,cfg,base,*cfg['independent_focal_survey'])
+        apply_survey(g,p,co,True,scanner=audit)
     capture={}
     h,choice,_=ev(tensor(cfg['independent_mesh']),p,co,capture=capture)
     print('INDEPENDENT_TRUTH_SINGLE_LID_FIXED_THICK_REFERENCE',len(history),json.dumps(g),json.dumps(h),ratio(h,g),flush=True)
