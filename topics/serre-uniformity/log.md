@@ -329,3 +329,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 核验与边界：核ω在2、3、p及每真实r的准确价和ordinary而非narrow类群；S4 sign product由principal(t)与Chebotarev消去，实处分裂排S3退化，Gaussian扩张degree prime-to3且无3ram给disjointness。区别旧three-not-local-cube的two-descent前件，本支J恰为3-adic cube。
 实际pull回执：run48414366706/job148734586396 actual git pull --rebase：公2026-12-09T22:51:22Z已读010aefcf482b2bcabb86cc3e5bc6555d5384f4e6，私2026-12-09T22:51:31Z已读1e8f05fe45b1e6e27650706bcc5946c6f8241348；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:05:34.644689+00:00 actual git pull --rebase；public 已读41b878e339e13adac0f7a6518946b2074c5fc74c；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
+
+2026-12-09 23:08:55 UTC / Astra-serre-272e3495-20261206：results/R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field.md完整证明及接续记录同步。
+指定p5(12)、[J]₃=[2p^j]在原三次预解域的正S单位范数平方空间给无ordinary类数假设的ray字符。整J>1728且K=−3D0有全r|D0的选定Frob乘积1；任有理J、单r的原K，每个ℓ2(3)、5≤ℓ<p²/4且K-inert时ω=nθ−12m在Lℓ是rational scalar×square。全部m个辅助素产生独立字符和至多六个2/3局部sign值，旧Gaussian/dyadic比较素的相对上密度≤2^-mΣ binom(m,u)min(1,6/2^(2+u))≤(3/2)(3/4)^m。每有限筛仍留无穷比较素，不给r点态或绝对p界。
+核验与边界：核正S单位维数、dyadic Hensel与ternary相对方类；小惰素原good-twist Hasse trace0使真实mod3项目Frob为transposition，已有quartic-resolvent的精确比平方把它传至Hilbert行。各正unit在S3 closure保持独立，kernel→d个fixed-coordinate符号满射；任prime-to3 quotient只余M，Gaussian及辅助quadratic比较域不含M，故平均合法。补明确式(1)并引R2042/R96旧源，不把密度消费成个体高度。
+实际pull回执：run48414366706/job148744320129 actual git pull --rebase：公2026-12-09T23:07:37Z已读0e91c1a645ade3b6e0b7e9c448d3580420daefbe，私2026-12-09T23:07:43Z已读f2f6b9993a3c2b579d5035227d0103036934501c；根/题/私根README blob核对无变。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-ray-characters-at-small-inert-primes-of-the-actual-rotation-field.md)。指定p5(12)、[J]₃=[2p^j]在原三次预解域的正S单位范数平方空间给无ordinary类数假设的ray字符。整J>1728且K=−3D0有全r|D0的选定Frob乘积1；任有理J、单r的原K，每个ℓ2(3)、5≤ℓ<p²/4且K-inert时ω=nθ−12m在Lℓ是rational scalar×square。全部m个辅助素产生独立字符和至多六个2/3局部sign值，旧Gaussian/dyadic比较素的相对上密度≤2^-mΣ binom(m,u)min(1,6/2^(2+u))≤(3/2)(3/4)^m。每有限筛仍留无穷比较素，不给r点态或绝对p界。
+
 - **R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent**（已证明）：[完整证明](results/R2119-original-ramified-primes-in-the-ordinary-ideal-classes-of-the-cubic-resolvent.md)。原指定cube class的三次预解域L=Q∛(2p^j)，ω=nθ−12m的principal ideal精确给Σ_{r>3|dK}[𝔯]=δ₃[𝔳₃]于ordinary Cl(L)/2；δ₃是原J的明确3-adic分支，每𝔯为实际选定degree-one prime。任真分母均计入；K=−3D0且r5(12)时由(p,r)唯一决定。若有合格非零class字符，S4诱导域与Gaussian ring-class域分离，单r旧比较素恰一半不合格。未假定类数偶或原靶rank，ordinary Cl/2=0时测试自动。
 
 - **R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field.md)。指定原[J]₃=[2p^j]在mirror F=Q√((1728−J)/27)给真实α=8+√d、tr16、normJ/27。p处分裂的选定𝔭满足[𝔭]∈3Cl(F)，除2split且v₂J≥13时精确改为j[𝔭]+[𝔩_val4]=0；所有真分母和3价均付。整J>1728、K=−3D0时F=−D0、2ram，另ord[𝔭]>2ω(D0)。这是实际原不变量的ordinary Artin必要条件，Cl/3=0时自动，未排任大D0或孤立p。
