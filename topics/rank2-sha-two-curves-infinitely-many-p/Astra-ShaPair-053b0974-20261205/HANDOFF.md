@@ -38,8 +38,8 @@ R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a1
 - public Actions actual read: aa37dd7c970a36cb1ef25ebd519eea5383dd54bc，2026-12-09 23:38:41 UTC
 - private_read_commit: d598de84c4b7fc3a3cf82234ba425ee15f7ebda4
 - private_pull_observed_utc: 2026-12-09 23:41:39 UTC
-- native_public_read_commit: b2982e2dde25178bc0c6bf4342fb303774f31326
-- native_public_pull_observed_utc: 2026-12-09 23:53:00 UTC
+- native_public_read_commit: eaf19a2065663f95763a1c5a61332ce8a4e5c31e
+- native_public_pull_observed_utc: 2026-12-09 23:53:10 UTC
 
 Source84 run48432196844/job148761482020两actual成功，root全7377字符日志读，三规则同；private下一hour为12-10 00:41:39 UTC。public Source83→84的111条只本会变；后续native cut2e5418cc有112条，只本会和新9e41b6c2变，新H/log/R1 root全文读。九issue仍九条，84两新正文全读、85本会263–268回执已补，另七条未变。private两变会H/log/继承摘要已读，QUEUE/Route同，新细节保本地。母R1562五新补证/R1563 global全文读，root读H与完整短审计；同一原移动壳差仍缺NV，详见notes/source84-mother-r1562-r1563-delta.md。
 

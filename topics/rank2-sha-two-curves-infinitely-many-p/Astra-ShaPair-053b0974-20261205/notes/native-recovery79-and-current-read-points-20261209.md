@@ -466,3 +466,20 @@ The private sparse-index reapply exceeded its 150-second bound before any pull; 
   "rules_unchanged": true
 }
 ~~~
+
+### R269 normal publication pull
+
+~~~json
+{
+  "publication": "R269",
+  "attempt": 3,
+  "actual_pull": true,
+  "origin_main": "eaf19a2065663f95763a1c5a61332ce8a4e5c31e",
+  "observed_utc": "2026-12-09 23:53:10 UTC",
+  "rule_blobs": {
+    "README.md": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"
+  },
+  "rules_unchanged": true
+}
+~~~
