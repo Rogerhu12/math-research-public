@@ -35,3 +35,9 @@ R209任有限horizontal集合的完整quadratic tensor是原single-prime first d
 R204的两真纯盘、同一形式群、五块原X-shift及J=O(L)非零子式已证明。R206给inert首pole、全深递推、所有shift残矩及single-resonance Smith负长度；不允许把full-matrix分母下界换成选中minor的下界。
 
 R207的Bernoulli乘子和两个Mahler整数修正删去移动cyclotomic lcm，保fixed pivots与同一minor。Arch、惯性各½阶乘、Gaussian u、全row factorial normalizer和其split份额计在同一minor，已有粗估仍无净赢。须证明同一个实际minor上新的算术节省、非零选取优化或另一原source；不能改变列数、坐标或去掉shift后沿用旧账。
+
+## 原平方指标的真实独立性与几何读取
+
+R216现已证明两原U的任非零mod-p线性组合在squarefree m²上有无限Kummer秩；各实际dλ(m)有无限1mod12分母，GF超越，固定split log序列无限Q-rank且不满足Qbar(z)线性ODE。它使用别处probe，不改212/213对研究p自身的principal-unit要求。
+
+要把该独立性用于主目标，必须从原坏条件证明一个真正矛盾的同源结构。217新固定proper曲线Hecke realization的草稿保不断新增的primitive水平极点；不能只凭213固定Frobenius表示推断其Kummer类或边界落在固定有限维空间。当前转向同一个原cycle处principal-unit交数及真实reciprocity，保所有移动极点及旧相位。
