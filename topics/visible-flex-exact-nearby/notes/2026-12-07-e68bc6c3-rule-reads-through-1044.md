@@ -565,3 +565,108 @@ The large remaining bounds at elements11 and4116 are preserved as
 failed prices. Matching continues by joining the already completed
 true covariance pieces for those regions, while the original six-way
 full observation run progresses without restarting successful work.
+
+## Actual pulls after the four complete-cut and prefix consumers
+
+All readings below retained root README blob b9484a599d60e395cafa7258690df32bca330fc2
+and topic README blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. An unchanged blob
+was compared without rereading the whole file. Readers are named explicitly.
+
+Root personally read the actual partial-checkout/rebase outputs:
+
+| UTC | Run / job | Actual HEAD |
+|---|---|---|
+| 2026-12-09 02:01:16.161770273 | 48209609388 / 147982160940 | 9bfab20aded334299ac88f359d64b3ea55ca36f7 |
+| 2026-12-09 02:02:22.672168 | 48200682197 / 147982617236 | 9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471 |
+| 2026-12-09 02:23:27.831097017 | 48212668352 / 147992547434 | b01408a8310d5d1d730e801a8b72c7f5d8dacc0d |
+
+At 02:02:24.707184 the complete topic tree ece9a6f2333b1485132d2d5f6ddf7583815a814a
+had 18294 blobs / 199984955 bytes. At 02:23:33.038, tree
+14911be82b24ee86792f6544a5f1dcb28ec48bb6 had 18300 / 199933946 bytes.
+Both were obtained by the actual checked-out subtree and complete Git tree
+API, with truncation forbidden. Later writes are counted by their net bytes.
+The new pure job 147982617236 supersedes its previous successful job
+147964564586 for subsequent hourly or conflict-driven rebase checks.
+
+Matching personally read all four jobs of 48209071011:
+147980354401 at 01:57:23.930175074 and 147980354470 at 01:57:28.329631416
+pulled 97c8647d3c3e7f86833ea131bf1115b819144b58;
+147980354096 at 01:57:51.912583155 and 147980354662 at 01:57:53.048512434
+pulled 9ebd0da39a06e43866041bf67326318fb918f5c1.
+The four actual intersections have 123 cells, of which 118 passed the real
+eight-slot gate. The southern 0/0 intersection contains only elements 0 and 1,
+not element 11. The five outside cells remain failed. This corrects the
+earlier proposed prioritization without extending its certified coverage.
+
+Amp personally read the complete remote-flux jobs 147981600973 and
+147981601455 of 48209433219: 02:00:08.786164 / 02:00:14.042585 UTC,
+both at a271e69becf196ee8e4156bb58ce496e90d4ba65.
+The full continuous residual improved the northern energy error to
+.014120435; the southern .05221431 is weaker than the previous .009834206,
+which remains available. The two signed dual balls have different centers.
+No measured Ritz outer mean was promoted to a true zero.
+
+Matching read every actual plan/price job of 48211065667. Full HEAD aliases:
+
+| Prefix | Full HEAD |
+|---|---|
+| 16dd9fa8 | 16dd9fa8e4de4763a06957c24581a860683617b6 |
+| 7e1356cd | 7e1356cd8d8994250a194b5a419e9d72ed46c5d9 |
+| d14cd002 | d14cd0026d80cdc3cf671ebe751d0f57c48027d5 |
+| dcd272ec | dcd272ec0b1f46b8ec7176aa1f4fd488721513ee |
+| 592ed0ea | 592ed0ea14a4f5738c36c39c195d45e799859e5e |
+| 820aa28c | 820aa28c26113ef4ccbeda32ebb1341144c27a22 |
+| 57cf9148 | 57cf91482fd8b2cff3f346415e7757460376c7e1 |
+| ae342eb5 | ae342eb54947dae9bc09fda59cee201d7f651b58 |
+| 11f146b3 | 11f146b3e7fe5200580acd70fc2e760f16f92669 |
+
+| Job | 2026-12-09 UTC | HEAD prefix |
+|---:|---|---|
+| 147987112099 | 02:11:48.789291756 | 16dd9fa8 |
+| 147987220643 | 02:12:03.595283063 | 16dd9fa8 |
+| 147987220758 | 02:12:06.071788148 | 16dd9fa8 |
+| 147987220705 | 02:12:06.095113300 | 16dd9fa8 |
+| 147987220582 | 02:12:49.071731905 | 16dd9fa8 |
+| 147987220657 | 02:13:14.779085272 | 7e1356cd |
+| 147987220690 | 02:13:32.295150673 | d14cd002 |
+| 147987220957 | 02:13:54.749318545 | dcd272ec |
+| 147987220906 | 02:14:02.727094306 | 592ed0ea |
+| 147987220671 | 02:14:18.750883874 | 820aa28c |
+| 147987220958 | 02:15:09.799466511 | 57cf9148 |
+| 147987220733 | 02:15:14.904917080 | 57cf9148 |
+| 147987220833 | 02:15:16.013821313 | 57cf9148 |
+| 147987220894 | 02:16:04.748822562 | ae342eb5 |
+| 147987222898 | 02:16:14.755656030 | ae342eb5 |
+| 147989576682 | 02:17:09.652236478 | 11f146b3 |
+
+The first layered YAML attempt 48210747501 had no jobs and no pull;
+16dd9fa8 changed only the two pip commands to block scalars. The successful
+plan found 53 new ready intersections / 2196 new elements, with no repeated
+old four-case observations. Joining those gives 2319 measured cells,
+1916 passing the real gate, 403 failing, and 1799 not yet covered after
+the independently certified cell 2032 is counted separately.
+Artifact16241525975 preserves the complete four-strip/eight-slot arrays,
+ZIP b1e21fe4ccbe3791c223d99d3e43600002c03305651c4d5356e1d1ad42578980.
+Neither real passage nor the joined coverage claims the complex strip,
+root-foot derivative gate or a uniform nonlinear ball.
+
+Global personally read 48211417280/job147988309174:
+02:14:23.302353601 at 820aa28c26113ef4ccbeda32ebb1341144c27a22.
+The complete common-time variation measurement gives the pure generator
+1.177489 above order 355, still too large for the terminal budget;
+the previous fixed-primitive price 64.447302 and regular mass
+172008.349014 remain recorded. The next material-leaf representation
+keeps the full intermediate space and the original endpoint normalization.
+
+The correlated regular consumer 24606470/wfb01408a8 read only the old
+complete physical tapes and true sector rectangles. Its first attempt
+48212668352 failed when centered arithmetic made a positive material lapse
+enclosure cross zero. Source8e164afa encloses that same increasing positive
+expression by its actual endpoints; workflow13f3feab resumes only this new,
+unfinished comparison. No previous successful scientific producer was run.
+
+The two normalized-strict-nu projections b2676004/ab205364 release 46839 bytes.
+Root's independently checked two current-input projections be1e2fc5/0538e92c
+release 64398 bytes. All four full originals are fixed at
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425; all inverse byte checks, manifests,
+unique values and failures are retained in the complete archive index.
