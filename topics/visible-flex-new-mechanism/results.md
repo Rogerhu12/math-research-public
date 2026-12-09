@@ -232,3 +232,5 @@
 - [第77外突双镜帽的整时嵌入、同相两宏与全材料割线证明](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)，末轮全部2530对闭合。所需全管及固定共同度量仍欠。
 
 - [Every signed soft-cap rolling pair, including the entire boundary and reflected copy, passes at radius 1.01](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
+
+- [A single C² world joins the original exact product waist and the certified soft cap](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md).
