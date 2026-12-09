@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-大幅变腰已有.82整管与同相双宏，余两共g环。[三转号经线](results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md)上五个闭合条件已联解，独立网一次/三次/五次二模为3.70e−9/−1.23e−7/−3.02e−6；本物有限Dκ/10=.97171。四分之一旋反口低阶根有更大焦余，五阶仍84577。固定g七阶及有限幅真实闭帽、整管和双宏待核。
+大幅变腰已有.82整管与同相双宏，余两共g环。[三转号经线](results/R940-the-fifth-and-third-reflection-loads-vanish-numerically-on-one-physical-three-turn-meridian.md)同解五条件后，从Dκ/10=.97171压至.85000543，独立网m₁/₃/₅为1.5e−9/−5.1e−8/−1.5e−6。前一母七阶113.5515、细网τ=.085实物半弦.4033而焦超限；新母正联七阶与全经线曲率一阶响应。非平旋反口有曲率余、五阶仍84577。任一母尚待同一g真全幅和整管双宏。
 
 [静帽变成全时凹片族](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)还需同一裸球的周期等距流在R300的6.20开放圆座严格给s+τ。补区按此流，固定材料圆盘内按τ/300刚动凹片，在平开领拼成共同g*。原19+2的起始直径、整管和两标/惯量保证τ=3.99或4同相双宏；改帽须对新物保径与管和定理几何输入。无开座和实际凹片的单一S¹重排δE=0。根新的冻结GC芯首0层32768胞、末79层65536胞已各实际覆盖，中间1–78及全芯到真GC误差仍待证。
 
