@@ -1,0 +1,107 @@
+name: Original five-point stencil identities on both weak meridian windows
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-original-meridian-stencils.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  TOPIC: topics/visible-flex-exact-nearby
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 185
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify main, the problem statements, and the two new sources
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI/r628_original_meridian_stencils.py"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify all original and measured input identities
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16244027785" --jq .digest)" = sha256:c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16263876127" --jq .digest)" = sha256:1979616bada7d117f38ae33243f8ac14a80cde7a75a70afacf718db97f7874e8
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16269661957" --jq .digest)" = sha256:fef69353a759196e5243e7b047072c7e7a6338cf818dd5b46b9b6b269a8eea22
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16269687062" --jq .digest)" = sha256:5485ce6dd557f9887b61b3d2dfd7f175897aa6c70897c32ace9cee6a8f696cc8
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16184968891" --jq .digest)" = sha256:d94654c6ee63b23692bbc82e94907536af77417849305881545d2372574f41ca
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16187542276" --jq .digest)" = sha256:6b261dd3138fc380953f741daf777ac24436afaa9f715c46fc59a559aecefd58
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16268196876" --jq .digest)" = sha256:3d46993758221979c404677f6caf905a15cc31a55b7f6c051536ec6d34adea8a
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/input/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48262051428
+          name: five-original-meridian-fields-48262051428
+          path: ${{ runner.temp }}/input/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275983081
+          name: balanced-reference-and-meridians-on-four-cells-48275983081
+          path: ${{ runner.temp }}/input/cache
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275983081
+          name: joint-first-weak-variation-48275983081
+          path: ${{ runner.temp }}/input/obs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48098241614
+          name: signed-weak-cartan-4-48098241614
+          path: ${{ runner.temp }}/input/quarter-4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48098241614
+          name: signed-weak-cartan-26-48098241614
+          path: ${{ runner.temp }}/input/quarter-26
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48272361670
+          name: joint-nonlinear-meridian-cells-48272361670
+          path: ${{ runner.temp }}/input/strong
+      - name: Verify both original derivative evaluations in dual coordinates
+        run: python "$SCI/r628_original_meridian_stencils.py" "$RUNNER_TEMP/input" "$RUNNER_TEMP/observations"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: original-meridian-stencil-identities-${{ github.run_id }}
+          path: ${{ runner.temp }}/observations/
+          retention-days: 7
+          if-no-files-found: error
