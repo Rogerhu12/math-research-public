@@ -49,8 +49,8 @@ primitive r0非零strict。d1是X[T]→X/TX且MW∩ker d1=0；k≥2时r0真给Sh
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-run48363963513/job148517779443 literal sparse partial clone/pull成功clean；各pull后即读规则均同，root full7377char/84line log和全部delta已读。下次actual截止18:38:54/18:41:01，约18:25请求78。native17:23:27进程前仍不可用，下探≤18:23:27。17:20:25/17:26:09 GitHub额度403后统一退避，17:36:40恢复，未把失败upload算saved。现无hold；root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
+run48363963513/job148517779443 literal sparse partial clone/pull成功clean；各pull后即读规则均同，root full7377char/84line log和全部delta已读。下次actual截止18:38:54/18:41:01，约18:25请求78。native18:23:21进程前仍不可用，下探≤19:23:21。17:20:25/17:26:09 GitHub额度403后统一退避，17:36:40恢复，未把失败upload算saved。18:24:02及18:29:17 API主限额阻住78首次读，未写；本次仅请求actual同步，不计pull，随后核log。root fresh-parent/own-H lease、NFF重建、force:false；H<10KB/open<30KB/每件<100KB/log≤四内容行。
 
-- api_fallback_checked_commit: e69893b00c8e725b024780f3f5605f88f968f782
-- api_fallback_checked_utc: 2026-12-09 18:03:56 UTC
+- api_fallback_checked_commit: e03c01027fec48cd14cce25cb970696c99c3a8c7
+- api_fallback_checked_utc: 2026-12-09 18:35:18 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

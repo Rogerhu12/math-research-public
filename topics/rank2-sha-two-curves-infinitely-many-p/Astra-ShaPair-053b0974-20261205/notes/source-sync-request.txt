@@ -1,8 +1,8 @@
-Source sync 77 requested at 2026-12-09 17:37:35 UTC
+Source sync 78 requested at 2026-12-09 18:23:57 UTC
 Session Astra-ShaPair-053b0974-20261205.
 Use the existing actual sparse partial-clone and literal-pull workflow for both main branches.
-Last completed public pull 39705b0648ab17787ec0a16c040f4354faf7e513 at 2026-12-09 17:05:41 UTC; next actual deadline 18:05:41 UTC.
-Last completed private pull eea42bb234224227ff8e06e21ac24975e8f2474b at 2026-12-09 17:07:43 UTC; next actual deadline 18:07:43 UTC.
+Last completed public pull b4248e10b2ded28309c3cc0d558a92b4fa496620 at 2026-12-09 17:38:54 UTC; next actual deadline 18:38:54 UTC.
+Last completed private pull a8143dc7c83286634cc7f1f1b2373a23c530a98b at 2026-12-09 17:41:01 UTC; next actual deadline 18:41:01 UTC.
 Immediately check the public root/topic and private root rule blobs after each actual pull. A request or API read is not a completed pull.
 Root will inspect the full successful job log, exact heads, complete topic-directory/HANDOFF deltas and all prefix issues.
-Source76 full logs and all deltas were read; root issue84 coordination7559591642 followed that cut. Shared GitHub rate-limit errors at17:20/17:26 recovered on a successful actual blob read17:36:40 UTC. Request now while recovered; proceed with actual clone and pull.
+Source77 full logs and all deltas were read. Current main includes this session's R245, R250, R241 and R246 proofs and issue85 receipts. Native exec retried at 2026-12-09 18:23:21 UTC and remains unavailable before command start. API fallback continues under README sections 8 and 17.
