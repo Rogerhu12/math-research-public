@@ -1,0 +1,8 @@
+{
+  "source_commit": "e6a9263cbb758655232c994ccbd7bfa207c09bdf",
+  "retained_current_manifest": "results/runs/48329898832/extension-1-read-H080-soft-free265-after-the-550-physical-coordinate-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199745669,
+  "registry_sha256": "4dd29ca2a12b9a3f2e7466e71acdf5383eecfbdcc94abc69086abe54225e59d2"
+}
