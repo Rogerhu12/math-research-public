@@ -1,0 +1,1 @@
+{"actual_world_run":48316132272,"artifact":16292045387,"sha256":"81c38550f57f89ef2b824f88f6f2a1739139c8cee4f6a7247b844fc1e0ed1f29","quarter_cells":2048,"physical_fourier_nodes":2048,"newton_cotes_degree":8,"working_bits":224,"derivatives":[0,1,2],"source_commit":"82196e9c6247f8834f0c0b12d28669b9d7c6231a"}
