@@ -15,3 +15,9 @@
 对 $U/U^5$ 至多五个原系数形成绝对 projective 点，原单极的 Frobenius 平移给所有 raw 索引一致的 connected 赋值；反侧完整 measure 在每个 Galois 嵌入提供 $3m+O_p(1)$ 的分母。Wu 的 Hecke subconvexity 与原第四矩平均给平均 arch 损益：若 $h_p\ge4$，高度/logN 的 limsup 至多 $2-2\Delta$；若 $h_p<4$，liminf 至少 $2$，$\Delta>0$ 无条件。另在同一E225/90上以不同旧字符的 $D^2G_4$ 构造同 trace、同 fifth-shift、同六旋及反侧分母但高度恰 $3\log N/2+O(1)$ 的真校准。故尚须针对原五乘积及原角色的独立高度下界，通用trace性质不够。[完整证明](results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md)。
 
 实际同步：2026-12-09 14:52:09 UTC，Actions run 48329081052 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1765b8e205a50096a503beba049122cf115a57c6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1543：固定有理点单个除点域上的原严格伴随类
+
+固定 $R=(-6,3)$，在每个充分大 inert $p$ 的 $Y_{p,n}=K(p^{-n}R)$ 上，把原严格类经紧支撑扩张提升后投到 $\alpha^2$。投影的核恰为 $M_n\cap S_n[r_R]$，并含局部可消而 $r_R$ 本身不严格的情形。由固定点有限的局部 Kummer 深度 $e_p(R)$，所得像的长度至少 $b_pn-\min(n,e_p(R))$，故第一层至少 $b_p-1$，渐近斜率至少 $b_p$。这把横向问题置于同一固定 1-motive 的除点塔；尚须对这一指定像给无穷 study primes 的独立上界。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
+
+实际同步：2026-12-09 15:02:23 UTC，Actions run 48331194270 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4ad52fa4f120a45db71c7ab6f1a03529a455bc02**；相对前次已读提交，根 README 与本课题 README diff 均为空。

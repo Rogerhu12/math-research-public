@@ -69,3 +69,7 @@
 2026-12-09 14:47:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1542补证：同一原系数的反侧准确分母与全复大小。旧交替 Fourier 的精确相位在 $\mu_6$，转置保留 completed zeta 项；原五乘积在反侧为两个整 Igusa germ 的完整五变量 Kloosterman 和。支付所有非unit 频率和原 tame 权后，同一个 $r_m(0)$ 在反侧的最终赋值为 $-3m+\mu_p+\ell_p/\varphi(p^m)$，适用于每个大 split p。真正原 $J$ 的 Hecke 中央值四阶平均及 $DG$ 极点界给每个 raw 复共轭 $O_\varepsilon(N^{1/2+\varepsilon})$。其他素数仍可供应分子；反侧负赋值给正的非arch高度，不能由此制造乘积公式矛盾。完整源稿已逐字收录正式证明。
 
 2026-12-09 14:52:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1542补证：原系数绝对高度的严格间隔与同曲线校准。对 $U/U^5$ 至多五个原系数形成绝对 projective 点，原单极的 Frobenius 平移给所有 raw 索引一致的 connected 赋值；反侧完整 measure 在每个 Galois 嵌入提供 $3m+O_p(1)$ 的分母。Wu 的 Hecke subconvexity 与原第四矩平均给平均 arch 损益：若 $h_p\ge4$，高度/logN 的 limsup 至多 $2-2\Delta$；若 $h_p<4$，liminf 至少 $2$，$\Delta>0$ 无条件。另在同一E225/90上以不同旧字符的 $D^2G_4$ 构造同 trace、同 fifth-shift、同六旋及反侧分母但高度恰 $3\log N/2+O(1)$ 的真校准。故尚须针对原五乘积及原角色的独立高度下界，通用trace性质不够。完整源稿已逐字收录正式证明。
+
+2026-12-09 15:02:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543。固定 $R=(-6,3)$，在每个充分大 inert $p$ 的 $Y_{p,n}=K(p^{-n}R)$ 上，把原严格类经紧支撑扩张提升后投到 $\alpha^2$。投影的核恰为 $M_n\cap S_n[r_R]$，并含局部可消而 $r_R$ 本身不严格的情形。由固定点有限的局部 Kummer 深度 $e_p(R)$，所得像的长度至少 $b_pn-\min(n,e_p(R))$，故第一层至少 $b_p-1$，渐近斜率至少 $b_p$。这把横向问题置于同一固定 1-motive 的除点塔；尚须对这一指定像给无穷 study primes 的独立上界。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 15:02:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
