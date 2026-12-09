@@ -131,3 +131,9 @@ H8同步回程310°的原532运行已结束，step7失败但10/11保全成功；
 549 H020在物理积分前仍进旧过期档：原phase helper把80ce的exact-Git成员读函数和c506的native import context混为同一owner。新6de231d8…只按真实c506 wrapped定义及其delayed_import跳一层，80ce、原K36消费者和全部原summary签名不变。新物理入口0aed8add…仅改PHASE两引用与未来reader名称；原TOTAL割线、376块、已受11步及验收不改。
 
 R31实际公开/私有pull10:19:04.088065/10:19:07.795644 UTC，三README均未变；下一请求10:59:04.088、公开期限11:19:04.088。原生终端10:18启动前仍不可用，10:48再试，Actions继续。七原门和两邻点仍开放。[551完整来源](notes/batch551_completed_H060_primary_and_eleven_step_sync310_with_exact_H020_owner_4f20805d.json)。
+
+## 552 — 为现有计算输出腾出登记容量
+
+551实际提交后工程目录199938945 B，仅余61055 B，不足接纳已写好的H6移动代码及正在产生的输出。沿既有page2机制追加27个历史readback/receipt/inspect依赖：原342036 B换为19199 B固定Git位置，表125→152行，原125行及原322表保持。包含9649 B来源说明后的净减少305086 B；原文固定de90998d…，每件原bytes/SHA/blob和551 Git身份均已核。当前物理入口、恢复/传输入口、Step5及第一Step6不动。
+
+本提交不改master，不新开计算；551的三个作业10:36仍在原Step6，旧物理及两邻点继续。H6真实移动实现已经写好，等待551原pure的实际current指针再派。REPORT科学结果不变。[552来源](notes/batch552_original_historical_readback_locations_for_current_output_capacity_4f20805d.json)。

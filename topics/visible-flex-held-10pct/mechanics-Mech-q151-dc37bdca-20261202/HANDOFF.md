@@ -23,3 +23,7 @@ H4固定540/job148103640472、H4软539/job148100169029、657的541/job1481318856
 R31两库真实pull10:19:04.088065/10:19:07.795644 UTC。公开根b9484a59…、课题97184886…、私有根f91824ac…均不变。下一request到job148218886001于10:59:04.088 UTC，公开期限11:19:04.088；实际小回执固定11c504099b7e9d9753dd441e17d8516fc162ff7e，results/runs/48067951205/extension-31-rules-refresh/output/rules.json。
 
 原生终端10:18启动前不可用，10:48再试；继续Actions与完整小UTF8。大数组只Actions和哈希，不通过连接器分块/编码。发布按实际main合并非重叠变更，禁止强推。历史源码由322行原表及125行page2在Step6首消费者前恢复；没有新科学门。15核心helper备份固定29260934c5d67347a6234977bf6498b9c2f03714，notes/transport_helpers_after_tool_context_reset_4f20805d.json。保留capacity_review_447做全局工作，局部实现不占其职责。
+
+## 552发布补充
+
+仅为551后的实际容量限制将page2从125扩至152项，净省305086 B，原125行/原322表/第一Step6及master不变；旧27正文仍由固定de90998d…恢复后使用。H6移动源码已具备，等551纯读实际current后作为553求解派单。551实际run48281265843：H2 job148224247446、H8sync job148224247495、H6纯读job148224248127；10:36均Step6，根10:43一次整页。550两邻点10:32均已Step7，由428下11:02查；H4fixed/657下11:03由h2_reader_binding查。[552来源](notes/batch552_original_historical_readback_locations_for_current_output_capacity_4f20805d.json)。

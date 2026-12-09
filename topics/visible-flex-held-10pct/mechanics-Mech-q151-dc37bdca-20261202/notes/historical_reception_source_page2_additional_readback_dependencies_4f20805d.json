@@ -1,0 +1,227 @@
+{
+  "schema": "q151-historical-reception-source-page2-append-review-v1",
+  "comparison_parent": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d",
+  "immutable_source": "de90998d5c5f67f8eaebc627ba095501d972a193",
+  "purpose": "Release space for the actual H6 code and active output publications by extending the existing exact-source restoration table.",
+  "selection": {
+    "added": 27,
+    "original_bytes": 342036,
+    "location_bytes": 19199,
+    "whole_originals_retrieved_and_rehashed": 27,
+    "original_mode": "100644",
+    "same_blob_at_both_fixed_commits": true,
+    "classification": "Historical readback dependencies and inspection programs. Some remain downstream dependencies; no claim of absent references or that all original programs perform zero numerical work."
+  },
+  "preservation": {
+    "page1_entries": 322,
+    "page1_unchanged": true,
+    "page2_prior_entries": 125,
+    "page2_prior_rows_and_locations_unchanged": true,
+    "page2_total_entries": 152,
+    "previous_page2": {
+      "path": "parameters/registered_historical_reception_source_locations_page2_4f20805d.json",
+      "bytes": 40216,
+      "sha256": "64045ea56c69414fce33b0aeed7f872e1aac1a454e2bda06b0f589db2accd26d",
+      "git_blob": "b76725479e901d30b7e3bef7d6dec18b5b7893db"
+    },
+    "new_page2": {
+      "path": "parameters/registered_historical_reception_source_locations_page2_4f20805d.json",
+      "bytes": 48318,
+      "sha256": "8de249cebc622278be5e7c38c5d6ed781472f3decb0e047e6f2d9dac99a68fe1",
+      "git_blob": "20d9f655cefca2f35c08d89267f7e336e0dac100"
+    },
+    "helper": {
+      "path": "scripts/restore_registered_historical_reception_sources_page2_4f20805d.py",
+      "bytes": 5122,
+      "sha256": "66a740efdc5b94079742c89f5c3a1c7199c539e5a5675eb2beb4ae9c3932d950",
+      "git_blob": "5b80e744de3ad6142d42ccdeeb9096f2979ef74a"
+    },
+    "helper_changes": [
+      [
+        "REGISTRY_BYTES = 40216",
+        "REGISTRY_BYTES = 48318"
+      ],
+      [
+        "REGISTRY_SHA256 = \"64045ea56c69414fce33b0aeed7f872e1aac1a454e2bda06b0f589db2accd26d\"",
+        "REGISTRY_SHA256 = \"8de249cebc622278be5e7c38c5d6ed781472f3decb0e047e6f2d9dac99a68fe1\""
+      ]
+    ],
+    "first_step6_unchanged": {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 7721,
+      "sha256": "fb2a492668b6e25c78c045c1d36420bac6c413f83755d448959a7691d8eb81b3",
+      "git_blob": "38c1fbb4acca9abc5f0a317256a6aae06f4eae3d"
+    },
+    "all_other_entry_helpers_unchanged": true
+  },
+  "order": {
+    "first_step6": "The existing call after its exact early-return list and before any legacy recovery is unchanged. All page2 originals are restored to the worktree before downstream imports and hash checks.",
+    "index": "The helper retains git restore --worktree, exact size/SHA256/Git-blob checks and original index locations. No selected program is executed during restoration.",
+    "limits": "Every original, location, table, helper and this complete review is ordinary UTF-8 below 100000 bytes."
+  },
+  "before_restore_evidence": {
+    "front_sources": [
+      {
+        "path": "scripts/recover_inputs.py",
+        "bytes": 5565,
+        "sha256": "0082387742484725fc6eb7d194408b2817e78c9668e6f5bce2f3392359891e8c",
+        "git_blob": "e3a8cf32a1038d95b361950ee1b612e83f37c2bb"
+      },
+      {
+        "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        "bytes": 8360,
+        "sha256": "b758a4ce881dcc8fa93bf4f078521bb7dd648f693fd524f4138e15fcbd3cea72",
+        "git_blob": "17fbb0c5076be2a8f7f84665ae93087e7a9fb5c8"
+      },
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 7721,
+        "sha256": "fb2a492668b6e25c78c045c1d36420bac6c413f83755d448959a7691d8eb81b3",
+        "git_blob": "38c1fbb4acca9abc5f0a317256a6aae06f4eae3d"
+      },
+      {
+        "path": "scripts/archive_restore_diagnostics_4f20805d.py",
+        "bytes": 4400,
+        "sha256": "d9939c5fc9444eca50d761fbc1e6af1b4846d1eeee0f04c3da5c72e5f893a68e",
+        "git_blob": "1a954f5361aa0bf98b62bc63e3d44ccc6693bb38"
+      }
+    ],
+    "preload_selector": {
+      "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 23423,
+      "sha256": "bdc866bf759aadfbbc41f3e20cd21aa4b2dc7060813cdaf512c448a38f52211d",
+      "git_blob": "4511058dc1c76b6e076e5b377240a0619d0219ee"
+    },
+    "preload_materializer": {
+      "path": "scripts/materialize_four_preserved_H080_original_native_archives_4f20805d.py",
+      "bytes": 15433,
+      "sha256": "348b590906e519198b048f92cf5b05c6b49cb034d706d5d7825fcb942340e2ed",
+      "git_blob": "1da50e68b2dba5a8143f4caa73b51cec5bc2cfa3"
+    },
+    "preload_materializer_request": {
+      "path": "parameters/materialize_four_preserved_H080_original_native_archives_4f20805d.json",
+      "bytes": 1545,
+      "sha256": "038ccbcc84057e5407dbdc8afec7579d7dbe3f81b58a1fb4f78d5b9855502846",
+      "git_blob": "71ff2b97144e5e5bef3f04bc463ec015f65d6a2c"
+    },
+    "preload_71_direct_refs_selected_hits": [],
+    "selected_literal_hits_in_front_sources": [],
+    "actual_master": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 2016,
+      "sha256": "33d37ea70a8ee909aef330869285f18326e0037d8ad37e49d11a3d67d1c539c7",
+      "git_blob": "6d0eb10e179203f9586262272abea501f1c24fe6"
+    },
+    "actual_master_selected_entries": [],
+    "explicit_early_return_dependencies_checked": [
+      "read_H080_free_M20_original_A_and_H0_from_preserved_sync_bytes_4f20805d.py",
+      "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "materialize_preserved_H040_original_archives_from_signed_byte_chunks_4f20805d.py",
+      "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+      "recover_artifacts_with_official_rate_limit_wait_4f20805d.py"
+    ],
+    "transport_exclusion": "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py is an actual signed transport dependency of preservation/materialization and remains unchanged.",
+    "H6_entry": "The actual 551 H6 entry is read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py. The selected 130abd original F51 reader remains an exactly restored downstream dependency.",
+    "coverage_limit": "These checks cover identified before-restore entry points and signed configuration dependencies, not a repository-wide proof about arbitrary dynamic consumers."
+  },
+  "exclusions": [
+    [
+      "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "Current free50 pure entry"
+    ],
+    [
+      "read_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "Current310 pure entry"
+    ],
+    [
+      "read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+      "Current265 pure entry"
+    ],
+    [
+      "read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+      "Current275 pure entry"
+    ],
+    [
+      "read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+      "Current270 pure entry"
+    ],
+    [
+      "read_H040_soft_free270_fine_gram_field_after_exact_embedded_K20_ancestry_4f20805d.py",
+      "Current270 pure dependency retained conservatively"
+    ],
+    [
+      "read_canonical_runtime_recovery_4f20805d.py",
+      "Runtime recovery"
+    ],
+    [
+      "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
+      "Rules transport entry"
+    ],
+    [
+      "read_tracked_directory_bytes_4f20805d.py",
+      "Capacity inspection entry"
+    ],
+    [
+      "receive_restore_step_wall_times_runs_200_202_4f20805d.mjs",
+      "Restore diagnostic transport"
+    ],
+    [
+      "amplitude_ci_receipt.py",
+      "CI receipt publisher transport"
+    ],
+    [
+      "archive_retired_coarse_readbacks_4f20805d.py",
+      "Archive restoration infrastructure"
+    ],
+    [
+      "software_receipt_checks_4f20805d.py",
+      "Receipt checking infrastructure retained conservatively"
+    ],
+    [
+      "read_H040_soft_free270_fine_gram_material_field_and_measured_model_quality_4f20805d.py",
+      "Retained as a current H040 soft quality reader entry"
+    ],
+    [
+      "check_amplitude_readback.py",
+      "Separate diagnostic entry; retained conservatively"
+    ],
+    [
+      "contact_639_remaining_first_return_readback_cache_4f20805d.py",
+      "Historical physical continuation; outside narrowed readback selection"
+    ],
+    [
+      "contact_H060_small_history_measured_chord_disk_readback_4f20805d.py",
+      "Historical physical continuation; outside narrowed readback selection"
+    ],
+    [
+      "read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+      "Current 551 workflow entry"
+    ],
+    [
+      "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "Current 551 workflow entry"
+    ],
+    [
+      "contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+      "Current 551 workflow entry"
+    ],
+    [
+      "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "Signed transport module of exact early-return preserver/materializer"
+    ]
+  ],
+  "accounting": {
+    "new_table_bytes": 48318,
+    "old_table_bytes": 40216,
+    "helper_byte_delta": 0,
+    "reduction_before_this_review_bytes": 314735
+  },
+  "validation": {
+    "static_only": true,
+    "python_execution": false,
+    "new_jobs": 0,
+    "numerical_recomputations": 0,
+    "main_ref_updated": false
+  },
+  "human_review_not_an_execution_input": true
+}
