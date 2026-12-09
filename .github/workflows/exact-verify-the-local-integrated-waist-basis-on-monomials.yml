@@ -1,0 +1,27 @@
+name: Verify the local weighted-spline primitive and all three compact-waist jets
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-verify-the-local-integrated-waist-basis-on-monomials.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_positive_local_radial_spline_controls_without_subtracting_nearby_primitive_moments.py
+            /topics/visible-flex-new-mechanism/README.md
+            /README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python topics/visible-flex-new-mechanism/scripts/r940_integrate_positive_local_radial_spline_controls_without_subtracting_nearby_primitive_moments.py
