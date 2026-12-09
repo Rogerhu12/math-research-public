@@ -1,0 +1,8 @@
+{
+  "source_commit": "825f653b479e78b317137325527d95c2db4a4105",
+  "retained_current_manifest": "results/runs/48245721990/extension-1-read-H080-soft-free265-live-decisions-after-the-522-six-step-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2434,
+  "tracked_directory_before_bytes": 199919572,
+  "registry_sha256": "f77aa521c7d0ff16cdcf38247300c73048deadb03b3c36be98355b51589cf102"
+}
