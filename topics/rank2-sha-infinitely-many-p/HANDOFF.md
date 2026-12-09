@@ -38,3 +38,9 @@ open 已更新至 db6fa28a6726db979750be94eab025a981105bb3，GAPS至022b871e51c8
 GH轴首零真为level1/2 quasi-canonical quotient；原648标记norm给逐parent全物理germ trace=−Y，h维codifferent矩阵是native square乘unimodular trace格。精付parent首非Frobenius项始于p v^{2h−1}；原固定Hankel的转移仍需比较。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
 
 实际同步：2026-12-09 20:05:52 UTC，Actions run 48393599442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **95f7deb241d14b246f59eff214689e55d38872dc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1556补证：The full ordinary Smith bound and two fixed weight-two input modules
+
+原整Selmer方阵在(p,I)准确控制usual Sha[p^{m+1}]，全部critical row赋值下界2(m+1)+log_p#Sha[p^{m+1}]。同π300互补旧标记校准原Hamilton常数为unit，cosh消元把首层anti量接到原固定Hamilton表的一阶Fermat和平方；另一固定Manin表二阶和仍独立。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
+
+实际同步：2026-12-09 20:05:58 UTC，Actions run 48393599442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4b68791574d4b871b30417384528467c448360c5**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -251,3 +251,5 @@
 2026-12-09 19:57:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：An integral ternary theta test with a varying imaginary quadratic field。原389模参数化在ss点的q-log权定义实际三元coset theta，全部定向、old trace、非optimal conductor升降和p^a Sturm窗均付清；任一系数非零迫通常有限，不需新twist秩一。局部Cartan权张满augmentation仍未证明全局theta非零。完整源稿已逐字收录正式证明。
 
 2026-12-09 20:05:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The actual degree-p trace and the native parent-lattice pairing。GH轴首零真为level1/2 quasi-canonical quotient；原648标记norm给逐parent全物理germ trace=−Y，h维codifferent矩阵是native square乘unimodular trace格。精付parent首非Frobenius项始于p v^{2h−1}；原固定Hankel的转移仍需比较。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:05:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556补证：The full ordinary Smith bound and two fixed weight-two input modules。原整Selmer方阵在(p,I)准确控制usual Sha[p^{m+1}]，全部critical row赋值下界2(m+1)+log_p#Sha[p^{m+1}]。同π300互补旧标记校准原Hamilton常数为unit，cosh消元把首层anti量接到原固定Hamilton表的一阶Fermat和平方；另一固定Manin表二阶和仍独立。完整源稿已逐字收录正式证明。
