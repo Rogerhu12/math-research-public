@@ -15,3 +15,9 @@
 先杀 q inertia 的全局正常闭包，再由有限平坦 Serre 降层及固定 level389 Sturm 界65给独立于 q 的整 Hecke polynomial；其 Fitting projector 精确筛 E residual block。真正 unramified 的 pure-p^t lift 另有 local coefficient degree≥φ(p^t)，不把惯性特征模λ为1误当 unram。[完整证明](results/R1558-the-nonsplit-cartan-visibility-map-and-the-original-heegner-classes.md)。
 
 实际同步：2026-12-09 20:36:51 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dfdd893884b7437bda74581ab12ef10fbc5d868b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1556补证：Three real quadratic cycles and rational signed roots of the same central values
+
+固定四 primitive L 值给 F5,F6,F30 / B15,B6,B10 三原 geodesic 比；实际旧型、split Kirillov shell 与有理 signed Hecke line 给 r_D²=λ_D R_D，λ_D 固定有理。原 usual-Sha Smith 下界精确减半，不假设随权符号或 eigenform 固定。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
+
+实际同步：2026-12-09 20:36:54 UTC，Actions run 48399576474 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **14b063dbd08a5f6c3fa4ad155209eea02e9f0c18**；相对前次已读提交，根 README 与本课题 README diff 均为空。

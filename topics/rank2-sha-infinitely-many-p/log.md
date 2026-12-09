@@ -277,3 +277,5 @@
 2026-12-09 20:36:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：The exact image of each full tame inertial block。取 v_p(q+1)=a，真实 pure-p^t 全惯型块 B_t 满足 Ψ(B_S[p^a])=E[p^{|S|}]；分块 lattice 的 gluing 余商满射 E[p^{a−max|S_i|}]，精确支付深度并区分 char0 simple projection 与整 joint lattice。完整源稿已逐字收录正式证明。
 
 2026-12-09 20:36:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1558补证：A fixed old-level projector on the genuine unramified quotient。先杀 q inertia 的全局正常闭包，再由有限平坦 Serre 降层及固定 level389 Sturm 界65给独立于 q 的整 Hecke polynomial；其 Fitting projector 精确筛 E residual block。真正 unramified 的 pure-p^t lift 另有 local coefficient degree≥φ(p^t)，不把惯性特征模λ为1误当 unram。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:36:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556补证：Three real quadratic cycles and rational signed roots of the same central values。固定四 primitive L 值给 F5,F6,F30 / B15,B6,B10 三原 geodesic 比；实际旧型、split Kirillov shell 与有理 signed Hecke line 给 r_D²=λ_D R_D，λ_D 固定有理。原 usual-Sha Smith 下界精确减半，不假设随权符号或 eigenform 固定。完整源稿已逐字收录正式证明。

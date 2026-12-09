@@ -457,3 +457,93 @@ $$
                          \equiv1\pmod {p^{m+1}}.
 $$
 At a split study prime the two isotropic lines have to be retained. This assertion concerns the polynomial on columns; it does not compare different-weight automorphic eigenforms. In particular it does not force a nonzero first weight derivative of the fixed geodesic functional. The determination of the two finite projections and their calibrated central ratio leaves the infinitude of study primes with finite usual primary group open.
+
+## 补证：Three real quadratic cycles and rational signed roots of the same central values
+
+完整补证原稿见 [来源笔记](../notes/2026-12-09-three-real-quadratic-cycle-pairs-and-rational-signed-roots-for-the-same-four-primitive-central-values.md)。以下保留全部证明正文。
+
+# Three real quadratic cycle pairs and rational signed roots for the same four primitive central values
+
+Let $\Pi_n$ be the unitary representation of the original weight $2n+2$ newform $f_{2n}=\operatorname{AI}_{\mathbf Q(\sqrt{-3})}\bar\psi_{225}^{\,2n+1}$, $n\ge0$, $6\mid n$. For $a=1,5,6,30$ put $L_a=L(f_{2n}\otimes\epsilon_a,n+1)$ with primitive local factors, and let $S_M$ be the integral on the fixed paths of denominator $M$ in [the discriminant-fifteen comparison](../notes/2026-12-09-a-single-real-quadratic-geodesic-and-a-rank-zero-normalization-for-the-native-ordinary-central-row.md), (3). The primitive conductors $M_a$ are $1,5,24,120$ respectively. In the original CM markings these are precisely the four curves with coefficients $225,28125,-1800,-225000$. This follows from the self-twist by $\epsilon_{-3}$ at every weight.
+
+There are three indefinite Shimura-curve realizations using these same four values. For $D=5,6,30$ put $F_D=\mathbf Q(\sqrt D)$. Their Hermitian and signed readings give
+$$
+\begin{array}{c|c|c|c|c}
+ D &\operatorname{disc}(B_D)&\mathscr R_D&
+ c_D&\text{fixed-path expression for }\mathscr R_D\\ \hline
+ 5 &15&L_1L_5/(L_6L_{30}) &24&
+       24^{2n+1} S_1S_5/(S_{24}S_{120})\\
+ 6 &6&L_1L_6/(L_5L_{30})&5&
+       5^{2n+1} S_1S_{24}/(S_5S_{120})\\
+ 30&10&L_1L_{30}/(L_5L_6)&1&
+       S_1S_{120}/(S_5S_{24}).
+\end{array}                                                        \tag{1}
+$$
+The constant in the path column is $c_D^{2n+1}$; it comes from the four Gauss sums and the four fixed powers of the cusp denominators. The identities are understood in cross-multiplied form when a reference vanishes. The reference factors are nonzero in weight two, and at every weight $n=(p-1)p^m$ on the ordinary study primes specified below.
+
+There exist fixed $\lambda_D\in\mathbf Q_{>0}$ and canonically oriented rational readings $r_D(n)$ after a choice of one fixed finite Hecke operator for each $D$, such that
+$$
+                         r_D(n)^2=\lambda_D\,\mathscr R_D.           \tag{2}
+$$
+These readings are ratios of two rational cycle functionals on the same signed rational Hecke line of the corresponding fixed Shimura curve. In particular the square classes in (1) are independent of the weight wherever the readings are nonzero. The variation in the Hecke eigenform remains present. The argument constructs the signed coordinate without choosing an independent algebraic square root separately at each prime.
+
+## Local signs and the fixed torus types
+
+For the target marking on every $F_D$ take $\kappa_0=\epsilon_{-3}\circ N_{F_D/\mathbf Q}$. The reference marking is $\epsilon_{-2}\circ N_{F_5/\mathbf Q}$ for $D=5$, and $\epsilon_{-15}\circ N_{F_D/\mathbf Q}$ for $D=6,30$. They have common character $\operatorname{sgn}(N)$ at infinity. Induction over $\mathbf Q$ produces the two products in the appropriate row of (1). At $3$ the root numbers for the twists $1,5,6,30$, after division by the root number of $\Pi_n$, are $(+,-,+,-)$. Indeed $\epsilon_6$ is $\epsilon_{-2}$ up to the CM self-twist, $-2$ is a square at $3$, and $\epsilon_5$ is unramified quadratic with rational conductor exponent $5$ for $\Pi_{n,3}$. At $5$ the same four ratios are $(+,-,+,-)$. Here $6$ is a square, and the change by $\epsilon_5$ on the unramified quadratic inducing field is the tame Gauss quotient $\epsilon_{5,5}(N\sqrt{-3})=-1$ computed in the preceding comparison.
+
+Tunnell–Saito uses the product of the two local root numbers times $\epsilon_{D,v}(-1)$. The correction at $3$ is $+,-,-$ in discriminant-parameter order $5,6,30$; at $5$ it is $+$ for all three. Both target and reference therefore have signs at $(3,5)$ respectively $(-,-),(-,+),(+,-)$. The real sign is positive and all good signs are positive. All four individual global root numbers are positive in these weights. This holds at weight two by the three certified rank-zero centers and the original exact even analytic order, and it persists since every old local representation in unitary normalization stays fixed for $6\mid n$ and the archimedean sign $(-1)^{n+1}$ stays the same. Equivalently at the bad rational uniformizers the change in the unitary CM quotient is trivial, as checked in the preceding note. The product formula now determines the remaining signs at $2$ as $+,-,-$. This proves the middle column of (1) for both characters in each row. Every ramified place of $B_D$ is nonsplit in $F_D$, giving a rational embedding of the indicated real quadratic field.
+
+At $2,3,5$ whenever $F_{D,v}$ is a field, its multiplicative group is compact modulo rational scalars. The actual local projection on the Jacquet–Langlands model is normalized Haar integration of the inverse desired eigencharacter on this quotient. The sign computation and multiplicity one give a line, at split and division places of the quaternion algebra alike. The explicit $2$-adic six-vertex line and the $3$- and $5$-adic markings for $D=5$ were given in the preceding note. These are fixed old projections for all the weights. On a selected unit vector the unnormalized local Hermitian toric integral is the quotient volume, independent of the character.
+
+The one old place where the quadratic *torus* splits is $D=6,\ v=5$. Here $B_6$ is split as well. Use its split diagonal torus and the Kirillov model of the original supercuspidal $\Pi_{n,5}$ with a fixed additive character of conductor $\mathbf Z_5$. Write $\theta$ for the local torus character in the coordinate $x=t_1/t_2$. In this model take the vector
+$$
+                  u_\theta(x)=\mathbf1_{\mathbf Z_5^\times}(x)
+                                              \theta(x)^{-1}.
+$$
+The normalized diagonal matrix coefficient is $\theta(t)^{-1}$ on units and zero off units, by disjoint supports and the Kirillov inner product $d^\times x$. Its local integral is $\operatorname{vol}(\mathbf Z_5^\times)$ for both characters, including the ramified reference. This shell-line choice admits an explicit rational finite Hecke projector. The average of $n(b)=\left(\begin{smallmatrix}1&b\\0&1\end{smallmatrix}\right)$ over $b\in\mathbf Z_5$, minus its average over $b\in5^{-1}\mathbf Z_5$, multiplies a Kirillov vector by $\mathbf1_{v(x)=0}$. Follow this by the $\theta^{-1}$-line projector on the compact diagonal units. The two averages commute in the indicated difference. Their combined image is exactly the displayed line and they are rational correspondences on sufficiently deep level since $\theta$ has values $\pm1$. Averaging an entire split torus to produce a vector would not yield this construction.
+
+All standard $L$-factors at old places are one for the four supercuspidal twists. At good places take the original spherical vector and integral torus embedding. At infinity the same real sign and the same lowest weight vector adapted to the axis give the same positive archimedean normalized local integral for each of the two markings. Applying [Waldspurger's general bilinear formula, §2, equation (2.1)](https://arxiv.org/pdf/1408.1733#page=13) therefore gives $\mathscr R_D$ as the ratio of the two Hermitian periods divided by their respective Petersson norms, directly for each $D$. For $D=6$ the common local volume at the split old place is the unit-shell volume just calculated. There is no comparison of Petersson norms between different inner forms in this step. The even-character cusp formulas follow from $S_{M_a}=M_a^{n+1/2}i^{n+1}n!L_a/(2\pi)^{n+1}$ and the four exact positive fundamental discriminants.
+
+## Rational cycles and their orientation
+
+Use one sufficiently small common finite level on the indefinite curve of $B_D$ fixing the two finite test vectors; outside the old primes retain the spherical conditions, allowing an auxiliary neat cover followed by the original projector. At compact old tori choose open subgroups invariant under conjugation by their compact images modulo center. This can be done by taking the core inside a compact open subgroup containing the required stabilizers or by intersecting the finitely many conjugates of a sufficiently small open subgroup. At the split old place the unipotent and diagonal unit averages just used are treated as finite Hecke operators between finite levels. Compression back to the common level fixes the two specified lines.
+
+The rational coefficient system of weight $2n$ and trivial central action can be formed from the trace-zero quaternion space $B_D^0$. Take harmonic symmetric tensors of degree $n$ with respect to its reduced-norm quadratic form; these form the rational inner-form realization of $\operatorname{Sym}^{2n}\det^{-n}$. This follows over a splitting field by the three-dimensional adjoint representation and the trace-free symmetric-power decomposition. In particular a split rational two-dimensional standard module for $B_D^\times$ is not required. The harmonic part of $(\sqrt D)^{\otimes n}$ is a nonzero rational parallel vector on the fixed geodesic. Its highest component is nonzero since a power of a linear form is not divisible by the nondegenerate quadratic form in three variables. This is the same norm-form line that gives $Q(z,1)^n$ in the holomorphic evaluation, with a common scalar for both characters.
+
+Each of the two adelic toric cycles is a rational combination of closed oriented real geodesics with this coefficient vector, up to a common nonzero scalar for both readings in the same field and weight. Indeed the finite torus units act through their specified finite quadratic characters in both cases. At the split old place only unit invariance is needed for the finite class decomposition. Represent the finite ideles by narrow ideal classes and unit translates on the common finite cover. The remaining positive real quotient is a circle, with the integral on it represented by an oriented segment for an appropriate power of a fixed totally positive unit. Finite stabilizer multiplicities and character weights are rational. To use the same cover one can subdivide both cycles with the same subgroup of the finite units; the geometric multiplicities then compensate the choice of segment. The change from Haar on the real axis to the holomorphic differential times $Q^n$ depends on the chosen embedding and weight, and is common to both markings. For $D=5$ the narrow class number is one. The other two fields may be kept as full finite class sums.
+
+Both rational homology functionals have the **same complex-conjugation sign**. In the adelic description use the upper and lower half-planes. On the real axis in diagonal coordinates, $z_0=iy$ is taken to $\bar z_0$ by the torus component $(-1,1)$. This component commutes with the positive real one-parameter group, so it preserves the orientation of its parameter and the coefficient vector fixed by conjugation by the torus. On the full torus cycle the change of variable by this infinite component multiplies its character by $-1$ for both markings. There is no requirement that a norm-negative global unit exist: if the two components lie on different narrow-class segments they both belong to the adelic sum. The rational Betti realization $\operatorname{Sym}^{2n}\det^{-n}$ can be used on both components; an algebraic Tate orientation convention contributes the same sign, and $n$ is even. Finite rational Hecke operators commute with this Betti involution.
+
+On the rational cohomology of the compact Shimura curve isolate the eigensystem of $f_{2n}$ away from the level. These Hecke traces are rational, up to the rational determinant normalization of this coefficient system. Jacquet–Langlands, multiplicity one, and the Eichler–Shimura decomposition then identify the complex isotypical component with the finite invariant vectors times the two archimedean cohomology lines. Complex conjugation interchanges the holomorphic and antiholomorphic lines. After one of the above rational old projectors, the finite invariant space is one-dimensional by construction, so either Betti sign gives a one-dimensional rational eigenspace. Equivalently take the simultaneous kernels of the rational Hecke eigen-equations and of the rational projector and involution equations before complexification. This also explains why possible fields of definition of individual matrix models at $3$ do not introduce a different coefficient field at each weight. A general reference for quaternionic Eichler–Shimura cohomology and its Hecke action is [Greenberg–Voight, Computing systems of Hecke eigenvalues associated to Hilbert modular forms, §§2–3](https://arxiv.org/abs/0904.3908).
+
+## A fixed rational transfer between the two old lines
+
+Call the reference projector $P_R$ and the target projector $P_T$, with spherical conditions already imposed. Choose a product of local translates $g$ at the old places with
+$$
+                         A=P_T R(g)P_R\ne0
+$$
+on the original local types. Such a translate exists: the translates of any nonzero vector span the irreducible local representation, and a nonzero line projector cannot annihilate their whole span. Choose the translates once; the local representations, both projectors and all the relevant invariant lattices are fixed in these weights. At any place where the lines agree use the identity. Normalized finite averages and rational Hecke translation make $A$ and its adjoint $A^*=P_R R(g^{-1})P_T$ rational correspondences, inserting level idempotents if necessary. The compact toric and split-shell projections were chosen self-adjoint.
+
+On the reference line $A^*A$ acts by a positive scalar $\lambda_D$. This scalar is independent of $n$ by the local description; it is the product of the fixed squared overlap coefficients. The scalar is rational: apply the same operator in weight two to the one-dimensional signed rational projected eigenspace just constructed. It is nonzero there since the chosen local overlap is nonzero. No assertion that a complex vector of norm one is integral at every finite place is needed. For $D=5$ one can take the dyadic translate that takes one of the reference sphere vertices to the center. In the unit reference vector each of the six vertices has amplitude of absolute value $1/\sqrt6$; the center projection selects precisely that vertex. Its local squared coefficient in $\lambda_5$ is $1/6$ and the common local factor at $5$ is one.
+
+Take a holomorphic form with the reference finite vector and apply $A$ for the target vector. Their Petersson norms are in the ratio $\lambda_D$. Pulling the target cycle back by $A^*$ and comparing it with the reference cycle on the common signed rational eigenspace now defines $r_D(n)\in\mathbf Q$ whenever the reference period is nonzero. Concretely their two rational linear functionals on a rational line are proportional by a rational number, and their holomorphic readings give that same proportionality. The comparison of the real integral with these rational cycles has the same scalar on both sides. This proves (2), including zero for a vanishing target. A different fixed translate may change $\lambda_D$ and the signed readings, but their Hermitian quotient remains the one in (1).
+
+Two different geometric readings therefore also recover a single complex central ratio to the first power up to its real orientation. For example
+$$
+       (r_5(n)r_6(n))^2=\lambda_5\lambda_6(L_1/L_{30})^2,
+       \qquad
+       L_1/L_{30}=120^{n+1/2}S_1/S_{120}.
+$$
+These statements give absolute-value identities without assuming coherent choices of signs as the weight varies. The original quadratic character and all of its three fixed comparisons have stayed in the same set throughout.
+
+## Ordinary divisibility of each signed coordinate
+
+At every sufficiently large split prime of $\mathbf Q(\sqrt{-3})$ with $a_p(E_{225})\ne-1$, discard also the finitely many prime divisors of the three rational overlap scalars. For $n=(p-1)p^m$ the three curves attached to $L_5,L_6,L_{30}$ have unit ordinary central Katz readings by the exact rank-zero calibrations of the preceding note. The factorial, period and Euler comparison made there applies unchanged to each permutation of those factors. Thus the three denominators are nonzero and
+$$
+  2v_p(r_D(n))=v_p(A_{225}(n))\ \ge\
+       2(m+1)+\log_p\#\Sha(E_{225}/\mathbf Q)[p^{m+1}]
+        \qquad(D=5,6,30).                                           \tag{3}
+$$
+In particular the valuation of a nonzero signed coordinate is exactly half the native one. A value of valuation $m+1$ gives trivial usual primary group, and for fixed $p$ eventual growth $m+O_p(1)$ is equivalent to finiteness of that group. The proof uses the original determinant and ordinary mixed-height result; it uses no conjectural leading coefficient.
+
+At these study primes the three splitting signs of $F_5,F_6,F_{30}$ have product $+1$. At an inert one the norm polynomial is nonzero on every primitive column modulo $p$, and at a split one it has two residual zero lines. Consequently a prime with two inert markings supplies two full primitive-column norm tests and a third with its two actual zero lines, all calibrated to the same ordinary valuation (3). The three signed readings still share the original $A_{225}$ as their common unknown. The sign and transfer comparison does not force any one of them to have its smallest possible valuation for infinitely many primes.
