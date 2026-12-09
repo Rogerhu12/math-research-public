@@ -471,3 +471,5 @@
 - [手性柱腰边界内禀曲率与任有限角模全模板排除](results/R940-the-intrinsic-leading-curvature-at-a-cylindrical-seat-excludes-the-entire-finite-angular-chiral-cap-template.md)，覆盖任意连续内重注册所得到的同一物理图像。
 
 - [实际六径控与精确物理残差](results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。
+
+- [两实际闭环面的剩余法管验证](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。空间二次八分之一步的全部双足树过，332时段仅第1段焦待核。
