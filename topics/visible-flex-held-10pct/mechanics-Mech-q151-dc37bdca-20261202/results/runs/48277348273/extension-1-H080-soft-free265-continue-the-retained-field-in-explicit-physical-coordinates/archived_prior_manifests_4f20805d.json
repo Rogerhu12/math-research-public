@@ -1,0 +1,8 @@
+{
+  "source_commit": "704121c7c652de643a81acc41cbe6ce9e819d291",
+  "retained_current_manifest": "results/runs/48277348273/extension-1-H080-soft-free265-continue-the-retained-field-in-explicit-physical-coordinates/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199128941,
+  "registry_sha256": "72ad510325bb2456be001cae729380eea0956c51abbf8a4c76be11abd8a24cb1"
+}
