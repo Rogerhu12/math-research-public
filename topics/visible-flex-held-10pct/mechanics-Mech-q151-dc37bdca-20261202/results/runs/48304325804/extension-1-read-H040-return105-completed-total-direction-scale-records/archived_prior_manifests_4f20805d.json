@@ -1,0 +1,8 @@
+{
+  "source_commit": "cd0036bf95f47df12bb6ebbe3aa54748e2550875",
+  "retained_current_manifest": "results/runs/48304325804/extension-1-read-H040-return105-completed-total-direction-scale-records/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2061,
+  "tracked_directory_before_bytes": 199593418,
+  "registry_sha256": "a9bd592cc570a7310517f7f314785d4215b160f3082db6bc498393a7cd40b251"
+}
