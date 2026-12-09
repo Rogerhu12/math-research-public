@@ -25,3 +25,13 @@ root逐字核冻结c2586633b14cc421ddc013fb6f0cac506aa2d0f8与9fd5520d5db1ae067b
 本次实际同步：run48167530304/job148237760027 actual git pull --rebase：公2026-12-09T10:50:04Z已读9ce48aa0d6034685982b27b02fbced493e24b676，私2026-12-09T10:50:11Z已读b07b0c1d66cc8cab45347bb40fc3aebfbca5f74c；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：wild_cyclotomic_free_classes
+
+**R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift**（已证明）：[完整证明](results/R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift.md)。真全实二分域、own 正非三次接触及原 $\lambda,1-\lambda$ 的全局 $p^s$ 根，给每层 $K_j=k(\zeta_{p^j})$ 的真实普通根理想且范数恰相容。双负 $(c-,\iota-)$ capitulation 为零，有限局部群环 socle 检验使 $\bigoplus_{m\in\mathcal M_p}(\mathbf Z/p^s)[C_{p^{j-1}}]\chi_k\omega^m$ 忠实嵌入普通类群，$|\mathcal M_p|\ge(1/4-O(1/\log p))p$。普通 Stickelberger 整元遂在整个 wild 群环逐系数为零；真实圆分专化与整值 floor 测度给 $s\le v_p h(k)+v_p(\varepsilon_k^{p^2-1}-1)-1$，且 $p\equiv5(12)$ 时同时有 $s\le v_p h(k')+(v_{\mathfrak p}(\varepsilon_{k'}^{p-1}-1)-1)/2$，$k'=\mathbf Q(\sqrt{p\,\mathrm{disc}k})$。$s=1$ 恢复旧首层条件；新增是全 wild 普通子模和整个根深度，不假设移动类数或单位深度有绝对界。旧另一二次域的 $432$ 极点预算不重计。
+
+root逐字核d665c5eb2ea1387e6f87b4dce301816378685308与b9983074a39d05b530eadba2c23d8a2291f45817，独立推范数、双负单位H¹、群环socle、Stickelberger精确方向、centered floor相容及Bernoulli矩；global独立全文复核两稿及母页。root直接读Dasgupta作者稿§4.1–4.3(40)–(42)，Greither普通整元此前已核。文字检索并核R768/R686固定p43与旧real-pole预算对象，排除重计；修正底层引用及submodule标题，保留非分裂声明及完整损失。
+
+本次实际同步：run48167530304/job148237760027 actual git pull --rebase：公2026-12-09T10:50:04Z已读9ce48aa0d6034685982b27b02fbced493e24b676，私2026-12-09T10:50:11Z已读b07b0c1d66cc8cab45347bb40fc3aebfbca5f74c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
