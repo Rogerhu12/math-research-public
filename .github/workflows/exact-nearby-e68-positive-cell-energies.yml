@@ -1,0 +1,99 @@
+name: Price both differentiated energies over the complete material clock
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-positive-cell-energies.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '4'
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/retained
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48179768720
+          github-token: ${{ github.token }}
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48188984009
+          github-token: ${{ github.token }}
+          name: calibrated-meridional-endpoint-48188984009
+          path: ${{ runner.temp }}/cut
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199768551
+          github-token: ${{ github.token }}
+          name: refined-physical-cut-price-south-48199768551
+          path: ${{ runner.temp }}/prices/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48201643895
+          github-token: ${{ github.token }}
+          name: localized-meridional-cut-field-south-48201643895
+          path: ${{ runner.temp }}/energies/south
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48199768551
+          github-token: ${{ github.token }}
+          name: refined-physical-cut-price-north-48199768551
+          path: ${{ runner.temp }}/prices/north
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48201643895
+          github-token: ${{ github.token }}
+          name: localized-meridional-cut-field-north-48201643895
+          path: ${{ runner.temp }}/energies/north
+      - name: Read current rules and freeze signed model
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          cd "$RUNNER_TEMP"
+          echo 'e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7  retained/common.zip' | sha256sum -c -
+          unzip -qo retained/common.zip
+          tar xf common.tar
+          for i in {0..23}; do
+            (cd "banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            d="high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then d=spline/spline-high-border-0-47937527657; fi
+            (cd "$d" && sha256sum -c hashes.txt)
+            (cd "spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+          done
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Measure local gradient and angular-gradient energies on all 4119 elements
+        run: |
+          set -euo pipefail
+          python "$RUNNER_TEMP/science/material_terminal_positive_cell_energies.py" "$RUNNER_TEMP" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meridional-positive-energies-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7
+          if-no-files-found: error
