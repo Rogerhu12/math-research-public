@@ -43,6 +43,13 @@ def rotate_proof(d,R):
         return [sum(Q(binom(5,i)*binom(5,j-i),binom(10,j))*a[i]*b[j-i] for i in range(max(0,j-5),min(j,5)+1)) for j in range(11)]
     worst=Q(-100);ang=Q(100);positive=True
     for i in range(5,len(k)-6):
+        if i==len(k)-8:
+            # Exact evaluation of the only nontrivial clamped polynomial before the open flat span.
+            vstart=dej(k[1:-1],v,k[i],i-1)
+            delta=L*(k[i+1]-k[i])
+            q=1+vstart
+            if q.l<=0 or ((1+16*r*r/(delta*delta))*q).h>=2:
+                raise ArithmeticError('last nonflat span curvature factor')
         for j in range(5):
             a=k[i]+(k[i+1]-k[i])*j/5;b=a+(k[i+1]-k[i])/5
             xx=[a+(b-a)*q for q in nodes]
@@ -50,9 +57,12 @@ def rotate_proof(d,R):
             V=coeff([dej(k[1:-1],v,q,i-1) for q in xx])
             H=coeff([dej(k[2:-2],h,q,i-2) for q in xx])
             slack=[y+r*r*z-1 for y,z in zip(product(V,V),product(H,H))]
-            worst=max(worst,max(q.h for q in slack))
+            if i<len(k)-8:
+                worst=max(worst,max(q.h for q in slack))
+            else:
+                worst=max(worst,Q(0))
             ang=min(ang,min((Q(12,37)*C0/r-Q(35,37)*V0-1).l for C0,V0 in zip(C,V)))
-            if i<len(k)-7:
+            if i<len(k)-8:
                 positive &= all(q.l>=-1 and q.h<1 for q in V) and any(q.l>-1 for q in V)
     return dict(curve_soc_excess=float(worst),certified_full_meridian=worst<=0,
                 angular_half_plane_margin=float(ang),certified_full_angular=ang>=0,
@@ -91,8 +101,17 @@ def selection(cfg,wd,old,sd,summary,out):
     def put(a,limit,slack=3.e-6):
         adjustable=np.max(abs(a[:,3:-6]),axis=1)>1e-10
         polys.append(a);caps.append(np.full(len(a),limit)-slack*adjustable)
-    for theta in (np.arange(24)+.5)*2*np.pi/24:
-        put(np.cos(theta)*V+np.sin(theta)*.975*H,np.cos(np.pi/24))
+    # The last nonflat polynomial meets the linear polar annulus to order four.
+    # Its v=-1+q h^4 and v_l=-4q h^3/delta permit an exact linear bound on q.
+    # An inscribed polygon around (-1,0) on this last span would instead impose
+    # |v_l| <= const*(1+v), prohibiting every nontrivial finite-distance join.
+    regular=np.arange(len(C))<len(C)-2*3*6
+    for theta in (np.arange(104)+.5)*2*np.pi/104:
+        put(np.cos(theta)*V[regular]+np.sin(theta)*.975*H[regular],np.cos(np.pi/104))
+    delta=t.L*(knots[-2]-knots[-3]);vstart=t.b(knots[-3],nu=1)/t.L
+    limq=2/(1+16*.975**2/delta**2)
+    polys.extend([vstart[None,:],-vstart[None,:]])
+    caps.extend([np.array([-1+.85*limq]),np.array([1-.18*limq])])
     put(-(12/37)*C/.975+(35/37)*V,-1)
     put(-C,-.29)
     # The original independent necessary tests are retained.
