@@ -15,3 +15,9 @@
 在原积分 theta 群中构造兼容的对称整 splitting，原 ratio 测度成为两个 unary 测度的推前；全七分支参考确有单位，原 usual 无限等价首槽一个 logarithmic moment 为零。固定全局 reduced frame 及 Hurwitz 系数逐项付清，给每个 k≡0 mod(p-1) 的精确矩及坏素数所迫二阶整除。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
 
 实际同步：2026-12-09 16:30:32 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7375e52a832d95aafa4f357115ca020485b42dd3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1545补证：固定 unary 截面的全曲率递推与惰性角的全部倍数
+
+同一全局 u_k 在普通和惰性处分别满足全阶 u_{n+p}=a_p u_{n+1} 与 u_{n+p+1}=dκ(n+1)u_n。剥去第一个非整 sigma 项并证明统一收敛半径，构造整 restricted interpolation N_p(X)，精确读取每个 u_{a(p+1)}；保留指定 tame 角而不以邻角非零替代。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
+
+实际同步：2026-12-09 16:30:35 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c4f4232523952ae3553d5de8a03779c2fd7d29c7**；相对前次已读提交，根 README 与本课题 README diff 均为空。

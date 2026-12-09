@@ -275,3 +275,121 @@ $$
 In fact the zeroth and logarithmic moments on $U_p$ both vanish by (1), (2) and the first-slot mass computation. Expanding $x^k=\exp(k\log_p x)$ on $U_p$ puts the remaining terms of the integrand in $p^{2(1+v_p(k))}$. Formula (9) transfers this to $u_k$ without any $p$-dependent denominator. Conversely it suffices that (11) hold along an unbounded subsequence $k=(p-1)p^a$. Indeed the integrals of $(x^k-1)/k$ then tend to zero by (9), while uniform convergence on units makes their limit $A_p^{\rm ord}$. Without the extra logarithmic vanishing the same expansion of $x^k-1$ gives the unconditional single factor $1+v_p(k)$ for the valuation.
 
 For perspective the additional ordinary divisibilities of the individual coefficients $u_{6},\ldots,u_{6m}$ demand in total $(3+o(1))m\log m$ in log norm at the marked split places, before any multiplicities from a chosen determinant. The first powers contribute $\sum_{p\le6m,\ p=1\bmod3}\lfloor6m/(p-1)\rfloor\log p$, since $p-1$ is divisible by six there. The fixed-progression prime number theorem and partial summation give the indicated leading term, with a floor error $O(m)$. The additional powers in $v_p(6k)$ contribute $O(m)$ by summing $6m\log p/((p-1)(p-1))$. This count refers to the total exponents prescribed and does not require nonvanishing of each $u_{6k}$. The determinant of the fixed moments $(u_{6i+6j})_{0\le i,j<m}$ has archimedean log size at most $3m^2\log m+O(m^2)$ by (10). Divisibility of a single Mellin derivative on the trivial tame branch supplies no new matrix rank by itself. The arithmetic question is whether (11) fails for infinitely many of these split primes, or another arithmetic input supplies the missing infinitude.
+
+
+## 补证：固定 unary 截面的全曲率递推与惰性角的全部倍数
+
+完整补证原稿见 [来源笔记](../notes/2026-12-09-the-curvature-recurrences-of-the-original-unary-theta-section-and-all-multiples-of-its-supersingular-angle.md)。以下保留全部证明正文。
+
+# The curvature recurrences of the original unary theta section and all multiples of its supersingular angle
+
+Let $U$ be the first elliptic theta section of the identity state for $E:y^2=x^3+225$, with all the old character projectors at $2,3,5$ and the original unit-annulus projector at seven. Use the fixed even pullback, the reduced theta frame and the algebraic differential of [the two integral unary theta measures](../notes/2026-12-09-two-integral-unary-theta-measures-and-the-first-logarithmic-moment-of-the-original-coefficient-225-section.md). On its coordinate curve $C$, write $\mathcal M=\mathcal O(d[O])$ after that pullback, with $d>0$. Choose the equianharmonic model $y^2=x^3+c$ in which the differential is $\nu=dx/(2y)$, over a fixed number field if necessary. Write $z$ for its additive parameter, $D=d/dz$, and
+$$
+                       u_n=(D^nU)(0),\qquad u_0=0 .
+$$
+All local assertions omit a fixed finite set, including ramification of the coefficient field and the divisors of $6cd$ and of the denominators of the fixed data. Normalize $v_p(p)=1$ and denote the local ring of integers by $\mathcal O$. The fixed Hurwitz derivatives $u_n$ are integral at all these places. We use precisely the first-slot divided coefficient $u_{p+1}/(p+1)!$ occurring with the nonzero reference section in [the reduced first Hamilton shell, equations (12) and (13)](../notes/2026-12-09-the-complete-first-hamilton-shell-in-the-connected-theta-group-and-its-reduction-to-a-fixed-space-of-sections.md). The seven cutoff remains in $U$.
+
+At split primes let $a$ be the Hasse invariant in the specified differential, defined by $D^p=aD$ on the reduced function field. At inert primes put
+$$
+             r=p+1,\qquad q=p^2,\qquad
+ \kappa=\binom{(p-1)/2}{(p-2)/3}\,c^{(p+1)/6}\pmod p .
+$$
+This last scalar is a unit. The same sequence satisfies both recurrences for all $n\ge0$:
+$$
+ \begin{aligned}
+ u_{n+p}&= a u_{n+1}\pmod p &&(p\text{ split}),\\
+ u_{n+r}&= d\kappa(n+1)u_n\pmod p &&(p\text{ inert}). 
+ \end{aligned}                                                       \tag{1}
+$$
+
+## The invariant derivative and the two theta curvatures
+
+On $C$ the $p$th iterate of an invariant derivation is again an invariant derivation. Evaluation of Cartier on $\nu$ gives $a=[x^{p-1}](x^3+c)^{(p-1)/2}$, which is zero exactly in the inert case here. Use the convention that $a$ is the scalar before taking the inverse Frobenius on coefficients. In either case $D(D^{p-1}x-ax)=0$. A rational function in the kernel of $D$ is a $p$th power over the perfect residue field. The parenthesis has only its pole at the origin, of order at most $p+1<2p$. A $p$th root would have at most a simple pole there, so it is constant. At split $p$ the character under multiplication of $z$ by a primitive cube root $\omega$ is $\omega^{-(p+1)}=\omega^{-2}$, forcing that constant to vanish. At inert $p$ one obtains $D^{p-1}x=-\kappa$. Indeed
+$$
+                x\nu=x(x^3+c)^{(p-1)/2}\,dx/(2y)^p .
+$$
+Its Cartier coefficient in $\nu$ before taking the inverse Frobenius is precisely the displayed $\kappa$. In this case $\nu$ has zero Cartier operator, so it is $dw$ for a separating rational function over the residue field. Expanding $x$ in the $p$-basis $1,w,\ldots,w^{p-1}$ shows that its coefficient at $w^{p-1}$ is $-D^{p-1}x$. This gives the sign. The same $p$-basis characterization is the usual dual Cartier formula $\langle C\theta,D\rangle^p=\theta(D^p)-D^{p-1}(\theta(D))$, used for $a$ with $\theta=\nu$. See [Quillen's notes on the Cartier operator](https://www.claymath.org/library/Quillen/Working_papers/quillen%201969/1969-23.pdf).
+
+To work in the actual reduced frame take a fixed good odd torsion point $T$ with $T,2T\ne O$, and the local nonvanishing section
+$$
+ S_T(z)=e^{-\bar Tz/A_\Lambda}\sigma(z+T)/\sigma(T),\qquad
+ W=S_T^{2d}/S_{2T}^{d},\qquad W(0)=1 ,
+$$
+where $A_\Lambda=\operatorname{area}(\Lambda)/\pi$. The rational function $U/W$ is regular at $O$. These constructions and the algebraic initial values of $Z_T=D\log S_T$ are given in the unary comparison. Each successive derivative at zero can be computed in the integral differential algebra generated by the translated rational functions, the two $S$ and their inverses, and $Z_T,Z_{2T}$ with $DZ_T=-x(z+T)$. In particular the reduction of a differentiated identity means reduction of these integral expressions. This construction also works after adjoining any of the fixed rotated torsion translates. For any invertible section generator $S$ with $DS=ZS$, the differential-polynomial identity in characteristic $p$ is $D^p S/S=Z^p+D^{p-1}Z$. For example the Bell polynomial for $D^p S/S$ has all its other coefficients divisible by $p$.
+
+Set $L=D^p-aD$. It is a derivation and vanishes on all rational functions of the curve. Put
+$$
+ \Xi_T=Z_T^p-D^{p-2}x(z+T)-a Z_T,\qquad
+ \Xi=2\Xi_T-\Xi_{2T}.
+$$
+The product identity gives $LW=d\Xi W$ and $LU=d\Xi U$. The $D$-derivative of $\Xi_T$ is zero at a split prime and is $\kappa$ at an inert prime. The value $\Xi(0)$ is zero in both cases. Indeed $W(\omega z)/W(z)$ is an elliptic rational function regular and nonzero at zero. Its reduction and successive invariant derivatives are defined away from a fixed finite set, since the identical reduced multipliers cancel and the divisor and rigidification are algebraic. Thus $L$ applied to the ratio is zero. On pullback $D$ acquires $\omega$, and $L$ acquires $\omega^p$ (use $a=0$ at inert primes and $\omega^p=\omega$ at split primes). Evaluation at zero gives $d(\omega^p-1)\Xi(0)=0$. Now apply $D^n$ to $LU=d\Xi U$ at a split prime. At an inert prime apply $D^{n+1}$ and use $D\Xi=\kappa$, $D^2\Xi=0$. This proves (1).
+
+## A unit and a radius in characteristic zero
+
+At an inert prime define the algebraic number
+$$
+ b=p[z^r]\,d\cdot\log(\sigma(z)/z)
+    =-\frac{d}{p+1}[z^{p-1}]x(z).                                    \tag{2}
+$$
+It follows from $D^2\log(\sigma(z)/z)=-x(z)+z^{-2}$. We prove $b=-d\kappa\bmod p$ and give simultaneous integral estimates in every positive degree.
+
+Use $w=x^{-1/2}=z+O(z^2)$, $y=-w^{-3}\sqrt{1+cw^6}$. Then
+$$
+ z(w)=\sum_{i\ge0}\binom{-1/2}{i}\frac{c^i w^{6i+1}}{6i+1},
+ \qquad t=-x/y=\frac{w}{\sqrt{1+cw^6}} .
+$$
+The coefficient of $w^{n-1}$ in $z(w)/w$, for $n=6i+1$, has valuation at least $-\lfloor(n-1)/(q-1)\rfloor$. To see this, if $p\mid n$ then $i\bmod p=(5p-1)/6>p/2$. Doubling $i$ has a base-$p$ carry, so $p$ divides $\binom{2i}{i}$ and also $\binom{-1/2}{i}$ in the local ring. If $v_p(n)=j\ge2$, the inequality $(p^j-1)/(p^2-1)\ge j-1$ gives the assertion; the cases $j=0,1$ are integral. Scaling $z,w$ by an element of valuation $1/(q-1)$ and formally inverting a series with unit tangent proves that all the coefficients of degree $n$ in $w(z)/z$, $z/t(z)$ and $z^2 x(z)$ have valuation at least $-\lfloor n/(q-1)\rfloor$. An unramified coefficient ring for the original series permits the floor after this temporary ramified scaling.
+
+In particular the change between $z$ and $w$ is integral through the terms needed for $[w^0]z^{-p-1}$. In $D^{p-1}x$ the polar term in $z$ is $p!z^{-p-1}$ and does not contribute to the reduced Laurent constant in $w$. All terms of $x$ of degree between zero and $p-2$ have zero $(p-1)$st derivative. Thus $(p-1)![z^{p-1}]x=-\kappa\bmod p$. Wilson's theorem gives (2) with $b=-d\kappa\bmod p$.
+
+Write $\mathfrak L(z)=d\cdot\log(\sigma(z)/z)$. Its nonconstant terms occur only in degrees divisible by six, by the equianharmonic rotation law and the normalization $\sigma'(0)=1$. The second-derivative equation and the preceding radius give
+$$
+ v_p([z^n]\mathfrak L)\ \ge\
+       -\lfloor n/(q-1)\rfloor-v_p(n(n-1))\qquad(n\ge 2).
+$$
+For $n<q-1$ the first possible nonintegral degree is $r$. The next possible one is at least $6p$, by testing the multiples of six for $p\mid n(n-1)$. In that interval the possible denominators divide $p$. For $n\ge q-1$ one has $v_p(n(n-1))\le\log_p n\le 2n/(q-1)$. Scale $z$ by an element of valuation $1/(5(p-1))$. Every nonconstant coefficient of $\mathfrak L-bz^r/p$ in the scaled variable has valuation greater than $1/(p-1)$ for $p\ge17$. Up to the next possible denominator this follows from the minimum positive degree six. For $6p\le n<q-1$ use $6p/(5(p-1))-1>1/(p-1)$, and for $n\ge q-1$ use $n/(5(p-1))-3n/(q-1)\ge(p-14)/5>1/(p-1)$.
+
+The formal exponential of this corrected series is integral on that scaled power-series ring, by the bound for the denominators of $j!$. In the same reduced frame the quotient $U/\sigma^d$ is an elliptic rational function with pole at most $d[O]$ and algebraic Laurent coefficients, by algebraic rigidification and the normalization of $\sigma$. Consequently $h(t)=t^d U/\sigma^d$ is a fixed element of $\mathcal O[[t]]$ outside a fixed finite set. Equivalently compare $\sigma^d$ to $W$ above: the ratio is the algebraic section quotient with prescribed divisor and leading coefficient one at $O$. Since
+$$
+          U(z)=e^{\mathfrak L(z)}(z/t(z))^d h(t(z)),
+$$
+the ordinary Taylor coefficients $w_n$ defined by
+$$
+          e^{-bz^r/p}U(z)=\sum_{n\ge0}w_n z^n
+$$
+satisfy
+$$
+                  v_p(w_n)\ge-\lfloor n/(5(p-1))\rfloor.               \tag{3}
+$$
+In particular $w_0=0$ and $w_r=u_r/r!$.
+
+## One integral interpolation at the original angle
+
+For the falling factorial $(Y)_j=Y(Y-1)\cdots(Y-j+1)$ with $(Y)_0=1$, put
+$$
+        N_p(X)=\sum_{l\ge1}(X-1)_{l-1}(p/b)^{l-1}w_{lr}.             \tag{4}
+$$
+This is an element of the restricted power-series ring $\mathcal O\langle X\rangle$. Indeed the Gauss valuation of the $l$th summand is at least $l-1-\lfloor l(p+1)/(5(p-1))\rfloor$, which tends to infinity. It is at least one for $l\ge2$ and at least two for $l\ge3$. Therefore
+$$
+ N_p(X)\equiv\frac{u_r}{r!}+(X-1)(p/b)w_{2r}\pmod {p^2}.             \tag{5}
+$$
+This congruence is coefficientwise, including at nonpositive $p$-adic integers. For every integer $a\ge1$ the following identity is exact:
+$$
+            N_p(a)=\frac{p^{a-1}(a-1)!}{b^{a-1}(ar)!}\ u_{ar}.       \tag{6}
+$$
+In fact multiplying $\sum w_nz^n$ by $\exp(bz^r/p)$ gives $u_{ar}/(ar)!=\sum_{l=1}^a w_{lr}(b/p)^{a-l}/(a-l)!$ because $w_0=0$. This proves (6), including multiples $a$ divisible by $p$ and all their factorials. At the first $p-1$ integers it also gives the simpler unscaled relation
+$$
+        u_{ar}/p\equiv a\,a!\,(d\kappa)^{a-1}\,(u_r/p)\pmod p
+               \qquad(1\le a<p),                                    \tag{7}
+$$
+since $(ar)!/p^a\equiv(-1)^a(a!)^2$ and $r!/p\equiv-1$.
+
+At all the sufficiently large inert primes covered by the Hamilton first-shell comparison, an infinite usual $p$-primary group forces $w_r\equiv0\bmod p$. Hence it forces the simultaneous bound
+$$
+       v_p(u_{a(p+1)})\ \ge\
+            v_p((a(p+1))!)-a+2-v_p((a-1)!)
+                    \qquad(a\ge1).                                  \tag{8}
+$$
+If $w_r$ is a unit, equality holds with $-a+1$ in place of $-a+2$ for every $a$, and the usual primary group is finite. Both assertions follow by reducing (4) modulo $p$ and using (6). In particular a unit in the normalization (6) at even one multiple reads the original divided Hamilton coefficient. Its normalized values as $a=p^h$ tend to $N_p(0)$ by restricted convergence. Formula (5) gives the next digit of that limit, with both terms and their signs.
+
+At an ordinary prime the logarithmic integral on the original first slot has its own all-multiples implication $v_p(u_{a(p-1)})\ge2(1+v_p(a))$ when the usual primary group is infinite, as proved using the full unit measure in the linked unary theorem. At an inert prime formula (8) uses the actual angle $p+1$ in that same fixed characteristic-zero sequence. The neighboring residue classes in (1) instead propagate their own low-weight initial values. Determining whether the divided coefficient at angle $p+1$ is a unit for infinitely many inert primes, or the ordinary moment bound fails for infinitely many split primes, remains open.
