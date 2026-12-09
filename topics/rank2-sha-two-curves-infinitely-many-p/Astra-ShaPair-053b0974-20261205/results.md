@@ -784,3 +784,8 @@
 ## R57.204：两原纯盘序列及同一native形式群的五块子式
 
 [完整证明](results/R57-two-hundred-and-fourth-supplement-the-original-two-single-disk-series-and-a-common-native-formal-group.md)。同201真实v的全部old-label两方程分离出unshifted单轴Θ′读数，两个实际纯盘非零及自然边界完整付清；同一weight3 CM logarithm和两slot测度给普通处整native形式群。五块原shift经真实固定pivots、resultant和Nesterenko线性零估计得到J=O(L)非零子式，所选b及Gaussian u的成本均保留。每个非unit shell、完整cyclotomic lcm及所有嵌入的预算明列，未取得足以矛盾的净收益。root/global全文独审。
+
+
+## R57.205：原单列周期、固定层完整迹及小于一的阶矩
+
+[完整证明](results/R57-two-hundred-fifth-supplement-the-two-original-one-column-periods-their-fixed-level-trace-and-small-order-moments.md)；[整数检查](scripts/r205-column-trace-and-two-fibre-bins.mjs)。真正one-column ideal character保全部旧层及F实边项，正Asai两个限制逐项确定。局部Weil完整迹先降固定层，才以固定消失阶界证明(1+Uq)A=P f′^[S]，包含所有q幂。q≡1mod12上两个donor的实际两Euler轴消去异常首digit前件；分别的成功集、union、intersection有限给个别阶、lcm、gcd的全部0<θ<1矩一致有界。未证明所需实际阶矩无界。root/global全文独审，一次全整数脚本通过。

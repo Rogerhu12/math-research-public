@@ -190,3 +190,8 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 ## After R57.204: the five-block native minor is now proved
 
 The exact unshifted original first-moment reader, two nonzero pure-disk series and common native logarithm are proved. Five actual shifted blocks have a nonzero minor within J=O(L) for the given dilation, using a separately paid Gaussian scale. The full nonunit shell and all finite and archimedean costs are included. The cyclotomic common denominator may cost order LJ² log b, while the demonstrated good-prime gain is only order LJ log J. Prove a sharper bound for the same actual determinant or obtain a different original first-moment nonvanishing input. Neither the common-denominator upper bound nor a change from X shifts to logarithmic shifts may be used to claim a net contradiction.
+
+
+## After R57.205: prove growth of the actual small order moments
+
+The complete one-column relative-ideal formula and full fixed-level trace are proved, including the real boundary and q-power terms. On q=1 mod12, a surviving first digit implies the corresponding whole usual primary group is zero even without the old donor-unit exception: the singular donor has augmentation order at least two. Finitely many successful study primes therefore force bounded means of the actual order raised to every exponent 0<theta<1. The same holds for the lcm under a finite union, and the gcd under a finite intersection, of successful sets. Prove an unbounded moment of one of these actual full products. A nonzero Fourier component or a fixed-level scalar identity does not supply this bound.
