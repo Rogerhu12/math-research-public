@@ -366,3 +366,56 @@ R633正式7af1e410bbeb877b43ee27e5bc1767aa1b048807，最终run48308409223/art162
 R628原stencil同场吸收正式63fc5bc8，最新真T1/细Z/同裸库正式6fccdc39b0b502e1123e12b4ec06c188451cd16b；完整原R596集合Gr<8.422551e−14、δξ<5.356319e−9、场4.220908e−9、held4.240191e−9。旧aux未重扣；较窄选点集合不替全部原选择。后续1eaf8957db4a9826935cc94e29685bdbe9ea6e08/da7e091c78cf5321a3b26ce8afd249e54a125fcd消费原512signed和五泡/两q/phase，保15个原输入身份与续存；无重解PDE。
 
 北新源a08f573f34e5666541325b4ca1b8348c1562068c、全文cb4d7d75dddaf8cd4e6023db982e6a4c303b3cc3，root/global各独跑19有理门全过，源4332B。β=.499插值，单jump双角saw<320，全物理Aint<2.733/Bint<5423/Vjump<5.6e−7；整两路径fractional<620、ordinary<2.312，完整非零returns被端点有序价统付。压后原relative increment三逆<2.195/.930/.650；尚未据此声称整Cayley、零模或全边界逆。
+
+
+## 2026-12-09 14:18 UTC：全帽、实际有限索引和原源完整扩张
+
+所有下列实际partial checkout/pull --rebase后的规则blob仍为根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；执行agent逐次亲读。root亲读13:36 audit、13:45 pure与本轮14:16七源audit全部规则日志，下一root实际pull最迟15:16 UTC。
+
+| 实际UTC | HEAD | run / job | 已做事项 |
+|---|---|---|---|
+| 13:24:29.565680131 | e0c04133fb309995dbe1a02abf24fef4f5b48785 | 48311909823 / 148331008398 | 原512七个完整有号源作用 |
+| 13:32:48.144390861 | 2de2e8d5acb82ae639df72efbc4b7ba4d9359be8 | 48313442898 / 148336402309 | 原Gauss在两真实whole wave的直接作用 |
+| 13:36:36.675610 | bd5fd60bbe92c1261ab4e16f7d3f3487f9dc77ba | 48314155030 / 148338933150 | 首四个有理验证器独立CI |
+| 13:43:12.255884288 | 47b5decb81a895d1e25054f22459166c2c278a82 | 48315401036 / 148343320810 | 同真实W的puregauge协方差及完整原源 |
+| 13:45:06.523424 | 2ea244e196ddf43102d3dbb209f812399ed7b5c6 | 48227060959 / 148344603102 | CAS后root立即实际再pull |
+| 13:46:18.615788613 | e67f5ac81c17957124c79638ac02b4fb2fbb3757 | 48315990900 / 148345395724 | 完整R633原源pulse chart成功 |
+| 13:54:57.672465841 | f6c050a7102b3aab2d3306aa2f3ac62d08162e75 | 48317587820 / 148351061863 | 真q的有序二次observer |
+| 14:03:41.535308236 | eb17c1b63cf40f2c4bab68f23f288ad6481693d7 | 48319278969 / 148357048289 | 两真whole wave的材料H1及全部参数回代 |
+| 14:16:26.064805 | 68f7fa8267481980cffbbdee6fd702e4ba5440ce | 48321813157 / 148366073070 | 七有理源与三实际有限索引均成功 |
+
+13:44 amp新consumer首笔CAS409，实际main718a9b1cba87ba169b450c56f71f34f99d842510、期望af59c1d7dbd94171419725a520dee93e7dcb5614；0/2写入。root暂停写并立即触发上述真实pull，双方亲读双规无差异后f0ce0284/e67f5ac8重推成功。native于13:34:52仍回执行环境不可用，真实Git与科学继续在Actions。13:45:08.806978容量实treeb00b031f1cdb6420697ce3fd0196cf34969b6eb9为199032744B、剩967256B，此后新增另计。此前639a130e保留102相对Git链接及全部原字节，不删科学结果。
+
+### 本轮独立重放与完整索引
+
+工作流68f7fa8267481980cffbbdee6fd702e4ba5440ce从main实际pull后按原blob核规则；七个独立node入口全部returncode0。前四个包括23门buffer、19门全非零、23门全角含mean和4套宽轮廓筛。新全帽分带22门、独立辅助切5套、完整帽消去3套/9门全过。
+
+| 源 | Git blob | SHA256 |
+|---|---|---|
+| buffered northern | 71f323b61519ba8423c0ce3119217d6810e1ea09 | df76a956574e867dd58ff21f754a341fed7c3d63c23fe7e36ba8e845369850f7 |
+| all nonzero northern | c38d34916b984b705cd1ed9733e4539285f28012 | 7cc8b2e154e07fb6180ca03f15dcfe03af69c5a4e53faf905dcf899e4600d1e3 |
+| all angular northern | 75cbe8c227e2fb0b9c842ab7e3e6e0407d473106 | 225d25581b985c8256eb50dd5d59a89e351e50342b986a1bee15f68137b9c38a |
+| wide physical rectangles | c69afff9b03e95e8cb9ffb40584d99045f3ecf23 | 1535b871744f80ee0d732a2c58741d7208875afa285395ccd2153093c7d4622d |
+| complete cap bands | ca5c4c2b996323b58297f34c8d477d7fb35e70d9 | bb7d9ad647fe684276ca625184b742eabe86aca01b97bace5cb64d15cb6f848d |
+| asymmetric auxiliary cuts | 01cc14d4225c6b57df31f96f40c6598052fb1eb4 | 67c8fec0a8d6455a8788655a4e1353da3fee0d3c4b9cbe90a698cb24c4be9eb7 |
+| whole caps before exterior | 99a49203f6ebc9a0bc460a2394529041ace85dcc | a61d10b36ace1de59404fb50e05c4370270cd692af42d6e71389ce961b9a55ab |
+
+三次真实--emit-finite消费同完整sieve，分别有91313、92007、96855个slow指数；每表独立检查严格递增、首0、末281081592480598，无遗漏或重复。追加原参数16η/κ/ξ后完整维91316/92010/96858。表本身和全部stdout在工件，不入Git大数组：
+
+| 工件成员 | SHA256 |
+|---|---|
+| finite-indices-0.txt | d01e7dda0a2e7969672087d28b7055a247e983392f261485a1ca846036c9fd81 |
+| finite-indices-1.txt | 360cadaf40fd92bb2dd1a62a3a59696271bc71b29d1ccb7253931f5f54cce1ee |
+| finite-indices-2.txt | 2526c66904ba3b6516eced635f0344bca79dd85ca68d142c06e6f82e7d292f16 |
+
+run48321813157/job148366073070，art16292799209，730828B，ZIP4821948ba0f9ddf5d47ca8ced99cbc677c76bfac2310a38ca3d0d7768dce5b15，续至2026-12-16。正式b28ff7e7+cap342287bf保完整极帽、零模归一、全双帽shell对；三外部逆<39.321250/22.333681/10.836720。真正剩余有限矩阵尚无逆；本次通过不作该逆的声明。
+
+### 真实原源与强域边界
+
+R628正式a32d1922完整七个有号作用保原512+3607和所有原导数选择；2e7c5aab采用同ρ负ray9见证内的真2×2gauge协方差，Aγ<.068610431，全Γ_f<5.587302e−14、Γ_post<6.035906e−14、δξ<1.503783e−9、355+16ηκ product<2.533495e−9、含held<2.538909e−9。run48315401036/art16290828631，ZIPda552e717f827678ccc7ec06fc70594dc8214d5816ed4dc96b2e03b2d31b397e。七作用原15输入包续16291076064至12/16，ZIP06c459149c6c55926cf9c3a170c997848488cd27c30b7e359184e69623872873。
+
+R633原源首全N_A[H]测量正式dbd6f3c8；更紧同源分sector及四精确角点正式f28ee742使‖f*‖<4.315422e−15、‖y‖<6.48859e−11、|δξ_ext|<4.322623e−8、|ξ*+δξ_ext|<2.132127e−7<2.171e−7，chart余>3.8873e−9。run48315990900/art16291821139，JSONb8a5de84a309cacd8e3241f9d77a48c7897b1e0459fe897f464631ddc9185c8a、ZIP348ce8bf17be803204ea3e413dfd727995b0eb7c05eb25ac0e6faa4490d6610a。
+
+R633正式e3f616e5全正翼+负带F/R材料H1<4.521937/2.478609，原源完整回代含held H1<1.062317e−7，|δ16η|<3.683149e−12、|δκ|<6.103877e−14。run48319278969/art16292951970，JSONa6e8866022d7a32568444be367d8d2d6c9d986f0f3442cc0ca25f5e6a2a3d7a3、ZIP955f6e1c7e8427c0f609c31a5861290079ac63a482fa45cd120442d080f09987。真实高尾用原物理θ变形付价；未把退化energy当H1。
+
+原P7只有B0/B7按格回填，尚无全格C²；高角径导跳不能由P355低回代消去。全3930格的精确有理接缝与四内控Hermite修正正继续，所有root和强范费用必须保。R628有序真q observer正式d6a404f2两归一二次<1.201819e−14/1.296590e−14，仍超原单位源约4.6k/5.0k，非Newton闭。run48317587820/art16292756124，ZIP398d13a62618d0b3253cab3f31bc5e7beb772475f914de6b5caa01c19cdfa023。接同源完整反应及真软带非共振，不能把6.321e−8见证更新充作未证全谱隙。
