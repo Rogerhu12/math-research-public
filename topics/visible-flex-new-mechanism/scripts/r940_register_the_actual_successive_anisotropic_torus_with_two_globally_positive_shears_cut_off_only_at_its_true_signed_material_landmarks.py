@@ -96,6 +96,14 @@ def det_margin(coef,R):
 def main():
     ctx.prec=180;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     K,ts,origin,proof,cache,number=parent()
+    from spatial_quadratic_world import apply_movie
+    quad=json.loads((p/'actual_spatially_quadratic_world_with_true_markers_tube_and_complete_period_spectrum.json').read_text())
+    quad_data=np.load(p/'complete_quadratic_world_step_and_all_real_harmonic_matrices.npz')
+    which=quad['selected'] if quad['accepted'] else quad['physically_qualified']
+    if which is not None:
+        tag='selected_coefficients' if quad['accepted'] else 'qualified_coefficients'
+        K=apply_movie(K,quad_data[tag])
+        proof=quad['endpoint_proof'] if quad['accepted'] else quad['qualified_endpoints']
     read=lambda n:np.load(p/n)
     f,source,_,_,_,_=receiver(read)
     u=read('feasible_jet_entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz')
@@ -138,6 +146,6 @@ def main():
     np.savez_compressed(o/'positive_anchored_material_layers_on_the_actual_returned_torus.npz',
         **fields,held=held,before=before,after=cur,labels=marks.labels,mask_radius=marks.radius,denominator=CDEN)
     report(o,'positive_time_dependent_shears_preserving_all_signed_motion_witnesses_on_the_actual_continued_world.json',
-        dict(parent_steps=number,held=len(held),mask_radius=marks.radius,labels=marks.labels,physical_endpoint_proof=proof,
+        dict(parent_steps=number,quadratic_world=which,held=len(held),mask_radius=marks.radius,labels=marks.labels,physical_endpoint_proof=proof,
              history=hist,before=float(before.max()),after=float(cur.max())))
 if __name__=='__main__':main()
