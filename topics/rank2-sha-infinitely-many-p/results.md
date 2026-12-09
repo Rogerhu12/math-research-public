@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1513（原Hamilton余数的单一固定旧指数与真实深射线Kummer比较）**。原全旧射线上真实Hamilton余数因原全局单位与物理对合而为144次幂。若成功研究素数只有有限个，一致小矩尾界及有限CRT给正密度辅助素数，其余数阶整除仅由固定旧模数决定的 m/gcd(m,144)，该指数不依赖未知例外集合。另在原深辅助射线上，以真局部惯性和赋值满秩子式证明固定代数数的Kummer指标可独立任取，而原Hamilton指标已被原范数关系强制深整除。固定指数关系的零密度或原余数阶的实际下界仍待证明。[完整证明](results/R1513-one-fixed-old-exponent-for-the-native-hamilton-residue-and-its-deep-kummer-comparison.md)。
+
 - **R1512（纯全纯值的通常Selmer下界及原648旧标上的两个显式余数）**。在真实Honda参数与原椭圆单位上构造积分全纯系数行；完整范数关系使这些行在指定深度与原有限Kummer行同余，故出版basic-element方阵给通常Selmer下界。两次Cartier下降及原90等分多项式的zeta值，把首四个Honda读数化为同一648旧标上的有限和；其中前两项无条件为零，后二项任一非零即推出整个通常 Sha 主部为零。高阶非零不能代替这两项；它们在无穷研究素数上不同时为零仍待证明。[完整证明](results/R1512-pure-holomorphic-selmer-bounds-and-two-explicit-residues-over-the-original-648-marks.md)。
 
 - **R1511（保原全部旧标的真实超奇异同源及其非零移动二次读数）**。核定原超奇异最大整环及首个素于30的混合自返次数 $(p+4)/3$，保留三条循环核在2、3、5处的完整旧字符与较低导子分量。Lader的实际变形作用给零常数、零首两角项输入的移动二次项为次数小于 $p$ 的显式多项式，其 $f_6$ 系数为单位。用原旧标上逐点恒等、次数 $O(p)$ 的真实循环同源及严格反平均，证明至少一个原未平均输入的移动二次读数非零。该读数属于完整提升核的Robert范数；商的特征零CM导子确随同源次数改变。仍须证明它能回到原native signed二次项，当前未把两者等同。[完整证明](results/R1511-native-old-mark-preserving-supersingular-isogenies-with-a-nonzero-moved-quadratic-read.md)。
