@@ -157,3 +157,6 @@
 - [宽过渡新腰及两格完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)：48285914252；2048真末Gram9.389e−12/焦.762948，严格条件材幅>3.10238；C已接完整正帽，仍非全闭g。
 
 - [第16环面独立304时×3120材及全时对下界](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)。
+
+- [双侧真实cut半径、固定面积的最佳偏移、可放开的真初径，以及旧末态相似全类16.4438ppm门](results/R940-the-midpoint-of-the-two-directed-cut-radii-maximizes-thickness-at-prescribed-area-on-every-parallel-torus.md)。
+- [四次实际法向物形更新与十二个归一面积谐幅、等面积焦球和真实三Gram](results/R940-four-physical-normal-updates-on-the-rolling-torus-reduce-the-harmonic-period-spread-and-test-twelve-normalized-area-amplitudes.md)。
