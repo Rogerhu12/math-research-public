@@ -1,12 +1,12 @@
 {
   "session": "Astra-new-mechanism-4fe8b2c7-20261202",
-  "operation": "Continue the same authorized session: the actual wide Morse head and full backward fields, the true complete cap/common-metric continuation, and the genuinely equal-area thick torus with fixed material witnesses.",
-  "native_launch_utc": "2026-12-09 16:23:00 UTC",
+  "operation": "Continue the same authorized session: the actual compact free cylindrical waist and its nonlinear common-metric continuation, the corrected regular-pole whole-cap extension, and the genuinely equal-area thick torus with new physical endpoints.",
+  "native_launch_utc": "2026-12-09 20:11:00 UTC",
   "every_seconds": 1200,
   "finite_run_minutes": 320,
   "retired_only_after_new_successful_actual_dual_pull": {
-    "run": 48300708587,
-    "trigger": "7d49136d4b1c9e851b3d4cd2fe34224aea353c84"
+    "run": 48348099835,
+    "trigger": "ef3884a99d6aa03dab461cad3ee055530c426ee0"
   },
   "sources": {
     "sync": "8ae463c06bf8fdf99efad161607c810b014f2255",
