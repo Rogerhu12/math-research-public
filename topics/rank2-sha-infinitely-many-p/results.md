@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1548（严格像的 projective Kummer 实现与全局范数）**。将原长度 b_p n-min(e,n) 的严格像整地嵌入较小 projective compositum 上 θ^{-1} Kummer 子模，不因 p 指数 restriction 丢失。标量反演使全非循环 translation 扩张的 Hasse norm 与 weak-approximation 障碍均为偶部，故原奇严格 Kummer 类有真正全局 norm 代表且原像在 Σ 全为 N次方；剩余为 Σ 外除子 N整倍的独立类群问题。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
 - **R1547（原 Fourier 边界值与同一 CM 谱分布）**。原始未平均系数等于特定五个 Hecke 因子的精确 w=0 边界值；完整共尾理想层的 unit 概率和给出真正 conductor-dependent congruence。宽度 1/log N 的谱平均在每个固定频率准确等于非零有限因子和，并以统一频率多项式界收敛到同一原 χ 的 CM 分布。明确区分此平均与原 w=0 点值，且排除不适用的反分圆正性槽。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
 
 - **R1546（普通单边分歧除点塔上的临界值整性）**。重新支付 Eisenstein–Kronecker integral cocycle 中的分歧因子：$\det M/\sqrt{|\mathrm{disc}F|}$ 在标记位的赋值恰为负半个共轭侧 discriminant 指数；$l=1$ 时 codifferent 的多项式幂消失。固定点的 $\pi$ 除点及 torsion 塔在共轭侧不分歧，全部大辅助 conductor Euler 和 smoothing 因子可显式选择，遂有 $v_\pi Z_{Y_{\pi,n}}\ge0$、$v_\pi Z_{V_{\pi,n}}\ge-n$，原 CM 周期不改精度。它们是实际下赋值界，尚未当作比值上界或通常 Sha 有限性。[完整证明](results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md)。
