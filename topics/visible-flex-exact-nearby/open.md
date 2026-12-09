@@ -36,7 +36,7 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 
 [原源相关重价](notes/2026-12-09-e68bc6c3-R628-correlated-source-and-continuous-response.md)136c1a32与[已知C²袖真算子回添](notes/2026-12-09-e68bc6c3-R628-corrected-comparison-trial-on-the-original-collars.md)f3fa8fda保持同一个实际R628解，完整Z<5.498117e−16、G_r<1.548277e−13、|δξ|<9.483419e−9、|δη|<1.279443e−12、含held field H1<7.480287e−9。两q完整归一二次降至9.828e−13/9.224e−13，仍远大于初始动作，不能称收缩。普通源主费现为原force模型、两真cut及剩ordinary；继续测其真实相关量及完整B⁻¹r，不重已知五场。
 
-[24个真实轨道点的平均](notes/2026-12-09-e68bc6c3-R626-orbit-average-on-the-actual-locked-response.md)fc0b861b/82ab50fb已给同点|a*|<1.97e−6，环带height<2.274e−6及其余三R494门；固定g/允许两aligned clock的五槽1e−8邻域内|a|<3.35e−6/4.06e−6，并给完整四几何容限。这个真实phase及几何邻域不再open。定量新共轭、完整Gauss逆、非均值原式及全局常数所改的两帽raw仍独立，不能沿用原1.22e−15余源。
+[24个真实轨道点的平均](notes/2026-12-09-e68bc6c3-R626-orbit-average-on-the-actual-locked-response.md)fc0b861b/82ab50fb已给同点|a*|<1.97e−6，环带height<2.274e−6及其余三R494门；固定g/允许两aligned clock的五槽1e−8邻域内|a|<3.35e−6/4.06e−6，并给完整四几何容限。这个真实phase及几何邻域不再open。其后的[R632同点联合约束](results/R632-simultaneous-rotation-and-area-on-the-closed-material-response.md) eb177584/f6c6bfa以χ/φ紧支正域过渡，已同时取得真实phase/面积mean、原两帽/接收领及两gauge；没有全局常数破坏帽的问题。固定g*的明确小邻域和raw领源|〈f〉|≤5e−8也同过，两个唯一连续selector可从degree中消去。真正非均值raw、完整Gauss逆/非零余finite度与uniform球仍待；原1.22e−15不迁到新点。
 
 ## 3. Uniform强非线性与原raw零
 
@@ -55,3 +55,9 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 [同解析带双真开握](notes/2026-12-08-e68bc6c3-R473-fixed-angular-strip-grip-forcing.md)已给双Cauchy和同时Schauder接口；仍须在完整非轴对称闭零上实现其regular-cap小源连续求解器与统一几何管。[finite degree×双握](notes/2026-12-08-e68bc6c3-R473-simultaneous-grips-from-a-finite-matching-degree.md)需真实非零有限度及整个零集上的同带donor，两者尚开。
 
 最终以相反材料/空间旋转在同一固定g构造全时族；各时精确等距嵌入、全seam C²、族C²连续，两真极开片与R576三个不等标记全时逐点固定。R576后得到同一个最终g，不预称仍旋转对称。必须同时兑现diamF₀(H)≥.2D、未配准整像Hausdorff≥.05D、模全部Euclid含反射δE>0、全时reach≥.03D。旧R489/R494的D<4.212、Hausdorff>.21080102、reach≥1/7.5须证适用于此同一最终族。未达到README全部标准就接着做；阶段结果、环境故障、时长、限额和推送拒绝不作收尾理由。
+
+## 09:30接续：现在保留的完整匹配与联合约束缺口
+
+[R632](results/R632-simultaneous-rotation-and-area-on-the-closed-material-response.md)已在实际闭C²响应上给同g*的a<1.38e−6、e<.99e−6，四R494代价<2.68e−6/.00002128/.01249/5.6e−12；五负槽1e−9、全闭height/grad1e−8与环Hess .01的邻域中a/e<1.53e−6/1.14e−6。原R473 receiving领内χ=φ=0，故小强制源也同时保Cauchy数据，明确|〈f〉|≤5e−8。面积修正对已修phase的M=w²(F−f)是精确斜投影，H1′放大<192。剩余是该切片上的完整非均值方程与真实连续小源solver/非零finite度，不能仍把两个全局约束或帽兼容列为缺口。
+
+[R623真根材料价](notes/2026-12-09-e68bc6c3-R623-measured-turning-corrections-and-their-signed-inverse-actions.md)55071b58及[共享有号角点/真源行](notes/2026-12-09-e68bc6c3-R623-signed-witness-corners-and-the-native-turning-rows.md)5f812646已使原R=2.1e−6权与两有号见证合法共用；两端det均严格正，原−B_bz的行误W²降至3.365786e−15/6.691362e−15。全部8被动交叉先组合再取两端，窄signed自积不当绝对能量。还须同账完整正翼、负域、真cut、参数/phase和Z。实际2×2 S非对称，两个ray正负必须再付反对称交项才可推出det非零；即便完成该2×2，R619其余finite与所有历史仍独立。
