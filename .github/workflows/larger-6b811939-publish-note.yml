@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 9c095d80b197c0e849ebb97cd2feb32df01e8771
+      LARGER_EDIT_BLOB: a7087d0d8b0732b59406af71148ca8e8df44c29a
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -95,7 +95,7 @@ jobs:
               print("ORIGINAL_ARTIFACT_INPUT",name,len(data),digest,item["content_blob"])
           if original_artifacts:
               pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
-          paths=[e["path"] for e in obj["files"]]+[obj["append"]["path"]]
+          paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
           assert len(paths)==len(set(paths))
           subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
           changes=[]
@@ -113,6 +113,25 @@ jobs:
               new=expand(file_content(e,old)).encode()
               assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
               changes.append((p,old,new))
+          deletion_names=set()
+          def verify_archived_entry(e):
+              p=e["path"]
+              assert p.startswith("topics/visible-flex-larger-amplitude/") and ".." not in p.split("/")
+              assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("ARCHIVE_CHANGED",p)
+              entry=git("ls-tree","origin/main","--",p).decode().split()
+              assert entry[0]=="100644" and entry[1]=="blob",("ARCHIVE_MODE",p)
+              data=git("show","origin/main:"+p)
+              assert len(data)==e["bytes"] and hashlib.sha256(data).hexdigest()==e["sha256"],("ARCHIVE_IDENTITY",p)
+              return data
+          for e in obj.get("retained_sources",[]):
+              verify_archived_entry(e)
+          for e in obj.get("delete_files",[]):
+              data=verify_archived_entry(e)
+              assert e["canonical"] in {v["path"] for v in obj.get("retained_sources",[])}
+              target=next(v for v in obj["retained_sources"] if v["path"]==e["canonical"])
+              assert e["sha"]==target["sha"] and e["sha256"]==target["sha256"] and e["bytes"]==target["bytes"]
+              deletion_names.add(e["path"]);changes.append((e["path"],data,b""))
+              print("VERIFIED_DUPLICATE_REMOVAL",e["path"],len(data),e["sha"])
           a=obj["append"]
           old=git("show","origin/main:"+a["path"])
           addition=expand(a["content"])
@@ -125,8 +144,13 @@ jobs:
           assert after<=200000000
           pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(after)+"\n")
           for p,o,n in changes:
-              path=pathlib.Path(p);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
-              print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
+              path=pathlib.Path(p)
+              if p in deletion_names:
+                  path.unlink()
+                  print("DELETE_DUPLICATE",p,len(o))
+              else:
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
+                  print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
           reader_seen=set()
           changed_paths={e["path"] for e in obj["files"]}
           def materialize_reader(name):
