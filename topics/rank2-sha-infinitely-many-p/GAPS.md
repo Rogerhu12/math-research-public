@@ -1,17 +1,25 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1495及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1498及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1496–R1498：已完成的原Miller比较、固定壳范数及全部平移零分量
+
+R1496把原$(7)$平滑Robert首导的完整两根式整下降到$B_n=K(\mathfrak f p^n)D_n$，在辅助惯素数保留恰好的$p$进余量和真正两点平移。其首邻Vélu范数的常数逐配对消去，得到完整带$\chi$权的old标Miller乘积。第一层的$i$重数主除子经Weil互反给出原首导的完整剩余；没有丢掉一个$p$次幂，也没有将单项替代全乘积。须证这一个指定乘积在无穷研究$p$处非幂。[R1496](results/R1496-the-marked-inert-robert-residue-and-its-first-isogeny-miller-formula.md)
+
+R1497选一个固定原Hamilton壳及其private分裂理想，证明在原$E_{225}$上同源范数商精确等于Robert函数及两old拉回的非零整数次幂。右$\mu_6$轨道及范数固定性消去全部常数，原导子在$2,\delta$的primitive惯性逐项杀去两old拉回。因此同一$T_pE$系统及其有限两根式域均被恢复，除有限研究素数后无$t$或$p$损失。固定壳非平凡的private赋值仍未判定原首导非零。其BFK/BKT单位矩另准确读取原切值$\log_p V_N$，只使用已经付清的$\mathbf G_m$ Tate比较。[R1497](results/R1497-a-fixed-hamilton-shell-recovers-the-original-robert-system.md)
+
+R1498在原完整有限相位下证明两图所有平移椭圆零分量：两图共有$27$条轴纤维，$H_S$在其中$3$条为二重；$H_X$另有且仅有$3$条斜纤维。原两bad条件在这些实际old标上保持。除去真sigma因子后，两余截面都没有任何平移椭圆分量，且原点阶四；普通积分germ给所有深度的完整加法Fourier零点和精确赋值。在exact conductor $p^n$的一个完整primitive Galois轨上，原theta逆和轨idempotent都恰需$p^{n+1}$整分母。剩余工作是找到保留原乘法log条件的算术作用，不能直接用任意加法平移。[R1498](results/R1498-all-translated-elliptic-components-and-the-exact-primitive-fourier-inverse.md)
+
+正在核查的新正面输入包括：以固定Mordell–Weil点和完整导子$90$标记的除法多项式符号，供给正密度研究$p$上的精确$p^j$阶惯性约化；将原局部二阶导数写成研究$p$处的显式双根式；在完整primitive Fourier带上控制逆算子及其实际需要的平移。它们尚未提供无穷研究$p$的目标非零结论。
 
 ## R1494–R1495：已经取得的实际首导与条件坐标
 
 R1494在原AH-II全局椭圆单位上完成了整除和标记比较：$z=tZ$，且无论通常Selmer余维是否多出Sha方向，$Z_0$始终在真实strict Mordell–Weil直线上。若多出方向则整个$Z_0$为零；否则其系数为原Rubin二阶项除以已证非零的指定混合高度。两个显式Robert乘积的联合根式域精确等于这个**原首导**两点组合的除法域，次数为$p^{2\max(n-v_p(d),0)}$。实际辅助素数处的两个幂剩余读取同一个$d$。下一待证点是原乘积在无穷研究$p$处不是所有层的幂；原始Mordell–Weil组合自身的除法域满射已经证明，不能替代此点。[R1494](results/R1494-the-global-robert-derivative-and-its-actual-two-point-division-fields.md)
 
 R1495给原列塔的真实ordinary算子和全部系数权重。完整旧图落在单一projective CM轨道，且固定旧纤维上的每个实际等型代表保留原条件首阶；这只比较同一个研究参数处的值。两变量完整条件给积分$I^2$，近对角转动的误差无有限Fourier额外分母。与此同时，原$H_X$全部可能补方向仅$(0,1),(2,1)$，原$H_S$仅$(0,1)$；完整条件对数再强制没有非零shear，包括任意中心标量。须构造能控制别的实际旧状态的算术关系，不能由CM等型或原条件自行断言任意旋转仍消失。[R1495](results/R1495-the-native-ordinary-column-tower-and-its-complete-vanishing-charts.md)
-
-现正在逐字核查的三个后续构造是：固定private理想范数将原有理函数精确送到同一Robert单位；Robert首导的有限层式降到首邻Vélu曲线的固定old标Miller函数；所有平移椭圆零分量分解后余截面的真实有限层Fourier分母。它们尚未登记为已证，也尚未提供无穷研究$p$的非零命题。
 
 ## R1488–R1493之后优先支付的原分量非零
 
