@@ -10,6 +10,8 @@
 
 三组物形各自无法在任何材料对应下拥有完全相同的初末度量。这个不变量依赖度量的导数，由这些区间不能推出逐点 Gram 误差的 ppm 下界。[后续两端抛物区环境场](R940-both-endpoints-of-the-actual-torus-move-near-their-parabolic-curves-before-their-two-material-markers-are-reassigned.md)改变实体。表中区间只属于列明的旧输入。
 
+固定这两个紧致端面时，还可排除通过不断换材料坐标而把误差趋零。若有误差 $\varepsilon_j\to0$ 的匹配，两个内距空间之间相应双 Lipschitz 常数至多 $\sqrt{(1+\varepsilon_j)/(1-\varepsilon_j)}$。由紧性取一致收敛子列，其极限保全部距离且满射，成为内在等距，与上表矛盾。因此每一列出的旧端态对有正的最优误差下界；此紧性证明不给出该下界的 ppm 数值。
+
 令 $C=F_u\times F_v$，$D=C\cdot C$，并令 $(a,b,c)=C\cdot(F_{uu},F_{uv},F_{vv})$。每一材料子块实际积分 $[(b^2-ac)/(D\sqrt D)]_+$。完整有向 Bernstein 细分核先围住面积元与物理六喷，然后积累非负函数的区间和。对正则法向平行面，$K\,dA$ 作为带号曲率测度保持；受检查的距离严格小于原场可用法管。后接环境映射时，原有二阶切分量的变化仍进入新物的切空间，因而在这项法二形积分中可以用原二阶法分量。两端最后一层紧支修正的系数均逐项为零。总计初 16,358,323 叶、末 83,715,176 叶；八个分部宽度警报均为零，最大深度 19。
 
 原生 48157446474，唯一触发 `f9daaac5f2a03871ef3940b526c2853981a5c616`。[区间驱动](../scripts/r940_enclose_the_complete_negative_gaussian_curvature_mass_of_both_repaired_torus_endpoints_and_the_retained_world_controls.py) / [有向积分](../scripts/r940_enclose_the_complete_negative_gaussian_curvature_mass_of_both_repaired_torus_endpoints_and_the_retained_world_controls.cpp)。
