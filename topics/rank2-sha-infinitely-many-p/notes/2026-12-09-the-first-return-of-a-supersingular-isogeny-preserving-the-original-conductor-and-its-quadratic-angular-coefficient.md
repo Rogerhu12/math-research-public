@@ -5,22 +5,22 @@ Let $E:y^2=x^3+225$, $K=\mathbf Q(\delta)$, $\delta^2=-3$, and $p\equiv-1\bmod90
 ## The original endomorphism order and its first prime-to-old mixed sphere
 
 Put $\Pi=\operatorname{Fr}_p$ on $E$ over $\mathbf F_p$. Its characteristic polynomial is $X^2+p$, and $\Pi a=\bar a\Pi$ for $a\in\mathcal O_K$. The full order of geometric endomorphisms in the special fiber is
-\[
+$$
  \left\{(x+y\Pi)\delta^{-1}:x,y\in\mathcal O_K,\quad
                          x+y\equiv0\bmod\delta\right\}.               \tag{1}
-\]
+$$
 Division by $\delta$ is on the right. Indeed $\Pi$ fixes $E[\delta]$ pointwise since $(0,\pm15)$ are rational. Thus each numerator in (1) factors through $[\delta]$. The lattice is of index three above $\mathcal O_K+\mathcal O_K\Pi$. The trace pairing in the two summands gives reduced discriminant $3p$ for the latter order and reduced discriminant $p$ after this enlargement. The endomorphism order of a supersingular curve is maximal of reduced discriminant $p$. This proves (1). Its degree form is $(Nx+pNy)/3$. In particular every endomorphism of fixed bounded degree is in $K$ for all sufficiently large inert primes.
 
 The first mixed degree prime to $30$ is
-\[
+$$
                               N=(p+4)/3 .                             \tag{2}
-\]
+$$
 Indeed $y$ must be a unit for the degrees under consideration. The congruence of (1) precludes $Nx=0,3$; the norm one gives $(p+1)/3$, divisible by $30$, and two is not a norm. At (2) the 18 mixed representatives have $x=2u,y=v$ with $u,v\in\mu_6$, $v/u\in\mu_3$. They give the one double coset $\mu_6 ((2+\Pi)\delta^{-1})\mu_6$, hence three different kernels. These kernels are cyclic: any nontrivial rational divisor of the endomorphism would divide its norm and would force both numerator coordinates divisible by that prime away from three; at three the norm is a unit. To remove all CM returns impose $N\equiv11\bmod121$; 11 is inert and has odd norm valuation. One can impose this together with Frobenius equal to complex conjugation at a chosen prime in $\mathbf Q(E[270])$. This field contains $\mu_{270}$, and is unramified at 11 whereas $\mathbf Q(\mu_{121})/\mathbf Q$ is totally ramified there. The Chinese remainder and Chebotarev theorems give positive density. This gives three returns to the underlying $j=0$ curve, with their full labels transported, amongst all cyclic isogenies of this degree.
 
 One may require $N$ prime to $91$ by prescribing $p$ modulo $7$ and $13$, independently of the stated auxiliary $11$-component. Take $\Omega$ purely imaginary for $E(\mathbf C)=\mathbf C/\Omega\mathcal O_K$. For $h=(2+\Pi)\delta^{-1}$, use the lift $a\Omega/(90\delta)$ before applying $2+\Pi$. Complex conjugation sends that lift to $\bar a\Omega/(90\delta)$. Thus on the actual full $90$-mark $h$ acts by $a\mapsto(2a+\bar a)/\delta$. At two this is conjugation modulo two. At three and five write $a=u+v\delta$: the new coordinates are $(v,-u)$. At five the six projective coordinates $\delta^i\omega^j$, $i=0,1$, $j=0,1,2$, are permuted by the two transpositions $1,\delta$ and $\omega,\omega^2$. The two remaining coordinates are fixed. An original cubic character $\chi$ therefore becomes
-\[
+$$
  (\chi+\chi^{-1})/2 + \chi_{\mathrm{quad}}(\chi^{-1}-\chi)/2 .
-\]
+$$
 At three write the primitive source $a=u(1+d\delta)$, $u\in(\mathbf Z/9)^\times$, $d=b+3c$ with $b=0,\pm1$ and $c\bmod3$. If $b=\pm1$, the new rational pivot is $ud$ and $-d^{-1}=-b+3c\bmod9$. Its quadratic rational factor is the sign $b$. Thus a primitive source character with $\eta=\chi(1+\delta)$ and $\nu=\chi(1+3\delta)$ has shallow Fourier coefficients $((\eta\omega^j)^{-1}-\eta\omega^j)/3$ up to the one rational sign incurred if using the inverse matrix, while its deep factor $\nu^c$ is unchanged. If $b=0$ the image is $-u\delta(1+c\delta)$, which has exact $\delta$-valuation one. Its new order at three is $\delta^3$ and its shallow cubic factor is $\nu^c$. The finite calculation retains this component. It also retains all other vertices in the original spherical Hecke sum.
 
 ## What the integral joint quotient and the spherical Hecke algebra can read
@@ -30,46 +30,46 @@ The two degree-five generators in the common graph quotient have a homogeneous r
 For the marked weight-one modular function at any good prime $\ell$ away from the smoothing, the complete spherical Hecke eigenvalue is $1+\chi_K(\ell)$. In fact the standard sum over cyclic kernels, normalized by $\ell^{-1}$ and the pulled-back differential, gives $\ell^{-1}\sum_{T\in E[\ell]}J(T)+J(0)$ where $J$ is the translated sum of logarithmic derivatives. The Robert norm and the chain rule make its first term the same derivative summed over $\ell\mathcal A$. The rational $\ell$ acts on the primitive orbit by its CM finite character $\chi_K(\ell)=\pm1$. The logarithmic derivative is odd. This proves the identity on the full family, and it applies to the corresponding rational sextic-twist primitive orbits. This Hecke system and the absolute Yang-square transfer concern different automorphic functions.
 
 On the supersingular locus an explicit indicator of $j=0$ is
-\[
+$$
                        -4\, E_6\frac{\mathrm{Ha}}{E_4E_{p+1}}.         \tag{3}
-\]
+$$
 The Hasse invariant is a modular form of weight $p-1$ with simple zeros at the supersingular points on an auxiliary fine curve of prime-to-$p$ level. The form $E_4$ has only the simple zero at $j=0$, supersingular here. The Serre derivatives give $D_{p-1}\mathrm{Ha}=E_{p+1}/12$ in characteristic $p$ by the $q$-expansion principle, and $D_4E_4=-E_6/3$. Hence $E_{p+1}$ is nonzero at all supersingular points. At $j=0$ one obtains $\mathrm{Ha}/E_4=-E_{p+1}/(4E_6)$. These facts give precisely the indicator asserted in (3). Multiplying the input of the Hecke sum by this indicator leaves exactly the three returns in (2), modulo $p$ and on the specified ray. It changes the input. For instance a holomorphic weight-$p+2$ section supported only at $j=0$ on the supersingular locus, with a nonzero value there on some complete old mark, is outside $\mathrm{Ha}\,M_3+\Theta M_1$ at fixed tame level when $p$ is large. In fact $\Theta f=E_{p+1} f/12$ on the supersingular locus for $f\in M_1$. A nonzero weight-one form has at most $\deg\omega$ zeros, uniformly in $p$ at the fixed level, while the number of other supersingular points tends to infinity.
 ## The second angular coefficient after a mixed change of framing
 
 Use Hazewinkel's parameter on the same height-two special deformation. One may pass to a common unramified coefficient extension to identify the special Honda group with the usual height-two group. Write $S^2=p$ for the latter's noncommuting generator. The original $\Pi$ differs from $S$ by a unit of norm $-1$ in the unramified quadratic field. Choose the standard linearized tame action; in either integral chart the change of parameter is of the form $u\mapsto u\,C(u^r)$ and the change of weight-one differential after its leading unit is of the form $D(u^r)$, with $C,D$ integral units. This follows by intertwining the actions of the finite tame roots, whose projective action on $u$ has order $r$. In particular the vanishing of the first three trivial-angle coefficients and the nonvanishing of the degree-six coefficient are preserved, and when the trivial-angle terms of degree zero and $r$ vanish, the nonvanishing of the term of degree $2r$ is preserved.
 
 To describe a mixed change of framing take $g=1+g_1S+g_2S^2\bmod S^3$ and put $b=g_1^p$, $c=g_2-g_2^p$ in the residue field. We use the convention $t_0:g_*G\longrightarrow G$ for the linear factor of the isomorphism of the two formal groups. The coefficient of $T^p$ in the $p$-series gives $g_*u=t_0^{p-1}u$. A modular function of weight one in the transported differential transforms as $t_0^{-1}F(t_0^{p-1}u)$. [Lader, Chapter 3, §3.2, Corollary 3.4 and its proof on pp. 73–74](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/Lader.pdf#page=74) gives
-\[
+$$
  t_0=(1+bu)+u^p\{-g_1+c u+u\log(1+bu)\}+O(u^{2p})
  \quad\text{in characteristic }p.                                    \tag{4}
-\]
+$$
 Here the logarithm is its truncated series to degrees less than $p$. In fact the coefficients of $u^{p+1+i}$ in the relevant range are $\binom pi b^i/p$, which reduce to $(-1)^{i-1}b^i/i$. Terms of degree $2p$ or higher are not needed for the calculation with a vanishing constant term.
 
 Average the original input over the actual cubic rotations of its base parameter (the image of the six CM units). This averaging includes the corresponding unit factors on the weight-one differential. It preserves $f_0,f_r,f_{2r},f_6$; write the resulting series with coefficients $f_m$, supported on $3\mid m$. In the matched geometric normalization the terms of degree $m<r$ change only by nonzero grade factors under an adapted integral change of chart. Suppose
-\[
+$$
                               f_0=f_r=f_{2r}=0\quad\text{in }k.         \tag{5}
-\]
+$$
 This holds on the original curve if its first quadratic residue is not a unit. At degree $r$ the transform still has zero coefficient. At degree $2r$, its coefficient is exactly
-\[
+$$
   I(b)=2\sum_{\substack{3\mid m\\ 3\le m<r}}
                \frac{f_m b^{\,r-m}}{m(m-1)} .                         \tag{6}
-\]
+$$
 The argument is in the Hazewinkel chart of (4); the associated zero or nonzero conclusion has the coordinate invariance described above.
 
 Indeed the contribution from $f_m$ is obtained by extracting the coefficient of degree $kr-m$ from $t_0^{s}$ with $s=(p-1)m-1$. For $k=1$ and $0<m<r$, the degree sought is less than $p$. The binomial coefficient from $(1+bu)^s$ reduces, up to sign, to $\binom rm$, zero for the contributing multiples of three by Lucas. For $k=2$ and $r<m<2r$ the same extraction occurs in degrees below $p$, and $\binom{2r}{m}$ again vanishes: the only possible indices of this size have their last base-$p$ digit at most two; none is divisible by three between $r$ and $2r$ for which both digits are admissible. For $3\le m<r$, $3\mid m$, write $D=p+2-m$. The contribution of $(1+bu)^s$ to degree $2r-m$ is zero since its bottom digit is $p-m-1$, whereas the index has bottom digit $p+2-m$. Only the part linear in the $u^p$ correction of (4) is needed, since $2r-m<2p$. The constant $-g_1$ and linear $cu$ in its braces give zero because $s-1\bmod p=D-4$, strictly less than $D-1$. The remaining coefficient is
-\[
+$$
  s b^{D-1}[z^{D-1}](1+z)^{D-4}\log(1+z)
    =s b^{D-1}\frac{2}{(D-1)(D-2)(D-3)}
    =\frac{2 b^{r-m}}{m(m-1)}.
-\]
+$$
 The middle formula is the derivative of $\binom{x}{D-1}$ at the integer $x=D-4$. Its factorial denominator is a unit because $D-1<p$. This proves (6). In particular all the complementary raw angular coefficients that can affect this reading have been retained; they do not vanish merely by projecting the output.
 
 The polynomial $I$ is nonzero by the coefficient $f_6\ne0$ at the distinct power $b^{r-6}$. Its degree is less than $p$. Its nonzero values can be accessed through genuine isogenies of degree bounded by a constant times $p$ while keeping the entire original tame marking. Fix $y\ne0$ in $\mathcal O_K$ divisible by an integer $M$ containing the complete mark and the smoothing level, and enlarge $M$ to contain all primes dividing $y$. For each $x\equiv1\bmod M$ consider $\alpha_x=x+y\Pi$. It is the identity on the marked torsion, its degree is prime to $p$ when $x\not\equiv0\bmod p$, and it is cyclic after requiring $x$ to be a unit at all rational prime divisors of $3Ny$. This last condition can be imposed in the same fixed ray. Indeed a rational prime dividing the endomorphism would divide both numerator coordinates away from three, and its degree is a unit at three. Norms and cyclicity here refer to actual rational endomorphisms of the supersingular fiber. The associated finite étale kernel lifts uniquely over the integral deformation, so its operation is the actual marked isogeny branch.
 
 Factor $\alpha_x$ on the side for which the CM factor acts last on functions. The remaining factor is $1+b'S$ with $b'$ a fixed nonzero scalar times $y/x$ or $y/\bar x$, according to the convention for the two coefficients. Thus its parameter $b$ in (6) takes different values at different nonzero residues of $x\bmod p$. A CM factor acts on each tame branch separately; it takes a zero constant and zero first angular coefficient to zero and rescales the second angular coefficient by a unit. Hence it does not turn a nonzero reading of (6) to zero. Equivalently factor the endomorphism on the other side and keep the input CM dilations before (4). For a fixed sufficiently large constant $C$, the disk $Nx\le Cp$ in the fixed lattice congruence class contains more than $p$ points for all large $p$. This follows from the area estimate with $O_M(\sqrt p)$ boundary error; choosing $C$ larger than twice the fixed covolume divided by the unit disk area suffices. Distinct such points have distinct residues in $\mathcal O_K/p$ for large $p$ since their differences have complex absolute value at most $2\sqrt{Cp}<p$. Discard the possible zero residue. Some actual $\alpha_x$ therefore gives a nonzero second angular coefficient. Its degree is at most $(C+Ny)p$. The same argument shows that at most $\deg I$ choices in such a disk can fail for this average. To return to the unaveraged input, write $P_3$ for the average over the six global CM units in their normalized weight action and $P_r$ for the complete tame projector on the output. The former acts by the cubic rotations of the parameter, and $P_r U_\zeta=P_r$ for all six units. With the consistent action convention this gives
-\[
+$$
  P_r U_\alpha P_3 F=\frac16\sum_{\zeta\in\mu_6}P_r U_{\zeta^{-1}\alpha\zeta}F.
-\]
+$$
 The opposite action convention merely reindexes the six conjugates. For each summand the abelian leading-coefficient normalization of the weight-one action contributes the same nonzero scalar, since conjugation preserves the leading coefficient. Each conjugate still acts identically on every old mark. Therefore at least one individual branch for the original unaveraged input has nonzero coefficient in degree $2r$. Its individual coefficient in degree $r$ need not be known.
 
 On the canonical characteristic-zero lift, these marked kernels in general change the CM order. More precisely, if $(N,3pNy)=1$ for $N=N\alpha_x$ and the kernel is cyclic, the quotient of the canonical lift by this kernel has CM order $\mathbf Z+N\mathcal O_K$. At a nonsplit prime $\ell^a\parallel N$ the line in $E[\ell^a]$ has trivial multiplicative stabilizer modulo rational units: a primitive generator is a unit of the unramified quadratic ring, so a field unit preserving the cyclic rational subgroup must be scalar modulo $\ell^a$. At a split factor the two entries of a kernel generator are both units, since locally the two off-diagonal entries of $\alpha_x$ are units and $Nx$ is also a unit by the norm equation. The same scalar conclusion follows in the two split coordinates. Thus the multiplier order in $\mathcal O_K$ is exactly the stated order at every factor. There is no enlargement of the old level-$90$ marks in the construction, but a genuine varying ring-class conductor occurs on the other canonical fiber.
