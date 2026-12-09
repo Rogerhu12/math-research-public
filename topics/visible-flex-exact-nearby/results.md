@@ -84,3 +84,10 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - [R623两个encoded压力的完整有序逆](notes/2026-12-09-e68bc6c3-R623-ordered-material-inverse-on-the-two-turning-pressures.md)01d6e5c3：4新段、104原signed段、全部物理边框/2witness/8passive，给两ray有号区间[.00004644540698,.00008788078360]和[.00042054434965,.01090106606204]。这是其明确定义的encoded源。原X/Y装配已包含这些中心，不能从bf421f1d的K再扣一次；实际双残差按完整b₀恒等式继续。48253021863/art16259793483保全部7次pull。
 - [真beta频率换位及完整单足edge](notes/2026-12-09-e68bc6c3-R617-true-beta-frequency-commutators.md)d1e272bb/edc07774：真正CDF的L∞导换位界3.274/L，准确6j≤Wj<6j+2.55；实际Φ<23400/Ψ<1.92e9产生L^-2非交换费。完整single-Hardy-foot Galerkin U与exp(i∫A)的两W半权误在J2^29/L2^28<.000732614511、J2^32/L2^31<.000011447102；全Fourier complement已价，没有换成I+i∫A或完整双时间矩。
 - [R631同metric、同规定旋数的精确面积mean](results/R631-an-exact-area-mean-at-the-prescribed-rotation-on-the-same-metric.md)2dfad286/有理5caec45b：在原R607南正翼以真实紧支scalar φ、唯一|e|<4.2e−9令全Gauss面积mean=0，原g、negative全波/feet/phase、两gauge/两真帽不变。原mean<1.952e−12、有号导>.0004775、增Hess<.000177。只闭该一行，正翼其余Jac与源改变；原完整1.220e−15不搬到新点。Root独跑20项有理门通过。
+
+
+## 09:30接续：实际闭响应的联合约束与共同转向余量
+
+- **已证明 [R632同点相位、面积及真帽联合选择](results/R632-simultaneous-rotation-and-area-on-the-closed-material-response.md)** eb177584/有理f6c6bfa：实际g*/闭C²v*，a<1.38e−6、e<.99e−6；两帽/领和两gauge原样，四R494代价<2.68e−6/.00002128/.01249/5.6e−12。明确邻域内连续唯一a/e<1.53e−6/1.14e−6，raw接收领|〈f〉|≤5e−8仍同门。精确面积斜投影对已修phase的w²(F−f)放大<192。root独审48268692716/job148180607470的四核全过；非均值零/全逆/余finite degree仍未证明。
+- **已证明 [R623实际转向修正与其有号逆作用](notes/2026-12-09-e68bc6c3-R623-measured-turning-corrections-and-their-signed-inverse-actions.md)** 55071b58：两根实际δBz的W²<2.953886e−15/9.595336e−15，原X/Y完整K′正ray>.00017313078168、负ray<−.00080414406796；另全scalar试场有自己的完整矩，不混用。run48266868416/art16265259848。
+- **已证明 [R623共享有号见证角点与原生转向源行](notes/2026-12-09-e68bc6c3-R623-signed-witness-corners-and-the-native-turning-rows.md)** 5f812646：原R=2.1e−6全部扣账后两端见证det>1.75478e−14/1.55187e−14，统一第一元>8.89921e−9；真−B_bz与encoded差W²<3.365786e−15/6.691362e−15。固定全被动d的逆二次型凸，完整polarization后取端点有效。run48268854733/art16266371545；全其余r/s和非对称skew尚须同账。
