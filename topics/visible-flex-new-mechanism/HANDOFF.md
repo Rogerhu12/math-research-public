@@ -29,7 +29,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## C exact jet extension
 
-[新宽肩整帽实物](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)从同一2048角真边界及25物得到两分支。格间极值交换收12步至37，636径×512角实测焦1.08858、log1.03064、异号足1.05111、点径10.03494。另407个同弧长两轴程序有405个末端数值吻合、68个轴半径>1.01；其整帽0.75实步log.494354、焦1.26939、两号足1.19339/1.19548、点径10.05920。正联立两返回的实际XYZ与完整自由径向靶；全管与1ppm仍欠。[此前环面第16物](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)已归档。
+The broad-shoulder whole cap now has 12 true joined-parent updates. Independent 636×512 focal ratios .972365/.989937, two-foot ratios .974096/.974129, sampled D 10.044773 and log-Gram .197062 (r=1.01). Global tube and 1ppm open. Two positive complete material changes have determinant >.9373 and held peak .201439 on 94,464 sites; clamped curvature-feasible radial comparison follows. [Actual cap, coefficients and runs 48298172390/48300291857](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md).
 
 ## D cap　Bour 闭环的全局共同度量
 
