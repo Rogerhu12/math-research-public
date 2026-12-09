@@ -1,0 +1,11 @@
+'use strict';
+const a=7n,b=10n,Zn=47n,Zd=50n;
+const X={xn:3n*a*b*b-a**3n,xd:3n*b**3n,zn:Zn*b*b+a*a*Zd,zd:Zd*b*b};
+const nX=-2n*a*b,nZ=b*b-a*a,nd=b*b+a*a;
+const negative=X.xn*nX*X.zd+X.zn*nZ*X.xd;
+const s154=(X.xn**2n*X.zd**2n+X.zn**2n*X.xd**2n)*50n**2n-77n**2n*X.xd**2n*X.zd**2n;
+const q=100n,y=29n,P=2025n*q**4n-9864n*y*q**3n+1638n*y*y*q*q+34920n*y**3n*q+225n*y**4n;
+const g=-9864n*q**3n+3276n*y*q*q+104760n*y*y*q+900n*y**3n;
+const end=P+g*(q-y),above0=negative<0n&&s154>0n&&g<0n&&end>0n&&3n*15n**2n<4n*13n**2n&&2n*225n**2n<334n**2n;
+if(!above0)throw Error('support or polynomial sign');
+console.log(JSON.stringify({negativeSupportNumerator:String(negative),squaredRadialMarginNumerator:String(s154),tangentAtOneNumerator:String(end),tangentDenominator:String(q**4n),tangentSlopeNumerator:String(g),passed:above0}));

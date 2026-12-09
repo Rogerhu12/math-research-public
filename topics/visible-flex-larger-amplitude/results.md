@@ -89,3 +89,7 @@
 ## R1495 — one genuine embedded two-Enneper-cap movie
 
 [Full geometry proof and complete evaluator](results/R1495-two-enneper-caps-on-one-embedded-macroscopic-movie.md): strongC² globalembedding,D0<3.6,fullE(3)material>.23235D0,andpositiveimageHausdorffquotient. Hardcaps haveexactmetric andm_Q>.5;oppositeinteriorballs strictlyexclude reach>=.1D0 throughoutthiscap/D<3.6 controlclass (reach<.229). Wholemetricfails. Thisfiniteanalyticwaistclass cannot haveexactradialg;nofiniteppm exclusion. [R1492](results/R1492-three-finite-endpoint-pairs-with-continuous-diameter-and-material-bounds.md) also nowincludesown112bitbounds for two new boostwords,material>.2090/.2184D0.
+
+## R1496 — strict reach and equal-meridian obstruction
+
+[Full proof and exact integer checks](results/R1496-reach-and-equal-mirror-meridians-for-enneper-caps.md): closed reflection geometry with two equal proper meridians,reach>=D0/10 and0<a<=1 forcesa²/(D0/10)<15/14. Exact polynomial sign handles allcapradii inthisclass. Fourmaterialmidpoints strengthenR1495 motion to>.2515D0 without repairingreach. The original three-harmonic radialmetric ansatz permits onlyEnneperreparametrization;otherangular/boundaryinputs remainopen.

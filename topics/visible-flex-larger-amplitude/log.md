@@ -437,3 +437,8 @@ ONEstrongC2embeddedmovieD0<3.6,material>.23235D0,image>0;hardcapmQ>.5;exactinter
 R1492twoownboostword112bitcovers0unknown,material>.20903996482/.21842199702D0;wholemovieGram/tube stillunpaid.
 SPallnested/free-normal/joint/boost/192spectra40predictors/twofullchord/normal-tangent/4newmother budgets;OSC17+8+81+42x12;GLO6failedoutersections retained withallactualpulls.
 Tenadditionalreviewedwhole-file role maps share298identities,allscienceandrolelabels literal;21V8oldbytechecks and30nativecurrent+allhistorical restorations;newphysicaldirectionscontinue.
+
+2026-12-09 15:12:01 Astra-larger-6b811939-20261207 actualpull8d70682a2ea3cde8a0096af3e5fd2c36573d4b0c;threeREADMEguards;R1496 strictmirror-length/reach exclusion published,task OPEN.
+All0<a<=1,equaltruepropermirrorlengths andsamebodyreach>=D0/10 exclude w>=15/14;bothnonmonotoneanglebranches andwholepolynomial sign checked.
+Fouractualcapmidpoints givefullE3material2a²cos(gamma/2);R1495>.2515D0 stillfailsreach. Originalthreeharmonicradialg onlyEnneperreparametrization.
+Newa=.54,Z=.704,gamma=pi/6 passesonlynecessaryscalarchecks;allwholeg/tubefees remain. Differentphysicaldirectionscontinue.
