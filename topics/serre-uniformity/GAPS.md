@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half**（已证明）：[完整证明](results/R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half.md)。对同一真实负平方原half，将m取任意不同Cartan域的全部实际p^g子层乘积：原J=−432(u/v−v/u)²给2m|vq(uv)，故同一a,X,Y,N仍存在，真pole只需q²≡1(modm)。旧768两格全GQ共同marked4模及全域二次差异给精确trdiff/8=b(l+xy)+cy+c′x；固定1033与241的8扭class又在两个quadratic都split处强sf字符裂。四Dirichlet因子Burgess双hyperbola与三窗口唯一ideal分解，显式删除所有2^ω(m)根类及m因子，得sf(X),sf(Y)≥C m^(4+c)，nonsquare分支常数有效；square支用已付DG有限故总常数可无效。同法把a的有效8+c扩至混合域全m，遂sf(ab)≫m^(16+c′)。原单p的3|N分块再得sf(b)≫p^(16+c1)、max(a,b)≫p^(72+c1)。每层均真实已达，未把共同幂当作新Galois层；任大N及sf支撑仍未排，G1/G3未完成。
+
 **R2119-the-dyadic-cube-class-and-the-actual-level-cost-of-the-mordell-target**（已证明）：[完整证明](results/R2119-the-dyadic-cube-class-and-the-actual-level-cost-of-the-mordell-target.md)。纠正真实覆盖范围：原p≡1(6)的2处finite inertia在Nns∩SL2中无3，故3|v₂Δ；任有理二扭及任二次K上Mordell同源，因c/b在KM中六次且ram index为2幂，保所有valuation模3。因此A16m³全部原/扭曲应用为空，独立正秩构造不能付原前件。任非cube真实b、good p的K-同源有理CM靶必有真pole q≥2p−1且projective惯性3；Eichler质量公式及split q的小指数群含SL2证明b_X≥(q−1)/12≥(p−1)/6，故现有p>4b_X²谱门在整个非cube原支皆不可能。固定非cube靶本已由旧pole给界。同步修正toric/packet/genus/Gaussian显式段和当前索引；一般条件定理与Gaussian精确local证明保留，但空门不计覆盖。cube J的任变D₂及真实local toric余支不被此论证排除，K=M旧界不扩量词。
 
 **R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。在同一原half、同一signed F=Q(√εa)及真实已达共同指数m上，将sf(a)的8−δ无效下界加强为有效绝对C,c>0的sf(a)≥C m^(8+c)。共同marked四扭模中97的Frob=I+2E12给固定正密度β=+1类，非裂λ须q≥4m²；实际bad primes逐个用q≡±1(modm)删去。对非负A=1*(βλ)及有号B=β*λ，cube-free Burgess与固定β hyperbola给有效B(x)=o(x/logx)。三不交prime窗口和u≤x^θ使分解唯一，正计数增益log(1/θ)压过负项，固定域有效Chebotarev含例外实零界，无Siegel下界。全部常数可计算；仍仅为移动sf(a)下界，不把大端点或绝对p界说成完成。
@@ -42,7 +44,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。
 
-**G3：原half与全部真实大支撑。** 共M双平方的任一有理half给$3^jX^{4p}-Y^{4p}=2z^2$（$j=1$ 或 $5$），XY=b为原order-labelled互素块；已证sf(X),sf(Y)≫εp^(4−ε)，三倍指标下sf(b)≫p^(16−ε)、max(a,b)≫p^(72−ε)。仍须控制任大两块、3∤N以及根本未被迫有half的原输入。必要下界不推出不存在。原完全幂指数与另一端固定双迹本次已付；平方/五次幂消费者继续逐条证明，任大原支撑仍在。
+**G3：原half与全部真实大支撑。** 共M双平方任一有理half的原J=−432(u/v−v/u)²，现可把同一曲线全部不同Cartan域的实际p^g层合为m，真u=a^(2m)、v=(XY)^(2m)且q²=1(modm)。[完整混合层证明](results/R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half.md)给sf(a)≥C m^(8+c)、sf(X),sf(Y)≥C m^(4+c)、sf(ab)≫m^(16+c′)；a的常数有效，两ordered factor的nonsquare分支亦有效，square分支保留旧DG有限性的无效常数。原单p、3|N时还得sf(b)≫p^(16+c1)、max(a,b)≫p^(72+c1)。a=1、a平方与shared-unit的退化支已排。仍须控制任大N与这三个同时增长的sf支撑、3∤N以及根本未被迫有half的原输入。必要下界不能推出不存在，也不能把端点幂误作未达到的Galois层；G3仍未闭合。
 
 **G4：同一指定Mordell纤维的实际增秩。** 原全部K的两个Q靶与仅依p的纯三次域增秩均已支付；共同幂替换后指定反向靶在代数闭常数域函数域上的秩严格为0。但实际有理纤维可跳秩，须消费同一原纤维的有理点/Selmer条件；不能用generic零秩、平均非消失或另选一个靶删去它。p≡1 mod9的两负号行可同时中心值0。
 
@@ -58,4 +60,4 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 原p扫描DONE，不扩有限扫描。Chebotarev辅助素不是原pole；共同幂并不自动提升Galois层；generic零秩不排特化；局部可相容不证明全球谱非零。2509.18275v1 §3 Lem6未修好，不当作外部定理。
 
-global继续对照全部原量词、其他会话和新文献作整体审视。root将已审的完整证明逐条正式登记，未审全文仍只在notes中。做完一个消费者继续下一个，绝不以子族或阶段报告收尾。
+global继续对照全部原量词、其他会话和新文献作整体审视。root将完整证明按实际量词逐条登记；尚有证明缺口的内容明确留在open.md。做完一个消费者继续下一个，绝不以子族或阶段报告收尾。
