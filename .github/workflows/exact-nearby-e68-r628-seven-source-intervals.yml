@@ -1,0 +1,257 @@
+name: First weak Gauss source on seven complete retained meridian intervals
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-seven-source-intervals.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_seven_meridian_first_variations.py
+  GEO: topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R628-joint-balanced-numerator.mjs
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify both current rule files and the two active sources
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+          node --check "$GEO"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Check original input archive identities
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16244027785 --jq .digest)" = sha256:c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16263876127 --jq .digest)" = sha256:1979616bada7d117f38ae33243f8ac14a80cde7a75a70afacf718db97f7874e8
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16272197177 --jq .digest)" = sha256:1485af238ea39c3420b008a1e763ddb40121e2ae78a88a60d91862563e537370
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16145912776 --jq .digest)" = sha256:852fb708876a99798954fee7f45212776d06784135b2ce89882835642ee0d3e3
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16158487197 --jq .digest)" = sha256:55db57eb8bb95ae1aab57b9a2227b737298f9ffae3a41b3fce7e58acb262ed03
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16152222557 --jq .digest)" = sha256:5731528f995fe2456adbee212d0a53b2a33ab1a6515cfac3df7f7e10810fea4c
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16202371315 --jq .digest)" = sha256:9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16269687062 --jq .digest)" = sha256:5485ce6dd557f9887b61b3d2dfd7f175897aa6c70897c32ace9cee6a8f696cc8
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16271027817 --jq .digest)" = sha256:3abe2ba274072a308df65ad270afd437181fc622ff6d3d2053e4d8f120245426
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16184968891 --jq .digest)" = sha256:d94654c6ee63b23692bbc82e94907536af77417849305881545d2372574f41ca
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16187542276 --jq .digest)" = sha256:6b261dd3138fc380953f741daf777ac24436afaa9f715c46fc59a559aecefd58
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: 16244027785
+          path: ${{ runner.temp }}/inputs/bank
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48262051428
+          artifact-ids: 16263876127
+          path: ${{ runner.temp }}/inputs/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48282257017
+          artifact-ids: 16272197177
+          path: ${{ runner.temp }}/inputs/mask
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48013300790
+          artifact-ids: 16145912776
+          path: ${{ runner.temp }}/inputs/three
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48033266594
+          artifact-ids: 16158487197
+          path: ${{ runner.temp }}/inputs/low
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48026691636
+          artifact-ids: 16152222557
+          path: ${{ runner.temp }}/inputs/high
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48135495290
+          artifact-ids: 16202371315
+          path: ${{ runner.temp }}/inputs/physics
+      - name: Select the exact original meridians and compute the common amplitude primitive
+        run: |
+          inp="$RUNNER_TEMP/inputs"
+          raw="$RUNNER_TEMP/selected"
+          work="$RUNNER_TEMP/prepared"
+          mkdir -p "$raw" "$work"
+          python "$SCI" prepare "$inp" "$raw"
+          field="$(find "$inp/physics" -name jets.bin -print -quit)"
+          test -n "$field"
+          node --max-old-space-size=7500 "$GEO" "$(dirname "$field")" "$work" --amplitude-clock
+          tar -C "$raw" -czf "$work/selected-cells.tar.gz" .
+          cp "$raw/pilot-refined-force.npz" "$work/"
+          for name in retained-cell-squares.npz retained-cell-squares.json; do cp "$(find "$inp/mask" -name "$name" -print -quit)" "$work/$name"; done
+          tar -C "$(dirname "$field")" -czf "$work/actual-reference.tar.gz" meta.json jets.bin
+          cd "$work"
+          sha256sum selected-cells.tar.gz actual-reference.tar.gz true-amplitude-clock.json pilot-refined-force.npz retained-cell-squares.* > source-hashes.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selected-meridian-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/prepared
+          if-no-files-found: error
+          retention-days: 7
+  integrate:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify both current rule files and the two active sources
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+          node --check "$GEO"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: selected-meridian-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/input
+      - name: Integrate the measured cells on their genuine radial clocks
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          dir="$RUNNER_TEMP/input"
+          cd "$dir"
+          sha256sum -c source-hashes.txt
+          mkdir -p field windows
+          tar -C field -xzf actual-reference.tar.gz
+          tar -C windows -xzf selected-cells.tar.gz "./$PART"
+          cp true-amplitude-clock.json "windows/$PART/"
+          cd "$GITHUB_WORKSPACE"
+          work="$dir/windows/$PART"
+          node --max-old-space-size=7500 "$GEO" "$dir/field" "$work" "$work/windows.json"
+          python "$SCI" measure "$work" "$RUNNER_TEMP/observed"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seven-meridian-window-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/observed
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: integrate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify both current rule files and the two active sources
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+          node --check "$GEO"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: selected-meridian-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/joined/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seven-meridian-window-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/joined/pieces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48275983081
+          artifact-ids: 16269687062
+          path: ${{ runner.temp }}/inputs/pilot
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48278941495
+          artifact-ids: 16271027817
+          path: ${{ runner.temp }}/inputs/stencils
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48098241614
+          artifact-ids: 16184968891
+          path: ${{ runner.temp }}/inputs/quarter-4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48098241614
+          artifact-ids: 16187542276
+          path: ${{ runner.temp }}/inputs/quarter-26
+      - name: Reuse the four completed physical observations and join every nodal load
+        run: |
+          dir="$RUNNER_TEMP/joined"
+          for name in pilot stencils quarter-4 quarter-26; do mv "$RUNNER_TEMP/inputs/$name" "$dir/$name"; done
+          mkdir -p "$dir/mask"
+          cp "$dir/archive/"retained-cell-squares.* "$dir/mask/"
+          python "$SCI" join "$dir" "$RUNNER_TEMP/total"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-seven-meridian-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/total
+          if-no-files-found: error
+          retention-days: 7
