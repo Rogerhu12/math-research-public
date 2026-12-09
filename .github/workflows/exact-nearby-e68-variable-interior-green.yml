@@ -1,0 +1,432 @@
+name: Measure the remaining northern cells with physical Robin and interior Dirichlet data
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-variable-interior-green.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Check the consumers before downloading scientific inputs
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python -m py_compile material_terminal_{north_robin_transport,variable_north_robin,interior_green_windows,complete_positive_profile}.py
+      - name: Verify the full graph, signed coefficients, and all eight preceding receipts
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, subprocess
+          expected = {"48240711618":[[16253873783,"sha256:82abee8146ce980aeaf95214f714c3aa573257921d7efb14291ef346a7406113"],[16254517423,"sha256:746de3a5d957e3dad51e4098a28ac530a473160aca78c1fd137f4df43cbaa536"]],"48238613823":[[16252914146,"sha256:cafb7aed452fff13902e5e972f4dcf3ca798feae3a81686f8e88b840cba30196"]],"48240788941":[[16254633178,"sha256:ee463286fdb4c18621890fdb10bf3ce1eab6f61e70dfb099956cf1441ba66b28"],[16254543572,"sha256:49c1f06af2ad0f7e35b1c9d24c6787aefb3ac1d652da0f80647a3355a1ce7daa"],[16254539214,"sha256:ac66c2caaa56d4be93e4b3de1fb0e8a213b49f5f8e9dd87d10657882bbcf63a5"],[16254299528,"sha256:b68b2cf20bf5796131e72b00535d8b4ca820c75e64df6fca5ea1554cb29c0c01"],[16254009528,"sha256:5a262d4303e20da5df24bd2fa37b65b4bf00858eaaede5ddfe8b4f072825c36c"],[16253798942,"sha256:8e9aa501690849a7bd5dcc437ad0bdca8363a5d589aa9f2b9d30698f562dbbda"],[16253778770,"sha256:3216047ff89bdeac576fb6816e3de9a996ab313499d232478b0daa8b4d61a0f1"],[16253649162,"sha256:d784eb02856a6581677e441feb2a666a298a37de9e2ae1ac081757aac3a2ed74"],[16253164856,"sha256:b12fc676a7e3084d54c0d6e0793e5536cbed5a0b0b920f7d573e57a7ed0d3a45"]]}
+          for run, pairs in expected.items():
+              route = f'repos/{os.environ["GITHUB_REPOSITORY"]}/actions/runs/{run}/artifacts?per_page=100'
+              data = json.loads(subprocess.check_output(['gh','api',route]))
+              table = {a['id']:a['digest'] for a in data['artifacts'] if not a['expired']}
+              for artifact, digest in pairs:
+                  if table.get(artifact) != digest: raise ValueError((run,artifact,table.get(artifact),digest))
+          print('Checked the complete radial graph and eight source parts against their signed inventory.')
+          PY
+  north:
+    needs: identity
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        part: [0, 1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Check the consumers before downloading scientific inputs
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python -m py_compile material_terminal_{north_robin_transport,variable_north_robin,interior_green_windows,complete_positive_profile}.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48206459880
+          github-token: ${{ github.token }}
+          name: meridional-positive-energies-48206459880
+          path: ${{ runner.temp }}/physical
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/explicit
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48179768720
+          github-token: ${{ github.token }}
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48182008860
+          github-token: ${{ github.token }}
+          name: calibrated-physical-trial-observations-48182008860
+          path: ${{ runner.temp }}/trial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48240711618
+          name: physical-material-jet-cover-48240711618
+          path: ${{ runner.temp }}/cover
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48240711618
+          name: paired-physical-plan-48240711618
+          path: ${{ runner.temp }}/map
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48213961462
+          pattern: positive-dirichlet-pressure-*-48213961462
+          path: ${{ runner.temp }}/green
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48051957878
+          name: full-regular-polar-jet-extension-48051957878
+          path: ${{ runner.temp }}/polar
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48217106680
+          pattern: centered-dirichlet-pressure-*-48217106680
+          path: ${{ runner.temp }}/centered
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48219152103
+          pattern: polar-robin-height-*-48219152103
+          path: ${{ runner.temp }}/robin
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48226172026
+          pattern: projected-polar-products-*-48226172026
+          path: ${{ runner.temp }}/projected
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48230534301
+          pattern: fourier-positive-element-*-48230534301
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48233142989
+          pattern: long-north-pressure-*-48233142989
+          path: ${{ runner.temp }}/long-prior
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48238613823
+          github-token: ${{ github.token }}
+          name: true-signed-north-coefficients-48238613823
+          path: ${{ runner.temp }}/spectrum
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48240788941
+          github-token: ${{ github.token }}
+          name: whole-later-positive-inventory-48240788941
+          path: ${{ runner.temp }}/later
+      - name: Measure physical traces and all eight material components
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_interior_green_windows.py "$RUNNER_TEMP" "$RUNNER_TEMP/prices" --part "${{ matrix.part }}" --polar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new-variable-robin-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/prices/
+          if-no-files-found: error
+          retention-days: 7
+  interior:
+    needs: north
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Check the consumers before downloading scientific inputs
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python -m py_compile material_terminal_{north_robin_transport,variable_north_robin,interior_green_windows,complete_positive_profile}.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48206459880
+          github-token: ${{ github.token }}
+          name: meridional-positive-energies-48206459880
+          path: ${{ runner.temp }}/physical
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48056648906
+          github-token: ${{ github.token }}
+          name: explicit-meridian-jacobian-tube-48056648906
+          path: ${{ runner.temp }}/explicit
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48179768720
+          github-token: ${{ github.token }}
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48182008860
+          github-token: ${{ github.token }}
+          name: calibrated-physical-trial-observations-48182008860
+          path: ${{ runner.temp }}/trial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48240711618
+          name: physical-material-jet-cover-48240711618
+          path: ${{ runner.temp }}/cover
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48240711618
+          name: paired-physical-plan-48240711618
+          path: ${{ runner.temp }}/map
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48213961462
+          pattern: positive-dirichlet-pressure-*-48213961462
+          path: ${{ runner.temp }}/green
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48051957878
+          name: full-regular-polar-jet-extension-48051957878
+          path: ${{ runner.temp }}/polar
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48217106680
+          pattern: centered-dirichlet-pressure-*-48217106680
+          path: ${{ runner.temp }}/centered
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48219152103
+          pattern: polar-robin-height-*-48219152103
+          path: ${{ runner.temp }}/robin
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48226172026
+          pattern: projected-polar-products-*-48226172026
+          path: ${{ runner.temp }}/projected
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48230534301
+          pattern: fourier-positive-element-*-48230534301
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48233142989
+          pattern: long-north-pressure-*-48233142989
+          path: ${{ runner.temp }}/long-prior
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48238613823
+          github-token: ${{ github.token }}
+          name: true-signed-north-coefficients-48238613823
+          path: ${{ runner.temp }}/spectrum
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48240788941
+          github-token: ${{ github.token }}
+          name: whole-later-positive-inventory-48240788941
+          path: ${{ runner.temp }}/later
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          pattern: new-variable-robin-*
+          path: ${{ runner.temp }}/global-prices
+      - name: Measure physical traces and all eight material components
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_interior_green_windows.py "$RUNNER_TEMP" "$RUNNER_TEMP/prices" --part "${{ matrix.part }}" --parts 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new-variable-interior-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/prices/
+          if-no-files-found: error
+          retention-days: 7
+  profile:
+    needs: interior
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Check the consumers before downloading scientific inputs
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python -m py_compile material_terminal_{north_robin_transport,variable_north_robin,interior_green_windows,complete_positive_profile}.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48240711618
+          github-token: ${{ github.token }}
+          name: physical-material-jet-cover-48240711618
+          path: ${{ runner.temp }}/cover
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48213961462
+          pattern: positive-dirichlet-pressure-*-48213961462
+          path: ${{ runner.temp }}/green
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48217106680
+          pattern: centered-dirichlet-pressure-*-48217106680
+          path: ${{ runner.temp }}/centered
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48219152103
+          pattern: polar-robin-height-*-48219152103
+          path: ${{ runner.temp }}/robin
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48226172026
+          pattern: projected-polar-products-*-48226172026
+          path: ${{ runner.temp }}/projected
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48230534301
+          pattern: fourier-positive-element-*-48230534301
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48233142989
+          pattern: long-north-pressure-*-48233142989
+          path: ${{ runner.temp }}/long-prior
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48236842401
+          github-token: ${{ github.token }}
+          pattern: variable-north-pressure-*-48236842401
+          path: ${{ runner.temp }}/variable
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48238613823
+          github-token: ${{ github.token }}
+          pattern: signed-north-material-*-48238613823
+          path: ${{ runner.temp }}/signed
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48240788941
+          github-token: ${{ github.token }}
+          name: whole-later-positive-inventory-48240788941
+          path: ${{ runner.temp }}/later
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          pattern: new-variable-*-*
+          path: ${{ runner.temp }}/further
+      - run: |
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_complete_positive_profile.py "$RUNNER_TEMP" "$RUNNER_TEMP/profile"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-material-real-jets-${{ github.run_id }}
+          path: ${{ runner.temp }}/profile/
+          if-no-files-found: error
+          retention-days: 7
