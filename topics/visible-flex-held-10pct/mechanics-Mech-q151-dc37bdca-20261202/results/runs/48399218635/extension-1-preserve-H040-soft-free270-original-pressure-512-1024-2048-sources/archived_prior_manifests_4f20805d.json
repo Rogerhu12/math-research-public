@@ -1,0 +1,8 @@
+{
+  "source_commit": "9c0b0931fc18f2a3f976f2a0605b5a40c5b23e03",
+  "retained_current_manifest": "results/runs/48399218635/extension-1-preserve-H040-soft-free270-original-pressure-512-1024-2048-sources/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198965855,
+  "registry_sha256": "e6f52c54cb89e7dce7b7c3ae5912586b1877658e5a0da55706ec25dc5c3faa0f"
+}
