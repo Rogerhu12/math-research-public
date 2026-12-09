@@ -127,7 +127,7 @@ def sqrt_affine(c):
     if not m<arb(1)/10:raise ArithmeticError('affine series bound')
     R=np.array([[a(int(i==j)) for j in range(3)] for i in range(3)],dtype=object);term=R.copy();s=Fraction(1)
     for j in range(1,25):
-        term=term@E;s*=Fraction(3-2*j,2*j);R+=frac(s)*term
+        term=term@E;s*=Fraction(3-2*j,2*j);R+=term*frac(s)
     err=m**25/(1-m);rad=(-err).union(err)
     return np.array([[v+rad for v in row] for row in R],dtype=object)
 
