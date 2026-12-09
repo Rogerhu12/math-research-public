@@ -1,0 +1,125 @@
+# Canonical auxiliary marks, the actual cubic phase, and the transitive Hecke obstruction
+
+Let $E/\mathbf Q$ be non-CM, let $p>37$ be an actual exceptional prime, let $D=D_p$ be its projective division field, and put
+
+$$
+ M=\mathbf Q(\sqrt{-3}),\quad F=DM,\quad \epsilon\equiv p\pmod6,\quad
+ \epsilon\in\{1,-1\},\quad B=B_{-1728\Delta^\epsilon}.
+
+$$
+Write $Y_U\in B(D)$ for the genuine rational eta-normalized marks on the $p$-neighbors and $V=\operatorname{span}_M\{Y_U\}\subset B(F)\otimes\mathbf Q$, using the actual CM endomorphisms over $M$.
+
+Fix a different auxiliary prime $\ell\ge5$, put $\epsilon_\ell\equiv\ell\pmod6$, and use all genuine composite $p\ell$-neighbor marks with the same original differential and canonical eta sections. The following conclusions concern their whole CM linear span modulo torsion, including weighted sums which descend only after relations among points. No injectivity of a permutation module is assumed.
+
+**Theorem.**
+1. If $\epsilon_\ell=1$ and the auxiliary lines form one orbit over $F$, every $F$-rational CM linear combination of the composite marks belongs to $V$. This includes $\ell=7$ throughout $K_p=M$, by [the auxiliary-seven theorem](R2119-the-auxiliary-seven-star-remains-transitive-over-every-original-cartan-field-with-rotation-field-M.md).
+2. For a full auxiliary $\mathrm{GL}_2(\mathbf F_\ell)$ image, the same inclusion holds if $\epsilon_\ell=1$. If $\epsilon_\ell=-1$, transport the composite marks to the same $B$ by the actual cubic root below; their span contains no nonzero $F$-rational vector.
+3. The zero conclusion in part 2 also holds for the exceptional auxiliary $5$-image $G_9$ with projective image $S_4$.
+
+These constructions therefore cannot increase the multiplicity of any fixed CM rotation character on the same $B/F$. All changes of sixth-root marking by CM units are included, because they stay in the same $M$-span.
+
+## 1. Strict composition pays the eta phase
+
+For a cyclic quotient $\phi_U:E\to E/U$, use the differential whose pullback is the original one. At a prime $r\ge5$, the canonical eta factor has
+
+$$
+ a_{r,U}^{\,6}=\Delta_U/\Delta^{\epsilon_r},\qquad
+ a_r(\tau)=r^2\eta(r\tau)^4/\eta(\tau)^{4\epsilon_r}.
+
+$$
+It is a rational section of weight $2(1-\epsilon_r)$ with trivial character, and its mark is defined over the actual line field. See [the rational marked-neighbor note, §1](../notes/2026-12-08-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors.md).
+
+The already proved strict identity for coprime $n,m$ is
+
+$$
+ a_{nm}(E,U)=a_m(E/U_n,U_m)\,a_n(E,U_n)^{\epsilon_m}.             \tag{1}
+
+$$
+See [the exact-division theorem, §4](R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes.md). Its quotient is a constant sixth root of unity on geometrically connected $X_0(nm)$, and the multiplicative cusp gives exactly one. Differential transport contributes $n^{2(1-\epsilon_m)}$; the leading scale factors therefore multiply to $(nm)^2$.
+
+Transport through the $p$-isogeny identifies the auxiliary lines on $E/U$ with the original $W\subset E[\ell]$. The composite marks satisfy
+
+$$
+ Z_{U,W}\in B'(DD_\ell),\quad
+ B'=B_{-1728\Delta^{\epsilon\epsilon_\ell}},\quad
+                         gZ_{U,W}=Z_{gU,gW}.                    \tag{2}
+
+$$
+Here $D_\ell$ is the projective field: scalars fix both kernels and rational eta sections. In particular (2) has no line-dependent marking cocycle.
+
+For $\epsilon_\ell=1$, $B'=B$. For $\epsilon_\ell=-1$, choose
+
+$$
+ \lambda^3=\Delta^\epsilon,\qquad S=F(\lambda)=F(\sqrt[3]\Delta).
+
+$$
+The isomorphism to the required original target is
+
+$$
+ \iota_\lambda:B'\longrightarrow B,\qquad
+                    (x,y)\longmapsto(\lambda^2x,\lambda^3y).    \tag{3}
+
+$$
+For $\sigma\in G_F$ put $\kappa(\sigma)=\sigma(\lambda)/\lambda\in\mu_3$.
+With $[u](x,y)=(ux,y)$ for $u\in\mu_3$,
+
+$$
+ \sigma(\iota_\lambda Z_{U,W})
+       =[\kappa(\sigma)^2]\iota_\lambda Z_{U,\sigma W}.           \tag{4}
+
+$$
+This is the entire possible phase for return to the same $B$; it is fixed by the original discriminant.
+
+The cubic resolvent of the four original lines of $E[3]$ has roots proportional to the three cube roots of $\Delta$, by [the exact-division theorem, §1](R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes.md). Thus $M(\sqrt[3]\Delta)$ is precisely that three-partition splitting field, with trivial cubic part if $\Delta$ is a cube. No unrelated cubic field is being introduced.
+
+## 2. Invariants of the actual marked span
+
+If a finite group $G$ acts on a finite set $\Omega$, trivially on a characteristic-zero coefficient field $k$, and equivariantly on a quotient
+
+$$
+                         k^\Omega\twoheadrightarrow W,
+
+$$
+averaging by $|G|^{-1}\sum_{g\in G}g$ shows that $W^G$ is the image of $(k^\Omega)^G$. This remains true in the presence of relations among the image points. For a transitive action the invariant image is generated by the full sum; for a disjoint union there is one full sum per orbit.
+
+Apply this with $k=M$ and $G=\operatorname{Gal}(DD_\ell M/F)$ in the positive case. This group fixes every original $U$. If it is transitive on $W$, the invariant span is generated by the sums $\sum_W Z_{U,W}$. The strict unsigned correspondence in [the exact-division theorem, §§3–4](R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes.md) states
+
+$$
+ \sum_W Z_{U,W}=
+ \begin{cases}
+   [a_\ell]Y_U,&\epsilon_\ell=1,\\
+   O,&\epsilon_\ell=-1.
+ \end{cases}                                                     \tag{5}
+
+$$
+The integer $a_\ell$ is independent of $E,U$. In the second case the sum is in $B'$, and remains zero after (3). This proves part 1.
+
+In the negative case, work first over $S$, which fixes (3) and all CM endomorphisms. If the auxiliary lines remain transitive over $S$, the same averaging applied to $\iota_\lambda Z_{U,W}$ makes their $S$-rational invariant span zero by (5). Its $F$-rational subspace is then zero. This argument explicitly pays (4), rather than identifying two different targets over $F$.
+
+Invariants agree with rationality after tensoring by $\mathbf Q$: an invariant modulo torsion becomes an actual rational point after an integer multiplication, or use restriction and corestriction. Extending the coefficient field and applying a high-character projector preserves the proved inclusions.
+
+## 3. Full auxiliary images
+
+Both $F/\mathbf Q$ and $S/\mathbf Q$ are finite Galois solvable extensions; $S$ is the compositum of $D$ with $M(\sqrt[3]\Delta)$. For full $\mathrm{GL}_2(\mathbf F_\ell)$, $\ell\ge5$, restriction to a solvable Galois extension retains $\mathrm{SL}_2(\mathbf F_\ell)$. The latter is perfect, so has trivial image in a solvable quotient, and is transitive on the projective lines.
+
+Hence §2 applies over $F$ in the positive case and over $S$ in the negative case. This proves part 2 without linear-disjointness assumptions.
+
+## 4. The S4 image at 5 survives the actual phase
+
+The projective $G_9$ image is $S_4$. Its unique $S_3$ quotient is $S_4/V_4$, whose quadratic subfield is the real determinant-square field $\mathbf Q(\sqrt5)$. See [the large-Cartan intersection theorem, final section](R2119-only-a-common-cubic-rotation-quotient-can-split-another-large-cartan-star.md).
+
+Every $S_3$ quotient of $G=\operatorname{Gal}(S/\mathbf Q)$ has imaginary quadratic field. Indeed $G$ embeds in the product of the projective dihedral group of $D/\mathbf Q$ and the group of $M(\sqrt[3]\Delta)/\mathbf Q$, the latter being $S_3$ or $C_2$. Its commutator subgroup is contained in the product of the rotation groups. Complex conjugation $c$ inverts both, so
+
+$$
+                    chc^{-1}=h^{-1}\qquad(h\in[G,G]).
+
+$$
+In an $S_3$ quotient the commutator image is $C_3\ne1$. The image of $c$ thus acts by inversion on it and is a transposition. The quadratic field is imaginary. This includes all entanglements between the two original factors.
+
+The projective $5$-image over $S$ is normal in $S_4$. If it failed to contain $A_4$, it would lie in $V_4$, making the real-quadratic $S_3$ quotient a quotient of $G$, contrary to the preceding paragraph. Thus it contains $A_4$.
+
+The $A_4$-action on the six projective lines is transitive. The faithful transitive $S_4$-action has stabilizer of order four. If that stabilizer were contained in $A_4$, it would be its unique order-four subgroup $V_4$; normality would make it fix all six lines, contradicting faithfulness. Its intersection with $A_4$ has order two, yielding an orbit of size six. Hence the auxiliary action is transitive over $S$, and §2 proves part 3.
+
+## Remaining input
+
+For a nonfull nonsplit-normalizer auxiliary prime congruent to five modulo six, transitivity over $F$ alone is insufficient: the relevant same-target field is $S=F(\sqrt[3]\Delta)$. A nonzero same-target trace must survive the original cubic character (4), and a second direction must still be independent in the same high CM character. Two or three bare auxiliary orbits alone do not prove this independence.

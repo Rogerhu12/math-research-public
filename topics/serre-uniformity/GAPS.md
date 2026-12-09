@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-canonical-auxiliary-marks-the-actual-cubic-phase-and-the-transitive-hecke-obstruction**（已证明）：[完整证明](results/R2119-canonical-auxiliary-marks-the-actual-cubic-phase-and-the-transitive-hecke-obstruction.md)。对同一原p邻点轨V及同一CM靶B，严格eta复合 a_nm=a_m a_n^{εm} 排除了独立六根相位。正号辅助ℓ若在F=DpM传递，则全部真正pℓ标记的F有理CM线性span（含先有点间关系再下降的加权和）都落原V。负号ℓ的返回同B相位恰为 S=F(∛Δ)，即原E[3]的三分划域；若辅助星在S传递，其同B有理span为0。故所有满GL2辅助ℓ，以及5的G9/S4，都不能给任何同χ第二向量；7在Kp=M时也已全付真实marked障碍。G9在S仍含A4，因为该实际可解复合域所有S3商的二次域仍虚，与G9的实Q√5不符。只把非满normalizer负ℓ在这一真实S中的三轨与同χ独立性留下，未以裸轨数代替相位或独立性。
+
 此前完整页面保存在[2026-12-08-GAPS-before-joint_support.md](notes/2026-12-08-GAPS-before-joint_support.md)；未付量词均保留。
 
 **R2119-a-strict-joint-cubic-support-bound-and-three-class-number-tests-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-strict-joint-cubic-support-bound-and-three-class-number-tests-at-the-same-eisenstein-companion.md)。对 [Δ]=[−3] 且同一实际 j0伴随 A 满足 E[N]≅A[N] 的整个原 M-Cartan N，无条件 U T≥c₀N^{2+c}：U为原J正非三倍支撑，T为负非三倍支撑。3分划置换 r 与四线标准 σ 的逐幂迹满足 |σ|≤r，正Euler下界来自固定χ−3；同时检测4cycle及split双换位，后者用A的有理3同源在mod3与原E迹异，得到严格超过平方的幂而无留数比假设。若还同A[2N]，以 α=κJ、β=κ4dA 的四条真实立方线给三个单向检测：l_j≤(2−η)l_0时分别强 H_b=20+UT²、H_+=20+UTU_−、H_−=20+UTU_+ ≥CηN^{4+cη}，其中U_+U_−=U。条件均是原pure cubic域删去6UT后的真类数-regulator比；β平/β=α±的退化立方类逐项列出，未强用反向三循环差。全符号、无ω/height门；U/T任大、三留数条件均失败及原全部p仍未排除。
