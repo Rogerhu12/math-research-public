@@ -1,0 +1,195 @@
+name: Test the whole original meridian and its two-wave complement at one millionth
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-directed-millionth-material-gap.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+
+  MONITOR: |
+    parent=$$
+    (while sleep 2200; do
+       bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }
+     done) &
+    monitor=$!
+    trap 'kill "$monitor" 2>/dev/null || true' EXIT
+
+jobs:
+  panels:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 325
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        side: [-1, 1]
+        packet: ['00', '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23']
+    env:
+      RULE_SIDE: side-${{ matrix.side }}-packet-${{ matrix.packet }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify the two rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fix the scientific source snapshot and verify the new entry point
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_two_face_material_gap.py" "$RUNNER_TEMP/science/material_terminal_matched_segment.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48338167897
+          name: closed-taylor-input-${{ matrix.packet }}-48338167897
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/work/rows
+      - name: Open exact historical material inputs for this new local source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/work"
+          cd "$RUNNER_TEMP/work"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343/zip" > original.zip
+          echo '3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183  original.zip' | sha256sum -c -
+          python - <<'PY'
+          import os,shutil,zipfile
+          from pathlib import Path
+          names=['common','features']
+          if os.environ['SIDE']=='-1':
+              names+=['lower','radial']
+          with zipfile.ZipFile('original.zip') as directory:
+              for name in names:
+                  hits=[v for v in directory.infolist() if Path(v.filename).name==name+'.zip']
+                  assert len(hits)==1,(name,directory.namelist())
+                  with directory.open(hits[0]) as reader, open(name+'.zip','wb') as writer:
+                      shutil.copyfileobj(reader,writer)
+                  where=Path({'features':'features','radial':'matched-radial'}.get(name,'.'))
+                  where.mkdir(exist_ok=True)
+                  with zipfile.ZipFile(name+'.zip') as z:z.extractall(where)
+                  Path(name+'.zip').unlink()
+          PY
+          rm original.zip
+          tar xf "$(find . -name common.tar -print -quit)"
+          if [[ "$SIDE" == "-1" ]]; then
+            tar xf "$(find . -name lower.tar -print -quit)" trace interior
+            node "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$(find features -name new.ndjson -print -quit)" selected-table.ndjson
+          else
+            cp "$(find features -name new.ndjson -print -quit)" selected-table.ndjson
+          fi
+
+      - name: Evaluate the new directed shift and both original physical H1 covectors
+        env:
+          PACKET: ${{ matrix.packet }}
+          SIDE: ${{ matrix.side }}
+        run: |
+          set -euo pipefail
+          eval "$MONITOR"
+          python -u "$RUNNER_TEMP/science/r633_two_face_material_gap.py" panels "$RUNNER_TEMP/work" "$PACKET" "$SIDE" "$RUNNER_TEMP/shifted"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/shifted/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: millionth-material-${{ matrix.side }}-${{ matrix.packet }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/shifted/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+  finish:
+    needs: panels
+    runs-on: ubuntu-24.04
+    timeout-minutes: 160
+    env:
+      RULE_SIDE: terminal
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify the two rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fix the scientific source snapshot and verify the new entry point
+        run: |
+          set -euo pipefail
+          cp -a "$PHYS" "$RUNNER_TEMP/science"
+          python -m py_compile "$RUNNER_TEMP/science/r633_two_face_material_gap.py" "$RUNNER_TEMP/science/material_terminal_matched_segment.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: millionth-material-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/groups
+      - name: Count the complete original and rank-two-bordered directed forms
+        run: |
+          set -euo pipefail
+          eval "$MONITOR"
+          python -u "$RUNNER_TEMP/science/r633_two_face_material_gap.py" terminal "$RUNNER_TEMP/groups" "$RUNNER_TEMP/result"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/result/"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP']);records=[]
+          for filename in sorted((temp/'groups').rglob('*.rules.jsonl')):
+              records.extend(json.loads(row) for row in filename.read_text().splitlines())
+          if {r['side'] for r in records}!={'side-%d-packet-%02d'%(s,j) for j in range(24) for s in (-1,1)}:
+              raise ValueError('missing actual pull')
+          for r in records:print('ORIGINAL_TWO_FACE_SHIFT_PULL',json.dumps(r,sort_keys=True))
+          (temp/'result'/'panel-pulls.json').write_text(json.dumps(records,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: millionth-two-directed-material-faces-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
