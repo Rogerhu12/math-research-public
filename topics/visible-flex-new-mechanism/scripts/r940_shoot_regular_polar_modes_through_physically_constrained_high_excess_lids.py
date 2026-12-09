@@ -1,0 +1,268 @@
+"""Actual regular-polar shooting in physically constrained high-excess lids.
+
+The final endpoint is a specified positive-slope projective target, not a
+claimed Hu flat tail. All outcomes are retained, including failure. Fixed
+Galerkin or shooting success is not a nonlinear isometry certificate.
+"""
+import hashlib,importlib.util,json,math,sys,time
+from fractions import Fraction
+from pathlib import Path
+import numpy as np
+from scipy.integrate import quad,solve_ivp
+from scipy.optimize import brentq,minimize,LinearConstraint
+BASE_NAME="r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py"
+spec=importlib.util.spec_from_file_location("actual_high_excess_base",Path(__file__).with_name(BASE_NAME))
+base=importlib.util.module_from_spec(spec);spec.loader.exec_module(base)
+
+def digest(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def emit(name,obj):print("ACTUAL_REGULAR_POLAR_"+name,json.dumps(obj,allow_nan=False),flush=True)
+
+class Shooting:
+    def __init__(self,cfg,parent):
+        self.cfg=cfg;self.base=base.Profile(parent);self.modes=np.array([4.,9.])
+        self.frequency_count=cfg["frequency_count"];self.nc=1+2*self.frequency_count
+        self.eps=cfg["center_paraboloid_slope"];self.scale=cfg["control_scale"]
+        self.l=self.base.peakleft+1e-5;self.u=self.base.peakright-1e-5
+        self.yl=math.log(self.l);self.yu=math.log(self.u)
+        self.p0=self.base.w0*self.base.r0**(2*self.modes-1)
+        self.cut=brentq(lambda r:self.nu(r,np.zeros(self.nc))[0]/
+            math.sqrt(1-self.nu(r,np.zeros(self.nc))[0]**2)-cfg["positive_cut_slope"],
+            self.base.right-self.base.eps,self.base.right-1e-10,xtol=2e-15)
+        self.start=cfg["polar_start_radius"]
+        self.left=[];self.right=[];self.prefix=[];self.suffix=[]
+        for j in (2,3):
+            def rhs(r,v):
+                n,d=self.nu(r,np.zeros(self.nc));k=r*d/(n*(1-n*n))
+                return [v[1]/r,((1-k)*v[1]+j*j*k*v[0])/r]
+            a=solve_ivp(rhs,[self.start,self.l],[1.,float(j)],
+                rtol=3e-12,atol=1e-13,max_step=0.0002,method="DOP853",dense_output=True)
+            b=solve_ivp(rhs,[self.cut,self.u],[1.,float(j*j)],
+                rtol=3e-12,atol=1e-13,max_step=0.0002,method="DOP853",dense_output=True)
+            assert a.success and b.success
+            self.prefix.append(a);self.suffix.append(b)
+            self.left.append(self.fp_to_vz(self.l,a.y[:,-1],j))
+            self.right.append(self.fp_to_vz(self.u,b.y[:,-1],j))
+        self.left=np.array(self.left);self.right=np.array(self.right)
+        self.boundary_report=[dict(j=j,regular_state_at_control_start=self.prefix[i].y[:,-1].tolist(),
+            outer_target_backpropagated_state=self.suffix[i].y[:,-1].tolist(),
+            regular_control_unit_vector=self.left[i].tolist(),
+            outer_control_unit_vector=self.right[i].tolist())
+            for i,j in enumerate((2,3))]
+        points=sorted(set([0.,.02,.03,.04,self.l,self.u,self.base.R]+self.base.breakpoints))
+        self.outside_h=0.
+        for a,b in zip(points[:-1],points[1:]):
+            if b<=self.l or a>=self.u:
+                self.outside_h+=quad(lambda r:self.height_integrand(r,np.zeros(self.nc)),a,b,
+                                      epsabs=3e-12,epsrel=3e-12,limit=160)[0]
+        self.make_grid(cfg["working_panels"])
+        rr=np.linspace(self.l,self.u,cfg["constraint_points"])
+        self.cr=rr;self.cn=np.array([self.nu(r,np.zeros(self.nc)) for r in rr])
+        self.cb,self.cdb=self.basis(rr)
+        # Every linear inequality is checked on a denser independent grid later.
+        matrix=np.vstack([self.cb,-self.cb,self.cdb,-self.cdb])
+        upper=np.r_[cfg["nu_max"]-self.cn[:,0],self.cn[:,0]-cfg["nu_min"],
+                    cfg["meridian_curvature_cap"]-self.cn[:,1],
+                    cfg["meridian_curvature_cap"]+self.cn[:,1]]
+        self.linear=LinearConstraint(matrix,np.full(len(upper),-np.inf),upper)
+        self.last_key=None
+    def base_nu(self,r):
+        n,d=self.base.at(float(r))
+        if r<.04:
+            h=math.sqrt(1+(self.eps*r)**2);v=self.eps*r/h;vp=self.eps/h**3
+            if r<=.03:c,cp=1.,0.
+            else:c=1-base.step((r-.03)/.01);cp=-base.stepp((r-.03)/.01)/.01
+            n+=c*v;d+=c*vp+cp*v
+        return n,d
+    def basis(self,r):
+        rr=np.atleast_1d(np.asarray(r,dtype=float));t=(rr-self.l)/(self.u-self.l)
+        delta=self.cfg["envelope_fraction"]
+        L=base.step(t/delta);R=base.step((1-t)/delta)
+        E=L*R
+        dE=(base.stepp(t/delta)*R-L*base.stepp((1-t)/delta))/delta
+        terms=[np.ones_like(t)];ders=[np.zeros_like(t)]
+        for k in range(1,self.frequency_count+1):
+            a=2*math.pi*k
+            terms.extend([np.cos(a*t),np.sin(a*t)])
+            ders.extend([-a*np.sin(a*t),a*np.cos(a*t)])
+        M=np.array(terms).T;D=np.array(ders).T
+        return self.scale*E[:,None]*M,self.scale*(dE[:,None]*M+E[:,None]*D)/(self.u-self.l)
+    def nu(self,r,a):
+        n,d=self.base_nu(r)
+        if self.l<r<self.u and np.any(a):
+            b,db=self.basis(r);n+=float(b[0]@a);d+=float(db[0]@a)
+        return n,d
+    def height_integrand(self,r,a):
+        n,_=self.nu(r,a)
+        return n/math.sqrt(1-n*n)
+    def fp_to_vz(self,r,fp,j):
+        n,_=self.base_nu(r);w=n/math.sqrt(1-n*n);P=w*r**(2*j*j-1)/self.p0[0 if j==2 else 1]
+        out=np.array([fp[0],P*(fp[1]-j*j*fp[0])])
+        return out/np.linalg.norm(out)
+    def make_grid(self,N):
+        self.N=N;edge=np.linspace(self.yl,self.yu,N+1);self.mid=np.exp((edge[:-1]+edge[1:])/2)
+        self.h=(self.yu-self.yl)/N
+        self.dr=np.diff(np.exp(edge))
+        self.bn=np.array([self.base_nu(float(r))[0] for r in self.mid])
+        self.B,self.dB=self.basis(self.mid)
+        self.rpower=self.mid[:,None]**(2*self.modes[None,:]-1)/self.p0
+        self.k=np.sqrt(self.modes*(self.modes-1))
+        self.co=np.cos(self.k*self.h);self.si=np.sin(self.k*self.h)
+        self.last_key=None
+    def height_and_gradient(self,a):
+        n=self.bn+self.B@a
+        if np.any(n>=1) or np.any(n<=0):return 1e6,np.zeros(self.nc)
+        den=np.sqrt(1-n*n);w=n/den
+        return self.outside_h+float(self.dr@w),(self.dr/den**3)@self.B
+    def transfer(self,a):
+        key=np.asarray(a).tobytes()
+        if key==self.last_key:return self.last_value
+        n=self.bn+self.B@a
+        # Invalid trial points have an explicit penalty and are never accepted.
+        n=np.clip(n,1e-5,1-1e-8)
+        w=n/np.sqrt(1-n*n);P=w[:,None]*self.rpower
+        dlog=self.B/(n*(1-n*n))[:,None]
+        v=self.left.copy();dv=np.zeros((2,2,self.nc));lognorm=np.zeros(2)
+        for i in range(self.N):
+            b=self.si/(self.k*P[i]);d=-self.k*P[i]*self.si
+            f,z=v[:,0].copy(),v[:,1].copy()
+            df,dz=dv[:,0,:].copy(),dv[:,1,:].copy()
+            nv=np.array([self.co*f+b*z,d*f+self.co*z]).T
+            nd=np.stack([self.co[:,None]*df+b[:,None]*dz-
+                         (b*z)[:,None]*dlog[i],
+                         d[:,None]*df+self.co[:,None]*dz+
+                         (d*f)[:,None]*dlog[i]],axis=1)
+            norm=np.linalg.norm(nv,axis=1);v=nv/norm[:,None]
+            dv=(nd-v[:,:,None]*np.einsum("ij,ijk->ik",v,nd)[:,None,:])/norm[:,None,None]
+            lognorm+=np.log(norm)
+        res=v[:,0]*self.right[:,1]-v[:,1]*self.right[:,0]
+        jac=dv[:,0,:]*self.right[:,1,None]-dv[:,1,:]*self.right[:,0,None]
+        self.last_key=key;self.last_value=(res,jac,lognorm)
+        return self.last_value
+    def objective(self,a):
+        r,J,_=self.transfer(a)
+        return float(r@r),2*r@J
+    def constraints(self):
+        return [self.linear,dict(type="ineq",
+          fun=lambda a:self.cfg["height_cap"]-self.height_and_gradient(a)[0],
+          jac=lambda a:-self.height_and_gradient(a)[1])]
+    def feasible(self,a,tol=0.):
+        n=self.cn[:,0]+self.cb@a;d=self.cn[:,1]+self.cdb@a
+        return (np.max(n)<=self.cfg["nu_max"]+tol and np.min(n)>=self.cfg["nu_min"]-tol
+          and np.max(abs(d))<=self.cfg["meridian_curvature_cap"]+tol
+          and self.height_and_gradient(a)[0]<=self.cfg["height_cap"]+tol)
+    def exact_transfer(self,a,max_step_divisor=256):
+        nc=self.nc;initial=np.zeros((2,2,1+nc));initial[:,:,0]=self.left
+        def rhs(y,state):
+            r=math.exp(y);n,_=self.nu(r,a);w=n/math.sqrt(1-n*n)
+            B,_=self.basis(r);dl=B[0]/(n*(1-n*n))
+            P=w*r**(2*self.modes-1)/self.p0
+            s=state.reshape(2,2,1+nc);out=np.empty_like(s)
+            out[:,0,:]=s[:,1,:]/P[:,None]
+            out[:,1,:]=-self.k[:,None]**2*P[:,None]*s[:,0,:]
+            out[:,0,1:]-=(s[:,1,0]/P)[:,None]*dl
+            out[:,1,1:]+=(-self.k**2*P*s[:,0,0])[:,None]*dl
+            return out.ravel()
+        sol=solve_ivp(rhs,[self.yl,self.yu],initial.ravel(),method="DOP853",rtol=2e-11,atol=1e-12,
+                      max_step=(self.yu-self.yl)/max_step_divisor,dense_output=True)
+        assert sol.success
+        raw=sol.y[:,-1].reshape(2,2,1+nc);v=raw[:,:,0];der=raw[:,:,1:]
+        norm=np.linalg.norm(v,axis=1);v=v/norm[:,None]
+        der=(der-v[:,:,None]*np.einsum("ij,ijk->ik",v,der)[:,None,:])/norm[:,None,None]
+        residual=v[:,0]*self.right[:,1]-v[:,1]*self.right[:,0]
+        jac=der[:,0,:]*self.right[:,1,None]-der[:,1,:]*self.right[:,0,None]
+        return residual,jac,sol
+    def exact_height(self,a):
+        h=quad(lambda r:self.height_integrand(r,a),self.l,self.u,epsabs=2e-11,epsrel=2e-11,
+               points=[self.base.rl-self.base.blend,self.base.rl,self.base.rr,self.base.rr+self.base.blend],
+               limit=250)[0]
+        return self.outside_h+h
+    def independent(self,a):
+        rr=np.unique(np.r_[np.linspace(0,1,self.cfg["independent_profile_points"]),
+                  np.linspace(self.l,self.u,self.cfg["independent_control_points"]),self.base.breakpoints,.03,.04])
+        val=np.array([self.nu(float(r),a) for r in rr]);n,d=val[:,0],val[:,1]
+        assert np.max(n)<1 and np.min(n)>=0
+        w=n/np.sqrt(1-n*n)
+        par=np.divide(n,rr,out=np.full_like(rr,self.eps),where=rr>0)
+        h=self.exact_height(a);R=1.;rho=.4;eta=.001;H0=.01
+        D=max(math.hypot(2*R,h),2*rho+math.hypot(2*(R+eta),H0),
+              rho+math.hypot(2*R+eta,h+rho+H0))
+        res,J,sol=self.exact_transfer(a,512)
+        row=dict(coefficients=a.tolist(),whole_height_quadrature=h,
+                 closed_diameter_formula_at_that_height=D,
+                 independent_nu_min=float(n.min()),independent_nu_max=float(n.max()),
+                 independent_meridian_curvature_max=float(abs(d).max()),
+                 independent_parallel_curvature_max=float(abs(par).max()),
+                 independent_ode_projective_residual=res.tolist(),
+                 residual_jacobian_singular_values=np.linalg.svd(J,compute_uv=False).tolist(),
+                 positive_cut_radius=self.cut,positive_cut_slope=self.cfg["positive_cut_slope"],
+                 endpoint_target_p_over_f=[4,9],true_flat_tail_included=False,
+                 continuous_interval_geometry_certificate=False,nonlinear_isometry=False)
+        return row,dict(r=rr,nu=n,nu_r=d,w=w,coefficients=a)
+def main():
+    cfgpath,out=map(Path,sys.argv[1:]);out.mkdir(exist_ok=True)
+    raw=cfgpath.read_bytes();cfg=json.loads(raw)
+    parentpath=cfgpath.parent/cfg["parent_config_name"];parent=json.loads(parentpath.read_bytes())
+    began=time.perf_counter();s=Shooting(cfg,parent)
+    emit("BOUNDARY_LINES",dict(actual_profile_is_new=True,rows=s.boundary_report,cut=s.cut,
+                               controls=s.nc,height_cap=cfg["height_cap"]))
+    rng=np.random.default_rng(cfg["seed"]);best=None;records=[]
+    for trial in range(cfg["starts"]):
+        if trial==0:a=np.zeros(s.nc)
+        else:
+            a=rng.normal(0,1.8,s.nc);a[0]-=.35
+            for k in range(50):
+                if s.feasible(a):break
+                a*=.75
+        result=minimize(lambda v:s.objective(v),a,jac=True,method="SLSQP",constraints=s.constraints(),
+            bounds=[(-cfg["coefficient_bound"],cfg["coefficient_bound"])]*s.nc,
+            options=dict(maxiter=cfg["iterations"],ftol=1e-15,disp=False))
+        r,J,ln=s.transfer(result.x);record=dict(trial=trial,iterations=result.nit,
+          objective=float(r@r),residual=r.tolist(),height=s.height_and_gradient(result.x)[0],
+          feasible=s.feasible(result.x,1e-7),optimizer_success=bool(result.success),
+          message=str(result.message),coefficients=result.x.tolist())
+        records.append(record);emit("ACTUAL_CONSTRAINED_SHOOTING_RETURN",record)
+        if record["feasible"] and (best is None or record["objective"]<best["objective"]):best=record
+        if best is not None and best["objective"]<cfg["stop_objective"]:break
+    assert best is not None
+    a=np.array(best["coefficients"]);refinements=[]
+    for panels in cfg["refinement_panels"]:
+        s.make_grid(panels)
+        before=s.transfer(a)[0]
+        result=minimize(lambda v:s.objective(v),a,jac=True,method="SLSQP",constraints=s.constraints(),
+            bounds=[(-cfg["coefficient_bound"],cfg["coefficient_bound"])]*s.nc,
+            options=dict(maxiter=80,ftol=1e-16,disp=False))
+        if s.feasible(result.x,1e-7):a=result.x
+        refinements.append(dict(panels=panels,before=before.tolist(),after=s.transfer(a)[0].tolist(),
+                                iterations=result.nit,coefficients=a.tolist()))
+        emit("REFINEMENT",refinements[-1])
+    # Two true-ODE equalities polished in all control directions, with explicit
+    # acceptance by the same physical inequalities. This is not fixed-g mesh refinement.
+    true_updates=[]
+    for k in range(8):
+        r,J,_=s.exact_transfer(a)
+        if np.max(abs(r))<2e-10:break
+        delta=-J.T@np.linalg.solve(J@J.T,r)
+        accepted=False
+        for power in range(12):
+            candidate=a+delta*2**(-power)
+            if not s.feasible(candidate,1e-8):continue
+            cr,_,_=s.exact_transfer(candidate)
+            if np.linalg.norm(cr)<np.linalg.norm(r):
+                a=candidate;accepted=True
+                true_updates.append(dict(step=k,alpha=2**(-power),before=r.tolist(),after=cr.tolist()))
+                emit("TRUE_ODE_UPDATE",true_updates[-1]);break
+        if not accepted:break
+    independent,arrays=s.independent(a)
+    state=out/"actual-regular-polar-lid-and-two-mode-controls.npz";np.savez_compressed(state,**arrays)
+    report=dict(config_sha256=hashlib.sha256(raw).hexdigest(),parent_config_sha256=digest(parentpath),
+        boundary_lines=s.boundary_report,shooting_trials=records,refinements=refinements,
+        actual_true_ode_updates=true_updates,independent=independent,array_sha256=digest(state),
+        array_bytes=state.stat().st_size,wall_seconds=time.perf_counter()-began,
+        scope="New regular-polar reference and positive-cut shooting only. No actual flat tail, nonlinear movie, 1ppm certificate or macro witness.")
+    target=out/"actual-regular-polar-constrained-shooting-summary.json"
+    target.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
+    emit("INDEPENDENT",independent)
+    emit("SUMMARY",dict(output_sha256=digest(target),array_sha256=report["array_sha256"],
+         array_bytes=report["array_bytes"],wall_seconds=report["wall_seconds"],
+         config_sha256=report["config_sha256"],shooting_trials=len(records)))
+if __name__=="__main__":main()

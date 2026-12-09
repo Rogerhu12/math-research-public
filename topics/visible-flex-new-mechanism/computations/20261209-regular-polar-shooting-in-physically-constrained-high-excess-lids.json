@@ -1,0 +1,27 @@
+{
+  "parent_config_name": "20261209-new-high-excess-outward-lid-with-short-high-q-core.json",
+  "center_paraboloid_slope": 0.00001,
+  "polar_start_radius": 0.01,
+  "positive_cut_slope": 0.000001,
+  "frequency_count": 4,
+  "control_scale": 0.005,
+  "envelope_fraction": 0.1,
+  "coefficient_bound": 3,
+  "working_panels": 384,
+  "constraint_points": 513,
+  "height_cap": 2.55,
+  "meridian_curvature_cap": 2.48,
+  "nu_min": 0.965,
+  "nu_max": 0.99985,
+  "starts": 18,
+  "iterations": 160,
+  "seed": 2026120913,
+  "stop_objective": 1e-14,
+  "refinement_panels": [
+    768,
+    1536
+  ],
+  "independent_profile_points": 16385,
+  "independent_control_points": 8193,
+  "scope": "A new regular-polar high-excess lid. Match j=2,3 regular shooting to an explicitly labelled positive-slope target with curvature and full height constraints; retain actual failures. This is not an exact flat-tail or nonlinear-family certificate."
+}
