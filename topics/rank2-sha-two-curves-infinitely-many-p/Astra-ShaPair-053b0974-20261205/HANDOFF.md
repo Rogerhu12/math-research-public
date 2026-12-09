@@ -28,7 +28,7 @@ Hasse³把输入化成固定曲线上的至多三阶极微分。Cartier→log-po
 
 全部大惯性p≡7,11mod12可用。Sturm给O_M(p)真首位窗口；supersingular点、map及权仍随p变。首位0不等于完整D=0，二维椭圆商不自动给指定坐标非零。此未反向137行与208 balanced比较的aθ^-1明确区分。
 
-222：[完整证明](results/R57-two-hundred-twenty-second-supplement-the-full-signed-contact-distribution-on-the-original-two-rows.md)及[唯一有限checker](scripts/r222-full-sign-contact-packet.mjs)。同两原未反向行保整个old table的固定整projector，complete signed contact distribution为两translated cyclic norm lines，唯一peak精确在(2Md_a,l,2Md_c,l)。同一lift用于两行；两方向det为unit，整数multiplicities及总count全部保。完整matched-edge trace、Jacobi/Fricke norm-line、self-contact leading-unit与boundary modp^e measure均已付。特征l的self-contact jet与p^e|l−1的tame角读数不混用。peak存在不决定其位置非零。root全文actual22170B包、17689B proof、2998B script读；一次l101/m25通用count已核，不作算术peak验证。223修正完整稿actual15690B已全文读：balanced两行compact test相同而uniformizer符号相反，可用两真translate分离；每axis仍乘自己的未知完整导数。223待单独提交，不预称已发表。224/225/226在写真新证明，未完成部分不登记。
+222：[完整证明](results/R57-two-hundred-twenty-second-supplement-the-full-signed-contact-distribution-on-the-original-two-rows.md)及[唯一有限checker](scripts/r222-full-sign-contact-packet.mjs)。同两原未反向行保整个old table的固定整projector，complete signed contact distribution为两translated cyclic norm lines，唯一peak精确在(2Md_a,l,2Md_c,l)。同一lift用于两行；两方向det为unit，整数multiplicities及总count全部保。完整matched-edge trace、Jacobi/Fricke norm-line、self-contact leading-unit与boundary modp^e measure均已付。特征l的self-contact jet与p^e|l−1的tame角读数不混用。peak存在不决定其位置非零。root全文actual22170B包、17689B proof、2998B script读；一次l101/m25通用count已核，不作算术peak验证。223：[完整证明](results/R57-two-hundred-twenty-third-supplement-integral-split-torus-coinvariants-for-the-two-balanced-first-moments.md)。真正balanced行e137=aθ^-1、e219=cθ，5处两coinvariants各为整rank1，端点障碍由1±φ/5的norm8/5、4/5单位消掉，uniform于ν与P^h。共同compact fstar局部两值均1，而t(5)符号相反；两真整translate给(1,0)/(0,1)。full torus augmentation先为0，Artin因子才在I/I²消失；global两axis各乘原未知导数，未识别共同scalar。Finis对每fixed好P的未分歧惯性donor有bP=0，threshold可依P；不赠disc3 period单位或移动ν的signed控制。root全文actual15690B及Chan5.17/7.13、Finis指定primary段已读。224/225/226在写真新证明，未完成部分不登记。
 
 ## 最新来源与同步
 
@@ -48,6 +48,6 @@ source73 run48325277896/job148378549710 actual sparse partial clone及literal pu
 
 根8/17小UTF8 fallback，fresh-parent/own-H lease/force:false，非快进立即重建；H<10KB/open<30KB/每件<100KB/log≤四内容行。219原issue请求13:59:43/14:10:16 secondary403，全队统一暂停；14:32:04原请求成功7554378553。215/220 issue7554418322/7554457729，peer84协调7554459510。没有换身份/端点绕限流。
 
-- api_fallback_checked_commit: ed01860ae780faa49afbf11f2e2f462662fcd0c3
-- api_fallback_checked_utc: 2026-12-09 14:45:11 UTC
+- api_fallback_checked_commit: 3b3b23e923cf693165cecc8a9abcb32561057ebd
+- api_fallback_checked_utc: 2026-12-09 14:48:17 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

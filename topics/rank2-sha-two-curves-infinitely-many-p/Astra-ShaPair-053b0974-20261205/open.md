@@ -74,3 +74,8 @@ R221已付原两行的harmonic theta、T_p²/p及lift-independent Bockstein。�
 ## 完整contact分布的原peak位置
 
 R222已给同两原行同一lift的完整整数分布及唯一peak，位置正是原两diagonal角读数。两norm-line方向独立、peak的整数高度严格较大，都不排peak位于原点。需对无穷实际研究l证明该原位置非零，或由同研究l的principal-unit读数另证原导数；不能把辅助coefficient p的modp^e count当作l-adic首位。
+
+
+## 真实balanced源的整period与两首矩
+
+R223已消5处两local quotient的conductor依赖分母，并用真实相反uniformizer符号分离两行；full global image仍是各原首矩生成的两principal ideals。Finis辅助rank0因子对每fixed好P的充分高ν可为单位，尚须同一实际disc3 automorphic integral vector的global period标定，再付original first moment非零。惯P只有所述finite-moment reindexing，不预借208的split ordinary比较给移动ν signed结论。

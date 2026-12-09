@@ -49,3 +49,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.222：同两原行完整signed contact distribution
 
 [完整证明](results/R57-two-hundred-twenty-second-supplement-the-full-signed-contact-distribution-on-the-original-two-rows.md)及[checker](scripts/r222-full-sign-contact-packet.mjs)。固定整old projector保两行全部Fλ，完整contact trace和Jacobi/Fricke族保collision、horizontal、norm-line及leading-unit。共用同一lift的两行分布恰为两translated norm lines，整数质量只有s²、s²+s、(s+1)²三值，唯一peak正位于原(2Md_a,l,2Md_c,l)。其位置仍须实际非零；self-contact first jet仍是原S2。characteristic-l jet与tame p^e|l−1角读数区分。root完整actual包22170B、proof17689B、script2998B读，一次l101/m25 universal count只核计数式。
+
+
+## R57.223：两balanced原首矩的整split-torus quotient
+
+[完整证明](results/R57-two-hundred-twenty-third-supplement-integral-split-torus-coinvariants-for-the-two-balanced-first-moments.md)。实际e137=aθ^-1、e219=cθ两行在5处各有整rank1 torus coinvariants，uniform于ν及P^h；全部端点unit与几何尾积分写全。共同compact fstar两个局部值均1，t(5)字符相反，两个实际整translate分离两axis。complete first moment的全augmentation零使Artin因子在I/I²无额外项。每axis仍乘原未知导数，global period比例保留。Finis的实际inert未分歧donor bP=0，给每fixed好P的充分高ν单位，不含P-ramified donor或quaternionic period整标定。actual15690B修正版root全文读，两个原目标仍开。
