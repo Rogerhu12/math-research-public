@@ -1,5 +1,5 @@
 {
-  "entry": "verify_selected_anisotropic_world.py",
+  "entry": "positive_registered_final_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1176,14 +1176,22 @@
     "verify_selected_anisotropic_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_whole_marked_harmonic_matrix_and_all_tube_inputs_on_the_end_result_of_actual_successive_physical_torus_updates.py",
       "fe8bdccab9043238d01227e89575771396d66d0f"
+    ],
+    "positive_registered_final_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_successive_anisotropic_torus_with_two_globally_positive_shears_cut_off_only_at_its_true_signed_material_landmarks.py",
+      "993077f18fc784ead6a5835e5323f0a50e5bde35"
     ]
   },
   "previous": [
-    16333964315,
-    "e9795922722b5adb065b3bf1548e6d1fa58e1ac03ee43b50aa4b8cdaf299af66"
+    16336715014,
+    "4c99d5779a3eb841bd22ffb562230af7d1f6f821999f60ece4c635485ea69d87"
   ],
-  "subject": "Reconstruct the accepted quarter-half-quarter sequence and verify its own true complete Hodge and tube conditions",
+  "subject": "Preserve both signed material witnesses exactly while improving the full fixed tensor on the selected one-eighth spatially quadratic world",
   "additional_previous": [
+    [
+      16333964315,
+      "e9795922722b5adb065b3bf1548e6d1fa58e1ac03ee43b50aa4b8cdaf299af66"
+    ],
     [
       16331567823,
       "bd8a372b406820ced6999bf857d71d6d5c1ebc1322ec7e0db902495948b81289"
