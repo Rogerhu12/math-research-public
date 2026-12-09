@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[单位置整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)的12288×96共1179648矩形全过，共同径g相对误≤4.398468e−7（48435309257）。新芯重接既得14步385系数，整帽独网Gram .750964、焦1.54469/1.56184，未成整管。
+
 [横截抛物圈](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)已由48432933528接过整负肩：同一开放腰类至ℓ=.2820016严格保持ρ=.284两焦余、2|X|<2.827004、正流>.0367874、欧氏支撑>.01686。终边完整；对正支撑正曲率补盘，只欠真实固定径规的标量Dirichlet解在整圈的Neumann迹等于X·V。腰角及外g可同变。名义谱延伸场在独立全帽焦2.6274，仍欠实体；任点同位置六喷61cb5a88/48433157676。
 
 [真负肩覆盖保护圆座](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)：新肩从不变半径4真扫盘起，核过完整.282深度，已越过初始常弧能强制的特征域边界；全部整肩直径<2.819550、流支撑>.0543968、ρ=.284两焦过，腰材标>.85911468。新外帽整边条件应从同一真实空间位置和完整二迹计算，同时释放非保护区的真实腰曲率函数与外部径规，扫盘原圆弧字面锁定。真腰角±.001、曲率±.008、负肩径律±.4%的联合类全过，48431533190整肩D<2.826917、内偏支撑>.03680389、腰材标>.85597308。48431743326在该名义腰的1056个高模延伸中已把同一新补帽独立焦14.296降到2.6274，仍败。整条正帽椭圆Cauchy数据的存在性仍欠。根817非圆正腰即使增至宏幅，单独内在钟仍恒像，所需真实刚动凹片或非恒像等距族另付；旧179的全帽.153和旧管叶均不迁。
