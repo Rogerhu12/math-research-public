@@ -1,0 +1,30 @@
+{
+  "source_commit": "67d030e05c0034d5d547eeb9ed6ba506d5084257",
+  "steps": 128,
+  "order": 7,
+  "variational_steps": 48,
+  "variational_order": 6,
+  "parameter_depth": 12,
+  "Y_bounds": [
+    "1.19",
+    "1.28"
+  ],
+  "Z_bounds": [
+    ".35",
+    ".47"
+  ],
+  "endpoint_foci": [
+    [
+      "1.19",
+      ".455934439",
+      ".455934839"
+    ],
+    [
+      "1.28",
+      ".369164976",
+      ".369165376"
+    ]
+  ],
+  "geometry_cells": 4096,
+  "output": "reflection-cubic-certificate.json"
+}
