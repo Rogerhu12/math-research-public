@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_nonreal_effective_ideal
+
+**R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences**（已证明）：[完整证明](results/R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences.md)。四固定原B_r=Z^p>1令δ=r mod3、V_r=(r²+δr+1)/3，原非实邻元β=(r−δζ)/√−3给reference k内真norm-one R_α。所有α|β的非scalar-square污染有原单图预算；rough u逐位同相位，R_{γu}≡±Rγ^(u mod√−3)。与先前整数邻元的精确小剩余合用、在d处以奇CM端保非零二挠排负号，得min(loglogp,logP⁻V_r)≪1+(r/p)²。固定r≤Dp时V_r必有非平凡有界全小因子m₀及互素m₁>1、P⁻m₁≥c logp，所有中间divisor norms禁；因此V_r为任意素数幂的全部固定比例支排。小范数有限值由固定genus4 fibre product完整证明，§5另付有效常数。原R1418高阶scalar质量不重计；双种因子都在的余支未排。 新§4逐方向锁定有界小理想γ与原残点α_s的radicals完全相同，rad(V_s)|r−s。任一Eisenstein split素理想λ由Rλ≠±1自身给Ann(Gbar)=πλ的真地方，无大小阈；fixed A°仅odd因素5/11/23/29全惰，排πG=0；同π相位排共轭方向。若r=6l−1且l为大素数，l≡1(3)必须l≡1(7)，l≡−1(3)必须l≡−1(19)，不加V_r其他支撑限制。这完整排其余同余类，保留两条指定类。 新§5给全共轭互素奇π-unit ξ的h(Rξ)=6Nξ·ĥ(G)+O_d(log(2+Nξ))：有限同向抵消受固定πG、arch由Euclidean Bezout及G离π-torsion的距离控制。全部大Normξ有exact Ann(Gbar)=πξ真地方，Möbius主质量6ĥ(G)Nξ∏(1−1/ℓ)且误差O_d(2^ω logNξ)。故变量ratio在logp>CW⁴下完整小理想Nγ≤W、其余prime≥c logp，且除一固定有效小范数表外γ=α_s，V_s|r−s。上述7/19条件失败遂给r≫p√loglogp。保留满足全部方向等式的双惰余支。
+
+根全文核ca94：h_w=3Nξĥ+O(1)、height差的同号min精确式；固定坏位用mπ formal log，arch共轭实T及O(√N) Bezout给O(logN)。理想ann含π恰一次，所有旧rank深度3(h+v(u))，Mobius仅单prime ideal幂留下单位valuation差，总成本≤3logNξ；各权重统一除[L:Q]。大范数primitive真place的同π符号排conjugate，并用较大norm先整除较小norm迫整理想相等。Root亲读Verzobio2021摘要承认旧qualitative theorem，仅登记实际定向消费者和有效量。无原p扫描。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

@@ -94,7 +94,7 @@ $$
 \tag{4}
 
 $$
-All intermediate divisor norms $B_{d,D}<v<c_{d,D}\log p$ of $V_r$ are excluded. Thus any family on which $V_r$ is a prime power has $r/p\to\infty$. The constants in this additional assertion can be ineffective.
+All intermediate divisor norms $B_{d,D}<v<c_{d,D}\log p$ of $V_r$ are excluded. Thus any family on which $V_r$ is a prime power has $r/p\to\infty$. The genus-four proof in this section does not make the constants effective; §5 supplies a separate effective proof.
 
 To prove this, first note that all $R_\alpha\bmod p$, for $\alpha\mid\beta$, belong to one fixed finite subset of $k^\times$ after reduction. At nonexceptional primes this follows from the same local calculation as in §1, now retaining its depth. If $e=|v(w([\alpha]G))|/3>0$ at the split place, the point $[\alpha]G$ meets $T$ or $-T$ to depth $e$, since $x$ is a parameter there and the order in $\operatorname{div}w$ is three. The maps $[\pi\beta/\alpha]$ and translation at $[\delta\zeta]G$ do not decrease this depth in the good group (the CM multiplication can increase it when its degree is divisible by (q)), so $v_q(J([r]G)-j(A))\ge e$, allowing a fixed loss at a fixed exceptional prime. The same holds for conjugate labels. At a fixed split $q$ where the invariant itself reduces to 0 or 1728, an unramified quadratic comparison is still available at thickness $e-O_{d,q}(1)$ when this is positive. In detail, choose a good short equation $y^2=x^3+a x+b$ for $A$ over $\mathbf Q_q$ and $j_0=j(A)$. For $J$ sufficiently close to $j_0$, put
 
@@ -154,3 +154,63 @@ $$
 because conjugation acts trivially modulo $\pi$. This contradicts (7), so $\xi\mid\gamma$ in the same orientation. Interchanging the two sides, every divisor of $\gamma$ with a primitive place must divide $\alpha_s$, with the same sign calculation since $\beta\equiv\alpha_s\bmod\pi$. Applying the threshold-free prime-ideal assertion gives the radical equality in (5).
 
 Finally $\beta-\alpha_s=(r-s)/\pi$. Every common oriented prime ideal divides this difference, so its rational prime divides $r-s$, since $\pi$ is a unit there. This completes (5) and (6). The two congruences still permit genuine arithmetic progressions of prime candidates; no existence of perfect powers in them, or unconditional exclusion of them all, is implied.
+## 5. Effective divisor gaps and the oriented equality at all large norms
+
+The conclusion of §§3–4 is effective, also in a variable-ratio range. With $W=\exp(C_d X)$ enlarged by an absolute-in-the-four-curves exponent constant, assume $\log p>C'_d W^4$. The entire part $(\gamma)$ of $(\beta)$ supported on prime ideals **of prime norm** at most $W$ has $1<N\gamma\le W$. If $N(\beta/\gamma)>1$, its smallest prime is at least $c_d\log p$. Equality (7), hence all of (5), holds with this choice. Moreover
+
+$$
+             (\gamma)=(\alpha_s),\qquad V_s\mid r-s                    \tag{8}
+
+$$
+unless both norms are at most an effective constant depending only on $d$. In (6) failure of the indicated congruence thus implies $r\gg_d p\sqrt{\log\log p}$: if $l\le W$ use $\log r\ll_d X$ and $r^2\gg_d p$; otherwise this range has $n_0=1$. More generally the same radical congruence applies for a composite complementary factor of $n$.
+
+### Heights and the full small part
+
+Set $\mathcal O=\mathbf Z[\zeta]$, $L=kK_0$. For every odd $\pi$-unit $\xi\in\mathcal O$ with $(\xi,\bar\xi)=1$, one has
+
+$$
+       h(R_\xi)=6N\xi\,\widehat h(G)+O_d(\log(2+N\xi)).               \tag{9}
+
+$$
+This estimate does not require $\xi$ to divide the index in the original problem. The functions $w([\xi]G)$, $w([\bar\xi]G)$ each have height $3N\xi\,\widehat h(G)+O_d(1)$: the pole divisor $3(-T)$ of $w$ is linearly equivalent to $3(O)$ because $3T=O$. For nonzero algebraic numbers $a,b$, the loss from $h(a)+h(b)$ to $h(a/b)$ is the sum of the weighted minima of the absolute valuations at places where their logarithms have the same sign, by the product formula.
+
+At a good finite place of residue characteristic $q\nmid6d$, simultaneous nonunits force both $[\pi\xi]\bar G=O$ and $[\pi\bar\xi]\bar G=O$, hence $[\pi]\bar G=O$ by coprimality. Since $G$ is integral, it reduces to $T$ or $-T$ at such a place; in particular $q\mid x(G)$, a fixed set. At least one of $\xi,\bar\xi$ has unit differential there, so the minimum of the two absolute valuations is at most the fixed order of $w(G)$ in absolute value; the endomorphism with unit differential preserves depth at the finite torsion section. At $d$ the two functions are units by the good-model argument in §2, valid for every odd $\xi$. At $2,3$ both endomorphism differentials are units. The valuations there are bounded uniformly: work over a fixed good-reduction extension, take a fixed integer $m$ bringing $[m\pi]G$ into a deep injective formal-logarithm disk, and use
+$\log_M([m\pi\xi]G)=\xi\log_M([m\pi]G)$.
+A point $[\xi]G$ very close to $T$ or $-T$ would give an unbounded valuation on the left since $[m\pi]$ kills that torsion and is regular there. The right hand side has fixed valuation. The same proof works for the other conjugate and for each of the finitely many places. Fixed regular local parameters convert the resulting bound to one for $w$. All constants here may be computed from the original fixed points and model.
+
+At a complex place $G,T$ are real in the given short model, up to the fixed sign of $T$, so $[\xi]G$ and $[\bar\xi]G$ are conjugate. By Euclidean division in $\mathcal O$ choose $a\xi+b\bar\xi=1$ with $|a|+|b|\ll\sqrt{N\xi}$: take an inverse of $\xi$ modulo $\bar\xi$ in a bounded fundamental domain scaled by $|\bar\xi|$, then solve for $b$. In the flat metric, if $[\xi]G$ approaches either $T_*=\pm T$ within distance $\rho$, so does the conjugate. Their above combination puts $G$ within $O(\sqrt{N\xi}\rho)$ of $[a+b]T_*\in\ker\pi$. The fixed distance of $G$ from that finite set is positive. Hence $\rho\gg_d(N\xi)^{-1/2}$, giving $O_d(\log(2+N\xi))$ for the archimedean valuation loss. This proves (9).
+
+In the finite-set proof of §3, the possible lifts $\lambda$ of $R_\xi\bmod p$ have $h(\lambda)\ll_d\exp(C_d X)$ uniformly: each nonscalar-square prime has $q\le\exp(C_dX)$ and absolute valuation cost $O_d(X)$, fixed chart losses included, and its $k$-factor is a power of $\varpi_q/\bar\varpi_q$ with height at most the corresponding cost up to a fixed constant. Therefore if $\log p>C'_d W^4$ and $N\xi<c_d\log p$ for a sufficiently small fixed $c_d>0$, the congruence is a characteristic-zero equality. By (9) this implies $N\xi\le W$ after increasing the exponent constant in $W$ past the bound just given. A first partial product crossing $W$ in the $W$-smooth part would have norm at most $W^2<c_d\log p$ for sufficiently large $p$, which is impossible. Hence $N\gamma\le W$ and all larger prime factors of $V_r$ are at least $c_d\log p$. Its nontriviality follows from (1), more precisely from the implication proved in §2 under this same size hypothesis. Since $N\alpha_s\ll W^2$, the finite test following (3) now gives
+
+$$
+                     R_{\alpha_s}=\pm R_\gamma^e,\qquad
+                  e=(\beta/\gamma)\bmod\pi\in\{\pm1\}                \tag{10}
+
+$$
+over $k$. In fact the sign is positive: both sides before that sign reduce to $1$ at $d$, since $w([\xi]G)$ reduces to $-1$ on the normalized good model for every odd $\xi$. The oriented divisor comparison below already works with either global unit.
+
+### Primitive places for Eisenstein ideals
+
+Primitive divisors for CM endomorphism sequences with torsion translation already occur in [Verzobio, *Research in Number Theory* 7 (2021)](https://arxiv.org/abs/2010.10175). The proof here supplies an effective weighted mass in the two actual conjugate directions and uses it on the original pair of ideals; it does not claim the first qualitative translated primitive-divisor theorem.
+
+For any odd $\pi$-unit $\xi$ coprime to $\bar\xi$, of sufficiently large norm, there is a good place of $L$ for which the $\mathcal O$-annihilator of $\bar G$ is exactly $(\pi\xi)$ and $[\xi]\bar G=\pm T$. The norm threshold depends effectively only on $d$. Here is the full divisibility argument.
+
+Remove a fixed finite set of places above $6d x(G)$. Let $F(\mathfrak a)$ be the sum of $|v_w(w([a]G))|\log Nw/[L:\mathbf Q]$ over the remaining finite places, for $a$ generating $\mathfrak a\mid(\xi)$, with the additive valuation normalized to a uniformizer. A different generator only permutes zeros and poles. The height computation for the single $w([a]G)$ gives
+
+$$
+            F(\mathfrak a)=6N\mathfrak a\,\widehat h(G)
+                              +O_d(\log(2+N\mathfrak a)).
+
+$$
+The archimedean term was just bounded by the Euclidean combination for $a,\bar a$. At any removed finite place, if $[a]G$ approaches $\pm T$ use $\log_M([m\pi a]G)=a\log_M([m\pi]G)$ as above, now allowing $v_w(a)\ll_d\log(2+Na)$. A fixed local derivative and the order three in the divisor of $w$ bound the loss. This removes a fixed total cost of the displayed order.
+
+Whenever a remaining place contributes for $a$, the annihilator of $\bar G$ is $(\pi)\mathfrak b$ with $\mathfrak b\mid\mathfrak a$: it divides $(\pi a)$, but not $(a)$, since $[a]\bar G=\pm T$. Conversely if such a place occurs for $\mathfrak b$, it occurs for all $\mathfrak a$ with $\mathfrak b\mid\mathfrak a\mid(\xi)$, and no others. Write $a=bu$, with $b$ generating $\mathfrak b$. Its absolute valuation then equals $3(h_w+v_w(u))$, where $h_w>0$ is the depth of $[b]G$ at its indicated nonzero kernel point. This uses $[u]T=(u\bmod\pi)T$ and the formal logarithm, isometric at depth one since $q\ge5$ and $L$ is unramified there. In the ideal Möbius sum $\sum_{\mathfrak a\mid(\xi)}\mu((\xi)/\mathfrak a)F(\mathfrak a)$, the term $h_w$ disappears unless $\mathfrak b=(\xi)$. The term from $v_w(u)$ disappears unless $(\xi)/\mathfrak b$ is a positive power of the prime below $w$, in which case its unweighted valuation contribution is at most three. Indeed the Möbius sum of the valuation of an ideal divisor is one on powers of its prime and zero on all other nontrivial ideals. Summing with local weights costs at most $3\log N\xi$. The resulting mass at the *exact* annihilator therefore is
+
+$$
+   6\widehat h(G)N\xi\prod_{\ell\mid N\xi}(1-1/\ell)
+             + O_d(2^{\omega(N\xi)}\log(2+N\xi)).
+
+$$
+Each rational prime divisor occurs in just one Eisenstein direction, since $(\xi,\bar\xi)=1$. This main term is positive and dominates the error effectively for large $N\xi$. For example $2^{\omega(m)}\ll_\epsilon m^\epsilon$ and $\prod_{\ell\mid m}(1-1/\ell)\gg_\epsilon m^{-\epsilon}$ follow effectively by separating the finitely many small primes.
+
+Apply the proof of the orientation in §4 to a generator of whichever of $(\alpha_s),(\gamma)$ has larger norm. The primitive-place theorem gives a place with annihilator exactly that entire ideal times $(\pi)$ once its norm exceeds the effective bound. The sign at that place forces its generator to divide the other generator, not its conjugate, by precisely the calculation in §4: $\beta\equiv\alpha_s\bmod\pi$ and $\bar\gamma\equiv\gamma\bmod\pi$. The inequality of norms then forces equality. The difference $\beta-\alpha_s=(r-s)/\pi$ is divisible by $(\alpha_s)$; because this ideal uses at most one direction above each split rational prime, $N\alpha_s$ divides the rational integer $r-s$. This proves (8).
