@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147982785690 actual git pull --rebase：公2026-12-09T02:02:34Z已读9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471，私2026-12-09T02:02:43Z已读2c088ac667983b31bf3d7451ab847a3bcd38f282；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：aux_seven
+
+**R2119-the-auxiliary-seven-star-remains-transitive-over-every-original-cartan-field-with-rotation-field-M**（已证明）：[完整证明](results/R2119-the-auxiliary-seven-star-remains-transitive-over-every-original-cartan-field-with-rotation-field-M.md)。同一原异常 p>37 若 Kp=M=Q√−3，则全部8个辅助7循环核在 DpM=Dp 上仍单轨，含整J。Zywina2015 §4.4 的真实 Xns(7) 双覆盖 y²=−Q(t)、Q=2t⁴−14t³+21t²+28t+7 在 P¹(F3) 无零，故K7恒在3不分歧；若共享实二次域，p3mod4迫K7=Q√−21p矛盾，p1mod4则迫自身e4且j1728超奇异矛盾。一般K下 D7∩DpM 只可平凡/C2/V4，大自身惯性排D8/D16，额外中心C2不能补缺旋转；7星恰分4+4 iff 唯一实二次R7=K7Q√−7已含DpM。此排除了M分支的裸7轨第二向量路线；未排携六根标记角色的加权迹，也不把别域分轨当同χ独立性。
+
+根全文亲核，亲读 Zywina arXiv1508.07660 §4.4 Lem4.4 的双覆盖推导及 CM t=1 定号。mod3四个射影值2,1,2,1直接核对；逐个D16的指数2子群检查两奇偶轨，唯一实二次判据准确。D2(p+1)×C2 到 D8/D16 的满射必须把r映为满旋转，b=1/3奇性迫自身惯性阶≥4，与辅助projective e/gcd(e,2)≤3冲突。不移用7处超奇异或K7不在7分歧的错误前提。
+
+本次实际同步：run48167530304/job147982785690 actual git pull --rebase：公2026-12-09T02:02:34Z已读9eeeb626ed0ca07f0fd5f227c2ef36b59c9fe471，私2026-12-09T02:02:43Z已读2c088ac667983b31bf3d7451ab847a3bcd38f282；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
