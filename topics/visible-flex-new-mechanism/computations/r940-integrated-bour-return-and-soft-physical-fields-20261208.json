@@ -1,5 +1,5 @@
 {
- "entry": "geometry_of_half_anisotropic_step.py",
+ "entry": "rebuild_supported_shorter_movie.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1129,33 +1129,29 @@
    "topics/visible-flex-new-mechanism/scripts/r940_move_the_nonconformal_periods_and_the_actual_generalized_metric_spectrum_of_the_released_endpoint_torus_with_a_coherent_anisotropic_spline_step.py",
    "10e938a00776398e6fad21877143ebed0d814d1b"
   ],
-  "directed_energy_pairs.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py",
-   "ec617d5c1fc48245ed74bb0cadef283a131c5c86"
+  "interval_material_anchors.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_propagate_the_true_registered_motion_anchors_and_diameter_through_arbitrary_interior_times_of_the_released_conformal_torus.py",
+   "84a714b0b7d7de907cd9edf12c1fa526f32fb9af"
   ],
-  "full_earlier_world_hodge.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_marked_dirichlet_energy_on_the_certified_period_corrected_world_and_its_actual_frozen_reference_metric.py",
-   "3c53bb029c98bf0389f9807819927325b388a50f"
+  "truthful_submovie.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_select_a_true_contiguous_time_interval_of_the_same_conformal_torus_and_certify_its_own_initial_diameter_and_registered_motion.py",
+   "04bd56ee8c6c7a605caca85e649746f2da305022"
   ],
-  "actual_bounded_orbit_energy.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_marked_modulus_change_of_the_eighty_over_256_bounded_world_and_its_complete_ambient_conformal_orbit.py",
-   "d36079bbeb90e27c069f260ba56d86296696f79e"
+  "early_anisotropic_prefix.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_compress_the_changed_initial_section_of_the_registered_conformal_submovie_with_one_early_anisotropic_world_displacement.py",
+   "4fe5635fdd2ba0bf9a9569756ee3940bada99c5a"
   ],
-  "geometry_of_half_anisotropic_step.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_marked_period_and_cover_the_actual_released_conformal_tube_after_the_half_gain_ellipsoidal_world_update.py",
-   "ccd0dfa3be93475c82fdde87df2fe88609fe329c"
+  "rebuild_supported_shorter_movie.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_price_all_genuine_registered_torus_sections_after_an_early_diameter_compensation_of_the_selected_shorter_movie.py",
+   "33efabe121442c0007d7b4bb94e5efa208b72604"
   ]
  },
  "previous": [
-  16330524883,
-  "d1e5376eb4e941ffa2f44c4138eb3f2ffd011bc278d20dff64f01b75b2b85651"
+  16329869181,
+  "3d0b7257eac7689a9e6f58bce198320e0dc2e82e7640738823338f23e39c4639"
  ],
- "subject": "Certify the directed Hodge change and cover the actual closed half-gain anisotropic conformal world at its own diameter",
+ "subject": "Rebuild the changed interior start of the selected shorter conformal movie with coherent, supported early physical anisotropy",
  "additional_previous": [
-  [
-   16327642778,
-   "af1a59c7866066d761cb31530b0b59e05ed60cc340bbe593e8e955cdfad706ea"
-  ],
   [
    16328537404,
    "aad78986a7bb0fdd955a93455dfa6541d453470ef4111cc55e42f77092186754"
@@ -1255,14 +1251,6 @@
   [
    16288781876,
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
-  ],
-  [
-   16320832223,
-   "595f7fd6deb892976a4e42f53451b2bbb8251c2bae609fa2a7f01f29322c9a38"
-  ],
-  [
-   16326517390,
-   "c8ee63d4ab08ade3ec6e0a69e1480f86059bee7faf2d6982fffd2b869e90d417"
   ]
  ],
  "restore_members": []
