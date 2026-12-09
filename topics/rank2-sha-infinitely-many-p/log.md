@@ -63,3 +63,5 @@
 2026-12-09 14:34:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 14:47:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1540补证：全部原幂迹的固定极点留数与精度窗。用在 $w$ 上真正 elliptic 的 sigma 生成核，一次性把全部 $N_{s,k}=\sum F_s(y)(-pZ(y))^k$ 化为原固定旧点及原点的精确留数。原点在目标窗有至少 $6-s$ 位，全部 higher-old 项经完整二项式合并和 $D^p\equiv aD$ 的真差分消失。剩余项准确为同一原普通矩的 divided Cartier 算子，没有新设另一个无穷素数门；新增的是全权恒等式、原点精度及全部补偿项的实际支付。完整源稿已逐字收录正式证明。
+
+2026-12-09 14:47:53 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1540补证：两个固定多变量对角准确读取原普通门。完整旧 Weil Fourier 再转一次消掉随 p 变化的旧函数，固定 $f=G^\circ\circ[90]^{-1}$。Lagrange 公式把 $(D^p-aD)/p$ 写成一个固定 Abel 因子的系数算子加共同 $D$ 项；删去真 addition germ 的整个线性行后，其目标系数整，分部积分消掉 log，只剩 $d/V$。原低两矩零支付共同标量位移，故 $C_p\in(p,X^4)$ 恰等价两个固定三、四变量 germ 在 $(p-1-j,p,\ldots,p)$ 的对角系数同时模 p 零。未将 reciprocal Abel integral 冒称有理或 D-finite，也未将两个原点值当完整 p-curvature。完整源稿已逐字收录正式证明。

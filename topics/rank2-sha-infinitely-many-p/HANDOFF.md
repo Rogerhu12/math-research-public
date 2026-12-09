@@ -31,3 +31,9 @@
 用在 $w$ 上真正 elliptic 的 sigma 生成核，一次性把全部 $N_{s,k}=\sum F_s(y)(-pZ(y))^k$ 化为原固定旧点及原点的精确留数。原点在目标窗有至少 $6-s$ 位，全部 higher-old 项经完整二项式合并和 $D^p\equiv aD$ 的真差分消失。剩余项准确为同一原普通矩的 divided Cartier 算子，没有新设另一个无穷素数门；新增的是全权恒等式、原点精度及全部补偿项的实际支付。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
 
 实际同步：2026-12-09 14:47:50 UTC，Actions run 48328208145 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bc74975f5f8997197a4030a951dd0331f425269f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1540补证：两个固定多变量对角准确读取原普通门
+
+完整旧 Weil Fourier 再转一次消掉随 p 变化的旧函数，固定 $f=G^\circ\circ[90]^{-1}$。Lagrange 公式把 $(D^p-aD)/p$ 写成一个固定 Abel 因子的系数算子加共同 $D$ 项；删去真 addition germ 的整个线性行后，其目标系数整，分部积分消掉 log，只剩 $d/V$。原低两矩零支付共同标量位移，故 $C_p\in(p,X^4)$ 恰等价两个固定三、四变量 germ 在 $(p-1-j,p,\ldots,p)$ 的对角系数同时模 p 零。未将 reciprocal Abel integral 冒称有理或 D-finite，也未将两个原点值当完整 p-curvature。[完整证明](results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md)。
+
+实际同步：2026-12-09 14:47:53 UTC，Actions run 48328208145 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6bafe9c644c2b25cb50b2c203c8ee38c668b5ea0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
