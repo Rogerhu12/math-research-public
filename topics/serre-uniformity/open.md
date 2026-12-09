@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-power-sized-rotation-indices-and-a-density-zero-set-of-actual-eisenstein-coefficients**（已证明）：[完整证明](results/R2119-power-sized-rotation-indices-and-a-density-zero-set-of-actual-eisenstein-coefficients.md)。真实Eisenstein系数轨允许power-sized kernel：每δ<1/4及η>0，a≤18p^δ、C≤p^{1−2δ−η}时，在每[P,2P)外仅一套O(P^{4δ+ε})有效exceptional p，两sign同时分别rank0/multiplicity1；例外集独立全部E、导子、CM向。用短向量projective阶h的整数Norm(α^h−barα^h)与min(1,A/h)加权总预算，把旧union的6δ改4δ；保全部dyadic层与真实rational-multiple取消。固定k真primary projector后，BT控制p+1小素幂部分；先P→∞后k→∞，推出存在任原E及正号family且C≤p^{1−ε0}的系数p并集自然相对密度零，无ω/height门。两faithful向皆通过时，密度一的p上每个真输入U′>p^{2−ε0}；ω(U′)≤1的全族系数p密度零，允许任大单contact及bad自身p。这是实际输入的统一密度约束，未证明有限，更未排单个孤立大p。
+
 此前完整页面保存在[2026-12-08-open-before-deleted_rows.md](notes/2026-12-08-open-before-deleted_rows.md)；未付量词均保留。
 
 **R2119-rotation-frequencies-after-removing-a-character-row-at-a-genuine-pole**（已证明）：[完整证明](results/R2119-rotation-frequencies-after-removing-a-character-row-at-a-genuine-pole.md)。任K、任Δ、任真浅pole且无ω/height门，在同一CM型的真实谱删掉指定m-row后，m≥4的两正两负sumset覆盖除至多3整row外全部频率；m=3的三正三负sumset覆盖3Ĉ。证明用原Tate函数f(1)=0、f(t)f(t⁻¹)=c；四translate cross-ratio差仅四点非零，三translate消元式是C3-coset非零spike，未把CM谱假成自反。故每odd ℓ|p+1，h=4(ℓ≥5)/6(ℓ=3)个发生χ各自带完整L=ℓ^vℓ(p+1)，且orders lcm=p+1；某v≥L((p+1)/L)^{1/h}。K=M给指定full-ℓ高阶central零必要条件；任K深pole ordinary Kummer进一步强指定full-ℓ、两个实际norm核内的类rank盒不等式。也给已确立rank-zero角色集合的显式sumset排除判据；未预判该角色root sign、未覆盖整J或把多项式rank本身作反证。
