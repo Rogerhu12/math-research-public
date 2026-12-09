@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-ordinary_off_diagonal_quotients-b2f419299540.md](notes/2026-12-08-open-before-ordinary_off_diagonal_quotients-b2f419299540.md)；未付量词均保留。
+
+**R2119-ordinary-off-diagonal-quotients**（已证明）：[完整证明](results/R2119-ordinary-off-diagonal-quotients.md)。任原异常p>37及首projective域P，指定真offdiagonal V的任指数pole-ray与完整T=Q(E_tors)之交只能P或R2118唯一首逃C/P=V。选s个split、i个inert真pole、a≤min v_p(q−χK(q))，原D=Q(E[p^{a+max s_q}])及每个D⊂L⊂T都有同一norm相容的p-split ordinary class quotient：未吸收C时含V_a^{2s+i−1}商；吸收C仍至少V_a^{2s+i−2}⊕V_{a−1}。特别一个split pole且p²|q−1也给真V类。全abelian ray交还只加有理cyclotomic因子；P的整个ordinary pro-p tower与T交恰未歧时的C或P，非Ab后续由Λ²V=χK及真实wild反toral惯性排。旧2s+i−1初阶ray秩仅引用；此为实际高层普通指定型及全交域，不闭合G1/G5。
+
 此前完整页面保存在[2026-12-08-open-before-own_prime_ray_intersection-743b1981625c.md](notes/2026-12-08-open-before-own_prime_ray_intersection-743b1981625c.md)；未付量词均保留。
 
 **R2119-own-prime-ray-intersection**（已证明）：[完整证明](results/R2119-own-prime-ray-intersection.md)。任原异常p>37及最高Cartan深h，B⊂Q(E_tors)为p′度阿贝尔底，允许own p及真pole集S歧时，最大abelian pro-p ray的原挠点交精确为B·Q∞^(p)·各q∈S cyclotomic p部分，且仅当K⊂B时另乘原doubledη的唯一H_k，k=min(2h−1,min_{q不在S}(s_q−1))。全别系数last-escape先排，真实最高h的offdiagonal commutators在2h打满sl₂，使所有anti字符被p^{2h−1}杀；own p惯性restriction由前篇无p-ray交保证单射，signed local单位秩一与η达到全阶付唯一性。精确保留每个遗漏pole，不把最高h扩成更深normalizer。
@@ -21,10 +25,6 @@
 **R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups**（已证明；结构性Selmer消费者）：[完整证明](results/R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups.md)。任实际K及同K全部已达N，在同一Mestre扭上于两指定惰极取t≈+1/−1浅一层，两点的真实component矩阵行为±(1,−1)、±(1,1)，行列式为单位。其余极点局部可除，配对互反迫ordinary Sel_N(C^K)在两选位皆零，并给strict-U的裂商(Z/N)²。未选split-K、奇极深、q≡1(4)或本地全二挠之位可在同族使双方finite条件为零，从U删除；余strict位全被两选极包含时就是ordinary两群的裂正合列。R1890已有任K单极商不重计；仍须同一扭上伴侣非零局地类，未给G1绝对界。
 
 **R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)。任原异常p>37且p≡1 mod3，模5像只余满像或完整非分裂正规化子；不限制p mod5、原J分母或mod3像。若射影S4，除V4得以Q√5为二次子域的S3域；R15使所有潜好惯性无3，own p的J单位使好化指数仅1/2/4，潜乘法的模5幺幂在S4中平凡，5处S3惯性为C2。故相对三次扩张处处未歧，与h(Q√5)=1矛盾。新范围是原非整且非有理立方J的S4分支；两种余模5像及G1仍未排。
-
-**R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-sieved-three-pole-exclusion-at-every-large-inert-coefficient-prime.md)。将前篇正密度系数素集强化为每个p≥251且p在Q√−2惰（5或7 mod8），仍先定p再任意finite S。固定T²的三branch值0,−432,∞使y²=6272(6272−4T²)为genus5；Hasse–Weil减至多70坏点付全部p≥251的simple own-p源点，且[z]=2。C改用新增v*平方，新位x逼近T的simple零；dyadic取v2 C=c2∈{1,3}且pc2≡1 mod4。后续Shute、全CRT交域、真三个pole与原两点矛盾逐项保留，故该无限族全p′>37满；不推广到任意E，不作小原p扫描。
-
-**R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes**（已证明）：[完整证明](results/R2119-flat-second-digit-rows-at-all-mordell-coefficient-primes.md)。把前篇首层h≥2的Wieferich恒零行亦纳入：任h≥1，恒零行数O(√t+t^{5/6}p^{1/9})；t≥p^{2/3+δ}时占比O(p^{-δ/6})。在Z/p²中Teichmüller单位Γ的任两平移陪集交由SSV Prop18(44)界为O(p^{2/3})；同六类的成对中点、三半径Ward比与单位Möbius函数把其转成原行计数，再用Hölder得指数。保持同一实际p与真约化阶，未假设非Wieferich或阶分布；小t及各非零行的至多两位仍留。
 
 ## 已核对但不计新增覆盖的结构结果
 

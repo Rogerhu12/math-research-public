@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-ordinary-off-diagonal-quotients**（已证明）：[完整证明](results/R2119-ordinary-off-diagonal-quotients.md)。任原异常p>37及首projective域P，指定真offdiagonal V的任指数pole-ray与完整T=Q(E_tors)之交只能P或R2118唯一首逃C/P=V。选s个split、i个inert真pole、a≤min v_p(q−χK(q))，原D=Q(E[p^{a+max s_q}])及每个D⊂L⊂T都有同一norm相容的p-split ordinary class quotient：未吸收C时含V_a^{2s+i−1}商；吸收C仍至少V_a^{2s+i−2}⊕V_{a−1}。特别一个split pole且p²|q−1也给真V类。全abelian ray交还只加有理cyclotomic因子；P的整个ordinary pro-p tower与T交恰未歧时的C或P，非Ab后续由Λ²V=χK及真实wild反toral惯性排。旧2s+i−1初阶ray秩仅引用；此为实际高层普通指定型及全交域，不闭合G1/G5。
+
+指定V普通类位于真正高层D；没有把它下降为P的类或计成绝对排除。
+
 **R2119-own-prime-ray-intersection**（已证明）：[完整证明](results/R2119-own-prime-ray-intersection.md)。任原异常p>37及最高Cartan深h，B⊂Q(E_tors)为p′度阿贝尔底，允许own p及真pole集S歧时，最大abelian pro-p ray的原挠点交精确为B·Q∞^(p)·各q∈S cyclotomic p部分，且仅当K⊂B时另乘原doubledη的唯一H_k，k=min(2h−1,min_{q不在S}(s_q−1))。全别系数last-escape先排，真实最高h的offdiagonal commutators在2h打满sl₂，使所有anti字符被p^{2h−1}杀；own p惯性restriction由前篇无p-ray交保证单射，signed local单位秩一与η达到全阶付唯一性。精确保留每个遗漏pole，不把最高h扩成更深normalizer。
 
 本条确定原doubled字符的最大性；G1/G5仍须实际矛盾。
@@ -23,6 +27,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前本页逐字保存在[GAPS-archive-2026-12-08-through-original-level-census.md](GAPS-archive-2026-12-08-through-original-level-census.md)；全部原余支和旧档仍保留。以下只显示最近十二条已付消费者，完整证明索引见[results.md](results.md)。
 
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md](notes/2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md](notes/2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md)；未付量词均保留。
 

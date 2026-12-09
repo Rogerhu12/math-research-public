@@ -21,3 +21,15 @@ root逐段核p′补群的真Cartan轴、grade h首offdiagonal、2h导群full sl
 当前：auxiliary_orbits继续G12固定两行同频共同单位；height_recover的Hasse新增virtual行只记结构，odd单pole示例尚未证兼容R15立方分子，另全实际层乘积的首逃Sturm界在核；global专职全局，projective整指数ordinary商、全unram交及tame-Sylow稿冻结逐条审推。原绝对完成标准未达，持续工作。
 
 上次CAS写入被拒后已立即触发实际git pull --rebase，job148652991317现成功完成并读以上两个提交；本次据同一完整proof重新接到最新main再推。下一小时deadline按本次两pull时间各加一小时；前述21:45为旧receipt，已被本次刷新。
+
+## 本次完成：ordinary_off_diagonal_quotients
+
+**R2119-ordinary-off-diagonal-quotients**（已证明）：[完整证明](results/R2119-ordinary-off-diagonal-quotients.md)。任原异常p>37及首projective域P，指定真offdiagonal V的任指数pole-ray与完整T=Q(E_tors)之交只能P或R2118唯一首逃C/P=V。选s个split、i个inert真pole、a≤min v_p(q−χK(q))，原D=Q(E[p^{a+max s_q}])及每个D⊂L⊂T都有同一norm相容的p-split ordinary class quotient：未吸收C时含V_a^{2s+i−1}商；吸收C仍至少V_a^{2s+i−2}⊕V_{a−1}。特别一个split pole且p²|q−1也给真V类。全abelian ray交还只加有理cyclotomic因子；P的整个ordinary pro-p tower与T交恰未歧时的C或P，非Ab后续由Λ²V=χK及真实wild反toral惯性排。旧2s+i−1初阶ray秩仅引用；此为实际高层普通指定型及全交域，不闭合G1/G5。
+
+root全文独审真实p-slot full inverse image、[1+pO,K_j]在所有高grade打满V、任指数ray不饱和损失、实际Tate p^a吸收、p位无V不变量、规范Artin norm兼容。全ordinary tower的非Ab假设在有限Q-stable quotient取Λ²V=χK，再以unram C保留所有pure惯性推出矛盾。旧R2118 §6初阶rank明确只引用；不是G5首projective class上界或G1排除。
+
+本次实际同步：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+own-p精确交已推edf195c0c138b5e4dfba78b7315aee33f5687702并逐字核不可变提交全部文件；native恢复时勿重复推此前未完成writer。此处projective两稿合为同一结果，原ordinary塔交与任指数指定型群同时完整支付。global下一步消费tame-Sylow到原量词；height全层积Sturm仍在独立审；aux G12共同单位未证。
