@@ -31,7 +31,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## C exact jet extension
 
-The exact Γ20 waist, two shoulders and two pole caps form a certified embedded $C^2$ sphere, reach $\ge1.01$, $D_0\le10.045003$. Both negative shoulders satisfy the fixed analytic radial three-Gram target at $<10^{-6}$ everywhere (48323260681). The positive cap and moving dent still need the common metric. Five later physical cap steps cut the held log peak .52965→.48983 but missed a focal ratio 1.02618. [Closed sphere](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md). [Cap and chart](results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md).
+The exact Γ20 waist and both shoulders have a complete C² sphere with reach ≥1.01, D₀<10.069432 after an actual half-amplitude cap change. Both unchanged shoulders meet their fixed radial three-Gram at <1 ppm. The earlier cap has a rigorous fixed-circle Dirichlet obstruction ε≥.077102302. Seven new Cartesian world steps bring independent cap log peak to .413678, with a sampled focal violation 1.004193; the full common metric and moving dent remain open. [Full tubes and physical updates](results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md). [Directed energy](results/R940-a-fixed_circle_neumann_stream_pair_prices_the_intrinsic_boundary_distortion_of_the_actual_gamma20_cap.md).
 
 ## D cap　Bour 闭环的全局共同度量
 
