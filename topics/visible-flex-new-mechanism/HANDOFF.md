@@ -9,23 +9,23 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完成实际私/公双partial-pull及全部README差异检查，随后退旧48300708587步骤成功。继续同一8ae463c0/2470ecfe每20min双pull、320min，约21:43 UTC到期，**20:45前续接**，先新bootstrap成功再退旧。
 
-无电脑/attach，依根§8小文本connector＋native。App#71/72均已实写恢复；#73在17:16:35末403，17:29:15唯一探仍拒，全组继续退避，根17:41:17唯一H读成功并以本批实写确认恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#71–73均已实写恢复；#74末40318:23:41，全组静默≥12min，根18:36:25唯一H读成功，以本批实际推送确认恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真实Morse尾与新的有限物理安装
+## A root：真实长平台与紧凑Morse安装
 
-旧[无穷低模锥](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)、[有向细前缀](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)、[连续细尾几何](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)完成，不重做。薄尾实际21控48337819899三内截面数值残差<4.2e−13，但cut幅−1/.8533仍付薄尾成本、非区间根。
+此前全部实际输入、失败、证书和源/工件见[本节完整归档](notes/2026-12-09-handoff-before-the-genuinely-longer-cap-platform.md)及其前链，已登记结论不重做。
 
-真正宽d1=3原参考48345137642全连续严证R∞<1.444237927/H<2.541734163/κ<2.428958230，reach≥.4/D<3.862。[完整十二胞价格](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md)48347782437/J148459571156/art16311242443实回：原宽尾归一一导2.686e25/二导6.427e265，六正germ/λ新头仍2.762e5/9.981e183；终锥有限样本不是全域上界，不能借旧头部幅度。
+原512层参考48366506608/J148526795389/art16313609518全尾R<1.511/H<.002477/κ≤2.4；B9f8c8779把完整有限+无穷Cartesian二喷严封为1273.304/2532.754倍|fcut|，无穷独立上界e^1100|f7|。精化48371190348仅重前8层，真cut为4.27218993393256457289.../10.87310454017396115199...，区间宽<4.8e−26；旧数值中心误1.55e−11/7.88e−10，不能把旧中心残差当真根。
 
-[十三帽控实败](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)48353947613残差(.759854,−.234569)、h2.564118。固定其实际帽后，[首胞九log坡度实后继](results/R940-the-first-cell-slope-continuation-improves-but-does-not-match-and-a-wider-thick-closure-allows-a-new-finite-tail.md)48358216064/J148497217043/art16310273563接受两整步，残差(-.09265225,.000493981)，独立raw2.4500318/κ2.435025/H2.574942，仍未匹配；全部532候选/24拒绝真步已保。原frozen帽cut3.89577169026/29.2059032472不变。
+[实际13帽匹配](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)48368603408/J148534281487/art16317560161对旧数值中心独验<4.23e−13，H2.496754285/采样κ2.487087411；全帽cut/最大约1/.784，未内集中。caff298d已启动唯一25控实际集中后继（新真中心，νfloor.85，原短平台不变），每候选/真步/极值点高度保留，待收真实结果不重发。切弦旧定理已对512真物严价：精确cut位移<.001519394，两边各1ppm<.002233589，不能靠微幅线核完成宏观。
 
-同文新完整闭合类R≤1.52/H≤2.553/κ≤2.49、r≥1帽高≤.01给reach≥.4/D<3.971。[真512层已回](results/R940-a-genuine-smooth-finite-installation-suppresses-the-old-tail-amplitude-and-has-directed-complete-reference-geometry.md)48366506608/J148526795389/art16313609518：源8dc69a84/参数15520e20，全部正germ含4.14958e−43终接头，13Arb项封完整新尾R<1.511/H<.002477/κ≤2.4。两格数值cut4.272189933917116/10.873104539386542、有限C2样本904/1244、衰减610/1031位。[完整无穷二喷](results/R940-the-individual-low-fourier-bending-fields-have-a-uniform-complete-physical-two-jet-bound-on-the-actual-infinite-morse-tail.md)≤e^1100|f7|已e82642de+79Arb项严证；B已全封同一512层：cut区间4.271779..4.272601/10.86918..10.87704，全二喷<1273.304/2532.754倍|fcut|，正精化入线。root[实际帽匹配](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)48368603408/J148534281487/art16317560161三整步+两真QP整步，独验<4.23e−13；H2.496754285/采样κ2.487087411。实际全帽j2最大在cut，j3cut/最大.78350745，仍缺内局域化。root新25实际帽控以真区间入线中心4.27218993393256457/10.87310454017396115、平台完整场/cut幅比及两线等式同优，尾固定，每候选与极值点高度保留。真几何六域R1.52/H2.59/rho.4/D<3.994已Arb条件核；新帽连续证书未有。全j右逆/有限非线性及固定g闭族仍欠，线核不算完成。
+**新建设输入正在实施**：保持原升坡，真实fall_end由.998移到1.298，平台u由.5824延到.8824、cut由.985到1.285；512物理h_n=.02/n²、H_n=2e−5 exp(1−√n)，entry宽.10，前4层用1/w的S插值，余层仍log-w插值并接真实Morse7正germ。新native源r940_build_and_price_a_compact_physical_filter_for_a_genuinely_longer_cap_platform.py只评价这件真物的完整尾几何/双格全有限场价，不继旧证书。目标R≤1.49、H≤2.78、νfloor≥.45、κ≤2.49；B正在发表完整闭合类reach≥.4/D<3.97544。真实帽未产生，新tail入线和C2需native结果，之后才用长平台较低坡谷实现内集中。
 
-[此前本节全文及全部源/工件/末态](notes/2026-12-09-handoff-before-the-physical-finite-filter-installation.md)沿链保全；仅推进真实末物。
+全j右逆、有限非线性共同g闭族、同物全时厚度/宏观及冻结精化仍欠；仅线核或短平台的上界均不算完成。
 
 ## B global：完整变弯曲腰与全闭指标
 
