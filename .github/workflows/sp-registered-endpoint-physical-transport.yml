@@ -1,0 +1,59 @@
+name: Physical transfer between two registered endpoint pairs
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths: [.github/workflows/sp-registered-endpoint-physical-transport.yml]
+permissions:
+  contents: read
+jobs:
+  rebuild_and_transport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Pull and read all three current research instructions
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          git rev-parse HEAD
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git rev-parse HEAD:"$p"; sha256sum "$p"; done
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+      - name: Rebuild both physical parents and run the full transfer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRANSPORT_SOURCE: 74f8a72eaa11c052b46aa17b4fb5c60007a2091d
+        shell: bash
+        run: |
+          set -euo pipefail
+          export SP_WORK="$RUNNER_TEMP/registered-pair-transfer"
+          mkdir -p "$SP_WORK"
+          cd "$SP_WORK"
+          python3 - <<'PY'
+          import os,json,base64,hashlib,pathlib,subprocess
+          oid=os.environ['TRANSPORT_SOURCE'];r=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]));assert r['size']<100000
+          b=base64.b64decode(r['content']);assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+          pathlib.Path('prepare.py').write_text(json.loads(b)['files']['r1492_transport_prepare.py'])
+          PY
+          python3 prepare.py "$TRANSPORT_SOURCE" "$SP_WORK"
+          node --version
+          node --max-old-space-size=6750 sp/r1492_full_transport_cold.cjs sp lower runtime
+      - name: Keep genuine finite numerical inputs and compact scientific receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: registered-pair-transfer-runtime-${{ github.run_id }}
+          path: ${{ runner.temp }}/registered-pair-transfer/runtime/
+          if-no-files-found: warn
+          retention-days: 21
