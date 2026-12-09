@@ -1,0 +1,169 @@
+name: Measure the typed low material pairings against the complete positive and negative fields
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-typed-material-pairings.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south,north]
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check new Python entry point
+        run: python -m py_compile "$PHYS/r623_typed_material_pairings.py"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48218474371
+          github-token: ${{ github.token }}
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48184080967
+          github-token: ${{ github.token }}
+          name: true-complete-body-transfer-48184080967
+          path: ${{ runner.temp }}/clock
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48066353946
+          github-token: ${{ github.token }}
+          name: negative-gauss-time-budgets-48066353946
+          path: ${{ runner.temp }}/gauss
+      - name: Reprice actual signed coefficients on each physical material cell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          parent=$$
+          (while sleep 2300; do bash -euo pipefail -c "$RULECHECK" || { kill -TERM "$parent"; exit 1; }; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$PHYS" "$t/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16173625023/zip" > "$t/root-jets.zip"
+          echo "ff760b38803c9344db188828fb941cbf5ec76afd29445488d410c7bb0dc7bde5  $t/root-jets.zip" | sha256sum -c -
+          unzip -q "$t/root-jets.zip" -d "$t/end-data"
+          id=16254468295; expected=09d0b1d027c3462a97f760e22f0e80dd64d233e49917d930d0f035d6c56142a5
+          if test "$RULE_SIDE" = north; then id=16252659900; expected=8ce21c409116bdc0216f43a23c40d029c4224d40b387bbd7ceb147de02057ac1; fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$t/material-observations.zip"
+          echo "$expected  $t/material-observations.zip" | sha256sum -c -
+          unzip -q "$t/material-observations.zip" -d "$t/prior"
+          clock="$(find "$t/clock" -type f -name clock.json -print -quit)"
+          roots="$(find "$t/end-data" -type f -name root-jets.json -print -quit)"
+          gauss="$(find "$t/gauss" -type f -name negative-gauss-time-budgets.npz -print -quit)"
+          python "$t/science/r623_typed_material_pairings.py" "$RULE_SIDE" "$t/prior" "$t/bank" "$clock" "$gauss" "$roots" "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json" "$t/results"
+          cp "$t/bk-rules/"*.jsonl "$t/results/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: typed-negative-material-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/results/
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: sample
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      RULE_SIDE: both
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check new Python entry point
+        run: python -m py_compile "$PHYS/r623_typed_material_pairings.py"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: typed-negative-material-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/observed/new
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48238016485
+          github-token: ${{ github.token }}
+          pattern: material-positive-stress-*-48238016485
+          path: ${{ runner.temp }}/observed/positive
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48238016485
+          github-token: ${{ github.token }}
+          name: two-sided-physical-material-traces-48238016485
+          path: ${{ runner.temp }}/observed/rows
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48236780204
+          github-token: ${{ github.token }}
+          name: assembled-correlated-material-tests-48236780204
+          path: ${{ runner.temp }}/observed/norms
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48231037165
+          github-token: ${{ github.token }}
+          name: assembled-original-material-probe-actions-48231037165
+          path: ${{ runner.temp }}/observed/parameters
+      - name: Enclose the first two-sided trial expression with its literal physical borders
+        run: |
+          set -euo pipefail
+          t="$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$PHYS/r623_typed_material_pairings.py" join "$t/observed" "$t/joint"
+          jq -sc 'sort_by(.utc)' "$t/observed/new"/*/*.jsonl "$t/bk-rules/"*.jsonl | tee "$t/joint/actual-pulls.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-typed-material-double-trial-${{ github.run_id }}
+          path: ${{ runner.temp }}/joint
+          if-no-files-found: error
+          retention-days: 7
