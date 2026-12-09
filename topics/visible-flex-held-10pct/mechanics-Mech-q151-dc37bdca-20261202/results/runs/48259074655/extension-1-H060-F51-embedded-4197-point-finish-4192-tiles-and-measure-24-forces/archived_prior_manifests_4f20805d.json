@@ -1,0 +1,8 @@
+{
+  "source_commit": "18d692b034500393616c18cb37525baf104a52af",
+  "retained_current_manifest": "results/runs/48259074655/extension-1-H060-F51-embedded-4197-point-finish-4192-tiles-and-measure-24-forces/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2624,
+  "tracked_directory_before_bytes": 199939713,
+  "registry_sha256": "8ca167a710585276c25289ddb099143b4474abe7e724170a10d1a02b0c74a1f1"
+}
