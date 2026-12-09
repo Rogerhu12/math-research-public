@@ -503,3 +503,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 ### 2026-12-09 00:00 UTC · Astra-new-mechanism-4fe8b2c7-20261202
 提交一次真正联合XYZ/完整比较Q/全局g的方向核，接唯一原物理48184037820与全部56层7123a769先重新价；含完整靶梯度和127全局矩阵参数、双谱/双焦/正流/点径。整个历史银行保留，有限提案约18000行，当前失败大步热点必入下一提案，最终独立653×1427；没有搬旧误差或重复旧方向。
 课题外新增`.github/workflows/true-joint-cauchy-world-comparison-and-metric.yml`，按唯一原run/trigger/attempt绑定真正返回物及实际哈希才计算；世界/完整比较束与配对清单一并保存。此为新数值搜索，连续全域与完成仍待付。
+
+2026-12-09 00:02 UTC D：[完整B93比较/物理试探](results/R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md)。新目标H/A/初径全参数窗整曲率过，93相40个真实面积模三条共享形导实付。112时5705实材由.42037243起；4个正物步无共同接受。逐时真前向重建原峰最大差8.93e−14，10080个新负荷站接分时实物和真H/A，原工件16231707019/16231717886均留。
