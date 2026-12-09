@@ -34,7 +34,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## C exact jet extension
 
-Γ20 physical cap 34 has held log peaks .159201/.158253, focal .991385/.995113, point diameter 10.033675 and complete radial target $|K|<.882061$. The two actual meridian lengths measure 6.24337/5.69673. Every ordinary and opposite signed ball pair of the separate canonical soft cap and its reflected copy is certified at r=1.01. The hard shoulder and cross-seam pairs remain open. [Physical returns](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md). [Continuous cap proof](results/R940-opposite-rolling-balls-on-an-open-cap-can-be-certified-from-its-two-jet-on-one-convex-material-chart.md).
+The exact Γ20 product waist, two joined negative shoulders and two canonical pole caps now form one certified embedded $C^2$ sphere with reach $\ge1.01$ and $D_0\le10.045003$. All 12,288 shoulder focal rectangles and 98,368 new mixed pair groups passed, zero left. The shoulder's one-ppm three-Gram test retains 6,316 boxes. On the same cap the pole geodesics fold before the rim (sampled signed Jacobian $-0.45932$). The full common metric and all-time dent remain open. [Complete world and receipts](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md). [Intrinsic fan](results/R940-the-intrinsic-polar-geodesic-fan-and-its-transverse-jacobi-fields-test-the-whole-certified-gamma20-cap.md).
 
 ## D cap　Bour 闭环的全局共同度量
 

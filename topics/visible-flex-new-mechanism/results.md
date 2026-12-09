@@ -251,3 +251,5 @@
 - [两张真谐图环面以实际初径下界及有理子胞见证严格排厚度](results/R940-directed_initial_chords_and_reproducing_subcell_witnesses_exclude_the_actual_reach_of_two_harmonic_world_tori.md)
 
 - [同一77双帽曲面的径向单足给严格reach/$D_0<.07956$](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)，整时嵌入和同相两宏照旧。
+
+- [Γ20原腰、两肩与全软帽的同一闭C²球严格达到reach≥1.01、初径≤10.045003；全部98,368新远足组无余](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。
