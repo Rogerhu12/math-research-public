@@ -173,3 +173,5 @@
 2026-12-09 18:11:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：A classical anticyclotomic boundary with kernel equal to the original rational Tate–Shafarevich module。用真实局部 Tate 模分裂扩展检测到每个充分大好素数；所选单一反圆周 cup 的核经原 Kummer 商典范同构于 V_p Sha，未假任何有限层整单位。完整源稿已逐字收录正式证明。
 
 2026-12-09 18:11:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：Higher integral Galois differences of the original function in the opposite division tower。原普通 h_p≥k 等价每层同一 A_n 属于 (σ−1)^k O_{L_n,S}；构造真正代数且 trace-zero 的相容原像，支付相反两位下降和边界，并求首非消阶 canonical 原像的准确分母。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:11:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：A rank-one Robert norm ideal and the full class-group quotient dual to the original rational Sha。真正直接加权 transfer 的 Robert 单位由共轭 Katz 值和秩一公式证明非零，在原单侧塔给 norm-compatible ideal 及准确 p^{n−O_p(1)} 的严格 MW 读数；保留全部 ambiguous norm unit 后的完整 first-augmentation 商，其有理对偶恰为原 V_p Sha。完整源稿已逐字收录正式证明。

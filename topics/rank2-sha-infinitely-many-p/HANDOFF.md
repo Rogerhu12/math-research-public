@@ -33,3 +33,9 @@
 原普通 h_p≥k 等价每层同一 A_n 属于 (σ−1)^k O_{L_n,S}；构造真正代数且 trace-zero 的相容原像，支付相反两位下降和边界，并求首非消阶 canonical 原像的准确分母。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
 
 实际同步：2026-12-09 18:11:29 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a6a4d3c4d086439d020c6805997591a3d8a56a10**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1551补证：A rank-one Robert norm ideal and the full class-group quotient dual to the original rational Sha
+
+真正直接加权 transfer 的 Robert 单位由共轭 Katz 值和秩一公式证明非零，在原单侧塔给 norm-compatible ideal 及准确 p^{n−O_p(1)} 的严格 MW 读数；保留全部 ambiguous norm unit 后的完整 first-augmentation 商，其有理对偶恰为原 V_p Sha。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
+
+实际同步：2026-12-09 18:11:32 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **992cdc54f0fa35f17d8817c7fb3700f49346238e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
