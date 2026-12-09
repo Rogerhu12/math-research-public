@@ -811,14 +811,14 @@
   ],
   "stationary_initial_true_diameter.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_initial_rational_torus_diameter_to_the_last_stationary_four_parameter_material_cells.py",
-   "d8c4d7d8bcd9936e882c5abe66f4d8aa0c8cadcb"
+   "1dcdb26eca6c768a1f5608c92abd95b55bf09759"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Bound the true extremal initial chord by stationarity and a complete continuous material-pair tree",
+ "subject": "Run the independently named stationary diameter kernel after the compile-only attempt",
  "additional_previous": [
   [
    16261019652,
