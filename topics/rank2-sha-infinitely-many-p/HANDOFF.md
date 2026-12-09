@@ -39,3 +39,9 @@
 完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
 
 实际同步：2026-12-09 19:55:07 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **be2161ab963be2041f2651acfdb930efbaa7fa96**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：Joint auxiliary-prime densities for the three fixed points
+
+真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:55:10 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1d3f125f7830190a24127dda8a9fe4f277c98fb2**；相对前次已读提交，根 README 与本课题 README diff 均为空。

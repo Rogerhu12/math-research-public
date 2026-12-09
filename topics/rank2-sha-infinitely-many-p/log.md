@@ -237,3 +237,5 @@
 2026-12-09 19:55:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The complete wild trace reads the original inert coefficient。所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:55:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The full rational column beyond the first exterior return。完整0≤j<p的外Laurent列为同一单位乘W/J²系数，实际有理延拓rank=2floor(p/12)+1；j=2给native heat倍数上的非零外部读数。其与中心Taylor值之差仍是全部B零点trace，未推出坏prime原矩阵秩界。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:55:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：Joint auxiliary-prime densities for the three fixed points。真实三点Kummer域给有限研究p集合的联合Chebotarev密度；CM的J_q素因子数以密度1趋无穷。原L_q仍受h_p偏移，不能把J_q的密度直接转移到L_q。完整源稿已逐字收录正式证明。
