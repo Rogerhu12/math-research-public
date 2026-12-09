@@ -29,3 +29,9 @@
 固定全旧Hamilton余数的p^k指标D_q满足D_q²≡0 mod p^{min(k,v_p(n_q)+s_p)}，其中s_p是整个通常主部的长度，无限时取∞。整basic性质在异常辅助点数处由JLK regular高度一、BHKO该曲线two-variable strict μ=0、singular处Nakayama及S2整化补齐；完整有限Selmer同时进入各p^a底行，Smith因子给真群阶界。若2v_p(D_q)<k，则通常主部有限且长度≤2v_p(D_q)−v_p(n_q)。只有限研究p成功将迫原阶在其余素数处不超过(q−1)指数的一半；仍需真实余数违反此界的无穷研究p。[完整证明](results/R1521-an-integral-residue-bound-for-the-order-of-the-entire-usual-primary-group.md)。
 
 实际同步：2026-12-09 10:57:58 UTC，Actions run 48286479239 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a878d9a6e0c2dcae882c3abe9d19887533398750**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1522：七上三个真对径线对及全部深层和同测原二次项
+
+七上每个完整对径线对的native二次项均为原项的6倍，完整signed级数相差augmentation为6的真Euler单位；深度e全部同首方向核的和给7^{e−1}(2+4e)。至少两个对径对仍有真移动后首读非零。BHKO跨辅助七层非零证深wild项确实出现；局部SL2树作用证明单个足够远混合同源不能把任何固定层完整非零vector送回该层。该限制不排多算子抵消或有限jet回传，主目标仍未完成。[完整证明](results/R1522-three-antipodal-pairs-and-all-their-shadows-test-the-original-quadratic-coefficient.md)。
+
+实际同步：2026-12-09 10:58:02 UTC，Actions run 48286479239 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0cec48d6a78d00a8c94cc3f28f9566ac022ae187**；相对前次已读提交，根 README 与本课题 README diff 均为空。
