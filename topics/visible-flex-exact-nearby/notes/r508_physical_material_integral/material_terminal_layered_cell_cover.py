@@ -43,13 +43,25 @@ def plan(root,out):
     for job in rows(f'runs/{RESUME}/jobs','jobs'):
         m=re.match(r'segments \((-?1), (\d+),',job['name'])
         if m and job['conclusion']=='success':complete.add(tuple(map(int,m.groups())))
+    # Pin every already certified range to the original 2319-element cover.
+    # The old four costs and the separately recorded cell 2032 stay distinct.
+    cache=root.parent/'original-cover-cache';cache.mkdir(exist_ok=True,parents=True)
+    cover=blob([16241525975,'sha256:b1e21fe4ccbe3791c223d99d3e43600002c03305651c4d5356e1d1ad42578980'],cache)
+    with zipfile.ZipFile(cover) as z:
+        old=json.loads(z.read('coverage.json'))
+    fixed={part:(aid,'sha256:'+digest) for part,aid,digest in old['source']}
+    known=set(old['indices'])
+    if len(fixed)!=57 or len(known)!=2319 or 2032 in known:
+        raise ValueError('unexpected collected first layer')
     own=int(os.environ['GITHUB_RUN_ID']);existing={}
     # Every earlier canonical archive contains a complete verified intersection.
     for run in rows(f'workflows/{WORKFLOW}/runs','workflow_runs'):
         if run['head_branch']!='main' or run['id']==own:continue
         for name,a in artifacts(run['id']).items():
             if name.startswith(PREFIX) and name[len(PREFIX):].isdigit():
-                existing.setdefault(int(name[len(PREFIX):]),a['id'])
+                k=int(name[len(PREFIX):]);record=(a['id'],a['digest'])
+                if k in fixed and record!=fixed[k]:raise ValueError('different measured intersection')
+                existing.setdefault(k,record)
     result=[];cursor=0;new=[]
     for i,e in enumerate(partition):
         l,r=e['first'],e['end'];a,b=e['lowerLeaf'],e['upperLeaf']
@@ -59,8 +71,12 @@ def plan(root,out):
         if (a,b) in GOLD:
             x,y,aid=GOLD[a,b]
             if set(range(x,y))!=set(range(l,r))-{2032}:raise ValueError('prior range')
+            if fixed.get(i)!=(aid,'sha256:'+GOLD_HASH[aid]):raise ValueError('old four-case identity')
             v.update(prior=aid,gold=True)
-        elif i in existing:v.update(prior=existing[i])
+        elif i in fixed or i in existing:
+            aid,digest=fixed[i] if i in fixed else existing[i]
+            if not digest.startswith('sha256:'):raise ValueError('missing archive digest')
+            v.update(prior=aid,priorDigest=digest)
         else:
             for side,k,slot in [(-1,a,'lower'),(1,b,'upper')]:
                 rid=origin[side,k];art=tables[rid].get(f'angular-prices-{side}-{k}')
@@ -69,6 +85,8 @@ def plan(root,out):
             if 'lower' in v and 'upper' in v:new.append(i)
         result.append(v)
     if cursor!=4119 or len(result)!=100:raise ValueError('material cover')
+    if set().union(*(set(range(v['first'],v['end']))-{2032} for v in result if v['part'] in fixed))!=known:
+        raise ValueError('first-layer cell set or physical endpoints changed')
     def priority(i):
         l,r=result[i]['first'],result[i]['end']
         return next((k for k,t in enumerate((11,1216,2,4115)) if l<=t<r),4),l
@@ -138,7 +156,7 @@ def assemble(root,out):
     for row in mapping:
         i=row['part'];a=here.get(PREFIX+str(i));aid=row.get('prior') or (a and a['id'])
         if not aid:continue
-        digest='sha256:'+GOLD_HASH[aid] if row.get('gold') else (a and a.get('digest'))
+        digest='sha256:'+GOLD_HASH[aid] if row.get('gold') else row.get('priorDigest') or (a and a.get('digest'))
         archive=blob([aid,digest],cache)
         with zipfile.ZipFile(archive) as z:
             if not row.get('gold'):
@@ -169,6 +187,15 @@ def assemble(root,out):
         strip0009BelowMiddleThreshold=np.flatnonzero(narrow<.001).tolist(),
         strip0009BelowRootThreshold=np.flatnonzero(narrow<1.982e-6).tolist())
     dump(out/'coverage.json',report)
+    # The root pads exceed both full plateau/shoulder widths at the R612 brackets.
+    a,b=4.67141821484,6.23092033109
+    middle=(clock[1:]>=a)&(clock[:-1]<=b)
+    roots=((clock[1:]>=a-.000151)&(clock[:-1]<=a+.000151))|((clock[1:]>=b-.000151)&(clock[:-1]<=b+.000151))
+    print('MEASURED_STRIP_0009',json.dumps(dict(
+        covered=np.flatnonzero(valid&middle).size,total=np.sum(middle).item(),
+        passed=int(np.sum(valid&middle&(narrow<.001))),rootCells=np.flatnonzero(roots).tolist(),
+        rootSeven=[float(narrow[i]) if valid[i] else None for i in np.flatnonzero(roots)],
+        maxSeven=float(narrow[valid&middle].max()) if np.any(valid&middle) else None)),flush=True)
     print('COMPLETE_ELEMENT_JETS',len(indices),'REAL',len(report['realPassed']),'PENDING',4118-len(indices),flush=True)
 
 if __name__=='__main__':
