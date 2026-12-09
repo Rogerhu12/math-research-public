@@ -31,3 +31,9 @@ d4e23259/130ff077两exact-duplicate receipt可逐字逆恢复，净省60470B。4
 150c12b7/8fc21aa9真实两cut全部8槽完成：U₁.₀₁南/北.001132446/.005516120，Hss .004938299/.094669228，均未过R600门；低96已小，高97+Γ接真实cut-adjoint/正翼衰减。原全4119只补76缺图继续。root全body原20726径格可用，但单概率cell有边界遗漏，.245313临时价不立证；f9993e40/5dbf99ae改全相交闭格和径向原语，wf5850e267只补新导槽，不重旧trial。
 题外新增.github/workflows/exact-nearby-e68-{r623-local-potential,r623-adaptive-terminal-readings,r623-adaptive-body-residual,r623-actual-body-residual,r623-ordered-cap-defects,r607-whole-body-transfer,calibrated-normal-trial-observations,calibrated-cut-and-volume-observations}.yml，原提交cd5904e6/ca7c717a/0ed7203e/135b0de2/c73de113/4018b137/6e8af89b/e8cb8583，均新消费者；root同workflow后ba3b05ec/5850e267修必要初面Ball类型，新径导此前未运行。
 e576bb3f/0d2d907c及659bdd99/63f3f510/cceba04e五exact receipt归档净省137071B，d6916aa7保全原pin/hash/逐字逆/失败。23:17–23:39共享403退避，23:41及23:45 CAS后actual rebase/pull双规未变已入台账c5e6f087；原H22:46完整固定49056761。全部finite/raw零/统一非线性/同解双握仍开，持续推进。
+
+## 2026-12-09 00:10 UTC — Astra-exact-e68bc6c3-20261206
+完整真实负带9e13c1bf证‖A_e−A32‖<.121996248398；真label/64全sin-cos/实际均值041315b9证paired<.268377549、G<2.918104090，J8192原误充分额.2839068250；新run48192877539仅消费已存中点，不重PDE。全有限/非线性零仍未完成。
+R623三份新证ea84ec75/e9535718/2005d845：真两柱2×2 det>7.01445774659e−9、惯量(2+,0−)、逆<22347.376，仅该子空间；四ordered真W过零保留。原两cut/强门未过，258真原P6伴随已解，ordinary U贡献5.09e−7/4.45e−6，完整Z/真Jac仍待合计。
+全有号光学设计run48192736273已保94546magnitudes/189091signed的真Jost四支/Gamma及原转置；对偶误9.833e−15，真比较E<16124.640126未过，不宣称全有限逆。四exact receipt归档净省95407B，全部逐字逆与旧科学/失败均保于索引ab04fac8；新actual pull/故障台账7f776598。
+题外新/修workflow登记：exact-nearby-e68-r623-adaptive-terminal-matrix.yml(28121782)；exact-nearby-e68-positive-cut-adjoints.yml(0343f08b)；exact-nearby-e68-signed-jost-first-matrix.yml(ac6ca15e→98bb78c6，仅YAML修)；exact-nearby-e68-r617-true-label-gauge.yml(353628aa→15e910fc，仅无rg的定位修)；exact-nearby-e68-cut-adjoint-primitives.yml(b2c9f0f0，源2889fb43仅修首步重复Ball)；exact-nearby-e68-r623-negative-material-loads.yml(43e988d4)。均位于.github/workflows/，只新消费既有全量输入。
