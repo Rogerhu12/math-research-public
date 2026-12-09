@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks.md)。同一任J的两个真Q-CM标：B_M:y²=x³−1728Δ与B_I:y²=x³−(1728Δ/c4)x，皆R=(c4,c6)，分支指数(3,2,6)/(4,2,4)。若R_B=p^tG，任一endpoint中e不整除深度、B坏位或p惰且q≠χ_CM(q)modp的全接触质量≤H/p^{2t}+C。一个保留真pole给H≥p^{2t}(Nlog(2p^a−1)−C)；有missing-orbit小高度时，奇pole使两标都p-primitive，K=M且2/3 bits不等已自动给此pole。p1(4)另无预定pole地证H≥½p^{2t}log(2p−1)−Cp^{2t−1}，精确½p²log2排包括K=M,p5(12)缺半轨在内的所有missing CM orbit，故Gaussian标本原；p1(12)两标同时本原。两标本原后同一F_b=Q(ζ12)(B_M[p^b],B_I[p^b])上联合translation(Z/p^b)^4、全部true poles分裂；满足v_p(J−1728)>2b或v_pJ>4b时真ordinary class quotient并p全split。own units不偷加局地p除；一般primitive和moving class商仍非矛盾。
+
 **R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative**（已证明）：[完整证明](results/R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative.md)。四固定CM参考A_d，任非CM原E真E[p]≅A_d[p]、p惰时，若s=v_p(J−j_d)≥2则H+1≫_d(s−1)p²logp。关键[p]两formal series线性项同为pz，故s=2也能唯一匹配全部p挠；局地惯性满Cartan使该配对比原全局f落CM Cartan，从而一条G_k固定graph在全部p位支付，免旧O(p)共轭列表。真B_r=Z^p由此迫r≫p√((s−1)logp)；任r≤Cp窗口皆s≤1。同指标r=p,p≡5(mod6)于是v_pB_{p+1}=1，全部椭圆Wieferich/标量c=1支及R1387增长候选被有效排除，旧半截对数条件无条件成立；c∈F_p\{0,1}、h(z)=0、L≠0余支和任大r仍开放。
 
 此前完整页面保存在[2026-12-08-open-before-split_p_global_division-931ec239dcf4.md](notes/2026-12-08-open-before-split_p_global_division-931ec239dcf4.md)；未付量词均保留。

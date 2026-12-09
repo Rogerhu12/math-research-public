@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148320368824 actual git pull --rebase：公2026-12-09T13:07:46Z已读774abe1444bd20ed1e0f35884a378a14e0e75563，私2026-12-09T13:07:52Z已读a28191787c79b47c1e2db3edc8897e359f0e9202；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：two_rational_cm_marks
+
+**R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks.md)。同一任J的两个真Q-CM标：B_M:y²=x³−1728Δ与B_I:y²=x³−(1728Δ/c4)x，皆R=(c4,c6)，分支指数(3,2,6)/(4,2,4)。若R_B=p^tG，任一endpoint中e不整除深度、B坏位或p惰且q≠χ_CM(q)modp的全接触质量≤H/p^{2t}+C。一个保留真pole给H≥p^{2t}(Nlog(2p^a−1)−C)；有missing-orbit小高度时，奇pole使两标都p-primitive，K=M且2/3 bits不等已自动给此pole。p1(4)另无预定pole地证H≥½p^{2t}log(2p−1)−Cp^{2t−1}，精确½p²log2排包括K=M,p5(12)缺半轨在内的所有missing CM orbit，故Gaussian标本原；p1(12)两标同时本原。两标本原后同一F_b=Q(ζ12)(B_M[p^b],B_I[p^b])上联合translation(Z/p^b)^4、全部true poles分裂；满足v_p(J−1728)>2b或v_pJ>4b时真ordinary class quotient并p全split。own units不偷加局地p除；一般primitive和moving class商仍非矛盾。
+
+根与aux逐段独核两个有理incidences及twist不变性、三个branch精确indices、非p-primary约化全深继承、坏twist惯性norm≤4、inert CM full p^k torsion/Frobenius两号。明确Gaussian J=−1728四挠并固定有效吸收。根核split Gaussian半place权及精确log2余量，直接用已登记sparse全H省不必要finite David；核F1/Q degree prime-to-p、两个CM simple modules非同构、Fab排交及高层Nakayama、所有ℓ≠p好约化/原pole trace descent、(7)逐深formal division。读旧odd-pole ab8728与sharp quartic0f4973，原M单点普通商5c63533不重计。新消费者仍带真实missing-orbit或class条件，不作全G1完成，无原p扫描。
+
+本次实际同步：run48167530304/job148320368824 actual git pull --rebase：公2026-12-09T13:07:46Z已读774abe1444bd20ed1e0f35884a378a14e0e75563，私2026-12-09T13:07:52Z已读a28191787c79b47c1e2db3edc8897e359f0e9202；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

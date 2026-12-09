@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-two_rational_cm_marks-793198fb3052.md](notes/2026-12-08-GAPS-before-two_rational_cm_marks-793198fb3052.md)；未付量词均保留。
+
+**R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks.md)。同一任J的两个真Q-CM标：B_M:y²=x³−1728Δ与B_I:y²=x³−(1728Δ/c4)x，皆R=(c4,c6)，分支指数(3,2,6)/(4,2,4)。若R_B=p^tG，任一endpoint中e不整除深度、B坏位或p惰且q≠χ_CM(q)modp的全接触质量≤H/p^{2t}+C。一个保留真pole给H≥p^{2t}(Nlog(2p^a−1)−C)；有missing-orbit小高度时，奇pole使两标都p-primitive，K=M且2/3 bits不等已自动给此pole。p1(4)另无预定pole地证H≥½p^{2t}log(2p−1)−Cp^{2t−1}，精确½p²log2排包括K=M,p5(12)缺半轨在内的所有missing CM orbit，故Gaussian标本原；p1(12)两标同时本原。两标本原后同一F_b=Q(ζ12)(B_M[p^b],B_I[p^b])上联合translation(Z/p^b)^4、全部true poles分裂；满足v_p(J−1728)>2b或v_pJ>4b时真ordinary class quotient并p全split。own units不偷加局地p除；一般primitive和moving class商仍非矛盾。
+
 此前完整页面保存在[2026-12-08-GAPS-before-two_cubic_trace_fourier-af612f72a181.md](notes/2026-12-08-GAPS-before-two_cubic_trace_fourier-af612f72a181.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md](notes/2026-12-08-GAPS-before-own_p_second_cm_contact-782f6c0a7e60.md)；未付量词均保留。
@@ -19,8 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md](notes/2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md)；未付量词均保留。
 
 **R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
-
-此前完整页面保存在[2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md](notes/2026-12-08-GAPS-before-four_shifted_contact_blocks-8808a777ec13.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
