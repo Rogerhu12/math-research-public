@@ -43,7 +43,9 @@ R154现在正面同定整条未投影raw radial theta为J(Bq)·f₃₂(X^(219q))
 
 R156进一步把原q≡5(mod8)完整差读成F=Q√219同一split ray整群环Hilbert系数的两真测试，固定Tj之外的f0已经全消；norm与ratio标记仍互不替代。每个ratio类有96实际ideals、dyadic正负各48，尚无其带实际norm logarithm的联合scalar恒等或无穷p非零。c9同F及原single-axis Eisenstein/Petersson输入已引用，不重做为新路线。
 
-R158现已付真实固定5/11理想移位：source三非平凡class×两dyadic块各为完整JB·f32/6，target留平凡old块且各非平凡moving Fourier逐shift皆0。分数格和任意5/11估值都对应原物理壳，非只形式移动谱。genus两e₂块给真参考诱导域，但tensor里仍有公共1⊕χ−219，不能凭两参考rankzero宣布原JB非零。继续比较原实际scalar，特别真正一腿genus twist后的双pivot权是否保原值。
+R158现已付真实固定5/11理想移位：source三非平凡class×两dyadic块各为完整JB·f32/6，target留平凡old块且各非平凡moving Fourier逐shift皆0。分数格和任意5/11估值都对应原物理壳，非只形式移动谱。genus两e₂块给真参考诱导域，但tensor里仍有公共1⊕χ−219，不能凭两参考rankzero宣布原JB非零。双pivot的一腿twist已在R161逐点计算，见下一段。
+
+R161已完整计算该一腿twist：两端class的十六个实际系数组成U,V,W矩阵，U=JB/3只在恰一端trivial时直接出现；两个nontrivial端的三个独立项为V、W、(V+W)/2。真正TYZ quartic与genus toric周期均4，且对应完整复中央值相等非零，但这不确定其tame angular一阶，更不确定U。用同真实dyadic f加权的双端式能恢复U，第二端χ/f的展开却含trivial类，不能借此宣称已分成单一rankzero×rankzero乘积。需继续计算原带标一阶之间的关系或直接供给完整U的跨p非零。
 
 ## 两条原Mellin级数不能同时落入四阶零
 

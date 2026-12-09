@@ -12,6 +12,8 @@ root唯一tree/ref/issue写者；original推进完整原四色积与原Miller目
 
 145–154全部原刊范围和已读版本在156归档及source54–57笔记，按已核条件直接引用。Pollack–Rubin signed实际阶恰2是充分入口，Castella leading formula带Sha有限及regulator假设不反用。Hsieh–Yamana原曲乘法位前件未满足；DHRV原判别式射线限制和Zhang PartI未刊状态保留。Kataoka2022 Cor5.3的真二维pd≤1与AH2006反向anticyclotomic线已亲读，已用于159，shifted-local各项按真χ惯性杀去；不冒称给跨p上界。
 
+root已亲读TYZ2017 Th2.4/Lem2.5/附A.4–A.5：unramified有限χ不要求二次，(32,219)=1不删任何有限Euler，2处1/3因子与3/73球面规范均相同；161的quartic中央值比较用同一个Gross–Prasad向量。
+
 root已读LLZ2013 Prop2.22/Th3.2/Th3.4、Agboola2011 ThA(a)、Pollack–Stevens2011 §9.3、Bellaïche Th1/Prop2.15(iv)/§3.2.3；CM decency与Theta确切sequence已核，160不引用尚未证明的标量非零。
 
 root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有限前件版本，及BK Th3.11、Castella §2.1与Agboola2007 (2.6)/Prop3.2/Cor3.3/Rem3.4。155所用正号插值相对BK printed measure为−首局部(−1)平移，reverse支整体差−1，不冒称相同绝对符号。母题1afceb已登记Agboola2026的一般restricted差1/derived-unit；155新增限原两函数完整带标读取。共同分母/固定联络另直接引用5faba099与原421b R12，不重做已闭的generic p-curvature入口。
@@ -29,6 +31,8 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 159真反中心二维F∈m^(1+s)、F=ZG、G∈m^s；Kataoka真X_S方阵det与原usual strict核注入、完整shifted-local消因子已付。两critical值E21/E32非零且v≥1+s，任一v≤2足够；第一层R≡H⁻¹(z0/z1)(3E21−2E32) modp⁴。没有跨p上界，尚可研究G常数或任一一次jet。
 
 160：[完整证明](results/R57-one-hundred-sixtieth-supplement-the-critical-kato-derivative-and-two-original-quadratic-twist-paths.md)。160：两原reverse B′由同一个level32 θ-critical plus eigensymbol的χ137/χ876真二次扭路径读取。AH真零线使reverse→cyclotomic切向因子2，LLZ真Kato二阶导数为4Ωp u(0)B′；不把crystalline period或Qp×比例当p-unit。Agboola2011 rank-zero E1给未扭二阶矩非零，唯一规范为1。twist全symbol以各坏导子prime的真实球面返回trace证非零；219在旧2位用u(1/4)及U2=0落回最小level32·219²。Theta转置另把相同路径精确写为伴权symbol的一次log/z读数；两指定矩同时为零尚未排除。
+
+161：[完整证明](results/R57-one-hundred-sixty-first-supplement-both-ideal-classes-and-the-original-quartic-toric-periods.md)。161：原dq二元卷积的两真整理想类逐点为P^(t_u+t_v)、P^(t_u−t_v)，全2/3/73及5估值尾保留。十六个一腿twist×class projector精确形成U,V,W矩阵，U=JB/3；两个dyadic块各半，真双11 functionals皆零。TYZ原八标与四个真CM class给f值(3,−1,−1,−1)，三个非平凡toric周期皆4；含两quartic的完整中央值均等genus参考L(E−3,1)L(E73,1)≠0，全部有限Euler保留。新marked双端和可恢复U，但其一端χ/f仍含trivial成分；未把nontrivial×nontrivial块冒作U，q157真U=2、V=0、W=11。
 
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
 
@@ -50,8 +54,8 @@ source57 run48221872363/job148023814209两库真实partial clone/pull，root 202
 
 native最近2026-12-09 03:39:56 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；03:01:34全题九issue未有新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+160提交ce0ad75a4949a11a1717bd636a9319608c5aaaf3已报issue85 7539894481。155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158/159分别e65991393b1d7677815dd29e1d9f5093dbc8e7a6、05728fa20eefca1edbd0ddfa22c17d38b1d3480d，已合报7539624883；154及以前回执见归档。03:48:43读84/85增量，84空、85仅本会三次登记；03:01:34全题九issue未有新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 7fec9322237396db96c539a8c4a126534f3fb031
-- api_fallback_checked_utc: 2026-12-09 04:02:21 UTC
+- api_fallback_checked_commit: 71d1e28a823506587062958378c607e8b997ac01
+- api_fallback_checked_utc: 2026-12-09 04:04:35 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
