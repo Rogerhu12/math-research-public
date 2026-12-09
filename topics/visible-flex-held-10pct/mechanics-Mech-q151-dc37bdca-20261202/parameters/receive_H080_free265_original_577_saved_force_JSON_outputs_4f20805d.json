@@ -1,0 +1,59 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "entry": [
+    "scripts/receive_H080_neighbour_saved_replay_JSON_from_registered_archives_4f20805d.py",
+    "47755e5f467f98dfd575a6e8a8cc4a9b31b595fc028f4c16fe8f9cb66f9a909c"
+  ],
+  "case": "receive-H080-free265-original-577-saved-force-JSON",
+  "original_execution": {
+    "run_id": 48364560291,
+    "job_id": 148520079301,
+    "source_commit": "267c4b347d77e2621c22bc9e88201db9ba6d5ac8",
+    "attempt": 1,
+    "case": "read-H080-free265-stored-same-point-replay-forces"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48364560291,
+    "job_id": 148520079301,
+    "source_commit": "267c4b347d77e2621c22bc9e88201db9ba6d5ac8",
+    "archive_id": 16314024840,
+    "archive_name": "q151-extension-48364560291-1-read-H080-free265-stored-same-point-replay-forces",
+    "archive_bytes": 242760,
+    "archive_sha256": "09d0bcaf6e52eb837b8951a1a55deb06ee92d43ce2f99c99f7cdacd701179bea"
+  },
+  "original_request": {
+    "entry": [
+      "scripts/read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+      "c8c6082b7145ec6ee3e0b3d22191fa77117ee38def5cb0d724f346153a4aa039"
+    ],
+    "plan": [
+      "parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
+      "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec"
+    ],
+    "job": {
+      "name": "read-H080-free265-stored-same-point-replay-forces",
+      "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
+        "--plan-sha256",
+        "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "required_members": [
+    "H080_neighbour_saved_same_point_force_array_readback.json"
+  ],
+  "output_prefix": "original_577_force_reader",
+  "publication_budget_bytes": 150000
+}

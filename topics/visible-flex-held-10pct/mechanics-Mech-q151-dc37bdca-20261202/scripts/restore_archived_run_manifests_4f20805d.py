@@ -253,6 +253,8 @@ def main():
                                   "receive-H080-sync657-original-558-successful-reader-JSON",
                                   "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
                                   "receive-H080-free50-original-570-saved-model-JSON",
+                                  "receive-H080-free265-original-577-saved-force-JSON",
+                                  "receive-H080-free275-original-577-saved-force-JSON",
                                   "plot-six-complete-Q3-C-alpha-histories",
                                   "preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
                                   "preserve-H080-sync-M20-original-15826895782-and-signed-H0",

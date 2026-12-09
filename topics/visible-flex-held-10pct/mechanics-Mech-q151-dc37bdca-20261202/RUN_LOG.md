@@ -125,3 +125,9 @@ H6 pure实际15709 B/f51a130e…核84/84、全部66个累加/最终块及原末�
 主清单只列三项：原字节保全free50的K32/K36两真实归档；H8同步返310°从实核12步及i12短试步781/2218续原a85e/11c9数值入口；H6由原03f5适配器读取已核84批的33个final块，接回原afa8完整4221坐标松弛。H8仅actual parent与received登记改变；H6只将既有模板的completed_natural_stage填为真实pure/原档，4436已完成材料块不重积。两个物理工仍各270分钟原合同。
 
 H6新H0不等同旧哈希，原c357尺度支持和2e−5/2%不改；这一批派算不等于科学门通过。K32/K36保全仅复制原ZIP字节、分块存Actions，数值数组不提交。现存H2/H4固定、H4软pure不重复派发。详细输入、真实存档身份及不变项见[579记录](notes/batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json)。
+
+## 580 — 原样接回两个已经成功的邻点JSON
+
+577的265/275两pure均完成Step7/10/11，失败仅Step12；正式ZIP分别242760/242178 B，含已存NPZ。因此独立receiver仅将原6d952入口的ZIP读取上限100000改为500000，逆改源码逐字等原9381 B；每个JSON仍小于100000 B，逐字复制并记录其SHA，非JSON只列名。两个exact CASE分别在两个Step6输入恢复集合新增；逆删两行还原原完整文件，其余恢复和native预载不变。
+
+本批两job不执行原c8c6读回器、不重放contact、不积材料、不求新平衡；活能量缺失仍保留null。579已实际建立run48371563198，原三个任务独立继续。[完整源、归档和实际步骤](notes/batch580_receive_the_completed_H080_neighbour_force_JSON_4f20805d.json)。

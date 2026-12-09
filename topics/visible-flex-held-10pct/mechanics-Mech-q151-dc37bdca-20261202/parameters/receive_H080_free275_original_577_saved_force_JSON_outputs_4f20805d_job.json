@@ -1,0 +1,14 @@
+{
+  "name": "receive-H080-free275-original-577-saved-force-JSON",
+  "script": "receive_H080_neighbour_saved_replay_JSON_from_registered_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H080_free275_original_577_saved_force_JSON_outputs_4f20805d.json",
+    "--plan-sha256",
+    "60e8086d91d183854a5bf903ddaf0e5b634cd7c3caa19528a83a5a64e2eee1d7",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

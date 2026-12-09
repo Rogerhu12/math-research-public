@@ -93,3 +93,7 @@ H2实读12步/r=.00020966231368585927，当前i12两候选1896/2218；原worker�
 ## 579 已准备的下一清单
 
 三项为K32/K36真档保全、H8同步12步/781块原worker续算、H6实核84批矩阵交付后的4221松弛；所有输入已逐件签名且主清单名符合原80字符合同。提交后从对应source取得实际run/job再监看，未收到实场不得写新收敛值。参数/脚本/旧点与原门见[579记录](notes/batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json)。H6仍需旧尺度支持；K32/K36输入保全不证明free50恢复或新平衡。
+
+## 580 邻点原JSON交付
+
+两个47字符接收CASE只拷577已完成的小JSON；原归档265=16314024840、275=16315561303，实际Step7/10/11成功而12失败。原NPZ不回Git，未重做任何数组统计或contact。结果位于新run对应case/output/original_577_force_reader/H080_neighbour_saved_same_point_force_array_readback.json；447在实件到达后分析。579实际run48371563198继续原三项，下一官方整页取真实job身份；不得以新master替代旧运行的固定源。
