@@ -205,3 +205,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09 02:23 UTC　Bour 真物与完整比较张量
 
 48210894958有向排原八步场并封新场同一修复足；48211851250，八个完整SPD靶步。不同的48210127123独立证物理H/A释放体双签与初径。正接初物自由且守真直径的新世界方向。
+
+## 2026-12-09：新真弧长Gauss输入实际提交
+
+[新坐标及源](notes/2026-12-09-a-new-short-core-uses-the-true-entrance-arclength-Gauss-coordinate-and-only-density-deviations.md)以ξ=s0/R、jmap=RκΓ令入口守恒密度恒R，状态只存P−R和射线ξ−u；射线曲率真评价、只插值演化偏差。131072新Gauss点/16384材/80深度/步≤.0000625，入口六喷须无投影精确零，完成后同源位置7864320点。此为不同数值输入，不重原椭圆角图或.45 PDE；原34物后继不动。待native。

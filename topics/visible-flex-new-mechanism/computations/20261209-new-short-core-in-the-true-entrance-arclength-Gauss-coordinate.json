@@ -1,0 +1,121 @@
+{
+  "source_script": "scripts/r940_evolve_a_new_short_core_in_the_true_entrance_arclength_Gauss_coordinate.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405",
+    "scripts/actual_radial_tensor.py": "e6c5fd3f17819c7614e3e9fd219437b55885731f",
+    "scripts/actual_area_metric.py": "c060cee522186eb871130a232b137aaee4e480ea",
+    "scripts/disk_material_chart.py": "2adb190681383f472daf5eeefaab6ef4e1e271bb",
+    "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
+    "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
+    "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
+    "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477",
+    "scripts/free_complete_radial_comparison.py": "d4aa6f071c7eb8582c83cfaf3484341e60152205",
+    "scripts/directed_waist_primitives.py": "b928e8c68e9ee2feccf56c27515961ed0b75804b",
+    "scripts/direct_core_certificate.py": "69f715e131e382eb7897addc72614dcaca1aecad",
+    "scripts/fixed_material_gc_defects.py": "72216e9c2cdb31836c5c560f5bbb3d2e064724ef"
+  },
+  "primitive_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "shared_member": "actual-shared-jets-defining-the-exact-C2-Hermite-core.npz",
+  "shared_sha256": "713ad11e459444ab7d63d68c5595e105bc5c4de6cf0868848d9a6af7cfabdeb6",
+  "lambda_numerator": 3,
+  "lambda_denominator": 25,
+  "scope": "Evolve a genuinely new z<=.02 Cauchy approximation in the fixed Gauss coordinate induced by the actual initial arclength xi=s0/R, with exact jmap=R*kappa_Gamma. The conserved density P=p*jmap is exactly constant R at entry; the actual state stores only P-R and filters only that deviation. Material rays store only xi-u, and interpolate only P-R, Q and the evolved small fields, reconstructing the entrance reciprocal directly from the true Gamma at the actual ray. Use 131072 Gauss nodes, 16384 material rays, 80 depth intervals and step<=.0000625. The exact initial correction six-jet must be literally zero without projection. Immediately form one position-consistent all-mode Fourier/shared-depth core from only delta X, delta X_z, delta X_zz and measure 7864320 new points. Preserve all checkpoints and actual worst-address profiles. This changes the numerical input/coordinate and does not repeat the old ellipse-angle .02 or original .45 evolution; no current outer world is changed. Finite defects do not certify a true-GC error or completion.",
+  "restore": [
+    {
+      "run": 48111746142,
+      "trigger": "956aa29b53d54738bbcbc6376130778394f7244d",
+      "artifact_id": 16190903387,
+      "artifact_bytes": 535687,
+      "artifact_sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84",
+      "members": [
+        "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz"
+      ]
+    },
+    {
+      "run": 48188239046,
+      "trigger": "625ba8641d9c344c6a391b63b28a9cecbdc01caf",
+      "artifact_id": 16230161606,
+      "artifact_bytes": 630372,
+      "artifact_sha256": "dfe0d4fbe1e2b3ea924a5a6542035aaa07c89d23a8d8005889e78f91b436ea10",
+      "members": [
+        "actual-shared-jets-defining-the-exact-C2-Hermite-core.npz"
+      ]
+    }
+  ],
+  "gauss_angles": 131072,
+  "material_angles": 16384,
+  "depth_end": 0.02,
+  "depth_intervals": 80,
+  "maximum_step": 0.0000625,
+  "diagnostic_angular_offsets": [
+    0.25,
+    0.75
+  ],
+  "diagnostic_depth_offsets": [
+    0.125,
+    0.5,
+    0.875
+  ],
+  "direct_data_member": "actual-arclength-Gauss-short-core-direct-correction-six-jets.npz",
+  "previous_position_finite_maxima": {
+    "r": 300.2578991530004,
+    "s": 300.2578991522721,
+    "r_x": 40858.44580547626,
+    "s_x": 40858.44580556256,
+    "residual_r": 254.75731735948244,
+    "residual_s": 254.757318749656,
+    "frame_residual": 0.0000023355977396332627,
+    "position_z_residual": 6.2785708446413936e-12,
+    "first_x_residual": 3.9925649081501266e-11,
+    "second_xx_residual": 5.44206246414914e-8,
+    "second_xz_residual": 8.558052348791645e-9,
+    "second_zz_residual": 0.000001651516999541845
+  },
+  "previous_position_worst_addresses": {
+    "residual_r": {
+      "depth_cell": 79,
+      "angular_cell": 699,
+      "depth_offset": 0.875,
+      "angular_offset": 0.75,
+      "z": 0.01996875,
+      "u": 0.5367015281614888,
+      "value": -254.75731735948244
+    },
+    "residual_s": {
+      "depth_cell": 79,
+      "angular_cell": 3396,
+      "depth_offset": 0.875,
+      "angular_offset": 0.25,
+      "z": 0.01996875,
+      "u": 2.6048911254283045,
+      "value": -254.757318749656
+    },
+    "frame_residual": {
+      "depth_cell": 79,
+      "angular_cell": 3396,
+      "depth_offset": 0.875,
+      "angular_offset": 0.75,
+      "z": 0.01996875,
+      "u": 2.6052746206252757,
+      "value": 0.0000023355977396332627
+    },
+    "second_zz_residual": {
+      "depth_cell": 79,
+      "angular_cell": 3396,
+      "depth_offset": 0.875,
+      "angular_offset": 0.75,
+      "z": 0.01996875,
+      "u": 2.6052746206252757,
+      "value": 0.000001651516999541845
+    }
+  },
+  "previous_position_reference": {
+    "run": 48210940950,
+    "trigger": "7cc30652e4aa110dbd3999ce31d9986f426feee0",
+    "position_sha256": "f386df30d2bbe8bbcf37e3d559e321451a42c5804280487c4beafd29c5ae44b9"
+  }
+}
