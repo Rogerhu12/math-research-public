@@ -1,0 +1,14 @@
+{
+  "weak_circle_radius": "20",
+  "strong_circle_radius": "21/20",
+  "weak_half_normal_angle": "31/200",
+  "normal_transition_width": "1/100",
+  "central_half_height": "2/25",
+  "requested_normal_radius": "89/100",
+  "future_complete_diameter_budget": "89/10",
+  "dent_radius": "1/32",
+  "dent_depth": "1/1048576",
+  "second_phase_gap": "1/100",
+  "radius_of_curvature_definition": "rho(psi)=rs+(rw-rs)*sum_{j=0}^8 binom(17,j)u^j(1-u)^(17-j), u=(psi-a)/b, with the Bernstein tail extended as 1 to u<=0 and 0 to u>=1; extend rho by two reflections.",
+  "original_inputs_changed_explicitly": "This is a new exact curve, not a claim about the retained nineteenth physical world."
+}
