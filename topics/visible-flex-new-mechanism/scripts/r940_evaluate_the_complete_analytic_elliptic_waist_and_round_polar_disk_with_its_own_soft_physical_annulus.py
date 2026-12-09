@@ -81,12 +81,17 @@ class Ellipse:
         T=np.stack([-a*ss/v,zero,b*cs/v],axis=-1)
         X=np.stack([a*cs,zero,b*ss],axis=-1)-c*N
         return X,T,N,c+v**3/(a*b)
-    def closed(self,rr,uu):
-        r,u=jvars(rr,uu);a,b,c,h,h0,q0,rp=self.a,self.b,self.c,self.h,self.h0,self.q0,self.rp
+    def material(self,r,u):
+        a,b=self.a,self.b;uu=u.v
         sc=((1-step(r,.59,.735))*np.log(b/a)).exp()
         cs=u.cos();sn=u.sin();rad=r*((sc*cs)**2+sn**2)**.5
         angle=u+(((1-sc)*sn*cs)/(sc*cs**2+sn**2)).atan()
         phi,ph1,ph2=self.arcinv(uu);angle+=step(rad,.74,.795)*(u.lift(phi,ph1,ph2)-u)
+        return rad,angle
+
+    def closed(self,rr,uu):
+        r,u=jvars(rr,uu);a,b,c,h,h0,q0,rp=self.a,self.b,self.c,self.h,self.h0,self.q0,self.rp
+        rad,angle=self.material(r,u)
         t=rad.atan()+(np.pi/4)*step(rad,.65,1.)
         co,si=t.cos(),t.sin();ct,st=angle.cos(),angle.sin()
         A=[si**2/(1-q0),h*h*co**2/(h*h-h0*h0),si**2*((a*ct)**2+(b*st)**2)+32*h*h*co**2]

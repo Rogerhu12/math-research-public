@@ -1,0 +1,50 @@
+name: Price wide material charts and latitude arclength on one elliptic-waist sphere
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/price-spread-polar-and-full-latitude-arclength-registrations-on-one-new-sphere-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_one_elliptic_waist_and_polar_face_world_in_four_spread_material_charts_and_true_arclength_gauges.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_analytic_elliptic_waist_and_round_polar_disk_with_its_own_soft_physical_annulus.py
+            /topics/visible-flex-new-mechanism/computations/price-spread-polar-and-full-latitude-arclength-registrations-on-one-new-sphere-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the single mathematical position of the new shoulder
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api "repos/$REPO/actions/artifacts/16255119055/zip" > source.zip
+          python - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          b=Path('source.zip')
+          assert b.stat().st_size==10434734 and hashlib.file_digest(b.open('rb'),'sha256').hexdigest()=='3bb912c2b1380233ded55f55e95df168fe98c72387fb8c6cdb2e6ae779672685'
+          with zipfile.ZipFile(b) as z:
+              names=[n for n in z.namelist() if n.endswith('elliptic-common-shoulder-one-position.npz')]
+              assert len(names)==1
+              Path('shoulder.npz').write_bytes(z.read(names[0]))
+          PY
+      - name: Evaluate the complete registered tensors and two-jet changes
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          export OPENBLAS_NUM_THREADS=1
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_reprice_one_elliptic_waist_and_polar_face_world_in_four_spread_material_charts_and_true_arclength_gauges.py' 'topics/visible-flex-new-mechanism/computations/price-spread-polar-and-full-latitude-arclength-registrations-on-one-new-sphere-20261209/request.json' shoulder.npz actual-new-chart-measurements
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-arclength-polar-maps-of-the-actual-elliptic-waist-sphere
+          path: actual-new-chart-measurements/
