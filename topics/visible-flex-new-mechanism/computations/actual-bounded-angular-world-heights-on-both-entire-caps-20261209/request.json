@@ -1,0 +1,20 @@
+{
+  "previous_direct_run": 48197556375,
+  "previous_actual_prices_artifact": 16232958857,
+  "safe_world_amplitude": ".0004",
+  "complete_target_A": "21.40",
+  "grids": [
+    {
+      "ns": 850,
+      "nmer": 100,
+      "nu": 96,
+      "nz": 85
+    },
+    {
+      "ns": 3000,
+      "nmer": 420,
+      "nu": 216,
+      "nz": 215
+    }
+  ]
+}
