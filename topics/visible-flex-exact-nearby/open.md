@@ -61,3 +61,13 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 [R632](results/R632-simultaneous-rotation-and-area-on-the-closed-material-response.md)已在实际闭C²响应上给同g*的a<1.38e−6、e<.99e−6，四R494代价<2.68e−6/.00002128/.01249/5.6e−12；五负槽1e−9、全闭height/grad1e−8与环Hess .01的邻域中a/e<1.53e−6/1.14e−6。原R473 receiving领内χ=φ=0，故小强制源也同时保Cauchy数据，明确|〈f〉|≤5e−8。面积修正对已修phase的M=w²(F−f)是精确斜投影，H1′放大<192。剩余是该切片上的完整非均值方程与真实连续小源solver/非零finite度，不能仍把两个全局约束或帽兼容列为缺口。
 
 [R623真根材料价](notes/2026-12-09-e68bc6c3-R623-measured-turning-corrections-and-their-signed-inverse-actions.md)55071b58及[共享有号角点/真源行](notes/2026-12-09-e68bc6c3-R623-signed-witness-corners-and-the-native-turning-rows.md)5f812646已使原R=2.1e−6权与两有号见证合法共用；两端det均严格正，原−B_bz的行误W²降至3.365786e−15/6.691362e−15。全部8被动交叉先组合再取两端，窄signed自积不当绝对能量。还须同账完整正翼、负域、真cut、参数/phase和Z。实际2×2 S非对称，两个ray正负必须再付反对称交项才可推出det非零；即便完成该2×2，R619其余finite与所有历史仍独立。
+
+## 10:08接续：当前需要接入的三个完整接口
+
+[北根完整双时间有号首项](notes/2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.md)36ec5cfa/ed1f3a92已保真正ρ|j|、双角/不等尺度及R625全部regular leading；J2^22/24/26严格负余>.4667/1.4874/1.8505，31有理门独审通过。剩下额外pure三径导、实际time/foot密度差、后续所有history和有限匹配，不能再把“只有一个ρ”列为此根冻结参考的缺项，也不能将height符号升级成完整symplectic边值逆。
+
+[R632两signed列](notes/2026-12-09-e68bc6c3-R632-the-two-signed-columns-in-the-continuous-material-equation.md)6f4f0b40已给M(v*+aχ+eφ)=M(v*)+aDM_Aχ+eDM_Aφ+E，全raw/nonmean余<7.161e−11/7.376e−12；type归一另保N_Acψ和moving test，完整归一余<4.12e−8。约1e−6的两一阶列须进入完整逆/余finite度，不能扔入该小余项，P355不能与权交换。
+
+[R623全正翼源](notes/2026-12-09-e68bc6c3-R623-the-two-positive-material-defects-and-physical-outer-cuts.md)e76a1def已闭全部原生元/外cut；[真turn迹权](notes/2026-12-09-e68bc6c3-R623-the-two-physical-turning-trace-norms.md)8239bddb揭示旧true-cap压力球仍过宽。新北355个P4候选已成，正在原709母时钟上给完整有号mixed、实际系数/全极帽共同K-Gram、名义弱残和根短段定价；须连同原负带、参数、phase、全部Z和skew接成同一个S。四条已知ray不足控制其余351维。
+
+新非线性联合弱式48275983081的中心与独立强式一致，但原五点跨平台slopes身份仍主导半径；继续对同一个原场重新给对偶残差价，不重定义场，也不把中心值或两窗局部共权当完整Γ。原three/five及新41MB物理缓存均已逐SHA续存。
