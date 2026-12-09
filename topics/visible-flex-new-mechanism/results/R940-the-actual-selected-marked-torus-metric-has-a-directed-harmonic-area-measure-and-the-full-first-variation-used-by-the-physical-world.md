@@ -1,0 +1,51 @@
+# The normalized harmonic area measure of the actual comparison metric
+
+The same globally defined tensor used for the two-sided physical spectrum has computable normalized harmonic moments and a computable derivative with respect to every density coefficient. The initial physical phase gives the strongest discrepancy among the 93 sampled phases. Its active mode is $(1,-1)$.
+
+## Marked harmonic coordinates of the target
+
+On a unit marked torus let $H$ be constant symmetric positive definite with determinant one, let $A>0$, and let $\Phi$ be a degree-one orientation-preserving diffeomorphism in the identity isotopy class. For the actual trigonometric log density $u$ used in the [complete common tensor](R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md), set
+$$
+ Z=\int_{\mathbb T^2}e^{u(z)}\,dz,\qquad
+ g=\Phi^*\!\left(\frac{Ae^u}{Z}H^{-1}\right).
+$$
+In the $z$ coordinates the energy matrix $\sqrt{\det g}\,g^{-1}$ equals $H$. Thus $dz_1,dz_2$ are the marked harmonic forms. The normalized area measure in these same harmonic coordinates is $e^u dz/Z$. A change in the global origin of the two harmonic lifts multiplies each Fourier coefficient by a unit phase. For the origin already selected by $\Phi$, the coefficients are
+$$
+ C_l= Z^{-1}\int_{\mathbb T^2} e^{u(z)}\exp(2\pi i l\cdot z)\,dz.
+$$
+Moving $A$ or $H$ at fixed $u$ preserves every $C_l$. The same holds for a change in the comparison chart $\Phi$ with the marked identification above. Physical changes in area or periods on the moving surface can still affect its own normalized area distribution.
+
+If $u$ contains $c_k\cos(2\pi k\cdot z)+s_k\sin(2\pi k\cdot z)$, differentiation of the normalized integral gives
+$$
+ \partial_{c_k}C_l=\tfrac12(C_{l+k}+C_{l-k})-C_l\Re C_k,\qquad
+ \partial_{s_k}C_l=(C_{l+k}-C_{l-k})/(2i)-C_l\Im C_k.
+$$
+
+## Directed integration
+
+Take the degree-28 Taylor polynomial of $e^u$. A square trapezoidal grid with $N>28\max_k |k|_\infty+\max_l|l|_\infty$ integrates its product with each requested character exactly. No nonconstant product mode has either coordinate as a nonzero multiple of $N$. If $M$ bounds the sum of the absolute coefficients of $u$, the remaining exponential tail is at most
+$$
+ \frac{M^{29}}{29!}\frac1{1-M/30}.
+$$
+The sum of the grid and integral errors from this tail is at most twice that bound. Evaluate the actual exponential on the grid with directed arithmetic, including sine, cosine, the normalization, and each covariance product.
+
+For this target, $N=150$, $M<2.344640$, and the combined tail error is below $1.33\cdot10^{-20}$. The 280 needed frequencies give
+$$
+  1.125703308546365 < Z < 1.125703308546407 .
+$$
+All forty target moments have real and imaginary interval widths below $3.20\cdot10^{-14}$. All $40\times120$ complex density derivatives have component widths below $3.33\cdot10^{-14}$. A separate midpoint finite difference on a $161^2$ grid agreed to $1.43\cdot10^{-10}$ in the tested direction.
+
+## Comparison with the 93 measured physical harmonic images
+
+For a physical Fourier vector $M$ on a marked torus and the actual target $C$, define the finite comparison
+$$
+ \inf_{b\in\mathbb T^2}\max_l
+  \frac{|e^{2\pi i l\cdot b}M_l-C_l|}{s_l}
+$$
+using the positive weights $s_l$ saved with the physical data. Every modulus difference divided by $s_l$ is a lower bound, independent of $b$. For $i+j=h$, the product $M_iM_j\overline{M_h}$ is also translation-invariant. Telescoping the three factors gives another lower bound after dividing the product discrepancy by a weighted sum of two-factor moduli. Save the strongest of the six possible telescoping orders. Upper values in the calculation come from evaluated real translations on the torus.
+
+For the recorded physical moment samples, the largest phasewise lower value was $0.0016960954100$ and the largest constructed upper was $0.0016960957569$. Both occurred at initial time. The lower witness used the difference of moduli at $(1,-1)$. The physical coefficients in this comparison came from the finite harmonic solve on the complete physical torus. Only the analytic target and its derivative carry the interval integration certificate above. The numerical comparison does not assert a continuum lower bound on the moving physical surface or on its metric error.
+
+This comparison uses the actual chosen metric. The previously reported explicit positive mixture, with 93-time upper $0.00105826637$, was another measure selected to compare the physical phases among themselves.
+
+[Directed target Fourier integral, covariance and physical comparison](../scripts/r940_certify_the_actual_marked_fourier_moments_and_density_jacobian_of_the_same_analytic_comparison_metric_used_in_the_complete_torus_cones.py), blob `a8d6092d80b23f1abfaaca265984a15181715778`, trigger `0397d172dc3bcdb3a9ff522e55873014ffa50a77`, run `48196794653`, job `147938581376`, artifact `16234747693`, 225,313 bytes, SHA-256 `680366066370ff2e24b702dd7c22baf78eff2caf590fca31e125b1186ae924c6`.
