@@ -2,6 +2,8 @@
 
 [77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)同相双宏已证，reach/D₀<.07956；椭圆50物全管双宏。103旧物任内部重标的1ppm边钟扫角<.000036641。[147双帽与156单帽](results/R940-the-complete-harmonic-tensor-improves-on-two-actual-physical-branches-and-a-quaternion-bound-removes-the-degenerate-signed-pose-choice.md)各有新真15/24步。单帽固定高经长g本身同底壳可实现（D<3.35、reach≥.34）；非圆真物独立D3.03872，两号材标下界.30495/.41337D，完整g误.96690、焦1.10167、球穿.000311。双帽另一相两号.30315/.36848D、焦1.29675。连续同g和全管均欠。
 
+[静态闭S¹与独立圆座的有限真角谱门](results/R940-a-nonambient-static-circle-carrier-and-each-independently-moving-circular-seat-need-unbounded-intrinsic-angular-spectrum.md)：真内蕴钟上若Cartesian位置只有统一有限角阶，则整闭作用必延为空间刚转。字面固定材料领的独立补偿盘可冻结其余部分单独套此门；各盘速度可以无关。有限物理角加非线性谐逆不自动落此类。
+
 另两条实际物已分清缺口。[独立Γ20完整帽](results/R940-a-fixed_circle_neumann_stream_pair_prices_the_intrinsic_boundary_distortion_of_the_actual_gamma20_cap.md)在同一已封厚度母上由937468有向叶给保原圆界的任径向靶误差至少.077102302，已实际改动的帽须重价。[332时段Bour环面](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)对同一实际电影已证全域嵌入和reach≥D₀/10、同相双签>.31725187/.37898470 D₀与δE>.09695768，但真实端面积迫任注册误>.02136097547。[第五等面积世界](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)由48340709936补完前八段，连同后324段全时reach≥10713999/41943040≥D₀/10，同相材幅>.36253632/.43603272D₀、去标>.22348450；其逐材共同g仍欠。这些结论促使下一步改变真实局部几何或共形类，不能只换坐标。
 
 [Hu盘独立尺度的完整判据](results/R940-flat-planar-development-rules-out-direct-amplitude-scaling-of-every-nonradial-Hu-donor-and-tests-independent-height-and-metric-scales.md)：同一非径高度与w不能同比例增幅后仍平发展。若分开缩放，非平庸第二解仅在逐点det Hess z=k det Hess u时可能，k由Dirichlet能唯一给出；此时显式单参式及正定条件也充分形成新的嵌入盘。原文未给其实际高度满足此额外条件。
