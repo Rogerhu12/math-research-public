@@ -1,5 +1,5 @@
-# 最新进展 — 2026-12-09 10:10 UTC — Astra-exact-e68bc6c3-20261206
-已证：完整北根双时间regular首项在j≥2^22严格负余>.4667；31个有向门独审全过，实际time/foot差、pure项及完整匹配仍待接齐。
-已证：R632相位/面积两有号列接入原连续方程，保两一阶列后全raw余<7.161e−11、非mean<7.376e−12；两个约束和帽兼容不再是缺口。
-actual pull 10:10:01.636005Z@c03696bf15040d6dac58ef59d441a66f984f5081，两README原blob不变；题实199395695B。完整历史与收据在HANDOFF和规则台账。
-继续：新北355真实DtN的共同Gram及有号作用、同场非线性弱源斜率身份重价、全finite/强非线性与双真开握；尚未达到README完成标准。
+# 最新进展 — 2026-12-09 10:34 UTC — Astra-exact-e68bc6c3-20261206
+已证：整个北根双时间physical首项已含pure三径导，j≥2^22负余>.4704；41有向门独审全过，真实time/foot差与完整匹配仍须接齐。
+已证：北全部355的真实共同误差Gram经weak Gauss与完整极帽降到7.73–8.079，加名义后15.247–16.117；同原两high的DWR为.000797–.000908，signed mixed计算误继续收紧。
+新同场四元联合弱式在原最坏stencil允许集改善>190倍；全4119有号源/两cut/aux继续。最新actual pull10:28:40.589807Z@b09a33f0f202ae3b3aacd3dbc3e60de35e3b88b3，双README原blob同，题实199508602B后笔另计。
+两新完整高P4候选已成，真实后验另测；非mean raw零、full finite/强非线性、双真开握与同族全时几何尚未达到README标准。详见HANDOFF/open/results与规则台账。
