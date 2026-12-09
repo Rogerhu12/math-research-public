@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 8d40a10bda7bd3ef81c789c7be44334143e26387
+      LARGER_EDIT_BLOB: 2e1155d935622852a2aa4d90cad63a7c1df486d5
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -95,7 +95,7 @@ jobs:
               print("ORIGINAL_ARTIFACT_INPUT",name,len(data),digest,item["content_blob"])
           if original_artifacts:
               pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
-          paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
+          paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("derived_deletions",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
           assert len(paths)==len(set(paths))
           subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
           changes=[]
@@ -132,6 +132,27 @@ jobs:
               assert e["sha"]==target["sha"] and e["sha256"]==target["sha256"] and e["bytes"]==target["bytes"]
               deletion_names.add(e["path"]);changes.append((e["path"],data,b""))
               print("VERIFIED_DUPLICATE_REMOVAL",e["path"],len(data),e["sha"])
+          if obj.get("derived_deletions"):
+              recovery=obj["ready_recovery"]
+              manifest_change=next((n for p,o,n in changes if p==recovery["manifest"]),None)
+              script_change=next((n for p,o,n in changes if p==recovery["script"]),None)
+              assert manifest_change is not None and script_change is not None
+              manifest=json.loads(manifest_change)
+              assert manifest["format"]=="larger-ready-extraction-recovery-v1"
+              expected=[{k:row[k] for k in ("path","sha","bytes","sha256")} for row in manifest["rows"]]
+              assert obj["derived_deletions"]==expected
+              snapshot=manifest["snapshot"]
+              if subprocess.run(["git","cat-file","-e",snapshot+"^{commit}"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+                  subprocess.run(["git","fetch","--filter=blob:none","origin",snapshot],check=True)
+              temporary=pathlib.Path(os.environ["LARGER_WORK"],"ready-extraction-check")
+              temporary.mkdir(parents=True,exist_ok=True)
+              (temporary/"manifest.json").write_bytes(manifest_change)
+              (temporary/"restore.py").write_bytes(script_change)
+              subprocess.run(["python3",str(temporary/"restore.py"),"--repo",os.getcwd(),"--manifest",str(temporary/"manifest.json"),"--verify-only","--check-current"],check=True)
+              for e in obj["derived_deletions"]:
+                  data=verify_archived_entry(e)
+                  deletion_names.add(e["path"]);changes.append((e["path"],data,b""))
+                  print("VERIFIED_DERIVED_REMOVAL",e["path"],len(data),e["sha"])
           a=obj["append"]
           old=git("show","origin/main:"+a["path"])
           addition=expand(a["content"])
@@ -147,7 +168,7 @@ jobs:
               path=pathlib.Path(p)
               if p in deletion_names:
                   path.unlink()
-                  print("DELETE_DUPLICATE",p,len(o))
+                  print("DELETE_REPRODUCIBLE",p,len(o))
               else:
                   path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
                   print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
