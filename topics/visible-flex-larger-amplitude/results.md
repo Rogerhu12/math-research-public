@@ -42,3 +42,5 @@
 - [Actual two-integral position correction](notes/2026-12-09-actual-area-and-mean-curvature-position-correction.md): exact conditional area/mean-H normalization and all original full-XYZ returns;common-g and geometric certificates remain open.
 
 - [R1476](results/R1476-a-physical-two-integral-right-inverse-on-nonround-spheres.md): every nonround immersed C2 sphere has rank-two actual area/mean-H variations;compact nonround families admit a uniform local finite-position correction. No quantitative task-sized radius or common-g movie follows.
+
+- [R1477](results/R1477-rigidity-of-conformal-changes-of-the-actual-material-rays.md): closed endpoints,infinitesimal deformations and continuous local patches with round-conformal actual rays are rigid in the stated classes;isolated local endpoint pairs can be noncongruent. No quantitative approximate-isometry exclusion.
