@@ -25,3 +25,13 @@ root全文亲核；亲读Furiò–Lombardo v2 Th3.1完整局部证明并核Zywin
 本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：two_rows_descent
+
+**R2119-two-prescribed-character-values-can-be-avoided-at-every-original-pole**（已证明）：[完整证明](results/R2119-two-prescribed-character-values-can-be-avoided-at-every-original-pole.md)。任K、任非整原J的每个真浅pole、每个同一CM型，在R,S≠1且RS≠1的任两指定角色值u,v之外，必有一个真实χ同时避开两值；允许同子群或相关子群，无额外p阈。原f(t)和f(t⁻¹)=c/f(t)若被两row覆盖，互逆权四差给两对和及倒数和相等；μ_p∩μ_{2(p+1)}=1排零和/交点，迫矛盾。故任两full primary parts同时发生，ω(p+1)≤2则真primitive；每C3和C4的全部有向值亦各非空。局部谱在s_q q次幂下稳定，若3|p+1且s_q q≡−1(3)，上述primitive会同时给两个CM半轨；K=M真实pole永不满足此交换测试。进一步，K≠M 时 CM 扩标量 M⊗Q W≅V 在真实旋转作用下为同构，所以每个固定 CM 型的特征零支撑已是完整 Q-角色轨之并；一旦 primitive 出现即有全部两半，ω(p+1)≤2 时无需 q 的额外同余。该下降不声称同一剩余局部谱也含两半；K=M 分支和任意ω的 primitive、整J及全p排除仍未证明。
+
+在原已核证明末尾追加 §4，前文逐字保留。根核 D∩M=Q（其他二次子域在原p分歧，K 与 M 均不分歧），τ 固定原点且共轭 CM 系数；作差用非零 CM isogeny 在 tensorQ 上可逆得扩标量单射。旋转的唯一 fix-M lift 保 C-equivariance，故完整有理轨结论有效；未把特征零下降强塞入同一局部谱。
+
+本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
