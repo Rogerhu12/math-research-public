@@ -1,6 +1,6 @@
 # Source 55 request and the scope of the diagonal-restriction formulas
 
-This note records a fresh hourly source-pull request and a source check. The request itself is not an actual pull. The last completed public/private pulls remain 2026-12-09 01:13:51 / 01:16:09 UTC until a new decoded Actions log is read.
+This note records source55's completed hourly source pulls and a primary-source scope check. The root read the entire decoded job log at 2026-12-09 02:00:47 UTC.
 
 ## A comparison which is still missing
 
@@ -28,4 +28,14 @@ A native pwd retry at approximately 01:43 UTC returned “selected environment i
 
 ## Actual pull receipt
 
-Pending: fill only after reading the newly completed workflow job's full decoded log. The two original goals remain unproved.
+The unchanged source workflow ran as run 48208785771, job 147979378799; the trigger commit was 4905dd2bf246412d66892bfff56aa35cffc72026. Both repositories underwent the literal sparse partial clone followed by git pull --ff-only on main. The decoded receipts are:
+
+- Public: 048f57cdf16e5df181779f1ebf63c5ad3257f01f, observed 2026-12-09 01:55:59 UTC.
+- Private: 83edef82b0ef8662a8c990e299abfdf3672ef30c, observed 2026-12-09 01:58:00 UTC.
+- Public root README: b9484a599d60e395cafa7258690df32bca330fc2.
+- Topic README: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b.
+- Private root README: f91824ac60d4bc6180e9920d249caacfde83f714.
+
+Both checkouts were clean and all three previously read rule blobs were unchanged. The next actual public/private pulls are due by 2026-12-09 02:55:59 / 02:58:00 UTC. The two original goals remain unproved.
+
+The single issue-comment retry at 01:56 UTC was still secondary-rate-limited. The exact R148 and subsequent reports remain retained; Git object/ref publication and the authorized read-only Actions run succeeded.

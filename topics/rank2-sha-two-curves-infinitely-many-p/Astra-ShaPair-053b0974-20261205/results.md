@@ -495,3 +495,8 @@
 ## 第148补篇
 
 [148：原d=1完整Mellin的常数(1−barπ⁻¹)f1(O)为整单位，故R_d=F_d/(√d F1)是真Zp[[T]]比，保完整M₂非零与估值。primitive野角色以全部dyadic常数精确对应同一ordinary CM gν；两比为固定闭plus cusp cycles C137/C0、C876/(2C0)。full localized ordinary Hecke与signed homology均秩1，C0经固定T97−98及ordinary degeneracy原始性测试确为整基。quarter weights的真原比在K且非零，有完整Euler-product大小式；变分母未控，仍允许T⁴。](results/R57-one-hundred-forty-eighth-supplement-two-fixed-even-cusp-symbols-for-the-complete-original-mellin-numerators.md)
+
+
+## 第149补篇
+
+[149：同一固定old二次标对经每个真norm-q四元数行，同时读取完整source和Miller目标；同一实际整数三元壳n·n=219q²保mod8原色及真实Lang号−χ(n_i n_j)。全部非q良位的linear-factor估值恰为同一个moving标对被固定矩阵交换的深度；commutator四倍、双旗首项和所有反号均保。进一步去根式得(B/C¹²)^N=f0^(−12b) red(H_q^N V_q^(6b))，H_q∈Q×、V_q∈Q(i)范数1。其全球S-unit化会分别约束两部，但不是所需单𝔮比较的必要条件；净交数相消及固定phase尚未证。](results/R57-one-hundred-forty-ninth-supplement-one-original-cm-pair-and-one-ternary-hecke-orbit-for-the-complete-discrepancy.md)

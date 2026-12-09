@@ -1,6 +1,6 @@
 # 工作日志
 
-- R148完成原共同rankzero整单位、两个固定闭plus cusp符号和full ordinary整基；原M₂未获水平非零。
-- 148全文逐项核对CRT、dyadic相位、primitive普通块、T97−98基测试与quarter-weight公式；Hida/EPW原文已亲读。
-- source54两库actual pull为01:13:51/01:16:09 UTC，规则不变；下一次须02:13:51/02:16:09前完成。
-- 继续147联合signed residue与同一Padé净预算；两个原目标均未完成。
+- R149完成原source/target共一old二次标对、真三元壳和逐良位同标交换深度，去根式保Q×/Gaussian范数一两部；未证净相消。
+- 全文核对四元数反表示、commutator四倍、所有短支与反Lang符；4个实际q的每行及完整原差均通过。
+- source55两库actual pull为01:55:59/01:58:00 UTC，root02:00:47全文读，三规则不变；下次截止02:55:59/02:58:00。
+- 148与149 issue报告因secondary限流保留，继续退避；两原目标未完成，继续原joint比较和真实T²系统。
