@@ -39,3 +39,9 @@ q处任μ的全部Kummer像恰为标准transverse条件；每个finite-artinian 
 原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。[完整证明](results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md)。
 
 实际同步：2026-12-09 21:10:18 UTC，Actions run 48405967296 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **277dbe54ff8a98941382cfa4f8ffdf08b18a2130**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1557补证：Sharp complex size of the same rational primitive minors
+
+固定行窗最大原有理minor精确满足logΔ_m=−log4·m²+o(m²)。Chebyshev节点盒的正矩行列式下界经Cauchy–Binet回同一原矩阵，不在条目换实权；两核同阶真det比的复log为o(m²)，其算术仍需支付分母det的正Smith因子。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
+
+实际同步：2026-12-09 21:18:33 UTC，Actions run 48407572982 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1c276ea6f22096bf8980acef25c76a4888c7d8ab**；相对前次已读提交，根 README 与本课题 README diff 均为空。

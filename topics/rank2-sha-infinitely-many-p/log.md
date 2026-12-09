@@ -297,3 +297,5 @@
 2026-12-09 21:10:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：One fixed even Euler kernel detects both ordinary and inert pole-lattice savings。单一固定B=v⁻²(D_Z²−1)⁻⁶Y在两类研究p的同一非零near-principal矩阵给精确负格：inert 5L降至≤3L，ordinary 4L降至≤2L，总允许分母节省(3+o(1))m²。完整低阶Hurwitz块回归保留非native单位，仍未闭合全部p的分母账。完整源稿已逐字收录正式证明。
 
 2026-12-09 21:10:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1559补证：A definite CM point and the original ordinary quadratic coefficient。原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。完整源稿已逐字收录正式证明。
+
+2026-12-09 21:18:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1557补证：Sharp complex size of the same rational primitive minors。固定行窗最大原有理minor精确满足logΔ_m=−log4·m²+o(m²)。Chebyshev节点盒的正矩行列式下界经Cauchy–Binet回同一原矩阵，不在条目换实权；两核同阶真det比的复log为o(m²)，其算术仍需支付分母det的正Smith因子。完整源稿已逐字收录正式证明。
