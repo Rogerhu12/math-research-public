@@ -97,3 +97,17 @@ Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见
 [57291e4e南全频pressure](notes/2026-12-09-e68bc6c3-R623-fourier-weighted-pressures-for-all-southern-material-traces.md)同原P4名义+rootpad全355核<17.432；[405bdea6共同355矩阵](notes/2026-12-09-e68bc6c3-R623-common-bernstein-bounds-for-the-complete-material-pressures.md)保完整403×355/mean/六权/两signed列，细档35Σ两翼单位平方四档<.000053458/.000062368/.000059426/.000070394，粗FFT档亦过物理子门。全负域、4+8边框、正常规范/转置参数、phase、连续Z及真实skew仍须接同一S；R581的35和R按同一见证付，不复用正额，两ray不自动控制非对称S。
 
 [6fe72e91真实帽conormal](notes/2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md)闭两cut2.430166e−14/3.141865e−14、held H1<7.10479e−9，仍为非零方程的后验；七区508新格/4复用全部signed源、补集/两帽/aux继续，23片不能冒作32片全Γ。完整uniform强Gauss球与同g双真开握族仍待。
+
+
+## 12:48 接续：已闭的全源与扩大传播空间，直接待接项
+
+[七区512完整共同源](notes/2026-12-09-e68bc6c3-R628-common-weak-source-on-seven-meridian-intervals.md)4b08e6cd/逐片receipt2c481427保全部原R596允许集、原3607格补集、两真Dirichlet帽和相位。完整Gr<1.128753e−13、δξ<7.03082e−9、场H1<5.52976e−9、held<5.55508e−9。原32包/四pilot不重算；较窄GEPP/首最大集合另列，不能移代全原集。新比较场吸收原stencil差e只改共同一阶B_b e，原actual T的Q/cubic/mixed仍保，全部(B_b−B_A)e、phase、连续Z待新实核。
+
+[全scalar两方向](notes/2026-12-09-e68bc6c3-R623-the-complete-uncertain-scalar-material-source.md)fca6afce已付两根到固定面的实际薄域、整负域/双正翼/普通与Z，四单位ray费用A±<.000060415662/.000652650210、B±<.000061851554/.000665575695。原K′+.000173266/−.000810057在这一层两号均保。下一直接消费原六个场作用reader2292b396/wf90e5e369与已成四端口/真实phase共源Gram，付全active/encoded/phase/skew后判det和σmin；两号自身不替代非对称逆。原35只辅助witness，普通Young已经在W中。当前弱P7代表也没有未经证明的C²范。
+
+[全有序北相对Cayley](notes/2026-12-09-e68bc6c3-R624-all-ordered-northern-relative-cayley.md)6e8550f0及扩大de639272已将该core内全时序保到中转|j|≥4096；观察2^24/26负余>.7146/1.1558。中转≥16384、观察2^22/24/26负余>.0661/1.2152/1.6564，23有理门全过。先整P_L作用再压Π_J，所有L..J中转全留。下一须接<L返回、其余光程和原端口；固定s局部Galerkin不等同R630物理材料叶截断，不能直接混贴其全返回价。
+
+R632实际连续ψ=aχ+eφ的一阶Gauss列须按同一moving-test矩阵处理；在对应4-port高Schur中的精确场列消去与含phase时留下的真实相位载荷正在登记。旧phase pivot对该载荷的一个大上界不能用作无解下界，也不能把原小ξ范围自动放大。完整非均值零、全邻域强控制、剩余Q/710-history以及同g双真开握与全部几何仍是本题验收。
+
+
+12:50 同一原允许集的stencil比较场吸收已实算成功（源50274e3f，run48300654656/art16283469403）。原actual T的Q/cubic/mixed与真帽/phase均保，(B_b−B_A)e及新Z单付后，完整Gr<9.902945e−14、δξ<6.221780e−9、u H1<4.897220e−9、held<4.919618e−9。原32科学全部复用，λ=0逐五控/三层/两权回归过；两个较窄导数选择集合仍另列。新正式推导紧接发布，真实T1与细Z轻核继续。
