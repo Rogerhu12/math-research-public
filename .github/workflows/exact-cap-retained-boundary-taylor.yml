@@ -1,0 +1,81 @@
+name: Resolve retained cap boundary pairs with signed two-jet Taylor intervals
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/resolve_only_the_39276_remaining_cap_boundary_pairs_with_signed_taylor_foot_derivatives.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full_cap:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_new_broader_2048_shoulder_by_one_regular_pole_position_and_one_free_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_rebuild_the_failed_roof_as_a_physically_flat_star_disk_while_preserving_the_actual_complete_shoulder_boundary_and_releasing_the_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_one_complete_clamped_cap_and_its_free_radial_tensor_in_all_three_world_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_new_shoulder_cap_boundary_value_problem_in_world_positions_and_one_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_eleven_step_cap_with_local_curvature_jets_and_the_two_complete_symmetric_meridian_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_both_complete_symmetry_meridians_of_the_new_cap_as_equal_length_curves_with_curvature_and_diameter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_two_physical_equal_length_axis_profiles_over_the_entire_current_shoulder_cap_and_reprice_its_free_radial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_twenty_five_step_cap_between_nodes_and_exchange_the_genuine_extreme_focal_sites.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_intergrid_curvature_failures_of_the_actual_twenty_five_step_cap_by_extremum_exchange_and_full_world_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_common_length_curvature_limited_shoulder_meridians_by_exact_unit_tangent_arcs_and_positive_duration_programs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_full_cap_positions_from_curvature_limited_meridian_pose_programs_and_check_all_three_gram_entries_and_rolling_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_combine_the_saved_37th_world_and_the_actual_common_arclength_axis_positions_as_one_clamped_cap_with_all_six_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_complete_combined_cap_position_and_recover_the_true_world_curvature_and_common_radial_metric_together.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_two_positive_cumulative_cap_coordinates_with_exact_periods_fixed_boundary_neighborhoods_and_all_inverse_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_apply_the_two_positive_material_clocks_to_the_actual_combined_cap_and_price_its_full_radial_metric_and_world_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_gaussian_curvature_of_a_free_radial_cap_metric_in_true_meridian_length_and_price_its_physical_schur_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_choose_an_intrinsically_curvature_feasible_metric_on_the_true_reclocked_shoulder_cap_and_replay_its_two_spectral_branches.py
+            /topics/visible-flex-new-mechanism/scripts/r940_control_both_full_gram_eigenvalues_of_the_reclocked_cap_by_exact_finite_world_tangent_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r940_update_the_real_joined_cap_world_against_its_fixed_curvature_limited_metric_with_both_spectral_and_rolling_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_define_a_single_piecewise_biquintic_world_cap_with_periodic_angular_jets_and_its_exact_hard_and_planar_edges.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_focal_matrices_and_position_radius_of_the_single_complete_biquintic_cap_with_exact_fourier_edge_remainders.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_both_signed_rolling_centres_on_every_distant_pair_of_the_canonical_soft_cap_and_its_reflection.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_embedding_and_all_interior_first_contact_chords_of_the_exact_soft_cap_before_pricing_its_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_every_possible_boundary_contact_on_the_embedded_canonical_cap_with_the_signed_two_jet_triangle_integrals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_only_the_retained_canonical_cap_boxes_using_signed_fourier_hermite_differences_and_true_focal_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_retained_positive_cap_boundary_feet_with_signed_fourier_two_jets_and_stable_normal_derivatives.py
+            /topics/visible-flex-new-mechanism/params/resolve_only_the_39276_remaining_cap_boundary_pairs_with_signed_taylor_foot_derivatives.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m py_compile scripts/r940_refine_only_the_retained_positive_cap_boundary_feet_with_signed_fourier_two_jets_and_stable_normal_derivatives.py
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48304160070'
+          name: exact-boundary-biquintic-cap-and-directed-soft-focal-matrices
+          path: topics/visible-flex-new-mechanism/canonical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48310472630'
+          name: complete-positive-cap-boundary-contact-${{ matrix.group }}
+          path: topics/visible-flex-new-mechanism/old-boundary
+      - run: python scripts/r940_refine_only_the_retained_positive_cap_boundary_feet_with_signed_fourier_two_jets_and_stable_normal_derivatives.py ${{ matrix.group }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sharp-remainder-of-cap-boundary-${{ matrix.group }}
+          path: |
+            topics/visible-flex-new-mechanism/sharp-cap-boundary-count-*.txt
+            topics/visible-flex-new-mechanism/retained-sharp-cap-boundary-*.txt
