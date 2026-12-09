@@ -486,3 +486,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 07:41 UTC / cap_metric_completion：新53结整数闭环本体48251227867，终尺度与两签原48253426006，全初径树原48253701606。[同一物的严格面积、初径与运动](results/R940-the-direct-cartesian-torus-has-certified-endpoint-areas-a-tight-initial-diameter-and-both-signed-motions-after-the-actual-area-normalization.md)包括两个实际期端面积和去标像距；回收后首次物形焦/球实高于1，未作全管或共同g结论。接新真实共同锥85edc18e。
 
 2026-12-09 07:53 UTC / cap_metric_completion：[严格中点 48254435580 及10个真物步](results/R940-the-direct-cartesian-torus-has-certified-endpoint-areas-a-tight-initial-diameter-and-both-signed-motions-after-the-actual-area-normalization.md)。实际必要焦/球比 $>1.10096994/1.09987864$ 排除原53结直插。另一142时新物仍入侵球，已保留实际解。新的正分母五截面体48255483510固定两个严格端点，重新定价全时几何。
+
+2026-12-09 07:55 UTC，Astra-new-mechanism 全局：48255008509 付旧椭圆靶两端真通量反例和新固定C。新增专用 joint-physical-elliptic-cap-at-frozen-endpoint-target 宿主以恢复真实50物，只对新比较目标作联合改形。

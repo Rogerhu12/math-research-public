@@ -1,0 +1,9 @@
+{
+  "source_commit": "86871e96a95269cf054d86e37fa76de1fc24925f",
+  "physical_run": 48249465131,
+  "target_run": 48255008509,
+  "shoulder_run": 48245546560,
+  "iterations": 36,
+  "diameter": 9.5,
+  "reach": 0.95
+}
