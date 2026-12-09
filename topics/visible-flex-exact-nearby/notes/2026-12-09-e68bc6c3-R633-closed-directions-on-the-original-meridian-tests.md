@@ -55,3 +55,28 @@ Source a1153808e00adbdf6365503c81a0b36594c71b2a, workflow a76b55f8351147d7801384
 | 148467637972 | 16:31:17.264713566 | cbc2e36e690fd427d577dedd734344908769e913 |
 
 In run 48348432220 the northern file is 3a435065b266afbc35617c99dc93f7da0627ec4e53cf7bc88bf722439d2e6540 (artifact 16306863699) and the southern file d1cfc54bde8992f48a488110808a3e24806b5a18d045e24a0948eac629c5d5d4 (artifact 16308661524). The joined artifact 16308416062 has ZIP SHA-256 d8c8a3299de0b24c7336bb5ce1a555704e1a153c64f7a2551bf305a9fc4edc75 and member SHA-256 214bf22d1476650be4f99571068586c5fad9e15dc70cb498e41ddcf375180f0b. [Signed material reducer](r508_physical_material_integral/r633_closed_trial_meridian_changes.py) · [Successful collection](https://github.com/Rogerhu12/math-research-public/actions/runs/48348432220/job/148467637972)
+
+## The six original observations on the closed high fields
+
+The columns in the following table act on the closed forward and reverse heights before applying any meridian inverse. Units are the original weak metric slot per unit of \(16\dot\eta\), the frozen-curvature slot per unit of \(\dot\kappa\), the original cut mean difference, the physical amplitude functional, the compact-control weak slot, and the mean rotation in cycles. Intervals below are outward absolute bounds.
+
+| Original observation | Forward | Reverse |
+|---|---:|---:|
+| Scaled metric | .000275870 | .000097218 |
+| Frozen curvature | .000661825 | .000345877 |
+| South minus north cut mean | 0 exactly | 0 exactly |
+| Möbius amplitude at \(5.244888502563817\) | \(6.104\,10^{-12}\) | \(2.285\,10^{-12}\) |
+| Compact physical control | \(3.426\,10^{-9}\) | \(3.728\,10^{-9}\) |
+| Original mean phase in cycles | .008965473 | .004578154 |
+
+The positive regions were integrated on the full common refinement of the 208 polynomial cells, the original signed coefficient cubics, the physical metric clock, both curvature banks and the true turning collars. The closures have zero value and first two jets at the physical cuts, so both attached polar disks vanish identically. In particular the metric-column boundary action on the northern disk evaluates to zero on these test fields. The metric source uses the 709 actual mother coefficients and the separated full physical difference from R607. The curvature source keeps all 355 measured moments and its analytic tail. The unknown ends of the two actual root brackets retain their complete volume actions. Each old negative parameter action is included once. The negative coalescence and two shoulders are charged against the original three-slot physical envelopes. The compact pulse stays on its original 17 cells. Neither collar reaches the amplitude anchor.
+
+For the scalar phase the four R618 recentered ledgers bound the true two-foot density error by material cell and slot. The complete 4,096-rectangle reference density, including signed aliases and the reversal of the sine sign across Nyquist, is paired against both explicit shoulder polynomials. The true density norms in radial, angular and value order are below .510189, .071490 and .655544. They charge the interior coalescence once. The forward and reverse signed additions from the two reference-center shoulder integrals are about \(-1.21945\,10^{-20}\) and \(+2.73348\,10^{-15}\) cycles. The original P7 action, step-density compression, moving bracket, all true density errors, and the full coalescence are separately included. The physical metric derivative of the root and northern scale continues to be part of the metric row. [Physical observation source](r508_physical_material_integral/r633_six_closed_physical_observations.py)
+
+Run 48353884255 used source 78d512b707a0425e372b471d0f0c1ff018624873 and workflow 39bb8a2471b5c5c3bf3e9dce5ee4217248108bce. The two signed side artifacts are 16309936696 north and 16310001560 south. Artifact 16308808585 contains all six observations in the original basis and on both unnormalized rays, including the separated approximation costs. ZIP SHA-256 0e37d977bbae7ce3a7aba4c52d4c09b146a7e2e644a7bba597ee630cbf749ce8, JSON SHA-256 a95ee35ec2a8431475ab2b600506b86d09598d9409a4dc4fb3aa69de4ce0f031. Each actual pull recorded the two unchanged rule blobs listed above. [Physical collection](https://github.com/Rogerhu12/math-research-public/actions/runs/48353884255/job/148482867908)
+
+| Job | Actual pull UTC | Main HEAD |
+|---:|---|---|
+| 148481617977 north | 16:49:33.101136703 | 5d4608d754e8e2242a070643251a96dd1e7f5e14 |
+| 148481618935 south | 16:49:31.868131893 | 5d4608d754e8e2242a070643251a96dd1e7f5e14 |
+| 148482867908 collect | 16:51:14.788366162 | aa68b16832297e2f4d3a465c5897bb20a1a141da |
