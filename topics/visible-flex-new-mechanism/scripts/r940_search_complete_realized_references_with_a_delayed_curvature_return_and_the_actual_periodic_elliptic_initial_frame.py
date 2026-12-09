@@ -15,7 +15,7 @@ from r940_certify_the_full_point_diameter_and_isotropic_offset_support_of_the_co
 
 from r940_develop_the_fourth_fixed_radial_metric_forward_from_its_actual_saved_elliptic_shoulder_over_the_full_angular_circle import continuation
 
-def family(data):
+def family(data, wide_angular_until=0.):
     older=data['radius_controls'];R=exact_perimeter();k,cs,L,z=true_target(data,older,R)
     radius=Q(19,20);rho_max=Q(26,25)+Q(73,20)**2/Q(3,5)
     rf=Q(3,10)+L*(1-k[-7]);a=np.array(k,dtype=float);bs=bfun(a,5);ell=float(L);n=len(older)
@@ -37,7 +37,9 @@ def family(data):
     delta=ell*(a[-7]-a[-8]);vstart=bs(a[-8],nu=1)/ell
     limq=2/(1+16*guard**2/delta**2)
     rows.extend([vstart[None,:],-vstart[None,:]]);rhs.extend([np.array([-1+.85*limq]),np.array([1-.10*limq])])
-    limit(-(12/37)*C/guard+(35/37)*V,-1)
+    inside=np.array(subend)<=wide_angular_until
+    if np.any(inside):limit(-C[inside],-guard)
+    limit((-(12/37)*C/guard+(35/37)*V)[~inside],-1)
     limit(-C,-.29)
     limit(-float(radius)**2*H+C,float(R.l*(1+radius/rho_max)),slack=1e-5)
     limit(-float(radius)**2*H[nonflat]-C[nonflat],-float(rf),slack=1e-5)
@@ -62,7 +64,7 @@ def pick(setup,stop,magnitude):
     return linprog(np.r_[np.zeros(n),1.],A_ub=A,b_ub=np.r_[crhs,oldC,-oldC],A_eq=np.c_[eq,np.zeros(len(eq))],b_eq=eqv,
                    bounds=[(.275,7.)]*n+[(0,None)],method='highs')
 
-def prove(data,R):
+def prove(data,R,round_verifier=rotate_proof):
     radius=Q(19,20);rho_max=Q(26,25)+Q(73,20)**2/Q(3,5)
     k,cs,L,z=true_target(data,data['radius_controls'],R)
     rf=Q(3,10)+L*(1-k[-7])
@@ -79,7 +81,7 @@ def prove(data,R):
                 c=sum(t*u for t,u in zip(row,cc));h=sum(t*u for t,u in zip(row,hh))
                 waist=max(waist,(c-radius*radius*h-R*(1+radius/rho_max)).h)
                 if i<len(k)-7:pole=max(pole,(-c-radius*radius*h+rf).h)
-    proof=rotate_proof(data,R)
+    proof=round_verifier(data,R)
     if waist>0 or pole>0 or not all(proof[k] for k in ['certified_full_meridian','certified_full_angular','interior_strict_speed']):
         raise ArithmeticError('one of the exact whole-reference constraints failed')
     return dict(waist=I(waist).bounds()[1],polar=I(pole).bounds()[1],round=proof)

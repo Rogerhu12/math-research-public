@@ -8,10 +8,10 @@ from r940_search_complete_realized_references_with_a_delayed_curvature_return_an
     family, prove, continuation, exact_perimeter, certify_geometry, true_target
 )
 
-def bounded_reference(reference, factor, depth, coefficient):
+def bounded_reference(reference, factor, depth, coefficient, height_rows=None):
     data=dict(reference)
     data['velocity_coefficients']=reference['velocity_coefficients']*factor
-    params=family(data)
+    params=family(data, .6 if height_rows is not None else 0.)
     _,_,length,_=true_target(data,data['radius_controls'],exact_perimeter())
     length=float(length)
     left=length*params['left'];right=length*params['right']
@@ -22,6 +22,9 @@ def bounded_reference(reference, factor, depth, coefficient):
     low=-.022-.010*np.minimum(left,2.)**2
     constraints=params['rows']+[-H[keep]-cap[keep,None]*C[keep],H[keep]+low[keep,None]*C[keep]]
     rhs=params['rhs']+[np.zeros(keep.sum()),np.zeros(keep.sum())]
+    if height_rows is not None:
+        hr,hb=height_rows(data,length,reference)
+        constraints.extend(hr);rhs.extend(hb)
     n=params['n'];eq=np.eye(n)[params['eqfixed']]
     values=params['bs'](np.linspace(0.,1.,385));old=values@data['radius_controls']
     A=np.vstack((np.c_[np.vstack(constraints),np.zeros(sum(len(x) for x in constraints))],
