@@ -17,3 +17,9 @@
 实际同步：2026-12-09 05:35:31 UTC，Actions run 48237145365 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **63d3ec0d6bf291f304bd2fde6191fb0419e7fa3a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 05:35:35 UTC，Actions run 48237145365 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4c32475e76cfea9db7c863f414b51d9e658b2539**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1489：指定混合CM高度不属于任何有限代数对数线性空间
+
+在每个良好分裂p>5处，以E225²上的实际立方双扩张、两个代数点和完整idele高度恒等式，证明指定b_p(δP,Q)及2b_p(δP,Q)不在Qbar与任意有限个代数数p-adic对数的Qbar线性张成内。利用p-adic解析子群定理及扩张类e、barωe的整特征独立性，保留非零常数项与全部旧处修正；仅为线性跨度结论，不涉及对数乘积/比值，也不据此宣原Hamilton导数或无穷p非零。[完整证明](results/R1489-the-mixed-cm-height-outside-all-finite-algebraic-logarithm-spans.md)。
+
+实际同步：2026-12-09 05:42:51 UTC，Actions run 48238079725 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **82204ab80834a92fc96934cfaf2a78d6263c9d70**；相对前次已读提交，根 README 与本课题 README diff 均为空。
