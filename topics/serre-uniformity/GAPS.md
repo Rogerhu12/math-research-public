@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-moving_cubic_joint_depth.md](notes/2026-12-08-GAPS-before-moving_cubic_joint_depth.md)；未付量词均保留。
+
+**R2119-the-coefficient-contact-and-all-pole-depths-in-a-moving-two-division-cubic**（已证明）：[完整证明](results/R2119-the-coefficient-contact-and-all-pole-depths-in-a-moving-two-division-cubic.md)。真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$ 中，$p\parallel t$ 的两个显式普通单位 $1\pm\theta$ 在 $p$ 的两级对数独立，实际普通单位映射全深度单射。$t$ 奇且 $9\mid t$ 时，实预解式的显式单位亦有恰一阶 $p$ 对数，免去两域的单位深度前提。对非整原 $J$ 令 $g_p=\lfloor v_pJ/3\rfloor,\ b_p=\min_{q\mid\mathrm{den}J}v_p(-v_qJ)$，证明 $g_p\le v_ph_k$ 或 $b_p\le v_ph_F+v_ph_k$，以及全部实际层乘积整除 $h_Fh_k$；如 $p^2\le t\le p^3$，充分大 $p$ 不容同时 $g_p\ge4,b_p\ge10$。全选定首层乘积在 $g\ge G,b\ge B\ge G$ 时 $\ll t^{1/G+2/B}\log(2t)^{1/G+2/B}$。另对积分 $J,v_2J\ge8$、任 $t\ge4$，自动 own 正非三接触且无条件 $v_pJ\in\{1,2\}$，故所有 $p>37,p\parallel t$ 满像；$t$ 奇或 $3\nmid v_2t>0$ 自动满足二处前提。$J=256t^2$ 的真实同域非平方 $c_4$ 族达到赋值2。任大 $t$、最低分母/接触及二处S-unit余支仍保留。
+
 此前完整页面保存在[2026-12-08-GAPS-before-wild_cyclotomic_free_classes.md](notes/2026-12-08-GAPS-before-wild_cyclotomic_free_classes.md)；未付量词均保留。
 
 **R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift**（已证明）：[完整证明](results/R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift.md)。真全实二分域、own 正非三次接触及原 $\lambda,1-\lambda$ 的全局 $p^s$ 根，给每层 $K_j=k(\zeta_{p^j})$ 的真实普通根理想且范数恰相容。双负 $(c-,\iota-)$ capitulation 为零，有限局部群环 socle 检验使 $\bigoplus_{m\in\mathcal M_p}(\mathbf Z/p^s)[C_{p^{j-1}}]\chi_k\omega^m$ 忠实嵌入普通类群，$|\mathcal M_p|\ge(1/4-O(1/\log p))p$。普通 Stickelberger 整元遂在整个 wild 群环逐系数为零；真实圆分专化与整值 floor 测度给 $s\le v_p h(k)+v_p(\varepsilon_k^{p^2-1}-1)-1$，且 $p\equiv5(12)$ 时同时有 $s\le v_p h(k')+(v_{\mathfrak p}(\varepsilon_{k'}^{p-1}-1)-1)/2$，$k'=\mathbf Q(\sqrt{p\,\mathrm{disc}k})$。$s=1$ 恢复旧首层条件；新增是全 wild 普通子模和整个根深度，不假设移动类数或单位深度有绝对界。旧另一二次域的 $432$ 极点预算不重计。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-two_special_values_power_index.md](notes/2026-12-08-GAPS-before-two_special_values_power_index.md)；未付量词均保留。
 
 **R2119-two-special-values-for-the-full-original-legendre-power-index**（已证明）：[完整证明](results/R2119-two-special-values-for-the-full-original-legendre-power-index.md)。全实真实S₃二分域、own正非三倍接触p^a及ordinary dyadic marks下，设t为同一w的真实global p-root指数。C_a=L(μp^a)/k实二次为abelian CM；完整ordinary Kummer翻译商给a−t≤dA，dA为已刊Brumer–Stark整Θ在有限环角色γ·cyclo modp^a的valuation，无复角色替代高层。已开根端的各χkω^m精确p^t类给t≤dB，dB是明确floor整数和的最小valuation；full cyclotomic norm在minus分量满，即使扩域degree含p也无损。遂a≤dA+dB，一阶两端非零modp就排原p，不需预设h_F或单位injectivity；A少一层又强真root，实际匹配pole质量≤2/3即反排。平滑Euler选χ₃非平凡故为unit，ordinary/ray接口与所有原量词均保；没有假设这些指定特殊值普遍非零。
-
-**R2119-a-gaussian-contact-parity-for-every-original-cartan-field**（已证明）：[完整证明](results/R2119-a-gaussian-contact-parity-for-every-original-cartan-field.md)。任实际K=Q√−D及全部已达层积P_K，Y=(287496−J)/(287496−1728)在每个q|D,q∤42自动平方；Hilbert给强正奇Gaussian接触的精确奇偶，分母号e_K=χ_K(denJ)≡denJ modP_K保留。接触q1(4)有P_K|a_q(A*)/2、q≥P_K²；q3(4)用同一原整层主理想式付α¹²−barα¹²含11。进一步J=287496+Ht²，H任正squarefree、素因皆1mod4且prime42，t在2,3,7 unit且H整，则每个K在奇数个ℓ|H惰，全部实际层总积整除M_H=lcm|aℓ(A*)/2|。H=1或5时所有p>37满射，无1728支持/分母界；每个任大H也可用只涉及M_H因子的普通同余筛给无穷非整全满射族。H5且t≡19 mod169有正奇13接触，明确越过旧−7 norm及R2051族；任一般J仍不声称绝对界。
-
-此前完整页面保存在[2026-12-08-GAPS-before-original_fermat_phase_mass.md](notes/2026-12-08-GAPS-before-original_fermat_phase_mass.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
@@ -44,7 +44,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 
 
-[同一level6点的秩一比较](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)现消费K=M、[J]₃=[s²]的真实rank≤1纤维，给同样¼-height、同一平方迹范数及整数指数≤(1/2+o)p。K=k₂=M、p8(9)、[J]=p/p²时旧Selmer上界与原非挠点自动给rank1，故无MW前件；其每个pole要求Norm重数≥12N/p。更高秩、其他cube类及该支孤立首层仍在。
+[同一level6点的秩一比较](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)现消费K=M、[J]₃=[s²]的真实rank≤1纤维，给同样¼-height、同一平方迹范数及整数指数≤(1/2+o)p。K=k₂=M、p8(9)、[J]=p/p²的特化已在R2054的同一旋转三次域支，非整J全空、整J的p已绝对有界。更高秩及其他cube类仍待消费。
 
 
 
@@ -56,7 +56,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 
 
-[两个三次式的精确分母](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)首次把该p8、K=k₂=M、[J]=p^j支的同rank1群局部像转成独立原首层排除：任primitive二式解p∤z即可；j1的素值型给无穷被排p，并可兼任固定(m,42)=1的reduced同余。剩余p仍可能所有解的z都含p^k，j2无相同无限素值结论；该支整J已由R1837的R=p预先排清，新消费者只计非整分母支；此子族缩小不完成G1。
+[两个三次式的精确分母](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)给所述秩一与原点指标假设下的局部深度等式和独立素值型；R2054已排全部非整输入并给该整支绝对p界，R1837的R=p亦处理整支，故不新增首层覆盖。
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 

@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-coefficient-contact-and-all-pole-depths-in-a-moving-two-division-cubic**（已证明）：[完整证明](results/R2119-the-coefficient-contact-and-all-pole-depths-in-a-moving-two-division-cubic.md)。真实 $F_t=\mathbf Q(\theta),\theta^3+t\theta^2-t=0$ 中，$p\parallel t$ 的两个显式普通单位 $1\pm\theta$ 在 $p$ 的两级对数独立，实际普通单位映射全深度单射。$t$ 奇且 $9\mid t$ 时，实预解式的显式单位亦有恰一阶 $p$ 对数，免去两域的单位深度前提。对非整原 $J$ 令 $g_p=\lfloor v_pJ/3\rfloor,\ b_p=\min_{q\mid\mathrm{den}J}v_p(-v_qJ)$，证明 $g_p\le v_ph_k$ 或 $b_p\le v_ph_F+v_ph_k$，以及全部实际层乘积整除 $h_Fh_k$；如 $p^2\le t\le p^3$，充分大 $p$ 不容同时 $g_p\ge4,b_p\ge10$。全选定首层乘积在 $g\ge G,b\ge B\ge G$ 时 $\ll t^{1/G+2/B}\log(2t)^{1/G+2/B}$。另对积分 $J,v_2J\ge8$、任 $t\ge4$，自动 own 正非三接触且无条件 $v_pJ\in\{1,2\}$，故所有 $p>37,p\parallel t$ 满像；$t$ 奇或 $3\nmid v_2t>0$ 自动满足二处前提。$J=256t^2$ 的真实同域非平方 $c_4$ 族达到赋值2。任大 $t$、最低分母/接触及二处S-unit余支仍保留。
+
 此前完整页面保存在[2026-12-08-open-before-wild_cyclotomic_free_classes.md](notes/2026-12-08-open-before-wild_cyclotomic_free_classes.md)；未付量词均保留。
 
 **R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift**（已证明）：[完整证明](results/R2119-free-wild-group-ring-submodules-in-the-ordinary-class-groups-of-an-original-fermat-lift.md)。真全实二分域、own 正非三次接触及原 $\lambda,1-\lambda$ 的全局 $p^s$ 根，给每层 $K_j=k(\zeta_{p^j})$ 的真实普通根理想且范数恰相容。双负 $(c-,\iota-)$ capitulation 为零，有限局部群环 socle 检验使 $\bigoplus_{m\in\mathcal M_p}(\mathbf Z/p^s)[C_{p^{j-1}}]\chi_k\omega^m$ 忠实嵌入普通类群，$|\mathcal M_p|\ge(1/4-O(1/\log p))p$。普通 Stickelberger 整元遂在整个 wild 群环逐系数为零；真实圆分专化与整值 floor 测度给 $s\le v_p h(k)+v_p(\varepsilon_k^{p^2-1}-1)-1$，且 $p\equiv5(12)$ 时同时有 $s\le v_p h(k')+(v_{\mathfrak p}(\varepsilon_{k'}^{p-1}-1)-1)/2$，$k'=\mathbf Q(\sqrt{p\,\mathrm{disc}k})$。$s=1$ 恢复旧首层条件；新增是全 wild 普通子模和整个根深度，不假设移动类数或单位深度有绝对界。旧另一二次域的 $432$ 极点预算不重计。
@@ -54,7 +56,7 @@
 
 
 
-[秩一比较](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)已处理K=M、[J]=[s²]且同靶rank≤1；p8(9)、k₂=M、[J]=p/p²的rank1由原点与旧Selmer自动给出。新[原不变量点Kummer](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)把两类own接触转成指定普通类群商或全球p除的p²-height成本；¼-height支须有首层完整class商。仍需控制这些真实class分量或处理任大原height，不把必要条件算作消失。
+[秩一比较](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)已处理K=M、[J]=[s²]且同靶rank≤1；p8(9)、k₂=M、[J]=p/p²的特化已由R2054使非整输入全空且整支绝对有界，其rank1与局部深度算术不另计新增覆盖。新[原不变量点Kummer](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)把两类own接触转成指定普通类群商或全球p除的p²-height成本；¼-height支须有首层完整class商。仍需控制这些真实class分量或处理任大原height，不把必要条件算作消失。
 
 4. **首逃和普通行全相容。** [首逃V-unit的完整判据](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)已保真实Tate系数与全部浅pole。对本次九M参考及288a1的实际投影域，offdiag普通类群障碍和歧义已严格消失，原局部映射扩张当且仅当杀ordinary units；这些真实unit行仍可同时为零或相消。其余投影域和ordinary分量仍保留。新offdiag一pole构造只在K=−7，旧ordinary全部K的一pole族是另一独立CRT结论，勿误并或撤回。非二扭好p保其真实局部项。 新增[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)的全挠点域根刚性与实普通类群商已付；若极点域等于真实K_p，浅非幂极点的贡献必须满足同一doubled角色关系，own接触w>2h时不能只有一个非零贡献。继续处理多极点相消和该实类群商的实际存在，未假定其消失。
 
