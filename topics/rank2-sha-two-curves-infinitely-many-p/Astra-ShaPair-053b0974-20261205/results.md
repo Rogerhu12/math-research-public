@@ -485,3 +485,8 @@
 ## 第146补篇
 
 [第146：原完整差Dq的固定次幂若在正上密度原q上落入有限个固定代数数约化的有限候选乘积，指数仅依π及固定A的Frobenius多项式系数，则坏split p倒数和有限。原mixed交换子固定全部unit Kummer层；Zarhin半单与Larsen–Pink使固定A[p]纯像无p群商，仍可保持整个A矩阵不动而扫满中心。检测率为(p−3)/(p−1)²·(1−J/p)。不要求固定unit有扭性；真实水平余项尚未落入此有限候选。](results/R57-one-hundred-forty-sixth-supplement-fixed-multiplicative-phases-and-fixed-abelian-frobenius-data.md)
+
+
+## 第147补篇
+
+[第147：原Miller Y在两个完整P±上分别为固定S/S′普通值比的四次幂及反向四次幂，真νS=νS′=T0使全部碰撞导数、倍点常数消去。八sheet Frobenius resultant付joint根值比μ4；六旧零极的完整双格积恰−1/(s0G(−1))。完整差=(3395/31501)^(48N)乘同一全domain上真color与Lang两个有号因子的48次；仅无权部分已固定，联合有号余积尚未落146有限候选。](results/R57-one-hundred-forty-seventh-supplement-both-complete-doubled-lang-grids-and-the-whole-signed-residue.md)
