@@ -131,3 +131,6 @@
 - [总平均曲率和固定材料Newton张量总变差给同度量误差下界；两个全域积分的正规环境变形](results/R940-total-mean-curvature-bounds-the-common-metric-error-through-the-registered-newton-tensor-and-an-ambient-world-test-corrects-both-global-integrals.md)。时间分片可微时适用，非时间可微族另待证。
 
 - [第五完整g与空间腰](results/R940-the-actual-periodic-elliptic-entrance-improves-with-a-delayed-curvature-return-and-the-spatial-waist-has-an-opposite-angle-slope-test.md)。新参考整闭可达的厚度、真实非圆入端与另一非平曲线的成对斜率各有独立回执。
+
+- [全厚208段原环的任注册模数门](results/R940-every-marking-of-the-continuously-thick-208-piece-torus-has-a-directed-endpoint-energy-obstruction.md)。两端有向能量和全整标识给共同g误差下界1519.276629ppm。
+- [改变末形环面的七层正材料图](results/R940-seven-time-dependent-anchored-material-shears-reduce-the-full-spectral-error-of-the-compact-parallel-torus.md)。全程锁10标，586时3979站的完整普通应变峰从.47715638降至.44852587。
