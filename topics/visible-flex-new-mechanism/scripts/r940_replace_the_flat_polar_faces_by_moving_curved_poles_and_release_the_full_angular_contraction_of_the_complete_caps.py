@@ -101,6 +101,44 @@ class PointCap(Cap):
         return V,T
 
 
+def intrinsic_harmonic(V, T, N, nobs):
+    """Re-triangulate the same PL length space; its new edges are intrinsic lengths."""
+    import igl
+    from matplotlib.tri import Triangulation
+    from scipy.sparse.linalg import splu
+    L, ell, F=igl.intrinsic_delaunay_cotmatrix(V,np.ascontiguousarray(T,dtype=np.int64))
+    L=(-L).tocsc()
+    L.sum_duplicates()
+    ang=2*np.pi*np.arange(N)/N
+    circle=np.column_stack([np.cos(ang),np.sin(ang)])
+    UV=np.vstack([circle,splu(L[N:,N:]).solve(-L[N:,:N]@circle)])
+    tri=UV[F]
+    d1=tri[:,1]-tri[:,0]
+    d2=tri[:,2]-tri[:,0]
+    jac=d1[:,0]*d2[:,1]-d1[:,1]*d2[:,0]
+    diag=dict(flips_or_collapses=int(np.sum(jac<=0)),minimum_chart_jacobian=float(jac.min()),
+              polygon_area_over_pi=float(jac.sum()/(2*np.pi)),
+              changed_face_rows=int(np.sum(np.any(F!=T,axis=1))))
+    if jac.min()<=0:
+        return diag,None,UV,F,ell
+    u=ell[:,2]**2
+    w=ell[:,1]**2
+    v=(u+w-ell[:,0]**2)/2
+    # Inverse of the affine chart and the original intrinsic physical Gram.
+    ix=d2[:,1]/jac; iy=-d2[:,0]/jac
+    jx=-d1[:,1]/jac;jy=d1[:,0]/jac
+    g=np.column_stack([u*ix*ix+2*v*ix*jx+w*jx*jx,
+                       u*ix*iy+v*(ix*jy+iy*jx)+w*jx*jy,
+                       u*iy*iy+2*v*iy*jy+w*jy*jy])
+    finder=Triangulation(UV[:,0],UV[:,1],F).get_trifinder()
+    a=(np.arange(2*nobs)+.5)/nobs-1
+    x,y=np.meshgrid(a,a)
+    m=x*x+y*y<.999**2
+    j=finder(x[m],y[m])
+    if j.min()<0: raise ArithmeticError('canonical observation outside the mapped disk')
+    return diag,g[j],UV,F,ell
+
+
 def relative(G,B):
     a,b,c=G.T
     d,e,f=B.T
@@ -127,6 +165,7 @@ def main():
     out=[]
     idx={}
     for level,(nr,nobs) in enumerate(cfg['refinements']):
+        ref=None
         for i,t in enumerate(cfg['phases']):
             meta=next(x for x in rec if x['N']==cfg['N'] and x['lambda_value']==cfg['strength'] and x['phase']==t)
             cap=PointCap(np.load(args.input/f"state-{cfg['N']}-{cfg['strength']}-{i}.npz"),meta)
@@ -135,14 +174,17 @@ def main():
             for par in pars:
                 try:
                     V,T,geom=cap.physical(par,nr)
-                    chart,G=harmonic(V,T,cap.N,nobs)
+                    print("POINT_POLE_GEOMETRY",i,par,json.dumps(geom),flush=True)
+                    chart,G,UV,Fi,ell=intrinsic_harmonic(V,T,cap.N,nobs)
+                    print("INTRINSIC_HARMONIC",i,par,json.dumps(chart),flush=True)
                     if G is None: raise ValueError('nonpositive canonical chart')
                     if i==0: ref=G
+                    if ref is None: raise ValueError("canonical initial tensor unavailable at this resolution")
                     cost=relative(G,ref)
                     res=dict(level=level,phase=i,parameters=par,price=cost,geometry=geom,chart=chart)
                     if cost['rms_log']<best:
                         best=cost['rms_log'];idx[i]=par
-                        np.savez_compressed(args.out/f'cap-{level}-{i}.npz',V=V,T=T,G=G,parameters=par,
+                        np.savez_compressed(args.out/f'cap-{level}-{i}.npz',V=V,T=T,G=G,intrinsic_F=Fi,intrinsic_edge_lengths=ell,UV=UV,parameters=par,
                                             area_target=geom['goal'],spacer=geom['spacer'])
                 except (ArithmeticError,ValueError,RuntimeError) as exc:
                     res=dict(level=level,phase=i,parameters=par,failed=str(exc))
