@@ -42,6 +42,12 @@ R264数学ac60db1a99bc03d373e42a7130ea21bb63a7630c，push6ee629c48726df479447ba0
 
 R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266原生尝试本地dd4eb7ec于index-pack磁盘满退出，未成功pull/push；23:32后host离线，依根8/17从保全完整稿以小文本API提交，未发布的私有审计不在本批内容或父链。API base b0deef81c01d68fb4e58d4902aebd4ca205fc90f两公开规则同；这不是actual pull回执。
 
+## R267：固定11的全tame除法障碍
+
+[完整证明](results/R57-two-hundred-sixty-seventh-supplement-the-fixed-eleven-tame-obstruction.md)。实际第二槽Gauss对应在m=11的χ₋₁₁分量给两精化local singular独立；四个中心L值由既有一次整数外向区间计算证明正值，完整2084B脚本附入。精确LLZ全tame范数修正不改变该primitive角色。m=1 wedge消失不能成为全m共同因子；p>5的maximal p-primary子系统会杀此角色，因此仍需另研该子系统。计算原stdout/秒时未保全，原稿四区间保留且不重复执行，不虚报run/hash。
+
+R266已API main06a90bcc3af2c68558f601881bb54d2020e2ed63/#85-7569498911。native23:38恢复，旧本地dd4eb7ec保checkpoint后从已含API结果的main另开本会branch；实际pull6671d0a0b386621f69fd8a4cb0536fc9c2d544cc，23:38:59 UTC，两规则同/clean。Source84 run48432196844/job148761482020正在执行，未冒成功。
+
 ## 规则与真实同步
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
