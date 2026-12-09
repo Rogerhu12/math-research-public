@@ -1,5 +1,5 @@
 {
-  "entry": "three_released_return_variables.py",
+  "entry": "joint_world_motion.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -543,7 +543,7 @@
     ],
     "nonlinear_intrinsic.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_same_actual_nonlinear_torus_world_steps_with_a_complete_intrinsically_verified_positive_curvature_budget_and_target_chart.py",
-      "dec0df877fd8167556287a72a46a21fbd17a6352"
+      "fc069f04ac7ccb657c862c481f2b509c96bd6ceb"
     ],
     "nonlinear_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_local_cartesian_torus_motion_against_its_whole_positive_spatial_tensor_and_all_time_harmonic_density.py",
@@ -561,26 +561,6 @@
       "topics/visible-flex-new-mechanism/scripts/r940_bound_the_entire_initial_diameter_and_the_unmarked_image_motion_of_the_corrected_torus_by_directed_forward_splines_and_integer_box_pairs.py",
       "443b5d77c01732f455e0f939c7843042ab5618de"
     ],
-    "missing_held_rows.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_restore_every_held_torus_time_in_the_full_forward_atlas_and_add_the_missing_material_spectrum_rows_to_the_true_world_and_shared_period_equations.py",
-      "75b93bddb2dfd1b8b82ca5b1ef17ae0b4c6b73f1"
-    ],
-    "explicit_forward_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_entire_local_torus_family_from_retained_forward_world_coefficients_and_the_registered_periodic_material_map.py",
-      "0ea525fd7b6f08031d4b03cb1fb788e567d81186"
-    ],
-    "common_invariant_step.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_release_three_common_intrinsic_torus_invariants_and_the_true_initial_diameter_with_separate_local_shape_step_lengths_at_all_actual_times.py",
-      "afadd9bf1946b4f3a4755476969cd5cbe0413a33"
-    ],
-    "positive_wave_first.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pay_the_physical_harmonic_distribution_defect_directly_inside_the_true_two_sided_metric_cones_and_the_open_common_period_window.py",
-      "e6c88e21194b7d33ed64229b982d0b8f5bae2b34"
-    ],
-    "complete_density_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_co_design_the_whole_common_conformal_density_with_true_time_local_world_directions_at_every_recovered_curvature_and_metric_contact.py",
-      "51563a28ed81f2d447ce7ee485601e67c1370ea8"
-    ],
     "nonlinear_density_and_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
       "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
@@ -589,36 +569,32 @@
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
       "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
     ],
-    "selected_target_moments.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_marked_fourier_moments_and_density_jacobian_of_the_same_analytic_comparison_metric_used_in_the_complete_torus_cones.py",
-      "a8d6092d80b23f1abfaaca265984a15181715778"
+    "joint_world_motion.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_registered_motion_and_diameter_of_all_four_joint_density_and_world_steps_and_reprice_the_strongest_retained_torus.py",
+      "73d61da140a9a0269b74315d59e641e30deccbbf"
     ],
-    "joint_curved_target.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
-      "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
+    "original_marked_feet.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_both_signed_physical_material_motions_on_the_endpoint_corrected_torus_with_true_global_inverse_roots_and_a_quaternion_bound.py",
+      "a9d0cd8d747c196c18d248758cefd9f4a7b01f15"
     ],
-    "actual_target_moments.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_marked_fourier_moments_and_density_jacobian_of_the_same_analytic_comparison_metric_used_in_the_complete_torus_cones.py",
-      "a8d6092d80b23f1abfaaca265984a15181715778"
+    "explicit_forward_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_full_explicit_torus_family_from_the_specific_released_physical_control_set_and_its_actual_returned_frames.py",
+      "50d25b026dfd4b4d0eafa5bbd2a312a139f64d7d"
     ],
-    "physical_matched_measure.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_chosen_common_metric_and_its_own_harmonic_measure_on_every_actual_nonlinearly_returned_torus_in_the_joint_physical_direction.py",
-      "e8eccea882b514b2a071d3cf200ea6911606d3b5"
+    "dense_genuine_contacts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_find_actual_focal_and_tangent_ball_contact_witnesses_on_the_complete_explicit_time_interpolated_torus_after_the_intrinsic_target_world_step.py",
+      "de179c9770505f6d7d4bbbcd9f7d85c7b4ba56fc"
     ],
-    "true_shared_affine_torus.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_shared_hodge_and_area_increment_in_each_physical_torus_retraction_and_match_the_same_metrics_area_measure.py",
-      "da4d2f3410737eb367ac052f73de9df0f69e0ec1"
-    ],
-    "three_released_return_variables.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_check_each_independent_released_torus_period_and_area_target_against_true_symmetric_world_two_jet_differences.py",
-      "8d42c55fe2b70ab9d8211c7cca8b2f14c75229e5"
+    "adaptive_actual_accepted_diameter.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_diameter_of_the_selected_density_and_period_released_torus_field_using_its_own_spline_direction.py",
+      "a1848176f5e9e6244ff9d129da3910a60fdd7235"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Check the three independent physical torus Hodge and area return arguments on held world two-jets",
+  "subject": "Enclose the diameters and both actual motions of the torus families with the physical Hodge and area increments applied",
   "additional_previous": [
     [
       16179384245,
@@ -705,32 +681,16 @@
       "cf86e1edc219644ccc9ac46fa4ab28b40ffb111c2abbb270f4a6e866ee217444"
     ],
     [
-      16231707019,
-      "59024ae8b11d17d2a6c931202fd3ba42f2398ff3af06c8174ebb5bd667b994c1"
-    ],
-    [
-      16231717886,
-      "eba41b5e3009956143a59f4ed87eb2f3f345aa9fb0e0a7a726e05d4858afbcfc"
-    ],
-    [
-      16230642246,
-      "0d2e4998a442469e1f65e7daf0cebac689fa803621635753c8f637a12fe5868c"
-    ],
-    [
-      16232066811,
-      "55f1d53fe6d111d317e7711d2b89dd82cc93717731fe7084cc508162f69c70ca"
-    ],
-    [
-      16233540073,
-      "175f4df435b5ea80d96ba9a9ee5db7eb413771803a13d8c7eee14722625f48b6"
-    ],
-    [
-      16233716463,
-      "046b190e17b15a32b046f9e7536edc54814d48f2c036989a8f70e41e8a510ae6"
+      16230663977,
+      "d980f711d258c8a4e06e217dffcc5ca094222915c79cbe0f049b72e651602380"
     ],
     [
       16234877824,
       "41f64cb611ce7caadec4b6a82329211e363a5213be4f9d157e70f8023518a7d4"
+    ],
+    [
+      16237617549,
+      "6a12df9e42da05e5570ced45c2711a93b7169e7e765d989fac7c0cf76b17171f"
     ]
   ],
   "restore_members": [
@@ -819,18 +779,9 @@
     "rigorous-full-rigid-group-marked-amplitude-on-the-actual-corrected-torus-endpoints.json",
     "forward-coordinates-and-all-composed-physical-endpoint-fields-0.npz",
     "forward-coordinates-and-all-composed-physical-endpoint-fields-1.npz",
-    "complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz",
-    "all-nonlinear-local-cartesian-world-steps-with-one-spatial-tensor-and-a-shared-harmonic-measure.json",
-    "actual-complete-local-torus-world-step-0.npz",
-    "actual-complete-local-torus-world-step-1.npz",
-    "actual-complete-local-torus-world-step-2.npz",
-    "actual-complete-local-torus-world-step-3.npz",
-    "actual-complete-local-torus-world-step-4.npz",
-    "extra-real-held-time-and-material-whitened-torus-metric-rows.npz",
-    "uniform-open-three-common-invariant-window-and-free-initial-diameter.json",
-    "new-three-shared-harmonic-period-and-area-responses.npz",
-    "missing-true-held-torus-focal-and-oriented-contact-rows.npz",
     "common-period-and-area-released-time-local-shape-direction.npz",
-    "new-common-density-and-returned-physical-torus-direction.npz"
+    "new-common-density-and-returned-physical-torus-direction.npz",
+    "whole-joint-nonlinear-physical-and-intrinsic-torus-results.json",
+    "complete-physical-forward-parameter-frames-at-all-newly-validated-torus-times.npz"
   ]
 }
