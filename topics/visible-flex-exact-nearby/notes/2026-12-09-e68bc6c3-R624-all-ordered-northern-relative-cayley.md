@@ -282,3 +282,149 @@ Both the indefinite-form Cayley identity and the weighted ordered-product estima
 Before this continuation, root personally read the actual partial-checkout/pull receipt at 2026-12-09 12:00:20.165354 UTC, commit 449fe5a649d9c6eca916e415f8ab2fab73b1252c, run48227060959/job148279229418. The root and topic instruction blobs remained b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12.
 
 The immediate output is the exact, selfadjoint, strictly negative relative Cayley form for the actual whole northern common collar on the same high mask. Applying it to the full physical propagation still has to keep the excluded-order returning histories, both true endpoint maps, and the remaining finite matching matrix. Those operators are not replaced by the sign of this local form.
+
+
+The 19-gate source was subsequently checked at its exact blob in run48299774798/job148288641923; all gates passed, with SHA-256 696aa5eeb4bdc66fb462c3c4e75bc99ae9a1f6e22062b468623d005faeb6ed2f. That runner performed an actual pull at 12:16:06.329225 UTC, HEAD 78d4d5932694f8b70768b26a1953d089bbb8977b, with both instruction blobs unchanged. Before the buffered continuation below, root personally read the later actual pull at 12:22:51.556330 UTC, HEAD fdc8f10bef4bee017a019cac7d7873b826757c60, pure run48227060959/job148292772902. This pull followed the intervening external-main CAS rejection; both instruction blobs again matched.
+
+
+## 7. A larger propagation space: all intermediate orders down to 4096
+
+The observed angular space need not be the space retained between insertions. Let \(P_L\) be any Fourier mask with minimum absolute order \(L\), and let \(\Pi_J\le P_L\) have support in \(|j|\ge J\). Define \(V_{a,L},V_{1,L}\), \(K_L=V_{1,L}^{-1}V_{a,L}\), and \(E_L\) on the entire \(P_L\) space exactly as in (3)–(5). The following inequalities include **every intermediate order of \(P_L\)**, also the orders between \(L\) and \(J\):
+\[
+ \Pi_JE_L\mathfrak C(K_L)E_L\Pi_J
+       \preceq-\widetilde m_{L,J}\Pi_J .
+ \tag{24}
+\]
+
+| Intermediate minimum \(L\) | Observed minimum \(J\) | Whole higher-order and Cayley charge | Retained negative margin |
+|---:|---:|---:|---:|
+| \(2^{12}=4096\) | \(2^{24}\) | .54 | .7146 |
+| \(2^{12}=4096\) | \(2^{26}\) | .54 | 1.1558 |
+| \(2^{14}=16384\) | \(2^{22}\) | .0394 | .0661 |
+| \(2^{14}=16384\) | \(2^{24}\) | .0394 | 1.2152 |
+| \(2^{14}=16384\) | \(2^{26}\) | .0394 | 1.6564 |
+
+Here the Cayley transform is formed before the final compression. A Cayley transform of a compressed propagator would not have this interpretation.
+
+### The whole directed mass on \(P_L\)
+
+For this extension use the universal actual amplitude bound \(|a|<1.24\) from R630, rather than the sharper high-order bound used in (15). Equations (9)–(12) hold at the new intermediate minimum \(L\). Put
+\[
+ {\cal A}=\int_0^{s_0}A(s)\,ds,\qquad
+ {\cal B}=\int_0^{s_0}B(s)\,ds,\qquad
+ M_L={\cal A}+\frac{17}{60L}{\cal B}+{\cal J}_L .
+\]
+The unrounded values are evaluated as exact rational root enclosures; for orientation they are \({\cal A}<2.732437\), \({\cal B}<5422.868\). These are integrals of the whole real multiplier and its absolutely continuous angular majorant; the original seam is the separate \({\cal J}_L\).
+
+Both directed fractional norms and the ordinary norm of the concatenated generator have parent mass bounded by
+\[
+ B_L=2(1+1.24^2)M_L .
+ \tag{25}
+\]
+The factor contains the Jost and plane paths, each with both temporal carriers. The strict directed bounds are
+\[
+ B_{4096}<15.8,\qquad B_{16384}<14.4 .
+ \tag{26}
+\]
+No observed minimum \(J\) is substituted for \(L\) in these mass bounds.
+
+### An absolute first-insertion bound on the whole propagation space
+
+The same finite-beta approximation used in section 3 gives
+\[
+ |a_{n,\rho}(s)-1|
+ \le\min\left(2.24,\frac{\delta}{|n|s}\right),
+ \qquad\delta=.024 .
+ \tag{27}
+\]
+Indeed \(|a|+1<2.24\), while the Bessel difference costs \(5/(216|n|s)\) and the finite-beta difference costs \(.59058/|n|\). Their numerator is at most \(5/216+.59058s_0<.024\). Both signs use this same bound.
+
+For every positive \(s\), including when its maximizing frequency is outside \(P_L\),
+\[
+ \sup_{n\in P_L}|n|^{1/3}|a_{n,\rho}(s)-1|
+ \le A_*s^{-1/3},\qquad
+ A_*=(2.24^2\delta)^{1/3}.
+ \tag{28}
+\]
+Using a supremum over all positive real frequencies only enlarges the right side. The full four-block difference is therefore bounded by \(4.48A_*s^{-1/3}\) times its directed scalar multiplier bound. This follows by splitting each product into its two amplitude differences; the two-by-two row factor is \(2(1+1.24)=4.48\).
+
+The root-frozen part still uses its exact Mellin kernel, including all unequal angular orders. Its absolute norm on \(P_L\) is bounded by
+\[
+ \begin{split}
+ N_{\rm root}(L)={}&
+ \frac{2.126275(57.232)}{3^{1/3}}+\frac{1.68(669100)}L
+ +\frac{5C_H(L)}{36(Ls_0)^{2/3}}\\
+ &+6s_0^{1/3}(.59058)L^{-2/3}
+                (2+.59058/L)C_H(L),\\
+ &C_H(L)=57.232+2364/L .
+ \end{split}
+ \tag{29}
+\]
+Thus the potentially nonintegrable absolute root estimate near \(s=0\) is never used.
+
+For the complete physical differences \(F\), the actual incident foot, and the label/sine terms, multiply their respective real and directed derivative bounds in (9)–(11) by (28). All resulting integrals are finite. The needed moments, with \(L_0(s)=\log(s_0/s)\), are
+\[
+ \begin{aligned}
+ I_0&=\int_0^{s_0}A_*s^{-1/3}ds
+                  =\tfrac32A_*s_0^{2/3},&
+ I_1&=\int_0^{s_0}A_*s^{-2/3}ds
+                  =3A_*s_0^{1/3},\\
+ I_{0,\log}&=\tfrac94 A_*s_0^{2/3},&
+ I_{1,\log}&=9A_*s_0^{1/3},&
+ I_{\rm foot}&=A_*s_0 .
+ \end{aligned}
+ \tag{30}
+\]
+For example the full label/sine charge is at most
+\(4.48[6540.1+17(1008000000)/(60L)]I_0\); its large angular derivative has not been omitted.
+
+The original northern seam has the uniform positive lower clock
+\[
+ s_k\ge s_{k,-}
+   =\tfrac23(1.43455)(.00015109)^{3/2}.
+\]
+Its entire additional first-insertion charge is at most
+\[
+ 4.48A_*s_{k,-}^{-1/3}{\cal J}_L .
+ \tag{31}
+\]
+This uses the same full coarea charge as (12), then takes an upper bound of the temporal amplitude weight on the seam. It does not assign the seam the high observed frequency \(J\).
+
+Adding (29), all three continuous physical-difference charges from (30), and (31) gives
+\[
+ \|\mathcal D_L^{1/6}\mathcal R_{{\rm phys},L}
+                       \mathcal D_L^{1/6}\|<N_L,\qquad
+ N_{4096}=600,\quad N_{16384}=250 .
+ \tag{32}
+\]
+These are bounds on the **whole** \(P_L\) operator, including its cross terms to the observed high orders.
+
+### Ordered propagation followed by observation
+
+Apply (19)–(23) to the whole \(P_L\) space, using \(B_L,N_L,L\):
+\[
+ \eta_L=\frac{B_L^2}{12L^{2/3}}e^{B_L/(6L)},\qquad
+ \epsilon_L=\eta_L+
+       \frac{(N_L+\eta_L)^2}{12L^{4/3}-(N_L+\eta_L)} .
+ \tag{33}
+\]
+The ordinary and weighted Cayley denominators are positive. The exact bounds are
+\[
+ \epsilon_{4096}<.54,\qquad
+ \epsilon_{16384}<.0394 .
+ \tag{34}
+\]
+At this point all intermediate insertions, including every crossing between the observed high subspace and its complement inside \(P_L\), have been summed.
+
+Only now compress with \(\Pi_J\). The first insertion has no intermediate angular projection, and all exterior weights are diagonal. Hence its high compression is exactly the previously proved first insertion at \(J\):
+\[
+ \Pi_J\mathcal D_L^{1/6}\mathcal R_{{\rm phys},L}
+                         \mathcal D_L^{1/6}\Pi_J
+       \preceq-m_J\Pi_J .
+ \tag{35}
+\]
+Compression cannot enlarge the error norm \(\epsilon_L\). Subtract (34) from the original \(m_J\) to obtain every row of (24).
+
+The [buffered standalone rational verifier](2026-12-09-e68bc6c3-R624-buffered-northern-relative-cayley.mjs) checks 23 strict gates, including the two full parent masses, the two whole first-insertion norms, both types of Cayley denominator, and all five observed margins. Its exact-source commit is 6b1a0df0bf4d68064ca57603110d39ac63a235bf. The expanded propagation-space argument and its constants were independently reviewed before this continuation was submitted.
+
+This extends the actual local propagation to a much larger intermediate angular space. It still excludes orders below \(L\), and it still concerns the common optical collar. In particular the full-band material-slice propagator of R630 is not identified with this fixed-optical-time Galerkin operator. Using its returning-history estimate here requires the actual intervening leaf maps or a separate estimate for the omitted orders. The original two-boundary matching retains those terms.
