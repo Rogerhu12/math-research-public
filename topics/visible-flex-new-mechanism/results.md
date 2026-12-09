@@ -118,7 +118,7 @@
 
 - [真62物/95层：全部旧足下完成独立焦修复](notes/2026-12-09-the-actual-sixty-second-world-repairs-independent-focal-excess-with-all-failure-feet-retained.md)。
 
-- [208段真远足与高精度初径、改变末端的有向宏幅及紧支物理修复](results/R940-the-complete-two-foot-tree-and-covariant-focal-tree-on-the-208-positive-rational-torus-pieces-have-small-explicit-remainders.md)；483时焦/球通过，整域管与固定共同g待证。
+- [208段真远足与高精度初径、改变末端的有向宏幅及紧支物理修复](results/R940-the-complete-two-foot-tree-and-covariant-focal-tree-on-the-208-positive-rational-torus-pieces-have-small-explicit-remainders.md)；原208段全时reach≥.263241983已证，改变末形的另一物仅483时焦/球通过。固定共同g仍欠。
 
 - [完整厚回转参考仍被实际弱腰的局部角弧通量排除](results/R940-the-new-thick-round-reference-is-incompatible-with-the-actual-weak-waist-by-a-local-angular-flux.md)：新256胞，不从圆参考代替非圆实现。
 
