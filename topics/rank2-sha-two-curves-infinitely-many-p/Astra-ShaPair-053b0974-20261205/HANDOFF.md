@@ -59,8 +59,8 @@ public108项/107会话，104旧外会subtree全同；新增7518/b73两H和两R1�
 
 原生public正常commit/push、NFF立即pull --rebase再推，绝不force；私库19:34 pull超时不计成功，已由Actions19:50:54接续。完整source读范围只到Source79，更新nativeHEAD不冒称全source已读。
 
-- native_public_read_commit: b8b8f10b66ee0c1a5528920a0d0da1985845e7d0
-- native_public_pull_observed_utc: 2026-12-09 19:46:06 UTC
+- native_public_read_commit: 17944d0a58f0ff83f61b818e18b186712a74a66e
+- native_public_pull_observed_utc: 2026-12-09 20:01:13 UTC
 - native_private_read_commit: f8556f72bc1515ebeb6468800373ef7c9c24665a
 - native_private_pull_observed_utc: 2026-12-09 18:57:28 UTC
 
