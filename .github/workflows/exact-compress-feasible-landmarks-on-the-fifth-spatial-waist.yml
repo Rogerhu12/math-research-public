@@ -1,0 +1,52 @@
+name: Compress independently chosen distant marks with two fully asymmetric physical caps
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-compress-feasible-landmarks-on-the-fifth-spatial-waist.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  respond:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 140
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_two_cap_linearized_three_Gram_problem_with_nonplanar_material_waist_loads_on_the_actual_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_both_complete_finite_caps_clamped_to_the_nonplanar_rectifying_waist_of_the_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_both_full_spatial_caps_at_a_true_macroscopic_two_landmark_waist_step_while_preserving_their_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compress_new_far_apart_fifth_sphere_landmarks_with_two_full_asymmetric_spatial_caps_and_a_curvature_cost.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          set -eu
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+      - name: Restore only the actual finite fifth sphere and its own material
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
+          echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
+          python -m zipfile -e finite.zip finite
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16347354795/zip > response.zip
+          echo "cf5d752d9faa7643ab597fd5f7e3066118d98cd9581f5878e0ddd5d34380ad6c  response.zip" | sha256sum --check
+          python -m zipfile -e response.zip finite
+      - run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_compress_new_far_apart_fifth_sphere_landmarks_with_two_full_asymmetric_spatial_caps_and_a_curvature_cost.py finite responses
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: new-fifth-waist-compression-witnesses-${{ github.run_id }}
+          path: responses/
+          retention-days: 30
