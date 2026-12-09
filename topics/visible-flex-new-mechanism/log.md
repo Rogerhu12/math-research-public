@@ -281,3 +281,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 - 2026-12-09 03:54 UTC D：48223005888五个新物理步；48224057701/J148031215012定向证双签 $.30326416925/.46651097063D_0$、绝对去标 $.06749997$ 与指定注册下完整共同谱误差 $>.39930704789365$。独立焦/球过有限网，连续全管仍待付。[记录](results/R940-five-nonuniform-world-steps-on-both-endpoints-preserve-an-initial-diameter-bound-and-reduce-the-full-registered-torus-metric-error.md)
 
 - 2026-12-09 03:57 UTC B。[整球四阶非刚变形](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：同一真实旋转闭球D₀<6.090376、管≥.62；有向29盒封同一径规上一/三次共振同零，独立302盒封p₈>4.74768e−5，合成真C²物路Gram=O(t⁵)。新五段真物计算的m₂/t⁵仍同正号；宽1.60、a=.53的τ=.05有限焦比.99829、末m峰.00019859。欠同一冻结g全阶与大幅。
+
+## 2026-12-09：复用已证数据的共同变量Taylor核
+
+由真实缓存aa709942恢复已证至7阶的Fourier中心导数及全频余项，位置3e8d96dc不改；新总6阶双变量Taylor模型把角/深依赖贯穿真Codazzi及稳定几何。乘积尾按齐次绝对和，倒数及sqrt用实际多项式残差/严格全胞分母，原Γ按阶真实余项不作形式微分。唯一末环4×16384完整矩形、256角批、4000s入口预算；保存未证掩码。只为收紧已失败的GC包络，不重PDE、有限点表、点证和DFT，不先报完成。
