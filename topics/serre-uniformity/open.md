@@ -44,6 +44,8 @@
 
 ## 正在处理的原余支
 
+**2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm**（已证明）：[完整证明](notes/2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm.md)。已证路线反例，未缩小原p覆盖：三次cuspidal character由w³−3(det g)^(1/3)w=tr g的Fp根数精确表示。p53,D2的实迹范数为3²⁶·53⁹·14627²，额外素14627≡−1(53)在允许pole剩余类，故小有限型模型提示的纯3p范数公式为假。短mod107证书12≠±23独立否证；同q上gcd(Φ53,T)=X²+6602X+1，而det二号另一C线gcd为1。后者仅该例，不升为两线普遍互补。
+
 1. **全部K和同一CM的原同时比较。** 非同CM全部深度现已有效 $\ll(6DU)^C$；K≠k本已由R2094付清，新补的是同一CM在2和原p^h的实际同时比较。剩余精确为M的原E[2]指定两个立方类，或d=11,19,43,67,163的U=1、R=d、固定CM二挠，原极点皆偶。一次共同二扭后参考数绝对有界，仍须排同一原E与同一CM在任大p的比较；M的U与一般原曲线的D/U仍可增长。Gaussian空U和九域直接排除均已正式，不再重做。 对有理立方J，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)另给全P的D₂多项式界，唯一额外固定D₂余支为四CM d=19,43,67,163、同一E[6p]与x⁴−12x²+48=3dy²；六层同模各自已有无限有理j，尚须排变化p。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
 
 2. **原half与全部真实大支撑。** [同一原半点的混合已达层与严格平方自由界](results/R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half.md)已将不同Cartan域的实际层合成m，并给sf(a)≥C m^(8+c)、sf(X),sf(Y)≥C m^(4+c)、sf(ab)≫m^(16+c′)。原单p且3|N还得sf(b)≫p^(16+c1)、max(a,b)≫p^(72+c1)；a=1、a平方和shared-unit退化已排。仍须控制任大N和三个同时增长的sf支撑、3∤N及未被迫有half的原输入。真实短理想和、mod4标架、768全谱和混合层坏素删除均已付；这些必要增长条件不等于原曲线不存在。

@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148115975417 actual git pull --rebase：公2026-12-09T07:08:42Z已读591cb9b904e5c5164cab2abc72f85fb10471ac52，私2026-12-09T07:15:13Z已读a6621ff3359d00d7179407229a0fcaed586ee720；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：cubic_norm_obstruction
+
+**2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm**（已证明）：[完整证明](notes/2026-12-09-an-extra-prime-in-a-cubic-cuspidal-torus-norm.md)。已证路线反例，未缩小原p覆盖：三次cuspidal character由w³−3(det g)^(1/3)w=tr g的Fp根数精确表示。p53,D2的实迹范数为3²⁶·53⁹·14627²，额外素14627≡−1(53)在允许pole剩余类，故小有限型模型提示的纯3p范数公式为假。短mod107证书12≠±23独立否证；同q上gcd(Φ53,T)=X²+6602X+1，而det二号另一C线gcd为1。后者仅该例，不升为两线普遍互补。
+
+根执行独立整数根计数、mod107乘积、Fp14627 Euclid，并以实圆分degree26乘法矩阵Bareiss重现完整整数范数；正文给标准库小程序及完整算法。只检固定有限表示的拟议恒等式，不扩原E/p扫描。结果保存在notes，results索引不新增原曲线消费者。07:25 GitHub core403退避至07:32恢复；07:30原生环境重试仍不可用，继续小文本提交与证明。；上次更新main被并发拒绝，已按run48167530304/job148128921043实际pull --rebase后重建；本次3份README不变，私QUEUE已核。
+
+本次实际同步：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
