@@ -368,3 +368,5 @@
 - [R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)：48368603408真实两模数值根，独验<4.23e−13；实际cut/帽幅约1/.784，未获内局域化或有限族。
 
 - [真实八层cut线与独立第九层复用接口](results/R940-the-first-eight-physical-layers-determine-the-two-true-cut-impedances-to-twenty-five-decimal-places.md)及[512物整圈切弦幅门](results/R940-the-actual-512-layer-collar-forces-a-sub-two-thousandth-cut-displacement-and-a-large-interior-amplification.md)；原有盘的线性场缺足够内部放大，仍须真非线性物。
+
+- [Rim-normal Jacobi density and its physical variation from two spatial jets](results/R940-the-jacobi-density-of-the-real-rim-normal-geodesics-has-a-covariant-physical-shape-response-using-only-two-spatial-jets.md)
