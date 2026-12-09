@@ -1,0 +1,50 @@
+name: rank2 original fixed-prime Euler budgets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-original-fixed-prime-euler-budgets.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_original_fixed_prime_euler_budgets.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-smith:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/rank2-sha-infinitely-many-p/README.md
+            /topics/rank2-sha-infinitely-many-p/scripts/check_original_fixed_prime_euler_budgets.py
+      - name: Pull main and check the two rule texts
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          rule_head=$(git rev-parse HEAD)
+          printf 'ACTUAL_PULL %s %s\n' "$(date -u '+%Y-%m-%d %H:%M:%S UTC')" "$rule_head"
+          root_blob=$(git rev-parse HEAD:README.md)
+          topic_blob=$(git rev-parse HEAD:topics/rank2-sha-infinitely-many-p/README.md)
+          if test "$root_blob" != b9484a599d60e395cafa7258690df32bca330fc2; then
+            git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md
+            exit 1
+          fi
+          if test "$topic_blob" != b886e004cde6a04de19351954aca986d939db3bb; then
+            git diff b886e004cde6a04de19351954aca986d939db3bb HEAD:topics/rank2-sha-infinitely-many-p/README.md
+            exit 1
+          fi
+          printf 'RULE_BLOBS %s %s\n' "$root_blob" "$topic_blob"
+      - name: Calculate exact finite Smith exponents of the original kernels
+        run: python3 -u topics/rank2-sha-infinitely-many-p/scripts/check_original_fixed_prime_euler_budgets.py --max-size 48 --precision 160 --output euler-fixed-prime-smith.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-euler-fixed-prime-smith
+          path: euler-fixed-prime-smith.json
+          if-no-files-found: error
+          retention-days: 30
