@@ -33,3 +33,9 @@
 证明 T-1 在 μ_{p+1} 不变整 formal line 上为到 sB 的同构，无条件得到唯一整 F_*；非零 torsion 轨均值由真实 primitive 稳定子相位自动消失，只有 B=O 项留下。于是 J_p^in=F_*(0)=-2N_p(0)/b 精确等于原 signed 期间，并有每层 min(2m,content H_m)=min(2m,m+v_p J_p^in)。N_p(0)非零与整个 usual p主群有限双向等价，跨素数无限性尚待证明。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
 
 实际同步：2026-12-09 16:30:41 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9e43b2255db3bdd9f0a8406ea5ea9945f1e8b6b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1547：原 Fourier 边界值与同一 CM 谱分布
+
+原始未平均系数等于特定五个 Hecke 因子的精确 w=0 边界值；完整共尾理想层的 unit 概率和给出真正 conductor-dependent congruence。宽度 1/log N 的谱平均在每个固定频率准确等于非零有限因子和，并以统一频率多项式界收敛到同一原 χ 的 CM 分布。明确区分此平均与原 w=0 点值，且排除不适用的反分圆正性槽。[完整证明](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
+
+实际同步：2026-12-09 16:30:44 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dafe38cfbec19b78214a5080f8eb4d22e7aaff67**；相对前次已读提交，根 README 与本课题 README diff 均为空。

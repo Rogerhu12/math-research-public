@@ -115,3 +115,7 @@
 2026-12-09 16:30:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1545补证：惰性原判据的整差分方程。从原各层有限平坦 graph 系数和完整 norm-one theta 乘子推出唯一候选 (T-1)F=λU_μ；同时保留所有 ξ≠1 的真实修正。在通常主群无限时证明 N_p(X)∈pX O〈X〉，故 N_p(0)=0，并给出第二位真实系数同余。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:30:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1545补证：单个惰性 unary 期间与每层原 Hamilton 壳的完整 content。证明 T-1 在 μ_{p+1} 不变整 formal line 上为到 sB 的同构，无条件得到唯一整 F_*；非零 torsion 轨均值由真实 primitive 稳定子相位自动消失，只有 B=O 项留下。于是 J_p^in=F_*(0)=-2N_p(0)/b 精确等于原 signed 期间，并有每层 min(2m,content H_m)=min(2m,m+v_p J_p^in)。N_p(0)非零与整个 usual p主群有限双向等价，跨素数无限性尚待证明。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:30:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1547。原始未平均系数等于特定五个 Hecke 因子的精确 w=0 边界值；完整共尾理想层的 unit 概率和给出真正 conductor-dependent congruence。宽度 1/log N 的谱平均在每个固定频率准确等于非零有限因子和，并以统一频率多项式界收敛到同一原 χ 的 CM 分布。明确区分此平均与原 w=0 点值，且排除不适用的反分圆正性槽。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 16:30:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
