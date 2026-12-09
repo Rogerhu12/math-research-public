@@ -1,24 +1,31 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ecb878c7dbe2f7a834c62e3b043345f9fa714638",
+  "reviewed_commit": "b10d446cdfdc946368a9c79bc637491392f6f79c",
   "supplements": [
     {
       "number": 1540,
-      "source": "notes/2026-12-09-a-finite-sigma-expansion-for-the-etale-kernel-polynomial-and-the-two-complete-ordinary-angular-coefficients.md",
-      "source_blob": "f5e3e4885f4ef6c5df16225a6733fb45e43a2510",
+      "source": "notes/2026-12-09-an-elliptic-residue-identity-for-all-powers-of-the-ordinary-etale-division-logarithm.md",
+      "source_blob": "8e1fdffc07ea7c2b5eb079999d87061e6beb9605",
       "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
-      "title": "有限 sigma 截断给出的原两系数完整式",
-      "summary": "用同一固定模型的超几何积分 $V$、zeta 系数 $U$ 与 $B=\\sigma(z(u))/u$，严格恒等式 $t^bD_b(t^{-1})=gB(\\beta^6tg^6)B(t)^{-p}$ 计算秩 $b=(p-1)/6$ 的真实 étale 除子多项式。全部两位只需固定级数前 $b$ 项及 $\\beta\\bmod p^3$，唯一潜在 $p$ 分母由 $(1-\\beta^{p-1})/p$ 支付。非零核上 $H=-pZ=D^2\\psi_\\beta/(2D\\psi_\\beta)=X^2Y(3D_b''/D_b'+(7S+4c)/(2S(S+c)))$；原两迹遂仅含 $D_b$、其两导数及四个固定旧 $R_s$。除以 $p$ 之前按两位多项式取余，保留全部 carry。还没有证明该完整系数跨研究素数非零。"
-    }
-  ],
-  "entries": [
+      "title": "全部原幂迹的固定极点留数与精度窗",
+      "summary": "用在 $w$ 上真正 elliptic 的 sigma 生成核，一次性把全部 $N_{s,k}=\\sum F_s(y)(-pZ(y))^k$ 化为原固定旧点及原点的精确留数。原点在目标窗有至少 $6-s$ 位，全部 higher-old 项经完整二项式合并和 $D^p\\equiv aD$ 的真差分消失。剩余项准确为同一原普通矩的 divided Cartier 算子，没有新设另一个无穷素数门；新增的是全权恒等式、原点精度及全部补偿项的实际支付。"
+    },
+    {
+      "number": 1540,
+      "source": "notes/2026-12-09-two-fixed-multivariate-diagonals-in-residue-characteristic-for-the-original-ordinary-angular-test.md",
+      "source_blob": "2fbe439e98842e08eac1f49a1d1e326eed4a3f6c",
+      "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
+      "title": "两个固定多变量对角准确读取原普通门",
+      "summary": "完整旧 Weil Fourier 再转一次消掉随 p 变化的旧函数，固定 $f=G^\\circ\\circ[90]^{-1}$。Lagrange 公式把 $(D^p-aD)/p$ 写成一个固定 Abel 因子的系数算子加共同 $D$ 项；删去真 addition germ 的整个线性行后，其目标系数整，分部积分消掉 log，只剩 $d/V$。原低两矩零支付共同标量位移，故 $C_p\\in(p,X^4)$ 恰等价两个固定三、四变量 germ 在 $(p-1-j,p,\\ldots,p)$ 的对角系数同时模 p 零。未将 reciprocal Abel integral 冒称有理或 D-finite，也未将两个原点值当完整 p-curvature。"
+    },
     {
       "number": 1542,
-      "source": "notes/2026-12-09-a-single-cyclotomic-fourier-coefficient-detecting-the-fourth-order-ordinary-condition-on-the-curve-with-coefficient-225.md",
-      "source_blob": "edd56cae87ebdddde46fb247ea22641d91269c20",
+      "source": "notes/2026-12-09-the-denominator-at-the-opposite-ordinary-place-and-the-archimedean-size-of-the-native-fivefold-fourier-coefficient.md",
+      "source_blob": "d547c1295512d98369c019ed9c34e133a48f0618",
       "result": "results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md",
-      "title": "一条全局代数系数读取原普通四阶门",
-      "summary": "对原 $DG,J,J,J,J$ 在真实 connected $p^m$ 核做有限 Fourier 后取完整乘法卷积，得到反侧射线域中的代数数组 $R_m$。$h_p\\ge4$ 时全部 raw residue 均在 connected 位整；在原 tame 权的单个固定剩余类 $r_m(0)$，若 $h_p<4$，则 $p^{m-1}r_m(0)\\to A\\ne0$ 且最终赋值恰 $1-m+v_p(A)$。非零来自真实本地 Frobenius 的非扭平移，它排除了二阶极在此单类读数中的偶然抵消。五个因子、四次平滑逆、全部 tame 和非unit residue 都保留；对侧位另有分母，复高度上界及乘积公式本身尚不能证明无穷研究素数非整。"
+      "title": "同一原系数的反侧准确分母与全复大小",
+      "summary": "旧交替 Fourier 的精确相位在 $\\mu_6$，转置保留 completed zeta 项；原五乘积在反侧为两个整 Igusa germ 的完整五变量 Kloosterman 和。支付所有非unit 频率和原 tame 权后，同一个 $r_m(0)$ 在反侧的最终赋值为 $-3m+\\mu_p+\\ell_p/\\varphi(p^m)$，适用于每个大 split p。真正原 $J$ 的 Hecke 中央值四阶平均及 $DG$ 极点界给每个 raw 复共轭 $O_\\varepsilon(N^{1/2+\\varepsilon})$。其他素数仍可供应分子；反侧负赋值给正的非arch高度，不能由此制造乘积公式矛盾。"
     }
-  ]
+  ],
+  "entries": []
 }
