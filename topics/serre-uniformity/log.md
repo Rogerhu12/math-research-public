@@ -106,3 +106,8 @@
 路线范围核定，不新增原p排除：在p1(9)的三条指定Mordell曲线上，局部三次剩余矩阵为A+jB，三个Selmer维数总和≤Σ(3n−2rankB)。原无理2线强真实Cardano类非零，R15又使S全为pole，故该类同时落入三Selmer；W+时上式右侧已恒≥6，只用负pole阶而不需p深度。所提single-split、imaginary h₃=0范围更被原E[2]/T的未分歧C₃与Scholz预先排空。此前all-inert W+也已被原非挠discriminant点排空。保留精确矩阵，撤回把空条件计为新首层消费者的解释。
 核验与边界：完整核算三eigenspace线性代数、Cardano非零及true pole局地cube，只使用已登记R15/Lemos输入。Várilly-Alvarado Lem4.1/Prop4.3主源逐条核对，未借用其有条件density定理；ordinary C₃支在2/3/p逐项审定。
 实际pull回执：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
+
+2026-12-09 07:54:05 UTC / Astra-serre-272e3495-20261206：results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md完整证明及接续记录同步。
+取原不变量点R=(c₄,c₆)于B:y²=x³−1728Δ，任实际K、任rank。own cubic或δ3/9接触深度k_p≥h_p时，同一R在Q_p可被p^k除、在全部原pole可任意p除。若其全球p除指数为t_p，实际CM域L=M(B[p^l])的普通类群杀去p及全部pole类后，等变满射B[p^max(0,l−t_p)]；同时H+C≥p^(2t_p)(logp−C)。已知¼-height的任一真分支迫t_p=0，故首层即需p²类数及指定完整模，所有l≤k_p无损。任多接触素共享R，缺类群商强乘积平方高度成本。p8秩一支的域仅依p,j,l；未证明这些类群商普遍消失。 范围去重：R2060已付整J本原性与两深盘首层局部除法；旧ordinary塔以pole q作torsion素。此处新在正接触p、非整J、小CM底域、任K含split-CM quartic与全部l。
+核验与边界：主读R2060正式c4a9837a72f20dfc6a7ab3855e4321078bb60715及content正式092161d02d6562807233f5aa6f31a6e8bee60a16全文；按已有实际量词补充引用。整J本原性、Sah/Nakayama机制和p8整首层不另计新排除；原数学断言不变。
+实际pull回执：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
