@@ -1,4 +1,4 @@
-name: Larger 6b811939 captured weighted static feasible designs
+name: Larger 6b811939 captured Cartesian static feasible designs
 on:
   workflow_dispatch:
   push:
@@ -16,13 +16,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Restore complete pure source and run both original weighted physical designs
+      - name: Restore complete pure source and run both original Cartesian physical designs
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          oid="c56cbf6ce9690b6100d1e9767c394e0feb60cc40"
+          oid="36755d215c9c7c178a2ec0047466c02bebcb4354"
           raw=base64.b64decode(subprocess.check_output(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,"--jq",".content"]))
           assert len(raw)<100000
           assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
@@ -47,7 +47,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-captured-weighted-static-original-budgets
+          name: actual-captured-cartesian-static-original-budgets
           path: |
             ${{ runner.temp }}/larger-short-static-feasible/complete.log
             ${{ runner.temp }}/larger-short-static-feasible/circle_front/feasible-runtime-*.json
