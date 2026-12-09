@@ -1,0 +1,19 @@
+{
+  "bits": 256,
+  "panels": 256,
+  "order": 18,
+  "ninth": {
+    "2": [
+      "-2.938336171810089e-10",
+      "-2.933450393054158e-10"
+    ],
+    "3": [
+      "-2.7827640080909626e-10",
+      "-2.778528694522635e-10"
+    ]
+  },
+  "true_run": 48377610098,
+  "artifact": 16323431453,
+  "source": "bf73783a07011805e8fc8848817b4b66035e3cd8",
+  "scope": "New interior physical-circle prices only. Reuse the already certified right line of this changed nine-layer entrance; the deep transfer is not repeated."
+}

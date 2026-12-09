@@ -388,3 +388,5 @@
 - [Directed decrease of the same marked physical period across the two world updates](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#directed-decrease-of-the-obstructing-physical-period)
 
 - [Twelve actual corrected cap steps and the independent whole disk](./results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)
+
+- [True lines, complete physical two-jets and cut displacement on the longer cap collar](results/R940-the-genuinely-longer-cap-has-certified-lines-and-complete-two-jets-through-its-reciprocal-impedance-layers.md).

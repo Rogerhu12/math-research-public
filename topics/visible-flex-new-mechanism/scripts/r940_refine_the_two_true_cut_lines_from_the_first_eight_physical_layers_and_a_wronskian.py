@@ -118,9 +118,13 @@ def constant_matrix(r0,l,w,j,Q):
     m=j*j
     return (1-m*l/(r0+l),-l*Q/w,m*(m-1)*l*w/(Q*r0*(r0+l)),1+m*l/r0)
 
-def one_leg(leg,j,Q,knots,flat,N):
+def one_leg(leg,j,Q,knots,flat,N,sections=None):
     r0,length,wL,wR,kind=leg
     if kind=='constant':
+        if sections is not None:
+            for k in range(8):
+                start=A(Fraction(k,8))
+                sections[k]=constant_matrix(r0+length*start,length*(1-start),wL,j,Q)
         return constant_matrix(r0,length,wL,j,Q)
     M=ident()
     m=j*j
@@ -167,6 +171,8 @@ def one_leg(leg,j,Q,knots,flat,N):
             err=product(product(bound,(ZERO,U*A("2e-50"),V*A("2e-50"),ZERO)),bound)
             Mloc=tuple(v+symmetric(e) for v,e in zip(Mloc,err))
         M=product(Mloc,M)
+        if sections is not None and (8*a).denominator==1:
+            sections[int(8*a)]=M
     return M
 
 def interval_str(x):
