@@ -1,0 +1,18 @@
+{
+  "run": 48180737026,
+  "job": 147882680499,
+  "head": "5cd258db0c93fe0dee07f71eb7da834c5cc8b0d7",
+  "reported_conclusion": "cancelled",
+  "run_started_at": "2026-12-08T22:51:07Z",
+  "original_science_started_at": "2026-12-08T22:51:55.3953942Z",
+  "cancelled_line_at": "2026-12-09T02:41:23.1942060Z",
+  "run_updated_at": "2026-12-09T02:41:27Z",
+  "artifacts": [],
+  "third_run": 48177594168,
+  "third_artifact": 16223994871,
+  "third_sha256": "35ec89e9a625d901a0f328414be865eac3fa5f5fe520bcfa3763045d04e5e91e",
+  "independent_49_phase_reference": 48179323042,
+  "registration": "six-centered-signed-distance-H=1/512",
+  "selection_implementation": "77dd8e17cbf660a9f3b3f8b88167c27fe2746c1a",
+  "retained_unchanged_fourth_coefficients": false
+}
