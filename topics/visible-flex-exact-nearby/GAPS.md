@@ -1,6 +1,6 @@
 # 同一可见精确闭等距族的剩余缺口
 
-**截至 2026-12-09 13:25:54 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
+**截至 2026-12-09 14:22 UTC，原题尚未完成。** R607 是原 Gauss 余源小于 $1.220\,10^{-15}$ 的两帽显式锁点。R632 在 R628 的真实修正度量上同时保有两真帽完整 Cauchy 拼接、两原规范、规定旋数、闭面 Gauss 面积均值零及四项可见几何输入。尚需在可见几何管内解其余 Gauss 方程并在同一闭零上植入两个真开握。原题允许选择最终的闭面和度量，随后整条弯曲族必须共用该度量。[原题](README.md) · [07:03 全本及历史入口](https://github.com/Rogerhu12/math-research-public/blob/9c5faedb07c1f547635aa0c28d88b1dde566b394/topics/visible-flex-exact-nearby/GAPS.md) · [前版原始索引](https://github.com/Rogerhu12/math-research-public/blob/930dc0cbdebb0a64810f5fd3e2648a9ff4f17345/topics/visible-flex-exact-nearby/GAPS.md)
 
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
@@ -83,3 +83,12 @@ R621 允许释放两数值规范并在南极及北根附近选择真正径向度
 [cb4d7d75全非零北增量](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md)已保每个1≤|j|<J返回；J2^28/30/32的压后原增量逆<2.195/.930/.650。低返缺口现在只对该固定s局部算子的零模及真实物理端口留置；同一原全边值仍须包括材料叶换叶、其它光程和完整有限矩阵。Global接真正双foot第一插入的Poisson/beta-CDF界；现有94546筛用的已是1.079e13 exp(−.00042J+.00084k)，不得重做旧5.13e20门。
 
 R632一阶连续场列在4-port高Schur精确消，完整phase剩b=−aℓ_A(1)，详[21df1fb5](notes/2026-12-09-e68bc6c3-R632-radial-column-elimination-and-the-original-phase.md)。纯载充分|a|<2.0837e−10，真实选择器和相关phase作用仍要实核。完整强Gauss球、非mean原零、aux消除、同g双真开握及全部可见几何均未结束；继续原有输入或有效替代直到验收。
+
+
+## 2026-12-09 14:22 UTC 的完整有限问题
+
+同一 R607 锁点的两端真极帽方程现在可以先在全空间消元。保留南端慢迹，把真南快迹发入负带，再由真北极帽读北端的斜导跳量。两正翼内部、负带传播及两图的中间频率全部保留。三个可选算术掩码分别留 91313、92007、96855 个实慢迹，含常数模；加上 (16δη,δκ,δξ) 后，最小真实有限系统为 **91316 维**，对应的无限外部块逆范数小于 **39.321250**。两原规范与相位是有限系统的末三行。三组下标从 0 起、严格递增，同到 281081592480598；七源实际核对 run 48321813157、job 148366073070、art 16292799209 已存完整下标。下一项是给这个有限 Schur 算子一个可认证的逆，或用同域内的真实边界度直接证明存在。即使完整锁点线性逆得到，仍须核非线性管、真正非均值 Gauss 零与同一零上的双开握。[两完整极帽、有限方程与回代](notes/2026-12-09-e68bc6c3-R617-whole-physical-cap-graphs-in-the-finite-matrix.md) · [分带、常数模与两向物理极帽](notes/2026-12-09-e68bc6c3-R617-separated-physical-cap-bands.md)
+
+R624 的北核相对增量已经保留正、负及零的**所有中间角模**，包括真实两时间支。其三个高观察块仍有上述逆界。R633 的两真实物理高波则已接完整经线、相位、两帽与弱源；其同反应全 (H^1) 控制见 e3f616e5。R628 对原允许源集已得含 held 的 (H^1<2.538909\,10^{-9})、(|δξ|<1.503783\,10^{-9})（48315401036/art16290828631）。该两波逆以及单北核的压缩逆各有自己的输入和输出，完整有限问题仍含其余真实迹。[含零模的北端增量，§6](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md) · [R633 两波的完整有限消元](results/R633-the-two-physical-waves-after-the-full-meridian-and-phase-elimination.md)
+
+相关课题 R940 的厚双频环现已有固定度量的光滑、周期、非全等闭嵌入族。足够小的弯曲参数上，整族 reach 大于初始直径的十分之一，且保留下方同一开片。已证终面位移严格为正；本题所需的 (0.05D) 以及相应的握持条件还要在同一有量参数上验证。[R940 真周期族及厚度](../visible-flex-new-mechanism/results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)
