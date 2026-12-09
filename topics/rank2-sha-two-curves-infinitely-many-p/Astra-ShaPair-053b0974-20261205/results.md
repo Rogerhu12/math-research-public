@@ -652,3 +652,8 @@
 ## R57.176 — 两条原Hamilton行的同一整数分母
 
 [完整证明](results/R57-one-hundred-seventy-sixth-supplement-two-hamilton-rows-and-one-integral-common-numerator.md)。分别构造E137、E219的原toric二阶矩，保持真实旧向量及通常Kummer条件；非零即可分别读各原完整主部。共同depleted Petersson norm和真实old标签恒等式后，在PEL Hodge frame上逐项比较CM periods，用有限实际对角jet校准，得到固定数域中Y_t≠0与整数X=Y_tZ，高度≤2t logt+O(t)。双行子式Δ的全部全局成本≤4t logt+O(t)，双usual无限迫vΔ≥2vY+3(1+v_p t)，无条件为2vY+2(1+v_p t)。尚未证明Δ非零或净跨素数预算。root全文复核，并亲读Eischen §§3.1–3.3及Fonseca §5的适用范围。
+
+
+## R57.178 — 两个原正交residue的固定Hermitian theta展开
+
+[完整证明](results/R57-one-hundred-seventy-eighth-supplement-the-two-original-residues-as-fixed-hermitian-theta-series.md)。实际disc3六维格点、两个ball、全含量finite Mellin section均显式；positive Siegel参数sY=s−1/2且仅χ−4 sector留residue。KRW rational orbit直接证明；Yamana matching前件保留；Li已刊ICM的完整实际theta multiplicity给同一向量的有限theta span。真old支持将正Hermitian line类限于1、3。有限Weil投影、Kiefer全部非恒Fourier公式与固定非零minor给whole tube residue/(-12πi/N)的固定数域系数及固定分母，保留κ1额外常数。root全文独审并亲读原文相应定理。尚未确定各系数或证明原Taylor子式非零。
