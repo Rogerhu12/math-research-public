@@ -1,0 +1,16 @@
+{
+  "actual_parent": 48334128394,
+  "artifact": 16299368369,
+  "zip_sha256": "b694fd90567db453130d69844cfbe04e2f44659be89581cf7ed6b3306516a0d9",
+  "source_commit": "fc4391b412ff4c7ff10bffb2d2b7621dc1217fa2",
+  "radius": "101/100",
+  "chart_determinant_minimum": "1/20",
+  "target_curvature_limit": "(98/100)*(100/101)^2",
+  "genuine_local_world_responses_per_foot": 4,
+  "genuine_local_material_responses_per_foot": 3,
+  "geometry_exchange": "actual six-jet focal maximizers and both kinds of directed ball tests",
+  "independent_spatial": [
+    119,
+    204
+  ]
+}
