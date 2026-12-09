@@ -21,6 +21,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_directional_torus_support_widths_joint_with_both_registered_control_hulls_under_every_actual_affine_update.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_joined_torus_world_again_in_its_true_inverse_shear_chart_under_all_registered_normals_and_the_cross_time_metric_load.py
             /topics/visible-flex-new-mechanism/scripts/r940_compose_the_actual_two_anchor_material_shears_with_the_returned_recentered_worlds_and_measure_the_complete_pairwise_metric_floor.py
             /topics/visible-flex-new-mechanism/scripts/r940_tighten_the_unresolved_affine_torus_chords_with_the_normal_of_the_true_parallel_level_and_the_small_registered_material_correction.py

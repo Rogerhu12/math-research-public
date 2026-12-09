@@ -7,6 +7,7 @@ import numpy as np
 from flint import arb,ctx
 import r940_release_the_joined_torus_world_again_in_its_true_inverse_shear_chart_under_all_registered_normals_and_the_cross_time_metric_load as pre
 import r940_rebuild_every_intervening_time_and_an_independent_spatial_grid_on_the_true_inverse_shear_torus_world as fine
+import r940_keep_directional_torus_support_widths_joint_with_both_registered_control_hulls_under_every_actual_affine_update as directional
 import r940_integrate_the_true_signed_distance_hessian_and_ambient_second_derivative_on_short_chords_of_the_joined_world as direct
 
 old=pre.old;parent=pre.parent;one=pre.one;sharp=pre.sharp;previous=pre.previous_solver;join=pre.join;raw=join.raw
@@ -55,7 +56,10 @@ class LayeredBudget(pre.TwoChartsBudget):
             dv=parent.row_vector(u,products[0])
             radial=max(radial,(h*(parent.magnitude([p+q for p,q in zip(u,dv)])+eta*norm[0])).upper())
         osc=[pre.exact.control_diameter(controls[i])+pre.exact.control_diameter(new[i]) for i in (0,1)]
-        diameter=parent.upper(radial+(1+norm[0])*B.margin+old.A(osc[0]))
+        record=directional.price(B,products[0],controls[0],new[0],osc[0],norm[0],core,parent,old)
+        diameter=record["upper"]
+        former=parent.upper(radial+(1+norm[0])*B.margin+old.A(osc[0]))
+        if abs(record["separate"]-former)>Q(1,10**9):raise ArithmeticError("directional source differs from the parent proof")
         lengths=[]
         for j in (0,1):
             v=B.chords[j];aff=parent.row_vector(v,products[j]);aa,bb=pre.exact.value(controls[j],B.labels,15,9)
@@ -66,6 +70,7 @@ class LayeredBudget(pre.TwoChartsBudget):
         positive=all(max(sum(x*x for x in layer[k,NREG:].flat) for k in range(len(layer)))<1 for layer in recent)
         return dict(global_D0_upper=str(diameter),global_material_motion_lower=str(motion),global_image_motion_lower=str(image),
            certified=bool(positive and diameter<=Q(191,20) and motion>=3*diameter/10 and image>0),
+           separate_D0_upper=str(former),priced_directions=record["refined"],total_directions=record["directions"],
            affine_time_positive=positive,old_argument_and_new_argument_control_hulls_merged_only_within_each_chart=True)
 
 class MarkedForces:
@@ -155,7 +160,7 @@ def run():
     zero=np.zeros((13,pre.SLOTS,3))
     endpoint=budget.price(zero)
     parent_out=json.loads(one(pre.OUT+".json").read_text())
-    if endpoint["global_D0_upper"]!=parent_out["best"]["directed_endpoints"]["global_D0_upper"]:
+    if endpoint["separate_D0_upper"]!=parent_out["best"]["directed_endpoints"]["global_D0_upper"]:
         raise ArithmeticError("the consecutive affine products or material arguments differ")
     ref=pre.AffineJet(w,h[:,0],z,t);pairs=pre.PairLoads(w,ref);harm=MarkedForces(w,z,t,ref)
     initial_contacts=contacts.price(zero);print("SHARP NEW MIDDLE CONTACTS",json.dumps(initial_contacts),flush=True)
