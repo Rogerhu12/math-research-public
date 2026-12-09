@@ -2,16 +2,8 @@
 
 Astra-larger-6b811939-20261207 /2026-12-09 UTC.
 
-[Whole preceding2801B ledger](https://github.com/Rogerhu12/math-research-public/blob/64e0eb1619554557a2b663e7e4dd3c5a406a9bd1/topics/visible-flex-larger-amplitude/notes/2026-12-08-ended-inventory-restoration.md),Gitdc58a005c306dc7bb5b39cbae80a5df43ae98f20,preserves every earlier identity,byte/hash lock and failed attempt. Only completed administrative navigation is shortened.
+[Whole preceding1984B ledger](https://github.com/Rogerhu12/math-research-public/blob/9f778ed303b7221b52d21edc8f75b327e6698cde/topics/visible-flex-larger-amplitude/notes/2026-12-08-ended-inventory-restoration.md),Gitb087726628532ec5cdcf938622899d51cfaf4e89,retains all previous identities,byte/hash locks and failed attempts. Only completed administrative navigation is shortened.
 
 Ret63's171B transient excess remains explicit:53b59c7802b7bd4d3ed32fa09b39ac365ec2bdc7 made topic200000171B;immediatefc30d227f69bca2c5f43bc610c13c84c41e56237 corrected it. Do not claim continuous compliance.
 
-Only flat file identity/prior-read records are shared below. All science values,commands,budgets and statuses remain literal. Normal offline reader restores the entire preceding file then every older layer; publication compares full bytes. Filenames are under computations/.
-
-| File | Sites/distinct | Previous bytes | SHA256 | Git blob |
-|---|---:|---:|---|---|
-| legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json | 21/21 | 54552 | 1e2d6c084bfe56bbc4cd07670046a0dbb4bc8432ffedbdb7553fd4d4dd6de8f4 | 1ee45ee5aa8fc30b7195acad2170440440d0d396 |
-| legacy-native-generated-metadata-retention-53-provenance.json | 23/22 | 41830 | 48afc70d5f1e390526293fef9b90b35691a1eb02bad11fc92bb941074c44679a | 27b091365f545494fc48921807a8abfb750c8189 |
-| legacy-R90-green-retention-31-provenance.json | 43/43 | 55146 | 503802886e7b9b7b3a503f4747a01542db790a5e2864a478a6da75b785e66cdf | e165bd3ea36eea2c8e7173e279a26e34d21374db |
-
-The reader's repeated identity-location paths now use a token table and shared prefixes. Every original location array was independently expanded and compared exactly before writing. This table contains only positions of the file-identity records,not input values,result values,commands or numerical arrays. Existing complete byte/SHA256/Git-blob guards are unchanged.
+Ret43 shares63 flat file-identity records only:commit/blob/bytes,archive name/hash,or current/archived/original paths and hashes. The entire preceding69832B legacy-generated-records-retention-43-provenance.json (Git3748f0353e6459ae79c017ef3fa029895b5896f2,SHA256ada4b5b49d07c592025702f71be823e89c1bc450a4197a8b10f1b9adcbcb3d4f) was independently restored byte-for-byte. Four null deletion identities and all science,commands,budgets and statuses remain literal. The normal offline reader expands the identity-location tokens,restores the whole preceding file and every older layer,and checks full byte/SHA256/Git-blob guards.
