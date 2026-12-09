@@ -1,8 +1,8 @@
-name: Install a physical positive ridge before the unchanged ninth tail section
+name: Certify the new broad reciprocal slope shoulder and the unchanged complete suffix
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-change-the-long-cap-to-a-physical-early-high-positive-ridge-before-layer-nine-registered-host.json
+      - topics/visible-flex-new-mechanism/computations/20261209-physical-reciprocal-early-shoulder-and-unchanged-ninth-layer.json
 permissions:
   contents: read
   actions: read
@@ -14,32 +14,22 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_reciprocal_slope_shoulder_with_bounded_normalized_meridian_acceleration.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_wide_physical_early_ridge_before_the_unchanged_ninth_morse_filter_section.py
-            /topics/visible-flex-new-mechanism/computations/20261209-change-the-long-cap-to-a-physical-early-high-positive-ridge-before-layer-nine-registered-host.json
+            /topics/visible-flex-new-mechanism/computations/20261209-physical-reciprocal-early-shoulder-and-unchanged-ninth-layer.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48382407509
+          name: real-intermediate-cap-circle-prices
+          path: saved-weighted
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check original trigger for an existing scientific run
-        id: original
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python - <<'PY'
-          import json,os,urllib.request
-          url = 'https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs?head_sha=97286f2711f59d9ed559ed304996c47ee9538075&event=push&per_page=100'
-          req = urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
-          with urllib.request.urlopen(req) as resp:
-              rows = json.load(resp)['workflow_runs']
-          found = any(x['path']=='.github/workflows/whole-new-positive-ridge-before-ninth-actual-physical-section.yml' and x['conclusion'] not in ('failure','cancelled','skipped') for x in rows)
-          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('exists='+str(found).lower(),file=f)
-          print('Original scientific workflow exists:',found)
-          PY
-      - if: steps.original.outputs.exists == 'false'
-        run: |
+      - run: |
           python -m pip install --only-binary=:all: python-flint==0.8.0
-          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_wide_physical_early_ridge_before_the_unchanged_ninth_morse_filter_section.py topics/visible-flex-new-mechanism/computations/20261209-change-the-long-cap-to-a-physical-early-high-positive-ridge-before-layer-nine-registered-host.json report
-      - if: steps.original.outputs.exists == 'false'
-        uses: actions/upload-artifact@v4
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_reciprocal_slope_shoulder_with_bounded_normalized_meridian_acceleration.py topics/visible-flex-new-mechanism/computations/20261209-physical-reciprocal-early-shoulder-and-unchanged-ninth-layer.json report
+      - uses: actions/upload-artifact@v4
         with:
-          name: changed-early-positive-ridge
+          name: broad-reciprocal-shoulder-and-retained-suffix
           path: report/
