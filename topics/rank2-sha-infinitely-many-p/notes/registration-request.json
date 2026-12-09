@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "a5f21d537f8cc75ca591499a9ee7f44d5bed1a2e",
+  "reviewed_commit": "7003bfbec7389bc496d5c55b0d218e0359d68c17",
   "entries": [
     {
-      "number": 1483,
-      "source": "notes/2026-12-09-the-ordinary-logarithm-from-the-original-scalar-hamilton-product-at-every-good-split-prime.md",
-      "source_blob": "3984f9d1b179a7f17f324cb631a1515d36b003b1",
-      "result": "results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md",
-      "title": "每个良好分裂素数上原Hamilton标量对普通对数的真实检测",
-      "summary": "失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。"
+      "number": 1484,
+      "source": "notes/2026-12-09-the-mixed-height-of-two-rational-points-and-the-ordinary-hamilton-derivative-of-the-coefficient-225-curve.md",
+      "source_blob": "0f6ad384b34c90006592cf9e48c55a7fd5a84bd0",
+      "result": "results/R1484-the-nonzero-mixed-height-and-the-exact-ordinary-finiteness-criterion-for-e225.md",
+      "title": "两有理点的混合高度非零与原225普通有限性的精确判据",
+      "summary": "明确CM普通高度的理想项与theta局部项；在E²上用非退化交叉极化和刚性化cube构造真代数半阿贝尔扩张。若b_p(δP,Q)=0则theta值代数，σ倍点和ω对称给扩张平方中两代数点；p-adic解析子群定理及非扭扩张类矛盾，故每个良好split p>5该混合高度非零，原反循环MW高度非退化。补齐两one-sided Leopoldt与Perrin-Riou阶数公式，得原J_w非零当且仅当整个通常Sha(E225/Q)[p∞]有限。尚未证明无穷研究素上的J_w非零。"
     }
   ]
 }
