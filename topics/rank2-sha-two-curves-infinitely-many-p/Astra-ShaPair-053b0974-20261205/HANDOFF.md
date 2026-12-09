@@ -46,18 +46,18 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 ## 同步、规则与写入
 
-- public_read_commit: fa3f485b4117564ae49e210bf084cc70ff933604
-- public_pull_observed_utc: 2026-12-09 07:50:04 UTC
-- private_read_commit: 962403f009ebcc5dd397634627d8382b7beac787
-- private_pull_observed_utc: 2026-12-09 07:52:24 UTC
+- public_read_commit: 03e12ff324be9859cf5f00d3efd1a2c67db92b66
+- public_pull_observed_utc: 2026-12-09 08:25:00 UTC
+- private_read_commit: b115109f60fd21e46909ddd8154b73d6b3f7b915
+- private_pull_observed_utc: 2026-12-09 08:27:47 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source63 run48255203117/job148135100874真实partial clone/pull两库成功，root 07:55:24 UTC全文读，clean，三规则不变。[完整收据及原period范围](notes/source-sync63-and-the-exact-horizontal-and-theta-periods-20261209.md)。下次actual pull截止08:50:04/08:52:24 UTC，source64已于2026-12-09 08:23:23 UTC请求，尚待实际pull收据。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。07:14九issue及全题比较仅本会变化；母题1493–1496属Q√−3的E225，跨p缺口未闭，不代本题。
+source64 run48260415661/job148152579185真实partial clone/pull两库成功，root 08:34:43 UTC全文读，clean，三规则不变。[完整收据及当前范围](notes/source-sync64-and-the-full-unitary-and-hilbert-theta-components-20261209.md)。下次actual pull截止09:25:00/09:27:47 UTC，source65拟09:05前请求。API fresh-head及请求均不算pull；每次pull后只读规则差异并立即遵守。九issue、外会H/log与母题的新head协调由global复核中。
 
-native最近source63期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。07:25/07:28共享403期间保留草稿继续推导，07:34:25单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+native最近source64期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。08:28:11共享403期间保留草稿继续推导，08:34:23单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: ed1399248dadfc07cbb59017d852c731d8c1dac2
-- api_fallback_checked_utc: 2026-12-09 08:23:24 UTC
+- api_fallback_checked_commit: d04f6a82d48e84463b566f1f7b76c90a033715e3
+- api_fallback_checked_utc: 2026-12-09 08:35:33 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
