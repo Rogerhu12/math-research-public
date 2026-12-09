@@ -9,7 +9,7 @@ permissions:
   actions: read
 env:
   S: ${{ github.workspace }}/frozen/topics/visible-flex-held-10pct/scripts/resume_980f70e5
-  THREE_MOMENT_SOURCE: db47701b5535e31120865e80c755690b40ae3fe8
+  THREE_MOMENT_SOURCE: c408ab9c2d1cd53db1f8dc06b6c1223de2939a91
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 jobs:
@@ -113,6 +113,13 @@ jobs:
         run-id: '47052295677'
         artifact-ids: '15693806453'
         path: ${{ runner.temp }}/three-moment/rhs
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '48280980832'
+        artifact-ids: '16272321802'
+        path: ${{ runner.temp }}/three-moment/reuse
         merge-multiple: true
     - name: Original fresh three-moment bordered solve
       run: python -u "$S/three_moment_bf5e.py" tangent "$S" "$RUNNER_TEMP/three-moment"
