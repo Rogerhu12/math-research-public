@@ -21,3 +21,9 @@
 固定 $R=(-6,3)$，在每个充分大 inert $p$ 的 $Y_{p,n}=K(p^{-n}R)$ 上，把原严格类经紧支撑扩张提升后投到 $\alpha^2$。投影的核恰为 $M_n\cap S_n[r_R]$，并含局部可消而 $r_R$ 本身不严格的情形。由固定点有限的局部 Kummer 深度 $e_p(R)$，所得像的长度至少 $b_pn-\min(n,e_p(R))$，故第一层至少 $b_p-1$，渐近斜率至少 $b_p$。这把横向问题置于同一固定 1-motive 的除点塔；尚须对这一指定像给无穷 study primes 的独立上界。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 15:02:23 UTC，Actions run 48331194270 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4ad52fa4f120a45db71c7ab6f1a03529a455bc02**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1544：原曲线解析秩二及原 Fourier 核的二阶径向周期
+
+用原导子 24300、系数支持与 Hasse 界给纯手证 $\Lambda_E''(1)>0$；原曲线的符号和已知非挠点另给前两零，故解析秩准确为二。唯一一次已完成的整数区间 Actions 另给 $352385849/10^6\le\Lambda_E''(1)\le353008874/10^6$。原相反普通位 Fourier 核的完整残数 Mellin 和恰为固定非零倍的 $L(E,s)$；其二阶径向周期在每个 primitive CM 除点层的真实迹非零。该复径向二导尚须与原代数系数的绝对高度或原非整性相接；未当作通常 Sha 的无穷结论。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
+
+实际同步：2026-12-09 15:02:26 UTC，Actions run 48331194270 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f8b08754c9138878e9101643c883ab2b408bb4de**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1544（原曲线解析秩二及原 Fourier 核的二阶径向周期）**。用原导子 24300、系数支持与 Hasse 界给纯手证 $\Lambda_E''(1)>0$；原曲线的符号和已知非挠点另给前两零，故解析秩准确为二。唯一一次已完成的整数区间 Actions 另给 $352385849/10^6\le\Lambda_E''(1)\le353008874/10^6$。原相反普通位 Fourier 核的完整残数 Mellin 和恰为固定非零倍的 $L(E,s)$；其二阶径向周期在每个 primitive CM 除点层的真实迹非零。该复径向二导尚须与原代数系数的绝对高度或原非整性相接；未当作通常 Sha 的无穷结论。[完整证明](results/R1544-analytic-rank-two-and-the-second-radial-period-of-the-original-fourier-kernel.md)。
+
 - **R1543（固定有理点单个除点域上的原严格伴随类）**。固定 $R=(-6,3)$，在每个充分大 inert $p$ 的 $Y_{p,n}=K(p^{-n}R)$ 上，把原严格类经紧支撑扩张提升后投到 $\alpha^2$。投影的核恰为 $M_n\cap S_n[r_R]$，并含局部可消而 $r_R$ 本身不严格的情形。由固定点有限的局部 Kummer 深度 $e_p(R)$，所得像的长度至少 $b_pn-\min(n,e_p(R))$，故第一层至少 $b_p-1$，渐近斜率至少 $b_p$。这把横向问题置于同一固定 1-motive 的除点塔；尚须对这一指定像给无穷 study primes 的独立上界。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 - **R1542（一条全局代数系数读取原普通四阶门）**。对原 $DG,J,J,J,J$ 在真实 connected $p^m$ 核做有限 Fourier 后取完整乘法卷积，得到反侧射线域中的代数数组 $R_m$。$h_p\ge4$ 时全部 raw residue 均在 connected 位整；在原 tame 权的单个固定剩余类 $r_m(0)$，若 $h_p<4$，则 $p^{m-1}r_m(0)\to A\ne0$ 且最终赋值恰 $1-m+v_p(A)$。非零来自真实本地 Frobenius 的非扭平移，它排除了二阶极在此单类读数中的偶然抵消。五个因子、四次平滑逆、全部 tame 和非unit residue 都保留；对侧位另有分母，复高度上界及乘积公式本身尚不能证明无穷研究素数非整。[完整证明](results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md)。
