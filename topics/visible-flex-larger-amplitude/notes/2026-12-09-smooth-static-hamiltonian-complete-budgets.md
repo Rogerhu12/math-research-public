@@ -87,4 +87,15 @@ $$
 $$
 This preserves signed cancellation between same-frequency columns instead of imposing the old absolute-column sum. The new numerical lower gate is.20;CD9.94,D1.635 and support.1005D remain. Binary64 evaluation of this analytic inequality is not a directed certificate. An independent2048-angle check lies inside the bounds;the lower-bound coefficient derivative check is3.185e-10. A two-column same-mode cancellation has old sum.8 but exact combined lower=upper=1.
 
-Native48272307718/job148193001322 declares L21/40 and L29/48 ORIGINAL attempts,with198+78 and360+136 actual-position/potential controls and all98980-point audits. It verifies the complete preceding artifact ZIP and the8312B member hash,then requires identical cold body,waist and potential before accepting that warm start. These new originals are running. They change the physical design and are not same-input precision refinement.
+Native48272307718/job148193001322 declares L21/40 and L29/48 ORIGINAL attempts,with198+78 and360+136 actual-position/potential controls and all98980-point audits. It verifies the complete preceding artifact ZIP and the8312B member hash,then requires identical cold body,waist and potential before accepting that warm start. These originals completed naturally. They change the physical design and are not same-input precision refinement.
+
+## Mode-combined40/48 complete return
+
+All40/48 original attempts returned,with27/31 acceptances and every98980-point feedback/final audit. Native48272307718/job148193001322 succeeded;complete scalar receipt d5eb8d49e22cadcd8bb565ad8a7d1ff27e9a120e retains each phase-I contraction and terminal input identity.
+
+| Degree | Dense Lie | Dense C | Dense2R | Dense C*2R | waist lower/upper |
+|---|---:|---:|---:|---:|---:|
+|21|1.17887454066711|6.157983716278773|1.6141594371156964|9.939967529236169|1/1.354596958006967|
+|29|1.0754374975394905|6.143227074306942|1.6180406851924685|9.939991344604529|1/1.3641864444246208|
+
+Both fail the Lie/metric task. Sampled support.279777904721733 and minimum relative area.7479221125985089/.7484140355806658. The curvature-diameter gate is now active. These samples do not establish a continuous geometric or metric certificate. Runtime words8603B/SHA256c0850530a05d5c711b8b006b9adbb48e0e6427c6993edf5f047d1c5c50bdfde9 and13740B/SHA25619547f7a14b80d377e0d74fae6212f7921c16739c15412e5a38577d9be1a44f5 are in artifact16270360804,25440B/SHA256d4ff50b90b4848d4c908a0836dba359c724338270114de6563fb9097f488c93c. They are not deposited as coefficient arrays in Git.
