@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-exact_split_index-a308aae6bf28.md](notes/2026-12-08-GAPS-before-exact_split_index-a308aae6bf28.md)；未付量词均保留。
+
+**R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-the-exact-pole-multiplicity-and-an-independent-split-index-on-the-two-rational-cm-marks.md)。两原有理 CM 标记的新分裂极点在实际好约化处有 w_LN|d_q，故原 p^t 除法的高度首常数由 1/2 提升为 Mordell 3、Gaussian 2。进一步任 m、任充分大分裂 r|m，找到同一 G 约化精确阶 r 的真极点 q_r，精确 d_q/w_L=u+v_q(m)、(N−⟨v_q(m)⟩_N)log q_r≤2r ĥ(G)+C；不同 r 给不同 q_r，含 q=r 时 étale 腿证明。Gaussian 最大分裂 r 强 q_r>r 且 q_r∤m，故任惯性素因子、任指数都满足 N log max(r,Q_N)≤2r ĥ(G)+C。直接排除 h(J₀)<(w_L/2−η)log p 的真实 Lattès_m(J₀) 的 split p（p|m，P⁺m<2p−1 或 m 平方自由），无 missing-character/秩前提；并给任 N 次幂×squarefree 指数及高余数补偿消费者。一般大源高度与无合适分裂指数仍未排。
+
 此前完整页面保存在[2026-12-08-GAPS-before-two_rational_cm_marks-793198fb3052.md](notes/2026-12-08-GAPS-before-two_rational_cm_marks-793198fb3052.md)；未付量词均保留。
 
 **R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks.md)。同一任J的两个真Q-CM标：B_M:y²=x³−1728Δ与B_I:y²=x³−(1728Δ/c4)x，皆R=(c4,c6)，分支指数(3,2,6)/(4,2,4)。若R_B=p^tG，任一endpoint中e不整除深度、B坏位或p惰且q≠χ_CM(q)modp的全接触质量≤H/p^{2t}+C。一个保留真pole给H≥p^{2t}(Nlog(2p^a−1)−C)；有missing-orbit小高度时，奇pole使两标都p-primitive，K=M且2/3 bits不等已自动给此pole。p1(4)另无预定pole地证H≥½p^{2t}log(2p−1)−Cp^{2t−1}，精确½p²log2排包括K=M,p5(12)缺半轨在内的所有missing CM orbit，故Gaussian标本原；p1(12)两标同时本原。两标本原后同一F_b=Q(ζ12)(B_M[p^b],B_I[p^b])上联合translation(Z/p^b)^4、全部true poles分裂；满足v_p(J−1728)>2b或v_pJ>4b时真ordinary class quotient并p全split。own units不偷加局地p除；一般primitive和moving class商仍非矛盾。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-split_p_global_division-eaaf7cfcaa3a.md](notes/2026-12-08-GAPS-before-split_p_global_division-eaaf7cfcaa3a.md)；未付量词均保留。
 
 **R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles**（已证明）：[完整证明](results/R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles.md)。任原曲线/任K/任平方与立方类，实际p≡1(mod3)、原R=[p^t]G时有绝对有效阈值：每0≤j<i≤t各有不同真pole q_ij split M=Q(ζ3)，原G好约化的CM annihilator恰(π^iπ̄^j)；j>0还q≡1(mod p^a)、split真K。半place全深给12ĥG≥(N/p)log max(2p^a−1,√(N+1))−O(1/p)，故H及log denJ均≥(1/2−o(1))p^{2t}logp，完全不要求own p接触，包含p∤J(J−1728)。与3∤p+1时缺任何旋转角色的旧1/4上界冲突，故任缺角色/适用quarter分支原R必p-primitive；若R可p除则两个CM型全非平凡旋转角色皆出现。未迫一般R可除，不把full Kummer或普通p类商当矛盾。
-
-此前完整页面保存在[2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md](notes/2026-12-08-GAPS-before-split_prime_mordell_index-d417ae890d60.md)；未付量词均保留。
-
-**R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
 
 ## 2. 仍须证明的原命题
 
