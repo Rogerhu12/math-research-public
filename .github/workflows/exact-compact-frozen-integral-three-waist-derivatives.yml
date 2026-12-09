@@ -1,0 +1,64 @@
+name: Solve the frozen compact cap with three exact native waist derivatives
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-compact-frozen-integral-three-waist-derivatives.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover_and_refine:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 210
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Verify source and restore the exact frozen member
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py)" = e2ab8cfc8aea039175fd10612238a08c474413df
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py)" = 1bdf5c06339d2cd7f0ab1c32f9aafcda11b9cbb0
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16338970057/zip > parent.zip
+          echo "552f71f9ea26afe40225b5ed8ce5a83ad0b7d73b4ad6965f0d2bf3bf1db93943  parent.zip" | sha256sum --check
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('parent.zip') as z:
+              member,=[n for n in z.namelist() if Path(n).name=='frozen-material-K-20-N-288.npz']
+              Path('parent.npz').write_bytes(z.read(member))
+          PY
+      - name: Refine the same frozen waist in its integrated radial basis and audit the resulting whole position
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py parent.npz developed-frozen
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: frozen-integrated-three-waist-jets-real-spatial-return-${{ github.run_id }}
+          path: developed-frozen/
+          retention-days: 30
