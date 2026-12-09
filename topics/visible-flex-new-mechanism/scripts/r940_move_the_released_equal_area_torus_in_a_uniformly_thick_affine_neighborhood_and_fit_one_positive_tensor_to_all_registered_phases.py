@@ -56,7 +56,7 @@ class Mesh:
         b=(self.T[0]@self.T[0].transpose(0,2,1))
         self.area=np.sqrt(np.linalg.det(b)).mean()
         last=self.T[-1]@self.T[-1].transpose(0,2,1)
-        last*=self.area/np.sqrt(np.linalg.det(last)).mean()
+        last*=1.017**2  # a single defining scalar of the comparison tensor on every mesh
         reference=(b+last)/2
         self.Q=np.linalg.inv(np.linalg.cholesky(reference));self.basis=Tensor(self.q)
         self.ref=None
