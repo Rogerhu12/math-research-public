@@ -136,3 +136,5 @@
 - [改变末形环面的七层正材料图](results/R940-seven-time-dependent-anchored-material-shears-reduce-the-full-spectral-error-of-the-compact-parallel-torus.md)。全程锁10标，586时3979站的完整普通应变峰从.47715638降至.44852587。
 
 - [新经长与整帽高度](results/R940-the-entire-height-of-a-longer-rotating-reference-can-be-bounded-during-the-nonround-entrance-fit-and-its-two-arclength-ends-can-be-aligned.md)给L=5.79714的回转参照，整域D<8.892963、reach≥.95、流支持>2.4959；同g非圆512角的真实位置自由深.711处Gram4.675e−7、焦1.025074。真非圆整帽未闭。
+
+- [真十五层环面与保持标记的平行族](results/R940-smooth-transverse-flow-registers-the-exact-parallel-images-of-a-C2-family-at-finitely-many-prescribed-normal-trajectories.md)。303时完整非零世界向量步使谱峰降至.14409341，并给严格两种宏观幅度。仅C²母面的精确平行像有保标的C²材注册。

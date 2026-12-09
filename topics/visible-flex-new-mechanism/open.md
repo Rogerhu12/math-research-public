@@ -19,7 +19,7 @@
 
 ## C exact jet extension
 
-[真实14层环面与两个全域积分](results/R940-total-mean-curvature-bounds-the-common-metric-error-through-the-registered-newton-tensor-and-an-ambient-world-test-corrects-both-global-integrals.md)。有向回放两标：D0<9.53870442、δmat>2.92001606、超过.3D0至少.05840474，δE>1.15352769。真实303时×3108材焦.99951224、普通/异号.99676051/.99677814，log峰.14670113；材914固定首末表要求任共H相对误>.12969476。单法向幅度归正面积和总平均曲率，8混合全拒（48277098467）。后继在真实17时节放开每个世界节点三分量和光滑共张量，重价全部球/谱。全时管与1ppm未成。
+[真15层全向量环面与有锚平行面](results/R940-smooth-transverse-flow-registers-the-exact-parallel-images-of-a-C2-family-at-finitely-many-prescribed-normal-trajectories.md)。全303时×3108材，101个独立平滑方向保15838条线性约束；满步焦1.001126，实收1/4步。log峰.14670113→.14409341，焦.99895501、普通/异号.99745022/.99747103；全局增量Lip<.135386，真D0<9.542000、δmat>2.915337、δE>1.148848。材配准不变的实表两时log下界.12898245；连续全管与1ppm仍欠。完整真平行像可在仅C²时精确保有限法向锚，用自由初偏移同时调面积/总平均曲率。
 
 ## D cap　Bour 闭环的全局共同度量
 
