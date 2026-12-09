@@ -29,11 +29,27 @@ def objective(q,w,sign,K,g,rel):
 
 def enclosure(z,w,sign,ends,lo,hi,D):
     xy=[[e.point(q) for q in z] for e in ends]
-    A,B,C=quadratic(*xy,dict(labels=list(range(len(z))),weights=w.tolist(),sign=sign))
+    from time_dependent_material_clocks_of_frozen_section import arbfloat
+    w=np.array([arbfloat(float(v)) for v in w],object);w=w/sum(w)
+    X=np.array(xy[0],object);Y=np.array(xy[1],object);X=X-w@X;Y=Y-w@Y
+    A=sum(w[i]*sum(v*v for v in pos) for i,pos in enumerate(X)).lower()
+    B=sum(w[i]*sum(v*v for v in pos) for i,pos in enumerate(Y)).lower()
+    C=X.T@(w[:,None]*Y);C[0]*=sign
+    q=np.empty((4,4),object);tr=sum(C[i,i] for i in range(3));q[0,0]=tr
+    for i,(a,b) in enumerate(((2,1),(0,2),(1,0))):
+        q[0,i+1]=q[i+1,0]=C[a,b]-C[b,a]
+        for j in range(3):q[i+1,j+1]=C[i,j]+C[j,i]-(tr if i==j else 0)
+    _,basis=np.linalg.eigh(np.asarray([[float(v.mid()) for v in row] for row in q]))
+    U=np.array([[arbfloat(float(t)) for t in row] for row in basis],object)
+    M=U.T@q@U;G=U.T@U
+    gl=min((G[i,i]-sum(abs(G[i,j]) for j in range(4) if j!=i)).lower() for i in range(4))
+    up=max((M[i,i]+sum(abs(M[i,j]) for j in range(4) if j!=i)).upper() for i in range(4))
+    if not(gl>0 and up>0):raise ArithmeticError('signed quaternion support')
+    C=(up/gl).upper()
     if C/B<lo:z=A+B*lo**2-2*C*lo
     elif C/B>hi:z=A+B*hi**2-2*C*hi
     else:z=A-C*C/B
-    if not z>0:raise ArithmeticError('nonpositive signed displacement')
+    if not z>0:raise ArithmeticError('signed displacement bound')
     return (z.sqrt()/D).lower()
 
 def main():
@@ -60,19 +76,32 @@ def main():
             L=lambda z: objective(z.reshape(-1,2),w,sign,K,g,rel)
             a,der=L(q.ravel());fd=(L((q+h*d).ravel())[0]-L((q-h*d).ravel())[0])/(2*h)
             de=float(abs(fd-der@d.ravel()));lim=.026/(1+.25*iteration)
-            if de>4e-5:raise ArithmeticError(('support derivative',iteration,de))
             bnd=[(v-lim,v+lim) for v in q.ravel()]
-            ans=minimize(L,q.ravel(),jac=True,method='L-BFGS-B',bounds=bnd,options=dict(maxiter=70,ftol=2e-14,gtol=1e-9,maxls=30))
-            yq=np.rint((ans.x.reshape(-1,2)%1)*2**42).astype(np.int64)%2**42
+            if de<=4e-5:
+                ans=minimize(L,q.ravel(),jac=True,method='L-BFGS-B',bounds=bnd,options=dict(maxiter=65,ftol=2e-14,gtol=1e-9,maxls=30))
+                newq=ans.x.reshape(-1,2);method='analytic active rotation'
+            else:
+                newq=q.copy();obj=a;method='direct point polls'
+                for hlocal in (lim,lim/2,lim/4,lim/8):
+                    for i in np.argsort(-w):
+                        for axis in (0,1):
+                            proposals=[]
+                            for sig in (-1,1):
+                                zz=newq.copy();zz[i,axis]=np.clip(zz[i,axis]+sig*hlocal,q[i,axis]-lim,q[i,axis]+lim)
+                                proposals.append((L(zz.ravel())[0],zz))
+                            trial=min(proposals,key=lambda vv:vv[0])
+                            if trial[0]<obj:obj,newq=trial
+            if L(newq.ravel())[0]>a:newq=q
+            yq=np.rint((newq%1)*2**42).astype(np.int64)%2**42
             z=yq/2**42;val=-L(z.ravel())[0];subsets.append(z)
             valreal=enclosure(z,w,sign,ends,lo,hi,D)
             records.append(dict(sign=sign,iteration=iteration,labels=yq.tolist(),denominator=2**42,
-                weights=w.tolist(),score=str(valreal),value_before=best,actual_value_after=val,gradient_check=de))
+                weights=w.tolist(),score=str(valreal),value_before=best,actual_value_after=val,gradient_check=de,method=method))
             allq=np.vstack((grid,*subsets));x=np.vstack((gx,*[jets(u,0,K,g)[0] for u in subsets]))
             y=np.vstack((gy,*[rel*jets(u,-1,K,g)[0] for u in subsets]));ww=np.zeros(len(allq));ww[-len(w):]=w
         best=max(records,key=lambda s:float(arb(s['score']).lower()))
         summary.append(dict(sign=sign,old=prev['lower'],best=best['score'],count=len(best['weights']),all_certified=[r['score'] for r in records],
-                            maximum_gradient_check=max(r['gradient_check'] for r in records)))
+                            accepted_methods=[r['method'] for r in records],maximum_gradient_discrepancy=max(r['gradient_check'] for r in records)))
         fields['labels_'+str(sign)]=np.asarray(best['labels'],dtype=np.int64);fields['weights_'+str(sign)]=best['weights']
     np.savez_compressed(out/'continuous_material_labels_and_two_true_signed_weights_of_the_joint_half_step.npz',denominator=2**42,**fields)
     report(out,'actual_both_orientation_motion_enclosures_with_continuously_optimized_registered_material_support.json',
