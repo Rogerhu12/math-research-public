@@ -223,6 +223,13 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
             rep['fixed_material_map_sha256']=transformed.sha256
         mk,choices,inverse_error=(marker_price or full_marks)(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient,weights)
         rep['true_signed_mark_witness']=[a[0] for a in mk];rep['inverse_error']=inverse_error
+        polar=None
+        if cfg.get('flat_polar_trace_weight',0.):
+            if fixed_density is None:raise ValueError('fixed reference center density required')
+            from r940_enforce_the_entire_true_flat_polar_component_in_the_normalized_harmonic_clock import polar_trace
+            polar=polar_trace(v,m,fixed_density.center,cfg,gradient)
+            rep['flat_polar_component']=polar[1]
+            rep['merit']+=polar[0]
         orbit=None
         if orbit_price is not None:
             orbit=orbit_price(mesh,N,m,v,w.ref,p,co,w.stored_base,cfg,gradient)
@@ -240,6 +247,7 @@ def evaluate(mesh,N,m,inner,w,central,p,co,cfg,gradient,weights=None,marker_pric
         n=len(r)
         nodal=disk.scatter(vid,u_force[:n,None]*B+np.einsum('nka,na->nk',DB,gu_force[:n]),N)
         nodal[:m]+=C0.T@u_force[n:]+Cr.T@gu_force[n:,0]+Ct.T@gu_force[n:,1]
+        if polar is not None:nodal[:m]+=polar[2]
         # Variation of A=sqrt(det G) G^-1 in the Dirichlet equation for U.
         def adj_force(src):
             zz=np.r_[disk.solve_complex(factor,src[:-m]),np.zeros(m)]

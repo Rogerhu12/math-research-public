@@ -14,6 +14,9 @@ def radial_partitions(ref, cfg):
 
     boundaries=[.02,.021,.025,.6,.997,1.]
     boundaries.extend(r for r in ref.true.breakpoints if .02<r<1.)
+    if cfg.get('release_curved_birth'):
+        opt=cfg['release_curved_birth']
+        boundaries.extend([*opt['base_switch'],*opt['controls'],opt['outer']])
     boundaries.extend(radius(q) for q in (.003,.997))
     for count in (16,cfg['radial_spans']):
         boundaries.extend(radius(q) for q in np.linspace(y(.997),y(.021),count+1)[1:-1])
