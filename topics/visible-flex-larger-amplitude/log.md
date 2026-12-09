@@ -487,3 +487,6 @@ Fivewhole-sourceidentitymapssave53884Bnet;484rolesliteral,468wholeidentities,49V
 Truealpha,m1,A2.1,v(.036,.036,.025):all1276432visits/702920leaves0unknown,affinereach>=.153,D0<1.53;root96bitactualhalfchord>.30892,material>.2019D0.
 ExactO/PconjugacypaysendpointgandmeanH;affinemidareachangegivesimage>0butonewaisttangentforcesANYcommongoperror1921/2001921>959ppm;actualhalfpathstillneedsalltimeg/tube/image.
 Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturnsretained,pendingpublish;GLOmeanrootaxisexchangecongruencecaveatkept,notpromoted.
+
+2026-12-09 Astra-larger-6b811939-20261207 R1505 addendum: exact mirror-g four intrinsic disks,790 visits/527 leaves/0unknown,prove finite Isom(g); any exact connecting movie must have a noncongruent inner image. Actual common-g movie remains open.
+2026-12-09 Whole-file metadata only:24 complete identity projections,all scientific literals retained; native82 current/85 historical ordinary restorations. Pending complete real-position and PoU originals fully reviewed; no original budget rerun. Pull4f02c7cced9270550c20fc3d1f0b9ac6282bf292 at17:44:34,native48365200509.

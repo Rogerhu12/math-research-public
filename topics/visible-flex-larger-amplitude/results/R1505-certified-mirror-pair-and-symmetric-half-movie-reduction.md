@@ -76,3 +76,26 @@ It is sufficient to find a NEW isometric half-path H_s from F_0 to an actual reg
 The new half-path must independently pass all-time embeddedness/reach and an actual image-change witness. The certified affine tube is not transferred to it, and the area argument above is only for the affine path. The endpoints themselves have image quotient zero. This is a reduction for constructing the missing full movie, not an assertion that any symmetric midpoint exists.
 
 The geometry run was48352994608, jobs148478398058/148478398725/148478398827/148478398706. Its actual pull was2026-12-09T16:45:14.082556713Z atf58950ff4a47e045e7c8aea78d05804af96231ab; root, topic and sister README identities all matched. The complete source and receipts retain the entire original budget.
+
+## Addendum: this exact endpoint metric has finite intrinsic isometry group
+
+The complete [four-disk source, proof and original return](../scripts/r1505/mirror-four-intrinsic-disks-source-and-return.json) is6307B, SHA25617ea41d46f8504cca5a784af78534978e5afff96aee5d5271f60dd6cfde75751, Git9871e8127a042342a50c3df59c7eda97c33d1511. It uses the whole true shooting interval and THIS m=1,v=(.036,.036,.025), with no optimized-word substitution.
+
+In northern material coordinates y=1-w and u=tan((q-j*pi/2)/2), take four disjoint closed disks
+y in[3/4,7/8],u in[11/64,11/16],j=0,1,2,3.
+Their interior points (13/16,13/32) have the following strict upper bounds for K+7; their entire boundaries have the indicated strict positive lower bounds. These are directed enclosures, not a grid test.
+
+| Disk | Center upper bound | Whole boundary lower bound | Visits/leaves | Unknown |
+|---|---:|---:|---:|---:|
+|0|-.5127742727036154|.013283768873673161|206/136|0|
+|1|-.4769306251520142|.003323060074186347|200/133|0|
+|2|-.1622108286006684|.01505857738305282|182/124|0|
+|3|-.47888328424690224|.020191576806244553|202/134|0|
+
+The original complete budget used790 visits,527 leaves,maximum depth6,zero unknown. The regular-frame formula is K=(l*n-m*m)/D^2 with D=|F_1 cross F_2|^2 and l,m,n contracted against the unnormalized normal. The parent already encloses D>0. Tangential connection terms have zero normal contraction.
+
+If the compact Lie group Isom(g) had positive dimension, it would contain an effective circle. Its nonzero Killing generator has isolated zeros of index+1, so Poincare-Hopf on S² permits exactly two zeros. The orbit through each designated center stays in its disk because K is invariant and its boundary has K>-7. Such an orbit is a fixed point or an embedded circle; a circle inside a disk bounds a disk on which the tangent generator has boundary index1, hence contains a zero. Four disjoint disks force four zeros. Therefore Isom(g) is finite.
+
+This resolves the image-witness issue CONDITIONALLY for an EXACT continuous isometric movie of THIS g joining these endpoints. If every image were congruent to the initial image, each map would be A F0 sigma for A in E(3) and sigma in the finite group Isom(g). Then f(t)=inf_R sup_p|F_t(p)-R F0(p)| is continuous and takes only finitely many values. It must be constant, contradicting f(0)=0 and f(1)>.30892. Some intermediate image is noncongruent; bounded translations and compact O(3) then make its rigid-quotient Hausdorff discrepancy strictly positive.
+
+The actual common-g movie is still missing. This exact conditional theorem gives no quantified1ppm allowance and is not transferred to the later SPD-modified inputs. A new movie still needs its own all-time tube proof; the earlier affine tube is not such a proof. The source was run in V8; no new native pull is claimed for this four-disk check.

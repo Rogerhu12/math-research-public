@@ -161,3 +161,38 @@ Only whole source path/SHA256 pairs are shared. All484 role labels, all scientif
 | run28-R729-explicit-final-complete-binding.json | 75204 | 3849cd8710b4709ec8b5b2d80a81c6ee9d8e9213c460300c5859b7779d60be4c | a5daf1566e96b25298205e5e40728d9c2ddc2da5 | 42726 |
 
 Gross document saving55985B minus reader growth1262B and table growth839B gives53884B net before this note. Both modules remain below100000B. The separately examined pretty-printed r725-fixed-cutoff-complete-seed-source-delivery.json is unchanged; its four identities do not justify altering any formatting or scientific literal. Earlier whole-document restoration stages remain intact.
+
+## Twenty-four reviewed whole-file identity projections — R1505 image addendum
+
+Only complete-file identity fields (path, bytes, SHA256, Git blob SHA) and explicit whole-source SHA256 references are shared. All760 object references and351 source-hash references keep their surrounding literal scientific fields, names, roles, budgets, commands and values. The391 whole-file records and the existing468 source identities are metadata about whole files; no scientific body or numerical result is encoded. Original object field orders are retained explicitly. Noncanonical candidate documents are unchanged.
+
+The ordinary reader calls scripts/restore_reviewed_whole_file_projections.mjs and imports scripts/reviewed_whole_file_reference_records.mjs through the existing whole-source table. The full original bytes, SHA256 and Git identity of all24 new documents, and the49 previous source-role families, pass V8 verification. The native publication additionally checks82 current documents and85 historical stages before committing. A consumer naming an original whole file must receive the restored full bytes and verify its listed identity; preserve every earlier restoration stage and archive dependency.
+
+| File in computations/ | Old bytes | Old SHA256 | Old Git blob | New bytes |
+|---|---:|---|---|---:|
+| fixed-fejer-meridian-batched-bhalf-mu001-first-same-field-phase-mesh-packet-ready.json | 94753 | 09907572a05e0655da1c9bffb54346baaac73c72ea726604e6a407588f0216db | e7ecb98b257b54544b2f41228a95920a56036526 | 73132 |
+| run10-immutable-point-independent-complete-ready.json | 91753 | 9948e5db970cea85d7b176a14ec1dd8397c80a3b2bc90069f76ac14f1e938f0c | cc25cd7dc39c14deb69e1e0b399ef160b7df51d4 | 90895 |
+| fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-R716-closed-flux-centred-moments-ready.json | 89824 | acdff6053f81e252bc82a83b5cdd082d24fb888b03e91905fc3ae6c7d7219e48 | e8df07d79e268650ad82ce1bd586d34fa681490e | 80617 |
+| run10-detached-closure-values-complete-ready.json | 87763 | ab9d21b4f7f9169ccb241cce418e218ab66dda88d98749498d1b69326ef48b85 | 04e986cf6c3a8b734d51f14cd49672ea8d1fbb89 | 86991 |
+| fixed-fejer-r732-R729-science-complete-ready.json | 87692 | ebc8d4a0ed161a43ef3a50628b55600e67dec0855aacfc118d9b5fb20335695d | a8c5b8abdf2a6de3da4738403bad883060a024c0 | 86474 |
+| run106-nonparallel-middle-and-long-shoulders-delivery.json | 82405 | 526518457335a0d38b715403cb56a8fa4450a67770efc7942c49b4ef5c426607 | df4f5f4510de3296d0b22a02be1cb2516099330d | 74523 |
+| fixed-fejer-halfwave-R729-bhalf-science-complete-ready.json | 80928 | d35579f13e07cf004a333905af411c0a47f2147f42c574b9b0c65af7b02b1798 | 8631722f6367d98f4515adce383f49226f69c3cd | 77388 |
+| fixed-fejer-r730-R729-science-complete-ready.json | 80179 | e59560d83da7c287458ac24814b25fa22f3465f1df42c4729d9b283f80c124ca | 3521520ffc6ca45a52d21f56b83bd74df423969d | 78958 |
+| fixed-fejer-r728-R729-bhalf-science-complete-ready.json | 78562 | 4ce7a7e09cd27d7ac7388683da8deb1ca6117c27a99e89debb39efacbbd18815 | e37465ec696609b7d0ed87a4bd7819faec3b46c5 | 75242 |
+| fixed-fejer-r732-R729-pure-complete-ready.json | 77632 | e7c82c216e2da8c84327b6b23df302ccf26fd1ccbe775d76b8abac317d1318e0 | 0438f0d75e83445aad50b83ffdd878b0bd22659f | 76415 |
+| fixed-fejer-meridian-batched-bhalf-mu001-first-same-field-phase-mesh-final-ready.json | 94765 | c971d63d5e1746c60d81d50b40a2e9466019f86b3845c9fec97eeb26b1fa3082 | 3369098b1ad17d7bff86de1ef4bc3b525b204d69 | 73161 |
+| fixed-fejer-meridian-batched-science-complete-ready.json | 76339 | 48be07d523cf6330a23808567a95acd4927aaf1b487cd5c8e5f35176acff1a64 | f98fc5044b5b1a625d38b35d59be8fac1fe6c86d | 68088 |
+| fixed-fejer-halfwave-R729-bhalf-pure-complete-ready.json | 70074 | 19e226f138e2076dc2834f7b3a2449eef633961c4a80159e5933c7f0fa0e290a | 86116e5b0605b3fc5d24cf8b998695bf65939401 | 66539 |
+| fixed-fejer-r730-R729-pure-complete-ready.json | 69444 | 9cfe04f62d8eb60d808c2ab0c7733f9a2d803a831c6c64de0378c4090dbe139f | 39a7df0497e21c90cf93dfe919d280d4e0572446 | 68223 |
+| fixed-fejer-r728-R729-bhalf-pure-complete-ready.json | 67817 | 7368155f3a3424d517525a35035f4ed60cad90554919df8e5a26a6916230f70a | 63400f463d39cb92f79aa22b2686de33098fc125 | 64500 |
+| fixed-fejer-complete-reference-base-source-delivery.json | 66365 | 91f441edb387659cefc312996a2944d0e852a3e90336f2f6c3d642742c9a7392 | 2036f7758e7a83e9343e43d8b27c63bf16dc6316 | 64994 |
+| fixed-fejer-meridian-batched-pure-complete-ready.json | 65979 | 000d83d7bb4ecf3f0ef97a266846d52e2dfa79e50a2ad725fa361110ead9459f | 79368147386cb31d88ecaf689a970564045eed16 | 57725 |
+| reference-centred-independent-chart-envelope-run08-ready.json | 64379 | 7560a8191525ccbbc96803f693770eb8b078cee01a5de5b8bf6e5172dd24d4f3 | b7e2222548d74a04b66fe6c79f169be27d5f7f1f | 58652 |
+| fixed-fejer-bfiveeighths-complete-moment-mesh-parameter-binding.json | 59973 | 5ae039b08f4373dd2aab12dfa5395688ba43c51768ac47510f7ef38df5745a25 | 21e8ae0ee060ef51ec3b8fe524044424cdb9461b | 50650 |
+| fixed-fejer-r732-R729-complete-parameter-binding.json | 55504 | 18818dc9d8ca565c8b06921210b3c237465174255f55aaa27bc91a8968540959 | 90863cf813f8e83e54a812302269fe30623b4402 | 46667 |
+| fixed-fejer-J1845-complete-source-and-parameter-delivery.json | 55405 | 9b7aa25d7099a1021666a17d2ea66b13cbbcdd11a2f1db85279c4d2e3d3341fc | cd1958bb441ab6f03f0da0b2fb996804479fe92d | 34783 |
+| fixed-fejer-halfwave-demanded-complete-source-delivery.json | 48272 | ec2c571b0bd2b8ce48f9fb30043a475e62b3b6a3d8c798a2928dd6f4d07a57b9 | 45b80b4d46dd21f0e92382b66b89c44e3e2f624a | 27259 |
+| fixed-fejer-meridian-producer-bound-R722-closed-phase-grip-r718-delivery.json | 47440 | 137664e1462022792ab3fab96ac5b1a09307e3a4ff31639037867e33619408d3 | d5cba1d8ec371d2c012dfc876667bd8398706e66 | 34850 |
+| fixed-fejer-bhalf-complete-moment-mesh-parameter-delivery.json | 46554 | f5eb06f7af9a62972e2d5873cd8d407bd2fd69951df892e311642b2eb86f7faf | 54682ed1918a4806d36963b4688927ec6048889e | 38838 |
+
+Gross document saving184237B minus total helper/reader/two-table growth55792B gives128445B net before this note. Every individual source module and metadata document remains below100000B. Restore with node scripts/restore_inline_review_identity_columns.mjs PATH; it emits the complete preceding document and verifies all recorded original identities. This is whole-file metadata sharing only. No original failed budget, unknown region or result has been removed.
