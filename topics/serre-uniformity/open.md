@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character**（已证明）：[完整证明](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)。任原K、任实际P=p^a及任有理二扭C，原旋转自扭C′=C^χK真P同模且导子完全相同，trace-zero Cartan unit显式给同构。仅真实负余数multiplicative集合I的系数换号；全部Hilbert点规范log数组满足∏I(1+sX)L_C≡∏I(1−sX)L_C′ modP，无两类数门。own good SS用log/p，所有additive potential SS用log；未歧完成域Néron格分别pO/O、最小参数化Manin p-unit，故准确检测真实P可除性。p²-level两embedding由同号W_p²和共同class shift回同一原orbit。I空包括整J时全部逐点digit相等；一侧analytic rank≥2使对侧所有basic trace局地P可除；有孤负split pole时真全循环迹强P可除。不声称必有不匹配digit。
+
 此前完整页面保存在[2026-12-08-open-before-original_heegner_pointwise_all_poles-c93f551e7daf.md](notes/2026-12-08-open-before-original_heegner_pointwise_all_poles-c93f551e7daf.md)；未付量词均保留。
 
 **R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles**（已证明）：[完整证明](results/R2119-a-pointwise-heegner-logarithm-congruence-at-all-original-multiplicative-poles.md)。任原Nns曲线可二扭为own-p good SS时，任K首层、九个h_K=1域全实际P=p^a：精确CM companion level=N_C/∏mult q。逐个q全幂系数恒等给权零U_f=∏(1−s_qV_q)U_g，单p算子p+X_p²在完整类群整群环可逆，故全部Hilbert CM点l_f/p≡∏(1−s_qX_q)l_g/p，不删类群p部分、不除q−1。任split pole沿其完整循环类群的真迹在每个p处p^k可除；nonsplit且类阶偶给真alternating trace同结论。实际匹配两Q曲线任一已有split pole时，所有非挠basic指数m_H≥原mark局地阶o_p(R)。不假检测digit存在，不把basic Euler零推回CM companion。

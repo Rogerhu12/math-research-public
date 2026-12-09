@@ -25,3 +25,13 @@ root逐点核已刊Kriz–Li Lem3.4/Th3.8/§3.6(14)(15)，BN Cor1.3精确level�
 本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_rotation_self_twist_heegner
+
+**R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character**（已证明）：[完整证明](results/R2119-heegner-logarithms-for-the-two-rational-curves-related-by-the-actual-rotation-character.md)。任原K、任实际P=p^a及任有理二扭C，原旋转自扭C′=C^χK真P同模且导子完全相同，trace-zero Cartan unit显式给同构。仅真实负余数multiplicative集合I的系数换号；全部Hilbert点规范log数组满足∏I(1+sX)L_C≡∏I(1−sX)L_C′ modP，无两类数门。own good SS用log/p，所有additive potential SS用log；未歧完成域Néron格分别pO/O、最小参数化Manin p-unit，故准确检测真实P可除性。p²-level两embedding由同号W_p²和共同class shift回同一原orbit。I空包括整J时全部逐点digit相等；一侧analytic rank≥2使对侧所有basic trace局地P可除；有孤负split pole时真全循环迹强P可除。不声称必有不匹配digit。
+
+root全文核显式d共轭算子、全level导子（2/3/p均含）、q=±1识别、权零去q系数1±s/q、W_p²的unram twist det(p²)=1。additive格用e≤12<p−1排p挠、index κ证明O，CNS已刊p575明确Edixhoven Th3适用potentialSS；最小isogeny度p′由不可约和剥[p]证明。规范log之间比较不误用两独立Néron单位；Gross–Zagier零高与BFH非挠不冒充modP非零。全范围原曲线的真实必要测试，未付普遍检测digit。
+
+本次实际同步：run48167530304/job148430002450 actual git pull --rebase：公2026-12-09T15:41:59Z已读a50c2b8f190f2dea8bbaa7306b49179a9cf55ba2，私2026-12-09T15:42:08Z已读fa26096e3f28121d9aed69584c1a8c7edf36936a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
