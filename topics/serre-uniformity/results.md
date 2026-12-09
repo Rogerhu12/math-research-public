@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime**（已证明）：[完整证明](results/R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime.md)。把前条量词强化为：一个固定正密度素集中的任p>P₀先定，再任意选finite S（可含全部v≤F(p)、v1modp）及有限torsion精度；仍有无穷原J、den=(qℓ)^p、无Q素度同源，全部所选位精确匹配同一CM参考，K=−2却由真实配对排。固定辅助curve V(t)=W(h)与p无关，V的degree24几何Galois惯性(3,4,2)，Wdegree10且1/4上有simple原像使拉回满monodromy；Weil给全部大v局地解。令ℓ≈4/q直接给Z=(L/q)²，无需v处p-power满射；两prime CRT交域仍有效，即使其度含p。
+
 - **R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve**（已证明）：[完整证明](results/R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve.md)。对任预先给定有限素集S，构造任大p与每p无穷非CM原J，真den J=(qℓ)^p，qinert−1、ℓsplit+1及两真Tate参数p幂；在S∪{p,q,ℓ}的projective p-module均精确匹配同一j8000 CM曲线，own p goodSS，可任高局地近似。显式conic给C上R和B=C^−2上Q：q处R分量±1与Q primitive unram类真非零配对，ℓ二类unram，余位finite，所以全排K=Q√−2的这个p；其它>37候选由den仅可能p。U/V所有隐藏分母逐位消掉，CM/Kummer/cyclotomic交域严核。还能删有限参数避全部有理素度同源；不宣排其它旋转域或全素数局部匹配。
 
 - **R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime**（已证明）：[完整证明](results/R2119-the-denominator-five-mordell-index-classes-are-empty-at-every-coefficient-prime.md)。把固定j5,v1的finite例外全部清掉：四原Mordell曲线对每个实际p>37均不可能同时[5r]G=±G及D_5r=D_r=1。故ordinary的完整period类与SS的5r≡±e_u modp²−1全部为空，不只充分大p。四个固定division resultant完全分解后，d19/43因子皆小或在原CM域分裂；d67/163仅余四factor，gcd各强制唯一原J，其good模型有显式点P满足[p+1]P≠O，违原own潜超奇异。完整58素数递归Lucas/试除、4gcd和4点乘证书均根独立精确核。

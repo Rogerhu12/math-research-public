@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148530768756 actual git pull --rebase：公2026-12-09T17:55:56Z已读a3765e40bb1acf98a7f67910a40cb6af278ba027，私2026-12-09T18:04:31Z已读364162de886424688bc89fd890661d942387bd48；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：original_minus_two_all_finite_tests_after_p
+
+**R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime**（已证明）：[完整证明](results/R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime.md)。把前条量词强化为：一个固定正密度素集中的任p>P₀先定，再任意选finite S（可含全部v≤F(p)、v1modp）及有限torsion精度；仍有无穷原J、den=(qℓ)^p、无Q素度同源，全部所选位精确匹配同一CM参考，K=−2却由真实配对排。固定辅助curve V(t)=W(h)与p无关，V的degree24几何Galois惯性(3,4,2)，Wdegree10且1/4上有simple原像使拉回满monodromy；Weil给全部大v局地解。令ℓ≈4/q直接给Z=(L/q)²，无需v处p-power满射；两prime CRT交域仍有效，即使其度含p。
+
+根全文核b0d9ee7c0f52758d6c01ee92760bce90d10bf756；展开V(S)真degree6、conic degree4及各branch index，Galois closure RH迫|G|24；W极阶4,2,2,2和W(2)=3,W′(2)=4 mod11手核，含3/4惯性的index2中间盖只余单branch不可能。固定normalization及finite boundary给绝对C/P₀；大v无需p根、小v均p>C，own p条件不动。只加强先p后S，不把finite-local匹配等同全局同模。 aux全文独核通过；依赖8fda8d2已提交，旧覆盖e333主定理核定。
+
+本次实际同步：run48167530304/job148530768756 actual git pull --rebase：公2026-12-09T17:55:56Z已读a3765e40bb1acf98a7f67910a40cb6af278ba027，私2026-12-09T18:04:31Z已读364162de886424688bc89fd890661d942387bd48；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_minus_two_prescribed_local_obstruction-1fb134718954.md](notes/2026-12-08-GAPS-before-original_minus_two_prescribed_local_obstruction-1fb134718954.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_minus_two_all_finite_tests_after_p-8ce714354125.md](notes/2026-12-08-GAPS-before-original_minus_two_all_finite_tests_after_p-8ce714354125.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-a-global-obstruction-with-prescribed-local-comparisons-to-one-cm-curve.md)：对任预先给定有限素集S，构造任大p与每p无穷非CM原J，真den J=(qℓ)^p，qinert−1、ℓsplit+1及两真Tate参数p幂；在S∪{p,q,ℓ}的projective p-module均精确匹配同一j8000 CM曲线，own p goodSS，可任高局地近似。显式conic给C上R和B=C^−2上Q：q处R分量±1与Q primitive unram类真非零配对，ℓ二类unram，余位finite，所以全排K=Q√−2的这个p；其它>37候选由den仅可能p。U/V所有隐藏分母逐位消掉，CM/Kummer/cyclotomic交域严核。还能删有限参数避全部有理素度同源；不宣排其它旋转域或全素数局部匹配。
+[本次完整消费者](results/R2119-prescribing-every-finite-local-test-after-fixing-the-coefficient-prime.md)：把前条量词强化为：一个固定正密度素集中的任p>P₀先定，再任意选finite S（可含全部v≤F(p)、v1modp）及有限torsion精度；仍有无穷原J、den=(qℓ)^p、无Q素度同源，全部所选位精确匹配同一CM参考，K=−2却由真实配对排。固定辅助curve V(t)=W(h)与p无关，V的degree24几何Galois惯性(3,4,2)，Wdegree10且1/4上有simple原像使拉回满monodromy；Weil给全部大v局地解。令ℓ≈4/q直接给Z=(L/q)²，无需v处p-power满射；两prime CRT交域仍有效，即使其度含p。
 
 ## 2. 仍须证明的原命题
 
