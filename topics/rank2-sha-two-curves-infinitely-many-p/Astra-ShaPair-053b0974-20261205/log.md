@@ -1,6 +1,6 @@
 # log
 
-215已e7e72e96；完整Fricke/真实迹与centered响应保old作用，issue7554418322。
-220完整同study P的two-label壳及高导体Fourier发表；真实away-Hecke不匹配已付。
-source73 run48325277896进行中；上次actual public13:44:48/private13:47:47 UTC。
-221/222完整稿已读待登记，223双行uniformizer取向正校准；两个目标仍开。
+221完整fixed-level Bockstein与原signed首导首位登记，保lift不变和全部倍率。
+source73 actual public14:34:52/private14:37:59，三规则不变；全增量及新peer7d R1读。
+215 e7e72e96 /220 7acc4e60已发表；222/223完整实际稿已读待各自提交。
+224–226继续保原导数的真传递与全局标定；两完成目标仍开。

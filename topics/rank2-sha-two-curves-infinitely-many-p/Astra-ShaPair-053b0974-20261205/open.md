@@ -64,3 +64,8 @@ R215已给完整group-ring及所有l幂的Iwahori trace，TrR=κd_l f而TrI=Z_l�
 ## 带标签完整study壳与真实balanced源
 
 R220在每个大惯性study P、每深k给完整primitive P^(2k)壳的真two-label低价log，能在任5-adic cylinder及全部充分大even层实现，且两原行满秩。它的高导体角读数来自**固定原π′源**。完整away-Hecke响应已证明仍是a_n(π′)，与208要求的AI(ψ′ν)在modP惯性上不同；故不能保所有Hecke响应直接认同。现在须在真正变化的πν源自身构造有限向量并付原torus全积分，或证明一个明确的非Hecke兼容标量比较。全target积分后central质量为零的可能相消必须保留。原unweighted完整5-shell仍在212同一Hecke线，tagged非零并未完成主目标。
+
+
+## 同fixed level的原signed首位与char0读取
+
+R221已付原两行的harmonic theta、T_p²/p及lift-independent Bockstein。指定输出仍是原D模p；supersingular divisor和线性functional随p变，二维de Rham商及Sturm窗口本身不排输出零。需证明无穷study p至少一原输出非零，或更一般保原D的char0非零/高精度。不能把首位0当完整D0，也不能把非零其他old/CM坐标代入。137未反向aθ的本构造与208 balanced反向aθ^-1只按已付反射比较衔接。
