@@ -32,3 +32,9 @@ Actions run172、173均成功；最后实际 git pull 为2026-12-09 19:57:42 UTC
 open 已更新至 db6fa28a6726db979750be94eab025a981105bb3，GAPS至022b871e51c8a5b3ee97a1e3b5f63ea89b21a604，加入全普通积分行与两Hessian的区别、389各辅助域共同通常Sha偏移、真实变化辅助域三元theta窗。前三项均已正式登记，不重做；仍无无穷研究p非零证明。
 
 当前继续：literature_and_alternative已推真level2→level1逐parent degree-p trace与h维codifferent配对，源cbc92a417aa8b91887139cbc1b28b5a152a9ae11（待下一登记）；在算parent首两位Frobenius修正与原固定P矩阵的准确转移。audit_frontier继续把anti低量回固定Hamilton表并付周期单位、全部层Smith指数。global_gap_review继续变化辅助域theta的全局非零并核查one-prime见证对supersingular的充分方向。根处理原trace低权的Newton递推及跨p固定矩阵；h维parent矩阵还不等于固定Hankel，不扩大已证结论。
+
+### R1555补证：The actual degree-p trace and the native parent-lattice pairing
+
+GH轴首零真为level1/2 quasi-canonical quotient；原648标记norm给逐parent全物理germ trace=−Y，h维codifferent矩阵是native square乘unimodular trace格。精付parent首非Frobenius项始于p v^{2h−1}；原固定Hankel的转移仍需比较。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
+实际同步：2026-12-09 20:05:52 UTC，Actions run 48393599442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **95f7deb241d14b246f59eff214689e55d38872dc**；相对前次已读提交，根 README 与本课题 README diff 均为空。

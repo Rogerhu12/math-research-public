@@ -249,3 +249,5 @@
 2026-12-09 19:57:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556补证：The integral modular-symbol measure and the two original Hessian entries。全部有限character及两Euler使CM归一MTT轴严格等同一双Katz测度推送；整行mod p⁴精确化为W0 mod p⁴及W2 mod p²。固定weight2的p²-cusp二次Fermat和读cyclotomic，W0/p²−(d/2)W2以同单位读原anti Hessian，未混同二者。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:57:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：An integral ternary theta test with a varying imaginary quadratic field。原389模参数化在ss点的q-log权定义实际三元coset theta，全部定向、old trace、非optimal conductor升降和p^a Sturm窗均付清；任一系数非零迫通常有限，不需新twist秩一。局部Cartan权张满augmentation仍未证明全局theta非零。完整源稿已逐字收录正式证明。
+
+2026-12-09 20:05:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The actual degree-p trace and the native parent-lattice pairing。GH轴首零真为level1/2 quasi-canonical quotient；原648标记norm给逐parent全物理germ trace=−Y，h维codifferent矩阵是native square乘unimodular trace格。精付parent首非Frobenius项始于p v^{2h−1}；原固定Hankel的转移仍需比较。完整源稿已逐字收录正式证明。
