@@ -39,6 +39,8 @@ R151把149的轨扩大为全部96(q+1) primitive整数三元点，真色成为�
 
 R152使完整source与全部Lang目标成为同一binary theta cone上的真系数，付全Tunnell零和及零生成元边界。source全Fricke不变，target全series为Cφ(VqE−Vq²E)，其中Cφ仍含原Miller值。old ray谱精确成对且全部非单位尾已有限化，故不再缺‘是否能保坏位给真正weight1对偶二腿’。仍缺原系数比较；成对二腿不等于pointwise product有固定Hecke值，也不等于DHRV的trace及Shimura泛函。根读的−q平方前件仅另一原ray成立；原disc2与DHRV discq也须真对接，不以换对象代替。
 
+R154现在正面同定整条未投影raw radial theta为J(Bq)·f₃₂(X^(219q))，含全部odd Hecke和q自身Euler层。故已不缺该theta的完整Hecke归属；其全部未知原值仍只有scalar J(Bq)。原Lang theta为Eisenstein形状乘真正Miller scalar Cφ。完整raw形式也不能经Hecke-equivariant Eisenstein泛函读出J(Bq)，不能再仅以‘尚未投影’声称绕过R71。下一输入必须真正读此scalar或比较两原scalar；同线/同theta的另一坐标不产生非零供给。
+
 ## 两条原Mellin级数不能同时落入四阶零
 
 令 $\mathscr F_{d,p}(T)$ 为同一Igusa参数、通常局部条件下的原unit Mellin级数。它们无条件在 $T^2$ 内；若两个通常主部均无限，则两个级数在 $T^4$ 内。需要在无穷多个不同ordinary $p$ 上排除这两个实际四阶条件同时成立，或另给等价原非零输入。第一目标已可由至少一个完整二阶系数在 $\mathbf Q_p$ 中非零得到，允许任意有限正估值；取得模 $p$ 单位是较强的充分入口。

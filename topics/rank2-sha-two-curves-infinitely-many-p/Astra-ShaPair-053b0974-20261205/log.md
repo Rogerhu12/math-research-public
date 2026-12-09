@@ -1,6 +1,6 @@
 # 工作日志
 
-- R152完整source/target同binary theta cone、全Tunnell零和/全部边界、两真Fricke及固定old对偶谱已证明；全部nonunit尾付清。
-- root完整审读并运行28561点有限Fourier及21层整theta核验；有限例只检查公式，两个原目标未完成。
-- 153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报issue85 comment7538475397；152随提交报告，继续原系数比较与两真primitive无穷非零。
-- source56两库actual pulls 02:36:48/02:38:46 UTC，三README不变；下次截止03:36:48/03:38:46，source57提前触发。
+- R154证明整个未投影raw radial theta=J(Bq)·f₃₂(X^(219q))，两类odd Hecke、旧3/73及q自身两坐标递推全付。
+- root全读并跑非零study坐标J75=6 mod13；6个prime层、25层及15168/2381376真行通过；有限例不算完成。
+- 152已报issue85 comment7538570955，153已报7538475397；154随提交报告，继续原scalar比较和真正反向Katz一阶输入。
+- source56 actual pulls 02:36:48/02:38:46 UTC，三README不变；下一截止03:36:48/03:38:46，两个目标仍未完成。

@@ -520,3 +520,8 @@
 ## 第153补篇
 
 [153：同一原ordinary symbol的完整measure给全部Qp二阶primitive，cochain恒等dΦ₂=−A∪Φ₁−(A²/2)∪Φ₀保全部低项；两原闭路质量正是M₂/(√dF₁(0))，219保2。每p仍同48(p+1) scalar矩阵在所有p^h精度唯一重建，无额外p分母。匹配CLS Prop2.4(28)的唯一Euler因子与真实period后，整个原Mellin等于显式unit乘H_{p,d}((1+p)(1+T)−1)，闭路二阶为e_D√d(1+p)²H″_{p,d}(p)/(2H_{p,1}(p))。cochain障碍已exact，待证的是这个规范primitive的原值对无穷p非零；没有反用高度公式的Sha有限假设。](results/R57-one-hundred-fifty-third-supplement-the-full-second-ordinary-primitive-on-the-two-original-closed-cycles.md)
+
+
+## 第154补篇
+
+[154：整个未投影的原radial theta严格等于J(B_q)·f₃₂(X^(219q))。每个q-residue line上的32个mod8状态均布使全部齐次尺度log消去；两类odd Hecke素数及3/73、q本身都处理。q幂用真两坐标(x′,y′)=(a_qx−y,qx)，初值y₁=0由全部projective行因子积4dk²付清。保实际非零J75=6 mod13。原scalar仍未供非零；该肯定式说明完整raw输入也在E1 cusp线，不能靠‘未先投影’绕过旧Eisenstein障碍。](results/R57-one-hundred-fifty-fourth-supplement-the-complete-radial-theta-is-the-original-level-thirty-two-form.md)

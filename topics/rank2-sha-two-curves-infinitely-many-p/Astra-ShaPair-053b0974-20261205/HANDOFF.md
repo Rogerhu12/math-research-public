@@ -20,15 +20,15 @@ Tunnell原刊主定理(a)/p325计数已读，正接152的全squareclass old权�
 
 143–147：原两个完整étale Mellin、完整Lang标记、同G0差Dq和CM图的全部rigidification已付；146允许固定unit及固定A Frobenius有限候选，须一套与研究p无关的正密度q集。147无权部分固定而真color/Lang有号余积尚缺。完整陈述、提交及来源在153归档，不重做。
 
-148（382b307b205769d80b34e5b1f016e1137a90057b）：真d=1完整Mellin常数为整单位；R_d=F_d/(√dF1)∈T²Zp[[T]]，保原M₂估值。两比为同一普通CM Hida线的固定闭plus cycles C137/C0、C876/(2C0)，C0经实际常数与ordinary degeneracy确为整基。quarter-weight原值在K非零但变分母未控，仍允许T⁴；rank-one Hecke不等于固定有限trace多项式。
-149（a143f4515dd4d9fa134dd8249219b4e5919878fd）：完整source/target同一固定CM标对与同一个整数三元Hecke轨；原色mod8和Lang号−χ(n_i n_j)全保。去根式lift为H_q∈Q×、V_q∈K范数1，(B/C¹²)^N=f0^(−12b)red(H_q^N V_q^(6b))。非q估值是同标对交换深度，未证明净相消；全球S-unit化是更强条件，并非单𝔮判据146所需。
-150（657c143a8df2009317c9e8ae4e9875dd85305af7）：两原M₂ modp由同一48(p+1) scalar Manin矩阵三个inhomogeneous层给出；6个moment精度T³/T²/T，真barπ、carry、Fermat商、Γ逆/Up正作用和219的1/2全保。给degree≤26的α广义投影。四例仅检查，未排无穷p双零；允许modp零而Qp非零。
+148–150：148真d=1 Mellin为整单位，两个原比是同一普通整Λ线的固定闭cycles C137/C0与C876/(2C0)；C0为真整基，quarter weights非零仍容许T⁴。149完整source/target同CM标对与整数Hecke轨，去根式lift H∈Q×、V∈K范数1给(B/C¹²)^N=f0^(−12b)red(H^NV^(6b))；全球S-unit是比146更强条件。150给同48(p+1) scalar Manin矩阵三层及6-moment/degree≤26 α投影，原carry与219的1/2全保。完整证明、提交、period和坏位在153归档及结果索引。
 
 151：[完整证明](results/R57-one-hundred-fifty-first-supplement-the-complete-primitive-shell-and-the-original-binary-theta-convolution.md)。96(q+1)全部primitive有号整数三元点与(norm-q Hamilton代表,96旧向量)一一对应。整个原色权成为固定w=Σ(2/n_i)(2/n_j)，c0为各n_i≡±1 mod8；转置先整体重标β↔β†。同一完整shell的S_q=H_q²、T_q=red(V_q)^96给(B/C¹²)^(96N)=f0^(−1152b)red(S_q)^(48N)T_q^(6b)，平方为Dq³。各r=m0·n切片为K′=Q(√−219)的真实normθ=AB、A+2B=219q；共享素数3/73的分歧理想唯一分配。真固定加法余类theta状态保非单位及两生成元，完整J(B)是一条腿加原离散log的精确卷积系数；未用损失p的Fourier投影。继续把实际target与这个完整source比较，未声称联合余积已消。
 
 152：[完整证明](results/R57-one-hundred-fifty-second-supplement-the-two-complete-readings-in-one-integral-binary-theta-convolution.md)。152：原source与全部Lang两符号在同一rank4二元theta cone上的完整系数；Tunnell原计数和全部零生成元给old加权整theta恒0、无权整theta恰48Σodd σ₁(k)X^(219k)。两真q-local Fourier算完含退化点：source全Fricke不变，target全series恰Cφ(VqE−Vq²E)，Cφ仍是完整原Lang值。固定old ray-class的全(c,barc)作用严格使二腿角色为λ与(λ^c)⁻¹；2/3/73所有非单位及无限估值尾均收成固定有限old degeneracy多项式，保ramified角色和radial shift的J因子。尚未比较原radial系数与Cφ，也未把它们等同Harris–Venkatesh泛函；不从相同theta外形或Fricke谱推出原值相等。
 
 153：[完整证明](results/R57-one-hundred-fifty-third-supplement-the-full-second-ordinary-primitive-on-the-two-original-closed-cycles.md)。153：同一原ordinary symbol的完整measure给全部Qp二阶primitive，cochain恒等dΦ₂=−A∪Φ₁−(A²/2)∪Φ₀保全部低项；两原闭路质量正是M₂/(√dF₁(0))，219保2。每p仍同48(p+1) scalar矩阵在所有p^h精度唯一重建，无额外p分母。匹配CLS Prop2.4(28)的唯一Euler因子与真实period后，整个原Mellin等于显式unit乘H_{p,d}((1+p)(1+T)−1)，闭路二阶为e_D√d(1+p)²H″_{p,d}(p)/(2H_{p,1}(p))。cochain障碍已exact，待证的是这个规范primitive的原值对无穷p非零；没有反用高度公式的Sha有限假设。
+
+154：[完整证明](results/R57-one-hundred-fifty-fourth-supplement-the-complete-radial-theta-is-the-original-level-thirty-two-form.md)。154：整个未投影的原radial theta严格等于J(B_q)·f₃₂(X^(219q))。每个q-residue line上的32个mod8状态均布使全部齐次尺度log消去；两类odd Hecke素数及3/73、q本身都处理。q幂用真两坐标(x′,y′)=(a_qx−y,qx)，初值y₁=0由全部projective行因子积4dk²付清。保实际非零J75=6 mod13。原scalar仍未供非零；该肯定式说明完整raw输入也在E1 cusp线，不能靠‘未先投影’绕过旧Eisenstein障碍。
 
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
 
@@ -48,8 +48,8 @@ source56 run48214355116/job147998259159两库真实partial clone/pull，root 02:
 
 native最近2026-12-09 02:33 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936；153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报7538475397。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。02:12全题九issue，84仍205条且增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936；153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报7538475397；152已提交67251e2b381c6858c90a8c0b8a1047b7a5f8e2a9并报7538570955。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。02:12全题九issue，84仍205条且增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: d3b0916b1ac9fac5381d998b5a6a151773464f91
-- api_fallback_checked_utc: 2026-12-09 02:48:24 UTC
+- api_fallback_checked_commit: 6e25a6786cd6fcbdd5b59e58d36e32423d00fa7b
+- api_fallback_checked_utc: 2026-12-09 02:56:59 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
