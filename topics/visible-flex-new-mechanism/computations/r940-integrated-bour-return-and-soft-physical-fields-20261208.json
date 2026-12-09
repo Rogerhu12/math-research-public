@@ -1,5 +1,5 @@
 {
-  "entry": "intrinsic_marking_gate_of_actual_208_sections.py",
+  "entry": "stable_terminal_curvature_cells.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -821,24 +821,36 @@
       "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_changed_torus_by_a_continuous_area_preserving_parallel_surface_schedule_and_a_single_curvature_controlled_positive_density.py",
       "fedb6561838f078d166495f67650e15daff2d261"
     ],
-    "compact_world_parallel_repair.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_parallel_torus_at_its_failed_space_time_contacts_by_compact_world_jets_with_constant_area_and_unchanged_endpoints.py",
-      "539e7b2dd9887451405855a903a8d4e14667a657"
+    "true_changed_terminal_and_parallel_motion.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_terminal_area_and_signed_mean_curvature_of_the_changed_world_and_both_marked_motions_after_its_normal_parallel_repair.py",
+      "275a392c27f6ab09809790e5c94af0e51d4b7f33"
     ],
-    "positive_product_common_tensor.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_the_full_fixed_material_tensor_of_the_repaired_parallel_torus_by_a_globally_positive_area_normalized_product_metric_with_its_true_gauss_curvature.py",
-      "efb5506bc6a66635c1c790e199ebdf8ede57388c"
+    "terminal_marks_from_signed_integrals.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_reprice_both_actual_terminal_signed_motions_from_the_completed_world_integrals_with_directed_positive_error_radii.py",
+      "066e05af93e8bb6511a3be6bb1a439233e659a0a"
     ],
-    "intrinsic_marking_gate_of_actual_208_sections.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_bound_both_true_marked_endpoint_dirichlet_forms_and_all_integer_markings_of_the_fully_thick_208_piece_rational_torus.py",
-      "3a5ac5d1992716453aaade006b88dc29f0b3aacf"
+    "actual_changed_terminal_parallel_focal.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_both_signed_focal_thresholds_and_far_weaker_full_normal_parallel_regularity_on_the_actual_changed_terminal_torus.py",
+      "79f04391de843db012f6c86417b995e7633be73e"
+    ],
+    "actual_changed_terminal_full_grid.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_finish_the_remaining_terminal_material_cells_after_the_partial_signed_parallel_focal_check_and_verify_the_exact_cell_count.py",
+      "3dec5c6b98058f85f5c6b8695d3eb52b1ac2f0fc"
+    ],
+    "stable_terminal_curvature_cells.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_continue_only_the_remaining_actual_terminal_parallel_curvature_cells_with_stable_independently_differentiated_bernstein_jets.py",
+      "df76f9f303722423e2477775c38d53e674258ae1"
+    ],
+    "whole_critical_sections.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_check_both_signed_principal_radii_on_the_entire_two_nearly_active_curvature_slices_with_their_directed_true_areas.py",
+      "04d761d81fad91aff537748e7e9da694e7a6c437"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "Bound both true endpoint Hodge matrices and every integer marking on the complete thick 208-piece torus; locate the true period pressures on the distinct compact parallel world",
+  "subject": "Recover every one of 3971 exact original signed-curvature addresses by round-trip decoding, then continue only their stable differentiated control nets",
   "additional_previous": [
     [
       16261019652,
@@ -869,12 +881,20 @@
       "6e9eadf6cd3ccd322783c89bfd43db944a1506b461032ffd8cf99afcfda31781"
     ],
     [
+      16264536422,
+      "9cb205e405591320c3e2db5fb1fe4b174015d87bcf6ebd234511adbf2f6eda0f"
+    ],
+    [
       16266861090,
       "34ad34eb97bdb104d28cd4365f9dbd57a46297e59b65408611d4e2c64beb9985"
     ],
     [
-      16268891291,
-      "608febf20456644783a5de477e982389968e4bb622e66ab234db3e5c78aa124f"
+      16268387149,
+      "aad7cd1605e8a56b4385ea47c36c0a89cdd5d7fe32915a04190641fd60d4b4db"
+    ],
+    [
+      16270105925,
+      "8e03c20a1cfca9dd0cfc95d2ae1fdfc7acb8bcc1f71453ae746d28c8651a0b95"
     ]
   ],
   "restore_members": [
@@ -886,7 +906,10 @@
     "exactly_anchored_material_shears_and_one_endpoint_midpoint_tensor_on_the_positive_physical_pairs.npz",
     "actual_world_endpoint_strains_curvature_pressure_and_the_registered_endpoint_mean.npz",
     "actual_endpoint_physical_controls_after_all_time_peak_feedback_and_true_area_derivatives.npz",
+    "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
     "true_area_preserving_parallel_torus_schedule_and_one_positive_common_density.npz",
-    "time_localized_ambient_second_jet_controls_on_the_actual_area_normalized_parallel_torus.npz"
+    "complete-terminal-physical-integrals.txt",
+    "complete-terminal-parallel-regularity-across-every-actual-cell.json",
+    "remaining-focused-terminal-cells-at-the-signed-parallel-thresholds.txt"
   ]
 }
