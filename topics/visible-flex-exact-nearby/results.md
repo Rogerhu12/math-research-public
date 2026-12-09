@@ -5,6 +5,16 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 
 
 
+## 2026-12-09 18:00：全部history的完整八组与原连续经向新谱隙
+
+- **[同物理中纬的全部真实history](notes/2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.md)** 3a4a444f/源503b1193已成。G(t,s)=Z_t*JZ_s保mean、双时间及所有中角；√ztzs SS/SN/NN范<9.017828/2.851008/.901353，双正则槽投影尾<163.263/51.616/16.319除(K+1)。完整≥2次反应经精确双Duhamel、两实际flat脚泄漏和原全G平滑计价；130真种子/prefix/adjoint和真正弱残差接口已成，实际读数继续。
+- **[完整八组外部](notes/2026-12-09-e68bc6c3-R634-complete-eight-group-midpoint-exterior.md)** 62c749b5/ea749435、源022e97bd，ordinary从45000开始。原91313迹消29346=14676正+14670负，已包含旧14942并再消14404；当前最小完整有限维 **61970=61967慢迹+原三控制**。F>.020D_w²/F>.001I，raw外部逆<50、R619图范<51.091535。另一完整方案余62181，raw<14.286。同原两帽/双时间/mean/原无限P、两mixed臂和所有控制规范phase一并保留；两套不混阈。
+- **完整CI和root独立审计全过**：run48363699877/job148516834612/art16314263268。32正主元、49ordered矩形、四实际清单与两JSON六SHA256逐byte相同，source也核。root读取wf的实际六cuts纠正独立报告接口后摘要一致；原strong第三y仅显示笔误已修，Q160输入及结论无变。当前余61970自身逆尚未给出。
+- **[原完整355连续子系统的新谱隙](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)** c127bb40/收据aa6bc5a4实成。run48342800994全24lower/旧upper/公共端部通过，unprojected与rank2均8773827负数=halfDimension，两原源reserve全过。原B4完整逆≤1e8，含全部连续径、两帽/mean、16ηκ/双gauge；再入原pulse/真phase，R618产品逆<6.430679e8，held<6.435029e8。原Gauss指定源unheld<7.104796e−10、held<7.158933e−10，仍原R596全集与原σ定义，两个非零q源保。它不代61970全有限逆。
+- **[局部Darboux补偿](notes/2026-12-09-e68bc6c3-R633-local-compensation-for-the-actual-darboux-tests.md)** c6cd7bfe已证明两原分部式、全部[qτ]边及cut过渡、正权投影的合法性与高返回、flat连接项和typed行列式导数。原P6导跳不能直接充H−1测试，换C²V仍须全盒价；不声称uniform数门已成。
+- **新闭高列真实回代已经完成**：run48353309315全7job、四normal/transposed参考响应；内部I/P6两端全价和同源ZH已成。[同场完整账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)追加62b9ddc2/99902dd1。真G#减设计反应两ray已分正负，仍需真实X/Y/同连续Z/六原低物理行与phase的联合后验；低ZX实小，不能假设抵消高ZH。四低native动作已双成、六低实体行已投。旧S/source/y不转赋。
+- 最新root亲读actualpull17:40:00.593011367Z@e4cad6b70ff8667e1eb2cbe2cd052809c785b63f，两README原同；新c全部25次和BK7次逐次原记录见台账。**余61970自身逆、uniform强Gauss球、完整raw零/aux消除及同一固定g全时族的双真开握/可见/全Euclid/reach门继续。**
+
 ## 2026-12-09 17:04：完整七组外部与新C²场的原物理观测
 
 - **已证明 [材料/光学联合七组外部](notes/2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.md)** ac3f6f2d/de66029b，源24814b34。原91313慢迹的完整Schur可消14942=7477正+7465负，旧11377真包含、新增3565；当前最小剩 **76374=76371慢迹+原三控制**。全部双帽、双时间、角mean、原无限P、两mixed臂及ηκξ/双gauge/phase不删。完整7×7有F>.020D_w²与F>.001I，raw外部逆<50、R619图范<51.091535。另有剩76396、raw<14.286的较强方案，不能混用各自阈或把外部逆赋给余finite。
