@@ -35,3 +35,9 @@
 按 primitive projective line 的最短格向量计数并作 tame block 的平方和，得到所有深度 primitive wild 角色的真实线性临界值标记上界 log(C log(2p))/log p，趋于零且与深度无关。所控制的是原线性 CM 扭曲，未把它换成仿射 Kummer 分子。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 16:30:20 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9f06c340cba66a7d21fd79f0cf31d4e20099007a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1543补证：原仿射 Kummer 角色的整径向同余
+
+在真实 V_j 上保留 p 导子，用 forward Poincare isogeny 和 norm 张量将标记成本准确压为 D_j/2+a。完整加法群环的两个实际 smoothing 给 radial values 相邻差被 p^{2(j-h)} 整除；e=0 的双 smoothing 消去 augmentation 项并给 min(j-1,2(j-h+1)) 的下界。未使用非整 character projector。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
+
+实际同步：2026-12-09 16:30:23 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3beec072b20d7984e75abeda1344c4ec799fdbc0**；相对前次已读提交，根 README 与本课题 README diff 均为空。

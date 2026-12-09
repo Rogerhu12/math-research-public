@@ -101,3 +101,5 @@
 2026-12-09 16:30:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：原仿射 Artin 临界值的分子界。真实 Y_n 上 old-prime 分母逐项控制为固定常数乘域度，使用未拆分整 norm 收缩、固定平滑与实际 Euler；函数方程和凸性给出复值界，再由二次代数性与乘积公式得到标记分子界。与上一条合成实际有理商的双边估计，仍保留随域度增长的余项。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:30:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：任意深度单个反分圆 torsion resolvent 的统一界。按 primitive projective line 的最短格向量计数并作 tame block 的平方和，得到所有深度 primitive wild 角色的真实线性临界值标记上界 log(C log(2p))/log p，趋于零且与深度无关。所控制的是原线性 CM 扭曲，未把它换成仿射 Kummer 分子。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:30:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：原仿射 Kummer 角色的整径向同余。在真实 V_j 上保留 p 导子，用 forward Poincare isogeny 和 norm 张量将标记成本准确压为 D_j/2+a。完整加法群环的两个实际 smoothing 给 radial values 相邻差被 p^{2(j-h)} 整除；e=0 的双 smoothing 消去 augmentation 项并给 min(j-1,2(j-h+1)) 的下界。未使用非整 character projector。完整源稿已逐字收录正式证明。
