@@ -1,5 +1,5 @@
 {
-  "entry": "complete_geometric_coverage_of_the_frozen_metric_world.py",
+  "entry": "select_sections_at_their_own_physical_initial_diameter.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1029,17 +1029,33 @@
       "topics/visible-flex-new-mechanism/scripts/r940_move_the_whole_periodic_world_against_one_frozen_embedded_reference_with_two_periods_three_harmonic_magnitudes_and_covariant_focal_constraints.py",
       "8352c837d5476fb2e0d73c8dd4c82de4ba50b85e"
     ],
+    "time_dependent_material_clocks_of_frozen_section.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_the_material_clocks_of_every_physical_time_against_the_same_embedded_torus_metric_and_certify_the_actual_new_landmark_images.py",
+      "0f162d77f6f93e91423e6a5e2d3f6e52f08da426"
+    ],
+    "select_sections_at_their_own_physical_initial_diameter.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_screen_reference_sections_by_their_own_initial_diameters_and_fit_only_actual_admissible_torus_metrics_to_the_registered_world.py",
+      "67bc7873c649b2ef8e99de8d5f11507a5986fc34"
+    ],
     "complete_geometric_coverage_of_the_frozen_metric_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_check_the_actual_interval_radius_of_the_frozen_reference_period_corrected_world_before_covering_all_of_its_dynamic_two_foot_boxes.py",
       "00c8531be2a9e76a17bcd191a40751bb8f77d25e"
+    ],
+    "section_chord_integrable_bending_branch.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_continue_from_an_exact_embedded_section_metric_by_a_physical_chord_constraint_and_a_second_order_integrable_world_correction.py",
+      "911e5a3b80f728ad4438171ce523bd6db7dbd88c"
     ]
   },
   "previous": [
-    16309921807,
-    "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
+    16311551885,
+    "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
   ],
-  "subject": "Check the changed 128/256 physical world against its own true initial diameter at every time, retaining all unresolved addresses",
+  "subject": "Test each new fixed reference section at its own true initial diameter and move one comparison chart for the five-clock world",
   "additional_previous": [
+    [
+      16309921807,
+      "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
+    ],
     [
       16309951168,
       "682d217365fd3a77afa58f5d762ea18141eb85451993809e7c39f60403473341"
