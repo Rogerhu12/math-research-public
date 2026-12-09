@@ -72,3 +72,5 @@
 - [R1491](results/R1491-a-thick-two-window-sphere-with-exact-mirror-balance.md): one exact closed two-window receiver has a true equal-meridian root,continuousD<3.185143858,material>.20649575D andreach>=.319 onthe SAME parameterbox;fullnormal-tubeproof andoriginalcompletebudgets included. Fixedg/image-changingmovie remainsopen.
 
 - [R1489](results/R1489-closed-inverse-angle-spheres-with-exact-rank-one-remainder-and-tubes.md): global analytic actual positions with exact rank-one Gram excess;SAME R1484mother hasfull-time reach>=.772 forpuree<=.04/mixede<=1/32. Fullpole/normalmapproof,4correctedcovers andalloriginal36cases retained;common-g macromovieopen.
+
+- [R1490](results/R1490-actual-bf5e-ruling-response-with-independent-rim-poses.md): SAME actualBF5E nonradialrulings detecteverycompactradialmetricvariation,evenwithindependentrimposes/clocks;strictwordwitnesses and128-bitall-angleweak-responsebound. Newcapshapes/fullBVP remainopen.
