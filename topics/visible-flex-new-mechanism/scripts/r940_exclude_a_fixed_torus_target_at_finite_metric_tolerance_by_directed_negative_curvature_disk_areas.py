@@ -77,7 +77,8 @@ class Metric:
         self.B=z['base_tensor'];B=np.array([[a(x) for x in q] for q in self.B],object)
         # The source eigensolver reads the lower triangular half.
         B[0,1]=B[1,0];self.S=roots(B)
-        self.R0=np.array([[float(x.mid()) for x in row] for row in self.S]);self.d=br['density']
+        lam,V=np.linalg.eigh(self.B);self.R0=(V*np.sqrt(lam))@V.T
+        self.S=np.array([[hull([self.S[i,j],a(self.R0[i,j])]) for j in (0,1)] for i in (0,1)],object);self.d=br['density']
         self.freq=[(i,j) for i in range(4) for j in range(-3,4) if 0<i*i+j*j<=10 and (i>0 or j>0)]
         self.alpha=float(sm['common_scale'])
     def rough_centers(self,n=251):
