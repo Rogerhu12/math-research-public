@@ -129,3 +129,5 @@
 2026-12-09 16:48:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1547补证：原参考的整有限差分与同一表的两个准确 Fay 模式。实际 meromorphic division trace 将 d^{b+1}J_d(P) 写成有限次多项式，整数有限差分回到原J且原residue仍为1；U(0)=0可再降一阶。完整completed Fay恒等保留两个不同CM尺度，六单位投影准确给两列；原DG模式及全部残余simple-pole行都明确，未用逆Vandermonde或换掉原首槽。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:48:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1548补证：整 norm 的 inflated 障碍与下半线性塔。真实 R_(2n) 给 Bockstein 的整 cocycle 公式，corestriction 把全部 inflated 阻碍压到p^{n-1}的一位；对来自第k层的实际decomposable mixed项给p^{min(n,2(n-k))}整除，下半塔全消。未把一般 Hochschild–Serre mixed 项当成这些乘积。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:48:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1548补证：共轭首列直接进入原单点域的乘法 Kummer 群。以原共轭Kummer首列和输入真CM角色构造cyclotomic中心，紧支cup目标为两个真实local-unit坐标。其核单射进Y本身的严格普通Kummer群，含free rank≥b_p-1且无e_p(R)损；ordinary两单侧degree p^n域各自成立。原同标核上全部decomposable norm tests又精确读取这两个单位方向，顶层integral transfer无p损。完整源稿已逐字收录正式证明。

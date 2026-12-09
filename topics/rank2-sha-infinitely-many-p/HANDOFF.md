@@ -35,3 +35,9 @@
 真实 R_(2n) 给 Bockstein 的整 cocycle 公式，corestriction 把全部 inflated 阻碍压到p^{n-1}的一位；对来自第k层的实际decomposable mixed项给p^{min(n,2(n-k))}整除，下半塔全消。未把一般 Hochschild–Serre mixed 项当成这些乘积。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 16:48:14 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **adec6b3dce36caea6eb1a200554333e79cabb958**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1548补证：共轭首列直接进入原单点域的乘法 Kummer 群
+
+以原共轭Kummer首列和输入真CM角色构造cyclotomic中心，紧支cup目标为两个真实local-unit坐标。其核单射进Y本身的严格普通Kummer群，含free rank≥b_p-1且无e_p(R)损；ordinary两单侧degree p^n域各自成立。原同标核上全部decomposable norm tests又精确读取这两个单位方向，顶层integral transfer无p损。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
+
+实际同步：2026-12-09 16:48:17 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **473d1ff9771da815a22cfa9e72aefb5d97217137**；相对前次已读提交，根 README 与本课题 README diff 均为空。
