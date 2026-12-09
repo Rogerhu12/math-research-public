@@ -1,0 +1,72 @@
+name: Continue the true 148th cap at the physically free curved birth and the required polar trace
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-continue-the-148th-double-lid-in-an-open-curved-entrance-space-with-the-required-polar-component.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 145
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_148th_double_lid_with_the_curved_birth_free_and_the_whole_flat_polar_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r940_load_the_entire_pairwise_rolling_metric_with_the_physical_and_harmonic_foot_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enforce_the_entire_true_flat_polar_component_in_the_normalized_harmonic_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_curved_birth_strip_of_the_nonround_high_excess_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_every_radial_knot_and_the_true_angular_curvature_of_the_single_active_lid.py
+            /topics/visible-flex-new-mechanism/computations/20261209-continue-the-148th-double-lid-in-an-open-curved-entrance-space-with-the-required-polar-component.json
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_only_the_returned_joint_double_lid_for_the_intrinsic_disk_branch.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_only_the_latest_moving_harmonic_lid_on_a_family_of_shallower_stationary_closed_shells.py
+            /topics/visible-flex-new-mechanism/scripts/r940_vary_the_true_single_moving_cap_over_its_stationary_shell_at_the_fixed_thick_high_excess_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_smooth_both_signed_rigid_motion_lower_bounds_by_quaternion_log_trace_exp.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_complete_gram_in_the_solved_harmonic_chart_and_both_full_material_motion_signs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_true_harmonic_orbit_centroids_and_both_rigid_motion_signs_on_the_103rd_outward_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_true_rolling_geometry_to_the_material_independent_harmonic_disk_on_the_latest_double_lid.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_double_lid_complete_world_and_radial_tensor_with_its_own_diameter_and_two_cap_clearance.py
+            /topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_full_orbit_metric_on_the_actual_registered_high_excess_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_and_differentiate_its_area_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_77th_lid_on_both_banks_with_the_returned_material_chart_and_richer_world_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_both_material_coordinates_of_the_actual_77th_outward_world_at_its_frozen_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_finite_high_excess_annulus_with_a_free_pose_and_its_own_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_material_marks_of_the_first_finite_high_excess_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_actual_high_excess_annulus_at_finite_amplitude_and_fit_all_three_metric_entries_on_its_world.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the one paid high-excess reference
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48303880953
+          name: actual-high-excess-outward-lid-48303880953-1
+          path: parent-reference
+      - name: Restore the actual latest physical double-cap parent
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48346932303
+          artifact-ids: 16309350926
+          path: physical
+          merge-multiple: true
+      - name: Test the new whole-curved-entrance world and evolve its actual physical coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          test "$(gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16309350926 --jq .digest)" = sha256:1efe04367a57735378dbe4789bf27bdb8b3534b3866d604459114e84b85a7169
+          python -m pip install --only-binary=:all: numpy scipy osqp python-flint
+          python -u topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_148th_double_lid_with_the_curved_birth_free_and_the_whole_flat_polar_clock.py topics/visible-flex-new-mechanism/computations/20261209-continue-the-148th-double-lid-in-an-open-curved-entrance-space-with-the-required-polar-component.json parent-reference/actual-high-excess-outward-lid-and-unmatched-linear-fields.npz physical/actual-moving-double-lid-with-its-full-harmonic-orbit-pair-pressure.npz fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-double-cap-free-at-the-curved-birth-and-with-the-required-full-polar-trace
+          path: fitted/

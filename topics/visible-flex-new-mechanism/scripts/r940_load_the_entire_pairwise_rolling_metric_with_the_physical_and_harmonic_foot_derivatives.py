@@ -59,6 +59,15 @@ def pressure(mesh,N,m,v,ref,p,co,base,cfg,need_grad):
     radii=np.r_[np.geomspace(.001,.06,14),np.linspace(.075,.955,17)]
     az=2*np.pi*(np.arange(nt)+.271)/nt
     z=(radii[:,None]*np.exp(1j*az)).ravel();x,err=inverse_marks(inv,z)
+    if cfg.get('refine_orbit_foot',False):
+        for _ in range(9):
+            y,dx,dy=inv.at(x);e=y-z
+            if abs(e).max()<2.e-13:break
+            det=(dx.conj()*dy).imag
+            if min(det)<=0:raise ArithmeticError('local inverse orientation')
+            x-=((e.conj()*dy).imag+1j*(dx.conj()*e).imag)/det
+        err=float(abs(inv.at(x)[0]-z).max())
+        if err>3.e-11:raise ArithmeticError('local inverse residual')
     w=branch.state(ref,cfg,base,np.maximum(abs(x),1.e-13),np.angle(x));F=w.evaluate(p,co)
     _,ux,uy=inv.at(x);t=np.angle(x);basis=z/abs(z)
     a=(np.cos(t)*ux+np.sin(t)*uy)*basis.conj()
