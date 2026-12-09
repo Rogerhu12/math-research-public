@@ -89,3 +89,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.232：共同整Hecke格及两原Coleman原函数
 
 [完整证明](results/R57-two-hundred-thirty-second-supplement-simultaneous-integral-hecke-operations-on-the-angular-tangent-and-the-two-coleman-primitives.md)。W°的真两good-prime Gaussian CRT给任有限p窗口的nilpotent整校准；原p L_d=(0,−24εD)且严格杀nilpotent，只有reference可由此保证unit。减去该原holomorphic项后的primitive先由Coleman证明dagger，再以全r shell估计证cusp整；未修正p^(2k)项最终价v_p(D)−k。固定Qi seed及完整good-Hecke gcd公式定义同一Z_d,t(n)，在p|n精确给log Z(n)/Z(n/p²)并保原全深等价。root全文actual17562B读；原NV仍开。
+
+
+## R57.231：固定一次辅助字符后的跨惯p精确代数倍数
+
+[完整证明](results/R57-two-hundred-thirty-first-supplement-a-fixed-algebraic-multiplier-for-the-original-signed-derivative-across-inert-study-primes.md)。四个实际源及代数向量固定后，真实cross-series的T²项给moving-balanced首导平方=固定非零Qbar常数×原首导平方。公式保complete中央值、两mass及同源old local J ratios；study计数、phase、signed division和companion masses精确相消，原零不作分母，137反射只改符号。跨p阈值为固定有限place排除，未偷换Finis量词。proper只是原同一tensor line的倍数，未给目标非零。root全文12167B读。

@@ -114,3 +114,8 @@ R229已覆盖每个大惯study p，三个固定t之一保证真正overconvergent
 ## 固定单Y数列与完整研究prime条件
 
 R232给原single-Y Z_d,t(n)及实际dagger原函数，每个惯p的全深必要充分条件仍精确保原D。Hecke nilpotent校准已知且被两个target杀掉。须利用原weight-two产品/指定proper几何给真正非零，或把两prime类型条件放进同一有效全处论证；单个数列的低height、无限Kummer rank、每处radius或coherent有限Frobenius多项式未自动提供代数性。split研究p的同Z过滤及低层/非奇异指标的pole正在完整核对，未把惯p norm-one单位事实借给split两处。
+
+
+## 固定代数倍数之后所需的非齐次关系
+
+R231已经将一次选定u的balanced首导平方与原首导平方按同一非零代数常数、跨所有大惯p比较。所有pure characters仅作直和重排，每个target仍同ω⊗ω线；未知共同标量并未消失。须找到与已证明非零的实际mixed/参考周期之间的非齐次关系，且所用系数真为代数。普通MW logarithm、Poincaré混合提升和p-adic height应分别完整识别；不能把任意p-adic splitting系数放进analytic subgroup theorem的代数关系前提。

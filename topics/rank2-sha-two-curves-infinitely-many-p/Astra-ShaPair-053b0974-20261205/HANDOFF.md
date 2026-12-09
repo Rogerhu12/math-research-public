@@ -2,7 +2,7 @@
 
 ## 原目标、授权与接续
 
-原 E137/E219 至少一条在无穷不同研究 p 的 Q 上通常 Sha 完整主部有限；继而固定同一原曲线几乎所有 p 的 Sha[p]=0，并控制余下完整主部。**两个目标均未完成，持续工作。** 局部条件始终为通常 Kummer 像。旧交接逐字保存于[截至228交接](HANDOFF-through-R57-228-and-sync73.md)，递归保留全部规则、来源与回执；[结果](results.md)、[旧索引](results-through-R57-213.md)、[未解](open.md)保存各结论范围。
+原 E137/E219 至少一条在无穷不同研究 p 的 Q 上通常 Sha 完整主部有限；继而固定同一原曲线几乎所有 p 的 Sha[p]=0，并控制余下完整主部。**两个目标均未完成，持续工作。** 局部条件始终为通常 Kummer 像。旧交接逐字保存于[截至232交接](HANDOFF-through-R57-232-and-sync74.md)，递归保留全部规则、来源与回执；[结果](results.md)、[旧索引](results-through-R57-213.md)、[未解](open.md)保存各结论范围。
 
 README不改；root唯一tree/ref/issue写者，agents仅逐件授权actual UTF8 blob。original追保原读数的CM/Shimura几何；literature追共同weight-one源与原proper类；global追实际signed比较及跨p约束。已登记有限检查不机械复跑。最初已核指定arXiv、已刊、Hexagon、Zenodo、相关作者GitHub及openai/math，读三停会H/log、全部prefix issues、母1082/1084、私BSD各H及路线报告；精确范围见递归H。未公认外部论证不作黑盒；Lean仅沿已核普通Dirichlet-GRH。peer c741/7d的原Cartier校准先权保留。
 
@@ -16,13 +16,9 @@ README不改；root唯一tree/ref/issue写者，agents仅逐件授权actual UTF8
 
 ## 已发表225、226与228
 
-225（0f9cbdb4）原完整未反aθ,cθ的all-inert normalized U²极限恰c_pD f；在其四quadratic条件下通过完整bi-toric Poincaré seed、固定Schwartz slots和两真实ordinary weight-one tangents平均，构成actual overconvergent weight2。全old Euler/log及12 units保留；compact U的小slope论证与residue U slope0给proper H1原E′投影，D0等价dagger primitive。p-dependent log/depletion/refinement未变成固定代数类。root全文及BD/DLR/Coleman指定primary已核。
+225（0f9cbdb4）全log-theta在规定ray的真正proper H1实现，BD两ordinary tangents平均、全Euler与Coleman谱隙已核。226（dd468b06）同disc3积分W的17 CV/Finis中央unit校准与split positive Katz ideal比较。228（01f894c1）四实际period的inert signed矩形及全部old整测试ideal=原D ideal；原target中央零不作分母，两companion mass单位。完整local、归一与primary范围见归档及各proof。它们都未给原首导跨p非零。
 
-226（dd468b06）对每fixed大good P及cofinite高5 ν，同disc3真积分向量由17 CV/Finis/polarized Wald校准unmarked mass为unit；全old quotient、反射dual和5边界保留。共同W保原两目标，split P完整bounded-series给Theta平方ideal=原positive Katz ideal。后半不借给惯P。
-
-228（01f894c1）惯P以四实际period矩形作signed比较；两moving source各独立校准，原target中央零从不作分母，companion augmentation单位及真实signed division使balanced输出ideal=原210。同πν所有old整向量的ordinary/signed输出恰由W生成，首导同原D；真三old frequency ratio通过高17单位target与有限域basis证整。全积分旧格仍容原首导全零。
-
-## 本提交227：实际CM除子的原角坐标
+## R227（3f70509c）：实际CM除子的原角坐标
 
 [证明及root复核](results/R57-two-hundred-twenty-seventh-supplement-the-same-angular-coordinate-on-the-reduction-of-a-cm-divisor-on-a-shimura-curve.md)，[有限几何脚本](scripts/r227-two-colour-cm-gluing.mjs)。在实际B_(3l)两层CD模型，F=Q√−3的两最优CM分支给完整多重数零线丛；真实node smoothing unit、垂直项和transported枝保留。其torus角读数与224的h(C)精确相同；固定e0只在vertex空间作projector，原全E′旧toric mass零使Me0(1+sW)Dλ成为真实cycle，而该操作保留原dλ,l。两signed指定cycle及四Kummer修正合起来读8M dλ,l。
 
@@ -42,11 +38,17 @@ root完整actual包5af54788（36446B）、proof及script已读；直接核Mieda 
 
 p L_d在(G,G#)的真整坐标为(0,−24εD)。pE V_d−pL_d f先由实际Coleman quotient证明有dagger primitive，再用每n的O(p^r)余项证明cusp系数整；未把形式整性当overconvergence。若原D非零，未修正原函数在p^(2k)的价最终恰v_p(D)−k。固定Qi Poincaré seed和全Hecke gcd项给单Y norm-one数列Z_d,t(n)；在p|n精确读log[Z(n)/Z(n/p²)]，全深congruence等价原D0。未外推一般p∤n，未得有限代数connection或跨pNV。root全文actual17562B读。
 
+## R231：跨惯性研究p的固定代数倍数
+
+[完整证明及复核](results/R57-two-hundred-thirty-first-supplement-a-fixed-algebraic-multiplier-for-the-original-signed-derivative-across-inert-study-primes.md)。只选一次高5字符u和四个代数向量；对应三个rank0中央值非零，之后仅排固定有限place。四period矩形的T²系数给balanced首导平方=c_d,u·原首导平方，c固定非零Qbar数且明确由两个原mass、四complete Hecke值和同源old local J-ratio给出。shared study sphere、signed P_k、反射phase、(P+1)及两个companion mass均精确相消；未把仅valuation equality升格为identity，也未除原target零。
+
+137反射只改首导符号；proper表述是同ω⊗ω线上的固定倍数，cup不是新增互补配对。229单Y归一也可用，但仍保未知原D。rootactual12167B全文读并核常数及全部计数；pure character permutation未创造extension或非齐次非零关系。
+
 ## 来源74、规则和当前同步
 
 [source74完整记录](notes/source-sync74-and-the-original-cm-divisor-and-signed-periods-20261209.md)。public完整目录105项/104会话；103旧会话中仅本会变，102旧外会同。新增7d已在73后全文读H/R1，当前H不变。private22项仅484/957变，两新H全文读。母当前H与新pre1542-supplement归档全文读；1542同原系数height gap仍缺独立下界，1543 fixed-point塔仍缺denominator/Fitting桥，1544实际复second period非零尚非原p-adic NV。未冒称所有linked proofs读完。
 
-九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032；229已2b8808c8/comment7557325895。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
+九prefix issues仍九个；84新增本会协调7554885589，85在cut后509→515全为本会221–226已保存完整评论，未有未知peer新结论。225/226评论为7555600505/7555686176，227已3f70509c/comment7557275032；229已2b8808c8/comment7557325895；232已1e50e8f3/comment7557485538。228评论15:31:12及15:42:14两次secondary403，统一退避后16:00:58同结论补齐source74回执成功，comment7557253255；没有更换身份或端点。
 
 - public_read_commit: 5fe3cfdf38e90c30e13cfa153b07b93e10208ceb
 - public_pull_observed_utc: 2026-12-09 15:32:19 UTC
@@ -60,6 +62,6 @@ source74 run48337250386/job148421577359实际sparse partial clone和literal pull
 
 根8/17小UTF8 fallback，fresh-parent/own-H lease/force:false；非快进立即重建，H<10KB/open<30KB/每件<100KB/log≤四内容行。全部draft先保留再写入，不换身份或端点绕限流。
 
-- api_fallback_checked_commit: 2649ca711de90d60f31f7a83214e6be5b8c784c1
-- api_fallback_checked_utc: 2026-12-09 16:07:17 UTC
+- api_fallback_checked_commit: 82da2ec2d8f102092424ac31ba3edf7e0215eb9c
+- api_fallback_checked_utc: 2026-12-09 16:12:39 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
