@@ -1,0 +1,66 @@
+name: Evaluate the four original low-material parameter and reaction observables
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-material-skew-observables.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_parameter_and_field_skew.py
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48253021863
+          artifact-ids: '16259793483,16260852145,16260896869'
+          path: ${{ runner.temp }}/material
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48268854733
+          artifact-ids: '16266371545'
+          path: ${{ runner.temp }}/material
+      - name: Certify the two separate material sectors and every original active coordinate
+        run: |
+          set -euo pipefail
+          python "$PHYS/r623_parameter_and_field_skew.py" "$RUNNER_TEMP/material" "$RUNNER_TEMP/result"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/result/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parameter-and-field-skew-readers-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
