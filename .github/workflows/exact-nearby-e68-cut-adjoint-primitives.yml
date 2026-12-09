@@ -1,0 +1,76 @@
+name: Price continuous radial defects of the recovered cut adjoints
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-cut-adjoint-primitives.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '4'
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        side: [south, north]
+        group: [0, 1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48171659202
+          github-token: ${{ github.token }}
+          name: original-material-sweep-inputs-48171659202
+          path: ${{ runner.temp }}/retained
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48191925756
+          github-token: ${{ github.token }}
+          name: physical-cut-adjoints-${{ matrix.side }}-48191925756
+          path: ${{ runner.temp }}/trial
+      - name: Read current rules and freeze signed model
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          cd "$RUNNER_TEMP"
+          echo 'e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7  retained/common.zip' | sha256sum -c -
+          unzip -qo retained/common.zip
+          tar xf common.tar
+          for i in {0..23}; do
+            (cd "banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            d="high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then d=spline/spline-high-border-0-47937527657; fi
+            (cd "$d" && sha256sum -c hashes.txt)
+            (cd "spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+          done
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Integrate signed primitives of the stored literal fields
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/result"
+          python "$RUNNER_TEMP/science/material_terminal_cut_adjoint_primitives.py" "$RUNNER_TEMP" "$RUNNER_TEMP/trial" ${{ matrix.group }} 3 "$RUNNER_TEMP/result/primitives-${{ matrix.side }}-${{ matrix.group }}.npz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: continuous-cut-adjoint-${{ matrix.side }}-${{ matrix.group }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7
+          if-no-files-found: error
