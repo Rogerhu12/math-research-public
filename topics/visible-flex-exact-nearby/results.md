@@ -124,3 +124,13 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - [所有南355迹的全频辅助pressure](notes/2026-12-09-e68bc6c3-R623-fourier-weighted-pressures-for-all-southern-material-traces.md) **57291e4e**：同原208P4，无新PDE，23块/真rootpad/mean六核<17.175049/17.175049/17.431964/17.431964/.000265224495/.000265224628；可观测μ另保。
 - [两翼完整有号票](notes/2026-12-09-e68bc6c3-R623-complete-material-pressures-on-both-positive-wings.md) **c36241b6**和[全355共同Bernstein](notes/2026-12-09-e68bc6c3-R623-common-bernstein-bounds-for-the-complete-material-pressures.md) **405bdea6**：原signed center配真实对应high/355列，6权/403输出/mean全保，完整细档35Σ双翼单位平方四档<.000053458/.000062368/.000059426/.000070394。参数phase/skew另接，未称完整S已过。
 - [固定Dirichlet帽和真实conormal卷积](notes/2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md) **9020eafd→6fe72e91**：原帽/两DtN/北η/未知传播全保，真signed卷积后cut2.430166e−14/3.141865e−14；完整G_r<1.466416e−13、held H1<7.10479e−9，未计七区局部新源。
+
+
+## 12:48：共同全源、完整标量费与全序北核
+
+- **已证明 [512原单元的完整共同弱源](notes/2026-12-09-e68bc6c3-R628-common-weak-source-on-seven-meridian-intervals.md)** 4b08e6cd；32独立分片/原四pilot、15086真交片及原3607格补集均保，[收据](notes/2026-12-09-e68bc6c3-R628-seven-interval-source-receipt.json)2c481427。与原同Dirichlet两帽合并，全部原允许集Gr<1.128753e−13、δξ<7.03082e−9、u H1<5.52976e−9、held<5.55508e−9。
+- **已证明 [完整不确定scalar材料源](notes/2026-12-09-e68bc6c3-R623-the-complete-uncertain-scalar-material-source.md)** fca6afce。原整负/两正翼/两个真薄root及普通/Z同账，A两ray费<.000060415662/.000652650210、B<.000061851554/.000665575695，scalar层保原两号；active/encoded/phase/skew仍独立待并。
+- **已证明 [实际北core全部有序相对Cayley及扩大中转](notes/2026-12-09-e68bc6c3-R624-all-ordered-northern-relative-cayley.md)** 6e8550f0→de639272。原同高mask J2^22/24/26负余>.1051/1.2545/1.6958，19门三次独审；源6b1a0df0新增23门。所有中转≥4096、观察J2^24/26仍负>.7146/1.1558；中转≥16384、观察J2^22/24/26负>.0661/1.2152/1.6564。Σ自伴与双有向fractional乘子、逆路径反序、全真缝均保；外部低返及真正全边值逆不由此代替。
+
+
+12:50 同一原允许集的stencil比较场吸收已实算成功（源50274e3f，run48300654656/art16283469403）。原actual T的Q/cubic/mixed与真帽/phase均保，(B_b−B_A)e及新Z单付后，完整Gr<9.902945e−14、δξ<6.221780e−9、u H1<4.897220e−9、held<4.919618e−9。原32科学全部复用，λ=0逐五控/三层/两权回归过；两个较窄导数选择集合仍另列。新正式推导紧接发布，真实T1与细Z轻核继续。
