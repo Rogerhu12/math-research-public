@@ -88,10 +88,10 @@
     "independent-new-Cauchy-cap-witnesses.npz"
   ],
   "await_actual_parent": {
-    "run": 48197626254,
-    "trigger": "e64f5d4a520ecedea20b0966c538e032b3095ccc",
+    "run": 48210193741,
+    "trigger": "65b2e71510e6416c398284ecfae523c07f78e258",
     "run_attempt": 1,
-    "artifact_name": "actual-true-joint-diameter-world-48197626254-1",
+    "artifact_name": "actual-recovered-joint-diameter-pair-48210193741-1",
     "world_member": "actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz",
     "comparison_member": "actual-complete-fixed-core-comparison-chart-and-metric.npz",
     "summary_member": "actual-true-joint-XIQgD-summary.json",
@@ -106,10 +106,10 @@
       "receipt.json"
     ],
     "expected_immediate_parent_world_sha256": "12c81266b5ad0f5c8ba059f7c68a7da9bb1e592d0bc33cabb6d853071266d12e",
-    "minimum_total_world_steps": 28,
+    "minimum_total_world_steps": 34,
     "maximum_wait_seconds": 5400
   },
-  "scope": "Continue only the one actual original D/r parent 48197626254 and its exact paired XYZ world, comparison map, global radial tensor and D/r values. No earlier direction, accepted step, failed-trial extraction or Cauchy data are rerun. Every attempted direction is physically repriced on the complete retained bank before any comparison-map, SPD or curvature gate. Mandatory current Cartesian-bin focal representatives and each attempted world's per-bin violating focal/ball/support feet enter the next finite proposal even if a comparison gate fails. Add exact uniform-cardinal vector second-difference SOCs of trust 1 for each raw Cartesian increment derivative xx,xy,yy, hence directional raw Hessian at most 2; retain all actual blended focal/remainder constraints. Keep all prior inverse/SPD/nonlinear acceptance gates, D decreasing only above 8.9, r rounded up from D/10. An independent 701 by 1429 grid with offset .371 prices the actual returned pair. The work is a finite numerical continuation, not a whole-tube or full metric certificate.",
+  "scope": "Continue only the one actual recovered sixth D/r state 48210193741 from failed original parent 48197626254 and its exact paired XYZ world, comparison map, global radial tensor and D/r values. No earlier direction, accepted step, failed-trial extraction or Cauchy data are rerun. Every attempted direction is physically repriced on the complete retained bank before any comparison-map, SPD or curvature gate. Mandatory current Cartesian-bin focal representatives and each attempted world's per-bin violating focal/ball/support feet enter the next finite proposal even if a comparison gate fails. Add exact uniform-cardinal vector second-difference SOCs of trust 1 for each raw Cartesian increment derivative xx,xy,yy, hence directional raw Hessian at most 2; retain all actual blended focal/remainder constraints. Keep all prior inverse/SPD/nonlinear acceptance gates, D decreasing only above 8.9, r rounded up from D/10. An independent 701 by 1429 grid with offset .371 prices the actual returned pair. The work is a finite numerical continuation, not a whole-tube or full metric certificate. The recovery changes only the representation of the inverse certificate and completes the missing final independent bank. This successor prepares every snapshot in a pending directory and publishes the pair manifest last. The inverse lower is always an exactly downward-rounded positive dyadic bound; it never changes the world, map or metric parameters.",
   "restore": [
     {
       "run": 48139897327,

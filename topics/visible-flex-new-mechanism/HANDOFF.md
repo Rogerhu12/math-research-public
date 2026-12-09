@@ -21,7 +21,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [真28物/61层](notes/2026-12-09-five-true-joint-steps-return-the-twenty-eighth-world-and-sixty-one-comparison-layers.md)：**48192062250/J147922182082**，5共同步均1/64；**物12c81266＋比较c1fe72ea/art16235467964**须整对恢复，931832独立误.215157、焦1.080832。六全步g曲率先拒、半步物焦也拒。D/r **48197626254/J147941443626** 第六snapshot逆界整数串>4300位失败：34物已写、66层/五历史仍旧。art16239785694原样保留；[唯一实际恢复](notes/2026-12-09-recover-the-saved-sixth-joint-state-after-inverse-bound-serialization.md)以dir005逐位α＋双state哈希补67层/g，exact下舍dyadic逆界、原物不动；只补原独立677×1451+.683，不重方向；恢复native **48210193741**（65b2e715）已启动。
 
-[完整试探覆盖后继](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)：**48203104036/J147960169023，trigger a5b5a538**因父failure停在restore、科学步skipped；恢复对返回后新启动；每试先全物理价再判Q/g、当前物理分区焦峰必入并保拒试各区坏足。原XYZ二差SOC T=1给全域方向二阶≤2T，非混合曲率证；48区、3000s/7方向、新701×1429+.371，原数据/方向不重跑。
+[完整试探覆盖后继](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)：**48203104036/J147960169023，trigger a5b5a538**因父failure停在restore、科学步skipped；配置已改只等恢复48210193741；新科学触发待取，逆界下舍＋snapshot预备后清单末发；每试先全物理价再判Q/g、当前物理分区焦峰必入并保拒试各区坏足。原XYZ二差SOC T=1给全域方向二阶≤2T，非混合曲率证；48区、3000s/7方向、新701×1429+.371，原数据/方向不重跑。
 
 [共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272，art16230161606/shared713ad11e**，4096矩形未决0，Gram<3.158060e−7、局部几何有余。其[真正残差下界](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)48197912919证>2.4440721172228e−10；精化低于此数须先改表示，旧1ppm上证仍真。
 

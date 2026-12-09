@@ -16,6 +16,20 @@ def emit(tag,**x):print(tag,json.dumps(x,allow_nan=False),flush=True)
 def save(path,x):Path(path).write_text(json.dumps(x,indent=2,allow_nan=False)+"\n")
 def load_npz(path):
     with np.load(path,allow_pickle=False) as f:return {k:np.asarray(f[k]) for k in f}
+def positive_dyadic_lower(value):
+    if not 0<value<=1:raise ArithmeticError("The actual inverse product is outside (0,1]")
+    for bits in (256,512,1024,2048,4096):
+        numerator=(value.numerator<<bits)//value.denominator
+        if numerator:
+            lower=Fraction(numerator,1<<bits)
+            if not 0<lower<=value or value-lower>=Fraction(1,1<<bits):
+                raise ArithmeticError("The directed dyadic inverse bound is invalid")
+            return lower,dict(dyadic_bits=bits,positive_certified_lower=True,
+                no_upward_rounding=True,strict_absolute_loss_below_two_to_minus_bits=True,
+                exact_product_numerator_bits=value.numerator.bit_length(),
+                exact_product_denominator_bits=value.denominator.bit_length())
+    raise ArithmeticError("The positive inverse bound needs a larger explicit representation")
+
 def worst_in_bins(points,values,count):
     q=np.asarray(points);xy=np.column_stack((q.real,q.imag)) if np.iscomplexobj(q) else q
     bins=np.clip(((xy+1)*count/2).astype(int),0,count-1)
@@ -148,6 +162,14 @@ def main():
         for a in (field.base.coefficients,field.coefficients,np.asarray(extra),target.parameter,np.asarray([D,r])):
             value=np.ascontiguousarray(a);statehash.update(str(value.shape).encode());statehash.update(value.tobytes())
         pair_id=statehash.hexdigest()
+        exact_lower=base_inverse
+        for c in new_certificates:
+            exact_lower*=1-Fraction(int(c["exact_Lipschitz_upper_numerator"]),int(c["exact_Lipschitz_upper_denominator"]))
+        lower,rounding=positive_dyadic_lower(exact_lower)
+        # Prepare every certificate string BEFORE writing a new physical
+        # file. No large exact-product decimal conversion is required.
+        numerator=str(lower.numerator);denominator=str(lower.denominator)
+        certificate_text=json.dumps(certificates);rounding_text=json.dumps(rounding)
         world=dict(parent)
         world.pop("actual_complete_comparison_bundle_sha256",None)
         world.update(free_world_coefficients=field.coefficients,complete_new_working_points=z[work],complete_full_material_bank=z,
@@ -158,32 +180,40 @@ def main():
                      new_world_steps_in_this_continuation=np.asarray(new_world_steps),
                      accepted_joint_XYZ_Q_g_steps=np.asarray(accepted),actual_joint_state_sha256=np.asarray(pair_id),
                      comparison_parent_bundle_sha256=np.asarray(cfg["comparison_bundle_sha256"]))
-        wp=out/"actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz";np.savez_compressed(wp,**world)
-        lower=base_inverse
-        for c in new_certificates:
-            lower*=1-Fraction(int(c["exact_Lipschitz_upper_numerator"]),int(c["exact_Lipschitz_upper_denominator"]))
+        wp=out/"actual-genuine-quartic-shoulder-and-Cartesian-cap-world.npz"
         bp=out/"actual-complete-fixed-core-comparison-chart-and-metric.npz"
-        np.savez_compressed(bp,new_layer_coefficients=np.asarray(extra),new_layer_cells=np.asarray(cells),
-            new_layer_certificates_json=np.asarray(json.dumps(certificates)),
+        hp=out/"actual-true-joint-XIQgD-history.json"
+        fp=out/"actual-new-Cauchy-cap-full-witnesses.npz"
+        pp=out/"actual-true-joint-world-and-comparison-pair.json"
+        staging=out/("pending-joint-state-"+pair_id);staging.mkdir(exist_ok=True)
+        sw=staging/wp.name;sb=staging/bp.name;sh=staging/hp.name;sf=staging/fp.name;sp=staging/pp.name
+        np.savez_compressed(sw,**world)
+        np.savez_compressed(sb,new_layer_coefficients=np.asarray(extra),new_layer_cells=np.asarray(cells),
+            new_layer_certificates_json=np.asarray(certificate_text),
             metric_parameter=target.parameter,metric_control_matrices=target.controls(),metric_control_knots=target.knots,
             metric_control_count=np.asarray(target.count),complete_comparison_working_points=z[work],complete_comparison_material_bank=z,
-            full_comparison_sigma_min_lower_numerator=np.asarray(str(lower.numerator)),
-            full_comparison_sigma_min_lower_denominator=np.asarray(str(lower.denominator)),
-            actual_frozen_world_sha256=np.asarray(sha(wp)),actual_joint_state_sha256=np.asarray(pair_id),
+            full_comparison_sigma_min_lower_numerator=np.asarray(numerator),
+            full_comparison_sigma_min_lower_denominator=np.asarray(denominator),
+            inverse_lower_directed_dyadic_rounding_json=np.asarray(rounding_text),
+            actual_frozen_world_sha256=np.asarray(sha(sw)),actual_joint_state_sha256=np.asarray(pair_id),
             fixed_world_construction_target_sha256=np.asarray(cfg["target_sha256"]),
             fixed_world_construction_material_layers_sha256=np.asarray(cfg["layers_sha256"]),
             exact_cutoff_numerator=np.asarray(float(cutoff_s).as_integer_ratio()[0]),
             exact_cutoff_denominator=np.asarray(float(cutoff_s).as_integer_ratio()[1]))
         worst=hot(state)
-        np.savez_compressed(out/"actual-new-Cauchy-cap-full-witnesses.npz",material_points=z[worst],
-                            working_points=z[work],complete_relative_errors=state["relative_error"][worst],
-                            focal_ratios=1+state["focal"][worst],world_points=W[worst,0])
-        save(out/"actual-true-joint-XIQgD-history.json",history)
-        pair=dict(actual_joint_state_sha256=pair_id,world_member=wp.name,world_sha256=sha(wp),
-                  comparison_member=bp.name,comparison_sha256=sha(bp),
+        np.savez_compressed(sf,material_points=z[worst],working_points=z[work],
+            complete_relative_errors=state["relative_error"][worst],
+            focal_ratios=1+state["focal"][worst],world_points=W[worst,0])
+        save(sh,history)
+        pair=dict(actual_joint_state_sha256=pair_id,world_member=wp.name,world_sha256=sha(sw),
+                  comparison_member=bp.name,comparison_sha256=sha(sb),
                   actual_diameter_bound=D,actual_normal_radius=r,
                   the_world_and_complete_comparison_bundle_must_be_restored_together=True)
-        save(out/"actual-true-joint-world-and-comparison-pair.json",pair)
+        save(sp,pair)
+        # All payloads have serialized successfully. Publish the pair
+        # manifest last; readers must still verify both file hashes.
+        for pending,final in ((sw,wp),(sb,bp),(sf,fp),(sh,hp),(sp,pp)):pending.replace(final)
+        staging.rmdir()
         return pair
     pair=snapshot()
     for iteration in range(cfg["maximum_joint_steps"]):

@@ -179,3 +179,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 ## 2026-12-09：新短芯真实结果与统一位置表示
 
 [原生48207665863](notes/2026-12-09-new-short-core-position-defects-improve-but-the-GC-residual-requires-consistent-angular-jets.md)在新8192材×80深度完成：位置一喷缺陷约1e−14、zz缺陷8.1474e−6（改善52.6倍），但GC残差225073.843比旧5124更大。入口独立uu喷投影3.3356e−6，已有独立材料变分不一致；如实记负结果。shared18dba171/art16237679104保留原直接六喷，接续只用δX/δXz/δXzz作全周期Fourier×共享zquintic，所有角导同源，不重复短芯或原.45 PDE。
+
+## 2026-12-09：覆盖后继转接真实恢复对
+
+原覆盖48203104036科学skipped，现只等待恢复48210193741返回的34物/67层实际对。逆界exact向下dyadic先序列化，全套snapshot准备完成后配对清单最后发布；物理覆盖/Hessian约束和3000s预算保持。此次配置变更触发唯一新科学后继，失败原方向不重放。
