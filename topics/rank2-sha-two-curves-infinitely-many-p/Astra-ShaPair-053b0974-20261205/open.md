@@ -57,6 +57,8 @@ R148已用真正d=1完整级数建立共同整单位分母，两个原比严格�
 
 R150已付完整原T²的有限scalar读取：同一个48(p+1)维Manin矩阵经三个精确inhomogeneous层给两个坐标，真Fermat商与carry项都在；6-moment/degree≤26 α投影没有丢低块。还需证明这两个具体输出对无穷不同p不同时为零，或在双modp零时用首目标较弱的Qp非零入口。矩阵、输入数、真实对数和carry随p变化；有限维/可算性不等于固定数域上的有限Frobenius判据，四数值例不作无穷供给。
 
+R153把两个原T²读数提升为全Qp的规范普通二阶primitive，并在全部p^h精度保持同一scalar系统和单位minor。其cochain obstruction因真整族存在已经exact，不能将这个必灭的类当非零输入。绝对period与唯一Euler相匹配后，两个原读数等于CLS原单素H系列在X=p的二阶导数乘明确单位；main conjecture仍只给特征理想。还须证明至少一个完整primitive的值对无穷研究p非零；已知两个有理点不自动给所需derived class或Selmer dimension。
+
 ## 超奇异素数的另一准确入口
 
 Pollack–Rubin Th7.3与Lemma8.3使某个原signed特征级数的实际T阶恰2足以推出通常完整Sha[p∞]有限。仍须对无穷不同inert p证明这一精确阶，或直接usual Selmer corank=2。Castella arXiv2502.19618v2的leading-vector等式已假设Sha有限和strict regulator非零，不能从该等式反推其假设；strict秩1核是p进线，非单个有理点。详[本轮原文范围](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。

@@ -510,3 +510,8 @@
 ## 第151补篇
 
 [151：96(q+1)全部primitive有号整数三元点与(norm-q代表,96旧向量)一一对应；真色成为固定w=Σ(2/n_i)(2/n_j)。整个source S=H²与完整Lang T=red(V)^96给原差的96N次方，平方为146的Dq³。真实r切片为Q(√−219)的normθ=AB、A+2B=219q，分歧共享素理想唯一分配；固定加法余类theta状态保非单位与两生成元，整个J(B)为单腿原log的精确卷积系数。仍缺source/target完整联合比较及无穷研究p非零。](results/R57-one-hundred-fifty-first-supplement-the-complete-primitive-shell-and-the-original-binary-theta-convolution.md)
+
+
+## 第153补篇
+
+[153：同一原ordinary symbol的完整measure给全部Qp二阶primitive，cochain恒等dΦ₂=−A∪Φ₁−(A²/2)∪Φ₀保全部低项；两原闭路质量正是M₂/(√dF₁(0))，219保2。每p仍同48(p+1) scalar矩阵在所有p^h精度唯一重建，无额外p分母。匹配CLS Prop2.4(28)的唯一Euler因子与真实period后，整个原Mellin等于显式unit乘H_{p,d}((1+p)(1+T)−1)，闭路二阶为e_D√d(1+p)²H″_{p,d}(p)/(2H_{p,1}(p))。cochain障碍已exact，待证的是这个规范primitive的原值对无穷p非零；没有反用高度公式的Sha有限假设。](results/R57-one-hundred-fifty-third-supplement-the-full-second-ordinary-primitive-on-the-two-original-closed-cycles.md)
