@@ -100,3 +100,5 @@
 
 - [初径自由后两个真三维/共同张量步](results/R940-compact-world-supports-reduce-the-endpoint-diameter-budget-and-differentiate-the-required-torus-radius-under-physical-steps.md)，新r=.953522767、有限谱峰.142354343；[纯物理双时间射线与固定位置标的切喷释放](results/R940-physical-two-time-gram-rays-control-the-torus-directly-and-fixing-a-macro-point-leaves-both-tangent-directions-free.md)。
 - [185物同一冻结g及两喷单侧整帽接法](results/R940-a-bounded-one-sided-quadratic-extension-sews-a-prescribed-metric-disk-to-an-existing-C2-world-without-differentiating-edge-curvature.md)，新物/配准独立恢复，保精确平帽继续全场三Gram。
+
+- 2026-12-09　[208 positive-rational torus pieces, nine anchored charts, all-time area and both complete critical sections](results/R940-five-true-torus-sections-and-a-positive-spatially-varying-time-denominator-restore-the-midpoint-but-leave-a-late-curvature-defect.md)。两切片0余，面积全时真包；六个改变实际末形的步在独立审计失败。
