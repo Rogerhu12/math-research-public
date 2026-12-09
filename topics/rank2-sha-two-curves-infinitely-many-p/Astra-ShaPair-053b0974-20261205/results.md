@@ -468,3 +468,10 @@
 第143：以原Weil–Igusa配对和完整有限Fourier变换求每个mass，四dyadic留数逐项给固定H=i t_dχ_d(2)(f_d+i f_d∘[i])/4；两d相位都+1。两个完整unit级数在同一étale生成元S_n上有精确整群环自对偶，原M₂是同一binom(log,2)权的真实f_d整和极限。原Frobenius号为χ_d(p)，不误作π旧标号；primitive角色的实际复共轭保双反转，交叉式消同一Gauss/Igusa及barπ因子。没有证明这两个完整和不能同时为零。
 
 [完整证明](results/R57-one-hundred-forty-third-supplement-the-complete-original-unit-mellin-series-on-one-common-etale-division-grid.md)。
+
+
+## 第144补篇：两个完整原Lang选集的统一图及真实差类
+
+第144：用1−Φ²及Φ(1−Φ²)两原图统一读两真Lang选集；全部九lift的k₆与isotropic 3-kernel检验使完整响应只留S、−barS的真dyadic碰撞，另一反格含短轨逐点为1（仅此新图，不删原G(w)因子）。同G0清两碰撞得−Y，完整差类坐标恰(B/C¹²)^{64N}。固定两点扩张End=Z、有限域canonical F/V只给整数作用；差类消失或原整积非零仍待证。
+
+[完整证明](results/R57-one-hundred-forty-fourth-supplement-the-lang-isogeny-in-the-original-surface-graphs-on-both-complete-selected-grids.md)。

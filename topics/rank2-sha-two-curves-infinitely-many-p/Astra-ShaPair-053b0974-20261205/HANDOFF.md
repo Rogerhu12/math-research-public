@@ -4,7 +4,7 @@
 
 原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 局部条件为通常Kummer像。
 
-root唯一tree/ref/issue写者；original追完整原四色积和同弦，literature追真实Mellin及两原生行，global专职全局文献、量词、缺口和跨会协调，不承担局部推导。[截至141完整交接](notes/handoff-through-the-complete-reciprocal-mellin-comparison-141-20261209.md)保留全文及前归档链接；[完整结果索引](results.md)；[准确缺口](open.md)。
+root唯一tree/ref/issue写者；original追完整原四色积和同弦，literature追真实Mellin及两原生行，global专职全局文献、量词、缺口和跨会协调，不承担局部推导。[截至143完整交接](notes/handoff-through-the-common-etale-grid-143-20261209.md)保留全文及前归档链接；[完整结果索引](results.md)；[准确缺口](open.md)。
 
 ## 文献与来源
 
@@ -18,15 +18,11 @@ R123–134的完整证明、脚本、实际提交及issue85评论均在归档和
 
 R135–138完整证明、提交及评论在截至141归档和结果索引。135付全部低阶原Mellin测试及两固定原生系数的log gcd=o(max)；尚不能传到变权、逆差分或高Smith因子。136把原四轨因子与弦置于同一genus2并付全Lang倍点范数及碰撞导数。137付八种真入选模式及四独立固定角，但即使完整C/B为零，全部有色余积仍可补偿。138给完整M₂的log/log²原旧点迹和双无限时log³/p⁴约束，整体相消前不能逐点除p。
 
-第139（33910224db20f891c048cdc8d94b7d971f5fd74a，issue85评论7535339727）：在125/127同一真Frobenius包上以−i图的六标完整unit证书，使固定H对两原图的全除子配对只读原W*、jW*，值L^−16，全部闭纤及tame符号逐项消去。同一H的L₂范数与系数共轭的全rational Lang积读C^−N，仅剩一个明确even线性比；其有理/反Lang两额外点的leading值、负号和倍点常数皆付。两种moving cycle的比较及原B非零仍缺。
+R139–142详见截至143归档：139付同H的genus2物理图与Miller全范数、额外两点及leading值；140付真实普通Frobenius自反商、两旧轨Hermite条件及固定norm5 cocycle；141付原完整Mellin的整单位比较和固定四线性因子的全Qp极限，中心H(O)=1；142严格排除用统一有界degree cover逐点读原色，不排完整乘积几何实现。139–141的所有实际公式保留，不把同函数等同同cycle。
 
-第140（18ace3248c6e8326caa81f756674f9ce14e3f6fd，issue85评论7535364212）：真实普通[π]在同一t/X商有规范自反A/B模型，两个原旧轨的完整fixed-point/Hermite乘数为±π。完整M₂的所有旧Fermat商由同一个固定Z的四步整线性卷积替代，反射和二阶交叉项保留。全局divisor cocycle使每个真旧值及所有真旧点jets退到固定norm5函数Bβ=1+βX及实际旧点置换；n=p−1的局部逆只排固定例外。未把旧点jets直接替代原点截断或证明完整M₂非零。
+第143（33ef88d116a8446106a6f967b8d94b737f9c7c08；issue评论待补）：以原Weil–Igusa配对和完整有限Fourier变换求每个mass，四dyadic留数逐项给固定H=i t_dχ_d(2)(f_d+i f_d∘[i])/4；两d相位都+1。两个完整unit级数在同一étale生成元S_n上有精确整群环自对偶，原M₂是同一binom(log,2)权的真实f_d整和极限。原Frobenius号为χ_d(p)，不误作π旧标号；primitive角色的实际复共轭保双反转，交叉式消同一Gauss/Igusa及barπ因子。没有证明这两个完整和不能同时为零。
 
-第141（2cec1a1cd1809889b66b439b83ce05d81ae76596，issue85评论7535530171）：经真实[1+i]提升给x([α]P)/x(P)^Nα的固定自反Bα平方公式，保提升后的额外dyadic标与两个相反参数。两固定norm5同源的比值H在中心恰1，其完整unit Mellin级数是原级数乘常数项±4i的整单位，故真实理想相同。原M₂又等于这四个固定线性因子的全部原旧点高阶jets的确切p进极限，保所有阶乘、Igusa因子与nonunit余项。没有证明完整极限对无穷p非零。
-
-第142（15c897e2fde2b1e3bc0e8de709d01dc3522cb1d9；issue评论待补）：在任一兼容的固定原Chebotarev条件内，真实h=k逐点选择不能由有限个统一有界次数cover读取。选另一ℓ使完整非轴Cartan轨上的k数不被辅助p整除，以p阶惯性在同一固定Gaussian斜率、同一Lang号及所有给定cover的完全相同Frobenius下改变真色；原normℓ输运和q行规范全部保留。只排逐点decoder，不排完整有色乘积的几何识别。
-
-第143：以原Weil–Igusa配对和完整有限Fourier变换求每个mass，四dyadic留数逐项给固定H=i t_dχ_d(2)(f_d+i f_d∘[i])/4；两d相位都+1。两个完整unit级数在同一étale生成元S_n上有精确整群环自对偶，原M₂是同一binom(log,2)权的真实f_d整和极限。原Frobenius号为χ_d(p)，不误作π旧标号；primitive角色的实际复共轭保双反转，交叉式消同一Gauss/Igusa及barπ因子。没有证明这两个完整和不能同时为零。
+第144：用1−Φ²及Φ(1−Φ²)两原图统一读两真Lang选集；全部九lift的k₆与isotropic 3-kernel检验使完整响应只留S、−barS的真dyadic碰撞，另一反格含短轨逐点为1（仅此新图，不删原G(w)因子）。同G0清两碰撞得−Y，完整差类坐标恰(B/C¹²)^{64N}。固定两点扩张End=Z、有限域canonical F/V只给整数作用；差类消失或原整积非零仍待证。
 
 ## 正在继续的准确接口
 
@@ -52,7 +48,7 @@ native最近2026-12-09 00:23:31仍不可用；恢复即重建两库partial check
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。00:15全题前缀仍九issue；issue84复读205条，末条为本会7535244192，无外会新增。root全文重读1d6e/9c7e原证明并接用f8；f8确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: 558efc52942f13cba4b76e03d00e828356e4ec15
-- api_fallback_checked_utc: 2026-12-09 00:46:04 UTC
+- api_fallback_checked_commit: f459390b430427b7bd53475fdcfe1f06b7201bab
+- api_fallback_checked_utc: 2026-12-09 00:47:43 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
