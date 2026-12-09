@@ -29,12 +29,9 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 同一最终物尚需全域完整g、冻结精化、全时闭嵌入和reach≥.1D0、同相δmat≥.3D0及δE>0；不能把小幅高精度或直径代理当完成。
 
-## B global：完整变弯曲腰与全闭指标
+## B global：真负肩、圆座耗尽与剩余整帽
 
-[修复后171物的非谐负曲率边迹](results/R940-the-restored-chiral-cap-has-a-physical-nonharmonic-waist-trace-with-a-common-leading-intrinsic-curvature.md)：48413854940真非谐位置六喷；实际171物全角K/δ²修为同一负常数。全帽有限rκ=.982793，三层图全Gram .211981。连续管与全g待证。
-
-[手性腰边界曲率定理](results/R940-the-intrinsic-leading-curvature-at-a-cylindrical-seat-excludes-the-entire-finite-angular-chiral-cap-template.md)严排现有有限物理角带对任径规的精确匹配，任何内重注册均无效。腰的真实 $K/\delta^2$ 极限必须常数；普通整数模不能与弱圆弧的四分之一频相配。147/159的数值改善及还原中的厚度种子保留，继任物必须用全圈非谐四阶边迹或真负肩。
-[手性柱腰与159真实体](results/R940-the-screened-boundary-energy-prices-radial-metrics-under-all-interior-registrations-of-a-disk.md)：93→147→159均为实际改形。51336新足焦1.53158→1.04325→1.03128（r=.284），独立全Gram峰.28541→.18210→.19809，RMS降至.06195。五种带质量边界谱在同一159物的独立网均降；任内部重注册的严格门需真通量/试势有向积分。仍缺同一球整管与完整共同g；真开座凹片同相双宏的几何条件独立保留。
+[新全角负肩](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)在新手性腰上仅保凹片实际扫圆弧，48425862798的8192×1024有向域给ℓ=.282时真传播>.807687超过半座.795399；2|X|<2.819550，ρ=.284双焦与正流余>.0543968，腰两径材标>.85911468。成立于整负肩/腰。仍须其真实终圈与补盘全二迹、同一径g和整管。根正K解析非圆腰没有该真圆座。另旧179修复后独立焦.97723，真短GC整带数值Gram2.604e−7、整帽.153026；原171已付2463535焦/支撑正叶、16525498余，均不迁新母。[原手性负肩及C²正K圆座门](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)。
 
 ## C exact jet extension
 

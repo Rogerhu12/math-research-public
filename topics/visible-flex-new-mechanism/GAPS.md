@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[真负肩覆盖保护圆座](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)：新肩从不变半径4真扫盘起，核过完整.282深度，已越过初始常弧能强制的特征域边界；全部整肩直径<2.819550、流支撑>.0543968、ρ=.284两焦过，腰材标>.85911468。新外帽尚须共真实终圈、全二形及径g；旧179的全帽.153和旧管叶均不迁。
+
 [有限阶正K真圆座的全腰刚性](results/R940-a-smooth-finite-type-positive-curvature-exit-at-a-true-circular-seat-forces-the-entire-waist-to-be-round.md)：Guan (1997) p.44 Remark 21(iii)补完原C²缺口。取轴向图坐标x，圆座处x≈l，真图z_yy>0且K≈|x|^{2m}；局部正则性后Watanabe与正内环唯一延拓迫全腰为圆。根正K解析非圆裸腰不能无代价加座；[新的全圈负肩](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)给同一手性整腰正宽精确径规、焦/径/正流局部门，外帽同g仍欠。48423399787将真负肩接179末物，两网整带实Gram 1.249e-5→2.604e-7；整帽独验仍.153026，最坏t=.37494在外。原171另新增2314932严叶。
 
 [修复后171物的非谐负曲率边迹](results/R940-the-restored-chiral-cap-has-a-physical-nonharmonic-waist-trace-with-a-common-leading-intrinsic-curvature.md)已从实际171物替换完整四阶位置系数：腰K/δ²全角严格常数约−.36。初物连续严过148603帽叶及整腰；以后六次真改物将三层图独验Gram .212158降到.151139，独立焦破1.015103。再两真物步使另一93508足焦.977230、正流>.0176445、点径<2.836509；完整Gram .153026。新物整管与同g仍欠。根compact正K径帽的解析非圆腰尚无真实开圆座。即使某次全域同g冻结收敛，F∘Φτ仍恒像。若用手性真圆腰的负肩接此帽，必须使两侧同一空间末圈的F、T、V、全二形及内禀径规二迹整圈相配，并在新闭物重付管与同相双宏。
