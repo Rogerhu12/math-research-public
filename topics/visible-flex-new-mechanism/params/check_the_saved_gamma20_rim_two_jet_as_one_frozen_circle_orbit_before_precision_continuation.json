@@ -1,0 +1,13 @@
+{
+  "canonical_parent": 48304160070,
+  "hard_shape": [
+    1025,
+    3,
+    3
+  ],
+  "arithmetic_bits": 224,
+  "dyadic_circle_nodes": 8192,
+  "only_existing_fixed_rim_jet": true,
+  "comparison_scope": "registered radial tensor and intrinsic geodesic curvature on the unchanged rim of the complete positive disk",
+  "source_commit": "7c16f963f4945bcadefc853377edba772891d099"
+}
