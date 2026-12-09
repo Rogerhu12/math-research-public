@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index**（已证明）：[完整证明](results/R2119-a-nonconstant-ring-class-packet-and-an-exclusion-at-bounded-prime-index.md)。在原K≠M、p≡1(6)、h_K=1且u_K=d=gcd(12,p+1)/2、真实B在K上同源good-p靶A的明确条件下，完整环类packet等于原C_((p+1)/d)。norm(U)=Zhat×排除全部非常数一维项，JL/Deligne使非恒T_p谱≤2√p；p>4b_X²即每矩阵项正，故原packet某非平凡L值非零、整有理order缺失，付完整h(J)上界及全部非整第二层排除，不要求P0非零。固定p+1=sℓ，在一个固定split v的Eichler长度s段构造s+1真独立靶向量，原全部ℓ整除order各用≤2s真实标签强出现，剩余Fourier维≤s/d矛盾，得到原首层p≤max(v,P0(2s),4b_X²[v^(s−1)(v+1)]²)，含整数J。显式27a正平方自由twist m有b_X≤3∏q|m q(q+χ_K(q))；s=2非整输入的全有效首层界max(36I_m²,64)，整数输入再加固定短和阈。构造无限positive-rank靶说明未偷用原R rank零空分支；界仍依赖固定K/靶/level/s。
+
 **R2119-sharp-gaussian-contacts-and-the-missing-quadratic-depth-two-obstruction**（已证明）：[完整证明](results/R2119-sharp-gaussian-contacts-and-the-missing-quadratic-depth-two-obstruction.md)。真attained nonsplit层r^a、minimal δ=3/9时，m=v_r(J−1728)/2先由全有限平归一化排m=1/2，得m∈1/2+Z≥1、r≡3(4)、a≤⌊m⌋；每primitive r^b点的同一群同构精度恰m−b+r/(r²−1)。Gaussian Dieudonné的F/V两条unit腿严格付完整截断层中央化，并把±i搬到原实际Cartan；一张固定char0 minor在全r素位付G_(r^a)(m−a+r/(r²−1))logr≤h(J)/12+C0+log(d+h(J)+20)，无半数素位损失，故h(J)≥(3/(2√2)−η)r^a logr。新原输入消费者：p≡1(6)、真实B^(p*)在K上同源于good p且rank A(K)=0的A/Q，则原β缺失，完整h(J)≤(1/4+o(1))p²logp；该扭曲good强δ3/9，因此对绝对有效p0以上排原第二层，首次含整数J。A16、3 inert K且3∤hK的已付toric分支满足秩零假设。仍未排全部首层或任twist。
 
 此前完整页面保存在[2026-12-08-open-before-variable_a.md](notes/2026-12-08-open-before-variable_a.md)；未付量词均保留。
