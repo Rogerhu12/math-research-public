@@ -619,14 +619,14 @@
     ],
     "actual_common_full_tensor.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_release_all_three_spatial_components_of_the_smooth_common_torus_metric_on_the_focally_corrected_physical_world.py",
-      "aba6c3c7b312e48d589db506ca8e38897b5c2d58"
+      "8bcc424d8ec706a5e61777dcce779932562cf260"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Fit the full shared periodic torus tensor against all repaired physical phases with actual intrinsic curvature and Hodge rows",
+  "subject": "Proceed from the verified curvature determinant derivative to the first full tensor step on the corrected torus",
   "additional_previous": [
     [
       16179384245,
