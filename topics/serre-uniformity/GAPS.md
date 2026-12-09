@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md](notes/2026-12-08-GAPS-before-fixed_c4_shifted_primes-6b2bb8adf30d.md)；未付量词均保留。
+
+**R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass**（已证明）：[完整证明](results/R2119-prime-divisors-of-rational-shifts-away-from-all-coefficient-primes-at-fixed-c4-squareclass.md)。固定原 c4 平方类 F（允许有理分裂）、任非整原 J=A/D 及真全层 N，任固定有理位移 Z_c 的几乎全部高度质量，在删全体 q|N 后仍落 q>√N·exp(b log N/loglog(3N))；甚至可再删至多 exp(bΦN) 个 ≤N exp(bΦN) 的素数。用全极点唯一变高度因子、所有饱和独立子集的余域群 O(q)、Yu2013 允许零指数的多辅助因子估计，保留真实位移指数。各固定位移大素支撑互异；不限原分母。旧固定二分域位移窗和普通极点类未有此结论；任大 F 与大/多位移素支撑仍未排。
+
 此前完整页面保存在[2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md](notes/2026-12-08-GAPS-before-mixed_ramified_unramified_denominator-564a26ef0201.md)；未付量词均保留。
 
 **R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic**（已证明）：[完整证明](results/R2119-an-independent-unramified-block-in-the-denominator-of-a-moving-cubic.md)。在真实 $F_t,t=9u$ 奇、$D_0=12u^2-1$ 全奇赋值条件下，允许独立任深块 $D_1=3t+8$、$13\nmid D_1$，原分母 $D_0^eD_1^{2f}$。新块每q的原positive标须为 $\theta\equiv2$（$(13/q)=-1$ 自动，完全split保显式真实标条件）。norm-one $W=(2-\theta)^3/D_1$ 同步主化第二块，四log Yu在两块都有 $q^{f_q}\ll t^2$；五函数degree8 Padé矩阵恒det $S^{40}$，原全体q给同五整数 $D_0^{10}$ 整除，固定坏素全部支付，迫充分大t有e≤19。ST遂给全 $N\mid e$，排所有 $p>37$；余有限t亦全N有效有界。不要求两块同比例/质量或 $p\mid t$、class条件。根 $\theta_i^2+(t+2)\theta_i$ 的真实双块例已核exact denominator；其固定root-position本已覆，不重计，新增量词为全部真实位置及独立f任大。
@@ -19,10 +23,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family**（已证明）：[完整证明](results/R2119-the-two-possible-powers-of-the-ramified-denominator-in-a-moving-cubic-family.md)。对任奇 $t=9u$、$D_0=12u^2-1$ 的全部素赋值 $r_q$ 奇、真实二分三次域 $F_t$，若原 $\mathrm{den}J=D_0^e$，不加任何异常表示假设即证明充分大 $t$ 只有 $e=1,3$；$e=3$ 唯一 $J=256t^2(t^2+54)^3/(4t^2-27)^3$，两分母指数都有真实原曲线实现。把原 $w$ 真实除以 $V^e$ 后，三单位全局指数由arch BW控制；分歧处三个对数的固定degree4 Padé矩阵恒det $S^{12}$，所有原分母素给同一整数的 $D_0^6$ 整除，含固定坏素；Yu原刊定理的真 $e_{\mathfrak q}=2,f_{\mathfrak q}=1$ 上界迫 $e\le11$，小指数再用全q有理范数迫 $e=1,3$。Schinzel–Tijdeman Cor1 使 $\gcd r_q=1$ 对充分大 $t$，故实际全层 $N\mid e\gcd r_q$ 排全部 $p>37$，无 $p\mid t$、class或固定素支撑前提；余有限 $t$ 由真pole的 $N\mid q^2-1$ 给全 $N$ 有效绝对界。额外分母块和各q独立指数仍保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-principal_moving_cubic_poles-3877ae6a177d.md](notes/2026-12-08-GAPS-before-principal_moving_cubic_poles-3877ae6a177d.md)；未付量词均保留。
-
-**R2119-a-principal-ideal-at-the-ramified-poles-of-an-original-moving-cubic**（已证明）：[完整证明](results/R2119-a-principal-ideal-at-the-ramified-poles-of-an-original-moving-cubic.md)。真实 $F_t$、$t=9u$ 奇、$D_0=12u^2-1$ 各素赋值 $r_q$ 奇，显式 $V=(3\theta-t)/(3\theta+2t)$ 范数1且 $(V)=\prod_{q\mid D_0}(\mathfrak l_q/\mathfrak r_q)^{r_q}$。这与同一原 $w$ 在真奇极点的线性/分歧位顺序完全一致。$p>37,p\parallel u$ 时，若 $\mathrm{den}J=D_0^e,p\mid e$，ordinary-unit 局地单射直接使 $w$ 为全局 $p$ 幂，与旧严格偶极点质量 $>2/3$ 矛盾；任大 $t$、首层和最低接触，无类数或二次单位前提。特别 $D_0=q^r,p\nmid r$ 时该域内所有仅有极点 $q$ 的真实原曲线均满 mod $p$；$D_0$ 为素数时其 $-1\bmod p$ 已通过简单Tate余类，不冒充已有冲突。一般以 $p^c=\exp\mathrm{Cl}(F)[p^\infty]$ 匹配 $d_q\equiv ph r_q\bmod p^{c+1}$、其余深度被 $p^{c+1}$ 整除，亦迫余极点质量 $>2/3$。全有限位、同一原标记及真实全局根已核；一般不匹配极点和任意系数仍保留。
-
-此前完整页面保存在[2026-12-08-GAPS-before-fixed_support_cubic_integral_uniqueness-f780cd8a394a.md](notes/2026-12-08-GAPS-before-fixed_support_cubic_integral_uniqueness-f780cd8a394a.md)；未付量词均保留。
 
 ## 2. 仍须证明的原命题
 
