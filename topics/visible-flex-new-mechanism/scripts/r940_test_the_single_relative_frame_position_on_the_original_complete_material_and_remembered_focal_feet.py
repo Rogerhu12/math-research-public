@@ -89,6 +89,8 @@ def metrics(W,Q,mt,r,D,orient,ray):
 def main():
     config,folder,out=map(Path,sys.argv[1:]);cfg=json.loads(config.read_text());out.mkdir(exist_ok=True,parents=True)
     carrier,chart,metric,co,parent,pair=restore(folder,cfg)
+    dense=co.primitive.sol
+    co.primitive.sol=lambda v: dense(v) if np.asarray(v).size else np.empty((1,0))
     d=load(folder/'actual-relative-physical-correction.npz')
     if str(d['pair'])!=pair['actual_joint_state_sha256']:raise ValueError('wrong correction parent')
     rmax=brentq(lambda r:float(co.depth(np.array([r*r]))[0])-float(parent['blend_core']),np.sqrt(.97),1.,xtol=4e-15)
