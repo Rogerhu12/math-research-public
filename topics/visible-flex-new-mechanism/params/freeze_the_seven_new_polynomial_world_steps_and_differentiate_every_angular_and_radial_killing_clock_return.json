@@ -1,0 +1,30 @@
+{
+  "source": "0b58a595fbbd2400213fa8081cc86ecd9b8e333b",
+  "actual_parent": 48330170898,
+  "old_diagnostic_only": "3f484d92e521ee37b555fde4ec2b365adc822b08",
+  "changes": [
+    "differentiate both transports against true six-jet world coefficients",
+    "localize the held focal witness",
+    "jointly check the full intrinsic world clock, the full fixed-circle harmonic flux, and the radial three-Gram"
+  ],
+  "working_radius": "101/100",
+  "full_clock_grids": [
+    [
+      55,
+      56
+    ],
+    [
+      101,
+      104
+    ],
+    [
+      151,
+      156
+    ]
+  ],
+  "independent_cap_chart": [
+    90,
+    168
+  ],
+  "held_focal_angles": 283
+}
