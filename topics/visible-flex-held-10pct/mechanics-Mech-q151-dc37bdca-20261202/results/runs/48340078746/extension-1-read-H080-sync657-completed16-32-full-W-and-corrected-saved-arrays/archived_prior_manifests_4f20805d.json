@@ -1,0 +1,8 @@
+{
+  "source_commit": "3f70509c0b0760f1f7701a6e8548d9de332dc6e3",
+  "retained_current_manifest": "results/runs/48340078746/extension-1-read-H080-sync657-completed16-32-full-W-and-corrected-saved-arrays/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2112,
+  "tracked_directory_before_bytes": 199587671,
+  "registry_sha256": "c98eaa88424d46245ede033a5b800f8df37c44982573d2771bb7ad72c5ba9784"
+}
