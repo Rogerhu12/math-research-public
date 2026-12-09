@@ -1,5 +1,5 @@
 name: Verify new common intervals of the meridional jet cover
-# Four additional north-wing graph sections are available beyond the 3181-element cover.
+# Northern signed graph sections 43 and 44 are available beyond the 3352-element cover.
 on:
   push:
     paths: ['.github/workflows/exact-nearby-e68-paired-material-cells.yml']
