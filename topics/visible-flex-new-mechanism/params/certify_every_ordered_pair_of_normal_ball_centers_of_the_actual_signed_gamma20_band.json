@@ -1,0 +1,11 @@
+{
+  "source": "9fdb378f60b76192f6d525210f7c7b9fd0d90d87",
+  "signed_width": "1/64",
+  "angular": 8192,
+  "radial": 16,
+  "radius": "101/100",
+  "corrected_world": 48367203778,
+  "characteristic_run": 48376289128,
+  "characteristic_artifact": 16322940992,
+  "sha256": "8d582ee7a8e3efd3d3771a9eb4a7634b1c8ce05bdb6e47989868a139e5d86a83"
+}
