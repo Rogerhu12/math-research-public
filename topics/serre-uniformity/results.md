@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-both-full-attained-levels-in-a-finite-tate-shafarevich-group-at-every-coefficient-prime**（已证明）：[完整证明](results/R2119-both-full-attained-levels-in-a-finite-tate-shafarevich-group-at-every-coefficient-prime.md)。补全所有实际系数素数的第二条整层：任原Mestre伴随B，包括全部潜超奇异加性型，底F先容Rohrlich例外角色，再各选足够长相对区间，同一个中心值非零、rank0、全Sha有限的A满足(Z/N)²↪Sha(A)[1−τ]。归一化absolute norm格无界：否则产生非零Γ不变Kummer泛函，CG深歧与整数Tate对偶使其落入H¹_Iw的零不变部。coset-sum给真实relative witness并保全p^a；goodSS仍用显式2a−1，加性只给依原数据的有限长度。无统一窗口/Sha上界，原绝对量词未闭合。
+
 - **R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist**（已证明）：[完整证明](results/R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist.md)。对原固定K的两点伴随B，构造一个真正Q上连通relative Weil-restriction核A，λ=1−τ的整数Galois核恰B[T]。足够深但指定长度的多素圆分区间使A中心值非零、MW及整个Sha都有限；两原Kummer类按各p真strict线与SS局地norm进入同一Sha(A)[λ]，至少含Z/N；goodSS或双strict的p还保留第二份完整P。SS的全深窗口仅b=2a−1；一般b≥a第二份p^{min(a,ceil(b/2))}，最短T=N亦保留ceil(a/2)。可同时选全部own-unit p为goodSS、全部p≡1 mod4双strict，保留显式twist计数。有限性用Rohrlich固定S非零+Kato14.3整Selmer，非单用14.4；A维数=[F:Q](T−1)，无统一Sha上界，自然极化经λ因子不产生矛盾。
 
 - **2026-12-09-nonordinary-kolyvagin-source-boundary**（原文核对；不计新增覆盖）：[完整核对](notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md)。核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。

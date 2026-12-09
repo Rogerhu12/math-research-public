@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_rotation_finite_sha-c33ab4a2c1ec.md](notes/2026-12-08-GAPS-before-original_rotation_finite_sha-c33ab4a2c1ec.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-original_all_coefficient_primes_finite_sha-aaa5526c4330.md](notes/2026-12-08-GAPS-before-original_all_coefficient_primes_finite_sha-aaa5526c4330.md)；未付量词均保留。
 
-[同一有限Sha的全层目标](results/R2119-a-finite-tate-shafarevich-group-containing-the-attained-levels-of-the-rotation-field-twist.md)：原伴随B的明确连通relative核A满足中心值非零、rank0和整个Sha有限，λ核整数等于B[T]；同一Sha含全N，SS或双strict再含第二份。SS窗口2a−1足够，T=N时第二层ceil(a/2)。A维数及导子仍依原数据，缺统一上界，G1绝对量词未闭合。
+[本次完整消费者](results/R2119-both-full-attained-levels-in-a-finite-tate-shafarevich-group-at-every-coefficient-prime.md)：补全所有实际系数素数的第二条整层：任原Mestre伴随B，包括全部潜超奇异加性型，底F先容Rohrlich例外角色，再各选足够长相对区间，同一个中心值非零、rank0、全Sha有限的A满足(Z/N)²↪Sha(A)[1−τ]。归一化absolute norm格无界：否则产生非零Γ不变Kummer泛函，CG深歧与整数Tate对偶使其落入H¹_Iw的零不变部。coset-sum给真实relative witness并保全p^a；goodSS仍用显式2a−1，加性只给依原数据的有限长度。无统一窗口/Sha上界，原绝对量词未闭合。
 
 ## 2. 仍须证明的原命题
 
