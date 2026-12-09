@@ -29,7 +29,11 @@ def main():
     if cert['physical_branch']!='accepted_frozen_affine_target_joint_half' or any(hashlib.sha256(K[int(k)].astype('<i8').tobytes()).hexdigest()!=v for k,v in cert['physical_hashes'].items()):
         raise ArithmeticError('input physical hashes')
     tab=np.load(p/'slab_input_bounds_for_the_actual_released_physical_eighty_over_256_conformal_world.npz')
-    roots=np.loadtxt(p/'remaining-full-step-focal.txt',ndmin=2,dtype=np.int64);ph,n=np.unique(roots[:,0],return_counts=True)
+    with zipfile.ZipFile(Path('..')/'saved.zip') as archive:
+        names=[n for n in archive.namelist() if Path(n).name=='remaining-full-step-focal.txt']
+        if len(names)!=1:raise ArithmeticError('primary physical remainder file')
+        with archive.open(names[0]) as stream:roots=np.loadtxt(stream,ndmin=2,dtype=np.int64)
+    ph,n=np.unique(roots[:,0],return_counts=True)
     if len(roots)!=57277 or not np.array_equal(tab['counts'][ph,5],n) or tab['counts'][:,5].sum()!=len(roots):raise ArithmeticError('input cover')
     sep=pair_cover(K,proof,tab,ph,out)
     b=I(maps['centers'][0].astype(float)/int(maps['denominator']))
