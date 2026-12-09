@@ -184,6 +184,20 @@
       "archive_sha256": "d7b2c6af474a66fe6de03e99217640470dc7c35356a6dd1ff9711f431057fac7",
       "adapter_original_sha256": "63815742f265d3c28af4a4cce768aa39c1f69a749c89c278002cd71813ebb987",
       "inward_return_sha256": "749f112a787067f8a0be172ebe370c70d8b5b95ee4b745458fd190770dfdbfee"
+    },
+    "R1524": {
+      "main": "41b878e339e13adac0f7a6518946b2074c5fc74c",
+      "run": 48426698243,
+      "job": 148742114499,
+      "read_head": "d60a93515c40929e1c463a6c3d494ace7fe964f1",
+      "read_utc": "2026-12-09T23:04:43Z",
+      "three_diffs_empty": true,
+      "topic_bytes": 199908845,
+      "scientific_executions": 0,
+      "artifact": 16345542357,
+      "archive_sha256": "4eca16a2af3ca0a0459bf84107a789c455c49b00b255caa4c790e15fb1aadd10",
+      "manuscript_original_sha256": "2d92c47e9bfff34c740a6c89c50ad2d5e20de44e1d9b08029362181220e97d5b",
+      "image_original_sha256": "6a4b013ae2eb5c336668254c1e9d0ee3cee394bc85abdb6137902578ff1dd6ed"
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -417,7 +431,10 @@
     "receiver_image_theorem": {
       "original_proof": "2ecb0883e3e2bbd02bcbcb994cf0925503185309",
       "bytes": 8877,
-      "scope": "True convex nonaxis fixed receiver; full positive-K component with finite ambient stabilizer. Any actual embedded completed rotation of nonaxis upper disk has only finitely many congruent phases. Does not construct radial-g shoulder or full tube."
+      "scope": "Both physical receivers and finite positive-K-component registration theorem. A genuinely tilted open planar upper patch also gives finite axial stabilizer. Conditional on actual embedding and complete joins; full radial-g shoulder and reach remain open.",
+      "expanded_original_proof": "0804360548b4efb7df62b864e44e62023b2c4898",
+      "expanded_bytes": 13414,
+      "result": "R1525"
     },
     "flat_bottom_receiver": {
       "source": "74e5a01fd0dde93f5f042699385f68d4f32c21cc",
@@ -441,6 +458,47 @@
         "trigger": "6bd82348e33ec06e7ed82b8295f01483e4eebdfd",
         "budget": "Three true hard bodies,36physical Hermite seeds each,63controls18steps/150controls21steps,independent72x84; pending"
       }
+    },
+    "ordinary_cuff_shoulders_complete": {
+      "source": "a1261463162cf794e781e1c6862528af19db71f6",
+      "bytes": 7421,
+      "run": 48425865123,
+      "job": 148739197620,
+      "read_head": "ca2e9e3d2b71a1cd002a5fc543cb6a33c410cc50",
+      "read_utc": "2026-12-09T22:59:09.762392328Z",
+      "three_diffs_empty": true,
+      "return_blob": "ccec5fae81973d128f1d15ad5f29b0d9d13ec1b3",
+      "return_bytes": 5642,
+      "artifact": 16342679234,
+      "budgets": "All3physicalshoulders x original63/150controls18/21steps, independent72x84 completed.",
+      "Gram": [
+        0.94051,
+        0.95586,
+        0.97209,
+        0.97773,
+        0.99694,
+        0.99976
+      ],
+      "CDcloud": [
+        31.986,
+        22.047,
+        26.325,
+        20.647,
+        7491.27,
+        13251.67
+      ],
+      "scope": "All fail the full metric and geometry; no candidate advanced.",
+      "fixed_piece_dense_checks": {
+        "blob": "ae633ebe7d373821a47580c9cab4dce3b0e8d98a",
+        "bytes": 5816,
+        "scope": "All7words completed; finite necessary checks only."
+      }
+    },
+    "tilted_flat_inner_disk": {
+      "source": "1efd052cd9afc9a302fb5da30a113399acb5b667",
+      "bytes": 2739,
+      "trigger": "e57a1be13ccc96b1ea615e3c2ce7ede97d895e16",
+      "scope": "New full-width genuinely tilted planar hard disk and existing broad convex flat-bottom receiver. Actual whole shoulder and tube not yet constructed; no old cap bounds transferred."
     }
   },
   "osc": {
@@ -689,6 +747,61 @@
         "artifact": 16342854166,
         "next": "A genuinely changed cap/shoulder, not further refinement of the failed two-beta-shape word."
       }
+    },
+    "old_h0_local_gauss_exclusion": {
+      "source_and_proof": "edd328c7c21bbb1f014b1e3ab964fbcc2ef2e532",
+      "bytes": 9928,
+      "run": 48425826381,
+      "job": 148739058570,
+      "read_head": "e28d4aa44a47d46d510d9a4b43f7200c16ae76d7",
+      "read_utc": "2026-12-09T22:58:57.234327243Z",
+      "three_diffs_empty": true,
+      "artifact": 16345266829,
+      "stdout_bytes": 461,
+      "stdout_sha256": "06245f4fa1ebfa69c7876da1bc563ea42ed79734bfe1ed623f513e9d9600b1de",
+      "parameters": "112bit,N131072,2048angularcellsperquarter,v=(941,182,-284),spherecapradius.03",
+      "degree": -1,
+      "negative_area_required_lower": 0.002827221337088319,
+      "negative_area_available_upper": 0.000439372556959021,
+      "scope": "Both specified h0 signed .009 metric collars followed by K>=0 are impossible under required focal budget. Changing time, collar length or negative pockets changes hypotheses.",
+      "prior_failed_enclosure": {
+        "run": 48425576438,
+        "job": 148738161196,
+        "scope": "Directed relative-phase enclosure failed; no winding/area conclusion taken from this budget."
+      }
+    },
+    "new_eighth_start": {
+      "source": "5540163c4bd3af79d42ad8c06460b4aba4cce0c0",
+      "bytes": 7614,
+      "run": 48424841727,
+      "job": 148735544285,
+      "read_head": "a7fe52225eb6d0c116b947080abb626f7a9dc736",
+      "read_utc": "2026-12-09T22:52:57.463265414Z",
+      "three_diffs_empty": true,
+      "artifact": 16342724183,
+      "archive_bytes": 497,
+      "archive_sha256": "654758c555d9af27565baad07e12d001ad747622cf53703266dc30344da4d03c",
+      "stdout_bytes": 597,
+      "stdout_sha256": "e7f9dba37c71e89950789e27da6fe4cb6cefa94b19b75ba5f0864d270c4c07e6",
+      "scope": "Newactualhinterval[1/8,1],fourmarks>.46,initialrectD<1.530627,actualcutshift<=.04493746096747922,coreD<1.620502beforecollarsandcaps."
+    },
+    "joint_metric_28mode_complete": {
+      "source": "afd33ddefd7bd713aff2f803f7944fdec275e0d9",
+      "bytes": 7306,
+      "run": 48426311063,
+      "job": 148740749116,
+      "read_head": "154a8a46e3ce0cdf75c351312d962970012ad1ce",
+      "read_utc": "2026-12-09T23:01:41.922673690Z",
+      "three_diffs_empty": true,
+      "return_blob": "0bbbb2648a132ca265e4bd701588637bbf7b635d",
+      "return_bytes": 6759,
+      "stdout_bytes": 3584,
+      "stdout_sha256": "c2c89571a25da9169b27acfa719ae5b0554e62a7eaf1262d2e6de50be1cd5274",
+      "artifact": 16345467054,
+      "archive_bytes": 1892,
+      "archive_sha256": "ae5160343b3968cc08499a32dff3c9f990259b4716ebdd99e5954af58569bddd",
+      "budgets": "All12originalsteps,5states,28commonradial/lapsemodes,independent80x96completed.",
+      "scope": "RMS.18826to.187832,Dirichlet.423to.456,4negativeendpointsupports;h.125worldG.011849/C18.9137/seamX.92290/U1.10681;independenth1failed. No fullcap, no shortening or science rerun."
     }
   },
   "glo": {
@@ -798,14 +911,15 @@
       "read_utc": "2026-12-09T22:56:33.506265729Z",
       "read_head": "f2e65a4afa15a315ba364375927c071edf2e800f",
       "three_diffs_empty": true,
-      "scope": "Only dependency/identity metadata audit finished; no deletion performed. Four raw derived outputs have original independently identified primary.gz inputs and exact producer; native byte restoration to be prepared. Do not touch Nelder producer gap."
+      "scope": "Administrative source/serializer recovery completed by publication runner before ordinary removal; manifest and restorer committed. All scientific producers and history preserved."
     }
   },
   "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged.",
   "operations": {
     "root_v8_reset": "2026-12-09T21:07UTC observed empty stores;recovered exact payload569cbf21 and reviewedproofsa69c97fc/4186fb34 plus native source identities. No original scientific calculation rerun.",
     "local_runtime": "Offline/reconnectingmessagesaround21:54..22:00;nativeGitpublicationandscientificjobscontinued. No stop or reassignment of old tails. Another exec-server unavailable/reconnecting/offline episode around22:16..22:20; native Actions continued.",
-    "github_primary_limit": "2026-12-09T22:27:28UTC: two small create_blob calls received primary403. Prepared text retained; no original budget restarted; backed off while native jobs and mathematics continued. Small publication payload write succeeded2026-12-09T22:36:58UTC. Localexec recovered22:55."
+    "github_primary_limit": "2026-12-09T22:27:28UTC: two small create_blob calls received primary403. Prepared text retained; no original budget restarted; backed off while native jobs and mathematics continued. Small publication payload write succeeded2026-12-09T22:36:58UTC. Localexec recovered22:55.",
+    "recovery_after_2300": "Local cwd vanished after reset; native jobs and small connectors continued. V8 stores recovered from exact blobs without repeating scientific budgets. Local executor later offline again. Recreated OSC/global agents explicitly with modelgpt-6.2-astra/ultra per root16; SP original task continued."
   },
   "administrative_second_extension": {
     "prepared_blob": "cb99f6b7830fc960fc01d7154559b63972894c79",
@@ -864,5 +978,15 @@
     "duplicates": 73,
     "gross_bytes": 192650,
     "scope": "Ordinarydeletionofexactbytecopiesonly;all7canonicalfilesretained. Nativeexpectedmode/SHA/bytes/SHA256foreachpath,restore80namesinscratchbeforepush. Nelder342155Bnotdeleted: originaldriverhashgap."
+  },
+  "administrative_ready_extractions": {
+    "manifest": "scripts/ready-extractions/ready-extraction-manifest.json",
+    "manifest_original": "be395ac69edb5a376b8bd03fbc69bf59d6e78113",
+    "restorer": "scripts/ready-extractions/restore_ready_extractions.py",
+    "restorer_original": "03009aa8dadc49e958aa4e7860c0af376bae6f50",
+    "snapshot": "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+    "gross_bytes": 579773,
+    "publication_run": "48429481482",
+    "scope": "4 derived ready files ordinarily deleted ONLY after exact recovery from independent historical primary gzip plus original JSON serializer and current mode/blob/byte checks. No scientific producer rerun, no history rewrite, no consumer algorithm changed. q098 and Nelder producer-gap files untouched."
   }
 }

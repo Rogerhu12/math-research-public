@@ -1,0 +1,5 @@
+# R1525 fixed receiver source
+
+The complete proof is in ../../results/R1525-convex-asymmetric-receivers-and-finite-image-registrations.md. The original ordinary-cuff input package is retained here byte for byte (Git blob 74e5a01fd0dde93f5f042699385f68d4f32c21cc,5282 bytes). It contains the literal actual receiver function and the original finite placement producer; its completed run is48425171319/job148736717670. The theorem does not use the finite sample results as a proof of reach or of a shoulder.
+
+Restore the inherited literal module closure with ../r1523/restore_original_modules.py into a disposable scratch directory, then copy this package's files dictionary into that same directory. Its imported parent modules are retained by the R1523 original packages. Running ordinary_cuff_shallow_receiver.py repeats the original32768-word placement budget; it was not run at this publication. Evaluating low(...) alone gives the actual receiver coordinates, normals and finite sampled curvature diagnostic. Global receiver convexity and C² joins follow from the analytic proof, independently of sampling. No completed common-g upper shoulder is claimed.

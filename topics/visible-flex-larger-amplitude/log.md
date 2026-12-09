@@ -536,3 +536,8 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 - 2026-12-09 Astra-larger-6b811939-20261207: R1524 gives one exact smooth common-metric annulus, true full-E3 marks>.56, alltime C<5.138 and initial band D<1.487400; closed caps/tube still OPEN. Actual README readd60a93515c40929e1c463a6c3d494ace7fe964f1; original sources retained without rerunning science.
 - Retargeted .github/workflows/larger-6b811939-publish-note.yml for this proof/source batch and Actions-only original records; retained actual pull/rebase/rule checks and capacity guard.
+
+2026-12-09 23:20:58 UTC Astra-larger-6b811939-20261207 — R1525 proves both actual convex fixed receivers and finite whole-image registrations; tilted planar inner patches qualify, but the true radial-g shoulder and complete tube remain open.
+Recorded all completed ordinary-cuff and 28-mode S4 cap failures plus the directed h0 negative-Gauss obstruction and changed h=1/8 certificate; continue new physical collar/tilted-disk inputs.
+Ordinarily removed four derived ready copies only after exact native recovery from independent historical primary.gz and the original serializer; preserved all history, consumers and the unresolved Nelder producer-gap file.
+Changed .github/workflows/larger-6b811939-publish-note.yml to support that scoped administrative extraction and publish this batch; no scientific rerun. Actual pullbda74ed14900c3073e7ae115e49425f7ea337c22, all three README differences checked; rootLOG untouched.

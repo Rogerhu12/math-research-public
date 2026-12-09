@@ -1,0 +1,92 @@
+{
+  "format": "larger-ready-extraction-recovery-v1",
+  "purpose": "Administrative byte recovery of four derived ready JSON files from independently archived primary gzip objects. This does not run the scientific solver or claim to reproduce its computation.",
+  "snapshot": "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+  "root": "topics/visible-flex-larger-amplitude",
+  "producer": {
+    "path": "topics/visible-flex-larger-amplitude/computations/strong_archive_accepted_fullflow_actual_v2.py",
+    "bytes": 18459,
+    "sha": "8f8e5366291d3740d5739bf31ba40fca831bdd54",
+    "sha256": "797fbbdad8b7887e524f490cf950f62e8075de713e2b6e5bb70d66d79d977576",
+    "literal": "(json.dumps(primary['actual_tail']['ready'], indent=2, allow_nan=False)+'\\n').encode()"
+  },
+  "serializer": {
+    "module": "json",
+    "member": [
+      "actual_tail",
+      "ready"
+    ],
+    "indent": 2,
+    "allow_nan": false,
+    "ensure_ascii": true,
+    "encoding": "utf-8",
+    "trailing_newline": true
+  },
+  "rows": [
+    {
+      "primary": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q106-m28-sixctrl-actual-r2.json.gz",
+      "primary_bytes": 82307,
+      "primary_git_blob": "bca846c724ed371c22baaf28f73303528b5fe126",
+      "primary_sha256": "83c4c9fdb2b493a42ed4328c507b977c4d12fa5d5839a901bfa20f488621a293",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q106-m28-sixctrl-actual-r2-accepted-ready-extracted.json",
+      "bytes": 145046,
+      "mode": "100644",
+      "sha": "098504d410e87af1206cda19096849d9dd34cff2",
+      "sha256": "c78ff7ca7c3a7e4e79ea383212337447c4ad8dd0991a3414856bf6de3870e3ee",
+      "archival_manifest": "86f21b162d7b36491bb909931cbfb0e8bbc38cf9",
+      "source_member": "actual_tail.ready",
+      "provenance": "Pure original archiver's explicit fresh extraction line is bound by source SHA256 in this manifest."
+    },
+    {
+      "primary": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q122-m28-pure-secant-actual-r1.json.gz",
+      "primary_bytes": 87839,
+      "primary_git_blob": "2440823de518198355686642c9ed1e5e32f2d15f",
+      "primary_sha256": "006eaa15e9b1416aa72140e616e1ecf75461033df8448ade0bbd812826d210a8",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q122-m28-pure-secant-actual-r1-accepted-ready-extracted.json",
+      "bytes": 145071,
+      "mode": "100644",
+      "sha": "6de187a7f19cb6124bb82db4b954bbdb130a4f9c",
+      "sha256": "10008d62fb9fbcbfd7b4453e4dd8956a4b80fbfd0218fe4269b40eb6eb8729e4",
+      "archival_manifest": "e2a335307b5738c58aeaf09944c338545c988de4",
+      "source_member": "actual_tail.ready",
+      "provenance": "Pure original archiver's explicit fresh extraction line is bound by source SHA256 in this manifest."
+    },
+    {
+      "primary": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q122-m32-sameg-actual-r1.json.gz",
+      "primary_bytes": 65261,
+      "primary_git_blob": "3de43ebb4cd4cd4c3cf1a2cc2aab58e3c7c44c67",
+      "primary_sha256": "4c0e13b2ea4e2541e75891a3b4fafa93ffc2f8331cfdcdc7e4083ac3cbfef1ad",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q122-m32-sameg-actual-r1-accepted-ready-extracted.json",
+      "bytes": 144428,
+      "mode": "100644",
+      "sha": "0271a30d82ee8bb4af30221901e5bc2c4b6daba5",
+      "sha256": "10da26534240e8f3870282497cac015792a4d6f2425b7e7f23ed84a202411fec",
+      "archival_manifest": "dfa916a6ca59ff2da7f44b7cf9710f3e7271f497",
+      "source_member": "actual_tail.ready",
+      "provenance": "Pure original archiver's explicit fresh extraction line is bound by source SHA256 in this manifest."
+    },
+    {
+      "primary": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q126-m32-tail2-actual-r1.json.gz",
+      "primary_bytes": 133431,
+      "primary_git_blob": "148e5358d6d0b3d2c25ffb6e9d1399493130dfb9",
+      "primary_sha256": "917d859e8a73fa663db1839e354909ae4f174bad1895f8717c20705cdd702aaf",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q126-m32-tail2-actual-r1-accepted-ready-extracted.json",
+      "bytes": 145228,
+      "mode": "100644",
+      "sha": "4d0dd586833427467fad34d9a7c80ebc86dc37be",
+      "sha256": "621b71f00bec98ccf7cb90e465c613b53fdba2adc6a79c9d974797d9d59c6ec0",
+      "archival_manifest": "94e2d72ef870abd405fb9ef382d5098e398a4faf",
+      "source_member": "actual_tail.ready",
+      "provenance": "Pure original archiver's explicit fresh extraction line is bound by source SHA256 in this manifest."
+    }
+  ],
+  "gross_deleted_bytes": 579773,
+  "audit_git_blob": "b41ca4e6fe29a87b47ac751e2f31527cd8b979c7",
+  "limitations": [
+    "The fullflow solver is not executed. Recovery extracts its already archived actual_tail.ready member.",
+    "Historical primary inputs are available in the pinned commit even though later main removed their paths.",
+    "The original computational producer and consumers must remain preserved; restore these paths into a disposable checkout before running a consumer that requires them.",
+    "The q098 file is deliberately excluded because its separate original writer is not identified here.",
+    "The numerical-m2-tail-gate-nelder.json producer gap is unrelated and is not touched."
+  ]
+}
