@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-09 05:38:21 UTC / 2e57e1a72a620074654aebbf9cbf168127d54bba**。
-私库最近实际终端 pull 为 **2026-12-09 05:32:33 UTC / cb1ced7ba5731b22479d0233a28bda49d86d93dd**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-09 05:52:40 UTC / 9f60dfb7a7fd7c23a8295acf1d3787a639211f1b**。
+私库最近实际终端 pull 为 **2026-12-09 05:52:39 UTC / 873d9d25b3e1b19e23f14de3443c62f43d696cfa**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于03:52:13真双bootstrap/README核验success，03:52:14才退旧48188362906（已cancelled）。新每20min真双partial pull，320min从03:52:14至约**09:12 UTC**，**12-09 08:40 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
