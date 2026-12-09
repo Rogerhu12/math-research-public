@@ -37,3 +37,9 @@
 原两曲线的完整有权挠点迹在所有奇层全消，全部偶层配真实准典范同源、Néron微分尺度及原旧标，给整变形盘恒等式 $F_E^+=P(U_a-1)F_R^+$；其中 $P$ 是原signed Rubin级数除以固定rank-zero单位及真平滑单位。此式经所有有限字符和完整准典范点确定，未除个别字符值。在 $v=u^{p+1}$ 上 $(U_a-1)v^j=-(j+1)d\,v^{j+1}+\cdots$，故 $k[t]/t^p$ 与 $k[v]/v^p$ 的实际作用为滤过同构，前 $p$ 个原角系数逐一恢复原signed级数。第二项仍是原二次首导；其无穷研究素数非零尚缺。[完整证明](results/R1510-the-full-signed-comparison-operator-and-its-first-p-triangular-reads.md)。
 
 实际同步：2026-12-09 09:39:50 UTC，Actions run 48272873453 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8c05cb6440130df8f679673d7f47b4af3fcdbb7c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1511：保原全部旧标的真实超奇异同源及其非零移动二次读数
+
+核定原超奇异最大整环及首个素于30的混合自返次数 $(p+4)/3$，保留三条循环核在2、3、5处的完整旧字符与较低导子分量。Lader的实际变形作用给零常数、零首两角项输入的移动二次项为次数小于 $p$ 的显式多项式，其 $f_6$ 系数为单位。用原旧标上逐点恒等、次数 $O(p)$ 的真实循环同源及严格反平均，证明至少一个原未平均输入的移动二次读数非零。该读数属于完整提升核的Robert范数；商的特征零CM导子确随同源次数改变。仍须证明它能回到原native signed二次项，当前未把两者等同。[完整证明](results/R1511-native-old-mark-preserving-supersingular-isogenies-with-a-nonzero-moved-quadratic-read.md)。
+
+实际同步：2026-12-09 09:42:03 UTC，Actions run 48273408380 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e33814ac18a7fbb70c70292d269a8d8fcdc5325d**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1511（保原全部旧标的真实超奇异同源及其非零移动二次读数）**。核定原超奇异最大整环及首个素于30的混合自返次数 $(p+4)/3$，保留三条循环核在2、3、5处的完整旧字符与较低导子分量。Lader的实际变形作用给零常数、零首两角项输入的移动二次项为次数小于 $p$ 的显式多项式，其 $f_6$ 系数为单位。用原旧标上逐点恒等、次数 $O(p)$ 的真实循环同源及严格反平均，证明至少一个原未平均输入的移动二次读数非零。该读数属于完整提升核的Robert范数；商的特征零CM导子确随同源次数改变。仍须证明它能回到原native signed二次项，当前未把两者等同。[完整证明](results/R1511-native-old-mark-preserving-supersingular-isogenies-with-a-nonzero-moved-quadratic-read.md)。
+
 - **R1510（全有符号比较算子及前p个原角系数的三角读取）**。原两曲线的完整有权挠点迹在所有奇层全消，全部偶层配真实准典范同源、Néron微分尺度及原旧标，给整变形盘恒等式 $F_E^+=P(U_a-1)F_R^+$；其中 $P$ 是原signed Rubin级数除以固定rank-zero单位及真平滑单位。此式经所有有限字符和完整准典范点确定，未除个别字符值。在 $v=u^{p+1}$ 上 $(U_a-1)v^j=-(j+1)d\,v^{j+1}+\cdots$，故 $k[t]/t^p$ 与 $k[v]/v^p$ 的实际作用为滤过同构，前 $p$ 个原角系数逐一恢复原signed级数。第二项仍是原二次首导；其无穷研究素数非零尚缺。[完整证明](results/R1510-the-full-signed-comparison-operator-and-its-first-p-triangular-reads.md)。
 
 - **R1509（若成功研究素数仅有限则原Hamilton余数阶具有一致小矩上界）**。对原完整Hamilton表在其自身辅助素数 $q$ 的真余数 $v_q$，以出版basic-element矩阵及两种CM系数槽证明：充分大 $p\mid q-1$、$p\nmid\#E(\mathbf F_q)$ 且 $\Sha[p]\ne0$ 时 $v_q$ 为 $p$ 次幂。因而若仅有限研究素数有 $\Sha[p]=0$，同一固定全旧射线上 $o_q=\operatorname{ord}(v_q)$ 受 $C(q-1)/\operatorname{rad}(q-1)\cdot g(\lambda-1)$ 控制。两段Brun–Titchmarsh与格点尾界严格给所有 $0<\theta<1/2$ 的条件平均 $o_q^\theta$ 一致有界，并给全部有限局部Euler概率。证明某个原小矩无界即可推出无穷研究素数上完整通常主部为零；该下界仍待证明。[完整证明](results/R1509-a-uniform-moment-bound-for-native-hamilton-residue-orders-if-only-finitely-many-study-primes-succeed.md)。
