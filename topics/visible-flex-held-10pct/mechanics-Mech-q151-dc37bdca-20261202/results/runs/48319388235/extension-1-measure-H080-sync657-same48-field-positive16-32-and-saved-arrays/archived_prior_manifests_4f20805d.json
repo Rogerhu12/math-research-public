@@ -1,0 +1,8 @@
+{
+  "source_commit": "392bd0d2b857d200b458e818e61809f4212b1c38",
+  "retained_current_manifest": "results/runs/48319388235/extension-1-measure-H080-sync657-same48-field-positive16-32-and-saved-arrays/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 30556,
+  "tracked_directory_before_bytes": 200008702,
+  "registry_sha256": "44acb7d8f02a679ad41901fd590005e7128b0db9cdd060007d383cb3e4b48d2a"
+}
