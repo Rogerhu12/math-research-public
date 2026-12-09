@@ -201,3 +201,5 @@
 - [十标精确材剪与完整相对谱](results/R940-four_exactly_anchored_material_shears_reduce_both_spectral_ends_on_the_continuously_thick_released_torus.md)、[奇支撑与主率定向修正](results/R940-odd_initial_width_control_and_anisotropic_terminal_radius_repair_give_two_different_contact_outcomes.md)：同一六步厚母仍达双宏，独立谱 $[.560879,1.456733]$；另改物形的611时接触未过。
 
 - [Elliptic world 464 with genuinely moving ear-start lines](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md). Independent upper/lower Gram errors 0.153505/0.153095 after 25 further physical steps.
+
+- [五个实际仿射量上的A/M显式归正与两周期](results/R940-area_and_total_mean_curvature_can_be_eliminated_exactly_on_the_affine_parallel_torus_before_its_two_periods_are_returned.md)，329时实物的焦/球1.223074/1.207406，原正签见证.292204D，作为独立失败登记。

@@ -1,0 +1,15 @@
+# Elimination of area and total mean curvature on the affine parallel torus
+
+Write $n$ for the outward unit normal and $M=\int H\,dA$, positive on an outward round sphere. Let $L=\exp(P)$ for a symmetric trace-free matrix $P$. Under $L$, the signed parallel support $d$ becomes the support $d e_L(\nu)$, where $e_L(\nu)=|L^T\nu|$. Indeed $L n$ is the gradient of the homogeneous support function $|L^T\nu|$ at $\nu=L^{-T}n/|L^{-T}n|$. The torus Gauss map has degree zero. Consequently any regular Gauss support has exactly affine area response and preserves $M$. In particular $A(L(S+d n))=A_L+d J_L$ and $M(L(S+d n))=M_L$. To attain prescribed $A_*,M_*$ with a final positive scale $\gamma$, choose
+
+$$
+\gamma=M_*/M_L,\qquad d=(A_*/\gamma^2-A_L)/J_L.
+$$
+
+This needs $\gamma>0$, $J_L\ne0$ and a regular parallel. The coordinate formula uses $Q=L^{-1}L^{-T}$, $u=Qn$, $a=\sqrt{n\cdot u}$ and the shape operator $S=dn$ extended by zero on the normal. The three integrands against the old surface area are $a$ for $A_L$, $a\operatorname{tr} S$ for $J_L$, and $[\operatorname{tr}(SQ)-u\cdot Su/a^2]/2$ for $M_L$. The last expression follows by pulling the unit spherical support at $LS$ back to the support $a$ at $S$, then differentiating $A(L(S_{\varepsilon a}))$ at zero. In particular all five matrix derivatives are ordinary derivatives of the same three surface integrals.
+
+On the released initial torus, 92 defining times and 280 accepted physical steps left the two marked harmonic-period deviations below 0.00109803 and 0.00036438 on 329 independent times and 3,019 materials. The offset ranged from 0.00234651 to 0.01140001 and the similarity from 1 to 1.014631. Its five offset-derivative columns had a maximum centered-difference discrepancy $5.54\,10^{-11}$. The independently integrated quadratic area remainder, zero for exact integration, was at most $2.51\,10^{-9}$ relative. The integrated work and independent values of $M_*$ were 23.4349441 and 23.4345664.
+
+The same independent field gave common-tensor error **0.988591**, and focal and ball ratios **1.223074 and 1.207406**. For the designated signed Procrustes measures, choosing the prescribed determinant sign for each gave 0.292204 and 0.464605 initial-diameter units. The old terminal chord gave an absolute lower estimate of $-0.019021$ for the image difference and therefore establishes no positive image difference here. The narrow six-step family retains its own stronger geometric result. This five-affine curve fails both measured contact gates, and its registered proper-sign witness misses the marked threshold.
+
+Source `scripts/r940_fix_both_area_and_total_mean_curvature_before_returning_the_two_actual_periods_of_the_released_torus.py`, blob `f4dd2aadd4eacd4a44bc8d438d23f31d21359a62`. Native 48304652759, job 148305729291, artifact 16286045701 (43012 bytes), SHA-256 `28e6fb35c560f18802ea7cb6cfb268b4ba92530a406a6833570e3f7171b0f1be`. All defining matrices, offsets from the return integrals, spectra, active sites and time nodes are preserved in the artifact.
