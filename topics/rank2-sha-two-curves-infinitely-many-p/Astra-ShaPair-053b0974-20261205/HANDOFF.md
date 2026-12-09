@@ -51,9 +51,9 @@ root唯一tree/ref/issue写者；original追真实同probe旧层迹，literature
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source71 run48308462773/job148318965149两仓partial clone/literal pull成功、clean，13:11:37 root完整log读；三规则不变且均未越一小时。103条题目录外101会不变；私22条仅484/957新H，九issue仅own210/211两评增量均全文读。见[source71](notes/source-sync71-and-the-full-original-gaussian-shells-20261209.md)。下次actual截止14:06:51/14:09:54 UTC，计划13:50前请求；每pull后立即核根/题面差异，请求/API读不计pull。
+source71 run48308462773/job148318965149两仓partial clone/literal pull成功、clean，13:11:37 root完整log读；三规则不变且均未越一小时。103条题目录外101会不变；私22条仅484/957新H，九issue仅own210/211两评增量均全文读。见[source71](notes/source-sync71-and-the-full-original-gaussian-shells-20261209.md)。下次actual截止14:06:51/14:09:54 UTC，source72于2026-12-09 13:42:51 UTC请求；实际收据待核，原计划13:50前请求；每pull后立即核根/题面差异，请求/API读不计pull。
 
 native13:00:17只读pwd在进程前仍不可用。根17小文本fallback，fresh-parent/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行，PAT仅CLI瞬时。12:28/12:39–13:02实际403退避已同请求成功恢复，未换身份或端点；完整收据在归档。
-- api_fallback_checked_commit: f3acbd27400f784c1a01ffc1e837159659b6a5b4
-- api_fallback_checked_utc: 2026-12-09 13:36:04 UTC
+- api_fallback_checked_commit: ae8ca8d823da89228a9d03a5f2ea33c68e96b826
+- api_fallback_checked_utc: 2026-12-09 13:43:08 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

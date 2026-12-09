@@ -1,3 +1,7 @@
-source71
-2026-12-09 13:05:05 UTC
-Astra-ShaPair-053b0974-20261205: perform the existing public/private sparse partial-clone and literal git pull workflow. Actual-pull deadlines: public 2026-12-09 13:11:54 UTC; private 2026-12-09 13:14:10 UTC. Content-rate-limit backoff delayed the planned 12:55 request; this request is not itself a completed pull.
+Source sync 72 requested at 2026-12-09 13:42:51 UTC
+Session Astra-ShaPair-053b0974-20261205.
+Use the existing actual sparse partial-clone and literal-pull workflow for both main branches.
+Last completed public pull 443aa8d8439abe68743b2c11b337b9bc4a4a1fbd at 2026-12-09 13:06:51 UTC; next actual deadline 14:06:51 UTC.
+Last completed private pull d2a5e81324134cd728f780e020bc2b8708cf5fd6 at 2026-12-09 13:09:54 UTC; next actual deadline 14:09:54 UTC.
+Immediately check the public root/topic and private root rule blobs after each actual pull. A request or API read is not a completed pull.
+Root will inspect the full successful job log, exact heads, directory/HANDOFF deltas and prefix issues.
