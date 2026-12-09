@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148014998949 actual git pull --rebase：公2026-12-09T03:13:56Z已读15656dd03bbba9d80c218fb5a10f353841efb24a，私2026-12-09T03:14:03Z已读eb7b14300772e6ddbb6e2c3437ffc2f6e87ae7ce；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：ordered_balance
+
+**R2119-the-real-sizes-and-mixed-gaps-of-the-original-ordered-half**（已证明）：[完整证明](results/R2119-the-real-sizes-and-mixed-gaps-of-the-original-ordered-half.md)。同一实际有理半点及其原N、P=p^h、b=XY：有效绝对C给Plog a、Plog b=2N²hhat(H)+O(log(3+|N|)loglog(8+|N|))，Plog X、Plog Y=N²hhat(H)+同误差。旧a/b与单位端点结论不重计；新付有序X/Y、四项统一精度及|a−X²|、|a−Y²|真mixed差下界，后者从有限固定二次型零点到固定代数椭圆对数，不能改成任意邻近平方。同原系数位若已知所有XY素q满足q≡(−3/q) mod p^g（1≤g≤h；初层仅g=1，真p^h层才g=h），则N≡±1或±3 mod p^{max(0,h+g−d_p)}。d_p≤g时四种实际差至少exp(c p^{h+2g−2d_p})，full层才为exp(c p^{3h−2d_p})；P=p非Wieferich时为exp(cp)。没有把端点高幂当已达Cartan层，也未将初层missing上界移到高层。
+
+根全文13375字符72c027逐项独核，height全文核前版所有real/mixed证明。C上实数极限B→0与L→0分开，后者唯−√3且固定φ_tH/R的对数非零；精确等于有限mixed目标时canonical height先界N再界P。David/Bosser–Surroca Theorem4.2固定点固定域将其余高度因子吸入绝对常数，保留单次loglog。root明确核全层条件g与形式深d_p、prime-to-p reduction阶及指数h+2g−2d_p；此前同阶/单位端点/固定差推论标为旧输入。此为下界与真退化消费者准备，未宣称所有大指数都不可能。 前两次写ref服务错误已立即触发实际rebase，第一次job重跑接口短暂403，重试成功；03:44两库pull完成，三README原blob全核无变后在最新main重组同一结论。
+
+本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
