@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "a48c79df9e9d2016445a66eac061b96ec0d256a5",
+  "reviewed_commit": "a5f21d537f8cc75ca591499a9ee7f44d5bed1a2e",
   "entries": [
     {
-      "number": 1482,
-      "source": "notes/2026-12-09-four-native-toric-components-of-a-norm-ten-translate-and-a-dyadic-tower-through-the-original-coefficient-225-line.md",
-      "source_blob": "144514ebefa0acdc3ba7045d8340cd6cdca05157",
-      "result": "results/R1482-four-native-norm-ten-components-and-a-dyadic-deformation-through-e225.md",
-      "title": "范数十的四个真实环分量与经过原225线的二进变形",
-      "summary": "完整18个norm10右理想及三同时旋转给四个且仅四个旧character：曲线对225/2500、28125/20、22500/25、180/3125，精确Haar质量与j、h正反相位均保留。两整J零在原225零条件下等价三个R0分量的J/M同值，不能逐个删除R0导数。任意固定全旧域上用阿贝尔高度下界与Kummer-Chebotarev构造正密度split研究射线，使norm10奇幂在旧3/5返回而2沿真深geodesic；原M1非零给除幂极限非零并迫真2环频率无界。深2尾未消去，尚未推出原225的无穷素非零。"
+      "number": 1483,
+      "source": "notes/2026-12-09-the-ordinary-logarithm-from-the-original-scalar-hamilton-product-at-every-good-split-prime.md",
+      "source_blob": "3984f9d1b179a7f17f324cb631a1515d36b003b1",
+      "result": "results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md",
+      "title": "每个良好分裂素数上原Hamilton标量对普通对数的真实检测",
+      "summary": "失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。"
     }
   ]
 }
