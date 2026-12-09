@@ -1,4 +1,4 @@
-name: Bound complete R607 signed ray prefixes from saved physical covers
+name: Tighten complete signed prefixes by action and foot correlation
 on:
   workflow_dispatch:
   push:
@@ -38,7 +38,7 @@ jobs:
           python - <<'PY'
           import hashlib,os,pathlib
           d=pathlib.Path(os.environ['NOTES'])/'r508_physical_material_integral'
-          for name,want in [('r617_signed_ray_prefix.py','20f08f04a0a3eb1bf23dec2b08ba51a6a5d873b8d649260e56634422168bc082'),('r607_signed_action_mass.py','b31c229f847536e165e086c9ee8fc38e9624b6702e652101b443ded4120924e9'),('r607_whole_body_transfer.py','01a9e11e0024b95d3d7cafa086e48a89f8ac973b1c13aa0e7b5faf111b79edd9')]:
+          for name,want in [('r617_signed_ray_prefix.py','a572b42fc4bd62473e3fbff4946f279e384c1fcd0445645e525fa54d99bfd9de'),('r607_signed_action_mass.py','b31c229f847536e165e086c9ee8fc38e9624b6702e652101b443ded4120924e9'),('r607_whole_body_transfer.py','01a9e11e0024b95d3d7cafa086e48a89f8ac973b1c13aa0e7b5faf111b79edd9')]:
               assert hashlib.sha256((d/name).read_bytes()).hexdigest()==want,name
           PY
       - name: Measure complete topic size from metadata
@@ -58,28 +58,11 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          run-id: 48106058654
-          artifact-ids: '16189166166,16188551445,16189716045,16186899873,16186904142,16188826552,16188219303,16189167104,16188044540,16189745230,16188678553,16189690375,16187988088,16189500469,16188264293,16187209004,16190130417'
+          run-id: 48202502790
+          artifact-ids: '16237197415'
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/ray-prefix-inputs/potential
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: 48184080967
-          artifact-ids: '16228436549'
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/ray-prefix-inputs/old-body
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: 48189829923
-          artifact-ids: '16232095942'
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/ray-prefix-inputs/true-body
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: 48066353946
-          artifact-ids: '16170227061'
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/ray-prefix-inputs/gauss
+          merge-multiple: true
+          path: ${{ runner.temp }}/ray-prefix-inputs
       - name: Integrate the new signed-prefix enclosure
         run: |
           set -o pipefail
@@ -104,10 +87,3 @@ jobs:
           retention-days: 7
           if-no-files-found: warn
           path: ${{ runner.temp }}/ray-prefix-output/
-      - uses: actions/upload-artifact@v4
-        if: success()
-        with:
-          name: preserved-signed-prefix-inputs-${{ github.run_id }}
-          retention-days: 7
-          if-no-files-found: error
-          path: ${{ runner.temp }}/ray-prefix-inputs/
