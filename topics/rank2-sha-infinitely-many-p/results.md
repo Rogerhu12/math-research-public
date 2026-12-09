@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1473（E225除点端点与原Hamilton对数的实际Frobenius支撑）**。以E225[q^h]全部primitive点的分离整坐标构造全Galois端点积；惯性处排ττ′=−2保原A_p精度，split处primitive CM标量固定点等价于q^(2h)|#E225(F_r)，不全裂时原cap/parent递推保J_w。真正Galois域的primitive多项式给共同有理dilog的Frobenius判据。Miller函数对完整Hamilton拉回的Weil互反恰为m次幂、Tate符号零，故尚须把这个支撑接到两原MW点的实际二阶读数。[完整证明](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)。
+
 - **R1472（真实零中心非零质量截面与七、十三的完整读数）**。两处分离λ投影构成真实D12不变G，M=−M_A/12非零、原J=0；(wc)^2=−21给三态原J=(1,−1,0)log(z7)M。完整7相位的X7精确消一个自由参考J，留3J_+−δlog(z7)M_A/12；左边未被原坏条件迫零。原13奇角的四个primitive12逐个中心乘积非零，Hecke域恰Q√3，不能删除或当有理椭圆twist。全部7/13好球有明确代表，旧格真降60维；7全8邻无λ只消完整study投影，n-even仍逐inverse角色抵消J_+。[完整证明](results/R1472-a-zero-centered-original-distribution-and-the-complete-seven-thirteen-readings.md)。
 
 - **R1471（真实实圆分端点高度与两项原系数的分母）**。对纯惯N=p0^(2m)及q>1300N²+2、q≡3 mod4，primitive线性因子的det界和奇局部度严格排专化分子母共同整除，所有真分母仅在split K且r≡±1 modq。b的真对称保pole，区间[1,5]的Jensen势给按域次已归一的高度≥(arcosh(3/2)/2−CN/q)degF_N。真实absolute Frobenius两系数D_N、D_(N/p0)由σ_p0对齐，其分母height和至少再乘2(p0²−1)。这是同一个q的低指标全窗，未以小密度推出小半径损失，亦未忽略Norm后可能抵消。[完整证明](results/R1471-real-cyclotomic-endpoint-heights-and-the-denominators-of-two-actual-frobenius-coefficients.md)。

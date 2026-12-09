@@ -35,3 +35,9 @@
 R1470、R1471 已逐字核正式正文及来源重写后的链接；run 48213806478/job 147996412062 的完整日志已读，两个实际 pull 的 README diff 均为空。R1472 的 run 48216046816/job 148004022588 全日志已读：第一次推送遇到 main 并发更新后，立即实际 pull --rebase；两次同步回执如上，最终正式提交 **146b11bc6739ec02d33485e158afee4962d94017**，正文经链接正规化与已审来源逐字相同。本次再试本地原生 pull，终端仍返回 Selected environment unavailable；继续按已读根规矩保存并推小文本，Actions 的实际稀疏克隆及正常 pull/push 保持运行。
 
 正在完整复核两份新源：固定 E225[q^h] 全Galois端点将允许分母限制到其自身的完整除点Frobenius；原π300在单层新边格上有模 p^(2h) 的指定harmonic类，逐边保留完整二阶读数。二者尚未作为横向非零结论。后续主线为 fullold 辅助素数下两参照Euler因子的有限群环比较、Hamilton混合壳的原始角度张量，以及保持原惯/普通moment的逐旧状态独立端点。明确保留原参照E−1800与π300参照E400的区别。
+
+### R1473：E225除点端点与原Hamilton对数的实际Frobenius支撑
+
+以E225[q^h]全部primitive点的分离整坐标构造全Galois端点积；惯性处排ττ′=−2保原A_p精度，split处primitive CM标量固定点等价于q^(2h)|#E225(F_r)，不全裂时原cap/parent递推保J_w。真正Galois域的primitive多项式给共同有理dilog的Frobenius判据。Miller函数对完整Hamilton拉回的Weil互反恰为m次幂、Tate符号零，故尚须把这个支撑接到两原MW点的实际二阶读数。[完整证明](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)。
+
+实际同步：2026-12-09 03:02:58 UTC，Actions run 48217834109 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e4ecd5a89eb3f20227cda906259c7ae9e5ff1024**；相对前次已读提交，根 README 与本课题 README diff 均为空。
