@@ -378,3 +378,5 @@
 - [Installation-circle height ceiling and complete diameter of two new outward-reference classes](results/R940-the-installation-circle-imposes-a-height-ceiling-and-a-compact-positive-filter-can-use-a-closed-reference-of-height-two-point-nine-five.md).
 
 - [Uniform interior gain for every control on the former short polar platform](results/R940-the-available-amplification-of-two-regular-modes-is-uniformly-bounded-on-every-short-platform-between-the-actual-polar-ramps.md).
+
+- [Full tube of the unspliced 24/256 world at its sharp diameter](results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md#the-original-full-24256-update-also-has-a-complete-tube)
