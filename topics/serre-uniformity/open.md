@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-ordinary_unit_saturation-eea2336105d7.md](notes/2026-12-08-open-before-ordinary_unit_saturation-eea2336105d7.md)；未付量词均保留。
+
+**R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units**（已证明）：[完整证明](results/R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units.md)。在整 $J$、满非分裂正规化像及非二次自身超奇异类型的原曲线上，邻接判别式比的 $W$ 整格恰为 $p^aU_W$，且 $0\le a\le\nu-1$；$\nu=1$ 时饱和。首个真实局部系数非零并精确给出 $\nu-1+(\theta(p^2-1)+p-1)/(p^2-1)$ 的深度。连同全部 $p^{\nu-1}$ 次规范除法后的零读数，证明实际类型字符消去所有普通单位，其虚单位读数因而规范下降到原 $\mathrm{Cl}(F)[p]$ 的实际理想幂生成元。
+
 此前完整页面保存在[2026-12-08-open-before-gauss_bessel_fixed_place_boundary-6719ecb7bf96.md](notes/2026-12-08-open-before-gauss_bessel_fixed_place_boundary-6719ecb7bf96.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-open-before-type_character_kills_torsion_crossratios-9d9d58030e22.md](notes/2026-12-08-open-before-type_character_kills_torsion_crossratios-9d9d58030e22.md)；未付量词均保留。
@@ -21,8 +25,6 @@
 **R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field**（已证明）：[完整证明](results/R2119-the-actual-coefficient-prime-in-the-ordinary-class-group-of-the-mirror-field.md)。指定原[J]₃=[2p^j]在mirror F=Q√((1728−J)/27)给真实α=8+√d、tr16、normJ/27。p处分裂的选定𝔭满足[𝔭]∈3Cl(F)，除2split且v₂J≥13时精确改为j[𝔭]+[𝔩_val4]=0；所有真分母和3价均付。整J>1728、K=−3D0时F=−D0、2ram，另ord[𝔭]>2ω(D0)。这是实际原不变量的ordinary Artin必要条件，Cl/3=0时自动，未排任大D0或孤立p。
 
 **R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field**（已证明）：[完整证明](results/R2119-simultaneous-parities-at-the-two-physical-widths-of-the-common-rotation-field.md)。同一原K使width3P所有偶G行子集、其余det B行的真实靶rank0；若分母奇阶素支持在5(12)，width6P所有奇G子集也rank0，频率逐ℓ为2a,a。原真q同位满足全部parity valuation不等式；置Jℓ共同理想norm、Kℓ=M_B M_G/Jℓ²，得Y^w|∏Jℓ·gcdℓKℓ(w=1或2)。共同K=−3D0、D0素支持5(12)时全部parities可用，Y^w|∏Jℓ，每真q在每已覆盖width必有某ℓ同位两行共同零点；singleton双width给Y²|Jp和det完整高度1/24主项。D0需1(8)且与P互素，固定或较小D0旧已排，余下大D0和共同零点不被假定消失。
-
-**R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels**（已证明）：[完整证明](results/R2119-one-rank-zero-mordell-target-on-a-product-of-original-cubic-cartan-levels.md)。原S全为ℓ5(12)、P=∏ℓ、s=4∏ℓ^{αℓ}≡±1(9)、[sJ^e]₃=1时，同一真实3P tensor marking与各det行下降到A1^(P)。完整两同源下降使其在Q及M均rank0；原极同位tensor Schur平方给Y=den(J)^{1/P}|∏M_B(ℓ)，从而非整N/P<Σ(ℓ−1)/36。此约束同曲线全部已达层，不需Galois独立性。实际Kℓ由R1927必相同；共同K=M已R2040旧绝对有界，singleton退回旧类，孤立任大首层与整J未排。
 
 ## 已核对但不计新增覆盖的结构结果
 

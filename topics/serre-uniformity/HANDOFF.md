@@ -12,9 +12,21 @@
 
 完整finite-field Cardano分三种discriminant并付重根，所有Gauss字符非平凡且α(−1)=1；Mellin inverse的求和变量不偷换。原β/s到新a精确为−4/(Ds²)，q±1(modp)只给±s，矩阵全秩不误作指定项非零。只采用本稿证明的cubic恒等式，不调用Gu未核全分类；不是G12反例或新增原p覆盖。
 
-本次实际同步：run48414366706/job148745685767 actual git pull --rebase：公2026-12-09T23:09:54Z已读527fa7f7d317766a94ecc2481d3ee18fa11ba508，私2026-12-09T23:16:35Z已读e91b93c2520f9c2f2d9f7ee4bb782cdbb91c043c；根/题/私根README blob核对无变。
+本次实际同步：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 唯一127诊断已native推19aa1572752c58803a0e57e39e1886b007f8be34；停止固定阈值细化。随后读height全ordinary-unit saturation稿c09de06d7a8994215958c22df33b85afc0407b04及aux Gaussian ram-prime Artin v2稿942f0b547da4f817c7335296ff57c38f68ed2ded；两个新消费者分别把非零源落实到真实Cl[p] lift和指定ram class/Gaussian digit，不以维数替代非零。
 终端补充回执：2026-12-09T23:26:46.853519+00:00 actual git pull --rebase；public 已读33ae4518a3613b5ea51b4c6b2bed070462a3f919；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：ordinary_unit_saturation
+
+**R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units**（已证明）：[完整证明](results/R2119-local-saturation-of-the-neighboring-units-and-the-type-character-on-all-ordinary-units.md)。在整 $J$、满非分裂正规化像及非二次自身超奇异类型的原曲线上，邻接判别式比的 $W$ 整格恰为 $p^aU_W$，且 $0\le a\le\nu-1$；$\nu=1$ 时饱和。首个真实局部系数非零并精确给出 $\nu-1+(\theta(p^2-1)+p-1)/(p^2-1)$ 的深度。连同全部 $p^{\nu-1}$ 次规范除法后的零读数，证明实际类型字符消去所有普通单位，其虚单位读数因而规范下降到原 $\mathrm{Cl}(F)[p]$ 的实际理想幂生成元。
+
+完整证明核对了非零二项式系数、CM 标记及实际 p 点首项、原邻接整格的 Nakayama 生成、指数三惯性时各邻接判别式的共同 p 赋值、规范局部除法无 μp 歧义；没有使用 Leopoldt，也没有从未饱和几何格的零读数直接跳到全单位。非零普通类群仍不保证非零类型读数，绝对界未付。
+
+本次实际同步：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+23:26 UTC 固定 Cartan 位置的 Gauss/Bessel 边界已由终端推送为 8232fc63d858041a4d09344e8e6c37d004b2a935；随后终端再次离线，本条按根规则8继续小文本提交。本条发布前已由既有工作流完成两仓实际 pull --rebase 并核对三份 README；最新回执见上。
