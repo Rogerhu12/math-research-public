@@ -208,13 +208,17 @@ def physical(pr,cur,geom,v,shift,q,prior):
     return c
 
 
-def calculate(root,out,part,parts):
-    nodes,rows,ids,old,E,prior,mean,edges,sup,hull,npack,lower=inputs(root,measured(root))
-    if ids.tolist()!=[85,86,88,396,397,398,399,4116,4117,4118]:
+def calculate(root,out,part,parts,install=measured,refine=None,expected=None,name='positive-robin.npz'):
+    nodes,rows,ids,old,E,prior,mean,edges,sup,hull,npack,lower=inputs(root,install(root))
+    if expected is None:
+        expected=[85,86,88,396,397,398,399,4116,4117,4118]
+    if ids.tolist()!=expected:
         raise ValueError('unexpected preceding real coverage')
     ix=np.array_split(ids,parts)[part]
     replace_by_measurements(nodes,rows,old,E,mean,edges,sup)
     loc=local_rows(nodes,rows,ix,E,mean,hull,lower)
+    if refine is not None:
+        refine(loc,nodes,rows,hull)
     shifted_rows,q,extra=shifted(nodes,rows,loc,tails(root))
     prices=[];choices=[];all_prices=[];bounds=[]
     for i in ix:
@@ -247,7 +251,7 @@ def calculate(root,out,part,parts):
         bounds.append([loc[i]['a'],loc[i]['d'],loc[i]['supA'],loc[i]['supE'],loc[i]['supD']])
     out.mkdir(exist_ok=True,parents=True)
     val=np.array(prices).reshape(-1,8)
-    np.savez_compressed(out/'positive-robin.npz',nodes=nodes,indices=ix,physical=val,selection=choices,
+    np.savez_compressed(out/name,nodes=nodes,indices=ix,physical=val,selection=choices,
                         continuous=all_prices,coefficients=bounds)
     print('TRUE_POSITIVE_ROBIN',json.dumps(dict(part=part,indices=ix.tolist(),physical=val.tolist(),
           passed=ix[val.max(axis=1)<.001].tolist())),flush=True)
