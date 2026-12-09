@@ -32,7 +32,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install the exact directed arithmetic runtime
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
       - name: Enclose only the previously untested short prefix
         run: |
           python - <<'PY'
