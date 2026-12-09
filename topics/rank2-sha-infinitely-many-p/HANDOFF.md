@@ -35,3 +35,9 @@ Actions run 184（48420156114；job 148718895255）已实际完成五条补证�
 完整B_p(X,λ)双restricted插值及真实μ_(p+1)平均逐项给N_p(X−d)^2；X=0留下全部负整数值。原坏只杀常项并加各d精度，平均完整germ仍非零；尚需同一物理theta图的回传，不把负移当原端点。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
 
 实际同步：2026-12-09 22:51:01 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17d055aea312d294180a99bb8be1b3bc3a11231f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1561补证：The actual analytic angular loss and the integral finite Fourier extraction of both orientations
+
+真高度二torsion双盘上裸解析角乘子需rn量级精度，原p^(2n)不足。有限Weil相位的Teich筛与主单位Vandermonde可精确分离u^(d(p+1))，成本d+v_p(d!)并付有限Fourier最多一位；原H_m可用调制接口明确待核。[完整证明](results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md)。
+
+实际同步：2026-12-09 22:51:05 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7774aff4330c39d9982d79f802c6424372ea4876**；相对前次已读提交，根 README 与本课题 README diff 均为空。
