@@ -138,7 +138,7 @@ def directional_check(s,B,smooth,R,V,kind,info,ct,old):
 
 def main():
     ctx.prec=180;o,f,sec,old=cpread();baseidx,K,ct=budget_from_knots(f,sec)
-    ts=f['time'];times=f['tau'];clock=f['shift']
+    original_times=f['time'];times=f['tau'];clock=f['shift']
     v=sec['prices'][baseidx];cp=sec['feet'][baseidx]
     extra=np.unique(cp[::3].reshape(-1,2),axis=0)
     hot=Path('previous/between_site_true_contact_prices_at_the_actual_new_initial_chord.json')
@@ -148,10 +148,20 @@ def main():
         for case in hotdata['cases']:
             for i,row in enumerate(case['material_fraction_and_ray']):
                 if len(row)<6:continue
-                j=int(row[0]);psite.append(row[2:4]);tadd.extend((j,j+1))
-                if i==1:psite.append(row[4:6])
+                j=int(row[0]);frac=float(row[1]);psite.append(row[2:4])
+                from scipy.optimize import brentq
+                u=brentq(lambda v:v*v*(3-2*v)-frac,0.,1.,xtol=1e-15)
+                tadd.extend((float(original_times[j]),float(original_times[j+1]),
+                             float(original_times[j]+u*(original_times[j+1]-original_times[j]))))
+                if i==1:
+                    psite.append(row[4:6])
+                    psite.append((np.array(row[2:4])+.5*((np.array(row[4:6])-row[2:4]+.5)%1.-.5))%1.)
     extra=np.vstack([extra,*([np.array(psite)] if psite else [])])
-    axis=np.unique(np.r_[np.round(np.linspace(0,len(ts)-1,39)).astype(int),np.asarray(tadd,dtype=int)])
+    ts=np.unique(np.r_[original_times,tadd])
+    if len(ts)>len(original_times):
+        K=np.stack([np.rint(mix(original_times,t,K)).astype(np.int64) for t in ts])
+    axis=np.unique(np.r_[np.searchsorted(ts,original_times[np.round(np.linspace(0,len(original_times)-1,39)).astype(int)]),
+                          np.searchsorted(ts,np.asarray(tadd,dtype=float))])
     tk=ts[axis];nt=len(tk)
     q=np.vstack((points((35,41),.425),extra));B=Basis(q,*SH,2)
     signs=(np.array([1.,-1.]));ND=28;ncoef=nt*ND+3*NC+3
@@ -227,7 +237,7 @@ def main():
         print('localized world covectors finite shape joint step',step,n,m,
               [P[:,0].min(),P[:,1].max(),P[:,2].max(),P[:,3].max()],flush=True)
     np.savez_compressed(o/'world_covector_joint_torus_actual_controls_metric_and_independent_extrema.npz',
-                         baseidx=baseidx,time=ts,world_increment=drift,tensor=ct,delta_tensor=tensor,
+                         baseidx=baseidx,time=ts,base_world=K,world_increment=drift,tensor=ct,delta_tensor=tensor,
                          steps=[0,8,24,64,128,256],time_nodes=tk,local_coefficients=coeff,
                          checks=tx,feet=feet,prices=bank,D_numerators=caps,macro=macro)
     report(o,'joint_shape_step_using_true_world_covectors_at_missing_and_ordinary_material_contacts.json',
