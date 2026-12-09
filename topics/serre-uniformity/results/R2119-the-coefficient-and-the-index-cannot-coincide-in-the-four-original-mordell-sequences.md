@@ -140,3 +140,55 @@ Take $\mathcal E_{d,D}$ to consist of the universal fibres at $\eta([b]G)$ for t
 For completeness, all the fixed comparison curves used here are non-CM. Write $j_b=(-4x([1+6b]G)/d)^3$; the identity $j_b-1728=-d(8y([1+6b]G)/d^2)^2$ gives its nonzero square class $[-d]$. Neither 0 nor 1728 arises, since their inverse images on $M$ are torsion. In the complete list of thirteen rational CM invariants all the positive values other than 1728 exceed 1728. Among the negative values, $-3375,-32768,-12288000$ have $j-1728$ of square classes $[-7],[-11],[-3]$ respectively, and the remaining four are the $j(A_{d'})$, with the distinct classes $[-d']$ for $d'=19,43,67,163$. Consequently $j_b$ could only be $j(A_d)$. Equality of the rational cubes, then of the abscissae, would give $[1+6b]G=\pm G$. This is impossible because $b\ne0$, $|1+6b|\ge5$, and $G$ has infinite order. See the [rational CM list in the proof of Proposition 3.9, p. 177](https://www.numdam.org/item/10.5802/aif.3520.pdf#page=16).
 
 Finally choose an auxiliary prime $l$ large enough for every member of this fixed finite set to have full mod-$l$ image, by [Serre's open image theorem, Theorem 2 in §4.2](https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf#page=37). For one such curve, $a_p=0$ implies trace zero modulo $l$ at every good $p\ne l$. There are $l^3-l^2$ invertible trace-zero matrices: among the $l^3$ trace-zero matrices the singular ones are the zero matrix and the nonzero nilpotent orbit of size $l^2-1$. Chebotarev and the union bound give upper natural density at most $|\mathcal E_{d,D}|\,l/(l^2-1)$. Letting $l$ tend to infinity proves the assertion without an independence assumption on the fixed curves.
+
+## 6. Quantitative rotation restrictions for variable index-to-exponent ratio
+
+Keep the same four fixed sequences and let the large prime indices $r,p$ satisfy $B_r=Z^p>1$, now **without fixing an upper bound on $r/p$**. Set $X=1+(r/p)^2$, $n=|\epsilon r-1|/6$, $t=\operatorname{ord}(\bar G)$, and
+
+$$
+       L_p(r)=\frac{\#M(\mathbf F_p)}
+                       {\gcd(\#M(\mathbf F_p),|\epsilon r-1|)} .
+
+$$
+There exists one fixed effective $C_d>0$ such that with $W=\exp(C_d X)$, every divisor $u\mid n$ having no prime factor $\le W$ satisfies
+
+$$
+             [u]\bar G=[(u/3)]\bar G,\qquad t\mid u-(u/3).                \tag{5}
+
+$$
+Here $(u/3)$ is the quadratic character modulo three and the empty product is allowed. Thus every prime of $\gcd(t,n)$ is $\le W$. More precisely, with constants depending only on $d$,
+
+$$
+  \log p>C'_d W^4\quad\Longrightarrow\quad
+  n_{\le W}\le W,\qquad \gcd(t,n)\le W,\qquad
+  L_p(r)\gg_d\sqrt{\log p}/W,                                           \tag{6}
+
+$$
+where $n_{\le W}$ is the full part of $n$ supported on primes at most $W$. In particular
+
+$$
+         1+(r/p)^2+\log\!\big(2+L_p(r)\big)\gg_d\log\log p.               \tag{7}
+
+$$
+When $p=5\bmod6$ the numerator in $L_p(r)$ is $p+1$. For example, if $p+1\mid C|\epsilon r-1|$ with fixed positive integer $C$, then $r\gg_{d,C}p\sqrt{\log\log p}$. The same order bound holds if $L_p(r)\le(\log p)^\beta$ for fixed $\beta<1/2$. Conversely $r=o(p\sqrt{\log\log p})$ requires $L_p(r)\ge(\log p)^{1/2-o(1)}$. These assertions concern the actual reconstructed pair even when $r/p$ tends slowly to infinity.
+
+**Local budget.** Return to (2) in §1 of the [divisor-gap theorem](R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md), before inserting its parameter $D$. With its same fixed $\delta,j,l$, $l\asymp_d p^2$, $j\log(el/j)\ll_d p^2$, and $H=h(j(F_r))=6r^2\widehat h(G)+O_d(1)$. At every split prime with nonscalar CM Frobenius the cost $c_d l s\log q$ of one local agreement of thickness $s$ is therefore bounded by $C_d'(p^2+r^2)$. Its §§2–3 use actual six-marked identifications for both $P=[v]G$ and $P=[v]G+T_M$, $T_M=(-3d,0)$, at every $v\mid n$. The finitely many fixed exceptional charts cost only fixed $q$-adic losses. Consequently for either point,
+
+$$
+           |v_{\mathfrak q}(V(P))|\log q\le C_d''X                       \tag{8}
+
+$$
+at every split $q$ with nonscalar Frobenius modulo $p$. This is the point where the dependence on $r/p$ enters.
+
+Choose $C_d$ large once. For a nonzero valuation in (8), $q$, every prime dividing $\#M(\mathbf F_q)$, and $q$ itself in the formal-multiplication test are bounded above by $W$, since $\#M(\mathbf F_q)\le(\sqrt q+1)^2$. Include in that same bound all split primes in the fixed supports of $V(G)$ and $V(G+T_M)$ and the prime factors of their group orders, as well as 2 and 3. If $u$ is supported on primes $>W$, multiplication by $u$ is invertible both on the residue group and on the formal group at each of these places. The proof of (3) now compares valuations of $V([u]P_0)$ with exactly $(u/3)\,v_{\mathfrak q}(V(P_0))$ for $P_0=G,G+T_M$. All other prime ideal pairs that occur are scalar modulo $p$. The class-number-one factorization gives, in both cases,
+
+$$
+                 V([u]P_0)\equiv\pm V(P_0)^{(u/3)}\pmod p .
+
+$$
+The two right sides range over a fixed finite set **independent even of $W$**. Since $u$ is odd, these are the two ordinates for $[u]\bar G$ and $[u]\bar G+T_M$. Apply the fixed rational two-coordinate inversion (9) of the divisor-gap theorem to these fixed candidates: in the singular algebraic case it would give a rational square $243d^3$, and all false congruences of the fixed candidates can occur at only finitely many $p$. The first congruence already excludes a two-torsion point or the origin. The same nonsquare-cube calculation of §3 above then gives (5). Applying it to each prime $s>W$ dividing $n$ shows $\gcd(t,n)$ has no such prime.
+
+**Small factors.** For an arbitrary $v\mid n$, remove all scalar prime pairs from the principal norm-one element $V([v]G)$. What remains, up to a sign, is a product $\widetilde w$ of factors $(\pi_q/\bar\pi_q)^{b_q}$ as in (8). Its reduction equals that of $V([v]G)$. The absolute logarithmic height $h(\pi_q/\bar\pi_q)=\tfrac12\log q$: the two infinite absolute values are one and the only denominator ideal has norm $q$. Thus $h(\widetilde w)\ll_d X\exp(C_d''X)$. Enlarge the constant in $W$ once more. The inverse fractional linear map $Y=c(1+\widetilde w)/(1-\widetilde w)$, with the point at infinity included, gives $Y\in\mathbf P^1(\mathbf Q)$, $h(Y)\le W$, and $y([v]G)\equiv Y\bmod p$.
+
+Suppose $W<v\le W^2$. The fixed ordinate height estimate
+$h(y([v]G))=3v^2\widehat h(G)+O_d(1)$ bounds it above by $O_d(W^4)$ and below by more than $W$, by ensuring $W$ exceeds a fixed minimum. Two distinct rational projective coordinates reducing to the same point at $p$ have sum of heights at least $\log p-\log2$, by the determinant of primitive integral coordinates. If $\log p>C'_dW^4$ with the displayed constant sufficiently large, the two coordinates must coincide over $\mathbf Q$, contradicting their heights. If $n_{\le W}>W$, multiply its prime factors with repetition until first exceeding $W$; the resulting divisor lies in the forbidden interval. This proves the first two conclusions of (6). Finally $\log p\le t^2\widehat h(G)+O_d(1)$ and $t/\gcd(t,n)\le6L_p(r)$, as before, prove the third. If the size premise of (6) fails, $\log\log p\le 4C_dX+O_d(1)$; otherwise take logarithms in its last bound. This yields (7). For the fixed-$\beta$ assertion apply the two cases of (6) directly, using $(1/2-\beta)\log\log p\le C_dX+O_d(1)$ in its large-$p$ case.
