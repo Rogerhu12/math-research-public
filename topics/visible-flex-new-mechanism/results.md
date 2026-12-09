@@ -475,3 +475,5 @@
 - [两实际闭环面的剩余法管验证](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。空间二次八分之一步的全部双足树过，332时段仅第1段焦待核。
 
 - [物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。
+
+- [修复后171物的非谐负曲率边迹](results/R940-the-restored-chiral-cap-has-a-physical-nonharmonic-waist-trace-with-a-common-leading-intrinsic-curvature.md)。真实共同腰曲率首项与不同网的三Gram/两号焦价。

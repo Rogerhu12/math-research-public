@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[修复后171物的非谐负曲率边迹](results/R940-the-restored-chiral-cap-has-a-physical-nonharmonic-waist-trace-with-a-common-leading-intrinsic-curvature.md)已从实际171物替换完整四阶位置系数：腰K/δ²全角严格常数约−.36。新真全帽有限焦.982793，三层图Gram峰.211981；整管与完整同g待证。根compact正K径帽的解析非圆腰尚无真实开圆座。即使某次全域同g冻结收敛，F∘Φτ仍恒像。若用手性真圆腰的负肩接此帽，必须使两侧同一空间末圈的F、T、V、全二形及内禀径规二迹整圈相配，并在新闭物重付管与同相双宏。
+
 [手性腰边界曲率定理](results/R940-the-intrinsic-leading-curvature-at-a-cylindrical-seat-excludes-the-entire-finite-angular-chiral-cap-template.md)严排现有有限物理角带对任径规的精确匹配，任何内重注册均无效。腰的真实 $K/\delta^2$ 极限必须常数；普通整数模不能与弱圆弧的四分之一频相配。147/159的数值改善及还原中的厚度种子保留，继任物必须用全圈非谐四阶边迹或真负肩。
 
 [正K出腰](results/R940-positive-curvature-interior-regularity-and-a-scalar-mass-coordinate-equation-at-a-parabolic-cylindrical-waist.md)已推出C²二形的散度退化标量方程。旧有限手性Γ若把五阶法跳携入正曲率内带，任何内部重注册都无法精确实现光滑g；仅有曲线上的圆弧尚不足以援引正K唯一性。
