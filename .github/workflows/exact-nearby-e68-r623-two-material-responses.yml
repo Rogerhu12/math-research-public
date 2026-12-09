@@ -36,7 +36,8 @@ jobs:
       - name: Pull the actual branch and record both rule identities
         run: bash -euo pipefail -c "$RULECHECK"
       - name: Install the reference numerical runtime
-        run: python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+        run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
