@@ -97,3 +97,5 @@
 2026-12-09 15:51:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1546补证：惰性除点域上未拆分的整 norm 张量。直接在 Serre tensor 好 abelian scheme 的完整整 Eisenstein–Kronecker class 上取 norm 多项式收缩，TSym 对 Sym 的配对准确为一，未反演扩张判别式或 $d!$。只用 $K$ 的两个整 Hodge idempotent，真实周期成本来自 exterior determinant；原惰性塔遂有 $v_p Z_{Y_n}\ge-d_{Y_n}/2$、$v_p Z_{V_n}\ge-d_{V_n}/2-2n$。仿射塔保留原5处惯性，可用实际 conductor 和 unit smoothing；线性塔的一个删 Euler 与另一个 smoothing 各精确损 $n$，全部因子已付。继续合并原临界值矩阵的上界以控制 Artin 商。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:30:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：原仿射 Artin 临界值的分母界。以原线性 torsion resolvent 的整系数、复网格平方和及实用群行列式，给出所有深度真实线性 L 值的标记上界；合并 R1546 的整 norm 张量，得到原有理 A_n(1)、A_n(2) 的显式分母界。全过程保留原 old Euler 与 p Euler；该界尚不足以压住严格像。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:30:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1543补证：原仿射 Artin 临界值的分子界。真实 Y_n 上 old-prime 分母逐项控制为固定常数乘域度，使用未拆分整 norm 收缩、固定平滑与实际 Euler；函数方程和凸性给出复值界，再由二次代数性与乘积公式得到标记分子界。与上一条合成实际有理商的双边估计，仍保留随域度增长的余项。完整源稿已逐字收录正式证明。

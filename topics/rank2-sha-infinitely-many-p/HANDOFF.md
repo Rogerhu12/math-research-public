@@ -23,3 +23,9 @@
 以原线性 torsion resolvent 的整系数、复网格平方和及实用群行列式，给出所有深度真实线性 L 值的标记上界；合并 R1546 的整 norm 张量，得到原有理 A_n(1)、A_n(2) 的显式分母界。全过程保留原 old Euler 与 p Euler；该界尚不足以压住严格像。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
 
 实际同步：2026-12-09 16:30:14 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f5e0802e46ea47794fcc034472bfc94b4913721f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1543补证：原仿射 Artin 临界值的分子界
+
+真实 Y_n 上 old-prime 分母逐项控制为固定常数乘域度，使用未拆分整 norm 收缩、固定平滑与实际 Euler；函数方程和凸性给出复值界，再由二次代数性与乘积公式得到标记分子界。与上一条合成实际有理商的双边估计，仍保留随域度增长的余项。[完整证明](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)。
+
+实际同步：2026-12-09 16:30:17 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1dbe6247c21bc36a46f1b1ad40c095e89b3ad343**；相对前次已读提交，根 README 与本课题 README diff 均为空。
