@@ -1,0 +1,8 @@
+{
+  "source_commit": "14dbb46199bfe2e89fbc235eefb3cf61226e51d7",
+  "retained_current_manifest": "results/runs/48364560291/extension-1-read-H040-soft-free270-after-557-seven-step-and-1082-tile-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1775,
+  "tracked_directory_before_bytes": 199256749,
+  "registry_sha256": "350f46fc90f7bce614473ed642ef76aaab49656ebfe99812e175e983df13b4b7"
+}
