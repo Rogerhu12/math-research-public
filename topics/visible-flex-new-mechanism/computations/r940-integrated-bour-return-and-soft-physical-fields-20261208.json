@@ -1,5 +1,5 @@
 {
-  "entry": "wide_registered_world_price.py",
+  "entry": "new_signed_material_points.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1254,7 +1254,7 @@
     16338869364,
     "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"
   ],
-  "subject": "Price the actual selected half physical step against the original embedded metric and the same static 144 target on independent material, physical contact, and time grids",
+  "subject": "Compute actual signed Procrustes witnesses at freely chosen material positions on the accepted spatially varying world including its anchored registration",
   "additional_previous": [
     [
       16339723006,
@@ -1383,10 +1383,6 @@
     [
       16326517390,
       "c8ee63d4ab08ade3ec6e0a69e1480f86059bee7faf2d6982fffd2b869e90d417"
-    ],
-    [
-      16340112531,
-      "c663338d132c344c5974a09f76602bdb48f9b02c0746d9ee93122660e2463e32"
     ]
   ],
   "restore_members": []
