@@ -1,5 +1,5 @@
 {
- "entry": "cover_remainder_of_second_period_step.py",
+ "entry": "repair_true_larger_physical_spectral_update.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1073,21 +1073,25 @@
    "topics/visible-flex-new-mechanism/scripts/r940_exchange_physical_upper_and_lower_spectral_contacts_on_the_returned_period_driven_quintic_torus.py",
    "534d32600906b1a97bbfdaf260ca2799593253e3"
   ],
-  "cover_remainder_of_second_period_step.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_remaining_132_first_blend_focal_cells_of_the_new_period_driven_physical_world.py",
-   "0a38e0f37de2b7e9ca23918d4f6dcbf845a04d15"
+  "repair_true_larger_physical_spectral_update.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_off_grid_curvature_peaks_of_the_larger_period_improving_physical_torus_displacement.py",
+   "afa41a72893c51a4386df7f89eeacec99a47fe86"
   ],
-  "earlier_correlated_area_focal_proof.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_cover_only_the_actual_remaining_curvature_boxes_at_the_sharp_physical_initial_diameter_with_correlated_area_at_time_zero.py",
-   "79dd9acf421b812bed36344d4da68e6d59a04a8f"
+  "finite_spectral_exchange.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_exchange_physical_upper_and_lower_spectral_contacts_on_the_returned_period_driven_quintic_torus.py",
+   "534d32600906b1a97bbfdaf260ca2799593253e3"
   ]
  },
  "previous": [
-  16322848139,
-  "25208abf019a5f0edc883729e26d1c0d00a148d1103730d7b40a67a7db28a923"
+  16322032848,
+  "a0402fdfabd7ae9e6c92071f6668f8d51a04abbaaff04d31691b70bb901fec41"
  ],
- "subject": "Close exactly the 132 remaining first-blend curvature cells using the new trial world and its own sharp diameter",
+ "subject": "Repair the true focal neighborhoods of the larger harmonic-energy improving world displacement",
  "additional_previous": [
+  [
+   16322848139,
+   "25208abf019a5f0edc883729e26d1c0d00a148d1103730d7b40a67a7db28a923"
+  ],
   [
    16318708984,
    "b5526ffb8d32edf89034577caaf9354dcbc317d7105c8d5fe571428667e96ad8"
@@ -1105,8 +1109,16 @@
    "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
   ],
   [
+   16316012331,
+   "ea3c0ea2de64a457d0274fc2311c4e575ea57717acf071246345f24444e0d738"
+  ],
+  [
    16314853294,
    "5bd783809a6ce6f587fb20ec8f7db4a7382f535e5b87c7976816aa1a9dc8d6c5"
+  ],
+  [
+   16311551885,
+   "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
   ],
   [
    16309921807,
@@ -1157,7 +1169,5 @@
    "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
   ]
  ],
- "restore_members": [
-  "remaining-full-step-focal.txt"
- ]
+ "restore_members": []
 }
