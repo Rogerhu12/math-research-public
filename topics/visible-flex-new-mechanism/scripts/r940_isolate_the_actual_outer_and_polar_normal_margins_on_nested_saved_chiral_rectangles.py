@@ -10,7 +10,36 @@ R=s.R
 Z=s.Z
 O=s.O
 pack=s.pack
-angle_at=s.angle_at
+P=s.P
+H=s.H
+clamp01=s.clamp01
+pos=s.pos
+def trigonometry(u,second):
+    # A single cell lies in one closed half of 0 <= u <= pi.
+    x=P-u if second else u
+    length=R(3,4)*P/(2*(R(14,5)-R(1,4)))
+    trans=R(1,25)
+    v=(x-length+trans/2)/trans
+    z=clamp01(v)
+    f=z*z*z*(10-15*z+6*z*z)
+    df=30*z*z*(1-z)*(1-z)
+    ddf=60*z*(1-z)*(1-2*z)
+    jump=R(14,5)-R(1,4)
+    a=R(14,5)*x-jump*trans*((z*z)*(z*z)*(R(5,2)-3*z+z*z)+pos(v-1))
+    if second: a=P-a
+    e=clamp01((u-R(1,20))/R(3,10))
+    b=e*(1-e);p=1-2*e
+    a+=R(32,5)*b*b*b*b
+    k=R(14,5)-jump*f+R(32,5)*4*b*b*b*p/R(3,10)
+    k1=(1 if second else -1)*jump*df/trans+R(32,5)*(12*b*b*p*p-8*b*b*b)/R(3,10)**2
+    k2=-jump*ddf/trans**2+R(32,5)*(24*b*p*p*p-72*b*b*p)/R(3,10)**3
+    # Enlarge interval dependency safely by intersecting the two analytic global bounds.
+    k=k.intersection(H(R(1,4),R(21,5)))
+    return (-a.sin(),a.cos()),k,k1,k2
+
+angle_at=trigonometry
+s.angle_at=angle_at
+
 
 
 class Stable(s.ModeBank):
@@ -57,12 +86,25 @@ def main():
             h=R(1,2**(n+extra+1));x=R(2*i+1,2*D);b=R(2*j+1,2*D)
             rr=model.radial(end*s.H(x-h,x+h),chart,mass)
             aa=model.angular(s.P*s.H(b-h,b+h),float(b.mid()),j>=D//2,prim)
+            if not (np.isfinite(rr).all() and np.isfinite(aa).all()):
+                bad=np.argwhere(~np.isfinite(aa[0]) | ~np.isfinite(aa[1]))
+                print("bad valid address",str((n,i,j,extra)),str(bad.tolist()),flush=True)
+                T,kap,k1,k2=angle_at(s.P*s.H(b-h,b+h),j>=D//2)
+                idx=int(float(b.mid())*prim.n);v=s.P*s.H(b-h,b+h)
+                print("angular scalars",*[str(e) for e in (v,kap,k1,k2,1/kap,T,prim.left[idx],prim.half,prim.waist(v,float(b.mid()),j>=D//2))],flush=True)
+                for q in bad:
+                    ax,ord,col=map(int,q)
+                    print("factor",ax,ord,col,"correction strength/keys",str(model.c),len(model.keys),str(model.width),flush=True)
+                # Keep the failed source address, with an explicit unsupported normal pencil.
+                rows.append([extra,0,0,[],[],[]])
+                break
             F=s.contract(s.stack_blocks([rr]),s.stack_blocks([aa]))
             modern,lo=c.verify(F);classic,lc=s.lower_geometry(F)
             rows.append([extra,int(modern[0]),int(classic[0]),np.round(lo[0],7).tolist(),np.round(lc[0],7).tolist(),
                          np.max(F.e,axis=(0,2)).tolist()])
             if extra==36 and row==0:print("true enclosed normalized center six jets",F.m[0].tolist(),F.e[0].tolist(),flush=True)
         report.append([n,i,j,rows])
+        if len(rows)<6:break
     out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
     (out/"isolated-true-chiral-jets-and-six-normal-margins.json").write_text(json.dumps(report,allow_nan=False))
     for n,i,j,rows in report:

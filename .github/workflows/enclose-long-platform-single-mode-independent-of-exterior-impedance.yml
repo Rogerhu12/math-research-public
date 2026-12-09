@@ -2,7 +2,7 @@ name: Isolate finite widths and pointwise margins of the two saved chiral covers
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-isolate-the-finite-width-source-of-the-two-remaining-chiral-coordinate-covers.json
+      - topics/visible-flex-new-mechanism/computations/20261209-restore-positive-reciprocal-and-signed-integer-arithmetic-on-the-actual-chiral-chart-margins.json
 permissions:
   contents: read
   actions: read
@@ -23,7 +23,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py
             /topics/visible-flex-new-mechanism/scripts/r940_cover_the_actual_nonharmonic_chiral_world_by_its_full_directed_polar_and_waist_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-isolate-the-finite-width-source-of-the-two-remaining-chiral-coordinate-covers.json
+            /topics/visible-flex-new-mechanism/computations/20261209-restore-positive-reciprocal-and-signed-integer-arithmetic-on-the-actual-chiral-chart-margins.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -41,7 +41,7 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_isolate_the_actual_outer_and_polar_normal_margins_on_nested_saved_chiral_rectangles.py topics/visible-flex-new-mechanism/computations/20261209-isolate-the-finite-width-source-of-the-two-remaining-chiral-coordinate-covers.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_isolate_the_actual_outer_and_polar_normal_margins_on_nested_saved_chiral_rectangles.py topics/visible-flex-new-mechanism/computations/20261209-restore-positive-reciprocal-and-signed-integer-arithmetic-on-the-actual-chiral-chart-margins.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
