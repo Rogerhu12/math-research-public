@@ -18,6 +18,7 @@
 | [R1456](results/R1456-thick-equal-axis-material-spheres.md) | 同一等轴闭族D<3.06、reach≥.308、材料比>.204248、正像差；端态两轴真长度相等，整肩共同g仍失败。 |
 | [R1457](results/R1457-a-complete-fejer-waist-belt-with-continuous-support.md) | 固定强非圆腰的完整宽.20带：C≤2.672、支撑>.37568、半径<1.51869、材料轴差>.75198；闭帽未接。 |
 | [R1458](results/R1458-a-short-negative-sleeve-forces-incompatible-cap-lengths.md) | 指定短负袖、可微圆中态与真三镜强端强制同一正帽长同时>1.55及<1.544；不排第二负袋或非对称共同g。 |
+| [R1459](results/R1459-a-spatial-rectifying-belt-and-an-image-motion-criterion.md) | 全时空间可展带精确同g、C<2.84、带直径<2.952、材料>.64006；任意真中心对称闭延拓必有像变，肩仍缺。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 
