@@ -1,0 +1,123 @@
+name: Refine the complete physical lid at its exact radial knots and the same high-excess metric
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-fit-the-exact-same-radial-reference-and-continue-only-the-returned-smooth-sign-single-cap-at-all-spline-knots.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_globally_increasing_commuting_radial_registration_to_the_saved_harmonic_single_lid.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_every_radial_knot_and_the_true_angular_curvature_of_the_single_active_lid.py
+            /topics/visible-flex-new-mechanism/computations/20261209-fit-the-exact-same-radial-reference-and-continue-only-the-returned-smooth-sign-single-cap-at-all-spline-knots.json
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_only_the_returned_joint_double_lid_for_the_intrinsic_disk_branch.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_only_the_latest_moving_harmonic_lid_on_a_family_of_shallower_stationary_closed_shells.py
+            /topics/visible-flex-new-mechanism/scripts/r940_vary_the_true_single_moving_cap_over_its_stationary_shell_at_the_fixed_thick_high_excess_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_smooth_both_signed_rigid_motion_lower_bounds_by_quaternion_log_trace_exp.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_complete_gram_in_the_solved_harmonic_chart_and_both_full_material_motion_signs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_true_harmonic_orbit_centroids_and_both_rigid_motion_signs_on_the_103rd_outward_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_true_rolling_geometry_to_the_material_independent_harmonic_disk_on_the_latest_double_lid.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_double_lid_complete_world_and_radial_tensor_with_its_own_diameter_and_two_cap_clearance.py
+            /topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_full_orbit_metric_on_the_actual_registered_high_excess_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_outward_world_with_free_harmonic_disk_coordinates_and_differentiate_its_area_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_77th_lid_on_both_banks_with_the_returned_material_chart_and_richer_world_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_both_material_coordinates_of_the_actual_77th_outward_world_at_its_frozen_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_finite_high_excess_annulus_with_a_free_pose_and_its_own_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_all_material_marks_of_the_first_finite_high_excess_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_actual_high_excess_annulus_at_finite_amplitude_and_fit_all_three_metric_entries_on_its_world.py
+            /topics/visible-flex-new-mechanism/computations/20261209-new-high-excess-outward-lid-with-short-high-q-core.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_enclose_a_new_high_excess_outward_lid_with_a_short_high_q_two_mode_core.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the one paid high-excess reference
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48303880953
+          name: actual-high-excess-outward-lid-48303880953-1
+          path: parent-reference
+      - name: Identify the unique completed predecessor and its saved independent solution
+        id: parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          root="repos/${GITHUB_REPOSITORY}/actions"
+          for attempt in $(seq 1 80); do
+            gh api "$root/runs/48346175219" > parent-run.json
+            test "$(jq -r .head_sha parent-run.json)" = 0f778697324844646236a669bc9a2ff3c28131be
+            if [ "$(jq -r .status parent-run.json)" = completed ]; then break; fi
+            sleep 45
+          done
+          test "$(jq -r .conclusion parent-run.json)" = success
+          gh api "$root/runs/48346175219/jobs" --jq '.jobs[] | select(.id==148453761388) | .conclusion' | grep -x success
+          gh api "$root/runs/48346175219/artifacts" > parent-artifacts.json
+          python - <<'PY'
+          import json,os
+          aa=[a for a in json.load(open('parent-artifacts.json'))['artifacts'] if a['name']=='single-harmonic-lid-from-the-actual-156th-world-with-captured-independent-map' and not a['expired']]
+          assert len(aa)==1 and aa[0]['digest'].startswith('sha256:') and aa[0]['size_in_bytes']>15000
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('artifact='+str(aa[0]['id']),file=f)
+          PY
+      - name: Fetch the exact current terminal world and independent harmonic function
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48346175219
+          artifact-ids: ${{ steps.parent.outputs.artifact }}
+          path: physical
+          merge-multiple: true
+      - name: Check its immutable incoming physical member
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48342990851
+          artifact-ids: 16304697508
+          path: original-156
+          merge-multiple: true
+      - name: Fit the circle-commuting chart without solving the old harmonic PDE again
+        env:
+          ORIGINAL_REQUEST: topics/visible-flex-new-mechanism/computations/20261209-fit-the-exact-same-radial-reference-and-continue-only-the-returned-smooth-sign-single-cap-at-all-spline-knots.json
+          RETURNED_ARTIFACT: ${{ steps.parent.outputs.artifact }}
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -eu
+          test "$(gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/16304697508 --jq .digest)" = sha256:6922e2ceaec990b08eecfeb1576c4604d549803b37f6a26cc2f970f75f214fac
+          python -m pip install --only-binary=:all: numpy scipy osqp python-flint
+          mkdir -p fitted
+          python - <<'PY'
+          import hashlib,json,os
+          import numpy as np
+          from pathlib import Path
+          cf=json.loads(Path(os.environ['ORIGINAL_REQUEST']).read_text())
+          name='actual-single-moving-lid-at-the-fixed-thick-high-excess-metric.npz'
+          prior=hashlib.sha256((Path('original-156')/name).read_bytes()).hexdigest()
+          obj=np.load(Path('physical')/name)
+          hist=json.loads(str(obj['history']))
+          assert bool(obj['independent']) and str(obj['predecessor'])==prior
+          assert len(obj['harmonic_correction'])>10000 and [int(obj['grid_n']),int(obj['grid_m'])]==cf['registration_mesh']
+          cf['new_single_parent']={'previous_world':prior,'physical_steps':len(hist),'artifact':int(os.environ['RETURNED_ARTIFACT'])}
+          Path('fitted/resolved-input.json').write_text(json.dumps(cf,indent=2)+'\n')
+          print('RESOLVED_EXACT_FOCAL_AND_RADIAL_PARENT',cf['new_single_parent'],hashlib.sha256((Path('physical')/name).read_bytes()).hexdigest())
+          PY
+          python -u topics/visible-flex-new-mechanism/scripts/r940_fit_a_globally_increasing_commuting_radial_registration_to_the_saved_harmonic_single_lid.py fitted/resolved-input.json parent-reference/actual-high-excess-outward-lid-and-unmatched-linear-fields.npz physical/actual-single-moving-lid-at-the-fixed-thick-high-excess-metric.npz fitted
+      - name: Move the actual cap with the new complete material adjoint and retained focal witnesses
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          python -u topics/visible-flex-new-mechanism/scripts/r940_vary_the_true_single_moving_cap_over_its_stationary_shell_at_the_fixed_thick_high_excess_metric.py fitted/resolved-input.json parent-reference/actual-high-excess-outward-lid-and-unmatched-linear-fields.npz physical/actual-single-moving-lid-at-the-fixed-thick-high-excess-metric.npz fitted/actual-commuting-radial-registration-of-the-returned-single-lid.npz fitted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-knot-aware-world-and-the-returned-harmonic-map-at-one-fixed-reference
+          path: fitted/
