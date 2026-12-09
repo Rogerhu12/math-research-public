@@ -1,5 +1,5 @@
 {
-  "entry": "repair_terminal_focal.py",
+  "entry": "directed_actual_focal.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -616,13 +616,17 @@
     "repair_terminal_focal.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_terminal_focal_fault_by_a_compact_physical_normal_patch_on_the_eight_step_torus.py",
       "fafceab9964f510871b53d2ed9dbdc9c5be9656a"
+    ],
+    "directed_actual_focal.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_registered_quintic_torus_two_jet_at_the_true_terminal_focal_witness_in_original_forward_coordinates.py",
+      "e3af022ea1ffab0bc84f2928986c5e24b05cb8a3"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Remove the actual late-time focal fault and reprice the physical torus on independent contact grids",
+  "subject": "Enclose both principal curvatures of the old and corrected physical torus at the same raw dyadic terminal point",
   "additional_previous": [
     [
       16179384245,
@@ -739,6 +743,10 @@
     [
       16236493655,
       "dea7a07fe916180414b59320e61f3c367c063783ce7db021256779a4cbcc584d"
+    ],
+    [
+      16241360018,
+      "f59bb98923c0f3bef28010a3024b0a3c432545d450a089ccefbcdc2feb03479b"
     ]
   ],
   "restore_members": [
@@ -837,6 +845,7 @@
     "three-eighths-analytic-comparison-density-for-the-actual-world-coordinates.npz",
     "complete-three-eighths-torus-after-actual-compact-world-and-density-steps.npz",
     "actual-new-eight-step-torus-missed-feet-and-measured-extrema.npz",
-    "new-positive-periodic-material-clock-on-the-actual-eight-step-world-torus-with-equal-endpoint-charts.npz"
+    "new-positive-periodic-material-clock-on-the-actual-eight-step-world-torus-with-equal-endpoint-charts.npz",
+    "physical-terminal-focal-patch-for-the-eight-step-torus.npz"
   ]
 }
