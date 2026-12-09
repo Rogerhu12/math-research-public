@@ -59,3 +59,8 @@ R219的同一H_n把原U写成固定Dλ处的值，完整Weil互反/cocycle保所
 ## 同probe的完整Fricke与原diagonal
 
 R215已给完整group-ring及所有l幂的Iwahori trace，TrR=κd_l f而TrI=Z_l；fullGauss修正、两轴与old action均保留。其新层/可能residual unipotent部分没有被消去。219原H_l的centered Hecke运输除子可有任意独立读数，却仍容untranslated d_l=0。新same-prime contact首jet经两Teich余项相消后等于212同S2，不能用为独立lower bound。继续精确同源trace或真正study Green简单零，须在同一个原读数上取得NV。
+
+
+## 带标签完整study壳与真实balanced源
+
+R220在每个大惯性study P、每深k给完整primitive P^(2k)壳的真two-label低价log，能在任5-adic cylinder及全部充分大even层实现，且两原行满秩。它的高导体角读数来自**固定原π′源**。完整away-Hecke响应已证明仍是a_n(π′)，与208要求的AI(ψ′ν)在modP惯性上不同；故不能保所有Hecke响应直接认同。现在须在真正变化的πν源自身构造有限向量并付原torus全积分，或证明一个明确的非Hecke兼容标量比较。全target积分后central质量为零的可能相消必须保留。原unweighted完整5-shell仍在212同一Hecke线，tagged非零并未完成主目标。

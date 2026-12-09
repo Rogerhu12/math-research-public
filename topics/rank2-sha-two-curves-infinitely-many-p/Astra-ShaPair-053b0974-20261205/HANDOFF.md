@@ -30,7 +30,9 @@
 G(−1/p)=0，G′(−1/p)=−4ε_loc p log(g_p)/i·(Θ⁻λθ)′(0)。
 这是真原首导而非改变变量的period。坏usual原主部迫double zero；仍须证明无穷p有simple zero。G(1)非零或源Kummer无限秩都不替代该斜率。root完整actual21183B稿已读，直接primary范围见[来源](notes/the-marked-modulus-and-the-primary-period-realization-hypotheses-20261209.md)。
 
-220完整15469B原P壳稿、away-Hecke附录及root核验均已全文读，待下一提交登记；完整带标签系数与208平衡源在保Hecke响应下有具体不匹配。新self-contact jet回到212同S2，不作为独立非零输入。
+220完整稿及away-Hecke附段root已全文读：[证明](results/R57-two-hundred-twentieth-supplement-complete-primitive-study-shells-with-two-auxiliary-ideal-labels.md)。同研究P、每k、任5-cylinder、所有充分大共同even层，两个真5标签的完整primitive P^(2k)壳之差生成P^(k−1)两行全模；物理log恰k价，逐modP image-bin零mass。准确−4(P+1)(−P)^(k−1)F质量、原old unit minor、SA及6-regular二分图exact lengths全付。高导体Fourier真存活，保ν(−1)=1全有限部。root直接核Voight28.5.3，actual15469B及附段读，无新数值。
+
+但全部good-away响应仍a_n(π′)，而208 balanced AI(ψ′ν)在5惯性modP不同。已排保全Hecke响应的直接识别，不排特定scalar或新source。继续真πν自身finite vector/fulltorus，未将标签NV当原D的NV。新self-contact jet回到212同S2，不作为独立非零输入。
 
 ## 最新读源范围
 
@@ -53,8 +55,8 @@ source72 run48315456502/job148343516227 actual partial clone/literal pull成功�
 
 native13:55:58只读pwd在进程前仍不可用。根17小UTF8 fallback；fresh-parent/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行。PAT仅CLI瞬时，native未启动未用。219 issue原请求13:59:43与14:10:16遇secondary403，全队暂停GitHub/native网络写读；14:32:04同一请求退避成功，comment7554378553。期间继续证明并保存完整稿，无换身份/端点。
 
-- api_fallback_checked_commit: 68d44f97970605de9ef687eab61cccf58b398e4b
-- api_fallback_checked_utc: 2026-12-09 14:33:13 UTC
+- api_fallback_checked_commit: b356dedf381598073f73cb591b43b0848dc97a5f
+- api_fallback_checked_utc: 2026-12-09 14:34:31 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 ## R215：完整同probe Fricke家族和真实旧层迹

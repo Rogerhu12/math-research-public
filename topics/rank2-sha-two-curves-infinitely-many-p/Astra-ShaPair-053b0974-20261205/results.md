@@ -32,3 +32,10 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.215：完整probe Fricke家族、两horizontal轴与原fixed-level trace
 
 [完整证明](results/R57-two-hundred-fifteenth-supplement-the-full-probe-fricke-family-and-the-original-fixed-level-trace.md)；[有限变换检查](scripts/r215-two-anisotropic-row-transforms.mjs)。全部l幂的两anisotropic rows给真Iwahori迹TrR=κd_l f、TrI=Z_l，保两horizontal轴和overlap。full cyclic group-ring Fricke保Gauss相位、norm-line和旧level作用；不裂tangent不自动消new部分。用219同原H_l的centered Hecke-divisor响应精确为−a_l J_lUλ(n)，216新Kummer支撑使这些响应可任意指定。原untranslated diagonal d_l仍未得到非零。root完整27508B proof及1870B checker已读，有限l41/p5检查一次通过；新self-contact首jet回同S2，未另算新非零输入。
+
+
+## R57.220：同研究P完整primitive壳的两辅助理想标签与高导体读数
+
+[完整证明](results/R57-two-hundred-twentieth-supplement-complete-primitive-study-shells-with-two-auxiliary-ideal-labels.md)。对每个充分大P≡11mod12、每深k，每个规定5-adic open cylinder及所有充分大的共同even长度，实际完整P^(2k) primitive壳的两5-ideal标签差生成P^(k−1)乘两行全模；物理log有恰k价，所有modP image-bin的零阶质量逐项相消。固定旧两tuple、准确Hecke质量、strong approximation及有限6-regular二分图的exact-length论证全付。高5导体Fourier系数有真正低价存活，保ν(−1)=1的全部有限部。
+
+完整away-Hecke附段证明这些标签读数仍响应原π′的a_n，而208 balanced源AI(ψ′ν)在5惯性残余不同。因此不能在所需P^k精度保全部good Hecke响应而直接认同这项真存活与balanced seed。未排特定标量比较或另造真实source；未由tagged NV声称original D非零。root全文15469B及附段已读，直接核Voight原刊SA假设，无新增数值。
