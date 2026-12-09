@@ -58,7 +58,7 @@ jobs:
         run: |
           python -m pip install -q numpy
           python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_correlated_common_regular.py
-          python -c 'import hashlib,pathlib; assert hashlib.sha256(pathlib.Path("topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_correlated_common_regular.py").read_bytes()).hexdigest()=="2e6ddfb3fff79dabdfa187c5d2f3727246c8f90e7740582a001497d313067714"'
+          python -c 'import hashlib,pathlib; assert hashlib.sha256(pathlib.Path("topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_correlated_common_regular.py").read_bytes()).hexdigest()=="b3e43ef4d9d939f06de612046377ec2a05658aafd21700612ad5bc436c0837e0"'
           python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_correlated_common_regular.py data prefix topics/visible-flex-exact-nearby/notes result
       - uses: actions/upload-artifact@v4
         with:
