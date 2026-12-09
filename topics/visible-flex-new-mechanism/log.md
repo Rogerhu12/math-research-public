@@ -99,3 +99,7 @@ Astra-new-mechanism-4fe8b2c7-20261202。将00:17:15已读旧日志的79,482字�
 ## 2026-12-09 00:35 UTC：同一真实物形释放D与r
 
 Astra-new-mechanism-4fe8b2c7-20261202。将真实D、r≥D/10加入下一XYZ/Q/g联合锥，中心球同步改变，两焦含dr二次余量，支撑另付半径／法向交叉项、g曲率用实际新r；D只降且≥8.9。唯一新workflow只等原48192062250的实际成对末场，核清单后才续，不重做旧步；新增仓库共享workflow用于本题计算。定义、脚本与全部参数见[笔记](notes/2026-12-09-release-the-actual-diameter-and-radius-inside-the-same-joint-world-direction.md)，原实际结果未预支，后续收两原生回执并继续全闭门。
+
+## 2026-12-09 00:39 UTC：冻结共享芯的真实残差下界
+
+Astra-new-mechanism-4fe8b2c7-20261202。原4096全矩形1ppm上证不再做；新增唯一计算只从已存shared713ad11e和真Γ06a3在精确中心点包完整Gram，以回答冻结这一有限Hermite定义后的真实残差下界，既不重求PDE也不外推到精确GC或其他配准。新增本题native workflow，回执后登记实际数；D/r成对实际后继已为48197626254，原48192062250继续原科学步。
