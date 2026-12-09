@@ -1,9 +1,28 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1469及R1450、R1456、R1462、R1467补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1475及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## 原Hamilton首残余与同一个通常Sha标量（R1475）
+
+现在可直接使用原全局元素 $V_\ell$ 在其自身壳素数的残余。固定充分大惯研究素 $p$，取同时满足两张表 fullold 射线的 split $\ell$，令 $h=v_p(\#E_{225}(\mathbf F_\ell))/2$、$k=v_p(\ell-1)$、$D_{H,\ell}=\operatorname{ind}_\lambda(V_\ell)$。全部24生成元及第一列消失的右 $\lambda$ 例外已完整核算，得 $D_{H,\ell}=24s\,c_{1,H}/\delta$。两个参考 $E_{400}$、$E_{-1800}$ 的 Euler 因子分别保留。
+
+当 $k\ge4h$ 时，原群环二次项给整的 $D_{H,\ell}^2/n_\ell$，与两已知有理点的水平 Weil 配对指数 $b_\ell$ 满足
+$
+ \frac{D_{H,\ell}^2}{n_\ell}\equiv C_{H,p}b_\ell^2
+       \pmod {p^{h-b(p)}}.
+$
+$C_{H,p}$ 与 $\ell,h$ 无关，$3C_{H,p}$ 是 $\mathbf Z_p$ 中的平方。通常主部无限时 $C_{H,p}=0$；有限时 $v_p(C_{H,p})=v_p\#\Sha(E_{225}/\mathbf Q)[p^\infty]$。每个深度有正密度辅助素使 $b_\ell$ 为单位。另在 $k\ge3h$ 支，原二阶 tensor 的充分门改善为 $v_p(n_\ell)>4v_p(I_\ell^{(2)})$。[原首残余与校准](results/R1475-the-original-hamilton-residue-divided-by-the-point-count-and-its-mordell-weil-calibration.md)
+
+这解决了把Hamilton自身有限域读数接回原两点/通常Sha标量的比较；未解决的是该固定原标量在无穷不同研究素数上非零。接下来的 mixed $n\ell$ 壳必须保全部 primitive Hecke 减项和两条真实右核修正；若只给原等式的形式重写或再次给辅助素可容性，尚未获得新的非零约束。
+
+## 二次序、绝对Frobenius和实际除点端点（R1470–R1474）
+
+泛端点的精确 Gauss 内容已是整数二次序导子 $3c_n^2$。真正绝对 Frobenius 通过 $d_n(3+Z^n+Z^{-n})$ 同时作用于 $(Z,X)$；相对 Euler 积的水平半径损失已严格证明发散，真实实圆分端点的同域低指标窗也有线性分母高度，不能再用密度小替代损失上界。E225 除点端点另把可能分母限制到本曲线完整除点 Frobenius；其完整 principal 拉回的普通 Tate 符号为零，下一比较须保两独立原 Kummer 方向。[导子](results/R1470-quadratic-order-conductors-and-an-absolute-frobenius-test-for-the-original-logarithms.md) · [真实高度](results/R1471-real-cyclotomic-endpoint-heights-and-the-denominators-of-two-actual-frobenius-coefficients.md) · [除点端点](results/R1473-division-point-endpoints-and-the-original-hamilton-tests-for-e225.md)
+
+R1472已给真正零中心但非零质量的完整截面，仍不能单靠其三态群关系推出原秩二首导；13的四个 primitive12 项逐个非零，系数域为 $\mathbf Q(\sqrt3)$。R1474给原 $\pi_{300}$ 的指定整 harmonic 类 mod $p^{2h}$，逐条原 star 边保留完整二阶读数；这消除了“任意new空间”代换的含混，但尚未证明指定读数非深消零。[完整七十三](results/R1472-a-zero-centered-original-distribution-and-the-complete-seven-thirteen-readings.md) · [指定新格](results/R1474-the-original-hamilton-quadratic-symbol-on-the-integral-new-edge-lattice.md)
 
 ## R1466–R1469的新增输入与当前横向问题
 
@@ -11,7 +30,7 @@ R1468的固定全实奇次第二端积同时读取原惯素导数 $A_p$ 和原�
 
 在这条序列上，除固定有限集外，所有可能分母都位于完全分裂于 $KL$ 的素数。取 $[L:\mathbf Q]$ 大只能使该集合的密度小，尚不能控制全局半径损失。直接用泛端点的 Gauss 赋值时，须同时计入水平除子；将固定端点的幂映射误称为参数的算术 Frobenius 亦不能补上全局整性。
 
-R1467及六邻补证已把原辅助十三的质量、完整三进根泛函及十四格表全部实算；两个新 sextic 对的四个中心值严格非零，第三对仅知乘积为零。原有非零两项和内的 primitive 导数相消，不能据其质量推出秩二首导。继续在真实120维旧格和辅助好球内求闭合关系时，必须保全部研究素移动核与未投影旧态。[全部十三数据](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)
+R1467及六邻补证已把原辅助十三的质量、完整三进根泛函及十四格表全部实算；两个新 sextic 对的四个中心值严格非零，第三对仅知乘积为零。原有非零两项和内的 primitive 导数相消，不能据其质量推出秩二首导。继续在真实60维旧格和辅助好球内求闭合关系时，必须保全部研究素移动核与未投影旧态。[全部十三数据](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)
 
 R1466已给所有固定旧空间的衰减与整新 Steinberg 私素见证；平方特征多项式滤器同时杀掉原 CM 通道，不能直接把其新空间非零用作通常主部证书。[完整旧空间结果](results/R1466-the-full-split-oldspace-and-an-integral-steinberg-witness-in-the-private-valuation.md)
 
