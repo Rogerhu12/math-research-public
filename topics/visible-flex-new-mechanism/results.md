@@ -495,3 +495,5 @@
 - [真实三次更新、全域双宏与独立时间检查](results/R940-three-accepted-whole-torus-steps-preserve-global-endpoint-motions-and-reduce-the-maximum-log-defect-on-the-directed-material-bank.md)
 
 - [五个真实非均匀世界步、严格同相双宏与固定材图的端点度量下界](results/R940-five-nonuniform-world-steps-on-both-endpoints-preserve-an-initial-diameter-bound-and-reduce-the-full-registered-torus-metric-error.md)
+
+- [相对面积流固定真标与整一阶度量的引理、两次完整物面实算的剪切失败](results/R940-a-relative-positive-area-flow-on-the-physical-torus-can-fix-all-marked-values-and-prescribe-the-normalized-full-material-metric-at-those-points.md)
