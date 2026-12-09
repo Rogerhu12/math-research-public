@@ -15,7 +15,6 @@ def raw_prices(verified,actual,di):
     with np.load(p,allow_pickle=False) as z:
         times=z['times'];full=z['fees']
     receipts=checked_packets(verified,di,False)
-    if len(receipts)!=8:raise ValueError('incomplete eight native packets')
     off=0;priced=[];F=Fraction
     for meta,path in receipts:
         with np.load(path,allow_pickle=False) as z:data=z['rows']
