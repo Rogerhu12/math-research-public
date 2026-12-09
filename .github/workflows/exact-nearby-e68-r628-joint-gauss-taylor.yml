@@ -1,0 +1,64 @@
+name: Measure the Gauss Taylor remainder in the original 355-mode response direction
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r628-joint-gauss-taylor.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  remainder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull current main and compare both research instructions
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Check the observer and both complete matched input archives
+        run: |
+          set -euo pipefail
+          python -m py_compile topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_joint_gauss_taylor.py
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16256655921" --jq .digest)" = sha256:f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16225684784" --jq .digest)" = sha256:07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48244898832
+          name: all-material-real-jets-48244898832
+          path: ${{ runner.temp }}/field
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/geometry
+      - name: Contract both exact weak formulas and both full polar rows
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r628_joint_gauss_taylor.py "$RUNNER_TEMP/field/all-material-real-jets.npz" "$RUNNER_TEMP/geometry/full-material-coefficient-budgets.json.gz" "$RUNNER_TEMP/prices"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-direction-joint-gauss-remainder-${{ github.run_id }}
+          path: ${{ runner.temp }}/prices/
+          if-no-files-found: error
+          retention-days: 7
