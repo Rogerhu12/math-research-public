@@ -181,3 +181,5 @@
 2026-12-09 18:18:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1552。原完整 unary theta 的 canonical isogeny trace 给原中心准确6p阶 Cartier 零；节点极界、Riccati 方程及真实 trace 第一变分消去所有未知 Frobenius/Hodge 项。原 N_p(0) mod p 成为同一固定旧标记函数、单个 Jacobi–Padé 行、短补周期对数的两个明确有限域系数之差，所有除p边界保留。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 18:18:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 18:39:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：A fixed two-point function and the full integral augmentation condition。用真正 W(P,R)=G(P+R)−G(P) 去掉全部tame分母；原 h_p≥k 等价full division field中(τ−1)^{k+1}整像，扩到原E²完整torsion网格和uniform bounded height，支付每个p外wild平凡投影。完整源稿已逐字收录正式证明。
