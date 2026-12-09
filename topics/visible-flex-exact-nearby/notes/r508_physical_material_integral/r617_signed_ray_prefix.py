@@ -138,6 +138,7 @@ def observe(root,notes,out):
         _,pulse,pulse_d=shape_on_rows(ls,rs)
         mu0,mu1,qlb,qhb,m,M,B,C3=map(box,PARAMS[side]);qbar=Box(qlb.lo,qhb.hi)
         A=L=Z=T=box(0)
+        pastL=box(0)
         top=box(0);mass=box(0);weighted=box(0);worst=None
         core=RHO*(CORE[side]+PURE)
         for i,(row,f) in enumerate(rows):
@@ -152,7 +153,8 @@ def observe(root,notes,out):
                 dz=dz.cut(positive_bounds(tb*tb.sqrt()-ta*ta.sqrt())*2/3*Box(mu0.lo,mu1.hi).sqrt())
             An=A+dz;As=span(A,An)
             H=Box(hl,hh);Ln=(L-sign*H*dt).cut(Box("-.259",".259"))
-            kap=span(L,Ln).exp();Zn=Z+dz*kap;Zs=span(Z,Zn)
+            currentL=span(L,Ln);pastL=span(pastL,currentL)
+            kap=currentL.exp();Zn=Z+dz*kap;Zs=span(Z,Zn)
             q2=Box(*f["q2"]);Tn=T+dt*As*q2;Ts=span(T,Tn)
             if tb.hi>=D(".0008"):
                 q=Box(ql,qh);qp=sign*Box(*f["qt"])
@@ -163,7 +165,8 @@ def observe(root,notes,out):
                 optical=(Zs*Box(m.lo,M.hi)/qbar).cut(As*RGLOBAL)
                 d=box(min((M-m).hi,(B*3*Zs/qbar).hi))
                 secant=Box((box(1)/(1+d/m)).lo,(1+d/m).hi).cut(Box((m/M).lo,(M/m).hi))
-                ratio=Zs/(As*kap)*secant
+                normalized=(Zs/(As*kap)).cut((pastL-currentL).exp())
+                ratio=normalized*secant
                 pole=box(5)/36/optical*babs(1-ratio*(1+x))
                 reg=body.regular(l,r,side)
                 pulse_value=box(float(np.nextafter(abs(pulse.c[i])+np.broadcast_to(pulse.r,pulse.c.shape)[i],np.inf)))
@@ -176,7 +179,7 @@ def observe(root,notes,out):
                 bound=sum(values,box(0))
                 coeff=box(5)/36/sq(As)
                 p0=(coeff*(2*x+sq(x))-q2/(4*sq(q))-H*sign*qp/(4*sq(q))+Box(bl,bh)/q).cut(Box(row[7],row[8])-coeff)
-                pr=sq(kap*As/Zs)*shape_ratio(m,M,B,C3,3*Zs/qbar)
+                pr=sq(box(1)/normalized)*shape_ratio(m,M,B,C3,3*Zs/qbar)
                 rad=box(5)/36*sq(box("4.59"))
                 if (As/box(".59")).hi>=D(".342"):
                     rad=box(max(rad.hi,(box(5)/36*sq(box("3.142")/(2*far[1-side]))).hi))
@@ -201,6 +204,7 @@ def observe(root,notes,out):
     report={"scope":"Complete real signed ray prefixes, without any claim of an angular derivative or full Volterra bound",
             "sides":summaries,"wholeRayIntegral":str(whole.hi),"wholeSouthPrefix":str(total),
             "unallocatedPureMass":str((RHO*PURE).hi),"Fupper":str(FMAX.hi),"oldKupper":str(KMAX.hi),"rayToMaterialFactor":str(ray_factor.hi),
+            "correlation":"Z/(A k) intersects the positive weighted average of exp(L(v)-L(t)); both feet and complete cells are enclosed",
             "bodyClock":CLOCK,"bodyThird":THIRD,"potentialReceipt":receipt["metricSHA256"]}
     (out/"ray-prefix.json").write_text(json.dumps(report,indent=2)+"\n")
     (out/"ray-prefix-rows.json").write_text(json.dumps(records,separators=(",",":"))+"\n")
