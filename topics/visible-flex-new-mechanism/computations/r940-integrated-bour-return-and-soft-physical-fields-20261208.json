@@ -1,5 +1,5 @@
 {
-  "entry": "actual_between_site_two_contacts.py",
+  "entry": "world_covector_harmonic_torus.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -929,24 +929,32 @@
       "topics/visible-flex-new-mechanism/scripts/r940_move_eight_independent_world_columns_and_one_complete_positive_tensor_in_the_direct_harmonic_torus_with_both_signed_motion_and_curvature_constraints.py",
       "70761b6bac332a1ba06dc81c61e44858188270a1"
     ],
-    "actual_between_site_two_contacts.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_subcell_focal_and_two_foot_contacts_on_the_rebuilt_registered_harmonic_torus_using_a_directed_lower_initial_diameter.py",
-      "d56849cb4085031545fee41fa204c01fd62ae805"
+    "world_covector_harmonic_torus.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_both_ends_and_the_full_registered_torus_with_preconditioned_world_covectors_for_strain_focal_and_nonlocal_contact_rows.py",
+      "158e0aadc490dbe2b744724e4fe3aa7680e8f59d"
     ]
   },
   "previous": [
-    16292800629,
-    "040472c959a2b930501d0895c98b5d033f7760c89535f324bd0a3f3deadba004"
+    16292932600,
+    "4b2d74ba220010cb4b9cabdff9c2b092c9d625112f266a610c25b2dbae0f424d"
   ],
-  "subject": "Subcell focal and nonlocal contacts against a directed lower actual initial diameter on two direct joint tori",
+  "subject": "Repair the real adjudicated curvature and distinct-foot obstructions with spatially localized world variables and one positive complete common tensor",
   "additional_previous": [
+    [
+      16292800629,
+      "040472c959a2b930501d0895c98b5d033f7760c89535f324bd0a3f3deadba004"
+    ],
     [
       16291741209,
       "3a5168abfe2189602bae60a61414495c03a3881fa9ba7586d0208f03b75c0d41"
+    ],
+    [
+      16288781876,
+      "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
     ]
   ],
   "restore_members": [
-    "actual_full_harmonic_torus_eight_world_directions_and_one_globally_positive_common_tensor.npz",
-    "direct_periodic_harmonic_material_cartesian_torus_with_two_integrable_world_corrections.npz"
+    "world_covector_joint_torus_actual_controls_metric_and_independent_extrema.npz",
+    "between_site_true_contact_prices_at_the_actual_new_initial_chord.json"
   ]
 }
