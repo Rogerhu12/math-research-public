@@ -272,7 +272,7 @@ def main():
     target=independent.price(np.r_[np.zeros(cs.nm),x[cs.nm:]])[0];L,gmin=cs.bound(x)
     ends=[st.X[-len(extras)+len(marks):] for st in (independent.s[0],independent.s[-1])]
     screens=[curvature_screen(world,q,cs.tshape,n) for q in (P*0,P) for n in (151,233,307)]
-    info=dict(target_gaussian_curvature_diagnostics=screens,necessary_exact_gauss_magnitude_upper=(10/CAP)**2,exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
+    info=dict(target_gaussian_curvature_diagnostics=screens,chosen_radius_gauss_magnitude_upper=(10/CAP)**2,necessary_exact_gauss_magnitude_upper=(10/2.63131654)**2,exact_positive_certificate=cs.exact_bounds(x),material_and_target_fd_error=ferr,unknowns=[int(cs.nm),int(cs.size-cs.nm)],accepted=history,working_initial=peak(original),held_initial=peak(other),
         independent_before=peak(zero),independent_after=peak(f),material_only=peak(material),target_only=peak(target),
         fixed_mark_residual=float(abs(spatial(marks,cs.shape,False)@C[-1]).max()),endpoint_pivot=cs.piv.tolist(),
         uniform_displacement_lipschitz_estimate=L,uniform_relative_control_target_floor=gmin,
