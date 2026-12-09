@@ -1,4 +1,4 @@
-name: Certify opposite total mean curvatures of the two donor meridians at their exact shape roots
+name: Find balanced noncongruent strong ends with eight full-angle spatially skew odd fields
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -16,25 +16,49 @@ jobs:
         include:
           - level: 0
             seed: 0
-            kind: mean
+            kind: skew
             parent: 6
             parent_run: 48346373786
             artifact: whole-short-endpoint-constraints-6
           - level: 1
             seed: 0
-            kind: mean
+            kind: skew
             parent: 6
             parent_run: 48346373786
             artifact: whole-short-endpoint-constraints-6
           - level: 2
             seed: 0
-            kind: fit
+            kind: skew
             parent: 6
             parent_run: 48346373786
             artifact: whole-short-endpoint-constraints-6
           - level: 3
             seed: 0
-            kind: fit
+            kind: skew
+            parent: 6
+            parent_run: 48346373786
+            artifact: whole-short-endpoint-constraints-6
+          - level: 4
+            seed: 0
+            kind: skew
+            parent: 6
+            parent_run: 48346373786
+            artifact: whole-short-endpoint-constraints-6
+          - level: 5
+            seed: 0
+            kind: skew
+            parent: 6
+            parent_run: 48346373786
+            artifact: whole-short-endpoint-constraints-6
+          - level: 6
+            seed: 0
+            kind: skew
+            parent: 6
+            parent_run: 48346373786
+            artifact: whole-short-endpoint-constraints-6
+          - level: 7
+            seed: 0
+            kind: skew
             parent: 6
             parent_run: 48346373786
             artifact: whole-short-endpoint-constraints-6
@@ -59,10 +83,9 @@ jobs:
           github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
-          pattern: short-mean-calibrated-endpoint-*
-          merge-multiple: true
+          name: short-mean-balanced-arc-1
           path: ${{ runner.temp }}
-          run-id: 48350707107
+          run-id: 48352507037
           github-token: ${{ github.token }}
       - name: Run the complete global frame and material-grid budget
         shell: bash
@@ -71,12 +94,17 @@ jobs:
           cd "$RUNNER_TEMP"
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          for p in ["fba218aeb7af2c2b1d28b38367624b38d7e7ce79","e519aaaf847ee3099ad68b170481c28d5b737b99","7a28f3294e371fb2619b0bf3d475407f351740d1","ca02b39da9f7c8484d4bd02b00087102d9101030","c8845794a09fd6c9dd55784f9985a9e635e21751","5f70b1274a72bf97adc78a588a084351984a8748","6feb872d020d26bb59a99ad2cc66f95ce40bb795","1a784ee4434bc9afae68945de6dddd1408978ba7","febd2c5a3e4221a6b7fc16b737ac0660cbfdd061","d75df605e2c7ddb851209a94c47300dc311b4c5c","c70fd7d3f82b76c7440e15d040760ac901dffb63","3884a4bd96c10f847320b3d3c72c6a9d98f2627d","38da9ab0d59cc38387d92f59eee77060edf1f8b8","afae8c2b34883a9ed2fc94c044b0453aef61a40a","f1a7602af54184efbacb05f7f1c5eb576ca5bc4a","b1b37dbcbaaf0d076cb782cd41ed184d14e08b5e","9b82c67198f770f1d078651097cc2923746aee29","6cec2d2db6815ac6f61bd4750ae7a1e43c2e0844","0ec556d919f43cb376822f4e2e9385b9ee04f0ac","ef229aaa12021e7238b1796fb23a751e1ce894fc","8aa58a223a0f9136182fb7ca8ec65d11161f06d3","1f21d360695619d0e8c5d686669f6c8998f9f7d4","d9120e1c1fbd4c637f4d84530f59e419ec0802f2","5ba0aee5f200668533f191343631115baf88e833","e8848ff0809de3e39df06ba8fd0c5f8e2bd30797","fe93e6a2f48f01e8939ff6ae261d251080d0670a","8848ddaca89ec12b2a698c8eb84376280576cf01","65ad52bdc932a268962a5e0e87dde626a66e1e5c","4d8ade0dd00fdc35b4dd57fa59af2e1050756bbc","7a3fc47c0b91c9ab1d5d05e96cd9b9ea1c060419","bc79ff7cf5d703defd3e91f48deeba8faf7e9e12","cd02c4b461aca012aa751ad58868a193c13519d1","d9d4af56f2f13b9a416f5f002f3aa7dfe7899899","4707de8b3cf0145fc75b956540689f1f39b079d9","65582bcb2894bd6fc1f90f13196171cf12cd120a","a6e16943129398bd7faca4f9684b56fb7cb89707","73e3d70bc1a53eaa6304d2cb78fdf37a30baf332","8f6dfe69086701ec011b4a339beb73ba0ffba51f","596b4ef15c1d14616947a9edf570f343897c50be","ec4961a3b6c6dd4f8306489c40177662feb50992","49e29a4b632daac55ea6918d9b2a257e88ec4120","576574161f84991bb0b8c48219dc25cfc945c08a","b998bad471701249a028580332588949d8b7bd7f","3067c892f8a24d43b815c8a634fbecad62c841d3","42f885a2c999dc706c41ca86d31b532bb7ebc310","9a755a94d2c48c7fe83636e148d91f8ae2f77b77","da25ac5df722f8698e13b78641da9f537896dfa3","a8a3f6a931109e95c9d8201d9763b7645ce2369e","a0c950500b2b59b2c31ee1103ab138ad0762d7bb"]:
+          for p in ["fba218aeb7af2c2b1d28b38367624b38d7e7ce79","e519aaaf847ee3099ad68b170481c28d5b737b99","7a28f3294e371fb2619b0bf3d475407f351740d1","ca02b39da9f7c8484d4bd02b00087102d9101030","c8845794a09fd6c9dd55784f9985a9e635e21751","5f70b1274a72bf97adc78a588a084351984a8748","6feb872d020d26bb59a99ad2cc66f95ce40bb795","1a784ee4434bc9afae68945de6dddd1408978ba7","febd2c5a3e4221a6b7fc16b737ac0660cbfdd061","d75df605e2c7ddb851209a94c47300dc311b4c5c","c70fd7d3f82b76c7440e15d040760ac901dffb63","3884a4bd96c10f847320b3d3c72c6a9d98f2627d","38da9ab0d59cc38387d92f59eee77060edf1f8b8","afae8c2b34883a9ed2fc94c044b0453aef61a40a","f1a7602af54184efbacb05f7f1c5eb576ca5bc4a","b1b37dbcbaaf0d076cb782cd41ed184d14e08b5e","9b82c67198f770f1d078651097cc2923746aee29","6cec2d2db6815ac6f61bd4750ae7a1e43c2e0844","0ec556d919f43cb376822f4e2e9385b9ee04f0ac","ef229aaa12021e7238b1796fb23a751e1ce894fc","8aa58a223a0f9136182fb7ca8ec65d11161f06d3","1f21d360695619d0e8c5d686669f6c8998f9f7d4","d9120e1c1fbd4c637f4d84530f59e419ec0802f2","5ba0aee5f200668533f191343631115baf88e833","e8848ff0809de3e39df06ba8fd0c5f8e2bd30797","fe93e6a2f48f01e8939ff6ae261d251080d0670a","8848ddaca89ec12b2a698c8eb84376280576cf01","65ad52bdc932a268962a5e0e87dde626a66e1e5c","4d8ade0dd00fdc35b4dd57fa59af2e1050756bbc","7a3fc47c0b91c9ab1d5d05e96cd9b9ea1c060419","bc79ff7cf5d703defd3e91f48deeba8faf7e9e12","cd02c4b461aca012aa751ad58868a193c13519d1","d9d4af56f2f13b9a416f5f002f3aa7dfe7899899","4707de8b3cf0145fc75b956540689f1f39b079d9","65582bcb2894bd6fc1f90f13196171cf12cd120a","a6e16943129398bd7faca4f9684b56fb7cb89707","73e3d70bc1a53eaa6304d2cb78fdf37a30baf332","8f6dfe69086701ec011b4a339beb73ba0ffba51f","596b4ef15c1d14616947a9edf570f343897c50be","ec4961a3b6c6dd4f8306489c40177662feb50992","49e29a4b632daac55ea6918d9b2a257e88ec4120","576574161f84991bb0b8c48219dc25cfc945c08a","b998bad471701249a028580332588949d8b7bd7f","3067c892f8a24d43b815c8a634fbecad62c841d3","42f885a2c999dc706c41ca86d31b532bb7ebc310","9a755a94d2c48c7fe83636e148d91f8ae2f77b77","da25ac5df722f8698e13b78641da9f537896dfa3","a8a3f6a931109e95c9d8201d9763b7645ce2369e","9deca8efdb73c3641ae684d7aca13412501ec264","39dbc435981a63ecddab780578c433b872e980a6"]:
               b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
               assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
               for n,s in json.loads(b)['files'].items():
-                  if n.endswith('.js'):
+                  if n.endswith(('.js','.py')):
                       assert pathlib.Path(n).name==n
                       pathlib.Path(n).write_text(s)
           PY
-          node --max-old-space-size=6500 r1493_certified_full_mean_difference_chebyshev_and_radial_correction.js
+          node --max-old-space-size=6500 r1493_full_theta_skew_calibration_of_nonsymmetric_closed_polarized_endpoints.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-skew-mean-root-${{ matrix.level }}
+          path: ${{ runner.temp }}/short-skew-mean-root-${{ matrix.level }}.json
+          if-no-files-found: warn
