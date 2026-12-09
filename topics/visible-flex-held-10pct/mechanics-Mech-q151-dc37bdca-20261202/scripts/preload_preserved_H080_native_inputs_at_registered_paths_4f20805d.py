@@ -15,7 +15,7 @@ import time
 
 HERE = Path(__file__).resolve()
 BASE = HERE.parents[1]
-REQUEST = ['parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json', '8da22119aebc937206d98e1c555e5645987ec576134d76e499f7794dbe21e680']
+REQUEST = ['parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json', '14f67cf592471ce1bcd9c4e319a808757c8686fc59b7a372b98c4ac09735d8a2']
 STORAGE = 'preserved_H080_native_storage'
 PREPARED = 'H080_preserved_native_input_storage.json'
 
@@ -109,6 +109,29 @@ def materializer(config):
     return result
 
 
+def geometry_capture(row):
+    registration = row.get('geometry_capture')
+    if registration is None:
+        return None
+    ref = registration['registration']
+    capture = signed(ref[:2])[ref[2]]
+    original = dict(run_id=int(capture['run']), source_commit=capture['source_sha'],
+        archive_id=capture['artifact_id'],
+        archive_name='q151-extension-' + capture['run'] + '-1-' + capture['case'],
+        archive_bytes=capture['zip_bytes'], archive_sha256=capture['zip_sha256'])
+    relative = PurePosixPath(registration['grid_relative'])
+    check(not relative.is_absolute() and '..' not in relative.parts and
+          relative.name == str(original['archive_id']) + '.zip',
+          'Different original geometry ZIP location')
+    helper = materializer(registration)
+    scope = helper.bound_materializer().__globals__
+    original = scope['original_identity'](original)
+    binding = scope['settings'](registration['plan'], original)
+    backup = scope['check_backup'](binding['backup'])
+    check(binding['receipt'] is not None, 'Unbound original geometry preservation receipt')
+    return registration, original, helper, scope, backup
+
+
 def prepare(cache):
     selection = selected()
     if selection is None:
@@ -132,6 +155,15 @@ def prepare(cache):
         storage_reused=reused, actual_rate_wait_seconds=waited,
         original_zip_materialized=False, new_integrations=0, new_equilibria=0,
         finished_utc=datetime.now(timezone.utc).isoformat())
+    geometry = geometry_capture(row)
+    if geometry is not None:
+        registration, original, geometry_helper, scope, backup = geometry
+        work = cache / STORAGE / ('geometry_capture_' + str(original['archive_id']))
+        packed_geometry, delivery, waited_geometry = scope['backup_file'](backup, work)
+        record['geometry_capture'] = dict(registration=registration, original=original,
+            backup_archive=backup, storage_file=packed_geometry.name, storage_verified=True,
+            backup_delivery=delivery, actual_rate_wait_seconds=waited_geometry,
+            original_zip_materialized=False)
     save(tmp / 'q151-output' / PREPARED, record)
     print('Prepared the signed H080 native-input storage for ' + row['worker'][0], flush=True)
 
@@ -168,3 +200,32 @@ def install():
               materialization=result,
               original_reader_unchanged=True, numerical_worker_and_arguments_unchanged=True))
     print('Restored the exact native input at ' + row['grid_relative'], flush=True)
+
+    geometry = geometry_capture(row)
+    if geometry is not None:
+        registration, original, geometry_helper, scope, backup = geometry
+        stored = prepared.get('geometry_capture')
+        name = 'backup_' + str(backup['archive_id']) + '.zip'
+        check(isinstance(stored, dict) and stored['registration'] == registration and
+              stored['original'] == original and stored['backup_archive'] == backup and
+              stored['storage_file'] == name and stored['storage_verified'] is True,
+              'Different prepared original geometry input')
+        work = cache / ('geometry_capture_' + str(original['archive_id']))
+        packed_geometry = work / name
+        # The token-enabled prepare stage must have supplied these exact bytes.
+        # A missing backup stops here, before materialize can request a download.
+        check(packed_geometry.is_file() and
+              packed_geometry.stat().st_size == backup['archive_bytes'] and
+              scope['digest'](packed_geometry) == backup['archive_sha256'],
+              'Missing or different prepared geometry backup ZIP')
+        target_geometry = tmp / 'q151-grid' / registration['grid_relative']
+        result_geometry = geometry_helper.materialize(
+            registration['plan'], original, target_geometry, work)
+        save(out / ('H080_original_geometry_capture_input_' + str(original['archive_id']) + '.json'),
+             dict(schema='q151-original-geometry-capture-input-preload-v1',
+                  selector=[str(HERE.relative_to(BASE)), digest(HERE.read_bytes())],
+                  registration=registration, preparation_file=PREPARED,
+                  preparation_sha256=digest((out / PREPARED).read_bytes()),
+                  materialization=result_geometry, original_reader_unchanged=True,
+                  numerical_worker_and_arguments_unchanged=True))
+        print('Restored the exact geometry input at ' + registration['grid_relative'], flush=True)

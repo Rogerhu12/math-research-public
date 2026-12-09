@@ -1,0 +1,12 @@
+{
+  "name": "plot-six-complete-Q3-C-alpha-histories",
+  "script": "plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.json",
+    "--plan-sha256",
+    "10384d48a635804711d5a5b353f9048a7e1663e3c30ad3d2a71aaf2b65ed398c",
+    "--out",
+    "{out}"
+  ]
+}

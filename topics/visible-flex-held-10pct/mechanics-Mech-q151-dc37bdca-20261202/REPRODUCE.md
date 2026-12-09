@@ -67,3 +67,9 @@ H6 `accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py`�
 ## 575 完成H0后的接回
 
 `deliver_the_completed_ordered_M28_reference_to_the_mobile_F51_frame_4f20805d.py`保留原afa8物理入口，仅接管原frame的target_M28_H0读取。模板中的completed_natural_stage必须由真实complete84/84 pure输出与正式ZIP填写；目前null且无job，不能把模板当执行结果。首交完整原stage INDEX及33块保存到原coordinates目录，后继由原restore继续携带，不依赖旧stage档永远在线；若来源或任何成员不符则失败。原H0比较、Γ1024和全部物理门继续由原函数判定。
+
+## 576 原输入与只读合图
+
+Free50仍用573原job；精确geometry输入现在与native一样分有token准备和无token安装，backup与目标原ZIP两层全签，原消费检查保持。657自带同原件物化的入口不变。
+
+`plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.py`从原6个完整CSV抄index/degree/leg/C_mm/C_over_C0；每组145行均核原双源驻定标记，原2.5°顺序和转向节点。画线只连接原值，不补点或重新归一化。PNG及小表待实际Actions回读后链接到原六组曲线note；原空间/角步限定仍在REPORT。完整源与哈希见[576](notes/batch576_exact_original_capture_input_and_six_complete_phase_histories_4f20805d.json)。

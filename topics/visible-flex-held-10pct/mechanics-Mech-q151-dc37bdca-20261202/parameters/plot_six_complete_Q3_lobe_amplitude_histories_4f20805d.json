@@ -1,0 +1,118 @@
+{
+  "schema": "q151-six-complete-Q3-C-alpha-comparison-v1",
+  "entry": [
+    "scripts/plot_six_complete_Q3_lobe_amplitude_histories_4f20805d.py",
+    "9fdb7e90d913ecb5c36a1fff34c20986206ca108aed7778e3601fe064e9ae4bd"
+  ],
+  "source_commit": "9645b0a55255a8455f1d1de9862b7ddf9487e6cc",
+  "five_original_plot_registration": {
+    "path": "results/source_receipts/five_complete_fine_phase_original_plot_arrays_4f20805d.json",
+    "bytes": 7872,
+    "sha256": "b990619cb0630c5b7039d7a381eed69724963e5533e484d259b1fc9a1384af21",
+    "git_blob": "95f65045dd9ab644d98bcd9acdfff4c9003b86bf"
+  },
+  "H060_original_plot_registration": {
+    "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/figures.json",
+    "bytes": 60801,
+    "sha256": "b9625469e79485c657b643da60f716e13eed31dac2bc2676bf9caf2ea1d43af3",
+    "git_blob": "ffcbac30aaeff75f1f02b0a101bd53c81f582a3e"
+  },
+  "cases": [
+    {
+      "key": "H010",
+      "body": "H150",
+      "h_mm": 0.1,
+      "csv": {
+        "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/original_phase_history.csv",
+        "bytes": 49306,
+        "sha256": "c0e2ac3aa35e0b23d218e3f3def5a0ec314ac8e7d008291ae192469176a1d5f4",
+        "git_blob": "0f2b6544b5bcf77e276e1888797d23c10519f20f"
+      },
+      "compact_csv": {
+        "path": "C_alpha_H010.csv",
+        "bytes": 8014,
+        "sha256": "8f93b5fd5865167bfc708de1e2b68590cffe093618ce415377921e56c6d8d5cd"
+      }
+    },
+    {
+      "key": "H020",
+      "body": "H150",
+      "h_mm": 0.2,
+      "csv": {
+        "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+        "bytes": 48430,
+        "sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847",
+        "git_blob": "12be87a1395a0ecd8a895d6a5cadbde91426581b"
+      },
+      "compact_csv": {
+        "path": "C_alpha_H020.csv",
+        "bytes": 7575,
+        "sha256": "8745a829ab8df3b376a0cb208a218bdb129100af965a8002bdc7f084253833b1"
+      }
+    },
+    {
+      "key": "H040",
+      "body": "H150",
+      "h_mm": 0.4,
+      "csv": {
+        "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/original_phase_history.csv",
+        "bytes": 48248,
+        "sha256": "f0480ac76756ea5bcf6f9ce1ebab2a4d1ba4c7f4ce4d90cb710eb22e88f5af87",
+        "git_blob": "5ac635f979424628dbe43cf8108fcdc4ce3fe814"
+      },
+      "compact_csv": {
+        "path": "C_alpha_H040.csv",
+        "bytes": 7807,
+        "sha256": "0e6ce3164a7b5108365b6e0cc4aa776b3bae7bb84ea7298e8270e6d6c85f2d5e"
+      }
+    },
+    {
+      "key": "H060",
+      "body": "H150",
+      "h_mm": 0.6,
+      "csv": {
+        "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history.csv",
+        "bytes": 47343,
+        "sha256": "7d9620ddabb5a042b46839d1ee0bdd7ee7b47b64390acff7f4a2336781802948",
+        "git_blob": "a77456a7e6deb4360e2bea8147230539514efaa5"
+      },
+      "compact_csv": {
+        "path": "C_alpha_H060.csv",
+        "bytes": 7486,
+        "sha256": "3faaae0c7d9a41ee8fdc252f1ef00f9aef3f9477559b9e3e55c2b8c78dc9b5d7"
+      }
+    },
+    {
+      "key": "H080",
+      "body": "H150",
+      "h_mm": 0.8,
+      "csv": {
+        "path": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/original_phase_history.csv",
+        "bytes": 47901,
+        "sha256": "92cc100a572f8ffa4b4d2f69f676ccef7a9fcf1da6150dd5d089b3216739ae4b",
+        "git_blob": "35f01efa15f1686f0894d89564d0e12ed2c1c428"
+      },
+      "compact_csv": {
+        "path": "C_alpha_H080.csv",
+        "bytes": 8145,
+        "sha256": "c35f563a03e71b1dc0d7b95e0ac8153776c5ca9222957d84859cf28c34f758ec"
+      }
+    },
+    {
+      "key": "D150",
+      "body": "D150",
+      "h_mm": 0.6,
+      "csv": {
+        "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/original_phase_history.csv",
+        "bytes": 47692,
+        "sha256": "6e2b43e7915818d3321a6caa23b91d1a2ebc28c4d592efed937a472cf4f51005",
+        "git_blob": "623135e860e19640265d61e98906ba5aeddbfb27"
+      },
+      "compact_csv": {
+        "path": "C_alpha_D150.csv",
+        "bytes": 7779,
+        "sha256": "012f859aedbf781e7f8ccd083dbf93aeccb02f7b65e213104d0416c344ba51a9"
+      }
+    }
+  ]
+}

@@ -85,3 +85,11 @@ R40实际公开/私有pull16:23:52.072907/16:23:59.249864 UTC，三README未变�
 已准备薄frame适配器：只有target_M28_H0从实际完整84/84阶段的final_matrix取得，逐字复制原33个NPZ及完整INDEX，构造原rows六项索引后仍由原rows核全矩阵。其它rows和原physical_frame沿用；原H0全矩阵/逐块差异、Gamma1024和驻定/空间门原样保留，不因尚未获得原高列而声明匹配。模板completed_natural_stage=null，无绑定job、无新计算。真实完成档与pure核验到达后再填来源；已存阶段或材料块不回算。
 
 根已整读适配器、模板、原c1f3物理框架和afa8入口，核两实际调用点与128行索引合同；这仍是静审。主清单不变；原workflow只监听该清单路径，本次不重派574。 [完整来源](notes/batch575_completed_original_natural_matrix_delivery_template_4f20805d.json)。
+
+## 576 — Free50原几何恢复与六组方位合图
+
+573 free50实际Step7 16:44:53–16:45:38失败，10/11/12成功。6299 B/7f20786a…原STOP指向旧parent/material/15857421710取件；2771 B/770c1ed0…run记录只有8个输入/标记/STOP输出，没有新场或材料块。这不是半径规则的力学结果。原87 MB geometry已在547保全；只给03f8对应native行追加精确capture。Step5有token时先准备真backup16265678089；Step6无token先核同容器全bytes/SHA，再由已有b8fb/d1c3及原loader复原原路径。其余13行和全部原native字段保持；helper逆删61新增行并还原REQUEST SHA逐字同原。03f8 worker、8e79 plan、14fb job完全不变，从原548的53步/i53/288块重新接入。
+
+另六组145点原CSV已逐份登记，合图仅抄原C/C0和C0、加载/返回节点，共870控，输出1个六面板PNG及6个小CSV（预计合46806 B）。原单图和所有源/角步/空间精度限定保持。8个完整Git输入均与登记bytes/blob同，新脚本仅标准库和matplotlib，因此两恢复器只对这一明确绘图CASE提前返回；物理作业仍走原恢复。尚无新PNG或收敛结果。
+
+H2静态性能查未找到有计时证据的主瓶颈；当前显式cache=0、空支撑局部窗已跳过。未据壁钟推单tile速度或修改计算设置。[真实失败与576合同](notes/batch576_exact_original_capture_input_and_six_complete_phase_histories_4f20805d.json)。

@@ -604,7 +604,23 @@
           "scripts/contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.py",
           "f12ea3d323c38cbf0495ad093fe7c898edd79d1b40871f1a6b317ffb25b9891d"
         ]
-      ]
+      ],
+      "geometry_capture": {
+        "registration": [
+          "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+          "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+          "geometry_capture"
+        ],
+        "materializer": [
+          "scripts/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.py",
+          "b8fb3cfb5d9b4f3e6bbb41583948756082c5c979061aba598ee4825533b5a337"
+        ],
+        "plan": [
+          "parameters/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.json",
+          "d1c3da873d711a2838d56f8f791932fa296268aa4cf0ec459a3bc76df84a6e51"
+        ],
+        "grid_relative": "original_frame/original_grid/prior_grid/retained_frame/parent/material/15857421710.zip"
+      }
     },
     {
       "worker": [
