@@ -27,3 +27,9 @@
 真两地Tate互反与任意深Kummer测试给同一λ_p交替MW公式，覆盖全部one-prime class及有限非零Sha；全q整数阶=v_pJ_q−h_p的正部，J_q只用三固定点约化，h_p=v_pλ_p仍由原系统定义。h_p无穷的研究p集合尚需独立上界。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
 
 实际同步：2026-12-09 19:44:48 UTC，Actions run 48389432900 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **43a75d788b4638e770b096f6bfd182583d8a167d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1555补证：The complete wild trace reads the original inert coefficient
+
+所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。[完整证明](results/R1555-the-single-original-primitive-and-its-arithmetic-determinants.md)。
+
+实际同步：2026-12-09 19:55:03 UTC，Actions run 48391475342 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b0bfbd9464dcab0b775d2334dec37e20993e894b**；相对前次已读提交，根 README 与本课题 README diff 均为空。

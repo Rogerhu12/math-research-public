@@ -233,3 +233,5 @@
 2026-12-09 19:44:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1553补证：Integral original Hankel matrices and their actual tame support。未剥factorial的原C(6k)有线性窗正定Hankel块；物理双推测度原tame支撑得到全p增长与密度1近线性下界、完整Frobenius轨。原principal stride极限rank3恰usualSha有限，坏为rank0；不把多非零tame格之和视为非零，并注明Banwait先例。完整源稿已逐字收录正式证明。
 
 2026-12-09 19:44:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：One alternating rational-point formula for every original one-prime class。真两地Tate互反与任意深Kummer测试给同一λ_p交替MW公式，覆盖全部one-prime class及有限非零Sha；全q整数阶=v_pJ_q−h_p的正部，J_q只用三固定点约化，h_p=v_pλ_p仍由原系统定义。h_p无穷的研究p集合尚需独立上界。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:55:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1555补证：The complete wild trace reads the original inert coefficient。所有M=ph个第一B零点的完整trace给原τNp(0)^2，different、整性与Taylor权微分全付；全binary theta Cartier给外系数边界的准确消失，未把任一留数或外部非零误作原trace非零。完整源稿已逐字收录正式证明。
