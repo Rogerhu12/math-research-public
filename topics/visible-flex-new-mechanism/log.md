@@ -300,3 +300,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 48347782437/J148459571156/art16311242443以800位算完两输入×两模×两格，科学2975.495s。原宽尾归一二导样本6.427e265/1.039e261；分离正germ新头9.981e183/9.903e176，均在第12胞，尚非全域最大或有向无限线下界。已入[完整结论](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md)，登记关键X≈4log(1/A)+log100采样缺口。首胞匹配48358216064可继续，但有限尾实际安装必须继续改变并重价，不把线根等同可用有限幅。
 
 - 2026-12-09 17:42 UTC：B收实163的七个物步，真实两号、g与焦分别定价。新增成对通量核以原存U做六个新极区点目标；GAPS旧大段按原顺序移至notes，仅修链接，.github新事件只执行该独立核。
+
+### 2026-12-09 UTC — 首胞九坡控实际失败与新的有限物理安装
+
+48358216064/J148497217043/art16310273563返回：两真整步、532候选，独立残差(−.092652248,.000493981)，raw2.4500318略过工作门而κ2.435025；24个真Newton分数都拒，完整源/系数/参数/工件SHA见[结论](results/R940-the-first-cell-slope-continuation-improves-but-does-not-match-and-a-wider-thick-closure-allows-a-new-finite-tail.md)。同文严格扩展完整闭合类到R1.52/H2.553/rho.4，D<3.971。下一实物改完整有限尾为512个光滑正物理层，保持该十三末帽，接λ7=1e−7的字面Morse7尾，完整场成本优先。

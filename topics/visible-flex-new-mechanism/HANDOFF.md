@@ -15,17 +15,17 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真实Morse尾、宽首胞与正规极
+## A root：真实Morse尾与新的有限物理安装
 
-旧细尾的[无穷唯一低模锥](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)、[有向有限前缀](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)及[连续全尾几何](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)均已完成，不重做。[薄尾实际21控后继](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md)48337819899/J148423621672/art16303477851在三个独立内截面数值残差<4.2e−13，h2.5495；前射p/f差1.83e−7/2.65e−6未作区间根。cut幅−1/.853309仍有严重薄尾成本，不能把线匹配当大幅支。
+旧[无穷低模锥](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)、[有向细前缀](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)、[连续细尾几何](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)完成，不重做。薄尾实际21控48337819899三内截面数值残差<4.2e−13，但cut幅−1/.8533仍付薄尾成本、非区间根。
 
-[真正宽d1=3首胞](results/R940-a-wide-first-morse-cell-changes-the-actual-cut-lines-within-a-larger-thick-closure-budget.md)48342426791给新cut−651.123954487125/−6.703956136260447；同一完整参考由48345137642/J148450018643/art16306201118严证R∞<1.444237927,H<2.541734163,κ<2.428958230，故reach≥.4,D<3.862。首两胞、entry、异常接头及无限余部都已连续封闭。[小Morse胞更锐界](results/R940-every-small-physical-morse-cell-has-principal-curvatures-below-two-point-zero-four-lambda.md)现为2.04λ；48351915304九项有向常数全过，λ7=1e−7时后续宽接头<.064331167。
+真正宽d1=3原参考48345137642全连续严证R∞<1.444237927/H<2.541734163/κ<2.428958230，reach≥.4/D<3.862。[完整十二胞价格](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md)48347782437/J148459571156/art16311242443实回：原宽尾归一一导2.686e25/二导6.427e265，六正germ/λ新头仍2.762e5/9.981e183；终锥有限样本不是全域上界，不能借旧头部幅度。
 
-[宽头首轮九控实败及新高度预算](results/R940-the-first-wide-head-polar-match-fails-and-a-larger-proven-height-budget-allows-new-controls.md)：48351392924/J148472627959/art16307397883真残差(.7607,−.2343)，独立κ2.480478略过工作门；不得称匹配。新的完整类R≤1.47/H≤2.7/κ≤2.49给reach≥.4,D<3.992。[十三控实际后继](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)48353947613/J148481846924/art16309316284仍残差(.759854,−.234569)；仅四极小真步，完整末系数已存，h2.56411814/采样κ2.484921。现在冻结这顶实际帽，在首宽Morse胞内改变log w，保所有入口/出口全germ和n≥2尾。新证同闭合类可容r≥1高度至1.6仍D<3.992；首胞九个log坡度控的实际源/参数/native已推（r940_change_the_first_wide_morse_cell_log_slope_while_freezing_the_actual_cap.py）；复算末帽cut线、双侧真ODE/变分荷并留每次候选，真物理门另付。
+[十三帽控实败](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)48353947613残差(.759854,−.234569)、h2.564118。固定其实际帽后，[首胞九log坡度实后继](results/R940-the-first-cell-slope-continuation-improves-but-does-not-match-and-a-wider-thick-closure-allows-a-new-finite-tail.md)48358216064/J148497217043/art16310273563接受两整步，残差(-.09265225,.000493981)，独立raw2.4500318/κ2.435025/H2.574942，仍未匹配；全部532候选/24拒绝真步已保。原frozen帽cut3.89577169026/29.2059032472不变。
 
-[完整尾场已实回](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md)48347782437/J148459571156/art16311242443：800位八行、十二胞全部接头。原宽尾归一一导2.686e25/二导6.427e265，新六段正germ/λ头仍一导2.762e5/二导9.981e183；这些是有限终锥数值样本且最后12胞仍在增长。两格cut原线吻合，不控制深导。必须加入临界X邻域并改有限安装，不得借旧头部幅度。首胞真匹配唯一48358216064/J148497217043继续；root准备真正平滑的有限物理阻抗层接原Morse7尾，并核完整尾C2上界。全j右逆与有限非线性仍欠，须先解非零幅定g再冻结作材相位族，两个线核本身不够。
+同文新完整闭合类R≤1.52/H≤2.553/κ≤2.49、r≥1帽高≤.01给reach≥.4/D<3.971。root正造512个真实有限物理层（h_n=.09/n²,H_n=1e−4 exp(1−√n)，正低/高平台与logS桥），保原cut端germ，接λ7=1e−7的字面Morse7余尾。须实价全部接头/场、核完整尾C2界；B协审该界。全j右逆/有限非线性及固定g闭族仍欠，线核不算完成。
 
-[本节此前全部源、工件和末态](notes/2026-12-09-handoff-before-the-larger-wide-head-budget.md)保在完整H归档；C续Γ20正帽、B续静载体全g、D续真实等面积闭环。完整固定g闭族及冻结网格仍未完成。
+[此前本节全文及全部源/工件/末态](notes/2026-12-09-handoff-before-the-physical-finite-filter-installation.md)沿链保全；仅推进真实末物。
 
 ## B global：完整变弯曲腰与全闭指标
 

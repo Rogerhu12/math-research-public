@@ -344,3 +344,5 @@
 - [极盘谐坐标的成对原始/对偶通量证](results/R940-paired-equilibrated-fluxes-localize-the-true-harmonic-coordinates-inside-a-physical-flat-polar-disk.md)给六个真实物点的可验证误差接口。
 
 - [Γ20第75个真实闭实体](./results/R940-the-seventy-fifth-gamma20-cap-recovers-the-complete-focal-axes-and-tests-integrable-position-directions.md)，完整轴焦修复3步及夹边界可积方向4步，独立log .142953及真焦.990844。
+
+- [R940：首胞实体坡度实际改善仍未配线，新完整闭合类给有限安装更多径宽](results/R940-the-first-cell-slope-continuation-improves-but-does-not-match-and-a-wider-thick-closure-allows-a-new-finite-tail.md) — 48358216064两整步后残差−.092652/.000494；R1.52/H2.553/rho.4严类D<3.971，续512真平滑物理层。
