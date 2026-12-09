@@ -1,0 +1,23 @@
+# A rational time path through five measured sections of the torus
+
+On each of 52 time segments, use five biquintic Cartesian fields $F_i(p)$ sampled at $v_i=i/4$, $0\leq i\leq4$. The three interior fields of each segment come from independent evaluations of the eight-step world field at the inverse registered material chart. All 209 fields on the complete interval are periodic $79\times89$ quintic splines with integer Cartesian controls divided by $2^{32}$. The 53 previously defined knot fields, including both endpoints, are identical. Let $a(p)$ be the saved $7\times9$ spline, with integer controls divided by $2^{20}$, and $f(v)=4v(1-v)$. Write $I_4$ for interpolation at the five fractions. The new raw world is
+
+$$
+Z(v,p)=\frac{I_4[(1+a(p)f(v_i))F_i(p)](v)}{1+a(p)f(v)}.
+$$
+
+The denominator is at least $0.5096454620361328$ on the full material-time domain by positivity of the spatial basis. At each of the five defining times the world and all spatial derivatives coincide with $F_i$. The subsequent similarity factor is $s(t)=\sqrt{A(0)/A(t)}$, where $A(t)$ is the raw parametrized area. The [endpoint area, diameter and motion certificates](R940-the-direct-cartesian-torus-has-certified-endpoint-areas-a-tight-initial-diameter-and-both-signed-motions-after-the-actual-area-normalization.md) therefore apply at the same material endpoints. In particular $D_0<2.63264327257$, both signed motions exceed $0.30306916D_0$ and $0.46737098D_0$ respectively, and $\delta_E>0.06979379$.
+
+On 469 time coordinates and 5,561 independent material sites, the relative Gram eigenvalues ranged from $0.58381718$ to $1.51766901$. At the old strictly obstructed midpoint, the raw area measured $14.78484$ and the old material pair's tangent-ball ratio measured $0.91458908$. The largest new measured focal and tangent-ball ratios were $1.06727900$ and $1.06565942$, at $v=7/8$ of the last segment. Off the defining slices, the new positions differed from the old affine sections by as much as $0.30313$. Switching off only the nonconstant rational weight on the same sections changed positions by up to $0.00712$. A centered-difference check of the spatial two-jets gave absolute error $2.97\times10^{-8}$. The endpoint certificates leave the full intermediate thickness and metric error open. [Source](../scripts/r940_construct_a_positive_material_dependent_rational_time_torus_through_five_actual_world_sections_and_reprice_all_six_spatial_jets.py) · [run 48255483510](https://github.com/Rogerhu12/math-research-public/actions/runs/48255483510), job 148136025697, artifact 16261047503, 22,389,528 bytes, SHA-256 `bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89`.
+
+## An initial induced metric constrained by the true diameter hull
+
+Eight material translations of the original initial world $F_0$ provide genuinely variable initial embeddings
+
+$$
+F'_0(p)=\left(1-\sum_\ell\gamma_\ell(p)\right)F_0(p)+\sum_\ell\gamma_\ell(p)F_0(p+\delta_\ell).
+$$
+
+The $19\times23$ nonnegative spatial basis and its coefficient constraints ensure $\gamma_\ell\geq0$ and $\sum\gamma_\ell\leq 0.72$. Thus the entire initial image lies in the convex hull of the original image and inherits its true diameter upper bound. All basis functions touching the material points in either rigid-motion witness have zero control. The target tensor is the induced metric of the changed initial surface. There are 1,768 initial controls and 3,861 independent interior world controls. The derivatives include the changing initial metric and both area normalizations. The full active-row derivative test returned $8.71\times10^{-10}$.
+
+Eight finite work-grid steps moved only the interior world controls. All 1,768 initial controls remained zero. On 142 independent times and 4,707 material points, the common-metric error stayed at $1.37350142$. The largest focal ratio on that same grid went from $1.00452604$ to $1.04670007$, and the point-to-ball ratio went from $1.00184163$ to $1.04666145$. This independent table omits the later $v=7/8$ row of the 469-time scan above. It cannot replace that stronger source-geometry test. The images at both endpoints and both signed material witnesses remain exactly those of the original by the returned zero initial control and vanishing terminal world correction. [Source](../scripts/r940_change_the_actual_initial_embedding_inside_its_certified_convex_hull_and_fit_all_true_material_grams_on_the_rational_torus.py) · [run 48256602757](https://github.com/Rogerhu12/math-research-public/actions/runs/48256602757), job 148139797165, artifact 16261068189, 15,082 bytes, SHA-256 `6cbd5dfffa069e8f3f096bb16c992c43bc0d73d2ba1fcc5cbb57a4fce30a92b9`.
