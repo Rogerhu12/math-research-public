@@ -1,0 +1,52 @@
+name: Global signed S4 hardware feasibility
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: ['.github/workflows/global-s4-hard-position-gates.yml']
+permissions:
+  contents: read
+jobs:
+  world:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Read current main and verify instruction changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone -q --filter=blob:none --depth=1 --no-checkout --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git rules-read
+          cd rules-read
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone '/README.md' '/topics/visible-flex-larger-amplitude/README.md' '/topics/visible-flexible-closed-surface/README.md'
+          git checkout -q main
+          git pull --ff-only origin main
+          printf 'ACTUAL_PULL_UTC '; date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD
+          git fetch -q --no-tags --depth=1 --filter=blob:none origin 399122ec09e684825d76d850988b2650ded6e9c2
+          git diff --exit-code FETCH_HEAD HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git hash-object README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+      - name: Reconstruct from size-verified literal sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir worker
+          cd worker
+          cat > load.py <<'PY'
+          import base64,hashlib,json,pathlib,subprocess
+          ids=[('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922,'quarter_screw_world.py'),
+               ('2a57c6c369844303e4523aca43a27f111c8ce769',16818,'quarter_screw_oblique_world.py'),
+               ('5372862e946a274c4bcb2efede9ec1050ff0299f',3982,'s4_whole_signed_hardware_global.py')]
+          for sha,n,name in ids:
+              assert n<100000
+              data=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/blobs/'+sha]))
+              assert data['size']==n
+              raw=base64.b64decode(data['content'])
+              assert len(raw)==n and hashlib.sha1(b'blob '+str(n).encode()+b'\0'+raw).hexdigest()==sha
+              pathlib.Path(name).write_text(json.loads(raw)['files'][name])
+          PY
+          python load.py
+          python -m pip --disable-pip-version-check install -q numpy scipy
+          python s4_whole_signed_hardware_global.py
