@@ -44,3 +44,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.221：固定层级harmonic Bockstein读取原supersingular首导
 
 [完整证明](results/R57-two-hundred-twenty-first-supplement-a-fixed-level-harmonic-bockstein-for-the-original-supersingular-first-derivatives.md)。以同两原未反向行、全12个generators及固定norm-one序列Lλ(n)，构造固定level、权3p−1的真实harmonic theta。其modp输入为−Σn^(p−2)log Lλ(n)/(4ip) q^n，完整T_p²/p等于48ε(p+1)(log gp/p)Dλ,p·f。Hasse³、Cartier的nil Fitting与固定old CM projector给与lift选择无关的单一线性Bockstein，原椭圆de Rham反CM坐标读数精确保留。root补实际标量modularity与Hasse简单零直接证明。所有大惯p两ray适用；O_M(p)窗口仅给首位，不给完整char0有限log表或跨pNV。actual21797B已全文读，无新数值。
+
+
+## R57.222：同两原行完整signed contact distribution
+
+[完整证明](results/R57-two-hundred-twenty-second-supplement-the-full-signed-contact-distribution-on-the-original-two-rows.md)及[checker](scripts/r222-full-sign-contact-packet.mjs)。固定整old projector保两行全部Fλ，完整contact trace和Jacobi/Fricke族保collision、horizontal、norm-line及leading-unit。共用同一lift的两行分布恰为两translated norm lines，整数质量只有s²、s²+s、(s+1)²三值，唯一peak正位于原(2Md_a,l,2Md_c,l)。其位置仍须实际非零；self-contact first jet仍是原S2。characteristic-l jet与tame p^e|l−1角读数区分。root完整actual包22170B、proof17689B、script2998B读，一次l101/m25 universal count只核计数式。

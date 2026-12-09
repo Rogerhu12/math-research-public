@@ -69,3 +69,8 @@ R220在每个大惯性study P、每深k给完整primitive P^(2k)壳的真two-lab
 ## 同fixed level的原signed首位与char0读取
 
 R221已付原两行的harmonic theta、T_p²/p及lift-independent Bockstein。指定输出仍是原D模p；supersingular divisor和线性functional随p变，二维de Rham商及Sturm窗口本身不排输出零。需证明无穷study p至少一原输出非零，或更一般保原D的char0非零/高精度。不能把首位0当完整D0，也不能把非零其他old/CM坐标代入。137未反向aθ的本构造与208 balanced反向aθ^-1只按已付反射比较衔接。
+
+
+## 完整contact分布的原peak位置
+
+R222已给同两原行同一lift的完整整数分布及唯一peak，位置正是原两diagonal角读数。两norm-line方向独立、peak的整数高度严格较大，都不排peak位于原点。需对无穷实际研究l证明该原位置非零，或由同研究l的principal-unit读数另证原导数；不能把辅助coefficient p的modp^e count当作l-adic首位。
