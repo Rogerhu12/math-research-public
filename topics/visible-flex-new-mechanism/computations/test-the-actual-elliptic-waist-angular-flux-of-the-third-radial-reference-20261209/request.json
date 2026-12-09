@@ -1,0 +1,8 @@
+{
+  "input_run": 48257862020,
+  "input_artifact": 16261991383,
+  "initial_diameter_lower": "9.38",
+  "required_radius_lower": "0.938",
+  "positive_ring_test_limit": "0.80",
+  "angular_half_normal_increment": "1/96"
+}
