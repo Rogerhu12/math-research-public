@@ -117,7 +117,7 @@ def form_moments(base, kind, library, out):
     print("NORTH_HIGH_TEST_MOMENTS",json.dumps(detail),flush=True)
 
 
-def material_kernels(base):
+def material_kernels(base, side=1):
     from r623_two_material_responses import TURN
     with np.load(only(base/"weights","installed-weights.npz",WEIGHTS),allow_pickle=False) as f:
         ns=f["nodes"].astype(np.longdouble); P=f["principal"].astype(np.longdouble)
@@ -131,7 +131,7 @@ def material_kernels(base):
             W=(P/(2*(1+1/ld(".90")))+rho)*ld(".99999999")
             key='%g:%g:%d:%g:%g'%(rho,2.1e-6,ray,.90,.065)
             W[:,:2]+=ld(".25")*ex[keys.index(key)]*ld(".99999999")
-            out.append(np.asarray(trace_kernel(ns,W*ld(".99999999"),1,np.asarray(TURN[1],dtype=ld)),dtype=float)*UP)
+            out.append(np.asarray(trace_kernel(ns,W*ld(".99999999"),side,np.asarray(TURN[side],dtype=ld)),dtype=float)*UP)
     return np.asarray(out)
 
 
