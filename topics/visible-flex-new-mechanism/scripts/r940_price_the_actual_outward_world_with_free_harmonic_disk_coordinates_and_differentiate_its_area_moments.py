@@ -161,7 +161,7 @@ def point_data(correction,weights,count,m,point):
     return load,slope
 
 
-def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=False):
+def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=False,return_solution=False):
     r,t,w,vid,B,DB = mesh
     fk,C,ui0,wi = inner
     face = F @ F.transpose(0,2,1)
@@ -203,7 +203,7 @@ def functional(mesh,N,m,inner,F,need_gradient,pole_weight=0.,particle_gradient=F
                   merit=float(value),max_moment=float(max(abs(a) for a in Z.values())),
                   worst_moment=max(Z,key=lambda k:abs(Z[k])),signed_jac_min=float(jac.min()),
                   area=float(aw.sum()),pole_offset=float(abs(pole_value)),harmonic_pole=harmonic_pole_radius(v,w,N,m))
-    if not need_gradient:return report
+    if not need_gradient:return (report,v) if return_solution else report
     src = scatter(vid,du[:len(r),None]*B,N)
     src[:m] += C.T@du[len(r):] + (2*pole_weight/m)*pole_value
     adj = np.r_[solve_complex(factor,src[:-m]),np.zeros(m)]
