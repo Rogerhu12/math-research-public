@@ -1,5 +1,5 @@
 {
- "entry": "true_lower_path_and_upper_chord.py",
+ "entry": "correlated_first_slab.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1149,17 +1149,33 @@
    "topics/visible-flex-new-mechanism/scripts/r940_replay_only_the_29425_saved_focal_cells_of_the_released_conformal_torus_using_their_actual_restricted_area_and_map_clocks.py",
    "83099f3d295cee211a05fb1080b223d3f0d283e9"
   ],
-  "true_lower_path_and_upper_chord.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_separate_the_upper_doubly_normal_chord_radius_from_the_lower_short_path_radius_on_the_five_refined_conformal_torus_slabs.py",
-   "0432b294eff7647766a3aa6d4b4bc4bc5329ef84"
+  "correlated_first_slab.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_complete_the_last_conformal_focal_slab_with_a_sharper_true_initial_diameter_and_area_difference_from_the_identical_first_surface.py",
+   "8f9e010ea436846f764de9d6859d465b5415fd8b"
+  ],
+  "correlated_start_area.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_relative_area_change_from_the_identical_initial_surface_in_the_last_conformal_torus_focal_slab.py",
+   "b2c5ba4b58c59231cc2a50e971c6d388502afb2f"
+  ],
+  "true_diameter_cage.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_diameter_of_a_special_conformal_image_of_a_whole_spline_torus_by_separate_convexity_on_refined_control_cages.py",
+   "03b386829f44b1d9aec1e6282490218328e8db04"
   ]
  },
  "previous": [
-  16330069009,
-  "42c5502f4cd58036d99112241fa0ba6ca8a23b633624212d5990a5da509f1f2b"
+  16333226064,
+  "e64751a50450b9274c15bc86c6344639cbf990d0d524436b9efbe364f6adb050"
  ],
- "subject": "Reprice the five affected short-path exclusions with the lower true reach requirement while retaining the original upper chord threshold",
+ "subject": "Use actual initial-area cancellation and a tighter cage diameter on only the unresolved first-slab focal cells",
  "additional_previous": [
+  [
+   16330069009,
+   "42c5502f4cd58036d99112241fa0ba6ca8a23b633624212d5990a5da509f1f2b"
+  ],
+  [
+   16331860716,
+   "d8a11a91f13750e2a8ff63a9f54eb12570c23b9efec3f65197b974a4b496b623"
+  ],
   [
    16328537404,
    "aad78986a7bb0fdd955a93455dfa6541d453470ef4111cc55e42f77092186754"
