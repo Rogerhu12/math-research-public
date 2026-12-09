@@ -151,3 +151,5 @@
 - [双中央角核、完整平内座的混合倾斜和平移](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md)，含三参数谱调整、四参数无理行程与偏心容量界。
 
 - [261与293实际整球、所选第六参考的独立材网与全回转证](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)
+
+- [七步实际末形的有限接触放大及独立焦/球超限](results/R940-a-fixed-material-contact-gauge-misses-true-normal-curvature-on-the-attenuated-endpoint-moving-torus.md)
