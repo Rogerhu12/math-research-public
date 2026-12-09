@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "0cec48d6a78d00a8c94cc3f28f9566ac022ae187",
+  "reviewed_commit": "1bd3dce5b4ca2c63d31c13816fe8706001c2b91e",
   "entries": [
     {
-      "number": 1523,
-      "source": "notes/2026-12-09-complete-sections-supported-near-different-returning-apartments-in-the-marked-seven-tower.md",
-      "source_blob": "44b3d18cd6fa0a30978cdf75f0e597a5cc3d7033",
-      "result": "results/R1523-independent-complete-sections-near-the-different-seven-return-apartments.md",
-      "title": "不同七返回公寓附近完整section的有限组独立性",
-      "summary": "原权一七旧模由真实邻接关系同构为P1(Q7)上的半密度边界表示；逐层平均与非退化配对给p>7的不可约性，方向为抽象模到真实section的非零商。原最大整环的范数下界使不同算术返回公寓的固定半径管彼此分离；末层兄弟边界差和本管内递推证明任意有限组管支撑向量直接相加。因此固定七旧空间的任意多混合完整section不能非零回传原管。结论不涉及有限jet关系、随p增长的层级或不同表示；现转向严格保225 primitive因子的平衡七角色新族。"
+      "number": 1524,
+      "source": "notes/2026-12-09-three-dyadic-pencil-maps-and-four-digits-from-fixed-division-coordinates-for-the-native-holomorphic-trace.md",
+      "source_blob": "5a9364dd60b59f36cf18c158f957a81865d466d3",
+      "result": "results/R1524-three-fixed-rational-pencil-maps-and-four-integral-digits-of-the-native-trace.md",
+      "title": "三个固定有理映射与原全纯迹的四层整同余",
+      "summary": "原648旧标的两约化型角分量经三个非平E[2]角色，真实下降为P1上固定simple-pole微分；三个四次Jacobi映射统一到同一个B(X)=Σ[X^n](1+12X+48X²)^−1/2·X^n/(2n+1)。Lagrange留数给648个互异固定45-division坐标上的精确迹。普通支先用各G_i(0)=0精确消去唯一p分母项；惯支由Cartier付整性。原Frobenius残数的常数和exact为零，得模p⁴的真Fermat商与三截断log项。测试仍需无穷研究p的非消；挠点Coleman log的正则化不替代截断边界项。"
     }
   ]
 }
