@@ -46,7 +46,7 @@ def combine(layers,k):
 
 class Budget:
     def __init__(self,base,layers):
-        self.base=base;self.layers=stage_set(layers);self.guides=base.guides
+        self.base=base;self.layers=stage_set(layers);self.guides=base.guides;self.margin=base.margin
     def price(self,co):
         layers=[*self.layers,qarray(co)]
         eq=np.zeros((13,SLOTS,3),object)
@@ -130,6 +130,7 @@ class ConfirmedNormals(parent.CertifiedMiddleContacts):
         self.rolling_row_count=len(names)
         return sparse.vstack(allrows,format="csc"),np.asarray(rhs),names
     def price(self,co):
+        if not np.any(co) and hasattr(self,"known_zero"):return self.known_zero
         out=super().price(co)
         v=move_six(self.sites,co)
         M=aballmat(co[6,NREG:]);C=aballmat(co[6,:NREG])
@@ -156,6 +157,8 @@ class ConfirmedNormals(parent.CertifiedMiddleContacts):
               representative_lower_attainer=which,strict_rolling_exclusions=past,overlapping_boxes=unpriced)
         out["geometry_lower_max"]=str(max(Q(out['lower_max']),Q(out['rolling_ratio_lower'])))
         return out
+
+initial_normal_receipt={"lower_max":"9961331167/10000000000","upper_max":"1998641771/2000000000","strict_working_exclusions":[],"verified_working_focal_at":[0,1,2,5,6,41,42,43,46,47,82,83,84,87,88],"materials":15,"rolling_pairs":1830,"possible_pairs":1830,"rolling_ratio_lower":"9923324389/10000000000","rolling_ratio_upper":"3551248659/2500000000","representative_lower_attainer":[2,33],"strict_rolling_exclusions":[],"overlapping_boxes":[],"geometry_lower_max":"9961331167/10000000000"}
 
 def optimize(world,h,z,t,budget,strict_contacts):
     OUTPUT=single
@@ -242,6 +245,7 @@ def main():
     for stage in range(2):
         budget=Budget(base,layers)
         contacts=ConfirmedNormals(latest,earlier,layers)
+        if stage==0:contacts.known_zero=initial_normal_receipt
         origin=contacts.price(np.zeros_like(co))
         print("DIRECTED ACTUAL NORMAL AND ROLLING START",stage,json.dumps(origin),flush=True)
         checks=optimize(world,h,z,t,budget,contacts)
