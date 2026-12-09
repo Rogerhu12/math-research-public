@@ -1,0 +1,8 @@
+{
+  "source_commit": "b26b087504a9f3c6cce0021e9b3858dcd84ce899",
+  "retained_current_manifest": "results/runs/48340078746/extension-1-read-H020-free295-verified-native-restore-and-total-secants-after-551/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2965,
+  "tracked_directory_before_bytes": 199765795,
+  "registry_sha256": "eff05b2f17a87be4791606513ce179bb4a77d08c6ed6ee7dcda53bd86264daf4"
+}
