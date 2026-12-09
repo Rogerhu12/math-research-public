@@ -1,0 +1,18 @@
+{
+  "name": "restore-H060-original-K12-to-M28-reference-matrices-only",
+  "script": "rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.json",
+    "--plan-sha256",
+    "8fd4c494d046ed1c2c486e1f47f49874bdb3901489096abf89f641d37d46af10",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

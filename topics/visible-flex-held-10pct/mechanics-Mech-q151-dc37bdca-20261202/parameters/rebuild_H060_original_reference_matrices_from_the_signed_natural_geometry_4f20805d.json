@@ -1,0 +1,48 @@
+{
+  "schema": "q151-H060-original-reference-matrix-recovery-v1",
+  "entry": [
+    "scripts/rebuild_H060_original_reference_matrices_from_the_signed_natural_geometry_4f20805d.py",
+    "44d7569c9909b374aaa1a09df29553a6a395a8a53a4517b7fcff6ef13e94bceb"
+  ],
+  "frozen_manifest": [
+    "parameters/contact_resume_parents_4f20805d.json",
+    "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+  ],
+  "freeze": [
+    "scripts/contact_resume_4f20805d.py",
+    22958,
+    "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+  ],
+  "radial_registration": [
+    "parameters/H060_F15_radial_frame_matrices_at_the_original_source_registrations_4f20805d.json",
+    "258a69c01a61d4bd4d910fe87e02a603f51889505aac9df2204de44ccebc5496"
+  ],
+  "angular_registration": [
+    "parameters/H060_F15_angular_frame_matrices_at_the_five_original_source_registrations_4f20805d.json",
+    "f52da6ee568d0117df93b27480130067b476f1743aa3324f8117bf18f4bbb005"
+  ],
+  "angular_module": [
+    "scripts/rebuild_H060_F15_angular_frames_from_the_signed_K24_M8_parent_4f20805d.py",
+    "2869c765924533f52eab24a54eb490727a5f80e7df29b5c696bdd30717070e4c"
+  ],
+  "numeric_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "OPENBLAS_CORETYPE": null
+  },
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    11963,
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    8436,
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "rows_per_new_member": 128,
+  "continued": null,
+  "scope": "reference matrices only; no equilibrium or material-source work"
+}
