@@ -7,9 +7,9 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-09 08:06:24 UTC / 8f87a861480ec57fc7424648170a99e5e1c93d85**。
 私库最近实际终端 pull 为 **2026-12-09 08:06:24 UTC / a48ce616fe496f4aa95f009e57bfef6f4769e7a3**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native旧48224068705/J148031253675（a72934aa；同源8ae463c0/2470ecfe）仍保每20min真双partial pull，原到09:12 UTC。08:05已触新替换：必须新实际双bootstrap/README检查success后，才按原trigger核退旧；新仍320min、两源全同。旧退役前本段继续有效，根将据真回执更新新run与续接期限，不以connector读代pull。
+native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成真实双partial-pull与双README bootstrap，随后旧48224068705确认cancelled。仍用8ae463c0/2470ecfe每20min双pull、320min；约13:25 UTC到期，**12:50前续接**，先新bootstrap成功再退旧。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复；#67末在途06:19:44，根06:31:53唯一探恢复；#68末07:23:37，根07:35:42唯一探恢复，根README均同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复；#67末在途06:19:44，根06:31:53唯一探恢复；#68末07:23:37，根07:35:42唯一探恢复，根README均同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。12-09早先61份JSON48257183358/J148141688144词法数值全保，净回收165527B，真push a0763037，题树198943044B；11月80候选仅能回收49921B<门，已全恢复未推。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
@@ -19,9 +19,9 @@ native旧48224068705/J148031253675（a72934aa；同源8ae463c0/2470ecfe）仍保
 
 [最新完整归档](notes/2026-12-09-handoff-before-the-new-whole-radial-flux-check.md)沿链保留全部旧源/工件/失败。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[56物/89层](notes/2026-12-09-the-actual-fifty-sixth-world-and-eighty-nine-comparison-layers.md)48238514602/J148079496947/art16255579714；f51620e5+1342f1b8/state9e72ee82，D9.41372873355/r.94137287335。1174224独立Gram.1145482633/焦1.003900799，35910永久足，仍未过。[长锥](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)恢复48247543299/J148109649412真在运行，1200s/锥、四步/3900s入口；0科学父名错误48244768426已修。
+[59物/92层](notes/2026-12-09-the-actual-fifty-ninth-world-and-ninety-two-comparison-layers.md)长锥48247543299/J148109649412/art16261079985实返3次α=.5，353577d9+46c24ea6/state d1dfe96b；D9.35416676736/r.935416676736，1261652独验Gram.1104915016/焦1.009382441，39403永久坏足。末第四锥违反3.162e−6>原3e−6门，未接受；只续真59/92。
 
-[粗方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)48251202412/J148121743733等唯一长锥末态；16胞精确回原细阵、焦余.01、全部旧足/门保留。[新四通量检查及LP草案](notes/2026-12-09-four-new-whole-radial-flux-checks-before-selecting-the-next-physical-target.md)也只取长锥实返g；样本TV不冒严格上界，LP暂不触发，先确认靶的整体相容性。
+[粗方向](notes/2026-12-09-exact-nested-physical-directions-preserve-the-whole-returned-fine-world.md)48251202412/J148121743733已恢复唯一真59/92并进科学段；16胞精确回原细阵、焦余.01、全部旧足/门保留。[新四通量检查及LP草案](notes/2026-12-09-four-new-whole-radial-flux-checks-before-selecting-the-next-physical-target.md)也只取长锥实返g；样本TV不冒严格上界，LP暂不触发，先确认靶的整体相容性。
 
 [80胞全芯六喷桥](results/R940-the-entire-frozen-arclength-core-has-an-actual-continuous-six-jet-bridge-to-its-true-Cauchy-surface.md)48236524701/art16253134754，位置3e8d96dc对同真GC，5210112矩形已全证，C0<6.908e−11、一阶<3.548e−8、Gram转移<1.004e−7；不重付。真肩至.45且r/s<303。[整真硬区D<8.862209](results/R940-the-actual-entire-true-Cauchy-hard-region-has-diameter-below-8-862209.md)48245150152/art16256319297也已实证；不含外帽。
 
