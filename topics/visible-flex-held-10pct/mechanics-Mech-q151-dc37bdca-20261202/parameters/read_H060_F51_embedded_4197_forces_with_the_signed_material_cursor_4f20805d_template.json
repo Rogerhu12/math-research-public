@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-F51-embedded-4197-point-read-v1",
+  "entry": [
+    "scripts/read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+    "f46e68c9c366c357faff1d810131f50d473039589786647837cd172bce2ef172"
+  ],
+  "physical_entry": [
+    "scripts/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+    "e0be361829ce30d2fc7809c41f1511444933bba6c19c987e9a7c09986cf5f52e"
+  ],
+  "physical_request": [
+    "parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.json",
+    "84685282b667ba3b2351d96f78247bc03020713a01c08108b13cb737ef914295"
+  ],
+  "physical_job": [
+    "parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d_job.json",
+    "93c65185fc107b25b739f2cfcd54342989044c656faa101cdebb89c83cf59957"
+  ],
+  "reader_case": null,
+  "archive": null,
+  "expected_execution": null,
+  "solver_step": null
+}

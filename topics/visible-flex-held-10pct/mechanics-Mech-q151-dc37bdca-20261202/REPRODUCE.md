@@ -16,7 +16,7 @@ H080软同步657当前实际文件在537的 `extension-1-read-H080-soft-sync90-6
 
 ## 历史源码和过程文件
 
-执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复238历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表72644 B/f4d30a99…、恢复器5116 B/48e920b4…，具体完整签名见固定复现说明。
+执行前现有Step6按 `parameters/registered_historical_reception_source_locations_4f20805d.json` 恢复278历史源码原文；恢复器 `scripts/restore_registered_historical_reception_sources_4f20805d.py` 校验原字节/SHA/blob与定位三签，索引保持定位版本。注册表85345 B/af81a887…、恢复器5116 B/e992bbae…，具体完整签名见固定复现说明。
 
 15份历史行政notes的短JSON只含固定原件位置和三签；完整原件仍在固定91a3cab40fd2d3cf227bf600288fec8d2c89a977的同一路径。需要历史审阅时读取该固定原文并核bytes/SHA/blob。此处理不涉及原数值输入；H020_524真实执行输入明确排除。其完整科学来源与原数值契约保持。
 
@@ -61,3 +61,13 @@ pressure36保全148148113902全部成功，原ZIP1033268 B/230a0383…逐字往�
 复用已实际成功的原字节保全器，保存同步M20原ZIP15826895782：107978860 B，SHA256 4c66f99aada874ccf75bb6bd895ed00cc28ded7141e9d67469945a1d414eafaa，原run47303600032/job144941003656/sourceca4a6f3813828663e9d7f92f3e84183d75e25095；官方到期2026-12-09T09:19:26Z。只核完整原ZIP并分27个小于5 MB的Actions容器，Git仅小JSON，0材料积分/0新平衡。原同步和自由M20的整H0登记raw相同，A/W不同；原数组实际恢复与分块核验前不把候选档标成整个缺档的替代。两Step6只对此确切CASE加早退，科学程序不改。
 
 543的67件在08:25:55 UTC main提交前遇GitHub primary403；全部已签暂存于35946c7853b1eb32db8d23506f2b6d4401627927。退避期间本批参数由缓存完整文本离线重建，bytes/SHA/blob全匹配原审阅；恢复后按真实main重新合入，实际发布身份见[本批记录](notes/batch544_preserve_original_M20_before_expiry_4f20805d.json)。275准备job仍待原M20完整恢复，不重复旧失败；H2/H6及其余五个物理作业延续原运行。
+
+## 545：原进度记录与实际保全输入
+
+本批两个准确job在 parameters/extension_jobs_4f20805d.json。H060新入口 `scripts/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py`（35091 B，e0be3618…）只修原输入读取：唯一含cursor的行先严格等于原三键签名加done=4192及原owner/payload，随后核实际文件；其余51行仍按原全行比较。原4192检查点另存，后续材料、零嵌入同场投影、原2e−5驻定和2%共同中面比较不变。原542尚未积分，不把其退出当作物理失败。未来pure模板的新run/job/archive/solver均为null，实际完成后再绑定。
+
+H020使用原9381 B/6d95206a…交付器，绑定542成功pure原ZIP16262406852及原run/job/source和7/10/11/12结论。输出 `original_542_reader` 中每个原JSON，逐字保留；不运行原reader或重算526。两Step6只为此确切交付CASE增加早退，物理恢复顺序不改。
+
+M20新保全档16262888201（108078409 B，dfefdabab23cd8a1c0ebf9ca0abb8e518e8f286a2c309ea8149698234cbb171a）含27个原字节容器。按固定c49bb2fc143d58549ac5507a3011659e987b3b0d的544保全回执11783 B/17b38113…核每个容器、uint8载荷、offset、count，再拼回原107978860 B/4c66f99a…ZIP。H060两原档保全回执4005 B/cadb2aaf…同样核源与往返；它们不是新的物理场。详细完整签名见[本批记录](notes/batch545_signed_material_cursor_and_original_H020_readback_4f20805d.json)。
+
+545容量补充40个已闭合读回脚本，原238行不变，所有完整原文均在同一固定de90998d…路径；helper仅更新登记bytes/SHA。净减311110 B。未来275 pure `read_H080_soft_free275_retained_snapshot_generations_and_original_material_work_4f20805d.py` 只区分原current/previous两代合法退休；pointer写入次数是下界，不能当作全部Armijo接受步数。实际执行、档与solver字段仍空，原物理尚待原M20输入。

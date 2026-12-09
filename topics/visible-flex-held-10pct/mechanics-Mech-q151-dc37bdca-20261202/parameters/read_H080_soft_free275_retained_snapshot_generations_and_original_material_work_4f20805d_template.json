@@ -1,0 +1,66 @@
+{
+  "schema": "q151-free275-original-snapshot-generations-v1",
+  "entry": [
+    "scripts/read_H080_soft_free275_retained_snapshot_generations_and_original_material_work_4f20805d.py",
+    "cfe0e84e6438b6fdf9c3e59782905abf6b08fb47b93d4a59dc90bc861fbe4468"
+  ],
+  "base_reader": [
+    "scripts/read_H080_soft_free275_preserved_trials_and_live_decision_gradient_4f20805d.py",
+    "e5ef177edc3147dd75c27975f1986975f8acc3cbbecc68f304b97a52df3c3720"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_soft_free275_preserve_registered_trials_and_use_the_live_decision_gradient_4f20805d.py",
+    "97a4d6c51c5d8c9ead99c62f073b248505afba168eb7360b19abc3da09d38314"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free275_continue_two_accepted_snapshots_and_3616_material_tiles_4f20805d.json",
+    "e43947e93ccc59e9a5b8379a631be8c595120a13d189c2991b1181908645b2ac"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free275_continue_two_accepted_snapshots_and_3616_material_tiles_4f20805d_job.json",
+    "abfd0d7eff036e20c895feba66961a194d565527cb4b5dbebb02c253d927c813"
+  ],
+  "prior_readback": [
+    "results/runs/48254214494/extension-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+    "4689827e7bb8fddaa932b8ff70e79d473b4b847b4596b740b2ce9381945eb34b"
+  ],
+  "prior_restore": [
+    "results/runs/48254214494/extension-1-read-H080-soft-free275-original-snapshot-retirement-after-two-accepted-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+    "3ae5457125f6f356f064c639f9412a17fe320ed9f962c3f3ce5e0d7bfb867237"
+  ],
+  "snapshot_sources": [
+    [
+      "scripts/contact_F15_30deg_fine_4f20805d.py",
+      "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+    ],
+    [
+      "scripts/contact_pressure_phase_stationary_4f20805d.py",
+      "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69"
+    ],
+    [
+      "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+      "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+    ],
+    [
+      "scripts/contact_H080_soft_free270_two_measured_membrane_windows_4f20805d.py",
+      "df097e8a6264d5dba89fbdab14dbe063990cbb4860428dd19d5e0fe39d663bef"
+    ],
+    [
+      "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+      "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+    ],
+    [
+      "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+      "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+    ],
+    [
+      "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+      "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+    ]
+  ],
+  "reader_case": null,
+  "archive": null,
+  "expected_execution": null,
+  "solver_step": null,
+  "original_manifest": null
+}

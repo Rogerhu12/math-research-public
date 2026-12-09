@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_reception_source_locations_4f20805d.json"
-REGISTRY_BYTES = 72644
-REGISTRY_SHA256 = "f4d30a9964279047f69d38102bf1fa28618beaeac18603a501e609525770bfc0"
+REGISTRY_BYTES = 85345
+REGISTRY_SHA256 = "af81a88716df9359eabcdac44554cc6124b90388bae83a52772f039c672272d9"
 
 def require(ok, reason):
     if not ok:

@@ -1,19 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 544,
+  "batch": 545,
   "jobs": [
     {
-      "name": "preserve-H080-sync-M20-original-15826895782-and-signed-H0",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "name": "receive-H020-free295-original-542-successful-reader-JSON",
+      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H080_sync_M20_original_15826895782_with_identical_H0_bytes_4f20805d.json",
+        "{task}/parameters/receive_H020_free295_original_542_successful_reader_JSON_outputs_4f20805d.json",
         "--plan-sha256",
-        "00240e6c4baadd8f3d8846c5d8abc8ba4c1c934aa962467c3ae0c6267c1f2d62",
+        "1a920f6f7ae08c96acee0794524f998763c6bf5fee8f17bdd54c07d5ae3b71a4",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint",
+      "script": "measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.json",
+        "--plan-sha256",
+        "84685282b667ba3b2351d96f78247bc03020713a01c08108b13cb737ef914295",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}"
+        "--minutes",
+        "270"
       ]
     }
   ]
