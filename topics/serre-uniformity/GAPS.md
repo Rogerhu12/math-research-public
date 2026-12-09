@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-mordell_short_intervals_and_four_progression-30a8ca692d70.md](notes/2026-12-08-GAPS-before-mordell_short_intervals_and_four_progression-30a8ca692d70.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_rational_index_fibre_exclusions-1d1f56a45bc4.md](notes/2026-12-08-GAPS-before-mordell_rational_index_fibre_exclusions-1d1f56a45bc4.md)；未付量词均保留。
 
-[本次完整消费者](results/R2119-short-intervals-and-four-equally-spaced-original-mordell-indices.md)：四条原序列在任actual p（含ordinary）上，必要条件D_m=1的指标于任长H区间至多O(H min(H,t)^{-1/4})，常数绝对、t为G真约化阶；三shift的Miller函数度≤span及积分模型给triple-fiber界，再以k≈H^{1/4}计数。若四个同p原指标构成步长6|h的等差列，则logp≪_d h²，固定h只余可算有限p表，与中心及r/p无关。三D=1迫中心x=(A_h−1)/B_h²；四项使此等于hG的半点x，char0不等由二次共轭和原dup gcd仅含3⁶d⁴严格证出。仍不排单一孤立大r,p。
+[本次完整消费者](results/R2119-rational-index-classes-excluded-by-the-original-mordell-multiplication-fibres.md)：原四条真正单指标的新排除：任(j,6dv)=1、(v,6)=1，若[jr]G=±[v]G且D_jr=D_v modp，则logp≤C_d j²(j²+v²)，无B_v>1前件。覆盖jr在全部period/reflection的±v轨，含v=1原整点盲区及任大r/p。各好ℓ的pure central−I使Sah消H¹，原Q生成元的Kummer在全j-torsion场仍满，j²除点为一个轨；degree j²−1的f_j不能全等D_v，真实非零norm及有效height给界。j5,v1四固定resultant已精确复核；d19剩余四素因子全在Q√−19分裂，因此这些原同余类对每个p>37都排除。
 
 ## 2. 仍须证明的原命题
 

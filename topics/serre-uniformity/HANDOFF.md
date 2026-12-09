@@ -35,3 +35,13 @@
 本次实际同步：run48167530304/job148516456097 actual git pull --rebase：公2026-12-09T17:36:08Z已读c1961d7e82f9a20e0fe8c96757493d5522a42626，私2026-12-09T17:36:14Z已读c774bf3d3e23623be885b0f588608318720a533d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_rational_index_fibre_exclusions
+
+**R2119-rational-index-classes-excluded-by-the-original-mordell-multiplication-fibres**（已证明）：[完整证明](results/R2119-rational-index-classes-excluded-by-the-original-mordell-multiplication-fibres.md)。原四条真正单指标的新排除：任(j,6dv)=1、(v,6)=1，若[jr]G=±[v]G且D_jr=D_v modp，则logp≤C_d j²(j²+v²)，无B_v>1前件。覆盖jr在全部period/reflection的±v轨，含v=1原整点盲区及任大r/p。各好ℓ的pure central−I使Sah消H¹，原Q生成元的Kummer在全j-torsion场仍满，j²除点为一个轨；degree j²−1的f_j不能全等D_v，真实非零norm及有效height给界。j5,v1四固定resultant已精确复核；d19剩余四素因子全在Q√−19分裂，因此这些原同余类对每个p>37都排除。
+
+根全文核08a4a2f21d4b7d842ba9a2f949f3d480312025b2：逐核local Cartan inertia/pure sign、inflation–restriction、全复合j saturation、幂次/号和式3、finite étale lift、不零norm与uniform j²(j²+v²) height。根独立29阶BigInt Bareiss重算四resultant且每步整数整除，d19因子完整trialprime和Legendre符号PASS；仅固定原系数除点fiber证书，无原p扫描。其余r类及绝对p界仍未闭合。
+
+本次实际同步：run48167530304/job148523064303 actual git pull --rebase：公2026-12-09T17:45:15Z已读2c6144ae9fc2327bf9a1d05be2053a25b54414b5，私2026-12-09T17:45:22Z已读43da7a236616d001e07fe25c394952883c8cffb5；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
