@@ -29,3 +29,15 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 own-type实际恢复已推003a9c25f5b0451a3a15b88230a522b128c22af6；本次虚单位判据已核，但非零见证未统一获得。height已发现仅以旧127三条相位作有限筛不会矛盾（gcd127,6=1与CRT），正在加入原二分子域/Weil pairing条件；不扩p范围。aux奇偶与双width稿12aad24066088ba99e0419234aa810d5cbeaf1fa已完成，先登记所依赖的两width和多S靶母稿。global维持完整G1与变化D0界量词。
+
+## 本次完成：two_physical_widths_specified_height
+
+**R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target**（已证明）：[完整证明](results/R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target.md)。在原共同6p标架，真正3p/6p index-one频率为2a,a，同一parity分别rank0的h=1或2个宽度访问h个不同实cyclotomic素位。Y=den(J)^{1/p}满足Y^h|M_i；同时从同一范数去掉实际h个复共轭，得h(J)≤p²logp/(6h)+O(p²)或det行p²logp/(12h)+O(p²)。指定[ J ]₃=[2p^j]、p5(12)的单宽rank0已有2下降，非整N<p(p−1)/36；整支以实际v=vpJ及共同K的既有半倍常数作同输入新旧比较。没有把固定纯三次域、K=M旧绝对覆盖或已有非整r<p/12窗口重复计入。
+
+核四-target原完整finite与arch母稿；width3/6同一p型唯一、CRT双频和Parseval去共轭都在同一原标架，p8(9)等width不得双计。有限位使用squared Schur，G反实正规化保p指数k/2。实际v与共同K固定minor更新(7)(8)给相对O(1/logp)误差，原单isolated p仍开。22:30 GitHub403与native502已保留稿，22:37 API恢复并逐字回读virtual-unit提交，当前native仍offline。
+
+本次实际同步：run48414366706/job148726294462 actual git pull --rebase：公2026-12-09T22:37:49Z已读a6a05d53d3ee33773a0e0811eb579a9560d05ffd，私2026-12-09T22:37:57Z已读7901ff8e9f785a90b5ba61152bbce431655f250a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+虚单位提交5162812df1ac39b2a84368b62076e6be9f95e1e7已恢复逐字回读；22:30限流、22:37恢复，原生仍502。two-width本次补原v_pJ与共同K的旧基线，非整新增仅旧p/12到p/36之间，整旧常数亦按实际v比较。下一条多S同靶 a781ad14...根端已修共同K及R2040旧支；后继parity/doubled频率12aad24066088ba99e0419234aa810d5cbeaf1fa完整缓存并读完，须母稿后登记。原节点双坐标和pole-type elementary divisors也待独立提交。

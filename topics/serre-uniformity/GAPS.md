@@ -62,6 +62,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target**（已证明）：[完整证明](results/R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target.md)。在原共同6p标架，真正3p/6p index-one频率为2a,a，同一parity分别rank0的h=1或2个宽度访问h个不同实cyclotomic素位。Y=den(J)^{1/p}满足Y^h|M_i；同时从同一范数去掉实际h个复共轭，得h(J)≤p²logp/(6h)+O(p²)或det行p²logp/(12h)+O(p²)。指定[ J ]₃=[2p^j]、p5(12)的单宽rank0已有2下降，非整N<p(p−1)/36；整支以实际v=vpJ及共同K的既有半倍常数作同输入新旧比较。没有把固定纯三次域、K=M旧绝对覆盖或已有非整r<p/12窗口重复计入。
+
 **R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth**（已证明）：[完整证明](results/R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth.md)。在真实投影域F，V_S取所有finite价为p倍且每S位为local p次幂的virtual units。own-p单位idele映射的核精确loc_pV_S；实际弱τ切线的独立局部行ℓ由每p至多12条明确参考曲线的p²扭点给出，非零且只差scalar。新τ-ray比strict商多一个W当且仅当ℓ杀全部V_S。若一个原virtual unit读数非零，真实Φ即p-split，迫v_pJ≥3(h+1)或v_p(J−1728)≥2(h+1)。证明不假定总有这样的unit，变化普通类群/单位仍未控。
 
 **R2119-the-own-prime-type-tangent-recovers-the-actual-first-exit**（已证明）：[完整证明](results/R2119-the-own-prime-type-tangent-recovers-the-actual-first-exit.md)。非quadratic own-p的原Φ不需ν_p>h：在全p-ray有限模数上只容Savitt实际τ的一维非framed切线，定义最大type-W商。它到strict p-split商的核≤一个W；用ρ与χ_K JρJ^{-1}这两个真实同型点的差除p^h再modπ，精确得2Φ，故原Φ无条件在新商。ν_p=h时其局部非零线补strict空间；所有raw/AL/split-St/marked-inert小惰素生成证明照用，因为非quad U_p恒0。未把原strict商改名或误称所有p-ray类都可模。

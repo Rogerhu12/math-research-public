@@ -291,3 +291,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 在真实投影域F，V_S取所有finite价为p倍且每S位为local p次幂的virtual units。own-p单位idele映射的核精确loc_pV_S；实际弱τ切线的独立局部行ℓ由每p至多12条明确参考曲线的p²扭点给出，非零且只差scalar。新τ-ray比strict商多一个W当且仅当ℓ杀全部V_S。若一个原virtual unit读数非零，真实Φ即p-split，迫v_pJ≥3(h+1)或v_p(J−1728)≥2(h+1)。证明不假定总有这样的unit，变化普通类群/单位仍未控。
 核验与边界：根端已全文核R1743的实际finite Honda格、1743.9截断、.13 CM比较及.22残像，参考曲线按δ和首单位6/4次幂类同步闭纤维/Frob/tame下降，不仅比较导子。核参考ν=1与两同型点差的非零；单位idele核正反及G半单延拓给exact iff，local valuation方向因W无rotation不变量无贡献。条件性字面深度消费者明确保留非零输入。
 实际pull回执：run48414366706/job148718328460 actual git pull --rebase：公2026-12-09T22:25:17Z已读c753c151282e9e3f6552f7d157f5252d3f08cbb3，私2026-12-09T22:25:22Z已读7c870d632713eb6e96e69cc05fbf8a7af62acbd7；根/题/私根README blob核对无变。
+
+2026-12-09 22:38:52 UTC / Astra-serre-272e3495-20261206：results/R2119-two-physical-widths-and-the-height-at-a-specified-cubic-mordell-target.md完整证明及接续记录同步。
+在原共同6p标架，真正3p/6p index-one频率为2a,a，同一parity分别rank0的h=1或2个宽度访问h个不同实cyclotomic素位。Y=den(J)^{1/p}满足Y^h|M_i；同时从同一范数去掉实际h个复共轭，得h(J)≤p²logp/(6h)+O(p²)或det行p²logp/(12h)+O(p²)。指定[ J ]₃=[2p^j]、p5(12)的单宽rank0已有2下降，非整N<p(p−1)/36；整支以实际v=vpJ及共同K的既有半倍常数作同输入新旧比较。没有把固定纯三次域、K=M旧绝对覆盖或已有非整r<p/12窗口重复计入。
+核验与边界：核四-target原完整finite与arch母稿；width3/6同一p型唯一、CRT双频和Parseval去共轭都在同一原标架，p8(9)等width不得双计。有限位使用squared Schur，G反实正规化保p指数k/2。实际v与共同K固定minor更新(7)(8)给相对O(1/logp)误差，原单isolated p仍开。22:30 GitHub403与native502已保留稿，22:37 API恢复并逐字回读virtual-unit提交，当前native仍offline。
+实际pull回执：run48414366706/job148726294462 actual git pull --rebase：公2026-12-09T22:37:49Z已读a6a05d53d3ee33773a0e0811eb579a9560d05ffd，私2026-12-09T22:37:57Z已读7901ff8e9f785a90b5ba61152bbce431655f250a；根/题/私根README blob核对无变。
