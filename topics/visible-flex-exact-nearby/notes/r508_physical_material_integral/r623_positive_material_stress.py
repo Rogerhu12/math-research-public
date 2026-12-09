@@ -142,7 +142,7 @@ def certify(side,ray,fields,models,geometry_dir,base,remote,incident,library,out
                 ae=norm(de[1:]/HZ[1:])
                 z=cosgrid(fft,ac[None,:],True)[0]-drift*cosgrid(fft,gap)
                 actual=(math.sqrt(float(w@np.mean(z*z,axis=1)))*UP+ae+derr*g2+
-                        norm(ge)*np.max(abs(drift))+3e-10*(sum(abs(ac))+np.max(abs(gap).sum(axis=1))*(1+np.max(abs(drift))))+da+cmax*dp+SMALL
+                        norm(ge)*np.max(abs(drift))+3e-10*(sum(abs(ac))+np.max(abs(gap).sum(axis=1))*(1+np.max(abs(drift))))+da+cmax*dp+SMALL)
                 rr=(g2+dp)/math.sqrt(dmin);val=dz+abs(deficit[0])+de[0]+zeta*(g2+dp)
                 for t,ok in enumerate(far):
                     energy[c,t,:,0]+=dx*rr**2
