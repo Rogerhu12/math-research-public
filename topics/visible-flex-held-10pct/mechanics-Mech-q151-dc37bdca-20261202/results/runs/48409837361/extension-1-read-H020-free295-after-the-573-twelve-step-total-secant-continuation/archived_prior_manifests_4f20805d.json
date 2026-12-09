@@ -1,0 +1,8 @@
+{
+  "source_commit": "37bba9b1d958f5d812fefd8d0b7382c0a7c19e95",
+  "retained_current_manifest": "results/runs/48409837361/extension-1-read-H020-free295-after-the-573-twelve-step-total-secant-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3551,
+  "tracked_directory_before_bytes": 199673687,
+  "registry_sha256": "0da0f870cf30a56a13a8ded0c3ca49387a6002efe5a3b4827e0554d7ab2c3c1a"
+}
