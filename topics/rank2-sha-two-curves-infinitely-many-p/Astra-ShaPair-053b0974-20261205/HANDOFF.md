@@ -52,10 +52,10 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source65 run48266874605/job148174439211实际两库partial clone/pull成功，root09:06:33 UTC全文读，clean，三规则不变。[完整收据与新同整数预算](notes/source-sync65-and-the-fixed-rational-numerator-budget-20261209.md)。下次actual截止10:04:37/10:06:24 UTC，source66拟09:45前请求。新全会/issue协调正在对照，未冒称旧scope已覆盖新head。source64母1500–1504及私R547范围见旧note；R547原E219 p17完整主部零仍仅一p。
+source65 run48266874605/job148174439211实际两库partial clone/pull成功，root09:06:33 UTC全文读，clean，三规则不变。[完整收据与新同整数预算](notes/source-sync65-and-the-fixed-rational-numerator-budget-20261209.md)。下次actual截止10:04:37/10:06:24 UTC，source66拟09:45前请求。source65本题全103条目、101外会H/log不变；九issue仅本会185–189新评。母1505/1506属+225，私原E219 R548–551的true Hasse-reader及固定J全证已root全文读，原二次germ不代加权变p和；完整scope见同note。source64母1500–1504及私R547范围见旧note；R547原E219 p17完整主部零仍仅一p。
 
 native最近source65期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。08:28:11共享403期间保留草稿继续推导，08:34:23单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 9c5faedb07c1f547635aa0c28d88b1dde566b394
-- api_fallback_checked_utc: 2026-12-09 09:07:55 UTC
+- api_fallback_checked_commit: 08efc881d98469759b8293e33262c8ac7e10f041
+- api_fallback_checked_utc: 2026-12-09 09:17:47 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
