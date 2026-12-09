@@ -2,7 +2,7 @@ name: Diagnose and recover the saved interval chiral normal pencils
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-recover-finite-chiral-interval-arithmetic-on-saved-geometric-rectangles.json
+      - topics/visible-flex-new-mechanism/computations/20261209-correct-the-reciprocal-curvature-interval-on-the-true-chiral-rectangles.json
 permissions:
   contents: read
   actions: read
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        chart: [pole, waist]
+        chart: [waist]
         slice: [0]
     runs-on: ubuntu-latest
     steps:
@@ -23,7 +23,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py
             /topics/visible-flex-new-mechanism/scripts/r940_cover_the_actual_nonharmonic_chiral_world_by_its_full_directed_polar_and_waist_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-recover-finite-chiral-interval-arithmetic-on-saved-geometric-rectangles.json
+            /topics/visible-flex-new-mechanism/computations/20261209-correct-the-reciprocal-curvature-interval-on-the-true-chiral-rectangles.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -41,7 +41,7 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_locate_the_nonfinite_chiral_interval_and_recover_the_actual_remaining_rectangles.py topics/visible-flex-new-mechanism/computations/20261209-recover-finite-chiral-interval-arithmetic-on-saved-geometric-rectangles.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_locate_the_nonfinite_chiral_interval_and_recover_the_actual_remaining_rectangles.py topics/visible-flex-new-mechanism/computations/20261209-correct-the-reciprocal-curvature-interval-on-the-true-chiral-rectangles.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:

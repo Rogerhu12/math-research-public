@@ -40,6 +40,15 @@ def main():
         except Exception as er:print("before exception",repr(er))
         phi=midpoint_waist(probe,u,(address+.5)/1024,address>=512)
         print("after",address,[str(v) for v in phi],flush=True)
+    original_angular=s.ModeBank.angular
+    def angular(self,u,mid,side,prim):
+        try:return original_angular(self,u,mid,side,prim)
+        except ArithmeticError as er:
+            T,k,k1,k2=s.angle_at(u,side)
+            print("failed curvature input",str(u),mid,str(T),str(k),str(k1),str(k2),
+                  str(k**2),str(k**3),str(k1**2),str(1/k),repr(er),flush=True)
+            raise
+    s.ModeBank.angular=angular
     c.Primitive.waist=midpoint_waist
     # Original args and actual artifact identity remain binding.
     out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
