@@ -1,0 +1,28 @@
+name: Rank-two pairs at thirteen
+on:
+  push:
+    paths:
+      - '.github/workflows/rank2-thirteen-twist-certificates.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/find_simultaneous_rank_two_thirteen_twists.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rational-point-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: JohnCremona/ecdata
+          ref: 6fedd3ab463a70e52061ebc0b04832ad19fd2e01
+          path: cremona-data
+          sparse-checkout: allgens
+          persist-credentials: false
+      - name: Prove independent rational points on the quadratic companions
+        run: python topics/rank2-sha-infinitely-many-p/scripts/find_simultaneous_rank_two_thirteen_twists.py cremona-data/allgens
