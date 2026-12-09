@@ -1,14 +1,15 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "e47ee822c2d09242552793c332ded90e7f259d15",
-  "entries": [
+  "reviewed_commit": "a5662db6aa85d8c74a1fa73b537d9aa611d3df36",
+  "entries": [],
+  "supplements": [
     {
-      "number": 1463,
-      "source": "notes/2026-12-09-the-complete-norm-sixteen-operator-on-the-two-reference-periods-of-the-curve-with-coefficient-750.md",
-      "source_blob": "8f625aec30188a0c681d7c7a63051bc145372dbc",
-      "result": "results/R1463-the-complete-norm-sixteen-operator-on-two-reference-periods.md",
-      "title": "两个原参考周期之间的范数十六全算子",
-      "summary": "在同一π750及实际72/360原框架，以h=δ+j(4+ω)枚举全部32×3×4旧项，逐项给2处真Fourier、3处全相位、5处四角色及研究素Möbius核。标准平凡角留65项，其中17真有理sextic对、48高导；目标重叠ω²/16、反序原参考1/16均带真实尺度，逆向公式仍保全部384个后复合角核。另以固定辅助7的35·6!严格赋值，构造同时趋零于7和任意研究p的正权非零子列，补齐E225原完整树非零校准，不假所有正六倍权均非零。单重叠和已知质量尚未给原首导非零。"
+      "number": 1456,
+      "source": "notes/2026-12-09-exact-ranks-and-central-values-of-the-five-remaining-ordinary-comparison-curves.md",
+      "source_blob": "0faf73120eac04d00d204408b552000dc37ba17d",
+      "result": "results/R1456-two-centered-conditional-logarithms-of-one-nonzero-mass-three-division-translate.md",
+      "title": "五个剩余原比较曲线的精确秩零与正中央值",
+      "summary": "仅对此前未证的E−160、E180、E25000、E20000、E200在Actions运行锁定的两降和整数区间程序：五者上下界均[0,0]且 primitive L(E,1)严格正，已逐字核完整job及全部输入输出hash。补实原对称行E−160/E180两中央项，同时补齐新好5关系所需的三对秩零参考；旧已证曲线未重算。此结论只支付固定原输入的秩与非零质量，没有给研究素数上的原对数非零。"
     }
   ]
 }
