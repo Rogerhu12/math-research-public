@@ -2,7 +2,7 @@
 
 ## 完成目标与当前状态
 
-进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）。须证明一条固定的有理秩至少二曲线，对无穷多个不同研究素数 $p$ 有整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族中每次至少一条通过亦足够。**目标尚未完成。** 当前主对象是 $E:y^2=x^3+225$；原有限族还含 $E_{-648},E_{-200}$。各自秩二已证；$E_{225}$ 解析秩准确二（R1544），$\Sha(E_{225})[89^\infty]=0$（R1516），均不能替代无穷素数结论。
+进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）。须证明一条固定的有理秩至少二曲线，对无穷多个不同研究素数 $p$ 有整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族中每次至少一条通过亦足够。**目标尚未完成。** 当前主对象是 $E:y^2=x^3+225$；原有限族还含 $E_{-648},E_{-200}$，并新增固定非CM秩二曲线 $389a1$ 的 Heegner 入口。各自秩二已证；$E_{225}$ 解析秩准确二（R1544），$\Sha(E_{225})[89^\infty]=0$（R1516），均不能替代无穷素数结论。
 
 截至本轮更新前的完整问题页已逐字保存到 [截至R1551的归档](open-through-r1551-20261209.md)，沿其中链接保留全部更早问题。下列按真正剩余的数学命题重排，不撤销任何尚未解决的旧入口。独立的缺口表见 [GAPS](GAPS.md)。各结论完整证明见 [结果索引](results.md)。
 
@@ -64,6 +64,25 @@ $$
 
 新读 Bachmann, arXiv:2612.09531 的具体 Matsusaka 矩阵：其自身区间和给 $2m$ 阶固定矩阵，在坏 $p\in(6m,24m)$ 上秩至多 $p/12+1$，实际清分母后的 determinant 上界 $13m^2+o(m^2)$ 与下界 $13.5m^2+o(m^2)$ 冲突。这一具体构造尚未移植到原加权 Cauchy 子式。**须建立对应原判据、仅在坏素数成立的矩阵恒等式。** R1524 的首位残数恒等式及当前首 Cartier 零对所有研究素数都成立，不能充当此处假设。
 
+### 全惯性固定系数、可控非零子式与保原槽的半径4坐标
+
+R1552 已把旧标记 Frobenius 比较扩到所有充分大惯性研究素数。设 $n=(p-2)/3$，则 $N_p(0)\bmod p$ 是一个已给出的单位乘
+$
+[v^n]\mathcal H(v),\qquad \mathcal H=f(1-v)^{-1}\sqrt A/B^2 .
+$
+平方角保留完整六项及唯一共振系数的删除和短对数校正；不能用未校正的 $\mathcal J=f_2(1-v)^{-1}A^2/B^3$ 单个系数替代。
+
+两个固定核的 monodromy span 均无限维。清周期分母并对旧代数因子取真实 field norm 后，固定 ordinary 微分系统的零点重数界给有理逼近接触阶 $O(N)$。因此它们的前 $r$ 个 Hankel 列在前 $O(r)$ 行内满秩，已有任意阶**实际非零**子式和线性行号界。
+
+完整旧 theta 的复延拓又给
+$
+q(w)=\frac{w}{(1+w/4)^2},\quad
+\mathcal K(w)=(1-w/4)(1+w/4)^{-7/3}\mathcal H(q(w)).
+$
+$\mathcal K$ 在 $|w|<4$ 全纯，且 $[w^n]\mathcal K\equiv[v^n]\mathcal H\bmod p$。变换后仍有线性行号的非零子式，任意 $R<4$ 给真实 Hadamard 上界 $r^{r/2}M_R^rR^{-\sum i_\alpha-r(r-1)/2}$。**还需把原坏条件传为这些同一矩阵的充分秩下降，并付其分母成本。** [线性行号](notes/2026-12-09-linear-row-bounds-for-the-nonzero-hankel-minors-of-the-fixed-inert-kernels.md)；[保原槽坐标](notes/2026-12-09-the-slit-continuation-of-the-marked-theta-kernels-and-a-radius-four-transform-preserving-the-inert-test.md)。
+
+实际迭代字母 $\alpha=dZ/Z^2,\ \beta=Y\,dZ/Z$ 的长度至6首位残数归为五个计数。首新 $\alpha\beta\beta$ 准确为固定 $D(X)=\sum([z^i]S)^2X^i$ 的 $[X^{p+1}]D^2$ 单位倍，等于原两theta积在 $\mu_{p+1}$ 上的完整配对trace。其各项均来自非平 $\eta\otimes\eta^{-1}$；先分别取两个平凡投影会全部丢掉。当前继续直接计算单输入的整段 Frobenius 系数与固定 Gram 边界，不把这个额外残数假设为已被原坏条件消去。[真实两输入](notes/2026-12-09-the-first-two-input-iterated-period-and-the-tame-trace-of-the-original-unary-theta-section.md)
+
 ## 二、原普通门的两个系数与真正整差分塔
 
 取完全裂于固定旧射线的 ordinary $p=\pi\rho$。固定原函数 $G$ 保留全部 3888 个旧极及字符，$G(O)=0$。原平 tame Mellin 的特征零阶记为 $h_p$；无条件 $h_p\ge2$，原通常主部无限迫 $h_p\ge4$。所以证明无穷 $h_p<4$ 足够，不声称它是通常有限性的必要条件。
@@ -109,6 +128,33 @@ $$
 
 每个真正 finite-log 标签 $s$ 有整椭圆插值 $K_s$，$\operatorname{Tr}_{[\rho^n]}(GK_s)$ 落在固定3889维旧 Riemann–Roch 空间，其 $O$ 值准确为原有限矩。底 section 等于 $(\rho^n-\rho^{n-1})G$，原旧留数皆为单位；其非零并不迫 $O$ 值非零。相反 connected 位全部系数有无条件 $n-1-O_p(1)$ 界，规范化后的 logarithm wrap 含原边界，不能由系数有界直接传到连续 log cocycle。[固定迹源稿](notes/2026-12-09-the-integral-trace-of-the-original-ordinary-moments-in-a-fixed-space-of-old-elliptic-functions.md)
 
+### 真正两变量及同一有理序列
+
+R1550 的 $W(P,R)=G(P+R)-G(P)$ 在全除点域上去掉 tame 分母，原门等价实际全网格的整 augmentation 像。R1553 已准确算出两 CM 位的格指数：次数 $s$ 时分别为 $(s-1)(n-1)$ 与 $s(n-1)$。除以全 orbit 度后，对全部 $p,n$ 以及混合素数塔的成本均可和；depth2 的所有第二参数矩也有明确冗余恒等式。单靠这些一般指数不能产生横向矛盾。
+
+另一方面，原 $G$ 的 connected Fourier 与 étale 平移给全双变量 Katz 测度 $\mathcal B$。真实 CM 分支的 square Selmer presentation 给
+$
+\mathcal B\in (X-1,Y-1)^{r_p},\qquad
+r_p=2+\dim V_p\Sha(E/\mathbf Q).
+$
+所以坏主部迫所有总次数小于4的混合项消失。真有限点数组为
+$
+pG(S)-\pi G([\pi]S)-\rho G([\rho]S)+G([p]S),
+$
+两 Euler 操作和全部 tame 标记都已保留。
+
+原固定 $I_h\in\mathbf Z[1/30]$ 同时读惯性与普通素数。普通旧射线上，$h>0,\ p-1\mid h$ 时
+$
+v_p(I_h)\ge r_p(1+v_p(h)).
+$
+若 $h_j=(p-1)p^j$，其固定有理比值满足
+$
+\lim_j\frac{I_{2h_j}^2}{I_{h_j}I_{3h_j}}=(4/3)^{d_p},
+\qquad
+d_p=2\ \Longleftrightarrow\ \#\Sha(E)[p^\infty]<\infty .
+$
+固定 ordinary 期间和所有缩放在比值中消去；特化不恒零已有证明。**须证明无穷 $p$ 的 $d_p=2$，或用真实两指标矩阵找出总次数4坏条件的独立障碍。** 不把复非零或某非平角色的非零当作此结论。[R1553](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)
+
 ## 三、固定十三个秩一扭曲与完整 Sha 类群商
 
 固定十三个虚二次域 $F_i$，使 $E_i=E^{\epsilon_i}$ 解析秩一，并选非挠反不变点 $S_i$。其存在由带局部条件的 Bump–Friedberg–Hoffstein 非消给出；有限族在研究 $p$ 之前固定。两原点 $P=(-6,3),Q=(6,21)$ 的 Poincaré 扩张给三维半阿贝尔群 $G$，十三个提升 $\gamma_i$ 在所有有限位紧，Waldschmidt 定理迫其局部对数张成三维。
@@ -143,6 +189,23 @@ $$
  \simeq V_p\Sha(E/\mathbf Q).
 $$
 单一 Robert ideal 在原有理 class 模中张成完整的一条核线；剩余商是整个 Sha 方向。**继续求这一实际商在无穷 $p$ 的独立秩上界。** 伴随基底消失、单位是 norm、一个已知 MW 评价非零，均未给此上界。[完整理想商](notes/2026-12-09-a-rank-one-robert-norm-ideal-and-the-full-graded-class-group-dual-to-the-original-rational-sha.md)；[R1551](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)
+
+### 同时高度与实际 Heegner 点的另一入口
+
+R1551 已证明三个原 cyclotomic 高度与任意固定多个辅助 anti 高度模代数对数的代数线性独立。固定37个秩一辅助域中，每个充分大好 $p$ 至少一域有完整 rank3 MW 混合高度非退化；这没有消去上面的 Sha 类群商。
+
+R1554 改用已发表 BCS Theorem 1.2.2(a) 的**有理** Heegner 主猜想，包含当前 CM 曲线；另可取固定非CM秩二曲线 $389a1:y^2+y=x^3+x^2-2x$。每条曲线各固定13个满足全部局部条件的秩一 Heegner 域 $F_i$。在共同正密度 ordinary 射线上，令 $Y_{i,n}$ 为未稳定 modular Heegner 点的真有限域 trace、$\gamma_i$ 为原反圆分塔生成元。已有整数 MW 格中的真点 $Q_{i,n}$：
+$
+Y_{i,n}=(\gamma_i-1)Q_{i,n}\pmod{\mathrm{torsion}}.
+$
+其 trace residue
+$
+\operatorname{Tr}_{F_{i,n}/F_i}Q_{i,n}\bmod p^n
+             \quad\text{属于 }E(\mathbf Q)/p^n
+$
+良定，而且原通常主部有限当且仅当至少一项非零。非零时从充分深层起其准确阶为 $p^{n-d_i}$，$d_i$ 是固定 $p,i$ 的常数。坏主部时，凡高度行非零的 $i$，所有 $Y_{i,n}$ 还在 $(\gamma_i-1)^2$ 的整数像中。
+
+更灵活的充分入口允许辅助 $F$ 随 $p$ 改变：任一满足原局部条件的 Heegner 域若有一个 first-derivative 点在其真 $p^n$ 商中非零，已迫原 $V_p\Sha=0$；不必先使新 twist 的 Sha 有限。**当前需要对无穷 $p$ 构造这样的真点证据，或独立排除这些整数二阶像。** Chebotarev 只确保检验合法，不确保检验通过。[R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
 
 ## 四、其余仍保留的独立入口
 
