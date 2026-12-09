@@ -33,7 +33,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 ## C exact jet extension
 
-Broad-shoulder cap: joined 12 updates, independent signed focus .972365/.989937 and both ball tables <.975, point D10.044773. New marked radial target 48300858666 has full |K|<.949999945 at working r1.01. Frozen-target 15 true XYZ updates 48303493178 reach independent log .176002/RMS .119291/D10.036474 but newly localized focal ratios 1.058309/1.026668. Continuing these actual coefficients with pure second jets; new compatible quintic/true Fourier-edge soft geometry 48304160070 independent. [Results and retained artifacts](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md).
+The new 2048-angle shoulder has a complete regular polar cap. Four geometry repairs and seven additional physical steps give actual world 26. Its independent 455×512 log peaks are .163703/.164343, focal ratios .987585/.993581, rolling .97781/.97789, and sampled diameter 10.03491. A different exact biquintic cap now has every continuous soft focal cell certified at $r=1.01$ (new 95,760 leaves, zero pending) and soft diameter ≤10.045003. Full rolling, true shoulder transfer, common radial metric and frozen refinement remain open. The next physical update moves the clamped circumference and world simultaneously. [Returns and full finite Gram inequalities](results/R940-a-finite-physical-cap-update-can-bound-both-relative-gram-eigenvalues-on-its-fixed-curvature-target.md).
 
 ## D cap　Bour 闭环的全局共同度量
 
