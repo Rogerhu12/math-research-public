@@ -18,7 +18,7 @@ WEAK='d822b69c41de3df2c3c28a93b96671ceb2d0c0a4e4c57760c0bdf857552316d8'
 TAPE='68ea1b5d3d0b2afe0563ef2177f71d1d58f509f12a0ddc684b0fde71d3b6d868'
 
 
-def coefficients(root,nodes,W):
+def coefficients(root,nodes,W,include_peak=False):
     with gzip.open(only(root/'geo','full-material-coefficient-budgets.json.gz',GEOMETRY),'rt') as f:
         rows=json.load(f)
     if not np.array_equal(rows['nodes'],nodes):raise ValueError('wrong material coefficient mesh')
@@ -62,7 +62,8 @@ def coefficients(root,nodes,W):
         ia=1/(D('.005')*D('.242'))
         ramp=D('8.1')*int(not off and not on)
         vF=3*w*w*J*min(peak,7*rms)/W[i]
-        out.append((dd,ds0,raw,ghigh,glow,vF,inv,it,ia,ramp,1-int(off),u,iw))
+        row=(dd,ds0,raw,ghigh,glow,vF,inv,it,ia,ramp,1-int(off),u,iw)
+        out.append(row+(full(peak),) if include_peak else row)
     return np.array(out,dtype=D)*UP+TINY,comp*UP+TINY
 
 

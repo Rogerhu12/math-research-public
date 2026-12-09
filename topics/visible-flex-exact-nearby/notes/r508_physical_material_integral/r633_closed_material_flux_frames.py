@@ -19,18 +19,18 @@ UP=LD('1.0000003')
 
 
 class Frame:
-    def __init__(self,a,b,y,er,p=None,ep=None):
+    def __init__(self,a,b,y,er,p=None,ep=None,limit=HEAD):
         if b<=a:raise ValueError('zero physical time step')
         self.a,self.b=a,b
         h=ld(b-a)
-        v=np.asarray(y[:,:HEAD],dtype=LD)
-        e=np.asarray(er[:,:HEAD],dtype=LD)
+        v=np.asarray(y[:,:limit],dtype=LD)
+        e=np.asarray(er[:,:limit],dtype=LD)
         if p is None:
             d=7*np.diff(v,axis=0)/h
             ed=(7/h)*(e[:-1]+e[1:])+LD('1e-15')*abs(d)+TINY
         else:
-            d=np.asarray(p[:,:HEAD],dtype=LD)
-            ed=np.asarray(ep[:,:HEAD],dtype=LD)
+            d=np.asarray(p[:,:limit],dtype=LD)
+            ed=np.asarray(ep[:,:limit],dtype=LD)
         fr=3*np.arange(v.shape[-1],dtype=LD)
         basis=np.full(len(fr),LD('1.414213562373096'));basis[0]=1
         ab=np.max(abs(v),axis=0);ad=np.max(abs(d),axis=0)
@@ -49,7 +49,7 @@ class Frame:
         return np.stack((fft.grid(p,0),fft.grid(-self.fr*y,1),fft.grid(y,0)))
 
 
-def negative(base,direction,info):
+def negative(base,direction,info,limit=HEAD):
     inc=direction=='sn';idx=int(not inc)
     certificate=json.loads(only(base/'cert',direction+'-coalesced-negative.json').read_text())
     if certificate['endJetSHA']!=SHA[idx]:raise ValueError('wrong original closed field')
@@ -60,10 +60,10 @@ def negative(base,direction,info):
     def frame(g):
         token.update(str(g.c0).encode()+b'|'+str(g.c1).encode()+b'|')
         token.update(np.asarray(g.b,dtype='<f8').tobytes())
-        h=g.b[:,:HEAD].astype(LD)+g.db[:,:HEAD]
-        e=g.dr[:,:HEAD]+ROUND*(abs(g.b[:,:HEAD])+abs(g.db[:,:HEAD]))+TINY
+        h=g.b[:,:limit].astype(LD)+g.db[:,:limit]
+        e=g.dr[:,:limit]+ROUND*(abs(g.b[:,:limit])+abs(g.db[:,:limit]))+TINY
         if not inc:h,e=h[::-1],e[::-1]
-        return Frame(min(g.c0,g.c1),max(g.c0,g.c1),h,e)
+        return Frame(min(g.c0,g.c1),max(g.c0,g.c1),h,e,limit=limit)
 
     for nxt in groups(pins,work,inc):
         if last is not None:
@@ -79,7 +79,7 @@ def negative(base,direction,info):
     info['originalGroups']=count;info['routeSHA']=token.hexdigest()
 
 
-def wing(base,side,col):
+def wing(base,side,col,limit=HEAD):
     si=int(side=='north');at=0 if si else -1
     with np.load(only(base/'positive',side+'-quintic-wing-node-jets.npz',POSITIVE[side])) as f:
         t=list(map(Q,f['nodes']));jets=f['physicalJets'].copy()
@@ -91,14 +91,15 @@ def wing(base,side,col):
     jets[at]=p
     frames=[]
     for j,(a,b) in enumerate(zip(t,t[1:])):
-        y,e=polynomial(jets[j:j+2,:,:HEAD,:],a,b,HEAD)
-        frames.append(Frame(a,b,y[:,col],e[:,col]))
+        n=jets.shape[2] if limit is None else limit
+        y,e=polynomial(jets[j:j+2,:,:limit,:],a,b,n)
+        frames.append(Frame(a,b,y[:,col],e[:,col],limit=limit))
     extra=[]
     for one,edge in [(0,bn),(1,bp)]:
         y,e,_,height,u,v=targets(side,base,WIDTH,one)
         sign=(1 if side=='south' else -1)*(-1 if one else 1)
         if sign<0:y,e=y[::-1],e[::-1]
-        f=Frame(min(edge,edge+sign*WIDTH),max(edge,edge+sign*WIDTH),y[:,col],e[:,col])
+        f=Frame(min(edge,edge+sign*WIDTH),max(edge,edge+sign*WIDTH),y[:,col],e[:,col],limit=limit)
         extra.append(f)
     a,b=sorted((bp,bn))
     if (side=='south' and bp>bn) or (side=='north' and bn>bp):
@@ -120,15 +121,16 @@ def wing(base,side,col):
         for j in range(7):
             j0=start+h*j/6
             p.append(d+j0*acc);ep.append(dist*abs(acc)+LD('1e-15')*(abs(d)+abs(j0*acc))+TINY)
-        bridge=Frame(a,b,np.array(y),np.array(e),np.array(p),np.array(ep))
+        bridge=Frame(a,b,np.array(y),np.array(e),np.array(p),np.array(ep),limit=limit)
     return frames,extra,bridge
 
 
-def frames(base,direction,info):
+def frames(base,direction,info,limit=HEAD):
+    """Pass limit=None for all physical coefficients of each adaptive field."""
     inc=direction=='sn';col=int(not inc)
     pos={};extras=[];bridges={}
     for side in ('south','north'):
-        pos[side],local,bridges[side]=wing(base,side,col)
+        pos[side],local,bridges[side]=wing(base,side,col,limit)
         extras.extend(local)
     order=('south','north') if inc else ('north','south')
     def part(side):
@@ -137,7 +139,7 @@ def frames(base,direction,info):
         yield from items
     def regions():
         yield from part(order[0])
-        yield from negative(base,direction,info)
+        yield from negative(base,direction,info,limit)
         yield from part(order[1])
     last=None
     for f in regions():

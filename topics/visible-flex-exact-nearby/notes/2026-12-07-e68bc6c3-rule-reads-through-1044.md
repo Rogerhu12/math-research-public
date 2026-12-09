@@ -158,3 +158,11 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T20:29:06.172809+00:00，origin/main 28102444200f6bb4d0bdcccece6b0e19e6019c5f；local rebased HEAD 7a88cb71fe941d69cd7de3703f112f6caff1d4fe。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T20:29:47.497918+00:00，origin/main b7394e0eb40148c29749467cfbf1c090f466dd21；local rebased HEAD c3d604a1854c5d26d834b348868bdf0f20570597。两README逐blob核原同，无新差异。
+
+原同场有号组合读核4件：Frame默认HEAD不改，limit=None才读全部自适应角频≤16384；真实七阶时间投影留0..512，完整时间补及纯角尾分别保，float32存储误入半径。完整H#−X/Y七形先有号相减后付真ΔD/S/G；四物理边/六行/phase/帽/Z照原。代码新增与两小开关净题内17609B；没有先称后验已过。
+
+原生actualpull 2026-12-09T20:31:51.808567+00:00，origin/main 695a835b73c50312a9c2496ab78473aa964e2ba3；local rebased HEAD 695a835b73c50312a9c2496ab78473aa964e2ba3。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:32:15.479868+00:00，origin/main 83b3ea07a238c04bdf954fe01bf962c36de0c6c6；local rebased HEAD 54b39f0abc65326be23ef5f63216d3781e3758fb。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:32:40.817040+00:00，origin/main 05738de400cad8f4e0be91456fbecba44dc646b1；local rebased HEAD 79c493c6b8205f081be360af1b7d0b69ba71703f。两README逐blob核原同，无新差异。
