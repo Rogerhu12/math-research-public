@@ -1,0 +1,126 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48364560291,
+    "job_id": 148520079301,
+    "source_commit": "267c4b347d77e2621c22bc9e88201db9ba6d5ac8",
+    "attempt": 1,
+    "name": "read-H080-free265-stored-same-point-replay-forces",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T17:59:13Z",
+        "completed_at": "2026-12-09T17:59:15Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T17:59:16Z",
+        "completed_at": "2026-12-09T17:59:17Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T17:59:17Z",
+        "completed_at": "2026-12-09T17:59:17Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T17:59:17Z",
+        "completed_at": "2026-12-09T17:59:24Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48364560291,
+    "job_id": 148520079301,
+    "source_commit": "267c4b347d77e2621c22bc9e88201db9ba6d5ac8",
+    "archive_id": 16314024840,
+    "archive_name": "q151-extension-48364560291-1-read-H080-free265-stored-same-point-replay-forces",
+    "archive_bytes": 242760,
+    "archive_sha256": "09d0bcaf6e52eb837b8951a1a55deb06ee92d43ce2f99c99f7cdacd701179bea"
+  },
+  "registered_original_request": {
+    "entry": [
+      "scripts/read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+      "c8c6082b7145ec6ee3e0b3d22191fa77117ee38def5cb0d724f346153a4aa039"
+    ],
+    "plan": [
+      "parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
+      "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec"
+    ],
+    "job": {
+      "name": "read-H080-free265-stored-same-point-replay-forces",
+      "script": "read_H080_neighbour_forces_saved_before_the_replay_JSON_stop_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free265_forces_saved_before_the_replay_JSON_stop_4f20805d.json",
+        "--plan-sha256",
+        "533aac5e129a7f55afd89cd3869d929ac7569dabe36fd42d480921b8bca0b3ec",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  },
+  "delivery_request": [
+    "parameters/receive_H080_free265_original_577_saved_force_JSON_outputs_4f20805d.json",
+    "41a55ceca04c135b63d1e600f125ab341cd4389aa4799632c808682a4c5a5fbc"
+  ],
+  "delivery_execution": {
+    "run_id": "48372125091",
+    "attempt": "1",
+    "source_commit": "782f55b96c4c38ec710f89a787fd41a15a23809b",
+    "case": "receive-H080-free265-original-577-saved-force-JSON"
+  },
+  "members": [
+    {
+      "member": "H080_neighbour_saved_same_point_force_array_readback.json",
+      "bytes": 24837,
+      "sha256": "23900ec8701288cf4b29b4a1ce3c1917b3105529bd592cc3da6dfbf5c62f3147",
+      "published": "original_577_force_reader/H080_neighbour_saved_same_point_force_array_readback.json"
+    },
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1792,
+      "sha256": "179e8adaff1a2a0803c89837fc9573c0646bdfa7e62c3a92e4668c32dcb9c1ad",
+      "published": "original_577_force_reader/W1_native_material_capture/capture.json"
+    },
+    {
+      "member": "registered_blob_prefetch.json",
+      "bytes": 25830,
+      "sha256": "ec331304522171fa71e8466c8f4640f069f1cc4e5ef674da57e1841f42a08286",
+      "published": "original_577_force_reader/registered_blob_prefetch.json"
+    },
+    {
+      "member": "registered_blob_prefetch_summary.json",
+      "bytes": 798,
+      "sha256": "e26e893d69b450b3ff222c19decd40b750ae34fec6df97c8447f5a1b3e49e8f5",
+      "published": "original_577_force_reader/registered_blob_prefetch_summary.json"
+    }
+  ],
+  "omitted_non_JSON": [
+    {
+      "member": "same_point_saved_and_replayed_forces.npz",
+      "bytes": 234289
+    }
+  ],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
