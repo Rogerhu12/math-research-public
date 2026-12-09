@@ -1,5 +1,5 @@
 {
- "entry": "co_moving_rational_torus.py",
+ "entry": "positive_aligned_rational_pairs.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -788,15 +788,25 @@
   "co_moving_rational_torus.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_align_every_true_rational_torus_section_in_both_material_and_world_space_before_interpolating_and_restore_all_end_jets.py",
    "2ee03828d63be2c3b859ca7af470a9f073133a4f"
+  ],
+  "positive_aligned_rational_pairs.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_interpolate_positive_aligned_torus_pairs_and_correct_each_actual_world_bow_while_repricing_the_entire_initial_metric_and_tube.py",
+   "8618bd5a608a0221d5617bdd7f67607cdbe9fbc3"
   ]
  },
  "previous": [
   16261047503,
   "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
  ],
- "subject": "Independent new physical interpolation after co-moving integral material translations and properly aligned quaternion frames on five actual sections per segment",
- "additional_previous": [],
+ "subject": "Real physical corrections on 208 positive rational neighboring pairs in the moving material and world frame, independent knot and interior prices",
+ "additional_previous": [
+  [
+   16261019652,
+   "d4008be2e00ce7f41914ce6ffc75046d50627cb9ee84e249b4c24d3e6ff51122"
+  ]
+ ],
  "restore_members": [
-  "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz"
+  "five_actual_world_sections_per_segment_with_a_positive_material_dependent_denominator.npz",
+  "integer_material_translations_and_rational_world_rotations_for_all_five_actual_sections.npz"
  ]
 }
