@@ -19,7 +19,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md) 整时闭$C^2$嵌入、同相两宏已严证：$D_0<3.815767$、$\delta_{\rm mat}>.3167D_0$、$\delta_E>0$。48314463669末2530对全清，真实一阶体矩$.35750<b_x<.39996$；器物的全管仍欠，双帽有限焦1.27660，三层材图误.432763。[原靶加两刚座](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)与所需厚度任意内改形仍严需误>.003。实际扩物48310752664另计。[精确紧窗闭支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)缺.3D及有效冻结；独立椭圆464物误.153505/.153095。
+[77实物双镜帽](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md) 整时闭$C^2$嵌入、同相两宏已严证：$D_0<3.815767$、$\delta_{\rm mat}>.3167D_0$、$\delta_E>0$。48314463669末2530对全清，真实一阶体矩$.35750<b_x<.39996$；器物的全管仍欠，双帽有限焦1.27660，同一原材钟任取固定张量仍严需误>.426657959；另共轭三层材钟有限误.432763。[原靶加两刚座](results/R940-the-real-pole-and-rim-jets-of-the-reflected-77th-lid-exclude-a-thick-realization-within-three-thousand-ppm-of-its-frozen-metric.md)与所需厚度任意内改形仍严需误>.003。实际扩物48310752664另计。[精确紧窗闭支](results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)缺.3D及有效冻结；独立椭圆464物误.153505/.153095。
 
 ## C exact jet extension
 
