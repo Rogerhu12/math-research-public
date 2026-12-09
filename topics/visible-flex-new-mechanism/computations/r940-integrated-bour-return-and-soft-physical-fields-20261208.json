@@ -1,5 +1,5 @@
 {
- "entry": "supported_coframe_world_on_actual_material_torus.py",
+ "entry": "bound_the_selected_post_repair_physical_period.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1092,14 +1092,30 @@
   "supported_coframe_world_on_actual_material_torus.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_change_the_full_material_grams_and_measured_periods_using_world_controls_supported_outside_the_actual_tight_tube_contacts.py",
    "a7468e44c44a406fb0f4ed7fb029810a0328705c"
+  ],
+  "directed_energy_pairs.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_harmonic_class_energy_change_and_the_full_marked_hodge_spectrum_after_the_real_torus_world_step.py",
+   "ec617d5c1fc48245ed74bb0cadef283a131c5c86"
+  ],
+  "full_earlier_world_hodge.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_bound_the_complete_marked_dirichlet_energy_on_the_certified_period_corrected_world_and_its_actual_frozen_reference_metric.py",
+   "3c53bb029c98bf0389f9807819927325b388a50f"
+  ],
+  "bound_the_selected_post_repair_physical_period.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_measure_the_complete_marked_dirichlet_energy_at_new_control_knots_after_the_large_gain_curvature_repair.py",
+   "587f34dab5c37f572db4672a41bcecb601c8e0eb"
   ]
  },
  "previous": [
-  16323703641,
-  "f5cd9cb36e0c06cee40672c037f9a2d120396dd531decae9b91e19701e1f8ec3"
+  16320832223,
+  "595f7fd6deb892976a4e42f53451b2bbb8251c2bae609fa2a7f01f29322c9a38"
  ],
- "subject": "Change both harmonic periods and full Grams away from the actual tight contact supports on the viable physical seed",
+ "subject": "Measure the true signed harmonic ratio on the selected viable spectral world after the larger focal repair attempt",
  "additional_previous": [
+  [
+   16323703641,
+   "f5cd9cb36e0c06cee40672c037f9a2d120396dd531decae9b91e19701e1f8ec3"
+  ],
   [
    16322032848,
    "a0402fdfabd7ae9e6c92071f6668f8d51a04abbaaff04d31691b70bb901fec41"
