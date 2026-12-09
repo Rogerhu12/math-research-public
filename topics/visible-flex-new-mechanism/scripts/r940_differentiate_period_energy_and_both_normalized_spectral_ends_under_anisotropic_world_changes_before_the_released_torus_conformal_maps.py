@@ -48,7 +48,9 @@ class Sheet:
         btime=ctx_['maps']['knots'];k,z=time_row(btime,t)
         B=ctx_['maps']['centers'];self.b=z@(B[k:k+2]/int(ctx_['maps']['denominator']))
         self.wa=ctx_['BA'].jets(P)
-        q=ctx_['q'];y,self.J=mapped(q,t,ctx_['f'],ctx_['c'],ctx_['ix'],ctx_['chart'])
+        q=ctx_['q']
+        if 'material_map' in ctx_:y,self.J=ctx_['material_map'](q,t)
+        else:y,self.J=mapped(q,t,ctx_['f'],ctx_['c'],ctx_['ix'],ctx_['chart'])
         self.wm=Basis(y,*SH,1).jets(P);self.wg=ctx_['BG'].jets(P)
         self.wh=ctx_['BH'].jets(P)[:,1:3];self.exact_h=exact_h
         self.ids=None
