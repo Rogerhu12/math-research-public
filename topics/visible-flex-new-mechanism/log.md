@@ -189,3 +189,7 @@ The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [
 [新位置定义](notes/2026-12-09-one-position-primitive-defines-all-angular-jets-of-the-new-short-core.md)只取已完成短芯δX/δXz/δXzz，以全部4097非负Fourier模和共享深度quintic定义同一C²函数，角导/混合导全从它求出；实际Nyquist余弦保留，未滤模。新3932160点测自身GC及frame缺陷并保原地址比较，无PDE或旧点表重跑。待原生。
 
 2026-12-09 global B：完成变整帽两网和实际杆前物理剪切（.github/workflows/move-the-complete-curved-polar-core-and-crossing.yml，48210468907）；以正连通区总Gauss质量排该变幅两端，继任须同抛物圈函数。原管和双宏保留。
+
+## 2026-12-09：可达区间权改善GC桥的局部条件数
+
+[新增完整比较定理](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)以W0=κΓ^-2及χ′≥aM的周期可达区间最大值作双变量共同权，特征球嵌套给W不减，Duhamel消掉入口奇异交换；ρ/W控制加权误差且不添权梯度惩罚。必须逐胞付p~−WF>0，再恢复k/m/n和真正六喷；不从C0误差推导数。C代理独立核对球包含及交换论证。尚无新连续数值证书。
