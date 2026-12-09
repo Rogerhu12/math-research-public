@@ -97,6 +97,10 @@ def main():
     Path(OUT+".json").write_text(json.dumps(report,separators=(",",":")))
     np.savez_compressed(OUT+".npz",phase_integer_over_768=t,world_normalized_jets=np.array(world),world_mixed_correction=np.array(mixed),
        common_log_cholesky_normalized_six=common,common_mixed_correction=co,two_material_marks=z[:2],held=z[hold],ridge=fit.ridge)
-    print("COMPLETE DISTINCT FITTED INTEGER WORLD",json.dumps({k:v for k,v in report.items() if k!="rows"}),flush=True)
+    from r940_enclose_true_marked_intrinsic_paths_on_a_periodic_biquintic_torus_by_rational_restriction_to_degree_ten_curves import endpoint_paths
+    report["two_true_marked_path_tests"]=endpoint_paths(*ends,z[:2])
+    Path(OUT+".json").write_text(json.dumps(report,separators=(",",":")))
+    print("EXACT MARKED PATHS ON DISTINCT FITTED WORLD",[r["display"] for r in report["two_true_marked_path_tests"]],flush=True)
+    print("COMPLETE DISTINCT FITTED INTEGER WORLD",json.dumps({k:v for k,v in report.items() if k not in ("rows","two_true_marked_path_tests")}),flush=True)
 if __name__=="__main__":
     main()

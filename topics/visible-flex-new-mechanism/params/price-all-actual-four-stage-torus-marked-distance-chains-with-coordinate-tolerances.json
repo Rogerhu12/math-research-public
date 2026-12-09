@@ -1,0 +1,17 @@
+{
+  "physical_parent": 48248867071,
+  "full_six_artifact": 16258600637,
+  "material": [
+    0,
+    1
+  ],
+  "phases": 241,
+  "radius": "9/10",
+  "position_error": [
+    "0",
+    "1/10000",
+    "1/1000",
+    "1/100"
+  ],
+  "arcsine_terms": 34
+}
