@@ -243,3 +243,20 @@ The shared record module, projection helper and ordinary reader remain below1000
 |computations/fixed-fejer-r728-demanded-bhalf-complete-parameter-binding.json|35050|26239|39|
 
 Gross reduction145202B; shared helpers/tables grow27058B; net118144B before this documentation and new research. Original source and return identities are retained at their original references. This change supplies space for the R1508 complete motion source, proof and original80-bit return; it does not alter any scientific result. Actual publication rule check:64214a73d594abcd7db0523f27200cc10d1c7328 at18:15:02 UTC, run48371350613.
+
+## R1509: eight further whole-file metadata projections
+
+Only406 original whole-file identity objects are shared. All scientific numbers, programs, roles, commands and budgets remain literal. The174 new rows extend the existing623 unchanged, giving797. One source preserves its original two-space format and the other seven preserve compact JSON. Ordinary V8 restoration checks106 entire families. Publication gates check115 current administrative paths and118 historical stages. The complete record module98791B,reader86936B andhelper14313B are each below100000B.
+
+| Original relative path | Original bytes | Stored bytes | Whole-file objects |
+|---|---:|---:|---:|
+|computations/fixed-fejer-r728-demanded-complete-source-delivery.json|34694|17525|73|
+|computations/fixed-fejer-r732-complete-accurate-normal-geometry-parameter-binding.json|32830|21687|46|
+|computations/fixed-fejer-N4096-M320-complete-continuous-fee-delivery.json|32179|21304|47|
+|computations/fixed-fejer-bhalf-mu001-complete-launch-delivery.json|31396|22327|44|
+|computations/fixed-fejer-meridian-batched-closed-phase-grip-r718-delivery.json|31246|24278|30|
+|computations/run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json|30909|14408|70|
+|computations/fixed-fejer-bfiveeighths-complete-moment-mesh-parameter-delivery.json|30368|17707|49|
+|computations/fixed-fejer-r732-R729-complete-source-delivery.json|30318|19928|47|
+
+Gross saving94776B,helper/table growth23058B,net71718B before this documentation/new science. The initial nine-document candidate exceeded the small-module bound and was NOT published; complete-R716-moment-source-delivery stays unchanged. All original whole-byte identities and formatting are enforced by the reader. Actual pull5c9e5eaa835c82a8c03a39a35848149da1214de6 at18:43:04 UTC,native48377044109.

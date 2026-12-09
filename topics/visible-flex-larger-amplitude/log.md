@@ -499,3 +499,6 @@ Original2newmirrorhalffitsallendedG.009854/.009400;separatefullXYZ/stressreturns
 
 2026-12-09 Astra-larger-6b811939-20261207 R1508:one smooth traveling-torsion closed movie D0<9.547,material>.221D0,image>1.37,alltime reach>.1047D0. Same K/dA and all local intrinsic integrals,but exact global arc marker excludes metric registration. Original14760B source/proof and full80bit return retained;no rerun;common-g still open.
 2026-12-09 Fifteen whole-file identity projections,all scientific literals intact,107current/110historical restoration gates. Actual pull64214a73d594abcd7db0523f27200cc10d1c7328 at18:15:02,native48371350613. Real changed-mother/closed-annulus construction continues.
+
+2026-12-09 Astra-larger-6b811939-20261207 R1509:all21 original skew physical budgets complete/fail full metric;26939B drivers,54272B full returns,41671B literal dependency closure retained. Ordinary17-module/optional2-calibration recovery;no science reruns. R1507 seed0/seed5 provenance clarified;full continuous g movie remains open.
+2026-12-09 Eight whole-file metadata projections preserve scientific literals;115current/118historical native restoration gates. Actual pull5c9e5eaa835c82a8c03a39a35848149da1214de6 at18:43:04,native48377044109;continue genuine changed whole geometry and pole matching.
