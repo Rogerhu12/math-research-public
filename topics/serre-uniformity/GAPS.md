@@ -6,9 +6,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-original_mestre_strict_two_points-6f7f4b1cfddc.md](notes/2026-12-08-GAPS-before-original_mestre_strict_two_points-6f7f4b1cfddc.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_rough_divisor_packet-4f6aa6c5b0d6.md](notes/2026-12-08-GAPS-before-mordell_rough_divisor_packet-4f6aa6c5b0d6.md)；未付量词均保留。
 
-[两显式严格原点](results/R2119-two-explicit-rational-points-and-the-basic-heegner-indices-of-the-rotation-field-twists.md)：同一Mestre族同时所有K、p>37，真独立全p饱和两点在每个pole严格零；companion全部basic迹真N_K可除，无原rank假设。仍须该族中实际冲突迹。
+[全部rough约数的有限类](results/R2119-a-bounded-set-of-residue-classes-for-all-divisors-of-the-large-eisenstein-neighbour.md)：原四条同一r,p的h全部primary约数模I至多72ℓ类（inert于Q(ζ)时24ℓ），得带重support及最大因子界；t>2√3(Nh)^{1/4}时τ(Nh)≤2K。仍无原t的统一下界或index上界，孤立p和任大r/p保留。
 
 ## 2. 仍须证明的原命题
 
