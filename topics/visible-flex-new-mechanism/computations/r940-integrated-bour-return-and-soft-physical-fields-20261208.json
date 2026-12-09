@@ -1,5 +1,5 @@
 {
- "entry": "certify_shared_hot_label.py",
+ "entry": "physical_ridge_work.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -672,13 +672,17 @@
   "certify_shared_hot_label.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
    "e77d914ec14b1451d4326d1215a37dd2704454fa"
+  ],
+  "physical_ridge_work.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_change_both_physical_torus_endpoints_by_positive_initial_world_strains_while_directly_reducing_the_active_registered_metric_pair.py",
+   "4db94317b8feb9a2e7f7301a41a2fde28846161b"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Certify both endpoint Gram matrices at the identical registered point for the old and changed material charts",
+ "subject": "Change both actual endpoint images subject to the new diameter certificate and the protected material registration",
  "additional_previous": [
   [
    16179384245,
@@ -827,6 +831,10 @@
   [
    16244702051,
    "89393ccbda0540527cfd092b0976b95be954864d6b2a6264c44c2ab739ba3a00"
+  ],
+  [
+   16245314118,
+   "a2fa8e5fafa4984fbd82bb038e7a732a98d5583edff6a884974b641908773a91"
   ]
  ],
  "restore_members": [
@@ -933,6 +941,7 @@
   "wider-convex-secant-torus-with-individually-protected-true-material-witnesses.npz",
   "wider-physical-torus-with-a-protected-global-material-clock.npz",
   "wide-two-ended-physical-and-registered-torus-after-held-contact-and-metric-exchange.npz",
-  "fixed-mark-first-jet-material-charts-on-the-fourteen-step-physical-torus.npz"
+  "fixed-mark-first-jet-material-charts-on-the-fourteen-step-physical-torus.npz",
+  "two-new-initial-diameter-bounds-from-true-physical-anchor-matching-and-real-world-chords.json"
  ]
 }
