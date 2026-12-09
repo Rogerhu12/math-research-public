@@ -55,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-exact-sign"
           python - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          packs={'a3b6fd1dc7f5833fba95c509efed6fed689d8424':'shared_feature_gram_path.py','eab7c4e19d956f598c10fe9f0fa8e5b3d1719ea2':'true_antiparallel_chord_endpoint_search.py','8b68812f50a6bd0eaca88ffb9b179b21dd01f275':'inverse_polarized_meridian.py'}
+          packs={'78e3b1eaa9c3792aaff56f22a3666acd496fffa1':'shared_feature_gram_path.py','eab7c4e19d956f598c10fe9f0fa8e5b3d1719ea2':'true_antiparallel_chord_endpoint_search.py','8b68812f50a6bd0eaca88ffb9b179b21dd01f275':'inverse_polarized_meridian.py'}
           for oid,name in packs.items():
               raw=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<raw['size']<100000
