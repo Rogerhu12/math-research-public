@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1483（每个良好分裂素数上原Hamilton标量对普通对数的真实检测）**。失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。[完整证明](results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md)。
+
 - **R1482（范数十的四个真实环分量与经过原225线的二进变形）**。完整18个norm10右理想及三同时旋转给四个且仅四个旧character：曲线对225/2500、28125/20、22500/25、180/3125，精确Haar质量与j、h正反相位均保留。两整J零在原225零条件下等价三个R0分量的J/M同值，不能逐个删除R0导数。任意固定全旧域上用阿贝尔高度下界与Kummer-Chebotarev构造正密度split研究射线，使norm10奇幂在旧3/5返回而2沿真深geodesic；原M1非零给除幂极限非零并迫真2环频率无界。深2尾未消去，尚未推出原225的无穷素非零。[完整证明](results/R1482-four-native-norm-ten-components-and-a-dyadic-deformation-through-e225.md)。
 
 - **R1481（同一个原Hamilton标量在超奇异与普通素数的真实读取）**。全旧split p上J坐标配对把失效first column的真有理ratio在K×精确消掉，原V_(np^d)非轴log因而模p^d等于原depth-d单位线和，不须外端点或field norm。真实parent给C_d−βC_(d−1)=24c(n)α^dJ_w到p^d；两轴有限差及末系数1的Q保原unit-root响应。所有惯p及全旧split p上V_N在每个N均unit，可用固定2幂归一的真trace2−G−G^-1组成一条Q标量dilog；全coeff Frobenius整性恰等价对应原A_p/J_w为零。非全旧split私素分母仍保留，未证明无穷研究素非零。[完整证明](results/R1481-the-original-scalar-hamilton-product-at-both-reduction-types.md)。

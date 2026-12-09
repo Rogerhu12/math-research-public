@@ -41,3 +41,9 @@
 实际同步：2026-12-09 04:15:35 UTC，Actions run 48227081409 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **665bc16236a36235b523e658905757a57809aee8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-09 04:15:37 UTC，Actions run 48227081409 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a5f21d537f8cc75ca591499a9ee7f44d5bed1a2e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1483：每个良好分裂素数上原Hamilton标量对普通对数的真实检测
+
+失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。[完整证明](results/R1483-the-original-hamilton-scalar-detects-the-ordinary-logarithm-at-every-good-split-prime.md)。
+
+实际同步：2026-12-09 04:17:38 UTC，Actions run 48227344690 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7003bfbec7389bc496d5c55b0d218e0359d68c17**；相对前次已读提交，根 README 与本课题 README diff 均为空。

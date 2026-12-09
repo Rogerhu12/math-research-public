@@ -251,3 +251,7 @@
 2026-12-09 04:15:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1482。完整18个norm10右理想及三同时旋转给四个且仅四个旧character：曲线对225/2500、28125/20、22500/25、180/3125，精确Haar质量与j、h正反相位均保留。两整J零在原225零条件下等价三个R0分量的J/M同值，不能逐个删除R0导数。任意固定全旧域上用阿贝尔高度下界与Kummer-Chebotarev构造正密度split研究射线，使norm10奇幂在旧3/5返回而2沿真深geodesic；原M1非零给除幂极限非零并迫真2环频率无界。深2尾未消去，尚未推出原225的无穷素非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 04:15:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 04:17:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1483。失效first column按最大右π幂分解，深d异常ratio为1 mod p^d，d0可非unit项和全部旧左平移按固定有限指数e周期。原V与generic输入经1−Y^e精确消浅层、保留原D_p帽递推；Q_p再去完整tame residue，深m≥e+5得真正principal unit及m−e−4界。纯塔稳定极限为24(1−α^-e)(1−α^-2)(1−p)α^-2 J_w，所有响应非零，故无须全旧射线便检测原ordinary J。非全旧split处p不整除N的真实分母仍在，不宣称全系数Frobenius整性或无穷p非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-09 04:17:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
