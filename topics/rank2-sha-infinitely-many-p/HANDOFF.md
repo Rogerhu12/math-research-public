@@ -15,3 +15,9 @@
 原点塔ideal与F=Q√−2环类塔ideal均落入同一eωA_{V_n}/pⁿ；后者用h(u_n)/u_n实际解全局norm，所有p位的permutation obstruction按真decomposition角色消去。共同kernel精确为除两ideal轨后的Λ-Hom，原点塔较小norm image仍保留。对唯一已知strict MW线写出两真Frobenius读数，主理想变化只在局部Kummer线上，未据两裸行宣称非零determinant。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
 
 实际同步：2026-12-09 17:58:20 UTC，Actions run 48368061748 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4f42dc41457c820caae02881229d0eac845b9a7a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1551补证：Thirteen fixed rank-one twists detect the strict Mordell–Weil line
+
+以固定十三个解析秩一扭曲和三维半阿贝尔群，证明每个充分大普通研究素数上实际反圆周高度至少命中原严格 Mordell–Weil 线；保留非单位整尺度，尚未消去 Sha。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
+
+实际同步：2026-12-09 18:11:23 UTC，Actions run 48370729354 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bfd92d171922c4fc819bf48bda347e71d65cbb45**；相对前次已读提交，根 README 与本课题 README diff 均为空。

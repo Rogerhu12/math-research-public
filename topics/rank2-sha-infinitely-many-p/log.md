@@ -167,3 +167,5 @@
 2026-12-09 17:58:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1550补证：全部原普通矩的固定3889维整旧函数迹。两极Kronecker核的完整p^n迹是单位，故每个原有限标签有真整椭圆插值。与原G相乘后trace落在固定3889维旧Riemann–Roch空间，O值准确为原普通矩。完整旧射线上底section严格等于(ρ^n−ρ^{n−1})G，全部旧留数为单位；相反connected处有无条件整系数界和精确logarithm wrap边界，未由section非零偷换O非零。完整源稿已逐字收录正式证明。
 
 2026-12-09 17:58:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：同一单侧类群中的两枚norm理想及真strict行。原点塔ideal与F=Q√−2环类塔ideal均落入同一eωA_{V_n}/pⁿ；后者用h(u_n)/u_n实际解全局norm，所有p位的permutation obstruction按真decomposition角色消去。共同kernel精确为除两ideal轨后的Λ-Hom，原点塔较小norm image仍保留。对唯一已知strict MW线写出两真Frobenius读数，主理想变化只在局部Kummer线上，未据两裸行宣称非零determinant。完整源稿已逐字收录正式证明。
+
+2026-12-09 18:11:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1551补证：Thirteen fixed rank-one twists detect the strict Mordell–Weil line。以固定十三个解析秩一扭曲和三维半阿贝尔群，证明每个充分大普通研究素数上实际反圆周高度至少命中原严格 Mordell–Weil 线；保留非单位整尺度，尚未消去 Sha。完整源稿已逐字收录正式证明。
