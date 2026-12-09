@@ -1,5 +1,5 @@
 {
-  "entry": "physical_matched_measure.py",
+  "entry": "complete_fixed_moment_area.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -571,46 +571,26 @@
     ],
     "common_invariant_step.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_release_three_common_intrinsic_torus_invariants_and_the_true_initial_diameter_with_separate_local_shape_step_lengths_at_all_actual_times.py",
-      "afadd9bf1946b4f3a4755476969cd5cbe0413a33"
+      "a0500b9599d80bb61f9b5c153abc9c84634ac523"
     ],
-    "positive_wave_first.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_pay_the_physical_harmonic_distribution_defect_directly_inside_the_true_two_sided_metric_cones_and_the_open_common_period_window.py",
-      "e6c88e21194b7d33ed64229b982d0b8f5bae2b34"
+    "certified_material_atlas.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_returned_torus_directly_by_its_sampled_harmonic_coordinates_and_certify_the_full_time_bicubic_material_inverse.py",
+      "02f58f7600acb8883939f2a97b446c067c3520c2"
     ],
-    "complete_density_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_co_design_the_whole_common_conformal_density_with_true_time_local_world_directions_at_every_recovered_curvature_and_metric_contact.py",
-      "51563a28ed81f2d447ce7ee485601e67c1370ea8"
+    "canonical_physical_density_fit.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_shared_intrinsic_density_in_the_certified_physical_harmonic_material_atlas_with_the_terminal_motion_witness_kept.py",
+      "db9c3ac9cae67beec2e30b8c171c875cf5957287"
     ],
-    "nonlinear_density_and_world.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
-      "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
-    ],
-    "entire_intrinsic_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
-      "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
-    ],
-    "selected_target_moments.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_marked_fourier_moments_and_density_jacobian_of_the_same_analytic_comparison_metric_used_in_the_complete_torus_cones.py",
-      "a8d6092d80b23f1abfaaca265984a15181715778"
-    ],
-    "joint_curved_target.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_validate_the_same_changed_torus_and_its_full_variable_harmonic_density_with_directed_normalization_curvature_and_gauss_image_mass.py",
-      "44a8a4bcd346ce5fcf1b78096e7b82e9fb0a69b9"
-    ],
-    "actual_target_moments.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_marked_fourier_moments_and_density_jacobian_of_the_same_analytic_comparison_metric_used_in_the_complete_torus_cones.py",
-      "a8d6092d80b23f1abfaaca265984a15181715778"
-    ],
-    "physical_matched_measure.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_chosen_common_metric_and_its_own_harmonic_measure_on_every_actual_nonlinearly_returned_torus_in_the_joint_physical_direction.py",
-      "e8eccea882b514b2a071d3cf200ea6911606d3b5"
+    "complete_fixed_moment_area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_match_the_whole_physical_torus_metric_by_unmeasured_linear_area_harmonics_while_preserving_all_forty_prescribed_complex_moments.py",
+      "7a5557989d6a09262cbd8a6d72ddc31e354f63ce"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Validate the new full physical direction with the same conformal metric and forty area moments through 112 actual phases",
+  "subject": "Fit the actual registered torus and curvature in the complete positive density space at forty exact physical moments",
   "additional_previous": [
     [
       16179384245,
@@ -701,28 +681,20 @@
       "59024ae8b11d17d2a6c931202fd3ba42f2398ff3af06c8174ebb5bd667b994c1"
     ],
     [
-      16231717886,
-      "eba41b5e3009956143a59f4ed87eb2f3f345aa9fb0e0a7a726e05d4858afbcfc"
+      16234747693,
+      "680366066370ff2e24b702dd7c22baf78eff2caf590fca31e125b1186ae924c6"
     ],
     [
-      16230642246,
-      "0d2e4998a442469e1f65e7daf0cebac689fa803621635753c8f637a12fe5868c"
+      16234644084,
+      "75d5fcebf6527a27569ae346e2329070a90c255939d5db94596df36a8f4a06ab"
     ],
     [
-      16232066811,
-      "55f1d53fe6d111d317e7711d2b89dd82cc93717731fe7084cc508162f69c70ca"
+      16234423242,
+      "24775f8929566db52384d8611addb5b518e3f9e32506fd54809f39003104db7e"
     ],
     [
-      16233540073,
-      "175f4df435b5ea80d96ba9a9ee5db7eb413771803a13d8c7eee14722625f48b6"
-    ],
-    [
-      16233716463,
-      "046b190e17b15a32b046f9e7536edc54814d48f2c036989a8f70e41e8a510ae6"
-    ],
-    [
-      16234877824,
-      "41f64cb611ce7caadec4b6a82329211e363a5213be4f9d157e70f8023518a7d4"
+      16234388470,
+      "3c6f0fb87d103d4444c17a54c2fdbb885cd77478d724d54f697558399696196a"
     ]
   ],
   "restore_members": [
@@ -818,11 +790,9 @@
     "actual-complete-local-torus-world-step-2.npz",
     "actual-complete-local-torus-world-step-3.npz",
     "actual-complete-local-torus-world-step-4.npz",
-    "extra-real-held-time-and-material-whitened-torus-metric-rows.npz",
-    "uniform-open-three-common-invariant-window-and-free-initial-diameter.json",
-    "new-three-shared-harmonic-period-and-area-responses.npz",
-    "missing-true-held-torus-focal-and-oriented-contact-rows.npz",
-    "common-period-and-area-released-time-local-shape-direction.npz",
-    "new-common-density-and-returned-physical-torus-direction.npz"
+    "actual-selected-torus-density-and-all-measured-phase-moment-responses.npz",
+    "whole-positive-bicubic-harmonic-registration-of-the-physical-returned-torus.npz",
+    "common-density-in-the-positive-actual-torus-harmonic-atlas.npz",
+    "actual-common-exponential-moment-roots-with-entire-curvature-and-registered-world-witnesses.npz"
   ]
 }
