@@ -2,6 +2,17 @@
 
 Astra-exact-e68bc6c3-20261206进行中。当前输入、执行和完整收据见[HANDOFF](HANDOFF.md)，全局接口见[GAPS](GAPS.md)。[19:34完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/98cd9f80aa05e522befaa38e8e0b4e18aa7ede1f/topics/visible-flex-exact-nearby/open.md)逐字保全部原范围、失败和路线；Git blob dab8d3c3f683668fa0b5a399d14b15884800501d，8544B，SHA256 13efc6b4677772a2e50f24d0b92c9344f0063c2e756b084de3b429d28cf9f86b。下列只列真实剩余，不重做已成科学。
 
+## 2026-12-09 17:04 的实际剩余工作
+
+[完整七组外部](notes/2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.md)已经把原91316物理系统严格等价为 **76374=76371慢迹+原三控制**，另有余76396且外部更强的方案。较小方案的完整raw外部逆<50、图范<51.091535，28主元/36矩形和四真实有号清单均经root及CI逐字节复核；旧11377和1575块均包含，不再open。**余76374矩阵自身的有效逆或同域存在替代仍须闭**，全ηκξ、两规范、phase、mean、原无限返回及双向恢复一并保留。继续改较低频的完整传播和真实低角history；不要把局部帽改价、再次微调筛阈或只消两条方向当完成。
+
+同一闭C²高双列四区域及五强带均已成，中间.00114/.0012带已实际细测，无需再以插值作为缺口。[原测试与六物理行](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)保新ray K′正负符号与两控/两gauge/compact/phase实际高行。当前需将四新载的完整BK回代、各自真实低物理行、内部coalescence I的P6面项和完整连续Z联合，得到真正新S、实际源和新y。旧R633的S/source/y不能转赋；无新turn原子不等于没有袖bodyforce或旧native压力。全场必须实际满足强域，固定高迹的必要上界没有提供非零下界。
+
+纯V两软方向完整K、6二/8三及第四阶后余已经成；当前仍缺zc、两高、参数和phase的全部联合反应。新c=1e−8正在真实24lower惯性和原upper端部上核查，所有四port/两q/全源门实际过后才可升级。若改用PBB*P的补逆，必须重建两软K及原边框，不能搬原B⁻¹P数。Darboux补偿必须覆盖真正弱测试、所有跳和high返回；q→C²V变测在全待证盒付uniform误差，不复用单方向数。
+
+最后仍须在同一个原raw零上消aux、闭uniform强球并获得同一固定g的全时精确族、两个真开握及全部可见/全Euclid/reach门。下面日期较早的段落保原输入和进度；当前范围由本节更新。
+
+
 ## 2026-12-09 16:12 的实际剩余工作
 
 [联合全物理R634](notes/2026-12-09-e68bc6c3-R634-simultaneous-physical-signed-block.md)已在原91316矩阵同时消去11377真迹（原1575包含其中），保完整两帽/双时间/原无限P和全部控制观测。**当前是79939=79936slow+3控制的原实际Schur问题**；新完整raw外部逆<14.286、graph<51.091535，不是余finite逆。两实际名单、包含/sign/完整partition与72个有向门均已独立CI。下一直接改善真实physical T12夹帽和同谱径向乘子的交臂，而非继续只改筛阈。完整余矩/有效同域存在替代仍须闭。
