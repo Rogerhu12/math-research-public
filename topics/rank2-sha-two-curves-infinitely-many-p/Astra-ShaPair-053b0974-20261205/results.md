@@ -222,3 +222,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.261 — Critical Beilinson–Flach classes and the full cyclotomic special fibre
 
 [Complete proof](results/R57-two-hundred-sixty-first-supplement-critical-beilinson-flach-classes-and-the-full-cyclotomic-special-fibre.md). At p≡5 mod12, the genuine primed critical quotient supports the raw geometric classes. The exact ordinary CM cyclotomic Selmer triangle proves their entire ground specialization vanishes and permits division by the critical uniformizer. Two Artin refinements are generically independent, using the actual weight-one endpoint reciprocity law, and their saturated central plane meets the original usual Selmer group. The global divisibility explicitly retains the full strict Selmer length; a donor coefficient and the stronger big-image hypothesis are not silently assumed. Neither original completion goal is established.
+
+
+## R57.262 — The critical cyclotomic pole bound and its bounded residue
+
+[Complete proof](results/R57-two-hundred-sixty-second-supplement-the-critical-cyclotomic-pole-bound-and-its-bounded-residue.md). The actual j=0,1,2 projection maps and the order-one distribution estimates give a meromorphic cyclotomic BF family with weight pole at most e−1. Its top possible coefficient vanishes at all finite characters in the original component and is the cyclotomic logarithm times a unique bounded global class. The division is proved on normalized continuous cocycles, including weak continuity and uniform boundedness, without assuming a nonzero residue or a companion comparison. This bound alone provides no original whole-Sha conclusion.

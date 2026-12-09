@@ -8,7 +8,7 @@
 
 新增原文范围：Calonge Fabregat arXiv:2611.09192的ThC直接要求§5.1(H5)原二阶系数c₂(p)≠0，Lemma5.2据此才得Sha主部有限；不能当跨p独立输入。Agboola 2026（10.1007/s40316-026-00273-2）ThD/11.1的higher-weight reverse一阶仍带真实restricted height，不自动给原rank2上界。两文仅核范围，未使用未审完整外部证明。
 
-[结果索引](results.md)、[准确缺口](open.md)。R1–260完整正文保原路径，证书不复跑。
+[结果索引](results.md)、[准确缺口](open.md)。R1–261完整正文保原路径，证书不复跑。
 
 ## 已付接口与近期结果
 
@@ -22,11 +22,17 @@ R260数学 d8d5c2d9809f4ebb5605791dd0559bce6ddc2d5a，push 09e8ea73656fa64a78d03
 
 ## R261：实际critical原类与full cyclotomic fibre
 
+main 759faec8afda087a0454657bf2f041c4a91831a4，#85/7568341523。
+
 [完整证明](results/R57-two-hundred-sixty-first-supplement-critical-beilinson-flach-classes-and-the-full-cyclotomic-special-fibre.md)。p≡5 mod12上，BB真primed rank2 Hecke quotient支持LZ raw j=0类；ramification e≥2，未声称e=2。ordinary cyclotomic complex保持整个usual strict dual，真实CM主猜想给global divisibility ord(z_C)=ord(L_C′)+len X_strict(C)，故原ordinary与critical地面类均零、critical类可除u。
 
 Loeffler2018完整ordinary第二因子插值补齐weight1低端点；邻近高权的两个Artin refinement类真正独立。其饱和plane在地面至少给一原usual方向；如果angular cup非零，plane落原usual内，但未证它生成完整原群。更强LZ big-image Hyp(τ)在该临界邻域失败，不得调用8.2的上界。root全稿和全部修订读，global复核plane/大像障碍；KLZ纠正、Rubin精确ordinary主猜想、BB quotient、LZ几何源均已按原文核对。
 
-后续R262极点上界与bounded residue、R263权零ordinary companion和exact pole完整稿已读审且保存，逐条发表；尚未发表时不作主库已登记定理。另惯性p的(2,3)两实际精化给非零usual类，其地面独立性/whole upper未证。两 Artin 精化的反Katz全轴非零也不能代替原ground非零。
+R262本次逐条发表；R263权零ordinary companion和exact pole完整稿已读审且保存，随后单独发表。另惯性p的(2,3)两实际精化给非零usual类，其地面独立性/whole upper未证。两 Artin 精化的反Katz全轴非零也不能代替原ground非零。
+
+## R262：真实cyclotomic极点上界与有界留数
+
+[完整证明](results/R57-two-hundred-sixty-second-supplement-the-critical-cyclotomic-pole-bound-and-its-bounded-residue.md)。两个实际finite-slope投影的j=0,1,2矩同时支付critical ramification；LZ的h=2、order1增长给u^(e−1)BF整解析，pole≤e−1。最高可能系数在全部原j=0有限角色处为零；真实Amice除log和规范连续cochain给唯一bounded全局Y，X₀=log(1+T)Y。弱连续性用紧群上的一致有界及Mahler系数逐项证明。此条本身不证明Y非零，更不证明原whole上界。
 
 ## 规则、真实同步与尚未读完的增量
 
@@ -38,10 +44,10 @@ Loeffler2018完整ordinary第二因子插值补齐weight1低端点；邻近高�
 - private_pull_observed_utc: 2026-12-09 22:03:21 UTC
 - native_public_read_commit: 5ee7ef8fd088f5bb0654835ddf26fa151da040db
 - native_public_pull_observed_utc: 2026-12-09 22:06:55 UTC
-- current API rule check cut: 2d96ad849aeb85d2bcb353e6ac001350d84f78bb；两公开规则blob同，API不是pull。
+- current API rule check cut: 7582d554da649b94eddb734deb08e4c81a0ddc7d；两公开规则blob同，API不是pull。
 
-Source82 run48415263726/job148701511486双actual pull成功、clean、三rules同；root已读全部7377B日志。public从Source81至889ab的110项/109会审计仅新增d3a94f21及own，d3 H/log root全读、R1 global全读；后续public cut差异待补。private533的22会仅484/d05树变，root已读484至B106 H；其log/中间归档、d05 H/log、母题/issues/QUEUE/route增量待补。不得把待补写成已读。
+Source82 run48415263726/job148701511486双actual pull成功、clean、三rules同；root已读全部7377B日志。public从Source81至889ab的110项/109会审计仅新增d3a94f21及own，d3 H/log root全读、R1 global全读；后续public cut差异待补。private533的22会仅484/d05树变：484至B106 H、B105归档92cf01b3全文、B104–106 log增量已读；d05 H debe4be7全文和ET–EW log增量已读，EW正号同余仍无独立违背值。QUEUE blob0a078716未变。母H49b3470a及新归档316b1de7全文已读：R1560真unbounded p非零在非平凡α槽，原平凡norm杀掉，root已读13556B完整证明。余public cut、九issues与route树待补，不把待补写成已读。
 
-Source83随本条请求既有双库actual sparse clone/pull；当前只是请求，未有新成功回执。私库下一actual pull最迟23:03:21 UTC。Source81完整已审范围见[旧审计](notes/source-sync81-and-the-cubic-companion-control-20261209.md)。
+Source83由R261触发run48423288350，22:45:43时in_progress；当前未有新成功回执。私库下一actual pull最迟23:03:21 UTC。Source81完整已审范围见[旧审计](notes/source-sync81-and-the-cubic-companion-control-20261209.md)。
 
 环境22:17起再次offline，22:33及22:38复试均在CreateProcess前502；R261没有成功本地commit。依根8/17用完整小文本API发布，禁止force。R260 issue评论22:08:41/22:20:29 secondary403后全队退避，22:40:33原文重试成功。private本地大index sparse重建超时仍无native成功回执；恢复时仅保root sparse，先查进程再处理本会stale lock，保所有research/checkpoint。每条结论发表即issue附真实main号；H<10KB/open<30KB/单件<100KB。
