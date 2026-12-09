@@ -31,7 +31,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## C exact jet extension
 
-Γ20 的 Fourier/Bézier 真 $C^2$ 双帽已在半幅父全证 reach≥1.01、$D_0<10.069432$。十次实物更新后的整极802336叶通过、$D_0<10.098881$，环面焦的旧未决枝按原导控网续。再经七次整盘材料／径规和七次真实物形更新，第17物在独立121×212格最大相对log谱 .22250402、RMS .10664496；277角焦比 .99884737、采样径10.08559934。此物须另证全域管及共同g。[真物来源、残差和运行](./results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md)。
+Γ20 第10物已严格成整嵌入$C^2$球，reach≥1.01、$D_0<10.098881$。八百余万新焦盒与跨肩树后，5848余足全由长度≤.08322的真材路闭合。第17物正材图和全径$|K|<.950782$已证。第27实物独立127×216 log谱.16806216、RMS.09384836；新真焦1.00963772超工作限，已从原27物按所有原Bézier胞及全两喷曲率响应修正。与第10物分开验收；完整共同g和有凹座全时管仍欠。[证明、实物与全部运行](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 

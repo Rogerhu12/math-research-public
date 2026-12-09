@@ -304,3 +304,5 @@
 
 - [释放真实初形后等面积324段严管](results/R940-changing_the_initial_world_surface_restores_the_entire_324_interval_tail_of_the_exactly_equal_area_torus.md)。同一新末相两签与像幅已证，前八新段也以全域零余封口，332段全过精确等面积与管。
 - 2026-12-09 [132实物与单动帽](results/R940-the-132nd-double-lid-has-a-large-harmonic-pole-witness-and-a-single-moving-lid-changes-the-full-diameter-and-rolling-defects.md)。48331117232与48339356007保同一真实上帽；独立谐极材幅.30453D，换单静壳后实际D和焦门另价。
+
+- [Γ20第10物整嵌入、全管和初径终证](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。48341480182，最后5848真材路径全过。

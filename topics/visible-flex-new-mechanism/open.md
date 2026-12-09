@@ -23,7 +23,7 @@
 
 ## C exact jet extension
 
-Γ20同一原腰与两负肩接整$C^2$双帽。半幅父已全域证reach≥1.01、$D_0<10.069432$；十次改形父全极802336叶过、$D_0<10.098881$。第17物已有整盘正材料Jac>.05004747和两自由径规全$|K|<.950782$；独立121×212三Gram相对log峰.22250402。当前从17物用局部仿射实体和真实焦足继续，须重价其全管、最终单一共同g和完整运动。[闭体与肩](./results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。[物理各步](./results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md)。[全盘及全径证](./results/R940-the-entire-native-material-disk-is-invertible-and-both-free-radial-metric-functions-satisfy-the-focal-curvature-bound-on-the-seventeenth-gamma20-cap.md)。
+Γ20 第10物已严格成整嵌入$C^2$球，reach≥1.01、$D_0<10.098881$。八百余万新焦盒与跨肩树后，5848余足全由长度≤.08322的真材路闭合。第17物正材图和全径$|K|<.950782$已证。第27实物独立127×216 log谱.16806216、RMS.09384836；新真焦1.00963772超工作限，已从原27物按所有原Bézier胞及全两喷曲率响应修正。与第10物分开验收；完整共同g和有凹座全时管仍欠。[证明、实物与全部运行](./results/R940-the-tenth-complete-broader-cap-passes-every-focal-cell-and-three-real-localized-updates-of-the-seventeenth-have-a-separate-contact-test.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
