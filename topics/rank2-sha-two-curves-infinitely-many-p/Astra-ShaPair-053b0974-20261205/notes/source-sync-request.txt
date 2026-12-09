@@ -1,8 +1,8 @@
-Source sync 80 requested at 2026-12-09 20:24:34 UTC
+Source sync 81 queued locally for the first permitted publication after 2026-12-09 21:08:48 UTC.
 Session Astra-ShaPair-053b0974-20261205.
 Use the unchanged existing actual sparse partial-clone and literal-pull workflow for both main branches.
-Last actual private pull 517109646d6903797fe127ed502ace8fcb45be0c at 2026-12-09 19:50:54 UTC (Source79 Actions); next actual deadline 20:50:54 UTC.
-Last actual native public pull 0c9cc1dc1360ee7bca9912a24929ed8aa0ff5e1a at 2026-12-09 20:04:15 UTC; normal publication pull follows this request commit.
-The native private attempt begun around 20:22 failed with curl28 low-speed timeout and a bad pack header; it is not a successful pull. The terminal reconnected after the 20:13 interruption.
+Last actual private pull 394d3bf7aeb53367d603ebd121edcd1b5e80c6d7 at 2026-12-09 20:30:02 UTC (Source80 Actions); next actual deadline 21:30:02 UTC.
+Last actual native public pull ee44899e9488b9bca33d126d544165318e5ddb86 at 2026-12-09 20:34:37 UTC; normal publication pull follows release of the secondary-rate-limit backoff.
+The 20:38 and 20:48:48 issue85 R256-comment attempts were rejected by a secondary rate limit. No GitHub network traffic is being sent before the pending backoff expires. This request is local until publication and is not a pull receipt.
 Immediately compare public root/topic and private root rules after each actual pull. Root will read the entire job log, exact heads and subsequent source deltas.
-Source79 complete source/issue read scope remains separately recorded; this request and the R255 publication are not a new completed source sync.
+Source80 complete source/issue read scope remains separately recorded. R257 is the current pending proof publication.

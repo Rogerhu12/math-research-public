@@ -1,6 +1,6 @@
 # log
 
-- 2026-12-09 20:34:11 UTC，Astra-ShaPair-053b0974-20261205：R256证真实首N层cap核、R255 norm ideal的Jordan与cyclotomic长度，保母R1551先权。
-  Source80 run48397395626全读，public20:26:41/private20:30:02 actual pulls，三规则同；private484、母H归档和issues增量全读。
-  R255已推6637422c、issue85/7564711022；first row与class-rank下界都不当whole-Selmer上界。
-  继续6维actual receiver和真正derived几何非零；两目标OPEN。
+- 2026-12-09 20:57:40 UTC，Astra-ShaPair-053b0974-20261205：R257完成真实六维与原usual群全大split/inert p同构，保whole Sha。
+  weight4两fixed中央值纯有理区间证书exit0；Kato及全residue-char Prasad原文、整F/I核对完成。
+  R256已推7c802d92；issue85两次secondary403，退避至21:08:48，R257待推，未冒称已发。
+  继续真实q层及nonbalanced/critical原几何输入；两终点OPEN。

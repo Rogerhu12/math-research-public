@@ -2,11 +2,13 @@
 
 本题两个完成目标均未达成，工作持续。旧全部 open 内容逐字保存在[截至210的未解项](notes/open-through-the-original-inert-first-moments-210-20261209.md)，连同其归档链；本文件列当前可实际继续的接口。完整证明及范围见 [results](results.md)。
 
-## 当前全局缺口（R255后）
+## 当前全局缺口（R257后）
 
 要达到第一目标，仍须在无穷不同study p上独立证明至少一个实际usual residual module C_d为零；等价的原Θ′或signed scalar C_{p,d}非零也可。R251–254已付全plane/整局部读取，R255已把first strict行落到真实共同范数理想，但没有缩短这个全Selmer缺口。不能把first MW行、某角色单位或上层类群的下界当所需上界。
 
 R255的一个共同I_p由高度O(1)的实际Robert单位构造，两原ξ_d(I_p)仍位于中心old involution的不同整直和块。需要新算术限制整个usual excess或真正几何首项，而非继续变换同一个未定首位；范数原像γ与I_p代表没有由输入height获得界。
+
+R257已给全部大study p上的实际六维usual-BK群与原usual Selmer的整同构，B/W两补项在cofinite p完整消失。它保留全部原C_d，未给独立upper；fixed classical CH²只投MW。split ordinary四selection不可在双B scalar/tracefree上假设直和；同一q辅助环类层的W有真实新增贡献，不能把地面rankzero当全tower消去。正在寻找能落在原excess的真实nonbalanced/critical几何类及全深范数关系。
 
 ## 原群与无穷素数
 
