@@ -36,11 +36,11 @@ replace('return {...wide,rawWeakWiener:',String.raw`const K=24,mw=4;
  if(wm[0]<=I(4)[1])throw Error('physical nonconstant conormal denominator');
  const jlower=div(one,mul(wm,rt(wm))),j0=div(one,mul(W0,rt(W0)));
  const metricFee=mul(jlower,add(deltaCoef,mul(wrnorm(cl),mul(div(I('1.5'),wm),deltaMetric))));
- let power=[one],series=[one],bin=one,qpower=one;
+ let termP=[one],series=[one],bin=one,qpower=one;
  const rat=scale(deltaW,div(one,W0));
  for(let i=1;i<=mw;i++){
-   power=timesPoly(power,rat);bin=mul(bin,div(I(-(2*i+1)),I(2*i)));qpower=mul(qpower,ratio);
-   series=plus(series,scale(power,bin));
+   termP=timesPoly(termP,rat);bin=mul(bin,div(I(-(2*i+1)),I(2*i)));qpower=mul(qpower,ratio);
+   series=plus(series,scale(termP,bin));
  }
  const next=mul(mag(bin),div(I(2*mw+3),I(2*mw+2)));
  const tailSeries=div(mul(next,mul(qpower,ratio)),sub(one,mul(I('1.5'),ratio)));
