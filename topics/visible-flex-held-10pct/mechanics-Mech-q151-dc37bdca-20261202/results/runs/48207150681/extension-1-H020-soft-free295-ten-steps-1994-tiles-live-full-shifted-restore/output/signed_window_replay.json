@@ -1,0 +1,62 @@
+{
+  "original_screen": "f52c59523ce83f79ba511d36e3f2b68d6c1d5f8285b65ceac29fd776f48cb04c",
+  "original_reference": "18802762767f802fe8d4a4bd7137f0506e8f6b2f342b01a146c913cb66766f1d",
+  "observed": [
+    {
+      "label": "compressive",
+      "change": {
+        "sigma0": 0.0,
+        "u0": 0.0,
+        "radius_mm": 0.0,
+        "radius_to_equivalent_active_disk": 0.0,
+        "g_sigma_sigma": 0.0,
+        "g_sigma_u": 1.3508745462319496e-15,
+        "g_u_u": -9.094947017729282e-13,
+        "sigma_bound": 0.0
+      },
+      "relative_metric": 2.457438394905791e-16
+    },
+    {
+      "label": "compressive_opposite",
+      "change": {
+        "sigma0": 0.0,
+        "u0": 0.0,
+        "radius_mm": 0.0,
+        "radius_to_equivalent_active_disk": 0.0,
+        "g_sigma_sigma": 0.0,
+        "g_sigma_u": 1.2290779846803593e-15,
+        "g_u_u": -9.094947017729282e-13,
+        "sigma_bound": 0.0
+      },
+      "relative_metric": 2.457109790854233e-16
+    },
+    {
+      "label": "tensile",
+      "change": {
+        "sigma0": 0.0,
+        "u0": 0.0,
+        "radius_mm": 0.0,
+        "radius_to_equivalent_active_disk": 0.0,
+        "g_sigma_sigma": 0.0,
+        "g_sigma_u": 1.8116865776215874e-12,
+        "g_u_u": 4.547473508864641e-13,
+        "sigma_bound": 0.0
+      },
+      "relative_metric": 6.114823466176639e-16
+    },
+    {
+      "label": "tensile_opposite",
+      "change": {
+        "sigma0": 0.0,
+        "u0": 0.0,
+        "radius_mm": 0.0,
+        "radius_to_equivalent_active_disk": 0.0,
+        "g_sigma_sigma": 0.0,
+        "g_sigma_u": 1.8118219961785772e-12,
+        "g_u_u": 9.094947017729282e-13,
+        "sigma_bound": 0.0
+      },
+      "relative_metric": 7.342094112792521e-16
+    }
+  ]
+}

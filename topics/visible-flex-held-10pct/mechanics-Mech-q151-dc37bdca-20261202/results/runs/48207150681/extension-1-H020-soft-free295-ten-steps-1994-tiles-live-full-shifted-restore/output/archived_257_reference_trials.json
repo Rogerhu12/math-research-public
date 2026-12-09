@@ -1,0 +1,19 @@
+{
+  "source": {
+    "archive_id": 15989447311,
+    "archive_name": "q151-extension-47629205235-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+    "archive_bytes": 47914,
+    "archive_sha256": "f76a0e59e81b31d07d1166067ff83bd8154180f91cb554cae5ff48a6e9b70c2c",
+    "run_id": 47629205235,
+    "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7"
+  },
+  "registered_member": {
+    "bytes": 532,
+    "sha256": "cacb9a60d37201e9226f36a76d104b449be91d8eac3331be6f189c2e824e6c9b"
+  },
+  "member_present_in_zip": false,
+  "events": null,
+  "accepted_state": "7b03539922e2d253e4254216e62f246bd9e0c29998b9ab76e0014dc7b85e47a5",
+  "gradient": "2d76b011f43a1eed64ed14ac9d887d472029c007e35434bdbb4bdaf142cecca2",
+  "projected_inf": 2.0588997147388704e-05
+}
