@@ -1,0 +1,8 @@
+{
+  "source_commit": "c2ddd163b83d9e7a8918139af19395859f26222d",
+  "retained_current_manifest": "results/runs/48374987218/extension-1-preserve-H080-fixed-free50-original-K32-and-K36-measured-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199522007,
+  "registry_sha256": "82843241d9c4c1dd50b35ccec1fcdb3b91927f4227145f2e23cbdd8d457c338f"
+}
