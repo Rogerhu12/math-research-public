@@ -27,3 +27,5 @@
 逐次分部在 p=3n+5/7 精确给 [v^n]P_s U^p=x₀⁻ⁿy_r/p^s；两符号坏主部各多两枚固定中心零。ordinary 原 parent 全迹也降为同类实际 Jacobi 根导数；两符号所有有限阶核在C(v)上线性独立并有O(N)行的非零block Hankel，未把单角零当整块秩亏。[完整证明](results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md)。
 
 实际同步：2026-12-09 20:47:21 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b6da06127491c6e47d8ceb6c87c5cde079b433fd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-09 20:47:24 UTC，Actions run 48401620962 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c2cf76ed77e9724acecd5dde0065e935b041debf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
