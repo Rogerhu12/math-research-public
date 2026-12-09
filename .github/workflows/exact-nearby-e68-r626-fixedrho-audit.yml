@@ -29,6 +29,7 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R626-a-finite-phase-reset-inside-the-height-margin.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R626-orbit-average-on-the-actual-locked-response.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-complete-fixed-temporal-beta-exponential.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R632-simultaneous-closed-constraints.mjs
       - name: Actual pull and immediate rule-difference gate
         env:
           GH_TOKEN: ${{ github.token }}
@@ -63,7 +64,8 @@ jobs:
           checks=[
             ('notes/2026-12-09-e68bc6c3-R626-a-finite-phase-reset-inside-the-height-margin.mjs','8b1fffeaa5a548029a204c7b377081e5de62d89e'),
             ('notes/2026-12-09-e68bc6c3-R617-complete-fixed-temporal-beta-exponential.mjs','024372d4c9ec42979f20ed362dad4768f7c4df91'),
-            ('notes/2026-12-09-e68bc6c3-R626-orbit-average-on-the-actual-locked-response.mjs','6bf3ea4db282acea948205cfc4dca144d2c3effe')]
+            ('notes/2026-12-09-e68bc6c3-R626-orbit-average-on-the-actual-locked-response.mjs','6bf3ea4db282acea948205cfc4dca144d2c3effe'),
+            ('notes/2026-12-09-e68bc6c3-R632-simultaneous-closed-constraints.mjs','a1546583be136c73332509af924b990944c7a4f6')]
           for path,want in checks:
               got=g('rev-parse','HEAD:topics/visible-flex-exact-nearby/'+path)
               print('E68_AUDIT_SOURCE',path,got,flush=True)
@@ -75,3 +77,4 @@ jobs:
           node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R626-a-finite-phase-reset-inside-the-height-margin.mjs
           node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R626-orbit-average-on-the-actual-locked-response.mjs
           node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R617-complete-fixed-temporal-beta-exponential.mjs
+          node topics/visible-flex-exact-nearby/notes/2026-12-09-e68bc6c3-R632-simultaneous-closed-constraints.mjs
