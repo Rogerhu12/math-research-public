@@ -384,3 +384,10 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 执行 `parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d_job.json`。原pure `read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py`（48398793…）的四个未来占位现只填真正503 archive、expected_execution、failure状态及13591 B小manifest；完整原样的plan/job与来源见[520绑定](results/source_receipts/actual_503_free265_saved_material_stop_and_original_reader_520_4f20805d.json)。纯读校验实际保存工作后才给新场，不补材料积分。
 
 较早runtime路径若为 `q151-immutable-full-checkpoint-location-v1`，按其original.ref/path读取完整Git正文，并核bytes/SHA256/Gitblob。例：`git show 66fc37de9074d06872f1fcbb14426a014b9eadb2:topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch472_root_runtime_incremental_checkpoint_4f20805d.json`。42份完整原文的定位见[520表](results/source_receipts/older_engineering_runtime_checkpoints_retained_in_fixed_git_520_4f20805d.json)。这些位置表不是新的数值结果，也不改变物理重现入口。
+
+
+## 521：直接继续十步/1994块与4192块
+
+H020按 `contact_H020_soft_free295_resume_ten_steps_and_1994_tiles_before_new_full_shifted_directions_4f20805d_job.json`：物理参数6563 B/a37f226d…，原504 worker6c595dea…及purec0140ce6…不改。received、direction_origin都指真正519的87940 B/34ab80e6…，parent_reader_request为ac10b0b4…；selector_origin仍498/3155f803…。当前i10方向4767623d…、两点4da1ae78…、work26770881…和selection_policy ade734b3…保留。之后无direction才用原完整模型及移位求解提议；CLI仍270分钟、4环、kernel-cache-mib=0。既有完整实测接受判据不变。
+
+H060按 `contact_H060_fixed_free80_F51_continue_saved_columns_and_4192_source_tiles_4f20805d_job.json`：4226 B/724283f3…参数只改continued为真实519 restore所指501档，原entry1b738…、registration642e…保持。CLI仍plan/cache/grid-dir/out及270分钟，原函数使用原配置；无新预算或矩阵策略。未来pure archive为空、previous严格519/af97b04f…，不能退到500或482。六件完整签名、真实归档和读回来源见[521收执](results/source_receipts/H020_ten_steps_H060_4192_source_tiles_521_4f20805d.json)。

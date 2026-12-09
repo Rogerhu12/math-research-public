@@ -1,19 +1,45 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 520,
+  "batch": 521,
   "jobs": [
     {
-      "name": "read-H080-soft-free265-saved-material-and-live-decisions-after-503",
-      "script": "read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+      "name": "H020-soft-free295-ten-steps-1994-tiles-then-full-shifted-directions",
+      "script": "contact_H020_soft_free295_new_directions_use_the_original_full_shifted_model_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free265_saved_material_and_live_decisions_after_the_503_continuation_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_resume_ten_steps_and_1994_tiles_before_new_full_shifted_directions_4f20805d.json",
         "--plan-sha256",
-        "a3af1272ab25d8592db65aaac78db22fae2f1eae694c4c4fd6290f3510f18d72",
+        "a37f226d03cf98e69643571c7c3f32227ad5ba01141287a46932dea8b398b53d",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H060-fixed-free80-F51-continue-saved-columns-and-4192-source-tiles",
+      "script": "contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_free80_F51_continue_saved_columns_and_4192_source_tiles_4f20805d.json",
+        "--plan-sha256",
+        "724283f378a0ec358d91a0e89ddefa14716d4eefcca0057f9ed5639ad6bccb3d",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

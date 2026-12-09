@@ -1,0 +1,186 @@
+{
+  "schema": "q151-root-incremental-checkpoint-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 521,
+  "previous_publication": {
+    "commit": "07a7fd1cdbbc50f8a3907444a00dcd631ae3cc9c",
+    "parent": "7a111b48f0dcacc07a351202e4ab7196e8ecf087",
+    "root_tree": "4b74bbe3b1a5726401ccec46c10910ff3b1d6953",
+    "current_head": "07a7fd1cdbbc50f8a3907444a00dcd631ae3cc9c",
+    "engineering_tree": "6505f0a9a93d1b64d7318df9c765a9d01ec35588",
+    "engineering_bytes": 198631477,
+    "files": 52,
+    "attempts": 1
+  },
+  "source_receipt": {
+    "path": "results/source_receipts/H020_ten_steps_H060_4192_source_tiles_521_4f20805d.json",
+    "bytes": 28720,
+    "sha256": "47234070069e8fd7c0715aa3d4f0c811b847c57f8885472e3bd21134c8d0e6ad",
+    "git_blob": "76d6d1e6d149e3b3aa14cc8bf3661a36917ce931"
+  },
+  "source_bindings": [
+    {
+      "path": "parameters/contact_H020_soft_free295_resume_ten_steps_and_1994_tiles_before_new_full_shifted_directions_4f20805d.json",
+      "bytes": 6563,
+      "sha256": "a37f226d03cf98e69643571c7c3f32227ad5ba01141287a46932dea8b398b53d",
+      "git_blob": "4081205f51336626df757df438b84652bdc7b749",
+      "fixed_commit": "90f6906be0444a1ab038701a303439df77eaf460"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_resume_ten_steps_and_1994_tiles_before_new_full_shifted_directions_4f20805d_job.json",
+      "bytes": 623,
+      "sha256": "8783f4b5e8773afc47190f46dc536cbd5dd5fdfe528ac8efa851551fc9773907",
+      "git_blob": "e5a0883d97e43630f85653d65aad4872f294e10f",
+      "fixed_commit": "90f6906be0444a1ab038701a303439df77eaf460"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_full_shifted_directions_after_ten_steps_and_1994_tiles_4f20805d_template.json",
+      "bytes": 1191,
+      "sha256": "e0f33e8898e788c969ec5ae40af7fb6c9a01e06f83f6e2fd70b1ea086d9466cc",
+      "git_blob": "385fd23499ead7bb29ad756ca448089249e07d00",
+      "fixed_commit": "90f6906be0444a1ab038701a303439df77eaf460"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free80_F51_continue_saved_columns_and_4192_source_tiles_4f20805d.json",
+      "bytes": 4226,
+      "sha256": "724283f378a0ec358d91a0e89ddefa14716d4eefcca0057f9ed5639ad6bccb3d",
+      "git_blob": "2f844517cb918190e65d6084446852d0cbac5e65",
+      "fixed_commit": "67d682d86d575f3507ba680356269ab69bba51cc"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_free80_F51_continue_saved_columns_and_4192_source_tiles_4f20805d_job.json",
+      "bytes": 546,
+      "sha256": "addb1d9ad75fbff7fe8fb5e3578b51ec97c981162c044c0bfe1ffba25eb11dea",
+      "git_blob": "6977a81a1a7ce28cb66d5d6bbedf54465e68b8b8",
+      "fixed_commit": "67d682d86d575f3507ba680356269ab69bba51cc"
+    },
+    {
+      "path": "parameters/read_H060_F51_after_continuing_the_saved_4192_source_tiles_4f20805d_template.json",
+      "bytes": 1410,
+      "sha256": "086f5157c40e4417a97e4a063456755cc84dc6f6da062dc7d07417231606dcba",
+      "git_blob": "e674aa439725a25833c22c58c9bc5940ba6b4556",
+      "fixed_commit": "67d682d86d575f3507ba680356269ab69bba51cc"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1410,
+    "sha256": "07970612625eae2b11a6e5e68651902c902fe99cbaa65c3edcbaa4690ff7e5fb",
+    "git_blob": "0ed360ee3a10d28a02a0181b3a81d222b8903e9d"
+  },
+  "documents": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99962,
+      "sha256": "da2c121b38c8210ee295bc1ce1fb4ba551668dff6d77b73bad7c6b0bd8a3d7f9",
+      "git_blob": "050ccca1a9dd2bd6d1efdc60bfdf2dfc2cb5a8b8"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 25512,
+      "sha256": "fe39fe8e24ba8dafe181d7c1c6de18d7bcb82b41a123f143682d2ea992cb010d",
+      "git_blob": "19890a73835a834b862049a627c7ac51fb817647"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 71027,
+      "sha256": "291b6b8b65a6b3442523b26fd79bb673a7f0ba67a582880024ecac1a879d0c9e",
+      "git_blob": "7aa6d2a240cff129ee6b962f706b28ddac74da64"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 62087,
+      "sha256": "214dfff08818e472571933bdd8c7ca13c9e1dd9434edb14f8a09cecd3841e677",
+      "git_blob": "5cb53b4e9d12a9833eb9a419c7d16a18e03e1e61"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 10935,
+      "sha256": "87d35f8b66f46f25c98221abfb584d6f459de2745fc01f7738547efdffd6604e",
+      "git_blob": "daddd461b7d210647c68b433a31120c91cd8fd78"
+    }
+  },
+  "report_protection": {
+    "protected_prefix_bytes": 60820,
+    "protected_tail_bytes": 4754,
+    "protected_image_references": 25,
+    "report_bytes": 99962,
+    "same_original_material": true
+  },
+  "H020": {
+    "actual": {
+      "path": "results/runs/48198843510/extension-1-read-H020-free295-501-current-and-minimum-measured-paired-work/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "bytes": 87940,
+      "sha256": "34ab80e6d431a499b05db60981bc26cb718a05c4d4de20962f969d8f8f53c8cc",
+      "git_blob": "db22747125586d2624096642c32ed87c14ba8771",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "proof": {
+      "path": "results/runs/48198843510/extension-1-read-H020-free295-501-current-and-minimum-measured-paired-work/output/H020_minimum_work_signed_history_readback.json",
+      "bytes": 19304,
+      "sha256": "12d83ea599bede6349ccd0e056e8780d435f876486676a5fec961067cf5839f4",
+      "git_blob": "f9365ef43849e0e5f8d5384681ac4fe4107aaefb",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "accepted": 10,
+    "residual": 0.00018427031034971958,
+    "pending_iteration": 10,
+    "done": 1994,
+    "total": 2218,
+    "remain": 224
+  },
+  "H060": {
+    "actual": {
+      "path": "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/actual_H060_F51_field_search_and_common_middle.json",
+      "bytes": 12980,
+      "sha256": "af97b04fd30d11a1ca98e2688a5466ade9a3f1009fb01f0e0480bfca52d3d35d",
+      "git_blob": "b242e555ff753f63e158b7aa1d085475c10e1b33",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "restore": {
+      "path": "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/restore_H060_F51_measured_search_and_field.json",
+      "bytes": 725,
+      "sha256": "bf5540bfed4b96ecbf678343eb67e46ed9e9a9484b2c824c1214c5d628999b6a",
+      "git_blob": "eeca84a583a5f7e119772164f8dc7e1e4dc2dd83",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "geometry_unchanged": true,
+    "saved_members": 52,
+    "exact_original_members": 51,
+    "done": 4192,
+    "total": 4436,
+    "remain": 244,
+    "current": null,
+    "accepted_nodes": 0
+  },
+  "rules": {
+    "source": {
+      "path": "results/runs/48067951205/extension-18-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "0e9395e0c6e35f476497a32393d9d695770faf4699866be491792226ad0d6587",
+      "git_blob": "a19cac50c0c5cf3ae89b649d04e168306d4fbae5",
+      "fixed_commit": "f28742046e6d412cdcb755b03b4cbc791e215874"
+    },
+    "public_pull": "2026-12-09T00:58:07.938438+00:00",
+    "private_pull": "2026-12-09T00:58:15.330668+00:00",
+    "readmes_unchanged": true,
+    "next_request": "2026-12-09T01:38:00Z",
+    "public_deadline": "2026-12-09T01:58:07.938438+00:00"
+  },
+  "native_retry": {
+    "time": "2026-12-09 01:01:41 UTC",
+    "error": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+  },
+  "next_windows": {
+    "rules_request": "2026-12-09T01:38:00Z",
+    "rules_public_deadline": "2026-12-09T01:58:07.938438+00:00",
+    "native": "2026-12-09T01:31:41Z",
+    "root_510_513_516_518": "2026-12-09T01:15:00Z",
+    "agent428_503": "2026-12-09T00:50:00Z",
+    "new519": "first real dispatch query after publication",
+    "shared_519": "2026-12-09T01:05:00Z",
+    "agent428_520": "2026-12-09T01:15:00Z"
+  },
+  "actual_execution": null,
+  "original_seven_plus_265_275_still_open": true
+}

@@ -396,3 +396,12 @@ R16实际public/private pull完成于2026-12-08 23:37:32.475660/23:39:38.437915 
 503/265实际Step7于2026-12-09 00:48:23 UTC以TimeoutError结束，10–12均成功，真实ZIP16235850611/983939 B/2bdfc9e6…；原manifest13591/7cc4433b…及STOP6195/5f7bcb36…已整读。末段是shared shells调用StreamedShell.evaluate的guard，不从动态编译行文本或文件名推出当前块数/受理步数。本批只派原48398793…pure，原物理入口、请求和读回实现不改。H060/501的4162/d0576b…STOP也实际确认Timeout，位于F51 register_material_work guard；其新源进度等519原pure。[实际来源与绑定](results/source_receipts/actual_503_free265_saved_material_stop_and_original_reader_520_4f20805d.json)。
 
 42份472–514间的本会话旧runtime检查点共300282 B已逐件核完整UTF-8原文、长度、SHA256及Gitblob，全文留在固定66fc37de9074d06872f1fcbb14426a014b9eadb2。原位置沿既有schema换23567 B小位置表；515–519及原已有位置表保持。只有过程记录位置更新，科学结果、数值脚本和25图引用不变。来源表计入后净释放255430 B，再扣本批其它小件；实际目录以发布回读计。[完整原位置](results/source_receipts/older_engineering_runtime_checkpoints_retained_in_fixed_git_520_4f20805d.json)。
+
+
+## 521：H020十步及H060真实4192块
+
+519两原pure已成功，实际小结果固定539f1bf52bd225e58f433bbd7176b8071e4fee68。H020的87940 B/34ab80e6…及19304 B/12d83ea5…证明读回来自真501档；八步、六步、四步前缀均保留，新增两步α=.5/1，当前共10步。r=.00018427031034971958未过2e-5，Π=.0038375380836280153 J，膜/弯=.00009288163213628853/.0036525990871740933 J；每指.30104407035/.30104407042 N、上矩−.00786467784156 N·m。i10原scaled_gradient方向及α[1,.5]两实点已1994/2218、余224，无决定。独立源与面网仍为空。本批先继续这一真实试点；仅未来缺失direction使用504已发布的原完整移位模型提议，受理仍靠实测功。
+
+H060实际12980 B/af97b04f…与725 B/bf5540bf…恢复对象严格承接500。两份7110 B清单逐件比52项，51项原字节/哈希全同，唯一材料累加器由3200到4192/4436，新增992、余244，owner不变。24几何、24自然列和整个geometry对象相同；current/response仍null、F51接受步0。原2.0489539217%中面空间门未闭，继续原1b738…入口、注册来源及270分钟；不启用之前只为零进度准备的预算或构造改动。
+
+R18实际公/私pull00:58:07.938438/00:58:15.330668 UTC，三README未变。终端01:01:41仍不可用；Actions接续保持。全部精确值和真实参数见[521收执](results/source_receipts/H020_ten_steps_H060_4192_source_tiles_521_4f20805d.json)。
