@@ -33,3 +33,9 @@ R1495 正式提交 **1d5a2858eb0b840cb108e1fdbf76b51c58cc55db**，formal blob `2
 现并行审查三个尚未登记的正面桥：① 固定原壳 private 理想的除法范数，把原有理函数整体精确接到同一 Robert 单位，付全部旧标和根单位；② 真 Robert 两根式降至首邻 Vélu 曲线的 old 标 Miller 函数，并在惯性辅助素数处保留精确 p-adic 余量；③ 原两个 raw theta 图的全部平移椭圆分量及其重数，继而控制无椭圆分量余截面的有限层 Fourier 分母。草稿尚在逐字交叉审计，暂不作已证或横向非零结论。
 
 最新已读的 Kim 2609.15328、Banwait 2609.08431、Calonge 2611.09192 均未给可直接代入的无穷研究 p 非零输入：分别仍要真实 derived Heegner/Mordell–Weil 比较、横向非零、或明确的非零/Sha 假设。新检索到 2611.38422 的摘要仅报 p<30000，有待核官方正文是否有可移用方法；不把有限名单算完成。
+
+### R1496：原Robert首导的惯性剩余、首邻同源与完整Miller乘积
+
+把真实(7)-平滑Robert两根式整下降到Bn=K(fp^n)Dn，保留c反号及全部χ权。联合Kummer满射与末层射线无交使辅助惯素ℓ可同时满足Frob=c、v_p(ℓ+1)=n恰好并独立指定两点的真实平移；norm-one圆上的单一幂剩余精确读取原d。首p循环同源的Vélu范数中每个未知归一常数逐s配对消去，继而用固定old点的Miller函数和真实τ(7)权得到−42倍比较。第一层的带i重数主除子经Weil互反给原首导的完整Miller乘积，未损失一个p次幂，所有旧标和指数保留。尚须证明该指定完整乘积对无穷研究p非幂，单项或primitive两点组合非零不替代它。[完整证明](results/R1496-the-marked-inert-robert-residue-and-its-first-isogeny-miller-formula.md)。
+
+实际同步：2026-12-09 07:09:33 UTC，Actions run 48249592905 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ce306c2ec1f02ccce767be665cd9bf82b2fa879c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
