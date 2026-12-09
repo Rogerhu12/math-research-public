@@ -75,6 +75,9 @@ def propose(grid,x,sh,cl,pairs,st,trust):
             add(cap.focal_row(d,sh,grid.B,j,side),1,-vals[j])
     for family in pairs:
         for it in family:add(cap.foot_row(d,sh,grid.B,cl,it),1,-it[0])
+    if hasattr(grid,"additional_rows"):
+        for v,kind,value in grid.additional_rows(sh):
+            add(v,kind,-value)
     X=sh["w"][:,0];dist=2*np.linalg.norm(X,axis=1)
     for j in high_sites(dist,ns,nu,1):
         u=X[j]/max(1e-14,np.linalg.norm(X[j]))
@@ -85,6 +88,9 @@ def propose(grid,x,sh,cl,pairs,st,trust):
     M=np.array([metric_rows[j][0] for j in small]);res=np.array([metric_rows[j][1] for j in small])
     masses=np.r_[.48*(1+(d.frequency/6)**4),np.full(d.nh,.15),[1e-7]*3]
     quad=np.diag(masses);quad[:P,:P]+=.24*(M.T@M)/len(M);q[:P]+=.24*M.T@res/len(M)
+    if hasattr(grid,"global_response"):
+        for row,value,weight in grid.global_response(sh):
+            q[:P]+=weight*value*row;quad[:P,:P]+=weight*np.outer(row,row)
     lim=np.r_[trust/(1+(d.frequency/9)**2),np.full(d.nh,.18)]
     lower=np.r_[-lim,0.,.993,10.075];upper=np.r_[lim,st["peak"]+.12,max(.998,shape_now+.01),max(10.09,st["diameter"]+.003)]
     Ar=sparse.vstack((sparse.csr_matrix(np.asarray(rows)),sparse.eye(P+3),-sparse.eye(P+3)),format="csc")

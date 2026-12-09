@@ -28,7 +28,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## C exact jet extension
 
-[保留的第16环面](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)已由48283957149独立回放至304时×3120材，真全时对半log .13640980、任共同张量有限下界.13556996；严格δmat>2.92052530、δE>1.13835084。[新宽负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)的2048末圈及完整二喷现作为整帽边界，正在一个周期位置场上联立真正可闭到平极的帽和自由径向度量。全闭三Gram、两号球与固定g精化仍待完成。
+[新宽肩整帽实物](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)：真实2048末圈六喷接到完整平极；物理屋面改造把焦68.27降到2.018。48291436721从该物收11个XYZ/径g联合非零步，独立log1.467114、焦1.311411、普通/异号1.132849/1.139172，点径10.029897。当前从这11步真系数续弱侧曲率、两轴全长与全三Gram。全闭管和1ppm尚欠；[此前第16环面](results/R940-the-independent-space-time-replay-preserves-the-sixteenth-world-and-resolves-its-entire-sampled-time-pair-lower-bound.md)已保种。
 
 ## D cap　Bour 闭环的全局共同度量
 
