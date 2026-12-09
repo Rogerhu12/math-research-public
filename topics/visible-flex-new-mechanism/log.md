@@ -83,3 +83,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 ## 2026-12-09 11:37:52 UTC — 保存的紧窗端线之后只发展新接段
 
 从48291602747的T1.1/1.15、q右分数1/4、左坡4两真中央输入发新κ控制；左log径长.5/.75，右.01/.02，6控制同时检两模齐次线与真正r/w/高度/焦。中央段不重算。端目标是共纯幂界面，还不是真平尾；所有新的曲率/高度都算入，暂不冒非线性闭物。
+
+- 2026-12-09 11:49 UTC，B从真367物+28材图连续38次改世界至405，独立两谱误.188038/.188738、焦.981591/.983641。[回执与固定g](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)；[短对数径窗多模精确传递](results/R940-any-finite-list-of-angular-height-transfers-can-be-matched-exactly-on-a-logarithmically-short-annulus.md)仅付有限模线性端接。

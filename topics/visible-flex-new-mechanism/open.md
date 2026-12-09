@@ -17,7 +17,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-[完整平极分量与软环真实恢复](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：同一已证厚回转g冻结，329物后将整个半径.589856887平分量接到非圆外帽，实际38物步。独立263×271整域谱误.206400/.211498、焦.990664/.997926、正流>.174944，整平极分量Gram≤7.67e−15。50物才有原连续全管、同相双宏；恢复外帽的整管与外区共同g仍欠。[Hu双模](results/R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md)已拼两端平尾的2、3线性核；[三个曲率矩与刚板倾斜](results/R940-the-three-curvature-moments-of-a-plane-projection-remove-the-flat-port-borders-and-the-radial-tilt-has-an-explicit-inverse.md)消有限输出边与径向一阶奇模，余整奇模非线性逆及同物宏管。
+[椭圆腰同一固定g的第405物](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md)：完整半径.589856887欧氏分量上Gram误3e−15。367物28次纯配准后新281×277点发现焦1.002592；收全该银行再改世界及材图38步，307×293全域独立谱误.188038/.188738、两焦.981591/.983641、正流>.050276。50物有连续全管与双宏，405物仍须另证全管及外环完整共同g。[Hu双模刚板分支](results/R940-a-two-frequency-annular-height-branch-has-a-truly-tilted-and-displaced-inner-rigid-plate.md)给长截参考的局部非零倾斜及位移，达标宏幅只在同一有限厚实体上才有效。[短径窗任意有限模精确传递](results/R940-any-finite-list-of-angular-height-transfers-can-be-matched-exactly-on-a-logarithmically-short-annulus.md)可把2、3同时接到真平尾，余高频、同物非线性支和几何代价。
 
 ## C exact jet extension
 

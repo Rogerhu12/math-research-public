@@ -28,3 +28,20 @@ Applying that donor directly to the old exterior left the local focal ratio as l
 Run `48288308584`, job `148248768737`, restored that last physical trial and applied 38 accepted world updates. Each compact world field has zero value and first and second derivatives throughout the complete protected component. After the focal violation decreased, the optimizer reduced the full tensor against the **same** fixed metric. The final two working tensor errors were $0.20636153,0.21138099$. An independent $263\times271$ grid gave $0.20639918,0.21149708$, focal ratios $0.99066365,0.99792506$, point-diameter ratio $0.99475595$ and offset support $>0.174944$. Its whole flat component gave a maximum Gram discrepancy of $7.67\times10^{-15}$. The world corrections are in artifact `16275321907`, 4844 bytes, SHA256 `f433b379621ae22426fa5956f8d15ffc434e54c22dc524f7eba9a5fe83256729`, trigger `011210bb276df81493c292ffd3620cdd2fd41c42`. The later changed exterior needs its own continuous reach certificate. The outstanding isometry problem is now on the exterior of the entire fixed flat component.
 
 The next request `499a2dd162b968a0065677d7f8e000631e572855` fixes this restored physical position, the constructed chart and every coefficient of the target metric. It composes only the separate comparison chart with explicit triangular diffeomorphisms that are identity on the protected component and on an open entrance strip. The global angular derivative of the angular shear and the global radial derivative of the radial shear have lower bounds from nonnegative cubic spline controls. These two bounds certify the degree-one maps, while price and geometry continue to be evaluated on whole material banks.
+
+
+## A new focal witness and 38 joint changes of the exterior
+
+On world 367, run 48290236877, job 148255490425, composed 28 comparison shears while retaining the constructed position and target. Trigger 499a2dd162b968a0065677d7f8e000631e572855, artifact 16276272892, 28555 bytes, SHA256 ac5cd3cb80664703c37dda128179d45d22ad18ac6721e095d7f48527140098c9. Independent $281\times277$ stations gave upper/lower ordinary Gram errors 0.20375776486/0.20584913779 and the second focal ratio 1.00259234081 on that unchanged world. The preceding independent bank had missed the violating point.
+
+Run 48291633138, job 148260322592, trigger 6c9464d0365b341c0f3701a190f246c578e777f1, retained those 28 actual maps, the complete Euclidean component and its surroundings, and the same frozen metric. The request joint-whole-outer-collar-world-and-transported-metric-after-28-true-shears-20261209/request.json and script r940_change_the_whole_soft_annulus_and_its_complete_triangular_registration_after_rechecking_all_focal_feet.py give the reconstruction. The physical fields combine broad radial splines and periodic angular functions with localized material supports. Each nonzero accepted change also composes the separate chart with a positive triangular map. Every candidate was evaluated on the retained banks including the new focal witness. After 38 accepted joint steps, world 405 gave the following independent $307\times293$ evaluation.
+
+| Quantity | Actual value |
+|---|---:|
+| Upper and lower ordinary Gram errors | 0.18803796420, 0.18873788931 |
+| Two signed focal ratios | 0.98159095144, 0.98364095267 |
+| Point diameter ratio | 0.99477255203 |
+| Minimum positive-flow support | 0.05027635806 |
+| Complete Euclidean component, Gram error | $2.998\times10^{-15}$ |
+
+Artifact 16279297160 is 18916 bytes, SHA256 4fc3ccc688599a4a4d686b4518cb273f5ef869e64cadfa40a1305f8a6e98c0dd. Its complete incremental state restores the 38 physical changes and all comparison maps. The geometric tests are still finite for this latest position. The continuous tube of world 50, the realization of the target by a different rotational reference, and the machine-scale error on the open flat component do not bound the full nonround metric residual.
