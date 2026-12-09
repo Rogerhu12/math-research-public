@@ -1,4 +1,4 @@
-name: Continue two resonant meridians and evaluate height compatibility in the physical cubic equation
+name: Certify the two-mode meridian and develop its finite cubic Euclidean positions
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -19,9 +19,9 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: checked-three-mode-meridian-domain
+          name: true-double-mode-cubic-height-meridian
           path: ${{ runner.temp }}
-          run-id: 48294081694
+          run-id: 48308508151
           github-token: ${{ github.token }}
       - name: Run the complete global frame and material-grid budget
         shell: bash
@@ -30,7 +30,7 @@ jobs:
           cd "$RUNNER_TEMP"
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          for p in ["fba218aeb7af2c2b1d28b38367624b38d7e7ce79","e519aaaf847ee3099ad68b170481c28d5b737b99","7a28f3294e371fb2619b0bf3d475407f351740d1","ca02b39da9f7c8484d4bd02b00087102d9101030","c8845794a09fd6c9dd55784f9985a9e635e21751"]:
+          for p in ["fba218aeb7af2c2b1d28b38367624b38d7e7ce79","e519aaaf847ee3099ad68b170481c28d5b737b99","7a28f3294e371fb2619b0bf3d475407f351740d1","ca02b39da9f7c8484d4bd02b00087102d9101030","c8845794a09fd6c9dd55784f9985a9e635e21751","5f70b1274a72bf97adc78a588a084351984a8748"]:
               b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
               assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
               for n,s in json.loads(b)['files'].items():
@@ -38,14 +38,4 @@ jobs:
                       assert pathlib.Path(n).name==n
                       pathlib.Path(n).write_text(s)
           PY
-          if [ "$LEVEL" = "0" ]; then
-              node --max-old-space-size=6750 r1485_native_two_odd_spectrum.js
-          else
-              node --max-old-space-size=6750 r1485_cold_radial_cubic_height.js
-          fi
-      - uses: actions/upload-artifact@v4
-        if: matrix.level == 1
-        with:
-          name: true-double-mode-cubic-height-meridian
-          path: ${{ runner.temp }}/two-modes-cubic-height-result.json
-
+          node --max-old-space-size=6750 r1485_certify_double_radius_and_develop.js
