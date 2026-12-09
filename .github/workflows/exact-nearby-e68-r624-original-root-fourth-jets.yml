@@ -66,19 +66,29 @@ jobs:
       - name: Download and verify the two original inputs
         run: |
           python - <<'PY'
-          import hashlib,json,os,time,urllib.request,zipfile
+          import hashlib,json,os,time,urllib.request,urllib.error,zipfile
           from pathlib import Path
           root=Path('root-core-inputs');root.mkdir()
           saved=Path('root-core-original-zips');saved.mkdir()
           records=[]
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,request,fp,code,msg,headers,newurl):return None
+          opener=urllib.request.build_opener(NoRedirect())
           inputs=[
             (16189166166,'c30eacd31a8603945b69d73cc048a2788c9237d9fad068b75ad942a0e09e3cf3'),
             (16202371315,'9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b')]
           for aid,want in inputs:
               for attempt in range(8):
                   try:
-                      request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(aid)+'/zip',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
-                      with urllib.request.urlopen(request,timeout=120) as response:body=response.read()
+                      request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(aid)+'/zip?e68_nonce='+str(time.time_ns()),headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+                      try:
+                          with opener.open(request,timeout=120) as response:body=response.read()
+                      except urllib.error.HTTPError as redirect:
+                          if redirect.code not in (301,302,303,307,308):raise
+                          location=redirect.headers['Location']
+                          if not location.startswith('https://'):raise ValueError('Non-HTTPS artifact redirect')
+                          # The signed artifact URL is fetched without the GitHub Authorization header.
+                          with urllib.request.urlopen(location,timeout=120) as response:body=response.read()
                       break
                   except Exception:
                       if attempt==7:raise
