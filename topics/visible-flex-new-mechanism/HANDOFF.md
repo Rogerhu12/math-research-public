@@ -31,6 +31,8 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
+[横截抛物圈](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)已由48432933528接过整负肩：同一开放腰类至ℓ=.2820016严格保持ρ=.284两焦余、2|X|<2.827004、正流>.0367874、欧氏支撑>.01686。终边完整；对正支撑正曲率补盘，只欠真实固定径规的标量Dirichlet解在整圈的Neumann迹等于X·V。腰角及外g可同变。名义谱延伸场在独立全帽焦2.6274，仍欠实体；任点同位置六喷61cb5a88/48433157676。
+
 [新全角负肩](results/R940-a-new-entire-negative-shoulder-exhausts-the-protected-circular-characteristic-interval-and-retains-strict-normal-geometry.md)在新手性腰上仅保凹片实际扫圆弧，48425862798的8192×1024有向域给ℓ=.282时真传播>.807687超过半座.795399；2|X|<2.819550，ρ=.284双焦与正流余>.0543968，腰两径材标>.85911468。成立于整负肩/腰。仍须其真实终圈与补盘全二迹、同一径g和整管。根正K解析非圆腰没有该真圆座。另旧179修复后独立焦.97723，真短GC整带数值Gram2.604e−7、整帽.153026；原171已付2463535焦/支撑正叶、16525498余，均不迁新母。[原手性负肩及C²正K圆座门](results/R940-the-chiral-seat-admits-a-complete-regular-negative-cauchy-strip-with-strict-local-normal-geometry-and-position-jet-gluing.md)。
 
 ## C exact jet extension

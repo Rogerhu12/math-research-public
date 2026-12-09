@@ -510,3 +510,5 @@
 
 - [第五闭球空间腰、全帽真实响应和严格像变](results/R940-a-spatially-closed-material-waist-on-the-fifth-sphere-supplies-nonrigid-loads-on-both-full-caps-and-a-strict-image-witness.md)。
 - [Γ20整圈同一极框的有向经长界](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
+
+- [整圈横截抛物出口和正帽的标量全边配对](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)。全腰开放类的真实实体推进、两号曲率与正支撑，整圈Dirichlet 和 Neumann 配对。
