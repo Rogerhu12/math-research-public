@@ -1,0 +1,8 @@
+{
+  "source_commit": "0b561660f6bd1c4a127ce9e3779ffdb82f2e7b34",
+  "retained_current_manifest": "results/runs/48239841748/extension-1-receive-rules-R25-JSON-from-original-successful-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3316,
+  "tracked_directory_before_bytes": 199371322,
+  "registry_sha256": "6d4df97d59ccc4599277ba9c2ddbda284c9a83670086f04de41670d43af5c9a8"
+}
