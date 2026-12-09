@@ -253,3 +253,5 @@
 - [同一77双帽曲面的径向单足给严格reach/$D_0<.07956$](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)，整时嵌入和同相两宏照旧。
 
 - [Γ20原腰、两肩与全软帽的同一闭C²球严格达到reach≥1.01、初径≤10.045003；全部98,368新远足组无余](results/R940-one-actual-negative-annulus-joins-the-exact-broader-product-waist-and-the-full-canonical-cap-with-all-position-two-jets.md)。
+
+- [在真实超限处增加控时并以每时28个可积世界协向量联合正张量](results/R940-cartesian_contact_covectors_release_the_failed_harmonic_torus_sections_and_reduce_material_error_at_small_steps.md)
