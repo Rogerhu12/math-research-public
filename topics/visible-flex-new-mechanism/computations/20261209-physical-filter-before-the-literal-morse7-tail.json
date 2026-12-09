@@ -1,0 +1,27 @@
+{
+  "decimal_precision": 400,
+  "arb_precision_bits": 256,
+  "cell_right_derivative_factor": "0.01",
+  "long_ramp_factor": "0.01",
+  "first_h": "0.09",
+  "high_scale": "0.0001",
+  "resistance_mass_product": "1",
+  "cell_count": 512,
+  "entry_blend_width": "0.08",
+  "terminal_constant_width": "0.000001",
+  "lambda7": "0.0000001",
+  "join_quadrature_panels": [
+    96,
+    192
+  ],
+  "terminal_cones": [
+    "0.8",
+    "0.9"
+  ],
+  "maximum_adjacent_log_contrast": 0.2,
+  "directed_entry_intervals": 4096,
+  "frozen_cap_parent_run": 48353947613,
+  "literal_morse_tail_result": "R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md",
+  "old_sharper_tail_geometry_run": 48351915304,
+  "scope": "Genuinely new finite smooth physical installation. Exact constant-w flow, actual positive endpoint germs including the sub-ulp Morse7 interval, separately directed complete new-tail geometry, and actual full finite field prices. No interval modal root, all-angular inverse or nonlinear completion is asserted."
+}

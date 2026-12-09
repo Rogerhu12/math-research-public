@@ -23,7 +23,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 [十三帽控实败](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)48353947613残差(.759854,−.234569)、h2.564118。固定其实际帽后，[首胞九log坡度实后继](results/R940-the-first-cell-slope-continuation-improves-but-does-not-match-and-a-wider-thick-closure-allows-a-new-finite-tail.md)48358216064/J148497217043/art16310273563接受两整步，残差(-.09265225,.000493981)，独立raw2.4500318/κ2.435025/H2.574942，仍未匹配；全部532候选/24拒绝真步已保。原frozen帽cut3.89577169026/29.2059032472不变。
 
-同文新完整闭合类R≤1.52/H≤2.553/κ≤2.49、r≥1帽高≤.01给reach≥.4/D<3.971。root正造512个真实有限物理层（h_n=.09/n²,H_n=1e−4 exp(1−√n)，正低/高平台与logS桥），保原cut端germ，接λ7=1e−7的字面Morse7余尾。须实价全部接头/场、核完整尾C2界；B协审该界。全j右逆/有限非线性及固定g闭族仍欠，线核不算完成。
+同文新完整闭合类R≤1.52/H≤2.553/κ≤2.49、r≥1帽高≤.01给reach≥.4/D<3.971。root已推512个真实有限物理层的独立native源/参数（r940_build_and_price_a_finite_physical_filter_before_the_literal_morse7_tail.py）（h_n=.09/n²,H_n=1e−4 exp(1−√n)，正低/高平台与logS桥），保原cut端germ，接λ7=1e−7的字面Morse7余尾。新native保每段真实germ（含亚ulp终接头）、常w台用精确传递，先连续有向封尾几何，再两格/两终锥实价全有限场。B正正式核原余尾全部二喷≤e^1100|f7|，不重旧尾计算。全j右逆/有限非线性及固定g闭族仍欠，线核不算完成。
 
 [此前本节全文及全部源/工件/末态](notes/2026-12-09-handoff-before-the-physical-finite-filter-installation.md)沿链保全；仅推进真实末物。
 

@@ -1,0 +1,68 @@
+name: Evaluate the actual finite physical filter before the literal Morse7 tail
+on:
+  push:
+    paths:
+      - '.github/workflows/actual-physical-filter-before-the-literal-morse7-tail.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual_physical_filter_before_morse7:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_build_and_price_a_finite_physical_filter_before_the_literal_morse7_tail.py
+            /topics/visible-flex-new-mechanism/computations/20261209-physical-filter-before-the-literal-morse7-tail.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_finite_tail_backward_and_compare_separated_positive_germ_joins.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_the_wide_first_morse_cell_and_its_actual_physical_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_actual_regular_polar_morse_tail_lines_with_physical_smooth_joins.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned exact and numerical runtimes
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: mpmath==1.3.0 python-flint==0.8.0 numpy==2.3.5
+      - name: Certify the complete new tail geometry and price the actual finite modal fields
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_build_and_price_a_finite_physical_filter_before_the_literal_morse7_tail.py');config=Path('topics/visible-flex-new-mechanism/computations/20261209-physical-filter-before-the-literal-morse7-tail.json');pins={}
+          expected=json.loads(r'''{"README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-new-mechanism/README.md":"54ea7190110fd3437ef032ea4d51363d401ac264","topics/visible-flex-new-mechanism/scripts/r940_price_the_full_finite_tail_backward_and_compare_separated_positive_germ_joins.py":"f6002e8417227f3f2073512da263fff1835c1f95","topics/visible-flex-new-mechanism/scripts/r940_compute_the_wide_first_morse_cell_and_its_actual_physical_tail.py":"9a9768db454dfa9b63258f96d843c0efa9fcd5d6","topics/visible-flex-new-mechanism/scripts/r940_compute_actual_regular_polar_morse_tail_lines_with_physical_smooth_joins.py":"0ab8554d147dec75ac32edea1d629ada6a85736f"}''')
+          for path in [source,config]+[Path(name) for name in expected]:
+              data=path.read_bytes()
+              actual=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(path)],capture_output=True,check=True).stdout.decode().strip()
+              assert actual==hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              if str(path) in expected:assert actual==expected[str(path)]
+              pins[str(path)]=actual
+          compile(source.read_bytes(),str(source),'exec')
+          out=Path('actual-physical-filter-before-morse7');out.mkdir()
+          began=time.perf_counter_ns()
+          identity=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],pins=pins)
+          (out/'input-identity.json').write_text(json.dumps(identity,indent=2)+'\n')
+          result=subprocess.run([sys.executable,str(source),str(config),str(out)])
+          receipt=dict(**identity,status='completed' if result.returncode==0 else 'failed',wall_ns=time.perf_counter_ns()-began)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_PHYSICAL_FILTER_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(result.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-physical-filter-before-morse7-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-physical-filter-before-morse7/
+          retention-days: 30
