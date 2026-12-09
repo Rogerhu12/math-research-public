@@ -2,7 +2,7 @@
 
 [单相整圈接帽](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)可直接借R300真座装片，免裸族逐阶全时闭合；全新物仍须连续管及同相双宏。48234780033两缩放帽各12步，64角末圈k差>.72，普通.9接缝Gram>7，128角未成；改短帽及双边配点。
 
-大幅变腰支有整管/双宏，余两共g环。[三转号真厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)的独立两作用、f′/U₂′/I₃同一有向根已证，D<6.785378、管≥.73，全偶n≥4无共振（尾n≥140，余68模全过），已有固定g四阶路。另一同经线八模/七阶数值联根，细网m7=−.002474，尚待极盘全g及同相全幅宏。
+大幅变腰支有整管/双宏，余两共g环。[三转号真厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)的独立两作用、f′/U₂′/I₃同一有向根已证，D<6.785378、管≥.73，全偶n≥4无共振（尾n≥140，余68模全过），已有固定g四阶路。若此两镜母在每个小相位都有统一宽真圆边弧，所有非轴时阶必零；这不排最终才保硬座的单相构造。另一同经线八模/七阶数值联根，细网m7=−.002474，尚待极盘全g及同相全幅宏。
 
 [静帽变成全时凹片族](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)还需同一裸球的周期等距流在R300的6.20开放圆座严格给s+τ。补区按此流，固定材料圆盘内按τ/300刚动凹片，在平开领拼成共同g*。原19+2的起始直径、整管和两标/惯量保证τ=3.99或4同相双宏；改帽须对新物保径与管和定理几何输入。无开座和实际凹片的单一S¹重排δE=0。根新的冻结GC芯首0层32768胞、末79层65536胞已各实际覆盖，中间1–78及全芯到真GC误差仍待证。
 
