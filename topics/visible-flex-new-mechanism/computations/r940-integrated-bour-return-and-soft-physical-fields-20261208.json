@@ -1,5 +1,5 @@
 {
-  "entry": "certify_linear_density.py",
+  "entry": "whole_endpoint_shift.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -581,24 +581,20 @@
       "topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_shared_intrinsic_density_in_the_certified_physical_harmonic_material_atlas_with_the_terminal_motion_witness_kept.py",
       "db9c3ac9cae67beec2e30b8c171c875cf5957287"
     ],
-    "complete_fixed_moment_area.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_match_the_whole_physical_torus_metric_by_unmeasured_linear_area_harmonics_while_preserving_all_forty_prescribed_complex_moments.py",
-      "7a5557989d6a09262cbd8a6d72ddc31e354f63ce"
+    "true_common_harmonic_jets.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_world_two_jets_at_common_positive_harmonic_material_labels_and_eliminate_the_complete_scalar_metric_with_the_correct_area.py",
+      "acd71472b5e9975d6a6609b1c9d0fe0f09a75e27"
     ],
-    "certify_linear_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_whole_positive_polynomial_area_density_and_gaussian_curvature_with_all_forty_actual_torus_moments_fixed.py",
-      "f0ac46050d8348ac266e6c3cdff7ae24e0b08056"
-    ],
-    "entire_intrinsic_density.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_curvature_and_positive_curvature_mass_of_a_periodic_common_torus_log_density_with_a_fixed_harmonic_tensor.py",
-      "768c5e4cf0f2e45879828d0edb48ed9c456799cd"
+    "whole_endpoint_shift.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_exchange_every_endpoint_translation_between_the_two_actual_torus_metrics_against_all_registered_motion_labels_with_free_positive_weights.py",
+      "0821a1512e51f4b1af1c023ddd42d4926f1d0bef"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Certify the complete intrinsic density, curvature and positive mass for each Fourier-moment constrained new metric",
+  "subject": "Exchange all 9200 endpoint material shifts against the actual full metric and both physical motion signs on the same torus images",
   "additional_previous": [
     [
       16179384245,
@@ -699,14 +695,6 @@
     [
       16234423242,
       "24775f8929566db52384d8611addb5b518e3f9e32506fd54809f39003104db7e"
-    ],
-    [
-      16234388470,
-      "3c6f0fb87d103d4444c17a54c2fdbb885cd77478d724d54f697558399696196a"
-    ],
-    [
-      16234978507,
-      "64500a8c318337c95b4c4c4622f19980474e361a3aac89b0f94804d47a1b0eab"
     ]
   ],
   "restore_members": [
@@ -804,10 +792,6 @@
     "actual-complete-local-torus-world-step-4.npz",
     "actual-selected-torus-density-and-all-measured-phase-moment-responses.npz",
     "whole-positive-bicubic-harmonic-registration-of-the-physical-returned-torus.npz",
-    "common-density-in-the-positive-actual-torus-harmonic-atlas.npz",
-    "actual-common-exponential-moment-roots-with-entire-curvature-and-registered-world-witnesses.npz",
-    "positive-linear-density-with-all-forty-harmonic-moments-1.npz",
-    "positive-linear-density-with-all-forty-harmonic-moments-3.npz",
-    "positive-linear-density-with-all-forty-harmonic-moments-4.npz"
+    "common-density-in-the-positive-actual-torus-harmonic-atlas.npz"
   ]
 }
