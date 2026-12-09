@@ -794,3 +794,7 @@
 ## R57.206：同两slot惯性递推与原五块分母格
 
 [完整证明](results/R57-two-hundred-and-sixth-supplement-the-two-supersingular-jacobi-recurrences-and-the-five-column-denominator-lattice.md)。Cartier给原h_(p+k)=k²C h_(k−1)及全p²低位；全深真实Taylor成本斜率1/(p+1)，首pole保留。所有X-shifts与共振筛给完整残矩；p>J单共振四列同线，负Smith长度精确。4-mode清分母Q*的leading为3J²logb/(4π²)。大b的full-matrix费用不作selected-minor下界，小b和原非零仍开。root全文读，关键首层经global独立推导。
+
+## R57.207：同一Bernoulli乘子与半阶乘算术修正
+
+[完整证明](results/R57-two-hundred-seventh-supplement-a-common-bernoulli-multiplier-and-half-factorial-arithmetic-correction.md)。同两原native测度以固定(B_n/n)^j核去掉移动b的cyclotomic lcm；全nonunit及Euler复原每列split总债O(J)。两个j的独立整数Mahler修正同用split factorial模格，均为½ Gevrey并保持四fixed pivots、同一J=O(L)非零原子式。惯性、Arch、u、整F_I及其ordinary份额在同一个子式上完整计账，现有粗预算仍未净赢。root全文读并直接核推导，无新增数值作为跨p证据。

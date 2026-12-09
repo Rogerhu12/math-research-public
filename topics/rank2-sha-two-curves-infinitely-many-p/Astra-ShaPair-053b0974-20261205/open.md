@@ -200,3 +200,7 @@ The complete one-column relative-ideal formula and full fixed-level trace are pr
 ## After R57.206: exact local costs still require a net bound
 
 The actual two-slot supersingular recurrence and first pole are proved. All original shifted rows have an explicit first normalized residue below p². The negative module at p>J depends only on the actual resonant coefficients, with an exact single-resonance formula. The reduced four-mode clearing factor still has quadratic logarithm in J; its main cost lies at p>J. A full-matrix denominator lower bound is not a lower bound on a selected nonzero minor. No extra Jacobi congruence follows from the two-tame-prime usual-group theorem without a comparison.
+
+### After R57.207
+
+The fixed Bernoulli multiplier and two integer Mahler corrections remove the moving cyclotomic denominator on the actual two original measures. Both corrected scalar sequences have half-factorial Archimedean cost and retain a common nonzero native minor. Its inert denominator share is still half-factorial; the whole row normalizer, its split share, the shifts and Gaussian u are included once on that same minor. Their present bounds leave positive S_I log J, even before the largest u cost. A further genuine arithmetic saving or an independent original first-moment input is needed; removal of the old lcm alone gives no contradiction.
