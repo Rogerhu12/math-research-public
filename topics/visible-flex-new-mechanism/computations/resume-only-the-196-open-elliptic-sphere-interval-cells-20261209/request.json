@@ -1,0 +1,10 @@
+{
+  "from_run": 48251012486,
+  "from_artifact": 16258896199,
+  "from_sha256": "6fe835781310e8b223c5e23f0c27da2c86cb717872eee44ed4fd1ba05bddc59b",
+  "previous_proved_leaf_count": 200022,
+  "uncovered_count": 196,
+  "disjoint_groups": 4,
+  "budget_per_group": 4500000,
+  "scope": "Restore field.txt and previously uncovered rectangles, preserve all preceding paid leaves and the already certified hard shoulder. Each job receives one disjoint subset and stores its exact remaining addresses."
+}
