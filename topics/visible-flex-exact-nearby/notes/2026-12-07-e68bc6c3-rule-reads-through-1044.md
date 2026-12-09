@@ -146,3 +146,15 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 原生actualpull 2026-12-09T20:25:51.176908+00:00，origin/main 7f998c330fd16c04e16f69311f2567f0e074fc87；local rebased HEAD bc3fda6ac162c265bdc6088642b8dc829ec321e1。两README逐blob核原同，无新差异。
 
 原生actualpull 2026-12-09T20:26:15.756758+00:00，origin/main 3dd93fbfe7d772aa27cf552ce972df98389700ad；local rebased HEAD eb16de3737744028ec4aa13ecb194d9420474550。两README逐blob核原同，无新差异。
+
+第一跳lemma新§6原Π354方程完整测试：源测C_aψ，另付f C_a(PχJ)全volume，保真正h角返a(I−Ca)(R_h/a)w；root/matching独立核恒等式、投影导数及sqrtκ范数。q-only返回不能代h，N_A弱界不能代全部线性source。
+
+原生actualpull 2026-12-09T20:26:36.267870+00:00，origin/main b7fda8586682ddd6087e638280b19da6ae06d048；local rebased HEAD b7fda8586682ddd6087e638280b19da6ae06d048。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:27:56.641812+00:00，origin/main 5494592581a778172639af08a929d56c5c5bd55d；local rebased HEAD 20a474615f9d7676c3e277bf1395801370521de9。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:28:26.180624+00:00，origin/main 093e9bc14a15e88feefa4d0963a5770d02933d54；local rebased HEAD f3d6a36cfa022d1fc99165b76f3e640b718307dc。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:29:06.172809+00:00，origin/main 28102444200f6bb4d0bdcccece6b0e19e6019c5f；local rebased HEAD 7a88cb71fe941d69cd7de3703f112f6caff1d4fe。两README逐blob核原同，无新差异。
+
+原生actualpull 2026-12-09T20:29:47.497918+00:00，origin/main b7394e0eb40148c29749467cfbf1c090f466dd21；local rebased HEAD c3d604a1854c5d26d834b348868bdf0f20570597。两README逐blob核原同，无新差异。

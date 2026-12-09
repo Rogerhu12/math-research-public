@@ -302,3 +302,127 @@ This verification reuses that already established data and does not
 repeat the original field solve. The new numbers price only the explicit
 test repair. The source and broken-test factors in (6), and every
 other original nonlinear term, retain their stated requirements.
+
+## 6. The repaired test for the actual projected equation
+
+The preceding repair can also be applied when the available equation is
+the original angularly projected one. This requires its own angular return;
+the whole weak Gauss certificate by itself is not the complete projected
+linear equation.
+
+Assume now that the permitted height is an actual C2 field with
+\(h(\tau,\cdot)\in E_{354}\). Use the same fixed matrix and, after
+the simultaneous sign reversal described in the local compensation note
+if necessary, let \(a=A_{\tau\tau}>0\). On the entire support write
+\[
+ a_-\le a\le a_+,\quad \kappa=a_+/a_-,\qquad
+ T=\Pi_{354}a|_{E_{354}},\quad C_a=T^{-1}\Pi_{354}a,
+ \quad Q=I-\Pi_{354}.
+\]
+Here \(C_a\) acts on the angular variable at each actual radial point.
+The letter \(C\) in (1) continues to denote the jump repair, not this
+projection. Let
+\[
+ L_Ah=\operatorname{div}(A\nabla h)
+       =a h_{\tau\tau}+R_A(h),\qquad
+ f=\Pi_{354}L_Ah,\qquad r_h=R_A(h)/a.
+\]
+The right hand side \(f\) must be the complete actual equation source.
+Forcing, potential, physical parameter columns, calibration, phase and
+nonlinear terms are retained with their actual signs and bounds.
+
+With the same \(w,P,J_i,\chi_i,\psi\) as in (1), the exact identity is
+\[
+ \boxed{\quad
+ \sum_{\mathrm{cells}}\int (L_Ah)w
+ =\langle f,C_a\psi\rangle
+   +\sum_i\int f\,C_a(PJ_i\chi_i)
+   +\int a(I-C_a)r_h\,w .\quad}                         \tag{7}
+\]
+To prove it, first use
+\(h_{\tau\tau}\in E_{354}\) and
+\(\Pi_{354}[a(w-C_aw)]=0\). These give
+\[
+ \int(L_Ah)w=\int fC_aw+\int R_A(h)(w-C_aw)
+\]
+on the open cells. The original height is C2, so its equation has no
+unaccounted radial interface distribution. The second integral equals
+\(\int a(I-C_a)r_h\,w\), since \(C_a\) is self-adjoint in the
+angular \(L^2(a\,d\theta)\) inner product. Finally substitute
+\(C_aw=C_a\psi+\sum_i C_a(PJ_i\chi_i)\).
+This is an identity for the original complete angular multipliers.
+No coefficient truncation or assumption on the size of the angular
+edge of \(h\) enters its derivation.
+
+Because \(a\) and \(\psi\) are continuous at the original interfaces,
+\(C_a\psi\) is also continuous there. It vanishes at the outer cuts.
+For \(k=\tau,\theta\), differentiation gives
+\[
+ \partial_k(C_a\psi)
+  =C_a(\partial_k\psi)
+     +C_a\bigl[(\partial_k\log a)(I-C_a)\psi\bigr].     \tag{8}
+\]
+This is the differentiated finite weighted projection, not a derivative
+of an interval error bound. Put
+\(\ell_k=\|\partial_k\log a\|_\infty\) and
+\(\ell=(\ell_\tau^2+\ell_\theta^2)^{1/2}\), using the true fixed
+coefficient derivatives. When the physical norm weight \(\omega\)
+depends only on \(\tau\), as in the original material chart,
+\[
+ \|C_a\psi\|_{H^1_\omega}
+ \le\sqrt\kappa\bigl(\|\psi\|_{H^1_\omega}
+                         +\ell\|Q\psi\|_2\bigr).       \tag{9}
+\]
+Indeed both the projection and its orthogonal complement contract
+the weighted angular norm, and
+\(\|(I-C_a)\psi\|_a\le\|Q\psi\|_a\).
+Combine (8) in the two derivative slots and the value slot, then
+compare \(a_-\) and \(a_+\). In particular the first term of (7)
+is a legal whole weak pairing. Formula (3) supplies
+\(\|\psi\|_{H^1_\omega}\), and the additional elementary estimate
+\[
+ \|Q\psi\|_2\le\|Qw\|_2+P_*R_0                       \tag{10}
+\]
+retains the actual angular edge of the broken test.
+
+Suppose \(f\), besides its whole weak norm \(\epsilon\), has actual
+volume density bounds on the repair strips. Put
+\[
+ F_i^{(2)}=\operatorname*{ess\,sup}_{\tau\in S_i}
+                       \|f(\tau,\cdot)\|_{L^2_\theta},\qquad
+ E_i=\|f\|_{L^2(S_i)}.
+\]
+In this formula the radial supremum is over the radial interval of
+\(S_i\). Since
+\(\|C_a z\|_2\le\sqrt\kappa\|z\|_2\), the second term in (7)
+has the complete price
+\[
+ \sqrt\kappa\sum_i P_i\|J_i\|_2
+       \min\left\{\frac{\delta_i}{2}F_i^{(2)},
+                          \sqrt{\delta_i/6}\,E_i\right\}. \tag{11}
+\]
+Use only the version whose volume hypothesis has been established.
+The first estimate integrates \(|\chi_i|\) radially; the second uses
+Cauchy--Schwarz and its exact squared integral. Stripwise values of
+\(\kappa\) can replace the common value in (11).
+An abstract \(H^{-1}\) bound alone still cannot price this correction.
+
+The last term in (7) can be kept as its actual signed quadratic form.
+A general complete bound is
+\[
+ \left|\int a(I-C_a)r_h\,w\right|
+       \le a_+\|Qr_h\|_2\,\|Qw\|_2.                    \tag{12}
+\]
+Weighted orthogonality first replaces the two arguments by their
+weighted complements; each weighted complement is no larger than the
+ordinary angular complement in the weighted norm. Cauchy--Schwarz
+then gives (12). This return involves \(R_A(h)/a\). The separately
+certified return for either known test \(R_A(q_1)/a\) or
+\(R_A(q_3)/a\) cannot be substituted for it.
+
+Equations (3), (9), (11) and (12) therefore price every term in (7)
+under their stated hypotheses. A finite spectral split or the actual
+signed height can improve (12), but its entire angular return must
+remain. The identity supplies the missing legal use of the first test
+with the original projected equation; it does not assert that the
+resulting numerical nonlinear budget is below its required gate.
