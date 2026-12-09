@@ -1,0 +1,70 @@
+{
+  "maximum_retained_start": 1.05,
+  "maximum_seed_focal": 0.97,
+  "maximum_seed_Gram": 2e-7,
+  "maximum_seed_normal_compatibility": 0.00002,
+  "new_tail_end": 1.8,
+  "relative_tolerance": 1e-9,
+  "absolute_tolerance": 2e-12,
+  "maximum_meridian_step": 0.0003,
+  "maximum_numerical_focal_before_stop": 0.995,
+  "saved_meridian_intervals": 32,
+  "seconds_per_new_resolution": 1800,
+  "actual_source_artifact": {
+    "run": 48280868169,
+    "id": 16272032396,
+    "archive_sha256": "71e17c79bb95bb7ecca76ff91336e72dae3f17896306ad762959d21bf97a782c",
+    "members": {
+      "world": {
+        "name": "actual-new-arclength-smooth-negative-collar-4096.npz",
+        "sha256": "0582b8ccd6d864b2fff088ca35cd9159beadcb967bc4d9ba01223170306c808c"
+      },
+      "history": {
+        "name": "actual-new-arclength-smooth-negative-collar-4096-history.json"
+      }
+    }
+  },
+  "new_negative_controls": [
+    {
+      "tag": "k008_d005",
+      "target_negative_K": "-2/25",
+      "ramp_length": "1/20"
+    },
+    {
+      "tag": "k008_d015",
+      "target_negative_K": "-2/25",
+      "ramp_length": "3/20"
+    },
+    {
+      "tag": "k004_d005",
+      "target_negative_K": "-1/25",
+      "ramp_length": "1/20"
+    },
+    {
+      "tag": "k004_d015",
+      "target_negative_K": "-1/25",
+      "ramp_length": "3/20"
+    },
+    {
+      "tag": "k0015_d005",
+      "target_negative_K": "-3/200",
+      "ramp_length": "1/20"
+    },
+    {
+      "tag": "k0015_d015",
+      "target_negative_K": "-3/200",
+      "ramp_length": "3/20"
+    },
+    {
+      "tag": "k0_d005",
+      "target_negative_K": "0",
+      "ramp_length": "1/20"
+    },
+    {
+      "tag": "k0_d015",
+      "target_negative_K": "0",
+      "ramp_length": "3/20"
+    }
+  ],
+  "scope": "Eight new radial curvature tails on exactly one actual saved full 4096-angle circle. No upstream PDE replay. Keep K nonpositive; all state components and actual physical jets retained. Finite trajectory gates do not prove a closed carrier or full normal tube."
+}
