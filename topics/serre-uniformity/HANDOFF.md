@@ -12,16 +12,20 @@
 
 ## 最近完成
 
+- [2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows](notes/2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows.md)：同一β、同一cubic cuspidal表示及两指定C-parity，Pries–Ulmer已证明的p-only frame给pPβ=√−3ΣH_aS_a、Qβ=±Σ_xS_((x³−3Dx)/(2D))。第一行的gcd交点含完整IV型与∞核对，转成固定W₁的Salié和；第二行的Fp quaternion反交换使坐标整数，Clausen平面三次为旧E_z的−4/3扭且0纤维恰2p+1，故全频率只有一个全局±。最终两行是同一W={Nw=−1}的B=ΣΘψ和C=ΣhΘψ，原G12理想恰(B,C)，等价两h=±1半环面和，再等价同一半上三个各(p+1)/6项的互不相交trace子集和E0、E1、E2不同时相等。正确标度T0=−3Hhat²/p=η(−1)C²，T1=B²；共同单位尚未证，不计G1排除或G12闭合。
+
 - [任深原Tate极的原840层p-split普通塔](results/R2119-an-infinite-ordinary-tower-split-at-the-coefficient-prime-in-the-original-division-field.md)，92e591c91d69a7ad051ba230aa420adb16f6769d：任真pole深s≥1，Q(E[840p^(s+1)])有无穷ordinary pro-p未歧塔且全部p位全裂；同场p-split class quotient rank≥m(p−2)−5。固定CM ray单位、随机循环商及marked GS；全构造tower的simple factors皆来自abelian底，不含G5指定二维型。未给绝对界。
 - **R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point**（已证明；指定点field结构，非G1排除）：[完整证明](results/R2119-ordinary-class-towers-in-the-hyperplane-fields-of-the-marked-mestre-point.md)。任原异常p>37及其K，若有两个真惰pole或一个真split pole，可在同一Mestre族取无穷twist C，使第一真点P₁在所选位primitive分量、own p及其余pole局部p可除。L=Q(C[p])上X=L(p⁻¹P₁)的平移群恰C[p]；对每条line H，M=X^H的ordinary p-class rank≥g(1/2−3/(p+1))−1（g=[L:Q]），满N时≥p²−2p，均越过GS而有无穷ordinary p塔。Chevalley后除去extended classes的商被p杀，故此为真p-rank而非仅类数指数。基域是真有理点的division field，不重计旧单惰pole Selmer商或原840-torsion塔；未提供G1/G5所需反向上界。
 - source audit f1ae037d9134130c1c40d25f53e17a0e9609c36f：2612.00111v2允许2的class-field断言反例X³−12X−14；奇level的Q√5 mod9 anti-ray由单位手算仍零。五像46185a1与两指定惰pole的同Mestre Selmer商648134f均已完整推；详细在前档。
 
 ## 正在继续
 
-auxiliary_orbits/root：G12两指定Cartan行在Pries–Ulmer真p-only坐标框架中已显式：pP=√−3 ΣH_aS_a，Q=±Σ_xS_(φ_D(x))、φ_D=(x³−3Dx)/(2D)。H用polynomial gcd与fixed W₁ sextic torus Salié给出；Q的integer坐标来自Fp quaternion反交换、Clausen cubic含0纤维。最后同一W={Nw=−1}两和B=ΣΘψ、C=ΣhΘψ，精确G12=(B,C)为unit。正确T0=−3Hhat²/p=η(−1)C²，T1=B²。坐标结论已独审待单独登记；共同单位仍未证，不用whole-G生成代替N轨。
+auxiliary_orbits/root：G12两指定Cartan行在Pries–Ulmer真p-only坐标框架中已显式：pP=√−3 ΣH_aS_a，Q=±Σ_xS_(φ_D(x))、φ_D=(x³−3Dx)/(2D)。H用polynomial gcd与fixed W₁ sextic torus Salié给出；Q的integer坐标来自Fp quaternion反交换、Clausen cubic含0纤维。最后同一W={Nw=−1}两和B=ΣΘψ、C=ΣhΘψ，精确G12=(B,C)为unit。正确T0=−3Hhat²/p=η(−1)C²，T1=B²。坐标结论已在上文完整登记；共同单位仍未证，不用whole-G生成代替N轨。
 
 height_recover：任K的Hasse小惰r使原首逃Frob²标量，可扩Z0到Z(T)，全部own型用p-local strict kernel；欲得真正未覆盖的原消费者。旧R1325已排固定D₂示例，R1927还排拟用移动d的偶pole例，均HOLD不计新覆盖；继续支付真实K、odd denominator以及全部其它pole相容。
 
 global：新真pole ray F与完整原torsion域的精确交草稿待root核；已付整体塔结构不强迫G5指定型。G1任D/U、普通类数、原分母及孤立大p，G2四Mordell增长单素指标，G5实际unit rows相消仍开放。固定Humbert/未付款general-type输入、四Mordell已自动兼容局部乘子都不重新计覆盖。
 
-本地推送前同步：actual git pull --rebase于2026-12-09T20:25:05.341753+00:00完成，已读origin/main提交e1e2bffb7e53e675acacc7d68dc451397f8f91e2；公根/题README blob核对无变。
+本地推送前同步：actual git pull --rebase于2026-12-09T20:30:24.604679+00:00完成，已读origin/main提交0f8075c3a2a9d6a015f9aeffa6ba8cd0a6169230；公根/题README blob核对无变。
+
+Mestre超平面塔已推a7ca6bd6f76fd8c540a836f371aa84c5e92bc5b7。私native的180秒pull超时未计成功，后台900秒窗口继续重试；小时规则以已成功的20:22:04Z Actions私回执保障。height拟用odd pole J=1728−2a²/q^p及精确R1927 K=−2另在核，前两被旧结论排的示例仍不计覆盖。

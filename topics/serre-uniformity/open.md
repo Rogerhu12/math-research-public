@@ -32,6 +32,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows**（已证明的精确坐标；G12仍开放）：[完整证明](notes/2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows.md)。同一β、同一cubic cuspidal表示及两指定C-parity，Pries–Ulmer已证明的p-only frame给pPβ=√−3ΣH_aS_a、Qβ=±Σ_xS_((x³−3Dx)/(2D))。第一行的gcd交点含完整IV型与∞核对，转成固定W₁的Salié和；第二行的Fp quaternion反交换使坐标整数，Clausen平面三次为旧E_z的−4/3扭且0纤维恰2p+1，故全频率只有一个全局±。最终两行是同一W={Nw=−1}的B=ΣΘψ和C=ΣhΘψ，原G12理想恰(B,C)，等价两h=±1半环面和，再等价同一半上三个各(p+1)/6项的互不相交trace子集和E0、E1、E2不同时相等。正确标度T0=−3Hhat²/p=η(−1)C²，T1=B²；共同单位尚未证，不计G1排除或G12闭合。
+
 **2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair**（完整源核对；不计新增覆盖）：[证明与核对](notes/2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair.md)。2612.00111v2 Lem7.13证明末段声称不存在的S3域由X³−12X−14直接反驳：二进Eisenstein、disc=1620、二次域Q√5、仅2/3/5歧、7处恰未歧二次。此只否定该class-field的额外2处步骤，未否定模曲线命题本身或Th7.14的两个奇level应用；后者的mod9反号ray类由ε⁸=21ε+13完整手算为零。旧完整六幂交域引用及新直接S4排除不依赖错误步骤。
 
 **2026-12-09-nonordinary-kolyvagin-source-boundary**（原文核对；不计新增覆盖）：[完整核对](notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md)。核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。

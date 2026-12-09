@@ -168,3 +168,8 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 任原异常p>37及其K，若有两个真惰pole或一个真split pole，可在同一Mestre族取无穷twist C，使第一真点P₁在所选位primitive分量、own p及其余pole局部p可除。L=Q(C[p])上X=L(p⁻¹P₁)的平移群恰C[p]；对每条line H，M=X^H的ordinary p-class rank≥g(1/2−3/(p+1))−1（g=[L:Q]），满N时≥p²−2p，均越过GS而有无穷ordinary p塔。Chevalley后除去extended classes的商被p杀，故此为真p-rank而非仅类数指数。基域是真有理点的division field，不重计旧单惰pole Selmer商或原840-torsion塔；未提供G1/G5所需反向上界。
 核验：root已核local primitive两分支、own p formal除法、good-after-L惯性、全部hyperplane ram计数、Chevalley的elementary quotient及GS解析不等式；亲读Yu Th1.1普通版与Schoof(3.2)。新结论单独推，不计原异常p覆盖。
 最新后备actual pull：run48167530304/job148630987526，公2026-12-09T20:15:53Z已读30542bdd1cb247207a76bb484a0c63302f7760a8，私2026-12-09T20:22:04Z已读56ccdaaa8be0f9c3b5e0fe3bc9d2b1e11b8ecb3e，三README blob无变。私QUEUE同一会话进行中已重新实读。
+
+2026-12-09 20:28:14 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows.md完整证明与五表同步。
+同一β、同一cubic cuspidal表示及两指定C-parity，Pries–Ulmer已证明的p-only frame给pPβ=√−3ΣH_aS_a、Qβ=±Σ_xS_((x³−3Dx)/(2D))。第一行的gcd交点含完整IV型与∞核对，转成固定W₁的Salié和；第二行的Fp quaternion反交换使坐标整数，Clausen平面三次为旧E_z的−4/3扭且0纤维恰2p+1，故全频率只有一个全局±。最终两行是同一W={Nw=−1}的B=ΣΘψ和C=ΣhΘψ，原G12理想恰(B,C)，等价两h=±1半环面和，再等价同一半上三个各(p+1)/6项的互不相交trace子集和E0、E1、E2不同时相等。正确标度T0=−3Hhat²/p=η(−1)C²，T1=B²；共同单位尚未证，不计G1排除或G12闭合。
+核验：root亲读Pries–Ulmer §7.2的已证index（不使用后续V1猜想），逐核两实际Cartan maps、norm与q-integral frame、所有IV/∞修正、两point map degrees、Fp quaternion整数、Clausen twist与0纤维、Galois唯一sign、Cardano norm shell。第一行projector漏1/p仅早期讨论中出现，正式发布前已双重纠正。无原p扫描。
+同步：前一Mestre theorem已推a7ca6bd6f76fd8c540a836f371aa84c5e92bc5b7；公最近actual pull20:25:05.341753Z已读e1e2bffb7e53e675acacc7d68dc451397f8f91e2，README无变。私native一次180秒超时未记为成功，正以后台900秒窗口重试；完整后备actual pull20:22:04Z已读56ccdaaa8be0f9c3b5e0fe3bc9d2b1e11b8ecb3e及进行中QUEUE仍有效。
