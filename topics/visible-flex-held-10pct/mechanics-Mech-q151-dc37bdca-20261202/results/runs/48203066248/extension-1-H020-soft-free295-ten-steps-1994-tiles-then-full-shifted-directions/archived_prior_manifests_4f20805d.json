@@ -1,0 +1,8 @@
+{
+  "source_commit": "39def8846c7c032849d567b39134e6685054a137",
+  "retained_current_manifest": "results/runs/48203066248/extension-1-H020-soft-free295-ten-steps-1994-tiles-then-full-shifted-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 23354,
+  "tracked_directory_before_bytes": 199038530,
+  "registry_sha256": "b449f770a04b9dfb1eb8af226b2eddba9cf3e7b17f4b3de3f0d642f08443f952"
+}
