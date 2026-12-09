@@ -1,0 +1,74 @@
+name: Reconstruct positive disk, signed shoulder and closed physical movie
+on:
+  push:
+    branches: [oscillator-6b811939-cubic-cold-20261209]
+    paths: ['.github/workflows/oscillator-6b811939-common-signed-ports.yml']
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        action: [reverse5, joint13]
+    steps:
+      - name: Read current repository and subject rules
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --no-checkout --single-branch -b main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules pull --rebase origin main
+          git -C rules log -1 --format='%H'
+          for file in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git -C rules show HEAD:"$file" > /dev/null; done
+      - name: Run the entire cold budget and report the small terminal receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLD_ACTION: ${{ matrix.action }}
+        run: |
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, sys, tempfile, urllib.request
+          REPO = "Rogerhu12/math-research-public"
+          
+          def oid(data):
+              header = b"blob " + str(len(data)).encode() + b"\0"
+              return hashlib.sha1(header + data).hexdigest()
+          
+          def fetch(key):
+              request = urllib.request.Request("https://api.github.com/repos/" + REPO + "/git/blobs/" + key,
+                  headers={"Authorization":"Bearer " + os.environ["GH_TOKEN"], "User-Agent":"oscillator-cubic-cold"})
+              with urllib.request.urlopen(request, timeout=90) as response:
+                  data = base64.b64decode(json.load(response)["content"])
+              assert oid(data) == key, key
+              return data
+          
+          manifest = json.loads(fetch("1929aae4a846c3f94e9a4a41f755d8f1c6b7a0bb"))["modules"]
+          with tempfile.TemporaryDirectory() as work:
+              folder = pathlib.Path(work) / "circle_front"
+              folder.mkdir()
+              packs = {}
+              for name, info in manifest.items():
+                  if "pack" in info:
+                      key = info["pack"]
+                      if key not in packs:
+                          packs[key] = json.loads(fetch(key))["files"]
+                      data = packs[key][name].encode()
+                  else:
+                      data = fetch(info["git"])
+                  assert len(data) == info["bytes"] and oid(data) == info["git"], name
+                  (folder / name).write_bytes(data)
+              mode = os.environ["COLD_ACTION"]
+              for key in ["c1f09f5f5607bb0c8b163f027666817740479d85","e96db13437bc5d1046a3b4e1c6e91614f63ec287","05eb725cfc7896351b66e3dcd8ccd386701e5492","3f0c24b37e3d2a313b6b193474988b9d403cde1f","4e22bf893d226f8725ebae6d3de2346fab540075","e2a55bdc530388a431850547da48868a8af3a2d2","c6ee619c3e74f1810519ffff5835a90077621317","95c87aa9723e0675fca3c6e1efdf46b058467fa0","b40e004569fe4004bc90a7a99f955a1d656b5544","5f7d86cf9f6b21b22ec22297b69e198e6ac31212","2491481aafdf8d0a6ac0232e4efa12a295cb59ff","8d2eed991ff9363eef38a53b0432ade2782143bd","ca7488374b9275820ab87bc04a899b58c8201f23"]:
+                  for name, code in json.loads(fetch(key))["files"].items():
+                      if name.endswith(".js"):
+                          assert pathlib.PurePath(name).name == name
+                          (folder / name).write_text(code, encoding="utf-8")
+              entry, action = "mixed_two_signed_budget.js", mode
+              print("Verified", len(manifest), "component identities before selecting", entry, action, flush=True)
+              result = subprocess.run(["node", "--max-old-space-size=7500", str(folder / entry), action], stdout=subprocess.PIPE)
+              if result.returncode:
+                  sys.exit(result.returncode)
+              print(result.stdout.decode(), end="")
+              print("stdout", len(result.stdout), hashlib.sha256(result.stdout).hexdigest())
+          PY
