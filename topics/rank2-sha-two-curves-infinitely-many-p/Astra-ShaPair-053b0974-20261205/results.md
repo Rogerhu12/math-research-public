@@ -447,3 +447,10 @@
 第140：真实普通[π]在同一t/X商有规范自反A/B模型，两个原旧轨的完整fixed-point/Hermite乘数为±π。完整M₂的所有旧Fermat商由同一个固定Z的四步整线性卷积替代，反射和二阶交叉项保留。全局divisor cocycle使每个真旧值及所有真旧点jets退到固定norm5函数Bβ=1+βX及实际旧点置换；n=p−1的局部逆只排固定例外。未把旧点jets直接替代原点截断或证明完整M₂非零。
 
 [完整证明](results/R57-one-hundred-fortieth-supplement-the-ordinary-frobenius-quotient-and-the-fixed-degree-five-old-orbit-equations.md)。
+
+
+## 第141补篇：原完整Mellin的固定五次自反函数
+
+第141：经真实[1+i]提升给x([α]P)/x(P)^Nα的固定自反Bα平方公式，保提升后的额外dyadic标与两个相反参数。两固定norm5同源的比值H在中心恰1，其完整unit Mellin级数是原级数乘常数项±4i的整单位，故真实理想相同。原M₂又等于这四个固定线性因子的全部原旧点高阶jets的确切p进极限，保所有阶乘、Igusa因子与nonunit余项。没有证明完整极限对无穷p非零。
+
+[完整证明](results/R57-one-hundred-forty-first-supplement-the-fixed-degree-five-reciprocal-functions-for-the-complete-original-unit-mellin-series.md)。
