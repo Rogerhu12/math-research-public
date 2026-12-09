@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-coefficient-prime-division-field-at-every-original-mordell-denominator-prime**（已证明）：[完整证明](results/R2119-the-coefficient-prime-division-field-at-every-original-mordell-denominator-prime.md)。对d=19,43,67,163、每个惰性p>37（两mod6类均许），固定CM A_d在真conductor-p环类域H的每个order p+1角色均有非零Heegner导数、MW multiplicity1及两互逆Sha分量有限。p处真实首层选定R=eZ_p[C]≅Z_{p²}，原重构F和CM参考的两mark都为同一eΛ的整基，比例实为Z_p×，无需ω/高度/平均阈。原prime-index B_r=Z^p每个真q|Z都迫整个参考eΛ的p-Sylow约化为0；仅依d,p,t的W_t、σW_t在其真实H剩余域同时p^t可除。上L_t=Q(A_d[p],M,B[p^t])两点联合division扩张恰p^{4t}，连同G_d除法后仍恰此度；自身CM两扭域的共同p分歧由交换子norm-one、Sah与O_M/p独立性亲付。r=p时每个真q（不限split）都须过实际有限Frob纤的p^-4（q split k）或p^-2（inert k）测试，固定兼容G除法数据后仍同份额；不将有限群比例当原q条件密度，也不声称所有真素无法同时通过。
+
 此前完整页面保存在[2026-12-08-open-before-phase_plane.md](notes/2026-12-08-open-before-phase_plane.md)；未付量词均保留。
 
 **R2119-the-actual-cubic-phase-excludes-a-shared-auxiliary-rotation-field**（已证明）：[完整证明](results/R2119-the-actual-cubic-phase-excludes-a-shared-auxiliary-rotation-field.md)。Kp=M且p超过旧R2054/55绝对阈时，真phase H=M(∛Δ)=M(∛J)非平且H∩Dp=M。任另非满ℓ>37、ℓ≡5(6)，全部pℓ标记返回原B后的M-span若有Dp不变量，必Kℓ=M、Dp∩Dℓ=M及Dℓ∩DpH=Hℓ为S3；原裸共同S3三轨的整个descended span实际为0。原因phase不在DpDℓ则一统一非平CM角杀全部不变量；若裸交S3而phase补入，会强D18/C9商，与两端min v3(r+1)=1矛盾。ℓ亦过旧阈时Hp,Hℓ,H必须为三条不同线的C3²真mixed plane，χℓ=χp^aκΔ^b且a,b=±1；不混同已排六幂tower的二、三层plane。唯一余型三轨经phase descent只给每p-line一条M-line、单辅助每χ multiplicity≤1；与原Yχ的独立性仍须另证。无高度、整性、支撑或ω限制；这是严格减少实际辅助余支，未排原孤立大p。

@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：selfp_kummer
+
+**R2119-the-coefficient-prime-division-field-at-every-original-mordell-denominator-prime**（已证明）：[完整证明](results/R2119-the-coefficient-prime-division-field-at-every-original-mordell-denominator-prime.md)。对d=19,43,67,163、每个惰性p>37（两mod6类均许），固定CM A_d在真conductor-p环类域H的每个order p+1角色均有非零Heegner导数、MW multiplicity1及两互逆Sha分量有限。p处真实首层选定R=eZ_p[C]≅Z_{p²}，原重构F和CM参考的两mark都为同一eΛ的整基，比例实为Z_p×，无需ω/高度/平均阈。原prime-index B_r=Z^p每个真q|Z都迫整个参考eΛ的p-Sylow约化为0；仅依d,p,t的W_t、σW_t在其真实H剩余域同时p^t可除。上L_t=Q(A_d[p],M,B[p^t])两点联合division扩张恰p^{4t}，连同G_d除法后仍恰此度；自身CM两扭域的共同p分歧由交换子norm-one、Sah与O_M/p独立性亲付。r=p时每个真q（不限split）都须过实际有限Frob纤的p^-4（q split k）或p^-2（inert k）测试，固定兼容G除法数据后仍同份额；不将有限群比例当原q条件密度，也不声称所有真素无法同时通过。
+
+根全文核20753字符源，既有Heegner比较§§1–3、normal-basis及own-prime首项全文接口逐一核实；直接回原Nekovář Th3.2的CM二次域例外及Cai–Chen–Liu(*)/Th1.1，2、3惰且level指数偶、H在3不分歧，假设均付。两mod6归一以同一j=(-4x/d)^3支付；非p可除使用真实好约化p′残群与depth1，并不以秩1代替整基。norm-one产生O/p代数，含split product情形；三点全Kummer独立后才声称固定G数据仍满度。r=p的平方Frob测试分别算Hom(T,V)固定维4/2，不误用Chebotarev给原有限素因子分布。global及auxiliary交叉全文/关键段审阅通过；完成仍需排全部真素同时通过及一般原输入。
+
+本次实际同步：run48167530304/job147996471899 actual git pull --rebase：公2026-12-09T02:31:57Z已读bbc2f90dddb08b3906972ff456bb5fe8fdd2670c，私2026-12-09T02:37:21Z已读ffe25b6c5dc7c4ee6f229a5ca3337a29ab3d82ec；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
