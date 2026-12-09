@@ -1,0 +1,8 @@
+{
+  "source_commit": "9d2737539cd6a5c69ccc09c09d05329ba691fbbb",
+  "retained_current_manifest": "results/runs/48350524652/extension-1-read-H080-sync657-full-W-and-saved-arrays-with-preserved-geometry/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3936,
+  "tracked_directory_before_bytes": 199305164,
+  "registry_sha256": "1860d95b158a967ffff0aff21eb8869790c3a24255b323cfb120babc5ca40e06"
+}
