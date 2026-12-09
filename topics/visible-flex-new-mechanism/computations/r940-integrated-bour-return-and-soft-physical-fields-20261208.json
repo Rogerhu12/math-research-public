@@ -847,14 +847,14 @@
     ],
     "point_scale_terminal_curvature.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_separate_point_curvature_from_global_normalization_uncertainty_on_the_remaining_changed_terminal_cells.py",
-      "a3db47e15a03bab42a418326c0977cac4b540e3f"
+      "030ab7de24c10f1d4d0f48bdf06d5abf9f1033df"
     ]
   },
   "previous": [
     16261047503,
     "bfe85fa7ca5a9c8088e3715abda6b6c80d9f3ae58055e2b58ae2c91cfbc67a89"
   ],
-  "subject": "Only the remaining 1213 signed terminal cells, separating true lower-radius point violations from uncertainty in the global normalization integral",
+  "subject": "Continue the same remaining endpoint addresses using a directed square root covering zero at coincident curvature eigenvalues",
   "additional_previous": [
     [
       16261019652,
