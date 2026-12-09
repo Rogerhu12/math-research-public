@@ -6,11 +6,11 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-此前完整页面保存在[2026-12-08-GAPS-before-compact_gaussian_content-297f422a9ea4.md](notes/2026-12-08-GAPS-before-compact_gaussian_content-297f422a9ea4.md)；未付量词均保留。
+此前完整页面保存在[2026-12-08-GAPS-before-mordell_same_index_closure-ef09f9704877.md](notes/2026-12-08-GAPS-before-mordell_same_index_closure-ef09f9704877.md)；未付量词均保留。
+
+**R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences**（已证明）：[完整证明](results/R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences.md)。四固定Mordell序列的全部同指标B_p=Z^p>1终于排除，含先前惰ℓ及所有own-p digit余支。对任固定r/p≤D，旧统一污染集S在避开固定q·#M(F_q)·6的u|n上逐位锁定vV(uG)=(u/3)vV(G)，类数1给V(uG)≡±V(G)^(u/3)；它不能为±1。旧有限点重建与divisor-gap于是给gcd(n,ord_pG)≤C_d,D；四指定生成元的d处非cube又消去负号，精确uG=(u/3)G modp。互补因子#M(Fp)/gcd(#M(Fp),6n)≫√logp，r=p惰支及r=2p+1等真非对角固定比例支排，split对角由旧r≫p logp排。任意指标m若P⁺(m)=p，也由真q>p及形式群原valuation回送B_p而全部排。一般r≠p的小gcd余支、r/p任大及变化原数据仍未完成。
 
 **R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index**（已证明）：[完整证明](results/R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index.md)。在实际0<J<1728的非挠Gaussian标记上，完整有理除数m必奇，先行值也在同一有界实区间；非整先行值的原pole精确d_q=b_q+4v_q(m)，故logdenJ≥m²(NlogQ_N−4logm−C)。整先行值只余1至1727；固定[J]₃用共享平方/四次类及genus2 Faltings排尽，变立方类保留。四固定Mordell正J支利用真q>r及m_I=o(r)，得m_I²(Nlogmax(Q_N,r+1)−C)≤6r²ĥ(G)+O(1)，扩展p本原范围至r=o(p^(3/2)√logp)。另任大奇素ℓ|m均有互异真新pole q_ℓ>ℓ、Sbar精确阶ℓ；ℓ=P⁺(m)给4Nlogmax(Q_N,ℓ+1)≤ℓ²ĥ_I(J₀/1728)+C，首次包含Gaussian惰性独立指标，允许p∤m及双p本原。H≪p²logp下非整源迫m≪√p，有限整源只余有界因子乘至多一个大惰性素数；不宣称后支排空。
-
-**R2119-the-full-odd-rational-content-of-the-original-gaussian-point-and-the-finite-denominator-of-its-invariant**（已证明）：[完整证明](results/R2119-the-full-odd-rational-content-of-the-original-gaussian-point-and-the-finite-denominator-of-its-invariant.md)。任有理 quartic Gaussian twist 的非挠 R、每个literal有理除法R=[n]S，绝对有效 n²≤A(1+logden(1728x(R)²/d))；并界全部odd free content。独立于Cartan/缺角色，归一到degree≤4固定y²=x³−x；finite pole单调与固定环面两case先界h(S)，再按Bosser–Surroca/David明确两点/period参数得界。n≥2且logD=O(n²logn)时H−logD=O(log⁹n)；n=1 recovery不成立，正文明确剔除并处理其余有限小n。连同旧M腿，任何原整J或logD=o(p²)的两个真标记最终均p-primitive；p11 own-unit因而无需extra primitive前提即有规定参考上的ordinary full4、pD全split。odd倍还保持原J四次类，真实positive U₄=∏q^(v_qJ mod4)整除小Gaussian先行，给H/finite单腿logU₄门，含squarefree numerator漏掉的q²块。类群非零本身仍非原p排除。
 
 ## 2. 仍须证明的原命题
 
@@ -21,6 +21,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 原K=M输入的2/3局部号不同时，已由[规定的奇数极点集](results/R2119-an-odd-set-of-original-poles-from-the-local-squareclasses-at-two-and-three.md)排整J，并把全部真实N压到同一d所给gcd(q²−1)、M部分gcd(q−χM(q))。仍须处理两号相等、B为空或全部指定q随d增长的原曲线；这不是绝对p界。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。 [真实6p中央符号核对](results/R2119-the-actual-full-six-marking-preserves-negative-central-signs-for-four-fixed-cm-comparisons.md)已证加入原2/3标记后的所有自对偶因子仍负号，不能靠该线性Jacobian路线取得中央非零商；这不限制实际正秩或其导数，仍须新的原点关系。
+
+四固定序列的同指标现已由[系数与指标不相同定理](results/R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences.md)全部闭合：充分大p时B_p不是非平凡p次幂，且任意指标m的P⁺(m)=p亦排。任固定r≤Dp还有gcd((r±1)/6,ord_pG)≤C_d,D及准确三阶号剩余式；原先同指标的素ℓ/2ℓ、惰ℓ和c∉{0,1}不再是开放任务。仍须处理r≠p符合这些限制的完幂，特别r/p任大；此闭合不替代变化(k,[J]₃)的全量词。
 
 **G3：原half与全部真实大支撑。** 共M双平方任一有理half的原J=−432(u/v−v/u)²，现可把同一曲线全部不同Cartan域的实际p^g层合为m，真u=a^(2m)、v=(XY)^(2m)且q²=1(modm)。[完整混合层证明](results/R2119-simultaneous-traces-modulo-sixteen-and-strict-squarefree-support-of-the-original-half.md)给sf(a)≥C m^(8+c)、sf(X),sf(Y)≥C m^(4+c)、sf(ab)≫m^(16+c′)；a的常数有效，两ordered factor的nonsquare分支亦有效，square分支保留旧DG有限性的无效常数。原单p、3|N时还得sf(b)≫p^(16+c1)、max(a,b)≫p^(72+c1)。a=1、a平方与shared-unit的退化支已排。仍须控制任大N与这三个同时增长的sf支撑、3∤N以及根本未被迫有half的原输入。必要下界不能推出不存在，也不能把端点幂误作未达到的Galois层；G3仍未闭合。
 

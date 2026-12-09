@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences**（已证明）：[完整证明](results/R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences.md)。四固定Mordell序列的全部同指标B_p=Z^p>1终于排除，含先前惰ℓ及所有own-p digit余支。对任固定r/p≤D，旧统一污染集S在避开固定q·#M(F_q)·6的u|n上逐位锁定vV(uG)=(u/3)vV(G)，类数1给V(uG)≡±V(G)^(u/3)；它不能为±1。旧有限点重建与divisor-gap于是给gcd(n,ord_pG)≤C_d,D；四指定生成元的d处非cube又消去负号，精确uG=(u/3)G modp。互补因子#M(Fp)/gcd(#M(Fp),6n)≫√logp，r=p惰支及r=2p+1等真非对角固定比例支排，split对角由旧r≫p logp排。任意指标m若P⁺(m)=p，也由真q>p及形式群原valuation回送B_p而全部排。一般r≠p的小gcd余支、r/p任大及变化原数据仍未完成。
+
 此前完整页面保存在[2026-12-08-open-before-compact_gaussian_content-248d46d019b8.md](notes/2026-12-08-open-before-compact_gaussian_content-248d46d019b8.md)；未付量词均保留。
 
 **R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index**（已证明）：[完整证明](results/R2119-the-full-gaussian-content-on-the-bounded-real-component-and-an-independent-inert-index.md)。在实际0<J<1728的非挠Gaussian标记上，完整有理除数m必奇，先行值也在同一有界实区间；非整先行值的原pole精确d_q=b_q+4v_q(m)，故logdenJ≥m²(NlogQ_N−4logm−C)。整先行值只余1至1727；固定[J]₃用共享平方/四次类及genus2 Faltings排尽，变立方类保留。四固定Mordell正J支利用真q>r及m_I=o(r)，得m_I²(Nlogmax(Q_N,r+1)−C)≤6r²ĥ(G)+O(1)，扩展p本原范围至r=o(p^(3/2)√logp)。另任大奇素ℓ|m均有互异真新pole q_ℓ>ℓ、Sbar精确阶ℓ；ℓ=P⁺(m)给4Nlogmax(Q_N,ℓ+1)≤ℓ²ĥ_I(J₀/1728)+C，首次包含Gaussian惰性独立指标，允许p∤m及双p本原。H≪p²logp下非整源迫m≪√p，有限整源只余有界因子乘至多一个大惰性素数；不宣称后支排空。

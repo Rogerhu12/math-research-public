@@ -194,3 +194,8 @@
 在实际0<J<1728的非挠Gaussian标记上，完整有理除数m必奇，先行值也在同一有界实区间；非整先行值的原pole精确d_q=b_q+4v_q(m)，故logdenJ≥m²(NlogQ_N−4logm−C)。整先行值只余1至1727；固定[J]₃用共享平方/四次类及genus2 Faltings排尽，变立方类保留。四固定Mordell正J支利用真q>r及m_I=o(r)，得m_I²(Nlogmax(Q_N,r+1)−C)≤6r²ĥ(G)+O(1)，扩展p本原范围至r=o(p^(3/2)√logp)。另任大奇素ℓ|m均有互异真新pole q_ℓ>ℓ、Sbar精确阶ℓ；ℓ=P⁺(m)给4Nlogmax(Q_N,ℓ+1)≤ℓ²ĥ_I(J₀/1728)+C，首次包含Gaussian惰性独立指标，允许p∤m及双p本原。H≪p²logp下非整源迫m≪√p，有限整源只余有界因子乘至多一个大惰性素数；不宣称后支排空。
 核验与边界：主代理全文核对精确形式群深度、quartic惯性消去（含候选q=ℓ）、真有理二挠给q>ℓ、相同原点的pole保留及whole-content界。四固定M_d明确有(−3d,0)，其q>r不外推一般Mordell扭曲。有限1727源、变cube类与ordinary非零商仍按准确量词保留；无原p扫描。
 实际pull回执：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
+
+2026-12-09 14:49:40 UTC / Astra-serre-272e3495-20261206：results/R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences.md完整证明及接续记录同步。
+四固定Mordell序列的全部同指标B_p=Z^p>1终于排除，含先前惰ℓ及所有own-p digit余支。对任固定r/p≤D，旧统一污染集S在避开固定q·#M(F_q)·6的u|n上逐位锁定vV(uG)=(u/3)vV(G)，类数1给V(uG)≡±V(G)^(u/3)；它不能为±1。旧有限点重建与divisor-gap于是给gcd(n,ord_pG)≤C_d,D；四指定生成元的d处非cube又消去负号，精确uG=(u/3)G modp。互补因子#M(Fp)/gcd(#M(Fp),6n)≫√logp，r=p惰支及r=2p+1等真非对角固定比例支排，split对角由旧r≫p logp排。任意指标m若P⁺(m)=p，也由真q>p及形式群原valuation回送B_p而全部排。一般r≠p的小gcd余支、r/p任大及变化原数据仍未完成。
+核验与边界：主代理全文读新证明及旧divisor-gap、R1336，height独立核同一局地相位。固定坏位norm-one valuation零，非kernel3的simple zero与单位乘法保有符号深度，标量Frobenius使用原六标记保证。四个固定整数商用BigInt精确核v_d=1，余数8/39/11/130；无原p扫描。r=p+2属于旧split覆盖不重计，新增例取r=2p+1。全同指标已关，继续不等指标与全部原曲线。
+实际pull回执：run48167530304/job148375907310 actual git pull --rebase：公2026-12-09T14:29:56Z已读4df63433ac5709f10c7d7eacb23ecf362a2541fa，私2026-12-09T14:30:04Z已读5489df9e061f73c592c0e3cc401cd434c7933db3；根/题/私根README blob核对无变。
