@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1544 及已写完的补证，目标仍未完成。须证明同一条有理秩至少二的椭圆曲线，对无穷多个不同素数 $p$ 有整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族每次至少一条通过也足够。
+截至 R1548 及已写完的补证，目标仍未完成。须证明同一条有理秩至少二的椭圆曲线，对无穷多个不同素数 $p$ 有整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族每次至少一条通过也足够。
 
 此前全部缺口、准确归一及已排除的推理逐字保存在 [截至R1537的完整缺口页](gaps-through-r1537-20261209.md)，并沿其链接读取更早归档；当前所有未决命题都保留。原曲线 $D=E_{-648}$、$D'=E_{-200}$、$C=E_{225}$ 的有限个已证主部见 [open](open.md)，不能代替无穷不同研究素数。
 
@@ -199,3 +199,53 @@ R1536 在 $\pi_{1296}$ 上保留 $(-648,-2592)$、$(2500,225)$、$(-200,-180000)
 - R1494 的真实全局 Robert 导数及原严格 Mordell–Weil 线，其系数仍待跨 $p$ 非零。R1484 已证每个充分大 ordinary $p$ 的原 Mordell–Weil 混合高度非退化；这没有排除整个 compact Selmer 中额外的 Sha 方向，勿重复证明该较小高度结论。
 
 所有结论以整个通常主部为准；固定有限个已证素数、固定 $p$ 的辅助素数无穷、别的端点或别的角色非零，均未满足主题完成标准。原结果及全部证明见 [结果索引](results.md)；更细的未证命题见 [GAPS](GAPS.md)。
+
+
+## R1545–R1548：固定 unary 期间及原除点域的两种新接口
+
+### 固定全局序列的横向非零
+
+R1545 已把同一个固定 unary theta 截面的导数 \(u_k\) 与两种约化型的原判据逐层接好。ordinary 侧是真整两个 unary 测度及全部七参考；原 logarithmic moment \(A_p^{\rm ord}\ne0\) 等价整个通常主部有限。在无限的情形，每个正 \(k\equiv0\pmod{p-1}\) 被迫 \(v_p(u_k)\ge2(1+v_p k)\)。曲率给 \(u_{n+p}=a_pu_{n+1}\pmod p\)，但无条件非零的 \(u_{p+5}\) 不在此指定角，不能代替它。
+
+inert 侧从完整有限平坦壳得到唯一整差分解 \(F_*\)，其常数
+\[
+ J_p^{\rm in}=F_*(0)=-2N_p^U(0)/b
+\]
+精确是原期间；所有非零 torsion 轨平均因原 theta 稳定子相位自动为零。全层原截面满足
+\[
+ \mathcal H_m\equiv(-1)^{m+1}24p^mJ_p^{\rm in}[p^m]^*V^{(6)}
+                 \pmod {p^{2m}},
+\quad
+ \min(2m,\operatorname{cont}_p\mathcal H_m)
+          =\min(2m,m+v_pJ_p^{\rm in}).
+\]
+\(N_p^U(0)\ne0\) 与整个通常主部有限双向等价。真实 restricted interpolation 的端点为
+\[
+ N_p^U(0)=\lim_{a\to\infty}
+  \frac{p^{p^a-1}(p^a-1)!}
+       {b^{p^a-1}((p+1)p^a)!}\,u_{(p+1)p^a}.
+\]
+通常无限还迫 \(N_p^U(X)\in pX\mathcal O\langle X\rangle\)，包含已付第二位系数同余。**当前须证明一个原期间对无穷不同的研究素数非零。上述完整等价虽已消去额外分支和轨条件，仍未给跨素数结论。**[R1545](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
+
+### 仿射临界值的双边界与实际导子同余
+
+R1543 原有理正 \(A_n(1),A_n(2)\) 的函数方程、实际仿射 Kummer 角色和两个真实矩阵均已写全；不是任意 resolvent 的值。R1546 使用 integral Eisenstein–Kronecker class、forward Poincare isogeny、完整 norm polynomial 和两个 \(K\) 的整 Hodge 投影，取得
+\[
+ v_p Z_{Y_n}\ge-d_{Y_n}/2,\quad v_p Z_{V_n}\ge-d_{V_n}/2-2n.
+\]
+相关 lattice determinant、\(d!\)、auxiliary smoothing、原 Euler 全已支付。线性矩阵的复平方和及全局整性给下分母界；真实 \(Y_n\) old-prime 线性成本、函数方程凸性及二次代数性另给分子界。余下误差的规模仍随 \(p^{2n}\) 增长，尚不能排除 \(b_p n\) 的原严格像。
+
+线性 CM 扭曲还有与层数无关、随 \(p\) 趋零的单值标记上界。原加法 Kummer 角色则满足另一条径向同余：对真实导子 \(P^a\) 的
+\(w_h=p^{D_j/2+a}Z^{[P^a]}(\chi_h)\)，有 \(w_h-w_{h+1}\in p^{2(j-h)}\)；e=0 的具体双 smoothing 给 \(v_pw_h\ge\min(j-1,2(j-h+1))\)。**继续在同一原仿射角色上取得有效上界；线性角色的小估值不自动成为仿射角色的小估值。**[R1543](results/R1543-strict-adjoint-classes-over-the-division-field-of-one-fixed-rational-point.md)；[R1546](results/R1546-one-sided-ramification-and-integral-critical-values-in-the-ordinary-division-tower.md)。
+
+### 真 Fourier 边界、平滑与实际辅助成本
+
+完整两方向理想层表已经证明原 fourth-pole 情形的 étale slope \(-3n\)（\(n=1\) 为 \(-5\)），包括所有非单位和零输出。固定域低频测试也已给出真正代数逼近，而 R1547 的未平均 native 值等于五个 Hecke 因子在 \(w=0\) 的精确边界。其 \(1/\log N\) 宽谱平均只保留小乘积项并收敛到非零的同 \(\chi\) CM 分布；未平均值仍可能含大乘积 alias。
+
+四个已推真代数参考保留每个有限层的原 residue \(1/d\)，在 \(d\gg N^3\) 时确给未平均非零复极限。整个固定域数的极限可识别为 \(\overline{\mathbf Q}^{\times}/\pi_{\mathbf R}^2\)。不过四个参考的新固定辅助位成本达 \(4(b+1)\log d\)，还可能有 \(v_\ell\varphi_\lambda\)；没有足够净高度不等式。**继续用真正有限的 CM/Fay trace 消去该成本并保原 source pole。** 把 \(1/d\) 设为零会丢原极；反分圆正性也不适用，因原角色在 \(-1\) 的奇偶相反。[R1547](results/R1547-the-native-fourier-boundary-and-the-common-cm-spectral-distribution.md)。
+
+### 在原单点域中控制乘法 Kummer 像
+
+R1548 的 projective Kummer 子模已保持全阶注入。原严格类也已经是全非循环仿射 translation 扩张的真正 norm，并能使原像在所有 \(\Sigma\) 处为 \(p^n\) 次方。剩余是 \(\Sigma\) 外的除子整倍；全局 norm 存在没有证明这一点。inflated Bockstein 障碍只余一位、下半线性塔的 decomposable 项全部消去；任意上层项还需处理。
+
+新增原稿用**共轭首列**把原 \(M_n\) 映到 cyclotomic 中心，紧支 cup 只占两行，核在同一单点域 \(Y_n\) 的严格普通乘法 Kummer 群中单射，给自由秩至少 \(b_p-1\)，没有 \(e_p(R)\) 损失。ordinary 素数全裂于固定 \(K(E[2])\) 时，单侧伴随构造已在 degree \(p^n\) 的 \(Y_{\pi,n}\) 上保留 \(b_pn-\min(e_\pi(R),n)\)；共轭首列又在每一个 \(Y_{\pi,n}\)、\(Y_{\bar\pi,n}\) 本身给 \(b_p-1\) 个全 \(p^n\) 乘法方向。**当前须独立控制这些真实域的局部可开根单位与理想类的合并 Kummer 群。** 可用同一域的 p-ramified torsion/Leopoldt 信息；不得把大自由单位秩或基底 adjoint vanishing 当上界。[R1548](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)；[共轭首列源稿](notes/2026-12-09-the-conjugate-first-column-and-two-local-unit-pairings-on-the-field-of-a-single-division-point.md)。
