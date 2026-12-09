@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-actual-cubic-phase-excludes-a-shared-auxiliary-rotation-field**（已证明）：[完整证明](results/R2119-the-actual-cubic-phase-excludes-a-shared-auxiliary-rotation-field.md)。Kp=M且p超过旧R2054/55绝对阈时，真phase H=M(∛Δ)=M(∛J)非平且H∩Dp=M。任另非满ℓ>37、ℓ≡5(6)，全部pℓ标记返回原B后的M-span若有Dp不变量，必Kℓ=M、Dp∩Dℓ=M及Dℓ∩DpH=Hℓ为S3；原裸共同S3三轨的整个descended span实际为0。原因phase不在DpDℓ则一统一非平CM角杀全部不变量；若裸交S3而phase补入，会强D18/C9商，与两端min v3(r+1)=1矛盾。ℓ亦过旧阈时Hp,Hℓ,H必须为三条不同线的C3²真mixed plane，χℓ=χp^aκΔ^b且a,b=±1；不混同已排六幂tower的二、三层plane。唯一余型三轨经phase descent只给每p-line一条M-line、单辅助每χ multiplicity≤1；与原Yχ的独立性仍须另证。无高度、整性、支撑或ω限制；这是严格减少实际辅助余支，未排原孤立大p。
+
 满阶角色的存在性已由[原素数首邻域定理](results/R2119-a-faithful-rotation-character-at-the-coefficient-prime-of-every-original-curve.md)对全部原输入解决。以下旧条目保留其原定理的假设；其中旧有高度或ω门不再是满阶存在性本身的未决条件，实际选定取向的根号、增长导子和同一角色的第二独立向量仍须按原量词处理。
 
 **R2119-the-rational-mordell-curve-and-root-number-of-the-forced-eisenstein-primitive-orbit**（已证明）：[完整证明](results/R2119-the-rational-mordell-curve-and-root-number-of-the-forced-eisenstein-primitive-orbit.md)。任实际K=M、任判别式Δ和pole、任一真有理j0比较A_d[p]≅E[p]，p处共同i^{12}惯性固定CM向，实际强制θ=χ₁κ_{d,3}；所选primitive轨的真系列精确为φ_cχ₁^{-b}，c=−1728d²/Δ、(b,p+1)=1及b≡1(3)。其根号为W(c)·W₂(c/256)/W₂(c)·(−1)^{v₃N_c}·(3/p)^{v_pc}/W_p(c)，正时有效$p\ll_\eta(1+S(c;p))^{1+\eta}$，S取q∤6p的非六倍c赋值支撑；无ω、高度、Δ平方类、pole三倍或good p门。负号只得同CMχ multiplicity1。真共同2p支时c≡(z±1)²mod六次幂；z=4u³−1、u≡3 mod7的全部非CM E_z族，一侧c=16根号+且S=1，另一侧q7绝对迹1对5，故所有充分大原p的同A[2p]分支均排；原正U容任多因子，余异常只可满足严格U≫p^{4+c₁}。这不是整个变化U或所有原输入的排除。
