@@ -15,3 +15,9 @@
 全部有限character及两Euler使CM归一MTT轴严格等同一双Katz测度推送；整行mod p⁴精确化为W0 mod p⁴及W2 mod p²。固定weight2的p²-cusp二次Fermat和读cyclotomic，W0/p²−(d/2)W2以同单位读原anti Hessian，未混同二者。[完整证明](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)。
 
 实际同步：2026-12-09 19:57:39 UTC，Actions run 48391983315 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e92870a24d90fd9d223bb46c59152ee322cb1224**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1554补证：An integral ternary theta test with a varying imaginary quadratic field
+
+原389模参数化在ss点的q-log权定义实际三元coset theta，全部定向、old trace、非optimal conductor升降和p^a Sturm窗均付清；任一系数非零迫通常有限，不需新twist秩一。局部Cartan权张满augmentation仍未证明全局theta非零。[完整证明](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)。
+
+实际同步：2026-12-09 19:57:42 UTC，Actions run 48391983315 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dbe4804b41a44957f508fb0f3d98817c124608fc**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -247,3 +247,5 @@
 2026-12-09 19:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-09 19:57:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1556补证：The integral modular-symbol measure and the two original Hessian entries。全部有限character及两Euler使CM归一MTT轴严格等同一双Katz测度推送；整行mod p⁴精确化为W0 mod p⁴及W2 mod p²。固定weight2的p²-cusp二次Fermat和读cyclotomic，W0/p²−(d/2)W2以同单位读原anti Hessian，未混同二者。完整源稿已逐字收录正式证明。
+
+2026-12-09 19:57:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1554补证：An integral ternary theta test with a varying imaginary quadratic field。原389模参数化在ss点的q-log权定义实际三元coset theta，全部定向、old trace、非optimal conductor升降和p^a Sturm窗均付清；任一系数非零迫通常有限，不需新twist秩一。局部Cartan权张满augmentation仍未证明全局theta非零。完整源稿已逐字收录正式证明。
