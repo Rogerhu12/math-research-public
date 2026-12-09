@@ -1,0 +1,8 @@
+{
+  "source_commit": "838e4611adfb3e42c2b6e22eca4c86492ee43e21",
+  "retained_current_manifest": "results/runs/48262139901/extension-1-preserve-H060-original-pressure-directions-and-the-twelve-phase-modes/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 24664,
+  "tracked_directory_before_bytes": 199731590,
+  "registry_sha256": "8e60990dec4e241a196db464dbb47cbe2783d7844356e9c747feb262ddcb557f"
+}
