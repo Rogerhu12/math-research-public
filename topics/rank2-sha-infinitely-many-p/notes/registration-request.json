@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "491b55673077f783b5a0583bfbf6852a83d6a497",
+  "reviewed_commit": "5ca8e96b3a3a2807353ab8a903815a21fee80c5b",
   "entries": [
     {
-      "number": 1477,
-      "source": "notes/2026-12-09-the-two-marked-endpoints-of-a-mixed-hamilton-shell-and-its-single-ring-class-at-both-conductors.md",
-      "source_blob": "5e801feeb86747d4a23a6caf29a07016a045dbc8",
-      "result": "results/R1477-two-true-marked-endpoints-and-one-ring-class-for-the-mixed-hamilton-shell.md",
-      "title": "混合Hamilton壳的两个真端点与同一个环类",
-      "summary": "全部24生成元给F_nℓ/F_n²的真Gauss约化Vℓ^c(n)，c(n)保每一重复素幂的primitive Hecke减项；两端完整群环含右λ/λbar例外列，安全坐标处分解P+=cΘ+A P+、P−=(A+2)P−，故真V_nℓ=V_n²Vℓ^c(n)。原系数构造proper可逆分式环类同时读取p^(2m)与ℓ，两分量阶精确保留aℓ−2和c(p^(2m))损失。固定多壳raw残余可由不同私素独立Kummer指定，但减去2d(V_n)后仍同原C_H,p；局部p主ambient直积不额外强迫C非零。"
+      "number": 1478,
+      "source": "notes/2026-12-09-an-unpowered-integral-numerator-and-the-two-true-hecke-recurrences-in-the-hamilton-frobenius-criterion.md",
+      "source_blob": "cc704e984a857ea7a82c76a1260677137eee692e",
+      "result": "results/R1478-the-unpowered-hamilton-numerator-and-the-two-hecke-recurrences.md",
+      "title": "无需取幂的原Hamilton分子与两种真Hecke递推",
+      "summary": "实际值格在Z上张量精确保留帽根单位，D_m=H_m/H_(m−2)无torsion损失。真球递推末系数p，杀完整残余用末系数1的Q，其unit-root响应(1−p)/α²仍非零。所有偶惯深V_n本身≡1模p，左μ6轨给每个原G_n精确primitive A/Ā，故直接c=gcd虚部系数、trace content3c²，不再取六次或随n增大的幂。rad(n)^8及原odd mask给全n与pure塔等价的两原导数零测试和同参absolute Frobenius式，原几何次数O(n^(1+ε))；还须横向content/非零输入。"
     }
   ]
 }
