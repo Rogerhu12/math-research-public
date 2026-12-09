@@ -146,3 +146,8 @@ Astra-new-mechanism-4fe8b2c7-20261202: [new coverage/control source and proof](n
 ## 2026-12-09 — Unique covered joint successor submitted
 
 The [coverage/Hessian successor](computations/20261209-continue-the-actual-D-pair-with-complete-physical-coverage-and-global-Hessian-trust.json) waits only for original 48197626254 attempt 1 and restores its actual returned pair/D/r. Full physical trials precede all comparison gates; raw second-derivative vector trust is 1 and mandatory physical bins are 48. No old physical step is replayed. Seven new proposals, 3000 scientific seconds, fresh 701×1429+.371 independent points; execution outcome remains pending.
+
+
+## 2026-12-09 — Fixed material residual bridge to the true GC solution
+
+[Full proof](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md). From the paid full-period exact development, direct r/s equations in fixed waist arclength yield a maximum-norm residual majorant. The 1/(2z) exchange is contractive, C=(d/J²)B+β(1+3d²M²) uses only known approximate derivatives, and skew-frame stability transfers to every world two-jet. The literal first-cell δ=z³A factors the incoming quotients. This is a new a posteriori theorem, not an error inferred from the old one-ppm Gram certificate. Full-cell third-jet/defect inputs remain to measure. Covered XYZ/Q/g/D successor is 48203104036/J147960169023, waiting only for original 48197626254.

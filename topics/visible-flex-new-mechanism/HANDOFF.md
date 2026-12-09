@@ -25,7 +25,9 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 [共享喷C²芯整域证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：**48188239046/J147908885272**，4096原矩形全证、未决0，完整Gram<3.158060e−7，双焦/正流/点径严格有余；art16230161606/shared713ad11e。旧舍入BPoly不冒充精确接缝，接帽须核同一共享定义；[冻结芯正下界](results/R940-the-frozen-shared-jet-core-has-a-directed-positive-Gram-floor-below-its-proved-one-ppm-upper-bound.md)48197912919证>2.4440721172228e−10；原1ppm上证仍真，精化低于该数须先改表示，不外推精确GC。[真联合28物/61层](notes/2026-12-09-five-true-joint-steps-return-the-twenty-eighth-world-and-sixty-one-comparison-layers.md)：**48192062250/J147922182082**原完成，5真共同步均1/64，**物12c81266＋比较c1fe72ea/art16235467964**须成对恢复。931832独立误.215157、焦1.080832，未过；六全步g曲率先拒、半步物焦也拒，工作覆盖继续修。**48197626254/J147941443626**真实D/r后继已接同一对进科学步；D只降≥8.9、球门同步，不重旧步。仍欠完整闭管、全时固定g1ppm、冻结机器与mesh。
 
-[后继物理覆盖/全域增量控](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)源码已备：每试先价全物再判Q/g，物理分区焦峰必入、拒试各区坏足保留；cardinal二差SOC给原XYZ方向二阶≤2T，非混合曲率证。只接48197626254真实末对，不重其步。[唯一后继](computations/20261209-continue-the-actual-D-pair-with-complete-physical-coverage-and-global-Hessian-trust.json)已提交等待该原末件，T=1、48区、3000s/7方向，独立701×1429+.371；结果待取。
+[后继物理覆盖/全域增量控](notes/2026-12-09-complete-physical-trial-prices-and-global-raw-Hessian-controls-for-the-actual-joint-successor.md)源码已备：每试先价全物再判Q/g，物理分区焦峰必入、拒试各区坏足保留；cardinal二差SOC给原XYZ方向二阶≤2T，非混合曲率证。只接48197626254真实末对，不重其步。[唯一后继](computations/20261209-continue-the-actual-D-pair-with-complete-physical-coverage-and-global-Hessian-trust.json)已提交等待该原末件，T=1、48区、3000s/7方向，独立701×1429+.371；原生48203104036/J147960169023待父，结果待取。
+
+[真GC误差桥](results/R940-a-fixed-material-residual-majorant-controls-the-true-Gauss-Codazzi-shoulder-and-its-full-world-twojet.md)：固定x的r/s残差最大范，奇异交换非扩张，skew框架＋全六喷显式界；须新核全胞三喷/缺陷，不从旧Gram证冒推。接着量真shared713ad11e，不重旧PDE。
 
 ## B global：完整变弯曲腰与全闭指标
 
