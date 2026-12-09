@@ -55,3 +55,7 @@ C最新严格材料图与后继形见[第34—40物](./results/R940-the-entire-p
 ### 新物理长平台替换原短平台
 
 [R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md](results/R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md)记旧25控实际0接受及全候选。新cut1.285/u.8824的紧凑512物理尾已完整参考几何认证；造真实新帽并核完整内场/cut比。此时可以用H2.78/νfloor.45新闭合类，禁止借旧短平台或旧尾的匹配/全二喷证书。
+
+### 真实长帽已得到数值双线根，改真回投与单j2目标
+
+[R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md](results/R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md)保全部826候选及真实末25控。不要重寻该数值根；沿实际保留的两近高提案联合回投真实高度/单j2线，释放额外j3约束。新尾已获真实新入线，旧目标残差不代表同精度真根。有限非线性仍须付逐圈门、完整统一g与同物全时管。

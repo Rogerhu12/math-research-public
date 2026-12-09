@@ -362,3 +362,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - Run 48377610098 completed the entire changed reciprocal-impedance filter, its own ninth/first-eight high-precision cuts, and the tangent-chord integral. A new targeted calculation prices the actual material circles inside its first eight layers, starting at the already certified ninth line.
 
 - A compensated cyclic orbit has a direct upper displacement in terms of its actual circumference. On the longer cap this overlaps the genuinely rigid exterior chord bound already inside the falling ramp. Started a directed one-dimensional certificate for every phase, including the symmetry-breaking error needed to escape the threefold case.
+
+## 2026-12-09 19:10 UTC — 长平台实际双线根与真实约束流形
+
+48377886867/J148567503908/art16324271248完成826候选，三种谷形均实际评，两细化和一真QP整步接受。新帽H2.736610756/采样κ2.48800092，全帽内/截幅约1.77/4.29。两集中提案真高仅超工作帽4–5e−5，直线回退破核而未接；完整提案保留，改真相位/高度联合回投、只保必要j2核。[R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md](results/R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md)。
