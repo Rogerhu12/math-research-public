@@ -1,6 +1,7 @@
 """Absorb the original quintic slope uncertainty as a field on complete fine cells."""
 import argparse
 import json
+import tarfile
 from pathlib import Path
 import numpy as np
 from r628_correlated_meridian_model_errors import unique
@@ -34,14 +35,16 @@ def core_forms(root, nodes, ids):
     if np.any(actual[:2,:2] < 2.09*np.array([[12.251,1.475],[1.475,8.206]])+difference[:2,:2]):
         raise AssertionError("original coefficient range")
     local = np.zeros((4119,3,3,3))
-    ordinary = np.zeros((4119,3,3)); z = np.zeros_like(ordinary)
+    ordinary = np.zeros((4119,3,3)); zslots = np.zeros_like(local)
     covered = np.zeros(4119); excluded = np.zeros(4119)
     hf = np.diff(nodes); threshold = .061151*hf
-    pieces = sorted((root/'trial').rglob('physical-trial.json'))
-    if len(pieces) < 32:
-        raise ValueError("missing original Hermite pieces")
-    for file in pieces:
-        meta = json.loads(file.read_text())
+    pack=unique(root/'trial','selected-cells.tar.gz')
+    def tiles():
+        with tarfile.open(pack,'r|gz') as archive:
+            for item in archive:
+                if item.isfile() and item.name.endswith('/physical-trial.json'):
+                    yield json.load(archive.extractfile(item))
+    for meta in tiles():
         idx = meta['first']; stop = meta['end']
         if not np.array_equal(meta['nodes'],nodes[idx:stop+1]):
             raise ValueError("different physical parent cells")
@@ -63,12 +66,16 @@ def core_forms(root, nodes, ids):
                         local[i]+=length*P**2*UP
                         ordinary[i]+=length*np.sum(g**2,axis=-1)*UP
                         B=g@actual.T
-                        z[i]+=length*(B[:,:,0]+threshold[i]*(1062*B[:,:,1]+B[:,:,2]))**2*UP
+                        zslots[i]+=length*B**2*UP
                     else:excluded[i]+=length
                 i+=1
     if np.any(abs(covered+excluded-measured*hf)>hf*1e-11+1e-22):
         raise ValueError("every nonpilot leaf must occur exactly once")
-    return local[ids],ordinary[ids],z[ids],(excluded[ids]>0)|np.isin(ids,PILOT),covered[ids]
+    # The P6 complement estimate is local to a whole parent.  Price
+    # each field slot in L2 on that parent before applying it.
+    zb=np.sqrt(zslots[ids])*UP
+    zz=(zb[:,:,:,0]+threshold[ids,None,None]*(1062*zb[:,:,:,1]+zb[:,:,:,2]))**2*UP
+    return local[ids],ordinary[ids],zz,(excluded[ids]>0)|np.isin(ids,PILOT),covered[ids]
 
 
 def response(body, cap, h1, zerofee):
