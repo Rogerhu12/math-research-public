@@ -8,10 +8,12 @@ from r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_
 from r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist import Profile
 
 class HalfTurn:
-    def __init__(self,profile,state,K,N,modes=60,samples=256,collar=.07):
-        self.shape=Position(profile,state,K,N);self.modes=modes;self.freq=2*np.arange(1,modes+1);self.collar=collar
+    def __init__(self,profile,state,K,N,modes=60,samples=256,collar=.07,position=None):
+        self.shape=Position(profile,state,K,N) if position is None else position;self.modes=modes;self.freq=2*np.arange(1,modes+1);self.collar=collar
         self.t=2*np.pi*np.arange(samples)/samples
         self.matrix=2*np.cos(self.freq[:,None]*self.t)/samples/self.freq[:,None]
+        if getattr(self.shape,"exact_waist_derivatives",False):
+            self.p1=np.zeros(modes);self.p2=np.zeros(modes);return
         ss,w,v,vy,ang,angy=self.shape.wave(np.array([0.]))
         # s'=s''=m'=m''=0 here, and U=7V, U_y=8V', U_yy=9V''.
         a,da,dda=[ch.chebval(-1,t.T) for t in self.shape.coefficients]

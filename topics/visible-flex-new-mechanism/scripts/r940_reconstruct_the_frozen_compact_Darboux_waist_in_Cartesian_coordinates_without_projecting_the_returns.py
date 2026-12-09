@@ -15,9 +15,11 @@ class Position:
     def mass(self,y):
         s=(1-y)*(1+y)*(1+y*y)
         return self.profile.mass(y)*np.exp(self.beta*s*y**4)
+    def radial_values(self,y):
+        return [ch.chebval(2*y-1,a.T) for a in self.coefficients]
     def wave(self,y):
         k=self.k;s=(1-y)*(1+y)*(1+y*y);sp=-4*y**3;spp=-12*y*y
-        v,d,dd=[ch.chebval(2*y-1,a.T) for a in self.coefficients]
+        v,d,dd=self.radial_values(y)
         power=lambda n:s[None,:]**np.maximum(0,k-n)
         w=power(0)*v;wy=power(0)*d+k*power(1)*sp*v
         wyy=power(0)*dd+2*k*power(1)*sp*d+k*(k-1)*power(2)*sp**2*v+k*power(1)*spp*v
@@ -76,8 +78,8 @@ def spatial_integral(c,cy,v,vy,b,by,theta):
     si=u/d;si[j]=0;sq=1j*u/d**2;sq[j]=0
     return integral(u),integral(uy)+cy*(t*ev(si)+ev(sq)-sq.sum()+u[j]*dp)
 
-def reconstruct(profile,state,K,N,y,ntheta,axis_order=12):
-    world=Position(profile,state,K,N);th=2*np.pi*np.arange(ntheta)/ntheta
+def reconstruct(profile,state,K,N,y,ntheta,axis_order=12,position=None):
+    world=Position(profile,state,K,N) if position is None else position;th=2*np.pi*np.arange(ntheta)/ntheta
     f=world.fields(y,th);axis=world.axis(y,axis_order);v,c=periods(f["turn"]);vy,cy=periods(f["turny"])
     xyz=[];Dy=[];Dt=[];gram=[];returns=[];yaw=[];jet_return=[];connection=[]
     for i,yi in enumerate(y):
