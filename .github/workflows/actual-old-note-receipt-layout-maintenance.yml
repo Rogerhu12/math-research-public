@@ -1,0 +1,37 @@
+name: Preserve prior note JSON tokens without layout whitespace
+on:
+  push:
+    paths:
+      - '.github/workflows/actual-old-note-receipt-layout-maintenance.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  preserve_old_note_receipts:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py
+            /topics/visible-flex-new-mechanism/computations/20261209-preserve-old-note-receipt-tokens-after-the-actual-1012-tree-count.json
+      - name: Preserve every token and record the exact Git tree byte change
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py topics/visible-flex-new-mechanism/computations/20261209-preserve-old-note-receipt-tokens-after-the-actual-1012-tree-count.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: prior-note-json-layout-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-old-note-json-layout-receipt/
+          retention-days: 30

@@ -1,0 +1,13 @@
+{
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261209-preserve-old-note-receipt-tokens-after-the-actual-1012-tree-count.json",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "exact_size_baseline_commit": "5c96b8dee15a883f41833ca2cc2b00eef2fb2e82",
+  "exact_size_baseline_bytes": 199788283,
+  "minimum_input_bytes": 1000,
+  "minimum_gain_bytes": 500000,
+  "maximum_topic_bytes": 200000000,
+  "protected_paths": [],
+  "scope": "Only unchanged notes JSON files in the true fully counted 5c96b8 tree. Preserve every exact non-layout token and all semantic values; no scientific rerun. Prior computations JSON layout audits are excluded."
+}
