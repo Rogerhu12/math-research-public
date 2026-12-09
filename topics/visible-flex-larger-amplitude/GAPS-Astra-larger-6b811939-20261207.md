@@ -29,3 +29,5 @@ R1512 closes two former spatial-extension gaps negatively: the H=.615 mirrored d
 R1513 excludes an exact finite true material-angle XYZ representation that tries to leave a circular rotational collar while keeping a radial metric. This does not exclude infinite true-q spectra,nonradial metrics,or provide any residual floor. Full closed common-g construction remains open.
 
 R1514 rules out closing a nonrigid exact common-g movie while freezing all material squared radii about possibly moving centers,even across arbitrary zero-support sets. A successful construction must leave that subclass;there is no claimed minimum radius-profile change or approximate-metric lower bound.
+
+R1515 eliminates the three stated later spindle placements for their prescribed phases independently of unknown initial shoulder metric or graph topology. A forced real point gives an intrinsic shortcut shorter than the same hard labels' later chord. Different hardware,registration or schedules remain new problems;this is not a global impossibility theorem for the task.

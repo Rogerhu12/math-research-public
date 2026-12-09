@@ -1,0 +1,94 @@
+{
+  "format": "larger-third-native-original-ledger-v1",
+  "scope": "Remote originals listed here remain complete literal records; a mathematical proof or completed budget is not a completed README task. No science rerun for publication.",
+  "previous": "notes/2026-12-09-second-native-original-ledger.json",
+  "publications": {
+    "R1512": {
+      "commit": "50e40def2163b526b24ae280a495824436cc088f",
+      "run": 48400183461,
+      "job": 148647429832,
+      "topic_bytes": 199740287,
+      "reads": [
+        [
+          "2026-12-09T20:40:05Z",
+          "57b0b7f52483eac42584c1adfe94d5c67fb9086f"
+        ],
+        [
+          "2026-12-09T20:40:15.454779+00:00",
+          "b9882d982e04d45a941000af47d3c666c2bd6794"
+        ]
+      ]
+    },
+    "R1513": {
+      "commit": "2431b3bd3b0d6686c58234fc7523a4c05f661fa0",
+      "run": 48400623217,
+      "job": 148649011724,
+      "topic_bytes": 199754365,
+      "reads": [
+        [
+          "2026-12-09T20:42:38Z",
+          "bdb465756df6476be333ad8d63d4a3045ba42d4c"
+        ]
+      ]
+    },
+    "R1514": {
+      "commit": "422cf8e3e4cb51baa5a5206430cc82b5e709f52b",
+      "run": 48401402177,
+      "job": 148651803311,
+      "topic_bytes": 199766357,
+      "reads": [
+        [
+          "2026-12-09T20:46:49Z",
+          "17a431afe56e5c52b07362d23d50a05bb3dc9418"
+        ],
+        [
+          "2026-12-09T20:46:58.901422+00:00",
+          "a48fdc9bac0c98e3dd80ff98eaca501042a41379"
+        ],
+        [
+          "2026-12-09T20:47:04.125806+00:00",
+          "33ecafe76a889758e57bb1dc5a733138d6f62661"
+        ]
+      ]
+    }
+  },
+  "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
+  "sp": {
+    "curvature_proof": "9803b627c51bac8e8548e7982492dfeb7b962689",
+    "phase_radial_Gram_proof": "752e232215c06560b75b24c613eda3d71307ffa5",
+    "steep2640_source": "8c73fb56d58c2bac3f493f3f66ba9efa4c1cf49a",
+    "steep2640_plus18_complete": "01d266a8ca75f5e2e250cdbb2306a694db084a41",
+    "noninteger7200_source": "4cb8795dd3eeaba6350a3a710cbfbad1c3855cf0",
+    "noninteger7200_plus12_complete": "c4f61ad233bc248747bd3e1645b0957e940d873a",
+    "second_order_full3row_source": "a67bbeb320d6e2634d8366ff86452f09069dd348",
+    "second_order_42plus6plus30_complete": "9ef2472fc54517967a98832c515eed189752952a",
+    "second_order_scope": "Actual nonlinear XYZ changes and full six jets on .003..cut OPEN cores only. Strong-amplitude G falls roughly .074 to .035 with cubic residual scaling, not ppm. Full centers/outer shoulders/tube/closed movie remain unpaid."
+  },
+  "osc": {
+    "whole_roof_proof_and_volume_source": "5273aaf13c35752f3ab6517f7abc57eedb2239b8",
+    "whole_roof_parents": [
+      [
+        "87ffe4d175538f0421285b24b9fbb82d45ca4cd6",
+        14370
+      ],
+      [
+        "393a415c8409dfec45ec75a64ee206b462197107",
+        4574
+      ],
+      [
+        "6c826da6c0ae4d0593d481a56c907a5241eee023",
+        6523
+      ]
+    ],
+    "independent_volume_proof_source": "a61ea514a36316fdec6dace09d58b5acdcb99350",
+    "roof_scope": "Actual closed geometric word,claimed continuous reach .285,D0<2.83,E3 material>.57,positive volume change. The same material registration has a strict whole-g floor>.64. Root review of proof underway;not a closed common-g completion."
+  },
+  "glo": {
+    "new_lapse7_and_PMP_jointLP": "56253e8bc8ce246ee9d6e657f45d8e107297853e",
+    "short_width4_two_grids_complete": "d5ed5976654adddd34ee8dfcb9c88badc4fa91d5",
+    "old_two27word_anisotropic_runs": "UNKNOWN after native host went offline;no final receipts recovered",
+    "independent_native_recovery_trigger": "09af82ba99f65556e71b3a1be0eb48a40487700c",
+    "independent_scope": "Four jobs preserve the complete short-width 128/256 budgets and two27word96/160 budgets;separately identified actual execution,not inferred old tails."
+  },
+  "source_count_correction": "R1512's five original packages extract five literal source/proof files. README clarified in R1513;whole original packages unchanged."
+}
