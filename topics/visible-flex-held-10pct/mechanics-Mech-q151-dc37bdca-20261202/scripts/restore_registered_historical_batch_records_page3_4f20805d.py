@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 13204
-REGISTRY_SHA256 = "3f32f28fe2955e50b1ba10b657d87f1132503fab2c68697c22a7aab4462cdb6e"
+REGISTRY_BYTES = 27807
+REGISTRY_SHA256 = "fc8efe6bc389895ef6b8ef99b5161fb151a3e6909fff82d79fc4879953127425"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -30,6 +30,46 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
     "fold_a90_K81_h010_actual_pair_received_4f20805d.json",
     "amplitude_M7_six_complete_spectra_coordinate_failure_received_4f20805d.json",
     "fold_a90_K65_actual_common_h005_received_4f20805d.json",
+    "free_shell_H060_original48_L2_from_i1_a0_a30_a60_received_4f20805d.json",
+    "free_shell_H060_two_low_L2_L3_actual_received_4f20805d.json",
+    "free_shell_H060_three_actual_M9_anchors_received_4f20805d.json",
+    "free_shell_H060_actual_M7_three_anchors_received_4f20805d.json",
+    "amplitude_H060_L2_five_actual_interior_path_meetings_received_4f20805d.json",
+    "free_shell_H060_L2_true_phase135_forward_to180_received_4f20805d.json",
+    "free_shell_true_F5_five_pilots_received_4f20805d.json",
+    "free_shell_H060_three_actual_M11_source_peaks_received_4f20805d.json",
+    "free_shell_H060_K57_meridian_locations_received_4f20805d.json",
+    "free_shell_H060_K57_three_anchors_received_4f20805d.json",
+    "free_shell_H060_actual_natural_to_phase15_received_4f20805d.json",
+    "free_shell_H060_full90_L3_L4_actual_received_4f20805d.json",
+    "free_shell_H060_original48_L2_interiors_phase_received_4f20805d.json",
+    "amplitude_D150_h060_four_actual_L2_full_anchors_received_4f20805d.json",
+    "free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.json",
+    "free_shell_H060_signed_full90_M13_M11_received_4f20805d.json",
+    "amplitude_M7_saved_spectra_JSON_recovery_received_4f20805d.json",
+    "free_shell_H060_three_M7_angular_received_4f20805d.json",
+    "free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+    "free_shell_H010_actual_F1p875_sampler_M7_and_a45_K25_received_4f20805d.json",
+    "free_shell_fold_a90_source64_actual_K65_center_received_4f20805d.json",
+    "free_shell_H060_full90_L2_L3_whole_G5_peak_pair_received_4f20805d.json",
+    "free_shell_H150_fixed32_source_angular_received_4f20805d.json",
+    "free_shell_D150_h060_K17_cycle_received_4f20805d.json",
+    "free_shell_fold_a90_source64_actual_K49_center_received_4f20805d.json",
+    "free_shell_H010_K41_phase5_F3p75_received_4f20805d.json",
+    "free_shell_H060_three_L1_anchor_equilibria_received_4f20805d.json",
+    "fold_a90_K65_common_h010_field_angular_received_4f20805d.json",
+    "fold_a90_K65_actual_h005_source_orbit_received_4f20805d.json",
+    "free_shell_D150_h060_actual_L2_zero_and_30well_received_4f20805d.json",
+    "free_shell_H010_K41_phase5_F7p5_received_4f20805d.json",
+    "free_shell_fold_a90_K33_G5_theta512_peaks_received_4f20805d.json",
+    "free_shell_fold_a45_K65_actual_lower_side_received_4f20805d.json",
+    "free_shell_fold_a60_K65_actual_lower_side_received_4f20805d.json",
+    "free_shell_fold_a90_actual_K65_upper_side_received_4f20805d.json",
+    "free_shell_fold_a45_K65_actual_upper_side_received_4f20805d.json",
+    "free_shell_fold_a60_K65_actual_upper_side_received_4f20805d.json",
+    "fold_a90_actual_K65_M7_common_h005_received_4f20805d.json",
+    "free_shell_H060_L1_L2_energy_distribution_received_4f20805d.json",
+    "fold_a30_K81_actual_both_sides_received_4f20805d.json",
 ))
 
 def require(ok, reason):

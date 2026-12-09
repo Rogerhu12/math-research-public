@@ -10,7 +10,7 @@ H150/D150、PA12 E=1300 MPa、ν=.38及几何非线性、材料线弹性Koiter�
 
 ## 当前源的恢复顺序
 
-既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的34份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
+既有Step5进行源码检查，322份历史源码沿用原恢复器。普通工况的第一Step6在原恢复流程中依次调用page2的163项历史依赖恢复与page3的74份历史源记录恢复，随后执行原语义页和原运行档恢复。它们均核原bytes/SHA/blob以及当前位置三签，只改工作树，Git索引保留位置版本。原14个确切CASE早退维持，并仅为本批R34原JSON交付加第15个CASE；当前物理程序和验收条件不由这些位置记录改变。
 
 三个当前恢复器与注册表分别为scripts/restore_registered_historical_reception_sources_4f20805d.py及parameters/registered_historical_reception_source_locations_4f20805d.json、scripts/restore_registered_historical_reception_sources_page2_4f20805d.py及parameters/registered_historical_reception_source_locations_page2_4f20805d.json、scripts/restore_registered_historical_batch_records_page3_4f20805d.py及parameters/registered_historical_batch_record_locations_page3_4f20805d.json。各固定源与此前全部签名以[截至556完整说明](https://github.com/Rogerhu12/math-research-public/blob/15c7cd2ee321c1383bce5f5c7c90407a43f678e2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)及本次实际Step6源码为准。当前科学actual/restore与正在消费的物理源不改写为位置。数值输入进一步按各自原reader的完整签名核验。
 
@@ -33,3 +33,9 @@ R34交付参数receive_R34_rules_JSON_from_the_original_completed_pull_4f20805d.
 H6逐阶段保存：两归档矩阵→真实4197子场作用→freshM20→已存F51辅助行差→完整物理六积分；任何后续读取停止仍留下前面的真实量。M20→24原非零相对差和原行范数分母保留；只有完整M28 raw真正命中原登记才保存为“原矩阵”。原B/H六数组缺失时不计算其差值，原84项中实有78项逐raw核验。其余原source、几何、嵌入及已存TOTAL检查不动。
 
 第三页18→34，新增16个results旧核对记录的确切basename，原18项与三项entry_sources不变，新增默认源dd403dbb…；helper只增这16名及results父目录检查，逆改登记两常量与作用域即恢复原5714 B/ef47a498…。原文与当前Git身份均核验；恢复仍只改工作树，不执行旧reader，不重算已接受结果。位置文件和表保留每件原bytes/SHA/blob。
+
+## 559：完成观测的来源与输出位置
+
+[559来源](notes/batch559_actual_model_scale_and_pose_evidence_with_output_capacity_4f20805d.json)列真实H4尺度7190 B/1b0b90da…及H6完整观测24026 B/e304dfc6…，两者均来自已完成原作业，未新增材料积分或平衡。H4策略改动只拟作用于尚未保存i≥51方向；实际新代码和运行尚不在本提交，不能把方案算成改善后的结果。
+
+第三页34→74；新增40个闭合Q1–5读取/核对JSON，每个完整原文已按固定dd403dbb…逐件UTF8读并与当前Git身份核对。原34行和entry_sources不变，helper只在确切basename集合追加40名及替登记两常量，逆删恢复原7073 B/c2e22be8…。没有当前手持actual/restore改为位置，原门与master保持。恢复后的旧正文在工作树，索引仍短位置；不要重跑已接受计算来填这些历史文件。
