@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：deleted_rows
+
+**R2119-rotation-frequencies-after-removing-a-character-row-at-a-genuine-pole**（已证明）：[完整证明](results/R2119-rotation-frequencies-after-removing-a-character-row-at-a-genuine-pole.md)。任K、任Δ、任真浅pole且无ω/height门，在同一CM型的真实谱删掉指定m-row后，m≥4的两正两负sumset覆盖除至多3整row外全部频率；m=3的三正三负sumset覆盖3Ĉ。证明用原Tate函数f(1)=0、f(t)f(t⁻¹)=c；四translate cross-ratio差仅四点非零，三translate消元式是C3-coset非零spike，未把CM谱假成自反。故每odd ℓ|p+1，h=4(ℓ≥5)/6(ℓ=3)个发生χ各自带完整L=ℓ^vℓ(p+1)，且orders lcm=p+1；某v≥L((p+1)/L)^{1/h}。K=M给指定full-ℓ高阶central零必要条件；任K深pole ordinary Kummer进一步强指定full-ℓ、两个实际norm核内的类rank盒不等式。也给已确立rank-zero角色集合的显式sumset排除判据；未预判该角色root sign、未覆盖整J或把多项式rank本身作反证。
+
+主线全文亲核：四cross ratio在漏点为非零三差乘积，Fourier是degree3多项式；m3消元在δ=0仍恒等，Vandermonde与面积平方确保spike在同coset常值；六项padding及full-primary lcm保证已付。单CM型missing idempotent由实际局地切向log传到同一个有限域谱，无自反偷换。q^k普通类群保新增(1−σ^{n/ℓ})高阶过滤，统一height上界仅乘2。另亲读R2117原half正文，修GAPS G3排版误写3j为3^j（j=1,5，原结论不变）。01:28临时运行状态重置，已从已推helper、HANDOFF及全部五表恢复；原生终端重试仍不可用，未重做已登记结论。
+
+本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

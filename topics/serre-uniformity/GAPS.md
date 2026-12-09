@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-rotation-frequencies-after-removing-a-character-row-at-a-genuine-pole**（已证明）：[完整证明](results/R2119-rotation-frequencies-after-removing-a-character-row-at-a-genuine-pole.md)。任K、任Δ、任真浅pole且无ω/height门，在同一CM型的真实谱删掉指定m-row后，m≥4的两正两负sumset覆盖除至多3整row外全部频率；m=3的三正三负sumset覆盖3Ĉ。证明用原Tate函数f(1)=0、f(t)f(t⁻¹)=c；四translate cross-ratio差仅四点非零，三translate消元式是C3-coset非零spike，未把CM谱假成自反。故每odd ℓ|p+1，h=4(ℓ≥5)/6(ℓ=3)个发生χ各自带完整L=ℓ^vℓ(p+1)，且orders lcm=p+1；某v≥L((p+1)/L)^{1/h}。K=M给指定full-ℓ高阶central零必要条件；任K深pole ordinary Kummer进一步强指定full-ℓ、两个实际norm核内的类rank盒不等式。也给已确立rank-zero角色集合的显式sumset排除判据；未预判该角色root sign、未覆盖整J或把多项式rank本身作反证。
+
 **R2119-a-positive-euler-product-for-short-directions-and-a-growing-rotation-index**（已证明）：[完整证明](results/R2119-a-positive-euler-product-for-short-directions-and-a-growing-rotation-index.md)。同一真实primitive系数轨的kernel/cofactor门由log^.25p升至任固定(logp)^A，并有效容a≤18(logp)^{c log₃p/log₄p}。先逐primitive ideal方向精确求signed rational multiples，再以真实L_m主项归一，消除变导子D²损；低order短方向在模p小子群中独立乘积必互异，强其multiplicative rank≪1+A。有限Γ含全部短低阶方向，对未饱和Γ的完整annihilator取Haar，利用r个valuation坐标的注入给正Euler/Poisson主项≥c₂^r，独立于支撑素数个数；其余方向与Γ尾部统一付清。故p>cη(1+C)^{1+η}时正号rank0、负号每CMχ multiplicity1，在变C下也有效。固定k真实primary projector覆盖其余cofactor在该范围时，直接消费到p≪k,η(1+C)^{1+η}且无height假设；两faithful方向通过且U′至多一个素因子时得绝对p界。未扩到a=p^δ，未假所有小高度输入含primitiveχ。
 
 **R2119-primitive-central-values-without-a-prime-factor-count-on-the-actual-rotation-order**（已证明）：[完整证明](results/R2119-primitive-central-values-without-a-prime-factor-count-on-the-actual-rotation-order.md)。三类真实Eisenstein theta原角色平均首次去掉ω(p+1)上界：exact频d的正规化权1/φ(d)，coherent split-prime方向选择使四积primitive，模p碰撞转真实比例与除数计数给短向量≪εR^εd^{1/4}；三段dyadic总误差≪(logp)^{-1/8}。实际prime-to-p导子尺度C（含bad自身p的约并）下，每η>0，p>cη(1+C)^{1+η}使每正号CM系数轨rank0、每负号轨multiplicity1，无ω条件。一条缺失的CM半轨用O_M partial Ramanujan给2logdenJ≤p(p−1)log(p+1)及hJ≤p(p−2)log((p²−1)/(p−2))/2+O(p logp)；故深真pole p²、三原attained factors或高高度真实消费。更容a≤18(logp)^1/4，固定k完整primary parts覆盖余cofactor≤log^.25p时有限短和给真正发生轨，直接p≪k,η(1+C)^{1+η}无需height。z∈9Z₃、ω(U/p^f)≤1相应得到绝对界，允许ω(p+1)无界但须上述height/depth或cofactor条件。一般小高度且cofactor大的真primitive支撑仍未证明；负号单rank1不构成矛盾。
@@ -44,7 +46,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。 Freitas–Mocanu v4的无条件Th10.3要求CM域在p分裂，实际本支在p惰；对应惰性Th10.6假设Serre统一性，不能用它闭合自身。
 
-**G3：原half与全部真实大支撑。** 共M双平方的任一有理half给3jX^(4p)−Y^(4p)=2z²（j=1或5），XY=b为原order-labelled互素块；已证sf(X),sf(Y)≫εp^(4−ε)，三倍指标下sf(b)≫p^(16−ε)、max(a,b)≫p^(72−ε)。仍须控制任大两块、3∤N以及根本未被迫有half的原输入。必要下界不推出不存在。原完全幂指数与另一端固定双迹本次已付；平方/五次幂消费者继续逐条证明，任大原支撑仍在。
+**G3：原half与全部真实大支撑。** 共M双平方的任一有理half给$3^jX^{4p}-Y^{4p}=2z^2$（$j=1$ 或 $5$），XY=b为原order-labelled互素块；已证sf(X),sf(Y)≫εp^(4−ε)，三倍指标下sf(b)≫p^(16−ε)、max(a,b)≫p^(72−ε)。仍须控制任大两块、3∤N以及根本未被迫有half的原输入。必要下界不推出不存在。原完全幂指数与另一端固定双迹本次已付；平方/五次幂消费者继续逐条证明，任大原支撑仍在。
 
 **G4：同一指定Mordell纤维的实际增秩。** 原全部K的两个Q靶与仅依p的纯三次域增秩均已支付；共同幂替换后指定反向靶在代数闭常数域函数域上的秩严格为0。但实际有理纤维可跳秩，须消费同一原纤维的有理点/Selmer条件；不能用generic零秩、平均非消失或另选一个靶删去它。p≡1 mod9的两负号行可同时中心值0。
 
