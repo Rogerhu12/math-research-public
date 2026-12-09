@@ -1,0 +1,65 @@
+name: Enclose the true midpoint and marked endpoints of the sixteenth torus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/params/transfer-the-true-midpoint-two-jets-and-genuine-marked-endpoints-on-the-sixteenth-physical-torus.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 235
+    defaults:
+      run:
+        working-directory: topics/visible-flex-new-mechanism
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48274574302'
+          name: enclosed-middle-material-sites-on-the-released-cross-time-physical-torus
+          path: topics/visible-flex-new-mechanism/directed-parent
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48274102493'
+          name: physically-adapted-time-knots-and-working-geometry-reserve-on-the-real-torus
+          path: topics/visible-flex-new-mechanism/real-nonuniform
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48277098467'
+          name: area-and-total-mean-curvature-corrected-physical-torus-and-directed-endpoint-positions
+          path: topics/visible-flex-new-mechanism/true-endpoint
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48279781125'
+          name: integrated-and-extremal-physical-vector-step-and-saved-directions-on-the-actual-torus
+          path: topics/visible-flex-new-mechanism/real-first-vector
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48281844062'
+          name: exact-all-time-pair-and-full-metric-physical-step-on-the-actual-torus
+          path: topics/visible-flex-new-mechanism/real-pair-vector
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - run: python scripts/r940_transfer_true_interval_two_jets_and_genuine_marked_endpoint_boxes_through_the_two_supported_and_two_gaussian_torus_updates.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-midpoint-and-true-endpoint-positions-of-the-sixteenth-physical-torus
+          path: topics/visible-flex-new-mechanism/directed-physical-jets-and-mark-chords-after-both-returned-gaussian-world-updates.json
