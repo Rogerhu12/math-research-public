@@ -37,3 +37,19 @@ Run 48156593260, job 147797525012, evaluated four new fractions of the saved dir
 At 1/16 the measured initial diameter is 2.66467076 and its proposed upper bound is 2.66490554. The terminal sampled diameter is 2.80413401. The two signed material witnesses are 0.33497319 and 0.40553760 times the proposed diameter bound. The shared marked-period parameters have changed by $(1.64894753\times10^{-6},4.48329859\times10^{-5})$. The maximum residual of the nonlinear work-grid period and area return is $8.89\times10^{-16}$. The largest range among the four independently measured period and log-area entries is $9.70\times10^{-7}$.
 
 The terminal 40-mode upper price on the original scale is 0.00130137899 and on the independent calibrated scale is 0.00130035144. The three physical endpoint amplitude gaps are 0.02053648, 0.01232630 and 0.02095929. These checks select the 1/16 physical state for an independent material-coordinate comparison. Its full-time tube and a uniform common metric still require certification. Artifact 16213717658 is 854,504 bytes with SHA-256 `d956ecb93cb029377f60d34851eca32911bf9fcb589e3f1915af3d75f3d78653`, trigger `60a050dc306941577314fa600191be6d9ae3f6fb`.
+
+## Independent material registration of the physical $1/16$ step
+
+On the same measured $1/16$ world we changed the material chart by two genuine degree-one layers. Both are periodic maps with globally positive derivative lower factors. The two macro witness point sets stay fixed to numerical zero. A separate comparison at 174 phases and 60,377 material sites priced the complete three-component metric against the unrestricted pointwise finite-table SPD centers:
+
+| Material step | Lower bound | Feasible upper bound |
+|---:|---:|---:|
+| $0$ | $0.47111703183$ | $0.47112019194$ |
+| $1/8$ | $0.47103237944$ | $0.47103549203$ |
+| $3/8$ | $0.47087059009$ | $0.47087061860$ |
+| $0.7$ | $0.47068525027$ | $0.47068525037$ |
+| $1$ | $0.47053602193$ | $0.47053602249$ |
+
+At full material step the lower factors are $2173369321653609039/2305843009213693952$ and $1046758584881051953/1152921504606846976$. The fixed two-sign motion witnesses on this original $A$ world give $0.33497319$ and $0.40553760$ times the retained diameter budget $2.664905537$. The observed focal and signed-chord ratios remain $0.99899312$ and $0.99770041$. The feasible upper table assigns a separate SPD center at each sampled site. A single smooth spatial metric on the whole torus needs its own construction and validation.
+
+[Actual harmonic material registration source](../scripts/r940_build_a_complete_harmonic_material_registration_on_the_actual_shortened_period_and_diameter_torus_with_both_motion_measures_fixed.py), blob `72f2eb2452609c93e9560885663a49c18b10dafd`, trigger `a699aa5641126632ad35361deb4aa900358977ba`, run `48169253158`, job `147842432369`, artifact `16232184727`, 7,608,191 bytes, SHA-256 `3ab1118aaf9516975f3097afdf649d93fbf3e31cbc745cc206bde17979652c09`.
