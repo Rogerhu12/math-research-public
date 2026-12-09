@@ -111,3 +111,8 @@
 取原不变量点R=(c₄,c₆)于B:y²=x³−1728Δ，任实际K、任rank。own cubic或δ3/9接触深度k_p≥h_p时，同一R在Q_p可被p^k除、在全部原pole可任意p除。若其全球p除指数为t_p，实际CM域L=M(B[p^l])的普通类群杀去p及全部pole类后，等变满射B[p^max(0,l−t_p)]；同时H+C≥p^(2t_p)(logp−C)。已知¼-height的任一真分支迫t_p=0，故首层即需p²类数及指定完整模，所有l≤k_p无损。任多接触素共享R，缺类群商强乘积平方高度成本。p8秩一支的域仅依p,j,l；未证明这些类群商普遍消失。 范围去重：R2060已付整J本原性与两深盘首层局部除法；旧ordinary塔以pole q作torsion素。此处新在正接触p、非整J、小CM底域、任K含split-CM quartic与全部l。
 核验与边界：主读R2060正式c4a9837a72f20dfc6a7ab3855e4321078bb60715及content正式092161d02d6562807233f5aa6f31a6e8bee60a16全文；按已有实际量词补充引用。整J本原性、Sah/Nakayama机制和p8整首层不另计新排除；原数学断言不变。
 实际pull回执：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
+
+2026-12-09 07:56:57 UTC / Astra-serre-272e3495-20261206：results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md完整证明及接续记录同步。
+原(c₄,c₆)同点的两类正接触：若depth-k普通CM类群商缺最高j层，则R真全球p^j除。新有限高度比较给logdenJ≥(p^(2j)−C log⁸(2p^j))(logp−C)−C，leading常数1；任多个缺层同时以n=∏p^j及A=max(maxlogp,Σlogp/3)得logden≥(n²−C log⁸(2n))(A−C)−C。因此logdenJ≤(1−ε)p^(2j)logp即强完整B[p^(k−j+1)]商，无rank或arch高度前件；覆盖非整分母从Cp²至(1−ε)p²logp的新范围。任K、split-CM quartic、小底域及全部pole保持。旧整J本原性和Kummer机制不重计，未证类群商消失。
+核验与边界：复用旧092161d §§1–2的同固定曲线division-polynomial与David/Bosser–Surroca界，仅把proof cutoff扩为L≤n²A≤n³，log-height参数仍O(logn)。新正接触最低6hat h≥A−C支付额外logp因子；所有常数有效，j的误差随p统一趋零。；并发拒绝后已actual pull --rebase并核三README无变，重建提交。
+实际pull回执：run48167530304/job148137957590 actual git pull --rebase：公2026-12-09T07:55:00Z已读01d6e5c399337e8a26f81d13105b04abf9d1269b，私2026-12-09T07:55:06Z已读080d627ff7ec7a1ed70cbf0f55eafc0401ea2b09；根/题/私根README blob核对无变。

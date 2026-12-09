@@ -8,7 +8,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 此前完整页面保存在[2026-12-08-GAPS-before-pencil_scope.md](notes/2026-12-08-GAPS-before-pencil_scope.md)；未付量词均保留。
 
-**R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。取原不变量点R=(c₄,c₆)于B:y²=x³−1728Δ，任实际K、任rank。own cubic或δ3/9接触深度k_p≥h_p时，同一R在Q_p可被p^k除、在全部原pole可任意p除。若其全球p除指数为t_p，实际CM域L=M(B[p^l])的普通类群杀去p及全部pole类后，等变满射B[p^max(0,l−t_p)]；同时H+C≥p^(2t_p)(logp−C)。已知¼-height的任一真分支迫t_p=0，故首层即需p²类数及指定完整模，所有l≤k_p无损。任多接触素共享R，缺类群商强乘积平方高度成本。p8秩一支的域仅依p,j,l；未证明这些类群商普遍消失。 范围去重：R2060已付整J本原性与两深盘首层局部除法；旧ordinary塔以pole q作torsion素。此处新在正接触p、非整J、小CM底域、任K含split-CM quartic与全部l。
+**R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。原(c₄,c₆)同点的两类正接触：若depth-k普通CM类群商缺最高j层，则R真全球p^j除。新有限高度比较给logdenJ≥(p^(2j)−C log⁸(2p^j))(logp−C)−C，leading常数1；任多个缺层同时以n=∏p^j及A=max(maxlogp,Σlogp/3)得logden≥(n²−C log⁸(2n))(A−C)−C。因此logdenJ≤(1−ε)p^(2j)logp即强完整B[p^(k−j+1)]商，无rank或arch高度前件；覆盖非整分母从Cp²至(1−ε)p²logp的新范围。任K、split-CM quartic、小底域及全部pole保持。旧整J本原性和Kummer机制不重计，未证类群商消失。
 
 **R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。
 
@@ -51,6 +51,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 
 [原不变量点的普通类群与全局可除性](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)新增首层门：任K且own cubic/δ3或9接触，R=(c₄,c₆)在p局部深度k可除；若普通CM division-field类群杀全部pole后缺指定B[p]商，则R真全球p可除且h(J)≥p²(logp−C)−C。所有已付¼-height支因而必须有完整B[p^l]商至l=k；一般曲线可通过增高原height或非零class商满足必要条件，G1尚未闭合。
+
+
+
+其§6进一步把缺层成本压到原有限分母本身：logdenJ≥(1−o)p^(2j)logp。于是非整分母≤(1−ε)p^(2j)logp已强depth-(k−j+1)完整普通商，无MW或arch高度限制；多个接触素的缺层费用以同R的乘积平方叠加。允许分母更大或ordinary模非零仍未矛盾。
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 
