@@ -1,0 +1,8 @@
+{
+  "source_commit": "fc15c1153faab428d553555b66ddec13ffb5a81d",
+  "retained_current_manifest": "results/runs/48267852095/extension-1-read-H080-free50-530-total-gradient-field-and-material-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 8678,
+  "tracked_directory_before_bytes": 199877524,
+  "registry_sha256": "f85c134a94a089a27621c1560ea9b97e21bae8103933854d27aff2b146c7b184"
+}
