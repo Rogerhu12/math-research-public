@@ -185,3 +185,8 @@ R246's primitive same-point differential has mu=0 and bounded lambda, but its de
 R249 constructs actual wild covers and gives the full supersingular residue formula for the original moment. Nonzero polar terms and full geometric monodromy do not imply that the prescribed original CM Frobenius vector is nonzero. The actual Weil-function derivative vector and its signed pairing remain arithmetic inputs. Higher Witt precision retains the same missing scalar; the independent donor's absolute Brauer obstruction does not remove it.
 
 R238 fixes the Artin factor as an abelian surface and computes its complete rational-point logarithm matrix. Algebraic linear independence of the scalar logs gives no identification with the signed original scalar or a fixed semiabelian height; any such comparison remains to be proved on the actual class.
+
+
+### R57.240: the precise mixed-period comparison still required
+
+The four fixed Poincaré-extension logarithms are independent modulo pure logarithms, but the original signed scalar has not been identified with an algebraic linear combination having a nonzero mixed coefficient. Its proposed direct old-character substitution is actually zero because the opposite original rank-two central L-value occurs. Neither Poincaré symmetry nor a bilinear height determinant supplies the missing linear comparison. Continue with the actual proper class or a different arithmetic input.

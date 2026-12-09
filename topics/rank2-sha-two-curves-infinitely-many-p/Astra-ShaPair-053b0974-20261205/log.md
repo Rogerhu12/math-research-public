@@ -1,6 +1,6 @@
 # log
 
-238全文核：固定Artin lattice、degree4 isogeny、全MW logarithm矩阵；原period比较仍缺。
-249已发781f2795/#85:7561784163，继续真N二维与固定G严格核。
-source78 request18f565f8/run48375692211在actual clone/pull步骤，待全log。
-native18:23:21失败，下探≤19:23:21；每条原结论完整提交。
+- R240：fixed Poincaré extension及四mixed logs完整proof核后登记；原scalar比较仍缺，两目标OPEN。
+- Source78两库literal sparse clone/pull成功、规则同；新H/archive与九issue增量已读，详录正在写。
+- 真second-N两变量、actual diagonal与全usual Sha excess继续；不以未发稿作已证输入。
+- 下一actual pull19:37:02/19:40:06 UTC前；native下探≤19:23:21。

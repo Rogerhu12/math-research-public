@@ -170,3 +170,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.238 — fixed Artin abelian surfaces and the actual point logarithms
 
 [Full proof](results/R57-two-hundred-thirty-eighth-supplement-the-two-fixed-artin-factors-as-abelian-surfaces-and-the-rank-of-their-point-logarithms.md). The integral Artin lattices give fixed abelian surfaces and explicit degree-four isogenies from each original curve times its rank-zero donor. All odd-primary usual groups are preserved. Each surface has logarithm matrix rank one, the product rank two; the four original scalar logarithms are algebraically linearly independent. The original signed scalar is not identified with a point logarithm or a minor.
+
+
+## R57.240 — fixed Poincaré extension and four mixed logarithms
+
+[Full proof](results/R57-two-hundred-fortieth-supplement-a-fixed-poincare-extension-and-four-independent-mixed-logarithms.md). The common quartic-character product gives a fixed rational semiabelian extension of E137 by four norm tori, fixed rational lifts of the two original points, and two canonical opposite-CM algebraic differentials. Their four logarithms are Qbar-linearly independent modulo every pure abelian or multiplicative logarithm and 1. The complete subgroup and descent arguments are included. No determinant or original signed-scalar nonvanishing follows without the still-missing actual period comparison.
