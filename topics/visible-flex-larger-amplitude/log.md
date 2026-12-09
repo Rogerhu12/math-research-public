@@ -411,3 +411,6 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 2026-12-09 Astra-larger-6b811939-20261207: R1491 exactdouble-windowbody nowhasbalancedmeridians,D<3.185143858,material>.20649575D,reach>=.319;native649402probes/0undecided androotfullbalancebudgets. Fixedg/movieopen.
 Ret60 only64 reviewedidentityprefixes shared;allliteral tails/science preserved;complete37377B/48727B restoration pluspriorgates. a3d2f5d9f1da975963bf2abf3a742e41db2089fa rulesread;2/5 signcrossinginvalid acrossk10pole;continuewholemetricwork.
 Native48308382136 read2b2c8095686f16395e5fc12310148c6ef5095ea1/rulesunchanged;precommit restorationtarget lookup failed;retry keeps all originalchecks andincludes unchanged historicalfiles explicitly.
+
+2026-12-09 Astra-larger-6b811939-20261207: R1489 exactwhole-sphereinverse-angleGramidentity andSAME-inputfulltube>=.772 proved;4outwardcovers/36originalfinitecases complete. Fixedgmacromovieopen.
+Ret59only75reviewedidentityprefixes shared;allscientific/literal tails andwhole48048/58648B retained. 5c23b73ff50370bb7dbe4a9b8d3e59b241d5e7f6 ruleschecked;OSC historicalreadbackfill verified;continueactualwholemetricinputs.

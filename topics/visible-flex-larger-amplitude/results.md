@@ -70,3 +70,5 @@
 | [R1487](results/R1487-global-third-order-static-deformation-with-a-free-radial-reference.md) | 同一严格母面允许二阶改变径向参考度量时，三阶全极相容与全局修正成立；原6个高模区间预算全返，固定g强幅仍未付。 |
 
 - [R1491](results/R1491-a-thick-two-window-sphere-with-exact-mirror-balance.md): one exact closed two-window receiver has a true equal-meridian root,continuousD<3.185143858,material>.20649575D andreach>=.319 onthe SAME parameterbox;fullnormal-tubeproof andoriginalcompletebudgets included. Fixedg/image-changingmovie remainsopen.
+
+- [R1489](results/R1489-closed-inverse-angle-spheres-with-exact-rank-one-remainder-and-tubes.md): global analytic actual positions with exact rank-one Gram excess;SAME R1484mother hasfull-time reach>=.772 forpuree<=.04/mixede<=1/32. Fullpole/normalmapproof,4correctedcovers andalloriginal36cases retained;common-g macromovieopen.
