@@ -1,0 +1,23 @@
+# A fifth reflection load on the complete physical sphere
+
+The [certified Airy sphere](R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md) has a nonrigid fourth-order path. Its remaining fifth-order condition can be computed directly. The physical positive disk has a Dirichlet height, the exterior is the entire mixed annulus, and both use the same fixed meridian through every coefficient. The first five time coefficients refer to the Taylor series with the factorials absorbed in the coefficients.
+
+With $d$ the downward world height, $f(d)$ the horizontal radius, $h=f'$, $q=f''/f$, and $k,m,n$ the orthonormal second fundamental form, the transfer is
+$$
+k_d=\frac{\sqrt{1+h^2}}{f}m_\theta+\frac h f(n-k),\qquad
+m_d=\frac{\sqrt{1+h^2}}{f}n_\theta-2\frac h f m,\qquad
+kn-m^2=-\frac{q}{(1+h^2)^2}.
+$$
+At degree $j$, each field involves frequencies $2l$ with $|l|\le j$ and $l\equiv j\pmod2$. Exact convolution of these coefficients gives a finite angular transport at each order. On the whole positive disk the coefficients of the Darboux equation follow from its quadratic covariant determinant and the quadratic gradient term. All higher Dirichlet controls move actual disk heights. The outside source is the resulting disk boundary shape operator. It is not obtained by differencing the responses at neighboring nonzero phases.
+
+On the representative inside the already certified root box, the two complete calculations gave fifth sine coefficients $8.1940690$ and $8.1953373$. On the finer calculation the first and third coefficients were $-1.45\,10^{-10}$ and $1.64\,10^{-8}$. The maximum fifth polar equation residual at the collocation points fell from $5.86\,10^{-5}$ to $5.80\,10^{-8}$. These figures are numerical. They neither prove a nonzero fifth coefficient of the exact root nor supply a metric at finite amplitude. The scaled five-row differential on fifteen meridian controls had least singular value $0.0224053$. A broad finite fit on that original knot set brought the fifth coefficient to $0.70301$ while its first and third conditions equaled $0.0416572$ and $-0.159141$. Those conditions must both vanish on the same meridian.
+
+There is a regular two-equation form near the sixth angular mode. Let $H$ be the free $\cos(6\theta)$ height at time degree three. After solving the degree-two fourth harmonic, the degree-three sixth output is $A_6+B_6H$. Solve the degree-four fourth and eighth outputs at this same $H$ whenever their two linear transfers are nonzero. Then the degree-five second output is $A_5+B_5H$. Indeed each appearance of $H$ costs three degrees, its interaction with degree one enters degree four linearly, and no product with two copies can enter degree five. The two degree-four solves have an $H$-independent linear part. Thus
+$$
+A_5 B_6-A_6 B_5=0
+$$
+is necessary, and it is sufficient for these two scalar equations if $(B_5,B_6)\ne(0,0)$. One may then use the better-conditioned equation to recover $H$. A sign change of a quotient across $B_6=0$ has no such implication. The unresolved stages include exact closure at each later odd degree, solvability of the full reflection equation, and both macroscopic conditions on an actual finite motion.
+
+**Provenance.** [Physical Taylor source](../scripts/r940_shoot_the_complete_fifth_order_positive_disk_and_mixed_annulus_on_the_certified_airy_sphere.py), [parameters](../computations/shoot-the-complete-fifth-order-positive-disk-and-mixed-annulus-on-the-certified-airy-sphere-20261209/request.json). Source commit `9458b928c0c11feccd608a95cecc73b5f47d1eb6`, trigger `31de80cbce6b453ca4edd3325cd5f419fc535af1`, run `48226624780`, job `148039821344`, artifact `16247932015`, 3306 bytes, SHA-256 `c4d39772dca0855c604055ceb7025c2d1b91438b3d5b7bbf5897decb95e5d618`.
+
+Run `48227449323` continued from this fifth coefficient with real node heights and six independent span lengths. On the original polar radius and fixed action the smoothed finite fifth load $7.3759$ was reached with first and third loads $1.1\,10^{-8}$ and $1.7\,10^{-7}$ and sampled $D\max|\kappa|/10=0.97499$. At polar radius $.565$ the free-action continuation lowered its fifth load to $0.09586$, but the remaining first and third loads were $0.01273$ and $-0.03185$. The separately started radius $.50$ bore a negative fifth coefficient while its first and third loads remained $0.02724$ and $-0.08098$. These are different metrics. Opposite projected signs on those two imperfect lower-order configurations do not prove an exact crossed zero on the constrained manifold. [Parameters and parent IDs](../computations/continue-the-complete-reflected-disk-through-its-fifth-order-load-with-free-turning-positions-20261209/request.json).
