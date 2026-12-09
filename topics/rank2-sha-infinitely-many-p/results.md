@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1514（原奇层角分量全消与完整环类投影）**。奇准典范同源的Frobenius交换源靶CM标架，真实微分倍率把原完整奇层迹读成 n≡−1 mod(p+1) 角分量；由全部奇层确定其整函数恒零。两曲原μ3饱和标相同，故另一完整槽与秩零参考共享，并给保旧标混合返回的首角非零。全部optimal核的真实范数与理想Möbius反演给精确环类算子；原导子17的六个固定环类字符投影均在native偶盘消失。移动非零在这些完整投影中抵消，尚未回到原二次项。[完整证明](results/R1514-the-vanishing-odd-component-and-complete-native-ring-class-projections.md)。
+
 - **R1513（原Hamilton余数的单一固定旧指数与真实深射线Kummer比较）**。原全旧射线上真实Hamilton余数因原全局单位与物理对合而为144次幂。若成功研究素数只有有限个，一致小矩尾界及有限CRT给正密度辅助素数，其余数阶整除仅由固定旧模数决定的 m/gcd(m,144)，该指数不依赖未知例外集合。另在原深辅助射线上，以真局部惯性和赋值满秩子式证明固定代数数的Kummer指标可独立任取，而原Hamilton指标已被原范数关系强制深整除。固定指数关系的零密度或原余数阶的实际下界仍待证明。[完整证明](results/R1513-one-fixed-old-exponent-for-the-native-hamilton-residue-and-its-deep-kummer-comparison.md)。
 
 - **R1512（纯全纯值的通常Selmer下界及原648旧标上的两个显式余数）**。在真实Honda参数与原椭圆单位上构造积分全纯系数行；完整范数关系使这些行在指定深度与原有限Kummer行同余，故出版basic-element方阵给通常Selmer下界。两次Cartier下降及原90等分多项式的zeta值，把首四个Honda读数化为同一648旧标上的有限和；其中前两项无条件为零，后二项任一非零即推出整个通常 Sha 主部为零。高阶非零不能代替这两项；它们在无穷研究素数上不同时为零仍待证明。[完整证明](results/R1512-pure-holomorphic-selmer-bounds-and-two-explicit-residues-over-the-original-648-marks.md)。
