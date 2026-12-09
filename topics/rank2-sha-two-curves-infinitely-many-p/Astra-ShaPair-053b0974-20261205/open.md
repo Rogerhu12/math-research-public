@@ -41,3 +41,5 @@ R207的Bernoulli乘子和两个Mahler整数修正删去移动cyclotomic lcm，�
 R216现已证明两原U的任非零mod-p线性组合在squarefree m²上有无限Kummer秩；各实际dλ(m)有无限1mod12分母，GF超越，固定split log序列无限Q-rank且不满足Qbar(z)线性ODE。它使用别处probe，不改212/213对研究p自身的principal-unit要求。
 
 要把该独立性用于主目标，必须从原坏条件证明一个真正矛盾的同源结构。217新固定proper曲线Hecke realization的草稿保不断新增的primitive水平极点；不能只凭213固定Frobenius表示推断其Kummer类或边界落在固定有限维空间。当前转向同一个原cycle处principal-unit交数及真实reciprocity，保所有移动极点及旧相位。
+
+R214给真正cross-probe正反读数差/和的任意高秩，并保全同余及generic性。故简单有限rank的交换式不能由现接口成立；这不决定任何原diagonal读数。215须从完整同probe trace读取原diagonal，保level-ℓ² kernel、两个horizontal轴与ReL同源矩。

@@ -31,9 +31,11 @@ root唯一tree/ref/issue写者；original追真实同probe旧层迹，literature
 212（149cadbf；issue7552175751）同原逐ideal U(m)在p≡2mod3两型全深directed congruence与D=0等价；真实tame指数、σ Euler、4loggp及未投Q^t壳p^(2r−2)精度完整。固定三维Frobenius条件和dλ(m)=ImUλ(m²)在11mod12的二阶Gauss等价已付，不预设代数性。
 213（5c23b73f；issue7552217011）给p≡1mod3输入闭腿的真实ring-class周期及同y同向配对，先消非unit/零深pole。固定𝒲的全good p Frobenius卷积带c=2d0+10损失，n=1 eventual等价D=0。ordinary α^h−1的有限价与inert反向k+d−d0−2保留；并非所有p的简单Gauss式。
 
-216：[完整证明](results/R57-two-hundred-sixteenth-supplement-infinite-kummer-rank-on-the-original-square-index-gaussian-products.md)。每个固定大p、每个非零(u,v)∈Fp²，原U_a(m²)^uU_c(m²)^v在squarefree m上逃出任有限Kummer span。原old全square norm投影、73 constant⊕St删star frame、square-subgroup的整Ad递推、不同Chebot primes及共同谱分母精度全付。ideal fresh valuation为4c，未换seed/未用Xiao。两原有理d序列因此有无穷1mod12分母素数、生成函数超越；固定split log序列无限Q-rank，排Qbar(z)线性ODE。root完整两稿/script已读、actual package36753B；一次1500检查已核。**仍是别处probe检测，不给原研究p自身principal-unit位。**
+216（f420efc0；issue7552398330）：[完整证明](results/R57-two-hundred-sixteenth-supplement-infinite-kummer-rank-on-the-original-square-index-gaussian-products.md)。每个固定大p、每个非零(u,v)∈Fp²，原U_a(m²)^uU_c(m²)^v在squarefree m上逃出任有限Kummer span。原old全square norm投影、73 constant⊕St删star frame、square-subgroup的整Ad递推、不同Chebot primes及共同谱分母精度全付。ideal fresh valuation为4c，未换seed/未用Xiao。两原有理d序列因此有无穷1mod12分母素数、生成函数超越；固定split log序列无限Q-rank，排Qbar(z)线性ODE。root完整两稿/script已读、actual package36753B；一次1500检查已核。**仍是别处probe检测，不给原研究p自身principal-unit位。**
 
-214双向probe residue任意高秩完整稿已读，Raynaud补证待实际blob发表；215真全Γ0双迹继续。217在固定proper曲线给原全U的真Hecke norm，仍有无穷新极点，稿在读；不能由213直接压为有限boundary再套216矛盾。正继续实际principal-unit交数与reciprocity。
+214：[完整证明](results/R57-two-hundred-fourteenth-supplement-unbounded-rank-of-forward-and-reverse-power-residue-symbols-of-the-original-lifts.md)。任h有真实distinct-prime双向power-residue数组：forward固定列w、reverse独立非零对角，任angle归一的和/差rank≥h−1。所有q、probe保1modp及真Gaussian generic residue，输出可独立选1/5mod12。Raynaud finite-flat惯性、整combined trace的tame扰动、fresh ramification与Kummer交域全付。root完整14903B稿及primary已读；没有给diagonal JqE(q)或低rank reciprocity。
+
+215真全Γ0双迹继续。217在固定proper曲线给原全U的真Hecke norm，仍有无穷新极点，完整稿已读待actual发表；不能由213直接压为有限boundary再套216矛盾。正继续实际principal-unit交数与reciprocity。
 
 ## 实际同步与规则
 
@@ -48,6 +50,6 @@ root唯一tree/ref/issue写者；original追真实同probe旧层迹，literature
 source71 run48308462773/job148318965149两仓partial clone/literal pull成功、clean，13:11:37 root完整log读；三规则不变且均未越一小时。103条题目录外101会不变；私22条仅484/957新H，九issue仅own210/211两评增量均全文读。见[source71](notes/source-sync71-and-the-full-original-gaussian-shells-20261209.md)。下次actual截止14:06:51/14:09:54 UTC，计划13:50前请求；每pull后立即核根/题面差异，请求/API读不计pull。
 
 native13:00:17只读pwd在进程前仍不可用。根17小文本fallback，fresh-parent/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行，PAT仅CLI瞬时。12:28/12:39–13:02实际403退避已同请求成功恢复，未换身份或端点；完整收据在归档。
-- api_fallback_checked_commit: 5b45fc5a76b1f9109b35b45afc6f8e8025724b03
-- api_fallback_checked_utc: 2026-12-09 13:21:50 UTC
+- api_fallback_checked_commit: d2786ed72685930ad0564af1fa124b8445441d32
+- api_fallback_checked_utc: 2026-12-09 13:23:41 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

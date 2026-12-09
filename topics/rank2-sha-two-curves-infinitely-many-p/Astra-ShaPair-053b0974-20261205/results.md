@@ -7,3 +7,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.216：原square-index两行任非零组合的无限Kummer秩
 
 [完整证明与两行附录](results/R57-two-hundred-sixteenth-supplement-infinite-kummer-rank-on-the-original-square-index-gaussian-products.md)；[整Ad递推检查](scripts/r216-integral-adjoint-square-trace.mjs)。每固定充分大p和非零(u,v)，原U_a(m²)^uU_c(m²)^v在避任有限集的squarefree m上逃出任有限Gaussian Kummer span。全部old-square labels、73 augmented frame和只除2的Ad trace多项式保持原两行，Chebot各字取不同prime，全部谱分母用固定额外精度付。ideal/generator倍率12及fresh valuation4c明确。两原有理dλ(m)=ImUλ(m²)有无限1mod12分母素数，生成函数超越；各固定split log序列无限Q-rank，因而无Qbar(z)系数线性ODE。root完整两稿与script读，actual完整包及一次1500有限检查已核。检测probe仍不同于研究p自身，尚未由此证任何无穷原Sha有限供给。
+
+
+## R57.214：两原提升的正反power-residue矩阵无界秩
+
+[完整证明](results/R57-two-hundred-fourteenth-supplement-unbounded-rank-of-forward-and-reverse-power-residue-symbols-of-the-original-lifts.md)。任固定大研究p、任h，选择h个真实probe与h个disjoint正密度输出类，forward读数固定列w、reverse读数为任指定坐标；任angle归一的和/差rank≥h−1。保全部prime同余、Gaussian generic条件、原3处norm sign及study两型。fresh ramification使完整forward Galois场与Kummer场在Kζp上线性不交。root完整定本及Raynaud原刊finite-flat惯性已读；原finite trace整而非逐谱整的精度保持。结论限不同prime的交叉读数，不得转成原diagonal JqE(q)或套R209得到新NV。

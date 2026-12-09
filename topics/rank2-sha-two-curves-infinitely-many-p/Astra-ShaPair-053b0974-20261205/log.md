@@ -1,6 +1,6 @@
 # log
 
-216：两原平方指标任非零组合无限Kummer秩；实际d超越、fixed-log无代数系数ODE。
-213已5c23b73f，issue7552217011；固定Frobenius不自动给有限boundary。
-source71两仓actual13:06:51/13:09:54，规则不变；下次14:06/14:09前。
-214待actual稿；215真同probe迹、217原几何principal-unit继续，两个目标仍开。
+214：真forward/reverse cross-prime矩阵任高秩；Raynaud原惯性条件已核。
+216已f420efc0，issue7552398330；原平方壳联合无限Kummer秩已发表。
+source71两仓actual13:06:51/13:09:54，三规则不变，下次14:06/14:09前。
+215同probe真旧层迹、217实际principal-unit交数继续，两目标仍开。
