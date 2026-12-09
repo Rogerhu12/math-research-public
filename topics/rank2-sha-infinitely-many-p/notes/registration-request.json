@@ -1,32 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "28806a327d400b7c70d8d75d6d074a972fa0490b",
-  "supplements": [
-    {
-      "number": 1535,
-      "source": "notes/2026-12-09-the-horizontal-cost-and-the-actual-new-denominator-primes-of-a-fixed-specialization-of-the-elliptic-difference-equation.md",
-      "source_blob": "07c7bed1771fd5ce9921b4f352de95c73bfe59b1",
-      "result": "results/R1535-two-fixed-tests-for-the-fourth-order-zero-of-the-original-ordinary-mellin-transform.md",
-      "title": "真实水平特化分母与其无穷素因子",
-      "summary": "原Gauss方程的水平本原分母有8n log n+O(n)的Mahler高度；固定有理特化后至少7n log n量级不能被原a_n分子吸收。用奇p几何测度的非零有理极限和p=2的准确估值，证明同一1/2特化在原Néron坐标确有无穷非整素数。它们仍可能来自inert或移动水平因子，不能算作原Mellin判据的无穷p。并给处处竖直Gauss整且复1/8阶整的明确超越反例，固定Bost入口尚缺的水平条件。"
-    }
-  ],
+  "reviewed_commit": "fdb195ca3a78c0682eca1b01dc7fbf12e2a679e7",
   "entries": [
     {
-      "number": 1536,
-      "source": "notes/2026-12-09-a-rational-involution-between-three-marked-toric-lines-in-the-ordinary-representation-of-the-curve-with-coefficient-1296.md",
-      "source_blob": "5007c2f6829b97d8ec4efc70c02f187bd4841e37",
-      "result": "results/R1536-a-rational-involution-and-its-full-centered-system-on-three-native-toric-lines.md",
-      "title": "三条原环面线的有理对合及完整中心化系统",
-      "summary": "在固定π1296上保留原(-648,-2592)、(2500,225)、(-200,-180000)三对，范数60元素q²=-60的完整投影权为1/240与1/720。算尽2、3、5位及19位真轴，六维压缩满足W*W=1−T²；加正规化子成十二维。非平凡old射线上确有非零移动质量及原标下一阶对数，但中心化后该右端为零，任意三条补空间读数均可延拓。故已算的真实算子关系不强制三条native导数之一非零，保留所有参考项后仍需新算术输入。"
+      "number": 1538,
+      "source": "notes/2026-12-09-the-exact-common-denominator-exponent-of-the-original-ordinary-moments-after-removing-the-horizontal-factors.md",
+      "source_blob": "cf3dd403d2c348901cf585eb11a04a5a4f4b277b",
+      "result": "results/R1538-the-exact-denominator-growth-threshold-for-the-original-ordinary-moments.md",
+      "title": "原普通矩内容的准确公分母增长阈值",
+      "summary": "令固定整导数A_n=D^{n+1}n!a_n/δ，d_n为所有p−1|n的原大split素数的p^{1+vp(n)}乘积，b_n=A_n/d_n⁴。每个研究p处全列b_n整恰等价于原C_p阶至少4，所有其他素数处均整；无条件d_n²|A_n。若h_p<4，公分母在该p的最终指数精确为(4−h_p)(1+floor log_p(N/(p−1)))−vp首系数。因此有限检测集恰给某整指数的多项式增长，无限检测集恰给log D(N)/log N趋于∞；每个检测p的整个通常主部有限。已去除移动水平分母和inert污染，尚须证明这个原公分母确实超多项式。"
     },
     {
-      "number": 1537,
-      "source": "notes/2026-12-09-one-marked-horizontal-prime-removes-the-largest-class-group-factors-on-the-original-division-field.md",
-      "source_blob": "c00bb138ebbeced997b3d300102d55aa019459ce",
-      "result": "results/R1537-the-original-horizontal-symbol-and-the-largest-division-field-class-group-factors.md",
-      "title": "同一原辅助素数的符号与division类群最大因子",
-      "summary": "在V_n=K(E225[p^n])的真实物理类群商中，每个完整原条件且Weil配对为单位的q，其一条标记素理想轨恰剥去最长自由因子，Fitt₀等于原Fitt₁；充分深层该理想准确等于(p^{m_p}d_q²)，由R1452实际Robert系统的Fitting等号取得反向尺度。同一有理q两轨的最小剩余长度是Σ_{i≥3}a_i，并在保留所有old及Weil区分的正密度q上实现；联合Hilbert/Kummer不假设独立。仍需无穷study p使该最小长度小于n。"
+      "number": 1539,
+      "source": "notes/2026-12-09-an-elliptic-bernoulli-hurwitz-series-with-integral-coefficients-at-inert-primes-and-the-original-ordinary-fourth-order-test.md",
+      "source_blob": "7c5796a028b1a868f3a96b3da8d953748636fa46",
+      "result": "results/R1539-a-fixed-elliptic-hurwitz-series-detecting-only-original-ordinary-certificates.md",
+      "title": "仅检测原ordinary证书的固定椭圆Hurwitz级数",
+      "summary": "以原Néron函数J=−y/x定义H_n，实际椭圆伪测度等于Ω_p^{-1}乘经典Bernoulli伪测度加整测度，故仅平tame分支有准确一阶单位极。固定Hecke级数l₅的Dwork方程消掉全部五个Igusa因子；所得H(T)=D_zΣa_n(H_n/n)⁴zⁿ于z=l₅(T)，在每个大ordinary p整恰等价于原C_p∈X⁴。惯性位由真Lubin–Tate尺度和四个(n−1)!证明整条原有理级数无条件整。故每个新增大分母素数都是原曲线整个通常主部有限的证书；复Gevrey阶仍为4，尚须证明这条固定有理级数使用无穷不同分母素数。"
     }
   ]
 }
