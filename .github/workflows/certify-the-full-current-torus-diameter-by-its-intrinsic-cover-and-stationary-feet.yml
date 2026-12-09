@@ -250,6 +250,7 @@ jobs:
           if-no-files-found: warn
           path: |
             topics/visible-flex-new-mechanism/directed-initial-position-normal-and-material-grid.npz
+            topics/visible-flex-new-mechanism/actual-initial-focal-oracle-and-verified-world-inputs.tgz
             topics/visible-flex-new-mechanism/actual-integer-intrinsic-net-bounds.txt
             topics/visible-flex-new-mechanism/entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json
             topics/visible-flex-new-mechanism/current-centered-materials-and-affine-image-motion.json

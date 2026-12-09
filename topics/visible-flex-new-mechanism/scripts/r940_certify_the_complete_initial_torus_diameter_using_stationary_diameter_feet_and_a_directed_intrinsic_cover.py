@@ -47,6 +47,21 @@ def write_fourth(d):
                          ' '.join(base.dyadic(x) for row in M for x in row)])+'\n')
 
 
+def save_reusable_oracle():
+    import hashlib,re
+    src=Path("initial-diameter-net.cpp")
+    word=src.read_text()
+    names=sorted(set(re.findall(r'"([^"/\n]+\.(?:txt|bin))"',word)))
+    inputs=[src]+[Path(n) for n in names if Path(n).is_file()]
+    if not any(x.name=="raw-rational-world-net.bin" for x in inputs):
+        raise ValueError("missing raw rational patches for the independent focal continuation")
+    manifest={x.name:dict(bytes=x.stat().st_size,sha256=hashlib.sha256(x.read_bytes()).hexdigest()) for x in inputs}
+    manifest_path=Path("initial-focal-input-manifest.json")
+    manifest_path.write_text(json.dumps(manifest,indent=2))
+    with tarfile.open("actual-initial-focal-oracle-and-verified-world-inputs.tgz","w:gz") as pack:
+        for x in [*inputs,manifest_path]:pack.add(x,arcname=x.name)
+
+
 def main():
     ctx.prec=144;os.environ.update(TRUE_STATE='0',TRUE_PART='0')
     read=base.read
@@ -62,6 +77,7 @@ def main():
         Path('all-terminal-scale-factors.txt').write_bytes(archive.extractfile('all-terminal-scale-factors.txt').read())
     marked.run(fourth)
     marks.prepare_groups(0,model,raw,first,second,third);write_fourth(fourth);compile_kernel()
+    save_reusable_oracle()
     subprocess.run(['./whole-net'],check=True)
     cells,leaves,unresolved,depth,cfail,ncalls,tested,lo,hi,den=map(int,Path('actual-integer-intrinsic-net-bounds.txt').read_text().split())
     d0=F(isqrt(lo),den);d1=F(isqrt(hi)+1,den)
