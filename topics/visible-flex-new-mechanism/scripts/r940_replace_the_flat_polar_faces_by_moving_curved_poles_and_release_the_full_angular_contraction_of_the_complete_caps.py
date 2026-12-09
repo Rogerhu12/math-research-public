@@ -1,0 +1,153 @@
+"""Physical point poles and angular curvature-measure splitting on four whole disks."""
+import argparse
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy.integrate import cumulative_trapezoid
+from r940_finish_the_actual_mixed_cauchy_shoulder_by_a_whole_curved_disk_and_compare_its_boundary_registered_harmonic_tensors import Cap, R, H, EY, harmonic
+
+
+class PointCap(Cap):
+    def split(self, h, hp, u):
+        """Green kernel of (1+d_phi^2) on centrally symmetric support functions."""
+        co = self.n[:, 0]
+        si = self.n[:, 2]
+        mass = self.phis * h + self.dp(hp) * self.phis
+        n = self.N // 2
+        # Symmetrize quadrature only for the split. Keep h2=h-h1 and hp2=hp-hp1 exactly.
+        # Antiperiodicity of sin and cos at each half-period endpoint.
+        def half(v):
+            first = (v[:n] - v[n:]) / 2
+            return cumulative_trapezoid(np.r_[first, -first[0]],
+                                        dx=self.P / self.N, initial=0)
+        A = half(co * mass * u)
+        B = half(si * mass * u)
+        a = 2*A[:-1]-A[-1]
+        b = 2*B[:-1]-B[-1]
+        h1 = (si[:n]*a-co[:n]*b)/2
+        d1 = (co[:n]*a+si[:n]*b)/2
+        return np.tile(h1,2), np.tile(d1,2), float(mass.min())
+
+    def mesh(self, length, params, nr):
+        lo, hi, amp, angle, zeta = params
+        phi = np.arctan2(self.n[:, 2], self.n[:, 0])
+        c = np.cos(phi-angle)
+        s = np.sin(phi-angle)
+        p0 = R*H+4*.08**2
+        aa = (p0*np.exp(zeta)-R*H)/4
+        bb = (p0*np.exp(-zeta)-R*H)/4
+        D = np.sqrt(aa*c*c+bb*s*s)
+        Dp = (bb-aa)*s*c/D
+        u = (1+amp*(c*c-s*s))/2
+        qmin = np.inf
+        wmax = -np.inf
+        support = np.inf
+        rings=[]
+        def add(h, hp, z, q):
+            nonlocal support
+            na = 1/np.hypot(1,q)
+            normal = na[:,None]*(self.n-q[:,None]*EY)
+            core = h[:,None]*self.n+hp[:,None]*self.tang+z[:,None]*EY
+            world = core+R*normal
+            support = min(support,float(np.sum(normal*(world+.1*EY-.82*normal),axis=1).min()))
+            rings.append(world)
+        for a in np.linspace(0,1,max(12,nr//3)+1):
+            z=self.zc+(self.zb+length-self.zc)*a
+            h,q,hp,_=self.spacer(z)
+            # At varying z(s), remove the chain-rule term for the constant-height derivative.
+            dzds=(1-a)*self.zcp*self.phis
+            qphi=self.qp-self.w*self.zcp+self.wp*(z-self.zc)
+            qmin=min(qmin,float((self.phis*h+self.phis*self.dp(hp)-qphi*dzds).min()))
+            add(h,hp,z,q)
+        h0,q,hp0,qp=self.spacer(np.full(self.N,self.zb+length))
+        C=h0-D+H*q
+        Cp=hp0-Dp+H*qp
+        c1,cp1,rhoc=self.split(C,Cp,u)
+        c2=C-c1
+        cp2=Cp-cp1
+        for v in np.linspace(0,1,nr+1)[1:-1]:
+            x=np.sin(np.pi*v/2)
+            y=np.sqrt((1-x)*(1+x)*(1+x*x)*(1+x**4))
+            dy=-4*x**7/y
+            ddy=-28*x**6/y-16*x**14/y**3
+            a=np.clip((x-.25)/.25,0,1)
+            chi=1-a**3*(10-15*a+6*a*a)
+            dchi=-120*a*a*(1-a)**2
+            ddchi=-960*a*(1-a)*(1-2*a)
+            f=.5*H**2*x*x*chi
+            fx=.5*H**2*(2*x*chi+x*x*dchi)
+            fxx=.5*H**2*(2*chi+4*x*dchi+x*x*ddchi)
+            h=D*y+c1*(1-x**lo)+c2*(1-x**hi)+H*q*(x-1)+f*self.w
+            hp=Dp*y+cp1*(1-x**lo)+cp2*(1-x**hi)+H*qp*(x-1)+f*self.wp
+            hx=D*dy-c1*lo*x**(lo-1)-c2*hi*x**(hi-1)+H*q+fx*self.w
+            hxx=D*ddy-c1*lo*(lo-1)*x**(lo-2)-c2*hi*(hi-1)*x**(hi-2)+fxx*self.w
+            qmin=min(qmin,float((self.phis*(h+self.dp(hp))).min()))
+            wmax=max(wmax,float((hxx/H**2).max()))
+            add(h,hp,np.full(self.N,self.zb+length+H*x),hx/H)
+        center=len(rings)*self.N
+        rings.append((self.zb+length+H+R)*EY)
+        V=np.vstack(rings)
+        I=np.arange(center-self.N).reshape(-1,self.N)
+        J=np.roll(I,-1,axis=1)
+        B=np.arange(center-self.N,center)
+        T=np.vstack([np.column_stack([I.ravel(),J.ravel(),(I+self.N).ravel()]),
+                     np.column_stack([J.ravel(),(J+self.N).ravel(),(I+self.N).ravel()]),
+                     np.column_stack([B,np.roll(B,-1),np.full(self.N,center)])])
+        self.diagnostics.update(minimum_spatial_support=support,minimum_section_speed=qmin,
+          max_spacer_second_height=float(self.w.max()),max_bowl_second_height=wmax,
+          minimum_curvature_measure_of_unsplit_core=rhoc,
+          analytic_pole_K=(H/p0)**2,pole_principal_curvatures=[H/(4*aa+R*H),H/(4*bb+R*H)])
+        return V,T
+
+
+def relative(G,B):
+    a,b,c=G.T
+    d,e,f=B.T
+    D=d*f-e*e
+    A=a/d
+    B12=(b-a*e/d)/np.sqrt(D)
+    C=(c-2*b*(e/d)+a*(e/d)**2)*d/D
+    h=(A+C+np.hypot(A-C,2*B12))/2
+    l=(a*c-b*b)/(D*h)
+    w=np.sqrt(D)
+    ell=np.maximum(abs(np.log(h)),abs(np.log(l)))
+    return dict(max_log=float(ell.max()),rms_log=float(np.sqrt(np.average(ell**2,weights=w))),
+                trace=float(np.average((A+C)/(2*np.sqrt(h*l))-1,weights=w)),
+                min_relative=float(l.min()),max_relative=float(h.max()))
+
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument('cfg');ap.add_argument('--input',type=Path);ap.add_argument('--out',type=Path)
+    args=ap.parse_args()
+    cfg=json.loads(Path(args.cfg).read_text())
+    rec=json.loads((args.input/'summary.json').read_text())
+    args.out.mkdir(exist_ok=True)
+    out=[]
+    idx={}
+    for level,(nr,nobs) in enumerate(cfg['refinements']):
+        for i,t in enumerate(cfg['phases']):
+            meta=next(x for x in rec if x['N']==cfg['N'] and x['lambda_value']==cfg['strength'] and x['phase']==t)
+            cap=PointCap(np.load(args.input/f"state-{cfg['N']}-{cfg['strength']}-{i}.npz"),meta)
+            pars=cfg['parameters'] if (i and level==0) else [idx.get(i,cfg['parameters'][0])]
+            best=np.inf
+            for par in pars:
+                try:
+                    V,T,geom=cap.physical(par,nr)
+                    chart,G=harmonic(V,T,cap.N,nobs)
+                    if G is None: raise ValueError('nonpositive canonical chart')
+                    if i==0: ref=G
+                    cost=relative(G,ref)
+                    res=dict(level=level,phase=i,parameters=par,price=cost,geometry=geom,chart=chart)
+                    if cost['rms_log']<best:
+                        best=cost['rms_log'];idx[i]=par
+                        np.savez_compressed(args.out/f'cap-{level}-{i}.npz',V=V,T=T,G=G,parameters=par,
+                                            area_target=geom['goal'],spacer=geom['spacer'])
+                except (ArithmeticError,ValueError,RuntimeError) as exc:
+                    res=dict(level=level,phase=i,parameters=par,failed=str(exc))
+                out.append(res)
+                print('WHOLE_POINT_POLE_CAP',json.dumps(res),flush=True)
+                (args.out/'summary.json').write_text(json.dumps(out,indent=2))
+if __name__=='__main__':
+    main()
