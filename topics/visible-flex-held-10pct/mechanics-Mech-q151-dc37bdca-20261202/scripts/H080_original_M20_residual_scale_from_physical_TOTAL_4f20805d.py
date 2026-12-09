@@ -158,6 +158,12 @@ class OriginalResidual:
         eig_allowance = eig_residual + 8 * gamma(M) * knorm
         self.kerror = float(assembly)
         self.mu = float(ev[0] - assembly - eig_allowance)
+        self.diagnostics['base_metric_initial'] = dict(
+            smallest_computed_eigenvalue=float(ev[0]), eigenpair_residual=eig_residual,
+            eigenvalue_allowance=eig_allowance, assembly_allowance=assembly,
+            positive_lower_estimate=self.mu, K_inf=knorm,
+            new_Z_constraint_norm=self.zeta, constraint_right_inverse_min_singular=d,
+            new_Z_orthogonality_norm_upper=orth)
         require(self.mu > 0 and math.isfinite(self.mu),
                 "Base metric has no supported positive numerical lower estimate")
         self.factor = cho_factor(self.K, lower=True, check_finite=False)

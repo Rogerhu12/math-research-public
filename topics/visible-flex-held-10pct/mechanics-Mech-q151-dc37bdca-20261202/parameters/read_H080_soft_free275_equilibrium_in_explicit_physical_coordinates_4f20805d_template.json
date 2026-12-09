@@ -1,0 +1,19 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+    "0e1350b26f25c08f5b9f4267d57ade9a738282ccc459cd4ff3c4d3ff217a6673"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d.json",
+    "82748f31764383b7ffd57e34152233c96fa0601bd0592eeec5d5b303046f912d"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d_job.json",
+    "e9f524ac80b06650c92f36f375029d14a5769f1c85ef7d2876dbb02e7b8ce22d"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "reader_case": null
+}

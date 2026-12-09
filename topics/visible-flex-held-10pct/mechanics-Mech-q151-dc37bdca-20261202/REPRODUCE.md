@@ -99,3 +99,11 @@ H8free纯读使用原ed2ba867…，actual run48226643053/job148039945346/source 
 [同步回程原532纯读](parameters/read_H080_fixed_sync_return310_actual_532_native_cycle_continuation_4f20805d.json)使用run48231524558/job148056342223/source a4460e23d04dd6bca90cb9c297e4860c256e104f及原真实4254541 B归档。没有从失败状态推定任何新平衡。
 
 [H8新坐标与原尺度推导](notes/H080_same_physical_space_and_original_residual_scale_4f20805d.md)和16688 B/9faa37ee…模块已静审并整文回读，记录所有数值余量而不称证明；独立源保留G5/4096、G3/4096、G5/8192。[完整签名](notes/batch549_original_H020_summary_and_total_secants_with_sync310_readback_4f20805d.json)。
+
+## 550：两个邻点的明确新坐标世代
+
+实际参数为[265°](parameters/contact_H080_soft_free265_from_retained_field_in_explicit_physical_coordinates_4f20805d.json)与[275°](parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d.json)，除degree、current、field archive和对应固定来源外逐字相同，共用94635f17…物理入口。主源及两个独立源不变。原父梯度直接bind，开始点不新积材料；此后的每块配对工作、已接受场和新方向保存于独立coordinates/search/verification空间。
+
+[原有限输入清单](notes/H080_3027_finite_physical_input_inventory_after_M20_A_H0_recovery_4f20805d.json)保存原ZIP、每个必要小成员及raw身份；base A/H0取547实际复制，12phase与geometry取547真实备份，pressure36取543真实备份。每个原件恢复后再核整ZIP并按4 MB容器保留在Actions中，Git只有小记录。14,000 MiB是磁盘缓存上限并留2 GiB磁盘余量，非内存额度。
+
+[原尺度推导](notes/H080_same_physical_space_and_original_residual_scale_4f20805d.md)对应当前17102 B/218629f9…实现；unsupported仍允许优化但不放行。measurement完成、三源驻定、非零比较2%与全案结论分列，全案状态保持null，待实际联合读回才填。[本轮签名](notes/batch550_H080_two_neighbours_in_the_same_physical_space_4f20805d.json)。

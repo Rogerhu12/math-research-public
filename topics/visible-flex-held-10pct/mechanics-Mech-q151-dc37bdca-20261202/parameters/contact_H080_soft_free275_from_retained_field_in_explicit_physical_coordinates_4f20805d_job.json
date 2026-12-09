@@ -1,0 +1,18 @@
+{
+  "name": "H080-soft-free275-continue-the-retained-field-in-explicit-physical-coordinates",
+  "script": "contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free275_from_retained_field_in_explicit_physical_coordinates_4f20805d.json",
+    "--plan-sha256",
+    "82748f31764383b7ffd57e34152233c96fa0601bd0592eeec5d5b303046f912d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
