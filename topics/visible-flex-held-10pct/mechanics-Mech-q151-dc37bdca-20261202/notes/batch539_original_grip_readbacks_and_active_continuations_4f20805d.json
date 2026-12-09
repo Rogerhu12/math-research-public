@@ -1,0 +1,487 @@
+{
+  "schema": "q151-runtime-checkpoint-539",
+  "session": "Mech-q151-4f20805d-20261202",
+  "recorded_at": "2026-12-09 06:24:33 UTC",
+  "prior_full_checkpoint": {
+    "ref": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+    "path": "notes/batch538_original_JSON_delivery_checkpoint_4f20805d.json",
+    "bytes": 11247,
+    "sha256": "fd6b33a543c6a87e058523a511ee115428502ca1581cd6e7a9fb6488b40b3829"
+  },
+  "publication_baseline": {
+    "commit": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+    "engineering_tree": "21fc565d4eade8340275f689d5b371b6bc25d23b",
+    "engineering_bytes": 199990089,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 148075897922,
+    "attempt_output": "extension-25-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T05:38:15.732687+00:00",
+    "private_completed_utc": "2026-12-09T05:38:23.331108+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T06:38:15.732687+00:00",
+    "next_request_target_job_id": 148075897922,
+    "next_request_utc": "2026-12-09T06:18:00Z",
+    "source": {
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48239841748/extension-1-receive-rules-R25-JSON-from-original-successful-archive/output/original_R25_reader/rules.json",
+      "bytes": 1548,
+      "sha256": "5a3ef6a02059a926e28dbf74b692ea0eefe7231efa6cceb33929b3a82e41a1eb",
+      "git_blob": "1a1e47246e7516a59661a850c6b7e4cf337b42fb"
+    },
+    "delivery": {
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48239841748/extension-1-receive-rules-R25-JSON-from-original-successful-archive/output/received_original_completed_job_JSON_members.json",
+      "sha256": "257783ac1b44d937dfae877a6a28e4e7c20fa4d5bcb843f1970478b837c6d398"
+    }
+  },
+  "rate_limit": {
+    "state": "primary_403",
+    "observed_at": "2026-12-09T06:18:44Z",
+    "actor": "199914264",
+    "next_probe_not_before": "2026-12-09T06:30:00Z",
+    "retry_headers_available": false,
+    "all_agents_notified": true
+  },
+  "runtime_helpers": {
+    "ref": "29260934c5d67347a6234977bf6498b9c2f03714",
+    "path": "notes/transport_helpers_after_tool_context_reset_4f20805d.json",
+    "bytes": 14285,
+    "sha256": "3a6a29b08048140b59b16730426a2ef488c21e34104ccfb83e568537b3b03dbf"
+  },
+  "new_master": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "batch": 539,
+    "jobs": [
+      {
+        "name": "H040-soft-free270-continue-6-steps-and-1555-tiles-with-K20-ancestry",
+        "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+        "args": [
+          "--plan",
+          "{task}/parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d.json",
+          "--plan-sha256",
+          "7dc4ee324b0e99097f2ca53ef0d36188c25a8c9b85a319c088e14d1098fb2539",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--kernel-cache-mib",
+          "0"
+        ]
+      }
+    ]
+  },
+  "scientific_verification": {
+    "H040_soft270": {
+      "old_steps": 5,
+      "new_steps": 6,
+      "accepted_prefix_equal": true,
+      "current_source_matches_reported": true,
+      "primary_stationarity_passed": false,
+      "r": 0.036656117708254964,
+      "unfinished_direction": 6,
+      "alpha": 1,
+      "material_done": 1555,
+      "material_total": 2218,
+      "quality_observations": 0,
+      "full_records": [
+        {
+          "key": "539_H4soft_actual",
+          "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+          "path": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/original_532_reader/actual_held_curvature_field_and_fine_gram_search_registration.json",
+          "bytes": 51262,
+          "sha256": "ed60b9d021f2f5f0127ea7dfbd0c7a495159ef3ed70cb492c4bba086281e3762",
+          "git_blob": "b2c7f9929e52ee9f71d3609ff696ec29bbcd7124"
+        },
+        {
+          "key": "539_H4soft_restore",
+          "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+          "path": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/original_532_reader/restore_2453_measured_field_and_material_sources.json",
+          "bytes": 18887,
+          "sha256": "8af758607d107bb834d26dd706a29341bb711b1236c7a5a97de7b679bf2b4a5b",
+          "git_blob": "8a558849265f4b316be813e3f24beb9e11b76745"
+        },
+        {
+          "key": "539_H4soft_delivery",
+          "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+          "path": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/received_original_completed_job_JSON_members.json",
+          "bytes": 5875,
+          "sha256": "1ef40711195b75ec3aae5489a8eeae295c34a3feffa61041019dfa4cfe6a242a",
+          "git_blob": "34f80fc614b6a55358030f86ece8c5eb16873012"
+        }
+      ]
+    },
+    "H080_sync657": {
+      "original_steps": 24,
+      "accepted_steps": 42,
+      "additional_steps": 18,
+      "accepted_prefix_matches": true,
+      "geometry_replay_complete": true,
+      "primary_stationary": false,
+      "common_middle": null,
+      "original_gates_unchanged": true
+    },
+    "report": {
+      "protected_prefix_bytes": 60820,
+      "protected_tail_bytes": 4754,
+      "protected_image_references": 25,
+      "report_bytes": 99727,
+      "uses": 31,
+      "definitions": 13,
+      "missing": []
+    }
+  },
+  "actual_sources": [
+    {
+      "key": "539_H4soft_actual",
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/original_532_reader/actual_held_curvature_field_and_fine_gram_search_registration.json",
+      "bytes": 51262,
+      "sha256": "ed60b9d021f2f5f0127ea7dfbd0c7a495159ef3ed70cb492c4bba086281e3762",
+      "git_blob": "b2c7f9929e52ee9f71d3609ff696ec29bbcd7124"
+    },
+    {
+      "key": "539_H4soft_restore",
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/original_532_reader/restore_2453_measured_field_and_material_sources.json",
+      "bytes": 18887,
+      "sha256": "8af758607d107bb834d26dd706a29341bb711b1236c7a5a97de7b679bf2b4a5b",
+      "git_blob": "8a558849265f4b316be813e3f24beb9e11b76745"
+    },
+    {
+      "key": "539_H4soft_delivery",
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "results/runs/48239841748/extension-1-receive-H040-soft270-pure-JSON-from-original-532-archive/output/received_original_completed_job_JSON_members.json",
+      "bytes": 5875,
+      "sha256": "1ef40711195b75ec3aae5489a8eeae295c34a3feffa61041019dfa4cfe6a242a",
+      "git_blob": "34f80fc614b6a55358030f86ece8c5eb16873012"
+    },
+    {
+      "key": "539_H8657_actual",
+      "ref": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+      "path": "results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/actual_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay.json",
+      "bytes": 45323,
+      "sha256": "2fd09b9a82e6d2ba5ea11125d9499c97ce4695987c6b31b3f905931313e216ff",
+      "git_blob": "2b3f1811fc742c2d3364d6998388e3ae8cddaabc"
+    },
+    {
+      "key": "539_H8657_restore",
+      "ref": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+      "path": "results/runs/48238457698/extension-1-read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+      "bytes": 2174,
+      "sha256": "b5eb472f9ef66b1ebbd9a7aac7d7d48a969ea060a4108b5a6f75f7a485c698a9",
+      "git_blob": "fc91ac93cfc183f8ef282f0d59d888febb23a8ca"
+    },
+    {
+      "key": "539_H6_catalog",
+      "ref": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+      "path": "results/runs/48238457698/extension-1-observe-H060-original-seed-matrices-and-runtime-before-reference-validation/output/H060_reference_matrix_recovery.json",
+      "bytes": 2167,
+      "sha256": "db9c1a81b37d56b1c2060d86b5fa4f636f03c0d79c1ed3cc2a0ba8b24d4d2a43",
+      "git_blob": "d6f1da36d66a7dd0953a4c11b81e14cd0ff7fb8c"
+    },
+    {
+      "key": "539_H4fix_stop",
+      "ref": "91a3cab40fd2d3cf227bf600288fec8d2c89a977",
+      "path": "results/runs/48238457698/extension-1-H040-return105-42-steps-1771-tiles-recent-total-gradient-directions/output/H040_return105_recent_total_gradient_epoch_stop.json",
+      "bytes": 1552,
+      "sha256": "5f99329ec0530633d92bfa33b6260df7da36227976f13c7c5fbc9541ee0f6dd5",
+      "git_blob": "55a3618ccbbc9ee77a0d7231b7ac888805b22253"
+    },
+    {
+      "key": "539_R25_rules",
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "results/runs/48239841748/extension-1-receive-rules-R25-JSON-from-original-successful-archive/output/original_R25_reader/rules.json",
+      "bytes": 1548,
+      "sha256": "5a3ef6a02059a926e28dbf74b692ea0eefe7231efa6cceb33929b3a82e41a1eb",
+      "git_blob": "1a1e47246e7516a59661a850c6b7e4cf337b42fb"
+    },
+    {
+      "key": "539_R25_delivery",
+      "ref": "48e0486ce4676753ad23c9e3562d1a988eeb7819",
+      "path": "results/runs/48239841748/extension-1-receive-rules-R25-JSON-from-original-successful-archive/output/received_original_completed_job_JSON_members.json",
+      "bytes": 2817,
+      "sha256": "257783ac1b44d937dfae877a6a28e4e7c20fa4d5bcb843f1970478b837c6d398",
+      "git_blob": "9f9008bea05b350375a58a84e59e1c9d85597aa3"
+    }
+  ],
+  "active_physics": [
+    {
+      "case": "H020-soft295",
+      "run_id": 48218520726,
+      "job_id": 148012457104,
+      "source": "5f58320d009c79f600b0ed958c5ccf9c7478a661",
+      "observed_utc": "2026-12-09T06:15:05Z",
+      "step7": "in_progress",
+      "next_poll_utc": "2026-12-09T06:50:00Z"
+    },
+    {
+      "case": "H8free530",
+      "run_id": 48226643053,
+      "job_id": 148039945346,
+      "source": "de90998d5c5f67f8eaebc627ba095501d972a193",
+      "observed": "2026-12-09 06:04:56 UTC",
+      "step7": {
+        "name": "Run the requested shell calculation",
+        "status": "in_progress",
+        "conclusion": null,
+        "number": 7,
+        "started_at": "2026-12-09T04:29:24Z",
+        "completed_at": null
+      },
+      "next_poll_utc": "2026-12-09T06:40:00Z"
+    },
+    {
+      "case": "H8sync532",
+      "run_id": 48231524558,
+      "job_id": 148056342223,
+      "source": "a4460e23d04dd6bca90cb9c297e4860c256e104f",
+      "observed": "2026-12-09 06:04:56 UTC",
+      "step7": {
+        "name": "Run the requested shell calculation",
+        "status": "in_progress",
+        "conclusion": null,
+        "number": 7,
+        "started_at": "2026-12-09T05:11:04Z",
+        "completed_at": null
+      },
+      "next_poll_utc": "2026-12-09T06:40:00Z"
+    }
+  ],
+  "completed537": [
+    {
+      "id": 148079356042,
+      "run_id": 48238457698,
+      "source": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "name": "read-H080-soft-free275-preserved-768-tiles-and-live-decision-gradient",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "number": 7,
+          "conclusion": "failure",
+          "start": "2026-12-09T06:04:13Z",
+          "end": "2026-12-09T06:04:16Z"
+        },
+        {
+          "number": 10,
+          "conclusion": "success",
+          "start": "2026-12-09T06:04:16Z",
+          "end": "2026-12-09T06:04:17Z"
+        },
+        {
+          "number": 11,
+          "conclusion": "success",
+          "start": "2026-12-09T06:04:17Z",
+          "end": "2026-12-09T06:04:17Z"
+        },
+        {
+          "number": 12,
+          "conclusion": "failure",
+          "start": "2026-12-09T06:04:17Z",
+          "end": "2026-12-09T06:04:23Z"
+        }
+      ]
+    },
+    {
+      "id": 148079356067,
+      "run_id": 48238457698,
+      "source": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "name": "observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "number": 7,
+          "conclusion": "failure",
+          "start": "2026-12-09T06:02:51Z",
+          "end": "2026-12-09T06:03:35Z"
+        },
+        {
+          "number": 10,
+          "conclusion": "success",
+          "start": "2026-12-09T06:03:35Z",
+          "end": "2026-12-09T06:03:37Z"
+        },
+        {
+          "number": 11,
+          "conclusion": "success",
+          "start": "2026-12-09T06:03:37Z",
+          "end": "2026-12-09T06:03:38Z"
+        },
+        {
+          "number": 12,
+          "conclusion": "success",
+          "start": "2026-12-09T06:03:38Z",
+          "end": "2026-12-09T06:03:47Z"
+        }
+      ]
+    },
+    {
+      "id": 148079356150,
+      "run_id": 48238457698,
+      "source": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "name": "H040-return105-42-steps-1771-tiles-recent-total-gradient-directions",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "number": 7,
+          "conclusion": "failure",
+          "start": "2026-12-09T06:02:44Z",
+          "end": "2026-12-09T06:02:45Z"
+        },
+        {
+          "number": 10,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:45Z",
+          "end": "2026-12-09T06:02:46Z"
+        },
+        {
+          "number": 11,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:46Z",
+          "end": "2026-12-09T06:02:46Z"
+        },
+        {
+          "number": 12,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:46Z",
+          "end": "2026-12-09T06:03:36Z"
+        }
+      ]
+    },
+    {
+      "id": 148079356194,
+      "run_id": 48238457698,
+      "source": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "name": "read-H080-soft-sync90-657-after-the-518-signed-geometry-continuation",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 7,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:30Z",
+          "end": "2026-12-09T06:02:34Z"
+        },
+        {
+          "number": 10,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:34Z",
+          "end": "2026-12-09T06:02:35Z"
+        },
+        {
+          "number": 11,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:35Z",
+          "end": "2026-12-09T06:02:35Z"
+        },
+        {
+          "number": 12,
+          "conclusion": "success",
+          "start": "2026-12-09T06:02:35Z",
+          "end": "2026-12-09T06:02:46Z"
+        }
+      ]
+    }
+  ],
+  "pending_packages": {
+    "H040_return105_unique_anchor": {
+      "ref": "1ebadba2a815889cd9593228f26a92676e472496",
+      "files": 7,
+      "bytes": 74010,
+      "root_full_review_pending": true
+    },
+    "H060_K16": {
+      "ref": null,
+      "root_full_review_pending": true,
+      "worker_sha256": "d7a63d04d09f523bef395b1b41f8bc14ee845ac96151e9939111b8ec68641066",
+      "plan_sha256": "5ab495e83137957fdacff163e9f220718da9a6f52934a89bfaa80b341252a93b",
+      "job_sha256": "00facc54f7b146081169d3692bc359148e54ed709be0fb2a380d120215a65420"
+    },
+    "H080_free265": {
+      "schema": "q151-h080-free265-donor-proposal-readback-v1",
+      "entry": [
+        "scripts/read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d.py",
+        "483987933feb89029ec5827ac8c22a889f9e0e9edd75b0d9c2a35c6d5754aeab"
+      ],
+      "physical_entry": [
+        "scripts/contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py",
+        "f67dec31c038f94defe409b7a33d80f34750028a2c8d16a81b2686c80864de39"
+      ],
+      "physical_plan": [
+        "parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d.json",
+        "2f528f0f0c745a63d5a5dbc093a720ba0628635162dbacefea181af970935e7b"
+      ],
+      "physical_job": [
+        "parameters/contact_H080_soft_free265_continue_the_448_shared_tiles_after_six_accepted_decisions_4f20805d_job.json",
+        "28d0b49a51b8e6bdafdde827e1a529ca28886e47d95025e6fa3bb4e69dba7db5"
+      ],
+      "archive": {
+        "run_id": 48204461789,
+        "job_id": 147964769816,
+        "source_commit": "0d55a5a33591d074ad843cb491db80a9ceadecaf",
+        "archive_id": 16255201821,
+        "archive_name": "q151-extension-48204461789-1-H080-soft-free265-continue-six-accepted-decisions-and-448-shared-tiles",
+        "archive_bytes": 1087203,
+        "archive_sha256": "da0969c087a0e8688883a593752200b2b982a6d97568ab3db01cb7245e012493"
+      },
+      "expected_execution": [
+        48204461789,
+        147964769816,
+        "0d55a5a33591d074ad843cb491db80a9ceadecaf"
+      ],
+      "solver_step": "failure",
+      "original_manifest": null,
+      "prior_reader": [
+        "scripts/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+        "9acb0ede57ec3bb2ed412834ae201712d36dd27280171c5d67916252d6ca50ae"
+      ]
+    },
+    "H080_free275_original_failed_reader": {
+      "run_id": 48238457698,
+      "job_id": 148079356042,
+      "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "archive_id": 16254422755,
+      "archive_bytes": 10562,
+      "archive_sha256": "6072fb201e2f761c59a547bf9d0af4cd84152fd203e149091060f20f9ca2fe99",
+      "result_unread": true,
+      "delivery_plan": [
+        "parameters/receive_H080_soft275_original_537_failed_reader_JSON_outputs_4f20805d.json",
+        "ff76b57fa8c59e9ccf194df3eb4bfc33b124f6608b8f043db8c162bded04a64f"
+      ],
+      "guard_change_pending": true
+    },
+    "H080_sync657_total_proposals": {
+      "not_dispatched": true,
+      "projected_dimensions": 652,
+      "current_i42_preserved": true,
+      "scope": "Future missing directions only; last four actual complete TOTAL endpoint pairs; actual source and fallback checks required."
+    }
+  },
+  "capacity": {
+    "historical_notes": 15,
+    "original_bytes": 106686,
+    "pointer_bytes": 6071,
+    "released_bytes": 100615,
+    "ref": "68c005052f347fc1493d7b3e8e17b6511de75ef3",
+    "excluded_actual_input": "notes/H020_524_saved_candidate_and_live_gradient_source_contract_4f20805d.json",
+    "future_old516_records": 9,
+    "future_original_bytes": 307651,
+    "not_yet_changed": true
+  },
+  "no_new_acceptance_gates": true,
+  "remaining": "Original seven held cases and the original 265/275 neighbors. Reuse Q1–5 and all accepted Q0 results.",
+  "native": {
+    "recorded_at": "2026-12-09 06:25:01 UTC",
+    "error": "Selected execution environment is unavailable",
+    "next_retry_not_before": "2026-12-09T06:57:00Z"
+  }
+}

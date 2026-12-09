@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-continue-6-steps-and-1555-tiles-with-K20-ancestry",
+  "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_continue_6_steps_and_1555_tiles_with_fixed_K20_ancestry_4f20805d.json",
+    "--plan-sha256",
+    "7dc4ee324b0e99097f2ca53ef0d36188c25a8c9b85a319c088e14d1098fb2539",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
