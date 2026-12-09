@@ -1,0 +1,159 @@
+{
+  "first": 0,
+  "members": [
+    [
+      "peak_field/measured_total_secant_models/012_50c52dd4273ddecc7f9ef4590453e206e01dd42ff1231fbd3b219a929aca804d.npz",
+      37005,
+      "50c52dd4273ddecc7f9ef4590453e206e01dd42ff1231fbd3b219a929aca804d"
+    ]
+  ],
+  "observed_updates": [
+    {
+      "iteration": 12,
+      "model": [
+        "peak_field/measured_total_secant_models/012_50c52dd4273ddecc7f9ef4590453e206e01dd42ff1231fbd3b219a929aca804d.npz",
+        37005,
+        "50c52dd4273ddecc7f9ef4590453e206e01dd42ff1231fbd3b219a929aca804d"
+      ],
+      "updates": [
+        {
+          "iteration": 4,
+          "delta": "55820d6b786f35af05f10294c48c4de8eee095af1d2690601f85e41b76cfb9cf",
+          "action": "considered",
+          "method": "positive rank-one",
+          "s": "34a2201eb8420a6c5fdb0b31d9d1ffb418598bf0e164182877d81ea709763175",
+          "y": "e7aeb250627ae60896ccc02fc8543e081b5a534f1f9f88967e2356b7d7b7b9fa",
+          "sTy": 9.137016316905896e-14,
+          "sBs": -5.525269768001061e-19,
+          "threshold": 3.924349769204751e-25,
+          "rank_one_denominator": 9.137071569603578e-14,
+          "kind": "accepted",
+          "alpha": 1.0721297587494973e-05,
+          "endpoint": [
+            "f063758865bb0f4734d94252aabeb54d9117e8496b6167e5c4f7e77c48ebbc52",
+            "78b3547767f9198a159d215441e77c701a106ef76f28a728ed6b43828ee7eff5"
+          ]
+        },
+        {
+          "iteration": 5,
+          "delta": "84674e1e7ea516fa5912ff6f33fc80ca20f088db7dc49d7e236f18880242d22a",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "84674e1e7ea516fa5912ff6f33fc80ca20f088db7dc49d7e236f18880242d22a",
+          "y": "1e64a155fd438d15d2da40bc27b5be0bc22239c45cc0db42520e88634641e9e3",
+          "sTy": 8.80019558845543e-14,
+          "sBs": 8.472436690550163e-14,
+          "threshold": 4.585190317957647e-25,
+          "kind": "accepted",
+          "alpha": 1.0,
+          "endpoint": [
+            "1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c",
+            "05076e91e3463b3aff7bb848ed5aa75b26893c31d231dacf6be28e619d74fc39"
+          ]
+        },
+        {
+          "iteration": 6,
+          "delta": "a8bf7d6a5ae71247e6582058f56d127f8859673ff07d47bcd2b10ae3e86968ae",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "a8bf7d6a5ae71247e6582058f56d127f8859673ff07d47bcd2b10ae3e86968ae",
+          "y": "2bf10d49c36e2b5e046ad8d69794be40b5d28c603a4b8c68d4155cc7f2f0f149",
+          "sTy": 1.597673253706269e-09,
+          "sBs": 8.81408233360282e-10,
+          "threshold": 2.799568964443824e-20,
+          "kind": "accepted",
+          "alpha": 1.0,
+          "endpoint": [
+            "b2e1b020430aec416873d0a6b4e98007000c8f09843f1d385e8d19ea71c63127",
+            "95a8b0e5d1479c75db9776dc32d8f0ddf82a05cea9fb0f65a55e411a8b85127a"
+          ]
+        },
+        {
+          "iteration": 7,
+          "delta": "ec0aba8cfe4a1ad857f23b34c26215b120be1ff4dd96cdbe2df869cbb2707367",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "3f478096e82efb87fd17d7df5dcf46d62513860e1590a4485b7ee395ed3fc58e",
+          "y": "b4ef3a18577b896c58306f54a74e9f5ffb97c2495f2450a1daba7553e9f27e73",
+          "sTy": 1.366893493433076e-10,
+          "sBs": 1.3263785247048358e-11,
+          "threshold": 3.02374040216259e-22,
+          "kind": "accepted",
+          "alpha": 0.08908418128362565,
+          "endpoint": [
+            "5585eea34a4519cbb86712f74ac1121e92021ea56b72a4ad24ba3e18187316f9",
+            "c5d9498d86d59df9555070777c0b7e06c42ba2f15c43c17f0e1337c1a24c7e82"
+          ]
+        },
+        {
+          "iteration": 8,
+          "delta": "8199f746a73e6048016ae4a438f326ae16564644690d0943f8d8c519e14946fe",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "839dcf65ea3c91f25402529955806f91fecadc21906cdd40124940314986d264",
+          "y": "b471956e47713999bb22b6e4ca795735d3847afa527c962b1e1fbdb684c4f0f7",
+          "sTy": 4.045101660234876e-10,
+          "sBs": 1.6327472827987233e-10,
+          "threshold": 2.5094970040314145e-21,
+          "kind": "accepted",
+          "alpha": 0.5,
+          "endpoint": [
+            "137151c0c7bb12b7f79dfbc60d3d5a5a1cbeaff22c4917ea845fed81c76b2dc6",
+            "0a4ca1b9447040a45ffe07d7628eabaedad48d04e7ca79c17a93200e06132d75"
+          ]
+        },
+        {
+          "iteration": 9,
+          "delta": "b54f5416973b5feeed164e7ee4bdf44c27c7219c9e9909f53cbc5d78fc03224a",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "b54f5416973b5feeed164e7ee4bdf44c27c7219c9e9909f53cbc5d78fc03224a",
+          "y": "6549787817a33874821f3b65cd2b20c16aaf5044ec79b45a1ad324dc2a036f4d",
+          "sTy": 1.4783002591986556e-10,
+          "sBs": 1.259759168503343e-10,
+          "threshold": 6.4947151227765e-22,
+          "kind": "accepted",
+          "alpha": 1.0,
+          "endpoint": [
+            "a503992222bc4edff2f9f92be5f986c8cd28dfd3bd8d8e7c759db6899d4d5184",
+            "8250edc63d3624589997fc7f345b5399e47092a8d0fa713c08374ffdb273e6a0"
+          ]
+        },
+        {
+          "iteration": 10,
+          "delta": "aae7f2f1c2a918a8088c91b9a3b0e442228e5f8de2c9af18241738596f608d78",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "aae7f2f1c2a918a8088c91b9a3b0e442228e5f8de2c9af18241738596f608d78",
+          "y": "506e81f4375676acf627281c02c267cc45a55b282a8fafe774584dd838792080",
+          "sTy": 4.508684355411219e-11,
+          "sBs": 4.0562094535488825e-11,
+          "threshold": 3.3261955540348517e-22,
+          "kind": "accepted",
+          "alpha": 1.0,
+          "endpoint": [
+            "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+            "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2"
+          ]
+        },
+        {
+          "iteration": 11,
+          "delta": "e8f950e07162a5c17aeb0d8c1dc2a52d47a407f658bacf14fc9f75eb7fec79ae",
+          "action": "considered",
+          "method": "BFGS",
+          "s": "1d719a7ca5b2235d93d645b676b1be5bd04b479a2108adc9b243e042da916f5d",
+          "y": "1b7c5357e6345535357d7eef8fefe43db31272f15f5a49c8299c1a38cb488f9e",
+          "sTy": 5.950591257882552e-11,
+          "sBs": 1.818437864487021e-11,
+          "threshold": 1.6020766933101657e-22,
+          "kind": "accepted",
+          "alpha": 1.2721662047820822e-05,
+          "endpoint": [
+            "3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d",
+            "f2be4cdb65dfbc06b3b29c2f6d8f93b7a2e0e0a19fab28179cb69189bf2f18e5"
+          ]
+        }
+      ]
+    }
+  ]
+}
