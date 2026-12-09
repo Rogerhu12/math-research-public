@@ -1,19 +1,69 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 546,
+  "batch": 547,
   "jobs": [
     {
-      "name": "receive-H020-free295-original-542-successful-reader-JSON",
-      "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+      "name": "read-H080-free-M20-A-H0-from-preserved-sync-bytes",
+      "script": "read_H080_free_M20_original_A_and_H0_from_preserved_sync_bytes_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/receive_H020_free295_original_542_all_JSON_with_recorded_publication_budget_4f20805d.json",
+        "{task}/parameters/read_H080_free_M20_A_and_H0_from_preserved_sync_bytes_4f20805d.json",
         "--plan-sha256",
-        "2e756c241a1006c055bc97a8c4b5f26a0cea6e0ee2f4582327e4bbd156c69ea1",
+        "e50ddd77d26b2c911e91dcfb66ea1f2579531dbfd309925725f86a2629589d62",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}"
+      ]
+    },
+    {
+      "name": "H020-soft-free295-eleven-accepted-steps-and-376-retained-tiles",
+      "script": "contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_continue_eleven_steps_and_376_material_tiles_4f20805d.json",
+        "--plan-sha256",
+        "325ae734186d445538920929497360ee573635edfed8d8b9338f1941d70c5726",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H080-free50-530-total-gradient-field-and-material-cursors",
+      "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_fixed_free50_actual_530_total_gradient_continuation_4f20805d.json",
+        "--plan-sha256",
+        "201658708fd3998ac57a34df90c584b78def42b92de170b2ef8ca48d3aa88d1c",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "preserve-H080-native-phase-border-and-geometry-capture",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/preserve_H080_twelve_phase_border_and_exact_native_geometry_4f20805d.json",
+        "--plan-sha256",
+        "c269077f249a88f595ef2b2a83df5d218897fd45ad36204c43962c9c327f09f4",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

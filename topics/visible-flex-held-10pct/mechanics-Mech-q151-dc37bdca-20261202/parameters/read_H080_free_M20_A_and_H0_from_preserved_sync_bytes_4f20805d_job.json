@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free-M20-A-H0-from-preserved-sync-bytes",
+  "script": "read_H080_free_M20_original_A_and_H0_from_preserved_sync_bytes_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free_M20_A_and_H0_from_preserved_sync_bytes_4f20805d.json",
+    "--plan-sha256",
+    "e50ddd77d26b2c911e91dcfb66ea1f2579531dbfd309925725f86a2629589d62",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

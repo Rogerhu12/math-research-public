@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-native-phase-border-and-geometry-capture",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_twelve_phase_border_and_exact_native_geometry_4f20805d.json",
+    "--plan-sha256",
+    "c269077f249a88f595ef2b2a83df5d218897fd45ad36204c43962c9c327f09f4",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47320763566,
+      "source_commit": "fd7863319bf491defe59ea05dc396ce506d311a6",
+      "archive_id": 15850530439,
+      "archive_name": "q151-extension-47320763566-1-contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
+      "archive_bytes": 707117,
+      "archive_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1",
+      "observed_expires_at": "2026-12-09T13:58:08Z"
+    },
+    {
+      "run_id": 47350839421,
+      "source_commit": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+      "archive_id": 15857421710,
+      "archive_name": "q151-extension-47350839421-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+      "archive_bytes": 86712983,
+      "archive_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+      "observed_expires_at": "2026-12-09T15:41:33Z"
+    }
+  ]
+}

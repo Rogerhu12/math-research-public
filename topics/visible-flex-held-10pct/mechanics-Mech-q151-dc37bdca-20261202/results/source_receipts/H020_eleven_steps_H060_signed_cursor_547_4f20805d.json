@@ -1,0 +1,507 @@
+{
+  "schema": "q151-actual-H020-eleven-steps-and-H060-signed-cursor-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 547,
+  "H020": {
+    "receipt": {
+      "path": "results/runs/48265462409/extension-1-receive-H020-free295-original-542-successful-reader-JSON/output/original_542_reader/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "bytes": 65855,
+      "sha256": "9c2bfe8a5879fc7a4ae1af1c7e9142aa817493b4ba50aaf524ed1799d15748e9",
+      "git_blob": "fdef1c287708517cca95fc7857113cf95da529f1",
+      "fixed_commit": "415abad6e6791a89f65c3367454d7f2f8d5d6a33"
+    },
+    "ancestry_proof": {
+      "path": "results/runs/48265462409/extension-1-receive-H020-free295-original-542-successful-reader-JSON/output/original_542_reader/H020_full_shifted_direction_readback.json",
+      "bytes": 19261,
+      "sha256": "fe6c3307392bbb2532c169ed9cf9ab653146cddd2f771c6cad694660e1f1775e",
+      "git_blob": "47e942340c0558d2dbef1414e229ba51c60790f8",
+      "fixed_commit": "415abad6e6791a89f65c3367454d7f2f8d5d6a33"
+    },
+    "paired_search_page": {
+      "path": "results/runs/48265462409/extension-1-receive-H020-free295-original-542-successful-reader-JSON/output/original_542_reader/H020_paired_paired_search_0000.json",
+      "bytes": 60743,
+      "sha256": "7cdcd63a1d371e9a8bb095d78ad4940860aac2acb4bca20554df363cbdb6067e",
+      "git_blob": "e865b52f36b63ade21301dee89cd93510910daef",
+      "fixed_commit": "415abad6e6791a89f65c3367454d7f2f8d5d6a33"
+    },
+    "physical_archive": {
+      "run_id": 48218520726,
+      "job_id": 148012457104,
+      "source_commit": "5f58320d009c79f600b0ed958c5ccf9c7478a661",
+      "archive_id": 16260013643,
+      "archive_name": "q151-extension-48218520726-1-H020-soft-free295-i10-1994-tiles-with-explicit-live-decision-gradient",
+      "archive_bytes": 2865076,
+      "archive_sha256": "9f6d2646b8e15fb0afec2de191d1262d99343287b8769b3d40221acf37b20545"
+    },
+    "physical_solver_step": "failure",
+    "actual_stop": {
+      "H020_full_shifted_direction_epoch_stop.json": {
+        "source": [
+          "H020_full_shifted_direction_epoch_stop.json",
+          9955,
+          "8d93804e66317cf2f96271820432b4b186490949ab401c3f6a4983b4aa9de1fa"
+        ],
+        "stop": {
+          "type": "TimeoutError",
+          "error": "Retain completed new virtual work, reference border and accepted physical state",
+          "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py\", line 538, in <module>\n    raise SystemExit(run(args))\n                     ^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py\", line 507, in run\n    return _run(a)\n           ^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py\", line 524, in run\n    result = inner.run(child)\n             ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py\", line 494, in live_run\n    return call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py::new_direction_only\", line 71, in run\n    check(p['schema'] == SCHEMA and p['case'] == CASE and p['epoch'] == EPOCH,\n               ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py\", line 320, in run\n    return ns['outgoing295'](a,receipt,params,restore)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py::measured_295_parent\", line 37, in outgoing295\n    path.parent.mkdir(parents=True,exist_ok=True);tmp=path.with_suffix('.tmp')\n               ^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_shorter_steps_from_both_measured_4096_trials_4f20805d.py\", line 243, in run\n    return original.run(a)\n           ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py\", line 244, in run\n    return owner.run(a)\n           ^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py\", line 71, in run\n    return solve(a)\n           ^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py\", line 191, in run\n    try:scope['run'](runtime)\n        ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_K36_membrane_window_measured_source2048_4f20805d.py::actual_parent\", line 108, in run\n    def control(model):\n        ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_K36_membrane_extrema_72_4f20805d.py::signed_material_windows\", line 142, in run\n    source=json.loads(member(z,rr,'ritz_summary.json'))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_K36_membrane_window_measured_source2048_4f20805d.py::actual_parent\", line 87, in dispatch\n    runfile = a.out/'angular_summary.json'\n                   ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py\", line 170, in finish\n    result=solve(a.out/'peak_field',fresh,high,v,(x,d),origin,model,guard,build,t['face'],\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py\", line 228, in current\n    return solve(folder,ctrl,attach(high),start,seed,origin,contract,guard,source,old_face,source_axes,read_seed_axis)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_K36_membrane_stationary_4f20805d.py::4096_short_correction\", line 62, in stationary_field\n    'Different saved actual joint physical gradient')\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py\", line 241, in first\n    return measured_steps(folder,pointer,events,ctrl,high,x,d,state,keep,event,guard)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_shorter_steps_from_both_measured_4096_trials_4f20805d.py\", line 238, in advance\n    return short_steps(a,files,*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py::actual_295_source\", line 69, in short_steps\n    check(len(z.namelist())==len(set(z.namelist())),'Duplicate short-step checkpoint')\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py::measured_295_parent\", line 21, in advance\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py::new_direction_only\", line 66, in enter\n    return json.loads(data)\n               ^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py::epoch_group_numbers\", line 78, in search\n    \"            sums[:]=merged\"),\n                    ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py\", line 84, in paired_group\n    ns['shells'](high,xs,key,dest,guard)\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py::paired_shell_tiles\", line 26, in shells\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py\", line 66, in paired_tile\n    try:um,ub,g,ob=scalar(child,xx)\n                   ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py::actual_tile\", line 10, in evaluate\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_K36_membrane_extrema_72_4f20805d.py::signed_material_windows\", line 30, in guard\n    names=set(z.namelist())\n                            \nTimeoutError: Retain completed new virtual work, reference border and accepted physical state\n"
+        }
+      }
+    },
+    "archive_verified": true,
+    "read_complete": true,
+    "new_integrations_in_readback": 0,
+    "new_equilibria_in_readback": 0,
+    "accepted_prefix": {
+      "received": 10,
+      "received_bytes_match": true,
+      "current": 11,
+      "additional_accepted": 1
+    },
+    "original_four_prefix": {
+      "received": 4,
+      "received_bytes_match": true,
+      "current": 11,
+      "additional_accepted": 7
+    },
+    "original_six_prefix": {
+      "received": 6,
+      "received_bytes_match": true,
+      "current": 11,
+      "additional_accepted": 5
+    },
+    "current_x_d": [
+      "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+      "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2"
+    ],
+    "current": {
+      "pointer": [
+        "peak_field/progress.json",
+        8825,
+        "5bc46be28e824e90e898d225c1daef69bd6ae8bc576441c9d23cfd14cbea1ae3"
+      ],
+      "state": {
+        "member": "peak_field/states/13779d64a258747f4189a410140ecf36668c4758a1b083983bd3890f9bf04128.npz",
+        "bytes": 19756,
+        "sha256": "13779d64a258747f4189a410140ecf36668c4758a1b083983bd3890f9bf04128"
+      },
+      "actual": {
+        "source_rule": "g5t4096",
+        "x_sha256": "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+        "d_sha256": "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2",
+        "operator_identity": "fcd87cf300440cfc0a42c91b2ba347aa9cd1e704a96b1886c6cd6bca3423a08a",
+        "proper_pose": true,
+        "constraint_residual": 3.191891195797325e-16,
+        "projected_inf": 0.00022360453230160782,
+        "membrane_J": 0.00009288163241745438,
+        "bending_J": 0.0036525992398069814,
+        "shell_J": 0.0037454808722244353,
+        "finger_J": 0.00009058357692738362,
+        "contact_J": 0.0000014736344583539908,
+        "total_potential_J": 0.003837538083610173,
+        "finger_N": [
+          0.3010218416643502,
+          0.30102184144607275
+        ],
+        "finger_travel_mm": [
+          0.30097105662731183,
+          0.3009710566273885
+        ],
+        "amplitude_ratio": 1.2727537911754765,
+        "upper_drive_torque_Nm": -0.00786409879908119,
+        "lower_drive_torque_Nm": 0,
+        "drive_torque_Nm": -0.00786409879908119,
+        "quadrature_strain_extrema": {
+          "middle_min": -0.0005651140348892777,
+          "middle_max": 0.0006457178852039933,
+          "exterior_min": -0.004678392981896025,
+          "exterior_max": 0.002708144979283935,
+          "interior_min": -0.003259651624091287,
+          "interior_max": 0.004380869184904881
+        }
+      },
+      "stationary": false,
+      "gradient": [
+        "peak_field/saved_g5_12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147.npz",
+        16011,
+        "39f513a8149dc0e139d5f9b63f5b9ba1c872d273dc80a2c9c890dcef51024c21",
+        "c3fc15a69516d030f686797b08eaee810716d1a8cfc015ae3b8b8029be134a59"
+      ]
+    },
+    "pending_group": {
+      "iteration": 11,
+      "parent": [
+        "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+        "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2"
+      ],
+      "direction": [
+        "peak_field/paired_295_scaled_gradient_epoch/11/direction.npz",
+        16512,
+        "41c344bdb03ee602921692a5fa25d95438a77988757881692eac10a035f66fe2"
+      ],
+      "delta": "e8f950e07162a5c17aeb0d8c1dc2a52d47a407f658bacf14fc9f75eb7fec79ae",
+      "completed_first_group": {
+        "alphas": [
+          1,
+          0.5
+        ],
+        "source": {
+          "member": [
+            "peak_field/paired_295_scaled_gradient_epoch/11/00/work.npz",
+            34714,
+            "6716c622563a2d2f4c8a961733c0d1730306edf4d203c5e23433f6381c679ab0"
+          ],
+          "done": 2218,
+          "total": 2218,
+          "remaining": 0,
+          "compensated_work_sha256": "2938c9f768458e51ccb8ca54d17953e294b2f5ea6580331739f2d65a236c0fdd"
+        },
+        "decisions": [
+          {
+            "member": [
+              "peak_field/paired_295_scaled_gradient_epoch/11/00/decision_0.json",
+              1445,
+              "3bc09efb014a3f5decb3e790e15a38c393a9662239ab54d995b5c2bd7ebfec84"
+            ],
+            "observation": {
+              "x": "0188e974e4a8d268e90619f2673a50bec576b448060dc82876b32a243390ea18",
+              "d": "d8078a71c5326ba886744207e48aaed6381513248a93e85c82faf0ddba27f565",
+              "alpha": 1,
+              "slope_Nmm": -0.000004705728528813804,
+              "directional_derivative_Nmm": 0.36989417313847267,
+              "projected_sha256": "6c049ffb970f2b588a586af79fd8694bb8d06116a8f9c7c2948a6a6277257880",
+              "energy_J": 0.004022109391491713,
+              "parent_energy_J": 0.003837538083610173,
+              "armijo_bound_J": 0.0038375380831396004,
+              "projected_inf": 1.1718029262948488,
+              "accepted": false,
+              "parent_x": "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+              "parent_d": "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2",
+              "mode": "paired source work",
+              "membrane_difference_Nmm": 0.18415179179679472,
+              "bending_difference_Nmm": -0.0004761746512341044,
+              "contact_difference_Nmm": 0.0009365459610460108,
+              "spring_difference_Nmm": -0.00004085522507334707,
+              "difference_Nmm": 0.18457130788153328,
+              "ordinary_difference_Nmm": 0.18457130788153897,
+              "armijo_work_Nmm": -4.705728528813804e-10,
+              "shell_gradient_sha256": "574567327ae9290d64bce293d1548a9f59add51da9d6c28c9a4111554782d00b",
+              "selected": false,
+              "armijo_eligible": false,
+              "selection_policy": [
+                "peak_field/paired_295_scaled_gradient_epoch/11/00/selection_policy.json",
+                1212,
+                "ed130e54df4ae89ea5b3c50ba31a786878d45c17f5210e793fe7ba9077f90cbd"
+              ],
+              "selection_parent_slope_Nmm": -0.000004705728528813804,
+              "selection_criteria": {
+                "proper_pose": true,
+                "constraint_residual": 4.163336342344337e-16,
+                "projected_finite": true
+              }
+            }
+          },
+          {
+            "member": [
+              "peak_field/paired_295_scaled_gradient_epoch/11/00/decision_1.json",
+              1447,
+              "810039e67277a161d97b59e6fa6802498ab6336430c8b503430b766880b9edcc"
+            ],
+            "observation": {
+              "x": "d2f372112f7dce0f818e098e20d60049976a2d76d7161709cda25bba40a48c7e",
+              "d": "6595cf8421aaa87b15f31ad77180b4b6b0893032c0ed8cbea0d881610741a3f9",
+              "alpha": 0.5,
+              "slope_Nmm": -0.000004705728528813804,
+              "directional_derivative_Nmm": 0.18438444390776912,
+              "projected_sha256": "e6d371e7420ece8dd413f293788304802fb525fb6e2b1382a5686c3c505058ff",
+              "energy_J": 0.003883587018914799,
+              "parent_energy_J": 0.003837538083610173,
+              "armijo_bound_J": 0.003837538083374887,
+              "projected_inf": 0.564071580126834,
+              "accepted": false,
+              "parent_x": "12f3aca14487c4e3e05dc684412a55503eb5615fac951951744dc819027f1147",
+              "parent_d": "270ded9354ba9ee2b835fe1b25665992632ea1570246106dbf67028b55224de2",
+              "mode": "paired source work",
+              "membrane_difference_Nmm": 0.045886362667488786,
+              "bending_difference_Nmm": -0.0002491260288946012,
+              "contact_difference_Nmm": 0.0004321274304932903,
+              "spring_difference_Nmm": -0.00002042876446040981,
+              "difference_Nmm": 0.046048935304627066,
+              "ordinary_difference_Nmm": 0.046048935304625616,
+              "armijo_work_Nmm": -2.352864264406902e-10,
+              "shell_gradient_sha256": "57fc8edd9ccc51fc5ae8c15db3251c7c3454dc56e184dc70a8ec06e837a51bae",
+              "selected": false,
+              "armijo_eligible": false,
+              "selection_policy": [
+                "peak_field/paired_295_scaled_gradient_epoch/11/00/selection_policy.json",
+                1212,
+                "ed130e54df4ae89ea5b3c50ba31a786878d45c17f5210e793fe7ba9077f90cbd"
+              ],
+              "selection_parent_slope_Nmm": -0.000004705728528813804,
+              "selection_criteria": {
+                "proper_pose": true,
+                "constraint_residual": 4.0245584642661925e-16,
+                "projected_finite": true
+              }
+            }
+          }
+        ]
+      },
+      "incomplete_second_group": {
+        "points_member": [
+          "peak_field/paired_295_scaled_gradient_epoch/11/01/points.npz",
+          32857,
+          "84d387cf8255f0e83ec8efa6523b7798bbf4dc81ef788008b67bdc3757c10a38"
+        ],
+        "points": [
+          [
+            "3351f1a24c0f387d05636ebf45554bcbff9bbff377735d5d7f8aec75bd13c37d",
+            "f2be4cdb65dfbc06b3b29c2f6d8f93b7a2e0e0a19fab28179cb69189bf2f18e5"
+          ],
+          [
+            "8f3492f039c6415151040972846cf3fe9273c031241f7fa82513760697b1d4a6",
+            "02d18c40859b6cc7d884ba819d4076cb707a387f49d9705384e8b5ab590d1a50"
+          ]
+        ],
+        "alphas": [
+          0.000012721662047820822,
+          0.000006360831023910411
+        ],
+        "source": {
+          "member": [
+            "peak_field/paired_295_scaled_gradient_epoch/11/01/work.npz",
+            34642,
+            "2b66eeb4f42b5f1c7d111e771e6b9eebc0f080137c27b07bcbb57fdfab97902a"
+          ],
+          "done": 376,
+          "total": 2218,
+          "remaining": 1842,
+          "compensated_work_sha256": "399322dfeb4faa2ebbbe63ebe04e849d9fda641665edd1e12e2ba7268f247ed9"
+        }
+      },
+      "choice_source": [
+        "peak_field/paired_295_scaled_gradient_epoch/11/choice.json",
+        3761,
+        "674c5dbb927d5dc54709bc04724d13f10aae9a0a86281ff2d2d370f744aca51d"
+      ]
+    },
+    "postprocessing": {
+      "independent_source_records_present": false,
+      "independent_source_cursor_present": false,
+      "face_grid_records_present": false,
+      "signed_face_change_records_present": false,
+      "related_members": []
+    },
+    "stationarity_pass": false,
+    "strain_values_are_original_quadrature_extrema_not_new_converged_surface_maxima": true,
+    "next_entry": [
+      "scripts/contact_H020_soft_free295_resume_saved_candidates_with_live_decision_gradients_4f20805d.py",
+      "318949d2fcb02e8055c0c4a2b6461b4b67ff09452a59b5c03999921bf2354cad"
+    ],
+    "next_request": [
+      "parameters/contact_H020_soft_free295_continue_eleven_steps_and_376_material_tiles_4f20805d.json",
+      "325ae734186d445538920929497360ee573635edfed8d8b9338f1941d70c5726"
+    ],
+    "next_policy": "Continue the same saved i11 direction, original two short candidates and 376/2218 compensated material tiles. Original physical model, paired work, original minimum-work eligibility and all convergence thresholds remain."
+  },
+  "H060": {
+    "receipt": {
+      "path": "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/actual_H060_F51_field_search_and_common_middle.json",
+      "bytes": 12980,
+      "sha256": "af97b04fd30d11a1ca98e2688a5466ade9a3f1009fb01f0e0480bfca52d3d35d",
+      "git_blob": "b242e555ff753f63e158b7aa1d085475c10e1b33",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "restore": {
+      "path": "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/restore_H060_F51_measured_search_and_field.json",
+      "bytes": 725,
+      "sha256": "bf5540bfed4b96ecbf678343eb67e46ed9e9a9484b2c824c1214c5d628999b6a",
+      "git_blob": "eeca84a583a5f7e119772164f8dc7e1e4dc2dd83",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "catalog": {
+      "path": "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/output/H060_F51_saved_work_000.json",
+      "bytes": 7110,
+      "sha256": "78cc33a6dbc34d9a79e6abb0785ea1c64f2a00eeb65644477a5709082a7cc8ea",
+      "git_blob": "015f2ada0ce6ac84509516ae944e1ff969dbd128",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "previous_actual": {
+      "path": "results/runs/48136695580/extension-1-read-H060-F51-after-the-484-saved-material-source-continuation/output/actual_H060_F51_field_search_and_common_middle.json",
+      "bytes": 13001,
+      "sha256": "56f207d7fb2b000cb1047c38056d722cc20904975af0f61be0611a17d281bea4",
+      "git_blob": "b3e6da84e2fcc7421616eb8031e6e39331623b05",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "previous_catalog": {
+      "path": "results/runs/48136695580/extension-1-read-H060-F51-after-the-484-saved-material-source-continuation/output/H060_F51_saved_work_000.json",
+      "bytes": 7110,
+      "sha256": "a23d2952205d1ad93b5a9d458b5ac8c8a4587a2e79d1321b3df73dd3c5ed6a02",
+      "git_blob": "e1831854f7b0fd154970ca6adf65bf6feda0d681",
+      "fixed_commit": "539f1bf52bd225e58f433bbd7176b8071e4fee68"
+    },
+    "archive": {
+      "archive_bytes": 69864888,
+      "archive_id": 16231399446,
+      "archive_name": "q151-extension-48142297821-1-H060-fixed-free80-F51-continue-saved-columns-and-3200-source-tiles",
+      "archive_sha256": "e83b49ad47462d86cd81f3514a46edaf6a7813ede803b2b8674c3b6d18a004a2",
+      "job_id": 147747060841,
+      "run_id": 48142297821,
+      "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450"
+    },
+    "physical_solver_step": "failure",
+    "actual_stop": {
+      "path": "results/runs/48142297821/extension-1-H060-fixed-free80-F51-continue-saved-columns-and-3200-source-tiles/output/H060_F51_search_stop.json",
+      "bytes": 4162,
+      "sha256": "d0576b0149bc4626955c7f4c51d87986d9dd0c2672ed010272ceec888473bc0d",
+      "git_blob": "024aa16443b456aef54c1c05d802c841e18403d5",
+      "fixed_commit": "518db8eb244375c275b31a67d39538b216b32fe7"
+    },
+    "new_integrations_in_readback": 0,
+    "new_equilibria_in_readback": 0,
+    "geometry": {
+      "embedded_x": "abe4f143d0440b19fb037562e964a27876e8b50c6c9f2068b993351c4c420218",
+      "full_matrices_stored": false,
+      "last_geometry": "60597ca34a6ec1e106f82d39e5e53e9756a3b31324a0f55ce6e8b91adfa596af",
+      "mode_member": {
+        "bytes": 797506,
+        "file": "new_allowed_modes.npz",
+        "payload": {
+          "eigenvalues": "0fd97546c6fa01ec2d75c19e9ee700d555227804ef5b0c8deae4aa96a0c3874c",
+          "modes": "81269553c9b909637539ba2c59c2a3700fce47c8042e7336a49f9971d749cb39"
+        },
+        "sha256": "9b7a261b379411418983510bffc3619399d94c0677199cbc5052e32a839f0c49"
+      },
+      "natural_column_count": 24,
+      "new_A_W_H0": {
+        "A": "500443fc7da40277be99e8420607d072df51c5658b623e72c88cabb91cb85c59",
+        "H0": "2222c698a3420e6f6542635f30ee9febfc5b0dc23936218f555800377effd665",
+        "W": "6aac8f05477263a550e7190617e9640f9a02ec1a2f11db2ad2518b8894bd4881"
+      },
+      "parent_A_W_H0": {
+        "A": "e1631b23b7111db5e483f0cf3ded6e764304996514ec1e40b5fa92fb230210b5",
+        "H0": "b7a3a6a34b8639ab6dcecd872dbe5a925c5e643a4900dad0ccd8637401f875a0",
+        "W": "cfd9b71c647a124f6efb998a7e84ed24ac2e6b25843fdadec55ecc50df7cd042"
+      },
+      "phase_count": 24,
+      "record": {
+        "bytes": 19448,
+        "member": "F51/geometry/H060_F51_geometry_and_natural_border.json",
+        "sha256": "c815a8ba059d43ce9ba9a1ae0614430043a8377923843da83f30f020b21fb7b1"
+      },
+      "travel": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    },
+    "incremental_work": {
+      "g5t8192": {
+        "added_work": "6a29c4faf550e2e24b65cc816e94aacc59e71368b7f7e4971d1f1f99fb38844f",
+        "complete_record": null,
+        "done": 4192,
+        "member": {
+          "bytes": 2708,
+          "member": "F51/material/g5t8192_F51_added_work.npz",
+          "sha256": "97116d6c74b03f5754b61ae32224686e2634c50e3c47885122bdd69600893f85"
+        },
+        "old_gradient": "4f0f0e7732ee86d82b95ed440935c03bed0f68cf87ba561a96460268614b929c",
+        "raw": {
+          "totals": "0be95dc11f7f4a74ab890d656f74b07fe18c213924021684dc0daf243291cf37"
+        },
+        "total": 4436
+      }
+    },
+    "previous_prefix_verified": true,
+    "preservation_checks": {
+      "geometry_exact": true,
+      "previous_prefix_verified": true,
+      "work_coverage": {
+        "current_members": 52,
+        "differences": {},
+        "preserved": true,
+        "previous_members": 52
+      },
+      "old_count": 52,
+      "new_count": 52,
+      "exact_unchanged": 51,
+      "differences": [
+        {
+          "before": {
+            "bytes": 2682,
+            "cursor": {
+              "done": 3200,
+              "owner": "3d1beb99135ae6ef69896d6afab9127076cdcd61963939dfa423c8f9e9f2c433",
+              "payload": "e53aa90c9938152fc03e085beb92024b05b12b1374564146c14b53aa28617c01"
+            },
+            "member": "F51/material/g5t8192_F51_added_work.npz",
+            "sha256": "8c3f7ed74e5ea73fb08dc2072c4abc2c3b6090778d84f8516a0f266c6e20de8b"
+          },
+          "after": {
+            "bytes": 2708,
+            "cursor": {
+              "done": 4192,
+              "owner": "3d1beb99135ae6ef69896d6afab9127076cdcd61963939dfa423c8f9e9f2c433",
+              "payload": "eade5a4bd6220c64b6a252b3a53a1fea7913224932e06e02607f4059d7b32442"
+            },
+            "member": "F51/material/g5t8192_F51_added_work.npz",
+            "sha256": "97116d6c74b03f5754b61ae32224686e2634c50e3c47885122bdd69600893f85"
+          }
+        }
+      ],
+      "old_done": 3200,
+      "new_done": 4192,
+      "total": 4436,
+      "current_is_null": true,
+      "accepted_nodes": 0
+    },
+    "current": null,
+    "accepted_nodes": 0,
+    "response": null,
+    "adjacent_common_middle": null,
+    "previous_common_middle_relative_difference": 0.020489539217,
+    "gate_closed": false,
+    "next_policy": "Continue the exact original worker and 270-minute job from the real4192 cursor; all 24 geometry and 24 natural columns remain. No lazy-Hessian, time-budget, source or acceptance change is made."
+  },
+  "H060_source_unchanged_from": {
+    "path": "results/source_receipts/H020_ten_steps_H060_4192_source_tiles_521_4f20805d.json",
+    "bytes": 28720,
+    "sha256": "47234070069e8fd7c0715aa3d4f0c811b847c57f8885472e3bd21134c8d0e6ad",
+    "git_blob": "76d6d1e6d149e3b3aa14cc8bf3661a36917ce931",
+    "fixed_commit": "9c5faedb07c1f547635aa0c28d88b1dde566b394"
+  },
+  "H060_current_execution": {
+    "run_id": 48264755481,
+    "job_id": 148167279814,
+    "source_commit": "c3db2bd0d80a0e8e8389db08df2d972e90c2e0f4",
+    "worker": [
+      "scripts/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+      "e0be361829ce30d2fc7809c41f1511444933bba6c19c987e9a7c09986cf5f52e"
+    ],
+    "numerical_result_received": false
+  },
+  "delivery": {
+    "path": "results/runs/48265462409/extension-1-receive-H020-free295-original-542-successful-reader-JSON/output/received_original_completed_job_JSON_members.json",
+    "bytes": 4993,
+    "sha256": "d19d18e2b6d3d21160fc05c39f6eeaa96dfc32ec110461fe6870d328b0d612e7",
+    "git_blob": "f32930062d9fe8359ffdff35b373a63d5bcfe246",
+    "fixed_commit": "415abad6e6791a89f65c3367454d7f2f8d5d6a33"
+  },
+  "bindings": [
+    {
+      "path": "parameters/contact_H020_soft_free295_continue_eleven_steps_and_376_material_tiles_4f20805d.json",
+      "bytes": 7591,
+      "sha256": "325ae734186d445538920929497360ee573635edfed8d8b9338f1941d70c5726",
+      "git_blob": "e802a42666071f1083dfd3067467548950a511d2"
+    },
+    {
+      "path": "parameters/contact_H020_soft_free295_continue_eleven_steps_and_376_material_tiles_4f20805d_job.json",
+      "bytes": 598,
+      "sha256": "4df1d3b5d4559c16907a1385622d3c01e34a0de20917772a75cf8fcdae785019",
+      "git_blob": "6b4ce7aa7d0bc609c05fabdd7005f2154524b335"
+    },
+    {
+      "path": "parameters/read_H020_soft_free295_after_eleven_steps_and_376_material_tiles_4f20805d_template.json",
+      "bytes": 1175,
+      "sha256": "e0ee7addfc50c1ae330743ef66411f99d20654700f3020eadb1119f223af6dcf",
+      "git_blob": "09faf18f203ae91b5816bb27378b783613a5a939"
+    }
+  ],
+  "scope": "H020 last completed solver update changes; no stationarity, independent-source or face gate newly passes. H060 preceding measured field and original pending material checkpoint are retained verbatim."
+}
