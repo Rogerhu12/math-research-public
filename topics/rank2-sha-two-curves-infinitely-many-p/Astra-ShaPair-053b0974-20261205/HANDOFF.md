@@ -10,7 +10,7 @@ root唯一tree/ref/issue写者；original推进完整原四色积与原Miller目
 
 开工指定arXiv、已刊、Hexagon、Zenodo、作者GitHub及openai/math，三个停工会H/log/issue、母题R1082/R1084、私库19份BSD H及路线报告均已读；收据与已读提交在归档。已登记结果直接引用，未公认外论不作黑盒。RH Lean只用已核普通Dirichlet-GRH。母题dd24e9d已有1/80与薄集Cheb供给；137/219普通预算用3eb285ac，不混E17/E34同号R192。
 
-145–154全部原刊范围和已读版本在156归档及source54–57笔记，按已核条件直接引用。Pollack–Rubin signed实际阶恰2是充分入口，Castella leading formula带Sha有限及regulator假设不反用。Hsieh–Yamana原曲乘法位前件未满足；DHRV原判别式射线限制和Zhang PartI未刊状态保留。Kataoka2022 Cor5.3的真二维pd≤1与AH2006反向anticyclotomic线已亲读，正用于159，不冒称给跨p上界。
+145–154全部原刊范围和已读版本在156归档及source54–57笔记，按已核条件直接引用。Pollack–Rubin signed实际阶恰2是充分入口，Castella leading formula带Sha有限及regulator假设不反用。Hsieh–Yamana原曲乘法位前件未满足；DHRV原判别式射线限制和Zhang PartI未刊状态保留。Kataoka2022 Cor5.3的真二维pd≤1与AH2006反向anticyclotomic线已亲读，已用于159，shifted-local各项按真χ惯性杀去；不冒称给跨p上界。
 
 root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有限前件版本，及BK Th3.11、Castella §2.1与Agboola2007 (2.6)/Prop3.2/Cor3.3/Rem3.4。155所用正号插值相对BK printed measure为−首局部(−1)平移，reverse支整体差−1，不冒称相同绝对符号。母题1afceb已登记Agboola2026的一般restricted差1/derived-unit；155新增限原两函数完整带标读取。共同分母/固定联络另直接引用5faba099与原421b R12，不重做已闭的generic p-curvature入口。
 
@@ -27,6 +27,8 @@ root已读Brumer1967 Th1、Dokchitser–Dokchitser Annals2010 Th1.4的无Sha有�
 157：[完整证明](results/R57-one-hundred-fifty-seventh-supplement-primitive-finite-characters-and-the-first-layer-valuation.md)。157：两原Robert函数在任意étale层的每个primitive odd角色log和都非零；同层两d全部±代表值的p-log还在Qbar上线性独立。复Green/Gauss公式保所有2、d、p导子，以L_K(1,Ξ⁻¹)非零先证代数乘法独立，再用Brumer。第一层完整R_pd=Σω(a)⁻¹logg_d(aS1)满足2+corank通常Sha≤v_p(R_pd)<∞；由原rank2及p-parity，v≤3即完整主部有限。没有跨p估值上界，代数独立不排两估值同时≥4。
 
 158：[完整证明](results/R57-one-hundred-fifty-eighth-supplement-fixed-five-and-eleven-shifts-of-the-original-radial-and-lang-series.md)。158：固定norm5的真整CM框及norm11双特征线给完整old ideal-class投影。5/11分数理想格与每个物理整数壳双向对齐，任意高估值尾不删；source平凡class块为0，三非平凡ν的两个dyadic块各恰JB·f32/6。target全部非平凡moving角色在每个shift为0，全Lang留平凡old块。genus的e₂=0/1真双诱导域分别√73/√−3与√3/√−73，但共同1⊕χ−219成分未消，不从rank-zero参考推出scalar非零。root核15168原行和八11枝。
+
+159：[完整证明](results/R57-one-hundred-fifty-ninth-supplement-the-full-reverse-centre-and-two-classical-critical-values.md)。159：同一ωψ*真反中心的完整二维Katz F属于(X,Z)^(1+s)，s=通常Sha corank；AH原反圆分零线给F=ZG、G∈(X,Z)^s。Kataoka真X_S的pd≤1方阵det，原usual strict核注入及2/d/barπ逐惯性杀shifted-Fitting因子均付，无Sha有限/height假设。t>l真critical E_tl非零且v≥1+s；任一v≤2即有限。原第一层R≡H⁻¹(z0/z1)(3E21−2E32) modp⁴，全部period/Euler留原值，无新辅助导子；仍缺跨p上界。
 
 原E219的Φ=−π，P=(−144,1980)、Q=(507,10296)、D=iP；div fq=(q−1)D_Q−2bD_iQ。107–108的(jB/12)²=γp^mark(jC)²读通常Sha完整长度（含∞），须无穷p的γ非零。109充分计数为≫X/log^(3/2)X个原q有ordB>log^6X，尚缺。
 
@@ -48,8 +50,8 @@ source57 run48221872363/job148023814209两库真实partial clone/pull，root 202
 
 native最近2026-12-09 03:39:56 UTC重试仍不可用、pwd未执行；恢复优先两库partial checkout及git。API fresh parent不算pull；按根17仅小文本fallback、own-H lease、force:false，非快进立即fresh parent/rebase重试。01:28 V8缓存重置后从已提交文件恢复，无丢失；01:41恢复三原分工子代理。
 
-151已提交5cf3026b6c089c0eeae0cf2dc5966ab475fe3302并报issue85 comment7538168936；153已提交86430f27e0a2d41755bcd0267a0cad567cd0a030并报7538475397；152已提交67251e2b381c6858c90a8c0b8a1047b7a5f8e2a9并报7538570955；154已提交50b01e56e273c4d537300e9278e5322b7e608c4d并报7538804202；155已提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a并在secondary403退避后报7539498442；156提交6549d5504b9ca00f6735a0af397ab1196fb5d728、157提交55d10181522927092a6ab5426eeb705a8c1b37c7，已合报issue85 7539523394。148–150已成功合并报告到issue85 comment7538000010（此前01:46/01:56 secondary限流已退避）；147及以前均已报。保留的pending笔记现标已发送。03:01:34 UTC全题九issue，84仍205条且自02:12增量空；无新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
+155提交deed8f565c5cc304ad237e692ba9e5a02e41bc9a已报issue85 7539498442；156/157分别6549d5504b9ca00f6735a0af397ab1196fb5d728、55d10181522927092a6ab5426eeb705a8c1b37c7，合报7539523394。158提交e65991393b1d7677815dd29e1d9f5093dbc8e7a6，待与159一并报告；154及以前的全部成功回执在157归档。03:01:34全题九issue、84增量空，未有新外会结论。根12不加外部审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: 4a70f8efe35cecdf893b137edc6b89299c49fed0
-- api_fallback_checked_utc: 2026-12-09 03:45:10 UTC
+- api_fallback_checked_commit: 9ba0f3e35f4201fe19ca4bd43186e82e17ffb2df
+- api_fallback_checked_utc: 2026-12-09 03:46:54 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

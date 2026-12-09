@@ -545,3 +545,8 @@
 ## 第158补篇
 
 [158：固定norm5的真整CM框及norm11双特征线给完整old ideal-class投影。5/11分数理想格与每个物理整数壳双向对齐，任意高估值尾不删；source平凡class块为0，三非平凡ν的两个dyadic块各恰JB·f32/6。target全部非平凡moving角色在每个shift为0，全Lang留平凡old块。genus的e₂=0/1真双诱导域分别√73/√−3与√3/√−73，但共同1⊕χ−219成分未消，不从rank-zero参考推出scalar非零。root核15168原行和八11枝。](results/R57-one-hundred-fifty-eighth-supplement-fixed-five-and-eleven-shifts-of-the-original-radial-and-lang-series.md)
+
+
+## 第159补篇
+
+[159：同一ωψ*真反中心的完整二维Katz F属于(X,Z)^(1+s)，s=通常Sha corank；AH原反圆分零线给F=ZG、G∈(X,Z)^s。Kataoka真X_S的pd≤1方阵det，原usual strict核注入及2/d/barπ逐惯性杀shifted-Fitting因子均付，无Sha有限/height假设。t>l真critical E_tl非零且v≥1+s；任一v≤2即有限。原第一层R≡H⁻¹(z0/z1)(3E21−2E32) modp⁴，全部period/Euler留原值，无新辅助导子；仍缺跨p上界。](results/R57-one-hundred-fifty-ninth-supplement-the-full-reverse-centre-and-two-classical-critical-values.md)

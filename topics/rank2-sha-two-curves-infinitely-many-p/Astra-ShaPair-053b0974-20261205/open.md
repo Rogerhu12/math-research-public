@@ -85,6 +85,8 @@ $$
 
 R157已证明每一étale层的全部primitive odd有限角色和非零，而且两原d的同层±代表p-log在Qbar上线性独立。原第一层R_pd精确满足2+corank通常Sha≤v_p(R_pd)<∞，故v≤3足够。仍待证明无穷不同split p上至少一个v≤3，或直接更弱的完整reverse导数非零；非零的有限角色值、它们彼此代数线性独立以及每p估值有限都不提供统一上界。复Green/Gauss投影的每个L_K(1,Ξ⁻¹)非零只付有限角色，不把未知p-adic weighted limit当成相同对象。
 
+R159将此提高到真反中心完整二维F∈(X,Z)^(1+s)，且F=ZG、G∈(X,Z)^s。两原critical值E21/E32均非零，E_tl的v≤2已足够；原有限层R还等于H⁻¹(z0/z1)(3E21−2E32) modp⁴。bad通常主部迫完整G∈m²，所以可继续寻找完整G的常数或任一一次jet非零，而非只某条轴。所有值仍依研究p，published固定p/变化另一辅助扭的水平非消失不给这两个指定原值的估值界；精确范围见[当前非消失量词](notes/the-quantifiers-in-current-horizontal-hecke-nonvanishing-20261209.md)。
+
 ## 超奇异素数的另一准确入口
 
 Pollack–Rubin Th7.3与Lemma8.3使某个原signed特征级数的实际T阶恰2足以推出通常完整Sha[p∞]有限。仍须对无穷不同inert p证明这一精确阶，或直接usual Selmer corank=2。Castella arXiv2502.19618v2的leading-vector等式已假设Sha有限和strict regulator非零，不能从该等式反推其假设；strict秩1核是p进线，非单个有理点。详[本轮原文范围](notes/supersingular-main-conjecture-and-strict-regulator-scope-20261209.md)。
