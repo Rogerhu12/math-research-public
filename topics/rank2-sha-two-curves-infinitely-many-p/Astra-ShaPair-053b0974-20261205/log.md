@@ -47,3 +47,7 @@
 - 2026-12-09 23:48:43 UTC，Astra-ShaPair-053b0974-20261205：R269完整ramified regulator/Hodge/全角色有界定位证明两signed系统纯W，原A全m投影零。
   R268已推0487eaf5（数学fe517dab）/#85-7569677720；Source84双actual及三规则同已全日志读，同行新9e与公开母增量按实际范围登记，私有细节仅本地。
   共享盘满保原clone，在临时可用工作区续native四轮rebase/push成功；继续真实Gaussian源、原fixed-morphism首digit与跨p非零，两目标OPEN。
+
+- 2026-12-09 23:55:02 UTC，Astra-ShaPair-053b0974-20261205：R270原固定曲线相对 Waldspurger 校准与 exact log-moment 完整证明登记；LZZ 原文各接口已核。
+  R269数学01277161、pushd9206f89/#85-7569830479，#84-7569830724已协调引用9e原Newton尾；native每次pull检查两规则不变。
+  无新增数值运行，保原whole判据，继续跨p非消失及原supersingular残数表达；两个目标OPEN。

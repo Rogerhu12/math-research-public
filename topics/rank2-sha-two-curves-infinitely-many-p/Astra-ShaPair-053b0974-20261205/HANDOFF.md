@@ -28,6 +28,12 @@ R265两个惯性精化沿权线各给非零原usual primitive首项。R266固定
 
 R268数学fe517dab61b5dfe399a332aa96b44fe727ff1351、push0487eaf51e2b77bb7b7ca132910061cccd6c83c0、#85/7569677720。全局审查确认该pure-W只对四refinement组合，不能据此否定R266固定G的两个raw胚泛独立。
 
+## R270：原模曲线上的校准 Waldspurger 读取
+
+[完整证明](results/R57-two-hundred-seventieth-supplement-calibrated-waldspurger-on-the-original-curve.md)。以同一 Gaussian rank-zero E1 作参考、保原 dyadic/旧素/研究 p 测试，LZZ 相对插值严格抵消共同 Γ/period/adjoint 因子，真实两符号 toric 胚由同一有理 j 对应识别。得到 R_d²=unit·K(aD₀^−s)，ord R_d=1+length C_d/2，原 R_d′非零恰完整 usual Sha 主部有限。精确一阶泛函含全部旧 log D₀(t) 项与 unit 上 log⟨x⟩ 矩；s→T须除 log D₀(γ)。不把正权空间 jet 非零、有限角色点对数或任意参考常数变成无穷 p 原导数非零。
+
+R269数学012771619b65763e42364c1cc3c83888f3d2da59、pushd9206f897362025082b4784ed53a913b49df9669；#85/7569830479、#84/7569830724。继续固定原几何与独立横向非零。
+
 ## 真实提交与同步
 
 R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266 main06a90bcc3af2c68558f601881bb54d2020e2ed63、#85/7569498911。R267数学4bf43d4e2e1387c60d16a7fc3226170cde7a103d、pushe21dd89a8f2d83567a790b6e5241b1b6c5ae556d、#85/7569570976。

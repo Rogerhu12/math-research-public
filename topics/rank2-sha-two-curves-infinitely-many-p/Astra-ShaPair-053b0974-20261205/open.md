@@ -40,6 +40,8 @@ R268已付固定p、全m和全cyclotomic深度同一格的两bounded signed及�
 
 R269进一步证明这两opposite-parity bounded系统的A投影在每个m恒零，derived也纯W，m1原中心皆零。故这两个rank-one系统不是original A的whole detector；equal-sign A行尚有growth1/2，新的(2,1)Gaussian源及固定原几何首位继续独立推进。新9e41b6c2/R1虽把原inert完整Newton尾精确到p^(p−1)，仍未给所得指定有限和上界或横向非零。
 
+R270把原 ordinary 判据精确读作固定原模曲线的 toric Mellin 导数，保全部旧对数权及 p-depletion。正整数权的独立 Greenberg 非零没有跨 p 支持：同一 tame 分支须 p−1 | k−1；空间普通导数与 log⟨x⟩ 泛函不同。需要独立证明原 R_d′ 对无穷不同研究 p 非零，不能用全胚非零替代。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
