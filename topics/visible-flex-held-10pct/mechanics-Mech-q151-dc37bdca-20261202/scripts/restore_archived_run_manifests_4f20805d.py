@@ -301,6 +301,8 @@ def main():
     )
     catalogs += (("archived_completed_source_timing_and_cache_reports_4f20805d.json",
                   "q151-exact-git-finished-source-timing-and-cache-reports-v1", "closed_source_statistics"),)
+    catalogs += (("archived_historical_publication_merge_receipts_through_R42_4f20805d.json",
+                  "q151-exact-git-completed-publication-merge-receipts-v1", "closed_source_statistics"),)
     catalogs += (("archived_coarse_free_and_held_readbacks_4f20805d.json",
                   "q151-original-git-coarse-readbacks-v1", "coarse_compressed_readback"),)
     catalogs += (("archived_original_K17_fixed_amplitude_and_angle_paths_4f20805d.json",
@@ -406,8 +408,13 @@ def main():
         if not registry.exists():
             continue
         body = registry.read_bytes()
-        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "d5fae20b4b0cdd1be905fb0d53e694d8372cab22df8a5261c4032266b78b7ecb":
-            raise ValueError("Different registered source timing and cache reports")
+        if member == "closed_source_statistics":
+            source_digests = {
+                "archived_completed_source_timing_and_cache_reports_4f20805d.json": "d5fae20b4b0cdd1be905fb0d53e694d8372cab22df8a5261c4032266b78b7ecb",
+                "archived_historical_publication_merge_receipts_through_R42_4f20805d.json": "02b6c3315a3809808e4e80e5d4d196c5902dd3d8f2b3e4c23345d0f7b90ef1dc",
+            }
+            if hashlib.sha256(body).hexdigest() != source_digests[filename]:
+                raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
                 "archived_completed_launch_sources_307_to_310_and_313_4f20805d.json": "b7e1e90ae204adfd009152bd7d8d813213f71daf2d891a8818337fcb5c1c3db1",
@@ -521,7 +528,11 @@ def main():
                          and name.name == "registered_blob_prefetch.json" and (parts[2], parts[3]) in (
                              ("47601112973", "extension-2-rules-refresh"),
                              ("47604181157", "extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks")))
-            matches = ((measured_case and (cache or timing or material_calls)) or transport) and item.get("git_mode") == "100644"
+            merge = (item.get("record_type") == "publication_merge_receipt" and "pointer" in item
+                     and len(parts) == 5 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                     and re.fullmatch(r"extension-[1-9][0-9]*-[A-Za-z0-9._-]+", parts[3]) is not None
+                     and name.name == "source_manifest_merge_4f20805d.json")
+            matches = (((measured_case and (cache or timing or material_calls)) or transport) or merge) and item.get("git_mode") == "100644"
         if member == "completed_k17_free_export":
             parts = name.parts
             matches = (len(parts) == 6 and parts[:3] == ("results", "runs", "46931697963")
@@ -1024,7 +1035,8 @@ def main():
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if (member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export")
-                or (member in ("completed_publication_transaction", "run.json") and "pointer" in item)):
+                or (member in ("completed_publication_transaction", "run.json") and "pointer" in item)
+                or (member == "closed_source_statistics" and item.get("record_type") == "publication_merge_receipt" and "pointer" in item)):
             pointer = item["pointer"]
             if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
                 return False

@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 85887
-REGISTRY_SHA256 = "0e37602a8c392711785756cc0f32c361d8f1a8704050f9a9c431bc3bf2ffa3c1"
+REGISTRY_BYTES = 91291
+REGISTRY_SHA256 = "6112e0b9a1eb647ff0a741fcd7ab35e7443940c37d5f43f32088118b68d26d81"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "contact_H060_eleven_actual_parents_direct_phase_work_4f20805d.json",
@@ -255,6 +255,18 @@ HISTORICAL_RESULT_RECEIPTS = frozenset((
 ))
 
 HISTORICAL_ADMINISTRATIVE_NOTES = frozenset((
+    "batch544_preserve_original_M20_before_expiry_4f20805d.json",
+    "batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json",
+    "batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json",
+    "batch571_exact_historical_administrative_records_and_rules_R39_4f20805d.json",
+    "batch575_completed_original_natural_matrix_delivery_template_4f20805d.json",
+    "batch577_completed_natural_matrix_readback_and_saved_diagnostic_vectors_4f20805d.json",
+    "batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json",
+    "batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json",
+    "batch580_receive_the_completed_H080_neighbour_force_JSON_4f20805d.json",
+    "batch581_free50_verified_K32_controls_and_original_input_preservation_4f20805d.json",
+    "batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json",
+    "batch583_historical_capacity_and_verified_original_free50_input_preservation_4f20805d.json",
     "batch572_receive_original_model_JSON_and_preserve_historical_contact_receipts_4f20805d.json",
     "batch573_actual_models_and_retained_H020_H080_continuations_4f20805d.json",
     "batch574_ordered_natural_tangent_and_exact_same_point_diagnostics_4f20805d.json",

@@ -36,17 +36,17 @@ H020纯读沿原17967 B/dc424cd9…reader，参数1624 B/2154c87b…、job486 B/
 
 657只读worker22749 B/79a3df06…、参数6698 B/ab63fb5b…、job610 B/bddf2847…。原563 run的16/32 shell/projected数组直接按ZIP及payload核；唯一named payload适配局限试步代数读取，原list材料校验保持。完整W先保存并核raw/文件哈希，随后原i43/i48实际Δx/Δd/ULP和全W、末三列投影尺度分开统计；abs-product比值不是舍入上界。native表12行保留前11行，仅新worker签名增加，helper仅对应REQUEST SHA变化。
 
-H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job489 B/1d525bf6…；从566原完整gzip获得19条来源，再核548正式ZIP、model/direction/trial payload和决定。原scale/R/unscaled_norm与本观察器重算delta范数分列；由同一inverse-BFGS模型推得的预测只是模型诊断，实际paired_work留null，不新增source或方向。本批全部完整签名、实际来源与CLI见[569记录](notes/batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json)。
+H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job489 B/1d525bf6…；从566原完整gzip获得19条来源，再核548正式ZIP、model/direction/trial payload和决定。原scale/R/unscaled_norm与本观察器重算delta范数分列；由同一inverse-BFGS模型推得的预测只是模型诊断，实际paired_work留null，不新增source或方向。本批全部完整签名、实际来源与CLI见[569记录](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch569_actual_held_fields_and_registered_readonly_diagnostics_4f20805d.json)。
 
 两个既有恢复入口只给read-H080-free50-548-saved-model-scalars-and-ordinary-decisions增加一个精确CASE，反向去除逐字等原文件；新两件8175 B/e9b73398…、96129 B/92725bad…。该观察器的原source、前后readback、下载器都已在最新树按SHA整件核对，完整gzip与固定原提交同Git blob，所以该CASE无需数值档恢复；其余CASE保持。
 
 ## 570：原workflow任务名预检
 
-两邻点job现为H080-soft-free265-continue-one-step-and-1962-material-tiles与275对应1567（各59字符）；job分别542 B/ec22364d…及542 B/d651fb7b…。原plan的a0c8e477…/4b9763ec…和全部CLI保持，future仅更新physical_job SHA（774 B/1a71dc7c…及774 B/edd10e15…），execution/archive仍null。master570含同五个任务，按原workflow的非空不重复名称、CASE/script正则与字符串argv逐项预检。原569计划失败没有可恢复的新数值产物；本批原工作继续，不改workflow或模型。详见[570记录](notes/batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json)。
+两邻点job现为H080-soft-free265-continue-one-step-and-1962-material-tiles与275对应1567（各59字符）；job分别542 B/ec22364d…及542 B/d651fb7b…。原plan的a0c8e477…/4b9763ec…和全部CLI保持，future仅更新physical_job SHA（774 B/1a71dc7c…及774 B/edd10e15…），execution/archive仍null。master570含同五个任务，按原workflow的非空不重复名称、CASE/script正则与字符串argv逐项预检。原569计划失败没有可恢复的新数值产物；本批原工作继续，不改workflow或模型。详见[570记录](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json)。
 
 ## 571：八份行政原文的精确恢复
 
-第三页新增八项均只指向e18d4feb4f91d48ec0f610c04135b811dcf71658的完整原件，按大小、SHA256和Git blob恢复到原相对位置；不执行旧计算。原156行和既有来源逐对象同。当前actual/restore/新模型观察器原输入保持完整，570主清单未改。逐件旧新签名及逆补丁校验见[571记录](notes/batch571_exact_historical_administrative_records_and_rules_R39_4f20805d.json)。
+第三页新增八项均只指向e18d4feb4f91d48ec0f610c04135b811dcf71658的完整原件，按大小、SHA256和Git blob恢复到原相对位置；不执行旧计算。原156行和既有来源逐对象同。当前actual/restore/新模型观察器原输入保持完整，570主清单未改。逐件旧新签名及逆补丁校验见[571记录](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch571_exact_historical_administrative_records_and_rules_R39_4f20805d.json)。
 
 ## 572：复制原模型JSON，不重算观察
 
@@ -80,7 +80,7 @@ Free50仍用573原job；精确geometry输入现在与native一样分有token准�
 
 两邻角的诊断NPZ保留17个力/状态数组，后续pure不得从缺失的能量标量补推等式。657未来源epoch将把旧i48原工作完整保留并明确标识，不覆盖旧接受史；新paired接受必须由真实新试点功产生。旧模板/未绑定实现均不算执行结果。
 
-四行政原文经第三页224项精确恢复；本次helper只四个明确admin名称与两表常量变化。完整源码、参数、数组来源、容量逆改与执行边界见[577记录](notes/batch577_completed_natural_matrix_readback_and_saved_diagnostic_vectors_4f20805d.json)。
+四行政原文经第三页224项精确恢复；本次helper只四个明确admin名称与两表常量变化。完整源码、参数、数组来源、容量逆改与执行边界见[577记录](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch577_completed_natural_matrix_readback_and_saved_diagnostic_vectors_4f20805d.json)。
 
 六组实际绘图结果由run48357331095/job148494178246生成；sources登记原8输入、6CSV、PNG及matplotlib3.10.8。原6CSV和2.5°顺序已完整核对，图可从[当前附图页](notes/actual_phase_history_figures_4f20805d.md#完整往返曲线)打开。未重算任何方位平衡。
 
@@ -90,25 +90,25 @@ Free50仍用573原job；精确geometry输入现在与native一样分有token准�
 
 ## 578 实际存档与原文恢复
 
-[本批逐件三签](notes/batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)登记15份历史汇总正文的完整固定Git来源；正常Step6先执行page3恢复器，数值脚本仍在原路径读取原bytes/SHA/blob。本次只追加确切名字，旧224项及原规则不变。没有从定位说明推导新的数值。
+[本批逐件三签](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch578_historical_record_capacity_and_actual_H060_H080_readbacks_4f20805d.json)登记15份历史汇总正文的完整固定Git来源；正常Step6先执行page3恢复器，数值脚本仍在原路径读取原bytes/SHA/blob。本次只追加确切名字，旧224项及原规则不变。没有从定位说明推导新的数值。
 
 H8同步返310°的新实场来自557物理归档16313551091，经577原reader逐件读回；完整12步历史、i12方向和短试步781块保持。H6完成档16307489998经577原pure核84批及全部66块；新的搜索参考矩阵与历史H0分开登记。两邻点577已产出JSON，后续只交付既成文件；Step12失败不触发重新积分。
 
 ## 579 续算入口
 
-[579登记](notes/batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json)列出三份完整job的script与CLI、全部参数三签和实际父归档。H8以577的43714 B原读回为父；H6以577的15709 B完整自然矩阵核验为父，只读33个final块。每个原材料游标在自身field/operator签下恢复，不能把另一个点的积分游标拼入。正式运行结果仍按原readers另行回收；本次没有本地Python执行或新的数值结果。
+[579登记](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch579_continue_verified_H060_H080_fields_and_preserve_free50_inputs_4f20805d.json)列出三份完整job的script与CLI、全部参数三签和实际父归档。H8以577的43714 B原读回为父；H6以577的15709 B完整自然矩阵核验为父，只读33个final块。每个原材料游标在自身field/operator签下恢复，不能把另一个点的积分游标拼入。正式运行结果仍按原readers另行回收；本次没有本地Python执行或新的数值结果。
 
 ## 581 free50原输入一致性
 
-[581完整登记](notes/batch581_free50_verified_K32_controls_and_original_input_preservation_4f20805d.json)明确区分历史原A/x/d的签名与实际读到的K32矩阵。原W633/H0从实际后继子阵逐位核验；六行误差按实际重装行与独立K32限制行、五级历史相对F范数预算组合。所有当前物理operator与53步检查仍由原数值入口执行。未来pure另核新输入来源小回执；原数组parser与半径记录核验保留。若实际一致性检查不通过，只保留错误和已有块，不能宣布新平衡。
+[581完整登记](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch581_free50_verified_K32_controls_and_original_input_preservation_4f20805d.json)明确区分历史原A/x/d的签名与实际读到的K32矩阵。原W633/H0从实际后继子阵逐位核验；六行误差按实际重装行与独立K32限制行、五级历史相对F范数预算组合。所有当前物理operator与53步检查仍由原数值入口执行。未来pure另核新输入来源小回执；原数组parser与半径记录核验保留。若实际一致性检查不通过，只保留错误和已有块，不能宣布新平衡。
 
 ## 582 两个H4原合同
 
-[582登记](notes/batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json)列出五个软指参数/读回模板和两个固定返程读回参数的完整三签。软指原job为H040-soft-free270-seven-steps-and-1824-short-trial-tiles-with-K20-ancestry，270分钟、tile-rings4、cache0；当前唯一未完field游标1824/2218，不重算7个已接受点。固定返程纯读绑定561真实run/job/source/ZIP，原69a1 reader和原cbd2生产者保持。新软指pure的执行和archive继续留空，待真实结束再绑定。
+[582登记](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch582_H040_verified_short_trial_continuation_and_original_return_readback_4f20805d.json)列出五个软指参数/读回模板和两个固定返程读回参数的完整三签。软指原job为H040-soft-free270-seven-steps-and-1824-short-trial-tiles-with-K20-ancestry，270分钟、tile-rings4、cache0；当前唯一未完field游标1824/2218，不重算7个已接受点。固定返程纯读绑定561真实run/job/source/ZIP，原69a1 reader和原cbd2生产者保持。新软指pure的执行和archive继续留空，待真实结束再绑定。
 
 ## 583 历史正文与已核原档
 
-[583表](notes/batch583_historical_capacity_and_verified_original_free50_input_preservation_4f20805d.json)登记34个固定完整原件、当前定位说明及旧/新page3三签。page3按273条逐一在原位置恢复完整正文，数值消费者继续核原SHA；所有旧239项保持。free50 K32/K36的原字节已分别保存在正式Actions备份16321070794中，恢复必须核整个备份、每个容器和最终原ZIP的bytes/SHA，不能把小回执当作数组本身。
+[583表](https://github.com/Rogerhu12/math-research-public/blob/113e2681ce64965140ebb32643e57209ee2e246b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch583_historical_capacity_and_verified_original_free50_input_preservation_4f20805d.json)登记34个固定完整原件、当前定位说明及旧/新page3三签。page3按273条逐一在原位置恢复完整正文，数值消费者继续核原SHA；所有旧239项保持。free50 K32/K36的原字节已分别保存在正式Actions备份16321070794中，恢复必须核整个备份、每个容器和最终原ZIP的bytes/SHA，不能把小回执当作数组本身。
 
 ## 584 新源与自然参考的复现
 
@@ -127,3 +127,8 @@ H6普通输入入口仅20分钟阶段，按原M24先、M28后的构造创建空g
 [586完整来源](notes/batch586_H040_actual_57_steps_and_preserved_1114_tile_trial_4f20805d.json)列当前42563 B实际读回、60569 B真实生产者回执、原物理ZIP16318370861与三个新参数。待定i57 α1保留原1114块，不重做已接受57场。cbd2只在真实前态/历史/归档/半径epoch签全部符合时恢复；模板的未来run/job/source/archive仍null。
 
 被动计时helper仅记录原2457坐标、4096角点标量遍历和原NPZ提交边界，每128块或退出留小JSON；本次只保存脚本，未绑定任何物理job。历史557真实新增2960块不能用不同场游标之差742替代；实际tile耗时仍未知。
+
+
+### 587 历史发布记录恢复
+
+54份历史行政/发布记录的完整原文位于固定提交 `113e2681ce64965140ebb32643e57209ee2e246b`。现有Step6分别由 `restore_registered_historical_batch_records_page3_4f20805d.py` 和 `restore_archived_run_manifests_4f20805d.py` 按注册表恢复并验三签，再进入数值消费者；原数值结果和已接受状态保持。清单、容量差及实际核对见[587记录](notes/batch587_historical_receipt_capacity_and_current_engineering_handoff_4f20805d.json)。
