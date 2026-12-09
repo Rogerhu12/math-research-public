@@ -60,6 +60,9 @@ def true_target(d,cp,R):
     c0=R*J;d0=L*R*lam**2*z*z*z/3;d1=d0+L**2*R*lam**2*z*z*J*(k[6]-k[2])/4
     cp[0]=c0;cp[1]=c0+d0*(k[6]-k[1])/5;cp[2]=cp[1]+d1*(k[7]-k[2])/5
     cp[-1]=I(Q(3,10));cp[-2]=cp[-1]+L*(k[-2]-k[-7])/5;cp[-3]=cp[-2]+L*(k[-3]-k[-8])/5
+    if "flat_final_span" in d and int(d["flat_final_span"]):
+        for i in range(len(cp)-6,len(cp)):
+            cp[i]=I(Q(3,10)+L*(1-sum(k[i+1:i+6])/5))
     return k,cp,L,z
 
 def proof(d,controls,R):

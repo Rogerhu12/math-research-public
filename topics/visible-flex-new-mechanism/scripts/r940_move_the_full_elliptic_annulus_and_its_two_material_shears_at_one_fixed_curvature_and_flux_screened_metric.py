@@ -32,6 +32,9 @@ def fixed_target(d, E):
     c[-1] = .30
     c[-2] = c[-1]+t.L*(k[-2]-k[-7])/5
     c[-3] = c[-2]+t.L*(k[-3]-k[-8])/5
+    if "flat_final_span" in d and int(d["flat_final_span"]):
+        for i in range(len(c)-6,len(c)):
+            c[i]=.30+t.L*(1.-np.mean(k[i+1:i+6]))
     return t,c
 
 def strength_screen(t,c,R):
