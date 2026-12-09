@@ -326,3 +326,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:58 UTC：[双帽实际165与单帽163极点误差](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)；48356094309真实17步与独立119136点，48364925246真实6点通量检查。新512层有向传递覆盖整终锥及连续层。
 
 - 2026-12-09 18:02 UTC：512层首次有向运行48368523687在第512胞高度包跨0，未得模传递证。保原物及各胞，改逐分量Duhamel界和原已证Morse首喷展开，独核真终锥。
+
+- 2026-12-09 18:06 UTC：[真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md) 实际48369066958/J148535944987/A16317440306，全域证明j2/j3振幅抑制超过610.00955/1031.02059个十进数量级；单帽163的新6物步及独立真径钟结果见[实物记录](notes/2026-12-09-one-full-orbit-step-and-four-separated-harmonic-derivatives-on-the-148th-physical-double-lid.md)。

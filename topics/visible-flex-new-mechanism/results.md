@@ -362,3 +362,5 @@
 - [The complete revised seventy-fifth cap, exact seam and positive global chart bounds](results/R940-the-actual-seventy-fifth-cap-and-its-complete-negative-shoulder-survive-replacing-their-frozen-circle-jet.md)
 
 - [Complete harmonic energy bounds for the thick five-clock torus](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md). Every continuous material registration and common metric has error above 0.09639905638. A physical update lowers the sampled error against the frozen target.
+
+- [真实512层和无穷尾的整二喷](results/R940-both-true-morse-lines-have-certified-attenuation-and-complete-physical-two-jets-through-all-512-installed-layers.md)：新512层的两条真实切线与逐点全世界二喷，继续至无穷边界；含适于局部精化的Wronskian接口。
