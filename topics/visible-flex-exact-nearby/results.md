@@ -116,3 +116,11 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - [北完整压力半径及两新high](notes/2026-12-09-e68bc6c3-R623-northern-pressure-radii-and-two-high-extensions.md) **561b9684**：同原center四范降至.002928807/.003706720/.003123975/.003957776；新near355/remote全2049+外尾完整P4的实际energy 9.356202e−6/2.433472e−6，不能套旧中心。
 - [南全355真系数/可观测两极均值](notes/2026-12-09-e68bc6c3-R623-southern-material-coefficient-grams-and-the-observable-polar-means.md) **c2eef70b**：779原库2243闭交叠/weakχ/真极帽全部，四K约10.237–10.372；两端direct mixed和DWR精确共用μL₀U_H,0，去μ后真实ΔGram南<.299、北<3.345。余非mean/帽项全保。
 - [原七段512格的完整费用分配](notes/2026-12-09-e68bc6c3-R628-retained-source-costs-on-seven-meridian-intervals.md) **1eb5cb6c**：原33043叶与全4119×355重新正项重加补集，未相减上界，四旧格保SHA；新七区actual g/g′及联合源是后续计算，分配证书不宣称inside residual为零。
+
+
+## 11:54新增
+
+- [完整物理北双时间首插入](notes/2026-12-09-e68bc6c3-R624-complete-physical-northern-first-insertion.md) **7032d706/81650d8**：共同光芯的time/density/foot/label/sine/全部缝入同四ρ/双角算子，三档负余>.1056/1.2547/1.6959。47精确有理门+29实际moment/导数门Actions48293592909全过；后史/完整边值逆另需。
+- [所有南355迹的全频辅助pressure](notes/2026-12-09-e68bc6c3-R623-fourier-weighted-pressures-for-all-southern-material-traces.md) **57291e4e**：同原208P4，无新PDE，23块/真rootpad/mean六核<17.175049/17.175049/17.431964/17.431964/.000265224495/.000265224628；可观测μ另保。
+- [两翼完整有号票](notes/2026-12-09-e68bc6c3-R623-complete-material-pressures-on-both-positive-wings.md) **c36241b6**和[全355共同Bernstein](notes/2026-12-09-e68bc6c3-R623-common-bernstein-bounds-for-the-complete-material-pressures.md) **405bdea6**：原signed center配真实对应high/355列，6权/403输出/mean全保，完整细档35Σ双翼单位平方四档<.000053458/.000062368/.000059426/.000070394。参数phase/skew另接，未称完整S已过。
+- [固定Dirichlet帽和真实conormal卷积](notes/2026-12-09-e68bc6c3-R628-fixed-dirichlet-polar-source-prices.md) **9020eafd→6fe72e91**：原帽/两DtN/北η/未知传播全保，真signed卷积后cut2.430166e−14/3.141865e−14；完整G_r<1.466416e−13、held H1<7.10479e−9，未计七区局部新源。
