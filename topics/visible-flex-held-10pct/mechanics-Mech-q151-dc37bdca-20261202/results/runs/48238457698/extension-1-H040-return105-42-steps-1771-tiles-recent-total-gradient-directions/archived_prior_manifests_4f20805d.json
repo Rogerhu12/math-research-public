@@ -1,0 +1,8 @@
+{
+  "source_commit": "0ce09e792a55ea64c4d7141571b73e391999df93",
+  "retained_current_manifest": "results/runs/48238457698/extension-1-H040-return105-42-steps-1771-tiles-recent-total-gradient-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4265,
+  "tracked_directory_before_bytes": 199956404,
+  "registry_sha256": "193001877d51c959ed267af86be6cf3b751e5a5e4de39c22f351aa41ac5744fe"
+}
