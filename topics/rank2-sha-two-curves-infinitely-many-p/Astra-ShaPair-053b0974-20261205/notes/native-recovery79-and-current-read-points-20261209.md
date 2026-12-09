@@ -245,3 +245,20 @@ The recovery script saved HEAD, main and ORIG_HEAD to unique refs/heads/checkpoi
 ~~~
 
 The private sparse-index reapply exceeded its 150-second bound before any pull; no successful native private pull is claimed. The independent Source82 Actions pull succeeded at 22:03:21 UTC.
+
+### R260 normal publication pull
+
+~~~json
+{
+  "publication": "R260",
+  "attempt": 1,
+  "actual_pull": true,
+  "origin_main": "5ee7ef8fd088f5bb0654835ddf26fa151da040db",
+  "observed_utc": "2026-12-09 22:06:55 UTC",
+  "rule_blobs": {
+    "README.md": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"
+  },
+  "rules_unchanged": true
+}
+~~~

@@ -49,8 +49,8 @@ root完整44646B源与所有delta已读、global全双塔独审通过；原源sh
 - public Actions actual read: 796b3df1692844618d07370731c1bdcc947484b6，2026-12-09 22:00:43 UTC
 - private_read_commit: 533c68ae0a0a49d86d56ab7e76b7dc1a982629f9
 - private_pull_observed_utc: 2026-12-09 22:03:21 UTC
-- native_public_read_commit: def2bfe978fde887f6a68f090fcb3f4af71e0159
-- native_public_pull_observed_utc: 2026-12-09 22:01:48 UTC
+- native_public_read_commit: 5ee7ef8fd088f5bb0654835ddf26fa151da040db
+- native_public_pull_observed_utc: 2026-12-09 22:06:55 UTC
 - current API rule check cut: 3c1ec1bed3b1a362a82d1c639f07859b9d21d51b，根/题两 blob 均同；不是 pull。
 
 [Source81](notes/source-sync81-and-the-cubic-companion-control-20261209.md)完整 run/job、109 topic 项/108会、private22项、新8c71a2e4、484/母H归档及九issues读范围保持不变。Source82 run48415263726/job148701511486全部成功，root已读完整7377字节日志；双actual pull clean、三rules同，见上新读点。新增d3a94f21 H/log root全文已读，R1由global全读；完整Source82私源/母题/issues增量仍在读取，不冒称完成。下一private实际pull最迟23:03:21 UTC。
