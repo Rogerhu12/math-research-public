@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "c9c5a9ae1ea201d479326aa646d86a3ec349e846",
+  "reviewed_commit": "b3a206beb7b8faa8505984e6438d9f69cf0dbaf2",
   "entries": [
     {
-      "number": 1464,
-      "source": "notes/2026-12-09-two-native-rows-on-an-invariant-dyadic-plane-for-the-norm-sixteen-comparison.md",
-      "source_blob": "9666d93975e9537ea9cac3fd5fde1a16da2c04cd",
-      "result": "results/R1464-two-original-rows-on-an-invariant-dyadic-plane-and-the-rational-dihedral-action.md",
-      "title": "两条原行的二进不变平面与真实有理二面体作用",
-      "summary": "构造范数16路径中点的实际固定向量，原六角读取精确为(22500,25)与(−180000,−200)之差的1/3，非零质量不冒充非零对数。二进导数层的范数自扭把全部偶层整树消去，保144→96及全部后复合角核；两个原行扩成真二维不变平面，h作用全矩阵闭合，一行直角只留五真有理对。显式n=jδω保原单位域且翻原对数，s=ωbar+jδ给实际D12全局群；必须同时搬3、5，六质量核加六对数核为正则表示，有限群本身未强迫原首导非零。"
+      "number": 1465,
+      "source": "notes/2026-12-09-the-fifty-ordinary-norm-five-terms-and-the-three-straight-projective-periods-of-the-common-lift.md",
+      "source_blob": "5a9ed8a2cfe9a6b68a49f53e6ba238379ee573bf",
+      "result": "results/R1465-the-fifty-norm-five-terms-and-three-original-projective-logarithms.md",
+      "title": "共同普通提升的五十个范数五项与三个原对数",
+      "summary": "在π−2原(−8,−32)线上用q=1+2j逐项给2处五系数、3处真四轴两线、5处五个非平角色，完整50项保实际逆Möbius、父项及后复合μ6角投影。八个原直项中正规化子j的绝对符号使两对称项与两逆向项精确相消，只留2倍原E−200项及两对已证秩零的固定参考对数；完整六邻零和同时搬动2、3，不能当固定原行的零和。五曲证书补齐所有参考中心，但非零质量仍未强迫原目标首导非零。"
     }
   ]
 }
