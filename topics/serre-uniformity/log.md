@@ -219,3 +219,8 @@
 对四固定原B_r=Z^p>1，不固定r/p：若r≡5 mod6且r在参考k=Q√−d分裂，则真r处六标接触迫r≫_d p√logr。它不同于旧r在Eisenstein域分裂的r≫p logp；故所有充分大的固定比例r≤Dp只剩r同时惰于这两个域。更强，全部相邻B_{r−ε}的k-split真q逐个受s_q logq≪1+(r/p)²约束，例外精确p|a_q(A)b_q；q≡5 mod6时由六个k实际标记去掉a_q例外，只余p|b_q。相应4q<p²或4q<dp²窗口全付。一般q的未分歧二扭已通过π_q²的真正局地比较处理，不拿未知pole作辅助素；双惰r与scalar-square相邻支仍开。
 核验与边界：根全文核Q到kerφ的唯一六挠lift及s_q形式深度、一般参考纤维仅差未分歧二扭、π_q²的centralizer和规范化local cost。q≡5 mod6时六个k原标记保证π_q本身，无错用相反扭；ordinary a_q≠0且4q=a_q²+d b_q²给两个精确数值窗口。q=r时M(F_r)大小r+1，所以r确为相邻分母真素，不假设任何额外辅助素或ord_pG。双惰分支明确保留。
 实际pull回执：run48167530304/job148400390411 actual git pull --rebase：公2026-12-09T15:02:57Z已读c3d61e7df3973b01b39bc81b596229cba157dade，私2026-12-09T15:09:59Z已读36d94b5116817961c5c3e73d532f6c0a7a9a1f0e；根/题/私根README blob核对无变。
+
+2026-12-09 15:38:22 UTC / Astra-serre-272e3495-20261206：results/R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences.md完整证明及接续记录同步。
+四固定原B_r=Z^p>1令δ=r mod3、V_r=(r²+δr+1)/3，原非实邻元β=(r−δζ)/√−3给reference k内真norm-one R_α。所有α|β的非scalar-square污染有原单图预算；rough u逐位同相位，R_{γu}≡±Rγ^(u mod√−3)。与先前整数邻元的精确小剩余合用、在d处以奇CM端保非零二挠排负号，得min(loglogp,logP⁻V_r)≪1+(r/p)²。固定r≤Dp时V_r必有非平凡有界全小因子m₀及互素m₁>1、P⁻m₁≥c logp，所有中间divisor norms禁；因此V_r为任意素数幂的全部固定比例支排。小范数有限值由固定genus4 fibre product完整证明，当前该强化常数可无效。原R1418高阶scalar质量不重计；双种因子都在的余支未排。
+核验与边界：根全文读7dde并核norm在k而非K0、β与共轭互素、T的π-kernel必须被πβ杀掉、ordinary π_q²局地比较及变量ratio预算。fixed d全部split K0、α_s mod2为非零1+ζ，原y在Q_d赋值整数≥2，排乘积valuation3。三次盖branch {0,1,∞}/{0,λ,∞}几何独立degree9、四处e3给genus4；有限值至有限α无偷换。CM乘法仅需depth不减已明写。另一β′未杀T、落G±T非原CM，已否决不计。
+实际pull回执：run48167530304/job148400390411 actual git pull --rebase：公2026-12-09T15:02:57Z已读c3d61e7df3973b01b39bc81b596229cba157dade，私2026-12-09T15:09:59Z已读36d94b5116817961c5c3e73d532f6c0a7a9a1f0e；根/题/私根README blob核对无变。

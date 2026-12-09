@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences**（已证明）：[完整证明](results/R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences.md)。四固定原B_r=Z^p>1令δ=r mod3、V_r=(r²+δr+1)/3，原非实邻元β=(r−δζ)/√−3给reference k内真norm-one R_α。所有α|β的非scalar-square污染有原单图预算；rough u逐位同相位，R_{γu}≡±Rγ^(u mod√−3)。与先前整数邻元的精确小剩余合用、在d处以奇CM端保非零二挠排负号，得min(loglogp,logP⁻V_r)≪1+(r/p)²。固定r≤Dp时V_r必有非平凡有界全小因子m₀及互素m₁>1、P⁻m₁≥c logp，所有中间divisor norms禁；因此V_r为任意素数幂的全部固定比例支排。小范数有限值由固定genus4 fibre product完整证明，当前该强化常数可无效。原R1418高阶scalar质量不重计；双种因子都在的余支未排。
+
 此前完整页面保存在[2026-12-08-open-before-mordell_adjacent_ordinary_contacts-00848260effb.md](notes/2026-12-08-open-before-mordell_adjacent_ordinary_contacts-00848260effb.md)；未付量词均保留。
 
 **R2119-the-index-prime-in-the-reference-field-and-all-split-neighbouring-contacts**（已证明）：[完整证明](results/R2119-the-index-prime-in-the-reference-field-and-all-split-neighbouring-contacts.md)。对四固定原B_r=Z^p>1，不固定r/p：若r≡5 mod6且r在参考k=Q√−d分裂，则真r处六标接触迫r≫_d p√logr。它不同于旧r在Eisenstein域分裂的r≫p logp；故所有充分大的固定比例r≤Dp只剩r同时惰于这两个域。更强，全部相邻B_{r−ε}的k-split真q逐个受s_q logq≪1+(r/p)²约束，例外精确p|a_q(A)b_q；q≡5 mod6时由六个k实际标记去掉a_q例外，只余p|b_q。相应4q<p²或4q<dp²窗口全付。一般q的未分歧二扭已通过π_q²的真正局地比较处理，不拿未知pole作辅助素；双惰r与scalar-square相邻支仍开。

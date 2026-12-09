@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148400390411 actual git pull --rebase：公2026-12-09T15:02:57Z已读c3d61e7df3973b01b39bc81b596229cba157dade，私2026-12-09T15:09:59Z已读36d94b5116817961c5c3e73d532f6c0a7a9a1f0e；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：mordell_nonreal_neighbour_norm
+
+**R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences**（已证明）：[完整证明](results/R2119-a-compulsory-small-prime-of-the-nonreal-cm-neighbour-norm-in-the-four-original-mordell-sequences.md)。四固定原B_r=Z^p>1令δ=r mod3、V_r=(r²+δr+1)/3，原非实邻元β=(r−δζ)/√−3给reference k内真norm-one R_α。所有α|β的非scalar-square污染有原单图预算；rough u逐位同相位，R_{γu}≡±Rγ^(u mod√−3)。与先前整数邻元的精确小剩余合用、在d处以奇CM端保非零二挠排负号，得min(loglogp,logP⁻V_r)≪1+(r/p)²。固定r≤Dp时V_r必有非平凡有界全小因子m₀及互素m₁>1、P⁻m₁≥c logp，所有中间divisor norms禁；因此V_r为任意素数幂的全部固定比例支排。小范数有限值由固定genus4 fibre product完整证明，当前该强化常数可无效。原R1418高阶scalar质量不重计；双种因子都在的余支未排。
+
+根全文读7dde并核norm在k而非K0、β与共轭互素、T的π-kernel必须被πβ杀掉、ordinary π_q²局地比较及变量ratio预算。fixed d全部split K0、α_s mod2为非零1+ζ，原y在Q_d赋值整数≥2，排乘积valuation3。三次盖branch {0,1,∞}/{0,λ,∞}几何独立degree9、四处e3给genus4；有限值至有限α无偷换。CM乘法仅需depth不减已明写。另一β′未杀T、落G±T非原CM，已否决不计。
+
+本次实际同步：run48167530304/job148400390411 actual git pull --rebase：公2026-12-09T15:02:57Z已读c3d61e7df3973b01b39bc81b596229cba157dade，私2026-12-09T15:09:59Z已读36d94b5116817961c5c3e73d532f6c0a7a9a1f0e；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

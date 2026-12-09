@@ -1,0 +1,110 @@
+# A compulsory small prime of the nonreal CM neighbour norm in the four original Mordell sequences
+
+Write $d=19,43,67,163$, $k=\mathbf Q(\sqrt{-d})$, $K_0=\mathbf Q(\zeta)$, $\zeta^2+\zeta+1=0$, and $\pi=\sqrt{-3}=1+2\zeta$. Use $M=M_d:y^2=x^3+(3d)^3$ and its distinguished generator $G=G_d$ in [R1337](R1337-original-CM-generators-of-four-Mordell-sequences.md). Suppose $B_r(G)=Z^p>1$ for primes $r,p$ in the original [R1336 reconstruction range](R1336-original-marked-level-six-and-prime-index-perfect-power-equivalence.md). Put $\delta\in\{\pm1\}$ equal to $r\bmod3$ and set
+
+$$
+     V_r=\frac{r^2+\delta r+1}{3},\qquad X=1+(r/p)^2.
+
+$$
+For $r>3$ one has $V_r>1$. There is an effective constant $C_d$ such that
+
+$$
+             \min\{\log\log p,\ \log P^-(V_r)\}\le C_d X,               \tag{1}
+
+$$
+where $P^-$ denotes the smallest prime factor. In particular **for each fixed $D$, every sufficiently large genuine pair with $r\le Dp$ has a prime $\ell$ from a fixed finite set dividing $V_r$**. Every possible $\ell$ is $1\bmod6$ and the prime 3 has already been divided out. In the remaining doubly inert branch one must have such a prime divisor of $(r^2-r+1)/3$, without any hypothesis on the order of $G\bmod p$, the size of one denominator prime, or the number of primes dividing $Z$. If $V_r$ is prime, (1) gives $r\gg_d p\sqrt{\log\log p}$ for large $p,r$: in the alternative $\log V_r\ll_d X$, use $V_r\asymp r^2$ and $r^2\gg_d p$ from $B_r=Z^p>1$. For fixed $D$, §3 further forces a bounded nontrivial full small part and a different prime factor of size at least a constant times $\log p$, and excludes every prime-power value in that window.
+
+[R1418](R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md) already supplies true scalar contacts of total mass $\gg r^2$ where the reduction order of $G$ divides $3V_r$ and exceeds $r^{2-o(1)}$ in the fixed-exponent sense of that theorem. Here the conclusion is a compulsory **small divisor of the index polynomial $V_r$ itself**. We shall also obtain a finite-value test when that small part is nontrivial.
+
+## 1. An ordinary relative norm on the actual curve
+
+Let $c^2=(3d)^3$, with $c\in kK_0$, so either of the automorphisms flipping exactly one of $\sqrt{-d},\sqrt{-3}$ negates $c$. Write
+
+$$
+ T=(0,c),\qquad w(P)=\frac{y(P)-c}{y(P)+c},\qquad
+ \beta=(r-\delta\zeta)/\pi\in\mathbf Z[\zeta].
+
+$$
+Then $\ker[\pi]=\{O,T,-T\}$, $\operatorname{div} w=3(T)-3(-T)$, and $N\beta=V_r$. The trace $\beta+\bar\beta=-\delta$ gives $(\beta,\bar\beta)=1$. In particular $V_r$ is prime to 3 (also directly $r^2+\delta r+1\equiv3\bmod9$); it is odd. Any inert Eisenstein prime dividing $V_r$ would divide both $\beta,\bar\beta$. This proves the assertion on its prime divisors.
+
+For any nonzero $\alpha\mid\beta$, introduce the following element of **the reference field $k$**:
+
+$$
+     R_\alpha=N_{kK_0/k}\big(w([\alpha]G)\big)
+                =\frac{w([\alpha]G)}{w([\bar\alpha]G)}.
+\tag{2}
+
+$$
+The automorphism over $k$ conjugates $\alpha$ and negates $c$. Conjugation on $k$ negates $c$ while fixing $K_0$, so $R_\alpha\bar R_\alpha=1$. These fractions have nonzero finite values since all the indicated points are nontorsion. In particular $R_1=1$.
+
+We claim there is an effective $C_d$ for which $W=\exp(C_dX)$ has the following property. Factor any divisor $\alpha=\gamma u$ in $\mathbf Z[\zeta]$, with $N(u)$ supported entirely on primes $>W$. Then
+
+$$
+                         R_\alpha\equiv \pm R_\gamma^{(u\bmod\pi)}
+                                            \pmod {p\mathcal O_k}.    \tag{3}
+
+$$
+The exponent $u\bmod\pi$ means its sign $+1$ or $-1$ in $\mathbf F_3^\times$. Each element being reduced is a unit at the inert prime of $k$ above $p$. All valuations and all comparisons here use the same two fixed conjugations in (2).
+
+Only a rational prime $q$ split in $k$ contributes to a divisor in (2), by norm one. Such $q$ is different from $2,3,d,p$. If at a place of $kK_0$ the value $w([\alpha]G)$ is a nonunit, then $[\alpha]\bar G$ is $T$ or $-T$, so $[r]\bar G=[\delta\zeta]\bar G$. The same applies to $\bar\alpha$ with the conjugate label. An inert $q$ in $K_0$ would interchange $\zeta,\bar\zeta$ and fix $\bar G$, forcing $[\pi]\bar G=O$. Here $G$ is integral and $x(G)\ne0$; one may include the fixed divisors of $x(G)$ among the finite exceptions. In fact for a $k$-split, $K_0$-inert prime, $c$ does not belong to $\mathbf F_q$, since $(3d/q)=(-3/q)(-d/q)=-1$. Thus neither nonzero point of $\ker\pi$ can be rational over $\mathbf F_q$, whereas $\bar G$ is rational and finite. The same dichotomy applies to all divisors of $\beta$, in particular to $\gamma$. At a contributing place we therefore have $q$ split in both fields and the relevant reduction takes place over $\mathbf F_q$.
+
+Let $\varpi_q\in\mathcal O_k$ be the ordinary Frobenius of $A_d$. Outside a fixed model-exception set, every such contributing $q$ with $\varpi_q^2\bmod p$ nonscalar satisfies $\log q\ll_d X$. Indeed $[\alpha]\bar G=\pm T$ implies $J([r]\bar G)=J(G)=j(A_d)$, with $J(P)=(-4x(P)/d)^3$. At these good places R1336 gives potential good reduction with unramified $F_r[3]$, hence good reduction for $F_r$. The actual two good fibres become isomorphic after at most an unramified quadratic extension at the residue level, since $j(A_d)\ne0,1728\bmod q$ outside the fixed set. The local graph of this isomorphism commutes, relative to the true global isomorphism $F_r[p]\simeq A_d[p]$, with $\varpi_q^2$. Its nonscalarity over the nonsplit residue CM algebra forces that graph to be fixed by $G_k$. Apply [the single-graph directional estimate, §1](R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md) with local depth one and its original $H=6r^2\widehat h(G)+O_d(1)$; the per-place budget is $C_d(1+(r/p)^2)$ before bounding $r/p$. The argument for $\bar\alpha,\gamma,\bar\gamma$ is identical.
+
+Enlarge $C_d$ so that $W$ exceeds these exceptional $q$, the fixed bad prime norms, and each $\#M(\mathbf F_q)$ at all $q$ of size at most the preceding exponential bound. This uses only Hasse. At every such doubly split $q$, both $[u]$ and $[\bar u]$ act invertibly on $M(\mathbf F_q)$, as their degrees are prime to its order. Their formal differentials are $q$-units. On $T,-T$ both act by the same sign $u\bmod\pi$, since conjugation on $\mathbf F_3$ is trivial. The entire preimage of these two points in $M(\mathbf F_q)$ under either endomorphism is the same two points. At them $w$ has order $3$ with opposite signs, and the parameter depth is preserved exactly by the unit differential. Hence the valuations of $R_\alpha/R_\gamma^{(u\bmod\pi)}$ vanish at **all** these $k$-places. At every remaining contributing $q$, $\varpi_q^2$ is scalar. Therefore $\varpi_q/\bar\varpi_q=\pm1\bmod p$. The norm-one quotient factors in the class-number-one field $k$ as a unit times powers of $\varpi_q/\bar\varpi_q$; its units are $\{\pm1\}$. This proves (3).
+
+## 2. The congruence at $p$ cannot have either sign when the norm is rough
+
+Let $n=|\delta r-1|/6$, $t=\operatorname{ord}(\bar G\in M(\mathbf F_p))$. Enlarge $W$ to cover the exponential in [the quantitative rotation restriction](R2119-the-coefficient-and-the-index-cannot-coincide-in-the-four-original-mordell-sequences.md). If $\log p>C_d'W^4$, that result gives $n_0=n_{\le W}\le W$ and
+
+$$
+      n\equiv e n_0\bmod t,\qquad e=((n/n_0)/3)\in\{\pm1\}.
+
+$$
+Here the proof of its small-divisor gap permits any enlargement of the exponent constant in $W$, with the corresponding adjustment of $C_d'$. Set $b=\operatorname{sgn}(\delta r-1)e n_0,\ s=\delta(1+6b)$, and $\alpha_s=(s-\delta\zeta)/\pi$. Then $r-s\in6t\mathbf Z$, and $5\le |s|\le 1+6W$. Since $(r-s)/\pi\in t\mathbf Z[\zeta]$, at every place above $p$ one has $[\beta]\bar G=[\alpha_s]\bar G$, and likewise for their conjugates. The denominator introduced by $\pi$ thus loses no torsion information.
+
+The elements $w([\alpha_s]G)$ and their indicated conjugates are nonzero and finite in the fixed degree-four field. Their heights (and the heights of $R_{\alpha_s}\pm1$) are $O_d(1+s^2)$. This follows from the fixed-model height comparison for the $y$-coordinate, $\widehat h([\alpha_s]G)=N(\alpha_s)\widehat h(G)$, and the fixed linear fractional function $w$. When $\log p>C_d'W^4$, enlargement of the fixed constant ensures that all these nonzero quantities, whenever used in a denominator, are $p$-units. Indeed a nonunit at a place over $p$ costs at least $(\log p)/4$ in absolute logarithmic height. Thus $R_\beta$ reduces to $R_{\alpha_s}$ integrally at $p$.
+
+Suppose now $P^-(V_r)>W$. With $\alpha=u=\beta,\ \gamma=1$, (3) gives $R_{\alpha_s}=\pm1\bmod p$; the same height bound forces literal equality in $k$. If its sign is positive, the two ordinates at $[\alpha_s]G,[\bar\alpha_s]G$ coincide in characteristic zero. Thus $\alpha_s=\zeta^i\bar\alpha_s$ for one $i\in\{0,1,2\}$, since the three abscissae with a fixed ordinate differ by powers of $\zeta$, and $G$ is nontorsion. But $\alpha_s+\bar\alpha_s=-\delta$, so their principal ideals are coprime, while $N\alpha_s=(s^2+\delta s+1)/3>1$.
+
+For the negative sign, the fractional linear formula gives
+
+$$
+                     y([\alpha_s]G)y([\bar\alpha_s]G)=(3d)^3 .
+
+$$
+All four primes $d$ split in $K_0$, so its two completions at $d$ are $\mathbf Q_d$. At either such place, transport $M$ to $Y^2=X^3+1$ by $X=x/(3d),\,Y=y/(3d)^{3/2}$, over the ramified quadratic extension. At $G$ one has $X=A_d^\circ=8,80,440,53360$ respectively and $v_d(1+(A_d^\circ)^3)=1$ in every case. Thus its reduction is a nonzero point of order two. The odd endomorphisms $\alpha_s,\bar\alpha_s$ preserve the set of nonzero two-torsion points under reduction (in fact $s$ is odd and $\alpha_s\equiv1+\zeta\ne0$ modulo the field $\mathbf Z[\zeta]/2$, so their reductions are units). Their images have finite abscissa and ordinate reducing to zero. It follows that the original ordinates, belonging locally to $\mathbf Q_d$, have valuation strictly greater than $3/2$, hence at least two. Their product has valuation at least four, while $v_d((3d)^3)=3$. This rules out the second sign.
+
+We have proved $\log p>C_d'W^4\Rightarrow P^-(V_r)\le W$, which gives (1) on taking logarithms in the appropriate alternatives.
+
+For clarity, (3) also yields an effective finite test when $r/p\le D$ and $V_r$ has small factors. Let $\gamma$ be any specified bounded divisor of $\beta$ carrying its entire small part, up to a fixed unit. Then
+
+$$
+                     R_{\alpha_s}=\pm R_\gamma^{((\beta/\gamma)\bmod\pi)}
+
+$$
+in characteristic zero for sufficiently large $p$, by the same height argument. If the small part is unbounded, (3) remains a congruence at $p$. No restriction on an unbounded prime with one of the allowed small divisors is implied by (1) alone.
+
+## 3. A bounded nontrivial factor and a growing second prime
+
+For every fixed $D$, there are constants $B_{d,D},c_{d,D}>0$ such that for every sufficiently large genuine $r\le Dp$,
+
+$$
+ V_r=m_0m_1,\qquad 1<m_0\le B_{d,D},\quad m_1>1,\quad
+ \gcd(m_0,m_1)=1,\qquad P^-(m_1)\ge c_{d,D}\log p .
+\tag{4}
+
+$$
+All intermediate divisor norms $B_{d,D}<v<c_{d,D}\log p$ of $V_r$ are excluded. Thus any family on which $V_r$ is a prime power has $r/p\to\infty$. The constants in this additional assertion can be ineffective.
+
+To prove this, first note that all $R_\alpha\bmod p$, for $\alpha\mid\beta$, belong to one fixed finite subset of $k^\times$ after reduction. At nonexceptional primes this follows from the same local calculation as in §1, now retaining its depth. If $e=|v(w([\alpha]G))|/3>0$ at the split place, the point $[\alpha]G$ meets $T$ or $-T$ to depth $e$, since $x$ is a parameter there and the order in $\operatorname{div}w$ is three. The maps $[\pi\beta/\alpha]$ and translation at $[\delta\zeta]G$ do not decrease this depth in the good group (the CM multiplication can increase it when its degree is divisible by (q)), so $v_q(J([r]G)-j(A))\ge e$, allowing a fixed loss at a fixed exceptional prime. The same holds for conjugate labels. At a fixed split $q$ where the invariant itself reduces to 0 or 1728, an unramified quadratic comparison is still available at thickness $e-O_{d,q}(1)$ when this is positive. In detail, choose a good short equation $y^2=x^3+a x+b$ for $A$ over $\mathbf Q_q$ and $j_0=j(A)$. For $J$ sufficiently close to $j_0$, put
+
+$$
+       h=\frac{J(j_0-1728)}{j_0(J-1728)},\qquad
+       E'_J:\ y^2=x^3+hax+hb .
+
+$$
+The curve has $j=J$, $v_q(h-1)\ge v_q(J-j_0)-O_{d,q}(1)$, and good reduction; the actual $F_r$ is a quadratic twist with good reduction, hence the twist is unramified. The bound from §1 at every nonscalar-square Frobenius is consequently $e\log q\ll_{d,D}1$, including the finitely many chart exceptions. Norm-one ideals in $k$ at all such places have only finitely many possible exponents and support. The other split places contribute only signs modulo $p$, and all inert and ramified valuations vanish. This proves the fixed finite subset assertion, with no smoothness condition on $\alpha$.
+
+One has $h(R_\alpha)\le C_d(1+N\alpha)$, as in §2. Thus if $N\alpha<c_{d,D}\log p$ for a sufficiently small positive constant, then $R_\alpha$ actually equals one of those finitely many elements $\lambda\in k^\times$ in characteristic zero. For $\lambda=1$ the ordinate argument of §2 gives $N\alpha=1$, since $\alpha$ divides $\beta$ and $(\beta,\bar\beta)=1$. For every $\lambda\ne1$ there are only finitely many such $\alpha$, even without this norm bound. Indeed the pair $P=[\alpha]G,\ Q=[\bar\alpha]G$ is rational over the fixed field $kK_0$ and satisfies $w(P)=\lambda w(Q)$. Over the algebraic closure, the degree-three map $M\to\mathbf P^1,\ P\mapsto w(P)$ is cyclic and has branch set $\{0,1,\infty\}$, since $x^3=4c^2w/(1-w)^2$. On the line with coordinate $w(P)$, the two degree-three covers now have branch sets $\{0,1,\infty\}$ and $\{0,\lambda,\infty\}$. Their cyclic cubic function fields are distinct, hence linearly disjoint, and the compositum has group $C_3^2$. Each of the four geometric branch points has ramification index three: inertia in characteristic zero is cyclic and the group has exponent three. Riemann–Hurwitz gives $2g-2=-18+4\cdot6=6$. Our pair meets the unramified locus except for finitely many branch fibres, so it gives a rational point on the smooth genus-four normalization over the same fixed field. Faltings' theorem gives finitely many such pairs. The map $\alpha\mapsto[\alpha]G$ is injective because $G$ is nontorsion. This proves the divisor-norm gap.
+
+Every positive rational divisor $v$ of $V_r$ is a divisor norm of $\beta$: all its supporting rational primes split, and only one prime ideal above each occurs in $(\beta)$; the Eisenstein integers are principal. Increase the fixed upper bound $B_{d,D}$ to cover the finitely many possible small norms as well as the constant $W$ of (1) for this bounded-ratio range. If the full $B_{d,D}$-smooth part of $V_r$ exceeded $B_{d,D}$, the first partial product of its prime factors exceeding that bound would be at most $B_{d,D}^2<c_{d,D}\log p$ for large $p$, contradicting the gap. This smooth part is nontrivial by (1). Since $V_r\to\infty$, its complement is nontrivial as well, and every prime therein is at least $c_{d,D}\log p$. This proves (4). In particular the bounded divisor $\gamma$ in the finite test of §2 may always be taken to be the entire small part as an Eisenstein divisor, up to a unit. Neither (3) nor (4) excludes the remaining norm values having both kinds of factor.
