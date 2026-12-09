@@ -149,3 +149,8 @@
 结构结果，未新增 G1 排除：原 own-unit 残值 u≠0,1728 的每个 CM 标记至多一个 p² 特殊位，精确 R_L∈p^bB_L(Q_p)⇔J≡j*_L(u) mod p^(b+1)，其余至少 p−2 个位使两原点全局 p-primitive，含 ordinary anomalous 分支的 étale CM 补空间。p≡11 mod12 时，两原好超奇异形式群的 [−p] 同属统一 Lubin–Tate 系，唯一 derivative-one 比较下降 Z_p；由较小局地指数的实际除点域为基，另一实际点给普通不分歧 full2、pD 全分裂。另从两个只依 p 的显式 rational CM 锚点选一个与两原模非同构，得到普通 Cl(T_b)/⟨pD⟩↠(Z/p^b)^4。此普通化也适用任给 CM 点，非原像专属矛盾；不把移动类群可非零或残值比例当排除。
 核验与边界：根及 auxiliary 全文复核；根亲读 Lubin–Tate (1965) Lemma1、Th1、p383 的有限扩张兼容，并核对 Pollack–Rubin (2004) §1 的 supersingular uniformizer −p。精确异构、ordinary étale 退化、实际全局非同构与塔内交均逐项检查；只登记结构接口。
 实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+2026-12-09 13:58:31 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md完整证明及接续记录同步。
+结构结果，未新增原 p 排除：两条三次 cuspidal Cartan 行仍由显式 E_z、C_z 的 Frobenius 迹 Fourier 和表示；新附 X:x³=y^p−y 的实际 PGL₂ 作用、C² 商 H:Y²=T⁶+4 及 F_p 下降，准确两椭圆商为 E16 的 D 二扭和 E4。固定点公式直接恢复同一 cubic cuspidal 角色；degree (p+1)/2 与 (2,2) 同源在允许 pole q 上整分裂。X/F_p² maximal 给 Fr²=−p，cup∘Fr 产生完美对称格，反射使 T_ε(a) 是原始投影坐标平方乘单位。由此两行同位共同单位精确等价 N 平移生成 e_C²Λ 全格（G12）；整个商的饱和、正定性和表示不可约均未证明该 N 生成，保留为明确缺口。
+核验与边界：根独立核算实际群作用、n/2 次商与非平凡下降、六固定点迹和 maximal 点数；亲读 Stacks 64.14.4、Milne AV II Lemmas1.2–1.3/Remark1.4。原文旧 Fourier 恒等式完整保留，新结构不计 G1 覆盖，不把整极化分裂误作 N-生成。
+实际pull回执：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。

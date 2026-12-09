@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-two_cubic_geometric_upgrade-0aca595ddae1.md](notes/2026-12-08-GAPS-before-two_cubic_geometric_upgrade-0aca595ddae1.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-GAPS-before-two_local_digits_ordinary-d340268de928.md](notes/2026-12-08-GAPS-before-two_local_digits_ordinary-d340268de928.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-six_marked_cm_divisor_gap-8bb291964689.md](notes/2026-12-08-GAPS-before-six_marked_cm_divisor_gap-8bb291964689.md)；未付量词均保留。
@@ -62,9 +64,9 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 3. 路线判断与登记边界
 
-**R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant**（已证明）：[完整证明](results/R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant.md)。结构结果，未新增 G1 排除：原 own-unit 残值 u≠0,1728 的每个 CM 标记至多一个 p² 特殊位，精确 R_L∈p^bB_L(Q_p)⇔J≡j*_L(u) mod p^(b+1)，其余至少 p−2 个位使两原点全局 p-primitive，含 ordinary anomalous 分支的 étale CM 补空间。p≡11 mod12 时，两原好超奇异形式群的 [−p] 同属统一 Lubin–Tate 系，唯一 derivative-one 比较下降 Z_p；由较小局地指数的实际除点域为基，另一实际点给普通不分歧 full2、pD 全分裂。另从两个只依 p 的显式 rational CM 锚点选一个与两原模非同构，得到普通 Cl(T_b)/⟨pD⟩↠(Z/p^b)^4。此普通化也适用任给 CM 点，非原像专属矛盾；不把移动类群可非零或残值比例当排除。
+**2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构结果，未新增原 p 排除：两条三次 cuspidal Cartan 行仍由显式 E_z、C_z 的 Frobenius 迹 Fourier 和表示；新附 X:x³=y^p−y 的实际 PGL₂ 作用、C² 商 H:Y²=T⁶+4 及 F_p 下降，准确两椭圆商为 E16 的 D 二扭和 E4。固定点公式直接恢复同一 cubic cuspidal 角色；degree (p+1)/2 与 (2,2) 同源在允许 pole q 上整分裂。X/F_p² maximal 给 Fr²=−p，cup∘Fr 产生完美对称格，反射使 T_ε(a) 是原始投影坐标平方乘单位。由此两行同位共同单位精确等价 N 平移生成 e_C²Λ 全格（G12）；整个商的饱和、正定性和表示不可约均未证明该 N 生成，保留为明确缺口。
 
-**2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces**（已证明）：[完整证明](notes/2026-12-09-two-cubic-cuspidal-rows-as-fourier-transforms-of-elliptic-traces.md)。结构恒等式，不计G1/G2新增排除：同一cubic cuspidal表示的两真实C角色1/δ，T₀(a)=p+Σ_z a_C(z)ζ_p^{az}，T₁(a)=p+Σ_z a_E(z)ζ_p^{az}。明确两椭圆族E_z:w²=D(X−1)²(X−4)+z²及C_z:v²=(z²−4D)Y³+9DY²−6DY+D，奇异z0均split nodal trace1。平面三次显式双有理、四个删除点、平方变量点数恒等式同时付N_z=p−1−a_C与W_z=−2−a_E。两j映射次数4/8，非泛型同源；原q≡±1modp处同频同prime ideal两值不同时零仍未证，不能从semisimple/正定性或单行norm冒推。无新增原p扫描。
+**R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant**（已证明）：[完整证明](results/R2119-the-two-local-digits-and-ordinary-division-extensions-at-an-original-unit-invariant.md)。结构结果，未新增 G1 排除：原 own-unit 残值 u≠0,1728 的每个 CM 标记至多一个 p² 特殊位，精确 R_L∈p^bB_L(Q_p)⇔J≡j*_L(u) mod p^(b+1)，其余至少 p−2 个位使两原点全局 p-primitive，含 ordinary anomalous 分支的 étale CM 补空间。p≡11 mod12 时，两原好超奇异形式群的 [−p] 同属统一 Lubin–Tate 系，唯一 derivative-one 比较下降 Z_p；由较小局地指数的实际除点域为基，另一实际点给普通不分歧 full2、pD 全分裂。另从两个只依 p 的显式 rational CM 锚点选一个与两原模非同构，得到普通 Cl(T_b)/⟨pD⟩↠(Z/p^b)^4。此普通化也适用任给 CM 点，非原像专属矛盾；不把移动类群可非零或残值比例当排除。
 
 **R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family**（已证明）：[完整证明](results/R2119-primitive-divisors-at-three-shifts-and-surjectivity-for-a-pell-family.md)。精确p37改进，不计主绝对界新增覆盖：原norm-one根u=γ^n可造一个真正coprime Lehmer pair，BHV n>30对每e|n给3e/4e/6e三种互异本原指标，落实J−1296、J−864、J−432真实分子。F=−19 class1且2/3 inert使任何异常p成为全局根；U+V√57=(8+√57)^m(151+20√57)^j、J=1728U²/(U²+19V²)的位移U²−57V²=7^m不容order3p，故全部p>37满。全族非整、无限不同J、任有限pole集可避；11上无primitive integral short/cubic c6的子族也覆盖。先前固定F位移定理已给本族某C，这里严明只消去剩余有限未知素数范围；一般G1不缩。
 

@@ -303,3 +303,228 @@ The two Frobenius-trace identities alone do not prove (18). The facts that $q\nm
 The recorded $p=53,D=2$ example has an extra factor $14627\equiv-1\pmod{53}$ in the norm of $T_0$, and the second row is a unit at primes over that factor. This remains a single example, not a proof of (18). No additional original-prime scan is used in this note.
 
 Even a proof of (18) would supply only a local coefficient input to the appropriate actual Mordell quotient argument; all its original global rank and marking hypotheses would still have to be checked. It would not by itself complete Serre uniformity.
+
+## A fixed genus-two quotient for the two Cartan parities
+
+This supplements the Fourier identities above. It gives an integral geometric formulation of the remaining common-unit question; it does not prove that assertion or exclude an original exceptional prime.
+
+Let $p>3,\ p\equiv2\pmod3$, put $n=p+1=3m$, and let $D$ be a nonsquare in $\mathbf F_p$. Thus $m$ is even. Let $X$ be the smooth completion of
+
+$$
+                        x^3=y^p-y.
+\tag{G1}
+
+$$
+Its genus is $p-1$: the degree-three map to the $y$-line is tamely totally ramified at the $p$ finite zeros and at infinity. The deck automorphism $x\mapsto\zeta_3x$ commutes with the following action of $G=\mathrm{PGL}_2(\mathbf F_p)$:
+
+$$
+ \begin{pmatrix}a&b\\c&d\end{pmatrix}:
+ (y,x)\longmapsto
+ \left(\frac{ay+b}{cy+d},
+       \frac{\sqrt[3]{ad-bc}\,x}{(cy+d)^m}\right).
+\tag{G2}
+
+$$
+The cube root is the unique one in $\mathbf F_p$. The identity
+
+$$
+ \left(\frac{ay+b}{cy+d}\right)^p-
+ \frac{ay+b}{cy+d}
+       =\frac{(ad-bc)(y^p-y)}{(cy+d)^{p+1}}
+
+$$
+proves preservation of (G1). Scalar matrices act trivially because the unique cube root of $s^2$ is $s^m$. Composition in (G2) follows from multiplicativity of the cube-root operation and the usual denominator identity. The formulas therefore extend to the indicated action on the smooth complete curve.
+
+### The exact $C^2$-quotient and its rational descent
+
+Choose $\tau^2=D$ in $\mathbf F_{p^2}$. Choose $a\in\mathbf F_p^\times$ with $a^3=2/D$, and put $\alpha=a\tau$. Then $\alpha^3=2\tau,\ \alpha^p=-\alpha$. In the function field put
+
+$$
+ u=\frac{y-\tau}{y+\tau},\qquad
+ v=\frac{\alpha x}{(y+\tau)^m}.
+
+$$
+The equation is
+
+$$
+                         v^3=1-u^n.
+\tag{G3}
+
+$$
+Indeed subtracting $(y-\tau)^{p+1}$ from $(y+\tau)^{p+1}$ gives $2\tau(y^p-y)$.
+
+For $c_t=\left(\begin{smallmatrix}t&D\\1&t\end{smallmatrix}\right)\in C$, put
+$\lambda=(t-\tau)/(t+\tau)$. The parameter $\lambda$ runs through the norm-one group $\mu_n$, with the identity supplied by $t=\infty$, and
+
+$$
+                       (u,v)\longmapsto(\lambda u,\lambda^{-m}v).
+\tag{G4}
+
+$$
+For the second factor, the multiplier first obtained from (G2) is
+$b=(t^2-D)^{1/3}/(t+\tau)^m$. Its cube is one and
+$b^{p-1}=\lambda^{-m}$; since $p-1\equiv1\pmod3$, this is $b$.
+The determinant-square character on $C$ has kernel $C^2$, as may also be checked by lifting a generator of $\mathbf F_{p^2}^\times/\mathbf F_p^\times$.
+
+The following are $C^2$-invariants:
+
+$$
+             s=u^{n/2},\qquad w=u^m v,\qquad
+             w^3=s^2(1-s^2).
+
+$$
+They generate the invariant field: once $s,w$ are fixed, $u^{n/2}=s$ and $v=w/u^m$, so the extension has degree at most $n/2$; the faithful $C^2$-action supplies the reverse inequality. With
+
+$$
+                         T=w/s,\qquad Y=2s+T^3
+
+$$
+one obtains the smooth genus-two curve
+
+$$
+                         H:\quad Y^2=T^6+4.
+\tag{G5}
+
+$$
+Conversely $s=(Y-T^3)/2,\ w=sT$, so these are equal function fields. The map $X\to H=X/C^2$, over $\mathbf F_{p^2}$, has degree $n/2$.
+
+The nontrivial element of $C/C^2$ acts by
+
+$$
+                 \iota_C:(T,Y)\longmapsto(-T,-Y).
+\tag{G6}
+
+$$
+The reflection $r=\operatorname{diag}(-1,1)$, normalizing both $C$ and the translations $y\mapsto y+b$, acts on (G1) as $(y,x)\mapsto(-y,-x)$. Hence on (G3) it is
+$(u,v)\mapsto(u^{-1},-v/u^m)$, and on (G5) it is
+
+$$
+                 \iota_r:(T,Y)\longmapsto(-T,Y).
+\tag{G7}
+
+$$
+Their product is the hyperelliptic involution.
+
+The same formula (G7) is also the coefficient descent datum from $\mathbf F_{p^2}$ to $\mathbf F_p$. In fact coefficient Frobenius sends
+
+$$
+ (u,v)\longmapsto(u^{-1},-v/u^m),\quad
+ (s,w)\longmapsto(s^{-1},-w/s^2),
+
+$$
+because $\tau^p=-\tau,\ \alpha^p=-\alpha$; using $s^2+T^3s=1$ gives $T^\sigma=-T,\ Y^\sigma=Y$. Thus the fixed equation (G5) is not to be assigned the trivial descent on both elliptic quotients.
+
+The quotient by $\iota_r$ is
+
+$$
+ E_4:\quad y_4^2=x_4^3+4,\qquad (x_4,y_4)=(T^2,Y).
+\tag{G8}
+
+$$
+Its descent is trivial. The quotient by $\iota_C$ is
+
+$$
+ E_{16}:\quad y_{16}^2=x_{16}^3+16,\qquad
+ (x_{16},y_{16})=(4/T^2,4Y/T^3).
+\tag{G9}
+
+$$
+On this quotient the descent is $(x_{16},y_{16})\mapsto(x_{16},-y_{16})$. Therefore the actual $\mathbf F_p$-quotient $X/C$ is the quadratic twist $E_{16}^{(D)}$, while the determinant-odd Cartan part is $E_4$. These assertions are independent of the chosen trace-zero cube root $\alpha$.
+
+The two degree-two quotient maps give a $(2,2)$-isogeny
+$\operatorname{Jac}(H)\to E_4\times E_{16}$ over $\mathbf F_{p^2}$, and the correspondingly twisted product over $\mathbf F_p$. Here is a direct verification of the degree statement. Pullback followed by norm for either double cover is multiplication by two; the off-diagonal compositions vanish because the two images have opposite characters under $\iota_C$, and the hyperelliptic involution acts as $-1$. Consequently the two composite homomorphisms are multiplication by two. The isogeny and its dual have the same degree, and their product has degree $2^4=16$, so each has degree four. No isogeny between the two varying elliptic families $E_z,C_z$ in the Fourier identities is being asserted here: (G8)–(G9) are fixed quotients of a different curve.
+
+### Identifying precisely the cubic cuspidal representation
+
+Let $\ell\ne p,3$, enlarge the coefficient field to contain $\mu_3$, and take either nontrivial $\mu_3$-eigenspace
+
+$$
+                 V\subset H^1_{\mathrm{et}}(X_{\overline{\mathbf F}_p},
+                                           \overline{\mathbf Q}_\ell).
+
+$$
+It has dimension $p-1$. For example the quotient by $\mu_3$ has genus zero, and the two nontrivial eigencharacters have equal multiplicity, exchanged by $\mathbf F_p$-Frobenius.
+
+Write $N=\{y\mapsto y+b:b\in\mathbf F_p\}$. The quotient $X/N$ is the $x$-line, so $V^N=0$. The diagonal split torus normalizes $N$ and permutes transitively its $p-1$ nontrivial characters. Since $\dim V=p-1$, each such character has multiplicity one. Therefore the trace of every nonidentity element of $N$ is $-1$, and that of every nonidentity split semisimple element of $G$ is zero: it permutes these one-dimensional $N$-spaces without a fixed one.
+
+For clarity the nonsplit trace can be calculated directly, including the missing characters of $C$. Let $c\in C,\ c\ne1$, correspond to $\lambda\in\mu_n\setminus\{1\}$. Compose its action with $v\mapsto\zeta_3^k v$. Its fixed points lie over $u=0,\infty$. There are three at $u=0$ exactly if $\zeta_3^k=\lambda^m$. Near infinity use $t=1/u,\ z=v/u^m$; there are three fixed points there exactly if $\zeta_3^k=\lambda^{2m}$. All these fixed points are transverse since the multiplier on the base parameter is $\lambda$ or $\lambda^{-1}$. The curve fixed-point formula ([Stacks Project, Theorem 64.14.4](https://stacks.math.columbia.edu/tag/03TW)), with the transverse multiplicities just checked, thus gives
+
+$$
+ \operatorname{Tr}(c\,\zeta_3^k\mid H^1)
+       =2-3\,1_{\zeta_3^k=\lambda^m}
+          -3\,1_{\zeta_3^k=\lambda^{2m}} .
+
+$$
+Projecting onto either nontrivial $\mu_3$-character yields
+
+$$
+                    \operatorname{Tr}(c\mid V)
+                         =-\theta(c)-\theta(c)^{-1},
+\tag{G10}
+
+$$
+where $\theta(c)=\lambda^m$ has order three (switching the chosen eigenspace interchanges $\theta,\theta^{-1}$). Together with the identity, split and unipotent traces, these are exactly the character values of the cubic cuspidal representation used in the Fourier identities. In particular
+
+$$
+                   V|_C=\operatorname{Reg}_C-\theta-\theta^{-1}.
+\tag{G11}
+
+$$
+The two characters $1,\delta|_C$ each occur once; they give the two lines $V^{C^2}$. Thus both rows belong to the same concrete cohomology lattice, with the rational descent and parity labels fixed by (G6)–(G9).
+
+### The integral condition that is still missing
+
+Let $q$ be one of the proposed pole primes, $q\equiv\pm1\pmod p,\ q\ge2p-1$. In particular $q\nmid2p(p^2-1)$. Work over a finite extension of $\mathbf Q_q$ containing $\mu_{3p}$, with valuation ring $\mathcal O$, and use the above eigenspace lattice
+
+$$
+              \Lambda=e_{\mu_3}H^1_{\mathrm{et}}(X,\mathcal O).
+
+$$
+All projectors for $N,C,C^2$, and for the two indicated characters of $C$, are integral. Pullback from $H$ is a split integral inclusion, since its norm composite is $[n/2]$; the degree-four product isogeny is also a $q$-adic integral isomorphism. These facts show that the whole two-line space
+
+$$
+                      W=e_{C^2}\Lambda
+
+$$
+is a direct summand. They do not show that its projection to each one-dimensional $N$-eigenspace is nonzero modulo $q$.
+
+One can state the missing condition exactly as an integral generation problem:
+
+$$
+ \boxed{\quad
+   \sum_{b\in\mathbf F_p}\rho(n_b)\,W=\Lambda
+       \quad\text{over }\mathcal O .
+       \quad}
+\tag{G12}
+
+$$
+Indeed $N$ has no trivial component, and its character idempotents are integral. Its span of $W$ is all of $\Lambda$ if and only if, for every $a\ne0$, at least one of the two lines $e_{C,0}\Lambda,e_{C,1}\Lambda$ has a unit projection to $e_a\Lambda$.
+
+Here is why the last assertion is equivalent to the two trace factors in the question, rather than merely implied by a stronger unrelated condition. The lattice has a perfect $G$-invariant symmetric pairing. To obtain it from the cup product, compose one argument with the $\mathbf F_p$-Frobenius, which exchanges the two $\mu_3$-eigenspaces. On (G1) over $\mathbf F_{p^2}$ the curve is maximal: after identifying $y^p-y=\tau t$ with $t\in\mathbf F_p$, each of the $p-1$ nonzero trace-zero values is a cube in $\mathbf F_{p^2}$, giving
+
+$$
+ \#X(\mathbf F_{p^2})=p+3p(p-1)+1=3p^2-2p+1.
+
+$$
+This is $p^2+1+2(p-1)p$. Thus Frobenius squared is $[-p]$ on the Jacobian: its eigenvalues squared all equal $-p$, and Frobenius is semisimple for an abelian variety over a finite field; see [Milne, *Abelian Varieties*, Chapter II, Lemmas 1.2–1.3 and Remark 1.4](https://www.jmilne.org/math/CourseNotes/AV.pdf#page=82). Its adjoint is its negative, so the composed pairing is symmetric and perfect at $q\ne p$. Equivalently the standard self-dual cubic cuspidal lattice can be used.
+
+Each line $L_\epsilon=e_{C,\epsilon}\Lambda$ is a perfect rank-one summand for this pairing, since its character has square one and the averaging projector is self-adjoint. Choose a primitive generator $v_\epsilon$. The reflection $r$ in (G7) preserves $L_\epsilon$ and acts on it by a sign; it sends $e_a\Lambda$ isomorphically to $e_{-a}\Lambda$. These latter rank-one spaces pair perfectly. Therefore
+
+$$
+ \operatorname{Tr}(e_a e_{C,\epsilon})
+   =\frac{\langle e_av_\epsilon,e_{-a}v_\epsilon\rangle}
+          {\langle v_\epsilon,v_\epsilon\rangle}
+
+$$
+is a unit times the square of the coordinate of $e_av_\epsilon$ in a primitive generator of $e_a\Lambda$. Since $p(p+1)$ is a unit, it follows that
+
+$$
+ T_\epsilon(a)\equiv0\pmod{\mathfrak q}
+       \quad\Longleftrightarrow\quad
+ e_av_\epsilon\equiv0\pmod{\mathfrak q}.
+\tag{G13}
+
+$$
+Consequently (G12) is exactly the absence of a simultaneous zero of the two Cartan parity rows at every primitive $p$-th Fourier character, over the specified residue field.
+
+The norm and polarization identities have denominators supported on $2p(p+1)$, but they only split the full quotient inclusion. They do not prove (G12): a primitive rank-two subspace in a larger integral module may have zero projection onto a specified rank-one summand. Neither the fixed genus-two equation, the $(2,2)$-isogeny nor irreducibility of the full $G$-representation supplies the missing $N$-generation. This remains the precise additional input required before the geometric realization can be used as a common-unit theorem.
