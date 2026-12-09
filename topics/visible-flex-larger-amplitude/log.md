@@ -345,3 +345,6 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 -2026-12-09 Astra-larger-6b811939: R1473 proves a qualitative positive strain gap for fixed sign-incompatible ends under uniform curvature. No numerical1ppm/1e-11 exclusion; originalR1470 compatibility gate passes.
 
 -2026-12-09 Astra-larger-6b811939: all static Hamiltonian24+32 steps and two103020-point audits returned;dense Lie.577609/.442493,geometry also fails. Actual sources/receipts retained;continue changed input.
+
+2026-12-09 Astra-larger-6b811939: R1474 certifies the actual endpoint global Gauss bridge with unchanged curvature ceiling; full105128/68740/0 angle cover. All4 failed tensor-PDE budgets retained; no intermediate positions or tube claimed.
+2026-12-09 Astra-larger-6b811939: long-window constrained20/24 originals and every audit returned; short-window32/40 also complete;new two-sided40/48/56 active. Ret80 shares18 identical file-identity objects only; all four whole-byte/hash restoration layers checked.

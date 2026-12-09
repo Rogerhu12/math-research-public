@@ -34,3 +34,5 @@
 - [R1472](results/R1472-two-thick-affine-polarized-movies-and-their-endpoint-obstruction.md): two new complete thick affine-polarized movies; their registered endpoints fail the exact positive-K sign gate. No numerical C⁰-strain threshold; R1473 gives the fixed-curvature qualitative gap.
 
 - [R1473](results/R1473-a-qualitative-fixed-curvature-strain-gap-from-elliptic-signs.md): incompatible fixed endpoint elliptic signs force some positive metric-error gap under uniform curvature. No numerical tolerance is excluded.
+
+- [R1474](results/R1474-a-bounded-global-gauss-bridge-between-the-registered-endpoints.md): the actual registered R1470 shapes admit a whole smooth Gauss bridge with their curvature ceiling. Full Codazzi and intermediate positions remain unpaid.
