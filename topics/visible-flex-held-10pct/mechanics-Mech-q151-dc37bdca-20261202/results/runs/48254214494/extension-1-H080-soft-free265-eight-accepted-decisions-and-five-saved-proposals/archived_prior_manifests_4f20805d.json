@@ -1,0 +1,8 @@
+{
+  "source_commit": "27abb366b6dfe4d4a6219d8a92d5939136b5c9d3",
+  "retained_current_manifest": "results/runs/48254214494/extension-1-H080-soft-free265-eight-accepted-decisions-and-five-saved-proposals/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2061,
+  "tracked_directory_before_bytes": 199996188,
+  "registry_sha256": "f2809e1cefdfa61b4ecf3ca26fdd1e8612040010bab9679d823c830fe366f94a"
+}
