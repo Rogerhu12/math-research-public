@@ -1,5 +1,7 @@
 # A dyadic unit test and a Fermat point in the true pure cubic two-division field at the same coefficient prime
 
+**覆盖校准（旧界，不计新增大素数消费者）：** 本文限定的实际二分域 $F=\mathbf Q(\sqrt[3]p)$，对全部原 Cartan 商及全部有理分母，已由 R2087、R1318、R1947/R2065 给绝对异常素数上界。本文必要条件仍成立，但这整个分支不是待关闭的无界 $p$ 余支；[完整前提核对及接续纠正](../notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md)。
+
 Let $E/\mathbf Q$ be non-CM, write $J=j(E)$, and let $p>37$ have attained nonsplit Cartan-normalizer level $p^a$, $a\geq1$. Assume that the actual cubic field of a nonzero two-torsion abscissa, with its real embedding, is
 
 $$

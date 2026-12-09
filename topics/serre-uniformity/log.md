@@ -211,3 +211,8 @@
 原实际二分域 $\mathbf Q(\sqrt[3]p)$ 迫 $[J-1728]=[-3]$，所有实际 Cartan 商只在 $\mathbf Q(\sqrt{-1}),\mathbf Q(\sqrt{-2}),M,\mathbf Q(\sqrt{-6})$ 四域中。每个 $q\equiv-1\bmod24,\ q\equiv1\bmod n,\ 4q<n^2$ 同时在四域惰：原 Tate 迹排极点，原好化迹迫 $\bar J$ 超奇异。对预先确定的同一相位 $D$，真 Legendre 积必须落在至多 $(q-1)/n$ 元的陪集 $D_q^{-3}(\mathbf F_q^\times)^n$，同时满足 $1-4u$ 非平方或零及 $256(1-u)^3/u^2$ 超奇异；不同 $q$ 必须保留同一个相位。$\nu=0,a>\delta$ 时去掉单位坐标；若 $p\equiv11\bmod12,\ q=2p+1$ 为素，则强制 $q\mid\operatorname{num}(s)\operatorname{den}(s)$，或 $(5/q)=-1$ 且固定 $j=2048$ 在 $q$ 超奇异。$p\equiv59\bmod60$ 时只剩前者。不假定此类素数对无穷，不把有限可检验条件当作已排空。
 核验与边界：根完整审e230789：四商分歧集合含自己的p处，q外号对全部候选K共用；q>3的全歧好化保同一个Fq，Tate只用±(q+1)，Hasse用严格4q<n²；实际三根差核对Legendre比，Norm D=1付陪集Dq^-3及其精确大小；零相位用已证明全局p次幂。证明独立于新Jacobian秩、裸Fermat相对秩及任何猜想。不做原异常p扫描，继续未排空的相位和全局缺口。
 实际pull回执：run48167530304/job148195584868 actual git pull --rebase：公2026-12-09T09:39:57Z已读b09a7b33592d92080f42dd21ab9653a4c4be823e，私2026-12-09T09:40:05Z已读e0288f07709cea309f21db5e9736b6f49564589c；根/题/私根README blob核对无变。
+
+2026-12-09 09:56:02 UTC / Astra-serre-272e3495-20261206：notes/2026-12-09-the-prime-only-pure-cubic-field-is-an-already-bounded-branch.md完整证明及接续记录同步。
+覆盖纠正，不计新结论：实际 $F=\mathbf Q(\sqrt[3]p)$ 的全体原 $K$ 已由 R1318（固定二挠号判别式3、非共域）、R1947+R2065（Gaussian 商、正导12），及 R2087（同M、二分三角在p歧、去p导子含2/3且绝对有界）合成绝对 $p$ 界。纯三次单位、预定 Fermat 扭曲秩及原 Frobenius 检验保留为结构性必要条件，移出新增大p消费者和未关支。整体存在阈值承继R2087无效性；固定r的∛(rp^j)亦只是旧固定导子支。继续真正无界的去p导子、变化F/D/U。
+核验与边界：发现并立即纠正旧覆盖遗漏；三个结构证明无数学撤回，接续分类与量词统一改正。新ray-split theorem的b是J三次幂类，不是本处E[2]三次域，不能混淆两者。
+实际pull回执：run48167530304/job148195584868 actual git pull --rebase：公2026-12-09T09:39:57Z已读b09a7b33592d92080f42dd21ab9653a4c4be823e，私2026-12-09T09:40:05Z已读e0288f07709cea309f21db5e9736b6f49564589c；根/题/私根README blob核对无变。
