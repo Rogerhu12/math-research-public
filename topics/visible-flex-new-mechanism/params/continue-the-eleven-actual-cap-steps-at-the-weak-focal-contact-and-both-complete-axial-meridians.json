@@ -1,0 +1,13 @@
+{
+  "source": "e54ac9b92357563034f3fe499a306fafb29073c4",
+  "parent_run": 48291436721,
+  "parent_job": 148259638803,
+  "parent_artifact": 16277407145,
+  "expected_accepted_count": 11,
+  "original_roof": 48290597864,
+  "negative_collar": 48285914252,
+  "geometry": "clamped material-local C3 displacement fields with their full angular and radial Hessians at spatially separated curvature and metric contacts",
+  "cost": "both complete axial lengths, ring normal meridian speeds, all three registered Gram entries, both principal curvatures and both true rolling systems",
+  "initial_radius": 1.01,
+  "initial_diameter_limit": 10.1
+}
