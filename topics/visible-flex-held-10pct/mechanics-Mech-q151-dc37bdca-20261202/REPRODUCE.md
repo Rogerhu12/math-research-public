@@ -8,25 +8,25 @@
 
 未绑定的scripts/pair_H080_sync657_future_trials_on_the_original_uniform_and_positive_rectangles_4f20805d.py（20327 B/8c2c5240…）只是后续实现。原20f6 uniform、ddbf rectangles、5a766 row、9012 tensor与3867619双移动中心组件按完整SHA签定；纯函数不带CLI、job、source选择或接受分支。本批H6不调用它，563观察不调用它。未来source绑定须来自实际16/32结果；旧rect8割线只能明确作近似预条件信息或保留原档，不能冒称新规则真实端点差。
 
-helper的原tile/span检查点同时提交E/g/极值与真正配对功，重入只重做未提交单位；每分量的六个带符号sum/error用于最终12项+接触+簧总功，展示float不回流。当前仅源码审阅，未执行Python；每个新使用者仍须记录真实operator、双端点、规则、source_epoch和实际脚本身份。[565来源](notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json)保存全部签名与取消/重派证据。
+helper的原tile/span检查点同时提交E/g/极值与真正配对功，重入只重做未提交单位；每分量的六个带符号sum/error用于最终12项+接触+簧总功，展示float不回流。当前仅源码审阅，未执行Python；每个新使用者仍须记录真实operator、双端点、规则、source_epoch和实际脚本身份。[565来源](https://github.com/Rogerhu12/math-research-public/blob/e18d4feb4f91d48ec0f610c04135b811dcf71658/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json)保存全部签名与取消/重派证据。
 
 ## 566：只读548实际归档
 
 唯一job read-H080-free50-548-total-gradient-field-and-material-cursors；原reader ed2ba867…不改，plan为parameters/read_H080_fixed_free50_after_the_548_total_gradient_continuation_4f20805d.json（1960 B/8bce500d…），job465 B/12243407…。与原1516 B模板543592a9…相比，严格仅expected_execution和archive改为官方实际值。CLI沿原530 job保持--plan、--plan-sha256、--out、--grid-dir，恢复项与原548 physical plan2709 B/f21e65ad…不变。原STOP、原始接受历史和材料游标以此次实际JSON为准，不由workflow failure推断。
 
-565同合同H6实际run48325872868/job148380780371已进入恢复；本批纯读不取消H6、561 H4、557两工况、550两邻点或563同点观察。各完整来源见[566记录](notes/batch566_read_original_H080_free50_archive_4f20805d.json)。
+565同合同H6实际run48325872868/job148380780371已进入恢复；本批纯读不取消H6、561 H4、557两工况、550两邻点或563同点观察。各完整来源见[566记录](https://github.com/Rogerhu12/math-research-public/blob/e18d4feb4f91d48ec0f610c04135b811dcf71658/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch566_read_original_H080_free50_archive_4f20805d.json)。
 
 ## 567：原265°/275°新坐标归档的纯读
 
 两个job为read-H080-soft-free265-after-the-550-physical-coordinate-continuation及对应free275，均调用原scripts/read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py（19888 B/0e1350b2…）。参数为parameters/read_H080_soft_free265_physical_coordinate_field_after_550_4f20805d.json（1315 B/5d608566…）及free275同名参数（1315 B/41fe43a2…）。完整CLI见同stem _job.json。与原756 B模板逐字段核，只有运行号、官方档、step和case被填写，原physical plan/job保持。
 
-真实STOP、original_scale_support及current指针固定在8b7d91fd…的原550输出。这里只读原档，不重建自然H0、不做新材料积分或平衡；原2e−5和相邻2%不变。[567记录](notes/batch567_read_actual_H080_two_neighbour_archives_4f20805d.json)给出每件完整bytes/SHA256/blob及真实输入。566 free50、563高阶源、565 H6和其余物理任务继续。
+真实STOP、original_scale_support及current指针固定在8b7d91fd…的原550输出。这里只读原档，不重建自然H0、不做新材料积分或平衡；原2e−5和相邻2%不变。[567记录](https://github.com/Rogerhu12/math-research-public/blob/e18d4feb4f91d48ec0f610c04135b811dcf71658/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch567_read_actual_H080_two_neighbour_archives_4f20805d.json)给出每件完整bytes/SHA256/blob及真实输入。566 free50、563高阶源、565 H6和其余物理任务继续。
 
 ## 568：已完成观察及明确的读取修复范围
 
 563实际源/参数为2e9bf0f4…/290f570a…，run48319388235/job148357542866；ZIP16296193798为8604326 B，SHA256 b4f77d5138f7e1bd072b2a9bcea148aaec71f29b105a2506bc2967235875aae6。当前16/32结果、原740身份、保存的H650尺度及可选读取错误均在[同点来源](results/source_receipts/H080_sync657_same_48_steps_positive16_32_568_4f20805d.json)列完整三签。保持原uniform/4/8及当前16/32，不再调用积分器重做已完成量。后续只读方向/试点的命名payload，并存实际W的数组哈希；新脚本/参数尚未派发，本批无新job。
 
-第三页151→156，表48544 B/d11f8519…、恢复器15315 B/42ae00cf…；原151行、默认dd403及既有来源不改。五新notes完整原文固定b2de4ee9…，恢复器仅两表常量和五名明确白名单变化，逆补丁逐字等原14794 B/b241884a…。只恢复原文到工作树，不执行旧计算。原数、PNG、科学actual/restore均保持。完整文件和校验见[568记录](notes/batch568_actual_positive_sources_and_preserved_historical_records_4f20805d.json)。
+第三页151→156，表48544 B/d11f8519…、恢复器15315 B/42ae00cf…；原151行、默认dd403及既有来源不改。五新notes完整原文固定b2de4ee9…，恢复器仅两表常量和五名明确白名单变化，逆补丁逐字等原14794 B/b241884a…。只恢复原文到工作树，不执行旧计算。原数、PNG、科学actual/restore均保持。完整文件和校验见[568记录](https://github.com/Rogerhu12/math-research-public/blob/e18d4feb4f91d48ec0f610c04135b811dcf71658/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch568_actual_positive_sources_and_preserved_historical_records_4f20805d.json)。
 
 ## 569：真实工作续接及两个纯数组观察器
 
@@ -43,3 +43,7 @@ H080自由50°模型观察器21769 B/70002cee…、plan3368 B/fbbe2870…、job4
 ## 570：原workflow任务名预检
 
 两邻点job现为H080-soft-free265-continue-one-step-and-1962-material-tiles与275对应1567（各59字符）；job分别542 B/ec22364d…及542 B/d651fb7b…。原plan的a0c8e477…/4b9763ec…和全部CLI保持，future仅更新physical_job SHA（774 B/1a71dc7c…及774 B/edd10e15…），execution/archive仍null。master570含同五个任务，按原workflow的非空不重复名称、CASE/script正则与字符串argv逐项预检。原569计划失败没有可恢复的新数值产物；本批原工作继续，不改workflow或模型。详见[570记录](notes/batch570_original_case_name_contract_and_unchanged_numerical_jobs_4f20805d.json)。
+
+## 571：八份行政原文的精确恢复
+
+第三页新增八项均只指向e18d4feb4f91d48ec0f610c04135b811dcf71658的完整原件，按大小、SHA256和Git blob恢复到原相对位置；不执行旧计算。原156行和既有来源逐对象同。当前actual/restore/新模型观察器原输入保持完整，570主清单未改。逐件旧新签名及逆补丁校验见[571记录](notes/batch571_exact_historical_administrative_records_and_rules_R39_4f20805d.json)。

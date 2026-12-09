@@ -1,0 +1,217 @@
+{
+  "schema": "q151-batch571-precise-administrative-locations-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 571,
+  "old_table": {
+    "path": "parameters/registered_historical_batch_record_locations_page3_4f20805d.json",
+    "bytes": 48544,
+    "sha256": "d11f8519d565fb0cacea0be3d955e43727e0d67e6e2f0ab3238c1d44829ccebc",
+    "git_blob": "79603b5b250ada78f5b52ba9d31312349c10d125",
+    "ref": "4cf698c896563fe5bd36f1dc8ef1f26e1776b841"
+  },
+  "old_helper": {
+    "path": "scripts/restore_registered_historical_batch_records_page3_4f20805d.py",
+    "bytes": 15315,
+    "sha256": "42ae00cf290c245614f69d695c36587075f2a6d13bd813495059e82266990d35",
+    "git_blob": "18b3cd25ec510019435317f4efe2a39c8718045f",
+    "ref": "4cf698c896563fe5bd36f1dc8ef1f26e1776b841"
+  },
+  "new_table": {
+    "path": "parameters/registered_historical_batch_record_locations_page3_4f20805d.json",
+    "bytes": 52063,
+    "sha256": "30ee3f77fd0017578de1d80d26bdd6db69715baf809e7d0f04109491732ae4ba",
+    "git_blob": "83eb0ca75b9da2d0a46a1eb3a34f8b4c9fa0c47e",
+    "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+  },
+  "new_helper": {
+    "path": "scripts/restore_registered_historical_batch_records_page3_4f20805d.py",
+    "bytes": 15968,
+    "sha256": "23dc3fde36a695c619fb68b3fd7fa60a54b455bd0105fd14057f343ccc6042a8",
+    "git_blob": "5e789973bad72cf3c8ff56b3020e2fe37148e800",
+    "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+  },
+  "preserved_existing_entries": 156,
+  "new_entries": 164,
+  "old_default_and_all_old_entry_sources_unchanged": true,
+  "helper_inverse_patch_equal_original": true,
+  "originals": [
+    {
+      "path": "notes/batch558_saved_H060_row_observations_and_actual_657_readback_4f20805d.json",
+      "bytes": 7437,
+      "sha256": "bf87e83ed42a266c878a0f751c6441c283a56e235f7a184fae4ed30bb4fb5ddd",
+      "git_blob": "e65b7d65091ad610f5e9c98fa858695abd5e3edc",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch560_deliver_the_original_successful_657_reader_JSON_4f20805d.json",
+      "bytes": 5152,
+      "sha256": "09b3fa97b332ceeb32950b4a40f9c5348ba35eb68b0e14d61c16571faed0b5a3",
+      "git_blob": "0cc4a6d7de8355cf04bcc136d6e45edd57fcfe71",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json",
+      "bytes": 18013,
+      "sha256": "5e45ce9426f7f2dff757591a0f52583ed70e078848159e0f0e8d9462c1581666",
+      "git_blob": "aa998135797b30a65c9510d2ed5e30f5a83beba9",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json",
+      "bytes": 31147,
+      "sha256": "5abed7313517082099d5475a96f0c5abf6a3750a07dbb0c4b757ff52be98629b",
+      "git_blob": "23584ffbe04369da09c2f9c7271788e0d9ad6e8d",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json",
+      "bytes": 17807,
+      "sha256": "52f28ea13b0888131901574ced26154d1e768b74f2556bbecaecfdac3a8f1ed9",
+      "git_blob": "b82bbc02d704dc64376c8e9d78e269210c57a3f2",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch566_read_original_H080_free50_archive_4f20805d.json",
+      "bytes": 8592,
+      "sha256": "9b1295ce601182c11a26f9cad82a0f46be543c48f63c7569dfbe5520b0f789b8",
+      "git_blob": "09a3dac2d85a7f36399db598b358d5050a097be5",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch567_read_actual_H080_two_neighbour_archives_4f20805d.json",
+      "bytes": 13578,
+      "sha256": "0522bb0cf6a980a9f1d622c6cded6317ea57b7d7dae2fff71ea084171ecc4f3a",
+      "git_blob": "c80fde110350983d1a7c921d7f9c8441e5a3adba",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    },
+    {
+      "path": "notes/batch568_actual_positive_sources_and_preserved_historical_records_4f20805d.json",
+      "bytes": 19107,
+      "sha256": "41c3dbdc0dd099cd4b92a78ae43a4bb46df5d703a829cbe67d6e7a1dc6b2abe1",
+      "git_blob": "a3782f4ca7304fa9af0455418617a3d6fcb5820c",
+      "ref": "e18d4feb4f91d48ec0f610c04135b811dcf71658"
+    }
+  ],
+  "locations": [
+    {
+      "path": "notes/batch558_saved_H060_row_observations_and_actual_657_readback_4f20805d.json",
+      "bytes": 508,
+      "sha256": "4768a1aef80fbe27f4b7364efdb2a878b4def3fe1e840e3d013f9d12aff5b775",
+      "git_blob": "4ada53560d0796d7f775cb85b4c09f8a6dc627cc",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch560_deliver_the_original_successful_657_reader_JSON_4f20805d.json",
+      "bytes": 504,
+      "sha256": "9e168ee0f7cccfd70fec404fd187743f0fe3b2b022317b95b235d5760ce5d499",
+      "git_blob": "d5311a2511f982ba390f7d6446c5b9a8f5a12ad8",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json",
+      "bytes": 517,
+      "sha256": "5682f113363f6c41202cfaad72ee66d4147f6b58e9999ef913fb36fdbb83e420",
+      "git_blob": "f5eb4890ec8ba8f1a42d00b7b954c4b6860c51f0",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch564_registered_historical_results_and_current_observation_execution_4f20805d.json",
+      "bytes": 521,
+      "sha256": "2be0167d498cfb44d0a6ba09b7b1069817d7ba1c746a52180803705bdf1c458c",
+      "git_blob": "b935892f5c7a64f83685f8967542a9bf75889833",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json",
+      "bytes": 515,
+      "sha256": "b3cd3c8a395252a44ae6e30eebb43d263d8e35e1e63f41ce917af6410737067b",
+      "git_blob": "889f0a2a457aa5a0571d8815a0f55da39918bb81",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch566_read_original_H080_free50_archive_4f20805d.json",
+      "bytes": 490,
+      "sha256": "f3c5ada5a6e1b98cf144f0d54919e559a9af7ddc9595ee5121dd787c0dcc10d7",
+      "git_blob": "123abbf17f604716c01c02c5b05d1162f3c45dba",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch567_read_actual_H080_two_neighbour_archives_4f20805d.json",
+      "bytes": 497,
+      "sha256": "ec242e74ba1a996fdef69cbf68435adf382134b0a09cacae729654e1a2d09bd5",
+      "git_blob": "ade07f4cbd5c550fdfb6ebd569eca6d8f8149e70",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    },
+    {
+      "path": "notes/batch568_actual_positive_sources_and_preserved_historical_records_4f20805d.json",
+      "bytes": 514,
+      "sha256": "1eb4ab32a12039af3f972d0773e338f7fa63d2066b90e42aa223d77bde58aea2",
+      "git_blob": "a9a3e66f3a3479125418063380fdf0a663d0659f",
+      "ref": "d90e6ba4f6314eab0d98c6fb44afea1dd8084a1a"
+    }
+  ],
+  "fixed_original_commit": "e18d4feb4f91d48ec0f610c04135b811dcf71658",
+  "capacity_files_net_bytes": -112595,
+  "changed_current_document_links": [
+    {
+      "key": "log",
+      "links": 4
+    },
+    {
+      "key": "reproduce",
+      "links": 4
+    }
+  ],
+  "scientific_actual_restore_and_parameters_unchanged": true,
+  "master_unchanged": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 3097,
+    "sha256": "919aa39fcffeee71b82b1e4808f39fba0f6796f4bf91846a665cdc5a61b555a0",
+    "git_blob": "7da612d2224842f2f8f35abd3e10a4deefcb8da9"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 148430005293,
+    "attempt_output": "extension-39-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T15:42:27.030854+00:00",
+    "private_completed_utc": "2026-12-09T15:42:31.199279+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T16:42:27.030Z",
+    "next_request_target_job_id": 148430005293,
+    "next_request_utc": "2026-12-09T16:22:27.030Z",
+    "source": {
+      "ref": "589647c7ca88274ba18e40da1802b8fc4daa5cd6",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-39-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "b4265c9f5e6dbc94db516a66cdaa1f33a99788cb58d09f94e9365bfb79e28c4e",
+      "git_blob": "dec739ca5af25923fcbf87c911dfb4e4024d44ad"
+    },
+    "root_readme_blobs": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "blob": "b9484a599d60e395cafa7258690df32bca330fc2"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "blob": "f91824ac60d4bc6180e9920d249caacfde83f714"
+      }
+    ],
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "source_execution": {
+    "run_id": 48067951205,
+    "job_id": 148430005293,
+    "attempt": 39,
+    "all_required_steps_success": true
+  },
+  "original_gates": {
+    "projected_inf": 0.00002,
+    "adjacent_relative_difference": 0.02
+  },
+  "scientific_acceptance_changes": [],
+  "report_validation": {
+    "report_unchanged": true,
+    "sha256": "5aae812c166be742d452d4f173d55b68a05399ddb28b58b5b2240346ae409746"
+  }
+}

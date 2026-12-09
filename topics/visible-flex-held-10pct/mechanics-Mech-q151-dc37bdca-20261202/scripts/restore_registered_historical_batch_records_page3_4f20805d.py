@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 48544
-REGISTRY_SHA256 = "d11f8519d565fb0cacea0be3d955e43727e0d67e6e2f0ab3238c1d44829ccebc"
+REGISTRY_BYTES = 52063
+REGISTRY_SHA256 = "30ee3f77fd0017578de1d80d26bdd6db69715baf809e7d0f04109491732ae4ba"
 
 HISTORICAL_RESULT_RECEIPTS = frozenset((
     "amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
@@ -155,6 +155,14 @@ HISTORICAL_ADMINISTRATIVE_NOTES = frozenset((
     "batch559_actual_model_scale_and_pose_evidence_with_output_capacity_4f20805d.json",
     "batch561_future_H040_radius_updates_and_full_H060_physical_motion_4f20805d.json",
     "batch562_actual_657_field_and_local_source_precision_4f20805d.json",
+    "batch558_saved_H060_row_observations_and_actual_657_readback_4f20805d.json",
+    "batch560_deliver_the_original_successful_657_reader_JSON_4f20805d.json",
+    "batch563_same_field_positive_rectangles_and_saved_array_observations_4f20805d.json",
+    "batch564_registered_historical_results_and_current_observation_execution_4f20805d.json",
+    "batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json",
+    "batch566_read_original_H080_free50_archive_4f20805d.json",
+    "batch567_read_actual_H080_two_neighbour_archives_4f20805d.json",
+    "batch568_actual_positive_sources_and_preserved_historical_records_4f20805d.json",
 ))
 
 def require(ok, reason):
