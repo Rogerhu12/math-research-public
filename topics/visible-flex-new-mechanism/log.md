@@ -150,3 +150,5 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 2026-12-09 14:04 UTC — [48315133729的七个双端真实世界](results/R940-seven_direct_harmonic_world_tori_retain_strict_large_signed_motions_but_the_integrated_tangent_steps_lose_contact_reserve.md)与[48316875785的六次八物向/三张量试步](results/R940-eight_world_directions_and_one_globally_positive_tensor_reduce_two_unresolved_contacts_on_the_same_harmonic_torus.md)均已复核。64/256在包括漏足的新网降低几何与谱，焦与有序球仍越一。
 
 - 14:04 UTC，48319356038用同一真实材足同一切向在半转两个时刻的有向平方长界，对77原注册严证任意共同g误>.426657959。重新共轭圆钟或改变世界形状会改变该估计。
+
+2026-12-09 14:08 UTC — [48319735372 的两真实初弦及四个有向子胞见证](results/R940-directed_initial_chords_and_reproducing_subcell_witnesses_exclude_the_actual_reach_of_two_harmonic_world_tori.md)严排原和64/256两物。ef6daa68以包含真正失败内时刻/两脚的全物区协向量续行。

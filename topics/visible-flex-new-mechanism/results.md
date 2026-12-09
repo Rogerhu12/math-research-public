@@ -247,3 +247,5 @@
 - [八组世界自由度与一张正共同靶的六个真实步](results/R940-eight_world_directions_and_one_globally_positive_tensor_reduce_two_unresolved_contacts_on_the_same_harmonic_torus.md)
 
 - [同一已证嵌入和两宏的77双帽原材钟，任取共同张量仍严需误差>.426657959；三转钟把自由度量化为完整径纤维Loewner交](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)。
+
+- [两张真谐图环面以实际初径下界及有理子胞见证严格排厚度](results/R940-directed_initial_chords_and_reproducing_subcell_witnesses_exclude_the_actual_reach_of_two_harmonic_world_tori.md)
