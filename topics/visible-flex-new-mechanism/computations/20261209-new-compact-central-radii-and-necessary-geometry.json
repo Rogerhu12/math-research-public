@@ -1,0 +1,27 @@
+{
+  "central_half_widths": [
+    1,
+    1.1,
+    1.15
+  ],
+  "right_q_fractions": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "left_reference_slopes": [
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "scope": "New bounded-radius j=1 central branch and actual mode slopes plus finite full-angle necessary core focal/two-foot tests. No transfer of the already proved whole-line port coefficients, no true flat ends, no nonlinear or closed-family claim.",
+  "source_theory": "R940-two-resonant-angular-heights-and-the-quadratic-rigid-pose-of-an-inner-flat-port.md compact-window invariant strip"
+}
