@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 49955671f3465be5423d677dc1e1e38a52b21a63
+      LARGER_EDIT_BLOB: 9c095d80b197c0e849ebb97cd2feb32df01e8771
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -81,6 +81,20 @@ jobs:
               assert len(body)==e["content_bytes"] and len(body)<100000
               assert hashlib.sha1(("blob "+str(len(body))+"\0").encode()+body).hexdigest()==e["content_blob"]
               return body.decode("utf-8")
+          original_artifacts=[]
+          for item in obj.get("artifact_inputs",[]):
+              name=item["name"]
+              assert "/" not in name and "\\" not in name and name not in ("",".","..")
+              data=file_content(item,b"").encode("utf-8")
+              output=pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts",name)
+              output.parent.mkdir(parents=True,exist_ok=True);output.write_bytes(data)
+              digest=hashlib.sha256(data).hexdigest()
+              rec={"name":name,"bytes":len(data),"sha256":digest,"git_blob_sha":item["content_blob"],"source":item.get("source"),"parameters":item.get("parameters"),"scientific_executions_this_publication":0}
+              original_artifacts.append(rec)
+              if item.get("sha256_placeholder"):replacements[item["sha256_placeholder"]]=digest
+              print("ORIGINAL_ARTIFACT_INPUT",name,len(data),digest,item["content_blob"])
+          if original_artifacts:
+              pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
           paths=[e["path"] for e in obj["files"]]+[obj["append"]["path"]]
           assert len(paths)==len(set(paths))
           subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
@@ -226,3 +240,11 @@ jobs:
           printf 'TOPIC_BYTES '
           cat "$LARGER_WORK/topic-total.txt"
           git diff-tree --no-commit-id --name-status -r HEAD
+      - name: Retain reproducible original outputs only as Actions artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: larger-6b811939-original-outputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/larger-note-publication/original-output-artifacts
+          if-no-files-found: ignore
+          retention-days: 90
