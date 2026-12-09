@@ -1,55 +1,13 @@
-name: Enclose the chiral carrier and develop its new whole periodic shoulder
+name: Protect the whole developed shoulder in the true chiral material clock
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-complete-the-two-chiral-polar-pencils-after-isolating-the-two-nonfinite-factors.json
-      - topics/visible-flex-new-mechanism/computations/20261209-install-a-periodic-negative-cauchy-strip-on-the-eight-step-chiral-world.json
+      - topics/visible-flex-new-mechanism/computations/20261209-price-the-entire-cauchy-chiral-cap-with-a-globally-protected-material-clock.json
 permissions:
   contents: read
   actions: read
 jobs:
-  cover:
-    strategy:
-      fail-fast: false
-      matrix:
-        chart: [pole, waist]
-        slice: [0, 1, 2, 3]
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_nonharmonic_chiral_rectangles_using_a_centered_normal_and_tangent_pencil.py
-            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_outstanding_chiral_rectangles_with_finite_curvature_and_waist_intervals.py
-            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_actual_nonharmonic_chiral_world_by_its_full_directed_polar_and_waist_jets.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
-            /topics/visible-flex-new-mechanism/computations/20261209-complete-the-two-chiral-polar-pencils-after-isolating-the-two-nonfinite-factors.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48413854940
-          name: chiral-cap-with-a-common-intrinsic-fourth-waist-trace
-          path: parent
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48415582979
-          name: true-nonharmonic-chiral-cap-continuous-${{ matrix.chart }}
-          path: old
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: |
-          python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_cover_the_outstanding_chiral_rectangles_with_finite_curvature_and_waist_intervals.py topics/visible-flex-new-mechanism/computations/20261209-complete-the-two-chiral-polar-pencils-after-isolating-the-two-nonfinite-factors.json parent report ${{ matrix.chart }} old ${{ matrix.slice }}
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: nonharmonic-chiral-pencil-continuation-${{ matrix.chart }}-${{ matrix.slice }}
-          path: report/
-
-  new_periodic_collar:
+  exchange:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -57,6 +15,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_protect_the_entire_developed_chiral_shoulder_in_a_global_material_clock_and_reduce_both_metric_eigenvalues.py
             /topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py
             /topics/visible-flex-new-mechanism/scripts/r940_install_the_full_nonharmonic_fourth_waist_trace_on_the_actual_restored_chiral_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_chiral_cap_focal_spectrum_by_exchanging_the_true_cartesian_radius_and_diameter_contacts.py
@@ -66,21 +25,21 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
-            /topics/visible-flex-new-mechanism/computations/20261209-install-a-periodic-negative-cauchy-strip-on-the-eight-step-chiral-world.json
+            /topics/visible-flex-new-mechanism/computations/20261209-price-the-entire-cauchy-chiral-cap-with-a-globally-protected-material-clock.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48418788960
-          name: repaired-trace-preserving-physical-chiral-world
+          run-id: 48423399787
+          name: chiral-cap-with-a-periodic-developed-negative-strip
           path: parent
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py topics/visible-flex-new-mechanism/computations/20261209-install-a-periodic-negative-cauchy-strip-on-the-eight-step-chiral-world.json parent report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_protect_the_entire_developed_chiral_shoulder_in_a_global_material_clock_and_reduce_both_metric_eigenvalues.py topics/visible-flex-new-mechanism/computations/20261209-price-the-entire-cauchy-chiral-cap-with-a-globally-protected-material-clock.json parent report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: chiral-cap-with-a-periodic-developed-negative-strip
+          name: protected-global-material-clock-on-the-chiral-cauchy-world
           path: report/
