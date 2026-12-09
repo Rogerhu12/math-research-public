@@ -10,12 +10,12 @@ def write(out,name,row):
     (out/(name+".json")).write_text(json.dumps(row,indent=2,allow_nan=False)+"\n");print(name,json.dumps(row,separators=(",",":"),allow_nan=False),flush=True)
 def main():
     source,out=Path(sys.argv[1]),Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    if sha(source)!="bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490":raise ArithmeticError("wrong starting coefficient bytes")
+    expected={(12,224):"bdead93bee12fb41fe7c242c0fad9aaf98e5e865dbdd46b9a51dc6658ffeb490",(16,256):"9808e44fc26e4a1433f5f3e90f8cdffc582de10449f53b3216166e3f1b285532"}
     beta=.09176558865438002;profile=Profile()
     with np.load(source) as z:
         state=z["state"].copy();oldK,oldN=int(z["K"]),int(z["N"])
-        if (oldK,oldN)!=(12,224) or float(z["beta"])!=beta or state[-1]!=beta or float(z["q"])!=1:raise ArithmeticError("wrong frozen material")
-    for K,N in ((16,256),(20,288)):
+        if sha(source)!=expected.get((oldK,oldN)) or float(z["beta"])!=beta or state[-1]!=beta or float(z["q"])!=1:raise ArithmeticError("wrong frozen checkpoint")
+    for K,N in (((16,256),(20,288)) if oldK==12 else ((20,288),)):
         t=time.perf_counter();problem=FiniteProblem(profile,K,N);start=lift_state(state,oldK,oldN,K,N)
         original=problem.jacobian;first=original(start,1.);check=[];ind=np.arange(len(start));direction=np.sin(.73*ind)+.29*np.cos(.19*ind)
         direction/=np.linalg.norm(direction)
@@ -36,6 +36,19 @@ def main():
         scalar=independently_audit(problem,state,1.);differential=independent_differential_identity(problem,state,1.)
         res=dict(K=K,N=N,beta=beta,retained=ok,final_collocation=finalpeak,history=history,independent=scalar,raw_identity=differential,
                  previous=[oldK,oldN],state_file=f.name,state_sha256=sha(f),seconds=time.perf_counter()-t)
+        # Price the saved exact binary coefficients again by a long-double Chebyshev recurrence.
+        # Only equation evaluation precision changes; the reference mass/derivative are still the saved binary64 profile calls.
+        from numpy.polynomial import chebyshev as ch
+        from r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist import coefficient_fields,nonlinear_bilinear
+        yld=problem.y.astype(np.longdouble);sld=(1-yld)*(1+yld)*(1+yld*yld);co=state[:-1].reshape(K+1,N).astype(np.longdouble)
+        a0,a1,a2=[ch.chebval(2*yld-1,v.T) for v in (co,2*ch.chebder(co,axis=1),4*ch.chebder(co,m=2,axis=1))]
+        m,ms=problem.material(beta);m=m.astype(np.longdouble);ms=ms.astype(np.longdouble)
+        kr=np.arange(K+1)[:,None];l2=yld*sld;l1=8*sld-4*yld**4*sld*ms-(8*kr+4)*yld**4
+        l0=-(24*kr*kr+44*kr+28)*yld**3-28*yld**3*sld*ms+16*kr*(1-2*kr)*yld**7*ms
+        ff=coefficient_fields(yld,a0[:,:,None],a1[:,:,None],a2[:,:,None]);nonlin=nonlinear_bilinear(yld,m,ms,ff,ff)[:K+1,:,0]
+        revised=l0*a0+l1*a1+l2*a2-nonlin;ri=np.unravel_index(abs(revised).argmax(),revised.shape)
+        res["independent_longdouble_collocation"]=dict(bits=int(np.finfo(np.longdouble).nmant),peak=float(abs(revised[ri])),mode=int(ri[0]),y=float(yld[ri[1]]),
+            factor_magnitude=float(abs(nonlin[ri])),coefficient_dtype=str(co.dtype))
         write(out,"scalar-K"+str(K),res)
         if scalar["positive_horizontal_metric"]:
             for label,count,nt,order,shift in (("first",2*N+9,16*(K+1),10,.371),("independent",3*N+23,24*(K+1),16,.653)):
