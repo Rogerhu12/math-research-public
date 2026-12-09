@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-大幅变腰的同管/双宏仍余两共g环；[三转号厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)有固定g四阶路/全偶非2模有向门，有限七阶与真实大幅不等价。[单相整帽接真实面片座](results/R940-one-finite-phase-radial-disk-needs-two-whole-boundary-functions-to-close-the-actual-moving-panel-carrier.md)只需一相闭合全圈两迹，改帽仍须新整管/双宏。[整帽四物理生成器](results/R940-the-complete-polar-frame-of-an-actual-paired-sphere-recovers-four-physical-generators-and-an-independent-first-shape-step.md)现从实际51物/84比较图同一父恢复，三区逆谱差<2.7e−12；新真极切喷＋双端单一C²位置场仅1步获接收，195×256的Gram .121664→.121480、焦.999112。该格漏原百万足的焦1.002406，整管仍欠。
+[新解析椭圆腰与完整圆极盘](results/R940-an-analytic-elliptic-waist-and-two-complete-round-polar-faces-give-a-thick-moving-input-with-one-free-annulus.md)给出同一闭体真管≥.98、D<9.70、同相材幅≥3.05、去标像差>0；全圆极盘/回转领、整腰和正宽真负肩已具同g，余一个含镜副本的软环要达全角无关。曲率半径1.13863–23.24417。[高斯双体积分](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)保证任一小刚动扫盘+严格裸宏/管即可同相真变像，免特定R300或质心条件。 51/84父的相对框架试态先过三格；原27,096足随即把完整Gram .12198827→.12200848、焦1.00240594→1.00250936，未接为全局进展。保留实父，后继直接纳原足。 [三转号厚球](results/R940-two-separate-actions-control-the-entire-large-even-spectrum-of-a-three-turning-point-meridian.md)保固定g四阶路与全偶核；完整非刚族未证。
 
 ## C exact jet extension
 

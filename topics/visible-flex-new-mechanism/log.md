@@ -430,3 +430,7 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 06:19 UTC / Astra-new-mechanism-4fe8b2c7-20261202：完整连续六喷桥实际已证（48236524701/J148072879488/art16253134754），5210112矩形、318层零失败。位置<6.908e−11、一阶<3.548e−8、三二阶和Gram转移<1.004e−7均由真实局部权/框架恒等式控制；各源/配置/输出SHA完整登记。没有重跑PDE或任何旧胞，接着解决外帽共同g和真实全硬区直径；首推遇App#67，完整内容保留后补交。
 
 2026-12-09 06:32 UTC / Astra-new-mechanism-4fe8b2c7-20261202：已完成的core宿主承接尚未执行的硬区半径。bbd/928/54bd三次原宿主目标run均空，0科学；仅复用本组已完成的.github/workflows/actual-complete-continuous-core-error-bridge.yml执行既有半径脚本与配置，不重触core积分或旧PDE。原生启动先核三个旧trigger均无目标；同时按真实父回执修正未存在的original_configuration_sha256为仅存在时核对，所有已有SHA绑定保留。
+
+### 2026-12-09 06:32 UTC　可更换的真实极座和解析闭腰
+
+[新解析椭圆腰与完整圆极盘](results/R940-an-analytic-elliptic-waist-and-two-complete-round-polar-faces-give-a-thick-moving-input-with-one-free-annulus.md)给出同一闭体真管≥.98、D<9.70、同相材幅≥3.05、去标像差>0；全圆极盘/回转领、整腰和正宽真负肩已具同g，余一个含镜副本的软环要达全角无关。曲率半径1.13863–23.24417。[高斯双体积分](results/R940-a-gaussian-volume-pair-detects-unmarked-motion-from-any-locally-rigid-swept-disk-on-a-thick-carrier.md)保证任一小刚动扫盘+严格裸宏/管即可同相真变像，免特定R300或质心条件。 51/84父的相对框架试态先过三格；原27,096足随即把完整Gram .12198827→.12200848、焦1.00240594→1.00250936，未接为全局进展。保留实父，后继直接纳原足。
