@@ -123,3 +123,15 @@ The weight is precisely \(g=\sqrt{1+2^{-880}(1+2^{-120}D)^8}\). In the single sh
 The [directed consumer](2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.mjs) reads the two complete cap tables and the ordered material terms from run **48346825216**, job **148456103758**, artifact **16305342573**. The two input member SHA-256 values are `e1bd42aa577d9db22ac6a91e43db2d8a497f8c9e609dc254ba3dacf1102b3829` and `b1111559f7508677507875e3f8cbe66f09accfa8c1424fca07e2e161db981f77`. The input study and the new scalar Sturm bounds were jointly read back in run **48350336405**, job **148468799167**, artifact **16307431886**. The [finite exterior workflow](../../../.github/workflows/exact-nearby-e68-r634-joint-material-exterior.yml) verifies current rules, evaluates the directed estimates, and emits two signed lists, two retained lists, their joint rectangle matrix, and all pivots. In both retained lists the smallest and largest angular orders are 0 and 278828105029535. The member counts and signed partition are verified in the consumer.
 
 The checker was committed at `24814b348c2a7e25aa267991f9e98c9b40b2b91a`. The post-conflict actual pull at 2026-12-09 16:47:51.597027 UTC reached `56b0f10348a6739708ee5e0af9025a705b546d57` in [job 148480406556](https://github.com/Rogerhu12/math-research-public/actions/runs/48227060959/job/148480406556). The root and topic rule blobs were `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
+
+
+### Independent execution and exact lists
+
+Run [48354891718, job 148485260356](https://github.com/Rogerhu12/math-research-public/actions/runs/48354891718/job/148485260356) completed both checks. Its actual pull at 2026-12-09 16:54:45.139043 UTC reached `8397e8776a8fa6aa3ad4ab7e8fc8745539b8f423`. The two rule blobs were the values above. The SHA-256 of the scientific source was `09946dd125c351f83cfcf6710626ae53d3c5b2f192a3d707f811c381933e7ad4`. [Artifact 16310136161](https://github.com/Rogerhu12/math-research-public/actions/runs/48354891718/artifacts/16310136161) has archive SHA-256 `a7c1ad3edd6f3e5538ea7dba1549eb706c907947222766f8efec6f47bf68ed3e`. Its joint rectangle matrix and both directed pivot tables have member SHA-256 `533a73d1035faa1897701fe23fbbf76c4251032c994de9b4e62305e10626541b`.
+
+| Dimension | Actual retained-trace list SHA-256 | Actual removed signed list SHA-256 |
+|---:|---|---|
+|76396|`8267e098694a86d14cdc01dbc831ad1dd2a29cfea522c4a9ec7f0bdbca69dc0c`|`72ac08323c914591fc05ee267b9e8dad7574263bcbae5e6f86ed5426ba37ddc8`|
+|76374|`f9da1a3d35383d019b8e0b9f964efcd4d12d02649dfa8936a05209098120532f`|`49756de6094f627944699eb680efc248c09c174914721833c103c1953388b9e5`|
+
+In original group order the two signed complements have cardinalities \((3543,5356,0,5338,291,392)\) and \((3565,5356,0,5338,291,392)\). The job verified that each union with its corresponding retained list equals the same 91313 original trace coordinates, using the three controls separately in each reported finite dimension.
