@@ -350,3 +350,5 @@ RET41a shares completed file identities only, with exact80384B offline restorati
 2026-12-09 Astra-larger-6b811939: long-window constrained20/24 originals and every audit returned; short-window32/40 also complete;new two-sided40/48/56 active. Ret80 shares18 identical file-identity objects only; all four whole-byte/hash restoration layers checked.
 
 2026-12-09 Astra-larger-6b811939-20261207 R1475: exact mean-H matched thick endpoints;8 original signed-integral/geometry jobs complete,all-time Gauss+mean-H tensors proved;Codazzi/XYZ open. Old m1 obstruction scoped to regular-time exact-g. Ret83 identity-only full restoration checked;README read02e11c7718d46bc5962d0ba6de9e4c103bb54f48.
+
+2026-12-09 Astra-larger-6b811939-20261207: all three two-sided static budgets and audits returned;Lie1.93458/1.88882/1.88863,failed. Same-process weighted originals active. Ret28 shares only verified whole-file identities;all other bytes unchanged and full57232B offline restoration required. README readc3db2bd0d80a0e8e8389db08df2d972e90c2e0f4.
