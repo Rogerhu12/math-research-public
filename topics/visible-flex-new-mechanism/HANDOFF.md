@@ -33,7 +33,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 ## C exact jet extension
 
-[第三环面](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md) 的原注册全时嵌入，$D_0<9.657117$，同相 $\delta_{mat}>2.9162103$、$\delta_E>1.1973787$。49时991材实测固定目标最大绝对log谱 .212382，任共同SPD下界 .156207。[49相原作业及来源记录](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)：48180737026在230min后取消，工件0，未产生第四物。新原生48215384218从第三物重建全时六距离材图，48215384430独证初径/焦，两者只接真实回件。[5427列实际导数](results/R940-all-5427-shape-and-common-metric-columns-differentiate-the-signed-focal-pencils-rolling-pairs-and-log-metric-on-the-real-torus-data.md)已有核验；全时厚度阈及固定共同度量1ppm仍开。
+[第三物全初径、远足与新材图实价](results/R940-the-whole-initial-diameter-and-all-remote-bottlenecks-of-the-third-torus-are-enclosed-and-its-new-global-material-chart-exposes-a-middle-phase-focal-deficit.md)：$9.53342345\le D_0\le9.53457566$；648028初胞、0未决，半径.954的远双足全部排尽，初直接焦下界.5000228，仍欠.953457566。新中心注册的两标/像动同末已证；49相1127材固定H log峰.221037、任H两相下界.158030，半时有限焦.9505955低于真需求。.953457566的初焦定向细分717a7a0a及真物理更新48216183280已接。[未返回第四物的原作业](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。仍欠全时厚度及共同g精化。
 
 ## D cap　Bour 闭环的全局共同度量
 
