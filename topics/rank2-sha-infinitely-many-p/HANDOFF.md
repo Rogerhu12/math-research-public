@@ -21,3 +21,15 @@
 保留原列测度与Sym^k系数证明实际Igusa U_p=α^{k+1}[α]及tame Hecke，双步完整邻接含回溯给真实中央Weil因子的projective谱；原完整旧图各落单一norm-twist轨道，固定旧纤维上每个实际等型分量等于原表的固定比例，故完整条件首阶可转移到该代表而不擅自旋转。两单位首阶为积分I²条件，近对角转动有无有限Fourier分母的定量界。进一步由真unit-mask的代数germ、复Hermitian界及Haar一致下界把全部p依赖补方向限制为实际椭圆零线；真六阶式证明H_X仅(0,1),(2,1)，H_S仅(0,1)。径向非单位环与一个实际混合矩证明任何完整条件log消失坐标都无非零shear，包括允许任意中心标量的情形。不把条件传播到未控制的old状态，也未证明无穷研究p上的首导非零。[完整证明](results/R1495-the-native-ordinary-column-tower-and-its-complete-vanishing-charts.md)。
 
 实际同步：2026-12-09 06:47:42 UTC，Actions run 48246552061 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c71f53102e6ab82c9d22a5c7cb3fee687e3c9eb3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 根会话核验与正在推进的实际输入（2026-12-09 06:51 UTC）
+
+R1494 正式提交 **a084121f9c5f6207cdc810b30eb4dbde66a748ae**，formal blob `5a767402028afbc3bd7723175cd7471fefc60e5f`；不可变源提交为 **5f1bbe737d6c205574b8ade2b67a78d1a2af2457**，源 blob `7f0138c679b3303f27a3ad7b9d81b8aa86610270`，19185 B，SHA256 `2c68d2dfe7e34d01e847f150e47af5acb9baed95a012e24339b743f75147987f`。根与三位协作均全文独核；根已逐字比较登记正文（只作两种链接搬移）完全匹配，并完整读 run 48246291877 / job 148105481206 日志，06:45:51 正常 push 成功。
+
+R1495 正式提交 **1d5a2858eb0b840cb108e1fdbf76b51c58cc55db**，formal blob `2fe459cb998d9fc0168aa030b2219e2ccbef2906`；源 **26a13d2039acd63e3e79025d007abb8ea5bc6650**、blob `fe4a22fe42259efa37c96ab65d3a42539b49cc39`，46793 B，SHA256 `212abf8e24259b136f3621a492fed1679bc580f2205a529ad16f524384abc352`。根与三位协作均全文独核，登记正文完整匹配；根完整读 run 48246552061 / job 148106362216，06:47:45 正常 push 成功。两次实际 pull 后 README 差异均空；根 README blob 仍为 `b9484a599d60e395cafa7258690df32bca330fc2`，课题 README blob 仍为 `b886e004cde6a04de19351954aca986d939db3bb`。
+
+06:44 后根再次实际调用原生工作树 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717` 的 `git pull --rebase origin main`，执行环境在命令开始前返回 unavailable；此次不计成功同步。持续使用根规矩已允许的文本写入和 Actions 实际部分克隆/拉取/正常推送。06:50:48 再读私库 QUEUE，blob `a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2`，本题仍为本会话进行中。PAT 不写文件或提交。
+
+现并行审查三个尚未登记的正面桥：① 固定原壳 private 理想的除法范数，把原有理函数整体精确接到同一 Robert 单位，付全部旧标和根单位；② 真 Robert 两根式降至首邻 Vélu 曲线的 old 标 Miller 函数，并在惯性辅助素数处保留精确 p-adic 余量；③ 原两个 raw theta 图的全部平移椭圆分量及其重数，继而控制无椭圆分量余截面的有限层 Fourier 分母。草稿尚在逐字交叉审计，暂不作已证或横向非零结论。
+
+最新已读的 Kim 2609.15328、Banwait 2609.08431、Calonge 2611.09192 均未给可直接代入的无穷研究 p 非零输入：分别仍要真实 derived Heegner/Mordell–Weil 比较、横向非零、或明确的非零/Sha 假设。新检索到 2611.38422 的摘要仅报 p<30000，有待核官方正文是否有可移用方法；不把有限名单算完成。
