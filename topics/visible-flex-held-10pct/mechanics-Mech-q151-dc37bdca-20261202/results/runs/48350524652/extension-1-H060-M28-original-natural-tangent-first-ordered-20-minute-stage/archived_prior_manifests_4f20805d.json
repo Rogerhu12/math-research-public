@@ -1,0 +1,8 @@
+{
+  "source_commit": "b68cd2522f52438f1b813be971f3eb452dcf68ac",
+  "retained_current_manifest": "results/runs/48350524652/extension-1-H060-M28-original-natural-tangent-first-ordered-20-minute-stage/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2771,
+  "tracked_directory_before_bytes": 199231336,
+  "registry_sha256": "1475c04becca2cdf45bb69847ec5c9ada5fde15f957439519a340d447861b4f1"
+}
