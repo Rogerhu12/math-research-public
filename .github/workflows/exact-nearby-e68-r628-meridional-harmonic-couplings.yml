@@ -1,0 +1,80 @@
+name: Observe the genuine high fields and the Darboux harmonic bands
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-meridional-harmonic-couplings.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_meridional_harmonic_couplings.py
+jobs:
+  pair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull the current rules and compile the complete signed functional
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m py_compile "$SCI"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Verify every existing physical input at its original byte identity
+        run: |
+          set -eu
+          base="$RUNNER_TEMP/data"
+          mkdir -p "$base"
+          while read -r tag id sha; do
+            mkdir -p "$base/$tag"
+            zip="$RUNNER_TEMP/$id.zip"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$zip"
+            echo "$sha  $zip" | sha256sum -c -
+            if [[ "$tag" == waves ]]; then
+              unzip -p "$zip" lower.zip > "$RUNNER_TEMP/lower.zip"
+              unzip -p "$RUNNER_TEMP/lower.zip" lower.tar | tar -x -C "$base/$tag" trace interior
+              rm "$RUNNER_TEMP/lower.zip"
+            else
+              unzip -q "$zip" -d "$base/$tag"
+            fi
+            rm "$zip"
+          done <<'PHYSICS'
+          waves 16222497343 3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183
+          bank 16212781065 83d4cc596b97e52d71a8a7bd3af39e1a5fd9e1bd2b25ace5933488f2ebd5a987
+          geo 16256655921 f05956920c02fbdb5d04861c957d728ba19d6d495112456522e54f1644061469
+          geo 16225684784 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          loads 16247041386 9dbfe08f88ec1f74845e07261a3163c905d7d60044b4b703e87dbb84c64fa3d7
+          negative 16234818390 8c0e09f443932c8a0cbca1b110bfbf7b8cdbb00718bb2c5f29cc5330142549e2
+          high 16242581927 5b54c030dca894f2938bde181a0613533fba8e7d1937cf609791590d0e9beccb
+          extra 16258440697 85659e63d161c94b60099cd9e262dd67e85786c03ec4602c84c7a5edbd00c63c
+          weights 16198068494 2949ec86fc791502fb1495fa5ff79986f5f39c8de72c1be281b953c76fcdc99e
+          PHYSICS
+      - name: Measure the two true whole fields and the physical angular components
+        run: |
+          python "$SCI" "$RUNNER_TEMP/data" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meridional-harmonic-couplings-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          if-no-files-found: error
+          retention-days: 7
