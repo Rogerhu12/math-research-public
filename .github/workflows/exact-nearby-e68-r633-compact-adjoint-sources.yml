@@ -2,7 +2,7 @@ name: Price the original material adjoint on two compact negative-time intervals
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/exact-nearby-e68-r628-compact-adjoint-sources.yml']
+    paths: ['.github/workflows/exact-nearby-e68-r633-compact-adjoint-sources.yml']
   workflow_dispatch:
 permissions:
   actions: read
