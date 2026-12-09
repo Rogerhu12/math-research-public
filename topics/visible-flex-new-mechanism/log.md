@@ -294,3 +294,7 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - 2026-12-09 17:12 UTC：B已录真实148物及四项分导数，旧固定首曲带紧参数类的零误差下确界已排；87个新入口世界列独立接续，保固定平面圆领。
 
 - 2026-12-09 17:13 UTC，[Γ20冻结边的精确轨道障碍和有向误差](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)：实际两材点的内禀测地曲率差$>5.57337\,10^{-10}$；同材方向直接三Gram误差$>9.28085\,10^{-12}$。
+
+### 2026-12-09 UTC — 完整有限尾场八条实回执
+
+48347782437/J148459571156/art16311242443以800位算完两输入×两模×两格，科学2975.495s。原宽尾归一二导样本6.427e265/1.039e261；分离正germ新头9.981e183/9.903e176，均在第12胞，尚非全域最大或有向无限线下界。已入[完整结论](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md)，登记关键X≈4log(1/A)+log100采样缺口。首胞匹配48358216064可继续，但有限尾实际安装必须继续改变并重价，不把线根等同可用有限幅。

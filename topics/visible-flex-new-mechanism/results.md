@@ -338,3 +338,5 @@
 - [旧首曲带的统一正误差](results/R940-the-first-curved-layer-of-the-retained-bending-cap-prohibits-its-prescribed-exact-half-turn-and-circle-clock.md)，正弯曲参数紧窗内，以局部双向紧化覆盖任意内帽。
 
 - [Γ20冻结边的精确轨道障碍和有向误差](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)：实际两材点的内禀测地曲率差$>5.57337\,10^{-10}$；同材方向直接三Gram误差$>9.28085\,10^{-12}$。
+
+- [R940：完整十二胞场价格暴露头部样本漏掉的过渡代价](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md) — 48347782437八条实际逆传；原宽尾二导样本约1e265，新正germ有限头仍约1e183，不能据头部模态宣称可用幅度。

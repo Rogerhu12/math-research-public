@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完成实际私/公双partial-pull及全部README差异检查，随后退旧48300708587步骤成功。继续同一8ae463c0/2470ecfe每20min双pull、320min，约21:43 UTC到期，**20:45前续接**，先新bootstrap成功再退旧。
 
-无电脑/attach，依根§8小文本connector＋native。App#71末13:50:37/14:02实写恢复；#72末15:19:29，全组停App至根15:31:52唯一H读探成功，再以本次小写确认恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#71/72均已实写恢复；#73在17:16:35末403，17:29:15唯一探仍拒，全组继续退避，根17:41:17唯一H读成功并以本批实写确认恢复。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
@@ -23,7 +23,7 @@ native新 **48348099835/J148460730187**（触发ef3884a99）已于16:23:05/06完
 
 [宽头首轮九控实败及新高度预算](results/R940-the-first-wide-head-polar-match-fails-and-a-larger-proven-height-budget-allows-new-controls.md)：48351392924/J148472627959/art16307397883真残差(.7607,−.2343)，独立κ2.480478略过工作门；不得称匹配。新的完整类R≤1.47/H≤2.7/κ≤2.49给reach≥.4,D<3.992。[十三控实际后继](results/R940-thirteen-cap-controls-still-miss-the-wide-tail-lines-and-the-first-morse-cell-allows-a-new-physical-slope.md)48353947613/J148481846924/art16309316284仍残差(.759854,−.234569)；仅四极小真步，完整末系数已存，h2.56411814/采样κ2.484921。现在冻结这顶实际帽，在首宽Morse胞内改变log w，保所有入口/出口全germ和n≥2尾。新证同闭合类可容r≥1高度至1.6仍D<3.992；首胞九个log坡度控的实际源/参数/native已推（r940_change_the_first_wide_morse_cell_log_slope_while_freezing_the_actual_cap.py）；复算末帽cut线、双侧真ODE/变分荷并留每次候选，真物理门另付。
 
-全尾场唯一48347782437/J148459571156仍在800位科学段：从第13胞已证锥反传胞1–12及每个接头/两格；同时实算六个三段正germ接头/新有限λ，n≥7保持原比律。该新输入的几何与场成本不能借已证宽头。先由实际价格选输入，再付正规极/全j右逆与非线性载体；有同控可逆驻定块时先解非零幅并定g，再冻结该g作材相位族，两个线核本身不够。
+[完整尾场已实回](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md)48347782437/J148459571156/art16311242443：800位八行、十二胞全部接头。原宽尾归一一导2.686e25/二导6.427e265，新六段正germ/λ头仍一导2.762e5/二导9.981e183；这些是有限终锥数值样本且最后12胞仍在增长。两格cut原线吻合，不控制深导。必须加入临界X邻域并改有限安装，不得借旧头部幅度。首胞真匹配唯一48358216064/J148497217043继续；root准备真正平滑的有限物理阻抗层接原Morse7尾，并核完整尾C2上界。全j右逆与有限非线性仍欠，须先解非零幅定g再冻结作材相位族，两个线核本身不够。
 
 [本节此前全部源、工件和末态](notes/2026-12-09-handoff-before-the-larger-wide-head-budget.md)保在完整H归档；C续Γ20正帽、B续静载体全g、D续真实等面积闭环。完整固定g闭族及冻结网格仍未完成。
 
