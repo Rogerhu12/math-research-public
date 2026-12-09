@@ -1,0 +1,8 @@
+{
+  "source_commit": "433056a776c87b84b5244eecf78c48262e71ecaa",
+  "retained_current_manifest": "results/runs/48364560291/extension-1-read-H080-return310-after-557-preserved-M20-frame-and-thirteen-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199970479,
+  "registry_sha256": "932f65641a7afa382e6920129d3f8242745c6604f018e1a136c01fc21c7a1bbe"
+}
