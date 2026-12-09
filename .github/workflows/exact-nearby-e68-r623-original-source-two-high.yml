@@ -1,0 +1,107 @@
+name: Measure the original Gauss source on the two whole high fields
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r623-original-source-two-high.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          artifact-ids: '16244027785'
+          path: ${{ runner.temp }}/material/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48204135912
+          artifact-ids: '16236488667'
+          path: ${{ runner.temp }}/material/base
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48171757146
+          artifact-ids: '16223550506'
+          path: ${{ runner.temp }}/material/incident
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48216680836
+          artifact-ids: '16242124556'
+          path: ${{ runner.temp }}/material/remote
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48281684559
+          artifact-ids: '16272372806'
+          path: ${{ runner.temp }}/material/high
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48283805379
+          artifact-ids: '16272537687'
+          path: ${{ runner.temp }}/material/energy
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48311569064
+          artifact-ids: '16291585134'
+          path: ${{ runner.temp }}/material/previous
+      - name: Verify the original R614 geometry and both complete positive representatives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="$RUNNER_TEMP/material"
+          mkdir -p "$t/geometry"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16175171032/zip" > "$t/geometry.zip"
+          echo "8877a135c7de8b991d1c9b263743af1c61acdf4e90bed278f48e0b04cfae7ac6  $t/geometry.zip" | sha256sum -c -
+          unzip -q "$t/geometry.zip" -d "$t/geometry"
+          python -m py_compile "$PHYS/r623_original_source_high_fields.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$PHYS/r623_verified_cap_synthesis.cpp" -o "$t/fft.so"
+          python "$PHYS/r623_original_source_high_fields.py" "$t" "$t/fft.so" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-source-on-two-whole-high-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+          retention-days: 7
