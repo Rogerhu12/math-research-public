@@ -1,30 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "b10d446cdfdc946368a9c79bc637491392f6f79c",
+  "reviewed_commit": "6afdfae5ab5abf7f0fcbe23db9239bee1650f743",
   "supplements": [
     {
-      "number": 1540,
-      "source": "notes/2026-12-09-an-elliptic-residue-identity-for-all-powers-of-the-ordinary-etale-division-logarithm.md",
-      "source_blob": "8e1fdffc07ea7c2b5eb079999d87061e6beb9605",
-      "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
-      "title": "全部原幂迹的固定极点留数与精度窗",
-      "summary": "用在 $w$ 上真正 elliptic 的 sigma 生成核，一次性把全部 $N_{s,k}=\\sum F_s(y)(-pZ(y))^k$ 化为原固定旧点及原点的精确留数。原点在目标窗有至少 $6-s$ 位，全部 higher-old 项经完整二项式合并和 $D^p\\equiv aD$ 的真差分消失。剩余项准确为同一原普通矩的 divided Cartier 算子，没有新设另一个无穷素数门；新增的是全权恒等式、原点精度及全部补偿项的实际支付。"
-    },
-    {
-      "number": 1540,
-      "source": "notes/2026-12-09-two-fixed-multivariate-diagonals-in-residue-characteristic-for-the-original-ordinary-angular-test.md",
-      "source_blob": "2fbe439e98842e08eac1f49a1d1e326eed4a3f6c",
-      "result": "results/R1540-one-fixed-elliptic-function-for-all-original-ordinary-residue-masses.md",
-      "title": "两个固定多变量对角准确读取原普通门",
-      "summary": "完整旧 Weil Fourier 再转一次消掉随 p 变化的旧函数，固定 $f=G^\\circ\\circ[90]^{-1}$。Lagrange 公式把 $(D^p-aD)/p$ 写成一个固定 Abel 因子的系数算子加共同 $D$ 项；删去真 addition germ 的整个线性行后，其目标系数整，分部积分消掉 log，只剩 $d/V$。原低两矩零支付共同标量位移，故 $C_p\\in(p,X^4)$ 恰等价两个固定三、四变量 germ 在 $(p-1-j,p,\\ldots,p)$ 的对角系数同时模 p 零。未将 reciprocal Abel integral 冒称有理或 D-finite，也未将两个原点值当完整 p-curvature。"
-    },
-    {
       "number": 1542,
-      "source": "notes/2026-12-09-the-denominator-at-the-opposite-ordinary-place-and-the-archimedean-size-of-the-native-fivefold-fourier-coefficient.md",
-      "source_blob": "d547c1295512d98369c019ed9c34e133a48f0618",
+      "source": "notes/2026-12-09-a-strict-gap-in-the-absolute-heights-of-at-most-five-native-coefficients-at-an-ordinary-prime.md",
+      "source_blob": "7033f792d532cd525eb41b5369c25172a6b174fc",
       "result": "results/R1542-one-global-algebraic-coefficient-for-the-original-fourth-order-ordinary-test.md",
-      "title": "同一原系数的反侧准确分母与全复大小",
-      "summary": "旧交替 Fourier 的精确相位在 $\\mu_6$，转置保留 completed zeta 项；原五乘积在反侧为两个整 Igusa germ 的完整五变量 Kloosterman 和。支付所有非unit 频率和原 tame 权后，同一个 $r_m(0)$ 在反侧的最终赋值为 $-3m+\\mu_p+\\ell_p/\\varphi(p^m)$，适用于每个大 split p。真正原 $J$ 的 Hecke 中央值四阶平均及 $DG$ 极点界给每个 raw 复共轭 $O_\\varepsilon(N^{1/2+\\varepsilon})$。其他素数仍可供应分子；反侧负赋值给正的非arch高度，不能由此制造乘积公式矛盾。"
+      "title": "原系数绝对高度的严格间隔与同曲线校准",
+      "summary": "对 $U/U^5$ 至多五个原系数形成绝对 projective 点，原单极的 Frobenius 平移给所有 raw 索引一致的 connected 赋值；反侧完整 measure 在每个 Galois 嵌入提供 $3m+O_p(1)$ 的分母。Wu 的 Hecke subconvexity 与原第四矩平均给平均 arch 损益：若 $h_p\\ge4$，高度/logN 的 limsup 至多 $2-2\\Delta$；若 $h_p<4$，liminf 至少 $2$，$\\Delta>0$ 无条件。另在同一E225/90上以不同旧字符的 $D^2G_4$ 构造同 trace、同 fifth-shift、同六旋及反侧分母但高度恰 $3\\log N/2+O(1)$ 的真校准。故尚须针对原五乘积及原角色的独立高度下界，通用trace性质不够。"
     }
   ],
   "entries": []
