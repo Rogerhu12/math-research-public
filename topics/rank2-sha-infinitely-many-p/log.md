@@ -207,3 +207,5 @@
 2026-12-09 02:31:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1470。泛端点保原全旧字符和两轴相位，在每个有限位的Gauss值均为零。primitive分子A及P=A^e给c_n=gcd其ω系数，c_n>0时Z[P_i]=Z+c_nO_K，t_n的精确Gauss content为3c_n²；因此全整数H_n的逐p整除等价于原A_p/J_w零。d_n(3+Z^n+Z^(−n))使同时(Z,X)↦(Z^p,X^p)的真正算术Frobenius与该条件等价，复单位圆仍统一收敛。纯惯平方壳的水平支分离及char0 Vandermonde另严格证明relative Euler半径损失发散；尚缺这些真实导子在无穷研究素上的深度上界。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 02:31:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-09 02:31:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1471。对纯惯N=p0^(2m)及q>1300N²+2、q≡3 mod4，primitive线性因子的det界和奇局部度严格排专化分子母共同整除，所有真分母仅在split K且r≡±1 modq。b的真对称保pole，区间[1,5]的Jensen势给按域次已归一的高度≥(arcosh(3/2)/2−CN/q)degF_N。真实absolute Frobenius两系数D_N、D_(N/p0)由σ_p0对齐，其分母height和至少再乘2(p0²−1)。这是同一个q的低指标全窗，未以小密度推出小半径损失，亦未忽略Norm后可能抵消。由稀疏 Git 工作流登记完整源稿。
