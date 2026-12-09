@@ -190,7 +190,7 @@ def main():
         jac=sparse.vstack((sparse.csr_matrix(jac),radial_rows),format='csr')
         rhs=np.r_[rhs,certificate_rhs-admissible@controls+5e-12]
         bound=trust*np.r_[.45,.35,.45,.35,.075,np.full(len(z)-7,.019),np.full(6,.38),np.where(free<len(p)//2,.016,.005),np.full(len(variable),.025)]
-        fit=linprog(np.r_[np.zeros(len(bound)),1.],A_ub=jac,b_ub=rhs,bounds=[(-d,d) for d in bound]+[(0,None)],method='highs')
+        fit=linprog(np.r_[np.zeros(len(bound)),1.],A_ub=jac,b_ub=rhs,bounds=[(-d,d) for d in bound]+[(0,None)],method='highs-ipm',options={'time_limit':cfg['lp_limit_seconds']})
         if not fit.success:
             print('POLAR_AND_WIDE_PROPOSAL',fit.message,flush=True);break
         d=fit.x[:-1];dp=np.zeros_like(p);dp[free]=d[4+len(z):4+len(z)+len(free)];dcontrols=np.zeros_like(controls);dcontrols[variable]=d[-len(variable):];oldpeak=v[:,:2].max()

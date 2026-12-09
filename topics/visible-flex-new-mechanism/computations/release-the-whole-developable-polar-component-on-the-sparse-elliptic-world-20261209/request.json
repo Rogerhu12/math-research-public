@@ -5,5 +5,9 @@
   "complete_rotating_reference_run": 48278673966,
   "reference_artifact": 16271415319,
   "reference_artifact_sha256": "4d87b93262032481a65c9d0838523abd30f9fb311bd4a7612eb5c4dd4fb3feb4",
-  "scope": "Restore the actual completed periodic parent and its previous comparison, independently pull back the changed whole meridian, jointly optimize physical polar ears and annulus and admissible radius controls. Reprice one independent physical bank. No old physical or GC iterations are replayed."
+  "scope": "Restore the actual completed periodic parent and its previous comparison, independently pull back the changed whole meridian, jointly optimize physical polar ears and annulus and admissible radius controls. Reprice one independent physical bank. No old physical or GC iterations are replayed.",
+  "physical_parent_artifact": 16271773571,
+  "physical_parent_zip_sha256": "571478d50790e578aeb18cfc947c63f00a81fb68906d01addc3e650325050560",
+  "accepted_parent_updates": 12,
+  "lp_limit_seconds": 50
 }

@@ -1,15 +1,14 @@
 name: Move the entire developable polar component and the adjoining annulus
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: ["Continue the complete flat cap with local periodic physical controls"]
-    types: [completed]
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/release-the-whole-developable-polar-component-on-the-sparse-elliptic-world-20261209/request.json
 permissions:
   contents: read
   actions: read
 jobs:
   fit:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 48268258817 && github.event.workflow_run.head_sha == '3a373118fe27c202330dd1f411da24aef4608199' && github.event.workflow_run.conclusion == 'success') }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
