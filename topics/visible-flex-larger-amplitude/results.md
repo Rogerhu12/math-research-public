@@ -28,3 +28,4 @@
 - [紧凑平极、20+2空间平均和六条自由腰完整原返回](notes/2026-12-09-compact-poles-and-spatial-average-complete-native-returns.md)。
 
 其余原预算、旧结论、缺失来源和未返回项从完整导航及HANDOFF/open历史链进入。R1442不推像刚性，R1428不排近似路径，R1446不推全C²刚性；R1449要求改变实际外肩。继续支付同一闭体的全部条件。
+| R1470 | [Two certified closed polarizations](results/R1470-two-certified-closed-polarizations-of-one-metric.md) | Exact same-g endpoints pass diameter,reach,material and image targets; continuous same-g path open. |
