@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-three-isogeny-selmer-ranks-and-a-variable-cube-class-on-the-specified-mordell-targets**（已证明）：[完整证明](results/R2119-three-isogeny-selmer-ranks-and-a-variable-cube-class-on-the-specified-mordell-targets.md)。两实际Mordell靶的3同源下降已完整付清：J为cube且d₂=dK、K负奇基本D并与6p互素时，twisted行d₃≤2r₃(ClK)+1；untwisted行d₃=2含真3挠点。3∤hK则两靶3∞-Selmer corank均恰1，log den(J)>L(p)/2由原点迫两rank恰1且Sha[3∞]=0；四CM d=19/43/67/163皆在此范围，不能误由奇偶推出小高度的正MW秩。另给真实扩大：p2/5 mod9、width3 A_(4m)^(D_K)，m=[p^jJ]正cube-free，p∤6Dm、每q|m为1mod3且惰K、3∤hK，原d₂任意；两下降的valuation总维≤1，明确mod9/(D/3)的W+行迫full Sel₃=0。真log den≤L/2、全N/p<(p−1)/4，且每q|m必为原pole，m^p|den，m≤[p(p+1)/(p−1)]^((p−1)/4)。D及m素支撑可任大但孤立p仍未界。
+
 - **R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole**（已证明）：[完整证明](results/R2119-squared-divisibility-of-the-common-mordell-trace-norm-at-every-original-pole.md)。同一母表实际Q靶rank0时，把每个g∈PGL₂(Fp)的真实输入平移在同一pole、同一Tate frame上同时积分；Schur反演给e_a e_C∈q^(n_q/p)O[ρ(G)]，N(C)中固定尖点的反射及自对偶反算子再给e_C e_a同除性，故原正迹整数T_a有v_q≥2n_q/p。所有pole共用一个范数，得den(J)²|Norm(T_a)^p及log den(J)≤L(p)/2。对同曲线所有已达大素幂积N，非整支N/p<(p−1)/4，真六重pole支<(p−1)/24；原三次/2-Selmer两个消费者都继承，无q在标记域惰性的假设。整J有限位断言空泛，孤立第一层和双正秩仍在。
 
 - **R2119-the-full-height-at-either-specified-rational-mordell-target**（已证明）：[完整证明](results/R2119-the-full-height-at-either-specified-rational-mordell-target.md)。任意实际 p>37、任一母表指定有理 Mordell 靶秩零，均给原 J 的完整高度 h(J)≪p²log p，包含整 J；不假设 Manin 常数。用固定有限型 O(p) 重数、整 Hecke 对应给归一化周期 exp(−Cp log p) 下界，真实 CM 投影与多项式挠阶先迫同一路径复积分为零，再用原首系数正范数矛盾。接 R1838 真合成域次数界，充分大 p 时所有 ≥p 的实际异常层重数和≤2，即整 J 的 p 深度≤2。非整已有深度一；仍保留第一层、整二层与两指定靶均正秩。
