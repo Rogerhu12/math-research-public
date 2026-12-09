@@ -19,7 +19,7 @@ native新 **48300708587/J148291932271**（触发7d49136d）已于12:22:18/19完�
 
 [高E参考](results/R940-a-short-high-q-two-mode-core-has-a-complete-outward-reference-with-meridian-excess-above-one-point-seven.md)48303880953/J148303072838：全域Arb证h<2.250624、E>1.70233005、闭D<3.729102、reach≥.4；真h2.22270345/E1.72862993。q0=3.5、X±.02；指定f2/f3左端实放大4.77e10，尚无平尾匹配，不能借中央小q冒全局宏。
 
-新正则极点输入：中心真抛物坡1e−5，平台9个C∞物理ν控，约束κ≤2.48/h≤2.55。j2/j3从正则极点射击到坡1e−6处显式目标p/f=4/9，**此目标尚非Hu真平尾**。48311528666/J148329665817确已算两侧线路及第一实际优化，但NumPy bool回执序列化失败；仅修JSON标量再跑，保存每个真实控制、约束、独立ODE和细化。不借旧显式核、旧几何或非线性结论。
+[新正则极点双射击](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md)48312120665/J148331736869/art16291675659：13真实起点后双线独立残差7.85e−13/−9.55e−12，实际h2.50899045、κ采样2.40001、闭径公式3.938998，2×9Jac奇值32.79796/.08771397。中心w=1e−5 r、平台9个C∞ν控；外坡1e−6处目标p/f=4/9**尚非Hu真平尾**。先前48311528666的JSON bool失败保回执；新全域参考Arb、全场幅值/真尾和非线性继续，未借旧证书。
 
 [新宽Γ腰与完整负肩](results/R940-the-new-broader-waist-has-strict-macro-reserves-and-both-resolutions-complete-its-negative-collar.md)48285914252/J148240407807/art16273522963：强半径1.3/弱20、过渡1.2、弱半长3.1，严格整腰r1.01/D<9.479；完整D<10.1则材>3.10238388和惯量>3.9245e−12。真2048负肩Gram9.389e−12/焦.762948，NPZ SHA6af6ab61cd25d620019ce1f20cfea6c08b84d92ae8d7b1c26038b16ded26e28a，C继续真帽。
 

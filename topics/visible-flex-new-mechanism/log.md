@@ -128,3 +128,7 @@ D 2026-12-09 11:11 UTC. [四步实际法向场](results/R940-four-physical-norma
 - [三种新初形独立回真周期](results/R940-three-independent-initial-parallels-match-their-own-two-physical-periods-and-expose-higher-focal-curvature.md)，各自面积/直径/全初度量重付，三者独立曲率均超限。
 
 - [变注册后两号真材料宏动均严格超过.32417D0](results/R940-a-globally-invertible-harmonic-registration-changes-both-endpoint-motion-witnesses-and-the-full-spectrum-of-the-balanced-parallel.md)，31个有向真足、两组各18个正权。另[9物控修谐模](results/R940-nine_joint_world_controls_at_the_balanced_parallel_improve_the_marked_periods_but_violate_the_independent_signed_cut_constraints.md)，1271步后独立焦/球仍超限。
+
+## 2026-12-09 — Root: new regular polar double shooting
+
+48312120665/J148331736869 actually completed 13 starts, two panel refinements and two full-ODE updates. The independent residuals are 7.85e-13/-9.55e-12 on the new h2.50899045 profile; the 2×9 Jacobian singular values are 32.79796/.08771397. Artifact16291675659/SHA c296b2c948d1d9e3c92a5041b6305698776c59e4f4f9d2dc994a75babfdbe15c. [Full result](results/R940-two-regular-polar-modes-match-a-positive-cut-target-inside-a-physically-constrained-high-excess-lid.md). The outer p/f=4/9 target is at w1e-6 and is not a claimed true flat-tail line. First run48311528666 failed only at NumPy bool serialization and remains recorded. Continue same-input continuous geometry and full-field amplitude, then actual outer tail.
