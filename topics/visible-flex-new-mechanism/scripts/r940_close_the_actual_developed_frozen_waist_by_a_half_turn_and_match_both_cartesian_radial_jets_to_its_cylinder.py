@@ -35,15 +35,21 @@ class HalfTurn:
         by=ry*np.sqrt(f["L"])+r*f["Ly"]/(2*np.sqrt(f["L"]))
         T=1j*np.exp(1j*(theta[None,:]+v))
         return b*T,(by+1j*b*vy)*T,f
-    def evaluate(self,y,nt,order):
+    def evaluate(self,y,nt,order,centered=False):
+        """Set centered=True to use the exact horizontal half-turn origin, with no radial axis integration."""
+        if centered and nt%2:raise ValueError("the half-turn midpoint requires an even angular quadrature grid")
         th=2*np.pi*np.arange(nt)/nt;nodes,weight=leggauss(order);width=2*np.pi/nt
-        qth=(th[:,None]+.5*width*(1+nodes)).ravel();axis=self.shape.axis(y,max(12,order+4));worlds=[];grams=[];seams=[];dyout=[];dtout=[]
+        qth=(th[:,None]+.5*width*(1+nodes)).ravel();axis=None if centered else self.shape.axis(y,max(12,order+4));worlds=[];grams=[];seams=[];dyout=[];dtout=[]
         for ii in np.array_split(np.arange(len(y)-1),max(1,(len(y)+17)//18)):
             yy=y[ii];r=np.sqrt((1-yy)*(1+yy)*(1+yy*yy))
             vel,dvel,_=self.velocities(yy,qth);vt,_,f=self.velocities(yy,th)
             def integrate(V):
                 vals=V.reshape(len(ii),nt,order)@(.5*width*weight);return np.c_[np.zeros(len(ii)),np.cumsum(vals,axis=1)]
-            X=axis[ii,None]+integrate(vel);Y=(-2*yy**3/r*np.sqrt(f["J"][:,0]))[:,None]+integrate(dvel)
+            X=integrate(vel);Y=integrate(dvel)
+            if centered:
+                X-=.5*X[:,nt//2:nt//2+1];Y-=.5*Y[:,nt//2:nt//2+1]
+            else:
+                X+=axis[ii,None];Y+=(-2*yy**3/r*np.sqrt(f["J"][:,0]))[:,None]
             ey=4*f["m"]**2+(2*yy[:,None]**3/r[:,None])**2
             wy=np.stack((Y[:,:-1].real,Y[:,:-1].imag,f["zy"]),axis=-1);wt=np.stack((vt.real,vt.imag,f["zt"]),axis=-1)
             P=wy/np.sqrt(ey)[:,:,None];Q=wt/r[:,None,None]
@@ -53,7 +59,7 @@ class HalfTurn:
         grams.append(np.zeros((1,nt,3)));dyout.append(np.full((1,nt,3),np.nan));dtout.append(np.zeros((1,nt,3)))
         X=np.concatenate(worlds);G=np.concatenate(grams);dY=np.concatenate(dyout);dT=np.concatenate(dtout)
         e=abs(.5*(G[...,0]+G[...,2]))+np.hypot(.5*(G[...,0]-G[...,2]),G[...,1]);pt=np.unravel_index(e.argmax(),e.shape)
-        info=dict(shape=[len(y),nt],angular_gaussian_order=order,Gram=float(e.max()),Gram_components=np.max(abs(G),axis=(0,1)).tolist(),at=[float(y[pt[0]]),float(th[pt[1]])],
+        info=dict(shape=[len(y),nt],centered_without_axis=bool(centered),angular_gaussian_order=order,Gram=float(e.max()),Gram_components=np.max(abs(G),axis=(0,1)).tolist(),at=[float(y[pt[0]]),float(th[pt[1]])],
           latitude_position_seam_roundoff=float(max(seams)),measured_waist_radial_horizontal=float(abs(dY[0,:,:2]).max()),
           pole=X[-1,0].tolist(),waist_speed_error=float(abs(np.linalg.norm(dT[0],axis=1)-1).max()),
           conditional_reflected_chord=float(np.max(abs(abs(X[:,0,2])-abs(X[:,nt//4,2])))))
