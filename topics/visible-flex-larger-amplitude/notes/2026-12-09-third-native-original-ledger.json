@@ -198,6 +198,18 @@
       "archive_sha256": "4eca16a2af3ca0a0459bf84107a789c455c49b00b255caa4c790e15fb1aadd10",
       "manuscript_original_sha256": "2d92c47e9bfff34c740a6c89c50ad2d5e20de44e1d9b08029362181220e97d5b",
       "image_original_sha256": "6a4b013ae2eb5c336668254c1e9d0ee3cee394bc85abdb6137902578ff1dd6ed"
+    },
+    "R1525": {
+      "main": "7dcb1179a6a845d9b412ebd365b9fba48953409a",
+      "run": 48429481482,
+      "job": 148751912047,
+      "read_head": "bda74ed14900c3073e7ae115e49425f7ea337c22",
+      "read_utc": "2026-12-09T23:20:58Z",
+      "three_diffs_empty": true,
+      "topic_bytes": 199371495,
+      "derived_outputs_restored_and_removed": 4,
+      "gross_removed_bytes": 579773,
+      "scientific_executions": 0
     }
   },
   "rule_differences": "All three exact README blobs unchanged at every publication pull/rebase listed here.",
@@ -802,6 +814,24 @@
       "archive_sha256": "ae5160343b3968cc08499a32dff3c9f990259b4716ebdd99e5954af58569bddd",
       "budgets": "All12originalsteps,5states,28commonradial/lapsemodes,independent80x96completed.",
       "scope": "RMS.18826to.187832,Dirichlet.423to.456,4negativeendpointsupports;h.125worldG.011849/C18.9137/seamX.92290/U1.10681;independenth1failed. No fullcap, no shortening or science rerun."
+    },
+    "longer_actual_signed_collars": {
+      "source": "778e3511dc95b96772720cccea38680bd8288528",
+      "bytes": 5004,
+      "parents": [
+        [
+          "76baf0fe637e44aead53d5129f3b3be7725a1ebf",
+          7922
+        ],
+        [
+          "2a57c6c369844303e4523aca43a27f111c8ce769",
+          16818
+        ]
+      ],
+      "trigger": "fddf54c14c7d40ec5794173acbc01e1cbb2e314a",
+      "run": 48429504831,
+      "workflow": ".github/workflows/larger-6b811939-osc-exact.yml",
+      "budgets": "Separate actual lengths .04/.07/.10, stationary/advected pulses,3originalgrids96/192/384,5states; trueworldfields/Gram/II/Gausscoverage. Running; await complete original outputs."
     }
   },
   "glo": {
@@ -901,7 +931,8 @@
     "genus_bound_pending": {
       "proof": "d07a036f4f17992638efd330e96406d574b50e97",
       "bytes": 2356,
-      "scope": "Any one connected compact C2 embedded slice with reach>=D/10 has genus<=50. Necessary only; no exclusion of sphere/torus."
+      "result": "R1526",
+      "scope": "Any actual initial closed connected C2 embedded slice with reach>=D0/10 has genus<=50. Does not substitute later diameter or exclude sphere/torus."
     },
     "reproducible_ready_audit": {
       "manifest": "b41ca4e6fe29a87b47ac751e2f31527cd8b979c7",
