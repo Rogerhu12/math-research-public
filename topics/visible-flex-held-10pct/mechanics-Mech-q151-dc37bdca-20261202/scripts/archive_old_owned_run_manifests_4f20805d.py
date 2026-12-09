@@ -26,6 +26,77 @@ def dump(value):
 def encode_registry(document):
     return (json.dumps(document, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
 
+def source_manifest_value_span(text, wanted):
+    """Find one exact root key by JSON grammar, independently of indentation."""
+    decoder = json.JSONDecoder()
+
+    def whitespace(i):
+        while i < len(text) and text[i] in " \t\r\n":
+            i += 1
+        return i
+
+    i = whitespace(0)
+    if text[i:i+1] != "{":
+        raise ValueError("The source manifest must be an object")
+    i = whitespace(i+1)
+    found = None
+    while text[i:i+1] != "}":
+        key_start = i
+        key, i = decoder.raw_decode(text, i)
+        i = whitespace(i)
+        if not isinstance(key, str) or text[i:i+1] != ":":
+            raise ValueError("Invalid source-manifest root member")
+        start = whitespace(i+1)
+        _, end = decoder.raw_decode(text, start)
+        if key == wanted:
+            if found is not None:
+                raise ValueError("Ambiguous source-manifest root key")
+            found = (key_start, start, end)
+        i = whitespace(end)
+        if text[i:i+1] == "}":
+            break
+        if text[i:i+1] != ",":
+            raise ValueError("Invalid source-manifest root separator")
+        i = whitespace(i+1)
+    return found
+
+
+def compact_source_manifest_bytes(raw):
+    """Remove layout whitespace while retaining all original JSON token bytes."""
+    before = json.loads(raw)
+    packed = bytearray()
+    quoted = escaped = False
+    for value in raw:
+        if quoted:
+            packed.append(value)
+            if escaped:
+                escaped = False
+            elif value == 92:
+                escaped = True
+            elif value == 34:
+                quoted = False
+        elif value == 34:
+            quoted = True
+            packed.append(value)
+        elif value not in (32, 9, 13, 10):
+            packed.append(value)
+    if quoted or escaped:
+        raise ValueError("Unterminated source-manifest string")
+    text = bytes(packed).decode("utf-8")
+    # Old already-running publishers still locate this exact root-key marker.
+    key = "engineering_archived_run_manifests_4f20805d"
+    span = source_manifest_value_span(text, key)
+    if span is not None:
+        at = span[0]
+        if not text.startswith(json.dumps(key) + ":", at):
+            raise ValueError("Different literal legacy source-manifest root key")
+        text = text[:at] + "\n  " + text[at:]
+    result = (text + "\n").encode("utf-8")
+    if json.loads(result) != before:
+        raise ValueError("Source-manifest whitespace edit changed a value")
+    return result
+
+
 def tree(root, revision, task_relative):
     records = {}
     raw = git(root, "ls-tree", "-r", "-l", "-z", "--full-tree", revision, "--", task_relative)
@@ -116,11 +187,7 @@ def store_recovery_registry(task, root, records, remove):
                      original_body_count=len(records), restore_script=registry["restore_script"],
                      preserves_original_bytes=True, recalculation_required=False)
     if SOURCE_KEY in old_doc:
-        marker = "\n  " + json.dumps(SOURCE_KEY) + ":"
-        start = text.index(marker) + len(marker)
-        while text[start].isspace():
-            start += 1
-        _, end = json.JSONDecoder().raw_decode(text, start)
+        _, start, end = source_manifest_value_span(text, SOURCE_KEY)
         replacement = json.dumps(reference, ensure_ascii=False, indent=2).replace("\n", "\n  ")
         updated = text[:start] + replacement + text[end:]
     else:
@@ -130,14 +197,9 @@ def store_recovery_registry(task, root, records, remove):
     new_doc = json.loads(updated)
     if any(new_doc.get(key) != value for key, value in old_doc.items() if key != SOURCE_KEY):
         raise ValueError("Unrelated source metadata changed")
+    updated = compact_source_manifest_bytes(updated.encode("utf-8")).decode("utf-8")
     if len(updated.encode("utf-8")) >= 1000000:
-        # Preserve one top-level key per line for the existing exact-key merger.
-        updated = "{\n" + ",\n".join(
-            "  " + json.dumps(key, ensure_ascii=False) + ": " +
-            json.dumps(value, ensure_ascii=False, separators=(",", ":"))
-            for key, value in new_doc.items()) + "\n}\n"
-        if json.loads(updated) != new_doc or len(updated.encode("utf-8")) >= 1000000:
-            raise ValueError("Source metadata cannot fit without changing its values")
+        raise ValueError("Source metadata cannot fit without changing its values")
     if remove:
         subprocess.check_call(["git", "rm", "--", *remove], cwd=root)
     registry_path.parent.mkdir(parents=True, exist_ok=True)

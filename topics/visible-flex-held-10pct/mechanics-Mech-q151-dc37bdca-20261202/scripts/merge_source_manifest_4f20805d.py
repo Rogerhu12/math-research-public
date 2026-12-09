@@ -202,6 +202,77 @@ def replace_bytes(path, raw):
         tmp.unlink(missing_ok=True)
 
 
+def source_manifest_value_span(text, wanted):
+    """Find one exact root key by JSON grammar, independently of indentation."""
+    decoder = json.JSONDecoder()
+
+    def whitespace(i):
+        while i < len(text) and text[i] in " \t\r\n":
+            i += 1
+        return i
+
+    i = whitespace(0)
+    if text[i:i+1] != "{":
+        raise ValueError("The source manifest must be an object")
+    i = whitespace(i+1)
+    found = None
+    while text[i:i+1] != "}":
+        key_start = i
+        key, i = decoder.raw_decode(text, i)
+        i = whitespace(i)
+        if not isinstance(key, str) or text[i:i+1] != ":":
+            raise ValueError("Invalid source-manifest root member")
+        start = whitespace(i+1)
+        _, end = decoder.raw_decode(text, start)
+        if key == wanted:
+            if found is not None:
+                raise ValueError("Ambiguous source-manifest root key")
+            found = (key_start, start, end)
+        i = whitespace(end)
+        if text[i:i+1] == "}":
+            break
+        if text[i:i+1] != ",":
+            raise ValueError("Invalid source-manifest root separator")
+        i = whitespace(i+1)
+    return found
+
+
+def compact_source_manifest_bytes(raw):
+    """Remove layout whitespace while retaining all original JSON token bytes."""
+    before = json.loads(raw)
+    packed = bytearray()
+    quoted = escaped = False
+    for value in raw:
+        if quoted:
+            packed.append(value)
+            if escaped:
+                escaped = False
+            elif value == 92:
+                escaped = True
+            elif value == 34:
+                quoted = False
+        elif value == 34:
+            quoted = True
+            packed.append(value)
+        elif value not in (32, 9, 13, 10):
+            packed.append(value)
+    if quoted or escaped:
+        raise ValueError("Unterminated source-manifest string")
+    text = bytes(packed).decode("utf-8")
+    # Old already-running publishers still locate this exact root-key marker.
+    key = "engineering_archived_run_manifests_4f20805d"
+    span = source_manifest_value_span(text, key)
+    if span is not None:
+        at = span[0]
+        if not text.startswith(json.dumps(key) + ":", at):
+            raise ValueError("Different literal legacy source-manifest root key")
+        text = text[:at] + "\n  " + text[at:]
+    result = (text + "\n").encode("utf-8")
+    if json.loads(result) != before:
+        raise ValueError("Source-manifest whitespace edit changed a value")
+    return result
+
+
 def wanted(task, status):
     additions = {}
     for n, expected, keys in RECEIPTS:
@@ -314,6 +385,7 @@ def main():
         raw = path.read_bytes()
         status["original_manifest_sha256"] = sha(raw)
         patched, added, same, conflicts = insert_owned(raw, wanted(args.task, status))
+        patched = compact_source_manifest_bytes(patched)
         if patched != raw:
             replace_bytes(path, patched)
         status.update(result_manifest_sha256=sha(patched), added_keys=added, identical_keys=same,

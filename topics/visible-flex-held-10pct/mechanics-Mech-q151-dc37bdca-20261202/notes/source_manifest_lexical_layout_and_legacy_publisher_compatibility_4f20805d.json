@@ -1,0 +1,98 @@
+{
+  "schema": "q151-source-manifest-lexical-layout-review-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "scope": "Only SOURCE_MANIFEST layout and its two existing publication writers. No numerical source, accepted result, physical plan, workflow or extension_jobs changes.",
+  "reviewed_source_commit": "c812b8e15d01c03307884bf84ae535f2b427874d",
+  "writers": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/merge_source_manifest_4f20805d.py",
+      "bytes": 38659,
+      "sha256": "e86f472c41596dedb8bb1599c5cf5d4460aac2a30e97c3e99ce68682303f4da7",
+      "git_blob": "9ecf086601a24a94180152ec09c3b7dbf64231ae",
+      "original": {
+        "ref": "c812b8e15d01c03307884bf84ae535f2b427874d",
+        "bytes": 36098,
+        "sha256": "7ad580360ae44b3d36418b78ed2e9ffbc11fade2cfc20637b728da1cac215728",
+        "git_blob": "d65221ff63a7a6e771f0a3d4bedf2f308b6c7f2b"
+      },
+      "added_bytes": 2561,
+      "exact_replacement_count": 2,
+      "inverse_recovers_original": true
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/archive_old_owned_run_manifests_4f20805d.py",
+      "bytes": 21817,
+      "sha256": "e4f3488802781381581f119eb07ac7846975d50dd962717bd1c79646c48f049f",
+      "git_blob": "0b9238d7199e044f8d68baa9ba47f11f5ef080ac",
+      "original": {
+        "ref": "c812b8e15d01c03307884bf84ae535f2b427874d",
+        "bytes": 19786,
+        "sha256": "69f0c4436c12887948739471c80758170607169a4c55a87154fced4d8c3d7308",
+        "git_blob": "561b51b103344db252cba2f64083ed7a551a0bba"
+      },
+      "added_bytes": 2031,
+      "exact_replacement_count": 3,
+      "inverse_recovers_original": true
+    }
+  ],
+  "actual_local_measurement": {
+    "source_commit": "c812b8e15d01c03307884bf84ae535f2b427874d",
+    "path": "SOURCE_MANIFEST.json",
+    "original": {
+      "bytes": 991717,
+      "sha256": "a0f43f55c8237702190d47ca9867b0f722328bcb8c68b58d4fa9dbb6fd6644d0",
+      "git_blob": "552e4088247875de6d5ca5a7d1c5094a07384597"
+    },
+    "fully_compact": {
+      "bytes": 749812,
+      "sha256": "cb5e7d5ef38ca6ff5303785c21b657037112cf330da1fb2102ac12767f87a4e2",
+      "git_blob": "2adbd7ce44d9ff81d5da47b2777ba3bc92775694"
+    },
+    "saved_bytes": 241905,
+    "parsed_objects_equal": true,
+    "method": "Local byte-preserving deletion of ASCII space, tab, CR and LF outside JSON strings; no large document body was sent through a connector.",
+    "legacy_compatible_extra_bytes": 3,
+    "legacy_compatible_result_measured": false,
+    "note": "The fully compact bytes above are an old fixed-source measurement, not an authorized replacement for the newer current manifest. The compatibility marker adds three JSON whitespace bytes when the exact root key is present."
+  },
+  "format_contract": {
+    "root_key": "engineering_archived_run_manifests_4f20805d",
+    "legacy_prefix": "\n  ",
+    "final_line_feed": true,
+    "root_key_locator": "JSONDecoder scans complete root values and matches the decoded root key exactly. Duplicate target keys are rejected. It returns key and value spans without serializing them.",
+    "retained_tokens": "All original non-layout bytes, including key order, duplicate non-target members, string escapes, UTF-8 and number lexemes, remain unchanged. The decoded object equality check is additional validation, not the means of preserving number text.",
+    "compact_pass": "quoted/escaped state is advanced byte by byte. Only bytes 32, 9, 13 and 10 outside strings are removed. The exact literal legacy root key gets its three-byte prefix back.",
+    "merge_writer": "The existing owner-only insertion, unchanged-key comparisons, original-character check and publication status calculation remain. The returned text is compacted before the existing atomic write.",
+    "archive_writer": "Only the SOURCE_KEY value span receives the newly computed registry reference. Existing unrelated-key validation and the one-megabyte limit remain; compacting no longer reserializes unrelated root values.",
+    "existing_catalog": "encode_registry already uses separators=(',',':'). The current large catalog body was not available locally with no-lazy-fetch. No additional measured saving or catalog edit is claimed."
+  },
+  "workflow": {
+    "path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+    "source_commit": "c812b8e15d01c03307884bf84ae535f2b427874d",
+    "bytes": 17483,
+    "sha256": "f355044e92e4a9476b66c92d2295126e0e7e520bfc24534f1fe8892847f88d2e",
+    "git_blob": "afff7586c0c5c7e1a470a31cadd7a0fe8a4a6903",
+    "merge_helper": "Step12 git show from source_parent copies the merge writer into RUNNER_TEMP. Both new writer files therefore contain their functions and introduce no new import dependency.",
+    "old_archive_case": "The special archive-old-owned-run-manifest-bodies CASE also copies its archive helper from source_parent. The exact three-byte legacy marker preserves compatibility with that old writer.",
+    "ordinary_archive": "After fetching and switching to the latest base, ordinary Step12 invokes TASK/scripts/archive_old_owned_run_manifests_4f20805d.py from that base.",
+    "no_workflow_edit": true
+  },
+  "publication": {
+    "files_in_this_proposal": 3,
+    "current_manifest_replaced": false,
+    "large_catalog_replaced": false,
+    "master_or_physical_job_changed": false,
+    "new_run_dispatched": false,
+    "main_ref_updated": false,
+    "application": "Root may publish the two writers and this note. A normal existing publication can subsequently compact the actual current manifest through the revised ordinary archive writer; no old full manifest is inserted by this proposal.",
+    "source_code_added_bytes": 4592,
+    "old_measured_baseline_net_before_this_note_bytes": 237310
+  },
+  "validation": {
+    "all_edit_anchors_unique": true,
+    "reverse_edits_equal_complete_original_sources": true,
+    "python_executed": false,
+    "current_manifest_result_not_yet_measured": true,
+    "scientific_calculations": 0
+  }
+}
