@@ -26,7 +26,7 @@ def plateau(s,width):
     css=-60*t*(1-t)*(1-2*t)*9/width**2
     return ch,cs,css
 
-def side(w,x,shoulder,curve,C0,K,width,n,steps,sign):
+def side(w,x,shoulder,curve,C0,K,width,n,steps,sign,return_complete=False):
     theta=np.arange(n)*2*np.pi/n
     gam=ed.exact.raw(curve,theta,0,1)
     e,N,c,b,speed,*_=ed.exact.data(curve,theta)
@@ -79,13 +79,17 @@ def side(w,x,shoulder,curve,C0,K,width,n,steps,sign):
     GG=GG/(scl[:,:,:,None]*scl[:,:,None,:])
     ev=np.linalg.eigvalsh(GG)
     delta=np.max(abs(diff),axis=(0,1,3))
-    return dict(angular_points=n,radial_steps=steps,physical_signed_width=sign*width,
+    record=dict(angular_points=n,radial_steps=steps,physical_signed_width=sign*width,
         full_registered_band_and_transition_relative_gram=float(abs(ev-1).max()),
         full_bicollar_and_true_band_observed_max_focal=float(1.01*abs(kv).max()),
         finite_worst_signed_s_u=[float(grid[ii[0]]),float(theta[ii[1]])],
         observed_max_difference_GC_minus_bicollar_second_jets=delta.tolist(),
         maximum_recovered_position_gap=float(np.max(np.linalg.norm(pos,axis=-1))),
-        maximum_formula_frame_error=max(frame),whole_GC_frame_gram_work=max(metrics)),out[[0,steps//3,steps//2,2*steps//3,steps]],np.asarray(zs)
+        maximum_formula_frame_error=max(frame),whole_GC_frame_gram_work=max(metrics))
+    if return_complete:
+        delta_radial=np.stack((ch*pos,ch*ds+cs*pos,ch*diff[:,:,0]+2*cs*ds+css*pos),axis=2)
+        return record,delta_radial
+    return record,out[[0,steps//3,steps//2,2*steps//3,steps]],np.asarray(zs)
 
 def main():
     start=time.perf_counter();w,H,x,q0,q1,q,h,reg=ed.restore();sh,cfg=ed.sleeve()
