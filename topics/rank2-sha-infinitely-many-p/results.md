@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1519（两辅助Euler因子与原Hamilton阶的全部小于一阶矩）**。保留原两变量Robert范数，在参考曲线上分别读取两条轴；即使 p|#E(F_q)，两删除Euler常数均模p为零，故参考的常数和一次项全消，原Hamilton一次指标无条件被p整除。普通研究素数使用两独立Artin元素及兼容推前的整study-Euler逆元，未假定anti层在p全分裂。与原非异常Selmer行合并后去掉旧的点数例外，原阶由(q−1)的有限例外素部分及squareful余数控制。Brun–Titchmarsh和完整尾界遂使‘仅有限成功p’强制所有0<θ<1的原阶θ矩一致有界；所需真实下界仍未证明。[完整证明](results/R1519-both-auxiliary-euler-factors-and-uniform-native-order-moments-below-one.md)。
+
 - **R1518（一层较深原值同时界整个通常主部的阶与指数）**。原全深Selmer下界、可除余秩偶性及Cassels–Tate成对初等因子给出：若 p^{a−1}|j 且 v=v_p(V_{p,j})<4a，则整个通常主部有限，指数整除p^{a−1}，阶不超过p^{v−2a}（长度再取偶数）。深度可随研究素数变化，并允许有限非零主部。原restricted插值若二阶或三阶导数任一非零，无论其有限赋值多大，充分深的j=p^{a−1}即给见证。仍需无穷研究素数上的这种见证。[完整证明](results/R1518-one-deeper-value-bounds-the-order-and-exponent-of-the-entire-usual-primary-group.md)。
 
 - **R1517（所有惯辅助素数的三核抵消与原旧标的两种行列式类）**。完整环类投影的负号计算适用于每个惯辅助素数及任意阶非平环类字符；有限Fourier反演给每组三个μ3相关真实核的native整级数和恒零，除类数即使非p单位也未损原积分等式。原水平n≡2 mod3槽由完整epsilon因子计算全消；相反n≡0 mod3槽的第六项非零。结合完整90标的SL2作用和固定μ3的分圆Galois，原带相位旧section恒零恰当且仅当旧矩阵行列式为−1 mod3。这解释惯性移动回传中的符号抵消，尚未控制原正面二次项。[完整证明](results/R1517-three-kernel-cancellation-and-the-two-determinant-classes-of-the-original-old-section.md)。

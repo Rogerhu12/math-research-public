@@ -11,3 +11,9 @@
 ## 本次继续登记
 
 实际同步：2026-12-09 10:35:34 UTC，Actions run 48282669047 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **103ab7ac6cc8a01e9a284d1cdfaa874e6ee2e396**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1519：两辅助Euler因子与原Hamilton阶的全部小于一阶矩
+
+保留原两变量Robert范数，在参考曲线上分别读取两条轴；即使 p|#E(F_q)，两删除Euler常数均模p为零，故参考的常数和一次项全消，原Hamilton一次指标无条件被p整除。普通研究素数使用两独立Artin元素及兼容推前的整study-Euler逆元，未假定anti层在p全分裂。与原非异常Selmer行合并后去掉旧的点数例外，原阶由(q−1)的有限例外素部分及squareful余数控制。Brun–Titchmarsh和完整尾界遂使‘仅有限成功p’强制所有0<θ<1的原阶θ矩一致有界；所需真实下界仍未证明。[完整证明](results/R1519-both-auxiliary-euler-factors-and-uniform-native-order-moments-below-one.md)。
+
+实际同步：2026-12-09 10:35:42 UTC，Actions run 48282669047 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **80ffbc48111073ec53044da37f0bcd84e06625a5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
