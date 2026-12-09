@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1508（两条固定有理迹完整读取首层非中心检验）**。原非中心值 $V_{p,j}$ 延成restricted整幂级数；真实Selmer下界使其常数与一次项为零，整Kronecker展开在 $p^4$ 下只剩二、三次项。因此全部首层检验严格归结于原 $V_{p,1},V_{p,2}$。固定648次实数域及原 $\psi_{90}$ 二阶根公式恢复每个真旧标点的完整zeta值，给两项读数在同一 $G,H,C$ 有理迹与固定超几何 $D,U,V$ 上的精确系数公式，保留第二项的唯一 $p$ 分母。尚需两项至少一项赋值不超过三在无穷研究素数成立。[完整证明](results/R1508-two-fixed-rational-traces-reading-all-first-layer-noncentral-tests.md)。
+
 - **R1507（固定有理导数数列与完整通常Selmer群的非中心临界值上界）**。对原曲线 $y^2=x^3+225$ 的全部648个原导子90标点，独立构造非中心临界值 $V_{p,j}$ 及整局部泛函，逐项保留平滑、原Euler因子与共轭CM作用。依据已出版Kataoka–Sano的basic-element定理核完所有假设，直接用真实全局自由复形与局部末行的余子式矩阵，证明 $2a+\log_p\#\Sha[p^a]\le v_p(V_{p,j})$（$p^{a-1}\mid j$），不预设Sha有限。固定整导子递推给 $J_m\in\mathbf Z[1/30]$；精确首值 $V_{p,1}=\delta J_p/(2u(p-1)!)$，故惯素数 $p>11$ 上 $v_p(J_p)\le3$ 蕴含整个通常 $\Sha[p^\infty]=0$。每个 $J_p$ 非零且被 $p^2$ 整除；仍须证明 $p^4\nmid J_p$ 在无穷多个研究素数成立。[完整证明](results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md)。
 
 - **R1506（原水平展开的全阶约化与同一二次首导的固定行列式）**。逐个单双步组合证明完整GH坐标在x=u^(p+1)/p上整，约化精确为L0=1−x、L1=1。原全角投影的正式反演给每个m≥1的p^(m−2)h_(m(p+1))整性及完整闭式，保留m+pm的全部Lucas/Kummer进位。m<p时归一系数为同一A、B的仿射列，B正是原Robert单位判据；因此固定特征零K_n=3h_(2n)²−4h_nh_(3n)在n=p+1处为单位恰当原二次首导为单位，更一般有精确3m⁴a_p^(8m)B²剩余。原全scaled函数的三阶极与B非零相同，尚未证明这些研究素数无穷。[完整证明](results/R1506-the-complete-horizontal-reduction-and-its-original-quadratic-residue.md)。
