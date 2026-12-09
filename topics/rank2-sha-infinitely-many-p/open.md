@@ -44,7 +44,7 @@ $$
 $$
 右侧真 Euler 乘子的 augmentation 为 $6$。深度 $e$ 中把同首方向的全部核相加，得到二次倍率 $7^{e-1}(2+4e)$。至少两个实际线对还有非零的移动后首读，但它尚未等于原二次读数。
 
-未平均的深七层中，真实 wild 字符的常数项在每个固定充分大研究素数处确有非零；平均成原曲线时这些项会抵消。单个足够远的混合作用不能把固定七层的完整非零 section 送回该层，局部树作用已证明这点。**下一处缺口是真正的有限 jet 回传、可行的多算子关系或接入固定有限个合格曲线，不能把深层非零直接宣称为原判据非零。**[R1520](results/R1520-the-six-conductor-seven-projections-and-the-original-donor-in-the-moved-positive-face.md)、[R1522](results/R1522-three-antipodal-pairs-and-all-their-shadows-test-the-original-quadratic-coefficient.md)
+未平均的深七层中，真实 wild 字符的常数项在每个固定充分大研究素数处确有非零；平均成原曲线时这些项会抵消。R1523 进一步证明：固定七旧空间中，任意有限组混合完整 section 也不能非零回传原固定层；真实七旧模的边界模型和算术管之间的分离给出整个有限组的独立性。**继续查真正的有限 jet 回传、随研究素数变化的层级，或严格保住 $E_{225}$ primitive 因子的另一表示族。** 单个深层非零仍不是原判据非零。[R1520](results/R1520-the-six-conductor-seven-projections-and-the-original-donor-in-the-moved-positive-face.md)、[R1522](results/R1522-three-antipodal-pairs-and-all-their-shadows-test-the-original-quadratic-coefficient.md)、[R1523](results/R1523-independent-complete-sections-near-the-different-seven-return-apartments.md)
 
 ## R1515：同一个有理临界值覆盖两种约化
 
