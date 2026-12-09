@@ -92,42 +92,39 @@ def radial_height_columns(y,k,V,D,D2,m,ms):
        (-angular*angular*u+(r*ry/e)[:,None]*uy)/s[:,None])
 
 def fit_actual_height(oldworld,problem):
-    N=problem.N;K=problem.K;n=3*N+49
-    y=.5*(1-np.cos(np.pi*(np.arange(n)+.413)/n))
-    B,D,D2=spline_basis(y,N,problem.degree)
-    old=oldworld.radial_values(y);oldK=len(old[0])-1
+    # Physical height vanishes to high order at both ends. Fitting only physical
+    # jets leaves enormous invisible radial coefficients. Interpolate V itself.
+    N=problem.N;K=problem.K;t=knots(N,problem.degree);p=problem.degree
+    raw=N+3;greville=np.array([t[i+1:i+p+1].sum()/p for i in range(raw)])
+    y=np.r_[0.,greville[4:]]
+    if len(y)!=N or y[-1]!=1.:raise ArithmeticError("wrong clamped interpolation nodes")
+    B,D,D2=spline_basis(y,N,p);old=oldworld.radial_values(y);oldK=len(old[0])-1
     if K<oldK:raise ValueError("transfer cannot silently discard actual angular modes")
-    waist=oldworld.radial_values(np.array([0.]))[0][:,0]
-    pole=oldworld.radial_values(np.array([1.]))[0][:,0]
-    m=oldworld.mass(y);s=(1-y)*(1+y)*(1+y*y)
-    ms=oldworld.profile.at(y)["Ms"]+oldworld.beta*(1-2*s)
-    parameters=np.zeros((K+1,N));records=[]
-    physical_weights=(1.,.3,.3,.05,.05,.05)
+    factor=splu(csc_matrix(B),permc_spec="NATURAL")
+    parameters=np.zeros((K+1,N))
+    for k in range(oldK+1):parameters[k]=factor.solve(old[0][k])
+    interpolation=float(np.max(abs(parameters[:oldK+1]@B.T-old[0])))
+    held=.5*(1-np.cos(np.pi*(np.arange(4*N+67)+.719)/(4*N+67)))
+    BB=spline_basis(held,N,p);before=oldworld.radial_values(held)
+    after=[parameters@b.T for b in BB];delta=[]
+    m=oldworld.mass(held);s=(1-held)*(1+held)*(1+held*held)
+    ms=oldworld.profile.at(held)["Ms"]+oldworld.beta*(1-2*s)
+    records=[]
     for k in range(K+1):
         if k>oldK:
             records.append(dict(mode=k,new_mode_zero=True));continue
-        target=radial_height_columns(y,k,*[t[k,:,None] for t in old],m,ms)
-        columns=radial_height_columns(y,k,B,D,D2,m,ms)
-        matrix=np.vstack([w*A for w,A in zip(physical_weights,columns)])
-        rhs=np.concatenate([w*a[:,0] for w,a in zip(physical_weights,target)])
-        a=float(waist[k]);b=float(pole[k]);rhs=rhs-matrix[:,0]*a-matrix[:,-1]*b
-        A=csc_matrix(matrix[:,1:-1]);scale=np.maximum(np.sqrt(np.asarray(A.power(2).sum(axis=0)).ravel()),1e-280)
-        solved=lsmr(A.multiply(1/scale),rhs,atol=2e-13,btol=2e-13,maxiter=6*N)
-        parameters[k,0]=a;parameters[k,-1]=b;parameters[k,1:-1]=solved[0]/scale
-        difference=np.stack([A@parameters[k]-v[:,0] for A,v in zip(columns,target)])
-        records.append(dict(mode=k,solver_stop=int(solved[1]),iterations=int(solved[2]),
-           physical_height_two_jet_components=np.max(abs(difference),axis=1).tolist()))
-    # This held grid was not used by the weighted transfer solve.
-    held=.5*(1-np.cos(np.pi*(np.arange(4*N+67)+.719)/(4*N+67)))
-    BB=spline_basis(held,N,problem.degree);before=oldworld.radial_values(held)
-    after=[parameters@b.T for b in BB];delta=[]
+        a=radial_height_columns(held,k,*[b[k,:,None] for b in before],m,ms)
+        b=radial_height_columns(held,k,*[b[k,:,None] for b in after],m,ms)
+        records.append(dict(mode=k,old_radial_value_peak=float(abs(before[0][k]).max()),
+            new_radial_value_peak=float(abs(after[0][k]).max()),
+            physical_height_two_jet_components=[float(abs(x-z).max()) for x,z in zip(a,b)]))
     for i in range(3):
         oldp=np.zeros_like(after[i]);oldp[:oldK+1]=before[i]
         delta.append(np.max(abs(after[i]-oldp),axis=1).tolist())
-    return parameters,dict(fit_rows=n,per_mode=records,
+    return parameters,dict(fit_rows=N,interpolation_residual=interpolation,per_mode=records,
         held_rows=len(held),held_raw_V_Vy_Vyy_difference_by_mode=delta,
-        endpoint_rule="old literal waist values and pole values retained in the transfer; the nonlinear solve then keeps only its declared pole amplitude",
-        scope="a numerical height two-jet transfer, not a claim of small Cartesian two-jet or of an isometry")
+        endpoint_rule="whole unscaled radial function interpolated at the clamped Greville nodes including both exact endpoints",
+        scope="a new numerical representation; actual horizontal projection and full Cartesian gate remain mandatory")
 
 def independent_geometry(problem,state,q=1.):
     y=(1-np.cos(np.pi*(np.arange(2*problem.N+13)+.37)/(2*problem.N+13)))/2

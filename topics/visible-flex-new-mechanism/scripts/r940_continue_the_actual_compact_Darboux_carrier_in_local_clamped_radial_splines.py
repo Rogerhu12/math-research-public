@@ -44,12 +44,19 @@ def closed_world(P,z,fine=False,derivative_check=False):
        scope="finite actual centered C2 cap only; no continuous certificate or macroscopic flex")
 
 def jacobian_gate(P,z):
-    J=P.physical_jacobian(z)
-    d=np.sin(.381*np.arange(len(z))+.219)*(1+abs(z));d/=np.linalg.norm(d)
-    exact=P.physical_rows(z.astype(complex)+1e-25j*d).imag/1e-25
-    relative=float(np.linalg.norm(J@d-exact)/max(1.,np.linalg.norm(exact)))
-    if relative>3e-8:raise ArithmeticError(("complete spline physical Jacobian",relative))
-    return dict(relative_norm=relative,unknowns=len(z),nonzero_fraction=float(np.count_nonzero(J)/J.size))
+    J=P.physical_jacobian(z);columns=np.maximum(abs(J).max(axis=0),1e-280)
+    reports=[]
+    for offset in (.219,.731):
+        d=np.sin(.381*np.arange(len(z))+offset)/columns
+        target=J@d;normal=np.linalg.norm(target)
+        if not normal>1e-25:raise ArithmeticError("degenerate physical Jacobian probe")
+        d/=normal;target/=normal
+        h=1e-25/max(1.,float(abs(d).max()))
+        exact=P.physical_rows(z.astype(complex)+1j*h*d).imag/h
+        relative=float(np.linalg.norm(target-exact))
+        reports.append(dict(relative_norm=relative,physical_direction_norm=float(np.linalg.norm(exact))))
+        if relative>3e-8:raise ArithmeticError(("complete spline physical Jacobian",reports))
+    return dict(directions=reports,unknowns=len(z),nonzero_fraction=float(np.count_nonzero(J)/J.size))
 
 def pole_tangent(P,z):
     J=P.physical_jacobian(z);rhs=np.zeros(len(z));rhs[-1]=1
