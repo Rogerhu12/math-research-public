@@ -134,13 +134,15 @@ def main():
     # Freeze one complete new physical family, including newly chosen
     # endpoint shapes. Its physical coefficients are exactly dyadic.
     full=np.asarray([K[i]+np.floor(D[i]*mix(ta,t,amp)/256.+.5).astype(np.int64) for i,t in enumerate(ts)])
-    nr,de=direct_diameter(full[0]);marks=terminal(full,wr,clock[-1]+dshift[-1],arb(nr)/de)
+    phase_time=np.unique(np.r_[tt,ta])
+    registered_shift=np.asarray([mix(tt,t,clock)+mix(ta,t,dshift) for t in phase_time])
+    nr,de=direct_diameter(full[0]);marks=terminal(full,wr,registered_shift[-1],arb(nr)/de)
     qs=np.vstack((points((45,51),.664),oldfeet));bb=Basis(qs,*SH,2)
     times=np.unique(np.r_[ta,(ts[:-1:3]+ts[1::3])/2 if len(ts[:-1:3])==len(ts[1::3]) else [],
                           (np.arange(167)+.223)/167,1.])
     vals=[];loc=[]
     for t in times:
-        dd=mix(tt,t,clock)+mix(ta,t,dshift);ev,k,b=field(bb.jets(mix(ts,t,full)/DEN),HH,fun)
+        dd=mix(phase_time,t,registered_shift);ev,k,b=field(bb.jets(mix(ts,t,full)/DEN),HH,fun)
         density=np.exp(Basis(qs-dd,*GRID,0).jets(rho)[:,0,0]);ev/=density[:,None]
         vals.append([ev[:,0].min(),ev[:,1].max(),nr/(de*10)*k,nr/(de*10)*b])
         loc.append(qs[[ev[:,0].argmin(),ev[:,1].argmax()]])
@@ -151,7 +153,7 @@ def main():
           own.tolist(),'finite-lattice eps',(upper-1)/(upper+1),'independent full prices',final,flush=True)
     np.savez_compressed(o/'all_pair_compatible_physical_torus_and_one_material_translation_path_with_positive_density.npz',
             world=full,time=ts,section_time=ta,states=own,old_clock=clock,clock_time=tt,
-            extra_shift=dshift,rho=rho,H0=H0,independent_time=times,values=V,feet=loc,D=[nr,de],motion=marks)
+            extra_shift=dshift,registered_shift=registered_shift,shift_time=phase_time,rho=rho,H0=H0,independent_time=times,values=V,feet=loc,D=[nr,de],motion=marks)
     report(o,'ordered_full_grid_states_and_continuous_material_path_with_actual_physical_endpoint_prices.json',
             dict(number_of_states=N,section_count=nt,material_lattice=GRID,registered_error_finite=(upper-1)/(upper+1),
             numerical_lattice_ratio_bracket=[lower,upper],changes_control_net=explicit_physical_change,physical_displacement_upper=world_change_upper,real_initial=[nr,de],finite_motion=marks,
