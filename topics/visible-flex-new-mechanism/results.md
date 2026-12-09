@@ -166,3 +166,5 @@
 - [Whole corrected elliptic exterior, the four-ear flat component and frozen comparison](results/R940-twelve-periodic-local-steps-and-thirty-two-polar-and-annular-steps-restore-the-whole-elliptic-world-and-its-complete-reference.md#frozen-reference-four-corrected-ears-and-the-complete-euclidean-component).
 
 - [新2/3中央双模端口严格整线倾斜与平移](results/R940-the-new-central-two-mode-rigid-port-has-strictly-positive-whole-line-tilt-and-shift-coefficients.md)：48289742128真384bit ODE/积分及两∞尾给τ∈[.10654745669360881,.10654745669361185]/λ、c∈[.23368534106579242,.23368534106579247]；两个水平项精确零。仅新中央模型，有限真尾/非线性闭物仍待付。
+
+- [新宽负肩全圈两喷、完整平极帽与已定位的实际屋面曲率失败](results/R940-a-complete-cap-from-the-broader-arclength-shoulder-meets-all-six-boundary-traces-and-exposes-a-curvature-failure-in-the-roof.md)。
