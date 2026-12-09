@@ -470,3 +470,5 @@
 - [R940：可达区间权与局部真六喷](results/R940-reachable-interval-weights-control-the-local-Gauss-Codazzi-and-physical-twojet-error-without-a-weight-gradient-penalty.md)：共同权取入口倒曲率平方在速度可达圆区间的最大值，沿双特征不减；保持原C而输入改ρ/W，无log权梯度惩罚，逐胞正分母恢复k/m/n并经skew框架传位置六喷。条件式，未填实际全胞残差。
 
 - [R940，真末焦超限、局部物理修复与完整三分量共同张量](results/R940-an-enclosed-terminal-principal-curvature-excludes-the-eight-step-torus-and-a-local-physical-correction-restores-the-same-missed-point.md)。同一有向末足的归一曲率由大于1.00001515修到小于.99207475，随后在修正实体上将121时全三Gram峰降到.40459871。独立释放物理H/A的三分之八族已用其真初径证双签和像动。
+
+- [R940，七步两端真实凸弦与全域非共形靶](results/R940-bounded-secants-to-actual-material-points-release-both-torus-images-with-an-exact-initial-diameter-bound.md)。实双宏、初径凸包、七步及独立回执；[完整靶曲率和正曲率面积证明](results/R940-the-complete-nonconformal-comparison-tensor-of-the-seven-step-torus-passes-the-global-curvature-and-gauss-image-bounds.md)、[修复母面的真谐材料图](notes/2026-12-09-the-two-actual-harmonic-coordinates-of-the-terminally-repaired-torus-give-one-positive-global-material-clock.md)。
