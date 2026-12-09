@@ -27,7 +27,7 @@ To see the field in (2), apply the class-number-one CM ray description. Via the 
 For $s_p=v_p([t^2]\mathscr L_{\mathfrak l,v})$ in the integral normalization of the local quadratic derivative, we prove
 $$
                v_D(\xi_p)\ge3,\qquad
-               s_p=0\ Longleftrightarrow\ v_D(\xi_p)=3 .             \tag{3}
+               s_p=0\Longleftrightarrow v_D(\xi_p)=3 .             \tag{3}
 $$
 The integer on the right is independent of $p$. The quantity being valued is a globally defined algebraic number with the complete old projection.
 
