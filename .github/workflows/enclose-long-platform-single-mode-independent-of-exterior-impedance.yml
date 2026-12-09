@@ -1,36 +1,27 @@
-name: Certify the new broad reciprocal slope shoulder and the unchanged complete suffix
+name: Enclose a closed reference with a free cylindrical waist and an exact polar mode
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-physical-reciprocal-early-shoulder-and-unchanged-ninth-layer.json
+      - topics/visible-flex-new-mechanism/computations/20261209-free-cylindrical-waist-and-an-inverse-designed-twofold-height.json
 permissions:
   contents: read
-  actions: read
 jobs:
-  directed:
+  whole:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_reciprocal_slope_shoulder_with_bounded_normalized_meridian_acceleration.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_wide_physical_early_ridge_before_the_unchanged_ninth_morse_filter_section.py
-            /topics/visible-flex-new-mechanism/computations/20261209-physical-reciprocal-early-shoulder-and-unchanged-ninth-layer.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48382407509
-          name: real-intermediate-cap-circle-prices
-          path: saved-weighted
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py
+            /topics/visible-flex-new-mechanism/computations/20261209-free-cylindrical-waist-and-an-inverse-designed-twofold-height.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: python-flint==0.8.0
-          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_reciprocal_slope_shoulder_with_bounded_normalized_meridian_acceleration.py topics/visible-flex-new-mechanism/computations/20261209-physical-reciprocal-early-shoulder-and-unchanged-ninth-layer.json report
-      - if: always()
-        uses: actions/upload-artifact@v4
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py topics/visible-flex-new-mechanism/computations/20261209-free-cylindrical-waist-and-an-inverse-designed-twofold-height.json report
+      - uses: actions/upload-artifact@v4
         with:
-          name: broad-reciprocal-shoulder-and-retained-suffix
+          name: closed-free-waist-and-exact-polar-mode
           path: report/
