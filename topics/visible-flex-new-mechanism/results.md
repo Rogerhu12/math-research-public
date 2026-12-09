@@ -44,3 +44,5 @@
 
 - [新逆材钟实体跨时共同谱及真实滚球](results/R940-a-new-affine-and-local-world-step-after-material-relabeling-moves-the-true-cross-phase-metric-floor-on-the-composed-closed-torus.md)，121时最大log .139806333；当前真实母继承的初径/同末双宏已严，123个真焦过。
 - [球面与欧氏两共同度量的整环面投影刚性](results/R940-stereographic-images-of-flat-spherical-tori-cannot-form-a-nonrigid-continuous-Euclidean-isometric-movie-even-with-moving-projection-centres-and-scales.md)，覆盖非Hopf平坦圆球环面和任指定成比例球面度量。
+
+- [The whole-convex-hull and the full initial diameter](results/R940-the-complete-nonlinear-convex-hull-bound-reduces-the-same-initial-torus-diameter-to-2-632816509409.md). The complete unchanged initial torus has $D_0\le2.632816509409$. The [explicitly rescaled registered world](results/R940-the-exact-time-dependent-similarity-and-common-metric-scale-on-a-registered-closed-movie-are-determined-by-four-scalar-inequalities.md) has directed endpoint motion above $.30309097986D_0$ for both orthogonal signs and absolute unmarked motion above $.07198851710$.
