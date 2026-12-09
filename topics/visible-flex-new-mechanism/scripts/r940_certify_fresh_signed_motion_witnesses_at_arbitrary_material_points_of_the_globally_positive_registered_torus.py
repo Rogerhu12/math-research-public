@@ -75,14 +75,20 @@ def choose(x,y,w,sign):
 
 def main():
     ctx.prec=194;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
-    K,ts,g,_=load_world();from scipy.spatial.distance import cdist
+    K,ts,g,_=load_world();which='spatial quadratic eighth';pr=g['proof']
+    qstep=p/'true_off_knot_physical_update_on_the_actual_quadratic_registered_torus.json'
+    wstep=p/'actual_full_spatial_torus_response_and_finite_geometry_guarded_spectral_steps.json'
+    if qstep.exists() or wstep.exists():
+        if qstep.exists() and wstep.exists():raise ArithmeticError('select one physical successor')
+        from registered_torus_changed_physical_proof import accepted
+        K,_,_,pr,which=accepted()
     old=points((25,29));q=np.vstack((old,points((43,51),.413),points((37,45),.769)))
     ends=[Endpoint(K,g,e) for e in (0,-1)];ys=[]
     for e,t in ((0,0.),(-1,1.)):
         z,_=material(q,t,g);X=Basis(z,*SH,0).jets(K[e]/DEN)[:,0];b=g['maps']['centers'][e]/int(g['maps']['denominator'])
         w=1-2*(X@b)+(b@b)*(X*X).sum(1)
         ys.append((X-np.sum(X*X,axis=1)[:,None]*b)/w[:,None])
-    pr=g['proof'];sl,su=map(arb,pr['relative_scales']);D=arb(pr['raw_diameter']);Y=[ys[0],float(((sl+su)/2).mid())*ys[1]]
+    sl,su=map(arb,pr['relative_scales']);D=arb(pr['raw_diameter']);Y=[ys[0],float(((sl+su)/2).mid())*ys[1]]
     records=[]
     for s,prev in zip((1,-1),pr['signed']):
         w=np.zeros(len(q));w[prev['labels']]=prev['weights'];w=choose(*Y,w,s)
@@ -96,5 +102,5 @@ def main():
         low=(v.sqrt()/D).lower();records.append(dict(sign=s,lower=str(low),labels=q[ids].tolist(),weights=ww.tolist(),old=prev['lower']))
         print('true fresh anchored-chart marks',s,len(ids),str(low),prev['lower'],flush=True)
     report(o,'new_arbitrary_registered_material_points_and_exact_two_sign_motion_witnesses.json',
-        dict(labels_in_search=len(q),chart_layers=g['selected_layers'],world='spatial quadratic eighth',diameter=pr['initial_physical_diameter'],signed=records))
+        dict(labels_in_search=len(q),chart_layers=g['selected_layers'],world=which,diameter=pr['initial_physical_diameter'],signed=records))
 if __name__=='__main__':main()
