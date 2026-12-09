@@ -39,3 +39,9 @@ R1463 源 475bc5b894b47b56a53f3852a35c4a203bb539e7 / blob 8f625aec30188a0c681d7c
 - $\pi_{-2}$ 原好5关系中标准角的八对已由真2/3/5局部计算确定；五个新证书补齐其余秩零项。完整非平研究角和实际单位掩码尚须与原中心条件同用，不得用 $a_5=0$ 删掉非平立方投影。
 
 小文本HANDOFF更新曾遇API409，立即尝试原生rebase仍报环境不可用，复读未变blob后正常重试成功。最新实际同步以本页Actions回执为准；不用API读取或CI的checkout冒称完成了git pull。
+
+### R1456补证：五个剩余原比较曲线的精确秩零与正中央值
+
+仅对此前未证的E−160、E180、E25000、E20000、E200在Actions运行锁定的两降和整数区间程序：五者上下界均[0,0]且 primitive L(E,1)严格正，已逐字核完整job及全部输入输出hash。补实原对称行E−160/E180两中央项，同时补齐新好5关系所需的三对秩零参考；旧已证曲线未重算。此结论只支付固定原输入的秩与非零质量，没有给研究素数上的原对数非零。[完整证明](results/R1456-two-centered-conditional-logarithms-of-one-nonzero-mass-three-division-translate.md)。
+
+实际同步：2026-12-09 01:15:06 UTC，Actions run 48203164362 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9c5a9ae1ea201d479326aa646d86a3ec349e846**；相对前次已读提交，根 README 与本课题 README diff 均为空。
