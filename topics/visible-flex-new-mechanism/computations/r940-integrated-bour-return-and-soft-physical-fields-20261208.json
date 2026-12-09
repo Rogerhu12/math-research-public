@@ -839,7 +839,7 @@
     ],
     "stable_terminal_curvature_cells.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_continue_only_the_remaining_actual_terminal_parallel_curvature_cells_with_stable_independently_differentiated_bernstein_jets.py",
-      "191f18ba31a61d170ae062e1520e1aecf478faf9"
+      "cdec7223d6a24baacbb3d840022bf12f3be67d75"
     ],
     "whole_critical_sections.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_check_both_signed_principal_radii_on_the_entire_two_nearly_active_curvature_slices_with_their_directed_true_areas.py",
@@ -893,10 +893,6 @@
       "aad7cd1605e8a56b4385ea47c36c0a89cdd5d7fe32915a04190641fd60d4b4db"
     ],
     [
-      16268901659,
-      "f2234d1f9296c357576e5f91a4cfe4d19ddb2cd35726e0efe8bf2d29ead45a58"
-    ],
-    [
       16270105925,
       "8e03c20a1cfca9dd0cfc95d2ae1fdfc7acb8bcc1f71453ae746d28c8651a0b95"
     ]
@@ -913,7 +909,7 @@
     "accurate_real_area_and_certified_surviving_focal_and_ball_ratios_on_actual_positive_pairs.json",
     "true_area_preserving_parallel_torus_schedule_and_one_positive_common_density.npz",
     "complete-terminal-physical-integrals.txt",
-    "actual-whole-terminal-parallel-regularity-and-focal-ratios.json",
+    "complete-terminal-parallel-regularity-across-every-actual-cell.json",
     "remaining-focused-terminal-cells-at-the-signed-parallel-thresholds.txt"
   ]
 }
