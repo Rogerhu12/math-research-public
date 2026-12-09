@@ -250,3 +250,34 @@ $$
 The northern angular source upper for the negative ray is .151487. Adding the comparison charges in the table leaves zero in both paid intervals. These measurements consequently give no sign certificate for the new Schur block.
 
 [Principal comparison source](r508_physical_material_integral/r633_closed_principal_operator_prices.py) at `36dd153c88e1f3744fcfea39b51b78695947708e`, workflow commit `0c3c50aa9a73b00a24ba942959463e4814b82a52`. Run `48384778392`, job `148592139944`, artifact `16325292195`. ZIP SHA256 `e211721cfcc9cb99ca58cf8f33e995c042365b59ebc09a1d9ae0acb21efe7791`, member `all-principal-closed-responses.json` SHA256 `d814411eb9fec39761c041ab0b36cf96ae0bc3d093362c3093104b5f337a5ff0`. The actual pull at 19:21:05.050857472 UTC read `46185a1076d9d5492ef4020ff9a834a76476ae0c`, root rule blob `b9484a599d60e395cafa7258690df32bca330fc2` and topic rule blob `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
+
+## The signed physical field differences on the original 4119 material elements
+
+On each physical element project both the height and its radial derivative onto temporal Legendre orders zero through six and angular material orders zero through 512, with basis \(1,\sqrt2\cos(3j\theta)\). The two projections are evaluated independently. The radial and angular derivatives in this calculation are the physical derivatives in the original weak form. On the common refinement of the native waveform, the closed quintic wings, the two root collars and the 4120 original nodes, the squared physical height has degree at most 14 in time. Its products with each retained Legendre test have degree at most 13. Twelve-point Gauss integrates all these polynomials. Include synthesis, Gauss location, positive energy summation and the binary32 storage error in each projected norm. Subtract the square of a directed lower bound for the projected norm from a directed upper bound for the full energy to bound the orthogonal remainder. The archive also records the low angular modes' time remainder and the high angular remainder separately.
+
+For every one of the four low responses, its height has the original seven time shapes and at most 355 material modes. It lies in the projected space, as do its two first derivatives with the corresponding scalar or sine basis. Thus the squared norm of each full difference is bounded by the squared norm of its signed projection difference, enlarged for arithmetic, plus the squared norm of the high field's orthogonal remainder. Both complete spherical high fields are included through their original root bridges and both positive wings. The maximum actual Fourier count was 4145 in both directions. The south-to-north and north-to-south computations used 17727 and 22755 positive-length material panels, respectively.
+
+In \(K'\) use the same coefficient difference on the same three fields, in either order
+\[
+ -\delta B(H-X,Y)-\delta B(H,X),\qquad
+ -\delta B(H-Y,X)-\delta B(H,Y).
+\]
+Bound each ordering across both hemispheres before intersecting. Keep the whole weak Gauss multiplier, the regular potential, the native 709-symbol compression, the external polar forms and the six original physical rows with their previous signs. For each residual \(r\) or \(s\), use the projected full difference before taking the ordinary and radial-complement dual norms. The extent of the primitive measurement on the radial complement remains the one in the preceding sections.
+
+The resulting normalized physical trial satisfies
+\[
+ .000188842536866<K'_+<.000212798626287,\qquad
+ -.002345860323312<K'_-<-.000590156542165 .
+\]
+Both use the same meridian responses \(X,Y\) as the complete residuals in the table. Entries bound both forward and transposed directions. Only the last column includes division by the squared ray norm.
+
+| Reserve and ray | Complete ordinary dual upper | Radial derivative dual upper | Normalized scalar fee upper |
+|---|---:|---:|---:|
+| \(4.79154174\,10^{-10},+\) | .005641541 | .000595858 | .000853995 |
+| \(4.79154174\,10^{-10},-\) | .108221760 | .000655127 | .009334181 |
+| \(2.43\,10^{-10},+\) | .005781056 | .000595858 | .000855254 |
+| \(2.43\,10^{-10},-\) | .109280214 | .000655127 | .009499731 |
+
+The scalar fee is \((O^2+18(1+1/.065)Z^2/.0998)/|w|^2\). At the larger reserve, the northern angular slots of the ordinary dual alone cost up to .004132453 and .102085005 on the positive and negative rays, respectively. At both reserves the scalar fee can consume the corresponding strict trial margin. The signs established here concern \(K'\); the sign of the physical Schur complement for the new smooth pair still requires the unresolved scalar reaction and the complete bordered correction.
+
+Projection/source commit `5c23310baa066dda4762029edb50b5fb8cd383c3` and workflow commit `e158bc80664c4e3b3fc4243d3346a07ebafc506e`. Run `48399009251`, south-to-north job `148643211936`, north-to-south job `148643211264`, joint job `148650716793`. Projection artifacts `16331642796` and `16334135492` have member SHA256 `760f53ad9937286e0f81279f7b3a1a0e068f2c5db0a84a8afc1c659a8f44b59d` and `fbfe9d15ee4c89a819fa94b0c6abf7a910c276167b83dd51aa20835b9b35631c`. The full contraction is artifact `16332313486`, ZIP SHA256 `654ca79629362e820192c8eb9acc62ddb674be0692a88a7f9e954796d9b78fac`, member `signed-physical-combination-prices.json` with SHA256 `c6b07cc5c846268b4128997e0dff97ff1f189c776327c36dd3e62e627e1f618b`. Actual pulls were 20:33:32.250465915 and 20:33:39.105670404 UTC at `6d7dc27075e2b2d2ff16eee2c14debef810ecb05`, followed by 20:44:37.210037620 UTC at `78f84f30d178f2b434943fa1387fbd6033eddf30`. All three read root README `b9484a599d60e395cafa7258690df32bca330fc2` and topic README `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. [Full material projections](r508_physical_material_integral/r633_full_closed_field_projections.py) · [Paired physical comparison](r508_physical_material_integral/r633_signed_closed_combinations.py)

@@ -1,0 +1,72 @@
+name: Enclose the two compact signed material multipliers
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r633-compact-material-profile.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  compact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Pull actual main and check both rule files
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48211534546
+          artifact-ids: '16242140711'
+          path: ${{ runner.temp }}/source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          artifact-ids: '16225684784'
+          path: ${{ runner.temp }}/geometry
+      - name: Enclose the two reference multipliers on every compact panel
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          python -m py_compile "$PHYS/r633_compact_principal_profile.py"
+          bank=$(find "$p/source" -path '*/material-eight-shard-11-47927124421/rows.bin')
+          clock=$(find "$p/source" -name all-clock.ndjson)
+          geometry=$(find "$p/geometry" -name full-material-coefficient-budgets.json.gz)
+          mkdir -p "$p/out"
+          python -u "$PHYS/r633_compact_principal_profile.py" "$bank" "$clock" "$geometry" "$p/out/compact-material-profile.npz" | tee "$p/out/compact-material-profile.log"
+          cp "$p/bk-rules/"*.jsonl "$p/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compact-signed-material-profile-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7

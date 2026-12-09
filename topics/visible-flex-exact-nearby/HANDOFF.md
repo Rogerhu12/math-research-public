@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-09T20:37:13.214505+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-09T20:58:43.586450+00:00。未完成，继续闭题。**
 [完整20:33交接](https://github.com/Rogerhu12/math-research-public/blob/e158bc80664c4e3b3fc4243d3346a07ebafc506e/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保已证结论、原输入/失败及递归历史，9822B、blob82e6cd0c774648c2922badc415da3efa29ecba17。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[实际台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)保收据；科学源/证明和旧状态全文均保Git历史。
 
 ## 验收、规矩、真正同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。小极盘/孤立点不合，全部门须同族。
 每结论即推；≥每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；CAS全停，实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行。串行写窗，不因故障/阶段结果/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。20:37 native pull记录见台账。本笔首次外部CAS后已立即重拉：真实pure148654330640于20:49:53.196053Z@edf195c0c138b5e4dfba78b7315aee33f5687702，两规原同；余163810B，后笔另计。下次≤21:49 UTC。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root真正native partial pull/rebase最新 **2026-12-09T20:58:43.586450+00:00@49258dae403bbc28fb3ac3aac70b2861c4366d55**（origin/main；local 49258dae403bbc28fb3ac3aac70b2861c4366d55），两规原同；下次≤21:58 UTC。
 20:02已重建真正partial clone；四份旧execution全记录以a32accec固定Git对象索引，未动科学源/输入/证明，当前树净省186034B（不含新增台账）；读法及各SHA在索引。
 
 
@@ -33,7 +33,7 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 [同原两测试/全状态](notes/2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md)5de0c73f、最新1089fcda：¼R623强源实过，a<2940016.551、旧p<.034803794、|Sξ|>.00547921447066；产品逆<5.495434e8/held<5.499637e8。指定原Gauss whole unheld<7.104796e−10、held<7.158933e−10；不要换源定义。
 两个完整q的H1投影<5.078041e−10，非38..46整带；q主能量257..354、Gram≥57.19330967I。原W联合||DΠ6u||²_W+β^-1||(Zu)′||²≤(Γr+Aγcr)²，β2955.1410513、Γr6.035906e−14、Aγ.068610431、cr2.241002e−20；未知Z′<3.281192e−12，校准后unheld<3.299828e−12/held<8.713446e−12。3035/3080不在held3142..3158。
 全局4×4实run48375981939/j148560696652/art16320791449，源f3bc872e，含4118jumps/metric/polar的两q二次价5.981878e−14/5.653053e−14，规范后7.441841e−15/7.226433e−15；仍未达原2.6e−18门，不重复旧W/Z对角结论。
-**c=1e−6新两面48片run48370656076仍真算**，位移2.13e−6、maxparallel6；源c55c4ec0/reader e249301b/wf50ff4e56，原默认不动。20:17实33/48工件（24lower+9upper），30条分页非全48。未获新gap；只s=c时rank2结论能作全补逆，s>c须另补有限块。
+**c=1e−6新两面48片run48370656076仍真算**，位移2.13e−6、maxparallel6；源c55c4ec0/reader e249301b/wf50ff4e56，原默认不动。20:53实43/48工件（24lower+19upper），30条分页非全48。未获新gap；只s=c时rank2结论能作全补逆，s>c须另补有限块。
 
 ## 完整局部弱测试与非线性
 
@@ -50,5 +50,5 @@ run48363699877/art16314263268完整收据及真帽/mean/双mixed/参数gauge pha
 新3930格/共同root二次jet、完整四区40726a23/a2fc2f6b保全内部/双袖/两正翼/真帽；Poisson Gram、全ordered和typed/raw齐。五强带全八槽数值存上链完整H及同场正式，不以弱界代强门。
 [同场原测试账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)最新 **32bb8044** 保高/低六真行、四BK、所有P6外节点及Z。旧弱S7af1e410/source f28ee742/y e3f616e5不能转赋。新H1F/R<92.507816/47.565897；低ZX小不消高ZH。
 K=G−CX−YF+YJX/πpβγ/phase已成48369882676；全P6 W Riesz 48375851391/art16322205644参考残余<2e−7/1.656e−6，旧普通77.99237/106.19576，主北3152/3154及南1695，Z .000605861/.000668401。两ray旧K′和完整账见20:33归档。
-全weakN实际run48380093260已把ordinary降至.366737/.606436；新全主部源36dd153c/wf0c3c50aa由native逐笔推成。run48384778392/j148592139944已成，amp亲读19:21:05.050857472Z@46185a10双规原同，普通进一步<.047381198/.164212581、Z<.000596643/.000656334，K′+∈(.000162026275,.000239614889)、负∈(−.003311724719,.000375707853)。完整scalar仍不闭，继续真H#−X/Y有号合流与低场角费；全weakN是未投影N_A，原四物理边/phase/帽全保。
+真闭C²两场及四回代已用全谱同场相减；[三次实际pull与完整正式](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)。run48399009251/art16332313486原K′正>.000188842536866、负<−.000590156542165；ρA ordinary<.005641541/.108221760，Z<.000595858/.000655127；归一总价.000853995/.009334181仍超，真S未闭。下一原紧支d₁″有号及两turn元Z实际补场，六行/全角whole N_A/真帽保。
 原R628全512+3607/33043叶/原R596全集/八槽<.000999135335已成，15输入续art16291076064。R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102；R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector仅原强域。最后必须同一完整raw零/固定g全时精确族，不以局部块或近似残差收尾。
