@@ -113,3 +113,5 @@
 2026-12-09 16:30:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1545补证：固定 unary 截面的全曲率递推与惰性角的全部倍数。同一全局 u_k 在普通和惰性处分别满足全阶 u_{n+p}=a_p u_{n+1} 与 u_{n+p+1}=dκ(n+1)u_n。剥去第一个非整 sigma 项并证明统一收敛半径，构造整 restricted interpolation N_p(X)，精确读取每个 u_{a(p+1)}；保留指定 tame 角而不以邻角非零替代。完整源稿已逐字收录正式证明。
 
 2026-12-09 16:30:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1545补证：惰性原判据的整差分方程。从原各层有限平坦 graph 系数和完整 norm-one theta 乘子推出唯一候选 (T-1)F=λU_μ；同时保留所有 ξ≠1 的真实修正。在通常主群无限时证明 N_p(X)∈pX O〈X〉，故 N_p(0)=0，并给出第二位真实系数同余。完整源稿已逐字收录正式证明。
+
+2026-12-09 16:30:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1545补证：单个惰性 unary 期间与每层原 Hamilton 壳的完整 content。证明 T-1 在 μ_{p+1} 不变整 formal line 上为到 sB 的同构，无条件得到唯一整 F_*；非零 torsion 轨均值由真实 primitive 稳定子相位自动消失，只有 B=O 项留下。于是 J_p^in=F_*(0)=-2N_p(0)/b 精确等于原 signed 期间，并有每层 min(2m,content H_m)=min(2m,m+v_p J_p^in)。N_p(0)非零与整个 usual p主群有限双向等价，跨素数无限性尚待证明。完整源稿已逐字收录正式证明。

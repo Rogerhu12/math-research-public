@@ -27,3 +27,9 @@
 从原各层有限平坦 graph 系数和完整 norm-one theta 乘子推出唯一候选 (T-1)F=λU_μ；同时保留所有 ξ≠1 的真实修正。在通常主群无限时证明 N_p(X)∈pX O〈X〉，故 N_p(0)=0，并给出第二位真实系数同余。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
 
 实际同步：2026-12-09 16:30:38 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17529b5b7ab59a2d4904c4800dbca7f0bae91889**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1545补证：单个惰性 unary 期间与每层原 Hamilton 壳的完整 content
+
+证明 T-1 在 μ_{p+1} 不变整 formal line 上为到 sB 的同构，无条件得到唯一整 F_*；非零 torsion 轨均值由真实 primitive 稳定子相位自动消失，只有 B=O 项留下。于是 J_p^in=F_*(0)=-2N_p(0)/b 精确等于原 signed 期间，并有每层 min(2m,content H_m)=min(2m,m+v_p J_p^in)。N_p(0)非零与整个 usual p主群有限双向等价，跨素数无限性尚待证明。[完整证明](results/R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md)。
+
+实际同步：2026-12-09 16:30:41 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9e43b2255db3bdd9f0a8406ea5ea9945f1e8b6b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
