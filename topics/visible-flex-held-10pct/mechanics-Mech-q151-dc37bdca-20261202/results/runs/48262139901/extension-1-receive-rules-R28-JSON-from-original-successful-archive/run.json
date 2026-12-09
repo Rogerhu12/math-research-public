@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "receive-rules-R28-JSON-from-original-successful-archive",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/receive_R28_rules_JSON_from_the_original_completed_pull_4f20805d.json",
+      "--plan-sha256",
+      "70fcaf8ea6aa91f463b17dff8c59eacc211287bb9ad5e0bdfdd458b99c55f985",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "receive-rules-R28-JSON-from-original-successful-archive",
+    "script": "receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1761, "sha256": "d859e90529642433eda5d29fc0d3f19ebc7721599be7bcd3a979df170f3779ae"},
+    "original_R28_reader/W1_native_material_capture/capture.json": {"bytes": 1393, "sha256": "5fd27a2ba247f04367bfb56f58688635d1d4631af33ba324e566539b82bb9d34"},
+    "original_R28_reader/rules.json": {"bytes": 1548, "sha256": "ad582a1f02a245ac14cb19aeb584edda0379b0c3d0fce1ea22229d954547308e"},
+    "received_original_completed_job_JSON_members.json": {"bytes": 2817, "sha256": "f1715656aec90ae2ebc16c2face50877a23d06f1edecbd0e1111badad856be61"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "e811b6bc0f7a518172ae5e6e74abe86c04b1ee2767d1e2390f23e662fa060b12",
+  "run_id": "48262139901",
+  "script_sha256": "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "2bba29b06e6676dbc8d5e3ad7a2a113e1ffca84f"
+}
