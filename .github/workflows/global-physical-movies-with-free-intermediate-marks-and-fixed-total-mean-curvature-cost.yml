@@ -1,4 +1,4 @@
-name: Global cubic return on the certified three-mode meridian
+name: Recover both normal steering budgets and solve full cubic physical fields
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        level: [0]
+        level: [0,1,2,3]
     env:
       LEVEL: ${{ matrix.level }}
       GH_TOKEN: ${{ github.token }}
@@ -30,7 +30,7 @@ jobs:
           cd "$RUNNER_TEMP"
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          for p in ["fba218aeb7af2c2b1d28b38367624b38d7e7ce79","d7b9f14ab69157901525959a64417f07ea56ec7f"]:
+          for p in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","44947cac04c58535505bb18626579bff4b55dbd6","80ddd3626f109ff6e79a76fd7f9a71d073e693fb","e519aaaf847ee3099ad68b170481c28d5b737b99","fba218aeb7af2c2b1d28b38367624b38d7e7ce79","d7b9f14ab69157901525959a64417f07ea56ec7f","7a28f3294e371fb2619b0bf3d475407f351740d1","de6a1a48deae0317c9b916b7436ae6b9b3259b35"]:
               b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
               assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
               for n,s in json.loads(b)['files'].items():
@@ -38,4 +38,10 @@ jobs:
                       assert pathlib.Path(n).name==n
                       pathlib.Path(n).write_text(s)
           PY
-          node --max-old-space-size=6750 r1485_artifact_third_fields_and_pole_tests.js
+          node --max-old-space-size=6750 r1485_longitude_recovery_and_cubic_cold.js "$LEVEL"
+
+      - uses: actions/upload-artifact@v4
+        if: matrix.level == 3
+        with:
+          name: rooted-physical-cubic-search
+          path: ${{ runner.temp }}/rooted-physical-cubic-search.json
