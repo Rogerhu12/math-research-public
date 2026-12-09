@@ -1,3 +1,4 @@
+# New read-only pull run after prior run attempt 50 reported startup_failure with no jobs.
 name: Exact nearby actual pull rules and current capacity
 on:
   push:
