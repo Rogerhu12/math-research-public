@@ -1,5 +1,5 @@
 {
-  "entry": "common_invariant_step.py",
+  "entry": "positive_wave_first.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -572,13 +572,17 @@
     "common_invariant_step.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_release_three_common_intrinsic_torus_invariants_and_the_true_initial_diameter_with_separate_local_shape_step_lengths_at_all_actual_times.py",
       "afadd9bf1946b4f3a4755476969cd5cbe0413a33"
+    ],
+    "positive_wave_first.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pay_the_physical_harmonic_distribution_defect_directly_inside_the_true_two_sided_metric_cones_and_the_open_common_period_window.py",
+      "e6c88e21194b7d33ed64229b982d0b8f5bae2b34"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Change the common periods, area, true diameter and separate physical time factors against the reconstructed held torus spectrum",
+  "subject": "Drive the actual positive torus measure mismatch downward with physical changes under the restored full held spectral and geometric constraints",
   "additional_previous": [
     [
       16179384245,
