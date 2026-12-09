@@ -41,3 +41,11 @@ R1463：源84cb449e769519930a1e3056d6512c0854685c2d / blob904164d0ea09070533b107
 在π−2原(−8,−32)线上用q=1+2j逐项给2处五系数、3处真四轴两线、5处五个非平角色，完整50项保实际逆Möbius、父项及后复合μ6角投影。八个原直项中正规化子j的绝对符号使两对称项与两逆向项精确相消，只留2倍原E−200项及两对已证秩零的固定参考对数；完整六邻零和同时搬动2、3，不能当固定原行的零和。五曲证书补齐所有参考中心，但非零质量仍未强迫原目标首导非零。[完整证明](results/R1465-the-fifty-norm-five-terms-and-three-original-projective-logarithms.md)。
 
 实际同步：2026-12-09 01:37:33 UTC，Actions run 48206380221 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c0d3836ea87f6fbc75eef8b41aa6157259d1009b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1465实拉取核验与新输入（2026-12-09 01:48 UTC）
+
+R1465正式推送23593ea880e311eed011e234b3d08f2ae93207ba；根已读run48206380221/job147971207891的完整日志，01:37:33实际部分克隆pull到c0d3836ea87f6fbc75eef8b41aa6157259d1009b，两README diff为空；下次实同步期限更新为02:37:33。其正式全文逐源核对，原有50项及相位不改。open已更新2f0d5d1c94901d5db8704a44845294f055ebe931，GAPS在一次409后立即尝试原生pull仍环境不可用，重新读同blob再正常更新c5d3ab675f29e29048235726aa4143ad84a6d445。
+
+待登记两个已全核新源：split old/new 52872c56eddc78dfec8f6813e80e333c33168185/blob8b8d738aebf439b4910cf5fa7cc6702ff2460e8b（16128B SHA256 1bf1c6a852a2d0b7acc852f201fc1413613a8f6400e9952ee2bd96c0809c670e），给整个fixed旧空间O(√Nτ/ℓ)及固定Hecke多项式后精确ℓ-new单位，原CM通道仍被P(0)=0消掉，非原导数证明。十三根表 f371efd378b6eb1f038f4e720b9d570c37ed9bcf/blob0bb7219c3408ccbe0e974499ca64572c1697695e（17605B SHA256 1ac175b30b0b265a5bfdee18df510c6136a5d881584ce0d4c0eba5a99b02629a），真正π−48唯一三进泛函与全部十四邻，原b₂的λ边质量为−原a₂质量/12。源末明确证明对应非零对数和的原primitive J逐角色相消，不当原ranktwo非零。
+
+十三数学仅Actions：script a102d6ed82159fff589664c41e9260ab483d62b6/blob7c0a0e1209b0dfc9c51197754ebe3f0a7ead5448，workflow头db5f9bb7fa0f1a6ddbc43713a38900ae663ce18a；run48206964569/job147973183054完整源和完整日志已逐字读，原根(6ω,0)、14项和−7倍原根、每实际格12个一致右生成元及全部投影核验成功。audit正写原13向量δ-even的真实傅里叶/三个新有理sextic包补证；global与lit继续原坏条件对单项的闭合。当前主目标未完成，继续工作。
