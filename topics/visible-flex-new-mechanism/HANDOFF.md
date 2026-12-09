@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于03:52:13真双bootstrap/README核验success，03:52:14才退旧48188362906（已cancelled）。新每20min真双partial pull，320min从03:52:14至约**09:12 UTC**，**12-09 08:40 UTC前续**；新实际成功才退旧，不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复且根README同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。计数沿真git差量，无旧科学重跑。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。历次App故障及#57–64恢复见log与完整H归档。#65末在途04:18:54，根04:30:55后唯一探恢复，根README同，原生双pull始终继续。#66末在途05:17:39，根05:29:50唯一探恢复；#67末在途06:19:44，根06:31:53唯一探恢复，根README均同；再403全组停≥12min、根唯一探。H<10KB/open<30KB、global专责全局。无损整理详见log及art16208682874：1175旧JSON仅紧排、42章旧文分卷，原数全保；真pull--rebase推6043c054，此前题树194016761B；最新metadata原生48236963113/J148074328261于05:33:59UTC核c8da8a3f题树198529423B/17228文件，余1470577B。新7–8日JSON维护48237467055/J148076008171/art16253345720实际紧排329份，所有词法/数值全保，净回收685313B；真实pull/NFF重接后推7e31f449，当时题树197878420B，<200MB。双pull配置受保护，skip-ci零旧科学重触。计数沿真git差量，无旧科学重跑。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
@@ -19,7 +19,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [此前完整H](notes/2026-12-09-handoff-before-the-actual-thirty-nine-interior-core-cells.md)沿链保留全部源/配置/工件与退役路线；Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧管/双宏不迁新物。
 
-[51物/84层实际](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)48231662050/J148056740634/art16254266334，配对d0e15aa1+85df7ac7/state2350418e；D9.508514630495597/r.9508514630495598。五新步后409560旧bank焦.999471过，但1098768独立Gram.12198827/焦1.00240594仍失败；永久25304足。第六方向全部α因Gram不降被拒，6锥均MaxTime、60→32迭代，非最优。后继48238514602已只接此实际配对加+.1ΔD，全旧门不减，新761×1543+.731，待回；旧方向不重算。
+[51物/84层实际](notes/2026-12-09-the-actual-fifty-first-world-and-eighty-four-comparison-layers.md)48231662050/J148056740634/art16254266334，配对d0e15aa1+85df7ac7/state2350418e；D9.508514630495597/r.9508514630495598。五新步后409560旧bank焦.999471过，但1098768独立Gram.12198827/焦1.00240594仍失败；永久25304足。第六方向全部α因Gram不降被拒，6锥均MaxTime、60→32迭代，非最优。后继48238514602已只接此实际配对加+.1ΔD，全旧门不减，新761×1543+.731，待回；旧方向不重算。[长锥后继](notes/2026-12-09-only-the-actual-returned-diameter-world-enters-longer-new-cone-solves.md)只候48238514602真正新父，1200s/锥、四步/3900s入口，旧全部门保留。
 
 真弧长冻结芯48213277418/art16241956811，位置3e8d96dc、入口零二喷；自然m=IIxz。固定材料六喷桥、可达区间权及梯度续延已证；真肩可续.45、r/s<303，旧全肩焦b2924aef直接引用。[整真硬区直径](results/R940-the-normal-frame-column-bounds-the-entire-true-Cauchy-hard-region-diameter.md)用V_z和已证M303接Γ缓存全角半径，bbd/928/54bd均无目标job；现将未付半径任务接入已完成的core桥宿主，三旧trigger均核无目标才算，旧积分不重跑；不重PDE、不迁当前舍入物或外帽。有限点/表的正残差和原区间包裹失败沿H链保留，非完成证。
 
