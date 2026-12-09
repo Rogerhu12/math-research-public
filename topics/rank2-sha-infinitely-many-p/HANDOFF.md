@@ -28,7 +28,11 @@ R1490正式提交 af4671d58a7c3377bd4e87699d733d556ca3425c、R1491正式提交 5
 
 05:43:38 UTC原生终端实际重试在执行前报环境不可用，不记成成功pull；工作树仍为 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717。仍通过已授权的小文本源稿及Actions实际部分克隆/pull/rebase/正常push继续，环境恢复后补原生同步。私有QUEUE于05:58:11 UTC回读 blob a3b0a2a8ed8cb895202efd3b95a6ae4ab51dd5f2，本课题保持“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”。
 
-待登记源 9bc79f39fb4a98d5c9c22a72f1f281d13ecb8482 / 75375eed271ecbe08fbe74b24b44a533df195d86 为惯性混合高度与signed Bockstein合稿，26607B；两peer已全文通过，root正在核原始BKO、AH-II与Nekovář。其结论是每个适用惯p的原首导与通常有限性双向判据，仍须无穷p非零。普通方向正在支付真实Igusa塔作用、固定有限CM分支闭包与原两变量条件零的保持；惯性方向继续实际global椭圆单位派生类及标记相对扩张比较。尚未支付的作用、相位、非零均不作为已证结论。
+R1493已完成四人全文审与原始BKO/AH-II/Nekovář核读：正式提交1771d384ab87321d19c142715bdd9be53085327d，正式blob26f816302e3e92c7004cd6f2aa43ef6a0ebac4a7，全文与26607B源稿逐字匹配，只有登记脚本相对链接调整。root在06:37:53 UTC回读run48242284543/job148092031638完整日志，正常push成功；实际06:15:32 pull及已读78b46b0eeaec52c6b557bc9c7137386cdd23d82d见下，两README diff空。06:18:58与06:29:26 API quota403期间持续离线手推，06:37:53恢复。
+
+下一源稿为真实Robert全局一次导数与原两点除域：5f1bbe737d6c205574b8ade2b67a78d1a2af2457 / 7f0138c679b3303f27a3ad7b9d81b8aa86610270，19185B，root及两peer已完整数学审，正做不可变全文确认。证明全局导数只在已知strict Mordell–Weil线上，并将其在每个有限层写成两个指定Robert单位根式；不以任意非零除点扩张替代原单位非幂。
+
+普通真Igusa/有限CM分支、全部条件质量零方向与径向shear刚性合稿46793B正在源窗保存，须全文独审后登记。它只约束同一完整raw表，不能把零传到任意旧态。惯性侧继续保原tame CM角色的标记polylog/Robert比较；裸Tate单位分量不能冒充E225分量。
 
 原主目标仍未完成；更新后的open/GAPS区分已付清的投影和剩余跨素数非零。继续实质证明，不等待用户回复。
 
