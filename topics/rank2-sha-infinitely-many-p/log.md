@@ -341,3 +341,5 @@
 2026-12-09 22:51:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：All sufficiently high characters of the fixed anticyclotomic tower, with the entire finite torsion trace。原q首导及Heegner点在固定Z_t塔每个充分高χ非零，CV真联合约化付全部Hilbert与有限torsion迹，余有限投影以固定Hasse因子排零；同χusual Selmer为点线、Sha主部零。阈值依p,q；同超奇中心另有d_F²t^(2a)/4≥p−1，未付底层χ1。完整源稿已逐字收录正式证明。
 
 2026-12-09 22:51:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1560补证：Supersingular divisor generation and full-depth derivatives at every sufficiently large study prime。Ihara–Prasad真实超奇差生成与q²图同色强近似，把同固定塔构造扩至E17和389a1每个充分大p、每个p^j和指定可容q；充分高χ的原q导有精确p^j阶。未将高角非零回传成原曲χ1通常主部有限。完整源稿已逐字收录正式证明。
+
+2026-12-09 22:51:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The genuinely unmarked norm-thirteen shell and its original and quadratic toric components。精确Actions模1009唯一原Q行证W(1,2δ)≠0及W(2,3)=−W(1,2δ)，未加flag的13壳=54w log_p3 log_p(16/3)恒非零。两行和为原Θ的−7−[τ]−[τ]⁻¹平移，差为13二次toric分量；新秩零曲E494325全Sha有限不代替原E225二阶非零。完整源稿已逐字收录正式证明。

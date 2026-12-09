@@ -15,3 +15,9 @@
 Ihara–Prasad真实超奇差生成与q²图同色强近似，把同固定塔构造扩至E17和389a1每个充分大p、每个p^j和指定可容q；充分高χ的原q导有精确p^j阶。未将高角非零回传成原曲χ1通常主部有限。[完整证明](results/R1560-bounded-degree-native-heegner-traces-and-saturated-cyclic-orbits-at-unbounded-primes.md)。
 
 实际同步：2026-12-09 22:51:15 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2001ccf0aba3bdb81ff463bae809f5d460dd85f4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1562补证：The genuinely unmarked norm-thirteen shell and its original and quadratic toric components
+
+精确Actions模1009唯一原Q行证W(1,2δ)≠0及W(2,3)=−W(1,2δ)，未加flag的13壳=54w log_p3 log_p(16/3)恒非零。两行和为原Θ的−7−[τ]−[τ]⁻¹平移，差为13二次toric分量；新秩零曲E494325全Sha有限不代替原E225二阶非零。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
+
+实际同步：2026-12-09 22:51:18 UTC，Actions run 48424497764 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **85d8f5c804ff5d5a5f24d46ec594bec907befcee**；相对前次已读提交，根 README 与本课题 README diff 均为空。
