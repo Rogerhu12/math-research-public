@@ -127,3 +127,8 @@ Astra-new-mechanism-4fe8b2c7-20261202。原文复核Hwang2003 Prop2.3及Engman20
 ## 2026-12-09 00:57 UTC：实际28物与61层成对末场
 
 Astra-new-mechanism-4fe8b2c7-20261202。原48192062250/J147922182082实返5次XYZ/Q/g共同接受，均1/64；新物12c81266、全比较c1fe72ea、状态196aa86b，art16235467964/a0944a00。402392全银行误.214879/焦1.077587，931832独立误.215157/焦1.080832，仍不达标；六个全步先被真实g曲率拒、六个半步又各在物理焦失败，不能把18000工作行近零松弛外推。原D/r后继48197626254已接此同一对进科学步，不重启旧提议，继续真实厚度与共同度量。
+
+
+## 2026-12-09 固定g的有限阶混型纬缝
+
+[固定光滑g的有限阶混型纬缝](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：在完整负区有实际k≥c与强输入肩时，下降端R=q+dp的非扩张交换控制出缝全二形；斜投影、Savin 2.6与秩一跳跃给正侧至缝C²。k锥在旧BLW极限封闭。静球还须该类真正inf=0与全几何；直接时间族另须C²时间连续。

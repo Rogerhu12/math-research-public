@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[固定光滑g的有限阶混型纬缝](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：在完整负区有实际k≥c与强输入肩时，下降端R=q+dp的非扩张交换控制出缝全二形；斜投影、Savin 2.6与秩一跳跃给正侧至缝C²。k锥在旧BLW极限封闭。静球还须该类真正inf=0与全几何；直接时间族另须C²时间连续。
+
 [精确弱极限的分区升级](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：正K区直接用Hornung–Velčić 2.1；有固定强肩、k≥c且强解扫全的负K圈条带可用两闭一形式的Lipschitz质量坐标作弱强唯一；有真实单侧连续二形时，非特征抛物缝自动相合。inf=0、材料紧性、缝迹与时间C²仍欠。
 
 [两最大内禀平盘的严格面积障碍](results/R940-the-maximal-intrinsically-flat-disks-in-the-two-thick-moving-spheres-have-different-areas-under-every-registration.md)：48199209111将原同面积厚球两端各平盘面积差封为>.65166428，任意重注册不能精确等距；未给1ppm下界。保留全管.82、同相双宏、两个真共同负肩和既有六步。下一输入须实改完整极盘/连接环。
