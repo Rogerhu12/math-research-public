@@ -15,3 +15,13 @@ root全文亲核；亲读Furiò–Lombardo v2 Th3.1完整局部证明并核Zywin
 本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：strict_four_support
+
+**R2119-a-strict-fourth-power-positive-support-bound-or-the-same-eisenstein-companion-at-twice-the-original-level**（已证明）：[完整证明](results/R2119-a-strict-fourth-power-positive-support-bound-or-the-same-eisenstein-companion-at-twice-the-original-level.md)。对同一原曲线 E/Q、[Δ]=[−3]、M=Q(√−3)，令 U 为 q≥5 处 v_q(j)>0 且 3∤v_q(j) 的平方自由支撑。若一条实际 j=0 曲线 A 在所有已达到的 M-Cartan 因子组成的整个 N 上满足 E[N]≅A[N]，则绝对有效 c₀,c>0 给 E[2N]≅同一 A[2N] 或 U≥c₀N^{4+c}；p|U 时 U/p≥c₀p^{(4+c)h−1}。两条真实2-division立方角色的乘商导子 U₊U₋=U，包括原 p 处由 R294 精确惯性支付；正 Rankin 系数与短 Eisenstein 理想和产生 q≤(20+U)^θ、θ<1/2 的真实 detector，潜在好或 Tate 两种约化均给 N²≤16q。同A分支的立方类恰为 [c₆±72s]（Δ=−3s²）。不要求根号、极点、ω(p+1) 或积分性限制；任意增长 U 和同A[2N] 的 G2 分支仍未排除。
+
+根逐项复核全文、R2086 完整理想和估计、旧 strict4 §3 的有效常数及 R294.4–6；global 与 auxiliary 独立全文核验。先固定 λ 再取 e，确保 θ<1/2；平均 A₀ 未当作 Euler 产品；Cauchy 逐素幂保留 ζ(2s) 因子；同一 A 和整个实际 N 条件不放宽。此为原问题的新必要条件，完成标准未达到。
+
+本次实际同步：run48167530304/job147959770960 actual git pull --rebase：公2026-12-09T01:13:48Z已读18f730efabb0045651c15a42a876d933c57ea34d，私2026-12-09T01:13:54Z已读a9942fccdaa7901aa58c8e0047becdee2144343d；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
