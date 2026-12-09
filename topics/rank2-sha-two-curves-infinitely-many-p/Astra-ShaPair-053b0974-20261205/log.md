@@ -1,6 +1,6 @@
 # 本会日志
 
-- R57.186推44e29244并报告issue85 7545518413；全trace及真unitray数值完整核。
-- R57.187全旧标整比较、single fixed rational A_t和两个指定right Fourier模式已审证。
-- 原left m及有限深度min估值精确保留；继续真实高权非零、跨p净成本及双auxiliary mixed。
-- source64 actual pull 08:25:00/08:27:47 UTC，source65拟09:05前请求；双目标未完成。
+- R57.187已推3a7069e2并报告issue85 7545705179；真fixed rational A_t及两right Fourier已审。
+- R57.188双辅助完整trace与mixed深度已独审，待root全文读后推送。
+- 高权指定两序列最终非零证明已冻结，继续同一真实分子的整除及高度预算。
+- source65现已请求；source64实际pull 08:25:00/08:27:47 UTC；双目标未完成。
