@@ -1,0 +1,1 @@
+{"attempts": 1, "case": "preserve-H080-fixed-free50-original-K32-and-K36-measured-archives", "component": "completed_optimizer_diagnostics", "exception": "CalledProcessError", "line": 571, "returncode": 128, "run_attempt": "1", "run_id": "48371563198", "stderr_excerpt": "unclassified Git failure", "step": "restore"}
