@@ -422,3 +422,5 @@ Run48387238230/J148600935462/art16326934134 returned both actual meshes in238.97
 - 2026-12-09 21:32 UTC：B在147→159真物接五种带质量的边界谱及XYZ物理导，登记变分门。此前共享workflow只换本支新物输入。接同159物正材料图与全域尖峰。
 
 C组恢复48381081595已存4个真材步，只执行遗缺的独立全盘及有向Bernstein导数，48410602143成功；原材料系数与87物几何分开记录。[结果](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。
+
+- 2026-12-09 21:40 UTC　[1/8真世界积分](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。48410127620直接较三步母真(11,12)能量比降>.00071717735；15段余焦已由18ab1cd2唯一接续。

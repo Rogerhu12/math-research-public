@@ -463,3 +463,5 @@
 - [Γ20原87母四步正材料图的独立补价](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)，独立157×258材网谱峰.1338603743，两个全域有向导数下界。
 
 - [同一冻结紧腰的K16/K20实际Cartesian高分辨重建](results/R940-refining-the-frozen-compact-material-to-twenty-angular-modes-gives-a-developed-Cartesian-cap-and-its-measured-returns.md)，保全两圈返回，独立Gram与缩放残差各自计价。
+
+- [1/8空间二次物的真实有向Hodge下降与十五段局部焦清单](./results/R940-one_physically_embedded_equal_area_torus_section_is_a_reproducible_fixed_comparison_metric_for_all_times_of_the_updated_movie.md)。
