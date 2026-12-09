@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：real_integral_trace_rigidity
+
+**R2119-real-trace-rigidity-for-integral-original-two-division-marks**（已证明）：[完整证明](results/R2119-real-trace-rigidity-for-integral-original-two-division-marks.md)。原J整、真实二分分裂域全实时，规范w=−1/T的三共轭一正二负、范数1迹3。若v₂J≥8，其在rank2普通norm-one单位群的指数content恰为1或3：任何奇m>3根β的实迹严格在(−1,0)与整性矛盾；低dyadic行用≤24的非零赋值。故每p>37都有w∉F^p，原全部own正非三倍接触层的ordinary Kummer商直接为(Z/N)²无root-loss。ordinary-unit行原w在cubic单位局地映射核中有精确p^a阶，模p单射即排首层，不需h(F)、二次类数或Wieferich前提；实际trace-zero局地log矩阵det被p^a整除，允许det=0不假设Leopoldt。一般变化regulator仍可能有缺陷，未给全体绝对p界。
+
+根全文独核 fd2c227：实迹引理的严格不等式、ordinary整性、content仅1/3、dyadic赋值上界、实际own-p局地开根、θ³=p的tame局地归一化、trace-zero单位格及Smith指数。R2060/R2090/R2095原量词已逐项比对，并补准确链接；moving quotient旧链接已修。内在unit核命题不借Leopoldt，det零亦保留。
+
+本次实际同步：run48167530304/job148214367326 actual git pull --rebase：公2026-12-09T10:11:06Z已读f0688fc5b48c12ad09e201e9c7086e1b43fcb028，私2026-12-09T10:11:13Z已读271263d03ee32894464d46ae511adf3d8da5e247；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
