@@ -1,0 +1,13 @@
+{
+  "parent_run": 48247946113,
+  "parent_artifact": 16256874932,
+  "parent_sha256": "8ccacb18af555b685b379efd48f5aa909f2c6ed40873b186f927389045413d58",
+  "parent_member": "complete-world-3.npz",
+  "shoulder_run": 48245546560,
+  "radial_count": 7,
+  "angle_modes": 4,
+  "initial_D": 9.5,
+  "iterations": 18,
+  "rows": 88,
+  "scope": "Hold the true shoulder and polar face, change the full physical annulus with no frozen return-to-cylinder strip, optimize spatial curve/diameter/anisotropic tube support under complete relative directional and angular Gram prices."
+}
