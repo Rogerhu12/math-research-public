@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：unit_endpoint
+
+**R2119-a-nonempty-opposite-endpoint-and-two-forced-twists-of-an-original-half**（已证明）：[完整证明](results/R2119-a-nonempty-opposite-endpoint-and-two-forced-twists-of-an-original-half.md)。原Eisenstein每个真实半点的对端亦无单位例外：全p>37、每P,N均a>1。原恒等3A²−2L²=(4L−3B)²给整数w²+2a^{2P}=3^{1+2e3}X^{4P}；a=1由de Weger已发表Th1(|w|≤59)直接矛盾X>1,P≥41，不用有效大阈或p扫描。一般a令A₀=sf(a),D=3^{e3}A₀，真同一D强制CM E₆:y²=x³−6x之D二扭正秩、2下降像[3]由q|X的Q−T非零formal付。另x⁴=6D²t⁴−8sDt²+3强制固定非CM E♯:y²=x³−8x²+18x之sD二扭亦正秩、像[6]，每真q|Y验证非挠；实际s=(−1)^e3(A₀/3)。对每固定A₀，这条光滑genus3曲线只给有限实际p,h,a,b,X,Y,N，即使a带任意平方因子；用Faltings且阈值未数值化。旧结论排tested b平方，不重计；对端a平方全p是否也可排继续处理。
+
+根全文7116字符3d1b8705与same-index原归一化亲核，height全文独审通过。de Weger作者PDF/primary索引Th1 pp299–300亲读，只用fourth-powerfree≤100的|w|≤59。独算两quartic恒等、2,3整除、CM twist缩放、每X/Y好位非零formal、两下降类；genus3无穷与有限点皆非奇，X/Y≠1以非零prime valuation回收有限P再a,b,N。fixed-A₀不等于fixed-a，未冒称所有A₀统一。Faltings原文/erratum出版已查，原无限变量A₀保留在open/GAPS。
+
+本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
