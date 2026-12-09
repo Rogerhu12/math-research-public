@@ -1,0 +1,11 @@
+{
+  "height": 2.78,
+  "cap_curvature": 2.49,
+  "radius": 1.49,
+  "cut": 1.285,
+  "literal_entry_end": 1.386,
+  "entry_slope_upper": 0.031,
+  "later_slope_upper": 0.0031,
+  "motion_lower": 1.1175,
+  "scope": "Both columns regardless of any impedance. Initial and terminal displacement each within 1ppm, ordinary material orbit, single twofold linear field."
+}

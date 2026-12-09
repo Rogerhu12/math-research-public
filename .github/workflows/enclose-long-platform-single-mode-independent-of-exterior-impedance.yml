@@ -1,0 +1,28 @@
+name: Enclose the long platform twofold field for every exterior impedance
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261209-uniform-long-platform-single-mode-for-any-small-exterior-filter.json
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_long_cap_single_mode_for_every_small_exterior_slope_and_every_cut_impedance.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_interior_gain_of_every_positive_platform_between_the_actual_polar_ramps.py
+            /topics/visible-flex-new-mechanism/computations/20261209-uniform-long-platform-single-mode-for-any-small-exterior-filter.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_long_cap_single_mode_for_every_small_exterior_slope_and_every_cut_impedance.py topics/visible-flex-new-mechanism/computations/20261209-uniform-long-platform-single-mode-for-any-small-exterior-filter.json report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: long-platform-every-impedance
+          path: report/

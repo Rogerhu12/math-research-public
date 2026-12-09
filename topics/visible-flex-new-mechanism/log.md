@@ -370,3 +370,5 @@ The sharper-cell check returned48351915304/J148474509922/art16308738743: all9 ch
 - Runs 48382407509 and 48382556566 certified the true inner-circle amplitudes and the finite, fully nonlinear cyclic-motion ceiling on the longer cap. Threefold and higher symmetry at the prescribed latitude speed and outer ramp fails the material criterion, with a positive bound on the needed symmetry-breaking defect. Keep the twofold class and release the extra matching equation.
 
 - 2026-12-09 19:11 UTC　D：48382350761只33个祖胞访问封住次24/256真物全部920焦余；精确端面积弦界、整时法管、两宏、像改变和真实调和障碍下降已在同一物成立。新56物另验局部修复。
+
+- Price the genuine long cap against independent cut height and horizontal input, using the exterior tangent-chord ball and its tangential component. This holds for arbitrary future filter impedances in the stated exterior slope envelope and reuses the modal transfer proof without running any tail process.

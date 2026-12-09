@@ -27,14 +27,14 @@ def step(i,n):
     t=arb(i)/n
     return 1/(1+(1/t-1/(1-t)).exp())
 
-def high_order_straight(f,v,m,straight,c,k,d,panels):
+def high_order_straight(f,v,m,straight,c,k,d,panels,end=None):
     """Taylor enclosure of W f''-k*r*f'+m*k*f=0 on the affine falling ramp."""
     largest=arb(0)
     power=34
     h=(c-straight)/panels
     for step_id in range(panels):
         r1=c-step_id*h
-        nu=k*(a('.998')-r1-d/2)
+        nu=k*((a('.998') if end is None else end)-r1-d/2)
         # Centered Taylor variable x=(r-r1)/h; physical value is x=-1.
         y=-k*h
         den0=nu*(1-nu*nu)
