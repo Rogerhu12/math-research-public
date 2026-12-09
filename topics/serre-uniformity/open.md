@@ -8,11 +8,13 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[完整接续档](notes/2026-12-08-open-before-simultaneous_inert_division-ca5e4a76c3a6.md)；旧覆盖及全部未付量词保留。
+
+**R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime.md)。一般原曲线的双惰 p≡11 mod12：若两实际有理 CM 标记同时被 p^t 全局除，则充分大 p 下统一 H≥p^(2t)(logp−40)，不限制 own contact、K、正负号、integral/非integral J。低H反设先用全部实际pole≥2p−1迫两源值1728s_L整，再由两个固定SS Lattès模p为p^(2t)次Frobenius及小整数同余迫同一 rational s。明确2/3局地迭代使finite height差仅有限值；自足从二幂挠平移不变推出Haar，CM单位对称消低阶harmonic，∞高度差首正c|s|^(−1/3)，与24/p^(2t)冲突。有限小s以固定三类genus2/Faltings处理。结合split两腿和已付half-orbit完整height上界，任实际p的任一适用缺轨道都迫至少一个真标记p-primitive；没有指定哪一腿，也未把primitive当原p消失。
+
 **R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions**（已证明）：[完整证明](results/R2119-the-gaussian-content-of-the-four-original-mordell-sequences-and-a-comparison-at-two-supersingular-reductions.md)。任一固定有理 Mordell 源 G 的原 Gaussian 标记 rational content 满足 m_I(J_r)=o_G(r)：小除点固定第三平方类，与原 [z]₃、[z−1]₂ 合成有限个光滑 genus2，Northcott–Faltings给有限性；更一般变化 J 的两标同时除数 m_M,m_I 必须 H/min(m_M²,m_I²)→∞。四原 B_r=Z^p、r≤Dp 因而在全部 p 同余下 Gaussian 标记最终 p-primitive。双惰 r=p 行另付有效 p>2^128：两套精确 Lattès doubling 高度误差47/23、四固定两次迭代证件使两canonical heights差>1；SS模p匹配与小源高度强同一源值，矛盾。r≠p 两原点全primitive；r=p 换固定G并在torsion底多一层，付所有真实pole的全split，得到full4 Kummer；p11单位行普通full2，固定c=2深1参考给普通full4，均pD分裂。普通类群不预设消失，不能作为整体排p。
 
 **R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field**（已证明）：[完整证明](results/R2119-the-large-prime-in-the-reduction-order-of-a-same-index-mordell-generator-is-inert-in-the-eisenstein-field.md)。四固定 CM 真同指标 B_p(G_d)=Z^p>1 的点阶 t=ℓ 或2ℓ 中，进一步完整排掉 ℓ≡1 mod3，故剩余大素 ℓ 必须在 Eisenstein 域惰。取 αᾱ=ℓ，P=αG、P′=ᾱG 的两个 norm-one V 值及 doubling/有理2扭平移积；任何非单位因子都令同一原 [6n]G 形式化、故 J_p 接触同一 j(A_d)。π_q² 非标量时优化 jet 迫因子总深度有界，余因子在模 p 只给±号，得到固定有限 k 值表。精确双矩恒等式恢复有限几何点表；用 p 处两相反非零 ℓ-CM 线与 rational2扭平移迫所有 G_Q 仅置换 [3]P、[3]P′，因此其和下降到固定有限 M_d(Q) 表。Tr α 与 Tr(ζα) 同时有界，矛盾 Nα=ℓ→∞。此处 ℓ 非另一个异常系数；不假 fine6 局部取向，不扫原 p。仍保留惰性 ℓ、一般 r/p 无界与全部 G1 变化输入。
-
-此前完整页面保存在[2026-12-08-open-before-two_local_digits_ordinary-de1a63f5e069.md](notes/2026-12-08-open-before-two_local_digits_ordinary-de1a63f5e069.md)；未付量词均保留。
 
 **R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-a-divisor-gap-for-the-four-original-mordell-indices-and-the-reduction-order-at-the-coefficient-prime.md)。四个真正六阶标记的固定 Mordell 序列中，B_r=Z^p>1 且 r≤Dp 时，n=|εr−1|/6 的每个除数 u 都满足 u≡b_u mod h，h=ord_p(G)/gcd(ord_p(G),2)，b_u 属固定有效整数表。定向喷射的 arch 预算由 j log l 改进为 j log(el/j)；六个真实 CM 标记的纤维在 k 真同构 A，排掉负二次 twist 障碍。两个 norm-one 测试 V(uG)、V(uG+T_M) 的所有非标量 Frobenius 因子深度统一有界，由 h(k)=1 得固定模 p ordinate 表，并用精确有理反演恢复固定 M_d(Q) 点表。直接排除 n 含 B<u<c√log p 的任意除数，含相应固定同余类和光滑指数；同指标 r=p≡5 mod6 时又 h|n，且所有真除数须有界，故 h 必须是趋大的素数，t 只能为 ℓ 或 2ℓ。无需预置接触/支持数或 τ、c 分支；剩余素数阶情形仍未排，尚非 G2 全闭合。
 
@@ -21,12 +23,6 @@
 **R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks**（已证明）：[完整证明](results/R2119-inherited-contacts-and-simultaneous-kummer-extensions-for-two-rational-cm-marks.md)。同一任J的两个真Q-CM标：B_M:y²=x³−1728Δ与B_I:y²=x³−(1728Δ/c4)x，皆R=(c4,c6)，分支指数(3,2,6)/(4,2,4)。若R_B=p^tG，任一endpoint中e不整除深度、B坏位或p惰且q≠χ_CM(q)modp的全接触质量≤H/p^{2t}+C。一个保留真pole给H≥p^{2t}(Nlog(2p^a−1)−C)；有missing-orbit小高度时，奇pole使两标都p-primitive，K=M且2/3 bits不等已自动给此pole。p1(4)另无预定pole地证H≥½p^{2t}log(2p−1)−Cp^{2t−1}，精确½p²log2排包括K=M,p5(12)缺半轨在内的所有missing CM orbit，故Gaussian标本原；p1(12)两标同时本原。两标本原后同一F_b=Q(ζ12)(B_M[p^b],B_I[p^b])上联合translation(Z/p^b)^4、全部true poles分裂；满足v_p(J−1728)>2b或v_pJ>4b时真ordinary class quotient并p全split。own units不偷加局地p除；一般primitive和moving class商仍非矛盾。
 
 **R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative**（已证明）：[完整证明](results/R2119-the-supersingular-residual-prime-and-the-elliptic-wieferich-alternative.md)。四固定CM参考A_d，任非CM原E真E[p]≅A_d[p]、p惰时，若s=v_p(J−j_d)≥2则H+1≫_d(s−1)p²logp。关键[p]两formal series线性项同为pz，故s=2也能唯一匹配全部p挠；局地惯性满Cartan使该配对比原全局f落CM Cartan，从而一条G_k固定graph在全部p位支付，免旧O(p)共轭列表。真B_r=Z^p由此迫r≫p√((s−1)logp)；任r≤Cp窗口皆s≤1。同指标r=p,p≡5(mod6)于是v_pB_{p+1}=1，全部椭圆Wieferich/标量c=1支及R1387增长候选被有效排除，旧半截对数条件无条件成立；c∈F_p\{0,1}、h(z)=0、L≠0余支和任大r仍开放。
-
-此前完整页面保存在[2026-12-08-open-before-split_p_global_division-931ec239dcf4.md](notes/2026-12-08-open-before-split_p_global_division-931ec239dcf4.md)；未付量词均保留。
-
-**R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles**（已证明）：[完整证明](results/R2119-global-division-of-the-original-mordell-point-at-a-split-prime-forces-distinct-poles.md)。任原曲线/任K/任平方与立方类，实际p≡1(mod3)、原R=[p^t]G时有绝对有效阈值：每0≤j<i≤t各有不同真pole q_ij split M=Q(ζ3)，原G好约化的CM annihilator恰(π^iπ̄^j)；j>0还q≡1(mod p^a)、split真K。半place全深给12ĥG≥(N/p)log max(2p^a−1,√(N+1))−O(1/p)，故H及log denJ均≥(1/2−o(1))p^{2t}logp，完全不要求own p接触，包含p∤J(J−1728)。与3∤p+1时缺任何旋转角色的旧1/4上界冲突，故任缺角色/适用quarter分支原R必p-primitive；若R可p除则两个CM型全非平凡旋转角色皆出现。未迫一般R可除，不把full Kummer或普通p类商当矛盾。
-
-**R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation**（已证明）：[完整证明](results/R2119-the-split-prime-index-of-an-original-mordell-denominator-and-its-full-rotation-representation.md)。四固定CM分支的真素指标r≡1(mod3)：半指标[π]G的分母norm b(r)是原B_r的unitary divisor，全部q split M=Q(ζ3)、q>r，且保留完整v_qB_r。小Bézout系数和复共轭等距给log b=2r ĥG+O_d(log r)，故若B_r为m次幂，则m log r<2r ĥG+O_d(1)，同样适用于同曲线全部实际层乘积N。原B_r=Z^p由此迫r≫p logp；与旧缺角色界r≪p√logp冲突，足大p时一条真实标记轨道含全部非平凡旋转角色、rank≥p，不预设r/p。有效排r=p split及r≤p(logp)^{1−ε}等子支；任大split r、inert r及一般G1/G2仍未排。
 
 ## 已核对但不计新增覆盖的结构结果
 

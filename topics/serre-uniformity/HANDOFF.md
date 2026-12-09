@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：simultaneous_inert_division
+
+**R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-a-height-cost-for-simultaneous-division-of-the-two-rational-marks-at-an-inert-coefficient-prime.md)。一般原曲线的双惰 p≡11 mod12：若两实际有理 CM 标记同时被 p^t 全局除，则充分大 p 下统一 H≥p^(2t)(logp−40)，不限制 own contact、K、正负号、integral/非integral J。低H反设先用全部实际pole≥2p−1迫两源值1728s_L整，再由两个固定SS Lattès模p为p^(2t)次Frobenius及小整数同余迫同一 rational s。明确2/3局地迭代使finite height差仅有限值；自足从二幂挠平移不变推出Haar，CM单位对称消低阶harmonic，∞高度差首正c|s|^(−1/3)，与24/p^(2t)冲突。有限小s以固定三类genus2/Faltings处理。结合split两腿和已付half-orbit完整height上界，任实际p的任一适用缺轨道都迫至少一个真标记p-primitive；没有指定哪一腿，也未把primitive当原p消失。
+
+根逐项核对源den保留、坏原twist下的SS quotient reduction、18/40绝对常数、2/3每一valuation循环、Haar概率与近O正二次项、uniform t及finite-source Faltings收束；亲读De Marco–Wang–Ye pp4–5作参照，主要近O论证文内自足。
+
+本次实际同步：run48167530304/job148348767913 actual git pull --rebase：公2026-12-09T13:51:22Z已读f28ee7427dec702d7c52843407043d00ec16bce1，私2026-12-09T13:51:29Z已读9391770ade9dfbb4d59b4fc3bb31687670652d87；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
