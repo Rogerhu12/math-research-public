@@ -74,6 +74,28 @@ jobs:
           run-id: '48296948425'
           name: actual-curvature-limited-meridian-pose-programs-and-complete-cap
           path: topics/visible-flex-new-mechanism/timed-arcs
+      - name: Wait for the exact joined physical shoulder cap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import time
+          import urllib.request
+          url = 'https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/48298172390'
+          request = urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+          for attempt in range(60):
+              with urllib.request.urlopen(request,timeout=30) as result:
+                  state=json.load(result)
+              if state['status']=='completed':
+                  if state['conclusion']!='success':
+                      raise RuntimeError('The exact joined position has not completed successfully.')
+                  break
+              time.sleep(50)
+          else:
+              raise TimeoutError('The original parent has not returned its final artifact.')
+          PY
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
