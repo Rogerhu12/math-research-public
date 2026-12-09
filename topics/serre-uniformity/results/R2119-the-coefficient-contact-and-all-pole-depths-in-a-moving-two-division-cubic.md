@@ -141,3 +141,33 @@ The older [R2106](R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4
 ### A sharp integral contact bound
 
 The integral statement has an unconditional local conclusion. For $p>37,\ p\parallel t$, the inertial three-cycle and the Hensel argument above force positive $v_pJ$ not divisible by three for every curve with this cubic field. If this valuation exceeded two, then $w$ would be a local $p$-th power. Ordinary unit injectivity and real trace rigidity exclude this even without a normalizer hypothesis. Thus $v_pJ\in\{1,2\}$. The upper value occurs for every such $t$: choose the three abscissas $\theta_i^2+(t/3)\theta_i$. In (3) of the odd Frobenius trace theorem, $f_t(-2t/3)=t(4t^2-27)/27$ and $C_{t/3}=t^2(4t^2-27)/9$, giving the integral $J=256t^2$ and the same two-division field. In particular $[c_4]=[J(J-1728)]=[4t^2-27]$ is nonsquare. This realizes the valuation bound, independently of any exceptional-prime hypothesis.
+
+## The sharp integral valuation at every ramified cubic index
+
+Let $t\ge4$ and let the moving field $F_t$, the integral invariant $J$ of a non-CM $E$, and the dyadic assumption $v_2J\ge8$ be as in the integral statement above. In particular $F_t$ is the totally real two-division cubic. Let $p>37$ be any prime, put $r=v_p(t)>0$, and suppose $3\nmid r$. Then, before making any assumption on the image of $E[p]$,
+
+$$
+                 0<v_pJ\le2r,\qquad 3\nmid v_pJ.                    \tag{5}
+
+$$
+The upper valuation $2r$ occurs for the integral two-division model $J=256t^2$ already constructed. Hence the bound on $v_pJ$ is exact, including when $r\equiv2\bmod3$. If a level $p^{a_p}$ is attained in the nonsplit normalizer, the true own-coefficient inequality gives
+
+$$
+                a_p\le\left\lfloor 2v_p(t)/3\right\rfloor.        \tag{6}
+
+$$
+In particular every $p\parallel t$ is excluded at the first layer, and for every $p^2\parallel t$ the second layer is excluded on all such integral curves, irrespective of the size of $t$. For any product of the genuine layers with $3\nmid v_p(t)$, (6) gives the integral divisibility $\bigl(\prod_p p^{a_p}\bigr)^3\mid t^2$. There is no assertion at primes with $3\mid v_p(t)$. The stated automatic dyadic conditions on $t$ continue to apply.
+
+The Newton polygon of the cubic at $p$ has one segment of slope $-r/3$. The denominator three makes the completion $F_{\mathfrak p}$ totally ramified of degree three, with $v_p(\theta)=r/3$; its inertia acts by a three-cycle on the original two-torsion. The same argument using potential reduction and the separable polynomial of $(w-1)/p^j$ as above gives $v_pJ>0,\ 3\nmid v_pJ$. The ordinary unit $w$ has norm one, $v_p(w-1)=v_pJ/3$, and is not in $F^{\times p}$ by real trace rigidity. Use the $p$-adic logarithm on all local units, killing their finite residue factor. On the principal units it is isometric because the ramification index is three and $p>37$.
+
+The logarithms of the two displayed global units have the following combinations in the trace-zero plane $V=\ker(\mathrm{Tr}_{F_{\mathfrak p}/\mathbf Q_p})$:
+
+$$
+    z_1=\tfrac12\log((1+\theta)/(1-\theta)),\quad
+    z_2=\log(1-\theta^2),\qquad
+    v_p(z_1)=r/3,\quad v_p(z_2)=2r/3 .
+
+$$
+The first valuation follows by expanding the quotient minus one, and the second from the isometry on principal units. Their fractional parts are distinct, so $z_1,z_2$ form a $\mathbf Q_p$-basis of $V$. In particular the homomorphism $U\otimes\mathbf Z_p\to V$ from the group $U$ of norm-one ordinary global units is injective: its source has rank two and these two images are independent. Moreover the $\mathbf Z_p$-span of $z_1,z_2$ is contained in the image, since $2$ is a $p$-adic unit. Explicitly their divisions by $p^{\lfloor r/3\rfloor},p^{\lfloor2r/3\rfloor}$ form a lattice basis of $V\cap\mathfrak m_{F_{\mathfrak p}}$: the valuations are $1/3,2/3$ in some order, and a linear combination is integral of positive valuation exactly when its two rational $p$-adic coefficients are integral. Here the valuation of a nonzero sum is the smaller valuation of its nonzero terms because they have distinct fractional parts.
+
+Write $\log(w)=u z_1+v z_2$ with $u,v\in\mathbf Q_p$. If $v_pJ>2r$, isometry gives $v_p(\log w)>2r/3$. The two distinct fractional parts then force both $u,v\in p\mathbf Z_p$, allowing a zero coefficient. Hence $\log(w)$ lies in $p$ times the image of $U\otimes\mathbf Z_p$. Injectivity and reduction of the free rank-two unit group modulo $p$ give $w\in U^p$, a contradiction. This proves the full valuation (5), rather than just its integer part. The explicit integral family realizes (5) without claiming that its normalizer depth realizes (6).
