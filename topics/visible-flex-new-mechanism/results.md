@@ -472,3 +472,5 @@
 - [R940，真末焦超限、局部物理修复与完整三分量共同张量](results/R940-an-enclosed-terminal-principal-curvature-excludes-the-eight-step-torus-and-a-local-physical-correction-restores-the-same-missed-point.md)。同一有向末足的归一曲率由大于1.00001515修到小于.99207475，随后在修正实体上将121时全三Gram峰降到.40459871。独立释放物理H/A的三分之八族已用其真初径证双签和像动。
 
 - [R940，七步两端真实凸弦与全域非共形靶](results/R940-bounded-secants-to-actual-material-points-release-both-torus-images-with-an-exact-initial-diameter-bound.md)。实双宏、初径凸包、七步及独立回执；[完整靶曲率和正曲率面积证明](results/R940-the-complete-nonconformal-comparison-tensor-of-the-seven-step-torus-passes-the-global-curvature-and-gauss-image-bounds.md)、[修复母面的真谐材料图](notes/2026-12-09-the-two-actual-harmonic-coordinates-of-the-terminally-repaired-torus-give-one-positive-global-material-clock.md)。
+
+- [49相环面原作业未返回第四物，真实第三物续全域材图与初径](results/R940-the-original-49-phase-torus-program-returned-no-fourth-field-and-the-independent-geometry-continues-on-the-actual-third-shape.md)。原230分钟作业没有系数或结果工件；48215384218、48215384430从已验真实第三物分别接续。
