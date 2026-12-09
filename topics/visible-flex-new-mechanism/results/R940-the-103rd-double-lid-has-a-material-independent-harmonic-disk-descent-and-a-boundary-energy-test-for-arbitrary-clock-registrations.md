@@ -75,3 +75,11 @@ $$
 Thus the 103rd physical film requires more than **42,845 ppm even after arbitrary interior re-registration** at the prescribed attachment boundary. Further improvement along this construction requires a change of the actual cap geometry or of the movie's geometric boundary identification. The physical directional trials above make such a change. Their own geometric and metric prices are separate.
 
 Numerical trace and stream source `b3edd998c59068663b818f8c22f20033693af2ed`, run `48326511065`, job `148382988395`, artifact `16296267844` (800042 bytes), ZIP SHA256 `f2407ee54bfb8d892c8c52790898c7ffa69b68ed05cfb8c7b47600002d8b1c2f`. Directed integration source `5a184eb28f3457316052d8016628dff0d8a2740b`, run `48327556967`, job `148386724251`, artifact `16295143460` (1209 bytes), ZIP SHA256 `ef6bf6f851cac85e2a2ec967b26d562d00f51179e91e925db6ef9e0491f38373`.
+
+### How much the physical geometry must change
+
+This obstruction persists in an explicit marked conformal neighborhood of the old physical lid. For a second candidate disk $(D,G')$, write $K$ for the maximal ratio of the two length singular values of any boundary-label-preserving map from the 103rd physical disk onto it. The two scalar Dirichlet minima change by factors in $[1/K,K]$. Thus the same two-time boundary ratio on the new world is at least $1.08952653732065/K^2$. A new film with the same rim clock and common metric error $e$ necessarily satisfies
+$$
+K\ \ge\sqrt{1.08952653732065\,\frac{1-e}{1+e}} .
+$$
+This holds for every interior comparison map that preserves the rim labels, and hence for their infimum. At $e=10^{-6}$ it gives $K>1.04380283$, or Beltrami modulus supremum greater than $.02143202$. This is a scale-free obstruction to a purely conformal correction of any size. In particular if a position correction $F'-F$ has $\sup|d(F'-F)|_G\le a<1$, the singular-value ratio of its material identification is at most $(1+a)/(1-a)$, so reaching one ppm requires $a>.02143202$. Only the relative tangent distortion is constrained; the same comparison gives no positive lower bound on spatial displacement by itself.
