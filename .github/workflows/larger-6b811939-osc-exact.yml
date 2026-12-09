@@ -1,4 +1,4 @@
-name: Develop true S4 shoulders across noncharacteristic curved propagation cuts
+name: Choose S4 material cuts using a common Gaussian curvature window
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        length: ['0.04','0.07']
+        length: ['0.025','0.04','0.07']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -55,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('778e3511dc95b96772720cccea38680bd8288528',5004),('b81e2cae8389b377b6fe96fdaaefaad21ab1c6d8',7625)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('778e3511dc95b96772720cccea38680bd8288528',5004),('de51e8bd8f5d94274f703ac8cb33c632f8184188',7364)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -66,7 +66,7 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile *.py
-      - name: Compare glancing graph charts with physically displaced material cuts
+      - name: Test the fixed common angular words against independent physical worlds
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -76,11 +76,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_tilted_develop.py '${{ matrix.length }}' | tee runtime/registered-scalars.log
+          python quarter_screw_window_control.py '${{ matrix.length }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-tilted-${{ matrix.length }}-${{ github.run_id }}
+          name: osc-s4-window-${{ matrix.length }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
