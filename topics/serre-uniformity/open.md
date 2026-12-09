@@ -26,6 +26,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form**（已证明）：[完整证明](results/R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form.md)。原最高P=p^h首逃Φ在每个惰真极的uniformizer值精确为−q^{-1}ε_q((q+1)/P)Ā，其行在反射正线；与浅极负线惯性分离，得浅极分解维数1+1_{v_p(q−χ_K(q))=h}、深惰极维数1_{v_p(q+1)=h}及深split极的q≡1 modpP和原Tate单位pP次幂判据。同一实际ray群上Q_E=det∘Φ为秩2 anisotropic pullback，所有惰极与好素同时满足q Q_E(u_q)=((q+1)/P)²或r Q_E(u_r)=(a_r/P)²；相同ray类给真实平方digits关系。固定F,S,T后的条件cyclotomic提升仅一支能为deep pole，但不是原异常曲线极的分布断言。
+
 **R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field**（已证明）：[完整证明](results/R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field.md)。原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
 
 **2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows**（已证明的精确坐标；G12仍开放）：[完整证明](notes/2026-12-09-exact-pries-ulmer-coordinates-for-the-two-fixed-cartan-rows.md)。同一β、同一cubic cuspidal表示及两指定C-parity，Pries–Ulmer已证明的p-only frame给pPβ=√−3ΣH_aS_a、Qβ=±Σ_xS_((x³−3Dx)/(2D))。第一行的gcd交点含完整IV型与∞核对，转成固定W₁的Salié和；第二行的Fp quaternion反交换使坐标整数，Clausen平面三次为旧E_z的−4/3扭且0纤维恰2p+1，故全频率只有一个全局±。最终两行是同一W={Nw=−1}的B=ΣΘψ和C=ΣhΘψ，原G12理想恰(B,C)，等价两h=±1半环面和，再等价同一半上三个各(p+1)/6项的互不相交trace子集和E0、E1、E2不同时相等。正确标度T0=−3Hhat²/p=η(−1)C²，T1=B²；共同单位尚未证，不计G1排除或G12闭合。

@@ -38,7 +38,13 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 **R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field**（已证明）：[完整证明](results/R2119-hasse-splitting-and-additional-virtual-rows-of-the-actual-projective-field.md)。原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
 
+## 本次实际局部与类群兼容条件（未付绝对覆盖）
+
+**R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form**（已证明）：[完整证明](results/R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form.md)。原最高P=p^h首逃Φ在每个惰真极的uniformizer值精确为−q^{-1}ε_q((q+1)/P)Ā，其行在反射正线；与浅极负线惯性分离，得浅极分解维数1+1_{v_p(q−χ_K(q))=h}、深惰极维数1_{v_p(q+1)=h}及深split极的q≡1 modpP和原Tate单位pP次幂判据。同一实际ray群上Q_E=det∘Φ为秩2 anisotropic pullback，所有惰极与好素同时满足q Q_E(u_q)=((q+1)/P)²或r Q_E(u_r)=(a_r/P)²；相同ray类给真实平方digits关系。固定F,S,T后的条件cyclotomic提升仅一支能为deep pole，但不是原异常曲线极的分布断言。
+
 ## 1. 新缩小的覆盖范围
+
+此前完整页面保存在[2026-12-08-GAPS-before-true_pole_frobenius_values-ef16c5e7cf39.md](notes/2026-12-08-GAPS-before-true_pole_frobenius_values-ef16c5e7cf39.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-hasse_actual_virtual_rows-505de656d3e6.md](notes/2026-12-08-GAPS-before-hasse_actual_virtual_rows-505de656d3e6.md)；未付量词均保留。
 
@@ -53,8 +59,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 此前完整页面保存在[2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md](notes/2026-12-08-GAPS-before-ordinary_off_diagonal_quotients-6f11bdf9c0ec.md)；未付量词均保留。
 
 此前完整页面保存在[2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md](notes/2026-12-08-GAPS-before-own_prime_ray_intersection-47c0ed016401.md)；未付量词均保留。
-
-**R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)。任原异常p>37且p≡1 mod3，模5像只余满像或完整非分裂正规化子；不限制p mod5、原J分母或mod3像。若射影S4，除V4得以Q√5为二次子域的S3域；R15使所有潜好惯性无3，own p的J单位使好化指数仅1/2/4，潜乘法的模5幺幂在S4中平凡，5处S3惯性为C2。故相对三次扩张处处未歧，与h(Q√5)=1矛盾。新范围是原非整且非有理立方J的S4分支；两种余模5像及G1仍未排。
 
 ## 2. 仍须证明的原命题
 

@@ -209,3 +209,10 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 原F中任何K惰、projectively unramified且4r<p^{2h}的非极素r，在实际首逃C/F完全split；以这些T加入virtual units，在完整旧Z0之后至少增加|T|−c_W个W，给指定惰浅极逐行零条件。对所有own-p类型取p处局部p次幂的strict子空间，至少|T|−1个W；固定其他浅极后再损失i_U+2s_U行，split浅极需全部行杀同一非零惯性向量。条件Chebotarev给严格通过比例但不能消除所有原极。p≡13 mod24示例未证明通过R15立方分子门，只计结构；R1766已有c_W=0不重计。
 核验与边界：root全文核Hasse后的真实Frobenius平方、valuation/class exact sequence、Kummer条件纤维独立性、strict p局部normal-basis模及其他浅极行数。示例q族不是全旧门兼容族，已在证明开头写明R15限制，不计G1新增覆盖；有限同零列仍可能存留，必须继续原输入。
 实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+2026-12-09 21:15:49 UTC / Astra-serre-272e3495-20261206：results/R2119-true-pole-frobenius-values-and-a-common-ray-class-quadratic-form.md完整证明及接续记录同步。
+原最高P=p^h首逃Φ在每个惰真极的uniformizer值精确为−q^{-1}ε_q((q+1)/P)Ā，其行在反射正线；与浅极负线惯性分离，得浅极分解维数1+1_{v_p(q−χ_K(q))=h}、深惰极维数1_{v_p(q+1)=h}及深split极的q≡1 modpP和原Tate单位pP次幂判据。同一实际ray群上Q_E=det∘Φ为秩2 anisotropic pullback，所有惰极与好素同时满足q Q_E(u_q)=((q+1)/P)²或r Q_E(u_r)=(a_r/P)²；相同ray类给真实平方digits关系。固定F,S,T后的条件cyclotomic提升仅一支能为deep pole，但不是原异常曲线极的分布断言。
+核验与边界：root全文独审CH首位与arithmetic-Artin约定，浅惰极两种Frobenius lift之差在负惯性线且本身固定故为零；split Tate基的pr_W H、pr_W N独立；逐式核共同二次型和条件cyclotomic线性独立。亲读R1724 §5.2末句只付惯性、不付此Frobenius，故不重计。全局部分需真实Φ在p split；无此前件的own-p类型只使用本篇局部结论。
+实际pull回执：run48167530304/job148652991317 actual git pull --rebase：公2026-12-09T20:47:50Z已读6a66e62edb2d1018b755a60f91d9df447149d8b7，私2026-12-09T20:47:59Z已读18d3a143c0ec9f8144178fb5b5f29b8ae35be90c；根/题/私根README blob核对无变。
+
+环境恢复同步：2026-12-09T21:13:54.943421Z重新部分克隆后的actual git pull --rebase，已读9ab295de8ee8b3d952bd8b68f300cc17f17b65bb；公根和题README blob未变。旧私库进程丢失回执不计成功，正重建部分克隆。G12/global/height三专线已恢复；完整数学草稿从远端冻结blob重取。
