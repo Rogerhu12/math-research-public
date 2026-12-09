@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：integral_owncontact
+
+**R2119-the-special-fibre-cm-discrepancy-at-all-original-good-cartan-depths**（已证明）：[完整证明](results/R2119-the-special-fibre-cm-discrepancy-at-all-original-good-cartan-depths.md)。补原δ=0,6的good/二次good整接触：m=v_rJ/3∈Z≥1（r2mod3）或m=v_r(J−1728)/2∈Z≥1（r3mod4），任真实已达r^a，无a≤m限制。通过a=m的唯一近邻匹配，再以全惯性同构、unramified Raynaud及CM单位提升延至a>m；primitive r^b精确距离为m−b+r/(r²−1)（b≤m）或r^{2m−1}/[r^{2(b−1)}(r²−1)]（b≥m）。特殊纤维真Cartan作用与指定几何CM作用首差恰T^{r^{2m−1}}，kernel恰Frob^{2m−1}，全r^{m−1}挠同而r^m首异，非Lie替代。三次情形同原X_r=Σ_{q∤6r,v_qJ>0,3∤v_qJ}v_qJlogq在每个已达子层c同时满足G_c(X_r/3+ε(c,m)logr)≤C_c，取全部1≤c≤a有限最小值，保外部三次支撑和own接触。c₀=min(a,m)给有效H≥(3/√2−η)r^{c₀−1}logr，精确有限min更强且不猜舍入后最佳层。其它系数因子尚欠几何CM与实际Cartan的相位识别，故仅本原r层；没有把全局normalizer界或H上界混入。
+
+根全文20135字符45aa及新增完整3715字符§5亲读，作者同意根23760字符接续版本；补a=m直接Raynaud及特殊Lie措辞、primary引用后保存。独算两Hasse线性项、[r]误差唯一最小与m=1边界；低层WPT最近根距离和全群加法；高层利用e=1使非unit系数深≥1，原r^m点精确值强唯一首unit degree r^{2m−1}，再共轭λ−λ^r非零，kernel按整个finite-flat坐标代数付。原R2118全部层惯性已核；此次直接读Conrad Cor1.6/Lem4.1 primary，确认不限killed-r。§5同一实际inverse pair在每子层与所有真实q三次惯性一致、X_r不变、每层只一个minor、有限min不假独立；uniform高度误差对c₀=1另用H≥3mlogr。没有偷渡跨factor相位，δ0/6局部全Tate normalizer仍允许。
+
+本次实际同步：run48167530304/job148028378829 actual git pull --rebase：公2026-12-09T03:45:04Z已读ac4bdf948c4a350d8867f16888cbd7254184244d，私2026-12-09T03:45:10Z已读4af966972055224b8e92d97f50ab60b58f6da370；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
