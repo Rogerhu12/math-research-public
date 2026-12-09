@@ -1,0 +1,37 @@
+name: Develop a complete moving mixed-curvature collar
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/single-analytic-mixed-collar-on-a-moving-macroscopic-waist-20261209/request.json'
+permissions:
+  contents: read
+jobs:
+  true_caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_finite_mixed_curvature_on_the_complete_moving_analytic_waist_with_an_intrinsically_fixed_parabolic_loop.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_polar_outline_and_the_physical_parabolic_latitude_in_the_equal_area_sphere_family.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_nonhorizontal_material_shear_of_the_area_corrected_outer_caps.py
+            /topics/visible-flex-new-mechanism/computations/single-analytic-mixed-collar-on-a-moving-macroscopic-waist-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy
+      - name: Evaluate both curvature signs on the same graded material cylinder
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          mkdir -p mixed-collar
+          python 'topics/visible-flex-new-mechanism/scripts/r940_develop_finite_mixed_curvature_on_the_complete_moving_analytic_waist_with_an_intrinsically_fixed_parabolic_loop.py' 'topics/visible-flex-new-mechanism/computations/single-analytic-mixed-collar-on-a-moving-macroscopic-waist-20261209/request.json' --out mixed-collar
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-whole-developments-through-a-common-parabolic-circle
+          path: mixed-collar
