@@ -182,3 +182,7 @@ root第一补偿测试修复全证明已写results/R633-the-jumps-in-the-first-c
 root亲读全19396B band源及27B最后det下界差异，最终19423B/ed7a21026ff36fd36a3ff45a5ba6eb95e8c671385a724a2a56af46bbde448bf5。读取R608 analytic physical parameter columns与R618 continuous radial flux原正式，h8是原连续355真解；不重证已登记Codazzi。新reader保持原18元/210片、三M的h高低独立、原q两轴和真实F体L²，不将弱e残差升级L²。amp CAS后pure attempt50状态startup_failure/无job；原生20:57 partial pull和20:58再pull已实际接续。
 
 原生actualpull 2026-12-09T21:02:42.627784+00:00，origin/main 5ad28a24f4857dcab2c148e74fdfb8171d901f55；local rebased HEAD 5ad28a24f4857dcab2c148e74fdfb8171d901f55。两README逐blob核原同，无新差异。
+
+完整free帽新reader9843B和题外wf5435B由root全文独审；全11原ZIP、真实两帽trial、完整130中纬种子与全部dyad>256高度尾，采用真实H^(1/3) trace与压力作用。首次native运行已exit0并保两5×66偶行/64奇列严格零；两mean联行尚不够，联合秩证书继续。未把局部已知块作为61970整体逆。
+
+原生actualpull 2026-12-09T21:03:01.040539+00:00，origin/main 635829b6a3af216890c89f8a8264c41e8d5cc46c；local rebased HEAD 635829b6a3af216890c89f8a8264c41e8d5cc46c。两README逐blob核原同，无新差异。

@@ -1,0 +1,102 @@
+name: R634 two actual free cap graphs on all physical midpoint seeds
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-free-cap-midpoint-rows.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_free_cap_rows.py'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  physical-reads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_free_cap_rows.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_cap_trial_forms.py
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay the two type-fixed caps and price every physical midpoint column
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pip install -q numpy
+          python - <<'PY'
+          import hashlib,json,os,pathlib,shutil,subprocess,tempfile,urllib.request
+          sources=pathlib.Path("topics/visible-flex-exact-nearby/notes/r508_physical_material_integral")
+          for name,sha in [("r634_cap_trial_forms.py","7033e12bb853d752b557b61fac7d06213680ca56a73fee4d78eb56d46fb3bae9"),("r634_free_cap_rows.py","6847c1b6dc52fa58be9201a15985edb674d31c79f7b2036865538344fc059873")]:
+              assert hashlib.sha256((sources/name).read_bytes()).hexdigest()==sha
+          inputs=pathlib.Path("work/inputs");out=pathlib.Path("work/answer")
+          inputs.mkdir(parents=True,exist_ok=True);out.mkdir(parents=True,exist_ok=True)
+          # Follow the API redirect without forwarding the job token off GitHub.
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,url):
+                  child=super().redirect_request(req,fp,code,msg,headers,url)
+                  if child and child.has_header("Authorization"): child.remove_header("Authorization")
+                  return child
+          opener=urllib.request.build_opener(Redirect)
+          data=dict(north=16270050610,south=16274230874,nmom=16269690664,smom=16272817948,
+              n_nom=16271575954,s_nom=16274575745,n_weak=16272491103,s_weak=16274387284,
+              banks=16244027785,r614=16175171032,ends=16322696546)
+          for label,num in data.items():
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/"+str(num)+"/zip",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              with opener.open(req) as src,(inputs/(label+".zip")).open("wb") as dst:
+                  shutil.copyfileobj(src,dst,1024*1024)
+          for f in ["r634_cap_trial_forms.py","r634_free_cap_rows.py"]:
+              subprocess.run(["python",str(sources/f),str(inputs),str(out)],check=True)
+          for p in sorted(out.iterdir()):
+              print("R634_REAL_FREE_CAP_OBJECT",p.name,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r634-true-five-free-cap-rows-${{ github.run_id }}
+          path: work/answer
+          if-no-files-found: error
+          retention-days: 7
