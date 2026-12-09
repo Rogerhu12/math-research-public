@@ -1,9 +1,22 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1498及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1500及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1499–R1500：完整原标记的正密度约化与惯性局部的四系数入口
+
+R1499 对原 $E_{225}$ 的固定反实非挠点 $P'=[\delta]P$ 证明：任取固定 $D$，有正密度的惯研究素数 $p$，每个配有 $D$ 个不同惯辅助素数 $\ell_j$，使 $\operatorname{ord}(\widetilde P')=90p^j$ 且 $90p^j\mid\ell_j+1$。全部 $648$ 个真导子 $90$ 标记、$12$ 个实因子的符号和整 primitive quotient 均已处理；$j=1,2$ 时整张 Miller/Vélu 表同时给固定点的实际 CM 多倍值。未强迫 $v_p(\ell_j+1)=j$，也未判定这个完整加权乘积的幂剩余。[R1499](results/R1499-prime-power-reductions-of-a-fixed-point-with-the-full-robert-marking.md)
+
+R1500 在整 BKO 局部直和中证明原 Robert 类局部被 $t^2$ 整除。令原二次系数相对整本原基的赋值为 $s_p$；$s_p<\infty$ 等价于原首导非零及通常主部有限。权 $\binom{j(g)}2\chi(g)$ 给实际两单位根式，Hamilton 范数输入仅差固定单位幂；全局余陪集完成后才取局部，保留全部 old、tame、wild 权。首次非零层的次数、纯分歧及 Kummer 跳跃已算清，完整层与最后有理单位范数层分别处理。[R1500](results/R1500-the-local-quadratic-robert-derivative-and-its-four-coefficient-test.md)
+
+目前最具体的充分条件是 $s_p=0$。设 $q=p^2,\ Q=q-1$，在所述整 Honda 坐标上，$J(T)=\sum g_nT^n$ 为原固定 Robert 有理对数导数的完整 old 迹。则
+$
+s_p=0\quad\Longleftrightarrow\quad
+g_{3Q}-2g_{(p+2)Q}+g_{(2p+1)Q}+2g_{(p+1)Q}\not\equiv0\pmod p.
+$
+这不是任意替代序列：四项来自原单位数字、实际平滑标记和精确有限域权和。须证明其在无穷研究 $p$ 上非零，或改在更深层证明 $s_p$ 有限。正在将该完整迹作固定有理微分的 Cartier 降阶，并比较真实环类 CM 迹；未完成的转换与整体形式函数非零均不充当指定数字非零。
 
 ## R1496–R1498：已完成的原Miller比较、固定壳范数及全部平移零分量
 
