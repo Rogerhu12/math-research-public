@@ -8,7 +8,7 @@ from flint import arb,ctx
 from complete_rational_geometry import bound
 from real_rational_slabs import prepare,source
 DRIVER=r'''
-truct Saved{int idx,d;unsigned long long addr;string tail;};vector<Saved> todo[208];ofstream rem2,res2;
+struct Saved{int idx,d;unsigned long long addr;string tail;};vector<Saved> todo[208];ofstream rem2,res2;
 long long nnew,npass,nleft;double lower2,prior_schur_radius;
 void rec(const Mixed&q,const Coord&c,int ph,int idx,const Saved&start,string path,int&budget){
  nnew++;budget--;r=I(max(prior_schur_radius,raw_radius(c).h));auto z=decide(q,c);
