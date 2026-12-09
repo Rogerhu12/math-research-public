@@ -184,6 +184,29 @@ C(h)=4M^hJ_{4h,2h}-J_{5h,h}
 $
 未剥阶乘的 $C(6k)$ 有线性窗正定Hankel块。对应物理双推测度的实际tame支撑，在每个大 $p$ 增长，并在相对密度1的旧射线上有近线性下界；Frobenius轨也已保留。原principal stride的二阶极限矩阵rank3恰等价通常有限，坏时rank0。**许多非零tame格仍不保证原低log矩之和非零。** 当前继续比较完整同一形式的反射period polynomial与原两变量总次数，保留整数Manin格和退化基变的成本。[R1553](results/R1553-the-full-augmentation-index-and-the-two-variable-native-condition.md)
 
+
+### 同一普通 weight 行的完整积分模符号
+
+R1556 不再要求研究 $p$ 完全裂于旧射线，已覆盖所有充分大的好 ordinary $p$。令 $d=(p-1)p^m$，同一形式 $f_d=\operatorname{AI}(\bar\psi^{d+1})$ 的 $p$ 个 norm twists 由同一 cusp polynomial 给出。完整 Gauss 因子、两个 trivial endpoints 和 scaled Fricke 都已校准。原 CM 周期下 ordinary modular-symbol 测度准确是
+$
+\mu_d=v_d(g y/x)_*(x^d\beta),\qquad v_d\in W^\times,
+$
+其中 $\beta$ 是原双变量 Katz 测度；全部有限角色及两个 Euler 因子给此相等和真正整性，不需猜测 CM 周期与积分 Manin 格的关系。
+
+第一行 $d=p-1$ 的全部系数被 $p^4$ 整除，准确等价两个原量
+$
+W_0\in p^4W,\qquad W_2\in p^2W.
+$
+所有高偶项已整且自动贡献 $p^4$，所有奇项由 Fricke 恒等为零。取原 principal 对数坐标 $A,B$，则 $W_2\bmod p$ 以一个单位读 $\int(A-B)^2d\beta$；同一单位框架下
+$
+W_0/p^2-(d/2)W_2\bmod p
+$
+读原反圆分 $\int(A+B)^2d\beta$。前一个更可回到固定 weight-two 曲线的真正 $p^2$-cusp 和
+$
+\sum_{r\in(\mathbf Z/p^2)^\times}q_p(r)^2\,m_E(r/p^2)\pmod p.
+$
+这是 cyclotomic 量；不能用它冒充后一个 anti 量。更深 $m$ 时，有限侧至少 $p-2$ 个原临界项有 $2m+O_p(1)$ 赋值，坏侧全部至少 $4(m+1)$。**仍须对无穷不同研究 $p$ 排除两个原低量的共同消失，或在全精度深行取得二阶增长。** [R1556](results/R1556-the-modular-symbol-row-and-its-native-ordinary-conditions.md)
+
 ## 三、固定十三个秩一扭曲与完整 Sha 类群商
 
 固定十三个虚二次域 $F_i$，使 $E_i=E^{\epsilon_i}$ 解析秩一，并选非挠反不变点 $S_i$。其存在由带局部条件的 Bump–Friedberg–Hoffstein 非消给出；有限族在研究 $p$ 之前固定。两原点 $P=(-6,3),Q=(6,21)$ 的 Poincaré 扩张给三维半阿贝尔群 $G$，十三个提升 $\gamma_i$ 在所有有限位紧，Waldschmidt 定理迫其局部对数张成三维。
@@ -246,6 +269,20 @@ v_p L_q=\max(0,v_pJ_q-h_p),\quad h_p=v_p\lambda_p,
 \qquad h_p<\infty\Longleftrightarrow\text{原通常主部有限}.
 $
 $h_p$ 由原系统的最小缺陷定义，不是已独立控制的常数。对CM曲线在双惯性辅助 $q$ 上，$\Pr(p^j\mid J_q)=p^{-j}/(1-p^{-3})$，任意有限组研究素数的事件独立，故 $J_q$ 的不同合格素因子数无条件在密度上趋于无穷；对原 $L_q$ 必须把 $j$ 改成 $j+h_p$。**尚需控制 $\lambda_p=0$ 的研究素数，而不能把 $J_q$ 的密度转给 $L_q$。** [R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
+
+
+### 相同通常 Sha 因子与变化辅助域的真实 theta 窗
+
+对固定非CM曲线 $389a1$，Zhang 的原 ordinary 定理不要求研究 $p$ 在辅助域分裂；固定乘法坏素389的 residual ramification 仅排除有限 $p$。完整两符号积分结构与 $\mathcal M_\infty=0$ 给所有充分大 ordinary $p$、所有固定 BFH 域共同的精确偏移
+$
+v_pL_{q,F}=\max(0,v_pJ_{q,F}-H_p),\qquad
+H_p=\tfrac12v_p\#\Sha(E/\mathbf Q)[p^\infty]
+$
+（通常主部无限时 $H_p=\infty$）。这是密度一的**适用范围**，没有证明其中任一密度比例的有限性。
+
+另允许 $F$ 随 $p$ 变化。固定真辅助 $q,\ell$ 和 $p^a\mid(q+1,a_q,\ell+1,a_\ell)$，原模参数化在 $\ell$ 的 supersingular 点上的约化标签、$q$ 的定向 nonsplit Cartan 离散对数权，已构成实际 weight $3/2$ 三元格 coset theta。每个系数正是原 first Heegner derivative 的约化；起始线选择、全部旧类群 trace、非optimal conductor 的整数升降均已付清，无需除以 $q+1$。Sturm 给每组 $(p^a,q,\ell)$ 的有限判定窗。任一系数非零即迫通常主部有限，无须新 $F$ 的 twist 预先秩一。反向也已有原有限 Sha 的实际非零类证据。
+
+**现在要证明无穷研究 $p$ 至少一个这样的完整 theta 窗非零。** 局部所有 Cartan 权张满 augmentation，仍不等于全局 theta lift 非零；纯 $p$ 阶非平 toric character 的复非零也不控制其圆分参数的一阶。必须把 rank2 输入用进全局系数论证。[R1554](results/R1554-finite-layer-heegner-points-for-two-fixed-rank-two-curves.md)
 
 ## 四、其余仍保留的独立入口
 
