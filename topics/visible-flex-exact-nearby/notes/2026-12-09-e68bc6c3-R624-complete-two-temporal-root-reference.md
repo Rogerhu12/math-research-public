@@ -2,7 +2,7 @@
 
 The complete two-carrier root correction has a strict negative sign. This includes the off-temporal entries and every cross term between positive and negative angular orders.
 
-Use the actual R607 northern root function C_N from [R624](../results/R624-signed-root-resolvents-and-the-true-jost-core.md), and the full signed leading function C_N^full from [R625](../results/R625-the-signed-turning-profiles-and-both-finite-core-corrections.md). In the common root circle these are genuine whole angular functions, not their sampled Fourier centers. On the common inward collar
+Use the actual R607 northern root function C_N from [R624](../results/R624-signed-root-resolvents-and-the-true-jost-core.md), and the full signed leading function C_N^full from [R625](../results/R625-the-signed-turning-profiles-and-both-finite-core-corrections.md). Section 6 adds the designated pure third-radial term to define C_N^all, the entire physical root-leading coefficient. In the common root circle these are genuine whole angular functions, not their sampled Fourier centers. On the common inward collar
 
 \[
  0<s\le s_0=.0000038249
@@ -16,7 +16,7 @@ use the original finite-interval Jost amplitudes and both carriers. For any Four
  \kappa=3D/\Omega,\quad \Omega<4.59 .
 \]
 
-The output is a function on the common root circle with normalized angular measure. The plane map H_1 is the same expression with amplitudes one. For either specified root coefficient C define
+The output is a function on the common root circle with normalized angular measure. The plane map H_1 is the same expression with amplitudes one. For any of these specified root coefficients C define
 
 \[
  {\cal R}_{C}(s_0)=
@@ -29,14 +29,14 @@ The output is a function on the common root circle with normalized angular measu
 
 The compression of M_C is taken only at its input and output. The following are strict lower bounds on the negative margin: Dcal^(1/6) R_C Dcal^(1/6) is less than minus the displayed number times the identity.
 
-| J | Original reference C_N | Full signed leading C_N^full |
-|---:|---:|---:|
-| 2^21 | .1121 | — |
-| 2^22 | .8540 | .4667 |
-| 2^24 | 1.6070 | 1.4874 |
-| 2^26 | 1.9023 | 1.8505 |
+| J | Original reference C_N | Full regular leading C_N^full | Entire physical leading C_N^all |
+|---:|---:|---:|---:|
+| 2^21 | .1121 | — | — |
+| 2^22 | .8540 | .4667 | .4704 |
+| 2^24 | 1.6070 | 1.4874 | 1.4253 |
+| 2^26 | 1.9023 | 1.8505 | 1.7747 |
 
-This is the full two-temporal first root-reference correction, in the natural angular order-1/6 form norm. The full leading coefficient includes the H, D_0H and metric terms listed in R625. It remains a coefficient frozen at the actual root. The difference between the physical potential away from the root and this frozen reference, all later ordered insertions, the original endpoint maps and the remaining finite matching operator are separate quantities. No such difference has been set to zero.
+This is the full two-temporal first root-reference correction, in the natural angular order-1/6 form norm. The second coefficient includes the H, D_0H and metric terms listed in R625. The third also includes the designated pure third-radial term. Every column remains a coefficient frozen at the actual root. The difference between the physical potential away from the root and this frozen reference, all later ordered insertions, the original endpoint maps and the remaining finite matching operator are separate quantities. No such difference has been set to zero.
 
 The carrier convention is the actual rho times |j|, as established in the [true Jost dictionary](2026-12-09-e68bc6c3-R617-equal-foot-jost-dictionary.md). The two spatial signs do not change that convention. At the north, reversing the inward clock conjugates the fixed two-carrier matrix below. The fixed original root phase factors are unitary Fourier diagonals and commute with Dcal; their conjugations preserve the displayed form inequalities.
 
@@ -344,10 +344,114 @@ Cauchy's estimate on a radius-a/2 disk gives
 
 The factor .27 includes the two Fourier signs. In (16) use the outward rational inputs c_0=37.32868, C_max=55.822, L=762 and M_1=950000. At J=2^22 the full angular price is .380516053, the removed tail is below 1.218861380 and the actual beta replacement below .000237885; the complete remaining negative margin exceeds .4667. The larger rows follow from the same formula. This proves the second column without substituting the simpler reference for the full signed root limit.
 
-## 6. Reproduction and role in the remaining proof
+## 6. The entire physical root-leading coefficient, including the pure term
 
-The [standalone integer verifier](2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.mjs) uses outward intervals with denominator 10^70. Gamma(2/3) is bounded by the odd/even exponential Taylor integrals on [0,27] and the full tail e^(−27)/3; π uses the alternating Machin formula. Integer square and cube roots check their defining inequalities. No floating special-function value enters a gate. All 31 scalar gates, including the full leading correction, pass.
+In the original unsheared equation, [R630](../results/R630-a-two-temporal-buffer-for-the-complete-physical-negative-wave.md) identifies the remaining term as
 
-The Mellin phase, unequal-scale K representation, logarithmic kernel bounds and the spatial-sign convention were independently checked. The first source write met an external-main CAS rejection. The subsequent actual partial checkout/pull at 2026-12-09 09:48:21.219376 UTC reached f409c01deece12310cfa4be3a2cc600fb97ae0f7 in run48227060959/job148200661873. Root personally read the unchanged root and topic instruction blobs b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 before retrying; the original 23-gate reference source was then committed at d2d05c742986f4b6c187370b2e0bf91cde0846c8. The later source includes the additional eight full-leading gates.
+\[
+ U_3=\frac{a_0h_{\tau\tau\tau}}{q r_+r_-},\qquad
+ a_0=-\frac{v_\tau}{Ww^2},\qquad
+ h=t_{\rm quintic}-s_{\rm P6}.
+ \tag{22}
+\]
 
-Equation (1) is a complete angular and temporal reference insertion in a common root coordinate. The actual wave equation away from the root still contains its nonconstant time-dependent density and the designated pure third-radial term. Passing from a physical foot-dependent reference to the common-root coefficient must keep that coefficient difference as well. A negative height-form correction is not by itself an inverse for the symplectic propagation or for its two-cap matching. These remaining terms stay in the original full problem; the result supplies their correctly signed two-temporal leading input.
+The symbol h in (22) is the actual added scalar field, distinct from the inward drift H_e in (19). R625's physical regular B_e removes exactly the additional third derivative in (22); it retains every other field term. Thus the following addition does not count a regular term twice.
+
+Take all root quantities as their inward one-sided values. Put q=tμ(t) and r_+=r_-=r_0 at the common root. Along the original root ray,
+
+\[
+ s=\frac23 r_0\sqrt{\mu_0}\,t^{3/2}+o(t^{3/2}),\qquad
+ \lim_{t\downarrow0}\frac{s^{2/3}}{q r_+r_-}
+ =(2/3)^{2/3}(r_0\sqrt{\mu_0})^{-4/3}=A(u).
+\]
+
+Here (2/3)^(2/3)=(2/3)(3/2)^(1/3), so the factor is exactly (17). Consequently the entire physical root-leading coefficient is
+
+\[
+ C_N^{\rm all}=C_N^{\rm full}+C_3,\qquad
+ C_3(u)=A(u)a_0(\theta(u))h_{\tau\tau\tau}(\theta(u)).
+ \tag{23}
+\]
+
+The actual R630 .00002 root cores have |h_{τττ}|<1. Its angular degree in physical θ is at most 1062. R630 also records the actual complex bounds |v_τ|/w<1.531, w>.89 and Re W>.612 on physical θ-width .005, giving |a_0|<2.82 there. At the northern root the held pulse vanishes in an open neighborhood, as checked in R625; hence it contributes no omitted derivative. The one-sided polynomial trace suffices even if a C² material seam meets a limiting core.
+
+On the real root circle, (23) gives |C_3|<1.41. On the full label strip a=.00056, section 4 keeps |Im θ|<.00114. The Laurent-polynomial bound used in R630 gives
+
+\[
+ |C_3|<\tfrac12(2.82)e^{1062(.00114)}<4.75,\qquad
+ |C_N^{\rm all}|<120+.135+4.75<125 .
+ \tag{24}
+\]
+
+No material-time continuation or deletion of a high Fourier tail is involved.
+
+A direct real derivative bound avoids using the wide-strip bound alone to price the Fourier first moment. From [the northern real endpoint jets](2026-12-08-e68bc6c3-R616-real-curvature-and-subcollar-prices.md), repeated in R629 section 1,
+
+\[
+ \psi_N'>.9015611125,\quad
+ |\psi_N'|<1.139416560,\quad |\psi_N''|<3.364.
+\]
+
+The curvature inverse of section 4 gives
+|θ'(u)|<2.353704(1.139416560)/3<.895.
+The quantities Qbar_N and μ_0 in (17) are angular constants, whence
+
+\[
+ |A'|\le \frac23\frac{3.364}{.9015611125}.
+\]
+
+Cauchy's estimate on any physical θ-disk of radius less than .005, followed by the limit in the radius, gives |∂_θa_0|≤564. The real trigonometric Bernstein inequality gives
+|∂_θh_{τττ}|≤1062. For completeness this latter inequality can be proved without a Fourier-coefficient norm loss: for a trigonometric polynomial T of degree n,
+
+\[
+ T'(x)=\frac1{4n}\sum_{r=1}^{2n}
+ (-1)^{r+1}\csc^2\!\frac{(2r-1)\pi}{4n}\,
+ T\left(x+\frac{(2r-1)\pi}{2n}\right).
+ \tag{25}
+\]
+
+Its absolute weights sum to n. To verify (25), set m=2n and z_r=exp(i(2r−1)π/m), the roots of z^m=−1. The weights equal (2i/m)z_r^(n+1)/(z_r−1)^2. The logarithmic derivative of z^m+1 at 1 gives
+Σ z_r/(z_r−1)^2=−m²/4; for 1≤j≤m,
+Σ(z_r^(j+1)−z_r^j)/(z_r−1)^2=m/2.
+Thus the weights act on z_r^k as ik for every −n≤k≤n. Finally
+Σ csc²((2r−1)π/(4n))=4n², obtained by differentiating the finite cotangent sum, proves the stated norm. Applying this to the true physical polynomial gives the derivative estimate used here.
+
+The product and chain rules now give the complete real bound
+
+\[
+ \begin{split}
+ |C_3'|
+ &\le \frac23\frac{3.364}{.9015611125}(2.82)
+       +\frac12(.895)\{564+2.82(1062)\}\\
+ &<1602,\qquad
+ |(C_N^{\rm all})'|<762+1602=2364 .
+ \end{split}
+ \tag{26}
+\]
+
+The quantities in braces are derivatives in physical θ, followed by its actual root chart. These estimates do not identify u with 3θ.
+
+The first 40000 signed Fourier orders can therefore be priced together:
+Σ_(0<|k|≤40000)|k||C_all_hat(k)|<283(2364).
+For the entire complement use (24). The tail formula of section 4 with 240 replaced by 250 is less than 5. We have the outward complete inputs
+
+\[
+ C_N^{\rm all}>35.91868,\quad
+ \|C_N^{\rm all}\|_\infty<57.232,\quad
+ L_{\rm all}<2364,\quad M_1(C_N^{\rm all})<669100 .
+ \tag{27}
+\]
+
+At J=2^22 the four terms of (16), in order, have lower/upper bounds
+1.9883299301, .268003464, 1.249656666 and .000243896.
+The strict remaining negative margin is greater than .4704259054, hence greater than .4704. The rows 2^24 and 2^26 similarly give margins greater than 1.4253 and 1.7747.
+
+The slightly larger first displayed margin than for C_N^full reflects the improved complete Fourier-moment bound (26)–(27); it makes no monotonicity assertion about adding C_3. The proof now includes the entire physical root limit. The full time-dependent pure term away from that limit, like the time-dependent regular remainder, still belongs in the original propagation estimate.
+
+## 7. Reproduction and role in the remaining proof
+
+The [standalone integer verifier](2026-12-09-e68bc6c3-R624-complete-two-temporal-root-reference.mjs) uses outward intervals with denominator 10^70. Gamma(2/3) is bounded by the odd/even exponential Taylor integrals on [0,27] and the full tail e^(−27)/3; π uses the alternating Machin formula. Integer square and cube roots check their defining inequalities. No floating special-function value enters a gate. All 41 scalar gates, including the entire physical leading coefficient, pass. The new exponential upper bound in (24) uses a positive finite Taylor sum with its full geometric tail.
+
+The Mellin phase, unequal-scale K representation, logarithmic kernel bounds and the spatial-sign convention were independently checked. The first source write met an external-main CAS rejection. The subsequent actual partial checkout/pull at 2026-12-09 09:48:21.219376 UTC reached f409c01deece12310cfa4be3a2cc600fb97ae0f7 in run48227060959/job148200661873. Root personally read the unchanged root and topic instruction blobs b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 before retrying; the original 23-gate reference source was then committed at d2d05c742986f4b6c187370b2e0bf91cde0846c8. The original 31-gate source was also independently run in 48276298576/job148206857661 after its exact blob ed924e054b9b49775301ffc8fe5fcc58b4d83f9d was checked. The present source adds ten directed gates for (24), (26), (27) and the entire-root margins. Before this extension the latest actual pull was 2026-12-09 10:10:01.636005 UTC, c03696bf15040d6dac58ef59d441a66f984f5081, pure job148213621268; both instruction blobs were unchanged.
+
+Equation (1) is a complete angular and temporal reference insertion in a common root coordinate. The actual wave equation away from the root still contains the time-dependent difference of its entire potential, including (22), from the root limit. Passing from a physical foot-dependent reference to the common-root coefficient must keep that coefficient difference as well. A negative height-form correction is not by itself an inverse for the symplectic propagation or for its two-cap matching. These remaining terms stay in the original full problem; the result supplies their correctly signed two-temporal leading input.
