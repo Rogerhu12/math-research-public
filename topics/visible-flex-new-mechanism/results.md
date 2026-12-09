@@ -342,3 +342,5 @@
 - [R940：完整十二胞场价格暴露头部样本漏掉的过渡代价](results/R940-full-finite-tail-prices-expose-the-transition-cost-omitted-by-head-only-modal-prices.md) — 48347782437八条实际逆传；原宽尾二导样本约1e265，新正germ有限头仍约1e183，不能据头部模态宣称可用幅度。
 
 - [极盘谐坐标的成对原始/对偶通量证](results/R940-paired-equilibrated-fluxes-localize-the-true-harmonic-coordinates-inside-a-physical-flat-polar-disk.md)给六个真实物点的可验证误差接口。
+
+- [Γ20第75个真实闭实体](./results/R940-the-seventy-fifth-gamma20-cap-recovers-the-complete-focal-axes-and-tests-integrable-position-directions.md)，完整轴焦修复3步及夹边界可积方向4步，独立log .142953及真焦.990844。

@@ -1,10 +1,24 @@
 {
   "canonical_run": 48304160070,
-  "source": "d4e3764a78e6760e6c36cad6aa481957694b23ff",
+  "source": "e402f40cc95c88705c142397d6c934483e923d17",
   "kg": "-301283393/10000000000",
   "K_definition": "round(1e12*median(K at 4096 dyadic angles))/1e12, output rational pinned before complete field replay",
   "signed_meridian_width": 0.06,
   "full_circle_initial_cells": 128,
   "max_dyadic_angle_count": 8192,
-  "working_bits": 192
+  "working_bits": 192,
+  "previous_unresolved": {
+    "run": 48359463629,
+    "job": 148501685070,
+    "first_rectangle": [
+      7963,
+      8192
+    ],
+    "cause": "independent component ranges did not certify the correlated curvature gap; no completed certificate"
+  },
+  "method": "exact Laurent triple and P=|gamma_u cross gamma_uu|^2-kg^2 |gamma_u|^6, followed by directed FFT and Taylor on the whole circle",
+  "grid_sizes": [
+    8192,
+    32768
+  ]
 }
