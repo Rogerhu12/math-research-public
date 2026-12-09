@@ -102,6 +102,8 @@ def main():
             numerical_checks.append(float(abs(reproduced-full["final_six"][96*phase, :2, 0]).max()))
             if numerical_checks[-1] > 3.e-11:
                 raise ArithmeticError("the reported final world positions use a different material spline")
+        if phase == 0:
+            initial_controls = controls
         shifts = endpoint.value(controls, labels, 15, 9)
         points, chord = endpoint.move_endpoint(baseline["true_mark_centers_and_ball_errors"][phase], shifts)
         worlds.append([dict(center_box=[[str(a), str(b)] for a, b in box], euclidean_error=str(radius))
@@ -133,6 +135,19 @@ def main():
         margin = material-3*initial/10
         out.update(delta_mat_lower=str(material),macro_margin=str(margin),both_proved=bool(margin>=0 and image>0),
                    display=[float(v) for v in (initial,terminal,material,image,margin)])
+    net_files=[]
+    if cover["complete"] and diameters[0] and (margin<0 or image<=0 or initial>Q(477,50)):
+        from r940_bound_the_diameter_of_the_updated_torus_from_the_joint_directional_widths_of_its_true_intrinsic_net_and_material_control_hull import enclose
+        net=endpoint.unique("directed-initial-position-normal-and-material-grid.npz")
+        net_files.append(net)
+        direction=enclose(cover,net,initial_controls,endpoint.sqrt_enclosure)
+        initial=min(initial,Q(direction["diameter_upper"]))
+        image=max(Q(0),(terminal-initial)/2)
+        margin=material-3*initial/10
+        out.update(joint_directional_width=direction,D0_upper=str(initial),delta_E_lower=str(image),
+                   macro_margin=str(margin),both_proved=bool(margin>=0 and image>0),
+                   display=[float(v) for v in (initial,terminal,material,image,margin)])
+    out["required_radius_upper"]=str(initial/10)
     names_to_hash = ["current-centered-materials-and-affine-image-motion.json",
                      "entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json",
                      "full-matrix-normal-equation-material-coordinate-torus-step.json",
@@ -140,7 +155,7 @@ def main():
                      "full-sparse-material-tensor-actual-97-phase-result.npz",
                      "true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz"]
     out["sha256"] = {}
-    for filename in [endpoint.unique(v) for v in names_to_hash]+held_paths+weighted_paths:
+    for filename in [endpoint.unique(v) for v in names_to_hash]+held_paths+weighted_paths+net_files:
         with filename.open("rb") as stream:
             out["sha256"][filename.name] = hashlib.file_digest(stream,"sha256").hexdigest()
     Path("two-actual-material-updates-directed-endpoint-motion.json").write_text(json.dumps(out, indent=2))

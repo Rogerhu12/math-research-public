@@ -415,6 +415,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_transfer_the_two_true_endpoint_motions_through_the_reduced_and_full_material_torus_solves_with_exact_combined_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_diameter_of_the_updated_torus_from_the_joint_directional_widths_of_its_true_intrinsic_net_and_material_control_hull.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_both_registered_endpoint_displacements_of_the_complete_material_spline_torus_by_exact_cardinal_weights_and_control_diameters.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_orthogonal_procrustes_lower_bound_from_interval_coordinates_by_a_rational_positive_matrix.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -475,4 +476,6 @@ jobs:
         with:
           name: true-directed-endpoint-motion-of-the-complete-sparse-physical-torus
           if-no-files-found: warn
-          path: topics/visible-flex-new-mechanism/two-actual-material-updates-directed-endpoint-motion.json
+          path: |
+            topics/visible-flex-new-mechanism/two-actual-material-updates-directed-endpoint-motion.json
+            topics/visible-flex-new-mechanism/exact-integer-widths-of-the-net-and-control-hull.txt
