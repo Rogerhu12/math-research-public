@@ -4,7 +4,8 @@ from pathlib import Path
 import numpy as np
 from scipy.fft import irfft
 from scipy.ndimage import maximum_filter1d
-from flint import arb,ctx
+import flint
+from flint import arb,acb,ctx
 from natural_cross_form_gc_defects import blend,bernstein,MidpointPrimitive,point_defects
 from direct_core_certificate import TrueWaist,upper,lower,interval,hull
 from directed_waist_primitives import binary,jet
@@ -91,7 +92,10 @@ def directed_point_defects(delta,base,z,R,scaled_proxy=False):
     Xx=T0+dx;Xz=ey*ellz+dz;Xxx=TT0+dxx;Xxz=dxz;Xzz=ey*ellzz+dzz
     Xxxx=TTT0+dxxx;Xxxz=dxxz;Xxzz=dxzz
     raw=across(Xx,Xz);length=anorm(raw)
-    if not length>0:raise ArithmeticError("The exact witness immersion is undecided")
+    if not length>0:
+        emit("ACTUAL_UNRESOLVED_DIRECTED_TANGENTS",Xx=[str(v) for v in Xx],
+             Xz=[str(v) for v in Xz],cross=[str(v) for v in raw],length=str(length))
+        raise ArithmeticError("The exact witness immersion is undecided")
     N=raw/length
     rawx=across(Xxx,Xz)+across(Xx,Xxz);rawz=across(Xxz,Xz)+across(Xx,Xzz)
     Nx=(rawx-N*adot(N,rawx))/length;Nz=(rawz-N*adot(N,rawz))/length
@@ -237,23 +241,34 @@ def main():
     emit("ACTUAL_NATURAL_GC_DIRECTED_POINT_STARTED",depth_cell=iz,angular_turn_fraction=[un,ud],precision_bits=ctx.prec)
     jets,z=directed_fourier_point(coeff,nodes,iz,tn,td,un,ud)
     base=point_waist(curve,un,ud)
-    natural=directed_point_defects(jets,base,z,curve.R,False)
-    proxy=directed_point_defects(jets,base,z,curve.R,True)
+    input_jets=dict(exact_material_address=w,depth=str(z),R=str(curve.R),
+        true_waist_jets=[[str(x) for x in row] for row in base],
+        correction_jets={str(order):[str(x) for x in row] for order,row in jets.items()})
+    save(out/"actual-directed-point-input-jets.json",input_jets)
+    emit("ACTUAL_DIRECTED_POINT_INPUT_JETS",**input_jets)
+    emit("ACTUAL_PINNED_BALL_RUNTIME",python_flint_version=flint.__version__,
+         has_acb_dft=hasattr(acb,"dft"))
     def absolute_lower(v):
         return -v["upper"] if v["upper"]<0 else v["lower"] if v["lower"]>0 else 0.
-    point=dict(exact_material_address=w,depth=abar(z),precision_bits=ctx.prec,
-        natural_coordinate_cross_form=natural,old_scaled_proxy_coefficients=proxy,
-        natural_residual_s_absolute_lower=absolute_lower(natural["residual_s"]),
-        old_scaled_proxy_residual_s_absolute_lower=absolute_lower(proxy["residual_s"]),
-        all_actual_Fourier_modes_and_binary_coefficients_used=True,
-        true_waist_primitive_and_third_jet_remainders_used=True,
-        exact_quartic_lambda_is_three_over_twenty_five=True,
-        directed_outward_float_endpoints=True,
-        this_is_one_exact_material_point_not_a_full_cell_certificate=True)
+    try:
+        natural=directed_point_defects(jets,base,z,curve.R,False)
+        proxy=directed_point_defects(jets,base,z,curve.R,True)
+        point=dict(status="enclosed",exact_material_address=w,depth=abar(z),precision_bits=ctx.prec,
+            natural_coordinate_cross_form=natural,old_scaled_proxy_coefficients=proxy,
+            natural_residual_s_absolute_lower=absolute_lower(natural["residual_s"]),
+            old_scaled_proxy_residual_s_absolute_lower=absolute_lower(proxy["residual_s"]),
+            all_actual_Fourier_modes_and_binary_coefficients_used=True,
+            true_waist_primitive_and_third_jet_remainders_used=True,
+            exact_quartic_lambda_is_three_over_twenty_five=True,directed_outward_float_endpoints=True,
+            this_is_one_exact_material_point_not_a_full_cell_certificate=True)
+    except ArithmeticError as error:
+        point=dict(status="unresolved",exact_material_address=w,reason=str(error),
+            input_jets_sha256=sha(out/"actual-directed-point-input-jets.json"),
+            no_point_immersion_or_GC_certificate_claimed=True)
     save(out/"actual-natural-and-scaled-GC-directed-point.json",point)
     emit("ACTUAL_NATURAL_GC_DIRECTED_POINT_RESULT",**point)
     finite=finite_weighted_profile(coeff,nodes,cfg,root,out)
-    result=dict(status="completed",actual_frozen_position_sha256=cfg["position_sha256"],
+    result=dict(status="completed" if point["status"]=="enclosed" else "finite_profile_completed_with_unresolved_directed_point",actual_frozen_position_sha256=cfg["position_sha256"],
         directed_point=point,finite_weighted_profile=finite,
         directed_point_sha256=sha(out/"actual-natural-and-scaled-GC-directed-point.json"),
         no_PDE_evolution_or_saved_position_coefficients_changed=True,

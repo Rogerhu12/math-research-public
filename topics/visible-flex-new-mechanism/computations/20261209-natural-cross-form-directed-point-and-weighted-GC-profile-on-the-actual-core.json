@@ -45,7 +45,7 @@
     0.5,
     0.875
   ],
-  "scope": "Use only the actual frozen arclength-core Fourier coefficients 3e8d96dc and true Gamma. First enclose one exact end-transition material point using all binary Fourier coefficients, exact shared-depth Hermite evaluation, Arb at 192 bits and the saved true Gamma third-jet remainders. Price both the natural coordinate cross form II_xz and the old scaled proxy II_xz/J explicitly, including their true derivatives. Then measure genuinely new natural-coefficient weighted residual quantities on the existing complete finite material grid. Divide the source by the initial kappa^-2 weight, propagate a finite prototype with the reachable discrete weight and local denominators, and report physical two-jet and Gram-transfer indicators only if those sampled denominators stay positive. Finite maxima and discrete weights are not continuous enclosures. The one-point directed result is not a whole-cell GC certificate. No PDE evolution or position coefficient is changed or repeated.",
+  "scope": "Use only the actual frozen arclength-core Fourier coefficients 3e8d96dc and true Gamma. First enclose one exact end-transition material point using all binary Fourier coefficients, exact shared-depth Hermite evaluation, Arb at 192 bits and the saved true Gamma third-jet remainders. Price both the natural coordinate cross form II_xz and the old scaled proxy II_xz/J explicitly, including their true derivatives. Then measure genuinely new natural-coefficient weighted residual quantities on the existing complete finite material grid. Divide the source by the initial kappa^-2 weight, propagate a finite prototype with the reachable discrete weight and local denominators, and report physical two-jet and Gram-transfer indicators only if those sampled denominators stay positive. Finite maxima and discrete weights are not continuous enclosures. The one-point directed result is not a whole-cell GC certificate. No PDE evolution or position coefficient is changed or repeated. The first validation run reached its point gate but had an undecided interval immersion and saved no point certificate. This continuation explicitly saves every directed input jet and unresolved tangent interval, and records any unresolved point without claiming enclosure. The independent new finite weighted profile still proceeds. No failure is relabelled as a geometric counterexample.",
   "restore": [
     {
       "run": 48111746142,
@@ -69,5 +69,6 @@
         "receipt.json"
       ]
     }
-  ]
+  ],
+  "recover_incomplete_directed_point_from_run": 48215755213
 }
