@@ -1,0 +1,21 @@
+{
+  "all_original_receipt_checks_completed": true,
+  "batch_count": 44,
+  "eligible_distinct_blobs": 5932,
+  "eligible_entries": 6615,
+  "immutable_donors_fetched": 7,
+  "immutable_donors_needed": 731,
+  "initially_missing_blobs": 5526,
+  "initially_present_blobs": 406,
+  "newly_available_blobs": 5526,
+  "original_bytes": 25833,
+  "original_member": "registered_blob_prefetch.json",
+  "original_sha256": "f6f54d38b7ee3fc6811799f3fb14fe94859a63e297ac046ff7c85657744e5bc2",
+  "registered_bodies": 8022,
+  "schema": "q151-sealed-blob-transport-summary-v1",
+  "seconds": 34.77497715200002,
+  "selected_blobs": 5932,
+  "selected_bytes": 66615285,
+  "selected_registration_sha256": "93ef21c8be73c1a04799257246881a28ddf5414e5e6249edcbfdbedaa0464172",
+  "status": "selected_original_objects_available"
+}
