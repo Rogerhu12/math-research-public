@@ -145,3 +145,13 @@ page2原表152行保持，追加11个固定de90998d…诊断源码位置；新�
 [第三页](parameters/registered_historical_batch_record_locations_page3_4f20805d.json)5508 B/5f271d13…只列14个batch539–553历史记录，原总327814 B；原文固定dd403dbb…，原bytes/SHA/blob和当前位置三签都明确。helper5120 B/bc85fcfc…与既有恢复相同地只改工作树、不改索引；第一Step6仅在page2后增加调用，逆删两行即7721 B/fb2a4926…。旧page2的163条、原322表及14早退均不改。[完整说明](notes/historical_batch539_553_page3_exact_worktree_restore_review_4f20805d.json)。
 
 554 H6的新构造记录只能排除这一环境/空grid切换作为恢复办法；不能据raw差异判断实际物理误差大小。554 H8sync漏项按官方日志定位，本批helper f3c59d0b…补第三处完整唯一行替换：raw(base_d)转原endpoint登记d_sha256；当前原d数组与零值检查仍在。三处逆替换恢复原5622 B consumer全文，适配后无base_x/base_d引用。8件就地签名链已更新，inner和已签父场完全不动；本批直接续原工作。[本批签名](notes/batch555_actual_H040_archives_and_exact_historical_batch_locations_4f20805d.json)。
+
+## 556：实际原M20、已观测M28及完整实场的姿态比较
+
+[参数](parameters/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.json)与同名_job绑定唯一[脚本](scripts/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.py)。547官方档16265353627与554官方档16278546392均先核总bytes/SHA；后者实际保留的545容器按原offset、每块及整档签名恢复。只消费真实545输入，原chart与六个已存几何因子的来源逐项核对。
+
+M20普通列[0,2952)对应M28同区间，原15几何列对应M28[4104,4119)；其余1152列没有历史数组对照。六个直接积分从原位移作用于物理基得到，并分别除当前完整F51行范数；原已登记pose单列，未以M20子场作用冒充完整约束。原M20→M24的_relative(Afine[:,kept],Aold)分母为旧A20范数，M24→M28登记为0。
+
+输出小JSON包括真实执行、所有输入、逐行误差及六积分；若恢复后的整M28行真的命中d0718770…，才另存小于5 MB的原矩阵NPZ，Git仍仅脚本/参数/哈希。原始大数组仅Actions保存。该观测不判断平衡或空间门，不新建数值阈值。[556记录](notes/batch556_H060_actual_pose_rows_and_signed_field_comparison_4f20805d.json)。
+
+第三页扩14→15，仅追加历史554记录；原source、前14条、恢复算法及第一Step6不变。helper逆改登记bytes/SHA和55[0-4]名单上界三处即逐字回到原5120 B/bc85fcfc…；该变更为实际容量拒绝后的必要处理。

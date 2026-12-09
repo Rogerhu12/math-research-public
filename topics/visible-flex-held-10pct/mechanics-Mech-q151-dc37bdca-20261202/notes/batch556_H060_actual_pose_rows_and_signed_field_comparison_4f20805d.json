@@ -1,0 +1,322 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 556,
+  "prepared_utc": "2026-12-09 12:03:24 UTC",
+  "purpose": "Compare actual original M20 pose rows, observed 554 M28 rows, and six primal pose integrals of the already signed H060 embedded field.",
+  "publication_baseline": {
+    "commit": "71843c45f7e690d010c66a98e351f0fac36252d7",
+    "engineering_tree": "c3342fe420b14b38ce0b2a966da85bc85dbd44ba",
+    "engineering_bytes": 199971010,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 148268039858,
+    "attempt_output": "extension-33-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T11:41:35.000529+00:00",
+    "private_completed_utc": "2026-12-09T11:41:39.096689+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T12:41:35.000Z",
+    "next_request_target_job_id": 148268039858,
+    "next_request_utc": "2026-12-09T12:21:35.000Z",
+    "source": {
+      "ref": "31fb4f40197bf4782bb6b864de450619a50aea2a",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-33-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "8113d463cc23bb55b155c56ae7c90ce9e218a55217d8ea9ce6b5d40fffd35de6",
+      "git_blob": "2126c7055d62a3ea770e700a6a4d4bc00d6dc645"
+    },
+    "root_readme_blobs": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "blob": "b9484a599d60e395cafa7258690df32bca330fc2"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "blob": "f91824ac60d4bc6180e9920d249caacfde83f714"
+      }
+    ],
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "previous_publication": {
+    "commit": "31ab09eebdff64659d13752d6fe860d6280ece27",
+    "parent": "cadfaab7374fd1afecfbf51b6b980e41b8ca8ad8",
+    "root_tree": "95f9e982e451747bce8ae48ca32fb47036439876",
+    "current_head": "31ab09eebdff64659d13752d6fe860d6280ece27",
+    "engineering_tree": "b7f45d9de03cb74d0b278bffaf29c09aeb0591ff",
+    "engineering_bytes": 199690545,
+    "files": 36,
+    "attempts": 1
+  },
+  "entry_files": [
+    {
+      "path": "scripts/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.py",
+      "bytes": 17519,
+      "sha256": "191aaa61eaa1b790949720593de7f120c2b44e22d101e20b25d9fabeab5ff519",
+      "git_blob": "a4af884c467bdeb065e9fa7a0c74c0da2ec4c619",
+      "source_commit": "23834eee3314a9bb9282beffaab2e23934053e40"
+    },
+    {
+      "path": "parameters/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.json",
+      "bytes": 3581,
+      "sha256": "ffdcc89e679df76bd4c7df54a5613d3029747ee1d05a7ae2905ea8bc3850e8bf",
+      "git_blob": "7d92047d266c56572dcca30d98bc716c8d59384c",
+      "source_commit": "23834eee3314a9bb9282beffaab2e23934053e40"
+    },
+    {
+      "path": "parameters/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d_job.json",
+      "bytes": 489,
+      "sha256": "76350a3ed8dfa50c5fbe312e8789b9703e32d2a9c402b769906259e5bba2fcab",
+      "git_blob": "4523b7577cbe92523bf1fc98cceaded2f92f951f",
+      "source_commit": "23834eee3314a9bb9282beffaab2e23934053e40"
+    }
+  ],
+  "fixed_sources": [
+    {
+      "path": "results/runs/48267852095/extension-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes/output/H080_free_M20_copied_A_H0_inputs.json",
+      "sha256": "4c2ade488fa9e90b02327eed2c5c431b537ac84d45c03899349bd17dfb9dc168",
+      "bytes": 17589,
+      "git_blob": "28d52e501c3ff79aa756fe2b8f57b09cab4b9454",
+      "commit": "3a373118fe27c202330dd1f411da24aef4608199"
+    },
+    {
+      "path": "results/runs/48290685984/extension-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid/output/coordinates/original_M28_target/construction.json",
+      "sha256": "e17b0723928d4b4895518d835440489adc835f6e3b29e1a24cb6cf0204cec5e3",
+      "bytes": 9270,
+      "git_blob": "ad7bee60bd6ca7669ec418a51620fd74754d164d",
+      "commit": "d4efe02004bc1720ea928a01b6ceee8e30291948"
+    },
+    {
+      "path": "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+      "sha256": "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1",
+      "bytes": 69239,
+      "git_blob": "5d036c2dc2e785aede91302726173e45232d13bf",
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "path": "parameters/contact_H060_F51_from_the_complete_545_point_with_the_original_M28_process_4f20805d.json",
+      "sha256": "025e173520e5cd797b85969a3120a3272623839e894e543fbc719959417ba407",
+      "bytes": 21513,
+      "git_blob": "59ea2d954fc679389c2ca36d42e1ae210fc499fc",
+      "commit": "dd403dbb90088c9af8428efa49d846a727eeb37c"
+    }
+  ],
+  "actual_input_archives": {
+    "original_547": {
+      "run_id": 48267852095,
+      "source_commit": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+      "archive_id": 16265353627,
+      "archive_name": "q151-extension-48267852095-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes",
+      "archive_bytes": 67748920,
+      "archive_sha256": "a348b0b6b918c2d3de667af883b8974b2568053212cdcfdef3f8528123c9293a"
+    },
+    "observed_554": {
+      "run_id": 48290685984,
+      "source_commit": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+      "archive_id": 16278546392,
+      "archive_name": "q151-extension-48290685984-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid",
+      "archive_bytes": 154314083,
+      "archive_sha256": "8eda36744815af4b8852d3b75fa8dd48108aa07e7f1807607f307be422dcf1f9"
+    }
+  },
+  "original_matrix_relations": {
+    "original_M20_rows_raw": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+    "original_M28_rows_raw": "d071877045664d7197ae115be3936cb402fb1a18504281f9609f854223568376",
+    "observed_554_M28_rows_raw": "8b2a69ccf4113ac9f8ac02d2cfd633592bd0f7d8acfd8f6f056bb62ddadeae6d",
+    "old_M20_M24_relative_A_restriction": 1.1043717005629404e-16,
+    "old_M24_M28_relative_A_restriction": 0,
+    "original_M20_shape": [
+      6,
+      2967
+    ],
+    "observed_M28_shape": [
+      6,
+      4119
+    ],
+    "signed_F51_coordinates": 4227,
+    "M20_columns_in_M28": {
+      "regular": [
+        0,
+        2952
+      ],
+      "first_15_original_geometric_columns": [
+        4104,
+        4119
+      ]
+    },
+    "unavailable_historical_high_harmonic_columns": 1152
+  },
+  "review": {
+    "whole_files_verified": true,
+    "matrix_comparisons": [
+      "M20 original versus fresh M20",
+      "Original M20 versus observed 554 M28 on the corresponding 2967 physical columns",
+      "M28 after restoring the actual saved F27 factors versus observed 554 M28",
+      "Each of six direct physical pose integrals versus the actual full F51 row action"
+    ],
+    "quantities_per_row": [
+      "Original and compared row norm",
+      "Absolute infinity and Euclidean error",
+      "Relative Euclidean error",
+      "Index and values of the largest difference",
+      "Count of different float64 bit patterns",
+      "Separate regular and 15 original geometric column differences",
+      "Both row actions on the actual retained subfield"
+    ],
+    "physical_pose": {
+      "original_tolerance": 1e-7,
+      "normalization": "The six computed full F51 row norms; the old registered pose is retained separately.",
+      "same_signed_x": true,
+      "no_new_equilibrium": true
+    },
+    "original_scope_unchanged": [
+      "Residual threshold 2e-5",
+      "Adjacent relative difference 2%",
+      "Original complete 545 material field",
+      "Current material integrations zero",
+      "No reference stiffness evaluation"
+    ],
+    "source_checks": [
+      "Original grid and basis arrays are ordinary in-memory ndarrays after cache files close.",
+      "Enrichment order is a list of the original string labels.",
+      "frame.originals restores the signed chart and field without entering physical_frame or reference_stiffness.",
+      "Six saved factor names and their actual capture directory were checked against the original source.",
+      "The original M20 to M24 relative restriction uses the old A20 Frobenius norm; the M24 to M28 recorded restriction is zero."
+    ],
+    "limits": [
+      "A hash mismatch alone is not a physical failure.",
+      "The 1152 historical extra harmonic columns have no stored comparison array in these inputs.",
+      "Only an exact recovered full original M28 digest may be labelled the original matrix.",
+      "This observation does not decide projected equilibrium residual or spatial convergence.",
+      "No H080 natural stiffness is used as an H060 stiffness."
+    ]
+  },
+  "existing_H060_state": {
+    "source_run": 48264755481,
+    "source_job": 148167279814,
+    "current_receipt": [
+      "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/actual_H060_F51_original_allowed_forces_at_the_embedded_point.json",
+      "a1001f4612b938a49eb133a0d9d201ac2936700f7b659323362dd3101df40b9f"
+    ],
+    "primary_material_tiles": 4436,
+    "added_24_projected_inf": 0.07721800997229379,
+    "accepted_new_shapes": 0,
+    "original_4197_constraint_residual": 1.3600232051658168e-15,
+    "historical_4185_to_4197_mid_relative_percent": 2.0489539,
+    "remaining": "Relax the full original 4221 allowed space, then use the existing source and common middle-surface comparisons."
+  },
+  "ongoing": {
+    "H040_fixed_pure": {
+      "run": 48295360203,
+      "job": 148273288517,
+      "source": "31ab09eebdff64659d13752d6fe860d6280ece27",
+      "last_read_utc": "2026-12-09T12:03:52Z",
+      "step6": "success",
+      "step7": "success",
+      "step12": "success"
+    },
+    "H040_soft_pure": {
+      "run": 48295360203,
+      "job": 148273288493,
+      "source": "31ab09eebdff64659d13752d6fe860d6280ece27",
+      "last_read_utc": "2026-12-09T12:03:52Z",
+      "step6": "success",
+      "step7": "success",
+      "step12": "success"
+    },
+    "H080_sync": {
+      "run": 48295360203,
+      "job": 148273288498,
+      "source": "31ab09eebdff64659d13752d6fe860d6280ece27",
+      "last_read_utc": "2026-12-09T12:03:52Z",
+      "step6": "success",
+      "step7": "failure",
+      "step12": "success",
+      "stop": "NameError: REPLACEMENTS is not defined; settings validation before restoration or material work."
+    },
+    "H080_free": {
+      "run": 48273504952,
+      "job": 148197242752,
+      "read_completed_utc": "2026-12-09T11:58:33Z",
+      "step7": "in_progress"
+    },
+    "H020_soft": {
+      "run": 48281265843,
+      "job": 148224247446,
+      "step7": "in_progress",
+      "last_read_utc": "2026-12-09T12:03:52Z"
+    },
+    "H080_neighbours": {
+      "run": 48277348273,
+      "jobs": [
+        148210554404,
+        148210554321
+      ],
+      "reader": "contact_restore_428",
+      "last_read_utc": "2026-12-09T12:02:03Z",
+      "step7": [
+        "in_progress",
+        "in_progress"
+      ],
+      "next_read_utc": "2026-12-09T12:32:00Z"
+    },
+    "H080_657": {
+      "run": 48254214494,
+      "job": 148131885693,
+      "reader": "capacity_review_447/h2_reader_binding",
+      "next_read_utc": "2026-12-09T12:13:00Z"
+    }
+  },
+  "native_execution": {
+    "last_attempt_utc": "2026-12-09T11:48:22Z",
+    "available": false,
+    "command_started": false,
+    "next_attempt_utc": "2026-12-09T12:20:00Z"
+  },
+  "new_execution": null,
+  "new_scientific_results": null,
+  "report_scientific_values_changed": false,
+  "capacity": {
+    "actual_head": {
+      "commit": "71843c45f7e690d010c66a98e351f0fac36252d7",
+      "engineering_tree": "c3342fe420b14b38ce0b2a966da85bc85dbd44ba",
+      "engineering_bytes": 199971010
+    },
+    "actual_new_receipt_delta": 280465,
+    "initial_publication_attempt": "Stopped before any Git tree mutation because the actual current tree plus 34327 bytes exceeded 200000000.",
+    "source": "dd403dbb90088c9af8428efa49d846a727eeb37c",
+    "old_rows": 14,
+    "new_rows": 15,
+    "prior_rows_unchanged": true,
+    "first_step6_unchanged": true,
+    "net_bytes": -32067,
+    "original": {
+      "path": "notes/batch554_original_M28_context_and_preserved_return310_frame_4f20805d.json",
+      "bytes": 33100,
+      "sha256": "5c53b46399d151fec311f9bec4211c4daddb965d4823ef9e6feae6996ba5fd4b",
+      "git_blob": "35dc40146654dad8abe09283f91a79015f3df76c"
+    },
+    "files": [
+      {
+        "path": "notes/batch554_original_M28_context_and_preserved_return310_frame_4f20805d.json",
+        "bytes": 660,
+        "sha256": "be32f954846a547f91946c14ce808b1809f5882a472701e6d93a2abfab8ab082",
+        "git_blob": "56d0999f45be6fe3fe3ec376ec5c8c928c4ab62a"
+      },
+      {
+        "path": "parameters/registered_historical_batch_record_locations_page3_4f20805d.json",
+        "bytes": 5881,
+        "sha256": "a98366fbc6420f53de314dd3bf91dfc88b44720298ddaf7bff4fb8347f352e14",
+        "git_blob": "f35f2d83df4f906893465c335f4fa7ed53832c6b"
+      },
+      {
+        "path": "scripts/restore_registered_historical_batch_records_page3_4f20805d.py",
+        "bytes": 5120,
+        "sha256": "734be97314e254c9ad12b30372e23a0ac21a4dc4e0c567caa1616411a9b8ccca",
+        "git_blob": "e0f342814f38494c9c720807440f15c09029b8bf"
+      }
+    ]
+  }
+}

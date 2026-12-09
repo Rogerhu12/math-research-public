@@ -1,0 +1,16 @@
+{
+  "name": "compare-H060-original-M20-pose-and-554-M28-on-the-signed-embedded-field",
+  "script": "compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_H060_original_M20_pose_rows_and_the_observed_M28_rows_4f20805d.json",
+    "--plan-sha256",
+    "ffdcc89e679df76bd4c7df54a5613d3029747ee1d05a7ae2905ea8bc3850e8bf",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

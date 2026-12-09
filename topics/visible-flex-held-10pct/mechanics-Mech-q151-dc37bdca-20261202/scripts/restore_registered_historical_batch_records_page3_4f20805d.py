@@ -10,8 +10,8 @@ import subprocess
 TASK = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = "parameters/registered_historical_batch_record_locations_page3_4f20805d.json"
-REGISTRY_BYTES = 5508
-REGISTRY_SHA256 = "5f271d13a60f30199f9cf1dbcb1d9444d282e47a6aba0e2c3422956cd5cb60b5"
+REGISTRY_BYTES = 5881
+REGISTRY_SHA256 = "a98366fbc6420f53de314dd3bf91dfc88b44720298ddaf7bff4fb8347f352e14"
 
 def require(ok, reason):
     if not ok:
@@ -52,7 +52,7 @@ def run(args=None):
         name, size, digest, blob, psize, pdigest, pblob = row
         parts = PurePosixPath(name).parts
         require(len(parts) == 2 and parts[0] == "notes"
-                and re.fullmatch(r"batch(?:539|54[0-9]|55[0-3])_[A-Za-z0-9_.-]+_4f20805d\.json", parts[1])
+                and re.fullmatch(r"batch(?:539|54[0-9]|55[0-4])_[A-Za-z0-9_.-]+_4f20805d\.json", parts[1])
                 and name not in entries and all(type(v) is int and 0 < v < 100000 for v in (size, psize))
                 and all(re.fullmatch("[0-9a-f]{64}", v) for v in (digest, pdigest))
                 and all(re.fullmatch("[0-9a-f]{40}", v) for v in (blob, pblob)),
