@@ -160,3 +160,5 @@
 
 - [双侧真实cut半径、固定面积的最佳偏移、可放开的真初径，以及旧末态相似全类16.4438ppm门](results/R940-the-midpoint-of-the-two-directed-cut-radii-maximizes-thickness-at-prescribed-area-on-every-parallel-torus.md)。
 - [四次实际法向物形更新与十二个归一面积谐幅、等面积焦球和真实三Gram](results/R940-four-physical-normal-updates-on-the-rolling-torus-reduce-the-harmonic-period-spread-and-test-twelve-normalized-area-amplitudes.md)。
+
+- [Three curvature moments for a plane projection and a right inverse for the inner tilt](results/R940-the-three-curvature-moments-of-a-plane-projection-remove-the-flat-port-borders-and-the-radial-tilt-has-an-explicit-inverse.md).
