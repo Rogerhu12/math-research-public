@@ -1,5 +1,9 @@
 # 离完成还缺什么
 
+[整正帽Gauss质量与Hu活动区](results/R940-the-spherical-area-of-a-complete-positive-curvature-component-obstructs-a-changing-transverse-shear-and-a-Hu-donor.md)：新共同圆端、整径收缩及物理横剪的全族reach≥.82、D₀<7.97、同相δmat>2.4443349及δE>0。48210468907全帽细网末log7.6203，均迹13.6108。初末剪幅不同使唯一大正分量质量严格改变，任重标不能精确等距；原Hu移动供盘整正分量质量<2π，也不能代这整帽。后继真实空间须使抛物圈的全弧长κg函数与分量质量同时相同，仍欠跨缝完整共同g。
+
+根现真28物/61层同返，独立完整相对Gram .21515656、rκ1.08083173，尚未同时达标（df98ef4f）；真C²芯已有整片1ppm证，但固定Hermite残量下界2.444072e−10，机器精化须更换近似阶层或接真Cauchy场。
+
 [固定光滑g的有限阶混型纬缝](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：在完整负区有实际k≥c与强输入肩时，下降端R=q+dp的非扩张交换控制出缝全二形；斜投影、Savin 2.6与秩一跳跃给正侧至缝C²。k锥在旧BLW极限封闭。静球还须该类真正inf=0与全几何；直接时间族另须C²时间连续。
 
 [精确弱极限的分区升级](results/R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md)：正K区直接用Hornung–Velčić 2.1；有固定强肩、k≥c且强解扫全的负K圈条带可用两闭一形式的Lipschitz质量坐标作弱强唯一；有真实单侧连续二形时，非特征抛物缝自动相合。inf=0、材料紧性、缝迹与时间C²仍欠。
