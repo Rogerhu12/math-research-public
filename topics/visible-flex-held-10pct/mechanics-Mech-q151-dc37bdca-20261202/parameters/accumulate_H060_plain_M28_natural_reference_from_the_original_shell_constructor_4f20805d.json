@@ -1,0 +1,51 @@
+{
+  "schema": "q151-H060-plain-M28-ordered-natural-reference-v1",
+  "entry": [
+    "scripts/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.py",
+    "bdee2b286be97eefb4476203f1632bccc27bb2291cdfa647b519c46bd99ae6f1"
+  ],
+  "mobile_entry": [
+    "scripts/contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+    "afa8bfb617a427c22063792e0adc435882f4398bd14a33018be1af08dae41bfa"
+  ],
+  "mobile_plan": [
+    "parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d.json",
+    "d445e1337d77caf760ef24c80b57a27b8328d23fc6730a6683353364707f666b"
+  ],
+  "tangent_sha256": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+  "free_shell_sha256": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+  "soft_minutes": 20,
+  "continued": null,
+  "constructor": [
+    "scripts/contact_F15_80deg_K24_M28_from_signed_M24_4f20805d.py",
+    "6b5654ed33af71d1444b1ce2ee1a7f61de2b675ffad45e18b4097180cb056f74"
+  ],
+  "ordered_stage_574": [
+    "scripts/accumulate_H060_M28_original_natural_tangent_in_ordered_stages_4f20805d.py",
+    "7f6d2707d907b2c31b93a7066d0d0515a2cdb53038f4b0d39fd904cd4c4bf0d2"
+  ],
+  "reference_574": [
+    "results/runs/48364560291/extension-1-read-H060-M28-complete-84-natural-batches-and-33-final-blocks/output/actual_H060_original_ordered_natural_tangent_checkpoint.json",
+    "f51a130e984ab7fa33ec0b18992da89c92e4c326b6b427eb5db69effb72420b2"
+  ],
+  "plain_grid_554": [
+    "results/runs/48290685984/extension-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid/output/coordinates/original_M28_target/construction.json",
+    "e17b0723928d4b4895518d835440489adc835f6e3b29e1a24cb6cf0204cec5e3"
+  ],
+  "input_locations": [
+    {
+      "path": "results/runs/48364560291/extension-1-read-H060-M28-complete-84-natural-batches-and-33-final-blocks/output/actual_H060_original_ordered_natural_tangent_checkpoint.json",
+      "bytes": 15709,
+      "sha256": "f51a130e984ab7fa33ec0b18992da89c92e4c326b6b427eb5db69effb72420b2",
+      "git_blob": "3d717e44f02ed0dd463ab250928d4215f9d8246f",
+      "commit": "3b8bcf382124cbcbe0dd6e6d4e6f4d5f23183b94"
+    },
+    {
+      "path": "results/runs/48290685984/extension-1-H060-fixed-free80-mobile-F51-with-the-original-M28-process-and-grid/output/coordinates/original_M28_target/construction.json",
+      "bytes": 9270,
+      "sha256": "e17b0723928d4b4895518d835440489adc835f6e3b29e1a24cb6cf0204cec5e3",
+      "git_blob": "ad7bee60bd6ca7669ec418a51620fd74754d164d",
+      "commit": "357beb363eaf40e3b3a70c96bf39f7d421aed961"
+    }
+  ]
+}

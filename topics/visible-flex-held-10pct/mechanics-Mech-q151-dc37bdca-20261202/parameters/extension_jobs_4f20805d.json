@@ -1,29 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 582,
+  "batch": 584,
   "jobs": [
     {
-      "name": "read-H040-return105-after-561-future-radius-continuation",
-      "script": "read_H040_return105_actual_future_radius_policy_and_original_total_models_4f20805d.py",
+      "name": "H060-plain-M28-original-shell-ordered-natural-reference",
+      "script": "accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_return105_after_the_561_future_radius_continuation_4f20805d.json",
+        "{task}/parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.json",
         "--plan-sha256",
-        "2cddb9005a53b02f4734c2bb9f997daea7f297b9e6bef4830f209bf78d464fc0",
+        "c03f4d8b0828db85071446c4493992836154e2094d579fb33404ee8392e928d6",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}"
+        "--minutes",
+        "20"
       ]
     },
     {
-      "name": "H040-soft-free270-seven-steps-and-1824-short-trial-tiles-with-K20-ancestry",
-      "script": "contact_H040_soft_free270_fine_gram_with_the_exact_embedded_K20_parent_4f20805d.py",
+      "name": "H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions",
+      "script": "contact_H080_sync657_from_48_steps_with_positive32_paired_work_and_coupled_directions_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft_free270_continue_7_steps_and_1824_short_trial_tiles_with_K20_ancestry_4f20805d.json",
+        "{task}/parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d.json",
         "--plan-sha256",
-        "c355beba2d42b6e9c6666acc879605cf50f654aae8ebac60a94e1d1bd7626577",
+        "e47941e41f9e1772a7e58eb668bab4c02a4dd34f2e2b82f74e815617f4460840",
         "--cache",
         "{cache}",
         "--grid-dir",

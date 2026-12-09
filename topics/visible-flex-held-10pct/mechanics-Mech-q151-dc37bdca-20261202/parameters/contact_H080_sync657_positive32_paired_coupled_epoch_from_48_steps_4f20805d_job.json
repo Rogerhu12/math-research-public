@@ -1,0 +1,22 @@
+{
+  "name": "H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions",
+  "script": "contact_H080_sync657_from_48_steps_with_positive32_paired_work_and_coupled_directions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d.json",
+    "--plan-sha256",
+    "e47941e41f9e1772a7e58eb668bab4c02a4dd34f2e2b82f74e815617f4460840",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

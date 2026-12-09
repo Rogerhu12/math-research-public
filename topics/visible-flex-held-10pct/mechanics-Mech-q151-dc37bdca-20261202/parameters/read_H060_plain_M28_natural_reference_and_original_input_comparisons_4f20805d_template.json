@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-plain-M28-natural-reference-readback-v1",
+  "entry": [
+    "scripts/read_H060_plain_M28_natural_reference_and_original_input_comparisons_4f20805d.py",
+    "373d3af5029ec8026229f088bcfe960c3ef65b7abbaa4ba24069caab1c9fe3e3"
+  ],
+  "physical_entry": [
+    "scripts/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.py",
+    "bdee2b286be97eefb4476203f1632bccc27bb2291cdfa647b519c46bd99ae6f1"
+  ],
+  "physical_plan": [
+    "parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.json",
+    "c03f4d8b0828db85071446c4493992836154e2094d579fb33404ee8392e928d6"
+  ],
+  "physical_job": [
+    "parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d_job.json",
+    "9186dd8de1d95076649b6303d745983703ea78f376f80df888abe4fce09e0a9c"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "reader_case": null
+}

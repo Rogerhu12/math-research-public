@@ -111,3 +111,7 @@ R43实际pull公开18:32:08.077455、私有18:32:12.694084 UTC；三README不变
 ## 583 容量与原输入
 
 34旧收据的完整正文固定dd403，page3现273条；原路径由既有恢复器取得同一原bytes/SHA。本批未改master582，H4两作业继续。free50原K32/K36已真保存至run48374987218/job148557290958/ZIP16321070794，SHA082c8213…、86827718 B，完整登记见[583](notes/batch583_historical_capacity_and_verified_original_free50_input_preservation_4f20805d.json)。657新32源、H6普通自然输入和H8旧phase恢复尚在源码审阅，不能算执行结果。
+
+## 584 新派两项
+
+清单H060-plain-M28-original-shell-ordered-natural-reference与H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions；前者20分钟阶段，后者原270/4/0。H6新矩阵只核原输入恢复，579物理搜索继续，c357不变。657旧48步/740件/i48来源保留，新TOTAL为空、R1e−8，初态复用真实563。完成后按真实Step7和完整ZIP绑定各自pure，先审原矩阵/实际成对功，再判断驻定与2%。源与参数见[584](notes/batch584_positive32_paired_coupled_search_and_original_plain_M28_inputs_4f20805d.json)。

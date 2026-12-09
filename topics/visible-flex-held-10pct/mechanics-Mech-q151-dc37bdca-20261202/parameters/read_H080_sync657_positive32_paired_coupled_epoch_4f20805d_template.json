@@ -1,0 +1,27 @@
+{
+  "schema": "q151-H080-sync657-positive32-paired-coupled-readback-v1",
+  "entry": [
+    "scripts/read_H080_sync657_actual_positive32_paired_work_and_coupled_epoch_4f20805d.py",
+    "077f65dfae5fad5c8270e19b6494eeb8261f9dc26de74cfa7ddf170f9b934338"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_from_48_steps_with_positive32_paired_work_and_coupled_directions_4f20805d.py",
+    "6ccf33d11e98c0ccebeb8db3d73eee1785e0b227b4e0435061f1b2708ee81e4c"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d.json",
+    "e47941e41f9e1772a7e58eb668bab4c02a4dd34f2e2b82f74e815617f4460840"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d_job.json",
+    "ebd0d55e6f7a8df7353bafa7e21f8a6819f648717a8097cf4d1373094e20d985"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "original_step_conclusions": null,
+  "scope": "Bind only to a real completed physical job and complete official ZIP. Read arrays/checkpoints; do not run equilibrium, contact, material integration or a new proposal."
+}

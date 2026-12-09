@@ -1,0 +1,18 @@
+{
+  "name": "H060-plain-M28-original-shell-ordered-natural-reference",
+  "script": "accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/accumulate_H060_plain_M28_natural_reference_from_the_original_shell_constructor_4f20805d.json",
+    "--plan-sha256",
+    "c03f4d8b0828db85071446c4493992836154e2094d579fb33404ee8392e928d6",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "20"
+  ]
+}

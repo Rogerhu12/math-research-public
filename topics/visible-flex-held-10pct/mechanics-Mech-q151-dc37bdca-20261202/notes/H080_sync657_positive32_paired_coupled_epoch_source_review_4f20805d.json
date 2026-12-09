@@ -1,0 +1,213 @@
+{
+  "schema": "q151-H080-sync657-positive32-paired-coupled-source-review-v1",
+  "status": "Unbound review draft; no main ref update, dispatch or numerical execution",
+  "sources": {
+    "core": [
+      "scripts/continue_H080_sync657_positive32_paired_coupled_core_4f20805d.py",
+      "9026651a25ffda6d47fd349d9b46cf2c525e953b157a24ebc34f68eeb746e7d8"
+    ],
+    "worker": [
+      "scripts/contact_H080_sync657_from_48_steps_with_positive32_paired_work_and_coupled_directions_4f20805d.py",
+      "6ccf33d11e98c0ccebeb8db3d73eee1785e0b227b4e0435061f1b2708ee81e4c"
+    ],
+    "reader": [
+      "scripts/read_H080_sync657_actual_positive32_paired_work_and_coupled_epoch_4f20805d.py",
+      "077f65dfae5fad5c8270e19b6494eeb8261f9dc26de74cfa7ddf170f9b934338"
+    ],
+    "plan": [
+      "parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d.json",
+      "e47941e41f9e1772a7e58eb668bab4c02a4dd34f2e2b82f74e815617f4460840"
+    ],
+    "job_template": [
+      "parameters/contact_H080_sync657_positive32_paired_coupled_epoch_from_48_steps_4f20805d_job.json",
+      "ebd0d55e6f7a8df7353bafa7e21f8a6819f648717a8097cf4d1373094e20d985"
+    ],
+    "future_pure": [
+      "parameters/read_H080_sync657_positive32_paired_coupled_epoch_4f20805d_template.json",
+      "0942b11a31438c9846428f89ae2e9f7d641110893a3e1651dcff5155fd25ad17"
+    ],
+    "paired_helper": [
+      "scripts/pair_H080_sync657_future_trials_on_the_original_uniform_and_positive_rectangles_4f20805d.py",
+      "8c2c524030d5016d1dc9699c2f7e234595e16f46408db692ead548047acdb8de"
+    ],
+    "original_after": [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ],
+    "original_search": [
+      "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+      "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+    ],
+    "original_direction": [
+      "scripts/contact_phase_fine_trust_4f20805d.py",
+      "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+    ],
+    "original_coupled_contact": [
+      "scripts/contact_loaded_tangent_4f20805d.py",
+      "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+    ],
+    "original_radius": [
+      "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+      "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+    ],
+    "radius_thresholds": [
+      "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+      "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+    ],
+    "exact_geometry_helper": [
+      "scripts/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.py",
+      "b8fb3cfb5d9b4f3e6bbb41583948756082c5c979061aba598ee4825533b5a337"
+    ],
+    "exact_geometry_plan": [
+      "parameters/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.json",
+      "d1c3da873d711a2838d56f8f791932fa296268aa4cf0ec459a3bc76df84a6e51"
+    ],
+    "original_observer": [
+      "scripts/measure_H080_sync657_same_48_step_field_on_positive_16_and_32_rectangles_4f20805d.py",
+      "2e9bf0f4465596f40456efad17e5f44c346544a5864dcad2e002a718e614dfd2"
+    ],
+    "original_observe_body_sha256": "bcf15cb50db5d1c28d5bd57b2693d25b87452640370905cfa31cab7155d7b9f9"
+  },
+  "real_source": {
+    "accepted_count": 48,
+    "current_point": [
+      "5852964fccdb4a206627a842bc3dc6b43447a96b5dc1a052001160076ba09f9c",
+      "53eb2fbdc4fabc65be53dbee3538e079584563b59c53444f2530d1bdc7234b03"
+    ],
+    "radius": 1e-8,
+    "original_members": 740,
+    "inventory_sha256": "bb10535bd4de1ba4c37885a7521e2d8f9c2dc3c46a0b929a9142addad341e27d",
+    "received": [
+      "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader/actual_H080_soft_sync90_657_recent_total_gradient_field_and_models.json",
+      "9e024573a2cde82570ad30de6667139fd6e764ca9d0afa8b230abd03926f612f"
+    ],
+    "restore": [
+      "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader/restore_H080_soft_sync90_657_middle_membrane_work.json",
+      "811e5fb6cc3b0160179c14a457a1b3ab40ed871bf388eac4a98fbaeb722bbfcd"
+    ],
+    "completed_positive_sources": [
+      "results/runs/48319388235/extension-1-measure-H080-sync657-same48-field-positive16-32-and-saved-arrays/output/H080_657_same_48_step_field_positive_16_32_sources.json",
+      "2a7511ad61cb66afc56cfa618bdb268c6b9326742f573fc85fb7dc5a679a8dbf"
+    ],
+    "completed_execution": {
+      "run_id": 48319388235,
+      "job_id": 148357542866,
+      "source_commit": "20793caab2dbd3eb1382bc8a6518662d4169a330",
+      "attempt": 1,
+      "case": "measure-H080-sync657-same48-field-positive16-32-and-saved-arrays"
+    },
+    "completed_archive": {
+      "run_id": 48319388235,
+      "job_id": 148357542866,
+      "source_commit": "20793caab2dbd3eb1382bc8a6518662d4169a330",
+      "archive_id": 16296193798,
+      "archive_name": "q151-extension-48319388235-1-measure-H080-sync657-same48-field-positive16-32-and-saved-arrays",
+      "archive_bytes": 8604326,
+      "archive_sha256": "b4f77d5138f7e1bd072b2a9bcea148aaec71f29b105a2506bc2967235875aae6"
+    },
+    "full_W_actual": {
+      "run_id": 48350524652,
+      "job_id": 148469610529,
+      "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+      "archive_id": 16309951806,
+      "archive_bytes": 3207020,
+      "archive_sha256": "51fc7aac988dedf22af2a78bf01503c142ed09cb44e37583bbcf776c2a09654b",
+      "member": [
+        "H080_657_actual_complete_W_at_the_48_step_field.npz",
+        3177532,
+        "8bd2fd343abe34ee28a777222a438ce7158f530708d34ab0ffa21cbac3c27c99"
+      ],
+      "W_raw": "85168b888cab991423400be722139e78a6e51f16ac7807145a5bd030ae2abffd",
+      "shape": [
+        657,
+        650
+      ],
+      "role": "Existing observation; new physical producer reconstructs the same signed frozen frame and checks its original raw. This diagnostic is not recomputed."
+    }
+  },
+  "execution_contract": [
+    "The exact existing geometry ZIP15857421710 is materialized before its original consumer; original blob/ZIP/member checks remain.",
+    "Original563 frozen construction is copied with the unique observed body removed at its verified bcf15 hash. The new callback is installed only after actual frozen geometry and all retained natural/material inputs exist.",
+    "Original740 members are restored to their original output paths and rechecked in finally. Oldi48 and all its work remain unchanged. Only positive32_paired_epoch receives new files.",
+    "Initial32 shell/projected vectors come from the actual completed563 original ZIP; current48 uniform/row0 and16/32 are not reintegrated.",
+    "An independent accepted NPZ contains the literal48-row prefix, empty new650 SHELL S/Y, and actual inherited1e-8 radius. The new source is not retroactively assigned to old accepted rows.",
+    "Seed=actual saved650 shell proposal plus original48 chronological SHELL secant updates once. Old TOTAL pairs are not replayed. This seed is explicitly approximate; contact/springs assemble afresh in full652 matrix using original592 implementation.",
+    "Original2bc direction is called through original97b83 search. Matrix,g,delta,shift,radius,norm,slope and unshifted curvature are recorded. No current exact Hessian claim, inverse, new material Hessian, diagonal fallback or gamma algorithm is added.",
+    "Original6cc2 correction keeps its original80 total accepted-iteration cap and13-length search. Two energy uses change: Armijo and the second lengths curvature term consume the same genuine new32 paired estimate.",
+    "All12 signed Neumaier sum/compensation terms plus contact+spring enter final fsum. The second accumulator row is not an error bound. Ordinary subtraction is a diagnostic only. No upper/rigorous-bound acceptance requirement is created.",
+    "Originalbe5a coupled-mode radius policy uses actual_decrease=-paired_work, original quadratic prediction and originalc2a3 thresholds. Actual initialR is retained. No TOTAL protected-mode wrapper is applied to this actual coupled route.",
+    "Every accepted new step records original650 SHELL s/y separately from complete652 TOTAL endpoint s/y. The latter begins empty and is not silently fed into the shell model.",
+    "Original G3/G5 source and common-face comparisons are emitted only after primary32 stationarity;16 remains an adjacent source. Final overall acceptance stays null until those actual original comparisons are reviewed.",
+    "Future resume preserves the plan/case/epoch and adds only signed --resume/--resume-sha256. The reader lists every committed new member and retains uncommitted model NPZ, distinct from incomplete temporary files.",
+    "Pure verifies actual official execution/whole ZIP,740 old inventory/prefix, original source arrays, paired accumulators, both energy uses, coupled input records, decisions/radius, newSHELL/TOTAL pairs and genuine partial cursors; no material/contact kernel or solver is run."
+  ],
+  "native_preload_handoff": {
+    "modify_public_selector": false,
+    "request_to_root": "Clone the already signed574657 exact-native row for this new worker/case; preserve every original ZIP/path/source value and all existing rows. Root owns the shared selector merge.",
+    "new_worker": [
+      "scripts/contact_H080_sync657_from_48_steps_with_positive32_paired_work_and_coupled_directions_4f20805d.py",
+      "6ccf33d11e98c0ccebeb8db3d73eee1785e0b227b4e0435061f1b2708ee81e4c"
+    ],
+    "new_case": "H080-sync657-48-steps-positive32-paired-work-with-original-coupled-directions"
+  },
+  "static_checks": {
+    "original_unique_anchors": {
+      "observation": "bcf15cb50db5d1c28d5bd57b2693d25b87452640370905cfa31cab7155d7b9f9",
+      "runtime_anchors": [
+        [
+          "    original_integrate=inner.physical.panels.integrate",
+          1
+        ],
+        [
+          "observe_current(a,p,fresh,rule,sites,guard)",
+          1
+        ],
+        [
+          "original_pending_retained=True,new_equilibria=0)",
+          1
+        ],
+        [
+          "    save(a.out/ORIGIN,mark)",
+          1
+        ],
+        [
+          "all_original_bytes_unchanged=True,accepted_count=48,new_accepted_steps=0)",
+          1
+        ]
+      ],
+      "final_panels": [
+        [
+          "    ab={n:np.polynomial.legendre.leggauss(n) for n in (4,8)}",
+          1
+        ],
+        [
+          "        H0=raw(ctrl.shell._reference),W=raw(ctrl.W),A=raw(ctrl.A),orders=[4,8],material_gradient=raw(base_gradient),",
+          1
+        ],
+        [
+          "        for ri,n in enumerate((4,8),1):",
+          1
+        ],
+        [
+          "    for ix,n in enumerate((4,8),1):",
+          1
+        ]
+      ]
+    },
+    "source_brackets_balanced": true,
+    "local_python_run": false,
+    "compiled_in_python": false,
+    "numerical_tests": false,
+    "full_direction_rerun": false,
+    "ordinary_difference_used_as_paired_evidence": false,
+    "main_updated": false,
+    "job_dispatched": false
+  },
+  "remaining_review": "Root and447 inspect complete new sources. Actual successful restoration/new progress remain unknown until an authorized real job.",
+  "diagnostic_correction": {
+    "preceding_unbound_commit": "e7fc3e3b366c4648cff570994a9232450afe2edb",
+    "scope": "Only the ordinary energy subtraction diagnostic for each quadrature order now uses its own same-order parent energy, and the pure reader verifies it. Paired work and all acceptance/length calculations are unchanged.",
+    "old16diagnostic": "trial16 minus parent32",
+    "corrected16diagnostic": "trial16 minus parent16"
+  }
+}
