@@ -56,3 +56,16 @@ Each row gives original UTF8 bytes,SHA256,Git blob and new bytes. The ordinary c
 - computations/run10-complete-immutable-point-source-family-delivery.json: 32949B, 1d934717145c38fc73fdaff76ba91a1c9180e25625109812c17683cca2d0dfdf, ed7f53ec92a20d0f0ba14691f86593b033b18c0a -> 22501B.
 
 Root executed the actual complete updated reader in V8 with UTF8/base64/hash-compatible adapters and compared all seven entire original byte strings, including native Git SHA1 framing. The publication independently runs the ordinary Node reader and every prior nine-file/historical-layer gate. The shared metadata table has 118 rows; the new reader is 83775B. Net saving before this explanatory ledger is 70704B. No mathematical evidence was deleted, inferred or replaced.
+
+## Four further complete Run10 role maps — R1494
+
+Only reviewed whole-file path/SHA256 identity pairs are shared. All 446 role labels, scientific parameters, values, budgets, commands and results stay literal. The 118 preceding identities remain in the same order; 15 newly reviewed complete identities extend the table to 133. The ordinary reader restores all eleven family files and the older schemes exactly; no scientific body is put in a metadata table.
+
+|File in computations/|Complete old UTF-8 bytes|Complete old SHA256|Complete old Git blob|New bytes|
+|---|---:|---|---|---:|
+|run10-complete-R716-moment-source-delivery.json|33949|0a1e3b616aaead725641cd5f52ab535a6c69462b7b9519121b59dcafff34d9ef|2f0b95d62319dd799f01672552573515e07e0cdc|25245|
+|run10-complete-closed-phase-grip-source-delivery.json|52839|d1156d22d3836f875e522bc1b417614d66e8e2c58e96e3f5d4270dc0ebbfe2f5|348ce67bf3140937a1131503b0aaea45c5975e00|44141|
+|run10-frequency-M320-immutable-point-complete-delivery.json|40574|a44d27c635dffc3cc091fbcd51fa8c48621f95dccaf188efe676fc3e71ea4c7f|c2fdb5cee3e847ec2db459d5ff3f94b7ff1b1b07|28061|
+|same-run10-complete-reference-solver-prepared-delivery.json|39811|c1d6fda4050d5dadddcdd6dfd395248444a6211de96aa337c73e1219bc1feb1b|2d01702c2cb9b4bb0172f5fba5907c782721fc43|17617|
+
+The four new whole-file restore gates and all preceding gates run natively before commit. Direct V8 execution of the actual updated ordinary reader has separately reproduced every complete old byte string, SHA256 and Git blob framing for all eleven files. Reader increase 2144B; four-file reduction 52109B; net saving49965B. No large scientific output was read or partitioned.

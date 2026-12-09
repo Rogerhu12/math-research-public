@@ -81,3 +81,7 @@
 ## R1493 — exact fixed-metric four-jet on a thick analytic sphere
 
 [Proof and complete corrected certificates](results/R1493-fourth-order-fixed-metric-bending-on-a-thick-analytic-sphere.md): the true 2/5 shooting root and unique H in (3.824,3.826) pay both cubic Fredholm rows; all fourth orders are strictly nonresonant. Global Cartesian analytic fields, ONE fixedg, remainder O(e^5), initial reach>=.805,D0<7.85. Full corrected 52/16,64/28 native budgets and exact integer quadrature moments checked. No macroscopic flex or fifth-order assertion.
+
+## R1494 — exact global stresses and reduced mean-curvature action
+
+[Proof](results/R1494-exact-rotation-stresses-and-reduced-mean-curvature-potential.md): fifth compatibility uses only cubic fields; the exact action differential gives B=8C and directed K2=20K5. Real-ray e6 and signed e7 supply the two transverse compatibility conditions. All corrected direct/stress and action cross-check budgets retained;no fifth/sixth common zero or finite movie proved.

@@ -425,3 +425,9 @@ Corrected original52/16+64/28 whole337-cell Fredholm integrals48316496658 paid;s
 ALL13cut/14capscale/330collar originalfractions returned;failedjoins andnatural nonconvergence preserved in fullreturns note.
 OSC fullendedbudgets+15actualpulls;SP own3155B nativeD/material cert andall9transfers+135x6x32 ended,49timeG.01461253;noGram/tube transfer.
 Seven reviewed Run10 administrative identity groups share118 wholefile identities;allscience/rolelabels literal;sevennew+nineprior ordinary restoration gates beforepush.
+
+2026-12-09 14:35:04 Astra-larger-6b811939-20261207 actualpull150209fd943770745e5a0cf6958e5713223c0622;allthreeREADMEdiffsguarded;R1494 exactstresses/reducedaction published.
+Fixedg cubicfields determine fifth/sixth compatibility via e6/e7;B=8C,K2=20K5 exact;bothstrictzeros/finiteflex OPEN.
+Complete prior changed-mother budgets,6 corrected leadingfield jobs,and4+4action jobs retained;old sampled fifth nearzero invalid,allfailuretails preserved.
+SP/OSC all new actualpull heads recorded inH;newmother/endpointclock/twoEnnepercap physicaldirections continue,no metric/tube transfer.
+Four further reviewed Run10 administrative role maps share133 wholefileidentities;allscientificfields literal,20current restoration gates plusallhistorical layers beforepush.
