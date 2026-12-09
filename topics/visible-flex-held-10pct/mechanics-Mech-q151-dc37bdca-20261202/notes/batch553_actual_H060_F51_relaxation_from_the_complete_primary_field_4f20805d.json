@@ -1,0 +1,631 @@
+{
+  "schema": "q151-actual-H060-F51-relaxation-from-complete-primary-field-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 553,
+  "previous_publication": {
+    "commit": "2fd30a2b11bba3d24784d3bbfcf6ff0607e8a3e5",
+    "parent": "382a1e792c6d9d9cfcb822df857e37aea8caff00",
+    "root_tree": "56099713287b3711d1edae5c8c721903fac8af5d",
+    "current_head": "2fd30a2b11bba3d24784d3bbfcf6ff0607e8a3e5",
+    "engineering_tree": "84a3f083207a72da56b10da3dd62e5dc07ae49bc",
+    "engineering_bytes": 199675633,
+    "files": 34,
+    "attempts": 1
+  },
+  "publication_baseline": {
+    "commit": "2fd30a2b11bba3d24784d3bbfcf6ff0607e8a3e5",
+    "engineering_tree": "84a3f083207a72da56b10da3dd62e5dc07ae49bc",
+    "engineering_bytes": 199675633,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "actual_current": {
+    "path": "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/actual_H060_F51_original_allowed_forces_at_the_embedded_point.json",
+    "bytes": 19986,
+    "sha256": "a1001f4612b938a49eb133a0d9d201ac2936700f7b659323362dd3101df40b9f",
+    "git_blob": "f17e4deb802fb9995d169364b2bebab8e884b7db",
+    "ref": "8c09de9e4fc2c2862d89df24608cd1e143b7be8e"
+  },
+  "actual_restore": {
+    "path": "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/restore_H060_F51_same_point_material_work.json",
+    "bytes": 972,
+    "sha256": "658f21737c79be4f14c760a3b08f15ea1db90813699f16416d060cc44fe3b409",
+    "git_blob": "7bf4bca6fe2d1149ffd4c4a079b258d13692a35b",
+    "ref": "8c09de9e4fc2c2862d89df24608cd1e143b7be8e"
+  },
+  "original_point": {
+    "path": "results/runs/48264755481/extension-1-H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint/output/H060_F51_same_point_measurement.json",
+    "bytes": 16311,
+    "sha256": "7930caa074027cc836781522a3c91526731287c6b7a2d5347a67232516ec1bf6",
+    "git_blob": "21b85f5329d2963e4322a2a186e13b00aa04535b",
+    "ref": "6c3c5ba44b225dbaca16dfcc51026dcde0846d5f"
+  },
+  "original_M28_sources": [
+    {
+      "path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      "bytes": 72515,
+      "sha256": "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e",
+      "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "path": "scripts/contact_F15_M24_M28_order_map_4f20805d.py",
+      "bytes": 4773,
+      "sha256": "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f",
+      "git_blob": "1fce9e24f6460521504fdcc34fa49aea3a832b22",
+      "ref": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+    }
+  ],
+  "field_contract": {
+    "physical_coefficients": 4227,
+    "allowed_coefficients": 4221,
+    "new_base": 4113,
+    "original_known_columns": [
+      72,
+      12,
+      24
+    ],
+    "fixed_finger_reactions_in_stationarity": false,
+    "stationarity_threshold": 0.00002,
+    "adjacent_relative_threshold": 0.02,
+    "initial_complete_primary_tiles": 4436,
+    "new_initial_material_traversals": 0,
+    "original_basis_recovered": false,
+    "new_basis_is_space_enrichment": false,
+    "known_start_projected_inf": 0.07721800997229379,
+    "accepted_new_fields_at_dispatch": 0
+  },
+  "actual_parameter": {
+    "schema": "q151-H060-mobile-F51-explicit-base-and-original-108-directions-v1",
+    "entry": [
+      "scripts/contact_H060_F51_equilibrate_the_nonstationary_point_in_saved_physical_directions_4f20805d.py",
+      "a8e97a41f0290a749c73605c50c6f5f953b6d7925cc68eb8eb5194b392ac21af"
+    ],
+    "frame_worker": [
+      "scripts/establish_H060_F51_original_directions_and_new_bulk_coordinates_4f20805d.py",
+      "6fd558de252d6f551cd1f7ac604ba3f12bd625d23a55da05527ae1b9ecca83cc"
+    ],
+    "original_worker": [
+      "scripts/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+      "e0be361829ce30d2fc7809c41f1511444933bba6c19c987e9a7c09986cf5f52e"
+    ],
+    "original_request": [
+      "parameters/measure_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.json",
+      "84685282b667ba3b2351d96f78247bc03020713a01c08108b13cb737ef914295"
+    ],
+    "original_residual": [
+      "scripts/H060_original_M28_and_F51_residual_scale_from_physical_TOTAL_4f20805d.py",
+      "f748ad924c637b3c6c59d1859b029635e55e7202b9bde779250e1cec0dcf10bd"
+    ],
+    "original_readback": [
+      "scripts/read_H060_F51_embedded_4197_forces_with_the_signed_material_cursor_4f20805d.py",
+      "f46e68c9c366c357faff1d810131f50d473039589786647837cd172bce2ef172"
+    ],
+    "shared_equilibrium": [
+      "scripts/contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+      "94635f17e070d51e985b8bba8cfce8f8b8d6e3703af5b930b636c326c6f64cd9"
+    ],
+    "transport": [
+      "scripts/materialize_preserved_H040_original_archives_from_signed_byte_chunks_4f20805d.py",
+      "f691520e8493956b8e9fba2d3df3818e20430771b9fe49d96ad29982ae8969b0"
+    ],
+    "paired_response": [
+      "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+      "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+    ],
+    "paired_kernel": [
+      "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+      "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+    ],
+    "paired_tensor": [
+      "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+      "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+    ],
+    "seed_model": [
+      "parameters/H060_F15_radial_frame_matrices_at_the_original_source_registrations_4f20805d.json",
+      "258a69c01a61d4bd4d910fe87e02a603f51889505aac9df2204de44ccebc5496"
+    ],
+    "old_frame": [
+      "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/output/reference/frame.json",
+      "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37"
+    ],
+    "registered_4197": [
+      "parameters/contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.json",
+      "94ad9224dcb63555bb4fc69751c710f08a21fb03914d2dbdcf2253b7436c9c03"
+    ],
+    "M28_summary": [
+      "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e"
+    ],
+    "M28_summary_registration": {
+      "path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      "bytes": 72515,
+      "sha256": "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e",
+      "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    "M28_mapping": [
+      "scripts/contact_F15_M24_M28_order_map_4f20805d.py",
+      "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f"
+    ],
+    "M28_mapping_registration": {
+      "path": "scripts/contact_F15_M24_M28_order_map_4f20805d.py",
+      "bytes": 4773,
+      "sha256": "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f",
+      "git_blob": "1fce9e24f6460521504fdcc34fa49aea3a832b22",
+      "commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+    },
+    "material_fields": [
+      "membrane_J",
+      "bending_J",
+      "shell_J",
+      "min_area_ratio",
+      "quadrature_strain_extrema"
+    ],
+    "inventory": [
+      "parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
+      "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726"
+    ],
+    "archives": {
+      "field": {
+        "run_id": 48264755481,
+        "archive_id": 16269416083,
+        "archive_name": "q151-extension-48264755481-1-H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint",
+        "archive_bytes": 147058375,
+        "archive_sha256": "e1832664398c4a211c4e0301bc9d8b9ead7e925f96e42c4fefc65c83fd47415e",
+        "source_commit": "c3db2bd0d80a0e8e8389db08df2d972e90c2e0f4"
+      },
+      "pressure": {
+        "run_id": 47360470464,
+        "archive_id": 15880821934,
+        "archive_name": "q151-extension-47360470464-1-contact-H060-fixed-out80-two-radii-resume-4185-G5-gradient",
+        "archive_bytes": 2619853,
+        "archive_sha256": "3635a1707c347836b6ed053a5697cc196bd644d6ce5d0a7c01f3ec4758db06a0",
+        "source_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd"
+      },
+      "phases": {
+        "run_id": 47417867513,
+        "archive_id": 15905211335,
+        "archive_name": "q151-extension-47417867513-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases",
+        "archive_bytes": 4475255,
+        "archive_sha256": "3f2fe19d83f7365e585d449b9a717b5aacb6338d15566f881c82e58937760452",
+        "source_commit": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8"
+      }
+    },
+    "preserved": {
+      "pressure": {
+        "preservation_request": [
+          "parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
+          "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726"
+        ],
+        "backup": {
+          "run_id": 48262139901,
+          "archive_id": 16263597026,
+          "archive_name": "q151-extension-48262139901-1-preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
+          "archive_bytes": 7103846,
+          "archive_sha256": "745c8135993f456580de77e440fd15749cc94bf33b85a0b89817765db2b6efed",
+          "source_commit": "2bba29b06e6676dbc8d5e3ad7a2a113e1ffca84f"
+        },
+        "receipt": {
+          "member": "preserved_registered_original_archive_byte_chunks.json",
+          "bytes": 4005,
+          "sha256": "cadb2aafaeedacdea5704e0b2a4a718ce1292c317713f9b7914850138d5dbb6d"
+        }
+      },
+      "phases": {
+        "preservation_request": [
+          "parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
+          "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726"
+        ],
+        "backup": {
+          "run_id": 48262139901,
+          "archive_id": 16263597026,
+          "archive_name": "q151-extension-48262139901-1-preserve-H060-original-pressure-directions-and-the-twelve-phase-modes",
+          "archive_bytes": 7103846,
+          "archive_sha256": "745c8135993f456580de77e440fd15749cc94bf33b85a0b89817765db2b6efed",
+          "source_commit": "2bba29b06e6676dbc8d5e3ad7a2a113e1ffca84f"
+        },
+        "receipt": {
+          "member": "preserved_registered_original_archive_byte_chunks.json",
+          "bytes": 4005,
+          "sha256": "cadb2aafaeedacdea5704e0b2a4a718ce1292c317713f9b7914850138d5dbb6d"
+        }
+      }
+    },
+    "pose_extensions": [
+      [
+        "scripts/contact_F15_80deg_K24_M28_from_signed_M24_4f20805d.py",
+        "6b5654ed33af71d1444b1ce2ee1a7f61de2b675ffad45e18b4097180cb056f74"
+      ],
+      [
+        "scripts/contact_H060_80_two_radii_joint_parent_4f20805d.py",
+        "e7f578e26ee65679fbe3abacc28ac1ef75d9f2fe8f4696fbcaf807fdf6e2fdd1"
+      ],
+      [
+        "scripts/contact_pressure_retained_phase_frame_4f20805d.py",
+        "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f"
+      ],
+      [
+        "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+        "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+      ]
+    ],
+    "acceptance_sources": {
+      "original_search": [
+        "scripts/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py",
+        "0c008110556f853633cb922b886813d1451dd1c0ec6c44a3ac6611712cccc60c"
+      ],
+      "F51_driver": [
+        "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+        "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+      ],
+      "original_reader": [
+        "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+        "130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf"
+      ],
+      "meaning": "The original fixed-gap stationarity test uses 4221 allowed derivatives. At the same stationary point retain G5/8192, G5/4096, G3/4096 and the original 96 by 512 face. The registered 2% adjacent test compares the 4197 and 4221 common-G5 middle maximum absolute strain."
+    },
+    "contact_anchor_source": [
+      "scripts/read_H060_fixed_free80_original_contact_anchor_sequence_and_projected_force_4f20805d.py",
+      "3ac3c2f0de74b4bb945dde6a08b6bb97ff1c9313ec88668d0b5a7a2a488599b5"
+    ],
+    "implementations": [
+      [
+        "scripts/contact_H080_soft_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+        "94635f17e070d51e985b8bba8cfce8f8b8d6e3703af5b930b636c326c6f64cd9"
+      ],
+      [
+        "scripts/contact_H080_neighbour_registered_coordinate_inputs_4f20805d.py",
+        "275514a65ad04711b3a9e025c6cc21c9124acab07fe74a9571d9b1330c1d4db2"
+      ],
+      [
+        "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+        "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+      ],
+      [
+        "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+        "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+      ],
+      [
+        "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+        "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+      ],
+      [
+        "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+        "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+      ],
+      [
+        "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+        "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+      ],
+      [
+        "scripts/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.py",
+        "b1cdb0aa6f95121a0f68495584ec9bb3c408b9a92555bb7f7e0135850113e8e1"
+      ],
+      [
+        "scripts/contact_resume_4f20805d.py",
+        "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+      ],
+      [
+        "scripts/materialize_preserved_H040_original_archives_from_signed_byte_chunks_4f20805d.py",
+        "f691520e8493956b8e9fba2d3df3818e20430771b9fe49d96ad29982ae8969b0"
+      ],
+      [
+        "scripts/H060_original_M28_and_F51_residual_scale_from_physical_TOTAL_4f20805d.py",
+        "f748ad924c637b3c6c59d1859b029635e55e7202b9bde779250e1cec0dcf10bd"
+      ],
+      [
+        "scripts/contact_pressure_retained_phase_frame_4f20805d.py",
+        "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f"
+      ],
+      [
+        "scripts/contact_H060_80_two_radii_joint_parent_4f20805d.py",
+        "e7f578e26ee65679fbe3abacc28ac1ef75d9f2fe8f4696fbcaf807fdf6e2fdd1"
+      ],
+      [
+        "scripts/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py",
+        "0c008110556f853633cb922b886813d1451dd1c0ec6c44a3ac6611712cccc60c"
+      ],
+      [
+        "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+        "130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf"
+      ],
+      [
+        "scripts/read_H060_fixed_free80_original_contact_anchor_sequence_and_projected_force_4f20805d.py",
+        "3ac3c2f0de74b4bb945dde6a08b6bb97ff1c9313ec88668d0b5a7a2a488599b5"
+      ],
+      [
+        "scripts/contact_source_predict_correct_4f20805d.py",
+        "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+      ],
+      [
+        "scripts/contact_loaded_tangent_4f20805d.py",
+        "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+      ],
+      [
+        "scripts/contact_phase_fine_trust_4f20805d.py",
+        "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+      ]
+    ],
+    "fixed_sources": [
+      {
+        "path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+        "bytes": 72515,
+        "sha256": "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e",
+        "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+        "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+      },
+      {
+        "path": "scripts/contact_F15_M24_M28_order_map_4f20805d.py",
+        "bytes": 4773,
+        "sha256": "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f",
+        "git_blob": "1fce9e24f6460521504fdcc34fa49aea3a832b22",
+        "commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+      },
+      {
+        "path": "parameters/H060_F15_radial_frame_matrices_at_the_original_source_registrations_4f20805d.json",
+        "bytes": 18179,
+        "sha256": "258a69c01a61d4bd4d910fe87e02a603f51889505aac9df2204de44ccebc5496",
+        "git_blob": "ae9ca64e3c3e0b4ba8420764621bf0f624dda392",
+        "commit": "8ff0861c85173299e943c0105905c97ff1c9ec9b"
+      },
+      {
+        "path": "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/output/reference/frame.json",
+        "bytes": 7453,
+        "sha256": "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37",
+        "git_blob": "c57ae63550ef75dc22dad34ca62fc203f0cfdeae",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "parameters/contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.json",
+        "bytes": 3529,
+        "sha256": "94ad9224dcb63555bb4fc69751c710f08a21fb03914d2dbdcf2253b7436c9c03",
+        "git_blob": "836843860f8ef7b848cf563065d0a01f66c4547b",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "results/runs/48262139901/extension-1-preserve-H060-original-pressure-directions-and-the-twelve-phase-modes/output/preserved_registered_original_archive_byte_chunks.json",
+        "bytes": 4005,
+        "sha256": "cadb2aafaeedacdea5704e0b2a4a718ce1292c317713f9b7914850138d5dbb6d",
+        "git_blob": "a6af28ab15a0ed859e927430a8f87706471b54a2",
+        "commit": "c49bb2fc143d58549ac5507a3011659e987b3b0d"
+      },
+      {
+        "path": "parameters/preserve_H060_original_pressure_directions_and_twelve_phase_modes_before_expiry_4f20805d.json",
+        "bytes": 1984,
+        "sha256": "15d285fd0efe8c687e6576545c79243e639c5f899fb79f589a0415a8d3b76726",
+        "git_blob": "27dd3ab0c93e2dbfa92ab8f7f47607515b235232",
+        "commit": "fa07cb0d4a23f45801819b86cec03d459244719f"
+      },
+      {
+        "path": "scripts/contact_F15_80deg_K24_M28_from_signed_M24_4f20805d.py",
+        "bytes": 24871,
+        "sha256": "6b5654ed33af71d1444b1ce2ee1a7f61de2b675ffad45e18b4097180cb056f74",
+        "git_blob": "c8e2a03a3cad97ba4fbbd7b23a63d6ab3ff53a2a",
+        "commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+      },
+      {
+        "path": "scripts/contact_H060_80_two_radii_joint_parent_4f20805d.py",
+        "bytes": 5622,
+        "sha256": "e7f578e26ee65679fbe3abacc28ac1ef75d9f2fe8f4696fbcaf807fdf6e2fdd1",
+        "git_blob": "679f64d4fb9720864bb385a5b848039e1d94e998",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "scripts/contact_pressure_retained_phase_frame_4f20805d.py",
+        "bytes": 6024,
+        "sha256": "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f",
+        "git_blob": "064c45e99703bab8bd77ead4b0caeab676e4fe72",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+        "bytes": 38650,
+        "sha256": "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7",
+        "git_blob": "aa99f7bb330778642cc032e48ae0f454fcfedba7",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+        "bytes": 49323,
+        "sha256": "130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf",
+        "git_blob": "8d9cca47d0d14a0ed44c35695fbd7fdf075a44ea",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "scripts/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py",
+        "bytes": 18733,
+        "sha256": "0c008110556f853633cb922b886813d1451dd1c0ec6c44a3ac6611712cccc60c",
+        "git_blob": "97fd56ba051075a8b0ab67f594c7071397dd7ea1",
+        "commit": "8ff0861c85173299e943c0105905c97ff1c9ec9b"
+      },
+      {
+        "path": "scripts/read_H060_fixed_free80_original_contact_anchor_sequence_and_projected_force_4f20805d.py",
+        "bytes": 12778,
+        "sha256": "3ac3c2f0de74b4bb945dde6a08b6bb97ff1c9313ec88668d0b5a7a2a488599b5",
+        "git_blob": "40ad87f74e114947652ee0f09d93fe95db8e8d38",
+        "commit": "2743bcc0205d64fd027dad4af606ba430c1f4b5d"
+      },
+      {
+        "path": "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/actual_H060_F51_original_allowed_forces_at_the_embedded_point.json",
+        "bytes": 19986,
+        "sha256": "a1001f4612b938a49eb133a0d9d201ac2936700f7b659323362dd3101df40b9f",
+        "git_blob": "f17e4deb802fb9995d169364b2bebab8e884b7db",
+        "commit": "8c09de9e4fc2c2862d89df24608cd1e143b7be8e"
+      }
+    ],
+    "current": [
+      "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/actual_H060_F51_original_allowed_forces_at_the_embedded_point.json",
+      "a1001f4612b938a49eb133a0d9d201ac2936700f7b659323362dd3101df40b9f"
+    ],
+    "continued": null
+  },
+  "readback_source_change": {
+    "worker_change": "Only records actual trial proper_pose and constraint_residual; numerical selection unchanged",
+    "worker_insert_only": true,
+    "pure_change": "Checks recorded original eligibility and accepted physical displacement against saved original arrays with rounding allowance",
+    "actual_plan_changed_keys": [
+      "entry",
+      "fixed_sources",
+      "current"
+    ],
+    "no_new_gate": true
+  },
+  "original_acceptance": {
+    "original_search": [
+      "scripts/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py",
+      "0c008110556f853633cb922b886813d1451dd1c0ec6c44a3ac6611712cccc60c"
+    ],
+    "F51_driver": [
+      "scripts/contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
+      "1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7"
+    ],
+    "original_reader": [
+      "scripts/read_H060_fixed_free80_F51_measured_field_search_and_common_G5_middle_4f20805d.py",
+      "130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf"
+    ],
+    "meaning": "The original fixed-gap stationarity test uses 4221 allowed derivatives. At the same stationary point retain G5/8192, G5/4096, G3/4096 and the original 96 by 512 face. The registered 2% adjacent test compares the 4197 and 4221 common-G5 middle maximum absolute strain."
+  },
+  "H080_sync551_failure": {
+    "run_id": 48281265843,
+    "job_id": 148224247495,
+    "source_commit": "a4a2c8f078e2f9a00f8d50e9a3db025ed97c711d",
+    "observed_input_archive": 15831115267,
+    "error": "HTTP404 while contact_H080_measured_M20_phase_parent.read_parent called the original load_field/archive; no new numerical result established.",
+    "log_utf8_bytes": 550930,
+    "log_sha256": "f7b58df1123a7f1015292af877a0b0ce82e3f4f156370717db513be07a152bba",
+    "archive": {
+      "id": 16272871612,
+      "name": "q151-extension-48281265843-1-H080-fixed-sync-return310-eleven-steps-and-13-tiles-exact-native-cycle",
+      "bytes": 4249345,
+      "sha256": "4266d07cb7136891c8d94c9955831038b0c6eb9c798582b9c2e98c17c47df23d"
+    },
+    "old_11_step_field_retained": true,
+    "original_inputs_being_recovered": true
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 148218886001,
+    "attempt_output": "extension-31-rules-refresh",
+    "actual_pull_completed": true,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "public_completed_utc": "2026-12-09T10:19:04.088065+00:00",
+    "private_completed_utc": "2026-12-09T10:19:07.795644+00:00",
+    "next_public_pull_deadline_utc": "2026-12-09T11:19:04.088Z",
+    "next_request_target_job_id": 148218886001,
+    "next_request_utc": "2026-12-09T10:59:04.088Z",
+    "source": {
+      "ref": "11c504099b7e9d9753dd441e17d8516fc162ff7e",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-31-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "c78c3eba6501386bb9a9a0d307f224b757e67a06c3a71e0b8f4ffb171a861f76",
+      "git_blob": "2d3d879333907382f7bf43f7a83bd40c925b8218"
+    },
+    "root_readme_blobs": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "blob": "b9484a599d60e395cafa7258690df32bca330fc2"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "blob": "f91824ac60d4bc6180e9920d249caacfde83f714"
+      }
+    ],
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "report_unchanged": {
+    "path": "REPORT.md",
+    "bytes": 99761,
+    "sha256": "2eb8f30905599d5974c808c11670cbc2d4d482249a66354dc17aa5e5ac3b8836",
+    "git_blob": "7cf5a86fe1e0dbccdfea10c0959ed90743200e9e"
+  },
+  "source_files": [
+    {
+      "path": "scripts/establish_H060_F51_original_directions_and_new_bulk_coordinates_4f20805d.py",
+      "bytes": 13184,
+      "sha256": "6fd558de252d6f551cd1f7ac604ba3f12bd625d23a55da05527ae1b9ecca83cc",
+      "git_blob": "d2e353a66cb680998fd24d29aa4ea58b6b9ff6b9",
+      "ref": "b01cad2e2715c8a2847b9b7dd48cf0c614300ba0"
+    },
+    {
+      "path": "scripts/contact_H060_F51_equilibrate_the_nonstationary_point_in_saved_physical_directions_4f20805d.py",
+      "bytes": 28219,
+      "sha256": "a8e97a41f0290a749c73605c50c6f5f953b6d7925cc68eb8eb5194b392ac21af",
+      "git_blob": "fee9e0b9713c6f49e9ed824bf7fafb2ed23c18d6",
+      "ref": "e7622d11334f7ab59840128e474aaf45f8bdeaf0"
+    },
+    {
+      "path": "scripts/read_H060_mobile_F51_original_scale_and_each_retained_material_step_4f20805d.py",
+      "bytes": 28175,
+      "sha256": "d29551ce7326ce0233b7dabac972ecc39ae587af46c126861234d0dfb75ce2c3",
+      "git_blob": "a52193df7374623d827c2170b1dbca124261dd8a",
+      "ref": "e7622d11334f7ab59840128e474aaf45f8bdeaf0"
+    },
+    {
+      "path": "scripts/H060_original_M28_and_F51_residual_scale_from_physical_TOTAL_4f20805d.py",
+      "bytes": 15463,
+      "sha256": "f748ad924c637b3c6c59d1859b029635e55e7202b9bde779250e1cec0dcf10bd",
+      "git_blob": "2a52df3ff5938476485e813751f53afb475c0d7e",
+      "ref": "e84bb728f8edf03589210901e48c8a00c1ca62bf"
+    },
+    {
+      "path": "parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d.json",
+      "bytes": 18174,
+      "sha256": "61cf9faa442d872fc349ff07a5626cf482b4beb9ec43ebc4ec7631442d2f9487",
+      "git_blob": "c7dc7b87882676a34159ace8a8d9827ec75ca8f6",
+      "ref": "e7622d11334f7ab59840128e474aaf45f8bdeaf0"
+    },
+    {
+      "path": "parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d_job.json",
+      "bytes": 545,
+      "sha256": "9816c6cc2767c4474e629de35c2226545dcedbcfaab70d1074454b5242726c39",
+      "git_blob": "2afc87445d5a20d7ab61d9d38960f11a201b5745",
+      "ref": "e7622d11334f7ab59840128e474aaf45f8bdeaf0"
+    },
+    {
+      "path": "parameters/read_H060_mobile_F51_original_scale_and_each_retained_material_step_4f20805d_template.json",
+      "bytes": 950,
+      "sha256": "aa1a76bf42867ad0733d817bfc889edbc4ad6b4646cccd44d55c8961915f9e6d",
+      "git_blob": "3045876bd0d8f0c9830cf3cdc0e5b7a024f4ba5b",
+      "ref": "e7622d11334f7ab59840128e474aaf45f8bdeaf0"
+    },
+    {
+      "path": "notes/H060_mobile_F51_original_space_and_residual_scale_4f20805d.md",
+      "bytes": 3720,
+      "sha256": "378c43b0e3ec0f40aa3709307dc491c52065f0bb2210fb0e16a675f46fca06e8",
+      "git_blob": "53b56620d55ccc93b55a14e6759f119c193e17d0"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 24862,
+      "sha256": "68f88c4ae6061e6e941d0f4c311337c6fa01e72a42684ce12b8b1cb158202c04",
+      "git_blob": "aef6d106b66a20856e646b2b0a6b9bf7017e7837"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 21591,
+      "sha256": "d772eb857878c680e60337071ecaacb4aebc5bc4006049adf144b4b7e8944a70",
+      "git_blob": "9ebd06b3449d4b0ed40dfa83a1726a16562ef8bc"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 4160,
+      "sha256": "99f023a313f2ed96667ad31960329a46b33a53f1eb674e94360a09c0761549a4",
+      "git_blob": "97abbd002bc28227b33fcd6e1510eb3c09bee687"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 4504,
+      "sha256": "abc3aecbe3422b895673eadab319926a983ba445f4f274d17b4860e7d00fac56",
+      "git_blob": "568e1be8aa99be839b332f7c9face6148141b3d8"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 697,
+      "sha256": "38d4e3526c2f0c35b7f1aee2788846b032f649a3119fabe26b93bd55df7d41d6",
+      "git_blob": "a4dbcab345ff959edf03e048f59a3cfc03d77fe2"
+    }
+  ],
+  "actual_new_physical_execution": null,
+  "numerical_claim": "The completed original field is nonstationary in the enlarged space. This code release establishes no new stationary field; all actual results remain to be read."
+}

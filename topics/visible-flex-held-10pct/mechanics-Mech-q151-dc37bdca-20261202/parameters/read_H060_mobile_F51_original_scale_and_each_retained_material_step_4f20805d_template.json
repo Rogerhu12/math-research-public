@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_mobile_F51_original_scale_and_each_retained_material_step_4f20805d.py",
+    "d29551ce7326ce0233b7dabac972ecc39ae587af46c126861234d0dfb75ce2c3"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_equilibrate_the_nonstationary_point_in_saved_physical_directions_4f20805d.py",
+    "a8e97a41f0290a749c73605c50c6f5f953b6d7925cc68eb8eb5194b392ac21af"
+  ],
+  "physical_plan": [
+    "parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d.json",
+    "61cf9faa442d872fc349ff07a5626cf482b4beb9ec43ebc4ec7631442d2f9487"
+  ],
+  "physical_job": [
+    "parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d_job.json",
+    "9816c6cc2767c4474e629de35c2226545dcedbcfaab70d1074454b5242726c39"
+  ],
+  "reader_case": null,
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null
+}

@@ -123,3 +123,9 @@ H020[确切原context](parameters/contact_H020_soft_free295_eleven_steps_with_ve
 `parameters/registered_historical_reception_source_locations_page2_4f20805d.json`现48318 B/8de249ce…，原125行逐字保留，新增27行。既有helper只换登记bytes/SHA，原`git restore --worktree`及三签检验保持，第一Step6调用位置不改；索引仍保留小位置记录，科学入口消费恢复后的原文。单件源码、位置、表和说明均完整UTF8<100000 B，无新job。
 
 选择避开当前entry、Step5所用71项直接来源以及精确早退的transport依赖。27件完整原文在固定de90998d5c5f67f8eaebc627ba095501d972a193的同工程路径，任何已存参数仍得到原SHA对应源码。[具体来源与限制](notes/historical_reception_source_page2_additional_readback_dependencies_4f20805d.json)。[552登记](notes/batch552_original_historical_readback_locations_for_current_output_capacity_4f20805d.json)。
+
+## 553：H060移动平衡的实际入口
+
+[实际参数](parameters/contact_H060_F51_continue_the_545_completed_primary_with_true_mobile_trials_4f20805d.json)绑定551真实current及545完整147058375 B原档、543两个原方向档备份。新worker28219 B/a8e97a41…、frame13184 B/6fd558de…、原尺度模块15463 B/f748ad92…和pure28175 B/d29551ce…的完整身份均在参数与[本批记录](notes/batch553_actual_H060_F51_relaxation_from_the_complete_primary_field_4f20805d.json)。
+
+[实现及原门](notes/H060_mobile_F51_original_space_and_residual_scale_4f20805d.md)说明原4113+72+12+24允许方向、固定指力、M28数值界及同块能量差。source仅改可行试点旁证的最终两项记录，选择条件未变。未来pure只绑定physical_plan/job，实际执行和归档保持空。先由原保存场恢复，再逐块继续；原H060同点测量无需重复。
