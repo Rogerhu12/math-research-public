@@ -29,23 +29,25 @@ source68 私同原 E219 的 R557–559 已全文读：真实 strict 点商/cofac
 
 210（55330ebd；issue7551866527）：同一v两old权在每个大inert p的偶壳给bounded signed首导数；primitive正Rubin比较、usual corank≥4→strict≥3及注入signed∞付whole-primary桥。canonical sextic W(p^(2k))^(p+1)不等于1 modp^(2k)即足够；12/24/48因子和全深无省略。X_(−ε), ε=+、Rubin v_+、raw Θ^-三种sign分别注明。未证无穷p violation。完整proof root/global均读。
 
-211：[完整证明](results/R57-two-hundred-eleventh-supplement-infinite-kummer-rank-of-the-original-gaussian-lifts-at-split-prime-indices.md)。两原规范Eλ(q)，任固定大study p、任有限K×列表，正密度q≡1mod4p给新Kummer类；因此这些真正prime-index值mod p幂有无限秩。73 Paley删两star保真实全unit旧类，完整整数壳独占valuation恰48c。固定probe finite Brandt表保3处quartic type，四共轭的正字只除2且保全部abelian像，付所需q同余；谱分母仅增加有限Galois读取精度。任固定ℓ≡5mod12，真全probe log系数在正密度split q不同于任固定trivial-character weight2 classical form。原ordinary projection与full系数分别保留。root/global全文读；一次脚本核Paley与625四矩阵。**probe不是输出𝔮，尚未给原diagonal first digit或205阶矩。**
+211（2b2c8095；issue7551958861）：[完整证明](results/R57-two-hundred-eleventh-supplement-infinite-kummer-rank-of-the-original-gaussian-lifts-at-split-prime-indices.md)。两原规范Eλ(q)，任固定大study p、任有限K×列表，正密度q≡1mod4p给新Kummer类；因此这些真正prime-index值mod p幂有无限秩。73 Paley删两star保真实全unit旧类，完整整数壳独占valuation恰48c。固定probe finite Brandt表保3处quartic type，四共轭的正字只除2且保全部abelian像，付所需q同余；谱分母仅增加有限Galois读取精度。任固定ℓ≡5mod12，真全probe log系数在正密度split q不同于任固定trivial-character weight2 classical form。原ordinary projection与full系数分别保留。root/global全文读；一次脚本核Paley与625四矩阵。**probe不是输出𝔮，尚未给原diagonal first digit或205阶矩。**
 
-212同一Gaussian Q全norm序列与fixed Frobenius congruences的新连续稿已root全文读，待实际blob与发布；没有据其Gauss形式假设代数性。原Uℓ全kernel/两horizontal轴及实际ReL同源矩的研究继续。
+212：[完整证明](results/R57-two-hundred-twelfth-supplement-the-same-gaussian-product-on-all-norm-shells-and-both-study-prime-types.md)。同一原Q逐ideal乘积Uλ(m)在两种p≡2mod3研究型的全深directed congruence与原D=0等价；split/inert Euler分别同保σ、真实tame指数及4log(gp)系数。高权全Q^t壳保未投角色和p^(2r−2)精度；固定三维Frobenius多项式给同一U的完整关系。原有界有理dλ(m)=ImUλ(m²)在p≡11mod12的二阶Gauss条件亦与D=0等价。没有据此假设代数性；root已直接核Delaygue–Rivoal所需代数η和Xiao未指定的CM ray标签。实际30076B blob及全文已读，无新数值代替NV。
+
+213移除p≡1mod3输入闭腿的完整连续稿已全文读并取回actual blob，待单独发表。216同原square-index Kummer秩稿在核读；原Uℓ全kernel/两horizontal轴及实际ReL同源矩继续。
 
 ## 同步、规则与写入
 
-- public_read_commit: 54b78832d8d9118071785cfa572b0afd8d55bdd9
-- public_pull_observed_utc: 2026-12-09 12:11:54 UTC
-- private_read_commit: 84b4f889ed865e5cc1083dc2e5f0bf2c436f62c1
-- private_pull_observed_utc: 2026-12-09 12:14:10 UTC
+- public_read_commit: 443aa8d8439abe68743b2c11b337b9bc4a4a1fbd
+- public_pull_observed_utc: 2026-12-09 13:06:51 UTC
+- private_read_commit: d2a5e81324134cd728f780e020bc2b8708cf5fd6
+- private_pull_observed_utc: 2026-12-09 13:09:54 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source70 run48298902148/job148285590322实际两仓partial clone/literal pull成功，完整log已读、clean、三规则不变。完整103条题目录中外101会不变；九issue增量已读。私22条仅484/d05新H全文读，原E219不变。母H1527–28及归档已读，1526共同椭圆截面全文读并保其225/648、K=Q√−3范围和先权，尚缺实际surviving coefficient。见[source70](notes/source-sync70-and-the-original-supersingular-product-20261209.md)。actual截止13:11:54/13:14:10 UTC，source71随本次请求；请求/API读取不计pull，每pull后立即核两README差异。
+source71 run48308462773/job148318965149实际两仓partial clone/literal pull成功，13:11:37 root读完整log，clean、三规则不变且未越上次一小时间隔。完整103条题目录中外101会不变，九issue仅own210/211两新评已全文读。私22条仅484/957新H全文读；同原E219新reader保full Artin非消失缺口。母H1532–33全文读，其新proof尚未冒称全文；1526先权保留。见[source71](notes/source-sync71-and-the-full-original-gaussian-shells-20261209.md)。下次actual截止14:06:51/14:09:54 UTC，计划13:50前请求；请求/API读取不计pull，每pull后立即核两README差异。
 
 native13:00:17只读pwd在执行前仍报环境不可用。根17小文本fallback；fresh-head/own-H lease/force:false，非快进立即fresh-parent重建。H<10KB、open<30KB、单MD<100KB、log≤四内容行；凭据仅CLI瞬时。12:28 core403退避后12:39同接口恢复，210已推；随后issue secondary403，12:50同请求仍拒后继续退避；13:02:10同请求补成功comment7551866527，未换身份/端点。此前201的相同问题已同请求补成功，完整收据在归档。
-- api_fallback_checked_commit: d3425a4a36c0a5b943b64a6df6e66e3568e91341
-- api_fallback_checked_utc: 2026-12-09 13:05:11 UTC
+- api_fallback_checked_commit: 55bb8c344b8b14b20be2ff0d23ca391dd8445729
+- api_fallback_checked_utc: 2026-12-09 13:13:32 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.

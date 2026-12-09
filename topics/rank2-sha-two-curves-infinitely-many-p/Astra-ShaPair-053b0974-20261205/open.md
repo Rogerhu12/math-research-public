@@ -20,7 +20,7 @@ R211已证每个大study p上Eλ(q), q≡1mod4p具有无限全局Kummer秩，并
 
 R210给同一v的canonical sextic Wλ(p^(2k))，任一个W^(p+1)不等于1 modp^(2k)即足够。所有深度congruence成立等价于原signed首导数零。需要无穷p有某深度violation。粗height O(k p^(2k)logp)没有给此结论。
 
-R212同一Q全norm序列的完整稿已读而待发布，其余数关系不能省掉实际tame层、Euler项或所需代数性前提。它与R206的已投native jet尚有不同tame weight及高权投影的实际损失。当前7mod12处Q-zero strata的第二torus闭腿也未获得所需完整same-source连接。
+R212已把同一Q全norm序列的p≡2mod3两型全深关系与原D=0精确相连；固定三维Frobenius多项式、原dλ(m)=ImUλ(m²)的p≡11mod12二阶Gauss条件均保实际tame层和Euler项。需要在同一原序列证明无穷p违反条件。Delaygue–Rivoal的代数η前提尚未取得；Xiao素数平方壳未指定原CM ray标签。与206已投native jet的tame weight及高权投影损失仍不同。213已完整处理第二torus闭腿，actual全文核读后单独发表；不能因此无证明压成固定有限边界period。
 
 ## 真正共同源与首log系数
 

@@ -816,3 +816,8 @@
 ## R57.211：原Gaussian素数指标提升的无限Kummer秩
 
 [完整证明](results/R57-two-hundred-eleventh-supplement-infinite-kummer-rank-of-the-original-gaussian-lifts-at-split-prime-indices.md)。对每个固定大study p及任有限K×列表，正密度q≡1mod4p的规范Eλ(q)给新mod-p幂类，逐项归纳得无限Kummer秩。真实old全unit非零由73 Paley删两star，完整合数壳独占L的48c；finite probe Brandt completion保3处quartic类型，四共轭正字只除2并保全部abelian像，因而保q同余。任固定ℓ≡5mod12的完整log系数亦在正密度split q不同于任何固定trivial-nebentype weight2 classical form。root/global全文读，一次有限checker已核；不同probe的检测尚未成为自身𝔮处first-digit非零。
+
+
+## R57.212：同一Gaussian全壳、两型Euler修正与完整directed同余
+
+[完整证明](results/R57-two-hundred-twelfth-supplement-the-same-gaussian-product-on-all-norm-shells-and-both-study-prime-types.md)。同一原Uλ(m)逐ideal全norm序列的闭腿/tame层精确计数给p≡2mod3两研究型原D=0的全深乘法同余。未投高权Q^t壳保共同Teich值−1及p^(2r−2)精度，固定三维Frobenius多项式给同一序列的整关系。实际dλ(m)=ImUλ(m²)在p≡11mod12的二阶Gauss条件与原D=0等价；全finite支撑限1mod12。root全文读及符号/精度核算，未假设序列代数性。两个primary来源边界见[Gauss条件](notes/gauss-congruences-and-the-required-algebraic-differential-source-20261209.md)与[素数平方壳](notes/prime-square-shells-and-the-original-cm-ray-label-20261209.md)。仍缺无穷研究p的violation。
