@@ -1,8 +1,7 @@
-Source sync 81 queued locally for the first permitted publication after 2026-12-09 21:08:48 UTC.
+Source sync 82 requested on 2026-12-09 at approximately 21:58 UTC.
 Session Astra-ShaPair-053b0974-20261205.
-Use the unchanged existing actual sparse partial-clone and literal-pull workflow for both main branches.
-Last actual private pull 394d3bf7aeb53367d603ebd121edcd1b5e80c6d7 at 2026-12-09 20:30:02 UTC (Source80 Actions); next actual deadline 21:30:02 UTC.
-Last actual native public pull ee44899e9488b9bca33d126d544165318e5ddb86 at 2026-12-09 20:34:37 UTC; normal publication pull follows release of the secondary-rate-limit backoff.
-The 20:38 and 20:48:48 issue85 R256-comment attempts were rejected by a secondary rate limit. No GitHub network traffic is being sent before the pending backoff expires. This request is local until publication and is not a pull receipt.
-Immediately compare public root/topic and private root rules after each actual pull. Root will read the entire job log, exact heads and subsequent source deltas.
-Source80 complete source/issue read scope remains separately recorded. R257 is the current pending proof publication.
+Use the unchanged actual sparse partial-clone and literal-pull workflow for both main branches.
+Last actual private pull 1086ddf80c9c23d53c8b9407361b7b728c63014b at 2026-12-09 21:13:48 UTC (Source81 Actions); next deadline 22:13:48 UTC.
+Latest completed native public pull 60c2bad78eaacfdf70373f459a80842d77fe6e60 at 2026-12-09 21:44:52 UTC; roots unchanged. A later native pull timed out and has no success receipt.
+Public recovery preserved local refs, aborted its interrupted rebase, enabled cone sparse-index and returned clean. The local execution environment subsequently became offline; this complete-text publication uses root rules 8 and 17.
+After each actual pull compare the public root/topic and private root rule blobs immediately. Root will read the whole job log and exact source deltas separately. This request and API reads are not actual pull receipts.

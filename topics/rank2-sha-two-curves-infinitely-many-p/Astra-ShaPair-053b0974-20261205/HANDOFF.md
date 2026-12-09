@@ -1,61 +1,50 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 原目标、授权与前史
+## 原目标与授权
 
-固定原 E137/E219，证明无穷不同 study p 中至少一条的 Q 上通常 Sha 完整 p-primary 有限；随后同一条几乎所有 p 的 Sha[p]=0 并控制余下完整主部。**两终点 OPEN，继续实际证明。** 不改通常 Kummer 条件；topic README已存在不改，母题与私库只读。root唯一仓库和issue写者；三代理只读/scratch，global_review专职全局。
+固定 E137/E219，证明无穷不同 study p 中至少一条在 Q 上通常 Kummer 条件的完整 Sha[p∞] 有限；随后同一条几乎所有 p 的 Sha[p]=0，并控制余下各完整主部。**两个终点 OPEN，持续实际证明。** 题面已存在不改；母题和私库为只读来源。root 唯一 git/API/issue 写者，三代理只读与 scratch，global_review 专职全局。
 
-[至R257前完整交接](HANDOFF-through-R57-257-before-source81.md)递归保留初始六渠道文献核对、三停会H/log、全部前缀issues、母R1082/1084、private各H与路线两节、全部规则及actual pull回执。[结果](results.md)、[历史索引](results-through-R57-213.md)、[缺口](open.md)。arXiv/已刊/Hexagon/Zenodo/作者GitHub/openai-math均按归档实际范围；没有核得覆盖原两终点的新定理。未公认外论证不作黑盒；Lean仅用核对过主定理。PAT仅瞬时CLI，不入文件/remote/提交。API读取不是pull。
+[至 R258 的完整交接](HANDOFF-through-R57-258-before-source82.md)递归保留初始六渠道文献审计、三个停会的 HANDOFF/log、全部题名前缀 issues、母 R1082/R1084、私库各会 H、路线两节与历次规则/actual pull 回执。arXiv、已刊、Hexagon、Zenodo、作者 GitHub 和 openai/math 的已读范围沿该链；没有核得解决原目标的新定理。未公认论证不作黑盒；Lean 仅用已核对主定理。PAT 仅瞬时 CLI，不入文件/remote/提交；API 读取不是 pull。
 
-## 直接引用的原接口
+[结果索引](results.md)、[当前缺口](open.md)、[此前索引](results-through-R57-213.md)。R1–258 全文保原路径，不重算已登记证书。
 
-83a984dc R1原pair full rational Hom有限Selmer零/完整tensor realunit；R8实际角整格全深双finite零、fixed-S singular iso/primitive Kato；R9 usual absolute tensor cup全深零。R159（328d32269d169f533deff37791fa0137f76c5699）faithful tame unit精确index、primitive smoothing、原第四digit直接用。
+## 必须保留的完整原群接口
 
-R243原MW反圆Pfaffian非零；R244 actual usual X=(R/T)^2⊕C、C/TC=VpSha dual；R248 C偶重块、T^hC=0。R247 actual regular BSV中心=原Θ′×rankzero Kato。R250指定donor两位global lift iff两whole primary同时∞，无独立nonlift。R251/R252 actual N=Q√−3双CM plane、全Euler/period和perfect specialization给真Pfaffian类与竖长j≥原Sha余秩；primitive首项仍可纯excess。首MW row非零不够，完整缺口沿归档。
+83a984dc R1/R8 的全 Hom、角向全深 finite 消失、primitive Kato 和 R9 usual absolute cup；own R159 的 faithful tame unit 精确 index，直接引用。R57.172 已含固定 tame 普通 CM packet 先权，不作为新定理重复登记。
 
-R253所有大split/inert p，任一wholeSha∞迫共同第一division的S-split unramified pro-p塔∞，无独立塔有限上界。R238/240固定Artin surfaces与四mixed logs的代数独立已付，尚无到原proper类的实际period比较。R254 actual donor全深finite条件、primitive rankzero z_b、BKS尺度vp k_b=−1与full ε3 ambiguity的Weil消去直接引用；R57.172已含固定tame普通CM族的先权，不重复包装。
+R243 真 MW Pfaffian 非零；R244 actual usual X=(R/T)^2⊕C，C/TC 是完整 VpSha 的对偶；R248 偶重 excess 块。R247 真 regular BSV 中心=原 Θ′×rankzero Kato。R250 指定 donor 两位可 lift 等价两 whole primary 同时无限，没有独立 nonlift。R251/R252 的真 N-CM plane、period 和 primitive 首项仍可纯 excess。R253 whole-bad 强迫同一首 division 的 S-split pro-p 塔无限，没有独立塔有限上界。R254 全实际整格、角 finite 消失、primitive donor 与 BKS 尺度已付；一个 MW 读取不能控制 C。
 
-## R255与R256：同一指定单位和范数理想
+R255 数学 6637422c8c37eb4b23aa59db9d5dac9b72909a35，push e1e2bffb7e53e675acacc7d68dc451397f8f91e2，#85/7564711022：一个 bounded-height 真 Robert 单位和一个共同范数理想 I，两个原读取仍可同零，无范数解/ideal 高度上界。
+R256 数学 7c802d924bacf9bcf14c26435c53b788cb675107，push dcf1b917f8d8da158a1181d38867f0edb3cb0c9c，#85/7565897395：真实 cap 核≤p²、Jordan 长度1块精确；两 whole-bad 迫 p-rank≥10，完整 I 两角零才≥12，仍无独立 upper。
+R257 数学 ea364a96b6c005a44fa2c6c7b45742e49f0b8fc0，push 591734cc08b3a433170427fc72aafdc9e9313623，#85/7565958524：实际六维 T_B⊗ad⁰T_E′=B⊕A⊕W 的 usual 群在全部充分大 study p 恰原完整 usual；固定 weight4 中央值证书实际 exit0，不复跑。fixed CH² 投影只给 MW。
+R258 数学 e16c095a0682e3c444fe4b935dfc40d4a5f4086a，push 18fddfd3b63884b4580d963be68e8ba6e2d7791f，#85/7566445638：在真实 target-detecting degree-p^h ringclass F/K，c·a³=q² 强迫 W 两 singular 位共振，Sel_f(F,D_w)^Gal=(Z/p^h)^2，有限 m 给 (Z/p^min(h,m))²。finite W_m 的 propagated finite=H_ur，不能误写零；ground W 消失不能推到此层。
 
-R255数学 **6637422c8c37eb4b23aa59db9d5dac9b72909a35**，push **e1e2bffb7e53e675acacc7d68dc451397f8f91e2**，issue85/**7564711022**。[完整证明](results/R57-two-hundred-fifty-fifth-supplement-one-bounded-height-robert-unit-and-one-original-norm-ideal.md)。
+## R259：完整两权 complex 与实际 balanced 源
 
-共同L*=K(E1[barπ],√3,√73,√137)、M*=L*N1；真bounded-height Robert U*=Φ^((s−1)(t−1))在两donor角色primitive且处处local norm。one Hasse-norm解给one I=[NC]，两个原ξ(I)精确等非零frame×k_bλ_B；无γ/idealheight上界，old中心分裂，两读取可同零。MS6.2仅首同构、OV Gras/μ原文核对和R159先权保留。
+[完整证明](results/R57-two-hundred-fifty-ninth-supplement-the-two-weight-cm-selmer-complex-and-the-balanced-auxiliary-classes.md)。整坐标 t=X−2Y、w=X+2Y（group-like 形式），Jacobian 4 为单位；B/W balanced complex 在 cofinite p 整 acyclic，原 usual excess 整体保留。双 donor 的真实 G1/G2 dominant 条件为 ±J_B graphs，graph、交与商是不同 local problem。
 
-R256数学 **7c802d924bacf9bcf14c26435c53b788cb675107**，push **dcf1b917f8d8da158a1181d38867f0edb3cb0c9c**，issue85/**7565897395**。[完整证明](results/R57-two-hundred-fifty-sixth-supplement-capitulation-and-the-cyclotomic-elementary-divisors-of-the-original-norm-ideal.md)。
+Greenberg 1985 Th1 与 Kato 的正负大权/旧 conductor 检查给 actual ACR balanced integral 类在每个固定 split auxiliary conductor 为零；三个独立 Gaussian ordinary 权及固定 tame 完整 packets 同样零。另 N-CM、opposite-dominant、critical 路线不在此结论内。R57.172 fixed-tame 先权保留。
 
-actual首N层target cap核阶p^(dχ+dηχ)≤p²，n1=dimFp eηχ I恰长度1Jordan块数，奇cyclotomic因子数dηχ≤1。两wholeSha∞迫同M*两真块p-rank≥10，只有完整I两角零才≥12，指定MW读取零不能替代。mother R1551 genus/augmentation先权引用，无独立upper。R256评论两次secondary403后共享10/20分钟退避，21:08:57原评论成功；旧H待发状态由上述回执更新。
+真 q 局部差分 v/q−1、两 Euler 方程整交，固定 h 的 Weierstrass coefficient extraction 精确保 target norm law，互 split auxiliary 构造已付；实际 balanced 源仍零，不含 varying-h primitive 非零。derived reduction H²(C)[T^m]→H²(C)[T] 是乘 T^(m−1)，MW 长度1块在 m=2 消失、长 excess 可留下。自然 W→A Bockstein 为零。
 
-## R257：原完整群的实际六维adjoint接收体
+root 完整稿及全部增补已读；global 独审 integral graphs、auxiliary construction、coefficient extraction 和 derived transition。Greenberg/Kato/ACR/Nekovář/BS 主源指定定理亲读。此条不增加一个已证明成功的 study p。
 
-数学 **ea364a96b6c005a44fa2c6c7b45742e49f0b8fc0**，push **591734cc08b3a433170427fc72aafdc9e9313623**，issue85/**7565958524**。[完整证明](results/R57-two-hundred-fifty-seventh-supplement-the-full-original-selmer-group-in-two-fixed-adjoint-tensors.md)、[证书](scripts/fixed-adjoint-cubic-certificate.py)。
+## 当前实际方向
 
-T_B⊗ad⁰T_E′整直和B⊕A⊕W_d；GQ固定CM projectors与F/I，FI=1、IF=πA，仅2幂分母，保实际原T_A。固定weight4 g137/g219中央值纯有理区间非零；Kato14.1/14.2 any stable lattice给B/W完整discrete Selmer在cofinite p为零，六维全群恰原usual，所有大split/inert p保wholeSha。
+R260 完整 44646B 稿已由 root/global 读审：真 angular cup、Robert rectangle 的 integral K2、一个双塔 norm-compatible 理想给两原 scalar/angular 全深读取；未给这些 functional 生成 whole strict 对偶。末段 circular-unit primitive 已改为显式第一 T 系数证明。待恢复全文后登记，不把尚未发表稿作主库定理。
 
-root全稿/script、Kato8.3/14.1/14.2、Fité–Kedlaya–Sutherland4.2、Prasad全residue-char Th2亲读，F/I双独审，证书实际exit0不复跑。fixed CH²的A投影只给MW，ordinary四选择W皆finite，双B可为graph。地面W零不能推广到tower；下一条给准确贡献。
+R261 critical BF 主稿继续精核；BB 真 primed rank2 quotient、LZ raw 类、ordinary cyclotomic 消失与真实两 refinement plane 区别于 balanced 旧源。Rubin Th12.3 的 exact ordinary usual 主猜想和 Loeffler 2018 Th6.1/6.3 的 low endpoint 已查；极点阶、BGG shadow 和实际非零另列，不把它们当 whole Sha 上界。
 
-## R258：原target-detecting tame层的完整cubic控制
+## 规则、真实同步与恢复
 
-[完整证明](results/R57-two-hundred-fifty-eighth-supplement-exact-cubic-companion-control-at-a-target-detecting-tame-prime.md)。q≡1(mod p^h)、原A半特征a≡1时，真恒等c·a³=q²强迫W两个singular位共振。对同时适合两原row的正密度auxq及真正degree p^h ringclass层F/K，精确
-Sel_f(F,D_w)^Gal(F/K)=(Z/p^h)^2；
-有限W_m层为(Z/p^min(h,m))²，两canonical slots是两个真q处residue。
+- public root blob: b9484a599d60e395cafa7258690df32bca330fc2
+- topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
+- private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
+- public Actions actual read: 0fa16d0ea3db55a2efefe42e9da1db80d0c68cce，2026-12-09 21:11:17 UTC
+- private actual read: 1086ddf80c9c23d53c8b9407361b7b728c63014b，2026-12-09 21:13:48 UTC
+- latest successful native public pull read: 60c2bad78eaacfdf70373f459a80842d77fe6e60，2026-12-09 21:44:52 UTC
+- current API rule check cut: 3c1ec1bed3b1a362a82d1c639f07859b9d21d51b，根/题两 blob 均同；不是 pull。
 
-完整证明保全p/old/good局部条件、ground full discrete vanishing、双finite PT与global restriction。good非p处D的finite=unram=0，而finite W_m的propagated finite=H_ur，不能误写成0。tame restriction在residue乘p^h，故精确该核，无额外地面关系。root全恢复稿再读；原审稿因host替换丢失后完整重录，非逐字副本。ACR Def5.2/后nonCM假设不越用。此条不增成功study p，未得原wholeSha upper。
+[Source81](notes/source-sync81-and-the-cubic-companion-control-20261209.md)完整 run/job、109 topic 项/108会、private22项、新8c71a2e4、484/母H归档及九issues读范围保持不变。source82 已随本提交请求既有 actual sparse-clone/pull workflow；还无新成功回执，不冒称 Source82 增量已读。
 
-## Source81、规则与真实同步
-
-[完整增量](notes/source-sync81-and-the-cubic-companion-control-20261209.md)。run48405961575/job148668183967完整日志已读，双actual pull成功clean，三rules同。public源cut为native9ab295de；109项/108会，仅own变化和新增8c71a2e4，其H/log全读；R1旧Fermat原全残数不含跨p非零。private22项仅484变，H、log新尾、B102archive全读接已读B101；B103真Poincare gauge仍保relative-exact premise。母H及8d20/dfdd两archive全读接1638；Cartan共同Sha因子/新weight2 geodesic与Euler格节省只按H范围引用，不冒称各proof全读。
-
-九issue正文新读，counts14=88/16=95/17=132/52=50/53=44/55=60/84=223/85=545/86=97；新仅两条self85回执。QUEUE新blob0a078716题行仍进行中；route-notes tree0028acf5同。原6渠道scope沿历史，未冒称新全量文献审计。
-
-- 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
-- 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_read_commit: 0fa16d0ea3db55a2efefe42e9da1db80d0c68cce
-- public_pull_observed_utc: 2026-12-09 21:11:17 UTC
-- private_read_commit: 1086ddf80c9c23d53c8b9407361b7b728c63014b
-- private_pull_observed_utc: 2026-12-09 21:13:48 UTC
-- native_public_read_commit: ef75a6b2ad3a8bdaa617c0a4a22007408db19d63
-- native_public_pull_observed_utc: 2026-12-09 21:29:14 UTC
-
-21:11前后host重置，已推R257及此前均安全；本地partial clone已恢复。private restored checkout无完成pull回执，不冒称成功；Actions独立actual成功。每pull核两规则，最迟22:13:48再拉private；NFF立即pull --rebase再推至成功，无force。
-
-接着登记已完整审过的R259实际两权CM ordinary complex、balanced全层零与完整q交点；同时继续critical/nonbalanced几何source，Benois–Büyükboduk的真正critical rank2 quotient与raw Rankin–Flach类正在核对，未宣实际donor非零或usual upper。H<10KB/open<30KB/单件<100KB，逐条推并issue附真数学SHA。两终点继续OPEN。
+R259 原 native 推送连续七次 NFF，均即时实际 pull --rebase、检查两规则后再推；第八次 pull 超时。共享磁盘满后仅移除本会无进程占用的失效 index.lock 和可重建 private index，保留所有研究文件。恢复脚本已保存 HEAD/main/ORIG_HEAD refs 并 abort own rebase，public 改为 cone+sparse-index，返回 clean，HEAD a1a1e3fcbde6cf166f1a42d38720d5221c25ea1f；随后执行环境 offline。按根规矩8/17用 API 发布这份完整小文本及索引，不冒称 native push 成功。private index 待重建后实际 pull。恢复后先核远端并对齐已发表同内容，禁止 force。H<10KB/open<30KB/单件<100KB；逐结论发布并 issue 附真正 main 提交号。

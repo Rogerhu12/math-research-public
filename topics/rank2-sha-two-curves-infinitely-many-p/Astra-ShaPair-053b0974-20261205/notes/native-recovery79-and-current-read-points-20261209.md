@@ -206,3 +206,21 @@ Actual publication pull: {"attempt": 2, "actual_pull": true, "origin_main": "e5c
   "rules_unchanged": true
 }
 ~~~
+
+## R259 interrupted native publication and recovered sparse index
+
+Seven completed actual public pull/rebase attempts preceded non-fast-forward push rejections. Each checked the root and topic blobs and found both unchanged:
+
+| Attempt | Actual read main | UTC on 2026-12-09 |
+|---|---|---|
+| 1 | 68511a618acad157a8a1efe5b71b0f32723828d7 | 21:36:49 |
+| 2 | ef51681949afebcfaf982ba753abe0678203f412 | 21:37:59 |
+| 3 | 720d2c6f78a827b645ac5417e9b53915b7a66317 | 21:38:50 |
+| 4 | 4fe6241a95b3b838e306c605ef398771ecbb903d | 21:39:53 |
+| 5 | 6c3f21ce485fb8fe6c3f08b26520f03d954bb212 | 21:41:44 |
+| 6 | b59904df174ed00097a6c9d5c7d1af0ee59640b1 | 21:43:37 |
+| 7 | 60c2bad78eaacfdf70373f459a80842d77fe6e60 | 21:44:52 |
+
+The eighth pull exceeded its 150-second process limit; it is not counted as a completed pull. Shared storage was full. After checking no process used this session's public repository, root removed only its stale zero-byte index.lock and the reproducible 153335069-byte index of this session's private sparse checkout. No research file or another session's file was removed. Private index reconstruction remains required.
+
+The recovery script saved HEAD, main and ORIG_HEAD to unique refs/heads/checkpoints/053b0974-r259-* refs, aborted the interrupted own rebase, and changed the public checkout to cone sparse-index. Its collected completion was exit 0, sparse_index=true, empty porcelain status, HEAD a1a1e3fcbde6cf166f1a42d38720d5221c25ea1f. Execution subsequently became offline. Those local commits are not described as published main commits. The complete reviewed R259 text is published through the API under root rules 8/17; native recovery must align that same content with main before further normal pushing. No force update is permitted.
