@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[单一厚闭球的全偶角反射核](results/R940-a-piecewise-Airy-meridian-gives-an-all-angular-bound-for-the-complete-linear-reflection-problem.md)：24片真经线四参有向根使镜腰f′=0、首弯U′=0、三次I₃=0、作用量S=2π/15。D₀<6.547648、reach≥.67。48225376068严格排全n≥334及133个有限模式，48225620018从原件压根盒后将余32全清；所有偶n≥4非共振，唯一非刚偶核为n=2。已得同固定g的C²整球四阶路径；第五阶及以后奇阶各有一个真正标量，未付同一g全幅或宏。
+
 [整球四阶非刚变形](results/R940-the-whole-third-order-reflection-obstruction-is-a-single-resonant-integral-after-releasing-the-true-polar-disk.md)：同一真实旋转闭球D₀<6.090376、管≥.62；有向29盒封同一径规上一/三次共振同零，独立302盒封p₈>4.74768e−5，合成真C²物路Gram=O(t⁵)。新五段真物计算的m₂/t⁵仍同正号；宽1.60、a=.53的τ=.05有限焦比.99829、末m峰.00019859。欠同一冻结g全阶与大幅。
 
 [两张真实正帽、正极与反向镜腰](results/R940-an-entire-superhemispherical-isometric-disk-reduces-reflected-sphere-closure-to-one-complete-mixed-curvature-trace.md)：显式正盘可过半球，固定g的全帽已知；反推共享J终点J_v=0，完整m_t(s)=0即使横向切向量恒定，全圈共面及六喷可镜倍合。新原生48217341540六控制后τ=.08三宽终m峰仍约.091。直接从真实首弯反选径规的9fdcb3a0已发，后续须同一g闭合全相、付整管及同相宏。另在原大幅变腰支已[同时固定整个正极开盘和两过抛物芯](results/R940-moving-positive-poles-and-a-true-common-open-polar-disk-can-be-joined-to-the-mixed-moving-waist-with-the-tube-and-both-motions.md)，仍欠一张全环；48216063518实改斜率后全部细网截面正，末log峰2.23760。
