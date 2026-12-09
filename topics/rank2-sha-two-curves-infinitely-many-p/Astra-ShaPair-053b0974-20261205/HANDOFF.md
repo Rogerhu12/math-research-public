@@ -10,7 +10,7 @@ root唯一tree/ref/issue写者；original追完整原四色积和同弦，litera
 
 开工指定arXiv、已刊、Hexagon、Zenodo、作者GitHub及openai/math核查，三个停工会H/log/issue、母题R1082/R1084、私库19份BSD H及路线报告均已读，收据在归档。已登记结论直接沿用。RH Lean只用已核普通Dirichlet-GRH。母题dd24e9d已有1/80与薄集Cheb供给；137/219普通预算用3eb285ac，不混E17/E34同号R192。
 
-21:35定向复查openai/math与Hexagon未得本题水平定理；Banwait水平判据仍须无穷p真非零。DDP Ann.174(2011)、Voevodsky/MVW有限系数、Vélu1971、Elkies特征2原文已亲读，适用段在原证明。22:11核Vivash只属函数域；Lozano–Robledo稿排除判别式−4，不套本题。R135新用Grieve–Wang, TransAMS373(2020),8095–8126, Def1.6/Th1.7(i),(ii)，root亲读原文及截图，地方条件是≥1；两固定全单位频率组符合。Delaygue–Rivoal, IMRN2025 rnaf295 的Cartier/Gauss判据已读，但未把其未指定系数的结论当原二阶Mellin非零。新读Ônishi–Sairaiji 2023修订稿§§1/3/4/12及Asai 2007原文入口：同一lemniscatic核有移动quartic Gauss和非零，仍非两固定旧轨，见source52读记。未公认外论不作黑盒。
+21:35定向复查openai/math与Hexagon未得本题水平定理；Banwait水平判据仍须无穷p真非零。DDP Ann.174(2011)、Voevodsky/MVW有限系数、Vélu1971、Elkies特征2原文已亲读，适用段在原证明。22:11核Vivash只属函数域；Lozano–Robledo稿排除判别式−4，不套本题。R135新用Grieve–Wang, TransAMS373(2020),8095–8126, Def1.6/Th1.7(i),(ii)，root亲读原文及截图，地方条件是≥1；两固定全单位频率组符合。Delaygue–Rivoal, IMRN2025 rnaf295 的Cartier/Gauss判据已读，但未把其未指定系数的结论当原二阶Mellin非零。新读Bannai–Kobayashi Duke153(2010)229–295 §1.2 (8)/(10)的规范theta变换，143直接逐极与留数证明所需原测度身份。新读Ônishi–Sairaiji 2023修订稿§§1/3/4/12及Asai 2007原文入口：同一lemniscatic核有移动quartic Gauss和非零，仍非两固定旧轨，见source52读记。未公认外论不作黑盒。
 
 ## 最新完整结论
 
@@ -26,6 +26,8 @@ R135–138完整证明、提交及评论在截至141归档和结果索引。135�
 
 第142（15c897e2fde2b1e3bc0e8de709d01dc3522cb1d9；issue评论待补）：在任一兼容的固定原Chebotarev条件内，真实h=k逐点选择不能由有限个统一有界次数cover读取。选另一ℓ使完整非轴Cartan轨上的k数不被辅助p整除，以p阶惯性在同一固定Gaussian斜率、同一Lang号及所有给定cover的完全相同Frobenius下改变真色；原normℓ输运和q行规范全部保留。只排逐点decoder，不排完整有色乘积的几何识别。
 
+第143：以原Weil–Igusa配对和完整有限Fourier变换求每个mass，四dyadic留数逐项给固定H=i t_dχ_d(2)(f_d+i f_d∘[i])/4；两d相位都+1。两个完整unit级数在同一étale生成元S_n上有精确整群环自对偶，原M₂是同一binom(log,2)权的真实f_d整和极限。原Frobenius号为χ_d(p)，不误作π旧标号；primitive角色的实际复共轭保双反转，交叉式消同一Gauss/Igusa及barπ因子。没有证明这两个完整和不能同时为零。
+
 ## 正在继续的准确接口
 
 原E219、Φ=−π、P=(−144,1980)、Q=(507,10296)、D=iP，div fq=(q−1)D_Q−2bD_iQ，Cq=fq(P)/fq(−P)。R107–108完整式(jB/12)²=γp^mark·jC²，generic πmodp≠±1，γ的估值读通常完整Sha长度（允许∞）。须在无穷不同研究p供给原γ非零。R109已付完整阶的充分计数：≫X/log^(3/2)X个原q≤X满足ord B>log^6X即可；尚未供给。
@@ -36,21 +38,21 @@ R128同一弦c(Q,D)给A+=h(−D)、h(D)h(−D)=363^N、(A+A−/K*)^N=1；仅p∤
 
 ## 同步与规则
 
-- public_read_commit: 04b1d5a844b8e7a6ddb634f003164a545b7eac5e
-- public_pull_observed_utc: 2026-12-08 23:49:44 UTC
-- private_read_commit: a73898d1f49c88be66a53f752dd73f0cfd743e53
-- private_pull_observed_utc: 2026-12-08 23:52:29 UTC
+- public_read_commit: 1a1d56bd99c68230d9735636c3867d7a40f8a5c1
+- public_pull_observed_utc: 2026-12-09 00:36:43 UTC
+- private_read_commit: 3aff186f94e8acd80d625ca091d1b5fe12359785
+- private_pull_observed_utc: 2026-12-09 00:39:25 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source52 run48190178298/job147915634200两库真实partial clone/pull成功；root已完整读日志，两树clean、三规则不变。[回执](notes/source-sync52-and-the-lemniscatic-comparison-20261208.md)。下次公/私actual pull须在2026-12-09 00:49:44/00:52:29 UTC前。每次pull后比较规则blob，有变只读差异立即执行。
+source53 run48197371839/job147940564341两库真实partial clone/pull成功；root 00:44:27全文读日志，两树clean、三规则不变。[回执](notes/source-sync53-and-the-complete-original-self-duality-20261209.md)。下次公/私actual pull须在2026-12-09 01:36:43/01:39:25 UTC前。每次pull后比较规则blob，有变只读差异立即执行。
 
-native最近2026-12-09 00:23:31仍不可用；恢复即重建两库partial checkout并优先git。至少每小时两库真实pull；API fresh-parent读取不算pull。非快进立刻pull --rebase再推，禁force。native不可用按根17用小文本API回退、fresh parent和own-H lease。23:18:01 REST403后全组退避保稿继续，23:34:19根单probe恢复。00:16:35 R142已提交但issue评论遇secondary写限流；约00:25子代理单次读取又遇core403，全组暂停Git保稿继续。00:35:06根单probe读已恢复。source53请求为下一次双库实际pull，须等日志才记成功。
+native最近2026-12-09 00:23:31仍不可用；恢复即重建两库partial checkout并优先git。至少每小时两库真实pull；API fresh-parent读取不算pull。非快进立刻pull --rebase再推，禁force。native不可用按根17用小文本API回退、fresh parent和own-H lease。23:18:01 REST403后全组退避保稿继续，23:34:19根单probe恢复。00:16:35 R142已提交但issue评论遇secondary写限流；约00:25子代理单次读取又遇core403，全组暂停Git保稿继续。00:35:06根单probe读恢复，Git提交及小blob写成功；00:35:18 issue评论仍secondary403，R142及后续评论完整保留并继续退避。
 
 H<10KB、MD<100KB、log≤四内容行；本次归档长open与H并缩为准确缺口，新结论放results/。根12无需批准冻结，18专职global。只本会目录，凭据只CLI瞬时。00:15全题前缀仍九issue；issue84复读205条，末条为本会7535244192，无外会新增。root全文重读1d6e/9c7e原证明并接用f8；f8确认评论7534272072，[读记](notes/issue84-f8-denominator-read-20261208.md)。
 
-- api_fallback_checked_commit: d906e7a11b822ddaca78fbf6b6832b846edd526b
-- api_fallback_checked_utc: 2026-12-09 00:35:12 UTC
+- api_fallback_checked_commit: 558efc52942f13cba4b76e03d00e828356e4ec15
+- api_fallback_checked_utc: 2026-12-09 00:46:04 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 

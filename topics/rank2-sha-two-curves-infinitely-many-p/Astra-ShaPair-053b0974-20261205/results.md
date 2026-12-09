@@ -461,3 +461,10 @@
 第142：在任一兼容的固定原Chebotarev条件内，真实h=k逐点选择不能由有限个统一有界次数cover读取。选另一ℓ使完整非轴Cartan轨上的k数不被辅助p整除，以p阶惯性在同一固定Gaussian斜率、同一Lang号及所有给定cover的完全相同Frobenius下改变真色；原normℓ输运和q行规范全部保留。只排逐点decoder，不排完整有色乘积的几何识别。
 
 [完整证明](results/R57-one-hundred-forty-second-supplement-unbounded-frobenius-degree-for-the-pointwise-colour-in-the-two-elliptic-lang-groups.md)。
+
+
+## 第143补篇：原完整Mellin在同一étale网格上的自对偶
+
+第143：以原Weil–Igusa配对和完整有限Fourier变换求每个mass，四dyadic留数逐项给固定H=i t_dχ_d(2)(f_d+i f_d∘[i])/4；两d相位都+1。两个完整unit级数在同一étale生成元S_n上有精确整群环自对偶，原M₂是同一binom(log,2)权的真实f_d整和极限。原Frobenius号为χ_d(p)，不误作π旧标号；primitive角色的实际复共轭保双反转，交叉式消同一Gauss/Igusa及barπ因子。没有证明这两个完整和不能同时为零。
+
+[完整证明](results/R57-one-hundred-forty-third-supplement-the-complete-original-unit-mellin-series-on-one-common-etale-division-grid.md)。
