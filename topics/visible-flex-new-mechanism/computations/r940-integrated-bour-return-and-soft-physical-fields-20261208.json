@@ -1,5 +1,5 @@
 {
- "entry": "saturated_two_endpoint_world.py",
+ "entry": "certify_true_tensor.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -625,16 +625,16 @@
    "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_and_intermediate_torus_images_by_convex_combinations_of_real_material_points_while_pricing_the_whole_common_tensor.py",
    "356aef71b1b4f72c7ac1a4002fbe4170c7d79a01"
   ],
-  "saturated_two_endpoint_world.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_release_both_torus_endpoint_images_using_bounded_smooth_convex_secants_to_actual_material_points_and_the_complete_target_metric.py",
-   "a6fc5a6e63855affcfa2425aef694a17b9be0305"
+  "certify_true_tensor.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_curvature_and_positive_gauss_image_of_the_three_component_spatial_metric_on_the_corrected_torus.py",
+   "4b9463183b1f5560541899c9a5b8db600b5f4d9c"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Release the terminal metric bottleneck and the actual initial image together with pointwise length-bounded, smooth secants",
+ "subject": "Enclose the complete actual full tensor curvature with its exact stored comparison control field",
  "additional_previous": [
   [
    16179384245,
