@@ -1,0 +1,19 @@
+{
+  "parent_run": 48343929665,
+  "parent_artifact": 16305610169,
+  "sha256": "1eb5471561b384a1281f3669f5d16b44814c14edd126232969c5aa98a9b0dcb4",
+  "source": "r940_continue_the_physical_fortieth_cap_with_a_complete_cartesian_quintic_position_field_two_more_positive_shears_and_exchanged_tensor_extrema.py",
+  "source_commit": "c14f6235d53efb99515969b792cb576533ede169",
+  "quintic_cartesian_world": [
+    12,
+    12,
+    3
+  ],
+  "independent_physical_steps": 10,
+  "frozen_left_map": "actual base plus the first two saved regular shears",
+  "new_material_shears": 2,
+  "independent_spectrum_grid": [
+    137,
+    228
+  ]
+}
