@@ -79,3 +79,9 @@ H6完整4221作业两次平台停止都未留下新H0证据。新20分钟阶段�
 41历史根收据1013655 B原文固定dd403dbb…，当前定位20576 B；第三页179→220，旧179行和全部来源保持，helper仅41名及两常量变化，逆改逐字等原8826…。43件净减977467 B，根核全部新整件、原当前metadata和19当前文档/源的直接引用（0）；这不是全动态依赖证明。原未完/前缀状态保持，当前actual/restore不动。[完整574合同](notes/batch574_ordered_natural_tangent_and_exact_same_point_diagnostics_4f20805d.json)。
 
 R40实际公开/私有pull16:23:52.072907/16:23:59.249864 UTC，三README未变；下一17:03:52.072请求、17:23:52.072期限。573已推ca0ebbf1…，非快进一次后按新main重建成功；run48348392794的H2/H8均已进入恢复步骤，无新物理结果。
+
+## 575 — 完整原自然矩阵接回模板
+
+已准备薄frame适配器：只有target_M28_H0从实际完整84/84阶段的final_matrix取得，逐字复制原33个NPZ及完整INDEX，构造原rows六项索引后仍由原rows核全矩阵。其它rows和原physical_frame沿用；原H0全矩阵/逐块差异、Gamma1024和驻定/空间门原样保留，不因尚未获得原高列而声明匹配。模板completed_natural_stage=null，无绑定job、无新计算。真实完成档与pure核验到达后再填来源；已存阶段或材料块不回算。
+
+根已整读适配器、模板、原c1f3物理框架和afa8入口，核两实际调用点与128行索引合同；这仍是静审。主清单不变；原workflow只监听该清单路径，本次不重派574。 [完整来源](notes/batch575_completed_original_natural_matrix_delivery_template_4f20805d.json)。
