@@ -1,0 +1,109 @@
+{
+  "schema": "q151-exact-completed-job-json-delivery-v1",
+  "original_execution": {
+    "run_id": 48340078746,
+    "job_id": 148431907596,
+    "source_commit": "589647c7ca88274ba18e40da1802b8fc4daa5cd6",
+    "attempt": 1,
+    "name": "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+    "conclusion": "failure",
+    "steps": [
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T15:45:00Z",
+        "completed_at": "2026-12-09T15:45:03Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T15:45:04Z",
+        "completed_at": "2026-12-09T15:45:05Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-09T15:45:05Z",
+        "completed_at": "2026-12-09T15:45:05Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 12,
+        "started_at": "2026-12-09T15:45:05Z",
+        "completed_at": "2026-12-09T15:45:10Z"
+      }
+    ],
+    "official_rate_wait_seconds": 0.0
+  },
+  "archive": {
+    "run_id": 48340078746,
+    "job_id": 148431907596,
+    "source_commit": "589647c7ca88274ba18e40da1802b8fc4daa5cd6",
+    "archive_id": 16304050472,
+    "archive_name": "q151-extension-48340078746-1-read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+    "archive_bytes": 14307,
+    "archive_sha256": "788db96d13e900594539784df38172dc4a62e28e84521731aed3a062d6c316d1"
+  },
+  "registered_original_request": {
+    "entry": [
+      "scripts/read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.py",
+      "70002ceeed11f34f6c330419fabac12703cf6f15eb4ae8c9cc182cedfed12d70"
+    ],
+    "plan": [
+      "parameters/read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.json",
+      "fbbe287089202ec1fec7aa5676bb80aa5457d5c2e39456abb409b3de5b19def6"
+    ],
+    "job": {
+      "name": "read-H080-free50-548-saved-model-scalars-and-ordinary-decisions",
+      "script": "read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free50_saved_recent_models_and_ordinary_decisions_from_the_548_archive_4f20805d.json",
+        "--plan-sha256",
+        "fbbe287089202ec1fec7aa5676bb80aa5457d5c2e39456abb409b3de5b19def6",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    }
+  },
+  "delivery_request": [
+    "parameters/receive_H080_free50_original_570_saved_model_JSON_4f20805d.json",
+    "a65f3fcaa8edb6f2fbdc2eacf0ada8992ec0a998043482a39803651347c5b3bb"
+  ],
+  "delivery_execution": {
+    "run_id": "48342876840",
+    "attempt": "1",
+    "source_commit": "d8ae2820da2dc5da4f0da101997bdd9c85967a8b",
+    "case": "receive-H080-free50-original-570-saved-model-JSON"
+  },
+  "members": [
+    {
+      "member": "H080_free50_actual_saved_recent_models_and_ordinary_decisions.json",
+      "bytes": 57468,
+      "sha256": "5fc21814f8f43d35adb01883a6b10a905ca0c40079dd9d4b7e8c6a3fbb9e5650",
+      "published": "original_570_model_reader/H080_free50_actual_saved_recent_models_and_ordinary_decisions.json"
+    },
+    {
+      "member": "W1_native_material_capture/capture.json",
+      "bytes": 1769,
+      "sha256": "1e8cb54d3159ac0415c855a5bc214c531060fdc25e4fce55291e71d9e49d0366",
+      "published": "original_570_model_reader/W1_native_material_capture/capture.json"
+    }
+  ],
+  "omitted_non_JSON": [],
+  "all_original_JSON_preserved": true,
+  "byte_identical": true,
+  "original_reader_executions": 0,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}
