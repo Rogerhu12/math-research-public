@@ -48,6 +48,10 @@ def restore():
         x=np.r_[z["world"],z["quintic_world"],z["latest_curvature_coefficients"],z["curvature_repair68_coefficients"],z["stiefel_amplitudes"]]
         if len(x)!=w.n:raise ArithmeticError("incomplete saved physical parent")
         return w,H,x,q0,q1,z["second_pair_disk_shears"],z["target"],reg
+def actual_rim():
+    [f]=list(Path("canonical").rglob("*.npz"))
+    with np.load(f) as z:return z["hard"].copy()
+
 def sleeve():
     [f]=list(Path("sleeve").rglob(neck.OUT+".npz"))
     with np.load(f) as z:
@@ -271,7 +275,7 @@ def uniform_two_sided_position_transfer(C,K,proof,inv):
 def main():
     start=time.perf_counter();w,H,x,q0,q1,q,h,reg=restore();old=w.C;sh,cfg=sleeve()
     [f]=list(Path("directed-circle").rglob("actual-complete-intrinsically-rotational-corrected-rim.json"))
-    rp=json.loads(f.read_text());K=Fraction(rp["gauss_rational"]);jet=exact.Edge(old.hard,K);clock=Clock(old.hard)
+    rp=json.loads(f.read_text());K=Fraction(rp["gauss_rational"]);C=actual_rim();jet=exact.Edge(C,K);clock=Clock(C)
     if rp["directed"]["new_absolute_normal_curvature_lower"]<=0:raise ArithmeticError("unresolved analytic continuation branch")
     shnew=Corrected(sh,jet,sh.S);shnew.metric_cfg=cfg;jet.clock=clock;w.C=Corrected(old,jet)
     shear=fit.prior.parent.Shears();bound=certificate.Coefficients(shear)
@@ -291,8 +295,8 @@ def main():
     G=(co[:,0]*co[:,2]-co[:,1]**2)/np.linalg.det(gg)
     arr=two_geometry(w,x,shnew,jet)
     j=jet.call(np.linspace(0,WIDTH,91),np.linspace(0,2*np.pi,91))
-    inv=directed_rim_defects(old.hard,K);transfer=uniform_two_sided_position_transfer(old.hard,K,rp["directed"],inv)
-    out=dict(whole_two_sided_position_transfer=transfer,chart_definition="additional positive radius-preserving angular postcomposition of the actual clamped disk diffeomorphism",parent=48355993188,source_stiefel_artifact=16309578696,source_corrected_rim=rp,clock_quadrature=clock.agreement,exact_whole_arclength_clock=exact_circle_clock(old.hard),whole_original_to_new_circle_invariant_bounds=inv,
+    inv=directed_rim_defects(C,K);transfer=uniform_two_sided_position_transfer(C,K,rp["directed"],inv)
+    out=dict(whole_two_sided_position_transfer=transfer,chart_definition="additional positive radius-preserving angular postcomposition of the actual clamped disk diffeomorphism",parent=48355993188,source_stiefel_artifact=16309578696,source_corrected_rim=rp,clock_quadrature=clock.agreement,exact_whole_arclength_clock=exact_circle_clock(C),whole_original_to_new_circle_invariant_bounds=inv,
        radial_target_curvature=target_curvature(H,h,w.S,clock,K),cutoff_width=WIDTH,shear_derivative_proof=cs,actual_gram_149_248=gram,geometry=arr,meridional_k_samples=[float(min(G)),float(max(G))],
        common_jet_error=np.max(abs(cr-nr),axis=(0,2)).tolist(),unit_speed_defect=float(abs(gg[:,0,0]-1).max()),
        perpendicular_defect=float(abs(gg[:,1,0]).max()),kg_error=float(abs((D*ee).sum(1)/vv**2-float(exact.KG)).max()),
