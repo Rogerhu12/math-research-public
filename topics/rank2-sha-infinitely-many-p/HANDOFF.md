@@ -45,3 +45,9 @@
 将原长度 b_p n-min(e,n) 的严格像整地嵌入较小 projective compositum 上 θ^{-1} Kummer 子模，不因 p 指数 restriction 丢失。标量反演使全非循环 translation 扩张的 Hasse norm 与 weak-approximation 障碍均为偶部，故原奇严格 Kummer 类有真正全局 norm 代表且原像在 Σ 全为 N次方；剩余为 Σ 外除子 N整倍的独立类群问题。[完整证明](results/R1548-the-projective-kummer-classes-and-global-norms-on-the-affine-division-tower.md)。
 
 实际同步：2026-12-09 16:30:48 UTC，Actions run 48349800950 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8637dea38bfcdf4e3b9ce9584a92cf3d4614bce1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 2026-12-09 16:35 UTC：继续原跨素数步骤
+
+16:26:47 UTC 再次尝试在原部分克隆 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717 执行 git pull --rebase origin main，执行环境在进程启动前仍不可用。随后 run 48349800950 / job 148466883142 已完成十二条逐结论实际 pull、比较两 README、正常 push；最新实际已读提交为上列 **8637dea38bfcdf4e3b9ce9584a92cf3d4614bce1**，最后发布 R1548 为 **cbc2e36e690fd427d577dedd734344908769e913**。两 README 差异全为空。16:34 UTC 复查私库 QUEUE，本课题仍为本会话“进行中”，未改动其他课题。
+
+最新进行的数学：R1545 已将两约化型接到同一固定 unary theta 系数，惰性侧整个 usual 无限恰为一个端点期间为零；继续从原固定截面的有限多项式攻跨素数非零。R1547 的四个真代数参考保原极，并已有未平均非零复极限；继续压实际辅助分母成本。R1548 的全局 norm 已付，继续积分 norm 的 mixed obstruction 与原 Kummer 像上界。根会话已推单侧 ordinary 严格像原稿 **ce6527dcd498bf6abb73802c1a9ff139c8b986b1**，把同一固定 R 的像放到 degree p^n 域，准备同 R1546 的真实整临界值一起推进。主目标继续，尚未有无穷 study primes 的结论。
