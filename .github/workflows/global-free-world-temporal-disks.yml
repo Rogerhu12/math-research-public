@@ -1,0 +1,48 @@
+name: Complete physical movies across the original hard-cap interface
+on:
+  push:
+    branches: [global-compact-two-cap-rays-20261209]
+    paths: [.github/workflows/global-free-world-temporal-disks.yml]
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [0, 1, 2]
+        level: [0, 1]
+    env:
+      LEVEL: ${{ matrix.level }}
+      CASE_ID: ${{ matrix.input }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Load independently frozen code and run the full physical problem
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ray-native"
+          cd "$RUNNER_TEMP/ray-native"
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess
+          inputs=['06713bfe1d9e7f157c80492272a804ebb4c74157','366092580601735a2b20b7b3211a0c941e9d1946','bfd524050aa00dda95b0c26be3284aac2cdb8618','573add0085dd2f021891bec75d12e5cd3e07b11d','dd97004a1db41be9394118ebe117b60051305259','4ffc7294ebe36764dd6a59bb59b754fc8bf4f906','f7cc88188026d3ebaa97d721b61c75fda4fd63a2','5bc9a8c25327260f71eef1c3963caddc66eb2aea','b0edbaf7a48dbd025eaa5de1bdef3179b4d52480','74ce96800d7557778ea291d1d1282f0b694c024f','256a60a03ff672459b58ebe5877794bbe787bdaf','b99eaab65e1e9571ebe57e99e55e28609cb58153','adeae64316f3e46440fa0d5d4c608a427a57fa84','74f686b476ad7a08f1e12202b332e9ab951b2caa','fe93ce93d6d394d63fdda8e8e2fd69440022bb7b','1120ce358e6e1e7e6a5dca7bb171fb4b1a596bd4','77621f3dccfaa043ba29ab5c35eed46b18219b16','a29d23066c3f0baaf3bf00a28414c8ab91dc8e29','f1b0157138c2da6f191abfef7e89f25fe4fd9bcd','dfd2dea16d59ce85f855376717f33b8d3e9274d9','f9a1745f26d99f4f5e3016f9d10ecae167dc9e09','22a831f46dce9c63a25ed495746f1f5e23580cf9']
+          for sha in inputs:
+              s=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'--jq','.content'])
+              data=base64.b64decode(s)
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==sha
+              for name,src in json.loads(data)['files'].items():
+                  assert name==pathlib.Path(name).name and name.endswith('.js')
+                  pathlib.Path(name).write_text(src)
+          PY
+          node - <<'JS'
+          const disk=require('./free_positive_disk_all'),word=Number(process.env.CASE_ID),fine=Number(process.env.LEVEL);
+          const o={"cut":0.4696280605222449,"hardShape":false,"edgeWeight":2.5,"poseWeight":2,"Cgoal":2.78,"cWeight":1,"Rgoal":1.76,"Rweight":1.5,"Sgoal":0.36,"Sweight":0.6,"hardQ":512,"hardSteps":720,"band":90,"liftK":82,"K":2,"L":3,"deg":4,"nr":7,"nq":12,"pq":4,"pn":24,"it":2,"world":true,"worldQ":128,"worldNr":74,"waistReference":0.7048717577712313,"amplitudes":[0,0.5,1],"weld":true,"cartesian":{"K":3,"L":4,"it":14,"nr":22,"nq":16,"Cgoal":2.77,"Cweight":1,"Rgoal":1.7339845241172291,"Rweight":1.4,"Sgoal":0.36,"Sweight":0.6,"Kweight":0.0015,"clock":true,"killingFit":{"K":3,"L":5,"it":14,"hardNr":10,"capNr":32,"angles":16},"finiteFit":{"K":3,"L":5,"it":16,"nr":14,"nq":14,"steps":24,"phases":4,"peakWeight":0.6,"metricPeak":0.05}},"restoreGrip":true,"green":{"angles":32,"orders":[[4,8],[6,11],[8,14]],"extra":2,"levels":192},"material":{"low":0.39,"high":2.58,"d":0.32,"kernelOrder":3,"A":1.84,"gap":0.7048717577712313,"a":1.3123201427848117,"b":0.6074483850135803,"halfWindow":0.8132685828017974},"weldHardNr":48},r={"fixedShoulder":0.065,"shape":{"K":3,"L":4,"rimPowers":[12],"Cgoal":2.745,"Rgoal":1.719,"Sgoal":0.36,"Cweight":1.35,"Rweight":1.8,"Sweight":0.65,"killingFit":{"K":3,"L":6,"it":14,"capNr":25,"angles":12},"finiteFit":{"K":3,"L":6,"it":18,"nr":16,"nq":15,"steps":24,"phases":4,"peakWeight":0.85,"metricPeak":0.07}},"auditRadial":52,"auditAngles":24,"auditHard":18,"flow":{"nr":27,"nq":34,"steps":48,"phases":12}};
+          const words=[[.4,2.672,.28,6,2.05,.716960671974517],[.4,2.672,.31,3,1.84,.7084720675632397],[.39,2.58,.32,3,1.84,.7048717577712313]];
+          const [low,high,d,kernelOrder,A,gap]=words[word];o.material={low,high,d,kernelOrder,A};o.waistReference=gap;o.hardQ=fine?1024:768;o.hardSteps=fine?1500:900;o.worldQ=fine?256:128;o.worldNr=fine?120:84;o.weldHardNr=fine?80:54;
+          o.cartesian.Rgoal=gap*2.46;o.cartesian.Cgoal=2.765;o.cartesian.finiteFit.nr=fine?28:20;o.cartesian.finiteFit.nq=fine?27:19;o.cartesian.finiteFit.it=fine?28:20;o.cartesian.finiteFit.phases=6;o.cartesian.finiteFit.steps=36;o.cartesian.finiteFit.peakWeight=.95;
+          o.green={angles:16,orders:[[3,6]],extra:1,levels:64};o.release={...r,keepInitialShape:true,fixedShoulder:.065,auditRadial:fine?94:65,auditAngles:fine?48:32,auditHard:fine?26:20,
+          energy:{nr:fine?110:72,hardNr:fine?24:16,nq:fine?64:40,phases:24,orders:[[3,6],[5,8],[7,11]]},
+          motion:{K:fine?3:2,L:3,H:3,it:fine?26:18,nr:fine?22:16,nq:fine?27:19,phases:fine?8:6,steps:fine?64:48,auditNr:fine?38:24,auditNq:fine?49:33,auditPhases:fine?16:12,auditSteps:fine?80:60,shapePhases:fine?20:14,shapeAngles:fine?50:34,shapeRadial:fine?72:48,Cgoal:2.8,Cweight:1.3,Sgoal:.365,Sweight:.7,peakWeight:.65,metricPeak:.04}};
+          const z=disk.solve(o),p=z.validation.weld.final.released;console.log(JSON.stringify({word,fine,o,ampCount:z.done.length,result:p}));
+          JS
