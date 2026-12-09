@@ -1,0 +1,53 @@
+name: Enclose every physical patch of the actual nonconvex elliptic sphere
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/enclose-fifty-physical-changes-of-the-elliptic-sphere-at-the-whole-tube-radius-20261209/request.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_analytic_elliptic_waist_and_round_polar_disk_with_its_own_soft_physical_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_deform_two_complete_meridians_and_the_whole_nonplanar_annulus_between_an_elliptic_waist_and_a_round_pole.py
+            /topics/visible-flex-new-mechanism/scripts/r940_prepare_exact_binary_meridian_coefficients_and_interval_angular_tables_for_the_changed_elliptic_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp
+            /topics/visible-flex-new-mechanism/computations/enclose-fifty-physical-changes-of-the-elliptic-sphere-at-the-whole-tube-radius-20261209/request.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48245546560
+          name: actual-new-analytic-elliptic-waist-and-complete-rotational-polar-seed
+          path: shoulder
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249465131
+          name: actual-knot-checked-nonconvex-elliptic-waist-sphere
+          path: world
+      - name: Enclose the actual spline coefficients and the single shared shoulder
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy
+          python -u 'topics/visible-flex-new-mechanism/scripts/r940_prepare_exact_binary_meridian_coefficients_and_interval_angular_tables_for_the_changed_elliptic_sphere.py' shoulder/elliptic-common-shoulder-one-position.npz world/latest-complete-knot-checked-elliptic-sphere.npz certified-surface
+      - name: Enclose tangent metric, second form, positive flow and point diameter on full two-dimensional cells
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off 'topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_nonconvex_elliptic_annulus_on_actual_spline_and_angle_cells.cpp' -o physical_interval_cover
+          budget=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["visit_budget"])' 'topics/visible-flex-new-mechanism/computations/enclose-fifty-physical-changes-of-the-elliptic-sphere-at-the-whole-tube-radius-20261209/request.json')
+          set -o pipefail
+          ./physical_interval_cover certified-surface/field.txt certified-surface/unresolved-cells.txt "$budget" | tee certified-surface/interval-result.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-full-elliptic-physical-sphere-envelope
+          path: certified-surface/
