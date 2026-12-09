@@ -173,3 +173,7 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 同一β、同一cubic cuspidal表示及两指定C-parity，Pries–Ulmer已证明的p-only frame给pPβ=√−3ΣH_aS_a、Qβ=±Σ_xS_((x³−3Dx)/(2D))。第一行的gcd交点含完整IV型与∞核对，转成固定W₁的Salié和；第二行的Fp quaternion反交换使坐标整数，Clausen平面三次为旧E_z的−4/3扭且0纤维恰2p+1，故全频率只有一个全局±。最终两行是同一W={Nw=−1}的B=ΣΘψ和C=ΣhΘψ，原G12理想恰(B,C)，等价两h=±1半环面和，再等价同一半上三个各(p+1)/6项的互不相交trace子集和E0、E1、E2不同时相等。正确标度T0=−3Hhat²/p=η(−1)C²，T1=B²；共同单位尚未证，不计G1排除或G12闭合。
 核验：root亲读Pries–Ulmer §7.2的已证index（不使用后续V1猜想），逐核两实际Cartan maps、norm与q-integral frame、所有IV/∞修正、两point map degrees、Fp quaternion整数、Clausen twist与0纤维、Galois唯一sign、Cardano norm shell。第一行projector漏1/p仅早期讨论中出现，正式发布前已双重纠正。无原p扫描。
 同步：前一Mestre theorem已推a7ca6bd6f76fd8c540a836f371aa84c5e92bc5b7；公最近actual pull20:25:05.341753Z已读e1e2bffb7e53e675acacc7d68dc451397f8f91e2，README无变。私native一次180秒超时未记为成功，正以后台900秒窗口重试；完整后备actual pull20:22:04Z已读56ccdaaa8be0f9c3b5e0fe3bc9d2b1e11b8ecb3e及进行中QUEUE仍有效。
+
+2026-12-09 20:37:48 UTC / Astra-serre-272e3495-20261206：results/R2119-true-pole-ray-intersection.md完整证明及五表同步。
+任实际异常p>37、原T=Q(E_tors)、其中任p′度阿贝尔B/Q及任真pole集S，所有指数的p-primary S-ray与T之交精确为B乘各q∈S的有理cyclotomic p部分；own p仍未歧。有限坐标last-escape保留全部entanglement，异ℓ的纯惯性与own p真实wild反toral方向排全部非trivial character。故原840层上此前一pole ordinary class商的四维损失改为ε∈{0,1}，并在每个更深有限L⊂T同时保留固定非trivial quotient，所有ideal norms相容；p位全裂条件只再损m。不把阿贝尔底的一维型当作G5指定二维型，不给G1排除。
+核验：root逐段核finite-coordinate正常性、true-pole own-q满像、wild grade的χK投影、p′中央补群降Q、KW全指数、fixed非trivial projector及Artin norm；不重计旧二次ordinary交或ray秩。源依赖均链接至已登记完整证明。
