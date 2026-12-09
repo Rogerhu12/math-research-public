@@ -15,7 +15,7 @@ def physical_columns(w,H,x,q0,q1,q,h,reg,shear):
     P,HH,evalues=edge.fit.rotate_to_cartesian(f);L=np.linalg.cholesky(HH);I=np.linalg.inv(L)
     wp=I@P;A,V=np.linalg.eigh(wp@wp.swapaxes(1,2));v=I.swapaxes(1,2)@V
     price=np.abs(np.log(A)).max(axis=1)
-    mask=(f.s>edge.WIDTH*1.06)&(f.w.S*(1-np.sqrt(f.data[3]))>edge.WIDTH*1.06)
+    mask=(f.w.S*(1-f.r)>edge.WIDTH*1.06)&(f.w.S*(1-np.sqrt(f.data[3]))>edge.WIDTH*1.06)
     keep=np.flatnonzero(mask)
     high=keep[np.argsort(price[keep])[-650:]]
     ids=np.unique(np.r_[keep[::8],high])
@@ -48,7 +48,7 @@ def direction(d,v,g,x,q,h,bounds,learned):
     # Work rows there are exact derivatives. Full finite evaluations retain all collar material sites.
     for obj in (d,ex):
         P,C,D,z,*_=obj.data
-        mask=(obj.s>edge.WIDTH*1.05)&(obj.w.S*(1-np.sqrt(z))>edge.WIDTH*1.05)
+        mask=(obj.w.S*(1-obj.r)>edge.WIDTH*1.05)&(obj.w.S*(1-np.sqrt(z))>edge.WIDTH*1.05)
         ob=obj.subset(np.flatnonzero(mask));ob.evaluate(x,q,h,True)
         a,j,k,l=ob.rows();cost.append(a);X.append(j);Q.append(k);T.append(l)
     a=np.concatenate(cost);row=np.c_[np.vstack(X),np.vstack(Q),np.vstack(T)]
