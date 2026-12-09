@@ -6,6 +6,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+此前完整页面保存在[2026-12-08-GAPS-before-pure_cubic_dyadic.md](notes/2026-12-08-GAPS-before-pure_cubic_dyadic.md)；未付量词均保留。
+
+**R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field**（已证明）：[完整证明](results/R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field.md)。原二除三次域恰Q∛p（同一异常系数p，K不预定）时，规范w=−1/T=(1+sθ)³/(1+ps³)，J=6912ps³/(1+ps³)²；真实own contact先付k≥a，故w在p处真p^a幂，浅层余类筛不计新。两dyadic位给唯一ν=0或1..4，(w)=c₂^ν b^(p^a)。用已刊h(Q∛p)<p，定义仅依p的norm1 ε、(κ)=c₂^h及U=logε,V=logκ，所有ν>0必须V∈ZpU+p^aΛ；精确两坐标式可一并排四相位。ν0时设δ=content(U)，原w及同一λ、1−λ皆全局p^max(a−δ,0)幂；δ≥1则已有指定F(μp)中ε-root普通未歧且p处全裂C_p扩张。原非整任大pole允许；不假定δ0、不把Fermat点当无解，旧R1287五固定F/p1mod3及已有积分排除不重复计。
+
 **R2119-bounded-fundamental-unit-exponents-for-integral-original-invariants**（已证明）：[完整证明](results/R2119-bounded-fundamental-unit-exponents-for-integral-original-invariants.md)。整原J、真实二除三次域F为signature(1,1)，且规范T真ordinary unit（含2唯一place或v₂J>8）时，T=±ε^n的指数|n|有有效绝对界，故H≪R_F。以λ⁶=(ε₂/ε₃)^(2n)和两个复对数直接控制log n，再用3h(T)=|n|R_F=H+O1消R，去掉此前logR_F。原period全实际层N/d_T≪R_F+logd_T中，d_T≤N^(log2/log41)使后项可吸，得N/d_T≪R_F、h_FN/d_T≪√Δlog²Δ、Δ≫(N/d_T)²/log⁴N；单素幂或有界真实商域次数遂将log⁶改为log⁴。一般dyadic S-unit、totally real及非整分支未擅自套用，regulator任大仍保留。
 
 **R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound**（已证明）：[完整证明](results/R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound.md)。对原全部实际层积N与任变不可约二除三次域F，规范T满足Norm T=−1、J=256(T+1)³/T²、3h(T)=H+O1；在2外(T)=a^N且a只由实际pole给定，m=ord[a]|gcd(N,h_S)。加入a^m生成元的真实对数格以covol R_S logD/(N/m)重选基，得arch及任固定target接近≤C H(mR_S/N)logN，无额外logΔ或logH损失。任何正比例接近强N≪h_FR_F logN，故非整原Δ_F≫N²/log⁶N，涵盖全部混合已达层；整J给Δ_F≫εN^(2−ε)，单素幂保log⁶。S₃情形a的三共轭在真实S-class群内生成标准(Z/m)²且范数至二次子域为零，m²|h_L。有限处Σ只依target不含变动Δ；选T cubic最小残数度把1728及所有非零有理2-isogeny target的q代价一律降为q，mR_S≤N^(τ+o1)时其shifted numerator几乎全部高度在q>N^((1−τ)/2−ε)；一般target保最小f=1/3窗口，c0可选原F的degree-one位。允许class或regulator大、全部高度落大素窗的余支继续保留，不把判别式增长当绝对排除。
@@ -27,14 +31,6 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 **R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level**（已证明）：[完整证明](results/R2119-the-regulator-of-the-original-two-division-cubic-field-and-the-entire-exceptional-level.md)。原E[2]实际不可约三次域F的普通调节子R_F直接控制完整原高度：令R=1+R_F、B=log(2|discF|denJ)，则h(J)≪RB log(2+RB)，绝对有效且无MW秩或K前件。以原不变量三次式的导数γ扩充maximal-order单位格，余体积R_F log|Normγ|；有界指数的successive-minima基给BW高度乘积线性R_F与系数O(logM)，保全部分母。整J时unit rank r=1/2给每个实际p^a≪R^(1+1/r)log(2+R)；r个独立小unit高度≤L给p^a≪(1+L)^(r+1)log(2+L)。原F=Qroot(x³+ux+1)例得log²u·loglogu层界。所有实际层积N保真Cartan合成域次数d_T；类数公式另给h_F h(J)≪sqrt|discF|·log⁴|discF|。旧纯判别式排除不重计；任大原调节子与孤立首层仍开。
 
 **R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics**（已证明）：[完整证明](results/R2119-the-exact-coefficient-prime-denominators-of-two-diagonal-cubics.md)。原p8(9)、K=k₂=M、[J]=p^j(j1/2)支，真实rank1与|n|<p强整个A_{p^j}(Q)在p局部torsion移除后有共同最小深度k=floor(vpJ/3)。两显式三次式u³−2v³=p^jz³及u³−v³=2p^jz³的全部primitive非零整解正好给所有深度，故min vpz=k，任p∤z解即排孤立首层，含整/非整J。j1时HB–Moroz给无穷正素p=u³−2v³≡8(9)满足该排除，并在任固定(m,42)=1的每个reduced剩余类有无穷个；j2保确定判据，不声称同一素值无穷族。母A₁旧height不重计；其余p与其他K仍未界。 精确去重：该支整J已由R1837以R=p排所有充分大p，故本条新首层排除只计非整分母支；非整R1837还含全部pole，未自行清空。
-
-此前完整页面保存在[2026-12-08-GAPS-before-pencil_scope.md](notes/2026-12-08-GAPS-before-pencil_scope.md)；未付量词均保留。
-
-**R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。原(c₄,c₆)同点的两类正接触：若depth-k普通CM类群商缺最高j层，则R真全球p^j除。新有限高度比较给logdenJ≥(p^(2j)−C log⁸(2p^j))(logp−C)−C，leading常数1；任多个缺层同时以n=∏p^j及A=max(maxlogp,Σlogp/3)得logden≥(n²−C log⁸(2n))(A−C)−C。因此logdenJ≤(1−ε)p^(2j)logp即强完整B[p^(k−j+1)]商，无rank或arch高度前件；覆盖非整分母从Cp²至(1−ε)p²logp的新范围。任K、split-CM quartic、小底域及全部pole保持。旧整J本原性和Kummer机制不重计，未证类群商消失。
-
-**R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。 范围补正：p8、K=k₂=M的特例另一个mother row本为A₁，故其¼-height/den界已由旧rank0获得，不另计；一般rank1比较保留任D，特例的新用途在同一rank1群的真实小指数及局部像。
-
-**R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan**（已证明）：[完整证明](results/R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan.md)。原两width表各添一真C-quadratic线，成为四个指定Q靶：B₀=A_(sJ^e)^(d₂^[d6]dK^[p2mod3])，B₁=A_(sJ^e)^(p* d₂^[d6]dK^[p3mod4])。从有理新形式A_s^(p*)及V⊗det二号出发，外coset平均号精确(-1/p)，p*只入一次；2/3角色与e不变。任一靶rank0皆给logden≤L/2、完整h≤L/2+Cp²；过阈四靶全正秩，同width在真实p分歧二次F上两eigenspace非零。实质无K假设消费者：p5mod12且p2/5mod9、j=2/1、[J]_Q³=[2p^j]时width3新靶即y²=x³+p³，两同源2下降证明rank0。原整/非整J均继承height，p充分大时深度1且唯一最大，其他r≤(1/√2+o)p；非整全pole为3N倍，N<p(p−1)/12。旧同时扭type/Cartan-character只列单位与此不同；孤立第一层仍未绝对排。
 
 ## 2. 仍须证明的原命题
 

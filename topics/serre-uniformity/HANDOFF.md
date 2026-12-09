@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：pure_cubic_dyadic
+
+**R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field**（已证明）：[完整证明](results/R2119-a-dyadic-unit-test-in-the-true-pure-cubic-two-division-field.md)。原二除三次域恰Q∛p（同一异常系数p，K不预定）时，规范w=−1/T=(1+sθ)³/(1+ps³)，J=6912ps³/(1+ps³)²；真实own contact先付k≥a，故w在p处真p^a幂，浅层余类筛不计新。两dyadic位给唯一ν=0或1..4，(w)=c₂^ν b^(p^a)。用已刊h(Q∛p)<p，定义仅依p的norm1 ε、(κ)=c₂^h及U=logε,V=logκ，所有ν>0必须V∈ZpU+p^aΛ；精确两坐标式可一并排四相位。ν0时设δ=content(U)，原w及同一λ、1−λ皆全局p^max(a−δ,0)幂；δ≥1则已有指定F(μp)中ε-root普通未歧且p处全裂C_p扩张。原非整任大pole允许；不假定δ0、不把Fermat点当无解，旧R1287五固定F/p1mod3及已有积分排除不重复计。
+
+全文核canonical trace/norm参数式与正实mark唯一性、2处(1,2)分解和ν≤4、own sharp contact后才取p-adic log；范数一log格确为Zpθ+Zpθ²且e3<p−1，class principalization同实际pole，ν单位及δ坐标付足。Hirakawa–Shimizu Lem3.4/footnote7原PDF已亲读并归旧，另由ζ功能方程和Eisenstein ideal count重建h≤(.75+o1)p不靠新原p扫描；AAC coefficient conjecture及可换aux normprime方法未偷用。Kummer extension在p实分裂、其余由单位+Hensel未歧，global nondivisibility经prime-to-p norm保持。09:33UTC原生环境重试仍不可用，继续规则8小文本方式。
+
+本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
