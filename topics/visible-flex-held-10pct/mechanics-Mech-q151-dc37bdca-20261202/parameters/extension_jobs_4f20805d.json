@@ -1,23 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 565,
+  "batch": 566,
   "jobs": [
     {
-      "name": "H060-free80-F51-move-the-545-field-in-all-4221-allowed-coordinates",
-      "script": "contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+      "name": "read-H080-free50-548-total-gradient-field-and-material-cursors",
+      "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_free50_after_the_548_total_gradient_continuation_4f20805d.json",
         "--plan-sha256",
-        "d445e1337d77caf760ef24c80b57a27b8328d23fc6730a6683353364707f666b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "8bce500d5046d1534fa1a6da6f55b68f9929be5523a44dd5715e3e378fabf44d",
         "--out",
         "{out}",
-        "--minutes",
-        "270"
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

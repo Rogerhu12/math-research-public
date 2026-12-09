@@ -89,3 +89,9 @@ H060新afa8bfb6…从545完整4436块和78原输入继续；c1f3d7ae…先保存
 8c2c5240…未绑定helper20327 B同时保存：未来新trial才在原uniform和95正子域实际累积膜/弯两点功，组合uniform−原row0+正阶；补偿sum/error一直带到总功fsum，接触双移动中心与簧功各一次。原字段/规则/frame和两个端点均入owner，按tile/span原子保存，显式guard。root与447静审通过，未Python或数值执行；它不选择source/seed/frame，不执行接受，不改旧E/g或旧决定。
 
 R37原JSON已实际收到：公开/私有pull14:21:35.363432/14:21:39.965420 UTC，三README未变；下一15:01:35.363请求、15:21:35.363期限。原生14:32:33仍在pwd前不可用，下一15:04:33。563正矩形作业Step7自14:18:29，14:25仍运行，下一14:40；557两案14:10仍运行。[565来源](notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json)。
+
+## 566 — H080自由50°的原归档纯读
+
+548/run48273504952/job148197242752物理Step7于14:28:18 UTC结束为failure，上传Step10成功，正式ZIP16294886282为17341725 B/1a941471…。小回执提交Step12失败，实际停止原因、新受理步及积分游标尚未读回；原47步/913块仍为有效记录。本批只把原ed2ba867…pure模板的execution/archive绑定这份真实档，其他producer、request、reader与baseline引用逐对象不变，未重跑物理计算。
+
+565中断H6的同合同新任务已实际建立：source5547ff83…、run48325872868/job148380780371，Step5于14:37:04成功并进入恢复；原取消无档、不推断原因。H2在14:36:28仍计算，550两邻点14:38:08仍计算，563同点16/32在14:40:16仍计算。原运行继续，各自按实际归档续接。参数、原档完整身份及当前监控见[566来源](notes/batch566_read_original_H080_free50_archive_4f20805d.json)。

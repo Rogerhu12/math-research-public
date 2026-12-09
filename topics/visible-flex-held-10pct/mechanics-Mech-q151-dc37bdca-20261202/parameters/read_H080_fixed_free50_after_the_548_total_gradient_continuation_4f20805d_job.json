@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free50-548-total-gradient-field-and-material-cursors",
+  "script": "read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_free50_after_the_548_total_gradient_continuation_4f20805d.json",
+    "--plan-sha256",
+    "8bce500d5046d1534fa1a6da6f55b68f9929be5523a44dd5715e3e378fabf44d",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

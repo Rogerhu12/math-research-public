@@ -83,3 +83,9 @@ preload表23423→24874 B，SHA a34c929d…，只有第11项新worker；原10项
 未绑定的scripts/pair_H080_sync657_future_trials_on_the_original_uniform_and_positive_rectangles_4f20805d.py（20327 B/8c2c5240…）只是后续实现。原20f6 uniform、ddbf rectangles、5a766 row、9012 tensor与3867619双移动中心组件按完整SHA签定；纯函数不带CLI、job、source选择或接受分支。本批H6不调用它，563观察不调用它。未来source绑定须来自实际16/32结果；旧rect8割线只能明确作近似预条件信息或保留原档，不能冒称新规则真实端点差。
 
 helper的原tile/span检查点同时提交E/g/极值与真正配对功，重入只重做未提交单位；每分量的六个带符号sum/error用于最终12项+接触+簧总功，展示float不回流。当前仅源码审阅，未执行Python；每个新使用者仍须记录真实operator、双端点、规则、source_epoch和实际脚本身份。[565来源](notes/batch565_restart_interrupted_H060_and_preserve_unbound_paired_work_4f20805d.json)保存全部签名与取消/重派证据。
+
+## 566：只读548实际归档
+
+唯一job read-H080-free50-548-total-gradient-field-and-material-cursors；原reader ed2ba867…不改，plan为parameters/read_H080_fixed_free50_after_the_548_total_gradient_continuation_4f20805d.json（1960 B/8bce500d…），job465 B/12243407…。与原1516 B模板543592a9…相比，严格仅expected_execution和archive改为官方实际值。CLI沿原530 job保持--plan、--plan-sha256、--out、--grid-dir，恢复项与原548 physical plan2709 B/f21e65ad…不变。原STOP、原始接受历史和材料游标以此次实际JSON为准，不由workflow failure推断。
+
+565同合同H6实际run48325872868/job148380780371已进入恢复；本批纯读不取消H6、561 H4、557两工况、550两邻点或563同点观察。各完整来源见[566记录](notes/batch566_read_original_H080_free50_archive_4f20805d.json)。
