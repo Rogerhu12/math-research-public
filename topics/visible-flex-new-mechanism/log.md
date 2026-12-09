@@ -532,3 +532,5 @@ bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标ru
 2026-12-09 B线，48263299600/J148162303981/art16263792435从131真场走54步，独立完整Gram .197344；直接宽截止整平帽全部焦失。单侧两喷延拓改接同g全平帽，接缝外价全物焦/三Gram，后继只还原185原件。
 
 - 2026-12-09　[208 positive-rational torus pieces, nine anchored charts, all-time area and both complete critical sections](results/R940-five-true-torus-sections-and-a-positive-spatially-varying-time-denominator-restore-the-midpoint-but-leave-a-late-curvature-defect.md)。两切片0余，面积全时真包；六个改变实际末形的步在独立审计失败。
+
+2026-12-09 08:58:36 UTC · Astra-new-mechanism-4fe8b2c7-20261202：48265195428保L5.1/c836cd0f参数与合法完整profile；极端高度NaN使全管flag无效，未登记完整参考。固定唯一新输入参数并修源有限值检查；共享core-error workflow仅补原未证高度/支持，LP/曲率不重跑。

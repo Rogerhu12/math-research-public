@@ -17,6 +17,14 @@ from directed_short_flux_math import ar,hull,positive_part,bounds,Spline,sha
 from actual_pole_path_restore import restore_same_pair
 ctx.prec=224
 
+def finite_interval(x):
+    if not all(math.isfinite(q) for q in bounds(x)):raise ArithmeticError('nonfinite directed reference interval')
+    return x
+
+def nonnegative_sqrt(x):
+    lo=max(arb(0),arb(x.lower()));hi=max(arb(0),arb(x.upper()))
+    return finite_interval(lo.sqrt().union(hi.sqrt()))
+
 def rational_inverse(a):
     n=len(a);v=[list(row)+[F(int(i==j)) for j in range(n)] for i,row in enumerate(a)]
     for i in range(n):
@@ -108,11 +116,13 @@ def certify_profile(binary,knots,L,R,Af,cfg,height):
         for j in range(int(cfg['reference_geometry_subdivisions'])):
             aa=k[i]+(k[i+1]-k[i])*F(j,cfg['reference_geometry_subdivisions'])
             bb=k[i]+(k[i+1]-k[i])*F(j+1,cfg['reference_geometry_subdivisions'])
-            x=ar(aa).union(ar(bb));jet=spl.jets(x);C=jet[0];V=jet[1]/lv
+            x=ar((aa+bb)/2);jet=spl.jets(x);half=lv*ar((bb-aa)/2)
+            C=jet[0]+arb(0,half.upper());V=jet[1]/lv+arb(0,(half/r).upper())
             if i==len(k)-7:T=arb(0);V=arb(-1)
-            else:T=positive_part(1-V**2).sqrt()
+            else:T=nonnegative_sqrt(1-V**2)
             step=lv*ar(bb-aa)*T
             spanY=arb(Y.lower()).union(arb((Y+step).upper()))
+            for value in (C,V,T,spanY):finite_interval(value)
             max_radius2=max(max_radius2,arb((C*C+spanY*spanY).upper()))
             min_support=min(min_support,arb((C*T-spanY*V-r).lower()))
             Y+=step;count+=1
@@ -208,14 +218,14 @@ def main():
     for value in cfg['candidate_free_meridian_lengths']:
         L=F(value);candidate,info=choose(actual,cfg,profile,L);attempts.append(info)
         if candidate is None:
-            print('NEW_COMPLETE_REFERENCE_SELECTION_ATTEMPT',json.dumps(info),flush=True);continue
+            print('NEW_COMPLETE_REFERENCE_SELECTION_ATTEMPT',json.dumps(info,allow_nan=False),flush=True);continue
         knots,cp=candidate
         proof,true=certify_profile(cp,knots,L,R,Af,cfg,height);info['complete_reference']=proof
-        print('NEW_COMPLETE_REFERENCE_SELECTION_ATTEMPT',json.dumps(info),flush=True)
+        print('NEW_COMPLETE_REFERENCE_SELECTION_ATTEMPT',json.dumps(info,allow_nan=False),flush=True)
         if proof.get('whole_reference_reach_certified',False):
             chosen=(knots,cp,L,proof,true);break
     if chosen is None:
-        (out/'new-complete-reference-selection-failed.json').write_text(json.dumps(attempts,indent=2))
+        (out/'new-complete-reference-selection-failed.json').write_text(json.dumps(attempts,allow_nan=False,indent=2))
         raise ArithmeticError('No chosen length has a full directed reference; keep the nonround input unchanged')
     knots,cp,L,proof,true=chosen
     f=out/'new-fixed-radial-target-with-a-whole-root-reference-cap.npz'
@@ -236,6 +246,6 @@ def main():
         no_actual_nonround_world_step_taken=True,no_full_new_Gram_or_completion_claimed=True,
         the_new_g_is_to_be_frozen_before_the_next_physical_solve=True,
         no_old_area_integral_PDE_or_full_material_bank_repeated=True,wall_seconds=time.perf_counter()-start)
-    (out/'new-complete-reference-selection-summary.json').write_text(json.dumps(result,indent=2)+'\n')
-    print('NEW_COMPLETE_ROOT_RADIAL_REFERENCE_RESULT',json.dumps(result),flush=True)
+    (out/'new-complete-reference-selection-summary.json').write_text(json.dumps(result,allow_nan=False,indent=2)+'\n')
+    print('NEW_COMPLETE_ROOT_RADIAL_REFERENCE_RESULT',json.dumps(result,allow_nan=False),flush=True)
 if __name__=='__main__':main()
