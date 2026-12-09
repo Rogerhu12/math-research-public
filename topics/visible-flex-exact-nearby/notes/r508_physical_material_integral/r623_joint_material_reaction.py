@@ -300,8 +300,18 @@ def main(base,out,six_hash,measure_new_density=False):
     stage=get_json(base,"actual-parameter-and-field-skew-readers.json",OBSERVERS)
     phase=get_json(base,"original-phase-trials-on-the-two-material-rays.json",CALIBRATED)
     revised=None
-    if measure_new_density:
+    if measure_new_density=="--retained-dual-prices":
+        receipt=get_json(base,"complete-two-ray-material-skew.json","f61a6030846a8fab3b681fe5fafeb6579a9d5c01aff0af2878714d498279bcb4")
+        revised=receipt["physicalDualWeights"]
+        if set(revised)!=set(phase["weights"]):raise ValueError("changed physical weight cases")
+        for name,row in revised.items():
+            phase["weights"][name]["phaseResidualDiagonalRoot"]=row["adjointResidual"]
+            phase["weights"][name]["pulseResidualDiagonalRoot"]=row["pulseResidual"]
+        OMEGA_LO=Q(receipt["physicalPhaseMagnitudeLower"])
+    elif measure_new_density=="--actual-weak-weights":
         OMEGA_LO,revised=meridian_pair_prices(base,phase)
+    elif measure_new_density:
+        raise ValueError("unknown price source")
     scal=get_json(base,"both-retained-and-zero-source-radii.json",SCALAR)
     native=get_json(base,"native-two-root-source-and-witness-corners.json",NATIVE)
     cs=list(map(exact_matrix,native["corners"][str(Q("2.1e-6"))]["terminalCorners"]))
@@ -385,4 +395,4 @@ def main(base,out,six_hash,measure_new_density=False):
     (out/"complete-two-ray-material-skew.json").write_text(json.dumps(result,sort_keys=True,allow_nan=False)+"\n")
     print("R623_COMPLETE_SKEW",json.dumps(result,sort_keys=True))
 
-if __name__=="__main__":main(Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3],sys.argv[4:]==["--actual-weak-weights"])
+if __name__=="__main__":main(Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3],sys.argv[4] if len(sys.argv)>4 else False)
