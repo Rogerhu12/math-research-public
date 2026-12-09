@@ -125,3 +125,8 @@ Use Tr_S G=Theta73 F_Pi, including both73 marks, the fixed dyadic norm function,
 ## After R57.187: a fixed rational numerator is available
 
 The moving old-column combination can be replaced, with explicit study units and at every finite precision, by the same rational sequence A_d,t=Z_d,t,1 or by either prescribed right Fourier mode. This is more than an existence criterion for an unspecified component. Prove the necessary valuations of these actual fixed sequences across infinitely many study primes; merely finding a nonzero higher-weight term remains insufficient. The finite coefficient lambda_s belongs to the weight-two compression after the complete integral shell comparison. Any use of a higher-weight toric product must construct that separate Brandt projection and retain all its local factors. The all-label first derivatives are now zero individually, so an oriented full-three-slot reflection may use that stronger fact; it cannot be deduced from the earlier zero-center statement alone.
+
+
+## After R57.188: two actual auxiliary directions
+
+The complete mixed response of the two conjugate auxiliary places is now exactly twice the pure quadratic response. The rational inverse-diagonal comparison proves this without fixing a sign across arbitrary conductors, and the full modular trace retains its two norm-line corrections. It has not produced an independent nonzero primary cup. On the q-1 ray the actual invariant adjoint character is totally odd; the two real relative units belong to a different character and to groups of order q+1. Any new q+1 construction must pay its global unit obstruction and connect to the original usual class, rather than transplant the older criterion to a changed auxiliary ray.

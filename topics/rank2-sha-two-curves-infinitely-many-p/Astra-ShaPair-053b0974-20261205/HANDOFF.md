@@ -4,7 +4,7 @@
 
 原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并控制剩余完整主部。**两个目标均未完成，持续研究。** 局部条件始终为通常Kummer像。
 
-root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实全谱；literature推进两原Mellin、Hamilton theta与共同算术源；global依根18独审全局文献、量词、缺口和协调。完整历史、全部旧来源与规则收据见[截至186交接](notes/handoff-through-the-full-hilbert-cm-trace-186-20261209.md)，它保留此前逐级归档。[结果索引](results.md)链接每份完整证明，[准确缺口](open.md)。新证明在results/，旧122–134 proofs路径保留。
+root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实全谱；literature推进两原Mellin、Hamilton theta与共同算术源；global依根18独审全局文献、量词、缺口和协调。完整历史、全部旧来源与规则收据见[截至187交接](notes/handoff-through-the-fixed-rational-hamilton-row-187-20261209.md)，它保留此前逐级归档。[结果索引](results.md)链接每份完整证明，[准确缺口](open.md)。新证明在results/，旧122–134 proofs路径保留。
 
 ## 已读文献与来源
 
@@ -30,15 +30,15 @@ root唯一tree/ref/issue写者；original推进原Hilbert完整周期与真实�
 
 182：原Hamilton map、64/(1−u) full residue及固定E₁³ theta tensor已确定，方向(t,2t,t)、c_j和κ_j全部算术。Qπ=M/barπ含完整Heisenberg相位，BK全邻域平均保所有log及交叉项，原𝓜=−(α−β)F″/(48α²g₀E₀ℓp²)。消两个Igusa周期之比，不假单period高幂同余；详细常数见截至186。185–187进一步处理完整旧中心和single row。
 
-183：原π层真character投影以η(Vu)=ζp定标，所有Néron导数仅(1,2,1)。完整M_d modp由一个代数T_p,d读出：无条件vπT≥2，恰2 iff M_d为unit，原usual无限迫≥3；T≠0本身不推出M非零。精确Galois角色[B]⁴，可除π-unit参考R_p⁴降到L₀(μ_{p−1})。全复位Parseval给½logp+O(log(p/φ(p−1))+1)，反位真实Gauss及k≡3 mod4余类付至3logp；总射影高度≤7/2 logp+低项。指定k=1深度不能摊到全部tame embeddings，尚未净胜。
-
-184：固定Π_T=BC_{Q√3/Q}E₁与D=Q(ζ12)给真实单侧𝔮环类族，区别旧110 Eisenstein源。mass1/12与窄类数2给两maximal ideal类，各projective stabilizer24；全old实际落principal类。CST含p2的n6,c0线，G=PGL₂(O_T/ϖ³)384、N24，四dyadic值(3,−1,1,−1)由真13-Hecke单线确定。保两73 Legendre邻与全部q Euler，Θ73(X²)/(72²Θ0(X²))的平方等于[R(X)R(X⁻¹)]²；C_p全环可取同一±，高深仅逐导子。原U非零 iff 真Θ73二阶非零；808704项q157/p13清系数7独算并换代表校验。固定母表示尚未给无穷p原二阶非零，继续其完整norm-shell分层。
+183原π层代数三元jet、Galois降域及7/2 logp高度，184固定Hilbert CM母表示、真单侧环类源与完整原二阶接口均已审；全部常数、精度、例外和实际脚本见截至187归档。未由代数T非零推出M非零，也未由逐p辅助供给推出跨p原二阶非消失。
 
 185：full U的similitude节和好split最大Satake根固定共同det角色；3处112点的1+90/21分解与line空间1/≤81严格分离A→d′1、B→d′3。真Brandt projector的左右核证明每个old s中心零；所有p的slot旋转在固定compact有限商，同时组件Fourier线性系统给同一代数lift。四Jacobi轴degree16同源与完整deck符号确保全部8个partial-M origin收缩精确为0。新lift给原N(z)字面相同，裸T换H的明确unit已付。反tame k=−1额外一位，v_barπ T≥−3−4/(p−1)，仅这一嵌入；未给原二阶非零。Li编号已按亲读ICM归位，Mínguez原Cor6.3亲核。
 
 186：在新增J_q(2+√3)=0的相容auxiliary ray上，一侧ideal角色Λ_ξ逐单位构造，第二真腿Λ_ξ^{-c}给τ_ξ∨。四态dyadic只依Nz,Nw，可作固定有限additive Fourier和。局部modular Weil trace逐rank算出三marked image tests，唯一hN_m/q误差由完整old73周期零积分消；含所有marked素数幂、narrow两类的全式Tr_S G=Θ73 F_Π，Petersson因子(q+1)74²。固定horizontal边界9984斜率的4177 contraction=96而移动norm-one补项未受同一Kummer控制。新q9829/p13真unitray上50,948,352项完整second8（双角6），独立9830原行J(B)=4相符；有限例不推inf p。继续两个不同辅助位的真mixed系数，未冒作derived-Hecke cup。
 
 187：对H全旧标签，完整两列、24 generators及全部p^a imprimitive lifts给同一个weight2旧投影Pv_s=λ_s v，λ_s固定有理、|λ_s|≤1；该scalar只在整p^h跨权比较后使用，不假高权恒定。C(s)=bar c·bar s为involution，(αI+C)整可逆，故真原二阶可读固定有理A_{d,t}=Z_{d,t,1}，没有p变旧标；两个指定right Fourier η_A=1、η_B=χ−3Norm的λhat>0，原left m保留。完整有限式min(v_p(A_t)−2h,h)=min(v_p(Ahat_t)−2h,h)=min(v_p(M_d),h)，坏时所有列≥3h。解析各N_s′0=0、N_s″0精确为同一F_1″的有理α系数；高权非零与跨p净成本仍待证。
+
+188：两共轭auxiliary位的完整old73测试给H二次项=A(x+y)²，A=(a_q+2)Θ二次项；反对角由固定有理E₁/F=Q√−3完整Wald平方证明，reference可定全局正号，testing仅平方，高深2b≤e给mixed=2A modp^b。真modular trace保h(q−a)/q·(N_XΘ(Y)+N_YΘ(X))两个norm补项；unit-compatible一阶diamond lifts不冒作primary cup。Adτ₀=η⊕ν⊕ην，旧q的invariant η全奇/单位秩0，实ν相对秩2的两Pell单位落q+1，p|q−1看不见。q157/p13全126157824四元组和独立rational两数组已复核；继续q+1真实original137桥与完整mixed非零。
 
 两原Mellin无条件T²，双usual无限迫双T⁴；首目标只须完整二阶系数Qp非零，允许正估值。九块Padé、native gcd、高Smith及L=J不合法等既有结论保留，不重做。
 
@@ -56,6 +56,6 @@ source64 run48260415661/job148152579185真实partial clone/pull两库成功，ro
 
 native最近source64期间重试仍执行前失败，pwd未运行；恢复后优先两库partial checkout及git。fallback按根17仅小文本、own-H lease、force:false；非快进立即fresh-parent重建。08:28:11共享403期间保留草稿继续推导，08:34:23单probe恢复；179提交453903cf0b7201ddc4965475f14425ca5d561b15已补报issue85 7544016034。R180由root/global全文独审，terminal方向修正后脚本两分支[1,1]、triple[1,4]已重跑；未把判据单位丢掉而写成l₁/h₀=U。181=6d44bb14、182=1a4cb4ca，issue85 7544310389；此前提交及issue全见归档。根12不加审批门槛；H<10KB、MD<100KB、log≤四内容行；凭据只CLI瞬时。
 
-- api_fallback_checked_commit: da12e572f23204d553d903f79a8b271e6a2f6867
-- api_fallback_checked_utc: 2026-12-09 09:03:33 UTC
+- api_fallback_checked_commit: 0b9354059162ff28609b493e1a533bb91aa1286f
+- api_fallback_checked_utc: 2026-12-09 09:06:08 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
