@@ -31,7 +31,7 @@ C owns the actual broad-Γ waist/cap continuation. All prior root proofs, actual
 
 ## C exact jet extension
 
-The exact Γ20 waist and both shoulders have a complete C² sphere with reach ≥1.01, D₀<10.069432 after an actual half-amplitude cap change. Both unchanged shoulders meet their fixed radial three-Gram at <1 ppm. The earlier cap has a rigorous fixed-circle Dirichlet obstruction ε≥.077102302. Seven new Cartesian world steps bring independent cap log peak to .413678, with a sampled focal violation 1.004193; the full common metric and moving dent remain open. [Full tubes and physical updates](results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md). [Directed energy](results/R940-a-fixed_circle_neumann_stream_pair_prices_the_intrinsic_boundary_distortion_of_the_actual_gamma20_cap.md).
+Γ20 的 Fourier/Bézier 真 $C^2$ 双帽已在半幅父全证 reach≥1.01、$D_0<10.069432$。十次实物更新后的整极802336叶通过、$D_0<10.098881$，环面焦的旧未决枝按原导控网续。再经七次整盘材料／径规和七次真实物形更新，第17物在独立121×212格最大相对log谱 .22250402、RMS .10664496；277角焦比 .99884737、采样径10.08559934。此物须另证全域管及共同g。[真物来源、残差和运行](./results/R940-the-entire-positive-cap-of-the-certified-gamma20-sphere-has-an-independent-fixed-circle-harmonic-disk-and-physical-world-derivative.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
