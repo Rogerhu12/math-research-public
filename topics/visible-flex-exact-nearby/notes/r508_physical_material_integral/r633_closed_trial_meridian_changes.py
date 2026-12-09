@@ -37,7 +37,7 @@ def put(q):
 
 
 def widen(q):
-    return put(np.nextafter(np.asarray(abs(q)*UP+TINY,dtype=float),np.inf))
+    return put(np.nextafter(np.asarray(np.abs(q)*UP+TINY,dtype=float),np.inf))
 
 
 def point(a,t,b):
