@@ -42,3 +42,6 @@ $$
  e[I+2aP]-EE^T-EZ^T-ZE^T-z_E I+\gamma I\succeq0,
 $$
 with $z_C\ge a^2$ and $z_E\ge\|Z\|_F^2$. These inequalities enclose the true finite Gram on both sides because $ZZ^T\succeq0$ and $e a^2P\succeq0$. Each accepted radial vector separately undergoes the complete rational Bernstein curvature test with both boundary two-jets fixed. The physical focal ratios, both rolling ratios, diameter and actual generalized spectrum are repriced on the trial surface.
+
+
+The continuous rolling verifier uses the same canonical coefficient set. A material rectangle bounds the actual position and unit normal, each by a directed enclosure, and integrates an upper bound on meridional speed. Whole-row angular speed bounds price a path turning on either endpoint's parallel. A second route goes through the planar pole. For same-side pairs with an explicit route of length at most $2r$ the closed-surface local curvature lemma fdb9be36 applies whenever the remaining surface supplies the global curvature hypothesis. All other pairs receive both ordinary and both opposite-ball tests. For $d=Y-X$ and unit normals $n,m$ the opposite-centre residual is $|d|^2-2r|d\cdot(n+m)|-r^2|n-m|^2$. This verifier includes the planar pole and both mirrored soft caps. The earlier shoulder and any $C^2$ transfer to its true continuum input have separate responsibilities.
