@@ -1,22 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "976cfa683913264c2c99593abab8ebf06827eebb",
+  "reviewed_commit": "e3ee1835062a42be9b384163b0f804d757aba077",
   "supplements": [
     {
       "number": 1549,
-      "source": "notes/2026-12-09-a-jacobi-polynomial-and-fixed-cauchy-moments-for-both-periods-of-the-joint-hermite-test-through-two-digits.md",
-      "source_blob": "76d2242a15ff5dfaabb9fd39a1ec481eb44a3530",
+      "source": "notes/2026-12-09-the-single-marked-theta-angle-and-an-integral-reduction-on-its-jacobi-double-cover.md",
+      "source_blob": "0a7429a987193e9e25a709895ea7a544f0e14b5c",
       "result": "results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md",
-      "title": "原两位期间的Jacobi多项式与固定Cauchy矩",
-      "summary": "同一二阶周期方程在λ₀=−4d(d+2)有真实degree d<p/4 Jacobi解，两条归一期及其一阶λ变分完整写成固定三cusp的log与一条迭代积分。m=floor(p/12)的移动多项式全由固定双边Cauchy矩b_j(β)及一阶对数矩子式读取；所需窗中参数变分余项真落p²。完整F₂加权留数及高极原样保留。"
+      "title": "原单theta角与Jacobi双覆盖上的整两位约化",
+      "summary": "真热方程保留u_{2j}/j!的准确阶乘，给原单槽的固定半权代数函数。首Cartier在原点普遍为零，下一位才是原N_p端点；含补周期log(A/B)的全部p²校正已写成一个整超椭圆微分。整Hermite减法清掉所有移动Jacobi极，保留fixed old、无穷远及除p后不可丢的精确导数边界。"
     },
     {
       "number": 1550,
-      "source": "notes/2026-12-09-two-ordinary-characteristic-p-coefficients-of-the-original-marked-rational-function-and-the-primitive-inverse.md",
-      "source_blob": "b2d4f07a79763934c9154e8cdb11daf52d082a68",
+      "source": "notes/2026-12-09-the-integral-trace-of-the-original-ordinary-moments-in-a-fixed-space-of-old-elliptic-functions.md",
+      "source_blob": "c51cc5f22b489312e23f3a600ce03ebbc7948e9c",
       "result": "results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md",
-      "title": "原有理函数的两个普通系数与split-7移动jet",
-      "summary": "原648标记给固定g(t)，整p-typical参数把唯一p分母准确化为Z=V°−Ht^k logZ。A_j=(jk)⁻¹[t^{jk−1}]g′Z^j的前两零和后两非零准确检测原首槽约化阶2或3，足以给通常有限。五个同源移动jet在足够深split-7非平单边投影上Fp独立，首两行U₁=G^p−HG；完整无权sphere仍在原坏条件下全零。"
+      "title": "全部原普通矩的固定3889维整旧函数迹",
+      "summary": "两极Kronecker核的完整p^n迹是单位，故每个原有限标签有真整椭圆插值。与原G相乘后trace落在固定3889维旧Riemann–Roch空间，O值准确为原普通矩。完整旧射线上底section严格等于(ρ^n−ρ^{n−1})G，全部旧留数为单位；相反connected处有无条件整系数界和精确logarithm wrap边界，未由section非零偷换O非零。"
+    },
+    {
+      "number": 1551,
+      "source": "notes/2026-12-09-two-norm-ideals-in-the-same-one-sided-class-group-and-their-evaluation-on-the-strict-mordell-weil-line.md",
+      "source_blob": "c9afd58b5a5aa4ffe5297766c4ec7c2758c40e44",
+      "result": "results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md",
+      "title": "同一单侧类群中的两枚norm理想及真strict行",
+      "summary": "原点塔ideal与F=Q√−2环类塔ideal均落入同一eωA_{V_n}/pⁿ；后者用h(u_n)/u_n实际解全局norm，所有p位的permutation obstruction按真decomposition角色消去。共同kernel精确为除两ideal轨后的Λ-Hom，原点塔较小norm image仍保留。对唯一已知strict MW线写出两真Frobenius读数，主理想变化只在局部Kummer线上，未据两裸行宣称非零determinant。"
     }
   ],
   "entries": []
