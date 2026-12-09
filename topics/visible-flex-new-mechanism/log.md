@@ -505,3 +505,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 课题外新增`.github/workflows/true-joint-cauchy-world-comparison-and-metric.yml`，按唯一原run/trigger/attempt绑定真正返回物及实际哈希才计算；世界/完整比较束与配对清单一并保存。此为新数值搜索，连续全域与完成仍待付。
 
 2026-12-09 00:02 UTC D：[完整B93比较/物理试探](results/R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md)。新目标H/A/初径全参数窗整曲率过，93相40个真实面积模三条共享形导实付。112时5705实材由.42037243起；4个正物步无共同接受。逐时真前向重建原峰最大差8.93e−14，10080个新负荷站接分时实物和真H/A，原工件16231707019/16231717886均留。
+
+2026-12-09 00:03 UTC　[新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。

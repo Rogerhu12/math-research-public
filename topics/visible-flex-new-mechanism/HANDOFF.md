@@ -27,7 +27,7 @@ native **48188362906/J147909316885**（61da8243；同源8ae463c0/2470ecfe）新�
 
 ## B global：完整变弯曲腰与全闭指标
 
-新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。
+[新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。
 
 ## C exact jet extension
 [第三物真实同相双宏](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)：$D_0<9.657117$，$\delta_{mat}>2.9162103$，$\delta_E>1.1973787$。已证六层全时嵌入；49时同991材共同谱 .212382，任SPD有限表下界 .156207。48180737026续全49实形/材；[六signed-distance全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)已证。[双剪两喷](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)在此父精确抵消；新材坐标5265物理控制接其实际末场。全管阈与1ppm仍开。

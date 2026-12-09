@@ -14,7 +14,7 @@
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
-新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。 实际闭腰曲率为κ√[(1+tV)/(1+tU)]，两转段权重恒等保证整个周期中的位置及切线严格闭合；它给能取代固定S¹载体的全局第二形式输入。现有负肩和水平帽安装在同一物上并通过两宏及管，但安装公式的帽张量随t变，须实际换帽，不能靠提高核验精度。
+[新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。 两正宽肩取同一J²ds²+dl²，腰正弯曲率的成对积分恒等给实际闭合。尚欠外帽全三分量与同一冻结g精化。
 
 ## C exact jet extension
 [第三物真实同相双宏](results/R940-the-three-step-physical-torus-has-both-macroscopic-motions-at-the-same-time-for-its-two-actual-released-markers.md)：$D_0<9.657117$，$\delta_{mat}>2.9162103$，$\delta_E>1.1973787$。已证六层全时嵌入；49时同991材共同谱 .212382，任SPD有限表下界 .156207。48180737026续全49实形/材；[六signed-distance全域材图](results/R940-six-centered-signed-distance-values-give-a-global-C2-material-chart-on-every-parallel-of-the-actual-moving-torus.md)已证。[双剪二阶材链](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)已修正；[旧三物负曲率质量](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)有向分离。全管阈与1ppm仍开。

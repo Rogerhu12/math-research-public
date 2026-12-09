@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+[新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。
+
 **课题仍未完成。** 已证明、数值证据和未完成项分别见各正文；全域固定g、全时厚度和同一时刻双宏须在同一完整对象上满足。
 
 [完整C²球面钟的真实峰应变](results/R940-a-whole-cap-tangential-clock-solve-and-its-physical-shape-derivative-release-the-material-trajectories-off-the-actual-waist.md)在第54物四次交换后为1.69334035，座速误<1.46e−13；完整管和固定g容差仍开。

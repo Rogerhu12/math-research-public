@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[新正曲率闭腰与两整圈负肩](results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md)在同一闭球族付真共同腰/肩g、全时reach≥.82、D₀<7.879839；同一末相δmat>.3102011D₀且δE>0。48192157161/J147922496700/A16232500870。外帽度量仍随时变。 现对两个外盘联立真实Gauss–Codazzi或直接全度量；旧只保平柱的闭物结果另列。
+
 新[闭腰与混K整帽](results/R940-a-closed-variable-pencil-waist-with-exact-finite-turn-transfer-and-mixed-curvature-caps-meets-the-tube-and-both-motion-tests.md)以真实变第二形式给全时相同柱带g，整闭物D₀<7.887620、reach≥.82、同一末相δmat>.3161260D₀且δE>0。48189994861/J147914991925/A16230587174。缺完整帽的同g延拓；相位累计不能补邻题宏，旧54球钟峰1.69334仍不足。 实际闭腰曲率为κ√[(1+tV)/(1+tU)]，两转段权重恒等保证整个周期中的位置及切线严格闭合；它给能取代固定S¹载体的全局第二形式输入。现有负肩和水平帽安装在同一物上并通过两宏及管，但安装公式的帽张量随t变，须实际换帽，不能靠提高核验精度。
 
 [根的共享喷真C²芯](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)由48188239046在全部4096矩形证明完整Gram<3.158060×10⁻⁷，局部两焦和正流同过。根17新物56图有限误.164431；整软帽仍欠。
