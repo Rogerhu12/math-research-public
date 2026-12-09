@@ -732,3 +732,8 @@
 ## R57.194：两ordinary竖直塔固定完整反角正号
 
 [完整证明](results/R57-one-hundred-ninety-fourth-supplement-the-positive-inverse-diagonal-identity-through-two-ordinary-vertical-towers.md)。原整群环3H(X,X⁻¹)=P_F73(X)P_F73(X⁻¹)，不再由平方关系损失半深度。q-free模p非零与old norm fiber完整，局部p-group以及真实p/13两塔的同一代数归一固定正号；p≡1 mod12及13范围。没有由原总系数的非零证明无穷研究p。
+
+
+## R57.195：一条有理quartic表示与两原曲线的整一阶测试
+
+[完整证明](results/R57-one-hundred-ninety-fifth-supplement-one-rational-quartic-twist-and-two-individual-usual-group-first-moments.md)。在E′:y²=x³+3x固定同一j_S-plus向量，由同一原sphere array的两旧符号构成整数S_a,r和S_c,r。完整primitive Katz比较给(Θ_a²)=(K137ι)、(Θ_c²)=(K219)，原M的估值为calibration加两倍Θ′；真实ordinary递推保p^{r−1}全深度，任一层非整除足以使对应原Q上whole usual primary有限。没有证明无穷p的一阶测试成功。

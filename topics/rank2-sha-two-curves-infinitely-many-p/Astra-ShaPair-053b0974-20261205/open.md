@@ -158,3 +158,6 @@ The complete integral Hamilton-to-positive-Katz comparison is proved. Outside th
 
 
 194给其ordinary范围内完整反角正号与p^e全精度。反角平方约束本身不控制原正角最低非零项。后续197的全study扩张需待单独完整登记。
+
+
+195把全部大ordinary p的两原测试同时写成同一有理quartic表示、同一sphere阵上的两整一阶矩。要完成第一目标仍须证明无穷不同p至少一个Θ′(0)非零；整体测度μ=0、任意有限阶character处非零或正Katz消失阶为偶数均不足。
