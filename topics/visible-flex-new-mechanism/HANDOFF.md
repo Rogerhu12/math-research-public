@@ -29,7 +29,7 @@ native新 **48257610708/J148143119300**（触发fe760642）已于08:06:24完成�
 
 ## B global：完整变弯曲腰与全闭指标
 
-[显式椭圆电影](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)的50物整时reach≥.95、D₀<9.50、同一quarter材幅≥3.05，刚体不变量差>1.1996e−7；全宽.08有限肩Gram≤3.568e−7。[两端通量](results/R940-two-ended-codazzi-fluxes-exclude-the-thick-elliptic-spheres-first-target-and-admit-a-different-frozen-radial-metric.md)排前两g。新g有全部两焦合格的真回转参照；非圆同g冻结50→83物，双网.450245→.234427；[极高锁](results/R940-the-two-prescribed-tangent-planes-force-the-physical-pole-of-the-fixed-elliptic-metric-to-move.md)迫再释放真实H。83整管及软帽同g/冻结精化仍欠。
+[椭圆腰50物与显式极凹片](results/R940-two-specified-circular-polar-depressions-change-the-unmarked-quartic-distance-invariant-of-the-fully-thick-elliptic-sphere.md)已证全时reach≥.95、D₀<9.50、同一quarter材幅≥3.05且四次矩差>1.1996e−7。前两g被双端通量排除；[第三冻结g](results/R940-the-frozen-elliptic-target-has-one-exact-thick-closed-revolution-sphere-and-a-separate-nonround-physical-realization-problem.md)有同g整闭回转参照、reach≥.95、D<8.387275，回转参照本身无所需材幅。[非圆实体131](results/R940-the-two-prescribed-tangent-planes-force-the-physical-pole-of-the-fixed-elliptic-metric-to-move.md)解除极高锁，48新物步将H从3.46419降到3.11173，独立角格相对Gram .208798、焦.990445；131整管与完整g/固定精化仍欠。[平盘全边数据](results/R940-a-flat-disk-cannot-carry-a-single-nonrigid-angular-mode-in-both-height-traces-on-its-entire-circular-boundary.md)排单一非刚谐波的可微起支，有限幅多谐物继续。
 
 ## C exact jet extension
 
