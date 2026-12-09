@@ -1,5 +1,5 @@
 {
- "entry": "global_similarity_material_orbit_certificate.py",
+ "entry": "current_embedded_initial_torus_and_registered_grams.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -679,7 +679,7 @@
   ],
   "directed_endpoint_grams.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
-   "f42483522fc5ed79b106e570cafe42118239b5d7"
+   "5db5d414c98210554b00e329bb5200580235d7b1"
   ],
   "directed_nonuniform_world_motion.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_rigid_motion_components_after_the_five_true_world_strains_and_price_the_active_marked_tangent_pair.py",
@@ -761,32 +761,20 @@
    "topics/visible-flex-new-mechanism/scripts/r940_register_every_changed_torus_phase_to_one_area_constrained_embedded_quartic_reference_with_a_shared_affine_shape.py",
    "c519780108684e536daddc210ce2f306da3524b2"
   ],
-  "conformal_scale_window.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_both_terminal_rigid_motion_witnesses_for_a_whole_scale_interval_of_the_new_area_normalized_torus_and_bound_the_world_pole_at_all_times.py",
-   "0990d3fe0f659c1ec14efef6d3900ff15c286df8"
+  "joint_gauged_physical_area_and_harmonic_invariants.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_strain_the_area_normalized_world_torus_against_its_registered_curvature_controlled_metric_with_two_harmonic_periods_and_a_character.py",
+   "fbde84fd0e68784d400f6e38690e45764735477c"
   ],
-  "actual_bowl_terminal_rolling_motion.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_two_signed_motion_windows_and_their_terminal_reach_implication_on_the_same_local_quadratic_world_torus.py",
-   "010492d5450e19c7cee3f3da48ae6f54304d9af6"
-  ],
-  "certify_broad_rescaled_harmonic_motion.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_absolute_image_motion_and_both_orthogonal_material_signs_on_the_explicitly_rescaled_broad_world_torus_after_harmonic_registration.py",
-   "b7a0882fc54eafe6fd23ccfae31f3cdee1f508ae"
-  ],
-  "true_area_scale_endpoint_quadratics.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_certify_both_raw_endpoint_motion_quadratics_and_the_true_terminal_area_ratio_needed_by_the_exact_area_torus.py",
-   "075331a6d0256ee4a656985d0baa86ede4d920ce"
-  ],
-  "global_similarity_material_orbit_certificate.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_enclose_material_motion_under_every_terminal_similarity_using_new_registered_points_of_the_equal_area_torus.py",
-   "71788bf21574047ec6232add78485df868bc6d9f"
+  "current_embedded_initial_torus_and_registered_grams.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_register_the_eight_step_equal_area_torus_directly_to_its_own_true_initial_first_fundamental_form.py",
+   "8bb2856a2c8c4dd92ce980b2b79ffa1158188167"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Certify new endpoint material measures uniformly over terminal similarity scales on the twice reshaped torus",
+ "subject": "Register every moving equal-area world to the metric induced by its actual initial torus and audit true inverse tangents",
  "additional_previous": [
   [
    16179384245,
@@ -995,6 +983,10 @@
   [
    16256853186,
    "4645836f3148b5d9e8849c511ea803db507f632e0f1f54f6c142185a6647e798"
+  ],
+  [
+   16258066821,
+   "f9f4f96e6c0a8a781bc5a229666b5101e479836ce28523c21e30171e5e067b05"
   ]
  ],
  "restore_members": [
@@ -1119,6 +1111,7 @@
   "curvature_and_signed_gauss_compatible_registered_harmonic_targets.npz",
   "full-positive-harmonic-targets-with-directed-gauss-and-positive-curvature-tests.json",
   "real_area_normalized_bounded_torus_with_fixed_curvature_compatible_intrinsic_tensor.npz",
-  "all_time_anchored_material_and_curvature_controlled_common_density_on_the_exact_area_torus.npz"
+  "all_time_anchored_material_and_curvature_controlled_common_density_on_the_exact_area_torus.npz",
+  "physically_strained_equal_area_torus_and_registered_curvature_controlled_reference.npz"
  ]
 }
