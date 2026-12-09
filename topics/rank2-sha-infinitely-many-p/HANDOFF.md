@@ -21,3 +21,9 @@
 全球χ−10扭把π750变为仅3坏的π−48，完整12维三型的共同不变泛函唯一且精确给出。保原2/5共尺、真root/parent及固定720·13射线，Actions整算全部14邻，每格12右生成元一致并验证a13=−7。原二维b₂在λ投影的指定13边质量恰为−原a₂正质量/12，给真非零对数两项和；进一步逐toric角色证明这两项的primitive J恰相消，非零来自加权质量，仍需单项独立算术比较。[完整证明](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)。
 
 实际同步：2026-12-09 01:49:12 UTC，Actions run 48207973648 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **92d0355716f5b61cafa88e394acf64beff782c7a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1467补证：一个原辅助十三向量及两个真正非零sextic中央分量
+
+原13单个λ六邻向量对pure A给确切非零中心化对数，对bad D同时给零质量/零对数；接raw二维平面后须保其余旧角。只取13偶号，非轴Fourier恰留primitive sextic并给三固定真有理对；完整14表与split13开轨局部pairing严格认证(73125,100·13^5)、(−585000,−800·13^5)四曲中心非零及秩零，第三(−11250·13^5,−650)只证中心乘积零。a=yω²=w(2+3h/4)把原K与共边Gaussian两13平移放在同一真实至多120维旧空间，所有研究p核仍须保留；未将双参考非零冒作原ranktwo首导。[完整证明](results/R1467-the-actual-ternary-root-functional-and-fourteen-marked-thirteen-masses.md)。
+
+实际同步：2026-12-09 01:55:53 UTC，Actions run 48208879295 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c2346d26c9a94d3079928fb69a2a3814da9d5956**；相对前次已读提交，根 README 与本课题 README diff 均为空。
