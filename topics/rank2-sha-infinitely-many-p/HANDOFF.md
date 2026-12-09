@@ -17,3 +17,9 @@
 保留原两变量Robert范数，在参考曲线上分别读取两条轴；即使 p|#E(F_q)，两删除Euler常数均模p为零，故参考的常数和一次项全消，原Hamilton一次指标无条件被p整除。普通研究素数使用两独立Artin元素及兼容推前的整study-Euler逆元，未假定anti层在p全分裂。与原非异常Selmer行合并后去掉旧的点数例外，原阶由(q−1)的有限例外素部分及squareful余数控制。Brun–Titchmarsh和完整尾界遂使‘仅有限成功p’强制所有0<θ<1的原阶θ矩一致有界；所需真实下界仍未证明。[完整证明](results/R1519-both-auxiliary-euler-factors-and-uniform-native-order-moments-below-one.md)。
 
 实际同步：2026-12-09 10:35:42 UTC，Actions run 48282669047 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **80ffbc48111073ec53044da37f0bcd84e06625a5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1520：导子七的六个实际投影、正号面与原曲线的一阶供项
+
+在全648原标上使用181平滑，确定六个真实有理扭曲及随水平次数模6变化的根号表。原native正号面为{0,3,5}，其中只有原225分量给非零一次项；两个保持全部旧标和七标的真实共轭isogeny使其移动后一次native读数之差非零。所有七权行的u^p系数仍被p整除，故公式无隐藏反向供项。附完整2-descent证二次标签E_{−77175}的2-Selmer为零。所得是移动后读数；仍未将其回传为原225二次判据或证明无穷研究素数。[完整证明](results/R1520-the-six-conductor-seven-projections-and-the-original-donor-in-the-moved-positive-face.md)。
+
+实际同步：2026-12-09 10:51:18 UTC，Actions run 48285361577 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ec4c87b5ccd493272f2ec5e70aef2ac6d87257f6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
