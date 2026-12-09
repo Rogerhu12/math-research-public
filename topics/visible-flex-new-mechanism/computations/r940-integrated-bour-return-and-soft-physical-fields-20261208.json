@@ -1,5 +1,5 @@
 {
-  "entry": "nonlinear_static_embedded_metric.py",
+  "entry": "registered_torus_changed_physical_proof.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -1225,16 +1225,36 @@
       "topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_successive_anisotropic_torus_with_two_globally_positive_shears_cut_off_only_at_its_true_signed_material_landmarks.py",
       "993077f18fc784ead6a5835e5323f0a50e5bde35"
     ],
-    "nonlinear_static_embedded_metric.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_fit_one_necessarily_embedded_fixed_torus_metric_by_global_cartesian_shears_of_a_single_physical_reference_section.py",
-      "5536c3c30598299b765487155a5aae2e960ef6f8"
+    "large_periodic_world_loads.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pull_back_the_actual_conformal_torus_metric_harmonic_focal_and_two_foot_loads_to_all_periodic_world_spline_controls.py",
+      "6b7bbd644c6d5cce479cbdb4d1a63a052cfea469"
+    ],
+    "full_spline_active_program.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assemble_the_two_signed_torus_witnesses_and_a_temporally_coupled_active_spectral_program_in_actual_periodic_world_controls.py",
+      "6454ca2b7138433354ad855480b513aca00bbf87"
+    ],
+    "full_periodic_world_driver.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_optimize_a_true_periodic_world_displacement_against_registered_spectral_contacts_both_harmonic_periods_and_physical_two_foot_witnesses.py",
+      "47785c44cbbd6caad3c6698bd7ab4d500c521dcf"
+    ],
+    "registered_torus_changed_physical_proof.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_the_changed_harmonic_matrix_and_full_time_tube_of_an_accepted_physically_integrated_registered_torus_control_step.py",
+      "710a6958b7a816133d2dbdb53d6fac9413668316"
+    ],
+    "wide_registered_world_price.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_compare_both_returned_physical_torus_steps_to_the_same_fixed_embedded_metrics_on_independent_space_and_time_grids.py",
+      "9e7ef5c21b7f6119aaaa9df1dabfde80b952301f"
+    ],
+    "new_signed_material_points.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_fresh_signed_motion_witnesses_at_arbitrary_material_points_of_the_globally_positive_registered_torus.py",
+      "743920dbf9a6ea024f8e0fd22106b22bc8975799"
     ]
   },
   "previous": [
-    16340112531,
-    "c663338d132c344c5974a09f76602bdb48f9b02c0746d9ee93122660e2463e32"
+    16338869364,
+    "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"
   ],
-  "subject": "On the true returned static section 144, optimize one static induced comparison metric by whole-space invertible Cartesian shears, then reprice the registered world on a separate all-time bank",
+  "subject": "Verify actual full harmonic matrices and all physical slabs of the accepted 429-control half step, reconstructing the selected integer world from the anchored chart",
   "additional_previous": [
     [
       16339723006,
@@ -1363,6 +1383,10 @@
     [
       16326517390,
       "c8ee63d4ab08ade3ec6e0a69e1480f86059bee7faf2d6982fffd2b869e90d417"
+    ],
+    [
+      16331567823,
+      "bd8a372b406820ced6999bf857d71d6d5c1ebc1322ec7e0db902495948b81289"
     ]
   ],
   "restore_members": []
