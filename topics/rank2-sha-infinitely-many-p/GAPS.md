@@ -1,9 +1,81 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1507及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1513及此前已登记补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 
+
+## R1513：单一固定旧指数关系的密度
+
+固定整数 $m$ 使 $\lambda\equiv1\bmod m\mathcal O_K$ 包含原全部旧射线条件，令 $\mathcal R_m$ 是其辅助素数范数。原 Hamilton 完整积在自身模 $\lambda$ 的余数
+$$
+v_q=\prod_{u\in\mathbf F_q^\times}u^{24W_u}
+$$
+是 $144$ 次幂。若只有有限研究素数满足 $\Sha(C/\mathbf Q)[p]=0$，则
+$$
+\underline{\operatorname{dens}}_{\mathcal R_m}
+ \{q:v_q^{\,M_0}=1\}>0,\qquad M_0=m/\gcd(m,144).
+$$
+这里 $M_0$ 仅由固定旧模数决定，不依赖未知的有限例外研究素数。有限 CRT 的独立概率和 R1509 的一致尾界已付清，不能仅以形式 Euler 乘积代替密度论证。**当前任务：证明这一精确固定指数关系在原射线上的上密度为零，或获得下节所需的实际小矩下界。**
+
+在真实深辅助射线上，原 $d_q(v_q)$ 无条件被 $p^h$ 整除，而任意固定乘法独立的 $K^\times$ 坐标的 Kummer 指标仍可独立任取。因此不能用一个固定代数数的阶替换这枚随范数壳改变的原余数。[R1513完整证明](results/R1513-one-fixed-old-exponent-for-the-native-hamilton-residue-and-its-deep-kummer-comparison.md)
+
+## R1512：原648标点上的两个有限和
+
+对每个充分大的惯素数 $p$，设 $q=p^2,\ Q=q-1$。原 Honda 参数满足
+$$
+z=\ell(T)=\sum_{j\ge0}T^{q^j}/(-p)^j,\qquad
+G(T)=\sum_{A\in\mathcal A}\left(Z_A-\frac{x_A^2y_A}{x(T)^3-x_A^3}\right)
+     =\sum_i g_iT^i .
+$$
+积分行 $\Lambda_l(B)=p^{l-1}[z^{lQ}]B(\ell^{-1}z)$ 经真实范数算子修正后，在指定深度同余于原有限 Kummer 行。出版 basic-element 方阵于是给完整通常 Selmer 下界。若 $\Sha(C/\mathbf Q)[p]\ne0$，则
+$$
+g_Q\in p^4,\qquad g_{2Q}\in p^3,\qquad
+g_{3Q}\in p^2,\qquad g_{4Q}\in p .
+$$
+两次 Cartier 下降、原 $90$ 等分多项式以及其完整 zeta 值，将这四项化为原648标点的有限和 $b_0,b_1,b_2,b_3$。前两项无条件为零；后两项满足
+$$
+(b_2,b_3)\ne(0,0)\quad\Longrightarrow\quad
+\Sha(C/\mathbf Q)[p^\infty]=0.
+$$
+实际有限和保留 Frobenius、补全 zeta 项、唯一 $p$ 分母和未定坐标常数的三角抵消，不是另一曲线或任意重赋权。**当前任务：对无穷多个惯研究素数排除 $b_2=b_3=0$。** 全幂级数非零以及更高下标的非零均不够。[R1512完整证明](results/R1512-pure-holomorphic-selmer-bounds-and-two-explicit-residues-over-the-original-648-marks.md)
+
+## R1509：原Hamilton余数阶的小矩
+
+在原完整旧射线上，对全部充分大的研究素数（分裂与惯性均含），
+$$
+p\mid q-1,\quad p\nmid\#C(\mathbf F_q),\quad
+\Sha(C/\mathbf Q)[p]\ne0
+\quad\Longrightarrow\quad
+v_q\in(\mathbf F_q^\times)^p .
+$$
+这来自原 Betti 与旧局部因子的有限 basic-element 矩阵、原两曲有限 Waldspurger 乘积，控制通常 Selmer。假设成功研究素数仅有限，则 $o_q=\operatorname{ord}(v_q)$ 对任意固定 $0<\theta<1/2$ 满足
+$$
+\sup_X\frac{\sum_{q\in\mathcal R_m,\ q\le X}o_q^\theta}
+                  {\#\{q\in\mathcal R_m:q\le X\}}<\infty .
+$$
+证明中的平方因子与 $\lambda-1$ 整数公因子均有真实尾界。**只要证明某个上述小矩无界，就能推出无穷研究素数上完整通常主部为零。** 单个余数的阶大、阶无界、未给密度的特殊辅助子列，或另一旧射线上的固定乘法因子，都不能自动推出这个小矩下界。[R1509完整证明](results/R1509-a-uniform-moment-bound-for-native-hamilton-residue-orders-if-only-finitely-many-study-primes-succeed.md)
+
+## R1508：全部首层非中心检验只剩两个原值
+
+R1507 的实际非中心值 $V_{p,j}$ 延成 restricted 整幂级数 $F_p(X)$。全深度 Selmer 下界使 $F_p(0)=F'_p(0)=0$，而完整 Kronecker 展开给
+$$
+F_p(X)\equiv X^2\left[V_{p,1}+(X-1)\left(V_{p,2}/4-V_{p,1}\right)\right]
+                    \pmod {p^4}.
+$$
+因而任一首层 $j$ 的赋值不超过三，当且仅当 $j=1$ 或 $2$ 中至少一个已如此。两个实际值都有同一固定648次实数域的有理迹公式；$Z_A$ 由原 $\psi_{90}$ 根的二阶公式确定，第二值的唯一 $p$ 分母已保留。**需要无穷研究素数上至少一项不被 $p^4$ 整除；枚举更多首层 $j$ 不会绕过这两项。**[R1508完整证明](results/R1508-two-fixed-rational-traces-reading-all-first-layer-noncentral-tests.md)
+
+## R1510：完整signed比较算子
+
+对原 $C=E_{225}$ 与固定秩零参考曲线 $E_{5625}$，全部有限字符和全部实际准典范层给
+$$
+F_C^+=P(U_a-1)F_{5625}^+ .
+$$
+这里 $P$ 是原 signed Rubin 级数除以真实参考与平滑单位；$U_a$ 是配原 Néron 微分及标架的实际变形作用。在 $v=u^{p+1}$ 上，前 $p$ 个作用向量给 $k[t]/t^p\simeq k[v]/v^p$ 的滤过同构。第二个原角项仍恰读出原二次首导。**要证明的是这个原二次项在无穷研究素数上非零；整个算子非零或某个高角项非零不足以完成。**[R1510完整证明](results/R1510-the-full-signed-comparison-operator-and-its-first-p-triangular-reads.md)
+
+## R1511：保全部旧标的移动非零及其返回问题
+
+在 $p\equiv-1\bmod90$ 的超奇异盘，原最大整环、真实三条首混合循环核和全部2、3、5处旧标均已核定。Lader 的实际作用及严格反平均证明：若原目标角项消失，仍存在保原旧标、次数 $O(p)$ 的真实循环同源，其完整提升核范数的移动二次读数非零。其特征零商的 CM 导子随同源次数改变。**尚须证明某个实际投影能把该非零读数送回固定曲线的原二次项，或送进固定有限族中的合格曲线。** 单条移动分支的非零不满足完成标准；必须计算所有核的完整投影与可能抵消。[R1511完整证明](results/R1511-native-old-mark-preserving-supersingular-isogenies-with-a-nonzero-moved-quadratic-read.md)
 
 ## R1507：固定导数数列与完整通常 Selmer 上界
 
