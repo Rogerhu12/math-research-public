@@ -33,8 +33,8 @@ class PolarDisk:
         nt=17
         rr,tt=np.meshgrid(a*np.sqrt((1-np.cos(np.pi*(np.arange(ns)+.5)/ns))/2),
                           (np.arange(nt)+.5)*np.pi/(2*nt), indexing='ij')
-        self.b=Basis(a,points(rr,tt),np.arange(0,13,2),radial_order)
-        self.rim=Basis(a,a*self.normal,np.arange(0,13,2),radial_order)
+        self.b=Basis(a,points(rr,tt),np.arange(0,max(12,2*order)+1,2),radial_order)
+        self.rim=Basis(a,a*self.normal,np.arange(0,max(12,2*order)+1,2),radial_order)
         self.raw=raw_coefficients(self.b,self.B,order)
         self.rawrim=raw_coefficients(self.rim,self.B,order)
         self.geom=(2/self.B*self.b.h)**2
