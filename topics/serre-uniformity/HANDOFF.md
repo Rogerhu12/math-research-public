@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：marked_pole_ideal
+
+**R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound**（已证明）：[完整证明](results/R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound.md)。对原全部实际层积N与任变不可约二除三次域F，规范T满足Norm T=−1、J=256(T+1)³/T²、3h(T)=H+O1；在2外(T)=a^N且a只由实际pole给定，m=ord[a]|gcd(N,h_S)。加入a^m生成元的真实对数格以covol R_S logD/(N/m)重选基，得arch及任固定target接近≤C H(mR_S/N)logN，无额外logΔ或logH损失。任何正比例接近强N≪h_FR_F logN，故非整原Δ_F≫N²/log⁶N，涵盖全部混合已达层；整J给Δ_F≫εN^(2−ε)，单素幂保log⁶。S₃情形a的三共轭在真实S-class群内生成标准(Z/m)²且范数至二次子域为零，m²|h_L。有限处Σ只依target不含变动Δ；选T cubic最小残数度把1728及所有非零有理2-isogeny target的q代价一律降为q，mR_S≤N^(τ+o1)时其shifted numerator几乎全部高度在q>N^((1−τ)/2−ε)；一般target保最小f=1/3窗口，c0可选原F的degree-one位。允许class或regulator大、全部高度落大素窗的余支继续保留，不把判别式增长当绝对排除。
+
+逐项核Norm负号、dyadic两可去S条件、奇N于半pole阶仍整除、每q signed norm零与绝对质量2d_q；格基的指数分情形消去logH，单位rank≤5加pole一维且所有常数bounded-degree。BW/Yu用已亲读原版，有限Σ不用Δ；固定坏素以bounded-degree单位化付费，根单位退化回固定J及R1838。1728选T=−1/4简单根而非二重根2，故不需目标1728在固定F有Q成员，且不误把一般2-isogeny target说成全L分裂。S₃标准模的mod-p不可约及norm/extension次数2分别证明，m²是实际ordinary h_L整除。积分混合d_T损失保留；旧R1325等特定K分支较强界不撤回。
+
+本次实际同步：run48167530304/job148170496126 actual git pull --rebase：公2026-12-09T08:56:48Z已读c5ddbc23b86936d553d721bb1374d4c35059f491，私2026-12-09T09:03:10Z已读fc77c13c0874cb3e6c249a9bc401557b374f053e；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

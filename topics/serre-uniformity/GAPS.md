@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound**（已证明）：[完整证明](results/R2119-the-marked-pole-ideal-in-the-cubic-two-division-field-and-a-quadratic-discriminant-bound.md)。对原全部实际层积N与任变不可约二除三次域F，规范T满足Norm T=−1、J=256(T+1)³/T²、3h(T)=H+O1；在2外(T)=a^N且a只由实际pole给定，m=ord[a]|gcd(N,h_S)。加入a^m生成元的真实对数格以covol R_S logD/(N/m)重选基，得arch及任固定target接近≤C H(mR_S/N)logN，无额外logΔ或logH损失。任何正比例接近强N≪h_FR_F logN，故非整原Δ_F≫N²/log⁶N，涵盖全部混合已达层；整J给Δ_F≫εN^(2−ε)，单素幂保log⁶。S₃情形a的三共轭在真实S-class群内生成标准(Z/m)²且范数至二次子域为零，m²|h_L。有限处Σ只依target不含变动Δ；选T cubic最小残数度把1728及所有非零有理2-isogeny target的q代价一律降为q，mR_S≤N^(τ+o1)时其shifted numerator几乎全部高度在q>N^((1−τ)/2−ε)；一般target保最小f=1/3窗口，c0可选原F的degree-one位。允许class或regulator大、全部高度落大素窗的余支继续保留，不把判别式增长当绝对排除。
+
 此前完整页面保存在[2026-12-08-GAPS-before-odd_pole_group.md](notes/2026-12-08-GAPS-before-odd_pole_group.md)；未付量词均保留。
 
 **R2119-every-rational-point-at-the-odd-original-poles-of-a-rank-one-mordell-twist**（已证明）：[完整证明](results/R2119-every-rational-point-at-the-odd-original-poles-of-a-rank-one-mordell-twist.md)。任原K=M四width6 cubeclass行与实际C:y²=x³+d³b² rank≤1，若有任一odd truepole，则全部C(Q)无扭且R=nG、(n,6)=1；原R有理半点的切线quartic正是原E的三等分线，Lemos排其有理根。每q oddpole的ramified quadratic使全Q点约化2tors，而R为formal、n奇，遂所有非零Q的U皆q非整，所有p>37有效。大p且|n|<p时同G在各q精确−vqU=−vqJ/3，任mG再加2vq m；与own-p最小深度同一G同时达成。odd-pole mass W给n²(W−O1)≤H+O1，一pole已有|n|≤(1/√12+o1)√p，W≥(1/25+ε)H即R=±G真生成全部Q群。负偶d的h3-free p8分支B(d)奇非空，任独立q-integral U点即排首层且容许p|r；不假定该比较点自有，不虚构异常曲线。 再去Sodd非空前件：C(Q)/2C(Q)由原R非零类生成，任何独立给定非2倍Q都在每q≥5|d与R同约化，故q为odd pole当且仅当vqU_Q<0；一个q处U整已自动证Q非2倍。全q-integral U点遂使Sodd空，和B(d)非空矛盾，不需p-unit。
