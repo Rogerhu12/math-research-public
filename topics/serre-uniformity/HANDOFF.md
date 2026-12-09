@@ -25,3 +25,13 @@
 本次实际同步：run48167530304/job148057238035 actual git pull --rebase：公2026-12-09T04:53:13Z已读bdb863966c98b79c4ab4d356f91c11a0fcb21580，私2026-12-09T04:58:03Z已读0e754dfc1d15672c44e6eed64944e26db61e23c2；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：endpoint_eighth
+
+**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。在已付整曲Frey窗口与完整Dahmen–Yazdani mod m同构上，进一步付同一connected conic的三条2根差平方：全4-division几何monodromy真平、原与参考有保T/Weil配对的GQ同构。mod8比值D的21项在fix T共轭下不变，给真二次γ；β=χ_3负时trace差≡4D21。旧α=χ_-2正纤维和Chebotarev只留γ/χ_F∈{1,α}，原5处t=t0且两真trace相同锁γ=χ_F。新增ℓ≡5,7(24)、ℓ<m²全split：坏X在这两类被原norm−2直接排，Y整模型好、系数素真split。故全部χ_3负素ℓ<(m−1)²皆在同F分裂；Pollack四角色(1−β)(1−χ_F)两W各仅一个变导子，升级为sf(a)≫δ m^(8−δ)，任真共同指数/任ω(m)、任半点大小；单prime直接p^(8−δ)。首条4次方保为中间门，解析常数仍可无效，大A0仍是未付范围。
+
+根完整读782f788d/6859，两agent独核。精算r±=(-1±√3)(1∓√3v)²、差2√3u²及所有half2公式；常数扩域全E[4]截面经normal finite-etale延拓，故不是仅同4-division field而是真保marked module。D cocycle、同cyclotomic det的trD0、β负trace=4D21、Chebotarev全fiber而非有限sample和实际5锁号逐项核。5/7坏X需−2方而矛盾、a需3方而矛盾，包含所有Y与m的素因子；因此新窗口无遗漏。Pollack作者原文Def1.3/Th1.4的n2、length4、W±≪A0、f≪A0已亲读再用。只本§5已审升级并即时推送，更强analytic候选留待独立全文核。
+
+本次实际同步：run48167530304/job148057238035 actual git pull --rebase：公2026-12-09T04:53:13Z已读bdb863966c98b79c4ab4d356f91c11a0fcb21580，私2026-12-09T04:58:03Z已读0e754dfc1d15672c44e6eed64944e26db61e23c2；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

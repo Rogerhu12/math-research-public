@@ -6,7 +6,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
-**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。任原负平方Eisenstein半点、a非平方，F=Q(√((a/3)a))在全部ℓ≡17(24),ℓ<p²及ℓ≡19(24),ℓ<(p−1)²分裂，包含所有真Y素位。两原有标整Frey曲线共同4点的横坐标比恰χ_F；唯一2-Sylow的8整除差迫trace差4 mod8，结合真mod p及Hasse付整窗，坏X通过同一参考4点另付p²/(p−1)²。Pollack固定八角色form的两conductors产品均≪A0²，付sf(a)=A0≫δ p^(4−δ)，任N、任ω(a)，可无效常数。再逐项核Dahmen–Yazdani Th2：N0=384、唯一有理新形、strong irreducible、保留∆估值8/1+2e不被p除、移除处4m整除，得F3[p^g]≅E_e[p^g]。对同一真半、共同指数m=∏p^g及各已达Cartan signed poles，CRT用同一Tate符号把窗口提升m²/(m−1)²、A0≫δ m^(4−δ)，常数不依素因子数。大A0仍未排除。
+**R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power**（已证明）：[完整证明](results/R2119-a-splitting-window-for-the-actual-squarefree-endpoint-at-every-attained-power.md)。在已付整曲Frey窗口与完整Dahmen–Yazdani mod m同构上，进一步付同一connected conic的三条2根差平方：全4-division几何monodromy真平、原与参考有保T/Weil配对的GQ同构。mod8比值D的21项在fix T共轭下不变，给真二次γ；β=χ_3负时trace差≡4D21。旧α=χ_-2正纤维和Chebotarev只留γ/χ_F∈{1,α}，原5处t=t0且两真trace相同锁γ=χ_F。新增ℓ≡5,7(24)、ℓ<m²全split：坏X在这两类被原norm−2直接排，Y整模型好、系数素真split。故全部χ_3负素ℓ<(m−1)²皆在同F分裂；Pollack四角色(1−β)(1−χ_F)两W各仅一个变导子，升级为sf(a)≫δ m^(8−δ)，任真共同指数/任ω(m)、任半点大小；单prime直接p^(8−δ)。首条4次方保为中间门，解析常数仍可无效，大A0仍是未付范围。
 
 此前完整页面保存在[2026-12-08-GAPS-before-packet.md](notes/2026-12-08-GAPS-before-packet.md)；未付量词均保留。
 

@@ -1,4 +1,4 @@
-# The fourth-power lower bound for the squarefree part of the opposite endpoint of an original half
+# A splitting window and an eighth-power lower bound for the squarefree part of an original opposite endpoint
 
 Let $p>37$ be an actual exceptional prime in the negative-square Eisenstein branch admitting the original rational half $P_-$. Write the original endpoints as $a^{2P},b^{2P}$, where $P=p^g,\ g\ge1$ is an attained endpoint power. Take the ordered factors $b=XY$ and opposite endpoint $a$ of the [simultaneous level-384 and level-768 comparisons](R2119-the-simultaneous-level-384-and-768-comparisons-of-an-original-half.md). The integers $a,X,Y$ are positive, pairwise coprime and prime to six. Interchange the endpoints for $P_+$. Let
 
@@ -9,13 +9,15 @@ $$
 $$
 The squarefree part of a positive integer is the positive squarefree representative modulo rational squares. [The earlier square-endpoint exclusion](R2119-the-square-opposite-endpoint-of-an-original-half-is-impossible.md) gives $A_0>1$. Every prime divisor of $A_0$ is at least $2p-1$. The proof below uses the level-384 comparison at $p$ for every $g$.
 
-**Theorem.** Every prime $\ell\equiv17\bmod24$ below $p^2$, and every prime $\ell\equiv19\bmod24$ below $(p-1)^2$, splits in $F$. This includes primes dividing $Y$ in the indicated windows. In particular for every $\delta>0$, uniformly in the original input,
+**First splitting window.** Every prime $\ell\equiv17\bmod24$ below $p^2$, and every prime $\ell\equiv19\bmod24$ below $(p-1)^2$, splits in $F$. This includes primes dividing $Y$ in the indicated windows. In particular for every $\delta>0$, uniformly in the original input,
 
 $$
                       A_0\gg_\delta p^{\,4-\delta}.                    \tag{1}
 
 $$
 There is no restriction on $N,g,\omega(a)$, on the size of the half, or on the number of prime divisors of either endpoint. The implied constant can be ineffective. The bound concerns one actual quadratic field with varying discriminant. The result leaves open exceptional inputs with large $A_0$. Section 4 also proves these windows and the same bound with the common exponent $m=\prod p^{g_p}$ whenever the indicated Cartan depths and signed pole conditions are actually attained on the same half.
+
+**Eighth-power theorem.** In fact every original input above satisfies $A_0\gg_\delta p^{8-\delta}$ for each $\delta>0$. Under the full common-exponent hypotheses in §4, every prime $\ell\equiv5,7\pmod{24}$ below $m^2$ also splits in the same $F$, in addition to the two windows already stated. Thus every prime $\ell>3$ with $(3/\ell)=-1$ below $(m-1)^2$ splits, and $A_0\gg_\delta m^{8-\delta}$. Section 5 proves this improvement using a common marked four-division module. The fourth-power estimate remains below as an intermediate consequence. All constants in these analytic estimates may be ineffective; no bound for arbitrary large $A_0$ is asserted.
 
 ## 1. Two marked halves of a two-torsion point
 
@@ -131,3 +133,68 @@ $$
 This lifting is a consequence of the entire integral minimal-level theorem and its uniqueness condition. [S. R. Dahmen and S. Yazdani, *Level lowering modulo prime powers and twisted Fermat equations*, Canadian Journal of Mathematics 64 (2012), 282–300, Theorem 2 and Remark 3](https://arxiv.org/pdf/1009.0284#page=3)
 
 Twist both modules by $3^e$ and take the product over $p$ to obtain ${\cal B}[m]\simeq{\cal B}_0[m]$. At each good $\ell\nmid m$ the trace difference in §2 is now divisible by $m$. At each $\ell\mid X$ the local Frobenius semisimplification is the Tate sign of the *same* integral curve, hence one sign $\tau_\ell$ independent of $p$. Thus $a_\ell({\cal B}_0)\equiv\tau_\ell(\ell+1)\bmod m$. The hypothesis on the original $h_p$ gives one sign $\ell\equiv(-3/\ell)\bmod m$ as well. In particular a prime in the second progression gives $a_\ell({\cal B}_0)\equiv+2\bmod m$ or $-2\bmod m$; independent coordinate signs would not suffice for this assertion. For $\ell\in S$ the original pole condition everywhere on $a$ gives $\lambda(\ell)=1$ just as in §2. The same argument with the mod-4 and mod-8 conditions therefore gives both windows with $m$. The single fixed-length form of §3 completes the proof.
+
+
+## 5. The other two residue classes and the eighth-power bound
+
+In fact, for every original input of §4,
+
+$$
+                      \operatorname{sf}(a)\gg_\delta m^{\,8-\delta}
+                      \qquad(\delta>0).                              \tag{5}
+
+$$
+The improvement uses the other two prime classes $5,7\bmod24$ in which $3$ is nonsquare. Every prime in those two classes below $m^2$ splits in $F$. Together with the windows of §4 this accounts for every prime $\ell>3$ inert in $\mathbf Q(\sqrt3)$ below $(m-1)^2$.
+
+**A common identification at four.** On the smooth projective conic $u^2=1+2v+3v^2$ (in its affine chart), put $L'=1-3v^2,\ B'=1-2v-5v^2$. The conic is geometrically integral since the quadratic on the right has distinct roots. Delete $L'u=0$ and the points at infinity. On the resulting connected smooth curve $U/\mathbf Q$ take the elliptic scheme
+
+$$
+                     [8L'-6B',-2(L')^2].
+
+$$
+The actual rational specialization is $v=d/c,\ u=3^eX^m/c$. Indeed $c\ne0$, as $A=3d^2$ could not be a nonzero rational square otherwise. The reference specializations in §1 also define rational points of $U$. Restoring $c^2,c^4$ in the coefficients is a rational change of Weierstrass coordinates; all the points under consideration have the distinguished section $T=(0,0)$. The other two two-torsion abscissas are exactly
+
+$$
+               r_\pm=(-1\pm\sqrt3)(1\mp\sqrt3v)^2,\qquad
+               r_+-r_-=2\sqrt3\,u^2 .
+
+$$
+Consequently, over a fixed constant number field all ordered differences of the three roots $0,r_+,r_-$ have square roots in the function field of $U$. It suffices to adjoin $\sqrt3,i$ and square roots of $-1\pm\sqrt3,2\sqrt3$. These radicals give the full four-division on the generic fiber. Explicitly, for a root $r_i$ and the other roots $r_j,r_k$, set $b^2=r_i-r_j,c_1^2=r_i-r_k$. A half of $(r_i,0)$ has coordinates
+
+$$
+          (r_i+b c_1,-b c_1(b+c_1)).
+
+$$
+The halves of two independent two-torsion points generate the full module. Thus geometric monodromy on this finite étale four-division module is trivial. Equivalently its sections over the constant extension at the generic point extend over the normal smooth open $U$, and its arithmetic action factors through $G_{\mathbf Q}$. Specialization at any two rational points therefore identifies their $G_{\mathbf Q}$-modules at four. The distinguished $T$ and the Weil pairing are sections and are preserved under parallel transport. This gives a common marked identification for ${\cal B},{\cal B}_0$.
+
+Choose bases at eight lifting any two compatible bases at four with first vector lifting $T$ modulo two (i.e. its fourth multiple at eight is $T$). Let $g(\sigma),g_0(\sigma)$ be the two matrices. Both have the same cyclotomic determinant and agree modulo four. Form
+
+$$
+    D(\sigma)=\big(g(\sigma)g_0(\sigma)^{-1}-I\big)/4\bmod2,\qquad
+    \gamma(\sigma)=(-1)^{D(\sigma)_{21}} .
+
+$$
+The additive cocycle rule for $D$ uses conjugation by the common residual matrix $\bar g$. The functional $D\mapsto D_{21}$ is invariant under this action: in the chosen basis it is the pairing of $DT$ with $T$ for the alternating form on $\mathbf F_2^2$, and the group fixes $T$. Thus $\gamma$ is an ordinary quadratic character (possibly trivial before identification). Also $\operatorname{tr}D=0$ in $\mathbf F_2$ by the common determinant. If $\beta(\sigma)=-1$, where $\beta=\chi_{\mathbf Q(\sqrt3)}$, the residual matrix is the nonidentity matrix fixing $T$, namely $\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$. The discriminant of the remaining two-torsion roots has squareclass 3 on both fibers. Therefore
+
+$$
+       \operatorname{tr}g(\sigma)-\operatorname{tr}g_0(\sigma)
+         \equiv 4\operatorname{tr}(D(\sigma)\bar g(\sigma))
+         =4D(\sigma)_{21}\pmod8
+                           \qquad(\beta(\sigma)=-1).                   \tag{6}
+
+$$
+The bases need not identify the eight-division representations.
+
+**Identification of the quadratic character.** For every good unramified prime $\ell$ with $\alpha(\ell)=+1,\beta(\ell)=-1$, the halving calculation (3) holds without any upper bound on $\ell$. Both orders are $0\bmod4$, and are different modulo eight exactly when $\lambda(\ell)=-1$. Thus (6) gives $\gamma(\ell)=\lambda(\ell)$ for all such primes. Apply Chebotarev to the finite multiquadratic field of $\alpha,\beta,\gamma,\lambda$. A character trivial on the entire fiber $\{\alpha=+1,\beta=-1\}$ belongs to $\{1,\alpha\}$: that fiber is a coset of $\ker(\alpha,\beta)$, on which the value of $\beta$ is $-1$. It follows that $\gamma/\lambda$ is 1 or $\alpha$.
+
+The actual prime 5 separates the possibilities uniformly. It is good for both curves since every original pole prime is $\ge2p-1$ for a coefficient $p>37$. The signed level-384 theorem using both original Frey comparisons gives $L/B\equiv1\bmod5$ when $e=0$, and $L/B\equiv2\bmod5$ when $e=1$. These equal $t_0\bmod5$. Since $B=Y^{2m}$ is a unit square at 5, $\lambda(5)=1$. The two traces at 5 agree as integers by their residual comparison at any $p>37$ and Hasse. Now $\beta(5)=-1$, so (6) gives $\gamma(5)=1$, while $\alpha(5)=-1$. Consequently
+
+$$
+                                  \gamma=\lambda .                    \tag{7}
+
+$$
+This recovers the sign on the full inert-three fiber from the two original marked Frey curves. A comparison chosen up to unnamed quadratic twist at each auxiliary prime would not give this conclusion.
+
+At any good prime $\ell\nmid m$ with $\beta(\ell)=\lambda(\ell)=-1$, (6)–(7) give a trace difference $4\bmod8$. The isomorphism modulo $m$ of §4 now gives $\ell\ge m^2$. In the additional classes $5,7\bmod24$ no prime can divide $a$ (since $3$ would be a square), and no prime can divide $X$ either: $A=(c+d)^2+2d^2$ and $(c,d)=1$ would force $-2$ to be a square, which fails in both classes. All primes of $Y$ are good and coefficient primes split in $F$. Thus these two additional windows contain no exceptions. The previously proved $17,19\bmod24$ bounds at multiplicative primes remain exactly as in §4.
+
+Finally apply the same Pollack theorem to $(1-\beta)(1-\lambda)$, on the group generated by $\beta,\lambda$. The form has separate positive and negative parts $1+\beta\lambda,\ \beta+\lambda$; each now contains just one conductor varying with $A_0$. Their weights and the common conductor are $O(A_0)$. Thus the least prime with $\beta(\ell)=\lambda(\ell)=-1$ is $\ll_\eta A_0^{1/4+\eta}$ for every $\eta>0$. The proved window bounds it from below by $(m-1)^2$, which yields (5). The same prime gives the effective check $m\le1+\sqrt{\ell}$ for each specified signed $F$. No conjecture on zeros of $L$-functions enters.
