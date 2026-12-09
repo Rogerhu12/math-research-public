@@ -275,3 +275,5 @@
 - [真实89步分割基局域化](results/R940-a-physical-partition-basis-localizes-the-two-modes-but-its-true-equations-need-a-coupled-height-correction.md)：外幅22.284/31.499→22.844/26.674；工作网两线虽匹配，独立真ODE仍2.97e−7/−1.776e−5，续本物同时投影真双线与高度。
 
 - [全空间共用截形凸权、真完整步双谱上下锥与双宏之联合实算](results/R940-full_step_convex_world_mixtures_reduce_the_harmonic_torus_spectrum_and_preserve_the_certified_initial_carrier.md)
+
+- [103号双盖任内重标仍需42,845 ppm](results/R940-the-103rd-double-lid-has-a-material-independent-harmonic-disk-descent-and-a-boundary-energy-test-for-arbitrary-clock-registrations.md)。同一物两相、固定圆边界的完整Dirichlet能量比>1.0895265，6971536有向实胞。

@@ -50,3 +50,28 @@ Multiplying this by twice the two physical tangents and by the quadrature weight
 Both price $\int U^2\,dA/|D|$ as the largest tested moment. The sampled signed harmonic Jacobian was positive on both grids. The common trial direction came from the coarse-grid physical derivative. On the independent finer grid its adjoint derivative was $-.07955415867$, and two actual re-solves at coefficient offsets $\pm .00002$ gave $-.07955415784$. At coefficient step $.003$, the fine objective fell from $.00440700755$ to $.00417130687$, its dual energy price from $.00337534913$ to $.00317314732$, and its moment sum from $.00038368673$ to $.00036987930$. This is a price of a real changed shape. The registered-film distortion, continuous reach and the two macroscopic tests still need to hold for a common accepted object. The positive sampled primal/dual excesses do not certify a continuous lower bound without a directed quadrature error bound.
 
 Source and input commit `5a276462bc16ec1ad26e9870170a3a726642cce0`, run `48325647316`, job `148379872991`, artifact `16296673241` (12683 bytes), ZIP SHA256 `5202852eddcc491cdfc4b9d44275d036e5f65a91afd2e6120a3d5863767525f1`.
+
+## Strict failure for every interior clock registration on the same 103rd physical movie
+
+Take the initial phase and the phase at which the upper disk has rotated by $\pi/2$ relative to its attached round boundary. Let $a_G(f)$ be the scalar Dirichlet minimum without the factor $1/2$. For a boundary trace $f$ and its rotated trace $f_\phi$, a trial upper extension $P$ of $f$, and any single-valued trial stream $V$ for $f_\phi$, the variational principle and completion of the square give
+$$
+a_G(f)\le \int |dP|^2_G\,dA,\qquad
+a_G(f_\phi)\ge 2\oint f_\phi\,dV-\int |dV|^2_G\,dA .
+$$
+The angular orientation was fixed when defining the stream. The preceding two-time comparison then gives $e\ge(L-U)/(L+U)$ whenever the displayed lower energy $L$ exceeds the displayed upper energy $U$. The two trial functions need only belong to $H^1$. No assumption that the common material metric is radial or has an isometry is used. The material disk and its round attachment boundary are kept as in the movie; the result allows independent changes of the interior material map at every time.
+
+Run 48326511065 selected one real boundary trace with seven Fourier frequencies and one independent stream. The 54-by-88 and 113-by-176 trials gave numerical quarter-turn ratios 1.1847833922 and 1.1863621389. The weaker, first table was frozen as exact binary coefficients for directed integration. Its value extension equals the sum of the harmonic polynomial $\sum r^n(a_n\cos n\theta+b_n\sin n\theta)$ and a bilinear correction that vanishes on the outer rim. The stream is another continuous bilinear function on the annulus. For its inner disk and for the inner disk of the correction, extend their respective traces $c(\theta)$ by $\bar c+(r/a)(c-\bar c)$ with $a=1/50$. This extension is single-valued and has energy $\tfrac12\int[(c-\bar c)^2+c_\theta^2]\,d\theta$. The cross energy with the harmonic polynomial follows by one boundary integration. For all trace evaluations, $a$ and the outer radius are exact; the stored internal finite mesh radii specify admissible trial functions. Boundary integrations of linear hats against harmonics use their exact squared sinc factors.
+
+For each actual physical annulus cell, the code integrates an upper bound on both energy densities via
+$$
+\frac{|P_r F_\theta-P_\theta F_r|^2}{|F_r\times F_\theta|},\qquad
+\frac{|V_r F_\theta-V_\theta F_r|^2}{|F_r\times F_\theta|}.
+$$
+It restores both real physical coefficient banks of the same 103rd world, encloses both de Boor splines and their derivatives on every traversed knot span, uses the previously defined directed radial height enclosure, and encloses the trigonometric functions at exact angular cell endpoints and throughout each cell. Arb encloses coefficients and radial factors. Finite array additions, multiplications, divisions and square roots use outward binary64 rounding. Positive upper summation includes the multiplicative sequential reduction bound. The computation covered **6,971,536** cells with strictly positive area denominators. It found
+$$
+U<1.043251966854,\qquad L>1.136650702999,\qquad
+\frac{L}{U}>1.08952653732065,\qquad e>0.04284536985849 .
+$$
+Thus the 103rd physical film requires more than **42,845 ppm even after arbitrary interior re-registration** at the prescribed attachment boundary. Further improvement along this construction requires a change of the actual cap geometry or of the movie's geometric boundary identification. The physical directional trials above make such a change. Their own geometric and metric prices are separate.
+
+Numerical trace and stream source `b3edd998c59068663b818f8c22f20033693af2ed`, run `48326511065`, job `148382988395`, artifact `16296267844` (800042 bytes), ZIP SHA256 `f2407ee54bfb8d892c8c52790898c7ffa69b68ed05cfb8c7b47600002d8b1c2f`. Directed integration source `5a184eb28f3457316052d8016628dff0d8a2740b`, run `48327556967`, job `148386724251`, artifact `16295143460` (1209 bytes), ZIP SHA256 `ef6bf6f851cac85e2a2ec967b26d562d00f51179e91e925db6ef9e0491f38373`.
