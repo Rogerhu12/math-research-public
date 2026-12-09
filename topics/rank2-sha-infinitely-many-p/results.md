@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1518（一层较深原值同时界整个通常主部的阶与指数）**。原全深Selmer下界、可除余秩偶性及Cassels–Tate成对初等因子给出：若 p^{a−1}|j 且 v=v_p(V_{p,j})<4a，则整个通常主部有限，指数整除p^{a−1}，阶不超过p^{v−2a}（长度再取偶数）。深度可随研究素数变化，并允许有限非零主部。原restricted插值若二阶或三阶导数任一非零，无论其有限赋值多大，充分深的j=p^{a−1}即给见证。仍需无穷研究素数上的这种见证。[完整证明](results/R1518-one-deeper-value-bounds-the-order-and-exponent-of-the-entire-usual-primary-group.md)。
+
 - **R1517（所有惯辅助素数的三核抵消与原旧标的两种行列式类）**。完整环类投影的负号计算适用于每个惯辅助素数及任意阶非平环类字符；有限Fourier反演给每组三个μ3相关真实核的native整级数和恒零，除类数即使非p单位也未损原积分等式。原水平n≡2 mod3槽由完整epsilon因子计算全消；相反n≡0 mod3槽的第六项非零。结合完整90标的SL2作用和固定μ3的分圆Galois，原带相位旧section恒零恰当且仅当旧矩阵行列式为−1 mod3。这解释惯性移动回传中的符号抵消，尚未控制原正面二次项。[完整证明](results/R1517-three-kernel-cancellation-and-the-two-determinant-classes-of-the-original-old-section.md)。
 
 - **R1516（原曲线E225的整个通常89主部为零）**。仅用正式GitHub Actions run 48277818655在原模型的真正648旧标上作精确有限环计算。两条无极加法链恢复完整zeta值，原非中心与全纯系数分别由截断级数和Weierstrass微分多项式相互核合，保留除89所需额外精度；输出精度3、4均给两值赋值2。由R1507在a=j=1的完整通常Selmer下界，得 Sha(E225/Q)[89^∞]=0。先前本地探索不作证据；脚本、参数、run及输出hash保留，未存可重算输出。此为一个研究素数，主目标仍未完成。[完整证明](results/R1516-the-usual-89-primary-group-of-the-curve-with-coefficient-225-is-zero.md)。
