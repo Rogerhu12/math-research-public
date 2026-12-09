@@ -47,3 +47,11 @@
 原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
 
 实际同步：2026-12-09 16:48:20 UTC，Actions run 48353544473 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1bfdcce3bf0979b61b2cef0527175f7d3fcd3206**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 2026-12-09 17:36 UTC 连续工作与限流恢复
+
+Actions run 48353544473 已完成本轮六条逐项登记和正常推送，末次实际拉取见上方 16:48:20 UTC 回执；期间一次非快进已立即实际 pull --rebase 后重推成功。根 README blob b9484a599d60e395cafa7258690df32bca330fc2 与本题 README blob b886e004cde6a04de19351954aca986d939db3bb 均未变。
+
+17:16:12 UTC 起 GitHub API 返回额度限流；所有组员统一退避并继续数学推导，完整稿保留。17:18:07 UTC 原生执行器恢复重试仍在进程启动前失败。17:35:18 UTC 单次探测已恢复成功；17:36 UTC 私有 QUEUE.md 再读仍为本会话进行中，blob ea80a97db3793a0054570f20215a4756e105cc33。本轮接着通过现有部分克隆登记工作流实际拉取并逐条推送，未把接口读文件记成 git pull。
+
+当前直接推进：原十因子正相关的精确估值；原单Robert单位的完整 augmentation 商及两个惯性循环 norm 理想；原平方期间在固定三同源曲线上的 Mehler/Picard–Fuchs 全精度留数；普通原函数的两个 mod-p jet；固定秩零扭曲在 Q(√−2) 反圆周塔上的严格二层。新读 Bachmann 2612.09531 的具体有限矩阵证明，正在检验它与原 Jacobi–Cauchy 子式的联系，尚未证明原加权矩阵有所需秩亏。以上均不替代无穷研究素数的主目标。
