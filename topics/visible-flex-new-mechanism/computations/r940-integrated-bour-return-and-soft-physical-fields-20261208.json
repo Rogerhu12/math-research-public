@@ -1,5 +1,5 @@
 {
- "entry": "coupled_broad_physical_world_and_density.py",
+ "entry": "directed_marked_harmonic_bowl.py",
  "programs": {
   "world.py": [
    "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -679,7 +679,7 @@
   ],
   "directed_endpoint_grams.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_actual_wide_torus_first_fundamental_forms_at_one_and_the_same_registered_hot_material_point.py",
-   "5db5d414c98210554b00e329bb5200580235d7b1"
+   "f42483522fc5ed79b106e570cafe42118239b5d7"
   ],
   "directed_nonuniform_world_motion.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_rigid_motion_components_after_the_five_true_world_strains_and_price_the_active_marked_tangent_pair.py",
@@ -703,26 +703,30 @@
   ],
   "moving_quadratic_world_recovery.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_flatten_localized_true_contact_feet_on_the_returned_torus_with_moving_quadratic_world_patches_before_normalizing_the_area.py",
-   "e424a9b9d99f8d4631f75d79c6aab7cab205a349"
+   "f1654e32c6887eb17a26a1624a49e427b367ec26"
   ],
   "registered_period_return.py": [
    "topics/visible-flex-new-mechanism/scripts/r940_register_the_new_physically_period_corrected_torus_by_complete_periodic_harmonic_lifts_and_reprice_for_both_signed_motion_witnesses.py",
    "fea3766a975841c54e26d1c8dfae285ee4c306d8"
   ],
-  "actual_bowl_harmonic_atlas.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_marked_harmonic_material_lifts_on_the_same_local_quadratic_world_torus_with_its_actual_initial_diameter.py",
-   "770e2d3ecdfade94944634a6c77a79f6c4cbf4f9"
+  "conformal_scale_window.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_both_terminal_rigid_motion_witnesses_for_a_whole_scale_interval_of_the_new_area_normalized_torus_and_bound_the_world_pole_at_all_times.py",
+   "0990d3fe0f659c1ec14efef6d3900ff15c286df8"
   ],
-  "coupled_broad_physical_world_and_density.py": [
-   "topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_local_quadratic_world_and_its_positive_harmonic_density_together_under_two_period_and_full_contact_constraints.py",
-   "1b8d5c0bf3f687abb25d4c8039f1a1f628237194"
+  "actual_bowl_terminal_rolling_motion.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_two_signed_motion_windows_and_their_terminal_reach_implication_on_the_same_local_quadratic_world_torus.py",
+   "010492d5450e19c7cee3f3da48ae6f54304d9af6"
+  ],
+  "directed_marked_harmonic_bowl.py": [
+   "topics/visible-flex-new-mechanism/scripts/r940_certify_the_terminal_marked_motion_after_the_complete_positive_integer_harmonic_registration_of_the_quadratic_world_torus.py",
+   "d9ed1457b596e3c408a0f1d8418a42bfd847c3db"
   ]
  },
  "previous": [
   16175694743,
   "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
  ],
- "subject": "Broad moving Cartesian normal displacements jointly with the full registered tensor in the exact positive material atlas and two true Hodge constraints",
+ "subject": "Both real O(3) endpoint motions through validated material harmonic inverses on the registered quadratic-world torus",
  "additional_previous": [
   [
    16179384245,
@@ -903,6 +907,10 @@
   [
    16250043205,
    "2e50943d797fa24d1159c8a0b6251f5c403746fca5b72e952367f05e852957b5"
+  ],
+  [
+   16250038681,
+   "9ea8f842fb73dcf2b60ef5595c3e2e2a6709d1ed782ccde113c8f685c82837f5"
   ]
  ],
  "restore_members": [
@@ -1017,6 +1025,7 @@
   "physically_returned_five_step_torus_with_independent_conformal_area_and_contact_response.npz",
   "initial_diameter_preserving_period_return_with_focal_recovery_and_new_feet.npz",
   "localized_quadratic_world_patches_after_the_full_period_and_area_return.npz",
-  "actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz"
+  "actual_period_corrected_torus_harmonic_material_charts_and_one_positive_density.npz",
+  "directed-material-and-image-motion-for-the-physical-quadratic-world-recovery.json"
  ]
 }
