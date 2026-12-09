@@ -25,7 +25,7 @@
 
 ## C exact jet extension
 
-Γ20第34整球已严格$\operatorname{reach}\ge1.01,D_0<10.099849082$，全图行列式>.0250993、全径$-.957972<K<.944258$，两软帽全三Gram普通误差$\in(1/7,1/5]$。第60物极域及全部远足已付；54,805余焦盒原生48358011976。第68物独立log .147029、焦1.005739，完整轴修复与五组可积位置方向48355993188。冻结边的两点测地曲率差严格$>5.57337\,10^{-10}$，排其精确转动轨道；现实名义1ppm及真边界改造各自推进。[34–68物完整证明](./results/R940-the-entire-positive-registered-Gamma20-disk-survives-a-local-focal-repair-and-two-regular-material-shears-move-the-genuine-cap-again.md)、[冻结边证](./results/R940-the-frozen-gamma20-rim-has-nonconstant-intrinsic-geodesic-curvature-and-an-exact-registered-metric-floor.md)。
+Γ20第34真闭球全软帽Gram误差在$(1/7,1/5]$。第60个同一静态整球全部极、焦、远双足严格过，$\operatorname{reach}\ge1.01,D_0<10.099882590$，末54,805余盒全清。第75实体独立log .142953、焦.990844，属有限价。冻结边精确转动被内禀测地曲率排除，已在原真实空间曲线上改为精确弧长/常测地曲率的两侧C²新边，$|k_n|>.0763244692$；整物、物理管及共g分别重价。[60整管](./results/R940-the-sixtieth-actual-Gamma20-sphere-has-a-complete-continuous-bilateral-radius-and-diameter-certificate.md)、[75实体](./results/R940-the-seventy-fifth-gamma20-cap-recovers-the-complete-focal-axes-and-tests-integrable-position-directions.md)、[新边与真GC](./results/R940-an-exact-periodic-Gamma20-circle-jet-has-a-two-sided-noncharacteristic-Gauss-Codazzi-continuation.md)。
 
 ## D cap　Bour 闭环的全局共同度量
 
