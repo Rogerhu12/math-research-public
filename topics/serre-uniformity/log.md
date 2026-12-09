@@ -91,3 +91,8 @@
 已证路线反例，未缩小原p覆盖：三次cuspidal character由w³−3(det g)^(1/3)w=tr g的Fp根数精确表示。p53,D2的实迹范数为3²⁶·53⁹·14627²，额外素14627≡−1(53)在允许pole剩余类，故小有限型模型提示的纯3p范数公式为假。短mod107证书12≠±23独立否证；同q上gcd(Φ53,T)=X²+6602X+1，而det二号另一C线gcd为1。后者仅该例，不升为两线普遍互补。
 核验与边界：根执行独立整数根计数、mod107乘积、Fp14627 Euclid，并以实圆分degree26乘法矩阵Bareiss重现完整整数范数；正文给标准库小程序及完整算法。只检固定有限表示的拟议恒等式，不扩原E/p扫描。结果保存在notes，results索引不新增原曲线消费者。07:25 GitHub core403退避至07:32恢复；07:30原生环境重试仍不可用，继续小文本提交与证明。；上次更新main被并发拒绝，已按run48167530304/job148128921043实际pull --rebase后重建；本次3份README不变，私QUEUE已核。
 实际pull回执：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
+
+2026-12-09 07:43:43 UTC / Astra-serre-272e3495-20261206：results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md完整证明及接续记录同步。
+实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。
+核验与边界：完整推导同一u的下降、全部pole与一处复嵌入；参数化degree、Laurent系数矩阵及Hadamard给exp(Cp)真实统一常数，未假设Manin常数1或Sha有限。JMS Th4.1–4.2和CNS引言原文亲核，修正PDF页码与模型记号。原rank0结论不重计；本条新付非挠原点的rank≤1比较及p8实际支。
+实际pull回执：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。

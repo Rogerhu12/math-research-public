@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve**（已证明）：[完整证明](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)。实际K=Q√−3、width6参数s且[J]₃=[s²]时，原level6点R与所有真实CM投影落在同一Mordell曲线C。rank C(Q)≤1即得h(J)≤L(p)/2+Cp²；同一O_M整数u控制全部pole，有限损失O(logH)经完整高度回收，充分大p有denJ²|Norm(T)^p。对K=k₂=M、p8(9)、[J]=p/p²，无额外MW假设：旧3-Selmer上界与真实非挠R迫rank1。其实际有理整数指数|n|≤(1/2+o)p；denJ=b^(6N)，每个pole的同一Norm重数≥12N/p，b>1时N<p(p−1)/24。own cubic还排所有二层并令p唯一最大。孤立首层仍未全排。
+
 **R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan**（已证明）：[完整证明](results/R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan.md)。原两width表各添一真C-quadratic线，成为四个指定Q靶：B₀=A_(sJ^e)^(d₂^[d6]dK^[p2mod3])，B₁=A_(sJ^e)^(p* d₂^[d6]dK^[p3mod4])。从有理新形式A_s^(p*)及V⊗det二号出发，外coset平均号精确(-1/p)，p*只入一次；2/3角色与e不变。任一靶rank0皆给logden≤L/2、完整h≤L/2+Cp²；过阈四靶全正秩，同width在真实p分歧二次F上两eigenspace非零。实质无K假设消费者：p5mod12且p2/5mod9、j=2/1、[J]_Q³=[2p^j]时width3新靶即y²=x³+p³，两同源2下降证明rank0。原整/非整J均继承height，p充分大时深度1且唯一最大，其他r≤(1/√2+o)p；非整全pole为3N倍，N<p(p−1)/12。旧同时扭type/Cartan-character只列单位与此不同；孤立第一层仍未绝对排。
 
 **R2119-the-width-six-three-isogeny-test-and-even-original-poles**（已证明）：[完整证明](results/R2119-the-width-six-three-isogeny-test-and-even-original-poles.md)。真实width6指定靶A_(s/J)^(δ)，δ=d₂dK允许任正负奇基本判别式：p2/5mod9取s=2p²/2p，p8取p或p²；令m=cf⁺(s/(4J))，m素支撑皆1mod3且惰δ、(m,6)=1、两镜像域的虚域h不被3除，则Sel₃≤1，明确m1/4/7及δ符号、三符号W+行给零Selmer/rank0。每q|m由原C3共轭号必是真pole，无需预设K(q)；δ/K未歧再迫阶偶，−v_qJ=p t_q且t_q≡2v_qm(6)，故m^(2p)|denJ。rank0得logden≤L/2、m≤[p(p+1)/(p−1)]^((p−1)/8)，m>1时同曲线全N/p<(p−1)/8。p处取消强v_pJ≡j>0与δ_p裂，¼-height排整/非整二层且p唯一最大。负号行若logden>L/2则真rank1与Sha₃=0；局部相容示例只付指定有限处，不造global例，任大首层仍未界。
@@ -53,6 +55,10 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
  [width6三同源及偶极点消费者](results/R2119-the-width-six-three-isogeny-test-and-even-original-poles.md)现也覆盖p≡8(9)的两个真实选项及δ=d₂dK的正负分支：符合镜像普通类数/惰支持与W+行时rank0；每个m素因自动是真偶pole，m^(2p)|denJ，m>1的全N/p<(p−1)/8。own cubic迫其全部二层排，仍未界首层，普通类数被3除或其他分裂支持未付。
 
  [四个实际Mordell靶](results/R2119-four-rational-mordell-targets-from-the-two-characters-of-the-original-cartan.md)另给不依K或d₂的零秩分支：p5(12)、p2/5(9)、[J]_Q³=[2p^j]使新width3靶为A₁^(p)，两2同源下降秩零；任整/非整J有¼-height，充分大p无二层且唯一最大，非整N<p(p−1)/12。四靶可能全部正秩，过高度阈已强其如此；任大孤立首层仍未排。
+
+
+
+[同一level6点的秩一比较](results/R2119-a-rank-one-comparison-with-the-original-level-six-point-on-the-same-mordell-curve.md)现消费K=M、[J]₃=[s²]的真实rank≤1纤维，给同样¼-height、同一平方迹范数及整数指数≤(1/2+o)p。K=k₂=M、p8(9)、[J]=p/p²时旧Selmer上界与原非挠点自动给rank1，故无MW前件；其每个pole要求Norm重数≥12N/p。更高秩、其他cube类及该支孤立首层仍在。
 
 **G5：原ordinary及off-diagonal全相容。** 首逃V-unit判据保留同一projective域、真实Tate系数和全部浅pole。须排所有原行同时消失或相消；九M参考及288a1的实际投影域off-diagonal类群分量本次已证为零，真实ray扩张只剩ordinary units且唯一；这些原unit行仍可能相容。其他域、其他分量的存在性/局部相容性均未自动矛盾。K=−7的一poleoff-diagonal构造与旧全部K普通构造是不同结论。非二扭好p保留真实局部类型。 原范数一极点单位另给[R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md](results/R2119-the-radical-of-the-original-pole-unit-and-its-real-ordinary-class-quotient.md)中的实普通类群商；F=真实K_p时doubled角色仅准b_p损一层，own接触w>2h排单一非平凡浅贡献。多浅极点仍可在同一trace-zero线抵消，实普通类群商也仍可能非零；这两项不能由原offdiag消失代替。
 
