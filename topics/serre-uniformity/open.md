@@ -28,6 +28,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair**（完整源核对；不计新增覆盖）：[证明与核对](notes/2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair.md)。2612.00111v2 Lem7.13证明末段声称不存在的S3域由X³−12X−14直接反驳：二进Eisenstein、disc=1620、二次域Q√5、仅2/3/5歧、7处恰未歧二次。此只否定该class-field的额外2处步骤，未否定模曲线命题本身或Th7.14的两个奇level应用；后者的mod9反号ray类由ε⁸=21ε+13完整手算为零。旧完整六幂交域引用及新直接S4排除不依赖错误步骤。
+
 **2026-12-09-nonordinary-kolyvagin-source-boundary**（原文核对；不计新增覆盖）：[完整核对](notes/2026-12-09-nonordinary-kolyvagin-source-boundary.md)。核Sweeting六月2026作者版94页及Castella–Liu–Wan九月21日版原文：Sweeting非普通延伸仍依赖对所有匹配残表示及一般系数环形式的Hyp8.5.4，而some derived class nonzero不给basic迹模p非零。CLW integral zeta元Prop2.12与integral main-conjecture divisibility不同；Th5.2整性升级需ℓ||N处残ramification，原p′ normalizer像使此处unipotent为零。root-number替代条件不自动付清该整性或Sweeting全称输入。该核对只封存来源边界，不缩小G1/G2。
 
 **R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity**（已证明；路线边界）：[完整证明](results/R2119-a-first-layer-tamagawa-obstruction-to-basic-heegner-primitivity.md)。路线边界，非G1新增覆盖：C own-good、p>3，独立Heegner域H上残像p′且绝对不可约时，任split multiplicative q有p|c_q即迫basic y_H全球p可除，SS亦适用。亲验Jetchev connected条件与Howard比较，Matar–Nekovář primitive定理给一维Selmer，level-p component quotient直接为Fp，不误用高层m>v_p(c_q)。Poitou–Tate产生反号dual类，prime-to-p残像下显式双class Chebotarev及单非零局地pairing矛盾。两原rotation curves若各有primitive basic迹，其multiplicative poles必须K-split且两支nonsplit；同为additive的pole不受此推论限制。只给首层全球可除，不声称全P或全Tamagawa乘积整除。

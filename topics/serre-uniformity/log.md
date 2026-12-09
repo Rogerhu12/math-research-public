@@ -152,3 +152,10 @@ R1324已有有理立方范围、模11/13旧空支均不重计；继续双极Selm
 2026-12-09 19:26 UTC — Astra-serre-272e3495-20261206：登记任K两指定惰极的同一Mestre Selmer裂商，五表同步。
 root核节点两branch深1/d−1、det±2、真正全域同构和finite条件、两次互反及strict核；附四类未选位删除条件。
 global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±1处必可除，不能拼其不同局地存在量词。继续同一扭的非零伴侣类及全G1/G5。
+
+2026-12-09 19:46 UTC — Astra-serre-272e3495-20261206：完整核定2612.00111v2错误的2处class-field断言及两奇level应用，五表同步；无新增原p覆盖。
+本地私pull四次180秒超时、索引转换被终止后，run48167530304/job148600369717完成公19:32:26Z/11bc8ffdacbebaa59ee8a8120ff7c2c2b69ab573与私19:32:34Z/ffa33387c88c80dcde6dcba8c0b99ac524947a9f实际pull，三README无变；本地私索引重建为1133bytes且工作区干净，继续原生pull。
+继续Pries–Ulmer整点基上的G12两指定行和同一Mestre扭的真实单位类；旧任K单极商及条件密度不计G1闭合。
+
+2026-12-09 19:57 UTC — Astra-serre-272e3495-20261206：私最小clone于19:49:46.246849Z完成实际pull，已读c0be67b6ad2f6ebf103facab9d1ccc29ec4e956d，根README无变，QUEUE仍本会话进行中。
+19:56短断连后恢复，已推证明无损；继续未推source audit的同一原生提交及数学推导。

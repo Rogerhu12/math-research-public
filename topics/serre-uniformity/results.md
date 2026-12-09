@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair**（完整源核对；不计新增覆盖）：[证明与核对](notes/2026-12-09-an-unused-even-level-class-field-claim-and-its-odd-level-repair.md)。2612.00111v2 Lem7.13证明末段声称不存在的S3域由X³−12X−14直接反驳：二进Eisenstein、disc=1620、二次域Q√5、仅2/3/5歧、7处恰未歧二次。此只否定该class-field的额外2处步骤，未否定模曲线命题本身或Th7.14的两个奇level应用；后者的mod9反号ray类由ε⁸=21ε+13完整手算为零。旧完整六幂交域引用及新直接S4排除不依赖错误步骤。
+
 - **R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups**（已证明；结构性Selmer消费者）：[完整证明](results/R2119-two-prescribed-inert-poles-and-an-exact-quotient-of-full-level-selmer-groups.md)。任实际K及同K全部已达N，在同一Mestre扭上于两指定惰极取t≈+1/−1浅一层，两点的真实component矩阵行为±(1,−1)、±(1,1)，行列式为单位。其余极点局部可除，配对互反迫ordinary Sel_N(C^K)在两选位皆零，并给strict-U的裂商(Z/N)²。未选split-K、奇极深、q≡1(4)或本地全二挠之位可在同族使双方finite条件为零，从U删除；余strict位全被两选极包含时就是ordinary两群的裂正合列。R1890已有任K单极商不重计；仍须同一扭上伴侣非零局地类，未给G1绝对界。
 
 - **R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-the-auxiliary-five-image-at-every-original-prime-congruent-to-one-modulo-three.md)。任原异常p>37且p≡1 mod3，模5像只余满像或完整非分裂正规化子；不限制p mod5、原J分母或mod3像。若射影S4，除V4得以Q√5为二次子域的S3域；R15使所有潜好惯性无3，own p的J单位使好化指数仅1/2/4，潜乘法的模5幺幂在S4中平凡，5处S3惯性为C2。故相对三次扩张处处未歧，与h(Q√5)=1矛盾。新范围是原非整且非有理立方J的S4分支；两种余模5像及G1仍未排。
