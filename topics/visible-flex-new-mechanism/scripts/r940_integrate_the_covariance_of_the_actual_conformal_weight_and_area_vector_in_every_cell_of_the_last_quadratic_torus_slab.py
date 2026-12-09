@@ -84,7 +84,7 @@ def cell_bounds(M,x0,x1,b,l,h):
     hi=[summ(a/wbar.sq()+I(e.h)) for a in rms]
     return [I(a.l,b.h) for a,b in zip(lo,hi)]
 
-def integrate(K,ts,maps,active,boxes,divisions=8):
+def integrate(K,ts,maps,active,boxes,divisions=8,blend_intervals=None):
     compile_moments();sub.SS=divisions
     totals={i:[I(0.) for _ in range(3)] for i in [-1,*map(int,active)]}
     initial=I(maps['centers'][0].astype(float)/int(maps['denominator']))
@@ -101,7 +101,10 @@ def integrate(K,ts,maps,active,boxes,divisions=8):
                 for i in indices:
                     if i==-1:par=initial;l=h=0.
                     else:
-                        g=boxes[i];par=I(np.array(g[:3],float)/2**45,np.array(g[3:],float)/2**45);l=i/256;h=(i+1)/256
+                        g=boxes[i];par=I(np.array(g[:3],float)/2**45,np.array(g[3:],float)/2**45)
+                        l,h=(i/256,(i+1)/256) if blend_intervals is None else blend_intervals[i]
+                        if not (0<=l<=h<=1 and l*2**26==int(l*2**26) and h*2**26==int(h*2**26)):
+                            raise ArithmeticError('exact dyadic Bernstein restriction')
                     z=cell_bounds(M,*x,par,l,h)
                     totals[i]=[p+q for p,q in zip(totals[i],z)]
             print('spatial covariance moment stripe',j,a+1,divisions,flush=True)
