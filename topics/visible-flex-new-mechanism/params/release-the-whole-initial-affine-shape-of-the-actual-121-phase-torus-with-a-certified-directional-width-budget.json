@@ -1,0 +1,17 @@
+{
+  "parent_run": 48226087669,
+  "parent_job": 148038020574,
+  "parent_artifact": 16249135802,
+  "parent_sha256": "4c6b3a5fcb3299409b108fb2b5d6abec13bd44d30f7b44e161b3751a6ec9f1ca",
+  "support_reference": 48215384430,
+  "physical_registered_jets": 48226838390,
+  "working_radius": "191/200",
+  "source_states": 121,
+  "material_stations": 1612,
+  "physical_columns": 5382,
+  "common_columns": 162,
+  "affine_components_per_knot": 9,
+  "affine_time_knots": 13,
+  "independent_true_geometry_stations": 15,
+  "unknown_initial_affine": true
+}

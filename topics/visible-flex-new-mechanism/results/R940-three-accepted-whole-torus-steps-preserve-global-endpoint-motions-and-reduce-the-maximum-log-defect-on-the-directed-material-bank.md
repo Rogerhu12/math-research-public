@@ -38,3 +38,18 @@ A fresh initial-diameter calculation now uses the saved 648,028-point intrinsic 
 ### Complete outward direction cover for the initial diameters
 
 Run 48225271587, job 148035291033, artifact 16248305414 (629 bytes, SHA-256 `4dc351d8dd7377c8f470e8eb6382da2e4504c1e9f178696bec3aa80d43ba8a75`) used the 648028 retained enclosed physical net points and the actual support hull of the corresponding displacement controls. The source is in commit 356d044f. Its three signed cube-face direction covers terminate after 776, 776, 784 and 776 examined cells for D, E1, E2 and E3 respectively. With endpoints rounded outward, the four actual initial diameter intervals are [9.52517592,9.54283682], [9.52517594,9.54283680], [9.52517594,9.54283680], and **[9.52454151,9.54346766]**. In particular the required radius for E3 lies between .952454151 and .954346766. Two of the three middle-time groups exclude the stronger working radius .955. An exclusion for E3 at its own actual one-tenth diameter remains open. The width bound supplies a fresh initial-movement budget relative to E3 itself for the next 121-phase all-column calculation.
+
+### Three physical updates on the full 121-phase registry
+
+Run 48226087669, job 148038020574, artifact 16249135802 (30,435,256 bytes, SHA-256 `4c6b3a5fcb3299409b108fb2b5d6abec13bd44d30f7b44e161b3751a6ec9f1ca`) restored E3 and its 24 additional genuine time slices. The common material bank has 1612 sites. Only the 1519 independent grid sites have weight in the distributed RMS objective. Every site participates in the complete finite geometric and extreme-spectrum assessment. Uncertainty in the reference registration and a continuous-time maximum have not been subsumed into these finite values.
+
+| Actual field | Step | Maximum absolute log eigenvalue | Distributed RMS | Largest working focal ratio | Largest tested rolling ratio |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| E3 on all 121 phases | 0 | 0.155625338 | 0.054271605 | 1.000704826 | — |
+| F1 | 0.25 | 0.151883824 | 0.052161260 | 1.000523283 | 0.998939724 |
+| F2 | 0.125 | 0.149794750 | 0.051152356 | 1.000456021 | 0.999068466 |
+| F3 | 0.0625 | 0.153783292 | 0.049413443 | 1.000413096 | 0.999148171 |
+
+All three physical/control layers and the final six-jets and common metric jets are saved. The phase-I policy allowed the last peak to rise from F2 while reducing the actual focal deficit and the distributed RMS. At F3 the geometric requirement at radius .955 is still missed on the table. Every accepted field rigorously has initial diameter at most 9.54924265, material motion above 2.89373969 and image motion above .98614643. These claims use the previous directed endpoints plus the exact cumulative controls. No whole-time reach conclusion transfers from a different field.
+
+The [full directional initial-affine update](R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md) continues from F3. Its 117 additional physical columns explicitly move the initial and intermediate world shapes. It carries the retained true normal-chart contacts as well as the complete 121-phase field.
