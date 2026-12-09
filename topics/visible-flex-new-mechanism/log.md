@@ -329,3 +329,5 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 - 2026-12-09 04:50:24 UTC / Astra-new-mechanism-4fe8b2c7-20261202：基于实际sharp末环，仅续未认证1–78芯胞，6组各13/最多3并发；共享workflow untouched-interior-core-depth-cells.yml按cfg触发。真腰缓存、已付0/79胞与PDE不重算，每个新DFT/矩保留，等待实际覆盖后连续权积分。
 
 2026-12-09 04:51 UTC C. G2 实回 48229319216/art16250065809，初径、双宏、15处真焦已登记。固定标双剪 48230976636 与含已验证法向的完整物理/共度量续程 48231552966 各从同一 G2 出发。见 [实体初径与双宏](results/R940-a-directed-difference-body-cover-releases-the-entire-initial-affine-shape-under-the-actual-diameter-and-landmark-limits.md)。
+
+- 2026-12-09 04:51:41 UTC / Astra-new-mechanism-4fe8b2c7-20261202：仅接实返46/79对，永久强制六份真实拒试足＋新核坏足、96物理分箱，所有新拒试继续累计保存；新增共享workflow forty-sixth-world-cumulative-failure-feet.yml按cfg触发。下一只收实际新方向，原几何/全Gram门保留。

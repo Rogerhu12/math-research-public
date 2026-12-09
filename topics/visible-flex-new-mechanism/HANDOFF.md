@@ -19,7 +19,7 @@ native **48224068705/J148031253675**（a72934aa；同源8ae463c0/2470ecfe）于0
 
 [此前完整H](notes/2026-12-09-handoff-before-the-actual-entrance-and-common-variable-ring-results.md)沿链保留全部旧源、工件和退役路线。Γ06a3eaff、构造g55053572/Q64+16、core/end=.02/.45；旧19+2管/双宏不迁新物。
 
-[46物/79层实际返回](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)：**48223200090/J148028312581/art16249882660**，配对**4710d2f3+207ab3b4**、state c4a6ed30。六新步未重旧方向；D9.511622028494326/r.9511622028494328。1044708独立点Gram.13309531、焦1.01072367，仍未过门。全物理试探先于Q/SPD/K门，旧银行和拒试足均保留；后继只续此对，物理分箱加密并强制累计拒试足，防完整步的漏点反弹。
+[46物/79层实际返回](notes/2026-12-09-the-actual-forty-sixth-world-and-seventy-nine-comparison-layers.md)：**48223200090/J148028312581/art16249882660**，配对**4710d2f3+207ab3b4**、state c4a6ed30。六新步未重旧方向；D9.511622028494326/r.9511622028494328。1044708独立点Gram.13309531、焦1.01072367，仍未过门。全物理试探先于Q/SPD/K门，旧银行和拒试足均保留；[后继](notes/2026-12-09-the-forty-sixth-world-successor-retains-every-actual-historical-failure-foot.md)已触发，只续此对；6份原拒试/独立足永久强制，物理分箱96，新核733×1499+.347。待新实际回执，旧方向不重算。
 
 [真弧长短芯](notes/2026-12-09-the-true-arclength-short-core-has-zero-entry-jets-and-a-smaller-terminal-GC-defect.md)48213277418/J147994652174/art16241956811，位置**3e8d96dc**、入口零二喷。自然m=IIxz；已付点48217127860证|ρs|>1.9855584155，唯一有限表48216824178加权源约1.0281e−4/有限Gram桥1.3641e−8，非连续证。旧芯/旧表失败沿H链保留，勿重算。
 
