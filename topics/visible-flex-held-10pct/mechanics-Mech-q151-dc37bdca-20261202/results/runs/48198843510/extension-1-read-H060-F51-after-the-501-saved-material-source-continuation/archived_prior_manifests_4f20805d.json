@@ -1,0 +1,8 @@
+{
+  "source_commit": "3cc2dc9b4ecb8be0e325cf013e0659cb549d75c9",
+  "retained_current_manifest": "results/runs/48198843510/extension-1-read-H060-F51-after-the-501-saved-material-source-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198697624,
+  "registry_sha256": "33aa0dfaffe11280a691c0b6ff820441b230ac483e5c1b2835c997fea3e00af8"
+}
