@@ -1,0 +1,41 @@
+// Rational checks for R631. Run with node; all decimal inputs are exact.
+const d = x => {
+  const [whole, tail = ""] = x.toString().split(".");
+  return [BigInt(whole || 0) * 10n**BigInt(tail.length) + BigInt(tail || 0), 10n**BigInt(tail.length)];
+};
+const a = (x,y) => [x[0]*y[1]+y[0]*x[1],x[1]*y[1]];
+const n = (x,y) => [x[0]*y[1]-y[0]*x[1],x[1]*y[1]];
+const m = (x,y) => [x[0]*y[0],x[1]*y[1]];
+const q = (x,y) => [x[0]*y[1],x[1]*y[0]];
+const sum = (...v) => v.reduce(a,d(0));
+const product = (...v) => v.reduce(m,d(1));
+const sq = x => m(x,x);
+const lt = (s,x,y) => {
+  if(x[1]<=0n || y[1]<=0n || x[0]*y[1]>=y[0]*x[1]) throw Error(s);
+  console.log(s);
+};
+const W=d('7.278'), B=d('13.75'), V=d('1.69'), K=sq(d('.998')), w=d('2.4');
+lt('whole material length',sum(d('4.632'),d('2.138'),d('5.2')),d(12));
+lt('gradient from R628 component transfer',sum(sq(d('1.531')),sq(d('.708'))),sq(V));
+lt('spectral matrix row sum',a(d('12.252'),d('1.476')),B);
+lt('complete area test H1 squared',m(d(12),a(product(W,W,W),product(d(9),W,sq(B),sq(V),sq(w)))),sq(d(1600)));
+const S=d('.025'), DX=d('.0103'), DM=d('.000018'), DC=d('.000010');
+const delta=sum(d('.00000008'),m(d('12.251'),DX),m(d('8.206'),DC),m(DX,DC),product(d(2),d('1.475'),DM),sq(DM),m(K,d('.000002')));
+lt('complete belt residual',delta,d('.13'));
+lt('belt W lower',d('3.17'),n(d('4.34'),product(d(2),V,B,S)));
+lt('belt determinant lower',d(3),n(m(K,d('3.17')),d('.13')));
+lt('absolute Bochner coefficient',sq(d('10.39')),d(108));
+const length=d('.024'), wmin=d('.0183'), wmax=d('.044'), e=d('.0000000042');
+const normGrad=q(d(4),length);
+const radial=q(d(24),sq(length)), angular=q(normGrad,wmin);
+const energy=product(wmax,length,sq(normGrad));
+lt('unit gradient',normGrad,d(167));lt('radial Hessian',radial,d(42000));lt('angular Hessian',angular,d(42000));lt('Dirichlet energy',energy,d(30));
+const D=product(K,d('2.39'),wmin,length,q(d(16),d(35)));
+lt('linear mean derivative',d('.0004779'),D);
+lt('uniform derivative',d('.0004775'),n(D,product(d(3),K,d(30),e)));
+lt('area IVT bracket',m(d(1600),d('.000000000000001220')),m(d('.0004775'),e));
+lt('added gradient',m(e,d(167)),d('.00000071'));
+lt('added Hessian',m(e,d(42000)),d('.000177'));
+lt('R494 height',a(e,d('.00000000067')),d('.0000000049'));
+lt('R494 unit gradient',a(m(e,d(167)),d('.00000290')),d('.00000361'));
+lt('R494 Hessian',a(m(e,d(42000)),d('.011')),d('.01118'));
