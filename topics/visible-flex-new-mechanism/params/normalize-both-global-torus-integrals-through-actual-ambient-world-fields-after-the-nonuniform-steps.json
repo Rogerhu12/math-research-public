@@ -29,5 +29,7 @@
   ],
   "strict_diameter_and_two_macros": true,
   "finite_global_integrals_require_quadrature_error": true,
-  "full_periodic_torus_and_all_actual_times": true
+  "full_periodic_torus_and_all_actual_times": true,
+  "recovery_of_undispatched_scientific_steps": 48276805119,
+  "import_directory": "topics/visible-flex-new-mechanism, as in the directed source-bank job"
 }
