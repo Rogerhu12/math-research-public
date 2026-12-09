@@ -23,3 +23,46 @@
 在原完整有限相位下分类全部仿射椭圆零分量：两图共有27条原轴纤维，S在其中3条为二重，X另有且仅有3条斜纤维；原两个bad条件在这些真旧标逐项保留。除去相应sigma因子后得到无任何平移椭圆分量、原点阶四的正Hermitian截面，并用实际辅助惯素Frobenius及Hurwitz限制其torsion零点。MST原普通sigma与固定有限Taylor射影理想给所有深度的完整加法Fourier零点和精确赋值。每一exact conductor p^n的完整primitive Galois轨上，原theta逆及该轨idempotent都恰需p^{n+1}整分母。任意加法平移仍须另证保留原乘法log条件；此谱计算未给无穷研究p的非零。[完整证明](results/R1498-all-translated-elliptic-components-and-the-exact-primitive-fourier-inverse.md)。
 
 实际同步：2026-12-09 07:22:18 UTC，Actions run 48251405087 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f2e7c7dfc5b69a54561acf92cc77cbe5dc3deaf7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 根会话核验与新输入（2026-12-09 07:46 UTC）
+
+根与三位协作已分别完整独核 R1496–R1498 的不可变源稿；根逐字比较全部登记正文，仅两种链接搬移，完全匹配，并完整读三个 job 日志。所有 pull 后两 README diff 均空。
+
+```json
+{
+  "R1496": {
+    "formal": "b58fa1f336e4e92874472e39b5948769d0d8cba9",
+    "blob": "72f24b701d4fbb87737dc9b21201c32df0f87877",
+    "run": 48249592905,
+    "job": 148116403733,
+    "read": "ce306c2ec1f02ccce767be665cd9bf82b2fa879c",
+    "pull": "07:09:33 UTC",
+    "push": "07:09:36 UTC"
+  },
+  "R1497": {
+    "formal": "b2d51eba121773ec10187909dd65c84f3ea7168d",
+    "blob": "0018008ccbc704beac897bd9a238db258915a815",
+    "run": 48251034282,
+    "job": 148121192023,
+    "pulls": "07:19:43 and 07:19:45 UTC; SHA above",
+    "push": "07:19:47 UTC after NFF and actual pull --rebase"
+  },
+  "R1498": {
+    "formal": "49a65a69faf1baac8a8bc9cfec11cbdbd7da801d",
+    "blob": "5ec449508e6451d34ecd8a4b86ddc29d909bccdb",
+    "run": 48251405087,
+    "job": 148122429906,
+    "read": "f2e7c7dfc5b69a54561acf92cc77cbe5dc3deaf7",
+    "pull": "07:22:18 UTC",
+    "push": "07:22:21 UTC"
+  }
+}
+```
+
+根 README blob b9484a599d60e395cafa7258690df32bca330fc2；课题 README blob b886e004cde6a04de19351954aca986d939db3bb。
+
+07:24:28 API 限流403，退避中继续手推；07:42:23 恢复。07:25 再尝试原生工作树 git pull --rebase origin main，执行环境在命令开始前 unavailable，不计成功同步。私库 QUEUE 最近核验为06:50:48，仍为本会话进行中。
+
+固定点除法多项式的新稿已完整交审：固定D、正密度研究惯p上供D个不同惯性辅助素数，原点精确阶90p^j且整张Robert表同步移标；尚不推出完整乘积非幂。另正复核局部t²整除、真实二次群环双根式、全部分歧、原单位数字和四个Honda Taylor系数；普通路线正付Weierstrass整除及原两图共同理想的真实平移。未登记草稿不作完成结论。
+
+Chang–Xiao 2611.38422官方全文已核，仅逐一验证E:y²=x³+39x的1632个惯p至30000；Prop.3.5/Lemma3.7有限判据，§8高度比较仍为数值猜想。Zhang 2506.09139的p-adic Stark比较仍为Conjecture 2。相邻q-bsd及selmer-to-analytic-rank交接亦未提供可直接移入的无穷研究p非零定理。
