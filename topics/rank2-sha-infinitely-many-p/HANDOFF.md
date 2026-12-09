@@ -51,3 +51,14 @@
 原完整 unary theta 的 canonical isogeny trace 给原中心准确6p阶 Cartier 零；节点极界、Riccati 方程及真实 trace 第一变分消去所有未知 Frobenius/Hodge 项。原 N_p(0) mod p 成为同一固定旧标记函数、单个 Jacobi–Padé 行、短补周期对数的两个明确有限域系数之差，所有除p边界保留。[完整证明](results/R1552-the-full-cartier-image-and-the-native-inert-bockstein.md)。
 
 实际同步：2026-12-09 18:18:34 UTC，Actions run 48372182266 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d2097bdea77e2e738e21f76d422b0f953e01c768**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+
+## 本次同步与原缺口收拢（2026-12-09 18:32 UTC）
+
+- 当前原问题仍未完成。open 与 GAPS 已整理成原惯性 Bockstein、普通整差分、精确反圆分 Sha 商及同点射线类群四个准确命题；此前两页已逐字归档到 open-through-r1551-20261209.md 与 gaps-through-r1551-20261209.md。旧结论不重做，所有旧入口沿归档链保留。
+- R1552 的后续完整源 9f39cbd11391eba0377956854f184a16365e32e8 将原 N_p(0) mod p 在所有充分大惯性 p 上化为固定 germ fW√A/B² 的 [v^{(p−2)/3}]，并用六个真 Eisenstein 项给其平方的整权系数公式。跨 p 非消仍缺。R1550 两点源7ede88851db75c6580da33fecf132f94fc2d4a4e 将同一固定 W(P,R)=G(P+R)−G(P) 的全格 I⁵ 条件与原坏门接好；两源待下一次正式登记。
+- 当前 R1550 已81440B；两点源作为最后一补后不再加稿。R1552 负责惯性原第一位与固定系数；R1553 预留 audit 的整格指数/双方向新输入。global 继续实际 Sha 商独立上界，保留37固定辅助域的混合高度新源与 Sha 方向的区别。
+- 18:10、18:13、18:18 左右的 contents 写入发生分支头409时均立即尝试原生 pull --rebase；原生环境在进程创建前不可用，随即重新读当前文件并正常重试成功。18:30:03 原生重试仍不可用。原工作树仍为 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717。
+- GitHub API在18:23:58限流，18:30:03退避探测仍限流；18:32:27恢复。期间继续手工推导和公开文献读取，完整稿在内存保留，恢复后补交。没有将令牌写入文件、提交或回复。
+- 18:32恢复后私有QUEUE实际行仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）；已迁至 math-research-public”，其blob为a28c3ea0d7f358d34c9ff691efa1df23d5b5e4bf。
+- 最新 actual pull 为18:18:34 UTC、Actions48372182266、已读 d2097bdea77e2e738e21f76d422b0f953e01c768；两README diff空，blob仍b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。该run已成功正式推R1552到a1efb550a0863c258a42fb71ee4f2fcf57efd565，后续每次实际pull继续检查。
