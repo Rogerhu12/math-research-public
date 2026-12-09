@@ -110,3 +110,8 @@ The first digit now belongs to one explicit algebraic number T_p,d, with a unit 
 ## After R57.184: fixed Hilbert form, actual two 73 marks
 
 A fixed cuspidal base change over Q(sqrt3), with the explicitly determined four-state dyadic table, now gives the entire original quadratic predicate at one active split ring-class prime. The complete theta element keeps both 73 Legendre neighbors, all norm-shell multiplicities, and the actual q slopes. Generic character nonvanishing or the nonzero reference Theta_0 is insufficient: one must prove the true Theta_73 has nonzero quadratic term for unbounded study primes, or control its full original p-adic second derivative. Any split into degenerate and nondegenerate norm legs must retain and recombine all strata.
+
+
+## After R57.185: the full-component zero centers are now fixed
+
+The determinant ambiguity on SU has been resolved on full U, and the compatible lift has every partial old center zero. Thus the former opposite-place d′^4 polynomial is identically zero; it is not an available nonvanishing input. Continue with the exact, oriented full three-slot reflection and the genuine positive-order original rows. The proof only identifies centers; a claimed identity of whole Schwartz vectors needs an equivariant section or an independent full-moment proof. The original first target is nonzero second coefficient over Qp at infinitely many study primes, allowing positive valuation. A first-layer algebraic triple being nonzero does not establish it. On the Hilbert route keep the full trace, including both old marks and every residual-rank branch; the fixed nonzero horizontal boundary is not the full period.
