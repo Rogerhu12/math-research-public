@@ -1,4 +1,4 @@
-name: Four all-angle domains of the vertically transformed registered pair
+name: Two physical meridian changes with a regular endpoint mode and full temporal return
 on:
   push:
     branches: [global-compact-two-cap-rays-20261209]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        level: [0,1,2,3]
+        level: [0]
     env:
       LEVEL: ${{ matrix.level }}
       GH_TOKEN: ${{ github.token }}
@@ -23,7 +23,7 @@ jobs:
           cd "$RUNNER_TEMP"
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess
-          for p in ["7fb85fbdb614824d973ab740d67a83d84e114d96","0b6302bdd5d6ba1d9ca71d2e4ce0c2d4ef51fc5d","9097dcc4603218a124b135d9c879f506676ca79b"]:
+          for p in ["7fb85fbdb614824d973ab740d67a83d84e114d96","a8f69bfcdd4159b85e7a008b7402ae7e79640d92","0217a30502532a6d3c1d243f8d77d5343b3b852d","b8b55d2341fe02dee0ef37461d5139119eb8c94f","af2026acd2305350f3330f7995a067aeaa96f97b","de2c10ac99cd068f690e49197d14f7107bc9c3c9","4756cb9a33c87ff6c5f172587f65a7485bfb953a","9a59cf6fa859655f3a1f2120131e683a4e0cc68c","853011873250526ebebd6b5a974eb7caf6e6c108","41aeead579f9a33fd964c08540e416428b28e37a","0b8a5eb8bc3176760a7710abeae46c59276989ba"]:
               b=base64.b64decode(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+p,'--jq','.content']))
               assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==p
               for n,s in json.loads(b)['files'].items():
@@ -31,5 +31,4 @@ jobs:
                       assert pathlib.Path(n).name==n
                       pathlib.Path(n).write_text(s)
           PY
-          node --max-old-space-size=6750 -e 'console.log(JSON.stringify(require("./r1475_projective_common_positive_branch").signCase(+process.env.LEVEL)))'
-          node --max-old-space-size=6750 r1475_projective_mean_cover.js "$LEVEL"
+          node --max-old-space-size=6750 r1475_coupled_meridian_and_physical_middle_cold.js "$LEVEL"
