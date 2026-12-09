@@ -12,7 +12,7 @@ import numpy as np
 from flint import arb,ctx
 from direct_positive_harmonic_torus import DEN,SH
 from constant_area_parallel_repair import report
-Q=2**27
+Q=2**28
 CPP=r'''
 #include <algorithm>
 #include <array>
@@ -101,7 +101,7 @@ def main():
     for it in range(10):
         # Start with a strict six-decimal-width bracket. Every split costs
         # at most five additional units per coordinate after both axes.
-        threshold=base+128;depth=int(lev.max());margin=2+18*depth
+        threshold=base+248;depth=int(lev.max());margin=2+18*depth
         panels.astype('<i8').tofile('diam-hulls.bin')
         row=subprocess.check_output(['./diam-hulls',str(len(panels)),str(threshold-margin)],text=True).strip()
         bad=np.fromfile('diam-flags.bin',dtype='<i4')>0
