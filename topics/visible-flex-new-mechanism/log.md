@@ -156,3 +156,8 @@ The [coverage/Hessian successor](computations/20261209-continue-the-actual-D-pai
 ## 2026-12-09 — Actual third-jet/GC-frame diagnostic submitted
 
 [New input and scope](notes/2026-12-09-measure-new-third-jet-and-GC-frame-defects-on-the-actual-shared-core.md). On the retained shared713ad11e/waist06a3, 61,440 actual same-position third-jet evaluations price both fixed-material GC residuals, orthonormal frame residuals and all algebraic two-jet defects. No PDE evolution or old Gram certificate is repeated. Midpoint primitive and quintic evaluations are floating point; neither finite maxima nor the illustrative majorant is a continuous error bound. Unique native execution pending.
+
+
+## 2026-12-09 — Lossless root HANDOFF compacting
+
+The full HANDOFF blob 1914425b46237e2ccd2ec861a180ee86fb677cc8 is preserved in [the linked snapshot](notes/2026-12-09-handoff-before-complete-physical-coverage-and-the-true-GC-residual-bridge.md). Only relative Markdown targets gain ../; the inverse transform was checked byte-for-byte as text. The live root section now keeps the true paired-world continuation, original D/r job, unique covered successor and actual GC defect diagnostic. B/C/D and any concurrent synchronization text remain from the current head. No scientific record or accepted result is deleted.
