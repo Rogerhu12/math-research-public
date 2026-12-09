@@ -21,3 +21,9 @@
 有理Cayley节点与逐项CRT构造真整数序列：乘法版保完整原ideal，加法Z²版精确保一导且全前缀log高度O(X²)。二项返回仅余lcm(1,…,K)分母，Pascal标度及共深度det乘积均付；实际高度与坏新增亏的比较仍开放。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-09 23:49:18 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fb4e9ea601a1c46fda06b765b71f0effe55170a6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1563补证：The exact mean interpolation constant and the native-column budget
+
+全CRT预算/X²准确趋(1/2)Σp log p/[(p−1)(p+1)²]；原返回E_p(K,b)给显式有限极小窗及(1+v_pb)K+O(logK)。逐native列最后模量斜率bp/(p−1)更大，指出需用实际代表值/消去而不能把预算当已得矛盾。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-09 23:49:20 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1be86ca49bd349d1b9fbf2826066c42aef9ea434**；相对前次已读提交，根 README 与本课题 README diff 均为空。

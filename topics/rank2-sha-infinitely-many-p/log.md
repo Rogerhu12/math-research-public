@@ -363,3 +363,5 @@
 2026-12-09 23:49:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The genuine weight-two spherical trace and its exact wild-conductor denominator。完整四Gauss与先Fricke后U的归一给原norm-one theta的真固定球投影；全部M尾项与实共轭消去其余球型成分，probability trace准确亏2a−1，未归一整迹为原P_a乘单位。原19系数与投后−7λ均已分开支付。完整源稿已逐字收录正式证明。
 
 2026-12-09 23:49:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Simultaneous integer values retaining the original derivative at every native prime。有理Cayley节点与逐项CRT构造真整数序列：乘法版保完整原ideal，加法Z²版精确保一导且全前缀log高度O(X²)。二项返回仅余lcm(1,…,K)分母，Pascal标度及共深度det乘积均付；实际高度与坏新增亏的比较仍开放。完整源稿已逐字收录正式证明。
+
+2026-12-09 23:49:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：The exact mean interpolation constant and the native-column budget。全CRT预算/X²准确趋(1/2)Σp log p/[(p−1)(p+1)²]；原返回E_p(K,b)给显式有限极小窗及(1+v_pb)K+O(logK)。逐native列最后模量斜率bp/(p−1)更大，指出需用实际代表值/消去而不能把预算当已得矛盾。完整源稿已逐字收录正式证明。
