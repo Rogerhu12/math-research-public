@@ -21,3 +21,9 @@
 原有理函数的真实tame投影有µ=0，连通位本原值准确为d_η,p/φ(p^{m−1})。外部非单位素数满足m≪_p1+v_p(ℓ^{D_p}−1)，故固定外部素数最终全是单位；证明给CM稳定子与实际极除子的统一Bézout界。四个原J参考在临界tame槽的赋值准确为−1/φ，因此d_{ω⁻¹,p}<4足够给整个通常主部有限。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
 
 实际同步：2026-12-09 17:38:27 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **503c11df0d67c2120b2f47917d27f75bd07ae7c6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1551：固定秩零扭曲在反圆周环类塔上的严格二层
+
+以F=Q(√−2)反圆周首类和固定rankzero E−1800作中心，对每层实反射子域J_n得到(Z/pⁿ)^b注入严格Selmer；在全塔准确识别原compact cup核为(γ−1)²-torsion负部，正部恰原strict群。首层剩块明确为具体tame残余盖类群的E[p]同型商；标量p-rational性不自动控制它。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
+
+实际同步：2026-12-09 17:38:29 UTC，Actions run 48363980195 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **976cfa683913264c2c99593abab8ebf06827eebb**；相对前次已读提交，根 README 与本课题 README diff 均为空。

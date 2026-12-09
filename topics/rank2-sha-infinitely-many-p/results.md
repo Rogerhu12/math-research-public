@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1551（固定秩零扭曲在反圆周环类塔上的严格二层）**。以F=Q(√−2)反圆周首类和固定rankzero E−1800作中心，对每层实反射子域J_n得到(Z/pⁿ)^b注入严格Selmer；在全塔准确识别原compact cup核为(γ−1)²-torsion负部，正部恰原strict群。首层剩块明确为具体tame残余盖类群的E[p]同型商；标量p-rational性不自动控制它。[完整证明](results/R1551-the-fixed-rank-zero-twist-in-the-anticyclotomic-ring-class-tower.md)。
+
 - **R1550（原首槽的本原逆与外部分母素数的有效逃逸）**。原有理函数的真实tame投影有µ=0，连通位本原值准确为d_η,p/φ(p^{m−1})。外部非单位素数满足m≪_p1+v_p(ℓ^{D_p}−1)，故固定外部素数最终全是单位；证明给CM稳定子与实际极除子的统一Bézout界。四个原J参考在临界tame槽的赋值准确为−1/φ，因此d_{ω⁻¹,p}<4足够给整个通常主部有限。[完整证明](results/R1550-the-primitive-inverse-and-the-two-ordinary-coefficients-of-the-original-function.md)。
 
 - **R1549（完整惰性主部判据的显式十四次多项式）**。原球theta截面准确为S=σ^90 P225(x^3)，给固定整数P(s)=s^15P225(1/s)、degree14及两端35s与-2^26s^14。全原Newton权与5625单位参考给2ord M_p=ord原signed系列，不仅首位；usual有限当且仅当M'_p(0)非零。完整七cutoff乘子在端点为已付的单位，原跨p问题因此可直接在此唯一固定P及三条显式微分方程上继续。[完整证明](results/R1549-the-explicit-degree-fourteen-input-for-the-full-inert-primary-criterion.md)。
