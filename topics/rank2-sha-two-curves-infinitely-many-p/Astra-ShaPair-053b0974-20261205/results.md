@@ -109,3 +109,8 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 ## R57.234：有限经典窗口与原proper周期的严格拓扑
 
 [完整证明及root补证](results/R57-two-hundred-thirty-fourth-supplement-finite-classical-windows-and-the-original-proper-period.md)。两原target每个有限q窗口可由真实经典weight2 cusp形式匹配，但完整triple L含原rank2中央零，Harris–Kudla杀整个E′ oldspace，包括所有old vectors、两weight1无穷位和全部finite traces。actual Euler截断只有逐系数稳定，固定Gaussian ray CRT给每尾一个归一unit差，故连q-sup Cauchy也不成立。另固定曲线/同strict邻域，RR构造exact cusp微分匹配任有限jet，proper类仍全0。与225/229真正固定Banach U迭代谱隙严格分开；不由这项推出D0或D非零。root actual15028B稿及HK指定primary章节全文核，无新数值。
+
+
+## R57.235：双CM除子的原mixed角与完整rank0因子
+
+[完整证明](results/R57-two-hundred-thirty-fifth-supplement-two-cm-divisors-and-the-full-rank-zero-factor.md)，[frame脚本](scripts/r235-two-inert-gaussian-cm-frames.mjs)。两inert辅助l,r的同原S由两个实际Shimura Jacobian的CM除子读取；component群含p时也给真angular homomorphism。rank0 usual/dual0产生唯一off-r singular类，实际三行wedge和globalTate杯给donor因子为finite读数平方。S²完整价为t_d+2vMWdet+2vfinite donor，截至e；用真实ramified donor和四CM残余modules可同时校准后两项unit，仍留下原通常Sha长度或∞。nonzero模p^e与unit模p的整除结论严格区分。root完整actual包及一次frame报告核，未重跑已登记有限检验，未提供原无穷study p。

@@ -134,3 +134,8 @@ R233已在所有大惯p消真正tame，包括原第一星及odd深；同S=Z²的
 ## 有限经典窗口之后的真实拓扑输入
 
 R234已完整证明两原target的经典有限窗全在E′ old投影核内，且其Euler截断不在q-sup范数收敛。同固定level和strict邻域亦有exact微分匹配任意有限cusp jet。这封住“有限系数/同邻域即可交换proper投影”的缺口；229的实际U迭代谱隙仍有效。继续构造与固定Banach类、真正代数cycle或完整regulator相容的几何关系，不能以经典窗口全零推原D0，也不能以窗口非零推原proper类非零。
+
+
+## 双inert mixed角的绝对值与原study jet
+
+R235已把双aux原S²的未知价精确隔成原whole usual t_d；MWdet和rank0 donor finite读数可在两原行同时取unit。指定S的unit或char0非零仍须独立证明，不能用已校准因子反推。实际CM类、全signed核及ordinary finite-flat/ST inverse moment正在逐式构造，必须保全旧角色、分支相位、全部高阶trace和原study local conditions；辅助类独立与主目标不同。
