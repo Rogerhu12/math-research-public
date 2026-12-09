@@ -56,8 +56,8 @@ R266已API main06a90bcc3af2c68558f601881bb54d2020e2ed63/#85-7569498911。native2
 - public Actions actual read: 6bc0b90fda67dff6fe5b403d1b7822396d73bcdd，2026-12-09 22:44:56 UTC
 - private_read_commit: 7772227eed1a41042d94bd565066954a260621e2
 - private_pull_observed_utc: 2026-12-09 22:47:29 UTC
-- native_public_read_commit: cffd7ea770e7c0c54c5e0ba2ee307560891b2ad1
-- native_public_pull_observed_utc: 2026-12-09 23:22:32 UTC
+- native_public_read_commit: 9f291ba6aeab57796ece930d5bae0c27f23e87cd
+- native_public_pull_observed_utc: 2026-12-09 23:40:37 UTC
 
 Source83 run48423288350/job148730015072两actual成功、clean、三rules同，root7379B全日志读。private下一actual不迟23:47:29 UTC。public110会非递归增量审完，仅own和新1c382928；新会全文global读、短审计root读。九issues22:51:33仍九条；84/85增量全读，另七条未变；R263新评论已补。详见notes/source-sync82-83-and-critical-sources-20261209.md及notes/source82-to-source83-public-session-audit.md。
 
