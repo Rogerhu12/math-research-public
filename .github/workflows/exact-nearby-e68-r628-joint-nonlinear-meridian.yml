@@ -1,0 +1,126 @@
+name: Joint Gauss density on two pairs of complete meridian cells
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r628-joint-nonlinear-meridian.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  TOPIC: topics/visible-flex-exact-nearby
+  SCI: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 185
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Verify main, the problem statements, and the two new sources
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          node --check "$TOPIC/notes/2026-12-09-e68bc6c3-R628-joint-balanced-numerator.mjs"
+          python -m py_compile "$SCI/r628_joint_nonlinear_meridian_source.py"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preserve the original three-load and full five-control objects
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/input/old3" "$RUNNER_TEMP/original-loads"
+          cd "$RUNNER_TEMP/original-loads"
+          cat >SHA256SUMS <<'EOF'
+          852fb708876a99798954fee7f45212776d06784135b2ce89882835642ee0d3e3  original-three.zip
+          21f2727d6049ec3da1c347a4b6f980702758e528aa8ec1d1b882076bf898cefe  full-five.zip
+          EOF
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16145912776/zip" >original-three.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16188259007/zip" >full-five.zip
+          sha256sum -c SHA256SUMS
+          unzip -qo original-three.zip -d "$RUNNER_TEMP/input/old3"
+          python - <<'PY'
+          import json,zipfile
+          with zipfile.ZipFile('full-five.zip') as z:
+              rec=json.loads(z.read(next(n for n in z.namelist() if n.endswith('summary.json'))))
+              assert rec['files']['body.npy']=='9ee88de39ad9302af7fc87d1adb8cc30710ef6df69b107de0690286b5a030d12'
+              assert rec['files']['cut.npy']=='a8f51b6437aa680659fad554c166a4fc60d527197d13c42b7371034a35837a34'
+              assert rec['files']['nodes.npy']=='83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff'
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-three-and-five-signed-loads-${{ github.run_id }}
+          path: ${{ runner.temp }}/original-loads/
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
+      - name: Verify the unchanged numerical inputs
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16244027785" --jq .digest)" = sha256:c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16263876127" --jq .digest)" = sha256:1979616bada7d117f38ae33243f8ac14a80cde7a75a70afacf718db97f7874e8
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16198068494" --jq .digest)" = sha256:2949ec86fc791502fb1495fa5ff79986f5f39c8de72c1be281b953c76fcdc99e
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16202371315" --jq .digest)" = sha256:9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48218474371
+          name: original-parameter-bundle-48218474371
+          path: ${{ runner.temp }}/input/model
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48262051428
+          name: five-original-meridian-fields-48262051428
+          path: ${{ runner.temp }}/input/five
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          name: common-physical-meridian-traces-48129777096
+          path: ${{ runner.temp }}/input/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48135495290
+          name: shared-physics-for-this-measurement-48135495290
+          path: ${{ runner.temp }}/input/physics
+      - name: Read both pairs of meridian cells on one physical clock
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/joint"
+          inp="$RUNNER_TEMP/input"
+          python "$SCI/r628_joint_nonlinear_meridian_source.py" prepare "$inp" "$work/south" 0
+          python "$SCI/r628_joint_nonlinear_meridian_source.py" prepare "$inp" "$work/north" 1
+          field="$(find "$inp/physics" -name jets.bin -print -quit)"
+          test -n "$field"
+          node --max-old-space-size=7800 "$TOPIC/notes/2026-12-09-e68bc6c3-R628-joint-balanced-numerator.mjs" "$(dirname "$field")" "$work"
+          for side in south north; do
+            python "$SCI/r628_joint_nonlinear_meridian_source.py" measure "$inp" "$work/$side" "$RUNNER_TEMP/observations/$side"
+          done
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: joint-nonlinear-meridian-cells-${{ github.run_id }}
+          path: ${{ runner.temp }}/observations/
+          if-no-files-found: error
+          retention-days: 7
