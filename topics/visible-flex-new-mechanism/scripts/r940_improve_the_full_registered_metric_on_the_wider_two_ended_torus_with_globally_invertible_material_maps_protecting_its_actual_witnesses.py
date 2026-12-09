@@ -153,7 +153,13 @@ class Chart:
             print('complete material registration at the same actual protected witnesses',hist[-1],flush=True)
             np.savez_compressed(out/'wider-physical-torus-with-a-protected-global-material-clock.npz',chart=C,centers=self.center,
                 widths=self.width,times=self.tk,allowed_at_ends=self.end_allowed,physical_controls=self.P,original_metric=self.target_c)
-        return dict(initial=start,final=ev,events=hist,global_lipschitz=float(self.global_lip(C)),selected=len(C[0]),
+        from fractions import Fraction
+        maxlip=max(sum((2*sum(abs(Fraction.from_float(float(x))) for x in row)/Fraction.from_float(float(width))
+                         for row,width in zip(stage,self.width)),Fraction(0)) for stage in C)
+        if maxlip>=Fraction(87,100):raise ArithmeticError('exact physical material map Lipschitz bound')
+        if np.any(C[[0,-1]][:,~self.end_allowed]):raise ArithmeticError('protected anchor support')
+        return dict(initial=start,final=ev,events=hist,global_lipschitz=float(self.global_lip(C)),
+            exact_lip_numerator=maxlip.numerator,exact_lip_denominator=maxlip.denominator,selected=len(C[0]),
             allowed_at_endpoints=int(self.end_allowed.sum()),end_witness_guard=self.pad,derivative_error=self.fd)
 
 
