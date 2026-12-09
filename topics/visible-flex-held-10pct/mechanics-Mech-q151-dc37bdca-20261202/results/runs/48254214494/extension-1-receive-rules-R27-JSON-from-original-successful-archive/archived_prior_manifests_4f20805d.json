@@ -1,0 +1,8 @@
+{
+  "source_commit": "1a25dd385c51e7a858b2e968529110836581edcf",
+  "retained_current_manifest": "results/runs/48254214494/extension-1-receive-rules-R27-JSON-from-original-successful-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11819,
+  "tracked_directory_before_bytes": 199982243,
+  "registry_sha256": "b4fa18c7d100d1f4f663de982e00df58462692ed63469d547f40f5791f8b2d46"
+}
