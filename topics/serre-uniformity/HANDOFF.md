@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：invariant_kummer
+
+**R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts**（已证明）：[完整证明](results/R2119-the-original-invariant-point-its-division-index-and-ordinary-class-groups-at-both-contacts.md)。取原不变量点R=(c₄,c₆)于B:y²=x³−1728Δ，任实际K、任rank。own cubic或δ3/9接触深度k_p≥h_p时，同一R在Q_p可被p^k除、在全部原pole可任意p除。若其全球p除指数为t_p，实际CM域L=M(B[p^l])的普通类群杀去p及全部pole类后，等变满射B[p^max(0,l−t_p)]；同时H+C≥p^(2t_p)(logp−C)。已知¼-height的任一真分支迫t_p=0，故首层即需p²类数及指定完整模，所有l≤k_p无损。任多接触素共享R，缺类群商强乘积平方高度成本。p8秩一支的域仅依p,j,l；未证明这些类群商普遍消失。
+
+完整核算原不变量缩放、三次/二次局地torsion平移的精确formal depth、A₀≅Z_p及所有pole的prime-to-p trace。CM惰/裂两型Sah与G_Q不可约、各层Nakayama及goodization保证普通Artin商，无ray/ordinary混淆。高度用固定B_*的x或y分数赋值；联合下界保留同一个R。
+
+本次实际同步：run48167530304/job148128921043 actual git pull --rebase：公2026-12-09T07:36:03Z已读7b08731b6f7480abc74981487c3e9de65ecd56ea，私2026-12-09T07:36:11Z已读25bf9e230cc958de618d6c3ff22772de38db36ad；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
