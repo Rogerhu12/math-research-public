@@ -325,3 +325,18 @@ On this changed world the true $(11,12)$ marked energy ratio at sections 140 and
 The three saved lists contained 23,668, 6,975 and 7,218 addresses. On all three slabs a fresh separated-pair calculation used the physical radius upper bound and a distinct lower bound for short intrinsic paths. The respective numbers of pair visits were 209,130, 212,611 and 177,264, and every pair resolved. We bounded the transformed initial diameter by the refined conformal control cages of this changed object. On slab 0 the area was evaluated relative to its own identical starting surface, and on slabs 1 and 2 we bounded the conformal weights on independent space and time subcells. The resulting focal searches took 265,524, 7,228 and 7,705 visits and left zero unresolved addresses. All 332 slabs now satisfy $\operatorname{reach}(F_t)\ge D_0/10$ for this anisotropic half step. Its actual initially bounded diameter $D_0<2.561251681043$, both endpoint motion witnesses, the positive image motion and the harmonic obstruction in the preceding section refer to this same physical family.
 
 [Final three-slab curvature and short-path proof](https://github.com/Rogerhu12/math-research-public/actions/runs/48401233809), job 148651203327, trigger 55d4f7d42afc2911c0a2ae4b12df727f6cd8d49f, source 25296a3b72ca37c6c2c17799e7d0b50012add094, artifact 16334520047, 22650 bytes, SHA-256 aae7e7ee200a2e9999cca689b3b4c1170fa5f460d6dbadd2b29390331eb1bd4c.
+
+### Three successive physical changes include the old open-cell coordinates
+
+We added spatial coordinates from the three previously unresolved slabs to the geometry grid and explicitly included both directed material-motion witnesses, the initial diameter variation and the marked Dirichlet derivative in the physical direction. Each step changed the actual integer spatial controls. The frozen comparison metric, material chart and area remained fixed. The enriched time set sees an initial peak of $0.39477863$, above the earlier $0.38689448$ on the smaller sample. The following comparisons use the same enriched set.
+
+| Accepted gain | Fixed metric peak | Maximum sampled tube ratio with own directed diameter | Measured $(11,12)$ log energy difference, 140/0 |
+|---:|---:|---:|---:|
+| Parent | 0.39477863 | 0.99945706 | 0.17429452 |
+| $1/4$ | 0.39233440 | 0.99934583 | 0.17327730 |
+| $1/2$ | 0.39174926 | 0.99927688 | 0.17208461 |
+| $1/4$ | 0.39158849 | 0.99927479 | 0.17164939 |
+
+At the third step the half gain had a sampled geometric ratio above $1.00054697$ with its own directed initial diameter and was rejected. The accepted quarter gain gives $D_0<2.570305626779$, signed material motions above $0.31416831D_0$ and $0.58008816D_0$, and absolute image motion above $0.21036386269$. Full tube and directed harmonic integrals on this changed object require its own verification.
+
+[Directions, all tested gains and three integer control tables](https://github.com/Rogerhu12/math-research-public/actions/runs/48400944131), job 148650162432, trigger 9442df0ecdf95a8863b2fb0494728cbdeba7ae3e, source 4ab13255db39398944ec412ce5fb5aee51b45396, anisotropic and signed-motion kernel cbb0d49f14035009be2b66f4e7cba0635e9b0afe, artifact 16333964315, 76855 bytes, SHA-256 e9795922722b5adb065b3bf1548e6d1fa58e1ac03ee43b50aa4b8cdaf299af66.
