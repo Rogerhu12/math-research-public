@@ -133,4 +133,13 @@ Astra-exact-e68bc6c3-20261206；持续闭题，未达到README全部完成标准
 - **已证明 [实际北core全部有序相对Cayley及扩大中转](notes/2026-12-09-e68bc6c3-R624-all-ordered-northern-relative-cayley.md)** 6e8550f0→de639272。原同高mask J2^22/24/26负余>.1051/1.2545/1.6958，19门三次独审；源6b1a0df0新增23门。所有中转≥4096、观察J2^24/26仍负>.7146/1.1558；中转≥16384、观察J2^22/24/26负>.0661/1.2152/1.6564。Σ自伴与双有向fractional乘子、逆路径反序、全真缝均保；外部低返及真正全边值逆不由此代替。
 
 
-12:50 同一原允许集的stencil比较场吸收已实算成功（源50274e3f，run48300654656/art16283469403）。原actual T的Q/cubic/mixed与真帽/phase均保，(B_b−B_A)e及新Z单付后，完整Gr<9.902945e−14、δξ<6.221780e−9、u H1<4.897220e−9、held<4.919618e−9。原32科学全部复用，λ=0逐五控/三层/两权回归过；两个较窄导数选择集合仍另列。新正式推导紧接发布，真实T1与细Z轻核继续。
+12:50 同一原允许集的stencil比较场吸收已实算成功（源50274e3f，run48300654656/art16283469403）。原actual T的Q/cubic/mixed与真帽/phase均保，(B_b−B_A)e及新Z单付后，完整Gr<9.902945e−14、δξ<6.221780e−9、u H1<4.897220e−9、held<4.919618e−9。原32科学全部复用，λ=0逐五控/三层/两权回归过；两个较窄导数选择集合仍另列。正式63fc5bc8与进一步6fccdc39已发布；当前完整数见下节。
+
+
+## 2026-12-09 13:25:54 UTC：完整原相位两波逆及全非零返回
+
+- **已证明 [R633：全连续经向和原相位消去后的两条物理波](results/R633-the-two-physical-waves-after-the-full-meridian-and-phase-elimination.md)** 7af1e410。完整355径向、16η/κ/ξ、两个规范、真实相位、两正翼/真极帽及所有Z均保；原F/R基 detS<−9.1643942e−9、σmin>.00006857068950、‖S⁻¹‖<14584。原sξ<−.00547921447066，保ξ和两高的相对3×3方向sξdetS>0。两实际独立方向已闭，其余有限光学匹配仍开。
+- **已证明 [两高消去后的真实pulse与phase](notes/2026-12-09-e68bc6c3-R623-physical-pulse-and-phase-after-the-two-high-eliminations.md)** 8db38de0。反向主元s_ext<−.00241747；同原FR约化rhs(f,b)给‖y‖<14584‖f‖+.23659|b|、|δξ|<1.19569e7‖f‖+413.66|b|。这使每一真实约化源都有明确通行预算，弱P7仍需强域lift。
+- **已证明 [同一原stencil的场吸收](notes/2026-12-09-e68bc6c3-R628-absorbing-the-physical-hermite-stencil-error.md)** 63fc5bc8及[真T1极帽列、细Z与同裸原库](notes/2026-12-09-e68bc6c3-R628-axial-polar-columns-and-the-original-material-source.md)6fccdc39。所有原R596允许选择、512有号格和3607补集、两真帽/参数/phase均保，完整最新Gr<8.422551e−14、|δξ|<5.356319e−9、场H1<4.220908e−9、heldH1<4.240191e−9。裸库取小仅用于同一完整raw-reference四通道误，原aux不重减；较窄GEPP集合另列。
+- **已证明 [真实径向场列消去和原phase](notes/2026-12-09-e68bc6c3-R632-radial-column-elimination-and-the-original-phase.md)** 21df1fb5。ψ=aχ+eφ的完整lowfield列在4-port高Schur精确消去，保phase后剩b=−aℓ_A(1)；原N_Acψ、非线性余和moving-test不删。最新δξ用于原线性phase界3.648057e−11，不能代入heldH1数。
+- **已证明 [保每个非零中间阶的北相对增量](notes/2026-12-09-e68bc6c3-R624-all-nonzero-northern-relative-increment.md)** cb4d7d75，源a08f573f，root/global各独跑19精确有理门全过。β=.499插值和双角saw控制实际全U/两缝，外两端fractional总<620、中间普通mass<2.312。全非零P中观察J2^28/30/32，原压后增量ΠE[−iΣ(K−I)]EΠ实部负余>.4558/1.0758/1.5408，真逆<2.195/.930/.650。包括全部非零低阶返回；全K+I、两个零模、实际换叶和边界匹配不由此替代。
