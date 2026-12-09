@@ -1,31 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "771d83c347e6a53f88a9cbd74aeeb415c81ec114",
+  "reviewed_commit": "edbbf71a449b6e5d6a29764309b57d7c11c13120",
   "supplements": [
     {
       "number": 1562,
-      "source": "notes/2026-12-09-a-norm-seven-involution-carrying-the-thirteen-neighbor-measures-to-the-native-quadratic-row.md",
-      "source_blob": "5832a5775e02fe0e5ae78b56b788dfce3c298c2e",
+      "source": "notes/2026-12-09-recovering-the-complete-native-ordinary-measure-from-three-norm-one-shells.md",
+      "source_blob": "0e7926a2baa7bdc769d1d928001e35dff53227ac",
       "result": "results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md",
-      "title": "The norm-seven involution and a spherical-seven return to the original quadratic reading",
-      "summary": "真实十三邻居有限置换给两个群环单位，将非零mass邻居的指定Möbius读数送回原二阶；完整七Hecke方程进一步恢复七处spherical输入并保留旧3、5与单位指示。仍须该混合log²核的独立非零。"
-    },
-    {
-      "number": 1561,
-      "source": "notes/2026-12-09-exact-fixed-prime-denominator-lattices-of-the-original-first-and-sixth-euler-kernels.md",
-      "source_blob": "ff25186147ffae2491743dc62a5497c6a42f684b",
-      "result": "results/R1561-the-analytic-tail-and-integral-frame-of-the-original-euler-kernels.md",
-      "title": "Exact fixed-prime Smith lattices of the original first and sixth Euler kernels",
-      "summary": "Actions由完整degree90原多项式与Gauss变元重建56个有理Hankel矩阵，给p=17,19,23,31、m≤48的精确Smith证书；第六核有第一极圆之外的真实负因子。有限数据不代替同一非零行列式的全p渐近估计。"
-    },
-    {
-      "number": 1562,
-      "source": "notes/2026-12-09-the-norm-one-logarithm-in-the-original-ordinary-sphere-and-its-fixed-norm-nineteen-coefficient.md",
-      "source_blob": "1b9fda6bfe13536194d557eefad0ebd26ae5fb2f",
-      "result": "results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md",
-      "title": "The true norm-one kernel on the original sphere and its fixed nonzero norm-nineteen shell",
-      "summary": "原p²壳精确分解为p²、p范数一对数平方及显式径向余项；真实N19两旧轨道证同一anti核固定log²非零。固定weight6 K₂及divided U_p K_{p−3}精确读取余项，未将模p身份擅自提升或固定19壳代作移动p壳。"
+      "title": "The complete native ordinary measure from three true norm-one shells",
+      "summary": "保留全部π与共轭右公因子和old normal ray，给每个有限Γ_s的精确三壳群环身份；原二阶在每深度径向余项全部消去，n=2首digit只由p²、p³两壳读取，α−1的单位性由真实3挠点校准。仍须移动壳差非零。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1563,
+      "source": "notes/2026-12-09-a-fixed-rational-matrix-of-binomial-returns-to-the-original-signed-derivative.md",
+      "source_blob": "64000ca5449bcd57aa5260e3f6c233d854b2f791",
+      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
+      "title": "Fixed rational binomial returns and exact Smith lattices of the original signed derivative",
+      "summary": "同degree360真有理reference将原signed导数写成固定Q矩阵H_{k,a}的native列极限；付完整Stirling精度、真正Smith=min(k,ℓ)、任意指定行/列比例的共同比例几乎处处非零，以及同一整数det跨p的真实rank1扣除和全部列分母。尚缺能强迫无穷原点非零的高度比较。"
+    }
+  ]
 }
