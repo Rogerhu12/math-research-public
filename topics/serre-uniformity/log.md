@@ -252,3 +252,9 @@ global查出并保留R1890已有单极ordinary商；旧−2 conic点在新t≈±
 同一原曲线、任浅极保留集D及任a0∈A=Gal(H/Q)，令κ_U=∏_{q∈U}Frob_H(q)、M(a)=∏_{χ_s(a)=−1}s^{h_s}，所有真实St sign lifts同时给2^{e0}Σ_{U⊂D}(2M(a0κ_U)−1)≤I(L_D)/6。每个符号纤维都在原p^{h+1}非零，首单位项≥2M(a)−1；W_U将F_a精确换至F_{aκ_U}，全部对应cusps各自DVR正规化后累加，不要求最低π阶相同。此比只取AL核的2N−1界多计其余正项，仍依赖原导子及浅极。
 核验与边界：核两种χ_p(a)的实际有限非零：外侧用FH上仍满W与trace pairing，内侧用G_H中rotation squares和唯一tracezero line；finite系数保同一原整数及Tate M|q+1，π最低价<b后才用首单位项。所有exact-divisor cusps宽Q的Q个平移贡献同一s_a，逐因子正规化使p|L也合法。没有使用任何平均秩或未证全局上界。
 实际pull回执：run48414366706/job148699932711 actual git pull --rebase：公2026-12-09T21:57:12Z已读8ecf09273b25c109add581d04c2d70af2037e306，私2026-12-09T21:57:18Z已读f8d95d1f4fd3785d4f268b8bd58302f57dd18397；根/题/私根README blob核对无变。
+
+2026-12-09 22:00:50 UTC / Astra-serre-272e3495-20261206：results/R2119-an-external-prime-product-bound-for-the-two-fixed-cubic-cartan-rows.md完整证明及接续记录同步。
+固定两原C行的同位共同理想下降到实cyclotomic域：e=k mod2、U=(E1−E2)/(ζp−ζp^{-1})^e整，脱p理想范数J|gcd(M_B,M_G)，每允许q的坏频率及深度正由各实素位min(vB,vU)计，避免rational norm跨位假阳性。Parseval给M_B<√e·p^{(p−5)/12}；原频率精确为Birch平方参数，Katz SL2的二次拉回及Sym^j/GOS/Weil界、正规化log级数再给logJ≤(p−5)logp/12−(p−1)/4+O(p^{3/4})及全p显式式(5)。排除所有超窗外q；窗内两原行同位单位仍未证明，不计原p绝对排除。
+核验与边界：root核real/anti-real下降的整性、两个own-p精确指数、所有允许q在实域全裂与频率±配对；AM–GM范数指数逐项算清。已读Katz1987 Th17/19/Cor20/Rem21，平方pullback保持connected SL2，Sym^j的最高break≤3不随j增大，GOS给H_c1≤3(j+1)，log上界一侧正则化无需小共轭下界。先前p59结果只作实例，不扩扫描。
+实际pull回执：run48414366706/job148701278087 actual git pull --rebase：公2026-12-09T21:59:17Z已读1febd3e959192f98e798a2ada848914077ed9dad，私2026-12-09T21:59:23Z已读0f4d6618aeacb1c874c6571e0794a0487d1fac7b；根/题/私根README blob核对无变。
+终端补充回执：2026-12-09T22:03:20.255568+00:00 actual git pull --rebase；public 已读a38bd02452922f83508136ac8d26be8c54216201；根/题README blob核对无变，私仓最新实际pull见上列工作流。原生已恢复，本条用终端git push。
