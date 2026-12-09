@@ -1,0 +1,77 @@
+name: Larger 6b811939 complete native budgets
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-native-6b811939-20261209]
+    paths: [.github/workflows/larger-6b811939-complete-native-budgets.yml]
+permissions:
+  contents: read
+concurrency:
+  group: larger-6b811939-native-complete
+  cancel-in-progress: false
+jobs:
+  calculate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [flat-original, flat-relative, sp-average]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_NATIVE_CASE: ${{ matrix.case }}
+    steps:
+      - name: Pull rules and execute the unchanged full scientific budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_RULE_WORK="$RUNNER_TEMP/larger-native-rules"
+          git clone --quiet --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_RULE_WORK"
+          cd "$LARGER_RULE_WORK"
+          until git pull --rebase origin main; do sleep 10; done
+          printf 'NATIVE_READ_HEAD '
+          git rev-parse origin/main
+          printf 'NATIVE_READ_UTC '
+          date -u '+%Y-%m-%dT%H:%M:%SZ'
+          git diff 399122ec09e684825d76d850988b2650ded6e9c2 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          python3 - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess,time,urllib.request
+          plan=json.loads(r'''{"flat-original":{"packages":[["a74b31139dcff5e51bd51a137228a6034a02829a",15965,null]],"entry":"jackson_complete_flat_pole_case.js","control":false},"flat-relative":{"packages":[["65a79432f35a9ebcbe3c691e5f3b7983fc4d02d8",16101,null]],"entry":"jackson_relative_flat_pole_case.js","control":false},"sp-average":{"packages":[["439f0651d26878e1a27870a69ccd3ef81aaf4b24",12150,null],["9beb2f595982f9bb993553985ebe1bfd769233f1",12360,null],["299c308a579b1718f5ac719686911f0ce532dc91",41645,null],["49c95534152225b65f4366efe5d3d360430a9be5",32692,null],["1f8f5073d3fd0945d8caf2f18fd6fe27c3ee57c5",26770,null],["a58721784bd62320e1859a6512808cb9066fbb35",30512,null],["dd0e26b3249ba31aa20176a48ea2e43e2a7ce830",22522,null],["ff38927358dc82548989fb941a88929533cf6a21",7960,null],["fd4896a1c44904b1eb24fe5ec3ad8d91155a36a4",10501,null],["d92c68639d3ad4f8b39cc44f9d7ac801cad7e14b",21430,null],["fa7aea7dda76c6f329e8565c780887a9a6dc98eb",31114,null],["31f49469d7c4b406e8e53ea9e7f54f4dd435752c",25506,null],["9234aeb605d1fe4b9f49a2b7ee493289f5a0f4d9",14370,null],["46c055dc096d024150e31801246668652ae68a8c",28119,null],["7bb47f898940cc15459f5f3d89eec15f53b9bd11",53707,null],["9ebe2a3e04f3e0006458d8adaba347d7372f49e4",24692,["c2_spatial_waist_registered_average.js"]],["6dbc01dbb3b52e54227b667f3a91101567044ef2",4925,["c2_spatial_waist_registered_average_case.js"]]],"entry":"c2_spatial_waist_registered_average_case.js","control":true}}''')[os.environ["LARGER_NATIVE_CASE"]]
+          root=pathlib.Path(os.environ["RUNNER_TEMP"],"larger-native-science")
+          root.mkdir(parents=True,exist_ok=True)
+          def blob(sha,n):
+              assert 0<n<100000
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+sha,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for attempt in range(8):
+                  try:
+                      with urllib.request.urlopen(req,timeout=60) as response: obj=json.load(response)
+                      assert obj["size"]==n and obj["encoding"]=="base64"
+                      body=base64.b64decode(obj["content"])
+                      assert len(body)==n and hashlib.sha1(("blob "+str(n)+"\0").encode()+body).hexdigest()==sha
+                      return body
+                  except Exception:
+                      if attempt==7:raise
+                      time.sleep(min(30,2**attempt))
+          for sha,n,selected in plan["packages"]:
+              package=json.loads(blob(sha,n))
+              for name,source in package["files"].items():
+                  if selected is not None and name not in selected:continue
+                  if not name.endswith(".js"):continue
+                  p=root/name
+                  assert not pathlib.PurePath(name).is_absolute() and ".." not in pathlib.PurePath(name).parts
+                  assert isinstance(source,str) and len(source.encode())<100000
+                  p.parent.mkdir(parents=True,exist_ok=True)
+                  p.write_text(source)
+              print("PURE_SOURCE",sha,n,flush=True)
+          args=["node",plan["entry"]]
+          if plan["control"]:
+              (root/"CONTROL.json").write_bytes(blob("7495004dc5de6fb997c3d194d0a11fac1e899d1c",17591))
+              args.append("CONTROL.json")
+          print("ORIGINAL_COMMAND",*args,flush=True)
+          subprocess.run(args,cwd=root,check=True)
+          print("ORIGINAL_BUDGET_TERMINAL",os.environ["LARGER_NATIVE_CASE"],flush=True)
+          
+          PY
