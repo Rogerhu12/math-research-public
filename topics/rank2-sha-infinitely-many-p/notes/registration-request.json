@@ -1,22 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "9cadbf795ec517103c458850d9e82de3c4c5d693",
+  "reviewed_commit": "069dd761a051abdc3936de3917908edd5400b872",
   "entries": [
     {
-      "number": 1505,
-      "source": "notes/2026-12-09-two-central-hecke-values-and-a-sequence-integral-away-from-thirty-for-the-quadratic-robert-residue.md",
-      "source_blob": "ccec765774262870d9139f397022abc8e5288854",
-      "result": "results/R1505-two-primitive-central-values-and-one-rational-sequence-integral-away-from-thirty.md",
-      "title": "原中心Hecke值与仅含固定坏素分母的全权有理数列",
-      "summary": "把原水平Hodge变形逐周期实现为M_w(v)=v−w·bar(v)/A，保留完整90旧轨及真平滑子群，以二阶相消的绝对收敛格和证明每一系数为同一原中心Hecke值乘精确平滑因子。两个真正除法函数91与181配整Ramanujan向量场，分别核算Gauss–Manin的exact primitives，去掉所有额外分母素数，得到全n的I_n∈Z[1/30]。原E[δ]实结构固定有理归一；Wilson阶乘块与原惯Euler因子给I_(p+1)、I_(2p+2)都被p²整除，且s_p=0恰当I_(2p+2)−8a_p²I_(p+1)模p³非零。仍需原组合的无穷研究素数非零。"
-    },
-    {
-      "number": 1506,
-      "source": "notes/2026-12-09-the-full-horizontal-reduction-and-its-characteristic-zero-determinants-for-the-first-robert-residue.md",
-      "source_blob": "60b22aa500dcfc9fe198e19171be07bff1d81636",
-      "result": "results/R1506-the-complete-horizontal-reduction-and-its-original-quadratic-residue.md",
-      "title": "原水平展开的全阶约化与同一二次首导的固定行列式",
-      "summary": "逐个单双步组合证明完整GH坐标在x=u^(p+1)/p上整，约化精确为L0=1−x、L1=1。原全角投影的正式反演给每个m≥1的p^(m−2)h_(m(p+1))整性及完整闭式，保留m+pm的全部Lucas/Kummer进位。m<p时归一系数为同一A、B的仿射列，B正是原Robert单位判据；因此固定特征零K_n=3h_(2n)²−4h_nh_(3n)在n=p+1处为单位恰当原二次首导为单位，更一般有精确3m⁴a_p^(8m)B²剩余。原全scaled函数的三阶极与B非零相同，尚未证明这些研究素数无穷。"
+      "number": 1507,
+      "source": "notes/2026-12-09-a-fixed-derivative-sequence-and-a-noncentral-critical-value-bound-for-the-curve-with-coefficient-225.md",
+      "source_blob": "fb590899ebef454a238820dd47e33b323d29df69",
+      "result": "results/R1507-a-fixed-rational-derivative-sequence-bounding-the-whole-usual-selmer-group.md",
+      "title": "固定有理导数数列与完整通常Selmer群的非中心临界值上界",
+      "summary": "对原曲线 $y^2=x^3+225$ 的全部648个原导子90标点，独立构造非中心临界值 $V_{p,j}$ 及整局部泛函，逐项保留平滑、原Euler因子与共轭CM作用。依据已出版Kataoka–Sano的basic-element定理核完所有假设，直接用真实全局自由复形与局部末行的余子式矩阵，证明 $2a+\\log_p\\#\\Sha[p^a]\\le v_p(V_{p,j})$（$p^{a-1}\\mid j$），不预设Sha有限。固定整导子递推给 $J_m\\in\\mathbf Z[1/30]$；精确首值 $V_{p,1}=\\delta J_p/(2u(p-1)!)$，故惯素数 $p>11$ 上 $v_p(J_p)\\le3$ 蕴含整个通常 $\\Sha[p^\\infty]=0$。每个 $J_p$ 非零且被 $p^2$ 整除；仍须证明 $p^4\\nmid J_p$ 在无穷多个研究素数成立。"
     }
   ]
 }
