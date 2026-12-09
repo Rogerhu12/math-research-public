@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-Γ20第60静球已证reach≥1.01及D<10.099882590。修订真边的负K带两侧各1/64的全部有序法球已证。[真负带法管](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。在宽带第87静球上释放夹持径规及8列世界场，4个接受步使独立log峰.1508764降至.1464502，细焦.9999883、有限球比.995757，尚欠该物连续管与1ppm。另一单极实体经注册逆图及逐角三维端点方程已有7个真实步，后13步的独立回放在跑。整Cartesian极架返回的独立姿态散幅.0407895、点散度半径.0703334，仍须修实体。[单极与全张量](results/R940-the-corrected-gamma20-rim-and-one-flat-pole-are-joined-by-a-smooth-unit-tangent-endpoint-equation-at-every-cap-angle.md)；[全极架与实际四步](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。
+Γ20第60静球已证reach≥1.01及D<10.099882590。修订真边的负K带两侧各1/64的全部有序法球已证。[真负带法管](./results/R940-the-opposite-offsets-of-the-actual-wider-negative-annulus-admit-a-full-angular-near-proof-and-an-integer-far-pair-test.md)。在宽带第87静球上释放夹持径规及8列世界场，4个接受步使独立log峰.1508764降至.1464502，细焦.9999883、有限球比.995757，尚欠该物连续管与1ppm。另一单极实体经注册逆图及逐角三维端点方程已有7个真实步，后13步已逐值恢复，独立焦1.09030、球比1.05481。整Cartesian极架返回的独立姿态散幅.0407895、点散度半径.0703334，仍须修实体。[单极与全张量](results/R940-the-corrected-gamma20-rim-and-one-flat-pole-are-joined-by-a-smooth-unit-tangent-endpoint-equation-at-every-cap-angle.md)；[全极架与实际四步](results/R940-a-single-parallel-world-direction-tests-the-complete-corrected-disk-even-across-vertical-tangencies.md)。
 
 
 ## D cap　Bour闭环的全局共同度量
