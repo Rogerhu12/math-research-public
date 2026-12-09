@@ -413,3 +413,5 @@ C：48226087669/J148038020574/art16249135802 的121真时三步已[落完整终�
 bbd03b50的目标whole-true-hard-region-diameter工作流未产生任何目标run/job；重复状态读只见无关旧invalid工作流48239864846，不能把它当本次科学失败或完成。其他已注册新native继续正常。现宿主已在main，更新同一精确cfg路径作唯一激活；恢复器先查bbd原触发，若目标run意外出现即拒绝重复科学。数学源、已付缓存、物形和参数均不变；原新半径计算仍为0次，待本次实际返回。
 
 - 2026-12-09 06:05 UTC. Actual runs `48238075020`, `48239701513`, `48239261905` and `48240274716` give the nine-step registered state, intrinsic disk obstruction, four true ambient updates, and rigorous endpoint motion on that updated world. [Complete physical receipt](results/R940-four-world-and-comparison-tensor-steps-on-the-registered-torus-preserve-both-material-signs-and-improve-the-independent-metric-and-character.md).
+
+- 2026-12-09 06:04 UTC. Physical torus 48234142864 on 241 true phases and 2125 materials. Independent material 1829 has sampled focal ratio 1.003710 at 1/6; material 1724 forces finite-table epsilon above 0.14184412269. Run 48236667424, artifact 16254621806. [Full audit](results/R940-a-second-spatial-lattice-finds-a-new-focal-violation-and-a-larger-common-metric-floor-on-the-actual-241-phase-torus.md).
