@@ -54,3 +54,18 @@ root已读完整正式、实际join及真正三槽恒等，确认7Gauss的最高
 同场K/双余轻核source98a0f91922ae2b74f37ec92efc17ed37e59bd51b（21689B），题外wf2dbcb479c7919aaa610636e58850042a54062a43（8687B）。首两half读转置时body变量被标量覆盖，仅consumer失败，原源和原大工件未改。bfd92d171922c4fc819bf48bda347e71d65cbb45修正名称并真合2032共享node，净1392B/source总23081，blobcca5576e5bb37df462ee006f41af761ed007de96。
 只续run48369882676两个失败half及join，全部成功；j148543072086/art16318390729，ZIP6fb7adcf398020a06655ae3bf96c6c34464940efe74616b90cc5a33f7a00729b，JSON632f48b7bbe35560818b76a4ab2a723dcaac8af4dd0effdb8f6763c154bec680。共享点为同向cos下同一个物理2032，source signed及两质量先合，真两外cut保；不能把自由切的两通量各当体残。
 完整旧ρ普通两ray上价77.99290/106.19648，纯导Z .000605861/.000668401（未归一）；K′两区间[-.000772858,.001174499]/[-.007421080,.004485064]仍过零，未获新S。大上界不是无解。amp实际改读完整P6共同W中被旧nodal分离价丢掉的径差：保355个全4119节点SPD链和五bubble径能量、真实signed载及正残差。若最终Z主导才构造同源实体Z补场，原物理列/gauges/phase/强恢复都须再价。
+
+
+## 2026-12-09 18:40：第二次CAS和额度恢复后的实际拉取
+
+18:22 amp的新完整P6-Riesz源f5a6774cd815418ba84dc9d05fe2751458f6dcd2已成，第二笔题外wf被外部main CAS409拒绝（期望f5a6774c，实际25e0c3db2b6bc72eccc595f66901d0ff9b9fae97）。所有突变立即停止。18:23:51共享API额度403；root18:25:44实际触发pure仍403，18:29:07退避读仍403，18:35:02单探恢复。数学推导和后台48片/全Q计算始终继续。
+
+root随后实际触发pure48227060959/job148559434178，**18:35:23.642158Z** git pull --rebase到 **18f565f8f469e3642093e89ab346b8aa0e3c7b45**。root、amp、matching均亲读根b9484a599d60e395cafa7258690df32bca330fc2/题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12原同；没有把CAS前18:05或恢复探针当本次actualpull。amp仅续wf4065e786a255f5be2aede6bdee4fa803a4bdded4（题外7302B）成功，run48375851391真正运行。源12270B只读旧4119和四新场，真实五泡/4120节点共同P6能量与全原残差齐，不重PDE。
+
+18:35:25.834217实计完整topic tree **1d2a9fc0d1765a8f72a1502803d1d9ca34b9e4d8**，18592文件、199756970B/余243030B。这个数已包括f5a6774c及此前全Q source26a96bca；后写matching source11656B、root新证明15126B和状态增量另计。
+
+root[全弱测试、内部跳与局部精确dual](2026-12-09-e68bc6c3-R633-the-whole-weak-test-and-its-local-radial-dual.md) **7780f2e58314b59ce200ca7acdeb759dd91e7f32** 已推，15126B。原q的a qττ和所有a[qτ]在同一分布作用中，Ca投影后它们的return严格零，实际弱荷仍完整含这些项；剩角返可按已知q单边定价，不需未知h的角尾。native符号ε=±1和potential V明确保留。第一项d p·∇q仍通常跳，不能由此冒充H−1合法测试。原真实节点累primitive/五泡/P5⊥合成精确纯径dual，root用BigInt有理对2..8非均匀元7组真Dirichlet链独立检验FᵀK⁻¹F=Σh(A−Abar)²完全相同。matching核两符号/原角mass。尚不声称实际局部弱源价或uniform非线性球。
+
+matching完整4×4状态消费源f3bc872e93f99e597ee9ccf48b8e566f40d34fbd（11656B），题外wfbf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b（3236B）已成，实际run48375981939成功。其18:37:11.525132732Z@bf61c8c32aa9af96ea0e01f7a85dfe066dbf8e5b/job148560696652由matching亲读双原README。原全两q完整弱余含4118跳/metric/帽，归一<7.441841e−15/7.226433e−15；仍超过两原源约2.6e−18，只是严格上价，不能宣告无解。原局部F项仍旧H1更紧，没有将新joint强行报成改善。
+
+global原Q32/两σ单臂实run48372981785/job148549978540已成，actual18:22:24.819959Z@025d44d35ea36edf1f331a688387b16d0fba7be0由global亲读双原README。完整Q角核范<.009268311；SS/NS/NN全遗漏<.104729376/.066119373/.010435877，合全部原130真误<.127987065/.083951754/.013509240。所有有限边行列和∞尾在内，原σ单臂0..4九维可逆不代真两端边值。正式和真实canonical端/Γ外臂继续接。root最新HANDOFF46baf36ac3424bd629ddcc9d3b819fe18247dfb4为9917B/blob2107fca53cdd645a552714f7aa04bbe071abd71b，递归保18:14旧全文。
