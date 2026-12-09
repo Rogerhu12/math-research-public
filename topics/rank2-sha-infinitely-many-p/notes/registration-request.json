@@ -1,22 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "d3911785999dbd491b81663ef377966960f43322",
+  "reviewed_commit": "277dbe54ff8a98941382cfa4f8ffdf08b18a2130",
   "supplements": [
     {
       "number": 1557,
-      "source": "notes/2026-12-09-one-fixed-even-euler-operator-detects-the-pole-lattice-change-at-both-reductions.md",
-      "source_blob": "dce6f44007592d1d1f5467dac5c03bf9b2490039",
+      "source": "notes/2026-12-09-sharp-complex-size-of-the-same-rational-near-principal-minors.md",
+      "source_blob": "080ef0aa0f0d03924d9482b9dde1fc19d33e21b9",
       "result": "results/R1557-the-full-parent-trace-and-successive-cartier-returns-of-the-original-kernel.md",
-      "title": "One fixed even Euler kernel detects both ordinary and inert pole-lattice savings",
-      "summary": "单一固定B=v⁻²(D_Z²−1)⁻⁶Y在两类研究p的同一非零near-principal矩阵给精确负格：inert 5L降至≤3L，ordinary 4L降至≤2L，总允许分母节省(3+o(1))m²。完整低阶Hurwitz块回归保留非native单位，仍未闭合全部p的分母账。"
-    },
-    {
-      "number": 1559,
-      "source": "notes/2026-12-09-a-definite-cm-point-and-the-quadratic-ordinary-coefficient-on-its-two-marked-sphere-sectors.md",
-      "source_blob": "13678063a93f5e70c1c0d3be61bc27a39ffafcdc",
-      "result": "results/R1559-fixed-boundaries-and-weight-two-readings-of-the-original-ordinary-geodesic-derivatives.md",
-      "title": "A definite CM point and the original ordinary quadratic coefficient",
-      "summary": "原K=Q√−3 CM点在definite B3有两个真标记且r_K²=(L1/L6)²/6；完整双轴Euler使其普通函数D_p准确二阶。两次有限Hecke在真正finite test columns逐项消常数和模p一阶，给原weight2 Fermat二次配对；两real inert标记处D_p=cH5H30有同一固定有理符号。"
+      "title": "Sharp complex size of the same rational primitive minors",
+      "summary": "固定行窗最大原有理minor精确满足logΔ_m=−log4·m²+o(m²)。Chebyshev节点盒的正矩行列式下界经Cauchy–Binet回同一原矩阵，不在条目换实权；两核同阶真det比的复log为o(m²)，其算术仍需支付分母det的正Smith因子。"
     }
   ],
   "entries": []
