@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-only-a-common-cubic-rotation-quotient-can-split-another-large-cartan-star**（已证明）：[完整证明](results/R2119-only-a-common-cubic-rotation-quotient-can-split-another-large-cartan-star.md)。同一原E的两个不同异常p,ℓ>37，其真实射影域交集仅Q、虚二次或S3；前两者不拆ℓ邻居，S3时恰3个等长轨、Kp=Kℓ、两素2mod3且两端e∈{3,6}。自身惯性index b∈{1,3}，局部循环塔证明b3只许3∥r+1；共同S3给bp1⇔3∥ℓ+1及对称式，排两边同时9整除。共同实二次/V4用两端quartic惯性反交换矩阵迫两Legendre符号皆+，与二次互反矛盾，未假阶4元必在指定Cartan。另5的G9/S4在任何DpM仍传递：若分轨必共享S3，其二次域Q√5实而Dp的S3子域Kp虚。小辅助7、一般添M后的大素交域、S3三轨的标记相位及独立性仍待消费。
+
 - **R2119-two-prescribed-character-values-can-be-avoided-at-every-original-pole**（已证明）：[完整证明](results/R2119-two-prescribed-character-values-can-be-avoided-at-every-original-pole.md)。任K、任非整原J的每个真浅pole、每个同一CM型，在R,S≠1且RS≠1的任两指定角色值u,v之外，必有一个真实χ同时避开两值；允许同子群或相关子群，无额外p阈。原f(t)和f(t⁻¹)=c/f(t)若被两row覆盖，互逆权四差给两对和及倒数和相等；μ_p∩μ_{2(p+1)}=1排零和/交点，迫矛盾。故任两full primary parts同时发生，ω(p+1)≤2则真primitive；每C3和C4的全部有向值亦各非空。局部谱在s_q q次幂下稳定，若3|p+1且s_q q≡−1(3)，上述primitive会同时给两个CM半轨；K=M真实pole永不满足此交换测试。任意ω的primitive、整J及全p排除仍未证明。
 
 - **R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve**（已证明）：[完整证明](results/R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve.md)。任实际非CM E/Q 若有原异常p>37，则每个辅助素数ℓ（含p）的全部循环ℓ核均为单一Q-Galois轨，故Φℓ(j(E),Y)不可约。Lemos先排有理同源及split normalizer，Zywina小素完整分类中5的index3群亦在split normalizer；13的S4三个仅存非CM j各有−13负估值，与原p整除负估值矛盾；≥17再用Furiò–Lombardo排index3。满像ℓ≥5在任可解Galois扩张仍传递（SL2完美）；满像3在原二面体D_p及D_pM仍传递（GL2(F3)二次导群Q8）。只限裸循环核，不混六根标记相位；两个非满辅助域的非二次交域及小2/3层仍可能分轨，未排这些第二向量或原全部p。
