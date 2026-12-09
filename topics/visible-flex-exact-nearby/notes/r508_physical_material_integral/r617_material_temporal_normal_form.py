@@ -267,7 +267,7 @@ def main(folder,aligned,out):
           best={str(L):min([r["bands"][str(L)]["direct"] for r in reports]+
                     [r["bands"][str(L)]["normalForm"] for r in reports
                      if r["bands"][str(L)]["normalForm"] is not None]) for L in CUTOFFS},
-          worst=numbers(diag[worst[0]]),reportSHA=sha(target)),flush=True)
+          worst=numbers(diag[worst[0]]),reportSHA=sha(target))),flush=True)
 
 
 if __name__ == "__main__":
