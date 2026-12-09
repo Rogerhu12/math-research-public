@@ -1,7 +1,7 @@
 """Carry the original position net and all five differentiated nets
 independently on the as-yet unpriced signed terminal curvature cells."""
 from pathlib import Path
-import json,subprocess
+import json,subprocess,re
 import numpy as np
 from flint import arb,ctx
 import spline,finite_cov
@@ -24,7 +24,7 @@ int main(){
  setup();ifstream in("terminal-world-bumps.txt");int k;in>>k;
  for(int i=0;i<k;i++){Bump z;double v;in>>z.kind;for(V*p:{&z.c,&z.u,&z.d})for(auto&a:*p){in>>v;a=v;}in>>v;z.h=v;in>>v;z.a=v;fields.push_back(z);}
  double plusR,minusR,weakR;in>>plusR>>minusR>>weakR;if(!in||plusR<=0||minusR<=0||weakR<=0)return 7;rp=plusR;rm=minusR;reg_radius=weakR;
- auto X=loadphase(0);ifstream f("previous/remaining-focused-terminal-cells-at-the-signed-parallel-thresholds.txt");
+ auto X=loadphase(0);ifstream f("verified-signed-terminal-root-addresses.txt");
  still.open("world/remaining-stable-jet-signed-terminal-curvature-cells.txt");int id,dep,prior,nold=0;unsigned long long code;
  while(f>>id>>dep>>code>>prior){if(id<0||id>=int(X.size())||dep<0||dep>22||!prior)return 10;
    P a=X[id];DJ z;net6(a,z.data());for(int j=0;j<dep;j++){int bit=(code>>(dep-1-j))&1,ax=j%2;DJ zl,zh;P al,ah;
@@ -47,6 +47,17 @@ def main():
  earlier=json.loads((p/'complete-terminal-parallel-regularity-across-every-actual-cell.json').read_text())
  first=earlier['previously_passed_cells'];total_cells=K.shape[1]*K.shape[2]
  if first!=22 or earlier['all_material_cells']!=total_cells or earlier['regularity_pending'] or earlier['two_signed_pending']!=3971:raise ArithmeticError('whole-terminal proof identity')
+ # The previous GCC write used a two-character C++ literal instead of LF.
+ # Recover the exact original concatenation, and replay it byte for byte.
+ raw=(p/'remaining-focused-terminal-cells-at-the-signed-parallel-thresholds.txt').read_text()
+ sep=str((ord(chr(92))<<8)+ord('n'))
+ rows=re.findall(r'(\d+) (\d+) (\d+) ([01])'+sep,raw)
+ if ''.join(' '.join(row)+sep for row in rows)!=raw or len(rows)!=3971:raise ArithmeticError(('address decoding',len(rows),raw[:100]))
+ for row in rows:
+    cell,depth,route,reg=map(int,row)
+    if not(22<=cell<total_cells and 0<=depth<=22 and 0<=route<2**depth and reg==1):raise ArithmeticError(row)
+ if len(set(rows))!=len(rows):raise ArithmeticError('duplicate address')
+ Path('verified-signed-terminal-root-addresses.txt').write_text(''.join(' '.join(row)+'\n' for row in rows))
  xs=(p/'complete-terminal-physical-integrals.txt').read_text().split()
  if int(xs[-1]):raise ArithmeticError('missing integral leaf')
  iv=lambda a,b:qa(float(a)).union(qa(float(b)))
