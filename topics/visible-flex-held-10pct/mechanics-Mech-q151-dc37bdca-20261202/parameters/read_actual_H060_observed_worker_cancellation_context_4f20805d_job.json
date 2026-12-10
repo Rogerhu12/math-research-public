@@ -1,0 +1,12 @@
+{
+  "name": "read-actual-H060-observed-worker-cancellation-context",
+  "script": "read_actual_completed_job_failure_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_actual_H060_observed_worker_cancellation_context_4f20805d.json",
+    "--plan-sha256",
+    "6331b0c9cac3bbee99dfad806ea3084ce8291590287f3be0f43f824e51fabb41",
+    "--out",
+    "{out}"
+  ]
+}

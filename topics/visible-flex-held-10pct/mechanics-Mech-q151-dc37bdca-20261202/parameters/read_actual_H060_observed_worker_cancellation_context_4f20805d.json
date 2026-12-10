@@ -1,0 +1,17 @@
+{
+  "schema": "q151-actual-completed-job-failure-context-v1",
+  "entry": [
+    "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+    "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+  ],
+  "repository": "Rogerhu12/math-research-public",
+  "jobs": [
+    {
+      "job_id": 148823174008,
+      "run_id": 48449894208,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "case": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+      "purpose": "Read the actual cancellation context after the original worker was wrapped with the registered runtime heartbeat and stack observations."
+    }
+  ]
+}

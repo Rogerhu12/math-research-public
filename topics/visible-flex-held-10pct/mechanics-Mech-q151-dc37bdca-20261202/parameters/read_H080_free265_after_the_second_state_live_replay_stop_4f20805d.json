@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+    "a807271f17a161b168a7c7a31bc4ec56b89d5a8cb148f2c80bbd2bb41c0b058a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free265_continue_two_accepted_steps_and_505_paired_tiles_4f20805d.json",
+    "7905c889a3d932d1cc8d75ff0e5aa65278eb8c03a0f3c9d8153cb9a4a5422025"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free265_continue_two_accepted_steps_and_505_paired_tiles_4f20805d_job.json",
+    "6987e738446d06dd7a9878d502e3b0b16910e7b8928d9066bdd668426855f38c"
+  ],
+  "expected_execution": [
+    48455453980,
+    148842339448,
+    "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+  ],
+  "archive": {
+    "run_id": 48455453980,
+    "job_id": 148842339448,
+    "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+    "archive_id": 16360172450,
+    "archive_name": "q151-extension-48455453980-1-H080-free265-two-accepted-steps-and-505-paired-tiles",
+    "archive_bytes": 232015769,
+    "archive_sha256": "584d51a4852fec7b5e6ef39daa5b1e92558a296775244a8c4c5b5369d9e5c808"
+  },
+  "solver_step": "failure",
+  "reader_case": "read-H080-free265-after-the-second-state-live-replay-stop"
+}

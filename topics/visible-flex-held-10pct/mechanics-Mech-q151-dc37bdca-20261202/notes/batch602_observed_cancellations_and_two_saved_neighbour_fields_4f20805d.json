@@ -1,0 +1,422 @@
+{
+  "schema": "q151-batch602-actual-stops-and-unmodified-reader-bindings-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 602,
+  "implementation_baseline": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+  "scope": "Original engineering Q0–5 only. No accepted physical result is recalculated or promoted. Original stationarity 2e-5 and adjacent relative 2% remain unchanged.",
+  "neighbours": {
+    "265": {
+      "source_run": [
+        48455453980,
+        148842339448,
+        "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+      ],
+      "archive": {
+        "run_id": 48455453980,
+        "job_id": 148842339448,
+        "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "archive_id": 16360172450,
+        "archive_name": "q151-extension-48455453980-1-H080-free265-two-accepted-steps-and-505-paired-tiles",
+        "archive_bytes": 232015769,
+        "archive_sha256": "584d51a4852fec7b5e6ef39daa5b1e92558a296775244a8c4c5b5369d9e5c808"
+      },
+      "run_manifest": {
+        "path": "results/runs/48455453980/extension-1-H080-free265-two-accepted-steps-and-505-paired-tiles/run.json",
+        "bytes": 38804,
+        "sha256": "1736e353f8659634b3744d5a2fac04882df61829f168365aa253789057747727",
+        "git_blob": "af29209b094e9ddf33d264d576309fb7d1073894",
+        "commit": "1063c70da954b8bc3b4d9a2abe34686b172f7ac2"
+      },
+      "stop": {
+        "path": "results/runs/48455453980/extension-1-H080-free265-two-accepted-steps-and-505-paired-tiles/output/H080_neighbour_coordinates_stop.json",
+        "bytes": 2465,
+        "sha256": "95fc8b9f79fd972586d1f784397f4ed686fe287f62671f7c72c28546b94b3cc4",
+        "git_blob": "f4d438d62bbb60a9de4441bc67953b1a58e262b1",
+        "commit": "1063c70da954b8bc3b4d9a2abe34686b172f7ac2"
+      },
+      "solver_step": "failure",
+      "error": "Different live physical state",
+      "actual_retained_files": [
+        {
+          "member": "search/current.json",
+          "bytes": 266,
+          "sha256": "99ed073774ac6c6a66e1ceb898b2671435fb6552bd7e5dd2841af3432393c07a"
+        },
+        {
+          "member": "search/states/d142cd2ab92ea2d2bb5468492cea10e4bf14b621e39b8e57dce3af74c129df2e.npz",
+          "bytes": 100454,
+          "npy_raw_payload_sha256": {
+            "d.npy": "6bfd7e7dbe5e5b92522ca244f4645716c3880819d4c8868358edc7b7f4be055c",
+            "gc.npy": "b828a3e3c30b6e3e136380e8dc4a5524cd70598e2ed030f4e500f6a16850713e",
+            "gd.npy": "287cdc3a2287cadc709e848c4528a42c7ea503a8a70357a8dcdc31cb5fcb7b1d",
+            "gs.npy": "fca7300b8d9a39f1857f6a8e1d9e8f93c17b07f28c9292a6664f5a53bd84c94f",
+            "metadata.npy": "e2d9429b653d799b841333069fdc943868154e8052775c81f8ec797964b0685c",
+            "physical.npy": "c674fb576a3361eb4e4559dfd276536c4f325187b2995313f28e154bf052b9c9",
+            "travel.npy": "db0f6db2d7bb7da011bbe1fff49eac798ba6ef5e1bacc0e75b86c29197349da8",
+            "x.npy": "e494066c78f34f7f870eb807bab1c592ec052c884a72f52ba59c0612b63df196"
+          },
+          "sha256": "d142cd2ab92ea2d2bb5468492cea10e4bf14b621e39b8e57dce3af74c129df2e"
+        },
+        {
+          "member": "search/directions/2.npz",
+          "bytes": 48355,
+          "npy_raw_payload_sha256": {
+            "delta.npy": "bc29d89991ab56bc627fdc25091d0697fe149763a01560261649895f3cf76a2d",
+            "displacement.npy": "3d045a02d1bb0fd36cc1c91ad2939007fe04ce3adedeeb4bd18b2cfee04d250c",
+            "metadata.npy": "d30cd7a9f71af51d6db865d3bbf4e6c9c099804fca046e4822c31e9c980ce28f"
+          },
+          "sha256": "ea6b400ccc359f7a4976ac2b8d45b144281203f7de3810e88c80ceb9258fcd42"
+        },
+        {
+          "member": "search/step_0002/group_000/work.npz",
+          "bytes": 51046,
+          "npy_raw_payload_sha256": {
+            "G.npy": "ad93160cee034ec05f4fbf1e12953bb0e465eb59025066e26fd60715cabe280e",
+            "U.npy": "728cc3faa32a30241fab7db8d78bbe20790288cfe303c472395816ebdc19bccc",
+            "area.npy": "ba564479ec8a89dddd9f7819569d4b550c3eb9f9b3a91a58bcd5d3e86c94ec47",
+            "hi.npy": "b31893a1b2fffeda9e0b36714d01efe7c22132117da0f41f1636998f12365178",
+            "lo.npy": "625fd0b69edf5b21023b2bb14d3882b5eebc927f81a981c99e699f8b132859c6",
+            "metadata.npy": "4ca25e2457789fb1101c2b8f764152ccd47ec7ee8b4aed2ba6daf4c3e502c853",
+            "valid.npy": "9dcf97a184f32623d11a73124ceb99a5709b083721e878a16d78f596718ba7b2",
+            "work.npy": "be04d386c8bcf27f10d4ab43a95e8e2ac56cf883cd6996a867daf00757ffa3f0"
+          },
+          "sha256": "ed48b09351fef26e6d8aca554c28efe06a3ea430d24748140690eb118325caf1"
+        }
+      ],
+      "last_received_accepted_steps": 2,
+      "pending_original_paired_tiles": {
+        "done": 505,
+        "total": 4436
+      },
+      "new_accepted_field_available": false,
+      "interpretation": "The failure is the original joint live-state guard. Which physical component differs is not yet measured. Original current state, direction and pending material file identities remain unchanged.",
+      "readback_parameter": {
+        "path": "parameters/read_H080_free265_after_the_second_state_live_replay_stop_4f20805d.json",
+        "bytes": 1256,
+        "sha256": "2c0d1179f736152ce4eb29aef41bda68873fe1201fdbcbf475582cad9ac57672",
+        "git_blob": "fcbfe97e65113bc17128bcfeabfb0617eef67acf"
+      }
+    },
+    "275": {
+      "source_run": [
+        48453119715,
+        148834172903,
+        "6b58ae4dd2819ee2cec182003eb886f0ae9133cf"
+      ],
+      "archive": {
+        "run_id": 48453119715,
+        "job_id": 148834172903,
+        "source_commit": "6b58ae4dd2819ee2cec182003eb886f0ae9133cf",
+        "archive_id": 16358338853,
+        "archive_name": "q151-extension-48453119715-1-H080-free275-two-accepted-steps-and-3827-paired-tiles",
+        "archive_bytes": 231472507,
+        "archive_sha256": "ab3d2aaf6ef5c509d2a7144cc18c7bb89a1cf7da64235ed525078a76121adcbd"
+      },
+      "run_manifest": {
+        "path": "results/runs/48453119715/extension-1-H080-free275-two-accepted-steps-and-3827-paired-tiles/run.json",
+        "bytes": 37137,
+        "sha256": "0d7b1ffe17e39e2b91e90a7fad13c8672cab349ae7eaeeec6c144459243396a7",
+        "git_blob": "edb8ab5a73543719b6bb5323609b5c64334c3f04",
+        "commit": "1c76268ba562a2ec83b420ca94b66123eded3063"
+      },
+      "stop": {
+        "path": "results/runs/48453119715/extension-1-H080-free275-two-accepted-steps-and-3827-paired-tiles/output/H080_neighbour_coordinates_stop.json",
+        "bytes": 2465,
+        "sha256": "95fc8b9f79fd972586d1f784397f4ed686fe287f62671f7c72c28546b94b3cc4",
+        "git_blob": "f4d438d62bbb60a9de4441bc67953b1a58e262b1",
+        "commit": "1c76268ba562a2ec83b420ca94b66123eded3063"
+      },
+      "solver_step": "failure",
+      "error": "Different live physical state",
+      "actual_retained_files": [
+        {
+          "member": "search/current.json",
+          "bytes": 266,
+          "sha256": "bf77407dfe9e7cde5ef0b7fce2a8645c7b0650f2e9b90c3d8e2d667911bb7dbe"
+        },
+        {
+          "member": "search/states/68d6bf08cbea3ee7d3aa8bdce5388aef2300eca21c02ef4d75ddb25c777f3727.npz",
+          "bytes": 100339,
+          "npy_raw_payload_sha256": {
+            "d.npy": "42e242d2fb9c4fd49ea86f8a574aaf3fad2699042b746833319623352996056b",
+            "gc.npy": "4e75ec883ed058ae040d3f174d6c9987b2aa340d0c1733c4b0db8d076d3e3651",
+            "gd.npy": "301aa143b1e27db9026b931d96167c58b1e66fb42acedcaa73bee6789da23f34",
+            "gs.npy": "4320abe8aef95b8d92d582c0faf98dc9d9284c880a3bedd75cbb7b8af8383f35",
+            "metadata.npy": "7c8108384d7b005bc5ade3a5cdc70565f206ed9731fa200271dac63660c13b64",
+            "physical.npy": "08cf113ea3a6949fd2d8fd62d85752c907ba0ade773e04c6aa9f8d1428d881e8",
+            "travel.npy": "8f0e823b1b9caf5e549fb5e0d4d0baa78a5b611086f081cb50e09cd068d17c71",
+            "x.npy": "b56fe64e99f17e1cfb7e63f45e5a6c05af89fadf39141484d118f6eee833c9cc"
+          },
+          "sha256": "68d6bf08cbea3ee7d3aa8bdce5388aef2300eca21c02ef4d75ddb25c777f3727"
+        },
+        {
+          "member": "search/directions/2.npz",
+          "bytes": 48594,
+          "npy_raw_payload_sha256": {
+            "delta.npy": "7172b0fd498fe17154ecb5cf8a7dc4530a8f554371ba878b1e844dbe78b64ac7",
+            "displacement.npy": "bb8188786dd02f465537f3cb9b927897fbd0924ba792a1ae8672688ce9279a18",
+            "metadata.npy": "0967b9eaf8fc913891ed27e60cec7f19ef40c8bcf74101a7744bb56abc850f7b"
+          },
+          "sha256": "b373ab1b62891cd548751edf708590f861dcf7086ce3d2f6199a9698c7a230b1"
+        },
+        {
+          "member": "search/step_0002/group_000/work.npz",
+          "bytes": 50829,
+          "npy_raw_payload_sha256": {
+            "G.npy": "c0aa68a9ac1c93aefecf937ef4d5b4382caca1912b7b33944bcb18fc1d8a38ef",
+            "U.npy": "37b1367d1dd9bc3ebb5cb981f03001be1d36be695ece10ff93e8e6adf92e5859",
+            "area.npy": "7ba502b0210026e7bcb7dc1869d7bac01985a935b2af253adea423f302af3d33",
+            "hi.npy": "d13eb340a448e4ee75686cd2bea5eb99e1800f6ae88a0695c37b7f5244ce38c7",
+            "lo.npy": "75bf62df2a3080c7be7e6e1542d00b512b83344b5626ca5b92aca0a7e3db57fe",
+            "metadata.npy": "79de97b008c4eb395816b513648e8428ca8d16d298dc3a1cd5e4fbc9125df836",
+            "valid.npy": "9dcf97a184f32623d11a73124ceb99a5709b083721e878a16d78f596718ba7b2",
+            "work.npy": "eb72b297a492c71b0b19fff867cff8b01a14cced1d6aba5ecfc33a8cf43c10f5"
+          },
+          "sha256": "9b0a3753ffbacb753693e9049c2b45b98aab8a21a8780d924349d8744434adc4"
+        }
+      ],
+      "last_received_accepted_steps": 2,
+      "pending_original_paired_tiles": {
+        "done": 3827,
+        "total": 4436
+      },
+      "new_accepted_field_available": false,
+      "interpretation": "The failure is the original joint live-state guard. Which physical component differs is not yet measured. Original current state, direction and pending material file identities remain unchanged.",
+      "readback_parameter": {
+        "path": "parameters/read_H080_free275_after_the_second_state_live_replay_stop_4f20805d.json",
+        "bytes": 1259,
+        "sha256": "9b8b8eb3a3bedcf6909a307318d5d3caa0b897c94cf98868f2dbd27bb7858919",
+        "git_blob": "4e2f20e6ef2f174fa7a5a884926c8e0679597436"
+      }
+    }
+  },
+  "H060": {
+    "run_id": 48449894208,
+    "job_id": 148823174008,
+    "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+    "observed_utc": "2026-12-10T02:51:24Z",
+    "solver_step": "cancelled",
+    "array_upload": "skipped",
+    "record_hashes": "skipped",
+    "publication": "skipped",
+    "cause": null,
+    "reason_for_null": "The actual third cancellation log has not been received. Prior two runner shutdowns and elapsed time do not identify this cause.",
+    "readback_entry": {
+      "path": "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+      "bytes": 6967,
+      "sha256": "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80",
+      "git_blob": "e71cd3a65bdbd506b3db3c6f0a786948bfef9e99",
+      "commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+    },
+    "readback_plan": {
+      "path": "parameters/read_actual_H060_observed_worker_cancellation_context_4f20805d.json",
+      "bytes": 657,
+      "sha256": "6331b0c9cac3bbee99dfad806ea3084ce8291590287f3be0f43f824e51fabb41",
+      "git_blob": "a415dd3658415fa918bc0dc0ddfc6832a4556390"
+    },
+    "last_received_field": "Original 4197 stationary field embedded into 4221; no new accepted 4221 field has been received.",
+    "changes_to_numerical_worker": false
+  },
+  "H080_return310": {
+    "run_id": 48455453980,
+    "job_id": 148842339503,
+    "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+    "stop": {
+      "path": "results/runs/48455453980/extension-1-H080-return310-continue-588-field-with-preserved-M20-frame-and-phase/output/H080_return310_preserved_M20_frame_outer_stop.json",
+      "bytes": 6483,
+      "sha256": "dbd3b5c8f344e0acc3c0edaca33433fdcaf6021ad8e7a72c2c7d1003ba75a292",
+      "git_blob": "57ceae2b92d4d87b81e7855a31d92ff129a0ed04",
+      "commit": "1063c70da954b8bc3b4d9a2abe34686b172f7ac2"
+    },
+    "missing_original_archive_id": 15909118458,
+    "actual_consumer_suffix": "replay_grid/retained_inputs/parent_inputs/source158",
+    "prior_geometry_original_archive_id": 15857421710,
+    "prior_geometry_delivery": "Recorded as successful in the actual run manifest; this is not the previous geometry retrieval failure.",
+    "archive": {
+      "id": 16358973191,
+      "bytes": 5085030,
+      "sha256": "43d7ad2f200b0c27fa8fa19746f634e29731e0624a3261481bd545c3cffdf480"
+    },
+    "last_accepted_steps": 13,
+    "last_pending_tiles": 1172,
+    "last_pending_total": 2218,
+    "new_field_received": false
+  },
+  "remaining_active_jobs": [
+    {
+      "run": 48419879908,
+      "job": 148718044349,
+      "case": "H020 soft/free295",
+      "observed_utc": "2026-12-10T03:03:01Z",
+      "step7": "in_progress"
+    },
+    {
+      "run": 48449894208,
+      "job": 148823174038,
+      "case": "H080 fixed/free50",
+      "observed_utc": "2026-12-10T02:51:24Z",
+      "step7": "in_progress"
+    },
+    {
+      "run": 48449894208,
+      "job": 148823173966,
+      "case": "H080 soft/sync90 657",
+      "observed_utc": "2026-12-10T02:58:35Z",
+      "step7": "in_progress"
+    },
+    {
+      "run": 48455453980,
+      "job": 148842339440,
+      "case": "H040 fixed/sync return105",
+      "observed_utc": "2026-12-10T02:58:26Z",
+      "step7": "in_progress"
+    },
+    {
+      "run": 48455453980,
+      "job": 148842339449,
+      "case": "H040 soft/free270",
+      "observed_utc": "2026-12-10T02:58:26Z",
+      "step7": "in_progress"
+    }
+  ],
+  "rules": {
+    "refresh": "R55",
+    "run_id": 48435283307,
+    "job_id": 148847208337,
+    "attempt": 5,
+    "receipt": {
+      "path": "results/runs/48435283307/extension-5-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "4e1698879f29925183c5a13b53fe7e60771283c947cc9f8381fed0ae29e2aa19",
+      "git_blob": "c9c7b69b0c7c5eaf65efc18355e8abbe8498c0a0",
+      "commit": "8df279e4acc791b3d0dad9a7addeaf05d0f41e9b"
+    },
+    "actual_public_pull_utc": "2026-12-10T02:30:15.692104+00:00",
+    "actual_private_pull_utc": "2026-12-10T02:30:22.771022+00:00",
+    "readme_changed": false,
+    "next_requested_by_utc": "2026-12-10T03:10:15Z",
+    "next_actual_pull_deadline_utc": "2026-12-10T03:30:15Z"
+  },
+  "native_boundary": {
+    "public_pull_utc": "2026-12-10T02:45:48.366750+00:00",
+    "public_head": "c21b5dec7650fc4a33381d4c067a532826045889",
+    "public_readme_changed": false,
+    "private_pull_success": false,
+    "private_error": "Missing commit object 51ade5ff99e4678bca4f0b6344cd6c7617fd286b in the old shallow checkout",
+    "shared_workspace_initial_free_approx_MiB": 15,
+    "auto_review_rejection": "Further private GitHub access on the full shared filesystem was rejected because it could exhaust storage. No broader transfer or permission bypass was performed.",
+    "move_task_private_clone_confirmed": false,
+    "read_only_space_check_utc": "2026-12-10T02:59:13.216924Z",
+    "workspace_free_bytes": 124928000,
+    "tmp_free_bytes": 4827066368,
+    "public_only_pull_request_utc": "2026-12-10T03:04:39Z",
+    "latest_public_pull_completed": null,
+    "environment_after_request": "reconnecting; no publication or file writes had been requested through that native session"
+  },
+  "new_reader_jobs_only": true,
+  "scientific_recalculations": 0,
+  "reader_bindings_predict_no_result": true,
+  "restoration_changes": {
+    "old_sources": [
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 9636,
+        "sha256": "a10f64ca6172d1185a278459bcc90090616e0707262a67aaf7099767398a8c1d",
+        "git_blob": "dc28698c9ab18967127df2304bdf610accacdeaf",
+        "commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+      },
+      {
+        "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+        "bytes": 99660,
+        "sha256": "1d557cc5dbbe7f83b06511f0ce9af20c7481f729c83455119fb95e119671f55a",
+        "git_blob": "9e31b6ad3d9526d7ccfe2c04cda8237f6f70bc52",
+        "commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+      }
+    ],
+    "only_change": "Add the exact read-actual-H060-observed-worker-cancellation-context CASE to each existing administrative skip branch; both original numerical branches remain byte-for-byte unchanged.",
+    "new_cases": 1,
+    "scientific_gate_changes": false
+  },
+  "files": [
+    {
+      "path": "parameters/read_actual_H060_observed_worker_cancellation_context_4f20805d.json",
+      "bytes": 657,
+      "sha256": "6331b0c9cac3bbee99dfad806ea3084ce8291590287f3be0f43f824e51fabb41",
+      "git_blob": "a415dd3658415fa918bc0dc0ddfc6832a4556390"
+    },
+    {
+      "path": "parameters/read_actual_H060_observed_worker_cancellation_context_4f20805d_job.json",
+      "bytes": 381,
+      "sha256": "d968b58ea3b2456db613fa539f56b4476c4787bcdfecdbc90929c4c18a91a09e",
+      "git_blob": "21538d4ea895f0a13bac704b92da11ce3c094ef7"
+    },
+    {
+      "path": "parameters/read_H080_free275_after_the_second_state_live_replay_stop_4f20805d.json",
+      "bytes": 1259,
+      "sha256": "9b8b8eb3a3bedcf6909a307318d5d3caa0b897c94cf98868f2dbd27bb7858919",
+      "git_blob": "4e2f20e6ef2f174fa7a5a884926c8e0679597436"
+    },
+    {
+      "path": "parameters/read_H080_free275_after_the_second_state_live_replay_stop_4f20805d_job.json",
+      "bytes": 441,
+      "sha256": "042234710af15d5c4f855c9cc1daaf09d14da45e6ae6ad8860e6d82f6bfc30cd",
+      "git_blob": "5cc540c2d8c2c8e0c6f15bac1caeea2ec65135fd"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 9705,
+      "sha256": "048e7bb2456a7d4f9221e1b02cf373431cba2267cf2f47c985f4f66c2824e49c",
+      "git_blob": "77a30c983fe16d7e29e5fdc759c539ff6b2ce19c"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 99729,
+      "sha256": "bcd3b6f5c4d04038002ac94529c793da1c99b2f02ebc46dbdc1e2b0652b7fa03",
+      "git_blob": "306be6dc5dba306ea2db1be3c3f2eb98fe05c2a3"
+    },
+    {
+      "path": "parameters/read_H080_free265_after_the_second_state_live_replay_stop_4f20805d.json",
+      "bytes": 1256,
+      "sha256": "2c0d1179f736152ce4eb29aef41bda68873fe1201fdbcbf475582cad9ac57672",
+      "git_blob": "fcbfe97e65113bc17128bcfeabfb0617eef67acf"
+    },
+    {
+      "path": "parameters/read_H080_free265_after_the_second_state_live_replay_stop_4f20805d_job.json",
+      "bytes": 441,
+      "sha256": "ee9df23ba177e91cf847ec3e6c7e52c17c870e3440cc7cf32e439828df3c1095",
+      "git_blob": "0551928668ab7350c16f7eb5af7dc8ba49a32f99"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1505,
+      "sha256": "869b253c43e3dc3da4542bebed2b3b68d8fb9c82d0e7887d86de8fb788d3c6e4",
+      "git_blob": "25f18399b93146bad966e3c139326c5933b3b9ef"
+    }
+  ],
+  "documentation": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 7983,
+      "sha256": "8c0c648a5b57636a7eb5bc6ecef0771218bc46e4c2859f2d4b32c7235c609769",
+      "git_blob": "940fd60f524c4f0e1589ebf6c759195b41a299a1"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 9032,
+      "sha256": "411c80e0f636e67525438d50cfdaea222fbf403768fbc373391470ef287044cb",
+      "git_blob": "692ebd47fd3ffd25d75c88a3ede00fba1da1f7d7"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 48623,
+      "sha256": "86f4f43aef8c8492fffbc935a1825e628c965a5097877f1c577f9d077fe91c6a",
+      "git_blob": "d04133019118e959bb76a4725567e93b5d59cafb"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 34611,
+      "sha256": "907882b5deef554e8da3256787ad164395c139af36f7cbff2186512fc5a916d0",
+      "git_blob": "d2f3a43f06c75558c39c857aba233903a43433c9"
+    }
+  ]
+}

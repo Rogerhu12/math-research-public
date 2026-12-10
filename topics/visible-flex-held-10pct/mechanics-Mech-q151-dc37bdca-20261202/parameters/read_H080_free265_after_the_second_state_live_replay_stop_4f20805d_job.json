@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free265-after-the-second-state-live-replay-stop",
+  "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_after_the_second_state_live_replay_stop_4f20805d.json",
+    "--plan-sha256",
+    "2c0d1179f736152ce4eb29aef41bda68873fe1201fdbcbf475582cad9ac57672",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
