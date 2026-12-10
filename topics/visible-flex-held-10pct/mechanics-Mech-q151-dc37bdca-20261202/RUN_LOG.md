@@ -342,3 +342,12 @@ free50保留ordinary ΔΠ，657保留原uniform paired scalar顺序，当前598�
 ## Batch 612 — 仅重试尚未执行的旧 H6 环境纯读
 
 611 run48485303681的纯读job148942636565在Step4安装依赖失败；5/6/7均skipped，固定43bb4cd0…的run.json **1069 B/a76f7d090f462c01f6f35b317f729d4c85596eacf0a96785b33c3e051131dd0c**，outputs={}。06:12:31 UTC单job rerun请求得到403：同一run仍在运行。天然cache job148942636613已经通过安装且在恢复阶段，保留它；612将相同runtime job单独提交，代码、输入计划与各固定来源逐字不变，不重发cache或任何物理工况。[完整记录](notes/batch612_retry_the_unexecuted_old_H060_runtime_reader_4f20805d.json)。这次尚无runtime结果，也无新积分/平衡场。
+
+
+## Batch 613 — 原 F51 的 23 块归档核验；旧环境读取的路径修复
+
+610 run48481085822/job148928650081全成功，实际ZIP **16371828235 / 465270666 B / 7b10130a7854c06693937b1adb2a9838689a7637cffb895a28a9350dbbeb48b6**。根在固定e440bdc2…整核run72818 B/30fe0411…、stage3427 B/c14b758d…、timing8560 B/a5070096…和producer1451 B/a3a40c0c…。i0原parent91a3ca…/direction1b8661…保持，10→23/4436，新增13材料提交，无新接受场；work69546 B/fc97697e…须由本批原pure完整核。准备至search实测978.775269s、group225.887383s，后续相邻提交17.3466–17.4088s；缓存124761hits/39miss/0bypass、峰14304B。该计时不是纯材料CPU时间，也不是无缓存因果速度比。
+
+613纯读参数1527 B/954be79a…只给原976 B模板填实际CASE/执行/归档/solver四键，f51beb原reader不变；绑定实际source73f76f52…、原plan a4a1dd9e…/job f0fb02ae…，官方归档状态/bytes/digest亦独核。未完整二进制核前不推进物理续算。[原阶段与计时](notes/H060_F51_actual_610_committed_work_and_observed_time_before_its_binary_readback_4f20805d.json)。
+
+612 runtime job148943964276实际已执行，但Git repo路径带stdout尾换行导致containment检查失败。固定49274d09…的run1776 B/72399ad7…及STOP1000 B/ec902a28…整核；材料0，semantic_readback_complete=false。613源码16299 B/f71bbe3c…只在构造Path前加.strip()共8 B，逆回原全文；plan4549 B/da113f40…和job440 B/145cbece…只签传播，428独审。没有修改原来源或实际runtime判断。611天然cache148942636613继续，不重复派发。[全签与改动](notes/batch613_actual_F51_stage_readback_and_runtime_path_fix_4f20805d.json)。

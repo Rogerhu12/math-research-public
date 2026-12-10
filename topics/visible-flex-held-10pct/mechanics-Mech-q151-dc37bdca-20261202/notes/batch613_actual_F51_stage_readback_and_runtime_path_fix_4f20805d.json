@@ -1,0 +1,202 @@
+{
+  "schema": "q151-batch613-original-F51-stage-binary-readback-and-runtime-path-fix-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 613,
+  "baseline": {
+    "commit": "029ad6b3da4cb30adcd3e5d37aba728c1c5116f3",
+    "parent": "b06a1941ed8c5535cbd35b7f3bfc9e9e369ae332",
+    "root_tree": "0fac01b2c9a4ec7dcf9e738653be93157160126b",
+    "current_head": "029ad6b3da4cb30adcd3e5d37aba728c1c5116f3",
+    "engineering_tree": "dbc42e55b2c8e038cd2cb7b96aedadfab8c830eb",
+    "engineering_bytes": 197277641,
+    "files": 4,
+    "attempts": 1
+  },
+  "H060_F51": {
+    "actual_run": {
+      "id": 48481085822,
+      "job_id": 148928650081,
+      "source_commit": "73f76f525c20b59afef76df3ecede2b950264beb",
+      "solver_step": "success"
+    },
+    "actual_archive": {
+      "run_id": 48481085822,
+      "job_id": 148928650081,
+      "source_commit": "73f76f525c20b59afef76df3ecede2b950264beb",
+      "archive_id": 16371828235,
+      "archive_name": "q151-extension-48481085822-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse",
+      "archive_bytes": 465270666,
+      "archive_sha256": "7b10130a7854c06693937b1adb2a9838689a7637cffb895a28a9350dbbeb48b6"
+    },
+    "whole_small_results": [
+      {
+        "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/run.json",
+        "ref": "e440bdc2c4234801c3507c15d28b83af17b26538",
+        "bytes": 72818,
+        "sha256": "30fe04119062106fc3105d91e3eb872aa6a027ff179b831fce27341dd3dcf116",
+        "git_blob": "79cddf1a84b4d22867a08cdb0caf80b7a5926b48"
+      },
+      {
+        "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_F51_committed_material_stage.json",
+        "ref": "e440bdc2c4234801c3507c15d28b83af17b26538",
+        "bytes": 3427,
+        "sha256": "c14b758deae378f535871959bf69c94ab7c1614a92512ce52641d7900313fc13",
+        "git_blob": "1f76f7da2dcf526cb6f5dd0d0e9c2d1d8342406d"
+      },
+      {
+        "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_F51_original_paired_material_timing.json",
+        "ref": "e440bdc2c4234801c3507c15d28b83af17b26538",
+        "bytes": 8560,
+        "sha256": "a5070096ce9f81dadf9814b3a2db7e854ea0b86322512b470fbe24803dabd99d",
+        "git_blob": "aeea42cf5ff216c11a592d6722be8fbd8913146b"
+      },
+      {
+        "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_mobile_F51_producer.json",
+        "ref": "e440bdc2c4234801c3507c15d28b83af17b26538",
+        "bytes": 1451,
+        "sha256": "a3a40c0ce206b3f1b845ca8f0f54933a26e8c345cfecf7e8139d29c1b3a7f69a",
+        "git_blob": "a315d1f84f412d03537194d52167ce1e25013845"
+      }
+    ],
+    "stage": {
+      "initial": 10,
+      "done": 23,
+      "total": 4436,
+      "new_paired_tiles": 13,
+      "latest": [
+        "search/step_0000/group_000/work.npz",
+        69546,
+        "fc97697e92ff0f5e5137ae410d4f65d59fa6632db0508766a65d03e94892e38f"
+      ],
+      "original_parent": "91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4",
+      "original_direction": "1b86619e062f609a958babda296f839e2ee17d69ee327179cd7894ac0c630da6",
+      "new_accepted_fields": 0,
+      "binary_readback_pending": true
+    },
+    "timing": {
+      "preparation_to_search_seconds": 978.7752687009998,
+      "group_seconds": 225.8873833890002,
+      "consecutive_commit_seconds_min": 17.346591991999958,
+      "consecutive_commit_seconds_max": 17.408839142000033,
+      "cache_hits": 124761,
+      "cache_misses": 39,
+      "cache_bypasses": 0,
+      "cache_peak_bytes": 14304,
+      "interpretation": "The intervals include both candidate evaluations, original writes and between-commit bookkeeping. Preparation is separately measured; no uncached causal speedup ratio is established."
+    },
+    "reader_binding": "The existing f51beb reader is unchanged. Only the actual execution, archive, CASE and solver outcome fill the original 976-byte future template; inverse unbinding reproduces its entire JSON object."
+  },
+  "runtime_failure": {
+    "run_id": 48485699913,
+    "job_id": 148943964276,
+    "source_commit": "029ad6b3da4cb30adcd3e5d37aba728c1c5116f3",
+    "run_receipt": {
+      "path": "results/runs/48485699913/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/run.json",
+      "ref": "49274d09ee5af7b8624562426669b36a9cd196be",
+      "bytes": 1776,
+      "sha256": "72399ad70b14d0c2d08891c0637479ebdecba893fdc6beb32f3cf41945092464",
+      "git_blob": "db89fc4d4223f5bc97a25e432b242b3a39ccd0ff"
+    },
+    "stop": {
+      "path": "results/runs/48485699913/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/output/H060_original_M28_runtime_readback_stop.json",
+      "ref": "49274d09ee5af7b8624562426669b36a9cd196be",
+      "bytes": 1000,
+      "sha256": "ec902a2881810bbe25346100f6aeed9577714f48b3c423d658059a2322cb4ded",
+      "git_blob": "3110bc716727950dd977782ab41538d490f7180c"
+    },
+    "actual_error": "git rev-parse --show-toplevel stdout includes a newline, which the old Path constructor retained as a pathname character.",
+    "semantic_readback_complete": false,
+    "new_material_traversals": 0,
+    "new_equilibria": 0
+  },
+  "runtime_fix": {
+    "fixed_code_commit": "9c20730d9fdb6d97a5d129f13ea4b18e6b7dfd63",
+    "change": "Apply .strip() to git stdout before constructing Path; the original repository/task containment check remains.",
+    "worker_byte_delta": 8,
+    "source_inverse_exact": true,
+    "plan_change_only": "entry SHA-256",
+    "job_change_only": "plan SHA-256",
+    "independent_review": "428 whole-file and reverse-edit verification; native unavailable, no compilation/runtime success claimed."
+  },
+  "new_jobs": [
+    {
+      "name": "read-H060-F51-610-committed-paired-material-and-spline-observations",
+      "script": "read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json",
+        "--plan-sha256",
+        "954be79a6102f8e710baf8952e6d80fb535f4cce9114aae79ec7bb37581d4061",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
+      "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+        "--plan-sha256",
+        "da113f40ce7f87672540037d07885fd0c78388ad92dbd00eef7d16c623c6cd5a",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "scientific_acceptance_changed": false,
+  "accepted_report_values_changed": false,
+  "files": [
+    {
+      "path": "scripts/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "ref": "9c20730d9fdb6d97a5d129f13ea4b18e6b7dfd63",
+      "bytes": 16299,
+      "sha256": "f71bbe3c9f410807bd30ee8046d229bcd1445de7701c3aa19749db72d4a7f040",
+      "git_blob": "982f8b312661916969b7f37a2a1bdef8393b73e1"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+      "ref": "9c20730d9fdb6d97a5d129f13ea4b18e6b7dfd63",
+      "bytes": 4549,
+      "sha256": "da113f40ce7f87672540037d07885fd0c78388ad92dbd00eef7d16c623c6cd5a",
+      "git_blob": "d2aa9e36d55cdbf30b81914e1849debbad97ca73"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d_job.json",
+      "ref": "9c20730d9fdb6d97a5d129f13ea4b18e6b7dfd63",
+      "bytes": 440,
+      "sha256": "145cbece67053b68e89ddb8f461ef4f531e3d81f4997ec1fb6fa083c97355790",
+      "git_blob": "0eff6d42b4843fdbfdec03b75357bac29afe7894"
+    },
+    {
+      "path": "parameters/read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json",
+      "ref": "dc530b7341270e6dd03325d27faa0882501fe2f0",
+      "bytes": 1527,
+      "sha256": "954be79a6102f8e710baf8952e6d80fb535f4cce9114aae79ec7bb37581d4061",
+      "git_blob": "1607403a6920e65e8ae2d8ce654c71ea346ef510"
+    },
+    {
+      "path": "parameters/read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d_job.json",
+      "ref": "dc530b7341270e6dd03325d27faa0882501fe2f0",
+      "bytes": 474,
+      "sha256": "0bdbf8c16bdbdb2f4cdcb5a8b84ff4044e3184cbf5610a841f4e045b91603894",
+      "git_blob": "569f138181a11a83a25ccc8f1422938604b313fc"
+    },
+    {
+      "path": "notes/H060_F51_actual_610_committed_work_and_observed_time_before_its_binary_readback_4f20805d.json",
+      "ref": "dc530b7341270e6dd03325d27faa0882501fe2f0",
+      "bytes": 6160,
+      "sha256": "2382ed631508514182042ddc67c8b15a2f099d5f62c2258d0489e779ae8aaff9",
+      "git_blob": "d9189830c95d9c91d68329417665f34091fd1b67"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1099,
+      "sha256": "d6232ecc4db32363b1ccd40c8173d89d7a3de15a8e0c05b3e251ee83b92d4684",
+      "git_blob": "51f08a58bc51f9d8a257ed395c70ac3a579a15ce"
+    }
+  ]
+}

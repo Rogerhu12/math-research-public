@@ -1,7 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 612,
+  "batch": 613,
   "jobs": [
+    {
+      "name": "read-H060-F51-610-committed-paired-material-and-spline-observations",
+      "script": "read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json",
+        "--plan-sha256",
+        "954be79a6102f8e710baf8952e6d80fb535f4cce9114aae79ec7bb37581d4061",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
     {
       "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
       "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
@@ -9,7 +23,7 @@
         "--plan",
         "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
         "--plan-sha256",
-        "4db803dee7b3dddfb45509852df10aa478adcc51d1240171005e34803287915b",
+        "da113f40ce7f87672540037d07885fd0c78388ad92dbd00eef7d16c623c6cd5a",
         "--out",
         "{out}"
       ]

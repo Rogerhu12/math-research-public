@@ -1,0 +1,163 @@
+{
+  "schema": "q151-H060-F51-610-registered-stage-and-timing-before-pure-readback-v1",
+  "fixed_result_commit": "e440bdc2c4234801c3507c15d28b83af17b26538",
+  "signed_result_files": [
+    {
+      "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/run.json",
+      "bytes": 72818,
+      "sha256": "30fe04119062106fc3105d91e3eb872aa6a027ff179b831fce27341dd3dcf116",
+      "git_blob": "79cddf1a84b4d22867a08cdb0caf80b7a5926b48"
+    },
+    {
+      "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_F51_committed_material_stage.json",
+      "bytes": 3427,
+      "sha256": "c14b758deae378f535871959bf69c94ab7c1614a92512ce52641d7900313fc13",
+      "git_blob": "1f76f7da2dcf526cb6f5dd0d0e9c2d1d8342406d"
+    },
+    {
+      "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_F51_original_paired_material_timing.json",
+      "bytes": 8560,
+      "sha256": "a5070096ce9f81dadf9814b3a2db7e854ea0b86322512b470fbe24803dabd99d",
+      "git_blob": "aeea42cf5ff216c11a592d6722be8fbd8913146b"
+    },
+    {
+      "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_mobile_F51_producer.json",
+      "bytes": 1451,
+      "sha256": "a3a40c0ce206b3f1b845ca8f0f54933a26e8c345cfecf7e8139d29c1b3a7f69a",
+      "git_blob": "a315d1f84f412d03537194d52167ce1e25013845"
+    }
+  ],
+  "producer_archive": {
+    "run_id": 48481085822,
+    "job_id": 148928650081,
+    "source_commit": "73f76f525c20b59afef76df3ecede2b950264beb",
+    "archive_id": 16371828235,
+    "archive_name": "q151-extension-48481085822-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse",
+    "archive_bytes": 465270666,
+    "archive_sha256": "7b10130a7854c06693937b1adb2a9838689a7637cffb895a28a9350dbbeb48b6"
+  },
+  "verified_small_result_fields": {
+    "solver_step": "success",
+    "original_index": 0,
+    "parent_state_sha256": "91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4",
+    "direction_sha256": "1b86619e062f609a958babda296f839e2ee17d69ee327179cd7894ac0c630da6",
+    "initial_cursor": 10,
+    "final_cursor": 23,
+    "total_material_tiles": 4436,
+    "new_commits": 13,
+    "latest_paired_work": [
+      "search/step_0000/group_000/work.npz",
+      69546,
+      "fc97697e92ff0f5e5137ae410d4f65d59fa6632db0508766a65d03e94892e38f"
+    ],
+    "current_pointer": [
+      "search/current.json",
+      204,
+      "998df24eadbce72324c4a76c8922ddb18145ee22bec2458e0d073ea4c6018c4f"
+    ],
+    "direction_member": [
+      "search/directions/0.npz",
+      67205,
+      "d107114cc573fb340580111a087ab00ad6a404a8c1caacf0ef0b2ce7d698ab2b"
+    ],
+    "stage_complete": true,
+    "limits_reached": {
+      "new_tiles": false,
+      "soft_time": true
+    },
+    "returned_scientific_code": null
+  },
+  "observed_clock_seconds": {
+    "stage_elapsed": 1205.967599994,
+    "stage_start_to_search_entry": 978.7752687009998,
+    "search_entry_to_group_entry_from_first_atomic_commit": 1.3058620790000077,
+    "paired_group_elapsed": 225.8873833890002,
+    "first_atomic_commit_since_group_entry": 17.403106705000027,
+    "subsequent_consecutive_commits": [
+      17.369833967999966,
+      17.359321650000084,
+      17.408839142000033,
+      17.369112488999917,
+      17.398185180999917,
+      17.36227524900005,
+      17.38836811200008,
+      17.359075160999964,
+      17.36616672199989,
+      17.37264513700029,
+      17.346591991999958,
+      17.369134713999756
+    ],
+    "first_commit_interval_scope": "Includes restoring the preceding group checkpoint, evaluating the first new tile for both candidates and committing its NPZ.",
+    "consecutive_interval_scope": "Includes the original stage receipt, garbage collection, optional observation output, both candidate evaluations for the next tile and its committed NPZ."
+  },
+  "reuse_counters": {
+    "active": true,
+    "bypassed": 0,
+    "evicted_radial_slices": 11,
+    "first_misses": [
+      {
+        "derivative": 0,
+        "q_dtype": "<f8",
+        "q_sha256": "d80306f3521ab93bdea90330d7b921a0fcc5d846eff3b39499e3dbce9d35db02",
+        "q_shape": [
+          2
+        ],
+        "value_dtype": "<f8",
+        "value_sha256": "fb5c4cb16106469e8b537c9f1b0314febd26f8a68fd6c16bc2173906cbad093e",
+        "value_shape": [
+          149,
+          2
+        ]
+      },
+      {
+        "derivative": 1,
+        "q_dtype": "<f8",
+        "q_sha256": "d80306f3521ab93bdea90330d7b921a0fcc5d846eff3b39499e3dbce9d35db02",
+        "q_shape": [
+          2
+        ],
+        "value_dtype": "<f8",
+        "value_sha256": "b3572c0068fd9676f8430c35dffd793ca5a5f29963a43b9876a1e957a1ab1162",
+        "value_shape": [
+          149,
+          2
+        ]
+      },
+      {
+        "derivative": 2,
+        "q_dtype": "<f8",
+        "q_sha256": "d80306f3521ab93bdea90330d7b921a0fcc5d846eff3b39499e3dbce9d35db02",
+        "q_shape": [
+          2
+        ],
+        "value_dtype": "<f8",
+        "value_sha256": "ac6e257c3c41ac814b5556e82127d2bce6e6e91b7fc3fc96eb95e86bbb7845b6",
+        "value_shape": [
+          149,
+          2
+        ]
+      }
+    ],
+    "geometry_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "hits": 124761,
+    "live_array_bytes": 14304,
+    "live_radial_slices": 2,
+    "lookup_time_ns": 911329701,
+    "misses": 39,
+    "original_miss_time_ns": 4636084,
+    "peak_array_bytes": 14304,
+    "spline_sha256": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e"
+  },
+  "memory_KiB": {
+    "current_resident_KiB": 8288420,
+    "maximum_resident_KiB": 8571748
+  },
+  "interpretation": {
+    "new_accepted_fields_reported": 0,
+    "original_stationarity_established": false,
+    "independent_sources_completed_this_stage": false,
+    "original_material_traversal_recomputed_by_this_receipt": false,
+    "measured_uncached_speed_ratio": null,
+    "binary_acceptance_and_continuation_verification": "Performed by the separately bound original F51 pure reader."
+  }
+}

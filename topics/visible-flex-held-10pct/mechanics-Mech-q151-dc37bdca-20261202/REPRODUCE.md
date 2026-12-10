@@ -259,3 +259,10 @@ free50的contact_H080_free50_continue_original_uniform_tiles_with_spline_value_r
 `read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py`（16291 B/b6cfbe76…）绑定4549 B/4db803de…计划、440 B/1dc55c92…job。它在Actions内部读取固定7765d9c8…的完整239299 B原result及原run/summary，核bytes/SHA256/Gitblob后只输出小语义JSON。574对照参数由actual owner实际指向的44edd46e…/20359 B/d445e133…给出；当前runtime无记录则null，不以requirements配置冒充运行值。原9文件与14辅助源的固定源码身份和实际加载hash分别记录，未记录项保留null；不构造新参考、不积分材料。其精确CASE仅加入两个现有行政跳过列表，其余工况恢复逻辑逐字不变。
 
 本地native不可用，本批仅完成完整文本/签名、可逆改动与独立静态复核；Python执行及天然矩阵结果须以本批实际Actions回执为准。R60完整规则回执为extension-10/rules.json，1548 B/c841182e…，真实公开/私有pull 05:55:28.609199/05:57:42.741400 UTC，三README不变。
+
+
+## Batch 613：核实际 F51 checkpoint 与旧结果读取路径
+
+本批两项均为纯读。[来源记录](notes/batch613_actual_F51_stage_readback_and_runtime_path_fix_4f20805d.json)。`read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json`（1527 B/954be79a…）从原7375edca…future模板仅填实际执行/归档/CASE/solver，调用未改f51beb纯读；完整验证ZIP16371828235（465270666 B/7b10130a…）中的原场、方向、23块NPZ、实际原stage与可选计时。没有重新遍历材料或求新场，观察计时缺失不新增科学门。
+
+旧M28 runtime reader修正Git目录输出尾换行：源码仅`subprocess.check_output(..., text=True).strip()`进入Path后才resolve，原TASK包含检查仍在；参数依次为16299 B/f71bbe3c…、4549 B/da113f40…、440 B/145cbece…。原239299 B fixed Git结果、源清单和574实际owner参数均未改，当前runtime未知仍null。612实际STOP在输入读取前、材料0；修复仅文本/签名及独立静态核，实际成功仍须新Actions记录。

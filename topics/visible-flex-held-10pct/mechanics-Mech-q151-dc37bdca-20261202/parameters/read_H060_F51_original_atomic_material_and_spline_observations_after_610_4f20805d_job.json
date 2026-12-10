@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-F51-610-committed-paired-material-and-spline-observations",
+  "script": "read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json",
+    "--plan-sha256",
+    "954be79a6102f8e710baf8952e6d80fb535f4cce9114aae79ec7bb37581d4061",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -70,7 +70,7 @@ def document(data):
 class FixedGit:
     def __init__(self):
         self.repo = Path(subprocess.check_output(
-            ['git', '-C', str(BASE), 'rev-parse', '--show-toplevel'], text=True)).resolve()
+            ['git', '-C', str(BASE), 'rev-parse', '--show-toplevel'], text=True).strip()).resolve()
         require(BASE.resolve().relative_to(self.repo).as_posix() == TASK,
                 'Different checked-out engineering task')
         self.commits = set()
