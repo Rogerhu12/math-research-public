@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1588（Integral traces and the actual scalar division class groups）**。原89处两符号合格环类塔及反射子域整层Sha[89∞]皆零。惯性层全局迹核为真实约化核，给整轨道基和所有深度Frobenius方向。仍为固定89。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
+
 - **R1587（The full strict dual over one cyclic field and genuine usual comparisons）**。原普通严格对偶整等于单一φ(p^a)次循环域wild K₂真标量商；Shapiro和完整转移给真实核，原Robert两导数返回同一域。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
 
 - **R1586（Both signs of all tame ring class characters of 89-power order）**。以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
