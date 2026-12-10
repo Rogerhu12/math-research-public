@@ -367,3 +367,6 @@ Apply the accepted (T) condition. Prove simultaneous auxiliary nonvanishing for 
 
 ### R349 — 同一小乘子在所有深度匹配原通常 Kummer 群
 Compute root signs and complete finite parts, and match the propagated lines at every depth. One common small multiplier realizes both original Selmer groups at all depths on genuine rank-zero central forms of nonzero L-value, and the opposite lines on rank-one central forms.
+
+### R350 — 固定 5 与同一小素数的六个整单位
+Anchor the tame unit restriction at five. A single q≤(1+o(1))log p works at every large split p. With fixed slack δ the six Robert companions are simultaneous units at every place over p outside Oδ(loglog X) primes per dyadic interval.

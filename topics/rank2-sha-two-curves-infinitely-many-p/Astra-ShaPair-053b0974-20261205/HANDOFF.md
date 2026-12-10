@@ -46,6 +46,10 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-forty-ninth-supplement-root-signs-both-integral-local-lines-and-complete-primary-groups-at-middle-weights.md)：真中心权局部线同号完全同、异号互补；整有限部长度给精确公式。一共同 j≤1+w₁₃₇+w₂₁₉ 对两曲每个 m，真 c=−j(p+1)p^(m−1) 通常秩零、中心值非零，深度 m 通常群与原 Sel_{p^m} 同；正列秩一、互补。
 
+## R350：固定 5 与同一小素数的六个整单位
+
+[全证](results/R57-three-hundred-fiftieth-supplement-a-single-moving-prime-and-simultaneous-unit-companions-for-the-two-ordinary-curves.md)：把 q 上界降至 (1+o(1))log p。对任意固定 δ>0，X<p≤2X 除 Oδ(loglog X) 个 split p，能取 q≤(1+δ)log p 使两曲各三个辅助中心值的整 Robert 读数在每个 p 上方位置都是单位。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

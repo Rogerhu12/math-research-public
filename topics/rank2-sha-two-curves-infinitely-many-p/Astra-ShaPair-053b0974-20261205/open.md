@@ -76,3 +76,6 @@ Nonzero auxiliary central values and nontorsion big classes leave both specified
 
 ### R349: 同一小乘子在所有深度匹配原通常 Kummer 群
 The rank-zero groups matching the original p^m layers are finite but may grow with m. An independent integral upper bound is required. [R349](results/R57-three-hundred-forty-ninth-supplement-root-signs-both-integral-local-lines-and-complete-primary-groups-at-middle-weights.md).
+
+### R350: 固定 5 与同一小素数的六个整单位
+The six unit companions are auxiliary; need control of the untwisted original projection. [R350](results/R57-three-hundred-fiftieth-supplement-a-single-moving-prime-and-simultaneous-unit-companions-for-the-two-ordinary-curves.md).
