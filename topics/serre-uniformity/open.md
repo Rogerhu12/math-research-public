@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field**（已证明）：[完整证明](results/R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field.md)。K≠Q(√−3) 时，每个杀 3 处野惯性的充分高阶射影特征都迫某个平凡中心 9p 新系统中心零。非立方为不可约正号；有理立方且 3 在 K 分歧时，两因子均正，含 K=K₃；3 不分歧的立方仍是两负号。
+
 此前完整页面保存在[2026-12-10-open-before-full_cartan_directions.md](notes/2026-12-10-open-before-full_cartan_directions.md)；未付量词均保留。
 
 **R2119-all-but-boundedly-many-full-weights-and-the-entire-projective-rotation**（已证明）：[完整证明](results/R2119-all-but-boundedly-many-full-weights-and-the-entire-projective-rotation.md)。完整 Cartan 群的每个阶超过绝对常数的权标，均在同一原标记某个 9p 超尖系统上给出非零对数，包括任意充分高阶的射影旋转。中心阶非二时还能取非 CM；不要求极点。
