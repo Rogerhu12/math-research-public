@@ -53,3 +53,9 @@
 全constant slice的id⊗trace和signed trace严格读同一k_p zBK及其CM二次twist；表示的一阶commutator在两diagonal槽为零，真实Selmer Bockstein零。固定7-unit及任有限valuation截断给同π旧测试，中心L225零迫其最终trilinear投影全零，不能逐项通过无限log核。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 实际同步：2026-12-10 04:40:36 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ba8012c4f01d3eb817a3ab9f211a0729624fb175**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 原生恢复回执及当前完整接口
+
+2026-12-10 04:42:20 UTC，主会话在 `/tmp/rank2-sha-root-0440` 重新完成部分克隆后的实际 `git pull --rebase origin main`；已读提交 **2db81915edb0f8da431ade76eb12592b0e30cede**。相对 **8428127e01fb2ab34d28f561ec4db7e9899a85ae**，根 README 与本课题 README 差异均为空。先前 exec-server 中断没有被计作拉取，本次为恢复后的终端真实记录。
+
+R1574 已把完整旧 Brandt 向量切到固定的有理 π144 分量，原惯性一导精确为其 slope-1/2 树边界对数积分；完整有向 toric/Mellin 源稿现也已推送，正核入正式结果。R1573 已将两型 native 主部条件放入同一固定 stride 全 Hankel 分子理想，所有外素高阶缺陷、q|L 和单一89见证成本均保留。下一项继续比较同一个整格的全局二次增长率；尚无无穷素数结论。
