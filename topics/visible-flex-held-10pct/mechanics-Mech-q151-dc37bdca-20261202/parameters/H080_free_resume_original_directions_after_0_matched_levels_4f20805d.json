@@ -1,0 +1,243 @@
+{
+  "case": "H080-free-resume-M20-directions-after-0-complete-restrictions",
+  "entry": [
+    "scripts/H080_free_resume_original_directions_after_0_matched_levels_4f20805d.py",
+    "e3f671a2932c59a95c29a0db27630488db874e3db3642a831083065b599d71d5"
+  ],
+  "initial": [
+    "parameters/contact_H080_free265_after_635_step_0005_and_1988_tiles_4f20805d.json",
+    "74cc9d217fb14665b4e5d4531fa2b0ded9933ed709a8aadb47bf186e9d4f624c"
+  ],
+  "manifest": [
+    "parameters/contact_resume_parents_4f20805d.json",
+    "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+  ],
+  "freeze": [
+    "scripts/contact_resume_4f20805d.py",
+    "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+  ],
+  "stages": [
+    {
+      "label": "K12",
+      "K": 12,
+      "M": 8,
+      "expected": {
+        "A": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+        "W": "dac8e65e201cc911130d8efe9a26ed92d455ee8c6f34b3603cf148c5686420bd",
+        "H0": "bb6e21d0a2ca080a48d65530bea0bbf6763f0dc9da7cdfe10e0d1c908f448f56"
+      },
+      "summary": [
+        "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_source_summary.json",
+        "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5"
+      ],
+      "mapping": null
+    },
+    {
+      "label": "K16",
+      "K": 16,
+      "M": 8,
+      "expected": {
+        "A": "f4da835b7c153f5e2f00f73631bd80b1a3893e369d9c8936483b49e4a4d05164",
+        "W": "63b97e04de897db8644a39424a5fbcb3c0ef64fa54d2ea4d1d813537d8db34ec",
+        "H0": "7d4325866f3c3df8fb58b0199212c35a16a3e5c92f9df0c020612f1ed3379a34"
+      },
+      "summary": [
+        "results/runs/47151843517/extension-1-contact-H080-compliant-free-270-K12-to-K16/output/ritz_summary.json",
+        "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0"
+      ],
+      "mapping": [
+        "scripts/contact_F15_ritz_order_map_4f20805d.py",
+        "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+      ]
+    },
+    {
+      "label": "K20",
+      "K": 20,
+      "M": 8,
+      "expected": {
+        "A": "0ddcd407920142632649d257661a9e2efc782525a97ef14aa4b66e186fa9e7b1",
+        "W": "e7572ac4b48ba8b9e8dc360c8dd32f363a619f73720212c551b12012f5517938",
+        "H0": "f3d12ca398fb30aa444da167d4cacf83854252c5f4c984f905af1ea9db7c70a6"
+      },
+      "summary": [
+        "results/runs/47161130215/extension-1-contact-H080-compliant-free-270-K16-to-K20/output/ritz_summary.json",
+        "6d27e363b3f40c2c2bf04db15365eb44bfc953be038945a30cb3b1591503bb94"
+      ],
+      "mapping": [
+        "scripts/contact_F15_ritz_order_map_4f20805d.py",
+        "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+      ]
+    },
+    {
+      "label": "K24",
+      "K": 24,
+      "M": 8,
+      "expected": {
+        "A": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+        "W": "778ffbb031db416479f1e588fc55e36044abc024e7580a71e873fb8625e71b5e",
+        "H0": "53f9240e91a6613809dca1d725e1d92648013174d09f2605df2c88d2cb5edf39"
+      },
+      "summary": [
+        "results/runs/47170403207/extension-1-contact-H080-compliant-free-270-K20-to-K24/output/ritz_summary.json",
+        "f837fa820b96d93961a1abf02f845df4233bc345d4e34f56e83dff262f7ad7cb"
+      ],
+      "mapping": [
+        "scripts/contact_F15_ritz_order_map_4f20805d.py",
+        "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+      ]
+    },
+    {
+      "label": "M12",
+      "K": 24,
+      "M": 12,
+      "expected": {
+        "A": "9f83e96d4551201b24085dfb5ef4dede6bdc7a8326923c98c00efe2e898be87d",
+        "W": "e9e75531527555b68d7ea589955ca2119e8cac0d1a6fcfe56cc90318bc307c41",
+        "H0": "92fa31d3fa6209a1e02f8ca2f5a3a65c17dc3a32245a3d262014deeb5fb37433"
+      },
+      "summary": [
+        "results/runs/47191054342/extension-1-contact-H080-compliant-free-270-K24-M8-to-M12/output/ritz_summary.json",
+        "de27cf0adcb59723b700250c6ce56bf6b30eeb1c0f4e77976a79f69f6142f2b4"
+      ],
+      "mapping": [
+        "scripts/contact_F15_ritz_order_map_4f20805d.py",
+        "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+      ]
+    },
+    {
+      "label": "M16",
+      "K": 24,
+      "M": 16,
+      "expected": {
+        "A": "bca7225f10eb5cebe4d49a66df3cae9266752aab572f612f1e5240f8e5a8b46d",
+        "W": "056f585b63aa768dd198757074082ef9c22c06e699952aecd590bc1a056f34f1",
+        "H0": "b068a0c51a99700d218b0c6c36d9301d7a1f0e61f672b1df435e55cbc8b550cc"
+      },
+      "summary": [
+        "results/runs/47232027285/extension-1-contact-H080-soft-270-M12-to-M16-on-actual-fine-pads/output/ritz_summary.json",
+        "74ba78709c58fe4cc3da0c3a75f1bd38c6849904a21c8f9795f6a93c50a8b321"
+      ],
+      "mapping": [
+        "scripts/contact_F15_M12_M16_order_map_4f20805d.py",
+        "3b09f93054a9022f1bfe2e76de1ad5fcad5d12482119639440ef775bf9dc4581"
+      ]
+    },
+    {
+      "label": "M20",
+      "K": 24,
+      "M": 20,
+      "expected": {
+        "A": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+        "W": "d693d40303e98e240ec40e4de35fb43f974145f3c72c828c09ed0d15be38a646",
+        "H0": "748229e48a9c0e6537552689b7c35c2dfa074fc8beed18bbfa16174db9847123"
+      },
+      "summary": [
+        "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/output/ritz_summary.json",
+        "b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665"
+      ],
+      "mapping": [
+        "scripts/contact_F15_M16_M20_order_map_4f20805d.py",
+        "468be7e0ff56e905da8a68d18b9567f7198b8b9d083650b03d556fd7664b47a4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/compliant_source_summary.json",
+      "bytes": 56934,
+      "sha256": "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "6d87367c5af32abeec3bac7d2b5e010c3a601931"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-contact-H080-compliant-free-270-K12-to-K16/output/ritz_summary.json",
+      "bytes": 57158,
+      "sha256": "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "aa8db416d83c3bdc89491bdcb575e7941588afc3"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-contact-H080-compliant-free-270-K16-to-K20/output/ritz_summary.json",
+      "bytes": 58514,
+      "sha256": "6d27e363b3f40c2c2bf04db15365eb44bfc953be038945a30cb3b1591503bb94",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "5f3e743cde8517a283748a8c202f03ea9f78b237"
+    },
+    {
+      "path": "results/runs/47170403207/extension-1-contact-H080-compliant-free-270-K20-to-K24/output/ritz_summary.json",
+      "bytes": 57973,
+      "sha256": "f837fa820b96d93961a1abf02f845df4233bc345d4e34f56e83dff262f7ad7cb",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "3d1a58f1c4c0a131ac674eed48ce2de3ac894749"
+    },
+    {
+      "path": "results/runs/47191054342/extension-1-contact-H080-compliant-free-270-K24-M8-to-M12/output/ritz_summary.json",
+      "bytes": 60257,
+      "sha256": "de27cf0adcb59723b700250c6ce56bf6b30eeb1c0f4e77976a79f69f6142f2b4",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "17417026993800b9a10b7e345da58b89615ee68c"
+    },
+    {
+      "path": "results/runs/47232027285/extension-1-contact-H080-soft-270-M12-to-M16-on-actual-fine-pads/output/ritz_summary.json",
+      "bytes": 73764,
+      "sha256": "74ba78709c58fe4cc3da0c3a75f1bd38c6849904a21c8f9795f6a93c50a8b321",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "1138272481dab67bce224a08419e7afd87181a21"
+    },
+    {
+      "path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/output/ritz_summary.json",
+      "bytes": 65838,
+      "sha256": "b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665",
+      "commit": "e7a30bea26f37e0c0af5beb61fc5769254bc6438",
+      "git_blob": "995e446271ea79f5334e4ef37763b346a87309a7"
+    }
+  ],
+  "first_plan": [
+    "parameters/H080_free_M20_original_base_from_K12_and_six_registered_embeddings_4f20805d.json",
+    "147905c7b5f91253bedede0345a6c67de3d231da29d4f263709f32c4d195db2a"
+  ],
+  "prior": [
+    "results/runs/48588144007/extension-1-H080-free-M20-recover-original-directions-for-the-265-and-275-fields/output/original_H080_free_base_seven_stages.json",
+    "d45313b96e404defc077851db3dde8ae9639db5fd8ab240ced932d7a4dcc22b7"
+  ],
+  "archive": {
+    "run_id": 48588144007,
+    "job_id": 149300407064,
+    "source_commit": "d9e2cfd1e4666e1e357a0d2e8a0be2f565d72723",
+    "archive_id": 16427337381,
+    "archive_name": "q151-extension-48588144007-1-H080-free-M20-recover-original-directions-for-the-265-and-275-fields",
+    "archive_bytes": 2958324,
+    "archive_sha256": "0ccc6b8daf29df7a38a5570d5454cc85e0b4c11287828de036548a3fae7caefb"
+  },
+  "accepted_prefix": 0,
+  "preferred_dispatch": {
+    "1": [
+      "avx2",
+      "native"
+    ],
+    "2": [
+      "native",
+      "avx2"
+    ],
+    "3": [
+      "native",
+      "avx2"
+    ],
+    "4": [
+      "native",
+      "avx2"
+    ],
+    "5": [
+      "native",
+      "avx2"
+    ],
+    "6": [
+      "native",
+      "avx2"
+    ],
+    "7": [
+      "native",
+      "avx2"
+    ]
+  }
+}

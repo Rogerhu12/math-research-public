@@ -1,0 +1,16 @@
+{
+  "name": "H080-free-resume-M20-directions-after-0-complete-restrictions",
+  "script": "H080_free_resume_original_directions_after_0_matched_levels_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_free_resume_original_directions_after_0_matched_levels_4f20805d.json",
+    "--plan-sha256",
+    "ee13a84b447c68f0843bfeb366192cbaaad30e90d54c421dc172c6daba2a8083",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

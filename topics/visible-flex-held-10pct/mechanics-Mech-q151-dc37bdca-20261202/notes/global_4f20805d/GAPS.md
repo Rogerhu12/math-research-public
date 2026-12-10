@@ -16,7 +16,13 @@
 | H080软/自由265° | 五步；rQ=.03630782648，原尺度上估.08877675568；i5 1988/4436 | 驻定、源/面、270°峰两侧原核对 |
 | H080软/自由275° | 三步；rQ=5.305494163，原尺度上估9.541547726；i3全、半步均拒，短组3858/4436 | 同265° |
 
+## 0.8 mm 软指自由两邻点的原方向
+
+[从K12开始核对原矩阵](../../results/runs/48588144007/extension-1-H080-free-M20-recover-original-directions-for-the-265-and-275-fields/output/original_H080_free_base_seven_stages.json)。首级自然刚度逐字节相同，控制行不同，未签收K12的允许方向。沿用五个已核刚度块，独立核对各级控制行与原列；这是坐标恢复，不能替代受载驻定。
+
 ## 0.8 mm 软指同步90°
+
+[第48至52步原局部模型](../../results/runs/48508920872/extension-1-inspect-H080-sync657-saved-652-models-and-W-step-scale/output/H080_sync657_actual_622_saved_models_and_same_ray_comparison.json)中，52步的652维矩阵最大/最小对角元为 3.436282e+17/0.967012，最大者是增列末项（从0起649）；对应 W 列范数 7.974278e+7。这个比值随坐标选取而变，不是材料刚度比。原移位步范数只占搜索半径 0.988289%，移位项占负斜率 99.999876%。因此另用最近三个实际受理对的方向与曲率核对首次未存步的搜索半径；模型预测本身不决定受理。
 
 [第61步](../../results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/output/actual_H080_sync657_saved_basis_positive32_epoch.json)：32阶正权积分，膜1.043483、弯89.727983、总势190.705039 mJ；两指9.983076、9.983291 N。相对第52步，最大投影余力从0.02402166降到0.02402145，仍远超门槛。该场不能替换较低阶已驻定解。
 

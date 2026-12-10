@@ -1,17 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 705,
+  "batch": 707,
   "jobs": [
     {
-      "name": "H150-short-axis-tangency-check-the-natural-support-against-material-jets",
-      "script": "H150_zero_yaw_contact_equator_and_normal_radius_4f20805d.py",
+      "name": "H080-free-resume-M20-directions-after-0-complete-restrictions",
+      "script": "H080_free_resume_original_directions_after_0_matched_levels_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H150_zero_yaw_contact_equator_and_normal_radius_4f20805d.json",
+        "{task}/parameters/H080_free_resume_original_directions_after_0_matched_levels_4f20805d.json",
         "--plan-sha256",
-        "77a9d7e755e70fb88de1045febb72e821888b94bd58081393a9bd600d28c2a6f",
+        "ee13a84b447c68f0843bfeb366192cbaaad30e90d54c421dc172c6daba2a8083",
         "--cache",
         "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]
