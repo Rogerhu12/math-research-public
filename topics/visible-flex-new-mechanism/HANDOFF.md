@@ -21,7 +21,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [正局部P完整回执](notes/2026-12-10-positive-local-radial-integration-preserves-the-input-but-does-not-close-the-corrector.md)48427982760两初转移保存闭Gram约8.42e−8；各24次LSMR下降但平方LU均败，两corrector未闭。K16末a9c097a5闭Gram8.4056e−8，K20末f1bed332为9.6883e−6，未启动幅续接。第一轮联合幅/六控48428715226亦零接收，均不重跑。
 
-[113位积分实际推进](notes/2026-12-10-extended-defining-integrals-remove-the-corrector-platform-and-advance-the-actual-compact-cap-to-0075.md)：**0d7dc103**，48441627771/J148794556609/art16353389359，ZIPc96da8c2。相同817母场改以113位定义积分，一实际Newton步将真残6.05e−9→1.62e−18；受理q=.071/.0725/**.075**，末 **3a712f69**，β=.10496297271423，独网闭Gram**5.07226e−7**，物理Gauss缺.000839734，条件材弦.0398538。后续.08十八步失败：真残.000533989、闭Gram.00301243，末 **e30de148**完整保留。现原生提取实际线残/步长后只续真末，不重817。canonical为36位decimal全局积分P，勿读诊断float或局部P。β仍为建设变量，无同g时间族；每新物须自己全域定管。完整高精度块预条件 **dfeb7133**已备尚未用。
+[113位积分实际推进](notes/2026-12-10-extended-defining-integrals-remove-the-corrector-platform-and-advance-the-actual-compact-cap-to-0075.md)：**0d7dc103**，48441627771/J148794556609/art16353389359，ZIPc96da8c2。相同817母场改以113位定义积分，一实际Newton步将真残6.05e−9→1.62e−18；受理q=.071/.0725/**.075**，末 **3a712f69**，β=.10496297271423，独网闭Gram**5.07226e−7**，物理Gauss缺.000839734，条件材弦.0398538。后续.08十八步失败：真残.000533989、闭Gram.00301243，末 **e30de148**完整保留。回读48447120364/art16354467753：.08多步完整线残<1e−12仍只接1/128..1/256，先缩幅并解新增谱方程，只续3a712f69不重817。canonical为36位decimal全局积分P，勿读诊断float或局部P。β仍为建设变量，无同g时间族；每新物须自己全域定管。完整高精度块预条件 **dfeb7133**已备尚未用。
 
 [长肩外帽14步及漏峰](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)48434065806/art16347802434，385实际XYZ系数末 **6c732c59**。旧芯独网焦1.899094、Gram .7506661，仍失败；14步及1056种子均不重做。B的新整带1ppm芯 **6047883f** 已与不变14步系数真接（48434994874），新组合焦约1.545..1.562而非沿旧价。
 

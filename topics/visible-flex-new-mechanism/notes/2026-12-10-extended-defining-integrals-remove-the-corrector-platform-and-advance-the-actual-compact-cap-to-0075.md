@@ -40,6 +40,24 @@ The following 18-iteration 0.08 attempt is rejected. The complete physical peak 
 
 The next correction must start from the actual 0.075 endpoint or explicitly identify a failed 0.08 continuation; it must not repeat the original 81789f38 baseline. Before selecting smaller amplitude steps, a larger finite space or a different linear solver, inspect the actual 0.08 linear residual and accepted fractions. The prepared full-mode block preconditioner dfeb7133 has not yet been scientifically exercised and receives no credit for the accepted results above.
 
+## Actual failure-history readback
+
+Read-only run **48447120364**, job **148813580074**, trigger `823a45917585fec98d76e8fde667ed0a432726c6`, has returned the saved histories without repeating a correction. Artifact **16354467753**, ZIP SHA-256 `cc98bdf61c67344b1da19da76e00ca9deb3f62f9553bebbcb2655296dbcb902a`.
+
+The 0.075 correction accepted four full Newton steps, whose refined complete linear relative errors were 2.14e-14, 1.35e-13, 5.15e-13 and 7.82e-13. At 0.08, small nonlinear fractions persist even when the complete linear solve is accurate:
+
+| 0.08 iteration | Complete physical linear relative error | Accepted fraction |
+| ---: | ---: | ---: |
+| 3 | 7.4213e-13 | 1/128 |
+| 4 | 6.5950e-13 | 1/128 |
+| 7 | 2.4846e-13 | 1/128 |
+| 12 | 5.8576e-14 | 1/256 |
+| 15 | 1.8764e-13 | 1/256 |
+
+Some later nine-pass refinements end at 5.55e-8, still much smaller than the nonlinear residual. The rejected state's final beta is **.12935952807596784826697457826557387**. Its largest mode-16 integral coefficient is 2.39536527279e10, versus 9.08389279976e8 at the accepted 0.075 state. These coefficient sizes are representation data, not physical curvature bounds.
+
+The actual records motivate smaller continuation steps and independently pricing newly resolved angular/radial equations. They do not establish a branch fold, nonexistence, or convergence. An enlarged finite space must start by exact coefficient padding of the saved 0.075 polynomial and retain every accepted and failed state. A block linear preconditioner alone is not supported as the next remedy for the observed nonlinear backtracking.
+
 ## Reproducibility and remaining requirement
 
 Native run **48441627771**, job **148794556609**, trigger `cdb39a34196b9212bf8b1ae8f60d62331d07ce30`; configuration blob `d209f9cb48fef74e5eab569eec9d512a3417d0c7`.

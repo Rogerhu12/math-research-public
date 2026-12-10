@@ -36,3 +36,4 @@ jobs:
           name: pinned-native-report-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
           path: native-reproducible-artificial-report-maintenance/
           retention-days: 30
+# Create the sparse notes parent before writing the native provenance manifest.

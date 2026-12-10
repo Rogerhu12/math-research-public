@@ -185,6 +185,7 @@ def main():
                 n=row["native_identity"]
                 text+="- "+row["path"][len(PROJECT)+1:]+": run "+str(n["run"])+", trigger "+n["trigger"]+", artifact "+str(n["artifact_id"])+", ZIP "+n["artifact_digest"]+". Sources: "+", ".join(p+" @ "+row["source_blob_ids"][p] for p in row["source_paths"])+".\n"
         if len(text.encode())>=99000:raise ArithmeticError("Removal manifest exceeds the Markdown size rule")
+        Path(manifest).parent.mkdir(parents=True,exist_ok=True)
         Path(manifest).write_text(text)
         handoff=Path(PROJECT+"/HANDOFF.md");h=handoff.read_text()
         h=re.sub(r"公开最近成功的终端 pull／双 README 检查为 \*\*.*?\*\*。",
