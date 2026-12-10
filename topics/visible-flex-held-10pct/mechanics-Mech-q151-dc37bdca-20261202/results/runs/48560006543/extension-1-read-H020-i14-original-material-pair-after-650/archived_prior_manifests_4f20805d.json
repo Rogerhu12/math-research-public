@@ -1,0 +1,8 @@
+{
+  "source_commit": "af238c37119d10b6dff330108c271c5ef68d7fef",
+  "retained_current_manifest": "results/runs/48560006543/extension-1-read-H020-i14-original-material-pair-after-650/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2114,
+  "tracked_directory_before_bytes": 199818647,
+  "registry_sha256": "646eed5b952e9cac4f0316eee372db5a839543c52eec004f2e070f1fdd3221d9"
+}
