@@ -42,7 +42,7 @@ class Arc:
         if not .63<w<1.2:raise ValueError("poor amplitude")
         C=.8845/w;dd=-(stop[2:2+n]-stop[2+n:])/w
         c0=1-self.obj.full@d/(pi/2);kt=np.r_[c0,c0+d]/C
-        if c0<.001 or kt.min()<-.12 or kt.max()>3.60:raise ValueError("not a thick convex waist")
+        if max(abs(kt))>5.3:raise ValueError("not a thick convex waist")
         x=stop[0]-B[:,0];y=B[:,1]
         dx=stop[2:2+n]-B[:,2:2+n];dy=B[:,2+n:]
         q=self.a+self.Da@d;t=1+self.Dd@d
@@ -53,7 +53,7 @@ class Arc:
         Y=C*np.array([np.column_stack([X,Y]) for X,_,Y,_ in vv])
         dY=C*np.array([np.stack([dX,dY],axis=1) for _,dX,_,dY in vv])+Y[:,:,:,None]*dd
         return C,dd*C,Y,dY,dict(intercepts=(stop[:2]*C).tolist(),max_k=float(kt.max()),
-            min_k=float(kt.min()),weak_radius=C/c0,spare=C*(pi/4-self.obj.cut))
+            min_k=float(kt.min()),weak_curvature=float(c0/C),spare=C*(pi/4-self.obj.cut))
 class Orbit:
     def __init__(self,cfg):
         # Pole and mouth are clamped through second derivatives. Interior curvature can have either sign.
@@ -174,9 +174,9 @@ class Grid:
         kvec=(1+dw@x[end:self.nu]+np.r_[0.,x[end:self.nu]])/Cb
         kder=(dw+np.vstack([np.zeros(len(dc)),np.eye(len(dc))])-kvec[:,None]*dc)/Cb
         scale=np.sqrt(len(X))*.25
-        outv.append(scale*(np.maximum(kvec-3.295,0.)+np.minimum(kvec-.024,0.)))
+        outv.append(scale*(np.maximum(kvec-3.295,0.)+np.minimum(kvec+3.295,0.)))
         if jac:
-            dk=scale*kder*((kvec>3.295)|(kvec<.024))[:,None]
+            dk=scale*kder*((kvec>3.295)|(kvec< -3.295))[:,None]
             blocks.append(sp.hstack([sp.csr_matrix((len(kvec),end)),sp.csr_matrix(dk),sp.csr_matrix((len(kvec),len(x)-self.nu))],format="csr"))
         f=np.hstack(outv)
         if jac:
@@ -208,7 +208,13 @@ def main():
     layers=[];records=[];saved={}
     for level,(nr,na,niter) in enumerate(cfg['grids']):
         b=Layer(rows,nr,na);layers.append(b)
-        x=np.r_[x[:len(rho.start)],b.coef]
+        if not level:
+            old=np.load(cfg["previous"])
+            x=old["level0"]
+            assert np.array_equal(old["radial0"],b.r) and np.array_equal(old["angular0"],b.a)
+            b.coef=x[len(rho.start):].copy()
+        else:
+            x=np.r_[x[:len(rho.start)],b.coef]
         z=[.211324865405187,.788675134594813]
         obj=Grid(cfg,rho,layers,samples(b.r,z,False),samples(b.a,z,False))
         out(level=level,start=obj.eval(x,detail=True))
@@ -222,5 +228,6 @@ def main():
         out(**record);records.append(record)
         saved.update({f'level{level}':x,f'radial{level}':b.r,f'angular{level}':b.a,f'steps{level}':np.asarray(hist)})
         np.savez_compressed(dest/'free-actual-waist.npz',**saved)
+        print("DISK_ARRAY",hashlib.sha256((dest/"free-actual-waist.npz").read_bytes()).hexdigest(),flush=True)
         (dest/'free-shoulder-checks.json').write_text(json.dumps(dict(cfg=cfg,records=records),indent=2))
 if __name__=='__main__':main()

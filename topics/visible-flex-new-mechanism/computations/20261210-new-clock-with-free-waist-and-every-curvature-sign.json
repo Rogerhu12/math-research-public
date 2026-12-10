@@ -52,18 +52,20 @@
     [
       11,
       18,
-      65
+      58
     ],
     [
       19,
       30,
-      50
+      46
     ],
     [
       30,
       48,
-      40
+      36
     ]
   ],
-  "eta": 0.0001
+  "eta": 0.00005,
+  "previous": "first/free-actual-waist.npz",
+  "retained": "actual 26-step 11 by 18 spatial state"
 }
