@@ -141,3 +141,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.439.** [A conductor-25 certificate for the transverse variable alone](results/R57-four-hundred-thirty-ninth-supplement-a-conductor-25-certificate-for-the-transverse-variable-alone.md). The four Katz germs are independent even with the Gaussian weight fixed at zero. Three exact 1200-class period matrices cover every tame branch at five.
 
 - **R57.440.** [A fixed first weight and transverse ordinary orders twelve and fourteen](results/R57-four-hundred-fortieth-supplement-a-fixed-first-weight-and-the-transverse-orders-twelve-and-fourteen.md). Varying only the lower angular weight gives nonzero matrices on all but finitely many rays with simultaneous ordinary bounds from reflection and the usual ground ranks.
+
+- **R57.441.** [One ring class quadratic moment for both original residual groups](results/R57-four-hundred-forty-first-supplement-one-ring-class-quadratic-moment-for-both-original-residual-groups.md). At every large Gaussian split prime a nonzero finite quadratic moment modulo p kills both usual Sha p-parts. A unit donor cancels the ramified local comparison, including at inert F.
