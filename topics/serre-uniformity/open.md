@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-coefficient-prime-disk-removes-the-last-two-torsion-in-the-fixed-cubic-fiber**（已证明）：[完整证明](results/R2119-the-coefficient-prime-disk-removes-the-last-two-torsion-in-the-fixed-cubic-fiber.md)。共同 Y_p 零纤维的最后二挠例外完全消去。任意实际 K 且 p|J 时，原点与 B₀ 在同一携带真实项链的 p 进形变盘内；对任何潜在好约化阿贝尔靶，二者差的素于 p 挠性即相等。
+
 **R2119-short-split-ideal-directions-in-growing-kernels-of-the-original-coefficient-orbits**（已证明）：[完整证明](results/R2119-short-split-ideal-directions-in-growing-kernels-of-the-original-coefficient-orbits.md)。两种分解的正号中心值和负号导数均扩至增长核 6b≤exp(y·log(3y)^{3/2})，y=loglog(3p)。短分裂素方向用低秩格上的 Poisson 核保正，原极点筛可删掉此窗内任意多完整的≥5素幂。
 
 **R2119-one-untwisted-zero-fiber-for-the-actual-positive-cubic-orbit**（已证明）：[完整证明](results/R2119-one-untwisted-zero-fiber-for-the-actual-positive-cubic-orbit.md)。p≡2 mod 3 正号小 R_J 的任意原实际 K、任意高度统一到仅依 p 的 Y_p:T³=j 上同一 CM 商零纤维。原点次数≤3。非整皆严格为零；仅整且 p+1=3·2^a、[J]=[2p^r] 的指定 r 允许非零二挠。
