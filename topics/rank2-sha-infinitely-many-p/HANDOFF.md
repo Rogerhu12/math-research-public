@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e494e55f52f0ed56843335dcc8d8af8ef2244748
+最近读过的提交：c52d6451c41c527e56c8d5c59c17e413ad742c31
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -55,3 +55,7 @@
 ### R1709：One common set of slopes for simultaneous nonzero primitive split traces at every depth
 
 一浅多深分裂域中仅须排除同一组至多 e 条非零斜率，任意指定深度的本原迹均给实际秩一和完整有限主部。[完整证明](results/R1709-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md)。
+
+### R1710：The actual and reduced negative fixed groups in a minimum split field
+
+最小分裂域的全部负号通常主部和约化前后的不动子群分别可算，可除部分的影响由原余秩给出。[完整证明](results/R1710-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md)。
