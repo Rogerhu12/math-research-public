@@ -48,6 +48,8 @@ R272把原首位判据付成固定原G_d和Gauss–Manin连接的mod p有限jet�
 
 R273已把原divided首位读为同一固定模曲线的simple-supersingular-pole companion与指定η_p,x的有限留数配对。支持O_X(p)，两列F137/F219的评价对大p独立，仍可能同时与指定权重正交。需要控制这个真实配对的横向非零；不能把列rank、某个SS点值非零或任意另选权重当G1。
 
+R274付全部正n≡0(p−1)的真实n!c估值、ordinary shadow全p^h精度和Frobenius contraction、完整dyadic4阶对称e≥5及cutoff p−4。它仍只约束一个tame sector的稀疏指数；不能把这些估值当整个Gauss–Manin连接p曲率消失，也不能由对称/原primitive整体非零推首个指定divided系数非零。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

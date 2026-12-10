@@ -30,6 +30,12 @@ R270真正相对Waldspurger原period R_d满足R_d²=unit·K(aD₀^−s)，ord R_
 
 R272数学428289a7cdc6c2851ca21080b761114aeb9a440f/pushe231f35eee9fd01895dd126db4dbb9400511fc1b已#85登记；R271评论7569934926。继续原shadow精确各阶/旧四次对称及独立whole输入。
 
+## R274：原CM shadow全精度及旧四次对称
+
+[完整证明](results/R57-two-hundred-seventy-fourth-supplement-the-full-cm-shadow-and-dyadic-symmetry.md)。真实n!c0,n在所有正n≡0(p−1)为单位，故原n!c_d,n估值恰Θ_d(D₀γ^n−1)；不误称c0,n皆整。实际ordinary shadow由权(p−1)p^(h−1) CM theta/E_{p−1}^{p^(h−1)}给每个p^h精度，原ramified primitive Y与shadow相差Frobenius contraction，第j≥2阶估值完全保留。完整dyadic compact字符在1+i有4阶，真raw toric和对每k有效，迫Y=vB(v⁴)、e≡1(4)且e≥5。固定ρ代数映射对称与η同特征投影均付，inverse jet cutoff可到p−4；没有无穷p首位NV。
+
+R273数学907eca36a3be4f760e9996ee2f042995de2bd224/pushd44a4dcfcdc5f34ed39dd656e39636bf716f9366已#85登记；R272评论7569988472。继续独立原whole输入，稀疏矩估值不得擅当Gauss–Manin全p曲率为零。
+
 ## 真实提交与同步
 
 R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266 main06a90bcc3af2c68558f601881bb54d2020e2ed63、#85/7569498911。R267数学4bf43d4e2e1387c60d16a7fc3226170cde7a103d、pushe21dd89a8f2d83567a790b6e5241b1b6c5ae556d、#85/7569570976。
