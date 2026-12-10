@@ -163,3 +163,5 @@
 2026-12-10 17:52:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：Two nonzero logarithmic coefficients on the physical grid。两个实际有权对数均非零，原行与混合整行的一导不能同零，附项仍在伴随成分。
 
 2026-12-10 17:52:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：All residual-congruent split characters on the marked tangent。所有指定p幂挠同余特征的真实椭圆单位切向均非零。
+
+2026-12-10 17:52:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1658。指数二给出维四时旧交替标量与原主部指数的双向等式，原主部无限时三次单位标量逐层生成原可除群。
