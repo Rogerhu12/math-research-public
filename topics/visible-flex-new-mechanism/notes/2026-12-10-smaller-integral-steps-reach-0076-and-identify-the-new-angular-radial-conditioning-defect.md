@@ -238,3 +238,17 @@ thresholds and their duplicate directions will not be retried.
 The next numerical change must distinguish a finite range restriction
 from actual high-mode arithmetic loss, or enlarge the true physical
 directions; the old scalar corrector is not declared converged.
+
+## Complete canonical-field arithmetic audit and its interval-norm correction
+
+Native **48479743915/J148924097844**, trigger **a2f0822f2ee810996613167a96295751a6b25588**, source **64aff045b3c461001731de81d81c67e772dd054d**, restores exactly the accepted **0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d** decimals. At 21 specified radial points it evaluates all **49** actual product modes by a separate scalar Arb implementation, including the integrated Chebyshev background, de Boor local fields, complete angular convolution, beta dependence and physical weights. The comparison keeps each pre-existing radial-profile point value at its actual binary value; this is not an interval enclosure of the continuous profile.
+
+The three small-data implementation comparisons have norm bounds below **4.00e-32**. At **384 bits**, the actual mode-one value at y=.9999920564332517 is enclosed by
+`[-7.953813486517869486177543e-5 +/- 5.68e-30]`.
+The corresponding literal 113-bit value is `-7.953813486517869486177542690338747e-5`. Thus the approximately 7.95e-5 residual at this particular point is real for the saved field and fixed profile values; it cannot be explained by loss of 113-bit arithmetic. This statement concerns this field and point, not all radial profiles or the solvability of the full equation.
+
+The first 224-bit Chebyshev ball evaluation produces very wide intervals near the ends. Also, the original diagnostic's generic sum of products of zero-containing error balls has a possibly negative lower endpoint before square root, so some aggregate difference norms print `nan`. Those quantities are **not numerical bounds** and are not accepted as a complete precision comparison. They do not invalidate the separately displayed 384-bit mode-one interval. The corrected source **802374b89f53c48caeb919f25a0bc8bde98b3fad** bounds each absolute value by `abs(mid)+rad` before squaring and repeats only this missing arithmetic audit at 512 and 768 bits. It performs no nonlinear or QR step and preserves the same actual coefficients.
+
+Artifact **16369786323**, **56,514 bytes**, ZIP SHA-256
+`937f27d1704a0c9684552f9cbe4fcd065e1ec2ecbf0c1fdafb52565405fc4e79`,
+preserves the complete point values, both original precision levels and runtime receipt. The literal arithmetic computation took .789477939 seconds. The earlier direct-QR failures remain registered; repeating their three thresholds is not a new direction.

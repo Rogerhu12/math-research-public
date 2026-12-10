@@ -19,7 +19,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [本轮前完整H](notes/2026-12-10-handoff-before-the-exact-polar-map-and-complete-precision-audit.md)保所有旧父/退役/失败，不重旧步。
 
-[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：f75c20a5/48469747454/art16366526384保 **0a95a0a7**，q=.076、β=.1095201883081、K24N260，811×568闭Gram5.77354e−7、弦.0404042，完整PDE残7.90070e−5。后.077八步失败；新feca2828/48475685595/art16368915249直接QR三阈同eb5995a2方向，113-bit线残.99908594、零新步，1327点残7.95382e−5。新64aff045只从0a95对21真点/49模作224及384-bit完整系数与卷积价，区分函数空间/真实算术；旧cde为备份，fcb16只是同物新序列化。β仍建设变量。
+[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：f75c20a5/48469747454/art16366526384保 **0a95a0a7**，q=.076、β=.1095201883081、K24N260，811×568闭Gram5.77354e−7、弦.0404042，完整PDE残7.90070e−5。后.077八步失败；新feca2828/48475685595/art16368915249直接QR三阈同eb5995a2方向，113-bit线残.99908594、零新步，1327点残7.95382e−5。64aff045/48479743915/art16369786323的384-bit真峰−7.95381348651786948618e−5（半宽5.68e−30），不由113-bit算术解释；224-bit宽球及差范nan未算界，新512/768-bit绝对上界补齐；旧cde为备份，fcb16只是同物新序列化。β仍建设变量。
 
 [长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：74be9fc1/48442688105/art16356062153的 **2e7b42d1**，23旧步后独Gram.326119、466504足焦.980873、D2.838995、P.01064875。**35496bbd/48454583201** 真385→1180继续；仅109旧足及全部候选极点可恢复。建设D2.86/rho.286/焦.99/P.005；nominal腰标>.8591146804。
 

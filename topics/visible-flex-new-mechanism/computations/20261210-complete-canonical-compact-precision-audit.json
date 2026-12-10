@@ -2,8 +2,8 @@
   "accepted_local_state": "restored-actual-local/actual-final-nested-local.npz",
   "accepted_local_sha256": "0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d",
   "precision_bits": [
-    224,
-    384
+    512,
+    768
   ],
   "diagnostic_y_decimal": [
     "0.0000007",

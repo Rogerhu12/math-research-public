@@ -10,7 +10,10 @@ def emit(k,v):print(k+" "+json.dumps(v,allow_nan=False),flush=True)
 def exact_float(x):
     p,q=float(x).as_integer_ratio()
     return arb(p)/q
-def norm(v):return sum(x*x for x in v).sqrt()
+def norm(v):
+    # Directed upper enclosure: squaring a zero-containing generic product ball
+    # may have a negative lower endpoint. Bound each absolute value first.
+    return sum((abs(x.mid())+x.rad())**2 for x in v).sqrt()
 
 def chebval(c,x):
     a=arb(0);b=arb(0)
@@ -167,11 +170,11 @@ def calculate(data,ys,P,old_values,old_rows,precision):
             hdiffs[1].append(factor*(ddv+l1*dv))
             hdiffs[2].append(factor*(dddv+2*l1*ddv+l2*dv))
         records.append(dict(y=yt,mode_1_physical=str(raw[1]),mode_1_113=str(old_rows[1,j]),
-                            physical_vector_norm=str(norm(raw)),difference_from_113_vector_norm=str(norm(dif)),
+                            physical_vector_norm_upper=str(norm(raw)),difference_from_113_vector_norm_upper=str(norm(dif)),
                             complete_physical_rows=[str(v) for v in raw]))
     summary=dict(precision_bits=precision,points=len(ys),all_product_modes=2*K+1,
-                 complete_113_difference_norm=str(norm(differences)),
-                 physical_height_y_jet_difference_norms=[str(norm(a)) for a in hdiffs],
+                 complete_113_difference_norm_upper=str(norm(differences)),
+                 physical_height_y_jet_difference_norm_uppers=[str(norm(a)) for a in hdiffs],
                  selected_point_differences=[{k:v for k,v in a.items() if k!="complete_physical_rows"} for a in records])
     return allrows,summary,records
 
@@ -191,14 +194,14 @@ def main():
         rows,summary,records=calculate(data,ys,P,old_values,old,precision)
         if previous is not None:
             errors=[a-b for ar,br in zip(rows,previous) for a,b in zip(ar,br)]
-            summary["difference_from_previous_precision_norm"]=str(norm(errors))
+            summary["difference_from_previous_precision_norm_upper"]=str(norm(errors))
         previous=rows
         (out/("complete-canonical-residual-"+str(precision)+".json")).write_text(json.dumps(dict(summary=summary,points=records),indent=2)+"\n")
         summaries.append(summary);emit("CANONICAL_COMPACT_PRECISION",summary)
     report=dict(parent=digest,K=K,N=N,old_mode1_peak=float(abs(old[1]).max()),
         old_all_mode_peak=float(abs(old).max()),scalar_implementation_gate=gate,precision_comparisons=summaries,
         seconds=time.perf_counter()-began,
-        scope="New arithmetic diagnostic of the exact canonical coefficients at specified points. "
+        scope="New arithmetic diagnostic of the exact canonical coefficients at specified points; every reported norm is a directed upper enclosure. "
               "The profile values at each point are the same literal binary values used by the existing evaluator. "
               "No new nonlinear step, exact profile enclosure, whole-domain residual bound or frozen-g family.")
     (out/"actual-complete-canonical-precision-audit.json").write_text(json.dumps(report,indent=2)+"\n")
