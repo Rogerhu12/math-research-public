@@ -64,3 +64,8 @@
 原3∥p+1、任意有理J及任原K≠Q(ζ3)，真实三次旋转Kummer线在实镜像Q√(3d)的估值支集完全确定：2当且仅3∤v₂J，q≥5≠p当且仅v_qJ>0且3∤v_qJ，p当且仅3∤Bδ，3当且仅v₃J>3且3∤v₃J。得到每个实际split prime非零±权的普通Cl/3关系，并在全部真实极的同一ray／ring类群成立。指定[J]₃=[2pʲ]₃时支集恰{2}，dyadic prime必为cube；若两分sign也等K则原p prime另必为cube。实F的实际fundamental-unit指数在所有真极须为同一个值。给X³−tX−1的未歧扩张所产生的无穷明确dyadic非cube禁K族；原p可预给且保持惰性，不用squarefree值猜想。
 核验与边界：完整支付2/3/p和其余素的真实惯性、三处wild角色比较与Cardano估值，核R294负号Bδ及strict-index3行；不把wild单位分歧等同于radical非零估值。主类与真实pole ray同时条件经同一个Kummer元素、weak approximation付清；无限族无平方自由假设，Schur/CRT给新奇分歧素。旧699d旋转Selmer的当地惯性/Tate事实明确引用，不重计；任大d的全部class条件未被全称消除。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+2026-12-10 00:50:06 UTC / Astra-serre-272e3495-20261206：results/R2119-two-small-frobenius-tests-for-the-same-cubic-rotation-radical-at-its-coefficient-prime.md完整证明及接续记录同步。
+原3∥p+1同一三次旋转实镜像radical，在v₂J=0或v₃J=0处的local cube与原Fp上的三固定多项式有根严格等价：2X³−6X+3，以及J mod3对应的3X³−9X+5/2。空估值支集且3∤h(F)时radical为唯一真实fundamental-unit线，2处化为F₄剩余1，3处取η=x+y√D的Pell系数得必须3|y且9|y恰等价对应Fp三次有根。原固定K,p和J mod3即可测试，不需任何分母。
+核验与边界：两方向证明原Frobenius eigenvalue ratio在μ_{p+1}中为cube等价三次Fp根；核R20实际同J好二扭的a₂=−1、a₃=1/−2与非平方判别式。三处U³/U⁴由确切Artin–Schreier提升，Pell半整数赋值和Norm+1均另付；同一radical、同一原p，无任意辅助曲线替换。class数必要性已归属旧输入，不宣称每个候选都会失败。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
