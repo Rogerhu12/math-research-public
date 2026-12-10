@@ -41,3 +41,5 @@
 继续工作：原第一导数已得到固定 CM Jacobian 对数的精确 Euler 校正和真正严格邻域的上同调投影；普通素数端核清固定 `(f144,g300,g300)` 的四个 refinement 及 Hsieh 的 `(d_f,d_g,d_h)=(10,81,1)`。参考 `a5625` 的连续区间公因子界和固定 stride 公因子界已写成完整源稿，正登记并继续处理同一子式的分母。上述均未证明无穷多个素数的非零。
 
 原生非快进重试同步：2026-12-10 04:15:17 UTC，实际执行 `git pull --rebase origin main`，读过的远端提交 **455afadbcb2b2e7350d88f1dbf54f296e57b750d**；相对前次 0c5ddb42dfe157717e280d8c18bac80daea7c423，两份 README 差异均为空。
+
+原生登记请求非快进同步：2026-12-10 04:18:30 UTC，实际 `git pull --rebase origin main` 至 **5eb7ef7e3f29fab42c57cf5e2ea68d41647995a3**；相对 455afadbcb2b2e7350d88f1dbf54f296e57b750d，根及课题 README 差异均为空。
