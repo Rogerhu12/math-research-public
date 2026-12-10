@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：b2f4d29b647688287a0a14a55284711e1efe671b。
+最近读规：3efa485ca13ec2d1571149362ea0c371629350cf。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -74,3 +74,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R643 同一闭球面两共振缝和非特征活动口](results/R643-two-resonant-circles-on-a-single-closed-reference.md)，同一对称闭基面上两固定盘各自的真等距族均延过中央整圈，初始接合已成。
 
 - **已证明** [R644 两固定缝近旁的相对行列式障碍](results/R644-relative-determinants-at-two-stationary-departures.md)，固定阶与两组变形值时，任意充分近的本质闭口均不能接两盘，含任意刚体放置。
+
+- **已证明** [R645 四次分裂的两端高阶贴合刚性](results/R645-rigidity-of-two-nearby-resonant-departures-in-the-quartic-splitting.md)，精确差方程全角估计排除R643大阶双盘小量接合，独立放置亦不行。
