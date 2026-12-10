@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-polynomial-coprime-central-witness-and-the-fifth-target-without-any-base-rank-hypothesis**（已证明）：[完整证明](results/R2119-a-polynomial-coprime-central-witness-and-the-fifth-target-without-any-base-rank-hypothesis.md)。实际 K=M，任意变化 [zb]=x：去掉基曲线 Sel₂ 有界或中心非零的假设。第五靶解析秩一即有整点 rad(6x)≫p^δ 与任意分母调节子界，含坏二、任意类群。固定同余类的二扭一次矩给与 6x 互素、大小 S^{O(1)} 的中心非零辅助扭。
+
 - **R2119-a-polynomial-lower-bound-for-the-varying-cubic-support-at-a-rank-one-fifth-eisenstein-target**（已证明）：[完整证明](results/R2119-a-polynomial-lower-bound-for-the-varying-cubic-support-at-a-rank-one-fifth-eisenstein-target.md)。实际 K=M，任意变动 x=[zb]，S=rad(6x)。整 J 时第五靶二进好且 Sel₂ 维一即有绝对 S≫p^δ。更一般基曲线二下降有界或中心值非零时，原解析秩一扭的 Reg≪S^A p^{7/8+ε}（p>S^A）。用全层周期、整环面求和与未分歧亏格特征控制变化的基曲线。
 
 - **R2119-every-principal-series-lift-of-a-nonselfdual-residual-cusp-character-on-the-original-three-pairings**（已证明）：[完整证明](results/R2119-every-principal-series-lift-of-a-nonselfdual-residual-cusp-character-on-the-original-three-pairings.md)。任意实际 K、非整 J、n=pʰ：每个模三非自逆尖角色的全部 3^{v₃(p−1)} 个主系列提升，各有一个真实正秩新形式 f，层恰 9p^{2a}，a 为该角色导子指数。其原三标 Rankin 中心值消失；J 在 Q₃ 是立方时至少二阶。仅四阶剩余有 CM 可能。
