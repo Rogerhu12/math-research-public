@@ -1,0 +1,81 @@
+name: R634 causal cross-foot operators on the original signed material body
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-causal-opposite-body.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 33
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r617_material_temporal_normal_form.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_causal_opposite_body.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_joint_causal_action.py
+      - name: Pull and compare both complete rule files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu -o pipefail
+          git pull --rebase origin main
+          mkdir -p result
+          printf 'R634_CAUSAL_PULL %s %s\n' "$(date -u --iso-8601=ns)" "$(git rev-parse HEAD)" | tee result/actual-pull.txt
+          rule() {
+            actual=$(git rev-parse "HEAD:$1")
+            printf 'R634_CAUSAL_RULE %s %s\n' "$1" "$actual" | tee -a result/actual-pull.txt
+            if test "$actual" != "$2"; then
+              gh api "repos/$GITHUB_REPOSITORY/git/blobs/$2" --jq .content | base64 -d > "$RUNNER_TEMP/prior"
+              git show "HEAD:$1" > "$RUNNER_TEMP/current"
+              diff -u "$RUNNER_TEMP/prior" "$RUNNER_TEMP/current" || true
+              return 1
+            fi
+          }
+          changed=0
+          rule README.md b9484a599d60e395cafa7258690df32bca330fc2 || changed=1
+          rule topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || changed=1
+          test "$changed" = 0
+          base=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          test "$(git hash-object "$base/r617_material_temporal_normal_form.py")" = 8f880eba0da33e125f861e80bce17a86f991cde1
+          test "$(git hash-object "$base/r634_causal_opposite_body.py")" = 0d0d5b1ed72dc990dbf64aabbcfca24150055f38
+          test "$(git hash-object "$base/r634_joint_causal_action.py")" = 1dbc5bdd4b69625e84d236cd5d327f276e77bf4d
+          cp "$base/r617_material_temporal_normal_form.py" "$base/r634_causal_opposite_body.py" "$base/r634_joint_causal_action.py" "$RUNNER_TEMP/"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48202072911
+          artifact-ids: '16237058238,16237576204,16237556121,16237526151,16237446000,16237436726,16237376120,16237167017,16237152865,16237061725,16236487582,16236402591,16236173726,16236167626,16236152605,16235298998'
+          path: data
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48212975793
+          artifact-ids: '16241741828'
+          path: aligned
+      - name: Enclose the common two-foot kernels and every intermediate material cutoff
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          python -m pip install -q numpy numba mpmath
+          python "$RUNNER_TEMP/r634_causal_opposite_body.py" data aligned result
+          python "$RUNNER_TEMP/r634_joint_causal_action.py" result result
+          sha256sum result/* > "$RUNNER_TEMP/checksums"
+          cp "$RUNNER_TEMP/checksums" result/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: causal-opposite-body-${{ github.run_id }}
+          path: result
+          retention-days: 7

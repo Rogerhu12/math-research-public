@@ -9,6 +9,8 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [两物理坐标经过整个P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)真消两维：四Schur号+2.20565,+1.39642;+3.19168,−.79138，det<−6.2025、逆<2.0493，连P产品逆<5.7460e7。余**61386=61383迹+三原控制**，两gauge/phase及全部余部耦合准确重构。root独核79Q164门、49原ceil与真正共同cap majorant；余61386自身逆仍开放。
 - [同材料钟双轮廓传播](results/R634-two-contour-material-clock-propagation.md)输入带.0023749至.0018024范<1.30e7，两向/两角号/mean保。[物理355远臂](results/R634-distant-physical-cap-feedback.md)、[全51808光学头](results/R634-complete-optical-head-feedback.md)及[原全边框](results/R634-original-borders-in-optical-head-feedback.md)的双臂尾已保同一无限P内部。
 
+- [因果双脚核与全中间cut](notes/2026-12-10-e68bc6c3-R634-causal-opposite-foot-kernels.md)给整个谱的HS恒等式、真Jost误差与两端权Duhamel判据；mean保两真列。中央首次插入和joint四块reader使用同原16物料，不重算PDE，完整61386逆仍未成。
+
 ## 原连续材料系统与指定源
 
 - [原355完整B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)逆≤1e8；两帽/mean/16ηκ/双gauge/全连续P5⊥均保，原惯性计8773827。原Gauss有效unheld<7.104796e−10、held<7.158933e−10，不代全有限逆。
