@@ -531,3 +531,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
 
 - A：[三段实肩](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)：4096焦.96219/.95519，球心余+.53444；绕2长镜最多.13563，实需.35694。
+
+- A：[真盘重建](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)：新厚度口独谱.094301、焦.998221、径1.470052，领仍变号。
