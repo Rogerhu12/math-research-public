@@ -103,3 +103,6 @@ A simple elementary divisor is forced but extra ones are not excluded. Need leng
 
 ### R358: 原惰性 Rubin 函数二阶导数的双向判据
 尚缺两曲原点二阶导数在无穷多个不同惰性素数不同时为零，偏移点非零不可替代。 [R358](results/R57-three-hundred-fifty-eighth-supplement-the-second-derivative-of-the-original-positive-rubin-function-at-inert-primes.md).
+
+### R359: 单个显式固定对覆盖分裂素数的 87/88
+固定双槽上的几何原投影仍未知；87/88 只计辅助区分和余项消去。 [R359](results/R57-three-hundred-fifty-ninth-supplement-one-explicit-shared-pair-for-a-relative-87-of-88-split-primes.md).

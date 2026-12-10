@@ -394,3 +394,6 @@ At each large inert prime the true finite-weight pairings recover a nonzero alte
 
 ### R358 — 原惰性 Rubin 函数二阶导数的双向判据
 For every large inert prime, finiteness of the original usual primary is equivalent to nonvanishing of the second derivative of the original positive-line Rubin function at augmentation. Lei’s bounds plus R357 force two simple signed factors in the finite case.
+
+### R359 — 单个显式固定对覆盖分裂素数的 87/88
+A single explicit shared pair covers relative density 87/88 among split primes; seven choices also give both local nonanomaly tests. Includes the complete integer certificate for 28 auxiliary central values.

@@ -34,14 +34,18 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-eighth-supplement-the-second-derivative-of-the-original-positive-rubin-function-at-inert-primes.md)：对全部大惰性 p，原通常 Ш[p∞] 有限当且仅当原正线函数在平凡点二阶导数非零，此时带符号模局部化为两个单因子。Lei 已有长度夹逼；R357 的单因子给有限方向所缺上界。
 
+## R359：单个显式固定对覆盖分裂素数的 87/88
+
+[全证](results/R57-three-hundred-fifty-ninth-supplement-one-explicit-shared-pair-for-a-relative-87-of-88-split-primes.md)：取 89,5 锚定 η，(η,η⁴³) 固定且两曲共用，区分条件恰 γ(π)≠1。28 个中心以整数误差证书核验，七个显式对还能保证局部非异常。密度只指辅助条件。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 3bf2e544293b25ff474c2420a4774f5a69884ea8
-- native_public_pull_observed_utc: 2026-12-10 11:28:33 UTC
+- native_public_read_commit: 15a95d5f7d1941d1a4befe6f0bc09396d09ccf98
+- native_public_pull_observed_utc: 2026-12-10 11:30:59 UTC
 - api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
 - api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
 
@@ -58,3 +62,5 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 2026-12-10 11:17:00 UTC 公库恢复实际pull 611638cc432af7b9d759f93f6318d36c564ddf90 双规则同。
 
 2026-12-10 11:25:51 UTC 公库恢复实际pull 801eabb4b8a7ba0ef8b1951c0a339473b5763eab 双规则同。
+
+2026-12-10 11:30:59 UTC 公库恢复实际pull 15a95d5f7d1941d1a4befe6f0bc09396d09ccf98 双规则同。
