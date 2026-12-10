@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level**（已证明）：[完整证明](results/R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level.md)。原 K=k₂=M、9∣p+1 的整点：三条二扭共用两个 Selmer 空间，两侧 Cassels–Tate 配对各为 j 的仿射函数；两维均偶时 Pfaffian 积被 t³−t 整除。未扭两条由下层一次下降控制，原两侧总维一即同时秩一。另给任意分母的局部判据。
+
 - **R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target**（已证明）：[完整证明](results/R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target.md)。原 K=k₂=M：任意分母排 x=Jb 在 19 的 [2] 和 43 的 [9] 两个局部槽。大整点三支撑必有共同真素；R=R_{Jb}<cp^δ 则 2+2a≤dim Sel₂(A_x)≤1+dim Cl(Q∛x)[2]。R=1 的任意分母只余 4、12 两类，且分母高度占比趋于一。
 
 - **R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type**（已证明）：[完整证明](results/R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type.md)。真极与实际 S₃ 二标：每个剩余阶＞4 的主系列提升还有原二标标准表示的投影，η(2)≠±1 时仍在层 9p^{2a}。两符号域为不同虚二次域且 J 非立方，得八维中心零值；二标域 M 时两种三次方向各有零值。

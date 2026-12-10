@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：27640b602c5b830beea72de075f53f4f5e39b3a7。
+最近读过 README 的提交：9a6f296763c18b93897997cdf62f6c66ae1ffd1f。
 
 ## 近期已证明
+
+- **R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level**（已证明）：[完整证明](results/R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level.md)。原 K=k₂=M、9∣p+1 的整点：三条二扭共用两个 Selmer 空间，两侧 Cassels–Tate 配对各为 j 的仿射函数；两维均偶时 Pfaffian 积被 t³−t 整除。未扭两条由下层一次下降控制，原两侧总维一即同时秩一。另给任意分母的局部判据。
 
 - **R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target**（已证明）：[完整证明](results/R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target.md)。原 K=k₂=M：任意分母排 x=Jb 在 19 的 [2] 和 43 的 [9] 两个局部槽。大整点三支撑必有共同真素；R=R_{Jb}<cp^δ 则 2+2a≤dim Sel₂(A_x)≤1+dim Cl(Q∛x)[2]。R=1 的任意分母只余 4、12 两类，且分母高度占比趋于一。
 
@@ -26,10 +28,8 @@
 
 - **R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor**（已证明）：[完整证明](results/R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor.md)。任意原旋转域、p≡5 mod 12：移去任意组非三倍偶阶真极，对初始两侧三同源 Selmer 群只做一次局部矩阵，必有 2(r₁+r₂)≤s₁+s₂+o₁+o₂−1。无极间立方假设；满秩方阵同时出现即矛盾。另给原 Frobenius 允许下可同时满秩的条件。
 
-- **R2119-full-height-and-simultaneous-depth-from-any-one-bounded-gaussian-multiplicity**（已证明）：[完整证明](results/R2119-full-height-and-simultaneous-depth-from-any-one-bounded-gaussian-multiplicity.md)。实际 K=Q(i) 时任一非零偶角的重数 ≤R 即有全高 h(J)≪ᵣp²log(2p)，含三条有理靶和立方时另三条。保留双 diamond 符号、全部有限极；同一 p 深度恰一，同域另一素数幂 Q≪ᵣ√p log^{3/4}(2p)，全极阶含 p² 或整 J 时更强。
-
 ## 当前缺口和工作文件
 
-用原模三最小层给共同域分支的分子立方支撑下界；继续把固定三同源配对用于三条二扭和两条未扭。
+在不同原系数素间共用同一个模三表示，给分子与分母真立方支撑的最小层界；检查三条二扭的解析秩条件。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
