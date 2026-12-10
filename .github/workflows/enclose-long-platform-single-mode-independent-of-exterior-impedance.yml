@@ -1,36 +1,44 @@
-name: Construct a full physical support cap on the swept Beta rim
+name: Advance the actual swept-rim Beta disk using physical boundary energy gradients
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-full-physical-positive-cap-on-the-actual-swept-transverse-beta-rim.json
+      - topics/visible-flex-new-mechanism/computations/20261210-boundary-fixed-physical-support-directions-on-the-actual-transverse-beta-cap.json
 permissions:
   contents: read
   actions: read
 jobs:
-  cap:
+  shape:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_transverse_beta_cap_by_harmonic_boundary_energy_shape_derivatives.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-full-physical-positive-cap-on-the-actual-swept-transverse-beta-rim.json
+            /topics/visible-flex-new-mechanism/computations/20261210-boundary-fixed-physical-support-directions-on-the-actual-transverse-beta-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
           run-id: 48526952852
           artifact-ids: 16395566915
           merge-multiple: true
-          path: input
+          path: input/rim
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48533970575
+          artifact-ids: 16401120177
+          merge-multiple: true
+          path: input/disk
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py topics/visible-flex-new-mechanism/computations/20261210-full-physical-positive-cap-on-the-actual-swept-transverse-beta-rim.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_transverse_beta_cap_by_harmonic_boundary_energy_shape_derivatives.py topics/visible-flex-new-mechanism/computations/20261210-boundary-fixed-physical-support-directions-on-the-actual-transverse-beta-cap.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: physical-thermal-cap-on-the-swept-beta-rim
+          name: harmonic-shape-corrected-actual-beta-cap
           path: report/

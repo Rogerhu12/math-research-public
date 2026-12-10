@@ -170,3 +170,5 @@
 - [真实接缝七维向内锥](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)：仅全域C²粘接时用分布向内迹，抛物端口上严格二次暴露的方向必须指向规定侧，转斜率孤零也可判。
 
 - [相邻两相的七元边界判据](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)：平均浸入仍正，割线为其无穷小等距场；不需帽内径向或时间导数，唯一最大且严格外向即排。
+
+- [真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)。24组实际正帽，两侧完整12迹能谱和三Gram独网。

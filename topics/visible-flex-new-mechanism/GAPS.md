@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+B：[真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)的24组全盘实测以48533970575原件1c89e273收尾。独立96×320、12迹P1能谱[.78577683,1.28031236]，原Gauss材料三Gram峰75.20，均无连续误差界。48518147713旧另一帽的射线中批失正、积分位置偏差达1.32，不能用作全盘内距证。全闭几何与双宏另由f5e86e28严格支付。当前同时改真实正帽物形、边迹能量和谐坐标推前面积；根所排旧原两盘/U/长短鼻的六标固定放置须换运动。
+
 [整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。
 
 [真扫圆座到整横截抛物口](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)：同一真实非圆Beta腰，新常负曲率段+.0001220703125横截带已获整个反射带的C⁴位置，r=.294双焦<.957895、正流>.0379391、D<2.888022。扫座余>.017649、原强制弧耗尽。末圈还需同一完全径g正帽及整闭全时管/幅度/冻结精化；不能把原解析Beta的1ppm有限位置或另一初球的D迁入。根已报固定两盘原六标摆放1ppm有内球路径障碍，须改运动或摆放，后续以其正式证为准。

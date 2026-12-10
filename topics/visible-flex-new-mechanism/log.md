@@ -361,3 +361,6 @@ B：同一横截Beta口462789ad的全正盘实物搜索，只读原件。比较�
 - 2026-12-10 A：[仅C²的内向弱迹](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)；App#86最后403 11:22:25 UTC，全组暂停12分钟后根独验。
 
 - 2026-12-10 A：[不需时间导数和内在转动](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)；整边七元一次式实价双读数，脚本r940_price_the_seven_motion_inward_cone_on_the_true_transverse_rim_in_two_independent_traces.py，每个候选接触全8192对。
+
+B：[真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)的24组全盘实测以48533970575原件1c89e273收尾。独立96×320、12迹P1能谱[.78577683,1.28031236]，原Gauss材料三Gram峰75.20，均无连续误差界。48518147713旧另一帽的射线中批失正、积分位置偏差达1.32，不能用作全盘内距证。全闭几何与双宏另由f5e86e28严格支付。当前同时改真实正帽物形、边迹能量和谐坐标推前面积；根所排旧原两盘/U/长短鼻的六标固定放置须换运动。
+新实际整盘在同一462789ad/1c89e273实体上开放40支撑方向，真实谐边能/面积梯，独立全三Gram及新几何另价。
