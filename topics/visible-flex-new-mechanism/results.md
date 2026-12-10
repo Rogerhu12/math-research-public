@@ -202,3 +202,6 @@
 - [4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md)：d=.7横截，整真Cauchy带|X|<1.457，r=.295焦<.986且N·AY>.010，真实N出口图。
 
 - [全近弧](results/R940-the-424-ramp-keeps-a-two-sided-characteristic-wedge-and-strictly-exposes-every-pair-up-to-arclength-021.md)：h±C/d组合导抵消，真实4.24圈两点腰弧距ℓ≤.21时有序球心差≥.00012ℓ²。
+
+- [趋近等距的保法向改形必须配对整个有号曲率测度及其正负分量](results/R940-a-uniformly-thick-gauss-support-family-approaching-an-intrinsic-isometry-must-match-the-signed-curvature-measure-and-its-components.md)。原材料空间上的极限配准为双 Lipschitz 同胚。
+- [依赖世界位置的接触变换及全局嵌入判据](results/R940-a-position-dependent-conormal-change-can-move-the-parabolic-set-and-has-an-explicit-global-embedding-test.md)。位置、法向及其材料导数只使用原曲面的二喷，新法向能移动抛物集。
