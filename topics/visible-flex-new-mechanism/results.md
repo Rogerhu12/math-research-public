@@ -306,3 +306,5 @@
 - R940 已证明 [螺旋长经线](results/R940-the-two-tilted-axis-meridians-force-the-long-branch-of-the-chord-bound-for-an-alternating-helix.md) 极高.53至.80且达.290管，真双镜共经长须>2.29，包含可能的整转。
 - R940 已证明 [螺旋换向](results/R940-reversing-the-helical-torsion-before-both-mirrors-lifts-the-low-meridian-while-keeping-the-sweep-and-all-waist-normal-balls.md) 轴V_z>.687，扫长1.354强迫标差>.801，带滚球.270；闭物需D₀<2.65、H>.46。
 - R940 已证明 [两镜共径](results/R940-two-physical-mirror-geodesics-constrain-one-angular-radius-by-a-linear-curvature-budget-and-a-boundary-moment-test.md) 共同J须满足弦下界和小曲率两侧线性界，极三喷由双径终曲率给出。
+
+- R940 已验证 [第五球全时有符号转角与跨腰路网](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。五个实际整腰步骤将独网谱降到 $.63476934$，给出全腰任意重标的路网和滚动宽度必要窗。
