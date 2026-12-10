@@ -48,6 +48,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-twenty-ninth-supplement-prescribing-either-side-of-a-rational-quotient-at-the-minimal-half-period.md)：权重步长降到 40。四种各密度 1/5120 的普通素数，可任取有限批及精度，由同一最小半周期实现全部亏格坐标置换，保持两原全长；加倍消去置换。
 
+## R430：半周期的全部初等因子轮廓与双倍权重的精确抵消
+
+[全证](results/R57-four-hundred-thirtieth-supplement-elementary-divisor-profiles-and-signed-lengths-under-doubling.md)：固定 p 纵深时每个初等因子指数最终仿射，正斜率个数恰为通常地面余秩。E10001 有无限阶点，四坐标带号比基线 3n，全坏则至少 5n。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -56,6 +60,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：对角固定椭圆核的非平行系数表示；比较首次半周期的四个与八个强制因子。
+下一步：把非平行 CM 权转成固定标记的椭圆 Kronecker 级数，估第一半周期的主项。
 
-最近读点：d14cf5e55622c35342db0a988de9677c532cbfeb
+最近读点：57e79981c951c9c9d70872a709ae1774e2b6c1fb
