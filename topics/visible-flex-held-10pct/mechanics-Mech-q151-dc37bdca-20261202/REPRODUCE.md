@@ -453,3 +453,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 654 — 同会话既有中间回执的可达性核对
 
 [原始数值和来源](notes/batch654_existing_intermediate_direct_name_check_4f20805d.json)。行政清单仅加此只读CASE，去掉新增的一行后逐位同。按参数在本作业真实checkout复查文件名、字节、Git blob和原类别，不以无直接命中断定没有读者。
+
+## Batch 655 — H060固定自由80°首段双点实算与原档核对
+
+[原始数值和来源](notes/batch655_first_H060_713_material_blocks_and_original_archive_request_4f20805d.json)。绑定16401943601整档和638原读者；按原序、方向、物理点和继承游标逐项核对，不能以结束摘要代独立检查。

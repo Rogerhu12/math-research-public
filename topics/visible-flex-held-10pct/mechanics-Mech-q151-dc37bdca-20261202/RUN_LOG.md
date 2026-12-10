@@ -564,3 +564,7 @@ R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三R
 ## Batch 654 — 同会话既有中间回执的可达性核对
 
 [原始数值和来源](notes/batch654_existing_intermediate_direct_name_check_4f20805d.json)。仅查原650树的79件候选、同路径Git摘要和直接文件名引用；不调整原件或原数。
+
+## Batch 655 — H060固定自由80°首段双点实算与原档核对
+
+[原始数值和来源](notes/batch655_first_H060_713_material_blocks_and_original_archive_request_4f20805d.json)。638 run48527356609/job149085615761 六段[159,872)均正常结束，713次block、23个存储组。仅其计时，未核新点。

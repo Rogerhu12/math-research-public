@@ -1,17 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 654,
+  "batch": 655,
   "jobs": [
     {
-      "name": "inspect-historical-intermediate-receipt-usage",
-      "script": "inspect_historical_intermediate_receipt_usage_4f20805d.py",
+      "name": "read-H060-original-paired-lane-159-872-after-638a",
+      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_historical_intermediate_receipt_usage_4f20805d.json",
+        "{task}/parameters/read_H060_F51_original_material_lane_159_872_after_638a_4f20805d.json",
         "--plan-sha256",
-        "baf1d218ba79e00c25433f3e5c056752187811f189c035480847f7b13f7fc05d",
+        "cb27f14123f33a5e442bef06a16c32e1798813a24dbd56fa8f312f9dd1ca5403",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

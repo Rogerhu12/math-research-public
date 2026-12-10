@@ -1,0 +1,100 @@
+{
+  "completed": {
+    "file": [
+      "results/runs/48527356609/extension-1-H060-F51-preserve-original-paired-material-lane-159-872/output/H060_original_material_lane_summary.json",
+      12283,
+      "0009869fba458c77ca13ad50cc774895695e66e4b04cde7637ad6cb5b53bbcc1"
+    ],
+    "git_blob": "2c3dd7ac8fbd00dd1820eeb3cd534b6f79969017",
+    "ref": "15058eaa8199e5b8e14cfbdaf990b3e255318686"
+  },
+  "index": {
+    "file": [
+      "results/runs/48527356609/extension-1-H060-F51-preserve-original-paired-material-lane-159-872/output/H060_verified_material_lane_index.json",
+      7270,
+      "a24fac7f5a88587de490da803be708da19d5546263c95ded0589dbc2e9100c2e"
+    ],
+    "git_blob": "7b4fe56d7f93a25dcbc78459e755235643a8da32",
+    "ref": "15058eaa8199e5b8e14cfbdaf990b3e255318686"
+  },
+  "worker": [
+    "parameters/measure_H060_F51_original_material_lane_159_872_4f20805d.json",
+    "2f696c00c9d2a0ee3164561d235c4c10633d8aeb4ffc5efe3de15634b8b8ec6f"
+  ],
+  "execution": {
+    "run_id": 48527356609,
+    "job_id": 149085615761,
+    "source_commit": "6d19accd6668fdbbd30e9760ed07252b9d93eac8",
+    "attempt": 1,
+    "case": "H060-F51-preserve-original-paired-material-lane-159-872"
+  },
+  "archive": {
+    "run_id": 48527356609,
+    "job_id": 149085615761,
+    "source_commit": "6d19accd6668fdbbd30e9760ed07252b9d93eac8",
+    "archive_id": 16401943601,
+    "archive_name": "q151-extension-48527356609-1-H060-F51-preserve-original-paired-material-lane-159-872",
+    "archive_bytes": 49741258,
+    "archive_sha256": "01624ebd1767b8c0f7159c92521fb1c3a51e505acb54b7045c8e67ee00135f72"
+  },
+  "summary": {
+    "section_exits": [
+      [
+        159,
+        287,
+        "section_complete"
+      ],
+      [
+        287,
+        415,
+        "section_complete"
+      ],
+      [
+        415,
+        543,
+        "section_complete"
+      ],
+      [
+        543,
+        671,
+        "section_complete"
+      ],
+      [
+        671,
+        799,
+        "section_complete"
+      ],
+      [
+        799,
+        872,
+        "section_complete"
+      ]
+    ],
+    "banks": 23,
+    "elapsed_s": 3162.288682449,
+    "block_s": 2800.666890972,
+    "fraction_block_time": 0.8856455473265186
+  },
+  "requested": [
+    [
+      "parameters/read_H060_F51_original_material_lane_159_872_after_638a_4f20805d.json",
+      1672,
+      "cb27f14123f33a5e442bef06a16c32e1798813a24dbd56fa8f312f9dd1ca5403"
+    ],
+    [
+      "parameters/read_H060_F51_original_material_lane_159_872_after_638a_4f20805d_job.json",
+      429,
+      "a91b699e390875ba47bc7c3f8152c1e6a15c250a2528f3af80eaf317ff40c3b4"
+    ]
+  ],
+  "confirmed_by_independent_reader": null,
+  "trial_decision": null,
+  "workflow_usage": {
+    "path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+    "ref": "c09bf4b04166def7b01b5db6c78de983b2e738f6",
+    "bytes": 17483,
+    "git_blob": "afff7586c0c5c7e1a470a31cadd7a0fe8a4a6903",
+    "sha256": "f355044e92e4a9476b66c92d2295126e0e7e520bfc24534f1fe8892847f88d2e",
+    "hits": []
+  }
+}
