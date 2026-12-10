@@ -530,3 +530,5 @@
 - [第五球保周长新腰的实际管、双宏及真实初材料](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
 
 - [较强H全步共形修复仍超限，固定21截面靶五网正曲率预算](results/R940-the-full-harmonic-gain-remains-outside-the-physical-tube-after-area-normalized-conformal-repair-and-the-frozen-spatial-target-has-a-positive-curvature-surplus-in-five-quadratures.md)。两实体的谱与管分别计；[三真实时截面的共同张量表示](results/R940-positive-mixtures-of-real-time-sections-can-realize-the-optimal-common-relative-gram-tolerance-on-a-compact-material-surface.md)和[固定面积、H的正曲率靶构造](results/R940-the-positive-curvature-budget-of-a-torus-comparison-metric-can-be-restored-with-fixed-area-and-marked-periods-in-an-arbitrarily-small-C1-neighborhood.md)给比较度量的独立条件。
+
+- [固定乘积参照下实际1/4物理和材料步](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。自身上径、有向双幅和像幅已重价，双时H全谱与连续法管正独立包覆。
