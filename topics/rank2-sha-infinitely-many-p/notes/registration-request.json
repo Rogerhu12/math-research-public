@@ -1,35 +1,13 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [
-    {
-      "number": 1656,
-      "source": "notes/2026-12-10-strict-decrease-in-the-order-on-many-mixed-conductors-from-a-higher-elementary-divisor-of-the-single-trace-kernel.md",
-      "result": "results/R1656-one-determinant-for-the-three-prime-classes.md",
-      "title": "Strict decrease from a higher single-conductor elementary divisor",
-      "summary": "若单导子最大有限长度至少四，则至少p减二再减原阶个混合斜率的真实指数降至少二。"
-    },
-    {
-      "number": 1657,
-      "source": "notes/2026-12-10-two-nonzero-logarithmic-coefficients-on-the-physical-thirteen-grid.md",
-      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
-      "title": "Two nonzero logarithmic coefficients on the physical grid",
-      "summary": "两个实际有权对数均非零，原行与混合整行的一导不能同零，附项仍在伴随成分。"
-    },
-    {
-      "number": 1657,
-      "source": "notes/2026-12-10-the-complete-set-of-residual-congruent-split-characters-in-a-marked-elliptic-unit-tangent.md",
-      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
-      "title": "All residual-congruent split characters on the marked tangent",
-      "summary": "所有指定p幂挠同余特征的真实椭圆单位切向均非零。"
-    }
-  ],
+  "supplements": [],
   "entries": [
     {
-      "number": 1658,
-      "source": "notes/2026-12-10-the-full-exponent-of-the-original-primary-group-from-the-rational-scalar-when-a-cubic-heegner-class-is-primitive.md",
-      "result": "results/R1658-the-full-original-exponent-at-a-primitive-cubic.md",
-      "title": "The full original exponent when the cubic is primitive",
-      "summary": "指数二给出维四时旧交替标量与原主部指数的双向等式，原主部无限时三次单位标量逐层生成原可除群。"
+      "number": 1659,
+      "source": "notes/2026-12-10-finite-primary-groups-at-every-step-and-a-sum-bound-for-the-heegner-flag.md",
+      "result": "results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md",
+      "title": "Finite primaries at every step and the sum of higher lengths",
+      "summary": "旗标每一级迹零簇的通常主部均有限，偶级有两条单因子，其余长度皆偶。可使各级最大偶长度超过二的共计不超过初始指数减原p挠维数。"
     }
   ]
 }
