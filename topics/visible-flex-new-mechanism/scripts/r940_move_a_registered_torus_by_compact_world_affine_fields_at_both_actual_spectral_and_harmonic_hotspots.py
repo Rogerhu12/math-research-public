@@ -5,11 +5,13 @@ from types import SimpleNamespace
 
 import numpy as np
 from flint import arb,ctx
-import actual_affine_world_after_parallel_windows as previous
+from actual_second_contact_full_envelope import foot
 import compact_affine_moments as local
 from fit_compact_physical_fields import Fit
 from finite_compact_world_cones import Finite
 from selected_compact_affine_input import ID,ZIP,KIND
+if KIND in ('signed_profile','affine'):
+    import actual_affine_world_after_parallel_windows as previous
 from affine_conformal_rows import Periods
 from finite_cylindrical_world_cones import spectrum
 from physical_conormal_world import focal
@@ -53,7 +55,7 @@ class Source:
             self.mark=[arb(x).lower() for x in rec['signed']];self.image=arb(rec['image']).lower()
             self.peaks=np.array(rec['witnesses'][chosen])
         else:raise ValueError('unknown source field')
-        self.original=A;self.ref=A.ref;self.D=A.D;self.r=A.r;self.ts=A.ts;self.qh=A.qh;self.g=A.g
+        self.original=A;self.ref=A.ref;self.D=A.D;self.Dlo=A.raw.Dlo;self.r=A.r;self.ts=A.ts;self.qh=A.qh;self.g=A.g
         self.anchors=np.vstack((self.peaks[:,1:],[[.13,.21],[.39,.73],[.71,.34],[.84,.89]]))
         self.radius=float(self.D)*.32
 
@@ -79,7 +81,7 @@ def endpoint(A,controls):
         error+=max((abs(a)+abs(h)+abs(k)).upper(),(abs(b)+abs(h)+abs(l)).upper(),(abs(c)+abs(k)+abs(l)).upper())
     err=(error*arb(A.radius)*(arb(8)/9)**4/3).upper()
     # The reference diameter has a separate directed lower bound for this fixed initial material world.
-    dlow=A.original.raw.Dlo
+    dlow=A.Dlo
     if dlow is None:raise ArithmeticError('initial diameter lower bound required')
     return [(w-err/dlow).lower() for w in A.mark],(A.image-err).lower()
 
@@ -142,7 +144,7 @@ def price(A,clock,bank,times,q,ids,feet=False,shape=None):
             v=np.r_[ev[jj[:2],np.arange(2)],A.r*np.sqrt(ke[0])]
             for k in range(3):
                 if v[k]>out[j,k]:out[j,k]=v[k];where[j,k]=[t,*q[jj[k]]]
-            if feet:out[j,3:]=np.maximum(out[j,3:],previous.profile.foot(F,n,A.r))
+            if feet:out[j,3:]=np.maximum(out[j,3:],foot(F,n,A.r))
         if shape is not None:measure.append(mom)
     if shape is not None:
         arr=np.asarray(measure)
@@ -180,7 +182,7 @@ def main():
     world=hashlib.sha256(A.world.encode()+A.anchors.tobytes()+np.float64(A.radius).tobytes()+clock.tobytes()+bank[sel].tobytes()).hexdigest()
     if not sel:world=A.world
     data=dict(parent=ID,previous_world=A.world,world=world,target=A.ref.sha,selected=sel,grid=[len(tt),len(hq),len(gq)],
-        initial_D=str(A.D),terminal_signed=[str(x) for x in marks[sel][0]],image=str(marks[sel][1]),
+        initial_D=str(A.D),initial_diameter_lower=str(A.Dlo),diameter_lower_pair=getattr(A,'lower_labels',None),terminal_signed=[str(x) for x in marks[sel][0]],image=str(marks[sel][1]),
         globally_invertible_derivative_norm_upper=bound,models=models,actual_derivative_audits=audit,working=worked.tolist(),
         independent_indices=tested,independent=held.tolist(),witnesses=hw.tolist(),geometric_indices=feasible,
         geometry=contact.tolist(),integral_indices=harmonic_ids,integral_log_errors=values.tolist())
