@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-lower-bound-for-a-split-prime-with-vanishing-even-cyclotomic-moments**（已证明）：[完整证明](results/R2119-a-lower-bound-for-a-split-prime-with-vanishing-even-cyclotomic-moments.md)。有限域引理：p≥7、q=np+1均素，z∈F_q阶p，令(1−z^s)^n=z^{f(s)}。若全部d=2,4,…,p−5的∑s^d(f(s)−f(1))为零，则q≥p(p+3)+1。偶矩消掉插值的全部≥4偶项，反射关系迫f=A+ns/2+Cs²；有限Fourier的Gauss值二阶乘差恒定，排n≤p−4并逐式排n=p−3,p−1,p+1。原曲线须另证这些矩同时为零，本引理本身不计新增原异常素覆盖。
+
 - **R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target**（已证明）：[完整证明](results/R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target.md)。原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1、H₂/K非平凡。对原固定 D=p^eJ，若每个q≠p、q≡1 mod3的正三次惯性素处p^e/2为立方，且自身p非活跃或e+v_pJ不抵消，则原旋转三商与原二除三商同时进入同一有理二扭三同源Selmer群。显式γ=(1−√(1−J/1728))/(1+√(1−J/1728))是第二原类；所有真极及2处为零，3处未歧线逐项验证。两实际S₃域不同便线性独立；p不活跃时自动不同，故维数≥2。其余同域分支已有p<8,000,000，因而充分大p时算得该同一群或其完整3-Selmer维数≤1即排原例。允许任多正支撑与真分母，不把Selmer类写成未证明的MW点。
 
 - **R2119-a-simultaneous-sign-test-for-every-cubic-inertia-prime-of-the-original-two-division-field**（已证明）：[完整证明](results/R2119-a-simultaneous-sign-test-for-every-cubic-inertia-prime-of-the-original-two-division-field.md)。同一原 K=E[2] 符号域、v₂J=v₃J=0、任意 p≡2 mod3 和已达P，全部真实三次惯性素Σ在原m-虚单位上满足同一个方向向量：∏t_q=1，b=∏t_q^{s_q}∈μ₃。m=(p+1)p^{h−1}，可加入原2/3及所有真极的已知Frob；每个小位根方向只选一次。signed sums恰subset sums，秩|Σ|−1且每个幸存原标记b=1时，强迫全部真实局部方向一致，任多Σ遂有完整环类回缩与P<4·2^{r₂/2}。另不需v₃J=0：任一主分裂好扭曲素ℓ，其原E[2] Frob为3-cycle，即给P<9ℓ；原三次扩张分歧时这种见证必存在，同K全部实际层乘积≤4ℓ³。p≡1 mod3的此见证条件实际为空，已明确证明并不计新增覆盖。
