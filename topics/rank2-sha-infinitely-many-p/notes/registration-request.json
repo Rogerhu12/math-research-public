@@ -3,32 +3,46 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1751,
-      "source": "notes/2026-12-10-uniform-integral-point-norms-along-the-anticyclotomic-tower-on-saturated-tame-character-spaces.md",
-      "result": "results/R1751-uniform-integral-point-norms-along-the-anticyclotomic-tower-on-saturated-tame-character-spaces.md",
-      "title": "Uniform integral point norms along the anticyclotomic tower on saturated tame character spaces",
-      "summary": "在极小方向上实际 Heegner 迹是相容点范数，对多条方向张成的饱和格给一致范数包含。"
+      "number": 1755,
+      "source": "notes/2026-12-10-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md",
+      "result": "results/R1755-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md",
+      "title": "The full split ray pencil and the integral Galois lattice of a single marked value",
+      "summary": "分裂射线的全部斜率读出同一阶数，单个带标记的中心值的完整共轭给出各单侧域的整指数。"
     },
     {
-      "number": 1752,
-      "source": "notes/2026-12-10-the-integral-heegner-multiplier-of-the-skew-selmer-matrix-on-a-fixed-nontrivial-tame-character.md",
-      "result": "results/R1752-the-integral-heegner-multiplier-of-the-skew-selmer-matrix-on-a-fixed-nontrivial-tame-character.md",
-      "title": "The integral Heegner multiplier of the skew Selmer matrix on a fixed nontrivial tame character",
-      "summary": "固定非平凡驯角色的实际 Heegner 乘数整，野增广赋值恰为超额度数，并控制紧秩一而点消失的野轨道数。"
+      "number": 1756,
+      "source": "notes/2026-12-10-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md",
+      "result": "results/R1756-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md",
+      "title": "The density of split conductor primes reading the whole original Selmer dimension",
+      "summary": "固定惯性研究素数，分裂辅助素数在所有反分圆深度达到原维数的相对密度为交替满秩概率。"
     },
     {
-      "number": 1753,
-      "source": "notes/2026-12-10-reduction-of-the-ordinary-heegner-class-for-discriminant-minus-eleven-and-uniform-elementary-divisors-in-high-wild-characters.md",
-      "result": "results/R1753-reduction-of-the-ordinary-heegner-class-for-discriminant-minus-eleven-and-uniform-elementary-divisors-in-high-wild-characters.md",
-      "title": "Reduction of the ordinary Heegner class for discriminant minus eleven and uniform elementary divisors in high wild characters",
-      "summary": "负十一普通相容类模研究素数非零，充分高野层的点指数和离散有限商长度不依赖驯导子。"
+      "number": 1757,
+      "source": "notes/2026-12-10-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md",
+      "result": "results/R1757-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md",
+      "title": "The ordinary coefficient primes and the simultaneous horizontal readings",
+      "summary": "普通系数素数也可同时判读全部斜率，给出原维数上界和同一辅助素数对两型多个研究素数的读数。"
     },
     {
-      "number": 1754,
-      "source": "notes/2026-12-10-a-quartic-base-change-and-the-unit-heegner-multiplier-for-the-original-discriminant-minus-eleven.md",
-      "result": "results/R1754-a-quartic-base-change-and-the-unit-heegner-multiplier-for-the-original-discriminant-minus-eleven.md",
-      "title": "A quartic base change and the unit Heegner multiplier for the original discriminant minus eleven",
-      "summary": "以实二次域基变换、乘积整除和实际高度比较得负十一原标记的 Heegner 乘数为单位，适用于指定密度八分之一的研究素数。"
+      "number": 1758,
+      "source": "notes/2026-12-10-the-one-sided-ray-field-and-the-two-point-quotient-of-its-full-trace-kernel.md",
+      "result": "results/R1758-the-one-sided-ray-field-and-the-two-point-quotient-of-its-full-trace-kernel.md",
+      "title": "The one-sided ray field and the two-point quotient of its full trace kernel",
+      "summary": "单侧射线域的全迹零核在旋转核上恢复原有限层 Selmer 群，去掉两个有理点的等秩矩阵核为原通常有限层。"
+    },
+    {
+      "number": 1759,
+      "source": "notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md",
+      "result": "results/R1759-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md",
+      "title": "The exact second moment of the marked central values at every slope and the whole usual primary",
+      "summary": "两类研究素数的真实标记中心值在适配导子全部斜率上给出精确二阶矩理想及首个非零阶，分别读出原总长和可除余秩。"
+    },
+    {
+      "number": 1760,
+      "source": "notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md",
+      "result": "results/R1760-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md",
+      "title": "The quadratic marked orbit at an arbitrary admissible split conductor and its simultaneous rational divisors",
+      "summary": "先固定分裂导子的整条单侧轨道，所有原主部无限的准许研究素数幂同时整除其二、三阶矩及各共轭。"
     }
   ]
 }
