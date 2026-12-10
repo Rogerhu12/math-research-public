@@ -1,4 +1,4 @@
-name: Directed true waist-normalized two-frequency heights on the original R1576 mothers
+name: Match two-sided unwrapped physical polar phases in four wider R1576 height buffers
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  directed_waist:
+  two_sided_phase:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -44,22 +44,25 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/physical"
           cd "$RUNNER_TEMP/physical"
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/r1576_directed_waist_irregular_height.py" > r1576_directed_waist_irregular_height.py
-          test "$(wc -c <r1576_directed_waist_irregular_height.py)" = 4573
-          test "$(git hash-object r1576_directed_waist_irregular_height.py)" = 68d925d439e7f5ec3b7d844adcc8d27090acf2a2
-
-          python -m py_compile r1576_directed_waist_irregular_height.py
-      - name: Complete both prescribed integer Taylor budgets across all fifteen actual material latitudes
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/r1576_inner_height_buffer.py" > r1576_inner_height_buffer.py
+          test "$(wc -c <r1576_inner_height_buffer.py)" = 11559
+          test "$(git hash-object r1576_inner_height_buffer.py)" = 92dc5bfa6d3a7a24ef891acf21714600858bfaa4
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/r1576_two_sided_polar_phase.py" > r1576_two_sided_polar_phase.py
+          test "$(wc -c <r1576_two_sided_polar_phase.py)" = 4042
+          test "$(git hash-object r1576_two_sided_polar_phase.py)" = ca7576b1126ec6e25d8fc189fa131d130326f303
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -m py_compile r1576_inner_height_buffer.py
+      - name: Complete 36 unwrapped two-sided shooting, genuine frozen-height and position budgets
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP/physical"
-          python r1576_directed_waist_irregular_height.py
+          python r1576_two_sided_polar_phase.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-directed-true-r1576-waist-fields
-          path: ${{ runner.temp }}/physical/directed_buffer_native
+          name: sp-r1576-two-sided-waist-and-pole-phase-buffers
+          path: ${{ runner.temp }}/physical/buffer_angle_native
           if-no-files-found: error
