@@ -49,3 +49,9 @@ R1572 源稿与正式结果已同步澄清 Hsieh 记号：`c_l(gh)=max(c_l(g),c_
 真实CM ideal共轭逐q补足Hsieh twisting，++ equal线与+- transverse线在V81、U10、ordinary、trace及f投影全过程相等，统一规范b_p=1。U10后q13是固定7-unit非零对数；尚未证其最终f144投影非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 实际同步：2026-12-10 04:25:36 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **25bfa17f6815f02ac90343fc8b3810ed0d66dfc3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1573补证：The fixed-stride reference gcd and recovery from finitely many filtered derivatives
+
+每一固定6倍stride先归并μ6，再以磁平移分离全部分量并在真实轨迹闭包上有限jets双有理恢复椭圆函数；得到实际同stride参考gcd的惯性主项和小素支撑。Cs、Ss依stride，未断言随研究p增长时统一。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
+
+实际同步：2026-12-10 04:25:39 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **df23afa87ada01a72d745df3ae9c97a9327e9cbf**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -93,3 +93,5 @@
 2026-12-10 04:25:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：The transverse diagonal class on the fixed coefficient-144 Beilinson–Kato line。异号refinement在X=0整盘有真正恒定V144表示；每个global Taylor系数都落非零zBK,144的一维reversed线。其一阶系数恰原ordinary Hamilton导数乘非零regulator因子，固定生成元本身仍不强制该系数非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:25:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：Equality of the two ordinary cubic kernels at every Fourier index。真实CM ideal共轭逐q补足Hsieh twisting，++ equal线与+- transverse线在V81、U10、ordinary、trace及f投影全过程相等，统一规范b_p=1。U10后q13是固定7-unit非零对数；尚未证其最终f144投影非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:25:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：The fixed-stride reference gcd and recovery from finitely many filtered derivatives。每一固定6倍stride先归并μ6，再以磁平移分离全部分量并在真实轨迹闭包上有限jets双有理恢复椭圆函数；得到实际同stride参考gcd的惯性主项和小素支撑。Cs、Ss依stride，未断言随研究p增长时统一。完整源稿已逐字收录正式证明。
