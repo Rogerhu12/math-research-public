@@ -35,3 +35,9 @@ R1568 已付全部惯性 p>5 的原偶球矩与 usual 阶数比较；原225的17
 全旧有限相位给固定split-ideal除子值theta串，原各层矩为其真实primitive shell在log_p上的读取；同一固定级的全纯harmonic theta积 T_{c,n} 在 n=(p²−1)p^{2h−2} 时给精确 v_p(a(p^{2h}))≥4h−2 的全h坏条件，h=1为weight2p²原系数。保全部非本原减项，不声称该加强整除在无穷p失败。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
 
 实际同步：2026-12-10 03:07:24 UTC，Actions run 48461860032 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7ec4897d227214efabd094d3bbac1408743a07b4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1568补证：A fixed rational scalar in the full definite and theta convolution
+
+在复Waldspurger/Yang原比较中先消共同相位，得 Θ_T=κ_pΘ_R F F^ι，κ_p只取固定非零有理数的正负两值。全部原循环群环满足 P_T*b_BB=κ_p P_R*b_CC，并给各层二次矩与纯虚首矩的固定平方同余；不把已确定square class当非零。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
+实际同步：2026-12-10 03:07:26 UTC，Actions run 48461860032 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **af5f79bd36ac641710135577c7815675ff1d0711**；相对前次已读提交，根 README 与本课题 README diff 均为空。

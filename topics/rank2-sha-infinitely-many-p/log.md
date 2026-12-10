@@ -37,3 +37,5 @@
 2026-12-10 02:54:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：Both canonical Frobenius coordinates and the complete two-pole Cartier residue。同一 π 的整 reciprocal 分子给 Nπ=(1−Fπ)/(2p)=log L 的所需全部 jet；真实有理三挠点定 κ_p=Hq_p(2)/3。以完整分子/分母和通用 Witt 加法、有限指数构成仅0与∞两极的 Ψ_p，p>110 时完整 C_p²Ψ_p=y_p dt/t。仍保原225多项式，输入随 p 变，未宣称固定连接结论。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:07:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：A fixed split-divisor series and holomorphic coefficients for the original derivative。全旧有限相位给固定split-ideal除子值theta串，原各层矩为其真实primitive shell在log_p上的读取；同一固定级的全纯harmonic theta积 T_{c,n} 在 n=(p²−1)p^{2h−2} 时给精确 v_p(a(p^{2h}))≥4h−2 的全h坏条件，h=1为weight2p²原系数。保全部非本原减项，不声称该加强整除在无穷p失败。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:07:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：A fixed rational scalar in the full definite and theta convolution。在复Waldspurger/Yang原比较中先消共同相位，得 Θ_T=κ_pΘ_R F F^ι，κ_p只取固定非零有理数的正负两值。全部原循环群环满足 P_T*b_BB=κ_p P_R*b_CC，并给各层二次矩与纯虚首矩的固定平方同余；不把已确定square class当非零。完整源稿已逐字收录正式证明。
