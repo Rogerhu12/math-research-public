@@ -221,3 +221,5 @@
 2026-12-10 18:49:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1675。一维切换时，反射交替配对给纯自由整塔，缺失的点群特征层恰为通常主部的全部可除层。
 
 2026-12-10 18:49:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1676。旧双锚条件下，浅位的轨长完整决定新层全局范数和限制核，原域以上的通常核恒为一维。
+
+2026-12-10 18:56:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1673补证：Simultaneous study primes in the quadratic ring class trace。一个辅助素数同时保留增长范围内的原Robert坐标和二次环类迹。
