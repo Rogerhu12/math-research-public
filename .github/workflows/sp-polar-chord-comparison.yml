@@ -43,7 +43,7 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP"
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/polar_chord_envelope.py" > polar_chord_envelope.py
-          test "$(git hash-object polar_chord_envelope.py)" = e3ae537a2273547925abd5efa949b9e9bc8d2568
+          test "$(git hash-object polar_chord_envelope.py)" = 30b4330c7ebdbedae2e4163e3f69a74d92e45f99
           python -m pip install --only-binary=:all: python-flint==0.8.0
           python polar_chord_envelope.py
       - uses: actions/upload-artifact@v4
