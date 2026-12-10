@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d131e84259812d67fc1a18ce5ed80f39af465530
+最近读过的提交：dfa7247de89ce03b75c8699ffe198fa8dc52c8a1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,14 +25,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1664补证：The residue fields of all native logarithmic digits
-
-坏切向时每一个深层一阶对数的残域次数至少线性增长。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
-
-### R1674：Prescribed Selmer lines and exact cyclic character support
-
-在任意剩余维数以任意精度指定所有正号行；真实循环域缺层数、限制核与范数指数均受同一公共阶控制。[完整证明](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md)。
 
 ### R1675：A free cyclic Selmer lattice and its entire divisible defect
 
@@ -73,3 +65,7 @@
 ### R1683：A perfect finite plane in the pure deep tower
 
 指定深行同时保留一阶障碍，纯深整塔的可除 Selmer 对偶自由秩一，有限商恰为一对满深度因子。[完整证明](results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md)。
+
+### R1684：The pure field Selmer lattice and the exact rational norm
+
+当严格平面由有理点组成，整域可除格多出一个正则模，限制全单，范数指数逐一计数缺层。[完整证明](results/R1684-the-pure-field-selmer-lattice-and-the-exact-rational-norm.md)。
