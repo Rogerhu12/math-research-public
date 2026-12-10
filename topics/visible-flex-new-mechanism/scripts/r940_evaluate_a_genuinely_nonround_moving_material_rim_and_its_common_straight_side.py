@@ -61,7 +61,8 @@ class BourStrip:
     def __init__(self,boundary,pg,mixed=False):
         self.b=boundary;self.i=pg['bour_side_index'];self.L=pg['bour_lambda'];self.H=pg['bour_depth'];self.mixed=mixed
         if mixed:self.L=pg.get('mixed_lambda',.004)
-        a,c=([.708,.716] if mixed else pg['bour_side_fraction']);self.half=(c-a)*boundary.length[self.i]/2
+        mid=pg.get('mixed_midpoint',.712)
+        a,c=(([mid-.004,mid+.004] if 'mixed_midpoint' in pg else [.708,.716]) if mixed else pg['bour_side_fraction']);self.half=(c-a)*boundary.length[self.i]/2
         self.v0=(boundary.nodes[self.i]+(a+c)*boundary.length[self.i]/2)/boundary.period
         u,w=np.polynomial.legendre.leggauss(16);self.nodes=(u+1)/2;self.weights=w/2
     def at(self,eta,sigma,phase):
@@ -147,7 +148,11 @@ def prove(waist,pg):
     ctx.prec=144;w=dict(waist,k=list(waist['k']),r=pg['r']);
     for i,x in pg['zero_based_curvature_changes'].items():w['k'][int(i)]=x
     w.update({key:pg[key] for key in ('phase','negative','positive') if key in pg})
+    if 'rolling_dent' in pg:w['rolling_dent']=pg['rolling_dent']
+    if 'right_extension' in pg:w['right_extension']=pg['right_extension']
+    if 'left_prism_extension' in pg:w['left_prism_extension']=pg['left_prism_extension']
     d=Directed(w);O=list(map(ar,pg['core_ball_center_left_frame']));R=ar(pg['core_ball_radius'])
+    extra_margin=ar('.0001') if 'left_prism_extension' in pg else ar(0)
     P=[list(map(ar,p)) for p in pg['material_vertices_ccw']];n=len(P)
     # The rolling-center graph is one-Lipschitz in Cartesian material coordinates.
     leaves=0;maxdep=0;small=arb(99)
@@ -176,13 +181,16 @@ def prove(waist,pg):
             else:stack.extend([(m,j,k+1,2*z),(m,j,k+1,2*z+1)])
     assert small>2*ar(pg['half_corner_width'])
     # The retained bump is entirely inside the revised material polygon.
-    ang=arb.pi()-d.ph/2+ar('.01');cxy=[ar('4.13')*ang.cos(),ar('4.13')*ang.sin()]
+    dent=pg.get('rolling_dent',{});rad=ar(dent.get('center_radius','4.13'));width=ar(dent.get('width','.34'))
+    ang=arb.pi()-d.ph/2+ar('.01');cxy=[rad*ang.cos(),rad*ang.sin()]
     for i,A in enumerate(P):
         B=P[(i+1)%n];dx=B[0]-A[0];dy=B[1]-A[1]
-        assert (dx*(cxy[1]-A[1])-dy*(cxy[0]-A[0]))/radius([dx,dy])>ar('.34')+2*ar(pg['half_corner_width'])
+        assert (dx*(cxy[1]-A[1])-dy*(cxy[0]-A[0]))/radius([dx,dy])>width+2*ar(pg['half_corner_width'])
     # The entire designated straight segment, endpoints included, sweeps inside the same affine patch.
     side=pg['straight_side_index'];flat_end=-d.l+8*d.l/len(d.k)-ar(w['half_smoothing'])
-    for A in [P[side],P[(side+1)%n]]:
+    side_lo,side_hi=pg.get('straight_side_fraction',[0,1]);start=P[side];end=P[(side+1)%n]
+    for frac in [side_lo,side_hi]:
+        A=[a+ar(frac)*(b-a) for a,b in zip(start,end)]
         for j in range(256):
             t=d.ph*(arb(2*j+1)/512+arb(0,ar(1)/512))
             x=t.cos()*A[0]-t.sin()*A[1]
@@ -198,10 +206,10 @@ def prove(waist,pg):
                 G,t=d.at(x);t+=arb(0,2*ar(w['half_smoothing']))
                 V=[G[0]-d.r*t.sin()-O[0],y-O[1],G[1]+d.r*t.cos()-O[2]]
                 rad=depth+L*(hi-lo)/16+d.ph*(radius(p)+L*(hi-lo)/16)/64
-                assert radius(V)+rad<R and x-rad>-d.l-ar('.805') and x+rad<d.l+ar('.014')
+                assert radius(V)+rad<R-extra_margin and x-rad>-d.l-ar('.805') and x+rad<d.l+ar('.014')
         ew.append([idx,str(lo),str(hi),str(depth)])
     base=planar(w,list(pg['core_ball_center_left_frame'])+[pg['core_ball_radius']])
-    c=Boundary(waist,pg);s=c.side;v=[(c.nodes[s]+c.delta)/c.period,(c.nodes[s+1]-c.delta)/c.period]
+    c=Boundary(waist,pg);s=c.side;v=[(c.nodes[s]+side_lo*c.length[s]+c.delta)/c.period,(c.nodes[s]+side_hi*c.length[s]-c.delta)/c.period]
     return dict(four_collar_depths=ew,bour_open_finger=bour_bounds(d,pg,P) if 'bour_side_index' in pg else None,whole_closed=base,leaves=leaves,depth=maxdep,mark_edge_distance=str(small),D_upper=str(2*(R+d.r)),r=str(d.r),
                 common_straight_v=v,perimeter_before_corner_rounding=c.period)
 
