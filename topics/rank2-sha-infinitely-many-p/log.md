@@ -215,3 +215,5 @@
 2026-12-10 08:19:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Algebraic independence of all the physical torsion translates and nonzero restriction to every disk。任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:19:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：The small reference degree on a full allowed orbit and the innermost pole bound。物理参考V降到K；在每个允许的完整K轨可选实际角使μ为零，Weierstrass次数≤(q−1)(1/2+(log g+O(logloglog q))/(2log q))。所有真极严格在首分圆圈内。原J_m得最近极圈重数乘相应Cauchy系数的上界。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:21:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：Both global extension directions and the marked generator of the matched Eisenstein line。正确Eisenstein比值的两向全局复形由固定K₅、K₃及对偶控制。原648点的Robert单位范数与固定cyclotomic K₃调节子均生成匹配的一向Λ直线。真正严格X扣除一维MW后才是V_p Sha；原cup须生成整个X对偶，单行本原性不够。完整源稿已逐字收录正式证明。

@@ -41,3 +41,9 @@ opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W
 物理参考V降到K；在每个允许的完整K轨可选实际角使μ为零，Weierstrass次数≤(q−1)(1/2+(log g+O(logloglog q))/(2log q))。所有真极严格在首分圆圈内。原J_m得最近极圈重数乘相应Cauchy系数的上界。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
 
 实际同步：2026-12-10 08:19:18 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f6745e490f6dd2113a5d51adfd8d43024471eefe**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1579补证：Both global extension directions and the marked generator of the matched Eisenstein line
+
+正确Eisenstein比值的两向全局复形由固定K₅、K₃及对偶控制。原648点的Robert单位范数与固定cyclotomic K₃调节子均生成匹配的一向Λ直线。真正严格X扣除一维MW后才是V_p Sha；原cup须生成整个X对偶，单行本原性不够。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
+
+实际同步：2026-12-10 08:21:39 UTC，Actions run 48503833203 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9ad9cd7b9a0aea82743ca8a17782d6bedf4b3f2e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
