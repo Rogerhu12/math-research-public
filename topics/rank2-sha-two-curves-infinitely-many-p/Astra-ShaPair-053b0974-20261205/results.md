@@ -209,3 +209,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.473.** [One arithmetic Frobenius minor for both kinds of study primes](results/R57-473.md). 用未分歧域上整点范数的满射和扭曲 Kummer 余循环消去惰性处修正。原二次矩在任意允许复合模数下都由同一有理 1-动机的子式乘一个标量给出。
 
 - **R57.474.** [A single congruence of two finite-field determinants on the entire prime-to-exceptional part of q minus one](results/R57-474.md). 几何侧只需把固定半阿贝尔群上的两个有理点约化后乘 q+1，在乘法群取四个坐标。几何乘积的阶趋于无穷，解析乘积等于它的同一剩余类幂。
+
+- **R57.475.** [Rational functions on the fixed elliptic curve lifting all four finite-field coordinates](results/R57-475.md). 把两个固定非尖点除子先拉回再施 Hecke 对应，推出的主除子给出四个有理 q 单位。约化在整个乘法群中精确等于原几何坐标的固定次幂。
