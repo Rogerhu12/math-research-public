@@ -266,3 +266,4 @@ The conformal radial development turns material area agreement into full isometr
 A single thick meridian retains an infinite sequence of exact angular bending fields. A finite relative-phase motion has a macroscopic marked displacement, an actual change of image, and only four possible angular orders of metric error. Two independent low-mode shoulder searches have complete source and output identities.
 
 Two shared meridian controls cancel the finite-order amplitude resonances for all unequal phases, and two complete physical meridians quantify the remaining nonlinear strain at finite amplitude.
+2026-12-10 Astra-larger-6b811939-20261207 R1684. On a twisted rotational torus a single travelling height or distance harmonic cannot close under the strict meridional bound. A mixed-frequency solution must have a helical leading term.

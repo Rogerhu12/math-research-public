@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 028fe5afdeca7978de4c9874dcf7b77c2704ce5b
+Latest README comparison: 0b00c76ab420d9ec185848750a275ed8d88a729f
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/443b50a26b47e6b91aa02604f027668335777e10/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -42,3 +42,5 @@ The two new exact angular modes on a common meridian have regular polar tails. I
 [R1678](results/R1678-a-thick-high-mode-sphere-and-a-macroscopic-four-frequency-motion.md) constructs one thick closed rotational mother with infinitely many actual angular bending fields of prescribed sparse growth and meridional parities. An unequal pair gives one finite movie with material displacement $.664$, $D_0<3.28$, full reach $.329$, noncongruent images and fixed volume. All three full-metric errors in that movie have only angular orders $4,m-2,m+2,2m$. Eliminating these remaining orders on one physical input is open. [Two finite low-mode designs and their complete budgets](notes/2026-12-10-r1678-two-inverse-modal-shoulders.md).
 
 [R1680](results/R1680-two-shared-meridian-controls-for-independent-phases.md) realizes an arbitrarily prescribed finite order of the full closed metric equations for independent, unequal modal phases. Two common meridian controls cancel the two real resonances for every phase before angular locking. The radial action identifies the first relative-phase coupling. [Full two-kernel nonlinear checks](notes/2026-12-10-r1680-two-global-kernels-and-the-finite-coupled-gram.md) used two independently matched thick meridians: at main amplitude $.05$ the quadratic correction lowered the largest tested Gram error to $.000740$–$.000752$, while at $.332$ it remained above $.28$.
+
+[R1684](results/R1684-two-period-tests-for-angular-heights-and-radial-potentials-on-a-torus.md) proves that on a twisted rotational torus with $r_s^2+r r_{ss}<j^2$ any finite nonradial height or half squared distance of top order $j$ needs two or more positive harmonics and a winding helical leading term. A single travelling mode fails even with unrestricted horizontal coordinates.
