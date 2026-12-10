@@ -1,0 +1,22 @@
+{
+  "name": "H020-free295-13steps-952tiles-original-spline-value-reuse",
+  "script": "contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d.json",
+    "--plan-sha256",
+    "f9c64440c0adcbe11b3b41e40cdb9d7f494647c2b8f282225caf7032cfc25b1e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

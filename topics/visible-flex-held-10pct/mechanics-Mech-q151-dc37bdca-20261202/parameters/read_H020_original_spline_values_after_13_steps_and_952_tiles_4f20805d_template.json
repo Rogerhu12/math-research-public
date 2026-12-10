@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+    "ac167fe70717c5fcd2a5025df6e34aa672d4b74500e687b9328e9aae72e00b1e"
+  ],
+  "execution_wrapper": [
+    "scripts/contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+    "041a9bd30f775fd4d4dd3b3c8f0c1653360b9e75256ce6ee3ce93849e8cbfd1b"
+  ],
+  "execution_plan": [
+    "parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d.json",
+    "f9c64440c0adcbe11b3b41e40cdb9d7f494647c2b8f282225caf7032cfc25b1e"
+  ],
+  "delegate_reader": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "numerical_producer_role": "The original 0aed numeric entry owns the model, candidates and source audits; the execution wrapper is registered separately.",
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_original_total_secant_continue_13_steps_and_952_tiles_for_spline_cache_4f20805d.json",
+    "b2716f2bb8ddd5bd09266bf70070e580c24bfdc7a44e5324e6455cc7d1b39659"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d_job.json",
+    "04d1395399f46ec5847ec7eb2229821e3f59c929658ac945a4a41d4c823ca06d"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": null,
+  "original_manifest": null,
+  "solver_step": null
+}

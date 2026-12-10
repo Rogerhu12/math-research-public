@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_original_atomic_material_checkpoints_and_stage_continuation_4f20805d.py",
+    "867a0cf64b8cca5170ffbb273da00b36a5cdbc9e19f58c94c47c473786e6b100"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_continue_from_original_atomic_material_checkpoints_4f20805d.py",
+    "30d7ca7ff2f0b8b393501859c9242116c577a9453001383709b4d1ab18f998be"
+  ],
+  "physical_plan": [
+    "parameters/contact_H060_F51_continue_in_128_tile_or_20_minute_resource_stages_4f20805d.json",
+    "770bb0cdf6973350486b56cde2575ca96348947b9ea22ee0a28342ca89bc3773"
+  ],
+  "physical_job": [
+    "parameters/contact_H060_F51_continue_in_128_tile_or_20_minute_resource_stages_4f20805d_job.json",
+    "c2c75beaf03630a97de0703e97ef12545da5b08e5b94aa8008796b2475cee204"
+  ],
+  "reader_case": null,
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null
+}

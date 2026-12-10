@@ -1,0 +1,37 @@
+{
+  "schema": "q151-H020-original-material-spline-cache-v1",
+  "entry": [
+    "scripts/contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+    "041a9bd30f775fd4d4dd3b3c8f0c1653360b9e75256ce6ee3ce93849e8cbfd1b"
+  ],
+  "case": "H020-free295-13steps-952tiles-original-spline-value-reuse",
+  "delegate_worker": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "base_numerical_request": [
+    "parameters/contact_H020_soft_free295_continue_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+    "0d05a577c6c42aaa684b87953219158608a1d839538576a5c3bb72aff2df022d"
+  ],
+  "delegate_reader": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "paired_helper": [
+    "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+    "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+  ],
+  "numerical_support": [
+    "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+    "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+  ],
+  "coefficient_helper": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "scope": "Original paired_group and numerical_support scalar sweep called by the existing H020 search",
+  "numerical_request": [
+    "parameters/contact_H020_original_total_secant_continue_13_steps_and_952_tiles_for_spline_cache_4f20805d.json",
+    "b2716f2bb8ddd5bd09266bf70070e580c24bfdc7a44e5324e6455cc7d1b39659"
+  ]
+}

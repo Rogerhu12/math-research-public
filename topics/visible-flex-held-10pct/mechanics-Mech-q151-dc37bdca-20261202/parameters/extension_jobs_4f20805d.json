@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 604,
+  "batch": 605,
   "jobs": [
     {
-      "name": "H080-free265-resume-second-parent-with-505-paired-tiles",
-      "script": "contact_H080_neighbours_resume_the_registered_second_parent_and_its_paired_work_4f20805d.py",
+      "name": "H060-free80-F51-continue-from-original-atomic-material-checkpoints",
+      "script": "contact_H060_F51_continue_from_original_atomic_material_checkpoints_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free265_resume_the_registered_second_parent_and_505_paired_tiles_4f20805d.json",
+        "{task}/parameters/contact_H060_F51_continue_in_128_tile_or_20_minute_resource_stages_4f20805d.json",
         "--plan-sha256",
-        "a9156b0197ed5c2a04627dffab630caf32dd18591721999ce86e5cbaaa76ffb1",
+        "770bb0cdf6973350486b56cde2575ca96348947b9ea22ee0a28342ca89bc3773",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -21,13 +21,13 @@
       ]
     },
     {
-      "name": "H080-free275-resume-second-parent-with-3827-paired-tiles",
-      "script": "contact_H080_neighbours_resume_the_registered_second_parent_and_its_paired_work_4f20805d.py",
+      "name": "H020-free295-13steps-952tiles-original-spline-value-reuse",
+      "script": "contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free275_resume_the_registered_second_parent_and_3827_paired_tiles_4f20805d.json",
+        "{task}/parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d.json",
         "--plan-sha256",
-        "037606aac6ada5c05576236e5a1e9d5b1693a8991f9375badd1447a36b8058af",
+        "f9c64440c0adcbe11b3b41e40cdb9d7f494647c2b8f282225caf7032cfc25b1e",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -35,21 +35,11 @@
         "--out",
         "{out}",
         "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "preserve-H080-return310-original-1024-source-before-expiry",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/preserve_H080_return310_original_1024_source_before_expiry_4f20805d.json",
-        "--plan-sha256",
-        "13381dfa13a46fe6132b3282d02ccd96f95ee59d884c50f45c84b00cbafe6d54",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]
