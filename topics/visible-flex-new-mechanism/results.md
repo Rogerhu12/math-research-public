@@ -55,3 +55,5 @@
 - [真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。
 
 - [Whole-field quaternion rotation on the accepted ruled quarter](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md). Run 48478236802 reduces the same six-section peak .43084304 to .42946034. The fixed-target marked harmonic maximum is unchanged; the stored paths supply the missing physical checks.
+
+- [Joint physical and material response for the metric induced by the incoming first surface](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md). The positive registration preserves signed endpoint labels, and the physical source controls two marked harmonics and area together with the fixed tensor contacts.

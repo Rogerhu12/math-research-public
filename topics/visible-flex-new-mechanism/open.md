@@ -46,6 +46,8 @@
 
 ## D cap　Bour闭环的全局共同度量
 
+[真实初相固定度量和世界、正材料图联动](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。原17⁵混合769时固定乘积峰.34329859，十二正图在小网已全拒。另一直纹1/4的全旋转在同810时×12412足以真正固定六截面靶.43084304→.42946034，距该靶的标记H最大值不变，原跨相H增.00008982；48484101289仅补缺失的实际几何。新世界的连续厚度须按同一对象支付。
+
 [满步连续管](results/R940-a-four-parameter-area-differential-and-an-adaptive-initial-diameter-bound-close-the-entire-period-informed-torus-tube.md)。48470990561对原满步首段2050039余叶收31873矩形，755600次零余，连此前71995830远对全过，整332段法管及同物双宏成立；328/0仍迫任同伦注册ε>.06892295022。
 
 [五盘初径与满步母精确相等](results/R940-the-five-complete-material-supports-miss-every-diametral-endpoint-and-preserve-the-exact-initial-diameter.md)（含17⁵实物）；其上22维直纹另收1/4（48475212099，峰.42853890，有限焦.999740）；冻结其六截面靶推进。五盘真1/16步48468981660独网未变靶.34390018→.34368335，464时焦/球≤.998004，双号仍>.30781/.57617D₀；连续管待对该新物付。
