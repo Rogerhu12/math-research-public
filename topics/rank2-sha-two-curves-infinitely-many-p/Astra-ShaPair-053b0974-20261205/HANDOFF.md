@@ -76,6 +76,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-ninth-supplement-an-exact-logarithmic-square-test-on-the-weight-two-tree.md)。归一化积分在任意精度非零，即推出两原主部都有限，总长度至多为积分赋值两倍。未假设高度非退化。
 
+## R450 — 高斯椭圆单位的整增广理想幂
+
+[全证](results/R57-four-hundred-fiftieth-supplement-full-tame-augmentation-powers-for-the-localized-gaussian-elliptic-unit.md)。对 q 惰于高斯域、普通 p 整除 q−1 的整射线类群环，局部椭圆单位坐标为通常 Selmer 方阵行列式乘单位。余秩和全部有限因子均保留。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -84,6 +88,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：研究把精确消失变成涉及不同素数的同一个算术约束。
+下一步：用局部对数导数把真实椭圆单位送到同一个辅助导子整系数对象。
 
-最近读点：b72c2336124389c041c1097b45e1f80e855e43f4
+最近读点：bf744def3a699d1e1aef70197e00734acdc44feb
