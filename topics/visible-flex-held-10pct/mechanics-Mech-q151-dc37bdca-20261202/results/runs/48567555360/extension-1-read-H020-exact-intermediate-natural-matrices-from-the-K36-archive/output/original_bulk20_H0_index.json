@@ -1,0 +1,213 @@
+{
+  "shape": [
+    1035,
+    1035
+  ],
+  "raw_sha256": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351",
+  "parts": [
+    {
+      "start": 0,
+      "stop": 64,
+      "raw_sha256": "e82ff386888df9d32d4b1a67627df4855cc82eb7fb8c4cb8819579d4a00dbdb2",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_0.npz",
+      "bytes": 482680,
+      "sha256": "f85beace5bf108d1297f1eaf8639edac84975381c9d2dfd5cd0b513f340d9597"
+    },
+    {
+      "start": 64,
+      "stop": 128,
+      "raw_sha256": "e22f675432cb6c73f9388b271fd3eb58e89ac77717d6d4f72603e1a0ecf6466c",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_64.npz",
+      "bytes": 505651,
+      "sha256": "05028d14f65a1233db39c28c45955eb47972517b2357b95dd75779b0d9bd16fd"
+    },
+    {
+      "start": 128,
+      "stop": 192,
+      "raw_sha256": "40523ad5605c2a97369e9246a6c0fc0d18a29c9de77246bf82351da28a966d4c",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_128.npz",
+      "bytes": 505315,
+      "sha256": "6dc20ebf4f292ab8d8adb5adacd9701c710cd151e479ad9b7f27aefc52d968c7"
+    },
+    {
+      "start": 192,
+      "stop": 256,
+      "raw_sha256": "91d39c38a79c6c3cc8ad832269c0a19adcb4968c8e0b09f593da296c455880f6",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_192.npz",
+      "bytes": 504174,
+      "sha256": "f3506f1907e3dd1b58f843592a0a2e1cc65a7b1c5930d9bbe9c35c1c9ac1e21e"
+    },
+    {
+      "start": 256,
+      "stop": 320,
+      "raw_sha256": "e078a52501ee5bfebdcd4a73ce2f08cc4d10a2160023b8198f1302ecafb41033",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_256.npz",
+      "bytes": 504380,
+      "sha256": "72a0cdd6117514ff6b136ffc68ef50f36e5412d827af1b3c7e60d9890a05800a"
+    },
+    {
+      "start": 320,
+      "stop": 384,
+      "raw_sha256": "878f52a0b4413546636c48b2662aa0ba6bd444b4fbcad17c7a544055e72e78e0",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_320.npz",
+      "bytes": 503448,
+      "sha256": "e1d07501fd3d1eb5e7986c9389b7e145e49ee1e6c12b9ed0a98f46fc638d62b9"
+    },
+    {
+      "start": 384,
+      "stop": 448,
+      "raw_sha256": "f09121871bfeaeeacb7879d10b4f186d33f2b0168e60ccf24a45449e377743f5",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_384.npz",
+      "bytes": 503554,
+      "sha256": "24d70af5a561cbc65fc94e92159fb69c89194b0c85f34ea8a0c616f8224b83d4"
+    },
+    {
+      "start": 448,
+      "stop": 512,
+      "raw_sha256": "2a3391de707c02eb03e4f46563b8162b1014b8fa0e453b24b209863062f08f0d",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_448.npz",
+      "bytes": 503329,
+      "sha256": "1a7d990de859d9a9e4b3f03e03c97ea37956c9cdd7bd649290cd67c30590b4fe"
+    },
+    {
+      "start": 512,
+      "stop": 576,
+      "raw_sha256": "ffd90c77144dc061e11039936e9402bfdc460341f0467ec21b94d522fbc043f8",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_512.npz",
+      "bytes": 503909,
+      "sha256": "43917b6b5866a31471e0119f50a01c492d1055896744f32c44b1302c1972c6d4"
+    },
+    {
+      "start": 576,
+      "stop": 640,
+      "raw_sha256": "a9de99572117d9f7882b0518b4f675161571b576fe16c9c73cbfcd01606fd2be",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_576.npz",
+      "bytes": 503841,
+      "sha256": "2c407888b8719a7e2bf234e468d9f59805afbc22a49672e99360fa31a57ed6d6"
+    },
+    {
+      "start": 640,
+      "stop": 704,
+      "raw_sha256": "dba22113963146922d49ec52ce558efc7f5064dbde53f356bd4a22f14427d2b9",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_640.npz",
+      "bytes": 505084,
+      "sha256": "81f8504acc33b561cd218935ee43c7f1577a0f8adab62da15102cd446bc388c7"
+    },
+    {
+      "start": 704,
+      "stop": 768,
+      "raw_sha256": "3951ff95219a003e42f8a2cb8fb5c9d5112a966bccff55af0fd958af37f20275",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_704.npz",
+      "bytes": 505364,
+      "sha256": "5db96c319d33f9185f8d537c859b990fb9df197597b8b58e16ad328c76c0862b"
+    },
+    {
+      "start": 768,
+      "stop": 832,
+      "raw_sha256": "9b3dbed5d2d00f502dcf9ba1e355509c41a5b800c2d8151b2b24f26bd497205a",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_768.npz",
+      "bytes": 506732,
+      "sha256": "2ae9b375ee8484bd6044ab57c694bdbea1c5c65f5fce51ef9e981255c51ed897"
+    },
+    {
+      "start": 832,
+      "stop": 896,
+      "raw_sha256": "5bdd942d03f4dc2f716fb87ca673104bfde5d25d6e6600f78b77fd9a24f19ebd",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_832.npz",
+      "bytes": 506961,
+      "sha256": "c09e73d2a5da0ad8e3ae7bc0698dc28f5c27a5a408b2e58d36b812bceab69dcb"
+    },
+    {
+      "start": 896,
+      "stop": 960,
+      "raw_sha256": "b78b6b6055ba8045731ca3a22e591a581dde4fef7d42ff7f51d265c0f9b060cc",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_896.npz",
+      "bytes": 508661,
+      "sha256": "45e7c6bfab014733019d6a060824401563b4e43a070683b544c07159a47a2be4"
+    },
+    {
+      "start": 960,
+      "stop": 1024,
+      "raw_sha256": "a970f1b2b0d205277a7bc9446e0a2005f23ddfbd72150cd4ad73e498d31443fa",
+      "shape": [
+        64,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_960.npz",
+      "bytes": 506777,
+      "sha256": "8e20ec8125cf45971f6b813b759e18a7d763e296fdcaed2da1067a9fdf1981f7"
+    },
+    {
+      "start": 1024,
+      "stop": 1035,
+      "raw_sha256": "65527067a219041ecd7633074143711de105e51b8367c6be91da5d24c20df2ab",
+      "shape": [
+        11,
+        1035
+      ],
+      "member": "reference_cache/bulk20_H0_1024.npz",
+      "bytes": 85135,
+      "sha256": "7961cfb7707aaaa7f48be836d0e218d6cc26557c978ad964b82e417a1768c5ff"
+    }
+  ]
+}

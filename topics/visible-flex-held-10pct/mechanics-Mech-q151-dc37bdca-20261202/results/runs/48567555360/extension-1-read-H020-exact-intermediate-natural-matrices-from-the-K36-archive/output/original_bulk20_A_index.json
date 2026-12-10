@@ -1,0 +1,21 @@
+{
+  "shape": [
+    6,
+    1035
+  ],
+  "raw_sha256": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+  "parts": [
+    {
+      "start": 0,
+      "stop": 6,
+      "raw_sha256": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+      "shape": [
+        6,
+        1035
+      ],
+      "member": "reference_cache/bulk20_A_0.npz",
+      "bytes": 16343,
+      "sha256": "80eb370cd03fb8bdb02e8ab2330b7c5a8e0ebef4c675d8a4149f13bc5d0a36c1"
+    }
+  ]
+}

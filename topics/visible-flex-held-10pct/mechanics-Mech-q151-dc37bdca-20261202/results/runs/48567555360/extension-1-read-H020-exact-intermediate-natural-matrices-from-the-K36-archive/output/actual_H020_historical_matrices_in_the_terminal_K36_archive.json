@@ -1,0 +1,522 @@
+{
+  "schema": "q151-H020-nested-natural-reference-restrictions-v1",
+  "entry": [
+    "scripts/read_H020_original_intermediate_reference_matrices_from_the_saved_K36_coordinates_4f20805d.py",
+    "0d4b25c88a3c44d4cd2f45eddc69dc2542c974a2db28c38bf4e7753cae220e50"
+  ],
+  "request": [
+    "parameters/read_H020_original_intermediate_reference_matrices_from_the_saved_K36_coordinates_4f20805d.json",
+    "1802cd3835bebfa85cf674761b722f9a4499cb0a5dbd8ce657ed41fd48ffe233"
+  ],
+  "execution": {
+    "run_id": "48567555360",
+    "source_commit": "079d5cab4b36bfaef819e28fcfc0fbd21e7846b0",
+    "case": "read-H020-exact-intermediate-natural-matrices-from-the-K36-archive",
+    "attempt": "1"
+  },
+  "source_archive": {
+    "run_id": 48538204851,
+    "job_id": 149123168528,
+    "source_commit": "0709e00b29fc428d7f872caef8985855562772d5",
+    "archive_id": 16403801241,
+    "archive_name": "q151-extension-48538204851-1-measure-H020-K12-through-K36-independent-admissible-chart",
+    "archive_bytes": 42516243,
+    "archive_sha256": "825fc7f2d88725c4a0e5820d7fc83f88e6d1261f881091309737fc7d4269a455"
+  },
+  "source_report": {
+    "member": "observed_H020_independent_natural_frame.json",
+    "bytes": 45448,
+    "sha256": "b4b7d44c68c709c56557f761d47f973b5bb512f8e80ad1a4a6661c78890456be"
+  },
+  "inclusions": {
+    "K20": {
+      "sidecar": {
+        "member": "H020_independent_natural_space_K20.json",
+        "bytes": 2608,
+        "sha256": "76b16c8376c278f79a2ea589f7128f5f6d0ad38d5dc3e2921298df937fc146b2"
+      },
+      "old_W": "4c272296ed3b4dd18fcf672060eb7234da288c91477dc689ac3711e9f407ba9a",
+      "current_W": "b7a76d432f11e55f84ee4a3a37311100998b615571645d92f520db1ddba158b9",
+      "common_H0_exact": true,
+      "signed_bulk_H0": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351",
+      "original_cross": "ca7f69db0a3247d785fe6108872d2571c0fc3a8ad53d4c5e34b9761abf4a29b0"
+    },
+    "K24": {
+      "sidecar": {
+        "member": "H020_independent_natural_space_K24.json",
+        "bytes": 2610,
+        "sha256": "caa5b3d870fd63e1622aeddd65e0a74583c3a76c8633ae9cede92e8ba0829c60"
+      },
+      "old_W": "b7a76d432f11e55f84ee4a3a37311100998b615571645d92f520db1ddba158b9",
+      "current_W": "ac003908dd2fb611c2ba0a7a20a6ddf0b567f4f227f84228f2586f2a4a811068",
+      "common_H0_exact": true,
+      "signed_bulk_H0": "d7e2e5f96f62329203a1efcced28956ff60f25073ef3d05bf465205d6a4aeea8",
+      "original_cross": "2c78e9a31613b803d18849a45617992aee2c4f0f2d4b50e9fb92e09654299182"
+    },
+    "K28": {
+      "sidecar": {
+        "member": "H020_independent_natural_space_K28.json",
+        "bytes": 1888,
+        "sha256": "b33755a255bda6c34541121760051bd9452c00b408674d739a13836c7b0adbc6"
+      },
+      "old_W": "ac003908dd2fb611c2ba0a7a20a6ddf0b567f4f227f84228f2586f2a4a811068",
+      "current_W": "e5af829a2f63897e5b0cd16671b5c14badd0ee09331ec733a48d553d03af2a72"
+    },
+    "K32": {
+      "sidecar": {
+        "member": "H020_independent_natural_space_K32.json",
+        "bytes": 1888,
+        "sha256": "d0838ec11c54ee9fbbfe52a97e50d3175c1b967d40316d97f667537345ef9d42"
+      },
+      "old_W": "e5af829a2f63897e5b0cd16671b5c14badd0ee09331ec733a48d553d03af2a72",
+      "current_W": "b3a1006bc17755bc62bfbd7a0078eecf60da2c777d23a8d46a84c584b18b98e6"
+    },
+    "K36": {
+      "sidecar": {
+        "member": "H020_independent_natural_space_K36.json",
+        "bytes": 2144,
+        "sha256": "5b08342758a81bcc3d0b8c5bd5d6b8fe9bc21a2ee2c460528ea6212a74772bd1"
+      },
+      "old_W": "b3a1006bc17755bc62bfbd7a0078eecf60da2c777d23a8d46a84c584b18b98e6",
+      "current_W": "fbcf828efd4ff12d8797e1f9fe50d1a47e082b92bda6237a38e393fb72eed102"
+    }
+  },
+  "source_terminal": {
+    "A": "b6c1c27102f34372da6b10d1606fb463df02895fbcefb4805199debf0f0d7784",
+    "W": "fbcf828efd4ff12d8797e1f9fe50d1a47e082b92bda6237a38e393fb72eed102",
+    "H0": "fab60b9e610ed812989c63ea7667c3e0eca154c12a03629d3ecd52b944040295"
+  },
+  "stages": {
+    "K12": {
+      "K": 12,
+      "M": 8,
+      "extra": 15,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "dc9763c4d916576ced3eb16c4e8fbace3ab43da3e59b1e61df89af7b56295773",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            627
+          ],
+          "registered_raw": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+          "observed_raw": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            627,
+            621
+          ],
+          "registered_raw": "1e6494192ea81b8cf93a7e695e266c98c0331e5172bcf369b5d1745039941629",
+          "observed_raw": "e56510ada5272e0448a1956f838f75fe283da4009122a129f6543f411f8d4f01",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            627,
+            627
+          ],
+          "registered_raw": "3a23e824ad7537d3f15fa6beec4fc8e2ddebcae487deee5fa5659848deffbe15",
+          "observed_raw": "6943af0afbe67e2a2fd5f1b96578f192202834929a21cf2545a487dce1fa1811",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    },
+    "K16": {
+      "K": 16,
+      "M": 8,
+      "extra": 15,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "4c4a85121bdffdc340833c9ac4ed9842d996af349ee98659c2a72e935ede855e",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            831
+          ],
+          "registered_raw": "8c5408997faafad6036038f4a9cce55cb32a64b809287b6156621d29575edd50",
+          "observed_raw": "f4da835b7c153f5e2f00f73631bd80b1a3893e369d9c8936483b49e4a4d05164",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            831,
+            825
+          ],
+          "registered_raw": "8f348e5e30316448d7811b2c50519bc7ea9fbb14860e1fff9d397a547788e85a",
+          "observed_raw": "f2e48f7ed4280ffe1da2083256f834f4bd1880c4e70a3f9bb4bf185983e4cbb1",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            831,
+            831
+          ],
+          "registered_raw": "69b61ccf26c7b8f2a03b3626b778e18a97dd5df6c190ac98d3b67bf4ae5a2ab3",
+          "observed_raw": "74ba07c3f05fc7ab0fb948df1510c5fd26a0ee28ea8b9a1f66ed99db37233057",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    },
+    "phase16": {
+      "K": 16,
+      "M": 8,
+      "extra": 27,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "0bc7c23098c16c75e479b0548c79862da9f29871936a6ad38a9fab740ff24a8a",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            843
+          ],
+          "registered_raw": "b7f67a9bd9cdddbba42cb0d2224652b3762314dabe35e0b089eb9b40f3dcc11f",
+          "observed_raw": "b7f67a9bd9cdddbba42cb0d2224652b3762314dabe35e0b089eb9b40f3dcc11f",
+          "original": true,
+          "same_as_649_stage": true,
+          "exported": {
+            "member": "original_phase16_A_index.json",
+            "bytes": 478,
+            "sha256": "91c8a44ece2d8a569d597acfffc1a02df9173722aa21595755bb10003023865d"
+          }
+        },
+        "W": {
+          "shape": [
+            843,
+            837
+          ],
+          "registered_raw": "9b0a991a27f5510c7f199cbe55374ec05e6da7442d815074279162539d70788f",
+          "observed_raw": "4c272296ed3b4dd18fcf672060eb7234da288c91477dc689ac3711e9f407ba9a",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            843,
+            843
+          ],
+          "registered_raw": "fe4d078bf3be6512deb571f9e8ad0382a812ecca04042f85e0ebc31bba88addd",
+          "observed_raw": "fe4d078bf3be6512deb571f9e8ad0382a812ecca04042f85e0ebc31bba88addd",
+          "original": true,
+          "same_as_649_stage": true,
+          "exported": {
+            "member": "original_phase16_H0_index.json",
+            "bytes": 5031,
+            "sha256": "973bee8907b9a196bf4e05040c750d74fa446e323a486fb5b1deb082462149c3"
+          }
+        }
+      }
+    },
+    "bulk20": {
+      "K": 20,
+      "M": 8,
+      "extra": 15,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "aeb772f323ab12702324119c634e4bd9c69fcc84ffacf1e694b328179ffb6426",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1035
+          ],
+          "registered_raw": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+          "observed_raw": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+          "original": true,
+          "same_as_649_stage": true,
+          "exported": {
+            "member": "original_bulk20_A_index.json",
+            "bytes": 479,
+            "sha256": "f0e707d861c5474eb36df66e9513c8d3e1c9ebf3af68de9a2981ac0a2e63cb5f"
+          }
+        },
+        "H0": {
+          "shape": [
+            1035,
+            1035
+          ],
+          "registered_raw": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351",
+          "observed_raw": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351",
+          "original": true,
+          "same_as_649_stage": true,
+          "exported": {
+            "member": "original_bulk20_H0_index.json",
+            "bytes": 6087,
+            "sha256": "cff3364f22fb5645945d4a57dab772a5931ce9a4714c576d7a1a4dc8ccf3ee74"
+          }
+        }
+      }
+    },
+    "K20": {
+      "K": 20,
+      "M": 8,
+      "extra": 27,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "0d1238581afc0c6f2a727379c94eb36c906a6d905a60f1742381a5da374abafb",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1047
+          ],
+          "registered_raw": "631d537ccbe838adb44724092907b9ee654db732582cb655a21659f4a02870f0",
+          "observed_raw": "f31e5a665d35aea915be203a214cf37ea54f69cddd6f0669e4577e84e83ef4d2",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            1047,
+            1041
+          ],
+          "registered_raw": "bde92858382a911b29eb9b7fdce2244ed94ef36fad8ec7996e2b5827d513ca9b",
+          "observed_raw": "b7a76d432f11e55f84ee4a3a37311100998b615571645d92f520db1ddba158b9",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            1047,
+            1047
+          ],
+          "registered_raw": "e3f48242df2e79c23aa5e5dbb564634c6f88ca0e97982db7ebce20ce96d994ea",
+          "observed_raw": "5f4fcbe1611a01f557fac2d8b2c9d059d6ced8fedd53ab25049320c760d0e754",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    },
+    "bulk24": {
+      "K": 24,
+      "M": 8,
+      "extra": 15,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "ba756373c8e892f6d0a57ad7ed7dce25ccf90b607dfc668bf1176f4cf30129e0",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1239
+          ],
+          "registered_raw": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+          "observed_raw": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+          "original": true,
+          "same_as_649_stage": true,
+          "exported": {
+            "member": "original_bulk24_A_index.json",
+            "bytes": 479,
+            "sha256": "f3a4ce0d19c8acb0f6540ead78350a6920b9c8856904c36e48bdf33ef9bd1b85"
+          }
+        },
+        "H0": {
+          "shape": [
+            1239,
+            1239
+          ],
+          "registered_raw": "d7e2e5f96f62329203a1efcced28956ff60f25073ef3d05bf465205d6a4aeea8",
+          "observed_raw": "d7e2e5f96f62329203a1efcced28956ff60f25073ef3d05bf465205d6a4aeea8",
+          "original": true,
+          "same_as_649_stage": true,
+          "exported": {
+            "member": "original_bulk24_H0_index.json",
+            "bytes": 7147,
+            "sha256": "aa178eba102c26385926a2f4da22c63dc66cf9a2af8e3a32d0207467a12aab8c"
+          }
+        }
+      }
+    },
+    "K24": {
+      "K": 24,
+      "M": 8,
+      "extra": 27,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "237861600b79ca63770a99917e778cdf56374969f3b3c5d13e27f4f9a59702cd",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1251
+          ],
+          "registered_raw": "047c93f253fd8074696b7f833917e8995aaa9d2df919d67f909cee59dae44478",
+          "observed_raw": "35ff37e0ce43cf1283c1c8dd5d70bc7e8d1c46f967963f2b8d46909493d4fcef",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            1251,
+            1245
+          ],
+          "registered_raw": "31a4fd36f31e9177d419bc0ec2cb96244023f66a742de2cdd8f426caa9084700",
+          "observed_raw": "ac003908dd2fb611c2ba0a7a20a6ddf0b567f4f227f84228f2586f2a4a811068",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            1251,
+            1251
+          ],
+          "registered_raw": "ed5c7ee3e1224178bfbf008139f8e183dc820823cd1744ab1ebb21cc4ee8bf8a",
+          "observed_raw": "ed29116ba5ad59e618cb990195cf79d8f3a07d1a2f96234d047480c9725fdce1",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    },
+    "K28": {
+      "K": 28,
+      "M": 8,
+      "extra": 27,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "5f25e2575f5deacb7aa07b8af44529119f45082879c9b1f4c6aa2b4b9509a57c",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1455
+          ],
+          "registered_raw": "8bf3d9d7555d7df5a1eff252db88f5c4a07e22936bb97fa87cafe780f07d675a",
+          "observed_raw": "465ff8da8e9473c062e94ac4abf537f5d0196f5cdf0b56e394c7aa8531755279",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            1455,
+            1449
+          ],
+          "registered_raw": "671baabcbb796344b45580c3053c42b797cfc1d1b9f5b89c90753b8ad5c1ec0b",
+          "observed_raw": "e5af829a2f63897e5b0cd16671b5c14badd0ee09331ec733a48d553d03af2a72",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            1455,
+            1455
+          ],
+          "registered_raw": "790a138b528bde96882e7af5add4c30da365e49110ae1eb1d019cd5e4a5e6129",
+          "observed_raw": "448f09f2874eade82f18c34a38553e0e6e74731ef5d62604cd207f347620b29a",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    },
+    "K32": {
+      "K": 32,
+      "M": 8,
+      "extra": 27,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "9f64ee25762b9b37a0b424ad784f0ae4a11981f558f32fc79d9ea71e45f1e335",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1659
+          ],
+          "registered_raw": "55c8740beffa5e48b11eb225f2736d0266c75af64b35ec3d5a0618d2510cad15",
+          "observed_raw": "f650d8cfddeb2c1fa6dcddd0634602ae74b63649eec78e161928ac127ebccf0f",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            1659,
+            1653
+          ],
+          "registered_raw": "b64d42348575493f22decc22f0695aff636dd597fbae92bbaae0a21badd3f6fe",
+          "observed_raw": "b3a1006bc17755bc62bfbd7a0078eecf60da2c777d23a8d46a84c584b18b98e6",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            1659,
+            1659
+          ],
+          "registered_raw": "83ab80e47926b322bca6253fbf3507084cb6003562a991cefdd2ff28f1e5a5d5",
+          "observed_raw": "c79811d87df8b54b192b05c58fff5763c6f8f801ee53c40116a440209dbb6f59",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    },
+    "K36": {
+      "K": 36,
+      "M": 8,
+      "extra": 27,
+      "selector": "(17,36,3)[:,:K,:] in C order, then first extra entries after 1836",
+      "selector_raw": "ca5389e8c9f54d1fc0b95de99f1fd101072c1f7831e98ee27ffb6246e15f1c0d",
+      "matrices": {
+        "A": {
+          "shape": [
+            6,
+            1863
+          ],
+          "registered_raw": "1fec109d712ad834e04b347161885771708ff18c8a231de12561e84b22c08458",
+          "observed_raw": "b6c1c27102f34372da6b10d1606fb463df02895fbcefb4805199debf0f0d7784",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "W": {
+          "shape": [
+            1863,
+            1857
+          ],
+          "registered_raw": "fed0d04d7b33a1d2e14c8d5ca4bc7773a4d435944b160f398b189dc2b57bc57f",
+          "observed_raw": "fbcf828efd4ff12d8797e1f9fe50d1a47e082b92bda6237a38e393fb72eed102",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        },
+        "H0": {
+          "shape": [
+            1863,
+            1863
+          ],
+          "registered_raw": "6db8d8ed23fdda4fe8da963208bbf7456c750d6a52e794664f9d7b7e65600ae4",
+          "observed_raw": "fab60b9e610ed812989c63ea7667c3e0eca154c12a03629d3ecd52b944040295",
+          "original": false,
+          "same_as_649_stage": true,
+          "exported": null
+        }
+      }
+    }
+  },
+  "complete": true,
+  "new_HVPs": 0,
+  "new_material_integrations": 0,
+  "new_equilibrium_solves": 0,
+  "observed_preserved_H0": {
+    "phase16": true,
+    "bulk20": true,
+    "bulk24": true
+  }
+}

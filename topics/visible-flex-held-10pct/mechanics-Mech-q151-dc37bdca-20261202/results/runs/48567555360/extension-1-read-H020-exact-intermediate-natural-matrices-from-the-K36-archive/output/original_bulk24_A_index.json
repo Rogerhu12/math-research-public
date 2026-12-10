@@ -1,0 +1,21 @@
+{
+  "shape": [
+    6,
+    1239
+  ],
+  "raw_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+  "parts": [
+    {
+      "start": 0,
+      "stop": 6,
+      "raw_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+      "shape": [
+        6,
+        1239
+      ],
+      "member": "reference_cache/bulk24_A_0.npz",
+      "bytes": 19389,
+      "sha256": "080d71f8ed3077cf27e9a730d8604c338d31d395ddcc0855b1a875e08722330b"
+    }
+  ]
+}

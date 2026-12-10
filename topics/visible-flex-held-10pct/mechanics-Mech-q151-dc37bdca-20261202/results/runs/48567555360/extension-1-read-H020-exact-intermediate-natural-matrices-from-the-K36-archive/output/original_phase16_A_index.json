@@ -1,0 +1,21 @@
+{
+  "shape": [
+    6,
+    843
+  ],
+  "raw_sha256": "b7f67a9bd9cdddbba42cb0d2224652b3762314dabe35e0b089eb9b40f3dcc11f",
+  "parts": [
+    {
+      "start": 0,
+      "stop": 6,
+      "raw_sha256": "b7f67a9bd9cdddbba42cb0d2224652b3762314dabe35e0b089eb9b40f3dcc11f",
+      "shape": [
+        6,
+        843
+      ],
+      "member": "reference_cache/phase16_A_0.npz",
+      "bytes": 13721,
+      "sha256": "98c22ac9744758dc3317c10b9f1ec1dea7f09b4634686a9ba5ab888116661568"
+    }
+  ]
+}
