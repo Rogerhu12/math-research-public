@@ -61,12 +61,16 @@ R365–370：原 Honda 系数 C₁=C₂=C_{p+1}=0，三系数野线差分 $C_{2p
 
 [全证](results/R57-three-hundred-eighty-fourth-supplement-all-fixed-mixed-positions-in-one-simultaneous-lift-with-genuine-high-precision.md)：先交换未修正核，再保留整个高斯修正卷积。在同一分圆整代数中只变形低次项，对任意固定 $j,h$ 直接读 $K_{jp,j+1}$ 模 $p^h$，还可同时读 $K_{p,2}/p$ 与 $D_0/p^2$；公分母和全复端仍至多指数。
 
+## R385：保留最优共同乘数并同时控制无界多个不同素位
+
+[全证](results/R57-three-hundred-eighty-fifth-supplement-simultaneous-divisibility-at-a-growing-family-of-places-with-the-optimal-common-multiplier.md)：取 $s=\lfloor2\sqrt{\log x}/\log\log x\rfloor$。在 R381 同一例外界和最优首项下，同一个代数数在指定角商域中 $3^s$ 个不同素位的约化都是真 C₃ 乘显式单位。用三个提升消掉有权二次误差。原 Ш[p] 非零迫这些地方同时整除。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：在第三个原 Honda 系数构造多素位同时整除，控制共轭数与共同分母；普通处检查其余旧位的全局分母。
+下一步：多处同时式已有，须进一步将整除覆盖扩张的足够部分，或降低同一个和的域次数，并证特征零非零。
 
-最近读点：05105e30b3e04ec68b75663fcd308b9a2588a237
+最近读点：84b48449c90824a8f353c1078c92c2fdbd889a78
