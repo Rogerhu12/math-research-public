@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph**（已证明）：[完整证明](results/R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph.md)。原图极化上的非零高斯权一角字符比的共同核含于 μ₄，全部奇素幂均被看见，最大角阶 ≫log p。每个原图在指定标记平移上有无界多个不同本原形式取非零值。
+
 - **R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level**（已证明）：[完整证明](results/R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level.md)。共用真实极号与 K=Q√−r 的 s 个候选层，移动 r 可独立预置各层全部四降矩阵。单极的同时异常候选排除比例至少 1−2^{−s}。
 
 - **R2119-exact-fourth-descent-densities-on-the-genuine-wild-binary-twists-with-all-positive-sign-dyadic-types-in-one-argument**（已证明）：[完整证明](results/R2119-exact-fourth-descent-densities-on-the-genuine-wild-binary-twists-with-all-positive-sign-dyadic-types-in-one-argument.md)。d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一个移位歧素时全四次矩阵等分布。可另带固定惰性移位素。
