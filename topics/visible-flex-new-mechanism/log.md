@@ -521,3 +521,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[非零竖移层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)：每层有五个同步有向交点和，需同时负担两截距与轴高，排除跨层抵消。
 
 - A：[实改厚度口](notes/2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md)：4096两段焦.96305/.95604，固定.251余+.04339，实取.27565仍亏.04486；已释放前三段。
+
+- A：[两组逐层检验](notes/2026-12-10-the-first-two-changing-physical-mouths-pass-the-affine-crossing-scan-but-not-the-ball-center-charge.md)：两组4096点均无六项负价，但各自球心余−1.15462/−.94796。
