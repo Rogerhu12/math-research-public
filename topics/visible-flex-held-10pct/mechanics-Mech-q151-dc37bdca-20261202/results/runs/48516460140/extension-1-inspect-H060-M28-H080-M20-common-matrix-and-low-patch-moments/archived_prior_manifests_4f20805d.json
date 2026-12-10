@@ -1,0 +1,8 @@
+{
+  "source_commit": "6948a0b3d555c04a138dc04221c1eea674ebc1db",
+  "retained_current_manifest": "results/runs/48516460140/extension-1-inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 21865,
+  "tracked_directory_before_bytes": 198483763,
+  "registry_sha256": "53e65b707f31e4eb4f905d7b09f07e4cc41d1221647cb18fefb5dbe0d65fffd9"
+}
