@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d66652d2c23239a5dae30d6ecf73af291f01451f
+最近读过的提交：3e64ef8f64be34866d480dfcb0324aadf7fef747
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,10 +27,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1706：The split excess is the exact terminal inert order
-
-每个最小分裂域里，Pfaffian 的额外次数是任意一维末端惯性组的精确整除阶，等于零恰当普通共同阶等于零。[完整证明](results/R1706-the-split-excess-is-the-exact-terminal-inert-order.md)。
 
 ### R1707：Algebraic integer expansions of the complete ordinary tangent
 
@@ -59,3 +55,7 @@
 ### R1713：The integral point lattice of a split Veronese pencil with constant excess factor
 
 额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。[完整证明](results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md)。
+
+### R1714：A compact integral Pfaffian class for every split abelian extension
+
+任意分裂交换 p 扩张的紧 Selmer 群中有整 Pfaffian 类，模 p 保留首项的全部坐标。[完整证明](results/R1714-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md)。
