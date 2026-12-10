@@ -28,6 +28,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两根两轴分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)给两正侧实际开领的严格介值条件，须接全部角向。
+
 [闭角真解的逐元标架与形算子](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)相对展开参考已有空间管，尚须证嵌入与两翼全匹配。
 
 [R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)空间闭合不代替特征锁相；两帽未全匹配，尚须全局嵌入和原几何门。

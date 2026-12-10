@@ -195,3 +195,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R648 变螺距闭截圈精确等距带](results/R648-embedded-helicoidal-bands-with-closed-geodesic-crosscuts-and-variable-pitch.md)，全族横截测地圈光滑闭合且嵌入，含反射不同形。
 
 - **已证明** [R634 闭角真解至两根的空间标架和曲率](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)，同一单值化输入南北整腿位置差<.000030854/.000007632，形算子差<.082571/.006047。
+
+- **已证明** [R634 闭角体两根两轴严格分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)，同一真解南北根Q−q₀在0分别>1.157/.182，在π/3分别<−.233/−.166，正侧邻口亦然。
