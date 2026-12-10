@@ -1,0 +1,8 @@
+{
+  "source_commit": "ff6546ecd4b04828ecd815350c3b03a7915bf2fb",
+  "retained_current_manifest": "results/runs/48549705302/extension-1-read-H040-soft-free270-after-619-Fourier-table-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9420,
+  "tracked_directory_before_bytes": 199384682,
+  "registry_sha256": "b9b23a984d4b561f7b218b20faed6ce292202aa44a4fac941d3160ce1afcf89d"
+}
