@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1626（A prime-degree trace on the original curve for the Cartan residue）**。实际有理CM除子在具体p次二面体子域中有提升；在原曲线上取迹即得有理剩余类，并分离全体辅助域的共同局部指数。[完整证明](results/R1626-a-prime-degree-trace-on-the-original-curve-for-the-cartan-residue.md)。
+
 - **R1625（The integral Hecke order and residual defect of the auxiliary CM quotient）**。真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。[完整证明](results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md)。
 
 - **R1624（Integral Toda sections and inert Frobenius return）**。原theta Hankel截面满足Toda递推；给出整个惯性Frobenius回返及原点处特纤维Smith形。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
