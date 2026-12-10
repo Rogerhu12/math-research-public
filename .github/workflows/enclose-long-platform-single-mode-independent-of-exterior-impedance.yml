@@ -1,8 +1,8 @@
-name: Build the complete pole-regular Cartesian cap on the physical flux-closed chiral orbit
+name: Physically recover the attained chiral disk with frequency-dependent exact four-jet spatial extension
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-complete-pole-regular-cartesian-disks-on-the-exact-flux-closed-chiral-rim.json
+      - topics/visible-flex-new-mechanism/computations/20261210-filtered-spatial-recovery-of-the-attained-four-jet-polar-disk.json
 permissions:
   contents: read
   actions: read
@@ -15,7 +15,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_build_complete_pole_regular_spatial_disks_with_four_semi_geodesic_jets_on_the_flux_closed_chiral_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-complete-pole-regular-cartesian-disks-on-the-exact-flux-closed-chiral-rim.json
+            /topics/visible-flex-new-mechanism/scripts/r940_filter_and_physically_recover_the_attained_chiral_polar_disk_with_four_prescribed_spatial_rim_jets.py
+            /topics/visible-flex-new-mechanism/computations/20261210-filtered-spatial-recovery-of-the-attained-four-jet-polar-disk.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -25,17 +26,17 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48474764189
-          name: two-independent-directed-spatial-meshes-on-the-constant-curvature-chiral-cap
+          run-id: 48478078266
+          name: complete-cartesian-cap-with-four-exact-semi-geodesic-jets-on-the-flux-closed-chiral-orbit
           path: data/seed
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_build_complete_pole_regular_spatial_disks_with_four_semi_geodesic_jets_on_the_flux_closed_chiral_rim.py topics/visible-flex-new-mechanism/computations/20261210-complete-pole-regular-cartesian-disks-on-the-exact-flux-closed-chiral-rim.json data results
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_filter_and_physically_recover_the_attained_chiral_polar_disk_with_four_prescribed_spatial_rim_jets.py topics/visible-flex-new-mechanism/computations/20261210-filtered-spatial-recovery-of-the-attained-four-jet-polar-disk.json data results
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: complete-cartesian-cap-with-four-exact-semi-geodesic-jets-on-the-flux-closed-chiral-orbit
+          name: spectrally-filtered-pole-regular-cap-with-four-exact-flux-closed-rim-jets
           path: results/
