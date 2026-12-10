@@ -113,3 +113,5 @@
 2026-12-10 04:40:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：The ordinary and signed traces of the actual cubic diagonal deformation。全constant slice的id⊗trace和signed trace严格读同一k_p zBK及其CM二次twist；表示的一阶commutator在两diagonal槽为零，真实Selmer Bockstein零。固定7-unit及任有限valuation截断给同π旧测试，中心L225零迫其最终trilinear投影全零，不能逐项通过无限log核。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:55:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：The two fully marked toric old lines and their complete Mellin transforms。固定π144的两个有向旧向量具有完整ξ10与逆角色，7/13两实际Hecke值排除norm二次歧义，3处uniformizer亦已补齐。全signed分布除以偶层log后等真实F与reference unit；所有有限wild角色给原225/22500两因子的global toric period，未用rank-zero144替代。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:55:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：The full Cauchy differential and its marked away-prime Hecke equations。原全边界Cauchy微分的每个annulus residue等真实cylinder质量；away-Hecke方程保留每old state的mass修正。原F′精确读固定CM端点(∞,0)积分；各split辅助素给互异CM divisor的固定有理函数tuple，但其period仍服从同一Hecke标量。完整源稿已逐字收录正式证明。
