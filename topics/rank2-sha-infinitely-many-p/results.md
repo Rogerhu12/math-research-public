@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1744（The universal compact norm and the entire divisible capitulation kernel in a fixed wild tower）**。固定驯域上的紧普遍范数是正则表示，其在原通常主部的像给出全部可除限制核，并给出有限层指数的增长公式。[完整证明](results/R1744-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)。
+
 - **R1743（Exact compact Selmer multiplicity one for every high wild character over each fixed split field）**。固定驯域上各充分高反分圆角色在紧 Selmer 群和点群中均恰有一份，新层相对范数簇的整个通常主部有限。[完整证明](results/R1743-exact-compact-selmer-multiplicity-one-for-every-high-wild-character-over-each-fixed-split-field.md)。
 
 - **R1742（The first Cassels pairing determines every elementary divisor of the cyclic point norm on the first primitive line）**。原首个 Cassels 配对行相对于分裂提升行的位置完全区别循环第二层的范数亏损零、一、二。[完整证明](results/R1742-the-first-cassels-pairing-determines-every-elementary-divisor-of-the-cyclic-point-norm-on-the-first-primitive-line.md)。

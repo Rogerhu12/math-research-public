@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a4ba4d79006ae5569b57b0838024b3c2d6d48a5f
+最近读过的提交：e918f9efff67886fa1b0fc8afcd7ef4dc7281c07
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1739：The ordinary Mellin quotient is outside the field of finite translations in residue characteristic
-
-原普通 Mellin 商模研究素数不在有限平移代数的分式域里，任何非平凡有限滤波后非零筒数仍趋于无穷。[完整证明](results/R1739-the-ordinary-mellin-quotient-is-outside-the-field-of-finite-translations-in-residue-characteristic.md)。
-
 ### R1740：An elliptic point is a norm from every cyclic second layer exactly when its first Kummer class lifts over the base
 
 第一层本原点是任一循环第二层的实际范数，恰当其原 Kummer 线能在基域提升一级，并给出相邻限制核。[完整证明](results/R1740-an-elliptic-point-is-a-norm-from-every-cyclic-second-layer-exactly-when-its-first-kummer-class-lifts-over-the-base.md)。
@@ -49,3 +45,7 @@
 ### R1743：Exact compact Selmer multiplicity one for every high wild character over each fixed split field
 
 固定驯域上各充分高反分圆角色在紧 Selmer 群和点群中均恰有一份，新层相对范数簇的整个通常主部有限。[完整证明](results/R1743-exact-compact-selmer-multiplicity-one-for-every-high-wild-character-over-each-fixed-split-field.md)。
+
+### R1744：The universal compact norm and the entire divisible capitulation kernel in a fixed wild tower
+
+固定驯域上的紧普遍范数是正则表示，其在原通常主部的像给出全部可除限制核，并给出有限层指数的增长公式。[完整证明](results/R1744-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)。
