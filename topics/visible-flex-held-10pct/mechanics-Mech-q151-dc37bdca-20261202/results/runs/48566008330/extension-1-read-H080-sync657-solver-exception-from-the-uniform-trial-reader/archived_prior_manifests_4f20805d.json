@@ -1,0 +1,8 @@
+{
+  "source_commit": "a828d247e0fc153b839e01f30d63044527a616a7",
+  "retained_current_manifest": "results/runs/48566008330/extension-1-read-H080-sync657-solver-exception-from-the-uniform-trial-reader/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3099,
+  "tracked_directory_before_bytes": 199145322,
+  "registry_sha256": "deb0c672a70706caea08bfd0cbec7bfd8b2c2d619b91e5acc341d23209bda973"
+}
