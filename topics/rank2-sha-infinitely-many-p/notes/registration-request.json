@@ -2,27 +2,34 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1626,
-      "source": "notes/2026-12-10-a-quadratic-discriminant-window-for-the-full-heegner-index-at-the-auxiliary-cartan-prime.md",
-      "result": "results/R1626-a-prime-degree-trace-on-the-original-curve-for-the-cartan-residue.md",
-      "title": "A quadratic discriminant window for the common Heegner index",
-      "summary": "辅助Cartan商上所有实际有理CM除子的共同λ指数由判别式为O(ℓ²)的有限窗精确取得。"
+      "number": 1627,
+      "source": "notes/2026-12-10-the-entire-reference-primary-over-the-same-dihedral-fields-and-the-opposite-norm-zero-reductions.md",
+      "result": "results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md",
+      "title": "The reference over both common dihedral fields",
+      "summary": "同一批辅助域中参考曲线的整个通常主部为零；两曲线迹零格的局部约化分别满与零。"
     },
     {
       "number": 1624,
-      "source": "notes/2026-12-10-the-ordinary-artin-schreier-spectral-curve-and-the-exact-factorial-content-of-the-original-theta-hankel-determinants.md",
+      "source": "notes/2026-12-10-the-exact-product-of-the-original-additive-masses-and-a-block-law-for-the-same-hankel-determinants.md",
       "result": "results/R1624-integral-toda-sections-and-inert-frobenius-return.md",
-      "title": "The ordinary spectral curve and exact factorial content at all depths",
-      "summary": "普通原theta的谱覆盖与各层质量确定Mahler主子式的精确阶乘赋值。"
+      "title": "The exact product and the ordinary block law",
+      "summary": "原加性质量的全乘积是显式单位，原Hankel子式的普通分块在密度一研究素数上同时传递。"
     }
   ],
   "entries": [
     {
-      "number": 1627,
-      "source": "notes/2026-12-10-the-exact-usual-corank-from-two-finite-groups-in-the-prime-degree-dihedral-extension.md",
-      "result": "results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md",
-      "title": "The exact usual corank from two finite groups in a dihedral extension",
-      "summary": "同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。"
+      "number": 1628,
+      "source": "notes/2026-12-10-one-two-type-hermite-reading-with-a-superexponential-real-tail-and-the-exact-original-denominator.md",
+      "result": "results/R1628-a-bounded-dual-hermite-reading-for-both-study-types.md",
+      "title": "A bounded dual Hermite reading for both study types",
+      "summary": "两型格的单一对偶读数同时有原全素分母、统一有界实值及超指数衰减尾项。"
+    },
+    {
+      "number": 1629,
+      "source": "notes/2026-12-10-one-bernoulli-sum-detecting-the-ordinary-study-primes-in-the-split-class-seven-modulo-twelve.md",
+      "result": "results/R1629-a-fixed-bernoulli-sum-detecting-ordinary-primes.md",
+      "title": "A fixed Bernoulli sum detecting ordinary primes",
+      "summary": "同一个固定Bernoulli部分和在分裂七模十二类保留指定深度的原分母，并有显式双Lambert变换。"
     }
   ]
 }
