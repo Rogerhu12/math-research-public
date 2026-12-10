@@ -7,7 +7,7 @@ import clarabel
 from scipy import sparse
 from scipy.interpolate import BSpline
 from r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils import (
-    Movie, Profile as Height, Guard as HeightGuard, Patched, scan, price, inverse_frame, pk, err, outer)
+    Movie, Profile as Height, Table as HeightTable, independent as audit_height, Patched, scan, price, inverse_frame, pk, err, outer)
 from r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards import report
 
 class Parent:
@@ -17,11 +17,31 @@ class Parent:
         branches=list(aux.rglob('selected-positive-vertical-complete-cap.npz'))
         if len(branches)>1:raise ValueError('multiple selected height objects')
         checks=list(aux.rglob('complete-vertical-finite-pencils-and-independent-geometry.json'))
-        if checks and bool(json.loads(checks[0].read_text())['selected'])!=bool(branches):raise ValueError('height selection missing or duplicated')
-        if branches:
-            c=np.load(branches[0]);P=Height(c['times'])
-            if not np.array_equal(P.knots,c['knots']) or self.end!=float(c['end']):raise ValueError('height definition mismatch')
-            self.height=(P,c['coeff'])
+        if len(checks)!=1:raise ValueError('the independent vertical return is required')
+        saved=json.loads(checks[0].read_text())
+        if bool(saved['selected'])!=bool(branches):raise ValueError('height selection missing or duplicated')
+        self.movie.working_radius=self.r
+        audited={int(v['candidate']):v for v in saved['selections']}
+        if 0 not in audited:raise ValueError('independent original spectrum missing')
+        best=float(audited[0]['peak']);winner=0;fine=None
+        for j,spectrum,focus,_,_ in sorted(saved['fine_states'],key=lambda v:v[1]):
+            index=int(j)
+            if not index or spectrum>=best-2e-8 or focus>=1:continue
+            files=list(aux.rglob('actual-vertical-step-%02d.npz'%index))
+            if len(files)!=1:raise ValueError('missing exact vertical coefficients')
+            arr=np.load(files[0]);P=Height(arr['times']);c=arr['coeff']
+            if not np.array_equal(P.knots,arr['knots']):raise ValueError('height definition mismatch')
+            if index in audited:
+                item=audited[index];g=item['peak'];k,sp,ordr,opp=item['geometry']
+            else:
+                if fine is None:fine=HeightTable(self.movie,P,43,61,saved['fine_times'],.413)
+                rows,delta,match=audit_height(self.movie,P,fine,c,True)
+                g=max(v['peak'] for v in rows);k=max(max(v['focal']) for v in rows);sp=min(min(v['support']) for v in rows)
+                ordr=max(v['corrected_ordinary'] for v in rows);opp=min(x[1] for v in rows for x in v['held_ordinary_and_opposite'])
+                print('PREVIOUSLY UNAUDITED VERTICAL STATE',index,g,k,sp,ordr,opp,delta,match,flush=True)
+            if k<1 and sp>0 and ordr<1.000003 and opp>.999997 and g<best-2e-8:
+                winner=index;best=g;self.height=(P,c)
+        print('HEIGHT PARENT REQUIRES AN INDEPENDENT IMPROVEMENT OVER ZERO',winner,best,flush=True)
         if report(aux,'directed-initial-diameter-and-two-measured-focal-thresholds.json')['physical_initial_upper']>=10*self.r:raise ValueError('radius below initial diameter budget')
     def evaluate(self,t,y,u):
         F=self.movie.evaluate(t,y,u)
