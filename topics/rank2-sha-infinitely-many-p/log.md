@@ -241,3 +241,5 @@
 2026-12-10 08:53:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：One global raised Heisenberg determinant for every prefix at once。最低奇层w>k给同一组全局抬升截面。相对幂基使所有前缀的加权系数落固定K₀(μ_p)或K₀(μ_{p²})；同一非零整块精确负担全部前缀秩亏，保分母收缩、归一及Parseval。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:53:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：Cyclotomic defects of an actual double primitive numerator minor。完整保a_ij⁻²，原正尾非零子式有首项因子及混合理想强制成本，原ζ_n值有两侧2v_p(d)Σfloor(j/s)增益。该具体子式的界不换成全J上界。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:03:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Cubic support and fourth power upper capacity in all sizes。对每个ε>0，原J_m(L)任意尺寸的支撑q满足q≪g_q^{3+ε}（g_q=gcd(L,q−χ_K(q))），两型原局部全尺寸系数≪τ_q g_q^{3+ε}。首野正号范围把中间惯性区的真极压进首圈，合共同支撑得原C_sup^S(L)≪L^{4+ε}。native中心仍未排。完整源稿已逐字收录正式证明。

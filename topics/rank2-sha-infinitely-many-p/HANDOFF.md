@@ -35,3 +35,9 @@
 - [R1582](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)：任意固定 b<1/3，g=gcd(c₀L,q−χ_K(q))≤q^b 时，两型充分大 q 的 J_m(L) 皆为单位（每个尺寸）。惯性负号的一个允许tame角用移动分裂素平均得真L′非零，以同一局部Iwasawa类比值传回。任意 b′<2/3 时同范围首野正号皆非零。原 split 的 h≤2、惯性 h≤3。当前合成全尺寸原理想范数的显式步长界，另须跨过 native 本身的中心障碍。
 - [R1583](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)：真正 p-only Robert 系统的反圆周首除元给原 v₀ 杯的明确非零标尺；并非杯本身的非零。现追两变量和整严格群。
 - [R1584](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)：见上文。固定盘上的数目趋无穷不能替代正比例。全部通道仍须固定曲线的无穷多个原素数。
+
+### R1582补证：Cubic support and fourth power upper capacity in all sizes
+
+对每个ε>0，原J_m(L)任意尺寸的支撑q满足q≪g_q^{3+ε}（g_q=gcd(L,q−χ_K(q))），两型原局部全尺寸系数≪τ_q g_q^{3+ε}。首野正号范围把中间惯性区的真极压进首圈，合共同支撑得原C_sup^S(L)≪L^{4+ε}。native中心仍未排。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。
+
+实际同步：2026-12-10 09:03:34 UTC，Actions run 48510596151 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f99758a6c55ac200de1ae9a339a5c16c78bbb930**；相对前次已读提交，根 README 与本课题 README diff 均为空。
