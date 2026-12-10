@@ -31,6 +31,8 @@ native新 **48394482149/J148627001310**（触发6b19ff7e）已于20:11:20/21完�
 
 根接 B 的唯一735bfcd2谱延拓，以85bf65bc的385全XYZ方向真收14步；[完整回执与漏峰](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)：48434065806/art16347802434，末系数**6c732c59**。独立181×366焦2.599143→1.899094，guard仅1.533333；全Gram反升.7506661，仍失败。下一直接续该末场，把漏峰位置和guard谱梯度纳入约束，保整个负肩物二迹；后换B新芯须重价整物。旧1056种子搜索不重。
 
+外帽现已实接B的整带1ppm新芯**6047883f**（48434994874实际整物桥，14步系数不变）；新 **9fd1c282** 直接续此真组合，加入密几何足、全部实际腰/径结点及完整guard三Gram导数，独网再换地址，每个候选/接受末态均存。不能把原旧芯1.899焦迁到新物；桥新独网约1.545..1.562仍超限。
+
 ## B global：真负肩、圆座耗尽与剩余整帽
 
 [单位置整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)的12288×96共1179648矩形全过，共同径g相对误≤4.398468e−7（48435309257）。新芯重接既得14步385系数，整帽独网Gram .750964、焦1.54469/1.56184，未成整管。 [自由腰横截抛物出口](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)全带焦/支撑过；真正帽全盘Dirichlet解的整Neumann配对仍欠。原短肩179/171另见先前全H。

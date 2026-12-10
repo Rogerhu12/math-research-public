@@ -469,3 +469,8 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 ## 2026-12-09 23:49 UTC — root：接唯一长肩谱延拓作全XYZ真物恢复
 
 只恢复735bfcd22564cb4e3785e0faeac0af2fce83cdf75dac95e663265fd5688b2e66和旧底物63ec1ad3，输入工件/ZIP均在新workflow逐项核；未重1056搜索。新源85bf65bcad41a9c362bc96333f6aa3398f8596dc的385列是五次径样条×极点正则角谐×实际Cartesian轴，接缝最后三控零，完整C²负肩不动。相位一真实焦恢复守正流支撑/直径/满秩及全Gram上限，相位二在实几何约束下减全双谱；双方均用独立网实际验收，每个拒收态也入原生工件。新增本题source/config以及共用.github/workflows/recover-the-whole-spectral-chiral-cap-by-actual-cartesian-minimax.yml；共用改动只服务本题原生计算。读根b9484a59/题54ea7190未变，结果待真运行，未宣称完成。
+
+
+## 2026-12-10 00:04 UTC — root：新单位置硬区与14步外帽的完整物理地址交换
+
+新增topics/visible-flex-new-mechanism/scripts/r940_continue_the_refined_chiral_cap_with_dense_physical_contacts_and_all_guard_metric_derivatives.py（9fd1c28219cd5d34098c2a5d9d36b4db55fb523b）及实际参数、共用.github/workflows/continue-the-refined-chiral-cap-with-dense-physical-contact-exchange.yml，只服务本题。直接恢复新芯6047883f/旧底63ec1ad3/真实外控6c732c59；不重1056种子或14个物步。密几何网覆盖全部新径样条节点、两截止、旧物径节点与真实腰角过渡邻域；两个材网完整角均值的全Gram梯度共同入LP。每个实候选保存，两侧真主率、正流支撑、直径、正面积逐点验收；终末独立材/几何网另换地址并另读整个闭物。只记录当前实际构造进展，尚无完整共同g时间族。根b9484a59/题54ea7190未变。
