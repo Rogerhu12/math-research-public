@@ -1,0 +1,119 @@
+name: Continue the true eight-step joint field with both contact banks and geometry repair
+on:
+  push:
+    paths:
+      - '.github/workflows/continue-the-returned-joint-field-from-both-actual-contact-banks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_full_boundary_energy:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_returned_joint_energy_field_with_all_persisted_contacts_and_a_true_geometry_repair_phase.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_complete_angular_mean_as_a_new_rotational_initial_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_chiral_cap_in_a_positive_complete_disk_while_differentiating_the_entire_radial_mean_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_whole_spectral_chiral_cap_by_pole_regular_cartesian_minimax.py
+            /topics/visible-flex-new-mechanism/computations/20261210-continue-the-returned-joint-field-from-both-actual-contact-banks.json
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_spectrally_extended_chiral_cap_at_arbitrary_material_points.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_actual_chiral_terminal_two_jet_by_angular_decay_before_solving_the_complementary_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_long_chiral_terminal_curve_and_its_free_waist_variations_before_filling_the_complete_polar_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_protect_the_entire_developed_chiral_shoulder_in_a_global_material_clock_and_reduce_both_metric_eigenvalues.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_the_full_nonharmonic_fourth_waist_trace_on_the_actual_restored_chiral_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_chiral_cap_focal_spectrum_by_exchanging_the_true_cartesian_radius_and_diameter_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_attained_three_dimensional_chiral_cap_by_two_complete_periodic_cubic_shears.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_screened_boundary_energy_and_its_world_shape_derivative_on_the_complete_chiral_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_whole_actual_chiral_boundary_energy_and_its_physical_shape_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r940_stream_the_complete_radial_mean_metric_derivatives_and_refine_the_actual_physical_cap_in_nested_spaces.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_attained_chiral_cap_by_retaining_true_between_grid_physical_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_refined_chiral_cap_with_dense_physical_contacts_and_all_guard_metric_derivatives.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned numerical runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - name: Restore the actual surface and all three accepted material layers
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,io,os,time,urllib.request,zipfile
+          from pathlib import Path
+          items=[[16341584666,"8360e39240698a6d8f74b62042b533383ab281107828f7ec45b82568ca49f1f8","chiral-closed-cap-with-a-developed-periodic-negative-strip.npz","63ec1ad346fa6e698728ba3aca266441604c005b64d1c3ec1f2403fa9928c8a3"],[16348082076,"367582aaf2d76b83cdcec8e656464659e3b23b942256852470e80719fa8e9ed4","angular-primitive-single-position-chiral-shoulder.npz","6047883fbb4a351256aacd25f6f429eca1841bfe4a18a35b98bded1aa2ecc91b"],[16356062153,"2c2ce22f0da0fbd09e250c5dfcaca0271ff7b566948dabce74457c9cc452aba4","actual-final-dense-physical-spectral-cap.npz","2e7b42d1f840cd83f41448782c699876dcb2958ec6c8fe678da4f4bd5d694534"],[16362532317,"8c95fe6358daab05c41e95f7f8f9c0428e266b5cb06a18181b6ce46282523551","actual-final-positive-material-chiral-cap.npz","82e97f109aada7911d32f3d9b820534a2197bc0458b9fef6e901f73bc03926bf"],[16365061617,"5feed524dafcae05e97ba10e5fa6ed3609bf02c14d3ed11aaab65e7f62e89368","actual-fixed-cap-energy-grid-1.npz","33ec4e1d39dc94e082e72985cd8584c6d06f1a24dc28b0b960add2b762de9a72"],[16365061617,"5feed524dafcae05e97ba10e5fa6ed3609bf02c14d3ed11aaab65e7f62e89368","actual-full-boundary-energy-and-1180-physical-loads.npz","3cb042a98ff1be43296ceded08b05eda3ac42a6cc3a18598df3242e8586b260e"],[16356062153,"2c2ce22f0da0fbd09e250c5dfcaca0271ff7b566948dabce74457c9cc452aba4","retained-extrema-173-1090.npz","a62a50500c0a77a37b45bc4bad6000986e807d5f801448b7efc56d011df79138"],[16356062153,"2c2ce22f0da0fbd09e250c5dfcaca0271ff7b566948dabce74457c9cc452aba4","whole-dense-physical-contact-exchange.json",None],[16371010943,"df025c0fb3023cd092f1f969034eaf53449b01bb53c6340169fed0de5466733b","actual-final-joint-energy-physical-cap.npz","defda36ff853958aec7d61d1d30d6cb061fefc185294fe9f47e15a5195210633"],[16371010943,"df025c0fb3023cd092f1f969034eaf53449b01bb53c6340169fed0de5466733b","retained-extrema-129-766.npz",None],[16371010943,"df025c0fb3023cd092f1f969034eaf53449b01bb53c6340169fed0de5466733b","retained-extrema-239-1342.npz",None],[16371010943,"df025c0fb3023cd092f1f969034eaf53449b01bb53c6340169fed0de5466733b","actual-joint-energy-physical-result.json",None]]
+          target=Path('actual-chiral-parent');target.mkdir()
+          for art,zipsha,member,sha in items:
+              for attempt in range(4):
+                  try:
+                      req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(art)+'/zip',headers={'Accept':'application/vnd.github+json','User-Agent':'actual-nested-physical-cap'})
+                      req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
+                      with urllib.request.urlopen(req,timeout=120) as response:data=response.read()
+                      break
+                  except Exception:
+                      if attempt==3:raise
+                      time.sleep(3**attempt)
+              assert hashlib.sha256(data).hexdigest()==zipsha
+              with zipfile.ZipFile(io.BytesIO(data)) as archive:
+                  names=[n for n in archive.namelist() if Path(n).name==member]
+                  assert len(names)==1
+                  restored=archive.read(names[0])
+              actual=hashlib.sha256(restored).hexdigest()
+              if sha:assert actual==sha
+              (target/member).write_bytes(restored)
+              print('RESTORED_EXACT_MEMBER',art,member,len(restored),actual,flush=True)
+          PY
+      - name: Restore the true eight-step physical increment and repair the actual independent focal deficit before new metric steps
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_continue_the_returned_joint_energy_field_with_all_persisted_contacts_and_a_true_geometry_repair_phase.py');config=Path('topics/visible-flex-new-mechanism/computations/20261210-continue-the-returned-joint-field-from-both-actual-contact-banks.json')
+          dependencies=["topics/visible-flex-new-mechanism/scripts/r940_price_the_whole_actual_chiral_boundary_energy_and_its_physical_shape_loads.py","topics/visible-flex-new-mechanism/scripts/r940_stream_the_complete_radial_mean_metric_derivatives_and_refine_the_actual_physical_cap_in_nested_spaces.py","topics/visible-flex-new-mechanism/scripts/r940_continue_the_attained_chiral_cap_by_retaining_true_between_grid_physical_extrema.py","topics/visible-flex-new-mechanism/scripts/r940_continue_the_refined_chiral_cap_with_dense_physical_contacts_and_all_guard_metric_derivatives.py","topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_complete_angular_mean_as_a_new_rotational_initial_reference.py","topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_chiral_cap_in_a_positive_complete_disk_while_differentiating_the_entire_radial_mean_metric.py","topics/visible-flex-new-mechanism/scripts/r940_recover_the_whole_spectral_chiral_cap_by_pole_regular_cartesian_minimax.py","topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_spectrally_extended_chiral_cap_at_arbitrary_material_points.py","topics/visible-flex-new-mechanism/scripts/r940_extend_the_actual_chiral_terminal_two_jet_by_angular_decay_before_solving_the_complementary_cap.py","topics/visible-flex-new-mechanism/scripts/r940_develop_the_long_chiral_terminal_curve_and_its_free_waist_variations_before_filling_the_complete_polar_cap.py","topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py","topics/visible-flex-new-mechanism/scripts/r940_protect_the_entire_developed_chiral_shoulder_in_a_global_material_clock_and_reduce_both_metric_eigenvalues.py","topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py","topics/visible-flex-new-mechanism/scripts/r940_install_the_full_nonharmonic_fourth_waist_trace_on_the_actual_restored_chiral_cap.py","topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_chiral_cap_focal_spectrum_by_exchanging_the_true_cartesian_radius_and_diameter_contacts.py","topics/visible-flex-new-mechanism/scripts/r940_register_the_attained_three_dimensional_chiral_cap_by_two_complete_periodic_cubic_shears.py","topics/visible-flex-new-mechanism/scripts/r940_price_the_screened_boundary_energy_and_its_world_shape_derivative_on_the_complete_chiral_disk.py","topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py","topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py","topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py","topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py"]
+          expected={"topics/visible-flex-new-mechanism/scripts/r940_continue_the_returned_joint_energy_field_with_all_persisted_contacts_and_a_true_geometry_repair_phase.py":"eb9ebecc7777503a93c22b55ba6505504c734e35","topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_complete_angular_mean_as_a_new_rotational_initial_reference.py":"32a531652975152774555e45c677ae1cbe2a1cae","topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_chiral_cap_in_a_positive_complete_disk_while_differentiating_the_entire_radial_mean_metric.py":"de4e8ae2e02ea7618ef68cfcad07c980d98948cf","topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_spectrally_extended_chiral_cap_at_arbitrary_material_points.py":"61cb5a884e003584379db26b15f2c174ad3a1a9a","topics/visible-flex-new-mechanism/scripts/r940_extend_the_actual_chiral_terminal_two_jet_by_angular_decay_before_solving_the_complementary_cap.py":"abb013e8cd8fec808f1235fb35110e0e79bd23be","topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py":"dd971918cb5dcb18e09b4dd06ae5a2e524c3ba81","topics/visible-flex-new-mechanism/scripts/r940_protect_the_entire_developed_chiral_shoulder_in_a_global_material_clock_and_reduce_both_metric_eigenvalues.py":"9a3af5271a1d5b8239686fabb7d108d54cd9adc7","topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py":"42815a06f5124f1353e8bac94bef9d86f7dd8752","topics/visible-flex-new-mechanism/scripts/r940_install_the_full_nonharmonic_fourth_waist_trace_on_the_actual_restored_chiral_cap.py":"592cbda02c3c764943494d2251a6c865cf2491c5","topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_chiral_cap_focal_spectrum_by_exchanging_the_true_cartesian_radius_and_diameter_contacts.py":"44ddcc2a611d30c9bcaa91612fc91e423c74c4a5","README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-new-mechanism/README.md":"54ea7190110fd3437ef032ea4d51363d401ac264","topics/visible-flex-new-mechanism/scripts/r940_recover_the_whole_spectral_chiral_cap_by_pole_regular_cartesian_minimax.py":"85bf65bcad41a9c362bc96333f6aa3398f8596dc","topics/visible-flex-new-mechanism/scripts/r940_price_the_whole_actual_chiral_boundary_energy_and_its_physical_shape_loads.py":"d5a433d888e3b8acaa365effdd96b76711ff3e0f","topics/visible-flex-new-mechanism/scripts/r940_stream_the_complete_radial_mean_metric_derivatives_and_refine_the_actual_physical_cap_in_nested_spaces.py":"a5b257e63239de8ac5b02d46f0af6acfd8b0221e","topics/visible-flex-new-mechanism/scripts/r940_continue_the_attained_chiral_cap_by_retaining_true_between_grid_physical_extrema.py":"74be9fc1063bc39b1466c3b75726b5aa83c1c50a","topics/visible-flex-new-mechanism/scripts/r940_continue_the_refined_chiral_cap_with_dense_physical_contacts_and_all_guard_metric_derivatives.py":"9fd1c28219cd5d34098c2a5d9d36b4db55fb523b"}
+          pins={}
+          for path in [source,config]+[Path(name) for name in dependencies]+[Path('README.md'),Path('topics/visible-flex-new-mechanism/README.md')]:
+              data=path.read_bytes()
+              actual=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(path)],capture_output=True,check=True).stdout.decode().strip()
+              assert actual==hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              if str(path) in expected:assert actual==expected[str(path)],(str(path),actual,expected[str(path)])
+              pins[str(path)]=actual
+              if path.suffix=='.py':compile(data,str(path),'exec')
+          out=Path('actual-joint-energy-physical-cap');out.mkdir()
+          identity=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],pins=pins)
+          (out/'input-identity.json').write_text(json.dumps(identity,indent=2)+'\n')
+          began=time.perf_counter_ns()
+          completed=subprocess.run([sys.executable,str(source),str(config),'actual-chiral-parent',str(out)])
+          receipt=dict(**identity,status='completed' if completed.returncode==0 else 'failed',wall_ns=time.perf_counter_ns()-began)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_JOINT_ENERGY_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(completed.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-continued-joint-energy-physical-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: actual-joint-energy-physical-cap/
+          retention-days: 30
