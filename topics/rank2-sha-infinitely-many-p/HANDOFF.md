@@ -27,3 +27,9 @@
 无整点极时原未改理想在惯性处全尺寸恰为tame Fourier各标量块最小卷积分配的正部，普通同状态充分大代表步长及尺寸也成立；原生仅一块。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
 
 实际同步：2026-12-10 10:54:42 UTC，Actions run 48529866619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **eb2bcc6b5e83aaa13d5feb2e90a479a15cce2c0d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1585补证：All differentially finite ordinary trace solutions
+
+全D-finite普通迹解在指定盘条件下均为真实C(uz)欧拉导数的有限和。Igusa增长精确确定最高次，整有界时仍只余代数情形。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
+
+实际同步：2026-12-10 11:04:43 UTC，Actions run 48531620799 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5396562ed5b723f94a8845ab4fcbd200733bd86b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
