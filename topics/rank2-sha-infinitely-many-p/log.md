@@ -219,3 +219,5 @@
 2026-12-10 08:21:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：Both global extension directions and the marked generator of the matched Eisenstein line。正确Eisenstein比值的两向全局复形由固定K₅、K₃及对偶控制。原648点的Robert单位范数与固定cyclotomic K₃调节子均生成匹配的一向Λ直线。真正严格X扣除一维MW后才是V_p Sha；原cup须生成整个X对偶，单行本原性不够。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:21:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：The exact Stickelberger multiplier and fixed motivic specialization of the 648 point norm。原椭圆单位的cyclotomic范数在ω⁻¹分量对圆单位的真倍率为带标记及旧Euler修正的Stickelberger元；特殊化为(s²−s⁻²)(1−p)²/450倍固定K₃调节子。原逆椭圆系数在范数核上非平凡，不能据此推出原cup秩界。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:42:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Synchronized divided power blocks and a polynomial bound for the actual lower capacity。把最近极圈约化成真分式，q幂截断的除幂代数乘法秩至少0.49M。对固定L全部支撑素数用同一列m，故在小公因子的大惯性q处成本≤4(τ+1/(q−1))，原下容量至多为L的固定幂。尚高于所需阈值。完整源稿已逐字收录正式证明。
