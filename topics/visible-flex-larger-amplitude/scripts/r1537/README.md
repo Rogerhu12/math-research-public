@@ -1,0 +1,9 @@
+# Original S4 rolling-cap geometry certificates
+
+Run `python3 restore_original_modules.py /path/to/scratch` to copy the literal original modules and proofs from all seven source packages. It verifies every package byte count and Git blob hash, then prints the individual file SHA-256 identities. It executes zero scientific calculations.
+
+The complete original calculations are `python3 quarter_screw_three16_axis.py`, `python3 quarter_screw_positive_errors.py BLOCK` for each BLOCK=0,1,2,3, and `python3 quarter_screw_interval_audit.py`. The four support blocks each retain their full53-node budget, with three overlaps and209 distinct times. The fixed constants are Q=4096, D=256, R=.197, Cartesian lattice2^-15 and65536 quarter propagator steps. Every Cartesian error uses a strictly positive dyadic upper bound with an explicit finiteness check. The initial norm/convex-diameter audit uses32768 steps and1025 quarter nodes. All use the validated root module's112-bit Arb, Python3.12, NumPy2.2.6, SciPy1.15.3 and python-flint0.8.0.
+
+The superseded `quarter_screw_rolling_support.py` and its analytic proof are kept literally to explain the failure of the older zero-error record. That record is not a certificate. The corrected producer is `quarter_screw_positive_errors.py`; its successful original run48442337466 is separate from the failed arithmetic of48441441878. The independent initial axis run is48440968849 and the endpoint/convex-diameter audit run is48442844330. The main result lists every trigger, job and complete small record.
+
+All widths and smoothing scales in the existence argument are chosen once, uniformly on h in[3/16,1]. No numerical admissible width, final common cap metric or metric-validated mesh is claimed. The new closed geometric construction and its source restoration do not rerun any original scientific budget. Subsequent isometric repair must satisfy the full rotation-field compatibility, not only the geometric margins.

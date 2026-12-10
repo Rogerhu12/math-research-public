@@ -1,0 +1,69 @@
+# R1537. Actual rolling caps on the quarter-screw band give a closed movie with its material, image, and normal-tube margins
+
+**Status: proved geometric construction; the two cap interiors do not yet share a common metric.**
+
+For one fixed choice of positive physical widths and smoothing scale, the original S4 waist on $3/16\le h\le1$ lies in a strongly spatial-$C^2$ continuous family of connected closed $C^2$ embeddings. Their initial diameter satisfies $D_0<1.818$, their full-$E(3)$ material displacement exceeds $.2347D_0$, their image quotient is positive at a time with the material margin, and every closed image has reach at least $.196>.1078D_0$. On the entire prescribed hard annulus and its physical signed and positive terminal sleeves all times induce one exact fixed metric. The newly constructed disk interiors have their own induced metrics. A common metric there, its whole-body numerical refinement, and metric-validated export meshes remain open.
+
+## 1. Fixed material band and new initial time
+
+Retain the Frenet family and screw-center $O_h$ of R1524. In Frenet notation the centered hard surface is $X=\Gamma_h-O_h+sB_h$, with $g=ds^2+(1+s^2\tau^2)dq^2$ and $s=\ell(q)+u$, $|u|\le.08$. With $q_*=39\pi/128$, $P(q)=-.8\sin(2q)+.275\cos(2q)+.075\sin(6q)$, the exact center of this cut is
+$$
+\ell(q)=.075[P(q)-P(q_*)\cos(2(q-q_*))]-.04\sin(2(q-q_*)).
+$$
+The parameter $h=(3+13t)/16$ fixes the movie domain $0\le t\le1$. All widths chosen below are single fixed numbers on that domain. The hard belt and its reflected mate retain their original labels. R1534 supplies the positive-degree radial projection of their material circles, their disjoint spherical disk complements, and the fixed material identification by transporting those circles. Its inward normal $N$ obeys $-X\cdot N>.3387$. R1529 gives $\|A\|<4.563$ on the hard piece. Both statements restrict to this new time interval.
+
+The original four $s=0$ marks at $q_*+j\pi/2$ remain inside the belt. Their full Euclidean orbit bound is computed using the two true endpoint roots and the distinguished axis, independently at $h=3/16$ and $h=1$. At $3/16$ the true four-point cylindrical data have radius $.6404\pm.000032$ and absolute height $.5184\pm.000033$. At $1$ they have radius $.8782\pm.000055$ and absolute height $.1639\pm.000027$. R1524's full-orthogonal-and-translation orbit inequality applied to the actual endpoint intervals gives
+$$
+\delta_{\rm mat}\ge .4268257617950439453125 .
+$$
+The direct-axis certificate used 32768 true quarter steps and 1025 angular nodes in the initial-radius enclosure. These data replace any earlier-time amplitude for this construction.
+
+## 2. A strictly supported true outer rim
+
+Put $R=.197$. At the zero-width northern edge use its actual inward normal $N$ and inward rolling center $Y=X+RN$. For every ordered pair of distinct points, with $d$ the shortest angular displacement, the uniform directed result is
+$$
+  (Y(q+d)-Y(q))\cdot N(q) > .00214\,d^2 .
+$$
+Near the diagonal, putting $a=Y'$ and $b=-N'$, the left side divided by $d^2$ equals the integral of $a(q+td)\cdot b(q+sd)$ over $0\le s\le t\le1$. Both signs of $d$ are present. The far calculation uses infima of ordered lattice dot products with explicit position and normal errors, angular interpolation and time interpolation. Along the quarter-root graph $|c''|<346$ follows by differentiating the validated spin constraint twice, with $|\partial_h\kappa|\le4.73$ and $\partial_c Q_z>1/25$. Relative-frame second derivatives control the time remainder uniformly. The 209 distinct time nodes form four overlapping blocks; the angular mesh contains 4096 nodes. All Frenet data use 65536 quarter steps and a fresh dyadic Newton center. Every physical vector enclosure is rounded componentwise outwards to a nonnegative point before computing its Euclidean-error upper bound. The near-region lower bound is $.00981846306$, the far-region bound $.00214347437$. All four blocks covered all 53 of their nodes. Shared endpoint lattice hashes agree. The earlier zero-error output failed the interval-error audit and supplies no inference here.
+
+Choose the R1530 analytic signed sleeve of sufficiently small positive physical width $\epsilon$, ending at $K=.035$. At its starting edge it matches the complete hard two-jet. Its angular data converge uniformly in a smaller analytic chart to their limiting edge data as $\epsilon$ decreases. On the constant $K=.035$ side, the limiting circumferential normal curvature exceeds $.1167006845$ and the audited maximum principal curvature is below $4.545199$. The limiting shape operator is positive definite and strictly below $1/R$. These strict estimates persist on a sufficiently thin actual terminal subband. To see uniform local support, solve the analytic constant-$K$ Cauchy problem briefly on both sides of the terminal edge, using its actual analytic closed-loop frame and positions. The physical positive side is retained. At limiting width zero use the limiting edge as its constant-$K$ data for this local comparison. This yields uniform smooth Gauss charts near each edge point on the compact time-angle family. The true positive branch has a positive outward-side length. Fix a still smaller compact subband within it whose interior contains the chosen seam.
+
+On that subband the offset $Y=X+RN$ is a regular strictly convex patch with principal curvatures $\lambda/(1-R\lambda)>0$. Compact local charts give the strict supporting-plane inequality for all different points with sufficiently close angular coordinates and sufficiently small transverse separations. For pairs separated in angle, the quantified edge inequality and compact convergence preserve the strict sign when the two actual widths are small. The point $O_h$ also lies strictly behind each support plane since the limiting centered support exceeds $.3387>R$. Thus every point of the smaller subband is exposed at its outward normal in the convex hull of the true inward centers and $O_h$. The southern construction uses the actual improper quarter symmetry. This argument chooses positive fixed widths jointly for the full movie.
+
+## 3. Smooth convex caps retaining the exact open seam
+
+Let $C_h$ be the northern center hull. The support $H$ of $C_h+B_R$, centered at $O_h$, satisfies $H\ge R$. On its open set of interior subband normals, exposure and the smooth inverse Gauss chart identify the support point as the actual physical point $X$. The support there is smooth in both the normal and time. Globally it is continuous in time in the uniform norm, because the center generators form a compact continuous family.
+
+Choose three nested moving normal annuli about the physical seam with their successive closures inside that open set. Average $H$ against a nonnegative approximate identity of rotations of the unit sphere. Each rotated body has the same added ball, so the smooth average $H_\eta$ satisfies $\nabla^2 H_\eta+H_\eta I\ge R I$, $H_\eta\ge R$. It is strongly continuous in time with every angular derivative. The average converges uniformly everywhere and in angular $C^2$ on the larger compact annulus, uniformly in time. Choose a smooth moving cutoff $\chi$ equal to one on the smallest annulus and supported in the middle one. Set $\widetilde H=\chi H+(1-\chi)H_\eta$. In the transition region the differentiated cutoff terms tend uniformly to zero. On the unchanged physical region the lower radius bound is $R$, and off the cutoff it follows from the convex average. For any fixed positive $\delta$ sufficiently small, take $\eta>0$ fixed so that
+$$
+ \widetilde H\ge R,\qquad \nabla^2\widetilde H+\widetilde H I\ge (R-\delta) I .
+$$
+For instance take $\delta<.0005$. The resulting strictly convex surface $\widetilde H n+\nabla\widetilde H$ agrees with the original subband on an open seam neighborhood. Its positive radial map realizes the northern complementary disk specified by R1534. The reflected mate realizes the south. Keeping only these disks and the actual annulus between them gives a connected closed radial embedding. The sphere-direction isotopy from R1534, fixed on the actual material labeling of the annulus and extended over the two disks, gives one fixed material sphere and strong spatial-$C^2$ time continuity. Across the core to signed sleeve the complete two-jet agrees, and across the succeeding constant-$K$ join the curvature, shape entries and spatial two-jet agree. At either cap seam the surfaces agree on an open neighborhood.
+
+## 4. Whole initial diameter and both signs of the full tube
+
+For the limiting initial hard belt let $E$ be the union of the two physical edge curves, and let $Y$ include both inward center curves and $O_{3/16}$. Convexity of distance bounds the diameter within and between the two rolling bodies by $\operatorname{diam}(Y)+2R$. Their distances to the whole hard annulus are bounded by $\sup_{x\in E,y\in Y}|x-y|+R$, because each actual hard ruling is a segment with endpoints in $E$. Likewise $\operatorname{diam}(E)$ bounds the two-hard-point case. Directed initial integer pair measurements give, respectively,
+$$
+  1.817894746640,\qquad 1.665418530224,\qquad 1.571533238172
+$$
+as strict upper bounds. Cartesian interval rounding errors and angular displacements between nodes are included. Uniform convergence of the true thin subbands and Hausdorff convergence under support smoothing preserve the strict allowance $D_0<1.818$. This uses a single selection of the physical widths and the smoothing parameter along the whole time interval.
+
+The hard belt has the centered outward support and curvature bounds in Section 1. The fixed true sleeves can retain support $>.30$ and curvature $<4.60$ by their uniform limiting bounds. The new disks have centered support $\ge.197$ and curvature $\le1/(.197-\delta)$. Apply the sister result [R940 on a common star center](../../visible-flex-new-mechanism/results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md), blob e07db85e6b0e0de90436445b7d767efff4ad679d, with $r=.196$. Every parallel $F+s n$ for $|s|\le r$ has positive centered support and nonsingular differential. Its radial projection is a one-sheeted covering of the sphere. At each fixed radial direction $\omega$ the parallel radius has derivative $1/(n\cdot\omega)>0$ in $s$. Thus all these parallels are disjoint and every nearest point at distance less than $r$ is unique. This includes every hard-cap and cap-cap interaction throughout the movie. Dividing by the actual initial diameter gives reach$/D_0>.1078$. The four material points give $\delta_{\rm mat}/D_0>.2347$.
+
+## 5. Image change on the same completed body
+
+Since $|\ell(q)|<.045$, the whole $s=0$ circle is strictly inside the retained material band. R1524 Section 7, equations (21) through (23), applies to the two fixed points $s=0$, $\tan q_1\in[.4417,.4418]$, $\tan q_2\in[-.2965,-.2964]$. They are locally isolated strict minima of $K$ at their respective fixed curvature levels. Their mean-curvature traces satisfy $2H_i=\kappa_h(q_i)$. After the common $c(h)$ cancels, the coefficients of $h$ in their two traces lie in the disjoint intervals $[.890185828523,.893487596008]$ and $[.111806278257,.112870415087]$. Their signed difference is injectively affine in $h$.
+
+At a fixed level of the continuous curvature function on the initial closed $C^2$ surface, the points isolated in that level form a countable set by second countability. Any Euclidean congruence to the initial closed image preserves the two curvature levels, local isolation, and absolute mean curvatures. Consequently the possible signed differences for such a congruence are countable. At most countably many values of $h$ give an image congruent to the initial $h=3/16$ image. For compact images a zero Hausdorff quotient by $E(3)$ implies a congruence, because orthogonal matrices are compact and a minimizing sequence of translations is bounded. The strict material margin extends by continuity to a one-sided neighborhood of $h=1$; it contains a time with positive image quotient. The image conclusion therefore uses the shape of the same closed family.
+
+## 6. Sources and original computations
+
+The mathematical inputs are R1524, R1529, R1530 with its positive-endpoint arithmetic audit, R1534, and the cited R940 star-center result. Every SHA below is a Git blob unless identified as a trigger.
+
+| Verification | Source and original execution | Complete scalar record |
+|---|---|---|
+| Direct initial four-point and radius enclosure | af3f326d6befd4ebd37d76f18aa1e0cb93a16992, 2191 bytes. Trigger a7ab065509cb520ddb6039fcd0e18cc30076ccb5, run 48440968849, job 148792243422 | 19daf5c23979e91ef4492bdda261e56c7dfb76de, 2113 bytes |
+| All-time support with finite positive component errors | 4add16ec0d0299e5c0dadbfb9ebe0e69a8d7dd0e, 6232 bytes; detailed derivation 5382d9a1f9454ec1600d056ffb750d9ad74a86e1, 11475 bytes. Trigger cd4684cc876b0b0e4d12fc7ae37945e4b71722db, run 48442337466, jobs 148797013636, 148797014062, 148797013934, 148797014697 | 477664be33b1dec97af0f275f967f808f3613ee5, 19199 bytes |
+| All 172032 finite curvature boxes, robust initial radii and true convex diameter | 9ca9ebac20795fd63ee0f042a8f5b3589b5b5283, 11244 bytes. Trigger a38e4ef707ac235cf741f2437667c45d7cedb79a, run 48442844330, job 148798766393 | 6dba0212b2b08f342d563da2f4f1d4d56802b4b7, 2647 bytes |
+
+The earlier support run 48441441878 incorrectly left all four lattice errors at zero. Its original 12625-byte scalar record is 7035a122742dc593c05b80d2e08116b241f672a6. Its successor above uses finer roots, positive dyadic bounds, mandatory finiteness checks and overlap hashes. The five original predecessor budgets, including the coarser initial assertion and the two failed harmonic-disk metric fits, are preserved in b8a01f9c04b8760a946c92bb384848fd3e8cd18f, 58068 bytes. The geometric comparison does not use the sampled chord thresholds from those fits.

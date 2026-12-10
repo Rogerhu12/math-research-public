@@ -412,7 +412,7 @@
       "scope": "All62metadata entries and4full small sources read. Proposed5076B proof duplicates the full C2 arbitrarymeanF planar-latitude theorem, so no newR1530 or duplicate main proof."
     },
     "graph_potential_formulation": {
-      "scope": "New full physical graph height f and potentialU onfixedCartesianplane with hardtiltedinnerdisk/horizontaloutercollar. Hess_gU tracefree0 givesKillingY=JgradU and fullmovieR_-h X∘flowY. Residualr givesrelativeGramboundexp(2|h|r)-1. Smoothfields/actualflow/topological joins/fulltube stillmustbecomputed;notasolution."
+      "scope": "New full physical graph height f and potentialU onfixedCartesianplane with hardtiltedinnerdisk/horizontaloutercollar. Hess_gU tracefree0 givesKillingY=JgradU and fullmovieR_-h X\u2218flowY. Residualr givesrelativeGramboundexp(2|h|r)-1. Smoothfields/actualflow/topological joins/fulltube stillmustbecomputed;notasolution."
     }
   },
   "glo": {
@@ -425,7 +425,7 @@
         "6b6e6213c29721f1462209e3afaca67f8e1551a0",
         7099
       ],
-      "scope": "Classical exactconstantBohr-Favard givesN3350/r.317orN3750/alltimer.2801 forwholeppm IF actual projectedmovieexists. Exact originalfourlabelE3sup C4²=.32x+.1458x²/(2-x) clears20%atcosalpha4/17; midpoint1349/850<7/4givesR1286qualitativeimagewithout.30extra. .30onlyforimagegap1e-4. No largecontinuationorrefinement supplied;oldbudgetsunchanged.",
+      "scope": "Classical exactconstantBohr-Favard givesN3350/r.317orN3750/alltimer.2801 forwholeppm IF actual projectedmovieexists. Exact originalfourlabelE3sup C4\u00b2=.32x+.1458x\u00b2/(2-x) clears20%atcosalpha4/17; midpoint1349/850<7/4givesR1286qualitativeimagewithout.30extra. .30onlyforimagegap1e-4. No largecontinuationorrefinement supplied;oldbudgetsunchanged.",
       "result": "R1528"
     },
     "actual_alpha_world_trial": {
@@ -732,6 +732,51 @@
       "radial_job": 148774043129,
       "audited_initial_norms_run": 48442844330,
       "scope": "Exact same hard component, free whole cap geometry; no common cap metric or quantitative compressed reach. No scientific execution to register."
-    }
+    },
+    "R1537_original_geometry": {
+      "source_support": [
+        "4add16ec0d0299e5c0dadbfb9ebe0e69a8d7dd0e",
+        6232
+      ],
+      "source_superseded": [
+        "5382d9a1f9454ec1600d056ffb750d9ad74a86e1",
+        11475
+      ],
+      "source_axis": [
+        "af3f326d6befd4ebd37d76f18aa1e0cb93a16992",
+        2191
+      ],
+      "source_audit": [
+        "9ca9ebac20795fd63ee0f042a8f5b3589b5b5283",
+        11244
+      ],
+      "support_run": 48442337466,
+      "support_jobs": [
+        148797013636,
+        148797014062,
+        148797013934,
+        148797014697
+      ],
+      "support_original_return": [
+        "477664be33b1dec97af0f275f967f808f3613ee5",
+        19199
+      ],
+      "invalid_support_run": 48441441878,
+      "invalid_original_return": [
+        "7035a122742dc593c05b80d2e08116b241f672a6",
+        12625
+      ],
+      "axis_run": 48440968849,
+      "axis_job": 148792243422,
+      "audit_run": 48442844330,
+      "audit_job": 148798766393,
+      "scope": "One actual h0=3/16 closed geometric movie: D0<1.818, material>.426825761795, image change and reach>=.196. Whole cap common metric remains open; thin weakly-convex exact cap repair faces the separate new flux obstruction. Original producers preserved, no scientific reruns."
+    },
+    "R1537_local_read_history": [
+      [
+        "2026-12-10T01:31:09Z",
+        "2693b2367361534d099d0639bb86bbce549e2745"
+      ]
+    ]
   }
 }
