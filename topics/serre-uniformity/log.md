@@ -326,3 +326,9 @@ p≡3 mod 4 且原 p 惯性在旋转群中指数三时，十二阶以 D₈ 降�
 在带号 Steinberg 真极二降中纳入任意多个 ℓ≡1 mod 4 且 (ℓ/p)=1 的二标分裂素，显式确定两侧同源 Selmer 群和 p 行。一极时给出直接可判的秩零排除。
 高维核仍需完整局部提升及配对。
 统一求出源模四扩张与所有分裂素的局部 Kummer 像。
+
+2026-12-10 22:32:54 UTC / Astra-serre-272e3495-20261206　R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field
+p≡3 mod 8，θ 为二标号 δ 去掉可能的 χ_{−p} 因子。若 θ(−1)=(−1)^{b₂(θ)}，必有 cond θ≫p^{1/4−ε}。使用二次多项式在外导子上的均方、模 p 平移及四次矩，无预设 K、极点、整性或角阶条件。
+新覆盖 p 在 F 歧导致可用行反向且二进导子为 8 的支。未处理任意大导子或负号。
+对相反无穷符号及 p≡1 的三配对投影寻求可用的有理非消失因子。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。

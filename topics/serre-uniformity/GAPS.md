@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field**（已证明）：[完整证明](results/R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field.md)。p≡3 mod 8，θ 为二标号 δ 去掉可能的 χ_{−p} 因子。若 θ(−1)=(−1)^{b₂(θ)}，必有 cond θ≫p^{1/4−ε}。使用二次多项式在外导子上的均方、模 p 平移及四次矩，无预设 K、极点、整性或角阶条件。
+
+新覆盖 p 在 F 歧导致可用行反向且二进导子为 8 的支。未处理任意大导子或负号。
+
 **R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support**（已证明）：[完整证明](results/R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support.md)。在带号 Steinberg 真极二降中纳入任意多个 ℓ≡1 mod 4 且 (ℓ/p)=1 的二标分裂素，显式确定两侧同源 Selmer 群和 p 行。一极时给出直接可判的秩零排除。
 
 高维核仍需完整局部提升及配对。
