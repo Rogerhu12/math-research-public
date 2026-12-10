@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-the-actual-binary-sign-in-a-third-power-conductor-window-at-the-conductor-two-gross-factor**（已证明）：[完整证明](results/R2119-the-actual-binary-sign-in-a-third-power-conductor-window-at-the-conductor-two-gross-factor.md)。p≡3 mod8，θ 为原二标号去掉 p 的因子。若 θ(−1)=(−1)^b₂θ，则 cond θ≫p^{1/3−ε}，无实际商域、分母或支撑限制。进程均方经 Poisson 化为已证明的 Type I 估计。
+
 - **R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character**（已证明）：[完整证明](results/R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character.md)。完成二标 Gross 平均需要的双线性估计。对 K 为 χ(x(x+1)) 归一傅里叶变换，在 MN²≥p^{1+δ} 的指定 Type I 范围有幂次节省。通过两族整数方程和所有扩域矩直接证明分层。
 
 - **R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point**（已证明）：[完整证明](results/R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point.md)。p≡5 mod8、K 在二分歧、J<1728、所有奇极宽度为偶。若有奇分歧或非整，所有分裂正接触 ℓ=a²+b² 满足 p|b、ℓ≥4p²+1，且其二次剩余矩阵必奇异，含整点和任意支撑大小。
@@ -20,12 +22,10 @@
 
 - **R2119-strict-dyadic-descent-and-the-full-local-kummer-planes-for-every-binary-twist**（已证明）：[完整证明](results/R2119-strict-dyadic-descent-and-the-full-local-kummer-planes-for-every-binary-twist.md)。p≡5 mod8 的实际带号 4p 二降覆盖所有基本判别式 d、(d/p)=−1。严格核维数和根号决定全二 Selmer 维数，给出八种二进平方类的真实局部平面。正号且奇支撑全惰并为 3 mod4 时排除。
 
-- **R2119-an-absolute-full-two-descent-for-every-odd-binary-twist-inert-at-the-exceptional-prime**（已证明）：[完整证明](results/R2119-an-absolute-full-two-descent-for-every-odd-binary-twist-inert-at-the-exceptional-prime.md)。p≡5 mod8 的带号 4p 系统，对任意奇基本判别式 d、(d/p)=−1，整个二 Selmer 空间由实二次域 Q(√p) 的平方类绝对确定，允许任意分裂型和素数个数。
-
 ## 当前缺口和工作文件
 
-直接用于改进真实二标号剥 p 导子的四分之一次方窗口，仍不涵盖任意外导子。
+原系数纯二标分支获得更大非消失窗口。相反根号和大导子仍开。
 
-把双线性估计代入光滑进程平方均值，取得真实三分之一次方界。
+把进程均方与原类群上的较高旋转结合，寻求选定原阶的真实非消失。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。

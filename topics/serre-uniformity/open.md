@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-the-actual-binary-sign-in-a-third-power-conductor-window-at-the-conductor-two-gross-factor**（已证明）：[完整证明](results/R2119-the-actual-binary-sign-in-a-third-power-conductor-window-at-the-conductor-two-gross-factor.md)。p≡3 mod8，θ 为原二标号去掉 p 的因子。若 θ(−1)=(−1)^b₂θ，则 cond θ≫p^{1/3−ε}，无实际商域、分母或支撑限制。进程均方经 Poisson 化为已证明的 Type I 估计。
+
+原系数纯二标分支获得更大非消失窗口。相反根号和大导子仍开。 把进程均方与原类群上的较高旋转结合，寻求选定原阶的真实非消失。
+
 **R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character**（已证明）：[完整证明](results/R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character.md)。完成二标 Gross 平均需要的双线性估计。对 K 为 χ(x(x+1)) 归一傅里叶变换，在 MN²≥p^{1+δ} 的指定 Type I 范围有幂次节省。通过两族整数方程和所有扩域矩直接证明分层。
 
 直接用于改进真实二标号剥 p 导子的四分之一次方窗口，仍不涵盖任意外导子。 把双线性估计代入光滑进程平方均值，取得真实三分之一次方界。
