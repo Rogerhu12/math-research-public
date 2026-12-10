@@ -87,3 +87,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.412.** [One Gaussian fixed divisor and both original ground derivatives](results/R57-four-hundred-twelfth-supplement-one-gaussian-fixed-divisor-and-both-true-ground-derivatives.md). A Gaussian fixed divisor captures both types and nonzero rational extrapolations amplify their joint primary obstruction.
 
 - **R57.413.** [A weight-three companion for both original strict Selmer groups on a positive-density set](results/R57-four-hundred-thirteenth-supplement-fixed-weight-rankin-companions-and-actual-strict-kummer-classes.md). The same weight-three form gives two nonzero central values and actual integral inclusions at the ramified coefficient prime.
+
+- **R57.414.** [Central nonvanishing for all the integral transfers, with one exceptional set](results/R57-four-hundred-fourteenth-supplement-uniform-nonvanishing-at-every-depth-of-the-ramified-transfers.md). Two auxiliary ordinary places suffice for all weights coprime to the class number on the same ray.
