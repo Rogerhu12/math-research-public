@@ -215,3 +215,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [南帽选根的实绕数与唯一可能障碍](results/R634-three-double-zeros-or-six-simple-branches-in-the-southern-height.md)还须实际凸解及通量为零，并排除六个分支点。
 
 [两张形算子球面映射与实际南帽的额外覆盖](results/R634-two-spherical-maps-and-the-forced-extra-southern-sheets.md)度数约束仍需转成完整边界匹配。
+
+[常系数负带的两球曲线与正盘全纯二次曲面](results/R634-two-spherical-curves-and-a-holomorphic-quadric.md)常系数模型须补跨变号的过渡并接成真闭面。
