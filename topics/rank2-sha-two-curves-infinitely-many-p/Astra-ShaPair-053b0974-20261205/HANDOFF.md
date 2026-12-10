@@ -78,6 +78,10 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 [全证](results/R57-478.md)。精确证明卷积算子在增广零空间满足 H^p−H=L(p)，对每个大 p 均可强迫它可逆且原向量生成 p 维轨道。零坐标的首个非零时刻等于原模符号增广阶。
 
+## R479 — 全部分支的整同调满射与加权态射精确次数
+
+[全证](results/R57-479.md)。全部分支的同调像就是和为零的整格。加权态射在同调上满射，次数赋值恰为 2v_p(q−1)。至少 q/log q 量级的平移中心在绝大多数平方伸缩下有非零读数。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -86,6 +90,6 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：把卷积权放回全标架的真实态射，检验其次数和同调像是否迫使指定绕数出现。
+下一步：计算固定 Hecke 算子在几何有理提升上的交换关系，并和指定路径的变换对照。
 
-最近读点：643c0ea7bf20e5884b33eb31201e68f7246b47af
+最近读点：df2960cde261a1ed3f32bd221f62ac63162bd5ce
