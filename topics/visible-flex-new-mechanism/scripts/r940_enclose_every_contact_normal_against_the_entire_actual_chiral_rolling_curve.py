@@ -78,8 +78,12 @@ def work(S):
         mid=vect(rec[k],m,rho);v=vect(rec[k],box(lo,hi),rho)
         if mid is None or v is None:raise ArithmeticError('unresolved local normalization')
         return bounds(mid),bounds(v),sup(float((d/2).upper()))
+    refine=16
     full=[data(i,0,0) for i in range(period)]
-    mid=np.array([a[0] for a in full]);ent=np.array([a[1] for a in full]);width=np.array([a[2] for a in full])
+    mid=np.array([a[0] for a in full]);width=np.array([a[2] for a in full])
+    fine=np.array([[data(i,4,j)[1] for j in range(refine)] for i in range(period)])
+    ent=np.stack([fine[...,0].min(axis=1),fine[...,1].max(axis=1)],axis=-1)
+    fine=fine.reshape(-1,4,3,2)
     rot=ent[:,1].copy();rot[:,0]=-ent[:,1,1,::-1];rot[:,1]=ent[:,1,0];rot[:,2]=0
     planar_deriv=float(valdotlo(rot,ent[:,3]).min())
     # Enclose each arc and both its represented polygon endpoints in one convex box avoiding the origin.
@@ -99,22 +103,22 @@ def work(S):
             if b[1]<=0<a[1] and cross<0:winding-=1
     result=dict(azimuth_numerator_lower=planar_deriv,upper_rim_vertical_normal=float(ent[:,1,2,1].max()),
         winding_polygon=winding,all_arc_boxes_avoid_origin=avoids_origin)
-    for count in (64,48,32,24,16,12,8,4,2,1,0):
-        low=min(valdotlo(ent[:,2],np.roll(ent[:,3],j,axis=0)).min() for j in range(-count,count+1))
+    for count in (128,64,32,16,8,4,2,1,0):
+        low=min(valdotlo(fine[:,2],np.roll(fine[:,3],j,axis=0)).min() for j in range(-count,count+1))
         if low>0:break
     if low<=0:
         actual=valdotlo(mid[:,2],mid[:,3]);upper=-valdotlo(mid[:,2],-mid[:,3,:,::-1]);i=int(np.argmin(upper))
         return dict(local_gate_unresolved=True,coarse_lower=float(low),midpoint_lower_min=float(actual.min()),midpoint_upper_min=float(upper[i]),actual_signed_cell=i,original_cells=period)
     mag=sup(np.maximum(abs(ent[:,0,:,0]),abs(ent[:,0,:,1]))**2)
     rr=sup(np.sqrt(sup(sup(mag[:,0]+mag[:,1])+mag[:,2])))
-    result.update(centered_outer_ball_radius_upper=float(sup(float(S.r0)+rr.max())),diagonal_neighbours=count,all_intermediate_derivative_products_lower=float(low),original_cells=period)
+    result.update(centered_outer_ball_radius_upper=float(sup(float(S.r0)+rr.max())),diagonal_fine_cells=refine*period,diagonal_neighbours=count,all_intermediate_derivative_products_lower=float(low),original_cells=period)
     def margin(m1,e1,w1,m2,e2,w2):
         dm=sub(m1[...,0,:,:],m2[...,0,:,:]);de=sub(e1[...,0,:,:],e2[...,0,:,:]);dn=sub(e1[...,1,:,:],e2[...,1,:,:])
         h=valdotlo(dm,m1[...,1,:,:]);uu=absdot(de,e1[...,3,:,:]);vv=absdot(e2[...,2,:,:],dn)
         return np.maximum(valdotlo(de,e1[...,1,:,:]),inf(inf(h-sup(w1*uu))-sup(w2*vv)))
     tails=[];marg=np.inf;far=0
     for i in range(period):
-        a=np.arange(period);d=np.abs(a-i);a=a[np.minimum(d,period-d)>count]
+        a=np.arange(period);d=np.abs(a-i);a=a[(np.minimum(d,period-d)+1)*refine+1>count]
         lower=margin(mid[i],ent[i],width[i],mid[a],ent[a],width[a])
         ok=lower>0;far+=int(ok.sum())
         if ok.any():marg=min(marg,float(lower[ok].min()))
@@ -122,7 +126,13 @@ def work(S):
     result.update(coarse_far_certified=far,coarse_far_adaptive=len(tails))
     extra=0;deep=0;uncertain=[];counterexample=None
     while tails:
-        i,h,j,k,t,l=tails.pop();u,ue,uw=data(i,h,j);v,ve,vw=data(k,t,l)
+        i,h,j,k,t,l=tails.pop()
+        if min(h,t)>=4:
+            di=i*refine+j*refine//2**h;dk=k*refine+l*refine//2**t;mu=abs(di-dk)
+            if min(mu,period*refine-mu)<=count:continue
+        dist=abs(i+(j+.5)/(2**h)-k-(l+.5)/(2**t))
+        if (min(dist,period-dist)+.5*(2.**-h+2.**-t))*refine+1<=count:continue
+        u,ue,uw=data(i,h,j);v,ve,vw=data(k,t,l)
         z=float(margin(u,ue,uw,v,ve,vw))
         if z>0:
             marg=min(marg,z);extra+=1;deep=max(deep,h+t);continue
@@ -144,7 +154,12 @@ def main():
     ctx.prec=180;cfg=json.loads(Path(sys.argv[1]).read_text());p=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     def f(n):return next(p.rglob(n))
     fn=f('actual-chiral-parabolic-port-for-the-positive-disk.npz')
-    S=ContactSupport(np.load(fn),np.load(f('actual-complete-spherical-support-cap-and-parabolic-boundary.npz')),cfg)
+    from scipy.interpolate import BSpline
+    from types import SimpleNamespace
+    rawfile=f('true-horizontal-maximum-test-binary-spline-input.npz')
+    assert hashlib.sha256(rawfile.read_bytes()).hexdigest()=='0975d1ef696d58a6f07664f08fea363ef5600ac3f6b801fb48c97207f50a73f1'
+    raw=np.load(rawfile);kn=raw['knots'];d=int(raw['degree'])
+    S=SimpleNamespace(X=BSpline(kn,raw['position_controls'],d,extrapolate='periodic'),raw=BSpline(kn,raw['raw_normal_controls'],d,extrapolate='periodic'),r0=float(np.load(f('actual-complete-spherical-support-cap-and-parabolic-boundary.npz'))['r0']))
     import io
     bb=io.BytesIO();np.savez_compressed(bb,knots=S.X.t,position_controls=S.X.c,raw_normal_controls=S.raw.c,degree=9)
     spline_sha=hashlib.sha256(bb.getvalue()).hexdigest()
