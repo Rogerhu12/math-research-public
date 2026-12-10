@@ -1,13 +1,35 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
+  "supplements": [
+    {
+      "number": 1657,
+      "source": "notes/2026-12-10-a-uniform-first-logarithmic-digit-on-the-primitive-split-grids-of-the-original-elliptic-function.md",
+      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
+      "title": "A uniform first logarithmic digit on primitive grids",
+      "summary": "每个惯性研究素数在所有充分大分裂网格中，至多固定倍p平方个点不取对数首位。"
+    },
+    {
+      "number": 1657,
+      "source": "notes/2026-12-10-exact-first-digit-content-from-the-marked-root-vector-to-the-original-evaluation.md",
+      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
+      "title": "First digit from the marked root vector to the original evaluation",
+      "summary": "真实标记算子可由双傅里叶反演在原点逐点提取首位；尚缺纯旧标记回归。"
+    },
+    {
+      "number": 1653,
+      "source": "notes/2026-12-10-the-normalized-cyclic-primitive-of-the-original-ordinary-masses-and-its-prime-divisors.md",
+      "result": "results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md",
+      "title": "The normalized primitive and its prime divisors",
+      "summary": "真质量商为单位；两向切向同时为零时归一原像在固定缩放下整，并限制外素因子。"
+    }
+  ],
   "entries": [
     {
-      "number": 1659,
-      "source": "notes/2026-12-10-finite-primary-groups-at-every-step-and-a-sum-bound-for-the-heegner-flag.md",
-      "result": "results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md",
-      "title": "Finite primaries at every step and the sum of higher lengths",
-      "summary": "旗标每一级迹零簇的通常主部均有限，偶级有两条单因子，其余长度皆偶。可使各级最大偶长度超过二的共计不超过初始指数减原p挠维数。"
+      "number": 1660,
+      "source": "notes/2026-12-10-all-original-primary-lengths-from-the-actual-heegner-derivatives-in-arbitrary-residual-dimension.md",
+      "result": "results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md",
+      "title": "All original lengths from actual Heegner derivatives",
+      "summary": "任意维数下相邻奇偶导数的消失深度至少为原长度尾和；末端类模p非零即逐项取等，初始迹指数等于原p挠维数时自动满足。"
     }
   ]
 }
