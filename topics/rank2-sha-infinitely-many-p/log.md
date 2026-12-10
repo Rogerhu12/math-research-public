@@ -371,3 +371,5 @@
 2026-12-10 12:01:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1595补证：All large primes in the two progressions and both original local lines。去掉除数条件：所有充分大p≡−1 mod360都适用。普通p≡1在非反常条件下伴随恰秩一，换自灭线使原Sha[p]的维数等于伴随有限商p挠维数或少二；参考的有限商为零。完整源稿已逐字收录正式证明。
 
 2026-12-10 12:01:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：An unweighted trace on just the opposite p-isogeny。首阶真实对数位化为单独反向p同源非零核上的无权迹，不用二层点，且同一相对变换给全部0至p−1次矩。完整源稿已逐字收录正式证明。
+
+2026-12-10 12:01:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：The native first digit from special-fibre data alone。完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。完整源稿已逐字收录正式证明。

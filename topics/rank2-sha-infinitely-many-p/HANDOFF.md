@@ -39,3 +39,9 @@
 首阶真实对数位化为单独反向p同源非零核上的无权迹，不用二层点，且同一相对变换给全部0至p−1次矩。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 实际同步：2026-12-10 12:01:04 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **743fcee2d13e3453f0f306fc003e2af60a4f3f94**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1593补证：The native first digit from special-fibre data alone
+
+完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
+
+实际同步：2026-12-10 12:01:07 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5cbdbe649f33bdcaaa41c960cb7dac3e6ed2d44f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
