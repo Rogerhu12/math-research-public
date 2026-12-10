@@ -1,0 +1,76 @@
+name: Larger regular pole endpoint signs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-pole-signs.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Regular pole ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [p5, p7, p7-lower]
+    env:
+      ORIGINAL_BUNDLE: e791455bdf75106124487c029adc46c72c5c0f50
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the frozen regular-pole shape and component test
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pole-signs"
+          cd "$RUNNER_TEMP/pole-signs"
+          python - <<'PY'
+          import base64,hashlib,json,os,pathlib,urllib.request
+          objects={'pole_bernstein_signs.py':os.environ['ORIGINAL_BUNDLE']}
+          for name,sha in objects.items():
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+sha,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=40) as f:
+                  wrapper=json.load(f)
+              data=base64.b64decode(wrapper['content'])
+              assert hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()==sha
+              pathlib.Path(name).write_bytes(data)
+              print('SOURCE',name,len(data),sha,hashlib.sha256(data).hexdigest())
+          PY
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Optimize curvature and the full Gaussian component signs on exact co-resonant disks
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/pole-signs"
+          python -u pole_bernstein_signs.py
+          wc -c full-return.json
+          sha256sum full-return.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-pole-signs-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/pole-signs
+          retention-days: 90
+          if-no-files-found: warn
