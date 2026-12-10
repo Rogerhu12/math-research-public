@@ -69,3 +69,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md) A radial filling of the R1650 disk at width $.09$ starting positive curvature by $.716$ needs a geodesic latitude of radius in $(.412,.714)$ with both normal curvature signs. A deeper mark and two opposite elliptic components remain necessary.
 
 [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) Use the true post-contact annulus with a different marked arrangement. The two aligned copies give the marked displacement but their outward supports fail at the required diameter. Control the high positive trace on the later strip.
+
+[R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md) requires a second spatially independent rotation control, or a materially varying ratio between finite rotations along one axis. Recover all three Gram entries, the complete normal tube and the marked displacement on that same closed construction.

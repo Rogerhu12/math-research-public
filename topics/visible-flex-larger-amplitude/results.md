@@ -125,3 +125,5 @@
 - [R1649](results/R1649-finiteness-in-every-affine-plane-of-second-forms-on-any-closed-surface.md) proves finiteness of the realized smooth second forms of any given closed metric in an arbitrary affine plane, at most four on the sphere. At spatial $C^2$ it proves boundedness in any finite dimensional linear space. Higher dimensional paths remain open.
 
 - [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) continues opposite isometric fans through simultaneous contact at a geodesic waist. Two such annuli with one fixed exterior give a connected two-boundary movie with $D_0\le2.92$, marked motion $>.604$ and positive image change. The aligned closed completion fails the diameter and reach test. Retain the individual post-contact annulus.
+
+- [R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md) proves that three exact closed isometric frames with relative rotations $Q(Z)$ and $Q(cZ)$, for a spatially constant $c\ne0,1$, differ by rigid motions. The proof also gives rigidity for one constant-angle pair below $\pi$ and five equal-metric samples of a single temporal position harmonic.
