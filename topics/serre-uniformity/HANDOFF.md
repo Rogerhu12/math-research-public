@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：eb0720ef20fae4e42e5804f28882754ffe6197f7。
+最近读过 README 的提交：800268d4acb2ec532257531342077efd331177c9。
 
 ## 近期已证明
+
+- **R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension**（已证明）：[完整证明](results/R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension.md)。实高度占比有正下界时（含整 J），每个大旋转同时出现两种三次取向与对换符号，含 3|m。在每个 d|[L₀:K]、d≥p^{1/2+ε} 的环类子域上得近 d 倍维数的秩，三标域包含于 L 时无需另扩域，否则合成后双倍。
 
 - **R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point**（已证明）：[完整证明](results/R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point.md)。p≡5 mod8，带号 4p 的实际扭根号恰为 −(−1/P)，P 为奇宽奇极乘积。原二降的范数 p 类总存在。R2097 已排除两种野型，先前两套矩阵仅计算辅助扭。全部整 J 为负号，正号必有奇数个 3 mod4 奇宽极且 Selmer 维数≥3。
 
@@ -20,12 +22,10 @@
 
 - **R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms**（已证明）：[完整证明](results/R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms.md)。同一图商曲面的几何主极化精确为 (p−(−1/p))/4 个，遍历判别式 −16p² 的非平方类模反演。Weil 限制给同一有理四维簇等量不同主极化；另有 (p−1)/2 个在 K 同构、整 Tate 模全同的有理曲面。
 
-- **R2119-all-attained-fields-outside-the-actual-ternary-rotation-at-a-rational-cube**（已证明）：[完整证明](results/R2119-all-attained-fields-outside-the-actual-ternary-rotation-at-a-rational-cube.md)。J 为有理立方时，三挠旋转域 L 以外任意多个实际商域的全部层积 P 满足 V≫P^{2−ε}。若 L 不在所选商域合成域内则 V≫P^{4−ε}。二面体特征改由固定域 Q(√−3) 诱导。
-
 ## 当前缺口和工作文件
 
-正号时一阶二降已被真实局部条件强制退化。仍需控制四次提升或高阶实际旋转，孤立大素数尚开。
+含整 J 的强制大秩覆盖所有实际域。仍缺对这些特定角色的无条件秩上限或非消失。
 
-转向原点上已强制的范数 p 类和高阶旋转，比较整数同余及高阶 Selmer 的约束。
+比较同一 p 层中两种三次取向及其中心符号，另攻实高度占比趋零的极点。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
