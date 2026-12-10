@@ -259,3 +259,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.498.** [One punctured surface group with the symmetric and adjoint readings in complementary central summands](results/R57-498.md). 用 h 的相容奇次根定义有理基点。二步中心恰为三个 Tate 坐标与一个对称平方。前三个给原高度全矩阵，后者给独立的单次 Frobenius 读数，填回穿孔恰好杀掉迹方向。
 
 - **R57.499.** [A closed logarithmic cycle from the two base points, with Frobenius boundary at 3](results/R57-499.md). 分支点差函数推出的闭循环在 3 的交替边界为带符号的 Frobenius。E219 的矩形函数乘上它后，两支竖直阶都归零，指定切向首系数之比为 73²。
+
+- **R57.500.** [An étale modular cover of degree eight for the marked genus-two curve](results/R57-500.md). 证明 X₀(96) 到未扭曲亏格二曲线的八重无分歧映射，分支点差函数就是两个旧形式的比。按 32 处对合扭曲后，映射下降到 E219 使用的曲线，两个指定纤维均全为尖点。
