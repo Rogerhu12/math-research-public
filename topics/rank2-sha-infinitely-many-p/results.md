@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1668（One nonzero product stabilizes all depths）**。任意阶数任意一层有一个非零导数即可固定全部更深层的公共阶；单导子总长度等号在所有合格初始素位同步。[完整证明](results/R1668-one-nonzero-product-stabilizes-all-depths.md)。
+
 - **R1667（The exact common mixed order in the initial lattice）**。初始迹阶等于辅助主部总长度一半加真实混合导数公共阶；共同阶为偶数，增加恰好原p挠维数个导子可达。[完整证明](results/R1667-the-exact-common-mixed-order-in-the-initial-lattice.md)。
 
 - **R1666（A single coefficient ring bounds the total auxiliary length）**。在同一环逐素切换横向条件，单导子辅助主部长度之和不超过初始阶的两倍；取等推出末端导数非零。[完整证明](results/R1666-the-total-auxiliary-length-in-one-coefficient-ring.md)。
