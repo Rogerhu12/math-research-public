@@ -637,3 +637,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [真时模靶](results/R940-moving-the-two-complete-lids-in-a-rotating-chart-forces-a-finite-nonradial-material-spectrum-and-a-time-enclosure.md) 真形一时频使共同g必仅0、2、4角频，五相精确等价并可价全时谱峰。
 - A [整时管价](results/R940-a-full-time-estimate-for-every-direction-of-the-shape-operator-and-both-chord-orders-on-the-moving-two-lid-sphere.md) 一时模真位置的曲率与球足平方比在移动坐标逐点有整时上界，空间另需包络。
 - A [双置偏凹](results/R940-two-placements-on-the-open-circular-sector-separate-the-images-even-when-the-entire-carrier-changes-with-time.md) 外物也随时变时两种偏心插入至少一种末像不全等，仍须同g和严格管余量。
+
+- A [实补域反曲](results/R940-every-return-of-the-fifteen-edge-roll-needs-reverse-curvature-and-the-middle-gap-requires-overhang-or-axial-tilt.md) 初相一条凸回弧即迫共同误差>.289；中相整带回弧长>4.02，且切向越半圈或轴法量>.15。
