@@ -1,4 +1,4 @@
-name: Rebuild true Hermite polar cores with free end speeds and fit full developed disks
+name: Project actual fixed-height disks and spindle annuli with exact hard rims
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -44,25 +44,31 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/sp-snapshot"
+          git fetch --quiet --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/sp-hodge/r1559-hodge-source.json" > "$RUNNER_TEMP/sp-snapshot/r1559-source.json"
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9','0fcab34c60fdd03e385f8d741c0cb87ae3da5085','8723fc17becb048934d7123aa2813d188e4ce9a2','b4fb8e659f1337c6dce9655450c3017057b12b4e','e47a6e70edc88b4d4ffe3a8a91aaf77596ced1d5']:
-              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
-              assert 0<meta['size']<100000
-              b=base64.b64decode(meta['content'])
-              assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
+          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9','0fcab34c60fdd03e385f8d741c0cb87ae3da5085','8723fc17becb048934d7123aa2813d188e4ce9a2','b4fb8e659f1337c6dce9655450c3017057b12b4e','e47a6e70edc88b4d4ffe3a8a91aaf77596ced1d5','fa551fe316af0c35f2841cbc0d1f06f2deab8030']:
+              if oid=='fa551fe316af0c35f2841cbc0d1f06f2deab8030':
+                  b=pathlib.Path('r1559-source.json').read_bytes()
+                  assert len(b)==18667
+              else:
+                  meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+                  assert 0<meta['size']<100000
+                  b=base64.b64decode(meta['content']);assert len(b)==meta['size']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
               if oid=='0a70e12a293c8ae62aef4a8cd343c671a1e160f9':pathlib.Path('actual_r1511_outer.py').write_bytes(b)
               else:
                   for name,src in json.loads(b)['files'].items():
                       assert pathlib.Path(name).name==name and name.endswith('.py');pathlib.Path(name).write_text(src)
           PY
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369394574/zip" > parent_controls.zip
-          echo 'a62e03f0c45a0a8827b97eeccfd6dc2c8e0f295d6da45853d5516c92813dd378  parent_controls.zip' | sha256sum -c -
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16373046665/zip" > parent_controls.zip
+          echo 'c2622fb0879816cdf1533732e4fb2f89b0443bee1ac12dedfca3ebfbb0fb6f9c  parent_controls.zip' | sha256sum -c -
           unzip -qo parent_controls.zip -d prior
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile variable_core_world.py variable_hermite_core.py left_physical_state.py full_turn_disk.py guarded_pressure_core.py pressure_left_core.py regular_left_core.py actual_r1511_outer.py
-      - name: Reconstruct changed physical polar data and fit the finite world at six fixed amplitudes
+          python -m py_compile hodge_physical_disk_and_spindle.py variable_core_world.py variable_hermite_core.py left_physical_state.py full_turn_disk.py guarded_pressure_core.py pressure_left_core.py regular_left_core.py actual_r1511_outer.py
+      - name: Develop two hard polar disk heights and four exact spindle shoulders with the actual position projections
         env:
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
@@ -70,11 +76,11 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python variable_core_world.py
+          python hodge_physical_disk_and_spindle.py
       - name: Preserve complete scalar returns and full matched left fields
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-variable-hermite-core-developed-closed-disks
-          path: ${{ runner.temp }}/sp-snapshot/variable_core_native
+          name: sp-hodge-disk-and-coaxial-spindle-original-words
+          path: ${{ runner.temp }}/sp-snapshot/hodge_native
           if-no-files-found: error
