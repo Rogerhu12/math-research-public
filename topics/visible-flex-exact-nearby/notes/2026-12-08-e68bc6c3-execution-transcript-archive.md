@@ -45,3 +45,22 @@ Use [true_root_trial_residual_ci/run-45889161044-1/complete-signed-trial-matrice
 - `true_root_trial_residual_ci/run-45926154640-1/complete-signed-trial-matrices.json`
 - `true_root_trial_residual_ci/run-45928452441-1/complete-signed-trial-matrices.json`
 - `true_root_trial_residual_ci/run-46117170011-1/complete-signed-trial-matrices.json`
+
+## Shared copies of earlier process reports
+
+For each of the following groups the indicated file remains a regular file. The other copies with exactly that content at [this revision](https://github.com/Rogerhu12/math-research-public/tree/b58c08ad9ff025ad7d75adf1a7f752a85fc18980/topics/visible-flex-exact-nearby/notes) use relative links to it. All links stay within the topic. On a checkout without link support use the same regular file. The complete original regular files and their modes remain available at the linked revision. Sizes and SHA-256 values refer to the unchanged content.
+
+| Regular file under notes | Copies including regular file | Bytes | SHA-256 |
+|---|---:|---:|---|
+| [known_response_boundary_ci/run-43599771405-1-known-waist-and-true-cap-sources/evidence/original-weighted-process.json](known_response_boundary_ci/run-43599771405-1-known-waist-and-true-cap-sources/evidence/original-weighted-process.json) | 2 | 13666 | e8f975932aedf150d1a2beaaae6a05650f7983f8844b9ae488343d953a1a9184 |
+| [actual_first_Airy_forcing_ci/run-43623626229-1/evidence/original-first-forcing-prefix-process.json](actual_first_Airy_forcing_ci/run-43623626229-1/evidence/original-first-forcing-prefix-process.json) | 2 | 13342 | a2731be212a6212e1745cdb2f33d2306b8b54156725ccdb875d1beb05019edf3 |
+| [repaired_global_root_collar_ci/run-43600926806-1/consumers/process.json](repaired_global_root_collar_ci/run-43600926806-1/consumers/process.json) | 2 | 12540 | 7ac4224cf5260137e98e941b9816baf06058025ef0c1963b47098f2f4a1ae25c |
+| [known_high_Z_tail_receipt_ci/run-43630093667-1-known-high-math-success-receipt/evidence/known-high-original-success-receipt.json](known_high_Z_tail_receipt_ci/run-43630093667-1-known-high-math-success-receipt/evidence/known-high-original-success-receipt.json) | 2 | 12445 | cd7aa5f5c21509c629f8508bef21af4254e05716e2868e1804bce60e1ee583fa |
+| [positive_high_root_graph_ci/run-43605513540-1-positive-high-root-to-regular/process.json](positive_high_root_graph_ci/run-43605513540-1-positive-high-root-to-regular/process.json) | 2 | 12010 | 20945c0a64a2204b65e80f960f818c155c0bef3067f0ebcaab2f2df6cfc35328 |
+| [whole_physical_root_piece_first_Airy_sources_ci/run-43669106351-1/publication.json](whole_physical_root_piece_first_Airy_sources_ci/run-43669106351-1/publication.json) | 2 | 11945 | fc3a190d8b701ef84188f2a37ee846c4f3669b5ac409faa5a6b72850162d1099 |
+| [known_cut_failure_receipts_ci/run-43610342605-1-original-cut-v2-failure-receipt/evidence/original-v2-artifact-process.json](known_cut_failure_receipts_ci/run-43610342605-1-original-cut-v2-failure-receipt/evidence/original-v2-artifact-process.json) | 2 | 11691 | b764d91ef2aa45f02c10b5f66802ee0f1965f1a748b1997d8da72e27db92a56c |
+| [repaired_positive_ci/run-43601149891-1-exact-M32-repaired-positive/process.json](repaired_positive_ci/run-43601149891-1-exact-M32-repaired-positive/process.json) | 2 | 10535 | 459745352095624995f1a4c0864eb1e6dec7de5eff87c54ec1f2e3fce5ea99f1 |
+| [complete_same_F_directional_matrices_ci/run-43651733856-1-complete-same-F-plan/evidence/original-complete-projector-process.json](complete_same_F_directional_matrices_ci/run-43651733856-1-complete-same-F-plan/evidence/original-complete-projector-process.json) | 3 | 4269 | 16608b57571d17a427857bcfe0127186589b3f79e93d89a7e423ac48a2740af9 |
+| [whole_physical_root_piece_first_Airy_sources_ci/run-43669106351-1/consumers/process.json](whole_physical_root_piece_first_Airy_sources_ci/run-43669106351-1/consumers/process.json) | 2 | 8346 | 242d82b6f1ead216bf8e90679a9952a2aaad0e9d7ba29293739911e70ab4d145 |
+| [regular_cut_validator_ci/run-43594139132-1-projectors-prepare/evidence/original-complete-frame-process.json](regular_cut_validator_ci/run-43594139132-1-projectors-prepare/evidence/original-complete-frame-process.json) | 2 | 7123 | f585fea59b77fa8f0517b9e5875eeaae5ccfb785bdd679e5bb0470c4f8dcf269 |
+| [regular_cut_green_ci/run-43596517945-1-public-signed-Green-algebra/process.json](regular_cut_green_ci/run-43596517945-1-public-signed-Green-algebra/process.json) | 2 | 4892 | 709ba9bbd286232ac05683cf3b263a7753d18bbd20d0a3bd60232fe1011ca9ef |
