@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p**（已证明）：[完整证明](results/R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p.md)。p≡1 mod 4，真极点或实际 K 在某 q≥5 分歧。二标符号点强制精确 4p 层 Steinberg 系统，模二半单平凡，δκ_p 扭有正有理秩。p≡5 mod 8 时 a_p=−1 且确定四元数特征函数每个超奇异类皆为二进单位。
+
 - **R2119-positive-powers-for-both-the-moving-field-and-the-missing-rotation-index**（已证明）：[完整证明](results/R2119-positive-powers-for-both-the-moving-field-and-the-missing-rotation-index.md)。在惰二三惯、δ 二处未歧、p≡3 mod 8 下，实际 |D_K|≤p^{1/1000}、(p+1)/m≤p^{3/100} 且满三部时外导子范数必大于 p^{1/32}，若还满二部则 U_{≠p} S_odd ≫p^{1/64}。逐幂正乘积和变域理想短和给出统一正幂范围。
 
 - **R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts**（已证明）：[完整证明](results/R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts.md)。前述非消失允许任意实际惰二 K 及角指数 ≤exp(A log p/(loglog p)²)。二处三惯、δ 未歧、p≡3 mod 8，已见满二三部角时，外正非三支撑与奇极根积 ≫p^{1/64}。全部正奇阶 1728 接触恰抵消。有真极且 ω(p+1) 有界时自动有该角。
