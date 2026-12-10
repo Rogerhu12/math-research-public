@@ -132,3 +132,16 @@ $$
 Apply the same clipped scalar minimization to these two bounds and a superset of the admissible $x$-window for the whole interval, taking the positive part of the error. This yields a lower bound on every sample-set objective in that interval. Adaptive subdivision can return a finite trial and the residual optimization gap. The implementation uses floating point. These interval search prices concern the stated finite material and contact sets. Continuous physical reach still requires all actual pairs. A regular signed parallel followed by a positive similarity preserves the Gauss map on the original material domain. In particular, its total positive Gauss mass is exactly unchanged.
 
 The [two scalar controls](../scripts/r940_balance_both_material_metric_extremes_by_a_positive_scale_and_signed_parallel_distance_under_both_actual_normal_balls.py) and [physical continuation](../scripts/r940_choose_both_the_signed_parallel_distance_and_the_world_scale_from_the_actual_repaired_torus_using_the_full_registered_metric.py) use the original registered first tensor and the actual preceding offset and scale at each time. The latter compares profiles with and without the two interior landmark-time offsets fixed. Fixing an offset at a phase preserves that phase's previous marked Dirichlet matrix under its remaining similarity. An independently changed offset requires its own period test.
+
+
+## Physical affine controls of a selected parallel profile
+
+Let $F_d$ denote the returned registered immersion at one time, with unit normal $n$, tangent matrix $T_d$, and second form $b_d$. For a spatially constant positive matrix $P=LL^\top$, install $F_dL$ using row vectors. The new Gram is $T_dPT_d^\top$. The new normal is $nL^{-\top}/|nL^{-\top}|$ and its second form is $a(P,n)b_d$, where
+$$
+ a(P,n)=(nP^{-1}n^\top)^{-1/2}\le (1+nPn^\top)/2=\tau(P,n).
+$$
+Cauchy–Schwarz and the scalar arithmetic–geometric mean inequality give the bound with equality at $P=I$. Thus $T_dPT_d^\top\pm r\tau(P,n)b_d\succeq0$ suffices for both actual focal signs. For the ordered chord $c=F_d(q)-F_d(p)$, the affine inequality $cPc^\top\ge 2r|cn(p)^\top|\tau(P,n(p))$ suffices for both ordinary normal balls. The upper and lower material metric constraints at a prescribed error are linear matrix inequalities in the same six unknowns. Genuine affine changes may change the marked conformal class. For a marked harmonic form with world tangent flux $V$, the load on a fixed symmetric variation $B$ of $P$ at identity is the integral of
+$$
+ \tfrac12 |V|^2\operatorname{tr}((I-n^\top n)B)-VBV^\top
+$$
+against actual area. Stationarity of the harmonic representative removes the derivative of its scalar potential. The [physical fitting kernel](../scripts/r940_fit_a_full_ambient_positive_quadratic_form_to_each_actual_parallel_slice_using_the_registered_metric_harmonic_stress_and_two_sided_focal_forms.py) uses both generalized eigenvalues and their actual extremal directions, the marked harmonic loads, and normal and chord constraints. Interpolating sufficiently small symmetric dyadic controls keeps the world map positive at every time. Holding both endpoints at identity preserves all previously established endpoint distances of this particular input. Intermediate normal pairs and the actual registered tensor still require evaluation on the transformed immersion.
