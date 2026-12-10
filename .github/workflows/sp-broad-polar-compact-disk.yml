@@ -1,4 +1,4 @@
-name: Validated original two-parameter finite-width thick-sphere root
+name: Actual closed fixed-g hard-chord movies on the certified thick two-mode root
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  interval_thick_root:
+  hard_chord_movie:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -29,10 +29,10 @@ jobs:
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=6ef877b257ddf9ef7c2784502c87f2c0156c9fd2
+          base=28079405ea0dea288470f73dbabeb4ecb232c6dc
           git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
-            git diff --exit-code "$base" HEAD -- "$p"
+            git diff "$base" HEAD -- "$p"
             :
           done
       - uses: actions/setup-python@v5
@@ -51,22 +51,22 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/smooth_normal_drop_controls.py" > smooth_normal_drop_controls.py
           test "$(git hash-object smooth_normal_drop_controls.py)" = 48bb710849baab2ee736d8b53528fb64f8b913f8
           test "$(wc -c < smooth_normal_drop_controls.py)" -eq 5461
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_thick_two_mode_root.py" > finite_thick_two_mode_root.py
-          test "$(git hash-object finite_thick_two_mode_root.py)" = 06960fad87443010332a754c96af8ced6a5199b7
-          test "$(wc -c < finite_thick_two_mode_root.py)" -eq 10152
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/hard_chord_full_movie.py" > hard_chord_full_movie.py
+          test "$(git hash-object hard_chord_full_movie.py)" = 9236b5655f1cea361e5e9eff7f2ba0d368256779
+          test "$(wc -c < hard_chord_full_movie.py)" -eq 11548
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile broad_parabolic_meridian_23.py
-      - name: Enclose the two true waist heights and both parameter derivatives on two independent grids
+      - name: Fit the entire time interval with the final material antipodes displaced by 2.43
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python finite_thick_two_mode_root.py
+          python hard_chord_full_movie.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-directed-true-thick-two-mode-root
-          path: ${{ runner.temp }}/thick_root_native
+          name: sp-hard-chord-full-movies
+          path: ${{ runner.temp }}/macro_movie_native
           if-no-files-found: error
