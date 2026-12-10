@@ -1,0 +1,169 @@
+name: Compare the four original material source tests in both physical coefficient forms
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_ordered_distributed_source_defects.py'
+      - '.github/workflows/exact-nearby-e68-r633-ordered-distributed-source-defects.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+      - name: Pull main and read the two applicable rule texts
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          stamp="$(date -u +%FT%T.%NZ)"
+          head="$(git rev-parse HEAD)"
+          root="$(git hash-object README.md)"
+          topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+          mkdir -p "$RUNNER_TEMP/out" "$RUNNER_TEMP/price/features"
+          jq -cn --arg utc "$stamp" --arg head "$head" --arg rootReadme "$root" --arg topicReadme "$topic" '$ARGS.named' | tee "$RUNNER_TEMP/out/rules.json"
+          test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md; exit 1; }
+          test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md; exit 1; }
+          test "$(git hash-object "$PHYS/r633_ordered_distributed_source_defects.py")" = eedf24e99507b7b8c7b32bc5e424cef9b1d583a4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the same material arithmetic and preflight the reader
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PHYS/r633_ordered_distributed_source_defects.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 requests
+      - name: Range-read the original 1 MB signed feature member in its archived outer ZIP
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WAVE: "16222497343"
+        run: |
+          python - "$GITHUB_REPOSITORY" "$WAVE" "$RUNNER_TEMP/price/features" <<'PY'
+          from pathlib import Path
+          def fetch_endpoint_members(repo,artifact,folder):
+              # Fetch the central directory and single compressed member from the preserved original ZIP.
+              import io
+              import os
+              import zipfile
+              import requests
+              ses=requests.Session()
+              response=ses.get(f'https://api.github.com/repos/{repo}/actions/artifacts/{artifact}/zip',
+                  headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN']},
+                  allow_redirects=False,timeout=60)
+              if response.status_code not in (302,307):
+                  raise ValueError(('artifact redirect', response.status_code))
+              url=response.headers['Location']
+          
+              def part(a,b):
+                  with ses.get(url,headers={'Range':f'bytes={a}-{b}','Accept-Encoding':'identity'},
+                               stream=True,timeout=90) as r:
+                      if r.status_code!=206:
+                          raise ValueError(('missing range',r.status_code))
+                      prefix,size=r.headers['Content-Range'].split('/')
+                      if prefix!=f'bytes {a}-{b}':
+                          raise ValueError(('wrong byte range',prefix,a,b))
+                      buf=r.content
+                      if len(buf)!=b-a+1:
+                          raise ValueError('short ZIP range')
+                      return buf,int(size)
+          
+              _,length=part(0,0)
+          
+              class RangeFile(io.RawIOBase):
+                  def __init__(self):
+                      self.pos=0
+          
+                  def seekable(self):
+                      return True
+          
+                  def seek(self,offset,whence=0):
+                      self.pos=(0,self.pos,length)[whence]+offset
+                      if self.pos<0:
+                          raise ValueError('negative archive offset')
+                      return self.pos
+          
+                  def tell(self):
+                      return self.pos
+          
+                  def read(self,size=-1):
+                      stop=length if size<0 else min(length,self.pos+size)
+                      if self.pos>=stop:
+                          return b''
+                      if stop-self.pos>16000000:
+                          raise ValueError('unexpected archive metadata length')
+                      data,n=part(self.pos,stop-1)
+                      if n!=length:
+                          raise ValueError('archive changed')
+                      self.pos=stop
+                      return data
+          
+              folder.mkdir(parents=True,exist_ok=True)
+              with zipfile.ZipFile(RangeFile()) as z:
+                  for target in ('features.zip',):
+                      names=[i for i in z.infolist() if Path(i.filename).name==target]
+                      if len(names)!=1 or names[0].file_size>16_000_000:
+                          raise ValueError(('ambiguous archive member',target))
+                      (folder/target).write_bytes(z.read(names[0]))
+          
+          
+          import sys
+          fetch_endpoint_members(sys.argv[1],int(sys.argv[2]),Path(sys.argv[3]))
+          PY
+      - name: Reconstitute and verify the original two 582-row comparisons
+        run: |
+          set -euo pipefail
+          f="$RUNNER_TEMP/price/features"
+          echo "a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d  $f/features.zip" | sha256sum -c -
+          python - "$f" <<'PY'
+          import hashlib, pathlib, sys, zipfile
+          base=pathlib.Path(sys.argv[1])
+          with zipfile.ZipFile(base/'features.zip') as z:
+              hits=[v for v in z.infolist() if v.file_size < 2000000 and
+                    hashlib.sha256(z.read(v)).hexdigest()=='e1d25e939ef186ea52d6fd6c3e98e3758618e7187dfcf23c0e7fd483cb4b1848']
+              if len(hits)!=1:raise ValueError('expected one original table')
+              (base/'new.ndjson').write_bytes(z.read(hits[0]))
+          PY
+          node "$(dirname "$PHYS")/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" "$f/new.ndjson" "$f/selected-table.ndjson"
+          echo "fcca04d56dea6bef5cc1e339709f36c147fc336091e7616230bdd19dbf64b0ff  $f/selected-table.ndjson" | sha256sum -c -
+      - name: Read the eight existing action packets and their certified upper Gram
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/price"
+          mkdir -p "$base"/{original,packets,weights,extra,gram}
+          gh run download 48446216899 -R "$GITHUB_REPOSITORY" -p 'four-native-adjoint-actions-*-48446216899' -D "$base/packets"
+          gh run download 48446216899 -R "$GITHUB_REPOSITORY" -n 'actual-locked-source-on-four-distributed-observations-48446216899' -D "$base/original"
+          for k in 16198068494:weights 16258440697:extra; do
+            id="$(cut -d: -f1 <<<"$k")"
+            folder="$(cut -d: -f2 <<<"$k")"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "$base/$folder"
+          done
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16347826891/zip" > "$base/gram/domain-lower.zip"
+          python -u "$PHYS/r633_ordered_distributed_source_defects.py" "$base" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-ordered-actual-material-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: error
+          retention-days: 7

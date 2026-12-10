@@ -1,0 +1,88 @@
+# The four distributed observations of the original locked Gauss source
+
+Let B be the physical R608 meridian operator at the R607 lock. Use the domain Gram upper bound G and the two original H¹ covectors and first two distributed nodal observations of [the complete material estimate](2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md), in that order. Write r=e'_f−δξ r_{p,f} for the scalar residual after the original comparison and compact-pulse comparison, and z=B⁻¹(r,0). The two residual gauges enter the earlier add-back in D₀. Each new test (Yᵢ,βᵢ) is the literal recovered degree-six field, including its five radial bubbles, and the two dual gauge components. Both physical caps and both physical parameter directions belong to B.
+
+For the i-th observation lᵢ, write dᵢ=(lᵢ,0)−B*(Yᵢ,βᵢ). The exact identity is ℓᵢ(z)=r[Yᵢ]+⟨dᵢ,z⟩. The scalar component of the finite part of dᵢ contains the original seven-moment Riesz or the distributed dyadic point source, the signed degree-708 native action on Yᵢ, both cap principal actions, and both gauge covectors with their actual recovered multipliers. Endpoint contributions enter a single continuous chain. The retained residual norm uses the full per-mode weighted finite Gram, with the candidate inverse residual and roundoff bounded in its original norm. The genuine coefficient correction and the complete cap-map errors enter separately. For the continuous zero-node radial component the native first-jet primitive is projected off the radial P₅ derivative range on every element. The coefficient remainder acts on this component with its actual derivative norm and the constant .061151h for the height. Both original Riesz covectors retain the independent continuous-complement charge. A nodal covector vanishes on this zero-node component.
+
+Use precisely the A/negative-ray weight of [the controlled scalar source](2026-12-09-e68bc6c3-R628-physical-constraint-covariance-and-controlled-source.md). The two scalar inputs of the polarized ordered source estimate give |dᵢ,f[z_f]|≤σ_{dᵢ,f}Γ_r, where Γ_r<6.035906·10⁻¹⁴ includes the actual pulse. The two physical coordinate actions of each Yᵢ use the complete signed rows from run 48366351567. The rows are contracted before absolute values across every element of both halves. Their radial and height model radii and the northern metric homothety remain in the enclosure. Since z has zero gauge data, |z_{16η}|≤2.002378Γ_r/√2 and |z_κ|≤.02596661Γ_r/√2. This gives four explicit radii for dᵢ[z]. The Gram G used in the millionth-shift inequality is unchanged by this choice of covariance.
+
+The source test reads the original five uniform Bernstein controls, using the signed increments in the 512 measured elements and all 3607 complementary elements. The two independent ordinary-weight evaluations, true polar source, weak model allowances, uncertain original quintic stencil and original compact comparison are retained. The pure scalar source has zero gauge datum, so the two dual gauge entries of each Yᵢ make no separate contribution to r[Yᵢ]. For each of the five control centers c_b, the combined outward radii h_b include the actual source-model error, the pulse residual on the finite test, and the four true transposed defects. The quadratic function v↦vᵀG⁻¹v is convex. Its maximum on the convex hull of the five boxes is bounded by its largest value at their eighty rational vertices. Every inverse, vertex and final square obtained from these data is evaluated with rational arithmetic before the square root is rounded upward. The complete bound is D₀+√((7.082200·10⁻¹¹)²+36.927315 y²), where D₀=2.259636·10⁻¹² and y=||G⁻¹ᐟ²R*z||. The two source prices use their stated reserves for distinct operations.
+
+The original source, seven moments, all 355 angular orders and all 4119 material elements enter this certificate. The four explicit observations address one locked scalar datum. General exterior sources, the nonlinear remainder and the full finite coupled matching gates retain their independent prices.
+
+## Physical reference fields and actual source
+
+These four transposed solves use the original two archived Bunch–Kaufman factors, the full meeting system and both free-end cap principal actions. The new right-hand sides are the two original physical H¹ Riesz observations and the first two actual global nodal observations of the domain certificate. The joined response records all 4,120 nodal vectors, both signed parameter rows and the two separate five-bubble interior arrays. In column order the certified bounds for the material H¹ norms of the four comparison fields are 49,098,171, 9,484,964, 55,499 and 126,883. The two rows of dual parameters are recorded in the joined JSON and arrays. Their maximum absolute entries are below 6.252961·10⁻⁹ and 4.238792·10⁻⁸.
+
+The following intervals enclose the observations on these specific comparison fields. Every center is displayed to three decimals and the radii include that display rounding. Symmetry is not required by the computation.
+
+| Observation | Y₁ | Y₃ | Y₀,distributed | Y₁,distributed |
+|---|---:|---:|---:|---:|
+| q₁ | 394643925.789 ± 1.5057 | -39826475.164 ± 0.2558 | 96617.308 ± 0.0020 | -14256.282 ± 0.0035 |
+| q₃ | -39826475.164 ± 1.1939 | 66526832.865 ± 0.2794 | 116135.067 ± 0.0020 | 160975.653 ± 0.0034 |
+| T₀ | 96617.308 ± 0.0246 | 116135.067 ± 0.0056 | 13683.628 ± 0.0006 | 603.556 ± 0.0006 |
+| T₁ | -14256.282 ± 0.0245 | 160975.653 ± 0.0052 | 603.556 ± 0.0006 | -29725.300 ± 0.0006 |
+
+The signed centers from the five controls, in units of 10⁻²², are as follows. The table shows center values rounded for display. All bounds below use the stored floating-point literals enclosed with their arithmetic fees.
+
+| Control | Y₁ | Y₃ | Y₀,distributed | Y₁,distributed |
+|---:|---:|---:|---:|---:|
+| 0 | 2.726368518 | -2.036743340 | -0.004958336 | 0.020096386 |
+| 1 | 2.883745254 | -2.165796544 | -0.005420096 | 0.021945774 |
+| 2 | 3.041121884 | -2.294849780 | -0.005881857 | 0.023795163 |
+| 3 | 3.198498408 | -2.423903048 | -0.006343617 | 0.025644551 |
+| 4 | 3.355874825 | -2.552956348 | -0.006805378 | 0.027493940 |
+
+| Complete price | Y₁ | Y₃ | Y₀,distributed | Y₁,distributed |
+|---|---:|---:|---:|---:|
+| Absolute scalar source action, including the residual pulse | 4.145865e−11 | 8.013354e−12 | 4.692471e−14 | 1.071313e−13 |
+| Signed native finite action defect, ordinary Riesz norm | .647565 | .130361 | .000744 | .001439 |
+| True finite ordinary action defect with all model, cap and arithmetic fees | 89655.164 | 18447.137 | 105.837289 | 216.186113 |
+| Full continuous zero-node derivative dual radius | 2.146092 | .399566 | .002418 | .006011 |
+| Combined scalar covariance norm | 89655.957 | 18447.297 | 105.838218 | 216.188089 |
+| Scalar contribution to the actual observation error | 5.411593e−9 | 1.113471e−9 | 6.388347e−12 | 1.304902e−11 |
+
+Both signed physical-column actions and their errors enter the final sixteen-vertex maximum in addition to the last line. The norm of the paid native finite action defect is substantially smaller than its true physical enclosure. Dropping the complete zero-node component would leave essentially the same ordinary radius. This identifies the finite model and cap comparison with the true operator as the next term to examine. The signed centers alone do not certify an improved inverse response.
+
+The largest of the five complete boxes gives **y < 7.088885·10⁻¹⁰**. In the codimension-four estimate this gives the candidate unheld bound **4.310605·10⁻⁹**. The valid smaller bounds on the same physical response remain **7.104796·10⁻¹⁰ unheld** and **7.158933·10⁻¹⁰ including the compact pulse**. The test for an unheld bound below 10⁻¹⁰ thus remains open. The comparison leaves the actual projection free to be smaller than its upper enclosure.
+
+## Reproducible inputs and outputs
+
+The two workflows and all four postprocessors are fixed by commits `978b126caf9490dee3caf71f331ccad800f5e4f0` and `4a91849d750b4781226221a041df6dbd452dd1ac`. The [reference recovery](https://github.com/Rogerhu12/math-research-public/actions/runs/48439114716) completed all seven jobs. Its [joined artifact](https://github.com/Rogerhu12/math-research-public/actions/runs/48439114716/artifacts/16354151721) has ZIP SHA-256 `0ed28c2b461c3152077674ee84d3212ef7f3129cc652f03460d1d7751b0e3f86`. The south and north interior artifacts 16353318334 and 16354486638 have ZIP hashes `c2e23baf98e7b91b4e2778b7f13a2ba5895d7378deebdfea05027ca317fa6d84` and `8869906aafeaaa39ca3ee305c279b312b4b691e70ec64038070513733dac2604`. Their nodal trace archives are 16352989134 and 16353904421. The original Riesz load artifact is 16351275975, SHA-256 `857d388634e21ae40bb23fa93e7976a5e11a241faa1a99f410098c79eca87a2c`.
+
+The [posterior run](https://github.com/Rogerhu12/math-research-public/actions/runs/48446216899) completed its source job, eight physical action packets, and the final join. The source NPZ is `d7ff44025b5e247a6df42ae81047cd611f3a52cc711825155f81adff41743644` and the source JSON is `74a464cd0b119500630d7bf10572882fc05ae915eccda74fcc82897dca4641b6` in artifact 16355260993. The [complete posterior artifact](https://github.com/Rogerhu12/math-research-public/actions/runs/48446216899/artifacts/16353299408) has ZIP SHA-256 `1eb511eeba9c791c88f9549a3c3e793333414629f7b1012a8c51be7704fcb23f`. Its `distributed-four-scalar-defects.json` is `9ff7555d8e572aa07f8f9f1f9b80745e710281da6abefd351a0a390586a94e78` and `actual-controlled-distributed-source.json` is `40accab244bbb7f2c9865b4549f6a75df6c93efc4ddd20e830b30a109d6f855a`. Every individual action archive and its SHA-256 are listed below.
+
+| Signed action packet | Artifact | ZIP SHA-256 |
+|---|---:|---|
+| north-0 | 16355080530 | `f282c03ccce5df524e8a630fe0d70bce7daa6014828c3bc373018fe96ca917b9` |
+| north-1 | 16355370773 | `6028ed920d370a4843d7bc9b4e023166326a51261d3c6cfeaeadde6474186d99` |
+| north-2 | 16353339262 | `699fa45a5e16aa5a0042c0fe5caf2a23fc5df27489e9ee621805504228418605` |
+| north-3 | 16354571880 | `0124fc698aadc5e25c4b23ad14845f2042c31d9d8fcf71404e9fb4a09f765da5` |
+| south-0 | 16353934662 | `3836fdf14c46fe5fbe141469e9dc618220c0e5f39b24f4ffd5d421fe34b026e9` |
+| south-1 | 16355250954 | `ac79846da80f62e51b3563c7fff3e825268f3a8eec42468f10b96cf1566e3ba6` |
+| south-2 | 16353687558 | `4882518f7bd59fb3e22bd70652c6dbd8d6fb02d29ee1142c9de3e1f4c47ad705` |
+| south-3 | 16355460092 | `fd40272ae4bf11d3a240a239ac03b142236802af43542227cb76cda46798c9ad` |
+
+## Synchronization receipts
+
+Each of the following successful jobs pulled main with rebase and checked the original root and topic rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`.
+
+| Run | Job | Task | Actual pull UTC | HEAD |
+|---:|---:|---|---|---|
+| 48439114716 | 148785741874 | assemble joint | 2026-12-10T00:22:26.900122009Z | `978b126caf9490dee3caf71f331ccad800f5e4f0` |
+| 48439114716 | 148786089520 | forward south | 2026-12-10T00:23:05.318451204Z | `cdf9286d5fb9f187392f11c24c77410fbcd0ee36` |
+| 48439114716 | 148786089564 | forward north | 2026-12-10T00:23:05.943847212Z | `cdf9286d5fb9f187392f11c24c77410fbcd0ee36` |
+| 48439114716 | 148795602327 | meet joint | 2026-12-10T00:41:31.503148108Z | `4771592dc7cb6fb11a63a98566a888ce482b63ec` |
+| 48439114716 | 148795976159 | recover north | 2026-12-10T00:42:10.578300174Z | `ca46b7ad6587df6c604d00b94b8f497650abf16d` |
+| 48439114716 | 148795976261 | recover south | 2026-12-10T00:42:11.907631904Z | `ca46b7ad6587df6c604d00b94b8f497650abf16d` |
+| 48439114716 | 148810123597 | collect joint | 2026-12-10T01:10:38.070873204Z | `d3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9` |
+| 48446216899 | 148810415731 | packet south-3 | 2026-12-10T01:11:12.204379898Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810414982 | source joint | 2026-12-10T01:11:12.513844790Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810415563 | packet south-1 | 2026-12-10T01:11:13.072740537Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810415454 | packet south-2 | 2026-12-10T01:11:14.071062029Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810415800 | packet south-0 | 2026-12-10T01:11:18.121858121Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810415411 | packet north-0 | 2026-12-10T01:11:22.470944990Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810415536 | packet north-1 | 2026-12-10T01:11:24.121382763Z | `5a62ad9709300229302e2326015ba5e3c2a8aa9d` |
+| 48446216899 | 148810415455 | packet north-2 | 2026-12-10T01:11:58.454700010Z | `299bf901a77583d3d6439a21c18751affa32c8d5` |
+| 48446216899 | 148810415570 | packet north-3 | 2026-12-10T01:12:09.581718636Z | `299bf901a77583d3d6439a21c18751affa32c8d5` |
+| 48446216899 | 148811850509 | complete joint | 2026-12-10T01:14:13.765842637Z | `af4410eb2da1dcc2f59acc63faffe6c8d48d46e4` |
