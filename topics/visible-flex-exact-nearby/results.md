@@ -21,3 +21,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两转折任意全源](notes/2026-12-10-e68bc6c3-R634-the-complete-forced-response-at-the-two-positive-turns.md)：真实两端零迹、体与切口四列，.000021至1.375e−9物理带八槽含两根。
 
 - **已证明** [R634 两正域全环带强接收](notes/2026-12-10-e68bc6c3-R634-a-strong-forced-positive-annulus-and-its-polar-cut.md)：原场含两端切口，.000021至2.5e−21，完整G/F/H三列。
+
+- **已证明** [R634 两完整正翼移动强逆](notes/2026-12-10-e68bc6c3-R634-a-uniform-positive-wing-inverse-along-matched-iterates.md)：原匹配4e−7管，三槽最大值乘1e85(.000021/σ)^5；须另证迭代进入。
