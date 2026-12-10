@@ -84,7 +84,7 @@ def restore_selected_steps(p, manifest, K, layers, proof, proj, target, radius):
     return current,proof,radii
 
 
-def main(history=(), continue_frozen=False):
+def main(history=(), continue_frozen=False, physical_seed=None):
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     seed,ts,g,oldt=load_world();old,_,_,_,_=accepted();(half,_,_,_),_,_=load_actual();proj=Projector()
     prior=np.load(p/'integrable_physical_controls_against_the_fixed_affine_embedded_metric_and_its_true_marked_periods.npz')['material_ticks']
@@ -114,6 +114,9 @@ def main(history=(), continue_frozen=False):
         ref=JointTarget(original,p/'full_positive_additive_static_tensor_on_the_accepted_registered_quarter_step.npz',g['astar'],br['candidate_joint_target_index'])
     if br['frozen_target']!=ref.sha:raise ArithmeticError('fixed target identity')
     K,proof,radii=restore_selected_steps(p,history,K,layers,proof,proj,ref.sha,g['locks'].radius)
+    seed_details=None
+    if physical_seed is not None:
+        K,seed_details=physical_seed(p,K,ref.sha)
     g['proof']=proof;g['D']=float(arb(proof['initial_physical_diameter']).upper())
     A=Basis(points((97,109),.437),*SH,1);g['BA']=A
     qheld=unique_rows(np.vstack((points((41,49),.417),points((53,59),.613),g['q'][::2])))
@@ -228,7 +231,7 @@ def main(history=(), continue_frozen=False):
             sel=len(trials)-1;ep=end;raw.update(selected_ticks=C,material_ticks=M,selected_geometry=geom,world_sha=digest(Y));break
     np.savez_compressed(o/'complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz',**raw)
     checkpoint.unlink(missing_ok=True)
-    info=dict(accepted_history=list(history),history_initial_diameter_bounds=radii,local_auxiliary_coframes=coframes,independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
+    info=dict(physical_seed=seed_details,accepted_history=list(history),history_initial_diameter_bounds=radii,local_auxiliary_coframes=coframes,independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
         audit=audits,least_squares=ls,reduced_program=qp,base=before,geometry=basegeo,baseline_H=hb,
         trials=trials,chosen=sel,endpoint=ep,material_sites=len(qheld),held_times=len(test))
     report(o,'the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json',info)
