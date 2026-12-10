@@ -43,6 +43,12 @@ $D$、$\delta_{\rm mat}$、$\delta_{\rm E}$、reach 的定义，都与 `topics/v
 
 开工前先核对文献与本仓库现状，把结果写进 HANDOFF。数值数据用脚本生成并直接提交，不要把大数组、网格或渲染图读进对话。若得到满足条件的解，把参数与数据文件位置写在 HANDOFF 开头。
 
+## 工作范围（作者要求，2026-12-10 起）
+
+作者原话：“不要做一些对完成整个课题没可能有作用的事情”。
+
+对周期能量下界已经排除共同度量误差不超过 $10^{-6}$ 的固定环面运动，不再保持其物理像族和该下界适用的重标类别，仅靠更换静态比较张量、重标材料点或加密采样，反复压低误差峰。此限制只及该下界覆盖的运动和重标范围。
+
 ## 来源
 
 - 本仓库：`topics/visible-flexible-closed-surface`、`topics/visible-flex-larger-amplitude`、`topics/visible-flex-exact-nearby`。
