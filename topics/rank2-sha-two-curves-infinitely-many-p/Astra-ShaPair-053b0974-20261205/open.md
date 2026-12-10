@@ -111,3 +111,5 @@ R296消掉全good inert p≥7的移动cubic χ^(2p−1)完整类群块（包括n
 R297原 P(1) 整格、faithful weight-two 真 eigenline 和 primitive k 已构造，P_d(k)/p=2B_d/Δ modp。away-Hecke order 的 exact p congruence 独立证成，但 residual nilpotent image Qv 被两原 target 杀；不能从其非分裂推出原两 target quotient 非零。待原两真实 divided periods 在无限 study p 至少一者 primitive。
 
 R298真primitive weight2 toric线完整等式 w_d=2vP_d(k)=2+2vP_d(y)，包括∞，所有bilinear/local/global factors均付。仍须同一原period的独立小估值或共同无穷p至少一个quotient primitive；归一化等式本身不提供upper。
+
+R299原r的first-return在共同正密度study subray为unit；实际Honda χ1系数为−u⁻¹(S+M)^p，M=[z^(2p−1)]H_T Bbar不可丢。两旧证书和新portable全orbit只证固定S非零，不排移动修正抵消；不能把r的指数返回当真tame primitive。

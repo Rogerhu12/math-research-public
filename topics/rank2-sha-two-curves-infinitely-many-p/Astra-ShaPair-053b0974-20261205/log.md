@@ -185,3 +185,7 @@ R296 math245c8eda/mainfd6bcb54/#85-7575746792已发，R291权重更正#85-757573
 ## 2026-12-10 UTC — R298 full original valuation on the primitive toric line
 真perfect projective pairing给两torus norm比unit，完整CST/local Euler/donor比给w=2vP(k)=2+2vP(y)，包括exact zero。root全稿与已刊公式核，独立reviewer全推；无新NV。
 R297 mathad8305d5/mainbb6e9259/#85-7575855068已发；ENOSPC在pull前止，改sparse index后05:11:55 actual正常成功。Source90两新私H和log全部新增读、公开仅metadata；继续G1/G2。
+
+## 2026-12-10 UTC — R299 original-index return and complete Honda correction
+原全残数/共同β41 subray给fixed return NV，真实strict Honda/除导数/Cartier保H_TBbar修正。原两证书已跑；host离线root另构造portable3618B全orbit并实际执行两原packet，数值精确同。
+R298 mathd67da8a3/main78945337/#85-7575914034已发；05:15:04为最新native actual，R299新注册命令启动前断开。按根8/17完整小文本API续交，不冒pull，G1/G2 OPEN继续。
