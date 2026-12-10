@@ -33,3 +33,5 @@
 2026-12-10 02:54:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The exact level-180 action including every quaternion graph sign。刚化 correspondence 的 Lefschetz 真迹化为非退化 Hermitian Gauss 和；避固定旧集合后 Tr=χ_{−3}(D0)。固定旧 correction 定完全部 scalar，得 U_Q=(−1)^hρ((Q/p^h)^{-1} mod180)，ρ 为同一有限 pullback 表示；原圆上全部 multiplicity 和一导非零仍需证明。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:54:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The genuine divided CM Frobenius behind the native ordinary primitive。固定 E1 的实际 CM Frobenius 在双盖坐标上给 Δπw=wQ_p(w⁶)+κ_pw^p，含全局次数和 κ_p=(d_k−barπ)/p 的精确缺位校准；输入 primitive 是原同源的除 π 缺陷，仍未得无穷非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:54:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：Both canonical Frobenius coordinates and the complete two-pole Cartier residue。同一 π 的整 reciprocal 分子给 Nπ=(1−Fπ)/(2p)=log L 的所需全部 jet；真实有理三挠点定 κ_p=Hq_p(2)/3。以完整分子/分母和通用 Witt 加法、有限指数构成仅0与∞两极的 Ψ_p，p>110 时完整 C_p²Ψ_p=y_p dt/t。仍保原225多项式，输入随 p 变，未宣称固定连接结论。完整源稿已逐字收录正式证明。
