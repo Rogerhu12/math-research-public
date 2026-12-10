@@ -44,7 +44,7 @@ F=Q(μ_n)的J=nDifferent^−1；各w_k分别以ℓ_{d,k}=len Cl(H_d)^{χ^k}支�
 
 ## 提交、规则和来源同步
 
-Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271。R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d098b0ff8ee4d13e1/#85-7572416040。R287 maineaa614e387a0264dd116d2b2f6ee825bbd29409f/#85-7573272463。更早逐条hash在归档；R288此次发表后附真实hash。
+Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271。R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d098b0ff8ee4d13e1/#85-7572416040。R287 maineaa614e387a0264dd116d2b2f6ee825bbd29409f/#85-7573272463。R288 main9d8b480fa55ba5aa03b82fb1920b5ce3103d4492/#85-7573305807；更早逐条hash在归档。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -56,6 +56,8 @@ Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271�
 - native_public_pull_observed_utc: 2026-12-10 02:42:36 UTC
 
 Source87 run48454852202/job148840113443双actual，root全7377字符/7379B日志读，三规则同/clean；private下一hour03:18:46。公topic113→113仅本会变，九prefix issues无新条目，84/85最新均本会已读评论；母题exact增量20路径，89commit compare有300cap，global七数学notes及正式增量/列明H/log/档案作scope审查，root完整6519B审计已读；未冒逐行重证或重跑script，详notes/source87-public-mother-and-literature-increment.md。private22→22两会变，root两新H全文4953/5874字符及全部log additions1669/7409字符读，新数学全稿/新H archives未全审；QUEUE13ebb9cc、Route57da5ce4同。公开仅记私有read metadata。见notes/source87-actual-sync-and-read-scopes.md；Source86完整旧范围保source86两note。
+Source88于02:54提前请求双库actual同步；待完整job日志才记成功，不把请求或API读冒pull。上一private02:18:46，下一hour03:18:46，来源增量随后按实际head审查。
+
 ## 操作约束
 
 当前持久branch astra-sha-pair-053b0974-native88-20261210；Native89正常pull并入API d0059908，未重放。Source87Complete首次nFF即pull --rebase、第二次push成功；最后actual读点见上。02:49环境再次offline且原生只读session失连，R287/R288由已核完整正文API续发；未dispatch的原生R287巨批不算提交。API GET不冒actual pull，恢复先核fresh main/干净状态再继续。
