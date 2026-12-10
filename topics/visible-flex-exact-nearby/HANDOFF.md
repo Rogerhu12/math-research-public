@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T01:51:51.859297+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-10T01:54:01.235211+00:00。未完成，继续闭题。**
 [完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/29b881d8b29acfe0b63de2d8272a4c6a551d5f5b/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T01:51:51.859297+00:00@fdc98a42ea88b3381efe3eea918fd5a62af9fb95**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T01:54:01.235211+00:00@b1554b1867b3b04796e4d31e83faaa0b42332d1c**，两规diff空；下次实际pull不迟于一小时。
 00:34/01:14按根8小文本fallback；01:23/01:50两次重建原生partial并回Git。01:19共享REST限流已恢复；01:48临时盘重置，未推正文由已保Git对象/V8恢复，继续真算子/强域。
 
 ## 固定对象与真正缺口
@@ -25,7 +25,7 @@
 [完整稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)原两脚真权再消582=342 ordinary+240 sparse，61388=61385慢迹+3控制，最大29985342918350；弱<50/图<51.091535，CI48440279300全过。
 [完整P反馈后的两物理坐标](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)新增已证：南2/3×北2/3的整Schur四号+2.20565,+1.39642;+3.19168,−.79138，det<−6.2025、两模逆<2.0493；连原整个P的product逆<5.7460e7，故真实余**61386=61383迹+三控制**。同一ρφ先合真帽与到达压力再插值；KD为实Gershgorin共同majorant，复共轭真实换元与Jacob仅一次。全49有理ceil和79门root独立核同；非自伴完整P首组压缩<.000533316，其余内部历史/控制/两gauge/phase均保，未认余61386可逆。
 
-[同物理cut的因果双脚核](notes/2026-12-10-e68bc6c3-R634-causal-opposite-foot-kernels.md)新增整个L²核→任意谱块HS等式、真Jost乘子与全部中间cut、high两端权Duhamel/有序余项；mean保两真列与Dbar权。原16物料/相关密度reader和joint四块已投，先量中央regular首次插入，未冒充全波或61386逆。继续实际有号模型、两脚全部源/帽/外P及全矩阵残差。
+[同物理cut的因果双脚核](notes/2026-12-10-e68bc6c3-R634-causal-opposite-foot-kernels.md)新增整个L²核→任意谱块HS等式、真Jost乘子与全部中间cut、high两端权Duhamel/有序余项；mean保两真列与Dbar权。reader首run48451325714因原清单漏09在读入前止；已补仍存原art16235419217并复投17工件。joint先量中央regular首次插入，未冒充全波或61386逆。继续实际有号模型、两脚全部源/帽/外P及全矩阵残差。
 
 ## 原355全连续逆与完整失败记录
 
