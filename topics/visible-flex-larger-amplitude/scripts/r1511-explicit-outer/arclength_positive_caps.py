@@ -17,6 +17,12 @@ from finite_rotation_coframe import coefficients
 from free_material_movie import radial_fields
 from hard_chord_full_movie import reference
 from full_opposite_ring_movie import CENTER
+import two_pole_finite_support as grid_module
+
+# The inherited grid labels one diagnostic ring. Our rows never use those
+# labels. At odd radial orders the old drop midpoint is not a node; both
+# genuine r=1.25 circles are nodes at every order used here.
+grid_module.RING=1.25
 
 OUT=Path("arclength_positive_caps_native")
 OUT.mkdir(exist_ok=True)
