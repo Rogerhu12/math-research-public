@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth**（已证明）：[完整证明](results/R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth.md)。对原满Nns的所有自身类型、全部ν及任意分母，取完整范一Cartan生成元g的真实cross-ratio Kummer群W。任原K惰二扭好ℓ在4(ℓ^t−1)<p(p²−1)内，其真实Frob在W必非零；ℓ≡−1modp时两本征线及素域方向定理把窗口扩为ℓ+1<p(p+1)/2。选一次原Frob轨道、任意相应次数且ℓ惰的固定数域M、含p³和全部坏素的D，每个CRT单重命中的整数β都迫原Γ=D^m(ψp/p)(β/D)在ℓD外有另一非p倍素因子。探针在所有坏/p处为实际p次幂，付清射线贡献，无类数、原深度或真极阶前件；任意M交域/分歧均由完整tensor norm处理。ℓ≡−1时可M=Q；2801/7可固定M=Q(ζ11)，7惰已强制二扭好。未证明每个原曲线都有短ℓ或必能违背因式限制，仍未达全体界。
+
 **R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber**（已证明）：[完整证明](results/R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber.md)。原ν≥2、全部真极阶p²整除时，任意有理x可在其二次扭上给节T，始终使用同一原signed torsion域与cross-ratio商，无原rank条件。若[p]T所有非p倍的新好分母重数仅发生于一个原K惰短素ℓ，主理想恒等式即消去受检相对类，无任何类数前件迫J modℓ为相符0/1728；split短素用两个独立扭节及两反射积含g得同样结论。原真极的Tate比较可由局部逼近同时满足。精确保留所有其他新分母素贡献；singleton支撑、大小和反射条件尚未对每个原曲线强制成立。
 
 此前完整页面保存在[2026-12-08-open-before-nonreal_two_isogeny_wild_ring_class_norm_at_every_negative_sign_field-280e7d5b2178.md](notes/2026-12-08-open-before-nonreal_two_isogeny_wild_ring_class_norm_at_every_negative_sign_field-280e7d5b2178.md)；未付量词均保留。

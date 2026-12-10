@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth**（已证明）：[完整证明](results/R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth.md)。对原满Nns的所有自身类型、全部ν及任意分母，取完整范一Cartan生成元g的真实cross-ratio Kummer群W。任原K惰二扭好ℓ在4(ℓ^t−1)<p(p²−1)内，其真实Frob在W必非零；ℓ≡−1modp时两本征线及素域方向定理把窗口扩为ℓ+1<p(p+1)/2。选一次原Frob轨道、任意相应次数且ℓ惰的固定数域M、含p³和全部坏素的D，每个CRT单重命中的整数β都迫原Γ=D^m(ψp/p)(β/D)在ℓD外有另一非p倍素因子。探针在所有坏/p处为实际p次幂，付清射线贡献，无类数、原深度或真极阶前件；任意M交域/分歧均由完整tensor norm处理。ℓ≡−1时可M=Q；2801/7可固定M=Q(ζ11)，7惰已强制二扭好。未证明每个原曲线都有短ℓ或必能违背因式限制，仍未达全体界。
+
 **R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber**（已证明）：[完整证明](results/R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber.md)。原ν≥2、全部真极阶p²整除时，任意有理x可在其二次扭上给节T，始终使用同一原signed torsion域与cross-ratio商，无原rank条件。若[p]T所有非p倍的新好分母重数仅发生于一个原K惰短素ℓ，主理想恒等式即消去受检相对类，无任何类数前件迫J modℓ为相符0/1728；split短素用两个独立扭节及两反射积含g得同样结论。原真极的Tate比较可由局部逼近同时满足。精确保留所有其他新分母素贡献；singleton支撑、大小和反射条件尚未对每个原曲线强制成立。
 
 **R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber**（已证明）：[完整证明](results/R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber.md)。原满Nns、非二次自身p、ν≥2且全部真极阶被p²整除时，任实际良约化或局部二扭后良约化ℓ，令A为原标记Frobenius、t=min{u:A^u=±I}、Q=ℓ^t。若4(Q−1)<p(p²−1)，原p全裂普通类商中(g−1)[w]=0迫真实几何Aut α[p]=±gA^{-i}且ℓ^i=1。反之检验失败检测同一具体相对素理想类[g w]−[w]的非零二维ordinary商，无须全部类群消失。任意Lucas位数的二次关系恢复Segre积；Weil pairing消除signed标签的标量歧义。A scalar或ℓ在原K惰时必须有相符j=1728/0约化；7与p=2801给纸面小素实例。旧整J下三类与四型L(i)分支不重计；未证明每个剩余原曲线都存在满足大小和类条件的良素。 另仅凭(p,K,ℓ)的split-CM/惰K算术见证即可强制二扭好及该类非零；p=2801时7惰已足，不需额外好约化前件。

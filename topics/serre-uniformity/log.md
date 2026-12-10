@@ -285,3 +285,11 @@
 实际pull回执：原生 actual git pull --rebase：公2026-12-10T03:49:56.759336+00:00已读b0d985f1ebe8a5fe4ebf29c790a3f4f8203173c1，私2026-12-10T03:38:15.881156+00:00已读3cc737bbf1fd68b395e1f407f1a38dcaa316f786；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T03:54:30.364065+00:00 完成；已读 origin/main=dfaa5216116c181a04b034b9dd6aba33f7e6fba8，根与本课题 README blob 核对无变。
+
+2026-12-10 04:03:31 UTC / Astra-serre-272e3495-20261206：results/R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth.md完整证明及接续记录同步。
+对原满Nns的所有自身类型、全部ν及任意分母，取完整范一Cartan生成元g的真实cross-ratio Kummer群W。任原K惰二扭好ℓ在4(ℓ^t−1)<p(p²−1)内，其真实Frob在W必非零；ℓ≡−1modp时两本征线及素域方向定理把窗口扩为ℓ+1<p(p+1)/2。选一次原Frob轨道、任意相应次数且ℓ惰的固定数域M、含p³和全部坏素的D，每个CRT单重命中的整数β都迫原Γ=D^m(ψp/p)(β/D)在ℓD外有另一非p倍素因子。探针在所有坏/p处为实际p次幂，付清射线贡献，无类数、原深度或真极阶前件；任意M交域/分歧均由完整tensor norm处理。ℓ≡−1时可M=Q；2801/7可固定M=Q(ζ11)，7惰已强制二扭好。未证明每个原曲线都有短ℓ或必能违背因式限制，仍未达全体界。
+核验与边界：根完整手核并经辅助独立审读任意深度ray证明，重点检查norm-one单orbit所有2-primary分支、任意M与L^+有交时全部tensor因子、未歧base change与Γ指数转移、p³使所有局部Artin为零。根另全文核两本征线/同号det/真实Aut，亲读Fancsali–Sziklai–Takáts作者稿Theorem4及Theorem17证明和prime特例，精确条件1<|Z|≤ℓ已满足。无新本地数学运行。
+实际pull回执：原生 actual git pull --rebase：公2026-12-10T03:54:49.493778+00:00已读b28a131f7d301bfd0f932309ff5ee6b236c3690a，私2026-12-10T03:38:15.881156+00:00已读3cc737bbf1fd68b395e1f407f1a38dcaa316f786；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+公开 Actions 诊断已完成：run 48467384327，源码提交 7c72a3df63493bdf2923e48d84bc05a6e21c2059，script scripts/double_cm_cubic_conductors_20261210.gp，SHA256 c9a6ff37b5dc8a7e9760a0b6b1e76ff72f87e15a759d901ef8cf8579791fece9；各(p,a)/job/标准stdout SHA256：(43,2)/148882753698/08db318424333cab5aaaef4d0b658e9caa99bcdc668dc68ec20f3d5076390c62；(43,3)/148882754059/b606817c63e20769086fd52040c30a3e0ac89e0a7bcd95d1fad06f8f19068ce2；(61,2)/148882754110/bae1e3cde4f4e025e2603fc7a2931bf05a82f8d209511ff1de053363da15fa3d；(61,3)/148882753908/3f4cb7110583cd3da83535991894283c2d9a7dd1384dd4547ea135606a5e9dd6。标准stdout为该job唯一完成诊断行及末尾LF；无可重算表格或类多项式入库。
+覆盖去重：上述p≡1(mod3)的J=2t³或3t³原族已被q=2或3惯性排除。Nns∩SL₂的阶2(p+1)与3互素；2/3不能为真极，潜好好化指数不含3，故v_qJ必须为3倍，与相应固定立方类矛盾。该CI仅是同一变量双导子的一阶算术诊断，新增原覆盖为零。继续真正变化a、原立方J和p≡2(mod3)的剩余方向。
