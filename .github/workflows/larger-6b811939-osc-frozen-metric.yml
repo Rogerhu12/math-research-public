@@ -1,4 +1,4 @@
-name: Select the intrinsic soft material direction of the physical two-mirror torus
+name: Develop the whole two-mirror torus in its marked harmonic coordinates
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_dihedral_intrinsic_mark_direction.py, args: '0', word: mirrorIntrinsicDirection0}
-          - {driver: quarter_screw_dihedral_intrinsic_mark_direction.py, args: '1', word: mirrorIntrinsicDirection1}
-          - {driver: quarter_screw_dihedral_intrinsic_mark_direction.py, args: '2', word: mirrorIntrinsicDirection2}
+          - {driver: quarter_screw_whole_mirror_curvature_measure.py, args: '0', word: mirrorCurvatureMeasure0}
+          - {driver: quarter_screw_whole_mirror_curvature_measure.py, args: '1', word: mirrorCurvatureMeasure1}
+          - {driver: quarter_screw_whole_mirror_curvature_measure.py, args: '2', word: mirrorCurvatureMeasure2}
+          - {driver: quarter_screw_mirror_modulus_control.py, args: '0', word: mirrorDirectedModulus0}
+          - {driver: quarter_screw_mirror_modulus_control.py, args: '1', word: mirrorDirectedModulus1}
+          - {driver: quarter_screw_mirror_modulus_control.py, args: '2', word: mirrorDirectedModulus2}
+          - {driver: quarter_screw_mirror_modulus_control.py, args: '3', word: mirrorDirectedModulus3}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -35,7 +39,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=f360ea0d824b5e561f7be4496b3eee1adda07c87
+          base=30b2e3a527527f289e0869bfef8aa80decddd57c
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -43,6 +47,11 @@ jobs:
             if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; fi
             echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
           done
+      - name: Identify the preserved shared source paths
+        if: matrix.word == 'mirrorCurvatureMeasure0'
+        shell: bash
+        run: |
+          git ls-tree -r HEAD -- topics/visible-flex-larger-amplitude/scripts | rg '55c597235d003ac9ae75e9d6b482113f21d36fb2|65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc|a3ddaf1316495a751aa02f2cfe503302ead49afd|45fadc4cd328c29787e1ba73ba82ca222994a5d9|0cedb92f0a07457c0a62accfff7d686d739344fe' || test "$?" = 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -56,7 +65,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('0d56c3a64024cbf0e0a5397c4e262a7195b39987',7070),('38846c52d856640510bb8fb71182642222f2daa6',12949),('76e0ff7030c0e6025d568e4356a728841ed17930',9851)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('0d56c3a64024cbf0e0a5397c4e262a7195b39987',7070),('38846c52d856640510bb8fb71182642222f2daa6',12949),('9d612b3f67d6f4e1288fc163367ea17875795949',17604)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -67,7 +76,7 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
           python -m py_compile *.py
-      - name: Check actual analytic saddles and all cross-piece normal balls
+      - name: Measure the complete physical surface and its harmonic marking
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
