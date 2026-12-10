@@ -212,3 +212,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:44 UTC / Astra-new-mechanism-4fe8b2c7-20261202：真正安装到完整螺旋回带
 任意固定有限宽度出口；W=.15全期实装后初径<9.906、双向切球.9908、材料>2.982138、像>.5726，全相共g，仍有开边及分件。续真实变向回程。
+
+### 2026-12-10 08:45 UTC / D cap
+绑定48504768268原ZIP和实际新晚段整控，同步优化140、328与实测全片其他活峰；固定同一三Gram靶，留原材标及真实首末不动。候选使用真实变形、全段再验两处定向能量。
