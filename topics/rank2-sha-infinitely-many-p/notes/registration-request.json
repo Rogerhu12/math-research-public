@@ -1,27 +1,20 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [
+  "supplements": [],
+  "entries": [
     {
-      "number": 1625,
-      "source": "notes/2026-12-10-published-average-bounds-suffice-for-the-fixed-progression-and-many-conductors-per-study-prime.md",
-      "result": "results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md",
-      "title": "Published average bounds and large families at each retained prime",
-      "summary": "用已发表的一般模数估计移去新预印本输入；每个留下的研究素数又有幂次多个联合无交的辅助扩张。"
+      "number": 1630,
+      "source": "notes/2026-12-10-many-small-quadratic-fields-and-many-independent-conductors-reading-the-same-heegner-scalars.md",
+      "result": "results/R1630-many-small-quadratic-fields-and-many-independent-conductors.md",
+      "title": "Simultaneous small quadratic fields and many conductors at each study prime",
+      "summary": "固定负点与小判别式域族在幂次多个导子上一同读取交替标量；每一行的剩余零性相同。"
     },
     {
-      "number": 1624,
-      "source": "notes/2026-12-10-the-complete-ordinary-frobenius-return-of-the-original-toda-section-on-the-whole-elliptic-curve.md",
-      "result": "results/R1624-integral-toda-sections-and-inert-frobenius-return.md",
-      "title": "The ordinary Frobenius return as a complete section",
-      "summary": "普通Frobenius回返推广到整条椭圆曲线，确定谱范数、迹方向及刚化常数。"
-    },
-    {
-      "number": 1628,
-      "source": "notes/2026-12-10-the-forced-denominators-of-the-low-hermite-coefficients-in-a-simultaneous-two-type-reading.md",
-      "result": "results/R1628-a-bounded-dual-hermite-reading-for-both-study-types.md",
-      "title": "The forced denominators at every native position",
-      "summary": "两型忠实对偶提升的所有本素位置都有精确强制赋值，低项亦带深分母。"
+      "number": 1631,
+      "source": "notes/2026-12-10-the-single-class-number-one-heegner-orbit-and-two-cyclic-derivatives-on-the-coefficient-225-curve.md",
+      "result": "results/R1631-one-class-number-one-orbit-and-paired-cyclic-derivatives.md",
+      "title": "A single class-number-one Heegner orbit and its paired cyclic derivatives",
+      "summary": "固定负十一扭曲的解析秩一与局部原始性给出单个轨道的奇偶导数成对消失，第一对任一非零即给原主部零。"
     }
-  ],
-  "entries": []
+  ]
 }
