@@ -1,0 +1,60 @@
+name: Enclose every material cell of the complete reflected margin cap at time 0.15
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-fifth-sphere-cover-the-whole-015-margin-cap.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  respond:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 165
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_two_cap_linearized_three_Gram_problem_with_nonplanar_material_waist_loads_on_the_actual_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_both_complete_finite_caps_clamped_to_the_nonplanar_rectifying_waist_of_the_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_both_entire_caps_on_the_macro_preserving_convex_space_waist_using_actual_principal_curvature_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_complete_waist_cap_jets_against_the_true_initial_metric_and_the_complete_arclength_inverse.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_arclength_inverse_of_the_fixed_macro_waist_on_its_entire_quadrant_and_all_material_seams.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          set -eu
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+      - name: Restore only the actual finite fifth sphere and its own material
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
+          echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
+          python -m zipfile -e finite.zip finite
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16352813502/zip > partial.zip
+          echo "6828bfff0f8d4a4230009d5a7d963bdcc8fe57407e031c64586795d77c299a5b  partial.zip" | sha256sum --check
+          python -m zipfile -e partial.zip finite
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16350919402/zip > arcs.zip
+          echo "93ebd732fe65d934f6c367306a38ff376a76f62dc059f74d4ef1466a4c2fc4cc  arcs.zip" | sha256sum --check
+          python -m zipfile -e arcs.zip finite
+      - run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_complete_waist_cap_jets_against_the_true_initial_metric_and_the_complete_arclength_inverse.py finite responses cover actual-015-closed-cap-with-geometric-margin.npz 3eda42c19b4d09806f76c51734c09ee8d67272e0bc906ee24402c31175bfe8e6 --part ${{ matrix.part }} --parts 8 --depth 14 --angle-step 256 --metric .16
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: true-entire-geometry-margin-cap-part-${{ matrix.part }}-${{ github.run_id }}
+          path: responses/
+          retention-days: 30

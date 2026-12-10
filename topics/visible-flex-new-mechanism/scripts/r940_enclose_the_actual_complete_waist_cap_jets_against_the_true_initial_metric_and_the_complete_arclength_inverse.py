@@ -1,6 +1,7 @@
 """Directed complete-position jets for the 0.15 cap, including the true arclength-defined waist."""
 from pathlib import Path
 from fractions import Fraction
+from functools import lru_cache
 import argparse,hashlib,sys,json
 import numpy as np
 from r940_bound_the_true_arclength_inverse_of_the_fixed_macro_waist_on_its_entire_quadrant_and_all_material_seams import I,box,pi,down,up,q,trig,circle_lookup,sym,ell,dot,det
@@ -90,6 +91,7 @@ class Audit:
         Vu=[T[i]*l-v[i] for i in range(2)];Vuu=[T[i]*lp-nn[i]*l*l/rhot-a[i] for i in range(2)]
         modes=set(map(int,self.ks))|set(2*np.arange(self.Z.shape[-1]))|{z[1] for z in self.ax}|{1}
         return (V,Vu,Vuu),{int(k):self.waves(int(k),ix,er) for k in modes}
+    @lru_cache(maxsize=48)
     def material(self,lo,hi):
         """Here lo,hi are exact rational endpoints within a single original Hermite and a single soft spline span."""
         mid=(lo+hi)/2;iy=min(self.P-1,int(mid*self.P));yl,yr=Fraction(iy,self.P),Fraction(iy+1,self.P);ic=min(self.ns-1,np.searchsorted(self.br,mid,side='right')-1)
@@ -100,7 +102,7 @@ class Audit:
         for k in range(1,len(c)):
             m=m+c[k]*T1;my=my+c[k]*U1;rad=rad+k*k*abs(c[k])*dt;dr=dr+abs(c[k])*k*k*(k*k-1)*dt/3
             T2=2*qmid*T1-T0;U2=2*T1+2*qmid*U1-U0;T0,T1=T1,I(np.maximum(-1.,T2.l),np.minimum(1.,T2.h));U0,U1=U1,I(np.maximum(-(k+1)**2,U2.l),np.minimum((k+1)**2,U2.h))
-        m=m+sym(rad.mag());my=2*self.P*(my+sym(dr.mag()));self.last_my=my
+        m=m+sym(rad.mag());my=2*self.P*(my+sym(dr.mag()))
         # The complete-cell lower/upper bounds also cover the primitive from the left cell endpoint to y.
         massall=I(c[0])
         for v0 in c[1:]:massall=massall+sym(abs(v0))
@@ -134,9 +136,9 @@ class Audit:
         for key,(c0,back) in self.hard[iy].items():
             rad[key]=(values(c0,t,self.P),None if back is None else self.P*poly(back,bt)*r/chi1[0])
         soft=[values(b,ta,inv) for b in self.soft[ic]];zz=(pw(y,7),7*pw(y,6),42*pw(y,5))
-        return y,r,s,m,D,sq,u,v,ul,vl,chi,h,rad,soft,zz
+        return y,r,s,m,my,D,sq,u,v,ul,vl,chi,h,rad,soft,zz
     def alljets(self,lo,hi,angles):
-        y,r,s,m,D,root,u,v,ul,vl,chi,h,rad,soft,zz=self.material(lo,hi);three,w=angles
+        y,r,s,m,my,D,root,u,v,ul,vl,chi,h,rad,soft,zz=self.material(lo,hi);three,w=angles
         base=[[I(0) for a in range(3)] for _ in range(6)];change=[[I(0) for a in range(3)] for _ in range(6)]
         def setterm(dst,ax,k,mm,f,C,S,S2,ratio=None):
             z,dy,dyy=f
@@ -160,7 +162,7 @@ class Audit:
             k=int(k);co,si=w[k];f,quot=rad['H',j]
             for ax,ww,du in ((0,co,-k*si),(1,si,k*co)):setterm(base,ax,1,k,f,ww,du,-k*k*ww,quot)
         for ax,ww,du in ((0,w[1][0],-w[1][1]),(1,w[1][1],w[1][0])):setterm(base,ax,1,1,(I(1),I(0),I(0)),ww,du,-ww)
-        setterm(base,2,0,0,(h,2*m,2*self.last_my),I(1),I(0),I(0))
+        setterm(base,2,0,0,(h,2*m,2*my),I(1),I(0),I(0))
         for j in range(self.Z.shape[-1]):
             k=2*j;f=prod(zz,rad['Z',j][0]);co,si=w[k];setterm(base,2,2 if j else 0,k,f,co,-k*si,-k*k*co)
         for (ax,mm,j),f in zip(self.ax,soft):
@@ -218,7 +220,7 @@ def run(args):
             while todo:
                 yl,yr,il,ir,depth=todo.pop();angle=a.angular(il,ir)
                 try:
-                    rho,cur,sup=evaluate(a,yl,yr,angle);ok=(rho.h<args.metric)&(cur.h<1.)&(sup.l>.207809)
+                    rho,cur,sup=evaluate(a,yl,yr,angle);ok=(rho.h<args.metric)&(cur.h<.999985)&(sup.l>.207809)
                 except ValueError:
                     ok=np.zeros(len(il),dtype=bool)
                 if np.any(ok):
