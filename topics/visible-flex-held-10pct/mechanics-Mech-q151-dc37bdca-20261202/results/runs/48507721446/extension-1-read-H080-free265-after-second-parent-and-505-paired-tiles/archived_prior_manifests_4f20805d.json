@@ -1,0 +1,8 @@
+{
+  "source_commit": "7faaa04525841dbbc0bbc3069cc85693e0a00585",
+  "retained_current_manifest": "results/runs/48507721446/extension-1-read-H080-free265-after-second-parent-and-505-paired-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2560,
+  "tracked_directory_before_bytes": 198130133,
+  "registry_sha256": "177337f52ba1e4df7b17f551fd3e226f8beba0456c1dfcd74dee74fbc6a75639"
+}
