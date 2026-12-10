@@ -35,7 +35,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 ## C exact jet extension
 
-第五球固定114真初 $g_*$，$D_0<2.083491$。全宏 $0\le t\le1$ 中央柱与两片固定 $y\le2^{-25}$ 腰领相互的法管 $r=.20835$，三Gram $<1.934\cdot10^{-16}$，终腰两宏 $>.637142/.291349$；外帽/跨帽足待齐。整闭物实到 $.16125$，同114初量，新段13时全Gram $.03935036$、焦 $.998488$、普通足 $.988115$、异号 $1$；保原 $.1575$ 全段（48478222569/J148918949475）。 [完整实物与有向证](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
+第五球固定114真初 $g_*$，$D_0<2.083491$。全宏 $0\le t\le1$ 中央柱与两片固定 $y\le2^{-25}$ 腰领相互的法管 $r=.20835$，三Gram $<1.934\cdot10^{-16}$，终腰两宏 $>.637142/.291349$；外帽/跨帽足待齐。整闭物实到 $.16125$；19时新网揭原焦 $1.000137$，12真世界步仅首过，焦 $.997429$、普通足 $.995473$、段谱 $.038318$（48479926469）。原独立腰钟材图不能消原超焦；至 $.1575$ 的12物步另达 $.030342$。 [完整实物与有向证](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
