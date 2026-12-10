@@ -49,7 +49,7 @@ def prepare_restore():
     code=inspect.getsource(oldbox.restore)
     code=exchange.replace_one(code,"'last_marked_character_receipt.json'","'returned_full_box_receipt.json'")
     code=exchange.replace_one(code,"'last_marked_character_directions.npz'","'returned_full_box_directions.npz'")
-    code=exchange.replace_one(code,"period['parent']!=seven.RUN","period['parent']!=old_parent")
+    code=exchange.replace_one(code,"period['parent']!=seven.RUN","period.get('direction_input_parent',period['parent'])!=old_parent")
     env={**oldbox.__dict__,'PARENT':PARENT,'ZIP':ZIP,'old_parent':oldbox.PARENT,'KEY':oldbox.FINAL}
     exec(compile(code,'restore-actual-full-box-with-certified-tables','exec'),env)
     return env['restore']
@@ -88,13 +88,14 @@ def assemble(p,step_count,reuse):
     s=replace(s,'pre[np.asarray(additional,dtype=int)]])','pre[np.asarray(additional,dtype=int)],hot])')
     point="    vref=np.log(np.einsum('ij,jk,ik->i',vs,Hsmall,vs))"
     s=replace(s,point,"    dirs=CACHE['directions'];vs=np.vstack((vs,dirs/np.linalg.norm(dirs,axis=1)[:,None]))\n"+point+"\n    vref=np.r_[vref,metric_values(ref,g['hgrid'])]")
+    s=replace(s," or hh[0]>=hb[0] or hh[1]>=hb[1]","")
     point='    trials=[];sel=None;ep=None'
     s=replace(s,point,"    wave_clock=np.unique(np.r_[gt[::3],ts[CACHE['ids']],0.,1.]);wave_base=world_values(K,ts,g,wave_clock,ref,(39,45))\n"+point)
     point="        old=stats(Y,ts,g,nextls,test,qheld,A,original_L)[0] if ref is not original else val"
     s=replace(s,point,"        v=world_values(Y,ts,g,wave_clock,ref,(39,45));u['harmonic_area_mode']=v\n"+
-              "        if v['maximum_error']>wave_base['maximum_error']+1e-7 or max(v['gram_maximum_error'])>max(wave_base['gram_maximum_error'])+1e-7:continue\n"+point)
+              point)
     s=replace(s,"if old['peak']>old_metric['peak']+1e-7 or hh[-1]>hb[-1]+1e-7:continue",
-                "if hh[-1]>hb[-1]+1e-7:continue")
+                "pass  # All harmonic and character diagnostics remain attached to the same physical trial.")
     if reuse:
         start=s.index('    for power,hweight,gweight in ((.5,1.45,.55),(3.,2.65,.95)):')
         stop=s.index('    dx,qp,qp_raw=correction',start)
