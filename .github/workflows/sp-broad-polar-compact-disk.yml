@@ -1,4 +1,4 @@
-name: Combine a common entrance ruling measure with the true waist normal
+name: Measure the true cone entry cutoff and the independent glancing fold
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,9 +9,13 @@ permissions:
   contents: read
   actions: read
 jobs:
-  free_polar_development:
+  physical_cone:
+    strategy:
+      fail-fast: false
+      matrix:
+        word: [entry, glancing]
     runs-on: ubuntu-latest
-    timeout-minutes: 320
+    timeout-minutes: 160
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,13 +27,13 @@ jobs:
             /README.md
             /topics/visible-flex-larger-amplitude/README.md
             /topics/visible-flexible-closed-surface/README.md
-      - name: Pull main and read all current governing instructions
+      - name: Pull main and read all three instructions
         run: |
           set -euo pipefail
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=d34034e17f1bbc91dd715a84f07e5de1bd315366
+          base=21ac7f4dddcf98825fcfa3a5cf01d27ce9b570fb
           git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             git diff "$base" HEAD -- "$p"
@@ -38,26 +42,41 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Read the complete original source and develop both sides of the waist
+      - name: Get the original finite Goursat Cartesian fields
+        if: matrix.word == 'entry'
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16429046819
+          run-id: 48595988625
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/original_goursat
+      - name: Run the frozen physical input
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
+          ORIGINAL_GOURSAT: ${{ runner.temp }}/original_goursat
+          SCIENCE_WORD: ${{ matrix.word }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_cartesian_polar_disk.py" > free_cartesian_polar_disk.py
-          test "$(git hash-object free_cartesian_polar_disk.py)" = ab5c98f59dc23bca85f9133432d121ef6867a9f2
-          test "$(wc -c < free_cartesian_polar_disk.py)" -eq 11913
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/common_entrance_measure_and_waist.py" > common_entrance_measure_and_waist.py
-          test "$(git hash-object common_entrance_measure_and_waist.py)" = fc12ceda4fcc8c1a5fa28c3edc5d2e2079fe99ea
-          test "$(wc -c < common_entrance_measure_and_waist.py)" -eq 7964
-          python -m py_compile free_cartesian_polar_disk.py common_entrance_measure_and_waist.py
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python common_entrance_measure_and_waist.py
+          if test "$SCIENCE_WORD" = entry; then
+            file=finite_cone_entry_vectors.py
+            sha=cbcb49de800c441b772cddf641c364f48d6f0081
+            bytes=5370
+          else
+            file=glancing_sector_cone.py
+            sha=7711f90e0d6208dcf77c7837684068876c19681b
+            bytes=3731
+          fi
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/$file" > "$file"
+          test "$(git hash-object "$file")" = "$sha"
+          test "$(wc -c < "$file")" -eq "$bytes"
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
+          python "$file"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-joined-cone-and-waist-measure
-          path: ${{ runner.temp }}/ruling_shape_native
+          name: sp-physical-first-cone-${{ matrix.word }}
+          path: ${{ runner.temp }}/*cone*native
           if-no-files-found: error
