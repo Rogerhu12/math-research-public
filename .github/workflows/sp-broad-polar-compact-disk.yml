@@ -1,4 +1,4 @@
-name: Search truly strong spindle caps at small relative installation tilt
+name: Certify four completely coaxial strongly nonumbilic spindle receivers
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["b190b5b73f5dbb8c51bd55cfb24210df7565ac40","e64f35d0c1e5561d9a42d61d3e5eb5541c5e55fe"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","292c8b80ffd29319827cb3ba968a63064f5c1f51"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,8 +65,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile low_tilt_strong_spindle_words.py
-      - name: Solve twelve low-slope shoulder inputs with powered near-flat normal fields and all real seams
+          python -m py_compile directed_coaxial_axis.py
+      - name: Validate all physical hard pieces and seventeen marks for three widened circular mouths
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -77,7 +77,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import ast,pathlib,hashlib,json
-          todo=["low_tilt_strong_spindle_words"]
+          todo=["directed_coaxial_axis"]
           manifest={}
           while todo:
               m=todo.pop()
@@ -92,14 +92,14 @@ jobs:
               manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
           print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
           PY
-          python low_tilt_strong_spindle_words.py
+          python directed_coaxial_axis.py
 
 
       - name: Preserve all original developed rim frames and scalar audits
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-small-tilt-strong-spindle-mounts
+          name: sp-five-coaxial-axis-hard-geometries
           path: |
-            ${{ runner.temp }}/sp-snapshot/full_low_tilt_strong_spindles.json
+            ${{ runner.temp }}/sp-snapshot/full_directed_coaxial_axis.json
           if-no-files-found: error
