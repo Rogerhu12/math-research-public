@@ -68,6 +68,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-thirty-fourth-supplement-integrality-at-gaussian-inert-primes-split-in-the-other-field.md)。两方向在局部共轭下正交，可由全局正交的高斯整数逼近，固定椭圆覆盖上乘积整。C 的赋值至少为两倍阶乘赋值减 2⌊(j−1)/(p²−1)⌋。
 
+## R435 — 两域同惰时一批增长行列式的精确分母
+
+[全证](results/R57-four-hundred-thirty-fifth-supplement-exact-growing-determinant-denominators-at-simultaneous-inert-primes.md)。复共轭 Frobenius 处首 p² 项的领位全可读。选中心 r(p+1)+j₀ 和阶数 m，真实行列式赋值恰为 −rm，原常数为零不消除此项。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -76,6 +80,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：计算同时惰性处混合极点的首项及其对长行列式的实际贡献。
+下一步：重排原双标记核的两个参数，使全部类在同一处共享一个可约去的因子。
 
-最近读点：dbdb916348bba57a55dc9a65cfa79d1fb3c6adcf
+最近读点：69c401324de447b2239f23f4175b312f4e04bd0e
