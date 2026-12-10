@@ -1,2 +1,307 @@
-undefined
+# Research log
+
+[Complete earlier log through the actual collar repair and direct mean-reference calculation](notes/2026-12-10-log-through-the-actual-collar-repair-and-direct-mean-reference.md).
+
+The linked archive preserves every prior entry and its earlier archive links. New entries follow below.
+
+- 2026-12-10 04:08:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：f75c20a5只从真3be7998a作113bit Boehm径向N132→260与K20→24零填；逐模二喷转移门后解49完整模、1024/841径格，cde仍受理回退。源/参数及一次native触发已推。旧log全保链接归档。
+
+- 2026-12-10 04:16:15 UTC / Astra-new-mechanism-4fe8b2c7-20261202：补证旋转面reach=完整正负径子午截线reach；b27776b5从三层真二喷计算Gtt、六固定压高参照的自身主率/全截线双足及与2e7的真3Gram。负肩保留；有限价不移用旧D0/管，一次native已触。
+
+- 2026-12-10 04:19 UTC：五盘真1/16步48468981660独网未变靶.34390018→.34368335，464时焦/球≤.998004，双号仍>.30781/.57617D₀；连续管待对该新物付。全闭直纹变形从此实际末件继续，面积校验48470382389无科学结果，3cc702e6修上范数。
+
+- 2026-12-10 04:22 UTC：48470990561对原满步首段2050039余叶收31873矩形，755600次零余，连此前71995830远对全过，整332段法管及同物双宏成立；328/0仍迫任同伦注册ε>.06892295022。新五盘1/16与全域直纹后继另价。
+
+### 2026-12-10 04:25 UTC — actual cap boundary energy and physical loads
+- 48467948013/J148884654423 restored the literal 6047883f/2e7b42d1 disk; three new meshes give the finest relative energy spectrum [.9567501,1.0453324].
+- All 1180 physical shape columns pass the complete derivative gate at 6.40e−10; artifact16365061617 preserves the loads and actual meshes below5MB.
+- These are finite nonlocal prices, not a continuous obstruction or a new common-g family; the physical endpoint is unchanged.
+
+### 2026-12-10 — preserve the failed reference gate and diagnose its source
+- 48470709929 failed the 511-angle second-jet integral identity at .000674906 before any candidate result; no reference budget changed.
+- The successor checks actual position jets and new periodic quadrature refinements with two radial steps, retaining the original 2e−5 gate.
+- Native replacement48471465378 completed real dual pulls and rule checks before retiring48436649078; 20-minute actual synchronization continues.
+
+### 2026-12-10 04:32:06 UTC — new joint physical energy and material-metric correction
+- Exact2e7 background and all three82e97 maps stay explicit; 1180 new physical increments use complete six-jet composition and full mean derivatives.
+- Nonlocal energy rows and both metric eigenvalues share one declared maximum objective, while all actual physical constraints are repriced and all candidates persisted.
+- A separate fixed-rim geodesic-curvature diagnostic and final independent grids prevent transferring another branch’s exact metric or tube assertions.
+
+- 04:31 UTC. 48469693882 recovered the twelfth forward world and selected the 11th whole-interval correction. The true $[0,.1575]$ movie of fixed initial world 114 has held full Gram peak .03242702031, focal .99341125 and terminal material lower bound .10034990. All-position coefficients and the two immutable ZIP hashes are in the fifth-sphere result.
+
+### 2026-12-10 04:34:30 UTC — the actual nested local 0.076 field passes its finite closed Gram gate
+- 48469747454 exactly transfers three radial jets to K24/N260, then retains0a95a0a7 after two new steps; independent811×568 Gram5.77354e−7.
+- The full corrector remains open near the pole, with held residual7.90070e−5; following0.077 eight-step trial fails Gram7.59313e−5 and is not retained.
+- Artifact16366526384 preserves all ten new states/directions; the next solve must address the incomplete linear correction and fixed-parameter convergence.
+
+- 04:49 UTC. The 22-coordinate ruled world on the actual five-disk parent returned all six gains, 714 times and 9,717 sites (48471085696). The original simultaneous rule accepted zero. The first support-diameter run failed before deciding any cells. Its successor certifies the positive integer threshold before using it.
+
+### 2026-12-10 04:50:00 UTC — actual direct QR successor after backoff80
+- The verified0a95 local state feeds a new complete49-mode rectangular sparse QR, with the full113-bit nonlinear gate and new independent radii.
+- Old ten local updates are retained history; the live root H/open now point to the actual0.076 and2e7/82e97 inputs, with the full prior H archived.
+- #80 recovery passed the sole actual read and small write66dbc22f; native dual pulls continued through04:43 with unchanged README blobs.
+
+### 2026-12-10 04:50:46 UTC — restore bootstrap corrected before any joint physical step
+- 48472695926 stopped at a duplicated inline conditional in exact artifact restoration, before source execution; no optimization or geometry was performed.
+- The one duplicated condition is removed, while source39149a16, all actual member hashes, full nonlinear gates and target settings remain fixed.
+
+- 04:53 UTC. All five complete material disks miss every initial diametral foot (48474922110, 6,244 leaves, zero open). Every independent library choice retains the exact initial diameter. The ruled-fields continuation 48475212099 reads its original five saved trials and prices only missing geometry and centered endpoint motions.
+
+## C²角均值的极点二阶判据
+- 同一实际二喷给c*=Xxx·Xyy−|Xxy|²、Q/t²→c*及Q′/t→2c*，正值保证原材料Cartesian坐标的C²旋转极点。
+- 完整F交项、固定压高与O(r⁵)材图均显式处理；只用C²，根/D独验。实际2e7系数和全径管继续核，不报完整闭族。
+
+## 直接稀疏QR的实际构建依赖
+- 48474963379/J148908165978在安装sparseqr1.6.0时报缺setuptools，尚未恢复输入/求线性方向，零科学步。
+- 补钉setuptools80.9.0、wheel.45.1和已实取pycparser3.12；原feca2828源、0a95真实输入及校验门不变，唯一重启。
+
+## 实际2e7极点的二喷有向计算
+- 新bd12cb09从字面旧双物基、真实trace场及2e7物控提取m=0/1/2，binary系数/样条节均在Arb192包围c*。
+- 原外谱替换在极点邻域恒为旧位置；完整六喷接口在极点直接核验，非小径拟合，不迁其他物的Gauss证书。
+
+## 实际2e7角均值的C²极点已严过
+- bd12cb09/48476015896/J148911661441/art16367749999，ZIP191ec5cb…，Arb192字面系数给c*∈(429.0910074746403,429.0910074746405)、.286|κpole|<.116267619。
+- 原极点接口一/二喷差1.777e−15/5.330e−15、点散布0；有向价来自系数。同三正材图均值极点C²成立，完整经线/管与共同g闭族继续。
+
+## 解放实际极点的材料一喷
+- 同一2e7的AᵀA在旧identity-jet材图类内迫极点相对谱误>.0220559545264；非全配准/物理类否证。
+- φ(q)=(I+(1−|q|²/η)³₊(L−I))q，L=det(G)¼G⁻½；全局导差<.01536、真盘微分同胚、边全喷同、极喷L，像/几何完全不变。全盘实际后继立即核。
+
+## 真Cartesian极点材图的全盘后继
+- 65cbc1ed在同2e7/82e97链后加入真实C²正材图，固定三支持，实际binary矩阵极点残差与全域Lip均Arb192核。
+- 完整链法则六喷、边二喷、61×123/101×211受理组与173×337独立网；物理像精确不变，不能冒报新物或能量下降。
+
+- 05:13 UTC. 48475212099 selected the ruled quarter, with 492 times × 7,122 sites, peak focal 0.999739937 and directed signed witnesses above 0.30697228 and 0.57466432 of its diameter bound. It preserves all old trial data. Its continuous tube remains open.
+
+- 05:16 UTC. 48471909574 selected independently mixed disk gains (3,2,7,5,2) and reduced the same fixed product peak to 0.343298584 at 769 times and 14,460 sites. The new whole-field orientation uses those actual coefficients and the support-diameter certificate.
+
+## 完整直接QR零新物步
+- feca2828/48475685595/J148910544136/art16368915249，ZIP44be8392…；三秩阈给同eb5995a2方向，113-bit完整线残比.99908594，非线性全拒。
+- 原0a95物和闭Gram5.77354e−7不变，新增1327点残7.95382e−5。后幅未试，不重复同阈值，续核真实高模算术/函数空间缺口。
+
+## 完整第四极点材图实保
+- 65cbc1ed/48477757372/J148917418122/art16369367790，ZIP8a4616a5…；实际binary矩阵全Lip<.019966718、极点谱误<1.948e−17，边二喷全同。
+- 三支持皆过；保bdb9608f（η=.025）。58975点全峰.209423094不增、近极环.0220747→2.181e−5；物像/能不变，完整g继续。H全照存后仅压A段。
+
+## 完整紧凑场的任意精度实核
+- 新64aff045从0a95字面decimal系数、完整C⁶样条与原参考点值，价21真点/49乘积模的224/384-bit残差。
+- 新标量全卷积独验原实现，真实积分Chebyshev和de Boor不拟合；同时计物理高度三喷误差，不重QR或旧非线性步。
+
+- 2026-12-10 05:38 UTC / root：48479743915在0a95真场21点49模的384-bit峰区间保−7.95381348651786948618e−5，113-bit算术不能解释此峰。旧224-bit球宽与差范nan登记；修绝对范上界只补512/768精度，零非线性重跑。
+
+- 05:36 UTC. 48480178459 priced the actual intrinsic curvature of all six frozen ruled-quarter sections together, including two Gauss contractions and three independent grids. Measured normalized K peak was below 0.525 and positive mass 18.07117. These are finite measurements.
+
+- 2026-12-10 05:38 UTC / root：48454583201真1180场23新步返20711329，独Gram .29282808；594431足焦1.01189524>1，登记为待修物，不能继承2e7管。全部新银行17112/349足及候选峰将恢复，先修几何；不重23步。
+
+- 2026-12-10 05:39 UTC / root：主结果索引接近100KB，完整原文转入带普通父/blob的链接保存卷，仅调整相对路径；主入口保最近结论和全历史链，无结论删除或重算。
+
+- 2026-12-10 05:40 UTC / root：新32f9950a只恢复20711329真实1180场、17112/349两独存足库与全候选峰，核原系数一致，先修新独焦缺口，再做6步以内真物/整谱继续；网间搜索增强且另网复价，不重复23旧步。
+
+- 2026-12-10 05:41 UTC / root：48480769461补完同0a95的512/768-bit真49模，113差范<1.083e−26、高精差<4.167e−65，峰残7.9538e−5不是求值精度损失；保实际系数，继续方程/空间方向，不重QR阈值。
+
+- 2026-12-10 05:47 UTC / root：D真全树审199898865B；新3a0abad6对该快照未变computations JSON仅去字符串外空白，原数字/字符串/次序逐字及Decimal核，普通原父保留。临时运行器替换已核实恢复，不重旧科学。
+
+- 2026-12-10 05:48:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排682份05:44快照中未变的旧computations JSON，回收989153B；完整参数/原字节/源和历史全保，维护run 48482180353，零旧科学重算，继续整域g与法管。
+
+- 2026-12-10 05:49 UTC / root：48475047335真联合8步返defda36f，独Gram .20680110/能[.96094815,1.04077128]，独焦.99494832（超.99余量未超1）、D2.85629025；保存6952/127真足及<5MB实际mesh，不迁旧极jet与全管。
+
+- 2026-12-10 05:52 UTC / root：48482180353/02254de0真实pull--rebase保682 JSON全token，题198933564B净省987792B。新6fe4f308从同0a95精确补K48/97模，六真径g列和双方程库入新完整修正；不重旧阈值、不称改g为冻结精化。
+
+- 2026-12-10 05:59 UTC / root：新eb9ebecc接defda36f全部6952/127足及旧候选峰，先实修焦，再更密双材网/真非局部能6新步；仅放终物D到3.05，初D0≤2.86未转移未放松。每条真新场重验能导、全几何。
+
+### 2026-12-10 06:15 UTC — 字面604完整几何
+
+新增同一604位置的六喷Bernstein全胞核；只封硬肩/反射/柱，区别理想GC旧管，不重已付三Gram。源25eef1c1，外帽与固定g闭族未付。
+
+### 2026-12-10 06:37 UTC — 全胞几何与实际K48三步
+
+604硬肩/柱1191936胞0余，新连续四门cad1702a已推。K48+六径控三内部步返394f3bab，闭Gram1.09005e−6失败；保0a95、不重三步。#81退避后根实读/写恢复。
+
+### 2026-12-10 06:42 UTC — 从真实三步末场修复
+
+471b13e4只接394f3bab：正正规化改变线性步，不改97模定义；四新步实测两库非线性与最终闭Gram，旧0a95基线保持。原生320分钟超时先保回执/工件，未重旧三步。
+
+### 2026-12-10 / A：实际六步双足恢复修复仍有独立反例
+48481257437/art16374376118真接207、恢复17112/349足和138试峰，六新步返eaa3d60b；工作焦.982233而独立1.01664504，谱.29942903。全部已存；下一步让两套oracle逐步回馈，不重复六步。
+
+### 2026-12-10 / A：完整C²压高初参照实际回件
+48471902258/art16374910549由8191角二喷门通过后得12完整参照；a=.05细D2.84887386/焦.764853/全符号有限弦.766366，终物对新g谱峰.32313585。严格极点已知，连续Q/积分/管及整族仍欠，全部12成员保留。
+
+### 2026-12-10 / A：从eaa3d60b启动每步两完整物理格共同修复
+新14c07cb2只接实际六步末态，恢复21455/17433足及全部试峰；281×1574与353×2038同库各自极值种额、每步联合复价，第三461×2598末审继承全部新足。原余量不放宽，320min留检查点，完整H已归档。
+
+### 2026-12-10 / A：以实际压高节点定义新的固定C²初球并验整管
+源6164a0dd直接取ddbf0a75，不重角均值：共享两喷五次R、三次Z/α导函数精确积分，腰柱/极正则条件明确；192位Arb逐完整胞价两κ/正流/初径。其g₀与原均值略异，实际2e7/82e97另全谱重价，不预称通过。
+
+### 2026-12-10 / A：固定完整初g₀的真实物材联合行
+源cbbf40ab与逐点广义谱微分证明已存：δg₀=0，1180物/364正材图联合真实位置；能与几何材料块0。每次新试步双完整物理格，不跑未绑定实际父或未通过连续证的初球。
+
+### 2026-12-10 / A：首个显式初球整管通过，但共同腰度量精确失败
+48492773717/art16375930998的d780全783叶通过，D<2.858407602/reach≥.286；另解析接口核出单位腰速的55744/75625谱反例。旧初球几何证保留，后继改保护原解析硬带末两喷，未运行坏靶物材步。
+
+### 2026-12-10 / A：共享App #82退避期间继续解析工作
+末403为07:23:37，全部接口停至07:35:38；根07:35:40独读恢复，本条为首次真实实写。原生计算/双pull持续；f1687911已完整保留，复圆Taylor尾和真实硬末两喷经独立复核后立即补推，不重科学。
+
+### 2026-12-10 / A：保护解析硬带度量后再接固定初帽
+新f1687911只取d780保存外部；J精确ODE/原ell登记不动，外帽首两喷由真末J/J′/J″与高度积分定义，极正则保留。Cauchy整阶Taylor尾＋单调积分界、全外胞整管、明确含腰的谱价同步执行；联合源5985b3bd只认保护硬带的新规范成员。
+
+2026-12-10 07:22 UTC　48466367215/J148879310959在220分钟封顶前实收两步；第三个已求方向随16375823735上传，完整表与ZIP哈希见[结果](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。
+
+2026-12-10 07:23 UTC　48488461370/art16377216368收0；885时×20206材点对同一实际初g峰.94938813，全部试步工作峰相同。已恢复原物用于释放末标的两谱锥。[正式结论](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。
+
+### 2026-12-10 / A：正规化四真步返回7dc603
+48489532594/art16376470615只接394，四新整步使闭Gram1.09005e−6→1.86444e−7；独物理峰2.10772e−5、最坏由mode1移16，连接残未闭。实际末文件/六控制/β全保，旧步不重复；继续同末场。
+
+### 2026-12-10 / A：保护硬度量的完整初球全管已证
+48497095494/art16376464588真f349初球：496外胞0余，合解析硬/柱D0<2.857591946、ρ|κ|<.799297210、P>.0107196045，正流定理给reach≥.286。原硬g严格不变；含腰的实际2e7/82e97对固定g₀峰.32106303仍欠，后继物材δg₀=0。
+
+### 2026-12-10 07:48 UTC / Astra-new-mechanism-4fe8b2c7-20261202：续实际7dc603
+新64ef8c78与对应Actions仅接四步末场；全部97模经V/Vy/Vyy三喷精确链式分解，完整复步导验和真实非线性门不改，继续12新步，另1601点检查。同步open和保护初球的公式标记；固定g₀实际joint回件接续。
+
+### 2026-12-10 08:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：不同角四臂真拼接
+定真实剖面弧长而非照搬坐标函数，推得同一曲线、轴向固定剪切、相变虚顶点与恒定实面边长，付清局部交点和单面平移。续查整条带的全相位转角，未称闭物。
+
+### 2026-12-10 08:03 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全曲柱缝锁轴
+横剖面曲率恒等式迫不同缝钟正仿射、横轴同线，闭纵叶的总转角解析延拓至0，与±2π矛盾。只排有限正规profile-affine整轨，另做真实非平面传递。
+
+2026-12-10 08:01 UTC　40040变量的[第三次物材续步](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)收3/16，工件16379388081；另将B11第328结点的[真实位移下界](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)接入新世界时钟。
+
+2026-12-10 08:05 UTC　48498560576在保全部12个真标后，四个材步均未降低终相.949388128203，工件16379114012。新物理算子在第328结点纳入两广义谐谱及实际移量。
+
+### 2026-12-10 08:10 UTC / Astra-new-mechanism-4fe8b2c7-20261202：两种初物量规
+解析腰界.64541和有限1ppm真最短线比较使f349→604柱加双硬同对齐<.8123，门>.81485；外帽未排。自移宏标不能借圆初D₀。继续按非圆自体/圆初外帽分别核实际物。
+
+### 2026-12-10 08:16 UTC / B global
+两真实cap全角斜投影四件无漏；两轴相等仍有显著斜经长角波，Beta细网12边P1谱.82779–1.25178；自由谐图28倒片。接真物边能/正材图联步。
+
+### 2026-12-10 08:16 UTC / Astra-new-mechanism-4fe8b2c7-20261202：第三格回件
+48491184885/art16381295027从eaa六新步返51d4a966；双格和第三格留27552/27713足，采样焦.984181802，变均值谱.29174869。独立网反例已修，连续管和固定g未付。
+
+2026-12-10 08:18 UTC　[实物第三环终点](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)在下轮引入的真实足上撤回几何验收；另一共同初度量实走至轴参 $.1653$。[二维实体高度](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)从独立受理的水平步9联价全部三Gram与Darboux。
+
+- 2026-12-10 08:20:17 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，原位保留234份旧交接的可读链接和无损离线副本，回收683819B；完整参数/原字节/源和历史全保，维护run 48503603733，零旧科学重算，继续整域g与法管。
+
+### 2026-12-10 08:20 UTC / B global
+48503237227首方向全五真步因未取的曲率半径特征方向失败；保原帽。新正均值坐标与所有失败形方向交换续同物，独验正材图/双谱。
+
+### 2026-12-10 08:22 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际续拉及旧快照
+48503650007已实际双拉、核三README并成功接替48471465378。48503603733/b37a4ece核234份本会话早期快照逐字回读，留阅读入口及离线副本，199835465→199152657B。续实际固定g校正。
+
+### 2026-12-10 08:26 UTC / Astra-new-mechanism-4fe8b2c7-20261202：接真双格末场
+36021578重建51d4a966整盘能和12个形导，恒等材图对f349固定初球；双几何格每步复价，第三格继承全足。另线defda不重跑。
+
+2026-12-10 08:25 UTC　48504362116/J149006341350在载入有向价与膜能导数前因输入清单缺finite_cylindrical_world_cones退出，零求解步；补入该既存源和其柱场依赖，原0004工件和方向条件相同。
+
+### 2026-12-10 08:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：整条纵向平行切线带的横向双点Gram输运
+仅假设每截面纵向切线平行；七相有限秩即逼单一核增量，整段含零曲率处强制传同一平面，简单闭纵叶不可能。续真实变向回程。App#83退避期间完成解析推导，真实双拉与原生求解持续。
+
+### 2026-12-10 08:41 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际变形圆柱的共主坐标矩形
+正则双非零主曲率区的Gauss方程要求P或Q恒定；实际曲率相位比随横标变，故只能纵向切线平行。退化界面另计。续真实变向回程。
+
+### 2026-12-10 08:41 UTC / Astra-new-mechanism-4fe8b2c7-20261202：带权共度量肩带及其非平行平直出口
+实际全截弧含曲率零点、分段及平翼；权重消去退化，正宽新带精确共g并接真正欧氏出口。混曲率一阶抵消、三阶全相非零；未付全局回程。续真实变向回程。
+
+### 2026-12-10 08:41 UTC / B global
+48503945400在Beta实际正帽收六真整支撑步，两宽因子与全物方向均实价。高低水平截圈的两重单调实坐标接第六物；独验模能仍.82981至1.24805。
+
+### 2026-12-10 08:44 UTC / B global
+新Beta一位置带48504376240独网964ppm；源口、腰及其完整二迹保持。两整轴的共同Jacobi集中量和全口Herg定量门以新源接两真实帽。
+
+### 2026-12-10 08:43 UTC / D cap
+48504768268续改晚段真世界，328/0严能量比由>1.12876729降至<1.11592667，原靶持出峰≤.33677632，改变段几何.98927951，初末宏不动。 原0004后继及G11末标释放仍在运行。已登记全反向法足的仿射传递与奇支撑主半径窗。
+
+### 2026-12-10 08:44 UTC / Astra-new-mechanism-4fe8b2c7-20261202：真正安装到完整螺旋回带
+任意固定有限宽度出口；W=.15全期实装后初径<9.906、双向切球.9908、材料>2.982138、像>.5726，全相共g，仍有开边及分件。续真实变向回程。
+
+### 2026-12-10 08:45 UTC / D cap
+绑定48504768268原ZIP和实际新晚段整控，同步优化140、328与实测全片其他活峰；固定同一三Gram靶，留原材标及真实首末不动。候选使用真实变形、全段再验两处定向能量。
+
+### 2026-12-10 08:46 UTC / Astra-new-mechanism-4fe8b2c7-20261202：三图回件
+48483485279收四步返b6f3da0f，拒五新足暴露焦.997128545，独谱.20388753；带全15855/7287足固定f349联合。保完整前H。
+
+### 2026-12-10 08:48 UTC / D cap
+完整332段有证母eb7f7b72先作按时正伸展仿射，再作奇法球支撑；仅新焦约束可用已证反法弦分离，从实际法与两喷价固定首相三Gram、全H、面积及双端真位移。
+
+### 2026-12-10 08:48 UTC / Astra-new-mechanism-4fe8b2c7-20261202：接b6f3末场
+只接48483485279的12380 B增量、三实图及15855/7287足，5985b3bd固定f349首次联合；两物理格逐候选，第三格继承新足。续整周期实际共g接口。
+
+### 2026-12-10 08:50 UTC / B global
+第六Beta整轴聚焦检验、全盘水平实位双括根、单位置带真实7步均已实返。负带8.634ppm；原两轴固定的宏径帽有独立聚焦冲突，下一源取严格有限支持包与新两曲线。
+
+### 2026-12-10 08:51 UTC / Astra-new-mechanism-4fe8b2c7-20261202：向内核查
+fa4f8577保留原双符号向内球径反例的所有真实足及法向；即使开边切球通过，H=5.89仍不可合格闭补。保精确变向口，改接U初球/新回程。
+
+### 2026-12-10 08:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：材图输入补齐
+48508253779取12件成功，读取原三层图配置缺名，未作任何新步。补原82e97实名与SHA，12件全单独钉定，只从b6f3d实际父启动。
+
+### 2026-12-10 08:55 UTC / D cap
+在已证332段完整母上扩展全空间仿射到依Gauss方向而变的奇一齐次余切提升。凸四次势保证旧母所有反向法弦下界；新局部焦、完整固定g与双标实际价。
+
+### 2026-12-10 08:56 UTC / Astra-new-mechanism-4fe8b2c7-20261202：脱离旧回程移装
+在U球原两盘以外四侧逐片插精确变向口，固定初g；D₀<9.741、reach≥.975，整外圈/两盘/柱全期双向球.975；若闭合同端标>2.9821382、像>.0913。接其余材料。
+
+### 2026-12-10 08:58 UTC / D cap
+ef34bd8b共法向变换的实际材料切导、法导及400量级时段的全谱/全焦荷已编入源码，绑定48508192714末物后独立定价；正四次势用显式三阶导，无需旧面的三喷。
+
+### 2026-12-10 09:00 UTC / D cap
+48497379316真收末标释放1/4，895×21195固定g₁₁,₀峰.94938813→.92009767，真终点下证>.91422862，300时H跨.12904236、四门≤.99647979、双号>.30646913/.57505302D₀、δE>.18594992911，全时管待证。 真实原工件绑下一全仿射+局部物控同锥，保留较大两失败足。
+
+### 2026-12-10 09:01 UTC / Astra-new-mechanism-4fe8b2c7-20261202：真实出口独立控制
+在U球新出口加同一条度量带，切向双重特征速度区分各相，位置/标架/M,N横喷任意有限列表局部独立可达。续全相边界，不移用有限逆。
+
+### 2026-12-10 09:05 UTC / D cap
+新1/4物的实际最坏末标处保留一个宽支撑有理材料零空间，将全部12真标及其采样代表同时固定。先直接核最坏谱射线的真实导数与二进制步长，再验完整三Gram；源码已存，待仓库空槽。
+
+### 2026-12-10 09:05 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全相射线
+全相切向线响仅一标量，精确积分给αⱼ=jβⱼ与相容空间稠密，真实有限偏差由位移导平方给出。转非平带控制。
+
+### 2026-12-10 09:08 UTC / Astra-new-mechanism-4fe8b2c7-20261202：完整相位函数
+两支实际反向特征接收有界右逆，覆盖有限材点任意有限阶整相位横喷，真实共g方向稠密。续整边与有限振幅。
+
+### 2026-12-10 09:10 UTC / D cap
+首相与其真实诱导靶同放的下一锥可改变初径。新的可选模式用全初部有向262144顶点、双线性余和精确整数直径价每个SPD的真实量规，另同账初物五盘与全Fourier物扰。默认旧初形收缩锥仍可复现。
+
+### 2026-12-10 09:11 UTC / D cap
+仓17在跑，独立宽支撑精确标材钟从48497379316已签1/4系数实开，先价终点真实谱导及全部17种足够小步，再从真正受理末钟推全时域。保持物形、正确标记能量与已付两号宏量。
+
+### 2026-12-10 09:12 UTC / Astra-new-mechanism-4fe8b2c7-20261202：紧凑实算返回
+48498824445/art16387290742续12真步返c515277c。独PDE2.09932e−5、连接9.69029e−5未闭；闭Gram2.03981e−6失败，续实际径峰，已过基线仍7dc603。
+
+### 2026-12-10 09:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：真三维度量修复
+#84退避时续算。f8183c24接c515277c，固定同一靶及全参，腰极二喷不变，三级新Cartesian基，带状矩阵原向核、独网全张量复价，未用旧PDE下降换验收。
+
+### 2026-12-10 09:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：连续相位与整材窗
+负截面实际解析双前沿给整横标窗×整相位Cᵏ线响稠密，两支分离，耦合项低阶。续有限幅与控制成本。
+
+### 2026-12-10 09:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：整窗控制成本
+解析脚先反解、相位移线；整窗同振要指数代价。保留有限幅二次项，续真负带全相控制。
+
+### 2026-12-10 09:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全相非线性
+负带内接真实度量，用实际特征足与换支增阶在同一邻域求出光滑右逆；全相有限点位姿与自由曲率喷实现，余补域。
+
+### 2026-12-10 09:42 UTC / Cap　两个原生真实物步
+
+[48507681644及48508192714](results/R940-the-two-peak-physical-period-change-and-the-positive-affine-odd-support-trials-leave-their-respective-torus-worlds-unchanged.md)各以同一完整固定靶复价，两处原父均保留。新两签四元数锥与可释放真实初面的奇法支持同推，独立全域几何随实际选中物重价。
+
+### 2026-12-10 09:45 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全题空间与固定度量计算
+994b7b13完整题树199610678B，新workflow只取核定的34份已归档旧日志，留可读原文链接和逐字可逆离线副本，校验后再提交，历史不动。78a02aec触发48517100839，双物/材48509021156和48504706316仍在跑。
+
+- 2026-12-10 09:46:28 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，原位保留34份已归档旧日志的可读链接和无损离线副本，回收1423736B；完整参数/原字节/源和历史全保，维护run 48517989841，零旧科学重算，继续整域g与法管。
+- 2026-12-10 09:49 UTC / B: 48517133926 closed all eight classes of the actual analytic Beta belt metric. 48517216247 separately enclosed the new real circular sweep and saved its three-resolution fronts through K=.002. Both complete records are in results.md. New full positive cap polar-geodesic test triggered at 62fde894 without replaying the support search.
+
+### 2026-12-10 09:52 UTC / Astra-new-mechanism-4fe8b2c7-20261202：保留实际113位场
+48517100839首条基场输出longdouble非JSON，零步；源d8f13b7e只转诊断序列化和带阵组装的行，不改原位形、高精核或靶。同步修workflow源钉。
+
+### 2026-12-10 09:58 UTC / Astra-new-mechanism-4fe8b2c7-20261202：原度量正宽桥
+已证任小六自由度出口全相独立；端片实接，沿长边仍开，继续拼补。859300ad接真件48519064622。
+- 2026-12-10 10:02 UTC / B: 48519105629, eight whole angular classes closed the actual analytic belt geometry at radius .294 with support and centered point bounds; the refined norming argument and all job/artifact references are in the existing belt result. The open rotational-sector belt is a separate input.
+- 2026-12-10 10:04 UTC / B: checked the December 4 author revision on tight positive-genus embeddings. Added a quantitative straight-ruling criterion applicable to its direct marked sign interpolations and the latest primary-source check.
+
+### 2026-12-10 10:07 UTC / Cap　真首末可行性交换
+
+[48517547142](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)完成有向端标与两签锥，六阈保原，最近违反1.77724e−6。原bank和完整工件已留；后继直接最小化全谱最大余量并保存非零物控。
+
+### 2026-12-10 10:36 UTC / Astra-new-mechanism-4fe8b2c7-20261202：原盘双短鼻实接
+#85限流10:09:23/10:22:15退避期间续闭合。两条L=2.20镜短回程、负带真开搭接、两向球.995、内单位球初径<9.78，保两宏门。余二圈。
+
 B: Enclose the true swept constant-negative collar, its transverse parabolic exit, and recover its actual front by bounded characteristics and independent asymptotic unit transport. The old analytic waist and literal-sector waist have separate states.
