@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type**（已证明）：[完整证明](results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md)。任一真极和每个指定超尖系统。四阶型旋转差集全满。其余至多缺二次特征，真缺则支撑有 (p+1)/2 项。与主系列、Steinberg 合并，单一邻域 F 上整个 J₀(p²) 新商的秩及解析阶均 ≫p^{5/2}，4p² 二标扭亦有逐因子平方根界。
+
 - **R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole**（已证明）：[完整证明](results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md)。任意真极、每个指定的主系列或 Steinberg 新形式及单一嵌入。原点旋转支撑 S 满足 SS⁻¹=T^，在 d 阶子群上 r(r+1)≥2d。单一原邻域的每因子秩及解析阶 ≥维数×(√(8p+9)−5)/4，亦适用于 J₀(p)。二标号型、二次扭 Steinberg 均含。
 
 - **R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment**（已证明）：[完整证明](results/R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment.md)。全部原 p>37、任意 K 与分母。每个具体平凡特征 p 或 p² 新形式、每个 4p 或 4p² 二标号型的 δ 扭，都在原射影域有非挠点。J₀(p) 在同一 p+1 次邻域秩至少其维数。外正非三接触迫每个 f 有满三部分原旋转零，含 CM。惰二三惯且 δ 未歧时每个上述正则主系列 4p² 系统都有二阶零。
