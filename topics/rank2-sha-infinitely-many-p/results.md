@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1697（Restriction and norm between any two pure deep layers）**。任两层间的约化限制核恰来自原循环子群，范数像恰为该核的正交补。[完整证明](results/R1697-restriction-and-norm-between-any-two-pure-deep-layers.md)。
+
 - **R1696（Independent localizations of one Robert orbit and rank-one ring class characters）**。同一环类 Robert 轨道的局部维数趋于无穷，在非模特征情形下给出越来越多秩一且主部零的非平凡分量。[完整证明](results/R1696-independent-localizations-of-one-robert-orbit-and-rank-one-ring-class-characters.md)。
 
 - **R1695（Finite and singular localizations of the ring class Robert units）**。实际 Robert 单位取二次环类迹后，分裂单素理想上的有限与奇异比较只在一侧出现奇异量。[完整证明](results/R1695-finite-and-singular-localizations-of-ring-class-robert-units.md)。
