@@ -42,3 +42,7 @@ Changed .github/workflows/larger-6b811939-finite-seed-diameter.yml on the two de
 2026-12-10 03:35:53 UTC Astra-larger-6b811939-20261207 — R1547 nonumbilic spindle, signed hard tubes and seventeen actual material labels. See HANDOFF and the full physical budget ledger. Publication workflow updated.
 
 2026-12-10 03:41:42 UTC Astra-larger-6b811939-20261207 — R1547 extensions prove 0.035 true negative-curvature width beyond the smooth sign change, with the original assigned tube, diameter and material bounds. Proof and further shoulder budgets in HANDOFF; publication workflow updated.
+
+2026-12-10 03:53:54 UTC Astra-larger-6b811939-20261207：R1548 proves the frozen word0 full initial graph C<5.1, p>.49464, B(.76) diameter inclusion and a central finite exact-g receiver with determinant integral>.0426; original128-bit cover completed2445 cells,0unknown.
+原LP与区间原预算的source/input/run/artifact身份保全，未重算登记；完整帽三Gram仍失败，继续有限SO3与真物质覆盖。
+本轮外目录改动：.github/workflows/larger-6b811939-fixed-shoulder-interval.yml触发原严格全图预算，及larger-6b811939-publish-note.yml的本次普通git发布；原读取与环境退避见HANDOFF/ledger。
