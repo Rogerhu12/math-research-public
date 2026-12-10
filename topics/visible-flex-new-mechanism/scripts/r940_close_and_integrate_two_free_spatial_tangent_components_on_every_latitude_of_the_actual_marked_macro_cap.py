@@ -82,7 +82,7 @@ def radial(y):
 class Spatial(Moving):
     def __init__(self,W,rim,y,n,old,parameters):
         super().__init__(W,rim,y,n)
-        self.set=old.copy();self.pp=parameters.copy();self.ctrl=np.zeros(2*NS);self.cache={}
+        self.set=old.copy();self.pp=parameters.copy();self.ctrl=np.zeros(2*NS);self.cache={};self.canonical_cache={}
         br,bry,bryy,integ=radial(y);self.centers=[integ,br,bry]
         tr=np.stack([np.sin(k*self.u) if j else np.cos(k*self.u) for k,j in MODES],axis=1)
         tu=np.stack([k*np.cos(k*self.u) if j else -k*np.sin(k*self.u) for k,j in MODES],axis=1)
@@ -93,6 +93,7 @@ class Spatial(Moving):
     def oldworld(self,t):
         if t not in self.cache:
             result,stats=super().physical(t,self.pp)
+            self.canonical_cache[t]=result
             self.cache[t]=(raw(self.w,result).reshape(self.base.shape),stats)
         return self.cache[t]
 
@@ -146,7 +147,14 @@ class Spatial(Moving):
             if local>3e-8:raise ValueError(('waist two-jet',local))
         self.data=(Z,g,J,g.Jy(Qy,uy))
         stats=dict(oldstats);stats.update(spatial_closure=err,spatial_jacobian=sv,spatial_seam=local)
-        return normalized(self.w,Z.reshape(-1,6,3)),stats
+        if not np.any(state):
+            return self.canonical_cache[t],stats
+        output=normalized(self.w,Z.reshape(-1,6,3))
+        fixed=np.repeat((self.y>=ETA)|(self.y==0.),len(self.u))
+        output[fixed]=self.canonical_cache[t][fixed]
+        # A physical translation changes only the literal position in either jet convention.
+        output[fixed,0]+=np.repeat(C,len(self.u),axis=0)[fixed]
+        return output,stats
 
     def linear(self,t):
         X,stats=self.physical(t,self.pp);Z,g,J,Jy=self.data;yy,uu=self.Y.shape
@@ -292,6 +300,8 @@ def main(root,aux,out):
     if jerr>1e-5:raise ArithmeticError(('physical full metric JVP failure',jerr))
     B.ctrl=x
     base,_=H.oldworld(1.);H.ctrl=x;test,st=H.physical(1.,p)
+    if not np.array_equal(test,H.canonical_cache[1.]):
+        raise ArithmeticError('zero controls changed the recovered normalized parent jets')
     identity=float(np.max(np.abs(raw(H.w,test).reshape(base.shape)-base)))
     if identity>1e-7:raise ArithmeticError(('zero controls did not reproduce the actual complete cap',identity))
     score,rows=assess_world(H,held,x,True)
