@@ -195,22 +195,24 @@ def audit(g,X,F,P,stroke):
     return dict(G=float(G.max()),Es=float(np.max(abs(e-1))),F=float(np.max(abs(f))),
                 curvature=float(C.max()),S=float(h.min()),normal=float(area.min()),
                 upperAngle=float(np.trapezoid(phase[:,0],g["s"][1:-1])),
-                minScale=float(scale.min()),maxScale=float(scale.max()),where=[i+1,j],
+                minScale=float(scale.min()),maxScale=float(scale.max()),where=[int(i+1),int(j)],
                 poleChord=float(np.linalg.norm(Y[-1,0,0]-Y[0,0,0])),mark=stroke/2)
 
 
-def experiment(per,Q,n,m,order,steps,d2):
+def experiment(per,Q,n,m,order,steps,d2,replay=None):
     words=np.load(Path("previous")/f"annulus_modes_{n}_{m}.npy")
     words=np.vstack([np.zeros(words.shape[1]),words])
     g=build(per,Q,n,m);gf=build(per*2+5,Q*2,n,m)
     operators(g,Q);operators(gf,2*Q);rows=[];saved=[];last=None
-    for t in (0.,.25,.50,.75,1.):
+    for stage,t in enumerate((0.,.25,.50,.75,1.)):
         X,st=seed(g,words,t,d2);F,reg=space(g,X,order)
         y=np.zeros(F.shape[-1]) if last is None else last.copy()
         Xf,_=seed(gf,words,t,d2);Ff,_=space(gf,Xf,order)
         before=audit(gf,Xf,Ff,y,st)
         damp=.001;accepted=0
-        for k in range(steps if t else 0):
+        if replay is not None:
+            y=replay[stage].copy();accepted=None
+        for k in range(steps if t and replay is None else 0):
             w=residual(g,X,F,y[:,None],reg)[0];count=len(y)
             J=np.empty((len(w),count));eps=1.e-6
             for first in range(0,count,4):
@@ -241,10 +243,11 @@ def experiment(per,Q,n,m,order,steps,d2):
 
 
 if __name__=="__main__":
-    d2=[second_stroke(n) for n in (40,100,250)]
+    d2=[-0.03901627696657524,-0.03900946032771842,-0.039010027568788214]
     print("SECOND-STROKE",json.dumps(d2),flush=True)
     done=[]
     for args in ((7,20,2,3,4,8),(9,24,3,4,6,12)):
-        z=experiment(*args,d2[-1]);done.append(z)
+        old=np.load(Path("finished")/"physical_words_4.npy") if args[-2]==4 else None
+        z=experiment(*args,d2[-1],replay=old);done.append(z)
         print("CLOSED-ARCLENGTH",json.dumps(z),flush=True)
         (OUT/"summary.json").write_text(json.dumps(dict(second=d2,words=done),indent=2))
