@@ -9,11 +9,13 @@ $$
 
 ## 最近推进后仍须付的共同非零
 
-R1570 的真实 $a_{22500}$ 参考使载体成为秩零 $E_{144}$，仍保原非平三次槽与同一 $F'_p(0)$。R1571 的完整 Euler 校正已给一个固定代数 Jacobian 对数及唯一系数 $\gamma_p$；真实过收敛微分的 proper CM 投影恰为原标量。R1574 又给固定圆锥、固定模数、原所有 optimal embeddings 及保全部旧状态的 Hecke 递推。这些使输入固定，尚未使对数周期在无穷 $p$ 非零。
+同一个原 $J_m(L)$ 现在已有所有阶数的 native 二次下界和全素 $O_L(m^2)$ 上界，见 R1573；没有再把各素不同子式的估计相乘。主缺口转为二次系数 $C(L)$ 对 $L$ 的统一增长控制。R1575 的固定 $k$ 平均给无界的 $C(L)/\log L$ 必要条件，保 split 素数的 Fan–Pollack 构造进一步给坏素几乎全部时的下界常数 $0.6736\log2$。严格更小的上界足够，但当前单 pole 的局部 $D_p^2$ 及全素支撑还未提供它。需支付首个真实 finite-character 非零层和同一原测度的全局成本；只有有限支撑不能估计重数。
 
-普通方向的 R1572 保完整 $(10,81,1)$ 测试，把同一原一导识别为固定 $V_{144}$ 表示中的真正全局 Taylor 系数。该一维线的 Beilinson–Kato 生成元非零，未知的是几何类的系数。两条 trace 的系数相同，系数变形的 Bockstein 为零；单个 $7$-unit 的 raw Fourier 非零和任何有限局部旧平移均未给最终投影非零。须用实际全局互反或新的不消失输入。
+R1574 的两条完整 toric 旧线已位于同一个固定 $\pi_{144}$，原一导精确等标记 CM 端点间的 Cauchy 积分。各壳所有旧态等分布与完整 primitive Fourier 总能量均已付，且真实 annulus residues 在正比例圆柱上精确有 valuation $-h$。仍缺 native tame $=1$ 的份额及平凡 wild 处的一阶非零。全 tame 总非零、不同辅助素 divisor 的独立性和同一个 Hecke 标量的更多表达均不填此缺口。精确增长排除的是有限树商上 invariant scalar differential；它不排除带固定系数晶体的向量值几何解释。
 
-矩阵方向的 R1573 已付整区间、固定 stride 公因子和整窗全部 Smith 因子的惯性主项。真实短窗的增长秩将多数外素的任意替代输入换成了原 $U/V,U/B$ 值。剩余必须是**同一个**非零子式或同一个整 determinantal ideal 的全素指数与高度严格比较；native 素数可能恰在例外集合，且固定 stride 恢复常数未证明随增长 stride 一致。不能把这些已付局部结论重述为全局矛盾。
+R1572 的同一 ordinary 全级数现已接到真正全局 Robert 类：$z_{\rm Rob}=U\widehat\Theta\kappa$，$U$ 为 augmentation unit；所有 Artin 变量、primitive Euler 和 regulator 比较均在原定义上完成。尚须排除 $\kappa(0)=0$ 或 $\widehat\Theta'_p(0)=0$ 在几乎全部 study primes 发生。非零 Beilinson–Kato 生成元、异号两 trace、另一个 Artin 表示的非零类都不能直接给原几何系数非零。横向配对必须有到原 Selmer 群的实际映射和秩上界。
+
+R1571 的同一固定 Jacobian 对数、全 Euler 校正、proper CM 投影及饱和 Kummer 块继续保留。其 $\log_p$ 实现随 $p$ 变；既有完整 Cartier／Gauss–Manin 计算尚未把原一导零等同为固定代数连接的 p-曲率零。新输入须补这个实际接口，不能重述现成的非原行单位。
 
 ## 命题 I：固定惯性曲线的原中央值
 
