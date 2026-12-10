@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 701,
+  "batch": 702,
   "jobs": [
     {
-      "name": "H080-free-M20-recover-original-directions-for-the-265-and-275-fields",
-      "script": "H080_free_M20_original_base_from_K12_and_six_registered_embeddings_4f20805d.py",
+      "name": "H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks",
+      "script": "H060_free_original_4113_directions_from_verified_seed_and_two_natural_matrices_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_free_M20_original_base_from_K12_and_six_registered_embeddings_4f20805d.json",
+        "{task}/parameters/H060_free_original_4113_directions_from_verified_seed_and_two_natural_matrices_4f20805d.json",
         "--plan-sha256",
-        "147905c7b5f91253bedede0345a6c67de3d231da29d4f263709f32c4d195db2a",
+        "1dd9c2e89d33f0ae42600a197456b823cc58d8a922b727186ae95ed39bda9c0b",
         "--cache",
         "{cache}",
         "--grid-dir",

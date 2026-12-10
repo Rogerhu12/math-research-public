@@ -1,0 +1,16 @@
+{
+  "name": "H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks",
+  "script": "H060_free_original_4113_directions_from_verified_seed_and_two_natural_matrices_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H060_free_original_4113_directions_from_verified_seed_and_two_natural_matrices_4f20805d.json",
+    "--plan-sha256",
+    "1dd9c2e89d33f0ae42600a197456b823cc58d8a922b727186ae95ed39bda9c0b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

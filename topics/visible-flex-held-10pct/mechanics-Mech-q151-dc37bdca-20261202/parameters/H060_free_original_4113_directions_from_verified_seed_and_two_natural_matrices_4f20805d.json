@@ -1,0 +1,79 @@
+{
+  "case": "H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks",
+  "entry": [
+    "scripts/H060_free_original_4113_directions_from_verified_seed_and_two_natural_matrices_4f20805d.py",
+    "4d13c33f335612c47d9ee34b5d0b0c6ec3fef29cc5fd880544acc00e2afbe8d7"
+  ],
+  "radial": [
+    "parameters/H060_F15_radial_frame_matrices_at_the_original_source_registrations_4f20805d.json",
+    "258a69c01a61d4bd4d910fe87e02a603f51889505aac9df2204de44ccebc5496"
+  ],
+  "angular": [
+    "parameters/H060_F15_angular_frame_matrices_at_the_five_original_source_registrations_4f20805d.json",
+    "f52da6ee568d0117df93b27480130067b476f1743aa3324f8117bf18f4bbb005"
+  ],
+  "seed": {
+    "archive": {
+      "run_id": 48238457698,
+      "job_id": 148079356067,
+      "source_commit": "0a525079b7afa9ec5786033477fac1d4853b0159",
+      "archive_id": 16253833476,
+      "archive_name": "q151-extension-48238457698-1-observe-H060-original-seed-matrices-and-runtime-before-reference-validation",
+      "archive_bytes": 12055666,
+      "archive_sha256": "cf40ffb61306f6cc3c1dd4d74d998624badc24ae1ba74b66d88623c18636e75d"
+    },
+    "catalog": {
+      "file": "H060_reference_matrix_recovery.json",
+      "bytes": 2167,
+      "sha256": "db9c1a81b37d56b1c2060d86b5fa4f636f03c0d79c1ed3cc2a0ba8b24d4d2a43"
+    },
+    "request": [
+      "parameters/record_H060_original_seed_matrices_and_loaded_sources_before_reference_validation_4f20805d.json",
+      "29b3743fd845eb2e0eef5ce181356ce0cbf2e2e3f59cfab8e543e3a8155697a7"
+    ]
+  },
+  "producer": [
+    "parameters/continue_H060_F51_with_both_physical_trials_at_the_full_4436_ordered_sum_4f20805d.json",
+    "982c4d9103fd256fd14a1f70139b856b13c34a033e810ccba3943e64f678cb72"
+  ],
+  "metric_reader": [
+    "scripts/H060_apply_recovered_M28_natural_metric_to_current_residuals_4f20805d.py",
+    "f3dac6e4a8ba55d96e0627ae4e781b36c85675737c92d672dd3a73155068c3cf"
+  ],
+  "reference": {
+    "archive": {
+      "run_id": 48561860356,
+      "job_id": 149206149697,
+      "source_commit": "9cb2a83ed1335092497d256f5c24a05c46d602d2",
+      "archive_id": 16412692967,
+      "archive_name": "q151-extension-48561860356-1-H060-M28-reference-at-the-registered-natural-six-control-rows",
+      "archive_bytes": 130928376,
+      "archive_sha256": "3f7f43bad2093e58c709d184d0a2916d7e8852a06bab0c8b97cdacab07807808"
+    },
+    "report": [
+      "results/runs/48561860356/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/output/H060_original_M28_reference_at_matched_control_rows.json",
+      "555e35e2699984abd289b8686d0f41891928db6c72b234512f6877a04691cdf8"
+    ]
+  },
+  "low": [
+    "scripts/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+    "f2803b88a1711348be2f4b8862ea2533becf708f058afe283f740fbbace59b23"
+  ],
+  "freezer": [
+    "scripts/contact_resume_4f20805d.py",
+    "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+  ],
+  "manifest": [
+    "parameters/contact_resume_parents_4f20805d.json",
+    "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+  ],
+  "inputs": [
+    {
+      "path": "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+      "bytes": 35157,
+      "sha256": "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf",
+      "git_blob": "4cab37ead2926ccf2d3dfa681405140ebffc90ec",
+      "commit": "09611e023a599e1bec694642aa3dd982219cc212"
+    }
+  ]
+}
