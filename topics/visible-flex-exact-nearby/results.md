@@ -217,3 +217,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 同一闭角真体在原标量的完整负带几何管内](notes/2026-12-10-e68bc6c3-R634-a-bare-reference-comparison-for-the-closed-physical-middle.md)，全负带对R494原标量，南北归一梯度<.000024419/.000002271，Hessian<.175/.013，全过其数值门。
 
 - **已证明** [R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)，同一闭角体两端各有正则真盘匹配整圈相对谱及六轴全张量，度一支唯一。
+
+- **已证明** [R634 两真接收盘的单一有号线性观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)，两条来向权重给出同谱盘唯一需验的有号量，统一支配两端全张量L²平方的.0125倍。

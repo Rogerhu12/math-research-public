@@ -143,3 +143,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 同一闭角真体在原标量的完整负带几何管内](notes/2026-12-10-e68bc6c3-R634-a-bare-reference-comparison-for-the-closed-physical-middle.md)，负带过管，正翼原标量比较只对试场，真盘仍须全匹配。
 
 [R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)，两张同谱盘各余一条整圈相对相位，两者同时为零才接全闭面。
+
+[R634 两真接收盘的单一有号线性观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)，单一线性观测的真实上界未证，有限点插值不消该量。
