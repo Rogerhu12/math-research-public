@@ -1,0 +1,205 @@
+name: Larger archived source versions and completed original b12 returns
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-archived-versions.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-publication
+  cancel-in-progress: false
+jobs:
+  exact_aliases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+      LARGER_PLAN: 2a243a8457db15abe1c30f6d27024928ff77f934
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+    steps:
+      - name: Verify archival patches and publish the original readouts
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_ALIAS_WORK="$RUNNER_TEMP/larger-exact-source-aliases"
+          mkdir -p "$LARGER_ALIAS_WORK"
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_PLAN" > "$LARGER_ALIAS_WORK/plan.json"
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_ALIAS_WORK/repo"
+          cd "$LARGER_ALIAS_WORK/repo"
+          until git pull --rebase origin main; do sleep 10; done
+          git fetch --quiet --depth=1 --filter=blob:none origin 399122ec09e684825d76d850988b2650ded6e9c2
+          python3 - <<'PY'
+          import base64,datetime,hashlib,json,os,pathlib,posixpath,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(['git',*a])
+          work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
+          raw=(work/'plan.json').read_bytes()
+          plan=json.loads(raw)
+          if plan.get('encoding')=='base64':
+              raw=base64.b64decode(plan['content']);plan=json.loads(raw)
+          assert plan['format']=='archival-unified-source-v1'
+          assert hashlib.sha1(b'blob %d\0'%len(raw)+raw).hexdigest()==os.environ['LARGER_PLAN']
+          prefix='topics/visible-flex-larger-amplitude/'
+          topic=pathlib.Path(prefix)
+          head=git('rev-parse','origin/main').decode().strip()
+          utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('READ_HEAD',head,'READ_UTC',utc,flush=True)
+          print(git('diff',plan['baseline'],'origin/main','--',*plan['rules']).decode(),end='')
+          for p,s in plan['rules'].items():
+              assert git('rev-parse','origin/main:'+p).decode().strip()==s,('RULE_CHANGED',p)
+          stamp={'head':head,'utc':utc,'native_run':os.environ['GITHUB_RUN_ID'],'rules':plan['rules']}
+          import difflib
+          manifest_name='notes/2026-12-10-archived-source-versions.json'
+          if subprocess.run(['git','cat-file','-e','origin/main:'+prefix+manifest_name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+              assert git('rev-parse','origin/main:'+prefix+'scripts/r1511-explicit-outer/recover_original_readout.py').decode().strip()=='4563e443bb673e0efaff8dce4bf44eabb4f39661'
+              (work/'already-published').write_text(head+'\n')
+              print('BATCH_ALREADY_PUBLISHED',head)
+              raise SystemExit
+          selected=plan['selection']
+          note='notes/2026-12-10-r1511-explicit-outer-transfer.md'
+          readout='scripts/r1511-explicit-outer/recover_original_readout.py'
+          admin='notes/2026-12-10-archived-source-versions.md'
+          helper='scripts/restore_archived_versions.py'
+          extra=[manifest_name,note,readout,admin,helper,'log.md','HANDOFF.md','notes/2026-12-10-exact-source-aliases.json']
+          paths=[prefix+s for s in extra+['notes/'+n for n in selected]+['notes/'+n+'.diff' for n in selected]]
+          subprocess.run(['git','sparse-checkout','set','--no-cone','/README.md',*['/'+p for p in paths]],check=True)
+          def total(ref):
+              tree=git('rev-parse','origin/main:'+prefix.rstrip('/')).decode().strip()
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=90) as response:metadata=json.load(response)
+              assert not metadata.get('truncated')
+              entries=[e for e in metadata['tree'] if e['type']=='blob']
+              assert all('size' in e for e in entries)
+              size=sum(e['size'] for e in entries)
+              if ref!='origin/main':
+                  changed=git('diff','--name-only','origin/main',ref,'--',prefix).decode().splitlines()
+                  for path in changed:
+                      for version,sign in [(ref,1),('origin/main',-1)]:
+                          if subprocess.run(['git','cat-file','-e',version+':'+path],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                              size+=sign*int(git('cat-file','-s',version+':'+path))
+              return size
+          before=total('origin/main')
+          alias=json.loads((topic/'notes/2026-12-10-exact-source-aliases.json').read_text())
+          protected={g['canonical'] for g in alias['groups']}|{s for g in alias['groups'] for s in g['aliases']}
+          sources={}
+          records={}
+          for name,(n,h) in selected.items():
+              assert 'notes/'+name not in protected and name.startswith('2026-11-13-exact-resume-') and name.endswith('.py')
+              path=topic/'notes'/name
+              assert path.is_file() and not path.is_symlink()
+              raw=path.read_bytes()
+              assert len(raw)==n<100000 and hashlib.sha1(b'blob %d\0'%n+raw).hexdigest()==h,name
+              if not raw.endswith(b'\n') or b'\r' in raw or b'\0' in raw:continue
+              sources[name]=raw.splitlines(True)
+              records[name]=dict(size=n,blob=h,sha256=hashlib.sha256(raw).hexdigest(),mode='100644')
+          # One ordinary base per family, no patch chains or binary code.
+          bases={}
+          variants={}
+          tokens={n:set(row for row in rows if len(row)>15) for n,rows in sources.items()}
+          for name in sorted(sources,key=lambda n:(-records[n]['size'],n)):
+              rows=sources[name];n=records[name]['size']
+              trials=sorted(bases,key=lambda b:-len(tokens[name]&tokens[b]))[:5]
+              best=(n,None,None)
+              for b in trials:
+                  if len(tokens[name]&tokens[b])<10:continue
+                  diff=b''.join(difflib.diff_bytes(difflib.unified_diff,sources[b],rows,b.encode(),name.encode(),n=3))
+                  if diff and len(diff)<best[0]:best=(len(diff),b,diff)
+              length,b,diff=best
+              if length<.45*n and n-length>4000:
+                  dp=topic/'notes'/(name+'.diff')
+                  assert not dp.exists()
+                  dp.write_bytes(diff)
+                  variants[name]=dict(records[name],base=b,patch_sha256=hashlib.sha256(diff).hexdigest())
+              else:bases[name]=records[name]
+          bases={n:bases[n] for n in sorted({v['base'] for v in variants.values()})}
+          manifest=dict(format=plan['format'],read=stamp,bases=bases,variants=variants)
+          (topic/manifest_name).write_text(json.dumps(manifest,indent=1)+'\n')
+          assert (topic/manifest_name).stat().st_size<100000
+          assert not (topic/helper).exists() and not (topic/readout).exists()
+          (topic/helper).write_text(plan['helper'])
+          dest=work/'restored'
+          subprocess.run(['python3',str(topic/helper),str(dest)],check=True)
+          for name in list(bases)+list(variants):
+              assert (dest/'notes'/name).read_bytes()==(topic/'notes'/name).read_bytes()
+          assert sum(records[n]['size']-(topic/'notes'/(n+'.diff')).stat().st_size for n in variants)>110000
+          for name in variants:(topic/'notes'/name).unlink()
+          print('BATCH_EXACT_VERIFICATION',len(bases),len(variants),flush=True)
+          (topic/admin).write_text("""# Archived source versions: exact restoration
+          
+          Only historical 13 November exact-resume Python variants in notes are factored. For each variant the complete sibling base is still in notes and the original filename plus .diff is a standard readable unified patch against that one base. There are no chains. No model calculation, output reconstruction, remote archive, or historical checkout is needed. The ledger records modes, byte lengths, Git blobs, SHA-256, patch SHA-256 and the pre-change head.
+          
+          From the topic root run python3 scripts/restore_archived_versions.py /tmp/old-notes-scratch with an empty target. Overlay that scratch notes/ on a scratch checkout before invoking a historical consumer of any original path or hash. The publisher did this reconstruction and compared every recovered byte directly to its original before publishing. Bases of the existing relative aliases are excluded. Active computations, their sources, and all original parameter and output records are unchanged.
+          """)
+          (topic/readout).write_text(plan['source'])
+          assert hashlib.sha256((topic/readout).read_bytes()).hexdigest()=='0993fd912bee11f9842ec326b4a508ad32a5d2f429f130574e802f98ada98597'
+          assert git('rev-parse','origin/main:'+prefix+note).decode().strip()=='37540d9bc5862e7c69dd6e785a53d247e9decd78'
+          with (topic/note).open('a') as f:f.write(plan['note'])
+          hp=topic/'HANDOFF.md'
+          ht=hp.read_text()
+          line=next(l for l in ht.splitlines() if l.startswith('Actual sparse clone/pull--rebase '))
+          ht=ht.replace(line,'Actual sparse clone/pull--rebase '+utc.split('T')[0]+' read'+head+' at'+utc.split('T')[1].removesuffix('Z')+',native'+os.environ['GITHUB_RUN_ID']+'. Three README diffs checked against'+plan['baseline']+'. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.',1)
+          start=ht.index(' Both original b10 words')
+          end=ht.index(' R1555 matches',start)
+          ht=ht[:start]+' Original b10 and all six b12 fits complete. After both b12 report failures, readout-only run48497897778/jobs148984635431,148984634976 recovered accepted NPZ fields and all four phases without repeating any fit or IVP. All six fail (seams, jets, Gram). Both jobs read all three rules unchanged at 07:42:13Z@3869244df565f9ac21e301bc94c2d38ea0311e16.'+ht[end:]
+          ht+='\nRoot clone at 15e071a73ab6aa85dcd4a4da900a1ff27db9ae13: disk full, recovered sparse checkout in tmp; all three rule blobs unchanged. Subsequent terminal pull lost transport without receipt. Native read above. [Historical source versions](notes/2026-12-10-archived-source-versions.md): restore all old paths before legacy use. [Preceding H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md).\n'
+          hp.write_text(ht)
+          with (topic/'log.md').open('a') as f:
+              f.write('\n- '+utc+' / Astra-larger-6b811939: all six b12 fits and 24 readouts complete (48492355322,48497897778). Failures survive stable readout. New (2,5) physical core next.\n')
+              f.write('- New native workflow larger-6b811939-archived-versions.yml restores and checks '+str(len(variants))+' notes source variants against '+str(len(bases))+' complete bases; no budget repeated. Three rules unchanged at '+head+'.\n')
+          for p in extra:assert (topic/p).stat().st_size<(10000 if p=='HANDOFF.md' else 100000)
+          subprocess.run(['git','add','-A','--',prefix],check=True)
+          tree=git('write-tree').decode().strip()
+          after=total(tree)
+          print('TOPIC_BEFORE',before,'TOPIC_AFTER',after,flush=True)
+          assert after<=200000000 and before-after>70000
+          (work/'message.txt').write_text('Complete all six original b12 readouts and factor historical exact-resume source variants\n\nVerified plan '+os.environ['LARGER_PLAN']+'\n')
+          PY
+          if test -f "$LARGER_ALIAS_WORK/already-published"; then exit 0; fi
+          git commit --file="$LARGER_ALIAS_WORK/message.txt"
+          if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
+          while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
+            until git pull --rebase origin main; do
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then exit 1; fi
+              sleep 10
+            done
+            python3 - <<'PY'
+          import base64,datetime,json,os,pathlib,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(['git',*a])
+          work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
+          plan=json.loads((work/'plan.json').read_bytes())
+          if plan.get('encoding')=='base64':plan=json.loads(base64.b64decode(plan['content']))
+          head=git('rev-parse','origin/main').decode().strip()
+          utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('REBASE_READ_HEAD',head,'REBASE_READ_UTC',utc,flush=True)
+          print(git('diff',plan['baseline'],'origin/main','--',*plan['rules']).decode(),end='')
+          for p,s in plan['rules'].items():assert git('rev-parse','origin/main:'+p).decode().strip()==s
+          hp=pathlib.Path('topics/visible-flex-larger-amplitude/HANDOFF.md')
+          ht=hp.read_text()
+          line=next(l for l in ht.splitlines() if l.startswith('Actual sparse clone/pull--rebase '))
+          ht=ht.replace(line,'Actual sparse clone/pull--rebase '+utc.split('T')[0]+' read'+head+' at'+utc.split('T')[1].removesuffix('Z')+',native'+os.environ['GITHUB_RUN_ID']+'. Three README diffs checked against'+plan['baseline']+'. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.',1)
+          ht+='\nNative source-version publication'+os.environ['GITHUB_RUN_ID']+' rebase read '+utc+'@'+head+'; all three READMEs unchanged.\n'
+          assert len(ht.encode())<10000
+          hp.write_text(ht)
+          subprocess.run(['git','add','--',str(hp)],check=True)
+          subprocess.run(['git','commit','--amend','--no-edit'],check=True)
+          tree=git('rev-parse','origin/main:topics/visible-flex-larger-amplitude').decode().strip()
+          req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+              headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(req,timeout=90) as r:metadata=json.load(r)
+          assert not metadata.get('truncated')
+          size=sum(e['size'] for e in metadata['tree'] if e['type']=='blob')
+          for name in git('diff','--name-only','origin/main','HEAD','--','topics/visible-flex-larger-amplitude').decode().splitlines():
+              for version,sign in [('HEAD',1),('origin/main',-1)]:
+                  if subprocess.run(['git','cat-file','-e',version+':'+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                      size+=sign*int(git('cat-file','-s',version+':'+name))
+          print('REBASE_TOPIC_BYTES',size);assert size<=200000000
+          PY
+          done
+          printf 'PUBLISHED_HEAD '
+          git rev-parse HEAD
+          git diff-tree --no-commit-id --name-status -r HEAD
