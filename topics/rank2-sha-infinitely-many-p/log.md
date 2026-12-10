@@ -473,3 +473,5 @@
 2026-12-10 14:02:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1605补证：Joint shifted angular means and true minors。固定相容步长上原水平角有平移平方平均及全固定尺寸行列式均值。
 
 2026-12-10 14:02:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：Three fixed translates and exact tame depth。同一中环在三个固定单位平移上的最小赋值精确测出截断到半圈长度的真实一导赋值。
+
+2026-12-10 14:02:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：The full phase in fixed Kloosterman sums。固定Kloosterman和的根单位相位给原普通一导，奇频与二幂筛给任意精度。

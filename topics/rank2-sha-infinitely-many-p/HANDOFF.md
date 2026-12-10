@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4aaab07d327860524468f6f02adbd52eecac1fc3
+最近读过的提交：dfbed052e8ca0ecc038af6d189344fa3d554131b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -88,3 +88,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1607补证：Three fixed translates and exact tame depth
 
 同一中环在三个固定单位平移上的最小赋值精确测出截断到半圈长度的真实一导赋值。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
+
+### R1607补证：The full phase in fixed Kloosterman sums
+
+固定Kloosterman和的根单位相位给原普通一导，奇频与二幂筛给任意精度。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
