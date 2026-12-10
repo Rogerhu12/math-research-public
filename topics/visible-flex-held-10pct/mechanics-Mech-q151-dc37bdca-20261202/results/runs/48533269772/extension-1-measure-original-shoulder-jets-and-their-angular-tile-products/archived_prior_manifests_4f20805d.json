@@ -1,0 +1,8 @@
+{
+  "source_commit": "77e346fc7c9acc4f352762697bee77da81bebecd",
+  "retained_current_manifest": "results/runs/48533269772/extension-1-measure-original-shoulder-jets-and-their-angular-tile-products/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2092,
+  "tracked_directory_before_bytes": 199121282,
+  "registry_sha256": "bab00b5d104268405c9567146ce6a8a27b4402ba7f275e43fb6aa12c5b96b764"
+}
