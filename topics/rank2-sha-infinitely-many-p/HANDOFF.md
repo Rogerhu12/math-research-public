@@ -21,3 +21,9 @@
 选择第三个惯性素数避开前两约化行并控固定socle后，指定89幂阶三非平项在实际Galois包全为简单零；Rankin配对一直到平凡角色皆二阶。仍是固定89的辅助族。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
 
 实际同步：2026-12-10 10:54:40 UTC，Actions run 48529866619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **79d9d18747fd91be37f21d0d8b6e6bbfdf166b37**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1589补证：Exact tame Fourier blocks of the unchanged physical matrices
+
+无整点极时原未改理想在惯性处全尺寸恰为tame Fourier各标量块最小卷积分配的正部，普通同状态充分大代表步长及尺寸也成立；原生仅一块。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
+
+实际同步：2026-12-10 10:54:42 UTC，Actions run 48529866619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **eb2bcc6b5e83aaa13d5feb2e90a479a15cce2c0d**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -315,3 +315,5 @@
 2026-12-10 10:54:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587补证：The actual tame sum of one fixed elliptic function in weight three。原η=ψ²/[α]的BK阶精确读作原W=D²logΛ的S₁/G₁赋值，至少2加原Sha[p]维数。primitive共轭平均深度≤3/2+o(1)，尚不能指定j=1。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:54:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1588补证：Three inert conductors and a true second-order Rankin family。选择第三个惯性素数避开前两约化行并控固定socle后，指定89幂阶三非平项在实际Galois包全为简单零；Rankin配对一直到平凡角色皆二阶。仍是固定89的辅助族。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:54:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589补证：Exact tame Fourier blocks of the unchanged physical matrices。无整点极时原未改理想在惯性处全尺寸恰为tame Fourier各标量块最小卷积分配的正部，普通同状态充分大代表步长及尺寸也成立；原生仅一块。完整源稿已逐字收录正式证明。
