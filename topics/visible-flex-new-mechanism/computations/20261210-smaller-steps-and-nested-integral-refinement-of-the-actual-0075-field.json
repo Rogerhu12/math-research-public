@@ -1,0 +1,47 @@
+{
+  "restored_state": "restored-extended-compact/actual-final-extended-integral.npz",
+  "restored_state_sha256": "3a712f691d56bf9e7379f9d0a36178bdc7e8570206590cc7628a44fdedf290be",
+  "expected_amplitude": "0.075",
+  "artifact_id": 16353389359,
+  "artifact_zip_sha256": "c96da8c235e01496d71e0f739b5dfd1debc39e3b80d89bdd71d6dd58025f2d68",
+  "stages": [
+    {
+      "K": 16,
+      "N": 256,
+      "targets": [
+        "0.076",
+        "0.077",
+        "0.078",
+        "0.079",
+        "0.080"
+      ]
+    },
+    {
+      "K": 20,
+      "N": 288,
+      "targets": [
+        "0.076",
+        "0.077",
+        "0.078",
+        "0.079",
+        "0.080",
+        "0.082",
+        "0.084",
+        "0.086",
+        "0.088",
+        "0.090"
+      ]
+    }
+  ],
+  "construction_tolerance": 1e-9,
+  "corrector_steps": 14,
+  "line_halvings": 23,
+  "qr_cutoffs": [
+    1e-13,
+    1e-11
+  ],
+  "maximum_physical_gauss_defect": 0.003,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "minimum_mantissa_bits": 113,
+  "scope": "Start from the actual accepted portable-decimal 0.075 state. No repeat of 817 baseline, exact zero-padded nested spaces, complete physical QR competes when Newton only admits small fractions."
+}
