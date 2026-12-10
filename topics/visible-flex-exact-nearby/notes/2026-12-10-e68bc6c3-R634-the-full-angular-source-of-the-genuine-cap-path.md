@@ -6,19 +6,19 @@ Here $j$ counts physical modes $3j$, and $Q_J$ denotes both signs of $j\ge J$, w
 
 | First physical order | Raw flat dual | Enhanced flat dual | Raw supremum at .000021 | Enhanced supremum at .000021 |
 |---:|---:|---:|---:|---:|
-| 355 | $3.10001\cdot10^{-7}$ | $6.84614\cdot10^{-6}$ | $1.12025\cdot10^{1}$ | $1.13882\cdot10^{1}$ |
-| 512 | $3.10001\cdot10^{-7}$ | $6.84614\cdot10^{-6}$ | $6.42904\cdot10^{0}$ | $6.56708\cdot10^{0}$ |
-| 709 | $3.10001\cdot10^{-7}$ | $6.84614\cdot10^{-6}$ | $3.20284\cdot10^{0}$ | $3.29153\cdot10^{0}$ |
-| 1065 | $3.10001\cdot10^{-7}$ | $6.84614\cdot10^{-6}$ | $6.76541\cdot10^{-1}$ | $7.40644\cdot10^{-1}$ |
-| 1500 | $3.10001\cdot10^{-7}$ | $6.84614\cdot10^{-6}$ | $8.61766\cdot10^{-2}$ | $9.73564\cdot10^{-2}$ |
-| 2049 | $2.17544\cdot10^{-7}$ | $4.88652\cdot10^{-6}$ | $6.39672\cdot10^{-3}$ | $7.50936\cdot10^{-3}$ |
-| 3072 | $1.29099\cdot10^{-10}$ | $2.74174\cdot10^{-8}$ | $4.58381\cdot10^{-6}$ | $6.31696\cdot10^{-5}$ |
+| 355 | $3.41292\cdot10^{-8}$ | $3.44588\cdot10^{-8}$ | $3.55014\cdot10^{-2}$ | $4.91630\cdot10^{-2}$ |
+| 512 | $3.41064\cdot10^{-8}$ | $3.44359\cdot10^{-8}$ | $3.70213\cdot10^{-2}$ | $5.12677\cdot10^{-2}$ |
+| 709 | $3.40894\cdot10^{-8}$ | $3.44189\cdot10^{-8}$ | $3.83719\cdot10^{-2}$ | $5.31381\cdot10^{-2}$ |
+| 1065 | $3.40716\cdot10^{-8}$ | $3.44012\cdot10^{-8}$ | $4.00596\cdot10^{-2}$ | $5.54752\cdot10^{-2}$ |
+| 1500 | $3.40593\cdot10^{-8}$ | $3.43889\cdot10^{-8}$ | $4.14799\cdot10^{-2}$ | $5.74421\cdot10^{-2}$ |
+| 2049 | $1.11831\cdot10^{-8}$ | $1.15127\cdot10^{-8}$ | $6.39672\cdot10^{-3}$ | $7.50936\cdot10^{-3}$ |
+| 3072 | $1.29099\cdot10^{-10}$ | $4.58684\cdot10^{-10}$ | $4.58381\cdot10^{-6}$ | $6.31696\cdot10^{-5}$ |
 | 4096 | $1.77973\cdot10^{-14}$ | $3.92152\cdot10^{-11}$ | $8.98704\cdot10^{-10}$ | $1.20469\cdot10^{-7}$ |
 | 8192 | $2.43693\cdot10^{-31}$ | $4.86300\cdot10^{-30}$ | $2.98033\cdot10^{-26}$ | $2.98783\cdot10^{-26}$ |
 | 12288 | $1.36019\cdot10^{-48}$ | $3.50458\cdot10^{-47}$ | $3.22982\cdot10^{-43}$ | $3.22982\cdot10^{-43}$ |
 | 24576 | $3.99123\cdot10^{-100}$ | $2.23024\cdot10^{-98}$ | $4.11077\cdot10^{-94}$ | $4.11077\cdot10^{-94}$ |
 
-The strong estimate at 355 leaves a large interval. The price at 24576 is a source estimate for this particular full state. The intervening frequencies retain their own bordered inverse. A projection in transported characteristic coordinates requires its own coordinate substitution and control of leakage into lower orders.
+The entire enhanced density has supremum below .005741 on .000021, and its unrestricted flat dual is below $4.001\,10^{-8}$. The sharp exterior projection starting at 355 has supremum below .0491631 and flat dual below $3.446\,10^{-8}$. The price at 24576 is a source estimate for this particular full state. The intervening frequencies retain their own bordered inverse. A projection in transported characteristic coordinates requires its own coordinate substitution and control of leakage into lower orders.
 
 ## Analytic body and the two actual collars
 
@@ -46,7 +46,7 @@ $$
  \frac{4.01d_f+14.66d_W+4.01(4\,10^{-8})(7.278+d_W)}
       {(.612-d_W)^{3/2}}+3\,10^{-12}.
 $$
-The last term covers the complete frozen column, including its mean, using the full contour ceiling 66. The bound on the real axis is below 1.1 by the real eight-slot bounds of the genuinely joined path. Every row of the computation has $d_W<.137$. These estimates prove analytic continuation of the true rational density in the specified complex domains. [Global analytic coefficient bounds](2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md)
+The last term covers the complete frozen column, including its mean, using the full contour ceiling 66. The real bound is sharpened element by element below. Every row of the computation has $d_W<.137$. These estimates prove analytic continuation of the true rational density in the specified complex domains. [Global analytic coefficient bounds](2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md)
 
 For the exact output of the moving equation use the actual compact radial cutoff $\chi$,
 $$
@@ -80,6 +80,46 @@ $$
 $$
 These follow from Parseval and Cauchy–Schwarz on each sign separately. Minimize over the certified contours for $R,(1+Q)R$, and for $\partial_\theta(X\Pi R)$ also retain the separate .005 route. No orthogonality of the nonlinear factors is assumed. For the raw flat $H^1$ dual one may instead use $\sqrt{24}Be^{-3Js}/\sqrt{1+9J^2}$, since the time interval has length less than 12. The enhanced flat dual also costs less than four times its whole supremum divided by $3J$.
 
-At the lower frequencies use the original unprojected annular weak bound. The base density costs $1.220\,10^{-15}$. Integrating the original first variation along the affine path costs $2.926139\,10^{-7}$ in flat dual units before the two cut terms. At either cut $\gamma'=0$; the full boundary flux is bounded by .25 times the sum of the two coordinate gradient slots of $h$. The complete original real estimates $2.555\,10^{-5},6.596\,10^{-7}$ on the $w^{-2}$ slopes and $w_c^2<.000336$ give less than $2.21\,10^{-9}$ per cut. The flat two-cut trace norm is below 1.26. The exact integral or its separate quadratic remainder below $1.398\,10^{-11}$, the frozen source bounded by $66(1.21\,10^{-14})\sqrt{12}$, and both genuine volume corrections (physical dual below $2.057\,10^{-10}$, at most twice that in flat units) give $\|R\|_{(H^1_{\rm flat})'}<3.1\,10^{-7}$. Projection of the test to any angular band is contractive here. For $E$ a direct real alternative is $\|R\|_{(H^1)'} + [10^{-8}+(6.60\,10^{-7}/.388)\|\Pi\|_{2\to2}]\|R\|_{L^2_{\tau,\theta}}$; the bound 3.82 on this last norm already follows from the real unprojected supremum. The preserved changes of the physical controls, both gauges, phase, true current cuts and negative matching retain their own inputs. This specific spectrum does not give the same analytic width for general sources on a .000021 tube. [Directed reader](r508_physical_material_integral/r634_angular_source_of_the_genuine_join.mjs)
+## The real density, its enhanced output and the lower physical frequencies
 
-Run the linked Node script with the original fiveStrongWidths JSON member from artifact 16355176544 as its only argument. The script fixes the input SHA-256 and checks each slot data column before use.
+The following computation uses the same 4119 material intervals. Its three command-line arguments are the five-width two-field file, the original compressed material geometry and the complete eight-slot specified response. In that order their SHA-256 digests are `7d6a7050494f1fd55352d5d6b6bf6ab11fbea3d3469b2b4d5f2c56e555f91012`, `fa010596c75d6e4fb28e862ee9626a988d7e102b8807f6bfd4534ed38d022bec` and `d7c752bb33a6af11198b558fc1993a228d363768e218bac2d058c57633f33f6e`. The corresponding original inputs are available from runs 48446437750, 48179768720 and 48502800427. Run `node r634_angular_source_of_the_genuine_join.mjs spectrally-weighted-closed-meridian-source.json full-material-coefficient-budgets.json.gz specified-response-all-eight-slots.json` from the material source directory.
+
+At the anchor, write $A=-JC>0,\ T=JM,\ D=-JX$. Each original material row gives $|A|\le A_e,|T|\le E_e,|D|\le D_e$ from its three physical entries Amax, E and D0. These are pointwise envelopes from the physical R539 groups and the actual R607 comparison. In particular D0 is the **raw** $JX$ envelope. The code uses the largest eigenvalue
+$$
+ k_e=(A_e+D_e+\sqrt{(A_e-D_e)^2+4E_e^2})/2
+$$
+of the nonnegative comparison matrix. The complete real gradient multiplier costs at most $k_e<6.196$. The original zero-order multiplier costs $v_e=w_e^2J_e(2K_e+3F_e/W_e)<22.281$. Globally $\int w_A^2d\tau<6.268$; the normalized area in the curvature integral is a distinct measure. For $N_A$ itself, multiply $w_e^2 J_e$ by the actual original peak $F_e$, or in integrated square use $F_e\min(F_e|e|,\int_e\sup_\theta |F_A|)$. The maximum and full $L^2$ prices are below .001517 and .000271. [Original physical coefficient inventory](r508_physical_material_integral/material_terminal_all_radial_recovery.py)
+
+For the specified path with genuine annular sleeves, set $s_e=e^{2|\gamma|}[W_e/(W_e-d_W)]^{3/2}$. This bounds both the ratio $w_\lambda^2J_\lambda/(w_A^2J_A)$ and its reciprocal. If $d_X,d_M,d_C,d_K,d_W$ are the frame-corrected changes, the entire change of density including the frozen column costs
+$$
+ b_e=w_e^2\left\{(s_e-1)J_eF_e+s_e\big[A_e d_X+D_e d_C+2E_e d_M+
+ J_e(d_Xd_C+d_M^2+K_e d_W+d_K(7.2781+d_W))\big]\right\}
+ +66(1.21\,10^{-14}).
+$$
+Add the explicit six sleeve envelopes on cells 0, 1 and 4118 before this evaluation. Square and sum the element $L^2$ bounds for the anchor plus change. The resulting full real $L^2$ norm is below .001791. Their sum in the supremum norm gives the real $M=\|R\|_\infty$ in the table computation. Three lines between this real bound and .0009 gives the smaller $R_s$ at $s=.000021$.
+
+For the complete output at that same $s$, $\|P_{3600}R\|_\infty\le[1+\log(7201)]R_s$. On either horizontal line this follows by integrating $\min(2n+1,\pi/|\theta|)$ for the Dirichlet kernel of order $n$ in the basic threefold angle. Its physical derivative costs another 10800 by Bernstein. Use the complete complementary bound $b_{.0009}N_{.0009}R$ above and sum the associated coefficient series starting at 3601, both undifferentiated and with the physical derivative. Cauchy applied to $X$ on .0009 gives $\|X_\theta\|_{\infty,s}\le\|X\|_{\infty,.0009}/(.0009-s)$. At this width the complete suprema of the raw and enhanced sources are below .004146 and .005741, respectively. For either $R$ or $E$, its exterior in supremum costs at most $2+\log(2J-1)$ times this complete supremum. The frequency table also retains the two-contour exterior estimates.
+
+For the real weak estimate first take the **affine annular path** $v_A+\lambda h$ before adding the three small sleeve contributions. At the anchor the specified original angular pair gives $\|\nabla h\|_2<1.000970\,10^{-8}$. Use the fixed threshold $b=3.243$, the complete local bound $d_e$ for $|\nabla h|$ from both measured first-derivative slots, and the inequality
+$$
+ \|K_A\nabla h\|_2^2\le b^2\|\nabla h\|_2^2+
+ \sum_e |e|(k_e^2-b^2)_+d_e^2.
+$$
+Here $K_A$ in this display denotes the two-by-two gradient coefficient of the anchor variation. Taking the square root gives $3.356769\,10^{-8}$ on the real circle. Price its zero-order coefficient applied to $h$ by $(\sum_e |e|(v_em_{e,0})^2)^{1/2}$. The scalar control terms in the original raw variation are charged on their own supports. On .005 the derivative-test metric term costs $\|\gamma'\|_2/\sqrt{.612}$; for its value term the full bounds from $X,C,M,K,w,W,N_A$, including both metric signs, are inserted in the original first variation. The frozen-column norm 66 is added to the value term. [Complete original variation on unrestricted tests](2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.md)
+
+On a test in $Q_JH^1$ its value norm is reduced by $1/\sqrt{1+9J^2}$. For a .005 analytic coefficient $K$ multiplying the low part $P_{354}h$ or one of its first derivatives, the square-sum on the exterior costs at most
+$\sqrt2e^{-3(J-354).005}\|K\|_{\infty,.005}$ times the corresponding real low norm. For the high part use $Q_{355}h=Q_{355}H$, exact angular orthogonality, and all five measured first-derivative and height bounds. For instance at width $s$ the exterior gradient flux costs
+$\sqrt2e^{-3Js}\|K\|_{\infty,s}\sqrt{6.268}\sqrt{H_1(s)^2+H_2(s)^2}$, with the factor $\sqrt2$ omitted at zero. These bounds follow from the two shifted Parseval identities and apply pointwise to products before integration in time. The three real metric constants use $|\gamma|<3.05\,10^{-13}$, $\|\gamma'\|_2\le24.2(6.844603\,10^{-14})\sqrt{12}+(1.879753\,10^{-8})(7/2048)\sqrt{.0142}$, and $|v_A|<5.1$ on the two contours. All complete exterior prices are intersected with the real unprojected estimates.
+
+The remaining cut linear flux has real angular norm below $2.21\,10^{-9}$ on each end. On the full flat norm the two cut contributions together cost below $5.58\,10^{-9}$. On $Q_J$, either endpoint test has norm below $1.001/\sqrt{3J}$ by the one-dimensional Neumann trace kernel $\coth(\omega L)/\omega$, $\omega=\sqrt{1+9J^2}$; here $L>11$. Add both endpoints. The original Taylor part costs $1.398\,10^{-11}$ plus $2\,10^{-13}$ for its two cut traces. The original unprojected $N_A$ costs $1.220\,10^{-15}$. The two genuine collar corrections from the joining theorem cost $2.057\,10^{-10}$ in the physical dual and at most twice this in the flat dual. On the genuine disks the full scalar density vanishes.
+
+For the enhancement split $R=R_A+\delta R$, using **the exact equality** $\Pi R_A=R_A$. The anchor part of the added compact terms has flat $H^1$ dual below $4.5707\,10^{-14}$ by the original angular multiplier test. On the support of $\chi$ the two new collars vanish. There the complete change has $L^2_\theta$ norm no larger than the above $b_e$. With $x_e=m_{e,7}/.388$ and the true local metric bound $q_e$ for $Q$, the additional weak cost of this change is at most
+$$
+ \left(\sum_{\chi_e}|e|q_e^2 b_e^2\right)^{1/2}
+ +1.00000001\left(\sum_{\chi_e}|e|x_e^2 b_e^2\right)^{1/2}.
+$$
+This addition costs at most $3.295397\,10^{-10}$. The angular derivative acts on the test exactly once. The independent alternative from the original path derivative is $(10^{-8}+\|\Pi\|_{2\to2}6.60\,10^{-7}/.388)(.010735796+66\sqrt{12}(1.21\,10^{-14}))$. This uses the same scalar field and the same compact metric variation on every angular order. The continuous low projection has an additional cancellation for the specified source. Orient $h,\gamma,\delta\kappa$ as the subtractive Newton step. The retained scalar equations of the original five-border system hold on all tests of the form $u(\tau)e_j(\theta)$ with $u$ radially compactly supported and $0\le j\le354$. Before adding the three small sleeve corrections, the scalar first variation on such a test is exactly $DR_A+Q_hR_A+\partial_\theta(X_h\Pi R_A)$. This uses the reanchored frozen column with the same sign as the original scalar row. The two high shapes are in the trial and retain their actual coefficients. The five-border equation implies the identity in the material interior
+$$
+ P_{354}[R_A+DR_A+Q_hR_A+\partial_\theta(X_h\Pi R_A)]=0 .
+$$
+Each term is an $L^2$ density. Thus the signed equality gives equality almost everywhere, including for pairing its interior density with tests having a nonzero end value. For general path parameter the corresponding linear expression is $(1-\lambda)P_{354}R_A$. The Taylor remainder against tests with free cut values costs $1.398\,10^{-11}+2\,10^{-13}$; both true sleeve costs, in the flat norm, total at most $4.114\,10^{-10}$. The added compact terms on $\delta R$ cost at most $3.295397\,10^{-10}$ as above. Consequently the complete low enhanced density costs less than $7.56\,10^{-10}$ in flat dual throughout the path, with the base term $|1-\lambda|\,1.220\,10^{-15}$ included. At the Newton endpoint that base term vanishes. The finite matching map, its physical parameter and phase rows, and the two original prescribed grips have separate conditions. [Directed implementation](r508_physical_material_integral/r634_angular_source_of_the_genuine_join.mjs)
