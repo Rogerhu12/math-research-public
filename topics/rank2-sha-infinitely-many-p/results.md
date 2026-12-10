@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1660（All original lengths from actual Heegner derivatives）**。任意维数下相邻奇偶导数的消失深度至少为原长度尾和；末端类模p非零即逐项取等，初始迹指数等于原p挠维数时自动满足。[完整证明](results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md)。
+
 - **R1659（Finite primaries at every step and the sum of higher lengths）**。旗标每一级迹零簇的通常主部均有限，偶级有两条单因子，其余长度皆偶。可使各级最大偶长度超过二的共计不超过初始指数减原p挠维数。[完整证明](results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md)。
 
 - **R1658（The full original exponent when the cubic is primitive）**。指数二给出维四时旧交替标量与原主部指数的双向等式，原主部无限时三次单位标量逐层生成原可除群。[完整证明](results/R1658-the-full-original-exponent-at-a-primitive-cubic.md)。

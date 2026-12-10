@@ -173,3 +173,5 @@
 2026-12-10 18:14:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：First digit from the marked root vector to the original evaluation。真实标记算子可由双傅里叶反演在原点逐点提取首位；尚缺纯旧标记回归。
 
 2026-12-10 18:14:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1653补证：The normalized primitive and its prime divisors。真质量商为单位；两向切向同时为零时归一原像在固定缩放下整，并限制外素因子。
+
+2026-12-10 18:14:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1660。任意维数下相邻奇偶导数的消失深度至少为原长度尾和；末端类模p非零即逐项取等，初始迹指数等于原p挠维数时自动满足。
