@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：23094982317b36b2e94bd2baaf33cb3301ef06e6。
+最近读过 README 的提交：2cbc56a390f485a66cb6a6befac277d5448f4fa5。
 
 ## 近期已证明
+
+- **R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine**（已证明）：[完整证明](results/R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine.md)。剩余 (2,9) 对的各实际加深素幂乘积 P 满足 P² 整除原分裂分子给出的非零整数。N=(s²+s+1)/3 无正三倍指数时得到 P²|s+1 或每个 p|P 均有 p³|s−1，依真实二扭而定。
 
 - **R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair**（已证明）：[完整证明](results/R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair.md)。固定频率二阶矩给出原旋转每个大于 p^(1/2+δ) 的阶及 CM 分轨（真无穷高度 > A p log(2p)，类数一整点自动）。去掉素因数个数约束；K=k₂=Q(√−3) 整点的秩零 Cardano 对只余 (2,9)。
 
@@ -26,10 +28,8 @@
 
 - **R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking**（已证明）：[完整证明](results/R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking.md)。所有充分大的实际 p、任意分母，每一个指定的平凡特征 p² 新形式在固定附加 2 和 3 幂的原射影挠点域上有真非挠点。实际分量维数被四整除且复共轭迹零；主系列的自对偶分量根号全正。
 
-- **R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole**（已证明）：[完整证明](results/R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole.md)。全部二次范数权 ψ_m 同出一个显式根 Y，真极阶降至 D=(p²−1)/12；中心化后第一项是实 Kloosterman 和，原有理数给出模 b 的整多项式检验。3|D 时覆盖 q≡4,7 mod9 的禁极类。
-
 ## 当前缺口和工作文件
 
-控制唯一剩下的 (2,9) 对的实际分裂因子与负号；在非整点用同一真实极点的权标支持求共同正号投影。
+控制剩余 (2,9) 真实秩零侧的负号与分裂分子立方因子，同时从原极点共同权标强制正号三重积。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
