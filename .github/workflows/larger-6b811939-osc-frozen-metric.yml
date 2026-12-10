@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_relative_arclength_and_disk_poses.py, args: '0', word: arclengthAndPhysicalPose0}
-          - {driver: quarter_screw_relative_arclength_and_disk_poses.py, args: '1', word: arclengthAndPhysicalPose1}
+          - {driver: quarter_screw_exact_circle_metric_binormal_shoulders.py, args: '0', word: exactCircleSpatialNormals0}
+          - {driver: quarter_screw_exact_circle_metric_binormal_shoulders.py, args: '1', word: exactCircleSpatialNormals1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -34,7 +34,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=f0714a159df95f07db10e651c067110b68ab0695
+          base=d910157fb66171c4720d046fc1bf12565b72dd72
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -55,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('72e3afd1c4d3023efd7f4fddd54249f78276a238',6553),('b8a7c437b97d069fb438b53f21ac872deb8d7e05',11375),('de127aa784d6457823307c414fed306cb35e89b5',12636),('571775afda1982037ac81e18593863e7e6ecdb77',8486),('d6147cbc5d095446defeb642dd281b0d590d0683',6721),('2c37fa0daa12f15944e7f31b7c15a028c24409b8',11316)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('72e3afd1c4d3023efd7f4fddd54249f78276a238',6553),('b8a7c437b97d069fb438b53f21ac872deb8d7e05',11375),('de127aa784d6457823307c414fed306cb35e89b5',12636),('571775afda1982037ac81e18593863e7e6ecdb77',8486),('d6147cbc5d095446defeb642dd281b0d590d0683',6721),('2c37fa0daa12f15944e7f31b7c15a028c24409b8',11316),('e2c7292cd033c3582b5a2972fa75b8dd36550d51',8036)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
