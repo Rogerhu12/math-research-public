@@ -21,3 +21,9 @@
 用固定89除点域的Chebotarev–Bombieri–Vinogradov，同时结算多项式多个89d变动指数窗；大公因子侧原全尺寸支撑排除给出准确相对权。仍非整体上界降幂。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
 
 实际同步：2026-12-10 10:00:34 UTC，Actions run 48520409151 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a867bdde7bdfd8dfe3899bb46224d5f1ade021ca**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1585补证：Compatible generators and the ordinary Hermite character at every place
+
+积分归一后得到J/I到分裂主部的规范同构。各窗唯一短代表P_N，cH(P_N)全分母精确、分子余数在模B_N下兼容。复逐项绝对和仅指数增长。尚缺分数部分的额外估计。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
+
+实际同步：2026-12-10 10:05:41 UTC，Actions run 48521334118 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9b982d9b15809075cc2deb632154456d18f8ea59**；相对前次已读提交，根 README 与本课题 README diff 均为空。

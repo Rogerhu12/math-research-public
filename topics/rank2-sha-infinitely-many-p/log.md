@@ -283,3 +283,5 @@
 2026-12-10 10:00:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：The rational filtered lattice and a simultaneous logarithmic reading。真实Ω和connected Euler倒数下二差商无损下降，首项分母精确为B_N M_N。各窗可选单一有理生成元，其H读取在各split分母指数精确为max(0,e_p−v_p(A_p))。仍欠支撑无限。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:00:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586补证：Polynomially many exact index windows for the fixed 89 division field。用固定89除点域的Chebotarev–Bombieri–Vinogradov，同时结算多项式多个89d变动指数窗；大公因子侧原全尺寸支撑排除给出准确相对权。仍非整体上界降幂。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:05:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Compatible generators and the ordinary Hermite character at every place。积分归一后得到J/I到分裂主部的规范同构。各窗唯一短代表P_N，cH(P_N)全分母精确、分子余数在模B_N下兼容。复逐项绝对和仅指数增长。尚缺分数部分的额外估计。完整源稿已逐字收录正式证明。
