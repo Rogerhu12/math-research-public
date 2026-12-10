@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import numpy as np
 from flint import arb,ctx
-from exact_periods import Periods
+from affine_conformal_rows import Periods
 from integrable_rotating_cylinder_world import physical_jets
 from finite_cylindrical_world_cones import shape,shape_derivative,period_data
 from actual_integrable_bent_cylinder_torus_step import (
@@ -23,6 +23,14 @@ class PhysicalParent:
         if prec['parent']!=digest(self.K) or str(data['parent'])!=digest(self.K):
             raise ArithmeticError('incorrect underlying torus for integrated disks')
         self.index=prec['physical_selection']
+        extra=p/'previously_unchecked_true_cylindrical_geometry_at_every_eligible_metric_peak_gain.json'
+        if extra.exists():
+            extra=json.loads(extra.read_text())
+            if extra['raw_parent']!=str(data['parent']) or extra['origin']!=48465574886 or self.index is not None:
+                raise ArithmeticError('wrong physical parent of the independent metric-peak pricing')
+            self.index=extra['physical_selection']
+            if self.index is not None and self.index not in extra['qualified']:
+                raise ArithmeticError('unqualified local physical gain')
         index=0 if self.index is None else self.index
         self.c=data['coefficients'][index]/int(data['denominator'])
         self.endpoint=prec['endpoint_bounds'][index]
