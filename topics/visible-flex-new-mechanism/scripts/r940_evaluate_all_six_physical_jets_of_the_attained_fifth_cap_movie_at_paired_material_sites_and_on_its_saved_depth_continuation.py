@@ -23,7 +23,7 @@ class ScatteredWorld:
         self.p=self.world.d.p
         self.chart=Chart()
         self.material=np.load(unique(root,'actual-regular-complete-material-disk-on-the-selected-cap-worlds.npz'))['chart']
-        self.parent=Patch(root,self.world,self.material,[.031,.38],[.14,.75],[0.,1.])
+        self.parent=Patch(root,self.world,self.material,np.array([0.,.031,.38]),np.array([.14,.75]),[0.,1.])
         self.T=self.parent.M.end
         self.window=tuple(self.parent.window)
         self.centers={}

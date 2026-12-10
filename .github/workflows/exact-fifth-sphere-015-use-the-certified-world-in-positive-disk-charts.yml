@@ -1,4 +1,4 @@
-name: Fit the entire material disk after the genuine cap movie reaches 0.16125
+name: Evaluate the positive full material disk on the true 0.16125 cap movie
 on:
   push:
     paths:
