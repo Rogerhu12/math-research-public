@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking**（已证明）：[完整证明](results/R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking.md)。所有充分大的实际 p、任意分母，每一个指定的平凡特征 p² 新形式在固定附加 2 和 3 幂的原射影挠点域上有真非挠点。实际分量维数被四整除且复共轭迹零；主系列的自对偶分量根号全正。
+
 此前全部已证输入界及各自边界保存在[2026-12-10-gaps-before-minimal_quadratic_shell_and_first_jet.md](notes/2026-12-10-gaps-before-minimal_quadratic_shell_and_first_jet.md)；下方全部全局未付量词和结构缺口原样保留，旧结果不重计。
 
 **R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole**（已证明）：[完整证明](results/R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole.md)。全部二次范数权 ψ_m 同出一个显式根 Y，真极阶降至 D=(p²−1)/12；中心化后第一项是实 Kloosterman 和，原有理数给出模 b 的整多项式检验。3|D 时覆盖 q≡4,7 mod9 的禁极类。
