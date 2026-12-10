@@ -1,0 +1,286 @@
+name: Certify three smooth positive auxiliary Weyl spheres for the complete physical stroke
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-positive-weyl-cap-entire-stroke.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: full-positive-weyl ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["2","2.5","2.875"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 81ae307d0e15b60c6798358b82f7613bd081a68e
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=62b06049c7d04d84b508a3358fdbc5b016ee5d9f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Certify three smooth positive auxiliary Weyl spheres for the complete physical stroke
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Directed geometric certification on one frozen dihedral sphere.
+          The two audit modes cover compact latitudes and the entire polar ray.
+          No numerical outputs are read as initial values or as derivative bounds.
+          """
+          from fractions import Fraction as F
+          from math import comb,factorial
+          import json,os
+          from pathlib import Path
+          from flint import arb,ctx
+          
+          ctx.prec=256
+          A=arb
+          def ar(x):
+              x=F(x);return A(x.numerator)/x.denominator
+          Bf=F("0.5704");B=ar(Bf);L=ar(".2415");e=ar(".332");beta=ar(".12")
+          R=ar(".329"); C=ar("3.025"); diam=ar("3.28")
+          pfs=[F(i) for i in ("1.4375",".546",".502",".565","1")]
+          def finite(x):
+              if isinstance(x,int):x=A(x)
+              if not x.is_finite():raise ValueError("nonfinite enclosure")
+              return x
+          def hi(x):return finite(x).upper()
+          def lo(x):return finite(x).lower()
+          def hull(a,b):return finite(a.union(b))
+          def absolute(x):return hi(abs(x))
+          def square(x):
+              a=lo(abs(x));a=a if a>0 else A(0)
+              return hull(a*a,absolute(x)**2)
+          def add(x,y):
+              return [(x[i] if i<len(x) else 0)+(y[i] if i<len(y) else 0) for i in range(max(len(x),len(y)))]
+          def scale(x,a):return [v*a for v in x]
+          def mul(x,y):
+              o=[F(0)]*(len(x)+len(y)-1)
+              for i,a in enumerate(x):
+                  for j,b in enumerate(y):o[i+j]+=a*b
+              return o
+          def deriv(x):return [i*v for i,v in enumerate(x) if i] or [F(0)]
+          def spatial(x):return mul(deriv(x),[1,0,-1])
+          bern=[F(0)]*5
+          for i,p in enumerate(pfs):
+              for j in range(5-i):bern[i+j]+=p*comb(4,i)*comb(4-i,j)*(-1)**j
+          phi=[F(0)]*12
+          for i,a in enumerate(bern):phi[3+2*i]=a
+          V=add(scale(mul(phi,phi),Bf**2),scale(spatial(phi),-Bf/2))
+          def table(x):
+              y=[sum(v*comb(j,i)*(-1)**i for j,v in enumerate(x) if j>=i) for i in range(len(x))]
+              return list(map(ar,x)),list(map(ar,y))
+          def val(c,t):
+              coeff,x=(c[1],1-t) if t>ar(".5") else (c[0],t)
+              v=A(0)
+              for a in reversed(coeff):v=v*x+a
+              return v
+          polys=[phi,spatial(phi),spatial(spatial(phi))]
+          P=[table(v) for v in polys]
+          PD=[]
+          for v in polys:
+              row=[]
+              for j in range(4):
+                  row.append(table(scale(v,F(1,factorial(j)))))
+                  v=deriv(v)
+              PD.append(row)
+          def phi_val(j,t):
+              mid=t.mid();dx=t-mid;row=PD[j]
+              return val(row[0],mid)+dx*(val(row[1],mid)+dx*(val(row[2],mid)+dx*val(row[3],t)))
+          tabV=table(V)
+          a,b=[F(1)],[F(0)];jet=[]
+          for i in range(7):
+              jet.append((table(a),table(b)))
+              a,b=add(spatial(a),mul(b,V)),add(a,spatial(b))
+          def jd(i,t,g,gp):
+              a,b=jet[i];return val(a,t)*g+val(b,t)*gp
+          
+          def h_at(x,t):
+              # f is even, f(0)=0, f'=t^3 times the Bernstein polynomial.
+              v=x.cosh().log()
+              f=A(0)
+              for i,c in enumerate(bern):
+                  v-=t**(2*i+2)/(2*i+2)
+                  f+=ar(c)*v
+              return (-2*B*f).exp()
+          
+          def march(g,gp,I,x,dx):
+              zero=A(0);t=x.tanh();box=hull(t,(x+dx).tanh());v=val(tabV,box)
+              av=absolute(v)
+              M=(absolute(g)+dx*absolute(gp))/(1-dx*dx*av/2)
+              tau=hull(zero,dx)
+              gc=g+tau*gp+hull(-M*av,M*av)*dx*dx/2
+              if not gc>0:raise ValueError("inverse radius")
+              dc=gp+tau*v*gc
+              zc=I+tau/square(gc)
+              gs=sum(dx**j*jd(j,t,g,gp)/factorial(j) for j in range(5))
+              ds=sum(dx**j*jd(j+1,t,g,gp)/factorial(j) for j in range(5))
+              gs+=dx**5*jd(5,box,gc,dc)/120
+              ds+=dx**5*jd(6,box,gc,dc)/120
+              In=I+dx/g**2-dx**2*gp/g**3+dx**3*(6*square(dc)/gc**4-2*v/gc**2)/6
+              return (finite(gs),finite(ds),finite(In)),(gc,dc,zc,box,hull(x,x+dx))
+          
+          # The coefficients below are ordinary Taylor coefficients in x (derivative / factorial).
+          def product(a,b,n):
+              return [sum(a[i]*b[k-i] for i in range(k+1) if i<len(a) and k-i<len(b)) for k in range(n+1)]
+          
+          
+          def rec(a,n):
+              c=[1/a[0]]
+              for k in range(1,n+1):c.append(-sum(a[i]*c[k-i] for i in range(1,k+1) if i<len(a))/a[0])
+              return c
+          
+          
+          def series(poly,t,n):
+              v=[A(0)]*(n+1)
+              for c in reversed(poly):
+                  v=product(v,t,n);v[0]+=ar(c)
+              return v
+          
+          
+          def shift_series(poly,t,n):
+              coeff=table(poly)[1]
+              tt=[1-t[0]]+[-z for z in t[1:]]
+              ans=[A(0)]*(n+1)
+              for coef in reversed(coeff):
+                  ans=product(ans,tt,n);ans[0]+=coef
+              return ans
+          
+          
+          def variation(g,gp,I,x,h0=None):
+              n=6;t=[x.tanh()]
+              for j in range(n):
+                  v=product(t,t,j)[j];t.append(((1 if j==0 else 0)-v)/(j+1))
+              pot=shift_series(V,t,n);P=shift_series(phi,t,n)
+              P=[B*v for v in P]
+              G=[g,gp]
+              for j in range(n-1):G.append(product(G,pot,j)[j]/((j+2)*(j+1)))
+              r=rec(G,5);h=[h_at(x,t[0]) if h0 is None else h0]
+              for j in range(5):h.append(-2*product(P,h,j)[j]/(j+1))
+              a=product(r,h,4)
+              gu=[(j+1)*G[j+1] for j in range(5)]
+              u=product(gu,r,4)
+              b=[v/L for v in product(h,[x+y/2 for x,y in zip(u,P)],4)]
+              z=[L*I]+[L*v/(j+1) for j,v in enumerate(product(r,r,3))]
+              return [[v*factorial(j) for j,v in enumerate(row[:5])] for row in (r,a,b,z)]
+          
+          
+          # Each decimal control is taken as an exact rational here. The seam jets of
+          # the actual parent are recomputed by directed ODE transport, not read as floats.
+          WIRES={"2":["0.26644939822489044","0.18816728803922572","-0.2972409403954208","0.057618896071177456","-1.107235465694409","0.7925141453576989","-1.3845546937287652","0.4736693863616319","-0.26004976379987077","0.07380663699354277"],"2.5":["1.2532337767520254","-0.1582602895281957","-0.034267981595575626","-0.17635394572247926","-0.4613932442659088","0.2353126994897753","0.07940889639752337","-0.3765151968288608","-0.08218377720070573","0.08711412649243887"],"2.875":["1.2091511831128445","-0.0003768214314233017","-0.0005945543958842239","-0.000568113050982064","-0.00044303618329566375","-0.00040632436858965013","-0.000584795919951799","-0.0005885515702303887","-0.000605738865485377","-0.0006054504230306252"]}
+          def dot(u,v):return sum(a*b for a,b in zip(u,v))
+          def coeffs(idx):
+              X=ar(idx);count=int(F(idx)*8192);step=ar(1)/8192;gx,dx,zz=A(1),A(0),A(0)
+              for i in range(count):
+                  (gx,dx,zz),_=march(gx,dx,zz,step*i,step)
+              rows=variation(gx,dx,zz,X);y=[ar(v) for v in WIRES[idx]]
+              ds=y[0].exp();dss=y[1]
+              allc=[]
+              for i,k in enumerate((1,3,2,0)):
+                  value,d,dd=rows[i][:3];c=(k*value-ds*d)/2
+                  b=(ds*ds*dd+dss*d-k*(k-1)*value+(4*k+2)*c)/8
+                  allc.append([value,c,b]+y[2+2*i:4+2*i])
+              return allc
+          def Hs(co,s):
+              w=1-s*s;v=A(0);d=A(0);dd=A(0)
+              for a in reversed(co):dd=dd*w-2*d;d=d*w-v;v=v*w+a
+              return v,d,dd
+          def quad(s,co,sin,cos,sg):
+              vs=[Hs(row,s) for row in co];v=s*s;sr=s**3
+              def field(k,H):
+                  c,a,b=H
+                  d=(k*s**(k-1)*c if k else 0)+2*s**(k+1)*a
+                  dd=(k*(k-1)*s**(k-2)*c if k>1 else 0)+(4*k+2)*s**k*a+4*s**(k+2)*b
+                  return d,dd
+              (R,Rp,_),(M,Mp,_),(J,Jp,_),(Z,Zp,_)=vs
+              (rp,rpp),(ap,app),(bp,bpp),(zp,zpp)=[field(k,h) for k,h in zip((1,3,2,0),vs)]
+              ep=sg*e
+              U=[rp+ep*ap*cos,-ep*ap*sin/2,zp+ep*bp*cos]
+              V=[-ar('1.5')*ep*v*M*sin,R,-2*ep*s*J*sin]
+              A0=[rpp+ep*app*cos,-ep*app*sin/2,zpp+ep*bpp*cos]
+              B0=[-3*ep*(s*M+sr*Mp)*sin,2*s*Rp,-2*ep*(J+2*v*Jp)*sin]
+              C0=[2*s*Rp+2*ep*sr*Mp*cos,-ep*(3*s*M+sr*Mp)*sin,2*Zp+ep*(-2*J+2*v*Jp)*cos]
+              return [U,V,A0,B0,C0]
+          def curvature_num(s,co,sin,cos,t):
+              p,m=quad(s,co,sin,cos,1),quad(s,co,sin,cos,-1)
+              def ip(i,j):return (1-t)*dot(p[i],p[j])+t*dot(m[i],m[j])
+              E,F,G=ip(0,0),ip(0,1),ip(1,1);D=E*G-F*F
+              def tang(i,j):
+                  a,b=ip(i,0),ip(i,1);x,y=ip(j,0),ip(j,1)
+                  return G*a*x-F*(a*y+b*x)+E*b*y
+              N=D*(ip(2,4)-ip(3,3))-tang(2,4)+tang(3,3)
+              return N,D
+          def roots(n):return [A.pi()*ar(2*j+1)/(2*n) for j in range(n)]
+          def tmat(n,th):
+              return [[ar(1 if k==0 else 2)/n*(k*x).cos() for x in th] for k in range(n)]
+          def dotn(a,b):return sum((v*w for v,w in zip(a,b)),A(0))
+          def fourier(co,nn=61,na=7,nt=4):
+              xs,qs,ts=roots(nn),roots(na),roots(nt)
+              R,Q,T=tmat(nn,xs),tmat(na,qs),tmat(nt,ts)
+              grid=[[[curvature_num((1+x.cos())/2,co,q.sin(),q.cos(),(1+t.cos())/2) for t in ts] for q in qs] for x in xs]
+              result=[]
+              for ff in range(2):
+                  L=[[[dotn(v,[r[ff] for r in cell]) for v in T] for cell in row] for row in grid]
+                  G=[[[dotn(v,[p[j] for p in row]) for j in range(nt)] for v in Q] for row in L]
+                  result.append([[[dotn(v,[p[a][j] for p in G]) for j in range(nt)] for a in range(na)] for v in R])
+              return result
+          def trs(m,n):
+              return [[(k*A.pi()*hull(ar(i),ar(i+1))/n).cos() for k in range(m)] for i in range(n)]
+          def certify(cc,ns,na,nt):
+              R,Q,T=trs(61,ns),trs(7,na),trs(4,nt)
+              worst=A(1000);big=A(0);where=None;ok=0
+              for i,rad in enumerate(R):
+                  pts=[[[dotn(rad,[p[a][j] for p in field]) for j in range(4)] for a in range(7)] for field in cc]
+                  for l,q in enumerate(Q):
+                      ptsq=[[dotn(q,[p[j] for p in row]) for j in range(4)] for row in pts]
+                      for it,theta in enumerate(T):
+                          N,D=(dotn(theta,p) for p in ptsq);d=lo(N)
+                          if d<worst:worst=d;where=(i,l,it)
+                          big=max(big,hi(abs(D)));ok+=int(d>0)
+              return dict(grid=[ns,na,nt],positive=ok,cells=ns*na*nt,minN=str(worst),maxD=str(big),
+                          minK=str(lo(worst/square(big))) if worst>0 else None,where=where)
+          def main():
+              word=os.environ['SCIENCE_INPUT'];co=coeffs(word);cc=fourier(co);rows=[]
+              for mesh in [(128,64,16),(512,128,32),(1024,256,64)]:
+                  r=certify(cc,*mesh);rows.append(r)
+                  print('RIGOROUS_CLOSED_WEYL_AUXILIARY',word,json.dumps(r),flush=True)
+                  Path('closed_weyl_certificate.json').write_text(json.dumps(rows)+'\n')
+                  if r['positive']==r['cells']:break
+          if __name__=='__main__':main()
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install python-flint==0.8.0
+          python -u d4.py
+          sha256sum closed_weyl_certificate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-positive-weyl-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/exact-discrete/
+          retention-days: 90
