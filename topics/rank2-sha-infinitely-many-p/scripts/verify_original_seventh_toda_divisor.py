@@ -4,7 +4,7 @@ import hashlib
 import json
 from functools import lru_cache
 
-from flint import fmpz_poly
+from flint import fmpz_poly, nmod_poly
 
 
 x = fmpz_poly([0, 1])
@@ -92,6 +92,58 @@ def origin_data(poly):
             "constant_valuation": valuation7(reverse[0])}
 
 
+def test_fixed_torsion(orbit_polynomial, prime):
+    """Test whether the prime-to-characteristic 4410-torsion contains the whole orbit."""
+    expanded = [0] * (3 * orbit_polynomial.degree() + 1)
+    for index, coefficient in enumerate(orbit_polynomial):
+        expanded[3 * index] = int(coefficient) % prime
+    modulus = nmod_poly(expanded, prime)
+    if modulus.degree() != len(expanded) - 1:
+        return None
+    variable = nmod_poly([0, 1], prime)
+    z = variable**3
+    cubic = z + 1
+
+    @lru_cache(maxsize=None)
+    def reduced_division(index):
+        if index in (1, 2):
+            return nmod_poly([1], prime)
+        if index == 3:
+            return (3 * variable * (z + 4)) % modulus
+        if index == 4:
+            return (2 * (z**2 + 20 * z - 8)) % modulus
+        half = index // 2
+        if index % 2:
+            left = reduced_division(half + 2) * reduced_division(half)**3
+            right = reduced_division(half - 1) * reduced_division(half + 1)**3
+            if half % 2:
+                right *= 16 * cubic**2
+            else:
+                left *= 16 * cubic**2
+            return (left - right) % modulus
+        return (reduced_division(half) * (
+            reduced_division(half + 2) * reduced_division(half - 1)**2
+            - reduced_division(half - 2) * reduced_division(half + 1)**2
+        )) % modulus
+
+    remainder = (cubic * reduced_division(4410)) % modulus
+    return remainder.is_zero()
+
+
+def orbit_records(target):
+    quotient = primitive(fmpz_poly([int(target[3 * j]) for j in range(106)]))
+    factors = quotient.factor()[1]
+    output = []
+    for factor, exponent in factors:
+        reversed_coeffs = [int(factor[i]) for i in range(factor.degree(), -1, -1)]
+        zeros = next(i for i, value in enumerate(reversed_coeffs) if value % 7)
+        output.append({
+            "degree": factor.degree(), "multiplicity": exponent, "origin_count": zeros,
+            "entire_orbit_killed_by_4410_mod_65537": test_fixed_torsion(factor, 65537),
+        })
+    return sorted(output, key=lambda row: (row["degree"], row["origin_count"]))
+
+
 def main():
     target = toda_seventh()
     primitive_target = primitive(target)
@@ -106,6 +158,7 @@ def main():
     simple_without_torsion49 = primitive(exact_quotient(simple, common))
     records = {
         "target": origin_data(target),
+        "rational_orbits": orbit_records(target),
         "multiplicity_one": origin_data(simple),
         "multiplicity_one_without_49_torsion": origin_data(simple_without_torsion49),
     }
