@@ -1,12 +1,12 @@
 {
   "session": "Astra-new-mechanism-4fe8b2c7-20261202",
-  "operation": "Continue the same authorized session: the actual compact free cylindrical waist and its nonlinear common-metric continuation, the corrected regular-pole whole-cap extension, and the genuinely equal-area thick torus with new physical endpoints.",
-  "native_launch_utc": "2026-12-09 20:11:00 UTC",
+  "operation": "Continue the same authorized session: the complete physical chiral shoulder and polar cap, the actual nonplanar compact waist continuation, and the thick torus with its whole common-metric correction.",
+  "native_launch_utc": "2026-12-10 00:07:00 UTC",
   "every_seconds": 1200,
   "finite_run_minutes": 320,
   "retired_only_after_new_successful_actual_dual_pull": {
-    "run": 48348099835,
-    "trigger": "ef3884a99d6aa03dab461cad3ee055530c426ee0"
+    "run": 48394482149,
+    "trigger": "6b19ff7e787ac0cdc8c700c3a89ddd203b2170f7"
   },
   "sources": {
     "sync": "8ae463c06bf8fdf99efad161607c810b014f2255",

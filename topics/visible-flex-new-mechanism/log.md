@@ -474,3 +474,8 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 ## 2026-12-10 00:04 UTC — root：新单位置硬区与14步外帽的完整物理地址交换
 
 新增topics/visible-flex-new-mechanism/scripts/r940_continue_the_refined_chiral_cap_with_dense_physical_contacts_and_all_guard_metric_derivatives.py（9fd1c28219cd5d34098c2a5d9d36b4db55fb523b）及实际参数、共用.github/workflows/continue-the-refined-chiral-cap-with-dense-physical-contact-exchange.yml，只服务本题。直接恢复新芯6047883f/旧底63ec1ad3/真实外控6c732c59；不重1056种子或14个物步。密几何网覆盖全部新径样条节点、两截止、旧物径节点与真实腰角过渡邻域；两个材网完整角均值的全Gram梯度共同入LP。每个实候选保存，两侧真主率、正流支撑、直径、正面积逐点验收；终末独立材/几何网另换地址并另读整个闭物。只记录当前实际构造进展，尚无完整共同g时间族。根b9484a59/题54ea7190未变。
+
+
+## 2026-12-10 00:07 UTC — root：实际双partial-pull同源接续
+
+在旧48394482149到期前续同一8ae463c0/2470ecfe同步源及共用actual-dual-partial-pull-continuation.yml，320min/20min间隔不改。新run须先真正pull公/私仓及读三README差异并实推同步回执，才可按精确旧run/trigger/path退旧；不新增身份或使用用户令牌。科学源继续运行。QUEUE本会话进行中，根b9484a59/题54ea7190/私根f91824ac已读，变化即读diff。
