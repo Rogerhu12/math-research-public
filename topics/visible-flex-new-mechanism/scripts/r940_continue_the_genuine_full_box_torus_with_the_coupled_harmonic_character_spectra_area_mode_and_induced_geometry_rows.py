@@ -106,9 +106,10 @@ def assemble(p,step_count,reuse):
     new_loop="""    best_peak=before['peak']
     candidates=(('reduced',dx),('full_box',allvars),('half_mix',.5*(dx+allvars)))
     for gain,family,dx in ((a,k,v) for a in (.375,.1875,.09375,.046875,.0234375,.01171875) for k,v in candidates):"""
+    s=replace(s,'raw=dict(**qp_raw,nodes=nodes,direction=dx,','raw=dict(**qp_raw,nodes=nodes,direction=dx,reduced_direction=dx.copy(),')
     s=replace(s,old_loop,new_loop)
     s=replace(s,"if not qp['feasible'] or abs(dx).max()<1e-9:break",
-                "if (family!='full_box' and not qp['feasible']) or abs(dx).max()<1e-9:continue")
+                "if not np.all(np.isfinite(dx)) or abs(dx).max()<1e-9:continue")
     start=s.index('        quick=stats(Y,ts,g,nextls,pre,')
     stop=s.index('        val=stats(Y,ts,g,nextls,test,',start)
     s=s[:start]+"""        quick=stats(Y,ts,g,nextls,pre,qheld,A,Lwide)[0]
@@ -119,7 +120,7 @@ def assemble(p,step_count,reuse):
     key="if k<1 and min(ss)>.3 and arb(end['image_motion'])>0:"
     s=replace(s,key,key[:-1]+" and val['peak']<best_peak:")
     s=replace(s,"world_sha=digest(Y));break",
-                "world_sha=digest(Y),winning_direction_family=family);best_peak=val['peak']")
+                "world_sha=digest(Y),direction=dx.copy(),winning_direction_family=family);best_peak=val['peak']")
     s=replace(s,'info=dict(accepted_history=list(history),',"info=dict(mode_baseline=wave_base,mode_audit=CACHE['audit'],character_spectral_audits=AUDITS,full_physical_box=STATE['box'],accepted_history=list(history),")
     env={**fit.__dict__,**globals(),'prepare':prepare,'Values':Values,'CACHE':seven.CACHE,'full_direction':full_direction,
          'STATE':oldbox.STATE,'correction':rr['correction']}
