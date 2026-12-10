@@ -1,4 +1,4 @@
-name: Reconstruct mixed resonant polar disks and develop their physical full-width continuations
+name: Join two independently developed polar disks across a full determinant-preserving annulus
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  exact_polar_caps:
+  physical_annulus:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -71,18 +71,30 @@ jobs:
           test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mixed_finite_polar_disks.py" > mixed_finite_polar_disks.py
           test "$(git hash-object mixed_finite_polar_disks.py)" = acb26f915603113f302fdc2d7b083a78132f3a88
-          python -m py_compile mixed_finite_polar_disks.py
-      - name: Recover sixteen finite height and Cartesian disk inputs and propagate their complete rim data
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/arclength_positive_caps.py" > arclength_positive_caps.py
+          test "$(git hash-object arclength_positive_caps.py)" = f2f7141de74e7f72b9a61cab2211782f44157110
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/sl2_two_polar_annulus.py" > sl2_two_polar_annulus.py
+          test "$(git hash-object sl2_two_polar_annulus.py)" = d9f31c77f2e708f44dbd79e45a88212d5e954838
+          test "$(wc -c < sl2_two_polar_annulus.py)" -eq 11852
+          python -m py_compile sl2_two_polar_annulus.py
+      - name: Recover the original fitted cap inputs
+        uses: actions/download-artifact@v4
+        with:
+          name: sp-two-resonance-actual-polar-disks
+          run-id: 48577440909
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/polar_inputs
+      - name: Fit the two independent whole bodies and audit intermediate times
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python mixed_finite_polar_disks.py
+          python sl2_two_polar_annulus.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-two-resonance-actual-polar-disks
-          path: ${{ runner.temp }}/mixed_caps_native
+          name: sp-sl2-two-disks-physical-annulus
+          path: ${{ runner.temp }}/sl2_annulus_native
           if-no-files-found: error
