@@ -15,3 +15,9 @@
 原C,V各加法筒恰为反向单一射线的原截面代数值乘η^h/ā^h，所有复嵌入平方根界，研究位各层最多90个非单位。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 实际同步：2026-12-10 11:40:56 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **049e7618339b345e60f6759e7801e03d5cba12ed**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1594：Successive Hasse coordinates of the actual ordinary section
+
+第p^(N−1)阶单个归一Hasse导数精确生成p^N阶非分离对偶的可分除点域，原截面芽模p超越，有限精度由真除法函数控制。[完整证明](results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md)。
+
+实际同步：2026-12-10 11:40:59 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3201dc5f8e78eddddd09c7ceb64d9cf2cf540934**；相对前次已读提交，根 README 与本课题 README diff 均为空。

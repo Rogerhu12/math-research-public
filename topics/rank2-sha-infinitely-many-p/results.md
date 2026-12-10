@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1594（Successive Hasse coordinates of the actual ordinary section）**。第p^(N−1)阶单个归一Hasse导数精确生成p^N阶非分离对偶的可分除点域，原截面芽模p超越，有限精度由真除法函数控制。[完整证明](results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md)。
+
 - **R1593（The exact opposite-ray transform of all ordinary cylinders）**。原C,V各加法筒恰为反向单一射线的原截面代数值乘η^h/ā^h，所有复嵌入平方根界，研究位各层最多90个非单位。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 - **R1592（Sublinear bounds for the whole residual Selmer rank）**。在一列无界普通研究素数上，原Sel_p维数乘loglog p/p的下极限至多e^(−γ)/2。包含通常Sha可除贡献，未给绝对常数。[完整证明](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md)。
