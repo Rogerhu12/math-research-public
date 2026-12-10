@@ -472,3 +472,7 @@ R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三R
 ## Batch 631 — 原上极六行与自然矩阵共同子块
 
 [原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)。[方法](notes/H060_two_thickness_matrix_inputs_and_polar_moment_method_4f20805d.md)。只读历史0.8 mm M20实档16265353627和574重建0.6 mm M28实档16307489998；原0.6 mm历史M28仍未取回。低阶矩只用于原上极正权估计，不作新增验收门。另接收607 run48473397361/job148903013558物理ZIP16386897924，Step7 failure，10–12成功。原13步和952/2218块后的实际进展待原c8964ade…全核。
+
+## Batch 632 — 657 的三次实测割线与历史进度复原
+
+[原始数值和来源](notes/batch632_H080_local_curvature_and_closed_progress_registry_4f20805d.json)。622 的 i49–51 实际全步 sᵀy 均为正；与 627 方向资料合看，七个单位曲率最大/最小=1.0011641。8.9202e−7 只是假定满足条件的半径示例（652 维坐标），不是新步或接触力。R65 双仓拉取、631 两 job 身份已登记。

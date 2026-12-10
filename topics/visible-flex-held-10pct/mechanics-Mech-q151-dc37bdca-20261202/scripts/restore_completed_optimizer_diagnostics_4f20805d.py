@@ -152,4 +152,6 @@ if __name__ == "__main__":
             print(json.dumps(restore_readback_outputs(), sort_keys=True))
             from restore_historical_readback_outputs_capacity_bbfb86ff_4f20805d import restore as restore_older_readbacks
             print(json.dumps(restore_older_readbacks(), sort_keys=True))
+            from restore_historical_progress_logs_capacity_c42c15de_4f20805d import restore as restore_older_progress
+            print(json.dumps(restore_older_progress(), sort_keys=True))
             main()

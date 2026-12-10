@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。630已主线 `7b63eef781b0b870a25da004dba49c1916672256`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。631已主线 `02f58c235c7c6ec2381ec5c0c998e8aa72473f74`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 [624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6 624已完整核615至151块；返310°恢复620实档，首个短步按原真实物理点算完。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
@@ -40,7 +40,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。630六姿态行新上估.0000466368，旧4113列仍未核；[原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)登记两实档诊断。[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。628物理不改，后读回使用562ad49c…与292850d2…模板。
 
-**两H4。** 621历史实测预测通过读回；623测12组正定块近似，末点40/16模型预测5.496e−5，无新材料试点；原相位复指数缓存未绑。 601正式终态均Step7 failure、10–12success；原guard TimeoutError，保留接受场/未完材料。fixed ZIP16376315664/9605849 B/48cacb6c…，soft16375387015/3419838 B/bf4cfd74…；原source a7244fe5…。617 run48495121243 两原pure均成功，固定6c9c5df9…整核54137 B/c12ff9e0…、85750 B/77b35342…、73438 B/6538f59c…、29288 B/85fc1060…。619只接原未完试点；固定用92ff，软指同一psi网格复用原三角函数表，未测提速。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
+**两H4。** 617 run48495121243已核601两原档；619只接原未完试点，固定用92ff，软指复用原三角函数表。623正定块只做模型比较。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
 
 **两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。629 run48511871437接当前试点，不改270°及604控制峰。
 
@@ -50,7 +50,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 **返310°。** 620 run48500080169/job148991988513已核，28479 B/4440d095…同点观测，ZIP16382730828/34140488 B/a0912e34…。M24原始A/W/H0与75输入件复用，原已知3563列可实测；36pressure四块raw均不同，不支持旧尺度。624先用原13步、原x/d、未完1172块算完原短步，后续新W仅为优化，旧36留空。不得重算M24。末3列保持原G5/2048 Gram。[原检查](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)。
 
-628核627五组，移位控制步长；H4固定正定块方向源码及读回未绑，不得应用于已有方向。
+631 run48516460140读607及H6共矩阵。632固定c42c15de…早期26份进度，净省594304 B。657三实测割线续法未绑。628核627五组，移位控制步长；H4固定正定块方向源码及读回未绑，不得应用于已有方向。
 
 ## 下一步
 
@@ -60,7 +60,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 规则与容量
 
-R64 run48435283307/attempt14/job149013288530：双pull08:38:27.259696/08:38:35.857329 UTC。三README同；固定6f5731ee…的1548 B/06cce699…整核。R65约09:18:27请求，实拉截止09:38:27。
+R65 48435283307/15/job149046368053：双pull09:36:19/23 UTC，三README不变。R66拟10:06:19，实拉截止10:36:19。[原始数值和来源](notes/batch632_H080_local_curvature_and_closed_progress_registry_4f20805d.json)
 
 [628实签](notes/batch628_H060_verified_parent_and_H080_matrix_observations_4f20805d.json)。615将四个本会话tar从当前树移至固定374ddd历史读取，总2898788 B，源码接线后净省2893849 B。每档固定path/size/Gitblob，显式fetch一次后整字节BytesIO；原CSV逐成员SHA256、路径/类型、seen及原子恢复逐字保留，不生成或暂存新tar。消费者仅一import/一入口替换；源代码及其逆改根已核，615 H6原恢复步骤已过。619另将30个历史读回整件固定在39cd8ae5…，Step6在消费前按原签名全复原。
 

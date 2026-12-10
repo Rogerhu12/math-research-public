@@ -1,0 +1,233 @@
+{
+  "schema": "q151-sync657-three-measured-total-secants-retrospective-v1",
+  "role": "Historical scalar arithmetic only. The recorded i=52 direction is ineligible for changes. No proposal or decision is created.",
+  "source_622": {
+    "ref": "49cd6d12a93580d7609dfaabc0b28cf28d956c10",
+    "pages": [
+      [
+        "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_accepted_001.json",
+        4601,
+        "512c6b3869e800d7ab2c39e88b3764765d99e53bd3dad47da31a53901b6d0e8c",
+        "f1bda2ccee0481ef997f9f526d9afff3f87159a8"
+      ],
+      [
+        "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_directions_001.json",
+        39896,
+        "8ccbea5d54a9a340639835f6fb23edd4b2adc301322deec5f68fd30041c595b4",
+        "8f62ffe314ada3f7aabe3878ecc4c83a8ba467ef"
+      ],
+      [
+        "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_decisions_001.json",
+        14567,
+        "cdf59077f2daf2bc4006f278755f81f90812c2aa939d874d7196cecb7b601e51",
+        "621bda80f2c538c39d83779f604854d7af7dd026"
+      ]
+    ],
+    "physical_archive": {
+      "archive_bytes": 113818650,
+      "archive_id": 16374860089,
+      "archive_name": "q151-extension-48449894208-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+      "archive_sha256": "a63a97e1fb8f6704fc56f3b5d7e8eeab59b6d8b323aea6f80c88dd0d4c819390",
+      "job_id": 148823173966,
+      "run_id": 48449894208,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455"
+    }
+  },
+  "source_627": {
+    "ref": "dd49f3c81ed64f075e6c8daecb956f71e2bce1ff",
+    "observation": [
+      "results/runs/48508920872/extension-1-inspect-H080-sync657-saved-652-models-and-W-step-scale/output/H080_sync657_actual_622_saved_models_and_same_ray_comparison.json",
+      39206,
+      "96234785d0e7c067ec0d64776e2fe43576bb57d8e96cdf9a8e2dcc6a62a41285",
+      "791b561f6dbcffa42ff8f1cfa2a83c6586d567a0"
+    ]
+  },
+  "feedback": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    1299,
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd",
+    "0c18fd0eac568f8a189d0d49ff7aa1c073c292bd"
+  ],
+  "units": "sTy and model curvature for a full step: N mm. Norms in the 652 allowed coordinates, not displacements.",
+  "calculation": [
+    "accepted.members[].actual.new_total_curvature = float(s @ y) where s = alpha * delta and y = g_trial - g_parent. alpha=1 at i=49,50,51.",
+    "directions.members[].model: n=norm, a=slope_Nmm, c=curvature_Nmm; decisions.members[].actual supplies accepted=true and model_prediction.ratio.",
+    "Measured rate t/n^2, t=sTy; model rate c/n^2. Quadratic minimizing norm estimate -a*n/t. No step with that norm was measured.",
+    "i+1 common gradient norm N from 627; u=-(a_i+t_i)/(n_i*N), v=-a_(i+1)/(n_(i+1)*N). Distance estimate sqrt(2-2u)+sqrt(2-2v) via the common negative gradient.",
+    "All-pairs historical cosine estimate: 1-(sum of the three adjacent distance estimates)^2/2. This uses rounded scalars, not certified lower bounds or the six direct vector cosines required for new initialization.",
+    "Illustrative radius if all selection checks hold: min(maximum_radius, 4096*R, sqrt(R*min(-a*n/t))). Only a future first unstored direction can qualify after fresh checks on its own three immediately preceding signed updates."
+  ],
+  "directions": [
+    {
+      "i": 49,
+      "source": [
+        "saved_basis_positive32_epoch/surface_search/49/direction.npz",
+        19148,
+        "7e7b413a8c9f5fe7871259232e324c247302fe4d1727dbb55e95852e4f599f56"
+      ],
+      "step": "7680d803e8f64cec0defb738381c94e7f462b15d8aa248f1a25fbc3a6c5a484d",
+      "g": "9d2a8c572c21ece409fd8107bccae3c8fbf0ac43f03da02f63b481d13d3c4b40",
+      "norm": 9.882931675342887e-11,
+      "radius": 1e-8,
+      "slope_Nmm": -3.3563023265639423e-12,
+      "model_curvature_Nmm": 4.172666918062461e-18,
+      "model_rate": 427.21071105346806,
+      "g_norm": 0.03396059425302919,
+      "measured": {
+        "source": [
+          "saved_basis_positive32_epoch/accepted_updates/49.json",
+          978,
+          "f00dabe53583c0c239b4e7c039f4484e38ecb3559e8779fc363049f3d4745526"
+        ],
+        "signed_pair_NPZ": [
+          "new_total_pairs/d88c9e17d085ed962ec7fd48b2a90c1c27da9d5963ec6252ca0acf879dbc7d5c.npz",
+          32541,
+          "d88c9e17d085ed962ec7fd48b2a90c1c27da9d5963ec6252ca0acf879dbc7d5c"
+        ],
+        "decision": [
+          "saved_basis_positive32_epoch/surface_search/49/decision_0x1.0000000000000p+0.json",
+          3441,
+          "b5de66c08b41f161fc7c7e4851a5ed3c9077cc07c02af487529d9cbb68efb427"
+        ],
+        "alpha": 1,
+        "paired_rho": 0.99999638805534,
+        "sTy_Nmm": 4.168674344192409e-18,
+        "rate": 426.8019388328591,
+        "rate_over_model": 0.9990431601782619,
+        "extrapolated_minimum_norm": 0.00007956991560503342
+      }
+    },
+    {
+      "i": 50,
+      "source": [
+        "saved_basis_positive32_epoch/surface_search/50/direction.npz",
+        19079,
+        "203771e57b712e3f7656548851bc97de795c01c44ed8868318a670a08311ab9a"
+      ],
+      "step": "50e44193f3acbd31054112b3c0f639a3ea9a754df0884e26ab9e2d80c76c6e0d",
+      "g": "7380e5fc2cadb62de2168c1aa8a4e0a4778a51f1a60454e7c648091a8999ca54",
+      "norm": 9.882917632171106e-11,
+      "radius": 1e-8,
+      "slope_Nmm": -3.356293388748774e-12,
+      "model_curvature_Nmm": 4.1678032975618205e-18,
+      "model_rate": 426.7139710293367,
+      "g_norm": 0.03396057958425029,
+      "measured": {
+        "source": [
+          "saved_basis_positive32_epoch/accepted_updates/50.json",
+          978,
+          "306a89f18f759c4b015f8216c5495e53872ce6be0e06a2ad56de560c783d4b19"
+        ],
+        "signed_pair_NPZ": [
+          "new_total_pairs/f45b32ccb42bf2ec30abd917ac1b5edf738f1f2b72bb9e9d6ef52612d61072fb.npz",
+          32554,
+          "f45b32ccb42bf2ec30abd917ac1b5edf738f1f2b72bb9e9d6ef52612d61072fb"
+        ],
+        "decision": [
+          "saved_basis_positive32_epoch/surface_search/50/decision_0x1.0000000000000p+0.json",
+          3440,
+          "d09d5a6315404834b4dcfbe9de12804a254bc4b1484dc557b8047851bfab919c"
+        ],
+        "alpha": 1,
+        "paired_rho": 0.99999679998455,
+        "sTy_Nmm": 4.168637851948206e-18,
+        "rate": 426.79941556470203,
+        "rate_over_model": 1.000200238429408,
+        "extrapolated_minimum_norm": 0.00007957028719801756
+      }
+    },
+    {
+      "i": 51,
+      "source": [
+        "saved_basis_positive32_epoch/surface_search/51/direction.npz",
+        19111,
+        "c0a04d8dcd4c3d27b61170c089727c71c0d36f2a998c04cc1130bec8e2cddba8"
+      ],
+      "step": "c984d962565bbc68f32dde4fbab78cd7822096fb91864fe56a5e6983811fcf12",
+      "g": "1d524ed4e53ffc6694f610221de6afb9df41066e39a1f3a7cc5d78051828c164",
+      "norm": 9.882908945860908e-11,
+      "radius": 1e-8,
+      "slope_Nmm": -3.3562862701935082e-12,
+      "model_curvature_Nmm": 4.1684596798397085e-18,
+      "model_rate": 426.78192390963073,
+      "g_norm": 0.03396050989424015,
+      "measured": {
+        "source": [
+          "saved_basis_positive32_epoch/accepted_updates/51.json",
+          979,
+          "85d33219b66170add91665698468402dd481378f3ba2588b1b21c77ba74da75f"
+        ],
+        "signed_pair_NPZ": [
+          "new_total_pairs/6ec1a62f05541f0386c378285ca8b8db517525773c0f5b9d00620fdd19261806.npz",
+          32566,
+          "6ec1a62f05541f0386c378285ca8b8db517525773c0f5b9d00620fdd19261806"
+        ],
+        "decision": [
+          "saved_basis_positive32_epoch/surface_search/51/decision_0x1.0000000000000p+0.json",
+          3443,
+          "25e068a4d3866773fdb3f3b7c2faa8b301e86cd3a3062e3480b00b26bd94fade"
+        ],
+        "alpha": 1,
+        "paired_rho": 0.9999983135022865,
+        "sTy_Nmm": 4.1683918126930124e-18,
+        "rate": 426.77497542657903,
+        "rate_over_model": 0.9999837188909313,
+        "extrapolated_minimum_norm": 0.00007957474511767642
+      }
+    },
+    {
+      "i": 52,
+      "source": [
+        "saved_basis_positive32_epoch/surface_search/52/direction.npz",
+        19172,
+        "e8c6af428b2ad86a12cf8309a5ecbf586b5ff81c82f6c6904724991c01a8ea7c"
+      ],
+      "step": "dc75e8c38f72b64205e0e26877029a70679662682cf6d71e5576ae100aca9d2e",
+      "g": "fb89febfbdc2b29952be532043fdffcbe7a7b9b990300e2131ce1d539fc2d610",
+      "norm": 9.882893065293372e-11,
+      "radius": 1e-8,
+      "slope_Nmm": -3.356276708684516e-12,
+      "model_curvature_Nmm": 4.167945734891864e-18,
+      "model_rate": 426.73067577562915,
+      "g_norm": 0.03396046771624006,
+      "measured": null
+    }
+  ],
+  "adjacent": [
+    {
+      "i": 49,
+      "j": 50,
+      "old_to_common_negative_gradient": 0.9999991898901787,
+      "new_to_common_negative_gradient": 0.9999991898895355,
+      "triangle_length_estimate": 0.002545757479278046
+    },
+    {
+      "i": 50,
+      "j": 51,
+      "old_to_common_negative_gradient": 0.9999999999397697,
+      "new_to_common_negative_gradient": 0.9999999999391203,
+      "triangle_length_estimate": 0.00002200991959596969
+    },
+    {
+      "i": 51,
+      "j": 52,
+      "old_to_common_negative_gradient": 0.9999999999455352,
+      "new_to_common_negative_gradient": 0.9999999999448891,
+      "triangle_length_estimate": 0.000020935589725950814
+    }
+  ],
+  "historical_only": {
+    "cosine_estimate": 0.9999966493084184,
+    "quality_ratios": [
+      0.99999638805534,
+      0.99999679998455,
+      0.9999983135022865
+    ],
+    "seven_curvature_ratio": 1.0011641053676614,
+    "shortest_extrapolated_minimum_norm": 0.00007956991560503342,
+    "retained_radius": 1e-8,
+    "illustrative_radius_if_eligible": 8.920197060885675e-7,
+    "six_direct_cosines": null,
+    "actual_new_direction": null
+  }
+}

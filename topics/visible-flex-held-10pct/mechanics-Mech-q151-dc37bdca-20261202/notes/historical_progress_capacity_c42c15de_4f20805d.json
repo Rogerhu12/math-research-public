@@ -1,0 +1,54 @@
+{
+  "schema": "q151-closed-historical-progress-logs-retirement-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "c42c15dee473003d565409d3a5aa50b96cfa6454",
+  "scope": "历史求解进度原文归档；仅本会话早期的 progress.json，依原路径恢复。未改 point_result.json、corrector_resume_cache.json、实际曲线、图、终值、当前接触输入或前会话文件。",
+  "status_tally": {
+    "G3_assessed": {
+      "files": 8,
+      "bytes": 116479
+    },
+    "G3_iteration_budget": {
+      "files": 17,
+      "bytes": 510141
+    },
+    "correcting": {
+      "files": 1,
+      "bytes": 21493
+    }
+  },
+  "original_files": 26,
+  "original_bytes": 648113,
+  "pointer_bytes": 17137,
+  "registry": {
+    "path": "results/source_receipts/historical_progress_logs_capacity_c42c15de_4f20805d.json",
+    "bytes": 16429,
+    "sha256": "afe0cefa22d073501e31791db023addf8ad93e40dd9486adcd69b67b126241d4",
+    "git_blob": "e14e1b85d153ccfb075e7fc064c5f22fb19cacd8"
+  },
+  "helper": {
+    "path": "scripts/restore_historical_progress_logs_capacity_c42c15de_4f20805d.py",
+    "bytes": 17034,
+    "sha256": "f01eafe926b714e9cbfba62938b1ec7634ee419ae615ab05a8be1a4c51ffb2ef",
+    "git_blob": "5795aed9b3c1780e74a5fd8848b56438c72d140c"
+  },
+  "selection_checks": "所有正文以 UTF-8 整件核对字节、Git blob 和 SHA-256，固定 Git 树模式 100644。读取键名和进度状态；8 份 G3_assessed 进度均与单独的 point_result.json 并列且仅在 cycle_005、cycle_006，另外 18 份预算暂停或校正中的日志均与 corrector_resume_cache.json 并列。未取无同目录旁证者、井鞍 section、旧恢复器直接供体及已归档路径。",
+  "restore_checks": "在原消费者前先验证所有位置均为签名原文或本表精确指针；从固定提交核全树对应 mode/path/blob，再核缺少的整件字节、SHA-256、Git blob 与 UTF-8，全部暂存、再预检并逐件原子复原，末次全核。混合状态可重入，未知内容不覆盖。",
+  "predecessor": {
+    "path": "scripts/restore_historical_readback_outputs_capacity_bbfb86ff_4f20805d.py",
+    "sha256": "ab8688394d93ab5e881f10cd82eaef56e811995a0f9b35a3f8fe3d720d43eed3",
+    "changes": "仅登记表、身份常量、说明、封闭目录及 /progress.json 限制；机械逆改逐字还原，classify 至文件末尾完全相同。"
+  },
+  "integration": {
+    "caller": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+    "after": "restore_older_readbacks() output, before main()",
+    "hook": "            from restore_historical_progress_logs_capacity_c42c15de_4f20805d import restore as restore_older_progress\n            print(json.dumps(restore_older_progress(), sort_keys=True))\n",
+    "proposed_caller_bytes": 190
+  },
+  "net_bytes_excluding_caller": 594494,
+  "net_bytes_with_proposed_caller": 594304,
+  "python_runtime_test_in_this_preparation": false,
+  "new_equilibria": 0,
+  "new_integrations": 0,
+  "acceptance_thresholds_changed": false
+}

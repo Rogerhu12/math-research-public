@@ -361,3 +361,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 631 — 原上极六行与自然矩阵共同子块
 
 [原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)。先核两整档和24+33个实际矩阵块，单独比较2952、2967两子块，在前六行核内另测2961维能量比及回代误差。极片16圈，用m0读数计算k=0…6各阶矩和数值敏感性，零次作后备。归档实收前不填任何估计值。H2按原607读回模板只填实际archive、expected_execution、solver_step，101795 B的原run.json仅取Git元数据，原两层读取器均支持original_manifest=null，核外层job和内层实际数值生产者。不由缓存命中次数推断提速。
+
+## Batch 632 — 657 的三次实测割线与历史进度复原
+
+[原始数值和来源](notes/batch632_H080_local_curvature_and_closed_progress_registry_4f20805d.json)。按所列 622 三页及 627 记录复算 −坡度×步长/实际 sᵀy，取三者最小。625 原档读回前禁止绑定；未来首个未存方向才可按实测六余弦、曲率及原接受史判别。历史进度按 c42c15de… 表在原入口前原子还原；26 件原字节、指针和入口见索引。
