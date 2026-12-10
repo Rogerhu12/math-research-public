@@ -35,7 +35,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## C exact jet extension
 
-第五球114真初 $g_*$，$2.05084207789<D_0<2.06212707232$。全宏柱及双窄领管/三Gram $<1.934·10^{-16}$，终腰双宏 $>.637142/.302031$。固定初物的整帽实际到 $.17071493594$，独网谱 $.05984240$/焦 $.99992009$；全腰192标新增(4,92)终法向须长2.855451、初短弦图条件上界2.812297，待该路逐点有向封口。另初物的 $.17058$ 端独网焦1.002623，原解保留，48532675464修整末段。外帽全时共同g未成。[整帽宏腰](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)，[物场实收](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
+第五球114真初 $g_*$，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标68真弦有向排共g，任共同靶也 $\epsilon>.01520826875$。已换真终腰，定周长、短椭圆双倾$.3$、圆盘$.225$，严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$；192标全表、24个内点的必要窗有限过。旧已达 $.17071493594$ 的整帽需与新终腰补齐连续共g和管。另初物一真Hessian步的29时焦含移动峰$.997840$、谱$.058717$；普通足原差商异常待真积分。[实际回执](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)，[另一实体](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
