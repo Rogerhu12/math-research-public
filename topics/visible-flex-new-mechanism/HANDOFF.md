@@ -35,7 +35,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 ## C exact jet extension
 
-第五球定周长后冻结真实 $g_*=F_0^*e$；初reach>.24828443、D<2.078080000034，末腰双标/像下界.637142/.294055。真实.15物27步后已严排厚度；只缩内控至9/16所得新闭体3eda42的1,136,498连续胞零未决，reach≥.20781122>.1D₀、整域三Gram误≤.159999683。此时材幅仅>.09557。该像19步正盘独网谱.078575；另71物独网.027659，继15真物材联合步独网谱.0270913/焦.979741。全时腰与统一正宽双领已同g*，两整盖还在求。[完整端态、弧长和全管](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。Γ20整圈经长≥5.37863385；32列原物两收、另材图五拒，细焦1.00180398。[Γ20实物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
+第五球原冻结$g_*=F_0^*e$的真实腰与统一正宽双领全时等距；末腰独立双宏>.637142/.294055，.15材幅仅>.09557。3eda42在.15的1,136,498连续胞证reach≥.20781122、整三Gram≤.159999683。另71→86实物材步后，2个共旋步真改两世界、D₀<2.078544266；再4个正盘极图独网误.026541685/末焦.9798582。原初g*有向K<−2.63539且有正点。180个极片过渡未收；正从该双世界求全有限两锥。新世界全时管与同g仍欠。[完整端态、弧长及全管](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。[Γ20实物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
