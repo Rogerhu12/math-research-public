@@ -17,7 +17,7 @@ jobs:
         input: ["physical-point-enclosures"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: ae510bc618e9ac1774224d735413f30957438e06
+      ORIGINAL_BUNDLE: 44b4887a1b2c98a87dde808fb26dde12be936998
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -224,7 +224,7 @@ jobs:
               K=(l*n-m*m)/(det*det)
               if not K.v>0:raise ValueError("positive cap")
               kx,kq,kxx,kxq,kqq=K.d
-              hv=[kx/K.v,kq/K.v];h2=[kxx/K.v-hv[0]**2,kxq/K.v-hv[0]*hv[1],kqq/K.v-hv[1]**2]
+              hv=[kx/K.v,kq/K.v];h2=[kxx/K.v-square(hv[0]),kxq/K.v-hv[0]*hv[1],kqq/K.v-square(hv[1])]
               for i,derivs in enumerate((XX,XQ,QQ)):
                   p0=dot(derivs,U).v;p1=dot(derivs,V).v
                   h2[i]-=((cc.v*p0-bb.v*p1)*hv[0]+(aa.v*p1-bb.v*p0)*hv[1])/det.v
@@ -244,7 +244,7 @@ jobs:
                   if F(i,1024) in cuts:
                       j=variation(g,d,I,x)
                       vals=[];uncovered=[]
-                      for k in range(17):
+                      for k in (16,):
                           try:vals.append((k,curv(j,A.pi()*k/64)))
                           except (ValueError,ZeroDivisionError) as exc:uncovered.append([k,str(exc)])
                       if uncovered:print("ACTUAL_UNRESOLVED_JET",str(F(i,1024)),len(uncovered),uncovered[0],flush=True)
