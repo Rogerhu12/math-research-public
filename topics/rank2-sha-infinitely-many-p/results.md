@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1725（Independent logarithmic periods at every finite depth of the actual ordinary tangent）**。逐一保留每个原野前缀，在每个有限深度给出独立对数周期及上一射线层比较。[完整证明](results/R1725-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md)。
+
 - **R1724（Transcendence of the marked first logarithmic term at every sufficiently large ordinary prime）**。每个充分大的普通素数，原标记首个完整对数项超越，仍须控制无穷修正。[完整证明](results/R1724-transcendence-of-the-marked-first-logarithmic-term-at-every-sufficiently-large-ordinary-prime.md)。
 
 - **R1723（The exterior height and short independent families of the actual ordinary division readings）**。给出原普通除点读数的外部高度主项及同一外部分母下的短独立族。[完整证明](results/R1723-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md)。
