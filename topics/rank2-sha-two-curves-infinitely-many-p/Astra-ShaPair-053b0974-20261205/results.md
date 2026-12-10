@@ -392,3 +392,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.340.** [Faithful inert lengths and one direction for all radii](results/R57-three-hundred-fortieth-supplement-faithful-inert-lengths-and-one-simultaneous-direction-for-every-order-of-both-curves.md). Tame length at inert primes, and one simultaneous pair of coefficients for all valuations of both curves at all radii.
 
 - **R57.341.** [Hankel determinant at fixed torsion](results/R57-three-hundred-forty-first-supplement-the-sharp-hankel-determinant-scale-before-division-of-the-rational-samples.md). Supersingular denominator savings and the complex moment determinant give the same leading term. The remaining total finite-place excess is at most quadratic.
+
+- **R57.342.** [Finite crystalline groups and the critical cone](results/R57-three-hundred-forty-second-supplement-actual-finite-crystalline-groups-on-the-pure-ray-and-critical-cone.md). A single integer controls the total sampling loss on the pure line. Genuine critical CM twists recover the eventual full slopes at both curves.

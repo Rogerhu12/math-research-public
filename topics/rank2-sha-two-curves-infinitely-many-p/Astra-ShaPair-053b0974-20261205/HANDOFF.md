@@ -50,6 +50,10 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-forty-first-supplement-the-sharp-hankel-determinant-scale-before-division-of-the-rational-samples.md)：R337 两原包的归一化系数 S_ξ(n)/(4n)! 有任意大非零 Hankel 行列式，非零阶上 log|H_m|=−2m²log m+O(m²)，所有有限处额外赋值加权和 O(m²)。惰分母省去一半主项。尚不迫跨 p 缺额增长。
 
+## R342：真正的临界高权群与总取样误差
+
+[全证](results/R57-three-hundred-forty-second-supplement-actual-finite-crystalline-groups-on-the-pure-ray-and-critical-cone.md)：核 Kato Th14.5(1)、§15 的 CM 范围。真 ψ^k ψ̄^(−ℓ) 扭的整 H² 有限；一条固定整数方向上，各精度额外损失之和有一阶乘界；同一有理二权方向同时实现两曲的最终斜率。未由高权有限推出原主部有限。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

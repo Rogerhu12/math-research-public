@@ -52,3 +52,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R341: 固定挠点行列式的精确主项
 需要由原指定同余类给出行列式额外赋值下界；逐项同余并不直接给全矩阵整除。 [R341](results/R57-three-hundred-forty-first-supplement-the-sharp-hankel-determinant-scale-before-division-of-the-rational-samples.md).
+
+### R342: 真正的临界高权群与总取样误差
+高权上真正需要的是控制第二个增长的初等因子；单纯 H² 有限允许原点有任意偶额外秩。 [R342](results/R57-three-hundred-forty-second-supplement-actual-finite-crystalline-groups-on-the-pure-ray-and-critical-cone.md).

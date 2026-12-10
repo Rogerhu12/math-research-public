@@ -343,3 +343,6 @@ Tame length at inert primes, and one simultaneous pair of coefficients for all v
 
 ### R341 — 固定挠点行列式的精确主项
 Supersingular denominator savings and the complex moment determinant give the same leading term. The remaining total finite-place excess is at most quadratic.
+
+### R342 — 真正的临界高权群与总取样误差
+A single integer controls the total sampling loss on the pure line. Genuine critical CM twists recover the eventual full slopes at both curves.
