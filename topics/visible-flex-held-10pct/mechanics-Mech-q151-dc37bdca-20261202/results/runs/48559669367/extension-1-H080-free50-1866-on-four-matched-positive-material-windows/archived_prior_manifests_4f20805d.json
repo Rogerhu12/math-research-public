@@ -1,0 +1,8 @@
+{
+  "source_commit": "3c262a53fcc81fd914bd7ad5b5637eec7d0ec1da",
+  "retained_current_manifest": "results/runs/48559669367/extension-1-H080-free50-1866-on-four-matched-positive-material-windows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 83706,
+  "tracked_directory_before_bytes": 199315848,
+  "registry_sha256": "928829acff245be46215c547849290d29304ff05f69bb3a32eadeaf0b07ecb56"
+}
