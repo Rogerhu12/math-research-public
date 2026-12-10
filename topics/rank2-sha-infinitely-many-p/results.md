@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1653（The opposite-prime denominator of the original ordinary tangent）**。同一原切向数的对侧分母精确给出全部μ与λ，利用Lucas逐位展开确定首指数。[完整证明](results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md)。
+
 - **R1652（Terminal Heegner lines and the exact localization rank）**。原p挠维数为n时至少实现p的n减一次方条末端线；正号的全局可达局部维数为n减原余秩再减该线在有限商的维数。[完整证明](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md)。
 
 - **R1651（A no-loss Heegner flag in every residual dimension）**。任意剩余维数下，真实初始阶给出原Sha[p]维数上界；指数不增的导子旗标逐次给出一组基及末端迹零簇的整个主部消失。[完整证明](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md)。
