@@ -1,4 +1,4 @@
-name: Enclose opposite material paths across the true initial S4 cap
+name: Fit a different rolled initial shoulder and complete finite metric with the real hard jets
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {args: '1024 48 0', word: coarse}
-          - {args: '2048 96 1', word: fine}
+          - {args: '32 17 11 1 12 0', word: rolled0}
+          - {args: '40 23 12 2 15 1', word: rolled1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -57,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('ffd49c9e4da9c7549f4360dca9babe57a80ea6f3',8239)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -65,27 +65,10 @@ jobs:
               for name,text in json.loads(b)['files'].items():
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
-          oid='aa97d972a378418c8d50db24ff55e46d8a0bc0db'
-          raw=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
-          b=base64.b64decode(raw['content'])
-          assert len(b)==13925 and hashlib.sha1(b'blob 13925\0'+b).hexdigest()==oid
-          pathlib.Path('directed_frozen_shoulder.py').write_bytes(b)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 triangle==20250106
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile *.py
-          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16362331491/zip > original.zip
-          python - <<'PY'
-          from pathlib import Path
-          import hashlib,zipfile
-          data=Path('original.zip').read_bytes()
-          assert len(data)==4427 and hashlib.sha256(data).hexdigest()=='65e82bee520d8fbb3ac5c585f86810b8ce8782d57d818d21af0fa2d87032eab2'
-          with zipfile.ZipFile('original.zip') as archive:
-              names=[n for n in archive.namelist() if Path(n).name=='shape-word0-order9.npz']
-              assert len(names)==1
-              out=Path('frozen/shape-word0-order9.npz');out.parent.mkdir();out.write_bytes(archive.read(names[0]))
-              print('Frozen physical input',names[0],out.stat().st_size,hashlib.sha256(out.read_bytes()).hexdigest())
-          PY
-      - name: Integrate the fixed initial position metric or evaluate genuine material paths and macroscopic receiver poses
+      - name: Fit the fixed initial position metric or evaluate genuine material paths and macroscopic receiver poses
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -95,11 +78,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          R1548_ORIGINAL_ZIP=original.zip python quarter_screw_directed_opposite_paths.py ${{ matrix.args }} | tee runtime/registered-scalars.log
+          python quarter_screw_mixed_rolled_initial.py ${{ matrix.args }} | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-opposite-directed-norm-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-mixed-rolled-shape-and-movie-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
