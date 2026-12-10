@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3822d394c401057f12529ba62cb6a502e3684d16
+最近读过的提交：396690637448a76731e519e374e492f3e91e47f8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-
-### R1609：Simple Smith pairs and the ordinary anticyclotomic height rank
-
-普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。[完整证明](results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md)。
 
 ### R1605补证：Joint shifted angular means and true minors
 
@@ -107,3 +103,7 @@
 ### R1615补证：The sharp odd-shell coefficient of the original elliptic logarithm
 
 任一偶数导子层的指定无角色和都精确读惯性原单位；固定逆参数权在更深奇数层额外提高一位精度。[完整证明](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md)。
+
+### R1617补证：The critical elliptic projection at every CM depth
+
+两型任意导子层整点及其对数同时有精确下界，逐层取等均等价于原首系数为单位，普通处排除临界挠点。[完整证明](results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md)。
