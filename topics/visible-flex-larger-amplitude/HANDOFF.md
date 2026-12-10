@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read90d71e031a365922a0d932d1689f2e55248b3f0e at09:44:43,native48517660149. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 read60ad84deb13c9477560dd8fe5c2c5ddef63d6552 at09:47:36 UTC, native48518074345. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediate pull--rebase/read rules/retry.
 
-[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/e0b4dec2885f180d5a22516164b244e0278183d6/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all previous read receipts, original runs and scope.
+[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/938017b8a1cfa227f6a8bb4169d145da69331944/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all prior reads, budgets, scripts, recoveries and open obligations.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -36,30 +36,6 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 
 ## Current records
 
-[Source-alias manifest](notes/2026-12-10-exact-source-aliases.json) retains original source identities. Keep the live 109004B reference, 342155B Nelder source gap and Run136 obligations. Topic<=200000000B, H<10000B, no >100000B scientific body reads. All previous reads/failures remain in the linked full handoff.
+[R1574](results/R1574-a-free-mirror-equator-for-the-full-star-shaped-sphere.md) gives the exact one-hemisphere free-Neumann realization, scalar two-sided reach and marked-chord tests, and a full axial two-mode equation. Its separate nonradial physical example has initial D0=43/20, reach>=8/27 and mixed K; it has no established second state. SP's broad 2/5 mirror geometry budget48516949005 has a separate fixed input, initial modes and its own pending full-metric continuation.
 
-[Historical source versions](notes/2026-12-10-archived-source-versions.md) are recoverable byte-for-byte; restore old paths before legacy use.
-
-[R1565](results/R1565-a-folded-thick-sphere-and-the-tangent-angle-obstruction-at-two-exact-disks.md) excludes the former hard disks at their vertical-opening endpoint on that exact folded metric. The material meridian and both endpoint tangents are fixed; all three original connector budgets failed.
-
-[R1569](results/R1569-curvature-and-the-initial-diameter-exclude-four-installed-terminal-metrics.md) excludes the four installed terminal metrics at target reach. [All sixteen 2/5 phase programs](notes/2026-12-10-r1569-primary-phase-controlled-physical-bridges.md) failed in their chosen constraints.
-
-[R1570](results/R1570-three-nonplanar-annuli-transmit-a-pure-axial-rotation-on-a-thick-sphere.md) has three nonplanar graph transitions and a periodic infinitesimal relative disk rotation on a sphere, D0<4.42 and reach>=.49. Its proposed endpoint meets the hard eight-mark target. [Three whole finite fits](notes/2026-12-10-r1570-nonplanar-hinge-compatibility.md) failed at their first nonzero test. The original graph/field has a genuine spatial-C2 local obstruction below.
-
-The explicit R1570 field cannot be the spatial C² tangent to a true path: an interior zero second form has nonsingular first height Hessian. A different extension or changed initial graph is required. An earlier publication pull 08:55:32Z@dd49f3c81ed64f075e6c8daecb956f71e2bce1ff checked three unchanged README files; its UTF-8 byte-count assertion stopped before commit. All scientific inputs and native returns were preserved.
-
-Previous native rule-read receipts are retained verbatim in the linked complete H.
-
-
-[R1571](results/R1571-complete-quadratic-radius-saddle-and-closed-shortcut.md) constructs an exact smooth complete negative-curvature cylinder with a globally injective .32 normal tube. One closed geometric installation retains an exact band and both caps, D0<2.90, reach>=.30 and full material>=.590. Its initial cap shortcut <2.42 excludes the endpoint chord 2.544 on that fixed metric even at 1 ppm. Different initial caps or data are needed.
-REST primary exhausted 08:27 and scratch resets. R1567 published 08:27:24Z at f2832272a629d4867b0c5e50904372bff61b6975. Restore CLI from a fresh sparse clone only; do not retry pre-recovery commits. 09:03 CLI partial clone 96f05f0acdd4ead8aa8b1003470e2618ab17dbc9 all three identical. Network approval cancelled during pull, no completed receipt or publication; native recovery.
-
-[R1573](results/R1573-a-positive-polar-cap-matches-both-physical-lines-of-the-Hermite-core.md) matches the two actual unscaled Hermite lines on a single strictly positive polar cap with its complete germ and an elliptic boundary operator. Every positive cap with this original cut has reference meridional curvature >4 and intrinsic K>4 somewhere. [Twenty-four complete finite-width fits](notes/2026-12-10-r1573-distributed-positive-polar-curvature.md) failed to match both slopes. Next change the actual radial-core initial slope and solve finite cap/core transmission, then the outer closed-body join. Exact rational runs 48508408992 and 48510571995 and physical run 48510057529 all read three unchanged rules (08:50:18Z, 09:03:18Z and 09:00:24Z; full heads in the proof and note).
-
-First publication attempt 48512444209 read 09:15:00Z@ccd3fbed58bbdf453b6b9a888231c77980567e28 with unchanged rules and stopped before edits on the UTF-8 byte count. The corrected manifest uses 14817 B for the unchanged original proof.
-
-Native run48515790861 README reads: 2026-12-10T09:34:23Z@3c0d23e89ae9181573816917febaa789f52c736c; 2026-12-10T09:34:30Z@8bf85e02bddc283936b2d8b883accba9b764f3ec
-
-[Preceding H](https://github.com/Rogerhu12/math-research-public/blob/05b051e5930bcedd734303ef8f5d7235b9e00422/topics/visible-flex-larger-amplitude/HANDOFF.md). [Exact archived JSON plans](notes/2026-12-10-archived-plans.md): restore before legacy use. First archive attempt 48516590775 read 09:38:26Z@ddca4eae18cc98ce415f27fbf2950262723ce3fc three unchanged; helper parent missing, no publication. Terminal read 09:43:03Z@b797567f7c4b766823d6458acef3095d4076cf5b three unchanged, offline while retrieving sparse checkout. CLI 09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993, three unchanged.
-
-Native source-version publication48517660149 rebase read 2026-12-10T09:44:43Z@90d71e031a365922a0d932d1689f2e55248b3f0e; all three READMEs unchanged.
+ROOT CLI reads09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993 and09:43:03Z@b797567f7c4b766823d6458acef3095d4076cf5b, publisher48517660149 read09:44:33Z@05b051e5930bcedd734303ef8f5d7235b9e00422 and after NFF immediately09:44:43Z@90d71e031a365922a0d932d1689f2e55248b3f0e; three README diffs empty on each.
