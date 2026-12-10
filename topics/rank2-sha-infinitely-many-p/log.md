@@ -141,3 +141,5 @@
 2026-12-10 05:43:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1576。任意固定有限split素方向上的原primitive频谱，对所有保留惯p有同一product spherical极限，不需非Wieferich。outer factor径向收缩的真Euler乘积在收敛区等于ζ^(30)(2+4u)L(E225,1+u)L(E22500,1+u)/(L(χK,1+2u)L(Adπ144,1+2u))；续拓中心阶保留原复杂rank2，尚无与原p进切线的比较。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 05:43:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 05:55:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：A logarithmic average at one common matrix size。真disk双primitive的全指数衰减展开给每个p、每个足够大H都有Newton见证m_H=u_*p^H+O(1)，不是任意稀疏子列。Smith弦在同一m上的log平均给limsupΣ_{m≤X}e_m/m³/logX≤(dτ+b)(p−p^-1)/(2logp)，在同一S-depleted有限支撑相加得到真全局C(L)上界；素数和首活动深度依赖仍未低于统一阈值。完整源稿已逐字收录正式证明。
