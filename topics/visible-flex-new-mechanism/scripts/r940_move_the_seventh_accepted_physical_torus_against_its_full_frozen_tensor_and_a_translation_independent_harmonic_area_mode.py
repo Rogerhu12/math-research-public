@@ -127,7 +127,7 @@ def main():
     s=replace(s,key,"    wave_clock=np.unique(np.r_[gt[::3],ts[CACHE['ids']],0.,1.]);wave_base=world_modes(K,ts,g,wave_clock,ref,(39,45))\n    "+key.strip())
     key="        old=stats(Y,ts,g,nextls,test,qheld,A,original_L)[0] if ref is not original else val"
     s=replace(s,key,"        u['harmonic_area_mode']=world_modes(Y,ts,g,wave_clock,ref,(39,45))\n"+key)
-    s=replace(s,"info=dict(physical_seed=seed_details,","info=dict(physical_seed=seed_details,mode_baseline=wave_base,mode_audit=CACHE['audit'],")
+    s=replace(s,"info=dict(accepted_history=list(history),","info=dict(accepted_history=list(history),mode_baseline=wave_base,mode_audit=CACHE['audit'],")
     r=inspect.getsource(reduced.correction)
     r=replace(r,'n=len(nodes);rh=8','n=len(nodes);rh=9')
     r=replace(r,'rank=min(2,int','rank=min(3,int')
