@@ -82,3 +82,6 @@ The six unit companions are auxiliary; need control of the untwisted original pr
 
 ### R351: 对数层级的两个整三重张量恰保留原通常群
 The induced direct summands are integral. Nonzero ground projection on either original summand for infinitely many primes is still needed. [R351](results/R57-three-hundred-fifty-first-supplement-exact-integral-removal-of-all-six-auxiliary-selmer-groups-at-logarithmic-tame-level.md).
+
+### R352: 全部大分裂 p 的整余项消去，无例外
+The original summands are isolated integrally at all large split primes. Their ground classes may still vanish together. [R352](results/R57-three-hundred-fifty-second-supplement-every-large-ordinary-prime-with-integral-removal-and-small-coefficient-fields.md).

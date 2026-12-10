@@ -373,3 +373,6 @@ Anchor the tame unit restriction at five. A single q≤(1+o(1))log p works at ev
 
 ### R351 — 对数层级的两个整三重张量恰保留原通常群
 Choose two common powers and eliminate residual anomalies, with just a bounded extra Pell set. A full-ray unit jet, finite Gras and parity kill all six auxiliary usual groups integrally. The two logarithmic-level induced tensors retain exactly the original groups at every depth.
+
+### R352 — 全部大分裂 p 的整余项消去，无例外
+Remove all study-prime exceptions from R351 using a uniform moving-exponent average, two divisor moments and the smaller norm field. The same moving q≤(1+o(1))log p suffices. With constant slack in the level the finite character fields have degree Oε((log p)^{3/4+ε}).
