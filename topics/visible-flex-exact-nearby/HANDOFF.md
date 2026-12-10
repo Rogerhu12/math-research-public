@@ -1,19 +1,19 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T08:12:02.627296+00:00。未完成，继续闭题。**
-[截至df33e9e的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/df33e9e0c20f8f5e70449a3d621c2a945890e64e/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T08:35:03.651380+00:00。未完成，继续闭题。**
+[截至00c0ade的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/00c0ade50c83edcfa0d15e4cd529f5a9920f095f/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T08:12:02.627296+00:00@60d4dcdc7c6d3950dcd97e90157ec4a13187745a**，两规diff空；下次实际pull不迟于一小时。
-原生反复ENOSPC/host掉线；保原工作、每次nonff立即pull/rebase。07:48:59原生已推3c5956，远端成功后本地tracking ref因磁盘满未写；已核HEAD/parent/整题/四文档并恢复receipt，后续接口接fresh main；08:10遇并发立即原生pull --rebase，08:12前进至60d4dcdc7，两规不变。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T08:35:03.651380+00:00@00c0ade50c83edcfa0d15e4cd529f5a9920f095f**，两规diff空；下次实际pull不迟于一小时。
+原生ENOSPC/重连及接口403历史见固定交接；现原生已续。逐次比较与CI读规均在台账。
 
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**61386真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整raw零及aux消除；同零上的精确族和全部几何门，四项仍未闭。**
+**61386真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 全有限边界与完整物理传播
@@ -48,6 +48,8 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 
 ## 同零族与几何
 
-R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
+R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。须同一个完整raw零构造固定g全时精确族，不能拼接不同近似或输入的结论。
 
-API rule/tree check 2026-12-10 08:33:50 UTC @16de1169916563ac9533cc568293661119a560d7; not a native pull.
+[闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
+
+API rule/tree check 2026-12-10 08:36:29 UTC @7a6ebf8e685cec76bb972f390549ae7e8ff1d05c; not a native pull.
