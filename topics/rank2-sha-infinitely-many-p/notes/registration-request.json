@@ -2,41 +2,48 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1649,
-      "source": "notes/2026-12-10-the-complete-tame-average-of-the-additively-translated-logarithmic-tangent-through-its-second-digit.md",
-      "result": "results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md",
-      "title": "The complete tame average of the translated tangent",
-      "summary": "从两个不同单位平移恢复原切向前两位，并确定驯平均卷积模平方的完整格。"
+      "number": 1648,
+      "source": "notes/2026-12-10-a-fixed-quartic-unit-on-the-two-original-thirteen-orbits-and-its-exact-norm-nineteen-comparison.md",
+      "result": "results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md",
+      "title": "Two original thirteen-orbits and the nineteen comparison",
+      "summary": "固定四次单位的对数非零，但其十九端几何范数和原行算子不同。"
     },
     {
-      "number": 1648,
-      "source": "notes/2026-12-10-individual-norm-thirteen-translates-and-two-integral-unit-coordinates-for-the-original-section.md",
-      "result": "results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md",
-      "title": "Individual translates and the two unit coordinates",
-      "summary": "十三同源各平移与逐层相位明确，原导数化为固定二次域两单位坐标的对数导数差。"
+      "number": 1653,
+      "source": "notes/2026-12-10-the-absolute-height-of-one-fixed-field-product-of-the-original-finite-ordinary-tangent-readings.md",
+      "result": "results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md",
+      "title": "The absolute height of a single fixed-field product",
+      "summary": "全部取向与原真射线的固定域乘积高度有两种精确增长率，分别检测原切向零与非零。"
     }
   ],
   "entries": [
     {
-      "number": 1651,
-      "source": "notes/2026-12-10-a-no-loss-heegner-flag-in-every-residual-dimension-and-an-upper-bound-from-one-initial-trace.md",
-      "result": "results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md",
-      "title": "A no-loss Heegner flag in every residual dimension",
-      "summary": "任意剩余维数下，真实初始阶给出原Sha[p]维数上界；指数不增的导子旗标逐次给出一组基及末端迹零簇的整个主部消失。"
+      "number": 1654,
+      "source": "notes/2026-12-10-the-cassels-tate-pairing-on-a-terminal-negative-primary-is-the-old-local-graph.md",
+      "result": "results/R1654-the-terminal-negative-cassels-tate-form.md",
+      "title": "The terminal negative Cassels–Tate form is the old local graph",
+      "summary": "末端负号主部上的完美交替配对等于旧局部横向与有限部分的配对和，保留全局余链修正。"
     },
     {
-      "number": 1652,
-      "source": "notes/2026-12-10-the-terminal-heegner-lines-and-the-exact-localization-rank-in-every-residual-dimension.md",
-      "result": "results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md",
-      "title": "Terminal Heegner lines and the exact localization rank",
-      "summary": "原p挠维数为n时至少实现p的n减一次方条末端线；正号的全局可达局部维数为n减原余秩再减该线在有限商的维数。"
+      "number": 1655,
+      "source": "notes/2026-12-10-the-full-finite-group-of-the-single-trace-kernel-at-order-two-and-the-vanishing-test-for-its-asymmetric-cubic.md",
+      "result": "results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md",
+      "title": "The single-conductor finite group and the asymmetric cubic",
+      "summary": "单导子高位配对限制全部有限长度，指数二时给出全群，并判别非对称三阶类消失。"
     },
     {
-      "number": 1653,
-      "source": "notes/2026-12-10-the-exact-opposite-prime-denominator-of-the-single-original-ordinary-tangent-approximation.md",
-      "result": "results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md",
-      "title": "The opposite-prime denominator of the original ordinary tangent",
-      "summary": "同一原切向数的对侧分母精确给出全部μ与λ，利用Lucas逐位展开确定首指数。"
+      "number": 1656,
+      "source": "notes/2026-12-10-one-determinant-for-the-three-prime-heegner-classes-and-the-top-divisors-of-the-single-prime-quotients.md",
+      "result": "results/R1656-one-determinant-for-the-three-prime-classes.md",
+      "title": "One determinant for the three-prime classes",
+      "summary": "正号维四时同一行列式标定三素类；共同非零时单导子有限长度达到上界。"
+    },
+    {
+      "number": 1657,
+      "source": "notes/2026-12-10-the-exact-real-quadratic-unit-of-the-full-thirteen-grid-and-the-physical-two-axis-operator.md",
+      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
+      "title": "The exact real quadratic unit and the physical two-axis operator",
+      "summary": "十三双轴乘积为固定实二次单位的负二十四次幂；同权加性算子给回原行的显式倍数。"
     }
   ]
 }
