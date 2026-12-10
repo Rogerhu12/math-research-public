@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1708（The point lattice of the ring class Robert orbit and the original capitulation class）**。即使研究素数整除环类数，原 Robert 类也在整点格内，一阶下降的通常群像由固定循环上同调精确给出。[完整证明](results/R1708-the-point-lattice-of-the-ring-class-robert-orbit-and-the-original-capitulation-class.md)。
+
 - **R1707（Algebraic integer expansions of the complete ordinary tangent）**。沿原首层标记给出全共轭整展开和小复增长展开，逐项消去可变外素分母。[完整证明](results/R1707-algebraic-integer-expansions-of-the-complete-ordinary-tangent.md)。
 
 - **R1706（The split excess is the exact terminal inert order）**。每个最小分裂域里，Pfaffian 的额外次数是任意一维末端惯性组的精确整除阶，等于零恰当普通共同阶等于零。[完整证明](results/R1706-the-split-excess-is-the-exact-terminal-inert-order.md)。
