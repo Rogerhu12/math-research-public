@@ -61,10 +61,11 @@ def boxes():
         assert (r*lower)**6>Q(j+1,24577)
     print('corner upper norms',*[float(roots(y)[1]) for y in mx])
 
-def form(path):
+def form(path,sep=False):
     arms=json.loads(checked(path,'395e8beeb79d5b56c2fb7fe61bd6ebbe34c95f5d809cc07305dd623e247c652a'))
     assert arms['starts']==[22000]+bands[:10]
     def price(i,j):
+        if sep and min(i,j)<7 and max(i,j)==8:return Q("1e-6")
         if max(i,j)<9 and min(i,j)<7:
             return Q(int(arms['upper'][i+1][j+1]),2**160)
         if min(i,j)<4:

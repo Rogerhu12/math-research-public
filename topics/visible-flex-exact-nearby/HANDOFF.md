@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：546513a91b09eb867d38defd9f8f69ec27e4945e。
+最近读规：2bf1599a4e6689f02451aaf178557ad220581e08。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**34660真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**33299真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 真传播与完整余阵
@@ -25,7 +25,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-- **已证明** [R634 较小十二组的两物理向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680接四组20，同时在37380迹档；正反臂行列式<−7.6733，余37381。
 
 - **已证明** [R634 两完整正翼移动强逆](notes/2026-12-10-e68bc6c3-R634-a-uniform-positive-wing-inverse-along-matched-iterates.md)：原匹配4e−7管，三槽最大值乘1e85(.000021/σ)^5；须另证迭代进入。
 
@@ -65,9 +64,7 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R633 完整高源至单一射击行](notes/2026-12-10-e68bc6c3-R633-the-complete-one-way-tail-shooting-row.md)：两向起发后余压<5.531e−27/5.124e−27，整正光学行<1.107e−22/1.025e−22。
 
-- **已证明** [R634 两档十二组全外逆四导](notes/2026-12-10-e68bc6c3-R634-four-derivatives-on-the-twelve-physical-groups.md)：移位2^77的四阶权控制含全部真端响应，37381的两物理臂另接。
 
-- **已证明** [R634 全十二组及两物理向同逆](notes/2026-12-10-e68bc6c3-R634-two-directed-physical-arms-in-the-whole-exterior.md)：原余37381档，两方向弱<80.551、四导强<584.643/656.692，含指定高源的起发物理高度。
 
 - **已证明** [R634 完整第三物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：南北原2、3、4，三阶逆<2.311，含全外逆弱<77.44、四导<465/627；当时余37380。
 
@@ -75,10 +72,12 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 完整两正域的体力响应](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：指定路径增强源在零转折高度的两翼合计能量范数<3.572e−5；仍须接两界面与全负带。
 
-- **已证明** [R634 三向物理回传先消](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：原真两帽十二组再消2720，含三个物理方向的弱逆<42.68、移位四导<259/357，余34660。
+- **已证明** [R634 三向物理回传先消](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：原真两帽十二组再消2720，含三个物理方向的弱逆<42.68、移位四导<259/357，当时余34660。
 
 - **已证明** [R634 两正域体力的转折压力](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：全平均和物理H⁻¹ᐟ³，增强南<.000917465、北<.000590049；原零转折解及实漂移。
 
 - **已证明** [R634 两真转折格和实际相位子阵](notes/2026-12-10-e68bc6c3-R634-two-true-meridian-turn-loads-and-the-phase-port.md)：原355的两个根载与连续余项，振幅/相位二阶逆<29.52187；共同357门尚待核。
 
 - **已证明** [R634 七组跨带真双向](results/R634-full-transmission-past-the-first-seven-groups.md)：24576至74999对524288起完整Wronskian<1e−8，扣联合首项后各朝向<1e−6。
+
+- **已证明** [R634 双直接传输后的完整余阵](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：保每个原消元，再消1361，余33299；整已解块弱<34.66、四阶<258/301。

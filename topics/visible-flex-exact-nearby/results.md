@@ -81,3 +81,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真转折格和实际相位子阵](notes/2026-12-10-e68bc6c3-R634-two-true-meridian-turn-loads-and-the-phase-port.md)：原355的两个根载与连续余项，振幅/相位二阶逆<29.52187；共同357门尚待核。
 
 - **已证明** [R634 七组跨带真双向](results/R634-full-transmission-past-the-first-seven-groups.md)：24576至74999对524288起完整Wronskian<1e−8，扣联合首项后各朝向<1e−6。
+
+- **已证明** [R634 双直接传输后的完整余阵](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：保每个原消元，再消1361，余33299；整已解块弱<34.66、四阶<258/301。
