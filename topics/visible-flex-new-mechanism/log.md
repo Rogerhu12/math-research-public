@@ -72,3 +72,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 完整链法则六喷、边二喷、61×123/101×211受理组与173×337独立网；物理像精确不变，不能冒报新物或能量下降。
 
 - 05:13 UTC. 48475212099 selected the ruled quarter, with 492 times × 7,122 sites, peak focal 0.999739937 and directed signed witnesses above 0.30697228 and 0.57466432 of its diameter bound. It preserves all old trial data. Its continuous tube remains open.
+
+- 05:16 UTC. 48471909574 selected independently mixed disk gains (3,2,7,5,2) and reduced the same fixed product peak to 0.343298584 at 769 times and 14,460 sites. The new whole-field orientation uses those actual coefficients and the support-diameter certificate.
