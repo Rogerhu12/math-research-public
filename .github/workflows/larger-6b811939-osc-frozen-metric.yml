@@ -1,4 +1,4 @@
-name: Compare true S4 cap Dirichlet and natural data with calibrated weak radial material solves
+name: Include the true curved hard rim in the S4 cap material Dirichlet and natural trace solve
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -59,7 +59,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501),('1ad354bf768a54d24cde77d50d8ced1cbfde061d',6916),('d1be10381dfed898ad8a538e76741e8330bbf9ff',6498),('5bb50c6551cce40ff8d4b75da8011db340c5c40d',5163),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('4755df3c7d4eae4f99c19621ff62c2deeabdadb8',12226),('8f72fa65e94991ba60ef7c5920dc0b773ed8d9b8',16136),('0af633f6f56934d06aa3eb13713ba6237c26d9dd',9589),('c45b3896982dfb07d558d0027e91c4aea1d8cb92',20513),('9ffa26f9203f79c2e8cbac9968ed170696a08069',9937)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501),('1ad354bf768a54d24cde77d50d8ced1cbfde061d',6916),('d1be10381dfed898ad8a538e76741e8330bbf9ff',6498),('5bb50c6551cce40ff8d4b75da8011db340c5c40d',5163),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('4755df3c7d4eae4f99c19621ff62c2deeabdadb8',12226),('8f72fa65e94991ba60ef7c5920dc0b773ed8d9b8',16136),('0af633f6f56934d06aa3eb13713ba6237c26d9dd',9589),('c45b3896982dfb07d558d0027e91c4aea1d8cb92',20513),('4aaa91d4b515625fda4aa99ae8b327d5eabdee0a',11083)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -133,7 +133,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-weak-radial-cauchy-${{ matrix.step }}-${{ matrix.level }}-${{ github.run_id }}
+          name: osc-s4-true-rim-weak-cauchy-${{ matrix.step }}-${{ matrix.level }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
