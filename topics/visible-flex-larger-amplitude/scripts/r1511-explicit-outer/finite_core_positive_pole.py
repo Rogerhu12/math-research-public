@@ -103,6 +103,14 @@ def cutoff(degree, bits):
     assert 0<theta.lo<=theta.hi<1 and 0<rho.lo<=rho.hi<1
     kappa=(t*t-A)/(q*q)
     assert kappa.lo>0
+    # All of the newly used [.75,.8] extension has positive r and r_X.
+    # Interval powers below use the positive real t coordinate.
+    for i in range(8):
+        tl=F(3,4)+i/F(160)
+        tu=tl+F(1,160)
+        yr=sum((c*I(tl**k,tu**k) for k,c in enumerate(v)),I(0))
+        ytseg=sum((k*v[k]*I(tl**(k-1),tu**(k-1)) for k in range(1,len(v))),I(0))
+        assert yr.lo-tail>0 and ytseg.hi+dtail<0
     vals=dict(r0=y,q=q,k2=k2,k5=k5,ratio=ratio,theta=theta,rho=rho,kappa=kappa)
     return dict(degree=degree,bits=bits,scale=10**12,
                 intervals={k:z.bounds() for k,z in vals.items()})
