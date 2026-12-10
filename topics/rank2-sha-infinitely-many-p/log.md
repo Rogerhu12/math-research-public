@@ -79,3 +79,5 @@
 2026-12-10 04:03:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569补证：One explicit minor at many study primes and the actual external denominators。固定同一nearby-row子式列n_jL在共同深尺度各native p有唯一最小置换，精确去真factorial后好斜率d、坏普通≥2d/惯≥2d+1。Ônishi完整Hurwitz整性付全素清分母；任有限外素的同minor亏有真线性主项，原raw分母无统一e^(CL)界，尚未得全局严格矛盾。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:03:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The physical coefficient-144 carrier and a fixed rational winding symbol。真实R*=a22500/a22500(0)保原F′并将唯一carrier换成rankzero E144。全old平方筛经固定T7,T13与非零绕行积分精确读9/20倍原标量。K(∛10)之level300 Artin给三重积L144²·L22500·L225；degree27 isogeny对全部usual主部精确返回，三非零中心因子已付，原导数仍未知。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:19:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1571补证：Removing the complete CM Euler factor with a fixed Jacobian logarithm。固定代数Jacobian对数Z满足真CM二阶Euler恒等式；γ=−48D log(g)F′/δ是唯一消去全部负斜率的标量，完整Dwork指数整性成立。γ仍为各p局部周期，未识别为固定代数点之对数。完整源稿已逐字收录正式证明。

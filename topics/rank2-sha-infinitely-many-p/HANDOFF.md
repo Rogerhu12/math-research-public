@@ -45,3 +45,9 @@
 原生登记请求非快进同步：2026-12-10 04:18:30 UTC，实际 `git pull --rebase origin main` 至 **5eb7ef7e3f29fab42c57cf5e2ea68d41647995a3**；相对 455afadbcb2b2e7350d88f1dbf54f296e57b750d，根及课题 README 差异均为空。
 
 原生登记请求非快进同步：2026-12-10 04:18:49 UTC，实际 `git pull --rebase origin main` 至 **3cc702e6b6cb1a7bc5fd84ae7c4fb8586e9fd8ec**；相对 5eb7ef7e3f29fab42c57cf5e2ea68d41647995a3，根及课题 README 差异均为空。
+
+### R1571补证：Removing the complete CM Euler factor with a fixed Jacobian logarithm
+
+固定代数Jacobian对数Z满足真CM二阶Euler恒等式；γ=−48D log(g)F′/δ是唯一消去全部负斜率的标量，完整Dwork指数整性成立。γ仍为各p局部周期，未识别为固定代数点之对数。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
+
+实际同步：2026-12-10 04:19:19 UTC，Actions run 48471043426 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b8cb20f698f8c5bb44424ed78b60530ca28e4bbe**；相对前次已读提交，根 README 与本课题 README diff 均为空。
