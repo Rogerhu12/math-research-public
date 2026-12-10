@@ -417,3 +417,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 645 — H020六个原档实核；636整档读回未过
 
 [原始数值和来源](notes/batch645_H020_six_original_archives_and_failed_restore_read_4f20805d.json)。按640、641的原计划与保全回执逐项对原ZIP的大小、SHA、uint8形状、偏移和重构结果；644实际安装另核官方容器和每个NPZ。以639实际报错为准，保留原拒绝；两处历史读不等于物理入口。
+
+## Batch 646 — 原肩部位置与两阶导数的角组核对
+
+[原始数值和来源](notes/batch646_sampled_two_derivative_angular_groups_4f20805d.json)。按job传原始四源。每角级抽十组，跨中心修正、肩部扭映边界、末单环；六分量原浮点哈希、逐项最大绝差、异位值个数和四次独立调用时间分别记录。耗时仅限测试调用。

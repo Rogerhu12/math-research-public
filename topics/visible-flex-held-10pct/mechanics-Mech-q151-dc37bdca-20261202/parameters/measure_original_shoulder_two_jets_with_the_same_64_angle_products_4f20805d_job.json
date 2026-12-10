@@ -1,0 +1,14 @@
+{
+  "name": "measure-original-shoulder-jets-and-their-angular-tile-products",
+  "script": "measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.json",
+    "--plan-sha256",
+    "6d2024c676e3418b6a28afeb246a27e5d83cf3f0c1dffe781180c14352c3120f",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}"
+  ]
+}

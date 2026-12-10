@@ -1,0 +1,38 @@
+{
+  "request": [
+    [
+      "scripts/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.py",
+      10379,
+      "8341c4176b40fb29db7b9e00e67fd243f9ef6349614810f877c2444798d92486"
+    ],
+    [
+      "parameters/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.json",
+      1381,
+      "6d2024c676e3418b6a28afeb246a27e5d83cf3f0c1dffe781180c14352c3120f"
+    ],
+    [
+      "parameters/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d_job.json",
+      458,
+      "1d81f528dc7594229b198692dafbbdc58145a683f94427af82ea08b31e076597"
+    ]
+  ],
+  "shapes": {
+    "rings": 2,
+    "angular_contraction": 64,
+    "measure": [
+      1024,
+      2048,
+      4096
+    ]
+  },
+  "sampling_only": true,
+  "previous_time": {
+    "file": [
+      "results/source_receipts/H060_verified_material_span_costs_before_table_reuse_4f20805d.json",
+      2127,
+      "fe8132b370f8602e226534064b1af2c7077e7daafe34e90efc01d3650635100d"
+    ],
+    "git_blob": "7863d581b91a5ad5d997fe134f9f304afe4bc64e"
+  },
+  "result": null
+}
