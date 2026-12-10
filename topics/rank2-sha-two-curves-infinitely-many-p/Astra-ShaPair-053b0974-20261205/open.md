@@ -55,3 +55,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R342: 真正的临界高权群与总取样误差
 高权上真正需要的是控制第二个增长的初等因子；单纯 H² 有限允许原点有任意偶额外秩。 [R342](results/R57-three-hundred-forty-second-supplement-actual-finite-crystalline-groups-on-the-pure-ray-and-critical-cone.md).
+
+### R343: 两原惰位判据的短整数
+需控制随 p 变化的整组高斯乘子加权和，单个固定乘子公式不够。 [R343](results/R57-three-hundred-forty-third-supplement-rational-integers-for-the-specified-inert-place-by-division-correlations.md).

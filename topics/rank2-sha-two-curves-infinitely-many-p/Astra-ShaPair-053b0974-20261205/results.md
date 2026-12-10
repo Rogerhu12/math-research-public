@@ -394,3 +394,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.341.** [Hankel determinant at fixed torsion](results/R57-three-hundred-forty-first-supplement-the-sharp-hankel-determinant-scale-before-division-of-the-rational-samples.md). Supersingular denominator savings and the complex moment determinant give the same leading term. The remaining total finite-place excess is at most quadratic.
 
 - **R57.342.** [Finite crystalline groups and the critical cone](results/R57-three-hundred-forty-second-supplement-actual-finite-crystalline-groups-on-the-pure-ray-and-critical-cone.md). A single integer controls the total sampling loss on the pure line. Genuine critical CM twists recover the eventual full slopes at both curves.
+
+- **R57.343.** [Short integral correlations](results/R57-three-hundred-forty-third-supplement-rational-integers-for-the-specified-inert-place-by-division-correlations.md). Direct rational integers of polynomial height detect the absolute and fifth-digit tests without a cyclotomic norm. Fixed multipliers have exact polynomial traces on progressions.

@@ -346,3 +346,6 @@ Supersingular denominator savings and the complex moment determinant give the sa
 
 ### R342 — 真正的临界高权群与总取样误差
 A single integer controls the total sampling loss on the pure line. Genuine critical CM twists recover the eventual full slopes at both curves.
+
+### R343 — 两原惰位判据的短整数
+Direct rational integers of polynomial height detect the absolute and fifth-digit tests without a cyclotomic norm. Fixed multipliers have exact polynomial traces on progressions.

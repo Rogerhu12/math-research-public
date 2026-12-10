@@ -152,3 +152,5 @@
 - R340 proof 1a8abecff77417325d335a1fa9afd0fd026c15a5, main 4cd66daa5d06f756b93ad330779d67f9477e0369 (native push and tracked proof checked).
 
 - R341 proof 95223fc19f733d6c42e0148b2bba96fd81b082f4, main 75d6960a4b5654ac82e6d4864e4e54cc72afc580 (native push and tracked proof checked).
+
+- R342 proof 9b9f10c9433bbde75b9ad479b2068441831bffd4, main 0680dbcf0b2967a1bf22f2cc59c5cbdd8fea94f9 (remote proof exact), #85 comment 7583043865.
