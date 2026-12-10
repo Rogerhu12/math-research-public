@@ -23,3 +23,9 @@
 固定(f144,g300,g300)在三循环p的Castella类保Hsieh真实(10,81,1)、U10与trace。四refinement仅++之reversed分量达E225，底层类非零等价整个usual Sha有限；primitive Katz交叉乘精确比较原ordinary Hamilton一导，尚无跨p非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 实际同步：2026-12-10 04:19:32 UTC，Actions run 48471043426 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **010c5f1d4994233a30fdb8d65a0dbdb5ff773bfc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1573：Common divisors of the actual rank-zero reference derivatives
+
+真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
+
+实际同步：2026-12-10 04:19:35 UTC，Actions run 48471043426 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **037f0e710c599fa669eefd0cb6b086ebcafcb725**；相对前次已读提交，根 README 与本课题 README diff 均为空。

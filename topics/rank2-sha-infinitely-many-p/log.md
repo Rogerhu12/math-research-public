@@ -87,3 +87,5 @@
 2026-12-10 04:19:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572。固定(f144,g300,g300)在三循环p的Castella类保Hsieh真实(10,81,1)、U10与trace。四refinement仅++之reversed分量达E225，底层类非零等价整个usual Sha有限；primitive Katz交叉乘精确比较原ordinary Hamilton一导，尚无跨p非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 04:19:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 04:19:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573。真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。由稀疏 Git 工作流登记完整源稿。

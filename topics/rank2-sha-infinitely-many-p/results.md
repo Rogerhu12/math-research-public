@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1573（Common divisors of the actual rank-zero reference derivatives）**。真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
+
 - **R1572（The four ordinary refinements of the fixed cubic diagonal class）**。固定(f144,g300,g300)在三循环p的Castella类保Hsieh真实(10,81,1)、U10与trace。四refinement仅++之reversed分量达E225，底层类非零等价整个usual Sha有限；primitive Katz交叉乘精确比较原ordinary Hamilton一导，尚无跨p非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 - **R1571（Fixed multiplicative Eichler coefficients and the original global Dwork class）**。原F′=0等价全部c的整q Eichler原函数在p⁻¹整格；好时原p²ʰ系数给sharp负线性斜率。固定K×乘积u_n,c保p²去primitive；固定L=K(E1[180])全places正常基把所有惯p统一为真Dwork指数整性判据。系数log_p u依p实现，尚未得单一代数形式芽或无穷非零。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
