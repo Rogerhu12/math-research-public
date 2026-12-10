@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1756（The density of split conductor primes reading the whole original Selmer dimension）**。固定惯性研究素数，分裂辅助素数在所有反分圆深度达到原维数的相对密度为交替满秩概率。[完整证明](results/R1756-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md)。
+
 - **R1755（The full split ray pencil and the integral Galois lattice of a single marked value）**。分裂射线的全部斜率读出同一阶数，单个带标记的中心值的完整共轭给出各单侧域的整指数。[完整证明](results/R1755-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md)。
 
 - **R1754（A quartic base change and the unit Heegner multiplier for the original discriminant minus eleven）**。以实二次域基变换、乘积整除和实际高度比较得负十一原标记的 Heegner 乘数为单位，适用于指定密度八分之一的研究素数。[完整证明](results/R1754-a-quartic-base-change-and-the-unit-heegner-multiplier-for-the-original-discriminant-minus-eleven.md)。
