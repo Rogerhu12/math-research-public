@@ -26,6 +26,7 @@ class Family(Movie):
     def temporal_weights(self,t):return 4*t*(1-t),4*t*(1-t)*(2*t-1)
     def peak_weight(self,t):return 1.
     def target_stretch(self,t,S):return (1-t)*np.eye(2)+t*S
+    def guide_fraction(self,t):return t
     def varying(self,S,t):
         a,b=self.temporal_weights(t)
         return a*S[0]+b*S[1]
@@ -75,7 +76,7 @@ def direction(M,C,E,F,trust):
         h,k1=M.temporal_weights(t)
         if h==0 and k1==0:continue
         X=M.base[j]+M.varying(add,t);LJ=L0@X[all_ids,1:3]
-        goal=M.target_stretch(t,S)@A@Rotation.from_rotvec(t*rot).as_matrix()
+        goal=M.target_stretch(t,S)@A@Rotation.from_rotvec(M.guide_fraction(t)*rot).as_matrix()
         W=np.concatenate((h*P,k1*P),axis=2).reshape(-1,k);H+=W.T@W;l+=W.T@(LJ-goal).reshape(-1,3)
         ids=selection(M,E[j],5);L=np.linalg.inv(np.linalg.cholesky(M.left[ids,1:3]@M.left[ids,1:3].swapaxes(1,2)))
         raw=L@M.P[ids,1:3];raw=np.concatenate((raw,(M.poleL@M.pole_basis)[None]));w=np.concatenate((h*raw,k1*raw),axis=2)
