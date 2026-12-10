@@ -256,6 +256,38 @@
         "half_circle_cells": 1536
       },
       "scope": "Uniform divided time pairs including diagonal, exact same metric/Cartesian full2jet collars at fixed sufficiently small physical width. TerminalHopf+2,n>.1167006845668,limitingC<4.545198387284; no caps."
+    },
+    "true_core_and_collar_tube": {
+      "result": "R1532",
+      "source": [
+        "43a0970549b0121570b7f1d2c20ed0463c971374",
+        9476
+      ],
+      "supplement": [
+        "89e8a551b2e609be1ef4ee92030a72a78f14df41",
+        4189
+      ],
+      "run": 48434294637,
+      "job": 148768827406,
+      "read": [
+        "2026-12-09T23:50:56.959729179Z",
+        "55ca9e073295e960a84093476af397170c5ced27"
+      ],
+      "three_diffs_empty": true,
+      "artifact": [
+        16349122880,
+        875,
+        "9c2fc1b060d49eb4a8f380d84ada58c93503b0f9ae1045df471978eb708c221c"
+      ],
+      "parameters": {
+        "precision": 112,
+        "time_nodes": 57,
+        "angular_nodes": 1024,
+        "quarter_steps": 8192,
+        "root_steps": 32768,
+        "coordinate_scale": 524288
+      },
+      "scope": "All h>=1/8/every ordered actual hard pair, core normal quotient>.21108057. Both sufficiently thin exact collars retain open.21 signed normal bundle. Not boundary-set or closed-body reach."
     }
   },
   "sp": {
@@ -397,6 +429,21 @@
       "head": "db02893954a2bf0ee44d25a3f48aad96c59e3a74",
       "three_diffs_empty": true,
       "scope": "Native actual read/time preserved in published HANDOFF and log;4literal modules copied,zero science."
+    },
+    "local_recovery_R1532": {
+      "reads": [
+        [
+          "2026-12-10T00:27:23.764937Z",
+          "9d925b7f99858691dc590fc5798a89ea34ac2c95"
+        ],
+        [
+          "2026-12-10T00:33:33.219868Z",
+          "a579d45c62c30684fb8908defe1529b0b460bcde"
+        ]
+      ],
+      "three_readme_blobs_unchanged_both": true,
+      "scope": "Terminal recovered using explicit/tmp. Isolated shallow blob-filtered sparse checkout; local publication reached capacity calculation199490097->199520865 then exec transport disconnected. Main lackedR1532 at00:35:33. Original native publisher resumes publication only;no science rerun.",
+      "quota_reset_utc": "2026-12-10T00:30:54Z"
     }
   }
 }

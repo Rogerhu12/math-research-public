@@ -195,3 +195,5 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 - [R1530](results/R1530-uniform-all-pair-positive-boundary-winding-on-one-exact-signed-collar.md): one exact shared-metric signed collar has terminal K=.035 and Hopf winding+2 for every continuum time pair, including normalized diagonal, with limiting C<4.545199. Complete disks remain unconstructed.
 
 - [R1531](results/R1531-a-flat-tangent-subreach-cuff-bounds-one-graph-with-an-area-budget.md): a subreach planar Jordan cuff with flat tangent trace bounds one graph in any genus, with explicit pointwise height/slope and intrinsic area bounds. Actual compactR1511 small cuff forces replacement area<1.045pi a²; no finite-branch continuation bound follows.
+
+- [R1532](results/R1532-entire-time-normal-tube-for-the-exact-core-and-signed-collars.md): full-time true S4 core normal-chord quotient>.21108057 and global embedding; both sufficiently thin exactR1530 collars retain one common open.21 signed normal bundle. Cap interactions and closed reach remain separate.
