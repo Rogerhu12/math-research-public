@@ -104,6 +104,33 @@ class Window:
                 if len(out)>=20:return out
         return out
 
+def independent_amplitudes(W,all_x,modes,budget):
+    from scipy.optimize import linprog
+    rows=[];rhs=[];size=len(modes)
+    for t,x,x0 in zip(W.times,all_x,W.base):
+        if W.timeweight(t)<.01:continue
+        T=x[:,1:3];U=inverse_frame(T);N=np.cross(T[:,0],T[:,1]);N/=np.linalg.norm(N,axis=1)[:,None]
+        h=np.einsum('na,nja->nj',N,x[:,3:])[:,[0,1,1,2]].reshape(-1,2,2)
+        k,v=np.linalg.eigh(U@h@U.transpose(0,2,1));L=W.B.L;LT=L@T
+        g,vv=np.linalg.eigh(LT@LT.transpose(0,2,1))
+        ids=np.unique(np.r_[np.argsort(abs(k).max(axis=1))[-32:],np.argsort(abs(g-1).max(axis=1))[-12:]])
+        T=T[ids];Num=N[ids];U=U[ids];x=x[ids];x0=x0[ids];L=L[ids];v=v[ids];vv=vv[ids];g=g[ids];k=k[ids]
+        weights=[z[ids] for z in W.weights];yy=W.B.y[ids]
+        D=np.stack([apply_fields(x0,t,yy,weights,[dict(z,alpha=1.)],W.anchor,W.M.start)-x0 for z in modes],axis=-1)
+        T1=D[:,1:3];G1=np.einsum('nia,njak->nijk',T,T1);G1+=G1.swapaxes(1,2).copy()
+        inv=U.transpose(0,2,1)@U;Gamma=x[:,3:]@T.transpose(0,2,1)@inv
+        h1=np.einsum('na,njak->njk',Num,D[:,3:]-np.einsum('nji,niak->njak',Gamma,T1))[:,[0,1,1,2]].reshape(len(ids),2,2,size)
+        for axis in range(2):
+            e=(U.transpose(0,2,1)@v)[:,:,axis];eq=(L.transpose(0,2,1)@vv)[:,:,axis]
+            dk=W.M.r*np.einsum('ni,nijk,nj->nk',e,h1-k[:,axis,None,None,None]*G1,e)
+            dg=np.einsum('ni,nijk,nj->nk',eq,G1,eq)
+            for sign in (-1.,1.):
+                rows.append(np.c_[sign*dk,-np.ones(len(ids))]);rhs.extend(-sign*W.M.r*k[:,axis])
+                rows.append(np.c_[sign*dg,np.zeros(len(ids))]);rhs.extend(budget+.0008-sign*(g[:,axis]-1))
+    if not rows:return None
+    lp=linprog(np.r_[np.zeros(size),1.],A_ub=np.vstack(rows),b_ub=np.asarray(rhs),bounds=[(-.18,.25)]*size+[(.994,None)],method='highs')
+    return lp.x[:size] if lp.success else None
+
 def totals(rows):
     return dict(g=max(x['g'] for x in rows),f=max(x['f'] for x in rows),support=min(x['support'] for x in rows),mirror=min(x['mirror'] for x in rows),
                 ordinary=max(x.get('ordinary',0.) for x in rows),opposite=min(x.get('opposite',1.) for x in rows),penalty=sum(x['above'] for x in rows))
@@ -133,8 +160,11 @@ def main(root,aux,out):
         for width in np.array((.026,.048,.075))*(1.+.11*(it%3)):
             new=W.propose(X,rows,width)
             if not new:continue
-            for alpha in (.018,.045,.09,.17):
-                cc=controls+[dict(z,alpha=alpha) for z in new]
+            coeff=[(a,np.full(len(new),a)) for a in (.018,.045,.09,.17)]
+            vector=independent_amplitudes(W,X,new,peak)
+            if vector is not None:coeff.extend([(lab,s*vector) for lab,s in ((11.,1.),(12.,.5),(13.,.25))])
+            for alpha,amplitudes in coeff:
+                cc=controls+[dict(z,alpha=float(a)) for z,a in zip(new,amplitudes) if abs(a)>1e-9]
                 g=totals(W.measures(W.fields(cc),False));tests.append([width,alpha,g['f'],g['g']])
                 if g['g']>peak+.001:continue
                 cost=objective(g)
