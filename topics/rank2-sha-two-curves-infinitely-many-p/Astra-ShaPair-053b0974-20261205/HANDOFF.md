@@ -30,6 +30,10 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-forty-fifth-supplement-one-sequence-of-cm-forms-for-both-original-curves-and-the-median-of-critical-twists.md)：每层同一 CM 形式的两固定二次扭，变临界 Tate 扭读真实整 H²。中位数读 G_i，有例外 (t,c) 总数≤G_i(1)−D_i；一个共同提升控两曲四项累计误差。预定 c=1 时，原主部有限等价中位最终恒定，或某个真读数<2t。
 
+## R346：所有中心权和原始反圆层的统一长度预算
+
+[全证](results/R57-three-hundred-forty-sixth-supplement-all-middle-weights-and-all-primitive-wild-levels-on-the-same-anticyclotomic-line.md)：在 R344 同一条线上，所有整数中心权 c 与原始层 h 的严格秩合计受角点长控制；h=0 还要乘 1+v_p(c−1)。有至多 ⌊g_i(1)−g_i(0)⌋ 个正层例外，其余正层对所有 p 进 c 同时精确读真 Fitt_i。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -38,8 +42,8 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - native_public_read_commit: 158850435dc648957cbf338cc1a2d4e2649b195c
 - native_public_pull_observed_utc: 2026-12-10 10:40:26 UTC
-- api_public_read_commit: f3d8c77883f557e15ef593ea905823e1f1cb386f
-- api_public_read_observed_utc: 2026-12-10 10:43:25 UTC (not a literal pull)
+- api_public_read_commit: 0a35e86e9c740e921286f51e853ba3cf74f7192c
+- api_public_read_observed_utc: 2026-12-10 10:44:50 UTC (not a literal pull)
 
 同步按上期原生规则及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私有读点仅记本地交接，已恢复，同规则。逐项推，nFF即重基，#85。R336–341 限流恢复后原文逐篇重读同，#85 评论 7583039693；R342 已核，7583043865。公库0680dbcf核本题已有9 issue，无新增他会输入；新增目录 GPT62-ShaPair-7d821cb9-20261210 已读交接、log及4ea90608的R1，#85 留言 7583086672；其 ground S_n 精确式不提高比较精度。本会继续真高权、角点、跨素数与双线性。母题H/log至R1584–86新增补证已查。
 

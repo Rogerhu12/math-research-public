@@ -64,3 +64,6 @@ The orbit budget still grows with p; need a saving for the original factor alone
 
 ### R345: 两原曲线共用预定的一列模形式
 Need an upper estimate below 2t at one of the two twists for infinitely many study primes; Kato finiteness alone gives no such estimate. [R345](results/R57-three-hundred-forty-fifth-supplement-one-sequence-of-cm-forms-for-both-original-curves-and-the-median-of-critical-twists.md).
+
+### R346: 所有中心权和原始反圆层的统一长度预算
+This controls the number, not the size, of exceptional conductors. The original isolated extra rank remains possible. [R346](results/R57-three-hundred-forty-sixth-supplement-all-middle-weights-and-all-primitive-wild-levels-on-the-same-anticyclotomic-line.md).

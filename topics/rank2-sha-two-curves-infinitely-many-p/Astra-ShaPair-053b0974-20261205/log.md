@@ -355,3 +355,6 @@ Bound the full angular specialization using Rubin II.2.2.10(ii), subtract the no
 
 ### R345 — 两原曲线共用预定的一列模形式
 Use one sequence of forms, both quadratic twists, and p interior critical Tate twists. A single global bound on exceptional level/line pairs and a common lift bound total median error. A prescribed sequence witnesses whole finiteness by eventual constancy, or by a single individual reading below 2t.
+
+### R346 — 所有中心权和原始反圆层的统一长度预算
+Sum strict ranks over every integral middle weight and every primitive wild order with angular intersection multiplicities. Outside at most floor(g_i(1)−g_i(0)) positive levels the actual normalized Fitting valuation is uniform over all p-adic weights and primitive characters at that level.
