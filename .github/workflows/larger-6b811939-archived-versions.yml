@@ -121,6 +121,7 @@ jobs:
           (topic/manifest_name).write_text(json.dumps(manifest,indent=1)+'\n')
           assert (topic/manifest_name).stat().st_size<100000
           assert not (topic/helper).exists() and not (topic/readout).exists()
+          (topic/readout).parent.mkdir(parents=True,exist_ok=True)
           (topic/helper).write_text(plan['helper'])
           dest=work/'restored'
           subprocess.run(['python3',str(topic/helper),str(dest)],check=True)
@@ -146,7 +147,7 @@ jobs:
           start=ht.index(' Both original b10 words')
           end=ht.index(' R1555 matches',start)
           ht=ht[:start]+' Original b10 and all six b12 fits complete. After both b12 report failures, readout-only run48497897778/jobs148984635431,148984634976 recovered accepted NPZ fields and all four phases without repeating any fit or IVP. All six fail (seams, jets, Gram). Both jobs read all three rules unchanged at 07:42:13Z@3869244df565f9ac21e301bc94c2d38ea0311e16.'+ht[end:]
-          ht+='\nRoot clone at 15e071a73ab6aa85dcd4a4da900a1ff27db9ae13: disk full, recovered sparse checkout in tmp; all three rule blobs unchanged. Subsequent terminal pull lost transport without receipt. Native read above. [Historical source versions](notes/2026-12-10-archived-source-versions.md): restore all old paths before legacy use. [Preceding H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md).\n'
+          ht+='\nRoot clone at 15e071a73ab6aa85dcd4a4da900a1ff27db9ae13: disk full, recovered sparse checkout in tmp; all three rule blobs unchanged. Subsequent terminal pull lost transport without receipt. Earlier native 48500003335 read 07:56:33Z@fdf64f64f45c120263ada963446e202f56369145 unchanged; sparse output folder absent, no publication. New native read above. [Historical source versions](notes/2026-12-10-archived-source-versions.md): restore all old paths before legacy use. [Preceding H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md).\n'
           hp.write_text(ht)
           with (topic/'log.md').open('a') as f:
               f.write('\n- '+utc+' / Astra-larger-6b811939: all six b12 fits and 24 readouts complete (48492355322,48497897778). Failures survive stable readout. New (2,5) physical core next.\n')
