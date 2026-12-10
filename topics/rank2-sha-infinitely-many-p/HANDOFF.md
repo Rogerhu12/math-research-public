@@ -49,3 +49,9 @@ R1590 的原始积分平均已给定一组小整数代表的精确局部秩。�
 固定j零有限族在同一批不少于X^(1−o(1))个普通研究素数上同时满足原次线性界，常数可任意接近e^(−γ)/2。[完整证明](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md)。
 
 实际同步：2026-12-10 11:40:50 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7ebb4cefa05b8064ebfb879e42f09c40eea0876b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1591补证：Two bounded signed factors at every inert study prime
+
+每个好惯性研究素数非平分量的两个真有界有符号组合给出Heegner对数平方乘积非零；平凡分量仍含原曲线零点。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
+
+实际同步：2026-12-10 11:40:53 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **216020b61a16cdb988cacc13b25da3f949fa0f03**；相对前次已读提交，根 README 与本课题 README diff 均为空。
