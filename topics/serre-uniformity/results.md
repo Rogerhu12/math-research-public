@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-exact-cassels-tate-radicals-on-the-unramified-cubic-lines-from-one-class-and-its-two-translates**（已证明）：[完整证明](results/R2119-exact-cassels-tate-radicals-on-the-unramified-cubic-lines-from-one-class-and-its-two-translates.md)。原宽六在指定局部条件下，所有未分歧三次线的 Cassels–Tate 根基由普通类群或模 9 射线类群商精确判定。p≡1 mod 9 时原二标线同时在两靶根基内或同时在外，由一个 p 上素理想决定。给三指数共同计数式及一侧精确满三 Selmer 维数。
+
 - **R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent**（已证明）：[完整证明](results/R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent.md)。任意原 K、整或非整 J、p≡1 mod 3。原三次域上三同源 Selmer 线可提升到对偶满三 Selmer 群，当且仅当有限个迹零对角三次式之一处处可解。普通理想类检验失败即迫原线在 Cassels–Tate 根基外，三同源 Sha 至少二维，满三 Selmer 上界省二。两侧所有线皆可检验。
 
 - **R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three.md)。任意实际 K、整或非整 J、p≡1 mod 3 的每个宽六靶。原二标 S₃ 线都在首侧三同源及满三 Selmer 群中，原三次域迹零范型处处表示 2s/b。秩零则原线进入 Sha[φ]，解析秩零则 Sha[3] 至少二维。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b137d89efc3b8381744d997ac395b9223aa5e83e。
+最近读过 README 的提交：b295e027fd97e7c8f30b67bd951e7a28d9b746f0。
 
 ## 近期已证明
+
+- **R2119-exact-cassels-tate-radicals-on-the-unramified-cubic-lines-from-one-class-and-its-two-translates**（已证明）：[完整证明](results/R2119-exact-cassels-tate-radicals-on-the-unramified-cubic-lines-from-one-class-and-its-two-translates.md)。原宽六在指定局部条件下，所有未分歧三次线的 Cassels–Tate 根基由普通类群或模 9 射线类群商精确判定。p≡1 mod 9 时原二标线同时在两靶根基内或同时在外，由一个 p 上素理想决定。给三指数共同计数式及一侧精确满三 Selmer 维数。
 
 - **R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent**（已证明）：[完整证明](results/R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent.md)。任意原 K、整或非整 J、p≡1 mod 3。原三次域上三同源 Selmer 线可提升到对偶满三 Selmer 群，当且仅当有限个迹零对角三次式之一处处可解。普通理想类检验失败即迫原线在 Cassels–Tate 根基外，三同源 Sha 至少二维，满三 Selmer 上界省二。两侧所有线皆可检验。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target**（已证明）：[完整证明](results/R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target.md)。原 K=k₂=M：任意分母排 x=Jb 在 19 的 [2] 和 43 的 [9] 两个局部槽。大整点三支撑必有共同真素；R=R_{Jb}<cp^δ 则 2+2a≤dim Sel₂(A_x)≤1+dim Cl(Q∛x)[2]。R=1 的任意分母只余 4、12 两类，且分母高度占比趋于一。
 
-- **R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type**（已证明）：[完整证明](results/R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type.md)。真极与实际 S₃ 二标：每个剩余阶＞4 的主系列提升还有原二标标准表示的投影，η(2)≠±1 时仍在层 9p^{2a}。两符号域为不同虚二次域且 J 非立方，得八维中心零值；二标域 M 时两种三次方向各有零值。
-
 ## 当前缺口和工作文件
 
-把不同实际三次曲线的第二次下降放进同一个普通类群及局部三次剩余矩阵。
+把同一精确判据移到真实 p* 二扭并保留可变类群，继续主系列和超尖型的角标记分析。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
