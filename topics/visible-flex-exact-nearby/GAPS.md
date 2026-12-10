@@ -11,6 +11,8 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 低端口怎样接完整余阵
 
+[两根真点矩阵](results/R634-the-actual-physical-point-matrix-at-both-turns.md)已合入全P6读数与真径向余迹，得C最小奇值>.00015464、逆<6467，解决下列旧节点门。仍须独立相位、三控和全波双臂；当前33296维未减。以下先前结果只说明来源。
+
 [两端完全独立](results/R634-releasing-the-graph-on-both-physical-node-loads.md)已恢复第357个正向；714型恰357正357负，不预定两侧配对。下一步接原根元内部、连续余和完整波。
 
 [完整共同惯性](results/R634-the-common-inertia-of-both-complete-terminal-forms.md)已经将以下原八维改进为356维并定出另一负线。原八维算法留作来源。真根元内部、连续余及全波仍未还原。[同阶坐标](notes/2026-12-10-e68bc6c3-R634-physical-meridian-and-optical-high-at-the-same-cutoff.md)允许用原物理355和光学355起直接拼接，须保留两个端点重叠项。
