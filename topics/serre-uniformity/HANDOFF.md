@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a53239e860d34142015cd9a4937b4af1321b3389。
+最近读过 README 的提交：5820d777bfbb62567aa8b442a412cce51230f88b。
 
 ## 近期已证明
+
+- **R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison**（已证明）：[完整证明](results/R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison.md)。任意实际 K、p 在固定 M=Q(√−3) 分裂或惰性，大实尖均迫 x=J^{−ε} 的整个指定 CM 半轨非零；k₂=M 时另得 U^{−ε},V^{−ε}。点域只需 A[6p],E[6]，不含原 p 标记要求。
 
 - **R2119-both-original-integral-cardano-sides-have-positive-rational-rank**（已证明）：[完整证明](results/R2119-both-original-integral-cardano-sides-have-positive-rational-rank.md)。K=k₂=Q(√−3) 的任意原整点、所有充分大异常 p，两侧 A_{b/U} 与 A_{b/V} 的有理秩都正。最后 (2,9) 对由 U/b=3 立方类上的有界导子正号轨完全排除。四个原支撑分别获得独立近线性导子条件。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction**（已证明）：[完整证明](results/R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction.md)。非立方且 K≠Q(√−3) 的温和 e=4 障碍改用原三分划表示，借同一双二次射影提升重配，两诱导行列式抵消。逐个 9p 偶中心超尖系统迫正号中心零，拆分后各因子也正；有极点还得共同的不可约权标族。
 
-- **R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole**（已证明）：[完整证明](results/R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole.md)。真极点的三项权投影在每个指定的三次特征下都非零。非立方原 J 的全部 9p 双奇中心形式共有同一正号零权，包括野核相同；只余温和 e=4 且三旋量局部不可约一支。
-
 ## 当前缺口和工作文件
 
-去除 K=M 的假设：p 处取非分裂正规化子不变线，在 3p 或 6p 上强制只含原 J 或 U,V 的特征空间。剩余两侧正秩与变化域均须继续。
+将大实尖的定理接上两种 p 分解下的本原中心平均，给出与实际 K 无关的原 J 三次支撑约束。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
