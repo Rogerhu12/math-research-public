@@ -291,3 +291,5 @@
 2026-12-10 10:37:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：One fixed polynomial for both types with an exact factorial comparison。两型原测试放进同一个系数格。ordinary单位矩成本逐阶e−v(n!)，inert的伴随多项式导数给同一精度。第二商每处循环，整体阶与N!比较误差O(√N log N)，原P的阶精确保留。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:37:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Uniqueness of the actual polynomial among all first-lattice solutions。由有限个选定split处全截断条件，反推真实迹等式。极点迫次数≤15；2、3、5轨道数乘积90及交换代数维数迫原线重数一。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:37:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Every algebraic germ of the first lattice and the two original derivatives。分支点与极点的拉回计数迫无分歧覆盖。所有升层旧特征空间由Norm=M²的CM映射完整生成。因此所有合格代数芽皆为原C的范数一变换有限和；两型一导只乘系数和。完整源稿已逐字收录正式证明。
