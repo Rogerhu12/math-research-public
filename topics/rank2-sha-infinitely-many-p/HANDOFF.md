@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：be7b207c9ec3ec1c16d637343c2a6e9c567a6587
+最近读过的提交：21ac7f4dddcf98825fcfa3a5cf01d27ce9b570fb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -99,3 +99,7 @@ Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留
 ### R1638补证：The mixed lifting obstruction on the two third-order classes
 
 实际第三阶两类满足公共核上的混合提升矩阵约束。[完整证明](results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md)。
+
+### R1638补证：Prescribed absolute and relative mixed lifting forms
+
+同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。[完整证明](results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md)。

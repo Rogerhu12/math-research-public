@@ -99,3 +99,5 @@
 2026-12-10 16:53:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：Concentrating the critical type in one fixed CM direction。固定范十三方向承载唯一临界型原像；真实二差及低阶余项给出临界盘均方下界。
 
 2026-12-10 16:53:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638补证：The mixed lifting obstruction on the two third-order classes。实际第三阶两类满足公共核上的混合提升矩阵约束。
+
+2026-12-10 16:53:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638补证：Prescribed absolute and relative mixed lifting forms。同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。
