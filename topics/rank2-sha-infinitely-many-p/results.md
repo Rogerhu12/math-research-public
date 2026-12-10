@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1739（The ordinary Mellin quotient is outside the field of finite translations in residue characteristic）**。原普通 Mellin 商模研究素数不在有限平移代数的分式域里，任何非平凡有限滤波后非零筒数仍趋于无穷。[完整证明](results/R1739-the-ordinary-mellin-quotient-is-outside-the-field-of-finite-translations-in-residue-characteristic.md)。
+
 - **R1738（The exact central-value valuation on the two-inert-prime pencil）**。两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
 
 - **R1737（A test with one tame cyclic direction and a bound on the original exponent）**。用一条驯循环方向逐次检验双导数。独立通过的泛函给出原主部每层维数和整个指数的上界。[完整证明](results/R1737-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md)。
