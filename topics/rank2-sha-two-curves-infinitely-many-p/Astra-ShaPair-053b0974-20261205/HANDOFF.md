@@ -68,6 +68,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-twenty-fifth-supplement-one-rational-numerator-for-all-matched-ordinary-primes.md)：同一有理数 C=(2π^{2s}/√30003)(s+k)!(s−k)! L/Ω^{4s+2} 在固定集外整，所有普通匹配处赋值等于 R424 全长度。
 
+## R426：两权相等边界的正第一矩与全长度转移
+
+[全证](results/R57-four-hundred-twenty-sixth-supplement-positive-first-moment-and-the-whole-transfer-at-the-diagonal-boundary.md)：s=k=48ht 每条固定等差线上中心第一矩有正主项和幂次节省，全部大 t 非零。零权处仍是单位，R423–425 的整比较延伸至此。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -76,6 +80,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：证明 s=k 临界边界上全尾非零，去掉第二个权重差和升算子。
+下一步：在边界剥去共同阶乘与周期，求单一有理 Petersson 投影的分母和固定素数幂进程的斜率。
 
-最近读点：36be5ea001980528a340acd6df59b90248c2f32d
+最近读点：390ddc5b3f56a3e8677e0e3ab40294b4811e85a4
