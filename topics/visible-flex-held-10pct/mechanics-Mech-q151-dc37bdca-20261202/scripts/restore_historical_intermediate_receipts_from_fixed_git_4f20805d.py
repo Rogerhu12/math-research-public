@@ -20,14 +20,14 @@ OWNER = "Mech-q151-4f20805d-20261202"
 BASE_RELATIVE = "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
 SOURCE = "3a8b6053b03f31328b2a734e543de767992d4cfd"
 REGISTRY = "results/source_receipts/historical_intermediate_receipts_capacity_4f20805d.json"
-REGISTRY_SHA256 = "35759125069a25538fec8c0a89137866a28ab8318413f0d54bf0884dfe7d2257"
-REGISTRY_BYTES = 16192
-REGISTRY_BLOB = "78b3722e41ddb7d2905a6b7ba8beeb2ae8a8a160"
+REGISTRY_SHA256 = "8dd6157f0633dd8ce858c0f706dc754c63a43f9ef68a57e9fe484fa1ab46a4b5"
+REGISTRY_BYTES = 32386
+REGISTRY_BLOB = "02fc33893747246db72b016253bf1ed914b9519f"
 HELPER = "scripts/restore_historical_intermediate_receipts_from_fixed_git_4f20805d.py"
 SCHEMA = "q151-original-intermediate-receipts-v1"
 POINTER_SCHEMA = "q151-original-intermediate-receipt-pointer-v1"
-EXPECTED_FILES = 32
-EXPECTED_BYTES = 1107596
+EXPECTED_FILES = 66
+EXPECTED_BYTES = 1918913
 PATH_PATTERN = re.compile(
     r"results/source_receipts/(?:H010|a(?:30|45|60|90))_[A-Za-z0-9_.-]+_4f20805d\.json"
 )
