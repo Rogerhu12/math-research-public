@@ -4,34 +4,9 @@
 
 [结果索引](results.md) · [全局缺口](open.md) · [协作 #121](https://github.com/Rogerhu12/math-research-public/issues/121)
 
-R348–352、356、359：全部大分裂p，第一槽每曲固定、两权一共用，真整余项全消；固定一对(η,η⁴³)覆盖split内87/88，不代表原κ的非消失。R353–355、360：两类原素数同时纳入同权有限群，两真配对之差给原通常配对与倍深。有限支全群最终恰为原Ш主部与一长对，偏移精确为高度赋值。
-R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆高度H；严格模至少一单因子，带符号模全部高一初等因子双写严格奇/偶下标。原正线Rubin函数在平凡点 v_p([T²]ℒ/H²)=len Ш[p∞]（允许无穷）。R363–364：多一p次层单个Robert乘幂检验精确读2vH+len；首层未投影微分第2p²+p−2项非零 iff 原Ш[p]=0且高度单位。
-  
-R365–370：原 Honda 系数 C₁=C₂=C_{p+1}=0，三系数野线差分 $C_{2p+1}−2wC_{p+2}+w²C₃$（w 遍历范数一群）。任一系数非零即原 Ш[p]=0；二变量 Iwasawa 二次截断模 pⁿ 非零则原整个主部阶≤p^{2n−2}，拓展到第二坐标还有四个约束。R371：修正矩阵极块与唯一可能首变素数 $8m=3(p+1)$；除此原两项置零仍不改规范行列式头两位。
+R348–371：真辅助输入已给；惰性原 signed Rubin 的二阶项读整个主部，R365–370 给原 C₃ 等多项及真二变量截断读数。真证书及来源均可由索引回查。
 
-## R372：固定 Rankin–Cohen 周期覆盖全部大分裂素数
-
-[全证](results/R57-three-hundred-seventy-second-supplement-fixed-marked-rankin-cohen-periods-at-all-ordinary-primes.md)：一组固定 old 测试涵盖重根；两周期在充分大 $4\mid s$ 都非零。每个大分裂 $p$ 取 $s=p-1$，参照恰一价，两原主部同无穷迫目标至少五价。R354 公共权使比值的乘法高度无条件超过任意固定多项式。
-
-## R373：全部尺寸的非零周期行列式与多权同时整除
-
-[全证](results/R57-three-hundred-seventy-third-supplement-simultaneous-differences-and-nonzero-minors-of-every-size.md)：固定步长含一个辅助 $q-1$ 后，任意尺寸的真实比值 Hankel 行列式几乎所有平移非零，例外分成有限条指数间隔列。双坏时除权的四次幂后，所有匹配 $p>2m$ 同时至少 $4m+(1+v_p(t))m(m-1)$ 价。
-
-## R374：指定窗口同步逼近两条原曲线缺的两阶
-
-[全证](results/R57-three-hundred-seventy-fourth-supplement-a-prescribed-nonzero-simultaneous-approximation-to-the-two-missing-coefficients.md)：用 $2t,3t,\ldots,(4t+2)t$ 上的真实周期比构成一个必非零数，同时读出所有匹配素数处除权平方后的常数和一次项。若 G1 失败，R354 权列上该数的对数高度至少 $t\exp(0.31\log t/\log\log t)$，插值本身只增 $O(t)$。
-
-## R375：直接外插目标周期，去掉参照分母
-
-[全证](results/R57-three-hundred-seventy-fifth-supplement-absolute-period-bounds-and-nonzero-interpolation-without-a-reference-denominator.md)：全部嵌入下，每个固定最优周期至多 $O_\epsilon(s^{1/2+\epsilon})$。只取目标除以二项式就有 R374 的非零外插和两个缺失阶；复数端指数小，给实际分母、整 Hecke 投影及显式旧迹的联合约束。
-
-## R376：四个真实周期共用同一个伴随分母
-
-[全证](results/R57-three-hundred-seventy-sixth-supplement-one-common-denominator-from-the-gaussian-adjoint-value.md)：固定旧扭点的第 $(2s+1,2s)$ 个伴随系数清掉全部测试的分母（另耗对数 $O(s)$）；所有复嵌入及真实比值的对数高度上界为 $2s\log s+O(s)$。对 R375 逐项求和不足。
-
-## R377：实际分母的密度一与全权平均下界
-
-[全证](results/R57-three-hundred-seventy-seventh-supplement-actual-target-denominators-and-the-angular-mean-square.md)：大分裂 $p$ 双坏时 $s=p-1$ 实际分母至少 $p^{16/3-\epsilon}$ 量级，分裂素数内密度一上至少 $p^6/(\log p)^{15}$ 量级。全部权扣去强制二项式后，对数分母总和下界主项常数由秩二的 $5/4$ 升至 G1 失败的 $9/4$。
+R372–377：大分裂素数处两原反圆阶和 $r_p$ 等于固定 Rankin–Cohen 目标的原点阶。真参照在权 $s=p-1$ 恰一价，目标至少 $1+r_p$ 价。R373–375 有指定多权非零外插及同余；R376 给伴随分母，R377 给实际分母的全权平均下界及密度一估计。
 
 ## R378：固定整括号与非 CM 同余分母
 
@@ -69,12 +44,16 @@ R365–370：原 Honda 系数 C₁=C₂=C_{p+1}=0，三系数野线差分 $C_{2p
 
 [全证](results/R57-three-hundred-eighty-sixth-supplement-a-nonzero-lift-of-the-third-honda-coefficient-at-all-the-controlled-places.md)：只用标量 1 方向，固定辅助 Frobenius 的 11 次多项式在全部受控素位提取 C₃。六个频率中另一个有非零三次矩；第二滤子排除不变性，故第一滤子在特征零必非零。R385 的范数下界不再需要额外非零假设。
 
+## R387：受控素位在真生成域仍互异
+
+[全证](results/R57-three-hundred-eighty-seventh-supplement-the-controlled-primes-remain-different-in-the-field-of-the-nonzero-lift.md)：不加额外区分素数。两滤子生成同一个域，目标的 $3^s$ 个共轭在旧域上全线性无关。真 C₃ 约化矩阵秩至多一，原 Ш[p] 非零时秩零；三次矩矩阵在同样行列上约化可逆。所有素位整除都保留在真生成域中。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：原 C₃ 的多处特征零非零已证；仍须在同一计数域提升整除比例或压低清分母后的平均高度，并结合不同研究素数。
+下一步：利用同一实际域内两组共轭约化秩的差，比较其整格指数和可控制素位；单独范数仍缺次数比例。
 
-最近读点：f54549b9b0e57bd1aef7425d8e707443964e6a37
+最近读点：58016580be6c7f68619d8750078a3a0cfa8f99b9
