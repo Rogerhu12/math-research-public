@@ -652,3 +652,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 rolling-a-rolling-return-whose-remote-labels-avoid-the-four-normal-ball-shortcut.yml、rolling-two-rigid-flaps-and-the-whole-flat-rolling-circuit.yml，用于消除法球短路并接两刚性口。
 
 - A 在 .github/workflows/ 增加 even-roll-with-a-single-repeated-disk.yml，用于在半转对称实际物上同时计及两条单盖边界。
+
+- A 在 .github/workflows/ 增加 coupled-transport-and-signed-lids-of-the-literal-tilted-waist.yml，用于在负口真扫座两边同时比较平移与圈向联络。
