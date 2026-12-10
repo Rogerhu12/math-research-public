@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：e6374473ecc93a92a04afd4ea912fbfb35204792。
+最近读规：5ea80f31312fb16bc1d4dfde58d097b8bffdad9b。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -83,3 +83,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 双直接传输后的完整余阵](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：保每个原消元，再消1361，当时余33299；整已解块弱<34.66、四阶<258/301。
 
 - **已证明** [R634 同余档六个物理方向](results/R634-six-physical-waves-inside-the-complete-exterior.md)：南2,4,5,6,7,9与北2,3,6,9,8,5，实盒2048端点；已解块弱<72.2、四阶363/581，余33296。
+
+- **已证明** [R634 两移动真实曲率角的入射压力](notes/2026-12-10-e68bc6c3-R634-the-two-incident-curvature-pressures-of-the-genuine-body.md)：增强源全正域实尾24576起南<9.74448e−9、北<5.11924e−10；须同图接负带。
