@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5820d777bfbb62567aa8b442a412cce51230f88b。
+最近读过 README 的提交：78b06bcb69e83438acbf8e996ac9c834f88951fc。
 
 ## 近期已证明
+
+- **R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field.md)。任意实际 K，大实尖时原 J^{−ε} 的正号迫 p ≪η (1+R_J)^{1+η}；k₂=M 的 U,V 也各自成立。分裂 p 只平均单位直线，保留真实二、三处和指定半轨。
 
 - **R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison**（已证明）：[完整证明](results/R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison.md)。任意实际 K、p 在固定 M=Q(√−3) 分裂或惰性，大实尖均迫 x=J^{−ε} 的整个指定 CM 半轨非零；k₂=M 时另得 U^{−ε},V^{−ε}。点域只需 A[6p],E[6]，不含原 p 标记要求。
 
@@ -26,10 +28,8 @@
 
 - **R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters**（已证明）：[完整证明](results/R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters.md)。在原极点上可先指定任意旋转方向，再得至少 ⌈√((p−1)/2)⌉−4 个范数扭，各对该中心整族形式同时给出非零对数。两张平移矩阵的逐项积为单位阵；可预先指定忠实权。
 
-- **R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction**（已证明）：[完整证明](results/R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction.md)。非立方且 K≠Q(√−3) 的温和 e=4 障碍改用原三分划表示，借同一双二次射影提升重配，两诱导行列式抵消。逐个 9p 偶中心超尖系统迫正号中心零，拆分后各因子也正；有极点还得共同的不可约权标族。
-
 ## 当前缺口和工作文件
 
-将大实尖的定理接上两种 p 分解下的本原中心平均，给出与实际 K 无关的原 J 三次支撑约束。
+改用未抵消的二处尖型，计算真实二分点符号扭后的互补号和支撑，特别是原 J 的立方情形。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

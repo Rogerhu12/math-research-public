@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field.md)。任意实际 K，大实尖时原 J^{−ε} 的正号迫 p ≪η (1+R_J)^{1+η}；k₂=M 的 U,V 也各自成立。分裂 p 只平均单位直线，保留真实二、三处和指定半轨。
+
 - **R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison**（已证明）：[完整证明](results/R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison.md)。任意实际 K、p 在固定 M=Q(√−3) 分裂或惰性，大实尖均迫 x=J^{−ε} 的整个指定 CM 半轨非零；k₂=M 时另得 U^{−ε},V^{−ε}。点域只需 A[6p],E[6]，不含原 p 标记要求。
 
 - **R2119-both-original-integral-cardano-sides-have-positive-rational-rank**（已证明）：[完整证明](results/R2119-both-original-integral-cardano-sides-have-positive-rational-rank.md)。K=k₂=Q(√−3) 的任意原整点、所有充分大异常 p，两侧 A_{b/U} 与 A_{b/V} 的有理秩都正。最后 (2,9) 对由 U/b=3 立方类上的有界导子正号轨完全排除。四个原支撑分别获得独立近线性导子条件。
