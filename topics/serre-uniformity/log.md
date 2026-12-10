@@ -268,3 +268,10 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:36:43.419377+00:00已读4aef7226bc5797bece8cb0725983e5d46e784c6a；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:37:29.751632+00:00 完成；已读 origin/main=49cd6d12a93580d7609dfaabc0b28cf28d956c10，根与本课题 README blob 核对无变。
+
+2026-12-10 08:38:06 UTC / Astra-serre-272e3495-20261206：results/R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison.md完整证明及接续记录同步。
+四个 d 与任意惰性 p 的满 6p 比较，二标只保留判别式取向后，所有原有理点可由保 j 的有理自同构移到 O 的同一 d 处剩余盘。参数 t=√d·b，b∈Z_d，每值确有局部满标提升；本原商与对数方程下降，换标和许可的扭只整体变号。没有进一步局部同余或全盘唯一性结论。
+核验与边界：取向翻转在 A₃ 商上才是全局自同构；δ=9 时先用全局 CM 同源给的辛扭转把极小判别式赋值调成 3。相同光滑特殊纤维给严格辛比较，再用 3,p 独立标量和二取向移到指定标记盘。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:37:29.751632+00:00已读49cd6d12a93580d7609dfaabc0b28cf28d956c10；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:38:34.851263+00:00 完成；已读 origin/main=e866148533b044c3a0ac62bc3fc882ced82bba19，根与本课题 README blob 核对无变。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison**（已证明）：[完整证明](results/R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison.md)。四个 d 与任意惰性 p 的满 6p 比较，二标只保留判别式取向后，所有原有理点可由保 j 的有理自同构移到 O 的同一 d 处剩余盘。参数 t=√d·b，b∈Z_d，每值确有局部满标提升；本原商与对数方程下降，换标和许可的扭只整体变号。没有进一步局部同余或全盘唯一性结论。
+
 - **R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk**（已证明）：[完整证明](results/R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk.md)。Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P−O 的全部 (p+1)/2 个旋转在 k 上线性独立，含平角和小阶；固定三商也给全部 (p+1)/6 角。非平三角保留变动的立方类。固定商已有 j=−12288000 的另一 CM 点在同盘且也给全角，故仅凭该商的秩不能排除。
 
 - **R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells**（已证明）：[完整证明](results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md)。原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
