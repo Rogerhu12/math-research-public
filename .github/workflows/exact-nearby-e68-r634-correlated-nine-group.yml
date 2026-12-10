@@ -89,12 +89,14 @@ jobs:
           echo "014c65216b029c83e6127d1ab312388212b4d21fbace913bdfa70c5c904396f9  $out/retained.zip" | sha256sum -c -
           python "$out/r634_correlated_exterior_arms.py" "$out/parents" "$(dirname "$(find work/cap -name two-complete-cap-price-tables.json -print -quit)")" "$out/result/physical-nine-group-arms.json" "$(find work/mass -name result.json -print -quit)"
           python "$out/r634_correlated_nine_group.py" "$out/retained.zip" "$out/result/physical-nine-group-arms.json" "$out/result"
-          sha256sum "$out/result"/physical-nine-group-arms.json "$out/result"/correlated-nine-*
+          sha256sum "$out/result"/physical-nine-group-arms.json "$out/result"/correlated-nine-{add.txt,keep.txt,result.json}
       - uses: actions/upload-artifact@v4
         with:
           name: r634-complete-correlated-nine-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/nine/result/physical-nine-group-arms.json
-            ${{ runner.temp }}/nine/result/correlated-nine-*
+            ${{ runner.temp }}/nine/result/correlated-nine-add.txt
+            ${{ runner.temp }}/nine/result/correlated-nine-keep.txt
+            ${{ runner.temp }}/nine/result/correlated-nine-result.json
           if-no-files-found: error
           retention-days: 7

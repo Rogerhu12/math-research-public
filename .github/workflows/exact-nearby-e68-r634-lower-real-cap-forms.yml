@@ -100,6 +100,9 @@ jobs:
           lo='const orders=[16384,20480,24576,28672,32768,49152,65536,131072,262144,524288,1048576,2097152,4194304,8388608,16777216,67108864,1073741824,4294967296,68719476736,1099511627776,4398046511104,70368744177664,281474976710656];'
           assert t.count(lo)==1
           prog=src.with_name('run-lower-real-cap-forms.mjs')
+          anchor="let body=part(base,'const kernels={','const pf=JSON.parse');"
+          assert t.count(anchor)==1
+          t=t.replace(anchor,anchor+"\nbody=once(body,'const hCuts=[2**42,2**46]','const hCuts=[]');")
           prog.write_text(t.replace(lo,'const orders='+json.dumps(order)+';'))
           result=out/'lower-complete-cap-forms.json'
           with result.open('wb') as f:

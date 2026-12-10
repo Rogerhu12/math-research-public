@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T09:21:00.471410+00:00。未完成，继续闭题。**
-[截至8bf85e0的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/8bf85e02bddc283936b2d8b883accba9b764f3ec/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T09:50:02.640613+00:00。未完成，继续闭题。**
+[截至1e1efc0的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/1e1efc0a17e78ba39d22e72b75764148b2adba06/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:21:00.471410+00:00@3f519e682d19e62d7700fc894d7b96eedb4d5712**，两规diff空；下次实际pull不迟于一小时。
-09:11磁盘满后恢复原生；另建临时稀疏部分克隆。09:21主机中断，接口已补发；09:43重获原生部分克隆后再断，接口续。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:50:02.640613+00:00@b369beb2bb30999748ad9e276c62435857d77fc5**，两规diff空；下次实际pull不迟于一小时。
+09:11磁盘满后恢复原生；另建临时稀疏部分克隆。09:21主机中断，接口已补发；09:43重获部分克隆后再断，接口补推；09:48重建部分克隆。九组48515944022@e480b1f2终校目录误匹配；低帽48517944284@1e1efc0a组装误取高阶。09:50原生拉后宿主再失，核题树后两处修复重跑。
 
 ## 固定对象和四个真正缺口
 
@@ -58,4 +58,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 09:45:41 UTC @2044d5d23ba9aec5a19326fa1ee4af473e879707; not a native pull.
+API rule/tree check 2026-12-10 09:52:21 UTC @859300ad5f48444b926ca361740ef21641b1923c; not a native pull.
