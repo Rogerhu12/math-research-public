@@ -223,7 +223,7 @@ def main(factory=Current):
     valid=[i for j,i in enumerate(feasible) if i and geom[j,2:].max()<1 and min(map(arb,sig[i]))>arb('.3') and arb(image[i])>0]
     # Retain all measured invariant changes even if the lowest tensor price has flat periods.
     select=min(valid,key=lambda i:(held[i,:2].max(),inv[i,0])) if valid else 0
-    info=dict(source_witness=A.hot.tolist(),phase_one=A.phase_one,parent=ID,world=A.world,target=A.ref.sha,candidates=ids,selected=select,
+    info=dict(saved_radius_trials=getattr(A,'pickup',None),source_witness=A.hot.tolist(),phase_one=A.phase_one,parent=ID,world=A.world,target=A.ref.sha,candidates=ids,selected=select,
               phase_count=len(clock),signed=sig,image=image,initial_D=str(A.D),area0=area0,
               working=work.tolist(),independent=held.tolist(),invariants=inv.tolist(),
               geometric_candidates=feasible,geometry=geom.tolist(),grid=[len(tt),len(qh),len(qg)],

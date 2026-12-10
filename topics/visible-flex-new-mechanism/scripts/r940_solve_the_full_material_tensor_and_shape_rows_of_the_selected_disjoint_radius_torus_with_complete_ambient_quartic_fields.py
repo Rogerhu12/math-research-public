@@ -156,7 +156,8 @@ def main():
     work,at=evaluate(A,ts,q,clock,coeff,gains);ids=[0]+[j for j in range(1,len(gains)) if work[j,:2].max()<work[0,:2].max()-1e-8 and work[j,2]<1.007 and A.img>gains[j]*disp]
     hg=(43,47);ht=np.unique(np.r_[ts,A.ts[::3],(np.arange(47)+.679)/47])
     inv,_,_=evaluate(A,ht,points(hg),clock,coeff,[gains[j] for j in ids],grid=hg)
-    use=[ids[i] for i in range(len(ids)) if i==0 or inv[i,0]<inv[0,0]-1e-7]
+    # The marked harmonic range is diagnostic; a plateau can coexist with genuine pointwise metric descent.
+    use=list(ids)
     hi=unique_rows(np.vstack((A.qh,geo,points((53,59),.613),at.reshape(-1,3)[:,1:])));tt=np.unique(np.r_[A.ts,clock,(np.arange(89)+.717)/89])
     held,wh=evaluate(A,tt,hi,clock,coeff,[gains[j] for j in use]);check=[i for i in range(1,len(use)) if held[i,:2].max()<held[0,:2].max()-1e-8 and held[i,2]<1.]
     if check:
