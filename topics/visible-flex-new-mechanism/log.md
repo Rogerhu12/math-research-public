@@ -438,3 +438,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[法向带斜率面积界](results/R940-a-spherical-strip-contact-estimate-forces-a-strictly-negative-horizontal-rotation-of-quantified-size-on-a-positive-radial-mouth.md)：正盘若沿用4.24口和镜映闭合，半口必有ω_y<−.0025；端点零不再妨碍严格排除。
 
 - A：[跨三层同解](notes/2026-12-10-simultaneous-physical-correction-of-all-held-waist-layers-and-a-nonaxial-support-test.md)：32+38步后独立谱.102409、焦1.02952、加权流>.08081，焦峰迁到近腰；尺寸及整域g仍欠。
+
+- A：[4.24真口严格排除](results/R940-the-horizontal-rotation-over-the-entire-424-parabolic-rim-by-a-local-pair-of-weighted-characteristic-derivatives.md)：全半口ω_y>−.000760，与正径帽必需<−.0025矛盾；只排原镜映精确窗。
