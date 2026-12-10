@@ -129,3 +129,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 闭角真体的同纬度点](results/R634-fixing-the-actual-latitude-on-the-two-closed-angle-meridians.md)，等纬关系已落到闭角真环带；完整几何门仍需全像排除及完整匹配。
 
 [R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)，整根不可不动地单改另一侧负带，仍需两端匹配。
+
+[R634 真负带上逐点固定开片的光滑弯曲](notes/2026-12-10-e68bc6c3-R634-a-smooth-pinned-family-on-the-original-complete-negative-annulus.md)，固定片和双边界均已实现，未接全正帽；近旋转族无可见量保证。
