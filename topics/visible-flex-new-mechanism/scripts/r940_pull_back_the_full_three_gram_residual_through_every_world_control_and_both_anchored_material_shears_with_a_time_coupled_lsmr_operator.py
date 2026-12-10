@@ -23,7 +23,11 @@ class SectionDerivative:
     def __init__(self,K,ts,t,g,values,project):
         q=g['q'];self.v=values;self.q=q;self.t=t;self.n=len(q)
         self.torus=K;self.ts=ts;self.g=g;self.project=project
-        self.L=g['Hinv'];self.G,self.dG=regs(t,K,ts,g,q,g['extra'],g['locks'],2)
+        self.L=g['Hinv']
+        mass=np.asarray(g.get('area_quadrature_weights',np.ones(len(q))),float)/np.linalg.det(self.L)
+        if np.any(mass<0) or not mass.sum()>0:raise ArithmeticError('material area quadrature')
+        self.mass=mass/mass.sum()
+        self.G,self.dG=regs(t,K,ts,g,q,g['extra'],g['locks'],2)
         self.Gbar=self.L@self.G@transpose(self.L);self.res=pack(self.Gbar-np.eye(2))
         self.wx=2*(values.b2*values.Zm[:,0]-values.b)
         self.w=coordinates(values.b,values.Zm[:,0])[0]
@@ -83,7 +87,7 @@ def solve_full(stations,ts,nodes,power=0.,regularization=.08,smooth=.035,maxiter
     nt,n=len(stations),len(nodes);nn=stations[0].n;times=np.array([st.t for st in stations])
     if not np.all(np.diff(times)>0) or times[0]!=0 or times[-1]!=1:raise ArithmeticError('full closed time rule required')
     wtime=np.diff(np.r_[0.,.5*(times[1:]+times[:-1]),1.])
-    qmass=1./np.linalg.det(stations[0].L);qmass/=qmass.sum()
+    qmass=stations[0].mass
     partition=np.zeros((nt,n))
     for i,t in enumerate(times):
         for j,z in temporal_support(ts,t,nodes).items():partition[i,j]=z

@@ -31,7 +31,7 @@ def correction(rows,motion,stations,ts,nodes,vref,directions,trust):
         lower.append(l);upper.append(u)
     def le(ix,x,tail,z):
         row(np.r_[ix,[j for j,_ in tail]].astype(int),np.r_[x,[a for _,a in tail]],-np.inf,z)
-    qmass=1/np.linalg.det(stations[0].L);qmass/=qmass.sum()
+    qmass=stations[0].mass
     times=np.array([st.t for st in stations]);wt=np.diff(np.r_[0.,.5*(times[1:]+times[:-1]),1.])
     gm=max(q[1].max() for _,q,_ in rows);limit=min(.99925,max(.99835,gm-.00043))
     db=rows[0][1][2].max()

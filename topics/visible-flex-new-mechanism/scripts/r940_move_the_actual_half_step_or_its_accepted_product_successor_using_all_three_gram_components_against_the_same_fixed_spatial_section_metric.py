@@ -50,8 +50,14 @@ def context_at(g,ts,t,layers):
     for c in layers:a=fixed_front_at(a,t,ts,c)
     return a
 
-def stats(K,ts,g,chart,times,q,A,L,save=False):
-    e=[];m=[];high=np.zeros(len(q));local=np.zeros(len(times));mass=1/np.linalg.det(L);mass/=mass.sum()
+def quadrature_weights(q,uniform):
+    from scipy.spatial import cKDTree
+    distance,index=cKDTree(q%1.,boxsize=1.).query(uniform%1.)
+    if distance.max()>1e-8 or len(np.unique(index))!=len(index):raise ArithmeticError('uniform material sites were dropped')
+    w=np.zeros(len(q));w[index]=1./len(index);return w
+
+def stats(K,ts,g,chart,times,q,A,L):
+    e=[];m=[];high=np.zeros(len(q));local=np.zeros(len(times));mass=g['held_quadrature_weights']/np.linalg.det(L);mass/=mass.sum()
     for i,t in enumerate(times):
         a=context_at(g,ts,t,chart);v=frame(K,ts,t,a,q,A)[0];v=L@v
         r=v@v.swapaxes(-1,-2)-np.eye(2);lam=np.linalg.eigvalsh(r);err=np.max(abs(lam),axis=1)
@@ -72,10 +78,12 @@ def main():
     g['proof']=proof;g['D']=float(arb(proof['initial_physical_diameter']).upper())
     A=Basis(points((97,109),.437),*SH,1);g['BA']=A
     qheld=unique_rows(np.vstack((points((41,49),.417),points((53,59),.613),g['q'][::2])))
+    g['held_quadrature_weights']=quadrature_weights(qheld,points((53,59),.613))
     Lwide=np.linalg.inv(np.linalg.cholesky(ref.at(qheld)))
     pre=np.unique(np.r_[ts[::7],ts[[1,2,3,23,140,144,168,192,193,194,292,-1]],(np.arange(43)+.43)/43])
     _,hotq,hott=stats(K,ts,g,layers,pre,qheld,A,Lwide)
     q=unique_rows(np.vstack((points((21,25),.37),qheld[np.argsort(-hotq)[:96]])))
+    g['area_quadrature_weights']=quadrature_weights(q,points((21,25),.37))
     g['q']=q;g['Hinv']=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     spots=f['actual_hotspots'];geo=unique_rows(np.vstack((g['BG'].x,points((45,53),.591),spots[:,1:3])));g['BG']=Basis(geo,*SH,2)
     wide=dict(g,BG=Basis(unique_rows(np.vstack((geo,points((61,67),.749)))),*SH,2),q=qheld,Hinv=Lwide)
