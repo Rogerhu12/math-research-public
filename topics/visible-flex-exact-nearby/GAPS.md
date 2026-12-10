@@ -15,7 +15,9 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 [先前同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。
 
-[双向真远传输](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：现余**33299=33299迹+3控−3物理方向**。整已解块弱<34.66、四阶258/301。余阵自身与全域仍未证。
+[六个真实物理方向](results/R634-six-physical-waves-inside-the-complete-exterior.md)：现余**33296=33299迹+3控−6物理方向**，整已解块弱<72.2，四阶363/581；须证余阵自身及完整强逆。
+
+[双向真远传输](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：当时余**33299=33299迹+3控−3物理方向**。整已解块弱<34.66、四阶258/301。余阵自身与全域仍未证。
 
 [直接计入三向回传](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：双向整外逆弱<42.68，四阶259/357；当时余**34660=34660迹+3控−3物理方向**，全余阵及移动逆未证。
 

@@ -83,3 +83,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 七组跨带真双向](results/R634-full-transmission-past-the-first-seven-groups.md)：24576至74999对524288起完整Wronskian<1e−8，扣联合首项后各朝向<1e−6。
 
 - **已证明** [R634 双直接传输后的完整余阵](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：保每个原消元，再消1361，余33299；整已解块弱<34.66、四阶<258/301。
+
+- **已证明** [R634 同余档六个物理方向](results/R634-six-physical-waves-inside-the-complete-exterior.md)：南2,4,5,6,7,9与北2,3,6,9,8,5，实盒2048端点；已解块弱<72.2、四阶363/581，余33296。
