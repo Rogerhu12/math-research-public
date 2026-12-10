@@ -1,0 +1,48 @@
+{
+  "attempt": "1",
+  "case": "read-H080-sync657-after-598-with-verified-reduction-replay",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d.json",
+      "--plan-sha256",
+      "2d55fe09aca364450ef4dd7cb05b9ff0ec6918e81d75d0f4e9367f8217f536ce",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H080-sync657-after-598-with-verified-reduction-replay",
+    "script": "read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py"
+  },
+  "outputs": {
+    "H080_657_saved_basis32_accepted_001.json": {"bytes": 4601, "sha256": "512c6b3869e800d7ab2c39e88b3764765d99e53bd3dad47da31a53901b6d0e8c"},
+    "H080_657_saved_basis32_decisions_001.json": {"bytes": 14567, "sha256": "cdf59077f2daf2bc4006f278755f81f90812c2aa939d874d7196cecb7b601e51"},
+    "H080_657_saved_basis32_directions_001.json": {"bytes": 39896, "sha256": "8ccbea5d54a9a340639835f6fb23edd4b2adc301322deec5f68fd30041c595b4"},
+    "H080_657_saved_basis32_inventory_001.json": {"bytes": 79772, "sha256": "378ba6d526ce1b81dcb4411de73c481a9e5a7381118936d7eac58f103c36db21"},
+    "H080_657_saved_basis32_inventory_002.json": {"bytes": 79975, "sha256": "38cd0985cbccd0035bb32c8497c9a660dbd99bfa6aaa508782a8679d80d1d42f"},
+    "H080_657_saved_basis32_inventory_003.json": {"bytes": 43632, "sha256": "0a7b431cb597947648599704417bf0ea83ddc57140116f131c1f1f66268a1a33"},
+    "H080_657_saved_basis32_material_progress_001.json": {"bytes": 66656, "sha256": "dc13702ddb5d3cf542e7859d1303eef36afd8399d3b379097d2706c18801349f"},
+    "H080_657_saved_basis32_readback_arithmetic_001.json": {"bytes": 10283, "sha256": "86d875c8aeff874acb06418f09913c2b0a84aa22a0a62b5cad188fc4f344e9a4"},
+    "H080_657_saved_basis32_search_segments_001.json": {"bytes": 2863, "sha256": "b855c00352b5249f4f05f44c6f00b9da7841818595aabb1f72d61b77923c8a9f"},
+    "H080_657_saved_basis32_trials_001.json": {"bytes": 29280, "sha256": "41e4f39168f98a13a5a58e5b9709773cf1d0c5cfdfd10f44d2f2fe1ce1f8ecf1"},
+    "W1_native_material_capture/capture.json": {"bytes": 1437, "sha256": "5823606d750fa6d527d28594e015676913fb5d74b11ff046171e2ad2a488e98b"},
+    "actual_H080_sync657_saved_basis_positive32_epoch.json": {"bytes": 31211, "sha256": "ef1198bc1d8ea6bad93731f50b61cc1e0650d9325cc4f2236b37605e4df74bf9"},
+    "registered_blob_prefetch.json": {"bytes": 26403, "sha256": "70abf3855764185e092b4b880204c70a0926b795c29425d22fe1fcb448ee1ad0"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "47dda20bebdca282e0ad0e0a7492ae73310af6651aae80fc742fed894d3f85b8"},
+    "restore_H080_sync657_saved_basis_positive32_epoch.json": {"bytes": 13531, "sha256": "4e4ad34b0ad91b06a64599d52f412249d7c1a89e2679e84b1177cb7e5556f331"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "352399405c53e4163d3cd0a3f32d11ec43880afdc977be34c2e9a9266f97a047",
+  "run_id": "48501675991",
+  "script_sha256": "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "c688586eb0f808db3684b1cf4fcf654ca686f589"
+}
