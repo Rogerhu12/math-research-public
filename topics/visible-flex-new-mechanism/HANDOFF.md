@@ -17,7 +17,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## A root：原六标已退；换运动，完整正帽与冻g
 
-[前H全部真链](notes/2026-12-10-before-the-seven-dimensional-inward-motion-cone-at-the-true-seam.md)。2ec7ce73任拓扑原四端两中点初材路<7.691终>7.81，勿只换补域；994b7b13有限点全相和9215f22c开放桥仍可用。移差d608a825、镜e02c4007、凸包a0933307、内向6687a257。[真Beta帽强制支撑与唯一性](results/R940-the-true-beta-rim-forces-global-support-and-uniqueness-of-a-common-positive-filling-and-both-material-mirrors.md)，径g自动两镜等长。
+[前H全部真链](notes/2026-12-10-before-the-seven-dimensional-inward-motion-cone-at-the-true-seam.md)。2ec7ce73任拓扑原四端两中点初材路<7.691终>7.81，勿只换补域；994b7b13有限点全相和9215f22c开放桥仍可用。移差d608a825、镜e02c4007、凸包a0933307、内向6687a257。[真Beta帽强制支撑与唯一性](results/R940-the-true-beta-rim-forces-global-support-and-uniqueness-of-a-common-positive-filling-and-both-material-mirrors.md)，径g自动两镜等长，[同深度共同转角](results/R940-two-physical-mirror-meridians-must-share-a-positive-turning-measure-at-the-same-material-depth.md)按每顶实帽验。
 
 48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之[51d4/48504706316五层](notes/2026-12-10-the-real-paired-return-with-five-positive-layers-remains-far-from-the-fixed-protected-initial-metric.md)出fb18bc99独谱27.242独焦.984974，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
 
