@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign**（已证明）：[完整证明](results/R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign.md)。每个原 Gaussian 异常 p>37 若 3∤v_pJ，则必有 q≥5 异于 p 且 v_qJ>0 非三倍，任意二挠号、V、分母。因而二挠号域 M=Q(√−3) 下，J 立方类由 2,3,p 生成则 E[p] 全满，27 类全排，不限商域。
+
 - **R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class**（已证明）：[完整证明](results/R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class.md)。二挠号域 M=Q(√−3)，[J]=[2^a3^bp^e]、e=1,2，不设 CM 匹配。全排十六混合类；余者 K=Q(i)、p≡35或71 mod72、原二分域 M(∛p)，J=1728(1−y²) 且 v₂y,v₃y≥2、可令 1−y 为有理立方，二处惯性 Q₈。
 
 - **R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign**（已证明）：[完整证明](results/R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign.md)。原 J 非立方、V=1、异常商域 Q(√−3)，二挠号任意。每个实际深度 p^h 满足 p^(2h)<24S 且必有 l∤6p、3∤v_lJ；有共同奇数层 Mordell 比较时同时适用整个 P。S 为 J 全部非三倍赋值素数之积。
