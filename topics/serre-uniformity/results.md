@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks.md)。四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。
+
 - **R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks.md)。四条固定 CM 比较满足全旋转对数卷积恒等式，含非本原角且不除 p+1。单盘上的 U₁,V₀,W₂ 由模 d 二阶导数和模 d² 常数得到；P=U₁V₀、Q=U₁W₂。P∉F_d Q 则仅参考 j；Q≠0 至多一个额外有理 j 和一个大素指标。实际 B_r=Z^p>1 必有 P=λQ、λ∈F_d^×、λ²=b_A⁴(r/n₀)²。未证所有 p 非退化。
 
 - **R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison**（已证明）：[完整证明](results/R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison.md)。四个 d 与任意惰性 p 的满 6p 比较，二标只保留判别式取向后，所有原有理点可由保 j 的有理自同构移到 O 的同一 d 处剩余盘。参数 t=√d·b，b∈Z_d，每值确有局部满标提升；本原商与对数方程下降，换标和许可的扭只整体变号。没有进一步局部同余或全盘唯一性结论。

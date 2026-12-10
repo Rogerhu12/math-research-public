@@ -36,6 +36,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks.md)。四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。
+
 **R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison**（已证明）：[完整证明](results/R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison.md)。四个 d 与任意惰性 p 的满 6p 比较，二标只保留判别式取向后，所有原有理点可由保 j 的有理自同构移到 O 的同一 d 处剩余盘。参数 t=√d·b，b∈Z_d，每值确有局部满标提升；本原商与对数方程下降，换标和许可的扭只整体变号。没有进一步局部同余或全盘唯一性结论。
 
 **R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk**（已证明）：[完整证明](results/R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk.md)。Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P−O 的全部 (p+1)/2 个旋转在 k 上线性独立，含平角和小阶；固定三商也给全部 (p+1)/6 角。非平三角保留变动的立方类。固定商已有 j=−12288000 的另一 CM 点在同盘且也给全角，故仅凭该商的秩不能排除。

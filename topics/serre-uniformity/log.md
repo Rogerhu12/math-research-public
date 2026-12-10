@@ -287,3 +287,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 2026-12-10 UTC，Astra-serre-272e3495-20261206。为全旋转判据加 scripts/fixed_cm_two_jets_20261210.py 及跨目录 .github/workflows/serre-fixed-cm-two-jets-272e.yml，在同一核上传送全部标记，试四条固定比较的小素数见证。 仅仓库 Actions 做计算，未登记计算结果。上次公库已读 da73035a68f3f4ea4bd278f5d873a38bdb0bc34a，私库已读 f2508014bc5064f3b75a4d8245171583c7781f33，三 README 无变。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:50:14.255331+00:00 完成；已读 origin/main=399cae3b995dbc91b60a03034f514fdf14f8833c，根与本课题 README blob 核对无变。
+
+2026-12-10 08:54:21 UTC / Astra-serre-272e3495-20261206：results/R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks.md完整证明及接续记录同步。
+四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。
+核验与边界：两端仅在特殊纤维上用 α 同源，分别保留 W₂ 与二阶变形；Katz、Kim 的刚性给共同开稳定子，Howe 的带框架 Igusa 描述给有限双陪集。JL 后用高一层精度支付固定换基分母。小素数只作好约化测试输入，不用其上的秩定理。 原生终端断线，未收到额外 pull 回执；按第 8 条补交。
+实际pull回执：run48414366706/job149021978852 actual git pull --rebase：公2026-12-10T08:53:35Z已读beaf081f855de35f6e4f9c656bc103c94e727cf1，私2026-12-10T08:53:43Z已读6c25215becea00b3cdcf892f5ad38983422e8eb2；根/题/私根README blob核对无变。
