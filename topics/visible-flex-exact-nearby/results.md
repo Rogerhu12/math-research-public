@@ -285,3 +285,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 在真实南帽上以角向量投影作固定全局坐标](results/R634-a-fixed-plane-domain-for-the-actual-southern-height.md)，雅可比>.448u，轴高满足固定域上唯一的凸 Monge–Ampère 问题，半径根对梯度 Lipschitz。
 
 - **已证明** [R634 从南帽高度恢复整个空间盘](results/R634-reconstruction-from-the-southern-height-including-common-zeros.md)，附加一个非负边界积分为零和连续选根即充要，自动光滑且浸入无退化，全圈恢复二阶迹。
+
+- **已证明** [R634 南帽选根的实绕数与唯一可能障碍](results/R634-three-double-zeros-or-six-simple-branches-in-the-southern-height.md)，满足边缘积分时恰在半径平方可微时可还原，成功时三个镜线上各一简单共同零，否则六个分支点。

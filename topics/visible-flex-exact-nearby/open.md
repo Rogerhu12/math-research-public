@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[南帽选根的实绕数与唯一可能障碍](results/R634-three-double-zeros-or-six-simple-branches-in-the-southern-height.md)还须实际凸解及通量为零，并排除六个分支点。
+
 [从南帽高度恢复整个空间盘](results/R634-reconstruction-from-the-southern-height-including-common-zeros.md)凸解存在、非负积分消失和符号检验仍待落实。
 
 [在真实南帽上以角向量投影作固定全局坐标](results/R634-a-fixed-plane-domain-for-the-actual-southern-height.md)还需存在性与空间恢复。
