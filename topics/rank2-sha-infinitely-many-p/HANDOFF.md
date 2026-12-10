@@ -21,3 +21,9 @@
 最低奇层w>k给同一组全局抬升截面。相对幂基使所有前缀的加权系数落固定K₀(μ_p)或K₀(μ_{p²})；同一非零整块精确负担全部前缀秩亏，保分母收缩、归一及Parseval。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
 
 实际同步：2026-12-10 08:53:54 UTC，Actions run 48508961660 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cc857e967addadc8da3ff22ad74fefe2d335d8d3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1584补证：Cyclotomic defects of an actual double primitive numerator minor
+
+完整保a_ij⁻²，原正尾非零子式有首项因子及混合理想强制成本，原ζ_n值有两侧2v_p(d)Σfloor(j/s)增益。该具体子式的界不换成全J上界。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
+
+实际同步：2026-12-10 08:53:57 UTC，Actions run 48508961660 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9192a4890364b1c23fedc14179629c5d0d6b0e4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
