@@ -1,4 +1,4 @@
-name: Equalize each whole ring length and its integrated material shear on real closed tori
+name: Resolve original outstanding toroidal chart cells with an exact unit normal and interval center derivatives
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,40 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_material_ring_length_and_mean_shear.py, args: '0', word: sameMaterialRingArc0}
-          - {driver: quarter_screw_material_ring_length_and_mean_shear.py, args: '1', word: sameMaterialRingArc1}
-          - {driver: quarter_screw_material_ring_length_and_mean_shear.py, args: '2', word: sameMaterialRingArc2}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '0 0', word: remainingNormalChart0x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '0 1', word: remainingNormalChart0x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '1 0', word: remainingNormalChart1x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '1 1', word: remainingNormalChart1x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '2 0', word: remainingNormalChart2x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '2 1', word: remainingNormalChart2x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '3 0', word: remainingNormalChart3x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '3 1', word: remainingNormalChart3x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '4 0', word: remainingNormalChart4x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '4 1', word: remainingNormalChart4x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '5 0', word: remainingNormalChart5x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '5 1', word: remainingNormalChart5x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '6 0', word: remainingNormalChart6x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '6 1', word: remainingNormalChart6x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '7 0', word: remainingNormalChart7x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '7 1', word: remainingNormalChart7x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '8 0', word: remainingNormalChart8x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '8 1', word: remainingNormalChart8x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '9 0', word: remainingNormalChart9x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '9 1', word: remainingNormalChart9x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '10 0', word: remainingNormalChart10x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '10 1', word: remainingNormalChart10x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '11 0', word: remainingNormalChart11x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '11 1', word: remainingNormalChart11x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '13 0', word: remainingNormalChart13x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '13 1', word: remainingNormalChart13x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '16 0', word: remainingNormalChart16x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '16 1', word: remainingNormalChart16x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '17 0', word: remainingNormalChart17x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '17 1', word: remainingNormalChart17x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '18 0', word: remainingNormalChart18x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '18 1', word: remainingNormalChart18x1}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '19 0', word: remainingNormalChart19x0}
+          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '19 1', word: remainingNormalChart19x1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +87,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('546799890bd61892433f35171b71cfacd9c5b2be',9426),('a84c7e1a2e670afe19727bcd1a6acec313a63f55',637),('b85ba423686b9204d97cf1c0151e674b906378f5',8701)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('4e6eefcc0147b08cbee4c9b5b9f18961a3f27f40',8900)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -65,7 +96,7 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
           python -m py_compile *.py
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
@@ -82,7 +113,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
