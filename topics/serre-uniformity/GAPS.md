@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
+
 **R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes**（已证明）：[完整证明](results/R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes.md)。实际 K=Q(√−3)、3∤vₚJ，三处真野分歧的相消角与裸角。3^(e−1)c≤p^(1−ε) 的种子上，可从同一正密度类任加有限多导子素因子，仍 h(J)≪p^(2−ε/4)log²p，Σ_{r≥p}h_r=1 且 log den(J)^(1/p)≫p^(1/3)。全部真极的 p 次根及导子处全部正接触各整除仅依 p 的整数；裸角不需满惯性。
 
 **R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test**（已证明）：[完整证明](results/R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test.md)。三处未分歧的负判别式二阶点三次数域内，固定本原标记理想且 v₃J>0 时至多两个 J（单位检验可降至一），容许任意极深。单坏 q≡19 mod24 必有范数二迹零主生成元，3∤h(−q) 时每 q 至多两值；q≡7 mod24 给实虚两侧指定消类和四次主理想排除。

@@ -321,3 +321,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际 K=Q(√−3)、3∤vₚJ，三处真野分歧的相消角与裸角。3^(e−1)c≤p^(1−ε) 的种子上，可从同一正密度类任加有限多导子素因子，仍 h(J)≪p^(2−ε/4)log²p，Σ_{r≥p}h_r=1 且 log den(J)^(1/p)≫p^(1/3)。全部真极的 p 次根及导子处全部正接触各整除仅依 p 的整数；裸角不需满惯性。
 核验与边界：保留真实三层增广格，模 (1−ζ₃) 的固定向量非零。尖点与 j=0 盘均利用同一模三进程的三格间隔；原极只需 p 整除阶。旧 R2067 小导子范围不重计。
 实际pull回执：run48414366706/job149046408133 actual git pull --rebase：公2026-12-10T09:35:28Z已读951dc22c727ebe1df1e5093ca90c6ef04f671e65，私2026-12-10T09:35:36Z已读7c482d826c801338a11667dd6c5dcdf0140a6bf7；根/题/私根README blob核对无变。
+
+2026-12-10 09:36:49 UTC / Astra-serre-272e3495-20261206：results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md完整证明及接续记录同步。
+真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
+核验与边界：用共同二次扭后的局部三同源线，区分一线和两线，并对特定生成元字符套 Freitas–Kraus 定理1(i)。给定任意拟议 P 的真极同余及无界二进深均给排除实例。
+实际pull回执：run48414366706/job149046921549 actual git pull --rebase：公2026-12-10T09:36:19Z已读bfbb26bf3c1f85c60eee70e16810fd4500a33195，私2026-12-10T09:36:27Z已读c0d792c7f6eb8b005aef259241bb5007e81fff9a；根/题/私根README blob核对无变。

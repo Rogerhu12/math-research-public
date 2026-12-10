@@ -25,3 +25,13 @@
 本次实际同步：run48414366706/job149046408133 actual git pull --rebase：公2026-12-10T09:35:28Z已读951dc22c727ebe1df1e5093ca90c6ef04f671e65，私2026-12-10T09:35:36Z已读7c482d826c801338a11667dd6c5dcdf0140a6bf7；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：dyadic_line_on_true_eisenstein
+
+**R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
+
+用共同二次扭后的局部三同源线，区分一线和两线，并对特定生成元字符套 Freitas–Kraus 定理1(i)。给定任意拟议 P 的真极同余及无界二进深均给排除实例。
+
+本次实际同步：run48414366706/job149046921549 actual git pull --rebase：公2026-12-10T09:36:19Z已读bfbb26bf3c1f85c60eee70e16810fd4500a33195，私2026-12-10T09:36:27Z已读c0d792c7f6eb8b005aef259241bb5007e81fff9a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
