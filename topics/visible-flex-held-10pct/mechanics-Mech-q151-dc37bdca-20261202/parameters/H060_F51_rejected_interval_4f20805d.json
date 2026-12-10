@@ -1,0 +1,44 @@
+{
+  "sources": [
+    "results/runs/48579561884/extension-1-read-H060-free80-F51-after-original-4436-ordered-material-input/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+    "results/runs/48562492346/extension-1-H060-free80-F51-continue-the-original-4436-tile-material-pair/output/search/step_0000/group_000/decision.json"
+  ],
+  "order": [
+    "initial_total",
+    "half_membrane_increment",
+    "full_membrane_increment"
+  ],
+  "printed_microjoules": [
+    145604,
+    56445531,
+    686878453
+  ],
+  "outward_rounding_microjoules": 2,
+  "norm_brackets": [
+    382,
+    7513,
+    7523,
+    26208,
+    26212
+  ],
+  "percent_intervals": [
+    [
+      11,
+      50,
+      false,
+      false
+    ],
+    [
+      50,
+      67,
+      true,
+      false
+    ],
+    [
+      70,
+      100,
+      true,
+      true
+    ]
+  ]
+}

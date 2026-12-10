@@ -1,0 +1,44 @@
+[
+  {
+    "interval": [
+      0.11,
+      0.5
+    ],
+    "dominant": "half",
+    "double_coefficients": [
+      "8558336",
+      "46543400",
+      "150260000"
+    ],
+    "coefficient_denominator": "20000000",
+    "lower_energy_J_rounded_down_1e_6": 0.183112
+  },
+  {
+    "interval": [
+      0.5,
+      0.67
+    ],
+    "dominant": "half",
+    "double_coefficients": [
+      "150260000",
+      "105050200",
+      "12610864"
+    ],
+    "coefficient_denominator": "20000000",
+    "lower_energy_J_rounded_down_1e_6": 0.397584
+  },
+  {
+    "interval": [
+      0.7,
+      1
+    ],
+    "dominant": "full",
+    "double_coefficients": [
+      "19461600",
+      "196866000",
+      "524160000"
+    ],
+    "coefficient_denominator": "20000000",
+    "lower_energy_J_rounded_down_1e_6": 0.946884
+  }
+]
