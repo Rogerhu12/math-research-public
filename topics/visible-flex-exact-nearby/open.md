@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同时保留两块原极盘的整张近等距空间闭球](results/R634-two-actual-polar-developments-give-one-closed-spatial-near-isometry.md)首形式仍有误差，且原弱中段须接真闭角体。
+
 [原 R607 两极到真根的完整空间展开](results/R634-an-actual-spatial-development-of-the-two-r607-positive-wings.md)尚须接成一个闭面，保正与全等距。
 
 [原 R607 全角弱力在任意物理经线上的有符号原函数](results/R634-the-full-weak-gauss-force-has-small-primitives-on-every-meridian.md)单经线原函数仍需转成空间闭合和首形式控制。

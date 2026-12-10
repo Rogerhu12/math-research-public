@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：11a9173823475edab934de1aac77aceb189c7a66。
+最近读规：24c13faaef5f016db1dab814edb894435e94a11a。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -40,3 +40,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 原 R607 全角弱力在任意物理经线上的有符号原函数](results/R634-the-full-weak-gauss-force-has-small-primitives-on-every-meridian.md)，长不超过5.76的任意真子区间，原函数<4.2e−9，角导原函数<6.8e−6。
 
 - **已证明** [R634 原 R607 两极到真根的完整空间展开](results/R634-an-actual-spatial-development-of-the-two-r607-positive-wings.md)，空间径列精确，整翼角列相对误差南<4.91e−8、北<4.35e−8，角法曲率全正。
+
+- **已证明** [R634 同时保留两块原极盘的整张近等距空间闭球](results/R634-two-actual-polar-developments-give-one-closed-spatial-near-isometry.md)，保原 R607 标量和开极盘，整闭球长度比误差<1.5e−6，径向单叶。
