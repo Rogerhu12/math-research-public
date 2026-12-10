@@ -137,3 +137,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R647 实际谐振子全幅倒坐标解的两条误差](notes/2026-12-10-e68bc6c3-R647-a-reciprocal-finite-amplitude-profile-on-the-actual-oscillator.md)，仍缺两条精确Codazzi和宏观量，不能由形场断言闭面弯曲。
 
 [R634 闭角真实双根环带含边界的完整最近点管](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)，两端边界都已计入，仍须在同一闭面族得到全局值。
+
+[R634 真实环带完整像的可见位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)，刚体旋转只验证指定未配准整像位移，尚须接握且闭面可弯。

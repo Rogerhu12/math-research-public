@@ -30,6 +30,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[闭角体整像位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)为同一物体的旋转，固定开片与模Euclid正分离还需另做。
+
 [真环带径向单叶与边界reach](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)已成，还要控制闭面全时同一族。
 
 [R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)是指定原中线的真实源界，仍缺两帽的完整边界方程。

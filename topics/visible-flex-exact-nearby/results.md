@@ -211,3 +211,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R647 实际谐振子全幅倒坐标解的两条误差](notes/2026-12-10-e68bc6c3-R647-a-reciprocal-finite-amplitude-profile-on-the-actual-oscillator.md)，固定谐振子度量下满足精确Gauss、腰部闭合和开片条件的形场，两条Codazzi余≤C(h)J⁻³λ²。
 
 - **已证明** [R634 闭角真实双根环带含边界的完整最近点管](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)，径向投影单叶，计入两个边界的完整外法锥后reach≥.127。
+
+- **已证明** [R634 真实环带完整像的可见位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)，同一精确嵌入环带绕轴π/3的整像Hausdorff>.2107588，含任意径向单叶补面。
