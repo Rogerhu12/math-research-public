@@ -87,7 +87,7 @@ def scan(A,t,x,y,u,initial=False):
         for k in range(9):
             X[beg+k*step+ids,:2]=J[:,0,:2];N[beg+k*step+ids]=normal
     if np.any(dot(X,N)<0):raise ValueError('outward signs are inconsistent on the closed star surface')
-    tree=cKDTree(X);hi=0.;rawpeak=0.;farpeak=0.;changes=0.;cnt=0;ident=0;top=None
+    tree=cKDTree(X);hi=0.;rawpeak=0.;farpeak=0.;changes=0.;cnt=0;ident=0;top=None;worst=None
     R=A.M.r
     for sign in (-1,1):
         _,idx=tree.query(X+sign*R*N,k=10)
@@ -108,10 +108,12 @@ def scan(A,t,x,y,u,initial=False):
         k,h=np.unravel_index(before.argmax(),before.shape);wb=idx[k,h]
         if before[k,h]>rawpeak:
             rawpeak=float(before[k,h]);top=[sign,q[k].tolist(),q[wb].tolist(),float(np.sqrt(den[k,h])),float(after[k,h])]
-        hi=max(hi,float(after.max()))
-    op=cKDTree(X-R*N).query(X+R*N,k=1)[0].min()/(2*R)
+        k,h=np.unravel_index(after.argmax(),after.shape)
+        if after[k,h]>hi:
+            hi=float(after[k,h]);worst=[sign,q[k].tolist(),q[idx[k,h]].tolist()]
+    distance,owner=cKDTree(X-R*N).query(X+R*N,k=1);ip=int(distance.argmin());op=distance[ip]/(2*R)
     return dict(time=float(t),raw=rawpeak,stable=hi,far=farpeak,opposite=float(op),exact_duplicate_rows=ident,different_near_pairs=cnt,height_tolerance_cylinder_nodes_rebuilt=len(extra),
-                independent_quadrature_change=changes,raw_maximum_feet_and_corrected_value=top)
+                independent_quadrature_change=changes,raw_maximum_feet_and_corrected_value=top,worst_ordinary=worst,worst_opposite=[q[ip].tolist(),q[owner[ip]].tolist()])
 
 def main(root,aux,out):
     out.mkdir(exist_ok=True);M=Tail(root,aux)
