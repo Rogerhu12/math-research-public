@@ -35,3 +35,9 @@
 完整finite-state球恒等式与正定adjoint给单步A_p w=0；全部split作用钉住24个π144 Dirichlet twists，norm1壳逐项等于24倍同一有理π144旧向量。真树边分布slope1/2及CM中点日志精确积分原F′，研究p之外向量与全部Hecke系统均固定。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
 
 实际同步：2026-12-10 04:40:29 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2c23195894c406a95629e2532ad7954aaa360584**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1573补证：Growing rank of the actual theta ratios on a short window of a growing stride
+
+已知89简单零给真U/V和U/B的互异低种子；全部素数分母、成对碰撞和原MST/Newton运输给异常权O(τ(s)d√QlogQ)。同s短窗在密度一外素有d个不同原残数，native素仍可在例外中；未混用各素可选子式。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
+
+实际同步：2026-12-10 04:40:31 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **31aa8b5bd90b00db5855b98bc7a2ccd20b8add26**；相对前次已读提交，根 README 与本课题 README diff 均为空。
