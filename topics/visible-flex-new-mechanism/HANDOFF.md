@@ -14,6 +14,8 @@
 
 [最早波前与真两胞替代](results/R940-a-sharp-first-arrival-bound-and-a-two-cell-radial-profile-that-clears-the-forced-focus-on-both-retained-circular-arcs.md)：保两腰/L，新两胞m=2.26到波>.8045/.9033、焦<.784；旋转比较片含反射与柱所有点对已付。
 
+[正腰两胞全周](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)：三径规三网均达深.265243，焦<.968875；2.26末位置角残4.40e−7、标架6.344e−5，须接真末圈。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。

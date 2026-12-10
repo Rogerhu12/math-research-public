@@ -466,3 +466,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[变号另一实物](notes/2026-12-10-the-signed-shoulder-escapes-the-tiny-saddle-but-its-actual-center-also-forces-focal-failure.md)：独谱.051112、首肩.46283；深.12强制曲率>3.85。
 
 - A：[最早波前与真两胞替代](results/R940-a-sharp-first-arrival-bound-and-a-two-cell-radial-profile-that-clears-the-forced-focus-on-both-retained-circular-arcs.md)：保两腰/L，新两胞m=2.26到波>.8045/.9033、焦<.784；旋转比较片含反射与柱所有点对已付。
+
+- A：[正腰两胞全周](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)：三径规三网均达深.265243，焦<.968875；2.26末位置角残4.40e−7、标架6.344e−5，须接真末圈。
