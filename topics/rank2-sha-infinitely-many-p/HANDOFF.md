@@ -39,3 +39,9 @@
 两型原测试放进同一个系数格。ordinary单位矩成本逐阶e−v(n!)，inert的伴随多项式导数给同一精度。第二商每处循环，整体阶与N!比较误差O(√N log N)，原P的阶精确保留。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
 
 实际同步：2026-12-10 10:37:36 UTC，Actions run 48526917038 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e074b2970c0a12db7665078a35fdd6bbb1b0449e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1585补证：Uniqueness of the actual polynomial among all first-lattice solutions
+
+由有限个选定split处全截断条件，反推真实迹等式。极点迫次数≤15；2、3、5轨道数乘积90及交换代数维数迫原线重数一。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
+
+实际同步：2026-12-10 10:37:39 UTC，Actions run 48526917038 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **603098e0cf36be0aa308fac92d922071cf1defd4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
