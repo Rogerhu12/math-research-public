@@ -6,13 +6,19 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　真入口与同一整盘
+## A root　交替螺旋的双盖
 
-[此前的实物与证明](https://github.com/Rogerhu12/math-research-public/blob/64a538f0121dc5f8b586bf219ddead67a60245bf/topics/visible-flex-new-mechanism/HANDOFF.md)。正盘入口同时验一阶共轭、极平移和竖转动。变号盘同时解三Gram、焦比和实腰。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/5a6d0384f669b32605f7efded44a104e2bbcfbfa/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
-[盘内新焦点](notes/2026-12-10-knot-insertion-preserves-the-actual-lid-before-the-missed-internal-curvature-maximum-moves-away-from-the-outer-collar.md) 双镜实肩不动，独谱.0897503，焦1.01194移至径.2684。另求同心整盘和两轴换序。
+[零线全序](results/R940-sorting-the-critical-support-vectors-and-a-single-linear-flux-cut-on-the-normal-sphere-at-any-displaced-pole.md) 同法向上的距离极值投影须逐秩有序，严总差给一个线性割。
 
-[一阶实筛](notes/2026-12-10-first-jet-degree-and-energy-at-both-real-one-seat-mouths-including-the-eighteen-sheet-centered-rotation-pole.md) 两网各1449点，轴向能量均负。同心七高各30极小，一阶次数−2。
+[真扫位移](results/R940-the-second-volume-moment-separates-the-two-images-of-a-swept-screw-patch-without-a-rigidity-assumption-on-either-lid.md) 原闭物若能给半极高>.53、径<2.90与reach>.290，偏心扫片由体积二阶矩保同刻变像。
+
+[双极实图](results/R940-a-literal-closed-helical-sphere-with-independent-meridional-speed-and-circumference-and-an-exact-finite-mode-seam-correction.md) 显式频尾保证平带二喷真接缝，整球可自由解三坐标和径速周长。
+
+[螺旋长经线](results/R940-the-two-tilted-axis-meridians-force-the-long-branch-of-the-chord-bound-for-an-alternating-helix.md) 极高.53至.80且达.290管，真双镜共经长须>2.29，包含可能的整转。
+
+[螺旋换向](results/R940-reversing-the-helical-torsion-before-both-mirrors-lifts-the-low-meridian-while-keeping-the-sweep-and-all-waist-normal-balls.md) 轴V_z>.687，扫长1.354强迫标差>.801，带滚球.270；闭物需D₀<2.65、H>.46。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
