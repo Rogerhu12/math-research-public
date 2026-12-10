@@ -117,3 +117,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)，空间闭合不代替特征锁相；两帽未全匹配，尚须全局嵌入和原几何门。
 
 [R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)，只到二阶；须过全奇频三阶共振再做非线性精确族。
+
+[R648 变螺距闭截圈精确等距带](results/R648-embedded-helicoidal-bands-with-closed-geodesic-crosscuts-and-variable-pitch.md)，纵向未闭、无开握；同度量的螺带还须真实封口及定量几何。
