@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1591（Ordinary derivatives of the fixed Rankin product）**。正密度普通研究素数的每一非平分量，两秩一因子的真研究素数圆分一导均非零，Rankin二导仅余平凡项原曲线二导。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
+
 - **R1590（The connected trace defect of the raw Euler primitive）**。任意整数代表的原始积分和在第h圈真收敛，减去显式代数系数的整数对数和，恰为通常主部判据的非零倍。两组素数代表的校正项线性独立。[完整证明](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md)。
 
 - **R1589（Rational pole corrections and the unchanged physical Hankel support）**。两个有理Cayley校正的分子公因子在非原生处全尺寸为零赋值，原生一导完全保留，原生坏位精确二次系数τ。可取同一不依赖stride的参数族，仍须付Lucas分母。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
