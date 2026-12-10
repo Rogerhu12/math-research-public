@@ -32,10 +32,10 @@ def warp(X,dirs,angles,B):
         shift[valid,2]+=g[:,1]
     return X+high[:,None]*shift
 def main():
-    cfg=json.loads(Path(sys.argv[1]).read_text());inp=Path(sys.argv[2]);out=Path(sys.argv[3]);polar.main();ctx.prec=180
-    oldgeom=json.loads((out/'whole-flat-seat-geometry.json').read_text())
+    cfg=json.loads(Path(sys.argv[1]).read_text());inp=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=180
+    oldgeom=json.loads(next(inp.rglob('whole-flat-seat-geometry.json')).read_text());assert oldgeom['member']==cfg['seed']
     g0=polar.verify_arrays(next(inp.rglob('flux-closed-chiral-cap-directed-polygon-and-normal-lanes.npz')),cfg['polygon']);g={k:g0[k] for k in g0.files}
-    pp=np.load(out/'actual-flat-polar-disk-on-the-tall-zero-period-upper-cap.npz');B=float(pp['flat_radius']);b=float(pp['ell3_axial']);q=float(pp['ell3_radial']);zc=float(pp['center_height']);E=float(pp['switch'])
+    pp=polar.verify_arrays(next(inp.rglob('actual-flat-polar-disk-on-the-tall-zero-period-upper-cap.npz')),cfg['seed']);B=float(pp['flat_radius']);b=float(pp['ell3_axial']);q=float(pp['ell3_radial']);zc=float(pp['center_height']);E=float(pp['switch'])
     assert B==.125 and float(pp['rolling_radius'])==.30
     flat=polar.verify_arrays(next(inp.rglob('actual-taller-physical-ridge-with-an-independent-low-opposite-disk-diameter-budget.npz')),cfg['tall'])
     old=polar.verify_arrays(next(inp.rglob('actual-optimized-eight-center-ridge-and-composed-positive-clock.npz')),cfg['parent'])
@@ -56,7 +56,7 @@ def main():
     phi=[(2*arb.pi()*k/128).sin_cos() for k in range(128)]
     pts=[]
     for i in range(-16,17):
-        t=arb(i)/16;rr=ar(B)+ar(q)*(1-abs(t)**3).root(3);zz=ar(zc)+ar(b)*t
+        t=arb(i)/16;v=16**3-abs(i)**3;rr=ar(B)+ar(q)*(arb(v).root(3)/16 if v else arb(0));zz=ar(zc)+ar(b)*t
         pts.extend([[interval(rr*co),interval(rr*si),interval(zz)] for si,co in phi])
     dd=np.vstack((flat['centers'],flat['old_centers']));g['Y']=np.concatenate((g['Y'],np.stack((dd,dd),axis=2),np.array(pts)))
     err=ar(b)/16+(ar(B)+ar(q))*(1-(arb.pi()/128).cos())

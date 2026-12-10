@@ -45,6 +45,12 @@ jobs:
           run-id: 48480526716
           name: certified-global-positive-harmonic-cubic-disk-clock-on-the-ridge
           path: input/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48484331143
+          name: complete-developable-polar-isolator-on-the-flux-closed-cap
+          path: input/seat
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
