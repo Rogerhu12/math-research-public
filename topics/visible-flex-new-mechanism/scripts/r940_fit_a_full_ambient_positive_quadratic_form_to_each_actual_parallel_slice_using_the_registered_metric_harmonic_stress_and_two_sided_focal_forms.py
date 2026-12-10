@@ -140,6 +140,8 @@ class Slice:
         return np.vstack(out),np.concatenate(bound),max(excess)
 
     def fit(self,trust,hweight=2.5,guard=.9995,iterations=18):
+        witnessed=max(self.r*np.max(np.abs(np.linalg.eigvalsh(self.II))),2*np.max(self.factor))
+        guard=min(1.-1e-8,max(guard,witnessed+1e-9))
         base=np.zeros(7);A,b,_=self.separate(base,hweight,guard)
         box=[(-trust,trust)]*6+[(0.,8.)];C=np.r_[np.zeros(6),1.]
         # The Gershgorin bound 1-3*trust applies to every coefficient interpolation.
