@@ -1,4 +1,4 @@
-name: Develop the whole finite radial potential from both poles of the thick sphere
+name: Close finite SO3 coframes from the two physical modes on the matched sphere
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  finite_support:
+  finite_rotation:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -62,19 +62,21 @@ jobs:
           test "$(git hash-object free_material_movie.py)" = 37752abe763c2ab605858331da556ed8b51e3e08
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/two_pole_finite_support.py" > two_pole_finite_support.py
           test "$(git hash-object two_pole_finite_support.py)" = 257ac951ddf6c0bd1c6dbf588e741314092bb74f
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_rotation_coframe.py" > finite_rotation_coframe.py
+          test "$(git hash-object finite_rotation_coframe.py)" = 2735eda4a00f529b95ee0ddbf07fa0a704b81d25
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile two_pole_finite_support.py
-      - name: Fit the physical closed disk developments through the full material amplitude
+          python -m py_compile finite_rotation_coframe.py
+      - name: Fit the full rotated tangent form and the macroscopic material marks
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python two_pole_finite_support.py
+          python finite_rotation_coframe.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-whole-two-pole-finite-support
-          path: ${{ runner.temp }}/finite_support_native
+          name: sp-finite-physical-rotation-coframe
+          path: ${{ runner.temp }}/finite_rotation_native
           if-no-files-found: error
