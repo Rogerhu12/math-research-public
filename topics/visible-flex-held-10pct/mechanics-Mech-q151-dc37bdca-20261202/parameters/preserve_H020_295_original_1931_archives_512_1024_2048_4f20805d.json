@@ -1,0 +1,59 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47509241740,
+      "job_id": 145640499000,
+      "source_commit": "a67ad02019847a91f1c1b1a1f20c3a6f91aff99d",
+      "archive_id": 15931550500,
+      "archive_name": "q151-extension-47509241740-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931",
+      "archive_bytes": 948300,
+      "archive_sha256": "f37729f91e043a794bc441f04d689f41a60016918d51ac5e8bb73d83a0b90db3",
+      "observed_expires_at": "2026-12-10T11:48:16Z",
+      "producer_receipt": [
+        "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/run.json",
+        "c7c4e4e745f05e1f5aa5c2597c07ae1b1527566e41beea1e63d5484504516fef"
+      ]
+    },
+    {
+      "run_id": 47519050884,
+      "job_id": 145671083282,
+      "source_commit": "9dfe329dc7a713071ec1ed713ea8ab3ea035b4ad",
+      "archive_id": 15941265722,
+      "archive_name": "q151-extension-47519050884-1-contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024",
+      "archive_bytes": 165840,
+      "archive_sha256": "3da574f114f27503fb8a20262bfa286cf76848675d2e8fafced7d487720441b8",
+      "observed_expires_at": "2026-12-10T16:03:14Z",
+      "producer_receipt": [
+        "results/runs/47519050884/extension-1-contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024/run.json",
+        "84dd261a5801e7ece8e518bc41ba5c031262d3e0de47b38b08187eda29980972"
+      ]
+    },
+    {
+      "run_id": 47546457202,
+      "job_id": 145756078263,
+      "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+      "archive_id": 15955431059,
+      "archive_name": "q151-extension-47546457202-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048",
+      "archive_bytes": 107736,
+      "archive_sha256": "3e7a1b07daf92b1456643957a4ab83db35ac403e58bab987c8ad29377b70d105",
+      "observed_expires_at": "2026-12-10T21:52:12Z",
+      "producer_receipt": [
+        "results/runs/47546457202/extension-1-contact-H020-soft-free-out295-1931-from-measured-G5-2048/run.json",
+        "3a4e10cd086865cfca912f9dcee890b7752c1feb7fb01b392aa2d848e2c5402c"
+      ]
+    }
+  ]
+}

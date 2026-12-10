@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 639,
+  "batch": 640,
   "jobs": [
     {
-      "name": "read-H020-original-spline-values-after-636",
-      "script": "read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+      "name": "preserve-H020-soft-free295-original-1931-512-1024-2048",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_original_spline_values_after_636_4f20805d.json",
+        "{task}/parameters/preserve_H020_295_original_1931_archives_512_1024_2048_4f20805d.json",
         "--plan-sha256",
-        "ab413dc76641a3bcad63fd54048a7917cd39b569dbf296e3e5e4149108cefc02",
+        "c2d139ed88f430092ebd6b3461ffbabbd6054e718258a76fbe35c892a8e5cb24",
         "--out",
         "{out}",
         "--grid-dir",

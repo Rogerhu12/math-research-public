@@ -393,3 +393,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 639 — H060原M20低阶力实测；H020原参考场恢复中断
 
 [原始数值和来源](notes/batch639_H060_original_low_projection_and_H020_restore_4f20805d.json)。从工程根执行 node scripts/H060_missing_harmonics_conditional_mixed_force_sensitivity_4f20805d.mjs，见[混合力灵敏度](notes/H060_missing_band_sensitivity_4f20805d.md)，条件迹上估不参与驻定。对636的失败ZIP16394037928按原缓存阅读器核实，原run清单按可空分支，求解失败记录保留。
+
+## Batch 640 — H020原1931空间的三份真实档案保全
+
+[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)。按本批三个原档、原脚本3d259dea…及官方散列保留Actions输入。Git只收小回执；每份恢复时先核ZIP全长及SHA256，再核整件。
