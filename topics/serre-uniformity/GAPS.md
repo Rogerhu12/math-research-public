@@ -1,5 +1,16 @@
 # Serre 一致性的全局剩余缺口
 
+## G1 的全局余量词（2026-12-10 UTC）
+
+全题仍开。若存在无界原异常素数列，可对每条非 CM 原曲线只取其中一个 $p$，并只用第一层。R1 将其像确定为满非分裂 Cartan 正规化子。R2065 (12) 排除了整个 $J-1728$ 或 $1728-J$ 为有理平方的族，因此充分大时 $L=\mathbf Q(E[2])$ 必为 $S_3$ 域，符号域 $k=\mathbf Q(\sqrt{J-1728})\ne\mathbf Q(i)$。R2065 (13) 在其指定行给剥去本 $p$ 后的符号判别式增长，其余行保留。六素数带号 CM 范数的计算给已覆盖平方族内的逐素数必要条件；R1318 已排其中 $79,103$，其余四素的零余类仍在。[R1](results.md)，[R1318 §3](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)，[R2065 (12)–(14)](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)
+
+近期真正消去整族的例子包括：仅一个坏素 $q\ge5,\ q\not\equiv7\bmod12$ 的所有原曲线在全部 $p>37$ 满射；一个加性素外容许任多乘性素的范围见同稿附节。对任意指定模数及有限候选 $K$ 表，可同时构造正密度的主裂证书素；原曲线上有这种真极且实际 $K$ 在表内，即排该表内的全部 $p>37$。构造证书的量词没有使每个非整 $J$ 必有证书极。[单坏素与单加性素](results/R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime.md)，[主裂证书](results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md)
+
+圆单位、浅惰极普通类、原射影域的无限 $p$-分裂塔及镜射类全裂条件约束同一原 $E,p$。普通类可非零，无限塔可存在，原 $p$ 也可能在指定类域全裂。任给 $p$ 排无限多个 $K$，仍容许其实际 $K_p$ 通过所有测试。整 $J$ 没有真极；此时无穷塔的裂极前件不可使用，镜类条件仍可取模数一，但相应商可平凡。仍须覆盖一个孤立大 $p$、变化的符号判别式与旋转域，以及整 $J$ 的无极情形。[全层圆单位](results/R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth.md)，[浅惰极](results/R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles.md)，[分裂塔](results/R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole.md)，[镜射类](results/R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients.md)
+
+**一个足以关闭 G1 的待证命题。** 对上列剩余原曲线，在每个实际 $p>37$ 取 $N=p,\ \chi=\chi_{K_p}$。对该层所有可逆迹零标记 $\tau$，令 $B_\tau=(E\times E^\chi)/\Gamma_\tau$，令 $m(B_\tau)$ 为其有理极化的最小平方根次数。求一个绝对 $M$，使这些曲面均有 $m(B_\tau)\le M$。已证度谱允许在同一 $E,p$ 选择 $m(B_\tau)\gg p/\log p$ 的标记，所以这一个上界足以控制原 $p$，也适用于无极曲线。此处须在 $\mathbf Q$ 上取得极化，所需高度无关上界仍未证。[原曲面的有理极化度谱](results/R2119-rational-polarization-degrees-detecting-the-original-cartan-levels.md)
+
+
 会话 Astra-serre-272e3495-20261206；全体非CM E/Q的绝对异常素界或完整无界反例族尚未完成。此前完整覆盖、来源核对及全部更早链逐字保存在[notes/2026-12-09-GAPS-before-external_prime_product_fixed_cubic_rows-8d1dc97082c7.md](notes/2026-12-09-GAPS-before-external_prime_product_fixed_cubic_rows-8d1dc97082c7.md)。以下原命题完整保留，已证结构与输入依赖界不当成绝对排除。
 
 ## 1. 新缩小的覆盖范围
@@ -69,6 +80,8 @@
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
+
+**R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia**（已证明）：[完整证明](results/R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia.md)。原严格三次惯性ν≥h≥2的实际S₃子域B及反射三次域C，最高圆单位在原裂极首次非p幂迫p|h(C)且所得类在p/惰极全裂；完整p^{h−1}精度失败则迫p|h(C)或C全部单位在唯一一次p处满足Wieferich。h=2只需普通C类数测试；高h再给一个不满足同余的真实单位。加v_p h(L)=v_p h(F)便得q≥p^h(p−1)+1，允许射影域有任多p类/无限塔。C判别仅受原K及正三次支撑控制，|disc C|≤1000时h(C)≤38。
 
 **R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression**（已证明）：[完整证明](results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md)。任意预先给定整数N及有限原虚二次K表，都有正自然密度的证书素q≡1(mod N)，且q在每个K主裂，同时避开全部原p>37的α¹²=1射类测试。新公共范数一局部惯性元解除R2109原有限Frobenius兼容前件，不再限制N的判别式/类群相交。由此单真极族J=1728+d(s/q^N)²在该唯一极的整个projective N-torsion可平凡，同时所有p>37均满射；真实Tate单位与有限比较旧R2109§10已明引、不重计。一般原曲线的极不必为证书，未达总量词。
 
