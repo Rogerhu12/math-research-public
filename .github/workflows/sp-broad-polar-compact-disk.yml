@@ -1,4 +1,4 @@
-name: Propagate the finite cap second forms and true closed spatial frames
+name: Bound the full weak Codazzi curvature flux from the finite nonround cap
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -69,18 +69,21 @@ jobs:
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_polar_cauchy.py" > finite_polar_cauchy.py
           test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
-          python -m py_compile finite_polar_cauchy.py
-      - name: Propagate fifteen true finite cap inputs and resolutions to the full meridian or first guard
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/cap_codazzi_curvature_dual.py" > cap_codazzi_curvature_dual.py
+          test "$(git hash-object cap_codazzi_curvature_dual.py)" = db279d75289a89b7d274eac0392f27139cc04c96
+          python -m pip install --only-binary=:all: cvxpy==1.7.2 clarabel==0.11.1
+          python -m py_compile cap_codazzi_curvature_dual.py
+      - name: Solve six full boundary-flux majorants and check each on independent nodes
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python finite_polar_cauchy.py
+          python cap_codazzi_curvature_dual.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-fixed-g-cap-cauchy-and-xyz
-          path: ${{ runner.temp }}/cap_cauchy_native
+          name: sp-true-finite-cap-dual-curvature
+          path: ${{ runner.temp }}/codazzi_dual_native
           if-no-files-found: error
