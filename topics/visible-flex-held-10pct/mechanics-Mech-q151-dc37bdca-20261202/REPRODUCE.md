@@ -315,3 +315,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 620：压力方向原尺度与同点接触
 
 [登记与哈希](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)。仅 inspect-H080-return310-original-pressure36-scale，0fb9eb9b…调用a8e03eab…，请求6e026560…，job0b473d3f…。检查 H080_return310_saved_TOTAL_and_original_pressure36_scale_observations.json 的实际输入、材料遍历数与重复接触差。再看 original_pressure36_scale_diagnostics.json 的已存原投影和当前Gram求解；当前求解残差不替代历史lift残差。unsupported_pressure36/identity.json 分开记录新旧原始签名。保留原位移、试点及已积块，不在本入口重做壳场平衡或积分。40分钟为输入检查预算。
+
+## Batch 621：真实方向历史留出检查
+
+[脚本、注册与原读回](notes/batch621_H040_total_history_model_audit_4f20805d.json)。入口115dc62a…仅直接读原ZIP及三份整件小JSON；两个行政列表只加该精确CASE，另缩一处函数说明，逆改核同。方向文件按原数组及逐成员签核，取 G[i+1]−G[i] 为实测总梯度变化，S[i]=α[i]δ[i] 为真实步。i=56…69时，仅拟合i之前6、12、24或40步，用已知S[i]预测变化；报告误差除以实测变化的二范数，1代表与零变化预测同误差。截断1e−3与1e−6仅为模型诊断尺度。末点反向拟合描述已测张成空间，不是新试点、驻定证据或替换原模型的许可。未绑复指数缓存受限176 MiB，未测整场提速。

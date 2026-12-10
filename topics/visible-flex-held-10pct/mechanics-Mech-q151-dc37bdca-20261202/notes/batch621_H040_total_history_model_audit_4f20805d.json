@@ -1,0 +1,337 @@
+{
+  "schema": "q151-621-H040-return105-actual-TOTAL-archive-algebra-v1",
+  "batch": 621,
+  "session": "Mech-q151-4f20805d-20261202",
+  "baseline": {
+    "commit": "01596b34c47a47a72ee40bd909e8397a136569fd",
+    "parent": "5bb8a838034fe83365a739548427779391df4df0",
+    "root_tree": "3e9ed467878dac016d8f416e49694fd39aec5773",
+    "current_head": "01596b34c47a47a72ee40bd909e8397a136569fd",
+    "engineering_tree": "dc7d14db5bf601ba2ef776e5793d2a5f5ceabb83",
+    "engineering_bytes": 197881533,
+    "files": 9,
+    "attempts": 1
+  },
+  "inputs": [
+    {
+      "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+      "bytes": 54137,
+      "sha256": "c12ff9e00e3e30e3b995b2fb0a5eae34d47a6497b32b3bb91d21674b694b975e",
+      "git_blob": "a37dd89f830f4557bd25174970ec4e6b14b7745a",
+      "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+    },
+    {
+      "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search_accepted_steps_000.json",
+      "bytes": 54461,
+      "sha256": "b085ed288666e45d5b4c39ac0dcd2ffb840ca7397427fed4debeae30dbb9317d",
+      "git_blob": "1a0254ac29c37e21295b57f837e25b64bce56e74",
+      "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+    },
+    {
+      "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search_directions_000.json",
+      "bytes": 42045,
+      "sha256": "aec7c7f8e645bc8fe2c8b48e6acf8c8d6fd43e396208fd8c6b93f205b71e9773",
+      "git_blob": "3e259ea94dbafca82cccc71a25deb52eb5981709",
+      "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+    },
+    {
+      "path": "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "bytes": 11963,
+      "sha256": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+      "git_blob": "3e4daaef7bc05f3a637abf4c7f5778aae264dd2b",
+      "ref": "01596b34c47a47a72ee40bd909e8397a136569fd"
+    },
+    {
+      "path": "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+      "bytes": 8436,
+      "sha256": "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819",
+      "git_blob": "0c5b1421053c361ffcaea074fe7198dd17d8363a",
+      "ref": "01596b34c47a47a72ee40bd909e8397a136569fd"
+    }
+  ],
+  "scripts_and_parameters": [
+    {
+      "path": "scripts/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.py",
+      "bytes": 13361,
+      "sha256": "115dc62ac663d54d64ab54f383462a4d5ba83ba3a7f29a117ff2c73a85519af5",
+      "git_blob": "0e64c7cc0de106f648353276db98f2939a04d269"
+    },
+    {
+      "path": "parameters/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.json",
+      "bytes": 1358,
+      "sha256": "06c41e4305a98c4eb2d30a3a50725f0bf13c54212847e7a80e68546b306b8391",
+      "git_blob": "dd5aeea7887da5c6648e83c31cc230dd96193d5b"
+    },
+    {
+      "path": "parameters/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d_job.json",
+      "bytes": 468,
+      "sha256": "028252c37e1e12654dc6a984148d6e912a543c3872667c9c412c0a650ac3153e",
+      "git_blob": "4deec794bade6112bdb7665a1404b9bf29a85e4d"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 10415,
+      "sha256": "b923cbd2b1c6a6c53971d7c68b3cc49293c4f3dd4a1e2084e8cf5849e5b0b636",
+      "git_blob": "89dd55d4b04e5da3c06391ce705ffe3be4b384af"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 99983,
+      "sha256": "aab1135f1c28631d17171b5b723e349b3147322a78c1b49dc917da7928a3f519",
+      "git_blob": "c8a737cf53e818ef6d8b614ebf623bb7dd2c3098"
+    },
+    {
+      "path": "scripts/reuse_original_FreeShell_phase_exponentials_across_unchanged_angular_lattices_4f20805d.py",
+      "bytes": 9166,
+      "sha256": "8175b4251cda452ae47c5208b73595a67105c87d4b8f1b7098c43ff63bea6e38",
+      "git_blob": "618eddb978cd72f9dda4dec26a7f571b77764882",
+      "ref": "f4322f4c6290db6be5c715dc381b01ded068f83d"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 604,
+      "sha256": "90a0611dc7ff02d0b4d52143c56437a3b78a01ed836662bbbecc19011deb68ef",
+      "git_blob": "7fb0c10ec11f4e988f604d1df72caf611dda8395"
+    }
+  ],
+  "recorded_601_and_617": {
+    "measured": {
+      "archive_bytes": 9605849,
+      "archive_id": 16376315664,
+      "archive_name": "q151-extension-48455453980-1-H040-return105-continue-588-field-with-preserved-synchronous-frame",
+      "archive_sha256": "48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9",
+      "job_id": 148842339440,
+      "run_id": 48455453980,
+      "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+    },
+    "reader": {
+      "run": 48495121243,
+      "job": 148975445100,
+      "commit": "229d5496cd11bb7a27d07a851e27d3b1ea346f6f"
+    },
+    "current_accepted": 70,
+    "earlier_accepted": 63,
+    "current_unfinished": [
+      70,
+      1,
+      1505,
+      2218
+    ],
+    "recent_actual": [
+      {
+        "index": 56,
+        "alpha": 1,
+        "residual": 0.0032688817411991736,
+        "difference_Nmm": -3.5509373219611007e-10,
+        "slope_Nmm": -6.111562877094982e-10
+      },
+      {
+        "index": 57,
+        "alpha": 0.07660376825547856,
+        "residual": 0.0016444355745196667,
+        "difference_Nmm": -3.75877107217093e-12,
+        "slope_Nmm": -9.388043764390172e-11
+      },
+      {
+        "index": 58,
+        "alpha": 1,
+        "residual": 0.0013075919576597964,
+        "difference_Nmm": -3.502975687297294e-12,
+        "slope_Nmm": -4.048206004761662e-12
+      },
+      {
+        "index": 59,
+        "alpha": 1,
+        "residual": 0.0007857456259719865,
+        "difference_Nmm": -5.6417093219351955e-12,
+        "slope_Nmm": -9.06605839913509e-12
+      },
+      {
+        "index": 60,
+        "alpha": 1,
+        "residual": 0.00044114533455376923,
+        "difference_Nmm": -1.4850343177386094e-12,
+        "slope_Nmm": -5.059162192626267e-12
+      },
+      {
+        "index": 61,
+        "alpha": 1,
+        "residual": 0.0002818636241101146,
+        "difference_Nmm": -1.2363443602225743e-12,
+        "slope_Nmm": -1.7072339618484019e-12
+      },
+      {
+        "index": 62,
+        "alpha": 1,
+        "residual": 0.0012317804181040013,
+        "difference_Nmm": -2.9203306439740118e-12,
+        "slope_Nmm": -3.6058131059163287e-12
+      },
+      {
+        "index": 63,
+        "alpha": 1,
+        "residual": 0.0025110383107041848,
+        "difference_Nmm": -5.222489107836736e-12,
+        "slope_Nmm": -7.543012414141848e-12
+      },
+      {
+        "index": 64,
+        "alpha": 1,
+        "residual": 0.0031670827964554405,
+        "difference_Nmm": -8.490985692333197e-12,
+        "slope_Nmm": -1.1590457777688588e-11
+      },
+      {
+        "index": 65,
+        "alpha": 1,
+        "residual": 0.004589334723755464,
+        "difference_Nmm": -9.748646334628575e-12,
+        "slope_Nmm": -2.3093648236212465e-11
+      },
+      {
+        "index": 66,
+        "alpha": 1,
+        "residual": 0.0003024997522161057,
+        "difference_Nmm": -6.430411758628907e-12,
+        "slope_Nmm": -1.128700077517306e-11
+      },
+      {
+        "index": 67,
+        "alpha": 1,
+        "residual": 0.000585350752865567,
+        "difference_Nmm": -8.810729923425242e-13,
+        "slope_Nmm": -1.2681859942232446e-12
+      },
+      {
+        "index": 68,
+        "alpha": 1,
+        "residual": 0.0009465188133695188,
+        "difference_Nmm": -9.450218385609332e-13,
+        "slope_Nmm": -1.3337998449303992e-12
+      },
+      {
+        "index": 69,
+        "alpha": 1,
+        "residual": 0.0014107015466697055,
+        "difference_Nmm": -2.6147972675971687e-12,
+        "slope_Nmm": -3.883892474724519e-12
+      }
+    ],
+    "same_original_threshold": true,
+    "stationarity": false
+  },
+  "model_audit": {
+    "unknown_at_publication": true,
+    "operator": "Total measured gradient samples from the original direction records, including contact; no shell-only secant y substitution.",
+    "question": "Does a truncated fit on earlier actual accepted displacement steps predict their successors' measured TOTAL gradient changes better than the zero-change predictor?",
+    "indexing": "At each index i=56..69, inputs through g_i and stored s_i=alpha_i*delta_i are available; the target g_(i+1)-g_i is not an input to the fit.",
+    "windows": [
+      6,
+      12,
+      24,
+      40
+    ],
+    "relative_truncations": [
+      0.001,
+      0.000001
+    ],
+    "units": "All stored signed work is in N mm. Multiply by 0.001 for J.",
+    "terminal_scope": "The scaled inverse fit is descriptive only. Even a descent direction is not an accepted trial. The ongoing 619 work, its direction and already committed material are untouched.",
+    "materials": 0,
+    "solves": 0
+  },
+  "phase_tables": {
+    "status": "Independent, not bound to any current job. No runtime claim.",
+    "free_shell": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "chart": "4ef0dde8ec7b6b582e642769c8b9f86a1b90a03870fcc0a994bf22da30174e4d",
+    "physical_assumptions": "The exact phase shifts use a 256-long FFT frequency grid, a fixed 4096-point float angular grid, and an np.float64 phase. For each operand triple only the original complex exponential table may be reused; the original einsum and all state-dependent geometry and energies remain separate.",
+    "max_tables": 11,
+    "retained_array_payload_cap_bytes": 184549376,
+    "available_reserve_bytes": 1073741824,
+    "guard": "At most 11 tables; require bytewise unchanged operands, scalar type and ufunc. If source inspection, layout or available memory fails, use the original calculation."
+  },
+  "sync657_actual": {
+    "receipt": {
+      "path": "results/runs/48499619982/extension-1-read-H080-sync657-615-verified-solver-error/output/H080_sync657_original_615_verified_solver_error.json",
+      "bytes": 7115,
+      "sha256": "2d1b9666e12118cc9db8ce5e0b0608a80fc161ed2966c4928845d215f26da067",
+      "git_blob": "0c61f89e4b97353b4ffdedca9ce1b2772134bc66",
+      "ref": "320509e9b83d68fc55cee15375ff71cc430073c5"
+    },
+    "execution": {
+      "run_id": 48499619982,
+      "attempt": 1,
+      "source_commit": "f5f1e3a63001f78505355693b1a4147a00527ebe",
+      "case": "read-H080-sync657-615-verified-solver-error"
+    },
+    "success": true,
+    "original_job": {
+      "id": 148967635312,
+      "run_id": 48492795085,
+      "head_sha": "67a88207cab41c016092e01ce9c245ebffc87add",
+      "run_attempt": 1,
+      "name": "read-H080-sync657-after-598-positive32-paired-work",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-10T07:06:25Z",
+      "completed_at": "2026-12-10T07:25:25Z"
+    },
+    "whole_log_identical": true,
+    "actual_failure": {
+      "line": 459,
+      "text": "2026-12-10T07:25:09.3036252Z ValueError: Different actual complete proposal inputs or original scalar model"
+    },
+    "limit": "The compound reader identity test does not isolate which individual criterion failed. No new accepted step or progress count inferred."
+  },
+  "rules": {
+    "receipt": {
+      "path": "results/runs/48435283307/extension-13-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "390ee97dc33f98244bb4d8cdd184a197629819d57157dc144dcf820c7dd729be",
+      "git_blob": "c566ff29691f3f32cee42b8336bf01ffccf2ce6d",
+      "ref": "6f8c17bee76b974b738a9333ed839ea940e7a104"
+    },
+    "session": "Mech-q151-4f20805d-20261202",
+    "source_sha": "ca7859ca51b9bab5c3d5255efa4da2de696ab9f3",
+    "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+    "repositories": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "read_only": true,
+        "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+        "attempts": [
+          {
+            "attempt": 1,
+            "status": "success"
+          }
+        ],
+        "status": "actual_pull_completed",
+        "before": "a732c585f96556623ff3e96dc68d858beddd64de",
+        "after": "95a0596733a417aacce79158669dc1487cbe5284",
+        "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+        "root_matches_last_read": true,
+        "completed_utc": "2026-12-10T07:57:30.681151+00:00",
+        "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+        "public_rule_diff_since_clone": ""
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "read_only": true,
+        "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+        "attempts": [
+          {
+            "attempt": 1,
+            "status": "success"
+          }
+        ],
+        "status": "actual_pull_completed",
+        "before": "c61f21b9881547b616b462d208ceaad8af0f4582",
+        "after": "c61f21b9881547b616b462d208ceaad8af0f4582",
+        "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+        "root_matches_last_read": true,
+        "completed_utc": "2026-12-10T07:57:34.188999+00:00"
+      }
+    ],
+    "all_pulls_completed": true
+  }
+}

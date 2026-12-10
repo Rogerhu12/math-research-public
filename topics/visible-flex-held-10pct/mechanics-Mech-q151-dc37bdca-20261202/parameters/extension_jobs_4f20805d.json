@@ -1,21 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 620,
+  "batch": 621,
   "jobs": [
     {
-      "name": "inspect-H080-return310-original-pressure36-scale",
-      "script": "inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.py",
+      "name": "read-H040-return105-70-real-steps-predict-held-out-gradients",
+      "script": "inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.json",
+        "{task}/parameters/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.json",
         "--plan-sha256",
-        "6e0265601ca06537d47523781d8119c516beb7209ff654489354b56f0e1af313",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "06c41e4305a98c4eb2d30a3a50725f0bf13c54212847e7a80e68546b306b8391",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

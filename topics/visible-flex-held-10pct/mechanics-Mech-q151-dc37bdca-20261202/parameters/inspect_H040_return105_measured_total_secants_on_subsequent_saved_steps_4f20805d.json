@@ -1,0 +1,29 @@
+{
+  "schema": "q151-H040-fixed-return105-stored-total-secant-audit-v1",
+  "case": "read-H040-return105-70-real-steps-predict-held-out-gradients",
+  "entry": [
+    "scripts/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.py",
+    "115dc62ac663d54d64ab54f383462a4d5ba83ba3a7f29a117ff2c73a85519af5"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "measured": [
+    "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "c12ff9e00e3e30e3b995b2fb0a5eae34d47a6497b32b3bb91d21674b694b975e"
+  ],
+  "archive": {
+    "archive_bytes": 9605849,
+    "archive_id": 16376315664,
+    "archive_name": "q151-extension-48455453980-1-H040-return105-continue-588-field-with-preserved-synchronous-frame",
+    "archive_sha256": "48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9",
+    "job_id": 148842339440,
+    "run_id": 48455453980,
+    "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+  }
+}

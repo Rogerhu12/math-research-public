@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-70-real-steps-predict-held-out-gradients",
+  "script": "inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.json",
+    "--plan-sha256",
+    "06c41e4305a98c4eb2d30a3a50725f0bf13c54212847e7a80e68546b306b8391",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
