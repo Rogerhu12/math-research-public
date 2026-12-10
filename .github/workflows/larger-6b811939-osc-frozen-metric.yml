@@ -1,4 +1,4 @@
-name: Test free interior motion using certified initial S4 paths and hard endpoint forces
+name: Jointly fit all true material positions and physically bounded curvatures on changed S4 caps
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_free_terminal_interior_force_test.py, args: '0', word: freeInterior0}
-          - {driver: quarter_screw_free_terminal_interior_force_test.py, args: '1', word: freeInterior1}
+          - {driver: quarter_screw_all_state_radius_and_strain_constraints.py, args: '0', word: physicalRadiusStrain0}
+          - {driver: quarter_screw_all_state_radius_and_strain_constraints.py, args: '1', word: physicalRadiusStrain1}
+          - {driver: quarter_screw_all_state_radius_and_strain_constraints.py, args: '2', word: physicalRadiusStrain2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -55,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('1cb76ed30b97552353a943add547795beaed15c8',13812),('400683345e60c3d7f07dd21c5303b53e8894eb1d',4019)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('72e3afd1c4d3023efd7f4fddd54249f78276a238',6553),('b8a7c437b97d069fb438b53f21ac872deb8d7e05',11375),('de127aa784d6457823307c414fed306cb35e89b5',12636),('571775afda1982037ac81e18593863e7e6ecdb77',8486)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -80,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-relaxed-terminal-saddle-and-equilibrated-forces-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
