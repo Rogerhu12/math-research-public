@@ -1,8 +1,8 @@
-name: Close the chiral parabolic radial metric with a regular positive reference disk
+name: Price the full positive disk scalar equation and its remaining chiral boundary function
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-close-the-transverse-chiral-radial-metric-by-a-positive-regular-reference-disk.json
+      - topics/visible-flex-new-mechanism/computations/20261210-price-the-complete-squared-distance-neumann-defect-on-the-closed-chiral-positive-disk.json
 permissions:
   contents: read
   actions: read
@@ -14,22 +14,23 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_squared_distance_dirichlet_equation_on_the_new_full_positive_chiral_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/computations/20261210-close-the-transverse-chiral-radial-metric-by-a-positive-regular-reference-disk.json
+            /topics/visible-flex-new-mechanism/computations/20261210-price-the-complete-squared-distance-neumann-defect-on-the-closed-chiral-positive-disk.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48432933528
-          name: actual-classical-chiral-parabolic-port-and-its-geometric-bounds
+          run-id: 48435933553
+          name: complete-chiral-parabolic-radial-reference
           path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py topics/visible-flex-new-mechanism/computations/20261210-close-the-transverse-chiral-radial-metric-by-a-positive-regular-reference-disk.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_squared_distance_dirichlet_equation_on_the_new_full_positive_chiral_disk.py topics/visible-flex-new-mechanism/computations/20261210-price-the-complete-squared-distance-neumann-defect-on-the-closed-chiral-positive-disk.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: complete-chiral-parabolic-radial-reference
+          name: positive-disk-scalar-fields-and-full-neumann-trace
           path: report/
