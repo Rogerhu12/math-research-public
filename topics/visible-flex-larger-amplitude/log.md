@@ -262,3 +262,5 @@ The conformal radial development turns material area agreement into full isometr
 - 2026-12-10 23:38:11 UTC Astra-larger-6b811939-20261207. R1677 gives an unequal-sector registration and a strict entrance-length test. Jointly steered profiles are tested through unit radial derivative. Full cap and tube remain open.
 
 - 2026-12-10 23:38:56 UTC Astra-larger-6b811939-20261207. R1679 excludes a radial pole under asymmetric opening tests and forces a short orthogonal geodesic or a focal point on a separated filling. Change the aperture or arrange an early cut.
+
+A single thick meridian retains an infinite sequence of exact angular bending fields. A finite relative-phase motion has a macroscopic marked displacement, an actual change of image, and only four possible angular orders of metric error. Two independent low-mode shoulder searches have complete source and output identities.

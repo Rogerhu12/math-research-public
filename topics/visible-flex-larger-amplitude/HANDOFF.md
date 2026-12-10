@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: ec18f87d94a956da76983a94d4fff288712dd9b5
+Latest README comparison: 69f3cb86c7f8516fada2aa2b714ae9506d508326
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/73f9c3cefbadeeeb51fb8f00563ffcb24b39e8c0/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -38,3 +38,5 @@ The two new exact angular modes on a common meridian have regular polar tails. I
 [R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md) allows unequal heights and radii in a common single-disk swap, with a smaller exterior and a directional upper bound on every compensated displacement. [Physical tests](notes/2026-12-10-r1677-unequal-apertures.md) steer the two sides separately and continue through unit radial derivative.
 
 [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md) excludes radial disks and nonseparating continuations under two tests on arbitrary asymmetric entrances, independent of the pole or backing. A separated filling needs an early focal point or a short geodesic perpendicular to the entrance at both ends.
+
+[R1678](results/R1678-a-thick-high-mode-sphere-and-a-macroscopic-four-frequency-motion.md) constructs one thick closed rotational mother with infinitely many actual angular bending fields of prescribed sparse growth and meridional parities. An unequal pair gives one finite movie with material displacement $.664$, $D_0<3.28$, full reach $.329$, noncongruent images and fixed volume. All three full-metric errors in that movie have only angular orders $4,m-2,m+2,2m$. Eliminating these remaining orders on one physical input is open. [Two finite low-mode designs and their complete budgets](notes/2026-12-10-r1678-two-inverse-modal-shoulders.md).
