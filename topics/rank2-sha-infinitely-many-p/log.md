@@ -265,3 +265,7 @@
 2026-12-10 09:46:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The second joint tame moment at a Kolyvagin prime。当两真Euler均零时，相关卷积的二项二阶矩恰为两派生类杯的负值。原W的奇异值精确为−e₀(Frλ)；保留residue不定性。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:46:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：Infinitely many unit cylinders for the unmodified ratio modulo p。强逼近和5处旧角色分离排除模p真实比值为有限离散平移分式。每个非零有限滤波在所有充分深层有任意多个单位父筒，尚非正比例。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:46:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586。以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 09:46:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

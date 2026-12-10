@@ -21,3 +21,9 @@
 强逼近和5处旧角色分离排除模p真实比值为有限离散平移分式。每个非零有限滤波在所有充分深层有任意多个单位父筒，尚非正比例。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
 
 实际同步：2026-12-10 09:46:52 UTC，Actions run 48518036055 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2705bad757bee3627d6906593542bfed3e5f7b7b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1586：Both signs of all tame ring class characters of 89-power order
+
+以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
+
+实际同步：2026-12-10 09:46:54 UTC，Actions run 48518036055 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fe3aa9a8c8dc8cabc8f96ae53ff2c7b347d314bb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
