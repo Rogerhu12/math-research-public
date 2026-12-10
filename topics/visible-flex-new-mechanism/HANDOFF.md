@@ -8,11 +8,7 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/8f44db96fff9033802b25b5b736d6cb1e6188cbf/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
-
-[平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
-
-[双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/6d831925320014dd081158c4805d8217cf94fd56/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
 
 [偏极通量](notes/2026-12-10-a-spherical-direction-search-on-the-four-off-center-poles-of-the-physical-rim.md) 四个旧偏心极的有限方向筛均无通过项。
 
@@ -23,6 +19,10 @@
 [真肩换序](notes/2026-12-10-a-real-high-slope-shoulder-changes-the-axial-order-and-the-first-jet-energy.md) 实斜率.40655使1.475的能量转正但度0，1.5813与1.6876测得度2。
 
 [自由径速实盘](notes/2026-12-10-free-meridian-rate-and-angular-shear-with-the-full-coaxial-physical-lid.md) 782336独点谱.079056、焦.99398，实长2.04536，速比.608至2.619，需同时稳定真位置和度量。
+
+[整径联解](notes/2026-12-10-the-two-signed-disks-at-a-spatial-waist-pass-the-diameter-sample-together-and-change-the-short-lift.md) 真倾腰南北盖联解跨径3.06734→2.92675，独谱.07163/.11441，南焦1.09409、球足.29253不合。
+
+[双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
