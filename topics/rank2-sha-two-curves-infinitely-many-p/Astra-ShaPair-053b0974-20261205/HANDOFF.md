@@ -23,10 +23,14 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-sixty-eighth-supplement-the-original-three-negative-coefficients-as-one-single-pole-gaussian-trace.md)：原三项等于同一规范主部投影后固定旧除子的加权值；反圆组合是 F₃(1−V)² 先作迹再求和。投影像维≤2p+1，与提升无关。
 
+## R369：二变量任意方向的主部阶界
+
+[全证](results/R57-three-hundred-sixty-ninth-supplement-integral-two-variable-coefficient-bounds-from-the-two-ground-selmer-groups.md)：Tate 点两条局部轴整余核的秩与有限长各为 (2+c,h)、(1+c,h+2ρ)。总二次截断模 pⁿ 任一项非零，则原整个 Ш 主部阶≤p^{2n−2}；五个普通乘幂测试等价读出截断。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 下一步：双变量的整个原二次截断、正负线对偶、固定旧扭点和随研究素数变化时的非消失。连续研究中。
 
-最近读点：e81069d62c9165a1b6549baff11b7a0adfaffb05
+最近读点：d479d4d16d156a82e495ecb28f3fcfdb36644b1f
