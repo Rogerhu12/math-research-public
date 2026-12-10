@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1639（All original residual classes on a pencil of elementary finite Sha groups）**。任意有限组充分大的研究素数共用两个导子；所有混合商的有限主部均恰是原p挠，且相对像满当且仅当原主部有限。[完整证明](results/R1639-the-elementary-pencil-realizing-the-original-residual-group.md)。
+
 - **R1638（Two visible original classes from the third cyclic digit）**。第三位在全部斜率上给出原通常Sha的两条实际类组成的二次族，任一非零则至少p减二个斜率非零。[完整证明](results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md)。
 
 - **R1637（The divided trace on every two-prime mixed field）**。双素每一非轴斜率的真实整商在两处分歧素数有精确交叉约化。[完整证明](results/R1637-the-integral-divided-trace-in-the-two-prime-mixed-fields.md)。

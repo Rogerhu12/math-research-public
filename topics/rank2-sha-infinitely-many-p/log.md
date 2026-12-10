@@ -101,3 +101,5 @@
 2026-12-10 16:53:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638补证：The mixed lifting obstruction on the two third-order classes。实际第三阶两类满足公共核上的混合提升矩阵约束。
 
 2026-12-10 16:53:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638补证：Prescribed absolute and relative mixed lifting forms。同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。
+
+2026-12-10 16:54:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1639。任意有限组充分大的研究素数共用两个导子；所有混合商的有限主部均恰是原p挠，且相对像满当且仅当原主部有限。

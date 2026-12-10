@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：21ac7f4dddcf98825fcfa3a5cf01d27ce9b570fb
+最近读过的提交：972426c4e288b990a944bffefcb38ec5fbed83c2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1630补证：Every Cartan trace is nontorsion up to the cube-root discriminant bound
-
-变判别式正号平均证明整个立方根窗口内指定Cartan迹全部非挠；待排除同一素处全部可除。[完整证明](results/R1630-many-small-quadratic-fields-and-many-independent-conductors.md)。
-
-### R1628补证：Preserving an entire interval in one small real reading
-
-一个有理实尾同时保留整段局部系数并有逐素精确的低和分母，待控外部代价。[完整证明](results/R1628-a-bounded-dual-hermite-reading-for-both-study-types.md)。
 
 ### R1632：The 630 simple nontorsion points of the fixed seventh Toda divisor
 
@@ -103,3 +95,7 @@ Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留
 ### R1638补证：Prescribed absolute and relative mixed lifting forms
 
 同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。[完整证明](results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md)。
+
+### R1639：All original residual classes on a pencil of elementary finite Sha groups
+
+任意有限组充分大的研究素数共用两个导子；所有混合商的有限主部均恰是原p挠，且相对像满当且仅当原主部有限。[完整证明](results/R1639-the-elementary-pencil-realizing-the-original-residual-group.md)。
