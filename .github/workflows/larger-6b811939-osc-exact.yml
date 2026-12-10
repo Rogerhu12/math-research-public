@@ -1,4 +1,4 @@
-name: Enclose the true axial rotation area at every time by quarter symmetry
+name: Solve four actual smooth annular connectors between signed and hyperbolic Cauchy rims
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -11,7 +11,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        block: [0,1,2,3]
+        rings: [4,7]
+        style: ['stretch','spin']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -55,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('fe21606cb30835fb8adbda2e84bb5a070112cd88',6805)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('bf5a2fd2241e9897c7763ecb5a8418145b04acaa',14956),('65d66878703a8a6455fb3a5d6fff4f9e7999a2d3',7286),('1dc1086abccef3f3e77be844bb8667eec76a3648',9056)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -64,9 +65,9 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile *.py
-      - name: Enclose true inner-center support throughout this full time block
+      - name: Solve the direct three-Gram equations across the entire free connector and inspect independent grids
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -76,11 +77,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_all_rotation_area.py '${{ matrix.block }}' | tee runtime/registered-scalars.log
+          python quarter_screw_material_connector.py '${{ matrix.rings }}' '${{ matrix.style }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-downward-rotation-area-${{ matrix.block }}-${{ github.run_id }}
+          name: osc-s4-continuous-connector-${{ matrix.rings }}-${{ matrix.style }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
