@@ -1,8 +1,8 @@
-name: Enclose the binormal locus and true derivative-controlled rim on a single closed periodic curve
+name: Correct both physical metric columns and both signed curvatures of the complete single seat cap
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-one-periodic-five-jet-single-seat-rim-and-its-full-binormal-caustic.json
+      - topics/visible-flex-new-mechanism/computations/20261210-complete-cartesian-physical-recovery-on-the-new-smaller-one-seat-ray-atlas.json
 permissions:
   contents: read
   actions: read
@@ -15,12 +15,13 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_invert_actual_spatial_rays_on_the_compact_smooth_maximum_cap_and_measure_the_complete_registered_metric.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_single_periodic_five_jet_rim_and_the_entire_binormal_caustic_of_its_rolling_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r940_globally_bracket_the_homogeneous_support_inverse_of_the_smaller_reflected_one_seat_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_both_cartesian_metric_columns_of_the_complete_one_seat_cap_in_its_solved_spatial_ray_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_use_a_compact_convex_maximum_and_a_translated_rolling_support_to_close_the_single_seat_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_contact_matched_rolling_supports_and_material_orbit_columns_to_a_complete_one_seat_beta_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-one-periodic-five-jet-single-seat-rim-and-its-full-binormal-caustic.json
+            /topics/visible-flex-new-mechanism/computations/20261210-complete-cartesian-physical-recovery-on-the-new-smaller-one-seat-ray-atlas.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -35,14 +36,21 @@ jobs:
           artifact-ids: 16424152365
           merge-multiple: true
           path: input
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48587881495
+          artifact-ids: 16425343306
+          merge-multiple: true
+          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_single_periodic_five_jet_rim_and_the_entire_binormal_caustic_of_its_rolling_centers.py topics/visible-flex-new-mechanism/computations/20261210-one-periodic-five-jet-single-seat-rim-and-its-full-binormal-caustic.json report input
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_both_cartesian_metric_columns_of_the_complete_one_seat_cap_in_its_solved_spatial_ray_chart.py topics/visible-flex-new-mechanism/computations/20261210-complete-cartesian-physical-recovery-on-the-new-smaller-one-seat-ray-atlas.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: one-shared-periodic-single-seat-rim-and-its-binormal-locus
+          name: cartesian-world-correction-of-the-spatially-inverted-small-single-seat-cap
           path: report/
