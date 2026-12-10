@@ -62,7 +62,7 @@ class Finite:
             rem.append(dd-np.einsum('ni,nij->nj',tan,ball.C[i]))
         self.chord=(nt,many_map(rem),2*np.einsum('ni,nik->nk',d,many_map(diff)),d2)
 
-    def separate(self,x,guard,values,grad,weight):
+    def separate(self,x,guard,values,grad,weight,phase_tensor=None):
         p=x[:-1];inc=np.einsum('niak,k->nia',self.dT,p);T=self.T;new=T+inc
         delta=T@inc.swapaxes(1,2);linear=self.G+delta+delta.swapaxes(1,2)
         rows=[];rhs=[];worst=0.
@@ -76,22 +76,29 @@ class Finite:
             ev,vec=generalized(M,self.H);k=1 if upper else 0;sign=1. if upper else -1.
             v=vec[:,:,k];u=np.einsum('ni,nia->na',v,new if upper else T)
             derivative=2*np.einsum('na,niak,ni->nk',u,self.dT,v)
-            add(sign*(ev[:,k]-1)-x[-1],sign*derivative,-1.)
+            if phase_tensor is None:add(sign*(ev[:,k]-1)-x[-1],sign*derivative,-1.)
+            else:add(sign*(ev[:,k]-1)-phase_tensor,sign*derivative,0.)
         for a,A,b,c in self.focal:
-            val,J=draw(a,A,guard*b,guard*c,p,self.r);add(val,J,0.)
-        a,A,b,c=self.chord;val,J=draw(a,A,guard*b,guard*c,p,2*self.r);add(val,J,0.)
+            val,J=draw(a,A,guard*b,guard*c,p,self.r)
+            if phase_tensor is None:add(val,J,0.)
+            else:add(val/c-x[-1],J/c[:,None],-1.)
+        a,A,b,c=self.chord;val,J=draw(a,A,guard*b,guard*c,p,2*self.r)
+        if phase_tensor is None:add(val,J,0.)
+        else:add(val/c-x[-1],J/c[:,None],-1.)
         if weight:
-            for sign in (-1.,1.):add(sign*weight*(values+grad@p)-x[-1],sign*weight*grad,-1.)
+            for sign in (-1.,1.):
+                if phase_tensor is None:add(sign*weight*(values+grad@p)-x[-1],sign*weight*grad,-1.)
+                else:add(sign*weight*(values+grad@p)-phase_tensor,sign*weight*grad,0.)
         return np.vstack(rows),np.concatenate(rhs),float(worst)
 
-    def solve(self,trust,guard,values,grad,weight,iterations=18):
-        n=6*self.m;c=np.r_[np.zeros(n),1.];box=[(-trust,trust)]*n+[(0.,5.)]
+    def solve(self,trust,guard,values,grad,weight,iterations=18,phase_tensor=None):
+        n=6*self.m;c=np.r_[np.zeros(n),1.];box=[(-trust,trust)]*n+[((0. if phase_tensor is None else -1.),5.)]
         if 3*self.m*trust>=1:raise ValueError('invalid physical trust box')
-        A,b,_=self.separate(np.zeros(n+1),guard,values,grad,weight)
+        A,b,_=self.separate(np.zeros(n+1),guard,values,grad,weight,phase_tensor)
         for j in range(iterations):
             z=linprog(c,A_ub=A,b_ub=b,bounds=box,method='highs')
             if not z.success:return np.zeros((self.m,6)),[int(z.status),j,0.,None]
-            cut,h,err=self.separate(z.x,guard,values,grad,weight)
+            cut,h,err=self.separate(z.x,guard,values,grad,weight,phase_tensor)
             if err<1e-7:break
             A=np.vstack((A,cut));b=np.r_[b,h]
         return z.x[:-1].reshape(self.m,6),[0,j+1,float(z.x[-1]),err]
