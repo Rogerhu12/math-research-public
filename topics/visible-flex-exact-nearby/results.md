@@ -303,3 +303,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 原 R607 两极到真根的完整空间展开](results/R634-an-actual-spatial-development-of-the-two-r607-positive-wings.md)，空间径列精确，整翼角列相对误差南<4.91e−8、北<4.35e−8，角法曲率全正。
 
 - **已证明** [R634 同时保留两块原极盘的整张近等距空间闭球](results/R634-two-actual-polar-developments-give-one-closed-spatial-near-isometry.md)，保原 R607 标量和开极盘，整闭球长度比误差<1.5e−6，径向单叶。
+
+- **已证明** [R634 真实负带、实际正领和原极片同在的物质近等距闭嵌入](results/R634-an-entire-near-isometric-spatial-sphere-retaining-the-exact-middle-and-both-poles.md)，不改角参数，负带与双领、两极精确，整翼长度比误差南<.0032、北<.00040。

@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[真实负带、实际正领和原极片同在的物质近等距闭嵌入](results/R634-an-entire-near-isometric-spatial-sphere-retaining-the-exact-middle-and-both-poles.md)两肩首形式尚未精确，曲率面积式也未锁。
+
 [同时保留两块原极盘的整张近等距空间闭球](results/R634-two-actual-polar-developments-give-one-closed-spatial-near-isometry.md)首形式仍有误差，且原弱中段须接真闭角体。
 
 [原 R607 两极到真根的完整空间展开](results/R634-an-actual-spatial-development-of-the-two-r607-positive-wings.md)尚须接成一个闭面，保正与全等距。
