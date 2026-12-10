@@ -1,0 +1,347 @@
+name: Fit every moving waist mark through the complete common initial-cap material path network
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-fifth-sphere-compare-all-true-initial-material-paths-once.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  respond:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 250
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_new_convex_hull_initial_metric_to_the_actual_complete_macro_cap_by_two_positive_time_dependent_disk_shears.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_initial_cap_inside_its_original_convex_hull_and_corotate_the_same_integrable_displacement_through_the_entire_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_full_spatial_meridians_with_prescribed_radial_speed_and_one_common_polar_patch_on_the_attained_macro_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_delay_the_actual_marked_cap_at_each_material_depth_and_restore_its_full_closed_spatial_angular_tangent.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_positive_terminal_waist_curvature_radius_at_fixed_width_perimeter_and_two_true_macro_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_every_material_latitude_after_rotating_its_true_horizontal_tangent_and_changing_its_physical_height_on_the_new_waist_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_horizontal_connection_components_and_integrate_the_free_latitude_centers_on_the_actual_closed_tangent_macro_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_embedded_cartesian_macro_movie_from_the_attained_convex_waist_and_the_true_final_marked_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_circumference_and_material_speed_of_every_soft_cap_latitude_in_the_changed_full_waist_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_every_waist_marked_terminal_turning_distance_with_short_chord_paths_on_the_same_actual_initial_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_single_squared_radius_of_the_fixed_sphere_with_true_signed_focal_cones_and_the_finite_gauss_polynomial.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_entire_real_macro_cap_by_equator_fixed_gauss_supports_with_both_signed_radius_pencils_and_one_registered_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_equator_fixing_gauss_supports_with_a_concave_sphere_area_and_a_linear_total_mean_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_apply_a_true_parallel_cap_with_the_waist_perimeter_restored_and_reconstruct_its_cartesian_material_two_jets_on_star_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_actual_macro_clock_from_a_saved_partial_waist_preparation_with_every_rejected_curvature_foot_in_the_next_cone.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py
+            /topics/visible-flex-new-mechanism/scripts/r940_choose_the_real_world_height_direction_by_its_exact_gram_floor_and_guard_the_finite_surface_with_its_affine_raw_normals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_entire_attained_cap_by_its_actual_waist_frame_and_return_its_signed_support_bias_to_the_final_macro_curve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_attained_nonuniform_macro_waist_with_its_true_support_bias_and_local_world_hessians.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_two_horizontal_tangent_directions_of_the_attained_macro_cap_by_complete_height_dependent_plane_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_the_attained_nonuniform_waist_trajectories_at_the_sharpened_actual_initial_diameter_and_search_the_first_new_contact.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_new_single_initial_cap_fields_by_shrinking_the_saved_common_rotated_displacements_under_the_true_initial_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_near_rolling_chord_once_and_reuse_its_exact_linear_world_response_in_a_common_rotated_cap_displacement.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_initial_diameter_for_the_repaired_macro_cap_from_signed_radius_squares_and_its_recorded_world_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_three_Gram_entries_of_the_literally_closed_frozen_cap_on_every_Fourier_and_Hermite_material_point.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_earliest_actual_curvature_contact_in_the_saved_macro_cap_movie_and_integrate_every_suspect_short_ball_chord.py
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_the_actual_registered_spherical_ball_feet_and_integrate_their_second_order_normal_chord_without_position_subtraction.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_real_between_grid_contacts_on_the_attained_full_world_continuation_and_keep_the_longest_repriced_prefix.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_angular_time_cap_with_integrable_registered_world_fields_and_both_curvature_signs_on_the_new_interval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_angular_and_depth_dependent_material_time_and_vertical_response_of_the_moving_macro_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_repaired_cap_at_a_true_angular_material_time_with_a_full_vertical_response_and_fixed_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_two_cap_linearized_three_Gram_problem_with_nonplanar_material_waist_loads_on_the_actual_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_both_complete_finite_caps_clamped_to_the_nonplanar_rectifying_waist_of_the_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_both_entire_caps_on_the_macro_preserving_convex_space_waist_using_actual_principal_curvature_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_a_positive_complete_material_disk_on_the_certified_fifth_sphere_cap_and_differentiate_all_three_gram_entries_against_its_true_initial_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_true_radial_seams_and_angular_extrema_of_the_last_27_step_macro_waist_cap_against_its_unchanged_physical_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_world_positions_and_a_positive_material_disk_with_full_relative_tensor_cones_on_the_attained_fifth_sphere_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_cartesian_pole_coframe_of_the_complete_disk_on_the_two_genuinely_changed_waist_cap_worlds.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_complete_waist_cap_jets_against_the_true_initial_metric_and_the_complete_arclength_inverse.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_arclength_inverse_of_the_fixed_macro_waist_on_its_entire_quadrant_and_all_material_seams.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_a_single_congruent_pole_patch_and_price_every_transition_jet_on_the_two_attained_macro_waist_cap_worlds.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_two_finite_gram_pencils_for_independent_local_world_fields_on_the_actual_polar_relabelled_cap_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_entire_registered_material_disk_with_two_independent_physical_spline_fields_against_both_finite_gram_pencils.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_full_step_hotspots_and_use_the_distributed_free_initial_tensor_derivative_on_the_attained_global_cap_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_two_attained_worlds_along_the_true_waist_homotopy_and_correct_the_interior_phases_in_one_fixed_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_sixth_short_cap_movie_with_integrable_world_fields_guided_by_the_two_endpoint_orthonormal_tangent_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_waist_time_acceleration_and_the_interpolation_error_between_saved_time_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_terminal_cap_and_every_interior_phase_toward_one_initial_metric_with_the_true_waist_and_an_explicit_time_remainder.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_selected_cap_movie_beyond_015_while_leaving_every_previous_time_unchanged_in_the_same_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_whole_extended_cap_movie_against_one_global_metric_error_and_save_every_selected_spatial_field.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_macro_waist_at_a_depth_dependent_time_on_the_attained_full_world_with_both_actual_partial_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_all_six_physical_jets_of_the_attained_fifth_cap_movie_at_paired_material_sites_and_on_its_saved_depth_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_positive_time_dependent_complete_material_disks_to_the_true_scattered_cap_worlds_with_one_fixed_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_extended_cap_in_both_finite_tangent_gram_cones_with_local_focal_loads_and_its_whole_area_response.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compose_the_two_attained_physical_time_segments_and_the_positive_material_disks_and_track_their_true_full_cap_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_between_time_curvature_extremum_of_the_actual_forward_cap_with_compact_gauss_product_balanced_normal_hessians.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          set -eu
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+          test "$(git hash-object README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = aeb3e498c9d8ae4bd7da8367ee214a3831c67de8
+      - name: Restore only the actual finite fifth sphere and its own material
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
+          echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
+          python -m zipfile -e finite.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16358623883/zip" > true-joint.zip
+          echo "bb019e02210156e56c04a2fd7206c44adf28b3144086c40817cb47537ff26c03  true-joint.zip" | sha256sum --check
+          python -m zipfile -e true-joint.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16359147302/zip" > both.zip
+          echo "a14e7e36d1ebfc3756eaa44d109d83ec8d3f6e3246088f301b4e4ce925ca925c  both.zip" | sha256sum --check
+          python -m zipfile -e both.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16350919402/zip" > arc.zip
+          echo "93ebd732fe65d934f6c367306a38ff376a76f62dc059f74d4ef1466a4c2fc4cc  arc.zip" | sha256sum --check
+          python -m zipfile -e arc.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16358879140/zip" > pole.zip
+          echo "ea01913dd165d03d4038e0f1d9f150962c48858c7f4cc9f5bad77d3ebcfd8ac6  pole.zip" | sha256sum --check
+          python -m zipfile -e pole.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16360421924/zip" > taper.zip
+          echo "d22d8c5974a166b21f19a7bc57dae69e08e3f34443c450e1ff3cb36143a4ec66  taper.zip" | sha256sum --check
+          python -m zipfile -e taper.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16360193282/zip" > locals.zip
+          echo "78dbd06ac8997b50bddfb712199f2d8398e769f0a195b6fd1ec6909045168b67  locals.zip" | sha256sum --check
+          python -m zipfile -e locals.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16360819022/zip" > covered.zip
+          echo "587ee1ac435bc8905b0da586fa018f59ec1498ae9c0716fca004826423f1d754  covered.zip" | sha256sum --check
+          python -m zipfile -e covered.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362030489/zip" > selected.zip
+          echo "f54523bc29ba2e5f4ba1aa6fcb4d9f72946ccfe70f1ab52829bed98d4eae4cba  selected.zip" | sha256sum --check
+          python -m zipfile -e selected.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16363116528/zip" > registered.zip
+          echo "ecd489f50b857695bc5ed9267afcf30b39f26a85536cf5962a16d8a8b8b62aad  registered.zip" | sha256sum --check
+          python -m zipfile -e registered.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16363133324/zip" > time6.zip
+          echo "85051232a549f3e12c9dc04728f91f56364e920f2a2d4ab2f16a27aef70f94e0  time6.zip" | sha256sum --check
+          python -m zipfile -e time6.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16364103497/zip" > time16.zip
+          echo "2163222c03c5d5cf8f8ba69a999467d3f217921ad5bc5aa2925ffe8c15831856  time16.zip" | sha256sum --check
+          python -m zipfile -e time16.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16363104477/zip" > tip.zip
+          echo "bb9cfd61ad69536450c4c1be95c76dd073874fa88a6360fe7ac9aae2b420e1da  tip.zip" | sha256sum --check
+          python -m zipfile -e tip.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16364189185/zip" > twelve.zip
+          echo "ac00e2f6076f4601d9b1680f516194498ba56d339141df37b9137f859c53db83  twelve.zip" | sha256sum --check
+          python -m zipfile -e twelve.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16364443780/zip" > interval.zip
+          echo "0163a1ba909c5a00ec85e7c0d18bf1175cb4e68abcff88f1ba28d9747ee81f68  interval.zip" | sha256sum --check
+          mkdir -p finite/independent finite/whole
+          python -m zipfile -e interval.zip finite/independent
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16365308732/zip" > whole.zip
+          echo "7334f97417a29d58bdda7ea9964c118f327c570ca1ab58c15fa65b869ee7e446  whole.zip" | sha256sum --check
+          python -m zipfile -e whole.zip finite/whole
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369110104/zip" > narrow.zip
+          echo "24db8c71a73f99f4be2b36a413a4c99217ba904d333c0f35c73d39bbc0cb0980  narrow.zip" | sha256sum --check
+          mkdir -p finite/narrow
+          python -m zipfile -e narrow.zip finite/narrow
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369029149/zip" > advance.zip
+          echo "be1ad380c141adf60cbd453c59394e2a013f38fc68e11b085611f43c17f7cc6c  advance.zip" | sha256sum --check
+          mkdir -p finite/advance
+          python -m zipfile -e advance.zip finite/advance
+          mkdir -p auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16370785426/zip" > aux-0.zip
+          echo "4b5a6c8d42e841a3e24012f0a4a395303714b80e4729197558c4a79b5214db74  aux-0.zip" | sha256sum --check
+          python -m zipfile -e aux-0.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16370116240/zip" > aux-1.zip
+          echo "efd4e3a507f388f96f30a60dfa380137539502277c30ef833c85a082097099d6  aux-1.zip" | sha256sum --check
+          python -m zipfile -e aux-1.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16370706335/zip" > aux-2.zip
+          echo "bc6033ee4bf74b81951964e30c18422601e823089b419f67d3f7b69819c321a4  aux-2.zip" | sha256sum --check
+          python -m zipfile -e aux-2.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369673428/zip" > mix.zip
+          echo "95efa9fc8942a7a176df2096d492ff09eeed7f8a15a31227dcb905224329fd98  mix.zip" | sha256sum --check
+          python -m zipfile -e mix.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16370644917/zip" > normal.zip
+          echo "1634724b9db7b6586a4f1fb3da06cb08f3d1e4e319a5089164e987dd65b37eb0  normal.zip" | sha256sum --check
+          python -m zipfile -e normal.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16372596122/zip" > angles.zip
+          echo "2bd7c2eccf90de7b62b6a3d2754a10063017a08595d91fcabaa675b4bbe15548  angles.zip" | sha256sum --check
+          python -m zipfile -e angles.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16372972976/zip" > actual-world.zip
+          echo "4f3610504240a25825fec01954dcd0e2a52858100a4f5c1842f21e94aae20496  actual-world.zip" | sha256sum --check
+          python -m zipfile -e actual-world.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16374810198/zip" > contact.zip
+          echo "31e39090abafcbfd18b7cb125a37a35247a3e0e2cbf1a6ade1d0d773d5956339  contact.zip" | sha256sum --check
+          python -m zipfile -e contact.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16374951499/zip" > fresh.zip
+          echo "b632a9f583151284d7b1d0ff505219dda8e05df815cf238b58cc36ab4eb45c0b  fresh.zip" | sha256sum --check
+          python -m zipfile -e fresh.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16376555519/zip" > diameter-support.zip
+          echo "2627dbd687c80471f5ac27e538384ff041ea20fa0dcf7496c6469a48f02beb98  diameter-support.zip" | sha256sum --check
+          python -m zipfile -e diameter-support.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16376678638/zip" > final-height.zip
+          echo "dab4644df095f943b0b7b5935dd3a9fa15d02da9dcd71d1a8a0c2897a990ee6c  final-height.zip" | sha256sum --check
+          python -m zipfile -e final-height.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16377444917/zip" > second-bias.zip
+          echo "ad1568eb3fa4dc7ac455dda6175a4d8fb8429bafd7a924c5100510e5bb841861  second-bias.zip" | sha256sum --check
+          python -m zipfile -e second-bias.zip auxiliary
+      - name: Restore the actual annular field and all its rejected contact regions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380183838/zip" > actual-band.zip
+          echo "afb4616de427a663d7819fa105d17f523e4b8941da3f154877eac19ef5925d6e  actual-band.zip" | sha256sum --check
+          python -m zipfile -e actual-band.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16385120658/zip" > reattached-cap.zip
+          echo "9cfe8dc2919da4732d864ab772df3cd30bd01e4a793e695362715b9d7872a88b  reattached-cap.zip" | sha256sum --check
+          python -m zipfile -e reattached-cap.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16384008839/zip" > stationary.zip
+          echo "8ff84318d00ac26905489eeb66e96bb55cfc2b73a18224e60b683c9399916320  stationary.zip" | sha256sum --check
+          python -m zipfile -e stationary.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16387095890/zip" > acquired-macro.zip
+          echo "5cca678edb7dca07aabeca2ef14ceb8fbab44619141dedcdad04ce9929b4b034  acquired-macro.zip" | sha256sum --check
+          python -m zipfile -e acquired-macro.zip auxiliary
+      - name: Recover the attained parent under its independently tested signed offset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16386496985/zip" > signed-parallel.zip
+          echo "2616c072a24aa1225eadf43cc5df2d36ef38f55033fbfbcf2f9488a01c4c7bab  signed-parallel.zip" | sha256sum --check
+          python -m zipfile -e signed-parallel.zip auxiliary
+      - name: Restore verified changed-waist input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16402530325/zip" > changed-waist.zip
+          echo "10ef183760bd152b7dd4c1770e7ca044fb72f510735cce5dbe8f89018728a08b  changed-waist.zip" | sha256sum --check
+          python -m zipfile -e changed-waist.zip auxiliary
+      - name: Restore verified closed-tangent-actual input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16403447568/zip" > closed-tangent-actual.zip
+          echo "a66692cfe1f65309074a31a65d9b0a7c00bf61c92284e3604115fefe56077ed9  closed-tangent-actual.zip" | sha256sum --check
+          python -m zipfile -e closed-tangent-actual.zip auxiliary
+      - name: Restore verified physical-terminal-support input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406852299/zip" > physical-terminal-support.zip
+          echo "ec95f03c98e76bc8101a455ceda1ae7310afa9b571e539a5580fda41dbfdf51a  physical-terminal-support.zip" | sha256sum --check
+          python -m zipfile -e physical-terminal-support.zip auxiliary
+      - name: Restore verified measured-spatial-centers input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406837361/zip" > measured-spatial-centers.zip
+          echo "89840bf41c2d6f042c0907c4711ab86d81f9adbf8bd98e5e69c53f0332de895a  measured-spatial-centers.zip" | sha256sum --check
+          python -m zipfile -e measured-spatial-centers.zip auxiliary
+      - name: Restore verified full-spatial-closure input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406499559/zip" > full-spatial-closure.zip
+          echo "d44c49e5aecce42ca43818748c2289d78d6b5aabc88e0c0cc59d0e9b4bae0041  full-spatial-closure.zip" | sha256sum --check
+          python -m zipfile -e full-spatial-closure.zip auxiliary
+      - name: Restore verified center-window input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16409450021/zip" > center-window.zip
+          echo "58cec954b7c7eec1fa0eb1bbd4b4ebf3f2fc75936860baae80bb334bd2c5cd33  center-window.zip" | sha256sum --check
+          python -m zipfile -e center-window.zip auxiliary
+      - name: Restore verified attained-depth-clock input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16409690407/zip" > attained-depth-clock.zip
+          echo "cfe4604a34bca5e414f44adfc0db9897fdf30536e48ce8807944f1f93921ccf3  attained-depth-clock.zip" | sha256sum --check
+          python -m zipfile -e attained-depth-clock.zip auxiliary
+      - name: Restore verified closed-meridian-world input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412625089/zip" > closed-meridian-world.zip
+          echo "ea60a1e2584b57d4069a793ae10df192a9c2bf7dba8dc38b8be94fcffde3e7a7  closed-meridian-world.zip" | sha256sum --check
+          python -m zipfile -e closed-meridian-world.zip auxiliary
+      - name: Restore verified measured-meridian-frame input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412845427/zip" > measured-meridian-frame.zip
+          echo "676e7585c2b0b400689b760dacb46ce1e136410a239c766361050b8bdfaacff2  measured-meridian-frame.zip" | sha256sum --check
+          python -m zipfile -e measured-meridian-frame.zip auxiliary
+      - name: Restore verified attained-twelve-frame-steps input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16413233298/zip" > attained-twelve-frame-steps.zip
+          echo "a384f6a684221def5bedec7be6785929314125791e2463fe4f66ce1e6a0be9f3  attained-twelve-frame-steps.zip" | sha256sum --check
+          python -m zipfile -e attained-twelve-frame-steps.zip auxiliary
+      - name: Restore verified attained-single-position-network input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16413712365/zip" > attained-single-position-network.zip
+          echo "d32021e630ef03ddb9e8ddc26c991f9414df68484259083936807f1fa79110c2  attained-single-position-network.zip" | sha256sum --check
+          python -m zipfile -e attained-single-position-network.zip auxiliary
+      - name: Restore verified complete-initial-metric-convex-cap input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16415061169/zip" > complete-initial-metric-convex-cap.zip
+          echo "b076d8db90f12ceb27387b0830461ae88b7683974b90872a0026c482fa1d2bde  complete-initial-metric-convex-cap.zip" | sha256sum --check
+          python -m zipfile -e complete-initial-metric-convex-cap.zip auxiliary
+      - name: Restore verified actual-global-positive-disk-shears input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16416431328/zip" > actual-global-positive-disk-shears.zip
+          echo "55ca8a3682cc77e664a5c411d38280c94eaab5574690457c94f171e49651736b  actual-global-positive-disk-shears.zip" | sha256sum --check
+          python -m zipfile -e actual-global-positive-disk-shears.zip auxiliary
+      - name: Jointly extend all waist positions on the real initial paths and balance an arbitrary-precision integer vector force at every interior node
+        run: |
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          python -m py_compile r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py
+          python r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-waist-common-interior-extension-and-balanced-material-path-network-${{ github.run_id }}
+          path: responses/
+          retention-days: 30

@@ -343,7 +343,7 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16415729022/zip" > attained-free-regular-polar-cap.zip
           echo "ad44c8c6b04f727443235ff1d5744c4692b202606db0d26c0d9b5468efa3e9c8  attained-free-regular-polar-cap.zip" | sha256sum --check
           python -m zipfile -e attained-free-regular-polar-cap.zip auxiliary
-      - name: Solve all boundary traces, retain actual between-grid focal points and reprice the full induced metric
+      - name: Solve all boundary traces, retain the actual native coordinates of every between-grid focal point and reprice the full induced metric
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts

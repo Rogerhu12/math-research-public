@@ -52,12 +52,12 @@ class Oracle:
     def search(self,t,c,seed,iters=5):
         seed=np.unique(np.asarray(seed).reshape(-1,2),axis=0)
         dirs=np.array([[0,0],[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]])
-        cand=seed.copy();rate=self.rates(t,c,cand)
+        cand=seed.copy();rate=self.rates(t,cand,c)
         for i in range(iters):
             # The axial candidates deliberately retain fixed-y paths across radial material knots.
             z=cand[:,None,:]+dirs[None]*np.array([.0068,.0036])*(.53**i)
             z[:,:,0]=np.clip(z[:,:,0],.0001,.9999993);z[:,:,1]%=1
-            rr=self.rates(t,c,z.reshape(-1,2)).reshape(len(cand),-1)
+            rr=self.rates(t,z.reshape(-1,2),c).reshape(len(cand),-1)
             j=rr.argmax(axis=1);cand=z[np.arange(len(cand)),j];rate=rr[np.arange(len(cand)),j]
         return [[float(a),float(b),float(k)] for (a,b),k in zip(cand,rate)]
     def restrictions(self,t,c,points):

@@ -75,8 +75,9 @@ def solve(p,bound,E,L,z):
     for i0 in reversed(order[len(bound):]):
         j0,k,sg=parent[i0];delta=f[i0].copy();flow[k]-=sg*delta;f[i0]-=delta;f[j0]+=delta
     if np.any(f[:ni]):raise ArithmeticError('unbalanced integer vector path force')
-    den=L@np.linalg.norm(flow,axis=1);num=np.sum(z*f[bound]);dual=abs(num)/den
-    if np.max(abs(f))>2**54:raise ArithmeticError('unexpectedly large integer path force')
+    if max(np.max(abs(f)),np.max(abs(flow)))>=2**53:raise ArithmeticError('unexpectedly large integer path force')
+    flow=flow.astype(np.int64);f=f.astype(np.int64)
+    den=L@np.linalg.norm(flow.astype(float),axis=1);num=np.sum(z*f[bound]);dual=abs(num)/den
     stretch=np.linalg.norm(Y[i]-Y[j],axis=1)/L
     direct=i>=ni;pair=np.max(stretch[direct])
     return dict(solver=aux,primal=float(max(stretch)),balanced=float(dual),pair=float(pair)),Y,flow
