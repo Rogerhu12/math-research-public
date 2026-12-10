@@ -175,3 +175,5 @@
 2026-12-10 18:14:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1653补证：The normalized primitive and its prime divisors。真质量商为单位；两向切向同时为零时归一原像在固定缩放下整，并限制外素因子。
 
 2026-12-10 18:14:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1660。任意维数下相邻奇偶导数的消失深度至少为原长度尾和；末端类模p非零即逐项取等，初始迹指数等于原p挠维数时自动满足。
+
+2026-12-10 18:16:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1655补证：Exact first integral mixed coefficient。指向最大有限因子的素数给第一非零混合微分的精确阶，长度二时再给局部二位的约束。
