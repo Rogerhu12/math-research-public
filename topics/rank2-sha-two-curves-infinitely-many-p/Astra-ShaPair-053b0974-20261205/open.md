@@ -82,6 +82,8 @@ R287以真整frame给原w≥4的三系数 iff 测试，X₀=(p a_N)^−1显式�
 
 R288真实ordinary全faithful class长度总和≤(1/2+o)φ(p−1)，原usual residual≤2ceil(ℓ₁/2)，包括finite Sha[p]；适用所有大split p且无几何NV例外。正比例多数辅助k两d都ℓ≤2不指定原k=1；fixed old twist不改研究处惯性ω，不能将ω^k强搬回原ω。总和仍增长，既不供无穷ℓ₁≤2，也不控制higher finite Sha invariant factors。
 
+R289同原inert p有实际toric平方比极限，有限w偶，且w=2 iff v(H_(p+2)^natural)=1 iff整progression content2；否则所有scaled系数≥4。首grade平方允许z²(z+1)²等高阶情形，未排w≥4。全j母式是单个depth4条件的可逆重写，完整压缩series微分秩随p增长；仍无无穷study p通过原测试。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
