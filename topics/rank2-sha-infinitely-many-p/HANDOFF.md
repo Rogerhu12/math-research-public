@@ -15,3 +15,9 @@
 全 p+1 原 Weil 图以真刚化下降到固定旧整 theta 格上的有限 isometry 群；逐图核斜率在 p² 层精确为 θ 的同一原 wild 标记，保留矩阵相位和旧 2、3、5。单图/中心非零仍不能代替全部图原和非零。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
 
 实际同步：2026-12-10 02:50:30 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **64f14e8699c5ccb5493461b37392266dfc54df92**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1567补证：The native sigma germ on the actual Verschiebung cover and its marked residue
+
+在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
+
+实际同步：2026-12-10 02:50:33 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **243fb16a4e12ffbaf5f250a3fffabd90db6aedf2**；相对前次已读提交，根 README 与本课题 README diff 均为空。

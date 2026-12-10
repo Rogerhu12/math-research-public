@@ -15,3 +15,5 @@
 2026-12-10 02:31:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The third native weight fixes the sign of the ordinary residue test。保真正指数2−3p与第三factorial，原g3=d_k(d_kx+2y)，完整第三权插值给g3²=9d_k⁴x²。结合第二权排除−3斜率，固定分裂ray上精确y=d_kx，并得第二块A2=d_kCk/p；不产生独立一导或第四权C/V²测试，无穷非零仍缺。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:50:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：All first-layer Weil graphs descend to a fixed integral old theta group。全 p+1 原 Weil 图以真刚化下降到固定旧整 theta 格上的有限 isometry 群；逐图核斜率在 p² 层精确为 θ 的同一原 wild 标记，保留矩阵相位和旧 2、3、5。单图/中心非零仍不能代替全部图原和非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:50:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The native sigma germ on the actual Verschiebung cover and its marked residue。在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。完整源稿已逐字收录正式证明。
