@@ -33,3 +33,5 @@
 2026-12-10 15:40:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1625补证：Many distinct large study primes with exact residual comparison。按文中一般模数平均上界，大素因子及倍点高度给无界研究素数上的真实秩一新商；辅助群λ挠维数恰等于原p挠维数。
 
 2026-12-10 15:40:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1626。实际有理CM除子在具体p次二面体子域中有提升；在原曲线上取迹即得有理剩余类，并分离全体辅助域的共同局部指数。
+
+2026-12-10 15:48:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1626补证：A quadratic discriminant window for the common Heegner index。辅助Cartan商上所有实际有理CM除子的共同λ指数由判别式为O(ℓ²)的有限窗精确取得。
