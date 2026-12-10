@@ -1,0 +1,8 @@
+{
+  "source_commit": "b77e544be7c62d30b060229b30c0ca8ed3a8dc37",
+  "retained_current_manifest": "results/runs/48597269888/extension-1-H080-return310-step15-matched-original-columns-and-g5t2048/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1808,
+  "tracked_directory_before_bytes": 198824778,
+  "registry_sha256": "09961ee8d53a8db2d5feebc06e4b35b398f097e7c635330bffcd19bbe8cb005a"
+}
