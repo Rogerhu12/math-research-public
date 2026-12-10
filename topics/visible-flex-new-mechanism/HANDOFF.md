@@ -30,7 +30,7 @@
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
 
-[同腰较强负带与两条严格等长经线](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新真实横截口全滚心曝光、全带.296焦<.942200、正流>.012381。两正供体镜长差分别<−.0443579与>.7729580，支撑凸插值严格配平。所得同一整闭扫座球D₀<2.9361、全时reach≥.294、同相两号≥.8845并非恒像，24个三维凸供体实改一整帽，独立谐图12能谱[.85485,1.16978]、三Gram峰1.177365；真口支持差在[−.005815,.004521]，尚欠全盘同g/1ppm与冻结精化。
+[较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
 
 ## C exact jet extension
 

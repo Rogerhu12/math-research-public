@@ -37,12 +37,21 @@ def diff(v,h):
 
 
 def solve(n,par,cfg):
-    d0,dm,d1,L=par
+    controlled=isinstance(par,dict)
+    if controlled:
+        from scipy.special import comb
+        coef=np.asarray(par['controls'])
+        degree=len(coef)-1;ii=np.arange(degree+1);bc=comb(degree,ii)
+        L=par['L']
+    else:d0,dm,d1,L=par
     width=1/131072
     def val(s):
         t=min(s/L,1)
         ease=lambda v:v**3*(10+v*(-15+6*v))
-        d=d0+(dm-d0)*ease(2*t) if t<=.5 else dm+(d1-dm)*ease(2*t-1)
+        if controlled:
+            x=t*t*(3-2*t)
+            d=float(np.dot(coef,bc*x**ii*(1-x)**(degree-ii)))
+        else:d=d0+(dm-d0)*ease(2*t) if t<=.5 else dm+(d1-dm)*ease(2*t-1)
         return d*d*(1-min(max((s-L)/width,0),1)**2)
     z,P=initial(n)
     I=solve_ivp(lambda s,v:[v[1],val(s)*v[0]],[0,L+width],[1,0],method='DOP853',
@@ -91,7 +100,8 @@ def solve(n,par,cfg):
     ob=dict(params=par,n=n,minimum_y=float(O[emask,1].min()),minimum_y_address=int(np.argmin(np.where(emask,O[:,1],np.inf))),
         min_y_quarter=float(O[:n//4,1].min()),height_rise=float(rise),pole_required=float(rise+X[0,2]),radius=float(C),slope=float(Cp),
         observed_diameter=float(2*np.linalg.norm(X,axis=1).max()),support=float(flow.min()),focal=.296*budget,actual_rim_focal=.296*float(physical.max()),
-        compatibility=float(np.max(np.linalg.norm(U-J*T,axis=1))),minimum_k=float(k.min()),latitude_max=float(N[:,2].max()))
+        compatibility=float(np.max(np.linalg.norm(U-J*T,axis=1))),weighted_support=float((Y[:,0]*N[:,0]+Y[:,1]*N[:,1]+.025*Y[:,2]*N[:,2]).min()),
+        minimum_k=float(k.min()),latitude_max=float(N[:,2].max()))
     return ob,dict(X=X,T=T,V=V,N=N,k=k,m=m,kn=m*m/k,tm=np.zeros(n),omega=O,J=J,Jp=Jp,du=P/n)
 
 
