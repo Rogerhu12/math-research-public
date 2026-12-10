@@ -31,7 +31,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[真抛物边全圈曝光及完整正帽](results/R940-every-normal-of-the-actual-chiral-parabolic-rim-exposes-one-rolling-center-and-admits-a-complete-thick-smooth-positive-cap.md)：冻结0975d1ef的49,152细胞真近核>.10589375，9,397,248远有序胞全过。保边滚动支撑光滑化给真C²正帽，中心半径<1.41、曲率半径>.29，r=.286正流>.00002；整径g仍欠。显式恒温过渡的一件独立焦1.087不能迁此证。 赤道旧单owner严退见原文。
+[固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。 全曝光/滚动体见本证明引用。
 
 ## C exact jet extension
 
