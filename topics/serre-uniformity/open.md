@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md)。同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
+
 **R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three**（已证明）：[完整证明](results/R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three.md)。同一原E上不同p^h逐个有共二标的j=0比较时，若W在三处非立方，归一后全部参考为同一Q同构类，真严格辛合至2∏p^h，无U或极支上限。一般W至多两类c、1/c；任分裂q上W非立方时较小整组积<2√q。M≡N≡1(mod7)先定真实方向，单端M+24N有一分裂接触ℓ使(N/ℓ)=−即全部此比较排除。余下同一参考正标记尚未绝对排。
 
 此前完整页面保存在[2026-12-10-open-before-whole_conductor_operator_and_sparse_substitution_cost-2d18f6695abb.md](notes/2026-12-10-open-before-whole_conductor_operator_and_sparse_substitution_cost-2d18f6695abb.md)；未付量词均保留。

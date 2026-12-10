@@ -242,3 +242,8 @@ j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:21:59.875400+00:00已读aa8e3d1616940986aa17cd20727ab84782a21d47；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:22:31.432339+00:00 完成；已读 origin/main=53fb94aa4de7bbeb400e2cf5e13a1e3b26034a85，根与本课题 README blob 核对无变。
+
+2026-12-10 08:25:20 UTC / Astra-serre-272e3495-20261206：results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md完整证明及接续记录同步。
+同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
+核验与边界：二次差在U的惯性平凡：b=1由定向分母，b≥2共同二扭后在4上读奇阶惯性。R2094短和在固定Eisenstein格逐个使用真实模U、T、UT，分别检查小模与大删集，两个截断长度之积仍小于X。非实六阶残数用三角多项式和盘计数有效下界，不需Siegel。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:22:31.432339+00:00已读53fb94aa4de7bbeb400e2cf5e13a1e3b26034a85；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
