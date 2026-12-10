@@ -2,62 +2,27 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1634,
-      "source": "notes/2026-12-10-small-cm-directions-of-gaussian-order-and-the-common-denominator-of-the-original-coefficients.md",
-      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
-      "title": "Small CM directions of Gaussian order",
-      "summary": "短方向的二差实现高斯阶，额外分母与本素固定除数互素。"
-    },
-    {
-      "number": 1634,
-      "source": "notes/2026-12-10-concentrating-the-original-integral-double-difference-in-one-cm-direction.md",
-      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
-      "title": "Concentrating the critical type in one fixed CM direction",
-      "summary": "固定范十三方向承载唯一临界型原像；真实二差及低阶余项给出临界盘均方下界。"
-    },
-    {
-      "number": 1638,
-      "source": "notes/2026-12-10-the-mixed-first-bockstein-on-the-two-cubic-heegner-classes-of-the-original-curve.md",
-      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
-      "title": "The mixed lifting obstruction on the two third-order classes",
-      "summary": "实际第三阶两类满足公共核上的混合提升矩阵约束。"
-    },
-    {
-      "number": 1638,
-      "source": "notes/2026-12-10-prescribing-the-absolute-and-relative-first-bocksteins-on-the-mixed-heegner-conductors.md",
-      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
-      "title": "Prescribed absolute and relative mixed lifting forms",
-      "summary": "同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。"
+      "number": 1642,
+      "source": "notes/2026-12-10-one-algebraic-column-compression-realizing-the-entire-exterior-denominator-of-the-physical-hankel-minors.md",
+      "result": "results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md",
+      "title": "A single finite column compression for the full exterior denominator",
+      "summary": "一枚实际代数行列式同时实现所有指定素位的最小赋值，保留完整外部分母。"
     }
   ],
   "entries": [
     {
-      "number": 1639,
-      "source": "notes/2026-12-10-a-whole-pencil-of-elementary-finite-sha-groups-realizing-the-original-p-torsion-with-no-rank-correction.md",
-      "result": "results/R1639-the-elementary-pencil-realizing-the-original-residual-group.md",
-      "title": "All original residual classes on a pencil of elementary finite Sha groups",
-      "summary": "任意有限组充分大的研究素数共用两个导子；所有混合商的有限主部均恰是原p挠，且相对像满当且仅当原主部有限。"
+      "number": 1643,
+      "source": "notes/2026-12-10-one-rotation-on-a-free-field-selmer-module-recovers-every-original-smith-index-and-the-first-pairing.md",
+      "result": "results/R1643-one-rotation-and-the-original-smith-indices.md",
+      "title": "One rotation on a free Selmer module and its first pairing",
+      "summary": "次数p的第一旋转矩阵由原Cassels–Tate配对确定；更深实际算子读出原全部截断Smith指数。"
     },
     {
-      "number": 1640,
-      "source": "notes/2026-12-10-unbounded-length-lifts-of-the-elementary-sha-pencil-and-every-shift-of-the-original-primary.md",
-      "result": "results/R1640-all-prescribed-depths-of-the-mixed-pencil.md",
-      "title": "All prescribed depths of the mixed pencil",
-      "summary": "同一有限组研究素数可同时任取深度；每层新商主部被一致化元消去，原有限部分各循环因子逐层加长一位。"
-    },
-    {
-      "number": 1641,
-      "source": "notes/2026-12-10-a-single-prime-progression-avoiding-all-native-poles-of-the-seventh-toda-quotient-and-the-rank-at-inflated-hankel-sizes.md",
-      "result": "results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md",
-      "title": "One progression avoiding the seventh Toda poles at every depth",
-      "summary": "普通素数的一个固定同余类上第七商所有本素层避极；给出奇异和非奇异小块放大后的秩。"
-    },
-    {
-      "number": 1642,
-      "source": "notes/2026-12-10-simultaneous-exterior-smith-factors-of-one-fixed-rectangular-array-of-original-stride-moments.md",
-      "result": "results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md",
-      "title": "Simultaneous exterior Smith factors of one stride array",
-      "summary": "同一原始矩形在一批外素的全部Smith因子精确，并给出主项。"
+      "number": 1644,
+      "source": "notes/2026-12-10-the-perfect-full-trace-kernel-pairing-at-every-depth-and-a-smith-test-with-no-rational-zeroes.md",
+      "result": "results/R1644-a-perfect-finite-trace-kernel-pairing-with-no-rational-zeroes.md",
+      "title": "The perfect finite trace-kernel pairing in all depths",
+      "summary": "整座塔的辅助迹零商主部是自由有限模；实际交替型Pfaffian非零恰等于原主部有限且长度小于深度的两倍。"
     }
   ]
 }
