@@ -154,3 +154,5 @@
 - [两时段实修](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。140/328两处同一物有向比均严降；另记B11满与半步真实焦超限及余三档。
 
 - [正帽有限移角绕数](results/R940-every-nonvanishing-shifted-curvature-pair-on-a-radial-positive-cap-winds-at-most-minus-two.md)：入帽余法向，边差无零则绕数=−2−内重合总重；含抛物齐次边，半周非零差至多−3。
+
+- [反射直径与单一极点二次谐波](results/R940-the-same-second-harmonic-at-the-pole-must-fit-every-saturated-reflected-diameter.md)：边差无零且绕数−2时整径混曲率同号，所有该类直径的端号须由同一极点张量实现。

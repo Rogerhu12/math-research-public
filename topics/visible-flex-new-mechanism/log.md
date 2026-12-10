@@ -339,3 +339,6 @@ B: An independent exact-waist second-derivative check exceeds the first printed 
 B: The componentwise generic fourth-order Taylor hull passes the birth sanity check but grows beyond the explicit 0.05 error ceiling during propagation. Use the exact beta density, factored cutoff derivatives, and moving orthonormal vectors for the two derivative seminorms. Keep all propagation error conditions.
 
 B: The stable exact beta density gives directed first/second asymptotic-waist derivative bounds 5.638964 and 94.560521. Keep actual 65536-field terminal support/shape boxes for the independent ordered-pair exposure check; only this new last state is used.
+
+### 2026-12-10 10:56 UTC / Astra-new-mechanism-4fe8b2c7-20261202：反射全径
+绕数−2反射径须共享极点同一二次谐波符号。接真实末圈。
