@@ -319,3 +319,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 621：真实方向历史留出检查
 
 [脚本、注册与原读回](notes/batch621_H040_total_history_model_audit_4f20805d.json)。入口115dc62a…仅直接读原ZIP及三份整件小JSON；两个行政列表只加该精确CASE，另缩一处函数说明，逆改核同。方向文件按原数组及逐成员签核，取 G[i+1]−G[i] 为实测总梯度变化，S[i]=α[i]δ[i] 为真实步。i=56…69时，仅拟合i之前6、12、24或40步，用已知S[i]预测变化；报告误差除以实测变化的二范数，1代表与零变化预测同误差。截断1e−3与1e−6仅为模型诊断尺度。末点反向拟合描述已测张成空间，不是新试点、驻定证据或替换原模型的许可。未绑复指数缓存受限176 MiB，未测整场提速。
+
+## Batch 622：原657算术回读
+
+[检查项目和原签](notes/batch622_sync657_original_decisions_and_independent_reductions_4f20805d.json)。仅对与归档数组一致的独立点积、范数、二次型和投影复算，逐项记录与原数值之差及原 audit_initial_radius 同式误差预算。标量取652项，W投影每列657项，按绝对求和规模计算。复算还须同号且产生相同判别，归档原标量按原公式逐位复核原决定。预算不是功的物理误差界，不用它判驻定。先看实际输出中的 recomputed_reductions 与原验收项；失败查 H080_sync657_stored_reduction_readback_stop.json 及存在时的 H080_sync657_readback_offending_check.json。

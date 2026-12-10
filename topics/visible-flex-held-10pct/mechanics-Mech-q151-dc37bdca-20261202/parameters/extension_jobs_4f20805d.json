@@ -1,19 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 621,
+  "batch": 622,
   "jobs": [
     {
-      "name": "read-H040-return105-70-real-steps-predict-held-out-gradients",
-      "script": "inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.py",
+      "name": "read-H080-sync657-after-598-with-verified-reduction-replay",
+      "script": "read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.json",
+        "{task}/parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d.json",
         "--plan-sha256",
-        "06c41e4305a98c4eb2d30a3a50725f0bf13c54212847e7a80e68546b306b8391",
-        "--out",
-        "{out}",
+        "2d55fe09aca364450ef4dd7cb05b9ff0ec6918e81d75d0f4e9367f8217f536ce",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

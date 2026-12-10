@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-after-598-with-verified-reduction-replay",
+  "script": "read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d.json",
+    "--plan-sha256",
+    "2d55fe09aca364450ef4dd7cb05b9ff0ec6918e81d75d0f4e9367f8217f536ce",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

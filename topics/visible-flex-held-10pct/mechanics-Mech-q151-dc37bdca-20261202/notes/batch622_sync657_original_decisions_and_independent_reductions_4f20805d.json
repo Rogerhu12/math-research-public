@@ -1,0 +1,246 @@
+{
+  "schema": "q151-622-sync657-original-decision-and-independent-reduction-replay-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 622,
+  "prior": {
+    "commit": "98599e9d067cd95ee23d206855c76bb6bf1a6b2d",
+    "parent": "4a12b9b08f18c168a14f78956f86908d5742679b",
+    "root_tree": "d3e3a0bce6431e0fc89590bf7e505af807a67cd7",
+    "current_head": "98599e9d067cd95ee23d206855c76bb6bf1a6b2d",
+    "engineering_tree": "8e1cfe690f0552aeea28c94879b3d8dddbd97b0a",
+    "engineering_bytes": 197947083,
+    "files": 12,
+    "attempts": 1
+  },
+  "original_615_pure": [
+    {
+      "path": "scripts/read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
+      "bytes": 73050,
+      "sha256": "5e4f7d2c838d4fc16f372fdc38be324815bdfc481e49ab8c4354c5ad0e94b846",
+      "git_blob": "7eff6de590c39fe96653c97139634c56b250c76a",
+      "ref": "67a88207cab41c016092e01ce9c245ebffc87add"
+    },
+    {
+      "path": "parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
+      "bytes": 1731,
+      "sha256": "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
+      "git_blob": "43997c9c1638066ac6fa6c3db39920b95cce5888",
+      "ref": "fc1a833dee18db55e4d3006cbf4c1308d407b626"
+    }
+  ],
+  "original_failure": {
+    "receipt": {
+      "path": "results/runs/48499619982/extension-1-read-H080-sync657-615-verified-solver-error/output/H080_sync657_original_615_verified_solver_error.json",
+      "bytes": 7115,
+      "sha256": "2d1b9666e12118cc9db8ce5e0b0608a80fc161ed2966c4928845d215f26da067",
+      "git_blob": "0c61f89e4b97353b4ffdedca9ce1b2772134bc66",
+      "ref": "320509e9b83d68fc55cee15375ff71cc430073c5"
+    },
+    "execution": {
+      "run_id": 48499619982,
+      "attempt": 1,
+      "source_commit": "f5f1e3a63001f78505355693b1a4147a00527ebe",
+      "case": "read-H080-sync657-615-verified-solver-error"
+    },
+    "case": {
+      "id": 148967635312,
+      "run_id": 48492795085,
+      "head_sha": "67a88207cab41c016092e01ce9c245ebffc87add",
+      "run_attempt": 1,
+      "name": "read-H080-sync657-after-598-positive32-paired-work",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-10T07:06:25Z",
+      "completed_at": "2026-12-10T07:25:25Z"
+    },
+    "verified_log": true,
+    "source_line": 898,
+    "observed_error": {
+      "line": 459,
+      "text": "2026-12-10T07:25:09.3036252Z ValueError: Different actual complete proposal inputs or original scalar model"
+    },
+    "cause": "Compound predicate; the failed component has not been determined."
+  },
+  "registered": [
+    {
+      "path": "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+      "bytes": 80936,
+      "sha256": "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423",
+      "git_blob": "e398187877340c94f5cb3a534648c635c3154ad5",
+      "ref": "3bdb72c11ab1ec16f867b102bfa02678668f93ef"
+    },
+    {
+      "path": "parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d.json",
+      "bytes": 1742,
+      "sha256": "2d55fe09aca364450ef4dd7cb05b9ff0ec6918e81d75d0f4e9367f8217f536ce",
+      "git_blob": "7ae00750e2270faa11baf8e048ddce0bd66247c9",
+      "ref": "3bdb72c11ab1ec16f867b102bfa02678668f93ef"
+    },
+    {
+      "path": "parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d_job.json",
+      "bytes": 447,
+      "sha256": "6204529617339279e20a06fd78df08658c4d82e72128fd6d991011ddd8e58b77",
+      "git_blob": "496719424efc5bea54dec5a82a19bb0dd2dca919",
+      "ref": "3bdb72c11ab1ec16f867b102bfa02678668f93ef"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 583,
+      "sha256": "352399405c53e4163d3cd0a3f32d11ec43880afdc977be34c2e9a9266f97a047",
+      "git_blob": "72188f94cb525de3e9e9f34d6c84fb91198edd84"
+    }
+  ],
+  "quality_sources": [
+    {
+      "path": "scripts/continue_H080_sync657_positive32_paired_coupled_core_4f20805d.py",
+      "bytes": 32229,
+      "sha256": "9026651a25ffda6d47fd349d9b46cf2c525e953b157a24ebc34f68eeb746e7d8",
+      "git_blob": "195c72d7fdcf18efdae6038ceb7b4ad5a98bc5ec",
+      "ref": "98599e9d067cd95ee23d206855c76bb6bf1a6b2d"
+    },
+    {
+      "path": "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+      "bytes": 10916,
+      "sha256": "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441",
+      "git_blob": "f1192bc51cb90237f9abe46de79ec0e253ed1109",
+      "ref": "98599e9d067cd95ee23d206855c76bb6bf1a6b2d"
+    },
+    {
+      "path": "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+      "bytes": 1299,
+      "sha256": "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd",
+      "git_blob": "0c18fd0eac568f8a189d0d49ff7aa1c073c292bd",
+      "ref": "98599e9d067cd95ee23d206855c76bb6bf1a6b2d"
+    }
+  ],
+  "archive": {
+    "run_id": 48449894208,
+    "job_id": 148823173966,
+    "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+    "archive_id": 16374860089,
+    "archive_name": "q151-extension-48449894208-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_bytes": 113818650,
+    "archive_sha256": "a63a97e1fb8f6704fc56f3b5d7e8eeab59b6d8b323aea6f80c88dd0d4c819390"
+  },
+  "change": {
+    "scope": "Independent reader only; no change to physical producer, archive, numerical model, fields, stored step lengths, work, decisions, or scientific acceptance.",
+    "plan_only": [
+      "entry",
+      "reader_case"
+    ],
+    "reader_diff": [
+      {
+        "old_start": 790,
+        "old_count": 0,
+        "new_start": 790,
+        "new_count": 61
+      },
+      {
+        "old_start": 876,
+        "old_count": 0,
+        "new_start": 937,
+        "new_count": 2
+      },
+      {
+        "old_start": 898,
+        "old_count": 10,
+        "new_start": 961,
+        "new_count": 19
+      },
+      {
+        "old_start": 940,
+        "old_count": 1,
+        "new_start": 1012,
+        "new_count": 1
+      },
+      {
+        "old_start": 947,
+        "old_count": 0,
+        "new_start": 1019,
+        "new_count": 17
+      },
+      {
+        "old_start": 966,
+        "old_count": 5,
+        "new_start": 1055,
+        "new_count": 17
+      },
+      {
+        "old_start": 994,
+        "old_count": 1,
+        "new_start": 1095,
+        "new_count": 4
+      },
+      {
+        "old_start": 1000,
+        "old_count": 2,
+        "new_start": 1104,
+        "new_count": 2
+      },
+      {
+        "old_start": 1078,
+        "old_count": 1,
+        "new_start": 1182,
+        "new_count": 8
+      },
+      {
+        "old_start": 1120,
+        "old_count": 1,
+        "new_start": 1231,
+        "new_count": 14
+      }
+    ],
+    "reverse_all_hunks_byte_identical": true,
+    "unchanged": "Full archive, owner, seed, source, entries, actual stored matrix and vector hashes. The original arithmetic and decisions use the signed recorded scalars; check paired work, acceptance, curvature feedback, next length, and radius against the original decision.",
+    "independent_replay": "For a repeated binary64 reduction, use the existing audit_initial_radius reproduction envelope: 8*(n+2)*eps64*absolute_scale + 4*max(ulp(saved),ulp(recomputed)), with same sign. Compare original decision again to the local recomputation. The numerical envelope is not a bound on the physical work.",
+    "independent_checks": [
+      [
+        "norm(delta)",
+        652,
+        "norm(delta)"
+      ],
+      [
+        "delta.T g",
+        652,
+        "abs(delta).T abs(g)"
+      ],
+      [
+        "delta.T H delta",
+        652,
+        "abs(delta).T abs(H) abs(delta)"
+      ],
+      [
+        "trial curvature",
+        652,
+        "(abs(gtrial).T abs(delta)+abs(slope))/alpha"
+      ],
+      [
+        "s.T y",
+        652,
+        "abs(s).T abs(y)"
+      ],
+      [
+        "W.T delta_g_shell",
+        657,
+        "abs(W).T abs(delta_g_shell) columnwise"
+      ]
+    ],
+    "must_match": [
+      "sign",
+      "descent",
+      "Armijo branch",
+      "quadratic prediction classification",
+      "quality radius branch",
+      "short step cap and floor",
+      "positive and selected feedback curvature and cap",
+      "stored decisions and radius using saved scalars"
+    ],
+    "failure_output": [
+      "H080_sync657_readback_offending_check.json",
+      "H080_sync657_stored_reduction_readback_stop.json"
+    ]
+  },
+  "actual_new_accepted_steps": null,
+  "confirmed_earlier_steps": 48,
+  "scientific_change": false
+}
