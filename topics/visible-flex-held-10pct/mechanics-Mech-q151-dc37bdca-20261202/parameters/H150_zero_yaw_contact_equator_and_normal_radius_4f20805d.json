@@ -1,0 +1,11 @@
+{
+  "case": "H150-short-axis-tangency-check-the-natural-support-against-material-jets",
+  "entry": [
+    "scripts/H150_zero_yaw_contact_equator_and_normal_radius_4f20805d.py",
+    "bc89e00593c0cf590bdbd132a75dbfbc0c811b7770ff4137ec493d61ffd61c74"
+  ],
+  "geometry": [
+    "scripts/q151_geometry.py",
+    "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+  ]
+}
