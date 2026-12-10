@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes**（已证明）：[完整证明](results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md)。实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
+
 **R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
 
 **R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes**（已证明）：[完整证明](results/R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes.md)。实际 K=Q(√−3)、3∤vₚJ，三处真野分歧的相消角与裸角。3^(e−1)c≤p^(1−ε) 的种子上，可从同一正密度类任加有限多导子素因子，仍 h(J)≪p^(2−ε/4)log²p，Σ_{r≥p}h_r=1 且 log den(J)^(1/p)≫p^(1/3)。全部真极的 p 次根及导子处全部正接触各整除仅依 p 的整数；裸角不需满惯性。

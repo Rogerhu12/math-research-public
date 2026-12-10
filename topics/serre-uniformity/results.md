@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes**（已证明）：[完整证明](results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md)。实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
+
 - **R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit**（已证明）：[完整证明](results/R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit.md)。固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。
 
 - **R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime**（已证明）：[完整证明](results/R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime.md)。固定 q≥5 良普通，真实六标同源点在原投影 p 域所有 q 位的联合模 q 去挠局部像维数 ≥exp((log 2−o(1))log p/loglog p)。单位置另有同型 Frobenius 阶界和统一稀疏例外，任意 Cartan 域及分母。未给相撞上界。

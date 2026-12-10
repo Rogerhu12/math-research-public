@@ -336,3 +336,10 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。
 核验与边界：几何函数域上 Zarhin 定理1.4(i) 给多投影开像；固定阶的有界同源只余唯一对合，两个尖阶不同。未从有理秩推局部饱和。原生恢复后 09:39:05 UTC 实际拉取已读 ddca4eae18cc98ce415f27fbf2950262723ce3fc；run48414366706/job149048228997 公09:38:34 UTC同号，私09:38:41 UTC已读8030e64cfa599ad81df8541b7436125f826913e8。README 均无变；终端再中断，经集成写入。
 实际pull回执：run48414366706/job149051881214 actual git pull --rebase：公2026-12-10T09:44:35Z已读05b051e5930bcedd734303ef8f5d7235b9e00422，私2026-12-10T09:44:46Z已读2ab470a54d2c5fdb862d0d01e05f18bbfd8382a3；根/题/私根README blob核对无变。
+
+2026-12-10 09:47:46 UTC / Astra-serre-272e3495-20261206：results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md完整证明及接续记录同步。
+实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
+核验与边界：局部三线块特征在2处由新盘分裂，三处分歧用两槽相反剩余；负素上的共同 Hasse 比较，含排掉系数素自身。仅对实际比较断言。终端恢复，job149052498874仍在运行，日志返回后补记。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:46:41.830592+00:00已读8a90a0f9a19dd916b9a1ddef04a59426571b76ff；run48414366706/job149051881214私库actual git pull --rebase：2026-12-10T09:44:46Z已读2ab470a54d2c5fdb862d0d01e05f18bbfd8382a3；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:48:04.347319+00:00 完成；已读 origin/main=dd9bc36b024b72e86a5c6d1a38544a89f131b443，根与本课题 README blob 核对无变。
