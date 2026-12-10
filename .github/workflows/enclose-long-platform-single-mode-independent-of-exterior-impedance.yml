@@ -1,4 +1,4 @@
-name: Certify the nonradial polygon and the common helical rim jets
+name: Certify the whole mixed Bour strip and four additional moving collar windows
 on:
   push:
     paths:
@@ -18,19 +18,17 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_build_an_asymmetric_flat_u_disk_with_a_true_open_center_and_two_signed_mark_certificates.py
             /topics/visible-flex-new-mechanism/scripts/r940_check_all_directrix_pairs_and_the_common_moving_planar_sector_of_the_short_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_genuinely_nonround_moving_material_rim_and_its_common_straight_side.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_finite_mixed_bour_finger_on_a_complete_thick_moving_surface.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install directed arithmetic
         run: |
           python -m pip install --only-binary=:all: numpy python-flint
-      - name: Bound both orders of the moving graph and every directrix pair
-        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_check_all_directrix_pairs_and_the_common_moving_planar_sector_of_the_short_disk.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json report/pairs
-      - name: Enclose every nonround phase and return the true physical rim jets
-        if: ${{ !cancelled() }}
-        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_genuinely_nonround_moving_material_rim_and_its_common_straight_side.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json report/polygons
+      - name: Enclose the entire mixed strip and close its two-sided normal tube
+        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_finite_mixed_bour_finger_on_a_complete_thick_moving_surface.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json report/mixed
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: complete-nonround-material-rims-and-the-open-moving-curvature-collar
+          name: wider-nonround-material-rims-with-the-finite-sign-changing-finger
           path: report/
