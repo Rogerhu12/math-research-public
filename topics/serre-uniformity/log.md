@@ -321,3 +321,8 @@ p≡3 mod 4 且原 p 惯性在旋转群中指数三时，十二阶以 D₈ 降�
 若 J=t³，三挠四线的实际二次域 L 与原 K 不同，则不计类数，rad(6D_K D_L)≫P^{4−ε}，P 可取同一 K 全部深度积。K 为 Eisenstein 域时更有 |D_L|≫P^{8−ε}。
 仅余两域相同及外支撑无界。非立方 J 的对应目标是 K 为 Eisenstein 域。
 把二、三挠的实际支撑比较用于同一外导子的非消失。
+
+2026-12-10 22:00:43 UTC / Astra-serre-272e3495-20261206　R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support
+在带号 Steinberg 真极二降中纳入任意多个 ℓ≡1 mod 4 且 (ℓ/p)=1 的二标分裂素，显式确定两侧同源 Selmer 群和 p 行。一极时给出直接可判的秩零排除。
+高维核仍需完整局部提升及配对。
+统一求出源模四扩张与所有分裂素的局部 Kummer 像。
