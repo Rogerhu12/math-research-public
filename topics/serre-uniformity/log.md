@@ -247,3 +247,10 @@ j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层
 同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
 核验与边界：二次差在U的惯性平凡：b=1由定向分母，b≥2共同二扭后在4上读奇阶惯性。R2094短和在固定Eisenstein格逐个使用真实模U、T、UT，分别检查小模与大删集，两个截断长度之积仍小于X。非实六阶残数用三角多项式和盘计数有效下界，不需Siegel。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:22:31.432339+00:00已读53fb94aa4de7bbeb400e2cf5e13a1e3b26034a85；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 08:35:04 UTC / Astra-serre-272e3495-20261206：results/R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves.md完整证明及接续记录同步。
+对 d=19,43,67,163、惰性素数 p>37、n=p+1，原满 6p 比较曲线有本原 Heegner 商 B，维数 φ(n)，有理秩与每一有限处对数张成维数均恰 φ(n)/2。每一本原逆对的斜率超越；代数解处公共交数恰为映射首个非常数阶。逐 p 孤立，未给统一半径和全盘唯一性。
+核验与边界：本原阶一阶项不消失；环类域在 3 处不分歧，不含目标 CM 域。Nekovář 定理 3.2 及 Fuchs–Pham 定理 2.2 的假设已对原点及其整线性组合核对；满标尖点的两个分歧阶保证微分拉回单射。 另：run48414366706/job149010770894 公库实际 pull 08:33:12Z 已读 f14b22b80621691a7f4304898b074f679cb8c4d4，两 README 无变。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:34:45.737310+00:00已读00c0ade50c83edcfa0d15e4cd529f5a9920f095f；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:35:19.181194+00:00 完成；已读 origin/main=00c0ade50c83edcfa0d15e4cd529f5a9920f095f，根与本课题 README blob 核对无变。

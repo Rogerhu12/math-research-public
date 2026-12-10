@@ -185,6 +185,8 @@
 
 ## 全局路线的精确结构边界（不计原p新覆盖）
 
+**R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves**（已证明）：[完整证明](results/R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves.md)。对 d=19,43,67,163、惰性素数 p>37、n=p+1，原满 6p 比较曲线有本原 Heegner 商 B，维数 φ(n)，有理秩与每一有限处对数张成维数均恰 φ(n)/2。每一本原逆对的斜率超越；代数解处公共交数恰为映射首个非常数阶。逐 p 孤立，未给统一半径和全盘唯一性。
+
 **R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets**（已证明）：[完整证明](results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md)。五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。
 
 **R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields**（已证明）：[完整证明](results/R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields.md)。仅记结构，不增计已由全j反足模型覆盖的计数。原J=A/B满足B=b^p、Dodd|A−1728B及D≤8·1729X；实际十二次幂角色定向后主理想值固定，可能μ组成Cl(K)→μ_(p+1)的一部分，至多|Cl(K)[p+1]|。普通大筛高矩给仅由二次角色定义的polylog薄字段名单；名单外不同K的原点在共同trace-zero模q集合做混合碰撞，不付字段总数。每(K,p)另有实际分歧短区间及μ两独立界，合成的X^(1/4+ε)总计弱于已发布X^ε，明确不重算新覆盖；逐点仍可落任一分支。

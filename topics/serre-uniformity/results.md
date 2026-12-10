@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves**（已证明）：[完整证明](results/R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves.md)。对 d=19,43,67,163、惰性素数 p>37、n=p+1，原满 6p 比较曲线有本原 Heegner 商 B，维数 φ(n)，有理秩与每一有限处对数张成维数均恰 φ(n)/2。每一本原逆对的斜率超越；代数解处公共交数恰为映射首个非常数阶。逐 p 孤立，未给统一半径和全盘唯一性。
+
 - **R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md)。同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
 
 - **R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three**（已证明）：[完整证明](results/R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three.md)。同一原E上不同p^h逐个有共二标的j=0比较时，若W在三处非立方，归一后全部参考为同一Q同构类，真严格辛合至2∏p^h，无U或极支上限。一般W至多两类c、1/c；任分裂q上W非立方时较小整组积<2√q。M≡N≡1(mod7)先定真实方向，单端M+24N有一分裂接触ℓ使(N/ℓ)=−即全部此比较排除。余下同一参考正标记尚未绝对排。

@@ -17,3 +17,15 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 08:25 UTC 本次原生传输在连接重启时取消，未返回额外pull回执；远端06a8798a27883d8e25707a6e9daa44a9af8efec9未见新稿，五索引均无变，按根规8补交。
+
+## 本次完成：primitive_heegner_quotient_at_all_four_comparisons
+
+**R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves**（已证明）：[完整证明](results/R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves.md)。对 d=19,43,67,163、惰性素数 p>37、n=p+1，原满 6p 比较曲线有本原 Heegner 商 B，维数 φ(n)，有理秩与每一有限处对数张成维数均恰 φ(n)/2。每一本原逆对的斜率超越；代数解处公共交数恰为映射首个非常数阶。逐 p 孤立，未给统一半径和全盘唯一性。
+
+本原阶一阶项不消失；环类域在 3 处不分歧，不含目标 CM 域。Nekovář 定理 3.2 及 Fuchs–Pham 定理 2.2 的假设已对原点及其整线性组合核对；满标尖点的两个分歧阶保证微分拉回单射。 另：run48414366706/job149010770894 公库实际 pull 08:33:12Z 已读 f14b22b80621691a7f4304898b074f679cb8c4d4，两 README 无变。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T08:34:45.737310+00:00已读00c0ade50c83edcfa0d15e4cd529f5a9920f095f；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:35:19.181194+00:00 完成；已读 origin/main=00c0ade50c83edcfa0d15e4cd529f5a9920f095f，根与本课题 README blob 核对无变。
