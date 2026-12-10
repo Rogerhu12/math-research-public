@@ -71,3 +71,7 @@
 ## R1553
 
 [Actual positive radial data on both disks](results/R1553-positive-radial-data-with-the-true-s4-rim-jets.md). One fixed R1537 initial metric, true hard rim two-jets and whole initial scalar, $2\phi-|d\phi|_g^2>.19^2$ throughout. The full Darboux equation remains open.
+
+## R1555
+
+[Regular polar completion with prescribed finite angular data](results/R1555-regular-polar-caps-with-prescribed-finite-angular-data.md). Exact exterior preservation, freely normalized smooth polar modes and sharp reference curvature infimum; the finite nonlinear movie and both-sided global tube remain open. [Original numerical budgets](notes/2026-12-10-r1555-regular-polar-disk-original-budgets.md).
