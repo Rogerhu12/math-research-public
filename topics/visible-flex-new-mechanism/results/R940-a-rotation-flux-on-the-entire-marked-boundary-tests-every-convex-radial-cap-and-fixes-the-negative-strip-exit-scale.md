@@ -270,3 +270,27 @@ In 48510424151 / 149026948996 / 16385084633 (ZIP 6d67fe8af05dec8bf8322b69eb6a65b
 | 1.470 | .305 | 1.84351229523 | 1.06813379 | .00036357602 |
 
 The first member is e622d72b4499843bb8398cfb79dd70e09bab1f44015c76a485ef9e4ea63b9025. These are compatible data on two whole geodesics. The radius tensor and the radial metric away from those curves still need a single complete physical realization. The matched negative-belt position from 48508590126 / 149020717636 / 16384449298 (ZIP eb7aecf22965eb3b4f6e0d0edd3f853621ff96af872d0a21e8d2951f411cea5e) has independent \(1536\times80\) Gram error \(2.12916\,10^{-7}\), focal factor .920635 at .29 and position-Gauss residual .00017913. Its endpoint two-jets are preserved. A continuous belt certificate, a complete compatible cap, and an image-changing closed movie are separate requirements.
+
+### Convex transverse generators for the new meridian pair
+
+For an interior normal meridian let \(n(x)=(\sin x,\cos x)\) in its symmetry plane, \(T=n_x\), \(b\) the constant transverse unit vector, \(X_x=R(x)T\). Choose a rolling radius \(r<\inf R\), write \(C=X-rn\), and prescribe a transverse radius \(r+a(x)\) with \(a>0\). At parameter \(q\) use a genuine centered ellipsoid with center \(C(q)-d(q)n(q)\), semiaxes \(d,d,\sqrt{a d}\), with last axis \(b\). Choose \(0<d<\min R-r\). Its support at \(n(x)\) equals \(C(q)\cdot n(x)+d(q)(1-\cos(x-q))\). On any polar-normal fan of angle less than \(\pi\),
+\[
+ (C(x)-C(q))\cdot n(x)
+ =\int_{\min(x,q)}^{\max(x,q)} (R(t)-r)|\sin(x-t)|\,dt
+ \ge(\min R-r)(1-\cos(x-q)).
+\]
+Consequently the generating parameter \(q=x\) wins uniquely among the entire same-axis family in the fan. The stationary Hessian in \(q\) is strictly negative there. If the other families and the boundary centers have strict exposure gaps on a compact subarc, small enough \(d\) preserves their gaps. The maximizing parameter varies smoothly nearby. Its transverse derivative at the axis vanishes by reflection. Adding the rolling ball therefore realizes exactly the prescribed longitudinal and transverse radii \(R,r+a\) on this subarc. The tube width can be chosen arbitrarily small while preserving \(a\) by setting \(d=w^2/a\). This is a local exact prescription on separated exposed subarcs. Tie points, the actual two ends, cross-family exposure and the whole cap still require their own construction.
+
+In the implementation each ellipsoid support is \(o\cdot n+D(n)\), where \(D=\sqrt{d^2+(w^2-d^2)(n\cdot b)^2}\). In an orthonormal tangent frame its radius form is
+\[
+ \frac{d^2}{D}\left(I+\frac{w^2-d^2}{D^2}b_{\tan}\otimes b_{\tan}\right).
+\]
+Zero width and depth are handled as a point. Positive-temperature averaging of all supports adds the positive covariance of their tangent gradients divided by the temperature. The scalar correction from the normalized logarithm is bounded below by \(-T\log N\). The true Cauchy boundary piece and its transition require a separate full Hessian check.
+
+There is an independent endpoint compatibility for a \(C^3\) normal support chart. At either symmetry axis write \(x_b(\phi)\) for the endpoint polar angle, \(x_b'=0\), \(R=h+h_{xx}\), \(T=h+\csc^2(x)h_{\phi\phi}+\cot(x)h_x\), and \(d_1(\phi)=h_x(\phi,x_b(\phi))\). The boundary alone gives \(h_{x\phi\phi}=d_1''-h_{xx}x_b''\), hence \(T_x\). If \(s\) increases from the pole toward the rim, \(ds/dx=R\). A common differentiable intrinsic \(K(s)=1/(RT)\) requires
+\[
+ R_x=-R^2 K_s/K-R T_x/T
+\]
+at each endpoint. Thus a choice imposing zero slope on both longitudinal radii also imposes two potentially different values of \(K_s(L)\). The two initial radius slopes can instead be retained as physical unknowns. The argument concerns a regular normal chart and the stated differentiability; the earlier axial curvature bound only needed the weaker convexity hypotheses.
+
+Computations 48511192181 / 149029594483 / 16385851148 (ZIP e654dd25c4b0c8a9be0e6bc6a0283f74940e143867e67b3e012e955d324d3d1a) differentiated an angular interpolation of the two new axis traces. Even its unloaded best sampled radius was negative. Full transverse interpolation amplified large boundary coefficients. The positive sheet formula was subsequently evaluated on the same meridian member 0eb4179d at 10,404 generators in 48512219666. Four widths/temperatures changed the actual support field. At width .03 and temperature .00001 the finer independent mesh gave minimum radius .133434, support .364466, point diameter 2.939894 and seam tensor discrepancy below 5e-10; it misses the thickness target. The common normal turn improved to .597861 in 128 shared arclength cells. Its two actual Jacobi endpoints were (1.056087,-.308314) and (-.433607,-1.238056). These values resolve the first pairwise obstruction but do not give the common positive metric off the axes. The older independent warm multivariate inversion 48501484531 / 148996593356 / 16384664719 (ZIP acdbac1c9fe9ec2c47cf065de2084993985d6b05c10bdd25121906bf43c31f2f) had 5/22 and 5/13 missed feet on its two grids for its two shapes; none of those meshes furnishes a harmonic certificate. The successful nested scalar inversion above was on the separately specified sixth cap.
