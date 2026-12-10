@@ -27,3 +27,9 @@
 在p≡−1 mod360的相对密度一素数上，权二共轭残表示的指定伴随中心非零。以两条自灭线和奇偶性得原Sel_p等于其有限BK群的p挠，尚需在无穷p把该维数压至二。[完整证明](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md)。
 
 实际同步：2026-12-10 11:50:36 UTC，Actions run 48539398805 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4c6d7abc47132958a67984996351093c7dcc87fc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1595补证：All large primes in the two progressions and both original local lines
+
+去掉除数条件：所有充分大p≡−1 mod360都适用。普通p≡1在非反常条件下伴随恰秩一，换自灭线使原Sha[p]的维数等于伴随有限商p挠维数或少二；参考的有限商为零。[完整证明](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md)。
+
+实际同步：2026-12-10 12:01:01 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **81f4f91a8e6bd5f01b9070cd9cd808b069e9e314**；相对前次已读提交，根 README 与本课题 README diff 均为空。
