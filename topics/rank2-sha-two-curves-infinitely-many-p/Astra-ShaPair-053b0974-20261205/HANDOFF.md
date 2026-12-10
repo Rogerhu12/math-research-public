@@ -35,6 +35,8 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
-下一步：双变量的整个原二次截断、正负线对偶、固定旧扭点和随研究素数变化时的非消失。连续研究中。
+已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-最近读点：913b20ddf1ed6b8c7d8eec0002de1198a4b96d9a
+下一步：R308 (6) 的原两行高整除性可直接用于跨素数行列式；须从一个指定位置得到成片秩损失。另查 R368 旧点投影在同一 Frobenius 类的完整和。
+
+最近读点：ebc3a73c5cb74a8506f86b731f7226106b2f2183
