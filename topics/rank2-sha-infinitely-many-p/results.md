@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1648（A fixed elliptic difference extension and the exact central spectral density）**。范十三差分扩张三列代数独立，原同余类临界中心谱密度为四分之七。[完整证明](results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md)。
+
 - **R1647（Capitulation and point norm indices in the common unramified layer）**。原Selmer维四时所有好斜率在共同非分歧层的正负限制核有一致不变维数；点范数余维与新增秩满足精确等式，和达到p加七即给原主部有限。[完整证明](results/R1647-capitulation-and-norms-in-the-unramified-layer.md)。
 
 - **R1646（Simultaneous index preservation and the third conductor）**。长轨顶位保留原指数上界；指数二时两条三阶类给出原p挠基。再加一导子可以同时取得真非挠迹和迹零簇主部零。[完整证明](results/R1646-the-top-digit-and-a-third-heegner-conductor.md)。
