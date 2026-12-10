@@ -15,3 +15,9 @@
 真disk双primitive的全指数衰减展开给每个p、每个足够大H都有Newton见证m_H=u_*p^H+O(1)，不是任意稀疏子列。Smith弦在同一m上的log平均给limsupΣ_{m≤X}e_m/m³/logX≤(dτ+b)(p−p^-1)/(2logp)，在同一S-depleted有限支撑相加得到真全局C(L)上界；素数和首活动深度依赖仍未低于统一阈值。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 实际同步：2026-12-10 05:55:16 UTC，Actions run 48483193685 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5c264556d6c25f8be994c3e49520ef9e790558cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1576补证：One global marked torus point with simultaneous original local tangents
+
+原12左单位轨乘积Ω_N∈K保完整w及全部旧标，同一C_N归一后同时逼近各研究p的原F′；每tame边指数和精确0，无须lcm(p+1)或取根。最简整分子给同一m_N∈Z，坏p迫p^{2h_p}|m_N，89真见证可保非零。逐split-place完整旗格Ramanujan界为O(|C_N|∏(2h_p+1)logN/logℓ)，全部外素仍须纳入总height。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
+
+实际同步：2026-12-10 05:55:18 UTC，Actions run 48483193685 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ccea90664d082aaaaf8c568c6909f5b6375265de**；相对前次已读提交，根 README 与本课题 README diff 均为空。
