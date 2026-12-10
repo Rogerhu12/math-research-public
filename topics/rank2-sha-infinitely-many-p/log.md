@@ -109,3 +109,5 @@
 2026-12-10 04:40:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：Growing rank of the actual theta ratios on a short window of a growing stride。已知89简单零给真U/V和U/B的互异低种子；全部素数分母、成对碰撞和原MST/Newton运输给异常权O(τ(s)d√QlogQ)。同s短窗在密度一外素有d个不同原残数，native素仍可在例外中；未混用各素可选子式。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:40:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：One integer ideal of the original Hankel numerators at both native reductions。同一全Hankel最简分子理想在p>2m、r_p|L处被p整除恰当且仅当原whole Sha无限；坏时下界m(m+1)(1+v_pL)。实际89小见证支付惯外素全部指数与普通除每g有限高阶缺陷外的全指数；q|L及余缺陷仍有真实O_m(LlogL)总上界，尚不足严格矛盾。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:40:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：The ordinary and signed traces of the actual cubic diagonal deformation。全constant slice的id⊗trace和signed trace严格读同一k_p zBK及其CM二次twist；表示的一阶commutator在两diagonal槽为零，真实Selmer Bockstein零。固定7-unit及任有限valuation截断给同π旧测试，中心L225零迫其最终trilinear投影全零，不能逐项通过无限log核。完整源稿已逐字收录正式证明。

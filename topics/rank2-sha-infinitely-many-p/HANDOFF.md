@@ -47,3 +47,9 @@
 同一全Hankel最简分子理想在p>2m、r_p|L处被p整除恰当且仅当原whole Sha无限；坏时下界m(m+1)(1+v_pL)。实际89小见证支付惯外素全部指数与普通除每g有限高阶缺陷外的全指数；q|L及余缺陷仍有真实O_m(LlogL)总上界，尚不足严格矛盾。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
 
 实际同步：2026-12-10 04:40:34 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c4a7b8b56fbd406911b09c1da07df49658f47d72**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1572补证：The ordinary and signed traces of the actual cubic diagonal deformation
+
+全constant slice的id⊗trace和signed trace严格读同一k_p zBK及其CM二次twist；表示的一阶commutator在两diagonal槽为零，真实Selmer Bockstein零。固定7-unit及任有限valuation截断给同π旧测试，中心L225零迫其最终trilinear投影全零，不能逐项通过无限log核。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
+
+实际同步：2026-12-10 04:40:36 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ba8012c4f01d3eb817a3ab9f211a0729624fb175**；相对前次已读提交，根 README 与本课题 README diff 均为空。
