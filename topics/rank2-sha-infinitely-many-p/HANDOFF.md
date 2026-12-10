@@ -33,3 +33,9 @@
 全D-finite普通迹解在指定盘条件下均为真实C(uz)欧拉导数的有限和。Igusa增长精确确定最高次，整有界时仍只余代数情形。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
 
 实际同步：2026-12-10 11:04:43 UTC，Actions run 48531620799 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5396562ed5b723f94a8845ab4fcbd200733bd86b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1585补证：Exact radii of all projected ordinary Euler primitives
+
+I^j 真平tame投影越过第h圈当且仅当每个模p^h单位类的前j个对数矩全零。首次积分在每个非平p挠点精确为−p log(1+p)A_p/(p−1)²；二次半径停在首圈等价整个通常主部有限。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
+
+实际同步：2026-12-10 11:04:46 UTC，Actions run 48531620799 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f3c2d90800524ded961a9591938fc4099b2ca4ed**；相对前次已读提交，根 README 与本课题 README diff 均为空。
