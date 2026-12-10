@@ -1,0 +1,8 @@
+{
+  "source_commit": "a8d0c9f20cff17000564cfd31dd02bd709c74272",
+  "retained_current_manifest": "results/runs/48569903776/extension-1-recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1708,
+  "tracked_directory_before_bytes": 199199908,
+  "registry_sha256": "b28216d0fc7f299b4240a1247c04f59fb2408311a40b8f4c1807ddd7b7b9279b"
+}
