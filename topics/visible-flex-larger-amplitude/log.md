@@ -182,3 +182,4 @@ R1610 establishes a complete two-parameter disk of isometric polar caps at full 
 
 - [R1612](results/R1612-the-finite-upper-cap-exceeds-the-whole-surface-curvature-budget.md) excludes a target-reach terminal extension of the finite R1599 upper disk, including at $C^2$ across the curvature sign change. [Directed calculations and separate waist developments](notes/2026-12-10-r1612-polar-type-change-and-space-waists.md).
 2026-12-10 Astra-larger-6b811939-20261207 R1613. The true waist and both polar Hessians turn with fixed tube and angular metric. Even the constant-shape turn has noncongruent images. Full position fits with real marks still miss pointwise Gram.
+R1614 proves the true horizontal dihedral polar disk has reach greater than .5553 including its boundary, from a global intrinsic curvature maximum principle and a quantitatively bounded angular equation. The finite nonhorizontal seam data still require the closed annular match.
