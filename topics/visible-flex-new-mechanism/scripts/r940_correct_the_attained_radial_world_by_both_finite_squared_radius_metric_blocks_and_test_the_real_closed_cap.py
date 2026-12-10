@@ -475,11 +475,22 @@ def main(root,aux,out):
     p=r['independent'];rec['independent_successor']=bool(ind['score']<p['score']-2e-6 and ind['gram']<p['gram']-1e-7 and ind['focus']<=p['focus']+.0003 and ind['contact']<=p['contact']+.0003)
     rec.update(independent=ind,all_waist_paths=boundary_path_envelope(P,rim,V),kept=[[t,*v] for t,vv in kept.items() for v in sorted(vv)])
     save()
+    from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import common,five_phase_meridian_circuits
+    yy,vv=np.meshgrid(np.linspace(.12,.88,9),(np.arange(17)+.283)/17,indexing='ij');yy=yy.ravel();vv=vv.ravel()
+    try:rec['retained_meridian_five_phase_circuits']=five_phase_meridian_circuits([common(V,float(t),yy,vv)[0] for t in TIMES],yy,vv)
+    except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:rec['retained_meridian_five_phase_circuits']={'unresolved':str(exc)}
+    save()
     if r.get('terminal_projection_table_sha256'):
         from r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter import fixed_waist_phase_tests
         inherited=dict(f,anchor_points=anchors.points.tolist(),spatial_normalization_radius=anchors.R)
-        try:rec['directed_waist_phase_paths']=fixed_waist_phase_tests(root,aux,rim,h,inherited,r,squared=rec)
-        except (ArithmeticError,ValueError) as exc:rec['directed_waist_phase_paths']={'unresolved':str(exc)}
+        if not np.any(accepted[0]*d[0]) and r.get('directed_waist_phase_paths',{}).get('data'):
+            prior=r['directed_waist_phase_paths'];rec['directed_waist_phase_paths']=dict(
+                exact_same_initial_and_terminal_waist=True,
+                material_paths=prior.get('fixed_material_paths'),
+                data=[dict(row,initial='attained_squared_radius_initial') for row in prior['data'] if row['initial']=='attained_radial_initial'])
+        else:
+            try:rec['directed_waist_phase_paths']=fixed_waist_phase_tests(root,aux,rim,h,inherited,r,squared=rec)
+            except (ArithmeticError,ValueError) as exc:rec['directed_waist_phase_paths']={'unresolved':str(exc)}
         save()
     print('INDEPENDENT ACTUAL SQUARED RADIUS WITH THE INDUCED INITIAL METRIC',ind['gram'],ind['focus'],ind['contact'],ind['network_peak'],ind['energy_peak'],flush=True)
 
