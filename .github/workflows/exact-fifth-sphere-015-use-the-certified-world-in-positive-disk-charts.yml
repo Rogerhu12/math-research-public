@@ -1,4 +1,4 @@
-name: Correct the first physical barrier and resolve close rolling chords of the actual complete cap
+name: Continue the independently repriced cap from the first repaired time contact
 on:
   push:
     paths:
@@ -8,6 +8,11 @@ permissions:
   actions: read
 jobs:
   respond:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        task: [support, common]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
@@ -18,6 +23,11 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_near_rolling_chord_once_and_reuse_its_exact_linear_world_response_in_a_common_rotated_cap_displacement.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_initial_diameter_for_the_repaired_macro_cap_from_signed_radius_squares_and_its_recorded_world_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_three_Gram_entries_of_the_literally_closed_frozen_cap_on_every_Fourier_and_Hermite_material_point.py
             /topics/visible-flex-new-mechanism/scripts/r940_repair_the_earliest_actual_curvature_contact_in_the_saved_macro_cap_movie_and_integrate_every_suspect_short_ball_chord.py
             /topics/visible-flex-new-mechanism/scripts/r940_locate_the_actual_registered_spherical_ball_feet_and_integrate_their_second_order_normal_chord_without_position_subtraction.py
             /topics/visible-flex-new-mechanism/scripts/r940_repair_the_real_between_grid_contacts_on_the_attained_full_world_continuation_and_keep_the_longest_repriced_prefix.py
@@ -63,7 +73,7 @@ jobs:
           python-version: '3.12.14'
       - run: |
           set -eu
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
           test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
           test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
       - name: Restore only the actual finite fifth sphere and its own material
@@ -152,15 +162,32 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16374810198/zip" > contact.zip
           echo "31e39090abafcbfd18b7cb125a37a35247a3e0e2cbf1a6ade1d0d773d5956339  contact.zip" | sha256sum --check
           python -m zipfile -e contact.zip auxiliary
-      - name: Read the saved first failed gate and correct physical normal curvatures on consecutive time windows
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16374951499/zip" > fresh.zip
+          echo "b632a9f583151284d7b1d0ff505219dda8e05df815cf238b58cc36ab4eb45c0b  fresh.zip" | sha256sum --check
+          python -m zipfile -e fresh.zip auxiliary
+      - name: Check the complete cap continuations and initial diameter interface
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
-          python r940_repair_the_earliest_actual_curvature_contact_in_the_saved_macro_cap_movie_and_integrate_every_suspect_short_ball_chord.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py r940_bound_the_actual_initial_diameter_for_the_repaired_macro_cap_from_signed_radius_squares_and_its_recorded_world_displacements.py
+      - name: Reprice the same initial diameter using all original continuous radial cells
+        if: matrix.task == 'support'
+        run: |
+          cd topics/visible-flex-new-mechanism/scripts
+          python r940_bound_the_actual_initial_diameter_for_the_repaired_macro_cap_from_signed_radius_squares_and_its_recorded_world_displacements.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
+      - name: Change the actual physical waist and correct the fixed-metric complete cap
+        if: matrix.task == 'support'
+        run: |
+          cd topics/visible-flex-new-mechanism/scripts
+          python r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Select one new physical initial surface and all its repaired material times together
+        if: matrix.task == 'common'
+        run: |
+          cd topics/visible-flex-new-mechanism/scripts
+          python r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-earliest-physical-cap-contact-repair-${{ github.run_id }}
+          name: complete-cap-after-the-first-physical-contact-${{ matrix.task }}-${{ github.run_id }}
           path: responses/
           retention-days: 30

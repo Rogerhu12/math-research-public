@@ -9,17 +9,19 @@ from r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_c
 from r940_locate_the_actual_registered_spherical_ball_feet_and_integrate_their_second_order_normal_chord_without_position_subtraction import Patched
 from r940_repair_the_real_between_grid_contacts_on_the_attained_full_world_continuation_and_keep_the_longest_repriced_prefix import World,field,time_weight
 
+from r940_repair_the_earliest_actual_curvature_contact_in_the_saved_macro_cap_movie_and_integrate_every_suspect_short_ball_chord import Front
+
 class Movie:
     def __init__(self,root,aux):
         self.r=Registered(root,aux);self.S=self.r.S;self.first=Patched(self.r,aux)
-        self.Z=World(root,aux)
-        v=report(aux,'selected-forward-curvature-repair-and-its-true-extrema.json')
-        if v['accepted_end'] is None:raise ValueError('existing curvature repair has no verified starting world')
-        self.Z.blend=v['blend'];self.Z.a=v['correction_start'];self.loads=v['loads'];self.end=float(v['accepted_end'])
-        self.hot=[x for x in (v['tests']+v['hot']) if x[1]<=self.end+1e-14]
+        self.Z=Front(root,aux)
+        v=report(aux,'attained-earliest-contact-complete-cap.json')
+        if v['attained'] is None:raise ValueError('no genuine chronological physical starting slice')
+        self.Z.blend=v['blend'];self.Z.a=v['base_correction_start'];self.Z.original=v['base_loads']
+        self.loads=v['loads'];self.end=float(v['attained'])
+        self.hot=[q for row in v['details'] for q in row[4] if q[1]<=self.end+1e-14]
     def evaluate(self,t,y,u):
         if t<=self.S.extended:return self.first.value(t,y,u,True)
-        if t<=self.Z.start:return self.Z.I.patch(y,u).at(t)
         return self.Z.evaluate(t,y,u,self.loads)[1]
     def poles(self,t,ep):
         if t<=self.S.extended:return self.r.pole(t,ep)

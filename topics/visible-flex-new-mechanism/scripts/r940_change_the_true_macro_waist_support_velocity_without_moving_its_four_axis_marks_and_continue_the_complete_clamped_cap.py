@@ -8,20 +8,26 @@ from r940_repair_the_real_between_grid_contacts_on_the_attained_full_world_conti
 from r940_transport_the_macro_waist_at_a_depth_dependent_time_on_the_attained_full_world_with_both_actual_partial_derivatives import cap_slice,support_modes,time_profile,raw,normalized,TAU
 from r940_correct_the_actual_extended_cap_in_both_finite_tangent_gram_cones_with_local_focal_loads_and_its_whole_area_response import price,curvature,inverse_frame
 
+from r940_repair_the_earliest_actual_curvature_contact_in_the_saved_macro_cap_movie_and_integrate_every_suspect_short_ball_chord import Front,Guard
+from r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments import Registered
+from r940_locate_the_actual_registered_spherical_ball_feet_and_integrate_their_second_order_normal_chord_without_position_subtraction import Patched,scan
+
 class Attained:
     def __init__(self,root,aux):
-        self.W=World(root,aux);self.S=self.W.S
-        r=report(aux,'selected-forward-curvature-repair-and-its-true-extrema.json')
-        if r['accepted_end'] is None:raise ValueError('the forward curve supplied no verified starting slice')
-        self.end=r['accepted_end'];self.loads=r['loads'];self.W.a=r['correction_start'];self.W.blend=r['blend']
-        self.macro_rate=1.
-        self.gap=min(.0011,.65*(self.end-self.W.start))
-        if self.gap<1e-7:raise ValueError('the proposed physical-time route regressed to its original boundary')
-        self.hot=r['tests']+sorted((p for p in r['hot'] if p[1]<=self.end+2e-14),reverse=True)[:4]
+        self.W=Front(root,aux);self.S=self.W.S;self.r=Registered(root,aux);self.first=Patched(self.r,aux)
+        v=report(aux,'attained-earliest-contact-complete-cap.json')
+        if v['attained'] is None:raise ValueError('no independently admitted physical starting slice')
+        self.end=float(v['attained']);self.loads=v['loads'];self.W.a=v['base_correction_start']
+        self.W.blend=v['blend'];self.W.original=v['base_loads'];self.macro_rate=1.
+        self.gap=.0011
+        self.hot=[q for r in v['details'] for q in r[4] if q[1]<=self.end+1e-14]
+        if not self.hot:raise ValueError('missing independent terminal front')
     def pos(self,P,t):
-        X=P.at(t)
-        for h in self.loads:X+=time_weight(t,self.W.a,h['t'],h['fall'])*field(P,h)
-        return X
+        if t<self.W.anchor:return self.first.value(t,P.Q.sites.y,P.Q.sites.u,True)
+        return self.W.actual(t,P,self.loads)
+    def pole(self,P,t):
+        if t<self.W.anchor:return self.r.pole(t,P.parent.source.patch.ep)
+        return P.pole(t)
 
 class Sites:
     def __init__(self,I,y,u,outer,carry):
@@ -46,7 +52,7 @@ class Sites:
         X[self.idx]+=normalized(self.weights,Y)
         return X
     def pole(self,dt):
-        p=self.P.pole(self.e);return p+self.carry*dt/self.gap*(p-self.P.pole(self.e-self.gap))
+        p=self.I.pole(self.P,self.e);return p+self.carry*dt/self.gap*(p-self.I.pole(self.P,self.e-self.gap))
 
 def exact_checks(I):
     ys=np.array([.1132,.23371,.32912,.46139]);us=np.array([.31,1.142,3.144,4.2231])
@@ -79,6 +85,14 @@ def exact_checks(I):
         error=max(error,float(abs(measured-exact).max()))
     if error>4e-8:raise ArithmeticError(('fixed arclength physical support derivative',error))
     return err,mark,error
+
+class NewGuard(Patched):
+    def __init__(self,I,c,outer,carry):
+        self.reg=self;self.S=I.S;self.I=I;self.c=c;self.outer=outer;self.carry=carry
+    def evaluate(self,t,y,u):
+        if t==0:return self.S.patch(y,u).left
+        return Sites(self.I,y,u,self.outer,self.carry).value(t-self.I.end,self.c)
+    def value(self,t,y,u,patched):return self.evaluate(t,y,u)
 
 class Locations:
     def __init__(self,I,y,u,outer,carry):
@@ -174,16 +188,23 @@ def main(root,aux,out):
             fine=Locations(I,y,u,outer,carry);ph=np.linspace(0.,1.,23)
             Z=summarize(fine,dt,c,ph,True)
             tests=[rare(fine,c,dt,q) for q in sorted(Z['hot'],reverse=True)[:5]]
+            audit=NewGuard(I,c,outer,carry);ball_fixes=[]
             last=-1
             for j,row in enumerate(Z['rows']):
                 t=I.end+dt*ph[j]
                 f=max([max(row['focal'])]+[x[0] for x in tests if x[1]<=t+1e-15])
-                if f>=1. or min(row['support'])<=0 or max(x[0] for x in row['held_ordinary_and_opposite'])>=1.000003 or min(x[1] for x in row['held_ordinary_and_opposite'])<.999997:break
+                ordinary=max(x[0] for x in row['held_ordinary_and_opposite'])
+                if ordinary>=1.000003:
+                    X=np.concatenate([q.value(dt*ph[j],c) for q in fine.blocks])
+                    old=scan(audit,0.,fine.left,fine.y,fine.u,audit.seam(0.),True)
+                    now=scan(audit,float(t),X,fine.y,fine.u,audit.seam(float(t)),True)
+                    ordinary=max(old['stable'],now['stable']);ball_fixes.append((float(t),old,now))
+                if f>=1. or min(row['support'])<=0 or ordinary>=1.000003 or min(x[1] for x in row['held_ordinary_and_opposite'])<.999997:break
                 last=j
             tip=None if last<0 else I.end+dt*ph[last]
             macro=None if last<0 else I.end+rate*dt*ph[last]
             cost=None if last<0 else max(row['peak'] for row in Z['rows'][:last+1])
-            obj.update(tip=tip,axis_waist_coordinate=macro,registered_peak=cost,independent=Z,tracked=tests,
+            obj.update(tip=tip,axis_waist_coordinate=macro,registered_peak=cost,independent=Z,tracked=tests,integrated_ball_feet=ball_fixes,
                 radius_lower=.9999998*((1-I.end-rate*dt)/1.035698444+(I.end+rate*dt)*.225-dt*abs(c).sum()))
             (out/'actual-moving-support-cap-parameters.json').write_text(json.dumps(trials))
             print('TRUE CHANGED HARD MACRO PATH',tip,cost,max(x[0] for x in tests),obj['radius_lower'],c.tolist(),flush=True)
