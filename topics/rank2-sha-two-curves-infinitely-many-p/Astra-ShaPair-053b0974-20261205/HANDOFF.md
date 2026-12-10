@@ -38,9 +38,15 @@ R290：[原字符以上增长零窗](results/R57-two-hundred-ninetieth-supplemen
 
 定义ell_p=log_p+ord_p、log_p(p)=0；v(x)=1项δx=−x/p，不能删。A=C(q²)C(q)^(−2q)C(1)^(q³)、Z=C(q)^q C(1)^(−2q²)，准确−pMq²B=ell_p(A)+a ell_p(Z) modp²，两ord均被p整除。固定q只容有限p，实际两base随p变化；Evans fixed-base非零常数定理不排本题齐次零，未供给无限原study p。
 
+## R293：真实权四p-new线及估值项
+
+[完整证明](results/R57-two-hundred-ninety-third-supplement-the-weight-four-newform-in-the-original-valuation-correction.md)。完整dyadic type及W=Sym²det^−1⊗P1旗标给两条非CM weight4、level32p、trivial-character p-new eigenlines，残余E1[p](1)、Atkin符号相反且χ−4 twist互换。保global/local frame作用后signed toric covector是1−W_p，故恰负线存留，global root+。2(ordA+aordZ)/(Mq²)=−Δ P_d^−(Π_−S_d) modp²；整性来自全period，不假Atkin projector整或seed primitive。
+
+已刊Breuil–Mézard Th1.2及§4.3.3真符号换算给现代ℒ≡3/2 modp，局部场Qp；weight4 Steinberg的HT0,3、斜率1,2，非weight2 ordinary。原ell(p)=1不同ℒ仍不能推B非零：principal log与同一global cycle的period比较尚未付。[局部余项note](notes/the-interior-remainder-and-weight-four-iwahori-tests.md)明确内点/端点、三阶导及Fp有界次数障碍，但不排global cohomology比较或divided integral新分量。
+
 ## 提交、规则及同步
 
-R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555。R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e118faba56bcf78a/#85-7573665323。R290数学8b465685ed0b566edf2bede5a08433617812670e/main8b5dcf6eb511234c91a73c47f0ea6786d6246bd2/#85-7574297463；旧hash全保归档。
+R292数学6a67420ff054429047a65edaf1bb6e0aed0ce2fd/main01ea50fdc97443aec7796db6c3bf33500dee1c05/#85-7574473677。R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555。R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e118faba56bcf78a/#85-7573665323。R290数学8b465685ed0b566edf2bede5a08433617812670e/main8b5dcf6eb511234c91a73c47f0ea6786d6246bd2/#85-7574297463；旧hash全保归档。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -56,5 +62,7 @@ R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b7
 ## 操作约束
 
 Native90及后续normal pull读点在notes/native-recovery79-and-current-read-points-20261209.md。R290 ENOSPC恢复只重打包本clone，99.9MB→16.6MB、所有refs同；API403已退避并恢复，不换凭据规避。Source89本地私index状态检查被SIGKILL、未到literal pull，不算读点，后actual Actions成功才更新。
+
+R293写稿再次ENOSPC，0B未commit；本clone1607项逐SHA/11refs同后迁可写RAM，local16566fc3已commit但push进程未启动。host重启后RAM副本消失，完整V8六文从fresh main续交；不把local commit冒remote成功。详notes/native93-memory-loss-and-api-continuation.md。
 
 旧stale8a及被拒R265详细私审checkpoint绝不推，未经批准不公开新增私有数学内容；不绕automatic approval。PAT仅瞬时CLI。每结论正常pull/rebase/push并issue附真SHA；nFF循环；每次pull核两规则，至少每小时双actual同步。H<10KB、open<30KB、单文<100KB、log每条≤5行。继续原两个目标。
