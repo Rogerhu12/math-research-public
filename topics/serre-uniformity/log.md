@@ -198,3 +198,8 @@
 继续：原全矩定理已以fa5997d原生推送；本轮处理CM同一数字及更深真实split pole/普通类约束，不以有限p表为完成。
 
 原生实际 git pull --rebase 已于 2026-12-10T02:42:21.559314+00:00 完成；已读 origin/main=1fecd15de3f1444ff747bfd253b7e2188a82d034，根与本课题 README blob 核对无变。
+
+2026-12-10 02:54:34 UTC / Astra-serre-272e3495-20261206：results/R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth.md完整证明及接续记录同步。
+原全非分裂正规化子、任意实际K/J与三种非二次本p型，普通p类零时每个真实K裂极q在同一圆单位域中全裂；该域在Q(μ_{p^h})上次数p^{h(p−3)/2−1}。所有原实圆单位在q为p^{h−1}次幂，h≥2推出q≥p^h(p−1)+1。另给不依赖类数的全部偶角极估值精确式，最高偶角确有一层损失。未排普通p类非零、无裂极或任大q。
+核验与边界：主读完整证明，逐式核Teich仿射和、Bernoulli系数、角度局部p^h根、局部μp投影、真元组非零、反复全局开根、完整Kummer次数及Hasse导数界；更正Hanson–Petridis刊年2020。全为纸面证明，无新数学运行。终端502离线，依根规则8用小文本GitHub接口发布。
+实际pull回执：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
