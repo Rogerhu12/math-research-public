@@ -11,6 +11,8 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 原完整有限方程仍需证明
 
+[同一小档再去两物理方向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680、继四组20联合，完整物理行列式<−7.6733；今余**37381=37380迹+3控−2物理方向**。未证该余阵自身及全移动逆。
+
 [真十二组](results/R634-twelve-angular-groups-with-both-true-polar-reactions.md)：全余**37383=37380迹+3控**；另版余37548，前五联合逆压缩≤1/548。两版须分用，未证余阵自身逆。
 
 [十一组及两物理方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)当时余**44914=44913迹+3控−2物理方向**，仍待同一全逆或有效替代。证成的是P和连两物理向的逆，未证余矩阵。

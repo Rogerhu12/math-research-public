@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T11:34:11.935726+00:00。未完成，继续闭题。**
-[截至49b8f28的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/49b8f28f30e8edf388625dc2d30e924fa448b0d8/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至045a2b1的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/045a2b19e5ae767bf42bac2b320c9a62d31cf715/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -13,7 +13,7 @@
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**37383真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**37381真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 全有限边界与完整物理传播
@@ -44,4 +44,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 全十二组两种余系](results/R634-twelve-angular-groups-with-both-true-polar-reactions.md)：24576起两帽/真负带共时，弱逆≤50；余37383=37380迹+3控，另余37548档前五压缩≤1/548。两物理方向须重付。
 
-API rule/tree check 2026-12-10 11:37:38 UTC @5840c099f6e388975dbbc21229ac9170ae994df9; not a native pull.
+- **已证明** [R634 较小十二组的两物理向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680接四组20，同时在37380迹档；正反臂行列式<−7.6733，余37381。
+
+API rule/tree check 2026-12-10 11:37:48 UTC @045a2b19e5ae767bf42bac2b320c9a62d31cf715; not a native pull.
