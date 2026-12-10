@@ -229,3 +229,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.483.** [Reduction of a general commuting family at fixed marks](results/R57-483.md). 任意相容族在任意与原除子分离的固定有理零次除子上取值，取固定幂后模 q 就是一个固定有理数的平方乘四个几何坐标的秩一幂积。允许非有理几何标记。
 
 - **R57.484.** [Rigidity from agreement on a positive upper density of auxiliary primes](results/R57-484.md). 固定有理二次式只要在正上密度的惰性 q 上按完整允许模数符合原符号，就必恒为有理倍的本曲线行列式。该倍数非零时，通常 Ш[p] 非零的素数倒数和收敛。尚未构造这样的非零比较。
+
+- **R57.485.** [The exact mixed symbol on every squarefree product of inert primes](results/R57-485.md). 对任意允许模数，全部双素数混合读数构成同一三维对称配对乘原标量。可同时选三素数使两曲线六个单素数读数全零，每个非对角读数却生成对应标量理想。
