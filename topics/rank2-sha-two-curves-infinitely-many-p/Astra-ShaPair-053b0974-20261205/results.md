@@ -358,3 +358,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.323.** [Two projected Robert units span the inert local unit space on at least one original curve](results/R57-three-hundred-twenty-third-supplement-two-projected-robert-units-span-the-inert-local-unit-space-on-at-least-one-original-curve.md). Strong six exponentials, simultaneous descent of the two reference columns and an exact class-field length formula. This is not whole usual finiteness.
 
 - **R57.324.** [The reference quotient is exactly the other residual line](results/R57-three-hundred-twenty-fourth-supplement-the-reference-quotient-is-exactly-the-other-residual-line.md). Its generator number y and the actual Selmer dimension s add up to twice the faithful class rank plus one. Cyclicity over O suffices without a length bound.
+
+- **R57.325.** [The reference condition in the true Tate tower and the integral size of its excess](results/R57-three-hundred-twenty-fifth-supplement-the-reference-condition-in-the-true-tate-tower-and-the-integral-size-of-its-excess.md). Exact opposite condition, norm control, full divisible corank and paired finite factors; a single one-dimensional last layer suffices.
