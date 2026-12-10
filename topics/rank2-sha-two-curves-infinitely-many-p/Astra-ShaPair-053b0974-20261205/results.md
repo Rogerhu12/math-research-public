@@ -191,3 +191,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.464.** [The joint unconditional order law for inert auxiliary primes](results/R57-464.md). 对任意固定有限组研究素数，给出两乘积之阶各次幂整除的联合自然密度；同素数处共用 q−1 赋值。
 
 - **R57.465.** [A first-moment growth criterion for infinitely many finite usual primary groups](results/R57-465.md). 固定有限个成功素数时，两个阶的最小公倍数截断均值恰为对应次数的对数幂量级。无穷多个对应超越所有固定对数幂。
+
+- **R57.466.** [Bounded order observables with a simultaneous limit over all study primes](results/R57-466.md). 由 q−1 的整除和筛上界证明欧拉乘积极限。正 Hankel 主子式检测成功素数数目，最大公约数的加性均值在实部大于 −2 的奇性只能来自两主部同时为零的素数。

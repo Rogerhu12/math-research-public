@@ -56,6 +56,10 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 [全证](results/R57-465.md)。固定有限个成功素数时，两个阶的最小公倍数截断均值恰为对应次数的对数幂量级。无穷多个对应超越所有固定对数幂。
 
+## R466 — 在全部研究素数同时取极限的有界阶统计量
+
+[全证](results/R57-466.md)。由 q−1 的整除和筛上界证明欧拉乘积极限。正 Hankel 主子式检测成功素数数目，最大公约数的加性均值在实部大于 −2 的奇性只能来自两主部同时为零的素数。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：研究可交换所有研究素数求和与极限的有界统计量及非消失问题。
+下一步：改用 E[p] 完全分裂的辅助素数，计算有理点约化满射时二次读数的准确赋值。
 
-最近读点：cdc5300f222b8ea553a0a4f2bed61c1a86a78f78
+最近读点：a4c425a6a0f5c7b1dab550a84568229439484a17
