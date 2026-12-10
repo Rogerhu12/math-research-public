@@ -8,15 +8,9 @@
 
 ## A root：真推进和整盘共度量
 
-[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/f3373dc8713c05f8613905a6aa4edb7343fecbdf/topics/visible-flex-new-mechanism/HANDOFF.md)。[三穿越真末绕6](notes/2026-12-10-a-real-shoulder-with-six-polar-sheets-ample-center-surplus-and-a-missing-short-mirror.md)，球心余5.8713；短镜与局部层不足，延长实波、并付[平滑层](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)。另以[整盘同物](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)独谱.094301、焦.998221接[二十三入射同解](scripts/r940_differentiate_the_two_developed_bands_and_the_whole_physical_disk_in_the_same_step.py)，允许内变号。
+[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/2160c853bd3c1abf830c007f0829ee1764495740/topics/visible-flex-new-mechanism/HANDOFF.md)。[长时钟](notes/2026-12-10-characteristic-arrival-and-both-mirror-payments-sacrifice-the-sixth-turn-on-independent-refinement.md)两镜过、细网竖绕退2，[四口](notes/2026-12-10-all-four-real-pole-translation-polygons-have-index-minus-one-throughout-their-entire-height-window.md)水平投影全高−1。转三段两网同价。另接[同物正负盘](scripts/r940_differentiate_the_two_developed_bands_and_the_whole_physical_disk_in_the_same_step.py)及[字面闭合](results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md)，并求单座非镜整盘。
 
-[四口极心投影中点均−1，须≥3，补全高度距离界](notes/2026-12-10-all-four-polar-translation-polygons-have-negative-midpoint-index-but-some-nearly-stationary-edges-need-a-distance-cover.md)。
-
-[极高全窗](notes/2026-12-10-all-four-real-pole-translation-polygons-have-index-minus-one-throughout-their-entire-height-window.md)：四组4096口全高段水平平移均−1，必须改真实入射；六层口覆盖余.07962。
-
-[实波到达](notes/2026-12-10-characteristic-arrival-and-both-mirror-payments-sacrifice-the-sixth-turn-on-independent-refinement.md)：时钟.87428、两镜余.16454/.01810；768绕6，固定输入1536/4096重展均绕2。
-
-[字面闭球接缝](results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md)：未精化也可保真圆弧和全部二喷；新实际Gram与全时管须重价。
+[多层配对](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
