@@ -1,4 +1,4 @@
-name: Measure actual polar geodesics and correct three complete upper disk shapes by normal displacements
+name: Solve the true regular polar completion of the locked analytic two-mode core
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -38,8 +38,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Load the checked cold source closure
-        shell: bash
+      - name: Load exactly the left solver and its locked core equations
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -48,33 +47,17 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186","b190b5b73f5dbb8c51bd55cfb24210df7565ac40","04b6af372be09d08381fc0c0799ae711da4e1572","f19447b52aa837cdec38390b57d994faca2c394b","beb2b5d7b674ac1168a509e2a9e05ebe52c8e50f","98d4b1a8594ad3779279f7544cf7fa901805fff3","9ce83b4f5001c63d2dabc113e38b8ea2524bf8db","871cec42086a1dd53a68d503391cc2765c61aa00"]:
+          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9']:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
               assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
-              if oid=='6e0f80276f24557ed1df70e0c355eaacfc3cfcc1':
-                  pathlib.Path('crown_windows_fine.json').write_bytes(b)
-                  continue
-              if oid=='926a45bb1beb7eb8cf04aa878025c43684cdfd93':
-                  pathlib.Path('tilt_scalar.json').write_bytes(b)
-                  continue
-              for name,text in json.loads(b)['files'].items():
-                  if name.endswith(('.py','.js')):
-                      assert pathlib.Path(name).name==name
-                      pathlib.Path(name).write_text(text)
+              if oid=='0a70e12a293c8ae62aef4a8cd343c671a1e160f9':pathlib.Path('actual_r1511_outer.py').write_bytes(b)
+              else:pathlib.Path('regular_left_core.py').write_text(json.loads(b)['files']['regular_left_core.py'])
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          resultdir=$(git -C "$GITHUB_WORKSPACE" rev-parse 'HEAD:topics/visible-flex-larger-amplitude/results')
-          gh api "repos/$GITHUB_REPOSITORY/git/trees/$resultdir" --jq '.tree[]|select(.path | startswith("R1495-"))|["R1495_METADATA",.path,.sha,.size]|@tsv'
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16368221709/zip" > file.zip
-          test "$(wc -c <file.zip)" -eq 9151
-          echo "b211c94cd4b341f6381e1409f37558b1fbc79978314016a839b09f435935fe71  file.zip" | sha256sum -c -
-          unzip -p file.zip full_free_complete_disks.json > full_free_complete_disks.json
-          test -s full_free_complete_disks.json
-          python -m py_compile polar_jacobi_free_disk.py
-      - name: Solve all three polar geodesic and physical-normal budgets and audit their three physical metric entries and curvature
-        shell: bash
+          python -m py_compile regular_left_core.py actual_r1511_outer.py
+      - name: Solve twelve smooth left caps and independently propagate the physical matched modes
         env:
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
@@ -82,31 +65,11 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python - <<'PY'
-          import ast,pathlib,hashlib,json
-          todo=["polar_jacobi_free_disk"]
-          manifest={}
-          while todo:
-              m=todo.pop()
-              if m in manifest:continue
-              p=pathlib.Path(m+".py")
-              if not p.is_file():continue
-              b=p.read_bytes();imports=set()
-              for n in ast.walk(ast.parse(b)):
-                  if isinstance(n,ast.ImportFrom) and n.module:imports.add(n.module.partition(".")[0])
-                  if isinstance(n,ast.Import):imports.update(a.name.partition(".")[0] for a in n.names)
-              req=sorted(x for x in imports if pathlib.Path(x+".py").is_file());todo.extend(req)
-              manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
-          print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
-          PY
-          python polar_jacobi_free_disk.py
-
-
-      - name: Preserve all original developed rim frames and scalar audits
+          python regular_left_core.py
+      - name: Preserve complete scalar returns and full matched left fields
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-polar-jacobi-on-free-complete-disks
-          path: |
-            ${{ runner.temp }}/sp-snapshot/full_polar_jacobi_world.json
+          name: sp-regular-left-polar-completion-and-matched-two-modes
+          path: ${{ runner.temp }}/sp-snapshot/left_native
           if-no-files-found: error
