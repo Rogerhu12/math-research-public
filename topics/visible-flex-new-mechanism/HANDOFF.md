@@ -20,6 +20,8 @@
 
 [新极高必要式](results/R940-a-horizontal-sign-on-the-rim-alone-forces-a-diameter-violating-polar-height-on-the-424-positive-disk.md)：若上半口ω_y≥0，4.24需极高差>3.17，超原标窗；实口符号待证。
 
+[反向长端与单极三层](notes/2026-12-10-reversing-the-long-end-and-pricing-the-physical-radial-disk-with-exact-pole-closure.md)：新口ω_y最小−.01938，独立Gram峰新.14345、旧.13078；极闭但焦与尺寸失败，改释全肩与径曲率符号。
+
 ## B global：保留真扫圆腰，改变负径规
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。

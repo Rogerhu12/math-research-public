@@ -426,3 +426,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[正盘角旋转场凸包](results/R940-the-angular-rotation-field-on-a-positive-disk-obeys-a-component-hull-test-and-orders-the-two-mirror-crossings.md)：仅C²下得全向最大原理与条件性法纬单调。
 
 - A：[新极高必要式](results/R940-a-horizontal-sign-on-the-rim-alone-forces-a-diameter-violating-polar-height-on-the-424-positive-disk.md)：若上半口ω_y≥0，4.24需极高差>3.17，超原标窗；实口符号待证。
+
+- A：[反向长端与单极三层](notes/2026-12-10-reversing-the-long-end-and-pricing-the-physical-radial-disk-with-exact-pole-closure.md)：新口ω_y最小−.01938，独立Gram峰新.14345、旧.13078；极闭但焦与尺寸失败，改释全肩与径曲率符号。
