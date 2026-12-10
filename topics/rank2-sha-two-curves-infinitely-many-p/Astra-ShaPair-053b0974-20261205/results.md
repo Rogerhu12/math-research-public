@@ -219,3 +219,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.478.** [A convolution square for every translated reading and its exact Frobenius relation](results/R57-478.md). 精确证明卷积算子在增广零空间满足 H^p−H=L(p)，对每个大 p 均可强迫它可逆且原向量生成 p 维轨道。零坐标的首个非零时刻等于原模符号增广阶。
 
 - **R57.479.** [Full simultaneous integral homology image and exact degree of the weighted modular morphism](results/R57-479.md). 全部分支的同调像就是和为零的整格。加权态射在同调上满射，次数赋值恰为 2v_p(q−1)。至少 q/log q 量级的平移中心在绝大多数平方伸缩下有非零读数。
+
+- **R57.480.** [A fixed auxiliary Hecke norm on the rational lifts and the corresponding trace on symbols](results/R57-480.md). 不同素数的 Hecke 范数在有理函数上精确交换。约化后固定辅助素数的校正来自一个固定有理数的平方。校正一列后，行列式和原二次读数都乘 a_r−2。
