@@ -77,3 +77,5 @@
 - [首个明确压高初球整管与腰端反例](results/R940-the-first-explicit-compressed-initial-sphere-has-a-complete-normal-tube-but-an-incompatible-waist-clock.md)：d780完整C²球D<2.858407602、reach≥.286；但单位腰速对旧硬带产生精确55744/75625谱缺陷，不作固定g₀后继。改接受保护解析硬带度量，旧证和反例均保。
 
 - [40040变量的两次实际世界续步与第三方向的保存](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)：48466367215/art16375823735，半步和八分一步在原固定靶的独网峰为.34316232、.34027921。
+
+- [实际初相度量的885时全谱与首轮零受理](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)，48488461370/art16377216368。终相两极值不动，新的世界锥按实际末标移动直接计价。

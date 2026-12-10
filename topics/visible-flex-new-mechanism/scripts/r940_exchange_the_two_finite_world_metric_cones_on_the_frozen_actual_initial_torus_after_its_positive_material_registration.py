@@ -93,6 +93,23 @@ def inherited(p):
     return B, saved, record, i, [cache_error,tangent_error,second_error]
 
 
+def centered_mark_loss(ticks,centers,radius,marks):
+    """Uniform motion after one common translation, on all exact material witnesses."""
+    def enclosure(v):
+        return arb(v.numerator)/v.denominator
+    locations=[]
+    r2=Fraction(radius)**2
+    positions=[tuple(map(Fraction,c)) for c in centers]
+    for mark in marks:
+        v=[Fraction(0) for _ in range(3)]
+        for c,row in zip(positions,ticks):
+            x=max(Fraction(0),1-d2(mark,c)/r2)**4/DEN
+            for k in range(3):v[k]+=int(row[k])*x
+        locations.append(v)
+    center=[sum(v[k] for v in locations)/len(locations) for k in range(3)]
+    return max(enclosure(sum((v[k]-center[k])**2 for k in range(3))).sqrt().upper() for v in locations)
+
+
 def cone_values(U, D, v, sign):
     a = np.einsum('pi,pij->pj', v, U)
     d = np.einsum('pi,pij->pj', v, D)
@@ -122,7 +139,6 @@ def solve_knot(B,t,centers,radius,blocked,q,b,H,hq,hb,hgrid,H0,A0,gq,gb):
     geom,Gall=signed_rows(B.jets(t,gq),gbank,axes,B.g['fun'],float(B.cap)/10,120)
     G=np.column_stack((Gall[:,:-3],Gall[:,-3:].sum(axis=1)))
     scales=np.r_[np.full(3*n,.005),1.]
-    if t==1:scales[:-1][np.repeat(blocked,3)]=0.
     baselines, _ = eigen_cones(U, np.zeros_like(U)); orig=baselines.max()
     # q = physical control, rho = upper bound for both spectral defects, z = common fraction of the H and area step.
     shape_rows=np.column_stack((G*scales,np.zeros((len(G),2))))
@@ -197,7 +213,7 @@ def main():
         v,a,diagnosis=solve_knot(B,t,centers,radius,blocked,q,b,H,hq,hb,hgrid,P0.H,P0.density.mean(),gq,gb)
         wire.append(np.rint(DEN*v).astype(np.int64));gamma.append(int(np.rint(DEN*a)));stats.append(diagnosis)
     wi,gi=np.asarray(wire),np.asarray(gamma,np.int64)
-    if wi[0].any() or wi[-1,blocked].any() or gi[0] or gi.min()<0 or gi.max()>DEN:
+    if wi[0].any() or gi[0] or gi.min()<0 or gi.max()>DEN:
         raise ArithmeticError('initial tensor or endpoint labels moved')
     np.savez_compressed(o/'finite_world_cone_controls_relative_to_the_fixed_first_metric.npz',clock=clock,ticks=wi,centers=centers,
                         radius=radius,denominator=DEN,registered_prefix=incoming,blocked=blocked,global_gain=gi)
@@ -257,12 +273,13 @@ def main():
                 if costs[i].max()>=1:failed[i]=[float(t),float(costs[i].max())]
     global_loss=(arb(int(gi[-1]))/DEN)*B.global_terminal_bound
     terminal=terminal_budget(wi[-1],centers,radius)+global_loss
-    signed=[[str((arb(v).lower()-h*global_loss/B.cap).lower()) for v in B.endpoint['signed']] for h in gains]
+    mark_loss=(centered_mark_loss(wi[-1],centers,radius,marks)+global_loss).upper()
+    signed=[[str((arb(v).lower()-h*mark_loss/B.cap).lower()) for v in B.endpoint['signed']] for h in gains]
     image=[str((arb(B.endpoint['image'])-g*terminal).lower()) for g in gains]
     final=[i for i in ids if i not in failed and costs[i].max()<1 and arb(image[i])>0 and min(map(arb,signed[i]))>arb(3)/10]
     selected=min(final,key=lambda i:(robust[eligible.index(i)].max(),peaks[eligible.index(i)].max())) if final else 0
     answer=dict(origin=B.bound,initial_world=11,incoming_registration=incoming,old_product=B.oldref.sha,
-        unchanged_Dcap=str(B.cap),signed_bounds=signed,world_image_bounds=image,global_coefficient_range=[int(gi.min()),int(gi.max())],global_terminal_loss=str(global_loss),cache_audit=cache_error,
+        unchanged_Dcap=str(B.cap),signed_bounds=signed,world_image_bounds=image,global_coefficient_range=[int(gi.min()),int(gi.max())],global_terminal_loss=str(global_loss),terminal_signed_mark_loss=str(mark_loss),cache_audit=cache_error,
         control_shape=list(wi.shape),contacts_per_exchange=72,exchange_knot_diagnostics=stats,working=[len(working_times),len(q)],
         gains=gains,working_peaks=work.tolist(),working_old_product=work_old.tolist(),period_times=len(ht),period_and_area=harmonics,
         independently_measured=eligible,independent_grid=[len(tt),len(qq)],fixed_initial_metric_peak=peaks.tolist(),
