@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor**（已证明）：[完整证明](results/R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor.md)。p≡3 mod 8，固定类数一、惰二的原 K。二处三惯、δ 未歧且已见有界指数满三部角时，典范环类与原旋转的正号双平均非零，强制二标乘积特征的 2p 外导子范数 >p^{1/32}。有真极且 ω(p+1) 有界时，正三接触与奇移位外根积 ≫p^{1/64}。
+
+平均定理不限制角阶的不同素因子数。原点应用仍须角指数有界、二处条件与 K 假设。主项使用 Siegel 下界，故非有效。
+
 **R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction**（已证明）：[完整证明](results/R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction.md)。两原理想范数 x²+py²=u²+dv²≤H²，在 y≠0 且 (u,v) 模 p 落任一方向时，H≤p^{1+1/32} 一致只有 Oε(Hp^{−1/16+ε}) 解。由此原四次域部分和中每个方向的非实中央贡献都有幂次节省。
 
 固定 d，允许所有短向量和各向同性方向。未将 y=0 的实主项误计入误差。
