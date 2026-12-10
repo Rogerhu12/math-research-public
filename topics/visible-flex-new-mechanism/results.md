@@ -353,3 +353,5 @@
 - R940 已证明 [光滑双缘](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md) 单盖用固定宽图保留全部材料标与刚窗，极处二次笛卡尔喷与口部两喷可直接同解。
 
 - R940 已证明 [真实标架](results/R940-a-frame-test-in-the-moving-meridian-gauge-recovers-the-whole-position-equations-without-integrating-the-gaussian-curvature.md) 非恒半径的稠密区两联络加横长与整度量等价；平台须另付切向漂移。
+
+- [Six independent world responses in moving convex hulls of the torus](results/R940-real-chords-of-each-torus-section-give-several-hull-preserving-world-directions-and-a-genuinely-variable-induced-initial-metric.md). [The strict directed short-chord certificate](results/R940-four-material-directions-can-obstruct-every-parallel-scale-and-twenty-two-can-obstruct-all-affine-Gauss-deformations-of-one-world.md) bounds the closed affine and Gauss-vector family. [The increasing-coordinate surface](results/R940-independent-increasing-world-coordinates-give-an-exact-linear-full-metric-and-convex-two-sided-normal-bounds-on-a-closed-torus.md) gives an independent physical change.
