@@ -31,7 +31,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。 全曝光/滚动体见本证明引用。
+[同抛物口可动正帽](results/R940-the-thermal-chiral-cap-has-a-thick-family-of-real-support-changes-including-directions-touching-the-whole-parabolic-rim.md)：40个真可行支持体的凸组合再加34个可触及边的真Fourier物控，完整正帽半径>.29440012458、点球半径<1.412675730、P余>.00004708855；显式补偿材图全正且二迹真同。11物步后空间细网12模能[.83046,1.20547]，全Gram[.21742,2.97306]。完整闭g仍欠。
 
 ## C exact jet extension
 

@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同抛物口可动正帽](results/R940-the-thermal-chiral-cap-has-a-thick-family-of-real-support-changes-including-directions-touching-the-whole-parabolic-rim.md)：40个真可行支持体的凸组合再加34个可触及边的真Fourier物控，完整正帽半径>.29440012458、点球半径<1.412675730、P余>.00004708855；显式补偿材图全正且二迹真同。11物步后空间细网12模能[.83046,1.20547]，全Gram[.21742,2.97306]。完整闭g仍欠。
+
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
 
 [真抛物边全圈曝光及完整正帽](results/R940-every-normal-of-the-actual-chiral-parabolic-rim-exposes-one-rolling-center-and-admits-a-complete-thick-smooth-positive-cap.md)：冻结0975d1ef的49,152细胞真近核>.10589375，9,397,248远有序胞全过。保边滚动支撑光滑化给真C²正帽，中心半径<1.41、曲率半径>.29，r=.286正流>.00002；整径g仍欠。显式恒温过渡的一件独立焦1.087不能迁此证。
