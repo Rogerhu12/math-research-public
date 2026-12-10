@@ -1,0 +1,35 @@
+{
+  "inputs": [
+    {
+      "file": "wave/whole-first-wave-4096-2.600.npz",
+      "sha": "36cce3cf521c73e9866477641fcdc50a5ce128b22b9e2664b5b69ca398955bc9",
+      "m": 2.6
+    },
+    {
+      "file": "wave/whole-first-wave-4096-2.260.npz",
+      "sha": "4fa52328e6a2c4171666c24c5ffaa742380fa9bad97141efcce250b51ddbd707",
+      "m": 2.26
+    },
+    {
+      "file": "wave/whole-first-wave-4096-1.890.npz",
+      "sha": "d1553fef4e113d1451c7bb9cd33f84614dbd8a9740f4e075e5898f56335e4c10",
+      "m": 1.89
+    }
+  ],
+  "id": 16421089661,
+  "zip": "44850e7ce93ff70a855b69f9765b921e3a483387226ecef45493e70b006c317d",
+  "C": 0.9878222084760462,
+  "k": 0.2279499202779904,
+  "spans": [
+    0.018,
+    0.063,
+    0.11,
+    0.164,
+    0.22,
+    0.27
+  ],
+  "R": 0.295,
+  "max_step": 0.82,
+  "filter": 0.0012,
+  "stop_at": 1.65
+}
