@@ -3,95 +3,32 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1722,
-      "source": "notes/2026-12-10-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md",
-      "result": "results/R1722-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md",
-      "title": "A fixed Wronskian reads every ordinary cylinder of the original and reference measures",
-      "summary": "固定 Wronskian 给原和参考两行在各层的矩行列式，所有层合计至多 175 个例外，密度一时无例外。"
+      "number": 1735,
+      "source": "notes/2026-12-10-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md",
+      "result": "results/R1735-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md",
+      "title": "The full lower-field Kummer line and integral point norms between primitive layers",
+      "summary": "各本原层在整个低层上的 Kummer 线相同，相邻实际范数是它和低层点群的交，亏损的增长至多二。"
     },
     {
-      "number": 1723,
-      "source": "notes/2026-12-10-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md",
-      "result": "results/R1723-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md",
-      "title": "The exterior height and short independent families of the actual ordinary division readings",
-      "summary": "给出原普通除点读数的外部高度主项及同一外部分母下的短独立族。"
+      "number": 1736,
+      "source": "notes/2026-12-10-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md",
+      "result": "results/R1736-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md",
+      "title": "Eventual units on every wild cylinder after the full trivial tame projection",
+      "summary": "每个固定的充分大普通素数，完整平凡驯投影后，所有充分深野筒的两行质量及一阶行列式均为单位。"
     },
     {
-      "number": 1724,
-      "source": "notes/2026-12-10-transcendence-of-the-marked-first-logarithmic-term-at-every-sufficiently-large-ordinary-prime.md",
-      "result": "results/R1724-transcendence-of-the-marked-first-logarithmic-term-at-every-sufficiently-large-ordinary-prime.md",
-      "title": "Transcendence of the marked first logarithmic term at every sufficiently large ordinary prime",
-      "summary": "每个充分大的普通素数，原标记首个完整对数项超越，仍须控制无穷修正。"
+      "number": 1737,
+      "source": "notes/2026-12-10-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md",
+      "result": "results/R1737-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md",
+      "title": "A test with one tame cyclic direction and a bound on the original exponent",
+      "summary": "用一条驯循环方向逐次检验双导数。独立通过的泛函给出原主部每层维数和整个指数的上界。"
     },
     {
-      "number": 1725,
-      "source": "notes/2026-12-10-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md",
-      "result": "results/R1725-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md",
-      "title": "Independent logarithmic periods at every finite depth of the actual ordinary tangent",
-      "summary": "逐一保留每个原野前缀，在每个有限深度给出独立对数周期及上一射线层比较。"
-    },
-    {
-      "number": 1726,
-      "source": "notes/2026-12-10-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md",
-      "result": "results/R1726-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md",
-      "title": "Gauss sums as equivariant centers of the complete ordinary first-level expansion",
-      "summary": "用实际 Gauss 和选择等变展开中心，保留原普通精度并消去逆元的外素分母。"
-    },
-    {
-      "number": 1727,
-      "source": "notes/2026-12-10-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md",
-      "result": "results/R1727-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md",
-      "title": "Concentration bounds for the true first child digit in ordinary cylinders",
-      "summary": "普通原测度各野层的子数字有统一集中度上界，首层原对数数字也有幂次节省。"
-    },
-    {
-      "number": 1728,
-      "source": "notes/2026-12-10-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md",
-      "result": "results/R1728-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md",
-      "title": "One fixed tensor of Mordell–Weil points for a ring class Robert orbit and its integral augmentation lattice",
-      "summary": "跨素数固定 Robert 点张量，算出整增广格指数及实际导数至通常限制核的精确商。"
-    },
-    {
-      "number": 1729,
-      "source": "notes/2026-12-10-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md",
-      "result": "results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md",
-      "title": "A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension",
-      "summary": "给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。"
-    },
-    {
-      "number": 1730,
-      "source": "notes/2026-12-10-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md",
-      "result": "results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md",
-      "title": "A rational normal curve of actual split Kummer directions in one bicyclic field",
-      "summary": "构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。"
-    },
-    {
-      "number": 1731,
-      "source": "notes/2026-12-10-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md",
-      "result": "results/R1731-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md",
-      "title": "The relative norm primary group in the closed pencil is annihilated by every line norm",
-      "summary": "额外次数为零的双循环域中，相对范数簇整个通常主部被每个方向的范数杀掉。"
-    },
-    {
-      "number": 1732,
-      "source": "notes/2026-12-10-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md",
-      "result": "results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md",
-      "title": "The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil",
-      "summary": "同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。"
-    },
-    {
-      "number": 1733,
-      "source": "notes/2026-12-10-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md",
-      "result": "results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md",
-      "title": "The exact order of the full elementary primary group of the relative norm variety on a closed link",
-      "summary": "每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。"
-    },
-    {
-      "number": 1734,
-      "source": "notes/2026-12-10-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md",
-      "result": "results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md",
-      "title": "Simultaneous elliptic point norms on all but a prescribed set of directions",
-      "summary": "同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。"
+      "number": 1738,
+      "source": "notes/2026-12-10-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md",
+      "result": "results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md",
+      "title": "The exact central-value valuation on the two-inert-prime pencil",
+      "summary": "两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。"
     }
   ]
 }
