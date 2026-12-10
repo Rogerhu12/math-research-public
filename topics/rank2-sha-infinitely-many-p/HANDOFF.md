@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：08f93dafad5d24ffee08d1c97ca32a29954118fb
+最近读过的提交：05c9ad4384438a571d05e1444e25b06dde73d4b9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1624补证：The exact product and the ordinary block law
-
-原加性质量的全乘积是显式单位，原Hankel子式的普通分块在密度一研究素数上同时传递。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
 
 ### R1628：A bounded dual Hermite reading for both study types
 
@@ -99,3 +95,7 @@ Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留
 ### R1636补证：The exact shift of all reduced elementary divisors
 
 有限部分每对长度加一，唯指定直线在有限部分非零时一对不变；两域有限层Selmer群阶之比恰为一或p²。[完整证明](results/R1636-prescribed-capitulation-and-the-exact-selmer-trace.md)。
+
+### R1632补证：The full Galois group and the old cubic markings
+
+第七Toda除子的全单项群与原三次标记独立，得到每种旧标记下的同时单根分布。[完整证明](results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md)。
