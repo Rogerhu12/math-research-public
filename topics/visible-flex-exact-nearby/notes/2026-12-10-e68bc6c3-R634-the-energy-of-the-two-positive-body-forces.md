@@ -37,3 +37,33 @@ $$
 Use $x=400$ through order 354, and $x=T/1065$ on its full orthogonal complement. For the radial derivative first project the drift square and $c z_\theta$, bounding the latter by $3.14T$; only the radial ground slope commutes with angular projection. The cutoff derivative is included in $C_0$. No extension at the polar cut is needed for the already proved annular flat dual on free cut values. From the full source use low/high flat prices $(7.56\,10^{-10},3.446\,10^{-8})$ for $E$, and $(1.086\,10^{-9},3.413\,10^{-8})$ for $R$. The raw low price follows by subtracting the compact correction with its own dual bound $3.295397\,10^{-10}+4.5707\,10^{-14}$. The two $H(x)$ prices are below 700.499 and 65.606 on the southern side, and 1682.157 and 429.854 on the northern side. Add the actual inner body and the two exterior projection prices. The two disjoint complete positive components then combine in quadrature.
 
 Run the [directed computation](r508_physical_material_integral/r634_ground_energy_of_the_positive_body.mjs) with Node and arguments `full-material-coefficient-budgets.json.gz specified-response-all-eight-slots.json`. Their SHA256 identities are respectively `fa010596c75d6e4fb28e862ee9626a988d7e102b8807f6bfd4534ed38d022bec` and `d7c752bb33a6af11198b558fc1993a228d363768e218bac2d058c57633f33f6e`. These are the original 4119 geometry elements and the eight real slots of the same specified response.
+
+## The two physical turning pressures of the forced solution
+
+Write $n=3j$ on the physical circle at the current turn. The resulting weak conormal is in $H^{-1/3}$, with dual height norm $\sum_j(1+n^2)^{1/3}|g_j|^2$ under the square root. For enhanced forcing its full norms are below **.000917465** on the south and **.000590049** on the north. For raw forcing the bounds are **.000926488** and **.000599733**. The phase, gauges and matching of the two pressures to the negative component use their original coordinates and equations.
+
+Here $j$ in the Jacobian denotes the drift derivative, distinct from the Fourier index. Launch the moving drift at the actual physical foot so $j=\Theta_x=1$ at the turn. Up to $L=.005999$ insert the linear tents $\mathcal T g=\sum_j(1-t/L_j)_+g_je^{inx}$ with $L_j=L/(1+n^2)^{1/3}$. Take finite sums first and extend by continuity. Their height, time-derivative and $\sqrt t\,\partial_x$ norms cost $\sqrt{L/3},1/\sqrt L,L/\sqrt{12}$. No radial interface term occurs at a tent corner in the weak form. With $u$ the actual zero-turn forced solution, its physical conormal on $g$, up to the outward orientation, is
+$$
+ B(u,\mathcal T g)-\int f\,\mathcal T g\,d\tau\,d\theta/(2\pi).
+$$
+The complete cap and the free outer-cut conditions are part of $B$. The test vanishes before the outer cut. Each body term costs at most $\sum_i h_i(1-t_{i,\min}/L)_+\sqrt{j_{\max}}\,f_{i,\max}$, restricting to intersecting cells and using $h_i\le L$. Indeed all the tent factors have modulus at most $(1-t/L)_+$. The enhanced direct terms are below .000036776 and .000011501.
+
+In the drift chart the principal terms are $A u_t T_t+kD u_xT_x$, where $k\le80t,\ D<22$. Use the preceding density formula with $Q_0\le w^* C_*/\sqrt{W_*}$, $C_*=2.89,1.41$, and $w_*\le w\le w^*$ with $(.994,1.013),(1.57,1.612)$. It gives
+$$
+ A_+\le\min(49,Q_0 e^{18L}/(w_*W_*)),\quad
+ A_-^{-1}\le\min(151,w^*7.29\sqrt{7.29}e^{18L}/(.47w_*)),\quad
+ j_{\max}\le Q_0 e^{18L}\sqrt{7.29}/(.47w_*).
+$$
+The zero-turn radial square bounds $\|u\|_2,\|u_t\|_2,\|u/\sqrt t\|_2$ on this tent by $U_0=L e^{|\zeta|L}/\sqrt{2 A_-}$, $U_t=1/\sqrt{A_-}+|\zeta|U_0$ and $U_b=\sqrt{L/A_-}e^{|\zeta|L}$ times $\sqrt{D(u)}$. Apply Cauchy–Schwarz to both principal squares together after writing $u_t=(u_t-\zeta u)+\zeta u$. The symmetric form costs
+$$
+ \sqrt{A_+/L+22(80)L^2/12}
+   + A_+|\zeta|U_0/\sqrt L+3000 U_0\sqrt{L/3}
+$$
+times the test norm and $\sqrt{D(u)}$. This uses the complete transformed potential bound 3000.
+
+For $|\kappa|\le3\,10^{-14}$ the two coefficients of the first-order term acting on $u_t,u_x$, before multiplication by $\kappa$, have norms at most $335(400)$ and $b_1=100003000$. The latter bound includes $400|M/C|$ on the same drift strip. At physical input width .000021 the continued drift exists on $R_x=.000021/400$; Cauchy gives $\|(b_x)_x\|_\infty\le b_1/R_x$ for the coefficient $b_x$ of $u_x$. Integrating this term by parts in the periodic angle yields the additional bound
+$$
+ |\kappa|\big[335(400)U_t\sqrt{L/3}+b_1 U_b L/\sqrt{12}
+       +(b_1/R_x)U_0\sqrt{L/3}\big].
+$$
+In particular the zero-turn Hardy factor is taken on $u$ rather than on the tent with prescribed height. The symmetric and first-order terms together cost less than 39.64380 south and 20.69783 north. Multiplying by the respective actual body solution bounds, and adding the two direct tent prices separately, proves the conormal bounds.

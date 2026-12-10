@@ -111,6 +111,28 @@ const out=Array.from({length:2},()=>({raw:Z,enhanced:Z,k:Z,count:0}));
  if(!bestEnhanced||e[1]<bestEnhanced.cost[1])bestEnhanced={cost:e,thick,inner:top(innerE),rad:top(rad),theta:top(theta),low:top(lowFlat),high:top(highFlat)};
  if(!bestRaw||r[1]<bestRaw.cost[1])bestRaw={cost:r,thick,inner:top(inner)};
  }
- return {side:w?'north':'south',cells:gx.count,rawMassOnly:top(sqrt(gx.raw)),enhancedMassOnly:top(sqrt(gx.enhanced)),cutoff:{...bestEnhanced,cost:top(bestEnhanced.cost)},raw:{...bestRaw,cost:top(bestRaw.cost)},scaleCorrection:top(sqrt(gx.k))};
+ const conormal=[];
+ for(const width of ['.001','.002','.003','.004','.005','.005999']){
+  const l=I(width),gp1=D(U,sqrt(l)),gp2=D(l,sqrt(I(12))),gvalue=sqrt(D(l,3));
+  const C0=I(w?'1.41':'2.89'),wLow=I(w?'1.57':'.994'),wMax=I(w?'1.612':'1.013');
+  const Q0=D(M(wMax,C0),sqrt(W)),jmax=D(M(Q0,exp(M(18,l)),sqrt(I('7.29'))),M(wLow,'.47'));
+  const Amax=min(I(49),D(M(Q0,exp(M(18,l))),M(wLow,W)));
+  const Az=min(I(151),D(M(wMax,'7.29',sqrt(I('7.29')),exp(M(18,l))),M(wLow,'.47')));
+  const Uz=M(l,exp(M(zeta,l)),sqrt(D(Az,2))),Ut=S(sqrt(Az),M(zeta,Uz));
+  const Hu=M(sqrt(M(l,Az)),exp(M(zeta,l)));
+  const symmetric=S(sqrt(S(D(Amax,l),M(22,80,sq(gp2)))),M(Amax,zeta,Uz,gp1),M(3000,Uz,gvalue));
+  const c1=I('100003000'),cTheta=D(c1,D('.000021',400));
+  const kappa=M('3e-14',S(M(335,400,Ut,gvalue),M(c1,Hu,gp2),M(cTheta,Uz,gvalue)));
+  let fe=Z,fr=Z;
+  for(const q of near[w]){
+   if(q.lowerT[0]>=l[1])continue;
+   const h=min(q.dtPos,l),weight=M(h,sub(U,D(q.lowerT,l)),sqrt(jmax));
+   fe=S(fe,M(weight,q.en));fr=S(fr,M(weight,q.raw));
+  }
+  conormal.push({width,energyToPort:top(S(symmetric,kappa)),driftJac:top(jmax),directE:top(fe),
+   enhanced:top(S(fe,M(S(symmetric,kappa),D(bestEnhanced.cost,'.87')))),
+   raw:top(S(fr,M(S(symmetric,kappa),D(bestRaw.cost,'.87'))))});
+ }
+ return {side:w?'north':'south',cells:gx.count,conormal,rawMassOnly:top(sqrt(gx.raw)),enhancedMassOnly:top(sqrt(gx.enhanced)),cutoff:{...bestEnhanced,cost:top(bestEnhanced.cost)},raw:{...bestRaw,cost:top(bestRaw.cost)},scaleCorrection:top(sqrt(gx.k))};
  });
 console.log(JSON.stringify({curvature:strength,positive:estimates}));
