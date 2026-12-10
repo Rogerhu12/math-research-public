@@ -249,3 +249,5 @@
 - R940 已证明：[Recover all fifteen signed areas from one positive interior weight](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)。
 - R940 已证明：[The prescribed macro waist starts in debt: an exact running test through the saddle](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)。
 - R940 已证明：[The rolling ball consumes the apparent surplus of the terminal polar area](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)。
+
+- R940 已证明：[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
