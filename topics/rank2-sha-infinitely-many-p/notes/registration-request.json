@@ -3,14 +3,6 @@
   "reviewed_commit": "fdc98a42ea88b3381efe3eea918fd5a62af9fb95",
   "supplements": [
     {
-      "number": 1566,
-      "source": "notes/2026-12-10-the-reference-normal-basis-and-the-original-numerator-in-the-first-anticyclotomic-field.md",
-      "source_blob": "485200d7b078a742779fd5a4f0c13acfed585569",
-      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
-      "title": "The true reference normal basis and the integral index of the first anticyclotomic numerator",
-      "summary": "真CM Galois等变的刚化纤维给首层XB的正规整基；原XC的零迹群环余商恰为πOζ/F(π)Oζ，长度n−1，且v_D(XC)=pq+s+2。完整有限层指数并未排除XC全零或原中央一导零。"
-    },
-    {
       "number": 1567,
       "source": "notes/2026-12-10-the-unary-square-on-the-split-division-grid-and-the-compact-projection-of-a-split-prime-return.md",
       "source_blob": "eb1b512d47315889fadcd94511fbb0e473b4e4da",
@@ -33,6 +25,14 @@
       "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
       "title": "The complete primitive graph expansion and a genuine nonzero compensated old branch",
       "summary": "全p+1个norm-p isogeny graphs保各自Teich位移和unitary Weil算子。补偿单graph精确为2p/90倍2025项旧值；由原C的E[5]零点和degree90证明一条固定B旧translate在正密度Gaussian ray上该单项非零。全和其余p项尚可抵消，未推出primitive或中央非零。"
+    },
+    {
+      "number": 1567,
+      "source": "notes/2026-12-10-two-ordinary-taylor-coefficients-of-the-native-unary-section-and-a-test-with-denominators-prime-to-the-study-prime.md",
+      "source_blob": "86ba01981b7defdc09497726c48ca4a9a881eb0b",
+      "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
+      "title": "Two genuine ordinary Taylor coefficients and a finite-field nonvanishing test",
+      "summary": "原正权p−1、2p−2的完整factorial/Igusa/Euler比较消去唯一首位p分母，得到只用Fp算术的固定卷积y_p。原usual无限迫y_p=0；固定完全分裂ray上(y_p+d_kx_p)²=4d_k²x_p²，故y非零等价首测试恰价一。仍未证明无穷p的y非零，不把有限测试必要条件变成全等价。"
     }
   ],
   "entries": []
