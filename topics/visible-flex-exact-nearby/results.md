@@ -269,3 +269,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真实翼的整经线与任意小面积例外集](results/R634-ellipticity-on-all-meridians-and-outside-arbitrarily-small-physical-area.md)，能在所有镜线邻域保正并插入有限真实开片，对称部分失正的面积任意小。
 
 - **已证明** [R634 原领固定的迹变分和完整伴随条件](results/R634-the-area-preserving-variation-of-the-two-actual-closed-collars.md)，负迹积分的梯度正是法向旋度，驻点恰好给空间浸入；正定时奇对称 Dirichlet 逆存在。
+
+- **已证明** [R634 两整盘规定真实法向区域的延拓](results/R634-continuation-of-the-prescribed-normal-regions-of-both-physical-disks.md)，从旋转盘出发局部可逆，全程斜角<1.24，若未达实际目标则最大主曲率必逃离所有有限界。

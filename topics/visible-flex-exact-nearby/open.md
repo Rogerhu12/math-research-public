@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两整盘规定真实法向区域的延拓](results/R634-continuation-of-the-prescribed-normal-regions-of-both-physical-disks.md)需控制两个边界速度，并在终点恢复来向对应。
+
 [原领固定的迹变分和完整伴随条件](results/R634-the-area-preserving-variation-of-the-two-actual-closed-collars.md)固定整领要求全部伴随矩，未证存在驻点。
 
 [两真实翼的整经线与任意小面积例外集](results/R634-ellipticity-on-all-meridians-and-outside-arbitrarily-small-physical-area.md)缺例外区域导数控制，不能据此断言旋度消失。

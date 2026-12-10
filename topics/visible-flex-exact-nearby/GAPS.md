@@ -195,3 +195,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [两真实翼的整经线与任意小面积例外集](results/R634-ellipticity-on-all-meridians-and-outside-arbitrarily-small-physical-area.md)缺例外区域导数控制，不能据此断言旋度消失。
 
 [原领固定的迹变分和完整伴随条件](results/R634-the-area-preserving-variation-of-the-two-actual-closed-collars.md)固定整领要求全部伴随矩，未证存在驻点。
+
+[两整盘规定真实法向区域的延拓](results/R634-continuation-of-the-prescribed-normal-regions-of-both-physical-disks.md)需控制两个边界速度，并在终点恢复来向对应。
