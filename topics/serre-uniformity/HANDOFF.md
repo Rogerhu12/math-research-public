@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7cb4adf66ef86837b5b6a14046d4e4866a245b0f。
+最近读过 README 的提交：4cbe0c6fb80f7f2291a5f43fc1d1521c7dd4cc10。
 
 ## 近期已证明
+
+- **R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts**（已证明）：[完整证明](results/R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts.md)。前述非消失允许任意实际惰二 K 及角指数 ≤exp(A log p/(loglog p)²)。二处三惯、δ 未歧、p≡3 mod 8，已见满二三部角时，外正非三支撑与奇极根积 ≫p^{1/64}。全部正奇阶 1728 接触恰抵消。有真极且 ω(p+1) 有界时自动有该角。
 
 - **R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor**（已证明）：[完整证明](results/R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor.md)。p≡3 mod 8，固定类数一、惰二的原 K。二处三惯、δ 未歧且已见有界指数满三部角时，典范环类与原旋转的正号双平均非零，强制二标乘积特征的 2p 外导子范数 >p^{1/32}。有真极且 ω(p+1) 有界时，正三接触与奇移位外根积 ≫p^{1/64}。
 
@@ -24,10 +26,8 @@
 
 - **R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime**（已证明）：[完整证明](results/R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime.md)。二标符号扭中，真极点激活每个奇部非平凡的主系列惯性提升。实际 K 在 q≥5 歧时，高斯分支激活每个指定剩余诱导对的全部相容提升，含整 J。两接触并存、p≡3 mod 4 且原二标号在 p 分歧时，根号互补，含 p+1 为二幂。
 
-- **R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine**（已证明）：[完整证明](results/R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine.md)。高斯域且 U=1，原二标三次扩张在 2 分歧当且仅当 v₂J=9。此前用类数的有效上界只在虚二标符号且 v₂J=9 时需要，其余输入均有有效三循环 r≪√D。
-
 ## 当前缺口和工作文件
 
-利用小素数欧拉乘积的正性而非对最多有限个角逐个下界，允许原 K、角指数同时增长，并确定能保留的外导子幂次。
+将原域中同一指定模形式的受限角、同一三次子扩张上的点和根号合并，寻找允许无界 ω(p+1) 的本原角替代。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
