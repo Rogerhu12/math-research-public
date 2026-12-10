@@ -145,13 +145,13 @@ class CommonLengths:
     def actual(self,y,v):
         T=self.tangents(y,v);return T@T.swapaxes(-1,-2),None
 class Paths(bank.Graph):
-    def __init__(self,W,data):
+    def __init__(self,W,data,order=12):
         self.W=W;p=data['coord'];edges=data['edges'];e=edges[np.all(edges>0,axis=1)]
-        self.e=e-1;self.i,self.j=self.e.T;self.L=bank.lengths(CommonLengths(W.base),p,e,12)
+        self.e=e-1;self.i,self.j=self.e.T;self.L=bank.lengths(CommonLengths(W.base),p,e,order)
         z=p[1:];self.y=np.maximum(0.,1.-np.sum(z*z,axis=1));self.y[self.y<1e-12]=0.
         self.v=np.arctan2(z[:,1],z[:,0])/TAU;self.pts={}
         zz,_=self.native(0.);self.lower=2*bank.RNEW*np.sin(np.minimum(np.pi/2,bank.mag(zz[self.i]-zz[self.j])/(2*bank.RNEW)))
-def turn_profile(W,rim,indices,theta,alpha,length_ratio):
+def turn_profile(W,rim,indices,theta,alpha,length_ratio,material_angles=None):
     from scipy.optimize import linprog
     from scipy.special import comb
     from scipy.integrate import simpson
@@ -169,8 +169,8 @@ def turn_profile(W,rim,indices,theta,alpha,length_ratio):
         if np.any(lo>hi) or np.any(active&(abs(d)<=1e-14)&(y>2e-13)):return None
         high=np.maximum(abs(lo),abs(hi));low=np.maximum(0.,np.maximum(lo,-hi))
         return 2*np.arccos(np.clip(high,-1.,1.)),2*np.arccos(np.clip(low,-1.,1.))
-    m=1+int(indices.max());u=TAU*np.arange(m)/m;uz=rim.rim(u,1.);un=np.angle(-1j*uz[:,1]);phi,_=basis_control(un)
-    i,j=indices.T;sign=np.where((j-i)%m<=m//2,1.,-1.)
+    m=1+int(indices.max());u=TAU*np.arange(m)/m if material_angles is None else np.asarray(material_angles);uz=rim.rim(u,1.);un=np.angle(-1j*uz[:,1]);phi,_=basis_control(un)
+    i,j=indices.T;sign=np.where(((u[j]-u[i])%TAU)<=np.pi+2e-13,1.,-1.)
     B=(phi[j]-phi[i])*sign[:,None];grid=np.linspace(0.,TAU,2053)
     # rho_t(theta)=(1-t)*rho_0(theta)+t*rho_1(theta) at each old normal angle.
     # The exact all-time radius inequality reduces to the two endpoint inequalities in theta.
@@ -184,6 +184,8 @@ def turn_profile(W,rim,indices,theta,alpha,length_ratio):
                     bounds=[(0.,.035)]*B.shape[1],method='highs')
         return sol.x if sol.success else None
     lo=0.;hi=1.25;coef=solve(hi)
+    while coef is None and hi<10.:
+        lo=hi;hi*=2.;coef=solve(hi)
     if coef is None:return dict(feasible=False,upper=hi)
     for _ in range(20):
         mid=(lo+hi)/2;c=solve(mid)
@@ -316,7 +318,7 @@ def phase_frame_bounds(W,rim,graph,data):
                         both_spin_lifts_excluded_by_length=int(np.sum(~np.isfinite(bend))),closed_great_circle=float(np.max(np.maximum(theta,added)/lim)),spinor_bound=float(np.max(bridge/lim)),
                         largest_addition=float((req[kk]-theta[kk])/lim[kk]),pair=I[ii].tolist(),pair_with_largest_addition=I[kk].tolist(),
                         length=float(graph.L[ids[ii]]),alpha=float(a[ii]),theta=float(theta[ii])))
-    new_waist=turn_profile(W,rim,idx,theta,a,lim)
+    new_waist=turn_profile(W,rim,idx,theta,a,lim,u)
     return dict(paths=len(I),material_waist_vertex_indices=idx.tolist(),initial_parallel_angles=w.tolist(),initial_path_length_over_radius=lim.tolist(),terminal_normal_angles=theta.tolist(),new_curvature_profile=new_waist,length_difference_collocation_and_independent_Gauss=float(max(abs(rawlength-graph.L[ids]))),normal_closure_vertical=err,normal_mesh_jump=jump,angle_difference_two_meshes=float(max(abs(np.angle(np.exp(1j*(w-w0)))))),
                 sampled_rows=out,scope='necessary for exact fixed g; no claim of a directed numerical bound or of connection stability at one ppm')
 def linecheck(W,rim,t,co):

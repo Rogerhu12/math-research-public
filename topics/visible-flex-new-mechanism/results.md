@@ -238,3 +238,5 @@
 - [任三维世界位移的有限焦距与双足凸约束](results/R940-projecting-on-the-original-tangent-plane-gives-finite-convex-curvature-and-two-point-tests-for-an-arbitrary-world-displacement.md)。
 - [The full two-sided metric window for one free spatial height](results/R940-the-two-sided-metric-window-for-one-spatial-height-has-an-explicit-support-and-a-global-path-test.md) gives the exact oriented support on every active eigenline branch, a global fixed-boundary Lipschitz criterion, and a construction using both directed path potentials on a changed waist cap.
 - [The joint normal and material-frame bound along a marked route](results/R940-the-initial-parallel-frame-and-the-terminal-waist-normals-give-a-joint-length-test-on-every-marked-material-route.md) uses the initial Gauss path, the terminal waist normals and the fixed material conormal to bound length under a curvature cap.
+
+- [Five registered space-time world corrections and the remaining full tensor and chord gaps](results/R940-five-registered-space-time-world-corrections-lower-the-sampled-focal-peak-of-the-macro-waist-cap-while-the-full-tensor-and-chords-remain-separated.md).
