@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1804（Almost all horizontal terms are nonzero even inside one fixed tame weight and one common conductor）**。固定同一驯权和任意固定下降前缀，延伸到同一高素幂导子后的水平偶部非零比例下极限至少为一减去 O(1/p)。[完整证明](results/R1804-almost-all-horizontal-terms-are-nonzero-even-inside-one-fixed-tame-weight-and-one-common-conductor.md)。
+
 - **R1803（The even horizontal logarithm as a harmonic ternary theta weight and its full affine line of values）**。水平对数的偶部有真正三元调和二次权，在旧微分非零处沿一条仿射线可取遍剩余域所有值。[完整证明](results/R1803-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md)。
 
 - **R1802（A large prime-order one-sided orbit with simultaneous central nonvanishing and a bound for its integral order）**。正下对数密度的研究素数各有幂次多条实际单侧导子，整个素数阶轨道非零，原首个非零二项式矩的序号小于 3(p−1)/8，混合恒等列为单位。[完整证明](results/R1802-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)。

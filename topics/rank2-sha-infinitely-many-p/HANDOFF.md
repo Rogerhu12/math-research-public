@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：49c9c014359d00e32e15677336bb8ec61279f55a
+最近读过的提交：7272cbb643904cf0553851ff575040c323570be6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1799：The full six-dimensional wild quotient at every single label of one prime conductor
-
-原微分非零的每个有理起点，即使限制在单个指定标记，单一素导子的真实返回线仍张成完整六维野商。须在原定系数的全和上证明非消失。[完整证明](results/R1799-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md)。
-
 ### R1800：Separate integral cusp tests for every ordered pair of old CM characters at one Bianchi level
 
 同一固定 Bianchi 层的尖点环能单独抽取每对有序旧 CM 角色的周期，包括原 225 分量，给出整截面和准确的系数域。[完整证明](results/R1800-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md)。
@@ -44,3 +40,7 @@
 ### R1803：The even horizontal logarithm as a harmonic ternary theta weight and its full affine line of values
 
 水平对数的偶部有真正三元调和二次权，在旧微分非零处沿一条仿射线可取遍剩余域所有值。[完整证明](results/R1803-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md)。
+
+### R1804：Almost all horizontal terms are nonzero even inside one fixed tame weight and one common conductor
+
+固定同一驯权和任意固定下降前缀，延伸到同一高素幂导子后的水平偶部非零比例下极限至少为一减去 O(1/p)。[完整证明](results/R1804-almost-all-horizontal-terms-are-nonzero-even-inside-one-fixed-tame-weight-and-one-common-conductor.md)。
