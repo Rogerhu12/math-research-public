@@ -122,3 +122,8 @@ The [R1586 supplement](results/R1586-supplement-one-closed-thick-movie-with-the-
 [R1618](results/R1618-the-complete-cosine-polar-cap-movie-has-reach-greater-than-04081.md) proves individual whole-disk reach $>.4081$ throughout the true $X=4$ cosine cap movie, $>.3488$ on the entire two-parameter disk and $>.3908$ on its full-amplitude rotation to a nonplanar diagonal rim. [Physical bounds on both offset supports](notes/2026-12-10-r1618-true-polar-affine-supports-and-offsets.md) give all-time one-sided tests for exterior annulus points. Matching a connected exterior at the fixed full metric and checking its own curvature and remaining global contacts are open.
 
 [R1622](results/R1622-finite-work-transmitted-by-the-true-polar-disks-and-their-adjoining-thick-collar.md) bounds the finite boundary work of any two true R1600 caps at $X=4$ by $.0047|\Delta(a,b)|^2<W<1.51|\Delta(a,b)|^2$. The target reach forces positive projection of any attached true annulus to $x=3.375$, so the same finite work increases on moving towards the waist. [The complete inner-latitude tests](notes/2026-12-10-r1622-finite-polar-work-and-inner-latitude-tests.md) isolate the R1619 equation error just inside $x=4$. Changing to $x=3.5$ and resolving the full nonlinear disk still leaves a nonzero normal mismatch with each changed Cartesian annulus.
+
+
+### 内切口的真实极帽与未接全带
+
+[R1626](results/R1626-a-full-fourier-neighborhood-of-isometric-polar-caps-at-the-inner-latitude.md) 已在同一 R1600 的 $x\ge3.5$ 整帽兑现全傅里叶边高邻域，含九个实际原始边词的凸包。九次真正整帽法向反馈与外带笛卡尔联合后，终端最佳三 Gram 仍约 $.00092112$。六次整带径深从帽实际重算的二阶数据发展后，最佳终端三 Gram 约 $.0308164$。[源与原预算](notes/2026-12-10-r1626-whole-polar-cap-dirichlet-response.md)。目标是合上自由真边的全部法向、腰镜和同一固定度量，继而核全时闭体法管与固定物理输入加密。
