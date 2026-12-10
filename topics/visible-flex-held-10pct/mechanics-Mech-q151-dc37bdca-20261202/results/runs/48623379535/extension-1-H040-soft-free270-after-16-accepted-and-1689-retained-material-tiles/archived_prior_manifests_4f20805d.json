@@ -1,0 +1,8 @@
+{
+  "source_commit": "bffd9ccbeeab6254611800b28a90f762296c6fad",
+  "retained_current_manifest": "results/runs/48623379535/extension-1-H040-soft-free270-after-16-accepted-and-1689-retained-material-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3705,
+  "tracked_directory_before_bytes": 198232465,
+  "registry_sha256": "937197505b348cec352e5e070c26b2c98fad449abb3494853c999b3af84a94c3"
+}
