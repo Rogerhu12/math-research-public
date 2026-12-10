@@ -379,3 +379,5 @@
 2026-12-10 12:01:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596。任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 12:01:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 12:43:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1595补证：Exact order of the finite companion at the first nontorsion argument。惯性研究素数的权二伴随群整长度等于原有符号理想在ρ处的赋值2+2v_pΔ(y*)，参考群零固定局部格。
