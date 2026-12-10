@@ -102,3 +102,6 @@
 - [带权共度量肩带及其非平行平直出口](results/R940-an-exact-weighted-transfer-carries-the-whole-clipped-rim-to-a-flat-material-exit-with-nonparallel-rulings.md)：实际全截弧含曲率零点、分段及平翼；权重消去退化，正宽新带精确共g并接真正欧氏出口。混曲率一阶抵消、三阶全相非零；未付全局回程。
 
 - [整轴共同曲率密度及真实边形的反向发展门](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)；Beta单位置负带独验964ppm。
+
+- [晚段满增益真物](results/R940-an-accepted-compact-late-physical-change-reduces-the-certified-marked-periods-of-the-fourth-torus-prefix.md)：328/0完整标记H比由>1.12876729降至<1.11592667，保持首尾与同靶有限谱上界。
+- [任意条件数仿射与奇Gauss支撑](results/R940-anisotropic-affine-world-changes-and-odd-normal-supports-preserve-a-global-separation-of-all-opposite-normal-sheets.md)：所有反向法足的弦保持仿射像；两符号主半径线性窗补全局法管的非局部部分。
