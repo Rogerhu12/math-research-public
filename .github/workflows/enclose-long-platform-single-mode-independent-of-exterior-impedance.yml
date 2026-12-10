@@ -1,8 +1,8 @@
-name: Join the integrated hard field and a single periodic physical boundary to the entire positive cap
+name: Fill the positive Gauss domain from its moving contact center and an ordered physical clock
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-join-one-continuous-curve-to-the-positive-cap-and-price-its-full-material-gram.json
+      - topics/visible-flex-new-mechanism/computations/20261210-fill-the-chiral-gauss-domain-from-its-true-moving-contact-and-ordered-material-chart.json
 permissions:
   contents: read
   actions: read
@@ -26,9 +26,10 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_chiral_gauss_domain_from_its_moving_spherical_contact_point_and_an_ordered_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/computations/20261210-join-one-continuous-curve-to-the-positive-cap-and-price-its-full-material-gram.json
+            /topics/visible-flex-new-mechanism/computations/20261210-fill-the-chiral-gauss-domain-from-its-true-moving-contact-and-ordered-material-chart.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -58,9 +59,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric.py topics/visible-flex-new-mechanism/computations/20261210-join-one-continuous-curve-to-the-positive-cap-and-price-its-full-material-gram.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_chiral_gauss_domain_from_its_moving_spherical_contact_point_and_an_ordered_material_chart.py topics/visible-flex-new-mechanism/computations/20261210-fill-the-chiral-gauss-domain-from-its-true-moving-contact-and-ordered-material-chart.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-single-curve-whole-positive-cap-full-material-gram
+          name: actual-moving-contact-whole-positive-cap-and-ordered-material-clock
           path: report/
