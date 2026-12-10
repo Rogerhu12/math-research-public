@@ -21,3 +21,18 @@ On the same 439-time, 9,724-registered-site comparison the lower/upper errors ch
 The terminal signed witnesses for this specific profile exceed $.30087562D_0$ and $.56906821D_0$. The absolute unmarked distance exceeds $.10882496$. These endpoint bounds use the true positive endpoint scale, the signed offset magnitude, and the initial diameter lower bound $2.58503851148$. The continuous-time reach of the moved surface and convergence to one fixed metric remain open.
 
 The input is the stored radius direction and the control net from native run 48587755943, artifact 16434973578, ZIP SHA-256 `f2605d420b990ed7e803c7a9fda270ce263f7458c80cfd5d5b4ce631328907cd`. The control net member is `the_equal_area_parallel_time_profiles_and_their_actual_selected_controls.npz`, profile 5, denominator $2^{42}$. The driver binds the prior physical surface, material map and endpoint witnesses. [Radius and material correction](../scripts/r940_price_the_saved_full_tensor_radius_steps_at_the_missing_material_and_two_normal_witnesses_before_fitting_the_parallel_profile.py) · [Signed profile](../scripts/r940_jointly_choose_the_equal_area_parallel_offsets_and_positive_scales_of_the_returned_full_radius_torus_against_its_induced_metric.py).
+
+### Two physical continuations with the initial induced metric held fixed
+
+Both continuations start at the same physical signed parallel torus and preserve its initial surface. Their diameter bound is $D_0<2.586415029$. The signed amplitude columns are fractions of $D_0$ and the unmarked lower bounds are absolute lengths.
+
+| World deformation | Independent times / material sites | Registered maximum before and after | Largest checked focal ratio | Ordinary / opposite foot ratios | Signed material lower bounds | Unmarked lower bound |
+|---|---:|---:|---:|---:|---:|---:|
+| Seven compact ambient fields | 497 / 8,412 | .88754086 → .88275157 | .99736286 | .98450587 / .98459031 | .30000114970 / .56819373891 | .10656440333 |
+| Global affine field | 445 / 10,088 | .88754086 → .88618030 | .99751693 | .98657760 / .99114386 | .30043848462 / .56851476359 | .10765608752 |
+
+The compact field also reduces the lower-side deficit from $.50426307$ to $.50408811$. Its three independent world-derivative checks differ by at most $6.27\times10^{-11}$. The 2,925 physical sites carrying the chord checks use a different chart from the registered sites. Their apparent upper tensor price $.90873990$ therefore cannot be combined with the registered tensor maximum. The two physical fields have distinct terminal images and distinct motion bounds.
+
+The affine field raises the lower-side deficit from $.50426307$ to $.50464718$. Its marked-period discrepancy decreases from $.13606184$ to $.13442147$, while its logarithmic area discrepancy increases from $.00087694$ to $.01201806$. The smallest measured singular value of its six-integral response is $5.1378\times 10^{-6}$; the corresponding estimated target radius is only $7.14\times10^{-14}$. Neither rank measured at finitely many times nor these finite geometric checks prove an entire-time correction or a tube. The three affine derivative checks differ by at most $5.43\times10^{-11}$.
+
+The coefficients defining the compact world are in artifact 16436704718 of run 48609697211, ZIP SHA-256 `2d86ceb52d80f9f8c851f1e3916613eec3889095dfad3aec6d45a56bf592de87`. The affine controls are in artifact 16438143879 of run 48609626422, ZIP SHA-256 `c82adf7c95a0adaf3b994205b1f45b07f9c33f9ddb1a14fdc34e6f3604061dc5`.
