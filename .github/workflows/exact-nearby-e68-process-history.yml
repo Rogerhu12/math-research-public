@@ -13,9 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - name: Sparse pull and locate exact old run parameters
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Sparse pull and both rule comparisons
         run: |
           set -euo pipefail
           git clone --depth 24 --no-checkout --filter=blob:none --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" work
@@ -49,20 +47,20 @@ jobs:
           links={f for f,v in a.items() if v[0]=='120000'}
           for f in links:
               assert f.is_file() and f.resolve().is_relative_to(root.resolve()),f
-          folder=root/'notes/2026-12-06-e68bc6c3-matching-full-sides'
-          candidates=sorted(folder.glob('edge-job-*.json'))
-          import os
-          jobs={}
-          def api(arg):
-              return json.loads(sp.check_output(['gh','api','repos/'+os.getenv('GITHUB_REPOSITORY')+arg]))
-          for f in candidates:
-              data=json.loads(f.read_text())
-              d=data if isinstance(data,list) else data['halves']
-              if not d or 'side' not in d[0]: continue
-              job=int(f.stem.split('-')[-1])
-              if job not in jobs:
-                  run=data['run'] if isinstance(data,dict) and data.get('run') else api('/actions/jobs/'+str(job))['run_id']
-                  for j in api('/actions/runs/'+str(run)+'/jobs?per_page=100')['jobs']:
-                      jobs[j['id']]=(run,j['head_sha'],j['name'])
-              print('input',job,*jobs[job],d[0]['side'],d[0]['segment'],','.join(str(x['half']) for x in d))
+          proven=set()
+          for file in (root/'notes').glob('2026-12-10-e68bc6c3-*json'):
+              if file.stat().st_size>30000:continue
+              def visit(d):
+                  if isinstance(d,dict):
+                      if 'path' in d and 'sha256' in d and isinstance(d['path'],str) and root/d['path'] in links:
+                          f=root/d['path']
+                          assert hashlib.sha256(f.read_bytes()).hexdigest()==d['sha256'],f
+                          proven.add(f)
+                      for item in d.values():visit(item)
+                  elif isinstance(d,list):
+                      for item in d:visit(item)
+              visit(json.loads(file.read_bytes()))
+          print('inside topic',len(links),'digest checks',len(proven),'remainder',len(links-proven))
+          for f in sorted(links-proven):print('additional',f,hashlib.sha256(f.read_bytes()).hexdigest())
+          assert len(proven)>=39
           PY

@@ -33,3 +33,6 @@
 
 2026-12-10 23:46 UTC Astra-exact-e68bc6c3-20261206，更新 .github/workflows/exact-nearby-e68-process-history.yml，取回历史边面重算对应的实际调用参数，保留成对角行和双面输入。
 继续处理整角算子。
+
+2026-12-10 23:48 UTC Astra-exact-e68bc6c3-20261206，按根规15移除44份可重算的 R469 纵边输出，保留调用参数、来源和历史直链。.github/workflows/exact-nearby-e68-process-history.yml 恢复为常规容量及符号链接检查。
+继续整圈接合。
