@@ -97,3 +97,10 @@ $$
 \epsilon \ \ge\ \frac{l-K(d)^2}{l+K(d)^2}>0.06055815 .
 $$
 For a competitor retaining just the initial image, one-ppm accuracy requires the image at 328 to move by more than $0.01282536$ from state 11 in marked uniform distance (infimum over rigid motions and identity-isotopic registrations). Indeed, for $z=d+0.01282536$ rational arithmetic gives $2M_z z<1$ and $K(d)^2K(z)^2<[l(999999/1000001)]^2$. This contradicts the marked energy ratio required by a common tensor. The argument permits arbitrary physical changes away from these two times. It does not assume a completed tube proof for state 11.
+
+
+### Twelve exact witness values and the remaining terminal peak
+
+Run 48498560576, job 148986856274, tested 41 time knots of the material field with all twelve exact motion witnesses held fixed. Its global spatial derivative norm bound was below 0.554888, and the differential check at a changed chart gave $2.91\times10^{-8}$ or less. On 125 working times and 6,454 material sites, gains 1, 1/2, 1/4 and 1/8 all retained the initial upper departure 0.949388128203 at time 1 and material location $(0.717487805,0.233)$. At the full gain the lower departure increased from 0.477404242418 to 0.576733608515. The baseline over the additional 420 times and 3,285 sites, including the witness rings, agreed with the original 885-time test. No gain advanced to the independent retest, and the existing chart remains selected.
+
+At time 1 the terminal linear prediction was 0.722743803633 versus the independently measured starting value 0.949388128203. The measured line search did not realize this predicted gain. The positive chart has exactly the same physical image, marked periods and area as state 11. Trigger ca8b15edcc50240ccf9b749601e235e5d6e826e8, artifact 16379114012 (6474 bytes), SHA-256 8a6d374805a319654e870f8006f41996ef450c2f312ef8b3258b4cd43a3e9c26.

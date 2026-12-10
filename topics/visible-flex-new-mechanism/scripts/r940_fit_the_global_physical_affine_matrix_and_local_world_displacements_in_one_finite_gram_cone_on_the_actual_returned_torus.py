@@ -106,12 +106,14 @@ def solve(B,t,q,H,b,hq,hb,hg,H0,A0,gq,gb,Hcap):
     Ph,area,jh=period_loads(hy,columns(hy,hb),axes,hg);J=groups(jh,n)
     kg,jg=signed_rows(gy,columns(gy,gb),axes,B.g['fun'],float(B.cap)/10,120);G=groups(jg,n)
     hray,hload=period_ray_rows(Ph,H0,J);hp=float(hray.max());mass=float(np.log(area/A0))
-    scales=np.r_[np.full(3*n,.004),np.full(6,.003 if t==1 else .016)]
+    focus=(abs(t-B.ts[328])<1e-13)
+    scales=np.r_[np.full(3*n,.01 if focus else .004),np.full(6,.003 if t==1 else (.034 if focus else .016))]
     rows=[np.column_stack((G*scales,np.zeros(len(G))))]
     rhs=[np.maximum(.99935,kg+3e-8)-kg]
     mom=np.vstack((hload,J[3],-J[3]))*scales
     rows.append(np.column_stack((mom,np.zeros(len(mom)))))
-    rhs.append(np.r_[np.maximum(0.,Hcap-hray)+1e-7,max(.0015,abs(mass)+1e-7)-mass,max(.0015,abs(mass)+1e-7)+mass])
+    harmonic_delta=(.992*hp-hray) if focus else np.maximum(0.,Hcap-hray)
+    rhs.append(np.r_[harmonic_delta+1e-7,max(.0015,abs(mass)+1e-7)-mass,max(.0015,abs(mass)+1e-7)+mass])
     x=np.zeros(m);init=float(spectrum(Y[:,1:3],H)[0].max());best=(init,x.copy());loops=0
     def tensors(x):
         W=(x[:3*n]*scales[:3*n]).reshape(n,3)
@@ -188,7 +190,7 @@ def main():
     audit_result=audit(real,Dcheck,Pcheck,.4*Dcheck)
     hfd=check_period_columns(B,hq,hb,hgrid)
     hp_cap=float(previous['period_and_area'][str(previous['selected'])][0])
-    clock=np.unique(np.r_[B.ts[::9],B.ts[[0,1,2,3,23,77,139,140,144,164,168,191,192,193,194,195,291,327,-1]],
+    clock=np.unique(np.r_[B.ts[::9],B.ts[[0,1,2,3,23,77,139,140,144,164,168,191,192,193,194,195,291,327,328,-1]],
                            active[:,0],(np.arange(25)+.349)/25])
     ws=[];ps=[];progress=[]
     for t in clock:
@@ -243,7 +245,20 @@ def main():
         image.append(str((arb(B.endpoint['image']).lower()-drift-gain*whole/sep).lower()))
     good=[i for i in ids if i not in fail and costs[i].max()<1 and min(map(arb,signed[i]))>arb(3)/10 and arb(image[i])>0]
     selected=min(good,key=lambda i:(windows[passed.index(i)].max(),held[passed.index(i)].max())) if good else 0
-    record=dict(actual_parent=B.bound,incoming_world=previous['selected'],fixed_metric='first induced Gram of world 11',inherited_check=oldcheck,
+    special=int(np.flatnonzero(ht==B.ts[328])[0])
+    L0=np.linalg.inv(np.linalg.cholesky(ref2.H))
+    sH={i:np.linalg.eigvalsh(L0@vals[special,j]@L0.T).tolist() for j,i in enumerate(candidates)}
+    sample_points=hplaces
+    recorded=B.jets(B.ts[328],sample_points)[:,0]
+    close=jets(sample_points,centers,rad)[:,0]@curve(ws,B.ts[328],clock)
+    matrix=curve(ps,B.ts[328],clock)
+    radial={}
+    for i in candidates:
+        shift=physical_jets(recorded,gains[i]*close,actual_matrix(gains[i]*matrix))-recorded
+        radial[i]=float(np.linalg.norm(shift-shift[0],axis=1).max())
+    record=dict(knot_328_intent='marked harmonic eigenvalues relative to phase zero on the actual returned images',
+                knot_328_generalized_eigenvalues=sH,knot_328_grid_translation_removed_maxima=radial,
+                actual_parent=B.bound,incoming_world=previous['selected'],fixed_metric='first induced Gram of world 11',inherited_check=oldcheck,
                 schur_and_differential_audit=audit_result,period_shape_adjoint_audit=hfd,control_shape=list(ws.shape),affine_controls=6,affine_spectral_deviation=str(norm),
                 immutable_diameter=str(B.cap),terminal_world_radius=str(Rend),signed=signed,image=image,
                 working_grid=[len(work_times),len(q)],work=work.tolist(),gains=gains,knot_response=progress,
