@@ -337,3 +337,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 [657真实读回](notes/batch625_H080_sync657_52_steps_4f20805d.json)。原598作业148823173966经622读回，实际52步。核归档清单936件、实际回读ef1198bc…和恢复4e4ad34b…；625计划1e636618…登记6f6c095a…执行层，旧610版本仅更换reader路径和SHA两行，后读回四行换签并核622.run c341d961…。均留原来源、原方向和原判据。新场没有16阶终源，不沿用旧场数值。
 
 [历史正文索引](notes/historical_readback_capacity_bbfb86ff_4f20805d.json)：恢复器ab868839…核表3f38ee89…、固定原件和指针，Step6在消费前执行。
+
+## Batch 626 — 软指自由端两个邻点的归档回读
+
+[626输入](notes/batch626_H080_two_neighbour_state_pointers_and_archive_checks_4f20805d.json)。按604的两个原模板只填expected_execution、archive、solver_step三个实际字段。计划7c8f2105…/d1b15feb…，先核原始归档、此前两步的同点重放和所有新增决定，再读新场。两个stop均3659 B/c16922b5…；状态指针分别ffba45c5…、9e0eaf3c…，不能由指针推断源或应变。

@@ -1,0 +1,200 @@
+{
+  "schema": "q151-626-H080-neighbour-archive-and-current-state-pointers-v1",
+  "scheduled_master": [
+    "parameters/extension_jobs_4f20805d.json",
+    "0755ed595cf52ba0d20b9ef4573cde3daad2b9ca707fddc8db6a7c9efffe909a"
+  ],
+  "reader": [
+    "scripts/read_H080_neighbours_after_the_registered_second_parent_replay_4f20805d.py",
+    "42c8d85d21cba8d4e787b2556a054c2b2f71af3c4ca64bcea1ed9789cfb08fbb"
+  ],
+  "actual": [
+    {
+      "degree": 265,
+      "archive": {
+        "run_id": 48466584917,
+        "job_id": 148880140903,
+        "source_commit": "01544a5ba2a72b29734a02be9ece9274805c5c46",
+        "archive_id": 16382677280,
+        "archive_name": "q151-extension-48466584917-1-H080-free265-resume-second-parent-with-505-paired-tiles",
+        "archive_bytes": 232781908,
+        "archive_sha256": "929c3c577452de1be96b0422b6b2989692accffd5c923b04a8d039ede3bb8ae9"
+      },
+      "steps_7_to_12": [
+        [
+          7,
+          "failure"
+        ],
+        [
+          8,
+          "success"
+        ],
+        [
+          9,
+          "success"
+        ],
+        [
+          10,
+          "success"
+        ],
+        [
+          11,
+          "success"
+        ],
+        [
+          12,
+          "success"
+        ]
+      ],
+      "origin": {
+        "path": "results/runs/48466584917/extension-1-H080-free265-resume-second-parent-with-505-paired-tiles/output/H080_neighbour_coordinates_origin.json",
+        "bytes": 1406,
+        "sha256": "a2cabdefcde5a32e050d69b612588969f48da0698757daa20a332f72adc0558c",
+        "git_blob": "7590fbebd7f357adfbfd5233dde24bf77b566b51",
+        "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+      },
+      "stop": {
+        "path": "results/runs/48466584917/extension-1-H080-free265-resume-second-parent-with-505-paired-tiles/output/H080_neighbour_coordinates_stop.json",
+        "bytes": 3659,
+        "sha256": "c16922b59e233f5c7c3907df93147b63b3dfcc84579ae2f5e15c63ff0ba63858",
+        "git_blob": "43fd7465c6d8e4c19a94b543ed6b0cd6a7299282",
+        "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+      },
+      "exception": [
+        "TimeoutError",
+        "Saved committed physical fields and every completed material tile"
+      ],
+      "pointer": {
+        "path": "results/runs/48466584917/extension-1-H080-free265-resume-second-parent-with-505-paired-tiles/output/search/current.json",
+        "bytes": 266,
+        "sha256": "08c8887b1ed0cc6d8278d2ae68e496f156189b1fcbcd50e0bba75b802ee419ef",
+        "git_blob": "5ed182a6c455b275ce1246dc10c6b3a4ef6c9621",
+        "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+      },
+      "state_pointer": {
+        "bytes": 100500,
+        "index": 3,
+        "member": "states/ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95.npz",
+        "parent": "d142cd2ab92ea2d2bb5468492cea10e4bf14b621e39b8e57dce3af74c129df2e",
+        "sha256": "ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95"
+      },
+      "template": {
+        "path": "parameters/read_H080_free265_after_the_registered_second_parent_and_505_paired_tiles_4f20805d_template.json",
+        "bytes": 808,
+        "sha256": "30a5309cb648e22c84df667c2d0a03e2bb4f16399611e67a2e19671249c2a4a0",
+        "git_blob": "5679e8a68491d0c3d3f49ad6ea948a55a39fbf10",
+        "ref": "c688586eb0f808db3684b1cf4fcf654ca686f589"
+      },
+      "plan": {
+        "path": "parameters/read_H080_free265_after_the_registered_second_parent_and_505_paired_tiles_4f20805d.json",
+        "bytes": 1277,
+        "sha256": "7c8f2105dea7d6f816c6786d0aca88431a8b00f157fd6e929e23c1da5f73095e",
+        "git_blob": "a120802325928f1e9808485b0c3a2acabe286c6d"
+      },
+      "job": {
+        "path": "parameters/read_H080_free265_after_the_registered_second_parent_and_505_paired_tiles_4f20805d_job.json",
+        "bytes": 459,
+        "sha256": "498579d4f8c1a90248033eabae7aeb85eee93fca944c20742202b9b30d180034",
+        "git_blob": "3b02a753e720c7479693124a55a103f392592398"
+      }
+    },
+    {
+      "degree": 275,
+      "archive": {
+        "run_id": 48466584917,
+        "job_id": 148880140915,
+        "source_commit": "01544a5ba2a72b29734a02be9ece9274805c5c46",
+        "archive_id": 16383805749,
+        "archive_name": "q151-extension-48466584917-1-H080-free275-resume-second-parent-with-3827-paired-tiles",
+        "archive_bytes": 232231716,
+        "archive_sha256": "007b3117dec4b8b0fefaae2cc0caf21f36d136c1a7cfbce86a8d8bdd299399dc"
+      },
+      "steps_7_to_12": [
+        [
+          7,
+          "failure"
+        ],
+        [
+          8,
+          "success"
+        ],
+        [
+          9,
+          "success"
+        ],
+        [
+          10,
+          "success"
+        ],
+        [
+          11,
+          "success"
+        ],
+        [
+          12,
+          "success"
+        ]
+      ],
+      "origin": {
+        "path": "results/runs/48466584917/extension-1-H080-free275-resume-second-parent-with-3827-paired-tiles/output/H080_neighbour_coordinates_origin.json",
+        "bytes": 1417,
+        "sha256": "eedf676baec91a703b142b05c65ba39d09285c04e140b64a48912db4bbd10a39",
+        "git_blob": "7053f83c945941ea217b11b911460683a293afce",
+        "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+      },
+      "stop": {
+        "path": "results/runs/48466584917/extension-1-H080-free275-resume-second-parent-with-3827-paired-tiles/output/H080_neighbour_coordinates_stop.json",
+        "bytes": 3659,
+        "sha256": "c16922b59e233f5c7c3907df93147b63b3dfcc84579ae2f5e15c63ff0ba63858",
+        "git_blob": "43fd7465c6d8e4c19a94b543ed6b0cd6a7299282",
+        "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+      },
+      "exception": [
+        "TimeoutError",
+        "Saved committed physical fields and every completed material tile"
+      ],
+      "pointer": {
+        "path": "results/runs/48466584917/extension-1-H080-free275-resume-second-parent-with-3827-paired-tiles/output/search/current.json",
+        "bytes": 266,
+        "sha256": "3b1bc3d61d2b97185067a034083199707ee30a0ba4c646a4527b2e11326e611b",
+        "git_blob": "36b2cdd4ebeb2a30925d68124fee699a1d86b185",
+        "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+      },
+      "state_pointer": {
+        "bytes": 100199,
+        "index": 3,
+        "member": "states/9e0eaf3c43b87af75fd1fa32f0aca90326ae73e8d4d6051d7b01135cba5b886d.npz",
+        "parent": "68d6bf08cbea3ee7d3aa8bdce5388aef2300eca21c02ef4d75ddb25c777f3727",
+        "sha256": "9e0eaf3c43b87af75fd1fa32f0aca90326ae73e8d4d6051d7b01135cba5b886d"
+      },
+      "template": {
+        "path": "parameters/read_H080_free275_after_the_registered_second_parent_and_3827_paired_tiles_4f20805d_template.json",
+        "bytes": 811,
+        "sha256": "9740f2691416f45e80b30ba02a7de331d80d61d4957e7d694b8c3db2b7701e66",
+        "git_blob": "9d627e57a00a84bf9b4a20ee071335299dd7e0fd",
+        "ref": "c688586eb0f808db3684b1cf4fcf654ca686f589"
+      },
+      "plan": {
+        "path": "parameters/read_H080_free275_after_the_registered_second_parent_and_3827_paired_tiles_4f20805d.json",
+        "bytes": 1281,
+        "sha256": "d1b15feb9fbb3abb60702407cb6bc013422fa8150f05b0dfde0d40ed6aa2e8e2",
+        "git_blob": "c71b02492f63fdc27c550d1277944b774ce05861"
+      },
+      "job": {
+        "path": "parameters/read_H080_free275_after_the_registered_second_parent_and_3827_paired_tiles_4f20805d_job.json",
+        "bytes": 461,
+        "sha256": "ed2732764f6cf318427c2d46f4bf6cf1f8102f7a79dfd63257476dd3d10c068c",
+        "git_blob": "65aab54a4e3f7a2f29e060169b7a1cc847f0fb73"
+      }
+    }
+  ],
+  "changed_template_fields": [
+    "expected_execution",
+    "archive",
+    "solver_step"
+  ],
+  "notes": [
+    "The archived producer reached its original time guard in both cases. Step 10 through 12 succeeded. Each small current.json now references index 3.",
+    "The new fields, signed prefix and projected forces must still be checked against full archives. Do not treat pointers as equilibria or substitute these endpoints for the original 270-degree peak. No new material traversal is requested."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbours_after_the_registered_second_parent_replay_4f20805d.py",
+    "42c8d85d21cba8d4e787b2556a054c2b2f71af3c4ca64bcea1ed9789cfb08fbb"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free265_resume_the_registered_second_parent_and_505_paired_tiles_4f20805d.json",
+    "a9156b0197ed5c2a04627dffab630caf32dd18591721999ce86e5cbaaa76ffb1"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free265_resume_the_registered_second_parent_and_505_paired_tiles_4f20805d_job.json",
+    "703831f08fe352cc09ef7c355510ae11fc97085aac0ddb9379593a5ac972870b"
+  ],
+  "expected_execution": [
+    48466584917,
+    148880140903,
+    "01544a5ba2a72b29734a02be9ece9274805c5c46"
+  ],
+  "archive": {
+    "run_id": 48466584917,
+    "job_id": 148880140903,
+    "source_commit": "01544a5ba2a72b29734a02be9ece9274805c5c46",
+    "archive_id": 16382677280,
+    "archive_name": "q151-extension-48466584917-1-H080-free265-resume-second-parent-with-505-paired-tiles",
+    "archive_bytes": 232781908,
+    "archive_sha256": "929c3c577452de1be96b0422b6b2989692accffd5c923b04a8d039ede3bb8ae9"
+  },
+  "solver_step": "failure",
+  "reader_case": "read-H080-free265-after-second-parent-and-505-paired-tiles"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free265-after-second-parent-and-505-paired-tiles",
+  "script": "read_H080_neighbours_after_the_registered_second_parent_replay_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_after_the_registered_second_parent_and_505_paired_tiles_4f20805d.json",
+    "--plan-sha256",
+    "7c8f2105dea7d6f816c6786d0aca88431a8b00f157fd6e929e23c1da5f73095e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
