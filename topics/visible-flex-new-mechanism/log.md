@@ -44,3 +44,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 ### 2026-12-10 04:50:46 UTC — restore bootstrap corrected before any joint physical step
 - 48472695926 stopped at a duplicated inline conditional in exact artifact restoration, before source execution; no optimization or geometry was performed.
 - The one duplicated condition is removed, while source39149a16, all actual member hashes, full nonlinear gates and target settings remain fixed.
+
+- 04:53 UTC. All five complete material disks miss every initial diametral foot (48474922110, 6,244 leaves, zero open). Every independent library choice retains the exact initial diameter. The ruled-fields continuation 48475212099 reads its original five saved trials and prices only missing geometry and centered endpoint motions.
