@@ -1,40 +1,48 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "25577edcb26c4a78d8cc56817087e7a5c131ec56",
+  "reviewed_commit": "4c6d7abc47132958a67984996351093c7dcc87fc",
   "supplements": [
     {
-      "number": 1593,
-      "source": "notes/2026-12-10-the-exact-denominator-laws-of-all-higher-cyclic-primitives-on-the-ordinary-ray.md",
-      "source_blob": "4288b1bb9872f0dee3c5ccc53e74d33dffa12cbd",
-      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "All higher cyclic primitive denominators on the ordinary ray",
-      "summary": "非分歧素位从第t阶起斜率恒一，主项为在Zp无根的多项式。连通素位损失至多ceil((r−t_a)₊/(p−1))，与层数无关。"
+      "number": 1595,
+      "source": "notes/2026-12-10-the-two-signs-and-local-lines-of-the-conjugate-residual-weight-two-companion.md",
+      "source_blob": "f72a885b270d19f5428a3b4e43e334dda3edb88c",
+      "result": "results/R1595-the-conjugate-residual-companions-of-the-original-curve.md",
+      "title": "All large primes in the two progressions and both original local lines",
+      "summary": "去掉除数条件：所有充分大p≡−1 mod360都适用。普通p≡1在非反常条件下伴随恰秩一，换自灭线使原Sha[p]的维数等于伴随有限商p挠维数或少二；参考的有限商为零。"
     },
     {
       "number": 1593,
-      "source": "notes/2026-12-10-the-integral-opposite-ray-normal-basis-and-the-exact-dual-fourier-law-for-the-physical-ordinary-ratio.md",
-      "source_blob": "7bc39e66e8c64368f8a79278397be723b10f58f8",
+      "source": "notes/2026-12-10-the-first-ordinary-logarithmic-digit-as-an-unweighted-trace-on-the-single-opposite-p-isogeny.md",
+      "source_blob": "b258d74f9dcbd1668ff2e102f64ddf338773291c",
       "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "An integral normal basis and exact opposite Fourier law",
-      "summary": "反向射线半局部整正规基给原商真迹对偶及二重差分整性等价，所有本原傅里叶值的两标记关系精确保留原导子相位。"
+      "title": "An unweighted trace on just the opposite p-isogeny",
+      "summary": "首阶真实对数位化为单独反向p同源非零核上的无权迹，不用二层点，且同一相对变换给全部0至p−1次矩。"
+    },
+    {
+      "number": 1593,
+      "source": "notes/2026-12-10-the-ordinary-native-digit-from-special-fibre-data-and-two-cm-divisions-of-square-root-degree.md",
+      "source_blob": "52060e122840bd9c72ea46004acf1db9747fbf8d",
+      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
+      "title": "The native first digit from special-fibre data alone",
+      "summary": "完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。"
     },
     {
       "number": 1591,
-      "source": "notes/2026-12-10-normal-bases-from-the-coefficient-conjugates-of-one-fixed-rankin-second-derivative.md",
-      "source_blob": "217b7eebfcb099be55df49b052e4e23c77f7e4cb",
+      "source": "notes/2026-12-10-the-original-elliptic-motive-in-the-three-weight-two-factors-and-the-projection-of-the-diagonal-cycle.md",
+      "source_blob": "acec88c34e99a1ab87416851aa70039e8954ebb3",
       "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
-      "title": "Normal bases from the same fixed Rankin second derivative",
-      "summary": "原固定非平Rankin包的系数共轭，在普通研究素数的二导给局部正规基；惯性平方根在相应符号空间给正规基，平凡分量仍缺。"
+      "title": "The true common elliptic summand and vanishing of the diagonal",
+      "summary": "三权二张量有原曲线为共同直和因子；全局符号和局部三线性条件迫相应不定四元数曲线的对角投影为零。"
     }
   ],
   "entries": [
     {
-      "number": 1595,
-      "source": "notes/2026-12-10-the-conjugate-residual-weight-two-companion-at-an-inert-study-prime-and-its-whole-finite-selmer-group.md",
-      "source_blob": "40fb51c4b9b2b7b2f4eb1569c72a06e8c3ceb84a",
-      "result": "results/R1595-the-conjugate-residual-companions-of-the-original-curve.md",
-      "title": "The rank-zero companion with the full original residual Selmer group",
-      "summary": "在p≡−1 mod360的相对密度一素数上，权二共轭残表示的指定伴随中心非零。以两条自灭线和奇偶性得原Sel_p等于其有限BK群的p挠，尚需在无穷p把该维数压至二。"
+      "number": 1596,
+      "source": "notes/2026-12-10-finite-ordinary-ray-sums-on-all-linear-subgroups-and-the-exact-two-prime-denominator-of-one-graph-moment.md",
+      "source_blob": "708543871928d8ed52419785af0030a7c3ce73dc",
+      "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
+      "title": "Finite linear ray sums and one simultaneous graph moment",
+      "summary": "任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。"
     }
   ]
 }
