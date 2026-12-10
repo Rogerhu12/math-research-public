@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1693（The reduced primary groups for an arbitrary free Selmer plane）**。任意自由严格平面上算出完整域两个符号的有限商及循环差分的两向像长。[完整证明](results/R1693-the-reduced-primary-groups-for-an-arbitrary-free-selmer-plane.md)。
+
 - **R1692（One split scalar and simultaneous square divisibility of all tame traces）**。用两条分裂导子极化得到精确公共系数，所有分裂迹同时二重可整除与原标量在该层消失等价。[完整证明](results/R1692-one-split-scalar-and-square-divisibility-of-all-tame-traces.md)。
 
 - **R1691（Split tame traces read the original inert scalar）**。分裂导子的一次 Heegner 导数均来自原有理点，精确坐标理想由原惯性标量给出。[完整证明](results/R1691-split-tame-traces-read-the-original-inert-scalar.md)。
