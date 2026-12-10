@@ -17,7 +17,7 @@ jobs:
         input: ["165", "180"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: 2a487eeefbee7f59a4f0845ecfc8f768b4452093
+      ORIGINAL_BUNDLE: ea37819893ffe425a1129075e2bd6ee9f48b547d
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -92,7 +92,7 @@ jobs:
               err=finite(norm*beta**10/(1-beta)).upper()
               derr=finite(eta*4*abs(lam)*norm*beta**9/(1-beta)).upper()
               ep=hull(-err,err);eq=hull(-derr,derr)
-              der=acc.derivative()/eta
+              der=acc.derivative()*(1/eta)
               return lambda v:(acc(v)+ep,der(v)+eq)
           
           def setup(J):
