@@ -239,3 +239,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 实际双根真环带上独立指定多块空间运动](results/R634-independent-rigid-motions-on-open-patches-of-the-true-two-turn-annulus.md)，同一固定度量真环带已得开握、握径>.883、D<4.212、全时含边界reach≥.127、整像d_H≥|t|及含反射配准后≥c|t|。
 
 - **已证明** [R634 任一真转折缝的空间曲线均检出弯曲](results/R634-each-turning-rim-detects-noncongruence-of-a-nearby-smooth-band.md)，任一端与原缝无标记全等即迫使整带全等，实际开握运动的两个端圈必须都改变。
+
+- **已证明** [R634 两个实际活动端的同度量平坦外领](results/R634-common-flat-continuations-of-both-moving-rims-of-the-smooth-pinned-annuli.md)，已将开握弯曲族的两头都延长固定正宽，保开握、正常层与含反射分离，两新外口仍须变形。

@@ -165,3 +165,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 实际双根真环带上独立指定多块空间运动](results/R634-independent-rigid-motions-on-open-patches-of-the-true-two-turn-annulus.md)，定量开握和全时reach都属同一真环带小运动，仍缺闭面与该族.05D。
 
 [R634 任一真转折缝的空间曲线均检出弯曲](results/R634-each-turning-rim-detects-noncongruence-of-a-nearby-smooth-band.md)，刚帽不能配任一侧，双活动端仍须全时真接。
+
+[R634 两个实际活动端的同度量平坦外领](results/R634-common-flat-continuations-of-both-moving-rims-of-the-smooth-pinned-annuli.md)，仍须接正曲率外盖，纯平盘不够；末端位移.05D未取得。
