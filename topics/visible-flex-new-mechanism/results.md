@@ -551,3 +551,5 @@
 - [抛物边逐阶曲率处方及移动接触正帽实际全谱](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)。
 
 - [真实71物与继15次整帽物材联合步](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。固定真实初度量的独网全谱降至.0270913，保存的86末件供释放初形。
+
+- [五盘增益的独立足点与原固定度量实价](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。五盘真1/16步48468981660独网未变靶.34390018→.34368335，464时焦/球≤.998004，双号仍>.30781/.57617D₀；连续管待对该新物付。
