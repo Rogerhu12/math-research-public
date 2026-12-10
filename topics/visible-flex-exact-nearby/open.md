@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)两张同谱盘各余一条整圈相对相位，两者同时为零才接全闭面。
+
 [R634 同一闭角真体在原标量的完整负带几何管内](notes/2026-12-10-e68bc6c3-R634-a-bare-reference-comparison-for-the-closed-physical-middle.md)负带过管，正翼原标量比较只对试场，真盘仍须全匹配。
 
 [闭角体整像位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)为同一物体的旋转，固定开片与模Euclid正分离还需另做。
