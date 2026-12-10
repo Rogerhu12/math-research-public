@@ -100,23 +100,8 @@ jobs:
           echo "0163a1ba909c5a00ec85e7c0d18bf1175cb4e68abcff88f1ba28d9747ee81f68  interval.zip" | sha256sum --check
           mkdir -p finite/independent finite/whole
           python -m zipfile -e interval.zip finite/independent
-      - name: Wait for the uniquely identified whole-movie parent and verify its complete output
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eu
-          for attempt in $(seq 1 100); do
-            gh api "repos/$GITHUB_REPOSITORY/actions/runs/48469693882" > parent.json
-            test "$(jq -r .head_sha parent.json)" = 28c318343fccdb23c31b2d707f4c2cf352e2f207
-            if test "$(jq -r .status parent.json)" = completed; then break; fi
-            sleep 60
-          done
-          test "$(jq -r .conclusion parent.json)" = success
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48469693882/artifacts" > archives.json
-          unique=$(jq -e -r '[.artifacts[]|select(.name=="actual-single-global-ceiling-on-the-extended-movie-48469693882" and .expired==false)]|if length==1 then .[0].id else error("missing unique selected parent") end' archives.json)
-          digest=$(jq -er --argjson id "$unique" '.artifacts[]|select(.id==$id)|.digest|sub("^sha256:";"")' archives.json)
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$unique/zip" > whole.zip
-          echo "$digest  whole.zip" | sha256sum --check
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16365308732/zip" > whole.zip
+          echo "7334f97417a29d58bdda7ea9964c118f327c570ca1ab58c15fa65b869ee7e446  whole.zip" | sha256sum --check
           python -m zipfile -e whole.zip finite/whole
       - name: Install literal waist traces on the attained world and remeasure every transition
         run: |

@@ -178,7 +178,9 @@ def main(root,out):
     us=us.astype(float)
     X0=M.left
     trace0=[trace(M,X0,2.**-i) for i in (13,14,15,16,17)]
-    rimtest={}\n    independent=[]\n    waist_two=0.
+    rimtest={}
+    independent=[]
+    waist_two=0.
     for p,s in enumerate(phases):
         X=M.at(s)+M.varying(changes,s)
         target=transported(M,X0,float(s),ids) if s else None
@@ -210,7 +212,8 @@ def main(root,out):
     _,best=min(ranked)
     result=dict(parent=meta['best'],end=M.end,genuine_initial_D_bound=world.D,
         radius=M.r,windows=windows,chosen=windows[best-1],geometry_and_metric=[metrics(r) for r in rows],
-        phases=phases.tolist(),spatial_shape=M.shape,waist=rimtest,maximum_existing_two_jet_change=waist_two,\n        collar_metric_identity=np.max(independent,axis=0).tolist(),
+        phases=phases.tolist(),spatial_shape=M.shape,waist=rimtest,maximum_existing_two_jet_change=waist_two,
+        collar_metric_identity=np.max(independent,axis=0).tolist(),
         worst=max(rows[best],key=lambda q:q['peak']),terminal=rows[best][-1])
     (out/'actual-third-waist-jet-collar-on-the-same-initial-metric.json').write_text(json.dumps(result))
     np.savez_compressed(out/'selected-literal-third-waist-jet-movie.npz',window=windows[best-1],parent=C,centers=M.P.centers,tstop=M.end,D0=world.D)
