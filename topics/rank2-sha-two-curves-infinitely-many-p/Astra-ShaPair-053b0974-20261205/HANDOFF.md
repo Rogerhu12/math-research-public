@@ -68,14 +68,18 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-twelfth-supplement-one-gaussian-fixed-divisor-and-both-true-ground-derivatives.md)：一个整值多项式格的固定除子 $D_{4t}$ 同时选出两类素数。固定高斯相位消去两类的符号，连续 k 项有理外推均非零；若 G1 失败两分子同时被 $D_{4t}$ 的大素部的线性于 k 次幂整除。
 
+## R413：固定权三伴随与原严格 Kummer 类
+
+[全证](results/R57-four-hundred-thirteenth-supplement-fixed-weight-rankin-companions-and-actual-strict-kummer-classes.md)：密度 1/32 的 q 上，两行同一权三 CM 伴随的 (2,3) 卷积中心非零。两原严格 Selmer 模 q 真注入各自分歧 Rankin 格的处处局部平凡子群；高深度有权 $2q^{n-1}+1$ 的注入。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-终端中断后暂用小文本同步，issue 写入限流中。
+终端中断后已恢复；共享 API 配额耗尽时评论延后。
 
-下一步：在另一个固定权重 (2,3) 张量上传递原严格群并证明对应复中心非零。
+下一步：把所需各深度的复中心非零统一到同一条研究素数射线上；再控制 q 处整格。
 
-最近读点：aa324ad398acb4ebb98c873ddef444821c4b6a80
+最近读点：65ce21b72f3dade6b2de680e60b8483af0f4e500
