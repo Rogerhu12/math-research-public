@@ -1,0 +1,374 @@
+name: Larger 6b811939 preserve the exact earlier launch commands
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-standalone-launcher-text.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-short-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+      LARGER_EDIT_BLOB: 9dd05cdf17382ae542253a7306c1503686aace2d
+    steps:
+      - name: Pull rules and publish the complete small text batch
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_WORK="$RUNNER_TEMP/larger-note-publication"
+          mkdir -p "$LARGER_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_EDIT_BLOB" > "$LARGER_WORK/input.json"
+          git clone --quiet --depth=32 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_WORK/repo"
+          cd "$LARGER_WORK/repo"
+          git fetch --quiet --depth=1 --filter=blob:none origin d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          until git pull --rebase origin main; do sleep 10; done
+          export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
+          export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
+          python3 - <<'PY'
+          import base64,hashlib,json,os,pathlib,subprocess,urllib.request
+          def git(*args):
+              return subprocess.check_output(["git",*args])
+          raw=pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes()
+          obj=json.loads(raw)
+          if obj.get("encoding")=="base64" and "content" in obj:
+              raw=base64.b64decode(obj["content"])
+              obj=json.loads(raw)
+          assert len(raw)<100000
+          assert obj["format"]=="larger-small-text-publication-v1"
+          print(git("diff",obj["baseline"],"origin/main","--",*obj["rules"]).decode(),end="")
+          for path,sha in obj["rules"].items():
+              assert int(git("cat-file","-s","origin/main:"+path))<=100000
+              assert git("rev-parse","origin/main:"+path).decode().strip()==sha,("RULE_CHANGED",path)
+          def total():
+              sha=git("rev-parse","origin/main:topics/visible-flex-larger-amplitude").decode().strip()
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urllib.request.urlopen(req,timeout=60) as response: data=json.load(response)
+              assert not data.get("truncated")
+              blobs=[e for e in data["tree"] if e["type"]=="blob"]
+              assert all("size" in e for e in blobs)
+              return sum(e["size"] for e in blobs)
+          replacements={"@@READ_DATE@@":os.environ["LARGER_PULL_UTC"].split("T")[0],"@@READ_HEAD@@":os.environ["LARGER_PULL_HEAD"],"@@READ_UTC@@":os.environ["LARGER_PULL_UTC"].split("T")[1].removesuffix("Z"),"@@RUN_ID@@":os.environ["GITHUB_RUN_ID"]}
+          def expand(t):
+              for a,b in replacements.items(): t=t.replace(a,b)
+              return t
+          def file_content(e,preceding):
+              if "content_blob" not in e:return e["content"]
+              assert "content" not in e and 0<e["content_bytes"]<100000
+              if e.get("sha")==e["content_blob"]:
+                  body=preceding
+              else:
+                  req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+e["content_blob"],headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github.raw+json"})
+                  with urllib.request.urlopen(req,timeout=60) as response: body=response.read()
+                  try:
+                      wrapper=json.loads(body)
+                  except (ValueError,UnicodeDecodeError):wrapper={}
+                  if isinstance(wrapper,dict) and wrapper.get("encoding")=="base64" and "sha" in wrapper and "content" in wrapper:body=base64.b64decode(wrapper["content"])
+              assert len(body)==e["content_bytes"] and len(body)<100000
+              assert hashlib.sha1(("blob "+str(len(body))+"\0").encode()+body).hexdigest()==e["content_blob"]
+              return body.decode("utf-8")
+          original_artifacts=[]
+          for item in obj.get("artifact_inputs",[]):
+              name=item["name"]
+              assert "/" not in name and "\\" not in name and name not in ("",".","..")
+              data=file_content(item,b"").encode("utf-8")
+              output=pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts",name)
+              output.parent.mkdir(parents=True,exist_ok=True);output.write_bytes(data)
+              digest=hashlib.sha256(data).hexdigest()
+              rec={"name":name,"bytes":len(data),"sha256":digest,"git_blob_sha":item["content_blob"],"source":item.get("source"),"parameters":item.get("parameters"),"scientific_executions_this_publication":0}
+              original_artifacts.append(rec)
+              if item.get("sha256_placeholder"):replacements[item["sha256_placeholder"]]=digest
+              print("ORIGINAL_ARTIFACT_INPUT",name,len(data),digest,item["content_blob"])
+          if original_artifacts:
+              pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
+          paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("derived_deletions",[])]+[e["path"] for e in obj.get("fixture_deletions",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
+          if obj["append"].get("archive"):paths.append(obj["append"]["archive"]["path"])
+          from pathlib import Path
+          from difflib import SequenceMatcher
+          import ast,re,sys
+          HEAD="#!/usr/bin/env python3\n\"\"\"Historical command tool. Shared slices are half-open, zero-based source lines.\n\nRun normally for the original CLI. To materialize the exact standalone source\nin a separate directory: python THIS.py --restore-standalone DIRECTORY.\n\"\"\"\ndef _materialize_report_reader():\n    import hashlib, pathlib, sys, tempfile\n    here = pathlib.Path(__file__).resolve()\n    base = here.with_name(MASTER).read_bytes().decode().splitlines(True)\n    src = ''.join(p if isinstance(p,str) else ''.join(base[slice(*p)]) for p in (\nSLICES\n    )).encode()\n    assert len(src) == ORIGSIZE\n    assert hashlib.sha256(src).hexdigest() == 'ORIGDIGEST'\n    if __name__ == '__main__' and sys.argv[1:2] == ['--restore-standalone']:\n        if len(sys.argv) != 3:\n            raise SystemExit('Supply one output directory')\n        root = pathlib.Path(sys.argv[2])\n        root.mkdir(parents=True,exist_ok=True)\n        with (root / here.name).open('xb') as f:\n            f.write(src)\n        return\n    # Keep the original self-read available also after import.\n    hold = tempfile.TemporaryDirectory(prefix='standalone-reader-')\n    fpath = pathlib.Path(hold.name) / here.name\n    fpath.write_bytes(src)\n    globals()['_reader_workspace'] = hold\n    globals()['__file__'] = str(fpath)\n    exec(compile(src,str(fpath),'exec'),globals())\n_materialize_report_reader()\n"
+          def form_reader(s,t,master,digest):
+              a=t.splitlines(True);b=s.splitlines(True);out=[];i=0
+              for x,y,n in SequenceMatcher(None,a,b,autojunk=False).get_matching_blocks():
+                  out+=b[i:y]
+                  if n:out.append((x,x+n))
+                  i=y+n
+              assert ''.join(v if isinstance(v,str) else ''.join(a[slice(*v)]) for v in out)==s
+              return (HEAD.replace('MASTER',repr(master)).replace('SLICES','\n'.join('        '+repr(v)+',' for v in out)).replace('ORIGSIZE',str(len(s.encode()))).replace('ORIGDIGEST',digest))
+          def suitable(s):
+              if 'restore-standalone' in s or 'restore_inline' in s:return False
+              if '__main__' not in s or '__spec__' in s:return False
+              for line in s.splitlines():
+                  if '__file__' in line and re.search(r'\bsha(?:256)?\(__file__\)|__file__\s*=\s*str\(path\)',line):continue
+                  if '__file__' in line and not re.match(r"^\s*(\w+\s*=\s*)?(?:pathlib\.)?Path\(__file__\)(?:\.resolve\(\))?\.read_(?:bytes|text)\(\)",line):
+                      if '.read_bytes()' not in line and '.read_text()' not in line and 'hash' not in line:return False
+                      if 'parent' in line or 'name' in line or 'with_' in line:return False
+              return True
+          
+          plan=[["launch_fixed_fejer_radial_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22619","4742","3671487ca17832be479ddfd83777d84f37dc33f29334cd645ea6282aaa5297da"],["launch_run10_radial_refined_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22614","4737","b71588c0323c96970abedbe1b495429295f4bd44de01b921486123b6cfbf861e"],["launch_fixed_fejer_halfwave_R729_demanded_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22367","4360","9b76e1c751f02495576278546b24f352993bdba6d6859fb3d826a255044bcc8b"],["launch_fixed_fejer_r728_R729_demanded_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22359","4352","da440c59c6fbd798b0dc1711a274e5480de9a8ecb1e71d1382976180ea3bd7f3"],["launch_run10_frequency_immutable_point_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22348","4399","6894d7d1b057d13daa8d38d82522bfb8e36626b0372d64c067290fdbfdb3b326"],["launch_run28_R729_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22343","4336","a0f1cbca2a5734963a189d8493fd1e04d633d96f397c0af2b17c7f588812450b"],["launch_fixed_fejer_frequency_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22336","4387","596e137f6e381a2fdbc882a559a30b664c6e985095867535f3b32d7fa61c417c"],["launch_radial_refined_public_reference_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22323","4374","2658b074a61afa32305703def009e71c8aa99836036a6b756508e6305a7770ec"],["launch_fixed_fejer_restoration_continuation_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22152","4106","f2a9e38f62a3844b5d9ce8df9399f6702f37e6fc96c792d0dcb0bb61a80e1371"],["launch_fixed_fejer_meridian_batched_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22136","4090","f600bc6e8c94428025bc517d7ad00e561a6cde1cb8a96fd709fdf7c8dfc8b506"],["launch_fixed_fejer_halfwave_demanded_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22125","4079","2a94d33f37356be25fbed93b79b85b4664490b464d7d5fb5acb3edb13db3e22b"],["launch_fixed_fejer_halfwave_dk_cache_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22125","4079","804bb61c3d26f4116dc486feb735afd73eb733a85399a7908525e40187ca2ffe"],["launch_fixed_fejer_r725_dk_cache_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22121","4075","0673232700619911d4ab3c8fbe36c579bb52dc19f4e4e27eb84aa8e7ff7ff734"],["launch_fixed_fejer_r726_dk_cache_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22121","4075","36a7a0a286c7a983cdec7bc1ed19299c1ec57901df7d0daea707e20891e412c1"],["launch_fixed_fejer_r728_demanded_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22121","4075","ce61668b5f24ba4c49556256c40f305561d6b6512d78617d691d4b84e9a509aa"],["launch_fixed_fejer_halfwave_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22120","4074","6fd57ab06a8655522e5b79eadaa73fdf7cba93309d86cd2568e91845473cd99c"],["launch_fixed_fejer_angular_refined_base_bound_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22025","4186","8d76bc9bf5dddee1f423e73f5e2c5e84b2b13cc507f5c84fa85a4626df16a27a"],["launch_fixed_fejer_angular_refined_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22014","4175","e93b1ef25a24a3f925a33b4c323a7b31dc93b42bd2bda1aca887d8f89aa73e52"],["launch_run10_angular_refined_closure_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","22014","4142","a2dc7cb6f6786ef84deb15a23d383a6c2a8aaf062b6e0f4af15b9bab77f09123"],["launch_frequency_refined_public_reference_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21902","3875","55fbc4900dd0b049b11e4ecfa1aba642daf39a85241f0b1cb4283cf657506e03"],["launch_fixed_fejer_stage_point_observed_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21794","3696","ed81031fe1eb33684d35585e44022314c8a631821859376a200c874a2aa0e5fa"],["launch_fixed_fejer_immutable_point_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21789","3691","0c1ff0aa2de30fcd490efb4bddd1972613c0f0afb1257d1af0170ac7e60bb5bf"],["launch_same_run10_immutable_point_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21787","3689","fe6978151ca3df5577236d4c237ad2c497eac91666886e846b36213d8d419484"],["launch_run10_detached_closure_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21786","3688","22069c4bb56a4ca4820b3f608cf720a36b036534e6b1e90b5f467f8eed21e604"],["launch_fixed_fejer_stage_point_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21785","3687","8fed7b6a7ff6c988ee2240a4193f9440fd91ef158e5ac47d6248868d4e19214c"],["launch_run10_immutable_point_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21785","3687","668bf9170657ad6c8d3bb12fe90b688becbc2ab8c010134d430f84dd2ed072aa"],["launch_angular_refined_analytic_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21572","3622","bf460b1a103b394874b2a898ab9f84eefb1abf1fdb57cfc87334135249ea34c3"],["launch_angular_refined_public_reference_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21571","3621","a4f36f7f89adc5b487bdaca683bec3518df5aa22cc18faf075165f93103c19da"],["launch_reference_centred_analytic_frame_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21369","3193","f429905e37a4dcb41a1cb6a70afb6d55c41ae9553b39ffe4fdfc3c8f753926cb"],["launch_reference_centred_analytic_j3_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21366","3190","6228512d27d54027edf6985b640d74edac9a79c8ddb5e386b0b064e362bdb797"],["launch_run09_public_reference_analytic_frame_actions_v2.py","launch_frequency_refined_material_envelope_so3_actions.py","21359","3183","c1888457b67c85185aebe6c91d2bd4942ccc2d2074407e17f7f54a2825927d23"],["launch_run09_public_reference_analytic_frame_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","21356","3180","84d453f5dbade82fd10fcbf390d49eb190c063c89cd174dc599c6004f9b46ccd"],["launch_reference_centred_independent_chart_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","20746","2297","10422033f229649aa2e8237c25880670219d618d24690d429025347fd73f039b"],["launch_reference_centred_compatible_frame_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","20745","2296","a52e4b54d7785b226a255c5d938892198164858907795e93337c529a8b2c625e"],["launch_reference_centred_independent_chart_root_packets_so3_actions_v2.py","launch_frequency_refined_material_envelope_so3_actions.py","20744","2295","114841d141e7a8eee4f3c0719eace929292432b23147ae109228d63b9ebf3872"],["launch_reference_centred_adjacent_frame_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","20743","2294","90423119843e0d4e4ab584c9476785b8b4bc3bd8fac50776571fc14711844ffa"],["launch_angular_refined_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","19638","4456","6c2c10bad7020dd664b6bf872dfc9994ad0dae227fc191bdd75abdcabeaf969b"],["launch_reference_centred_stage_cached_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","19566","2399","0625733b252205e20e98c53b372bfaf27fdae5cd421c6b38551a9d538d1025e5"],["launch_reference_centred_c1_material_envelope_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","17931","2465","b93af9809adaf42a3eee9328c6ca857156c38609f40db975a92c3bea5f5af991"],["launch_reference_centred_c1_smooth_triangle_normal_lift_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","17526","2475","509daaab85537ae1a905eaab9f18e51b2b10a008eaf0a93714bbbe95e8782de5"],["launch_reference_centred_smooth_triangle_normal_lift_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","17523","2472","68a6979d35fe7a953975c5a191928668765ddde7b4018fc7a8dee353138475dc"],["launch_supported_smooth_triangle_normal_lift_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","17246","2647","8dc81890440e744bd846e71b4d33848566dfdf76bcf9d30c47c59664a5823339"],["launch_supported_unit_normal_lift_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","17149","3775","fa468e7bbe58daa8aba0b6403b81468c7e8ed399028c19b1a2c71d47be87919b"],["launch_zero_gamma_kkt_height_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","15993","5505","da41136c61e333cf4835e7209565b5502deac8d2a6bcc91d6cc4a863c2228953"],["launch_zero_normal_lift_height_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","15860","4206","b7e56936ba3746fe44c5322464d9c391670df2ea529448132b5c4fbf0018e9f2"],["launch_zero_gamma_kkt_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","14969","4229","e0925d2628bf88760042dcdc3d998ec3a4ff51977d49a4568f6a543bf5fa4bb0"],["launch_zero_normal_lift_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","14803","2877","c5f139bac6ecb50aa4b31de0aa8f5da4f2feafc2b26bc821826fc31a0c6f5c46"],["launch_zero_moment_height_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","14459","4735","c1d3e0e5da47d3edef42124a8020cba705e99ac4b522c758ee195e8d575a58bd"],["launch_zero_moment_continuation_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","13641","3618","e57eb3d7f85a0abb44fb75ea56e918a9cd254025a718936bc163b82131f774d9"],["launch_zero_moment_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","13127","3026","082bb92e0e9f01067cf1bd8ecaae65cb559e38bba90dd79b97bf492c11d758f4"],["launch_so3_cached_current_pcg_soc.py","launch_frequency_refined_material_envelope_so3_actions.py","11877","6431","333ea5c5f9c06b434c4f16fcb8e93ec202d7f40decf819c152e26ddcef3257e2"],["launch_so3_cached_interior_separation_soc.py","launch_frequency_refined_material_envelope_so3_actions.py","11596","6085","6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e"],["launch_zero_closure_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","11595","3132","27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166"],["launch_so3_cached_interior_restore_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","11047","5427","9b87e0e42c310464a369e8a1e09225c939910cab3a7bcd7c053ac3e6ace12159"],["launch_angular_unit_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","10138","3796","365409de518385acbebfbc3cf1d6cacd14de178e37b683e364324393fdaa718d"],["launch_axisymmetric_so3_separation_soc.py","launch_frequency_refined_material_envelope_so3_actions.py","9996","3464","faf5f67000eb81a0bc6d26126641f10c606a879f935158222b1fce0f50525d02"],["launch_axisymmetric_so3_backtracked_soc.py","launch_frequency_refined_material_envelope_so3_actions.py","9972","3440","b550dcffdaffd993f89ee493c82bcc96b9e680428262230ddb546cf688eb1c20"],["launch_so3_actual_profile_interior_restore_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","9928","4188","95e90ac02f05df24b2fca7e2cdd6f3dcc051edc6ffd9973e26073a21314057b2"],["launch_so3_actual_profile_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","9640","3706","b5342ef4558d1e4da58618e308e5382eee50f9e4fab2a9dd95dc1acea8c8d826"],["launch_so3_closed_meridian_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","9543","3486","9b770c78813ca081beb903d81dad0426110003ac4ec2ee89e1e5d5f4a8816f26"],["launch_axisymmetric_so3_actions.py","launch_frequency_refined_material_envelope_so3_actions.py","9430","2789","a94263f037dfa8535b11cf44fa93b6a4cd6df7dee1a6be35f2ea14f5abaa2690"]] if obj.get('standalone_launchers') else []
+          scope='topics/visible-flex-larger-amplitude/scripts/resume_20261126/'
+          reader_paths=list(dict.fromkeys(scope+k for row in plan for k in row[:2]))
+          # Retrieve the size-checked subset without an individual network trip per file.
+          group=git("rev-parse","origin/main:"+scope[:-1]).decode().strip()
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+group,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+          with urllib.request.urlopen(req,timeout=60) as response: subset=json.load(response)
+          assert not subset.get("truncated")
+          allowed={scope+v["path"] for v in subset["tree"] if v["type"]=="blob" and v["size"]<100000}
+          assert set(reader_paths)<=allowed
+          assert len(paths)==len(set(paths))
+          subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths+reader_paths]],check=True)
+          changes=[]
+          before=total()
+          for e in obj["files"]:
+              p=e["path"]
+              assert p.startswith("topics/visible-flex-larger-amplitude/") and ".." not in p.split("/")
+              if e["sha"] is None:
+                  assert subprocess.run(["git","cat-file","-e","origin/main:"+p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode!=0
+                  old=b""
+              else:
+                  assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("FILE_CHANGED",p)
+                  old=git("show","origin/main:"+p)
+                  assert len(old)<=100000
+              new=expand(file_content(e,old)).encode()
+              assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
+              changes.append((p,old,new))
+          for base,master,oldsize,newsize,oldhash in plan:
+              p=scope+base; q=scope+master
+              old=Path(p).read_bytes()
+              assert len(old)==int(oldsize) and hashlib.sha256(old).hexdigest()==oldhash
+              assert suitable(old.decode())
+              assert master not in {v[0] for v in plan}
+              src=form_reader(old.decode(),Path(q).read_bytes().decode(),master,oldhash).encode()
+              assert abs(len(src)-int(newsize))<10 and len(src)<len(old)
+              ast.parse(src)
+              changes.append((p,old,src))
+              paths.append(p)
+          deletion_names=set()
+          def verify_archived_entry(e):
+              p=e["path"]
+              assert p.startswith("topics/visible-flex-larger-amplitude/") and ".." not in p.split("/")
+              assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("ARCHIVE_CHANGED",p)
+              entry=git("ls-tree","origin/main","--",p).decode().split()
+              assert entry[0]=="100644" and entry[1]=="blob",("ARCHIVE_MODE",p)
+              data=git("show","origin/main:"+p)
+              assert len(data)==e["bytes"] and hashlib.sha256(data).hexdigest()==e["sha256"],("ARCHIVE_IDENTITY",p)
+              return data
+          for e in obj.get("retained_sources",[]):
+              verify_archived_entry(e)
+          for e in obj.get("delete_files",[]):
+              data=verify_archived_entry(e)
+              assert e["canonical"] in {v["path"] for v in obj.get("retained_sources",[])}
+              target=next(v for v in obj["retained_sources"] if v["path"]==e["canonical"])
+              assert e["sha"]==target["sha"] and e["sha256"]==target["sha256"] and e["bytes"]==target["bytes"]
+              deletion_names.add(e["path"]);changes.append((e["path"],data,b""))
+              print("VERIFIED_DUPLICATE_REMOVAL",e["path"],len(data),e["sha"])
+          if obj.get("fixture_deletions"):
+              prefix="topics/visible-flex-larger-amplitude/"
+              key=prefix+"notes/2026-11-12-strong-physical-merit-first-request-r1-tail-fixture_0001.json.gz"
+              expected={"path":key,"sha":"f9bc0a3018af9fc091fb1749741560bc880e47a9","bytes":302113,"sha256":"ac10e7b56340d2e918721a8590851b0a97c3bca597e57d21bb5aedbc71397c0d"}
+              assert obj["fixture_deletions"]==[expected]
+              proof=next(n for p,o,n in changes if p==prefix+"scripts/restore_first_request_fixture.py")
+              assert len(proof)==3810 and hashlib.sha1(b"blob 3810\0"+proof).hexdigest()=="efedeeaf7c1cef468005ed9296f5a788e861af04"
+              temp=pathlib.Path(os.environ["LARGER_WORK"],"fixture-verification")
+              temp.mkdir(parents=True,exist_ok=True)
+              command=temp/"restore.py";command.write_bytes(proof)
+              snapshot="8ef38046e8b04adc6da1093c0730e1fc8747c2c9"
+              if subprocess.run(["git","cat-file","-e",snapshot+"^{commit}"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+                  subprocess.run(["git","fetch","--depth=1","--filter=blob:none","origin",snapshot],check=True)
+              subprocess.run(["python3",str(command),"--repo",os.getcwd(),"--ref",snapshot,"--dest",str(temp)],check=True)
+              data=verify_archived_entry(expected)
+              assert (temp/key).read_bytes()==data
+              deletion_names.add(key);changes.append((key,data,b""))
+              print("VERIFIED_PROTOCOL_FIXTURE_REMOVAL",key,len(data),expected["sha"])
+          if obj.get("derived_deletions"):
+              recovery=obj["ready_recovery"]
+              manifest_change=next((n for p,o,n in changes if p==recovery["manifest"]),None)
+              script_change=next((n for p,o,n in changes if p==recovery["script"]),None)
+              assert manifest_change is not None and script_change is not None
+              manifest=json.loads(manifest_change)
+              if manifest["format"]=="larger-ready-extraction-recovery-v1":
+                  expected=[{k:row[k] for k in ("path","sha","bytes","sha256")} for row in manifest["rows"]]
+              elif manifest["format"]=="completed-port-norm-recovery-v1":
+                  assert manifest["snapshot"]=="8ef38046e8b04adc6da1093c0730e1fc8747c2c9"
+                  assert manifest["path"]=="topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-strong-m20-port-norms-recovery.json"
+                  identity=manifest["current"]
+                  expected=[{"path":manifest["path"],"sha":identity["gitblob"],"bytes":identity["bytes"],"sha256":identity["sha256"]}]
+              else:
+                  raise ValueError("Unknown historical representation recovery format")
+              assert obj["derived_deletions"]==expected
+              snapshot=manifest["snapshot"]
+              if subprocess.run(["git","cat-file","-e",snapshot+"^{commit}"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+                  subprocess.run(["git","fetch","--filter=blob:none","origin",snapshot],check=True)
+              temporary=pathlib.Path(os.environ["LARGER_WORK"],"ready-extraction-check")
+              temporary.mkdir(parents=True,exist_ok=True)
+              (temporary/"manifest.json").write_bytes(manifest_change)
+              (temporary/"restore.py").write_bytes(script_change)
+              subprocess.run(["python3",str(temporary/"restore.py"),"--repo",os.getcwd(),"--manifest",str(temporary/"manifest.json"),"--verify-only","--check-current"],check=True)
+              for e in obj["derived_deletions"]:
+                  data=verify_archived_entry(e)
+                  deletion_names.add(e["path"]);changes.append((e["path"],data,b""))
+                  print("VERIFIED_DERIVED_REMOVAL",e["path"],len(data),e["sha"])
+          a=obj["append"]
+          old=git("show","origin/main:"+a["path"])
+          addition=expand(a["content"])
+          assert len([x for x in addition.splitlines() if x])<=5
+          base=old
+          if a.get("archive"):
+              ar=a["archive"];ap=ar["path"]
+              assert a["path"]=="topics/visible-flex-larger-amplitude/log.md"
+              assert ap.startswith("topics/visible-flex-larger-amplitude/log/") and ".." not in ap.split("/")
+              assert len(old)==ar["bytes"] and hashlib.sha1(b"blob "+str(len(old)).encode()+b"\0"+old).hexdigest()==ar["sha"]
+              assert subprocess.run(["git","cat-file","-e","origin/main:"+ap],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode!=0
+              changes.append((ap,b"",old))
+              base=expand(ar["header"]).encode()
+              print("VERBATIM_LOG_ARCHIVE",ap,len(old),ar["sha"])
+          new=base+addition.encode()
+          assert len(old)<100000 and len(new)<100000
+          changes.append((a["path"],old,new))
+          after=before+sum(len(n)-len(o) for p,o,n in changes)
+          print("TOPIC_BEFORE",before,"TOPIC_AFTER",after)
+          assert after<=200000000
+          pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(after)+"\n")
+          for p,o,n in changes:
+              path=pathlib.Path(p)
+              if p in deletion_names:
+                  path.unlink()
+                  print("DELETE_REPRODUCIBLE",p,len(o))
+              else:
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
+                  print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
+          if plan:
+              outdir=Path(os.environ["LARGER_WORK"],"standalone")
+              for base,master,oldsize,newsize,oldhash in plan:
+                  p=scope+base
+                  subprocess.run([sys.executable,p,"--restore-standalone",str(outdir)],check=True)
+                  src=(outdir/base).read_bytes()
+                  assert src==git("show","origin/main:"+p)
+                  compile(src,p,"exec")
+                  print("IDENTICAL_READER",base,len(src))
+          reader_seen=set()
+          changed_paths={e["path"] for e in obj["files"]}
+          def materialize_reader(name):
+              import re,posixpath
+              assert name.startswith("topics/visible-flex-larger-amplitude/scripts/") and ".." not in name.split("/")
+              if name in reader_seen:return
+              reader_seen.add(name)
+              if name in changed_paths: body=pathlib.Path(name).read_bytes()
+              else:
+                  assert int(git("cat-file","-s","origin/main:"+name))<100000
+                  body=git("show","origin/main:"+name)
+                  pathlib.Path(name).parent.mkdir(parents=True,exist_ok=True)
+                  pathlib.Path(name).write_bytes(body)
+              assert len(body)<100000
+              for match in re.finditer(rb"from ['\"](\./[^'\"]+)['\"]",body):
+                  materialize_reader(posixpath.normpath(posixpath.join(posixpath.dirname(name),match[1].decode())))
+          if "restoration_base" in obj:
+              scope=obj["restoration_base"]
+              assert scope=="topics/visible-flex-larger-amplitude/"
+              def restored_path(p):
+                  assert not p.startswith("/") and ".." not in p.split("/")
+                  if p.startswith("topics/"):
+                      assert p.startswith(scope)
+                      return p
+                  return scope+p
+              obj["restore_inline"]=[restored_path(p) for p in obj.get("restore_inline",[])]
+              for e in obj.get("restore_ended",[]):
+                  e["path"]=restored_path(e["path"])
+                  for stage in e["stages"]:stage["reader"]=restored_path(stage["reader"])
+          for p in obj.get("restore_inline",[]):
+              preceding=next(o for name,o,n in changes if name==p)
+              reader="topics/visible-flex-larger-amplitude/scripts/restore_inline_review_identity_columns.mjs"
+              materialize_reader(reader)
+              expected=preceding
+              previous=json.loads(preceding)
+              if previous.get("inline_historical_identity_table") or previous.get("inline_source_identity_pool") or previous.get("inline_completed_identity_records") or previous.get("inline_whole_file_identity_projections"):
+                  prior=pathlib.Path(os.environ["LARGER_WORK"],"preceding-"+hashlib.sha256(p.encode()).hexdigest()+".json")
+                  prior.write_bytes(preceding)
+                  expected=subprocess.check_output(["node",reader,str(prior)])
+              restored=subprocess.check_output(["node",reader,p])
+              assert restored==expected,("ADMINISTRATIVE_RESTORATION_DIFFERS",p)
+              print("RC",p.removeprefix("topics/visible-flex-larger-amplitude/"),len(preceding),len(restored),hashlib.sha256(restored).hexdigest())
+          for index,e in enumerate(obj.get("restore_ended",[])):
+              current=e["path"]
+              for stage,s in enumerate(e["stages"]):
+                  materialize_reader(s["reader"])
+                  restored=subprocess.check_output(["node",s["reader"],current])
+                  assert len(restored)==s["bytes"] and hashlib.sha256(restored).hexdigest()==s["sha256"]
+                  assert hashlib.sha1(("blob "+str(len(restored))+"\0").encode()+restored).hexdigest()==s["git_blob_sha"]
+                  print("RO",e["path"].removeprefix("topics/visible-flex-larger-amplitude/"),stage,len(restored),hashlib.sha256(restored).hexdigest())
+                  current=str(pathlib.Path(os.environ["LARGER_WORK"],"old-"+str(index)+"-"+str(stage)+".json"))
+                  pathlib.Path(current).write_bytes(restored)
+          for index,assembly in enumerate(obj.get("source_assemblies",[])):
+              script=assembly["script"]
+              assert script in changed_paths and script.startswith("topics/visible-flex-larger-amplitude/scripts/") and script.endswith("/restore_original_modules.py")
+              output=pathlib.Path(os.environ["LARGER_WORK"],"source-closure-"+str(index))
+              command=["python3",script,str(output)]
+              if assembly.get("include_calibration"):command.append("--include-calibration")
+              subprocess.run(command,check=True)
+          pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n")
+          subprocess.run(["git","add","--",*paths],check=True)
+          PY
+          git -c user.name='Astra larger research' -c user.email='research@users.noreply.github.com' commit --file="$LARGER_WORK/message.txt"
+          if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
+          while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
+            until git pull --rebase origin main; do
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then exit 1; fi
+              sleep 10
+            done
+            python3 - <<'PY'
+          import base64,datetime,json,os,pathlib,re,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(["git",*a])
+          d=json.loads(pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes())
+          if d.get("encoding")=="base64":d=json.loads(base64.b64decode(d["content"]))
+          print(git("diff",d["baseline"],"origin/main","--",*d["rules"]).decode(),end="")
+          head=git("rev-parse","origin/main").decode().strip()
+          now=datetime.datetime.now(datetime.timezone.utc)
+          print("REBASE_READ_HEAD",head,"REBASE_READ_UTC",now.isoformat())
+          for p,s in d["rules"].items():assert git("rev-parse","origin/main:"+p).decode().strip()==s
+          hp=pathlib.Path("topics/visible-flex-larger-amplitude/HANDOFF.md")
+          text=hp.read_text()
+          matches=[v for v in text.splitlines() if v.startswith("Latest README comparison: ")]
+          assert len(matches)==1
+          text=text.replace(matches[0],"Latest README comparison: "+head,1)
+          assert len(text.encode("utf-8"))<10000
+          hp.write_text(text)
+          subprocess.run(["git","add","--",str(hp)],check=True)
+          subprocess.run(["git","commit","--amend","--no-edit"],check=True)
+          sha=git("rev-parse","origin/main:topics/visible-flex-larger-amplitude").decode().strip()
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+          with urllib.request.urlopen(req,timeout=60) as response: tree=json.load(response)
+          assert not tree.get("truncated")
+          blobs=[e for e in tree["tree"] if e["type"]=="blob"]
+          assert all("size" in e for e in blobs)
+          n=sum(e["size"] for e in blobs)
+          for name in git("diff","--name-only","origin/main","HEAD","--","topics/visible-flex-larger-amplitude").decode().splitlines():
+              for ref,sign in [("HEAD",1),("origin/main",-1)]:
+                  if subprocess.run(["git","cat-file","-e",ref+":"+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:n+=sign*int(git("cat-file","-s",ref+":"+name))
+          print("REBASE_TOPIC_BYTES",n);assert n<=200000000
+          pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(n)+"\n")
+          PY
+          done
+          printf 'PUBLISHED_HEAD '
+          git rev-parse HEAD
+          printf 'TOPIC_BYTES '
+          cat "$LARGER_WORK/topic-total.txt"
+          git diff-tree --no-commit-id --name-status -r HEAD
+      - name: Retain reproducible original outputs only as Actions artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: larger-6b811939-original-outputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/larger-note-publication/original-output-artifacts
+          if-no-files-found: ignore
+          retention-days: 90
