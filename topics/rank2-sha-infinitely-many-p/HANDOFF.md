@@ -15,3 +15,9 @@
 当两真Euler均零时，相关卷积的二项二阶矩恰为两派生类杯的负值。原W的奇异值精确为−e₀(Frλ)；保留residue不定性。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 实际同步：2026-12-10 09:46:49 UTC，Actions run 48518036055 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **494b9d3d1728f04d67bdcbca68065d692e353118**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1584补证：Infinitely many unit cylinders for the unmodified ratio modulo p
+
+强逼近和5处旧角色分离排除模p真实比值为有限离散平移分式。每个非零有限滤波在所有充分深层有任意多个单位父筒，尚非正比例。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
+
+实际同步：2026-12-10 09:46:52 UTC，Actions run 48518036055 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2705bad757bee3627d6906593542bfed3e5f7b7b**；相对前次已读提交，根 README 与本课题 README diff 均为空。

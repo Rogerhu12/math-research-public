@@ -263,3 +263,5 @@
 2026-12-10 09:46:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：Isolating one prime in the actual Robert derivative by two norms。以λ的tame范数及D_n范数去掉两旧p行，精度n−d时κλ完全等于指定λ₀单行。加入第二Robert类保同一系数，所需分离行数仍依全严格群。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:46:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The second joint tame moment at a Kolyvagin prime。当两真Euler均零时，相关卷积的二项二阶矩恰为两派生类杯的负值。原W的奇异值精确为−e₀(Frλ)；保留residue不定性。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:46:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：Infinitely many unit cylinders for the unmodified ratio modulo p。强逼近和5处旧角色分离排除模p真实比值为有限离散平移分式。每个非零有限滤波在所有充分深层有任意多个单位父筒，尚非正比例。完整源稿已逐字收录正式证明。
