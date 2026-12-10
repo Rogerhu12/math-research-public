@@ -1,4 +1,4 @@
-name: Shoot actual orthogonal geodesics from four flat rims to the exact untilted spindle
+name: Certify the intrinsic and extrinsic pair bounds on the actual two axial meridians
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186","b190b5b73f5dbb8c51bd55cfb24210df7565ac40","04b6af372be09d08381fc0c0799ae711da4e1572","f19447b52aa837cdec38390b57d994faca2c394b","80f24bf1ec2b125f6ada569a2b730eecf467103b"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","29330df0d08c9596c68956065dcf91b5f6a17783","f71bb85093d7c29911788b1a70cb1489600d58c5"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,8 +65,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile coaxial_world_geodesics.py
-      - name: Solve twelve low-slope shoulder inputs with powered near-flat normal fields and all real seams
+          python -m py_compile strong_spindle_geodesic_arc_gate.py
+      - name: Validate all physical hard pieces and seventeen marks for three widened circular mouths
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -77,7 +77,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import ast,pathlib,hashlib,json
-          todo=["coaxial_world_geodesics"]
+          todo=["strong_spindle_geodesic_arc_gate"]
           manifest={}
           while todo:
               m=todo.pop()
@@ -92,14 +92,14 @@ jobs:
               manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
           print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
           PY
-          python coaxial_world_geodesics.py
+          python strong_spindle_geodesic_arc_gate.py
 
 
       - name: Preserve all original developed rim frames and scalar audits
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-coaxial-geodesics-from-actual-flat-mouth
+          name: sp-actual-coaxial-antimeridian-comparison
           path: |
-            ${{ runner.temp }}/sp-snapshot/full_coaxial_world_geodesics.json
+            ${{ runner.temp }}/sp-snapshot/full_parallel_arc_gate.json
           if-no-files-found: error
