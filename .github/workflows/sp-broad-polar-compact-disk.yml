@@ -1,4 +1,4 @@
-name: Solve two nonumbilic open-disk joins by backward development from a truly flat collar
+name: Enclose three genuinely wide receivers with the lower-slope nonumbilic cap
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186","b190b5b73f5dbb8c51bd55cfb24210df7565ac40","04b6af372be09d08381fc0c0799ae711da4e1572"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","94c0fa1aa984f0bf17cb963849c68bf5c3662208"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,8 +65,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile glancing_spindle_bvp.py
-      - name: Solve twelve low-slope shoulder inputs with powered near-flat normal fields and all real seams
+          python -m py_compile directed_low_p_wide_cuffs.py
+      - name: Validate all physical hard pieces and seventeen marks for three widened circular mouths
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -77,7 +77,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import ast,pathlib,hashlib,json
-          todo=["glancing_spindle_bvp"]
+          todo=["directed_low_p_wide_cuffs"]
           manifest={}
           while todo:
               m=todo.pop()
@@ -92,14 +92,14 @@ jobs:
               manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
           print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
           PY
-          python glancing_spindle_bvp.py
+          python directed_low_p_wide_cuffs.py
 
 
       - name: Preserve all original developed rim frames and scalar audits
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-inward-true-glancing-spindle-annuli
+          name: sp-low-slope-explicit-widened-cuff-certificates
           path: |
-            ${{ runner.temp }}/sp-snapshot/full_glancing_rim.json
+            ${{ runner.temp }}/sp-snapshot/full_directed_low_p.json
           if-no-files-found: error
