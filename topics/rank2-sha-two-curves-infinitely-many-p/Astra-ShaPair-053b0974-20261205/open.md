@@ -103,3 +103,5 @@ R292把同一原B准确写为ell_p(A_d(q))+a ell_p(Z_d(q))的首位，ell=log+or
 R293给原ordA+aordZ的真实负Atkin权四period及ℒ≡3/2，不给principal log同一global积分等式；也未给该投影seed primitive或该period非零。局部内点finite log在bounded degree Iwahori矩元外、char0三阶非零，只排这些pointwise重写，不排真正closed cycle/coboundary或divided lattices。当前继续实际Bockstein/完整torus链。
 
 R294已把6d21原稀疏首位精确为m1，J137=256/J219=4096，全部good inert p≥7原marked additive 2p−2系数非零。它属于cubic Tate twist，与原χ1及原mixed临界系数不同；不以该全p辅助非零替原G1/G2。当前继续原真实PGL2闭链及指定两row的跨p非零。
+
+R295现在确有原C闭链与H¹(PGL₂(Fp),V/J)的一维c，pair=−2B且[C]=−B生成元。必须独立证明原两算术cycle至少一个在无限p非零；ambient H1非零、抽象modp²群extension不分裂、或完整V中class零都不是它。完整char0 frame变化的非factorization差在p²，仅排精确全source重写，不排所需首位global比较。

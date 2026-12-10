@@ -34,9 +34,15 @@ R293完整dyadic type与W⊗P1旗标给两条非CM weight4、level32p、trivial-
 
 good fiber上的vertical scalar不改dlog，全部旧torsion étale及2,d,u单位，故对每个p≥7、p≡3(4)、p∤2d系数恰−256/u或−4096/u且非零，未除factorial导数价恰1。残余角色为cubic Tate-twisted pair，非原χ1；没有原mixed leading/whole上界。继续实际原闭链非零及原字符关系。
 
+## R295：原首digit的真有限群闭链
+
+[完整证明](results/R57-two-hundred-ninety-fifth-supplement-a-closed-finite-group-cycle-for-the-original-supersingular-digit.md)。G=PGL₂(Fp)、V=Sym^(2p+2)det^(−p−1)、Q=θ²，J=dsl₂·Q三维，M=V/J。c(g)=(g̃Q−Q)/p modJ定义与lift无关，原middle L杀J且Lc=−2k_p(g)。完整old三个Hecke index给C=Σw_x L[g_x]；对任P∈V用实际rank1 integral projector及原ground全period0证∂C=0，不只检一个seed。
+
+U限制为regular⊕长p−1块⊕trivial，H1两top的normalizer权1/h³使H¹(G,M)恰Fp·c；c(u)top2，真正cycle ℓ_R[u]配对2，故[C]=−B_d(q)[ℓ_R[u]]。H¹(G,V)=0，连接至H²(G,J)是真projective congruence extension。ambient非零仍未证明指定原两C有无限非零。char0全三球frame变分note给真非factorization但差在p²，不否定当前首位或冻结原frame。
+
 ## 提交、规则和同步
 
-R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555；R292数学6a67420ff054429047a65edaf1bb6e0aed0ce2fd/main01ea50fdc97443aec7796db6c3bf33500dee1c05/#85-7574473677；R293 maina2577aa2e6bae198aa827a7bea43cdb2c54ae0d9/#85-7574641205。更早完整hash保归档。
+R294数学96f711728b6037f1a1870270b6d3719ba4efb8ac/main7efd9984cdf4af4add86665bd8d3ae6ba0fe1586/#85-7574836834，#84-7574837072已协调保6d21先权。R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555；R292数学6a67420ff054429047a65edaf1bb6e0aed0ce2fd/main01ea50fdc97443aec7796db6c3bf33500dee1c05/#85-7574473677；R293 maina2577aa2e6bae198aa827a7bea43cdb2c54ae0d9/#85-7574641205。更早完整hash保归档。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
