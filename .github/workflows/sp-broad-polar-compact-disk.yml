@@ -1,4 +1,4 @@
-name: Distribute meridional curvature on twenty-four complete regular polar caps
+name: Verify the scaled cut for the monotone polar curvature comparison
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 jobs:
-  distributed_polar_cap:
+  regular_pole_lines:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -38,40 +38,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Recover the four exact pure modules
+      - name: Read exact finite positive-cap matching program
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/impedance"
-          t=topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer
-          git show "HEAD:$t/actual_r1511_outer.py" > "$RUNNER_TEMP/impedance/old.py"
-          git show "$GITHUB_SHA:$t/alternating_physical_tail.py" > "$RUNNER_TEMP/impedance/alternating_physical_tail.py"
-          git show "$GITHUB_SHA:$t/hermite25_right_bridge.py" > "$RUNNER_TEMP/impedance/hermite25_right_bridge.py"
-          git show "$GITHUB_SHA:$t/physical_primary_phase.py" > "$RUNNER_TEMP/impedance/physical_primary_phase.py"
-          git show "$GITHUB_SHA:$t/finite_core_distributed_positive_pole.py" > "$RUNNER_TEMP/impedance/finite_core_distributed_positive_pole.py"
-          cd "$RUNNER_TEMP/impedance"
-          python - <<'PY'
-          import ast,hashlib
-          from pathlib import Path
-          for fn,b,h in [('finite_core_distributed_positive_pole.py',8401,'173dac663a08924c17ab1776f842ae3d33d32bff'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
-              v=Path(fn).read_bytes()
-              assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
-          t=Path('old.py').read_text()
-          fn=next(a for a in ast.parse(t).body if isinstance(a,ast.FunctionDef) and a.name=='finite_first_field')
-          Path('finite_price.py').write_text('import numpy as np\n'+ast.get_source_segment(t,fn)+'\n')
-          PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 numba==0.61.2
-          python -m py_compile finite_price.py alternating_physical_tail.py hermite25_right_bridge.py physical_primary_phase.py
-      - name: Solve all twenty-four original positive-cap allocations and audit the actual fixed endpoint field
-        env:
-          OPENBLAS_NUM_THREADS: '1'
-          OMP_NUM_THREADS: '1'
-          MKL_NUM_THREADS: '1'
-        run: |
-          cd "$RUNNER_TEMP/impedance"
-          python finite_core_distributed_positive_pole.py
+          cd "$RUNNER_TEMP"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_core_positive_pole.py" > finite_core_positive_pole.py
+          test "$(git hash-object finite_core_positive_pole.py)" = df0e74e9cdaca16c7a64933bce3eef5cc64f419e
+          test "$(wc -c < finite_core_positive_pole.py)" = 3971
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_core_positive_pole_scale.py" > finite_core_positive_pole_scale.py
+          test "$(git hash-object finite_core_positive_pole_scale.py)" = 472b7008d69fac8a020dc56fe0b7bac75a2e507e
+          test "$(wc -c < finite_core_positive_pole_scale.py)" = 1542
+          python finite_core_positive_pole_scale.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-distributed-cap-curvature-and-cauchy-lines
-          path: ${{ runner.temp }}/impedance/distributed_cap_native
-          if-no-files-found: error
+          name: finite-core-scaled-positive-pole
+          path: ${{ runner.temp }}/positive_pole_scale_native
+          if-no-files-found: warn
