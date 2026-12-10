@@ -43,12 +43,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-seventy-third-supplement-simultaneous-differences-and-nonzero-minors-of-every-size.md)：固定步长含一个辅助 $q-1$ 后，任意尺寸的真实比值 Hankel 行列式几乎所有平移非零，例外分成有限条指数间隔列。双坏时除权的四次幂后，所有匹配 $p>2m$ 同时至少 $4m+(1+v_p(t))m(m-1)$ 价。
 
+## R374：指定窗口同步逼近两条原曲线缺的两阶
+
+[全证](results/R57-three-hundred-seventy-fourth-supplement-a-prescribed-nonzero-simultaneous-approximation-to-the-two-missing-coefficients.md)：用 $2t,3t,\ldots,(4t+2)t$ 上的真实周期比构成一个必非零数，同时读出所有匹配素数处除权平方后的常数和一次项。若 G1 失败，R354 权列上该数的对数高度至少 $t\exp(0.31\log t/\log\log t)$，插值本身只增 $O(t)$。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：估计短起点的多权差分和周期比值，分离必然出现的二次整除与两原群的额外部分。
+下一步：R374 指定窗口读出额外两阶，须在这些真实周期上省去非研究位分母，或直接估计外插数高度。
 
-最近读点：08f9712c793936c85708d4eb293cc7f63b0ec05d
+最近读点：9cbb441120a15a2a202a2a895e742a2f7ab82c7c
