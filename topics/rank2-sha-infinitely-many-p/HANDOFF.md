@@ -39,3 +39,9 @@
 原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
 
 实际同步：2026-12-10 04:55:20 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ecdeea222c47139c337e4a4d41c0f8e1f92ca8e1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 恢复后的原生同步与当前接口
+
+2026-12-10 05:01:49 UTC，主会话在 `/tmp/rank2-sha-root-0458` 的新部分克隆实际执行 `git pull --rebase origin main` 至 **1ecb37be67c35073376e2717a1b093ef8319a746**；相对 **ecdeea222c47139c337e4a4d41c0f8e1f92ca8e1**，根 README 和本课题 README diff 均为空。前次终端 session 输出中断没有被用作同步回执；此处为恢复后重新完成的实际拉取。
+
+Actions 209 已逐条推送并由主会话完整读日志：R1574 的完整有向 toric/Mellin 与全部 Cauchy Hecke 方程、R1572 同一 ordinary 全系列及 global Robert 类等式、R1573 同一个 tail Hankel 理想的全阶 native 二次下界和全素二次上界均正式登记。当前继续控制二次系数随 L 的增长，以及 native tame=1 分量的真实 Fourier 能量；所有有限层非零和条件阈值均不作主目标完成。
