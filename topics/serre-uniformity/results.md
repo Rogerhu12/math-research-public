@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles**（已证明）：[完整证明](results/R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles.md)。任意实际 K 与全部已达层：在原判别式扭曲，真分歧与极点的分支点差由同一个 Hecke 理想消灭，给线性秩和每个指定奇阶模二剩余系统的正秩升举。单素层若两轨兼有，原点的 Hecke 秩至少 (p−1)/2 或 (p−3)/2，并同时约束旋转扭及两号乘积扭。
+
 - **R2119-one-odd-congruence-determines-the-entire-cm-level-in-the-five-fields**（已证明）：[完整证明](results/R2119-one-odd-congruence-determines-the-entire-cm-level-in-the-five-fields.md)。五个固定奇 CM 域仅一条 E[p]≅B[p] 即迫有真极；不预设共同二标也有 E[m]≅B[m] 当且仅当 m∣N（全部极阶 gcd），原大异常素和深度恰为 N 的大素因子及其指数。若 J=t³ 则 d=11 全排，其余四域 t²+12t+144=3dz²，负号奇阶极另受模 12 限制。
 
 - **R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve**（已证明）：[完整证明](results/R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve.md)。实际 K=Q(i)，平方分母、指定高斯侧二进指数为 2。若该侧 R 的素因子均 1 mod 8、pR 的二次非剩余图有奇数棵生成树，则整点有 R≫εp^{1/7−ε}，尤其排除 R=1。用同余数曲线的解析导数整性消去调节子；任意解析秩一的相应目标也有实尖估计。

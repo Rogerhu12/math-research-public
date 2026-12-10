@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5f95de6ce0c0fdd4bb077bc38484b1ce3a402aea。
+最近读过 README 的提交：c02235442ea1f5d4939c02f8f2439ed75288aa98。
 
 ## 近期已证明
+
+- **R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles**（已证明）：[完整证明](results/R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles.md)。任意实际 K 与全部已达层：在原判别式扭曲，真分歧与极点的分支点差由同一个 Hecke 理想消灭，给线性秩和每个指定奇阶模二剩余系统的正秩升举。单素层若两轨兼有，原点的 Hecke 秩至少 (p−1)/2 或 (p−3)/2，并同时约束旋转扭及两号乘积扭。
 
 - **R2119-one-odd-congruence-determines-the-entire-cm-level-in-the-five-fields**（已证明）：[完整证明](results/R2119-one-odd-congruence-determines-the-entire-cm-level-in-the-five-fields.md)。五个固定奇 CM 域仅一条 E[p]≅B[p] 即迫有真极；不预设共同二标也有 E[m]≅B[m] 当且仅当 m∣N（全部极阶 gcd），原大异常素和深度恰为 N 的大素因子及其指数。若 J=t³ 则 d=11 全排，其余四域 t²+12t+144=3dz²，负号奇阶极另受模 12 限制。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-odd-squareclass-and-symplectic-type-of-the-original-gaussian-quartic-target**（已证明）：[完整证明](results/R2119-the-odd-squareclass-and-symplectic-type-of-the-original-gaussian-quartic-target.md)。实际 K=Q(i)，高斯四次靶的奇平方类恰为原分母的平方自由核 s，p 处四次支撑消失。p≡7(8) 时反向 R(x) 的模 p 非平方素数恰为宽度非四倍的惰性极；p≡3(8) 用系数素处 Weil 乘子从 s 和二进位确定全局符号。给三个实际有理秩与支撑图的必要条件。
 
-- **R2119-a-reciprocal-cardano-character-with-the-quadratic-twist-by-minus-one-at-an-original-eisenstein-prime**（已证明）：[完整证明](results/R2119-a-reciprocal-cardano-character-with-the-quadratic-twist-by-minus-one-at-an-original-eisenstein-prime.md)。实际 K=k₂=M、整 J，取 Z=U,V 及 x=Zb^h（h=0,±1）。存在统一分配 {r_U,r_V}={0,2}；除 e₃(A_x) 奇、W₃(A_x)(−3/R_x)=+ 且 v₂(4^{1−h}x)≡2r_Z 三者同时成立，皆有 p≪η(1+R_x)^{1+η}。v₂b≢2 时每侧至少两行。
-
 ## 当前缺口和工作文件
 
-用原判别式扭曲的分歧轨与尖点轨约束同一真实 Hecke 轨；保留任意 K 与任意单素层。
+从同一实际扭曲上的模二剩余系统追踪中心值；把全部极点的有界重数高度估计扩到高斯角。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
