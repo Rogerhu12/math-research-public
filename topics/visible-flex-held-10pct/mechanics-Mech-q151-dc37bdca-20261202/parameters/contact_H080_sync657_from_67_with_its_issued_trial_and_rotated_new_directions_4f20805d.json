@@ -1,0 +1,67 @@
+{
+  "schema": "q151-H080-sync657-uniform-pair-rotated18-v1",
+  "entry": [
+    "scripts/contact_H080_sync657_preserve_67_and_rotate_only_after_pending_work_4f20805d.py",
+    "feadff1fa9667665aefd7989cf9a73d39cffc8dc56cceb7e52ac2790d3afa4d9"
+  ],
+  "delegate_worker": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "delegate_request": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ],
+  "paired_helper": [
+    "scripts/pair_H080_sync657_in_the_saved_allowed_basis_without_a_natural_reference_4f20805d.py",
+    "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2"
+  ],
+  "coefficient_helper": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "case": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+  "continued": [
+    "results/runs/48630198972/extension-1-read-H080-sync657-after-61-steps-and-the-first-unassigned-ray/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+    "334a71cbd6bbc559318568715ca22ca0dc9ded38f261c63ff5ac48e8f9ea2d34"
+  ],
+  "scope": "Retain each original direction and paired partial; solve in the rotated block only for a new direction",
+  "direction_policy": {
+    "schema": "q151-H080-657-first-rotated18-trust-solve-v1",
+    "proposal": [
+      "scripts/rotate_18_at_fixed_radius_in_H080_sync657_original_652_space_4f20805d.py",
+      "de5726d373ec1fbc7896be2040bd3ac6bdb30f334b9137543ca9f5f80f9620f5"
+    ],
+    "solver": [
+      "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+      "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc"
+    ],
+    "scaled_solver": [
+      "scripts/equilibrate_coupled_ball_step_at_the_original_radius_4f20805d.py",
+      "6ff2e96457bb32e32c54d78f479994c1db5a269f5c1b1bcd6456f9254bc7f6dd"
+    ],
+    "prior_wrapper": [
+      "scripts/contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+      "57819f5c3f71f1fa09fa9201d304031d9c3d4d5d6822f9fa47f12a096c259afd"
+    ],
+    "model_check": [
+      "scripts/H080_sync657_exact_directional_form_4f20805d.py",
+      "ef7146e3fb25e22fafb7afa01c1c1c3db033ae3b1525b4a8e9cbe676fec1af20"
+    ],
+    "matrix_samples": [
+      "results/runs/48609275551/extension-1-H080-sync657-rotate-18-with-exact-small-products-and-original-step-check/output/H080_s657_three_models_rotated18.json",
+      "4a63f9ffbc1253a55390a1fd336beeb3dec1bc2d5329d70898392e05f23940cf"
+    ],
+    "opening_radii": [
+      0.0001,
+      1e-06
+    ],
+    "exact_model_tolerance": 0.001,
+    "actual_acceptance": "Original paired work, control, orientation and measured radius feedback; no predicted acceptance",
+    "fallback": "Original shifted direction at the original radius"
+  }
+}

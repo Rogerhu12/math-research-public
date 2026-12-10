@@ -1,0 +1,18 @@
+{
+  "name": "a60-M9-release-original-chord-at-its-two-measured-fold-states",
+  "script": "fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.json",
+    "--request-sha",
+    "faea087c51ffd9889593dbd4f5c9b0087560a61bfebacc44025bbef086eef353",
+    "--minutes",
+    "265"
+  ]
+}

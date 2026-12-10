@@ -1,0 +1,26 @@
+{
+  "fold_registration": [
+    "parameters/fold_a60_M11_local_coupled_fold_from_its_two_measured_M9_centers_4f20805d.json",
+    "d2e081b8654bf25d2f7289b1e01120ccb9ef3c4e4874a6871b299155691d1128"
+  ],
+  "frame_request": [
+    "parameters/fold_a60_M9_actual_affine_101_neighbor_wall_4f20805d.json",
+    "a0158bc47bc039fc6acc2d05ea06b18c44dd73994508993a6c9776241f7baba0"
+  ],
+  "released_M11": [
+    "results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json",
+    "030ebc33b7e5531419f35b721b9113e92c39b293cceeec0b1d9416b1c8ba84a4"
+  ],
+  "operators": {
+    "scripts/fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.py": "5afb3c79b6f8d6ea96aa6240f4dc2d4d6862e4803b205f3e878a1c810a778d0e",
+    "scripts/fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py": "3370ed817d6d95a980fa3f3b072f8ee5995833d395a9f44b25943b39fbdde609",
+    "scripts/fold_a60_M11_finite_chord_field_and_direct_equilibrium_actions_4f20805d.py": "4ae453ea446c57d0dc6b474e1364c06eb9552ab5861b6151d915b2f700cbaf90",
+    "scripts/fold_a60_M11_original_chord_direct_work_at_its_measured_affine_fields_4f20805d.py": "ca711393bca0a0e2ec0df92f6e1e55dc9b1463fbd8b5c101f32af7715a7066ff",
+    "scripts/fold_a60_material_chord_physical_rank_4f20805d.py": "56fd4e6cd5cb940713c6e5a3ef8fff5923c8f3f29a426c66c13b3a98ffa825fa",
+    "scripts/fold_a60_original_affine_neighbor_walls_from_measured_local_center_4f20805d.py": "58115a1fadf7da1dec419d88d37695ba4742b1de8dd116336b59242a40f2e183",
+    "scripts/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d.py": "293c4fed4980f2effbd71354033f7f61321c1f0d883bdbb3d06f6d099f613d21",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.py": "e6824acc29f850d23624df7effee44e99703a2660820c3922c10d623ed8f1c83"
+  }
+}

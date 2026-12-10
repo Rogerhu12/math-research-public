@@ -1,47 +1,45 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 744,
+  "batch": 745,
   "jobs": [
     {
-      "name": "read-H020-free295-after-the-two-short-trials-and-the-original-K36",
-      "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+      "script": "contact_H080_sync657_preserve_67_and_rotate_only_after_pending_work_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/observe_H020_soft295_after_the_two_original_short_trials_and_K36_4f20805d.json",
+        "{task}/parameters/contact_H080_sync657_from_67_with_its_issued_trial_and_rotated_new_directions_4f20805d.json",
         "--plan-sha256",
-        "69d44161e0eae9d511f5aa2440d0e6eee53171969299e7e270b8ec0e11fa46fc",
+        "8ecf32d28639aea29936c3363908adc267af402de346001a3a103075769b38ee",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     },
     {
-      "name": "read-H080-free265-after-635-step-0005-and-1988-paired-tiles",
-      "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+      "name": "a60-M9-release-original-chord-at-its-two-measured-fold-states",
+      "script": "fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/observe_H080_free265_after_1988_blocks_and_five_accepted_points_4f20805d.json",
-        "--plan-sha256",
-        "474965797083a48c734f10145b0b689fbc659ec91e977c47658967030361bc46",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
-      "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/observe_H060_free80_F51_after_the_first_128_short_pair_blocks_4f20805d.json",
-        "--plan-sha256",
-        "e57505a85c237571484183c8a017f2a350e1ac4d4239debe1222ef6ed2ee8e8d",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "{out}",
+        "--request",
+        "parameters/fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.json",
+        "--request-sha",
+        "faea087c51ffd9889593dbd4f5c9b0087560a61bfebacc44025bbef086eef353",
+        "--minutes",
+        "265"
       ]
     }
   ]

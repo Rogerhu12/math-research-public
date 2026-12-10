@@ -1,0 +1,57 @@
+{
+  "schema": "q151-H080-sync657-saved-basis-positive32-readback-v1",
+  "entry": [
+    "scripts/read_H080_sync657_rotated18_after_the_67_step_parent_4f20805d.py",
+    "20b5f2946f6584c3dc93779427e4e8b3dfe133827a0817bfc7bf5c3ebf9916ea"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_sync657_from_67_with_its_issued_trial_and_rotated_new_directions_4f20805d_job.json",
+    "c042fff026d1ebb9dc1b787aaa82a772807272919577e0c437b650c599838e0d"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": {
+    "run_id": null,
+    "job_id": null,
+    "source_commit": null,
+    "archive_id": null,
+    "archive_name": null,
+    "archive_bytes": null,
+    "archive_sha256": null
+  },
+  "original_step_conclusions": {
+    "7": null,
+    "10": null,
+    "11": null,
+    "12": null
+  },
+  "reader_case": null,
+  "execution_bridge_schema": "q151-read-H080-sync657-rotated18-v1",
+  "execution_wrapper": [
+    "scripts/contact_H080_sync657_preserve_67_and_rotate_only_after_pending_work_4f20805d.py",
+    "feadff1fa9667665aefd7989cf9a73d39cffc8dc56cceb7e52ac2790d3afa4d9"
+  ],
+  "execution_plan": [
+    "parameters/contact_H080_sync657_from_67_with_its_issued_trial_and_rotated_new_directions_4f20805d.json",
+    "8ecf32d28639aea29936c3363908adc267af402de346001a3a103075769b38ee"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ]
+}

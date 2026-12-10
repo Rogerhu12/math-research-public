@@ -1,0 +1,22 @@
+{
+  "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+  "script": "contact_H080_sync657_preserve_67_and_rotate_only_after_pending_work_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_sync657_from_67_with_its_issued_trial_and_rotated_new_directions_4f20805d.json",
+    "--plan-sha256",
+    "8ecf32d28639aea29936c3363908adc267af402de346001a3a103075769b38ee",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
