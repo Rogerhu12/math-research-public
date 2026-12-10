@@ -53,3 +53,9 @@ opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W
 原椭圆单位的cyclotomic范数在ω⁻¹分量对圆单位的真倍率为带标记及旧Euler修正的Stickelberger元；特殊化为(s²−s⁻²)(1−p)²/450倍固定K₃调节子。原逆椭圆系数在范数核上非平凡，不能据此推出原cup秩界。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
 
 实际同步：2026-12-10 08:21:42 UTC，Actions run 48503833203 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f63ef5c7a6eb01d4d72290d7edc69ec7fd092f6b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 当前直接入口与推送回执
+
+R1581 已把原惯型测度的所有扭转分开。现攻：在逐层停止于首个活跃父盘的树上，能否控制总活跃电流，或改变原 Hankel 测试以免损失活跃比例；每筒全支撑本身不等于每筒质量非零。另攻 R1579 中固定严格 MW 商的全部对偶而非一条生成像。R1580 整体面插值的真实首导高度已至临界量，未得严格节省。原 $F'_p(0)\ne0$ 在无穷个研究素数仍待证。
+
+已读 run 48501010594、48503427351、48503833203 的登记日志；依次推至 580786ae69067cb1dac31807bfc864cee09a313d、5cd03b0687c3e29be3c68e4091940b40c215e550、aa8e3d1616940986aa17cd20727ab84782a21d47。中间 run 的首次推送碰到远端引用变化，立即 rebase 再推成功，逐次同步详见上文。08:14 UTC 左右本地重建部分克隆又遇终端断线，未收到本地 pull 回执；以远端实际成功的部分克隆、拉取和 README 差异为准。最新两份已读 blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
