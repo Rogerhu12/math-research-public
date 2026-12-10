@@ -15,3 +15,9 @@
 原648旧轨的Robert unit U91在inverse tame整局部对数坐标中，以k=p−2的同一CM Eisenstein trace检测opposite H²_rev(T/p(1))。有限层Gras、完整椭圆单位生成与marked局部index共同给精确unit等价，且unit时所有p^a target消失；这不是原CLS的k=p矩。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
 
 实际同步：2026-12-10 06:19:09 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f5f848c9df420a76ef38e5d2a63d427ec45b8886**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1577补证：A fixed motivic K2 class and the exact opposite Fitting ideal
+
+固定Xi=Eis_M^1(Tr[Ω/90])的真实p-regulator给Fitt0 H²_rev(K,T(1))=(locπ z_p)，含零理想；两变量整perfect复形的cofactor向量保留全global index，Kings比较付清所有Euler/旧因子。Actions 48483150377直接原648轨核p=31、67的逆矩为unit，故两处opposite全层acyclic；未把它当原Sha的非零证书。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
+
+实际同步：2026-12-10 06:19:13 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **afde228e5a379511d74d80a768f99456decd5def**；相对前次已读提交，根 README 与本课题 README diff 均为空。

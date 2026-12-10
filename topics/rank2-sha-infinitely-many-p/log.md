@@ -157,3 +157,5 @@
 2026-12-10 06:19:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：Simultaneous active disks in the original determinantal ideal。首活动层h、d=p^(h−1)个parent中有s个真实active时，固定过收敛Vandermonde多项式同时逼近全部盘idempotents，双边测试都回到同一整数网格，给全部m的limsup e_m/m²≤(dτ+v_p(d!))/s。s=d时native极限τ+v_p(d!)/d；single-support盘亦给全m系数τ+h−1。完整源稿已逐字收录正式证明。
 
 2026-12-10 06:19:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：The inverse-character Robert unit and the opposite obstruction。原648旧轨的Robert unit U91在inverse tame整局部对数坐标中，以k=p−2的同一CM Eisenstein trace检测opposite H²_rev(T/p(1))。有限层Gras、完整椭圆单位生成与marked局部index共同给精确unit等价，且unit时所有p^a target消失；这不是原CLS的k=p矩。完整源稿已逐字收录正式证明。
+
+2026-12-10 06:19:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：A fixed motivic K2 class and the exact opposite Fitting ideal。固定Xi=Eis_M^1(Tr[Ω/90])的真实p-regulator给Fitt0 H²_rev(K,T(1))=(locπ z_p)，含零理想；两变量整perfect复形的cofactor向量保留全global index，Kings比较付清所有Euler/旧因子。Actions 48483150377直接原648轨核p=31、67的逆矩为unit，故两处opposite全层acyclic；未把它当原Sha的非零证书。完整源稿已逐字收录正式证明。
