@@ -1,4 +1,4 @@
-name: Bound the full weak Codazzi curvature flux from the finite nonround cap
+name: Reconstruct mixed resonant polar disks and develop their physical full-width continuations
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -69,21 +69,20 @@ jobs:
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_polar_cauchy.py" > finite_polar_cauchy.py
           test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/cap_codazzi_curvature_dual.py" > cap_codazzi_curvature_dual.py
-          test "$(git hash-object cap_codazzi_curvature_dual.py)" = db279d75289a89b7d274eac0392f27139cc04c96
-          python -m pip install --only-binary=:all: cvxpy==1.7.2 clarabel==0.11.1
-          python -m py_compile cap_codazzi_curvature_dual.py
-      - name: Solve six full boundary-flux majorants and check each on independent nodes
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mixed_finite_polar_disks.py" > mixed_finite_polar_disks.py
+          test "$(git hash-object mixed_finite_polar_disks.py)" = acb26f915603113f302fdc2d7b083a78132f3a88
+          python -m py_compile mixed_finite_polar_disks.py
+      - name: Recover sixteen finite height and Cartesian disk inputs and propagate their complete rim data
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python cap_codazzi_curvature_dual.py
+          python mixed_finite_polar_disks.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-true-finite-cap-dual-curvature
-          path: ${{ runner.temp }}/codazzi_dual_native
+          name: sp-two-resonance-actual-polar-disks
+          path: ${{ runner.temp }}/mixed_caps_native
           if-no-files-found: error
