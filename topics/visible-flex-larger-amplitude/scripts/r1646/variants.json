@@ -1,0 +1,35 @@
+{
+ "first": [
+  "45b480e7a2901cbd9c5bfc9f78b03b307896c67351dfb63d5f2682cec5cd3422",
+  [
+   [
+    0,
+    362
+   ],
+   "        L0=h/10-one*9/1000;",
+   "        R0=h*105/1000+one*6/1000;",
+   [
+    364,
+    412
+   ],
+   "for i in [[-1,0],[8,26],[40,64],[87,110],[119,127]][w]:",
+   "    txt=tape(i,128)",
+   "    for Q,N in [(256,240),(512,480)]:",
+   "        b=check(i,128,Q,N,txt)",
+   "        rows.append(b)",
+   "        print(\"NARROW\",json.dumps({k:y for k,y in b.items() if k!='params'}))",
+   "raw=json.dumps(rows).encode()",
+   "Path('narrow.json').write_bytes(raw)",
+   "print(\"DIGEST\",\"narrow.json\",len(raw),hashlib.sha256(raw).hexdigest())"
+  ]
+ ],
+ "bounds": [
+  "ec417869cbf34dc0c9f45353d8fd6b2ebf0363dbc3339af03cd758f542d5cf62",
+  [
+   [
+    0,
+    424
+   ]
+  ]
+ ]
+}

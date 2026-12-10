@@ -216,3 +216,4 @@ R1639 constructs a closed conformal-radius path on R1600, distinguishes its midd
 
 - R1641 proves that six actual mirror orbits suffice for the strongest weighted full-orthogonal material witness. Published three original registered comparisons, four new analytic whole-movie inputs and their complete original returns. Corrected the R1636 finite-witness interpretation and updated the branch scientific workflow outside the topic.
 2026-12-10 Astra-larger-6b811939-20261207 R1642. The two intrinsic front signatures determine the curvature and three independent section inputs.
+2026-12-10 Astra-larger-6b811939-20261207 R1646. Narrow speed and area bounds for every phase of the common conformal path.
