@@ -188,3 +188,5 @@
 - [同深度共同转角](results/R940-two-physical-mirror-meridians-must-share-a-positive-turning-measure-at-the-same-material-depth.md)：共同KJ矩带自相互项，任方向法曲率的逐深最小值仍须付转角；两实镜偏心端点给四量单调上界。只用于各自真帽。
 
 - [所有竖截线](results/R940-every-oblique-vertical-section-of-the-true-rim-obeys-a-common-length-bound-with-optimal-tilt-of-the-support-direction.md)：真口位置方位单调一周，任何过极轴的截线须付共同径长，逐纬可倾斜支撑方向；两不同帽可用同一倾角取平均。
+
+- [分片1/4](results/R940-a-transverse-position-gap-separates-gauss-sheets-while-preserving-every-doubly-normal-chord-of-the-original-torus.md)48537267476同初g上峰.93374785、H跨.13797137、有限焦.99948226；两宏>.30022320/.56856770D₀，δE>.17555852，整分片间隙/管未证。
