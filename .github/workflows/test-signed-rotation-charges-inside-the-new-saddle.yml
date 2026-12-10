@@ -1,0 +1,103 @@
+name: Reshape the second saddle inside both signed projections
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261210-second-physical-saddle-and-signed-area-fitting.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  positive_common_shape_system:
+    runs-on: ubuntu-latest
+    timeout-minutes: 160
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_second_physical_saddle_by_two_smooth_signed_degree_charges_and_the_actual_roll_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_424_disk_in_cartesian_positions_with_common_closed_pole_and_positive_density.py
+            /topics/visible-flex-new-mechanism/computations/20261210-second-physical-saddle-and-signed-area-fitting.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerics
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 
+      - name: Restore only the physical first shoulder
+        id: getrim
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,io,os,time,urllib.request,zipfile
+          from pathlib import Path
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16421894972/zip'
+          for attempt in range(4):
+              try:
+                  req=urllib.request.Request(url,headers={'Accept':'application/vnd.github+json','User-Agent':'actual-complete-compact-sparse-qr'})
+                  req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
+                  with urllib.request.urlopen(req,timeout=120) as response:data=response.read()
+                  break
+              except Exception:
+                  if attempt==3:raise
+                  time.sleep(3**attempt)
+          assert hashlib.sha256(data).hexdigest()=='623a5af0abb2a177e94b7da8b94a5a3162e31a54cfa26e2bc3533777fd7a45d5'
+          target=Path('true-rim/true-rim-2.260-0.0180.npz')
+          with zipfile.ZipFile(io.BytesIO(data)) as archive:
+              names=[q for q in archive.namelist() if Path(q).name==target.name]
+              assert len(names)==1
+              actual=archive.read(names[0])
+          assert hashlib.sha256(actual).hexdigest()=='03f3f2b377ef344d48a63a15bee3e0ed6894914b23eff8ec9e20c32d608b0de7'
+          target.parent.mkdir(exist_ok=True);target.write_bytes(actual)
+          print('RESTORED_ACTUAL_424_INPUT',len(actual),hashlib.sha256(actual).hexdigest(),flush=True)
+          PY
+      - name: Restore the nonparabolic second input
+        id: getnew
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,io,os,time,urllib.request,zipfile
+          from pathlib import Path
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16426654510/zip'
+          for attempt in range(4):
+              try:
+                  req=urllib.request.Request(url,headers={'Accept':'application/vnd.github+json','User-Agent':'actual-complete-compact-sparse-qr'})
+                  req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
+                  with urllib.request.urlopen(req,timeout=120) as response:data=response.read()
+                  break
+              except Exception:
+                  if attempt==3:raise
+                  time.sleep(3**attempt)
+          assert hashlib.sha256(data).hexdigest()=='670a1bb59dcd0f5f141fc6a85943c9bd1e1cc9c075bcdccc746314ffbfeffd73'
+          target=Path('pair/first-arrival-repaired-4096.npz')
+          with zipfile.ZipFile(io.BytesIO(data)) as archive:
+              names=[q for q in archive.namelist() if Path(q).name==target.name]
+              assert len(names)==1
+              actual=archive.read(names[0])
+          assert hashlib.sha256(actual).hexdigest()=='7836487a79b4350f62806d17fa4663a825a31f4252915733892e1ea99d609da5'
+          target.parent.mkdir(exist_ok=True);target.write_bytes(actual)
+          print('RESTORED_ACTUAL_424_INPUT',len(actual),hashlib.sha256(actual).hexdigest(),flush=True)
+          PY
+      - name: Compute both signed degree charges for each developed saddle
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r940_fit_the_second_physical_saddle_by_two_smooth_signed_degree_charges_and_the_actual_roll_inequalities.py' 'topics/visible-flex-new-mechanism/computations/20261210-second-physical-saddle-and-signed-area-fitting.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: signed-degree-second-shoulder-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          retention-days: 30
