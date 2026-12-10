@@ -19,7 +19,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [完整前H](notes/2026-12-10-handoff-before-the-actual-four-step-joint-return-and-the-complete-nonparallel-period.md)保源、父件、输入输出及旧结论，旧步勿重算。
 
-[精确实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：421399ce带权截弧共g，平直出口混曲率三阶非零；fa4f8577接W=.15全螺旋周期，初径<9.906、双向球.9908、标>2.982138、像>.5726，仍有开边与分件。继续真实出口外帽/余边。纵平行及正则共主路已排。
+[精确实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：421399ce带权截弧共g，平直出口混曲率三阶非零；fa4f8577接W=.15全螺旋周期，初径<9.906、双向球.9908、标>2.982138、像>.5726，尚开边；旧向内球径反例原点/法向不动，H=5.89闭合已排。仅保新变向接口另接U球/新回程。纵平行及正则共主路已排。
 
 [紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445续12步。
 

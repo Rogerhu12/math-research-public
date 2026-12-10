@@ -107,3 +107,5 @@
 - [任意条件数仿射与奇Gauss支撑](results/R940-anisotropic-affine-world-changes-and-odd-normal-supports-preserve-a-global-separation-of-all-opposite-normal-sheets.md)：所有反向法足的弦保持仿射像；两符号主半径线性窗补全局法管的非局部部分。
 
 - [真正安装到完整螺旋回带](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：任意固定有限宽度出口；W=.15全期实装后初径<9.906、双向切球.9908、材料>2.982138、像>.5726，全相共g，仍有开边及分件。
+
+- [H=5.89保留两组旧向内球径见证](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：安装后开边检查有效，向内径仍禁止任何合格闭补；仅接口可移装。

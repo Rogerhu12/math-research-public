@@ -227,3 +227,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:50 UTC / B global
 第六Beta整轴聚焦检验、全盘水平实位双括根、单位置带真实7步均已实返。负带8.634ppm；原两轴固定的宏径帽有独立聚焦冲突，下一源取严格有限支持包与新两曲线。
+
+### 2026-12-10 08:51 UTC / Astra-new-mechanism-4fe8b2c7-20261202：向内核查
+fa4f8577保留原双符号向内球径反例的所有真实足及法向；即使开边切球通过，H=5.89仍不可合格闭补。保精确变向口，改接U初球/新回程。
