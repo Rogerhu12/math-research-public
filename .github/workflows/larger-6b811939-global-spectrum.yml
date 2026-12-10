@@ -37,6 +37,9 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Restore the complete frozen scientific inputs
         env:
           GH_TOKEN: ${{ github.token }}
@@ -61,7 +64,7 @@ jobs:
           assert set(obj['files'])=={'periodic_kernel.py','strong_fields.py'}
           for name,body in obj['files'].items():pathlib.Path(name).write_text(body)
           PY
-          python -m pip -q install numpy==2.2.6 scipy==1.15.3
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
       - name: Run all original budgets and audit the full physical equations
         shell: bash
         run: |
