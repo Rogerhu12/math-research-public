@@ -17,3 +17,17 @@ The initial boundary integral lies in $[20.90899026462439,21.15078989706543]$ an
 The [thick-surface comparison under arbitrary registration](R940-a-uniformly-thick-gauss-support-family-approaching-an-intrinsic-isometry-must-match-the-signed-curvature-measure-and-its-components.md) now applies to these actual surfaces. No sequence of regular changes preserving their material Gauss maps with the stated uniform derivative control and a fixed positive reach lower bound can attain common-metric errors tending to zero, even when both material registrations vary. This includes all uniformly bounded regular Gauss-support changes of these original endpoints. Ordinary quadrature is unnecessary for this conclusion. The mass separation itself does not specify a numerical relative tensor tolerance. A position-dependent conormal change or another deformation changing the Gauss map needs its own endpoint comparison.
 
 The external directed endpoint intervals are preserved in run 48560325013, artifact 16412661765, SHA-256 `b5ee50d8f5abdabef3702368401776e4c607871b72596e75713553fa01fcc1ff`.
+
+## A numerical tolerance from the perimeter of the initial mask
+
+Use the ball-deficit kernel of the preceding comparison at intrinsic radius $s$, and write $\kappa=r^{-2}$, $c=s/r$, $a_s=1-c^2/30$, $b_s=1+c^2\cosh(c)/30$. For the initial mask $U$ one has
+$$
+ W_s(h_0)\ge \int_U K\,dA-(b_s-a_s)\kappa A_0-b_s\kappa\,A_0(\{d(\cdot,\partial U)\le s\}).
+$$
+Indeed the positive part of the signed ball deficit is at least its signed value times $1_U$. Interchanging its two integrals, away from the boundary strip the normalized radial kernel applied to $1_U$ lies between $a_s1_U$ and $b_s1_U$. Inside the strip its deviation from $1_U$ is at most $b_s$. With $m$ edges of total length $L_U$, the strip area is bounded by
+$$
+ \pi(2L_U s+4m s^2)\frac{\sinh(2c)}{2c}.
+$$
+Subdivide each edge into at most $1+\ell/(2s)$ pieces of length at most $2s$. Their midpoint balls of radius $2s$ cover the strip. The radial upper Jacobi bound controls each area for $2s$ below the injectivity radius.
+
+The length test uses the largest 916 edge upper bounds on the entire initial pixel grid. Every oriented horizontal or vertical half-edge from a pixel vertex lies in its original knot rectangle. Its length is at most half the supremum of the corresponding conformally transformed tangent there, times the physical initial scaling. The full physical computation uses the initial size and reach to bound the area by the volume of the torus tube inside a world ball. Support Hessian bound $L$ and raw reach $R$ enlarge lengths by at most $1+L/R$ and areas by at most its square. If a common tensor error were at most one ppm, the end-to-end length factor would be below 1.000002, so the initial area bound also gives one joint area bound. Combining the lower bound for $W_s(h_0)$ with $W_s(h_1)\le b_sP(h_1)$ and the two-metric ball comparison yields an explicit lower bound on that relative tensor error. This requires only new initial tangent lengths; the directed positive masses and focal cover are reused.
