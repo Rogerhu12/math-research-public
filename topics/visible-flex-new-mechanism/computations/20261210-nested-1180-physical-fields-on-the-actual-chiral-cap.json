@@ -107,7 +107,7 @@
   ],
   "source_member_sha": "4e7ef1d2ae00d6c0d283cce1c717c4e2c0987bc2969607e6a00e27ecda445cbb",
   "new_basis_count": 9,
-  "new_frequency": 19,
+  "new_frequency": 7,
   "working": [
     65,
     151
@@ -352,5 +352,6 @@
   "budget_basis": "Fixed nominal waist half-chord > .8591146804, D0 <= 2.86, rho=.286; finite 6047883f core and new cap must be repriced and separately certified.",
   "inherited_actual_contact_count": 109,
   "inherited_report_member": "whole-dense-physical-contact-exchange.json",
-  "contact_restore_scope": "The old independent bank overwrote the work suffix. Restore the actual 109-point file and all saved trial maxima; do not claim that the old 11255-point work bank was persisted. New work/independent banks save separate filenames."
+  "contact_restore_scope": "The old independent bank overwrote the work suffix. Restore the actual 109-point file and all saved trial maxima; do not claim that the old 11255-point work bank was persisted. New work/independent banks save separate filenames.",
+  "nested_physical_frequency": 19
 }

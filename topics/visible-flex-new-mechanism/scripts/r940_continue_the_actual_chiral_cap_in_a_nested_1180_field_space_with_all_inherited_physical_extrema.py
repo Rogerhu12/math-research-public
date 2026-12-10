@@ -65,7 +65,7 @@ def main():
                              "old_working_addresses_reported_but_not_persisted":report["final_geometry"]["extrema_search"]["retained_contacts"],
                              "reason":"the old independent scan overwrote the same output suffix; new banks use their own grid identity"})
     cfg["_inherited_extrema_addresses"]=np.vstack(addresses)
-    directions,z=streamed.nested_refinement(old,oldz,cfg["new_radial_count"],cfg["new_frequency"])
+    directions,z=streamed.nested_refinement(old,oldz,cfg["new_radial_count"],cfg["nested_physical_frequency"])
     transfer=streamed.actual_refinement_gate(old,oldz,directions,z)
     identity={"seed_member":digests[0],"original_world":digests[1],"actual_physical_parent":digests[2],
               "new_core":[seed.dev.n,seed.dev.nr],"spectral_parameters":[seed.b,seed.end,seed.g0,seed.rate],
