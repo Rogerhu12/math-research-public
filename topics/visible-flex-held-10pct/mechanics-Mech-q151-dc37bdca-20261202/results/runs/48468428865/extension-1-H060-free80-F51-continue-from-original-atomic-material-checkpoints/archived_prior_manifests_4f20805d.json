@@ -1,0 +1,8 @@
+{
+  "source_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1",
+  "retained_current_manifest": "results/runs/48468428865/extension-1-H060-free80-F51-continue-from-original-atomic-material-checkpoints/run.json",
+  "selected_count": 23,
+  "removed_original_bytes": 340371,
+  "tracked_directory_before_bytes": 197196991,
+  "registry_sha256": "ca3e12cf33f95048050598014b2c58dda4bec2138ff18b10d7a57aaedcf180cc"
+}
