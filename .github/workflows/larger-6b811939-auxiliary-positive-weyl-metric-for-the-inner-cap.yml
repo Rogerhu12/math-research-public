@@ -17,7 +17,7 @@ jobs:
         input: ["2","2.5","2.875"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: 392d7def2fb426e427797699ed9832aec28e8ce0
+      ORIGINAL_BUNDLE: b0b5f34e76348f566c78156ca648ff9bf2e06040
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -83,7 +83,7 @@ jobs:
                   return n*s**(n-1)*w**j-(2*j*s**(n+1)*w**(j-1) if j else 0)
               def dd(n,j):
                   return (n*(n-1)*s**(n-2)*w**j if n>=2 else 0)-(2*j*(2*n+1)*s**n*w**(j-1) if j else 0)+(4*j*(j-1)*s**(n+2)*w**(j-2) if j>=2 else 0)
-              return np.array([[s**k*w**j,d(k,j),dd(k,j)] for j in range(m+3)])
+              return np.array([[s**k*w**j,d(k,j)+np.zeros_like(s),dd(k,j)+np.zeros_like(s)] for j in range(m+3)])
           def coefficients(y):
               m=(len(y)-2)//4
               d=np.exp(y[0]);f2=y[1]
