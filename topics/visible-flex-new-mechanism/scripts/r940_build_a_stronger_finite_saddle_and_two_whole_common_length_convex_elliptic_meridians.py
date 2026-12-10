@@ -6,14 +6,19 @@ from scipy.interpolate import CubicSpline
 from scipy.optimize import minimize_scalar
 from r940_develop_noninfinitesimal_analytic_elliptic_waists_to_a_herglotz_admissible_positive_exit import start,dth,normalize,dot
 from r940_close_the_two_actual_elliptic_exit_meridians_at_one_pole_height_and_one_intrinsic_length import axis_data,curve_bounds,solve
-def develop(N,eps,mag,L,power,initial=start):
+def develop(N,eps,mag,L,power,initial=start,controlled=None):
     X,T,V,N0,k,sp,ss,P=initial(N);u=np.arange(N)*P/N
     Y=np.concatenate((k[:,None],np.zeros((N,1)),X,T,V,N0),axis=1);j=np.array([1.,0.])
+    def project(y):
+        if controlled is None:return y
+        h=np.fft.rfft(y,axis=0);h[int(N*controlled['fraction'])+1:]=0
+        return np.fft.irfft(h,n=N,axis=0)
+    Y=project(Y)
     def rhs(z,y,s):
         K=mag*((z/eps)**power-1);kk=y[:,0];mm=y[:,1];nn=(K+mm*mm)/kk;J,Jp=s
         T=y[:,5:8];V=y[:,8:11];N0=y[:,11:14];beta=Jp/J
         D=dth(np.stack((mm,nn),axis=1))/(J*sp[:,None])
-        return np.concatenate(((D[:,0]+beta*(nn-kk))[:,None],(D[:,1]-2*beta*mm)[:,None],V,-mm[:,None]*N0,-nn[:,None]*N0,mm[:,None]*T+nn[:,None]*V),axis=1),np.array([Jp,-K*J])
+        return project(np.concatenate(((D[:,0]+beta*(nn-kk))[:,None],(D[:,1]-2*beta*mm)[:,None],V,-mm[:,None]*N0,-nn[:,None]*N0,mm[:,None]*T+nn[:,None]*V),axis=1)),np.array([Jp,-K*J])
     def audit(z,y,s,terminal=False):
         C,Cp=s;K=mag*((z/eps)**power-1);F=y[:,2:5];tv=y[:,5:8];v=y[:,8:11];nf=y[:,11:14]
         Fu=dth(F);Fuu=dth(Fu);Fuz=dth(v);rat=np.linalg.norm(Fu,axis=1)/(C*sp);Ttrue=normalize(Fu);Ntrue=normalize(np.cross(Fu,v));Vtrue=np.cross(Ntrue,Ttrue)
@@ -42,14 +47,24 @@ def develop(N,eps,mag,L,power,initial=start):
             r['min_sample_herglotz']=float(np.min(np.array(rows)[:,1]));r['quarter_herglotz']=rows[11]
         return r
     nstep=max(96,int(np.ceil(eps*L*N*1.25)));step=eps*L/nstep;z=0.;honest=True;reason='arrived';hist=[]
-    for i in range(nstep):
+    projected_peak=0.;minstep=step
+    for i in range(nstep if controlled is None else 200000):
+        if controlled is not None:
+            K=mag*((z/eps)**power-1)
+            speed=float(np.max((abs(Y[:,1])+np.sqrt(abs(K)))/(j[0]*sp*Y[:,0])))
+            projected_peak=max(projected_peak,speed)
+            step=min(eps*L/96,controlled['cfl']*2*np.pi/(N*max(speed,.1)),eps*L-z)
+            minstep=min(minstep,step)
         a,b=rhs(z,Y,j);c,d=rhs(z+step/2,Y+step*a/2,j+step*b/2);e,f=rhs(z+step/2,Y+step*c/2,j+step*d/2);g,h=rhs(z+step,Y+step*e,j+step*f)
-        Y+=step*(a+2*c+2*e+g)/6;j+=step*(b+2*d+2*f+h)/6;z=(i+1)*step
+        Y+=step*(a+2*c+2*e+g)/6;j+=step*(b+2*d+2*f+h)/6;z=(i+1)*step if controlled is None else z+step
+        if controlled is not None:Y=project(Y)
         if not np.all(np.isfinite(Y)) or np.min(Y[:,0])<.015 or np.max(abs(Y[:,:2]))>20:
             honest=False;reason='shape evolution lost positive angular entry';break
         if (i+1)%max(1,nstep//8)==0:hist.append(audit(z,Y,j))
+        if controlled is not None and z>=eps*L-1e-15:break
+    if z<eps*L-1e-10:honest=False
     last=audit(z,Y,j,terminal=honest) if np.all(np.isfinite(Y)) else {}
-    return dict(N=N,eps=eps,mag=mag,L=L,steps=i+1,complete=honest,reason=reason,history=hist,last=last),Y,j
+    return dict(N=N,eps=eps,mag=mag,L=L,steps=i+1,complete=honest,reason=reason,history=hist,last=last,peak_speed=projected_peak,minstep=minstep),Y,j
 
 def ball_screen(d,H,r,B):
     A,z,b=d['A'],d['z'],d['beta'];th=np.pi/2+b;sn,cs=np.sin(b),np.cos(b)

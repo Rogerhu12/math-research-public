@@ -1,8 +1,8 @@
-name: Exchange complete mutual supports on the already resolved elliptic exits
+name: Resolve the complete active frame and characteristic speeds on the new analytic beta waists
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-mutual-center-exposure-on-resolved-strong-elliptic-cap-fronts.json
+      - topics/visible-flex-new-mechanism/computations/20261210-speed-limited-complete-frame-reconstruction-for-the-broader-exposed-waists.json
 permissions:
   contents: read
 jobs:
@@ -13,26 +13,20 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_exchange_complete_rim_and_meridian_supports_on_the_resolved_elliptic_exit_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_broader_closed_analytic_waists_with_one_resolved_frame_band_and_the_actual_characteristic_speed.py
             /topics/visible-flex-new-mechanism/scripts/r940_design_broader_analytic_curvature_waists_and_fit_two_meridians_to_both_families_of_physical_tangent_planes.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_a_stronger_finite_saddle_and_two_whole_common_length_convex_elliptic_meridians.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_two_actual_elliptic_exit_meridians_at_one_pole_height_and_one_intrinsic_length.py
             /topics/visible-flex-new-mechanism/scripts/r940_develop_noninfinitesimal_analytic_elliptic_waists_to_a_herglotz_admissible_positive_exit.py
-            /topics/visible-flex-new-mechanism/computations/20261210-mutual-center-exposure-on-resolved-strong-elliptic-cap-fronts.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48491378466
-          name: stronger-elliptic-saddles-and-common-length-physical-axis-curves
-          path: input
+            /topics/visible-flex-new-mechanism/computations/20261210-speed-limited-complete-frame-reconstruction-for-the-broader-exposed-waists.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_exchange_complete_rim_and_meridian_supports_on_the_resolved_elliptic_exit_fields.py topics/visible-flex-new-mechanism/computations/20261210-mutual-center-exposure-on-resolved-strong-elliptic-cap-fronts.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_advance_the_broader_closed_analytic_waists_with_one_resolved_frame_band_and_the_actual_characteristic_speed.py topics/visible-flex-new-mechanism/computations/20261210-speed-limited-complete-frame-reconstruction-for-the-broader-exposed-waists.json report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mutually-supported-elliptic-physical-meridian-pairs
+          name: speed-limited-complete-beta-physical-waists-and-exposures
           path: report/
