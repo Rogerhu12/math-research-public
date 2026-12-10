@@ -24,6 +24,7 @@ jobs:
             /topics/visible-flex-exact-nearby/README.md
             /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.mjs
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_wider_twelve_partition.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_two_physical_rows_at_24576.mjs
       - name: Actual pull and read changed instruction text
         env:
           GH_TOKEN: ${{ github.token }}
@@ -89,6 +90,8 @@ jobs:
           src="$notes/r508_physical_material_integral"
           node "$notes/2026-12-10-e68bc6c3-R634-wider-twelve-physical-rectangles.mjs" work/two-complete-cap-price-tables.json work/actual-three-cap-reactions.json work/lower-complete-cap-forms.json work/replayed-root-derivatives.json work/wider-ten-directional-arms.json
           python "$src/r634_wider_twelve_partition.py" work/wider-ten-directional-arms.json work/complete-eight-group-exterior.json work/eleven-retained.txt work/verified
+          node "$src/r634_two_physical_rows_at_24576.mjs" work/wider-ten-directional-arms.json > work/arms24576.json
+          echo 'ed616d0a412d18ef5f250a1b13166dc960f021a3211a0ecf6611452855ada3b3  work/arms24576.json' | sha256sum -c -
           sha256sum work/wider-ten-directional-arms.json work/verified/*
       - uses: actions/upload-artifact@v4
         with:

@@ -55,9 +55,25 @@ const hashes={
  "2026-12-09-e68bc6c3-R634-the-joint-material-and-optical-exterior.mjs": "09946dd125c351f83cfcf6710626ae53d3c5b2f192a3d707f811c381933e7ad4",
  "2026-12-09-e68bc6c3-R634-two-strong-midpoint-and-flat-histories.mjs": "890c78358b477578a31e9b7da3e7c235d09338d7e4cedeb3d715e02939afa95b"
 };
+const fullParents={
+ "2026-12-08-e68bc6c3-R607-four-head-conjugacy-and-positive-ports.mjs": [
+  "e869ed02c6941a5d2eaf02c29e567c1586225c996b9fa80a2948f1b61d5030ca",
+  10204
+ ],
+ "2026-12-08-e68bc6c3-R617-effective-matching.mjs": [
+  "26f7ebba4845bac8f0ccddc144757ef0cffd910970ba8cbab31617903b81492c",
+  10350
+ ]
+};
 const dep=n=>{
  if(!Object.hasOwn(hashes,n))throw Error(n);
- const b=readFileSync(new URL(n,import.meta.url));if(dig(b)!==hashes[n])throw Error(n);return b.toString();
+ let b=readFileSync(new URL(n,import.meta.url));
+ if(Object.hasOwn(fullParents,n)){
+  const [full,end]=fullParents[n];
+  if(dig(b)!==full)throw Error("full parent digest "+n);
+  b=b.subarray(0,end);
+ }
+ if(dig(b)!==hashes[n])throw Error(n);return b.toString();
 };
 function materialDerivatives(code){
 const rep=(a,b)=>{if(code.split(a).length!==2)throw Error(a);code=code.replace(a,b);};

@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T11:34:11.935726+00:00。未完成，继续闭题。**
-[截至5274f5c的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/5274f5c23cd13a640f03e4ff42d45d722518eb8c/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T11:43:19.799039+00:00。未完成，继续闭题。**
+[截至2fd9190的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/2fd9190ecd05747d87380ea752e69904b209d788/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T11:34:11.935726+00:00@ea1ea6bfa607fb4b861c47409ef611f801568892**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T11:43:19.799039+00:00@7e03df036589508569ae72c2e8e9d66a39b4be1d**，两规diff空；下次实际pull不迟于一小时。
 10:38原生拉后host断，接口补推，10:48重拉；11:01重拉后终端断，11:05从检查点恢复，连续四次推遇并发均即重拉，11:11重拉后host断；退回接口按整题核并补推。按根15清本会话八份可重算终端输出，保原全文Git/脚本/参数/摘要；源查名和哈希未见消费。11:16原生重建，十一组CI48528381367成功；11:21并发重拉后host断、接口限流，11:27重拉断，11:34满盘后重拉，索引移入临时盘后再次断线，改从接口核整题补推。
 
 ## 固定对象和四个真正缺口
@@ -48,4 +48,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 全355起同向传播](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：任意角掩码、所有自身反馈，原真同向逆<12.978105；转真完整射击还须同号差的负部<.145933439或等价全逆。
 
-API rule/tree check 2026-12-10 11:39:55 UTC @338fe03503c63ea64970e85cc757081540518b46; not a native pull.
+11:43恢复原生。十二组48537327123首格前校验失败：两父的旧摘要是完整Git文件去末1B和37B的前缀；已逐字实核，改先验完整再验原前缀。重跑含两向24576。
+
+API rule/tree check 2026-12-10 11:51:18 UTC @05ad900bdefa11980cfe5b3182ff7eac5fbbbe52; not a native pull.
