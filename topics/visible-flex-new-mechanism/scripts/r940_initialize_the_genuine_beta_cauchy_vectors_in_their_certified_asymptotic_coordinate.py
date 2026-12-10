@@ -5,7 +5,10 @@ from flint import arb,arb_series,ctx
 ctx.prec=160
 def Q(a,b=1):return arb(a)/b
 def inside(x):return float(x.mid())
-def U(x):return float(x.upper())+2e-13*(1+abs(float(x.upper())))
+def U(x):
+    v=float(x.upper())
+    if not math.isfinite(v):raise ArithmeticError("non-finite interval bound")
+    return v+2e-13*(1+abs(v))
 def E(x):return U(x.rad())+1e-14*(1+abs(inside(x)))
 def pw(x,n):
     if n==0:return 1+0*x
@@ -36,8 +39,9 @@ def initialize(N,cfg):
         inc,jet,left,right=quad(i,d);g=jet[0];AA=jet[3:6]
         def cf(x,k):return x[k] if k<len(x) else arb(0)
         v=[cf(z,1)/g[0] for z in AA];e=[(2*cf(z,2)-g[1]*f)/g[0]**2 for z,f in zip(AA,v)]
-        W1=max(W1,U(sum(abs(x)**2 for x in v).sqrt()));W2=max(W2,U(sum(abs(x)**2 for x in e).sqrt()))
+        W1=max(W1,U(sum(abs(x).upper()**2 for x in v).sqrt()));W2=max(W2,U(sum(abs(x).upper()**2 for x in e).sqrt()))
         meta.append(left[3:6]);Qx.append(Qx[-1]+inc[0]);Ax.append(Ax[-1]+inc[1]);By.append(By[-1]+inc[2])
+    assert W2>89.640, W2
     meta.append(right[3:6]);xq=Qx[-1];L=4*xq;raw=[];width=0.;vrad=0.;xrad=0.;prad=0.;maxstep=0.
     for k in range(4):
         order=range(len(meta)) if k%2==0 else range(len(meta)-1,-1,-1)

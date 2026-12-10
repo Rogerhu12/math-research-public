@@ -330,3 +330,5 @@ deb0253f和参数已入，接原41fc2771三加层，512×48与1024×64；实价�
 B: Both bounded characteristic profiles reached their own parabolic circle. New directed unit-asymptotic midpoint transport will independently enclose the actual rolling centers and all cap-generation directions of the constant/transverse ring.
 
 B: At the first angular endpoint the generic real-series exponent made an indeterminate denominator before any transport. Use exact nonnegative integer polynomial products in that certified initialization; no terminal result was emitted.
+
+B: An independent exact-waist second-derivative check exceeds the first printed seminorm; withhold the 48529118043 terminal boxes. Enclose component magnitudes before squaring, reject every non-finite bound and require the independently found jet floor prior to all transport.
