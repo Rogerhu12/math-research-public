@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b2cfc4b21601d1dbd23c4c18768ffec27cff31a1。
+最近读过 README 的提交：12a60e6082a3efb0ac8b1779efd3e72522c27f0f。
 
 ## 近期已证明
+
+- **R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows**（已证明）：[完整证明](results/R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows.md)。对原 6p 层所需的 Eisenstein 二元 CM theta 行，给出同一 Manin 链的逐共轭公式与整周期多项式分母。若实际商给出共同链，所有共轭的指数小尖积分迫零；此步不预设原商与首项已取得。
 
 - **R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field**（已证明）：[完整证明](results/R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field.md)。K≠Q(√−3) 时，每个杀 3 处野惯性的充分高阶射影特征都迫某个平凡中心 9p 新系统中心零。非立方为不可约正号；有理立方且 3 在 K 分歧时，两因子均正，含 K=K₃；3 不分歧的立方仍是两负号。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair**（已证明）：[完整证明](results/R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair.md)。固定频率二阶矩给出原旋转每个大于 p^(1/2+δ) 的阶及 CM 分轨（真无穷高度 > A p log(2p)，类数一整点自动）。去掉素因数个数约束；K=k₂=Q(√−3) 整点的秩零 Cardano 对只余 (2,9)。
 
-- **R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family**（已证明）：[完整证明](results/R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family.md)。任一真极在全体同型 3p 或 9p 系统上给同一批 p 端角色，a(a+1)/2≥p+1，且两两乘积覆盖所有延拓。3p 立方异域的两个三端都能取，K=Q(√−3) 时可固定同一低三方向。
-
 ## 当前缺口和工作文件
 
-处理真正剩下的 (2,9) 参数：核查固定低标 CM theta 行的首项、实际符号与同一条周期链的共轭一致性；全局仍需控制指定权的零点分布。
+在剩余 (2,9) 对上实现正号低标 CM theta 行的实际商，核对 3 方向、p 处矩阵系数和同一周期链，再检验是否对更一般有向接触也有统一消导子。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
