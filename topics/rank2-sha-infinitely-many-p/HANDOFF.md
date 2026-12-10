@@ -39,3 +39,9 @@
 普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
 
 实际同步：2026-12-10 09:36:45 UTC，Actions run 48516270363 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b3189ddacc1d5ba08deededd242b6813558b3d9b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 2026-12-10 09:37 UTC — 同步及当前主线
+
+登记 #223–228 各次拉取时根及课题 README 均未变（blob b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb）。#224 非快进已立即 rebase 后推成；#226 已先重拉解决 GAPS 竞写。09:04 本地重建会话无回执；09:17 起 GitHub 限流，保留稿件继续推导。原生部分克隆 cd48e4e0cbe0efb1d45b06e782125f70dc168741，检出超时后恢复，09:20:48 fetch/快进后已核 HEAD=origin/main=**3f519e682d19e62d7700fc894d7b96eedb4d5712** 且两 README 未变；命令末超时，重试时终端断开、502，无第二次回执。09:35 接口恢复，#228 逐次真拉取记录如上，三次登记均推成，末提交 74818867ed5c3edc89888997394e6a29f0f5499f。
+
+固定225：R1582的角支撑上界与三循环排除、R1583的两Robert同系数乘积及真辅助素下降、R1584的原子质量和外幂高度、R1585的普通二差精确商均已推进。下一项在同一有理Taylor多项式格下降二差商，算逐次首项、全素成本；Robert一侧核严格群维数，惯性一侧查原测度模p支撑。仍缺无穷原素结论。
