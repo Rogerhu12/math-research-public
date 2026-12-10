@@ -1,53 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-05
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 09:16 UTC。** 全标准前持续，每结论即推。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-05-state-before-the-three-layout-curvature-margin-and-the-verified-native102-pulls.md) · [同目录无损副本](2026-12-05-state-before-the-three-layout-curvature-margin-and-the-verified-native102-pulls.md.gz)（gzip，展开后 9163 B）。
 
-## 同步与授权
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 09:39:16 UTC / 791c889eb3d28465e10bf825ea3b95543cd2e6ad**。
-私库最近实际终端 pull 为 **2026-12-05 09:39:15 UTC / a95f6e60b538cbe4563754d9bccf1432677773d3**；QUEUE本会话/2026-12-02进行中。
-[Native101](notes/2026-12-05-native101-fresh-terminal-pulls-after-an-empty-job-startup-failure.md)：旧request空任务startup_failure未算pull；新47503243916/J145621752094成功，pushd0ac4c9a，09:16:46实head四文件同。下一实pull绝限两库10:15:12 UTC，约09:45先排；保上两句自动接口。
-根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立即真pull--rebase重推，禁force。
-09:12无电脑/attach，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
-
-## 标准与恢复
-
-同一闭连通M，全τ C²嵌入且τ在C²拓扑连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像真变；有限门不是完成。
-[完整前态](notes/2026-12-05-state-before-promoting-the-failed-held-geometries-and-the-next-native-synchronization.md)57378914/c3882234→1665dc94/9ebd74f1→b9e97087/3b6985da→63315bac/7a855738及旧链，完整费用/失败/源/hash均留，旧3430/474819丢失实算明记。旧log归档e8d40989/64a4c494。GAPS由global维护。
-
-## A. root：真实中时参考共同动，新独立几何失败须修
-
-47500202661正式1dfe307a（后补付费query fd3fb004/ec0b349b）：从旧固定g换本实体真实中帧g，误.426041→.440192为不同输入；之后三真步.424525/.422567/.422254。27×3配对A.H=G差0；完整δG含两隐式坐标，FD h=.0005 δχ5.966e−11/δH5.532e−12/δG2.012e−8，不重。45forward、13608新RHS/18因子+6804旧；6候选196次target/293498新anchor点全六迹已存。art15924242588/1f28e543，选eval5。
-
-**47501354746/J145615878869已返**，[唯一实返](notes/2026-12-05-47501354746-six-joint-actual-anchor-steps-lower-the-working-tensor-error-but-fail-the-denser-curvature-and-normal-ball-reads.md)2b9c4aca，格式修53d9efd3/a5745979。恢复同当前参考与61已付queries初误.422254；r=.716/Dgate7.16新输入门。六新方向均取.4：.410346/.398941/.388520/.378395/.368412/**.35835917185**；43QP、54新forward+9旧、40824新RHS/54因子、0adj，249.026s含导入。全τ图32256有理盒det>**.3390492155255062**。最后参考定义7ae888c5427a8939e41ac8651f7286bb78038b8c15a54a6a24675ca343ddd80f。
-**两held均17时实测失败**：g .373149/**.44840133623**，κ **1.409368/1.412259>1/.716**；首组点球 **+1.2193191e−5**，次组−6.859e−7，D0采7.131691/7.132890。工作网格通过不补全管；此物不是合格几何候选。
-art **15925190703/896536757/e95c4b306ca75a6923f81320cbb6025f60747bc5af54f87f548f710dbac771f1**；summary6369614/c863a3cf342399925612f805c4312e030d096edb0796337a6c538993f88d79cf。选eval6、field-006-joint-anchor-iteration-05-amplitude-0.4-time-*；末物下一response尚未付。
-**47504002325/J145624083381在跑**，entry708f88a5/config93372c54/workflow1fcd4ebc，trigger296757c1；新响应/真法向导[证明](results/R939-the-same-time-spline-interpolates-every-complete-coordinate-response-and-the-actual-normal-ball-derivative-controls-the-new-contact-rows.md)：把两held布局全部点/17时/已知±接触对提升为共同metric+bending+ball约束；输入联合峰须.448401而非.358359。其χ、δχ均用已有9场同一CubicSpline权重插值，不新增时间PDE；旧61target查询和旧点对索引直接恢复。新增真正独立layout，所有物理候选仍检验实际几何/峰。旧r大于新r仅“两符号最大残差”单调，不能把每一带符号旧值改名新半径。
-current入口d5bb1d77/helper4920af68/cfgc992dd59；全响应a0896c30、paired7b4c2a89、actual971030f3、图3d1c3766、全导证明afd8398b。
-**47499051756/J145608678769仍跑**（09:12；约09:56超时），保持旧474968 frozen g，恢复6804当前responses及10已付QP，续最多40个新cuts。entry2c2d4b4c/config6e91a28e/workflowa13aad34；不能忘实付费用或未接受方向。
-旧474958/474968同一fixedg最后.426041，formal6667409b/560f9d06、780e23c1/e9c953e8。474983九新硬帽路径无正gap，ae743e64/919fcaca，955090点/678路/0PDE已付；不重复零gap诊断。不要移旧841标位移到新物。
-
-## B. global：另一显式完整C²族的严格端界与连续核心
-
-47500363836实改两硬帽h/刚姿/核心16场与实际midg，81530072/7c2248a4：held .135668/.135922；保.62硬盘，.69/.79/.90延宽曲率失败已付。
-**47501397883/J145616013087** 同一新midg两空间分割步均.20：held .127848/.128067→**.126328/.126608**；κ1.33356/1.33955，.716点球与对向中心有限组负；art15924304181/约664MB。新峰t1 s.503/u1.267和t0 s−5.477/u5.692，继续真正全XYZ方向。root的47501354746是另一run，勿混。
-**47502187220/J145618461090** 严格同上述两步实体端界，formal96ad58cc/5b2f937a：6338初真方向传播，**D0<7.142620、D1>8.284983、δE>.571182、δmat>2.288903**，无需reach前件；r=.716仍有预算。旧475009端界23ba58a9仅旧475003形；真新帽全τκ<1.048672/1.048335、跨帽距>1.570095>1.432与复合det>.874222另明来源，核心/袖全管待。
-旧474956曲率连续证明不可迁新XYZ。旧严格控制add36039/f1253ae5、跨帽e3104da3/c52e3322；逐级未决细分至572229盒后换共同权48Bernstein与凸弯曲锥，**47501894420** 再严过463118，余74850。475025提高精度0增加后，47503312951用真实全胞法锥投影严过最后74850，余0；formal ce568207→79054cc0/9dc9ae65，root逐式复核。严格限完整落纯核的源径胞；跨.86S边界的纯侧薄片仍含另36864混领未证。新475031四幅真动虽减g却κ1.433/球+2.84e−5均拒；新接触/曲率约束搜f93cd80d继续。
-真显式movie0源3969ef2d/paired9ae770f7，SHA3dcc4ca...，旧修正normal-fields SHA c4ec66d0...，全路径/源前态。近点L*与凸锥已证，不重推。
-
-## C. exact：旧整类排除已成，换真硬盘、真高与材料
-
-旧474990更密κ2.8996/二倍外高导−.1498推翻两网假通过；18center根/旧面积/弱长弦均已付。不重修原旧硬对应。
-严格镜宽长度f22b4114/d1ac949b：旧D>3.228⇒r>.3228，初H1.50/末1.65的列明硬肩对应，W≤.56/.675/.72 ⇒共同ε>.20/.085/.035，任多反弯；整末圈addon6fe3e2f/46fc66b0去上盘相位要求，下肩对应仍必要。无镜height凸节变体dc6a45c2/fec76c8c有额外内a盘前件。不要排所有新硬几何。
-**47501695610** 真5体新高仍失败：H1.68→1.505、曲率2.773..2.789，g峰6.72e5且硬链比1.315..1.539；初D采3.564386，21候选、11新XYZ/双标方向40数组存。末硬领真cut距.0025小于卷积宽.00315，混窗球读不得当同一真面碰撞；正式aca261bc。
-下一**实改S1.69/α.68/h.92→1、H1.715→1.791**，末rim1.06266；若初整面入R1.775球则端直径给δE≥.016无需窄片假设，初宏硬腰位移界1.087另证。用真外height/bearing+包络形导，不以尖center-z作材料；实作中。老47496031439仍须追实际返回与费用。
-
-## D. cap：完整真肩有向证、五体共同方向碰球后换薄层基
-
-新硬输入404a9973/f87e774b，原H1.30→1.465、S1.1/q.83/h.69→1。47499680683 formal e01f4918/2a74e78c：5态×2真实外height/bearing，六迹≤7.84e−8，D0采2.85588、κ4.326/6.492/3.983/4.592/4.468；尾I/I0至5.4369，未过。
-**47501901510** 169470行/675物形双材变量，两新五世界全存，幅.73误|logλ|1.65076→1.33141（独立1.34800），κ6.492→5.636；但τ.75外球穿 **+.0054817**，.49也+.0022313，**均不接受**。formal e2fc7557/fd80e879，art15924344287。此前475018组装失败0science已记。
-**47502182708** 原完整真肩严格，formal f3c24b18/ce94cc7d：对r′∈[.285,.29]两真硬片+内球均入5r′，center图到Z=.2094，ring23内心最高<.18244；只原硬片，不迁新graft。r.2997初缩盘全内球径<1.415461/弱宽<.735946已证。
-**47502990936** 新二进knots有理B3质量/质心消元：真实graft之后改hZZ、两次同函数积分保两侧真开领；目标r=.288/D≤2.88，原偏距r0=.2997仍定义实体，初实际G0重新取。修薄层并加有向球约束，不重复旧LP。
-条件单弓桥完整判据6c351b32/b1186448与24日程失败6e123bf1/9c3cbbcb已付：不是全b/所有桥排除。真包络形导da149747：外Z定时δH=δh、bearing δXh=Xhδh/H、法速δh/a；center全管定理b048f95c/1e10d359不重推。
-
-子题做完继续open；仅全标准满足后收尾。
+原始 Git blob d635bb515e68b1087232e4b982dbe39b2ee4af0a；SHA256 55525830153878a82a756521def3f5bdc8cc971ee2c036b9dcb67f2e01323ee9。

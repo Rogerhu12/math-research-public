@@ -1,55 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-05
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 08:22:34 UTC。** 全标准前持续，每结论即推。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-05-state-before-the-coupled-actual-anchor-return-and-the-revised-center-inputs.md) · [同目录无损副本](2026-12-05-state-before-the-coupled-actual-anchor-return-and-the-revised-center-inputs.md.gz)（gzip，展开后 9009 B）。
 
-## 同步与授权
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 08:41:38 UTC / 85aa4359f6200cf1c43812f220d9682638e57315**。
-私库最近实际终端 pull 为 **2026-12-05 08:41:37 UTC / d563ce6e7385852af4c520e42a851f6eb2c9d9a2**；QUEUE本会话/2026-12-02进行中。
-[Native99](notes/2026-12-05-native99-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)bc404c7c/d1eda0d5，attempt49/J145606170469，push4aaea0ed；08:19:44四文件在实head复查未变。下次双库实际pull绝限09:16:59 UTC，提前排队；保上两句自动接口。
-根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立刻真pull--rebase重推，禁force。
-08:16无电脑/attach，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其他<100KB。三Astra ultra守global/exact/cap，断则followup，不重启。
-
-## 标准与恢复
-
-同一闭连通M，全τ C²嵌入且τ在C²拓扑连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化到机器/solver；完整mesh各<5MB，再推.5/最大。主像真变，有限点/必要门非完成。
-[完整前态](notes/2026-12-05-state-before-resuming-the-retained-geometric-cuts-and-reading-the-new-hard-cap-paths.md)b9e97087/3b6985da→63315bac/7a855738→542051ed/23602a3e→afba818b/c1801daf→0eb38268/0377ce26及旧链；全部源/hash/费用/失败保留，旧3430/474819丢失实算明记。旧log完整[归档](log/2026-12-05-before-the-two-uniform-tensor-steps-and-the-reference-curvature-exclusions.md)e8d40989/64a4c494；不动根LOG。[GAPS](GAPS.md)global维护。
-
-## A. root：固定真实中帧g、完整坐标响应、续未分离约束
-
-**47496814885/J145601698213成功**；[唯一实返](notes/2026-12-05-47496814885-five-more-physical-steps-at-the-unchanged-true-frame-metric-and-a-retained-unaccepted-direction.md)780e23c1/e9c953e8。仍是474920 evaluation13的t=.5实际g及原χ，definition SHA5638ee2acc4e3929e0d519523e24006718e8d95202eb1ff443fe57e274b1ed6b；不得改成当前中帧。六新向五取，工作峰 **.440689→.437970→.433795→.429217→.426506→.426041**；幅.16/.16/.16/.064/.01024，第六6幅全未取。
-25幅/60QP，45新forward/9复用/0adjoint；40824新坐标RHS/54因子，219.408s。旧G梯度/矩阵差分/初图证均未重。全τ32256盒图det>**.3150046742794691**。17时独网g **.434240/.449022**，κ1.366511/1.365459，r.736点球负，初D仅采7.014463/7.011875；κ>1/.736故不能称该r管。
-art **15922794141/383738377/dcd396f25c3940cbb6bc37b7b4db2012fa794015309f6caff694b9c633be7c5d**；summary9040070/bac52821631c7c95576da2565d7c3fc68c67662448f673b7ac9882f21a843267。
-选eval5：field-005-uniform-iteration-04-amplitude-0.01024-time-00..08。**最后未取向基于当前选中物，所以complete-response-05-time-*.npz全部6804RHS可复用**。末uniform-master-05-09.npz保存H/C/upper/hard_rows；uniform-direction-05-exchange-09.npz保存向/目标/ρ。下一恢复这些付过的十QP/全部响应，新增遗漏几何/度量cuts，不能从零重跑；先印旧trial分类，实际finite检查仍决定接受。
-原474958六向六取.567663→.440689，actualG是新输入（旧meanG.502621不可当同G下降），72forward/34020新RHS/6804复用；formal6667409b/560f9d06。初粗图证.000149→同χ精确细证.477117，末.359453；此仅证明增强不变物理。
-核entry1626df8c、retained trueG bbb90454、actual reference971030f3、全列a0896c30、图证3d1c3766、§1–14证明afd8398b、可动anchor耦合7b4c2a89（未跑）。旧474920/474904/474869全部源与费用在前态，不重。
-474937仅对旧474904：841同材端点精确权+6×6 LDL得全O3商>2.274325443，需解析误/全D才转标准；34强球网.736负、选pair有向r=.7626120111。formal65e8f2df/f0fdf3d3。旧meanG K≈−5.1616仍只是数值换输入理由；不移植后续世界。
-
-**独立新长路径47498381566在跑**，trigger4fdbd25a；entryd1d9f952/cfgf5e33a52/workflowed1dc865。恢复global显式movie0(3dcc4cac)与474956 normal-fields。50硬帽同材点/17时弦；初中末3新图、每图3优化路径与8/16阶新积分。帽内真圆度量弧；normal及两正标在整硬帽均恒零。无PDE/物理fit，不重复global近点法管路径；数值间隙仅定位，须对应具体路径有向上界才称阻碍。每付6jet/搜索态保存。
-
-## B. global：显式C²全体、严格全D/双幅，继续法管及共同g
-
-旧两pooled G已严排趋零厚解fcf0c633/8d7f2698；不排真实像/root另G。旧474918→474926→474936到独网g .136/.137/.142，旧费用前态。
-474946单式C²定义4a893b49/9682b205：有限径向五次/角Fourier/时间三次，两真spindle帽。源3969ef2d；paired/法场9ae770f7。movie0 SHA **3dcc4cace97f5dbedb3de1b8c0ef5ca1b8f7537a1e13e759a54f86937c62bb0c**；art15922350606/86e2f2a1。
-474956两实法场降κ1.3906→1.3141→1.29015；正双标4692控取.14、独g **.142661/.142558**略坏。formal ec521458/1cc1bc31；art **15922961998/221428852/f40d322328d75a77eb00558091c3f6112f301adc5539356a2a954742364bfb66**，所有定义/四6jet全存。
-474969正式c216738b/39dfee3e：修后无reach假设已证 **D0<7.127096816、D1>8.445166512、同末δE>.659034848/δmat>2.288903164**，全τ双标Jac>.940193838；.716够相对目标。19新时间近弦对真实材路最坏1.85170；12极值κ1.30557仍非全域包络。近路门L*=(2π−2asin Br)/B沿真最短测地，root/exact已核，旧π/B短段勿重证。
-**47497398608两高维未正则五分量LP方向均坏**：代理峰2.65/2.01，续LP本轮超时；10真幅0取，最小.05也把.1373升.2133。停坏方向，换全场加权正则+小维bundle，不重这两向。
-**47497992349/J145605364726**：199径格×16时片×22模X/Xs/Xss已变严格带误差表，purecore+法修速度上2.88217/2.45501/4.17556；两硬帽全τ h∈[.96560499,1.03339501]、κ≤1.048071。跨帽首时片粗投影1.35174而其余>1.71，正在细化首片实际帽幅；未称碰撞或全管。root只做长程标路，别重近对法管。
-
-## C. exact：实际中心外移体、两个端点已采过，修中三态
-
-恒高凸水平截全normal tube充分定理0e22d714/162e119b；真实support/κ均须满足，不冒局部κ即全reach。双可动实物有限Schur d6265010/0b490b26控制同一候选I0上下带；非线性标仍实验。
-旧474943十五向全取仍g4.615..6.337/κ5.778/球+.07478；正式44aaf250及前态全保。47496031439真A/Z动I0、有限双Schur/硬点路径门仍独任务，不重15向。
-**47497565174新真实中心体已返**，formal999d014c：初两网κ2.747589<1/.36、D3.420233、双点球负；末κ2.743065、D3.3/双球负；初半宽.563879仅采。中三态center正turn8.07/15.69/23.26，二倍偏置fold。旧center材标令G0尾峰27417，不能当共同g进步。
-art **15923322690/17617415/5427bb6dc203da64a30ec7c56d8b2400dd50e5aedd0ee6f949cffbc591027bea**；十完整外图/全中心控存。负转真镜定理fbe8a6b9/8eaeaac2：.558半宽须负center turn>78.05，存在turn90真镜外κ<2.695/半宽<.55789；旧另加−17非reach要求。下一保两个已过端场，只修中三过短下口释放，改真实外height/bearing材料图。
-此源口s=.400/S≈1.358/h=.445/H1.5，区别cap另一物体；共享6688d8b7真六迹外移及包络公式，不重彼此数值。
-
-## D. cap：固定双极、真变宽帽、修整拼接中心
-
-旧H1.87两材圈障碍1d580833/b466768a；旧4早世界任末极范数≤约1.49的8d37a5ff/8619a621已排1.68/1.76/1.82；不外推新输入。新硬件404a9973/f87e774b：极±1.30、S1.1/q.83/h.69→1，水平口γ=q/h+.008且延+.040仍r.30硬管；初帽内球R<1.4985、末圈配初slab.74得δE>.0716/δmat>.9323。自由桥/共同g开。
-474963初D2.90953/半宽.71499且5态I/I0 eig .22677..2.85673，但两口κ109.6..195.1/球+.1965；formal18e0256e/33b12c5e。
-47497536613三center LP付、两外世界存，拼接真1−2r q_z为−4.82/−8.94/κ2150/538，第三因原迹缺.00138阻；formal5f36bc31/18ad1a0a另证缩帽最低点必在材镜、innerball半径<1.487771。
-**47498128991在跑** trigger0ae8a9e1：不重旧3LP，旧网为位置锚、角基升5次、扩大原肩、显式球法角反演，将整接带2w′δh_z+w″δh放进线性曲率约束，五体各自记录成败。
-包络真Gram实导核3dad53e3/da149747：冻结外Z/法角有δH=δh，固定bearing有δX_h=X_h δh/H，只需δh一阶和已有六迹；正水平图/非极适用。后接双材标和真I0同动。全管用旧b048f95c/1e10d359，勿重证明。
-
-子问题后继续；只在全部完成标准满足后收尾。
+原始 Git blob 9ebd74f16bc65e699e0a7fbc2caec829d132e3c3；SHA256 de84daedf075b634a599c90be8c3255436223328c2d92dfc81a8c74f462aad35。

@@ -1,54 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-05
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 02:21 UTC。** 全标准前持续，每条结论即推。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-05-state-before-many-principal-peaks-and-the-new-complete-metric-residual.md) · [同目录无损副本](2026-12-05-state-before-many-principal-peaks-and-the-new-complete-metric-residual.md.gz)（gzip，展开后 9275 B）。
 
-## 同步、授权与恢复
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 02:19:26 UTC / 41fdf7bacf35f820e47675feb14cf0377da501bc**。
-私库最近实际终端 pull 为 **2026-12-05 02:19:25 UTC / dba31edb14bb5424c85257610602bd87bc938067**；QUEUE本会话/2026-12-02进行中。
-[Native85实际回执](notes/2026-12-05-native85-actual-terminal-pulls-and-unchanged-research-instructions.md)，attempt35/J145505392388；push5e933f03，工件15909626741。实际heads三README同、QUEUE e39961f0本行同。**下一02:40，绝限03:19:25 UTC，rerun145505392388；保上两句自动接口。**
-根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
-无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
-
-## 标准与恢复链
-
-[最新完整前态](notes/2026-12-05-state-before-the-one-capacity-complete-world-steps.md)da16d065/784766d1→5eb0a8ae/59a4b887→42438190/fb445f12→6141247f/3ee4ad4d→1c562f81/60531bd9及全旧链。所有已付方向/源blob/完整场/hash在唯一档，不重复。
-
-同一闭M，全τ C²嵌入/C²时间，D=diamF0，全O3/平移后δmat≥.3D、同τ去标Hausdorff商δE>0、全τreach≥.1D。ONE固定g全M×τ相对谱≤1e−6，同g/参数/τ真实精化至机器/solver，完整mesh各<5MB；再推.5/最大。有限球/必要门/局部片/同像换标加微标不算完成。
-
-## A. 根：完整真空间、主弯约束与单容量度量残差
-
-原U材料±J都det+1，恒等全圈配准恰√2a；异parity真圆引理ba4937b3/4db81d72的2^(3/4)a不能套此支。r.48/D4.71不因它放宽。474404父体9c703c17/99ea5c5a，工件15897082793；旧g面积Ag>37π已排厚度预算d04bf963/9c76487c，停止冻结。474513/524/541/574全已付见前档：连续Q1两图24288/44160节点、96448/175680quad、17迹；U/L是PSD夹逼，普通求积不作严格全连续排除。474574六向36幅0取，方向/拒绝幅当时未独存已如实登记。
-
-**474610六新向14幅6取**，唯一档45426a48/f4891caf：真κ3.075→2.76175、e .228580→.224915，D4.78590仍超；真移.0825/硬六0。工件15907985870，全定义668427ce。FD与所有新方向/系数齐存。
-
-**47462848668/J145492335128完成**，12唯一方向66幅4取，κ2.7617485→2.7616365，e .2249146→.2231113，D下4.78414；新层真移.029461，硬六0，有限球最高+.034256。FD1.59e−6/e1.05e−8。唯一档[四小步](notes/2026-12-05-47462848668-relocalized-boundary-forces-accept-four-small-physical-steps-but-the-curvature-guard-now-dominates.md)9882dfa3/b54e267d。art15908268348/532255306/72e3fbdd694b5111a0e2803bc8e1c74209a9a1095f0095d9a264611520e646be；完整定义43fb148f、OBJf0c338b4、node01e5007a/1fe3f737、formbe59e4e7/54e09c98全hash在档。实际RESULT/ITERATION旧marker仍BOUNDARY_CONSTRAINED，已按其读完，不重跑。
-
-**47463194176/J145493489800完成**首次新宽种b1.07/R1.02/rho.5/a1.05；解析全D<4.699/reach≥.499，硬幅>1.4849；真两图κ2.0000537/D4.6388845/e .3209531。r.49/D4.89只此支。12计划方向实际上仅4唯一，72实幅中24唯一/48内部重复，0取；最小幅κ2.079–2.137仍越1/.49。费用全部保留，不能写0内部重复。原因stage重置damping且初始几何残差0；新入口已跨stage缓存/延续damping/去重。唯一档[宽盘实返](notes/2026-12-05-47463194176-the-first-wider-polar-world-retains-its-thickness-but-its-new-boundary-steps-all-hit-curvature.md)17d92373/4c7de7c9。art15908134837/381534938/b6b8a110325baaf71ae9fcf9631a51bcfa16d52d6f4e1cc5c9bdff68e1d96d90；原零层定义7243/f3b24d31、OBJdf430e8f，stage2n0a5fc0d4/0c30b983、fd09b8330/4936e8ec全hash在档。后续直接恢复，禁止重新初建/重解这些原场。
-
-**47466034625/J145502947725完成**，8唯一方向34幅8取，边界e .223111→.219234；节点κ降但四图max2.761636→2.761923未降，D下升4.79143、球最高+.030509；硬六0，实际新移.06676。FD目标1.22e−7/八行1.85e−8。104真实边界/二阶主弯/一阶法球列，其他曲率峰接替原四选点；继续时须多峰而非重复旧八步。唯一档[八步实返](notes/2026-12-05-47466034625-eight-true-principal-and-ball-jet-steps-lower-boundary-incompatibility-but-unconstrained-curvature-sites-remain.md)6e4b65ee/f2f5052d；art15909203652/507643318/e4a7a9d45751de93cda10254e349a3ed7fe2c49a5308ce94b37f7a9ed5d61b46，完整定义1f5592df、OBJ73ec540f、nodes8e9cd2f0/d5e6119f、forms431edb4f/9c95e711全hash在档。跨stage缓存和去重保留。
-
-**单容量新完整宽盘已触发47467750669**，trigger18eab8eceda8cb693265c295e5bc74ab1fd1326e。从474631原零层完整体/已存两Q1场直接接，不重初建或旧24幅。最多144列含24个新Gauss敏感中心的0/2jet互补主向；2×3新步，r.49/D4.89。真实单容量R及一新稀疏Dirichlet伴随、全K二jet/容量尺度/投影包络导，双布局初值归一固定，共享一对新probe独验R和√R，不额外重解Q1。自由G只作真物理下降，不称一个共同g/连续证。entry45e6d7d9/ab0bc278，核de9bd4c8/ea206c8c已exact全审；cfg756fefac/wfbe2f71ec，24源。输入4e34a21e/9074d20d，全新标量场/伴随/stress/方向/试幅保留。
-
-## B. global：真全τ厚幅已付，原两像任意g已排，继续真实改形
-
-历史n8反弯/两刚肘/原两极内距等严格排除均在前链，不重。两刚肘全τreach≥1/D0<9.92/末宏>3像>.45，但直柱焊接与极内距失败。474578横展加长κ/球/共同g失败；474625/627九τ紧凑变截径/加长通过有限厚幅而共同g约.85–8.7，已全存。
-
-**同一连续全族完整法管证**最新af114c8a/529794a4，[定理](results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)。真圆截面/两非圆帽，9个明确E五次插值、D(t)精确面积隐根；474637 directed全形盒与474645只新增紧径包，给全τreach≥.7315、D0<7.052653、同末δmat>3.011674/δE>.960673。精确证明族与旧数值9根控制有区别，后继用证明族。
-**原首末两实际像对任意重标/任意g严格排ε≤3ppm**：紧内侧q.09真内球K<−.983、展开全K>−.962，负K矩形无切点、双面积Jacobi比较；主已全读复核。不能只调标签继续旧像。
-47464918154真9全Hodge含两极尾、正Jac、共g两图.9919；自由Möbius反到1.20。既存9场不重解。**47465856486/J145502356781**新4方向真实9相XYZ/两标/共同全张量在跑。随后新实际轴速λ=1+δRk+(E−δRΘ)b/L，δ=D(R−2a+D)/(R(a−D))，保整弯/整弧增量、实改紧负K盆，不套旧排除。全S²有号曲率低谐/紧尾/一面积控ONEg定理fee00b10/8abb2b8b；GLOBAL/GAPS永久持续。
-
-## C. exact：大肩真体、整角与单势全g
-
-.50硬肩bfd048fe/52cbbeac κ<2.722/管.36/硬D<3.556，H1.65同球面g两非圆帽/硬宏>1.1534。474545真40向31取，κ3.267/3.293、球正、DN有限ε.0275而固定g.151，唯一档ecd1e606/f463691a/工件15906165552。旧474422/462/498/521不重。
-**47458030618/J145476331601**全角/逆径/真叶SOC仍第13步；选新g后已有完整XYZ入口b4519062/77ec4c5a，含固定g单容量残差与真主弯，不只改标。SOC正式dcbbbba8/88c8468c。
-**47466759131新跑**trigger9a970fe7，源dbd6ba1c/93acd02d：仅既存474545六迹读，单光滑试径真速度/散度及右口相位，一新144列XYZ/试径方向六幅，独立g/κ/球/D验；0旧DN/角锥重解。单试径公式与旧角特征有重复部分已查明，仅新实读不重复论证。
-
-## D. cap：旧像和已试新体均排，换离轴真帽
-
-旧.66像任rotg/任边标ε≥.223118867及.82全圈conormal严格排1ppm均在1bcdff85/ebb420b3、a9f15dfb/05575eed，不重。474571的95体、474582的38体/7κ步全已付；后者整D<3.094而κ6.60/5.95、g~.73。
-474630正Cartesian分区新7取，κ.82降5.179/.66仍5.929，g.883/.733，球正；档6063afba/7ade6a6c。474645的24新完整径/角钟体也不合，档587aca3f/53271a38。
-**474655四实际解析新体任rotg/任边标ε≥.09118–.12991**；旧已存两个新形的C0锚邻域亦排，不能混同解析体结论。正式1be3921e/e44562f0，工件15908809797，全证明和可移动锚预算在档。
-**真正新离轴帽**Y_h(Qω)后独立物理姿态；商SO2×SO2只一真纬η。k_az=√(1−h²sin²η)/(Shcosη)，k_mer=1/(S²k_az)，实改极主弯，非旧刚体帽姿/旧小核标变。wholecap |η|+cut<π/2。正式63d72911/f6407c22、核4809678a/ca30f9fe经exact全审；**trigger e1307133b2ea62f97223c0ee8b831cf222393893**的16组新硬帽/真全冠有向管及球内界已触发，每合者三种完整引导/双网。
-
-各路线均继续到共同全g/全τ/同参数精化，不能以有限优化或这些严格局部门收尾。
+原始 Git blob f8812102150beb8ef2e724d58a521ae1cce12d29；SHA256 3174cbb33cf46b50277d7711e810a7659f10ac657cfcb44e30f142b3eaf66afc。

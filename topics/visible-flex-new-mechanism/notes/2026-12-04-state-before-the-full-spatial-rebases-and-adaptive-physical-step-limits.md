@@ -1,55 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-04
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 22:50 UTC。** 全标准前持续，每结论即推。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-04-state-before-the-full-spatial-rebases-and-adaptive-physical-step-limits.md) · [同目录无损副本](2026-12-04-state-before-the-full-spatial-rebases-and-adaptive-physical-step-limits.md.gz)（gzip，展开后 9859 B）。
 
-## 同步与授权
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-04 22:47:55 UTC / 4b9b05ef650b6d51f6a0af4dbe5cdea1b3b6a79d**。
-私库最近实际终端 pull 为 **2026-12-04 22:47:54 UTC / b8358793e76f6bb405437b813f4affd7fd9f4ce3**；QUEUE为本会话/2026-12-02进行中。
-native75：47338694090/attempt25/job145419395947；公22:47:45/55主4b9b05ef，私22:47:54/b8358793；push22:47:57/424d1693。三README/QUEUE同74；74的NFF即实rebase后推成，完整note见native74/75。
-art15896917484/750/ab137b69a912bd32dd7c1560870ed2fbb6e07152f3286d4a515da9859f62b8a5。**下次23:10，绝限23:47:54 UTC，rerun145419395947；保上两句自动接口。**
-根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即核双README，变则只读差异；禁force。
-无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久全局/GAPS，exact真大肩/两帽，cap原wide与真正新体；断则followup恢复。22:18:48共享API403，退避备稿，22:24恢复；已补交，科学后台未停。旧3430未导出anchor损失仍记。
-
-## 标准与恢复链
-
-最新完整前态：d8fedb76/ad2bfca6，notes/2026-12-04-state-before-the-composed-good-material-charts-and-three-physical-coordinate-fields.md；再接c35f9b19/0ffe5809全链。
-
-同一闭M、全τ C²嵌入；D=diamF0；全O3/平移后δmat≥.3D、**δE为无材料Hausdorff取商且须>0**、reach≥.1D；ONE固定g全M×τ Gram误≤1e−6，同g/参数/τ真精化至机器/solver。各mesh<5MB；.3后推进.5/最大。障碍/局部片/有限球对非完成。
-[上一次完整H](notes/2026-12-04-state-before-the-thicker-complete-world-and-two-forward-material-labels.md)bf01b7d0/5898a98c→[20:28 H](notes/2026-12-04-state-before-the-positive-material-clocks-and-ambient-bridge-directions.md)94698680/21b0aa98→[19:50 H](notes/2026-12-04-state-before-the-two-codirected-polar-disks-and-the-new-free-height-continuations.md)d67b41a7/dea9888b→8f1f8d15→c6ff9892→2c5e1325→474997c9→716f28c8→dff426cb及更早链。所有旧inputs/完整字段/hash在唯一note/config，0回算。
-旧固定像、倾盘、非凸长前/侧翼都停，恢复链保全；宽厚闭族欠自由环同g。
-
-## A. 根：完整厚U的真XYZ与双标；重置材料底图而保留世界
-
-[完整U/全法管/全6迹](results/R938-a-smooth-folded-stadium-has-explicit-material-two-jets-and-a-whole-two-sided-normal-tube.md)28578a7e/d7666e07，核200aaf35/fa4248da。两同向平盘外法+z、材料角反向；四反点全O3/平移给δmat≥√2a。仅固定产品U的像已内距排，须真改形。
-474175/474237/474241/474247旧源、坏世界与逆钟修全在恢复链；只复用已证3正材料图，0旧源重算。
-**本次厚母体§6** b1.024/R1.09/rho.50/eps1=.006/eps2=.012/omega=.008，严格D<4.704、reach≥.499、硬开盘半径1.0036，单位宏√2>.3D。仅未变原种子有此保证。
-47429947207在新母体上16真方向取7，独网g21.415/22.761、κ3.092/3.086，旧Lip.89976门挡9方向而实际Jac>.79；note ca2a9ce7/3225f7a1。
-**47431990981已返**：[完整唯一档](notes/2026-12-04-47431990981-whole-cell-material-jacobians-open-large-real-directions-on-the-complete-thicker-world.md)740145f9/5f238229。恢复完整世界并加新208×3世界列，468标/72g；整38径Bernstein×256角cell取代全局Lip.9，20新方向14取，工作g19.67→2.317。两比较网+第三首次137×211同g最大5.018/5.117/4.794，μmin~.0013、κ2.921/2.832/3.081、D下4.727、r.471双球+.013/.0039，仍全失败。实际移.355、硬世界/标6迹0；Jac方向7.60e−9/伴随3.90e−18。
-最终T整区间det>.00300245又触门，样本Jac>.148，不能当实际退化证。条款参数/全部13核及每步定义全在note。artifact15894375754/56476455/a21b8c5ed2b24453798fed641dde7e6ba240805628cdc5528b610ff2a41c753d；final655148B/59ff935df633f9f9847ad97707fdd6dcaa37caa3e8b7d1c61958a413e00f1020；4完整场及mesh均可零旧源恢复。
-**47436147669已返失败**：原始S底图新拟g初误904，18新方向取12后四网23.86/24.87/29.06/27.56、κ3.22/3.69/3.61/3.54、D下4.765、球+.0217，硬6仍0。新六迹<4.20e−7、Jac5.54e−10，但换底图丢掉原好g；note1106a2fb/f981e17a。art15894109147/77026232/c7158a72bc70956eef140a03afa175ab38651e5ec0378febd9384277302d0cc9；final985267B/ded338f7c66afb164dfb6a806cd0a85fe1838f26abab5ffb39e158e29e41a478。停止此重拟初g路线。
-**47440422676/job145416409032在算**：保474319好世界/好g/好材料M0，T直接复合M0，逐阶段纳入基图后恒等重启，真XYZ＋κ实门/J列均衡。trigger1225cc57、cfg76642be8、入口cfdd9245/31364a73、核113321d7/d6d672e8、wf f974b64a/f782f2ab；15源/四已付全场，4×6新方向，无旧源/g拟合重算。
-新备用真母体b1.07/R1.02/rho.50/a1.05：完整D<4.699、reach.499、硬宏余>.0752，32b49370/bf780a8b；但原固定像ε>.247，global更强08ba386c/1d84ff91给ε>.25495及任厚1ppm改像Hausdorff>.051，须真改桥。
-
-## B. global：完整目标、δE与另一种全周期物体
-
-纯F0∘ψτ的无标Hausdorff δE=0。[真双标定理](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md)179d9523/aa92a2c0给两平盘反向刚扫、固定g'=g+Σdm²及定量全τ管预算；θ0/π二选一使准确quarter同时δE>0。仍须先有真正闭同g体，标不修g。
-同向盘第三层/全极径长0f5d9a9a，错心扩b922a0ac；产品U全参数路径08ba386c/1d84ff91。宽扇474207与独立椭圆双盖474260全函数类已严格排，来源fb8a6391/8fa03cf7，不能在固定侧壁调钟。
-全负Smyth双盘cf45d8cb/baab658a可用真硬盘，但整圈遇渐近线、全桥缺。Hu2026定性例与R9036近机器g/.1022D法管已核；后者宏全相<.171259D，不能移成本题解。
-R1273比较电影全g误>7.779、同g末像须改>.4355、任g两帧各改≤.066亦排，90712551/0d03486d；474359真非圆谱/30幅仍g与κ失败，b5065646/303108b2。9eb27135/c40ea7e3给真非圆全角CK局部环，未闭纵周期。
-新**47439279581/job145412422566**：真正初态非中心对称截线亦可动，初态诱导g一次选定，正角弧长全v配准，9时相全周期含厚度/宏，trigger9dae2b31。全局GAPS持续维护；中心对称任意纤已全刚性，非圆不能省偶谐位置。
-
-## C. exact：完整低帽新g降至约.189；继续同g消剪切及真实曲率
-
-大腰宏>1.1534；真肩.50定理bfd048fe/52cbbeac付κ<2.722/tube.36/硬D<3.556。两真非圆极帽整片有球面g，H/yaw刚移不改变g；完整公式42dd6842/signed donor及前H。
-474151…474240旧硬源/坏Cauchy/原H镜线排全在前H；37f25fd3/7bf9b360排除的正则前提保留。当前H1.65真帽整图见76c74017/b0fd6b68，硬帽刚移不改球面g。
-**47427846604**新精确Schur径钟/q选择，实际空间/标签不变，两独g.188154/.188766；固定标签任正对角g点态剪切下界.178124/.179392，故停仅改钟。新g由320有向块−3.92779<K<6.29697、两端mean窗及13Clairaut转角门均未排。冻结定义56325B/art15892735233，全hash在下一note。唯一note6047bc3f/401e3adf。
-474288索引修后同16列复原0重选；474293四方向取1，两独g.18503/.18472、κ4.349/4.368、内球+.062，note2e79d078/4dfba766。474316六有限真位置组排任g/法/标且各点移≤.002的reach目标，定理c3016968/14a25d88。**47433052707已返**30真列/13点对＋双标、同g，3方向9幅只取首.28，位置移.0043、g.1843/.1795、内球+.05745、κ4.390/4.408；note b2dd618a/2f2ec14b。最深点移源，停旧30列转完整水平support新体。474328仅cfg SHA预检退0数学已修。
-474364正ρ新support虽真闭合，g3.52/κ350–379，停该坏场，note8c043a5c/ff76c53c。474380回较好474330真体，3物理整函数+双标取2×.13，κ降4.19、g.1868、球+.0568，note24ffd5ef/573d6b86；旧0FD只采硬点已明示不能算导核。**47439355635**6真方向全取，g.165918/κ4.1908，非零κ导差4.17e−11，note44f20cf9/79e4609a。474408释放真实z>.5005开领却2新方向全拒；下一同基信赖联合持续求，必要时改自由环g。协变凸界0b0e3e4d、全网位置/平行架5284f73a范围有别，均未当解。原.50肩硬管/宏仍在，不跨不同实体拼预算。
-
-## D. cap：全面换真接体，停止已排g/像/重标路线
-
-原wide高弧R.31/A>1.37。旧ring50/g₁真硬口与mean排1981db76/2e151a17，精确排除不自动排单次1ppm。474209图九点短路排任g及.004邻域0ed46e11/1e53b7a0；不在同像只换g。
-旧474256/267/286完整坏图已全部停，见完整前H。
-474304两新真受体/纬场仍角κ14.7–16.4；474321真扭转/Fejér移体约.4后长路增加，但独网κ9.98/11.61仍高，已定位硬端A的角二阶输送；note58b56059/24494b11。水平支撑fd7918bc/55aa184b真二阶引理可复用。474343ρ负失败；474362正ρ体/474379准确原标仍细领κ54–57，notes5c5205ec/a3d876df/ca34bc77。新q=h_z/sqrt(1+h_z²)整二形70431d32/c545412a；474386两自身新体正ρ>.308、裸κ6.43/6.14、真领κ15.35，g1.757/1.095，仍失败；note011f21b5/c49f6adf。474399真早ring23/非同心帽的新L1.65全相位/mean未排，note cfc59c2f/e60b1d93。474407两真正新整体5步各全取：g.869/.692、D2.980/3.166、薄口κ7.607/8.159，仍失败。下一真大中心移动/剪切与同高开领修复，0旧LP。
-交球q充分类743e1855被硬件排，不排一般wide；全圆柱Hessian管门d8446d15可复用。所有细档完整恢复链保留。
+原始 Git blob 3cd35c04e82e953c779df3f5e0703fb45a895a0e；SHA256 9d8e57608cb8d79cfacaee6c12686b08df7b3e28764d4301321961ab8dbf13c0。

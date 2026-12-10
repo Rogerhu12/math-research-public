@@ -1,52 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-05
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 02:45 UTC。** 全标准前持续，每条结论即推。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-05-state-before-joint-diameter-and-normal-ball-constraints-on-the-complete-world.md) · [同目录无损副本](2026-12-05-state-before-joint-diameter-and-normal-ball-constraints-on-the-complete-world.md.gz)（gzip，展开后 9668 B）。
 
-## 同步、授权与恢复
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 02:44:08 UTC / f44e77ef12271ab2fe2ef16803ec967cfcf0223e**。
-私库最近实际终端 pull 为 **2026-12-05 02:44:08 UTC / 92fca95197820c398b7fbde583d7204637fa68e5**；QUEUE本会话/2026-12-02进行中。
-[Native86实际回执](notes/2026-12-05-native86-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)56e36f19/0e825131，attempt36/J145511868240；push5cbc8807，工件15910394259。真实heads三README同、QUEUE e39961f0本行同。**下一03:05，绝限03:44:08 UTC，rerun145511868240；保上两句自动接口。**
-根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
-无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
-
-## 标准与恢复链
-
-[最新完整前态](notes/2026-12-05-state-before-many-principal-peaks-and-the-new-complete-metric-residual.md)f9017f6b/f8812102→da16d065/784766d1→5eb0a8ae/59a4b887→42438190/fb445f12→6141247f/3ee4ad4d→1c562f81/60531bd9及全旧链。所有已付方向/源blob/完整场/hash在唯一档，不重复。
-
-同一闭M，全τ C²嵌入、t在C²拓扑连续，D=diamF0，全O3/平移后δmat≥.3D、同τ去标Hausdorff商δE>0、全τreach≥.1D。ONE固定g全M×τ相对谱≤1e−6，同g/参数/τ真实精化至机器/solver，完整mesh各<5MB；再推.5/最大。有限球/必要门/局部片/同像换标加微标不算完成。
-
-## A. 根：完整真空间、主弯约束与单容量度量残差
-
-原U两口±J都det+1，圈恒等配准恰√2a；异parity引理ba4937b3/4db81d72不能放宽此支r.48/D4.71。474404/513/524/541/574完整体和所有已付方向在前态；旧g面积Ag>37π已排（d04bf963），停止冻结。连续Q1两图节点24288/44160、quad96448/175680、17迹的U/L为PSD夹逼，普通求积不是严格全连续排除。旧474574未独存拒绝幅/方向损失已记，不假称可恢复。
-474610六新步、474628再四步均实返；后者唯一[9882dfa3/b54e267d](notes/2026-12-05-47462848668-relocalized-boundary-forces-accept-four-small-physical-steps-but-the-curvature-guard-now-dominates.md)，κ2.761636/e.223111/D下4.78414、球正，随后完整父已由474660接续。
-**474631宽盘首次场已全存**b1.07/R1.02/rho.5/a1.05，解析D<4.699/reach≥.499/硬幅>1.4849；两图κ2.000054/e.320953/D4.638884。原12计划实仅4唯一方向，72幅中48内部重复、0取，费用全记；修复damping跨stage/缓存/去重。唯一[17d92373/4c7de7c9](notes/2026-12-05-47463194176-the-first-wider-polar-world-retains-its-thickness-but-its-new-boundary-steps-all-hit-curvature.md)，art15908134837；原零层定义7243/f3b24d31、OBJdf430e8f，两node/两Q1全hash在档。新残差直接恢复，不初建/重解原场；r.49/D4.89仅此支。
-
-**47466034625/J145502947725完成**，8唯一方向34幅8取，边界e .223111→.219234；节点κ降但四图max2.761636→2.761923未降，D下升4.79143、球最高+.030509；硬六0，实际新移.06676。FD目标1.22e−7/八行1.85e−8。104真实边界/二阶主弯/一阶法球列，其他曲率峰接替原四选点；继续时须多峰而非重复旧八步。唯一档[八步实返](notes/2026-12-05-47466034625-eight-true-principal-and-ball-jet-steps-lower-boundary-incompatibility-but-unconstrained-curvature-sites-remain.md)6e4b65ee/f2f5052d；art15909203652/507643318/e4a7a9d45751de93cda10254e349a3ed7fe2c49a5308ce94b37f7a9ed5d61b46，完整定义1f5592df、OBJ73ec540f、nodes8e9cd2f0/d5e6119f、forms431edb4f/9c95e711全hash在档。跨stage缓存和去重保留。
-
-**单容量新完整宽盘47468983386已触发**，正确trigger daa68888ec02010fd1cf72f441f1b15206175851。从474631原零层体/两已存Q1场接，最多144真列含Gauss互补主向0/2jet，2×3新步，r.49/D4.89。R完整K/容量尺度/径投影包络及一新稀疏Dirichlet伴随，初值归一固定，同一对新probe独验R/√R。自由G只作实际下降，不称共同g。entryab0bc278、核de9bd4c8/ea206c8c经exact全审；cfg19693b3d/wf1d1640c0，24源，输入4e34a21e/9074d20d。旧47467750669/J145508658799在源定位前缀重复处失败，科学0，无summary/工件；修复档06fe62a2/a9d392e6，非重算。
-
-**多真实曲率峰47468985981已触发**，正确trigger54c909756646d3756f06a0a13bbe6e6013c32ce6。从474660末完整体接；最多136新列，64κ中心含node+quad，四网各12分离真κ峰+4硬边界行。LP最小共同κ短缺ρ并核对偶，SPD/SLSQP/NNLS全KKT，ρ实报且不套缩后步；实际每取步须四网maxκ降≥.001直至1/r。QP核ab5a12fc、入口62c832ee、cfg00d8ab50/wfcb95f3b4，23源，输入1cf13525/a516814c。两个解析QP检查首次只此run付。旧47468608951/J145511453937于02:40:27同源路径故障、科学0；已核日志。
-
-## B. global：全τ厚幅真族、全g仍欠，继续真实改形
-
-全部旧n8反弯/两刚肘/极路/固定首末像障碍在完整前态，不重。原精确E(t)五次/面积隐根族全τreach≥.7315、D0<7.052653、同末δmat>3.011674/δE>.960673，正式af114c8a/529794a4；原两实际首末像任意g/任意重标仍严格排≤3ppm，负K内球双面积比较主全审，不能只换标。
-**真轴速再分配族214a2fab/0a0cfde2**：[新连续几何](results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)。δ=D(R−2a+D)/(R(a−D))，λ=1+δRk+(E−δRΘ)b/L。保整弯/弧增量，实改旧紧负K盆；沿已付盒解析转移全τ管而0重旧2M盒，D0<7.302/reach≥.7315、同末δmat>2.96/δE>.836，主全文审。仅原中柱B=0有此管证，不能套拟合缩柱族。
-474649的9Hodge场不重解，g~.992；474658真实九相/XYZ/两标全张量新步已付后由global归档。**47467308664/J145507182758**新真轴速两9帧实际g .98616/.98729，另真实缩柱+两标拟合.80775/.80873仍远，初全K盆在别处出现；正改实际弯段/非圆截面。全S²低谐/紧尾/一面积控ONEg定理fee00b10/8abb2b8b。
-下一分散弯曲平面的真中心线固定|Bishopκ|、β(s,t)改变；圆截纯式I=H²ds²+a²(dθ+β_sds)²给已知大剪切，不止拟合旧纯圆管。面积/K及|κ|可同而∫|∇K|²多出正β_s²项，仅排精确同圆管，不能据其直接宣称1ppm排除。首实体后立即放开首末XYZ/非圆截面/两标，GLOBAL/GAPS永久继续。
-
-## C. exact：大肩真体、整角与单势全g
-
-.50硬肩bfd048fe/52cbbeac κ<2.722/管.36/硬D<3.556，H1.65同球面g两非圆帽/硬宏>1.1534。474545真40向31取，κ3.267/3.293、球正、DN有限ε.0275而固定g.151，唯一档ecd1e606/f463691a/工件15906165552。旧474422/462/498/521不重。
-**47458030618/J145476331601**全角/逆径/真叶SOC仍第13步；选新g后已有完整XYZ入口b4519062/77ec4c5a，含固定g单容量残差与真主弯，不只改标。SOC正式dcbbbba8/88c8468c。
-**47466759131实返**，一新144列XYZ/试径方向仅.012幅可取；真实双FD8.33e−11/1.16e−9，移.000274，g仍.15269、κ3.29573，完整β误5.13/5.52。右口相位小不代表角导近1；两网角导范围.23–2.39/.21–3.14。唯一a9a9e6f2/1231d670，工件15909853687，0旧DN/角锥重解，不重复本向。
-单容量严格充分式84d5f9be/b3b5fbdf已扩原C²曲面和有严格余时硬领同标近似传递；不把Q1试势当真容量。待474580返回的新物理入口含额外Gauss敏感真二阶列；末尾另选g_new=e2σg_old并实读全谱/有向径K，dd746f6e/72de22ed与选择核8140d738，不能追溯换已付步g。
-
-## D. cap：旧像停止，偏极真硬帽与完整桥继续
-
-原.66任rotg/任边标ε≥.223118867（ebb420b3），原.82全圈conormal严格排1ppm（a9f15dfb）；474655四个实际新解析体也严格排ε≥.09118–.12991（1be3921e/e44562f0），不得继续冻结这些像。474571的95体、474582的38体/7步、474630的正Cartesian新7步及474645的24全体均已付，完整档见前态，后者g/κ/球均未合。
-**离轴真帽**Y_h(Qω)后独立物理姿态，商SO2×SO2一真纬η；实改极主弯非刚体帽姿，wholecap |η|+cut<π/2。正式63d72911/f6407c22、核ca30f9fe经exact审。**47466960114/J145506022851**16新硬件全帽/开领有向管和球内过，48全桥均失败，g~1.03/1.04、κ21.40/44.72；定稿bdbba7a4/3a0f66eb，避免混用参数长和真g径长。
-**47468176910/J145510035521实返**8新连续物形修实际顶领速度，.66细领44.72→10.44但中段κ16.22，.82小倾κ9.72/D3.0475/球+.02785仍不合。唯一5d2b5bc1/ccf762db，art15910726978/20976856/fdb641e8fa8267b9b3475523cdf7f5cec715f44122caba17800f854e8c7b4642，0重旧48体；原硬六0。强负倾的slack活动边缘产生大κ，不重该切法。
-下一明确用自由球与完整硬帽/双肩集H的凸包直径：D≤max(2Rfree,Rfree+sup_H|p−c|,diamH)，所有硬–硬真角域/开领交叉距另付；不再把全体塞一个D/2球。目标D3.055–3.060给原腰κ3.262留预算，实际空间和全部κ/球/链/固定g同读。
-
-各路线继续至共同全g、全τ厚幅和同参数精化，不能以有限优化、必要门或资源故障收尾。
+原始 Git blob 8c7d62955f4fa1ce8a1f06685d02485dd9b55a91；SHA256 84b1c551431b9d0d77f2c7c595caa9806e08dd0762a7a4d3829f8adc0161ec4a。

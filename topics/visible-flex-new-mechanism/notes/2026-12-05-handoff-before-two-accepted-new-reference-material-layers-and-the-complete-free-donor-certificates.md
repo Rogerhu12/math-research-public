@@ -1,52 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-05
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 21:30 UTC。** 达全部标准前持续；每结论即推；接open，不以阶段总结收尾。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-05-handoff-before-two-accepted-new-reference-material-layers-and-the-complete-free-donor-certificates.md) · [同目录无损副本](2026-12-05-handoff-before-two-accepted-new-reference-material-layers-and-the-complete-free-donor-certificates.md.gz)（gzip，展开后 9640 B）。
 
-## 同步、授权与恢复
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 21:38:35 UTC / 98db839ef56d07f6d169ee2dafabe4647683ba7e**。
-私库最近实际终端 pull 为 **2026-12-05 21:38:34 UTC / 5e9ab71e45a5b1545b715cf966a979c54143554a**；QUEUE本会话/2026-12-02进行中。
-根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **6dc78266908fc5c2509dd3e8dc5dc921b9735278**。每pull含NFF核README；变只读差异；禁force。21:28恢复再核根/题未变。
-实际同步47566553512/J145819509814，trigger47b0f87b，worker8ae463c0、supervisor2470ecfe；20:38起每20min，有限320min，job360min；21:18已实读。worker只改本节两同步句；引用FETCH_HEAD持久远端SHA，local_after_rebase单列；NFF真pull/rebase后重推，README/QUEUE归属变则停该worker交审。旧47565412272已取消并存工件。
-第四App403约21:02:34–21:28:11；根21:11探针仍403，三代理停并行探针、继续推导。21:01工具内存重置，仓库/Actions留存完整；不因此重跑旧科学。环境仍无电脑/attach，根§8小UTF8 API＋已授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮，不动根LOG。
-[本次之前H](notes/2026-12-05-handoff-before-the-changed-reference-material-models-and-the-complete-new-fejer-shoulder.md)保完整旧三路及同步；更早20:40/20:00链在内。results历史archive-20261205-2005/INDEX.md，47454366/5166a94e。持续代理 exact_jet_extension/cap_metric_completion/constructive_global_route（后者GAPS），不新起重复任务。
-
-## 不变的完成标准
-
-同一闭连通M，全τ C²嵌入且C²拓扑连续；D=diamF0，全O3/平移商δmat≥.3D、同τδE>0；全τreach≥.1D。ONE固定g全M×τ相对谱误≤1e−6，同g/参数/τ精化到机器/solver；完整mesh各<5MB，再推.5/最大。不以同像大材料相移加微小实变凑幅。硬帽/圈为构造选择。当前三个候选均未全题完成。
-
-## A. root：新实际初g上的完整材料求解
-
-**47571408270已返，16.8376s：i4/i8 Solved且完整2e−8门过，i7 AlmostSolved/1.679e−7不接受；art15954512168/53934678B/SHA5d482d47a1a5ba8803fd2ff05809b7f7af02d69d0aaaa3ca35eae69234176cc3**，trigger4a6b5adcced4cb21c6a35deb1967c8cb1280c341。脚本 e125a1e70f0ec5d03e91a71259b51f291c4631b8，config ebe6b4423091659d97a02256569adfe73346497b，workflow bc2e0fe9de46cfcf8baa887a10ef2f57737dc4e5。名含new-reference-complete-material-models，配置20261205-three-new-complete-material-models-on-the-forty-eight-step-physical-movie-and-the-new-true-initial-metric.json。
-仅取旧基family、48步实体6个W、真正新初2个G；i4/7/8两布局拼成3个完整2×2谱SOC。Layer28knots/16角/entry.32，769变量；Clarabel .11.1、90s每模、全KKT2e−8且Solved才可真试，不放松AlmostSolved。存全部A/E、基W/G、primal/dual/slack与荷载。0新几何/逆/旧模型重复。本阶段只提议。
-输入工件：15952592169/70557415/SHA93485c55fb7c50d03d9321d5fe0270b5c8b24ff02ab909870a82deddb170397f（family49936B/SHA3fae378ef30c572c0da87da909d568161211a73711b084b6b3d12ffe15ac1824）；15952538713/76632138/SHA7288c1c9b76ba98b80ce7ed982573fa829123e6b92f9e35d42cc7288b7dfee65（6个closed-shape-world-{4,7,8}-{0,1}）；15952702188/19701543/SHAe13a97c185dba8aab5bf0ddebbfc1e6ea1b3db148fbfa8457964f8a859739e3c（new-initial-certified-size-reference-{0,1}）。
-**紧接真非线性拉回**：只在已过完整门的方向新坐标测原48步物体，外恒等区复用W；所有源六迹马上缓存。原点新G作为目标；box内缩保证全局标签微分同胚；两布局整体峰真下降才接受。纯材不改物像/reach/δE，不能伪加物曲率变化门。不同后续物层不可偷迁该真读。
-通用材核cb3b3752，SOC核b5fbc5fb；新完整物体配置981623c2dcafd6a8805168f88d29344d66518603，adapter a115f9726f471b99e6f236441cfb433e623704de。M.initial.eval给真实新g；正8锚初改时间权精确0。
-**已完成root支持证**：cff28509/e84edccf两共享角ρ>0+两全标量经线R<1.781；47567342861正式33e23677/2138aced证明4Released冻臂ρ下.370025/.370053/.370120/.370254，16×7真实加性面积全ρ增量[−.0606683,.0740541]及17径格更紧界、全位移<.0124207；0几何。6椭圆必须用对称S，3个rawM差2^-55不能称严格同导。
-**Fejer新精确证** e6f91907/d2bae281：五正平方核各6个Δ²b>0，h′>0整象限，Rmax=h(π/2)。当前a=[1,2,3,4,3,2,1]、μ1/A.69有Rmax=1+(69/100)(263801/495495)。源码fa1e7a1e；只BigInt/Fraction代数0几何，不重跑。
-
-## B. exact：48新物层、真实新初与全域证
-
-原shared attach6f0e2d56、共同表972844B/SHA5cdc2bc6851c22f09c3293934fd40f78e16e621be9c91be70a3e2b5783395313。旧BPoly微缝g弃用。下半定义为整个上半物理反射。
-47566336882初三图115767点κ2.80804243/D采下3.557692065；全native共同节点与actual Independent/Released原地存15951744031（详前H），不重复restore。
-47566706298整下硬肩118784有向格：r=.35625双号G±rII余>0，Φ内向>.196255；47567078942整上硬帽119344盒κ<.742491、Φ>.198417、R<1.771125。二硬区空间保护已证；桥欠。
-47566470687后24步，随后 **47567509001/J145822520865再24真接触步**、96新pencil/630.627s。半/.82028/末细闭谱比1.0081581/1.0232738/1.0278832，κ2.829018/2.831046/2.935154，g.846196/1.062288/.904920；端正球仍+2.8952e−5，未过厚度。两批物层不同名全部留定义。
-**47568014074真实改初**：径变a1.7793,w.0009,外斜.1，oldR1.785⇒newR1.780275、D≤3.56055；4新局部场支持|X|<1.735。76365新点κ2.80374285<预算2.80855486，独两网2.803696/2.803706，Φ>.1991；只有限κ未全桥证。新g=I这个真实F0，正锚t≥.1797180823948236初改权0。
-完整全时配置 **981623c2**，commit657679b2，computations/20261205-full-movie-after-forty-eight-new-late-shape-steps-and-four-early-initial-focal-releases-with-one-fixed-actual-reference.json；source a115f972…；初改核f876d42a。restore104+24+4定义。全帽平方内距cover保护早τ硬盘开邻域；不能把有限点当整盘。
-正开发新的facewise CR局部cT权→Schur增广谱及严格凸logsumexp正常管势；均不重旧PDE。真点盒/全投影degree/有向积分谱仍欠。旧强β=1/π²+1/48和root自含49/48分列，数值闭谱比不称严排。
-
-## C. cap：同一新g的整23环已过，新帽姿也过必要门
-
-真实微改初47565729220，ef4200f9/66dc5afd：v=|z|−.01∈[0,1/512]，Φh=(1+v³(1−512v)³/32)Xh，外Id；9404全盒清首格正K，余22格不动。严格reach>.2978878024479839、D<2.962799032，g̃=I(ΦX0)。
-旧强端47566525379末位/框1.5e−8却全g≈3、κ33–48；47567460034 XYZ投影κ21.58但g7.704，均失败，不重。
-**47568219764/J145824774924完整23负肩**：新a=[1,2,3,4,3,2,1]，四时1920角真六迹Gram误.3634/.5489/.5709/.5779ppm，κ[−3.22648,2.95968]；192真实腰标有向全O3 δmat≥.9165666674>.888840。正式24b0a603/bccf4261；工件15953281938/282416235/SHA82bb7f59aa0d75306378f4e287dca6d9c43edb43fd8b4a90756b697051165b60。
-**47568801944/J145826604928真11参数帽姿**：10实步把最坏硬件必要余−.0570181→+.00146011436；四时两网全过。h=.879255205329,p=.0040651764963，极(.13137079,−.01182611,1.05474136)。18.9188s，art15952483833/7001B/SHAf6a32da2b4e5a25d1da44b585ea9a7c24256318e764a5ad75c8d4758fa67c9bf。**自由完整桥未构造**。
-实际空间初速解δI=0＋11帽速度及真有限步已启47571445517（trigger109b81a0，核b9440c86）；另新姿全有限reach/材料链门主推8cfce2ac/b6300668、实际核79d5a4ee。以非零腰幅参数求导，避免平滑时钟端零速假过。C²延伸6D(−x)−8D(−2x)+3D(−3x)。全链门只C0相对g+reach亦可用；精确kg端向门不可无连接误差迁1ppm近g。这些是实际构造辅助，非完成。
-
-## D. global：扩帽全管已证，换新闭带机制继续
-
-原4帽全τr.716证285b17a9不重。扩盘β.73/.65，47567099018全早晚有向衔接正式df07d520：**全τ任序r=.71875**。47567739696真实改初8新场选择初amp.32，κ1.62497→1.57262仍超预算；D<7.179842998、δE>.060078501/δmat>2.377，g仍.200256，未达。
-新非恒K Bour帽47568777125/J145826527793（原触发da9cb2b2）：两组完整硬帽K跨0入两开负翼，已证各自及跨帽全τr=.723；方案0 κ≤1.298404/1.210473、负翼|K|>.337515。新D0<7.221842998、δmat>2.377/δE>.0390785；最佳完整闭体仍g.229055/κ7.06626、初κ4.01474，普通袖失败。继续共材料渐近d直纹延拓，其同g/C²接式已推，缺闭合。
-**新周期直纹带** Y=γ(v)+r d(v)，|d|=|d′|=1，γ′=b(d×d′)，∫d×d′=0，g=dr²+(r²+b²)dv²。固定球弧长L的真d系数族，材料相位严格0；当前工具内17帧×256角×3径有限读b1/r±.12，初D≈1.16143、末D≈2.03933，真直径差已给δE数值下.43895>.3D0；有限reach估.14242>.11615，κ≤6.167。**只有有边负K整带，无闭面/严管**。完整stadium截面12新组尝试κ19+、reach.0344失败，不转带厚度到环面。继续同一实体带连续证和真实返回补件。常挠率/ruled Ricci表示已有文献（Bates–Melko；Ghomi–Raffaelli；de Carvalho等），不称新分类。
-
-全部标准实现前持续。
+原始 Git blob 200974ae7971c2cb1cedd987a179182ba9c3e6cf；SHA256 a9aad90dab6bd0d2dcf8181cd32022f44322664dce8647d23a3c908a1261fc63。

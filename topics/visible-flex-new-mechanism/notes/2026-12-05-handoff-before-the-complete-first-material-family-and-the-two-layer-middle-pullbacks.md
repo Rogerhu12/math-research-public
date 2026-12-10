@@ -1,52 +1,5 @@
-# HANDOFF：大振幅新机制
+# 早期交接快照 · 2026-12-05
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 22:30 UTC。** 全部标准前持续；每条结论即推，子项后接open。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/6a0a058df2cd8ab80b98ce3745cc25b726d280ee/topics/visible-flex-new-mechanism/notes/2026-12-05-handoff-before-the-complete-first-material-family-and-the-two-layer-middle-pullbacks.md) · [同目录无损副本](2026-12-05-handoff-before-the-complete-first-material-family-and-the-two-layer-middle-pullbacks.md.gz)（gzip，展开后 9158 B）。
 
-## 同步、规则与恢复
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 23:18:31 UTC / 88b82a8dc96d00b9416fd10d4e9ab4e7ee463e36**。
-私库最近实际终端 pull 为 **2026-12-05 23:18:31 UTC / f6e9bb8a44ec53c189ad248835df87a5630714b1**；QUEUE本会话/2026-12-02进行中。
-根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE6dc78266908fc5c2509dd3e8dc5dc921b9735278；22:18持久SHA四件重核皆同。每pull含NFF比README，变化只读diff；禁force。
-实际git维护47566553512/J145819509814（trigger47b0f87b，worker8ae463c0/supervisor2470ecfe）20:38起每20min有限320min，job360min；真partial clone/pull、NFF即rebase推，H只改两同步句，用FETCH_HEAD持久远端SHA。约01:58前接替；README/QUEUE归属变则交主审。
-第五共享App403首次22:00:31，22:12:24仍403，22:26中央探测恢复；三agent停独立探针，原Actions/native维护继续，不重科学。无电脑/attach，根§8小UTF8 API＋授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮。
-[完整前态](notes/2026-12-05-handoff-before-the-third-real-material-layer-and-four-new-middle-models.md)保全48层/新初/材料二层/支持证明及更早恢复链。results/archive-20261205-2005/INDEX.md保完整历史。三持续agent exact_jet_extension/cap_metric_completion/constructive_global_route；global维护GAPS，不重起。
-
-## 标准
-
-同一闭连通M，全τ C²嵌入、C²拓扑连续；D=diamF0，全O3/平移商δmat≥.3D、同τδE>0；全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，同g/参数/τ精化到机器/solver，完整mesh各<5MB，再推.5/最大。不靠同像材料相移凑幅；硬帽/圈不是题设。三候选均未完成。
-
-## A. root：三真实材料层已接，四中央新模型接实际
-
-新初固定g为47568014074。完整48物层配置981623c2/adaptera115f972；新增32中央+3早场的**83层配置bb78d1c3c1b8e7b3cd2194f57daea67052f082fe /源535231196b6b5e58cbfa0c3dfd68d0630e0f5653**。各段具体物源不可混。
-47571408270三个完整模型、47572369124六个新活跃子锥已存，见前态。不要为AlmostSolved状态重复原求解。
-**47572160479真实i4 α1、i8 α.55接收**：半粗/细g .664879/.643670，末.745808/.780862；半新点κ−3.12329071。36新批25695新点、3486复用、100.5314s。art15955140137/13641650B/SHA5cda3e1aedb52e402c99a12f068ee8fa3675bd6bc225139ec2231276f38dfb75。四接受W名actual-material-pullback-{4-0-0,4-0-1,8-1-0,8-1-1}.npz。
-**47573767725/J145842321953严格i7+第三真层**：全1538线性行/19454SOC/9727独立H/E在128bit Arb验证实际co，峰<29729/40000，旧峰>1；0新solver/geometry、2.3979s，保AlmostSolved不冒最优。证art15954998263/3058770B/SHA360fde22833311a90cef5af95d242034a0a44812b576b643ffde65a839cc07a9；正式results/R939-a-retained-material-direction-has-a-directed-feasible-descent-certificate-on-every-original-affine-metric-cone.md。
-i7 α1真实粗/细g **1.003289/1.009428**，κ末2.921828；8179新点、1548复用、23.5531s。art**15955725779/4469469B/SHA517c1dbdb1c4b119b0a448d46c4519364b2590b3a35132440d789fec843739f2**；最新三槽族accepted-new-reference-nine-time-material-family.npz **18898B/SHA495b9089f2a1113cbf3095766830d053a2cd4ce9fccce683d43b0db935a6b8af**。i7两W为actual-material-pullback-7-0-{0,1}.npz。原材料x/u、W两阶拉回、source_x/u原M点、reference_G真新g。纯材不改物像/reach。
-**47574181990/J145843642812四中央新完整模型**：i2/3/5/6各9727点，原峰.963534/.564146/.750765/.947308→线性.270048/.359999/.585944/.663546；后三Solved原门过，i2AlmostSolved将对既存co严格全锥下降证。26.1674s、0几何/PDE/旧模型。art**15956020704/71933686B/SHA7117f52e3cb34d603f176a48d0c600252bfbc455cc76678fb5175bf85bdc89d9**；正式235e16da/54454a95。真实后继用83层源、carry上述三槽、只评新点。
-早i1完整布局0/2（不取热点1）原六迹的唯一新模型trigger**38d49f72a71637edd8da3118b6f8b6b9f4b71e55**，sourceb3cde9bb/configd323bd84，读取15955140062 early-repaired-true-two-jets-2.npz。真时.1797180823948236；不抽稀、不重几何。
-全材料核cb3b3752/SOCb5fbc5fb。四新真实拉回唯一trigger275f6fe8，config206e3ecc/workflow83b63424；新generic实际核929a203b、证核0085bbe0已交：严格finite primal可直接准入，不再用状态字串否决。各锚4/7/8时间不变；零槽1ulp校正是新插值。两个布局都参与优化，不称留出。
-
-## B. exact：全初连续证、83层后续实体与硬腰裁决
-
-共享表972844B/SHA5cdc2bc6851c22f09c3293934fd40f78e16e621be9c91be70a3e2b5783395313、attach6f0e2d56；下半是真上半反射，旧BPoly微缝弃。475663整初115767点及全native参数art15951744031已付；下硬118784/上硬119344有向格分别475667/475670，r=.35625焦/内Φ过。
-**475680真正新初**径变a1.7793/w.0009/外斜.1，R≤1.780275、D≤3.56055；4场支持|X|<1.735，76365点κ2.80374285<2.80855486。初改只t<.1797180824。47572732584全自由donor严证z≤.05319999913611284或z≥1.370440387776998（真逆单叶/真实空间Id）；欠中央高度带。
-**47574235928/J145843819594**初中央直接支持Hessian真验247256/403456盒、3整圈s带，17.046s；未包处涉及新径规激活/det区间，接保存系数和径规二导，不重复通过格。不能称完整初reach。
-47572140893早3场真峰降2.802604/2.802686/2.802363；art15955140062/39665533B/SHA01817c1833c9542ad5735408dbce4555ad1eff5e64777f36c4f93e64328c8315。
-**47572272306中央32实步**闭细谱1.004059→1.003276、1.007381→1.005076、1.014446→1.009529、1.016946→1.012604，g仍大；art15955157668/168449871B/SHA5ca53fa934812c6330069f0670f3d60a8a1d7bfa70a7054750d4fc23092f5f3c。0旧物重建。
-i4/8新标负峰真实修复原run47573548801仍在途；**i7 47574288167/J145843989553**七真实步细新标κ2.921828→2.906624，g1.009428→.996598，49/48闭谱1.018556→1.017870；有限双球过，曲率未过。art15955574729/81634090B/SHA614640197c6e7c51d30b6edd8e37cc4b1d9b1d4ddc3304e59a549c3e19548829。
-**硬腰真全相移Gram和四位幅度**唯一triggerd85416023c41c528afab26c3ab5fe6257138ee63，核55c1fb4e/config0191b10a，62×4096原共jet，0新点。须裁决硬部相位本身是否满足共同g及.3D，不以中央修正掩盖；同83极高/真实闭面积必要审计亦待。若固定硬输入障碍便换输入。
-帽guard若修为逐场依当前移动帽计算，是新物源，须真评；不盲迁旧硬帽证。475717 facewise49/48完整p/y已存15953529553；全点盒/投影/有向积分还欠。
-
-## C. cap：23肩同g、全桥改成真双端BVP
-
-真新g̃为475657初首格微空间变；reach>.2978878024479839、D<2.962799032。475682四时全23环独网Gram≤.5779ppm、κ[−3.22648,2.95968]、192真腰全O3 δmat>.9165666674。原材料弧从同native起点出发，无另加τ常相移。
-475688新11参数帽姿两全布局必要余>.001460；17280材料链亦过。旧39步XYZ、经线凸根12组、单值图16组均真实度量/曲率失败，完整数据保留，不重。
-**47574358006/J145844194646**7×4双硬框真形14.25s，第三94×109真布局末μ[.10659,1.61442]、κ[−22.649,13.202]、双球+.26049/.13767，仍失败。art15955871509/17648084B/SHA60c7b5412038698eca8d2ac2ce516da6079b346698eb000fe6736fc834bf2a02；正式a20a0c9e/dce4e565。
-后继**47577004110**两端位置/六迹锁定BVP，三维Schur及第三真网留出；可共动初体但唯一真实新g明确，初reach预算独立算。**47576962928**直接Source.read真实负K自由域续带及全方向硬凸壳/去标腰差，复用23环，不重旧native。单根闭位置/单gxx不再当全度量。47572728578联合Gram必要LP仍在途，放松不代实际桥。
-
-## D. global：正帽DN与真正全闭合
-
-475687两全非恒K Bour帽全τr=.723、穿负K翼已严证；普通桥g.229055/κ7.066失败。**47572723755**三组真共同渐近直翼硬部g<3.34e−15、全桥g.240780/κ6.92752/球+.060330仍失败；只解除两翼C²接片，完整环待解。
-无相移canonical周期直纹带475719虽δE>.437665，却475725由两种内球初径下界与焦点严格排任亏格厚闭补件；已换带，不再修旧小return。常挠率/ruled Ricci是已有文献。
-新一般直纹g=(dr+αdv)²+(r²+β²)dv²，改κ并以六个真实bump的SE3全螺旋矩阵收缩闭位置/标架；全积分有向rank及新参数shoot正在准备。两整闭边到正帽仍是核心。
-真K>0 collar上固定g凸Darboux帽的完整DN匹配可由一标量法导等式恢复全部II及C²缝；线性算子加权自伴w=(1−|∇z|²)^−3/2。欠跨K0真实肩映射、除环境/内在等距规范后的右逆/物理非刚核及实际可积性；不把有限11帽参数不足当全理论障碍。R444只特定帽与小边界类，不冒全匹配定理。
+原始 Git blob e410b13f9fba1eb342cccb506d96bfd30399abf6；SHA256 bde04b782c554b1b5aeb4d3d39f778e8926527bb780ec7e2201a6cf489ca72fd。
