@@ -27,3 +27,9 @@
 用真实R0的old partial signs将108坐标降到C3³的27条固定有理cubic twists；原F′读27个系数之和。完整old角色、Qp下降及每finite row均已支付，单系数尚非通常Selmer端点。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 实际同步：2026-12-10 03:48:07 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f652f52e073cebeaff2375f8c0b8b8d08255f8f4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1570补证：The single coefficient-nine carrier and the retained cubic projector
+
+完整7/13/19核纤维Actions固定绝对角色，唯一carrier E140625≃E9。每finite row及signed族真为同一mask f9乘原标量；degree27 Q-isogeny给Q(∛5)的通常Sha精确直和。P9落triv，原两点的所有线性log行秩≤1，仍须真高阶非消失。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
+
+实际同步：2026-12-10 03:48:09 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f3330f0061667fdf565fff1f6a2d24a44331efbe**；相对前次已读提交，根 README 与本课题 README diff 均为空。

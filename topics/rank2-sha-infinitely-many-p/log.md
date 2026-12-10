@@ -59,3 +59,5 @@
 2026-12-10 03:48:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Oriented split spheres and all unary transforms。用一维Lefschetz Gauss trace固定W(b)绝对相位；分裂球完整ℓ核相位和恰留两有向轴。每旧坐标精确等于同一个W(b)逆作用于两slot后的原坐标，保所有有限层及Λ族。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:48:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The physical reference and the twenty-seven rational cubic twists。用真实R0的old partial signs将108坐标降到C3³的27条固定有理cubic twists；原F′读27个系数之和。完整old角色、Qp下降及每finite row均已支付，单系数尚非通常Selmer端点。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:48:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The single coefficient-nine carrier and the retained cubic projector。完整7/13/19核纤维Actions固定绝对角色，唯一carrier E140625≃E9。每finite row及signed族真为同一mask f9乘原标量；degree27 Q-isogeny给Q(∛5)的通常Sha精确直和。P9落triv，原两点的所有线性log行秩≤1，仍须真高阶非消失。完整源稿已逐字收录正式证明。
