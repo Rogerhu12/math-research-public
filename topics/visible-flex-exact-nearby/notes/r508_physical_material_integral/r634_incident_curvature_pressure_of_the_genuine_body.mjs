@@ -12,7 +12,7 @@ function curvatureBounds(north) {
   const lo=fixed(root[0])[0]-offset[1],hi=fixed(root[1])[1]-offset[0];
   const kmin=north?2n:17n,kmax=north?28n:25n;
   let count=0;
-  for (const eta of [initial.eta-1.336e-10,initial.eta+1.336e-10]){
+  for (const eta of [initial.eta-1.337e-10,initial.eta+1.337e-10]){
     const m=positiveReferenceCurvature(clock,eta,true),split=fixed('.000010')[1];
     const work=[[0n,split],[split,fixed('.005999')[1]]];
     while(work.length){
