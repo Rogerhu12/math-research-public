@@ -31,3 +31,15 @@ root全文逐式数学复核：d_i=δ/f′(e_i)、Σd_i=0及Πd_i=−δ²；Q有
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T07:21:14.043988+00:00 完成；已读 origin/main=39cd8ae504ec8a6217318ee3f61ef0d752f12755，根与本课题 README blob 核对无变。
+
+## 本次完成：fixed_two_division_fields_bound_all_original_levels_except_cm_fields
+
+**R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions**（已证明）：[完整证明](results/R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions.md)。固定原二分点三次域F，以真实全深十二次主理想式和三循环Frobenius奇迹，得到可计算整数B(F)，整除所有原曲线各异异常素数达到层p^a之积；任意有理j、原分母及实高度均容许。仅留下K=Q(√−3)的纯三次正规闭包，以及K=Q(√−m)、m=11,19,43,67,163且T=H₂(K)的五个特定域。非主类及其余类数一情形逐一有明确非零整数见证；不声称这两类剩余域已排除。
+
+全文核过全深主理想迹递推、零值迫主理想、固定二挠域的有限K列表、两枚惰素避开p、二处单位迹奇偶与射线类域的实际Chebotarev相容性。用原R2118/R1318已证输入和Stark类数一分类；见证素可枚举，B(F)有效。固定F仍有实j有界而分母无界的非CM原输入，故新增不由旧实高度占比界推出；变化F全局量词未付。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T07:21:14.043988+00:00已读39cd8ae504ec8a6217318ee3f61ef0d752f12755；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T07:23:12.935289+00:00 完成；已读 origin/main=ede99bdfb8a8521af45e148f78223adc9d33131c，根与本课题 README blob 核对无变。
