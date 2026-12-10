@@ -1,42 +1,13 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [
-    {
-      "number": 1673,
-      "source": "notes/2026-12-10-simultaneous-study-primes-in-the-quadratic-ring-class-trace-of-the-original-robert-system.md",
-      "result": "results/R1673-the-ring-class-norm-of-the-robert-class.md",
-      "title": "Simultaneous study primes in the quadratic ring class trace",
-      "summary": "一个辅助素数同时保留增长范围内的原Robert坐标和二次环类迹。"
-    }
-  ],
+  "supplements": [],
   "entries": [
     {
-      "number": 1677,
-      "source": "notes/2026-12-10-all-prescribed-rows-without-derivatives-and-the-two-reduced-groups-over-a-rational-line-field.md",
-      "result": "results/R1677-the-two-reduced-groups-over-a-prescribed-rational-line.md",
-      "title": "The two reduced groups over a prescribed rational line",
-      "summary": "无需任何导数非零即可指定全部局部行。正号有限商的每个原指数增大扩域深度，负号因子个数与正号之差恰为原可除余秩。"
-    },
-    {
-      "number": 1678,
-      "source": "notes/2026-12-10-both-reflection-parts-of-the-usual-group-over-the-old-two-prime-field-and-the-integral-cubic-slope-on-the-original-curve.md",
-      "result": "results/R1678-both-reflection-parts-in-a-two-prime-tower.md",
-      "title": "Both reflection parts in a two-prime tower and the integral cubic slope",
-      "summary": "双锚假设下求出两符号通常群，两个真实混合导数在原严格平面按斜率插值。"
-    },
-    {
-      "number": 1679,
-      "source": "notes/2026-12-10-the-cyclic-action-on-the-entire-usual-group-in-the-two-prime-and-three-prime-heegner-fields.md",
-      "result": "results/R1679-cyclic-action-in-two-and-three-prime-heegner-fields.md",
-      "title": "Cyclic action in the two-prime and three-prime Heegner fields",
-      "summary": "两素与三素域有同阶有限群，旋转在整个通常主部上的作用区分二者。"
-    },
-    {
-      "number": 1680,
-      "source": "notes/2026-12-10-integral-normal-bases-in-every-deep-cylinder-of-the-original-tame-trivial-numerator.md",
-      "result": "results/R1680-integral-normal-bases-in-the-tame-trivial-numerator.md",
-      "title": "Integral normal bases in the tame trivial numerator",
-      "summary": "原平凡驯角的深层细分质量给整正规基，切向消失时原函数也给整基。"
+      "number": 1681,
+      "source": "notes/2026-12-10-nonzero-primitive-heegner-layers-at-every-depth-from-a-single-shallow-initial-conductor.md",
+      "result": "results/R1681-nonzero-primitive-heegner-layers-at-every-depth.md",
+      "title": "Nonzero primitive Heegner layers at every depth from one shallow conductor",
+      "summary": "用一条浅导子和任意深的其余导子，在每条深斜率上至少有 p−1−ρ 个混合方向给真非挠迹、本原秩一及整个本原主部零。"
     }
   ]
 }
