@@ -59,7 +59,32 @@ def measured_physical_dilation(old,new,places,B):
         out.append(dict(knot=j,largest_sample=float(k[i]),material=places[i].tolist()))
     return out
 
-def main():
+def restore_selected_steps(p, manifest, K, layers, proof, proj, target, radius):
+    current=K
+    radii=[]
+    for tag in manifest:
+        record=json.loads((p/(tag+'_receipt.json')).read_text())
+        with np.load(p/(tag+'_directions.npz')) as data:
+            sha=digest(current)
+            if record['previous_world_sha']!=sha or str(data['previous_sha'])!=sha:
+                raise ArithmeticError(('unexpected physical predecessor',tag))
+            if record['target_sha']!=target or str(data['target_sha'])!=target or record['chosen'] is None:
+                raise ArithmeticError(('source fixed metric or missing physical acceptance',tag))
+            chosen=record['trials'][int(record['chosen'])]
+            layer_ticks=data['material_ticks'].copy()
+            margins=det_margin(layer_ticks,radius)
+            if chosen['geometry']>=1 or min(chosen['signed'])<=.3 or not arb(chosen['image'])>0 or np.min(margins)<=0:
+                raise ArithmeticError(('source geometric or motion window',tag))
+            current=proj.world(current,data['selected_ticks'])
+            if digest(current)!=str(data['world_sha']) or digest(current)==sha:
+                raise ArithmeticError(('accepted integer field identity',tag))
+            layers.append(layer_ticks)
+        proof=record['endpoint']
+        radii.append(str(proof['initial_physical_diameter']))
+    return current,proof,radii
+
+
+def main(history=()):
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     seed,ts,g,oldt=load_world();old,_,_,_,_=accepted();(half,_,_,_),_,_=load_actual();proj=Projector()
     prior=np.load(p/'integrable_physical_controls_against_the_fixed_affine_embedded_metric_and_its_true_marked_periods.npz')['material_ticks']
@@ -88,6 +113,7 @@ def main():
     if br['frozen_target']!=original.sha:
         ref=JointTarget(original,p/'full_positive_additive_static_tensor_on_the_accepted_registered_quarter_step.npz',g['astar'],br['candidate_joint_target_index'])
     if br['frozen_target']!=ref.sha:raise ArithmeticError('fixed target identity')
+    K,proof,radii=restore_selected_steps(p,history,K,layers,proof,proj,ref.sha,g['locks'].radius)
     g['proof']=proof;g['D']=float(arb(proof['initial_physical_diameter']).upper())
     A=Basis(points((97,109),.437),*SH,1);g['BA']=A
     qheld=unique_rows(np.vstack((points((41,49),.417),points((53,59),.613),g['q'][::2])))
@@ -110,6 +136,7 @@ def main():
             raise ArithmeticError('partial increment bank')
     copyfile(previous_coframes,o/previous_coframes.name)
     print('restored the exact completed coframe bank from run 48456245026',coframes,flush=True)
+    additional=hott.argsort()[-8:] if history else []
     q=unique_rows(np.vstack((points((21,25),.37),qheld[np.argsort(-hotq)[:96]])))
     g['area_quadrature_weights']=quadrature_weights(q,points((21,25),.37))
     g['q']=q;g['Hinv']=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
@@ -119,7 +146,7 @@ def main():
     peak_indices=[np.argmin(abs(ts-t)) for t in peak_times]
     required=[0,1,2,3,23,24,139,140,141,144,168,191,192,193,194,195,227,230,235,292,327,-1]
     nodes=np.unique(np.concatenate((ts[::10],ts[required],ts[peak_indices])))
-    work=np.unique(np.r_[nodes,(np.arange(41)+.537)/41,spots[np.argsort(-spots[:,3])[:10],0]])
+    work=np.unique(np.r_[nodes,(np.arange(41)+.537)/41,spots[np.argsort(-spots[:,3])[:10],0],pre[np.asarray(additional,dtype=int)]])
     test=np.unique(np.r_[ts,oldt,(np.arange(93)+.487)/93])
     gt=np.unique(np.r_[work,ts[::3],geo_time,(np.arange(53)+.655)/53]);hg=(39,45);H=ref.period(hg)
     HH=sample_H(K,ts,work,g['BH'],g['hgrid']);Hsmall=ref.period(g['hgrid'])
@@ -181,7 +208,7 @@ def main():
             sel=len(trials)-1;ep=end;raw.update(selected_ticks=C,material_ticks=M,selected_geometry=geom,world_sha=digest(Y));break
     np.savez_compressed(o/'complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz',**raw)
     checkpoint.unlink(missing_ok=True)
-    info=dict(local_auxiliary_coframes=coframes,independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
+    info=dict(accepted_history=list(history),history_initial_diameter_bounds=radii,local_auxiliary_coframes=coframes,independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
         audit=audits,least_squares=ls,reduced_program=qp,base=before,geometry=basegeo,baseline_H=hb,
         trials=trials,chosen=sel,endpoint=ep,material_sites=len(qheld),held_times=len(test))
     report(o,'the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json',info)
