@@ -101,3 +101,5 @@
 2026-12-10 04:25:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574。原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 04:25:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 04:40:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：One fixed conic function and the complete marked Hecke recurrence。固定(X×G)/H上的同一有理torus函数保十二单位、原旧状态与全部primitive shell；Hecke球递推给单一two-step生成函数。det=p²h的实际收缩把原日志极限读到固定代数点z=1，仍需跨p非零。完整源稿已逐字收录正式证明。

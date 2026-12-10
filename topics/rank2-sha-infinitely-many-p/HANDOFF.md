@@ -21,3 +21,9 @@
 原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
 
 实际同步：2026-12-10 04:25:44 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8428127e01fb2ab34d28f561ec4db7e9899a85ae**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1574补证：One fixed conic function and the complete marked Hecke recurrence
+
+固定(X×G)/H上的同一有理torus函数保十二单位、原旧状态与全部primitive shell；Hecke球递推给单一two-step生成函数。det=p²h的实际收缩把原日志极限读到固定代数点z=1，仍需跨p非零。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
+
+实际同步：2026-12-10 04:40:18 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **15a2129141f98d7f110fc5ae5e1a3663005500e0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
