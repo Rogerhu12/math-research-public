@@ -143,3 +143,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两完整移动负脚与实际首个曲率步](notes/2026-12-10-e68bc6c3-R634-both-moving-clock-legs-and-the-first-curvature-iterate.md)：同一强管实斜率倍率10.601/2.226，真中线起两脚改动<.00050339/.00020200；此步不解边值。
 
 - **已证明** [R634 两真转折局部非线性解](notes/2026-12-10-e68bc6c3-R634-nonlinear-cauchy-collars-crossing-both-physical-turns.md)：保持原真实高度和法斜，每个转折两侧各1e−5、物理复宽.00114内精确解Gauss，八槽差<.000055406。
+
+- **已证明** [R637 变挠率闭缝的单侧真共振](results/R637-variable-torsion-and-one-stationary-side.md)：有符号曲率换号与一拐点非零条件即够，整侧固定、缝C^(m+1)。
