@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：437e7d12b6a16060dfd43b7f346c8f605da45de1。
+最近读过 README 的提交：70c36b8d600b2570509fd885acf2e81a365cf080。
 
 ## 近期已证明
+
+- **R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters**（已证明）：[完整证明](results/R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters.md)。在原极点上可先指定任意旋转方向，再得至少 ⌈√((p−1)/2)⌉−4 个范数扭，各对该中心整族形式同时给出非零对数。两张平移矩阵的逐项积为单位阵；可预先指定忠实权。
 
 - **R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction**（已证明）：[完整证明](results/R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction.md)。非立方且 K≠Q(√−3) 的温和 e=4 障碍改用原三分划表示，借同一双二次射影提升重配，两诱导行列式抵消。逐个 9p 偶中心超尖系统迫正号中心零，拆分后各因子也正；有极点还得共同的不可约权标族。
 
@@ -26,10 +28,8 @@
 
 - **R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes**（已证明）：[完整证明](results/R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes.md)。每个原有理立方 J、所有充分大的实际 p、每个 3p 奇中心新系统（非 CM），均迫真实双诱导三重积零。不同旋转域时张量不可约，固定合成域的中心阶至少四；同域时两负号可自动给零。无好扭条件。
 
-- **R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form**（已证明）：[完整证明](results/R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form.md)。若原曲线在 3 和 p 均可二扭到好约化，则每个 9p 层、特征 αχ₋₃（α 奇且阶>2）的新形式，均有原 p 与 3 挠点给出的正号三重积中心零。在同一原 p 射影分域上，指定限制的中心零阶至少四，任意分母。
-
 ## 当前缺口和工作文件
 
-把分裂三分划处的偶中心法延展到其他原低标，优先排除有理立方且 K=K₃ 的自动零及整点同野核余支；再控指定实际系统的中心零阶。
+在无极点时，用同余曲线的 gonality 与整数群环投影强制指定旋转阶；再以实际三分划和旋量逐项控制符号。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
