@@ -15,3 +15,9 @@
 全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 实际同步：2026-12-10 03:14:32 UTC，Actions run 48462791507 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e2a4ea4dd70b6dadd5de46cd366781f22fdd0336**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1570补证：Exact finite CM moments and the 108 old norm-one coordinates
+
+完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
+
+实际同步：2026-12-10 03:21:15 UTC，Actions run 48463669631 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **24e55a1d0244665cb738ce8c97ebb3eaaae77176**；相对前次已读提交，根 README 与本课题 README diff 均为空。

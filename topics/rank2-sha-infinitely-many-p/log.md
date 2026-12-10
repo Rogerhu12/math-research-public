@@ -45,3 +45,5 @@
 2026-12-10 03:14:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 03:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570。全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 03:21:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Exact finite CM moments and the 108 old norm-one coordinates。完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。完整源稿已逐字收录正式证明。
