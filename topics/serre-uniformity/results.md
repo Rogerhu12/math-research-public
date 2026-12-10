@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-half-power-window-for-external-support-on-the-actual-gross-system**（已证明）：[完整证明](results/R2119-the-half-power-window-for-external-support-on-the-actual-gross-system.md)。固定实际域的 Gross 平均在 √B≤p^{1/2−ε} 非消失，也允许二分歧且实际角在二未歧。p≡3 mod 8、二惰三惯、二标号在二未歧的所有原曲线必有 U₀S_odd≫p^{1/2−ε}。无需预设支撑或非整性，正奇 1728 接触全部消去。
+
 - **R2119-full-absolute-height-from-a-single-missing-cm-rotation-for-every-actual-field-and-either-congruence-class**（已证明）：[完整证明](results/R2119-full-absolute-height-from-a-single-missing-cm-rotation-for-every-actual-field-and-either-congruence-class.md)。所有实际 p 及任意原 K，指定 Gross 系统或三配对系统缺任意一个允许旋转阶，必有 h(J)≪p^{1+ε}，包括整不变量。由 R2065(11)，类数一的九域对充分大 p 在每个指定系统上都必须出现全部允许阶。
 
 - **R2119-sparse-nonrational-traces-across-all-attained-levels-of-a-class-number-one-normalizer-field**（已证明）：[完整证明](results/R2119-sparse-nonrational-traces-across-all-attained-levels-of-a-class-number-one-normalizer-field.md)。类数一域全部实达层合积 P 的同时迹稀疏界。相应差角色均非主时，高斯及其余非 Eisenstein 域 U≫P^{4exp(2/3)−ε}，Eisenstein 及其余非高斯域 V≫P^{4√e−ε}。高斯 U>1 和 Eisenstein V>1 自动激活。
