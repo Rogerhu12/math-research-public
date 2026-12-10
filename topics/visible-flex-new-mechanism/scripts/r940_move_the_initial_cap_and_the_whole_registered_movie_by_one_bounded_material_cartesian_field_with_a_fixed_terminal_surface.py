@@ -143,7 +143,8 @@ class Bank:
             a['gram']=float(max(a['gram'],np.max(abs(parent.pole(old)-1))))
             a['focus']=float(max(a['focus'],RNEW*abs(tensor((parent.pole0+POLE@old)[None])[3]).max()))
             rows.append(a)
-            if search:kept.setdefault(float(t),set()).add(tuple(a['focal_site']))
+            if search:
+                bag=kept.setdefault(float(t),set());bag.add(tuple(a['focal_site']));bag.add(tuple(a['gram_site']))
         dirs=np.array([[0.,0.],[1,0],[-1,0],[0,1],[0,-1],[1,1],[-1,1],[1,-1],[-1,-1]])
         for a in sorted(rows,key=lambda x:-x['focus'])[:search]:
             t=a['t'];x=np.array(a['focal_site'])
@@ -155,6 +156,41 @@ class Bank:
         g=max([x['gram'] for x in rows]+[x[1] for x in r]);k=max([x['focus'] for x in rows]+[x[2] for x in r])
         o=max(x.get('ordinary',1.) for x in rows);b=min(x.get('opposite',1.) for x in rows);low=min(x['upper_center'] for x in rows)
         return dict(gram=g,focus=k,contact=max(0.,o-1.,1-b,-low),rows=rows,spots=r)
+def select_parent(F,data,kept):
+    candidates=[('polar parent',np.zeros_like(np.asarray(data['coeff'])))]
+    candidates.extend(('local step '+str(j+1),np.array(x['coeff'])) for j,x in enumerate(data['steps']))
+    if data['steps']:
+        candidates.extend(('scaled terminal '+str(f),f*np.array(data['coeff'])) for f in (.125,.25,.5,.75))
+    worst=np.zeros((len(candidates),2))
+    for t,S in kept.items():
+        xy=np.array(sorted(S));base,B,iv=F.held(t,xy)
+        for j,(_,c) in enumerate(candidates):
+            z=base+B@at(t,c);G,_,_,k,_=tensor(z)
+            worst[j,0]=max(worst[j,0],np.max(abs(np.linalg.eigvalsh(iv@G@iv.swapaxes(-1,-2))-1)))
+            worst[j,1]=max(worst[j,1],RNEW*np.max(abs(k)))
+    ids=np.unique(np.r_[0,np.argsort(worst[:,0]+4*np.maximum(0.,worst[:,1]-.993))[:3]])
+    sub=Grid(F,36,131,.354);ts=np.unique(np.r_[np.linspace(0.,1.,15),TIMES,F.args[2]['time']]);records=[]
+    for j in ids:
+        label,c=candidates[j];r=worst[j].copy();contact=0.;z0,_=sub.sample(0.,c)
+        for t in ts:
+            z,iv=sub.sample(float(t),c);G,_,n,k,_=tensor(z)
+            r[0]=max(r[0],np.max(abs(np.linalg.eigvalsh(iv@G@iv.swapaxes(-1,-2))-1)))
+            r[1]=max(r[1],RNEW*np.max(abs(k)))
+            vals=price(np.stack((z0,z)),RNEW,True)[0]['held_ordinary_and_opposite']
+            contact=max(contact,max(x[0] for x in vals)-1.,1-min(x[1] for x in vals),-np.min(z[:,0,2]-RNEW*abs(n[:,2])))
+        score=r[0]+4*max(0.,r[1]-.993)+2*contact;records.append([float(score),int(j),label,*r,contact])
+    records.sort();j=records[0][1]
+    return candidates[j][1],dict(all_known=[[a,*w] for (a,c),w in zip(candidates,worst)],common_full=records,chosen=candidates[j][0])
+def path_marks(F,c,data):
+    from r940_move_the_registered_cartesian_macro_cap_with_paired_three_dimensional_chord_windows_and_local_curvature_jets import Paths
+    P=Paths(F,np.load(data));ans=[]
+    for t in TIMES:
+        Z,B=P.get(float(t));p=Z+B@at(float(t),c);dd=np.linalg.norm(p[P.i]-p[P.j],axis=1)
+        for ratio,k in ((dd/P.L,'upper'),(dd/P.lower,'lower')):
+            j=int(ratio.argmax() if k=='upper' else ratio.argmin());i1,i2=P.i[j],P.j[j]
+            ans.append(dict(t=float(t),side=k,ratio=float(ratio[j]),length=float(P.L[j]),initial_lower=float(P.lower[j]),chord=float(dd[j]),
+                       label1=[P.y[i1],P.v[i1]],label2=[P.y[i2],P.v[i2]],vertices=[int(i1)+1,int(i2)+1]))
+    return ans
 def merit(rr):
     return rr['gram']+2.5*max(0.,rr['focus']-.993)+1.5*rr['contact']
 def main(root,aux,out):
@@ -170,9 +206,23 @@ def main(root,aux,out):
     if np.any(parent[0]) or np.any(cc[0]) or np.any(mc[0]):raise ValueError('the actual initial source has a nonzero unaccounted layer')
     F=Field(W,rim,table,phi,ac,rule,mc,target,parent,C)
     # This initial budget changes the tube requirement as well as the spectrum.
-    B=Bank(F,cc,26,83,.391);H=Bank(F,cc,39,127,.417)
     kept={}
     for t,y,v in before['kept']:kept.setdefault(t,set()).add((y,v))
+    earlier=read('boundary_energy_and_full_metric_steps_of_the_cartesian_polar_macro_cap.json')
+    for record in earlier['independent_geometry']:
+        kept.setdefault(record['t'],set()).add(tuple(record['gram_site']))
+    cc,selection=select_parent(F,before,kept)
+    print('REPRICE EVERY SAVED LOCAL PARENT ON THE SAME INDEPENDENT BAD COORDINATES',selection,flush=True)
+    marks=path_marks(F,cc,next(aux.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
+    print('ACTUAL FIXED-MATERIAL SPATIAL CHORD ENDPOINTS AND PATH BUDGETS',marks[-2:],flush=True)
+    # These literal open-collar worlds are unaffected by every new control. Price them once on the new radius.
+    hy,ha=np.meshgrid(np.array([0.,.00075,.0015,.003,.0045,.006]),np.arange(89)*TAU/89,indexing='ij')
+    collar=[]
+    for t in np.linspace(0.,1.,5):
+        sv=Samples(F,cc,float(t),hy.ravel(),ha.ravel()/TAU);pr=sv.price(np.zeros((M,3)))
+        collar.append(pr)
+    print('LITERAL PRESERVED WAIST COLLAR IN THE ACTUAL COMMON INITIAL METRIC',max(collar,key=lambda a:a['gram']),flush=True)
+    B=Bank(F,cc,26,83,.391);H=Bank(F,cc,39,127,.417)
     testxy=np.c_[np.linspace(.043,.873,39),(np.arange(39)*.3763+.024)%1.]
     probe=B.point(.675,testxy);base=probe.eval(np.zeros((M,3)));simple=(np.diff(base[3],axis=1)[:,0]>1e-4)&(np.diff(base[5],axis=1)[:,0]>1e-4)
     if np.count_nonzero(simple)<6:raise ValueError('insufficient simple physical principal pairs for the differential')
@@ -180,7 +230,7 @@ def main(root,aux,out):
     c=np.zeros((M,3));ts=np.unique(np.r_[np.linspace(0.,1.,17),TIMES,table['time']])
     start=H.measure(c,ts,kept,True,4);r=start;score=merit(r);trust=.00095
     out.mkdir(exist_ok=True);q=out/'actual_shared_bounded_initial_material_field_with_a_fixed_terminal_physical_cap.json'
-    info=dict(n=N,k=K,R=RNEW,cap=.0023,coeff=c.tolist(),validation=validation,
+    info=dict(n=N,k=K,R=RNEW,cap=.0023,selected_local_coefficients=cc.tolist(),parent_selection=selection,original_path_marks=marks,coeff=c.tolist(),validation=validation,waist_collar=collar,
               time_factor='(1-t)^2',rotation='about z through pi*t',initial=start,steps=[],trials=[])
     def save():q.write_text(json.dumps(info))
     save();print('SOURCE WITH THE LARGER REQUIRED ROLLING RADIUS AND THE ACTUAL MATERIAL-FIELD DIFFERENTIAL',validation,score,r['gram'],r['focus'],r['contact'],flush=True)
