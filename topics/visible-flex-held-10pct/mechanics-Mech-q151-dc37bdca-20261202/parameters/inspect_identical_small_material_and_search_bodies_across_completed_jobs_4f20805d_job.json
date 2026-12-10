@@ -1,0 +1,12 @@
+{
+  "name": "inspect-repeated-unmodified-material-input-and-search-bodies",
+  "script": "inspect_identical_small_material_and_search_bodies_across_completed_jobs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_identical_small_material_and_search_bodies_across_completed_jobs_4f20805d.json",
+    "--plan-sha256",
+    "75fd76a320cdd3dc5d84ff33b7ecfd55b92768c571ae8faafd60d8b6d77f88b6",
+    "--out",
+    "{out}"
+  ]
+}

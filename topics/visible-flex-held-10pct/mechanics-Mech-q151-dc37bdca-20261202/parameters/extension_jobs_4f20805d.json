@@ -1,17 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 689,
+  "batch": 690,
   "jobs": [
     {
-      "name": "read-H080-free265-continued-pair-after-the-two-recorded-finger-values",
-      "script": "read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.py",
+      "name": "inspect-repeated-unmodified-material-input-and-search-bodies",
+      "script": "inspect_identical_small_material_and_search_bodies_across_completed_jobs_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.json",
+        "{task}/parameters/inspect_identical_small_material_and_search_bodies_across_completed_jobs_4f20805d.json",
         "--plan-sha256",
-        "4d3fee5b76ef9d06f365a934c2c1d57c9c39ca855c3e2d9858e118a1c90cc50d",
-        "--grid-dir",
-        "{grid}",
+        "75fd76a320cdd3dc5d84ff33b7ecfd55b92768c571ae8faafd60d8b6d77f88b6",
         "--out",
         "{out}"
       ]
