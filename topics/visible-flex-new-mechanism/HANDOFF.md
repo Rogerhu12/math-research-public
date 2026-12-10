@@ -12,7 +12,9 @@
 
 [加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；[4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md) V8 4096角直接/积分.13179、两镜+.42924/−.12293，普通径向负；[4.24角均网失效](notes/2026-12-10-the-uniform-angle-424-positive-disk-correction-folds-its-integrated-spatial-rays.md)，实际射线极散.540、翻折。
 
-[4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md) 到.31+1/8192，|X|<1.457、焦<.986、A正>.010，整图C²，近弧≤.21已证；余远对及全帽。
+[4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md) 到.31+1/8192，|X|<1.457、焦<.986、A正>.010，整图C²，近弧≤.21已证。
+
+[4.24新闭扫座球](results/R940-the-new-424-noncircular-shoulder-closes-to-a-thick-moving-sphere-with-equal-mirror-lengths-by-weighted-flow.md)：真口全滚心均严曝光，收紧原余6692对；两镜长差>.68060与<−.09917，得严格等长的C²正帽。D₀<2.9361，全时reach≥.294，同一末相两号≥.8845、像变；全正盘同g仍欠。
 
 ## B global：保留真扫圆腰，改变负径规
 
