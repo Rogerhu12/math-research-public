@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同一横截抛物口的闭径规](results/R940-the-actual-chiral-parabolic-port-has-a-complete-radial-metric-with-a-positive-disk-and-a-certified-thick-rotational-reference.md)现有全正曲率补盘和旋转厚参照，整个D<2.697676、reach≥.284；真实非圆帽仍须在完整盘满足边Neumann。
+
 [单位置整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)的12288×96共1179648矩形全过，共同径g相对误≤4.398468e−7（48435309257）。新芯重接既得14步385系数，整帽独网Gram .750964、焦1.54469/1.56184，未成整管。
 
 [横截抛物圈](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)已由48432933528接过整负肩：同一开放腰类至ℓ=.2820016严格保持ρ=.284两焦余、2|X|<2.827004、正流>.0367874、欧氏支撑>.01686。终边完整；对正支撑正曲率补盘，只欠真实固定径规的标量Dirichlet解在整圈的Neumann迹等于X·V。腰角及外g可同变。名义谱延伸场在独立全帽焦2.6274，仍欠实体；任点同位置六喷61cb5a88/48433157676。

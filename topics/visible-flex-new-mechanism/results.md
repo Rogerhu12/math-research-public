@@ -518,3 +518,5 @@
 - [21真世界截面的空间正权静靶](results/R940-the-accepted-429-control-torus-has-a-complete-continuous-tube-and-a-new-joint-material-and-physical-half-step.md)。48432545319在8267材×712时将同一实物的固定靶谱误降至.35201710、标记H差降至.11610877。
 
 - [单位置手性硬肩全矩形1ppm及14步外帽实接](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)。
+
+- [真实横截抛物口的全闭径规与严格厚旋转参照](results/R940-the-actual-chiral-parabolic-port-has-a-complete-radial-metric-with-a-positive-disk-and-a-certified-thick-rotational-reference.md)。
