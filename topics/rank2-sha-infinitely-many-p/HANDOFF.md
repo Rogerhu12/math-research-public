@@ -27,3 +27,11 @@
 显式E225u²非挠点给每个参考中央值零，全部旧2/3/5、真三次角色方向与新split Godement conductor1因子均付，bad原E225迫整个变参考族二阶为零。可独立预置有限三次Frobenius与ramification；无限period的统一尾界仍需证明。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
 
 实际同步：2026-12-10 00:07:05 UTC，Actions run 48436709618 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **64ab0d6166177d9a8844e2b261e161929e0a75ea**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 原生恢复、完整登记与当前主缺口
+
+2026-12-10 00:18 UTC 原生部分克隆恢复并实际执行 `git pull --rebase --no-stat origin main`，已读 origin/main **3fbf0048f515700cbb053d6c459f91a8535cc5d6**；相对已读 a3283b9105b9afb0180af7f17194fffb4042698c，根 README 与本课题 README diff 均为空。00:10 后终端暂失联，00:13 起 GitHub API 限流；期间持续用已保留文本推导，现恢复正常 git 写入。
+
+注册190（run 48436709618 / job 148777322433）五项均成功：R1562 单列有界投影 f88ce307，R1563 的89统一锚 c1d7cc6c，R1564 全109返回 23bf0b04、完整13双曲线 64ab0d61，R1565 三次伴随族 dd8e9792。所有实际pull逐项回执已在本交接归档链。
+
+本次请求191补入：原有理theta无限Hankel秩与连续minor；双曲线 E37/E81289 对所有充分大惯素的绝对通常Selmer比较；只增加一个split素的正秩三次伴随族。固定两曲线任一原端点无穷次非零足以完成，但该非零仍未证。ordinary侧唯一移动素的完整Godement权仍不能仅以有限Frobenius观测替代。89处低阶极点正用于构造有效非零行列式；全素成本与bad专有增量须在同一矩阵上比较。主目标继续进行，未宣告完成。
