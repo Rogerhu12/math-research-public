@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1702（The split differential and the full new primary at every minimum）**。在每个分裂迹最小阶处，微分满射到整个原 Selmer 群，辅助通常主部恰有两个长度一因子和原挠维数个长度二因子。[完整证明](results/R1702-the-split-differential-and-the-full-new-primary-at-every-minimum.md)。
+
 - **R1701（The first nonzero split moment on all tame directions）**。分裂导子中最低非零矩为奇次齐次多项式，取值在原正号群里，附带两个更高次数的实际有限提升。[完整证明](results/R1701-the-first-nonzero-split-moment-on-all-tame-directions.md)。
 
 - **R1700（The complete ordinary tangent on one etale fiber of a fixed connection）**。原普通一阶矩的全部精度降到首层核上的同一个固定函数，给出其有理微分方程与椭圆零纤维。[完整证明](results/R1700-the-complete-ordinary-tangent-on-one-etale-fiber-of-a-fixed-connection.md)。

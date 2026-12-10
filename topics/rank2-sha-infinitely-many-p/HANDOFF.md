@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：51a43817ea8842d39dc2eab0581fe83cf525c6ab
+最近读过的提交：44a22d684ff69d0888c9d31666a5252efc2c66f7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -26,10 +26,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1692：One split scalar and simultaneous square divisibility of all tame traces
-
-用两条分裂导子极化得到精确公共系数，所有分裂迹同时二重可整除与原标量在该层消失等价。[完整证明](results/R1692-one-split-scalar-and-square-divisibility-of-all-tame-traces.md)。
 
 ### R1693：The reduced primary groups for an arbitrary free Selmer plane
 
@@ -66,3 +62,7 @@
 ### R1701：The first nonzero split moment on all tame directions
 
 分裂导子中最低非零矩为奇次齐次多项式，取值在原正号群里，附带两个更高次数的实际有限提升。[完整证明](results/R1701-the-first-nonzero-split-moment-on-all-tame-directions.md)。
+
+### R1702：The split differential and the full new primary at every minimum
+
+在每个分裂迹最小阶处，微分满射到整个原 Selmer 群，辅助通常主部恰有两个长度一因子和原挠维数个长度二因子。[完整证明](results/R1702-the-split-differential-and-the-full-new-primary-at-every-minimum.md)。
