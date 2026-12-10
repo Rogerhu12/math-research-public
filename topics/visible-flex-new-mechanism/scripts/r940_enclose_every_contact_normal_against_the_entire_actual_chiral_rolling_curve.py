@@ -34,7 +34,7 @@ def sub(x,y):return np.stack([inf(x[...,0]-y[...,1]),sup(x[...,1]-y[...,0])],axi
 def absdot(x,y):
     a=sup(np.maximum(abs(x[...,0]),abs(x[...,1]))*np.maximum(abs(y[...,0]),abs(y[...,1])))
     return sup(sup(a[...,0]+a[...,1])+a[...,2])
-def flow_gate(mid,ent,rho,dd):
+def flow_gate(mid,ent,rho,dd,score_slack=0.):
     # For each actual unit normal, any rolling center attaining its maximum must
     # beat the sampled comparison centers. Enclose all such possible owners.
     # The optional azimuth test only excludes normals below the actual rim.
@@ -54,7 +54,7 @@ def flow_gate(mid,ent,rho,dd):
         rr=(cross[:,0]<=0)&(cross[:,1]>=0)
         if rr.any() and sv[1]<rim[rr,2,0].min():excluded+=1;continue
         normal=np.stack([times(cv,cs),times(cv,sn),sv]);q=valdotlo(Y,normal).max()
-        active=(-valdotlo(W,-normal[...,::-1])>=q)
+        active=(-valdotlo(W,-normal[...,::-1])>=inf(q-score_slack))
         if not active.any():raise ArithmeticError('comparison directions lost all centers')
         pn=normal.copy();pn[2]=times(sv,bound(arb(1)/100))
         ratio=(arb(1)-arb(99)/100*box(arb(sv[0]),arb(sv[1]))**2)
