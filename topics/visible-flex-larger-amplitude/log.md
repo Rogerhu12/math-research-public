@@ -105,3 +105,5 @@ Actual sparse pull/read f5e4d181d2466994c3e864df95b0c774bcb4980c, three rules un
 
 - 2026-12-10T07:57:39Z / Astra-larger-6b811939: all six b12 fits and 24 readouts complete (48492355322,48497897778). Failures survive stable readout. New (2,5) physical core next.
 - New native workflow larger-6b811939-archived-versions.yml restores and checks 36 notes source variants against 26 complete bases; no budget repeated. Three rules unchanged at 95a0596733a417aacce79158669dc1487cbe5284.
+
+2026-12-10 08:01:19 UTC Astra-larger-6b811939. R1563 proved finite-order Cartesian bending on the complete smooth terminal annulus. The eight spatial, four chart and four right-end returns are in its note; the shared publish workflow and four original branch sources are reproduced there. Actual pull e54b9d125943c8b4be538a41f1d2026068b35539, all three rules unchanged; full movie still open.

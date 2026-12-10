@@ -101,3 +101,7 @@
 ## R1562
 
 [Equal total mean curvature on two signed active annuli](results/R1562-balanced-mean-curvature-on-a-signed-two-annulus-disk.md). Two genuinely isometric closed endpoints have compatible definite signs, small positive material displacement and different volumes. The same proof gives a cubic integral estimate. [Original six pole screens](notes/2026-12-10-flat-polar-component-budgets.md) and [three displaced-disk linear-strain budgets](notes/2026-12-10-balanced-displaced-disk-linear-strain.md) retain all original sources and readouts.
+
+## R1563 — smooth two-plateau terminal annulus
+
+[Complete end theorem and Cartesian isometry jets](results/R1563-a-smooth-flat-end-supports-every-finite-Cartesian-isometric-jet.md). A unique natural flat line exists at every fixed frequency at least two. Under the stronger impedance inequality any finite initial mode combination extends to arbitrary finite order on this end. Fixed nonzero amplitude and a whole closed movie remain open. [All three native budgets and sources](notes/2026-12-10-r1563-spatial-annuli-and-terminal-budgets.md).
