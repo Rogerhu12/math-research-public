@@ -496,3 +496,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[同一镜峰](results/R940-one-and-the-same-boundary-mixture-must-pay-both-sides-of-each-mirror-extremum-including-a-mandatory-turning-cost.md)：同一极值点两侧损失共享竖向旋转为一处的旋转、平移，含入口例外及半径代价。
 
 - A：[双投影绕数](results/R940-the-vertical-rotation-and-translation-loop-on-a-true-mouth-can-have-no-negative-winding-and-must-cover-the-pole-twice.md)：竖向旋转与平移绕数非负，极点值离口时至少二，水平对偶四分口相反。
+
+- A：[十五面积](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)：同一非负权可由真口有向面积测；全物支撑与高度给新双边界。
