@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。654已主线 `c09bf4b04166def7b01b5db6c78de983b2e738f6`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。655已主线 `48e94abf7e3082138bf9a88ae72fddb53f6adafc`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -69,7 +69,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 规则与容量
 
-654只查直名[原始数值和来源](notes/batch654_existing_intermediate_direct_name_check_4f20805d.json)。
+656按654直名审查恢复原文[原始数值和来源](notes/batch656_reversible_intermediate_receipt_capacity_4f20805d.json)。
 
 R69 48435283307/19，11:45:04/11 UTC双pull规则不变。R70截止12:45:04。
 

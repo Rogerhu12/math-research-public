@@ -135,6 +135,8 @@ if __name__ == "__main__":
     else:
         with record_failure("completed_optimizer_diagnostics"):
             admin.restore()
+            from restore_historical_intermediate_receipts_from_fixed_git_4f20805d import restore as restore_intermediate_receipts
+            print(json.dumps(restore_intermediate_receipts(), sort_keys=True))
             from restore_historical_complete_outputs_capacity_598_4f20805d import restore as restore_complete_outputs
             print(json.dumps(restore_complete_outputs(), sort_keys=True))
             from restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d import restore as restore_readback_outputs

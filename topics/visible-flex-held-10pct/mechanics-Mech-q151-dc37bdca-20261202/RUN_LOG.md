@@ -568,3 +568,7 @@ R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三R
 ## Batch 655 — H060固定自由80°首段双点实算与原档核对
 
 [原始数值和来源](notes/batch655_first_H060_713_material_blocks_and_original_archive_request_4f20805d.json)。638 run48527356609/job149085615761 六段[159,872)均正常结束，713次block、23个存储组。仅其计时，未核新点。
+
+## Batch 656 — 已完成中间回执与原文恢复
+
+[原始数值和来源](notes/batch656_reversible_intermediate_receipt_capacity_4f20805d.json)。654真实清单及独核未挂载工作流，32件直接引用只在历史计划、接收脚本和位置表。当前路径给原文固定链接，三签均与650树同；工程入口先恢复原字节。无新求解。

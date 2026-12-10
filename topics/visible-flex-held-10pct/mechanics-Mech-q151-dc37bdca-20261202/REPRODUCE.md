@@ -457,3 +457,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 655 — H060固定自由80°首段双点实算与原档核对
 
 [原始数值和来源](notes/batch655_first_H060_713_material_blocks_and_original_archive_request_4f20805d.json)。绑定16401943601整档和638原读者；按原序、方向、物理点和继承游标逐项核对，不能以结束摘要代独立检查。
+
+## Batch 656 — 已完成中间回执与原文恢复
+
+[原始数值和来源](notes/batch656_reversible_intermediate_receipt_capacity_4f20805d.json)。在工程目录复现上述旧工况前先执行 python3 scripts/restore_historical_intermediate_receipts_from_fixed_git_4f20805d.py ，再同命令加 --check 核 pointers_before=0。原路径、字节、SHA256、Git blob逐件核同；共享数值入口也先恢复。
