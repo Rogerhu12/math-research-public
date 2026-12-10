@@ -104,3 +104,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R283原ordinary actual CM点的完整old下降、整norm系统、原中心比较与全局p整除完整登记。
   root/global全文及V2两修正已核：scalar只取mapped values；全矩与depleted矩用明确指数小误差比较；不从真NV或除法推最小估值。
   R282 main8bc8abbc/#85-7571861885；同canonical端点退避后恢复，Source86 run48449744304/job148822589619实际同步进行中；继续原两目标。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R284原inert第二tame系数的全大p精确估值、真norm坐标与fixed cubic derivative完整登记。
+  root/global全文及Gross5.1/5.3原页已核；原u₁仍为独立trace，不从uniformizer或u₂非零推完成。
+  R283 b11f457c/#85-7571900661；Source86双actual01:37:01/8bc8abbc、01:38:55/336ff245，三规则同，全日志已读；native新clone01:41:46后普通重拉至01:47:00/4d82f159，nFF自动重拉；host key变后确认main无R284，完整API续交，继续原两目标。

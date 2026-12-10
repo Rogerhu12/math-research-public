@@ -72,6 +72,8 @@ R282在除Oη(X^η)inert例外外给两原whole residual r_d≤(1/4+o)φ(p+1)，
 
 R283在固定old ray对真faithful点付全局p^(r−k)整除，r=1+Σm、k≤maxm；local整除可更强达p^r。全层old trace、原Ξ中心、depletion误差和整global Kummer saturation皆已付；剩余不是形式下降，而是对这同一真点指定π完成整除量的独立上界或原first quotient非零。精确log非零、幂级数非零、辅助素数供给均不足。
 
+R284已付原固定weight-one截面simple zero与所有大inert p的v(V₂)=2/(p+1)，实际λ和marked displacement各一阶。原u=1系数是同一uniformizer的trace y₀，仍可高整除；不可把u₂的精确值当原whole上界，也不可从Y生成tame整数环或position product价2推出trace最小。继续指定规范微分下的真实trace。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

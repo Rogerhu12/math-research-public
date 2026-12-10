@@ -30,25 +30,27 @@ R281两原同一conductor-p真实faithful tame点分量在每窗除O(loglogX)spl
 
 [完整证明](results/R57-two-hundred-eighty-third-supplement-integral-division-of-the-faithful-tame-cm-point.md)。固定old ray全裂p上，ρ=ψ/ψc，H_a=K(ρ mod p^a)，两原和参考ordinary root同α。完整old torus只在mapped values取scalar quotient，旧角b_j=±1使真实weighted sum恰old kernel trace，降到H_a。全层T_p关系给整norm点系统；Ξ=ρ₁ν⁻¹使原中心仍ψd^c，tame点在v_p(T*)=1。primitive Fourier、全矩/units矩差p^((p−1)p^j)及参考比较付ord local≥r。原PT与p无挠center把r−k次T整除提升为E_d(H₁)^∧π内p^(r−k)整除；h=r−1>0时k≤最大paired Jordan长度，故至少1+Σm−maxm次。实际有限local field的log格另付；local有p^r整除，global可更少。真点NV与这些除法仍不强迫首个digit非零，两目标OPEN。
 
+## R284：原inert实际邻点与第二tame系数
+
+[完整证明](results/R57-two-hundred-eighty-fourth-supplement-fixed-weight-one-eisenstein-jets-on-supersingular-neighbors.md)。固定weight-one EK截面F_d在Gaussian full-marked点恰simple zero，导数为R257已证非零的cubic center。真实Robert范数分布给S_L=λ_LF_d(E/L)，Honda norm坐标精确λ=−t_L/s_p；Gross5.3的同一带mark quasi-canonical位移恰1/(p+1)。两因子各付一阶，Y=F_d(E/L)=Σy_jt^j为uniformizer且y₁单位。因此所有充分大inert p两原v(V₂)=2/(p+1)。原u₁恰−(p+1)t y₀/s_p，y₀=Tr(Y)/(p+1)，trace可高整除；simple zero/position norm不控制它。
+
 ## 真实提交与来源同步
 
-R282 main8bc8abbc84e6c7864ff0f040e268e756702778f5/#85-7571861885。Source86 run48449744304/job148822589619进行中，尚未记actual成功。R281 mainbb36e1d01cf34158f09ff8a41422cab2faa72fa3/#85-7571493745。R280 maind3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9/#85-7571369400；#84-7571369788已协调21ca finite-angle及新tame路线。R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
+R283 mainb11f457ce6286e57901f325d80bdfa1b383f9b05/#85-7571900661。R282 main8bc8abbc84e6c7864ff0f040e268e756702778f5/#85-7571861885。R281 mainbb36e1d01cf34158f09ff8a41422cab2faa72fa3/#85-7571493745。R280 maind3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9/#85-7571369400；#84-7571369788已协调21ca finite-angle及新tame路线。R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public Actions actual read: 2e6a8e9432f760d0f59f31baefc76d4e31d92b04，2026-12-10 00:44:29 UTC
-- private_read_commit: 83e35feff6223a0a8795d4e41c86020029e11203
-- private_pull_observed_utc: 2026-12-10 00:47:28 UTC
-- native_public_read_commit: af4410eb2da1dcc2f59acc63faffe6c8d48d46e4
-- native_public_pull_observed_utc: 2026-12-10 01:13:54 UTC
+- public Actions actual read: 8bc8abbc84e6c7864ff0f040e268e756702778f5，2026-12-10 01:37:01 UTC
+- private_read_commit: 336ff24577e2e7477eaa6ec4ebc5c612a667d01b
+- private_pull_observed_utc: 2026-12-10 01:38:55 UTC
+- native_public_read_commit: 4d82f15900f8e729a8277ca9c6ebb7eb422a5677
+- native_public_pull_observed_utc: 2026-12-10 01:47:00 UTC
 
-Source86既有双actual workflow将随本批request触发；01:20:44 API primary403后全队退避，01:35:45同一canonical main-ref恢复3d6c4cae；尚无Source86成功。Source85 run48442200204/job148796537484双actual成功，root全7377字符/7379B日志读，三规则同/clean。private下一hour01:47:28；上轮因403/native中断延迟5m49s如实记。公topic111→113仅本会/9e/21ca变，root新H/log和九issue增量已读，global两R1已读；21ca总次数1mod4与pure-weight-p相反finite角不混同。母named R1562–1565全文由global审，root读完整审计；195commit compare有300-file cap，另用exact topic目录查变化；cdb39→actual2e6尾段19commits/37files已global全文/差异审、root读完整审计，不冒全仓库全审。
-
-private22目录只两会变，root两个新H和所有log additions已读；一中间H归档及新数学全体尚未全审。QUEUE relevant三行同（新blob13ebb9cc），Route57da5ce4同；新详细私有内容仅local，公开只读范围/head/time。详见notes/source85-actual-sync-and-read-scopes.md及named-public-increments.md。
+Source86 run48449744304/job148822589619双actual成功，root全7384字符/7386B日志读，三规则同/clean；private下一hour02:38:55。公topic113→113仅本会变，其他会H/log无需重读；九前缀issue仍14/16/17/52/53/55/84/85/86，84/85增量已读，其余更新时间同。母题2e6→8bc8 exact本题tree19路径，136commit compare有300cap；global完整审4结果增量和6数学notes、H/log及其余索引/档案，root读完整审计notes/source86-public-mother-increment.md，不冒重读原件。private22→22两会改变，root两新H及全部log新增已读；新数学全文与新H档案未全审。QUEUE13ebb9cc与Route57da5ce4均同，新增私有细节仍仅local。详见notes/source86-actual-sync-and-read-scopes.md；Source85真实历史沿前notes及档案。
 
 ## 操作约束与继续
 
-root唯一writer。旧RAM active已失，workspace/stale8a与local-only checkpoints保留。首个新partial clone150秒超时后，新的depth1/blob:none/sparse checkout shallow86成功，01:12:18 literal pull299bf901两规则同；R281 native普通rebase/push两次已见actual，最后01:13:54/af4410eb。首push非快进自动重拉，后host断开无成功回执，remote7dae仍无R281；完整API续交，临时checkout随后丢失，workspace旧checkpoints保留；恢复从新main开始。API时保持完整小UTF8、最新base、不force/expected-head；API读不冒actual pull。
+root唯一writer。shallow87 partial/sparse clone及literal pull01:41:46成功4a72806e；R284普通重拉3次均规则同，末01:47:00/4d82f159。非快进自动重拉；随后host key变、RAM副本消失，remote2201a1a9无R284且H仍R283，故完整API续交；workspace旧local-only checkpoints保留。首个新partial clone150秒超时后，新的depth1/blob:none/sparse checkout shallow86成功，01:12:18 literal pull299bf901两规则同；R281 native普通rebase/push两次已见actual，最后01:13:54/af4410eb。首push非快进自动重拉，后host断开无成功回执，remote7dae仍无R281；完整API续交，临时checkout随后丢失，workspace旧checkpoints保留；恢复从新main开始。API时保持完整小UTF8、最新base、不force/expected-head；API读不冒actual pull。
 
 R265曾因新增私有详细审计被automatic approval拒绝，安全公开批已分开；被拒checkpoint绝不推、不以API绕过。PAT只瞬时CLI，不落文件。H<10KB/open<30KB/单件<100KB/log每条≤5物理行；每结论即发及issue给真实hash。规则变就立即只读差异照新规则；至少每小时actual双同步。研究继续，不以中间报告或环境失败收尾。
