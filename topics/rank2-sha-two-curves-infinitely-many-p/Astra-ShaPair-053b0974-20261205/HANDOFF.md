@@ -58,12 +58,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-four-hundredth-supplement-conductor-changing-reflection-of-the-original-weight-function.md)：在所有大惰性 p，带二次符号的同源迹将 $ap$ 的真原始系数写成 $a$ 的全支插值在负半整数处的值，精确含半整二项式代价。中心支由原 Rubin 阶控制，角色指数从 p 起。
 
+## R401：两原整根的固定一元 theta 级数
+
+[全证](results/R57-four-hundred-first-supplement-fixed-unary-theta-series-for-the-two-original-signed-integer-roots.md)：73、137 两处的有限 Fourier 核都精确分解为实向量自乘。Mehler 和 Poisson 给 137、219 两原行带全局符号的整数根，完整中心级数只有偶次，逐阶与原主部相接。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：找两原行有符号一元 theta 公式，利用变导子反射与全权约束。
+下一步：在真一元 theta 的平方支撑上研究跨素数同余和低高度整体量。
 
-最近读点：b0f89549a31ffd1e86a201c675f4e1b86156d8e4
+最近读点：a4c4a1ffc4b1fc099d9e4bb88999032de697513e
