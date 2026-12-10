@@ -1,0 +1,96 @@
+name: Larger assemble the 48 original area variation archives
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-total-variation-archive-union.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AREA_DATA: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Read the original 48 whole-time outputs; no quadrature is repeated."""
+          import hashlib,subprocess,json,zipfile,io
+          from pathlib import Path
+          from flint import arb,ctx
+          ctx.prec=128
+          parent="repos/Rogerhu12/math-research-public/actions"
+          def gh(x):
+              return subprocess.check_output(["gh","api",parent+x])
+          run="48617514227"
+          art=json.loads(gh("/runs/"+run+"/artifacts?per_page=100"))["artifacts"]
+          assert len(art)==48
+          items=[]
+          for j in range(48):
+              a,=[z for z in art if z['name']=="larger-thick-torus-form-variation-%d-"%j+run]
+              b=gh("/artifacts/%d/zip"%a["id"])
+              with zipfile.ZipFile(io.BytesIO(b)) as f:
+                  raw=f.read('bands.json');src=f.read('source.py')
+              rows=json.loads(raw)
+              leaves=[];passed=True
+              for t in rows:
+                  if not t['passed']:continue
+                  i=t['j'];k=t['k']
+                  assert k//(2**i)==j
+                  leaves+=list(range(k*2**(2-i),(k+1)*2**(2-i)))
+                  v=t['integrals']
+                  assert arb(v[0][1])<arb('-.25') and arb(v[1][0])>arb('.25') and arb(v[2][0])>18 and arb(v[2][1])<31
+              out=dict(word=j,passed=sorted(leaves)==list(range(j*4,j*4+4)),rows=len(rows),sha=hashlib.sha256(raw).hexdigest(),source=hashlib.sha256(src).hexdigest())
+              print("LEAF",json.dumps(out),flush=True);items.append(out)
+          assert len(set(z['source'] for z in items))==1
+          b=json.dumps(items).encode();Path('closed.json').write_bytes(b)
+          print("DIGEST","closed.json",len(b),hashlib.sha256(b).hexdigest())
+          assert all(z["passed"] for z in items)
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: python-flint==0.8.0
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-total-variation-archive-union-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
