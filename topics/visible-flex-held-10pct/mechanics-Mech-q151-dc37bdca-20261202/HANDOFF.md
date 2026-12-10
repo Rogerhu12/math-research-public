@@ -1,5 +1,11 @@
 # q151 工程接续 — Mech-q151-4f20805d-20261202
 
+## 当前607：原H2请求续接与返310°自然参考输入
+
+605 H2停在重复解析TASK的启动校验，原材料入口未进入；607只修该相对路径并从既存13步/952块继续，真实新场待回读。606三原ZIP已实际保全为16364623039（1275955 B/6a9a558c…），回执4145 B/40e914d1…整件已核。返310°旧13步/1172块保持，新任务仅补装已缺失的M24/36自然参考缓存，旧M20和相位矩阵直接复用；没有实际完整cache前不派3599物理入口。数值原门不变。[607详细来源](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
+
+R58实际双仓pull04:33:49.127930/04:33:53.142454 UTC；三README无差。下一R59约05:13:49单job请求，真实pull截止05:33:49。04:35两H4及H8同步仍Step7；root已核H6和两邻点仍运行，未据状态新增科学数值。原生终端04:23离线，小UTF8备用与Actions继续。
+
 本任务是当前Q0–5工程补算；规则实际核至R57，运行状态核至2026-12-10 04:09 UTC。605的H2/H6两续算已启动，604两邻点继续；606保全返310°真实七控制行和后续12/3列输入三份原ZIP。原模型、原13步/1172块和验收不变。原七工况和两邻点尚未全部通过，不能结题。入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)。[604完整交接](https://github.com/Rogerhu12/math-research-public/blob/01544a5ba2a72b29734a02be9ece9274805c5c46/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)保留此前输入/恢复过程；逐轮来源在RUN_LOG/notes。
 
 ## 原验收与已接受范围

@@ -171,7 +171,7 @@ def numerical_job_binding(ref,r):
 
 
 def master_job(ref,r,task):
-    check(Path(os.environ['TASK']).resolve()==BASE and os.environ['CASE']==r['case'],
+    check((Path(os.environ['GITHUB_WORKSPACE'])/os.environ['TASK']).resolve()==BASE and os.environ['CASE']==r['case'],
           'Different actual workflow task or case')
     name=os.environ.get('REQUEST','extension_jobs_4f20805d.json')
     check(Path(name).name==name and name.endswith('.json'),'Different workflow request filename')

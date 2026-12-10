@@ -1,0 +1,254 @@
+{
+  "schema": "q151-batch607-H020-path-fix-and-missing-natural-reference-cache-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 607,
+  "priority": "Continue only the original seven open contact cases and two neighbouring angles; Q1-Q5 accepted results remain unchanged.",
+  "H020": {
+    "failed_execution": {
+      "run_id": 48468428865,
+      "job_id": 148886321857,
+      "source_commit": "f97319b03d5b8acbabc80713cd8533e3b4386e4b",
+      "case": "H020-free295-13steps-952tiles-original-spline-value-reuse",
+      "stop": {
+        "path": "results/runs/48468428865/extension-1-H020-free295-13steps-952tiles-original-spline-value-reuse/output/H020_full_shifted_direction_epoch_stop.json",
+        "ref": "70c3756b087a78bf3d40768d3454c16d4ff24bda",
+        "bytes": 1790,
+        "sha256": "80e1f28461e0eae35d39967c08fc213abf05af67b8c18345e7b86b9d16d18f7a",
+        "git_blob": "2cd0a26d8ed116c37b80ad84116d1649d619a217"
+      },
+      "physical_stage_entered": false
+    },
+    "fix": {
+      "before": "Path(os.environ['TASK']).resolve()",
+      "after": "(Path(os.environ['GITHUB_WORKSPACE'])/os.environ['TASK']).resolve()",
+      "reason": "The workflow supplies TASK relative to the repository and starts the worker with cwd=task. Resolve TASK from the recorded GITHUB_WORKSPACE; preserve the exact CASE and unique master-job checks.",
+      "root_inverse_checks": {
+        "worker_one_expression": true,
+        "others_only_updated_hashes": true,
+        "numeric_plan_unchanged": "b2716f2bb8ddd5bd09266bf70070e580c24bfdc7a44e5324e6455cc7d1b39659"
+      },
+      "native_execution_of_fix": false
+    },
+    "unchanged_numeric": {
+      "path": "parameters/contact_H020_original_total_secant_continue_13_steps_and_952_tiles_for_spline_cache_4f20805d.json",
+      "ref": "a33078ebd1a619531aa95241fbe86bdd4027c0db",
+      "bytes": 8921,
+      "sha256": "b2716f2bb8ddd5bd09266bf70070e580c24bfdc7a44e5324e6455cc7d1b39659",
+      "git_blob": "bfca3db879291fd363f6af907df065cfc98795ee"
+    },
+    "continued_state": {
+      "accepted_steps": 13,
+      "material_group_completed": 952,
+      "material_group_total": 2218,
+      "source": {
+        "path": "results/runs/48463587202/extension-1-read-H020-free295-after-590-thirteen-steps-and-432-paired-material-tiles/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+        "ref": "b0d985f1ebe8a5fe4ebf29c790a3f4f8203173c1",
+        "bytes": 82510,
+        "sha256": "bbdc13c3459ae6fcbfe75a84068da2829ef615b58e83027b88a68574a3522a8d",
+        "git_blob": "46441c6552ade34a6c8e9f6ca3a9bee71337565e"
+      },
+      "material_source": {
+        "path": "results/runs/48463587202/extension-1-read-H020-free295-after-590-thirteen-steps-and-432-paired-material-tiles/output/H020_paired_paired_search_0005.json",
+        "ref": "b0d985f1ebe8a5fe4ebf29c790a3f4f8203173c1",
+        "bytes": 95608,
+        "sha256": "074b9976001c9f8b8861bd7c15ba314346d6fd2551c8172b37e65e2772279187",
+        "git_blob": "3634932768844db82b2b3e30b87804f14b3ad379"
+      }
+    }
+  },
+  "return310_preserved_inputs": {
+    "execution": {
+      "run_id": 48469979027,
+      "job_id": 148891530692,
+      "source_commit": "9a1bdaedb12ababa3b27a8ef716f392508766e2c"
+    },
+    "archive": {
+      "run_id": 48469979027,
+      "job_id": 148891530692,
+      "source_commit": "9a1bdaedb12ababa3b27a8ef716f392508766e2c",
+      "archive_id": 16364623039,
+      "archive_name": "q151-extension-48469979027-1-preserve-H080-plus12-plus3-original-inputs",
+      "archive_bytes": 1275955,
+      "archive_sha256": "6a9a558c33f938cd3262ff259e7bcd04c5c1523e396cb1d72e99c71d2933aa88"
+    },
+    "receipt": {
+      "path": "results/runs/48469979027/extension-1-preserve-H080-plus12-plus3-original-inputs/output/preserved_registered_original_archive_byte_chunks.json",
+      "ref": "2742edfd22299667b0d76febbbfe7bfbefba81ab",
+      "bytes": 4145,
+      "sha256": "40e914d18d4ffef21007393422a8877bb771caab9c2cbdedade6a69280696e36",
+      "git_blob": "d2da718837a18281c83c0332268b643cf69c64d5"
+    },
+    "all_original_whole_zip_roundtrips_verified": true,
+    "original_member_recovery": "The preserved 3591 seven-row control matrix and +12/+3 inputs are consumed by separately reviewed future direct-entry files. They do not replace the missing original M24/36 natural matrices.",
+    "accepted_state": {
+      "steps": 13,
+      "paired_tiles_completed": 1172,
+      "paired_tiles_total": 2218,
+      "source": {
+        "path": "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+        "ref": "b366f5bffcd932e8ab1180a91225c07e4f223a39",
+        "bytes": 48779,
+        "sha256": "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c",
+        "git_blob": "5927bd0c56013fc93e650f18a103912b100dc648"
+      }
+    }
+  },
+  "natural_reference_cache": {
+    "worker": {
+      "path": "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "ref": null,
+      "bytes": 25117,
+      "sha256": "4dd992fef34b5f0cb309a076a620a1de0e30ae6711f9cfa420736fcc912ce93a",
+      "git_blob": "b5df099f2391b47fe3fa0078dc7a4075bc325432"
+    },
+    "plan": {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "ref": null,
+      "bytes": 5269,
+      "sha256": "4ccb7dcd4384437e01ce7998dd29e3b210bd2f733e01a783ae0815bba6bc17a2",
+      "git_blob": "a225c6069b4268e13c90454964316af95c347b96"
+    },
+    "job": {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d_job.json",
+      "ref": null,
+      "bytes": 435,
+      "sha256": "24d01cc75c41b0282afdb141f93df53791000248aab8389facb0cbfef9efc672",
+      "git_blob": "fc0ae7668c8fc1ca7f73ccf1478f731953b1ea96"
+    },
+    "source_tables": {
+      "M24_frame": {
+        "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+        "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/output/natural_frame/frame.json",
+        "bytes": 50861,
+        "sha256": "dfa436170fe066c7ac0f1def8befce220f6a59c484c8d01c559183b0ebd2422e",
+        "git_blob": "43ad654aa048f0611c9b330aeb0b32addda66e23"
+      },
+      "M24_manifest": {
+        "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+        "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/run.json",
+        "bytes": 25235,
+        "sha256": "9863c1b9e00b7307443e5c8ee2e450a6da7bd6e580347a1aef7b86aecd744de6",
+        "git_blob": "0decda4cfc9428d38bceb03c4ad2c0e16f9c5b6c"
+      },
+      "M24_comparison": {
+        "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+        "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/output/comparison.json",
+        "bytes": 27800,
+        "sha256": "cc004b3c5cd2858d10ad061579fb96c25ac9e00f555c39026b044f3024cd256e",
+        "git_blob": "9564dc5d539a08b72102e983ea78b707cc031610"
+      },
+      "pressure_summary": {
+        "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+        "path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/pressure_summary.json",
+        "bytes": 19995,
+        "sha256": "dc79952f103c7bceb600d243d7f44fd25aedd3c84d368c2f7b7efcb14825dadb",
+        "git_blob": "b9cc2729a80d2e54e612721dfaf98f80bb32f676"
+      },
+      "pressure_reference": {
+        "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+        "path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/reference/identity.json",
+        "bytes": 4255,
+        "sha256": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+        "git_blob": "92d5f0014ecc81ee7fff0c68f31c5082c2c2286b"
+      }
+    },
+    "reuses": "Read the signed M20 2967/2960 frame from its actual preserved donor and the literal twelve-phase border/columns. The unavailable historical endpoint and old force arrays remain signed registrations, never fabricated arrays.",
+    "calculates": "Only missing original natural-reference M24 HVP blocks and the original 36 pressure-window natural border, using unchanged signed routines and the literal old material geometry and patches.",
+    "identity": "Actual new W/H payloads must match the old signed matrix payloads before cache_ready. The M24 current measured A raw is recorded separately; it is not substituted for the genuine seven-row input used by the final 3599 consumer.",
+    "resource_policy": {
+      "minutes": 40,
+      "original_natural_chunk_columns": 32,
+      "matrix_file_rows": 64,
+      "max_file_bytes_exclusive": 5000000,
+      "continues_only_complete_original_checkpoints": true
+    },
+    "review": {
+      "root_full_source_review": true,
+      "independent_review_agent": "capacity_review_447",
+      "consumer_interface_review_agent": "contact_restore_428",
+      "reviewed_checkpoint": "e5e4b167ca8649a7d50de9d7defafa60c11c56ed",
+      "final_delta": "Record an unresolved original pressure local=None as null and fail identity; do not hash an object array. Numerical routines unchanged.",
+      "native_cache_run_completed": false
+    },
+    "actual_future_cache_binding": null,
+    "accepted_equilibrium_solves": 0,
+    "accepted_deformed_field_integrations": 0,
+    "cache_reassembly_is_not_a_stationarity_or_convergence_result": true
+  },
+  "files": [
+    {
+      "path": "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "ref": null,
+      "bytes": 25117,
+      "sha256": "4dd992fef34b5f0cb309a076a620a1de0e30ae6711f9cfa420736fcc912ce93a",
+      "git_blob": "b5df099f2391b47fe3fa0078dc7a4075bc325432"
+    },
+    {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "ref": null,
+      "bytes": 5269,
+      "sha256": "4ccb7dcd4384437e01ce7998dd29e3b210bd2f733e01a783ae0815bba6bc17a2",
+      "git_blob": "a225c6069b4268e13c90454964316af95c347b96"
+    },
+    {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d_job.json",
+      "ref": null,
+      "bytes": 435,
+      "sha256": "24d01cc75c41b0282afdb141f93df53791000248aab8389facb0cbfef9efc672",
+      "git_blob": "fc0ae7668c8fc1ca7f73ccf1478f731953b1ea96"
+    },
+    {
+      "path": "scripts/contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+      "ref": "a53a386c00f29af794dfed06cc4f4bd2f65077ed",
+      "bytes": 16230,
+      "sha256": "0d8500e6036f1626a0e5c0c74b441743c832f7a36528de3515a0358a04eed8ea",
+      "git_blob": "0a179a2390dc9618ec1de29f2f0d38379fc7a3ec"
+    },
+    {
+      "path": "scripts/read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+      "ref": "a53a386c00f29af794dfed06cc4f4bd2f65077ed",
+      "bytes": 11650,
+      "sha256": "c8964ade94e0c3f95bf3e2f8007fc35a8a315571d5769fcd4fe47f4c0e81579e",
+      "git_blob": "c751bdbab172739608074f0620a75a94c2b13137"
+    },
+    {
+      "path": "parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d.json",
+      "ref": "a53a386c00f29af794dfed06cc4f4bd2f65077ed",
+      "bytes": 1883,
+      "sha256": "54f5fd73b306f07fed569005cd5154b957280d0b5e325dcaca9837ca0754cf12",
+      "git_blob": "aa29c98f2282ec8f7db8196a9a2713ba8ec23f65"
+    },
+    {
+      "path": "parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d_job.json",
+      "ref": "a53a386c00f29af794dfed06cc4f4bd2f65077ed",
+      "bytes": 585,
+      "sha256": "4c089fe2825e99afd75fee64fa84b218d982b3e5f350125c635f373dfa5734f2",
+      "git_blob": "023b1e9f7c355dfab2b1bae8073aa336f1f600d7"
+    },
+    {
+      "path": "parameters/read_H020_original_spline_values_after_13_steps_and_952_tiles_4f20805d_template.json",
+      "ref": "a53a386c00f29af794dfed06cc4f4bd2f65077ed",
+      "bytes": 1927,
+      "sha256": "7b454d675f3bf42539f7e6d097aa91ad726fe9b33eee09a77b5b243fbf756d1c",
+      "git_blob": "90c53becf5c8d1831e5aec445d36cf9af8c57b95"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1253,
+      "sha256": "e64aa29f22e52540e63dac47600969dbff7c6cd49b96c2c14ff6d05f651def69",
+      "git_blob": "a146a230e1f2f6b97707c156f1e7a89c5e6fbf03"
+    }
+  ],
+  "rules": {
+    "path": "results/runs/48435283307/extension-8-rules-refresh/output/rules.json",
+    "ref": "2d61ee1455517d71a75ad22dd117ecd9deeda3d2",
+    "bytes": 1548,
+    "sha256": "885ebfe211546ab616780f44ec262d349c7f5148fa8a86ed582d6ee9c52e1f33",
+    "git_blob": "2fa2c924941d69943d0f356d279a0134bb5c5a14"
+  },
+  "scientific_gates_changed": false,
+  "report_values_changed": false,
+  "private_repository_written": false,
+  "scope": "All new tracked files remain inside the current engineering directory. Original residual 2e-5, adjacent relative 2%, and the original seven-plus-two gate set are unchanged. No PDF, encoded binary or array body is committed."
+}

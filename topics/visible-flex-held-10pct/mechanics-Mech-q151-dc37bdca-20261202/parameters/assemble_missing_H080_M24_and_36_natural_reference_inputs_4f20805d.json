@@ -1,0 +1,106 @@
+{
+  "schema": "q151-H080-original-natural-reference-input-cache-v1",
+  "entry": [
+    "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+    "4dd992fef34b5f0cb309a076a620a1de0e30ae6711f9cfa420736fcc912ce93a"
+  ],
+  "implementations": {
+    "M20_ACCESS": [
+      "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
+      "f7f0b7623c4b78a094145adae2010c78982d799e1d2628647bb7f2efe07c1a1e"
+    ],
+    "M20_REQUEST": [
+      "parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json",
+      "8509d5da8bc96b73ad99aef21c26eda7a67ca74483e830af351294274cc8d8e4"
+    ],
+    "NATIVE": [
+      "scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py",
+      "a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a"
+    ],
+    "PHASE": [
+      "scripts/contact_H080_measured_M20_phase_parent_4f20805d.py",
+      "bf2f00e6b5e0ff3202fa7d6f4b39246e03ae551cc0765873a6bc1a1a22fac41a"
+    ],
+    "PHASE_ACCESS": [
+      "scripts/materialize_preserved_H080_sync_twelve_phase_border_15850530439_4f20805d.py",
+      "29b63d5221987f31adb2e9483aa76a39eee7cceda738f751727b8264484de3a5"
+    ],
+    "PHASE_REQUEST": [
+      "parameters/materialize_preserved_H080_sync_twelve_phase_border_15850530439_4f20805d.json",
+      "d21e6b4abb5656fb5506aff5f1661509bd70c22fe22c834868b0a34bcf71a555"
+    ],
+    "GEOMETRY_ACCESS": [
+      "scripts/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.py",
+      "b8fb3cfb5d9b4f3e6bbb41583948756082c5c979061aba598ee4825533b5a337"
+    ],
+    "GEOMETRY_REQUEST": [
+      "parameters/materialize_preserved_H080_sync_geometry_capture_15857421710_4f20805d.json",
+      "d1c3da873d711a2838d56f8f791932fa296268aa4cf0ec459a3bc76df84a6e51"
+    ],
+    "M24": [
+      "scripts/contact_H080_phase_fixed_M20_to_M24_frame_4f20805d.py",
+      "0987f30570b7f516b69f9a789013108ad555ce1cd8c346e9ed6154c3551e3fac"
+    ],
+    "BASIS": [
+      "scripts/contact_H080_sync_M24_pressure_parent_4f20805d.py",
+      "a083453d74dc704f56793a6be574daa8327b836169685db59444785f53478abb"
+    ],
+    "PRESSURE": [
+      "scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py",
+      "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159"
+    ],
+    "PRESSURE_PLAN": [
+      "parameters/contact_H080_sync_return310_M24_pressure36_4f20805d.json",
+      "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988"
+    ],
+    "TRANSPORT": [
+      "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+    ],
+    "RATE": [
+      "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+      "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+    ]
+  },
+  "row_block": 64,
+  "resource_minutes": 40,
+  "source_tables": {
+    "M24_frame": {
+      "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+      "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/output/natural_frame/frame.json",
+      "bytes": 50861,
+      "sha256": "dfa436170fe066c7ac0f1def8befce220f6a59c484c8d01c559183b0ebd2422e",
+      "git_blob": "43ad654aa048f0611c9b330aeb0b32addda66e23"
+    },
+    "M24_manifest": {
+      "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+      "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/run.json",
+      "bytes": 25235,
+      "sha256": "9863c1b9e00b7307443e5c8ee2e450a6da7bd6e580347a1aef7b86aecd744de6",
+      "git_blob": "0decda4cfc9428d38bceb03c4ad2c0e16f9c5b6c"
+    },
+    "M24_comparison": {
+      "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+      "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/output/comparison.json",
+      "bytes": 27800,
+      "sha256": "cc004b3c5cd2858d10ad061579fb96c25ac9e00f555c39026b044f3024cd256e",
+      "git_blob": "9564dc5d539a08b72102e983ea78b707cc031610"
+    },
+    "pressure_summary": {
+      "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+      "path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/pressure_summary.json",
+      "bytes": 19995,
+      "sha256": "dc79952f103c7bceb600d243d7f44fd25aedd3c84d368c2f7b7efcb14825dadb",
+      "git_blob": "b9cc2729a80d2e54e612721dfaf98f80bb32f676"
+    },
+    "pressure_reference": {
+      "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+      "path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/reference/identity.json",
+      "bytes": 4255,
+      "sha256": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+      "git_blob": "92d5f0014ecc81ee7fff0c68f31c5082c2c2286b"
+    }
+  },
+  "continued": null,
+  "scope": "Reassemble only unavailable natural-reference M24 and 36-window operators using unchanged original routines. No accepted deformed-state integration or equilibrium is repeated. Actual payload identities must match their original source records before use; all physical stationarity and two-percent gates remain unchanged."
+}

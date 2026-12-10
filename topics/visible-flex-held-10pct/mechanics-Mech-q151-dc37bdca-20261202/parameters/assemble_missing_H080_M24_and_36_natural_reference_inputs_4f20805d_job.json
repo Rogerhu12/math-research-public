@@ -1,0 +1,16 @@
+{
+  "name": "cache-H080-M24-36-natural",
+  "script": "assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+    "--plan-sha256",
+    "4ccb7dcd4384437e01ce7998dd29e3b210bd2f733e01a783ae0815bba6bc17a2",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
