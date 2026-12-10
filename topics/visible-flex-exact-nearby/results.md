@@ -19,6 +19,8 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [两闭C²方向及全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667。原355+两向的selected全Hilbert逆<1.219307e11；原4119元/25整weak/六真行/phase全付，低ζ仍H¹ form-domain。
 - [同原源轮廓与逐元强门](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)全64方向/128顶点已成：‖yFR‖<3.070240e−11、|δξ|<1.879753e−8、总|ξ|<1.887840e−7。新增高场八槽宽.00114<.000791964410；全低变化/两真帽和uniform球另闭。实际run48448201413低场flux已成：完整selected held产品<1.000970e−8，Δlow H1<9.368116e−9；逐4119元粗strong界0过。原+新增高单独逐元全过max.000999147325，继续真实低截面/局部恢复。
 
+- [同源两真极盘](notes/2026-12-10-e68bc6c3-R633-the-two-regular-polar-disks-for-the-closed-meridians.md)在整盘含pole给八槽≤4.800435U+4.495145m+北scale11.130855|γ|；原实际12cut/真节点同读得南.003772036/北.018312497，未过.001。root独核三有理常数，当前继续真实局部源和两端完整谱。
+
 ## 同一零与全时族
 
 完整raw零、aux消除及uniform强球仍未成。R628原全八槽<.000999135335及R494/R576的真握、未配准位移、含反射分离和reach条件保原范围；必须在同一完整正则零及其固定g全时族上兑现全部[GAPS](GAPS.md)验收。
