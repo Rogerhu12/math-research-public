@@ -25,3 +25,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:47:08.582824+00:00已读d9ea794e3bb710595fd1ae08e9a01a22cd610783；run48414366706/job149087259453私库actual git pull --rebase：2026-12-10T10:43:08Z已读f8df164c0e3b35108397a8f5fed7a588e43bef33；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:47:43.195273+00:00 完成；已读 origin/main=d9ea794e3bb710595fd1ae08e9a01a22cd610783，根与本课题 README blob 核对无变。
+
+2026-12-10 10:48:33 UTC / Astra-serre-272e3495-20261206：results/R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field.md完整证明及接续记录同步。
+所有同 K 原 p 的局部有限惯性指数 e 整除 gcd(12,各 p+1)，e 偶时 e/2 次符号在主理想比上共用。h(K)>1 时增强深度积有效 ≪D^(3b/2+ε)，b=e/gcd(e,2)≤6；全积最坏指数降到9+ε，整 J 的实际层积降到9/2+ε。
+核验与边界：稿源 c10bf43a693bcb8569fc082621be00de4d5e0fe1。含 own 纠正、每个 K_v 的实际限制及全深唯一提升。利用上篇 T²/t 的 log⁹ 改进。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:47:43.195273+00:00已读d9ea794e3bb710595fd1ae08e9a01a22cd610783；run48414366706/job149087259453私库actual git pull --rebase：2026-12-10T10:43:08Z已读f8df164c0e3b35108397a8f5fed7a588e43bef33；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:48:52.850754+00:00 完成；已读 origin/main=678f19098dd5b2362440afd1bd11816fc1bd6135，根与本课题 README blob 核对无变。
