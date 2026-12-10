@@ -15,7 +15,13 @@ LD=base.LD
 ext=base.ext
 prior=base.prior
 
-def emit(tag,q):print(tag,json.dumps(q,allow_nan=False),flush=True)
+def wire(x):
+    if isinstance(x,np.floating): return float(x)
+    if isinstance(x,np.integer): return int(x)
+    if isinstance(x,np.bool_): return bool(x)
+    if isinstance(x,np.ndarray): return x.tolist()
+    raise TypeError(type(x).__name__)
+def emit(tag,q):print(tag,json.dumps(q,allow_nan=False,default=wire),flush=True)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 
 def basis(y,t,n,k):
@@ -107,10 +113,10 @@ def assemble(grid,power):
     for i in range(len(grid.y)):
         active=np.flatnonzero((B[i]!=0)|(D[i]!=0))
         if not len(active):continue
-        R,S=linear_rows(grid.P[i],grid.Q[i],C,T,axis)
+        R,S=linear_rows(np.asarray(grid.P[i],float),np.asarray(grid.Q[i],float),C,T,axis)
         a=D[i,active]/grid.h[i];b=B[i,active]/grid.r[i]
-        f=(H[i]*[1.,np.sqrt(2.),1.]).T.ravel()
-        w=np.tile(weights[i],3)
+        f=np.asarray((H[i]*[1.,np.sqrt(2.),1.]).T.ravel(),float)
+        w=np.asarray(np.tile(weights[i],3),float)
         rw=R.T*w;sw=S.T*w
         H11=rw@R;H12=rw@S;H22=sw@S
         rhs[active]-=np.outer(a,rw@f)+np.outer(b,sw@f)
@@ -249,7 +255,7 @@ def main():
         snapshot=persist(out,"cartesian-level-%d-%d"%(n,k),fields,ancestor)
         row=dict(n=n,k=k,accepted=accepted,initial=summary_start,final=current,member=snapshot)
         levels.append(row);emit("CARTESIAN_LEVEL",row)
-        (out/"nested-cartesian-progress.json").write_text(json.dumps(dict(levels=levels,trials=trials),indent=2)+"\n")
+        (out/"nested-cartesian-progress.json").write_text(json.dumps(dict(levels=levels,trials=trials),indent=2,allow_nan=False,default=wire)+"\n")
     final=persist(out,"actual-final-frozen-cartesian-state",fields,ancestor)
     # A fourth layout sees none of the trial decisions; it evaluates the literal sum.
     audit=Grid(cap,yy(1367,.231),1424,9,"unseen")
@@ -257,6 +263,6 @@ def main():
     report=dict(parent=ancestor,frozen_profile=data["controls"].tolist(),beta=str(z[-1]),
         levels=levels,final=final,guard=summary(guard),unseen=summary(audit),elapsed_seconds=time.monotonic()-began,
         status="actual physical corrections over a fixed parent metric; one finite static cap, no all-time or reach inference")
-    (out/"actual-cartesian-frozen-gram.json").write_text(json.dumps(dict(report,trials=trials),indent=2)+"\n")
+    (out/"actual-cartesian-frozen-gram.json").write_text(json.dumps(dict(report,trials=trials),indent=2,allow_nan=False,default=wire)+"\n")
     emit("ACTUAL_FROZEN_CARTESIAN_FINAL",report)
 if __name__=="__main__":main()
