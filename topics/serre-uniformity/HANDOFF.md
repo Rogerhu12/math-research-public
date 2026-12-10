@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：60e1bcf233654ca8ab73b9a5f69e6380c99b3be8。
+最近读过 README 的提交：d5d621fc4e7498955791886de8635d66bcc3adfb。
 
 ## 近期已证明
+
+- **R2119-a-threefold-period-for-the-enhanced-character-of-the-original-cartan-graph**（已证明）：[完整证明](results/R2119-a-threefold-period-for-the-enhanced-character-of-the-original-cartan-graph.md)。任意有理 J 同一实际 K：由 Cartan 图商 B 的增强商 B[m]→A[m] 构造生成三维的周期。类数一即使浅极阶也有 H_J≫(nm)^{2/3}/U；类数＞1 有有效 n^{2/3}m^{5/3}≪εH_J D^{5/6+ε}。正号整小支撑的有效下界为 D≫εp^{18/5−ε}。
 
 - **R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels**（已证明）：[完整证明](results/R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels.md)。五个奇素判别式 −d 的真实 CM 比较，无需共同二标：约分后分母的平方自由核 s 单独决定奇层 Weil 乘子的额外因子 2，判据为 (d/s)=−1。p≡3 mod 8 的负扭点必须有奇数个特定奇阶极点，且 s≫n^{12/5+η}，n 为同时匹配的惰性奇层乘积（素因子＞3）。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-two-wild-primes-in-the-equianharmonic-numerator**（已证明）：[完整证明](results/R2119-the-two-wild-primes-in-the-equianharmonic-numerator.md)。2、3 的深接触同样有对齐估计 v_qJ≪log p。2 处 J 非立方、3 处 −16J 非立方即自动对齐。故正号公共零纤维的原分子中，所有非三倍赋值的完整素幂之积 ≤p^C，含野素数。 余下错位立方根 U 与分母 B 有 max(log U,log B)≫p；q∣U 分裂于 M 且 q≥5 须 4q≥p²。
 
-- **R2119-a-polynomial-bound-for-the-aligned-equianharmonic-part-of-the-original-numerator**（已证明）：[完整证明](results/R2119-a-polynomial-bound-for-the-aligned-equianharmonic-part-of-the-original-numerator.md)。正号公共三次零纤维：原分子里 p 部分与所有 q∤6p 的等谐对齐部分之积 ≤p^C，含所有这些 q 的非三倍赋值，特别 v_pJ 绝对有界。用两权中心值证特征零导数非零，整化后对同一代数整数取范数。
-
 ## 当前缺口和工作文件
 
-从原 Cartan 图的扭点满射给出三维周期界，保留实际极阶；同时处理高斯有理低阶靶的调节子。
+在高斯和艾森斯坦两族原有理靶上同时控制秩和调节子；对任意实际 K 继续寻找无需预给 D 上界的整体障碍。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

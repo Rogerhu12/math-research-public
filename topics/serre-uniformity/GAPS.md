@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-a-threefold-period-for-the-enhanced-character-of-the-original-cartan-graph**（已证明）：[完整证明](results/R2119-a-threefold-period-for-the-enhanced-character-of-the-original-cartan-graph.md)。任意有理 J 同一实际 K：由 Cartan 图商 B 的增强商 B[m]→A[m] 构造生成三维的周期。类数一即使浅极阶也有 H_J≫(nm)^{2/3}/U；类数＞1 有有效 n^{2/3}m^{5/3}≪εH_J D^{5/6+ε}。正号整小支撑的有效下界为 D≫εp^{18/5−ε}。
+
 **R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels**（已证明）：[完整证明](results/R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels.md)。五个奇素判别式 −d 的真实 CM 比较，无需共同二标：约分后分母的平方自由核 s 单独决定奇层 Weil 乘子的额外因子 2，判据为 (d/s)=−1。p≡3 mod 8 的负扭点必须有奇数个特定奇阶极点，且 s≫n^{12/5+η}，n 为同时匹配的惰性奇层乘积（素因子＞3）。
 
 **R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound**（已证明）：[完整证明](results/R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound.md)。实际双符号域均为 M 的整 J：按原 Weil 符号定向，四标 halving 和局部互反确定 r_U=0、r_V=2，v₂J≥13 且 v₂U=4、v₂V=v₂J−4；3∤v₂J 时仅深因子的立方支撑就给 p≪η(1+R_V)^{1+η}。D 或 e 退化时两侧还各有单独的三进单位与负符号检验。
