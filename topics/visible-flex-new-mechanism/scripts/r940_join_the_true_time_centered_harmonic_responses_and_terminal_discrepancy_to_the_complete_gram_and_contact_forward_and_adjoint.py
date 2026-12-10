@@ -42,7 +42,8 @@ def augmented(stations,rows,motions,ts,nodes,vref,power=1.,wperiod=1.25,wshape=.
         v=1.4*wperiod*e/np.sqrt(m);h[-1]+=v;h[0]-=v
         yf=dw*f;Y=load(JH,h)+load(Jd,yf)
         Y[0]+=dD*np.sum(d*yf)
-        for y,(_,a,b,limit) in zip(wm*j,motions):Y[0]+=y*(a-limit*dD);Y[-1]+=y*b
+        for y,(_,left,right,limit) in zip(wm*j,motions):
+            Y[0]+=y*(left-limit*dD);Y[-1]+=y*right
         for i,st in enumerate(stations):Y[i]+=st.adj(a[i]*W[i,:,None])
         X=T.T@Y+scales[0]*rg;q=smooth[:,None]*sm;X[1:]+=q;X[:-1]-=q
         return X.ravel()
