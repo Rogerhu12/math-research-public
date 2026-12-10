@@ -1,0 +1,339 @@
+name: Larger unconstrained physical torus between the original marked orbits
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-physical-orbit.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2","3","4","5"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORBIT_WALL: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Changed smooth Frenet curvatures and torsions, a genuine quarter-root and
+          external nonrigid closed sections. The variables include the physical hard family."""
+          import sys,json
+          import numpy as np
+          from numpy.linalg import norm
+          from scipy.spatial import ConvexHull
+          from scipy.spatial.distance import pdist
+          from scipy.spatial.transform import Rotation
+          from scipy.stats import qmc
+          pi=np.pi
+          def coef(q,h,v):
+              T,pt,b6,dp,a,b,c,p,off,jit,rad,gain,amp=v
+              x=4*q-p;y=4*q-p-off
+              return (1-h)*a*(np.cos(x)+c*np.cos(2*x+.2))+h*b*(np.cos(y)+c*np.cos(2*y-.2))+jit*np.sin(pi*h)*np.cos(4*q-.7)
+          def tors(q,v):
+              return v[0]*(np.cos(2*q-v[1])+v[2]*np.cos(6*q-3*v[1]+v[3]))
+          def track(v,h,c,N):
+              dt=pi/(2*N);qu=np.array([1.,0.,0.,0.]);xx=np.zeros(3)
+              out=np.empty((N+1,7));out[0,:4]=qu;out[0,4:]=xx
+              for i in range(N):
+                  q=(i+.5)*dt;k=c+coef(q,h,v);t=tors(q,v);mag=np.sqrt(k*k+t*t)
+                  z=mag*dt/2
+                  for part in range(2):
+                      sc=.5*dt*np.sinc(z/(2*pi))*.5;bc=np.cos(z/2)
+                      w,a,b,d=qu;ox=t*sc;oz=k*sc
+                      qu=np.array([bc*w-a*ox-d*oz,bc*a+w*ox+b*oz,bc*b+d*ox-a*oz,bc*d+w*oz-b*ox])
+                      if part==0:
+                          w,a,b,d=qu;xx+=dt*np.array([1-2*(b*b+d*d),2*(a*b+w*d),2*(a*d-w*b)])
+                  out[i+1,:4]=qu;out[i+1,4:]=xx
+              return out
+          def rootpath(v,h,N):
+              a=1.24;b=1.62
+              x=track(v,h,a,N)[-1,3]-np.sqrt(.5);y=track(v,h,b,N)[-1,3]-np.sqrt(.5)
+              for _ in range(14):
+                  if abs(y)<8e-14:break
+                  if abs(y-x)<1e-12:break
+                  c=max(.6,min(3.15,b-y*(b-a)/(y-x)));a,b=b,c;x,y=y,track(v,h,c,N)[-1,3]-np.sqrt(.5)
+              return b,y,track(v,h,b,N)
+          def frame(v,h,Q,fine):
+              c,err,d=rootpath(v,h,(Q//4)*fine)
+              if abs(err)>2e-8:raise ValueError('quarter root residual')
+              d=d[::fine];F=Rotation.from_quat(d[:,[1,2,3,0]]).as_matrix()
+              J=F[-1]@np.diag([1,1,-1]);O=np.linalg.solve(np.eye(3)-J,d[-1,4:])
+              X=d[:-1,4:]-O;axis=np.linalg.svd(J+np.eye(3))[2][-1];axis*=np.sign(axis@F[0,:,2]) or 1
+              ex=F[0,:,0]-axis*(axis@F[0,:,0]);ex/=norm(ex);G=np.stack([ex,np.cross(axis,ex),axis])
+              row=np.concatenate([F[:-1].transpose(0,2,1),X[:,None]],axis=1);p=[]
+              for _ in range(4):p.append(row@G.T);row=row@J.T;row[:,2]*=-1
+              frame=np.concatenate(p);return frame,c,err
+          def spec(x,axis,period,order=1):
+              n=x.shape[axis];a=np.fft.fftfreq(n)*n;freq=1j*a*2*pi/period;freq[n//2]=0
+              if order<0:
+                  fac=np.zeros(n,complex);i=freq!=0;fac[i]=1/freq[i]
+              else:fac=freq**order
+              sz=[1]*x.ndim;sz[axis]=n;y=np.fft.ifft(np.fft.fft(x,axis=axis)*fac.reshape(sz),axis=axis).real
+              return y-np.take(y,[0],axis=axis) if order<0 else y
+          def jet(v,h,Q,M,fine):
+              ph=v[:13];f,c,err=frame(ph,h,Q,fine);q=np.arange(Q)*2*pi/Q;r=np.arange(M)*2/M;H=f[:,:3];P=f[:,3]
+              kk=c+np.array([coef(x,h,ph) for x in q]);t=np.array([tors(x,ph) for x in q])
+              dk=spec(kk,0,2*pi);dt=spec(t,0,2*pi);turnAmp,m,rq,rphase,camb,free2,d=v[13:]
+              md=round(m);rad=v[10]*(1+rq*np.cos(4*q-rphase));delta=d;arc=pi*rad+delta
+              length=arc+.16/(1+turnAmp);x=(r[:,None]%1)*length[None]-.08/(1+turnAmp)
+              def turn(vv):
+                  a=np.clip(vv/delta,0,1);return delta/rad[None]*(2.5*a**4-3*a**5+a**6)
+              def smooth(y):
+                  z=np.clip(y/delta,0,1);return z**3*(10+z*(-15+6*z))
+              a=np.where(x<=0,0,np.where(x<delta,turn(x),np.where(x<arc-delta,(x-delta/2)/rad[None],np.where(x<arc,pi-turn(arc-x),pi))))
+              ar=length[None]/rad[None]*smooth(x)*smooth(arc[None]-x)
+              theta=a+pi*(r[:,None]>=1);fp=-np.sin(theta);bp=np.cos(theta)
+              dens=1+turnAmp*np.cos(a)**(2*md);densr=-2*md*turnAmp*np.sin(a)*np.cos(a)**(2*md-1)*ar
+              kref=np.array([coef(y,.43,ph) for y in q]);eta=spec(kref,0,2*pi,-1);eta=(eta-eta.mean())*v[11]+camb*np.cos(4*q-v[7])
+              y=np.stack((fp*eta,fp,bp),-1);dy=np.stack((-bp*eta,-bp,fp),-1)*ar[...,None]
+              z=length[None,:,None]*dens[...,None]*y;dr=length[None,:,None]*(densr[...,None]*y+dens[...,None]*dy)
+              coat=v[12]*(1+.4*np.cos(4*q))*(h+.2*np.sin(pi*h))+free2*np.cos(4*q-v[7]+.4)*h
+              rot=np.sin(a)**3*coat[None];rotp=3*np.sin(a)**2*np.cos(a)*ar*coat[None]
+              co=np.cos(rot);si=np.sin(rot)
+              def rotz(y):return np.stack((y[...,0]*co-y[...,1]*si,y[...,0]*si+y[...,1]*co,y[...,2]),-1)
+              ur=rotz(z);urr=rotz(dr)+rotp[...,None]*np.stack((-ur[...,1],ur[...,0],np.zeros_like(rotp)),-1)
+              u=spec(ur,0,2,-1);uq=spec(u,1,2*pi);uqq=spec(uq,1,2*pi);urq=spec(ur,1,2*pi)
+              def om(x,k,t):return np.stack((-k*x[...,1],k*x[...,0]-t*x[...,2],t*x[...,1]),-1)
+              uq1=uq+om(u,kk,t);uq1[...,0]+=1
+              center=P.copy();U=ur.copy();V=uq1.copy()
+              uqq=om(uq1,kk,t)+uqq+om(uq,kk,t)+om(u,dk,dt);urq+=om(ur,kk,t)
+              n=np.cross(ur,uq1);area=norm(n,axis=-1);n/=np.maximum(area[...,None],1e-15)
+              dot=lambda x,y:(x*y).sum(-1)
+              aa=dot(ur,ur);bb=dot(ur,uq1);cc=dot(uq1,uq1);l=dot(n,urr);m=dot(n,urq);zz=dot(n,uqq)
+              det=np.maximum(area**2,1e-18);u0=(aa*zz+cc*l-2*bb*m)/(2*det);K=(l*zz-m*m)/det
+              cur=abs(u0)+np.sqrt(np.maximum(u0*u0-K,0));ij=np.unravel_index(cur.argmax(),cur.shape)
+              X=P[None]+np.einsum('qij,rqi->rqj',H,u);nw=np.einsum('qij,rqi->rqj',H,n)
+              return (X,center,H,U,V,urr,urq,uqq,kk,t,c)
+          P=np.array([1.6352470111022877,0.914222060971791,-0.2320870607474939,-0.15341138918710653,0.9878768741037031,1.0405746525377746,0.0279666884158205,5.212008817013445,2.855208641428336,0.19998150013571186,0.34487165696918964,-0.0806102210681115,-0.034286973109827784,0.04939262481508607,6,0.005236458234369279,-0.5585982496875705,-0.03414464955079331,0.027617311787509837,0.012])
+          from pathlib import Path
+          import os,hashlib
+          
+          
+          from scipy.sparse.linalg import cg,LinearOperator
+          from scipy.ndimage import map_coordinates
+          from scipy.spatial import cKDTree
+          dot=lambda a,b:np.sum(a*b,axis=-1)
+          
+          from scipy.sparse import csr_matrix,diags,vstack,hstack,eye,block_diag
+          from scipy.sparse.linalg import spsolve
+          from scipy.interpolate import BSpline
+          from scipy.spatial import cKDTree
+          word=int(os.environ["ORBIT_WALL"])
+          def cub(t):
+              y=np.floor(t).astype(int)
+              I=y[:,None]+np.arange(-1,3)
+              Z=t[:,None]-I+2.
+              b=BSpline.basis_element(np.arange(5.),extrapolate=False)
+              return I,[b(Z,r) for r in range(3)]
+          def atlas(n,m,R,Q,sign):
+              I,B=cub(np.arange(R)*m/R)
+              J,H=cub(np.arange(Q)*n/Q)
+              # Reflect the full meridian at each quarter and use the spatial quarter twist.
+              d=np.array([[0,-sign,0],[sign,0,0],[0,0,-1]],int)
+              A=np.array([np.linalg.matrix_power(d,k) for k in range(4)])
+              i,j=np.broadcast_arrays(I[:,None,:,None],J[None,:,None,:])
+              r=j//n
+              raw=A[r%4]
+              col=np.argmax(abs(raw),axis=-1)
+              scale=raw.sum(axis=-1)
+              index=3*((np.where(r%2,-i,i)%m)*n+j%n)[...,None]+col
+              row=np.broadcast_to(np.arange(3*R*Q).reshape(R,Q,1,1,3),col.shape)
+              def make(a,b):
+                  s=(B[a]*(m/2)**a)[:,None,:,None]*(H[b]*(2*n/pi)**b)[None,:,None,:]
+                  return csr_matrix(((s[...,None]*scale).ravel(),(row.ravel(),index.ravel())),shape=(3*R*Q,3*n*m))
+              return [make(a,b) for a,b in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]]
+          def tube(X,N,r):
+              m,q=X.shape[:2]
+              subm=max(1,m//80);subq=max(1,q//96)
+              S=X[::subm,::subq].reshape(-1,3)
+              V=N[::subm,::subq].reshape(-1,3)
+              pairs=cKDTree(S).query_pairs(.70,output_type='ndarray')
+              for j in range(0,len(pairs),250000):
+                  a,b=pairs[j:j+250000].T
+                  d=S[a]-S[b]
+                  q=dot(d,d)/np.maximum(2*np.maximum(abs(dot(V[a],d)),abs(dot(V[b],d))),1.e-15)
+                  r=min(r,q.min())
+              return r
+          
+          def dots(z):
+              n=len(z)
+              return csr_matrix((z.ravel(),np.arange(3*n),np.arange(0,3*n+1,3)),shape=(n,3*n))
+          def col(z):return z[:,None]
+          def original(R,Q,audit):
+              # Oversample independently in both directions, then take the original labels.
+              w=4 if audit else 2
+              X,center,H,U,V,S,T,W,k,t,c=jet(P,0,4*w*Q,w*R,24 if audit else 20)
+              def world(v):return np.einsum('qij,rqi->rqj',H,v)
+              def cut(v):return v[::w,:Q*w:w].reshape(-1,3)
+              J=H[Q*w].T@np.diag([1.,1.,-1.])@H[0]
+              sign=round(J[1,0])
+              assert abs(sign)==1
+              return [cut(X)]+[cut(world(t)) for t in [U,V,S,T,W]],sign
+          def radius(X):
+              return np.r_[norm(X[:2]),abs(X[2])]
+          class Tray:
+              def __init__(self,n,m,audit=False):
+                  self.n,self.m=n,m
+                  self.Q=q=n*(4 if audit else 2)
+                  self.R=r=m*(4 if audit else 2)
+                  self.B,self.sign=original(r,q,audit)
+                  self.op=atlas(n,m,r,q,self.sign)
+                  self.mark=3*r//8*q+4*q//5
+                  assert r%8==q%5==0
+                  X,U,V=self.B[:3]
+                  self.y0=radius(X[self.mark])
+                  self.A=1/norm(U,axis=1)
+                  self.h=dot(U,V)*self.A**2
+                  self.C=1/norm(V-col(self.h)*U,axis=1)
+                  self.beta=[.04,.03,.008,.008,.001,.02][word]
+                  self.weight=25.
+                  self.rate=[.0003,.00008,.0001,.00004,.0001,.0001][word]
+                  angle=[-.905,-.71,-.91,-1.05,-.82,-.59][word]
+                  self.axis=np.r_[np.cos(angle),np.sin(angle)]
+          
+          
+              def cost(self,y,level,jac=False,audit=False):
+                  X,U,V,S,T,W=[b+(d@y).reshape(-1,3) for b,d in zip(self.B,self.op)]
+                  c,a,h=self.C,self.A,self.h
+                  u=col(a)*U;v=col(c)*(V-col(h)*U)
+                  z=dot(u,u)-1;r=dot(u,v);p=dot(v,v)-1
+                  G=.5*abs(z+p)+np.hypot(.5*(z-p),r)
+                  E=dot(U,U);F=dot(U,V);H=dot(V,V);D=E*H-F*F
+                  N=np.cross(U,V)/col(np.sqrt(D))
+                  l=dot(N,S);m=dot(N,T);b=dot(N,W)
+                  d=np.sqrt(H/D);e=-F*d/H;f=1/np.sqrt(H)
+                  x0=l*d*d+2*m*d*e+b*e*e
+                  x1=f*(m*d+b*e);x2=f*f*b
+                  ang=.5*np.arctan2(2*x1,x0-x2)+np.where(x0+x2<0,pi/2,0)
+                  I=d*np.cos(ang);J=e*np.cos(ang)+f*np.sin(ang)
+                  Y=col(I**2)*S+col(2*I*J)*T+col(J**2)*W
+                  lam=dot(N,Y)
+                  pos=X[self.mark]
+                  delta=radius(pos)-self.y0
+                  hot=abs(lam)>3.302
+                  if audit:
+                      R,Q=self.R,self.Q
+                      def full(x):
+                          X=x.reshape(R,Q,3)
+                          A=np.array([[0.,-self.sign,0],[self.sign,0.,0.],[0.,0.,-1.]])
+                          return np.concatenate([(X[(-np.arange(R) if i%2 else np.arange(R))%R]@np.linalg.matrix_power(A,i).T) for i in range(4)],axis=1)
+                      K=abs(lam).max()
+                      V=full(X);n=full(N)
+                      rho=tube(V,n,1/K)
+          
+          
+                      return dict(level=level,maxG=G.max(),mean=G.mean(),mark=norm(delta),shift=delta.tolist(),C=K,tube=rho,
+                                  row=int(G.argmax())//Q,column=int(G.argmax())%Q)
+                  val=np.r_[z,np.sqrt(2.)*r,p,self.beta*(abs(lam[hot])-3.302),self.weight*(delta-level*self.axis),self.rate*y]
+                  if not jac:return val
+                  B,Dr,Dq,Drr,Drq,Dqq=self.op
+                  Vr=diags(np.repeat(a,3))@Dr
+                  Vq=diags(np.repeat(c,3))@(Dq-diags(np.repeat(h,3))@Dr)
+                  rows=[dots(2*u)@Vr,np.sqrt(2.)*(dots(v)@Vr+dots(u)@Vq),dots(2*v)@Vq]
+                  if hot.any():
+                      t=(H*dot(U,Y)-F*dot(V,Y))/D
+                      s=(E*dot(V,Y)-F*dot(U,Y))/D
+                      Z=col(2*lam)*(col(I)*U+col(J)*V)
+                      sel=np.flatnonzero(np.repeat(hot,3))
+                      def sp(a,b):return dots(a[hot])@b[sel]
+                      L=sp(col(I**2)*N,Drr)+sp(col(2*I*J)*N,Drq)+sp(col(J**2)*N,Dqq)
+                      L-=sp(col(t)*N+col(I)*Z,Dr)+sp(col(s)*N+col(J)*Z,Dq)
+                      rows.append(diags(self.beta*np.sign(lam[hot]))@L)
+                  mat=np.array([[pos[0]/norm(pos[:2]),pos[1]/norm(pos[:2]),0.],[0.,0.,np.sign(pos[2])]])
+                  rows.append(self.weight*csr_matrix(mat)@B[3*self.mark:3*(self.mark+1)])
+                  rows.append(self.rate*eye(len(y)))
+                  return val,vstack(rows,format='csr')
+          
+          
+          def transfer(a,b,y):
+              X=atlas(a.n,a.m,b.m,b.n,a.sign)[0]@y
+              V=atlas(b.n,b.m,b.m,b.n,b.sign)[0]
+              return spsolve(V.tocsc(),X)
+          rows=[];out={}
+          rng=np.random.default_rng(1638)
+          base=None
+          for j,(n,m) in enumerate([(10,16),(15,24),(20,36)]):
+              f=Tray(n,m);check=Tray(n,m,True)
+              if base is None:
+                  y=np.zeros(n*m*3)
+                  v,J=f.cost(y,0.,True)
+                  b=rng.normal(size=len(y));b/=norm(b)
+                  err=max(abs((f.cost(y+1.e-7*b,0.)-f.cost(y-1.e-7*b,0.))/2.e-7-J@b))
+                  assert err<5.e-5
+                  print("FIRST_VARIATION",err,max(abs(v)))
+              else:y=transfer(base,f,y)
+              base=f
+              for t in (range(1,13) if not j else [12]):
+                  level=.606*t/12
+                  mu=2.e-6
+                  for it in range([28,48,42][j]):
+                      v,J=f.cost(y,level,True)
+                      g=J.T@v;M=(J.T@J).tocsc()
+                      d=M.diagonal().clip(1.e-6)
+                      s=v@v
+          
+          
+                      for trial in range(12):
+                          step=spsolve(M+diags(mu*d,format='csc'),-g)
+                          u=f.cost(y+step,level)
+                          if u@u<s:
+                              y+=step;mu=max(mu*.27,1.e-13);break
+                          mu*=7.
+                      else:break
+                      if s-u@u<1.e-10*s:break
+                  q=check.cost(y,level,audit=True)
+                  z=dict(n=n,m=m,it=it+1,**q)
+                  rows.append(z);out['p_%d_%d'%(j,t)]=y
+                  print("POSE",json.dumps(z),flush=True)
+                  Path("poses.json").write_text(json.dumps(rows))
+                  np.savez_compressed("poses.npz",**out)
+          for k in ("poses.json","poses.npz"):
+              v=Path(k).read_bytes()
+              print("DIGEST",k,len(v),hashlib.sha256(v).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-whole-physical-orbit-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
