@@ -26,10 +26,11 @@ class Seed:
         if (self.h!=.125 or self.rec['selected_gain']!=self.h or self.old.h>=0 or self.rec['base_raw']!='eb7f7b728a8820b0d16ac7a28a8aa47087b05d47356af06d8b4ea6f0e2d7e600'):
             raise ArithmeticError('incorrect integrated raw outer world')
         row=self.rec['support'][str(j)];D=arb(self.rec['diameter_upper'])
-        if not row['regular_branch'] or not arb(row['known_reach_lower']).lower()>arb(243)/1000 or not D.upper()<arb('2.586651419'):
+        if not row['regular_branch'] or not arb(row['known_reach_lower']).lower()>arb(243)/1000:
             raise ArithmeticError('original continuous geometry bounds')
         self.signed_abs=[(arb(u).lower()*D.lower()).lower() for u in row['signed']]
-        self.image=arb(row['image']).lower();self.r=.258665142
+        self.image=arb(row['image']).lower();self.diameter_cap=D.upper()
+        self.r=float(np.nextafter(float(self.diameter_cap/10),np.inf))
     def query(self,t,q):
         x,T,n,N=self.old.query(t,q);b,dt=support(n,N,self.coeff['modes'])
         w=self.h*curve(self.coeff['ticks'],t,self.coeff['clock'])
@@ -200,7 +201,7 @@ def main():
     hard=check_finite_differences();registered=audit(A,a,terms)
     bounds=np.array([2/((d-1)*w) for _,w,d,_ in terms]);L=np.abs(ticks)@bounds/DEN
     if L.max()>=.551:raise ArithmeticError('failed conormal branch bound')
-    g=[0.,1.,.5,.25,.125,.0625,.03125];D=arb('2.586651419');
+    g=[0.,1.,.5,.25,.125,.0625,.03125];D=A.diameter_cap
     loss=sum(arb(abs(int(v)))/(DEN*(t[2]-1)) for v,t in zip(ticks[-1],terms))
     signs=[[str(((u-arb(beta)*loss)/D).lower()) for u in A.signed_abs] for beta in g]
     img=[str((A.image-arb(beta)*loss).lower()) for beta in g]
