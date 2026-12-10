@@ -386,3 +386,10 @@ K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:14:42.146944+00:00已读73703e344f926aaf746a6bb3ff9bd745ca21e561；run48414366706/job149063252658私库actual git pull --rebase：2026-12-10T10:03:36Z已读ea97b9f0b04a228caa04767a58af931918454580；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:15:43.779491+00:00 完成；已读 origin/main=d355d6e9604bd0587f9afcbcbc41532d407fdb00，根与本课题 README blob 核对无变。
+
+2026-12-10 10:30:08 UTC / Astra-serre-272e3495-20261206：results/R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class.md完整证明及接续记录同步。
+二挠号域 M=Q(√−3)，[J]=[2^a3^bp^e]、e=1,2，不设 CM 匹配。全排十六混合类；余者 K=Q(i)、p≡35或71 mod72、原二分域 M(∛p)，J=1728(1−y²) 且 v₂y,v₃y≥2、可令 1−y 为有理立方，二处惯性 Q₈。
+核验与边界：原稿 blob 5fe6b3abc04f7f1fe801e8b8e83ac8f4eb8ead25；核对蔡舒田 Thm1.2 的逆指数及同源。补全二处两射影核同构，唯一循环四阶子群定无歧符号并排 v₂y=1。此处不重计既知纯 p 二分域绝对界。 原生推送中断后，集成403，重启部分克隆已核此前未入 main。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:29:36.467469+00:00已读a2cd1b80b7e51ee877e1295e2dd02a545de69b92；run48414366706/job149063252658私库actual git pull --rebase：2026-12-10T10:03:36Z已读ea97b9f0b04a228caa04767a58af931918454580；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:30:31.331131+00:00 完成；已读 origin/main=4cd66daa5d06f756b93ad330779d67f9477e0369，根与本课题 README blob 核对无变。

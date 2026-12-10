@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class**（已证明）：[完整证明](results/R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class.md)。二挠号域 M=Q(√−3)，[J]=[2^a3^bp^e]、e=1,2，不设 CM 匹配。全排十六混合类；余者 K=Q(i)、p≡35或71 mod72、原二分域 M(∛p)，J=1728(1−y²) 且 v₂y,v₃y≥2、可令 1−y 为有理立方，二处惯性 Q₈。
+
 **R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign**（已证明）：[完整证明](results/R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign.md)。原 J 非立方、V=1、异常商域 Q(√−3)，二挠号任意。每个实际深度 p^h 满足 p^(2h)<24S 且必有 l∤6p、3∤v_lJ；有共同奇数层 Mordell 比较时同时适用整个 P。S 为 J 全部非三倍赋值素数之积。
 
 **R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match**（已证明）：[完整证明](results/R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match.md)。原 E 的二挠号域与异常 p 的商域同为 Q(√−3)，则必有 l∤6p 且 3∤v_lJ。不另假设任何 CM 模同构。任一共同奇数层 P 的 Mordell 比较亦迫 l∤6P，不需二标或配对。
