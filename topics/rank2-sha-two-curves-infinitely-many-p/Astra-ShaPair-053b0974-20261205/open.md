@@ -19,3 +19,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R330: 两原三次读数的联合范数
 要把非指定处下界转为指定处正赋值，现余量深度仍容许两行皆不中。 [R330](results/R57-three-hundred-thirtieth-supplement-prime-divisors-of-the-simultaneous-cubic-norm-at-the-original-two-thresholds.md).
+
+### R331: 一个由有理点选出的分裂辅助素数
+需在真 ψ_n 上证明某个整行列式非零；m 可被 p 整除，必须先整除再特化。 [R331](results/R57-three-hundred-thirty-first-supplement-one-split-auxiliary-and-the-unramified-original-elementary-divisors.md).

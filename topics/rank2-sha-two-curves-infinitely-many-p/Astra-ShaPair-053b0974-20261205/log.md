@@ -310,3 +310,6 @@ Take the positive fourth root in the true geometric quotient and use the simulta
 
 ### R330 — 两原三次读数的联合范数
 Exact nearest-place formula for both designated thresholds and a growing prime divisor outside the moving conductor via Matveev.
+
+### R331 — 一个由有理点选出的分裂辅助素数
+A specified split prime works for the integral rank-two Rubin–Stark formula, including wild layers, with no choice using unknown Sha.
