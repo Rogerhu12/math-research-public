@@ -64,7 +64,7 @@ jobs:
       - name: Identify standalone terminal calculations without any script dependencies
         run: |
           python - <<'PY'
-          import json, re
+          import json, re, subprocess
           from pathlib import Path
           root=Path('topics/visible-flex-exact-nearby')
           notes=root/'notes'
@@ -75,10 +75,14 @@ jobs:
           for p in sorted(notes.glob('*e68bc6c3*receipt.json')):
               stem=p.name[:-len('-receipt.json')]
               gen=notes/(stem+'.mjs')
+              if not gen.exists():gen=notes/(stem+'.py')
               if not gen.exists():continue
               key=stem.split('e68bc6c3-')[-1]
               if key+'-receipt' in text or key.removeprefix(key.split('-')[0]+'-')+'-receipt' in text:continue
-              if not 'console.log' in gen.read_text() or 'process.argv' in gen.read_text():continue
+              g=gen.read_text()
+              if not ('console.log' in g or 'print(' in g):continue
+              if 'child_process' in g or 'subprocess.' in g or 'requests.' in g:continue
+              if 'writeFile' in g or '.write_text(' in g:continue
               try:
                   value=json.loads(p.read_text())
               except ValueError:
