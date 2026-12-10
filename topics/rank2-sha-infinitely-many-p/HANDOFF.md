@@ -8,6 +8,16 @@
 
 终端中断时按根规矩保存小文本完整源稿；可用时使用原生部分克隆与正常推送。此前各次恢复、当前工作树和实际同步回执均保存在上述交接归档，后续拉取逐次记在下方。
 
+## 当前继续位置
+
+原 open 与 GAPS 已在 00:52 前逐字归档后重排；当前页列三项真正原命题：固定 E225 的惯性中央一导、普通完整二阶、固定 E37/E81289 的十三端点不全消。R1566 的原 projective height 和 R1565 的研究素数处双 tame 分支已正式登记；本文仍未证明任何固定秩二曲线的无穷研究素数通常主部有限。
+
+继续分工：惯性首层全零问题保原 tame projector 与完整 Weil 相位；普通方向处理原双坐标扭点和的全层整测度、两侧真实分母与低秩推前；全局方向核原 first pure-wild Galois orbit，不把固定研究素数的深导非消失当横向结论。R1563 的任意模式构造已排除只调一般 CRT 高度常数的办法。
+
+约 00:34 UTC 终端中断，小文本 API 于 00:35:36 恢复，全部完成源稿及登记均已推送。01:07 原生终端恢复，工作树先核为干净；实际拉取回执如下。01:08 磁盘短暂满导致本次 open 编辑写入不全，已从已提交 HEAD 恢复后完整重写，不遗留残稿。随后磁盘再次满，git add 报 No space left on device，未产生提交；原生推送非快进后的立即 pull --rebase 因这些未暂存文本而未执行。三份完整改动已按小文本恢复接口保存，待发布后恢复干净工作树并补拉取。
+
+实际同步：2026-12-10 01:07:50 UTC，原生部分克隆 /workspace/scratch/rank2-sha-root-2132 执行 git pull --rebase origin main；已读 origin/main **ca3e554bccd7e9bf9b750512ebbc23ac9f46c384**；相对已读 324e588b1c25f60af2d43c30d04126db3f4fa811，两份 README diff 均为空。根 README blob b9484a599d60e395cafa7258690df32bca330fc2、本题 README blob b886e004cde6a04de19351954aca986d939db3bb。
+
 ## 本次继续登记
 
 ### R1565补证：A uniform ordinary tail and one genuine cubic elliptic-division trace
