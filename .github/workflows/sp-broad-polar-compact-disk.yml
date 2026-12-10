@@ -1,4 +1,4 @@
-name: Regular finite-amplitude opposite twists with corrected physical shapes
+name: Develop the whole finite radial potential from both poles of the thick sphere
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,13 +9,9 @@ permissions:
   contents: read
   actions: read
 jobs:
-  regular_twist_movie:
+  finite_support:
     runs-on: ubuntu-latest
     timeout-minutes: 320
-    strategy:
-      fail-fast: false
-      matrix:
-        solver: [regular_twist_movie, free_material_movie]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -64,21 +60,21 @@ jobs:
           test "$(git hash-object regular_twist_movie.py)" = 9b3866c82bb8b97d3400d4fd2def6aa926df02ca
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_material_movie.py" > free_material_movie.py
           test "$(git hash-object free_material_movie.py)" = 37752abe763c2ab605858331da556ed8b51e3e08
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/two_pole_finite_support.py" > two_pole_finite_support.py
+          test "$(git hash-object two_pole_finite_support.py)" = 257ac951ddf6c0bd1c6dbf588e741314092bb74f
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile regular_twist_movie.py
-      - name: Correct the finite regular twist with global full-position modes
+          python -m py_compile two_pole_finite_support.py
+      - name: Fit the physical closed disk developments through the full material amplitude
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python "${{ matrix.solver }}.py"
+          python two_pole_finite_support.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-finite-${{ matrix.solver }}
-          path: |
-            ${{ runner.temp }}/regular_twist_native
-            ${{ runner.temp }}/free_material_native
+          name: sp-whole-two-pole-finite-support
+          path: ${{ runner.temp }}/finite_support_native
           if-no-files-found: error
