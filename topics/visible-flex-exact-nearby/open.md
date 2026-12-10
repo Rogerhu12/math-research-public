@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[R634 真实两正翼在一致谱逼近下的强迹紧性](results/R634-strong-material-trace-compactness-for-uniformly-convergent-receiver-spectra.md)须固定切口与正谱，仅插值或角集稠密不足。
+
 [R634 同谱与同向两帽在一个真实极点一阶系数上的严格次序](results/R634-ordered-receivers-are-strictly-separated-by-one-real-pole-jet.md)两个非负极点差尚未证零；这是全盘测试，非任意独立的两个低模式。
 
 [R634 两个实际活动端的同度量平坦外领](results/R634-common-flat-continuations-of-both-moving-rims-of-the-smooth-pinned-annuli.md)仍须接正曲率外盖，纯平盘不够；末端位移.05D未取得。

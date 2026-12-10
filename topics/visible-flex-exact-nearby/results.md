@@ -243,3 +243,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两个实际活动端的同度量平坦外领](results/R634-common-flat-continuations-of-both-moving-rims-of-the-smooth-pinned-annuli.md)，已将开握弯曲族的两头都延长固定正宽，保开握、正常层与含反射分离，两新外口仍须变形。
 
 - **已证明** [R634 同谱与同向两帽在一个真实极点一阶系数上的严格次序](results/R634-ordered-receivers-are-strictly-separated-by-one-real-pole-jet.md)，每侧两盘完全相等当且仅当一个有号极点差为零，或任选一轴内点曲率一致。
+
+- **已证明** [R634 真实两正翼在一致谱逼近下的强迹紧性](results/R634-strong-material-trace-compactness-for-uniformly-convergent-receiver-spectra.md)，每个固定正切口上，相对模一致收敛即整圈全张量强收敛于所有有限Lp，毋需谱导数界。
