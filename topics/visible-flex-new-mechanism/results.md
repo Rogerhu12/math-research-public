@@ -581,3 +581,5 @@
 - [Independent five-disk gains on the unchanged product tensor](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md). 48471909574 selected (3,2,7,5,2). Its held peak is 0.343298584. All 17⁵ choices share the original initial diameter.
 
 - [Strict whole-domain descent for isolated positive fixed-metric contacts](results/R940-an-isolated-worst-metric-contact-on-a-closed-physical-family-can-be-lowered-by-an-image-preserving-material-chart.md). A compact chart preserves every physical surface and endpoint motion witness, including when the reach is exactly at its threshold.
+
+- [Fifth sphere, attained 0.16125 macro interval and twelve full-cap corrections](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md) — same induced initial metric, independent physical families and their actual full three-Gram and geometry checks.
