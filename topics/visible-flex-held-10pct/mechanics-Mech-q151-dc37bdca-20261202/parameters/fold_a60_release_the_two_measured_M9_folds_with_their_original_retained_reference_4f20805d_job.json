@@ -1,0 +1,18 @@
+{
+  "name": "a60-release-two-M9-folds-with-retained-reference-and-original-chord",
+  "script": "fold_a60_release_the_two_measured_M9_folds_with_their_original_retained_reference_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_release_the_two_measured_M9_folds_with_their_original_retained_reference_4f20805d.json",
+    "--request-sha",
+    "9ab07500d33cc8d2a54b932635d11605b618530b0cbc81a0e36abb53dae8ad24",
+    "--minutes",
+    "265"
+  ]
+}

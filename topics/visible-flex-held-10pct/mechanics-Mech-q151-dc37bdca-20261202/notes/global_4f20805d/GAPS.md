@@ -9,12 +9,14 @@
 | H020软/自由295° | 15步，r=.000217243224，i15双短步1856/2218 | 驻定、源、原中面空间11.99% |
 | H040固定/同步返105° | 79步，四正权源r≤.000019381；17量面网差≤.000365% | 旧512同源644→650外/内差16.6024%/15.3250%；待核同正权源644 |
 | H040软/自由270° | 16步，r=.249359294；尚有一个1689/2218试点 | 驻定、源/面、原外/内空间17.75%/17.48% |
-| H060固定/自由80° | 4197原三源已驻；4221新增24方向r=.0772180099723；同点4436/4436；[两个试点4436块按序复核一致](../../results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/output/actual_H060_aggregation_of_saved_paired_material_ranges.json)，全/半步已拒，短组128/4436；无新4221接受场 | 原4221列实测完成；4221驻定与4197→4221共同中面待核；[旧中面2.0489539%](../H6_80.md) |
+| H060固定/自由80° | 4197三源已驻，4221接受1步，r=.07661728，下一组643/4436 | 原4221列实测完成；4221驻定与4197→4221共同中面待核；[旧中面2.0489539%](../H6_80.md) |
 | H080固定/自由50° | 67步；四源余力≤5.02247e−6；48×512→1024同场17量最大差.001401% | 旧1866与新1869混合积分中面差3.14514%；同规则1866受理1步，r=.000987873未驻 |
-| H080固定/同步返310° | 15步，G5/4096原3599列r=1.406377e−5，48→96同场11量差≤.078% | 接触已精确重放；G3、G5/2048余力.000287988、.000281199均未驻 |
+| H080固定/同步返310° | 15步，G3、G5/4096原3599列r≤1.406377e−5，48→96同场11量差≤.078% | 接触已精确重放；G3、G5/2048余力.000287988、.000281199均未驻 |
 | H080软/同步90°，657 | 61→67步，r32=8222.284，末18列的峰值交替变化 | 新场驻定、原654→657共同中面，旧源与外内峰沿用 |
-| H080软/自由265° | 五步，原3023列r=.001581555014；i5 1988/4436 | 驻定、源/面、270°峰两侧原核对 |
-| H080软/自由275° | 六步，原3023列r=.06438224177 | 驻定、源/面、270°峰两侧原核对 |
+| H080软/自由265° | 八步，原3023列r=.00249426781，双试点4291/4436 | 驻定、源/面、270°峰两侧原核对 |
+| H080软/自由275° | 六步，原3023列r=.06438224177，双试点1238/4436 | 驻定、源/面、270°峰两侧原核对 |
+
+上述 80°、265° 与返310° 的新增小表来自[原计算输出](../../parameters/held_original_field_tables_735_744_4f20805d.json)。在工程目录运行 [脚本](../../scripts/held_original_field_tables_4f20805d.py) `python scripts/held_original_field_tables_4f20805d.py parameters/held_original_field_tables_735_744_4f20805d.json DIR` 可从 DIR 中以编号命名的原始 ZIP 取出。
 
 ## 0.8 mm 软指自由两邻点的原方向
 
@@ -45,6 +47,8 @@
 
 ## 0.8 mm 固定指距同步回程310°
 
+[G3/4096](../../results/runs/48618118933/extension-1-H080-return310-same-step-15-supplemental-rule-g3t4096/output/H080_return310_step15_supplemental_material_rule.json)在第15步原3599列余力 $1.40630621\times10^{-5}$。与 G5/4096 同点相较，三能、三峰与三矩最大差 .012095%，在内面。高斯阶数与极帽分片同时改变。此前2048角点两级的驻定失败仍保留。
+
 [第15步在原指令环境的接触重放](../../results/runs/48610810184/extension-1-H080-return310-replay-the-current-contact-only-in-AVX2/output/actual_H080_return310_step15_original_contact_and_columns.json)已逐位一致，主源原3599列峰1.40637695×10⁻⁵，原36列峰4.61329337×10⁻⁶，过本源。[同一位移的G3/2048](../../results/runs/48602904283/extension-1-H080-return310-load-accepted-endpoint-before-original-g3t2048/output/actual_H080_return310_step15_same_field_in_original_directions.json)三能三应变相对差最多.012095%，三矩相对差不足4×10⁻¹⁰，但完整余力峰2.87988209×10⁻⁴（从0计3598），压力36列2.36097408×10⁻⁵，均超2×10⁻⁵。故能、矩和表面量接近不等于在此积分源下平衡。
 
 [保持G5只改角点](../../results/runs/48602904283/extension-1-H080-return310-load-accepted-endpoint-before-original-g5t2048/output/actual_H080_return310_step15_same_field_in_original_directions.json)。第15步同一场在2048点的原3599列最大余力为2.81199348×10⁻⁴，仍在从0计第3598列。原压力36列的峰为2.35539307×10⁻⁵。两个峰都超过2×10⁻⁵。与4096点相比，膜、弯、壳能及中外内绝对应变六量相对差至多.000012658%，上、下、合矩相对差不超过3.188×10⁻¹⁰。对照G3/2048可知，仅把径向阶数升到5仍不能让2048角点通过驻定门槛。
@@ -72,6 +76,8 @@
 
 ## 0.6 mm 固定指距 80° 的余力尺度
 
+[4221方向第1步](../../results/runs/48632220464/extension-1-read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json)采用 $10^{-7}$ 的[短步](../../results/runs/48632220464/extension-1-read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles/output/H060_F51_moving_decisions_0000.json)，余力从 .0772180 变为 .07661728，仍未驻定。下一组两个试点在 643/4436，原共同中面差尚未消除。
+
 [原求解器判步](../../results/runs/48562492346/extension-1-H060-free80-F51-continue-the-original-4436-tile-material-pair/output/search/step_0000/group_000/decision.json)：固定80°，在4221方向空间从同一父场沿已存方向试1、1/2步，总势分别增加687.211511、56.609603 J，膜能分别增686.878453、56.445531 J，均拒绝。这两点远离平衡，不是手持路径上的能垒。[原三点对同向试探的约束](../../notes/H060_80_membrane_cost_on_the_rejected_search_ray_4f20805d.md)：按离散Koiter膜应变对仿射步长的二次关系，步长因子.1时单膜能估计下限约.30518 J，已高于初始总势.14560 J；未在.1额外积分。对同一方向，即使用起点总势替代未知膜能的上界，也可[按三个读数排除连续步长区间](../F51_excluded_intervals_4f20805d.md) [0.11,0.67] 与 [0.70,1]；空档不判。[下一对步长](../../results/runs/48579561884/extension-1-read-H060-free80-F51-after-original-4436-ordered-material-input/output/H060_F51_moving_material_0000.json)为10⁻⁷和5×10⁻⁸，已完成128/4436块。[当前场](../../results/runs/48579561884/extension-1-read-H060-free80-F51-after-original-4436-ordered-material-input/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json)仍为原4197方向解嵌入新空间，总势145.604442 mJ。旧求解器所用M28自然矩阵与原件不同，其余力上估不可用。原尺度的独立核对见下。
 
 [原G5角网几何核对](../../results/runs/48583157840/extension-1-compare-H060-8192-geometry-on-all-48-phase-arguments/output/actual_H060_8192_all_48_angular_arguments.json)：8192角点，10组径向样本各取0°至176.25°间隔3.75°的48个相位。原六组位置及导数与两次分组计算全部相同，计时总和分别为143.62、24.50、24.22 s。此为几何抽样，不是平衡或空间收敛试验。正式积分仍逐区域、侧别、角度比对前两次及每512次调用，只在主进程按原序累计。
@@ -87,6 +93,8 @@
 [8192角点几何核对](../../results/runs/48560006543/extension-1-compare-H060-8192-angle-jets-at-original-F51-order/output/H060_8192_angular_shoulder_jets_and_original_spline_comparison.json)：10组单环或双环样本，位置及一、二阶导数的6种求值结果逐组逐字节相同。只核对这些几何样本，未增加平衡场或材料积分。
 
 ## 0.8 mm 软指自由端 265° 的局部卸载
+
+[第6–8步](../../results/runs/48632220464/extension-1-read-H080-free265-after-635-step-0005-and-1988-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json)沿用原3023个方向，[余力](../../results/H080_free265_3023_after_five_to_eight_4f20805d.json)依次为 .000704816、.001181957、.002494268，下降能量未换来余力单调降低。第8步的双试点已完成4291/4436块。用下节相同的投影脚本，改取[此参数](../../parameters/H080_free265_3023_after_five_to_eight_4f20805d.json)，原基底及场分别来自16435832221.zip和16452235146.zip。
 
 由270°已驻场向265°卸载，在原方向分别计算全步和半步。[第3步之后](../../results/runs/48520144653/extension-1-H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs/output/search/step_0003/group_000/decision.json)全步升1.864872 nJ，半步降.485188 nJ。[第4步之后](../../results/runs/48520144653/extension-1-H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs/output/search/step_0004/group_000/decision.json)全步升.298264 nJ，半步降.336072 nJ。后一个半步膜、弯、接触和指簧依次变化+68.264291、+343.932671、−6.234655、−406.298379 nJ。两个半步均通过原降能判断，直接总势差与分项增量之和相差不超过4.40×10⁻⁷ nJ，选择相同。两次的原尺度驻定判定均为否；不能按降能量级认定余力过门。这些是固定265°的求解迭代，不是手上转过5°做的功。
 

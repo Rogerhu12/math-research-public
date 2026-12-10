@@ -1,23 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 749,
+  "batch": 750,
   "jobs": [
     {
-      "name": "H080-free265-resume-ordered-pair-at-8-and-4291-committed-tiles",
-      "script": "contact_H080_free265_ordered_worker_stop_at_4291_4f20805d.py",
+      "name": "a60-release-two-M9-folds-with-retained-reference-and-original-chord",
+      "script": "fold_a60_release_the_two_measured_M9_folds_with_their_original_retained_reference_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/H080_free265_worker_8_at_4291_on_the_ordered_pair_4f20805d.json",
-        "--plan-sha256",
-        "c1096ee2999a64ed7e9b8f581a1727f87302e3daf19400d23a9f611d5427e510",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--request",
+        "parameters/fold_a60_release_the_two_measured_M9_folds_with_their_original_retained_reference_4f20805d.json",
+        "--request-sha",
+        "9ab07500d33cc8d2a54b932635d11605b618530b0cbc81a0e36abb53dae8ad24",
         "--minutes",
-        "270"
+        "265"
       ]
     }
   ]
