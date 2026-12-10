@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-cubic-cross-ratios-and-forced-reduction-divisors-for-the-original-cartan-polarisations**（已证明）：[完整证明](results/R2119-cubic-cross-ratios-and-forced-reduction-divisors-for-the-original-cartan-polarisations.md)。每个原点在 ≫log p 个不同 q∤2p、v_q(J)≥0 处必须与不同 CM 序判别式及不同图极化的标记相撞，−p²<D<0，(D/p)=−1。三次域交比的单位秩和水平除子分解消去全部真极，并给原点的高斯权一值约束。
+
 - **R2119-a-subpolynomial-exceptional-set-for-the-reciprocal-sum-of-distinct-primitive-quadratic-ideal-norms**（已证明）：[完整证明](results/R2119-a-subpolynomial-exceptional-set-for-the-reciprocal-sum-of-distinct-primitive-quadratic-ideal-norms.md)。固定辅助层上，任意 J 的本原阶及环类商本原阶同时出现。对任意 A>1/2，在 ω(p+1)≤c√log p/(loglog p)^A 时只余 O_{A,ε}(P^ε) 个可能例外素数 p∈[P,2P]。用抽稀筛和二次大筛估计不同原始范数。
 
 - **R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level**（已证明）：[完整证明](results/R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level.md)。任意实际 p、J、K，取 d≤p^{1/3} 素数且 pd≡3 mod4。除 p^{o(1)} 个 d，层 (pd)²、域 Q√−pd 的整个类扭轨同时出现每个允许 p 旋转。共同范数中 a/d 的标签跨不同域也不重复，适用于整 J。
@@ -20,12 +22,10 @@
 
 - **R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole**（已证明）：[完整证明](results/R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole.md)。对任何原 K、任何 J、每个指定 CM 系统，每个系数嵌入的旋转权数和某已见阶均 ≥p^{3/4−ε}，三标可逐取向及对换符号计。任一真极上类群首行同余给约 √p 条线；Weil 张量平方换元后以三角投影作特征无关的秩估计。
 
-- **R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field**（已证明）：[完整证明](results/R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field.md)。p≡1 mod4、非立方 J、原 K≠Q(√−3)。每个杀 T[6] 的大阶角与两种三次取向，在八次 CM 域上同全部 h(−3p) 个类扭的根号恒正。实高度占比有正下界时（含整 J）中心阶均≥2。另算其余两支的精确符号。
-
 ## 当前缺口和工作文件
 
-小分裂素稀疏或 p+1 极高合成时仍不能无条件给固定层每个本原权。稀疏素数例外不表示全题已解。
+未得实际带标记碰撞匹配的 o(log p) 上界。不同 CM 序可在同一虚二次域。
 
-比较变辅助层对固定两个系统遗漏字符及实际域的约束。
+利用真实 theta 值的角标和分歧，分离不同的高斯本征形式。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。

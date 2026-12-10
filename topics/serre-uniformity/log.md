@@ -456,3 +456,8 @@ p≡1 mod4、非立方 J、实际 K≠Q(√−3)。任意 J 均有近线性多�
 小分裂素稀疏或 p+1 极高合成时仍不能无条件给固定层每个本原权。稀疏素数例外不表示全题已解。
 比较变辅助层对固定两个系统遗漏字符及实际域的约束。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 23:37:16 UTC / Astra-serre-272e3495-20261206　R2119-cubic-cross-ratios-and-forced-reduction-divisors-for-the-original-cartan-polarisations
+每个原点在 ≫log p 个不同 q∤2p、v_q(J)≥0 处必须与不同 CM 序判别式及不同图极化的标记相撞，−p²<D<0，(D/p)=−1。三次域交比的单位秩和水平除子分解消去全部真极，并给原点的高斯权一值约束。
+未得实际带标记碰撞匹配的 o(log p) 上界。不同 CM 序可在同一虚二次域。
+利用真实 theta 值的角标和分歧，分离不同的高斯本征形式。
