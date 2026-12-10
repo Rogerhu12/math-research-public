@@ -1,8 +1,8 @@
-name: Fit a rolling support with actual contact to one complete single-seat Beta cap
+name: Price the compact support and a physically lifted single-seat shoulder independently
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-one-seat-beta-positive-cap-with-rolling-contact-baseline-and-whole-position-adjustment.json
+      - topics/visible-flex-new-mechanism/computations/20261210-compact-convex-maximum-with-upward-translated-support-on-the-one-seat-beta-mouth.json
 permissions:
   contents: read
   actions: read
@@ -14,10 +14,11 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_use_a_compact_convex_maximum_and_a_translated_rolling_support_to_close_the_single_seat_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_contact_matched_rolling_supports_and_material_orbit_columns_to_a_complete_one_seat_beta_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-one-seat-beta-positive-cap-with-rolling-contact-baseline-and-whole-position-adjustment.json
+            /topics/visible-flex-new-mechanism/computations/20261210-compact-convex-maximum-with-upward-translated-support-on-the-one-seat-beta-mouth.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -30,9 +31,44 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_fit_contact_matched_rolling_supports_and_material_orbit_columns_to_a_complete_one_seat_beta_cap.py topics/visible-flex-new-mechanism/computations/20261210-one-seat-beta-positive-cap-with-rolling-contact-baseline-and-whole-position-adjustment.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_use_a_compact_convex_maximum_and_a_translated_rolling_support_to_close_the_single_seat_positive_cap.py topics/visible-flex-new-mechanism/computations/20261210-compact-convex-maximum-with-upward-translated-support-on-the-one-seat-beta-mouth.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: whole-contact-matched-single-seat-physical-cap
+          name: complete-smooth-convex-maximum-single-seat-cap
+          path: report/
+
+  lift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_install_a_true_cylindrical_bending_outside_one_weak_arc_and_glue_the_two_full_shoulders_by_a_horizontal_half_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_one_complete_swept_circle_and_all_four_marks_while_changing_the_opposite_beta_waist_with_two_sided_support_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_negative_profile_of_a_closed_odd_support_waist_with_a_full_equal_curvature_ordering_test.py
+            /topics/visible-flex-new-mechanism/scripts/r940_design_the_antisymmetric_shape_quotient_on_two_types_of_closed_swept_beta_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_spatial_beta_torsion_with_a_full_shifted_curvature_winding_atlas.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
+            /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
+            /topics/visible-flex-new-mechanism/computations/20261210-horizontal-halfturn-single-seat-space-waists-with-true-incoming-torsion-and-four-arclength-marks.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48578779010
+          artifact-ids: 16421335603
+          merge-multiple: true
+          path: input
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy scipy python-flint
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_install_a_true_cylindrical_bending_outside_one_weak_arc_and_glue_the_two_full_shoulders_by_a_horizontal_half_turn.py topics/visible-flex-new-mechanism/computations/20261210-horizontal-halfturn-single-seat-space-waists-with-true-incoming-torsion-and-four-arclength-marks.json report input
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: horizontal-half-turn-single-seat-space-physical-mouths
           path: report/
