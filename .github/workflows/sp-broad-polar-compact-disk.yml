@@ -1,4 +1,4 @@
-name: Actual closed fixed-g hard-chord movies on the certified thick two-mode root
+name: Full Cartesian sphere movies with opposite rigid endpoint marks and a single physical metric
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  hard_chord_movie:
+  opposite_ring_movie:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -54,19 +54,21 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/hard_chord_full_movie.py" > hard_chord_full_movie.py
           test "$(git hash-object hard_chord_full_movie.py)" = 9236b5655f1cea361e5e9eff7f2ba0d368256779
           test "$(wc -c < hard_chord_full_movie.py)" -eq 11548
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/full_opposite_ring_movie.py" > full_opposite_ring_movie.py
+          test "$(git hash-object full_opposite_ring_movie.py)" = f28c7a93f17353c9911ff5f8e3a28094ad2d2539
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile broad_parabolic_meridian_23.py
-      - name: Fit the entire time interval with the final material antipodes displaced by 2.43
+      - name: Fit all Cartesian modes on both caps with two oppositely rotated marked circles
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python hard_chord_full_movie.py
+          python full_opposite_ring_movie.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-hard-chord-full-movies
-          path: ${{ runner.temp }}/macro_movie_native
+          name: sp-whole-opposite-ring-movies
+          path: ${{ runner.temp }}/two_ring_movie_native
           if-no-files-found: error
