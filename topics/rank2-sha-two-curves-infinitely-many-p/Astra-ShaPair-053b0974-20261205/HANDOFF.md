@@ -60,6 +60,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-twenty-third-supplement-both-original-full-ordinary-selmer-groups-in-one-rational-rankin-tensor.md)：两槽同动，固定水平 32 与 30003。普通 p 处一个真非零中心张量的 BK 群 p^n 零化子恰等于两原 Selmer 直和；任一 p 的两严格群同时嵌入。有限网格使权重 O(p^n)。
 
+## R424：同一四维张量的整长度等式
+
+[全证](results/R57-four-hundred-twenty-fourth-supplement-exact-integral-length-for-the-single-four-dimensional-receiver.md)：普通 p 在匹配权重处，一个原始 Katz 值的赋值恰为四维 BK 群长度，同时上界两原通常 p^n 群长度之和。G1 失败则至少 8n。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -68,6 +72,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：核对同一张量的 Katz 整长度等式，并统一不同研究素数的代数周期。
+下一步：把各普通素数的 Katz 标尺统一成一个有理数，再求其跨权分子增长。
 
-最近读点：67745022029941dbb8012706cc6d957d23118ee4
+最近读点：62b06049c7d04d84b508a3358fdbc5b016ee5d9f

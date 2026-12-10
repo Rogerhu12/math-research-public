@@ -107,3 +107,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.422.** [Exact simultaneous reduction orders from one unweighted CM point per row](results/R57-four-hundred-twenty-second-supplement-exact-simultaneous-orders-from-one-unweighted-cm-point-per-row.md). One unweighted CM point per row detects the full derivative order with an exact simultaneous distribution.
 
 - **R57.423.** [Both ordinary Selmer groups in one irreducible Rankin tensor at linear weight](results/R57-four-hundred-twenty-third-supplement-both-original-full-ordinary-selmer-groups-in-one-rational-rankin-tensor.md). One fixed-level absolutely irreducible tensor with nonzero center recovers both full ordinary Selmer groups through any prescribed depth, with a linear weight bound via a finite grid.
+
+- **R57.424.** [One primitive Katz valuation bounds the two full ordinary groups simultaneously](results/R57-four-hundred-twenty-fourth-supplement-exact-integral-length-for-the-single-four-dimensional-receiver.md). Hsieh’s two-sided main conjecture and an integral square matrix give the full BK length as one primitive Katz valuation.
