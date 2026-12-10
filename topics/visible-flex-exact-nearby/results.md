@@ -52,3 +52,5 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [完整外部、两个真实根冠及变量低返回](notes/2026-12-10-e68bc6c3-R634-variable-physical-low-return.md)：原7950行中的7837价逐字保，仅113行把同一held顶阶移入模型，另182闭片覆盖两个真根。完整外差<7.477650e−7，合中央未权分子差E<.000199。两Γ≤1.733、均值/pure和真外腿全保的2次Duhamel给两半完整低返回；(J,L,N)=(600000,8192,11)/(700000,16384,9)误<.000723/.000489，其余六组保完整原证。root独立44有理门及7950/113/7837恒等、182连续覆盖实核；全有限自身逆仍待。
 
 - [全物理压力扰动与精确Schur式](notes/2026-12-10-e68bc6c3-R634-the-full-physical-pressure-perturbation-and-its-boundary-schur-form.md)：13556中央行含564refined、完整7950/182外部给M<.000167703350；两半完整全角Volterra<.045375745、三角逆<1.030055521。混Wronskian/Duhamel保全部二次余及三控/双gauge/mean，真固定C_A的非自伴双lift Schur式不预设comparison逆。6027B读档源、890B实JSON与四原外部/两根冠只读复核WF已存；非完整61386边值逆。连续材料CI48478058365全5/5及两turn CI48480571589全输出复现，五+一actual pulls已逐项实读入账。
+
+- [完整61385慢迹与三边框的有限次体展开](notes/2026-12-10-e68bc6c3-R634-the-bordered-volume-polynomial.md)：两真帽d(j)及未截pressure、全中间角模和三控制/观测齐付，hR<3.3e21、hL<1.2e22。degree18/20/22/24的整direct误<2.1e−7/1.9e−13/1.4e−19/9e−26；保持真C_A与两混臂时是同额完整Schur误，尚未计算有号模型矩阵/完整自身逆。root四原Git源逐字核、独立24有理门实过。两个裸端矩与有权边框严分；三旧重复actual报告改固定原文索引，主证明/原科学记录未改。附仅恢复四旧输入的小WF，不重原PDE。

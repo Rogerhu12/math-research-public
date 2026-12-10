@@ -1,0 +1,179 @@
+name: Recover the four exact weak-wave input members
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-original-weak-wave-inputs.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  GH_TOKEN: ${{ github.token }}
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Pull main and verify both rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - name: Read four historical inputs and verify their exact identities
+        run: |
+          set -euo pipefail
+          python - <<'PYTHON'
+          import hashlib
+          import io
+          import json
+          import os
+          from pathlib import Path
+          import urllib.error
+          import urllib.request
+          from zipfile import ZipFile
+          
+          
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          
+          
+          def location(artifact):
+              api = 'https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY'] + '/actions/artifacts/' + str(artifact) + '/zip'
+              request = urllib.request.Request(api, headers={'Authorization':'Bearer ' + os.environ['GH_TOKEN'], 'User-Agent':'material-archive-reader'})
+              try:
+                  urllib.request.build_opener(NoRedirect).open(request, timeout=90)
+              except urllib.error.HTTPError as error:
+                  if error.code == 302 and error.headers['Location'].startswith('https://'):
+                      return error.headers['Location']
+                  raise
+              raise ValueError('artifact redirect required')
+          
+          
+          class RangeArchive(io.RawIOBase):
+              def __init__(self, url):
+                  self.url = url
+                  self.pos = 0
+                  self.transferred = 0
+                  self.size = self.request(0, 1, probe=True)
+          
+              def request(self, pos, n, probe=False):
+                  request = urllib.request.Request(self.url, headers={'Range':f'bytes={pos}-{pos+n-1}', 'Accept-Encoding':'identity'})
+                  with urllib.request.urlopen(request, timeout=90) as response:
+                      header = response.headers.get('Content-Range','')
+                      prefix = f'bytes {pos}-{pos+n-1}/'
+                      if response.status != 206 or not header.startswith(prefix):
+                          raise ValueError('byte range unavailable')
+                      raw = response.read(n+1)
+                      if len(raw) != n:
+                          raise ValueError('truncated byte range')
+                      self.transferred += len(raw)
+                      return int(header[len(prefix):]) if probe else raw
+          
+              def tell(self):
+                  return self.pos
+          
+              def seekable(self):
+                  return True
+          
+              def seek(self, offset, whence=0):
+                  pos = offset + (self.pos if whence == 1 else self.size if whence == 2 else 0)
+                  if pos < 0:
+                      raise OSError('negative ZIP offset')
+                  self.pos = pos
+                  return pos
+          
+              def read(self, n=-1):
+                  n = self.size-self.pos if n < 0 else min(n, self.size-self.pos)
+                  if n <= 0:
+                      return b''
+                  if n > 32000000:
+                      raise ValueError('unexpected oversized ZIP member')
+                  data = bytearray()
+                  while len(data) < n:
+                      piece = self.request(self.pos, min(n-len(data), 4000000))
+                      self.pos += len(piece)
+                      data.extend(piece)
+                  return bytes(data)
+          
+          
+          def check(data, expected):
+              if hashlib.sha256(data).hexdigest() != expected:
+                  raise ValueError('pinned byte identity failed')
+              return data
+          
+          
+          def member(archive, name):
+              matches = [entry for entry in archive.infolist() if Path(entry.filename).name == name]
+              if len(matches) != 1:
+                  raise ValueError('ambiguous internal name: ' + name)
+              return archive.read(matches[0])
+          
+          
+          out = Path(os.environ['RUNNER_TEMP'])/'out'
+          out.mkdir(exist_ok=True)
+          stats = []
+          for artifact, name, expected in [
+              (16222497343, 'features.zip', 'a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d'),
+              (16225684784, 'full-material-coefficient-budgets.json.gz','fa010596c75d6e4fb28e862ee9626a988d7e102b8807f6bfd4534ed38d022bec'),
+              (16228436549, 'clock.json', '9853c13e4af2018597cddcc8c2f3003112e8ac9ac4ff19b9be42dcd249002f3e'),
+          ]:
+              stream = RangeArchive(location(artifact))
+              with ZipFile(stream) as archive:
+                  data = check(member(archive,name),expected)
+              if name == 'features.zip':
+                  if stream.size != 734715374 or len(data) != 1054346:
+                      raise ValueError('wrong historical host or nested archive length')
+                  with ZipFile(io.BytesIO(data)) as inner:
+                      members = [inner.read(item) for item in inner.infolist() if item.file_size == 8+4119*12*8]
+                      physics, = [item for item in members if hashlib.sha256(item).hexdigest() == '68ea1b5d3d0b2afe0563ef2177f71d1d58f509f12a0ddc684b0fde71d3b6d868']
+                      if physics[:8] != b'MEREN001' or len(physics) != 8+4119*12*8:
+                          raise ValueError('wrong wave feature array')
+              (out/name).write_bytes(data)
+              stats.append([artifact,name,len(data),expected,stream.size,stream.transferred])
+          
+          # The full 12 MB ZIP, including its member names, authenticates the short JSON.
+          # No independent SHA for the original JSON was specified in its historical receipt.
+          with urllib.request.urlopen(location(16291600970),timeout=90) as download:
+              raw=check(download.read(13000000),'ddff68b166a9e8cef2b0799752c0d2c9acd034fd068dc7d982ff32acaec4eb0a')
+          with ZipFile(io.BytesIO(raw)) as archive:
+              data=member(archive,'original-test-actions.json')
+              seven=json.loads(data)
+              if seven['outputSHA256'] != '636fa9f80f1731b6939a9a2cdf5e4a3588828ee5902e6355e70cd38780755698':
+                  raise ValueError('different original seven-test result')
+              (out/'original-test-actions.json').write_bytes(data)
+              stats.append([16291600970,'original-test-actions.json',len(data),hashlib.sha256(data).hexdigest(),len(raw),len(raw)])
+          (out/'receipt.json').write_text(json.dumps(stats,sort_keys=True)+'\n')
+          print('SOURCE_MATERIAL_INPUT_RECEIPT',json.dumps(stats),flush=True)
+          PYTHON
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/out/"
+          cat "$RUNNER_TEMP"/out/*.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-weak-wave-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error
