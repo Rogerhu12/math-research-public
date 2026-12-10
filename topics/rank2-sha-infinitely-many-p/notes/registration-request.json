@@ -1,39 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "f7f92dc02c033c44dd0bf6f560a16c57c104b4d5",
+  "reviewed_commit": "81458ab19ede1d658956c771b859c76084f7c8db",
   "supplements": [
     {
-      "number": 1576,
-      "source": "notes/2026-12-10-a-common-denominator-for-every-conic-angle-and-simultaneous-approximants-to-the-original-hankel-entries.md",
-      "source_blob": "6f8a8fa1429a59f49478babcf7c5ca7b6c74fa42",
-      "result": "results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md",
-      "title": "One common denominator and simultaneous approximants to the actual Hankel entries",
-      "summary": "原未旋转norm N² shell全部角的最小共同分母满足log D_N≪N²P_N√(loglog N/log N)，3/2密度上筛保全部split外素。原CV/VV两真实旧tensor、角幂−n/2及反演给同一有理比值同时逼h_n(C)/h_n(V)，精度h_p+1+v_p n−Σ_{q≠p}v_p(q+1)。未除的整矩阵有共用行列分母；原entrywise reference分子仍保留，未偷作quadratic容量界。"
-    },
-    {
-      "number": 1578,
-      "source": "notes/2026-12-10-the-split-prime-support-of-the-original-hankel-ideals-from-tame-central-values.md",
-      "source_blob": "ba1859e26662918a193b138442bd331264a8d8bf",
-      "result": "results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md",
-      "title": "Tame central values exclude large split primes from every original Hankel ideal",
-      "summary": "存在绝对ε=10^−5，充分大split q若gcd(L,q−1)≤q^ε，则真实J_m(L)在q对全部m均为零。完整tame子群folded AFE配截断mollifier得实际目标非零中心，物理reference只需branch非恒零；原anti-diagonal可连同其中心零所致更强pole及inner-ball误差一并处理。以e=(q−1)/g的原子网格转回native Le，合固定h给split容量对L的固定幂上界。惯性部分及更小全局界未付。"
-    },
-    {
       "number": 1579,
-      "source": "notes/2026-12-10-the-original-marked-elliptic-cup-as-a-difference-of-two-cm-specializations-of-katos-siegel-unit-class.md",
-      "source_blob": "5f7ff658f59d166ee144b1eb480b56b1ddc04f55",
+      "source": "notes/2026-12-10-a-primitive-torus-coordinate-of-the-marked-cm-divisors-and-their-exact-central-sign.md",
+      "source_blob": "b87c366881c54dd8ed84346e9c3d55f4f4dc8796",
       "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
-      "title": "The original elliptic cup from two marked CM specializations of Kato's zeta element",
-      "summary": "opposite单位时，原648旧标Robert单位在全Tate塔的逆Soulé specialization整生成η；norm-compatible Steinberg符号{v0,u_n}以同原BarT系数全深给b_p[v0]∪η。两个axis partial norms无p损，精确等于同一Kato smoothed Siegel-unit zeta在同Weil组件两组CM标记的差；相对整数cohomology给实际广义Jacobian除子Kummer配对。7、13检测严格先Cor回K再用原系数local H⁰消失，不假设M_n上的Pic注入。"
-    },
-    {
-      "number": 1578,
-      "source": "notes/2026-12-10-a-single-finite-torus-quotient-for-the-physical-character-values-at-several-inert-primes.md",
-      "source_blob": "80ee7e3e072b3cc5eb397f0abe0655cbaefc3843",
-      "result": "results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md",
-      "title": "One finite torus quotient retaining all physical signed faces",
-      "summary": "原完整quaternion shell的kernel CRT标签给固定K上的整A/B，除全部含even principal分量的mixed cyclotomic因子后度<∏(p^{2h}+p)/(p+1)、B(1)=±∏(p+1)，Mahler不增；多变量真整除给bounded h时log coefficient norm=O_h(log N)。各p-face全部原odd primitive值精确；cross=0得G−F_p∈Ψ_hΛ，所有logarithmic moments同时模p^h，无随阶数阶乘损；cross>0在Hurwitz序列付h−cross。近simple pole和代表元高度仍保留。"
+      "title": "The primitive torus coordinate and exact local central sign of the actual CM divisors",
+      "summary": "原同组件CM标记差经真广义Jacobian的f₁坐标，所有t乘积严格为v₀^(91²−1)，在全CM射线域的Kummer阶精确pⁿ；f₂两值相同，原Kato符号的差完整经此torus坐标与原Robert单位的cup实现。weighted Cor只保p-central−I的负部，所有固定旧层mixed循环退化的正部贡献均零；未把本原坐标或不同投影当原cup非零。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1580,
+      "source": "notes/2026-12-10-a-short-degree-projective-interpolant-for-all-the-physical-one-prime-faces.md",
+      "source_blob": "fab0f238342c6bdc8ac025bd63055d6a3b5e5021",
+      "result": "results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md",
+      "title": "Short projective interpolants of the physical faces and their actual global moments",
+      "summary": "对各原odd signed face以其真正annihilator整修reference，再由互素resultant的整CRT得degree≤Σ(p^(2h)−1)/(p+1)、A(1)=0、B(1)=1；全部原logarithmic moments同时模p^h，即使cross p|(q+1)亦无损。bounded h短素窗给系数logheight≪logN，并得原导数/N的精确cyclotomic有限和与Dirichlet cross权。该商只保one-prime faces，未声称保mixed值；高度系数和代表元的N倍歧义仍付，未得无穷主部。"
+    }
+  ]
 }
