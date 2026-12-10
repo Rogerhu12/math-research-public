@@ -1,0 +1,21 @@
+{
+  "L1": "results/source_receipts/contact_first_level_original_cycles_4f20805d.csv",
+  "L2": {
+    "6CF": "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/cycle.json",
+    "6CS": "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json",
+    "6FF": "results/contact_fixed_free_sync_completed_4f20805d_free_loaded.csv",
+    "6FS": "results/contact_fixed_free_sync_completed_4f20805d_sync_loaded.csv",
+    "2CF": "results/runs/47067350701/extension-1-contact-F15-return120-strict-frame-source-recovery/output/held_archives/resume-contact-h020-compliant-free-L2/contact_held_complete_curve_small.csv",
+    "2CS": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_held_complete_curve_small.csv",
+    "2FF": "results/runs/47078461543/extension-1-H010-alpha5-one-true-F5-plus-returned-originals/output/held_h020ff/resume-contact-h020-fixed-free-L2/contact_held_complete_curve_small.csv",
+    "2FS": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_held_complete_curve_small.csv",
+    "4CF": "results/runs/47077499725/extension-1-fold-source-a30-K21-actual-native-G3-G5/output/originals/held_h040_compliant_free/contact-h040-compliant-free-L2/contact_held_complete_curve_small.csv",
+    "4CS": "results/runs/47096280639/extension-1-contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive/output/held_h040cs/contact-h040-compliant-sync-L2/contact_held_complete_curve_small.csv",
+    "4FF": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_held_complete_curve_small.csv",
+    "4FS": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_held_complete_curve_small.csv",
+    "8CF": "results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/held_h080cf/contact-h080-compliant-free-L2/contact_held_complete_curve_small.csv",
+    "8CS": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/held_h080cs/contact-h080-compliant-sync-L2/contact_held_complete_curve_small.csv",
+    "8FF": "results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/output/held_h080ff/contact-h080-fixed-free-L2/contact_held_complete_curve_small.csv",
+    "8FS": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_held_complete_curve_small.csv"
+  }
+}

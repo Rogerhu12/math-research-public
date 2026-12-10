@@ -1,0 +1,40 @@
+{
+  "fixed45": [
+    [
+      "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b"
+    ],
+    [
+      "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json",
+      "7e38a8b09fd41731d8d987d9755fe6b6281bbfba15ee3831b5d2240f97cb3504"
+    ],
+    [
+      "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "3f47faf60a05dbe531032e0eff0941ee4f7683b6018019ed588cd5fcefaa261a"
+    ],
+    [
+      "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f"
+    ],
+    [
+      "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "32ab536da4a12c93b868cc8ea7ed51db3edd1344a8dfc6b2a53b48d50c654130"
+    ],
+    [
+      "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json",
+      "5248d01fb046627241fcec278be85a03d79b27f931efea371b684e80e9e34053"
+    ]
+  ],
+  "angle30": [
+    "results/runs/47840257641/extension-1-read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well/output/actual_a30_M15_connected_roles_and_same_thickness_signed_barrier.json",
+    "1848b99d0cfa00a1f2b4c0669faa3add7afba4061396c80ec0643f7e652c65b1"
+  ],
+  "angle90": [
+    "results/runs/47829089007/extension-1-read-a90-M17-third-saddle-section-and-measured-same-thickness-barrier/output/a90_M17_actual_third_saddle_section_and_same_thickness_signed_pair.json",
+    "4bc478a43ae04e40e3c2149aefa4ad9a958be134490a9b9c2d7d25023ff31f99"
+  ],
+  "angular060": [
+    "results/source_receipts/H060_actual_fine_return_to_zero_and_full_angle_step_comparison_4f20805d.json",
+    "941e72277ee694c45704383fb73db97ea5a8cfa5f8211b48bc32a96a363bceee"
+  ]
+}

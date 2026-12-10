@@ -45,5 +45,19 @@
         "rgba_sha256": "d9b0a0af70035624904884a098a0f920f5ba46b0657f552681e5e458963788f2"
       }
     }
+  },
+  "current_plot": {
+    "command": "python scripts/grip_two_levels_4f20805d.py --plot",
+    "status": "L1 envelope and L2 complete cycles, provisional",
+    "files": {
+      "figures/q151_contact_shell_L1_4f20805d.png": {
+        "bytes": 205940,
+        "sha256": "6be2ea6f5e74d94fca82a742960de4eea630e703170d2ad31e315017e18e2f80"
+      },
+      "figures/q151_contact_loads_L1_4f20805d.png": {
+        "bytes": 213753,
+        "sha256": "7eba0266f56192fa8cc529eace587435e6a2638094e8fe9c100c44bff1e8108d"
+      }
+    }
   }
 }
