@@ -1,0 +1,373 @@
+name: Larger constrain meridian tips and radii in the angular curvature problem
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-dual-axis-polar-control.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2","3","4","5"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AXIS_CAP: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Free metric Gauss-Codazzi on a reflected hemisphere with a smooth pole frame."""
+          from pathlib import Path
+          import os, json, hashlib
+          import numpy as np
+          from scipy.integrate import solve_ivp
+          from scipy.linalg import null_space,solve
+          from scipy.optimize import least_squares
+          from numpy.polynomial.chebyshev import chebvander, chebder
+          import math
+          
+          word=int(os.environ['AXIS_CAP'])
+          B,L,e=.5704,.2415,.332
+          K=np.array([1.4375,.546,.502,.565,1.])
+          def pot(x):
+              t=np.tanh(x);w=t*t
+              def b(c):
+                  n=len(c)-1
+                  return sum(math.comb(n,j)*a*w**j*(1-w)**(n-j) for j,a in enumerate(c))
+              P=B*t*w*b(K)
+              Q=B*(1-w)*(1.5*w*b(K)+w*w*b(4*np.diff(K)))-P*P
+              return P,Q
+          def rhs(x,y):
+              P,Q=pot(x)
+              return (y[1],-Q*y[0],-2*P,L/y[0]**2)
+          ode=solve_ivp(rhs,[0,55],[1.,0.,0.,0.],method='DOP853',rtol=5.e-14,atol=5.e-15,dense_output=True)
+          assert ode.success
+          
+          
+          def shape(x):
+              x=np.asarray(x);g,gp,lh=ode.sol(x.ravel())[:3].reshape((3,)+x.shape)
+              P,Q=pot(x);r=1/g;u=gp/g;h=np.exp(lh)
+              l=L*r*r;rp=-r*u;ap=-r*h*(u+2*P);eta=ap/l
+              b=h*(u+P/2)/L;bp=-eta*rp
+              return r,rp,l,h,r*h,ap,b,bp
+          
+          
+          from scipy.interpolate import BSpline,CubicSpline
+          from scipy.sparse import csr_matrix,vstack,eye,diags,hstack
+          from scipy.sparse.linalg import spsolve
+          from scipy.integrate import cumulative_simpson
+          def seed():
+              x=np.linspace(0,18,12289)
+              r,rp,zp,h,a,ap,b,bp=shape(x)
+              P,Q=pot(x);U=-rp/r;V=np.hypot(1,U/(r*L))
+              y=cumulative_simpson(r*L*V,x=x,initial=0)
+              w=np.tanh(y);t=1/np.cosh(y)
+              d=1/(V*t);c=-Q/(V*t*(r*L*V)**2);T=3*h*V**2
+              v=(w+rp/(zp*V))/t**2
+              return CubicSpline(w,np.stack((v,c,d,-c*T,d*T,-T*P/(r*L*V**2*t)),axis=1))
+          seedfun=seed()
+          def mat(x):return csr_matrix(x)
+          def diag(x):return diags(x,format='csr')
+          def aperture(m,d):
+              q=(np.arange(2048)+.5)*np.pi/4096
+              k=2*np.arange(1,m+1)
+              W=np.sin(np.outer(q,k))/k
+              v=q+W@d
+              s=np.sin(v);c=np.cos(v)
+              return np.pi/2*np.mean(s-c),np.pi/2*np.mean((s+c)[:,None]*W,axis=0)
+          
+          class System:
+              def __init__(self,n,m,audit=False):
+                  self.n=n;self.m=m;self.aud=audit
+                  k=np.arange(1,m+1)*2
+                  self.x=x=np.linspace(0.,1.,(6 if audit else 2)*n+1)
+                  self.q=q=(np.arange((6 if audit else 2)*m+3)+(.2179 if audit else 0.))*np.pi/((6 if audit else 2)*m+3)
+                  z=np.linspace(0,1,n+1);knots=np.r_[np.zeros(3),z,np.ones(3)]
+                  nc=n+3;cols=3*m+3
+                  # independent parameters first in the interior, then waist and pole
+                  Y=np.zeros((nc*cols,(nc-2)*cols+2*m+4))
+                  self.fixed=np.zeros(nc*cols);self.fixed[2]=1.
+                  h=(nc-2)*cols
+                  Y[cols:-cols,:h]=np.eye(h)
+                  Y[1,h]=1
+                  self.ip=np.arange(m)+h+1+m
+                  for j in range(2*m):Y[3+j,h+1+j]=1.
+                  Y[-cols,-3]=1
+                  Y[-cols+1,-2]=Y[-cols+2,-2]=1
+                  Y[-cols+3,-1]=Y[-cols+3+2*m,-1]=1
+                  Y[-cols+3+m,-1]=-1
+                  self.rc=Y
+                  self.bsp=p=BSpline(knots,np.eye(nc),3)
+                  from scipy.sparse import kron
+                  cs=np.cos(q[:,None]*k);si=np.sin(q[:,None]*k)
+                  e=np.eye(cols)
+                  V,C,D=e[:3]
+                  cc=e[3:3+m];dd=e[3+m:3+2*m];bb=e[3+2*m:]
+                  def op(B,W):
+                      return kron(mat(B),mat(W),format='csr')@mat(Y)
+                  one=np.ones((len(q),1))
+                  self.av=op(p(x),one*V)
+                  self.dv=op(p(x,1),one*V)
+          
+                  self.u=op(p.antiderivative()(x),one*V)
+                  self.c=op(p(x),C+cs@cc)
+                  self.d=op(p(x),D+cs@dd)
+                  self.b=op(p(x),si@bb)
+                  self.dx=op(p(x,1),D+cs@dd);self.bx=op(p(x,1),si@bb)
+                  self.cq=op(p(x),-(si*k)@cc);self.bq=op(p(x),(cs*k)@bb)
+                  self.w=np.repeat(x,len(q))
+                  self.t=1-self.w**2
+                  self.df=np.repeat(p(x)[:,0],len(q))
+                  self.dxf=np.repeat(p(x,1)[:,0],len(q))
+                  if not audit:self.prepare()
+          
+              def prepare(self):
+                  # Two full meridians, integration in latitude angle by a panel Gauss rule
+                  n=2*self.n+4
+                  from scipy.special import roots_legendre
+                  a,b=roots_legendre(7)
+                  t=np.linspace(0,np.pi/2,n+1)
+                  width=t[1]
+                  x=np.sin((t[:-1,None]+(a+1)*width/2).ravel())
+                  self.weights=np.tile(b*width/2,n)
+                  self.K=csr_matrix(self.rc)
+                  self.axisN=n
+                  from scipy.sparse import kron
+                  V=np.eye(3*self.m+3)[0]
+                  self.hv=kron(mat(self.bsp.antiderivative()(x)),mat(V),format='csr')@self.K
+                  self.cs=[]
+                  # integrate c to all nodes, exact for samples of polynomials through degree 6
+                  from numpy.polynomial import Legendre
+                  Q=[]
+                  for j in range(7):
+                      F=Legendre.basis(j).integ()
+                      Q.append(F(a)-F(-1.))
+                  Z=np.array(Q).T@np.linalg.inv(np.polynomial.legendre.legvander(a,6))
+                  H=(np.kron(np.tril(np.ones((n,n)),-1),np.tile(b,(7,1)))+np.kron(np.eye(n),Z))*width/2
+                  for sg in (1,-1):
+                      P=np.eye(3*self.m+3)[1]
+                      P[3:3+self.m]=sg**np.arange(1,self.m+1)
+                      self.cs.append(mat(kron(mat(H@self.bsp(x)),mat(P),format='csr')@self.K))
+                  q=(np.arange(256)+.5)*np.pi/512
+                  k=2*np.arange(1,self.m+1)
+                  self.turn=q;self.sines=np.sin(np.outer(q,k))/k
+          
+              def axes(self,y,jac):
+                  t=self.turn+self.sines@y[self.ip]
+                  c,s=np.cos(t),np.sin(t)
+                  output=[];matrices=[]
+                  def az(z):
+                      return np.pi/2*z.mean(axis=0)
+                  lengths=[az(s),az(c)]
+                  ds=[az(c[:,None]*self.sines),az(-s[:,None]*self.sines)]
+                  heights=[];hs=[]
+                  w=self.weights*np.exp(self.hv@y)
+                  def mer(a):
+                      return a.reshape(-1,7).sum(axis=1).cumsum()
+                  def diff(M,H):
+                      return (H.T@M).T
+                  for i,op in enumerate(self.cs):
+                      eta=op@y
+                      h=-w*np.sin(eta);v=w*np.cos(eta)
+                      a=lengths[i]+mer(h);b=mer(v)
+                      radius=np.hypot(a,b)
+                      hot=radius>rcut
+                      output.append(np.r_[15*a[-1],3*(radius[hot]-rcut)])
+                      heights.append(b[-1])
+                      if jac:
+                          # Accumulate only endpoint/active rows
+                          pick=np.r_[self.axisN-1,np.flatnonzero(hot)]
+                          H=np.arange(len(eta))[None,:]<7*(pick[:,None]+1)
+                          A=diff(H*h,self.hv)-diff(H*v,op)
+                          A[:,self.ip]+=ds[i]
+                          B=diff(H*v,self.hv)+diff(H*h,op)
+                          hs.append(B[0])
+                          R=(a[hot,None]*A[1:]+b[hot,None]*B[1:])/radius[hot,None]
+                          matrices.append(mat(np.vstack((15*A[:1],3*R))))
+                  output.append([10*(heights[0]-heights[1])])
+                  if jac:matrices.append(mat(10*(hs[0]-hs[1])))
+                  return np.concatenate(output),matrices
+              def unpack(self,y,x):
+                  return self.bsp(x)@(self.rc@y+self.fixed).reshape(self.n+3,-1)
+              def initial(self,amp,f=None,y=None):
+                  x=np.linspace(0,1,341)
+                  H=np.zeros((len(x),3*self.m+3))
+                  if f is None:
+                      a=seedfun(x)
+                      H[:,:3]=a[:,:3]
+                      H[:,3::self.m]=amp*a[:,3:]
+                  else:
+                      c=f.unpack(y,x)
+                      H[:,:3]=c[:,:3]
+                      for j in range(3):
+                          l=3+j*self.m;t=3+j*f.m
+                          H[:,l:l+f.m]=c[:,t:t+f.m]
+                  res=np.linalg.lstsq(self.bsp(x),H,rcond=None)[0].ravel()
+                  return self.rc.T@(res-self.fixed)/np.sum(self.rc**2,0)
+          
+              def ev(self,y,gap,jac=False):
+                  w=self.w;t=self.t
+                  c=self.c@y;d=self.d@y+self.df;b=self.b@y
+                  v=self.av@y;u=self.u@y;p=t*v-w
+                  E=1+2*w*v-t*(self.dv@y)
+                  G=c*d-b*b-E
+                  D=t*(self.dx@y+self.dxf)-w*d-self.bq@y-p*c
+                  B=t*(self.bx@y)-w*b-self.cq@y+p*b
+                  k=a0=.5*(c+d)
+                  z=.5*(c-d);h=np.hypot(z,b)
+                  r=np.exp(-u)
+                  H=(abs(a0)+h)*r
+                  g,dg=aperture(self.m,y[self.ip])
+                  hot=H>target
+                  if self.aud:
+                      err=np.maximum.reduce([abs(G),abs(D),abs(B)])
+                      return dict(gap=g,C=H.max(),rmax=np.max(np.sqrt(t)/r),G=max(abs(G)),D=max(abs(D)),B=max(abs(B)),
+                              x=w[np.argmax(err)],q=self.q[np.argmax(err)%len(self.q)],
+                              dmin=d.min(),a2=y[self.ip[0]])
+                  vals,mats=self.axes(y,jac)
+                  val=np.r_[G,D,B,80*(g-gap),cw*(H[hot]-target),vals]
+                  if not jac:return val
+                  rows=[diag(c)@self.d+diag(d)@self.c-diag(2*b)@self.b-diag(2*w)@self.av+diag(t)@self.dv,
+                      diag(t)@self.dx-diag(w)@self.d-self.bq-diag(p)@self.c-diag(c*t)@self.av,
+                      diag(t)@self.bx+diag(p-w)@self.b-self.cq+diag(b*t)@self.av,
+                      csr_matrix((80*dg,(np.zeros(self.m,dtype=int),self.ip)),shape=(1,len(y)))]
+          
+                  if hot.any():
+                      a=np.sign(a0[hot]);b1=b[hot]/np.maximum(h[hot],1.e-14)
+                      z1=z[hot]/np.maximum(h[hot],1.e-14)
+                      cc=.5*(a+z1);dd=.5*(a-z1)
+                      Z=diag(cc)@self.c[hot]+diag(dd)@self.d[hot]+diag(b1)@self.b[hot]
+                      rows.append(cw*(diag(r[hot])@Z-diag(H[hot])@self.u[hot]))
+                  rows+=mats
+                  return val,vstack(rows,format='csr')
+          
+          def actual(f,y):
+              # Inward normal; arclength directions of increasing x and increasing q.
+              q=np.arange(128)*2*np.pi/128
+              mm=np.arange(1,f.m+1)*2
+              co=np.cos(np.outer(q,mm));si=np.sin(np.outer(q,mm))
+              T=q+si@(y[f.ip]/mm)
+              tau=np.exp(1j*T)*1j
+              k=np.fft.fftfreq(len(q))*len(q);k[0]=1.
+              pos=np.fft.ifft(np.fft.fft(tau)/(1j*k))
+              h=np.zeros((4,len(q),3))
+              h[0,:,0]=pos.real;h[0,:,1]=pos.imag
+              h[1,:,2]=1
+              h[2,:,0]=tau.real;h[2,:,1]=tau.imag
+              h[3]=np.cross(h[1],h[2])
+              def coef(w):
+                  return f.unpack(y,w)
+              ctrl=(f.rc@y+f.fixed).reshape(f.n+3,-1)
+              prim=f.bsp.antiderivative()
+              def rhs(a,h):
+                  w=np.sin(a);c=coef(w)
+                  X,U,V,N=h.reshape(4,len(q),3)
+                  e=np.exp(prim(w)@ctrl[:,0])
+                  L=(c[1]+co@c[3:3+f.m])[:,None]
+                  M=(si@c[3+2*f.m:])[:,None]
+                  return np.array((e*U,L*N,M*N,-L*U-M*V)).ravel()
+          
+              angles=np.linspace(0.,np.pi/2,181)
+              sol=solve_ivp(rhs,[0.,np.pi/2],h.ravel(),method='DOP853',t_eval=angles,rtol=3.e-10,atol=1.e-11,max_step=.018)
+              assert sol.success
+              X,U,V,N=sol.y.T.reshape(len(angles),4,len(q),3).transpose(1,0,2,3)
+              D=2*np.max(np.linalg.norm(X,axis=2))
+              tip=np.max(np.linalg.norm(X[-1]-X[-1].mean(0),axis=1))
+              k[0]=0;k[64]=0
+              v=np.fft.ifft(np.fft.fft(X,axis=1)*(1j*k[None,:,None]),axis=1).real
+              radius=np.cos(angles)*np.exp(prim(np.sin(angles))@ctrl[:,0])
+              diff=v-V*radius[:,None,None]
+              tilt=np.max(np.linalg.norm(diff,axis=2))
+              g0=np.sum(v[:-1]**2,axis=2)/radius[:-1,None]**2-1
+              g1=np.sum(v[:-1]*U[:-1],axis=2)/radius[:-1,None]
+              g=.5*abs(g0)+np.hypot(.5*g0,g1)
+              gap=abs(X[0,0,0]-X[0,32,1])
+              return dict(diam=D,material=gap/D,tip=tip,tilt=tilt,gram=g.max(),band=g[:150].max(),dy=gap)
+          
+          cw=[.09,.015,.05,.06,.02,.08][word]
+          target=[3.04,3.06,3.15,3.28,3.38,3.52][word]
+          rcut=[1.602,1.602,1.562,1.505,1.447,1.392][word]
+          stages=[(21,5),(25,6),(24,7),(25,6),(22,7),(21,6)]
+          gaps=[.09,.165,.24,.305,.365,.42,.48,.53,2*rcut*.203]
+          rows=[];states={}
+          old=None
+          for i,gap in enumerate(gaps):
+              for j,(n,m) in enumerate([stages[word]]+([(36,9),(52,13)] if i==len(gaps)-1 else [])):
+                  f=System(n,m)
+                  if old is None:
+                      y=f.initial(.5*gap)
+                      v,J=f.ev(y,gap,True);t=np.random.default_rng(627).normal(size=len(y))
+                      t/=np.linalg.norm(t)
+                      err=max(abs((f.ev(y+t*2e-7,gap)-f.ev(y-t*2e-7,gap))/4e-7-J@t))
+                      print('CHECK',err,max(abs(v)),flush=True)
+                      assert err<1.e-5
+                  elif j>0:y=f.initial(gap,old,y)
+                  mu=1.e-5
+                  for it in range([39,42,30][j]):
+                      v,J=f.ev(y,gap,True)
+                      M=(J.T@J).tocsc();d=M.diagonal().clip(1.e-7);h=J.T@v;s=v@v
+                      if s<1.e-21:break
+                      for trial in range(14):
+                          t=spsolve(M+diags(mu*d,format='csc'),-h)
+                          a0=f.ev(y+t,gap)
+                          if a0@a0<s:
+                              mu=max(mu*.3,2e-13)
+                              y=y+t;break
+                          mu*=7.
+                      else:break
+                      if s-a0@a0<s*1.e-10:break
+                  old=f
+                  out=System(n,m,True).ev(y,gap)
+                  row=dict(goal=gap,n=n,m=m,it=it,res=s,**out,**actual(f,y))
+                  rows.append(row);states['s%d_%d'%(i,j)]=y
+                  print('AXIS',json.dumps(row),flush=True)
+                  Path('axes.json').write_text(json.dumps(rows))
+                  np.savez_compressed('axes.npz',**states)
+          for name in ('axes.json','axes.npz'):
+              data=Path(name).read_bytes();print('DIGEST',name,len(data),hashlib.sha256(data).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-dual-axis-polar-control-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
