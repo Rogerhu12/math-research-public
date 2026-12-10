@@ -66,12 +66,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-four-hundred-second-supplement-signed-fourth-power-moments-and-exact-euler-corrections.md)：四行整根共用一个单位标尺，真测度仅支撑四次幂。单位部分在步长 $(p-1)/4$ 插值，有精确同号欧拉修正，参照为单位；原两行阶恰读通常主部。
 
+## R403：真分歧高权群保留原 Kummer 全阶
+
+[全证](results/R57-four-hundred-third-supplement-primitive-ramified-specializations-recover-the-original-kummer-groups.md)：R400 各中心特化的 Bloch–Kato 群在同余深度内恰为原 Selmer 群。参照群全零；沿深度 h 充分大时目标高权群有限，恰有 $2+c_d(p)$ 个长度至少 h 的初等因子。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：研究带号四次幂支撑的跨素数强迫整除与高权有限群的原层控制。
+下一步：比较全部高权群的不变因子，找跨素数的上界；带号矩的全局整除。
 
-最近读点：ec31f43ad787f5848313e0111a3d46d42a29a473
+最近读点：f151fa4d3fbccab78f6e558c7e086a2ffa6d6283

@@ -65,3 +65,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.401.** [Fixed unary theta series for the two original signed integer roots](results/R57-four-hundred-first-supplement-fixed-unary-theta-series-for-the-two-original-signed-integer-roots.md). Exact real rank-one factorization at 73 and 137 gives fixed signed unary theta series for both original integer roots, including all normalization constants.
 
 - **R57.402.** [Signed fourth-power moments and exact Euler corrections](results/R57-four-hundred-second-supplement-signed-fourth-power-moments-and-exact-euler-corrections.md). One common period, integral fourth-power support and the signed Euler identity at all weights identify the original order at split primes.
+
+- **R57.403.** [Primitive ramified specializations recover the original Kummer groups](results/R57-four-hundred-third-supplement-primitive-ramified-specializations-recover-the-original-kummer-groups.md). The actual ramified Bloch–Kato conditions coincide at every congruence depth; the eventually finite groups retain the elementary divisors of the original Selmer groups.
