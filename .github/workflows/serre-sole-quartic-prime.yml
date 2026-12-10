@@ -1,0 +1,35 @@
+name: Serre sole quartic witnesses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-sole-quartic-prime.yml'
+      - 'topics/serre-uniformity/scripts/serre-sole-quartic-prime.cpp'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/scripts/serre-sole-quartic-prime.cpp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Check every candidate by an inert prime or trial division
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/serre-uniformity/scripts/serre-sole-quartic-prime.cpp
+          sha256sum "$src"
+          g++ -O2 -std=c++17 -Wall -Wextra "$src" -o "$RUNNER_TEMP/check"
+          set +e
+          "$RUNNER_TEMP/check" > "$RUNNER_TEMP/serre-output.txt"
+          status=$?
+          set -e
+          cat "$RUNNER_TEMP/serre-output.txt"
+          sha256sum "$RUNNER_TEMP/serre-output.txt"
+          grep '^TOTAL e=' "$RUNNER_TEMP/serre-output.txt"
+          exit "$status"

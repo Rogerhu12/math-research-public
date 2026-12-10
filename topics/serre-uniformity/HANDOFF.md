@@ -17,3 +17,28 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:35:20.675730+00:00 完成；已读 origin/main=b111b4694ac42651fe1f9cc1c0886a8e599709de，根与本课题 README blob 核对无变。
+
+2026-12-10 10:36:43 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-sole-quartic-prime.yml 和 scripts/serre-sole-quartic-prime.cpp，公开 Actions 检验 V=p、M 商域的真实 θ，p≡11 mod12、37<p≤10^9、e=2,3；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T10:35:20.675730+00:00已读b111b4694ac42651fe1f9cc1c0886a8e599709de，私2026-12-10T10:33:08Z已读4a8f15227983877b14505e7a8422476e6e66a648；三个 README 未变；QUEUE 已核；旧 Gaussian 计算不重跑。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:37:06.389104+00:00 完成；已读 origin/main=35c5e21ad0fa2f9312e0107e7c555c86c53f3042，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=cc064f887af9b3d3f987ffba7b51d75fa5677efd，时间 2026-12-10T10:37:33.674978+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=baf40f5f3f2d723d38f0642a2a2af9d17fb21d41，时间 2026-12-10T10:37:55.079341+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=0a4f8e762a0f07f5cfdeeea6217ec8c5e9d55f67，时间 2026-12-10T10:38:19.244131+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=d8f54920dc525b4c357768edd588c8346c409475，时间 2026-12-10T10:38:40.748664+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=83a4579c08ffe81b378f83abff6f59ffa777d69e，时间 2026-12-10T10:39:01.042689+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=fe839da06b2b2666ef5695054e5434acdfbc49ff，时间 2026-12-10T10:39:22.690922+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=2ec7ce735f7272c224c74ec0f1ac7f51fb972e78，时间 2026-12-10T10:39:42.145718+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=026c3136555060be6c4ae58927799ee4c8736145，时间 2026-12-10T10:40:11.450087+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=158850435dc648957cbf338cc1a2d4e2649b195c，时间 2026-12-10T10:40:34.071829+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=6c37e27b0eb49b6a94e29473f04b8b20164f7c93，时间 2026-12-10T10:40:50.048572+00:00，两 README 无变。

@@ -8,3 +8,8 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:34:23.895053+00:00已读c66f4b7f6de2fdf6618539a7cf91f6daea27a0d9；run48414366706/job149081234732私库actual git pull --rebase：2026-12-10T10:33:08Z已读4a8f15227983877b14505e7a8422476e6e66a648；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:35:20.675730+00:00 完成；已读 origin/main=b111b4694ac42651fe1f9cc1c0886a8e599709de，根与本课题 README blob 核对无变。
+
+2026-12-10 10:36:43 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-sole-quartic-prime.yml 和 scripts/serre-sole-quartic-prime.cpp，公开 Actions 检验 V=p、M 商域的真实 θ，p≡11 mod12、37<p≤10^9、e=2,3；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T10:35:20.675730+00:00已读b111b4694ac42651fe1f9cc1c0886a8e599709de，私2026-12-10T10:33:08Z已读4a8f15227983877b14505e7a8422476e6e66a648；三个 README 未变；QUEUE 已核；旧 Gaussian 计算不重跑。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:37:06.389104+00:00 完成；已读 origin/main=35c5e21ad0fa2f9312e0107e7c555c86c53f3042，根与本课题 README blob 核对无变。
