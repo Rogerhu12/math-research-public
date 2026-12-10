@@ -1,0 +1,24 @@
+# One global rotation gives exact metric rows and sufficient focal and chord rows
+
+Let $F$ be a space immersion of a material surface, let $V$ be a three-component material field, and put $Y_R=F+RV$, using one rotation $R\in SO(3)$ on the entire surface. Fix a positive tensor $g$. For any material direction $v$ with $g(v,v)=1$, write $a=dF(v)$ and $b=dV(v)$. The two signed contributions to the relative Gram error are
+$$
+\pm\bigl(|a|^2+|b|^2+2a\cdot Rb-1\bigr).
+$$
+Both are affine functions of $R$. Taking the maximum over points, directions and signs gives the true full spectral error for this orientation. This includes the quadratic metric contribution of the installed field at its actual finite amplitude.
+
+Every affine scalar in $R$ has the form $q^TCq$ for a unit quaternion $q$ and a symmetric real $4\times4$ matrix $C$. For example, its diagonal entries are evaluations at the four standard unit quaternions. Its off-diagonal $(i,j)$ entry is the evaluation at $(e_i+e_j)/\sqrt2$ minus half the sum of the two diagonal entries. For any finite collection of spectral rows $C_i$ and nonnegative weights of sum one,
+$$
+\inf_{|q|=1}\max_i q^TC_iq \;\ge\;
+\lambda_{\min}\Bigl(\sum_i w_i C_i\Bigr).
+$$
+Every actual quaternion yields the opposite, feasible side of this finite minimax problem. The convex relaxation replaces $qq^T$ by a positive matrix of trace one. A rank-one solution gives a real proper rotation, and a strict relaxation gap may remain otherwise. The lower bound on a subset of the rows is also a lower bound on the full spectral optimum. A finite upper price still requires evaluation on the complete intended domain.
+
+There is compatible finite-amplitude geometry in the same variables. The raw normal $N_R=(F_1+RV_1)\times(F_2+RV_2)$ is affine in $R$, since the two-rotation term is $R(V_1\times V_2)$. For any three pairs of vectors $(a_i,b_i)$ the determinant with columns $a_i+Rb_i$ is affine on $SO(3)$. The zero- and three-rotation terms are constant, and cyclically permuting the triple product moves any two-rotation term into $a_i\cdot R(b_j\times b_k)$. In particular $N_R\cdot Y_{vv}$ and $N_R\cdot (Y_R(p')-Y_R(p))$ are affine, even when $p'$ is far from $p$.
+
+At a fixed actual contact choose a unit reference normal $n$ and positive constants $a_0,b_0$. Put $A(R)=n\cdot N_R$. For a focal direction take $B(R)=|dY_R(v)|^2$ and $C(R)=rN_R\cdot Y_{vv}$. For a directed chord $d=Y_R(p')-Y_R(p)$ take $B(R)=|d|^2$ and $C(R)=2rN_R\cdot d$. In both cases the following four affine inequalities are sufficient:
+$$
+ A\ge a_0,\quad B\ge b_0,\quad
+ a_0B+b_0A-a_0b_0\ge C,\quad
+ a_0B+b_0A-a_0b_0\ge -C.
+$$
+Indeed $|N_R|B\ge AB\ge a_0B+b_0A-a_0b_0$ follows from $(A-a_0)(B-b_0)\ge0$. These inequalities retain correlation of the true tangent and normal changes. They enforce the two signed focal or rolling-ball tests at the specified contact. They are available for a fixed phase even when $V$ itself depends on time. A full moving family additionally needs an actual continuous rotation path, its complete metric, and all physical geometric and endpoint tests.

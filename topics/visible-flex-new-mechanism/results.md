@@ -571,3 +571,5 @@
 - [All-sign normal balls on the full macro waist collars](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md). For initial world 114 the literal fixed $y\le2^{-25}$ collars and the whole cylinder have mutual normal radius $.20835>D_0/10$, relative Gram below $1.934\cdot10^{-16}$, and the macroscopically moving rim for all $t\in[0,1]$. Contacts with the remaining caps are open. Run 48474905203.
 
 - [Equality of the true initial diameter for all five material disks](results/R940-the-five-complete-material-supports-miss-every-diametral-endpoint-and-preserve-the-exact-initial-diameter.md). 48474922110 covers 6,244 leaves and certifies all $17^5$ independent choices.
+
+- [The full Gram peak and finite focal or chord contacts under one real rotation](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md). The two spectral signs are quaternion quadratic forms. Triple-product expansion supplies affine sufficient rows for the true finite-amplitude geometry.
