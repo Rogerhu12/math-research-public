@@ -66,6 +66,10 @@ R488–490：双退化映射和菱形覆盖的算术杯积在 q 处分歧原始�
 
 [全证](results/R57-497.md)。同一亏格二曲线上两个对角截面的除子都是 −32 倍的 t=−1 分支点。以同一个二阶局部函数归一后，在 t=13/5 的值都处处紧。与非对角项合用得到整张通常几何矩阵。
 
+## R498 — 同一个穿孔曲线的二步基本群同时读出对称与伴随分量
+
+[全证](results/R57-498.md)。用 h 的相容奇次根定义有理基点。二步中心恰为三个 Tate 坐标与一个对称平方。前三个给原高度全矩阵，后者给独立的单次 Frobenius 读数，填回穿孔恰好杀掉迹方向。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -74,6 +78,6 @@ R488–490：双退化映射和菱形覆盖的算术杯积在 q 处分歧原始�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：把三个方向组织到同一个带切向基点的路径对象，比较不同标记和解析读数。
+下一步：比较两个分支点间的函数及其在 3 的分歧，寻找跨素数的算术约束。
 
-最近读点：568b913ec93ba72f47d9ebdfde74adcdf4c8a333
+最近读点：aec89f54754b33b64cdf6aac8da6266e4af3773c
