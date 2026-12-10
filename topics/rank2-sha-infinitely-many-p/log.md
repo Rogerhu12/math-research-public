@@ -481,3 +481,5 @@
 2026-12-10 14:02:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1608补证：The full Cartier test on a fixed hyperelliptic curve。全部原残值等价于固定超椭圆曲线的真实全Cartier像非零；输入微分仍随素数改变。
 
 2026-12-10 14:03:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1610。以原椭圆对数七次根作参数，同一固定周期比组合的全公分母和每块首精度均已精确确定；指定末位仍须证明。
+
+2026-12-10 14:13:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1608补证：Two Kummer functions on the original Shimura curve。普通处真实Igusa类与目标椭圆函数给原曲线上的有理Cartier读数。

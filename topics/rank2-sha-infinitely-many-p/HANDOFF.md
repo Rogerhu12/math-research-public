@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：55479581505aeca69893c4f76f9df25008e8060f
+最近读过的提交：64502ddfa014572e6548aa8289426aa995632043
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -104,3 +104,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1610：The seventh-root period and every leading denominator block
 
 以原椭圆对数七次根作参数，同一固定周期比组合的全公分母和每块首精度均已精确确定；指定末位仍须证明。[完整证明](results/R1610-the-seventh-root-period-and-every-leading-denominator-block.md)。
+
+### R1608补证：Two Kummer functions on the original Shimura curve
+
+普通处真实Igusa类与目标椭圆函数给原曲线上的有理Cartier读数。[完整证明](results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md)。
