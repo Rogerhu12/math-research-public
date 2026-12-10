@@ -12,6 +12,8 @@ from protect_tensor_peaks_and_move_actual_marked_periods import (
 from joint_true_first_metric import R as old_radius, CENTERS as old_centers, gram, material_tangents
 from true_fixed_tensor_on_compact_contact_material_charts import required_marks, d2
 from fractions import Fraction
+from common_global_load_rotation import FourierField
+from integrable_rotating_cylinder_world import RotationTable, quaternion_matrix
 
 
 def pullback_six(Y, chart):
@@ -59,7 +61,25 @@ def inherited(p):
         second_error = min(audit(4e-6),audit(8e-7))
         if second_error > 5e-4:raise ArithmeticError(('registered second-jet audit',second_error))
         B.jets = registered
-    B.endpoint = dict(B.endpoint, image=record['terminal_image'][i])
+    bounds=json.loads((p/'sharp_true_initial_diameters_and_the_previously_unreached_geometry_of_two_saved_global_world_fields.json').read_text())
+    states=bounds['states'];data=np.load(p/'true_global_common_field_coefficients_and_whole_stress_rotation_paths.npz')
+    if (bounds['prior']['run']!=48478340663 or bounds['prior']['sha256']!='8973f4e90eb4df330d5fc1f3cf5a433381b953d43cf148fd603d6cb1705516c7'
+            or states['11']['old_diameter_cap']!=B.endpoint['initial_diameter']
+            or not states['13']['passed_all_four_on_original_complete_sample']
+            or states['13']['new_times_tested']!=537 or data['choices'][11,0]!=data['choices'][13,0]):
+        raise ArithmeticError('wrong global Fourier pair or diameter certificate')
+    B.cap=arb(states['11']['new_diameter_cap']).upper()
+    B.endpoint=dict(B.endpoint,initial_diameter=states['11']['new_diameter_cap'],signed=states['11']['signed'],image=record['terminal_image'][i])
+    field=FourierField();dc=data['ticks'][13]-data['ticks'][11];diff=dc/DEN
+    if not np.array_equal(data['waves'],field.waves):raise ArithmeticError('Fourier gauge')
+    quat=data['quaternion_ticks'][int(data['choices'][11,0])]
+    rot=RotationTable(data['orientation_knots'],np.stack([quaternion_matrix(v) for v in quat]));rot.q=quat.copy()
+    B.global_change=lambda t,q:(field.jets(q)@diff)@rot.at(t).T
+    bound=arb(0)
+    for v,row in zip(np.repeat(field.waves,2,axis=0),dc):
+        k=int(v@v)
+        bound+=sum((arb(int(a))/DEN)**2 for a in row).sqrt()/(2*arb.pi()*arb(k).sqrt()*(1+arb(3)*k/40))
+    B.global_terminal_bound=bound.upper()
     return B, saved, record, i, [cache_error,tangent_error,second_error]
 
 
@@ -80,47 +100,54 @@ def eigen_cones(U, D):
 
 
 def solve_knot(B,t,centers,radius,blocked,q,b,H,hq,hb,hgrid,H0,A0,gq,gb):
-    n=len(centers); nvar=3*n
-    if t==0:return np.zeros((n,3)),[0.,0.,0,0,0.]
+    n=len(centers); nvar=3*n+1
+    if t==0:return np.zeros((n,3)),0.,[0.,0.,0,0,0.]
     Y=B.jets(t,q); L=np.linalg.inv(np.linalg.cholesky(H)); U=L@Y[:,1:3]; E=L@b[:,1:3]
-    axes=np.tile(np.eye(3),(n,1))
-    P,area,J=harmonic(B.jets(t,hq),np.repeat(hb,3,axis=2),axes,hgrid)
+    Z=L@B.global_change(t,q)[:,1:3];axes=np.tile(np.eye(3),(n+1,1))
+    hbank=np.concatenate((np.repeat(hb,3,axis=2),B.global_change(t,hq)),axis=2)
+    P,area,Jall=harmonic(B.jets(t,hq),hbank,axes,hgrid)
+    J=np.column_stack((Jall[:,:-3],Jall[:,-3:].sum(axis=1)))
     target=np.r_[contraction(P,H0),np.log(A0/area)]
-    geom,G=signed_rows(B.jets(t,gq),np.repeat(gb,3,axis=2),axes,B.g['fun'],float(B.cap)/10,120)
-    scales=np.full(nvar,.005)
-    if t==1:scales[np.repeat(blocked,3)]=0.
+    gbank=np.concatenate((np.repeat(gb,3,axis=2),B.global_change(t,gq)),axis=2)
+    geom,Gall=signed_rows(B.jets(t,gq),gbank,axes,B.g['fun'],float(B.cap)/10,120)
+    G=np.column_stack((Gall[:,:-3],Gall[:,-3:].sum(axis=1)))
+    scales=np.r_[np.full(3*n,.005),1.]
+    if t==1:scales[:-1][np.repeat(blocked,3)]=0.
     baselines, _ = eigen_cones(U, np.zeros_like(U)); orig=baselines.max()
     # q = physical control, rho = upper bound for both spectral defects, z = common fraction of the H and area step.
     shape_rows=np.column_stack((G*scales,np.zeros((len(G),2))))
     eq=np.column_stack((J*scales,np.zeros(3),-target))
     rhs=np.maximum(.9994, geom+2e-8)-geom
     rows=[shape_rows];bounds=[rhs];x=np.zeros(nvar);pred=orig;best=(orig,0.,x.copy(),0);loops=0
-    bound=[(-1.,1.)]*nvar+[(0.,orig+1e-7),(0.,.8)]
+    bound=[(-1.,1.)]*(nvar-1)+[(0.,1.),(0.,orig+1e-7),(0.,.8)]
+    def delta(x):return E@(x[:-1]*scales[:-1]).reshape(n,3)+x[-1]*Z
     for loops in range(7):
-        c=(x*scales).reshape(n,3);D=E@c
+        D=delta(x)
         values,vec=eigen_cones(U,D)
         ids=np.argsort(values.ravel())[-72:];p,sg=np.unravel_index(ids,values.shape)
         v=vec[p,sg]
         f,k=cone_values(U[p],D[p],v,sg)
-        j=(2*np.einsum('pi,pij->pj',v,E[p])[:,:,None]*k[:,None,:]).reshape(len(p),-1)*scales
+        cj=(2*np.einsum('pi,pij->pj',v,E[p])[:,:,None]*k[:,None,:]).reshape(len(p),-1)
+        zj=2*(np.einsum('pi,pij->pj',v,Z[p])*k).sum(axis=1)
+        j=np.column_stack((cj,zj))*scales
         rows.append(np.column_stack((j,-np.ones(len(j)),np.zeros(len(j)))))
         bounds.append(j@x-f)
         lp=linprog(np.r_[np.zeros(nvar),1.,-.009],A_ub=np.vstack(rows),b_ub=np.concatenate(bounds),
                    A_eq=eq,b_eq=np.zeros(3),bounds=bound,method='highs')
         if not lp.success:break
         x=lp.x[:nvar];pred=lp.x[-2];progress=lp.x[-1]
-        measured=eigen_cones(U,E@(x*scales).reshape(n,3))[0].max()
+        measured=eigen_cones(U,delta(x))[0].max()
         if measured-.009*progress < best[0]-.009*best[1]:
             best=(measured,progress,x.copy(),loops+1)
         if measured<=pred+1e-6:break
-    return (best[2]*scales).reshape(n,3),[orig,best[0],best[1],loops+1,best[3]]
+    return (best[2][:-1]*scales[:-1]).reshape(n,3),best[2][-1],[orig,best[0],best[1],loops+1,best[3]]
 
-def prices(B,points_,times,centers,radius,clock,wi,gains):
+def prices(B,points_,times,centers,radius,clock,wi,gi,gains):
     phi=jets(points_,centers,radius)
     H=gram(B.jets(0.,points_)[:,1:3]);old=B.oldref.at(points_)
     peaks=np.zeros((len(gains),2));other=np.zeros_like(peaks);where=np.zeros((len(gains),2,3))
     for t in times:
-        base=B.jets(t,points_)[:,1:3];delta=phi[:,1:3]@curve(wi,t,clock)
+        base=B.jets(t,points_)[:,1:3];delta=phi[:,1:3]@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,points_)[:,1:3]
         for a,g in enumerate(gains):
             T=base+g*delta; z=spectrum(T,H)[0];other[a]=np.maximum(other[a],spectrum(T,old)[0].max(axis=0))
             for k in range(2):
@@ -143,23 +170,23 @@ def main():
     H=gram(B.jets(0.,q)[:,1:3]);P0=Periods(B.jets(0.,hq)[:,1:3].reshape(*hgrid,2,3))
     c0=sorted(set(B.ts[::9])|set(active[:,0])|set(B.ts[[0,1,2,3,23,77,139,140,144,164,168,191,192,193,194,195,291,327,-1]]))
     clock=np.unique(np.r_[c0,(np.arange(29)+.751)/29])
-    wire=[];stats=[]
+    wire=[];gamma=[];stats=[]
     for t in clock:
-        v,diagnosis=solve_knot(B,t,centers,radius,blocked,q,b,H,hq,hb,hgrid,P0.H,P0.density.mean(),gq,gb)
-        wire.append(np.rint(DEN*v).astype(np.int64));stats.append(diagnosis)
-    wi=np.asarray(wire)
-    if wi[0].any() or wi[-1,blocked].any():
+        v,a,diagnosis=solve_knot(B,t,centers,radius,blocked,q,b,H,hq,hb,hgrid,P0.H,P0.density.mean(),gq,gb)
+        wire.append(np.rint(DEN*v).astype(np.int64));gamma.append(int(np.rint(DEN*a)));stats.append(diagnosis)
+    wi,gi=np.asarray(wire),np.asarray(gamma,np.int64)
+    if wi[0].any() or wi[-1,blocked].any() or gi[0] or gi.min()<0 or gi.max()>DEN:
         raise ArithmeticError('initial tensor or endpoint labels moved')
     np.savez_compressed(o/'finite_world_cone_controls_relative_to_the_fixed_first_metric.npz',clock=clock,ticks=wi,centers=centers,
-                        radius=radius,denominator=DEN,registered_prefix=incoming,blocked=blocked)
+                        radius=radius,denominator=DEN,registered_prefix=incoming,blocked=blocked,global_gain=gi)
     gains=[0.,1.,.5,.25,.125,.0625];working_times=np.unique(np.r_[clock,B.ts[::4],(np.arange(77)+.241)/77])
-    work,work_old,where=prices(B,q,working_times,centers,radius,clock,wi,gains)
+    work,work_old,where=prices(B,q,working_times,centers,radius,clock,wi,gi,gains)
     possible=[0]+[i for i in range(1,len(gains)) if work[i].max()<work[0].max()-1e-8]
     ht=np.unique(np.r_[saved['period_times'],clock,(np.arange(47)+.327)/47])
     g=(47,53);hq=points(g);hb=jets(hq,centers,radius);P0=Periods(B.jets(0.,hq)[:,1:3].reshape(*g,2,3))
     HH=[];area=[]
     for t in ht:
-        F=B.jets(t,hq)[:,1:3];d=hb[:,1:3]@curve(wi,t,clock)
+        F=B.jets(t,hq)[:,1:3];d=hb[:,1:3]@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,hq)[:,1:3]
         pset=[Periods((F+gains[i]*d).reshape(*g,2,3)) for i in possible]
         HH.append([u.H for u in pset]);area.append([u.density.mean() for u in pset])
     HH=np.asarray(HH);area=np.asarray(area)
@@ -167,14 +194,14 @@ def main():
     eligible=[i for i in possible if harmonics[str(i)][0]<=harmonics['0'][0]+2e-8]
     qq=unique_rows(np.vstack((q,saved['material_sites'],points((61,67),.371))))
     tt=np.unique(np.r_[saved['reference_times'],clock,(np.arange(97)+.853)/97])
-    peaks,old,at=prices(B,qq,tt,centers,radius,clock,wi,[gains[i] for i in eligible])
+    peaks,old,at=prices(B,qq,tt,centers,radius,clock,wi,gi,[gains[i] for i in eligible])
     ids=[i for j,i in enumerate(eligible) if i and peaks[j].max()<peaks[0].max()-1e-8]
     geo=unique_rows(np.vstack((gq,points((57,65),.391),sample_disks(B.patches,43))));bg=jets(geo,centers,radius)
     gs=np.unique(np.r_[B.ts,ht,(np.arange(79)+.352)/79])
     costs={i:np.zeros(4) for i in [0,*ids]};failed={};worst={i:np.zeros((4,3)) for i in costs}
     if ids:
         for t in gs:
-            F=B.jets(t,geo);d=bg@curve(wi,t,clock)
+            F=B.jets(t,geo);d=bg@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,geo)
             for i in costs:
                 if i in failed:continue
                 try:
@@ -186,12 +213,14 @@ def main():
                     j=int(vals[:,k].argmax())
                     if vals[j,k]>costs[i][k]:costs[i][k]=vals[j,k];worst[i][k]=[t,*geo[j]]
                 if costs[i].max()>=1:failed[i]=[float(t),float(costs[i].max())]
-    terminal=terminal_budget(wi[-1],centers,radius)
+    global_loss=(arb(int(gi[-1]))/DEN)*B.global_terminal_bound
+    terminal=terminal_budget(wi[-1],centers,radius)+global_loss
+    signed=[[str((arb(v).lower()-h*global_loss/B.cap).lower()) for v in B.endpoint['signed']] for h in gains]
     image=[str((arb(B.endpoint['image'])-g*terminal).lower()) for g in gains]
-    final=[i for i in ids if i not in failed and costs[i].max()<1 and arb(image[i])>0]
+    final=[i for i in ids if i not in failed and costs[i].max()<1 and arb(image[i])>0 and min(map(arb,signed[i]))>arb(3)/10]
     selected=min(final,key=lambda i:peaks[eligible.index(i)].max()) if final else 0
     answer=dict(origin=B.bound,initial_world=11,incoming_registration=incoming,old_product=B.oldref.sha,
-        unchanged_Dcap=str(B.cap),unchanged_signed=B.endpoint['signed'],world_image_bounds=image,cache_audit=cache_error,
+        unchanged_Dcap=str(B.cap),signed_bounds=signed,world_image_bounds=image,global_coefficient_range=[int(gi.min()),int(gi.max())],global_terminal_loss=str(global_loss),cache_audit=cache_error,
         control_shape=list(wi.shape),contacts_per_exchange=72,exchange_knot_diagnostics=stats,working=[len(working_times),len(q)],
         gains=gains,working_peaks=work.tolist(),working_old_product=work_old.tolist(),period_times=len(ht),period_and_area=harmonics,
         independently_measured=eligible,independent_grid=[len(tt),len(qq)],fixed_initial_metric_peak=peaks.tolist(),
