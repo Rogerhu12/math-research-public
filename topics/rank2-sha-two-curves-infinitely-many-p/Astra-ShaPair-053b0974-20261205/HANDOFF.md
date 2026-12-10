@@ -38,20 +38,26 @@ fine0不等于usual0。若中心仍零，BT converse给非零usual双对偶类�
 
 R276 main 2bcaffad81cd3eceec2381b0812782acca96bac9，#85/7570880144。root本批另亲核IP arXiv math/0411496 Th4.5，未把其global §5的rankzero假设套原rank2。公开source85 named-path增量见 notes/source85-named-public-increments.md；并非截断compare的全仓库审计。
 
+## R278：原ordinary点的p曲率与稀疏矩边界
+
+[完整证明](results/R57-two-hundred-seventy-eighth-supplement-tame-moments-and-the-actual-ordinary-curvature.md)。原Katz Serre–Tate frame中D=(1+U)∂_U，D^[p]=D，∇_D²ω=0，故ψ_p(D)ω=−η≠0。原一条tame分支的n!c双零估值不能推出全连接p曲率零。真Gaussian有限差分map有相同稀疏估值但旧5因子改变；另给保全部old local tests非零的rank≥4曲线330881，四历史有理点和平方类全部列出。不复跑旧数值，不将这两scope tests当原rank2的反证或解答。
+
+R277 main e80d9e4dbb9e66be31bd426b827616447ec50830，#85/7570939688。继续利用原rank恰2或真正whole独立上界；same-η双trace和惰p pure-weight-p完整稿已读，逐条登记中。
+
 ## 真实同步、规则及操作边界
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public Actions actual read: aa37dd7c970a36cb1ef25ebd519eea5383dd54bc，2026-12-09 23:38:41 UTC
-- private_read_commit: d598de84c4b7fc3a3cf82234ba425ee15f7ebda4
-- private_pull_observed_utc: 2026-12-09 23:41:39 UTC
+- public Actions actual read: 2e6a8e9432f760d0f59f31baefc76d4e31d92b04，2026-12-10 00:44:29 UTC
+- private_read_commit: 83e35feff6223a0a8795d4e41c86020029e11203
+- private_pull_observed_utc: 2026-12-10 00:47:28 UTC
 - native_public_read_commit: 871ffa32ba6ff78a45c9cc966184f411ad9890e5
 - native_public_pull_observed_utc: 2026-12-10 00:07:41 UTC
 
 Source84 run48432196844/job148761482020双actual成功、7377字符全日志读、三规则同；新9e41b6c2 H/log/R1已全读；母R1562五补证/R1563 global全读、root读完整短审计。private两变H/log和继承摘要已读，QUEUE/Route同；新增详细私有审计仅本地，公开仅状态/head/time。
 
-Source85 run48442200204进行中，完整成功日志尚未取得。private上一hour为00:41:39：共享主限额403和native重断使触发迟至00:42:54发布；不冒按时成功。00:39:11同ref退避重试恢复；275首次CAS因main前进失败，重读规则/本会文件后以ca46b7ad为base正常expected-head发布。API读不作pull，规则变化须立即读差异。
+Source85 run48442200204/job148796537484双actual成功，root完整7377字符/7379B日志已读，三规则同/clean。两读点见上；private下次hour为01:47:28 UTC。上次00:41:39期限因共享403/native重断迟至00:47:28完成，如实记延迟。公topic111→113仅本会/9e/21ca变，两peer H/log已全读，R1依已读范围引用；私22目录只两会变，新H/log增量已读，其余新全文未冒全审，详细审计仅local。00:39:11同ref退避重试恢复；275首次CAS因main前进失败，重读规则/本会文件后以ca46b7ad为base正常expected-head发布。API读不作pull，规则变化须立即读差异。
 
 R274数学f67a7b76c28dc323c3ed64b3e26bac0edca2d9b6、pusha8241180383c721f74102e62b0f9f1fe2b3a2b19/#85-7570162691。其后host offline，原RAM active消失；recovery85是stale8a clone，须保checkpoint并从current origin/main另开branch。00:35再次offline，按根8/17完整小UTF8 API续交。R275全文raw34772B/SHA7924230b...已逐字复核，R276 raw32492B/SHAcb318e5f...也逐字复核，未从摘要补写证明。
 

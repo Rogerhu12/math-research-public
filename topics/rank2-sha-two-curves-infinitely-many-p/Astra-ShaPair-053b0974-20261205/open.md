@@ -58,6 +58,9 @@ R276校准实际signed A投影为非零donor因子乘原Kato类，原底胚阶e�
 
 R277由四已知MW点为每p,h选同两个有向素数，把两原Sha[p^h]各自同构到真正trace-zero u-Selmer；另一个已证rankzero cyclotomic window的Sha[u]斜率精确3/2+原corank，保全usual局部trace缺陷。该斜率没有独立upper，不能由每个receiver整个Sha有限推原群有限，也不能把同构误作已除掉whole excess。
 
+
+R278原ordinary点的Gauss–Manin p曲率已直接算为非零；tame稀疏矩双零估值不等于全连接p曲率零。旧5因子map例与保非零old-tests的rank≥4真曲线例各有明确scope，均不排利用原rank恰2的新论证。仍需原指定两wild/留数系数的横向控制。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

@@ -80,3 +80,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R277两共同有限位选取、原全p^h receiver同构及真rankzero cyclotomic window完整登记。
   保留完整local trace与MW localization index，新Sha[u]斜率精确3/2+原whole corank，未有独立upper。
   R276 main2bcaffad/#85-7570880144；九prefix issue增量与新21ca H/log已读，source85 actual仍进行中；继续原目标。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R278原ordinary点真p曲率非零及两稀疏矩scope tests完整登记，含四历史有理点，不复跑。
+  Source85双actual public00:44:29/2e6a8e94、private00:47:28/83e35fef，7377字符全日志读，三规则同；私上一hour延迟如实保留。
+  公目录111→113、私22→22仅明确会话变化，H/log增量与九issue已读；R277 e80d9e4d/#85-7570939688，继续原两个目标。
