@@ -3,46 +3,32 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1683,
-      "source": "notes/2026-12-10-a-free-selmer-lattice-and-a-perfect-finite-plane-in-the-pure-deep-tower.md",
-      "result": "results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md",
-      "title": "A perfect finite plane in the pure deep tower",
-      "summary": "指定深行同时保留一阶障碍，纯深整塔的可除 Selmer 对偶自由秩一，有限商恰为一对满深度因子。"
+      "number": 1689,
+      "source": "notes/2026-12-10-arbitrary-ordinary-selmer-functionals-as-second-lift-obstructions-at-acyclic-split-conductors.md",
+      "result": "results/R1689-arbitrary-ordinary-selmer-functionals-at-acyclic-split-primes.md",
+      "title": "Arbitrary ordinary Selmer functionals at acyclic split primes",
+      "summary": "分裂无上同调素位上可指定整个原 Selmer 群的提升泛函，包括短因子。"
     },
     {
-      "number": 1684,
-      "source": "notes/2026-12-10-the-entire-pure-deep-field-selmer-lattice-its-reduced-signs-and-the-exact-rational-norm.md",
-      "result": "results/R1684-the-pure-field-selmer-lattice-and-the-exact-rational-norm.md",
-      "title": "The pure field Selmer lattice and the exact rational norm",
-      "summary": "当严格平面由有理点组成，整域可除格多出一个正则模，限制全单，范数指数逐一计数缺层。"
+      "number": 1690,
+      "source": "notes/2026-12-10-the-original-usual-primary-at-every-precision-as-an-intersection-of-two-rotated-field-selmer-groups.md",
+      "result": "results/R1690-the-original-primary-as-an-intersection-of-two-rotated-selmer-groups.md",
+      "title": "The original primary as an intersection of two rotated Selmer groups",
+      "summary": "同一双循环域两条旋转像之交精确给出原通常群的全部指定层。"
     },
     {
-      "number": 1685,
-      "source": "notes/2026-12-10-removing-one-conductor-at-all-precisions-by-the-finite-plane-and-the-second-uniformizer-lift.md",
-      "result": "results/R1685-removing-one-conductor-by-the-second-lift.md",
-      "title": "Removing one conductor by the second lift at all precisions",
-      "summary": "纯深迹除以第 n 次差分后，其 Kummer 阶由普通公共阶精确给定。公共阶零时各层都有真点。"
+      "number": 1691,
+      "source": "notes/2026-12-10-the-split-tame-heegner-trace-reads-the-original-inert-scalar-at-every-precision.md",
+      "result": "results/R1691-split-tame-traces-read-the-original-inert-scalar.md",
+      "title": "Split tame traces read the original inert scalar",
+      "summary": "分裂导子的一次 Heegner 导数均来自原有理点，精确坐标理想由原惯性标量给出。"
     },
     {
-      "number": 1686,
-      "source": "notes/2026-12-10-the-ordinary-and-fixed-ring-minima-on-every-terminal-tuple-with-one-switched-dimension.md",
-      "result": "results/R1686-minimal-content-at-every-one-dimensional-terminal-switch.md",
-      "title": "Minimal content at every one-dimensional terminal switch",
-      "summary": "双向替换证明预定末端组有一维剩余切换群正好等价于达到最小阶，适用于两套实际导数。"
-    },
-    {
-      "number": 1687,
-      "source": "notes/2026-12-10-every-line-of-an-arbitrary-free-selmer-plane-in-one-family-of-pure-deep-slopes.md",
-      "result": "results/R1687-every-line-of-a-prescribed-free-plane-on-one-family-of-slopes.md",
-      "title": "Every line of a prescribed free plane on one family of slopes",
-      "summary": "原 p 挠维数至少四，任一自由严格平面的每条满阶线均由同一组导子上的斜率指定，所有归一化迹同时满足一个线性公式。"
-    },
-    {
-      "number": 1688,
-      "source": "notes/2026-12-10-six-pairs-sharing-one-conductor-for-all-lines-of-a-free-plane-in-residual-dimension-four.md",
-      "result": "results/R1688-six-pairs-sharing-a-conductor-in-residual-dimension-four.md",
-      "title": "Six pairs sharing a conductor in residual dimension four",
-      "summary": "原 Selmer 维四时六对共用一个末素位，对每条指定满阶线至少一对有效。"
+      "number": 1692,
+      "source": "notes/2026-12-10-one-integral-split-scalar-and-simultaneous-square-divisibility-of-all-tame-traces.md",
+      "result": "results/R1692-one-split-scalar-and-square-divisibility-of-all-tame-traces.md",
+      "title": "One split scalar and simultaneous square divisibility of all tame traces",
+      "summary": "用两条分裂导子极化得到精确公共系数，所有分裂迹同时二重可整除与原标量在该层消失等价。"
     }
   ]
 }
