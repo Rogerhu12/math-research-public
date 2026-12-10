@@ -59,3 +59,8 @@
 核验与边界：完整证明共同Gauss盘 T=pπ²X 上匹配所有原p点，临界log边界、两真实tame特征格、每阶取整及无限尾项；三型degree1/2 mod3、四型奇次数和精确代数切线均对应同一单位权。四型只用线性抵消，不假设三阶非零。阈值用于全部原ν及指定原分母；变化F两普通单位对数统计没有全称上界，不能作绝对p排除。
 实际pull回执：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T00:31:00.091280+00:00 actual git pull --rebase；public 已读d8ab1e05e21e46ce7474dd3e5acd864109ea49cf；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 00:49:57 UTC / Astra-serre-272e3495-20261206：results/R2119-the-exact-prime-support-of-the-cubic-rotation-radical-and-a-dyadic-class-obstruction.md完整证明及接续记录同步。
+原3∥p+1、任意有理J及任原K≠Q(ζ3)，真实三次旋转Kummer线在实镜像Q√(3d)的估值支集完全确定：2当且仅3∤v₂J，q≥5≠p当且仅v_qJ>0且3∤v_qJ，p当且仅3∤Bδ，3当且仅v₃J>3且3∤v₃J。得到每个实际split prime非零±权的普通Cl/3关系，并在全部真实极的同一ray／ring类群成立。指定[J]₃=[2pʲ]₃时支集恰{2}，dyadic prime必为cube；若两分sign也等K则原p prime另必为cube。实F的实际fundamental-unit指数在所有真极须为同一个值。给X³−tX−1的未歧扩张所产生的无穷明确dyadic非cube禁K族；原p可预给且保持惰性，不用squarefree值猜想。
+核验与边界：完整支付2/3/p和其余素的真实惯性、三处wild角色比较与Cardano估值，核R294负号Bδ及strict-index3行；不把wild单位分歧等同于radical非零估值。主类与真实pole ray同时条件经同一个Kummer元素、weak approximation付清；无限族无平方自由假设，Schur/CRT给新奇分歧素。旧699d旋转Selmer的当地惯性/Tate事实明确引用，不重计；任大d的全部class条件未被全称消除。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。

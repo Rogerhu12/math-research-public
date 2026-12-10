@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-exact-prime-support-of-the-cubic-rotation-radical-and-a-dyadic-class-obstruction**（已证明）：[完整证明](results/R2119-the-exact-prime-support-of-the-cubic-rotation-radical-and-a-dyadic-class-obstruction.md)。原3∥p+1、任意有理J及任原K≠Q(ζ3)，真实三次旋转Kummer线在实镜像Q√(3d)的估值支集完全确定：2当且仅3∤v₂J，q≥5≠p当且仅v_qJ>0且3∤v_qJ，p当且仅3∤Bδ，3当且仅v₃J>3且3∤v₃J。得到每个实际split prime非零±权的普通Cl/3关系，并在全部真实极的同一ray／ring类群成立。指定[J]₃=[2pʲ]₃时支集恰{2}，dyadic prime必为cube；若两分sign也等K则原p prime另必为cube。实F的实际fundamental-unit指数在所有真极须为同一个值。给X³−tX−1的未歧扩张所产生的无穷明确dyadic非cube禁K族；原p可预给且保持惰性，不用squarefree值猜想。
+
 **R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms**（已证明）：[完整证明](results/R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms.md)。固定同一实际 F 和非二次 own-p 表项，在整个原 ν≥1 而不等待未知深盘：三/六型普通单位比的 b_F=v(A_+/A_-)−θ+2/(p+1) 必为整数且 ν≤b_F；四型显式代数切线 λ₀ 下 b_F⁽⁴⁾=v(λ_F−λ₀)+2/(p+1) 必为整数且 2ν≤b_F⁽⁴⁾。因此 b_F≤0 或 b_F⁽⁴⁾<2 分别排全部原整 J，包括孤立ν=1。全真分母也有直接消费者：ν>b_F 或 2ν>b_F⁽⁴⁾时，同一全极和的 Z/Z′(0) 已在明示整盘双射等距，固定全分母与Tate标记至多一J。三型可计算有限整数 L_p≥0 在3(ν−1+θ)>L_p时进一步给精确 ν=b_F−L_p 和唯一J。
 
 **R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator**（已证明）：[完整证明](results/R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator.md)。原 p 的三/六型有限局部表中，两 faithful 权邻居对数的精确消失阶分别为1、2；四型两者都恰为1。证明用带原 p 标记的 CM 格形变、Kronecker 极限公式和显式 Hecke 角特征；Euler 乘积正性直接给所有单位允许阶的系数非零。故三/六型 R=Y_+/Y_- 的首项是非零 R₁T，普通单位调节子深盘中的 m 恰为1、R₀=0，达到该 p 依赖盘的原整 J 至多一个，且 t=v(A_+/A_-)−v(R₁)。

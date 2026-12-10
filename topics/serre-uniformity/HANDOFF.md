@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生于2026-12-10 00:26恢复，当前用终端实际git pull --rebase及git push；故障期间的小文本提交及实际pull工作流回执均保留。接续脚本见notes/2026-12-08-github-text-continuation.js。
+公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生2026-12-10 00:26恢复并逐条终端推送，00:34再次离线；当前按根规则8用小文本及现有实际pull工作流继续。接续脚本见notes/2026-12-08-github-text-continuation.js。
 
 ## 本次完成：minimum_geometric_power_dimension
 
@@ -27,3 +27,15 @@
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 终端补充回执：2026-12-10T00:31:00.091280+00:00 actual git pull --rebase；public 已读d8ab1e05e21e46ce7474dd3e5acd864109ea49cf；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：exact_rotation_radical_support_all_poles
+
+**R2119-the-exact-prime-support-of-the-cubic-rotation-radical-and-a-dyadic-class-obstruction**（已证明）：[完整证明](results/R2119-the-exact-prime-support-of-the-cubic-rotation-radical-and-a-dyadic-class-obstruction.md)。原3∥p+1、任意有理J及任原K≠Q(ζ3)，真实三次旋转Kummer线在实镜像Q√(3d)的估值支集完全确定：2当且仅3∤v₂J，q≥5≠p当且仅v_qJ>0且3∤v_qJ，p当且仅3∤Bδ，3当且仅v₃J>3且3∤v₃J。得到每个实际split prime非零±权的普通Cl/3关系，并在全部真实极的同一ray／ring类群成立。指定[J]₃=[2pʲ]₃时支集恰{2}，dyadic prime必为cube；若两分sign也等K则原p prime另必为cube。实F的实际fundamental-unit指数在所有真极须为同一个值。给X³−tX−1的未歧扩张所产生的无穷明确dyadic非cube禁K族；原p可预给且保持惰性，不用squarefree值猜想。
+
+完整支付2/3/p和其余素的真实惯性、三处wild角色比较与Cardano估值，核R294负号Bδ及strict-index3行；不把wild单位分歧等同于radical非零估值。主类与真实pole ray同时条件经同一个Kummer元素、weak approximation付清；无限族无平方自由假设，Schur/CRT给新奇分歧素。旧699d旋转Selmer的当地惯性/Tate事实明确引用，不重计；任大d的全部class条件未被全称消除。
+
+本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+旋转稿原生未推提交3d44a41a31dfbbd0c8f476f74ebcd6ee93668d0c在非快进后的rebase被index.lock中断，随后环境离线；00:42 API确认main尚无本文件。上述新工作流已实际完成公私pull --rebase并核README。本次用小文本将完整旋转证明及五表上主线；原生旧分支恢复后只保留其备份并对齐本次已发布内容。
