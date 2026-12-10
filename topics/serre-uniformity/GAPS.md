@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
+
 **R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728**（已证明）：[完整证明](results/R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728.md)。对原J=2t³或4t³，V={q≥5:正奇v_q(J−1728)}任意移动；若V每q在23/47均平方且实际一次标记素π_q的两个Legendre积之总积为−，则全部原p>37满射，任K及原分母。F=Q(∛2)中真3-division block类w=d(s−12)的奇价恰在q除标记一次因子外部分，ClF=1及正单位平方商将其精确还原为ε^i∏q/π_q；两探针消单位歧义并强制一处真实四循环、所有可能K同惰、0<|a_r|<37。完整非空：任正奇n、任B可用窄ray素和逐次Hilbert互反构造n个>B活动q，两种J类各无穷非CM曲线且真V恰等指定集；每固定V内原分母和J−1728平方类仍无界。本结论新增实际原曲线分支，互补符号/一般三次类未排。
 
 **R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist**（已证明）：[完整证明](results/R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist.md)。在原X_E(p)的真点P上，普适角cusp除子p整除及一次原单位非零残差给div(u)=pB、α=u(gP)/u(P)。Weil reciprocity和K的歧惯性证明Z=[gP]−[P]、其指定有理因子Z_m在加入标准Jac全部p挠点后仍非挠且模p本原；非标准角在原E全p塔与Q^(p)共同扩域中也保持。实际Q因子A_m和K二扭各rank≥φ(m)/2，原项目扭曲Jac rank≥(p−1)φ(m)。已完成131全纤维输出仅k=6650/20/800，故逐原曲线指定因子两侧Q秩各≥10、项目域秩≥2600，无需未知原E秩或类数前件。局部潜好比较为次数整除12的全分歧扩张，非误称必为二扭；这是几何必要条件，尚无相反秩上界。

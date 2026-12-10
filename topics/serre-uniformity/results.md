@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
+
 - **R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728**（已证明）：[完整证明](results/R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728.md)。对原J=2t³或4t³，V={q≥5:正奇v_q(J−1728)}任意移动；若V每q在23/47均平方且实际一次标记素π_q的两个Legendre积之总积为−，则全部原p>37满射，任K及原分母。F=Q(∛2)中真3-division block类w=d(s−12)的奇价恰在q除标记一次因子外部分，ClF=1及正单位平方商将其精确还原为ε^i∏q/π_q；两探针消单位歧义并强制一处真实四循环、所有可能K同惰、0<|a_r|<37。完整非空：任正奇n、任B可用窄ray素和逐次Hilbert互反构造n个>B活动q，两种J类各无穷非CM曲线且真V恰等指定集；每固定V内原分母和J−1728平方类仍无界。本结论新增实际原曲线分支，互补符号/一般三次类未排。
 
 - **R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian**（已证明）：[完整证明](results/R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian.md)。把指定角点移到只依赖p的固定标准J_sc(p)/k_p，k_p=Q(√((-1)^((p−1)/2)p))：中央标量的半线性下降保留全部PSL₂甲板，F_pr∩Q(μp)=k_p。令K′=Kk_p、B_d/F_pr为原项目表示给出的相对K′次数d循环层，则∑_{d|m}μ(m/d)rank J_sc(B_d)≥(p−1)φ(m)，指定真点精确迹零至每个真中间域且模p本原；每个反射定域的原始新秩至少一半。原131两测试分支固定基Q(√−131)，逐行m33/66，真新秩≥2600及≥1300，原数域次数4m/2m。此为固定Jac上实际变化循环域的必要条件，未提供未知新秩上界、不计新的原p排除。

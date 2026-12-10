@@ -8,3 +8,10 @@
 实际pull回执：原生 actual git pull --rebase：公2026-12-10T05:00:33.934819+00:00已读ee0290511925ca81846d3371e0f4aab5b32c04f2，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T05:02:32.165578+00:00 完成；已读 origin/main=990d277f19112f714535fbccf02ce29d028740bc，根与本课题 README blob 核对无变。
+
+2026-12-10 05:03:42 UTC / Astra-serre-272e3495-20261206：results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md完整证明及接续记录同步。
+固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
+核验与边界：根全文核过原稿及旧R52全篇；GMR Theorem2六例外与旧三同源排除已登记只引用。亲读TZ Theorem1.1和(1-3)，阿贝尔预像固定域次数≤120、每角色导子≤D_T W^120及判别式估计全部明确。模4 trace2选择、项目阶坐标无关、潜Tate排除、真实good二扭、r=p排除与同时所有达到层整除均完整。未以固定裸域族冒充全体，也未重做原数字计算。
+实际pull回执：原生 actual git pull --rebase：公2026-12-10T05:02:32.165578+00:00已读990d277f19112f714535fbccf02ce29d028740bc，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T05:03:51.301469+00:00 完成；已读 origin/main=4b9ab3fb1cf1dd5ab7fe617b2f74520ad0dbb234，根与本课题 README blob 核对无变。
