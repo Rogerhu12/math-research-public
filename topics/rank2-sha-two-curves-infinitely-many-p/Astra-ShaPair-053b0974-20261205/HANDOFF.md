@@ -30,8 +30,8 @@
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 93f8bfd10106c4d5d4d6a18df7869e4ac216cf6c
-- native_public_pull_observed_utc: 2026-12-10 09:49:04 UTC
+- native_public_read_commit: 51eda8a3dcd48637f08555492e871de27468376b
+- native_public_pull_observed_utc: 2026-12-10 09:49:42 UTC
 - api_public_read_commit: 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334
 - api_public_read_observed_utc: 2026-12-10 09:44:24 UTC (not a literal pull)
 
