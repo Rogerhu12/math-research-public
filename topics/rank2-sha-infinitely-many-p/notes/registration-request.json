@@ -1,40 +1,55 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "9908be341e9441226ef3b61f9093e50919912a92",
+  "reviewed_commit": "77e0605e92472eb3c3b2385350e389d95417ed14",
   "supplements": [
     {
-      "number": 1566,
-      "source": "notes/2026-12-10-descent-of-all-first-layer-weil-graphs-to-the-fixed-old-theta-lattice-and-their-marked-depth-two-kernels.md",
-      "source_blob": "cd91f7a771146b4a134575c708d7838ddd1ca410",
-      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
-      "title": "All first-layer Weil graphs descend to a fixed integral old theta group",
-      "summary": "全 p+1 原 Weil 图以真刚化下降到固定旧整 theta 格上的有限 isometry 群；逐图核斜率在 p² 层精确为 θ 的同一原 wild 标记，保留矩阵相位和旧 2、3、5。单图/中心非零仍不能代替全部图原和非零。"
+      "number": 1568,
+      "source": "notes/2026-12-10-an-all-prime-order-comparison-and-three-complete-first-wild-spheres.md",
+      "source_blob": "f9da018fdc6403ab692f383d607d9e16b5f7ab1e",
+      "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
+      "title": "Order comparison at every good inert prime and three complete first spheres",
+      "summary": "以非零标尺的阶数比较消去原整归一的有限例外，p>5 惯性时原整数矩非零给完整 usual 主部有限。Actions 精确枚举 p=17,29,41 的整个首圈，二次矩模 p 分别为7、2、15，故这三枚 usual p-primary 均有限；未断言群为零或无穷素数。"
     },
-    {
-      "number": 1567,
-      "source": "notes/2026-12-10-the-etale-cover-for-the-native-sigma-germ-and-one-marked-residue-for-the-ordinary-test.md",
-      "source_blob": "a7e7c02a1d344243426f785396f07480bb6731da",
-      "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
-      "title": "The native sigma germ on the actual Verschiebung cover and its marked residue",
-      "summary": "在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。"
-    },
-    {
-      "number": 1567,
-      "source": "notes/2026-12-10-the-complete-second-cartier-image-on-the-rational-quotient-of-the-native-ordinary-residue.md",
-      "source_blob": "8d566ec11112b6a01dea88f1ac4c36aeecc16a17",
-      "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
-      "title": "The complete second Cartier image of the native ordinary residue",
-      "summary": "p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全部极阶小于 p²，原 y_p=0 等价整个第二 Cartier 像零。输入仍随 p 变化，不据此宣称固定连接 p-curvature 消失。"
-    }
-  ],
-  "entries": [
     {
       "number": 1568,
-      "source": "notes/2026-12-10-an-integral-quadratic-moment-on-every-even-sphere-of-the-original-definite-table.md",
-      "source_blob": "c073d212ab9c53967d392b1d58a699898ef4f417",
+      "source": "notes/2026-12-10-the-bounded-old-matrix-alphabet-at-all-depths-and-the-first-integral-moment-of-the-single-original-theta-coordinate.md",
+      "source_blob": "941894da47df0010c17eed60fadee7f0eceacd1d",
       "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
-      "title": "Integral moments on all signed spheres of the original definite table",
-      "summary": "原 B3 定表每一偶半径球经真 j 中心、旧六单位及 signed 整除给 Θ_T∈Z_p[[S]]；a_{p,m}=(-1)^{m−1}p^{1−m}Σ_{k>0}k²h_{p,m}(k) 为整数并模 p^m 逼近 [S]Θ_T。与原 Rubin/Lubin–Tate F 的秩二导数比较后，整 usual p-primary 无限等价所有层原矩被 p^{2m−1} 整除；无限多个 p 的失败仍待证。"
+      "title": "The all-depth old matrix alphabet and the integral first moment of the single original coordinate",
+      "summary": "真 nonbacktracking quaternion 分解把所有层 Weil 图放入同一固定整旧 isometry 群；mixed CB 行各系数统一 O(p)。保全部 signed 谱后整除给 F^ι 乘参考单位，故原单 F 一导由 p^{1-h}Σ_j j b_h(j) 模 p^h 精确读取，不再只读平方周期；所有层强整除仍可同时发生。"
+    },
+    {
+      "number": 1568,
+      "source": "notes/2026-12-10-balanced-lifting-of-the-definite-rows-and-the-first-and-last-wild-digits.md",
+      "source_blob": "e1e2ee24b7763e340302831b5c8e5bb89c838d3b",
+      "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
+      "title": "Balanced lifting, the exact first-last-digit increment, and nonrationality",
+      "summary": "原行绝对值≤(p+1)/3<p/2，使 mod p 的 Θ 唯一恢复所有整层；下一原矩 digit 为首尾 wild digit 的真相关并须保旧 carry。Cornut–Vatsal 的真 norm 纤维与原非恒定表排除任何固定周期，给每个生成元下 mod p Θ 非有理；不由此排除 S² 因子。"
+    },
+    {
+      "number": 1566,
+      "source": "notes/2026-12-10-the-exact-level-one-hundred-eighty-action-and-the-sign-of-every-old-quaternion-graph.md",
+      "source_blob": "5331d280c509baf3aa98c76a7dbc59a457ab94a5",
+      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
+      "title": "The exact level-180 action including every quaternion graph sign",
+      "summary": "刚化 correspondence 的 Lefschetz 真迹化为非退化 Hermitian Gauss 和；避固定旧集合后 Tr=χ_{−3}(D0)。固定旧 correction 定完全部 scalar，得 U_Q=(−1)^hρ((Q/p^h)^{-1} mod180)，ρ 为同一有限 pullback 表示；原圆上全部 multiplicity 和一导非零仍需证明。"
+    },
+    {
+      "number": 1567,
+      "source": "notes/2026-12-10-the-divided-cm-frobenius-of-the-fixed-square-root-coordinate-in-the-ordinary-residue.md",
+      "source_blob": "e04b01e4d7bf148d02e7d71230bca1ddbb7f45ec",
+      "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
+      "title": "The genuine divided CM Frobenius behind the native ordinary primitive",
+      "summary": "固定 E1 的实际 CM Frobenius 在双盖坐标上给 Δπw=wQ_p(w⁶)+κ_pw^p，含全局次数和 κ_p=(d_k−barπ)/p 的精确缺位校准；输入 primitive 是原同源的除 π 缺陷，仍未得无穷非零。"
+    },
+    {
+      "number": 1567,
+      "source": "notes/2026-12-10-both-coordinates-of-the-canonical-cm-frobenius-and-the-native-ordinary-residue.md",
+      "source_blob": "7782012ba085703e0366d9f60fcd17790e6f3afd",
+      "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
+      "title": "Both canonical Frobenius coordinates and the complete two-pole Cartier residue",
+      "summary": "同一 π 的整 reciprocal 分子给 Nπ=(1−Fπ)/(2p)=log L 的所需全部 jet；真实有理三挠点定 κ_p=Hq_p(2)/3。以完整分子/分母和通用 Witt 加法、有限指数构成仅0与∞两极的 Ψ_p，p>110 时完整 C_p²Ψ_p=y_p dt/t。仍保原225多项式，输入随 p 变，未宣称固定连接结论。"
     }
-  ]
+  ],
+  "entries": []
 }
