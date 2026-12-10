@@ -353,3 +353,5 @@
 2026-12-10 21:37:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1738补证：One split prime attaining the full Selmer order in both tame directions。同一分裂素数的两个独立方向可同时取到完整 Selmer 阶，并在任意指定深度读出原二次及更高矩。
 
 2026-12-10 21:37:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1739。原普通 Mellin 商模研究素数不在有限平移代数的分式域里，任何非平凡有限滤波后非零筒数仍趋于无穷。
+
+2026-12-10 21:37:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1740。第一层本原点是任一循环第二层的实际范数，恰当其原 Kummer 线能在基域提升一级，并给出相邻限制核。

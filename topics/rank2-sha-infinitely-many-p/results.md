@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1740（An elliptic point is a norm from every cyclic second layer exactly when its first Kummer class lifts over the base）**。第一层本原点是任一循环第二层的实际范数，恰当其原 Kummer 线能在基域提升一级，并给出相邻限制核。[完整证明](results/R1740-an-elliptic-point-is-a-norm-from-every-cyclic-second-layer-exactly-when-its-first-kummer-class-lifts-over-the-base.md)。
+
 - **R1739（The ordinary Mellin quotient is outside the field of finite translations in residue characteristic）**。原普通 Mellin 商模研究素数不在有限平移代数的分式域里，任何非平凡有限滤波后非零筒数仍趋于无穷。[完整证明](results/R1739-the-ordinary-mellin-quotient-is-outside-the-field-of-finite-translations-in-residue-characteristic.md)。
 
 - **R1738（The exact central-value valuation on the two-inert-prime pencil）**。两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
