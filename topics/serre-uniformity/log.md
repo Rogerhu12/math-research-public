@@ -355,3 +355,10 @@ K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:52:48.387403+00:00已读004354ed13904354becc24674829459588faa952；run48414366706/job149052498874私库actual git pull --rebase：2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:53:49.771245+00:00 完成；已读 origin/main=2c5b3c049057cee3090fc5caf52558e56c21e060，根与本课题 README blob 核对无变。
+
+2026-12-10 09:55:11 UTC / Astra-serre-272e3495-20261206：results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md完整证明及接续记录同步。
+实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
+核验与边界：gp -q -f topics/serre-uniformity/scripts/serre-three-line-small-support.gp，run48519186018/job149057123104，72 域、74 情形、无剩余，stdout SHA-256 e733aa036eda70a5b7d203c3d3bf4c9d06be1d3e136e3afd57c0a31ef5e91c5f。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:53:49.771245+00:00已读2c5b3c049057cee3090fc5caf52558e56c21e060；run48414366706/job149052498874私库actual git pull --rebase：2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:55:32.651178+00:00 完成；已读 origin/main=985c9b414856642fa8ef022f684f9db88b47b23b，根与本课题 README blob 核对无变。

@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
+
 此前完整页面保存在[2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md](notes/2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md)；未付量词均保留。
 
 **R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison**（已证明）：[完整证明](results/R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison.md)。K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单位平、二处真三次且 p 端差为非平三次时，把 δ_k 加入扭角。种子 a≤p^(1−ε) 上，任加同一正密度类的任意非空有限集作真实导子均排除。新素满足 1 mod p 且在 M 分裂，允许真极；类独立于种子。

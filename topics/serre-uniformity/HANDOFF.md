@@ -36,3 +36,21 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:53:49.771245+00:00 完成；已读 origin/main=2c5b3c049057cee3090fc5caf52558e56c21e060，根与本课题 README blob 核对无变。
+
+## 本次完成：small_support_outside_all_matched_levels
+
+**R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
+
+gp -q -f topics/serre-uniformity/scripts/serre-three-line-small-support.gp，run48519186018/job149057123104，72 域、74 情形、无剩余，stdout SHA-256 e733aa036eda70a5b7d203c3d3bf4c9d06be1d3e136e3afd57c0a31ef5e91c5f。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T09:53:49.771245+00:00已读2c5b3c049057cee3090fc5caf52558e56c21e060；run48414366706/job149052498874私库actual git pull --rebase：2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:55:32.651178+00:00 完成；已读 origin/main=985c9b414856642fa8ef022f684f9db88b47b23b，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=0dcca7e6e426ac64e3ae70b7511eea304acc1977，时间 2026-12-10T09:55:51.723976+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=6948a0b3d555c04a138dc04221c1eea674ebc1db，时间 2026-12-10T09:56:24.857465+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=c96819bf7bfb8ad194b6bb0b93dbe8b1493522eb，时间 2026-12-10T09:56:46.766408+00:00，两 README 无变。
