@@ -3,18 +3,95 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1707,
-      "source": "notes/2026-12-10-algebraic-integer-expansions-of-the-complete-ordinary-tangent-with-its-original-first-level-marks.md",
-      "result": "results/R1707-algebraic-integer-expansions-of-the-complete-ordinary-tangent.md",
-      "title": "Algebraic integer expansions of the complete ordinary tangent",
-      "summary": "沿原首层标记给出全共轭整展开和小复增长展开，逐项消去可变外素分母。"
+      "number": 1709,
+      "source": "notes/2026-12-10-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md",
+      "result": "results/R1709-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md",
+      "title": "One common set of slopes for simultaneous nonzero primitive split traces at every depth",
+      "summary": "一浅多深分裂域中仅须排除同一组至多 e 条非零斜率，任意指定深度的本原迹均给实际秩一和完整有限主部。"
     },
     {
-      "number": 1708,
-      "source": "notes/2026-12-10-the-mordell-weil-lattice-of-the-ring-class-robert-orbit-and-the-exact-capitulation-class-of-its-first-derivative.md",
-      "result": "results/R1708-the-point-lattice-of-the-ring-class-robert-orbit-and-the-original-capitulation-class.md",
-      "title": "The point lattice of the ring class Robert orbit and the original capitulation class",
-      "summary": "即使研究素数整除环类数，原 Robert 类也在整点格内，一阶下降的通常群像由固定循环上同调精确给出。"
+      "number": 1710,
+      "source": "notes/2026-12-10-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md",
+      "result": "results/R1710-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md",
+      "title": "The actual and reduced negative fixed groups in a minimum split field",
+      "summary": "最小分裂域的全部负号通常主部和约化前后的不动子群分别可算，可除部分的影响由原余秩给出。"
+    },
+    {
+      "number": 1711,
+      "source": "notes/2026-12-10-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md",
+      "result": "results/R1711-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md",
+      "title": "An alternating presentation over the full split group algebra",
+      "summary": "整个初等交换分裂域的剩余 Selmer 群是群环上的交替矩阵核，首两个区块就是线性行和二次障碍。"
+    },
+    {
+      "number": 1712,
+      "source": "notes/2026-12-10-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md",
+      "result": "results/R1712-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md",
+      "title": "The exact dimension of both signs on the full split Veronese field",
+      "summary": "在完整 Veronese 双循环域计算剩余 Selmer 维数及两个约化符号的挠维数，无须角色均有点。"
+    },
+    {
+      "number": 1713,
+      "source": "notes/2026-12-10-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md",
+      "result": "results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md",
+      "title": "The integral point lattice of a split Veronese pencil with constant excess factor",
+      "summary": "额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。"
+    },
+    {
+      "number": 1714,
+      "source": "notes/2026-12-10-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md",
+      "result": "results/R1714-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md",
+      "title": "A compact integral Pfaffian class for every split abelian extension",
+      "summary": "任意分裂交换 p 扩张的紧 Selmer 群中有整 Pfaffian 类，模 p 保留首项的全部坐标。"
+    },
+    {
+      "number": 1715,
+      "source": "notes/2026-12-10-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md",
+      "result": "results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md",
+      "title": "Remove all missing components and recover the point lattice without a constant scalar",
+      "summary": "逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。"
+    },
+    {
+      "number": 1716,
+      "source": "notes/2026-12-10-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md",
+      "result": "results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md",
+      "title": "The first integral split moment and the divisible original Selmer module at arbitrary precision",
+      "summary": "任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。"
+    },
+    {
+      "number": 1717,
+      "source": "notes/2026-12-10-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md",
+      "result": "results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md",
+      "title": "A Sidon bound and one exterior zero divisor for the original first-level division readings",
+      "summary": "原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。"
+    },
+    {
+      "number": 1718,
+      "source": "notes/2026-12-10-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md",
+      "result": "results/R1718-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md",
+      "title": "All original finite-level Selmer classes in one compact orbit over a deep split field",
+      "summary": "把分裂方向的共同零点余维提升到三，在任意精度用一个紧类同时得到整个原群，含有限部分和负号点线。"
+    },
+    {
+      "number": 1719,
+      "source": "notes/2026-12-10-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md",
+      "result": "results/R1719-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md",
+      "title": "Every high wild character over a fixed tame split field has an actual point",
+      "summary": "在固定的分裂辅助域上，每个足够高的反分圆角色与每个辅助角色的组合都出现真实点。"
+    },
+    {
+      "number": 1720,
+      "source": "notes/2026-12-10-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md",
+      "result": "results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md",
+      "title": "One high wild point orbit represents every original Selmer class at each prescribed precision",
+      "summary": "普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。"
+    },
+    {
+      "number": 1721,
+      "source": "notes/2026-12-10-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md",
+      "result": "results/R1721-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md",
+      "title": "The exact first moment of the entire relative point lattice and a double derivative test for usual finiteness",
+      "summary": "在整相对点格上，野一阶与驯一阶的混合矩生成原有理点格乘原有限商阶的平方根，若原主部无限则全零。"
     }
   ]
 }
