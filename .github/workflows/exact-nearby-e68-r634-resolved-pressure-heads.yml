@@ -5,8 +5,8 @@ on:
       coverage:
         description: Physical material coefficient coverage
         type: choice
-        options: [trace, local, whole]
-        default: trace
+        options: [southern, trace, local, whole]
+        default: southern
   push:
     branches: [main]
     paths:
@@ -18,7 +18,7 @@ permissions:
   contents: read
   actions: read
 env:
-  HEAD_COVERAGE: ${{ inputs.coverage || 'trace' }}
+  HEAD_COVERAGE: ${{ inputs.coverage || 'southern' }}
   OPENBLAS_NUM_THREADS: 1
   OMP_NUM_THREADS: 1
   MKL_NUM_THREADS: 1
@@ -112,21 +112,21 @@ jobs:
           artifact-ids: '16423229691'
           path: work/heads
       - uses: actions/download-artifact@v4
-        if: env.HEAD_COVERAGE == 'local'
+        if: env.HEAD_COVERAGE == 'local' || env.HEAD_COVERAGE == 'southern'
         with:
           github-token: ${{ github.token }}
           run-id: '48179768720'
           artifact-ids: '16225684784'
           path: work/geo
       - uses: actions/download-artifact@v4
-        if: env.HEAD_COVERAGE == 'trace'
+        if: env.HEAD_COVERAGE == 'trace' || env.HEAD_COVERAGE == 'southern'
         with:
           github-token: ${{ github.token }}
           run-id: '48590206687'
           artifact-ids: '16426845176'
           path: work/local
       - uses: actions/download-artifact@v4
-        if: env.HEAD_COVERAGE == 'trace'
+        if: env.HEAD_COVERAGE == 'trace' || env.HEAD_COVERAGE == 'southern'
         with:
           github-token: ${{ github.token }}
           run-id: '48571009334'
@@ -144,7 +144,7 @@ jobs:
           sources=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
           script=sources/'r634_resolved_cap_pressure_heads.py'
           if os.environ['HEAD_COVERAGE']=='local':script=sources/'r634_local_pressure_head_radii.py'
-          if os.environ['HEAD_COVERAGE']=='trace':script=sources/'r634_near_trace_pressure_grams.py'
+          if os.environ['HEAD_COVERAGE'] in ('trace','southern'):script=sources/'r634_near_trace_pressure_grams.py'
           ast.parse(script.read_text())
           base=pathlib.Path(os.environ['RUNNER_TEMP'])/'positive-original'
           base.mkdir(exist_ok=True)
@@ -157,9 +157,9 @@ jobs:
                       n_nom=16271575954,s_nom=16274575745,n_weak=16272491103,s_weak=16274387284,
                       banks=16244027785,r614=16175171032)
           if os.environ['HEAD_COVERAGE']=='local':inputs={k:inputs[k] for k in ('north','south','banks','r614')}
-          if os.environ['HEAD_COVERAGE']=='trace':
+          if os.environ['HEAD_COVERAGE'] in ('trace','southern'):
               inputs={k:inputs[k] for k in ('north','south','banks','n_nom','s_nom','n_weak','s_weak')}
-              inputs['candidate']=16164784020
+              if os.environ['HEAD_COVERAGE']=='trace':inputs['candidate']=16164784020
           def restore(item):
               name,number=item
               req=urllib.request.Request(f'https://api.github.com/repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{number}/zip',

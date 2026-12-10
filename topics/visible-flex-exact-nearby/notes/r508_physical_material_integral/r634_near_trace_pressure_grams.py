@@ -41,10 +41,22 @@ def trace_data(base, work, side, bank_rows, report, end):
     clock = base/'candidate.zip'
     if positive:
         dist_g = first_distance(face, sign, common + [face + sign*1e-5], 1e-5)
-    elif clock.exists():
-        with forms.get(base, 'candidate', 'candidate-slot-comparison.npz',
-                       '6aaa234a831c20fa327dfacb99c3ddb9dc194c4b10890e8b663fbf1d56f7c2f6') as original:
-            candidate = list(original['nodes'])
+    elif clock.exists() or (work/'geo').exists():
+        if clock.exists():
+            with forms.get(base, 'candidate', 'candidate-slot-comparison.npz',
+                           '6aaa234a831c20fa327dfacb99c3ddb9dc194c4b10890e8b663fbf1d56f7c2f6') as original:
+                candidate = list(original['nodes'])
+        else:
+            # The source of candidate-slot-comparison.npz copied nodes.npy verbatim.
+            import gzip, hashlib, io
+            from r633_new_meridian_native_actions import FULL
+            path = head.read(work/'geo','full-material-coefficient-budgets.json.gz',FULL)
+            with gzip.open(path,'rt') as src:
+                nodes_from_json = np.asarray(json.load(src)['nodes'],dtype='<f8')
+            restored = io.BytesIO()
+            np.save(restored,nodes_from_json,allow_pickle=False)
+            assert hashlib.sha256(restored.getvalue()).hexdigest() == '83eae39042f0a08171e4d0e31c6af4b79493628e316d13def2788ab99b1109ff'
+            candidate = list(nodes_from_json)
         group_path = Path(forms.__file__).resolve().parents[1] / '2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json'
         group = json.loads(group_path.read_text())
         assert group['keys'][7:9] == ['wmax','invWmax']
