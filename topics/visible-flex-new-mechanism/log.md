@@ -543,3 +543,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[层价端点式](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)：同一正核保六行支撑价，交点出生处可导并可回到非平滑实价。
 
 - A：[四口极心投影中点均−1，须≥3，补全高度距离界](notes/2026-12-10-all-four-polar-translation-polygons-have-negative-midpoint-index-but-some-nearly-stationary-edges-need-a-distance-cover.md)。
+
+- A：[极高全窗](notes/2026-12-10-all-four-real-pole-translation-polygons-have-index-minus-one-throughout-their-entire-height-window.md)：四组4096口全高段水平平移均−1，必须改真实入射；六层口覆盖余.07962。
