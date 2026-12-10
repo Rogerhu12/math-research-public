@@ -197,3 +197,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [原领固定的迹变分和完整伴随条件](results/R634-the-area-preserving-variation-of-the-two-actual-closed-collars.md)固定整领要求全部伴随矩，未证存在驻点。
 
 [两整盘规定真实法向区域的延拓](results/R634-continuation-of-the-prescribed-normal-regions-of-both-physical-disks.md)需控制两个边界速度，并在终点恢复来向对应。
+
+[真实法向域分支在第二基本形式坐标的光滑紧性](results/R634-what-can-degenerate-on-the-actual-normal-domain-branches.md)两种边界退化尚须排除或修复。

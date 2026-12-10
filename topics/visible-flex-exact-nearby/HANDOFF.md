@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：72ca7b799691397968572bcbb699a30ac3298032。
+最近读规：50ee222c37814fa72b35f04e6c6ad881f7090081。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -62,3 +62,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 原领固定的迹变分和完整伴随条件](results/R634-the-area-preserving-variation-of-the-two-actual-closed-collars.md)，负迹积分的梯度正是法向旋度，驻点恰好给空间浸入；正定时奇对称 Dirichlet 逆存在。
 
 - **已证明** [R634 两整盘规定真实法向区域的延拓](results/R634-continuation-of-the-prescribed-normal-regions-of-both-physical-disks.md)，从旋转盘出发局部可逆，全程斜角<1.24，若未达实际目标则最大主曲率必逃离所有有限界。
+
+- **已证明** [R634 真实法向域分支在第二基本形式坐标的光滑紧性](results/R634-what-can-degenerate-on-the-actual-normal-domain-branches.md)，无须主曲率先验界，双投影联合极限无分支；物质失速必在目标负曲率处，法向失速必在物质负曲率处。
