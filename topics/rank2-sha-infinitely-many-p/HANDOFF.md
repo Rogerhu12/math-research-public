@@ -21,3 +21,9 @@
 由原89非零推出非零split valuation theta，固定ray每新λ在A Nλ+B首次以同一d≠0出现。前X原乘积rank≫X/logX，并在任意指定p^k||n的真primitive quotients保持饱和三角Kummer矩阵；坏p使它们在p全分裂，全局独立尚未排此局部情形。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
 
 实际同步：2026-12-10 04:03:02 UTC，Actions run 48468965598 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e7a701c10700307ae271760e39ebc111547f417f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1569补证：One explicit minor at many study primes and the actual external denominators
+
+固定同一nearby-row子式列n_jL在共同深尺度各native p有唯一最小置换，精确去真factorial后好斜率d、坏普通≥2d/惯≥2d+1。Ônishi完整Hurwitz整性付全素清分母；任有限外素的同minor亏有真线性主项，原raw分母无统一e^(CL)界，尚未得全局严格矛盾。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
+
+实际同步：2026-12-10 04:03:04 UTC，Actions run 48468965598 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5bc020407dbdb7ba022c99e19f78bb0b4014a7a4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
