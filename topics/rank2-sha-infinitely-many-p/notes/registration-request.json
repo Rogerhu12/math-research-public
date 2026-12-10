@@ -1,40 +1,56 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "6687a2571c9a38bfbb16c2b9ad201c94940c7b94",
+  "reviewed_commit": "55dae979cc4f7227c3dfbdd0578cf4b35676b420",
   "supplements": [
     {
-      "number": 1589,
-      "source": "notes/2026-12-10-a-fixed-rational-family-of-genuine-cm-references-for-every-stride-of-the-physical-hankel-matrices.md",
-      "source_blob": "013f27172bd2a11d6b2e038f67c634325f0e568d",
-      "result": "results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md",
-      "title": "A fixed family of genuine references at every stride",
-      "summary": "固定有理二参真CM参考在任意步长排完非原生处；原生坏位所有尺寸二次率精确为1+v_pL+v_p(d!)/d，其中d为首检测层的子盘数。"
+      "number": 1590,
+      "source": "notes/2026-12-10-the-independent-period-translates-of-the-original-euler-primitive-and-its-exact-ordinary-residue-transform.md",
+      "source_blob": "dce35adfc3040db9abe5c9316b9de8caeefb2dae",
+      "result": "results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md",
+      "title": "Independent period translates and the actual residue transform",
+      "summary": "原积分的不同周期平移在亚纯标架线性独立。原普通一导的任意精度由真留数重构，首位只需2p−1阶。"
+    },
+    {
+      "number": 1590,
+      "source": "notes/2026-12-10-the-exact-algebraic-rank-of-the-primitive-connected-trace-values-and-the-one-missing-direction.md",
+      "source_blob": "ea780755a48665c15ea3948056cddbe87805177f",
+      "result": "results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md",
+      "title": "The exact primitive orbit rank for one bounded lift system",
+      "summary": "每层h≥4，一组小于p^(h+1)的整代表使本原及平凡投影的迹矩阵秩为(p−1)²p^(h−2)/6加通常主部有限指示量；双素数表另给代数数域秩。"
+    },
+    {
+      "number": 1592,
+      "source": "notes/2026-12-10-many-ordinary-study-primes-with-simultaneous-sublinear-usual-ranks-for-the-fixed-curves.md",
+      "source_blob": "f6aaafdec27939755a5cc315a7fce82a4492dad7",
+      "result": "results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md",
+      "title": "Simultaneous sublinear ranks for many study primes",
+      "summary": "固定j零有限族在同一批不少于X^(1−o(1))个普通研究素数上同时满足原次线性界，常数可任意接近e^(−γ)/2。"
+    },
+    {
+      "number": 1591,
+      "source": "notes/2026-12-10-two-bounded-cyclotomic-factors-and-the-heegner-logarithm-product-at-every-inert-study-prime.md",
+      "source_blob": "c538c07505ae9bf6e24742334b7543e20510d073",
+      "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
+      "title": "Two bounded signed factors at every inert study prime",
+      "summary": "每个好惯性研究素数非平分量的两个真有界有符号组合给出Heegner对数平方乘积非零；平凡分量仍含原曲线零点。"
     }
   ],
   "entries": [
     {
-      "number": 1590,
-      "source": "notes/2026-12-10-the-full-connected-trace-defect-of-the-raw-euler-primitive-with-arbitrary-integer-lifts.md",
-      "source_blob": "410410ccc09e3b6e33e0dd16d410740cb96e7323",
-      "result": "results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md",
-      "title": "The connected trace defect of the raw Euler primitive",
-      "summary": "任意整数代表的原始积分和在第h圈真收敛，减去显式代数系数的整数对数和，恰为通常主部判据的非零倍。两组素数代表的校正项线性独立。"
+      "number": 1593,
+      "source": "notes/2026-12-10-the-exact-opposite-ray-fourier-transform-of-every-ordinary-cylinder-of-the-original-section.md",
+      "source_blob": "5be63fe3ba95c17f6a11133d23e6e98808ec1466",
+      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
+      "title": "The exact opposite-ray transform of all ordinary cylinders",
+      "summary": "原C,V各加法筒恰为反向单一射线的原截面代数值乘η^h/ā^h，所有复嵌入平方根界，研究位各层最多90个非单位。"
     },
     {
-      "number": 1591,
-      "source": "notes/2026-12-10-the-cyclotomic-second-derivatives-of-the-fixed-rankin-product-at-the-ordinary-study-primes.md",
-      "source_blob": "152f642f6a51d5bcfa9f86408e5d3e6979b911ea",
-      "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
-      "title": "Ordinary derivatives of the fixed Rankin product",
-      "summary": "正密度普通研究素数的每一非平分量，两秩一因子的真研究素数圆分一导均非零，Rankin二导仅余平凡项原曲线二导。"
-    },
-    {
-      "number": 1592,
-      "source": "notes/2026-12-10-a-sublinear-bound-for-the-usual-residual-selmer-rank-on-an-unbounded-sequence-of-ordinary-study-primes.md",
-      "source_blob": "fc5694b3adba7c5da67dfbf144e972b545ca6b3a",
-      "result": "results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md",
-      "title": "Sublinear bounds for the whole residual Selmer rank",
-      "summary": "在一列无界普通研究素数上，原Sel_p维数乘loglog p/p的下极限至多e^(−γ)/2。包含通常Sha可除贡献，未给绝对常数。"
+      "number": 1594,
+      "source": "notes/2026-12-10-one-hasse-derivative-generates-every-ordinary-etale-division-layer-of-the-original-theta-section.md",
+      "source_blob": "76588036e84f737c4a049496eb9c0439093f57bd",
+      "result": "results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md",
+      "title": "Successive Hasse coordinates of the actual ordinary section",
+      "summary": "第p^(N−1)阶单个归一Hasse导数精确生成p^N阶非分离对偶的可分除点域，原截面芽模p超越，有限精度由真除法函数控制。"
     }
   ]
 }
