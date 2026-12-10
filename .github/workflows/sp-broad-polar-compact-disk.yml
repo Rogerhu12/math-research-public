@@ -1,4 +1,4 @@
-name: Develop two free Cartesian polar disks over the fixed two-drop sphere
+name: Develop two convergent polar disks across the second curvature drop
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -49,12 +49,15 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_cartesian_polar_disk.py" > free_cartesian_polar_disk.py
           test "$(git hash-object free_cartesian_polar_disk.py)" = ab5c98f59dc23bca85f9133432d121ef6867a9f2
           test "$(wc -c < free_cartesian_polar_disk.py)" -eq 11913
-          python -m py_compile free_cartesian_polar_disk.py
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/complex_goursat_polar_disk.py" > complex_goursat_polar_disk.py
+          test "$(git hash-object complex_goursat_polar_disk.py)" = b18a27d2f6571bdd4af91800ff7a197f15f5ced7
+          test "$(wc -c < complex_goursat_polar_disk.py)" -eq 6630
+          python -m py_compile free_cartesian_polar_disk.py complex_goursat_polar_disk.py
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python free_cartesian_polar_disk.py
+          python complex_goursat_polar_disk.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-free-cartesian-polar-development
-          path: ${{ runner.temp }}/free_polar_native
+          name: sp-goursat-radial-polar-disks
+          path: ${{ runner.temp }}/goursat_full_polar_native
           if-no-files-found: error
