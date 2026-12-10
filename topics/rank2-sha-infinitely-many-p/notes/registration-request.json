@@ -3,53 +3,53 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1803,
-      "source": "notes/2026-12-10-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md",
-      "result": "results/R1803-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md",
-      "title": "The even horizontal logarithm as a harmonic ternary theta weight and its full affine line of values",
-      "summary": "水平对数的偶部有真正三元调和二次权，在旧微分非零处沿一条仿射线可取遍剩余域所有值。"
+      "number": 1810,
+      "source": "notes/2026-12-10-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md",
+      "result": "results/R1810-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md",
+      "title": "The study-prime Frobenius and two trace tests in the marked ray residue field",
+      "summary": "正下对数密度的研究素数在许多原单侧射线域中有满剩余次数。原迹生成未分歧整环，共轭剩余张成维数大于 5p/8，两个指定 Artin–Schreier 幂迹读出原二、三阶矩。"
     },
     {
-      "number": 1804,
-      "source": "notes/2026-12-10-almost-all-horizontal-terms-are-nonzero-even-inside-one-fixed-tame-weight-and-one-common-conductor.md",
-      "result": "results/R1804-almost-all-horizontal-terms-are-nonzero-even-inside-one-fixed-tame-weight-and-one-common-conductor.md",
-      "title": "Almost all horizontal terms are nonzero even inside one fixed tame weight and one common conductor",
-      "summary": "固定同一驯权和任意固定下降前缀，延伸到同一高素幂导子后的水平偶部非零比例下极限至少为一减去 O(1/p)。"
+      "number": 1811,
+      "source": "notes/2026-12-10-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md",
+      "result": "results/R1811-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md",
+      "title": "Arbitrary consecutive full Hilbert class sums on one ray with prescribed tame weights",
+      "summary": "在任意辅助下降前缀后，可沿一条公共路径指定相邻两层的全部 Hilbert 类加权和，进而在所有更深层同时保持该子树的整和非零。"
     },
     {
-      "number": 1805,
-      "source": "notes/2026-12-10-the-common-denominator-of-the-original-cm-inverse-at-almost-all-bounded-translates-in-one-fixed-number-field.md",
-      "result": "results/R1805-the-common-denominator-of-the-original-cm-inverse-at-almost-all-bounded-translates-in-one-fixed-number-field.md",
-      "title": "The common denominator of the original CM inverse at almost all bounded translates in one fixed number field",
-      "summary": "在一个固定圆分域中，几乎全部有界平移上的原逆差分整截断公共分母都有同一精确二次主项。"
+      "number": 1812,
+      "source": "notes/2026-12-10-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md",
+      "result": "results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md",
+      "title": "A single rational heat germ with disjoint native and nonnative inert Frobenius spectra",
+      "summary": "同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。"
     },
     {
-      "number": 1806,
-      "source": "notes/2026-12-10-the-common-rational-cartier-profile-at-both-types-of-prime-of-the-fixed-squared-hermite-series.md",
-      "result": "results/R1806-the-common-rational-cartier-profile-at-both-types-of-prime-of-the-fixed-squared-hermite-series.md",
-      "title": "The common rational Cartier profile at both types of prime of the fixed squared Hermite series",
-      "summary": "固定平方 Hermite 级数在两型素数的平凡角有同一有理函数的 Cartier 返回公式，惯性处全角首次 Euler 积分有界。"
+      "number": 1813,
+      "source": "notes/2026-12-10-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md",
+      "result": "results/R1813-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md",
+      "title": "Primitive slopes at many one-sided primes for one study prime",
+      "summary": "同一研究素数下任意多至幂次个单侧导子的完整乘积，在超过八分之五的本原斜率上得到同一有界阶且可指定非平凡 Frobenius 值。两个原值的相对迹另有精确秩。"
     },
     {
-      "number": 1807,
-      "source": "notes/2026-12-10-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md",
-      "result": "results/R1807-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md",
-      "title": "The exact ordinary common denominator of the first Euler primitive of the integerized squared Hermite sequence",
-      "summary": "整化平方 Hermite 序列的首次 Euler 积分公分母恰为分裂素数的最小公倍数部分。一条固定有理序列在平凡角的三阶积分检测原通常有限。"
+      "number": 1814,
+      "source": "notes/2026-12-10-integral-hecke-witt-coefficients-of-the-original-squared-hermite-sequence-and-an-entire-error.md",
+      "result": "results/R1814-integral-hecke-witt-coefficients-of-the-original-squared-hermite-sequence-and-an-entire-error.md",
+      "title": "Integral Hecke–Witt coefficients of the original squared Hermite sequence and an entire error",
+      "summary": "对原平方 Hermite 序列施以固定 CM 特征的 Möbius 反演，除以指标后所有好素位皆整，其指数型母函数与原首次积分只差一个整函数。"
     },
     {
-      "number": 1808,
-      "source": "notes/2026-12-10-the-two-oriented-ordinary-frobenius-operators-on-every-euler-primitive-of-the-original-squared-hermite-series.md",
-      "result": "results/R1808-the-two-oriented-ordinary-frobenius-operators-on-every-euler-primitive-of-the-original-squared-hermite-series.md",
-      "title": "The two oriented ordinary Frobenius operators on every Euler primitive of the original squared Hermite series",
-      "summary": "两个方向互逆的 CM Frobenius 合成有理算子，在全部普通角对任意阶 Euler 积分控制分母，保留原 Euler 因子代价。"
+      "number": 1815,
+      "source": "notes/2026-12-10-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md",
+      "result": "results/R1815-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md",
+      "title": "One compatible quadratic on all tame directions in the ramified test and two coordinates sufficient after any prescribed tail",
+      "summary": "全部驯斜率的两枚野局部检验可归一为同一个二次式和一个仿射式。若有失败，固定至多两个素数即可在任意指定其他斜率后仍使大部分取值失败。"
     },
     {
-      "number": 1809,
-      "source": "notes/2026-12-10-the-even-and-odd-slopes-of-the-two-step-inert-frobenius-on-the-full-squared-hermite-series.md",
-      "result": "results/R1809-the-even-and-odd-slopes-of-the-two-step-inert-frobenius-on-the-full-squared-hermite-series.md",
-      "title": "The even and odd slopes of the two-step inert Frobenius on the full squared Hermite series",
-      "summary": "惯性处两步 Frobenius 在各角有精确单位返回，非平凡角斜率均奇，唯一偶斜率是原平凡角阶数的两倍。"
+      "number": 1816,
+      "source": "notes/2026-12-10-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md",
+      "result": "results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md",
+      "title": "One rational Euler primitive on all inert critical disks without a tame projector",
+      "summary": "按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。"
     }
   ]
 }
