@@ -1,0 +1,8 @@
+{
+  "source_commit": "87f2b403c7373ffa462724afe2bb9f789883f370",
+  "retained_current_manifest": "results/runs/48538448940/extension-1-H020-free295-i14-group01-two-saved-points-1540-to-2218/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3244,
+  "tracked_directory_before_bytes": 199195542,
+  "registry_sha256": "6ec10053ffe1de549f6399697a56c8b4492ccaa7bb9de867019904498af78b90"
+}
