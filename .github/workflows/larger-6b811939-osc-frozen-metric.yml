@@ -1,4 +1,4 @@
-name: Continue only the previously uncovered true torus curvature cells and retain the exact source archives
+name: Correct the finite Nyquist multiplier and execute the registered normal-turning paths
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,42 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '0 0', word: residualTensor0x0}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '0 1', word: residualTensor0x1}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '0 2', word: residualTensor0x2}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '0 3', word: residualTensor0x3}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '0 4', word: residualTensor0x4}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '0 5', word: residualTensor0x5}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '2 0', word: residualTensor2x0}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '2 1', word: residualTensor2x1}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '2 2', word: residualTensor2x2}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '2 3', word: residualTensor2x3}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '2 4', word: residualTensor2x4}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '2 5', word: residualTensor2x5}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '4 0', word: residualTensor4x0}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '4 1', word: residualTensor4x1}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '4 2', word: residualTensor4x2}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '4 3', word: residualTensor4x3}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '4 4', word: residualTensor4x4}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '4 5', word: residualTensor4x5}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '5 0', word: residualTensor5x0}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '5 1', word: residualTensor5x1}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '5 2', word: residualTensor5x2}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '5 3', word: residualTensor5x3}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '5 4', word: residualTensor5x4}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '5 5', word: residualTensor5x5}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '6 0', word: residualTensor6x0}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '6 1', word: residualTensor6x1}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '6 2', word: residualTensor6x2}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '6 3', word: residualTensor6x3}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '6 4', word: residualTensor6x4}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '6 5', word: residualTensor6x5}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '7 0', word: residualTensor7x0}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '7 1', word: residualTensor7x1}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '7 2', word: residualTensor7x2}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '7 3', word: residualTensor7x3}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '7 4', word: residualTensor7x4}
-          - {driver: quarter_screw_continue_remaining_shape_operator_cells.py, args: '7 5', word: residualTensor7x5}
+          - {driver: quarter_screw_nyquist_rear_closure.py, args: '0', word: finiteGeodesicTurnRearClosure0}
+          - {driver: quarter_screw_nyquist_rear_closure.py, args: '1', word: finiteGeodesicTurnRearClosure1}
+          - {driver: quarter_screw_nyquist_rear_closure.py, args: '2', word: finiteGeodesicTurnRearClosure2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -89,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('2717eb32dcfbbf783c7bd318af96413fd598a2f0',3345)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('546799890bd61892433f35171b71cfacd9c5b2be',9426),('a84c7e1a2e670afe19727bcd1a6acec313a63f55',637)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -98,12 +65,11 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
           python -m py_compile *.py
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
-          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
@@ -115,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
