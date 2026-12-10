@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：dab896b93d8b4fe6f6339edf2f6bf49b8b8a55c4
+最近读过的提交：bb5a2dfbce5446ebbda4d02db18c875be6cec9ec
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,10 +27,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1709：One common set of slopes for simultaneous nonzero primitive split traces at every depth
-
-一浅多深分裂域中仅须排除同一组至多 e 条非零斜率，任意指定深度的本原迹均给实际秩一和完整有限主部。[完整证明](results/R1709-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md)。
 
 ### R1710：The actual and reduced negative fixed groups in a minimum split field
 
@@ -59,3 +55,7 @@
 ### R1716：The first integral split moment and the divisible original Selmer module at arbitrary precision
 
 任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。[完整证明](results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md)。
+
+### R1717：A Sidon bound and one exterior zero divisor for the original first-level division readings
+
+原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。[完整证明](results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md)。

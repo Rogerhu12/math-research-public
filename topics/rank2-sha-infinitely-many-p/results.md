@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1717（A Sidon bound and one exterior zero divisor for the original first-level division readings）**。原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。[完整证明](results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md)。
+
 - **R1716（The first integral split moment and the divisible original Selmer module at arbitrary precision）**。任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。[完整证明](results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md)。
 
 - **R1715（Remove all missing components and recover the point lattice without a constant scalar）**。逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。[完整证明](results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md)。
