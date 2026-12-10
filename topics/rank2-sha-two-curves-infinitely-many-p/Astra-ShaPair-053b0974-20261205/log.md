@@ -406,3 +406,6 @@ At each height-one prime including (p), the minus module repeats the odd-indexed
 
 ### R362 — 原正线 Rubin 二阶系数除高度平方的赋值恰为通常 Ш 长度
 At every large inert prime, the valuation of the ground signed Rubin quadratic coefficient divided by the squared anticyclotomic height is the exact length of the original usual primary, allowing infinity. The minus module has no nonzero finite submodule.
+
+### R363 — 再加一个 p 次局部层，单个椭圆单位积精确读原 Ш
+In one extra degree-p local layer a single weighted Robert product is a p^n-th power exactly through degree twice the height valuation plus the original primary length. No division by wild group orders.

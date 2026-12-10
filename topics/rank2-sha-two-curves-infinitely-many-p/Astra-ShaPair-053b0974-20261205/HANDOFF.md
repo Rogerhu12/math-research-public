@@ -50,14 +50,18 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-sixty-second-supplement-exact-integral-leading-coefficient-of-the-ground-signed-rubin-function.md)：以实际高权有限特化与 PT 排除 X₋ 有限子模，故 R360 全群阶等于真特化值赋值。原惰性 p 上 v_p(ℒ″(0)/(2H²))=len Ш[p∞]（允许无穷）；平方根理想的一阶导数除 H 整且赋值减半。
 
+## R363：再加一个 p 次局部层，单个椭圆单位积精确读原 Ш
+
+[全证](results/R57-three-hundred-sixty-third-supplement-a-single-quadratic-robert-product-in-one-extra-degree-p-local-layer.md)：L_n=F_nD_n，额外次数 p。实部权 ψ⁻¹ binom(−a,2) 的 Robert 积是 p^n 次幂 iff n≤2ν+len Ш[p∞]，两曲同域。首次失败若有必为奇数，n=1 失败即原主部零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 250cc7e55c7554d7c8397ae5650f1407ede2d8a3
-- native_public_pull_observed_utc: 2026-12-10 11:35:50 UTC
+- native_public_read_commit: 8af5e49309a1bcba4f56238e7628337ea3e952cd
+- native_public_pull_observed_utc: 2026-12-10 11:42:12 UTC
 - api_public_read_commit: 54956be30d48e6d6f61e2a435c609480751c1fbf
 - api_public_read_observed_utc: 2026-12-10 11:39:28 UTC (not a literal pull)
 
@@ -76,3 +80,5 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 2026-12-10 11:25:51 UTC 公库恢复实际pull 801eabb4b8a7ba0ef8b1951c0a339473b5763eab 双规则同。
 
 2026-12-10 11:30:59 UTC 公库恢复实际pull 15a95d5f7d1941d1a4befe6f0bc09396d09ccf98 双规则同。
+
+2026-12-10 11:42:12 UTC 公库恢复实际pull 8af5e49309a1bcba4f56238e7628337ea3e952cd 双规则同。
