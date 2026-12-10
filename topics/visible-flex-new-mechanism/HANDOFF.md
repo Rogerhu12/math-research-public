@@ -21,6 +21,8 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之51d4a966/48504706316待回，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
 
+[两相同g亦受此限](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)；462789ad双口七维整圈实算已触。
+
 ## B global：真负肩、圆座耗尽与剩余整帽
 
 [整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。

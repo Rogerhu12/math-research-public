@@ -168,3 +168,5 @@
 - [整盘七分量同一边权](results/R940-a-single-boundary-mixture-must-reproduce-all-seven-infinitesimal-motions-of-every-interior-cap-point.md)：正帽内任一点的瞬时转向量Y、平移C与Y·C须由同一组全支撑边界权重平均，极点为(N,−N×X,0)。
 
 - [真实接缝七维向内锥](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)：仅全域C²粘接时用分布向内迹，抛物端口上严格二次暴露的方向必须指向规定侧，转斜率孤零也可判。
+
+- [相邻两相的七元边界判据](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)：平均浸入仍正，割线为其无穷小等距场；不需帽内径向或时间导数，唯一最大且严格外向即排。

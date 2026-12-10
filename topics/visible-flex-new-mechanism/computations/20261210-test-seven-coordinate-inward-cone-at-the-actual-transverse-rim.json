@@ -1,0 +1,9 @@
+{
+  "input": "restored-beta-port/waist-split-beta-shared-full-belt-8192.npz",
+  "sha256": "462789ad00b8fa207aa9299a90c58cbbbc8ced3196521dc0ed495198ddea0953",
+  "artifact": 16395566915,
+  "zip": "3645a97cd3524c5f97e19ca8b7b55c5fdfc1a48c9a4374b4a3f89b64c33faf8b",
+  "run": 48526952852,
+  "job": 149084089498,
+  "contacts": "1:2048:4 on original 8192 normal angles; all opposite knots"
+}
