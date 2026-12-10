@@ -15,23 +15,17 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：实际六控末场与大幅续接
+## A root：直接续真实六控积分场与长肩外帽
 
-[本次切换前H全文](notes/2026-12-09-handoff-before-positive-local-radial-integration.md)保全部母面/二阶/旧固定β、真Gauss恒等式、旧失败及源回执。构造改变g不是等距时间，不重旧科学。
+[本轮切换前完整H](notes/2026-12-10-handoff-before-extended-defining-integrals-and-dense-physical-contact-exchange.md)保存五步、完整局部V/正局部P转移、联合幅控失败及所有原父回执，沿链均不重做。当前受理的全局积分母场 **81789f38**：48423546263/J148730962821/art16344846059，ZIPfc8030e5，K16/N256、q=.070、β=.0838538890451812，actual-final-radial-minimax.npz。五实际主率步，独网闭Gram8.40645e−8、竖见证.0370951；第六轮corrector未闭。其自定义有限闭世界 **6294025b** 已整域三Gram≤1.204165e−7、D<2.078080、reach≥.24828448（48425949758/art16343934179），尚欠宏观同g全时族。
 
-[五个完整主率选择步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263/J148730962821接收5步。当前原生末态 **81789f389d91afcb32005d120b9f97985c38f21c0dd3b08099b605092c94cd99**，K16/N256、q=.070、β=.0838538890451812；六控完整值在note。art16344846059/ZIPfc8030e5，末文件actual-final-radial-minimax.npz。主率样值3.13235→2.90785，新1063×504字面C²闭三Gram8.40645e−8、真竖见证.0370951。第6轮各半径在1.03..2.66e−9 corrector停滞，全拒；不能说无下降。
+[正局部P完整回执](notes/2026-12-10-positive-local-radial-integration-preserves-the-input-but-does-not-close-the-corrector.md)48427982760两初转移保存闭Gram约8.42e−8；各24次LSMR下降但平方LU均败，两corrector未闭。K16末a9c097a5闭Gram8.4056e−8，K20末f1bed332为9.6883e−6，未启动幅续接。第一轮联合幅/六控48428715226亦零接收，均不重跑。
 
-81789f38定义的新有限C²闭世界 **6294025b** 已按其自身六控及β全域复核：512整胞/全角/真极/圆柱，三Gram相对算子≤1.204165e−7，D<2.078080、双侧reach≥.24828448，超D/10>.04047656。原生48425949758/art16343934179；单像尚欠同g连续双宏。[完整证书](notes/2026-12-09-an-explicit-material-interface-for-whole-finite-Fourier-cap-certificates.md)。
+新 **0d7dc103** 源直接恢复81789f38的原生全局积分系数，以至少113位算术重算定义Gauss积分、完整保留方程Jacobian及真实线性残差修正；完整物理QR备用，仍过1e−9/.003/1ppm原门。实际末态以可移植十进制保存，先原幅再逐小幅续；改变β属于建设g而非等距时间。新源/配置：computations/20261210-extended-defining-integrals-and-full-correction-of-the-fifth-compact-field.json；不得将局部P系数误认全局系数。新物若受理须用90c7b38e接口重算自身质量/全域管，不能迁旧证。
 
-此前[积分.070恢复](notes/2026-12-09-integral-compact-continuation-and-the-first-curvature-minimax-trial.md)48417365891/d0d4是不同g；.075K16/K20失败、K24旧零行错误无末态，均保。局部样条[物理拟合失败](notes/2026-12-09-the-physical-height-only-spline-transfer-loses-its-degenerate-endpoint-control.md)与[完整V转移](notes/2026-12-09-the-complete-radial-greville-transfer-preserves-the-actual-cap-but-not-the-square-newton-step.md)已分清：后者48424936643 N256/384真实投影>.886、闭三Gram约1.3e−7，但平方LU两次零接收。
+[长肩外帽14步及漏峰](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)48434065806/art16347802434，385实际XYZ系数末 **6c732c59**。旧芯独网焦1.899094、Gram .7506661，仍失败；14步及1056种子均不重做。B的新整带1ppm芯 **6047883f** 已与不变14步系数真接（48434994874），新组合焦约1.545..1.562而非沿旧价。
 
-**0093a27c正局部积分基**：P为七次局部B样条，V=a+∫(y−t)t²Pdt，六点Gauss逐结点正累积，严格腰前三导零；只恢复81789f38，不重旧Newton。继承完整实际Cartesian/J门，平方校正附线性真残，失败可作完整物理LSMR下降，1e−9/.003/1ppm门不改。[联合幅/六径控第一轮](notes/2026-12-09-the-first-joint-amplitude-and-six-material-control-correctors-have-no-accepted-increase.md)48428715226六个目标q=.070625至.09均未过corrector，接收0，祖态81789f38不变；大两步残仍明显，小步约1e−9停滞，后续几何门未执行。[正局部P完整回执](notes/2026-12-10-positive-local-radial-integration-preserves-the-input-but-does-not-close-the-corrector.md)48427982760：两转移闭Gram约8.42e−8；各24次LSMR实下降，但平方LU均败、两corrector均未闭。K16末a9c097a5闭Gram8.4056e−8，K20末f1bed332已9.6883e−6，幅续接未启动。保实际态，下一改完整线性预条件/扩展精度，不重转移。C已提供任六控/β/position的整域三Gram/真管接口，须每个新物各自重算质量和系数，不能迁旧证。
-
-同一最终物仍欠宏观同g非恒像全时族、全时管及最终冻结精化；小幅静态像不完成。
-
-根接 B 的唯一735bfcd2谱延拓，以85bf65bc的385全XYZ方向真收14步；[完整回执与漏峰](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)：48434065806/art16347802434，末系数**6c732c59**。独立181×366焦2.599143→1.899094，guard仅1.533333；全Gram反升.7506661，仍失败。下一直接续该末场，把漏峰位置和guard谱梯度纳入约束，保整个负肩物二迹；后换B新芯须重价整物。旧1056种子搜索不重。
-
-外帽现已实接B的整带1ppm新芯**6047883f**（48434994874实际整物桥，14步系数不变）；新 **9fd1c282**（48436409888/J148776288165）直接续此真组合，加入密几何足、全部实际腰/径结点及完整guard三Gram导数，独网再换地址，每个候选/接受末态均存。不能把原旧芯1.899焦迁到新物；桥新独网约1.545..1.562仍超限。
+新 **9fd1c282**（48436409888/J148776288165）直接续该新组合；密物理接触、真实腰/径结点及完整guard三Gram梯度共同进入步，候选及接受数组逐步保留，末再用独立地址重价。全帽及其同g时间族未完成。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

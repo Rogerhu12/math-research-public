@@ -479,3 +479,8 @@ D　48414806441/48414828598实返，两种真实世界半步分别过端点和�
 ## 2026-12-10 00:07 UTC — root：实际双partial-pull同源接续
 
 在旧48394482149到期前续同一8ae463c0/2470ecfe同步源及共用actual-dual-partial-pull-continuation.yml，320min/20min间隔不改。新run须先真正pull公/私仓及读三README差异并实推同步回执，才可按精确旧run/trigger/path退旧；不新增身份或使用用户令牌。科学源继续运行。QUEUE本会话进行中，根b9484a59/题54ea7190/私根f91824ac已读，变化即读diff。
+
+
+## 2026-12-10 — actual integral field, extended defining quadrature and full linear refinement
+
+Astra-new-mechanism-4fe8b2c7-20261202. Directly restore the accepted 81789f38 native integrated-Chebyshev coefficients; do not repeat the recorded local-P transfers or the old amplitude trials. The new source 0d7dc103 recomputes its defining Gauss integrals and complete retained Jacobian with at least 113 real mantissa bits, verifies a full directional derivative, refines the actual physical linear residual, and retains complete-equation pivoted QR as a proposal fallback. The original construction and literal Cartesian gates stay unchanged. Portable decimal states are saved before the derivative gate and after every actual correction. The task-owned workflow .github/workflows/extended-defining-integrals-and-full-correction-of-the-fifth-compact-field.yml launches this native continuation; this outside-topic change is authorized by the root native-computation rules. Source, parameters and run identity remain in git; recoverable numerical arrays remain in native artifacts. This is construction with free beta, not a fixed-metric time family.
