@@ -498,3 +498,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[双投影绕数](results/R940-the-vertical-rotation-and-translation-loop-on-a-true-mouth-can-have-no-negative-winding-and-must-cover-the-pole-twice.md)：竖向旋转与平移绕数非负，极点值离口时至少二，水平对偶四分口相反。
 
 - A：[十五面积](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)：同一非负权可由真口有向面积测；全物支撑与高度给新双边界。
+
+- A：[每步双胞全角](notes/2026-12-10-recomputing-the-actual-closed-wave-in-every-surface-step-cures-the-two-cell-focal-loss-on-both-maps.md)：22+25步后实展焦.967516、全盘独焦.968515、独谱.044779，两图一喷差仍.037144。
