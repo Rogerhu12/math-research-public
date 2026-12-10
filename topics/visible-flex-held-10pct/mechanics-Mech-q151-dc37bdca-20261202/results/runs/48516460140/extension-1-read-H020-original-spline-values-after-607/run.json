@@ -1,0 +1,42 @@
+{
+  "attempt": "1",
+  "case": "read-H020-original-spline-values-after-607",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H020_original_spline_values_after_607_4f20805d.json",
+      "--plan-sha256",
+      "12d7d1b73da466e145a47bff80864bd06e09936ec91e9c8fc72282b7367a7196",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "read-H020-original-spline-values-after-607",
+    "script": "read_H020_original_material_work_and_spline_value_reuse_4f20805d.py"
+  },
+  "outputs": {
+    "H020_full_shifted_direction_readback.json": {"bytes": 24062, "sha256": "6aa29260a86cf46bfe263d5c42aa69c50bf9c29e0e235e112ece4e31e58a91e4"},
+    "H020_measured_total_ray_inputs_0000.json": {"bytes": 21800, "sha256": "2af499826d41ff3b03e6401f95809830486b22f8f1b8fee41a66fa0422a05cb3"},
+    "H020_paired_paired_search_0000.json": {"bytes": 20103, "sha256": "c4979a714ebff1045c4ac1736df12dba33b7395a9ef9db1eaeb983ecdc284e63"},
+    "H020_paired_paired_search_0005.json": {"bytes": 50788, "sha256": "5cdfc7452c5d2aa41a103102ca064f96f8bb6adf97349816d30c3a45ac85aa7d"},
+    "H020_paired_paired_search_0008.json": {"bytes": 69739, "sha256": "cba8c68513dd4682c73feb85f65aa2641e0f2b26ac3dd907614dbd29a49e6e09"},
+    "W1_native_material_capture/capture.json": {"bytes": 1748, "sha256": "d3d0c72dc86f561e3c848e79c04df934dc50f287104b0f7da3f8d92dd03995e2"},
+    "actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json": {"bytes": 91947, "sha256": "152f1ab0a48aaa0e08ca62df678f18dae654e0a68118f985e52fee61d266666c"},
+    "registered_blob_prefetch.json": {"bytes": 26383, "sha256": "22fe846eb7d9c548d1e5e1296dad7f066d41b78839160cbe38eb5eebeac63fcd"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "a0b7e2b52a8fd3a9b887ecfb823642986074042210790652aed2e91a8513f1f6"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "7a512d85ee82efd94e6b58c1d868e2e6f9101b6d8cbbb81e40329e4fcdbedee0",
+  "run_id": "48516460140",
+  "script_sha256": "c8964ade94e0c3f95bf3e2f8007fc35a8a315571d5769fcd4fe47f4c0e81579e",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "02f58c235c7c6ec2381ec5c0c998e8aa72473f74"
+}
