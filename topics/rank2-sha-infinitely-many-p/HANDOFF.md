@@ -15,3 +15,5 @@
 even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X横列，仅留一CM方向全部primitive l^h扭点三次加权迹。每深度均保真实向量，且无条件二阶只按显式单位比例变化，不将深度数量当独立输入。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
 
 实际同步：2026-12-10 00:47:34 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b0f54a5b4514e39ea0960f7a477d3f30a407d12d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 00:47:37 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a56fda75b48aba91256ffd8593345f3e2f0b394e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
