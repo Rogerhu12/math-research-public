@@ -7,6 +7,15 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
+## 最新缩小的缺口与严格区别（R1579–R1581）
+
+- [R1581](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md) 把绝对首活动层压到 $h(p)\le3$：所有充分大的 $p$、全部野层 $n\ge3$、全部允许 tame 角同时，正号给出非平中心值非零。对原 native 理想，故有全尺寸系数上界 $p^2\tau+p+1$。在大惰性 $q$ 的小公因子允许轨还能选角使参考分母所有真极严格在首圈内；最近极圈的总重数仍进入上界。
+- 对任意固定充分大惰性 $p$，R1581 的同轨代数截面与辅助普通素数切向量证明 $\{F_p(\xi X-1):\xi\in\mu_{p^\infty}\}$ 在 $\mathbf C_p(X,\log X)$ 上代数独立。每一盘上的限制非零，但积分零并不意味着限制零。**待证**：对首个活跃父盘即停止的有限截断，给出总活跃电流下界，或直接从原 Hankel 测试除掉比例损失。不能在一个父盘内只保留某个非零后代而丢掉其余有支撑的盘。
+- [R1580](results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md) 已给 $B(1)=1$ 的短面插值及所有阶矩同余。双素、密集素群的中心代表把首导高度压至主项 $\log N$，尚缺严格节省；不可忽略换代表引起的 $N$ 倍项。
+- [R1579](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md) 已算出原模单位商与 $T_7$ 作用、匹配 Eisenstein 的两向整体扩张、648 点圆分范数的精确 Stickelberger 倍率及固定 $K_3$ 特殊化。该范数杀掉原逆椭圆角色。原严格群 $X$ 除一维严格 MW 线才是 $V_p\Sha$，原 cup 本原只给一行。须界整个 $X$ 的维数。
+
+以上没有增加一条独立的原曲线秩界。对固定原比值，已排除整盘恒零、深层正号扭转为零或辅助分母出现临界圈极点这些情形；尚未排除增广零。严格群路线的精确充分命题是：对无穷多个研究素数，$\dim_{\mathbf Q_p}X\le1$；例如证明整个有理对偶由同一原 cup 生成（后者为较强条件）。这里 $X=\ker(H^1(G_{K,S},V)\to\bigoplus_{w\in S}H^1(K_w,V))$，$V$ 为 R1579 选定的 CM 直线。辅助一维生成结论尚不在此对偶中。
+
 ## 最近推进后仍须付的共同非零
 
 原 $J_m(L)$ 的所有尺寸已经统一：R1575 给首层活跃时 native 精确系数 $\tau=1+v_pL$，一般活动父盘数 $s$ 给 $(p^{h-1}\tau+v_p((p^{h-1})!))/s$。R1578 进一步证明所有充分大研究素数有同一个绝对首活动层上界 $h(p)\le n$，惯型 $\kappa_n=O_n(1)$。该输入使用原 CM 特征、固定正号层的完整 AFE 和真实 theta/Dwork 转移，不能再重复把“存在绝对层界”列为缺口。尚缺活跃占比和全素成本；低阶 base-$p$ 数位能给真实活动父盘数，但仅知 $h,\kappa$ 不保证正比例活跃。
