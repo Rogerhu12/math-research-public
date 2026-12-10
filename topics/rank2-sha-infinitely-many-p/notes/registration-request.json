@@ -1,21 +1,13 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [
-    {
-      "number": 1614,
-      "source": "notes/2026-12-10-one-quotient-of-two-original-theta-taylor-coefficients-at-split-and-inert-primes.md",
-      "result": "results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md",
-      "title": "A common quotient of two original Taylor coefficients",
-      "summary": "原theta相差六阶的Taylor系数商在两型同时保有原有限性判据，已有必非零子式和本素整除，仍缺该子式的其余分母界。"
-    }
-  ],
+  "supplements": [],
   "entries": [
     {
-      "number": 1616,
-      "source": "notes/2026-12-10-the-two-horizontal-cartier-tests-as-independent-quotients-of-geometric-periods-and-their-common-minor-denominators.md",
-      "result": "results/R1616-independent-horizontal-tests-and-common-minor-denominators.md",
-      "title": "Independent horizontal tests and common minor denominators",
-      "summary": "两型原水平检验是代数无关的固定几何周期商；全部联合小行列式有共同分母界，并有有限满秩窗。"
+      "number": 1617,
+      "source": "notes/2026-12-10-the-full-wild-trace-zero-lattice-and-the-native-inert-heegner-coefficient-at-conductor-p-squared.md",
+      "result": "results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md",
+      "title": "The wild trace-zero lattice at conductor squared",
+      "summary": "惯性原系数为单位等价于第二层实际目标对数的指定驯投影及其野共轭生成完整迹零整格；赋值也给任意有限余长。"
     }
   ]
 }
