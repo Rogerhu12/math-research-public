@@ -12,9 +12,9 @@
 | H060固定/自由80° | 4197原三源已驻；4221新增24方向r=.0772180099723；同点4436/4436；[两个试点4436块按序复核一致](../../results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/output/actual_H060_aggregation_of_saved_paired_material_ranges.json)，全/半步已拒，短组128/4436；无新4221接受场 | 原4221列实测完成；4221驻定与4197→4221共同中面待核；[旧中面2.0489539%](../H6_80.md) |
 | H080固定/自由50° | 67步；四源余力≤5.02247e−6；48×512→1024同场17量最大差.001401% | 旧1866与新1869混合积分中面差3.14514%；同规则1866受理1步，r=.000987873未驻 |
 | H080固定/同步返310° | 15步，G5/4096原3599列r=1.406377e−5，48→96同场11量差≤.078% | 接触已精确重放；G3、G5/2048余力.000287988、.000281199均未驻 |
-| H080软/同步90°，657 | 48→61步；r32=.0240214510493，52步后降幅极小 | 新场驻定、原654→657共同中面；旧源/外内不重开 |
+| H080软/同步90°，657 | 61→67步，r32=8222.284，末18列的峰值交替变化 | 新场驻定、原654→657共同中面，旧源与外内峰沿用 |
 | H080软/自由265° | 五步，原3023列r=.001581555014；i5 1988/4436 | 驻定、源/面、270°峰两侧原核对 |
-| H080软/自由275° | 三步，原3023列r=.08184539693；i3全、半步均拒，短组3858/4436 | 同265° |
+| H080软/自由275° | 六步，原3023列r=.06438224177 | 驻定、源/面、270°峰两侧原核对 |
 
 ## 0.8 mm 软指自由两邻点的原方向
 
@@ -25,6 +25,8 @@
 [原K12与K16](../../results/runs/48594991472/extension-1-H080-free-resume-M20-directions-after-0-complete-restrictions/output/actual_H080_free_seven_dispatches.json)的控制、刚度和方向均已恢复。K20在同一无AVX512F的环境中控制、刚度均未命中，对这一级未签收。
 
 ## 0.8 mm 软指同步90°
+
+[第61至67步](../../results/H080_sync657_projected_force_and_accepted_work_61_to_67_4f20805d.json)。第64至67步原652个方向中，绝对峰都在第649列（从0计），有号值分别为+131.17、−8222.87、+131.15、−8222.28。第67步前632列峰.02339008，两指行程方向峰.00275920，均高于原门槛。第66→67步成对功−1.01535×10⁻¹⁰ N·mm，降能不保证余力逐步下降。来自运行48569400177的16446002698.zip。执行 `python scripts/H080_sync657_projected_force_and_accepted_work_61_to_67_4f20805d.py --archives DIR`，使用[原运行参数及归档](../../parameters/read_H080_sync657_after_61_steps_and_the_first_unassigned_ray_4f20805d.json)。
 
 [新方向的二次型核对](../../results/runs/48620487444/extension-1-H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices/output/H080_s657_measured_quadratic_forms_for_future_directions.json)。取原半径候选10⁻⁴，第52、56、61步的原652维矩阵预测降能分别为2.380832、2.381058、2.380933 ×10⁻⁶ N·mm。按原双精度条目作精确乘加，三次回代相对模型降能的误差均低于2.27×10⁻¹⁴。此处没有新材料试点，不能据此认定新步已受理。
 
@@ -93,6 +95,10 @@
 [第5场](../../results/runs/48572950256/extension-1-read-H080-free265-continued-pair-after-the-two-recorded-finger-values/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json)，两指开力9.553750、9.553734 N，上极矩+.120791208 N·m，幅比.337974。膜4.054576、弯83.728166、接触罚.301118、指簧91.279139 mJ，合计179.362999 mJ。第3→5场新坐标投影余力从.0507101降至.0363078，而原尺度上估从.0710486升至.0887768；上估并非原方向实测。下一对全步与半步已完成[1988/4436块](../../results/runs/48572950256/extension-1-read-H080-free265-continued-pair-after-the-two-recorded-finger-values/output/H080_new_coordinate_material_0000.json)，未作判步。
 
 ## 0.8 mm 软指自由端 275° 的搜索
+
+[新增三场的原3023方向](../../results/H080_free275_original_projection_at_states_4_to_6_4f20805d.json)。第4、5、6步的峰依次为.07774226、.05435064、.06438224。第6步的峰位于从0计第6列，原压力、曲率、指簧各组为.02589779、.00262029、.02796089。幅比.3135152，两指9.53770/9.53768 N，上矩−.1119532 N·m。第5→6步的总势从179.402362降到179.400686 mJ，余力却回升。这个读数只说明局部修正进度。两种原方向投影的绝差均低于3×10⁻¹⁶，不能据此认定平衡。
+
+在工程目录把归档按 ID 命名为 ZIP，目录记为 DIR。运行48568599335的16444638269.zip与基底运行48606231236的16435832221.zip使用原文。执行 `python scripts/H080_free_successors_in_the_original_3023_directions_4f20805d.py --plan parameters/H080_free275_after_three_original_projections_4f20805d.json --archives DIR`。参数沿用[已核基底](../../parameters/H080_free_neighbours_original_3023_projection_on_saved_5_3_4f20805d.json)，仅计算第3场之后的投影。
 
 [第3个受理场之后的原决策](../../results/runs/48511871437/extension-1-H080-free275-resume-step-0003-and-538-paired-tiles/output/search/step_0003/group_000/decision.json)：沿既定方向，全步、半步的总势分别升0.08222216、0.00519675 mJ，两者均拒绝。[接着试0.213815749和0.106907874](../../results/runs/48563401793/extension-1-read-H080-free275-resume-step-0003-and-538-paired-tiles/output/H080_new_coordinate_material_0000.json)，已积3858/4436块，还没有新的受理场。步长是优化变量的比例，不是角度或加载量；这一步不能判断物理跳变。
 
