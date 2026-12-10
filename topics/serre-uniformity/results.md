@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed**（已证明）：[完整证明](results/R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed.md)。移动 ℓ=A²+B²、p|B、(A/p)=−1 的真实高斯移位分裂素。在保原二降与局部零类的指定 Frobenius 条件下，全部四次交替矩阵等分布。
+
 - **R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph**（已证明）：[完整证明](results/R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph.md)。原图极化上的非零高斯权一角字符比的共同核含于 μ₄，全部奇素幂均被看见，最大角阶 ≫log p。每个原图在指定标记平移上有无界多个不同本原形式取非零值。
 
 - **R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level**（已证明）：[完整证明](results/R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level.md)。共用真实极号与 K=Q√−r 的 s 个候选层，移动 r 可独立预置各层全部四降矩阵。单极的同时异常候选排除比例至少 1−2^{−s}。

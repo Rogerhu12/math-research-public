@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed**（已证明）：[完整证明](results/R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed.md)。移动 ℓ=A²+B²、p|B、(A/p)=−1 的真实高斯移位分裂素。在保原二降与局部零类的指定 Frobenius 条件下，全部四次交替矩阵等分布。
+
+该定向条件不迫矩阵非退化，故现有一级分裂限制不能单独关闭此支。
+
 **R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph**（已证明）：[完整证明](results/R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph.md)。原图极化上的非零高斯权一角字符比的共同核含于 μ₄，全部奇素幂均被看见，最大角阶 ≫log p。每个原图在指定标记平移上有无界多个不同本原形式取非零值。
 
 这些是原复点上的全纯值，转到实际中心值仍需额外对应。
