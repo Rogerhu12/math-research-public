@@ -69,3 +69,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.403.** [Primitive ramified specializations recover the original Kummer groups](results/R57-four-hundred-third-supplement-primitive-ramified-specializations-recover-the-original-kummer-groups.md). The actual ramified Bloch–Kato conditions coincide at every congruence depth; the eventually finite groups retain the elementary divisors of the original Selmer groups.
 
 - **R57.404.** [Signed supersingular functions and cancellation at negative half-integers](results/R57-four-hundred-fourth-supplement-signed-supersingular-functions-and-cancellation-at-negative-half-integers.md). The full-weight integer bound eliminates all dense half-integer principal parts of the true signed roots.
+
+- **R57.405.** [One list of elementary divisors for both kinds of companions](results/R57-four-hundred-fifth-supplement-one-elementary-divisor-list-for-both-ramified-and-unramified-companions.md). One integral presentation gives the complete eventual spectrum for the two families simultaneously, uniform over unit multipliers even for infinite original primary.
