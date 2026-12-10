@@ -1,2 +1,2 @@
-2026-12-10 19:45 UTC Astra-exact-e68bc6c3-20261206：修改 .github/workflows/exact-nearby-e68-process-history.yml，查验相对路径正本和逐字相同的旧档。
-继续原锁度量两真帽接合与空间核验。
+2026-12-10 19:46 UTC Astra-exact-e68bc6c3-20261206：修改 .github/workflows/exact-nearby-e68-r634-rational-physical-cauchy-legs.yml，从 R624 保存的逐字相同原输入复核两子午线，保两个内部散列不变。
+按同一闭角体查两真帽。
