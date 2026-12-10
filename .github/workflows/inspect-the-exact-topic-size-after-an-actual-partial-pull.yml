@@ -1,4 +1,4 @@
-name: Inspect exact topic size after an actual partial pull
+name: Inspect actual generated report provenance and current topic size
 on:
   push:
     paths:
@@ -48,6 +48,36 @@ jobs:
           receipt={"run":os.environ["GITHUB_RUN_ID"],"trigger":os.environ["GITHUB_SHA"],"time":time.strftime("%Y-%m-%d %H:%M:%S UTC",time.gmtime()),"actual_public_pull_head":head,"topic_bytes":size,"root_readme_blob":cfg["root_readme_blob"],"topic_readme_blob":cfg["topic_readme_blob"],"scientific_work_repeated":False}
           (p.OUT/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
           print("ACTUAL_TOPIC_SIZE_AFTER_PARTIAL_PULL",json.dumps(receipt),flush=True)
+          entries=p.raw_topic_entries("HEAD")
+          choices={k:v for k,v in entries.items() if k.endswith(".json") and any("/"+a+"/" in k for a in ("notes","computations"))}
+          p.ensure_blob_sizes(choices.values())
+          ordered=sorted(choices,key=lambda k:p.SIZE_BY_SHA[choices[k]],reverse=True)
+          rows=[]
+          for path in ordered:
+              size=p.SIZE_BY_SHA[choices[path]]
+              if size<25000:break
+              if any(word in Path(path).name.lower() for word in ("request","configuration","parameter","input","manifest","controls","coefficients")):continue
+              try:value=json.loads(p.outgit(["show","HEAD:"+path]))
+              except Exception:continue
+              if not isinstance(value,dict):continue
+              metadata=[]
+              def meta(q,prefix="",depth=0):
+                  if depth>5 or not isinstance(q,dict):return
+                  for key,v in q.items():
+                      name=prefix+"."+key if prefix else key
+                      if isinstance(v,(str,int,float,bool)) and any(t in key.lower() for t in ("run","artifact","source","blob","commit","trigger","sha","schema","output","generated","completion")):
+                          if isinstance(v,str) and len(v)>240:continue
+                          metadata.append([name,v])
+                      elif isinstance(v,dict):meta(v,name,depth+1)
+                      elif isinstance(v,list) and len(v)<25:
+                          for i,r in enumerate(v):
+                              if isinstance(r,dict):meta(r,name+"["+str(i)+"]",depth+1)
+              meta(value)
+              row={"path":path,"blob":choices[path],"bytes":size,"top_keys":list(value)[:70],"metadata":metadata[:90]}
+              rows.append(row)
+              if len(rows)>=65:break
+          (p.OUT/"old-generated-report-candidate-metadata.json").write_text(json.dumps(rows,indent=2)+"\n")
+          for row in rows:print("EXISTING_REPORT_CANDIDATE",json.dumps(row),flush=True)
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()

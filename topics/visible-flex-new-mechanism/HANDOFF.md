@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/18 UTC实收私/公双partial-pull及三README差异检查；新bootstrap成功后已退旧48394482149，根逐步骤亲核两项成功。同一8ae463c0/2470ecfe每20min双pull、320min，约05:27 UTC到期，04:25前续同源守护；更早实际同步链见上述旧完整归档。
 
-无电脑/attach，依根§8小文本connector＋native；App#78已01:31:36唯一读及df187c52实写恢复，末40301:19:22。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原生普通历史清理：a20a7753删49人工输出459403B；19557100删3输出119913B；**48453802004/ee80d726**逐live核run/ZIP/保留源后再删9输出185336B，真实题树**199813572B**（02:07，后续新增源另计）。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native；App#78已01:31:36唯一读及df187c52实写恢复，末40301:19:22。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原生普通历史清理：a20a7753删49人工输出459403B；19557100删3输出119913B；**48453802004/ee80d726**逐live核run/ZIP/保留源后再删9输出185336B，真实题树**199813572B**（02:07）；03:05实pull审计48461635859报200044624B，正清理可复现旧输出恢复容量。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
 
 [本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。结果索引在results/archive-20261209-index/INDEX.md。
 
@@ -17,15 +17,13 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 ## A root：真实积分幅续接与长肩外帽
 
-此前817五步、629全域小静态证、正局部P/联合幅控等全部父件与失败见下方本轮归档及各原文，不重旧计算。629自定义有限世界有整Gram≤1.204165e−7、D<2.07808、reach≥.24828448，但宏观同g族未成。
+全部旧步、失败及父件见引用原文和旧H，不重817、629、旧局部P/联合幅控等。629静态有限世界整Gram≤1.204165e−7、D<2.07808、reach≥.24828448，未成宏观同g族。
 
-[113位定义积分实际推进](notes/2026-12-10-extended-defining-integrals-remove-the-corrector-platform-and-advance-the-actual-compact-cap-to-0075.md)：0d7dc103，48441627771/J148794556609/art16353389359，ZIPc96da8c2。817同场一真Newton步残6.05e−9→1.62e−18；受理至q=.075，真末 **3a712f69**，β=.10496297271423，独网闭Gram5.07226e−7，物理Gauss缺.000839734，条件材弦.0398538。.08末 **e30de148**失败；48447120364回读表明多步线残<1e−12仍只接1/128..1/256。新 **73bd6dab /48450306376/art16360310599** 小幅真步只受理q=.076、末 **cde301dd**（273592B），β=.1095470757645，独闭Gram7.69260e−7，条件材弦.0404101；.077虽配点3.09e−10而独Gram7.17e−6拒。精确嵌套K20/N288六喷≤6.92e−32，14步后线残差大、独Gauss .54517，失败 **52adcbee** 不替受理父；见[新实返及条件缺口](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)。新 **07d7b8ae** 从精确cde母调用dfeb7133全模态块高精逆，非线性每步含独立全部角模态；实返待记；canonical仍36位decimal，β建设变量，无同g时间族。
+[113位积分旧推进](notes/2026-12-10-extended-defining-integrals-remove-the-corrector-platform-and-advance-the-actual-compact-cap-to-0075.md)已收q=.075（3a712f69），.08拒。[最新小幅及嵌套实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：**73bd6dab/48450306376/art16360310599** 只收q=.076，真末 **cde301dd**、β=.1095470757645，独闭Gram7.69260e−7、条件材弦.0404101；.077独Gram7.17e−6拒。K20/N288精确零填后14步失败，**52adcbee** 不替受理父。新 **07d7b8ae/48460565621/J148859579228** 从cde用dfeb7133全模态块高精逆，非线性每步含独立全部角模态。实返待记，canonical36位decimal，β仍建设变量。
 
-[长肩最新23实体步](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：**74be9fc1 /48442688105/J148798221730/art16356062153**，ZIP2c2ce22f。从24步末5e97接8几何+15谱步，末 **2e7b42d1**（3684B），工作Gram .404825→.325448，独网.326119；实际极值初1.299299→独立466504足 **.980873**，D2.83899495，P内支撑.01064875。超过额外.975目标但未越真实焦1；仍非全域管。工作11255点未持久化；末独立109点与每候选极大点实际保存，不能从理想GC给6047有限芯搬物证。14/24旧步与1056种子均不重。
+[长肩23个进一步实体步](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：**74be9fc1/48442688105/art16356062153**，末 **2e7b42d1**（3684B），独Gram .326119，独立466504足焦 **.980873**，D2.83899495、P支撑.01064875。仅实际109点与每候选极大点持久化，工作11255点未存；不能搬理想GC芯管证。新 **35496bbd/48454583201/J148839167799** 续2e7精确嵌套385→1180（n14→23,m11→19），用a5b257e6完整环均导数及全部真实接触。先前恢复文件/原body频7被覆盖两次失败均零物步，已修复。真实nominal腰标>.8591146804，当前建设D2.86/rho.286、焦目标.99、P底.005；非八腰控整类预算。
 
-新 **35496bbd /48454583201/J148839167799** 将同一2e7精确嵌套385→1180维（n14→23,m11→19），只承接实际109点+候选极大点；原48452080447因旧独验覆盖工作同名NPZ而恢复失败、零科学，新源分开两bank输出名；48453434918又揭原body频7被新19同名键覆盖、零物步，已分开参数键，用 **a5b257e6** 完整环均谱按需求导；全部6喷/物理量原生重价。根亲读2fe0aed8：固定nominal腰标>.8591146804，故下轮D2.86/rho.286合真实宏预算；额外焦目标.99、P支撑底.005，不适用于八腰控整类。完整同g帽/全时族仍欠。
-
-另 **09287389 /48455712816/J148843129295/art16360410287** 真12材步：2e7同像完整谱 .326441→独网 **.265587385**，末 **4e2547f4**（7036B），90位向上Lip **.799999210375327**；全H导数FD4.77e−6。原生ZIP691e560e，见[材料图定义与实返](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)。新 **de4e8ae2/48458909048/art16360952049** 接4e2真收18步，两层末 **2e12f85a**，独网 **.227071453**；新层向上Lip .799998490146493，完整六喷/起点同谱已过。正从2e12同源加第三层，不重12+18步；物像、腰二喷不变，H仍建设变量。
+[完整正材图及实返](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：09287389/48455712816从2e7收12步至4e2547f4，独峰.265587385；**de4e8ae2/48458909048/art16360952049** 再收18步，两层真末 **2e12f85a**（13141B），独峰 **.227071453**，逐层向上Lip .799999210375327/.799998490146493。当前 **48461511278** 从2e12同源加第三层，不重30步。六喷链则/起点同谱已过，物像、腰二喷不变，H仍建设变量。完整固定g帽/全时族未成。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
