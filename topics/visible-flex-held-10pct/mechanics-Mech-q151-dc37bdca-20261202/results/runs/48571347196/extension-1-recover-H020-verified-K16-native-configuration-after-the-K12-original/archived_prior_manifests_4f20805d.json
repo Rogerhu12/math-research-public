@@ -1,0 +1,8 @@
+{
+  "source_commit": "3618e9fc738c4a614dbabf00205da1e1c9cd48b8",
+  "retained_current_manifest": "results/runs/48571347196/extension-1-recover-H020-verified-K16-native-configuration-after-the-K12-original/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1825,
+  "tracked_directory_before_bytes": 199485041,
+  "registry_sha256": "c712919dfb23e9984858cdc9a3eb374002f793fcc9d489a412c84227820638f3"
+}
