@@ -72,6 +72,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-thirty-fifth-supplement-exact-growing-determinant-denominators-at-simultaneous-inert-primes.md)。复共轭 Frobenius 处首 p² 项的领位全可读。选中心 r(p+1)+j₀ 和阶数 m，真实行列式赋值恰为 −rm，原常数为零不消除此项。
 
+## R436 — 任取对角列时严格消去共同 theta 因子
+
+[全证](results/R57-four-hundred-thirty-sixth-supplement-common-theta-cancellation-with-arbitrary-selected-diagonal-columns.md)。平衡两个变量后不改任何原读数。复共轭素数处补入选定对角全零的行，整除代价只计无序剩余对；四标记全移位也有任意多行的真非零实例。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -80,6 +84,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：重排原双标记核的两个参数，使全部类在同一处共享一个可约去的因子。
+下一步：对首次半周期的原对角读数做跨素数差分，比较惰性类实际损失与普通类的额外整除。
 
-最近读点：69c401324de447b2239f23f4175b312f4e04bd0e
+最近读点：cbaab2afc5732095492c6133c8614dc37b3dd18b
