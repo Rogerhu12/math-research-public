@@ -1,0 +1,200 @@
+name: Finite cap work on all three previously fitted Cartesian annuli
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-finite-work-on-the-saved-boundary-splines.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Solvable mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 2ecdfd9fc21013cf6a3164552527600d6fff7cb5
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=200ee5324252dcd593318eacb80a2c6d968d6453
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48599404737
+          name: larger-boundary-splines-${{ matrix.input }}-48599404737
+          path: ${{ runner.temp }}/exact-discrete
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate saved spline surfaces on three independent quadrature grids
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Finite Darboux work through three saved Cartesian spline annuli on their exact common metric."""
+          from pathlib import Path
+          import hashlib
+          import json
+          import os
+          import zipfile
+          import numpy as np
+          from numpy.polynomial.legendre import leggauss
+          
+          word = int(os.environ['SCIENCE_INPUT'])
+          os.environ['CAP_JET'] = str(word)
+          def verify(data, token):
+              actual = hashlib.sha256(data).hexdigest()
+              if actual != token:
+                  raise RuntimeError(f"source identity {actual} != {token}")
+          
+          source = Path('source.py').read_bytes()
+          verify(source, 'c2dd01084cfb88d6388b9470fa00c8b183d59ea5c12f53409750dac82f24dc5a')
+          verify(Path('join.npz').read_bytes(), [
+              'a0e9d60d27c79f93b1df3ccad42dca43bbfc9b58aac8a2bac44b317cd698d9df',
+              'a3824f9e258de47573fece7728ed78ee26d9b968c6caa8b022a726b7c7717212',
+              '3f35950832c250b63387d7e6b508077f82bc0d28c9f5adaaa3734e0192e77d30'][word])
+          with zipfile.ZipFile('cap.zip') as archive:
+              member, = [p for p in archive.namelist() if p.endswith('disk_to_normal.json')]
+              verify(archive.read(member),'0944f307262a81dc0f7d37e9eea79116b2919a82f340873f5117705b08e05db0')
+          base = {}
+          definition, execution = source.decode().split('rows=[];states={}',1)
+          assert 'np.savez_compressed' not in definition and 'least_squares(' not in definition
+          exec(compile(definition,'saved_parent_definition.py','exec'),base)
+          states=np.load('join.npz',allow_pickle=False)
+          n,J=[(26,10),(24,10),(27,10)][word]
+          amps=[[.332,.331,.32,.28,.24,.16,.08,0.],[0.,.08,.16,.24,.28,.32,.331],[0.,.16,.28]][word]
+          derivatives=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
+          def actual_z(x,q,amp,index):
+              # Vertical coordinate in the original rotating frame is the Cartesian height.
+              Z=base['project'](x,q,amp)[:,:,:,2].copy()
+              tags,_=base['basis'](np.array([0.]),np.array([0.]),n,J,amp)
+              y=states[f'p{index}_2']
+              assert len(tags)==len(y)
+              B=base['spl'](x,n)
+              for frequency in set(k for axis,k,j in tags if axis==2):
+                  coef=np.zeros(B.shape[2])
+                  for col,(axis,k,j) in enumerate(tags):
+                      if axis==2 and k==frequency:coef[j]=y[col]
+                  for i,(dx,dq) in enumerate(derivatives):
+                      angle=np.real((1j*frequency)**dq*np.exp(1j*frequency*q))
+                      Z[i]+=(B[dx]@coef)[:,None]*angle[None,:]
+              return -Z
+          
+          def audit(nx,nq,order):
+              x=np.linspace(3.,4.,nx); q=np.arange(nq)*2*np.pi/nq
+              xc=x[:,None]
+              ref=base['src'](xc,q,.332)
+              w0=-ref[:,:,:,2]
+              Ux,Uq=ref[1:3]
+              dot=lambda a,b:np.sum(a*b,axis=-1)
+              E,F,C=dot(Ux,Ux),dot(Ux,Uq),dot(Uq,Uq)
+              det=E*C-F*F; jac=np.sqrt(det); mu=np.sqrt(C/det)
+              normal=np.cross(Ux,Uq)/jac[:,:,None]
+              sec=dot(ref[3:],normal[None])
+              K=(sec[0]*sec[2]-sec[1]**2)/det
+              Gamma=[]
+              for second in ref[3:]:
+                  first=dot(second,Ux);other=dot(second,Uq)
+                  Gamma.append(((C*first-F*other)/det,(E*other-F*first)/det))
+              Cq=2*dot(Uq,ref[5])
+              kg=Gamma[2][0]/(C*mu)
+              def fields(w):
+                  H=np.array([w[i+3]-gx*w[1]-gq*w[2] for i,(gx,gq) in enumerate(Gamma)])
+                  p=w[2]/np.sqrt(C)
+                  D=mu*(-w[1]+F*w[2]/C)
+                  ps=(w[5]-Cq*w[2]/(2*C))/C
+                  Z2=1-p*p-D*D
+                  return H,p,D,ps,Z2
+              H0,p0,N0,ps0,Z20=fields(w0)
+              nodes,weights=leggauss(order)
+              dq=2*np.pi/nq
+              def ring(a): return np.sum(a,axis=-1)*dq
+              results=[]
+              for index,amp in enumerate(amps):
+                  w1=actual_z(x,q,amp,index); H1,p1,N1,ps1,Z21=fields(w1)
+                  U=w1-w0;U[0]-=np.mean(U[0,-1])
+                  bad=np.flatnonzero(np.min(np.minimum(Z20,Z21),axis=1)<=0)
+                  lo=int(bad[-1]+1) if len(bad) else 0
+                  res=dict(alpha=amp,positive_from=float(x[lo]) if lo<nx else None,
+                           whole_min_Z2=float(np.minimum(Z20,Z21).min()),max_height_difference=float(abs(U[0]).max()))
+                  if lo>=nx-1:
+                      results.append(res);continue
+                  idx=slice(lo,None)
+                  with np.errstate(divide='ignore',invalid='ignore'):
+                      theta0=(kg+N0*ps0/(1-p0*p0))/np.sqrt(Z20)
+                      theta1=(kg+N1*ps1/(1-p1*p1))/np.sqrt(Z21)
+                      phi0=((H0[0]*H0[2]-H0[1]**2)/det-K*Z20)/Z20**1.5
+                      phi1=((H1[0]*H1[2]-H1[1]**2)/det-K*Z21)/Z21**1.5
+                      mbar=np.zeros_like(p0); energy=np.zeros_like(p0)
+                      for t,v in zip((nodes+1)/2,weights/2):
+                          p=(1-t)*p0+t*p1; N=(1-t)*N0+t*N1
+                          Z=np.sqrt(1-p*p-N*N)
+                          mbar+=v*N/((1-p*p)*Z)
+                          H=(1-t)*H0+t*H1
+                          energy+=v*(H[2]*U[1]**2-2*H[1]*U[1]*U[2]+H[0]*U[2]**2)/(jac*Z**3)
+                      work=ring((U[0]*(theta1-theta0)+(p1-p0)**2*mbar)*np.sqrt(C))
+                      forcing=ring(U[0]*(phi1-phi0)*jac)
+                      e_lat=ring(energy)
+                  def cum(values):
+                      pairs=(values[lo:-1]+values[lo+1:])/(2*(nx-1))
+                      return np.r_[np.cumsum(pairs[::-1])[::-1],0.]
+                  accumulated_energy=cum(e_lat);accumulated_source=cum(forcing)
+                  remainder=work[idx]-work[-1]-accumulated_energy-accumulated_source
+                  if not np.all(np.isfinite(remainder)):raise FloatingPointError("real-band finite-work failed")
+                  ref_scale=np.maximum(np.abs(K[idx]),1.e-8)
+                  full_res=(H1[0]*H1[2]-H1[1]**2)/det-K*Z21
+                  worst=np.unravel_index(np.argmax(abs(full_res[idx])/ref_scale),full_res[idx].shape)
+                  res.update(rim_work=float(work[-1]),inner_work=float(work[lo]),
+                             band_energy=float(accumulated_energy[0]),band_residual_work=float(accumulated_source[0]),
+                             max_integral_balance=float(abs(remainder).max()),worst_eq_relative=float(abs(full_res[idx]/ref_scale).max()),
+                             worst_x=float(x[lo+worst[0]]),worst_q=float(q[worst[1]]),
+                             max_ref_phi=float(abs(phi0[idx]).max()),
+                             turn_defect0=float(abs(ring(theta0[idx]*np.sqrt(C[idx]))-2*np.pi).max()),
+                             turn_defect1=float(abs(ring(theta1[idx]*np.sqrt(C[idx]))-2*np.pi).max()),
+                             min_mid_Hxx=float(np.minimum(H0[0,idx],H1[0,idx]).min()),
+                             minK=float(K[idx].min()),maxK=float(K[idx].max()))
+                  results.append(res)
+              return dict(nx=nx,nq=nq,order=order,rows=results)
+          
+          output=[]
+          for grid in [(33,96,12),(65,192,16),(129,384,20)]:
+              output.append(audit(*grid))
+              for row in output[-1]['rows']:
+                  print("ANNULUS_FINITE_WORK",word,grid[0],json.dumps(row,allow_nan=False),flush=True)
+              Path('annulus_work.json').write_text(json.dumps(output,allow_nan=False))
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u d4.py
+          sha256sum annulus_work.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: finite-work-splines-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/exact-discrete/annulus_work.json
+          retention-days: 90
