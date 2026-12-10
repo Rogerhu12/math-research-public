@@ -135,5 +135,6 @@
     "input": "pair/first-arrival-repaired-4096.npz",
     "sha": "7836487a79b4350f62806d17fa4663a825a31f4252915733892e1ea99d609da5",
     "dd": 0.39280450633577857
-  }
+  },
+  "radius_basis": "degree-seven Bernstein with prescribed zeroth and last controls, integrated twice in true meridian arclength"
 }

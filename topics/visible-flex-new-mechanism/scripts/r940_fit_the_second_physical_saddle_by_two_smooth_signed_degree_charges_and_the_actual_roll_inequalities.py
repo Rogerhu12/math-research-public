@@ -46,13 +46,13 @@ extern "C" int belt(int n,int m,double e,double C,double slope,const double *coe
     double h=2*acos(-1.)/n,dtmax=.158/n;
     auto R=[&](row *u,row *v,double s)->bool{
         double x=clamp(s/e,0.,1.);
-        double z=0.,u=0.,v0=0.;
+        double z=0.,first=0.,v0=0.;
         for(int p=7;p>=0;p--){
             z=coeff[p]+x*z;
-            u=coeff[p]/(p+1)+x*u;
+            first=coeff[p]/(p+1)+x*first;
             v0=coeff[p]/((p+1)*(p+2))+x*v0;
         }
-        double j=slope+s*u,J=C+s*(slope+s*v0),d2=max(z,0.)/J;
+        double j=slope+s*first,J=C+s*(slope+s*v0),d2=max(z,0.)/J;
         for(int i=0;i<n;i++){
             if(!(u[i][0]>.009))return false;
             double l=u[i][1]/(J*J),g=(l*l-d2)*J/u[i][0];
