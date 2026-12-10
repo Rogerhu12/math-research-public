@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b75b360337266261af0b7e55bb6c8ed2cda3955a
+最近读过的提交：9edefc06b74bfaa5ecf3c6a21d8cb68564cf5c55
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -35,3 +35,7 @@
 ### R1768：Six auxiliary primes and the exact joint denominator table for one actual Heegner orbit
 
 六个共同辅助素数的单个 Heegner 点投向模数立方个循环域，两次逆差分的全部分母组合有精确计数。[完整证明](results/R1768-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md)。
+
+### R1769：A geometrically connected split Cartan tower and the exact density of lifts of one rational CM point
+
+补回两个水平邻点后给出几何连通的分裂 Cartan 塔。单个有理 CM 点提升至各层检测整格逆差分，前两层提升的有限域密度由两个分母决定。[完整证明](results/R1769-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md)。

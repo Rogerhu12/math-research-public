@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1769（A geometrically connected split Cartan tower and the exact density of lifts of one rational CM point）**。补回两个水平邻点后给出几何连通的分裂 Cartan 塔。单个有理 CM 点提升至各层检测整格逆差分，前两层提升的有限域密度由两个分母决定。[完整证明](results/R1769-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md)。
+
 - **R1768（Six auxiliary primes and the exact joint denominator table for one actual Heegner orbit）**。六个共同辅助素数的单个 Heegner 点投向模数立方个循环域，两次逆差分的全部分母组合有精确计数。[完整证明](results/R1768-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md)。
 
 - **R1767（Exact original length in the inert scalar and both split difference denominators）**。负十一指定分裂素数上，惯性与分裂标量赋值均恰为原总长度一半，任意循环域两次逆差分的分母由有理平面上的一次行和二次块给出。[完整证明](results/R1767-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md)。
