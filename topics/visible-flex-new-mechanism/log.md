@@ -422,3 +422,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - [4.24角均网失效](notes/2026-12-10-the-uniform-angle-424-positive-disk-correction-folds-its-integrated-spatial-rays.md)：三层32/28/24真步，未参与求解的整经空间图全部翻折，末极散.53981。改真实位置闭合与非均匀角窗。
 
 - A：[4.24新闭扫座球](results/R940-the-new-424-noncircular-shoulder-closes-to-a-thick-moving-sphere-with-equal-mirror-lengths-by-weighted-flow.md)：真口全滚心均严曝光，收紧原余6692对；两镜长差>.68060与<−.09917，得严格等长的C²正帽。D₀<2.9361，全时reach≥.294，同一末相两号≥.8845、像变；全正盘同g仍欠。
+
+- A：[正盘角旋转场凸包](results/R940-the-angular-rotation-field-on-a-positive-disk-obeys-a-component-hull-test-and-orders-the-two-mirror-crossings.md)：仅C²下得全向最大原理与条件性法纬单调。
