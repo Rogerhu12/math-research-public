@@ -115,3 +115,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 连续J在两根的P6读入读出](results/R634-the-interior-P6-read-of-the-complete-material-inverse.md)：七形全714比较，物理357阶最小奇值>.00167464，逆<597.144。仍须补正交余迹。
 
 - **已证明** [R634 真径向连续357物理读数](results/R634-the-actual-physical-point-matrix-at-both-turns.md)：原R607、两真转折的C=TJ⁻¹B最小奇值>.00015464，逆<6467。仍须phase及全波。
+
+- **已证明** [R634 双向发射与自由反力](results/R634-two-physical-launches-and-the-free-reaction.md)：真连续357域两发射范数<5195000，零南读数强迫逆<4.167e9。

@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：f3270c9c6910aed594044aa1601af979e1abd125。
+最近读规：5c89d8faf9d65dfe8970cef6dda04c7c232cb8cc。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -75,3 +75,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 
 - **已证明** [R634 真径向连续357物理读数](results/R634-the-actual-physical-point-matrix-at-both-turns.md)：原R607、两真转折的C=TJ⁻¹B最小奇值>.00015464，逆<6467。仍须phase及全波。
+
+- **已证明** [R634 双向发射与自由反力](results/R634-two-physical-launches-and-the-free-reaction.md)：真连续357域两发射范数<5195000，零南读数强迫逆<4.167e9。
