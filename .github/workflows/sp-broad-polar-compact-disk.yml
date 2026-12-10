@@ -52,8 +52,8 @@ jobs:
           test "$(git hash-object smooth_normal_drop_controls.py)" = 48bb710849baab2ee736d8b53528fb64f8b913f8
           test "$(wc -c < smooth_normal_drop_controls.py)" -eq 5461
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_thick_two_mode_root.py" > finite_thick_two_mode_root.py
-          test "$(git hash-object finite_thick_two_mode_root.py)" = 02010d5b705ced4fdea5a843b8a687ba55d29c20
-          test "$(wc -c < finite_thick_two_mode_root.py)" -eq 9593
+          test "$(git hash-object finite_thick_two_mode_root.py)" = 06960fad87443010332a754c96af8ced6a5199b7
+          test "$(wc -c < finite_thick_two_mode_root.py)" -eq 10152
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile broad_parabolic_meridian_23.py
       - name: Enclose the two true waist heights and both parameter derivatives on two independent grids
