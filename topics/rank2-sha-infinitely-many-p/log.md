@@ -415,3 +415,5 @@
 2026-12-10 13:01:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1599补证：A split auxiliary conductor and independent leading factors。同一旧三次CM因子可引入分裂辅助导子，在去除原椭圆因子后得到独立的首系数。
 
 2026-12-10 13:01:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：The ordinary companion, its logarithm and its finite quotient。分裂处对调角色的原Katz赋值精确为有限商长加两倍局部点指数。
+
+2026-12-10 13:01:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：The opposite companion and the actual toric derivative。反角因子用固定三次CM形式控制，得到两型原曲线真正的环面一导。

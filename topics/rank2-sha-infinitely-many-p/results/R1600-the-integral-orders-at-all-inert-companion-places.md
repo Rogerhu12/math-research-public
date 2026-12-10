@@ -189,3 +189,91 @@ $$
              \quad\Longrightarrow\quad \mathrm{Sha}(C/\mathbf Q)[p]=0.
 $$
 Indeed $t=0$ then gives $d=2$ and residual rank of the finite quotient exactly two, while $t=1$ gives $d=0$ and the original residual dimension two. A larger value in (1) need not distinguish vanishing from nonvanishing of the original central derivative.
+
+
+## 补证：The opposite companion and the actual toric derivative
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-the-opposite-weight-two-companion-and-the-toric-derivative-on-the-original-curve-at-split-and-inert-primes.md)。以下保留全部证明正文。
+
+# The opposite weight-two companion and the toric derivative on the original curve at split and inert primes
+
+Take $W=E_{225}$ or $E_{5625}$ over $\mathbf Q$, written $y^2=x^3+D$, and let $\psi$ be its arithmetic CM character over $K=\mathbf Q(\sqrt{-3})$. For all sufficiently large split study primes $p\equiv1\bmod360$ retained in [the two-sign theorem](../notes/2026-12-10-the-two-signs-and-local-lines-of-the-conjugate-residual-weight-two-companion.md), put
+$$
+ h=\psi/\psi^c,\qquad u=[h\bmod p],\qquad b=u^{-1},\qquad r=p-1 .
+$$
+We use the marking at one of the two split $p$-adic places and the corresponding algebraic finite-order Hecke character. The order of $u$ is $r$. The result is
+$$
+ \begin{aligned}
+ L'(\psi b,1)&\ne0,& L(\psi b,1)&=0,\\
+ L(\psi b^{-1},1)&\ne0,&
+ \operatorname{Sel}_{\rm BK}\!\left(\mathbf Q,
+       (V_{\theta(\psi b^{-1})}/T_{\theta(\psi b^{-1})})_{\mathfrak P}
+                              \right)&=0 .                           \tag{1}
+ \end{aligned}
+$$
+Here $\theta(\cdot)$ means automorphic induction to the theta newform and $\mathfrak P$ is the indicated split coefficient place. The second vanishing removes the whole marked usual primary Selmer group of the inverse companion, including its finite part. In particular the **fixed original** $\pi_W$ has
+$$
+   L'(\pi_{W,K}\otimes b,1)
+      =L'(\psi b,1)L(\psi b^{-1},1)\ne0                             \tag{2}
+$$
+in elliptic normalization. The finite character and its conductor vary with $p$. The angular character $b$ is trivial on rational ideles. Over $K$ the base change of $\pi_W$ has the two characters $\psi,\psi^c$, and changing ideals by conjugation identifies $L(\psi^c b,s)=L(\psi b^{-1},s)$. This proves the factorization used in (2). The nonzero derivative in (1) is the original weight-two theta-series derivative of the two-sign theorem.
+
+## Primitive old conductor and sign of the opposite factor
+
+Write $\psi((z))=\epsilon(z)z$ on generators prime to the old conductor; $\epsilon$ takes values in $\mu_6$. The two curves $W$ are cubic twists of $y^2+y=x^3$, since its short Weierstrass model is $y^2=x^3+16$ and each $D/16$ is a rational square. Thus $\psi^3$ is the same cubic power in both cases, up to the simultaneous CM conjugation convention. Its conductor is $\delta\mathcal O_K$, $\delta^2=-3$, and its newform is
+$$
+              g(z)=\eta_{\rm Dedekind}(3z)^8\in S_4(\Gamma_0(9)).
+$$
+For example take the primitive generator $z\equiv1\bmod\delta$: the other such generators differ by $\mu_3$ and have the same cube. Its resulting type-three character is the cubic power just stated. The level-nine space has a single normalized newform. The short model and conductor of that cubic power are given in [Fité--Kedlaya--Sutherland, example of the weight-four CM constituent](https://math.mit.edu/~drew/conm13350.pdf#page=16); the eta-product identification can also be read in [the CM coefficient calculation, §3](https://uva.theopenscholar.com/files/ken-ono/files/117.pdf#page=4). In particular
+$$
+ H_0=\psi^3/N=\psi h,\qquad L(H_0,1)=L(g,2)>0 .
+$$
+Indeed $g(iy)>0$ for $y>0$ by its product, and the Mellin integral with weight $y$ converges and is strictly positive. The central sign of $H_0$ is positive.
+
+Let $j\in(\mathbf Z/r)^\times$ satisfy $j\equiv1\bmod12$, and form $\eta_j^+=\psi u^j$. Its old character is $\epsilon^{1+2j}=\epsilon^3$. Thus both old primes $2,5$ become unramified. Its primitive conductor is $\delta(p)$, the two new primes both having exponent one. Compare the local unitary characters with those of $H_0$. At every finite old nonsplit place the quotient is $u^j/h$. On old units it is trivial: the finite part of $h$ there has order dividing six, so Teichmüller lifting preserves it and the fixed congruence on $j$ kills the extra power. At the inert primes the uniformizer is rational. At the ramified prime the square of $\delta$ is rational. The restrictions of these anticyclotomic quotients to uniformizers are therefore trivial as well: for $j=1$ the quotient has principal-unit values and order at most two, while the remaining power $u^{j-1}$ has even exponent. This compares the full local epsilon factors, including the additive different at three. At all other finite places outside $p$ both characters are unramified with unramified additive character. The change of angular infinity type $3$ to $1$ contributes $-1$ to the archimedean sign. At the two split primes over $p$ the new unitary characters are mutual inverses and have conductor one. The product of their normalized Gauss factors equals their first local character at $-1$, which is $-1$ since $j$ is odd and $h$ reduces to the primitive ratio of the two residue units. Their unramified factors cancel. We have proved that $L(\eta_j^+,s)$ has positive sign for every retained $j$.
+
+## A central value with the restored Euler factors
+
+For these $j$, the conductor norm, exponential scale and sign in the central folded approximate functional equation are independent of $j$. For clarity apply the [shifted-prime orbit estimate, equations (3)--(6)](../notes/2026-12-10-a-shifted-prime-average-for-the-actual-negative-tame-derivative-and-both-positive-orbits.md) with $D=p-1$, $g=1$, $c=12$ as in the [companion proof](../notes/2026-12-10-the-two-signs-and-local-lines-of-the-conjugate-residual-weight-two-companion.md). On primitive ideals prime to $3p$ the oriented projective character is now $u$ in place of its inverse. This does not change any fiber bound or the inverse relation on conjugate split primes. Every primitive ideal in the scalar/primitive factorization is automatically prime to $(2)$ and $(5)$, since these are inert rational ideals. The value on such ideals is therefore given by the same explicit generator formula as before; a $d$-coset again uses at most $6cd$ projective lines modulo $p$. The fixed Euler factors restored at $2$ and $5$ occur in the *scalar* sum. At a scalar ideal $(k)$ prime to $3p$, the value divided by its norm is $\chi_K(k)/k$, now including prime divisors $2,5$: this follows from the trivial central character, also for the new unramified local factors. The harmonic scalar sum has limiting value $L(1,\chi_K)$ times the Euler factor at $p$, with the prescribed other finite deletions of the mollifier. Both restored factors $(1-\chi_K(\ell)/\ell)^{-1}$, $\ell=2,5$, are fixed positive numbers. Exponential truncation and the divisor bounds for primitive products are unchanged. More explicitly the scalar cutoff sums have the same $O(1/x)$ tail by periodicity of $\chi_K$ after the deletion at $p$, uniformly at the ranges used there. One may keep the mollifier supported away from $2,3,5,p$: those two extra fixed factors merely multiply its main constant by a nonzero positive constant. Its average against the exponentially weighted half of the primitive series is consequently $\gg1/\log((\log p)^{100})$. Positive sign folds that half to the actual central value; at least one $j$ has $L(\psi u^j,1)\ne0$. The powers $j$ under consideration fix $\mu_6$ and are automorphisms of $\mathbf Q(\mu_r)$ over $K$. Equivariance of normalized critical values for the weight-two newform transfers complex nonvanishing to $j=1$. This proves the required second central-value assertion in (1).
+
+## Comparing the whole marked discrete groups
+
+The residual identity for the inverse companion is the actual equality of $G_K$ characters
+$$
+                     \overline{\psi u}=\overline{\psi^3/N}.
+$$
+After induction it identifies absolutely irreducible residual representations: their two inertia characters at split $p$ have exponents $2,-1$ and hence are distinct for large $p$. The real coefficient field of the theta newform is contained in $\mathbf Q(\mu_{p-1})^+$, so the marked completion is $\mathbf Q_p$. Absolute irreducibility gives unique homothety of the stable local lattice; changing that homothety transports its residual Selmer structure.
+
+Use the marking in which $\psi$ is formal at $\mathfrak p$. The Hodge weights on its CM lines for $\psi u$ are $1,0$; those for $H_0$ are $2,-1$. In each pair the finite condition is the whole one-dimensional $H^1$ on the positive-weight line and zero on the other line. This follows from the de Rham dimension formula, passing through the finite tame character for the former representation. On each side the absence of residual invariants for both the local line and its Tate dual makes the compact local group free of rank one and its reduction onto the residual cohomology surjective. Saturation therefore gives **identical propagated residual local conditions** at both split places. At three both characters have the same nontrivial quadratic inertia, of prime-to-$p$ order. At $2,5$ both are unramified with the same residual representation; the eigenvalue at the inert prime over $\ell$ is $-\ell$, so neither it nor its Tate dual has local invariants for large $p$. Every other place away from $p$ has the same unramified residual condition. Global residual invariants vanish as well. Comparing through the integral multiplication-by-$p$ sequence proves that the marked $p$-torsion subgroups of the two discrete Bloch--Kato Selmer groups are identical.
+
+Apply [Kato, Theorem 14.2(2)](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=121) to the **fixed** weight-four form $g$, over $\mathbf Q$, at its critical central integer $2$. In the usual cohomological convention this is precisely the middle self-dual twist inducing $H_0$ or its dual, which agree after induction. Because $L(g,2)\ne0$, its entire discrete Bloch--Kato group is zero for all but finitely many coefficient places. Consequently the marked residual Selmer group of $\psi u$ vanishes for all sufficiently large split study primes. A nonzero $p$-primary group would contain an element of order $p$, so the entire group in (1) is zero.
+
+## At the inert study primes
+
+For all sufficiently large $p\equiv-1\bmod360$ use the same definitions with $r=p+1$, reducing in $\mathbf F_{p^2}$ and lifting its norm-one roots of unity. Let $B^+$ denote the marked discrete Bloch--Kato group over $\mathbf Q$ of $\psi u$. At these primes the signs interchange, and
+$$
+ \begin{split}
+ &L(\psi b,1)\ne0,\qquad L(\psi u,1)=0,\qquad L'(\psi u,1)\ne0,\\
+ &B^+\simeq\mathbf Q_p/\mathbf Z_p,\qquad
+ \operatorname{loc}_p H^1_f(\mathbf Q,T_{\theta(\psi u)})
+                          =H^1_f(\mathbf Q_p,T_{\theta(\psi u)}),\\
+ &L'(\pi_{W,K}\otimes b,1)= L(\psi b,1)L'(\psi u,1)\ne0.           \tag{3}
+ \end{split}
+$$
+As above all integral statements refer to the marked $\mathbf Z_p$ coefficient lattice; the Hecke field lies inside $\mathbf Q(\mu_{p+1})^+$ and $p$ splits completely in it.
+
+Indeed the old and archimedean sign comparison to $H_0$ remains valid. At the inert prime the nontrivial residue character is trivial on $\mathbf F_p^\times$. Its normalized Gauss sum is its value on the line of nonzero trace-zero elements: writing the additive Gauss sum as the sum over the $\mathbf F_p$-lines proves this directly by finite additive orthogonality. The value on that line is $-1$, because the ratio of a generator and its conjugate is $-1$ and $j$ is odd. The conductor-one unramified factor is also $-1$: the unitary character of the rational uniformizer $p$ is $\chi_K(p)=-1$. Thus the new factor at $p$ is positive, and the archimedean change leaves the full sign negative. The common conductor of all $\psi u^j$ is again $\delta(p)$ for $j\equiv1\bmod12$. The nonvanishing of a derivative follows from the negative shifted-prime estimate (7)--(8) of the same orbit proof. To see that the change of old conductor introduces no further term, write the derivative with the kernel $\int_1^\infty e^{-x t}\,dt/t$, multiply by the split-prime shift $1-N\mathfrak l/(\psi u^j)(\mathfrak l)$, and apply the already established positive-kernel estimate for $1\le t\le N\mathfrak l$. The extra rational scalars at $2,5$ restore the same positive constant there. Off the divisible part of the shifted sum, $u(\bar{\mathfrak l})=u(\mathfrak l)^{-1}$ and $\bar{\mathfrak l}\mathfrak b$ is primitive because $\mathfrak l$ was excluded and the mollifier primes are smaller than the shifted prime. The $6cd$ line bound thus applies unchanged after the split-prime average. The main term is the positive constant times $\log X$, with the error of (8). This gives analytic rank one at some conjugate. The weight-two theta newform of level $9p^2$ has trivial central character; [Shouwu Zhang's Theorem A](https://archive.ymsc.tsinghua.edu.cn/pacm_download/355/9126-Heegner01.pdf#page=2) over $\mathbf Q$ gives finite whole Tate--Shafarevich group and Mordell--Weil rank one over the Hecke field as in the two-sign theorem. The whole conjugacy orbit has the same simple abelian quotient and hence analytic rank one at every conjugate, by the same Gross--Zagier argument there. The known plus-sign value for $\psi b$ proves the complex formula (3).
+
+The integral assertion uses the same fixed $H_0$ as in the split case. On inert inertia the two exponents of $\operatorname{Ind}\overline{\psi u}=\operatorname{Ind}\overline{H_0}$ relative to the fundamental characters of level two are $2-p$ and $2p-1$ modulo $p^2-1$. They are distinct for $p>3$, and neither is trivial nor cyclotomic. In particular the global and local residual representations have no invariants, nor do their Tate duals. Over $\mathbf Q_p$ the residual local cohomology has dimension two. The propagated finite local subgroup of each representation is a line over $\mathbf F_p$. For $H_0$ one sees this by its two distinct Hodge weights $2,-1$; for the companion the two Hodge weights are $1,0$. There are no crystalline Frobenius-fixed vectors contributing to the dimension: the crystalline-invariants term in the fundamental local finite exact sequence cancels under the equality of source and target dimensions, leaving $\dim H_f^1=\dim D_{\rm dR}/{\rm Fil}^0+\dim H^0=1$. In both cases $H_f^1(\mathbf Q_p,T)$ is saturated of this rank; $H^0(A)=H^2(T)=0$ identifies the mod-$p$ finite line with the propagated local condition for the discrete lattice.
+
+All local conditions away from $p$ agree as in the split proof. Kato's cofinite vanishing for $H_0$ thus shows that the global strict-at-$p$ residual subgroup is zero. The companion residual group injects into its own one-dimensional local line. Rank one supplies a nonzero residual Mordell--Weil class, so this injection is an isomorphism of lines. Its finite Bloch--Kato quotient is zero, and the primitive global compact generator maps to a generator of the compact local finite line by Nakayama's lemma. This gives the lattice assertion and the full isomorphism for $B^+$ in (3), without requiring an a priori comparison of the two inert local lines. As a consequence those lines are necessarily distinct: otherwise the residual companion would be zero like the fixed weight-four group.
+
+The inverse companion is exactly common to the two fixed curves. Indeed $\xi=\psi_{225}/\psi_{5625}$ is a character of order three, and
+$
+   u_{225}/u_{5625}=\xi^2,\quad
+   b_{225}/b_{5625}=\xi,\quad
+   \psi_{225}u_{225}=\psi_{5625}u_{5625} .
+$
+These equalities also identify every conjugate indexed by $j\equiv1\bmod3$. At inert primes the ratio of the two toric derivatives is therefore exactly $L(\psi_{225}b_{225},1)/L(\psi_{5625}b_{5625},1)$; the same nonzero derivative cancels before any choice of periods. The rank-one representations over $K$ in both toric products are literally the same character $\psi_{225}^c b_{225}=\psi_{5625}^c b_{5625}$, and the two elliptic curves become isomorphic over the fixed cubic extension $K(\sqrt[3]5)$. At split primes it is instead the nonzero central value of the same inverse companion that cancels from the ratio. These complex identities involve no comparison of integral modular parametrizations.
+
+The actual point furnished by the toric derivative belongs to the $b$-component of the original elliptic curve in its ring class tower. At split primes (1) removes its inverse companion as a finite obstruction. At inert primes (3) supplies a locally primitive rank-one summand, while the opposite finite summand has the residual group of the original elliptic curve by the two-sign theorem. None of these identities gives the index of a designated Heegner point in its rank-one compact Mordell--Weil lattice. Such an index must still be retained when making an integral comparison with the untwisted rank-two usual group.
