@@ -1,4 +1,4 @@
-name: Verify regeneration of the historical scalar samples before retiring their copies
+name: Check relative links, source hashes and current subject size
 on:
   workflow_dispatch:
   push:
@@ -34,23 +34,32 @@ jobs:
           echo "checked $(git rev-parse origin/main)"
           git sparse-checkout set --cone --sparse-index topics/visible-flex-exact-nearby .github/workflows
           git checkout --detach origin/main
-          cd topics/visible-flex-exact-nearby/notes
-          for runtime in 20 22 24; do
-            npx --yes --package="node@$runtime" node -v
-            npx --yes --package="node@$runtime" node 2026-12-06-e68bc6c3-R487-46-scalar-regenerate.mjs "$RUNNER_TEMP/r487-$runtime" >/dev/null
-            same=0
-            for f in 2026-12-06-e68bc6c3-R487-46-scalar-v*.json; do
-              if cmp -s "$f" "$RUNNER_TEMP/r487-$runtime/$f"; then same=$((same+1)); fi
-            done
-            echo "Exact regeneration on $runtime gave $same"
-          done
-          git grep -nE 'R487-46-scalar-v|scalarParts' -- '*.mjs' '*.py' '*.js' '*.sh' | cut -c1-240 | head -40 || true
           python3 - <<'PY'
-          from pathlib import Path
-          import collections, os
-          out=collections.Counter()
-          for p in Path('.').glob('**/*'):
-              if p.is_file() and not p.is_symlink() and p.stat().st_size>10000 and p.suffix=='.json':
-                  out[str(p.parent)]+=p.stat().st_size
-          print(out.most_common(20))
+          import pathlib as p, subprocess as sp, hashlib, json, re, collections
+          root=p.Path('topics/visible-flex-exact-nearby')
+          rows=sp.check_output(['git','ls-tree','-r','-l','HEAD','--',str(root)]).decode().splitlines()
+          a={}
+          for v in rows:
+              x,s=v.split('\t',1)
+              mode,typ,sha,n=x.split()
+              if typ=='blob':a[p.Path(s)]=(mode,sha,int(n))
+          print(sum(v[2] for v in a.values()),'total')
+          links={f for f,v in a.items() if v[0]=='120000'}
+          for f in links:
+              assert f.is_file() and f.resolve().is_relative_to(root.resolve()),f
+          folder=root/'notes/2026-12-06-e68bc6c3-matching-full-sides'
+          candidates=sorted(folder.glob('edge-job-*.json'))
+          matches=set()
+          for file,(mode,sha,n) in a.items():
+              if file.suffix not in ('.md','.js','.py','.mjs','.json','.cpp','.yml','.ts','.sh'): continue
+              with file.open('rb') as fp:
+                  for line in fp:
+                      matches.update(re.findall(b'[a-f0-9]{64}',line))
+                      if b'edge-job-' in line and file not in candidates:
+                          print('consumer',str(file.relative_to(root)),line[:100])
+                          break
+          for f in candidates:
+              d=json.loads(f.read_text())
+              h=hashlib.sha256(f.read_bytes()).hexdigest()
+              print('item',f.name,h,[(v.get('side'),v.get('segment'),v.get('half')) for v in d],h.encode() in matches,f.resolve() in [l.resolve() for l in links])
           PY
