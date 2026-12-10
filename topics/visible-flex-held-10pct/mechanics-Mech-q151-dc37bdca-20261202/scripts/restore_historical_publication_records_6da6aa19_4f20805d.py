@@ -28,6 +28,9 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "H080-return310-load-accepted-endpoint-before-original-g5t4096",
+            "H080-return310-load-accepted-endpoint-before-original-g3t2048",
+            "H080-return310-load-accepted-endpoint-before-original-g5t2048",
             "read-H080-return310-after-14-physical-steps-and-962-material-blocks",
             "plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset",
             "H060-free80-saved-gradient-against-the-original-4113-and-108-columns",

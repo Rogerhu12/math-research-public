@@ -1,15 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 717,
+  "batch": 719,
   "jobs": [
     {
-      "name": "read-H080-return310-after-14-physical-steps-and-962-material-blocks",
-      "script": "read_H080_return310_after_the_measured_physical_trial_and_new_pressure_search_4f20805d.py",
+      "name": "H080-return310-load-accepted-endpoint-before-original-g5t4096",
+      "script": "H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_return310_accepted_fifteenth_step_from_the_first_attempt_4f20805d.json",
+        "{task}/parameters/H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d_g5t4096.json",
         "--plan-sha256",
-        "735331ac639ae5718ca5421b6f40e04f57b98ed87a603eaf58b1c12cbabaa24c",
+        "9d655fb055336c559d300bb30f223398245fcaed8b05f572cf2eb4bdabcf45ac",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,13 +19,29 @@
       ]
     },
     {
-      "name": "H080-free-once-at-K20-from-the-signed-original-K16-subspace",
-      "script": "H080_free_original_W_resume_from_K16_at_K20_4f20805d.py",
+      "name": "H080-return310-load-accepted-endpoint-before-original-g3t2048",
+      "script": "H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_free_original_W_resume_from_K16_at_K20_4f20805d.json",
+        "{task}/parameters/H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d_g3t2048.json",
         "--plan-sha256",
-        "0af94f4ff7fa0748b7d9c8e32fa46f0567484a2b4a442999cb0a2511f73c90da",
+        "32a940b0f946a92cb1ead35c77ce71a9ec7cf45dd4019f9bcd936a268e388a28",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H080-return310-load-accepted-endpoint-before-original-g5t2048",
+      "script": "H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d_g5t2048.json",
+        "--plan-sha256",
+        "adf6985821557399506a1c6919921bb14fdf2bc6c33ff9646cb50a1f1f6c71a8",
         "--cache",
         "{cache}",
         "--grid-dir",

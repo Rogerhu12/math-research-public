@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-load-accepted-endpoint-before-original-g5t4096",
+  "script": "H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_read_fifteenth_endpoint_then_apply_original_rules_4f20805d_g5t4096.json",
+    "--plan-sha256",
+    "9d655fb055336c559d300bb30f223398245fcaed8b05f572cf2eb4bdabcf45ac",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
