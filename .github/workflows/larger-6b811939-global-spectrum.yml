@@ -16,7 +16,7 @@ jobs:
       matrix:
         input: [spectrum, marks]
     env:
-      ORIGINAL_BUNDLE: 5cd76d97f23a06e04a192440b7dc4044bdc4b410
+      ORIGINAL_BUNDLE: 350227ab580312d37aa4e9782de33334ff270406
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -57,8 +57,9 @@ jobs:
               assert wrapper['encoding']=='base64'
               data=base64.b64decode(wrapper['content'])
               p.write_bytes(data)
-          assert len(data)==8894
-          assert hashlib.sha256(data).hexdigest()=='d780b3508cf1b673621336587929d0f693ca386519a14f58d1786a8059039988'
+          assert len(data)==8865
+          assert hashlib.sha1(b'blob 8865\0'+data).hexdigest()=='350227ab580312d37aa4e9782de33334ff270406'
+          print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
           PY
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
       - name: Run the signed-curvature full-period compatibility budgets
