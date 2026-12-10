@@ -1,4 +1,4 @@
-name: Correct two actual world coordinates with finite Gram and simultaneous focal pencils
+name: Correct the attained signed cap by equator-fixed supports and preserve two actual initial integral values
 on:
   push:
     paths:
@@ -18,11 +18,14 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_correct_two_integrable_world_coordinates_of_the_attained_cap_using_the_true_quadratic_curvature_and_chord_numerators.py
-            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_radius_forced_by_a_fixed_marked_ray_and_the_complete_metric_of_a_fifth_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_entire_real_macro_cap_by_equator_fixed_gauss_supports_with_both_signed_radius_pencils_and_one_registered_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_equator_fixing_gauss_supports_with_a_concave_sphere_area_and_a_linear_total_mean_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_apply_a_true_parallel_cap_with_the_waist_perimeter_restored_and_reconstruct_its_cartesian_material_two_jets_on_star_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_actual_macro_clock_from_a_saved_partial_waist_preparation_with_every_rejected_curvature_foot_in_the_next_cone.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py
             /topics/visible-flex-new-mechanism/scripts/r940_choose_the_real_world_height_direction_by_its_exact_gram_floor_and_guard_the_finite_surface_with_its_affine_raw_normals.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py
-            /topics/visible-flex-new-mechanism/scripts/r940_correct_one_actual_initial_vertical_metric_and_every_macro_waist_phase_simultaneously_by_two_affine_loewner_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_entire_attained_cap_by_its_actual_waist_frame_and_return_its_signed_support_bias_to_the_final_macro_curve.py
             /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_attained_nonuniform_macro_waist_with_its_true_support_bias_and_local_world_hessians.py
@@ -182,37 +185,40 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16377444917/zip" > second-bias.zip
           echo "ad1568eb3fa4dc7ac455dda6175a4d8fb8429bafd7a924c5100510e5bb841861  second-bias.zip" | sha256sum --check
           python -m zipfile -e second-bias.zip auxiliary
-      - name: Restore the three successive true section and height worlds
+      - name: Restore the actual annular field and all its rejected contact regions
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379335178/zip" > vertical.zip
-          echo "b3a26d87126fffd4f1e416c619e650362254a57107678033cc0888fbbd15223b  vertical.zip" | sha256sum --check
-          python -m zipfile -e vertical.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379228216/zip" > horizontal.zip
-          echo "f8fec31907b159e416cccc4bd74073e410363b50bbe188cca926d635bb21bafb  horizontal.zip" | sha256sum --check
-          python -m zipfile -e horizontal.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380889980/zip" > attained-angular.zip
-          echo "ab8878a7320b50e020dacc3f633b045f8b63ab44e41dbd9049d84abf1c04c6ee  attained-angular.zip" | sha256sum --check
-          python -m zipfile -e attained-angular.zip auxiliary
-      - name: Restore the original acquired tilted-world decision
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380183838/zip" > actual-band.zip
+          echo "afb4616de427a663d7819fa105d17f523e4b8941da3f154877eac19ef5925d6e  actual-band.zip" | sha256sum --check
+          python -m zipfile -e actual-band.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16385120658/zip" > reattached-cap.zip
+          echo "9cfe8dc2919da4732d864ab772df3cd30bd01e4a793e695362715b9d7872a88b  reattached-cap.zip" | sha256sum --check
+          python -m zipfile -e reattached-cap.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16384008839/zip" > stationary.zip
+          echo "8ff84318d00ac26905489eeb66e96bb55cfc2b73a18224e60b683c9399916320  stationary.zip" | sha256sum --check
+          python -m zipfile -e stationary.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16387095890/zip" > acquired-macro.zip
+          echo "5cca678edb7dca07aabeca2ef14ceb8fbab44619141dedcdad04ce9929b4b034  acquired-macro.zip" | sha256sum --check
+          python -m zipfile -e acquired-macro.zip auxiliary
+      - name: Recover the attained parent under its independently tested signed offset
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16387074528/zip" > actual-tilt.zip
-          echo "574570c015c6f9b685b3e2ee403c8a5d9df96642a4846d271295af91930ac989  actual-tilt.zip" | sha256sum --check
-          python -m zipfile -e actual-tilt.zip auxiliary
-      - name: Solve the actual full two-coordinate physical corrections and price the independent marked rays
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16386496985/zip" > signed-parallel.zip
+          echo "2616c072a24aa1225eadf43cc5df2d36ef38f55033fbfbcf2f9488a01c4c7bab  signed-parallel.zip" | sha256sum --check
+          python -m zipfile -e signed-parallel.zip auxiliary
+      - name: Solve both signed principal radius pencils and reprice real ray registered world jets
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_correct_two_integrable_world_coordinates_of_the_attained_cap_using_the_true_quadratic_curvature_and_chord_numerators.py r940_recover_the_radius_forced_by_a_fixed_marked_ray_and_the_complete_metric_of_a_fifth_sphere.py
-          python r940_correct_two_integrable_world_coordinates_of_the_attained_cap_using_the_true_quadratic_curvature_and_chord_numerators.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_repair_the_entire_real_macro_cap_by_equator_fixed_gauss_supports_with_both_signed_radius_pencils_and_one_registered_initial_metric.py r940_evaluate_equator_fixing_gauss_supports_with_a_concave_sphere_area_and_a_linear_total_mean_curvature.py
+          python r940_repair_the_entire_real_macro_cap_by_equator_fixed_gauss_supports_with_both_signed_radius_pencils_and_one_registered_initial_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: two-physical-coordinates-and-forced-rays-${{ github.run_id }}
+          name: equator-fixed-support-world-and-two-true-integrals-${{ github.run_id }}
           path: responses/
           retention-days: 30
