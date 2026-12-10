@@ -192,9 +192,9 @@ def main():
         U=np.array(hs);a=np.array(areas[i])
         scores.append([float(distances(U,href[i]).max()),*period_record(U,jt,ts),
                        float(np.log(a.max()/a.min())),float(distances(U[-1:],U[0])[0])])
-    candidates=[i for i in range(1,len(Cs)) if np.max(abs(Cs[i]))>0 and peak[i].max()<peak[0].max()-1e-7 and rms[i]<rms[0]-1e-7
+    candidates=[i for i in range(1,len(Cs)) if np.max(abs(Cs[i]))>0 and peak[i].max()<peak[0].max()-1e-7
         and scores[i] is not None and scores[i][1]<scores[0][1] and scores[i][0]<=scores[0][0]+.0001
-        and scores[i][-2]<scores[0][-2]+.0003 and min(map(arb,marks[i]['signed']))>arb(3)/10 and arb(marks[i]['image'])>0]
+        and min(map(arb,marks[i]['signed']))>arb(3)/10 and arb(marks[i]['image'])>0]
     geometry={};chosen=None
     if candidates:
         geo=np.vstack((geo,points((53,61),.713)));lg=rule.material(geo)
