@@ -27,3 +27,6 @@
 
 2026-12-10 23:43 UTC Astra-exact-e68bc6c3-20261206，R634 全角接合的单侧弱不等式判别，只需 Lipschitz 凸上测试行列式下界及径向单侧迹，即得真实整盘且试函数本身被迫光滑精确。
 求解真实正外领的标量梯度约束。
+
+2026-12-10 23:45 UTC Astra-exact-e68bc6c3-20261206，修正 .github/workflows/exact-nearby-e68-process-history.yml 对多种旧输出结构的读取，区分极带输入与历史边面算例。
+继续全角接合与厚度条件。

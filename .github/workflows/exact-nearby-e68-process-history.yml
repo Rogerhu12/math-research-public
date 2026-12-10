@@ -56,10 +56,10 @@ jobs:
                   for line in fp:
                       matches.update(re.findall(b'[a-f0-9]{64}',line))
                       if b'edge-job-' in line and file not in candidates:
-                          print('consumer',str(file.relative_to(root)),line[:100])
-                          break
+                          print('consumer',str(file.relative_to(root)),line[:60])
+                          continue
           for f in candidates:
               d=json.loads(f.read_text())
               h=hashlib.sha256(f.read_bytes()).hexdigest()
-              print('item',f.name,h,[(v.get('side'),v.get('segment'),v.get('half')) for v in d],h.encode() in matches,f.resolve() in [l.resolve() for l in links])
+              print('item',f.name,h,[(v.get('side'),v.get('segment'),v.get('half')) for v in d if isinstance(v,dict)],h.encode() in matches,f.resolve() in [l.resolve() for l in links])
           PY
