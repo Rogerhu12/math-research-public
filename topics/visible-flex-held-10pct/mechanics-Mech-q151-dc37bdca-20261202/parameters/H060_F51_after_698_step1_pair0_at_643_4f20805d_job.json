@@ -1,0 +1,18 @@
+{
+  "name": "H060-free80-F51-after-698-step1-pair0-at-643",
+  "script": "contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H060_F51_after_698_step1_pair0_at_643_4f20805d.json",
+    "--plan-sha256",
+    "b4203b34629d2c6e1a3f2535d78e28400cb9017bdccff43b4d53545b6cd3466f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

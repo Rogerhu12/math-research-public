@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+    "ba51329774b03bdc412ea4a70a16d5a0e90b0f2b29bd2b6426a0fd8a2e5aca9a"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+    "fe3568677feff22e5a63ccd327b70c45c19c0589f1f8dc4894fa62ef5c06366a"
+  ],
+  "physical_plan": [
+    "parameters/H060_F51_after_698_step1_pair0_at_643_4f20805d.json",
+    "b4203b34629d2c6e1a3f2535d78e28400cb9017bdccff43b4d53545b6cd3466f"
+  ],
+  "physical_job": [
+    "parameters/H060_F51_after_698_step1_pair0_at_643_4f20805d_job.json",
+    "cb6b2e21a15b2550b0893956deb29a04b69b2b5f01951905f7e7a46fd5150bc5"
+  ],
+  "reader_case": "read-H060-free80-F51-after-698-step1-pair0-at-643",
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null
+}

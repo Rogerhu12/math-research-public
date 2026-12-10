@@ -1,0 +1,35 @@
+{
+  "case": "H080-return310-original-lower-3596-at-G5-4096",
+  "entry": [
+    "scripts/H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.py",
+    "888174b8bd6c74b0a07541f41a06dcd92bb31c72a45bf188daa8b08ce715b82f"
+  ],
+  "physical": [
+    "parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
+    "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9"
+  ],
+  "frame": [
+    "scripts/restore_H080_return310_measured_windows_and_proposal_coordinates_4f20805d.py",
+    "50e1a03c63e529b54d4b51b571ea023daa4473555c117b82da1724a08b3e509c"
+  ],
+  "inputs": [
+    [
+      "parameters/H080_return310_supplementary_3599_g3t4096_4f20805d.json",
+      "08bf4b07850b1a9a097115f0632beede9ed92d0d8913db4ba339f86a093268bf"
+    ],
+    [
+      "parameters/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.json",
+      "47dfa46ea4aefb6d6fc0a4894b7b5e452afe8675cd120b5b8d733ce41ff5ca37"
+    ],
+    [
+      "results/runs/48610810184/extension-1-H080-return310-replay-the-current-contact-only-in-AVX2/output/actual_H080_return310_step15_original_contact_and_columns.json",
+      "4bf46102ddeac859758d3bacca58707a9cd47ae7bfdfd332e4ab5f1ba1c5bd88"
+    ]
+  ],
+  "mode": "g5t4096",
+  "threshold": 2e-05,
+  "dimensions": [
+    3596,
+    3599
+  ]
+}

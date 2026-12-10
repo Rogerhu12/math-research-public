@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-original-lower-3596-at-G5-4096",
+  "script": "H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.json",
+    "--plan-sha256",
+    "d5a41c6bc0b812df3341ca29afbfac47aa6068ce38616a59f0c9aff09975aa50",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

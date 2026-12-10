@@ -1,0 +1,11 @@
+{
+  "prior": [
+    "results/runs/48611271784/extension-1-H080-soft-free-measured-3023-columns-at-265-and-275-after-5-3-accepted-steps/output/actual_H080_free_original_3023_directions_on_both_held_neighbours.json",
+    "33d77f1f461fbf0515bfb00278acf68c589e6c2ef1970a2f8c7733615ebafb8a"
+  ],
+  "recovery": [
+    "results/runs/48632220464/extension-1-read-H080-free265-after-635-step-0005-and-1988-paired-tiles/output/held_material_readback_inputs.json",
+    "bc8c1a095592227562134a40673fc431709ffd513dc115955d52df488d2660ae"
+  ],
+  "degree": 265
+}

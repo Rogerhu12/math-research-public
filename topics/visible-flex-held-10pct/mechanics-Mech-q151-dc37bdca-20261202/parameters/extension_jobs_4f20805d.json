@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 747,
+  "batch": 748,
   "jobs": [
     {
-      "name": "H020-free295-15steps-resume-1856-of-2218-K36",
-      "script": "contact_H020_continue_both_physical_trials_with_the_recovered_original_K36_reference_4f20805d.py",
+      "name": "H080-free265-step-8-after-4291-of-4436-paired-blocks",
+      "script": "contact_H080_free265_from_the_accepted_fifth_field_with_ordered_material_work_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_verified_K36_resume_step15_at_1856_of_2218_tiles_4f20805d.json",
+        "{task}/parameters/H080_free265_step_8_after_4291_of_4436_paired_blocks_4f20805d.json",
         "--plan-sha256",
-        "24131b08c2f44ec600f8377928debed3107e1dab15fbe923700beb58a20db38a",
+        "9a234906024905786074d7693a0fdaee8f500cfb249a8e1d50235354d628f105",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -17,11 +17,41 @@
         "--out",
         "{out}",
         "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "270"
+      ]
+    },
+    {
+      "name": "H060-free80-F51-after-698-step1-pair0-at-643",
+      "script": "contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H060_F51_after_698_step1_pair0_at_643_4f20805d.json",
+        "--plan-sha256",
+        "b4203b34629d2c6e1a3f2535d78e28400cb9017bdccff43b4d53545b6cd3466f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-return310-original-lower-3596-at-G5-4096",
+      "script": "H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.json",
+        "--plan-sha256",
+        "d5a41c6bc0b812df3341ca29afbfac47aa6068ce38616a59f0c9aff09975aa50",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]
