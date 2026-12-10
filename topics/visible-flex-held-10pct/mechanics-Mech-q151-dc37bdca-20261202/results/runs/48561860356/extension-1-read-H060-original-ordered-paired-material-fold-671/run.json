@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "read-H060-original-ordered-paired-material-fold-671",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H060_final_original_ordered_material_banks_after_671_4f20805d.json",
+      "--plan-sha256",
+      "48cbe626530331b7c59c620ad081c4b3798f4b489b3bfa5b14b6ee84b81398ef",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H060-original-ordered-paired-material-fold-671",
+    "script": "fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1757, "sha256": "534c1a67aa7c71c9538d8533bd4136e81efda6c8ccc8f0bc778886a7bbe105ee"},
+    "actual_H060_aggregation_of_saved_paired_material_ranges.json": {"bytes": 5092, "sha256": "9645fd85f4f8204081f52fc3e8fb80a76670e6110eb8547bf283eb4ff51159d4"},
+    "restore_H060_aggregation_of_saved_paired_material_ranges.json": {"bytes": 3623, "sha256": "6468a2acafa9c9a16e3afd6a202eaa6b297af167e553bb5ae7860a4724a01b1a"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "bbee90d5284e5b9a0e658debd2de59ddd7aab61934b635227a03285cbe8891d5",
+  "run_id": "48561860356",
+  "script_sha256": "1d0536b7bf21424981cc94dd9392a19a0ce3efd94685b57f7f5abfc4b7d6e42e",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "9cb2a83ed1335092497d256f5c24a05c46d602d2"
+}
