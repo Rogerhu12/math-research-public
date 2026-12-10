@@ -125,7 +125,7 @@ class Grid(disk.Grid):
         h=np.clip(z,0,1)
         A=np.stack([piece(h,0,j)*(L/cfg['exit'])**j for j in range(3)])
         x=ix*8./R.n
-        v=((2.-x)*R.j-cfg['inside'])/cfg['taper']
+        v=((1.-x)*R.j-cfg['inside'])/cfg['taper']
         u=np.clip(v,0.,1.)
         B=np.stack([piece(u,0,i)*(-R.j/cfg['taper'])**i for i in range(3)])
         mask=np.stack([np.outer(A[j],B[i]).ravel() for i,j in order])
@@ -152,7 +152,10 @@ def verify(r,cfg,x):
     ix=np.linspace(np.ceil((2.-(W*r.C+cfg['inside']*.999)/r.j)*r.n/8),
                    r.n//4,155).astype(int)
     o=Grid(r,r.cfg,s/r.cfg['scale'],ix,False)
-    return o.evaluate(x,info=True)
+    row=o.evaluate(x,info=True)
+    if cfg.get('require_swept',False):
+        assert row['spec'][0]<5.e-8, ('swept arc is not circular',row['spec'])
+    return row
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());dest=Path(sys.argv[2]);dest.mkdir(exist_ok=True)
     item=cfg['sources'][0]
