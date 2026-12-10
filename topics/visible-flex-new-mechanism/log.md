@@ -519,3 +519,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
 
 - A：[非零竖移层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)：每层有五个同步有向交点和，需同时负担两截距与轴高，排除跨层抵消。
+
+- A：[实改厚度口](notes/2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md)：4096两段焦.96305/.95604，固定.251余+.04339，实取.27565仍亏.04486；已释放前三段。
