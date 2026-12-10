@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：06e44e02686959ef89bb6f0fb202c02fef69a874。
+最近读过 README 的提交：68a5f0e9345c2a91d30fe7a45ec6188cd5cdc06a。
 
 ## 近期已证明
+
+- **R2119-every-large-order-principal-type-on-the-original-marking**（已证明）：[完整证明](results/R2119-every-large-order-principal-type-on-the-original-marking.md)。每个充分大阶的 F_p^× 角色 α，在 p² 惯性对 α,α⁻¹ 中均有实际正秩系统；非立方 J 的三邻、满模四的四邻各迫该型至少一个正号双中心乘积零。含整 J，低层在 p 处分歧亦可。
 
 - **R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies**（已证明）：[完整证明](results/R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies.md)。非立方 J 的三邻、满模四的四邻分别迫 ≫p/log p 个非 CM 活跃 p² 系统，整 J 同样适用。三维表示在 p 未歧时各得正号双中心乘积零；四固定 CM 比较的四邻无须另假设。
 
@@ -25,8 +27,6 @@
 - **R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
 
 - **R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth**（已证明）：[完整证明](results/R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth.md)。真超奇异 Frobenius 可同时命中所有指定原奇 Cartan 层及任意 2^a 的联合射影复共轭类。假设模二 S₃，正判别式无额外前件（亦可 C₃），负判别式要求 √2 不在 L(i,√Δ)；仅此层存在性，不给最小 q 或 p 界。
-
-- **R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side**（已证明）：[完整证明](results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md)。p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。
 
 ## 当前缺口和工作文件
 
