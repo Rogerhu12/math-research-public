@@ -20,7 +20,9 @@
 
 [真实标架](results/R940-a-frame-test-in-the-moving-meridian-gauge-recovers-the-whole-position-equations-without-integrating-the-gaussian-curvature.md) 非恒半径的稠密区两联络加横长与整度量等价；平台须另付切向漂移。
 
-## B global：保留一段真扫圆弧，改变整帽
+## B global：卷盘、真实平口与自由补域
+
+原十五边域保留整时法管、双材料标与变像，但[四法球及垂分面](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)已排除任何拓扑的固定运动补面达到百万分之一。新域在支撑值 $3.75$ 裁去中相近口材料足；另一新母使左右两大段边界分别作刚体运动，保留全部三十标。目标是让同一一般度量覆盖这两口间的整个补域。
 
 [空间腰的同极三次数与水平层](results/R940-one-spatial-waist-has-a-common-pole-with-three-positive-boundary-degrees-and-horizontal-geodesic-waists-retain-a-negative-first-jet-area-on-thin-bands.md)。同一空间口在同一极满足三个绕数，但平移水平层的第二支撑分量严格差<−.00047973，所有极高的直接受支撑双镜正径补盘均被排除。可接真实变号盘；新卷曲平盘改动弯曲段，闭面两号材料标记、全体积的法管和补域同一度量须就新物各自验证。
 
