@@ -63,7 +63,7 @@ def fit(records,patches,refH,classes,diameter):
     # A smaller constraint window against g_ref is sufficient for the same
     # relative error against the one static positive tensor g_new.
     n=9*len(patches);peak=n;per=n+1;spread=n+2;rad=n+3;nv=n+4
-    A=[];rhs=[];obj=np.zeros(nv);obj[[peak,per,spread]]=[1.,.24,.25]
+    spectral_blocks=[];A=[];rhs=[];obj=np.zeros(nv);obj[[peak,per,spread]]=[1.,.24,.25]
     residual_grad=np.zeros(n);Pmax=0.;hmax=0.;ends=[];mmax=0.;geometry=0.;nt=len(records)
     rr=np.log(np.einsum('ki,ij,kj->k',classes,refH,classes))
     def add(j,tail,b):
@@ -73,14 +73,16 @@ def fit(records,patches,refH,classes,diameter):
         A.append(u);rhs.append(np.asarray(b))
     for W,g,design,Y,GD,fun,T,hdesign,grid in records:
         r=diameter/10;s,L,U,EV=spectrum(W[:,1:3],g);Pmax=max(Pmax,s.max())
-        F=covariance(U)-np.eye(2);rows=np.zeros((len(W),2,n))
+        F=covariance(U)-np.eye(2);rows=np.zeros((len(W),2,n));local_gram=[]
         for j,(idx,B) in enumerate(design):
-            if not len(idx):continue
+            if not len(idx):
+                local_gram.append((idx,np.empty((0,2,2,9))));continue
             dE=np.einsum('pij,pjan->pian',L[idx],B[:,1:3])
-            dG=np.einsum('pian,pja->pijn',dE,U[idx]);dG+=dG.swapaxes(1,2).copy()
+            dG=np.einsum('pian,pja->pijn',dE,U[idx]);dG+=dG.swapaxes(1,2).copy();local_gram.append((idx,dG))
             residual_grad[j*9:j*9+9]+=2*np.einsum('pij,pijn->n',F[idx],dG)/(nt*len(W))
             for a,sg in ((0,-1),(1,1)):
                 w=EV[idx,:,a];rows[idx,a,j*9:j*9+9]=sg*np.einsum('pi,pijn,pj->pn',w,dG,w)
+        spectral_blocks.append((F,local_gram))
         active=np.argsort(s.ravel())[-70:];vals=s.ravel()[active]
         add(rows.reshape(-1,n)[active],[(peak,-1)],-vals)
         k,shape_obj=shape(Y,fun,r);geometry=max(geometry,k.max());ii=np.argsort(k.ravel())[-65:];sv=k.ravel()[ii]
@@ -105,9 +107,29 @@ def fit(records,patches,refH,classes,diameter):
         a=np.zeros(2*n+4);sl=slice(9*j,9*j+9);w=p.ell*np.array([.21,.21,.5*.21**2,.5*.21**2,.21,.21,.105,.0525,.105])
         a[sl]=w;a[n+9*j:n+9*j+9]=w;a[-1]=-1;budget.append(a)
     row=np.vstack((row,*budget));b=np.r_[b,np.zeros(len(patches))]
-    sol=linprog(c,A_ub=csc_matrix(row),b_ub=b,bounds=bounds,method='highs')
-    if not sol.success:raise ArithmeticError(('finite bent-world contact program',sol.message))
-    x=sol.x;cc=(x[:n]-x[n:2*n]).reshape(-1,9)
+    rounds=[]
+    for step in range(10):
+        sol=linprog(c,A_ub=csc_matrix(row),b_ub=b,bounds=bounds,method='highs')
+        if not sol.success:raise ArithmeticError(('finite bent-world contact program',sol.message))
+        x=sol.x;cc=(x[:n]-x[n:2*n]).reshape(-1,9);maximum=0.;violations=[]
+        for F,local_gram in spectral_blocks:
+            M=F.copy()
+            for j,(ix,G) in enumerate(local_gram):M[ix]+=G@cc[j]
+            ev,vec=np.linalg.eigh(M);worst=np.column_stack((-ev[:,0],ev[:,1]))
+            maximum=max(maximum,worst.max())
+            for l in np.argsort(worst.ravel())[-4:]:
+                i,a=divmod(int(l),2);value=worst[i,a]
+                if value<=x[-4]+1.5e-7:continue
+                grad=np.zeros(n);sg=2*a-1;u=vec[i,:,a]
+                for j,(ix,G) in enumerate(local_gram):
+                    k=np.searchsorted(ix,i)
+                    if k<len(ix) and ix[k]==i:grad[j*9:j*9+9]=sg*np.einsum('i,ijn,j->n',u,G[k],u);break
+                h=np.zeros(2*n+4);h[:n]=grad;h[n:2*n]=-grad;h[-4]=-1
+                violations.append((value,h,-sg*u@F[i]@u))
+        rounds.append([step,float(x[-4]),float(maximum),len(violations)])
+        if not violations or step==9:break
+        chosen=sorted(violations,key=lambda z:-z[0])[:48]
+        row=np.vstack((row,np.stack([v[1] for v in chosen])));b=np.r_[b,[v[2] for v in chosen]]
     if np.max(row@x-b)>1e-6:raise ArithmeticError('finite bent-world linear inequalities')
     return cc,dict(rows=len(b),variables=len(c),peak=float(Pmax),modulus=float(hmax),period_span=float(mmax),
-                   modeled=x[-4:].tolist(),original_curvature_and_secant=float(geometry),max_residual=float(np.max(row@x-b)))
+                   full_two_by_two_exchange=rounds,actual_affine_spectral_window=float(maximum),modeled=x[-4:].tolist(),original_curvature_and_secant=float(geometry),max_residual=float(np.max(row@x-b)))
