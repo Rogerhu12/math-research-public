@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：510bd6161a5e38bbe175b53be529ec8111fb28bd
+最近读过的提交：8a4880b574a0ff42c691a22b30ed11b1848eb589
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -116,3 +116,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1611补证：A uniform bound on the digits needed from the single elliptic polynomial
 
 仅目标点的无标号多项式模p^8或p^9即可检验局部指数是否为一，全部精度以固定额外七或八位恢复。[完整证明](results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md)。
+
+### R1612：The Hasse line and the supersingular horizontal coefficient
+
+惯性处原曲线的Hasse线与有理原函数移去两水平分母，Cartier读数可限制极支撑。[完整证明](results/R1612-the-hasse-line-and-the-supersingular-horizontal-coefficient.md)。

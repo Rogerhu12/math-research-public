@@ -489,3 +489,5 @@
 2026-12-10 14:13:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1611。首圈邻点的无权代数迹在普通处用负p次幂、惯性处用正p次幂；每一位真实点指数都可用次数线性增长的多项式读取。
 
 2026-12-10 14:20:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1611补证：A uniform bound on the digits needed from the single elliptic polynomial。仅目标点的无标号多项式模p^8或p^9即可检验局部指数是否为一，全部精度以固定额外七或八位恢复。
+
+2026-12-10 14:20:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1612。惯性处原曲线的Hasse线与有理原函数移去两水平分母，Cartier读数可限制极支撑。
