@@ -163,3 +163,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.450.** [full tame augmentation powers for the localized Gaussian elliptic unit](results/R57-four-hundred-fiftieth-supplement-full-tame-augmentation-powers-for-the-localized-gaussian-elliptic-unit.md). The equivariant determinant gives the full corank power and all finite elementary factors in the integral ray algebra, including its p-torsion, for auxiliary q inert in K and p dividing q−1.
 
 - **R57.451.** [An integral derivative on the tame ray algebra](results/R57-451.md). 在不除未分歧次数的条件下，把 R450 的所有增广因子转给同一个椭圆函数扭点和。
+
+- **R57.452.** [A single modular-symbol product at all ordinary divisors of q minus one](results/R57-452.md). 辅助惰素数 q 给出与 p 无关的有理模符号乘积。其阶中每个充分大的普通素因子都证明原主部有限，且得到长度上界。

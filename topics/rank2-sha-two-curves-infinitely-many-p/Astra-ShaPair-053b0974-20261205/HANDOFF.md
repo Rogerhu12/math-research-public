@@ -34,6 +34,10 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 [全证](results/R57-451.md)。在不除未分歧次数的条件下，把 R450 的所有增广因子转给同一个椭圆函数扭点和。
 
+## R452 — 一个模符号乘积同时检测所有普通素因子
+
+[全证](results/R57-452.md)。辅助惰素数 q 给出与 p 无关的有理模符号乘积。其阶中每个充分大的普通素因子都证明原主部有限，且得到长度上界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -42,6 +46,6 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把扭点和写成有理模符号乘积，消去研究素数的选择。
+下一步：用移位二次型筛把所有未知普通素数的约束同时施于同一族 q。
 
-最近读点：2c49a2ad7068601424c0fca7d79619669a6c4f2b
+最近读点：678513c1b1b8265f7bd9ce4b801df496d7342b67
