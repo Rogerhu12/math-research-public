@@ -1,8 +1,8 @@
-name: Develop shorter odd support Beta mouths with equal curvature ordering
+name: Fit and independently price complete supports and both radial frame columns on a new Beta mouth
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-whole-equal-curvature-ordering-on-shorter-physical-odd-support-beta-waists.json
+      - topics/visible-flex-new-mechanism/computations/20261210-physical-cap-support-in-a-prescribed-normal-orbit-chart-on-the-shorter-asymmetric-beta-mouth.json
 permissions:
   contents: read
   actions: read
@@ -14,18 +14,13 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_change_the_negative_profile_of_a_closed_odd_support_waist_with_a_full_equal_curvature_ordering_test.py
-            /topics/visible-flex-new-mechanism/scripts/r940_design_the_antisymmetric_shape_quotient_on_two_types_of_closed_swept_beta_waist.py
-            /topics/visible-flex-new-mechanism/scripts/r940_change_the_spatial_beta_torsion_with_a_full_shifted_curvature_winding_atlas.py
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
-            /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-whole-equal-curvature-ordering-on-shorter-physical-odd-support-beta-waists.json
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py
+            /topics/visible-flex-new-mechanism/computations/20261210-physical-cap-support-in-a-prescribed-normal-orbit-chart-on-the-shorter-asymmetric-beta-mouth.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48572851692
-          artifact-ids: 16416804047
+          run-id: 48576005414
+          artifact-ids: 16420285884
           merge-multiple: true
           path: input
       - uses: actions/setup-python@v5
@@ -33,9 +28,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_the_negative_profile_of_a_closed_odd_support_waist_with_a_full_equal_curvature_ordering_test.py topics/visible-flex-new-mechanism/computations/20261210-whole-equal-curvature-ordering-on-shorter-physical-odd-support-beta-waists.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py topics/visible-flex-new-mechanism/computations/20261210-physical-cap-support-in-a-prescribed-normal-orbit-chart-on-the-shorter-asymmetric-beta-mouth.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-short-odd-waist-and-level-ordering
+          name: physical-support-and-registered-columns-on-the-new-beta-mouth
           path: report/
