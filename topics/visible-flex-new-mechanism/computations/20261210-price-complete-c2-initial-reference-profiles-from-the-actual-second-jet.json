@@ -420,5 +420,12 @@
     0.15
   ],
   "reference_radius": 0.286,
-  "reference_diameter": 2.86
+  "reference_diameter": 2.86,
+  "second_jet_identity_angular_refinements": [
+    1023,
+    2047,
+    4095,
+    8191
+  ],
+  "second_jet_gate_scope": "The 511-angle integration-by-parts identity failed. Check literal pointwise jets, then independently refine periodic quadrature and two radial differences without relaxing the 2e-5 gate."
 }

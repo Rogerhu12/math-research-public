@@ -16,3 +16,8 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 48467948013/J148884654423 restored the literal 6047883f/2e7b42d1 disk; three new meshes give the finest relative energy spectrum [.9567501,1.0453324].
 - All 1180 physical shape columns pass the complete derivative gate at 6.40e−10; artifact16365061617 preserves the loads and actual meshes below5MB.
 - These are finite nonlocal prices, not a continuous obstruction or a new common-g family; the physical endpoint is unchanged.
+
+### 2026-12-10 04:30 UTC — preserve the failed reference gate and diagnose its source
+- 48470709929 failed the 511-angle second-jet integral identity at .000674906 before any candidate result; no reference budget changed.
+- The successor checks actual position jets and new periodic quadrature refinements with two radial steps, retaining the original 2e−5 gate.
+- Native replacement48471465378 completed real dual pulls and rule checks before retiring48436649078; 20-minute actual synchronization continues.

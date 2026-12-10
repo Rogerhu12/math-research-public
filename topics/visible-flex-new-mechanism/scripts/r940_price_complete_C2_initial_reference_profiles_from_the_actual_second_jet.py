@@ -116,15 +116,40 @@ def main():
     world=plain
     for row in layers:world=prior.material.RegisteredWorld(world,m,row)
     world=prior.FullPosition(seed,world)
-    t=np.array([.091,.319,.573,.917,1.237]);h=3e-6
-    H,_=actual_moments(world,t,511,.371)
-    plus,_=actual_moments(world,t+h,511,.371);minus,_=actual_moments(world,t-h,511,.371)
-    error=float(abs((plus[:,5]-minus[:,5])/(2*h)-H[:,6]).max()/max(LD(1),abs(H[:,6]).max()))
-    if error>2e-5:raise ArithmeticError(("periodic second-jet identity",error))
+    # The first 511-angle integration-by-parts check failed. Distinguish an
+    # inconsistent actual two-jet from periodic quadrature aliasing before
+    # pricing any candidate or changing the reference budget.
+    t=np.array([.091,.319,.573,.917,1.237])
+    tq=np.repeat(t,7);uq=np.mod(.317+.719*np.arange(len(tq)),2*np.pi);hh=1e-6
+    F=world.jets(tq,uq)
+    pt=world.jets(tq+hh,uq);mt=world.jets(tq-hh,uq)
+    pu=world.jets(tq,uq+hh);mu=world.jets(tq,uq-hh)
+    measures=[(pt[0]-mt[0])/(2*hh),(pu[0]-mu[0])/(2*hh),
+        (pt[1]-mt[1])/(2*hh),(pt[2]-mt[2])/(2*hh),
+        (pu[1]-mu[1])/(2*hh),(pu[2]-mu[2])/(2*hh)]
+    exact=[F[1],F[2],F[3],F[4],F[4],F[5]]
+    jet_errors=[float(abs(a-b).max()/max(1.,abs(b).max())) for a,b in zip(measures,exact)]
+    prior.emit("ACTUAL_REFERENCE_JET_DIAGNOSIS",{"errors":jet_errors,"points":len(tq),"step":hh})
+    if max(jet_errors)>2e-5:raise ArithmeticError(("literal full two-jet inconsistency",jet_errors))
+    angular_checks=[];passed=None
+    for nu in cfg["second_jet_identity_angular_refinements"]:
+        H,_=actual_moments(world,t,nu,.371);row={"angles":nu,"radial_steps":[]}
+        for h in (3e-6,1e-6):
+            plus,_=actual_moments(world,t+h,nu,.371);minus,_=actual_moments(world,t-h,nu,.371)
+            difference=(plus[:,5]-minus[:,5])/(2*h)-H[:,6]
+            error=float(abs(difference).max()/max(LD(1),abs(H[:,6]).max()))
+            row["radial_steps"].append({"step":h,"relative_error":error,"difference":np.asarray(difference,float).tolist()})
+        angular_checks.append(row);prior.emit("ACTUAL_REFERENCE_ANGULAR_IDENTITY",row)
+        (out/"actual-second-jet-identity-diagnosis.json").write_text(json.dumps({"jet_errors":jet_errors,"angular_checks":angular_checks},indent=2)+"\n")
+        if max(q["relative_error"] for q in row["radial_steps"])<=2e-5:
+            passed=nu;break
+    if passed is None:raise ArithmeticError(("periodic second-jet identity still unresolved",angular_checks))
+    error=max(q["relative_error"] for q in angular_checks[-1]["radial_steps"])
     results=[]
     for i,shape in enumerate(cfg["curvature_reference_shapes"]):
-        results.append(candidates(world,shape,.319+.193*i,cfg["height_compressions"],cfg,out,"grid-"+str(i)))
-    result={"input":identity,"second_jet_Gtt_identity_relative_fd_error":error,"grids":results,
+        actual_shape=[shape[0],max(shape[1],passed*(i+1))]
+        results.append(candidates(world,actual_shape,.319+.193*i,cfg["height_compressions"],cfg,out,"grid-"+str(i)))
+    result={"input":identity,"second_jet_Gtt_identity_relative_fd_error":error,"jet_errors":jet_errors,"angular_checks":angular_checks,"grids":results,
         "elapsed_seconds":time.monotonic()-began,
         "scope":"new reference metric candidates jointly priced against the actual cap; no earlier tube or D0 transferred, no same-g time family"}
     (out/"actual-c2-reference-candidates.json").write_text(json.dumps(result,indent=2)+"\n")
