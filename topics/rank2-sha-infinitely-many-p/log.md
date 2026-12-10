@@ -9,3 +9,5 @@
 2026-12-10 02:08:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：Gaussian reflection parity and the exact noncentral comparison at thirteen。Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全部W=0。原H(k)=H(−k)、总质量零迫中心偶；十三Hecke给B(k)=−7H(k)−H(k+b)−H(k−b)，特定正密度ray的非中心奇偶仍欠两项实际incidence计数。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:08:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The complete primitive graph expansion and a genuine nonzero compensated old branch。全p+1个norm-p isogeny graphs保各自Teich位移和unitary Weil算子。补偿单graph精确为2p/90倍2025项旧值；由原C的E[5]零点和degree90证明一条固定B旧translate在正密度Gaussian ray上该单项非零。全和其余p项尚可抵消，未推出primitive或中央非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:08:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：Two genuine ordinary Taylor coefficients and a finite-field nonvanishing test。原正权p−1、2p−2的完整factorial/Igusa/Euler比较消去唯一首位p分母，得到只用Fp算术的固定卷积y_p。原usual无限迫y_p=0；固定完全分裂ray上(y_p+d_kx_p)²=4d_k²x_p²，故y非零等价首测试恰价一。仍未证明无穷p的y非零，不把有限测试必要条件变成全等价。完整源稿已逐字收录正式证明。
