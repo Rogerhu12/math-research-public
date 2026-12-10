@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read72f80c814b2323516d3e2235cc3e8fc712b907ae at09:09:42 UTC, 48511563180. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 read8bf85e02bddc283936b2d8b883accba9b764f3ec at09:34:30,native48515790861. Three README diffs checked againste0b4dec2885f180d5a22516164b244e0278183d6. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
-[Earlier HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/6ee8281cd29b53920232b9fa26238c7d8c4decbb/topics/visible-flex-larger-amplitude/HANDOFF.md) retains preceding scientific and rule-read histories. R1571 CLI/native recovery is retained below.
+[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/e0b4dec2885f180d5a22516164b244e0278183d6/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all previous read receipts, original runs and scope.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -34,7 +34,7 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 
 [R1562](results/R1562-balanced-mean-curvature-on-a-signed-two-annulus-disk.md) gives neighboring closed endpoints of a different, signed two-annulus disk with exactly equal half-trace integrals, compatible definite signs, different volumes, D0<2.65 and both endpoint reaches>.27 at sufficiently small parameters. The time-Hölder exponent >1/3 invariant leaves general time continuity open. [Original displaced fields](notes/2026-12-10-balanced-displaced-disk-linear-strain.md) yielded no verified full kernel.
 
-[Original R1511 right transfer](notes/2026-12-10-r1511-explicit-outer-transfer.md): all b10/b12 fits ended, read-only recovery retained all NPZs. Both physical seams and field costs remain. R1555 gives finite-mode regular pole access.
+[R1511 original four right words](notes/2026-12-10-r1511-explicit-outer-transfer.md) and readout recovery preserve every failed seam/height/Gram run. R1555 is the regular finite-line pole theorem.
 
 [R1566](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md) gives a single regular disk with only two selected lines, full exterior fixed and coherent all-order formal solutions. Fixed-amplitude convergence still open. [Four 2/5 joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) fail.
 
@@ -48,14 +48,20 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 
 [R1565](results/R1565-a-folded-thick-sphere-and-the-tangent-angle-obstruction-at-two-exact-disks.md) excludes the former hard disks at their vertical-opening endpoint on that exact folded metric. The material meridian and both endpoint tangents are fixed; all three original connector budgets failed.
 
-[R1569](results/R1569-curvature-and-the-initial-diameter-exclude-four-installed-terminal-metrics.md) proves reach/D0<.087 for the four original numerical terminal words with their specified circle and exact g. [Sixteen new two-mode physical bridge programs](notes/2026-12-10-r1569-primary-phase-controlled-physical-bridges.md) all ended infeasible for their announced finite constraints, leaving no fifth-fit seeds. Next use a true polar cap's compatible boundary directions and full radial design, with all thickness and finite-amplitude checks on the actual assembled word. Native 48504112614 read 08:23:26.183610841Z@53e872cf2ddfa17b861ae552b4a61df40bcebc28, three rules unchanged.
+[R1569](results/R1569-curvature-and-the-initial-diameter-exclude-four-installed-terminal-metrics.md) excludes the four installed terminal metrics at target reach. [All sixteen 2/5 phase programs](notes/2026-12-10-r1569-primary-phase-controlled-physical-bridges.md) failed in their chosen constraints.
 
-[R1570](results/R1570-three-nonplanar-annuli-transmit-a-pure-axial-rotation-on-a-thick-sphere.md) gives a different complete sphere, $D_0<4.42$ and reach $\ge.49$, with three overlapping nonplanar graph transitions. On it a single periodic zero-strain field produces exactly the relative axial rotation prescribed on the hard disks. The desired finite yaw pays eight-mark full-$E(3)$ displacement $2\sin(.5)>.958$ and hard-piece normal geometry. [Three actual local continuations](notes/2026-12-10-r1570-nonplanar-hinge-compatibility.md) failed by the first held nonzero angle .0001. Their forced second-order and seven finite-angle returns are preserved by literal source, parameters, run and hashes. A finite true common metric on the connecting material and all-time whole reach remain open. Native 48508663702 read 08:51:50/51/52Z@c0f655c21f0673643984910dbe9714551f0c8064; all three README diffs empty.
+[R1570](results/R1570-three-nonplanar-annuli-transmit-a-pure-axial-rotation-on-a-thick-sphere.md) has three nonplanar graph transitions and a periodic infinitesimal relative disk rotation on a sphere, D0<4.42 and reach>=.49. Its proposed endpoint meets the hard eight-mark target. [Three whole finite fits](notes/2026-12-10-r1570-nonplanar-hinge-compatibility.md) failed at their first nonzero test. The original graph/field has a genuine spatial-C2 local obstruction below.
 
 The explicit R1570 field cannot be the spatial C² tangent to a true path: an interior zero second form has nonsingular first height Hessian. A different extension or changed initial graph is required. An earlier publication pull 08:55:32Z@dd49f3c81ed64f075e6c8daecb956f71e2bce1ff checked three unchanged README files; its UTF-8 byte-count assertion stopped before commit. All scientific inputs and native returns were preserved.
 
-Native run48509921713 README reads: 2026-12-10T09:00:10Z@b599383c2798982e8cb0802d94ca7a3926e8d38d; 2026-12-10T09:00:18Z@b2d2659f6dbe556d618d298e15e761120ed08e94
+Previous native rule-read receipts are retained verbatim in the linked complete H.
 
 
 [R1571](results/R1571-complete-quadratic-radius-saddle-and-closed-shortcut.md) constructs an exact smooth complete negative-curvature cylinder with a globally injective .32 normal tube. One closed geometric installation retains an exact band and both caps, D0<2.90, reach>=.30 and full material>=.590. Its initial cap shortcut <2.42 excludes the endpoint chord 2.544 on that fixed metric even at 1 ppm. Different initial caps or data are needed.
 REST primary exhausted 08:27 and scratch resets. R1567 published 08:27:24Z at f2832272a629d4867b0c5e50904372bff61b6975. Restore CLI from a fresh sparse clone only; do not retry pre-recovery commits. 09:03 CLI partial clone 96f05f0acdd4ead8aa8b1003470e2618ab17dbc9 all three identical. Network approval cancelled during pull, no completed receipt or publication; native recovery.
+
+[R1573](results/R1573-a-positive-polar-cap-matches-both-physical-lines-of-the-Hermite-core.md) matches the two actual unscaled Hermite lines on a single strictly positive polar cap with its complete germ and an elliptic boundary operator. Every positive cap with this original cut has reference meridional curvature >4 and intrinsic K>4 somewhere. [Twenty-four complete finite-width fits](notes/2026-12-10-r1573-distributed-positive-polar-curvature.md) failed to match both slopes. Next change the actual radial-core initial slope and solve finite cap/core transmission, then the outer closed-body join. Exact rational runs 48508408992 and 48510571995 and physical run 48510057529 all read three unchanged rules (08:50:18Z, 09:03:18Z and 09:00:24Z; full heads in the proof and note).
+
+First publication attempt 48512444209 read 09:15:00Z@ccd3fbed58bbdf453b6b9a888231c77980567e28 with unchanged rules and stopped before edits on the UTF-8 byte count. The corrected manifest uses 14817 B for the unchanged original proof.
+
+Native run48515790861 README reads: 2026-12-10T09:34:23Z@3c0d23e89ae9181573816917febaa789f52c736c; 2026-12-10T09:34:30Z@8bf85e02bddc283936b2d8b883accba9b764f3ec

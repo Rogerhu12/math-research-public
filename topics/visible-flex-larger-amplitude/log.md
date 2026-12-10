@@ -124,3 +124,5 @@ Native publish-note recovery after terminal connection loss, same original liter
 Terminal resets/502 after R1567; native publish-note fallback. Three rule diffs checked 5485df675871d23fb48d003ff976b1e10d23c425. No numerical budget replay.
 
 - 2026-12-10 OSC [R1572](results/R1572-opposite-hard-marks-exclude-the-short-s4-cap-metric.md) excludes the fixed short R1564/R1568 initial cap metric at the three prescribed hard times by two opposite true labels, including one ppm. [Six original terminal outcomes](notes/2026-12-10-r1572-directed-opposite-routes-and-rolled-initial-words.md) include the finite norm-guard failures, corrected directed proof and two actually changed rolled shoulders. Whole closed common-g movie remains open.
+
+- 2026-12-10 SP [R1573](results/R1573-a-positive-polar-cap-matches-both-physical-lines-of-the-Hermite-core.md) supplies a positive polar cap and an independent curvature cost for the original Hermite cut. [Three literal kernels, two rational certificates and twenty-four physical fits](notes/2026-12-10-r1573-distributed-positive-polar-curvature.md) are recorded with the shared publication workflow update.
