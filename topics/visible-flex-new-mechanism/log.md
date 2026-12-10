@@ -332,3 +332,6 @@ B: Both bounded characteristic profiles reached their own parabolic circle. New 
 B: At the first angular endpoint the generic real-series exponent made an indeterminate denominator before any transport. Use exact nonnegative integer polynomial products in that certified initialization; no terminal result was emitted.
 
 B: An independent exact-waist second-derivative check exceeds the first printed seminorm; withhold the 48529118043 terminal boxes. Enclose component magnitudes before squaring, reject every non-finite bound and require the independently found jet floor prior to all transport.
+
+### 2026-12-10 10:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际正帽绕数
+以同g Codazzi差计内重合；入帽余法向，任无零边移差绕数≤−2，续整相端迹。
