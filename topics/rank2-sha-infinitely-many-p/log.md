@@ -381,3 +381,5 @@
 2026-12-10 00:07:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565。显式E225u²非挠点给每个参考中央值零，全部旧2/3/5、真三次角色方向与新split Godement conductor1因子均付，bad原E225迫整个变参考族二阶为零。可独立预置有限三次Frobenius与ramification；无限period的统一尾界仍需证明。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 00:07:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 00:23:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Infinite support and infinite Hankel rank for the original rational ratios。真有理theta比值的任一native列不能为有限指数和：相同曲率的磁平移分开不可公度格，整CM旋转再由split有限theta群逐壳分离，迫原C成为B倍数而矛盾。给真实测度有限层support下界，未把无限support误当一导非零。完整源稿已逐字收录正式证明。

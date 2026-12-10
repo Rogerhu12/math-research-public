@@ -37,3 +37,9 @@
 本次请求191补入：原有理theta无限Hankel秩与连续minor；双曲线 E37/E81289 对所有充分大惯素的绝对通常Selmer比较；只增加一个split素的正秩三次伴随族。固定两曲线任一原端点无穷次非零足以完成，但该非零仍未证。ordinary侧唯一移动素的完整Godement权仍不能仅以有限Frobenius观测替代。89处低阶极点正用于构造有效非零行列式；全素成本与bad专有增量须在同一矩阵上比较。主目标继续进行，未宣告完成。
 
 实际同步：2026-12-10 00:22:32 UTC，本机非快进后立即 `git pull --rebase --no-stat origin main`；本次已读 origin/main **978b126caf9490dee3caf71f331ccad800f5e4f0**，根 README 与本课题 README diff 均为空。
+
+### R1563补证：Infinite support and infinite Hankel rank for the original rational ratios
+
+真有理theta比值的任一native列不能为有限指数和：相同曲率的磁平移分开不可公度格，整CM旋转再由split有限theta群逐壳分离，迫原C成为B倍数而矛盾。给真实测度有限层support下界，未把无限support误当一导非零。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-10 00:23:00 UTC，Actions run 48439192553 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **13da03c58b4111782bbd3ea951af8e4f4504a91e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
