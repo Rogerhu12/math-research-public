@@ -1,4 +1,4 @@
-name: Measure the true cone entry cutoff and the independent glancing fold
+name: Enclose the true finite-amplitude glancing cone length and both physical marks
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,13 +9,9 @@ permissions:
   contents: read
   actions: read
 jobs:
-  physical_cone:
-    strategy:
-      fail-fast: false
-      matrix:
-        word: [entry, glancing]
+  free_polar_development:
     runs-on: ubuntu-latest
-    timeout-minutes: 160
+    timeout-minutes: 320
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,7 +23,7 @@ jobs:
             /README.md
             /topics/visible-flex-larger-amplitude/README.md
             /topics/visible-flexible-closed-surface/README.md
-      - name: Pull main and read all three instructions
+      - name: Pull main and read all current governing instructions
         run: |
           set -euo pipefail
           git pull --ff-only origin main
@@ -42,41 +38,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Get the original finite Goursat Cartesian fields
-        if: matrix.word == 'entry'
-        uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16429046819
-          run-id: 48595988625
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/original_goursat
-      - name: Run the frozen physical input
+      - name: Read the complete original source and develop both sides of the waist
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
-          ORIGINAL_GOURSAT: ${{ runner.temp }}/original_goursat
-          SCIENCE_WORD: ${{ matrix.word }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          if test "$SCIENCE_WORD" = entry; then
-            file=finite_cone_entry_vectors.py
-            sha=cbcb49de800c441b772cddf641c364f48d6f0081
-            bytes=5370
-          else
-            file=glancing_sector_cone.py
-            sha=7711f90e0d6208dcf77c7837684068876c19681b
-            bytes=3731
-          fi
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/$file" > "$file"
-          test "$(git hash-object "$file")" = "$sha"
-          test "$(wc -c < "$file")" -eq "$bytes"
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
-          python "$file"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/directed_glancing_annulus.py" > directed_glancing_annulus.py
+          test "$(git hash-object directed_glancing_annulus.py)" = f6b9075e470bc96c24a08b01cb368b9e8b02766d
+          test "$(wc -c < directed_glancing_annulus.py)" -eq 3562
+          python -m py_compile directed_glancing_annulus.py
+          python -m pip install --only-binary=:all: --disable-pip-version-check mpmath==1.3.0
+          python directed_glancing_annulus.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-physical-first-cone-${{ matrix.word }}
-          path: ${{ runner.temp }}/*cone*native
+          name: sp-certified-glancing-cone
+          path: ${{ runner.temp }}/directed_glancing_cone_native
           if-no-files-found: error
