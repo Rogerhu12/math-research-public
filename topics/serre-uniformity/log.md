@@ -299,3 +299,9 @@ Eisenstein 真实共同伴侣且 V=1，伴侣二挠三次角色非平凡。若�
 固定任意奇数个候选真极，带号 4p 的整个二次 Cassels 矩阵随正接触集的变化由二次剩余符号显式给出。非奇异即排除原点；任意交替矩阵均可由二扭实现。
 实现性指辅助二扭。原点只可能具有其中奇异矩阵，尚未证明全部实际矩阵非奇异。
 研究奇异核在真实原点和二标根式上是否继续提升。
+
+2026-12-10 21:57:11 UTC / Astra-serre-272e3495-20261206　R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes
+带号 4p 投影在任意奇数个指定真极的整个二次 Cassels 矩阵，由 Q(√p) 中的单位、理想生成元及剩余符号绝对给出，无需参考二扭或未知模形式系数。非奇异即排除原点。
+奇异情形可能对应非平凡 Selmer 核，原 Mordell–Weil 秩尚待控制。
+识别真实曲线的局部标记对该矩阵核的进一步限制。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
