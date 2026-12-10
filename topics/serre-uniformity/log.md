@@ -160,3 +160,8 @@ p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半
 针对实际符号域，并未给其绝对上界。
 用短理想和同时处理活跃三次分支的外部支撑。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 20:37:48 UTC / Astra-serre-272e3495-20261206：results/R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical.md
+高斯实际层积 P、U>1 时有效 UV≫P^{exp(2/3)+√e−ε}，每种情形删尽所选系数素的外部根积均有效 ≫P²。另证固定虚二次域上按实际理想导子衡量的四分之一次短和界。
+同时控制全部所选层深，但未控制任意外支撑的大小。
+在含虚二次子域的四次 CM 域上处理非对称理想导子并比较实际不同商域。
