@@ -65,3 +65,5 @@
 
 - [字面604硬肩和中柱全连续几何](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)：1191936胞0余，ρ|κ|<.911833、P>.184234、点径<2.794008，外帽仍欠。
 - [K48和六实际径规列的真三步](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：线残降至.335，但394f3bab闭Gram1.09005e−6未过；0a95仍保基线。
+
+- [完整压高初参照的两网实际回件](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：a=.05给有限D2.84887386、焦.764853、全符号经线弦.766366，但相对新g终物谱峰.32313585；没有连续reach或共同g路径。
