@@ -52,12 +52,16 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-eighth-supplement-the-true-ratio-and-each-shift-escape-every-fixed-algebraic-curve.md)：计算所有频率的 Gaussian 角谱，排除任意等差列上的复线性递推商。故 R407 的前件不成立；任一有号根和它任意固定移位仅有限次落在每条代数曲线上，给任意固定单项式组非零子式。
 
+## R409：移位小高度的全域稀疏性和真分子的增长
+
+[全证](results/R57-four-hundred-ninth-supplement-few-simultaneous-small-values-and-large-reduced-integers.md)：任意固定移位两项同时小高度，在整个无界下标集上的计数是高度的次幂量级 $O_\epsilon(D^\epsilon)$。每个固定等差列上，真分子、分母各以超过任意固定多项式的部分承载相应中心值的几乎全部质量。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：定量控制原值、参照的共同角谱与非零窗口，以及短步共同分母。
+下一步：定量分离原两行与参照的实频率质量，寻找强制整除之外的上界。
 
-最近读点：0e5d685f103a6b218c463c5794b1ddeabdf94da5
+最近读点：3514bb54a0f3f9efb1c78234bb0db55f300b7a94
