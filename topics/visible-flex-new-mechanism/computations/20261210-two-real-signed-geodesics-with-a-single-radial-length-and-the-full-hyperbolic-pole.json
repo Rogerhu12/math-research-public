@@ -1,0 +1,122 @@
+{
+  "sources": [],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_reverse_the_space_waist_torsion_before_the_axes_and_lift_the_actual_signed_caps_on_the_same_screw.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_fit_both_meridian_tangent_directions_of_the_two_piece_helical_limit_with_a_free_common_length.mjs"
+  ],
+  "w": 1.3,
+  "eps": [
+    0.72,
+    0.064,
+    2.1,
+    1.26,
+    0.063
+  ],
+  "turn": 1.354,
+  "R": 0.266,
+  "axis": 0.66,
+  "edge": 0.00034,
+  "nodes": 16384,
+  "filter": 0.567,
+  "scale": 1.78,
+  "na": 26,
+  "knots": [
+    0,
+    0.0016,
+    0.0048,
+    0.009,
+    0.014,
+    0.021,
+    0.033,
+    0.052,
+    0.075,
+    0.108,
+    0.146,
+    0.196,
+    0.26,
+    0.334,
+    0.41,
+    0.49,
+    0.58,
+    0.69,
+    0.782,
+    0.86,
+    0.92,
+    0.965,
+    0.985,
+    1
+  ],
+  "pole": [
+    0.84,
+    0.84,
+    1.27
+  ],
+  "ys": [
+    0.00023,
+    0.9993
+  ],
+  "xs": [
+    0.015,
+    0.043,
+    0.069,
+    1.956,
+    1.972,
+    1.992,
+    0.28,
+    0.255,
+    0.29,
+    0.32,
+    1.7,
+    1.72,
+    1.744
+  ],
+  "focus": 0.975,
+  "radius": 1.318,
+  "flow": 0.009,
+  "min_height": 0.46,
+  "min_area": 0.6,
+  "schedule": [
+    {
+      "steps": 51,
+      "angles": 76,
+      "off": [
+        0.208,
+        0.756
+      ],
+      "mu": 0.0014,
+      "metric": 0.49,
+      "excess": 0,
+      "limit": 0.38,
+      "bend": 1.82,
+      "outer": 6,
+      "star": 1.8,
+      "area": 2.6
+    },
+    {
+      "steps": 55,
+      "angles": 108,
+      "off": [
+        0.19,
+        0.49,
+        0.833
+      ],
+      "mu": 0.00048,
+      "metric": 1,
+      "excess": 1,
+      "limit": 0.26,
+      "bend": 3.1,
+      "outer": 8,
+      "star": 2.14,
+      "area": 2.2
+    }
+  ],
+  "literal": 0.02,
+  "star_weights": [
+    1,
+    1,
+    2.22
+  ],
+  "angle_count": 15
+}
