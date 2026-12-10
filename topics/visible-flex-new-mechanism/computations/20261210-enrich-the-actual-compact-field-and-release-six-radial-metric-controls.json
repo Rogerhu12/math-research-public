@@ -1,0 +1,23 @@
+{
+  "accepted_local_state": "restored-actual-local/actual-final-nested-local.npz",
+  "accepted_local_sha256": "0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d",
+  "new_K": 48,
+  "radial_gauss_order": 4,
+  "held_count": 841,
+  "independent_count": 1327,
+  "new_steps": 3,
+  "qr_tolerance": 1e-12,
+  "halvings": 25,
+  "maximum_profile_step": 0.25,
+  "held_peak_floor": 0.0001,
+  "targets": [
+    "0.076",
+    "0.0765",
+    "0.077"
+  ],
+  "all_mode_tolerance": 1e-9,
+  "connection_tolerance": 1e-8,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "maximum_physical_gauss_defect": 0.003,
+  "scope": "The exact accepted K24N260 height is zero-padded to K48 without changing its radial chart; all97 true products, both nonlinear banks, beta and six actual radial construction controls enter a new joint correction. Do not repeat the old QR tolerance sweep or claim construction metric changes as frozen-g refinement."
+}

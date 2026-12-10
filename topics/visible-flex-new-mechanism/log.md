@@ -104,3 +104,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 2026-12-10 05:48:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排682份05:44快照中未变的旧computations JSON，回收989153B；完整参数/原字节/源和历史全保，维护run 48482180353，零旧科学重算，继续整域g与法管。
 
 - 2026-12-10 05:49 UTC / root：48475047335真联合8步返defda36f，独Gram .20680110/能[.96094815,1.04077128]，独焦.99494832（超.99余量未超1）、D2.85629025；保存6952/127真足及<5MB实际mesh，不迁旧极jet与全管。
+
+- 2026-12-10 05:52 UTC / root：48482180353/02254de0真实pull--rebase保682 JSON全token，题198933564B净省987792B。新6fe4f308从同0a95精确补K48/97模，六真径g列和双方程库入新完整修正；不重旧阈值、不称改g为冻结精化。
