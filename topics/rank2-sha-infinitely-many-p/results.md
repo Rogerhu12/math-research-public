@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1680（Integral normal bases in the tame trivial numerator）**。原平凡驯角的深层细分质量给整正规基，切向消失时原函数也给整基。[完整证明](results/R1680-integral-normal-bases-in-the-tame-trivial-numerator.md)。
+
 - **R1679（Cyclic action in the two-prime and three-prime Heegner fields）**。两素与三素域有同阶有限群，旋转在整个通常主部上的作用区分二者。[完整证明](results/R1679-cyclic-action-in-two-and-three-prime-heegner-fields.md)。
 
 - **R1678（Both reflection parts in a two-prime tower and the integral cubic slope）**。双锚假设下求出两符号通常群，两个真实混合导数在原严格平面按斜率插值。[完整证明](results/R1678-both-reflection-parts-in-a-two-prime-tower.md)。
