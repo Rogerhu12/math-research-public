@@ -232,7 +232,7 @@ jobs:
                           2*np.hypot(r,Z).max(),(ch*np.maximum(1,abs(la))).max()])
                       i+=n
                   R=np.array(rows)
-                  return dict(a=k,bcontrol=extra,sg=v[-2],gap=abs(a-b),a=a,b=b,p4=waist[2],p6=waist[3],
+                  return dict(acontrol=k,bcontrol=extra,sg=v[-2],gap=abs(a-b),a=a,b=b,p4=waist[2],p6=waist[3],
                       mean=waist[0]-1,E=R[:,0].max(),C=R[:,1].max(),pmin=R[:,2].min(), 
                       pmax=R[:,3].max(),Dround=R[:,4].max(),Cround=R[:,5].max(),worst=int(np.argmax(R[:,0])))
           def evaluate(g,Z,W,R,jac=False):
