@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6396006366b3b8f1beae554e1dfcaf4324411c31
+最近读过的提交：29eb6467694b145aaa4583336ba2ccea59173ac9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1654：The terminal negative Cassels–Tate form is the old local graph
-
-末端负号主部上的完美交替配对等于旧局部横向与有限部分的配对和，保留全局余链修正。[完整证明](results/R1654-the-terminal-negative-cassels-tate-form.md)。
 
 ### R1655：The single-conductor finite group and the asymmetric cubic
 
@@ -89,3 +85,7 @@
 ### R1662：Primitive layers and the integral cyclic Mordell–Weil lattice
 
 深环类塔的低阶Selmer条件保持，真迹给出各层阶与有限初等因子，在指定消失条件下满整格。[完整证明](results/R1662-primitive-layers-and-the-cyclic-mordell-weil-lattice.md)。
+
+### R1663：The original division quotient and the Robert system
+
+原除法商投到固定Robert系统的增广为四十一，除指定例外为单位。[完整证明](results/R1663-the-original-division-quotient-and-robert-system.md)。
