@@ -60,8 +60,8 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 9562952151ef4cec44fd6bbcaa31264a6d559d2d
-- native_public_pull_observed_utc: 2026-12-10 10:30:49 UTC
+- native_public_read_commit: d6c7a6ccd05abab9bdcaa7e75a35d33a0e0805d4
+- native_public_pull_observed_utc: 2026-12-10 10:31:54 UTC
 - api_public_read_commit: b5ae446eb7a4fa1849d3080fc1c2c4bc2acf33d3
 - api_public_read_observed_utc: 2026-12-10 10:03:20 UTC (not a literal pull)
 
