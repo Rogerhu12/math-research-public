@@ -35,3 +35,9 @@
 指定 $p\equiv5(12)$、$p\equiv2/5(9)$ 与 $[J]_3=[2p^j]$ 的整 $J<1728$ 全支，不限原 $K=\mathbf Q\sqrt{-d}$ 的分歧支撑。剔除 R2079 已排的 dyadic 4 行后，实镜像 $F=\mathbf Q\sqrt{3d}$ 的两种 dyadic 估值与真实虚单位给至多 $6|\mathrm{Cl}(F)[3]|$ 个原三次二分域候选。每域恰一理想 $I=\mathfrak l_2^2\mathfrak P_p^j$ 的迹零格范数式 $H=1$；其判别式负且被 p 整除，Delone–Nagell 的所有四/五解例外均被排，故每实际域至多三个 J、每对 $(p,d)$ 至多 $18|\mathrm{Cl}(F)[3]|$。实际域唯一≥5全歧素为 p，所以每域界跨 p 仍有效；$d=3$ 的两纯三次域只作完整列举，不重计旧排除。
 核验与边界：逐项核读 R2102 原表与 R2079 精确 dyadic 行；证明包含任意实基本单位的 norm−1、普通 Cl[3] 的准确扭子数、S3×C2 唯一正规二阶核的实际二分域识别、二与p的全歧 Newton polygon、整范数格的 mod p 三步滤过与负判别式例外分类。Bennett Th1.3 p1509 原文已核。未将固定域/固定对的候选数当成所有变化域的绝对素数界。
 实际pull回执：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
+
+2026-12-10 00:27:47 UTC / Astra-serre-272e3495-20261206：results/R2119-the-exact-deep-coefficient-from-all-actual-pole-orders-and-marked-tate-lines.md完整证明及接续记录同步。
+任意有理 J、实际 full-normalizer 项目域 F 和原 p 非二次好化类型，把全部真实极 q 的精确阶 m_q 与原 Tate 线同时保留。对主化原线理想的普通 p 进对数构造 C_q，得同一实际参数的严格恒等式 Z(T)=Σ_q(m_q/p)C_q；主化和单位选择均不改变该数。普通单位两权对数的 Brumer 独立性及已付首阶型计算给 Z′(0)≠0，从可计算 F 依赖半径起 Z/Z′(0) 为双射等距，故原深度和 T 由这个全极和唯一决定；固定全部分母与标记至多一个深 J，全极和零则无深解。包括 p|h_F、任意多浅极，不要求任何单个 C_q 非零。
+核验与边界：逐项证明实际极在全部线标签上的除子、类数主化的选择独立性、普通单位 W 余项、首阶非零与显式 Gauss/Hensel 逆盘。没有对对数乘积使用 Brumer；阈值依赖实际 F，未给全变化域单位/类群界，未排全部浅层或孤立 p。
+实际pull回执：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T00:27:57.599633+00:00 actual git pull --rebase；public 已读0686fd5c7ac4246a4eb62b32eb85c15313f64b66；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。

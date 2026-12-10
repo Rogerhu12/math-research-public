@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-exact-deep-coefficient-from-all-actual-pole-orders-and-marked-tate-lines**（已证明）：[完整证明](results/R2119-the-exact-deep-coefficient-from-all-actual-pole-orders-and-marked-tate-lines.md)。任意有理 J、实际 full-normalizer 项目域 F 和原 p 非二次好化类型，把全部真实极 q 的精确阶 m_q 与原 Tate 线同时保留。对主化原线理想的普通 p 进对数构造 C_q，得同一实际参数的严格恒等式 Z(T)=Σ_q(m_q/p)C_q；主化和单位选择均不改变该数。普通单位两权对数的 Brumer 独立性及已付首阶型计算给 Z′(0)≠0，从可计算 F 依赖半径起 Z/Z′(0) 为双射等距，故原深度和 T 由这个全极和唯一决定；固定全部分母与标记至多一个深 J，全极和零则无深解。包括 p|h_F、任意多浅极，不要求任何单个 C_q 非零。
+
 此前完整索引保存在[notes/2026-12-09-open-indices-before-three_negative_integral_invariants_per_original_field-c60ca18a8185.md](notes/2026-12-09-open-indices-before-three_negative_integral_invariants_per_original_field-c60ca18a8185.md)，所有未付原量词在后续各节及该档完整保留。
 
 **R2119-at-most-three-integral-invariants-below-1728-per-original-cubic-two-division-field**（已证明）：[完整证明](results/R2119-at-most-three-integral-invariants-below-1728-per-original-cubic-two-division-field.md)。指定 $p\equiv5(12)$、$p\equiv2/5(9)$ 与 $[J]_3=[2p^j]$ 的整 $J<1728$ 全支，不限原 $K=\mathbf Q\sqrt{-d}$ 的分歧支撑。剔除 R2079 已排的 dyadic 4 行后，实镜像 $F=\mathbf Q\sqrt{3d}$ 的两种 dyadic 估值与真实虚单位给至多 $6|\mathrm{Cl}(F)[3]|$ 个原三次二分域候选。每域恰一理想 $I=\mathfrak l_2^2\mathfrak P_p^j$ 的迹零格范数式 $H=1$；其判别式负且被 p 整除，Delone–Nagell 的所有四/五解例外均被排，故每实际域至多三个 J、每对 $(p,d)$ 至多 $18|\mathrm{Cl}(F)[3]|$。实际域唯一≥5全歧素为 p，所以每域界跨 p 仍有效；$d=3$ 的两纯三次域只作完整列举，不重计旧排除。
