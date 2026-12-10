@@ -8,6 +8,13 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
+## 最新的原曲线输入（R1579–R1581）
+
+- [R1581](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md) 把绝对首活动层压到 $h(p)\le3$：所有充分大的 $p$、全部野层 $n\ge3$、全部允许 tame 角同时，正号给出非平中心值非零。对原 native 理想，故有全尺寸系数上界 $p^2\tau+p+1$。在大惰性 $q$ 的小公因子允许轨还能选角使参考分母所有真极严格在首圈内；最近极圈的总重数仍进入上界。
+- 对任意固定充分大惰性 $p$，R1581 的同轨代数截面与辅助普通素数切向量证明 $\{F_p(\xi X-1):\xi\in\mu_{p^\infty}\}$ 在 $\mathbf C_p(X,\log X)$ 上代数独立。每一盘上的限制非零，但积分零并不意味着限制零。**待证**：对首个活跃父盘即停止的有限截断，给出总活跃电流下界，或直接从原 Hankel 测试除掉比例损失。不能在一个父盘内只保留某个非零后代而丢掉其余有支撑的盘。
+- [R1580](results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md) 已给 $B(1)=1$ 的短面插值及所有阶矩同余。双素、密集素群的中心代表把首导高度压至主项 $\log N$，尚缺严格节省；不可忽略换代表引起的 $N$ 倍项。
+- [R1579](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md) 已算出原模单位商与 $T_7$ 作用、匹配 Eisenstein 的两向整体扩张、648 点圆分范数的精确 Stickelberger 倍率及固定 $K_3$ 特殊化。该范数杀掉原逆椭圆角色。原严格群 $X$ 除一维严格 MW 线才是 $V_p\Sha$，原 cup 本原只给一行。须界整个 $X$ 的维数。
+
 ## 当前优先接口：原理想的全尺寸容量与同一几何类
 
 真实参考仍为 $R_*=a_{22500}/a_{22500}(0)$；原 $F'_p(0)$、非平三次槽、degree-$27$ isogeny 及整个 usual 主部均保留。
