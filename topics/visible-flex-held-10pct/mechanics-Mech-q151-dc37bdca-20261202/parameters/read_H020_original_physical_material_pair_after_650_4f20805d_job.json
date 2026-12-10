@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-i14-original-material-pair-after-650",
+  "script": "read_H020_free295_two_original_physical_points_and_material_checkpoint_after_650_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_original_physical_material_pair_after_650_4f20805d.json",
+    "--plan-sha256",
+    "d83aa8a06ac047afb15a08bcccf01e2f34765efebfaef75812e9ea6c5dd049ac",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

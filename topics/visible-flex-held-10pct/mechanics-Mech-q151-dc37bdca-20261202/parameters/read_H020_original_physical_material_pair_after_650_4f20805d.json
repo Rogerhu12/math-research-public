@@ -1,0 +1,40 @@
+{
+  "schema": "q151-H020-read-650-two-physical-material-points-v1",
+  "entry": [
+    "scripts/read_H020_free295_two_original_physical_points_and_material_checkpoint_after_650_4f20805d.py",
+    "393dff79a50c54aafd0498abf9faf7b1b7d61169e33d73b8c8b314c180d0df59"
+  ],
+  "physical_entry": [
+    "scripts/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.py",
+    "d5a3ecbdc996564ccdecbdec736d17ac1e68e7e20b46a5f3de88a09c69984ed5"
+  ],
+  "physical_plan": [
+    "parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.json",
+    "f72e821a845af9b8fa19910a1cec2f6c52a409c265f245306a58788e6b592f2f"
+  ],
+  "physical_job": [
+    "parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d_job.json",
+    "c3e166d3637ddc0b0d6d0154da0907c2c44391c1ac247c66e9553b3936acb6f0"
+  ],
+  "reader_case": "read-H020-i14-original-material-pair-after-650",
+  "expected_execution": [
+    48538448940,
+    149124026544,
+    "3a8b6053b03f31328b2a734e543de767992d4cfd"
+  ],
+  "archive": {
+    "run_id": 48538448940,
+    "job_id": 149124026544,
+    "source_commit": "3a8b6053b03f31328b2a734e543de767992d4cfd",
+    "archive_id": 16408803003,
+    "archive_name": "q151-extension-48538448940-1-H020-free295-i14-group01-two-saved-points-1540-to-2218",
+    "archive_bytes": 415617,
+    "archive_sha256": "d12497f098ab550e6304bcf284aef16025ff66a90c3bc6108f5476e5bbe8982a"
+  },
+  "step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  }
+}

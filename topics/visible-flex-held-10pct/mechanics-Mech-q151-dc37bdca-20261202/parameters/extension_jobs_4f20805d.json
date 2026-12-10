@@ -1,83 +1,47 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 668,
+  "batch": 669,
   "jobs": [
     {
-      "name": "H040-return105-keep-the-74-step-field-then-positive-TOTAL-blocks",
-      "script": "contact_H040_return105_new_TOTAL_blocks_on_checked_shoulder_jets_4f20805d.py",
+      "name": "read-H060-original-paired-lane-3724-4436-after-643c",
+      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_return105_keep_existing_steps_then_positive_TOTAL_blocks_after_619_4f20805d.json",
+        "{task}/parameters/read_H060_F51_original_material_lane_3724_4436_after_643c_4f20805d.json",
         "--plan-sha256",
-        "686fcb38f1e01ca138dd80ce654ac0840b7249e141826cec3534758f5028bceb",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H040-soft-free270-continue-619-field-with-verified-64-angle-geometry",
-      "script": "contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H040_soft_free270_continue_the_619_material_field_with_checked_64_angle_geometry_4f20805d.json",
-        "--plan-sha256",
-        "cf7764e6dea08b5be688d572e253a504550744df88655790c4ecd69b5515062b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H080-free50-1866-on-four-matched-positive-material-windows",
-      "script": "contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.json",
-        "--plan-sha256",
-        "7b843a35e6f0610b463ad9c0a27a199762628e6a61f6aad77f9ecd9146d0b505",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "preserve-H080-free50-original-1869-displacement-frame",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/preserve_H080_free50_original_1869_displacement_frame_4f20805d.json",
-        "--plan-sha256",
-        "690cbd656b9356cc5aed577944fdc262030817d03ff173663aa9d53932fccbb8",
+        "db2e40ecca4cb4ab070dd7eb6ccbdbdba9f6d20c00fd9d2e5229fd1b4b8ce9a6",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}"
+      ]
+    },
+    {
+      "name": "read-H020-i14-original-material-pair-after-650",
+      "script": "read_H020_free295_two_original_physical_points_and_material_checkpoint_after_650_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_original_physical_material_pair_after_650_4f20805d.json",
+        "--plan-sha256",
+        "d83aa8a06ac047afb15a08bcccf01e2f34765efebfaef75812e9ea6c5dd049ac",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "compare-H060-8192-angle-jets-at-original-F51-order",
+      "script": "compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.json",
+        "--plan-sha256",
+        "b2e8630c6b9d1412474db7caaa68f9ce6d9d6aadf862ac67091b1516bd5a6138",
+        "--cache",
+        "{cache}",
+        "--out",
+        "{out}"
       ]
     }
   ]
