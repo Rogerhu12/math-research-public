@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1682（Common deep conductors preserving the original finite factors）**。同一组指定深行可配多个初始素位。消去有理点平面后，所有深斜率和混合域保留整个正号限制单射及全部原有限因子。[完整证明](results/R1682-common-deep-conductors-preserving-the-original-finite-factors.md)。
+
 - **R1681（Nonzero primitive Heegner layers at every depth from one shallow conductor）**。用一条浅导子和任意深的其余导子，在每条深斜率上至少有 p−1−ρ 个混合方向给真非挠迹、本原秩一及整个本原主部零。[完整证明](results/R1681-nonzero-primitive-heegner-layers-at-every-depth.md)。
 
 - **R1680（Integral normal bases in the tame trivial numerator）**。原平凡驯角的深层细分质量给整正规基，切向消失时原函数也给整基。[完整证明](results/R1680-integral-normal-bases-in-the-tame-trivial-numerator.md)。

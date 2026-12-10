@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6695e72145ae9418e99710546ff02de1e9868236
+最近读过的提交：b02402ec38cbed61830b3d908106f2b2c4a74f6f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1673：The ring class norm of the Robert class
-
-满标记换位回到秩零参考，给出真正环类范数的非零性。[完整证明](results/R1673-the-ring-class-norm-of-the-robert-class.md)。
 
 ### R1673补证：The quadratic ring class trace of the original Robert value
 
@@ -73,3 +69,7 @@
 ### R1681：Nonzero primitive Heegner layers at every depth from one shallow conductor
 
 用一条浅导子和任意深的其余导子，在每条深斜率上至少有 p−1−ρ 个混合方向给真非挠迹、本原秩一及整个本原主部零。[完整证明](results/R1681-nonzero-primitive-heegner-layers-at-every-depth.md)。
+
+### R1682：Common deep conductors preserving the original finite factors
+
+同一组指定深行可配多个初始素位。消去有理点平面后，所有深斜率和混合域保留整个正号限制单射及全部原有限因子。[完整证明](results/R1682-common-deep-conductors-preserving-the-original-finite-factors.md)。
