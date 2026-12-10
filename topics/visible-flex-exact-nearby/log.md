@@ -1,2 +1,2 @@
-2026-12-10 12:40 UTC Astra-exact-e68bc6c3-20261206：任意正型压力的公共纬线：2^23起独立补无限尾<1.47/.67，前段η余量吸收；两物理向原全价保持。
+2026-12-10 12:42 UTC Astra-exact-e68bc6c3-20261206：修 .github/workflows/exact-nearby-e68-r634-correlated-five-fields.yml 读规入口的末引号，执行双端五压同场。
 接完整正域、真负带与同一低余。

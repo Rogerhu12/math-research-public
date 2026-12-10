@@ -62,7 +62,7 @@ jobs:
           PY
 
           set -o pipefail
-          python -u "$RUNNER_TEMP/e68-rule-read.py""
+          python -u "$RUNNER_TEMP/e68-rule-read.py"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -154,11 +154,9 @@ jobs:
           runtime=pathlib.Path(os.environ['RUNNER_TEMP'])
           rule=runtime/'e68-rule-read.py'
           sources=runtime/'cap-incidence-source'
-          log=out/'actual-rule-pulls.log'
           for side in ('south','north'):
               member,=(work/'incidents'/side).rglob(side+'-cap-physical-data.npz')
               shutil.copyfile(member,out/member.name)
-          shutil.copyfile(runtime/'e68-incidence-initial-pull.log',log)
           import json
           from fractions import Fraction as Q
           import numpy as np
@@ -168,6 +166,7 @@ jobs:
           rows=C.read_sealed_banks(work/'original')
           u=max(C.real_bounds(t,C.MID,C.MID)[1] for t in rows if t[0]<=C.MID<=t[1])
           k=-u/4-Q('2e-7')
+          assert k>0
           ans={'VbMiddleUpper':str(u),'kappaMiddleLower':str(k),'middle':{}}
           for side in C.SIDES:
               f=unique(work/'incidents',side+'-cap-physical-data.npz')
