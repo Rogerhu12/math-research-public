@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1816（One rational Euler primitive on all inert critical disks without a tame projector）**。按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。[完整证明](results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)。
+
 - **R1815（One compatible quadratic on all tame directions in the ramified test and two coordinates sufficient after any prescribed tail）**。全部驯斜率的两枚野局部检验可归一为同一个二次式和一个仿射式。若有失败，固定至多两个素数即可在任意指定其他斜率后仍使大部分取值失败。[完整证明](results/R1815-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md)。
 
 - **R1814（Integral Hecke–Witt coefficients of the original squared Hermite sequence and an entire error）**。对原平方 Hermite 序列施以固定 CM 特征的 Möbius 反演，除以指标后所有好素位皆整，其指数型母函数与原首次积分只差一个整函数。[完整证明](results/R1814-integral-hecke-witt-coefficients-of-the-original-squared-hermite-sequence-and-an-entire-error.md)。

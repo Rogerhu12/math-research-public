@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：06aed47d3f463e9a3671707753b40c0ca2339c72
+最近读过的提交：6a9345877e1eacfb34e7466a2240b9d9791bb794
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1811：Arbitrary consecutive full Hilbert class sums on one ray with prescribed tame weights
-
-在任意辅助下降前缀后，可沿一条公共路径指定相邻两层的全部 Hilbert 类加权和，进而在所有更深层同时保持该子树的整和非零。[完整证明](results/R1811-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md)。
-
 ### R1812：A single rational heat germ with disjoint native and nonnative inert Frobenius spectra
 
 同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。[完整证明](results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md)。
@@ -44,3 +40,7 @@
 ### R1815：One compatible quadratic on all tame directions in the ramified test and two coordinates sufficient after any prescribed tail
 
 全部驯斜率的两枚野局部检验可归一为同一个二次式和一个仿射式。若有失败，固定至多两个素数即可在任意指定其他斜率后仍使大部分取值失败。[完整证明](results/R1815-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md)。
+
+### R1816：One rational Euler primitive on all inert critical disks without a tame projector
+
+按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。[完整证明](results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)。
