@@ -1,4 +1,4 @@
-name: Match both exact finite paraboloid caps and a macroscopic outward pole stroke
+name: Continue actual latitude shapes at fixed pole stroke and exact circumferential metric
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -67,18 +67,26 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/parabolic_caps_stroke.py" > parabolic_caps_stroke.py
           test "$(git hash-object parabolic_caps_stroke.py)" = b75f4f20ecd9af0be862b719a010289b74406f50
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile finite_rotation_coframe.py
-      - name: Close the full finite annulus between two exact changing parabolic caps
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/arclength_positive_caps.py" > arclength_positive_caps.py
+          test "$(git hash-object arclength_positive_caps.py)" = f5ea6877181167a2ac130326194f2b234efbd32e
+          python -m py_compile arclength_positive_caps.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: sp-two-true-finite-parabolic-caps
+          run-id: 48565999048
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/previous
+      - name: Solve the corrected finite latitude shapes and audit both physical rows
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python parabolic_caps_stroke.py
+          python arclength_positive_caps.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-two-true-finite-parabolic-caps
-          path: ${{ runner.temp }}/exact_parabolic_caps_native
+          name: sp-true-arclength-and-second-stroke
+          path: ${{ runner.temp }}/arclength_positive_caps_native
           if-no-files-found: error
