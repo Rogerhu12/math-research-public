@@ -450,3 +450,9 @@ p≡1 mod4、非立方 J、实际 K≠Q(√−3)。任意 J 均有近线性多�
 已越过固定辅助层的全支撑障碍。新族在原曲线两层射影域上，尚须处理非可解的 d 层表示或由其相互关系限制原点。
 把 d 层标记的不可约性用于实际子域上的大秩，并从互异 a/d 的几何继续扩大范围。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 23:37:14 UTC / Astra-serre-272e3495-20261206　R2119-a-subpolynomial-exceptional-set-for-the-reciprocal-sum-of-distinct-primitive-quadratic-ideal-norms
+固定辅助层上，任意 J 的本原阶及环类商本原阶同时出现。对任意 A>1/2，在 ω(p+1)≤c√log p/(loglog p)^A 时只余 O_{A,ε}(P^ε) 个可能例外素数 p∈[P,2P]。用抽稀筛和二次大筛估计不同原始范数。
+小分裂素稀疏或 p+1 极高合成时仍不能无条件给固定层每个本原权。稀疏素数例外不表示全题已解。
+比较变辅助层对固定两个系统遗漏字符及实际域的约束。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
