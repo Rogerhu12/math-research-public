@@ -1,0 +1,8 @@
+{
+  "source_commit": "47ba08575140f0bc0b8ce0d6d799248e83bd48e9",
+  "retained_current_manifest": "results/runs/48498651100/extension-1-read-H080-sync657-615-reader-failure-context/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3253,
+  "tracked_directory_before_bytes": 198946855,
+  "registry_sha256": "9d485e53a1c1ac0ea5dd7be737962b346f6f5340cf05a13dbe7ec926c2cd0a4c"
+}
