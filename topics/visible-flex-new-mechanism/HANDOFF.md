@@ -32,6 +32,8 @@
 
 [负转角的强制深度](results/R940-the-protected-weak-negative-arc-on-the-actual-eight-mark-waist-requires-a-first-saddle-longer-than-point-136.md)：实际内标弱圆弧在.295法管和双折点假设下，首负带深.13629内仍剩转角>.0073，不能直接转正。
 
+[正腰双端与实Gauss](notes/2026-12-10-the-physical-positive-waist-with-two-cubic-ends-improves-the-entire-shoulder-but-the-actual-gauss-map-still-misses.md)：实步27+40，独谱.055043、焦.975135、半径1.462019、腰.884998，.295²高斯差仍.599833。
+
 ## B global：保留真扫圆腰，改变负径规
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
