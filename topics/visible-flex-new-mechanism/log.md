@@ -504,3 +504,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[十二口局部反绕](notes/2026-12-10-negative-quarter-loops-and-excessive-area-height-in-all-twelve-physically-developed-parabolic-mouths.md)：12组角网都见负绕、面积极高超支；2.26/.018整绕2而四分负点距.09256。
 
 - A：[原盘新负段全强度深.00556已失焦，四比例均未到.216824，改后段六控](notes/2026-12-10-restarting-the-real-developed-frame-with-the-released-radial-density-crosses-focus-long-before-the-next-zero.md)。
+
+- A：[新两胞实末口](notes/2026-12-10-the-corrected-whole-wave-survives-its-true-second-cell-but-fails-off-center-immediately-beyond-it.md)：4096角在深.263322焦.968632，.264888近弱心超焦；按非零入口二阶换后段。
