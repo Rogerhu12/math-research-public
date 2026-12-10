@@ -233,3 +233,5 @@
 2026-12-10 08:53:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：The negative tame elliptic unit line and exclusion in every original Hankel size。大惯性q的允许非平tame θ若目标L′非零，特征零二变量CM主猜想及strict零给本地原单位类非零。负号奇层外积为零，正号偶层Kato与Yang比较给同一真F_i²倍，故原比中心阶≤0，原J_m(L)每个尺寸排除此素。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:53:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：A shifted prime average for the actual negative tame derivative and both positive orbits。任意固定b<1/3，g|r且6|g、g≤q^b，各阶r/g的tame轨：split有中心非零，惯性有一阶导非零。移动分裂素理想消去E₁权中log除数；未配对的全是共轭素理想乘原始方向。合负号及普通比较，两型小公因子处所有尺寸皆排除。首野正号非零范围另扩至任意b′<2/3。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:53:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The canonical anticyclotomic Robert derivative in the original obstruction。用Bullach–Hofer的反圆周公式和真正p-only Robert值，a=t k，k₀=−(91²−1)ℓγ(π̄)[v₀]/6。结合旧648标第二因子得指定除元的原barT杯、共同CM标记双Siegel符号。未由标量非零推杯生成。完整源稿已逐字收录正式证明。
