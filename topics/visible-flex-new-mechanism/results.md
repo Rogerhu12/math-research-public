@@ -291,3 +291,5 @@
 - R940 已证明 [角商守恒](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md) 同一入口须满足每个正层外通量≥0，签名能量量化负带负担。
 
 - R940 已证明 [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 上帽正曲率时极点(0,−1)须正覆盖，双镜至少两重，单号象限须满足指定轴序。
+
+- R940 已证明 [无镜双覆盖](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 极心须有两个距离极小点和两个极大点以同一法向满足相反号。
