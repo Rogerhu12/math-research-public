@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [第五球的角径变化与薄壳](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：固定初诱导张量时的有限短弧、闭圈与三时共 Hessian 检验；两个球内层保宏腰与初径。
+
 - [第四个平行环面的正尺度与真实法球](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)。同一冻结张量的有限峰为 .34998135，两侧终端材料幅度及去标幅有严格下界；同物的连续厚度尚欠。
 
 - [三个独立世界坐标的有限伸缩](results/R940-independent-increasing-world-coordinates-give-an-exact-linear-full-metric-and-convex-two-sided-normal-bounds-on-a-closed-torus.md)与[在初面凸包内放开其诱导度量](results/R940-initial-torus-point-mixing-inside-its-own-convex-hull-releases-the-real-comparison-metric-without-increasing-the-diameter.md)给出正锚、初径与全张量的真实物理控制。
