@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1689（Arbitrary ordinary Selmer functionals at acyclic split primes）**。分裂无上同调素位上可指定整个原 Selmer 群的提升泛函，包括短因子。[完整证明](results/R1689-arbitrary-ordinary-selmer-functionals-at-acyclic-split-primes.md)。
+
 - **R1688（Six pairs sharing a conductor in residual dimension four）**。原 Selmer 维四时六对共用一个末素位，对每条指定满阶线至少一对有效。[完整证明](results/R1688-six-pairs-sharing-a-conductor-in-residual-dimension-four.md)。
 
 - **R1687（Every line of a prescribed free plane on one family of slopes）**。原 p 挠维数至少四，任一自由严格平面的每条满阶线均由同一组导子上的斜率指定，所有归一化迹同时满足一个线性公式。[完整证明](results/R1687-every-line-of-a-prescribed-free-plane-on-one-family-of-slopes.md)。
