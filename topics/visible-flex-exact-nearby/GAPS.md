@@ -89,3 +89,5 @@ R634 在原 R611 的 357 维共同坐标上保留材料根所在两单元的端�
 R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Theorem A 保持内盘与外帽逐点固定。将这一路转为本题还须在同一精确图上证明 $\delta_{\rm hold}/D\ge .05$ 及其余几何门，整体缩放不改变该比值。Ghomi–Qiu–Raffaelli–Zhang 的正亏格构造给定同一度量下的多张嵌入，其 Theorem 1.1 后明确留下连续一参数族问题。[Hu, Theorem A](https://hexagonmath.org/2611.00534v1) · [Ghomi 等，§1、§4.3](https://arxiv.org/html/2611.17269v1)
 
 [原中线全北真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)已过北根；须验同一南腿，两真帽与相位仍是边界条件。
+
+[R640](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)给零框架半转缝及活动口非渐近C²对接准则；未证同一活动口满足对称与分离。
