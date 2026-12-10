@@ -95,3 +95,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R640](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)给零框架半转缝及活动口非渐近C²对接准则；未证同一活动口满足对称与分离。
 
 [R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定盘的出射到实际活动边界还须使两项奇部对所有参数同时消失。
+
+[R634 三个矩形覆盖完整反复作用](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)，同一外部再消1237，余30540。仍须在同一原场上求逆及解完整强方程。

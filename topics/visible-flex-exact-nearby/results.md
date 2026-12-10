@@ -169,3 +169,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 实测开关与十物理波](results/R634-measured-switch-energies-for-the-complete-ten-physical-waves.md)：八向全反馈83，净减2余31777，弱31.88、四阶263/283。
 
 - **已证明** [R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定 cosh 度量，四实控制给非平面半转口，整族活动口闭合等价于两条奇部为零。
+
+- **已证明** [R634 三个矩形覆盖完整反复作用](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)，同八实波再消1237，余30540，已解弱32.01、四阶263/284。
