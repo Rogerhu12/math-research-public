@@ -111,3 +111,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 南北读数独立后的节点714型](results/R634-releasing-the-graph-on-both-physical-node-loads.md)：原见证区间内共同357正>.00083534040、357负<−.00087441497。须接内部迹。
 
 - **已证明** [R634 真实负带两脚一阶接收](notes/2026-12-10-e68bc6c3-R634-the-first-angular-derivative-on-both-negative-characteristics.md)：.001管内零场前传14.22322、后传151.10456，含两真根，C²极限不假三阶。
+
+- **已证明** [R634 连续J在两根的P6读入读出](results/R634-the-interior-P6-read-of-the-complete-material-inverse.md)：七形全714比较，物理357阶最小奇值>.00167464，逆<597.144。仍须补正交余迹。
