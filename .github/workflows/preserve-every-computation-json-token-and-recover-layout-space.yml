@@ -1,0 +1,45 @@
+name: Preserve every computation JSON token while recovering layout space
+on:
+  push:
+    paths:
+      - '.github/workflows/preserve-every-computation-json-token-and-recover-layout-space.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  preserve_actual_computation_tokens:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 100
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_every_computation_json_token_while_recovering_layout_space_in_the_exact_current_tree.py
+            /topics/visible-flex-new-mechanism/computations/20261210-preserve-every-computation-json-token-and-recover-layout-space.json
+      - name: Verify source and preserve all parameter tokens with an exact tree size
+        run: |
+          python - <<'PY'
+          import hashlib,subprocess,sys
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_preserve_every_computation_json_token_while_recovering_layout_space_in_the_exact_current_tree.py')
+          data=source.read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='3a0abad61e8c4c3961647f8986521b2a9829c091'
+          compile(data,str(source),'exec')
+          raise SystemExit(subprocess.run([sys.executable,str(source),'topics/visible-flex-new-mechanism/computations/20261210-preserve-every-computation-json-token-and-recover-layout-space.json']).returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: exact-computation-json-token-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-computation-json-layout-receipt/
+          retention-days: 30

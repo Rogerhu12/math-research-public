@@ -1,0 +1,17 @@
+{
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_preserve_every_computation_json_token_while_recovering_layout_space_in_the_exact_current_tree.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261210-preserve-every-computation-json-token-and-recover-layout-space.json",
+  "exact_size_baseline_commit": "b8609df551bff972387e0ac0bff8295873e2be35",
+  "exact_size_baseline_bytes": 199898865,
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "minimum_input_bytes": 1200,
+  "minimum_gain_bytes": 200000,
+  "maximum_topic_bytes": 200000000,
+  "protected_paths": [
+    "topics/visible-flex-new-mechanism/computations/20261210-preserve-every-computation-json-token-and-recover-layout-space.json",
+    "topics/visible-flex-new-mechanism/computations/20261207-actual-dual-partial-pull-continuation-during-the-free-positive-cap-joint.json",
+    "topics/visible-flex-new-mechanism/computations/20261210-remove-reproducible-artificial-reports-under-the-root-data-rule.json"
+  ],
+  "scope": "Lexical identity only on unchanged computation JSON from the exact audited b8609df5 tree. Preserve every string, numeric token, key/array order, recipe, actual coefficient and source identity; retain ordinary parent bytes. No old scientific task is run."
+}
