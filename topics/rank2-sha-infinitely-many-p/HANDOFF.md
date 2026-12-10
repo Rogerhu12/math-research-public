@@ -27,3 +27,11 @@
 完整保a_ij⁻²，原正尾非零子式有首项因子及混合理想强制成本，原ζ_n值有两侧2v_p(d)Σfloor(j/s)增益。该具体子式的界不换成全J上界。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
 
 实际同步：2026-12-10 08:53:57 UTC，Actions run 48508961660 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9192a4890364b1c23fedc14179629c5d0d6b0e4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 恢复与当前主线
+
+已读 Actions 48507052542、48508961660 全部登记回执，依次推至 484f4b4cd6bcb7fc2d792c1b38f3de869b8b39f3、8dfb37284327ea92bb4702668e98d306b6c978f7。后者首推遇并发，立即 pull --rebase 到 b75c267dfff87eefae41c54b7093c692f3965717 再推成功。每次所读号见上文与直接归档；两 README 均无差异。08:37–08:41 UTC 本地部分克隆的 origin/main f2ba940c0bd6ced94902496f7075390db217731f 两 README blob 与此前相同；read-tree 超时，确认无进程后移开残锁重试，终端断线；未收到该次本地 pull 成功回执，继续用上述实际远端部分克隆流程。
+
+- [R1582](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)：任意固定 b<1/3，g=gcd(c₀L,q−χ_K(q))≤q^b 时，两型充分大 q 的 J_m(L) 皆为单位（每个尺寸）。惯性负号的一个允许tame角用移动分裂素平均得真L′非零，以同一局部Iwasawa类比值传回。任意 b′<2/3 时同范围首野正号皆非零。原 split 的 h≤2、惯性 h≤3。当前合成全尺寸原理想范数的显式步长界，另须跨过 native 本身的中心障碍。
+- [R1583](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)：真正 p-only Robert 系统的反圆周首除元给原 v₀ 杯的明确非零标尺；并非杯本身的非零。现追两变量和整严格群。
+- [R1584](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)：见上文。固定盘上的数目趋无穷不能替代正比例。全部通道仍须固定曲线的无穷多个原素数。
