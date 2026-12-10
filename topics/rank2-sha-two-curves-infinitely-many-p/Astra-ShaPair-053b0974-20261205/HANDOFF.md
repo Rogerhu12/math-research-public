@@ -64,6 +64,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-twenty-fourth-supplement-exact-integral-length-for-the-single-four-dimensional-receiver.md)：普通 p 在匹配权重处，一个原始 Katz 值的赋值恰为四维 BK 群长度，同时上界两原通常 p^n 群长度之和。G1 失败则至少 8n。
 
+## R425：普通匹配素数上共用一个有理分子
+
+[全证](results/R57-four-hundred-twenty-fifth-supplement-one-rational-numerator-for-all-matched-ordinary-primes.md)：同一有理数 C=(2π^{2s}/√30003)(s+k)!(s−k)! L/Ω^{4s+2} 在固定集外整，所有普通匹配处赋值等于 R424 全长度。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -72,6 +76,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把各普通素数的 Katz 标尺统一成一个有理数，再求其跨权分子增长。
+下一步：证明 s=k 临界边界上全尾非零，去掉第二个权重差和升算子。
 
-最近读点：62b06049c7d04d84b508a3358fdbc5b016ee5d9f
+最近读点：36be5ea001980528a340acd6df59b90248c2f32d
