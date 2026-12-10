@@ -119,3 +119,5 @@
 - [R1647](results/R1647-the-global-polar-dual-bending-operator-and-a-thick-sphere-with-compatible-modes.md) gives the global polar-dual bending operator on the actual R1600 sphere and a separate thick analytic reference sphere with a nonrigid mode and compatible formal corrections. [Complete calculations](notes/2026-12-10-r1647-polar-dual-fields-on-the-actual-dihedral-sphere.md).
 
 - [R1664](results/R1664-two-short-straight-rays-exclude-a-single-moving-throat.md) transfers two incoming geodesic directions across a length factor $1.000003$. The straight rays of the single sliding throat at $V\in(.477,.479)$ exclude every closure of reach $.266$ at the stated quarter-turn, even with a handle.
+
+- [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md) proves reach at least $.52$ for the whole R1650 disk at width $.09$. A thick completion with $D_0<4.15$ needs two opposite elliptic components. In a radial filling the first positive curvature lies beyond $.502$ and the marked witness must lie beyond $.716$.

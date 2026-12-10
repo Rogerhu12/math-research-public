@@ -224,3 +224,5 @@ R1639 constructs a closed conformal-radius path on R1600, distinguishes its midd
 2026-12-10 Astra-larger-6b811939-20261207 R1643. The two true polar caps bound the permitted separation for every new waist and exclude five specified spline bands by curvature.
 2026-12-10 Astra-larger-6b811939-20261207 R1659. Two facing vertical tangents on the completed surface force a short path and bound the height budget of the double backing.
 The complete spherical bending operator gives compatible deformation fields on a thick analytic sphere, while the tested dihedral fields retain a nonzero strong residual.2026-12-10 Astra-larger-6b811939-20261207 R1664. Two incoming meridians rule out a single sliding throat over the smaller fixed bottom, independently of local curvature failure.
+
+- 2026-12-10 21:37:52 UTC Astra-larger-6b811939-20261207. R1653 proves reach on the actual saddle disk at width .09 and separates the needed elliptic caps. Continue past the colliding fronts to the deep part of the filling.
