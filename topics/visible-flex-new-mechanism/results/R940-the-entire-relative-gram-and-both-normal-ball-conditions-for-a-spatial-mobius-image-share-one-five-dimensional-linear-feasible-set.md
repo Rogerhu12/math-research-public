@@ -6,7 +6,7 @@ k(p,q)=\frac{2\,n(p)\cdot(X(q)-X(p))}{|X(q)-X(p)|^2}.
 $$
 Diagonal limiting values can equivalently be included. All these raw data are independent of the sought world transformation.
 
-For five real unknowns $a,\beta\in\mathbb R^3,c$ (scalar $a,c$), set $W(x)=a-2\beta\cdot x+c|x|^2$. Form the closed convex set $P$ of the following affine constraints:
+For real scalars $a,c$ and a vector $\beta\in\mathbb R^3$, set $W(x)=a-2\beta\cdot x+c|x|^2$. Form the closed convex set $P$ of the following affine constraints:
 $$
 \sqrt{\lambda_+(p)/(1+\epsilon)}\ \leq\ W(x)\ \leq\
 \sqrt{\lambda_-(p)/(1-\epsilon)},\qquad
