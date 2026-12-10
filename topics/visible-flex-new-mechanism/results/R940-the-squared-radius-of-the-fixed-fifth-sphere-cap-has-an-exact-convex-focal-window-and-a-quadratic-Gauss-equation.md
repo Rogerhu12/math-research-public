@@ -24,3 +24,25 @@ Separating these signed squares gives a convex sufficient cone for both signs of
 The finite scalar-jet implementation is in [the physical quadratic and conic operator](../scripts/r940_fit_the_single_squared_radius_of_the_fixed_sphere_with_true_signed_focal_cones_and_the_finite_gauss_polynomial.py). The fifth-sphere fixed-metric worlds and their independent residuals are recorded in [the full height and tensor table](R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md).
 
 The [actual cap reconstruction](../scripts/r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet.py) integrates the radial $SO(3)$ frame and a single periodic Cartesian position. Direct reconstructed displacements and differences from the uncorrected radial integration are both derived from the same Fourier–spline position. The material join fixes the true waist and the original polar collar. The corrected six-jets are priced on independent materials and along a stationary physical interpolation. A construction changes the world only after these tests pass.
+
+## The scalar curvature defect controls a true angular Gram component through two integrals
+
+On a smooth material patch use the metric connection $\mathcal D$ on $TM\oplus\mathbb R$ determined by $g$ and $h=D/p$. With $S=g^{-1}h$ it acts by
+$$
+\mathcal D_X(Y,a)=(\nabla_XY-aSX,\,X(a)+h(X,Y)).
+$$
+For every scalar input on the positive-support branch, including an approximate solution, $Z=(v,p)$ obeys $\mathcal D_X Z=(X,0)$. Torsion-freeness and symmetry give $\mathcal R^\mathcal D(X,Y)Z=0$. Thus the skew curvature operator for a $g$-orthonormal material pair is a rotation about $Z$. Its normal-axis component has magnitude $|K_g-\det_g h|$ by the Gauss equation. The full operator norm is
+$$
+|\mathcal R^\mathcal D(e_1,e_2)|_{\rm op}
+=|K_g-\det_g h|\frac{\sqrt{2H}}p .
+$$
+In particular the two Codazzi errors are determined by the same scalar error. This avoids estimating independent derivatives of $h$. The derivation applies on each smooth cell of a matched $C^2$ world, with the actual frame and one-sided bounds across its interfaces.
+
+Use coordinates $(s,u)$ and transport an orthonormal identification $U(s,u)$ of this bundle with $\mathbb R^3$ along each $s$-curve. Define the single physical position $F=UZ$. Then $F_s=U(\partial_s,0)$. Define the ambient skew matrix $A$ by $\partial_u(UV)-U\mathcal D_u V=A UV$ for all sections $V$. Its $s$ derivative is the transported curvature, up to the orientation sign, because the corresponding $s$ error is zero. Its rotation axis at $\sigma$ lies along $F(\sigma,u)$. Consequently,
+$$
+|F_u-U(\partial_u,0)|\le
+\|A(s_0,u)\|_{\rm op}\sqrt{2H(s,u)}
++\int_{s_0}^{s}\sqrt{\det g}\,|K_g-\det_g h|\frac{\sqrt{2H}}p(\sigma,u)\,
+                \ell_g(\sigma,s;u)\,d\sigma .
+$$
+Here $\ell_g$ is the $g$-length along that radial curve. The second factor of radial length comes from subtracting $F(\sigma,u)$ inside the skew action on $F(s,u)$ and using the exact speed $|F_s|=\sqrt{g_{ss}}$. For reversed $s$, use the corresponding oriented interval and positive length. With this bound denoted by $E$, the relative induced-Gram operator error is at most $2a+a^2$, $a=\sqrt{g^{uu}}E$, because only the $du$ column differs. The initial angular mismatch term vanishes only for the actual matching boundary frame. A polar chart needs its own control as $g^{uu}$ diverges. Bounds on sampled nodes do not give a continuous integral enclosure. Estimating the geometry of a resulting approximate world still requires its actual second jets and tube.

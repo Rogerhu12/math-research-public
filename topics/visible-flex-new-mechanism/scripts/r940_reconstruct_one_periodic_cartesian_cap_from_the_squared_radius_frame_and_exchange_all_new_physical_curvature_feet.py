@@ -54,11 +54,11 @@ def frame_field(W,nr,nu,cc):
     a=(A[:,1]*T).sum(axis=1);b=(A[:,1]*V).sum(axis=1);omega=(A[:,4]*V).sum(axis=1)/length
     if np.min(abs(b))<1e-9:raise ValueError('singular radial coframe')
     T0,F0,_=W.world(np.zeros(nu),us);n0,_,_=oriented(F0);t=F0[:,2]/np.linalg.norm(F0[:,2],axis=1)[:,None]
-    initial=np.stack((t,np.cross(n0,t),n0),axis=-1);out=[]
+    initial=np.stack((t,np.cross(n0,t),n0),axis=-1);out=[];diagnostics=[]
     inv=np.linalg.inv(metric.L)
     for c in cc:
         hh,v,D,p,res=metric.price(X,J,c)
-        if min(p)<=0:out.append(None);continue
+        if min(p)<=0:out.append(None);diagnostics.append(dict(min_p2=float(min(p))));continue
         II=(inv@D@inv.transpose(0,2,1))/np.sqrt(p)[:,None,None];eta=II[:,0,1]/length;zeta=(II[:,0,0]-a*eta)/b
         w3=flat_spin(np.column_stack((omega,eta,zeta))).reshape(nr,nu,3)
         U=initial.copy();pos=F0[:,0].copy();rows=[pos.copy()]
@@ -67,7 +67,17 @@ def frame_field(W,nr,nu,cc):
             pos+=h*(a.reshape(nr,nu)[i,:,None]*mid[:,:,0]+b.reshape(nr,nu)[i,:,None]*mid[:,:,1])
             U=mid@half;rows.append(pos.copy())
         out.append(np.stack(rows))
-    return nodes,us,out
+        speed=np.linalg.norm(A[:,1],axis=1).reshape(nr,nu)
+        omega_abs=(length*abs(b)*abs(res)/p*np.sqrt(2*hh/p)).reshape(nr,nu)
+        component=np.sqrt(1+(a/b)**2).reshape(nr,nu)/length.reshape(nr,nu)
+        first=np.zeros(nu);second=np.zeros(nu);relative=0.
+        for j in range(nr):
+            second+=speed[j]*h*(first+.5*h*omega_abs[j])
+            first+=h*omega_abs[j];aa=second*component[j];relative=max(relative,float(max(2*aa+aa*aa)))
+        diagnostics.append(dict(raw_scalar_residual=float(max(abs(res))),minimum_support=float(np.sqrt(min(p))),
+                   midpoint_first=float(first.max()),midpoint_second=float(second.max()),
+                   midpoint_relative_interior_term=float(relative)))
+    return nodes,us,out,diagnostics
 
 def cutoff(y,a,b):
     x=np.clip((y-a)/(b-a),0.,1.);f=x**3*(10+x*(-15+6*x))
@@ -137,7 +147,7 @@ def main(root,aux,out):
         else:trust*=.55
         if trust<8e-6:break
     B=Table(M,47,73,.439);order=sorted(range(1,len(seq)),key=lambda i:B.summary(seq[i])[0])[:2];ids=[0]+order
-    n,u,rows=frame_field(M,100,59,[seq[i] for i in ids]);save=dict(q=M.q,tests=tests,scalar=hist,held=[[i,B.summary(seq[i])] for i in ids],world=[])
+    n,u,rows,bridge=frame_field(M,100,59,[seq[i] for i in ids]);save=dict(q=M.q,tests=tests,midpoint_bridge_interior_only=bridge,scalar=hist,held=[[i,B.summary(seq[i])] for i in ids],world=[])
     file=out/'squared-radius-fixed-metric-and-whole-cartesian-frame-reconstruction.json';file.write_text(json.dumps(save))
     if rows[0] is None:return
     A=B.initial;X=B.X;orig=phys(A,X,R,B.pole,True)[0]
