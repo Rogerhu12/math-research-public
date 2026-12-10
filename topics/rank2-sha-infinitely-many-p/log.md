@@ -397,3 +397,5 @@
 2026-12-10 12:51:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1597补证：Absolute inert orders and the Smith slopes。惯性处全群长为原有符号商在对应权点赋值的两倍，全部增长对斜率和等于该商在原点的阶。
 
 2026-12-10 12:51:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1598补证：Every weight at every exponent from the original class groups。同一除点域的原类群无需增加导子，按角色换标即可在任意层同时恢复各高权群和原曲线群。
+
+2026-12-10 12:51:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：Complex tame values in every small angular coset。有界对数阶子群每个相容陪集均有至少常数倍√p/g个复非零原值。
