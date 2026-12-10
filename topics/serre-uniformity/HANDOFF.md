@@ -29,3 +29,13 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 当前执行环境 offline；02:16 公私实际 pull 通过既有公开 Actions 成功。按根规则8继续小文本提交，已发表结果均在远端；继续退避恢复终端，不以环境状态中止研究。下一次实际 pull 不迟于03:16 UTC。
+
+## 本次完成：two_original_cubic_classes_in_one_selmer_group
+
+**R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target**（已证明）：[完整证明](results/R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target.md)。原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1、H₂/K非平凡。对原固定 D=p^eJ，若每个q≠p、q≡1 mod3的正三次惯性素处p^e/2为立方，且自身p非活跃或e+v_pJ不抵消，则原旋转三商与原二除三商同时进入同一有理二扭三同源Selmer群。显式γ=(1−√(1−J/1728))/(1+√(1−J/1728))是第二原类；所有真极及2处为零，3处未歧线逐项验证。两实际S₃域不同便线性独立；p不活跃时自动不同，故维数≥2。其余同域分支已有p<8,000,000，因而充分大p时算得该同一群或其完整3-Selmer维数≤1即排原例。允许任多正支撑与真分母，不把Selmer类写成未证明的MW点。
+
+根审完整Cardano及显式点恒等式：k=−ab/v²、radical=−ab²/v³与a/b同立方类，点(−ab,abv)下降为−a²b；两群之间换系数的局部比p^e/2并未省略。自身p不活跃时原二除三类在整个分解群平凡、原旋转三类仍分歧；活跃抵消行明确不在本定理内。任意true pole的D群在GK上原二除作用为1；3处用自正交Kummer像和单位正交补得到未歧线。亲读Bhargava–Elkies–Shnidman原文Prop18/Remark19、Prop29及式(22)，核对核字符χK、反变χd与到完整Sel₃的单射。旧同域绝对界及原universal Selmer定理仅按其实际原域条件调用；任意变化Selmer群的维数上界仍未付。
+
+本次实际同步：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
