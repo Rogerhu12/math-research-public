@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level**（已证明）：[完整证明](results/R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level.md)。共用真实极号与 K=Q√−r 的 s 个候选层，移动 r 可独立预置各层全部四降矩阵。单极的同时异常候选排除比例至少 1−2^{−s}。
+
 - **R2119-exact-fourth-descent-densities-on-the-genuine-wild-binary-twists-with-all-positive-sign-dyadic-types-in-one-argument**（已证明）：[完整证明](results/R2119-exact-fourth-descent-densities-on-the-genuine-wild-binary-twists-with-all-positive-sign-dyadic-types-in-one-argument.md)。d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一个移位歧素时全四次矩阵等分布。可另带固定惰性移位素。
 
 - **R2119-an-exact-fourth-descent-density-for-every-fixed-list-of-signed-true-poles-with-one-moving-cartan-ramification-prime**（已证明）：[完整证明](results/R2119-an-exact-fourth-descent-density-for-every-fixed-list-of-signed-true-poles-with-one-moving-cartan-ramification-prime.md)。固定任意奇数个 3 mod4 真实极号候选，K=Q√−r 仅移动一个歧素。全部四下降交替矩阵在相容 r 中等分布，单极时四次检验正好排一半，可同时固定未歧辅助 Frobenius 条件。
@@ -20,12 +22,10 @@
 
 - **R2119-cubic-cross-ratios-and-forced-reduction-divisors-for-the-original-cartan-polarisations**（已证明）：[完整证明](results/R2119-cubic-cross-ratios-and-forced-reduction-divisors-for-the-original-cartan-polarisations.md)。每个原点在 ≫log p 个不同 q∤2p、v_q(J)≥0 处必须与不同 CM 序判别式及不同图极化的标记相撞，−p²<D<0，(D/p)=−1。三次域交比的单位秩和水平除子分解消去全部真极，并给原点的高斯权一值约束。
 
-- **R2119-a-subpolynomial-exceptional-set-for-the-reciprocal-sum-of-distinct-primitive-quadratic-ideal-norms**（已证明）：[完整证明](results/R2119-a-subpolynomial-exceptional-set-for-the-reciprocal-sum-of-distinct-primitive-quadratic-ideal-norms.md)。固定辅助层上，任意 J 的本原阶及环类商本原阶同时出现。对任意 A>1/2，在 ω(p+1)≤c√log p/(loglog p)^A 时只余 O_{A,ε}(P^ε) 个可能例外素数 p∈[P,2P]。用抽稀筛和二次大筛估计不同原始范数。
-
 ## 当前缺口和工作文件
 
-真实野型也留下四次退化的正密度参数。仍须由原点强迫更多局部独立条件。
+孤立单层仍须统一排除。不能从多层的密度推回固定单层原点。
 
-研究不同实达层上相同极号所给的独立约束。
+在移位分裂素上保留实际高斯定向后再考察四降。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
