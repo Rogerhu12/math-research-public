@@ -53,7 +53,7 @@ class Directed:
     def __init__(self,cfg):
         self.l=ar(cfg['l']);self.r=ar(cfg['r']);self.k=list(map(ar,cfg['k']));self.w=2*self.l/len(self.k)
         self.ph=ar(cfg['phase']);self.err=(4*len(self.k)*ar(cfg['half_smoothing'])**2).upper()
-    def at(self,x):
+    def at(self,x,smooth=True):
         th=arb(0);X=arb(0);Z=arb(0)
         for i,k in enumerate(self.k):
             d=x+self.l-i*self.w
@@ -69,10 +69,10 @@ class Directed:
                 X+=((th+k*d).sin()-th.sin())/k
                 Z+=(th.cos()-(th+k*d).cos())/k
             th+=k*d
-        err=arb(0,self.err)
+        err=arb(0,self.err) if smooth else arb(0)
         return [X+err,Z+err],th
     def point(self,s,u):
-        g,_=self.at(self.l*s*u.cos());return [g[0],self.l*s*u.sin(),g[1]]
+        g,_=self.at(self.l*s*u.cos(),False);return [g[0],self.l*s*u.sin(),g[1]]
     def edge(self,extra):
         P=[];T=[];angle=[]
         for j in [-1,1]:
@@ -102,7 +102,7 @@ class Directed:
             a=ar(format(float(sv[-1]*(1-1e-6)),'.16g'))
             assert pd([[G[i][j]-(a*a if i==j else 0) for j in range(3)] for i in range(3)])
             upper-=2*a
-        return (E-2*upper).sqrt().lower()
+        return ((E-2*upper).sqrt()-2*ar(2).sqrt()*self.err).lower()
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
     ctx.prec=192
