@@ -31,3 +31,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 任意正型压力的公共纬线](notes/2026-12-10-e68bc6c3-R634-the-unrestricted-positive-pressure-at-the-middle.md)：2^23起独立补无限尾<1.47/.67，前段η余量吸收；两物理向原全价保持。
 
 - **已证明** [R634 双真根Mellin原混合对角](notes/2026-12-10-e68bc6c3-R634-both-mixed-robin-root-means-on-the-retained-list.md)：原37380表上355起37025项>.588358492、全整数4096起>.58427，仅冻结参考。
+
+- **已证明** [R634 全频率比混合Mellin乘子](results/R634-the-complete-unequal-scale-mixed-Mellin-row.md)：两真实Robin线的LL、PL反射合项Schur乘子分别<.841和2.164，不取角导数。
