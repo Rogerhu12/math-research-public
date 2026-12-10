@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support**（已证明）：[完整证明](results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md)。真极处四阶超尖型每个指定 f 的同一已见旋转能同时保留任意固定多个给定素数的满幂次，门槛与 p+1 的分解无关。两素时 p>52 即可。典范 CM 轨可固定同一含满三部、阶 ≫log p 的旋转。
+
+证明使用有限 Weil 奇函数的二次相位差分，显式门槛随给定素因子个数增长。ω(p+1) 无界时未证明一定有本原角。
+
 **R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
 
 用值域的 Kummer 配对给与 Q(ζ_{p+1}) 线性无交，不能仅以特征域次数代替。若零全部来自负号，分项等式可能由函数方程自动满足。

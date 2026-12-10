@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support**（已证明）：[完整证明](results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md)。真极处四阶超尖型每个指定 f 的同一已见旋转能同时保留任意固定多个给定素数的满幂次，门槛与 p+1 的分解无关。两素时 p>52 即可。典范 CM 轨可固定同一含满三部、阶 ≫log p 的旋转。
+
 - **R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
 
 - **R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
