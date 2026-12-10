@@ -68,7 +68,7 @@ jobs:
           test "$(git hash-object parabolic_caps_stroke.py)" = b75f4f20ecd9af0be862b719a010289b74406f50
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/arclength_positive_caps.py" > arclength_positive_caps.py
-          test "$(git hash-object arclength_positive_caps.py)" = b7f77e1403dd602f0aa47a3215f18c382b73a006
+          test "$(git hash-object arclength_positive_caps.py)" = f2f7141de74e7f72b9a61cab2211782f44157110
           python -m py_compile arclength_positive_caps.py
       - uses: actions/download-artifact@v4
         with:
@@ -76,7 +76,13 @@ jobs:
           run-id: 48565999048
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/previous
-      - name: Solve the corrected finite latitude shapes and audit both physical rows
+      - uses: actions/download-artifact@v4
+        with:
+          name: sp-true-arclength-and-second-stroke
+          run-id: 48570364331
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/finished
+      - name: Audit the completed 56 directions and finish the 84-direction physical input
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
