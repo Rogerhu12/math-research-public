@@ -1,0 +1,290 @@
+"""Change the entering waist and both developed metric bands against the cap-area tests."""
+import numpy as np, json, sys, hashlib
+from pathlib import Path
+from scipy.optimize import least_squares
+import r940_recompute_the_entire_cauchy_wave_inside_the_signed_shoulder_update_with_all_six_real_jets as front
+import r940_fit_the_second_physical_saddle_by_two_smooth_signed_degree_charges_and_the_actual_roll_inequalities as tail
+import r940_test_both_unit_rotation_slices_and_redevelop_the_newly_created_signed_saddle_after_the_018_port as checks
+
+pi=np.pi
+def charge(X,E,V,N,J,j,k,m,T):
+    omega=J*(k[:,None]*V-m[:,None]*E)+j*N
+    t=J*E-np.cross(omega,X)
+    n=len(X)//4
+    a=np.array([X[0,0],X[n,1]]);z=X[[0,n],2];h=X[:,2].min()
+    f=t[:n+1,2].copy();f[0]=f[-1]=0.
+    g=np.column_stack([-omega[:n+1,2],omega[:n+1,:2],t[:n+1,1],-t[:n+1,0]])
+    d=np.diff(f);u=np.diff(g,axis=0);v=np.unique(f)
+    vals=[];jumps=[];at=[]
+    for lo,hi in zip(v[:-1],v[1:]):
+        if hi-lo<1e-13:continue
+        idx=np.flatnonzero((f[:-1]<.5*(lo+hi))!=(f[1:]<.5*(lo+hi)))
+        for y in (lo,hi):
+            r=(y-f[idx])/d[idx]
+            q=-np.sign(d[idx])@(g[idx]+r[:,None]*u[idx])
+            vals.append(q);at.append(y);jumps.append(len(idx))
+    D=np.array(vals);p=D[:,0];O=D[:,1:3];G=D[:,3:5]
+    axis=G-h*O;tip=G-T*O
+    gap=np.sum((G-z*O)/a,axis=1)-p
+    U=np.column_stack([p,axis,tip,gap])
+    keys=['P','left_x','left_y','top_x','top_y','intercepts']
+    worst={}
+    for i,label in enumerate(keys):
+        j=int(U[:,i].argmin())
+        worst[label]=[float(U[j,i]),float(at[j]),jumps[j],D[j].tolist()]
+    upper=[]
+    for i in range(2):
+        take=O[:,i]>1.e-5
+        if not np.any(take):upper.append(None);continue
+        y=np.where(take,G[:,i]/np.maximum(1e-6,O[:,i]),np.inf)
+        j=int(y.argmin());upper.append([float(y[j]),float(at[j]),float(O[j,i])])
+    return dict(levels=len(at),worst=worst,upper=upper,top=T)
+def on_mouth(z,stride,ceiling):
+    X,E,V,N=np.split(z['spatial'][::stride],4,axis=1)
+    C=float(z['J']);q=float(z['Jp']);w,m=z['field'][::stride].T
+    o=w[:,None]*V-(m/C)[:,None]*E+q*N
+    t=C*E-np.cross(o,X);h=X[:,2].max()
+    t[:,0]+=h*o[:,1];t[:,1]-=h*o[:,0]
+    def area(a,b):return .5*(a@np.roll(b,-1)-b@np.roll(a,-1))
+    I=np.array([area(o[:,i],t[:,i]) for i in range(3)])
+    S=.5*I.sum();A=-area(t[:,0],t[:,1])
+    top=h+A/S
+    mark=X[0,0],X[len(X)//4,1];rho=1/np.hypot(*[1/u for u in mark])
+    # If the area alone exceeds the ceiling the data are recorded separately.
+    c=min(.295,(ceiling-h)/(2+np.sqrt(ceiling/.295)),2*rho/(1+np.sqrt(2*ceiling/.295-1)),
+          (ceiling-h)/(1+np.ptp(X[:,2])*S/A))
+    rec=charge(X,E,V,N,C,q,w/C,m/C**2,top)
+    rec.update(n=len(X),c=float(c),margin=float((ceiling-h)*S-A-c*I[2]))
+    return rec
+
+def sq(a):return np.linalg.norm(a,axis=-1)
+def pos(x,scale):return scale*np.logaddexp(0.,x/scale)
+def budget(v,w,eps=.001):return w*pos(v,eps).ravel()/np.sqrt(np.size(v))
+from r940_fit_the_second_physical_saddle_by_two_smooth_signed_degree_charges_and_the_actual_roll_inequalities import norm, price, positive
+_t,_w=np.polynomial.legendre.leggauss(32)
+_t=(_t+1)/2;_w=.5*_w
+def clock(C,k,lengths,controls):
+    J=C;q=0.;travel=0.;g=C*k
+    for L,beta in zip(lengths,controls):
+        co=tail.power()@beta[1:7]+beta[0]*np.array([1,-7,21,-35,35,-21,7,-1])
+        co[7]+=beta[-1]
+        t=np.r_[_t,1.];v=np.arange(8);s=L*t
+        a=np.polynomial.polynomial.polyval(t,co)
+        y=J+s*q+s*s*np.polynomial.polynomial.polyval(t,co/((v+1)*(v+2)))
+        z=q+s*np.polynomial.polynomial.polyval(t,co/(v+1))
+        speed=np.sqrt(np.maximum(0.,a)/y/np.maximum(.0001,g*g-z*z))
+        travel+=L*(_w@speed[:-1])
+        J=float(y[-1]);q=float(z[-1])
+    return travel,q/g
+class Rolling(tail.Second):
+    def apply(self,x,keep=False):
+        self.calls+=1
+        L=x[0];coef=self.M@x[1:]+self.cfg["dd"]*np.array([1,-7,21,-35,35,-21,7,-1])
+        T=self.ts;n=self.n
+        packet=self.initial.copy()
+        z=np.empty((len(T),n,14))
+        code=tail.wave(n,len(T),L,self.J0,self.q0,coef,T,packet,z)
+        if code:raise ArithmeticError(('wave',code))
+        a=np.arange(8)
+        s=L*T
+        J=self.J0+s*self.q0+s*s*np.polynomial.polynomial.polyval(T,coef/((1+a)*(2+a)))
+        j=self.q0+s*np.polynomial.polynomial.polyval(T,coef/(1+a))
+        d2=np.polynomial.polynomial.polyval(T,coef)/J
+        W=z[:,:,0]/J[:,None];m=z[:,:,1]/J[:,None]**2
+        A=(m*m-d2[:,None])/W
+        fc=self.cfg['R']*.5*(abs(A+W)+np.hypot(A-W,2*m))
+        X,E,V,N=np.split(z[:,:,2:],4,axis=2)
+        axis=np.array(self.cfg['axis'])
+        flow=np.sum((X+self.cfg['R']*N)*(-N)*axis,axis=2)
+        rad=norm(X)
+        omega=J[-1]*(W[-1,:,None]*V[-1]-m[-1,:,None]*E[-1])+j[-1]*N[-1]
+        t=J[-1]*E[-1]-np.cross(omega,X[-1])
+        K=n//4+1
+        vertical=np.column_stack([omega[:K,2],t[:K,2]])
+        h=X[-1,:,2].min()
+        hor=np.column_stack([t[:K,1]-h*omega[:K,0],-t[:K,0]-h*omega[:K,1]])
+        v0=price(np.vstack([vertical,vertical[0]]),self.cfg['vertical'])
+        v1=-price(np.vstack([hor,[0.,0.],hor[0]]),self.cfg['horizontal'])
+
+        # Check both real-plane support directions. One charge is on nearest
+        # azimuths, one on more remote pairs. No co-rotational closure correction.
+        Y=X[-1]+self.cfg['R']*N[-1]
+        ids=np.arange(0,n,max(1,n//192))
+        d=Y[ids][None,:,:]-Y[ids][:,None,:]
+        ref=np.einsum("ik,ijk->ij",N[-1,ids],d)
+        dist=np.einsum('ijk,ijk->ij',d,d)
+        rolled=(ref+np.eye(len(ids)))/np.maximum(1e-12,dist)
+        zn=N[-1,:,2]
+        curve=np.hypot(N[-1,:,0],N[-1,:,1])
+        ang=np.unwrap(np.arctan2(-N[-1,:,1],-N[-1,:,0]))
+        speed=np.diff(np.r_[ang,ang[0]+2*pi])*n/(2*pi)
+        cen=norm(Y)
+        # These inequalities are charged on the changed rim, and do not
+        # certify the unknown cap that would continue this mouth.
+        j0=J[-1];q0=j[-1]
+        vel=omega[:K]
+
+        def ls(x,scale,eps=.002):
+            return scale*positive(np.asarray(x),eps).ravel()/np.sqrt(np.size(x))
+        def form(f,g):
+            return .5*(f@np.roll(g,-1)-g@np.roll(f,-1))
+        h=X[-1,:,2].max()
+        tr=t+h*np.column_stack([omega[:,1],-omega[:,0],np.zeros(n)])
+        sums=np.array([form(omega[:,i],tr[:,i]) for i in range(3)])
+        budget=.5*sums.sum();horizontal=budget-sums[:2]
+        area=-form(tr[:,0],tr[:,1]);gap=(1.47-h)*budget-area
+        # Cover six consecutive half-quadrants of the F loop. A positive
+        # inner product with this carrier along the quarter fixes its degree.
+        az=np.linspace(0.,pi/2,K)
+        v=vertical-np.array([1.,0.])
+        phase=np.interp(az,self.cfg['phase_knots'],np.minimum(6,np.arange(8))*(pi/2))
+        rays=np.column_stack([np.cos(phase),np.sin(phase)])
+        ray=np.sum(rays*v,axis=1)
+        epsilon=self.cfg["clearance"]
+        margin=ls(epsilon-ray,3.8,.005)
+        d=np.diff(v,axis=0);u=v[:-1]
+        alpha=np.clip(-np.sum(d*u,axis=1)/np.maximum(1.e-38,np.sum(d*d,axis=1)),0,1)
+        near=np.linalg.norm(u+alpha[:,None]*d,axis=1).min()
+        arg=np.unwrap(np.arctan2(v[:,1],v[:,0]))
+        six=dict(minimum_ray=float(ray.min()),quarter_turns=float((arg[-1]-arg[0])/pi),
+                 nearest=float(near),weakest=float(az[np.argmin(ray)]))
+        short=X[-1,K-1]
+        tangent=N[-1,K-1,2]/N[-1,K-1,1]
+        value=-(q0*np.hypot(1.,tangent)+tangent)
+        short_room=(1.467-short[2])*value-2*self.cfg['R']*(value-np.arctan(value))-(j0-short[1])
+        debit=ls(.014-short_room,2.6,.003)
+        moment=np.r_[gap-self.cfg["debit"]*horizontal.sum(),horizontal,budget,area,gap]
+        residual=np.hstack([debit,margin,ls(.006-moment,self.cfg['height_weight'],.015),ls(fc-.963,36.),ls(rad-1.461,100.),ls(.025-flow,8.),
+            ls(.023-rolled,8.),ls(.016-zn,10.),ls(.035-speed,3.),
+            ls(cen-1.165,18.),ls(.075-W,6.),
+            ls(.002-v0,1.7,.003),ls(.002-v1,1.7,.003),
+            self.cfg["shape_weight"]*np.diff(x[1:]),
+            self.cfg["length_weight"]*(L-self.cfg['depth']),
+            self.cfg["slope_weight"]*(q0-self.cfg['rate'])])
+        if keep:
+            diag=dict(short_room=float(short_room),six=six,moment=moment.tolist(),control=x.tolist(),focus=float(fc.max()),peak_radius=float(rad.max()),
+                flow=float(flow.min()),turn=float(speed.min()),latitude=float(zn.min()),maximum_center=float(cen.max()),
+                min_k=float(W.min()),exposure=float(rolled.min()),v0=v0.tolist(),v1=v1.tolist(),
+                J=float(j0),q=float(q0),rms=float(norm(residual)),steps=self.calls)
+            fields=dict(field=z[-1,:,:2],spatial=z[-1,:,2:],s=L,angle=np.arange(n)*2*pi/n,
+                    J=j0,Jp=q0,control=x,values=z)
+            return diag,fields
+        return residual
+
+class WaistControl:
+    def __init__(self,cfg,n):
+        self.cfg=cfg;self.n=n
+        self.base=front.Waist(cfg)
+        self.arc=front.Arc(self.base,np.linspace(0.,pi/2,n//4+1))
+        theta=np.arange(n)*2*pi/n
+        u=np.arange(n)%(n//2)
+        self.q=np.minimum(u,n//2-u)
+        self.sign=np.sign(np.column_stack([np.cos(theta),np.sin(theta)])+1e-14)
+        self.t=np.linspace(.016,2,41)
+        self.calls=0
+    def terms(self,x,record=False):
+        self.calls+=1
+        cfg=self.cfg;R=cfg["R"];n=self.n
+        e=x[:2];beta=x[2:16];delta=x[16:-7];post=x[-7:]
+        _,_,_,_,geom=self.arc.curve(np.r_[delta,1.])
+        rx,ry=geom['intercepts'];C=cfg['mark']/(rx-ry)
+        if not .80<C<1.15:raise ArithmeticError("waist diameter")
+        c,_,Y,_,meta=self.arc.curve(np.r_[delta,C])
+        weak=meta['weak_curvature']
+        if weak<=0 or meta['min_k']<.03:raise ArithmeticError("waist loses convexity")
+        W=np.zeros((n,14))
+        W[:,2:4]=Y[0,self.q]*self.sign;W[:,4]=cfg['halfdepth']
+        W[:,5:7]=Y[1,self.q]*self.sign[:,::-1]/C
+        W[:,10]=1.
+        W[:,11:]=np.cross(W[:,8:11],W[:,5:8])
+        W[:,0]=np.einsum('ij,ij->i',Y[2,self.q]*self.sign,W[:,11:13])/c
+        init=W.copy()
+        W=np.ascontiguousarray(W)
+        def cell(inc,J0,q0,e,beta):
+            time=np.linspace(.01,1.,27)
+            coeff=tail.power()@beta[1:7]+beta[0]*np.array([1,-7,21,-35,35,-21,7,-1])
+            coeff[7]+=beta[-1]
+            wave=np.empty((len(time),n,14))
+            status=tail.wave(n,len(time),e,J0,q0,coeff,time,inc.copy(),wave)
+            if status:raise ArithmeticError('leading wave')
+            t=e*time;ix=np.arange(8)
+            dd=np.polynomial.polynomial.polyval(time,coeff)
+            j=q0+t*np.polynomial.polynomial.polyval(time,coeff/(1+ix))
+            J=J0+t*q0+t**2*np.polynomial.polynomial.polyval(time,coeff/((1+ix)*(2+ix)))
+            return wave,t,J,j,dd
+        c1=cell(W,C,0.,e[0],np.r_[0.,beta[:7]])
+        c2=cell(c1[0][-1],c1[2][-1],c1[3][-1],e[1],beta[6:])
+        c2[1][:]+=e[0]
+        z,t,J,q,dd=[np.concatenate(pair,axis=0) for pair in zip(c1,c2)]
+        k=beta[-1]
+        b=z[:,:,1]/J[:,None]**2;v=z[:,:,0]/J[:,None]
+        a=(b*b-(dd/J)[:,None])/v
+        fm=R*(abs(a+v)+np.hypot(a-v,2*b))*.5
+        X=z[:,:,2:5];N=z[:,:,11:14]
+        flow=np.sum(-N*np.array(cfg['axis'])*(X+R*N),axis=2)
+        cut=dict(J=J[-1],Jp=q[-1],field=z[-1,:,:2],spatial=z[-1,:,2:])
+        obj=Rolling(dict(cfg,dd=k),cut,n)
+        # Working grid is recomputed at every trial; the second stage
+        # uses the exact incoming acceleration, with the last control zero.
+        f=obj.apply(post)
+        f[1]*=1.
+        turn=np.r_[weak,weak+delta/C]
+        phase0=np.interp(np.linspace(0.,pi/2,n//4+1),cfg['phase_knots'],np.minimum(6,np.arange(8))*pi/2)
+        cos0=np.cos(phase0)
+        opening=cos0*(init[:n//4+1,0]-1.)
+        wave_price=budget(.2*cos0**2-opening,1.2,.012)
+        g=np.hstack([wave_price,budget(fm-.965,60.),budget(sq(X)-1.459,150.),
+            budget(.023-flow,12.),budget(turn-3.291,32.),budget(.078-turn,25.),
+            budget(.063-v,5.),.0015*np.diff(delta),.001*(post[1:]-k),.003*np.diff(beta)])
+        travel,rate_ratio=clock(C,weak,np.r_[e,post[0]],[np.r_[0.,beta[:7]],beta[6:],np.r_[k,post[1:],0.]])
+        clock_cost=budget(cfg["distance"]-travel,1.35,.004)
+        g=np.r_[g,clock_cost,budget(rate_ratio-.88,.9,.005)]
+        if not np.isfinite(f).all():raise ArithmeticError("post")
+        if not record:return np.r_[f,g]
+        phase,ar=obj.apply(post,True)
+        # Exact starting value from planar quadrature of c^2 p - c.
+        kw=init[:,0]/C
+        pp=-np.einsum('ij,ij->i',init[:,2:5],init[:,11:14])
+        cost=pi*C*C*(C*np.mean(kw*kw*pp)-1.)
+        ar.update(lead=z,initial=init,lead_times=t,waist_delta=delta,
+                 cell=e,accelerations=beta,C=C,all_controls=x,leading_J=J,leading_j=q)
+        phase.update(clock=float(travel),rate_ratio=float(rate_ratio),initial_crossings=int(np.sum(np.diff(np.signbit(init[:n//4+1,0]-1.)))),waist=meta,C=C,profile=x.tolist(),first_focal=float(fm.max()),
+                    Kp=float(k),first_radius=float(sq(X).max()),first_flow=float(flow.min()),
+                    initial_gap=float(-cost),total=float(sq(np.r_[f,g])),steps=self.calls)
+        return phase,ar
+    def solve(self,x,count):
+        f=self.terms(x);par=x.copy()
+        def apply(q):
+            try:return self.terms(q)
+            except (ArithmeticError,ValueError):return np.full_like(f,1.)
+        lo=np.r_[.056,.054,np.full(14,.0001),np.full(len(x)-23,-.64),.00003,np.full(6,.0005)]
+        hi=np.r_[.176,.183,np.full(14,1.9),np.full(len(x)-23,4.35),.154,np.full(6,2.3)]
+        lc=least_squares(apply,par,bounds=(lo,hi),diff_step=1.0e-5,
+                          ftol=1.e-8,max_nfev=count,x_scale='jac')
+        return lc.x
+def main():
+    cfg=json.loads(Path(sys.argv[1]).read_text());dest=Path(sys.argv[2]);dest.mkdir(exist_ok=True)
+    f=Path(cfg["input"]);assert hashlib.sha256(f.read_bytes()).hexdigest()==cfg['sha']
+    p=np.load(f,allow_pickle=False)
+    x=p['all_controls']
+    cfg['turn_knots']=sorted(cfg['turn_knots']+cfg['extra_knots'])
+    cfg['turn_guess']=x[16:-7].tolist()
+    tail.compile_wave()
+    report=[]
+    for n,niter,eps,weight in cfg["schedule"]:
+        cfg.update(clearance=eps,height_weight=weight)
+        obj=WaistControl(cfg,n)
+        before=obj.terms(x,True)[0]
+        print("CONTROL_START",n,json.dumps(before),flush=True)
+        if niter:x=obj.solve(x,niter)
+        diag,data=obj.terms(x,True)
+        m,d=data['field'].T;J=data['J'];jp=data['Jp']
+        info=checks.mirror(*np.split(data['spatial'],4,axis=1),J,jp,m/J,d/J**2,cfg['R'],1.47)
+        print('ALL_LEVELS',json.dumps(on_mouth(data,1,1.475)),flush=True)
+        print('FULL_CHECK',n,json.dumps(info),flush=True)
+        fn=dest/f'six-travel-{n}.npz'
+        np.savez_compressed(fn,**data)
+        entry=dict(n=n,diagnostics=diag,sha=hashlib.sha256(fn.read_bytes()).hexdigest())
+        report.append(entry);(dest/'real-control.json').write_text(json.dumps(report,indent=2))
+        print('WAIST_CONTROL',json.dumps(entry),flush=True)
+if __name__=='__main__':main()
