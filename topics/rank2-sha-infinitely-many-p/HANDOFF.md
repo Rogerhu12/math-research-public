@@ -45,3 +45,9 @@ Jha–Majumdar–Sury的cube-sum恒等式与Heath-Brown–Moroz二元三次素�
 原level-p角质量的两次积分给首剩余Hankel；有限平坦范相位严格给Z=c z^(p+1)，矩阵等于两固定真Taylor串先取stride商的指定系数。保真实半Weil/Fermat相位，并给高λ区间精确rank，未改成任意模型质量。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-10 00:47:28 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17f3c3a8f10e31c7f388d0b38f58570ea8dee469**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1564补证：A genuine balanced CM triple retaining both fixed rational target curves
+
+真实13平移简单一阶零和Galois给两非零权四primitive中心；固定三weight2的全Euler张量恰含E37、E81289，余伴随sign−，总解析阶至少五。完整因子匹配已付，未将非零donor当原signed端点。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
+实际同步：2026-12-10 00:47:30 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0ea8464e9b6a138d17edf6a45cf30b9558c192ec**；相对前次已读提交，根 README 与本课题 README diff 均为空。
