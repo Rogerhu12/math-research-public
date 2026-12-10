@@ -1,4 +1,4 @@
-name: Enclose the physical S4 radial annulus and its regular disk complements
+name: Optimize true spherical S4 cap shape independently of material coordinates
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,6 +8,11 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
+    strategy:
+      fail-fast: false
+      matrix:
+        length: ['0.025','0.04']
+        positive: ['0','1']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -51,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('778e3511dc95b96772720cccea38680bd8288528',5004),('de51e8bd8f5d94274f703ac8cb33c632f8184188',7364),('842d9b1fd5090fc8c8947f43f980a261305c5ca4',4697),('a2599603819428c862b028f6b65ca33ebd02d3f4',7514)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -60,9 +65,19 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          if [[ '${{ matrix.length }}' == '0.025' ]]; then
+            artifact=16348450848
+            digest=fff35090af42c9b24c0d96e7244990bfd6af5bcbdf611ee2a4352c809224ab1a
+          else
+            artifact=16348176165
+            digest=21c455acc7b14c0609c8acee2c11edb085ef565d9547e1b73ae020a2983a0a45
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > original.zip
+          echo "$digest  original.zip" | sha256sum --check
+          unzip -q original.zip -d seeds
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile *.py
-      - name: Enclose material azimuth support and the actual initial centered radius
+      - name: Fit the physical radial height Hessian and check all hard-cap ordered chords
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -72,11 +87,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_star_enclose.py | tee runtime/registered-scalars.log
+          python quarter_screw_spherical_shape.py '${{ matrix.length }}' '${{ matrix.positive }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-radial-annulus-${{ github.run_id }}
+          name: osc-s4-spherical-shape-${{ matrix.length }}-${{ matrix.positive }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
