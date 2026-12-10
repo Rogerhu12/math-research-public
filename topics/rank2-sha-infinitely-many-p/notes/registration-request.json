@@ -1,40 +1,48 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "455afadbcb2b2e7350d88f1dbf54f296e57b750d",
+  "reviewed_commit": "037f0e710c599fa669eefd0cb6b086ebcafcb725",
   "supplements": [
     {
-      "number": 1571,
-      "source": "notes/2026-12-10-removing-the-complete-cm-euler-factor-with-a-single-fixed-jacobian-logarithm.md",
-      "source_blob": "12e903d1532a8dc5992286f0544b3f4ec93d563f",
-      "result": "results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md",
-      "title": "Removing the complete CM Euler factor with a fixed Jacobian logarithm",
-      "summary": "固定代数Jacobian对数Z满足真CM二阶Euler恒等式；γ=−48D log(g)F′/δ是唯一消去全部负斜率的标量，完整Dwork指数整性成立。γ仍为各p局部周期，未识别为固定代数点之对数。"
+      "number": 1572,
+      "source": "notes/2026-12-10-the-transverse-diagonal-class-on-the-fixed-beilinson-kato-line-of-the-coefficient-144-curve.md",
+      "source_blob": "afb0750ae2da3dc03093256275818926eaba7f59",
+      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
+      "title": "The transverse diagonal class on the fixed coefficient-144 Beilinson–Kato line",
+      "summary": "异号refinement在X=0整盘有真正恒定V144表示；每个global Taylor系数都落非零zBK,144的一维reversed线。其一阶系数恰原ordinary Hamilton导数乘非零regulator因子，固定生成元本身仍不强制该系数非零。"
     },
     {
-      "number": 1571,
-      "source": "notes/2026-12-10-the-overconvergent-angular-differential-and-its-exact-cm-cohomology-component.md",
-      "source_blob": "9b8b7644dd54dcedadceec6a5875f705c8800215",
-      "result": "results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md",
-      "title": "The genuine overconvergent angular differential and its CM cohomology component",
-      "summary": "对固定正密度惯性素数集，原完整角导数是真正严格邻域的过收敛尖形式。全q估计给唯一低斜率CM投影κF′f；余差在普通wide open有真实原函数，cup pairing精确读F′，尚未证明该配对跨p非零。"
+      "number": 1572,
+      "source": "notes/2026-12-10-an-equality-of-the-two-ordinary-cubic-kernels-at-every-fourier-index.md",
+      "source_blob": "7f2a25da384972d7ff7e20b53fec9095aad70dab",
+      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
+      "title": "Equality of the two ordinary cubic kernels at every Fourier index",
+      "summary": "真实CM ideal共轭逐q补足Hsieh twisting，++ equal线与+- transverse线在V81、U10、ordinary、trace及f投影全过程相等，统一规范b_p=1。U10后q13是固定7-unit非零对数；尚未证其最终f144投影非零。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-the-fixed-stride-reference-gcd-and-recovery-of-the-elliptic-coordinate-from-finitely-many-filtered-derivatives.md",
+      "source_blob": "4f455a94c769800129a662b944577b2d6d710e77",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "The fixed-stride reference gcd and recovery from finitely many filtered derivatives",
+      "summary": "每一固定6倍stride先归并μ6，再以磁平移分离全部分量并在真实轨迹闭包上有限jets双有理恢复椭圆函数；得到实际同stride参考gcd的惯性主项和小素支撑。Cs、Ss依stride，未断言随研究p增长时统一。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-the-invariant-factors-of-a-window-of-elliptic-theta-derivatives-in-the-original-degree-ninety-line.md",
+      "source_blob": "a9a839f892879b49defd248bdfafa811734e82a4",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "Every Smith factor of the actual degree-ninety derivative window",
+      "summary": "真实degree90全线系任意整pencil的H_W图给统一大q排除；ordinary Igusa/MST与惯性全dephase低角运输付每个Smith因子同一惯性主项。原U,V以0/6两角给unit第二方向，尚未转回原native首导。"
     }
   ],
   "entries": [
     {
-      "number": 1572,
-      "source": "notes/2026-12-10-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class-and-its-comparison-with-the-hamilton-first-moment.md",
-      "source_blob": "c5cda4c4c34b639d2b208886007e0b1023e49d5c",
-      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
-      "title": "The four ordinary refinements of the fixed cubic diagonal class",
-      "summary": "固定(f144,g300,g300)在三循环p的Castella类保Hsieh真实(10,81,1)、U10与trace。四refinement仅++之reversed分量达E225，底层类非零等价整个usual Sha有限；primitive Katz交叉乘精确比较原ordinary Hamilton一导，尚无跨p非零。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-the-common-divisor-in-a-multiplicative-interval-of-the-actual-rank-zero-reference-derivatives.md",
-      "source_blob": "d535fb1ab6d8c8cd8a50598367a615938aed9c83",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "Common divisors of the actual rank-zero reference derivatives",
-      "summary": "真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。"
+      "number": 1574,
+      "source": "notes/2026-12-10-optimal-embeddings-of-prime-power-conductor-and-the-marked-tangent-values-of-the-original-angular-product.md",
+      "source_blob": "4a15429c64e3d0109c32dfa496d3eaa6b65d488f",
+      "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
+      "title": "The fixed conic and marked Hecke correspondences of the original angular product",
+      "summary": "原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。"
     }
   ]
 }
