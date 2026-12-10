@@ -383,3 +383,5 @@
 2026-12-10 12:43:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1595补证：Exact order of the finite companion at the first nontorsion argument。惯性研究素数的权二伴随群整长度等于原有符号理想在ρ处的赋值2+2v_pΔ(y*)，参考群零固定局部格。
 
 2026-12-10 12:44:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：Initial interval cancellation for all ordinary ray primitives。真实原始特征值的复估计给每个循环区间及各阶零均值原函数幂次节省，一阶指数5/12。
+
+2026-12-10 12:44:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：Two conjugate translation lattices and the improved ray bound。保留磁平移及相反格后，固定p的原一阶循环原函数全共轭界改进为N^(1/6)log N；h=2的本原归一值有绝对O(√p)界。
