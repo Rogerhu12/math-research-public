@@ -68,6 +68,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-seventh-supplement-ordinary-divided-powers-and-the-first-nonzero-moment-at-all-matching-weights.md)。用一次普通 Hecke 方程证明除去全部二项式仍整，真比值的差分可读到 p−2 阶矩，权的 p 进深度不限。
 
+## R448 — 带号周期比到权二树积分的逐层精确同余
+
+[全证](results/R57-four-hundred-forty-eighth-supplement-effective-convergence-of-signed-period-ratios-to-weight-two-tree-integrals.md)。权参数被 (p−1)p^(d−1) 整除且距边界至少 d 时，真周期比模 p^d 就是固定权二树测度的积分比。分裂与惰性均成立。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -76,6 +80,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把高权在权二处的极限精确识别为权二树测度的积分，控制精度。
+下一步：把一阶以上的剩余秩障碍从有限深度提升到带号权二积分的精确阶。
 
-最近读点：bbd79133929b5938f683cf1e231108b4be2f7b4c
+最近读点：e7fb4cba5f4bb4e1fd3e6c6a77ea02205a94472f
