@@ -1,0 +1,1832 @@
+{
+  "owner": {
+    "parent": "7ef62aa8d542573fe3943ba5cf2083b9901ab1a4275d1609334282cb020ca746",
+    "parent_A": "a355886c6f10f16f61266d00f1fa32afdb1c0de7f14acbd8829e1ce44835e974",
+    "parent_W": "ea783159adc3b264dead0a40aff7993416b57f2d98ec50bc8f3264018777655c",
+    "parent_H0": "a10769df6caec4822870dabcd3d7493b71ba694cdb3211ec118c2377f2005989",
+    "chart_native": {
+      "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+    },
+    "chart_coefficients": {
+      "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+      "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+      "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+      "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+      "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+      "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+      "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+      "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+      "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+      "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+      "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+      "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+    },
+    "kept_sha256": "d7074dd9ae969776a7d885371555dd7bf977bb3e3cbafd5a72ed418b11e910a3",
+    "new_indices": "a98c9ea996020f087e34b43c450e8107d8a4ce3774fb5b6780669b037653cfea",
+    "plan": "60f02d21e90746bb8b2e7552a01bdc6e1ea5a55332d98b89b57acd35446182dd"
+  },
+  "A": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+  "chunks": [
+    {
+      "begin": 0,
+      "end": 32,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "eb8373aa8c4cb8f0b020e2166adf2da5b1a3b9e5e4174022b8414958df98b7a2",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_0_0.npz",
+              "npz_sha256": "559843af546889b0fca95e3b6f2369cd1407a2fb38e75b53b49712bf7f0e87b0",
+              "raw_sha256": "eb8373aa8c4cb8f0b020e2166adf2da5b1a3b9e5e4174022b8414958df98b7a2",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 32,
+      "end": 64,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "db3ddcc324ebdbe09e944261fe243d559d7f5420c9a1500c5ce25b202e4b9adb",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_32_0.npz",
+              "npz_sha256": "0d0a5f2986b621f59ae629249f184bd5bcab12144eb7a87a6bcee2bed4be9830",
+              "raw_sha256": "db3ddcc324ebdbe09e944261fe243d559d7f5420c9a1500c5ce25b202e4b9adb",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 64,
+      "end": 96,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "8d3a5671351daa570fc8c275e07a8269f533b6f80fb215a0689d96700ce2a45f",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_64_0.npz",
+              "npz_sha256": "8990a2b0495a90ae51e346079445d978b48272ac37da56dba08f7271000a8192",
+              "raw_sha256": "8d3a5671351daa570fc8c275e07a8269f533b6f80fb215a0689d96700ce2a45f",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 96,
+      "end": 128,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "ec46adf8a7bea694bd32234946d8c3ccea2817e100397c61de34df1344c45eec",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_96_0.npz",
+              "npz_sha256": "50cea11d9156e78c47ffa024e09746b6a7a22200f21288bede945dd34936074b",
+              "raw_sha256": "ec46adf8a7bea694bd32234946d8c3ccea2817e100397c61de34df1344c45eec",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 128,
+      "end": 160,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "29a4fd359c5ad2709acc206b82288845e3a08b401e27a60cb1b04bd65c8af60d",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_128_0.npz",
+              "npz_sha256": "38516226ae0a132a49de40341cfc6b42f958a3b1c38b81a09cb2154a27b37b14",
+              "raw_sha256": "29a4fd359c5ad2709acc206b82288845e3a08b401e27a60cb1b04bd65c8af60d",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 160,
+      "end": 192,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "7c1c6cdca33ba8012e1b00b78df7419c9c2aa57837f4dc2b6d43b16fa2e51edb",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_160_0.npz",
+              "npz_sha256": "f046c1e9b26877074181344d21765785cdd46e2fd3702c1ee69373043d61ffaa",
+              "raw_sha256": "7c1c6cdca33ba8012e1b00b78df7419c9c2aa57837f4dc2b6d43b16fa2e51edb",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 192,
+      "end": 224,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "a59740d097ebbda8f258c08637494ebdb86d69a2650b03fe0b584b0510eb2b90",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_192_0.npz",
+              "npz_sha256": "8bd293fe268505eccacff8b27282d25451f79309387645c60647f7145dc777b6",
+              "raw_sha256": "a59740d097ebbda8f258c08637494ebdb86d69a2650b03fe0b584b0510eb2b90",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 224,
+      "end": 256,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "e4cfd50bb8abb1c8b015ca2255caea7d55e23c9417f6ca9a3ad60ebf03e86521",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_224_0.npz",
+              "npz_sha256": "bb25f9f2ca12729d70c7157df26fc4ae26e197ed7df9aa246f4c8562c9c453bd",
+              "raw_sha256": "e4cfd50bb8abb1c8b015ca2255caea7d55e23c9417f6ca9a3ad60ebf03e86521",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 256,
+      "end": 288,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "e6ddaebbe3200be3747f96afbd1ade66aa1096438d31334375d03bd234719389",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_256_0.npz",
+              "npz_sha256": "129fd579a0d32acc752fef6cdece81cc6fd898437bfb8f8312a8896209b6811f",
+              "raw_sha256": "e6ddaebbe3200be3747f96afbd1ade66aa1096438d31334375d03bd234719389",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 288,
+      "end": 320,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "d9b3496a91a457222b3c66c8003133e22b32ff59878bb826222669458fcc3f2a",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_288_0.npz",
+              "npz_sha256": "be71262956fc2e60f35400827bc77bd9f904f1c13c79e2bb9ce5649086cdd65d",
+              "raw_sha256": "d9b3496a91a457222b3c66c8003133e22b32ff59878bb826222669458fcc3f2a",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 320,
+      "end": 352,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "0ce954ecec86f9c7cd6ee1fc3f37f24d040461e0a92887391e4835e1ea54e696",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_320_0.npz",
+              "npz_sha256": "f208620c63455cf21974006fb2ec7fd405a341e124e4c21d412db13e1f31ece2",
+              "raw_sha256": "0ce954ecec86f9c7cd6ee1fc3f37f24d040461e0a92887391e4835e1ea54e696",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 352,
+      "end": 384,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "6a4e9afd4bb05a7ef57dbe0d460817043420f519dd96fc5f598248cbf1d1c4df",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_352_0.npz",
+              "npz_sha256": "fd6a0e25160f23e216910bcf4ce52f720c3e529c38e1f888d8bce784a49f2734",
+              "raw_sha256": "6a4e9afd4bb05a7ef57dbe0d460817043420f519dd96fc5f598248cbf1d1c4df",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 384,
+      "end": 416,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "1d89388d797fbb46e9a2874617a76349d341d2e237506fedd093207be038e947",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_384_0.npz",
+              "npz_sha256": "5b5f6bafc11a05f58606250a2cce83392c5b48b5780b3ace07f5c37fdc6347d6",
+              "raw_sha256": "1d89388d797fbb46e9a2874617a76349d341d2e237506fedd093207be038e947",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 416,
+      "end": 448,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "e0cca1c8bf9771cd5bb95064cd3e964064b642eb46b25592a00b3f5ef3d75ee1",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_416_0.npz",
+              "npz_sha256": "e591eac37e526c8f580b89b2fee320c2bbd7abfd9150c5a1b3e53b8d394b53b6",
+              "raw_sha256": "e0cca1c8bf9771cd5bb95064cd3e964064b642eb46b25592a00b3f5ef3d75ee1",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 448,
+      "end": 480,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "4de00995356ad4915eb348c55886a8dbeffb3835b847deb9578638c986dd2cba",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_448_0.npz",
+              "npz_sha256": "2f74189f13609cdad1bc967eb94634825a1163963b1fcca4d807547e2fe79af5",
+              "raw_sha256": "4de00995356ad4915eb348c55886a8dbeffb3835b847deb9578638c986dd2cba",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 480,
+      "end": 512,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "022c41897f5a6841262d5ee382ba16433c263846ae7e37845f73307a83d525a6",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_480_0.npz",
+              "npz_sha256": "a383cbe02c420069baa559bfcc8efd7508656ef3b5c7fbfc3e971e58bafdf520",
+              "raw_sha256": "022c41897f5a6841262d5ee382ba16433c263846ae7e37845f73307a83d525a6",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 512,
+      "end": 544,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "ec25018f353cd835d6f731eed43c2066f56e752a015ebfee73041d05399993ad",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_512_0.npz",
+              "npz_sha256": "4f8720868ad10c9c778845ec72b5f65555c6141f142548f655442873caa1132d",
+              "raw_sha256": "ec25018f353cd835d6f731eed43c2066f56e752a015ebfee73041d05399993ad",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "begin": 544,
+      "end": 576,
+      "values": {
+        "shape": [
+          32,
+          3555
+        ],
+        "raw_sha256": "c6abff57d6a4a35f5e19c8750446261d8e56050033be4b0d5943a2080df7f4c8",
+        "parts": [
+          {
+            "start": 0,
+            "stop": 32,
+            "ref": {
+              "path": "reference_arrays/natural_544_0.npz",
+              "npz_sha256": "4bcbe086121e0824b56efa76f3cc4f59836baf7238952ff2d9c45a28bde70026",
+              "raw_sha256": "c6abff57d6a4a35f5e19c8750446261d8e56050033be4b0d5943a2080df7f4c8",
+              "shape": [
+                32,
+                3555
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "added_allowed": {
+    "shape": [
+      3555,
+      576
+    ],
+    "raw_sha256": "07fcf61f75c8f72e5ead0a58c3e5c61ef7f14c08cdc5b56c85b27aa868706876",
+    "parts": [
+      {
+        "start": 0,
+        "stop": 64,
+        "ref": {
+          "path": "reference_arrays/allowed_0.npz",
+          "npz_sha256": "0c31e3cb7fc2421b0bdc9ccdf464218672814beebdedfe97b5200e05b9224517",
+          "raw_sha256": "93cdfeb3258029bd80c162fa88a0404ac290a503878f13f3195dad756494959b",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 64,
+        "stop": 128,
+        "ref": {
+          "path": "reference_arrays/allowed_64.npz",
+          "npz_sha256": "f1d065442a614afb6ff1a079b2b039929b0acb38c739d565ab770aa8c6022154",
+          "raw_sha256": "c681c453b7d09f067bc3f37b75a347541bd5a664186bdb29a3166caea3687d8d",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 128,
+        "stop": 192,
+        "ref": {
+          "path": "reference_arrays/allowed_128.npz",
+          "npz_sha256": "42c2f9772f3690fe4c5918e6570b0ad965f4386851feaa3bcb72f8233d7137bd",
+          "raw_sha256": "4eeaca82d15964cf3e5b10f317d42d919756a3c5e615f7c58daa7ce0e9a50060",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 192,
+        "stop": 256,
+        "ref": {
+          "path": "reference_arrays/allowed_192.npz",
+          "npz_sha256": "6b62294f0d63d8bad5a673949e315535b5e6e8a31e04a6d51057f5e3c5d44bcd",
+          "raw_sha256": "618571184214046289065dca6bc8e4c857eaa651cef85fb44cd6a76e63f583c0",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 256,
+        "stop": 320,
+        "ref": {
+          "path": "reference_arrays/allowed_256.npz",
+          "npz_sha256": "417d08509406fd8a469af58ce976397a6477ba55b3076c5a481374baa8dd9688",
+          "raw_sha256": "04474e23c5a8efc9f1b1004b624b1ef54ac2712a191b749f1a9939424aee4d6f",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 320,
+        "stop": 384,
+        "ref": {
+          "path": "reference_arrays/allowed_320.npz",
+          "npz_sha256": "0ea25332480c1d16f2dc514dd34879e314389555e8dac10a725124ccd9eb9ac0",
+          "raw_sha256": "d0db9420e6abb9a542c68e64461f062586d9bdedc794825b439e4c570e425e1e",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 384,
+        "stop": 448,
+        "ref": {
+          "path": "reference_arrays/allowed_384.npz",
+          "npz_sha256": "83d37f6f967eaa5da3a6d09340738752389bc60a214101058d1480f628838e06",
+          "raw_sha256": "5fdced8188ff9e7c0b80003614466397fd734f15cb8b5e1b8d34b351acef8872",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 448,
+        "stop": 512,
+        "ref": {
+          "path": "reference_arrays/allowed_448.npz",
+          "npz_sha256": "ab1b63209d0d6d2f59bfe85fe44b25a5ab9203b8a92a680855a5a2970898caa4",
+          "raw_sha256": "6f39662f05d9ac32fecc57c864c16275f1ebde6e05d5216e881dcc49cbd3f184",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 512,
+        "stop": 576,
+        "ref": {
+          "path": "reference_arrays/allowed_512.npz",
+          "npz_sha256": "482f06cf7fc9bf407b3dcc09bdf487101060923a272cbe8c430a37f2592c3c5d",
+          "raw_sha256": "4f9f9ef20cec37a7b67923d85a7e973e9e4938bdef4506fd5842ce5c375b6676",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 576,
+        "stop": 640,
+        "ref": {
+          "path": "reference_arrays/allowed_576.npz",
+          "npz_sha256": "d1dab7e94ff6b3e35c7dd2234dfad2f4eee5620141f82275b0b79e9264c885e1",
+          "raw_sha256": "b915603bd66a0b650beebb42679c9350abcbec44287cda40f07fc9cdfc8fa251",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 640,
+        "stop": 704,
+        "ref": {
+          "path": "reference_arrays/allowed_640.npz",
+          "npz_sha256": "a64f61b9f1eeaa9ed9d6a2a42089c4f903067aeb0269791437a04929c4965b8a",
+          "raw_sha256": "6008d544fea94b8174beb96effecb2da26ab41358aadb003f790d0d688bbeab2",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 704,
+        "stop": 768,
+        "ref": {
+          "path": "reference_arrays/allowed_704.npz",
+          "npz_sha256": "986e83ce191f09098612dc38d6da6c65f0313a21b298fc588653de14301f74e3",
+          "raw_sha256": "213cf96177c9457454d7d087e73b21576a43cc831ea97dd20e33e4e079f45f08",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 768,
+        "stop": 832,
+        "ref": {
+          "path": "reference_arrays/allowed_768.npz",
+          "npz_sha256": "e4f9860a433ac2f3c8b037703409fc5d3744e4e7647527fb73e44170c1641591",
+          "raw_sha256": "63bf0299f2116b91fe1daf7ce40342571fe22ae15b5902079917fdda93f81db2",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 832,
+        "stop": 896,
+        "ref": {
+          "path": "reference_arrays/allowed_832.npz",
+          "npz_sha256": "3387b6052d3e9def09392f130296cd96b8a7fbbe1072eb229b779cb7d8834129",
+          "raw_sha256": "e1c42805ac39d83588fc5327d19b4891ff0aafcf980815bb1707f3250e31eb58",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 896,
+        "stop": 960,
+        "ref": {
+          "path": "reference_arrays/allowed_896.npz",
+          "npz_sha256": "d161f83f82005cc38fc854e362058287f2a9a0e56e182002c48492653e97c52c",
+          "raw_sha256": "cebd5f75d0b3767d1abc6b535ae4097f809cf1d47b1f53c8d7109934c367cf94",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 960,
+        "stop": 1024,
+        "ref": {
+          "path": "reference_arrays/allowed_960.npz",
+          "npz_sha256": "53c39125c0fa71c7c0ab17cf7b39b7e22f6345666bc60301f4b27878273ccf91",
+          "raw_sha256": "7c9b3c13d1dca6bec1a56851545f4bca26a01bf1ae24d00eac595dfa03c39201",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1024,
+        "stop": 1088,
+        "ref": {
+          "path": "reference_arrays/allowed_1024.npz",
+          "npz_sha256": "c5c8c33cd0f5cb99cf58342738c7760d0fc723604db83fa7a026affea80b12be",
+          "raw_sha256": "4ebbb647c554fc165f42ffab205b262b2e550be126d4fdc5e529252ddbcb8df5",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1088,
+        "stop": 1152,
+        "ref": {
+          "path": "reference_arrays/allowed_1088.npz",
+          "npz_sha256": "6879df99e20f8ce8a3a6790f242a899439b84c2eade5815305b2a1ea45f04b84",
+          "raw_sha256": "2b56dc1b35465104b413b40a04a9378a7ead4c90c1ae36f724d5f0c6238363a6",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1152,
+        "stop": 1216,
+        "ref": {
+          "path": "reference_arrays/allowed_1152.npz",
+          "npz_sha256": "f1d12881afb21431c70845e26c434d2e28b8d337358da21af16c9933f7bd474c",
+          "raw_sha256": "7ffefa5a0733e804feeedddb226f1e80b16a01f55563bc1730626e339870bf43",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1216,
+        "stop": 1280,
+        "ref": {
+          "path": "reference_arrays/allowed_1216.npz",
+          "npz_sha256": "f0513f7617f633aec88c2153c4d0acc0a149599a8dadde07b01d66e4f83035bf",
+          "raw_sha256": "65494eccbd8e582aa1c5e5928faa8d89e38827aa71d4f0892352a76289d5ae28",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1280,
+        "stop": 1344,
+        "ref": {
+          "path": "reference_arrays/allowed_1280.npz",
+          "npz_sha256": "71ea82fd1e61b18087d67da1fb6b7c0408db236541f1911be4ce9129330c681f",
+          "raw_sha256": "975868261c672c2cb56c205b0486d4ca6675703101149e085fd269fafc27f8a7",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1344,
+        "stop": 1408,
+        "ref": {
+          "path": "reference_arrays/allowed_1344.npz",
+          "npz_sha256": "b8795861ebce6fe04b7dd0d3c78d22759a0fd60ca16746a3fd431dbb30ba9f81",
+          "raw_sha256": "777522ab04be4c00728a302e0cc037641faffe90c473c853dcfe7048167b9b89",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1408,
+        "stop": 1472,
+        "ref": {
+          "path": "reference_arrays/allowed_1408.npz",
+          "npz_sha256": "ab7fe8631a2fbf19745d8e991760989e2be3ae99f233fa4a110d206c2cfa6fe9",
+          "raw_sha256": "dc8467034ca419dbb16aa1b285b66c366081d3a447bf2b929533bb3e73d80978",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1472,
+        "stop": 1536,
+        "ref": {
+          "path": "reference_arrays/allowed_1472.npz",
+          "npz_sha256": "2e5f8158959b590240ffb401aa46de08579aec3a3296bf86f7e2edbe782e9897",
+          "raw_sha256": "9804bb7a1f760f86f90ae657ac4795c5910985d377e961fe2dd4058c79711e9e",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1536,
+        "stop": 1600,
+        "ref": {
+          "path": "reference_arrays/allowed_1536.npz",
+          "npz_sha256": "2a000a6621b9144e5b17cc46641415a4e2478dafce65b227f4c5a3ab1a0e9328",
+          "raw_sha256": "63e133032ec2a621bcaa1d8543f3e80c95967f5911bdbc0beedf96eefe3e6ce9",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1600,
+        "stop": 1664,
+        "ref": {
+          "path": "reference_arrays/allowed_1600.npz",
+          "npz_sha256": "f4c95830cbc721ce8a05e94a390c88dc4d2c12f990b26a69cc78331d333d11c5",
+          "raw_sha256": "4c12485a3ca879a540518fb703317263eaacbba2f54489344c35b097e7d0ac13",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1664,
+        "stop": 1728,
+        "ref": {
+          "path": "reference_arrays/allowed_1664.npz",
+          "npz_sha256": "aa294b40282135228bd2116a8da1d2631db287342e42001a2c0261c0082d3a51",
+          "raw_sha256": "c05a40ea75454294794c7df834b2999f9ac2b992338414895c5a75731560d3d9",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1728,
+        "stop": 1792,
+        "ref": {
+          "path": "reference_arrays/allowed_1728.npz",
+          "npz_sha256": "3a44d11c8be4b8ca55f3404662f8a4ed281d8facd23d7057bff3db1050f03b98",
+          "raw_sha256": "7ed8bc370590d3db4e1362460e4b1bd89bdf88c0914c494e6e0caa4c337fa640",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1792,
+        "stop": 1856,
+        "ref": {
+          "path": "reference_arrays/allowed_1792.npz",
+          "npz_sha256": "d7a6217d0706482e8ede866c30382e4d29484f144843b4e1dbd3e424a83e53a5",
+          "raw_sha256": "f21246cc7a1ce7fd0fa391dd2c8e658593a3219fa2b24eb06f7045d75a1dd2b7",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1856,
+        "stop": 1920,
+        "ref": {
+          "path": "reference_arrays/allowed_1856.npz",
+          "npz_sha256": "9a1650a66e7375a04ddd24213e54ba934729d3a56f743eccc4426a297ba359c3",
+          "raw_sha256": "6159c27758fa9b2be0b983cb600ef7913917da642886ef34b8154bb0a21a0301",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1920,
+        "stop": 1984,
+        "ref": {
+          "path": "reference_arrays/allowed_1920.npz",
+          "npz_sha256": "3f5352546094495b74faaa74bc5bc2f39f22f2ba9a2b7dbf760094f4be6004bc",
+          "raw_sha256": "901d04a1fe84164054a34c4d863673ffe7ffffb6598564e4c8475388659c1a4b",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 1984,
+        "stop": 2048,
+        "ref": {
+          "path": "reference_arrays/allowed_1984.npz",
+          "npz_sha256": "e43a1c6826cd307e9e7ad9cab85ec20e76eb6df968cf0fe4ae5375388997721c",
+          "raw_sha256": "2a474790f495a8d1fa57a1a5e7745b7c2332633f70d3bc43768b2c9331ee537b",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2048,
+        "stop": 2112,
+        "ref": {
+          "path": "reference_arrays/allowed_2048.npz",
+          "npz_sha256": "cd45c809b1f7f087c491c955cbe0476653167b8fb226a6c22899f6ce61ef5d67",
+          "raw_sha256": "faf7360a2cfa5a11ad267bdf6ee2930e5a072294d8ab2fe79f097ce957df5b6f",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2112,
+        "stop": 2176,
+        "ref": {
+          "path": "reference_arrays/allowed_2112.npz",
+          "npz_sha256": "5f547c2873ea6a3ef0c3e71eb4a0031705fdd24719769ee60c98f19d1d143b77",
+          "raw_sha256": "9f825ae7e41f34dbbb5b218e5a7f768b2d88c383e488a0b8e3b37a92e9a44816",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2176,
+        "stop": 2240,
+        "ref": {
+          "path": "reference_arrays/allowed_2176.npz",
+          "npz_sha256": "c11dd7416431a43060fc7e8422be32312e55e196c41eb0a5e3c766b1be535586",
+          "raw_sha256": "e873b7abb11790da4f1b063ca676bd677038f6c71bcfb7d9b70dc25b696d49c7",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2240,
+        "stop": 2304,
+        "ref": {
+          "path": "reference_arrays/allowed_2240.npz",
+          "npz_sha256": "ab5be156c326b40a93540bd29345d1bca10daa587956aac2a00123f4f1ba0c65",
+          "raw_sha256": "20fcd22b8acf3b2b3e09a66e0dfccc471f288659138f2a330d389b018ec10e5e",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2304,
+        "stop": 2368,
+        "ref": {
+          "path": "reference_arrays/allowed_2304.npz",
+          "npz_sha256": "7a1dfd08e1037bc2acedd75815725c6f9f7cd346bdd5b84f68a1c5b1d0662b65",
+          "raw_sha256": "f1461263fd0104caad47a5d12af26fb5fea13814df60b40b0c7f6e29a95b3f24",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2368,
+        "stop": 2432,
+        "ref": {
+          "path": "reference_arrays/allowed_2368.npz",
+          "npz_sha256": "b19d79a41d8f93d936eea69a45cfd897666470d2acac626ad541d75e99519f5b",
+          "raw_sha256": "892d9c9091b696dfb0eebe899fae77b1e493191a4fff3e8d1720584974c4e215",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2432,
+        "stop": 2496,
+        "ref": {
+          "path": "reference_arrays/allowed_2432.npz",
+          "npz_sha256": "62a04cf5dcc79612a0a82c1a2714de5022c98f4e3672de1e58214eb1310e9e26",
+          "raw_sha256": "9e1dc445416a8f2bbb1da8a85edbe8c5034d7809ce600413fdb5890250ad6653",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2496,
+        "stop": 2560,
+        "ref": {
+          "path": "reference_arrays/allowed_2496.npz",
+          "npz_sha256": "7f1864dadb7213b5e8955a4cdbc46fbb805a580b42fead517bb58909ffd00fbe",
+          "raw_sha256": "b75568eeacb07006a06e255849b7cbbda902c15b62afa4b512a4173a4acb8050",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2560,
+        "stop": 2624,
+        "ref": {
+          "path": "reference_arrays/allowed_2560.npz",
+          "npz_sha256": "64290ca6b53fc2aa8af8a704f54142d9d0333c0d73505b7f690141fd842751ad",
+          "raw_sha256": "421312aca7b789038468733982be1cc78c6d4f52bed43cded8c46c7f2539e7b5",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2624,
+        "stop": 2688,
+        "ref": {
+          "path": "reference_arrays/allowed_2624.npz",
+          "npz_sha256": "5315093e94e76543c94e080a47b93dd6f9c6d215d2a66b0d0224471e48b42177",
+          "raw_sha256": "800316bc81b7dabe6897e086cf143ee2166675a52ae412ebedc0c85564f421fe",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2688,
+        "stop": 2752,
+        "ref": {
+          "path": "reference_arrays/allowed_2688.npz",
+          "npz_sha256": "65897d5ec3f0b9c6c1254422bf3deac49c47292da85b5de7eb52cb9ca25fedc4",
+          "raw_sha256": "98e1994b7f066ddae5847721c0eaf9430825b94fe0fd737cb8fb920bd364603d",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2752,
+        "stop": 2816,
+        "ref": {
+          "path": "reference_arrays/allowed_2752.npz",
+          "npz_sha256": "2878cd9d068edc1fa84bbbd6a398b872ed4397cf1388f3adb792cefb6a45f059",
+          "raw_sha256": "6154a61171d5fac2ac9d02ea7e522867507ae335e42ff04d6386abdf566bc7e7",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2816,
+        "stop": 2880,
+        "ref": {
+          "path": "reference_arrays/allowed_2816.npz",
+          "npz_sha256": "da96a0f392f42417ab699f87fd383140db8ff13d1cbaa232e379ab11a9a8b758",
+          "raw_sha256": "ef076a27e3637cc5c470efd88d9191b8b613ed30451cf380676d26e8f72c4f93",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2880,
+        "stop": 2944,
+        "ref": {
+          "path": "reference_arrays/allowed_2880.npz",
+          "npz_sha256": "88afb6175289866baca904400c8176dfefe2a70dbef701ed9fb6c371b835d34b",
+          "raw_sha256": "0e33feaae0d805b2a3ecd45ae00b653b4086ed6e4dfa59f4543ebad23343ba14",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 2944,
+        "stop": 3008,
+        "ref": {
+          "path": "reference_arrays/allowed_2944.npz",
+          "npz_sha256": "7a0cdf6e6eef53952e7f2f2743de5cb98f80e1ac3ff0d7c9f18d80040d90bb7d",
+          "raw_sha256": "b52d2616ae304db6c43f27a4f00a1244741f681b3bebc9ae763173fc1729ed65",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3008,
+        "stop": 3072,
+        "ref": {
+          "path": "reference_arrays/allowed_3008.npz",
+          "npz_sha256": "97d23288db09374609e60377e94df2f7e2e6c4ef1e1fb6d7ff8c97cc1fd376b7",
+          "raw_sha256": "e91826565ea7f1df83caa197ed3ef8671ca0677a4de8eb425a75a2dc8e8cc058",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3072,
+        "stop": 3136,
+        "ref": {
+          "path": "reference_arrays/allowed_3072.npz",
+          "npz_sha256": "c0c84af5a4a788b78ba8f9c7329483ad63b916ce30a7c6103c97f7c2d5e45d65",
+          "raw_sha256": "74bd4ccec4ce5ba9531099accecf49ed439540f217925296c092eb1a361ed77a",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3136,
+        "stop": 3200,
+        "ref": {
+          "path": "reference_arrays/allowed_3136.npz",
+          "npz_sha256": "b5f0bc8c36d8e757c8b77c26489a583d554d4c4f29ef564ccdd921feff792c3c",
+          "raw_sha256": "34e8a2bb051f72968d5ab7e45ffb930a3e7b7e855f6a1effb3150a0b20374df2",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3200,
+        "stop": 3264,
+        "ref": {
+          "path": "reference_arrays/allowed_3200.npz",
+          "npz_sha256": "10e944fea29d28cb23862141232caa48d727b28630af208cc4b04d3cc30b4651",
+          "raw_sha256": "099642be97a20e9715ff213186c315b886f60e8c92f604f6e9d0fc410d75aea1",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3264,
+        "stop": 3328,
+        "ref": {
+          "path": "reference_arrays/allowed_3264.npz",
+          "npz_sha256": "489cdd1ff7e29002f8e9405fbde711de65f9270d99a45cd0afa91ebf56e0cd31",
+          "raw_sha256": "dfd9cae85169d3575b3616599c8f085a1de61b5465a80bf09e8d7744b582c733",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3328,
+        "stop": 3392,
+        "ref": {
+          "path": "reference_arrays/allowed_3328.npz",
+          "npz_sha256": "c00597ae520e8ff9c37a5c28e16e37544fcbd166524fe3ffe470054dff791b63",
+          "raw_sha256": "8faf5e790b1c1a4505eeb265956636ab9602cc34743501dc2a42c749dac18940",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3392,
+        "stop": 3456,
+        "ref": {
+          "path": "reference_arrays/allowed_3392.npz",
+          "npz_sha256": "387b19ee5d213f06d4619574485d39310051cd37fd083db69ae7d6a5e27bb9f7",
+          "raw_sha256": "698366237257561d3249d5a2296172b1c6d7a9165550225eb2986953a4c4942f",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3456,
+        "stop": 3520,
+        "ref": {
+          "path": "reference_arrays/allowed_3456.npz",
+          "npz_sha256": "3524426452e8b022535dedfb3621c0dc636b63c12cbe8a352fd71bdb1d175b6a",
+          "raw_sha256": "7ec1fec8a8e5d39cb199c5863f935e5cf54498fd00b4b843f62537b7df5590c8",
+          "shape": [
+            64,
+            576
+          ]
+        }
+      },
+      {
+        "start": 3520,
+        "stop": 3555,
+        "ref": {
+          "path": "reference_arrays/allowed_3520.npz",
+          "npz_sha256": "c466948e22081c6073c30dc1a67ee73825f0e4e9aa28598c6927e225f19ea654",
+          "raw_sha256": "c441129163e14f70e95f128652ea55f16d20529e21c85401440243823a4c85bd",
+          "shape": [
+            35,
+            576
+          ]
+        }
+      }
+    ]
+  },
+  "retained_solve": "Cholesky",
+  "new_natural_eigenvalues": [
+    520.9120220601735,
+    572.8531192188444,
+    2523.905682810645,
+    2664.0705721647596,
+    3842.884943967964,
+    3842.884953215768,
+    3845.676751158385,
+    3845.869855818048,
+    5351.226061403351,
+    5351.226068198766,
+    5352.679278176168,
+    5352.713160488236,
+    5431.392745984583,
+    5431.3927503916875,
+    5442.709038478529,
+    5442.709047046716,
+    5898.957555624365,
+    5898.95763296855,
+    5916.796732727536,
+    5916.994814060334,
+    6237.172690452472,
+    6237.1727038187155,
+    6238.854315547442,
+    6238.854345883138,
+    6485.2361582679905,
+    6485.23689328066,
+    6515.988036115104,
+    6515.9882532218135,
+    6522.637436321859,
+    6522.637510514893,
+    6678.146176372811,
+    6679.034482102288,
+    6722.45582287726,
+    6722.456142363443,
+    7013.068922551958,
+    7013.069545492319,
+    7195.46836232692,
+    7195.468415618986,
+    7220.686609936852,
+    7220.68669202219,
+    7493.691099751148,
+    7496.25411673628,
+    7676.463181273739,
+    7676.463371916344,
+    7703.733481008806,
+    7704.107598210005,
+    7985.223349213004,
+    7985.223550581912,
+    8111.182988903685,
+    8111.183144337485,
+    8256.190244712046,
+    8256.190581204643,
+    8586.468967499588,
+    8588.430904604678,
+    8678.451659560837,
+    8678.45172535993,
+    9254.23921194055,
+    9254.239294270028,
+    9322.637888299965,
+    9322.644470592802,
+    9717.080585082576,
+    9717.0805861161,
+    9727.249628032612,
+    9727.260468604525,
+    9768.868719735821,
+    9768.875506157088,
+    9828.322046469055,
+    9828.322112424154,
+    9980.230364243134,
+    9981.74554054552,
+    10028.432476398828,
+    10028.43520439108,
+    10371.249017346034,
+    10371.253074704915,
+    10585.82131847919,
+    10585.821884989735,
+    10718.39386249956,
+    10718.393941104776,
+    10721.659584536339,
+    10721.673285260485,
+    10780.350631790934,
+    10780.352799717759,
+    10780.657660100607,
+    10780.658042148367,
+    10867.965001184728,
+    10867.96545153045,
+    11162.525379100854,
+    11162.527242539514,
+    11350.865770867542,
+    11350.8671734398,
+    11367.473277952242,
+    11367.495566225552,
+    11452.248540614548,
+    11452.249575921649,
+    11767.812643179206,
+    11767.850699329292,
+    11880.319455819626,
+    11880.321516487003,
+    12020.041788828043,
+    12021.901775862922,
+    12042.193230081684,
+    12042.19409661486,
+    12188.647213590384,
+    12188.65458658508,
+    12516.283640267782,
+    12516.285293172785,
+    12975.993928570359,
+    12975.997194559115,
+    13010.708797714975,
+    13010.712175228107,
+    13419.580453493225,
+    13419.581223579075,
+    13722.025699465177,
+    13724.236001488342,
+    14045.290977518247,
+    14045.29359865702,
+    14433.485059901233,
+    14433.485412722526,
+    14455.196216311668,
+    14459.579707349865,
+    14696.46199608155,
+    14696.467079888514,
+    15162.152944939273,
+    15162.157713282511,
+    15702.767178741495,
+    15702.767625190547,
+    15768.660961161057,
+    15768.663121661497,
+    16022.101085950264,
+    16027.04301067183,
+    16291.77759108527,
+    16291.783065892054,
+    17932.92993486207,
+    17932.937839499034,
+    17977.965475828314,
+    17977.97063457541,
+    18124.452578310553,
+    18124.452600330525,
+    19603.173998732076,
+    19603.174000473176,
+    19620.28761269337,
+    19620.608258757136,
+    20459.446209211932,
+    20461.36601229569,
+    20695.08351167163,
+    20695.09137334124,
+    22527.357434568316,
+    22527.36926225015,
+    22722.608591738714,
+    22722.62124880332,
+    24168.02765377062,
+    24168.02787772423,
+    25119.82862246567,
+    25121.29329487159,
+    27439.277025534902,
+    27439.286059835358,
+    28823.018450884654,
+    28823.028707877518,
+    33935.56181718685,
+    33936.255148304255,
+    44534.63307341175,
+    45309.733057104655,
+    45309.738121672046,
+    56146.92199854137,
+    56154.80162059555,
+    60931.042356693215,
+    60932.64824800492,
+    62332.850213091384,
+    62332.85048811394,
+    72281.90747389682,
+    73873.34965165373,
+    73873.36280082587,
+    79651.76753956235,
+    79651.78109693245,
+    89014.3597583932,
+    89014.37328659701,
+    89689.78495220562,
+    89689.79455733462,
+    94241.94688793067,
+    98966.51792248739,
+    99026.93643835832,
+    99026.9367179045,
+    99557.71172242767,
+    99873.10492129672,
+    101577.54871500436,
+    101577.5530595228,
+    102005.5665492971,
+    102005.57119298853,
+    102649.27418137707,
+    111732.4348711267,
+    111823.64809239833,
+    114087.13516550338,
+    114087.19005586857,
+    114877.31590542583,
+    114877.39787998195,
+    115320.04415767897,
+    115456.25328169308,
+    115456.25328795835,
+    116011.65633057478,
+    120333.7055069427,
+    120333.72725147237,
+    120881.77527541453,
+    120881.80877185769,
+    122077.50398403921,
+    122077.50420054352,
+    122620.87967920765,
+    122839.18942126803,
+    126394.3526725998,
+    126792.51997275051,
+    129181.65744650818,
+    129181.66663072321,
+    129625.29165363435,
+    129625.37017211996,
+    130045.94432073341,
+    130311.92741999014,
+    131422.7784362591,
+    131422.78128029092,
+    132378.8836154211,
+    132378.9049799835,
+    132617.83387388525,
+    132617.8349895745,
+    132652.9820393165,
+    132709.54188242566,
+    132709.5439442124,
+    133131.0618290129,
+    136051.61162882115,
+    136834.90668013552,
+    139352.6327174415,
+    139352.64298022847,
+    140934.40605544444,
+    140934.5464620727,
+    142916.90925189093,
+    142916.97288612975,
+    143491.72792387454,
+    143491.7296633634,
+    145539.93545428617,
+    146124.53132596877,
+    146713.92691715836,
+    146713.93273683783,
+    150654.86796352395,
+    151310.83518421213,
+    151310.85718956107,
+    151680.8280571421,
+    151813.67942214684,
+    151813.68421518625,
+    152758.87116703202,
+    152783.08115966368,
+    153183.1907470546,
+    153183.19122314863,
+    153867.88580827575,
+    153867.90540053762,
+    154558.23101385316,
+    154558.23155010113,
+    157924.83467783793,
+    158121.63408347845,
+    158661.68571499636,
+    158661.7983892795,
+    159467.0257801963,
+    159467.02578075795,
+    161838.01697999393,
+    161838.0274037091,
+    163070.17133684194,
+    163070.1988652412,
+    163234.307307778,
+    163234.30871203128,
+    167714.6553145204,
+    168728.94315349794,
+    170388.50573213375,
+    170388.51603664886,
+    171034.65041801092,
+    171034.65050823588,
+    172596.86139088034,
+    172596.9167685785,
+    177114.96478020446,
+    177114.97202791745,
+    178167.5617213491,
+    178167.56795824485,
+    179748.04703483553,
+    179748.0573495816,
+    179787.0542053104,
+    179852.87001983798,
+    186013.18501493125,
+    187078.31836859795,
+    187078.31860046316,
+    188028.97378486645,
+    189490.63644146558,
+    189490.64241866296,
+    190228.42602785322,
+    191148.43617963445,
+    191148.53914541943,
+    194356.08184558057,
+    194375.95909069435,
+    198396.4037910901,
+    198396.408491414,
+    199604.630462557,
+    199604.64482505235,
+    207979.14725140756,
+    207979.16541128873,
+    209186.55432449494,
+    209220.8092577465,
+    210520.68911127772,
+    210520.69637858646,
+    220655.85717931585,
+    220655.85990737902,
+    221455.19750564592,
+    221455.209582272,
+    222819.99479097448,
+    222819.99509067435,
+    229197.65458309161,
+    229197.72518360152,
+    231921.6866065474,
+    231938.96496095558,
+    233561.61305871044,
+    233561.62086767273,
+    238790.9205136006,
+    238790.92161128463,
+    238810.95733137868,
+    238810.957425345,
+    243827.3294467904,
+    244037.5255497008,
+    245398.1981786994,
+    245398.20461349783,
+    245499.65803705595,
+    245499.66003927626,
+    250346.10449090277,
+    250346.2113396823,
+    250934.51718891916,
+    250934.51917491452,
+    252358.92582319453,
+    252359.0888392718,
+    254110.42452973643,
+    255654.19956394008,
+    255654.20167239953,
+    256009.11506689465,
+    258415.17865237987,
+    258415.18913382755,
+    258766.73923874856,
+    258774.67670947037,
+    258774.78001607358,
+    258780.4911428574,
+    266728.1854590156,
+    266728.197454348,
+    271159.8879298563,
+    271159.9126947809,
+    271958.7639789593,
+    271958.7653588904,
+    275147.293904107,
+    275147.3302021712,
+    276257.786178307,
+    276257.8240447715,
+    281880.66362972435,
+    281880.68600901257,
+    284195.92408462573,
+    284226.21814485535,
+    284798.5433837041,
+    284798.5561194995,
+    286219.49297017563,
+    286219.49331631605,
+    290960.01591605315,
+    290960.06223352504,
+    295551.19377126166,
+    295551.1939103971,
+    297321.27157744736,
+    297321.27459302946,
+    297604.45120366063,
+    300578.4894976162,
+    300578.49861749244,
+    301466.01371862506,
+    301466.0377269898,
+    302255.48766639706,
+    306350.0405909192,
+    306357.2728289323,
+    311858.11844140524,
+    311858.1188631606,
+    312174.8616110803,
+    312174.8775422109,
+    316809.8340681598,
+    316828.17174840067,
+    323784.7845928038,
+    323784.8135314667,
+    324192.4621284331,
+    324192.46246832225,
+    324332.10102515784,
+    324332.10426220257,
+    327298.57368143974,
+    327298.5750482153,
+    328105.0350883847,
+    328105.04513855773,
+    332505.3049092692,
+    332507.0522367307,
+    332734.14080390986,
+    332734.1644662077,
+    339357.23292142816,
+    339357.2350283933,
+    339582.19176776207,
+    339582.2140436465,
+    345123.37105929846,
+    345123.3860466912,
+    347263.1318624378,
+    347263.17018714326,
+    350208.61710863194,
+    350208.61735915823,
+    350364.94500991644,
+    353911.7425065214,
+    353911.7480133385,
+    355166.2997091582,
+    362204.3839993733,
+    362204.38515975483,
+    368150.18524442974,
+    368150.1865094095,
+    373954.6967208554,
+    373954.7850974776,
+    381679.271846057,
+    381679.289279538,
+    383689.1701921371,
+    383689.1732489379,
+    387896.3327442485,
+    387896.3717092899,
+    396779.3123337508,
+    396779.316905661,
+    397915.49649286445,
+    397915.49864048744,
+    398330.57038318325,
+    398360.5067350697,
+    410034.98118958337,
+    413573.0001349666,
+    413573.00068605563,
+    414119.006563335,
+    417806.0359409685,
+    417806.1056446945,
+    428380.22937691875,
+    428380.30762245256,
+    432249.164714651,
+    432249.28965347883,
+    434211.9849699329,
+    434211.9860498597,
+    437197.5517032324,
+    437197.5992810077,
+    445067.1297925327,
+    445169.5499387457,
+    446377.2674376141,
+    446377.2684182798,
+    447368.19695643784,
+    447373.24398679147,
+    447701.64967533236,
+    447701.6971384805,
+    458834.1732901156,
+    458834.8555737084,
+    466491.7920751744,
+    466491.7921950364,
+    471056.10025592,
+    471056.1004798807,
+    473916.5810299147,
+    475276.2626315216,
+    475276.4071649698,
+    475757.8346395422,
+    475757.84625221475,
+    477068.5383428041,
+    484555.9501604329,
+    484556.0482535095,
+    497373.35236373224,
+    497373.711653006,
+    500322.5954729554,
+    500322.6588384767,
+    500446.59036255843,
+    500653.09157866205,
+    511463.428085559,
+    511463.48801054526,
+    523349.08953709604,
+    523349.11564022437,
+    523767.10152920487,
+    523767.109302291,
+    540522.074870322,
+    540522.2033412128,
+    541354.5149987015,
+    542213.4237107256,
+    542213.5325079643,
+    543491.6585217803,
+    545437.0934985038,
+    545437.1639237446,
+    550681.6553865182,
+    550681.8190027421,
+    563571.7037650693,
+    563861.9334586915,
+    575513.5666015517,
+    575513.5666100056,
+    578089.1614686849,
+    578089.2177476161,
+    580461.2842973239,
+    580461.3421686139,
+    603518.3686639481,
+    603518.5089082044,
+    611882.8441302411,
+    611882.9591504157,
+    612166.3295085405,
+    613381.7763594729,
+    629035.5893424407,
+    629035.5937265592,
+    632759.7944341399,
+    633038.1055457327,
+    645108.2339434394,
+    645108.3047808558,
+    654707.4013422437,
+    654707.4491946005,
+    673362.4699264248,
+    673362.5912646413,
+    679697.2974335426,
+    679697.3777586869,
+    684987.8521575708,
+    685568.5216641625,
+    685568.5235033982,
+    685654.0930663202,
+    707393.2619564473,
+    707609.4215825635,
+    716142.9458565047,
+    716143.0155272563,
+    721749.6546087166,
+    721749.6566897349,
+    724700.4520681333,
+    724700.4898484959,
+    748700.4045853894,
+    748700.5031067849,
+    753950.5100254675,
+    753950.5730224227,
+    762968.0614891506,
+    763242.5602219161,
+    786924.9675057027,
+    787068.3586681449,
+    793277.6094746282,
+    793277.6717519304,
+    811948.9767008834,
+    811949.0084231211,
+    830146.3856898434,
+    830146.4495320889,
+    833862.2742782887,
+    833862.3236427882,
+    836463.481762554,
+    836563.8379592153,
+    866619.1617443892,
+    866674.8774710333,
+    875949.8683049896,
+    875949.9148195622,
+    887516.2426743588,
+    887516.2456295863,
+    906573.5072725401,
+    906573.5741509822,
+    916482.9435106661,
+    916482.9814153257,
+    929053.3524719491,
+    929056.3289984487,
+    942399.2905427042,
+    942407.9870506026,
+    957669.5884415666,
+    957669.6180641102,
+    967296.9889825201,
+    967297.0006123773,
+    994000.5830042197,
+    994000.6003000077,
+    1001227.1754181257,
+    1001227.1841038278,
+    1017678.0084404661,
+    1017678.0093081103,
+    1018412.3443280869,
+    1018413.2039756053,
+    1053178.5049183173,
+    1053178.5088910465,
+    1070417.5716679748,
+    1070417.572747149,
+    1081479.4507460282,
+    1081479.4520483324,
+    1109707.2242732313,
+    1109708.966183361,
+    1132562.2073279775,
+    1132562.2074030202,
+    1162983.495429678,
+    1162983.4961650486
+  ],
+  "denominator_floor": 1.1629834961650487e-07,
+  "H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88",
+  "W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+  "constraint_inf": 1.78742064624116e-15,
+  "independent_actions": [
+    7.472574113022519e-16,
+    6.990310697255865e-16
+  ],
+  "old_coordinates": 2979,
+  "new_coordinates": 3555,
+  "old_allowed": 2972,
+  "new_allowed": 3548,
+  "literal_old_columns": true
+}
