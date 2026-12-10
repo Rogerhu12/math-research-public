@@ -1,0 +1,8 @@
+{
+  "source_commit": "22729436190d5c9b87d9d34cc3270e1a262ab3f4",
+  "retained_current_manifest": "results/runs/48608058666/extension-1-H080-sync657-measure-the-48-plus-13-SHELL-update-scales/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2938,
+  "tracked_directory_before_bytes": 199124164,
+  "registry_sha256": "c4fabdff457df81dd9da70fb31edaa240d8d5be2fc98c0993375967edc735ad2"
+}
