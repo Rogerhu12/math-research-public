@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：977ff37708887cdeac940b63a235618a036ea86f。
+最近读过 README 的提交：437e7d12b6a16060dfd43b7f346c8f605da45de1。
 
 ## 近期已证明
+
+- **R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction**（已证明）：[完整证明](results/R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction.md)。非立方且 K≠Q(√−3) 的温和 e=4 障碍改用原三分划表示，借同一双二次射影提升重配，两诱导行列式抵消。逐个 9p 偶中心超尖系统迫正号中心零，拆分后各因子也正；有极点还得共同的不可约权标族。
 
 - **R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole**（已证明）：[完整证明](results/R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole.md)。真极点的三项权投影在每个指定的三次特征下都非零。非立方原 J 的全部 9p 双奇中心形式共有同一正号零权，包括野核相同；只余温和 e=4 且三旋量局部不可约一支。
 
@@ -26,10 +28,8 @@
 
 - **R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form**（已证明）：[完整证明](results/R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form.md)。若原曲线在 3 和 p 均可二扭到好约化，则每个 9p 层、特征 αχ₋₃（α 奇且阶>2）的新形式，均有原 p 与 3 挠点给出的正号三重积中心零。在同一原 p 射影分域上，指定限制的中心零阶至少四，任意分母。
 
-- **R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place**（已证明）：[完整证明](results/R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place.md)。原接触处检出的同一个代数系数对数分量在每个辅助位都非零，含非实 Hecke 域、非有理 Artin 投影。每个指定系统可固定一个分量，给每处局地化非零的有限 Kummer 类。
-
 ## 当前缺口和工作文件
 
-在温和 e=4 负号支改用双偶中心与原三分划表示，并保持在同一曲线、同一权标上；整点仍要控制消掉野惯性的投影。
+把分裂三分划处的偶中心法延展到其他原低标，优先排除有理立方且 K=K₃ 的自动零及整点同野核余支；再控指定实际系统的中心零阶。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

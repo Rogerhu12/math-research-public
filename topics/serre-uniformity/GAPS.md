@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction**（已证明）：[完整证明](results/R2119-the-even-resolvent-and-positive-zeros-through-the-tame-order-four-obstruction.md)。非立方且 K≠Q(√−3) 的温和 e=4 障碍改用原三分划表示，借同一双二次射影提升重配，两诱导行列式抵消。逐个 9p 偶中心超尖系统迫正号中心零，拆分后各因子也正；有极点还得共同的不可约权标族。
+
 **R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole**（已证明）：[完整证明](results/R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole.md)。真极点的三项权投影在每个指定的三次特征下都非零。非立方原 J 的全部 9p 双奇中心形式共有同一正号零权，包括野核相同；只余温和 e=4 且三旋量局部不可约一支。
 
 **R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types**（已证明）：[完整证明](results/R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types.md)。非立方原 J 的每个 9p 双奇中心系统均迫不可约四维 Artin 扭中心零。唯一可能负号在 3：两侧温和不可约，或都狂分歧且野惯性核相同；其余情形均为正号且阶至少二。
