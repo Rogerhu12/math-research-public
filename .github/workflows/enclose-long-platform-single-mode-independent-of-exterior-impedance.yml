@@ -1,8 +1,8 @@
-name: Fill the complete elliptic polar caps from two true equal physical lengths and the entire rim second jet
+name: Roll the true elliptic meridians and restore all normal radii on the complete positive exit
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-complete-reflected-strong-elliptic-waists-from-common-length-actual-axis-curves.json
+      - topics/visible-flex-new-mechanism/computations/20261210-single-rolling-caps-with-the-physical-two-axis-generators-and-full-terminal-radii.json
 permissions:
   contents: read
   actions: read
@@ -14,8 +14,9 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-complete-reflected-strong-elliptic-waists-from-common-length-actual-axis-curves.json
+            /topics/visible-flex-new-mechanism/computations/20261210-single-rolling-caps-with-the-physical-two-axis-generators-and-full-terminal-radii.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -27,9 +28,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py topics/visible-flex-new-mechanism/computations/20261210-complete-reflected-strong-elliptic-waists-from-common-length-actual-axis-curves.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py topics/visible-flex-new-mechanism/computations/20261210-single-rolling-caps-with-the-physical-two-axis-generators-and-full-terminal-radii.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: complete-elliptic-caps-with-equal-meridian-lengths-and-matched-rims
+          name: rolling-elliptic-caps-with-the-complete-terminal-radii
           path: report/
