@@ -57,3 +57,29 @@ the outward calculation encloses $.207808\,\|S\|_{\rm op}$ in $[1.03703676591511
 The code reconstructs each exact Hermite jet and each clamped polynomial B-spline from the native numbers, with rational knot recurrences for the latter. It propagates the full arclength brackets through both initial and blended angular jets, including the initial horizontal scale. In the normalized frame with $u_y^{\rm frame}=dy/d\ell$, $v=dr/d\ell$ and $D=y^6+(1-y^4)m^2$, the identities $u_y^{\rm frame}=r/(2\sqrt D)$ and $v^2-1=-r^2m^2/D$ remove the pole division for the first angular mode. For the higher horizontal modes the true Hermite endpoint value is zero and backward polynomial division encloses the remaining $f/r$. Both second forms and all three relative Gram entries are computed in the same world coordinates and enclosed by outward $2\times2$ Cholesky congruences.
 
 Run `48443993860`, job `148802712873`, artifact `16353336636`, 1801 bytes, ZIP SHA-256 `c3d5ba118f519c30a3447e1eb114319f5c05977d544af982dd63c2a3dabdad75`. These witnesses retire the specific 27-step cap. Run `48443226251` continues from its saved coefficients using the actual extrema as physical directions.
+
+## A complete positive tube at time 0.15
+
+Keep the exact same prescribed waist and all of its boundary jets. Multiply only the 27th interior coefficient vector by $9/16$, leaving the C² matching at the cylinder and the pole conditions intact. The new field has SHA-256 `3eda42c19b4d09806f76c51734c09ee8d67272e0bc906ee24402c31175bfe8e6`. Run `48444523432`, job `148804572515`, artifact `16352813502`, ZIP SHA-256 `6828bfff0f8d4a4230009d5a7d963bdcc8fe57407e031c64586795d77c299a5b` restored the source 27th field and tested 16 clamped interior amplitudes without changing the waist. The selected physical cap had refined focal ratio $.93840112$ and independent relative Gram peak $.125101424$.
+
+The subsequent whole-domain enclosure partitioned the cap at all original Hermite and soft-spline seams and covered every angular quadrant. Run `48444929574` used eight disjoint radial parts. In total **1,136,498 continuous material rectangles passed, with zero unresolved**. On the full upper cap,
+$$
+ .207808\max_i|\kappa_i|\le .999984492949443,\quad
+ F\cdot N\ge .466336130607595,\quad
+ \|g_*^{-1/2}(G-g_*)g_*^{-1/2}\|_{\rm op}
+ \le .159999682371248 .
+$$
+Reflection gives the same bounds on the lower cap. On the waist, the cylinder metric equals $g_*$, its curvature radius is above $.22499$ after the horizontal scale, and the positive support exceeds $.6$ from the original support and the terminal disk summand. The centered radial projection of $F+sN$ is a positive local diffeomorphism whenever $|s|<.20781122$: the focal bound gives immersion and the positive support gives the Jacobian sign. A local diffeomorphism from the closed connected sphere onto the sphere is a one-sheeted covering. Its radial function along each fixed ray is strictly increasing in $s$, since the velocity of the parallel surface in its positive normal direction is one. This proves embedding and whole two-sided reach at least **$.20781122$**, greater than $D_0/10$. The previous diameter bound times the new horizontal scaling and the sharpened actual perimeter gives $D_0<2.078080000034$.
+
+The geometric and Gram bounds refer to this single physical field at $t=.15$. Its fixed waist material witness at this time gives only $.15\cdot .6371422447$; the macroscopic endpoint argument concerns $t=1$. The fixed metric discrepancy still requires substantial reduction.
+
+| Part | Accepted rectangles | Job | Artifact | ZIP SHA-256 |
+|---:|---:|---:|---:|---|
+| 0 | 67584 | 148805951644 | 16352624903 | `ecb672aff05a9d3a7387ed9e52ec7f6d268dc9057d0df457034451680d50a01c` |
+| 1 | 67584 | 148805951598 | 16353152902 | `a8a51c72a58313b4f67955d3c257a544bdcda45c4560359f57e739eb63785410` |
+| 2 | 67584 | 148805951091 | 16354260705 | `3a5b5661a0f1cc4f51e2cfe8f14501e255e036327313383c5669ec9b2bfe215c` |
+| 3 | 80340 | 148805951573 | 16353117892 | `b0ba546d52387f966216027b16115c2feb2980d11fe2a291b952fd477b93262b` |
+| 4 | 133726 | 148805951665 | 16354575504 | `002ad5b6a8e11da6d9137dcb0c8d02b12e4fd4bb816aeb304444d165c189bc3f` |
+| 5 | 173932 | 148805951625 | 16353873143 | `a9ab7da67c95f083d67259108e760acced920c38d518549f7d737bd816499238` |
+| 6 | 177452 | 148805951714 | 16353961203 | `710319c4bd8a5f129352447d356b5d7d42541d2c08e9020c3091caec8c630376` |
+| 7 | 368296 | 148805951692 | 16354440899 | `d2c049569d98f3e37ea52ab4d37a7fa5c8e53149292f88fe5c342119070914bb` |
