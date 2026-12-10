@@ -160,3 +160,5 @@
 - [The whole transverse Beta rim, complete geometric caps and thick moving-seat sphere](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md).
 
 - [首末奇支撑的十二个真实候选与直径保持](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)。48527411227存全部整系数字段，1/8与1/16降独网谱但扩大径焦筛未过；正则奇支撑保双法弦，逐模范数≤1/d。
+
+- [给定物理投影方向时的尖逐点谱余量](results/R940-a-mark-clear-projected-world-shear-moves-a-torus-parabolic-curve-by-an-exact-affine-curvature-numerator.md)。消去两横向剪切列，给出整物共同轴的三组二次必要式，并保同投影高度共享同一导数。

@@ -18,3 +18,25 @@ The source forms disjoint intervals missing outward enclosures of the projection
 At a fixed site write the underlying six spatial jets as $Y(s)=sY_{\rm raw}+Y_{\rm add}$, with the actual area scale in an existing interval about the nominal value 1. The source independently reconstructs the additive position and jets. If the slope at the nominal position is used for an affine trial tangent, the omitted term in direction $\xi$ has norm bounded by $\kappa\,|d\Phi_{\rm trial}(\xi)|$, where $\kappa=L\sup|s-1||v\cdot F_{\rm raw}|$. Indeed its scalar factor is the slope difference times $v\cdot dF(\xi)$, and the shear preserves the $v$ component. Thus the squared form is bounded below and above by $\max(0,1-\kappa)^2$ and $(1+\kappa)^2$ times that trial form. This propagates the old area-scalar spectral intervals to the nonlinear physical change at the evaluated sites.
 
 The implementation compares the signed curvature, recovered normals, ordinary chord and inverse against direct physical six-jet evaluations. A finite difference of a fixed true curvature ray checks the focal gradient. It computes the whole independent metric and four geometry costs for every gain satisfying the working metric, actual harmonic response and two endpoint bounds. This source defines a candidate family and a numerical solver. It does not assert the existence of a qualifying candidate without a returned physical archive.
+
+## Two transverse controls and an exact lower bound for a prescribed projection
+
+For a unit vector $v$, use the physical map $x\mapsto x+b(v\cdot x)$ with $b(z)\in v^\perp$. Its inverse subtracts $b$ at the unchanged projected coordinate. Fix a site, its current world differential $T$, and one positive comparison metric $g$. Set $p=v\cdot X$. If $dp\ne0$, choose $g$-orthonormal material vectors $u,w$ with $dp(u)=0$ and $dp(w)=|dp|_g$. In the new physical differential the first column is $Tu$, perpendicular to $v$. The second column has prescribed $v$-component $|dp|_g$ and arbitrary horizontal part at that one site. The relative spectral error there is at least
+$$
+\max\{\left|\,|Tu|^2-1\right|,\ |dp|_g^2-1,\ 0\}.
+$$
+Choose the horizontal part orthogonal to $Tu$, with length $\sqrt{(1-|dp|_g^2)_+}$. The new normalized Gram is diagonal with entries $|Tu|^2,\max(1,|dp|_g^2)$, so the bound is attained. If $dp=0$ the differential at that site stays unchanged.
+
+For a candidate tolerance $e$, let $C$ be the matrix with rows $-X_2^T,X_1^T$, so $Cv=(-v\cdot X_2,v\cdot X_1)^T$. The complete test for this single-site lower bound to be at most $e$ when $Cv\ne0$ consists of
+$$
+ v^TC^T\big[(1-e)g-TT^T\big]Cv\le0,\qquad
+ v^TC^T\big[TT^T-(1+e)g\big]Cv\le0,\qquad
+ v^TT^Tg^{-1}Tv\le1+e .
+$$
+Here the two world tangents are rows of $T$. Each inequality is linear in $vv^T$. Replacing $vv^T$ by a positive semidefinite matrix of trace one gives necessary tests for a single projection to work simultaneously across multiple sites. Solving the three inequalities independently with a different axis at every site would drop this condition. Also, a single physical profile must use the same $b'(z)$ at every site with the same value $p=z$.
+
+The physical implementation chooses a rational quaternion frame from actual material sites and times, checks the single-site attaining formula against both eigenvalues, and varies both transverse spline profiles. For $d=(\nabla^2X)\cdot n$, $J=|X_1\times X_2|$ and $m=n-(n\cdot b')v$, the new signed curvature satisfies
+$$
+ |m|^4K'=K+(n\cdot b'')\,dp^T\operatorname{adj}(d)\,dp/J^2 .
+$$
+The two signed ordinary-chord numerators at a foot $x$ use $n\cdot(y-x+b(v\cdot y)-b(v\cdot x)-b'(v\cdot x)\,v\cdot(y-x))$ divided by $|m|$. These formulas use world positions and two spatial derivatives. The chosen finite axis floor is a design diagnostic. Reach, marked periods, initial diameter and both signed motion bounds refer to the entire new physical movie when tested.
