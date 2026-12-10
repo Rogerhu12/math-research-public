@@ -2,7 +2,7 @@
   "case": "compare-H060-8192-geometry-on-all-48-phase-arguments",
   "entry": [
     "scripts/compare_H060_8192_48_angles_in_the_material_frame_4f20805d.py",
-    "21320cd823442b6a5e50c850215715d84ff725917157174b7186719317b6d19c"
+    "9e1188713f71f0efbbeb75d03c54b34342a2ad75ca7bde37f4fdad68597bb1e5"
   ],
   "fixed": {
     "geometry": [

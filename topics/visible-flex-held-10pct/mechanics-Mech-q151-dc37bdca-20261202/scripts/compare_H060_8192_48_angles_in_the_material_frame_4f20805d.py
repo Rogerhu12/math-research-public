@@ -7,6 +7,12 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 import traceback
+import sys
+PROFILE=dict(OPENBLAS_CORETYPE='Zen', OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1',
+             BLIS_NUM_THREADS='1', MKL_NUM_THREADS='1',
+             NPY_DISABLE_CPU_FEATURES='AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR')
+if __name__=='__main__' and any(os.environ.get(k)!=v for k,v in PROFILE.items()):
+    os.execve(sys.executable,[sys.executable,str(Path(__file__).resolve()),*sys.argv[1:]],dict(os.environ,**PROFILE))
 from time import perf_counter
 
 import compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d as probe
@@ -27,8 +33,9 @@ def test_fields(a,p,r,flush):
          'Different geometric operators')
     restore=probe.module(["scripts/restore_registered_historical_reception_sources_page2_4f20805d.py","c1e9434ee0d8ba08aa597c6cf82b2386a68cc6851c4113abea030d3e72a7bee3"])
     dep=["scripts/amplitude_fold_readback_4f20805d.py","4677b818b1ac848779067bbe100c503e9c01e07a6d39eab194692927b020e655"]
-    restore.run(SimpleNamespace(only=[dep[0]],verify_only=False))
-    local(dep)
+    required=[dep]+[["scripts/free_paths_readback_4f20805d.py","1bd6fe39232a4b0110658494a594d26a87f86b57629722df09be3f8f8e486736"],["scripts/contact_readback_4f20805d.py","89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3"]]
+    restore.run(SimpleNamespace(only=[v[0] for v in required],verify_only=False))
+    for item in required:local(item)
     coefficients=probe.module(SPLINE)
     need(p['degrees']==list(np.arange(0.,180.,3.75)),'Different original 48 directions')
     def observed(q,u,alpha,side,tiled,new,previous):
@@ -76,7 +83,7 @@ def run(a):
          p['angular']==[8192] and p['maximum_table_mib']==192,'Different test')
     a.out.mkdir(exist_ok=True,parents=True)
     r=dict(request=ref,entry=p['entry'],run_id=os.environ['GITHUB_RUN_ID'],source=os.environ['GITHUB_SHA'],
-           new_equilibria=0,new_material_integrals=0,complete=False,checks=[],rules=[],
+           numerical_profile=PROFILE,new_equilibria=0,new_material_integrals=0,complete=False,checks=[],rules=[],
            order=['original_with_splines','batched_first','batched_repeat'],
            scope='Comparison on saved source coordinates, not a mesh convergence or production speed claim.')
     def flush():

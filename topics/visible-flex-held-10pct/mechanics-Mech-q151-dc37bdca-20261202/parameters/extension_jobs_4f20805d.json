@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 696,
+  "batch": 697,
   "jobs": [
     {
       "name": "compare-H060-8192-geometry-on-all-48-phase-arguments",
@@ -9,7 +9,7 @@
         "--plan",
         "{task}/parameters/compare_H060_8192_48_angles_in_the_material_frame_4f20805d.json",
         "--plan-sha256",
-        "8cf56e1c928ff67384e973aef940e057054311d8903b60f4043b914994bd82ef",
+        "f3fdaa4d901893f85895c362f8fb4eee5a525d6b2a5aef5a350d2204b39e70c2",
         "--cache",
         "{cache}",
         "--out",
