@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1764（Removing the entire ordinary division orbit from the original tangent digit）**。留数抵消 Fourier 分母，完整普通首位可删除整条新除点轨道，只用固定旧标记与椭圆函数系数。[完整证明](results/R1764-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md)。
+
 - **R1763（The Frobenius trace polynomials and the first Witt coefficient of the ordinary division kernel）**。真实除法多项式内点由固定 Frobenius 迹多项式给出，端点保留有限相位，并确定首个 Witt 位。[完整证明](results/R1763-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md)。
 
 - **R1762（The original ordinary tangent digit from one residue-field division polynomial）**。以留数域的一个除法多项式计算完整普通首位，给出精确保留相位和升位项的分部求和。[完整证明](results/R1762-the-original-ordinary-tangent-digit-from-one-residue-field-division-polynomial.md)。

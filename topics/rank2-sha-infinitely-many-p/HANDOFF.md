@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d7d9f736e7e0acdc8bad1223a46a0fdd8cf06426
+最近读过的提交：2f1eac29a0bbf67d96f29798e92cb5a4e828e2b1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -33,6 +33,6 @@
 
 ## 新增数学结论
 
-### R1763：The Frobenius trace polynomials and the first Witt coefficient of the ordinary division kernel
+### R1764：Removing the entire ordinary division orbit from the original tangent digit
 
-真实除法多项式内点由固定 Frobenius 迹多项式给出，端点保留有限相位，并确定首个 Witt 位。[完整证明](results/R1763-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md)。
+留数抵消 Fourier 分母，完整普通首位可删除整条新除点轨道，只用固定旧标记与椭圆函数系数。[完整证明](results/R1764-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md)。
