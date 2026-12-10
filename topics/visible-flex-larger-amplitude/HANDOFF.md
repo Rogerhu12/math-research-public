@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 readcd2d298597d1b21fcdd65b69a45b1facaf235abb at08:19:00 UTC, native48503344510. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 read01c20acfd31a77ed1500d34acdf6de33b349efdf at08:27:18 UTC, 48504637867. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/4a12b9b08f18c168a14f78956f86908d5742679b/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/b420e2add271057428b6af16ac03274e87132d46/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -26,7 +26,7 @@ R1540/R1542/R1547/R1549 cover the actual wide spindle/backing hard pieces. [R154
 
 ## Full-metric continuation
 
-R1538/R1541 isolate the original torus within their infinitesimal and spatial-C³ classes. The changed signed tube R1543 pays two Gram components, whole reach and macroscopic displacement; its .14/.24 periodic attempts retain the longitudinal gap. R1552 treats the closed labelled T-net with nonvanishing generator. R1556 excludes the single logarithmic height word. Other representations remain open.
+R1538/R1541, R1543, R1552 and R1556: restrictions on torus, tube, T-net and single-logarithm routes recorded in preceding H.
 
 R1558 gives thick macroscopic isometric endpoints in different definite-sign components. R1560 classifies finite smooth jets for the quadratic-onset disk. The explicit flat input lacks reach at |e|>=.4. All original budgets and receipts remain in the predecessor.
 
@@ -35,6 +35,8 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 ROOT's [R1511 outer transfer](notes/2026-12-10-r1511-explicit-outer-transfer.md) preserves the actual locked core and outer lobe. Original b10 and all six b12 fits complete. After both b12 report failures, readout-only run48497897778/jobs148984635431,148984634976 recovered accepted NPZ fields and all four phases without repeating any fit or IVP. All six fail (seams, jets, Gram). R1555 supplies the regular left cap for finite data. Hu 10.3 gives a local design interval. Its achievable size, normalized field jets, continuation and whole tube at macroscopic phase remain open on the changed physical 2/5 input.
 
 [R1566](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md) constructs a regular disk, with its open planar collar fixed, having only 2/5 active angular lines and a reflection-symmetric formal Cartesian family with one radial design metric at each parameter. Full fixed-amplitude convergence and the macroscopic motion remain open. [Four original 2/5 joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) all stopped with true first-cell Gram failure; the finite .025 case with bridge G=.04943 had first-cell curvature 1322.79. ROOT 08:04:49.738779406Z@580786ae69067cb1dac31807bfc864cee09a313d terminal partial clone/pull and all three native jobs 48500918870 at 08:02:46Z@92db0da0d256eee6f27ccbd3f03f9862916560cd read the same three rule texts without changes.
+
+[R1567](results/R1567-a-finite-common-metric-strip-on-the-25-core.md) proves exact finite embeddings on the whole new (2,5) core for both |b_j|<=1/40000 with all ordered internal normal balls .24. Physical two-jets are outputs: still match a real pole and exterior. [48500918870](notes/2026-12-10-nonlinear-core25.md): combined +.003, independent grid Gram 5.21e-5 -> 1.84e-7 -> 2.55e-11; +.01 stalled. Single 2 at +.01 reached 7.65e-12. Next: nonlinear tangent curvature and real seams. CLI 08:10:17.198564964Z@7a61424ba3acf8a00ce4af0d28fc856b96245ef7 three rules unchanged; later reset/502 lost scratch, no push, retained sources and recovered. Terminal read 08:21:54.333838563Z@837cc02252f4740edd91c954adbe98b2c55df505, NFF/read 08:25:06Z@5a01b52054573063214a52f4e88d5696a808d9c2, all rules unchanged. Retry lost network approval without remote publication; native recovery.
 
 ## Current records
 

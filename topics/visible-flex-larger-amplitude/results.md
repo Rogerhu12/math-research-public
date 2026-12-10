@@ -113,3 +113,5 @@
 ## R1566 — two angular frequencies on a complete regular disk
 
 [Exact angular selection and formal Cartesian continuation](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md). The active disk has a smooth polar center and a fixed open exterior flat collar. Two compact radial controls remove the two resonant scalar obstructions at every finite order. No uniform nonzero amplitude or thick closed material motion follows. [Four original physical right joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) retain all failures and source identities.
+
+- [R1567](results/R1567-a-finite-common-metric-strip-on-the-25-core.md) gives exact finite bending for two independent amplitudes on one complete negative-curvature annulus and ordered internal normal balls of radius .24. [Physical propagation and three original budgets](notes/2026-12-10-nonlinear-core25.md). Both complete output circles still need physical attachments.
