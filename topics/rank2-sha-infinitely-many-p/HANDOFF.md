@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8a4880b574a0ff42c691a22b30ed11b1848eb589
+最近读过的提交：9c51ee93f2e1bd3e000dbc0a9b1c7ef95f8709cd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,14 +12,6 @@
 - R1603、R1606–07。普通原一导等价检验包括原固定权二 Serre–Tate 微分的对数矩、反向单射线的对数和加无穷尾、固定有理 theta 芽的中环常数。有限对数项的超越性及非平角的非零不控制完整抵消。其他未付原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 新增数学结论
-
-### R1603补证：The original doubling changes of center
-
-同一原一导的真实倍二改中心给一批线性独立的无穷尾差。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
-
-### R1603补证：Faithful energy at every large split prime
-
-普通大素数的全部本原乘法角色块能量有渐近，移去粗整数与筛条件。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
 
 ### R1603补证：The least field and torus dimension for the actual number
 
@@ -120,3 +112,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1612：The Hasse line and the supersingular horizontal coefficient
 
 惯性处原曲线的Hasse线与有理原函数移去两水平分母，Cartier读数可限制极支撑。[完整证明](results/R1612-the-hasse-line-and-the-supersingular-horizontal-coefficient.md)。
+
+### R1613：Seven independent periods for the actual Cartier test
+
+真实七支的几何投影单值群是七因子全乘积，投影周期无有限阶线性微分方程。[完整证明](results/R1613-seven-independent-periods-for-the-actual-cartier-test.md)。
