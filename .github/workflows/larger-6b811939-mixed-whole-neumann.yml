@@ -209,7 +209,7 @@ jobs:
                   row=dict(t=t,status=int(fit.status),nfev=int(fit.nfev),train=train.audit(t,prev),
                            held=[g.audit(t,prev) for g in held],coeff=prev.tolist())
                   ans["stages"].append(row)
-                  Path("mixed-return.json").write_text(json.dumps(ans,allow_nan=False)+"\n")
+                  Path("mirror-return.json").write_text(json.dumps(ans,allow_nan=False)+"\n")
                   print("MIRROR_STAGE",name,t,row["train"],row["held"],flush=True)
           
           if __name__=="__main__":main()
