@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 64246350ac002e9e5778d3e16bab492468b7cdcc
+Latest README comparison: f0ed196e5accf491a28893fe8848d8e699beda48
 
 R1576 and R1580 address fixed radial metrics and non-round realizations. A static refined Gram fit fell short of marked displacement; pushing the gap increased the curvature cost beyond the target. A phase orbit of a static image still needs an actual noncongruent completion.
 
@@ -27,3 +27,5 @@ R1588 proved two positive conical slope drops give simultaneous regular Fourier 
 [R1591](results/R1591-the-changed-saddle-sphere-protects-both-normal-balls-of-every-prescribed-point.md) constructs a single closed strongly spatial-$C^2$ movie containing the changed .14 saddle pair and the original S4 belt. Its initial whole diameter is $<1.835$, the full-Euclidean material quotient is $>.2148$, and its image changes. All closed-surface support values exceed $.195$. Both radius-$.195$ normal balls at **each prescribed point** clear the entire closed sphere. The same metric is exact on the prescribed pieces. The free annuli still require full curvature and fixed-metric control. [Full-amplitude annulus trials and source parameters](notes/2026-12-10-r1591-changed-saddle-annuli-and-true-normal-capsules.md).
 
 Work in progress: solve the full finite geometry on a single fixed physical input. Use the same-sphere vertical test to select mixed initial directions, and check all polar, periodic and tube conditions at actual amplitude. Other routes use changed joining annuli and full terminal compatibility bounds.
+
+[R1592](results/R1592-whole-waist-and-collar-exclusions-for-twelve-physical-metrics.md) bounds the whole marked waist from a circular initial waist under horizontal reflection alone, and compares different shapes under a material half-turn or both vertical mirrors. On the twelve original R1585/R1589 metrics even all labels in the respective .19/.24 collars cannot give 20% from the rotational reference; broader strips are excluded with more symmetry. [Finite physical designs](notes/2026-12-10-r1592-whole-waist-and-free-receivers.md) with changed meridians reach a sampled .16702 at CD 12.01 on the first branch. Exact fixed-g full-amplitude continuation and witnesses outside the excluded strips remain open.
