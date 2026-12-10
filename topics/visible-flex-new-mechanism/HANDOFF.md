@@ -22,7 +22,7 @@
 
 ## C exact jet extension
 
-第五球114真初 $g_*$，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标68真弦有向排共g，任共同靶也 $\epsilon>.01520826875$。已换真终腰，定周长、短椭圆双倾$.3$、圆盘$.225$，严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$；192标全表、24个内点的必要窗有限过。旧已达 $.17071493594$ 的整帽需与新终腰补齐连续共g和管。全纬归一使中环$G_{uu}$误<1.34e−15，末全谱1.136、焦6.859未过。另初物一真Hessian步的29时焦含移动峰$.997840$、谱$.058717$；真积分普通足≤.996150、异号≥.9999999999999989，物理时$.1785$/宏$.17058$有限过。[实际回执](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)，[另一实体](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
+第五球以第114初形诱导度量为靶，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标排除任意共同靶 $\epsilon\le .01520826875$。新终腰严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$。三步整纬实积分后末角向Gram误差 $6.67\times10^{-16}$，三Gram谱误差 $3.07787$，焦比 $2.72767$；径向速度和混合项仍须共同校正。[新终腰与闭帽](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。另一个收缩初形的完整帽续到宏参 $.17336831917$；途中物理时 $.18623376$ 的实格谱误差 $.0647780$、焦比 $.998866$。尚缺全宏同一度量与连续管。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
 
 ## D cap　Bour闭环的全局共同度量
 

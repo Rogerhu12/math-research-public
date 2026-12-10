@@ -102,3 +102,46 @@ $$
 \int_0^u e^{i\phi} f'(D)\,\partial_v B\,dv=[e^{i\phi}f'(D)B]_0^u-\int_0^u e^{i\phi}\{i\phi_v f'(D)B+f''(D)[D_v,B]\}\,dv,
 $$
 where $B=(\xi_{0,yy},z_{0,yy},h_{yy})$. Thus only two physical derivatives enter both closure differentiations and the independent world-jet reconstruction. The implementation restores the exact initial and selected terminal waist primitives before integrating the residual, and checks both seam jets and the real closure Jacobian at every sampled latitude.
+
+### Integrating the changed angular tangent and the complete height
+
+The seven-parameter cap with the new marked waist took three steps of sizes $1/4,1/10,1/2$. On the independent terminal grid the angular Gram residual was $6.67\times10^{-16}$, the full relative Gram error was $3.07786570222$ and the focal ratio was $2.72766769358$. The ordinary-foot ratio reached $2.31974368770$ and the opposite-center ratio fell to $0.64443518106$. The full endpoint is outside the geometric and metric windows. Its retained coefficients are an input for the two-component connection and the softened positive terminal radius.
+
+### A two-component test for the whole metric of a closed angular primitive
+
+Fix one candidate height $z$ and the initial tensor $g$. Write $E=g_{yy}-z_y^2$, $F=g_{yu}-z_yz_u$, $G=g_{uu}-z_u^2$. On a regular oriented projected ring let $\ell=\sqrt G$, $A=F/\ell$ and $B=\sigma\sqrt{E-A^2}\ne0$. For the true closed horizontal tangent $\xi_u=\ell e^{i\theta}$ set
+$$
+\omega_u=\frac{A_u-\ell_y}{B},\qquad \omega_y=\frac{B_u+A\omega_u}{\ell},\qquad W=\xi_y-(A+iB)e^{i\theta}.
+$$
+Differentiating the actual primitive gives the exact identity
+$$
+e^{-i\theta}W_u=(B-iA)(\theta_u-\omega_u)+i\ell(\theta_y-\omega_y).
+$$
+Adding a horizontal center $C(y)$ with $C'=-\langle W\rangle_u$ sets the mean of $W$ to zero. Integration starts at the marked waist. If the resulting center velocity is compatible with the waist and regular pole jets, each full circle satisfies $\|W\|_\infty\le \frac12\int|W_u|du$. Indeed the difference between two values is bounded by the smaller variation of the two connecting arcs. In the orthonormal material frame built from $\partial_u$ and $\partial_y-(g_{yu}/g_{uu})\partial_u$, the only changed target tangent is the second one, by the horizontal vector $W/\sqrt{S_g}$, where $S_g=g_{yy}-g_{yu}^2/g_{uu}$. Thus the full relative Gram error is at most $2\rho+\rho^2$ with $\rho=\|W/\sqrt{S_g}\|_\infty$. If a depth cutoff is needed, its contribution to the remaining mean must be retained. This bound requires control of the actual functions on the whole projected ring. Rank loss, branch changes and angular closure are separate conditions.
+
+Only the physical second jets enter $\omega$. A free vertical center velocity $k(y)$ leaves the angular tangent and its prescribed length unchanged. Set $D=z_y+k$, $D_0=g_{yu}z_u/g_{uu}$, $J=F_{0,u}\cdot F_{0,uu}-z_u z_{uu}$, $n_0=F_{0,y}\cdot F_{0,uu}-g_{yu}J/G$, $n_1=z_uJ/G-z_{uu}$. Then the required turning has the explicit dependence
+$$
+\omega_u(D)=\frac{n_0+n_1D}{\sigma\sqrt{S_g G-g_{uu}(D-D_0)^2}}.
+$$
+A regular projected branch must have $\int\omega_u du$ equal to $2\pi$ times the turning number of its actual horizontal tangent. This gives a scalar equation for the center velocity, on the intersection of all strict positive-denominator intervals. The implementation checks both the residual and the full physical metric after integrating a smooth velocity.
+
+The spatial curve also gives a test at every station where the projected metric loses rank. Put $L=\sqrt{g_{uu}}$, $a=g_{yu}/L$, $b=\sqrt{S_g}$, $T=F_u/L$ and $c=(a_u-L_y)/b$. If the whole metric is exact, $F_y=aT+bV$ for a unit $V\perp T$. Differentiating $|F_u|^2$ gives $T_u\cdot V=c$. Hence $|T_u|^2\ge c^2$ and, with the required reach $R$, the normal curvature bound gives
+$$
+c^2\le |T_u|^2\le c^2+(L/R)^2.
+$$
+On a connected ring where $|T_u|>|c|$, the two candidate unit conormals are $V=(c/|T_u|)\widehat T_u\pm\sqrt{1-c^2/|T_u|^2}\,T\times\widehat T_u$. The same sign is needed on that ring. A translation alone closes both remaining entries exactly when $aT+bV-F_y$ is one spatial vector independent of $u$. The sign freedom can rejoin where the square root vanishes. All these differential conditions concern exact metric compatibility. Their numerical evaluation supplies directions for changing the world and does not certify an approximate metric from derivatives alone.
+
+### Choosing the complete terminal radius under the macro constraints
+
+In the physical normalization with circumference $2\pi$, the curvature radius $\rho(\theta)$ of a symmetric strictly convex waist satisfies $\int_0^{\pi/2}(1,\sin\theta,\cos\theta)\rho(\theta)d\theta=(\pi/2,A,B)$ for its long and short semiaxes. This leaves freedom to reduce the largest curvature radius while preserving the two macro witnesses. For any $r\le\rho\le R_1$ and $f=\lambda_0+\lambda_1\sin\theta+\lambda_2\cos\theta$,
+$$
+\lambda\cdot (\pi(1-r)/2,A-r,B-r)\le (R_1-r)\int_0^{\pi/2}\max(f,0)d\theta .
+$$
+If an indicator of $[0,a]\cup[b,\pi/2]$ added to the floor $r$ realizes the three moments, take $f=\cos((b-a)/2)-\cos(\theta-(a+b)/2)$. This proves optimality of its upper radius among all bounded measurable radii with those moments. The indicator is used only to choose a smooth physical candidate.
+
+For a genuine regular curve convolve that indicator, after reflection in both axes, with an even probability density $K_\eta$ proportional to $(1-t^2/\eta^2)_+^4$. When $a$, $\pi/2-b$ and $(b-a)/2$ all exceed $\eta$, both plateaus survive. Put $M=\pi(1-r)/(2(a+\pi/2-b))$ and $\lambda=\int K_\eta(t)\cos t\,dt$. The true maximal and minimal radii are $r+M$ and $r$. The semiaxes follow by integrating the tangent,
+$$
+A=r+M(1-\lambda\cos a+\lambda\cos b),\qquad
+B=r+M(1+\lambda\sin a-\lambda\sin b).
+$$
+The code also admits convex combinations of reflected positive Fejér kernels and their normalized squares, with $h+h''=\rho$ fixing the support up to translation. It checks actual marked positions and normal windows, then evaluates each retained waist on the whole returned cap. Certified bounds on the terminal waist only concern that planar curve, its specified material displacement and its diameter contribution. All cap geometry and the common three-entry metric remain separate acceptance tests.

@@ -60,6 +60,9 @@ class Disk:
         f=1-sy+p[0]*ky;fy=-sy1+p[0]*ky1;fyy=-sy2+p[0]*ky2
         a=p[1]*np.sin(2*U)+p[2]*np.sin(4*U);au=2*p[1]*np.cos(2*U)+4*p[2]*np.cos(4*U)
         theta=f*delta+t*ky*a;ty=fy*delta+t*ky1*a;tyy=fyy*delta+t*ky2*a;tu=f*delta_u+t*ky*au
+        if hasattr(self,'turn_field'):
+            av,ay,ayy,au=self.turn_field(t,Y,U)
+            theta=theta+av;ty=ty+ay;tyy=tyy+ayy;tu=tu+au
         g=p[4]+p[5]*np.cos(2*U)+p[6]*np.cos(4*U)
         gu=-2*p[5]*np.sin(2*U)-4*p[6]*np.sin(4*U)
         guu=-4*p[5]*np.cos(2*U)-16*p[6]*np.cos(4*U)
