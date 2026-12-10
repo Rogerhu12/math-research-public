@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:12:02.627296+00:00。未完成，继续闭题。**
-[截至726a43的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/726a4327ba1effbfef28c23755f034b5aaea5f46/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至2bbb091的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/2bbb09124c792ffa6da7c24328acf76a871fe337/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -40,6 +40,7 @@
 [17真紧支元](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)3142..3158全部八槽<.001、max<.000893799465@3147，ξ三导/held/原参数/gauge/phase齐全。完整6035B JSON f7333117…89c6已存；独立CI48493032754成功，38槽仅1 ULP差(max1.085e−19)，所有metric检查相同，不能称逐字复现。
 [原全4119覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)/[54实际pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)原2620，合紧支17为2637；root已读全表。[有号PAP乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)保2E·Hst、D·Htt和全P(JF)，44片实测1480过1473，CI48497757492成功45/45，合4110/4119；原11×header/全残差/8192连续余齐全。
 [北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)两面±EPS/5泡+7高度，CI48498951687成功，[完整输出](notes/r508_physical_material_integral/r633-two-north-physical-dipoles.json)4117八槽过；4116 Hss<.000972258过，Hst .001104282仍余。**现合4111/4119，余8元：1231/1232及1550..1554仅Hss，4116仅Hst**。root已独核两join及1480/4119表每元、45次pull和北端全数；非uniform强球或全逆。
+[45次实pull](notes/r508_physical_material_integral/r633-joint-radial-hessian-actual-pulls.json)与全表索引已存。仅余8元：新核用同域有限q与PAP相消，4116在整Dirichlet方程加入q和其全端面，保旧响应与增量；三个工步合一join待真实执行，未先计入。
 
 [整环uniform非线性源](notes/2026-12-10-e68bc6c3-R633-uniform-physical-source-prices-and-the-two-polar-means.md)原4119元六标量+三metric槽各.001，min W>.62573117；SS/SM/MM全角强零端Z<.345729/2.091311/4.823574。独立2^−112整数外包核完全部49428原行系数和86499七形状系数。polar两mean只在指定Wiener管，未给接收逆、全phase、χJF/C及完整强球。
 
@@ -47,4 +48,4 @@
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
 
-API rule/tree check 2026-12-10 08:12:16 UTC @69ab307f9fe9eb0bc816608f8057cdc29759852a; not a native pull.
+API rule/tree check 2026-12-10 08:14:35 UTC @cc84bde8e30a629bb4267df50911cce4019f7568; not a native pull.

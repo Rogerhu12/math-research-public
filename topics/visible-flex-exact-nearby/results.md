@@ -94,3 +94,9 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 [原证](notes/2026-12-10-e68bc6c3-R633-uniform-physical-source-prices-and-the-two-polar-means.md)在原R607的4119个材料闭元上同时允许六标量槽和三个度量槽各变.001。对裸N=w²W^−3/2 F的极化二阶导按SS/SM/MM给[完整系数](notes/r508_physical_material_integral/r633-uniform-material-source-coefficients.json)：W>.62573117，强点值<2427.264/18418.490/39013.590，平弱体<378.614/2567.449/13252.279，强L²<1236.070/8967.298/19686.726，全角强源零端Z<.345729/2.091311/4.823574。弱Z及七形状中使用1062的选择只在0..354；分部时必须保定向通量。两极mean经隐函数的价格仅在所列独立解析管内。[独立整数核](notes/r508_physical_material_integral/r633_check_uniform_source_enclosures.py)对原几何及源程序实际输出逐项外包，见[全量执行](notes/r508_physical_material_integral/r633-directed-uniform-source-check.json)。root审源码、原证及输出，非第二次运行。真实接收、可动根、typed乘子、双真帽与全域逆仍需同时付。
 
 另：六轮原CI48500333029/j148992794426，两成员逐字复现，art16378948201 ZIP SHA256 f1139a5dc44bccdecef74a33a59dbf21b09cbb7ecd2a947b4cf07354b86087cf。root独核48497757492的45次实际pull、1480行及4119行全八槽逐元和原17元/北两元合并：4111通过，8处超限，最大.0014280326279759873@1553。输出三表SHA256 71073a9fffa0703c342dec928bfb4ef564155a70441e0a6d14d83ce189d27694、9b8fcecf90c59eb1f0a7dcb08b0b52f3379ebee9c7438a770084da41e3de02b5、3d51b0a9f718ebc11850321fc55fe064a328128eb30e56f5a6346c3ed3384fee。
+
+## 同一个指定响应的余八槽：有限Gauss项与整幅北端原场（2026-12-10，e68）
+
+[原表与回执索引](notes/r508_physical_material_integral/r633-joint-radial-hessian-coverage.json)和[全部45次pull](notes/r508_physical_material_integral/r633-joint-radial-hessian-actual-pulls.json)现已落盘。前七元非平台/紧支，q只取已知的R607背景差，P Hss(q)=Hss(q)。在全Gauss负载分出C_A Hss(q)，对同点的A=−J C_A有(PAP)⁻¹P(J C_A Hss(q))=−Hss(q)。[七元实核](notes/r508_physical_material_integral/r633_finite_gauss_forcing.py)把其范数移到末项，保余项及change分支。4116的[混合Hessian核](notes/r508_physical_material_integral/r633_northern_original_mixed_hessian.py)在局部原方程整幅平移，保其余二阶项、低阶项、两面高度和端差，再加回q自身的真实混合项；仅从旧和中拿掉字面相同的原场数，保其余完整增量。三个section及一次合并检查每个旧失败槽恰好覆盖一次。价格以执行和独立审核为准。
+
+三个重复执行报告HP/SCA/NPK改为固定726a4327完整原报告索引，净省63654B；独立证明原位，原worker/exec/科学对象各按精确版本、字节与哈希保存，HP的exec在6bc5dc53，SCA的在b464d74c。原未付门、原费及全部实证仍可追溯。
