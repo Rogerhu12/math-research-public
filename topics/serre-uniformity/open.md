@@ -30,6 +30,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian**（已证明）：[完整证明](results/R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian.md)。把指定角点移到只依赖p的固定标准J_sc(p)/k_p，k_p=Q(√((-1)^((p−1)/2)p))：中央标量的半线性下降保留全部PSL₂甲板，F_pr∩Q(μp)=k_p。令K′=Kk_p、B_d/F_pr为原项目表示给出的相对K′次数d循环层，则∑_{d|m}μ(m/d)rank J_sc(B_d)≥(p−1)φ(m)，指定真点精确迹零至每个真中间域且模p本原；每个反射定域的原始新秩至少一半。原131两测试分支固定基Q(√−131)，逐行m33/66，真新秩≥2600及≥1300，原数域次数4m/2m。此为固定Jac上实际变化循环域的必要条件，未提供未知新秩上界、不计新的原p排除。
+
 **R2119-one-ramified-sign-inertia-normally-generates-the-entire-determinant-one-tower**（已证明）：[完整证明](results/R2119-one-ramified-sign-inertia-normally-generates-the-entire-determinant-one-tower.md)。原full Nns且K在p不歧时，每个歧于K的r≠p均有真实四阶惯性s（s²=−I）；其在整个实际p进像中的闭正规包恰为det=1核，逐层sl₂无不变量/余不变量证明，并独立处理每个有限层。因而Q(E[p^∞])∩Q^(p)=Q(μ_{p^∞})，所有n也有精确有限层等式。任实际非标准普通角平面B/L⁺同时与Q(E[p^∞])Q^(p)线性无交；指定cuspidal Tate读数的非p可除性在两座全部挠点塔共同加入后仍保持。本项为精确结构结果，非全原p新排除，也不重复旧two-division环类one-inertia。
 
 **R2119-the-exact-angular-weights-passing-all-shallow-Tate-pole-valuations**（已证明）：[完整证明](results/R2119-the-exact-angular-weights-passing-all-shallow-Tate-pole-valuations.md)。原满Nns的全部g非平凡偶角无需再扫描未知primitive cusp行：写−j≡u=a+bp (1≤u<p²−1)、d=(a+b)mod(p−1)，只要原曲线有任一浅真极，整条marked角的所有真极估值被p整除当且仅当a+b≤p−5，或d≤p−5且p|num(B_{d+2})。以四点Gram/Lucas证明非canonical tuple有单位因子、affine Gauss项精确估值0/1、scalar Bernoulli项含d0/p−3端点、canonical两角的原始cusp坐标缴足全部充要性；Frobenius交换digits不改判据。因而有浅极时全部scalar j≡2(modp−1)输入消失；若好惰ℓ的−ℓ生成signed scalar群，整个ordinary marked residue必零，不能再从该辅助素处索取非零见证。此闭合输入分类及来源边界不计新增原p覆盖；own-prime jet测试仍必须同时满足。

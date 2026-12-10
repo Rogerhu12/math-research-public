@@ -25,3 +25,15 @@
 本次实际同步：原生公库actual git pull --rebase：2026-12-10T04:49:24.015150+00:00已读58d8556729727724d796f805da495813f6ce95cd；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：fixed_quadratic_base_modular_jacobian_has_the_original_primitive_dihedral_rank_jump
+
+**R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian**（已证明）：[完整证明](results/R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian.md)。把指定角点移到只依赖p的固定标准J_sc(p)/k_p，k_p=Q(√((-1)^((p−1)/2)p))：中央标量的半线性下降保留全部PSL₂甲板，F_pr∩Q(μp)=k_p。令K′=Kk_p、B_d/F_pr为原项目表示给出的相对K′次数d循环层，则∑_{d|m}μ(m/d)rank J_sc(B_d)≥(p−1)φ(m)，指定真点精确迹零至每个真中间域且模p本原；每个反射定域的原始新秩至少一半。原131两测试分支固定基Q(√−131)，逐行m33/66，真新秩≥2600及≥1300，原数域次数4m/2m。此为固定Jac上实际变化循环域的必要条件，未提供未知新秩上界、不计新的原p排除。
+
+根代理全文核对：中央标量det平方同构、常数域交、左右作用约定、整数群环f_m的真迹零、PSL₂与Galois交换及原始阶分解、反射±等维全部明确。条件只承接已证原单位读数；不是把变动扭曲秩下界当固定Q秩上界。原131输出未重跑。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T04:49:24.015150+00:00已读58d8556729727724d796f805da495813f6ce95cd；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T05:00:33.934819+00:00 完成；已读 origin/main=ee0290511925ca81846d3371e0f4aab5b32c04f2，根与本课题 README blob 核对无变。
