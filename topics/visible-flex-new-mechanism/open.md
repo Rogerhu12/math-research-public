@@ -8,7 +8,9 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：两胞真腰与全盘同一径规
+## A root：实重展与全盘三分量
+
+[两胞整肩](notes/2026-12-10-the-forced-first-two-cells-on-the-entire-carrier-leave-a-focal-defect-away-from-the-arrival-sector.md)独谱.044883，实重展在弧旁深.09258先失焦，须在试步内重展整圈。另一[2.26/.018真口全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)独谱.074081、焦1.043276，首个新负段深.216824。 [极对偶平移凸包](results/R940-polar-reciprocity-converts-the-complete-translation-of-the-angular-bending-into-a-second-hull-test-at-every-interior-center.md)：每个入口凸包内的P都给第二个全矢量边界检验，补[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)。 同一实物上结合全域管、两镜、全盘三分量与冻结精化。
 
 [十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。 目标在该两胞物形上同付全盘、真实极二喷、管与冻结精化；放开径密度符号、联调内层及角场。另一整肩用真波到达前强制喷替代仅凭首胞上界的试价。
 

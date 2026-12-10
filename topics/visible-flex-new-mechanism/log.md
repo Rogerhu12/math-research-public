@@ -488,3 +488,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)：同时用旋转水平、竖向的相关性限制两镜跨度，任意斜线有限交另扣真实转弯代价；用于正帽筛选。
 
 - A：[2.26/.018全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)：37+37步独谱.074081、焦1.043276。新靶末口后先负.216824，再两度换号，须按新密度实展。
+
+- A：[极对偶平移凸包](results/R940-polar-reciprocity-converts-the-complete-translation-of-the-angular-bending-into-a-second-hull-test-at-every-interior-center.md)：每个入口凸包内的P都给第二个全矢量边界检验，补[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)。

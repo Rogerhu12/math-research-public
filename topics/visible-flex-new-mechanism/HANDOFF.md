@@ -6,21 +6,11 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真两胞与全盘
+## A root：实重展与全盘
 
-[早先实物、证明与数值](https://github.com/Rogerhu12/math-research-public/blob/c15922e57a48e9e7077b5e945962f15f5720d364/topics/visible-flex-new-mechanism/HANDOFF.md)：六标任拓扑及4.24正径帽已排，首批真腰正、变号整肩独网谱.038716/.048377，前者首胞仍强制焦违例。
+[此前的构造、排除与实输入](https://github.com/Rogerhu12/math-research-public/blob/208e2717f45d5b8d45e9a0d99b65a3740543fff3/topics/visible-flex-new-mechanism/HANDOFF.md)。[两胞整肩](notes/2026-12-10-the-forced-first-two-cells-on-the-entire-carrier-leave-a-focal-defect-away-from-the-arrival-sector.md)独谱.044883，实重展在弧旁深.09258先失焦，须在试步内重展整圈。另一[2.26/.018真口全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)独谱.074081、焦1.043276，首个新负段深.216824。
 
-[消去波前强制焦](results/R940-a-sharp-first-arrival-bound-and-a-two-cell-radial-profile-that-clears-the-forced-focus-on-both-retained-circular-arcs.md)后[三组真两胞](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)均达深.265243，[18个续口](notes/2026-12-10-eighteen-continuations-of-the-three-whole-shoulders-choose-a-new-true-parabolic-port-with-negative-angular-rotation.md)中12个过有限管门。[2.26/.11首真盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)137步独谱.112283，焦1.039124，密度仅余两活列。
-
-[十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。
-
-[两胞与真喷整肩](notes/2026-12-10-the-forced-first-two-cells-on-the-entire-carrier-leave-a-focal-defect-away-from-the-arrival-sector.md)：28+42步实靶已严过弱弧到达，独谱.044883，远处焦1.016371，须实付全角负肩及离弧远焦。
-
-[整肩强制重展](notes/2026-12-10-the-redeveloped-joint-waist-fails-beside-the-circular-sector-before-either-of-its-two-end-waves-reaches-the-center.md)：同腰在弧旁深.09258先失焦、两胞末1.30692；真实一喷与拟合差.103590。改过渡曲率和出波后的径规。
-
-[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)：同时用旋转水平、竖向的相关性限制两镜跨度，任意斜线有限交另扣真实转弯代价；用于正帽筛选。
-
-[2.26/.018全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)：37+37步独谱.074081、焦1.043276。新靶末口后先负.216824，再两度换号，须按新密度实展。
+[极对偶平移凸包](results/R940-polar-reciprocity-converts-the-complete-translation-of-the-angular-bending-into-a-second-hull-test-at-every-interior-center.md)：每个入口凸包内的P都给第二个全矢量边界检验，补[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
