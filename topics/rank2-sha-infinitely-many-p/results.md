@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1703（The integral module of all relative elliptic cocycles between deep layers）**。两纯深层之间全部相对椭圆上同调均处处局部平凡，给出其整循环模、全部 Smith 指数和相邻层的单一 Jordan 块。[完整证明](results/R1703-the-integral-module-of-all-relative-elliptic-cocycles-between-deep-layers.md)。
+
 - **R1702（The split differential and the full new primary at every minimum）**。在每个分裂迹最小阶处，微分满射到整个原 Selmer 群，辅助通常主部恰有两个长度一因子和原挠维数个长度二因子。[完整证明](results/R1702-the-split-differential-and-the-full-new-primary-at-every-minimum.md)。
 
 - **R1701（The first nonzero split moment on all tame directions）**。分裂导子中最低非零矩为奇次齐次多项式，取值在原正号群里，附带两个更高次数的实际有限提升。[完整证明](results/R1701-the-first-nonzero-split-moment-on-all-tame-directions.md)。
