@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1657（The exact real quadratic unit and the physical two-axis operator）**。十三双轴乘积为固定实二次单位的负二十四次幂；同权加性算子给回原行的显式倍数。[完整证明](results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md)。
+
 - **R1656（One determinant for the three-prime classes）**。正号维四时同一行列式标定三素类；共同非零时单导子有限长度达到上界。[完整证明](results/R1656-one-determinant-for-the-three-prime-classes.md)。
 
 - **R1655（The single-conductor finite group and the asymmetric cubic）**。单导子高位配对限制全部有限长度，指数二时给出全群，并判别非对称三阶类消失。[完整证明](results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md)。
