@@ -1,0 +1,8 @@
+{
+  "source_commit": "e3ab843c4209ba2d89b8cf8f76efa4bc5bb7d990",
+  "retained_current_manifest": "results/runs/48563401793/extension-1-H060-recovered-M28-metric-on-the-embedded-physical-TOTAL/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1993,
+  "tracked_directory_before_bytes": 199397533,
+  "registry_sha256": "467e37a44c41e86b9e1cf835663c961f31249f2d37b0e55371f1202d27b14e1e"
+}
