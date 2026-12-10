@@ -126,16 +126,29 @@ def main(history=()):
         if all(np.linalg.norm((qheld[i]-qheld[k]+.5)%1-.5)>.105 for k in inds):inds.append(int(i))
         if len(inds)==5:break
     centers=qheld[inds];coframe_time=np.unique(np.r_[ts,pre])
-    previous_coframes=p/'actual_coframe_initializers_for_local_rank_two_bent_auxiliary_loads.npz'
-    from shutil import copyfile
-    with np.load(previous_coframes) as bank:
-        if digest(K)!=str(bank['physical_parent']) or not np.array_equal(centers,bank['centers']) or not np.array_equal(coframe_time,bank['time']):
-            raise ArithmeticError('coframe bank belongs to different material sites or physical parent')
-        coframes=[dict(station=x.tolist(),increment_array='increments_'+str(i)) for i,x in enumerate(centers)]
-        if any(('rotations_'+str(i) not in bank or 'increments_'+str(i) not in bank) for i in range(len(centers))):
-            raise ArithmeticError('partial increment bank')
-    copyfile(previous_coframes,o/previous_coframes.name)
-    print('restored the exact completed coframe bank from run 48456245026',coframes,flush=True)
+    if history:
+        actual=np.stack([frame(K,ts,t,context_at(g,ts,t,layers),centers,A)[0] for t in coframe_time])
+        gtensor=ref.at(centers);coframes=[];probes=dict(time=coframe_time,centers=centers,metric=gtensor,physical_parent=digest(K))
+        for j in range(len(inds)):
+            try:
+                a,Ds,Rs,quality=optimal_increment_frames(actual[:,j],gtensor[j])
+                probes['increments_'+str(j)]=Ds;probes['rotations_'+str(j)]=Rs
+                coframes.append(dict(station=centers[j].tolist(),norm=a,**quality))
+            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as exc:
+                coframes.append(dict(station=centers[j].tolist(),failed=str(exc)))
+        np.savez_compressed(o/'actual_coframe_initializers_for_local_rank_two_bent_auxiliary_loads.npz',**probes)
+        print('actual full-phase spatial coframe initialization',coframes,flush=True)
+    else:
+        previous_coframes=p/'actual_coframe_initializers_for_local_rank_two_bent_auxiliary_loads.npz'
+        from shutil import copyfile
+        with np.load(previous_coframes) as bank:
+            if digest(K)!=str(bank['physical_parent']) or not np.array_equal(centers,bank['centers']) or not np.array_equal(coframe_time,bank['time']):
+                raise ArithmeticError('coframe bank belongs to different material sites or physical parent')
+            coframes=[dict(station=x.tolist(),increment_array='increments_'+str(i)) for i,x in enumerate(centers)]
+            if any(('rotations_'+str(i) not in bank or 'increments_'+str(i) not in bank) for i in range(len(centers))):
+                raise ArithmeticError('partial increment bank')
+        copyfile(previous_coframes,o/previous_coframes.name)
+        print('restored the exact completed coframe bank from run 48456245026',coframes,flush=True)
     additional=hott.argsort()[-8:] if history else []
     q=unique_rows(np.vstack((points((21,25),.37),qheld[np.argsort(-hotq)[:96]])))
     g['area_quadrature_weights']=quadrature_weights(q,points((21,25),.37))
