@@ -189,3 +189,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.463.** [The correction at the fixed places is a rational linear map](results/R57-463.md). 利用复合模数的混合系数消去公共单位，证明局部修正矩阵对称且定义在原剩余环上。所有旧素数的影响仅通过其离散对数线性进入。
 
 - **R57.464.** [The joint unconditional order law for inert auxiliary primes](results/R57-464.md). 对任意固定有限组研究素数，给出两乘积之阶各次幂整除的联合自然密度；同素数处共用 q−1 赋值。
+
+- **R57.465.** [A first-moment growth criterion for infinitely many finite usual primary groups](results/R57-465.md). 固定有限个成功素数时，两个阶的最小公倍数截断均值恰为对应次数的对数幂量级。无穷多个对应超越所有固定对数幂。
