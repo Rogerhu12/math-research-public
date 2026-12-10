@@ -1,4 +1,4 @@
-name: Develop positive and mixed-curvature annuli from the mounted spindle
+name: Develop smooth two-end spindle profiles with an unconstrained terminal rigid registration
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186","5341e24a2a7f011f60ef8ade5b6bbc71514b20f0"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,8 +65,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile spindle_true_mixed_cauchy.py
-      - name: Propagate true spindle data on all 32 prescribed curvature profiles and grids
+          python -m py_compile spindle_split_rim.py
+      - name: Integrate 24 calibrated two-end radial profiles with independent spatial-jet audits
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -77,7 +77,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import ast,pathlib,hashlib,json
-          todo=["spindle_true_mixed_cauchy"]
+          todo=["spindle_split_rim"]
           manifest={}
           while todo:
               m=todo.pop()
@@ -92,14 +92,14 @@ jobs:
               manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
           print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
           PY
-          python spindle_true_mixed_cauchy.py
+          python spindle_split_rim.py
 
 
       - name: Preserve all original developed rim frames and scalar audits
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-true-mixed-cauchy-mounted-spindle
+          name: sp-free-terminal-circle-split-curvature
           path: |
-            ${{ runner.temp }}/sp-snapshot/full_mixed_cauchy.json
+            ${{ runner.temp }}/sp-snapshot/full_split_rim.json
           if-no-files-found: error
