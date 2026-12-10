@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "read-H080-sync657-trial-and-32-order-work-after-the-52-step-field",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H080_sync657_after_622_with_verified_original_spline_values_4f20805d.json",
+      "--plan-sha256",
+      "52bfdd268cd20ec39f36cf9373fefbf69bbd6b613918896ceba60a4b84e64fee",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H080-sync657-trial-and-32-order-work-after-the-52-step-field",
+    "script": "read_H080_sync657_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1771, "sha256": "98d7974bb7ef22eeb663c1bdcfe468f2b63816f31d5aa949ba0b59405ab73f86"},
+    "registered_blob_prefetch.json": {"bytes": 26946, "sha256": "70cabb092f53d15aa4d7ad48688f8a89c82b100068710fb448ec2a9c1a181a5b"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "cb6ed76eccda67e98389584f2321c6ae6aea0d613fbc2181a2ee9f9fdbea1323"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "498d6922b75a40aa7f1d7019990be431e26362f37353a4d69eb1fea2a3f2955a",
+  "run_id": "48561422063",
+  "script_sha256": "6f5b5f07e91c7a7eb28e122eead68f3d50555fb9c1f7bb332669f44e4dcd2fb6",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "d2638a6f8466c40bbd4e1dd2fe4adcb1614199c7"
+}
