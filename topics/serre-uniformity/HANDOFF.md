@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3516c2e35b9e9813170fb07a1d60c2da5705746f。
+最近读过 README 的提交：4455f86b3ebaa20f08d32835c8b05d9059fb1079。
 
 ## 近期已证明
+
+- **R2119-the-original-three-pairings-on-linear-rank-hecke-components-at-a-pole-or-gaussian-ramification-prime**（已证明）：[完整证明](results/R2119-the-original-three-pairings-on-linear-rank-hecke-components-at-a-pole-or-gaussian-ramification-prime.md)。任意已达 n=pʰ，原三标配对的增广表示 V_J：真极点迫使定模曲线的三次新部分分别含至少 ⌊φ(n)/4⌋ 份 V_J 和 ⌈φ(n)/4⌉ 份 V_J⊗ε；原 K 在 q≥5 分歧则有 p^{h−1}(p−χ₄(p))/4 份 V_J⊗δ 及同数 V_J⊗ε。含立方 J，并指定全裂 Hecke 算子上的剩余系统。
 
 - **R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor**（已证明）：[完整证明](results/R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor.md)。任意原旋转域、p≡5 mod 12：移去任意组非三倍偶阶真极，对初始两侧三同源 Selmer 群只做一次局部矩阵，必有 2(r₁+r₂)≤s₁+s₂+o₁+o₂−1。无极间立方假设；满秩方阵同时出现即矛盾。另给原 Frobenius 允许下可同时满秩的条件。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels**（已证明）：[完整证明](results/R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels.md)。五个奇素判别式 −d 的真实 CM 比较，无需共同二标：约分后分母的平方自由核 s 单独决定奇层 Weil 乘子的额外因子 2，判据为 (d/s)=−1。p≡3 mod 8 的负扭点必须有奇数个特定奇阶极点，且 s≫n^{12/5+η}，n 为同时匹配的惰性奇层乘积（素因子＞3）。
 
-- **R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound**（已证明）：[完整证明](results/R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound.md)。实际双符号域均为 M 的整 J：按原 Weil 符号定向，四标 halving 和局部互反确定 r_U=0、r_V=2，v₂J≥13 且 v₂U=4、v₂V=v₂J−4；3∤v₂J 时仅深因子的立方支撑就给 p≪η(1+R_V)^{1+η}。D 或 e 退化时两侧还各有单独的三进单位与负符号检验。
-
 ## 当前缺口和工作文件
 
-在可变 K 的同一原分支比较低三配对与二次 Hecke 系统；并从固定基上的扭曲导数界推进到可变支撑。
+从原三标的指定剩余系统检验非 CM 正秩分量；同时研究扭曲导数的统一上界如何约束原极点与整点。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
