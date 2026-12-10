@@ -3,46 +3,53 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1773,
-      "source": "notes/2026-12-10-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md",
-      "result": "results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md",
-      "title": "Supersingular tests in one progression and the exact span of all product moments through degree two",
-      "summary": "在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。"
+      "number": 1779,
+      "source": "notes/2026-12-10-the-tame-fourier-reconstruction-and-the-fixed-index-columns-of-the-one-sided-integral-orbit.md",
+      "result": "results/R1779-the-tame-fourier-reconstruction-and-the-fixed-index-columns-of-the-one-sided-integral-orbit.md",
+      "title": "Tame Fourier reconstruction and fixed-index columns of the one-sided integral orbit",
+      "summary": "一处辅助素理想上的有限 Fourier 变换居中提升后恢复全条 Hermitian 整轨，输入为固定有理函数的 Taylor 系数。固定物理标号的列有分段仿射公式。"
     },
     {
-      "number": 1774,
-      "source": "notes/2026-12-10-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md",
-      "result": "results/R1774-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md",
-      "title": "One rank-two supersingular graph quotient and one conductor at all prescribed prime powers",
-      "summary": "整图商的每个大素分量就是二次剩余域上的点群。任意有限批指定素数幂可共用一图一导子，生成原标量乘正号线。"
+      "number": 1780,
+      "source": "notes/2026-12-10-the-second-moment-in-every-fixed-angular-progression-and-a-common-denominator-of-the-original-cm-inverse-jet.md",
+      "result": "results/R1780-the-second-moment-in-every-fixed-angular-progression-and-a-common-denominator-of-the-original-cm-inverse-jet.md",
+      "title": "The second moment in every fixed angular progression and a common denominator of the original CM inverse jet",
+      "summary": "固定可取角进度内原 Fock 质量的二阶矩给真非零系数计数，同一 CM 逆差分在 Néron 坐标的公共分母有二次除以对数的高度下界。"
     },
     {
-      "number": 1775,
-      "source": "notes/2026-12-10-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md",
-      "result": "results/R1775-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md",
-      "title": "The full finite-place cokernel and the Fock energy of fixed mixed-order CM differences",
-      "summary": "混阶 CM 差分在整截断上的全部有限位余核有统一上界，原截面的任意有限 Taylor 原像有临界能量下界。"
+      "number": 1781,
+      "source": "notes/2026-12-10-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md",
+      "result": "results/R1781-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md",
+      "title": "The third matrix equation and both inverse difference denominators at every large prime",
+      "summary": "实际点矩阵的三阶方程和添行插值给所有大素数上的两个分母公式。当一次行在点面上为零时，二矩精确读出旧负号中的含量。"
     },
     {
-      "number": 1776,
-      "source": "notes/2026-12-10-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md",
-      "result": "results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md",
-      "title": "One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients",
-      "summary": "用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。"
+      "number": 1782,
+      "source": "notes/2026-12-10-finite-fock-gram-bounds-on-simultaneously-growing-native-progressions-of-the-original-theta-moments.md",
+      "result": "results/R1782-finite-fock-gram-bounds-on-simultaneously-growing-native-progressions-of-the-original-theta-moments.md",
+      "title": "Finite Fock Gram bounds on simultaneously growing native progressions of the original theta moments",
+      "summary": "原 theta 各旋转的 Gram 矩在同时增长的进度上有双边估计，可在多个研究素数的共同行上选出真非零子式。"
     },
     {
-      "number": 1777,
-      "source": "notes/2026-12-10-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md",
-      "result": "results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md",
-      "title": "An integral rational modular-symbol moment and the size of its common conductor divisor",
-      "summary": "用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。"
+      "number": 1783,
+      "source": "notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md",
+      "result": "results/R1783-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md",
+      "title": "The two marked moments as periods of integral classes at one fixed Bianchi level",
+      "summary": "同一批 Bianchi 群整同调类上有限个固定泛函读出两枚原标记矩，参考平移项在所需精度消失，单列只需对数次欧氏除法。"
     },
     {
-      "number": 1778,
-      "source": "notes/2026-12-10-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md",
-      "result": "results/R1778-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md",
-      "title": "The one-sided functional equation and a rational polynomial for the whole marked primary orbit",
-      "summary": "单侧原轨的 Gauss 函数方程确定第一可见矩的共轭号，整数 Cayley 多项式保留全部合格局部理想并给出整行平方和上界。"
+      "number": 1784,
+      "source": "notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md",
+      "result": "results/R1784-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md",
+      "title": "Two weights on one pair of conductors extract the same multiple of every supersingular vertex",
+      "summary": "任意指定有限个大素数幂共用一个超奇异图与两个导子。一次权和二次权在同一图商中生成两符号的原标量倍，可提取每个顶点的同一倍数。"
+    },
+    {
+      "number": 1785,
+      "source": "notes/2026-12-10-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md",
+      "result": "results/R1785-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md",
+      "title": "A level one theta square and one constant term for the original inert pairing",
+      "summary": "原惯性配对等于一级模形式唯一分解中一个常数项的固定倍数。在四分之一长度的固定有理系数阵里，原标记替换最后一列后秩降一恰好等价于配对消失。"
     }
   ]
 }
