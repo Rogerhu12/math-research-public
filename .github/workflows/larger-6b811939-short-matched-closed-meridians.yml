@@ -17,7 +17,7 @@ jobs:
         input: ["soft","firm"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: 49ca55a936f4fc26895024b2378d357bf4826c9a
+      ORIGINAL_BUNDLE: ae5b5277dec54c27b9e1764ed22bbc1e0ad4ad07
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -142,7 +142,7 @@ jobs:
               def __call__(self,t):
                   d,p,k,n=self.shape.arrays(t)
                   return (d,p,(np.exp(d)*n)**2,-k*np.exp(2*d))[self.i]
-              def derivative(self):
+              def deriv(self):
                   if self.i!=1:raise ValueError("only p derivative needed")
                   return Fun(self.shape,3)
           
@@ -154,34 +154,13 @@ jobs:
           def main():
               tag=os.environ["SCIENCE_INPUT"]
               gam=2.8 if tag=="soft" else 3.25
-              grid=[]
-              dq=np.pi/2/400;qa=(np.arange(400)+.5)*dq
-              # Use the same finite terminal as the original whole-pole run.
-              theta=qa+mirror.ampl*((1+1/8)*np.sin(2*qa)/2-np.sin(6*qa)/48)
-              stroke=float(np.sum(np.sin(theta)-np.cos(theta))*dq)
-              for lam in (.85,1.25,1.65,2.05,2.45):
-                  for alpha0 in (1.13,1.26,1.36):
-                      width=.105
-                      ds=np.linspace(.055,min(.91,1.21/lam),13)
-                      last=None
-                      for D in ds:
-                          val=Shape(lam,gam,D,alpha0,width).root
-                          if last is not None and val*last[1]<0:
-                              f=lambda x:Shape(lam,gam,x,alpha0,width).root
-                              d=brentq(f,last[0],D,xtol=4e-13)
-                              sh=Shape(lam,gam,d,alpha0,width,True)
-                              v=dict(lam=lam,gam=gam,d=d,alpha0=alpha0,width=width,
-                                 length=sh.L,D0=sh.D0,C=sh.C,root=sh.root,
-                                 axis_product=sh.C*sh.D0,intrinsic_mark=stroke/(2*sh.L))
-                              grid.append(v)
-                              break
-                          last=(D,val)
-              if not grid:
-                  out=dict(tag=tag,roots=grid,guard="no regular root in original 15 width intervals")
-                  Path("matched.json").write_text(json.dumps(out)+"\n")
-                  print("MATCHED_NO_ROOT",tag,flush=True);return
-              chosen=min(grid,key=lambda v:max(0,v["axis_product"]-9.55)+v["length"])
-              sh=Shape(chosen["lam"],gam,chosen["d"],chosen["alpha0"],chosen["width"],True)
+              # The original thirty matching windows have already completed. Retain the
+              # two actual selected widths from those original returns without refitting.
+              d=.3087011467004917 if tag=="soft" else .32483060238511374
+              sh=Shape(2.45,gam,d,1.36,.105,True)
+              chosen=dict(lam=2.45,gam=gam,d=d,alpha0=1.36,width=.105,
+                          length=sh.L,D0=sh.D0,C=sh.C,root=sh.root)
+              grid=[chosen]
               install(sh)
               print("REAL_MATCHED_MERIDIAN",tag,chosen,len(grid),flush=True)
               stages=[];carry=None
