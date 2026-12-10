@@ -14,9 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: [low, high]
+        input: [first, second, third]
     env:
-      ORIGINAL_BUNDLE: e335f47a4a933f56db37008551bba11256e6428d
+      ORIGINAL_BUNDLE: b9054f95ff1093be88ce0480daef376beaadb8ff
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -57,12 +57,12 @@ jobs:
               assert wrapper['encoding']=='base64'
               data=base64.b64decode(wrapper['content'])
               p.write_bytes(data)
-          assert len(data)==4518
-          assert hashlib.sha1(b'blob 4518\0'+data).hexdigest()=='e335f47a4a933f56db37008551bba11256e6428d'
+          assert len(data)==7311
+          assert hashlib.sha1(b'blob 7311\0'+data).hexdigest()=='b9054f95ff1093be88ce0480daef376beaadb8ff'
           print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
           PY
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
-      - name: Evaluate both closure integrals and complete periodic moments
+      - name: Find sign changes of the determinant on exact vertically closed speed families
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/gqrz-period"
