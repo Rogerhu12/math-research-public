@@ -538,3 +538,5 @@
 - [真实1/4物的有向标记周期及全部远法弦](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。两端物理响应严降，任同伦登记下界仍>.07652456864。
 
 - [实际1/4闭环全332段的完整几何](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。新物双幅、去标像动与完整管均严过；同物的任注册H障碍仍在。
+
+- [冻结空间靶的全部三Gram物理方向与九张真实正定比较靶](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。同一严管四分之一母上的两次独立验收均保原物。

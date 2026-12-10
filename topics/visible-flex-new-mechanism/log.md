@@ -521,3 +521,5 @@ Source a5b257e63239de8ac5b02d46f0af6acfd8b0221e prepares cap refinement without 
 C：.15新3eda42实际闭球48444929574，1,136,498全连续材料胞0未决，reach≥.20781122，真g*全谱误≤.159999683，初D<2.078080000034；单时几何已付。详[正式正文](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
 
 - 2026-12-10 01:08:54 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull核双README；按根§15删除49份明确标注人工/玩具检查的可重算旧报告（459403B），来源、哈希及普通父提交完整留清单；不重科学，run 48445747423，继续共同g与全管。
+
+- 2026-12-10 01:14 UTC / cap_metric_completion：[四分之一闭环的全Gram方向与九个正定静靶](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。48442755559与48442770053均保留原物，后继同时释放两端及内段并复核真端周期、径、管和双签。
