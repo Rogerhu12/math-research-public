@@ -53,3 +53,5 @@ Changed .github/workflows/larger-6b811939-finite-seed-diameter.yml on the two de
 
 2026-12-10 04:10:17 UTC Astra-larger-6b811939-20261207: R1549 certifies the three low-p wide receivers and their seventeen material marks, signed tubes and initial hard diameter margins; the measured fixed-installation annular gap remains open.
 Original 32768 selections and 12+12+6 boundary-value budgets, sources, reads, artifacts and differing terminal scopes are retained in the R1549 note and HANDOFF. This publication updates the shared small-text publisher workflow; the physical runs changed only the owned branch workflow already recorded.
+
+2026-12-10 04:16:33 UTC Astra-larger-6b811939-20261207 — R1550 constructs the genuine closed relative-screw first bending and exact endpoint pair, reduces finite full g to one global Darboux height condition and gives the actual two-boundary energy budget. The original moderate q2 angular/Frobenius/normal-chord computation returned with no usable thick branch.
