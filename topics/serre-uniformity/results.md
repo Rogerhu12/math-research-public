@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-positive-shifted-contact-at-every-original-quartic-own-prime**（已证明）：[完整证明](results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md)。任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
+
 - **R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields**（已证明）：[完整证明](results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md)。固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
 
 - **R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields**（已证明）：[完整证明](results/R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields.md)。仅记结构，不增计已由全j反足模型覆盖的计数。原J=A/B满足B=b^p、Dodd|A−1728B及D≤8·1729X；实际十二次幂角色定向后主理想值固定，可能μ组成Cl(K)→μ_(p+1)的一部分，至多|Cl(K)[p+1]|。普通大筛高矩给仅由二次角色定义的polylog薄字段名单；名单外不同K的原点在共同trace-zero模q集合做混合碰撞，不付字段总数。每(K,p)另有实际分歧短区间及μ两独立界，合成的X^(1/4+ε)总计弱于已发布X^ε，明确不重算新覆盖；逐点仍可落任一分支。

@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-positive-shifted-contact-at-every-original-quartic-own-prime**（已证明）：[完整证明](results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md)。任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
+
 **R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields**（已证明）：[完整证明](results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md)。固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
 
 **R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime**（已证明）：[完整证明](results/R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime.md)。任一原异常p>37若3∤v_p(j)，不论满/三次小Cartan惯性、二三处型、外四次惯性及有理分母，都有√Disc(K)·A₊^(p)>p^(1−ε)；A₊^(p)只含q≥5、q≠p的正非三倍j赋值素。实际匹配三次导子介于A₊与18A₊之间。小惯性p≡11(mod12)以全部杀二角色和真实CM/Steinberg商付同一μ12恒等式，去掉旧bc门槛的b；整支接R2086/R2092。D和正分子积仍可任大。

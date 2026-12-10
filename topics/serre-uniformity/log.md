@@ -170,3 +170,8 @@
 固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
 核验与边界：全文核算了ν²包括own p在内的固定分歧、μ(K) cocycle下降、模p^h的Hilbert90、二挠trace集合的核恢复以及两枚见证素避p。Conrad原Remark3.3–3.4/Theorem3.5已核读；Anni–Siksek原Theorem2已核读并明列重叠。私库原生pull因进程终止及浅历史缺对象未成功，已退避并于07:36UTC重启既有真实pull工作流run48414366706；当前有效私库回执仍为07:04:51UTC。终端离线时按根规则8使用GitHub文本接续；所有更新保持非force。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:31:35.383422+00:00已读5cf76e995f966e51d4edea90e1088fa459d8f027；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 07:43:14 UTC / Astra-serre-272e3495-20261206：results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md完整证明及接续记录同步。
+任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
+核验与边界：全文核对Dc与正1728接触的逐素分配、非高斯整支的p处分歧条件、R2091(9)–(11)实际下降计数及固定Gauss单位。GHS原刊页8 Prop.IV-B.1已直接查看2/√p公式；R181原归一行在同一复尖选型。真实T₁=Σe_jT†Te_j保证同一原分支与全部det扭轨，双不同反射素消去全挠、无良约化于原E的假设。原生私pull中断已由run48414366706/job148982356214在07:37:34UTC成功接替；公/题/私根README均未变，私QUEUE本会话进行中已核。
+实际pull回执：run48414366706/job148982356214 actual git pull --rebase：公2026-12-10T07:37:27Z已读cd40de31e91f82b5d22ec6f3ed6fd5b21fa856f7，私2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；根/题/私根README blob核对无变。

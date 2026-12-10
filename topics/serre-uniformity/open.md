@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md](notes/2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md)；未付量词均保留。
+
+**R2119-positive-shifted-contact-at-every-original-quartic-own-prime**（已证明）：[完整证明](results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md)。任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
+
 **R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields**（已证明）：[完整证明](results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md)。固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
 
 **R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime**（已证明）：[完整证明](results/R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime.md)。任一原异常p>37若3∤v_p(j)，不论满/三次小Cartan惯性、二三处型、外四次惯性及有理分母，都有√Disc(K)·A₊^(p)>p^(1−ε)；A₊^(p)只含q≥5、q≠p的正非三倍j赋值素。实际匹配三次导子介于A₊与18A₊之间。小惯性p≡11(mod12)以全部杀二角色和真实CM/Steinberg商付同一μ12恒等式，去掉旧bc门槛的b；整支接R2086/R2092。D和正分子积仍可任大。
@@ -21,22 +25,6 @@
 **R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes**（已证明）：[完整证明](results/R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes.md)。原满normalizer、满Cartan惯性、own-p缺陷3/6：全部p>37，完整实际三次角色族只要逐一满足Pi准确稳定/误差门或另有真秩零商，则原j必整数。p≡5(mod12)只需匹配c₃；p≡11(mod12)至多c₃和c₂c₃。两个固定六项旋转的Newton斜率互不相交，30列右乘adjugate造非零Laurent C、次数宽≤56；真q处torus特征行须support≤56却≥ceil(2p/3)，故p>83矛盾。53/71由已付9|n维数论证，41/47/59/83由单次公库Actions全圆整数norm-gcd证书排全部q>p+1；无选频率或换剩余嵌入。覆盖浅三次3∥n并合并此前9|n整性，不把两者重计为不同原点覆盖。仍未排整j或全部导子范围。
 
 此前完整页面保存在[2026-12-08-open-before-full_cubic_character_family_integrality_when_n_is_divisible_by_nine-376357dd560f.md](notes/2026-12-08-open-before-full_cubic_character_family_integrality_when_n_is_divisible_by_nine-376357dd560f.md)；未付量词均保留。
-
-**R2119-integrality-from-the-matched-cubic-eigenspaces-of-the-original-full-inertia-twist**（已证明）：[完整证明](results/R2119-integrality-from-the-matched-cubic-eigenspaces-of-the-original-full-inertia-twist.md)。满三次/六次own惯性且p≡8(mod9)：对每个实际s≡1(mod3)匹配cuspidal类型有真非零中央值，即原j为整数；每真导子通过已付Pi稳定/误差门即可。p≡17(mod36)仅需匹配a₃、另一类a₂任大；p≡35(mod36)至多a₃与a₂a₃。固定原CM-order的整Brandt算子替换给全族角色同时非零，故单一a₃情形的任大替换素数组合在删除有限例外之前即整。全Mellin投影Πη秩一位于阶3旋转平凡奇块，而六项算子奇左核唯一可能线在非平凡块，得同一原分母剩余域矛盾。无局部depth、类数或原分母限制；整j与任大全部匹配导子仍未排除。
-
-**R2119-replacing-every-prime-of-a-fixed-cm-order-by-arbitrarily-large-primes-at-full-cartan-inertia**（已证明）：[完整证明](results/R2119-replacing-every-prime-of-a-fixed-cm-order-by-arbitrarily-large-primes-at-full-cartan-inertia.md)。先固定任意无额外单位K、导子因子数k和t-admissible参考a*；除显式B*=6D a*|disc(H)H(0)H(1728)|的有限p外，每个允许inert满惯性层p（含浅三次p≡2,5 mod9及浅四次p≡3 mod8），各位置都有正密度Chebotarev素集，任意替换为其中任大素数后准确原周期仍非零，给真秩零商与有效p-only有限原j名单。实际Ω的prime-to-t角色χ完整保留；清除特征零特征基及逆矩阵分母，以足够高t-adic有限Galois商保证整个可能非半单Brandt格算子同余。删有限例外导子素数后全部组合原曲线（整/非整j）排除。K=−7实际原始角色全存在；量词是先k后p，再任大各导子素数，并非单一p上任意k。
-
-**R2119-full-quartic-inertia-with-unbounded-cartan-discriminants-and-matching-conductors-at-every-level-seven-mod-eight**（已证明）：[完整证明](results/R2119-full-quartic-inertia-with-unbounded-cartan-discriminants-and-matching-conductors-at-every-level-seven-mod-eight.md)。每个p>37、p≡7(mod8)满四次own惯性：原CM包在j≠1728有奇坐标即给其准确2-primary深度零周期非零、真非CM秩零商和有效p-only有限j名单，无D a²上界。对每个p构造正密度无界prime-discriminant K，允许其他任意有限奇素局部符号；每K有两正密度split/inert素集，任意多个混合squarefree导子均保留此非零，所有指定原始p局部角色和各真二次导子均可延拓。删有效有限K名单即全部这些原曲线（整/非整j）不存在。精细p标记每点重数w_j/u_a，未除t|p+1；Mazur模2+Tate+Chebotarev给真实全Hecke模消费者。另付K=−7、p≡8(mod9)满三次的无界导子族。仍非全部K或绝对p界。
-
-**R2119-the-full-odd-cartan-character-family-forces-an-integral-j-at-a-quartic-own-prime**（已证明）：[完整证明](results/R2119-the-full-odd-cartan-character-family-forces-an-integral-j-at-a-quartic-own-prime.md)。原满normalizer、own-p缺陷4满惯性，全部p≡3(mod4)：若每个实际奇Cartan角色ord>4满足本篇准确Pi稳定门/带u_a误差门（或另法逐一有非CM真秩零商），则原j必为整数。p≡7(mod12)只需真a₂；p≡11(mod12)至多a₂和a₂a₃，共同p≥D(a₂a₃)²即足。全奇角色Mellin给Πδ(D_a+D_−a−D_ia−D_−ia)=0；二断点递推、旋转特征基和完整等差根多项式矛盾在每个真分母剩余域成立。order4缺角色是字面零行，可补Mellin而不假造商。取消此前p≡7(mod8)限制；没有排除整j或任大D a²。
-
-**R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes**（已证明）：[完整证明](results/R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes.md)。原p>37潜好超奇异加性e=3,4,6且I_p=C的满惯性分支：由实际Honda指数B取ψ=ψ0^(6/t)、θ=ψ^B，θ≠ψ±；准确Ξ仅保留与own-p同型的射影惯性t=3或2，异型接触及所有极全部消去。仅其真prime-to-p导子a与K进入门：p≥D a²，或p>u_a a_D²4^ωD16^ωa0 T(Da²)²Da²/(h(O_a)L_a²)，即有精确型非CM level-p²非零中心值及每个实际配对扭曲分支上的有理秩零商，并给可计算的仅p有限j名单。a_D|9或4；无类数、分母、深度或其他素支持界，仍不覆盖任大D a²或good-own-p且不推出绝对p界。
-
-**R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level**（已证明）：[完整证明](results/R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level.md)。每一原小惯性p>37、p≡2,5 mod9及任意有限指定奇素局部条件，构造无界极大整环二次域K且v_K≠0 mod3；对每个K有分裂/惰性两正密度素集，任意非空混合平方自由导子积的每组本原局部三次角色都可扩成真全局角色，且每个实际Gross周期非零。删去前条秩零商有效给出的仅p有限候选字段后，全部这些原非CM E（任意分母）不存在。已付超出固定K/小D：无界D、c及因子数可随各p变化；不声称单一K集同时覆盖无穷p，不重计单层Faltings的定性有限性。
-
-**R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants**（已证明）：[完整证明](results/R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants.md)。全体原非CM有理J、任意分母/旋转K/异常p>37：H(J)≤X的异常(J,p)总数≪εX^ε，并有全有理exp(C logX/(log₂X)^(1/6))、整数exp(C logX(log₃X/log₂X)²)统一增长率。用原p+1同源邻点的反足配对S=Σj_i j_hi，逐尖点唯一最高极项恢复matching，真平面模型精确次数δ=(p²+1)(p−1)/2；每根只用一次的Gauss/Mahler高给h[1:J:S]≤(p+2)logX+O(p logp)，CCDN得逐层p^12 X^(2(p+2)/δ)。MW截prime尾，Rémond有效点数支付有限低层，全程不固定K；p≥sqrt(logX/log₂X)的pair仅polylog。严格超越刚登记固定K计数的总覆盖，仍允许每个任大p孤立高点，不给绝对素界或无界反例族。
-
-**R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels**（已证明）：[完整证明](results/R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels.md)。原small-inertia C³分支：模3 Brandt局部单位门保留实际CM packet，对任意有限允许层集合及同一K（vK在各层非零）构造一对共同正密split/inert素集合，任意非空平方自由混合导子积、每个实际primitive cubic η都使真Gross period非零。K=−7给41/47/59/83共同集合，所有此类原非CM点（含整j、任意分母）由R92+R109排除；K=−11另有41的显式F27谱，所有导子真可实现且无素因子数量/大小上限。任固定p的非零实际period经真三色除子映射及degree≤6 torsion界给p-only有效有限原j表，故该导子族充分大成员亦在任固定p排除。层的惯性幺幂正规闭包独立构造共同素类，不声称无限p共同集合或绝对覆盖。
 
 ## 已核对但不计新增覆盖的结构结果
 
