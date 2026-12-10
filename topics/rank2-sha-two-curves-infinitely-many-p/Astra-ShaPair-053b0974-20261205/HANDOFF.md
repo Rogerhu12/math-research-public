@@ -58,8 +58,8 @@ R297 mathad8305d537cb59025448f0fbdc7756ab3eb18060/mainbb6e92599e6ab4d6fe3a3b090e
 - public Actions actual read: 8e8e54a12b929309fe23b2c17cf5bcc489f47142，2026-12-10 05:03:06 UTC
 - private_read_commit: 0b80ea5899aed3ac6cfc26c1b834d8fbfdd30e9f
 - private_pull_observed_utc: 2026-12-10 05:05:54 UTC
-- native_public_read_commit: a1bdbcd51623478db26ee1eddbbbc65f38127bba
-- native_public_pull_observed_utc: 2026-12-10 05:11:55 UTC
+- native_public_read_commit: b5a60b5a89787b97a507aa2841cad5a16695c2d4
+- native_public_pull_observed_utc: 2026-12-10 05:15:04 UTC
 
 [Source90 actual](notes/source90-actual-sync-and-read-scope.md)：run48466934693 attempt2/job148912864509 成功，root7387B完整日志读，三 rules 同 clean。此前 private04:50:12 deadline因失败错过；新 actual不追认，next06:05:54。public 5e7f→2639 的14671B exact uncapped两cut audit已全文读，持久副本待恢复；2639→8e8仍处理。私22条目中两会H全文5149/5302字符及log新增1515/5991字符已读，旧log全文前缀同；QUEUE目标行和route同，公开只记metadata。Source89完整audit/读点沿归档。API comment secondary403退避后05:08恢复，R291更正与R296评论已成功。
 
