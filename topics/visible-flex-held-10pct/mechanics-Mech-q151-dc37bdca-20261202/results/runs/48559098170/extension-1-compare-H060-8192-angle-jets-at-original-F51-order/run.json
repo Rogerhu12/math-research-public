@@ -1,0 +1,35 @@
+{
+  "attempt": "1",
+  "case": "compare-H060-8192-angle-jets-at-original-F51-order",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.json",
+      "--plan-sha256",
+      "b2e8630c6b9d1412474db7caaa68f9ce6d9d6aadf862ac67091b1516bd5a6138",
+      "--cache",
+      "{cache}",
+      "--out",
+      "{out}"
+    ],
+    "name": "compare-H060-8192-angle-jets-at-original-F51-order",
+    "script": "compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.py"
+  },
+  "outputs": {
+    "H060_8192_angular_shoulder_jets_and_original_spline_comparison.json": {"bytes": 9311, "sha256": "5e37b3f44acf9397ee3f22dbc17b0f1fd48b96b56893e3080826b6f0d5758f36"},
+    "W1_native_material_capture/capture.json": {"bytes": 1429, "sha256": "4f7a15d69cbdd31354e176f48936d82a275a652987e25a0b5fd1f0678e0c8339"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "e9f6ac504f0b94cabdb007035245758f8530a24de3edeb119cd7454af240683f",
+  "run_id": "48559098170",
+  "script_sha256": "72535b3676fb47c5d4ad192a2747a37e1b03760c5ab591dc8679e82a8d3e85e0",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "c782d187cbaa6ada3eb6a374fa17f0b70cd35213"
+}
