@@ -1,0 +1,8 @@
+{
+  "source_commit": "5f85381ee38235eb3d04483f18a693173a83e83a",
+  "retained_current_manifest": "results/runs/48433006823/extension-1-read-actual-581-publication-and-579-cancellation-context/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199688503,
+  "registry_sha256": "894fe23f1c0aa1aa60f4e31e05cea1a8c1c7d3876ab915494f3f0fe3014b1da4"
+}
