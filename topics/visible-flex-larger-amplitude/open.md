@@ -49,3 +49,5 @@ R1549 now pays all stated hard geometry at the three wider mouths by a continuou
 [R1553](results/R1553-positive-radial-data-with-the-true-s4-rim-jets.md) pays the true positive-branch trial and complete initial scalar. Solve the remaining finite Darboux equation for one full fixed metric and develop the actual cap with its boundary pose.
 
 The actual R1511 explicit-right original b10 words fail paired Cauchy matching and finite first-field geometry despite reference C=2.68. [Full source and original returns](notes/2026-12-10-r1511-explicit-outer-transfer.md). Retain both original b12 jobs; use genuinely different controlled continuation or finite nonlinear disk input next.
+
+[R1556](results/R1556-single-logarithmic-angular-heights-cannot-meet-a-radial-circle.md) excludes a static height z+A log(1-b cos(mq)), constant A, from becoming radial on a positive-radius circle. This true infinite-spectrum restriction is separate from the finite-spectrum theorem. Continue freely varying full angular data and the actual core/closure, not this compactly supported single-log ansatz.

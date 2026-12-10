@@ -75,3 +75,7 @@
 ## R1555
 
 [Regular polar completion with prescribed finite angular data](results/R1555-regular-polar-caps-with-prescribed-finite-angular-data.md). Exact exterior preservation, freely normalized smooth polar modes and sharp reference curvature infimum; the finite nonlinear movie and both-sided global tube remain open. [Original numerical budgets](notes/2026-12-10-r1555-regular-polar-disk-original-budgets.md).
+
+## R1556
+
+[One logarithmic infinite-angular height cannot become radial at a positive radius](results/R1556-single-logarithmic-angular-heights-cannot-meet-a-radial-circle.md). Exact Darboux consistency bounds rb'/b, giving local Gronwall uniqueness at every zero of b. This excludes that single-log parameterization from a flat mouth, while general infinite angular spectra and the complete problem remain open.

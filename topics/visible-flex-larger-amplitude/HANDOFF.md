@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 readfaa1e3b85d98a5851cf7e3041b91b89056aaed5c at06:10:25 UTC, native48485091466. Root/topic/closed-surface rules unchanged; baseline399122ec09e684825d76d850988b2650ded6e9c2. Hourly/pre-publication pull; immediate NFF pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 read61e557bb23a5f8708876f91d7a55ea2f83ea6928 at06:20:55 UTC, native48486501814 after terminal transport failure. Root/topic/closed-surface rules unchanged; baseline399122ec09e684825d76d850988b2650ded6e9c2. Hourly/pre-publication pull; immediate NFF pull--rebase/read/retry.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/d8b590087959b70d98c0eb359f1c57e1b27df226/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/68992f065cc3a79f789b6b83e6f15dcfdfd57a20/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -38,4 +38,4 @@ R1552 proves rigid closed varying-profile T-nets with nowhere-zero generator, ev
 
 ## Reads, storage and execution
 
-Earlier reads and active storage duties are preserved in the linked preceding H. Native48483417916 read05:56:57Z/05:56:59Z/05:56:57Z@43e05c8043053736eeb49d03846c8adc6decd6f8 for n=3/4/5, each three-rule diff empty. Root single-log search48484513693/job148939955548 returned; root is preparing its exact scope and original-source registration. Keep109004B live reference,342155B Nelder source gap and Run136 obligations; topic<=200000000B,H<10000B.
+Earlier reads and active storage duties are preserved in the linked preceding H. Native48483417916 read05:56:57Z/05:56:59Z/05:56:57Z@43e05c8043053736eeb49d03846c8adc6decd6f8 for n=3/4/5, each three-rule diff empty. [R1556](results/R1556-single-logarithmic-angular-heights-cannot-meet-a-radial-circle.md) excludes one true infinite-angular single-log height from becoming radial at any positive radius. Its necessary augmented determinant bounds rb'/b without dividing a minor. Original48484513693 completed; source/artifact hashes are registered. General free angular spectra remain open. Keep109004B live reference,342155B Nelder source gap and Run136 obligations; topic<=200000000B,H<10000B.
