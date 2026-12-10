@@ -2,48 +2,27 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
+      "number": 1673,
+      "source": "notes/2026-12-10-the-quadratic-ring-class-trace-of-the-original-robert-value-at-the-rank-zero-return.md",
+      "result": "results/R1673-the-ring-class-norm-of-the-robert-class.md",
+      "title": "The quadratic ring class trace of the original Robert value",
+      "summary": "在满标记处理分母，浅三次特征消去第二支。"
+    },
+    {
       "number": 1664,
-      "source": "notes/2026-12-10-fixed-stride-unit-digits-of-the-unshifted-logarithmic-directions-on-the-original-native-ray.md",
+      "source": "notes/2026-12-10-residue-field-growth-of-every-original-first-logarithmic-digit-at-a-vanishing-ordinary-tangent.md",
       "result": "results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md",
-      "title": "Logarithmic digits on every fixed native stride",
-      "summary": "原切向零时每条固定步长都以有界间隙出现一阶对数，另一情形各位置线性加深。"
+      "title": "The residue fields of all native logarithmic digits",
+      "summary": "坏切向时每一个深层一阶对数的残域次数至少线性增长。"
     }
   ],
   "entries": [
     {
-      "number": 1669,
-      "source": "notes/2026-12-10-the-exact-order-of-the-heegner-trace-with-one-deep-cyclic-direction-and-several-shallow-directions.md",
-      "result": "results/R1669-the-order-with-one-deep-and-several-shallow-conductors.md",
-      "title": "Exact order with one deep and several shallow conductors",
-      "summary": "不等深度中逐条斜率的真实迹阶与浅层实际混合导数匹配。"
-    },
-    {
-      "number": 1670,
-      "source": "notes/2026-12-10-a-prescribed-primitive-shafarevich-class-as-the-entire-kernel-over-one-dihedral-ring-class-field-of-minimum-degree.md",
-      "result": "results/R1670-a-prescribed-class-as-the-whole-kernel-at-minimum-degree.md",
-      "title": "A prescribed class as the whole kernel over a minimum-degree field",
-      "summary": "三次原始的维四无限情形下，每个原始向量在一个二面体环类域中给出确切限制核与互补范数。"
-    },
-    {
-      "number": 1671,
-      "source": "notes/2026-12-10-full-kummer-independence-of-the-ordinary-wild-orbit-after-the-forced-theta-translation.md",
-      "result": "results/R1671-full-kummer-independence-of-the-ordinary-wild-orbit.md",
-      "title": "Full Kummer independence of the ordinary wild orbit",
-      "summary": "普通循环原像归一后真野轨给出全部Kummer坐标和当地迹零对数格。"
-    },
-    {
-      "number": 1672,
-      "source": "notes/2026-12-10-prime-auxiliary-moduli-for-the-full-robert-derivative-coordinates-and-simultaneous-study-primes.md",
-      "result": "results/R1672-prime-auxiliary-moduli-for-the-robert-derivative.md",
-      "title": "Prime auxiliary moduli for the full Robert derivative",
-      "summary": "几乎每个单辅助素数同时对一组增长的研究素数给出满射线坐标。"
-    },
-    {
-      "number": 1673,
-      "source": "notes/2026-12-10-the-ring-class-norm-of-the-robert-class-from-a-full-level-rank-zero-return.md",
-      "result": "results/R1673-the-ring-class-norm-of-the-robert-class.md",
-      "title": "The ring class norm of the Robert class",
-      "summary": "满标记换位回到秩零参考，给出真正环类范数的非零性。"
+      "number": 1674,
+      "source": "notes/2026-12-10-prescribed-selmer-lines-at-every-depth-and-the-exact-character-support-of-the-cyclic-kernel.md",
+      "result": "results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md",
+      "title": "Prescribed Selmer lines and exact cyclic character support",
+      "summary": "在任意剩余维数以任意精度指定所有正号行；真实循环域缺层数、限制核与范数指数均受同一公共阶控制。"
     }
   ]
 }
