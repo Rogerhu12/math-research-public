@@ -31,3 +31,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R334: 每个整收缩都在同一严格点线上
 变辅助素数不降公共因子的赋值；需直接控制原双变量系数。 [R334](results/R57-three-hundred-thirty-fourth-supplement-divided-stark-determinants-and-the-joint-original-kummer-cell.md).
+
+### R335: 第五位每个外惰素数的幂次下界
+要上控这些强制外因子的总贡献；各自下界还不矛盾。 [R335](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md).

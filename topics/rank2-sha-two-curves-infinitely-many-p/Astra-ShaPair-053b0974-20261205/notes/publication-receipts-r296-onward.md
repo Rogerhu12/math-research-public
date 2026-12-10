@@ -136,3 +136,5 @@
 - R332 proof f410c600b063ddc285af4defff54a1b652bb8f15, main 105d9cf11c86e0ec594af8ef19c269e462d508c0 (remote proof exact), #85 comment 7582186878.
 
 - R333 proof 51dd41bf9daa55c237b0751a2593be9fa62a6b31, main 51dd41bf9daa55c237b0751a2593be9fa62a6b31 (remote proof exact), #85 comment 7582335461.
+
+- R334 proof a5016c5fd12edddc3a1c434c3041003b1769a982, main ad51e309a26abae54e8f1489e5f623b4168ef1c6 (remote proof exact), #85 comment 7582368903.

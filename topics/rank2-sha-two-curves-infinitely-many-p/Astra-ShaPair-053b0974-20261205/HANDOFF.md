@@ -22,6 +22,10 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-thirty-fourth-supplement-divided-stark-determinants-and-the-joint-original-kummer-cell.md)：对所有整测试，除后 Stark 角色恰张成 Fitt₁(A_n)·x_n。任固定辅助域相容的 Frobenius 条件下，共同分裂素理想同时选中两条严格点单位坐标的比例 (1−p⁻²)²。未控原公共因子。
 
+## R335：第五位每个外惰素数的幂次下界
+
+[全证](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md)：任 α<5/12，任大窗 ≫X^(1−α−ε)/log X 个原研究素数，同时对两条曲线所有 R329 外惰素数有 ℓ≫p^α、ℓ^e≫p³log p，保留五轴射线。已核 Thorner–Zaman Cor3.1 及例外零区域。未上控范数。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -33,5 +37,5 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 - api_public_read_commit: b5ae446eb7a4fa1849d3080fc1c2c4bc2acf33d3
 - api_public_read_observed_utc: 2026-12-10 10:03:20 UTC (not a literal pull)
 
-逐次读点见上期交接及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私库上次实际拉取 09:20:26 UTC，私有读点另在本地交接，根规则同，干净；后续恢复中。每次pull只读README变更，双库每小时至少一次。H<10000B、open<30000B、单文<100000B、log条≤5行，逐结论推，nFF即重基再推。协调 #85。
+逐次读点见上期交接及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私库已恢复正常实际拉取，私有读点另在本地交接，根规则同，干净。每次pull只读README变更，双库每小时至少一次。H<10000B、open<30000B、单文<100000B、log条≤5行，逐结论推，nFF即重基再推。协调 #85。
 2026-12-10 10:04:15 UTC 公库恢复实际pull e37fde531bcdc3c4924527535ce5fae9c5ca6e73 双规则同。

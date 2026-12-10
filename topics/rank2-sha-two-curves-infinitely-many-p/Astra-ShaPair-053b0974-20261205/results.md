@@ -378,3 +378,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.333.** [Exact coinvariants and discrete slopes](results/R57-three-hundred-thirty-third-supplement-exact-two-variable-class-group-control-and-a-finite-difference-test-away-from-the-tate-point.md). Exact wild coinvariants and a finite two-variable Gauss valuation test, with a prescribed precision from tame data.
 
 - **R57.334.** [All divided characters and a joint prime selection](results/R57-three-hundred-thirty-fourth-supplement-divided-stark-determinants-and-the-joint-original-kummer-cell.md). The actual divided determinant characters span exactly the first Fitting ideal times the primitive strict Kummer character on each curve.
+
+- **R57.335.** [Every odd inert auxiliary divisor](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md). Eliminate the first logarithmically many CRT representatives while retaining a power-sized family of study primes for both original curves.

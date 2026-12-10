@@ -322,3 +322,6 @@ Exact wild coinvariants and a finite two-variable Gauss valuation test, with a p
 
 ### R334 — 每个整收缩都在同一严格点线上
 The actual divided determinant characters span exactly the first Fitting ideal times the primitive strict Kummer character on each curve.
+
+### R335 — 第五位每个外惰素数的幂次下界
+Eliminate the first logarithmically many CRT representatives while retaining a power-sized family of study primes for both original curves.
