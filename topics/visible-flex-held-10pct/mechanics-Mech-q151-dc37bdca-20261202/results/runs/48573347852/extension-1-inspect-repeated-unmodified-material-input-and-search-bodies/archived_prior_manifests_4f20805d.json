@@ -1,0 +1,8 @@
+{
+  "source_commit": "bd487f41a102af13204a06e30a0505879f69bdff",
+  "retained_current_manifest": "results/runs/48573347852/extension-1-inspect-repeated-unmodified-material-input-and-search-bodies/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 56706,
+  "tracked_directory_before_bytes": 199790619,
+  "registry_sha256": "0df0260ea0c8cd44c34cf9d753229946144c0df7fea11989eaa8e25f99d7cbde"
+}
