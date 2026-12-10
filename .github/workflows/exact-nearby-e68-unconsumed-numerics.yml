@@ -1,0 +1,91 @@
+name: Locate unconsumed reproducible numerical outputs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-unconsumed-numerics.yml'
+permissions:
+  contents: read
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /.github/workflows/*.yml
+            /topics/visible-flex-exact-nearby/**/*.py
+            /topics/visible-flex-exact-nearby/**/*.js
+            /topics/visible-flex-exact-nearby/**/*.mjs
+            /topics/visible-flex-exact-nearby/**/*.cpp
+            /topics/visible-flex-exact-nearby/**/*.sh
+            /topics/visible-flex-exact-nearby/notes/*e68bc6c3*receipt.json
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > "$RUNNER_TEMP/e68-rule-read.py" <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          changed=False
+          for path,want in [
+              ('README.md','6ca87415936647a893e6ea85735f96498077e27f'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+
+          set -o pipefail
+          python -u "$RUNNER_TEMP/e68-rule-read.py"
+      - name: Identify standalone terminal calculations without any script dependencies
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          root=Path('topics/visible-flex-exact-nearby')
+          notes=root/'notes'
+          files=[p for d in (root,Path('.github/workflows')) for p in d.rglob('*') if p.suffix in ('.cpp','.js','.py','.mjs','.sh','.yml')]
+          assert len(files)>1000
+          text='\n'.join(p.read_text(errors='ignore') for p in files)
+          out=[]
+          for p in sorted(notes.glob('*e68bc6c3*receipt.json')):
+              stem=p.name[:-len('-receipt.json')]
+              gen=notes/(stem+'.mjs')
+              if not gen.exists():continue
+              key=stem.split('e68bc6c3-')[-1]
+              if key+'-receipt' in text or key.removeprefix(key.split('-')[0]+'-')+'-receipt' in text:continue
+              if not 'console.log' in gen.read_text() or 'process.argv' in gen.read_text():continue
+              try:
+                  value=json.loads(p.read_text())
+              except ValueError:
+                  continue
+              if not isinstance(value,(dict,list)):continue
+              out.append(p)
+          print('REDUNDANT',len(out),sum(p.stat().st_size for p in out))
+          for i in range(0,len(out),30):
+              print('NUMERICAL_OUTPUTS',json.dumps([p.name for p in out[i:i+30]]))
+          PY
