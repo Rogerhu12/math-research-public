@@ -1,0 +1,64 @@
+{
+  "source": "49f999c4c6e4d645d497b9b10161e4ad966d475e",
+  "phase": [
+    "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    15524,
+    "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+  ],
+  "paths": [
+    [
+      "H150",
+      0.1,
+      [
+        "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+        66302,
+        "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28"
+      ]
+    ],
+    [
+      "H150",
+      0.2,
+      [
+        "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+        65881,
+        "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e"
+      ]
+    ],
+    [
+      "H150",
+      0.4,
+      [
+        "results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv",
+        65177,
+        "2d2faf1ac49a2ccadb37a23c7a5e0484a5d52a06952b1c3c7bd540470b562ec9"
+      ]
+    ],
+    [
+      "H150",
+      0.6,
+      [
+        "results/H060_L2_fixed_125_4f20805d.csv",
+        60340,
+        "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+      ]
+    ],
+    [
+      "H150",
+      0.8,
+      [
+        "results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+        64706,
+        "f5f43d4e7bae7ad4d6b2c4e3e75746ae0260191c3f26e26a88fb5f03a7940e0a"
+      ]
+    ],
+    [
+      "D150",
+      0.6,
+      [
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+        63732,
+        "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d"
+      ]
+    ]
+  ]
+}
