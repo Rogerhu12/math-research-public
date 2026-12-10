@@ -337,3 +337,8 @@ free50保留ordinary ΔΠ，657保留原uniform paired scalar顺序，当前598�
 同批H6 runtime reader16291 B/b6cfbe76…整读固定7765d9c8…的239299 B原ritz_result，核原run/summary，再输出实际runtime及9+14冻结源身份；当前侧绑定574 actual owner的20359 B/d445e133…生产参数。当前H6实际runtime及两侧误差界无证仍null，未以609 H8环境替代。两个行政恢复入口仅增加本CASE，99989 B的较大入口仍小于100000 B。纯读不求平衡、不遍历材料。
 
 610 H6 job148928650081、607 H2 job148903013558、604两邻点148880140903/148880140915在06:06 UTC均Step7；继续原材料游标。R60双仓真实pull为05:55:28.609199/05:57:42.741400，三README同；完整1548 B/c841182e…回执根已核。R61预定06:35:28请求、06:55:28前真pull。611请求只含天然cache重试和旧H6纯读；新接受平衡场0。
+
+
+## Batch 612 — 仅重试尚未执行的旧 H6 环境纯读
+
+611 run48485303681的纯读job148942636565在Step4安装依赖失败；5/6/7均skipped，固定43bb4cd0…的run.json **1069 B/a76f7d090f462c01f6f35b317f729d4c85596eacf0a96785b33c3e051131dd0c**，outputs={}。06:12:31 UTC单job rerun请求得到403：同一run仍在运行。天然cache job148942636613已经通过安装且在恢复阶段，保留它；612将相同runtime job单独提交，代码、输入计划与各固定来源逐字不变，不重发cache或任何物理工况。[完整记录](notes/batch612_retry_the_unexecuted_old_H060_runtime_reader_4f20805d.json)。这次尚无runtime结果，也无新积分/平衡场。

@@ -1,23 +1,7 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 611,
+  "batch": 612,
   "jobs": [
-    {
-      "name": "cache-H080-M24-36-natural",
-      "script": "assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
-        "--plan-sha256",
-        "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
     {
       "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
       "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",

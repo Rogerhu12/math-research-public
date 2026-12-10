@@ -1,0 +1,89 @@
+{
+  "schema": "q151-batch612-retry-the-unexecuted-original-H060-runtime-reader-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 612,
+  "baseline": {
+    "commit": "d2abb4c36ef78afa4cdb82696ca91e24edacd5a8",
+    "parent": "68992f065cc3a79f789b6b83e6f15dcfdfd57a20",
+    "root_tree": "4d6e6c39934696909b72b7dbbd75874ff6139b81",
+    "current_head": "d2abb4c36ef78afa4cdb82696ca91e24edacd5a8",
+    "engineering_tree": "e677fd5eed8539654658fc18eff05f93af6083c1",
+    "engineering_bytes": 197251121,
+    "files": 14,
+    "attempts": 1
+  },
+  "actual_failed_execution": {
+    "run_id": 48485303681,
+    "job_id": 148942636565,
+    "source_commit": "d2abb4c36ef78afa4cdb82696ca91e24edacd5a8",
+    "install_step": "failure",
+    "source_recovery": "skipped",
+    "administrative_restore": "skipped",
+    "solver_step": "skipped",
+    "outputs": {},
+    "run_receipt": {
+      "ref": "43bb4cd0ea50b2002837e688ef7e3da5809b6577",
+      "path": "results/runs/48485303681/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/run.json",
+      "bytes": 1069,
+      "sha256": "a76f7d090f462c01f6f35b317f729d4c85596eacf0a96785b33c3e051131dd0c",
+      "git_blob": "be5d4390e6962a2ea5ee4df60f4bb46bcf914db3"
+    }
+  },
+  "single_job_rerun_request": {
+    "requested_job": 148942636565,
+    "success": false,
+    "http_status": 403,
+    "reason": "The workflow run containing this job is already running",
+    "observed_utc": "2026-12-10T06:12:31Z"
+  },
+  "action": "Submit a separate request containing only the same unexecuted read-only runtime job. The active H080 reference-cache job and all existing physical continuations are omitted.",
+  "job_unchanged": {
+    "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
+    "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+    "args": [
+      "--plan",
+      "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+      "--plan-sha256",
+      "4db803dee7b3dddfb45509852df10aa478adcc51d1240171005e34803287915b",
+      "--out",
+      "{out}"
+    ]
+  },
+  "unchanged_code_and_plan": [
+    {
+      "path": "scripts/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "bytes": 16291,
+      "sha256": "b6cfbe762f8eda16db0efd61f312387b7a91835f84228b9f633bbd6a5fa4ac39",
+      "git_blob": "d77c2ec4a1236293370acbc3bb281d614238087a"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+      "bytes": 4549,
+      "sha256": "4db803dee7b3dddfb45509852df10aa478adcc51d1240171005e34803287915b",
+      "git_blob": "69e9d2f68f4805a4c88156b3c7009ca3cb002f0a"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d_job.json",
+      "bytes": 440,
+      "sha256": "1dc55c928615bfa0c012190401714d9fed006d7a2a74f53008958126220f9d15",
+      "git_blob": "21e57edb4ad6cb9db795eef7d17d1e5fc8c83164"
+    }
+  ],
+  "running_H080_cache": {
+    "run_id": 48485303681,
+    "job_id": 148942636613,
+    "install_step": "success",
+    "last_observed_step": 6,
+    "status": "in_progress"
+  },
+  "new_material_integrations": 0,
+  "new_equilibrium_solves": 0,
+  "new_reference_constructors": 0,
+  "scientific_acceptance_changed": false,
+  "new_master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 568,
+    "sha256": "8afd08a5872a7658a13e1ca887e895a43f3a1feb7bf3add6a93fc9b225cf67a7",
+    "git_blob": "aa0f41ce9057bd8a03068aff2eefc449aeb70fe7"
+  }
+}
