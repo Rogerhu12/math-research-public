@@ -45,3 +45,9 @@
 全实Weil迹以共同二幂分母覆盖任意有限组研究素数的全部指定深筒，每一共轭保局部范一要求。主单位窄化另有范数下界；未消原stride成本。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
 
 实际同步：2026-12-10 09:55:33 UTC，Actions run 48519560970 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **23f27f930e79a75474ddd2968f726ffbcca3cf89**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1583补证：A primitive auxiliary derivative of the actual W system
+
+有限Teich影子与Ohshita理想产生原W系统本原导数，层数由opposite剩余类群给出。全指定严格类可在辅助处同时为零；不需底η本原。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
+
+实际同步：2026-12-10 09:55:36 UTC，Actions run 48519560970 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dc51ea8f40f215f9cd4777a47ca574ae5caf27d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
