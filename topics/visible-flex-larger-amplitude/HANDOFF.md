@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 2261145b0d449e0d1aa559c9c8a7f2bc9e8f6332
+Latest README comparison: 253ae0a7618840f62c5d5f581a9cc2acd83d99fb
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -25,3 +25,5 @@ R1638's modified bent plate has $D_0<9.95$, reach $\ge.999$, six-label motion $>
 [R1646](results/R1646-a-narrow-speed-and-area-enclosure-for-the-common-conformal-motion.md) encloses R1640's actual common-conformal center correction in $.1h+[-.006,.0045]$ with area scale above $.9979$. [Full time and spatial integrals](notes/2026-12-10-r1646-integrated-spatial-affine-enclosures.md) lift the marked and unmarked bounds to $.4718D_0$ and $.0789D_0$ and reduce the tube test to unscaled radius $.29814$.
 
 [R1645](results/R1645-a-true-isometric-saddle-collar-across-a-moving-zero-of-the-bent-plate.md) constructs a true isometric saddle collar through a moving longitudinal curvature zero. The [whole-edge extension](results/R1645-four-whole-longitudinal-saddle-strips-on-the-thick-plate.md) covers all four $8.8$-long edges on fixed widths $0<w\le1$, with $D_0<9.96$, all-time reach $>.998$, six-mark motion $>2$ and image change $>.41$. The intervening returns still need the full metric. The [scalar side equations and full offset criterion](results/R1645-a-scalar-return-and-normal-offset-test-for-the-complete-plate.md) allow a variable transverse profile.
+
+[R1650](results/R1650-two-opposite-isometric-folds-from-one-flat-circular-collar.md) attaches two opposite isometric folds inside a whole flat circle. A free smooth function moves their shared characteristic while both rotational sectors stay fixed. The compact disk with asymmetric backing has $D_0<4.15$, reach $\ge.52$ and positive image change. The second disk and large motion remain open.

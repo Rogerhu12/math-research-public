@@ -63,3 +63,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1638](results/R1638-a-thick-bent-plate-with-two-developable-faces-and-six-material-marks.md) The saddle-edged plate needs an actual full-metric extension on the two broad sides. Keep the exact face and end traces and all six material marks, and recheck the tube on any changed body.
 
 [R1645](results/R1645-a-true-isometric-saddle-collar-across-a-moving-zero-of-the-bent-plate.md) Join the four complete common-metric saddle strips on the [extended plate](results/R1645-four-whole-longitudinal-saddle-strips-on-the-thick-plate.md) through both actual returns. The signed glancing solution allows moving simple zeros, but the free upper and lower developments do not automatically meet.
+
+[R1650](results/R1650-two-opposite-isometric-folds-from-one-flat-circular-collar.md) Join the inner boundary of the opposite folds to an actual cap. Their characteristic can be steered by one function per wedge while keeping the exterior and both rotational sectors fixed. Recover the tube and the large material motion on the same closed surface.
