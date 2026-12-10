@@ -94,3 +94,91 @@ $$
 This is $O(\log(2M))$ uniformly. To see this take $\delta=1/\log(3M)$ and bound the sum by $e\zeta(1+\delta)\prod_{\ell\mid M}(1-\ell^{-1-\delta})$. The ratio of the product to $\varphi(M)/M$ is at most $\exp(\delta\sum_{\ell\mid M}\log(\ell)/(\ell-1))\le\exp(\delta\log M)$. There are only a fixed number of choices of $s,\epsilon$ and $g\mid s$. This proves (7).
 
 For the actual numerical ratio $h_{Nj}/h_{Nj+6}$ the remaining factor after extracting $v_{Nj}/v_{Nj+6}$ is the reciprocal of the ratio in (7). In an $m$-row determinant with all used sums $j$ in $[1,2m]$, clearing this known multiplier in either direction entrywise costs at most $m\log L_{N,m}=O(m^2\log(2N))+o_N(m^2)$. This concerns the common denominator cost of the multipliers, not equality of the two determinants up to a scalar. Equations (4) and (5) remove all common prime factors from the residual reference sequence outside $S$. They do not yet provide a simultaneous change of basis in a single Hankel determinant with small coefficients, or an upper bound on all the individual residual denominators. The usual-primary infinitude question remains open.
+
+
+## 补证：A common quotient of two original Taylor coefficients
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-one-quotient-of-two-original-theta-taylor-coefficients-at-split-and-inert-primes.md)。以下保留全部证明正文。
+
+# One quotient of two original theta Taylor coefficients at split and inert primes
+
+Let $C=\sigma^{90}P_{225}(x^3)$ be the original marked coefficient-225 section in its Néron additive coordinate. Write $h_n=D^nC(0)$ and $c_n=h_n/n!$. At every index where the denominator is nonzero put
+$$
+     K_n=h_6\,c_n/c_{n+6}
+        =(n+1)\cdots(n+6)\,h_6\,h_n/h_{n+6},\qquad h_6=35\cdot6!.
+                                                                    \tag{1}
+$$
+For $90\mid N$, all $K_{Nj}$ for $j\ge0$ are defined, and $K_0=0$. At each of the two reduction types the order of the native analytic interpolation at zero is one precisely when the whole usual primary group of $E_{225}/\mathbf Q$ is finite. At the split primes the connected Euler factors must be removed in this assertion. We work away from the fixed exceptions to the two comparisons.
+
+## Exact removal of both factorials at the inert primes
+
+Use $Q=q+1$, the curvature scalar $\gamma$ of valuation $-1$, and the integral restricted series $M_r$ in [the inert residue classes and the six-step reference](../notes/2026-12-10-the-exact-inert-factorial-content-of-the-original-theta-jets-and-the-collective-cost-of-the-six-step-reference.md). Thus
+$$
+ c_{Qm+r}=\gamma^m M_r(m)/m!,\qquad
+ M_r(X)=\sum_{l\ge0}(X)_l\gamma^{-l}
+           [z^{r+Ql}]\exp(-\gamma z^Q)C(z),\qquad 0\le r<Q .
+$$
+It follows in characteristic zero that
+$$
+ K_{Qm+r}=
+ \begin{cases}
+ h_6\,M_r(m)/M_{r+6}(m), & r+6<Q,\\
+ h_6\,(m+1)\gamma^{-1}M_r(m)/M_{r+6-Q}(m+1), & r+6\ge Q.
+ \end{cases}                                                        \tag{2}
+$$
+These are identities of meromorphic values, with (1) evaluated only when defined. In the native class $r=0$ the numerator is the actual signed Newton interpolation and $M_6\equiv35\bmod q$ on the closed unit disk. In particular $q=89$, for which $Q=90$, gives the asserted nonvanishing of all $h_{Nj+6}$ at the indicated strides.
+
+More precisely let
+$$
+                        b_q=1-\frac{q+7}{5(q-1)} .
+$$
+On the open disk $|X|_q<q^{b_q}$ the denominator $M_6$ has absolute value one, and the numerator is analytic. For either of $r=0,6$, the valuation of the coefficient multiplying $(X)_l$ is at least $b_ql$ for every $l\ge1$, by the corrected-sigma bound in the linked source. Its product with $(X)_l$ thus has norm less than one and the series converges uniformly on each strictly smaller closed disk. This proves the claim since $M_6(0)=35$. The [full inert order criterion](../notes/2026-12-09-the-fixed-degree-fourteen-polynomial-of-the-coefficient-225-theta-section-and-its-full-inert-order.md) gives $M_0(0)=0$ and $M'_0(0)\ne0$ precisely at a finite usual primary group. If $Q\mid N$, this is the criterion for a simple zero of $K_{Ns}$ at $s=0$. When the primary group is infinite, $K_{Ns}/s^2$ is analytic throughout $|s|_q<q^{v_q N+b_q}$. The parameter is $X=Ns/Q$ in (2).
+
+## The corresponding degree-six moment at a split prime
+
+Use the measure $\nu$ on $\mathbf Z_q^\times$, $\Omega,\kappa$ and $\alpha=\pi/\bar\pi$ from [the opposite-ray formulation](../notes/2026-12-10-the-exterior-euler-formula-and-the-radial-sequences-of-one-fixed-theta-germ.md). For $q-1\mid N$, $e=1+v_q N$, put
+$$
+ F(s)= h_6\Omega^6\,
+ \frac{\int\langle x\rangle^{Ns}\,d\nu(x)}
+      {\int x^6\langle x\rangle^{Ns}\,d\nu(x)},\qquad
+ G(s)=(Ns+1)\cdots(Ns+6)F(s).
+$$
+Here $\langle x\rangle$ is the principal-unit part. For $|s|_q<q^{e-1/(q-1)}$ the exponentials converge and differ from one by a quantity of norm strictly below one on each smaller closed disk. At zero the denominator is $(1-\kappa\alpha^6)\Omega^6 h_6$, a unit. Consequently it is a unit throughout the disk. Since the unit mass is zero,
+$$
+              F(0)=0,\qquad F'(0)=\frac{N I_q}{1-\kappa\alpha^6},
+       \qquad I_q=\int\log_q(x)\,d\nu(x),                            \tag{3}
+$$
+where $\log_q$ in the integral denotes the $q$-adic logarithm with $\log_q q=0$. For positive integers $j$ the exact equality is
+$$
+                K_{Nj}=G(j)\frac{1-\kappa\alpha^{Nj+6}}
+                                      {1-\kappa\alpha^{Nj}} .
+$$
+This retains the two distinct Euler corrections and in particular $v_q(K_{Nj}-G(j))\ge Nj$. The original split tangent criterion makes the native zero of $G$ simple at precisely the finite usual primary groups. At an infinite primary group, $G(s)/s^2$ is analytic throughout the same open disk. The polynomial in $G$ has value $6!$ at zero, a unit at the good primes.
+
+## Nonzero minors in a linear window and the two local lower bounds
+
+For $90\mid N$ let $J^{(6)}_m(N)$ be the integral ideal generated by the reduced rational numerators of all nonzero determinants with entries $K_{N(x_i+y_j)}/(x_i+y_j)^2$, with both lists of nonnegative integers strictly increasing and all sums at least $2m$. Each $m$ has a nonzero witness with all sums bounded by $C m$ for an absolute constant $C$ independent of $N$. Indeed [the finite usual 89-primary calculation](R1516-the-usual-89-primary-group-of-the-curve-with-coefficient-225-is-zero.md) and (2) give one simple zero at this fixed prime. Put $A=N/90$. The integral series $M_0(X)/X$ is integral on $\mathbf Z_{89}$ with nonzero constant, and $M_6$ is a unit. Hence every value at a positive integer $t$ satisfies
+$$
+ v_{89}(K_{Nt}/t^2)\ge v_{89}(A)-v_{89}(t);
+$$
+at $t=89^b$ it has valuation $v_{89}(A)-b+v_{89}(M'_0(0))$ for all sufficiently large $b$, uniformly in integral $A\ne0$. Use consecutive lists with central reverse diagonal $t=89^b$ and offsets of absolute value at most $m-1$. Taking the least $b$ beyond the fixed threshold with $89^b>4m\,89^{v_{89}(M'_0(0))+1}$ makes the reverse diagonal strictly lower in valuation than every off-diagonal entry. Its permutation is uniquely minimal, proving nonvanishing and the linear bound. The sign or vanishing of individual off-diagonal terms makes no difference.
+
+For any good prime $q$ whose usual primary group is finite, $v_q J^{(6)}_m(N)=0$ for all $m$, including strides where $q-\chi(q)$ does not divide $N$. Multiply both lists by $(q-\chi(q))/\gcd(q-\chi(q),N)$ to pass to a native stride, at a unit cost. On that subgrid the simple pole of $K_{Nt}/t^2$ at $t=0$ has the same reverse-diagonal consequence. At split $q$ apply the analytic formula first. The actual error has valuation at least $Nt-2v_q(t)$ and tends to infinity as the central positive integer $q^b$ tends to infinity. The chosen determinant has negative valuation for large $b$, hence its reduced numerator is a unit.
+
+At a good $q$ with infinite primary group and native stride, the same ideals satisfy
+$$
+ \liminf_{m\to\infty}\frac{v_q J^{(6)}_m(N)}{m^2}
+   \ \ge\
+ \begin{cases}
+     1+v_qN, &q\ {\rm split},\quad q-1\mid N,\\[2mm]
+     b_q+v_qN+1/(q-1), &q\ {\rm inert},\quad q+1\mid N .
+ \end{cases}                                                        \tag{4}
+$$
+To see this, for either of the analytic divided functions above take any positive rational $\rho$ below its displayed radius exponent. Write its Taylor series as $\sum a_k s^k$; there is a constant $c_\rho$ with $v_q a_k\ge\rho k-c_\rho$. The coefficient of $x^u y^v$ in the expansion at $x+y$ then has valuation at least $\rho(u+v)-c_\rho$. Cauchy–Binet on the two monomial bases uses strictly increasing exponents on each side. Each determinant of integer monomials is divisible by the ordinary Vandermonde in its arguments and consequently by $\prod_{j=0}^{l-1}j!$ in size $l$. Taking polynomial truncations and then limits gives for every such analytic minor the bound
+$$
+  \rho\,l(l-1)-c_\rho l+2\sum_{j=0}^{l-1}v_q(j!)
+    \ge (\rho+1/(q-1))l^2-O_{\rho,q,N}(l\log(2l)).
+$$
+At the split primes an entry error for $t=x_i+y_j\ge2m$ has valuation at least $Nt-2v_q(t)\ge2m(1+v_qN)$ (use $v_q(t)\le t/q$ and $q-1\mid N$). Expansion by rows and columns with $k$ errors therefore pays at least $2mk(1+v_q N)$ plus the bound for the analytic minor of size $m-k$. This preserves the stated leading coefficient. At inert primes there is no entry error. Let $\rho$ tend to the indicated exponent. This proves (4) for the same rational minors.
+
+In (1), dividing each $h_n$ by its explicit inert factor $D(n)$ introduces only $(n+1)\cdots(n+6)D(n)/D(n+6)$ outside the residual ratio $v_n/v_{n+6}$. On $n=Nj$, $1\le j\le2m$, the joint denominator cost of the $D$-ratios is $O(m^2\log(2N))$ in an $m$-row determinant by the linked factorial-content proof. The reciprocal of the displayed polynomial has the same bound by its linear-factor case. The residual $v_{Nj+6}$ have unit ideal on every tail, also proved there. A joint upper bound of the required order for the residual contributions in these very determinants has not yet been obtained. The lower bound concerns a quotient of two Taylor coefficients of the one original theta section, with its genuine derivative at both reduction types.
