@@ -2,55 +2,33 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1597,
-      "source": "notes/2026-12-10-the-exact-split-order-of-the-same-higher-weight-groups-and-one-hermite-test-at-either-type.md",
-      "result": "results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md",
-      "title": "The exact ordinary order and one common Hermite test",
-      "summary": "分裂处全群长为原导数赋值的两倍；两型原主部有限均等价于某个允许权的固定两行比赋值严格小于两倍深度。"
+      "number": 1601,
+      "source": "notes/2026-12-10-the-primitive-reference-heegner-point-and-the-first-tangent-of-the-inert-conductor-one-orbit.md",
+      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
+      "title": "The primitive reference point on the original neighbor orbit",
+      "summary": "惯性进行类的参考Heegner点本原，目标点的实际Mordell–Weil指数为有限伴随群半长。"
     },
-    {
-      "number": 1599,
-      "source": "notes/2026-12-10-a-split-conductor-in-the-cubic-cm-factor-and-independent-leading-coefficients-after-removing-the-original-elliptic-factor.md",
-      "result": "results/R1599-the-fourth-derivative-at-every-nontrivial-angle.md",
-      "title": "A split auxiliary conductor and independent leading factors",
-      "summary": "同一旧三次CM因子可引入分裂辅助导子，在去除原椭圆因子后得到独立的首系数。"
-    },
-    {
-      "number": 1600,
-      "source": "notes/2026-12-10-the-split-weight-two-companion-mordell-weil-logarithm-and-the-whole-finite-quotient-on-the-ordinary-katz-axis.md",
-      "result": "results/R1600-the-integral-orders-at-all-inert-companion-places.md",
-      "title": "The ordinary companion, its logarithm and its finite quotient",
-      "summary": "分裂处对调角色的原Katz赋值精确为有限商长加两倍局部点指数。"
-    },
-    {
-      "number": 1600,
-      "source": "notes/2026-12-10-the-opposite-weight-two-companion-and-the-toric-derivative-on-the-original-curve-at-split-and-inert-primes.md",
-      "result": "results/R1600-the-integral-orders-at-all-inert-companion-places.md",
-      "title": "The opposite companion and the actual toric derivative",
-      "summary": "反角因子用固定三次CM形式控制，得到两型原曲线真正的环面一导。"
-    }
-  ],
-  "entries": [
     {
       "number": 1601,
-      "source": "notes/2026-12-10-the-index-between-two-actual-heegner-points-on-the-same-cubic-twist-line-at-an-inert-study-prime.md",
+      "source": "notes/2026-12-10-the-two-fixed-waldspurger-values-in-the-first-differential-of-the-actual-heegner-parametrizations.md",
       "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
-      "title": "Two original Heegner points on a single cubic twist line",
-      "summary": "惯性p≡−1模360，目标与参考的真实Heegner点在同一直线上；两点比的赋值精确为目标伴随群半长。"
+      "title": "The fixed Waldspurger periods of both old differentials",
+      "summary": "在同一个旧环面和固定角上，参考微分首项非零，目标微分首项严格为零。"
     },
     {
-      "number": 1602,
-      "source": "notes/2026-12-10-split-prime-lifts-of-the-original-gross-zagier-point-through-every-power-of-the-study-prime.md",
-      "result": "results/R1602-lifting-the-original-point-through-powers-of-the-study-prime.md",
-      "title": "Lifting the original point through powers of the study prime",
-      "summary": "辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。"
+      "number": 1601,
+      "source": "notes/2026-12-10-a-fixed-horizontal-primitive-and-the-divided-heegner-coefficient-at-the-original-rank-two-curve.md",
+      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
+      "title": "One fixed horizontal primitive and the first divided coefficient",
+      "summary": "固定水平原函数的第p+2系数为单位当且仅当目标点指数为一，对应伴随群长二。"
     },
     {
-      "number": 1603,
-      "source": "notes/2026-12-10-the-complete-native-logarithmic-tangent-at-an-ordinary-prime-from-one-opposite-isogeny.md",
-      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
-      "title": "The entire original tangent from one opposite isogeny",
-      "summary": "普通指定平凡驯角的原一导在全部精度由一条对侧同源的非零核和固定整微分序列计算。"
+      "number": 1601,
+      "source": "notes/2026-12-10-the-all-orders-horizontal-reduction-and-a-global-cartier-primitive-for-the-heegner-differential.md",
+      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
+      "title": "Horizontal congruences and a global Cartier primitive",
+      "summary": "全部水平角的首精度返回同一标量；原微分的整体有理原函数只需固定支持。"
     }
-  ]
+  ],
+  "entries": []
 }
