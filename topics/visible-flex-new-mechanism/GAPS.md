@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[连续抛物边迹与实物诊断](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)已经匹配同一条空间边的位置、法向、横向速度及加速度。48444701085整帽细网材料图仍翻折、环均谱误222.257，原独立支撑扫描的正余不能搬入。现改真正接触点包络及正序坐标。
+
 [正帽辛生成函数与真实全盘原函数](results/R940-one-spherical-generating-function-integrates-a-positive-chiral-disk-with-a-free-radial-metric-and-all-parabolic-boundary-traces.md)将Gauss面积和连接精确消去，剩一个椭圆标量以及原标架的周期/极点条件。物理生成器10真步仍有极散布.42535、独验三Gram约3053，未得新合格体。
 
 [完整Gauss域、滚动支撑与三迹实算](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)：真抛物法圈方位导>.125154、低于赤道，任正帽需一重盖北域；3072点全对最小滚半径.34343，.30包偏层采样D2.81908。长g竖直投影面积2.482755在可行窗；16真径规步使三迹Darboux残差RMS .65931→.55375，末形矩阵/正K仍失败。
