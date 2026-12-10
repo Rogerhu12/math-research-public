@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1643（One rotation on a free Selmer module and its first pairing）**。次数p的第一旋转矩阵由原Cassels–Tate配对确定；更深实际算子读出原全部截断Smith指数。[完整证明](results/R1643-one-rotation-and-the-original-smith-indices.md)。
+
 - **R1642（Simultaneous exterior Smith factors of one stride array）**。同一原始矩形在一批外素的全部Smith因子精确，并给出主项。[完整证明](results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md)。
 
 - **R1641（One progression avoiding the seventh Toda poles at every depth）**。普通素数的一个固定同余类上第七商所有本素层避极；给出奇异和非奇异小块放大后的秩。[完整证明](results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md)。

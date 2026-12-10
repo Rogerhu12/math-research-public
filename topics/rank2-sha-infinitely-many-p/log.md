@@ -111,3 +111,5 @@
 2026-12-10 16:54:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1642。同一原始矩形在一批外素的全部Smith因子精确，并给出主项。
 
 2026-12-10 17:00:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1642补证：A single finite column compression for the full exterior denominator。一枚实际代数行列式同时实现所有指定素位的最小赋值，保留完整外部分母。
+
+2026-12-10 17:01:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1643。次数p的第一旋转矩阵由原Cassels–Tate配对确定；更深实际算子读出原全部截断Smith指数。
