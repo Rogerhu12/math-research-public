@@ -7,9 +7,19 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
+## 当前缺口：R1596–1604
+
+**同一原曲线与同一素数的判定。** 记 $r=p-\chi_K(p)$，令 $\lambda_i(b)$ 为原 Tate 标量类群第 $b$ 层的降序指数。充分大 $p$ 处以下任一条件成立，当且仅当原主部有限：
+
+- [R1597](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)：有 $n>0$ 同时被 $L,r$ 整除，深度 $a=1+v_p n$，满足 $v_p(u_{225,n}/u_{5625,n})<2a$；或同样量词下固定导子高权群阶小于 $p^{4a}$。两种约化在充分深时群长恰为比值赋值的两倍。
+- [R1598](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)：有 $b$ 满足 $\lambda_3(b)<b$。对调 $u=-1$ 处同一类群的奇数位与偶数位分别给两条局部线的全部有限商；该处奇数位有界不控制 $u=0$ 处第三位。
+- [R1603](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)（只在普通处）：原平凡驯角的对数项与整微分无穷尾之和非零。有限截断的超越性不给极限非零。R1596 非平角的一导和 R1599 去原因子后的首系数也不单独控制这个极限。
+
+**真正的惯性点。** [R1601](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md) 的参考点本原。待证无穷多个所述惯性素数上目标点的整除指数恰为一，足以给整个原主部零。这是原固定水平微分在 $p+2$ 位置的单位问题。R1600 的所有伴随位总长度至多 $(1/4+o(1))\varphi(p+1)$ 仍允许指定位置超出二。R1602 的辅助导子提升保留原点指数。
+
 ## 直接剩余命题：R1590–1595
 
-1. **原曲线的同一有限残群。** 对 $p\equiv-1\bmod360$，令 $\alpha=\psi\bmod p$，$\varepsilon=[\alpha]$，$B_p$ 是 $f_p=\theta(\psi\varepsilon^{p-1})$ 在指定系数素位的整个 divisible-coefficient Bloch–Kato Selmer 群。[R1595](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md) 在此进度相对密度一的素数上证明 $L(f_p,1)\ne0$、$B_p$ 有限且 $B_p[p]=\mathrm{Sel}_p(E_{225}/\mathbf Q)$（选定残同构）。**若无穷多个这样的 $p$ 有 $\#B_p[p]<p^4$ 即完成**，因原群有两个独立点且残维数为偶数。有限伴随本身不能控制其阶。普通方向 [R1592](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md) 给任意固定 $j=0$ 有限族同时的通常残维数上界 $(e^{-\gamma}/2+\epsilon)p/\log\log p$，计数 $X^{1-o(1)}$；还不是常数界。
+1. **原曲线的同一有限残群。** 对 $p\equiv-1\bmod360$，令 $\alpha=\psi\bmod p$，$\varepsilon=[\alpha]$，$B_p$ 是 $f_p=\theta(\psi\varepsilon^{p-1})$ 在指定系数素位的整个 divisible-coefficient Bloch–Kato Selmer 群。[R1595](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md) 在这个同余类的所有充分大素数上证明 $L(f_p,1)\ne0$、$B_p$ 有限且 $B_p[p]=\mathrm{Sel}_p(E_{225}/\mathbf Q)$（选定残同构）。**若无穷多个这样的 $p$ 有 $\#B_p[p]<p^4$ 即完成**，因原群有两个独立点且残维数为偶数。有限伴随本身不能控制其阶。普通方向 [R1592](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md) 给任意固定 $j=0$ 有限族同时的通常残维数上界 $(e^{-\gamma}/2+\epsilon)p/\log\log p$，计数 $X^{1-o(1)}$；还不是常数界。
 2. **同一射线的分母。** 普通 $p=\pi a$，$E_1[a^h]$ 上取本原 $Q$，$\Delta=\mu_{p-1}$，$D=p^{h-1}$。令 $b_j=\sum_{\epsilon\in\Delta}C_a([\epsilon(1+p)^j]Q)$。由 [R1593](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)，$D^{-1}\sum_{j=0}^{D-1}j b_j$ 在 $(a)$ 总整，在 $(\pi)$ 的分母指数为 $(h-1-v_p(A))_+$，其余只有固定分母。**须证无穷 $p$ 各有某个 $h$ 出现此分母。** 高阶循环原函数从首非零阶起斜率恒一。原截面、参考在足够深层每允许 tame 筒皆为单位，仍不能排除总矩抵消。
 3. **不同读数共用的缺口。** [R1590](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md) 的单小整数表在 $h\ge4$ 的零均值本原部分秩已达 $(p-1)^2p^{h-2}/6$，待证增广再添一维；即上项的同一个 $A\ne0$。[R1594](results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md) 从单个 Hasse 导数得到各阶可分除点域；非平射线读数与平凡角色的一导不能互换。[R1591](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md) 的各个非平辅助角有真研究素数二阶与局部正规基，平凡角还缺原曲线二阶。原两点的三个 ordinary 高度的**线性**独立本身不推出二次行列式非零。
 
