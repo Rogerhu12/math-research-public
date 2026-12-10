@@ -2,7 +2,7 @@
   "schema": "q151-H060-original-M28-recorded-runtime-readback-v1",
   "entry": [
     "scripts/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
-    "f71bbe3c9f410807bd30ee8046d229bcd1445de7701c3aa19749db72d4a7f040"
+    "359a5ba65028979d8e3ba84fbca905cfada32fbeb9c0435d1ca17057797a936d"
   ],
   "reader_case": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
   "current_runtime": null,

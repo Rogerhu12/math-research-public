@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 613,
+  "batch": 614,
   "jobs": [
     {
-      "name": "read-H060-F51-610-committed-paired-material-and-spline-observations",
-      "script": "read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+      "name": "read-H080-free50-after-58step-2067tile-continuation",
+      "script": "read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json",
+        "{task}/parameters/read_H080_free50_after_598_58step_2067tile_continuation_4f20805d.json",
         "--plan-sha256",
-        "954be79a6102f8e710baf8952e6d80fb535f4cce9114aae79ec7bb37581d4061",
+        "48851ab98b08a88770f99c52ccf8c20c28c2ac19fcbc5f8db0c90690a33b4ac4",
         "--out",
         "{out}",
         "--grid-dir",
@@ -23,7 +23,7 @@
         "--plan",
         "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
         "--plan-sha256",
-        "da113f40ce7f87672540037d07885fd0c78388ad92dbd00eef7d16c623c6cd5a",
+        "7cac427372cf74f0c709128bd903991a3acabb14347a1d542d02d0593cc779e2",
         "--out",
         "{out}"
       ]

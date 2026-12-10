@@ -266,3 +266,12 @@ free50的contact_H080_free50_continue_original_uniform_tiles_with_spline_value_r
 本批两项均为纯读。[来源记录](notes/batch613_actual_F51_stage_readback_and_runtime_path_fix_4f20805d.json)。`read_H060_F51_original_atomic_material_and_spline_observations_after_610_4f20805d.json`（1527 B/954be79a…）从原7375edca…future模板仅填实际执行/归档/CASE/solver，调用未改f51beb纯读；完整验证ZIP16371828235（465270666 B/7b10130a…）中的原场、方向、23块NPZ、实际原stage与可选计时。没有重新遍历材料或求新场，观察计时缺失不新增科学门。
 
 旧M28 runtime reader修正Git目录输出尾换行：源码仅`subprocess.check_output(..., text=True).strip()`进入Path后才resolve，原TASK包含检查仍在；参数依次为16299 B/f71bbe3c…、4549 B/da113f40…、440 B/145cbece…。原239299 B fixed Git结果、源清单和574实际owner参数均未改，当前runtime未知仍null。612实际STOP在输入读取前、材料0；修复仅文本/签名及独立静态核，实际成功仍须新Actions记录。
+
+
+## Batch 614：原 free50 归档与 H6 资源模板
+
+[参数与全签](notes/batch614_original_free50_readback_and_bounded_transport_4f20805d.json)。`read_H080_free50_after_598_58step_2067tile_continuation_4f20805d.json`（2146 B/48851ab9…）只给原fadbf84…future.reader_template的execution/archive绑定真实ZIP16372483845/21442545 B/6e503762…。ed4cd不改，读取实际场/旧58前缀/新接受记录和余块；STOP固定文案不推断维数。
+
+`contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py`（5046 B/14b42aac…）仍调用原6bede缓存wrapper、30d7 Stage和afa8原物理。原base.POLICY scoped仅soft20→60，记录/检查同值；max128新块、270min数值限和原atomic退出点保持。首次610前驱须完整核原plan/job/ZIP/20policy和真实pure，再仅映比较entry/resource_stage；后续同entry严比。纯读55ac4a31…通过原f51beb/867a检查实际w.POLICY。future模板仍空，613二进制核后才填真实continued。
+
+旧M28 reader359a5ba6…去掉可能隐式获取的cat-file存在性probe；首遇固定commit显式filtered浅fetch，4次上限、5/15/30s退避，原180s调用/对象身份/完整三签不变。不以失败推填runtime。本批native不可用，只完成全签、逆修改与静态独审；成功须由新Actions回执确认。

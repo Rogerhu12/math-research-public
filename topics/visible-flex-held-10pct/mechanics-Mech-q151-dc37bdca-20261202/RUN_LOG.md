@@ -351,3 +351,14 @@ free50保留ordinary ΔΠ，657保留原uniform paired scalar顺序，当前598�
 613纯读参数1527 B/954be79a…只给原976 B模板填实际CASE/执行/归档/solver四键，f51beb原reader不变；绑定实际source73f76f52…、原plan a4a1dd9e…/job f0fb02ae…，官方归档状态/bytes/digest亦独核。未完整二进制核前不推进物理续算。[原阶段与计时](notes/H060_F51_actual_610_committed_work_and_observed_time_before_its_binary_readback_4f20805d.json)。
 
 612 runtime job148943964276实际已执行，但Git repo路径带stdout尾换行导致containment检查失败。固定49274d09…的run1776 B/72399ad7…及STOP1000 B/ec902a28…整核；材料0，semantic_readback_complete=false。613源码16299 B/f71bbe3c…只在构造Path前加.strip()共8 B，逆回原全文；plan4549 B/da113f40…和job440 B/145cbece…只签传播，428独审。没有修改原来源或实际runtime判断。611天然cache148942636613继续，不重复派发。[全签与改动](notes/batch613_actual_F51_stage_readback_and_runtime_path_fix_4f20805d.json)。
+
+
+## Batch 614 — free50 实档、H6 资源后继与固定对象获取
+
+[完整来源](notes/batch614_original_free50_readback_and_bounded_transport_4f20805d.json)。598 free50 job148823174038已结束，Step7 failure、10–12成功；官方ZIP **16372483845/21442545 B/6e503762dabdb8f75225bb734f516270cc379f89a67f00984e757e76883e037e**，source eef1a7c8…。根整核origin7661 B/6cf1c2b2…和STOP6204 B/317c9736…；停止发生于原independent_scalar材料求值的时限检查。继承消息的1857不作为当前维数，58步后的实际新场/步数/剩余材料待原ed4cd纯读。参数2146 B/48851ab9…仅填原future的execution/archive，job435 B/98878208…；不重发物理或重算旧接受前缀。
+
+独立60min资源入口5046 B/14b42aac…、纯读1167 B/55ac4a31…与空模板22850 B/ff48d81a…、570 B/0fccf735…全签核，428/447/root独审。POLICY仅soft20→60min，原max128、数值270min、积分/求和/方向/Armijo和完整commit后退出均同；Stage/检查/回执用同一真实POLICY。首次前驱严格锁610原entry/plan/job/ZIP/20policy及原pure回执，仅比较视图映entry/resource_stage。613原pure148946979271未完，模板未绑，本批无H6新物理。按610的12个间隔均值17.37246s外推128块约3203.76s，仅资源估算，非实际推进量。
+
+613 runtime STOP1355 B/f5d860bd…只证实cat-file -e固定3b8bcf…对象60s超时，材料0；不推定具体网络原因。新16559 B/359a5ba6…去掉可能隐式下载的probe，显式原filtered fetch固定提交，最多4次、间隔5/15/30s，原每次180s及最终对象/完整文件三签不变；逆回f71bbe全文、plan/job只签传播，428独审。实际runtime和旧新矩阵误差界仍未知。
+
+06:22:19限流后统一退避至06:32:34最小probe成功，未换认证；native06:29:40仍不可用。R61真实公开/私有pull **06:36:06.283955/06:36:13.000662 UTC**，1548 B/5b60cfc3…回执根核、三README同；R62计划07:16:06请求、07:36:06前真pull。本批只派free50原pure与旧runtime纯读，原验收及REPORT接受值不变。

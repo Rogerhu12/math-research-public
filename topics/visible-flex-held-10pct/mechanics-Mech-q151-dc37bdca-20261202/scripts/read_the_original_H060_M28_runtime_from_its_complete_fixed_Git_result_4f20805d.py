@@ -7,6 +7,7 @@ import os
 from pathlib import Path, PurePosixPath
 import subprocess
 import sys
+import time
 import traceback
 
 HERE = Path(__file__).resolve()
@@ -84,11 +85,19 @@ class FixedGit:
         require(hex_id(ref, 40), 'Expected a complete immutable Git commit')
         if ref in self.commits:
             return
-        probe = subprocess.run(['git', '-C', str(self.repo), 'cat-file', '-e', ref + '^{commit}'],
-                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60)
-        if probe.returncode:
-            self.call(['fetch', '--no-write-fetch-head', '--no-tags', '--depth=1',
-                       '--filter=blob:none', 'origin', ref])
+        # A missing promisor object can make cat-file -e fetch implicitly.
+        # Fetch each immutable commit explicitly, with bounded transport retries.
+        for attempt, delay in enumerate((0, 5, 15, 30)):
+            if delay:
+                time.sleep(delay)
+            try:
+                self.call(['fetch', '--no-write-fetch-head', '--no-tags', '--depth=1',
+                           '--filter=blob:none', 'origin', ref])
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+                if attempt == 3:
+                    raise
+            else:
+                break
         require(self.call(['rev-parse', ref + '^{commit}']).decode().strip() == ref,
                 'Different fixed Git commit')
         self.commits.add(ref)

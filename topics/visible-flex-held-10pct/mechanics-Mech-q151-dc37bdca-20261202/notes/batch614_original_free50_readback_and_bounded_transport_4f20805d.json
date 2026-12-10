@@ -1,0 +1,290 @@
+{
+  "schema": "q151-batch614-actual-free50-readback-and-bounded-input-transport-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 614,
+  "baseline": {
+    "commit": "61e557bb23a5f8708876f91d7a55ea2f83ea6928",
+    "parent": "ff47d3724a7759b009e58a36c48c364fde2e62f1",
+    "root_tree": "53e78715a75403719caaf775e2366ccbb21cdd27",
+    "current_head": "61e557bb23a5f8708876f91d7a55ea2f83ea6928",
+    "engineering_tree": "52421242cc9a6881f79bdfde8803af18dbdf6bc2",
+    "engineering_bytes": 197526677,
+    "files": 11,
+    "attempts": 1
+  },
+  "free50": {
+    "execution": {
+      "run_id": 48449894208,
+      "job_id": 148823174038,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "solver_step": "failure",
+      "archive_hash_and_publication_steps": "success"
+    },
+    "archive": {
+      "run_id": 48449894208,
+      "job_id": 148823174038,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "archive_id": 16372483845,
+      "archive_name": "q151-extension-48449894208-1-H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls",
+      "archive_bytes": 21442545,
+      "archive_sha256": "6e503762dabdb8f75225bb734f516270cc379f89a67f00984e757e76883e037e"
+    },
+    "origin": {
+      "path": "results/runs/48449894208/extension-1-H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls/output/H080_free50_recent_total_gradient_epoch_origin.json",
+      "ref": "9cccb63c7181b4a9b73d049ec2a00e253407cc5d",
+      "bytes": 7661,
+      "sha256": "6cf1c2b29d83e70eaa6be08d2079e222c4716272754b887708993bb8852af6cb",
+      "git_blob": "4d050e57cf1c74c7331637523d4aec10815b0603"
+    },
+    "stop": {
+      "path": "results/runs/48449894208/extension-1-H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls/output/H080_free50_future_conditional_radius_outer_stop.json",
+      "ref": "9cccb63c7181b4a9b73d049ec2a00e253407cc5d",
+      "bytes": 6204,
+      "sha256": "317c9736ab0d333994daa3145fdb15fa3666ab41e23311200bdbb01b6e080dcf",
+      "git_blob": "f5174d1e21a8b57dffd0397ae41e4c0ff210e655"
+    },
+    "actual_stop": {
+      "type": "TimeoutError",
+      "location": "The retained original guard while the original independent_scalar material evaluator was called.",
+      "interpretation": "The inherited guard's fixed 1857-coordinate wording is not evidence of the current dimension, accepted count, stationarity or source convergence."
+    },
+    "original_template": {
+      "path": "parameters/read_H080_free50_after_58_step_2067_tile_continuation_future_4f20805d.json",
+      "ref": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "bytes": 4553,
+      "sha256": "fadbf84e89796b6d85f48d428596c0a55937d61473594fb73e88f491d383fca3",
+      "git_blob": "9978d3dcf44fcc8835a7d7260cc4988c0dd83b6f"
+    },
+    "binding": "Only expected_execution and archive differ from the original reader_template. The original ed4cd reader and numerical producer remain unchanged; the original accepted 58-field prefix and all actual later data are to be read from the archive.",
+    "validation": {
+      "two_binding_fields_only": true,
+      "actual_official_archive_verified": true,
+      "origin_whole_verified": true,
+      "actual_stop_whole_verified": true,
+      "accepted_steps_pending_original_pure": true
+    },
+    "new_accepted_count": null,
+    "current_field_after_598": null
+  },
+  "runtime_transport": {
+    "actual_failed_run": {
+      "path": "results/runs/48486598256/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/run.json",
+      "ref": "ae524819a5b87d7f0b16424f39fd871bce6a6b1d",
+      "bytes": 1776,
+      "sha256": "3d4238a3b554ac03f5c04f8426e69e35c9ac6734005bf31623e37a2442b11d32",
+      "git_blob": "3ae04d629b0cb3ab8e7b9d143feb1e98fb407f42"
+    },
+    "actual_stop": {
+      "path": "results/runs/48486598256/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/output/H060_original_M28_runtime_readback_stop.json",
+      "ref": "ae524819a5b87d7f0b16424f39fd871bce6a6b1d",
+      "bytes": 1355,
+      "sha256": "f5d860bdc02b7d50fb9171c5a6aaeff004e220369b016623bfefe75d5b004e03",
+      "git_blob": "47dc02b4726dbfbc7a9f09af4d5ce3984e8a556d"
+    },
+    "actual_failed_job": 148946979225,
+    "observed_error": "cat-file -e 3b8bcf382124cbcbe0dd6e6d4e6f4d5f23183b94^{commit} exceeded its 60-second timeout.",
+    "error_cause_limit": "The receipt establishes that the existence check timed out. A promisor-object check can invoke implicit fetch; no separate network cause is established.",
+    "fixed_code_commit": "199af292f8e02a699d33889418bcfacb48b160f1",
+    "change": "Remove the potentially downloading local probe. Explicitly fetch each previously unverified immutable commit with the original filtered shallow fetch, then verify its exact object identity.",
+    "attempts": 4,
+    "delays_seconds": [
+      0,
+      5,
+      15,
+      30
+    ],
+    "per_call_timeout_seconds": 180,
+    "unchanged": "The complete fixed blob, SHA-256, byte count, path, original run/summary and frozen-source comparisons stay unchanged. The whole program reverse edit matches the preceding f71bbe source; plan/job changes only propagate signatures.",
+    "review": "Root and 428 whole-file and inverse-edit review; no native compilation or successful runtime readback yet.",
+    "material_traversals": 0,
+    "new_equilibria": 0,
+    "current_runtime": null
+  },
+  "H060_resource_future": {
+    "fixed_code_commit": "3eb59c4fbd66e00f8ecf7654c012c53aecd86b34",
+    "actual_timing_source": {
+      "path": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/output/H060_F51_original_paired_material_timing.json",
+      "ref": "e440bdc2c4234801c3507c15d28b83af17b26538",
+      "bytes": 8560,
+      "sha256": "a5070096ce9f81dadf9814b3a2db7e854ea0b86322512b470fbe24803dabd99d",
+      "git_blob": "aeea42cf5ff216c11a592d6722be8fbd8913146b"
+    },
+    "resource_analysis": {
+      "source": "a5070096ce9f81dadf9814b3a2db7e854ea0b86322512b470fbe24803dabd99d",
+      "stage_source": "c14b758deae378f535871959bf69c94ab7c1614a92512ce52641d7900313fc13",
+      "preparation_fraction": 0.8116099211171756,
+      "mean_consecutive_commit_seconds": 17.372462459749993,
+      "observed_intervals": 12,
+      "extrapolated_stage_seconds_for_128_new_tiles": 3203.756325627999,
+      "extrapolation_is_not_a_timing_measurement": true,
+      "proposed_soft_resource_minutes": 60,
+      "unchanged_maximum_new_paired_tiles": 128,
+      "unchanged_numerical_minutes": 270
+    },
+    "change_only": "soft_minutes_after_input_delivery: 20 to 60; all other original resource and numerical policy entries remain identical.",
+    "implementation": "One scoped base.POLICY is used by the original contract, Stage constructor, original packed commit limit and receipt. The existing coefficient cache and timing wrapper are unchanged.",
+    "first_predecessor": "Only the exact 610 original entry, plan, job, archive, twenty-minute policy and its verified original pure readback may use the comparison view; that view maps only entry and resource_stage. Later sixty-minute stages use the exact same-entry comparison.",
+    "original_checkpoint_boundary": "The original packed file, fsync/replace, hash, garbage collection and receipt finish before any resource stop. No direction, accumulator, Armijo rule, accepted field, material order, or scientific tolerance changes.",
+    "reviewers": [
+      "428",
+      "447",
+      "root"
+    ],
+    "physical_continued": null,
+    "physical_job_dispatched": false,
+    "reason_unbound": "The 613 original binary readback of the real 23-tile archive is still pending; this batch only preserves the reviewed implementation and empty future templates."
+  },
+  "continuing_jobs": {
+    "H060_original_pure": {
+      "run_id": 48486598256,
+      "job_id": 148946979271,
+      "last_checked_utc": "2026-12-10T06:35:43Z",
+      "step": 6
+    },
+    "H080_natural_cache": {
+      "run_id": 48485303681,
+      "job_id": 148942636613,
+      "last_checked_utc": "2026-12-10T06:32:34Z",
+      "step": 7
+    },
+    "H040_fixed_and_soft": {
+      "run_id": 48455453980,
+      "jobs": [
+        148842339440,
+        148842339449
+      ],
+      "last_checked_utc": "2026-12-10T06:35:22Z",
+      "step": 7
+    },
+    "H080_sync657": {
+      "run_id": 48449894208,
+      "job_id": 148823173966,
+      "last_checked_utc": "2026-12-10T06:35:21Z",
+      "step": 7
+    }
+  },
+  "rules_receipt": {
+    "path": "results/runs/48435283307/extension-11-rules-refresh/output/rules.json",
+    "ref": "c70e41635ab043add05b042e6bc63da4e22d55d0",
+    "bytes": 1548,
+    "sha256": "5b60cfc34417358ac1236744d732c1b6f1f114e782a3459da786092f6c5f4b88",
+    "git_blob": "ff7756848999c51c662f53b6ea0f8a8145351f3b",
+    "run_id": 48435283307,
+    "attempt": 11,
+    "job_id": 148953615249,
+    "public_pull_utc": "2026-12-10T06:36:06.283955+00:00",
+    "private_pull_utc": "2026-12-10T06:36:13.000662+00:00",
+    "three_READMEs_unchanged": true,
+    "next_request_utc": "2026-12-10T07:16:06Z",
+    "next_actual_pull_deadline_utc": "2026-12-10T07:36:06Z"
+  },
+  "transport_episode": {
+    "api_rate_limit_observed_utc": "2026-12-10T06:22:19Z",
+    "successful_probe_after_shared_backoff_utc": "2026-12-10T06:32:34Z",
+    "authentication_changed_to_bypass_limit": false,
+    "native_exec_still_unavailable_at": "2026-12-10T06:29:40Z"
+  },
+  "new_jobs": [
+    {
+      "name": "read-H080-free50-after-58step-2067tile-continuation",
+      "script": "read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free50_after_598_58step_2067tile_continuation_4f20805d.json",
+        "--plan-sha256",
+        "48851ab98b08a88770f99c52ccf8c20c28c2ac19fcbc5f8db0c90690a33b4ac4",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
+      "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+        "--plan-sha256",
+        "7cac427372cf74f0c709128bd903991a3acabb14347a1d542d02d0593cc779e2",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "scientific_acceptance_changed": false,
+  "accepted_report_values_changed": false,
+  "new_physical_jobs": 0,
+  "files": [
+    {
+      "path": "scripts/contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py",
+      "ref": "3eb59c4fbd66e00f8ecf7654c012c53aecd86b34",
+      "bytes": 5046,
+      "sha256": "14b42aac4e0e3590475823864b7195632b3ecb9f28648811eff0eb25ab686077",
+      "git_blob": "f2d6a0136a3d3711294782ea8fcd28bbf711ae85"
+    },
+    {
+      "path": "scripts/read_H060_F51_committed_paired_work_after_a_sixty_minute_stage_4f20805d.py",
+      "ref": "3eb59c4fbd66e00f8ecf7654c012c53aecd86b34",
+      "bytes": 1167,
+      "sha256": "55ac4a3139a7c67388a8034a56520ce030c93a498dffd9352e7639312585eb28",
+      "git_blob": "6fc2c09cd61eeafdce76b7f69bfe16e315ee4bc0"
+    },
+    {
+      "path": "parameters/contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d_template.json",
+      "ref": "3eb59c4fbd66e00f8ecf7654c012c53aecd86b34",
+      "bytes": 22850,
+      "sha256": "ff48d81acfa18f692bd9a152e2ee6064c8e1249c7cec22986b27604ecaec2b54",
+      "git_blob": "ccdeee4963da5d532d0177181c32c1d5544e8fa2"
+    },
+    {
+      "path": "parameters/read_H060_F51_committed_paired_work_after_a_sixty_minute_stage_4f20805d_template.json",
+      "ref": "3eb59c4fbd66e00f8ecf7654c012c53aecd86b34",
+      "bytes": 570,
+      "sha256": "0fccf7350e4d98d86f34741b5acb5b87d6478006cb7f3b7e5ac2b252af2d7313",
+      "git_blob": "6491e4318f3e7c41992d2a7a708aa5b43c701754"
+    },
+    {
+      "path": "scripts/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "ref": "199af292f8e02a699d33889418bcfacb48b160f1",
+      "bytes": 16559,
+      "sha256": "359a5ba65028979d8e3ba84fbca905cfada32fbeb9c0435d1ca17057797a936d",
+      "git_blob": "116b8d0e4bb471d2f41fadac14a33fdde36ffb1a"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+      "ref": "199af292f8e02a699d33889418bcfacb48b160f1",
+      "bytes": 4549,
+      "sha256": "7cac427372cf74f0c709128bd903991a3acabb14347a1d542d02d0593cc779e2",
+      "git_blob": "3a5c160e06f5fba0ed301ba033855200b9fdda63"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d_job.json",
+      "ref": "199af292f8e02a699d33889418bcfacb48b160f1",
+      "bytes": 440,
+      "sha256": "07cc5cb112c9415d0a107b3ec8540698a07976a85b946b7ccb371e2058b1dcac",
+      "git_blob": "321287676766567aea257da1c8fb85665e12255e"
+    },
+    {
+      "path": "parameters/read_H080_free50_after_598_58step_2067tile_continuation_4f20805d.json",
+      "ref": "72869ad1d6d3dbbf16c48fb27270877a7da4465a",
+      "bytes": 2146,
+      "sha256": "48851ab98b08a88770f99c52ccf8c20c28c2ac19fcbc5f8db0c90690a33b4ac4",
+      "git_blob": "ed25b5ba72f85e687b8bdb238260ec8673da3b4f"
+    },
+    {
+      "path": "parameters/read_H080_free50_after_598_58step_2067tile_continuation_4f20805d_job.json",
+      "ref": "72869ad1d6d3dbbf16c48fb27270877a7da4465a",
+      "bytes": 435,
+      "sha256": "9887820802d5d122acc6836cda1f314762604fefceb35c9a656d68a4310305a9",
+      "git_blob": "3b0edc121629a753490914a389a13958172d6cdc"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1060,
+      "sha256": "03762b3db6eb22f29ed236e21fc502f0679b782b38c59d0b73aa7dca6bdca3d6",
+      "git_blob": "e088d50941cebd8314437b2098850ece4ad6d129"
+    }
+  ]
+}
