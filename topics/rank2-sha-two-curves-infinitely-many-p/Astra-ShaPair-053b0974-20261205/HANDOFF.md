@@ -58,6 +58,10 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 [全证](results/R57-457.md)。允许辅助素数分裂、存在局部不变量或不参与指定特征，仍在完整射线群环上控制全部增广方向。
 
+## R458 — 非本原特征的导子单位与完整传递式
+
+[全证](results/R57-458.md)。写出群环单位消去各本原导子，导出复合模数的混合二阶检验，并允许研究素数本身出现在模数中。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -66,6 +70,6 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：计算非本原特征的准确导子因子及转移。
+下一步：把惰性位的局部导数核精确识别为通常 Kummer 格，补回最后一行。
 
-最近读点：6c50061818797bac54688164ccb53aad6750075a
+最近读点：e1e11ce05f90efbec29ca6965554d9877d2c5ccc
