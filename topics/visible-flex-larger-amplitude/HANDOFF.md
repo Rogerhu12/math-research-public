@@ -2,11 +2,13 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read3ce18cfa1a450fa0a15e967dad6c4fe1cdc4e089 at11:13:59,native48533133418. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 reada986bd288e3adcb3ca7c60d4bb249f89431bbaba at11:35:39,native48536805092. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
 [Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/89237ba77fdeaaa11d2fe1cc6d89e0b3cb68c8c0/topics/visible-flex-larger-amplitude/HANDOFF.md) retains all exact preceding reads, obligations and earlier index links.
 
 Earlier R1537–R1576 S4, coaxial, core, endpoint and compactness results and all actual budgets retain their complete scopes in the preceding immutable HANDOFF. The active metric and geometric completion remain open.
+
+ROOT CLI 2026-12-10 sparse 801eabb4b8a7ba0ef8b1951c0a339473b5763eab then pull at11:28:08Z@444cfbf2f3309a27786d78b16c1d83657f66a8ef. All three rules unchanged. [Prior H](https://github.com/Rogerhu12/math-research-public/blob/444cfbf2f3309a27786d78b16c1d83657f66a8ef/topics/visible-flex-larger-amplitude/HANDOFF.md).
 
 ## Flexible disk and closed reference follow-up
 
@@ -14,7 +16,7 @@ Earlier R1537–R1576 S4, coaxial, core, endpoint and compactness results and al
 
 [R1578](results/R1578-changing-the-closed-mirror-meridian-without-losing-the-first-angular-bend.md) proves a full m=2 first bend on the 41/73 closed mirror spheres, initial reach .794/.939. Finite positive high-amplitude g remains unknown; both original large scalar fits failed.
 
-[R1579](results/R1579-fixed-speed-s4-collars-and-joint-convex-bounds-for-radial-material-maps.md) applies R859 to actual positive S4 collars, bounding the endpoint inverse by the true sleeve curvature and retaining complete rigid inner disks, exact transverse metric and reach>=.19 for a nonzero time. It also gives joint convex full-body shape, diameter, short-map and two-sided Gram certificates. [Physical receipts](notes/2026-12-10-r1579-actual-section-and-fixed-meridian-film-budgets.md): section curvatures alone missed angular hotspots. On the genuine previous diagonal body twelve fixed-speed shooting times close every sampled meridian to <4.64e-12, with radial Gram <7.8e-16; remaining two Gram coefficients still miss. The new angular-chart and ambient-map budgets are recorded with their own physical source words.
+R1579 controlled two signed collars; original whole-cap Cartesian receipts remain in the preceding HANDOFF.
 
 [R1580](results/R1580-spectral-spacing-and-the-fourth-mode-gap.md) proves the spacing tests and a uniform fourth-mode gap for the original rotational realizations, 2.24<=a<=2.26, any H. [Four actual budgets](notes/2026-12-10-polar-angle-coordinates.md). All 30 sampled maxima at equator. Best sampled gap/D with CD<10 is .13746, .1880 already has CD>40. Changed 2/4 mothers miss finite held tests. Next move both radii and high-mode localization, not just H. Static phase alone gives no true image change.
 
@@ -33,3 +35,11 @@ The preceding immutable HANDOFF retains all earlier UTC/read heads, original adm
 [R1584](results/R1584-arbitrary-phase-order-on-quantitatively-thick-closed-mirrored-spheres.md) gives each odd m≥3 a thick closed C² phase movie with one chosen radial metric per amplitude, alltime reach≥.7, initial D<2.1, genuine unmarked and material changes ≥c_m δ and relative Gram O_m(δ^{m+1}). Constants depend on m. A fixed positive macroscopic displacement and same-word convergence remain open. [Full numerical return and source ledger](notes/2026-12-10-r1584-finite-amplitude-mirror-movies-and-physical-polar-buffers.md) records separate physical Hermite movies and fourth-mode polar-buffer budgets. All 36 finite movie words returned; the .85/.65 fine word at .003 gave operator Gram .00067691 and C×sample2R 10.0306. Seven of 36 revised R1576 buffer words matched both regular lines; the smallest sampled reference CD still exceeds 125. Reacting to curvature and phase-dependent residuals requires a new physical input.
 
 Current science reads 10:52:28.067301461Z@b97db597a9960c5731eb11e00dc2a8c76996f11c, 11:04:41.614288397Z@5396562ed5b723f94a8845ab4fcbd200733bd86b and 11:07:31.296534774Z@3b617132d1dc105fb5fe32af9309f37f562fb499; all three protected README files unchanged. R1583 last successful native retry read 11:13:59.573982Z@3ce18cfa1a450fa0a15e967dad6c4fe1cdc4e089. Original missing first-line input guards and subsequent receipts are separately documented.
+
+- [R1585](results/R1585-bounded-unit-waist-response-of-two-regular-bending-modes.md) gives six closed mirror spheres with regular 2/4 first bends, D<3.362 and reach>D/10. After unit waist normalization all azimuthal and mixed shape responses stay below 1.029 and 1.371, respectively, in local azimuthal curvature units. The two controls have an invertible derivative; 6 and 8 are nonresonant. [All four original matrices](notes/2026-12-10-r1585-physical-polar-responses.md). The nonlinear short-cap words use different physical inputs; the finite common-metric motion remains open.
+
+Four native reads, all three unchanged: 48530559112 10:58:36Z/10:58:37Z@248b5656f3d877974c35969f0b13195b654ba74f; 48530946604 11:00:50Z/11:00:52Z@b6562d494a6ae553b758580cc9719a0cb9a35398; 48533160766 11:13:23Z/11:13:24Z@01deae8bd799d12868802d1417c5597381e1a7c1, 11:13:28Z@9ee9b80d72cf9df58127b785d46d64de9d6ee1b5; 48534063939 11:18:38Z/11:18:39Z@096857c1742fb84c89bc124fa4504f82c0e8d7a1, 11:18:41Z/11:18:42Z@6699a602ac0be009da30613cf02fed63c3352799. Next solve the two-waist-harmonic nonlinear boundary problem with the true initial field normalization. Keep the physical metric separate from changing seed parameters.
+
+R1584 publisher 48534227213/149109218637 read 11:20:03.8354524Z@2ed561aac47fea49936758ae23bf30ae3c19666a; all three unchanged; push 1f114112a77adc0e7853e30aa8a1002644b524c7.
+
+Native run48536805092 README reads: 2026-12-10T11:35:30Z@6687a2571c9a38bfbb16c2b9ad201c94940c7b94; 2026-12-10T11:35:39Z@a986bd288e3adcb3ca7c60d4bb249f89431bbaba
