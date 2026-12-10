@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-actual-cubic-cm-points-on-a-pole-for-both-splittings-via-quadratic-convolution**（已证明）：[完整证明](results/R2119-actual-cubic-cm-points-on-a-pole-for-both-splittings-via-quadratic-convolution.md)。任意 K、任一极点，两种分解均得全半轨实际点非零，不限符号。惰性用二次卷积变成可筛的平方条件。若 p 超过支撑窗，正号排除、负号实际点张成一维空间。数值条件遗漏 O(X/log^{1+1/500} X) 个素数层。
+
 **R2119-the-signed-four-level-mark-and-both-parts-of-the-original-gaussian-contact**（已证明）：[完整证明](results/R2119-the-signed-four-level-mark-and-both-parts-of-the-original-gaussian-contact.md)。K=Q(i) 的原整点或大实尖，以真实四层有号标记分开 J−1728 奇接触两侧。每侧正号或二导子指数奇都迫该侧 R ≫η p^{1−η}。有理立方 J 再经原三标记交换 t−12 的接触，给四个支撑测试。
 
 **R2119-a-quarter-size-denominator-bound-from-the-actual-cubic-cm-row-for-arbitrary-rotation-field**（已证明）：[完整证明](results/R2119-a-quarter-size-denominator-bound-from-the-actual-cubic-cm-row-for-arbitrary-rotation-field.md)。任意实际 K、任意 p±1 分解，正号且 p>cη(1+R_J)^{1+η} 时，4 log den J ≤ p(p−1)log[p(p+1)/(p−1)]。非整时极点阶公因子不含 p²，其余 >37 异常素都小于 p/4。U,V 各自给二分之一界。

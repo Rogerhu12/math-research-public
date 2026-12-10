@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f9419ea400c6f144ebbefbb374953ebcf0ce3942。
+最近读过 README 的提交：a3ae244957f4b6ce2878caead3edc8f6dadfed49。
 
 ## 近期已证明
+
+- **R2119-actual-cubic-cm-points-on-a-pole-for-both-splittings-via-quadratic-convolution**（已证明）：[完整证明](results/R2119-actual-cubic-cm-points-on-a-pole-for-both-splittings-via-quadratic-convolution.md)。任意 K、任一极点，两种分解均得全半轨实际点非零，不限符号。惰性用二次卷积变成可筛的平方条件。若 p 超过支撑窗，正号排除、负号实际点张成一维空间。数值条件遗漏 O(X/log^{1+1/500} X) 个素数层。
 
 - **R2119-the-signed-four-level-mark-and-both-parts-of-the-original-gaussian-contact**（已证明）：[完整证明](results/R2119-the-signed-four-level-mark-and-both-parts-of-the-original-gaussian-contact.md)。K=Q(i) 的原整点或大实尖，以真实四层有号标记分开 J−1728 奇接触两侧。每侧正号或二导子指数奇都迫该侧 R ≫η p^{1−η}。有理立方 J 再经原三标记交换 t−12 的接触，给四个支撑测试。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows**（已证明）：[完整证明](results/R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows.md)。对原 6p 层所需的 Eisenstein 二元 CM theta 行，给出同一 Manin 链的逐共轭公式与整周期多项式分母。若实际商给出共同链，所有共轭的指数小尖积分迫零；此步不预设原商与首项已取得。
 
-- **R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field**（已证明）：[完整证明](results/R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field.md)。K≠Q(√−3) 时，每个杀 3 处野惯性的充分高阶射影特征都迫某个平凡中心 9p 新系统中心零。非立方为不可约正号；有理立方且 3 在 K 分歧时，两因子均正，含 K=K₃；3 不分歧的立方仍是两负号。
-
 ## 当前缺口和工作文件
 
-消费同一有号 Gaussian 支撑的两个指数和符号。对任意原极点以真实线性 Cartan 投影求赋值，避免把四次比较限制在大实尖。
+利用投影有重数的同一负号目标处理秩一，或用新正号的局部组成处理三次支撑。求去除全部分解条件的真首项限制。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
