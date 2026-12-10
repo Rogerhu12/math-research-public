@@ -1,23 +1,31 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "1063c70da954b8bc3b4d9a2abe34686b172f7ac2",
-  "supplements": [],
-  "entries": [
-    {
-      "number": 1569,
-      "source": "notes/2026-12-10-the-two-torsion-trace-of-the-native-degree-ninety-section-and-its-full-frobenius-germs.md",
-      "source_blob": "a840bfac5bf7b972ef7a77bdfa146b86c20e1102",
-      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
-      "title": "Old torsion traces and full Frobenius germs of the native theta section",
-      "summary": "原degree90截面的三枚真实二挠translate满足全section恒等Σ_eU_e=−3²³U，故全部六fold权仍读同一原端点。两真实旧标记的所有Frobenius幂leading常数由log35/log3确定；标记处normalized log的四阶系数−315给真单位余项，但完整投影把它送回原z⁶项35，不能以单jet代高极留数非零。"
-    },
+  "reviewed_commit": "e2a4ea4dd70b6dadd5de46cd366781f22fdd0336",
+  "supplements": [
     {
       "number": 1570,
-      "source": "notes/2026-12-10-the-full-weight-two-hecke-descent-and-the-exact-minus-p-component-of-the-primitive-first-moment.md",
-      "source_blob": "ebf8d402ec90e8d82d99ecbbf6e2e65a94c26498",
+      "source": "notes/2026-12-10-the-exact-cm-space-of-the-centered-first-moments-and-their-one-hundred-eight-old-coordinates.md",
+      "source_blob": "4fe06db3ae28a18181942bff7fb5e37f227fa286",
       "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
-      "title": "The fixed tame weight-two Hecke component of the original first derivative",
-      "summary": "全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。"
+      "title": "Exact finite CM moments and the 108 old norm-one coordinates",
+      "summary": "完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。"
+    },
+    {
+      "number": 1569,
+      "source": "notes/2026-12-10-the-scalar-theta-trace-and-a-global-polynomial-primitive-for-the-native-ordinary-residue.md",
+      "source_blob": "82f029ec7af30a74e8b1ae77f015d32efeddd29a",
+      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
+      "title": "The scalar old theta trace and a global polynomial primitive for the native residue",
+      "summary": "完整旧ray上真Aπ/π为μ6标量。全Cartier修正后得唯一affine primitive F=xyF0(x³)，极阶≤90p−7；分部消去Witt截断但保完整trace B0（次数15p−2、首系数−5H⁸⁹）。原y的两项真有理微分仍含Qc的增长移动根权重，固定旧标的单位项不能替代全部留数。"
+    },
+    {
+      "number": 1564,
+      "source": "notes/2026-12-10-split-axis-divisors-and-the-rank-zero-first-characters-in-the-thirteen-and-nineteen-completions.md",
+      "source_blob": "4e8bf08622cb47dd676edccb7e9ce9f5aff9f2dd",
+      "result": "results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md",
+      "title": "Split-axis divisors and rank-zero members of complete translation families",
+      "summary": "付完整原compact角色和旧位比较：E225在13的quadratic completion有固定rankzero E494325；E225及E37各自19的两个cubic completion至少一条中心非零rankzero。原轴除子计数还给分别7/13/19全正秩需degree≥78、完整13×19联合需≥930；已知非零旧jet不能无证转为全秩二有限族端点。"
     }
-  ]
+  ],
+  "entries": []
 }
