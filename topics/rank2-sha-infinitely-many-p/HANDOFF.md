@@ -21,3 +21,9 @@
 真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 实际同步：2026-12-10 09:10:47 UTC，Actions run 48511807124 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **625617cca083973f35ff11cbff6181bdabec043b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1583补证：The true divided Robert system at a split tame conductor
+
+π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
+
+实际同步：2026-12-10 09:36:38 UTC，Actions run 48516270363 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7b63eef781b0b870a25da004dba49c1916672256**；相对前次已读提交，根 README 与本课题 README diff 均为空。

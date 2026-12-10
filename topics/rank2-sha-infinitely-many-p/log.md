@@ -251,3 +251,5 @@
 2026-12-10 09:10:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：All place exterior bounds and actual first horizontal weight。补偿tame相位使原F(ζg−1)由一阶真jet读出。权0/1比值高度的k log p主项分别≤1/4、3/4（固定p）。相对幂基乘法格每一非零外幂子式只付q倍原高度；固定前缀范数子式最终非零且有精确Weierstrass赋值。第一阶须保μ_{p+1}数域。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:10:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The opposite twists of the two Robert systems and their exact compact dual。真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:36:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The true divided Robert system at a split tame conductor。π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。完整源稿已逐字收录正式证明。
