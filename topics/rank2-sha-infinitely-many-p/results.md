@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1759（The exact second moment of the marked central values at every slope and the whole usual primary）**。两类研究素数的真实标记中心值在适配导子全部斜率上给出精确二阶矩理想及首个非零阶，分别读出原总长和可除余秩。[完整证明](results/R1759-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)。
+
 - **R1758（The one-sided ray field and the two-point quotient of its full trace kernel）**。单侧射线域的全迹零核在旋转核上恢复原有限层 Selmer 群，去掉两个有理点的等秩矩阵核为原通常有限层。[完整证明](results/R1758-the-one-sided-ray-field-and-the-two-point-quotient-of-its-full-trace-kernel.md)。
 
 - **R1757（The ordinary coefficient primes and the simultaneous horizontal readings）**。普通系数素数也可同时判读全部斜率，给出原维数上界和同一辅助素数对两型多个研究素数的读数。[完整证明](results/R1757-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md)。
