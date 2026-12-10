@@ -1,11 +1,9 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "d63559263df96a3c3e0f8cc0bf199a5576692c93",
   "supplements": [
     {
       "number": 1595,
       "source": "notes/2026-12-10-the-order-of-the-finite-companion-group-at-the-first-nontorsion-point-of-the-original-signed-ideal.md",
-      "source_blob": "94d8bd93f46af274607dd8eead74b08a64769037",
       "result": "results/R1595-the-conjugate-residual-companions-of-the-original-curve.md",
       "title": "Exact order of the finite companion at the first nontorsion argument",
       "summary": "惯性研究素数的权二伴随群整长度等于原有符号理想在ρ处的赋值2+2v_pΔ(y*)，参考群零固定局部格。"
@@ -13,7 +11,6 @@
     {
       "number": 1596,
       "source": "notes/2026-12-10-a-power-saving-for-every-cyclic-interval-and-higher-primitive-of-the-original-ordinary-ray.md",
-      "source_blob": "cad4a62b3524e24f3f6c54d6929dc40c580d653e",
       "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
       "title": "Initial interval cancellation for all ordinary ray primitives",
       "summary": "真实原始特征值的复估计给每个循环区间及各阶零均值原函数幂次节省，一阶指数5/12。"
@@ -21,7 +18,6 @@
     {
       "number": 1596,
       "source": "notes/2026-12-10-the-two-dimensional-ordinary-ray-bound-from-the-two-conjugate-translation-lattices.md",
-      "source_blob": "f4bcbaade72970bb6c9de5aeaf7da8d1738a4c45",
       "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
       "title": "Two conjugate translation lattices and the improved ray bound",
       "summary": "保留磁平移及相反格后，固定p的原一阶循环原函数全共轭界改进为N^(1/6)log N；h=2的本原归一值有绝对O(√p)界。"
@@ -31,7 +27,6 @@
     {
       "number": 1597,
       "source": "notes/2026-12-10-one-fixed-level-higher-weight-form-realizing-whole-usual-selmer-groups-at-arbitrary-simultaneous-depths.md",
-      "source_blob": "59777659c4fb13535556ac67d7832af228b179ea",
       "result": "results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md",
       "title": "One fixed-level form at arbitrary simultaneous depths",
       "summary": "原固定导子无新分歧的单个高权形式可同时实现任意指定有限素数集、各指定深度的全部通常Selmer；模p自灭线通过两维双曲格唯一提升。"
@@ -39,7 +34,6 @@
     {
       "number": 1598,
       "source": "notes/2026-12-10-the-complete-usual-sha-at-every-exponent-in-the-odd-smith-positions-of-the-bare-division-class-groups.md",
-      "source_blob": "eee26a67585a3cda3db4d26d61026c5b6d8ea2d2",
       "result": "results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md",
       "title": "The whole usual Sha from the odd positions of bare class groups",
       "summary": "p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。"
