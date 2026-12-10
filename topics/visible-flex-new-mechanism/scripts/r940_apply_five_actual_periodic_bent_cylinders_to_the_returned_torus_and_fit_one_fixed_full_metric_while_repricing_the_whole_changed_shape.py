@@ -37,7 +37,7 @@ def parent(p):
     if distance.min()<=2*EL+1e-8:raise ArithmeticError('overlap in the compact material supports')
     return K,ts,g,oldtimes,layers,base,patches,proof,v,j['chosen']
 
-def safe_motion(proof,ticks):
+def safe_motion(proof,ticks,patches):
     b=arb(0)
     for row in ticks:
         c=[abs(arb(int(x)))/SCALE for x in row]
@@ -48,8 +48,24 @@ def safe_motion(proof,ticks):
     tree=proof['diameter_tree']
     dl=((arb(int(tree['sq'])).sqrt()/2**24-2*arb(float(tree['rounding'])))*arb(proof['physical_s0'][0])).lower()
     if not dl>0:raise ArithmeticError('initial lower diameter from two true sampled sites')
-    D=(arb(proof['initial_physical_diameter'])+2*b).upper();motion=[((arb(x['lower'])*dl-2*b)/D).lower() for x in proof['signed']]
-    return dict(sup_displacement=str(b),initial_diameter=str(D),original_diameter_lower=str(dl),
+    ell=arb(3)/64
+    D=(arb(proof['initial_physical_diameter'])+2*b).upper();loss=[];motion=[]
+    for mark in proof['signed']:
+        mass=arb(0);squared=arb(0)
+        for label,weight in zip(mark['labels'],mark['weights']):
+            i,j=divmod(int(label),29);q=(arb(i)/25,arb(j)/29);v=arb(0)
+            for patch,row in zip(patches,ticks):
+                d=[u-arb(float(cc)) for u,cc in zip(q,patch.center)]
+                d=[x-int(np.rint(float(x.mid()))) for x in d]
+                radius=(d[0]**2+d[1]**2).sqrt()
+                if radius>=ell:continue
+                chi=max(arb(0),(1-(radius/ell)**2).upper())**4
+                phi=(radius*chi).upper();c=[abs(arb(int(x)))/SCALE for x in row]
+                v+=phi*((c[0]+c[1])+(c[2]+c[3])*phi/(2*ell)+c[4]+c[5]+(radius/ell)*(c[6]+c[7]/2+c[8]))
+            mass+=arb(float(weight));squared+=arb(float(weight))*min(v.upper(),b)**2
+        lost=2*(squared/mass).sqrt().upper();loss.append(str(lost))
+        motion.append(((arb(mark['lower'])*dl-lost)/D).lower())
+    return dict(sup_displacement=str(b),initial_diameter=str(D),original_diameter_lower=str(dl),two_endpoint_mark_displacement=loss,
                 signed=[str(x) for x in motion],image=str((arb(proof['image_motion'])-2*b).lower()))
 
 def support_table(patches,q):
@@ -106,7 +122,7 @@ def main():
     print('genuine global compact cylindrical response',checks,herr,program,flush=True)
     # A positive sampled fixed target is frozen separately for every candidate.
     gains=[0.,1.,.5,.25,.125,.0625,.03125];ticks=np.rint(np.array(gains)[:,None,None]*coeff[None]*SCALE).astype(np.int64);C=ticks/SCALE
-    cert=[safe_motion(proof,row) for row in ticks];shapeh=(49,55);hpts=points(shapeh);hloc=support_table(patches,hpts)
+    cert=[safe_motion(proof,row,patches) for row in ticks];shapeh=(49,55);hpts=points(shapeh);hloc=support_table(patches,hpts)
     uniform=points((49,57),.573);q=unique_rows(np.vstack((uniform,prev['held_material'],sample_disks(patches,29))));qref=ref.at(q);loc=support_table(patches,q)
     from scipy.spatial import cKDTree
     ds,ix=cKDTree(q%1.,boxsize=1.).query(uniform)
