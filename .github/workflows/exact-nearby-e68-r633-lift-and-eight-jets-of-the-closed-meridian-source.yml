@@ -81,14 +81,23 @@ jobs:
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
           cd "$RUNNER_TEMP/closed"
           mkdir -p input read out
-          cp measure/complete/fitted/*.json read/
-          cp response/read/corrected-bare-force-and-material-reactions.json read/
-          cp measure/complete-material-stress-sums.npz input/
-          ff="$(find fitted -name two-turn-complete-material-responses.json)"
-          cp "$ff" input/
-          report=response/original-source-on-both-closed-meridians.json
+          python - <<'PY'
+          from pathlib import Path
+          from shutil import copy2
+          def only(folder,name):
+              hits=list(Path(folder).rglob(name))
+              if len(hits)!=1:raise ValueError((folder,name,hits))
+              return hits[0]
+          main=only('measure','complete-material-stress-sums.npz')
+          copy2(main,Path('input')/main.name)
+          for n in ['physical-closed-scalar-posterior.json','actual-parameter-and-field-skew-readers.json','original-phase-trials-on-the-two-material-rays.json','native-two-root-source-and-witness-corners.json','complete-two-ray-material-skew.json']:
+              copy2(only(main.parent/'complete'/'fitted',n),Path('read')/n)
+          for folder,name,dest in [('response','corrected-bare-force-and-material-reactions.json','read'),('fitted','two-turn-complete-material-responses.json','input'),('response','original-source-on-both-closed-meridians.json','input'),('physical','direct-intermediate-closed-wave-jets.npz','input')]:
+              copy2(only(folder,name),Path(dest)/name)
+          PY
+          report=input/original-source-on-both-closed-meridians.json
+          pp=input/direct-intermediate-closed-wave-jets.npz
           test "$(sha256sum "$report" | cut -d' ' -f1)" = 007744259fd608f1206ea794e70241265fad71715479a3a06173c33ceaa67e6e
-          pp="$(find physical -name direct-intermediate-closed-wave-jets.npz)"
           python -u "$src/r633_five_border_closed_meridian_lift.py" input read "$report" out/coupled-closed-meridian-lift.json
           python -u "$src/r633_actual_eight_closed_material_jets.py" "$report" "$pp" out/actual-closed-high-eight-jets.json
           sha256sum out/*.json
