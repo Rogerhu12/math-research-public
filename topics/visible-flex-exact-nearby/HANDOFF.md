@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：ea6e30188b80f73a3956f3f6fa24722914bfa1d2。
+最近读规：110ef87ad292e23de4924faf3b24bcb686c0c518。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -78,3 +78,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R645 四次分裂的两端高阶贴合刚性](results/R645-rigidity-of-two-nearby-resonant-departures-in-the-quartic-splitting.md)，精确差方程全角估计排除R643大阶双盘小量接合，独立放置亦不行。
 
 - **已证明** [R646 两极原函数与平方根角向族](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)，双简单变号的旋转球面上，线性分子共用二次根式分母的三曲率只能旋转对称。
+
+- **已证明** [R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)，原半转缝接对称口须有正曲率片，微调空间缝后负带可达到精确零积分。

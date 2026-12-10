@@ -1,0 +1,38 @@
+# The signed curvature budget and an actual zero-mean moving rim
+
+Let a material annulus run from a fixed asymptotic seam to a prospective moving joint. On each of its crosscuts take the unit conormal pointing toward the moving end, and let $I$ denote the integral of the geodesic curvature with that conormal. This quantity depends only on the fixed metric and material crosscut. We prove both an obstruction for the unaltered reversing seam and a way to satisfy the integral on a genuine one-parameter family while the whole intervening annulus has negative curvature.
+
+## The curvature paid by the annulus
+
+If $C_0,C_1$ bound the annulus in this order, Gauss–Bonnet gives
+$$
+ I(C_1)-I(C_0)=\int_{[C_0,C_1]}K\,dA . \tag{1}
+$$
+Indeed the inward conormal of the annulus is the chosen one on $C_0$ and its negative on $C_1$. Its Euler characteristic is zero. A joint exchanging the two sides by a half-turn as in [R641](R641-a-reversible-cauchy-chart-for-a-moving-rim.md) has $I(C_1)=0$, since the conormal changes sign and arclength is preserved. The same conclusion holds for any isometry that exchanges the two identical material halves at the joint. In [R640](R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md), the signed curvature of the *initial* space curve is odd in arclength. The initial geodesic curvature with conormal $N$ is precisely this signed curvature, hence $I(C_0)=0$ for either side. Consequently its original strict negative collar cannot reach such a joint by an entirely nonpositively curved annulus. There must actually be a positive-curvature open set somewhere between the two crosscuts.
+
+For the graph seam of [R638](R638-a-stationary-disk-and-a-separating-spatial-seam.md), multiply its positive density by $\epsilon$ and let $\epsilon\downarrow0$. The smooth signed curve and its transverse inward frame converge to those of its simple plane projection. The total geodesic curvature into the bounded planar disk tends to $2\pi$ by the turning theorem. Thus if the stationary material lies *inside* the seam and the moving annulus points outside, (1) requires a net curvature integral tending to $+2\pi$. When the exterior is stationary and the annulus moves into the hole the required integral tends to $-2\pi$, which has the permitted sign for a negative collar. The latter choice still requires the curvature magnitude, actual rim matching and two globally separated fillings.
+
+## Perturbing the source without destroying its resonance
+
+Use the curve $\gamma$, the arclength $s$, the signed Frenet frame $T,N,B$ and the strictly positive torsion $\tau$ of R640. Choose a nonnegative smooth $f\not\equiv0$ supported strictly inside an arc where $k\ne0$, away from both end poles. Put $\gamma_u=\gamma+u fN$ for small real $u$. The support lies in a slightly larger arc of nonzero curvature; use its ordinary Frenet frame with the original local sign and keep the old frame outside. The definitions agree where the perturbation vanishes. Thus the signed frame is smooth through all old inflections, torsion stays positive by compactness, the two signs of $k$ survive, and the original nonzero inflection test is unchanged. The knot type and the framing integer stay unchanged by smooth isotopy.
+
+If $k_u$ and $ds_u$ refer to the perturbed curve, then
+$$
+ \left.\partial_u\right|_{0}\int k_u\,ds_u
+ =-\int \tau^2 f\,ds<0 .                                   \tag{2}
+$$
+For the proof use the old $s$ as a common parameter. Differentiating the normalized tangent gives $\dot T=f'N+f\tau B$. Write the integral as $\int N_u\cdot\partial_s T_u\,ds$. Its frame variation contributes zero since $T_s=kN$ and $\dot N\perp N$. Integrating the other contribution by parts yields $-\int N_s\cdot\dot T=-\int\tau^2 f$. The spatial half-turn of the original source is no longer required. Its former zero integral can therefore take either sign arbitrarily near the original curve.
+
+[The stationary-side construction R637](R637-variable-torsion-and-one-stationary-side.md) applies to this perturbed source, say with $m=2$. Its choices can be made uniform for $u$ near zero. To see this, pull all functions back to one material circle by normalized arclength. Start with admissible positive $H$ at zero for which $J\ne0$. At nearby $u$ add a multiple of one fixed bump having nonzero $k/\tau$ moment at zero to enforce $\int k_uH_u/\tau_u\,ds_u=0$; the correction varies smoothly and positivity and $J_u\ne0$ persist. Enforce the required second return coefficient by the same one scalar adjustment of $P_u$ in R637, using a fixed function whose coefficient is nonzero at zero. All normalizing functions and the reference collar then depend smoothly on $u$. The denominators of the indicial recurrence are the fixed rational factors in the degree times $c_u=J_u/[(m+2)(m+3)]$, uniformly bounded away from zero at their nonresonant degrees. Borel cutoffs can be chosen in every fixed spatial order uniformly on the compact set of the two real parameters $u$ and the small bending amplitude. The flat-error energy estimates in [R635](R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md) use finitely many uniform profile bounds in each order and strict margins on the two leading characteristic speeds and their separation. These persist on a smaller compact parameter rectangle. In particular the common positive existence width needed for the two-jet statement holds there.
+
+## One fixed metric with an actual noncharacteristic joint candidate
+
+For each such source take precisely the transverse coordinate $r=v/h_u+\beta_u(v/h_u)^2$ of R637, where $h_u>0$. Consider the actual crosscut $r=\rho>0$ and conormal pointing to increasing $r$, with $I(u,\rho)$ as above. The crosscut is a smooth function of $(u,\rho)$ in the reference surface. At zero $I(u,0)=\int k_u\,ds_u$. At $u=0$ its other partial derivative follows from (1), the width speed $v_\rho=h_0$ there, and $K=-\tau^2$ on the seam:
+$$
+ I_\rho(0,0)=-\int\tau^2h_0\,ds<0 .
+$$
+Together with (2) the implicit function theorem gives $u(0)=0$ and a smooth $u(\rho)$ with $I(u(\rho),\rho)=0$, $u'(0)=-(\int\tau^2 h_0)/(\int\tau^2 f)<0$. Choose one sufficiently small fixed $\rho>0$ and freeze this source and its metric for all bending times. The entire annulus from $0$ to $\rho$ is strictly negatively curved and (1) holds with both sides equal to $-I(C_0)<0$.
+
+The crosscut is physically closed because it is a closed material circle in the true embeddings. Neither true asymptotic direction is tangent to it. In the normalized chart their $dr/ds$ are $c_u r^2+O(r^3)$ and $b_{0,u}(s)+O(r)$, with $c_u\ne0$ and $b_{0,u}$ bounded away from zero. The bending changes the first at order at least $r^{m+1}$, and leaves the second nonzero. The uniform estimates make these assertions simultaneous on the whole small amplitude interval. Thus the normal curvature of the rim has one strict sign, with a positive magnitude bound after freezing $\rho$. Use its own signed geodesic coordinates and orient the normal for positive $L$ to obtain the noncharacteristic data of R641. The material integral $I=0$ is exact for the entire family because the metric is fixed. Its open stationary side is retained from R637.
+
+This removes one scalar geometric restriction from an actual outgoing trace. The geodesic curvature may still fail to be odd under every intrinsic arclength reversal, the Gauss curvature may fail to be even, and the second-form entries may fail both parity conditions throughout the bending interval. A joint and globally separated copies have not yet been proved. The diameter-normalized amplitude and reach remain to be obtained on that same closed family.

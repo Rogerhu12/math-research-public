@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
+[R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)调零积分不保证逐点对称，近缝双盘接合另受R644限制。
+
 [R646](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)排除低次根式的无限谐波第二基本形式，须改用更一般的角依赖。
 
 [R644](results/R644-relative-determinants-at-two-stationary-departures.md)排除固定阶两盘任意近缝接合，须处理不同尺度或另造中段。
@@ -28,7 +30,7 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 [同锁两真转折均精确](notes/2026-12-10-e68bc6c3-R634-both-zero-gauss-collars-at-the-original-metric-and-phase.md)仅在两条开领使Gauss恒零；全局同度量试场保原两帽和相位，余体仍须解。
 
-[完整两脚波形的同源估计](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)再减176，[分频](results/R634-pricing-the-variable-jost-error-by-its-input.md)再消208，[逐格](results/R634-the-actual-jost-deviation-on-each-signed-cell.md)再消170，[七向](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)再消16，[八向](results/R634-eight-and-nine-physical-directions-with-both-complete-optical-arms.md)再消21，[异脚](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)再消690，[半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)再消97，[重分](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)净消139，[实测开关](results/R634-measured-switch-energies-for-the-complete-ten-physical-waves.md)净消2，[三矩形](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)再消1237，[跨带分段的反复传播](results/R634-the-repeated-action-inside-the-dynamic-partition.md)净消383，现余**30157**，当时余**30540**，当时余**31777**；当时余**31779**；当时余**31918**；当时余**32015**；当时余**32705**；当时余**32726**；当时余**32742**；当时余**32912**；当时余**33120=33123+3−6**，三控两gauge相位均在位。
+[光学余系各次缩减与原始假设](https://github.com/Rogerhu12/math-research-public/blob/a433793a6eb7c337a9d0cb051f36e8eb5ba17f85/topics/visible-flex-exact-nearby/open.md)保逐项记录。
 
 [358真物理点值](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)已入相位与三控，受限逆<190510，未入全波。[压力低头重价](notes/2026-12-10-e68bc6c3-R634-repricing-the-low-cap-pressure-observations.md)缩小低头半径，但未改变十五向区间，继续处理两翼非零转折读数和全波。
 
