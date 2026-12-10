@@ -79,3 +79,7 @@
 ## R1556
 
 [One logarithmic infinite-angular height cannot become radial at a positive radius](results/R1556-single-logarithmic-angular-heights-cannot-meet-a-radial-circle.md). Exact Darboux consistency bounds rb'/b, giving local Gronwall uniqueness at every zero of b. This excludes that single-log parameterization from a flat mouth, while general infinite angular spectra and the complete problem remain open.
+
+## R1557
+
+[Full-disk finite rotation with the radial closure component zero](results/R1557-a-relative-finite-rotation-field-on-the-entire-s4-direction-sphere.md). Genuine all-time S4 hard relative frame and both material rim germs, one uniformly valid half-angle chart, and an exact smooth relative trace correction over both disks. The two normal components with one common reciprocal initial radius remain open.
