@@ -1,0 +1,27 @@
+name: rank2-sha minus 1511 derivative
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-sha-minus-1511-derivative.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/certify_original_225_minus_1511_derivative.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+      - name: Exact Fourier coefficients and rigorous E1 intervals
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pari-gp
+          python3 topics/rank2-sha-infinitely-many-p/scripts/certify_original_225_minus_1511_derivative.py | tee "$RUNNER_TEMP/derivative.txt"
+          sha256sum "$RUNNER_TEMP/derivative.txt"
