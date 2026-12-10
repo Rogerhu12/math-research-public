@@ -33,3 +33,9 @@
 存在绝对ε=10^−5，充分大split q若gcd(L,q−1)≤q^ε，则真实J_m(L)在q对全部m均为零。完整tame子群folded AFE配截断mollifier得实际目标非零中心，物理reference只需branch非恒零；原anti-diagonal可连同其中心零所致更强pole及inner-ball误差一并处理。以e=(q−1)/g的原子网格转回native Le，合固定h给split容量对L的固定幂上界。惯性部分及更小全局界未付。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
 
 实际同步：2026-12-10 07:29:22 UTC，Actions run 48496026533 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7745b8f4976cc7ef466856a5f540e0ce178903be**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1579补证：The original elliptic cup from two marked CM specializations of Kato's zeta element
+
+opposite单位时，原648旧标Robert单位在全Tate塔的逆Soulé specialization整生成η；norm-compatible Steinberg符号{v0,u_n}以同原BarT系数全深给b_p[v0]∪η。两个axis partial norms无p损，精确等于同一Kato smoothed Siegel-unit zeta在同Weil组件两组CM标记的差；相对整数cohomology给实际广义Jacobian除子Kummer配对。7、13检测严格先Cor回K再用原系数local H⁰消失，不假设M_n上的Pic注入。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
+
+实际同步：2026-12-10 07:29:25 UTC，Actions run 48496026533 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2ab04962da8eb348df1f120be0c2faeb63c1d31f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
