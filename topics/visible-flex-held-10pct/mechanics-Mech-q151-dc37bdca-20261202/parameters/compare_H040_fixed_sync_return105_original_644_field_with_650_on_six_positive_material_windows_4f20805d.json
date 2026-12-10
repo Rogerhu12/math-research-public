@@ -1,0 +1,51 @@
+{
+  "case": "H040-return105-644-coordinates-on-six-positive-material-windows",
+  "entry": [
+    "scripts/compare_H040_fixed_sync_return105_original_644_field_with_650_on_six_positive_material_windows_4f20805d.py",
+    "71a35ebe8c6ef3038ffb3cfbb8e756a745dd78e87d9fc7df4978c23de2979f70"
+  ],
+  "curvature_request": [
+    "parameters/contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.json",
+    "8211d1c04f5dbf79930eb28681f6ca56cedc7e3f8d14381794cc277c0caea5c1"
+  ],
+  "curvature_source": [
+    "scripts/contact_H040_fixed_sync_return105_curvature_directions_at_two_measured_faces_4f20805d.py",
+    "564bab75251ac5da93d9e316a1455a3f2c9d51777a25245f1fd054e4b3592268"
+  ],
+  "positive_corrector": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "integration": [
+    "scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+    "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b"
+  ],
+  "positive_plan": [
+    "parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "53c38d45c3220c0c1606a21b10e2e65da9d6addb755a0414d886618e04164f33"
+  ],
+  "native_cycle": [
+    "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+    "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed"
+  ],
+  "frame_access": [
+    "scripts/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.py",
+    "be514a055984c4a0f7691b0a97b3a71e93275a030e7f6a23c56404eb3f1c94f7"
+  ],
+  "frame_request": [
+    "parameters/H040_return105_keep_existing_steps_then_positive_TOTAL_blocks_after_619_4f20805d.json",
+    "686fcb38f1e01ca138dd80ce654ac0840b7249e141826cec3534758f5028bceb"
+  ],
+  "fine_pad_access": [
+    "scripts/materialize_H040_return105_fine_pad_weights_and_penalty_at_the_original_consumers_4f20805d.py",
+    "18e42c52188e9ff17202f6ce6fdad8f25f081413509c35f546b8e69b0c3f059a"
+  ],
+  "fine_actual": {
+    "ref": "8845bceb9d66585a378824ad7ab1616f826eadd1",
+    "path": "results/runs/48618051137/extension-1-read-H040-return105-after-74-accepted-steps-and-the-positive-blocks/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 60962,
+    "sha256": "e493cf8e5e29529ee8d7da12c6af55b54214360637c5c8c0ad9d948152c0f6ad",
+    "git_blob": "a8b20ef3d00fe8fb0822882f3132b4f1acdae9a8"
+  },
+  "fine_x": "f6db76679a4dde38ce6de73b3f5f4e83ca440ad2c54027a2d996d1853114e1f7"
+}

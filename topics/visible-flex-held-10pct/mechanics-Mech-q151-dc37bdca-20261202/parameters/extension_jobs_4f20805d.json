@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 740,
+  "batch": 741,
   "jobs": [
     {
-      "name": "H080-free50-1866-one-eighth-trial-with-recovered-original-decisions",
-      "script": "contact_H080_free50_resume_the_1866_trial_with_verified_positive_source_decisions_4f20805d.py",
+      "name": "H040-return105-644-coordinates-on-six-positive-material-windows",
+      "script": "compare_H040_fixed_sync_return105_original_644_field_with_650_on_six_positive_material_windows_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free50_resume_the_1866_trial_with_verified_positive_source_decisions_4f20805d.json",
+        "{task}/parameters/compare_H040_fixed_sync_return105_original_644_field_with_650_on_six_positive_material_windows_4f20805d.json",
         "--plan-sha256",
-        "798ef3e2fa1fbfcfa6cf16cf3ec97288c0405adc52bb0c8f7ae88b667619b4ed",
+        "f66a02f13249c6d192c9dd62f8669617c63a281a24fa346db3162d0894fc7d90",
         "--cache",
         "{cache}",
         "--grid-dir",
