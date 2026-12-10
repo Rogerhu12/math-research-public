@@ -1,0 +1,14 @@
+{
+  "name": "H080-sync657-compare-the-three-signed-models-from-the-original-direction-pages",
+  "script": "H080_sync657_check_three_stored_models_with_signed_direction_pages_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_sync657_check_three_stored_models_with_signed_direction_pages_4f20805d.json",
+    "--plan-sha256",
+    "2a715e71b8ad65e393e388faf90e978f7eee5a787a3bd3792b45fbfa65f749b7",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

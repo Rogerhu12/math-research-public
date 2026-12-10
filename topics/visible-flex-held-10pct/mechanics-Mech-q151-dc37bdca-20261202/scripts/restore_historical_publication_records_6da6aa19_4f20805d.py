@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "H080-sync657-compare-the-three-signed-models-from-the-original-direction-pages",
             "H080-sync657-equilibrated-quadratics-in-the-original-ball",
             "plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset",
             "H060-free80-saved-gradient-against-the-original-4113-and-108-columns",
