@@ -125,3 +125,6 @@ R303已将真正第二K写为全二点留数，并保精确T-Witt translation。
 R304实际degree-p map的全field trace恰原第二scalar/R，每个非零fiber全部p点总和等价原读数。finite étale及different/trace-dual计算都已付；不能用原F非零、单个branch值、单old-label unit或trace pairing非退化替代指定full trace非零。继续fixed原whole系数的跨p输入。
 
 R305全部Witt/phase已付为同一固定序列S_n，p=4n−1时2K_(2p,3)≡S_n modp。现在缺口可直指这些prime indices的原两条S_n至少一条模p非零；char0非零、全固定formal series非零、单列或固定cubic非零均不提供所需估值。所有低度项严格消掉，只有已给精确growing三窗进入。
+
+### R306: genuine all-depth valuation input
+The complete original faithful tower now reads the same good Rubin function at ρ₁ν, with unit donor and v_n=µ+λ/φ(pⁿ) at sufficiently deep positive finite layers. Two exact depths remove µ. The original usual corank is at most the central order, and that order is at most φ(pⁿ)v_n. Prove an independent bound of three for at least one original label for infinitely many study primes; complex nonvanishing supplies no such valuation bound. See [R306](results/R57-three-hundred-sixth-supplement-the-full-faithful-tower-and-the-original-signed-rubin-line.md).

@@ -30,6 +30,12 @@ R303：完整两变量exchange、唯一所需rational H及精确T-Witt translati
 
 用固定特征零F=z/w、Z=wζ、三个旧germs定义H_*,J,JlogF，得到 **S_n=h_(2n)−2Z_n(j_n+(4n−1)l_n)**，对每大inert p=4n−1，S_n整且 **2K_(2p,3)≡S_n modp**。唯一Z_n极、Gaussian phase及log correction均全保。原p-curvature也精确：(δ+Ψ−e_Q)^p=(H−e_Q)^p。root/global全12925B审。尚未证明无限prime indices的S_n模p非零；后续char0/分母研究不替它。
 
+## R306：完整 faithful 塔与原 usual 上界
+
+[完整证明](results/R57-three-hundred-sixth-supplement-the-full-faithful-tower-and-the-original-signed-rubin-line.md)把原 Robert 全旧系统以同一 Tate bases 同时延至所有深度，证明 L_d(θν)ℒ_b^σ(ρ₁ν)=L_b(θν)ℒ_d^σ(ρ₁ν)。donor b=1,3 的 good Rubin 函数为Λ单位；固定 p 的充分深正号层有 v_n=µ_d+λ_d/φ(pⁿ)，故 λ_d=p²φ(pⁿ)(v_n−v_(n+2))/(p²−1)。保留一般µ，不借未公认BHKO µ=0预印本。
+
+root/global全17400B审；JIMJ真投影及Cor4.11(i)完整证明、AHII §§3–5的原usual控制原文已核。X_-/T满射到ground signed，n0的另一part为0，有限核余连接原usual；DVR块数≤长度给原Q usual corank≤ord_Tℒ_d≤φ(pⁿ)v_n。尚无无限p上界≤3，复NV不能代估值界；中心仍为原T=0。
+
 ## 先权与文献
 
 母R1082 dbda48dc/b3eb2676和4ec5e805 R2 faf2508a已覆盖pure任意finite-depth whole界；pure/mixed坐标filtration不另认新whole定理。c8fa R1全Cartier窗口直接用，Source93新R2四fixed simple-pole rows/三leading混合卷积及third carry也直接用。7c14 R1 untruncated自然一矩指数已全文读，仍只等价刻画。
@@ -57,4 +63,4 @@ R303：完整两变量exchange、唯一所需rational H及精确T-Witt translati
 
 PAT仅瞬时CLI、不入文件。每完成结论即正常推；nFF立刻pull--rebase再推循环，每pull核README。双actual至少每小时。H<10000B/open<30000B/单文<100000B/log每条≤5行；两目标未完成持续执行。
 
-R304已正常推送：math9a8d4a841c1e6ad67802e498a7c4a4b6dc297814/main381e258105acfe753712322b7613733552108ebd/#85-7578154190。R305开始登记时host再次断连，完整12925B从已读工具缓存核hash，必要时依根8/17保全，不计API为pull。
+R304已正常推送：math9a8d4a841c1e6ad67802e498a7c4a4b6dc297814/main381e258105acfe753712322b7613733552108ebd/#85-7578154190。R305已正常推送：math4ca6e88d552ce8c21d855b55e2603dba2dddc2ce/main ec88841a861e779081af4c3413bd872f0409734a/#85-7578387160；注册14934B远端逐字同。

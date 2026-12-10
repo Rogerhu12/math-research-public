@@ -213,3 +213,7 @@ Source93双actual06:42:59/06:46:01三rules同，native06:56:51恢复；API cap�
 ## 2026-12-10 UTC — R305 complete Witt parts and one fixed original sequence
 唯一正规H的Witt正负部、真A/B/C高带及covariant p-curvature全付，fixed outer cubic在完整residue中严格消；固定S_n含logF给每大p=4n−1的真正第二K模p。root/global全12925B审，c8fa/26f4先权全文沿用，G1/G2 OPEN继续。
 R304数学9a8d4a84/main381e2581/#85-7578154190已发；07:03:44 actual public pull9e59a43f、rules同。native再次断连时完整稿工具缓存核hash保全，不把API读当pull。
+
+### R306 — faithful 全塔和原 usual 控制
+完整17400B v3根审，原刊JIMJ的投影/ground unit与AHII3.6/4.2/4.3/5.2/5.3原文核；全深度Robert比较给v_n=µ+λ/φ及两深度差消µ，原usual corank≤ord_Tℒ≤φv_n。
+µ仍一般，未采用BHKO预印本µ=0；没有无限p≤3界。R305 math4ca6e88d552ce8c21d855b55e2603dba2dddc2ce/main ec88841a861e779081af4c3413bd872f0409734a/#85-7578387160登记。

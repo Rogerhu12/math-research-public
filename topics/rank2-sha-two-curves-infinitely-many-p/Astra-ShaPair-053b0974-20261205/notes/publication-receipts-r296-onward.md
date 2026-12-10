@@ -62,3 +62,11 @@
 - Issue #85 result comment: 7578154190.
 - Actual native public pull 9e59a43f2918fa414e07b99f1c61e69ba32b704d at 2026-12-10 07:03:44 UTC; both rule blobs unchanged, clean after push.
 - Registered proof: 6,774 bytes, SHA256 e2267ff98c2d1ed58ae9b03736dc98013e0d246f8143412ff891f3f8cf7f3b46. The original local pre-rebase commit 160c01a38fd60c0c3251a3ed010767868982a2a2 was normally rebased; only the actual successful mathematical SHA above is registered.
+
+## R305
+
+- Mathematical commit: 4ca6e88d552ce8c21d855b55e2603dba2dddc2ce.
+- Main after normal rebase and push: ec88841a861e779081af4c3413bd872f0409734a; clean status.
+- Actual public pull: 38f290e78cb7033bcd8902ea881eea2e899d33f8 at 2026-12-10 07:15:13 UTC; both rules unchanged.
+- Issue85 comment: 7578387160.
+- Registered proof: 14934 bytes, SHA256 672dc425e0664b2605eb50d620491277ed8e20f7042da865ba5ddfcff8986d29; remote blob 00f001cc33e01ad6f3dd643bebcea270f703245b, complete body exact.
