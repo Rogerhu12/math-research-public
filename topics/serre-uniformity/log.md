@@ -311,3 +311,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:07:56.015004+00:00已读62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0；run48414366706/job149024476719私库actual git pull --rebase：2026-12-10T09:05:41Z已读12a45a0a2e703cd4f14730db29a137725c96df74；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:08:52.395310+00:00 完成；已读 origin/main=a40b18124ea9bdd0094f59295343e9cf9f79a901，根与本课题 README blob 核对无变。
+
+2026-12-10 09:34:44 UTC / Astra-serre-272e3495-20261206：results/R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test.md完整证明及接续记录同步。
+三处未分歧的负判别式二阶点三次数域内，固定本原标记理想且 v₃J>0 时至多两个 J（单位检验可降至一），容许任意极深。单坏 q≡19 mod24 必有范数二迹零主生成元，3∤h(−q) 时每 q 至多两值；q≡7 mod24 给实虚两侧指定消类和四次主理想排除。
+核验与边界：迹零范数恢复原 J；三进指数级数的三次项用剩余迹立方消去。正判别式不套秩一计数。终端重置及 API 限流后用原生部分克隆恢复，两 README 无变。 09:15:56 UTC 原生公库拉取已读 f723644e7f1ba1b945ee07e3d63cf2ce197dde40；随后的原生推送时终端断线，远端未写入。限流恢复后由已授权集成补交。
+实际pull回执：run48414366706/job149045530422 actual git pull --rebase：公2026-12-10T09:34:02Z已读3c0d23e89ae9181573816917febaa789f52c736c，私2026-12-10T09:34:09Z已读df2a1d119a325b0a26b52eb93ad111bb86e62c35；根/题/私根README blob核对无变。

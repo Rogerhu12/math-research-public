@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test**（已证明）：[完整证明](results/R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test.md)。三处未分歧的负判别式二阶点三次数域内，固定本原标记理想且 v₃J>0 时至多两个 J（单位检验可降至一），容许任意极深。单坏 q≡19 mod24 必有范数二迹零主生成元，3∤h(−q) 时每 q 至多两值；q≡7 mod24 给实虚两侧指定消类和四次主理想排除。
+
 **R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers**（已证明）：[完整证明](results/R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers.md)。任一已供的真实秩零尖点分量、φ 在 C[t] 非平凡时，全部 q≥5、q≠p 的真正匹配正接触乘积（全赋值）整除一个显式整数。单张 log≪p² log p；遍举所有标准资料的统一整数 log≪p¹¹ log p。未修剪的纯主分裂类适用，含 q|(p²−1)，无互素余部和原分母限制。未排除完全落在容许因子内的输入。
 
 此前完整页面保存在[2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md](notes/2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md)；未付量词均保留。
