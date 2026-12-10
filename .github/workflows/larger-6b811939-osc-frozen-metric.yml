@@ -1,4 +1,4 @@
-name: Resolve remaining reverse signed S4 center and ray cells
+name: Fit the two actual reciprocal radial annuli to prescribed S4 material jets
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,14 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '0', word: reverseCells0}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '1', word: reverseCells1}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '2', word: reverseCells2}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '3', word: reverseCells3}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '4', word: reverseCells4}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '5', word: reverseCells5}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '6', word: reverseCells6}
-          - {driver: quarter_screw_residual_second_ray_cells.py, args: '7', word: reverseCells7}
+          - {driver: quarter_screw_changed_reciprocal_annulus.py, args: '0', word: exactRadial0}
+          - {driver: quarter_screw_changed_reciprocal_annulus.py, args: '1', word: exactRadial1}
+          - {driver: quarter_screw_changed_reciprocal_annulus.py, args: '2', word: exactRadial2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -63,7 +58,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('3a0948d49c38d93a56ae2c71ea8d1ccb5e555983',5548),('24361fd2d53f9900e0405ba80d122d21e99693e0',4908),('f1277224233e9002cfdfc2123b52f3063f969fae',3985)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('19f4d770064bc00148bc2810cc3fc53a76a47fd9',8047)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -74,25 +69,6 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
-      - name: Recover the assigned original certified cell integers without rerunning their producer
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          CELL_SHARD: ${{ matrix.args }}
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/osc-frenet"
-          python - <<'PY'
-          import subprocess,hashlib,io,zipfile,os,pathlib
-          specs=[[0,16403074292,"a44f1b788375bff6a24f1a03fa1a823999fd618b68a3e03ec0f7d71ca15cdab3"],[1,16403279235,"a6b23e6d6cb1dacee7e062e628b55e9145388cac104efa881ad0b61b7e882bdf"],[2,16401818776,"64d3c9256a1eadf92f92ee4de4f456233143fdee9c5babc76302bfd88ac20be1"],[3,16401319282,"edbc30e444b0502e5a7d41324094ba38083048744922c69fde4d70ac193602cc"],[4,16402308463,"8eca357963e67bed18a2bf6b37f26df2ab849808e7ad751e3f4b3e2dd7e3178a"],[5,16403164404,"5e4dae0f45478708f1c2f46d4ea32c9c107dc35e63b09ae22b82cb97f81a64a3"],[6,16402318297,"180073c436d18428f8a5c6d6ef33293cb77c6af9d01c6cc8e7db5a92f4462b6f"],[7,16401873543,"c8682f88e6d9c7254b007a23055d9313784ee5bc97081af31336b5ad7d8ea177"]]
-          shard,artifact,digest=specs[int(os.environ['CELL_SHARD'])]
-          z=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(artifact)+'/zip'])
-          assert hashlib.sha256(z).hexdigest()==digest
-          arc=zipfile.ZipFile(io.BytesIO(z))
-          name=next(v for v in arc.namelist() if v.endswith('all-changed-saddle-directed-inward-rays.json'))
-          pathlib.Path('prior').mkdir(exist_ok=True)
-          pathlib.Path('prior/all-changed-saddle-directed-inward-rays.json').write_bytes(arc.read(name))
-          PY
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
@@ -107,7 +83,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-unresolved-reverse-signed-center-cells-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-true-reciprocal-2jet-annulus-optimization-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
