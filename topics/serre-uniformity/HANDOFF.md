@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ec8a41f4b6fb15201ac439126ca85d6913dbc966。
+最近读过 README 的提交：37f12a1cf0d4f00a62167fe07145e20ce2f6a0c3。
 
 ## 近期已证明
+
+- **R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve**（已证明）：[完整证明](results/R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve.md)。实际 K=Q(i)，平方分母、指定高斯侧二进指数为 2。若该侧 R 的素因子均 1 mod 8、pR 的二次非剩余图有奇数棵生成树，则整点有 R≫εp^{1/7−ε}，尤其排除 R=1。用同余数曲线的解析导数整性消去调节子；任意解析秩一的相应目标也有实尖估计。
 
 - **R2119-the-fixed-fermat-quadratic-twist-excludes-the-cube-class-four-at-the-actual-integral-eisenstein-point**（已证明）：[完整证明](results/R2119-the-fixed-fermat-quadratic-twist-excludes-the-cube-class-four-at-the-actual-integral-eisenstein-point.md)。整 J、实际 K=M 时 [zb]=[4] 这一整支绝对排除，适用于 z=J 及可用的 U,V，无须 9∣p+1。第五有理靶为固定 Fermat 曲线的 p* 二扭；二下降与 CM 逆定理给解析秩一，辅助扭控制归一导数分母，得到 Reg≪εp^{7/8+ε} 和任意分母 X≪εp^{15/8+ε}log(2p(1+H))。
 
@@ -26,10 +28,8 @@
 
 - **R2119-reciprocal-cubic-splitting-on-the-two-actual-supports-and-the-two-rational-mordell-targets**（已证明）：[完整证明](results/R2119-reciprocal-cubic-splitting-on-the-two-actual-supports-and-the-two-rational-mordell-targets.md)。原 K=k₂=M 整 J：D=Jb/4 与 L=4ⁿp·(J/(4b))^{−n} 在对侧支撑逐素为立方，n=(p+1)/3。9∣p+1 时所有反向 U 素数使 −p 成六次幂；D 非立方则两个实际靶 F=Dp^{±1} 的三同源 Selmer 同含平面 ⟨D,p⟩。
 
-- **R2119-the-two-cardano-sides-and-the-true-symplectic-sign-without-a-common-two-division-module**（已证明）：[完整证明](results/R2119-the-two-cardano-sides-and-the-true-symplectic-sign-without-a-common-two-division-module.md)。实际 K=k₂=M、整 J，无须同二挠：在三处定出同一个全局辛乘子。按 Δ=−3s²、[s]=1 或 −3 定序 U、V。R_{Jb} 中来自 U 的素数全裂于 Q(√−p)，来自 V 的全有 (q/p)=1；在 M 分裂者 4q≥p²。p≡5(12) 时 R_{J/b} 的 U 侧全为 1(4)。 即使三倍赋值，任意 q≡7(12) 整除 U 也有 4q≥p²；同向分裂素还强制 Jb/4 局部立方。
-
 ## 当前缺口和工作文件
 
-把同余数曲线的解析导数整性用于高斯半接触；继续处理剩余立方类及变化旋转域。
+在五个奇 CM 域从单个奇层恢复完整比较；继续研究真判别式扭曲的分歧轨与尖点轨，以及其余原角和可变 K。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

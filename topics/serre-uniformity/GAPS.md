@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve**（已证明）：[完整证明](results/R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve.md)。实际 K=Q(i)，平方分母、指定高斯侧二进指数为 2。若该侧 R 的素因子均 1 mod 8、pR 的二次非剩余图有奇数棵生成树，则整点有 R≫εp^{1/7−ε}，尤其排除 R=1。用同余数曲线的解析导数整性消去调节子；任意解析秩一的相应目标也有实尖估计。
+
 **R2119-the-fixed-fermat-quadratic-twist-excludes-the-cube-class-four-at-the-actual-integral-eisenstein-point**（已证明）：[完整证明](results/R2119-the-fixed-fermat-quadratic-twist-excludes-the-cube-class-four-at-the-actual-integral-eisenstein-point.md)。整 J、实际 K=M 时 [zb]=[4] 这一整支绝对排除，适用于 z=J 及可用的 U,V，无须 9∣p+1。第五有理靶为固定 Fermat 曲线的 p* 二扭；二下降与 CM 逆定理给解析秩一，辅助扭控制归一导数分母，得到 Reg≪εp^{7/8+ε} 和任意分母 X≪εp^{15/8+ε}log(2p(1+H))。
 
 **R2119-full-height-from-bounded-multiplicity-at-any-single-actual-eisenstein-angle**（已证明）：[完整证明](results/R2119-full-height-from-bounded-multiplicity-at-any-single-actual-eisenstein-angle.md)。实际 K=M 时任何一个非零角的重数 ≤R 即有全高 h(J)≪ᵣp²log(2p)，含所有有理分母和低角有理秩。用全迹坐标、等权二次关系和逐项截短的 Wronskian 控制首项后固定窗口；x=z,z/b 各自给无符号近线性支撑界或同一全高界。 即使非整也排同 p 二层。
