@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1712（The exact dimension of both signs on the full split Veronese field）**。在完整 Veronese 双循环域计算剩余 Selmer 维数及两个约化符号的挠维数，无须角色均有点。[完整证明](results/R1712-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md)。
+
 - **R1711（An alternating presentation over the full split group algebra）**。整个初等交换分裂域的剩余 Selmer 群是群环上的交替矩阵核，首两个区块就是线性行和二次障碍。[完整证明](results/R1711-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md)。
 
 - **R1710（The actual and reduced negative fixed groups in a minimum split field）**。最小分裂域的全部负号通常主部和约化前后的不动子群分别可算，可除部分的影响由原余秩给出。[完整证明](results/R1710-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md)。
