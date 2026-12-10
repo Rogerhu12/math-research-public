@@ -177,3 +177,7 @@ R295数学54b37104/main1fbe7dfe/#85-7574917202已推；native三轮normal rebase
 ## 2026-12-10 UTC — Native94 recovery and Source90 request
 R296 local d22e221保全；helper启动502未pull/push，API完整稿只准备未发表。04:32/04:37评论403退避；04:41:05 actual public pull386f1125、两规则同clean，normal rebase到f1c899da且五文件SHA不变。
 Source90请求沿既有metadata-only工作流；私actual仍03:50:12，等完整新日志。不冒请求/API读为pull。R291评论p+3须改2p+4，主证明正确。
+
+## 2026-12-10 UTC — R297 original faithful projective lattice and primitive periods
+真 P(1)、两 old/faithful eigenline、index p 格及完整旧 torus covectors 给 P_d(k)/p=2B_d/Δ；exact away-Hecke congruence的image被原两target杀。root/global全稿及root primary type convention核；无无限p非零。
+R296 math245c8eda/mainfd6bcb54/#85-7575746792已发，R291权重更正#85-7575739390已发。Source90双actual05:03:06/05:05:54，rules同，完整log读；先前错过小时区间如实留档，G1/G2 OPEN继续。

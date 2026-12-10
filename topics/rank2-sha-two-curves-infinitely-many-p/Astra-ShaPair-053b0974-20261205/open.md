@@ -107,3 +107,5 @@ R294已把6d21原稀疏首位精确为m1，J137=256/J219=4096，全部good inert
 R295现在确有原C闭链与H¹(PGL₂(Fp),V/J)的一维c，pair=−2B且[C]=−B生成元。必须独立证明原两算术cycle至少一个在无限p非零；ambient H1非零、抽象modp²群extension不分裂、或完整V中class零都不是它。完整char0 frame变化的非factorization差在p²，仅排精确全source重写，不排所需首位global比较。
 
 R296消掉全good inert p≥7的移动cubic χ^(2p−1)完整类群块（包括nonfaithful）及其系数共轭；原χ1仍不同。此处unit原始及finite Gras是真结论，但不替原首B或两真toric全平均的primitive。继续真正整关系/原几何除p操作，不能只重述A⊕W或镜像。
+
+R297原 P(1) 整格、faithful weight-two 真 eigenline 和 primitive k 已构造，P_d(k)/p=2B_d/Δ modp。away-Hecke order 的 exact p congruence 独立证成，但 residual nilpotent image Qv 被两原 target 杀；不能从其非分裂推出原两 target quotient 非零。待原两真实 divided periods 在无限 study p 至少一者 primitive。
