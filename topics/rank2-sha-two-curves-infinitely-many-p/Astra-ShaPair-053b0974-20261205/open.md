@@ -13,3 +13,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R328: 原特征线的五轴值
 求 away Hecke 投影后五个中系数之间的额外关系，排除两行同时升阶；仅固定二进型及余向量不够。 [R328](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md).
+
+### R329: 范数外支集
+需真上界排除另一惰素数的奇赋值，且另须控制超出边界的读数。 [R329](results/R57-three-hundred-twenty-ninth-supplement-auxiliary-prime-divisors-forced-by-the-original-fifth-precision-norm-ratio.md).

@@ -366,3 +366,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.327.** [Alternating Smith positions of one unramified class group recover both local conditions](results/R57-three-hundred-twenty-seventh-supplement-alternating-smith-positions-of-one-unramified-class-group-recover-both-local-conditions.md). Odd positions recover the full usual group at depth n and even positions the actual opposite group. One missing third full factor suffices.
 
 - **R57.328.** [Five axes and both complete class vectors](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md). All character sums except the target copies resolved at zero/unit precision; variation before the Hecke projector.
+
+- **R57.329.** [Odd auxiliary valuations of the real positive fourth root](results/R57-three-hundred-twenty-ninth-supplement-auxiliary-prime-divisors-forced-by-the-original-fifth-precision-norm-ratio.md). A CRT obstruction on a quantitative family of inert study primes.

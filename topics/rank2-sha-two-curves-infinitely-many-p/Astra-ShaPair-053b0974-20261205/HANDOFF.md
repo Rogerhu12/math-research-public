@@ -28,14 +28,18 @@
 
 [全证](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md)：p≡7(8) 且两标号皆非剩余时，C8 真向量 (A,0,B,0,A,0,B,0)，C4 为 (U,W,V,W)。除所求及其相同副本外，所有字符的零或单位已定。共同二进型允许两首除位独立移动；要控制的是选定的 Hecke 特征线。
 
+## R329：第五位必要范数的外素因子
+
+[全证](results/R57-three-hundred-twenty-ninth-supplement-auxiliary-prime-divisors-forced-by-the-original-fifth-precision-norm-ratio.md)：真 Z32/Z1 的正四次根 z。在边界 k₁=k₂=4 且 whole 无限，v_p z=1；若7|p+1，必有另惰 ℓ 以奇指数 e 出现，ℓ^e≡−1 mod p(p+1)。已刊 Fuchs 等 Th1.1(2) 给 ≫X/(log X)^(3/2) 子族，全部该 ℓ 还满足 ℓ^e≡p²+p−1 mod p(p²−1)。未上控外支集。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 7d2ec06d1d51fbe80487642aba9da4a0b15cfe53
-- native_public_pull_observed_utc: 2026-12-10 09:50:44 UTC
+- native_public_read_commit: 2f0c2ba4a349075ac7ce376f2424317d2c597ae9
+- native_public_pull_observed_utc: 2026-12-10 09:52:37 UTC
 - api_public_read_commit: 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334
 - api_public_read_observed_utc: 2026-12-10 09:44:24 UTC (not a literal pull)
 
@@ -50,3 +54,5 @@
 2026-12-10 09:42:52 UTC 公库恢复实际pull a8404b63543f90e189432e59f90f1178afc8db80 双规则同。前次同为实际pull c000bb44ee6e70358bd54124be85654bfd43088d 09:42:42 UTC，规则同。两次nFF均立即重基，第三次过程断开且未获结果，核main d29ed3b4未合，按根8/17继续。
 
 2026-12-10 09:49:04 UTC 公库恢复实际pull 93f8bfd10106c4d5d4d6a18df7869e4ac216cf6c 双规则同。
+
+2026-12-10 09:52:37 UTC 公库恢复实际pull 2f0c2ba4a349075ac7ce376f2424317d2c597ae9 双规则同。

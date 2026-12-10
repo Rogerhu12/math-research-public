@@ -304,3 +304,6 @@ R326 API 05b051e5回读同；#85-7581863799。
 
 ### R328 — Actual five-axis sums
 C8 and C4 class values and every character at the original two dyadic compacts. Common type before the away projector preserves independent changes of both divided digits.
+
+### R329 — Auxiliary prime support of the fifth-digit ratio
+Take the positive fourth root in the true geometric quotient and use the simultaneous cyclotomic subfields and all dyadic completions. Stronger CRT on the primitive shifted-prime family.

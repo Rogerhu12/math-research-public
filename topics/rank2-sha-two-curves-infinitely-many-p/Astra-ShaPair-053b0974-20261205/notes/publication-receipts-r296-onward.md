@@ -124,3 +124,5 @@
 - R326 05b051e5930bcedd734303ef8f5d7235b9e00422, six exact files reread, 14237 B SHA256 d9359ccc5d3627e5fbdb49f4f323f5cb3e97721135c0dc7421c36f1827a0c410 blob 5b156fccda1ab20e556f50a7e549903b26035128. API base 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334, two rules and five baselines unchanged at 09:44:24 UTC. #85 comment 7581863799.
 
 - R327 proof c47227ff37dbc85b2b5514bb3af04bfa875378af, main b369beb2bb30999748ad9e276c62435857d77fc5 (exact remote proof), #85 comment 7581984045.
+
+- R328 proof 7cec8a1af86f538561d14ada81766aba5e68ce47, main f19952bb113e164c270d62fa7d800871491c0352 (remote text exact), #85 comment 7582023297.
