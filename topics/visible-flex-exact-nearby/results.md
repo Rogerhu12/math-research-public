@@ -97,3 +97,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 原节点两端点的精确共同惯性](results/R634-the-common-inertia-of-both-complete-terminal-forms.md)：同356维>.00166876689、同一直线<−3.30503715，凸组合逆<599.245。未推真实内部迹。
 
 - **已证明** [R634 两正翼贯穿真负带的物理355整块](notes/2026-12-10-e68bc6c3-R634-the-low-physical-pressures-through-the-complete-negative-band.md)：固定R607只截两压力曲率角24576起，双线性总差<1.42e−12，保留部分尚待下证。
+
+- **已证明** [R903 相邻R9036的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)：以双反射与真reach得Hausdorff>.10059D，握集直径>.2044D；仍非精确等距。
