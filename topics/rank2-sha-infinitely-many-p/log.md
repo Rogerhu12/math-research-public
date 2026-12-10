@@ -253,3 +253,5 @@
 2026-12-10 09:10:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The opposite twists of the two Robert systems and their exact compact dual。真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:36:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The true divided Robert system at a split tame conductor。π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:36:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Cassels–Tate for both surviving classes on the order-three Frobenius locus。三循环半数central lifts给原两Selmer类配对1/2，扭曲的2主部恰(ℤ/2)²，中心值非零。旧2、3、5处修正保留在每个模120类；与identity族合并，指数二排除在1 mod 12每个固定进度相对密度11/24。完整源稿已逐字收录正式证明。

@@ -27,3 +27,9 @@
 π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 实际同步：2026-12-10 09:36:38 UTC，Actions run 48516270363 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7b63eef781b0b870a25da004dba49c1916672256**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1582补证：Cassels–Tate for both surviving classes on the order-three Frobenius locus
+
+三循环半数central lifts给原两Selmer类配对1/2，扭曲的2主部恰(ℤ/2)²，中心值非零。旧2、3、5处修正保留在每个模120类；与identity族合并，指数二排除在1 mod 12每个固定进度相对密度11/24。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。
+
+实际同步：2026-12-10 09:36:42 UTC，Actions run 48516270363 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e34074e351edf0e3f817cff71956f1d378f8c761**；相对前次已读提交，根 README 与本课题 README diff 均为空。
