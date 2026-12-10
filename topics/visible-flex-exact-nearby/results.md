@@ -17,3 +17,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 全355起同向传播](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：任意角掩码、所有自身反馈，原真同向逆<12.978105；转真完整射击还须同号差的负部<.145933439或等价全逆。
 
 - **已证明** [R634 两真根项分侧](results/R634-separate-the-two-true-faces-on-every-directional-mask.md)：同向任意掩码起点降至36；355起统一余量>.45804325，原同向逆<4.134849。未计全反射、余史及低的交叉。
+
+- **已证明** [R634 两转折任意全源](notes/2026-12-10-e68bc6c3-R634-the-complete-forced-response-at-the-two-positive-turns.md)：真实两端零迹、体与切口四列，.000021至1.375e−9物理带八槽含两根。
