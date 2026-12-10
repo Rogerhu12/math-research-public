@@ -6,19 +6,23 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　真入口与同一整盘
+## A root　空间双盖与卷盘
 
-[此前的实物与证明](https://github.com/Rogerhu12/math-research-public/blob/3284d77455804ae2bca38e3def11c3d22039bd3e/topics/visible-flex-new-mechanism/HANDOFF.md)。正盘入口同时验一阶共轭、极平移和竖转动。变号盘同时解三Gram、焦比和实腰。
-
-[真倾腰双盘](notes/2026-12-10-the-same-tilted-waist-has-a-low-error-tall-signed-north-lid-and-a-short-southern-deficit.md) 北盖独格.02306172焦.97953，南盖.757焦1.273，两极距2.95839超宏预算。需在同一实物上联解。
-
-[双端外续](results/R940-continuing-both-ends-of-a-short-chord-gives-a-sharp-oblique-gap-for-a-moving-off-axis-spindle-disk.md) 轴外盘远距时sin l≥2r/(1+r)，排R2.7,l2.44,r.608。
-
-[长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/8f44db96fff9033802b25b5b736d6cb1e6188cbf/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
 
 [平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
 
 [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
+
+[偏极通量](notes/2026-12-10-a-spherical-direction-search-on-the-four-off-center-poles-of-the-physical-rim.md) 四个旧偏心极的有限方向筛均无通过项。
+
+[反扭闭图](notes/2026-12-10-direct-physical-extensions-of-the-original-and-reversing-alternating-screw-strips.md) 反扭标差.80343，实盘独格谱.74141，采样法球.1760。
+
+[鞍极双径](notes/2026-12-10-a-common-geodesic-length-at-the-mirror-axes-of-the-smooth-reversing-strip-and-a-saddle-pole.md) 共经长1.78274、两终误<6.6e−8，整盘独谱.69766。
+
+[真肩换序](notes/2026-12-10-a-real-high-slope-shoulder-changes-the-axial-order-and-the-first-jet-energy.md) 实斜率.40655使1.475的能量转正但度0，1.5813与1.6876测得度2。
+
+[自由径速实盘](notes/2026-12-10-free-meridian-rate-and-angular-shear-with-the-full-coaxial-physical-lid.md) 782336独点谱.079056、焦.99398，实长2.04536，速比.608至2.619，需同时稳定真位置和度量。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
