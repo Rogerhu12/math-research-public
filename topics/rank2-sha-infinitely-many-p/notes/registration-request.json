@@ -3,53 +3,25 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1790,
-      "source": "notes/2026-12-10-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md",
-      "result": "results/R1790-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md",
-      "title": "A wild degree-p trace at moving discriminant minus p and the cubic local test for the entire usual primary",
-      "summary": "让研究素数在辅助二次域分歧，取环类导子中的野次数 p 商，一条真实反号迹在剩余 Selmer 维至少三时必须通过三阶局部检验。"
+      "number": 1797,
+      "source": "notes/2026-12-10-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md",
+      "result": "results/R1797-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md",
+      "title": "The central commutator in degree p plus two on the actual supersingular disks",
+      "summary": "在真实超奇异盘上算出两个非交换方向的交换子。首次变化在 p+2 次，原微分不分歧时它在三次差分商仍非零。"
     },
     {
-      "number": 1791,
-      "source": "notes/2026-12-10-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md",
-      "result": "results/R1791-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md",
-      "title": "The three horizontal coefficients of the ramified Heegner trace and every mixed tame slope",
-      "summary": "用水平射影参数输送前三阶系数，在野方向中加驯斜率，精确分出常数、一次和二次矩的必要消失。"
+      "number": 1798,
+      "source": "notes/2026-12-10-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md",
+      "result": "results/R1798-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md",
+      "title": "One prime supplies returning lines at every label and every nonrational tangent direction",
+      "summary": "正密度的单个辅助素数能同时为所有有理旧起点、每个对数标记、每种非有理切向提供真实返回线，高阶修正项还可取满一条仿射线。"
     },
     {
-      "number": 1792,
-      "source": "notes/2026-12-10-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md",
-      "result": "results/R1792-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md",
-      "title": "A rational supersingular fiber and the exact class logarithm of every descending line in the wild test",
-      "summary": "负 p 的二次混矩只用有理二挠齐全的超奇异源和有限域同源。理想类数次幂给每个起点的离散对数修正，Hasse 导数给统一切向量。"
-    },
-    {
-      "number": 1793,
-      "source": "notes/2026-12-10-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md",
-      "result": "results/R1793-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md",
-      "title": "Nonzero lines over every source and exact horizontal sums in the rational wild test",
-      "summary": "每个有理源上除 O(q/p+√q) 条线外原读数全部非零，惯性辅助素数处沿纤维求和是旧向量的可逆线性变换。仍须在完整标记后排除抵消。"
-    },
-    {
-      "number": 1794,
-      "source": "notes/2026-12-10-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md",
-      "result": "results/R1794-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md",
-      "title": "The second wild local obstruction in degree p plus two and its trace formula",
-      "summary": "反号局部迹零格模两次差分由三次与 p+2 次系数共同检测，两坐标之差等于一枚局部迹的归一值。"
-    },
-    {
-      "number": 1795,
-      "source": "notes/2026-12-10-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md",
-      "result": "results/R1795-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md",
-      "title": "Finite-field and Hasse–Cartier extraction of the second wild coordinate with every class weight",
-      "summary": "用有限域剩余盘和 Hasse–Cartier 公式读出第二野坐标，保留每条类权和有极点项的换参修正。"
-    },
-    {
-      "number": 1796,
-      "source": "notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md",
-      "result": "results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md",
-      "title": "One de Rham line controls the entire ramified jet and all three mixed divisibilities",
-      "summary": "一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。"
+      "number": 1799,
+      "source": "notes/2026-12-10-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md",
+      "result": "results/R1799-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md",
+      "title": "The full six-dimensional wild quotient at every single label of one prime conductor",
+      "summary": "原微分非零的每个有理起点，即使限制在单个指定标记，单一素导子的真实返回线仍张成完整六维野商。须在原定系数的全和上证明非消失。"
     }
   ]
 }
