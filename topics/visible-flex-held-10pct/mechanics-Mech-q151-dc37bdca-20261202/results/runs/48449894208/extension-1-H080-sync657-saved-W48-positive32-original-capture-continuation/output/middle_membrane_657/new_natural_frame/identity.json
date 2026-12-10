@@ -1,0 +1,131 @@
+{
+  "owner": {
+    "parent_endpoint": "742c983e6ba3389ba1e4b9aa78a553090aef394b32f8e743be53dfb754e3360d",
+    "x": "a2d5419bc034145909ee4dd96f1d553bec4e55628d36ffb8877bc2afeadbf433",
+    "d": "83038e669055f772f7665f99c6acb1e7469feb094d8780beccfc513a99bc4ab0",
+    "A": "b14e4498852a7619d716b88b8aedac3c7ef0b23dd48dbc862b440b17f553d8d9",
+    "W": "fd51f0cbed4323bcef32b19aa18b7f31b1dfe8251737277c8709787e7efd5e6f",
+    "H0": "a886b3a14864b2cd0a50e9bbb31a9704dc6446597077ed5bdf87bf02c143557b",
+    "operator": "5aa5b1d6e922f9e5977c25bb4a25a4ce7ed262718376e884b1070a0748569453",
+    "plan": "c08862f376e1c8d42b55368359ded47bb1c1b04bf182812e9b28e3993dbd2ca6",
+    "actual": [
+      "results/runs/48021038067/extension-1-read-H080-soft-sync90-after-the-457-exact-projection-continuation/output/actual_H080_soft_sync90_material_field_after_the_exact_432_projection.json",
+      "169c0a6ab94778a1b1ea291243b2f4d4b881d8c8da1833c6eefd5ac3cd8c9ab4"
+    ],
+    "windows": {
+      "peak": {
+        "strain": -0.0005484046885158451,
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.010805997591381046,
+        "u_rad": 6.259834710741771,
+        "sample": "hotspot zoom 2"
+      },
+      "site": {
+        "label": "middle_min_654",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": 1,
+          "q": 0.010805997591381046,
+          "u": 6.259834710741771
+        },
+        "sigma0": 0.010805997591381046,
+        "u0": 6.259834710741771,
+        "radius_mm": 2.4855151575071956,
+        "g_sigma_sigma": 3706.456863140337,
+        "g_sigma_u": 1.5163891536461244e-09,
+        "g_u_u": 3706.5526292515883,
+        "sigma_bound": 0.040826010312906356
+      },
+      "principal_strains": [
+        -0.0005484046885160497,
+        0.00010629865865612556
+      ],
+      "principal_tangent": [
+        -0.04876454142552635,
+        0.9988103020591839
+      ],
+      "linear_coefficients": [
+        -0.04876454142511773,
+        0.9988103020592038
+      ],
+      "middle_strain_tensor": [
+        [
+          0.0001047417868629761,
+          3.18883258311344e-05
+        ],
+        [
+          3.18883258311344e-05,
+          -0.0005468478167229002
+        ]
+      ],
+      "material_jets_at_site": [
+        0.0,
+        -1.1944478789714545,
+        24.465364060135833,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensionless_derivative": 1.0,
+      "scalar": "compact C3 bump times directional linear material coordinate",
+      "radius_source": "signed parent plus_pad",
+      "cartesian_displacements": 3
+    }
+  },
+  "info": {
+    "common_native_metric": true,
+    "native_schur_eigenvalues": [
+      52.22897836810427,
+      160.2032517495178,
+      421.51588130577295
+    ],
+    "native_resolution": 1.404277534777002e-10,
+    "original_A": "b14e4498852a7619d716b88b8aedac3c7ef0b23dd48dbc862b440b17f553d8d9",
+    "original_W": "fd51f0cbed4323bcef32b19aa18b7f31b1dfe8251737277c8709787e7efd5e6f",
+    "original_H0": "a886b3a14864b2cd0a50e9bbb31a9704dc6446597077ed5bdf87bf02c143557b",
+    "full_natural_HVP_relative": [
+      7.346535948120979e-16,
+      6.168666564541421e-16
+    ],
+    "scope": "Literal 654 parent and three membrane coordinates; full natural action checked."
+  },
+  "arrays": {
+    "cross": {
+      "path": "reference_arrays/cross.npz",
+      "npz_sha256": "aa3533ff5c64f0f9dc199bc6ed324d1ded49756af9c85fd09ad28e80fb270eac",
+      "raw_sha256": "9a80c5b9e469bacfb1fecc708963300cc27cccf2fdee5c50874f563bbbb9641b",
+      "shape": [
+        654,
+        3
+      ]
+    },
+    "small": {
+      "path": "reference_arrays/small.npz",
+      "npz_sha256": "a395300dbe78b6301cb732ff368766487a05b12104e76afeb6db71c5e04dc727",
+      "raw_sha256": "0e42d799f559652852e9a3817b427214febd8df8f4d0f7fd9c371ab16cd07954",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "local": {
+      "path": "reference_arrays/local.npz",
+      "npz_sha256": "642b3fd00fe70893b1f3331aeb37145cd6b921e2ef1ce02cb3e57288ac4b4d70",
+      "raw_sha256": "22330e83f6ebe9dd45d8fb8ffc81a78daf8791c0a88686f3d722dd216155f245",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "top": {
+      "path": "reference_arrays/top.npz",
+      "npz_sha256": "faec601ac16bb5d448ec6a78e1d0ec8f176ee9fee753790674c35d2d038b8302",
+      "raw_sha256": "6ce4c44ddea1915783b081bda7bc97119fc9f4e930afcb0ee19129449a87dd10",
+      "shape": [
+        654,
+        3
+      ]
+    }
+  }
+}
