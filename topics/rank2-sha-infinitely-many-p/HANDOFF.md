@@ -51,3 +51,9 @@ canonical全局primitive自身微分系数亦exact，原y=H Res G dlogR=−H Res
 固定有理Z_k=u12k−180[z6k]log(σ/z)u6k同时测p=6k±1。普通给y+181Hx，全split ray为182y；惯型精确读−(b/p)²M′加p整误差。v_p Z_k<1足以通常主部有限，无穷性未解。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
 
 实际同步：2026-12-10 03:48:17 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9952590ae445e2eaa3f6e74e4e8444e5363de76d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1569补证：The rational matrix, both local slopes, and independent arithmetic rows
+
+同一固定有理矩阵Z_k,m的每坏p整行高可除；m=p^a的真实valuation斜率精确区分两型通常有限性。磁平移隔离不同旋转格给原theta每进度order2，严格不同row增长率证明任截尾后所有有限行仍独立；未获素数计数所需统一见证列与全分母界。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
+
+实际同步：2026-12-10 03:48:20 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bb323cc5d0240dce0d90450cd0d930288c05af82**；相对前次已读提交，根 README 与本课题 README diff 均为空。
