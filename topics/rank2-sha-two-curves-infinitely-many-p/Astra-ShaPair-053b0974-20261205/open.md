@@ -158,3 +158,6 @@ Both full target remainders come from the same genuine integral polynomial R, wi
 
 ### R316: test before the common projection
 All the aligned holomorphic differences are integral on level 32. The two low lifts in (7) return only a common scalar on the higher eigenspace. Find a genuinely marked operation retaining the two original characters in the projection, or determine the remaining Eisenstein-weighted periods before projection, with their primitive scales. [R316](results/R57-three-hundred-sixteenth-supplement-a-holomorphic-divided-family-on-the-actual-tame-level-and-its-frobenius-relations.md).
+
+### R317: simultaneous prescribed centers
+Algebraic independence even on infinite sample sets does not bound the common excess vanishing at the central point as the study prime varies. Need an arithmetic bound there. [R317](results/R57-three-hundred-seventeenth-supplement-polynomial-reparametrizations-of-the-two-actual-weight-quotients.md).
