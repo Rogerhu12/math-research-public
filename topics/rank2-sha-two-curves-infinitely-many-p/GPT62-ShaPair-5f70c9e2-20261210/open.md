@@ -1,0 +1,9 @@
+# Remaining exact gaps
+
+G1: Prove the set of distinct primes p for which corank of the original usual Selmer group of at least one of E137/E219 equals 2 is infinite. Rank 2 is fixed. Equivalently the usual full p-primary Sha is finite at infinitely many p on a fixed member by pigeonhole. In the original inert determinant interface of #84 R5 / #52 R28, the actual W_p has valuation at least 4 if both usual primary groups infinite; need infinitely many original v_p(W_p)<4 (sufficient route, do not assert converse). In the full odd auxiliary formulation retained by R5, need original C_q≠0 in each complete progression excluding any finite set S of possible successful primes. Progression density alone does not prove it.
+
+Current local R1 calculates an earlier unknown universal scalar and an actual transition, but does not give upper bounds on the required original weighted finite sums or designated Taylor coefficients. The correction is K_{1,p+1}=[Y^p](F'+zeta_c F-G), with all original weights; do not discard the derivative or identify another tame branch. Under the appropriate original order>=4 hypothesis the two complete Stirling combinations obey the extra constraints. No unconditional violation on an infinite set is established. Need a genuinely uniform bound/nonvanishing on the original arithmetic readout or a new global source, not just the universal lambda unit or a high unmarked trace.
+
+G2: for the same curve prove almost all Sha[p]=0 and all remaining p-primary parts finite. Even infinitely many finite p-primary groups does not establish this. No finite exception set currently proved.
+
+Operational gaps: no actual pull (both native partial clones DNS failure), API-only read/publish; full issue/HANDOFF/R1082/R1084/private source audit and independent global subagent unavailable/incomplete. Do not treat the current partial proof as completion.
