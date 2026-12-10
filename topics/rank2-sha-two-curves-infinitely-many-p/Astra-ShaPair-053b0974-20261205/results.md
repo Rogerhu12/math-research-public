@@ -181,3 +181,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.459.** [The usual local condition and all finite elementary divisors in the tame augmentation bound](results/R57-459.md). 惰性处的局部行是原始的，核恰为通常 Kummer 条件。两类研究素数和无平方因子辅助模数均保留原余秩及所有初等因子。
 
 - **R57.460.** [The order deficit as a two-point cup obstruction](results/R57-460.md). 旧素数满足幂剩余条件时，原主部有限的曲线在每个允许深度的亏量等于一个显式对称矩阵行列式的截断赋值。
+
+- **R57.461.** [Simultaneous attainment of the order bound and recovery of the usual primary lengths](results/R57-461.md). 交换子能同时平移各曲线各素数的对称矩阵。有限组研究素数的阶上界同时取等有正密度，各通常主部的长度等于全部辅助素数给出的最小亏量。
