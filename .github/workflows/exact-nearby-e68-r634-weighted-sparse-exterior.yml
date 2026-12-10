@@ -1,0 +1,107 @@
+name: R634 frequency-weighted physical matching exterior
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-weighted-sparse-exterior.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_sparse_weighted_sleeves.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  weighted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_sparse_weighted_sleeves.py
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          print('E68_ACTUAL_RULE_PULL',now,head,flush=True)
+          rule_receipt={'utc':now,'head':head,'rules':{}}
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              rule_receipt['rules'][path]=got
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          os.makedirs('work/output',exist_ok=True)
+          with open('work/output/actual-pull.json','w') as f:
+              json.dump(rule_receipt,f,sort_keys=True)
+          PY
+      - name: Verify the frozen archives and evaluate the directed exterior
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          out=pathlib.Path('work/output')
+          source=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_sparse_weighted_sleeves.py')
+          blob=subprocess.check_output(['git','hash-object',str(source)],text=True).strip()
+          assert blob=='7da40d0e526e5af753fa660c758bb1462e251a1c',blob
+          items=[
+             ('eight',48363699877,16314263268,'3f1e3677dac5e2cf8d9443e5ad619ef9f415ef976b58676b0d3c82b99900a275'),
+             ('sleeves',48103735763,16188410031,'79e74f9874f530041ffb880301565509379895657710763524befbd40bbf257e'),
+             ('caps',48346825216,16305342573,'d1e50e28ff15121d27d7a162a2e00e8068008174ff47801792e9031c9ec07270')]
+          def sha(p):
+              return hashlib.sha256(p.read_bytes()).hexdigest()
+          paths=[]
+          for name,run,artifact,want in items:
+              path=out/(name+'.zip')
+              endpoint=f'repos/{os.environ["REPOSITORY"]}/actions/artifacts/{artifact}/zip'
+              with path.open('wb') as f:
+                  subprocess.run(['gh','api',endpoint],stdout=f,check=True)
+              got=sha(path)
+              if got!=want: raise ValueError((name,run,artifact,got,want))
+              paths.append(path)
+          subprocess.run(['python',str(source),*map(str,paths),'--output',str(out)],check=True)
+          summary=json.loads((out/'weighted-sparse-exterior.json').read_text())
+          assert len(summary['weak'])==len(summary['relative'])==8
+          assert summary['dimension']==61388 and summary['slow']==61385
+          assert summary['ordinary']+summary['sparse']==582 and summary['mass']==1943
+          manifest={'sourceBlob':blob,'sourceSHA256':sha(source),'inputs':items,
+                    'outputs':{p.name:sha(p) for p in sorted(out.iterdir()) if p.is_file()}}
+          (out/'weighted-exterior-receipt.json').write_text(json.dumps(manifest,sort_keys=True)+'\n')
+          print('R634_WEIGHTED_EXTERIOR',json.dumps(summary,sort_keys=True))
+          print('R634_WEIGHTED_RECEIPT',json.dumps(manifest,sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weighted-sparse-exterior-${{ github.run_id }}
+          path: work/output
+          if-no-files-found: error
+          retention-days: 7
