@@ -1,0 +1,8 @@
+{
+  "source_commit": "cda82df065867f4b16a281a1102dab184aef13d4",
+  "retained_current_manifest": "results/runs/48527356609/extension-1-H060-F51-preserve-original-paired-material-lane-159-872/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 199385266,
+  "registry_sha256": "b41ebcd57429f1cb09e3cc7cf9a953ff235293e1367cbab064cf9b2ca21b0bf7"
+}
