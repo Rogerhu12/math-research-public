@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.py",
+    "2b3ec72a64dbd54bc325c188f89e70c5d7e37c1dcc39ef5228438d795e2c091c"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free265_resume_1937_tiles_with_two_recorded_finger_pairs_4f20805d.json",
+    "365422b6e6e58bccda21ec40df315f68104cd2b7076bd94333aec86eed32a516"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free265_resume_1937_tiles_with_two_recorded_finger_pairs_4f20805d_job.json",
+    "ad5dbc98edc69ed3f09e808929bf6e795b4ab808b818fdddeab167435c50421c"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": {
+    "run_id": null,
+    "job_id": null,
+    "source_commit": null,
+    "archive_id": null,
+    "archive_name": null,
+    "archive_bytes": null,
+    "archive_sha256": null
+  },
+  "solver_step": null,
+  "reader_case": null
+}

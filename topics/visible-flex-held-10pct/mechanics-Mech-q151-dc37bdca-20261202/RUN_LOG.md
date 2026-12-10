@@ -484,3 +484,7 @@ R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三R
 ## Batch 634 — 五个软指场的开力、簧能和独立残差核对
 
 [原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)。[逐点量](results/source_receipts/H150_five_soft_finger_fields_force_and_energy_crosscheck_4f20805d.json)：H2、H4、657、265°、275°这五个历史试算场，仅手指分量已分别为2e−5的2.66、77.53、114.96、3.04、1758.10倍。四项势能闭合到2.78e−17 J；0.8 mm三试算场指簧能占比50.89%–52.24%，不计作壳弯曲。265°首指差2个接触力末位，抵消后差524288个余力末位，两项原精确比较均失败。
+
+## Batch 635 — 265°保留原三步与两次整对观测
+
+[原始数值和来源](notes/batch635_retain_265_original_trial_and_both_finger_records_4f20805d.json)。原626实档、1937块及i3方向不动。629接触与手指总梯度的原始逐位比较均保留失败。仅对这一个锚点另判整对(d,gd,t)是否精确属于原来或629现场所测，随意混搭或第三种均停。恢复不算试点接受。

@@ -1,33 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 633,
+  "batch": 635,
   "jobs": [
     {
-      "name": "read-H060-original-paired-measurements-after-628",
-      "script": "read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
+      "name": "H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs",
+      "script": "contact_H080_free265_resume_exact_recorded_finger_pairs_at_step_0003_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_F51_after_the_first_8_independent_paired_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_free265_resume_1937_tiles_with_two_recorded_finger_pairs_4f20805d.json",
         "--plan-sha256",
-        "2dffa8d59af16a05f1f38d077c79aa0b571bef74cb6620597953b1e21a882ffa",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H080-free265-resume-step-0003-and-1937-paired-tiles",
-      "script": "read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free265_after_step_0003_and_1937_paired_tiles_4f20805d.json",
-        "--plan-sha256",
-        "cfc90fe6275f6295eed462b793101c32a718b5ae9c1d75e88478c43f69f36fb8",
+        "365422b6e6e58bccda21ec40df315f68104cd2b7076bd94333aec86eed32a516",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

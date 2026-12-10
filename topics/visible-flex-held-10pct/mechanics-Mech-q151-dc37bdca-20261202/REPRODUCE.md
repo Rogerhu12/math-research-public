@@ -373,3 +373,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 634 — 五个软指场的开力、簧能和独立残差核对
 
 [原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)。工程目录运行 node scripts/H150_five_soft_finger_fields_force_and_energy_crosscheck_4f20805d.mjs；python scripts/audit_H080_free265_the_two_recorded_finger_pairs_at_step_0003_4f20805d.py 核626与629两组指力。逐点用原位移、反力、有效参考面积和四项能量；缺失留空。开力/面积只是参考面峰压下估。H6直读两真实试点的脚本和模板未绑定。
+
+## Batch 635 — 265°保留原三步与两次整对观测
+
+[原始数值和来源](notes/batch635_retain_265_original_trial_and_both_finger_records_4f20805d.json)。执行本批唯一请求。先逐位核x2及旧试点，只复原候选几何，不重算旧力；随后用原x3复测两次。原方向、试点、斜率及功的检查不变。后读模板分列原qualified和恢复判别。

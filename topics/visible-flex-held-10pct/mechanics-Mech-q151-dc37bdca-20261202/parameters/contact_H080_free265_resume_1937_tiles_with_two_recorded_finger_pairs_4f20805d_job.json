@@ -1,0 +1,18 @@
+{
+  "name": "H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs",
+  "script": "contact_H080_free265_resume_exact_recorded_finger_pairs_at_step_0003_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free265_resume_1937_tiles_with_two_recorded_finger_pairs_4f20805d.json",
+    "--plan-sha256",
+    "365422b6e6e58bccda21ec40df315f68104cd2b7076bd94333aec86eed32a516",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

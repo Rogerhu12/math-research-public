@@ -2,9 +2,9 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。633已主线 `2044d5d23ba9aec5a19326fa1ee4af473e879707`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。634已主线 `6948a0b3d555c04a138dc04221c1eea674ebc1db`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
-[624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6 624已完整核615至151块；返310°恢复620实档，首个短步按原真实物理点算完。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
+[624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6按原151块续；返310°按原试点续。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
 ## 原验收与已接受范围
 
@@ -42,7 +42,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 **两H4。** 617 run48495121243已核601两原档；619只接原未完试点，固定用92ff，软指复用原三角函数表。623正定块只做模型比较。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
 
-**两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。629 run48511871437的265°同点两项手指梯度精确比较失败、未动原材料，275°仍算。633复核265°和628实档。[原始数值和来源](notes/batch633_first_eight_H060_and_unqualified_265_replay_4f20805d.json)
+**两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。629 run48511871437的265°同点两项手指梯度精确比较失败、未动原材料，275°仍算。635另按完整两指已测整对从原626档的1937块恢复，原exact=false留存。[原始数值和来源](notes/batch635_retain_265_original_trial_and_both_finger_records_4f20805d.json)[原始数值和来源](notes/batch633_first_eight_H060_and_unqualified_265_replay_4f20805d.json)
 
 **free50。** 614核598原档，63步，α1普通ΔE=+5.24665e−11 Nmm被拒；仅续α.375035773508的170/2218，不改paired。[616](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。
 
