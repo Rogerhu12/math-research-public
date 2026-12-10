@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight**（已证明）：[完整证明](results/R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight.md)。对原满Nns、非二次own型任ν≥1及任真分母，以通用(g−1)交比模单位格的每个Cartan角秩≤1，给出精确普通p分裂输入核：ν1四次/上三次只读原CM中心一阶jet；下三次最多读两阶，实际理性unit u的全局部行恰ūa+ū²b，故每角通过全部、无或恰一个非零模p单位类；不把嵌入系数误作单位指数。原真极只需判断是否存在浅极，若存在则以primitive通用cusp Fourier坐标的p整性精确决定；全部深极自动。任何好纤维、任剩余度的非零安全角读数检测指定(g−1)[w]普通类，免旧有限域大小窗。p=617上三次固定k=62234以严格局部估值和617|num(B20)在ν1及任原极阶均存活，且超出旧低总次数消失区；只证通用角存在，不假定实际specialization非零。同步部署p131、ℓ523/787的逐纤维逐Cartan精确诊断及完整覆盖证明，结果待Actions实际运行。
+
 此前完整页面保存在[2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md](notes/2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md)；未付量词均保留。
 
 **R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower**（已证明）：[完整证明](results/R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower.md)。原ℓ惰于K、ℓ≡−1(mod p)、ℓ+1<p(p+1)/2时，把两Frobenius本征线精确旋到b^pY（b^(1−p)=g），同原交比全p次幂迫实际几何自同构α[p]=±g^−1；故四次型也迫jℓ=1728且ℓ≡−1(mod4)，三次型迫jℓ=0且ℓ≡−1(mod3)。自证整个原p∞扭点塔任初等p正规商仅为一份End(E[p])的子商，故非平凡norm-one部分只有唯一实际首退出Φ；非标准角与全塔无交。好惰ℓ的Φ(w)=0恰为p^{h+1}|aℓ；检测到的marked Frobenius在此前件下有与全塔无交的二维商。若ν>h且全部原极阶可被p^{h+1}整除，连同原Φ给两个独立普通p分裂面，dim Cl(O_L+[1/p])/p≥4及p⁴|h(L+),h(L)。原ν=1与任意极阶的ray结论保留；没有把条件类数下界计为绝对全覆盖。

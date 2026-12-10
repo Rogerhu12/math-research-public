@@ -19,3 +19,15 @@
 原生实际 git pull --rebase 已于 2026-12-10T04:20:05.827314+00:00 完成；已读 origin/main=5a0fd2f46f37f4388d625298553a4aa42de612d3，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=7ec7ebd5975383b1d3484e3d7fa78a261725c0fa，时间 2026-12-10T04:20:23.031393+00:00，两 README 无变。
+
+## 本次完成：exact_one_or_two_jets_for_every_original_angular_weight
+
+**R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight**（已证明）：[完整证明](results/R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight.md)。对原满Nns、非二次own型任ν≥1及任真分母，以通用(g−1)交比模单位格的每个Cartan角秩≤1，给出精确普通p分裂输入核：ν1四次/上三次只读原CM中心一阶jet；下三次最多读两阶，实际理性unit u的全局部行恰ūa+ū²b，故每角通过全部、无或恰一个非零模p单位类；不把嵌入系数误作单位指数。原真极只需判断是否存在浅极，若存在则以primitive通用cusp Fourier坐标的p整性精确决定；全部深极自动。任何好纤维、任剩余度的非零安全角读数检测指定(g−1)[w]普通类，免旧有限域大小窗。p=617上三次固定k=62234以严格局部估值和617|num(B20)在ν1及任原极阶均存活，且超出旧低总次数消失区；只证通用角存在，不假定实际specialization非零。同步部署p131、ℓ523/787的逐纤维逐Cartan精确诊断及完整覆盖证明，结果待Actions实际运行。
+
+根完整核19k主稿、严格高阶余项、两嵌入tensor格、全部p位、primitive角与真极整阶；p617此前不成立的浅层消元例已舍弃，本稿仅用严格深层例。两p131脚本逐行核有限域、扭曲Frobenius、所有65/66个Cartan、signed标记与Bernoulli因子；数学代码仅在公开仓库Actions运行，未本地执行。下一步读实际CI输出并继续canonical全局识别和全体原曲线未付量词。
+
+本次实际同步：原生 actual git pull --rebase：公2026-12-10T04:20:23.031393+00:00已读7ec7ebd5975383b1d3484e3d7fa78a261725c0fa，私2026-12-10T03:38:15.881156+00:00已读3cc737bbf1fd68b395e1f407f1a38dcaa316f786；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T04:22:29.955253+00:00 完成；已读 origin/main=c90a898e436747d0e760ebf5e98342a9cb08ab9c，根与本课题 README blob 核对无变。

@@ -1,0 +1,52 @@
+name: Serre exact upper cubic angular tests at 131
+
+on:
+  push:
+    paths:
+      - '.github/workflows/serre-angular-131-272e-20261210.yml'
+      - 'topics/serre-uniformity/scripts/p131_l523_upper_cubic_angular_20261210.py'
+      - 'topics/serre-uniformity/scripts/p131_l787_upper_cubic_angular_20261210.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-angular:
+    name: p=131 ell=${{ matrix.ell }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        ell: [523, 787]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/p131_l523_upper_cubic_angular_20261210.py
+            /topics/serre-uniformity/scripts/p131_l787_upper_cubic_angular_20261210.py
+          persist-credentials: false
+      - name: Exact angular test and output checksum
+        env:
+          SERRE_ELL: ${{ matrix.ell }}
+        run: |
+          set -euo pipefail
+          python3 --version
+          script="topics/serre-uniformity/scripts/p131_l${SERRE_ELL}_upper_cubic_angular_20261210.py"
+          sha256sum "$script"
+          python3 "$script" | tee "$RUNNER_TEMP/serre-angular-output.jsonl"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          rows = [json.loads(x) for x in (Path(os.environ["RUNNER_TEMP"]) / "serre-angular-output.jsonl").read_text().splitlines()]
+          assert rows[0]["kind"] == "setup" and rows[0]["p"] == 131
+          assert rows[0]["ell"] == int(os.environ["SERRE_ELL"])
+          assert rows[-1]["kind"] == "summary"
+          assert all(x["kind"] == "model" for x in rows[1:-1])
+          assert len(rows)-2 == rows[-1]["trace_zero_models"]
+          PY
+          sha256sum "$RUNNER_TEMP/serre-angular-output.jsonl"
