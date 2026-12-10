@@ -41,3 +41,15 @@
 原生实际 git pull --rebase 已于 2026-12-10T08:06:24.792552+00:00 完成；已读 origin/main=8263bdf3ea8ab6038f8194eb5cae5782be967819，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=256bce3200f65a40f6fbbfc1d1b939e0b27a5480，时间 2026-12-10T08:06:40.955325+00:00，两 README 无变。
+
+## 本次完成：denominator_orientation_on_a_wild_eisenstein_comparison
+
+**R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison**（已证明）：[完整证明](results/R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison.md)。原E₀[2P]与同一j=0参考比较，J=1728−3(M/N)²：一次3同源选择使[D*]=[±N]，全2P严格保配对；W=(24N+M)/(24N−M)在Q₃非立方时强[D*]=[(N/3)N]。两端各有一个分裂正接触q使((N/3)N/q)=−1即排全部此类原p；若有p≡1(mod4)，两端亦可用惰素。无全局四挠同标及极阶四整除前件，允许任大极与接触；其余输入未排。
+
+核对R2118定向别式§1的四次根挠子、原二标与两侧行。非立方时三处惯性S₃迫二进格不可约，全部惯性及Frob陪集的整迹比较提升指定二标，另一3同源的v₃奇排反标。R2052旧四次行不重计。上次原生非快进后立即rebase、核两README并重推成功。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T08:06:40.955325+00:00已读256bce3200f65a40f6fbbfc1d1b939e0b27a5480；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:07:53.072913+00:00 完成；已读 origin/main=c688586eb0f808db3684b1cf4fcf654ca686f589，根与本课题 README blob 核对无变。

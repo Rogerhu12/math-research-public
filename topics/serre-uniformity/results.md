@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison**（已证明）：[完整证明](results/R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison.md)。原E₀[2P]与同一j=0参考比较，J=1728−3(M/N)²：一次3同源选择使[D*]=[±N]，全2P严格保配对；W=(24N+M)/(24N−M)在Q₃非立方时强[D*]=[(N/3)N]。两端各有一个分裂正接触q使((N/3)N/q)=−1即排全部此类原p；若有p≡1(mod4)，两端亦可用惰素。无全局四挠同标及极阶四整除前件，允许任大极与接触；其余输入未排。
+
 - **R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets**（已证明）：[完整证明](results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md)。五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。
 
 - **R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors**（已证明）：[完整证明](results/R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors.md)。任K、任满三/六次或四次惯性且反侧与原分母任意：a=a₀∏q，新增素在完整标记格mod t的T_q若为普通Hecke单项式的线性组合且首项整数L_q>1，则Da₀∏L_q>p^(1/2−ε)。一个小素r的同一类可重复替换、事先不依K或种子，任有限层共用，不要求q与r分裂型或水平边相位相合。新增数随p可达对数阶，含Gaussian与Eisenstein无反侧、p+1余部无界的层；固定p不主张任意个。
