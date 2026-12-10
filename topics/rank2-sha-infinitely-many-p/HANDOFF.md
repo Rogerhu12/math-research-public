@@ -41,3 +41,9 @@
 实际同步：2026-12-10 08:53:41 UTC，Actions run 48508961660 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **beaf081f855de35f6e4f9c656bc103c94e727cf1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 08:53:44 UTC，Actions run 48508961660 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b75c267dfff87eefae41c54b7093c692f3965717**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1582补证：A shifted prime average for the actual negative tame derivative and both positive orbits
+
+任意固定b<1/3，g|r且6|g、g≤q^b，各阶r/g的tame轨：split有中心非零，惯性有一阶导非零。移动分裂素理想消去E₁权中log除数；未配对的全是共轭素理想乘原始方向。合负号及普通比较，两型小公因子处所有尺寸皆排除。首野正号非零范围另扩至任意b′<2/3。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。
+
+实际同步：2026-12-10 08:53:47 UTC，Actions run 48508961660 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d018d0b655e42b9081fe0e4f21ddd82d0cf6b08a**；相对前次已读提交，根 README 与本课题 README diff 均为空。

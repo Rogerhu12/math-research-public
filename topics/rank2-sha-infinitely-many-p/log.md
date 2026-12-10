@@ -231,3 +231,5 @@
 2026-12-10 08:42:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584。原奇层每个父盘的子质量差属于固定旧域，全数组的精确共同分母是原商分母的收缩。相对分母范数任一正外素指数e给s≥ceil(p^{n−1}/e)，单一一次极即全父活跃。尚不知有界指数是否出现。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 08:53:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：The negative tame elliptic unit line and exclusion in every original Hankel size。大惯性q的允许非平tame θ若目标L′非零，特征零二变量CM主猜想及strict零给本地原单位类非零。负号奇层外积为零，正号偶层Kato与Yang比较给同一真F_i²倍，故原比中心阶≤0，原J_m(L)每个尺寸排除此素。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:53:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：A shifted prime average for the actual negative tame derivative and both positive orbits。任意固定b<1/3，g|r且6|g、g≤q^b，各阶r/g的tame轨：split有中心非零，惯性有一阶导非零。移动分裂素理想消去E₁权中log除数；未配对的全是共轭素理想乘原始方向。合负号及普通比较，两型小公因子处所有尺寸皆排除。首野正号非零范围另扩至任意b′<2/3。完整源稿已逐字收录正式证明。
