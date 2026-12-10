@@ -1,0 +1,137 @@
+{
+  "execution": {
+    "attempt": 1,
+    "case": "read-H060-three-original-4197-forces-and-84-saved-columns",
+    "run_id": 48540610219,
+    "source_commit": "15058eaa8199e5b8e14cfbdaf990b3e255318686"
+  },
+  "old_column_ranges_zero_based_half_open": [
+    [
+      0,
+      72
+    ],
+    [
+      72,
+      84
+    ]
+  ],
+  "metrics": {
+    "g5t8192": {
+      "pressure": {
+        "index": 56,
+        "value": 0.000008124101155835636,
+        "max_abs": 0.000008124101155835636
+      },
+      "phase": {
+        "index": 72,
+        "value": -0.000002206456970196489,
+        "max_abs": 0.000002206456970196489
+      },
+      "max_estimated_dot_uncertainty": 1.8230322590023292e-12,
+      "margin_for_84_after_dot_estimate": 0.000011875897878599323,
+      "published_4197_residual": 0.000008124101155847779,
+      "reported_minus_84": 1.214306433183765e-17,
+      "outside_recorded_residual_after_allowance": [],
+      "contact_scalars_match": true,
+      "independent_contact_digest_available": true,
+      "primary_recheck": true
+    },
+    "g5t4096": {
+      "pressure": {
+        "index": 40,
+        "value": 0.000007272113126605684,
+        "max_abs": 0.000007272113126605684
+      },
+      "phase": {
+        "index": 72,
+        "value": -7.482147959096199e-7,
+        "max_abs": 7.482147959096199e-7
+      },
+      "max_estimated_dot_uncertainty": 1.8230303639971516e-12,
+      "margin_for_84_after_dot_estimate": 0.000012727886826419048,
+      "published_4197_residual": 0.000007272113126606226,
+      "reported_minus_84": 5.421010862427522e-19,
+      "outside_recorded_residual_after_allowance": [],
+      "contact_scalars_match": true,
+      "independent_contact_digest_available": false,
+      "primary_recheck": null
+    },
+    "g3t4096": {
+      "pressure": {
+        "index": 56,
+        "value": 0.00001175150404169261,
+        "max_abs": 0.00001175150404169261
+      },
+      "phase": {
+        "index": 72,
+        "value": -0.0000014633482186410238,
+        "max_abs": 0.0000014633482186410238
+      },
+      "max_estimated_dot_uncertainty": 1.8230304104895173e-12,
+      "margin_for_84_after_dot_estimate": 0.000008248494992569504,
+      "published_4197_residual": 0.000011751504041691746,
+      "reported_minus_84": -8.639736061993863e-19,
+      "outside_recorded_residual_after_allowance": [],
+      "contact_scalars_match": true,
+      "independent_contact_digest_available": false,
+      "primary_recheck": null
+    }
+  },
+  "differences": [
+    {
+      "order": [
+        "g5t4096",
+        "g5t8192"
+      ],
+      "pressure": {
+        "index": 53,
+        "value": 0.000005340031906836999,
+        "max_abs": 0.000005340031906836999
+      },
+      "phase": {
+        "index": 72,
+        "value": 0.0000014582421742868693,
+        "max_abs": 0.0000014582421742868693
+      },
+      "absolute_change_plus_both_dot_estimates": 0.000005340032026326387,
+      "ratio_to_2e_5": 0.26700160131631934
+    },
+    {
+      "order": [
+        "g3t4096",
+        "g5t8192"
+      ],
+      "pressure": {
+        "index": 53,
+        "value": 0.00001412185741476318,
+        "max_abs": 0.00001412185741476318
+      },
+      "phase": {
+        "index": 72,
+        "value": 7.431087515554654e-7,
+        "max_abs": 7.431087515554654e-7
+      },
+      "absolute_change_plus_both_dot_estimates": 0.000014121857534408225,
+      "ratio_to_2e_5": 0.7060928767204112
+    },
+    {
+      "order": [
+        "g3t4096",
+        "g5t4096"
+      ],
+      "pressure": {
+        "index": 53,
+        "value": 0.00000878182550792618,
+        "max_abs": 0.00000878182550792618
+      },
+      "phase": {
+        "index": 72,
+        "value": -7.151334227314039e-7,
+        "max_abs": 7.151334227314039e-7
+      },
+      "absolute_change_plus_both_dot_estimates": 0.00000878182562745838,
+      "ratio_to_2e_5": 0.439091281372919
+    }
+  ],
+  "interpretation": "Only 84 surviving columns of 4197. The two secondary shell forces are combined with the common primary contact slice. The estimates are not certified bounds or an independent full projection; no new equilibrium decision."
+}
