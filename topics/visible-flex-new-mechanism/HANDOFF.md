@@ -12,7 +12,7 @@
 
 [加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；[4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md) V8 4096角直接/积分.13179、两镜+.42924/−.12293，普通径向负；新正盘实形求解已触。
 
-[4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md) 到.31+1/8192，|X|<1.457、焦<.986、A正>.010，整图C²，余真连续曝光和全帽。
+[4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md) 到.31+1/8192，|X|<1.457、焦<.986、A正>.010，整图C²，近弧≤.21已证；余远对及全帽。
 
 ## B global：保留真扫圆腰，改变负径规
 
