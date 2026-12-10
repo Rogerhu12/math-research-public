@@ -182,3 +182,5 @@
 - [真抛物口两整子午线的线性支撑与实供体](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)。保曝光、双宏和全管，实两长差由>.765降至[.0381,.0749]。
 
 - [真Beta帽强制支撑与唯一性](results/R940-the-true-beta-rim-forces-global-support-and-uniqueness-of-a-common-positive-filling-and-both-material-mirrors.md)：单层Gauss像，内偏心亦全支撑，双向cof通量给任同g同口正帽唯一；径向g必有两镜，四径等长。
+
+- [G11固定初相度量的真实混合世界八分一步](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md#an-eighth-of-the-saved-affine-and-local-world-direction-passes-the-held-tests)，48527364493。B11的48527364493补完三档，真收1/8，固定初g持出上峰.92208251→.90887639、H跨.12783794、四门.99703203、双号>.30539193/.57397582D₀、δE>.18098183；1/4真焦1.00174377。

@@ -54,6 +54,8 @@
 
 ## D cap　Bour闭环的全局共同度量
 
+B11的48527364493补完三档，真收1/8，固定初g持出上峰.92208251→.90887639、H跨.12783794、四门.99703203、双号>.30539193/.57397582D₀、δE>.18098183；1/4真焦1.00174377。
+
 [原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。
 
 [实际新世界11及冻结初相度量](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。48478340663严格区分较小原乘积峰、标记H跨度和抽样几何，三项均进，完整新管尚待。48488589008严价两个原傅里叶场直径；13号补齐537时，四门≤.998331986，双号>.30697265/.57532542D₀，δE>.18598544516；48491717883闭完11号第2盘两格，真初面嵌入且冻结g₀≥g_X/16。[另一实际直纹1/4](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)的输入与四条旋转都在零时同一足以D上界超.000060856，原小网门不足。48489048598以真D₀<2.590915024补齐每路其余569时，四门≤.999838555，冻结六截面靶正式收全旋转。
