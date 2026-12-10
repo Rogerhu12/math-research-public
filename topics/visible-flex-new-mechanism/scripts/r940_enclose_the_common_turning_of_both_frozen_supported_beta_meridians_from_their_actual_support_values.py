@@ -41,15 +41,19 @@ def clip(x):
     if x>=1:return arb(1)
     return x
 def axial(w,coef,side,n):
-    d=w.S.donors[:,[side,2]].copy();assert np.max(abs(d))<2
+    d=w.S.donors[:,[side,2]].copy();D=A(max(1.,float(np.max(abs(d)))))
     u,e=w.S.rim(np.array([side*np.pi/2]));edge=e['X'][0,[side,2]];Y=e['Y'][0,[side,2]];b=A(e['b'][0,0]);theta=arb.pi()/2-b;step=theta/n
     temp,r,bias,delta,eta,width=map(A,[w.S.temp,w.S.r,w.S.bias,w.S.delta,w.S.eta,w.S.width]);kap=A(e['kap'][0,0])
     t=[F(float(a)) for a in w.C.B.t];cf=[F(0) for _ in range(w.C.nr)];nv=len(w.C.interior)
     for j in range(w.C.nh+1):
         for l,idx in enumerate(w.C.interior):cf[idx]+=F(float(coef[j*nv+l]))*(-1 if side and j%2 else 1)
-    assert max(map(abs,cf))<F(1,5) and abs(kap)*delta<.01 and r<.4 and bias<.001 and max(abs(Y))<2 and theta<2
-    # In particular |h|<5 everywhere, independent of material/metric. Centre coordinates are literal dyadics.
-    tc=[step*j for j in range(n+1)];theta_values=[(v.sin(),v.cos()) for v in tc];H=[];max_keep=0;roundoff=A(2)**-42;B=A(5);intL=A(15)
+    assert 0<theta and theta<arb.pi() and temp>0 and r>0 and width>0 and delta>0 and eta>0
+    # Uniform bounds for both supports, the smooth max, lift, boundary layer and convex B-spline.
+    Yb=sum(abs(A(y)) for y in Y);Eb=sum(abs(A(y)) for y in edge)
+    B=r+2*D+Yb+abs(bias)+2*eta+abs(kap)*delta*(theta+delta)+A(max(map(abs,cf)))+1
+    intL=Eb+B*theta+1
+    print(json.dumps(dict(axis=side,Theta=upper(theta),B=upper(B),Lbound=upper(intL),temp=float(temp.mid()),maxcontrol=float(max(map(abs,cf))))),flush=True)
+    tc=[step*j for j in range(n+1)];theta_values=[(v.sin(),v.cos()) for v in tc];H=[];max_keep=0;roundoff=(1+D)*A(2)**-44
     for j,((sn,cs),x) in enumerate(zip(theta_values,tc)):
         v=np.array([float(sn.mid()),float(cs.mid())]);assert abs(A(v[0])-sn)<A(2)**-49 and abs(A(v[1])-cs)<A(2)**-49
         # Two binary products and one sum, |coordinates|<=2, hence dot error below 2^-42.
@@ -71,7 +75,7 @@ def axial(w,coef,side,n):
             v=clip((y-A(.15))/(A(.45)-A(.15)));h+=kap*f*(1-S(v))
         h+=spline(F(n-j,n),t,cf);H.append(h+gridball(2**-23))
     # Peano kernel: each partial trapezoid error <=step²/8 integral |h''|,
-    # and convexity gives integral |h''|<=L+5theta.  L<=|Xrim|+5theta<15.
+    # and convexity gives integral |h''|<=L+B theta. L<=|Xrim|+B theta.
     er=step**2/8*(intL+B*theta);bnd=gridball(upper(er));assert bnd.rad()>er
     I=[arb(0)]
     for j in range(n):I.append(I[-1]+step*(H[j]+H[j+1])/2)
