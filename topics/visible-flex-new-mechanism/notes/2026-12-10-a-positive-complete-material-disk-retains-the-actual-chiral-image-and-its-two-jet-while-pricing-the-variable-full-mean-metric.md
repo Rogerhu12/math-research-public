@@ -148,4 +148,37 @@ bound less than one; their composition is therefore a global C2 positive
 diffeomorphism with the protected second jet fixed. No claim is made that
 the displacement of the **composed** map has norm below one. The existing
 twelve accepted updates are restored, not repeated. Actual return of this
-new continuation remains pending.
+new continuation is recorded below.
+
+## Actual second layer: eighteen further accepted updates
+
+Native **48458909048/J148853992371**, trigger
+91b285feb481bf0faa6ebd468bd77640391662fd, executed de4e8ae2 in
+**827.569083984 seconds**. It restored the actual first layer exactly;
+the zero new-layer start reproduced both saved peaks. The full
+mean-metric directional gate was 3.17457167758e-6.
+
+Eighteen new nonlinear updates were accepted. Work and guard peaks fell
+from .265323583740/.265525356658 to
+**.226914997418/.227049583641**. Independent 52,305-point and refined
+96,789-point peaks are **.227071452916** and **.227048567369**, respectively.
+The refined generalized spectrum is [.775654206034,1.227048567369].
+Its worst material point is approximately (x,u)=(.297873362445,3.37985883819).
+These remain finite-grid diagnostics.
+
+The exact upward bound for the new layer is
+
+.799998490146492660528959052101548297616705831989822776470817175031330395270929804284031817.
+
+Together with the unchanged first-layer bound above, this certifies the
+composition as a positive global C2 disk map. Both layers are saved in
+**actual-final-positive-material-chiral-cap.npz**, **13,141 bytes**,
+SHA-256 **2e12f85ab968bfe5afd3df2880b609c5d75abd90b00f9893c7795e1779d32778**.
+Artifact **16360952049**, **576,228 bytes**, ZIP SHA-256
+**dd349f7afa37709c87c43f2ffab7fb83ef2181a69a655775cab0381920cc0889**.
+
+The first twelve and these eighteen accepted updates are now registered
+history. Continuing this route must restore both actual coefficient layers.
+The physical image remains exactly 2e7b42d1, so this result changes neither
+its reach nor its macroscopic image. The complete comparison tensor H
+remains a construction variable; no fixed-g time family is claimed.
