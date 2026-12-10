@@ -27,7 +27,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
-[完整Gauss域、滚动支撑与三迹实算](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)：真抛物法圈方位导>.125154、低于赤道，任正帽需一重盖北域；3072点全对最小滚半径.34343，.30包偏层采样D2.81908。长g竖直投影面积2.482755在可行窗；16真径规步使三迹Darboux残差RMS .65931→.55375，末形矩阵/正K仍失败。
+[滚动正帽、射线材图与边曲率实价](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)：同一真实位置48450695624的43507独立足，空间射线登记后完整两特征值[.245837,5.189196]，最差在首拟合纬外。3072边点测得首次径K导.49；另137角实验揭出K₂插值偏差214。48450963334对80个不同支撑完整改物，非零候选都失几何；原正帽仍在。新 **92f17da4/48452846940** 同时改变U=1/|X−O|、全盘保向材图与完整径SPD，逐物重价。
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
