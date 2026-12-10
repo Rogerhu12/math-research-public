@@ -1,0 +1,46 @@
+{
+  "schema": "q151-return310-saved-physical-trial-readback-v1",
+  "entry": [
+    "scripts/read_H080_return310_after_the_measured_physical_trial_and_new_pressure_search_4f20805d.py",
+    "6c3892163cb3ab56c79eb1cfe5a8de8ef1fb91efd6cc2fbe173f07a546db5092"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
+    "7e61503df107bb0ca35a1c4e1a35eb891900dcf7c3b1419331331912a0418ad6"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
+    "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d_job.json",
+    "e2296e60e55970749e5b32a2f7f8588a6806ee50136475877e9c56591fd32ca8"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "continued_from": null,
+  "expected_execution": [
+    48506522938,
+    149013789582,
+    "e866148533b044c3a0ac62bc3fc882ced82bba19"
+  ],
+  "attempt": 1,
+  "reader_case": "read-H080-return310-after-the-held-trial-and-fresh-pressure-directions",
+  "archive": {
+    "run_id": 48506522938,
+    "job_id": 149013789582,
+    "source_commit": "e866148533b044c3a0ac62bc3fc882ced82bba19",
+    "archive_id": 16411016459,
+    "archive_name": "q151-extension-48506522938-1-H080-return310-physical-trial1172-and-measured-pressure-coordinates",
+    "archive_bytes": 1449456,
+    "archive_sha256": "693565e716aba22dd2800c653add0bdec3a853ee6a57b8ee525d0ea5ebaf911e"
+  },
+  "original_step_conclusions": {
+    "7": "failure",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  }
+}

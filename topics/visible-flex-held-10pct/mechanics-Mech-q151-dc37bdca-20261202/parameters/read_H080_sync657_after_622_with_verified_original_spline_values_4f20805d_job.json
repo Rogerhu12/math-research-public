@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-trial-and-32-order-work-after-the-52-step-field",
+  "script": "read_H080_sync657_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_after_622_with_verified_original_spline_values_4f20805d.json",
+    "--plan-sha256",
+    "52bfdd268cd20ec39f36cf9373fefbf69bbd6b613918896ceba60a4b84e64fee",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
