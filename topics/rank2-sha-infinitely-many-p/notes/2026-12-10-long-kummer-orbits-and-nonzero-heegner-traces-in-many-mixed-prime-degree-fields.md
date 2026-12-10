@@ -5,7 +5,7 @@ Let $E:y^2=x^3+225$, let $F=\mathbf Q(\sqrt{-11})$, and use the CM points on the
 Write $D_i/F$ for the degree-$p$ ring class field of conductor $\ell_i$, $R_i\in E(D_i)$ for the actual traced Heegner point, and $b_i$ for its order in the uniformizer of the norm-zero Mordell–Weil lattice. Thus $b_i<(p-1)/2$. For a new auxiliary prime $\ell_j$ with $p\parallel\ell_j+1$ write $U_{ij}\in E(D_iD_j)$ for the full prime-to-$p$ trace of the conductor-$\ell_i\ell_j$ point. For each $a\in\mathbf F_p^\times$ let $R_{ij,a}$ be its trace to the cyclic degree-$p$ field fixed by $\sigma_i\sigma_j^a$. The two coordinate norms vanish.
 
 Let $b_{ij,a}$ be the uniformizer order of the actual mixed trace in its own norm-zero lattice, taking value $\infty$ for a torsion point. There are infinitely many choices of $\ell_j$ for which, simultaneously at both initial primes,
-$
+$$
        \#\{a\in\mathbf F_p^\times:0\le b_{ij,a}\le b_i+3\}
                                  \ \ge\ p-3-b_i.                       \tag{1}
 $$
@@ -61,9 +61,9 @@ $$
                   \quad\bmod p\qquad\text{for every integer }k.    \tag{6}
 $$
 Here we used the translates of the global identity separately: the place itself need not be fixed by $\sigma_i$. If $s\le t_i-3$, the polynomial $(\sigma_i-\sigma_i^{-1})^{t_i-3}$ belongs to the group-ring ideal $(z_i^s)$. Equation (6) would force the chosen nonzero reduction of $P_i$ to vanish. Thus $s\ge t_i-2$. The same reduction controls the uniformizer orders of the individual global traces. Work in the integral $p$-adic Mordell–Weil lattice of $D_iD_j$. The coordinate norm relations give the exact equality
-$
+$$
                     pU_{ij}=\sum_{a\in\mathbf F_p^\times}R_{ij,a}.
-$
+$$
 Indeed it holds on every rational cyclic component and the lattice is torsion-free. Fix $1\le k\le t_i-3$. If at most $k$ slopes have order $b_{ij,a}<p-k$, choose a set $\mathcal B$ of $k$ slopes containing all of them. Write $P=\prod_{a\in\mathcal B}(\sigma_i\sigma_j^a-1)$. On a selected component $P=0$. On any other nonaxis component each factor acts, in its own cyclic ring, by an associate of the uniformizer, since the two directions are different modulo $p$. Thus on such a component $P R_{ij,a}/p$ is integral and has order at least one: $b_{ij,a}+k-(p-1)\ge1$. A point in the uniformizer times its own cyclic lattice reduces to zero at $j$, where the cyclic action is entirely through inertia. The equality for $pU_{ij}$ now gives $\operatorname{red}_j(PU_{ij})=0$ modulo $p$, as well as the same assertion on every $\sigma_i$-translate. Using inertia again gives (6) with $k$ in place of $s$, an impossibility. There are consequently at least $k+1$ slopes with $b_{ij,a}<p-k$. At $k=t_i-3$ this is precisely (1). In particular the upper bound for the actual index does not grow with the new conductor.
 
 ## Finite groups and capitulation in the dimension-four case
