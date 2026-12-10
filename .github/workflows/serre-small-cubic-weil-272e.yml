@@ -1,0 +1,40 @@
+name: Original full-inertia small cubic Weil certificate
+
+on:
+  push:
+    branches:
+      - 'research/serre-272e-cubic-weil-20261210'
+    paths:
+      - 'topics/serre-uniformity/scripts/full_inertia_small_cubic_weil_20261210.gp'
+      - '.github/workflows/serre-small-cubic-weil-272e.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-cyclotomic-norms:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/full_inertia_small_cubic_weil_20261210.gp
+          persist-credentials: false
+      - name: Install PARI
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify all prime levels in the exact cyclotomic rings
+        run: |
+          set -euo pipefail
+          gp --version
+          sha256sum 'topics/serre-uniformity/scripts/full_inertia_small_cubic_weil_20261210.gp'
+          output_file="$RUNNER_TEMP/serre-small-cubic-weil.txt"
+          gp -q -f -s 300000000 'topics/serre-uniformity/scripts/full_inertia_small_cubic_weil_20261210.gp' | tee "$output_file"
+          grep -Fx 'all_five_cyclotomic_certificates_verified' "$output_file"
+          sha256sum "$output_file"
