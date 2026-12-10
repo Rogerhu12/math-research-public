@@ -43,9 +43,11 @@ def certificate(k_num=13,k_den=5,correlated=False):
     # theta'=positive and <=2.6. The unmodified continuation has K<=.494*.03
     # and J<=1.025; its meridional curvature is below .016 before the cutoff.
     t=full(t0.lower(),(t0+ts).upper())
+    t1=t
     if correlated:
-        t=full((t0+k*h/2).lower(),(t0+k*h/2+Q(16,1000)*h/2).upper())
-    j1=j0+h*t.cos();z1=z0+h*t.sin();t1=t;a=Q(139,50);b=Q(72,25)
+        t1=full((t0+k*h/2).lower(),(t0+k*h/2+Q(16,1000)*h/2).upper())
+        t=full(t0.lower(),t1.upper())
+    j1=j0+h*t.cos();z1=z0+h*t.sin();a=Q(139,50);b=Q(72,25)
     Cx=(a.sin()-t1.sin());Cy=t1.cos()-a.cos();Gx=arb(0);Gy=arb(0)
     for i in range(256):
         x=full(Q(i,256),Q(i+1,256));theta=a+(b-a)*x

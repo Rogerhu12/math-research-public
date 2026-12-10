@@ -1,1 +1,1 @@
-{"previous_positive_curvature":[13,5],"new_positive_curvature":[5,4],"angular_cells":16384,"enclose_actual_inlet_derivative":true}
+{"previous_positive_curvature":[13,5],"new_positive_curvature":[5,4],"angular_cells":16384,"enclose_actual_inlet_derivative":true,"whole_launch_and_terminal_enclosures_separate":true}
