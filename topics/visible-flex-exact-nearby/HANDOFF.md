@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：7248cf6a0301beaca37929cd18af50f6cb425c58。
+最近读规：80d1d30681e5960a861dc3a44d220cbc4b038640。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -64,3 +64,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)，未改角原中线的真实高度改正代回原变分方程，完整密度余项积分南北<.000021/.000000660。
 
 - **已证明** [R647 实际谐振子全幅倒坐标解的两条误差](notes/2026-12-10-e68bc6c3-R647-a-reciprocal-finite-amplitude-profile-on-the-actual-oscillator.md)，固定谐振子度量下满足精确Gauss、腰部闭合和开片条件的形场，两条Codazzi余≤C(h)J⁻³λ²。
+
+- **已证明** [R634 闭角真实双根环带含边界的完整最近点管](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)，径向投影单叶，计入两个边界的完整外法锥后reach≥.127。

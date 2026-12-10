@@ -30,6 +30,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[真环带径向单叶与边界reach](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)已成，还要控制闭面全时同一族。
+
 [R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)是指定原中线的真实源界，仍缺两帽的完整边界方程。
 
 [R634 真负带上逐点固定开片的光滑弯曲](notes/2026-12-10-e68bc6c3-R634-a-smooth-pinned-family-on-the-original-complete-negative-annulus.md)固定片和双边界均已实现，未接全正帽；近旋转族无可见量保证。
@@ -42,9 +44,9 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 [两根两轴分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)给两正侧实际开领的严格介值条件，须接全部角向。
 
-[闭角真解的逐元标架与形算子](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)相对展开参考已有空间管，尚须证嵌入与两翼全匹配。
+[闭角真解的逐元标架与形算子](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)相对展开参考已有空间管，环带已嵌入，尚须两翼全匹配。
 
-[R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)空间闭合不代替特征锁相；两帽未全匹配，尚须全局嵌入和原几何门。
+[R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)空间闭合不代替特征锁相；两帽未全匹配，尚须闭面嵌入和全族几何门。
 
 [R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)两种接收须分用，曲率方案仍余两整奇函数和三实量。小发射的非零闭解未证。
 
