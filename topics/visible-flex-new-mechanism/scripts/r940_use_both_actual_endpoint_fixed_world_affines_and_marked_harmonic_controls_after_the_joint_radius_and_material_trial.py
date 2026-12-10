@@ -8,7 +8,7 @@ from flint import arb,ctx
 import numpy as np
 
 import equal_area_full_parallel_family as profile
-from affine_parallel_windows import Slice,transform,harmonic_rows,integral_rows
+from affine_parallel_windows import Slice,transform,harmonic_rows,marked_rows,marked_coordinates,integral_rows
 from selected_affine_parallel_input import ID,ZIP
 from joint_period_physical_torus_step import points,unique_rows,report,distances
 from affine_conformal_rows import Periods
@@ -62,6 +62,7 @@ def fit(A,clock):
         hF,hT,hn,hN=A.frame(t,hq)
         P=Periods(hT.reshape(*shape,2,3));J,v=harmonic_rows(P,Href)
         values0,extra=integral_rows(hT,hn,hN)
+        M,c0=marked_rows(P);cstar=marked_coordinates(Href)
         if not audit or (t>.46 and len(audit)==1) or (t>.91 and len(audit)==2):
             from scipy.linalg import eigh
             _,dirs=eigh(P.H,Href);dx=np.array([.3,-.18,.1,.14,.21,-.09]);h=2**-15;res=[]
@@ -69,16 +70,16 @@ def fit(A,clock):
                 _,U,nn,W=transform(hF,hT,hn,hN,sign*h*dx)
                 HH=Periods(U.reshape(*shape,2,3)).H
                 areas,_=integral_rows(U,nn,W)
-                res.append(np.log(np.r_[np.diag(dirs.T@HH@dirs),areas]))
-            error=float(abs((res[1]-res[0])/(2*h)-np.vstack((J,extra))@dx).max())
+                res.append(np.r_[np.log(np.diag(dirs.T@HH@dirs)),marked_coordinates(HH),np.log(areas)])
+            error=float(abs((res[1]-res[0])/(2*h)-np.vstack((J,M,extra))@dx).max())
             if error>2e-6:raise ArithmeticError(('marked energy affine derivative',t,error))
             audit.append([float(t),error])
-        sl=Slice(F,T,n,N,H,A.r,np.vstack((J,extra)),np.r_[v,np.log(values0/original)])
+        sl=Slice(F,T,n,N,H,A.r,np.vstack((J,M,extra)),np.r_[v,c0-cstar,np.log(values0/original)])
         record=[]
         for i,(trust,hweight,guard) in enumerate(((.009,0.,.9997),(.021,2.7,.9994),(.036,5.,.999)),start=1):
             step,stat=sl.fit(trust,hweight,guard)
             controls[i,j]=np.rint(DEN*step).astype(np.int64);record.append(stat)
-        rows.append(record)
+        rows.append([np.linalg.svd(np.vstack((M,extra)),compute_uv=False).tolist(),record])
     if np.max(abs(controls))/DEN*3>=.2:raise ArithmeticError('affine control diameter escaped positive window')
     return controls,rows,audit
 
@@ -100,7 +101,7 @@ def assess(A,clock,bank,times,q,ids,kind,shape=None):
             F,T,n,N=transform(*raw,pv[i])
             if shape:
                 hh=Periods(T.reshape(*shape,2,3));Aint=profile.integrals(T,N)
-                hrow.append([distances(hh.H[None],href)[0],*Aint]);continue
+                hrow.append([distances(hh.H[None],href)[0],*Aint,*(marked_coordinates(hh.H)-marked_coordinates(href))]);continue
             ev=spectrum(T,H)[0];ke,idx=focal(T,N,limit=1)
             jj=np.r_[ev.argmax(0),idx[0]];vv=np.r_[ev[jj[:2],np.arange(2)],A.r*np.sqrt(ke[0])]
             for k in range(3):
@@ -109,7 +110,7 @@ def assess(A,clock,bank,times,q,ids,kind,shape=None):
         if shape:inv.append(hrow)
     if shape:
         x=np.asarray(inv);return np.stack((x[:,:,0].max(0),abs(np.log(x[:,:,1]/x[0,0,1])).max(0),
-            abs(x[:,:,4]-x[0,0,4]).max(0)),axis=1)
+            abs(x[:,:,4]-x[0,0,4]).max(0),abs(x[:,:,5]).max(0),abs(x[:,:,6]).max(0)),axis=1)
     return out,where
 
 
@@ -132,6 +133,7 @@ def main():
     valid=[i for i,v in zip(eligible,feet) if i and v[2:].max()<1.]
     selected=min(valid,key=lambda i:held[i,:2].max()) if valid else 0
     info=dict(parent=ID,world=A.world,target=A.ref.sha,initial_D=str(A.D),signed=A.mark,image=A.image,
+        minimum_four_integral_response_singular_value=min(z[0][-1] for z in models),
         selected=selected,independent=held.tolist(),working=work.tolist(),witnesses=wh.tolist(),geometry_indices=eligible,
         geometry=feet.tolist(),period_area_and_positive_mass=modes.tolist(),derivatives=audit,grid=[len(times),len(qh),len(gq)])
     report(o,OUTPUT,info)

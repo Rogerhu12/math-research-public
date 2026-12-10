@@ -37,6 +37,28 @@ def harmonic_rows(P,H):
     return np.asarray(out),np.asarray(rhs)
 
     
+
+def marked_coordinates(H):
+    root=np.sqrt(np.linalg.det(H))
+    return np.array([np.log(H[0,0]/root),H[0,1]/root])
+
+
+def marked_rows(P):
+    """Differentiate two independent marked conformal coordinates, including the off-diagonal."""
+    normal=np.cross(P.T[...,0,:],P.T[...,1,:]);normal/=np.linalg.norm(normal,axis=-1)[...,None]
+    projector=np.array([1.,1.,1.,0.,0.,0.])-covector(normal)
+    flux=np.einsum('...im,...ia->...ma',P.inverse@P.D,P.T)
+    derivative=np.empty((2,2,6))
+    for i,j in ((0,0),(0,1),(1,1)):
+        left,right=flux[...,i,:],flux[...,j,:]
+        cross=(covector(left+right)-covector(left-right))/4
+        stress=.5*np.sum(left*right,axis=-1)[...,None]*projector-cross
+        derivative[i,j]=derivative[j,i]=(stress*P.density[...,None]).mean(axis=(0,1))
+    common=.5*np.einsum('ij,jik->k',np.linalg.inv(P.H),derivative)
+    h=marked_coordinates(P.H)
+    return np.stack((derivative[0,0]/P.H[0,0]-common,
+                     derivative[0,1]/np.sqrt(np.linalg.det(P.H))-h[1]*common)),h
+
 def integral_rows(T,n,N):
     G=T@T.swapaxes(1,2);area=np.sqrt(np.linalg.det(G))
     second=-T@N.swapaxes(1,2);K=np.linalg.det(second)/np.linalg.det(G)
