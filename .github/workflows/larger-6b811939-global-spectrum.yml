@@ -8,15 +8,15 @@ permissions:
   contents: read
 jobs:
   periodic:
-    name: Whole table identity audit
+    name: Historical fixed-packet deterministic restoration
     runs-on: ubuntu-latest
     timeout-minutes: 85
     strategy:
       fail-fast: false
       matrix:
-        input: [admin-identity-audit]
+        input: [completed-protocol-fixture]
     env:
-      ORIGINAL_BUNDLE: e6ee4da04d4a5cec32c83fbcb14b048530d84347
+      ORIGINAL_BUNDLE: efedeeaf7c1cef468005ed9296f5a788e861af04
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -37,25 +37,66 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Audit repeated identities in administrative tables against their linked ledgers
+      - name: Rebuild the historical response from the independent audited primary
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP"
-          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > admin.py
+          cd "$RUNNER_TEMP/actual-repo"
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > "$RUNNER_TEMP/restore.py"
           python - <<'PY'
-          import base64,hashlib,json,pathlib
-          p=pathlib.Path('admin.py');b=p.read_bytes()
-          if b.lstrip().startswith(b'{'):
-              b=base64.b64decode(json.loads(b)['content']);p.write_bytes(b)
-          assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()=='e6ee4da04d4a5cec32c83fbcb14b048530d84347'
+          import base64,hashlib,json,pathlib,os
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'restore.py';b=p.read_bytes()
+          if b.lstrip().startswith(b'{'):b=base64.b64decode(json.loads(b)['content']);p.write_bytes(b)
+          assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()=='efedeeaf7c1cef468005ed9296f5a788e861af04'
           PY
-          python -u admin.py
+          pinned=8ef38046e8b04adc6da1093c0730e1fc8747c2c9
+          git fetch --quiet --depth=1 --filter=blob:none origin "$pinned"
+          if ! git cat-file -e "$pinned:topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q105-sameH-tail-audit-exactraw-r1-response_0001.json.gz"; then
+            python - <<'PY' > "$RUNNER_TEMP/fixture-refs"
+          import json, urllib.request,urllib.parse,os
+          name='topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q105-sameH-tail-audit-exactraw-r1-response_0001.json.gz'
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/commits?'+urllib.parse.urlencode({'path':name,'per_page':8})
+          req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'larger-fixture-identity'})
+          with urllib.request.urlopen(req) as f:x=json.load(f)
+          for row in x:
+              print(row['sha'])
+              for parent in row['parents']:print(parent['sha'])
+          PY
+            while IFS= read -r tryref; do
+              git fetch --quiet --depth=1 --filter=blob:none origin "$tryref"
+              if git cat-file -e "$tryref:topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q105-sameH-tail-audit-exactraw-r1-response_0001.json.gz" && git cat-file -e "$tryref:topics/visible-flex-larger-amplitude/computations/strong_physical_merit_first_request_check.py"; then pinned="$tryref"; break; fi
+            done < "$RUNNER_TEMP/fixture-refs"
+          fi
+          python "$RUNNER_TEMP/restore.py" --repo . --ref "$pinned" --dest "$RUNNER_TEMP/fixture-disposable" | tee "$RUNNER_TEMP/fixture-result.txt"
+          target=topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-physical-merit-first-request-r1-tail-fixture_0001.json.gz
+          cmp "$RUNNER_TEMP/fixture-disposable/$target" <(git show "HEAD:$target")
+          printf 'CURRENT_TARGET %s\n' "$(git rev-parse "HEAD:$target")"
+      - name: Inspect original and alias file-name consumers without running them
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/actual-repo"
+          git sparse-checkout set --no-cone '/README.md' '/.github/workflows/*' '/topics/visible-flex-larger-amplitude/**'
+          python - <<'PY' | tee "$RUNNER_TEMP/fixture-consumers.txt"
+          import pathlib,subprocess,collections
+          names=['2026-11-12-strong-physical-merit-first-request-r1-tail-fixture_0001.json.gz','2026-11-12-strong-physical-merit-affine-protocol-r1-tail-fixture_0001.json.gz','ac10e7b56340d2e918721a8590851b0a97c3bca597e57d21bb5aedbc71397c0d']
+          count=0; skipped=0
+          for root in ['.github/workflows','topics/visible-flex-larger-amplitude']:
+              for path in pathlib.Path(root).rglob('*'):
+                  if not path.is_file() or path.is_symlink():continue
+                  if path.suffix.lower() not in ('.md','.py','.js','.mjs','.ts','.sh','.json','.jsonl','.yaml','.yml','.txt','.toml','.csv'):continue
+                  if path.stat().st_size>100000:skipped+=1;continue
+                  count+=1; body=path.read_bytes()
+                  hits=[i for i,w in enumerate(names) if w.encode() in body]
+                  if hits:print('LITERAL',str(path),hits)
+          print('SCANNED_SMALL_TEXT',count,'not_read_oversize',skipped)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: larger-admin-matching-${{ github.run_id }}
-          path: ${{ runner.temp }}/admin-audit
+          name: larger-fixture-byte-audit-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/fixture-result.txt
+            ${{ runner.temp }}/fixture-consumers.txt
           retention-days: 90
           if-no-files-found: warn
