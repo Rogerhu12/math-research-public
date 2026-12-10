@@ -1,0 +1,8 @@
+{
+  "source_commit": "fa42a8d8d600dd511b53002c04c9cb7d53f95fd6",
+  "retained_current_manifest": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3662,
+  "tracked_directory_before_bytes": 198898448,
+  "registry_sha256": "1571db58ad07664e6025502ad20558c108e812f672a6ba6440f30b6dce9891ce"
+}
