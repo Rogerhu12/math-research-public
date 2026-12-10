@@ -54,3 +54,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 ## 直接稀疏QR的实际构建依赖
 - 48474963379/J148908165978在安装sparseqr1.6.0时报缺setuptools，尚未恢复输入/求线性方向，零科学步。
 - 补钉setuptools80.9.0、wheel.45.1和已实取pycparser3.12；原feca2828源、0a95真实输入及校验门不变，唯一重启。
+
+## 实际2e7极点的二喷有向计算
+- 新bd12cb09从字面旧双物基、真实trace场及2e7物控提取m=0/1/2，binary系数/样条节均在Arb192包围c*。
+- 原外谱替换在极点邻域恒为旧位置；完整六喷接口在极点直接核验，非小径拟合，不迁其他物的Gauss证书。
