@@ -5,18 +5,33 @@ import sys
 from pathlib import Path
 import numpy as np
 from scipy.integrate import trapezoid,cumulative_trapezoid
-from scipy.interpolate import PchipInterpolator
+from scipy.interpolate import PchipInterpolator,make_interp_spline
 from scipy.sparse import coo_matrix
 from scipy.sparse.linalg import spsolve
 from r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric import (
     PI,TAU,Support,cutoff,cutoff1,sphere,smooth,dot,dx,mul,sq,jd,one,inv,angular,unit,lift,collar,relative)
 
+def cutoff(t,width):
+    z=np.clip(t/width,0.,1.);x=1-z
+    return (1-z**5*(126-420*z+540*z*z-315*z**3+70*z**4),
+            -630*z**4*x**4/width,-2520*z**3*x**3*(1-2*z)/width**2)
+
 class ContactSupport(Support):
     def __init__(self,pa,old,cfg):
-        super().__init__(pa,old,cfg)
+        self.u=pa["u"];u=np.r_[self.u,self.u[0]+TAU]
+        def periodic_ninth(X):return make_interp_spline(u,np.concatenate((X,X[:1])),k=9,bc_type="periodic")
+        self.X=periodic_ninth(pa["terminal_six"][:,0]);self.raw=periodic_ninth(-pa["terminal_frame"][:,2])
+        self.Kprime=cfg["Kprime"];self.r0=float(old["r0"]);self.temp=float(old["temperature"]);self.width=float(old["width"])
+        self.owner_angles=np.arange(cfg["owners"])*TAU/cfg["owners"]
+        x,tt,n,*_=self.curve(self.u);self.Y=self.center_positions(self.owner_angles)
+        self.ph0=np.unwrap(np.arctan2(n[0,:,1],n[0,:,0]));self.inv0=lift(self.ph0,(self.u-self.ph0)[:,None])
         self.delta=cfg["delta"]
         self.switch=cfg["switch_latitudes"]
         self.audit={}
+    def center_positions(self,u):
+        x=self.X(u);tt=self.X(u,1);tt/=np.linalg.norm(tt,axis=1)[:,None]
+        nr=self.raw(u);n=nr-dot(tt,nr)[:,None]*tt;n/=np.linalg.norm(n,axis=1)[:,None]
+        return x-self.r0*n
     def centers(self,u):
         x=np.stack([self.X(u,j)/(2 if j==2 else 1) for j in range(3)])
         t=unit(np.stack([self.X(u,j+1)/(2 if j==2 else 1) for j in range(3)]))
@@ -49,10 +64,18 @@ class ContactSupport(Support):
             mask=vv<upper
             if mask.any():
                 N,E,F=nv[mask],ee[mask],ff[mask]
-                scores=N@self.Y.T;owners=np.argmax(scores,axis=1);u=self.u[owners].copy()
-                for it in range(8):
+                scores=N@self.Y.T;owners=np.argmax(scores,axis=1);u=self.owner_angles[owners].copy();mesh=TAU/len(self.owner_angles)
+                # Bracket the sampled largest maximum between both neighbours. The unconstrained Newton step can walk to a minimum.
+                low=u-mesh;high=u+mesh
+                for it in range(32):
+                    m1=(2*low+high)/3;m2=(2*high+low)/3
+                    f1=dot(self.center_positions(m1),N);f2=dot(self.center_positions(m2),N)
+                    go=f1<f2;low=np.where(go,m1,low);high=np.where(go,high,m2)
+                u=(low+high)/2
+                for it in range(2):
                     Y,Yp,Ypp=self.centers(u);den=-dot(Ypp,N)
-                    u+=np.clip(dot(Yp,N)/np.maximum(den,1e-12),-.016,.016)
+                    du=dot(Yp,N)/np.maximum(den,1e-10)
+                    u+=np.clip(du,-mesh/6,mesh/6)
                 Y,Yp,Ypp=self.centers(u);den=-dot(Ypp,N);de=dot(Yp,E);df=dot(Yp,F)
                 if np.min(den)<=0:raise ValueError(f"stationary point loses strict maximum {den.min()}")
                 re=np.stack((self.r0+de*de/den,de*df/den,self.r0+df*df/den),axis=1)
@@ -69,7 +92,7 @@ class ContactSupport(Support):
                 self.audit["grid_competitor_gap"]=min(self.audit.get("grid_competitor_gap",1e10),float(np.min(dot(Y,N)-scores.max(axis=1))))
                 # Detect competing local maxima over the entire closed parameter circle, outside the adjacent mesh-cell stencil.
                 peaks=(scores>=np.roll(scores,1,axis=1))&(scores>=np.roll(scores,-1,axis=1))
-                di=np.abs(np.arange(len(self.u))[None,:]-owners[:,None]);di=np.minimum(di,len(self.u)-di)
+                di=np.abs(np.arange(len(self.owner_angles))[None,:]-owners[:,None]);di=np.minimum(di,len(self.owner_angles)-di)
                 rival=np.where(peaks&(di>=5),scores,-1e9).max(axis=1)
                 self.audit["separated_rival"]=min(self.audit.get("separated_rival",1e10),float(np.min(dot(Y,N)-rival)))
             positions.append(X);radii.append(R)
@@ -250,6 +273,7 @@ def main():
     for nd,n,off in cfg["grids"]:
         u=(np.arange(n)+off)*TAU/n
         geo=geometry(S,u,nd);print(json.dumps(dict(normal_domain=geo,grid=[nd,n])),flush=True)
+        (out/"completed-positive-normal-domain.json").write_text(json.dumps(dict(members=ids,grid=[nd,n],domain=geo)))
         c=[collar(S,core,u,k) for k in cfg["hard_rows"]]
         world,mem=material(S,u,nd,cfg);row=dict(grid=[nd,n,off],normal=geo,collars=c,material=world);rows.append(row)
         for method,solve in [("arc_redistribution",lambda:arclength_price(mem,S,cfg)),("harmonic_disk",lambda:harmonic_price(mem))]:
