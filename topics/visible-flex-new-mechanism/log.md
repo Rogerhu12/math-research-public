@@ -492,3 +492,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[极对偶平移凸包](results/R940-polar-reciprocity-converts-the-complete-translation-of-the-angular-bending-into-a-second-hull-test-at-every-interior-center.md)：每个入口凸包内的P都给第二个全矢量边界检验，补[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)。
 
 - A：[六分量同权凸包](results/R940-the-six-simultaneous-angular-and-translational-coordinates-of-an-infinitesimal-bending-share-one-boundary-convex-combination.md)：极对偶加强为所有螺旋方向；整帽每点的旋转和平移同分解，退化方向由成对投影消去。
+
+- A：[同一镜峰](results/R940-one-and-the-same-boundary-mixture-must-pay-both-sides-of-each-mirror-extremum-including-a-mandatory-turning-cost.md)：同一极值点两侧损失共享竖向旋转为一处的旋转、平移，含入口例外及半径代价。
