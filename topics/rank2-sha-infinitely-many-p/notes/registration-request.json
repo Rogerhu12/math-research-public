@@ -1,30 +1,78 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "e2a4ea4dd70b6dadd5de46cd366781f22fdd0336",
+  "reviewed_commit": "ca02f28217ac0d418a0fba97e7c6f5e1a05005ef",
   "supplements": [
     {
+      "number": 1568,
+      "source": "notes/2026-12-10-keeping-the-arithmetic-reference-separate-from-the-unit-theta-frame.md",
+      "source_blob": "7935d010bac367935c49c395ca78b191bd096eef",
+      "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
+      "title": "The arithmetic reference and the unit frame in the complete convolution",
+      "summary": "纠正全谱的B/R0混同：F=UF0且U(0)=1，算术卷积须用R0或保UU^iota。原源及R1568全文已经回写；一导、通常主部阶、17/29/41完整球验证均保留。"
+    },
+    {
       "number": 1570,
-      "source": "notes/2026-12-10-the-exact-cm-space-of-the-centered-first-moments-and-their-one-hundred-eight-old-coordinates.md",
-      "source_blob": "4fe06db3ae28a18181942bff7fb5e37f227fa286",
+      "source": "notes/2026-12-10-all-principal-characters-of-the-original-theta-pair-in-one-fixed-tame-cm-space.md",
+      "source_blob": "7fc84a084558ce95f739eca427e1e07697a6390f",
       "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
-      "title": "Exact finite CM moments and the 108 old norm-one coordinates",
-      "summary": "完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。"
+      "title": "Every principal character in a fixed tame CM space",
+      "summary": "任意wild权的全q primitive矩有精确M=E−V E^Tr，所有odd E为零；整条signed Φ除法在固定CM整格收敛。108坐标的Λ族包括原CB/BB完整F，参考改变只按真实各角色作用。"
+    },
+    {
+      "number": 1570,
+      "source": "notes/2026-12-10-the-oriented-split-spherical-trace-and-the-exact-unary-transform-of-every-old-cm-coordinate.md",
+      "source_blob": "51559dd54b70e040cf501303cf5af3f72a641048",
+      "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
+      "title": "Oriented split spheres and all unary transforms",
+      "summary": "用一维Lefschetz Gauss trace固定W(b)绝对相位；分裂球完整ℓ核相位和恰留两有向轴。每旧坐标精确等于同一个W(b)逆作用于两slot后的原坐标，保所有有限层及Λ族。"
+    },
+    {
+      "number": 1570,
+      "source": "notes/2026-12-10-twenty-seven-rational-cubic-twist-rows-for-the-original-derivative-with-its-physical-reference.md",
+      "source_blob": "e6ea48e9b87c9f275bd63218164deb889456d4b0",
+      "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
+      "title": "The physical reference and the twenty-seven rational cubic twists",
+      "summary": "用真实R0的old partial signs将108坐标降到C3³的27条固定有理cubic twists；原F′读27个系数之和。完整old角色、Qp下降及每finite row均已支付，单系数尚非通常Selmer端点。"
+    },
+    {
+      "number": 1570,
+      "source": "notes/2026-12-10-the-single-coefficient-nine-cm-form-in-the-physical-first-moment-and-its-cubic-galois-projector.md",
+      "source_blob": "ccfe56f97a6356d4f04c53b895ab1535150c4cf0",
+      "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
+      "title": "The single coefficient-nine carrier and the retained cubic projector",
+      "summary": "完整7/13/19核纤维Actions固定绝对角色，唯一carrier E140625≃E9。每finite row及signed族真为同一mask f9乘原标量；degree27 Q-isogeny给Q(∛5)的通常Sha精确直和。P9落triv，原两点的所有线性log行秩≤1，仍须真高阶非消失。"
     },
     {
       "number": 1569,
-      "source": "notes/2026-12-10-the-scalar-theta-trace-and-a-global-polynomial-primitive-for-the-native-ordinary-residue.md",
-      "source_blob": "82f029ec7af30a74e8b1ae77f015d32efeddd29a",
+      "source": "notes/2026-12-10-the-persistent-frobenius-marks-and-the-exact-centered-trace-on-the-native-etale-division-grid.md",
+      "source_blob": "7243835084ca9d2b19a42c9c2af9ba85cd9e369f",
       "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
-      "title": "The scalar old theta trace and a global polynomial primitive for the native residue",
-      "summary": "完整旧ray上真Aπ/π为μ6标量。全Cartier修正后得唯一affine primitive F=xyF0(x³)，极阶≤90p−7；分部消去Witt截断但保完整trace B0（次数15p−2、首系数−5H⁸⁹）。原y的两项真有理微分仍含Qc的增长移动根权重，固定旧标的单位项不能替代全部留数。"
+      "title": "Persistent Frobenius marks and complete primitive traces",
+      "summary": "canonical torsion lifts上全深度persist的x-regulator零点恰三非零2-torsion；m>e_p≤k的全部primitive étale点避Qc。完整两中心无权trace精确为(p−1)log(barπ)/p非零，保留其与原非恒B0权重的区别。"
     },
     {
-      "number": 1564,
-      "source": "notes/2026-12-10-split-axis-divisors-and-the-rank-zero-first-characters-in-the-thirteen-and-nineteen-completions.md",
-      "source_blob": "4e8bf08622cb47dd676edccb7e9ce9f5aff9f2dd",
-      "result": "results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md",
-      "title": "Split-axis divisors and rank-zero members of complete translation families",
-      "summary": "付完整原compact角色和旧位比较：E225在13的quadratic completion有固定rankzero E494325；E225及E37各自19的两个cubic completion至少一条中心非零rankzero。原轴除子计数还给分别7/13/19全正秩需degree≥78、完整13×19联合需≥930；已知非零旧jet不能无证转为全秩二有限族端点。"
+      "number": 1569,
+      "source": "notes/2026-12-10-the-second-coordinate-regulator-and-the-exact-sigma-logarithm-of-all-moving-marks.md",
+      "source_blob": "8cbaa5d496803d53a6c96475007603bb75d07290",
+      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
+      "title": "A second regulator and the exact sigma logarithm of all moving marks",
+      "summary": "canonical全局primitive自身微分系数亦exact，原y=H Res G dlogR=−H Res ΛR2。完整移动除子moments化固定正Stieltjes μ，sigma addition算出非原点全贡献H[z^(p−1)]U log(σ/z)，原点给互补高半；仍未证明无穷非零。"
+    },
+    {
+      "number": 1569,
+      "source": "notes/2026-12-10-the-same-curvature-corrected-two-weight-coefficient-at-ordinary-and-inert-primes.md",
+      "source_blob": "ef4244116e4fad99e40d3f870e41a1f440c6bfe3",
+      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
+      "title": "One fixed curvature correction at both reduction types",
+      "summary": "固定有理Z_k=u12k−180[z6k]log(σ/z)u6k同时测p=6k±1。普通给y+181Hx，全split ray为182y；惯型精确读−(b/p)²M′加p整误差。v_p Z_k<1足以通常主部有限，无穷性未解。"
+    },
+    {
+      "number": 1569,
+      "source": "notes/2026-12-10-a-rational-matrix-for-both-reductions-and-the-growth-of-its-arithmetic-rows.md",
+      "source_blob": "e3c396b23772c00ff709aacf36ab3f7518934820",
+      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
+      "title": "The rational matrix, both local slopes, and independent arithmetic rows",
+      "summary": "同一固定有理矩阵Z_k,m的每坏p整行高可除；m=p^a的真实valuation斜率精确区分两型通常有限性。磁平移隔离不同旋转格给原theta每进度order2，严格不同row增长率证明任截尾后所有有限行仍独立；未获素数计数所需统一见证列与全分母界。"
     }
   ],
   "entries": []
