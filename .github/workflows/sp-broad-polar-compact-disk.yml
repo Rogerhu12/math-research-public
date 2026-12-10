@@ -54,7 +54,7 @@ jobs:
           git show "$GITHUB_SHA:$t/hermite_mirror_multiple_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_multiple_jets.py"
           git show "$GITHUB_SHA:$t/hermite_finite_mirror_phase.py" > "$RUNNER_TEMP/impedance/hermite_finite_mirror_phase.py"
           cd "$RUNNER_TEMP/impedance"
-          test "$(git hash-object hermite_finite_mirror_phase.py)" = e0a8a9f6a5c5394c2573f1558f71f628ccbc3ccb
+          test "$(git hash-object hermite_finite_mirror_phase.py)" = bbfc76bad1286f4be007023a03fbfee013c9cdc3
           python - <<'PY'
           import ast,hashlib
           from pathlib import Path
