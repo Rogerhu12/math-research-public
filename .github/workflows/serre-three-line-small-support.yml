@@ -1,0 +1,39 @@
+name: Serre small support three-line character
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-three-line-small-support.yml'
+      - 'topics/serre-uniformity/scripts/serre-three-line-small-support.gp'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/scripts/serre-three-line-small-support.gp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Install PARI
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pari-gp
+          gp --version
+      - name: Certify the ordinary and ray class quotients
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/serre-uniformity/scripts/serre-three-line-small-support.gp
+          sha256sum "$src"
+          set +e
+          gp -q -f "$src" > "$RUNNER_TEMP/serre-output.txt"
+          status=$?
+          set -e
+          cat "$RUNNER_TEMP/serre-output.txt"
+          sha256sum "$RUNNER_TEMP/serre-output.txt"
+          grep '^TOTAL fields=' "$RUNNER_TEMP/serre-output.txt"
+          exit "$status"

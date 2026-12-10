@@ -19,3 +19,8 @@
 原生实际 git pull --rebase 已于 2026-12-10T09:48:04.347319+00:00 完成；已读 origin/main=dd9bc36b024b72e86a5c6d1a38544a89f131b443，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=d402b911fb322eb8881928bdb8477e770bbe6ce7，时间 2026-12-10T09:48:23.599404+00:00，两 README 无变。
+
+2026-12-10 09:52:31 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-three-line-small-support.yml 和 scripts/serre-three-line-small-support.gp，公开 Actions 检验已证三线特征在 S|6 rad(P) 余下小支的普通/射线类商；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T09:52:26.868609+00:00已读859300ad5f48444b926ca361740ef21641b1923c，私2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三个 README 未变；QUEUE 已核；前次job149052498874 公09:45:35Z已读2044d5d23ba9aec5a19326fa1ee4af473e879707，私09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de，三 README 均无变。终端再次恢复。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:52:48.387403+00:00 完成；已读 origin/main=004354ed13904354becc24674829459588faa952，根与本课题 README blob 核对无变。

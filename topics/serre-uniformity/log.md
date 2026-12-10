@@ -343,3 +343,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:46:41.830592+00:00已读8a90a0f9a19dd916b9a1ddef04a59426571b76ff；run48414366706/job149051881214私库actual git pull --rebase：2026-12-10T09:44:46Z已读2ab470a54d2c5fdb862d0d01e05f18bbfd8382a3；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:48:04.347319+00:00 完成；已读 origin/main=dd9bc36b024b72e86a5c6d1a38544a89f131b443，根与本课题 README blob 核对无变。
+
+2026-12-10 09:52:31 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-three-line-small-support.yml 和 scripts/serre-three-line-small-support.gp，公开 Actions 检验已证三线特征在 S|6 rad(P) 余下小支的普通/射线类商；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T09:52:26.868609+00:00已读859300ad5f48444b926ca361740ef21641b1923c，私2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三个 README 未变；QUEUE 已核；前次job149052498874 公09:45:35Z已读2044d5d23ba9aec5a19326fa1ee4af473e879707，私09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de，三 README 均无变。终端再次恢复。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:52:48.387403+00:00 完成；已读 origin/main=004354ed13904354becc24674829459588faa952，根与本课题 README blob 核对无变。
