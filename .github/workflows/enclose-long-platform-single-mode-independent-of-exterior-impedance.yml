@@ -1,8 +1,8 @@
-name: Determine the entire spherical normal domain of the positive chiral complement
+name: Solve the full chiral positive disk in spherical area generating coordinates
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-price-the-normal-domain-of-the-entire-positive-chiral-complement.json
+      - topics/visible-flex-new-mechanism/computations/20261210-match-the-entire-positive-gauss-disk-with-one-canonical-generating-function.json
 permissions:
   contents: read
   actions: read
@@ -14,9 +14,9 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_determine_the_entire_gauss_domain_of_the_positive_chiral_disk_and_price_its_boundary_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_one_spherical_gauss_generating_function_for_the_entire_positive_chiral_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/computations/20261210-price-the-normal-domain-of-the-entire-positive-chiral-complement.json
+            /topics/visible-flex-new-mechanism/computations/20261210-match-the-entire-positive-gauss-disk-with-one-canonical-generating-function.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -34,9 +34,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_determine_the_entire_gauss_domain_of_the_positive_chiral_disk_and_price_its_boundary_supports.py topics/visible-flex-new-mechanism/computations/20261210-price-the-normal-domain-of-the-entire-positive-chiral-complement.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_solve_one_spherical_gauss_generating_function_for_the_entire_positive_chiral_disk.py topics/visible-flex-new-mechanism/computations/20261210-match-the-entire-positive-gauss-disk-with-one-canonical-generating-function.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-parabolic-gauss-domain-and-contact-test
+          name: actual-full-positive-gauss-generating-function-and-position
           path: report/
