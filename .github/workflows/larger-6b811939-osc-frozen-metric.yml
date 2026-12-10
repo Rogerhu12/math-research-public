@@ -1,4 +1,4 @@
-name: Develop the complete fixed initial metric using true ring curvature and transverse speed
+name: Construct time-affine toroidal meridian centers shared by each whole physical time band
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_full_gram_by_two_ring_projections.py, args: '0', word: fullMetricThreeRingConstraints0}
-          - {driver: quarter_screw_full_gram_by_two_ring_projections.py, args: '1', word: fullMetricThreeRingConstraints1}
-          - {driver: quarter_screw_full_gram_by_two_ring_projections.py, args: '2', word: fullMetricThreeRingConstraints2}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '0', word: timeBandTorusSpine0}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '1', word: timeBandTorusSpine1}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '2', word: timeBandTorusSpine2}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '3', word: timeBandTorusSpine3}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '4', word: timeBandTorusSpine4}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '5', word: timeBandTorusSpine5}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '6', word: timeBandTorusSpine6}
+          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '7', word: timeBandTorusSpine7}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +61,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('6306c1531245d89a5db55784f51bcebdfdd8da0f',4951)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('6cb17faf0072d7fb396050525b9135e0458a4eff',3656)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -65,7 +70,7 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
           python -m py_compile *.py
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
