@@ -11,3 +11,8 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 2026-12-10 04:19 UTC：五盘真1/16步48468981660独网未变靶.34390018→.34368335，464时焦/球≤.998004，双号仍>.30781/.57617D₀；连续管待对该新物付。全闭直纹变形从此实际末件继续，面积校验48470382389无科学结果，3cc702e6修上范数。
 
 - 2026-12-10 04:22 UTC：48470990561对原满步首段2050039余叶收31873矩形，755600次零余，连此前71995830远对全过，整332段法管及同物双宏成立；328/0仍迫任同伦注册ε>.06892295022。新五盘1/16与全域直纹后继另价。
+
+### 2026-12-10 04:25 UTC — actual cap boundary energy and physical loads
+- 48467948013/J148884654423 restored the literal 6047883f/2e7b42d1 disk; three new meshes give the finest relative energy spectrum [.9567501,1.0453324].
+- All 1180 physical shape columns pass the complete derivative gate at 6.40e−10; artifact16365061617 preserves the loads and actual meshes below5MB.
+- These are finite nonlocal prices, not a continuous obstruction or a new common-g family; the physical endpoint is unchanged.

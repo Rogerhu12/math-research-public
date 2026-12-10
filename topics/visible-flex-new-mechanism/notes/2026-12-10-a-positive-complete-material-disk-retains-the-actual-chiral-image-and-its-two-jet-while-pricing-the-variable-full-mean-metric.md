@@ -263,3 +263,19 @@ For each declared compression a, set \(c(t)=1-a\chi((\cos t-b)/(1-b))\), with th
  E_{\rm new}=R_t^2+c^2Q+F^2/G.
 \]
 The exact reference is defined by this integral, not by its sampled polyline. The multiplier is identically one on the protected negative shoulder and matches its first two cutoff derivatives at b. The resulting fixed positive reference metric is priced against the actual three-layer physical cap; its diameter and curvature are also independently priced. This is a joint choice of a new initial metric, not a change in a supposedly frozen family. Pole completion and continuous two-foot enclosures remain required before adopting any D0 or reach budget.
+
+## Actual whole-disk energy results and the new nonlocal physical rows
+
+Native **48467948013 / J148884654423**, trigger **b28a131f7d301bfd0f932309ff5ee6b236c3690a**, source **d5a433d888e3b8acaa365effdd96b76711ff3e0f**, restored the actual 6047883f shoulder and 2e7b42d1 cap. The boundary traces and each triangulated vertex used the same literal physical position; the three saved material layers were not used to change this image.
+
+| Radial rings by angles | Actual vertices | Energy spectrum relative to the same flat mesh | Energy spectrum relative to the continuum identity | Flat reference error |
+| --- | ---: | --- | --- | ---: |
+| 48 by 192 | 9,217 | [0.956672366070577, 1.0472643327514195] | [0.9564725888941965, 1.0470441192006226] | 0.0014545540186646805 |
+| 96 by 384 | 36,865 | [0.9567360466058736, 1.0457261232407566] | [0.9566858987514367, 1.0456711983340503] | 0.00036302787661509484 |
+| 192 by 768 | 147,457 | [0.9567500990744562, 1.0453323788139777] | [0.9567375473974297, 1.0453186576666806] | 0.00009071859707389721 |
+
+The differing angular phases were 0.173, 0.377 and 0.619. These finite prices give a nonlocal physical defect to correct. They are neither a rigorous smooth-metric energy enclosure nor a continuous impossibility certificate. In particular the displayed 0.0443058755 distortion conversion is a discrete diagnostic, not an established lower bound for the smooth cap.
+
+At the middle grid, all twelve logarithmic generalized-eigenvalue loads were projected onto the **1,180 actual C² physical position fields** with zero protected seam two-jet. A complete independent plus/minus physical solve verified the derivative to **6.392923022555119e-10** relative error. The largest logarithmic row norm is **0.06653654955912619**. The file **actual-full-boundary-energy-and-1180-physical-loads.npz**, **115,557 bytes**, SHA-256 **3cb042a98ff1be43296ceded08b05eda3ac42a6cc3a18598df3242e8586b260e**, retains the full energy matrix, eigenvectors, flat reference and actual physical rows. These rows supply new physical information; an interior boundary-fixing material change cannot remove the continuum energy defect.
+
+The three actual meshes contain **202,642**, **819,522** and **2,935,783 bytes**, with respective SHA-256 **cd6f268af2c51e8314673e1f70af4b3f49111a874365923666b3780e7e3d1ab1**, **33ec4e1d39dc94e082e72985cd8584c6d06f1a24dc28b0b960add2b762de9a72**, and **8c2ce24b47e2e68691a94c3737358100a8ac9696ba465c021b1e0c4565fecb00**. Each is below the five-megabyte mesh limit. Artifact **16365061617**, **3,022,194 bytes**, ZIP SHA-256 **5feed524dafcae05e97ba10e5fa6ed3609bf02c14d3ed11aaab65e7f62e89368**, retains all outputs. Native scientific elapsed time was **182.536383910 seconds**. The calculation executed no repeated physical optimization and did not change the retained cap.
