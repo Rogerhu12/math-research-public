@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2cbc56a390f485a66cb6a6befac277d5448f4fa5。
+最近读过 README 的提交：27691be74c7013d6e302274b860c103afbb835e0。
 
 ## 近期已证明
+
+- **R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types**（已证明）：[完整证明](results/R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types.md)。非立方原 J 的每个 9p 双奇中心系统均迫不可约四维 Artin 扭中心零。唯一可能负号在 3：两侧温和不可约，或都狂分歧且野惯性核相同；其余情形均为正号且阶至少二。
 
 - **R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine**（已证明）：[完整证明](results/R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine.md)。剩余 (2,9) 对的各实际加深素幂乘积 P 满足 P² 整除原分裂分子给出的非零整数。N=(s²+s+1)/3 无正三倍指数时得到 P²|s+1 或每个 p|P 均有 p³|s−1，依真实二扭而定。
 
@@ -26,10 +28,8 @@
 
 - **R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant**（已证明）：[完整证明](results/R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant.md)。整 J 且 K=k₂=Q(√−3) 时，任一实际 A_{b/U} 秩零迫 ([V],[b/U]) 仅为 (2,9)、(4,2)、(12,18) 三对之一，且 3|v_p J。适用于所有充分大的原 p 和任意 U 的外素支撑。
 
-- **R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking**（已证明）：[完整证明](results/R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking.md)。所有充分大的实际 p、任意分母，每一个指定的平凡特征 p² 新形式在固定附加 2 和 3 幂的原射影挠点域上有真非挠点。实际分量维数被四整除且复共轭迹零；主系列的自对偶分量根号全正。
-
 ## 当前缺口和工作文件
 
-控制剩余 (2,9) 真实秩零侧的负号与分裂分子立方因子，同时从原极点共同权标强制正号三重积。
+在真极点上逐个指定三次惯性权强迫共同正号零；再用偶中心三分划表示处理温和负号。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
