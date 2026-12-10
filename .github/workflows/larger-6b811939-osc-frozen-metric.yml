@@ -12,8 +12,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_directed_opposite_strip_and_one_initial_path.py, args: '0', word: directedForcedMate0}
-          - {driver: quarter_screw_directed_opposite_strip_and_one_initial_path.py, args: '1', word: directedForcedMate1}
+          - {driver: quarter_screw_directed_opposite_strip_and_one_initial_path.py, args: '1', word: exactAffineRadiusDomain}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -55,7 +54,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('ba1c9a1078a43bb3fab37dc4de7399dc18423040',5267)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('b30ad69172c25b523b8e3df433725a244aa7012c',5481)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
