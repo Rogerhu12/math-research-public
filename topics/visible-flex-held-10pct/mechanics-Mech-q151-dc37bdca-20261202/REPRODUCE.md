@@ -10,6 +10,12 @@ python -B scripts/section11_readout_4f20805d.py
 
 依次读出四厚双切横移、另加腕支撑的 16 组载荷、四个非零角的折点表及尺寸换算、六条 0° 压缩路径与六件方位往返、零幅相对 B 的节能。程序还调用各原脚本校验表值。结果相同表示这些测量可以复现。2% 判据按原比较项分别报告，见[第 11 节](REPORT.md#11-瓣幅路径与厚度依赖)及[分项表](notes/global_4f20805d/GAPS.md)。
 
+折点换算表保留60°原固定弦的邻级差。要核对两级均放开原弦的实际结果，运行下列命令。它分别读取 M9 两份折点历史和 M11 原表，按 G3、G5 分列临界厚度、瓣幅、膜能、弯能、总能及各自通过 2% 与否。局部厚度分辨尺度另列。详见[放弦比较](notes/section11_measured_comparisons_4f20805d.md#两级均放开原弦的六十度折点)。
+
+```sh
+node scripts/released_60_two_levels_4f20805d.cjs
+```
+
 只给端角时，以下命令导出 16 案各 145 点的[双侧切触零压支](notes/yaw_cycle_material_distance_4f20805d.md)，含位姿、相对目标的材料点距离、分能、应变、力和力矩。另加腕支撑的[有载历程](notes/grip_two_levels_4f20805d.md)单列。
 
 ```sh
