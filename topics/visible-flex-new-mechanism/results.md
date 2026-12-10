@@ -6,6 +6,8 @@
 
 ## 最近结论
 
+- [零矩脊帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：新911c503c原8个实际中心距全口>.00280487，完整帽滚动半径>.29998059；5249点十二模谱[.71314,1.40278]→[.83401,1.20047]，全Gram仍[.21514,3.48643]。同口从K=0向外K=−.49z全周期C²真生、可与帽二阶拼并保r=.286短法管。平柱接口/整个帽径g未付。
+
 - [完整均值的真极点二阶判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：对任C² Cartesian盘，Q/t²→c*=Xxx·Xyy−|Xxy|²且Q′/t→2c*；c*>0给原材料坐标中的C²旋转完成，极率−√c*/a₀。只用二喷，允许全F交项及固定压高。48476015896已严证实际2e7b的c*∈(429.0910074746403,429.0910074746405)，同三正材图后的均值极点C²成立；整径管仍须付。
 
 - [真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，其自身全正帽滚动半径>.2999958552，点球半径<1.409475032，P余>4.5199985e−6；负腰/径g待付。原口5249点边谱[.71314,1.40278]仅P1。

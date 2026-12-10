@@ -31,7 +31,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，其自身全正帽滚动半径>.2999958552，点球半径<1.409475032，P余>4.5199985e−6；负腰/径g待付。原口5249点边谱[.71314,1.40278]仅P1。
+[零矩脊帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：新911c503c原8个实际中心距全口>.00280487，完整帽滚动半径>.29998059；5249点十二模谱[.71314,1.40278]→[.83401,1.20047]，全Gram仍[.21514,3.48643]。同口从K=0向外K=−.49z全周期C²真生、可与帽二阶拼并保r=.286短法管。平柱接口/整个帽径g未付。
 
 ## C exact jet extension
 
