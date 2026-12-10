@@ -11,3 +11,5 @@
 2026-12-10 15:21:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1623。真实CM类多项式消去小素首极圈，降低全窗分母，且与不同研究素数处的原位读数相容。
 
 2026-12-10 15:21:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624。原theta Hankel截面满足Toda递推；给出整个惯性Frobenius回返及原点处特纤维Smith形。
+
+2026-12-10 15:24:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1623补证：Integral correction over an entire study window。由类多项式自身构造共同整修正，在研究区间内逐位保留三条原读数。
