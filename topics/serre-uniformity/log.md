@@ -223,3 +223,10 @@
 j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层积P<2√q；q可不在接触支撑，含分歧三循环，不假设W在三处非立方。q≡1(mod12)直接消未知号，13处给全p排除；两个7(mod12)给联立行。N非平方时第一类合格测试素密度1/12，但其最小素随两类变化，未付绝对界。
 核验与边界：在原二标的几何辛四级提升上，三循环U的tr(XU)正是R2118唯一非零不变泛函；同一Frob陪集选三循环，整数迹差同时为2 mod4及0 mod P。已给3处为立方、13非接触、极阶2 mod4的CRT输入。终端重连后临时克隆失效，公私实际pull均已完成，按根规8续写。
 实际pull回执：run48414366706/job148998231128 actual git pull --rebase：公2026-12-10T08:09:36Z已读8213d96f41e104766665f2dceace7b2fde684b0b，私2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；根/题/私根README blob核对无变。
+
+2026-12-10 08:11:55 UTC / Astra-serre-272e3495-20261206：results/R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors.md完整证明及接续记录同步。
+满惯性有限乘积排除的初始导子c（反侧锚时含b）范围扩到√D c≤p^(1−ε)逼整，D^(3/2)c≤p^(1−ε)排所有原J。固定K时c可近线性增长，固定p仍可任加指定类中任意有限多个素数；原混合分裂/惰性、反侧锚、纯t角、野二反射和多层共类的前件各自保留。移动D用Siegel；未排任意新增类。
+核验与边界：逐一核R2091 (9) 的有向靶计数与种子求和，下降列已先消水平边；删碰撞后只在无额外单位的真靶取p标记，故模t是单位子式。低权det扭在列上只差单位。整点反射素取两条−1 mod pD的不同提升，使用D≤p²。环境恢复后已部分克隆并复核两README。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:11:27.933458+00:00已读9f3b2d5f18bbad88b38f3e23a4d93d3f09675976；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:12:17.060424+00:00 完成；已读 origin/main=69ab307f9fe9eb0bc816608f8057cdc29759852a，根与本课题 README blob 核对无变。
