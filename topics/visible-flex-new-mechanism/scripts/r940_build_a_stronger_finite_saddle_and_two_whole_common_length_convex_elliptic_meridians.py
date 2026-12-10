@@ -48,16 +48,20 @@ def develop(N,eps,mag,L,power,initial=start,controlled=None):
         return r
     nstep=max(96,int(np.ceil(eps*L*N*1.25)));step=eps*L/nstep;z=0.;honest=True;reason='arrived';hist=[]
     projected_peak=0.;minstep=step
+    checkpoints=[] if controlled is None else list(controlled.get("checkpoints",[]))
     for i in range(nstep if controlled is None else 200000):
         if controlled is not None:
             K=mag*((z/eps)**power-1)
             speed=float(np.max((abs(Y[:,1])+np.sqrt(abs(K)))/(j[0]*sp*Y[:,0])))
             projected_peak=max(projected_peak,speed)
             step=min(eps*L/96,controlled['cfl']*2*np.pi/(N*max(speed,.1)),eps*L-z)
+            if checkpoints:step=min(step,checkpoints[0]-z)
             minstep=min(minstep,step)
         a,b=rhs(z,Y,j);c,d=rhs(z+step/2,Y+step*a/2,j+step*b/2);e,f=rhs(z+step/2,Y+step*c/2,j+step*d/2);g,h=rhs(z+step,Y+step*e,j+step*f)
         Y+=step*(a+2*c+2*e+g)/6;j+=step*(b+2*d+2*f+h)/6;z=(i+1)*step if controlled is None else z+step
         if controlled is not None:Y=project(Y)
+        if checkpoints and abs(z-checkpoints[0])<=1e-14:
+            snap=checkpoints.pop(0);controlled['capture'](snap,Y.copy(),j.copy(),audit(snap,Y,j,True))
         if not np.all(np.isfinite(Y)) or np.min(Y[:,0])<.015 or np.max(abs(Y[:,:2]))>20:
             honest=False;reason='shape evolution lost positive angular entry';break
         if (i+1)%max(1,nstep//8)==0:hist.append(audit(z,Y,j))
