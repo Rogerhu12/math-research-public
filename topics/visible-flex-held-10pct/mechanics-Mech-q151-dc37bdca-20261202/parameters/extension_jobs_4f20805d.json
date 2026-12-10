@@ -1,15 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 670,
+  "batch": 671,
   "jobs": [
     {
-      "name": "inspect-older-intermediate-readback-storage",
-      "script": "inspect_older_intermediate_readback_storage_4f20805d.py",
+      "name": "H060-original-ordered-paired-material-fold-655_658_663_669",
+      "script": "fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_older_intermediate_readback_storage_4f20805d.json",
+        "{task}/parameters/fold_H060_F51_original_material_banks_655_658_663_669_4f20805d.json",
         "--plan-sha256",
-        "ec56b376eb422b08cc300730c1db521051ba828dc3edeabdd9d533d5c3864548",
+        "76857b7dc7f99e93cd2d71bc4d4f9a1b54207d08eae05308f049fe6390f44608",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]

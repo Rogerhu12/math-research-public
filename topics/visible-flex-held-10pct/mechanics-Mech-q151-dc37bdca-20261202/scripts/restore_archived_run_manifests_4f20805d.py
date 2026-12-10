@@ -1152,6 +1152,8 @@ if __name__ == "__main__":
     else:
         with record_failure("archived_run_manifests"):
             admin.restore()
+            from restore_historical_intermediate_pages_2f82ecc2_a_4f20805d import restore as restore_intermediate
+            restore_intermediate()
             from restore_exact_historical_material_body_aliases_4f20805d import restore as restore_material_aliases
             restore_material_aliases()
             main()

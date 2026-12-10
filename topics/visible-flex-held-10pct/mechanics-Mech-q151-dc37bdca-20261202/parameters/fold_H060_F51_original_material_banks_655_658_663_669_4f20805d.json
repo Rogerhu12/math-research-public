@@ -1,0 +1,105 @@
+{
+  "schema": "q151-H060-ordered-paired-tile-contributions-v1/aggregate",
+  "mode": "fold",
+  "entry": [
+    "scripts/fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
+    "1d0536b7bf21424981cc94dd9392a19a0ce3efd94685b57f7f5abfc4b7d6e42e"
+  ],
+  "case": "H060-original-ordered-paired-material-fold-655_658_663_669",
+  "verified_start": {
+    "readback": [
+      "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/actual_H060_original_paired_tile_contributions_and_pending_work.json",
+      "7e4b3984368245ca956c21904792a41117786ab206b9f73a20078ee84765d138"
+    ],
+    "restore": [
+      "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/restore_H060_original_ordered_pending_material_contributions.json",
+      "4de3bbeb3c2999e0b2f70e4ca12e4a955445ca011f2cdfc03e04b39e88abbd1e"
+    ]
+  },
+  "ranges": [
+    {
+      "readback": [
+        "results/runs/48541654212/extension-1-read-H060-original-paired-lane-159-872-after-638a/output/actual_H060_original_material_lane_and_verified_tile_banks.json",
+        "72f1ba81093863137a63201dceb8387b16b5df729ace585c120c21645bc2643d"
+      ],
+      "restore": [
+        "results/runs/48541654212/extension-1-read-H060-original-paired-lane-159-872-after-638a/output/restore_H060_original_material_lane_and_verified_tile_banks.json",
+        "d62c634dc15938e795d7773f5254ac3509fbf8607e537a332e59b0000ecdea13"
+      ],
+      "selected": [
+        159,
+        872
+      ]
+    },
+    {
+      "readback": [
+        "results/runs/48547097593/extension-1-read-H060-original-paired-lane-872-1585-after-638b/output/actual_H060_original_material_lane_and_verified_tile_banks.json",
+        "3a1179e362a8605d3cfd3e51bc7ed1f8f721bf2e68c5d58bd8fa933111106e14"
+      ],
+      "restore": [
+        "results/runs/48547097593/extension-1-read-H060-original-paired-lane-872-1585-after-638b/output/restore_H060_original_material_lane_and_verified_tile_banks.json",
+        "cafbe2dda23b93089b4156dc7771f7796c29af25b69a93b56ac2f2620c9492bf"
+      ],
+      "selected": [
+        872,
+        1585
+      ]
+    },
+    {
+      "readback": [
+        "results/runs/48547097593/extension-1-read-H060-original-paired-lane-1585-2298-after-638b/output/actual_H060_original_material_lane_and_verified_tile_banks.json",
+        "d03991c9a306c20ba9579e55492f9a0773f75c454b2d4ce4187cacc2b5e83980"
+      ],
+      "restore": [
+        "results/runs/48547097593/extension-1-read-H060-original-paired-lane-1585-2298-after-638b/output/restore_H060_original_material_lane_and_verified_tile_banks.json",
+        "2fba427e8c15c0fd730a11496c80fbd512ac58b0ef1aaa9579cced955b18bdb6"
+      ],
+      "selected": [
+        1585,
+        2298
+      ]
+    },
+    {
+      "readback": [
+        "results/runs/48547097593/extension-1-read-H060-original-paired-lane-2298-3011-after-643a/output/actual_H060_original_material_lane_and_verified_tile_banks.json",
+        "8704c792dc82527d279d441964e2f2d84a281708d9a9ff878905c77ff1fc0239"
+      ],
+      "restore": [
+        "results/runs/48547097593/extension-1-read-H060-original-paired-lane-2298-3011-after-643a/output/restore_H060_original_material_lane_and_verified_tile_banks.json",
+        "ad316664e054d071df7144568a06849e0b93a7bf9190fa94d6e85c0e277c55f3"
+      ],
+      "selected": [
+        2298,
+        3011
+      ]
+    },
+    {
+      "readback": [
+        "results/runs/48550605681/extension-1-read-H060-original-paired-lane-3011-3724-after-643b/output/actual_H060_original_material_lane_and_verified_tile_banks.json",
+        "fe81190deb460c24c5bb007cadbbc7edaf990d144524ba7e1c31ce0d973237f6"
+      ],
+      "restore": [
+        "results/runs/48550605681/extension-1-read-H060-original-paired-lane-3011-3724-after-643b/output/restore_H060_original_material_lane_and_verified_tile_banks.json",
+        "158a894ef0e3ee5127b8ddb411a5565b22ec1a7c87d56731fea278a9e817a36c"
+      ],
+      "selected": [
+        3011,
+        3724
+      ]
+    },
+    {
+      "readback": [
+        "results/runs/48560006543/extension-1-read-H060-original-paired-lane-3724-4436-after-643c/output/actual_H060_original_material_lane_and_verified_tile_banks.json",
+        "eb124851ba90176e23dcc0da649327a30a89743753b5e3aa76ab929f4b437207"
+      ],
+      "restore": [
+        "results/runs/48560006543/extension-1-read-H060-original-paired-lane-3724-4436-after-643c/output/restore_H060_original_material_lane_and_verified_tile_banks.json",
+        "4c25ce2742ca0365915121cf4a7a3172d112463a39062d04446aadad3b2dc341"
+      ],
+      "selected": [
+        3724,
+        4436
+      ]
+    }
+  ]
+}
