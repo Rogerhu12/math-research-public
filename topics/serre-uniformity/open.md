@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime**（已证明）：[完整证明](results/R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime.md)。商域 M=Q(√−3) 的异常 p>37 若 v_p(J−1728) 正奇，必有另一个 q≥5 也使 v_q(J−1728) 正奇。不限二挠号、原分母和 J 的三次接触。
+
 此前完整页面保存在[2026-12-08-open-before-same_class_angles_and_weighted_product-70bf1da6535e.md](notes/2026-12-08-open-before-same_class_angles_and_weighted_product-70bf1da6535e.md)；未付量词均保留。
 
 **R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths**（已证明）：[完整证明](results/R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths.md)。任意 h(K)>1 的原旋转域，同类裂素同层计数给 T/t≪√D log³(2D)。按复角分组，全部增强深度积从 D^(24+o(1)) 降到 D^(18+ε)，以 1/gcd(12,p+1) 加权的积 ≪D^(3/2+ε)，有效；任意原分母。
