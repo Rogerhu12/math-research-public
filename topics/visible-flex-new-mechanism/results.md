@@ -6,6 +6,8 @@
 
 ## 最近结论
 
+- [完整Gauss域、滚动支撑与三迹实算](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)：真抛物法圈方位导>.125154、低于赤道，任正帽需一重盖北域；3072点全对最小滚半径.34343，.30包偏层采样D2.81908。长g竖直投影面积2.482755在可行窗；16真径规步使三迹Darboux残差RMS .65931→.55375，末形矩阵/正K仍失败。
+
 - [双外突帽的四真材标](results/R940-two-reflected-outward-lids-cancel-the-height-term-in-a-four-mark-macroscopic-witness.md)：反射组装后上下高度交项精确消去，实际两帽初径、连续管与共同g仍须同物核定。
 
 - [高经长余量32步真物](results/R940-the-actual-first-finite-bend-of-the-high-excess-lid-has-a-four-mark-half-turn-witness-and-a-curvature-deficit.md)：完整矩阵与真实焦缺口，四真材标半转及新自由端姿。
