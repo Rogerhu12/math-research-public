@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b1dddf615a061830488792ed8da254d5597ebe2d。
+最近读过 README 的提交：6f2bd60a73c64421f5324aeb9a65e2ab58ef2e5d。
 
 ## 近期已证明
+
+- **R2119-a-regulator-lower-bound-at-every-rational-low-angle-of-the-actual-eisenstein-rotation**（已证明）：[完整证明](results/R2119-a-regulator-lower-bound-at-every-rational-low-angle-of-the-actual-eisenstein-rotation.md)。实际 K=M 的五种低阶有理靶 B 各有 log⁺|J|≪ᵣp log(2p(1+h(J))) Reg B。整 J 时 Reg B≫ᵣp/log p。9∣p+1 且某个 zb∼4 时，Y²=X³+p²/4、Y²=X³+p⁴/4 均恰秩一，所有非挠有理点标准高度都 ≫p/log p。
 
 - **R2119-the-odd-squareclass-and-symplectic-type-of-the-original-gaussian-quartic-target**（已证明）：[完整证明](results/R2119-the-odd-squareclass-and-symplectic-type-of-the-original-gaussian-quartic-target.md)。实际 K=Q(i)，高斯四次靶的奇平方类恰为原分母的平方自由核 s，p 处四次支撑消失。p≡7(8) 时反向 R(x) 的模 p 非平方素数恰为宽度非四倍的惰性极；p≡3(8) 用系数素处 Weil 乘子从 s 和二进位确定全局符号。给三个实际有理秩与支撑图的必要条件。
 
@@ -26,10 +28,8 @@
 
 - **R2119-both-parity-orbits-and-all-three-cubic-targets-at-every-original-eisenstein-prime**（已证明）：[完整证明](results/R2119-both-parity-orbits-and-all-three-cubic-targets-at-every-original-eisenstein-prime.md)。原 K=M 的任意有理 J，对每个可用 z=J,U,V 独立检验 (k,x)=(1,z),(−1,z/b),(3,zb)。若 e₃(A_x) 偶或 W₂(A_{4^k x})W₃(A_x)(−3/R_x)=+1，即有 p≪η(1+R_x)^{1+η}，无素因子数、整性或实高限制。
 
-- **R2119-the-equianharmonic-companion-can-vanish-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-the-equianharmonic-companion-can-vanish-at-the-coefficient-prime.md)。已用有限精确递推证明 p=1187、n=395 时半段和为零；伴随形式在三级曲线等谐点恰消失三阶。故不能对所有 p 直接断言该特定微分的一次项非零。
-
 ## 当前缺口和工作文件
 
-处理随原旋转域变化的周期界、等谐 D=1 的 Cardano 两侧、同一角点空间的高秩微分关系。
+尝试从低阶指定靶的高度上界消去退化支，拓展到高斯有理扭曲与任意实际 K；继续用三维周期图限制可变 K。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
