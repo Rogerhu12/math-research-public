@@ -168,3 +168,19 @@ In the reference orthonormal frame let $Y=(\widetilde X_y-\mu\widetilde Q)/s$, w
 Two accepted changes of the turn and the spatial center reduced the terminal relative spectral error on the independent grid from $2.95411624737$ to $2.42198973049$. At that endpoint the angular residual was below $7.8\times 10^{-16}$, the focal ratio was $1.86092814061$, the ordinary-foot quotient was $1.73655589665$, and the opposite-center ratio was $0.79235763049$. The graph therefore still needs a substantial change across the material latitudes. Finite differences of actual positions gave a relative radial first-derivative discrepancy below $9.3\times10^{-9}$ at 97 and 257 angular samples. The radial second-derivative discrepancy was $0.00647$ and $0.000459$ respectively. Sampling the angular primitives this way has not resolved the second derivatives at ppm precision.
 
 Among eight actual changed waists, the first $16\%$ compact-kernel blend has a directed lower bound $66.68940310$ on the old maximum radius of curvature and an upper bound $65.95511008$ on the new maximum. The lower bounds for its material and image witnesses are $0.62127200340$ and $0.31417890141$. On the full independent 17-time comparison none of the three selected candidates beat the parent price $6.64155471386$. The subsequent spatial-tangent field therefore uses the original selected marked waist and the two attained connection changes. Reproduction uses the two-component connection and terminal-radius scripts, the seven saved height/turn parameters and the 96 saved linear-basis coefficients. Their uncommitted inputs are the corresponding native outputs from run $48549103233$: angular/center SHA-256 `89840bf41c2d6f042c0907c4711ab86d81f9adbf8bd98e5e69c53f0332de895a` and radius-selection SHA-256 `ec95f03c98e76bc8101a455ceda1ae7310afa9b571e539a5580fda41dbfdf51a`.
+
+### A convex upper window and a constructive two-sided fit for each ring center
+
+Fix the full angular tangent $F_u=LT$ and set $\mu=g_{yu}/g_{uu}$, $s^2=g_{yy}-\mu^2g_{uu}$. A translation $C(t,y)$ of each entire ring changes only the radial derivative, by $v=C_y$. At one latitude put $d=F_y-\mu F_u$, $Y=d/s$ and $W=(d+v)/s$. With $a=T\cdot W$, the exact relative metric is $\left(\begin{smallmatrix}1&a\\a&|W|^2\end{smallmatrix}\right)$. For $0<\epsilon<1$ the upper and lower Loewner conditions are
+$$
+|W|^2+a^2/\epsilon\le1+\epsilon,\qquad
+|W-aT|^2\ge (1-\epsilon)(1+a^2/\epsilon).
+$$
+The same three-vector $v$ must satisfy these conditions at every angular station. The first is a convex ellipsoid. The second is the union over unit $e\perp T$ of the second-order cones $e\cdot W\ge\sqrt{1-\epsilon}\sqrt{1+a^2/\epsilon}$. Choosing the normalized current transverse component gives a sufficient cone tangent at that choice. Where the target is exact the additional equations $T\cdot v=-T\cdot d$ and $2d\cdot v+|v|^2=s^2-|d|^2$ are affine in $(v,|v|^2)$.
+
+An upper ellipsoid has support $-w\cdot d+s\sqrt{(1+\epsilon)|w|^2-(w\cdot T)^2}$. In particular, for every common $v$, every pair $i,j$ and every unit $w$,
+$$
+w\cdot(d_i-d_j)\le s_i\sqrt{1+\epsilon-(w\cdot T_i)^2}+
+ s_j\sqrt{1+\epsilon-(w\cdot T_j)^2}.
+$$
+A separating pair gives a lower bound for all integrable choices of center, without constraining the other possible changes of angular shape. The implementation uses the exact upper eigenvalue and the affine lower minorant $2W_0\cdot W-|W_0|^2$ in the radial diagonal to compute actual center velocities. It fits the shared velocities by degree-five radial splines in one knot basis, integrates them from the original waist, then reprices all three metric entries, focal ratios and both ordinary and opposite-center distances. The terminal pole is allowed a constant translation. A collection of independently optimized rings does not itself specify an accepted surface.
