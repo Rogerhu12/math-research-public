@@ -8,6 +8,22 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 惯性处的超奇异点求和
+
+取 $p$ 充分大且在 $K=\mathbf Q(\sqrt{-3})$ 惯性。使用 [两次 Cartier 的公式](notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)，在固定模曲线上令 $A$ 是 Hasse 不变量，$M_c$ 是两枚二元 theta 级数的乘积之和，保留 R1571 中的全部原整数权 $w_c$。其中一项权一，另一项权 $p+2$，后者的谐多项式为 $(\alpha^{p+1}-\bar\alpha^{p+1})/p$。取被 Cartier 杀掉的全纯微分 $\phi$。
+
+**充分待证命题。** 对无穷多个惯性素数，各有一行和一个这样的微分使
+$$
+         \sum_{A(x)=0} \frac{M_c(x)\phi(x)^p}{A'(x)^3}\ne0.
+$$
+这里 $A'$ 按 Kodaira–Spencer 识别取值。全行消失恰读这一行的 $\log_p(u_{p^2a,c}/u_{a,c/p})$ 对所有 $a\ge1$ 同时被 $p^2$ 整除。原主部无限时必须如此。令 $n=(p-1)/2$，$\bar U$ 是 [Legendre 线上的实际迹多项式](notes/2026-12-10-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)除以原素数后约化，次数至多 $3n$。上式精确等于 $16\sum_{k=0}^{3n} b_k [x^k]\bar U$，$b_k$ 由[两条二项式部分和](notes/2026-12-10-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)给出。倒数对称补上递推在 $k=n$ 漏掉的值。这个对称没有用到通常主部的大小，必须另证对原输入的非零。
+
+## 负十一原轨道的整除
+
+令 $F=\mathbf Q(\sqrt{-11})$，$q$ 在 $F$ 分裂、在 $K$ 惯性，在完整次数 $q-1$ 环类域中取一个实际下降邻点的像 $P_q$，令 $A_q$ 为模去扭点后的整迹零格，$z=\sigma-1$。[两次逆差分的分母](notes/2026-12-10-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md)分别记为 $d_q,e_q$。
+
+**充分待证命题。** 任意大的 $Y$ 下存在 $q\equiv3\bmod4$，$q-1$ 的每个奇素因子都大于 $Y$，且 $4P_q\notin z^2A_q$。这等价于无穷多个 $\gamma_p\ne0$。在 $FK(\sqrt{181})$ 完全分裂的充分大 $p$ 上，[整标量计算](notes/2026-12-10-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md)给出 $v_p(\gamma_p)=v_p(\eta_p)=\ell(\Sha(E/\mathbf Q)[p^\infty])/2$，包括无限群。[六导子同时计数](notes/2026-12-10-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md)给任意预定有限组这些素数幂的分母联合分布。[分裂 Cartan 覆盖](notes/2026-12-10-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md)则把同一 $q$ 的检验换成单个有理 CM 点的提升。这些精确比较都允许所有大素数的原主部无限。
+
 ## 分裂导子的二阶矩和点范数
 
 固定 $E=E_{225}$。令 $q$ 在 $K=\mathbf Q(\sqrt{-3})$ 分裂，$m=(q-1)/6$。取模单侧素理想的整条带标记射线轨道 $b_l$，先固定循环生成元，记 $V_i(q)=\sum_l\binom li b_l$。[同时整除](notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)给出所有充分大的 $p^j\parallel m$、$p\nmid\#E(\mathbf F_q)$ 中原通常主部无限者的乘积整除 $V_2,V_3$ 及其共轭，适用于普通和超奇异两型。[适配的正密度导子](notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)上二阶矩在模 $p^j$ 的赋值恰为原群总长度截至 $j$。
