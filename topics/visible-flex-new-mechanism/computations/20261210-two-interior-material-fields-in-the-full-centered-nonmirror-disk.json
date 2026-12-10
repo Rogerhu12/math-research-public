@@ -1,0 +1,106 @@
+{
+  "sources": [
+    {
+      "id": 16440940009,
+      "zip": "5943476c1ce2e49f0764bf44cd11e6095512c4f4c8ef1c3a512ef3f826d1e616",
+      "input": "port/actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz",
+      "sha": "f06e13236e5bd92c4c74f7c2b10284f8deb64bbb8f2b7740514ad8c1173daaaf"
+    },
+    {
+      "id": 16442580997,
+      "zip": "8a60441c5d066171c1df14b13c42947e809cdedd21f0a175fbe5c21c4c81fdf7",
+      "input": "warm/nonsymmetric-physical-2.npz",
+      "sha": "c8645b47b7984cda066b9af45913de7533ba8e695bfe00f79b2f66d996892736"
+    }
+  ],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_periodic_nonmirror_disk_in_actual_material_with_a_free_spatial_pole_and_signed_jacobi_law.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_release_the_signed_radial_density_of_the_full_disk_using_the_018_true_rim_and_all_preserved_layers.py"
+  ],
+  "order": 20,
+  "pole": [
+    0,
+    0,
+    1.26,
+    0,
+    0,
+    0,
+    2.4,
+    0,
+    4.8,
+    2.12
+  ],
+  "nodes": 131072,
+  "R": 0.2948,
+  "axis": [
+    0.5,
+    1,
+    0.18
+  ],
+  "radius_target": 1.464,
+  "soft_focus": 0.006,
+  "slack": 0.025,
+  "rates": 18,
+  "multiple": 1,
+  "interior": [
+    0.775,
+    0.86178,
+    0.89675,
+    0.97434,
+    0.99149,
+    0.99696
+  ],
+  "ys": [
+    0.86174564,
+    0.99148284,
+    0.9981,
+    0.9995,
+    0.9999
+  ],
+  "angles": [
+    0.27654797,
+    3.20438999,
+    5.99829631,
+    5.69456812,
+    0.0014381
+  ],
+  "schedule": [
+    {
+      "gate": [
+        3.1,
+        0,
+        1.5,
+        16
+      ],
+      "limit": 0.068,
+      "boost": 2.7,
+      "off": [
+        0.213,
+        0.701
+      ],
+      "steps": 35,
+      "eta": 0.00045,
+      "rate_price": 0.0014,
+      "na": 256
+    },
+    {
+      "gate": [
+        5.6,
+        0,
+        2,
+        23
+      ],
+      "limit": 0.051,
+      "boost": 3.4,
+      "off": [
+        0.155,
+        0.44,
+        0.851
+      ],
+      "steps": 50,
+      "eta": 0.00017,
+      "rate_price": 0.0005,
+      "na": 256
+    }
+  ]
+}
