@@ -1,0 +1,414 @@
+name: Larger antipodal uniformization audits on the selected whole mirror spheres
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-mirror-uniformization.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Uniformization audit ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["41", "73"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 84e918d922c1ad5538cb052b324fb9c69792711f
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover both original modules and the exact selected physical return
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/cartesian-audit"
+          cd "$RUNNER_TEMP/cartesian-audit"
+          git -C "$RUNNER_TEMP/actual-repo" show origin/main:topics/visible-flex-larger-amplitude/scripts/r1578/mirror.py > mirror.py
+          git -C "$RUNNER_TEMP/actual-repo" show origin/main:topics/visible-flex-larger-amplitude/scripts/r1578/changed.py > changed.py
+          test "$(git hash-object mirror.py)" = ad975a9be449981728bc1f78643f14ba497b07b8
+          test "$(git hash-object changed.py)" = a960e9a67c559b771527e7241b47a5b30c06c7cd
+          if test "$SCIENCE_INPUT" = 41; then ident=16392810236; digest=2ca14fe35fe1c5f4a04bd4ddaadf4328471b942242d25de4cec2738d709cad70; else ident=16391820809; digest=580f9bdcd0d3174fc7f34169838b7f683ab929c6c09af7bc0a33dab8f8a62ce2; fi
+          gh api "repos/Rogerhu12/math-research-public/actions/artifacts/$ident/zip" > "$SCIENCE_INPUT.zip"
+          echo "$digest  $SCIENCE_INPUT.zip" | sha256sum -c -
+          cat > cartesian.py <<'FROZEN_CARTESIAN'
+          """Cartesian development of the two already fitted mirror words, with a
+          regular polar projection, a fixed interpolation clock, and independent Gram
+          audits. The frozen scalar coefficients and each parent's metric are read only.
+          """
+          import os,json,zipfile
+          import numpy as np
+          from pathlib import Path
+          from scipy.linalg import lstsq
+          from scipy.spatial.transform import Rotation
+          from changed import word
+          from mirror import radial,PI
+          
+          def getparent(seed):
+              with zipfile.ZipFile(seed+".zip") as f:
+                  raw=f.read(next(z for z in f.namelist() if z.endswith("changed-return.json")))
+              obj=json.loads(raw);selected=obj["selected"]
+              return np.r_[selected["coeff"],selected["H"]],obj["stages"]
+          
+          def basis(u,k,j,constrained=False):
+              f,df,ddf=radial(u,k,j)
+              if constrained and k==2:
+                  x=np.sin(u);t=np.cos(u)
+                  return f*x*x,df*x*x+2*x*t*f,ddf*x*x+4*x*t*df+2*(t*t-x*x)*f
+              return f,df,ddf
+          def data(curves,u,q,t,w,positive_extension=False):
+              r,z,h=curves
+              R=r(u);Z=z(u);ru=r(u,1);zu=z(u,1)
+              ruu=r(u,2);zuu=z(u,2)
+              ht=np.cos(2*q)[None,:];st=np.sin(2*q)[None,:]
+              hs=[t*h(u)[:,None]*ht,t*h(u,1)[:,None]*ht,-2*t*h(u)[:,None]*st,
+                  t*h(u,2)[:,None]*ht,-2*t*h(u,1)[:,None]*st]
+              for idx,c in enumerate(w):
+                  k=2*(idx//16);j=idx%16
+                  a,b,d=basis(u,k,j,True)
+                  co=np.cos(k*q)[None,:];sn=np.sin(k*q)[None,:]
+                  vals=[a[:,None]*co,b[:,None]*co,-k*a[:,None]*sn,d[:,None]*co,-k*b[:,None]*sn]
+                  for n,v in enumerate(vals):hs[n]+=c*v
+              phi=(R*R+Z*Z)[:,None]/2+hs[0]
+              squared=2*phi
+              if np.min(squared)<=0 and not positive_extension:raise ValueError("nonpositive radius")
+              pu=(R*ru+Z*zu)[:,None]+hs[1];pq=hs[2]
+              if positive_extension:
+                  low=squared<.01
+                  k=squared[low]/.01-1
+                  den=1-k+k*k
+                  mult=(1-2*k)/den**2
+                  squared[low]=.01/den
+                  pu[low]*=mult;pq[low]*=mult
+              rho=np.sqrt(squared)
+              puu=(ru**2+zu**2+R*ruu+Z*zuu)[:,None]+hs[3]
+              U=pu/rho;Q=pq/rho;UU=(puu-U*U)/rho;UQ=(hs[4]-U*Q)/rho
+              return R,Z,ru,zu,ruu,zuu,rho,U,Q,UU,UQ
+          
+          def connection(curves,u,q,t,w):
+              R,Z,ru,zu,ruu,zuu,r,U,Q,UU,UQ=data(curves,u,q,t,w)
+              v2=(ru**2+zu**2)[:,None];V=v2/r**2
+              a=(v2-U**2)/r**2;b=-U*Q/r**2;c=(R[:,None]**2-Q**2)/r**2
+              det=a*c-b**2
+              if min(np.min(a),np.min(c),np.min(det))<=0:raise ValueError("nonpositive developed metric")
+              a_u=(2*(ru*ruu+zu*zuu)[:,None]-2*U*UU)/r**2-2*a*U/r
+              a_q=-2*U*UQ/r**2-2*a*Q/r
+              b_u=-(UU*Q+U*UQ)/r**2-2*b*U/r
+              aa=np.sqrt(a);cc=np.sqrt(det/a)
+              omega=(a*(2*b_u-a_q)-b*a_u)*cc/(2*det*aa)
+              return aa,omega,np.sqrt(c)
+          
+          def develop(curves,t,w,nr,nq):
+              u=np.linspace(0,PI/2,nr+1);q=2*PI*np.arange(nq)/nq
+              center=(u[1:]+u[:-1])/2
+              a,om,_=connection(curves,center,q,t,w)
+              _,_,L=connection(curves,u[:1],q,t,w)
+              speed=L[0];mean=np.mean(speed)
+              coeff=np.fft.rfft(speed-mean);freq=np.arange(len(coeff))
+              coeff[1:]/=1j*freq[1:];coeff[0]=0
+              integ=np.fft.irfft(coeff,n=nq)
+              phase=q+(integ-integ[0])/mean
+              co=np.cos(phase);si=np.sin(phase);z=np.zeros(nq)
+              mat=np.stack((np.stack((co,si,z),axis=-1),np.stack((z,z,z+1),axis=-1),
+                            np.stack((-si,co,z),axis=-1)),axis=-1)
+              cluster=[mat[:,:,0].copy()]
+              step=(PI/2)/nr
+              for aa,o in zip(a,om):
+                  rot=Rotation.from_rotvec(step*np.column_stack((o,z,aa))).as_matrix()
+                  mat=mat@rot;cluster.append(mat[:,:,0].copy())
+              return u,q,np.stack(cluster),float(mean-1)
+          
+          def reference(curves,u,q):
+              r,z=curves[:2]
+              co=np.cos(q)[None,:];si=np.sin(q)[None,:]
+              def cart(R,Z):
+                  return np.stack((R[:,None]*co,R[:,None]*si,np.broadcast_to(Z[:,None],(len(u),len(q)))),axis=-1)
+              x=cart(r(u),z(u));xu=cart(r(u,1),z(u,1));xq=cart(r(u),0*z(u))
+              xq=np.stack((-xq[:,:,1],xq[:,:,0],0*xq[:,:,2]),axis=-1)
+              rho=np.linalg.norm(x,axis=-1)
+              n=x/rho[:,:,None]
+              def deriv(d):return (d-n*np.sum(d*n,axis=-1)[:,:,None])/rho[:,:,None]
+              return x,n,deriv(xu),deriv(xq)
+          
+          def radial_rows(u,k,vertical,degree):
+              b=np.array([basis(u,k,j)[:2] for j in range(degree+1)])
+              a,da=b[:,0,:].T,b[:,1,:].T
+              if vertical:
+                  return a*np.sin(u)[:,None],da*np.sin(u)[:,None]+a*np.cos(u)[:,None]
+              return a,da
+          
+          def project(u,q,delta,K,deg):
+              spec=np.fft.rfft(delta,axis=1)/len(q)
+              sol=[]
+              for d in range(3):
+                  for k in range(0 if d==2 else 1,K+1,2):
+                      a,_=radial_rows(u,k,d==2,deg)
+                      amp=(1 if k==0 else 2)*(-1 if d==1 else 1)
+                      # rfft of the sine row has negative imaginary part.
+                      row=(spec[:,k,d].imag if d==1 else spec[:,k,d].real)*amp
+                      sol.append((d,k,lstsq(a,row,cond=1e-12)[0]))
+              return sol
+          
+          def position(curves,u,q,t,w,sol):
+              x,n,nu,nq=reference(curves,u,q)
+              delta=np.zeros_like(n);du=delta.copy();dq=delta.copy()
+              for d,k,v in sol:
+                  a,da=radial_rows(u,k,d==2,len(v)-1)
+                  if d==1:trig=np.sin(k*q);trigd=k*np.cos(k*q)
+                  else:trig=np.cos(k*q);trigd=-k*np.sin(k*q)
+                  delta[:,:,d]+=(a@v)[:,None]*trig
+                  du[:,:,d]+=(da@v)[:,None]*trig
+                  dq[:,:,d]+=(a@v)[:,None]*trigd
+              # Inverse stereographic coordinates on each original unit tangent plane.
+              # The published position has no possible normalization zero.
+              sig=np.sum(delta*n,axis=-1)[:,:,None]
+              V=delta-sig*n
+              norm=1+np.sum(V*V,axis=-1)
+              num=(2-norm)[:,:,None]*n+2*V
+              N=num/norm[:,:,None]
+              def unitd(nd,dd):
+                  ds=np.sum(dd*n+delta*nd,axis=-1)[:,:,None]
+                  vd=dd-ds*n-sig*nd
+                  kd=2*np.sum(V*vd,axis=-1)[:,:,None]
+                  return ((2-norm)[:,:,None]*nd+2*vd-kd*(n+N))/norm[:,:,None]
+              R,Z,ru,zu,ruu,zuu,r,U,Q,UU,UQ=data(curves,u,q,t,w,True)
+              F=r[:,:,None]*N
+              Fu=U[:,:,None]*N+r[:,:,None]*unitd(nu,du)
+              Fq=Q[:,:,None]*N+r[:,:,None]*unitd(nq,dq)
+              v=np.hypot(ru,zu)[:,None]
+              err=[np.sum(Fu**2,axis=-1)/v**2-1,np.sum(Fu*Fq,axis=-1)/(v*R[:,None]),
+                   np.sum(Fq**2,axis=-1)/R[:,None]**2-1]
+              physical=[float(np.max(abs(E))) for E in err]
+              # Mirroring and the half-turn make each point orbit centered, hence this
+              # is a lower bound from actual marked positions alone on the sampled body.
+              material=float(np.max(abs(r-np.linalg.norm(x,axis=-1))))
+              volume=(4*PI/3)*np.trapezoid(np.mean(np.sum(F*np.cross(Fq,Fu),axis=-1),axis=1),u)
+              return dict(gram=physical,minStereoDenominator=float(norm.min()),
+                          materialOrbitLower=material,volumeIntegral=float(volume),minSquaredRadius=float((r*r).min()),
+                          maxAngularCorrection=float(np.max(np.linalg.norm(delta,axis=-1))))
+          
+          def main():
+              seed=os.environ["SCIENCE_INPUT"]
+              params,stages=getparent(seed)
+              curves,geom=word(params,16385)
+              nr,nq,K,deg=160,96,19,19
+              nz=len(stages[0]["coeff"]);zero=np.zeros(nz)
+              u,q,base,_=develop(curves,0.,zero,nr,nq)
+              states=[(0.,zero,project(u,q,0*base,K,deg))]
+              record=dict(seed=seed,geometry=geom,angular=K,radial=deg,stages=[],clock=[])
+              def save():Path("cartesian.json").write_text(json.dumps(record,allow_nan=False)+"\n")
+              for e in stages:
+                  t=e["t"];w=np.array(e["coeff"])
+                  try:uu,qq,n,hol=develop(curves,t,w,nr,nq)
+                  except ValueError as error:
+                      record["stages"].append(dict(t=t,guard=str(error)));save();continue
+                  ref=reference(curves,u,q)[1]
+                  target=ref+n-base
+                  target/=np.linalg.norm(target,axis=-1)[:,:,None]
+                  dot=np.sum(target*ref,axis=-1)[:,:,None]
+                  if np.min(1+dot)<1e-6:
+                      record["stages"].append(dict(t=t,guard="stereographic antipode"));save();continue
+                  sol=project(u,q,(target-dot*ref)/(1+dot),K,deg)
+                  pole=n[-1]
+                  record["stages"].append(dict(t=t,waistRelativeHolonomy=hol,
+                    developedPoleSpread=float(np.max(np.linalg.norm(pole-np.mean(pole,axis=0),axis=-1))),
+                    coeff=[v.tolist() for d,k,v in sol]))
+                  states.append((t,w,sol));save()
+              for i,(left,right) in enumerate(zip(states,states[1:])):
+                  t0,w0,v0=left;t1,w1,v1=right
+                  for lam in (0.,.15,.4,.67,.88,1.):
+                      blend=lam**3*(10-15*lam+6*lam**2)
+                      t=(1-blend)*t0+blend*t1
+                      w=(1-blend)*w0+blend*w1
+                      sol=[(d,k,(1-blend)*va+blend*vb) for (d,k,va),(_,_,vb) in zip(v0,v1)]
+                      aud=[]
+                      for nn,mm,shift in [(56,73,.33),(103,121,.71)]:
+                          uu=np.sort(np.r_[1e-6,PI/2-1.5e-5,(np.arange(nn)+shift)*PI/(2*nn)])
+                          qq=2*PI*(np.arange(mm)+shift)/mm
+                          try:aud.append(position(curves,uu,qq,t,w,sol))
+                          except ValueError as error:aud.append(dict(guard=str(error)))
+                      row=dict(interval=[t0,t1],clock=lam,amp=t,audits=aud)
+                      record["clock"].append(row);save()
+                      if lam in (.4,1.):print("CARTESIAN_CLOCK",seed,json.dumps(row),flush=True)
+          if __name__=="__main__":main()
+          FROZEN_CARTESIAN
+          test "$(git hash-object cartesian.py)" = "$ORIGINAL_BUNDLE"
+          sha256sum cartesian.py
+          cat > uniform.py <<'FROZEN_UNIFORM'
+          """Whole-sphere curvature correction in the antipodally even gauge.
+          Every candidate uses its parent's physical meridian, scalar coefficients and
+          amplitude. No shape, phase, original relative Gram or source is refitted.
+          """
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import solve
+          from changed import word
+          from cartesian import getparent,basis
+          from mirror import radial,PI
+          
+          def qjet(curves,u,q,t,w):
+              x=curves[2]
+              cs=np.cos(2*q)[None,:];sn=np.sin(2*q)[None,:]
+              h=np.stack((t*x(u)[:,None]*cs,t*x(u,1)[:,None]*cs,-2*t*x(u)[:,None]*sn,
+                          t*x(u,2)[:,None]*cs,-2*t*x(u,1)[:,None]*sn,-4*t*x(u)[:,None]*cs))
+              for i,v in enumerate(w):
+                  k=2*(i//16)
+                  a,b,d=basis(u,k,i%16,True);cs=np.cos(k*q)[None,:];sn=np.sin(k*q)[None,:]
+                  h+=v*np.stack((a[:,None]*cs,b[:,None]*cs,-k*a[:,None]*sn,d[:,None]*cs,
+                                 -k*b[:,None]*sn,-k*k*a[:,None]*cs))
+              return h
+          class Quad:
+              def __init__(self,curves,nr,nq,K,deg,shift):
+                  nodes,weights=np.polynomial.legendre.leggauss(nr)
+                  self.u=(nodes+1)*PI/4;self.q=2*PI*(np.arange(nq)+shift)/nq
+                  self.weights=(weights*PI/4)[:,None]*np.full((1,nq),2*PI/nq)
+                  r,z=curves[:2];u=self.u;q=self.q
+                  self.curves=curves
+                  self.r=r(u)[:,None];self.z=z(u)[:,None]
+                  self.ru=r(u,1)[:,None];self.zu=z(u,1)[:,None]
+                  self.ruu=r(u,2)[:,None];self.zuu=z(u,2)[:,None]
+                  R=self.r;Z=self.z;Ru=self.ru;Zu=self.zu
+                  rr=R*R+Z*Z
+                  lam=np.arctan2(Z,R)
+                  lu=(R*Zu-Z*Ru)/rr
+                  luu=(R*self.zuu-Z*self.ruu-2*lu*(R*Ru+Z*Zu))/rr
+                  self.B=[]
+                  for k in range(0,K+1,2):
+                      cs=np.cos(k*q)[None,:];sn=np.sin(k*q)[None,:]
+                      for j in range(deg+1):
+                          f,df,ddf=radial(lam[:,0],k,j)
+                          A=f[:,None];U=df[:,None]*lu
+                          UU=ddf[:,None]*lu**2+df[:,None]*luu
+                          self.B.append(np.stack((A*cs,U*cs,-k*A*sn,UU*cs,-k*U*sn,-k*k*A*cs)))
+                  self.B=np.stack(self.B,axis=-1)
+                  self.n=self.B.shape[-1]
+              def metric(self,t,w):
+                  h,hu,hq,huu,huq,hqq=qjet(self.curves,self.u,self.q,t,w)
+                  r,z,ru,zu,ruu,zuu=self.r,self.z,self.ru,self.zu,self.ruu,self.zuu
+                  v2=ru**2+zu**2;v=np.sqrt(v2);vu=(ru*ruu+zu*zuu)/v
+                  P0=(r*zu-z*ru)/v; phi0u=r*ru+z*zu
+                  c=zu/v; theta=(ru*zuu-zu*ruu)/v**3;kg=c*theta/r
+                  hss=(huu-hu*vu/v)/v2
+                  hbb=hqq/r**2+ru*hu/(r*v2);hbs=(huq-ru*hq/r)/(v*r)
+                  residual=-P0*((c/r)*hss+theta*hbb)+2*kg*(phi0u*hu/v2-h)
+                  residual+=hss*hbb-hbs**2+kg*(hu**2/v2+hq**2/r**2)
+                  rs=r*r+z*z+2*h;rho=np.sqrt(np.maximum(0.,rs))
+                  if np.min(rho)<=0:raise ValueError("nonpositive radius")
+                  U=(phi0u+hu)/rho;Q=hq/rho
+                  UU=(v2+r*ruu+z*zuu+huu-U**2)/rho
+                  UQ=(huq-U*Q)/rho;QQ=(hqq-Q**2)/rho
+                  P2=rs*(1-U**2/v2-Q**2/r**2)
+                  if P2.min()<=0:raise ValueError("nonpositive support")
+                  self.K=1-rs**2/P2**2*residual
+                  a=(v2-U**2)/rs;b=-U*Q/rs;d=(r**2-Q**2)/rs
+                  au=(2*v*vu-2*U*UU)/rs-2*a*U/rho
+                  aq=-2*U*UQ/rs-2*a*Q/rho
+                  bu=-(UU*Q+U*UQ)/rs-2*b*U/rho
+                  bq=-(UQ*Q+U*QQ)/rs-2*b*Q/rho
+                  du=(2*r*ru-2*Q*UQ)/rs-2*d*U/rho
+                  dq=-2*Q*QQ/rs-2*d*Q/rho
+                  D=a*d-b*b;J=np.sqrt(D)
+                  Du=au*d+a*du-2*b*bu;Dq=aq*d+a*dq-2*b*bq
+                  self.da=self.weights*J
+                  self.inv=(d/D,-b/D,a/D)
+                  self.drift=((du-bq-(d*Du-b*Dq)/(2*D))/D,
+                              (aq-bu-(a*Dq-b*Du)/(2*D))/D)
+                  # k0 in this material u coordinate is the exact radial development.
+                  A0=(P0*v/(r*r+z*z))**2;D0=r*r/(r*r+z*z)
+                  tr=a/A0+d/D0;det=D/(A0*D0)
+                  diff=np.sqrt(np.maximum(0,tr*tr-4*det))
+                  self.lo=2*det/(tr+diff);self.hi=(tr+diff)/2
+              def bases(self):
+                  return [x.reshape(-1,self.n) for x in self.B]
+              def fit(self,start):
+                  f,fu,fq,*_=self.bases()
+                  w=self.da.ravel()
+                  aa,bb,dd=self.inv
+                  A=fu.T@((w*aa.ravel())[:,None]*fu+(w*bb.ravel())[:,None]*fq)
+                  A+=fq.T@((w*bb.ravel())[:,None]*fu+(w*dd.ravel())[:,None]*fq)
+                  c=start.copy()
+                  for i in range(14):
+                      v=f@c;e=np.exp(np.clip(2*v,-80,80))
+                      error=f.T@(w*(e-self.K.ravel()))-A@c
+                      if max(abs(error))<2e-13:break
+                      D=f.T@((2*w*e)[:,None]*f)-A
+                      step=np.linalg.lstsq(D,error,rcond=5e-13)[0]
+                      old=np.linalg.norm(error)
+                      for scale in (.999,.5,.25,.125,.0625,.03125):
+                          cc=c-scale*step;new=f.T@(w*(np.exp(np.clip(2*f@cc,-80,80))-self.K.ravel()))-A@cc
+                          if np.linalg.norm(new)<old:break
+                      else:break
+                      c=cc
+                  return c,i+1,float(np.linalg.norm(error))
+              def audit(self,c):
+                  f,fu,fq,fuu,fuq,fqq=(v@c for v in self.B)
+                  a,b,d=self.inv;g,h=self.drift
+                  lap=a*fuu+2*b*fuq+d*fqq+g*fu+h*fq
+                  newK=np.exp(-2*f)*(self.K-lap);fact=np.exp(2*f)
+                  aa=float(np.min(fact*self.lo));bb=float(np.max(fact*self.hi))
+                  eps=float(np.max(abs(newK-1)));lam=6*np.sqrt(aa/bb)/bb
+                  ans=dict(rawK=float(np.max(abs(self.K-1))),normalized=safe(fact-1),
+                            correctedK=eps,a=aa,b=bb,spectralLower=float(lam))
+                  if lam>2 and newK.min()>0:
+                      B=.5+np.exp(.5)-1+np.sqrt(2)*np.exp(.5+bb*PI**2/8)/(lam-2)
+                      if eps<=1/(32*B**2):
+                          ans["conditionalMetricBound"]=float(np.expm1(2*max(abs(f).ravel())+4*B*eps))
+                  return ans
+          def safe(x):return float(np.max(abs(x)))
+          def main():
+              seed=os.environ["SCIENCE_INPUT"]
+              p,original=getparent(seed);curves,geo=word(p,16385)
+              ans=dict(seed=seed,physical=geo,levels=[])
+              for degree,K in ((10,10),(17,16)):
+                  grid=Quad(curves,76,53,K,degree,.25)
+                  audits=[Quad(curves,101,67,K,degree,.17),Quad(curves,127,83,K,degree,.62)]
+                  c=np.zeros(grid.n);rows=[]
+                  ans["levels"].append(dict(degree=degree,K=K,rows=rows))
+                  for s in [dict(t=0.,coeff=np.zeros(len(original[0]["coeff"])))]+original:
+                      try:
+                          for g in [grid]+audits:g.metric(s["t"],s["coeff"])
+                          c,it,err=grid.fit(c)
+                          row=dict(t=s["t"],iterations=it,weakResidual=err,train=grid.audit(c),
+                                   held=[g.audit(c) for g in audits],coeff=c.tolist())
+                      except ValueError as e:row=dict(t=s["t"],guard=str(e))
+                      rows.append(row);Path("uniform.json").write_text(json.dumps(ans,allow_nan=False)+"\n")
+                      print("UNIFORM_STAGE",seed,degree,s["t"],json.dumps(row.get("held",row.get("guard"))),flush=True)
+          if __name__=="__main__":main()
+          FROZEN_UNIFORM
+          test "$(git hash-object uniform.py)" = 682f4e85b2336d7caf930d8a87762d680cb2c7e9
+          sha256sum uniform.py
+          python -m py_compile cartesian.py uniform.py
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u uniform.py
+          wc -c uniform.json
+          sha256sum uniform.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fixed-uniformization-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/cartesian-audit/uniform.*
+          retention-days: 90
+          if-no-files-found: warn
