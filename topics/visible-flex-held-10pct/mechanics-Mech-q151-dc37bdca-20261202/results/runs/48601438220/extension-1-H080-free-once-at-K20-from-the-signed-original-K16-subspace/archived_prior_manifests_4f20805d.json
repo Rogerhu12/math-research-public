@@ -1,0 +1,8 @@
+{
+  "source_commit": "a5b4e9dc53bdcf5d75358da0f6f533a1e26e26d2",
+  "retained_current_manifest": "results/runs/48601438220/extension-1-H080-free-once-at-K20-from-the-signed-original-K16-subspace/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1853,
+  "tracked_directory_before_bytes": 198903504,
+  "registry_sha256": "bb8e786afb9e9fd4ff92b9ccec1a5e7200e4b398e2af6ed19a5a5d3779fbda9f"
+}
