@@ -33,6 +33,8 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
+[赤道全支撑双极大](results/R940-the-horizontal-rolling-support-of-the-actual-chiral-cap-has-two-separated-global-maximizers.md)已严证原14/28物与抬高椭球的单中心法图有跳：3072原胞、5277正证叶0余，真中心横分离>.00109539385，抬高体支撑差<−.18536。仅此法参数退役，凸实体可另补连接面。转全正温内盘紧接真抛物边；高纬窄峰和独立2e7b物各照原证。
+
 ## C exact jet extension
 
 第五球原冻结$g_*=F_0^*e$的真实腰与统一正宽双领全时等距；末腰独立双宏>.637142/.294055，.15材幅仅>.09557。3eda42在.15的1,136,498连续胞证reach≥.20781122、整三Gram≤.159999683。另71→86实物材步后，2个共旋步真改两世界、D₀<2.078544266；再4个正盘极图独网误.026541685/末焦.9798582。原初g*有向K<−2.63539且有正点。180个极片过渡未收；正从该双世界求全有限两锥。新世界全时管与同g仍欠。[完整端态、弧长及全管](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。[Γ20实物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。

@@ -6,6 +6,8 @@
 
 ## 最近结论
 
+- [赤道全支撑双极大](results/R940-the-horizontal-rolling-support-of-the-actual-chiral-cap-has-two-separated-global-maximizers.md)已严证原14/28物与抬高椭球的单中心法图有跳：3072原胞、5277正证叶0余，真中心横分离>.00109539385，抬高体支撑差<−.18536。仅此法参数退役，凸实体可另补连接面。转全正温内盘紧接真抛物边；高纬窄峰和独立2e7b物各照原证。
+
 - [正帽辛生成函数与真实全盘原函数](results/R940-one-spherical-generating-function-integrates-a-positive-chiral-disk-with-a-free-radial-metric-and-all-parabolic-boundary-traces.md)将Gauss面积和连接精确消去，剩一个椭圆标量以及原标架的周期/极点条件。物理生成器10真步仍有极散布.42535、独验三Gram约3053，未得新合格体。
 
 - [完整Gauss域、滚动支撑与三迹实算](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)：真抛物法圈方位导>.125154、低于赤道，任正帽需一重盖北域；3072点全对最小滚半径.34343，.30包偏层采样D2.81908。长g竖直投影面积2.482755在可行窗；16真径规步使三迹Darboux残差RMS .65931→.55375，末形矩阵/正K仍失败。
