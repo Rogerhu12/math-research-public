@@ -251,3 +251,5 @@
 - R940 已证明：[The rolling ball consumes the apparent surplus of the terminal polar area](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)。
 
 - R940 已证明：[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
+
+- R940 已证明：[非零竖移层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)：每层有五个同步有向交点和，需同时负担两截距与轴高，排除跨层抵消。
