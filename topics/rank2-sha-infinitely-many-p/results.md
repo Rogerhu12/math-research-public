@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1787（The exact quadratic common denominator of the cyclotomic inverse in the original Néron jet）**。原六角系数除有限项外全部非零，整条 Néron 展开的圆分逆差分在变化数域中的归一公共分母有精确二次主项。[完整证明](results/R1787-the-exact-quadratic-common-denominator-of-the-cyclotomic-inverse-in-the-original-neron-jet.md)。
+
 - **R1786（Two explicit cusp loops splitting the integral marked period at all large study primes）**。原 CM 乘积在两个实际尖点环上给固定数域的整截面，有限个素数外原周期映射两个坐标均满。非零常数由一条固定 Hecke 值给出。[完整证明](results/R1786-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)。
 
 - **R1785（A level one theta square and one constant term for the original inert pairing）**。原惯性配对等于一级模形式唯一分解中一个常数项的固定倍数。在四分之一长度的固定有理系数阵里，原标记替换最后一列后秩降一恰好等价于配对消失。[完整证明](results/R1785-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md)。
