@@ -371,7 +371,7 @@
         5776
       ],
       "budget": "New original two-waveR1285 full-XYZ periodic8x8basis withfixedg0/fourworldmarks,15x15training,39x41independent,10physicalalphas x12GN xup to45PCG/7backtracking. Allcompleted; nottheoldtenwaveLaurentRun165.",
-      "result": "IndependentGmax.00450441,.00914746,.0194210,.0426079,.0843837,.146760,.234106,.316988,.361539,.395124 atalpha .025,.05,.1,.2,.35,.55,.8,1.05,1.2,arccos4/17. TerminalindependentRMS.18953065. No wholemetric/tube; literalreturnandvenue receiptpending,do notinventnative run."
+      "result": "IndependentGmax.00450441,.00914746,.0194210,.0426079,.0843837,.146760,.234106,.316988,.361539,.395124 atalpha .025,.05,.1,.2,.35,.55,.8,1.05,1.2,arccos4/17. TerminalindependentRMS.18953065. No wholemetric/tube; literal return/venue are now registered in R1535."
     },
     "flat_cuff_graph": {
       "result": "R1531",
@@ -382,6 +382,65 @@
       "sha256": "8544ccc1eb0b2a6e8d9663c86ca19a330396ace813381301ddcb281ef8fc1823",
       "scope": "Pure proof: anygenus subreach planar cuff flat tangent trace gives a single trapped graph,pointwise slope and area budget. Earlier sisterR940 sphere/planar trapping credited;actuala.24/exteriorD>=3.57 usesnewbodytargetr.357,notoldbodyr.358.",
       "science_runs": 0
+    },
+    "R1535": {
+      "proof": [
+        "96a374a1cb4d8bf9eb68881ee110d408d8aed4e4",
+        6551
+      ],
+      "status": "Actual world degrees 4,6,6,6. E<=23e-9 and eta>=1-1e-8 give <.970ppm longitudinal relative error for d<=6; whole candidate and the other two rows remain required.",
+      "publication_run": "48442306491",
+      "original_execution_venue": "V8; published original outputs by copy only",
+      "trials": [
+        {
+          "name": "full_gram_phase",
+          "source": "7ad3dec94e2e026c6d5bea8c0d84b9dc6a7067e2",
+          "source_bytes": 5776,
+          "raw": "daebbc418bbdb632be190b5fb89cd41a5eafe993",
+          "raw_bytes": 1695,
+          "sha256": "c9ec8ea440e3837d4bfea988dd28fde7928ac39fe4776a1869f9853aa8fa7cc6",
+          "cell": "g8:50",
+          "parameters": "8x8 field, 15x15 train, 39x41 audit, 10 alpha x 12 GN x 45 PCG x 7 scales"
+        },
+        {
+          "name": "projected_phase",
+          "source": "0e0cd97962ead2e2d3b5f55d71e9190ad75ade10",
+          "source_bytes": 6691,
+          "raw": "a41886fcbf1bf8475d726cf227c0c9eadc590bbc",
+          "raw_bytes": 2966,
+          "sha256": "15e51a29ff1ecd155d6c0bc197d5b779dcf52ef18e74e87f950e15c5d2be52c7",
+          "cell": "g8:73",
+          "parameters": "8x12 field, Pi1, 15x21/39x53, 10 alpha x 10 GN x 35 PCG x 7 scales"
+        },
+        {
+          "name": "projected_eta",
+          "source": "94a227e87e01e42fb2fc9c018dd18be578021b5c",
+          "source_bytes": 8635,
+          "raw": "8bd0ae87e8f0aa6eb15fed3e713a587e6eac41ab",
+          "raw_bytes": 3172,
+          "sha256": "ffae3e36976903ac3498f18a2b65ba3e1af9b87fa56f44ad491a440543cf5340",
+          "cell": "g8:76",
+          "parameters": "8x12 field, Pi1, terminal alpha*, 512 Bishop cells, 15x21/39x53, 10 eta x 10 GN x 35 PCG x 7 scales"
+        },
+        {
+          "name": "projection12_eta",
+          "source": "488a2d5745233d9f888176ef066165ae526b9cbd",
+          "source_bytes": 9097,
+          "raw": "7a0cb599692ac0e5414954ab5db838cd5428d591",
+          "raw_bytes": 4862,
+          "sha256": "5a2dc305e0ae36a42ec20ee62f7dc0162dee52c164e1760a1e8d3098e07a746f",
+          "cell": "g8:109",
+          "parameters": "8x12 field, Pi12, terminal alpha*, 512 Bishop cells, 15x29/39x53/39x107 audits, 10 eta x 10 GN x 35 PCG x 7 scales"
+        }
+      ],
+      "projection12_terminal": {
+        "audit53_E": 0.18741574919262835,
+        "audit107_E": 0.1874157491926284,
+        "mixed": 0.17512253373112593,
+        "transverse": 0.17929225767729462,
+        "audit107_relative_gram": 0.9333720577652448
+      },
+      "scientific_reruns": 0
     }
   },
   "operations": {
