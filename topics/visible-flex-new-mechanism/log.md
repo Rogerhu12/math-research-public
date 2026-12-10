@@ -604,3 +604,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
 - A [平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
 - A [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
+
+- A 在 .github/workflows/ 增加 charge-both-real-lids-of-the-common-three-degree-mouth.yml、common-physical-inclination-and-both-signed-disks.yml，用于在同一物径约束下实解空间腰的共同倾斜及上、下两盘。
