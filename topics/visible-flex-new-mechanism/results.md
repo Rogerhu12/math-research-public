@@ -51,3 +51,5 @@
 - [Eight full-material-metric and nonlocal-energy physical steps](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md). Run 48475047335 retains actual defda36f; independent full Gram peak .20680110, twelve-mode energy [.96094815,1.04077128], located focal ratio .99494832. Its continuous tube and common-g family remain open.
 
 - [Positive charts on the same five-disk family](results/R940-an-isolated-worst-metric-contact-on-a-closed-physical-family-can-be-lowered-by-an-image-preserving-material-chart.md). Run 48479082263 retains the identity. All twelve sampled peak corrections raised the fixed-product maximum.
+
+- [真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。

@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。
+
 [零矩高帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：13b40d31增高后上帽滚动半径>.29996533，与独立低帽的合集径<2.859981551；细网12模[.874026,1.145894]，全Gram[.588883,1.846689]。短负带真生已证；三长度×三角网的长延拓未收敛。平极盘可替代长柱座，仍须全闭同一g载体、同相标移和全管。
 
 [真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，其自身全正帽滚动半径>.2999958552，点球半径<1.409475032，P余>4.5199985e−6；负腰/径g待付。原口5249点边谱[.71314,1.40278]仅P1。
