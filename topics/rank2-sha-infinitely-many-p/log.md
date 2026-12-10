@@ -3,3 +3,5 @@
 [截至 R1566 首层正规基补证的完整日志](log/log-through-r1566-normal-basis-20261210-0204.md) 保留全部先前条目与更早归档链；旧相对路径仍以课题根目录为基准。
 
 2026-12-10 02:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜登记195在首条补证成功后因当前日志99750字节而触发100KB上限；已逐字归档旧页，再继续余下完整源稿登记。Actions run48453519033/job148835467933实际02:04:26 UTC pull至d26ebe8e1ccb6c15033759a9706c37a82b4788cb并推送正规基补证9da43c9c5511d11e51ab2617937084c1b877d108；02:04:28 UTC再pull至该提交，两README差异为空。失败仅在本次新增日志的文件大小检查，不把未推送条目当已登记。
+
+2026-12-10 02:08:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The genuine unary square, its first Mellin derivative, and the full compact projection。完整旧匹配使原S为同一U225的纯张量，真二维测度是同一有界一元测度的张量平方。其一导非零与原usual有限等价；norm13/19的完整紧平均只给同一两因子的有限群环倍，不能以raw非零或第二槽角色数排除共同零。完整源稿已逐字收录正式证明。
