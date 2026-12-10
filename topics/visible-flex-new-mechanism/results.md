@@ -92,3 +92,5 @@
 - [f349圆初态不能借604的自移宏标](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)：在1ppm及要求厚度下一个共同对齐使整个柱和两硬带位移<.8123，而.3D₀>.81485；外帽未排。用非圆自移则其自体D₀与管另付。
 
 - [两张真实等轴长帽的全角经长与十二边能](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)（48502343873）。
+
+- [真实水平步9与完整高度方程](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。51时固定114谱 $.03679266$；[48500795542的环步](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)在已记终点出现焦 $1.001608$，保原系数按新足重价。

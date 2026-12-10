@@ -39,7 +39,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 ## C exact jet extension
 
-第五球固定114真初 $g_*$；全径向有向真 $2.05084207789<D_0<2.06212707232$，可用 $r=.206213$。全宏中央柱+两窄领已封管、三Gram $<1.934·10^{-16}$，终腰两宏 $>.637142/.302031$；外帽欠。48490583348一真物修至 $.1635$、谱 $.03707914$；48497808121新腰实物时 $.1785$、轴宏参 $.17058$、谱 $.061326$，下刻焦 $1.000122$。另48495139301的16载荷乘 $.4$ 真改唯一初物，至 $.1635$ 谱 $.0351771$/焦 $.998663$、新 $D_0<2.065545$。旧 $2.15124$ 短弦积分 $.794447$。 [全物与回执](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)；[竖图真实三Gram/双焦](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
+第五球固定114真初 $g_*$，有向 $2.05084207789<D_0<2.06212707232$、$r=.206213$。全宏柱+两窄领已封管，三Gram $<1.934·10^{-16}$，终腰双宏 $>.637142/.302031$，外帽欠。48497991543在 $.1635$ 的实际水平步9，51时×5670站谱 $.03679266$、焦 $.995188$。48500795542的三环步至轴参 $.171090312$，同刻新足焦 $1.001608$，终点几何撤回，按保存各帧和新足截回。另 $.4$×16共同初物改为唯一新 $g_0$，独立可行至轴参 $.1653$、谱 $.04082066$、真 $D_0<2.065545$。[整帽/宏腰](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)，[独谱与等高圈Darboux缺陷](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
