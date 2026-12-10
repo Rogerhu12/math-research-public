@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants**（已证明）：[完整证明](results/R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md)。p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为二赋值奇偶。实际二扭除两种野型外自带另一 Selmer 类。带号投影已触发且正号时，必有奇宽真极或 ≥p²+4 的正奇 1728 接触。
+
 - **R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms**（已证明）：[完整证明](results/R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms.md)。同一图商曲面的几何主极化精确为 (p−(−1/p))/4 个，遍历判别式 −16p² 的非平方类模反演。Weil 限制给同一有理四维簇等量不同主极化；另有 (p−1)/2 个在 K 同构、整 Tate 模全同的有理曲面。
 
 - **R2119-all-attained-fields-outside-the-actual-ternary-rotation-at-a-rational-cube**（已证明）：[完整证明](results/R2119-all-attained-fields-outside-the-actual-ternary-rotation-at-a-rational-cube.md)。J 为有理立方时，三挠旋转域 L 以外任意多个实际商域的全部层积 P 满足 V≫P^{2−ε}。若 L 不在所选商域合成域内则 V≫P^{4−ε}。二面体特征改由固定域 Q(√−3) 诱导。
