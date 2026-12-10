@@ -37,7 +37,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 ## C exact jet extension
 
-第五球固定114真初 $g_*$，$D_0<2.083491$。全宏中央柱和两窄领互管 $r=.20835$、三Gram $<1.934·10^{-16}$、终腰两宏 $>.637142/.291349$；外帽/跨足待齐。真实曲率旧峰 $1.0026653$ 经两Hessian修到 $.997764$。112列后细搜 $.16275$ 真焦 $1.003488$；48490583348一新物修至 $.1635$、谱 $.03707914$，下个 $.16375$ 径结焦 $1.000715$。依据该末物续真腰和共初g。旧普通比 $2.15124$ 的 $1.62·10^{-8}$ 实弦以二导积分重价 $.7944461$，同相全表 $.9891932$。 [全物参数与回执](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
+第五球固定114真初 $g_*$；全径向有向真 $2.05084207789<D_0<2.06212707232$，可用 $r=.206213$。全宏中央柱+两窄领已封管、三Gram $<1.934·10^{-16}$，终腰两宏 $>.637142/.302031$；外帽欠。48490583348一真物修至 $.1635$、谱 $.03707914$；48492080820新腰轴到 $.16390909$。另16真共初改变独谱 $.03813→.03346$ 仍焦越，保存场接续。旧 $2.15124$ 短弦积分 $.794447$。 [全物与回执](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)；[竖图真实三Gram/双焦](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
