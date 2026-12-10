@@ -57,3 +57,6 @@
 - [Whole-field quaternion rotation on the accepted ruled quarter](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md). Run 48478236802 reduces the same six-section peak .43084304 to .42946034. The fixed-target marked harmonic maximum is unchanged; the stored paths supply the missing physical checks.
 
 - [Joint physical and material response for the metric induced by the incoming first surface](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md). The positive registration preserves signed endpoint labels, and the physical source controls two marked harmonics and area together with the fixed tensor contacts.
+
+- The selected world 11 reduces the fixed-product and marked-period peaks and supplies the frozen initial metric for a joint material and physical step. [Full result](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)
+- Five saved rotations of the ruled quarter meet the same zero-time focal contact with their original initial diameter cap. [Full result](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)

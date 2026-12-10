@@ -56,6 +56,41 @@ def lower_stretch(c, hw, prepared, raw_derivative, sf):
     return (I(sf)*I(np.maximum(0.,area.l))/I(np.maximum(frob.h,1e-90))).l
 
 
+def uniform_shear_bound(prepared):
+    layers, anchors, radius, _ = prepared
+    separated = True
+    for i, a in enumerate(anchors):
+        for z in anchors[:i]:
+            center = wrapped(I(np.array([a])), z)
+            if not (center[:,0].sq()+center[:,1].sq()).l[0] > (I(2)*radius).sq().h:
+                separated = False
+    eta = arb(1)
+    for axis,S,_,A in layers:
+        penalty = arb(0)
+        if A is not None:
+            vals=[arb(float(h)) for h in A.mag().reshape(-1)]
+            penalty=2*(max(vals) if separated else sum(vals))/arb(float(radius))
+        p=(1+arb(float(S.first[axis].l.min()))-penalty).lower()
+        b=(arb(float(S.first[1-axis].mag().max()))+penalty).upper()
+        if not p>0:return 0.
+        # The norm of the inverse is monotone in decreasing p and in |b|.
+        eta*=2*p/(((p+1)**2+b**2).sqrt()+((p-1)**2+b**2).sqrt())
+    return float(np.nextafter(float(eta.lower()),-np.inf))
+
+
+def uniform_raw_bound(prepared, raw_derivative, sf):
+    N=128
+    eta=uniform_shear_bound(prepared)
+    if eta<=0:return dict(shear_lower=eta,raw_times_shear_lower=0.,N=0)
+    coord=(np.indices((N,N),dtype=np.int64).reshape(2,-1).T+.5)/N
+    direct=([],np.zeros((0,2)),1.,np.zeros(2))
+    sep=np.nextafter(float((arb(eta)*arb(sf)).lower()),-np.inf)
+    lower=np.inf
+    for q in np.array_split(coord,32):
+        got=lower_stretch(I(q), I(np.full(q.shape,.5/N)),direct,raw_derivative,sep)
+        lower=min(lower,float(np.min(got)))
+    return dict(shear_lower=eta,raw_times_shear_lower=lower,N=N)
+
 def verify_box(center, halfwidth, required, prepared, raw_derivative, sf, circle):
     # Every cell for which the interval test fails is retained, including cells at the periodic seam.
     x=np.array([[0,0]],dtype=np.int64); visits=leaves=0; worst=None; levels=[]
@@ -115,16 +150,20 @@ def main():
     s0=arb(B.proof['physical_s0'][0]).lower()
     if not bn*R<1 or not arb(base['true_initial_raw_diameter_lower'])*s0>arb(5)/2:raise ArithmeticError('pole or certified-base radius')
     sf=np.nextafter(float((s0/(1+bn*R)**2).lower()),-np.inf)
-    pays={}
+    pays={};uniform=uniform_raw_bound(prepared,deriv,sf);floor=uniform['raw_times_shear_lower']
+    def prove(region,center,hw,required,circle):
+        if floor>required:
+            pays[region]=dict(visits=0,leaves=0,open=0,uniform_lower=floor,required_upper=required)
+        else:pays[region]=verify_box(center,hw,required,prepared,deriv,sf,circle)
     def bound(x):return float(np.nextafter(float((4*x/3).upper()),np.inf))
-    if fourier.any():pays['entire_initial_torus']=verify_box(np.array([.5,.5]),.5,bound(add),prepared,deriv,sf,False)
+    if fourier.any():prove('entire_initial_torus',np.array([.5,.5]),.5,bound(add),False)
     for i,patch in enumerate(B.patches):
-        pays[str(i)]=verify_box(patch.center,patch.ell,bound(derivative_budget(c[i])+add),prepared,deriv,sf,True)
+        prove(str(i),patch.center,patch.ell,bound(derivative_budget(c[i])+add),True)
     open_cells=sum(row['open'] for row in pays.values())
     rec=dict(raw_parent=digest(B.K),mixed=mixed['selected_states'],broad=idx,physical_scale_lower=sf,
              displacement_upper=str(maximum),added_Fourier_derivative_upper=str(add),disk_bounds=[str(derivative_budget(v)) for v in c],
              registered_chart_steps=len(layers),source_initial_reach_lower='1/4',relative_differential_upper='3/4',
-             per_support=pays,unresolved=open_cells,globally_immersed_and_embedded_initial_surface=(open_cells==0))
+             per_support=pays,uniform_conorm=uniform,unresolved=open_cells,globally_immersed_and_embedded_initial_surface=(open_cells==0))
     report(o,'directed_regularity_of_the_true_single_initial_metric_after_all_selected_mixed_and_global_world_changes.json',rec)
     print('directed true first metric comparison',rec,flush=True)
 

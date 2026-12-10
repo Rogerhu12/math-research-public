@@ -46,6 +46,8 @@
 
 ## D cap　Bour闭环的全局共同度量
 
+[实际新世界11及冻结初相度量](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。48478340663严格区分较小原乘积峰、标记H跨度和抽样几何，三项均进，完整新管尚待。更大世界13虽把峰降到.33935366，零时按保守D上界焦超.00043842，优先用同一傅里叶场的有向直径定价。[另一实际直纹1/4](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)的输入与四条旋转都在零时同一足以D上界超.000060856，原小网门不足。按原母的严格初径重价后再决定其继续范围。
+
 [真实初相固定度量和世界、正材料图联动](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。原17⁵混合769时固定乘积峰.34329859，十二正图在小网已全拒。另一直纹1/4的全旋转在同810时×12412足以真正固定六截面靶.43084304→.42946034，距该靶的标记H最大值不变，原跨相H增.00008982；48484101289仅补缺失的实际几何。新世界的连续厚度须按同一对象支付。
 
 [满步连续管](results/R940-a-four-parameter-area-differential-and-an-adaptive-initial-diameter-bound-close-the-entire-period-informed-torus-tube.md)。48470990561对原满步首段2050039余叶收31873矩形，755600次零余，连此前71995830远对全过，整332段法管及同物双宏成立；328/0仍迫任同伦注册ε>.06892295022。
