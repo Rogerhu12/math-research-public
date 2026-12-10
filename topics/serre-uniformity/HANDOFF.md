@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f43a7245446e1ad7c814c5b598ce71deb436b32b。
+最近读过 README 的提交：0f2003c7f97374ce0fca05aad3d2be8838c266bd。
 
 ## 近期已证明
+
+- **R2119-full-height-from-bounded-multiplicity-at-any-single-actual-eisenstein-angle**（已证明）：[完整证明](results/R2119-full-height-from-bounded-multiplicity-at-any-single-actual-eisenstein-angle.md)。实际 K=M 时任何一个非零角的重数 ≤R 即有全高 h(J)≪ᵣp²log(2p)，含所有有理分母和低角有理秩。用全迹坐标、等权二次关系和逐项截短的 Wronskian 控制首项后固定窗口；x=z,z/b 各自给无符号近线性支撑界或同一全高界。 即使非整也排同 p 二层。
 
 - **R2119-rank-uniform-regulator-bounds-on-the-original-gaussian-and-eisenstein-twists**（已证明）：[完整证明](results/R2119-rank-uniform-regulator-bounds-on-the-original-gaussian-and-eisenstein-twists.md)。原高斯三条有理四次扭曲（立方支另三条）及艾森斯坦每套五条，均有 X≤exp(C(r+1)²log(2r+2)) p log(2p(1+H)) Reg。整点逐曲线强制 Reg≥p^{1−ε} 或秩至少为 √(log p/log log p) 量级；有界秩下 Reg≫ᵣ p/log p。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-true-fourth-level-quadratic-twist-of-the-eisenstein-invariant-rows-at-a-bad-dyadic-target**（已证明）：[完整证明](results/R2119-a-true-fourth-level-quadratic-twist-of-the-eisenstein-invariant-rows-at-a-bad-dyadic-target.md)。实际 K=k₂=M、整 J，三个 x=J,J/b,Jb 分别在原两奇偶检验外，若 A_{4^k x} 在二处坏也有 p≪η(1+R_x)^{1+η}。取真实四级二扭，p≡5(12) 允许无界二幂阶行列式特征。v₂b≢2(3) 时三行至少两行无条件通过。
 
-- **R2119-every-nontrivial-projective-gaussian-target-at-an-original-finite-or-infinite-cusp**（已证明）：[完整证明](results/R2119-every-nontrivial-projective-gaussian-target-at-an-original-finite-or-infinite-cusp.md)。实际 K=Q(i) 且 J 任有理数：在 S 的全部非零偶次 d 强制 κ_{b^{d−1}/Δ}Ξ^{−d} 点空间非零，J=t³ 另有乘 (t−12)² 的一套。统一有限、无限尖并以真实 diamond 定向；给三条原有理四次扭曲的正秩，原近线性条件扩至任意分母。
-
 ## 当前缺口和工作文件
 
-用同一有理靶的多条迹映射消除调节子依赖；控制非整点的分母贡献与任意 K。
+用有理低角靶的解析导数与调节子相比较，处理原退化支；把全部极点的有界重数估计推到高斯域。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
