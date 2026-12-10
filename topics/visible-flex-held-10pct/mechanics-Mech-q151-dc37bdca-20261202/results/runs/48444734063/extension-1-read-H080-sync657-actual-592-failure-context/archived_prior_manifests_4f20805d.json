@@ -1,0 +1,8 @@
+{
+  "source_commit": "c55a483d90e18507415d27c53158243b3cc12e02",
+  "retained_current_manifest": "results/runs/48444734063/extension-1-read-H080-sync657-actual-592-failure-context/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1724,
+  "tracked_directory_before_bytes": 199190797,
+  "registry_sha256": "021db919edfdcb71b1c2a3a8171c9c823cea059308a9ac2848fa09eb3ada72dc"
+}
