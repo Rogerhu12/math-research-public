@@ -1,0 +1,18 @@
+{
+  "name": "H060-free80-F51-continue-the-original-4436-tile-material-pair",
+  "script": "contact_H060_F51_resume_the_full_physical_search_after_verified_ordered_tile_delivery_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/continue_H060_F51_with_both_physical_trials_at_the_full_4436_ordered_sum_4f20805d.json",
+    "--plan-sha256",
+    "982c4d9103fd256fd14a1f70139b856b13c34a033e810ccba3943e64f678cb72",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

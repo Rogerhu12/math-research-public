@@ -1,35 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 673,
+  "batch": 674,
   "jobs": [
     {
-      "name": "read-H060-original-ordered-paired-material-fold-671",
-      "script": "fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
+      "name": "H060-free80-F51-continue-the-original-4436-tile-material-pair",
+      "script": "contact_H060_F51_resume_the_full_physical_search_after_verified_ordered_tile_delivery_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_final_original_ordered_material_banks_after_671_4f20805d.json",
+        "{task}/parameters/continue_H060_F51_with_both_physical_trials_at_the_full_4436_ordered_sum_4f20805d.json",
         "--plan-sha256",
-        "48cbe626530331b7c59c620ad081c4b3798f4b489b3bfa5b14b6ee84b81398ef",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H060-M28-reference-at-the-registered-natural-six-control-rows",
-      "script": "restore_H060_M28_reference_stiffness_at_the_observed_six_control_rows_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/restore_H060_M28_reference_stiffness_at_the_observed_six_control_rows_4f20805d.json",
-        "--plan-sha256",
-        "77faaa0151e525a750b5b47b68ec677223eca9cb49c195a5a8641e5dfd9c0317",
+        "982c4d9103fd256fd14a1f70139b856b13c34a033e810ccba3943e64f678cb72",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]
