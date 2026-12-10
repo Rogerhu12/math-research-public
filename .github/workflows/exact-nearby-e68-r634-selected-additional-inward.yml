@@ -1,0 +1,116 @@
+name: New cap-to-cap material trials on four physical heights at each end
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-selected-additional-inward.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_additional_inward_physical_trials.py'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+jobs:
+  waves:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [south, north]
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > "$RUNNER_TEMP/e68-rule-read.py" <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          changed=False
+          for path,want in [
+              ('README.md','6ca87415936647a893e6ea85735f96498077e27f'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+
+          set -o pipefail
+          python -u "$RUNNER_TEMP/e68-rule-read.py"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load numerical prerequisites
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Restore the actual cubic bank
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48218474371'
+          name: original-parameter-bundle-48218474371
+          path: work/banks
+      - name: Restore the original five midpoint observations
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48404684461'
+          name: r634-true-five-free-cap-rows-48404684461
+          path: work/original
+      - name: Restore the additional eleven complete physical observations
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48561228253'
+          name: additional-true-material-cap-data-48561228253
+          path: work/new
+      - name: Propagate the four selected literal columns
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -eu
+          base=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python - <<'PY'
+          import hashlib,pathlib
+          base=pathlib.Path('work/new')
+          expected={'south':'f581001c6ddb8b47cdf7097a280740d28002140182e165149cc52138a1d406e7','north':'1ec3db5cf4620e97d2283723470e9a234d622e9149eb45c8a5422ed221c13768'}
+          for side,sha in expected.items():
+              f,=base.rglob(side+'-additional-physical-cap-heights.npz')
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==sha
+          PY
+          python -u "$base/r634_additional_inward_physical_trials.py" "${{ matrix.side }}" work "work/${{ matrix.side }}" --columns 4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new-physical-material-waves-${{ matrix.side }}-${{ github.run_id }}
+          path: work/${{ matrix.side }}
+          if-no-files-found: error
+          retention-days: 7

@@ -1,2 +1,2 @@
-2026-12-10 13:56 UTC Astra-exact-e68bc6c3-20261206：全角首项共同价1700降至822：同脚完整积分、异脚合用两导数与真beta读数，原24576起所有掩码；余史分计。
-按原十二组重分完整余阵。
+2026-12-10 14:04 UTC Astra-exact-e68bc6c3-20261206：新增 .github/workflows/exact-nearby-e68-r634-selected-additional-inward.yml：从两端11×66实际读数选各四条新入射，接3933元真带，仍需残差与整反馈。
+继续余37380和同一强球。
