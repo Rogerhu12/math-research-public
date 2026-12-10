@@ -3,32 +3,60 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1689,
-      "source": "notes/2026-12-10-arbitrary-ordinary-selmer-functionals-as-second-lift-obstructions-at-acyclic-split-conductors.md",
-      "result": "results/R1689-arbitrary-ordinary-selmer-functionals-at-acyclic-split-primes.md",
-      "title": "Arbitrary ordinary Selmer functionals at acyclic split primes",
-      "summary": "分裂无上同调素位上可指定整个原 Selmer 群的提升泛函，包括短因子。"
+      "number": 1693,
+      "source": "notes/2026-12-10-the-reduced-primary-groups-and-the-cyclic-difference-for-an-arbitrary-free-original-selmer-plane.md",
+      "result": "results/R1693-the-reduced-primary-groups-for-an-arbitrary-free-selmer-plane.md",
+      "title": "The reduced primary groups for an arbitrary free Selmer plane",
+      "summary": "任意自由严格平面上算出完整域两个符号的有限商及循环差分的两向像长。"
     },
     {
-      "number": 1690,
-      "source": "notes/2026-12-10-the-original-usual-primary-at-every-precision-as-an-intersection-of-two-rotated-field-selmer-groups.md",
-      "result": "results/R1690-the-original-primary-as-an-intersection-of-two-rotated-selmer-groups.md",
-      "title": "The original primary as an intersection of two rotated Selmer groups",
-      "summary": "同一双循环域两条旋转像之交精确给出原通常群的全部指定层。"
+      "number": 1694,
+      "source": "notes/2026-12-10-the-first-ordinary-logarithmic-moment-from-the-dual-frobenius-kernel-and-the-marked-theta-derivative.md",
+      "result": "results/R1694-the-first-ordinary-moment-on-the-dual-frobenius-kernel.md",
+      "title": "The first ordinary moment on the dual Frobenius kernel",
+      "summary": "用对偶 Frobenius 的首层核与固定标记导数给出原普通一阶对数矩的有限域迹。"
     },
     {
-      "number": 1691,
-      "source": "notes/2026-12-10-the-split-tame-heegner-trace-reads-the-original-inert-scalar-at-every-precision.md",
-      "result": "results/R1691-split-tame-traces-read-the-original-inert-scalar.md",
-      "title": "Split tame traces read the original inert scalar",
-      "summary": "分裂导子的一次 Heegner 导数均来自原有理点，精确坐标理想由原惯性标量给出。"
+      "number": 1695,
+      "source": "notes/2026-12-10-finite-singular-comparison-for-the-actual-robert-units-after-the-quadratic-ring-class-trace.md",
+      "result": "results/R1695-finite-and-singular-localizations-of-ring-class-robert-units.md",
+      "title": "Finite and singular localizations of the ring class Robert units",
+      "summary": "实际 Robert 单位取二次环类迹后，分裂单素理想上的有限与奇异比较只在一侧出现奇异量。"
     },
     {
-      "number": 1692,
-      "source": "notes/2026-12-10-one-integral-split-scalar-and-simultaneous-square-divisibility-of-all-tame-traces.md",
-      "result": "results/R1692-one-split-scalar-and-square-divisibility-of-all-tame-traces.md",
-      "title": "One split scalar and simultaneous square divisibility of all tame traces",
-      "summary": "用两条分裂导子极化得到精确公共系数，所有分裂迹同时二重可整除与原标量在该层消失等价。"
+      "number": 1696,
+      "source": "notes/2026-12-10-independent-localizations-of-one-robert-orbit-and-rank-one-ring-class-characters.md",
+      "result": "results/R1696-independent-localizations-of-one-robert-orbit-and-rank-one-ring-class-characters.md",
+      "title": "Independent localizations of one Robert orbit and rank-one ring class characters",
+      "summary": "同一环类 Robert 轨道的局部维数趋于无穷，在非模特征情形下给出越来越多秩一且主部零的非平凡分量。"
+    },
+    {
+      "number": 1697,
+      "source": "notes/2026-12-10-every-kernel-of-restriction-between-two-pure-deep-layers-comes-from-the-original-cyclic-subgroup.md",
+      "result": "results/R1697-restriction-and-norm-between-any-two-pure-deep-layers.md",
+      "title": "Restriction and norm between any two pure deep layers",
+      "summary": "任两层间的约化限制核恰来自原循环子群，范数像恰为该核的正交补。"
+    },
+    {
+      "number": 1698,
+      "source": "notes/2026-12-10-the-full-primary-capitulation-kernel-between-two-deep-layers-from-the-actual-mordell-weil-components.md",
+      "result": "results/R1698-the-full-primary-capitulation-kernel-between-two-deep-layers.md",
+      "title": "The full primary capitulation kernel between two deep layers",
+      "summary": "从点群实际出现的分量精确计算两深层间通常限制核及其可除部分的交，并确定相邻层两个符号。"
+    },
+    {
+      "number": 1699,
+      "source": "notes/2026-12-10-many-split-acyclic-conductors-with-nonzero-prime-order-traces-and-a-middle-derivative.md",
+      "result": "results/R1699-nonzero-prime-order-projections-at-many-acyclic-split-primes.md",
+      "title": "Nonzero prime-order projections at many acyclic split primes",
+      "summary": "分裂导子的精确次数 p 投影在无穷多个 p 上非挠且中间导数非零，每个 p 保留幂次多条导子。"
+    },
+    {
+      "number": 1700,
+      "source": "notes/2026-12-10-the-complete-ordinary-tangent-on-one-etale-fiber-of-a-fixed-differential-equation.md",
+      "result": "results/R1700-the-complete-ordinary-tangent-on-one-etale-fiber-of-a-fixed-connection.md",
+      "title": "The complete ordinary tangent on one etale fiber of a fixed connection",
+      "summary": "原普通一阶矩的全部精度降到首层核上的同一个固定函数，给出其有理微分方程与椭圆零纤维。"
     }
   ]
 }
