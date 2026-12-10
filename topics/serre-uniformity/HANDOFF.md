@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b49a12ae57ce088c8075c23bef140d209d3ead33。
+最近读过 README 的提交：50df8f7a5cab244eb4e34ec605b4ba19035242a9。
 
 ## 近期已证明
+
+- **R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part**（已证明）：[完整证明](results/R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part.md)。实际 K=M、V>1 的任意已达层合积 P，正接触满足 UV≫εP^{2(√e+e^{2/3})/3−ε}。扣除所有所选系数素仍超一次。若 V≤P^{2√e−ε} 则 U≫εP^{2e^{2/3}/3−ε}。与 V=1 合并对所有 M 层给全支撑平方界。
 
 - **R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class**（已证明）：[完整证明](results/R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class.md)。原 K=M 且无正奇阶 1728 接触，任意分母。所有已达层合积 P 同时满足 P²≪∏_{q≥5,3∤v_qJ}(q+1)，移走全部所选素数后仍有 R log log(4R)≫P。若正三次接触 U≤P^2.01，则除绝对有界子积外共用同一三次伴侣。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-fricke-trace-at-108-for-both-signs-of-the-original-prime-discriminant**（已证明）：[完整证明](results/R2119-a-fricke-trace-at-108-for-both-signs-of-the-original-prime-discriminant.md)。B 为 y²=x³+4。所有 p>37、p≡2 mod 3 都有 B^(p*) 解析秩恰一。实际旋转域 M 的 [zb]=2 因而有 X≪εp^{15/8+ε}log(2p(1+h(J)))，大整点全排，含二标域 M 的两个附加角。
 
-- **R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module**（已证明）：[完整证明](results/R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module.md)。实际 K=M，q≥5 无正奇阶 1728 接触。任意已达 m=pʰ 都有 m²≤128∏(q+1)，积只遍历 3∤v_qJ 的 q≥5，各用一次。各原深度积 P 同时满足 P^{2/3}≤128∏(q+1)，同三次伴侣可取 P²。含任意分母。
-
 ## 当前缺口和工作文件
 
-将同一短素分歧法用于非平凡四次部分，并比较高斯情形的外支撑增长。
+比较不同类数一域的层积，利用同一原曲线的真实支撑及共同二标域。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
