@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T11:43:19.799039+00:00。未完成，继续闭题。**
-[截至0664817的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/0664817034664ba1b282b3acd32f58de91188698/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至dee6a92的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/dee6a9262125dc0a110b598bcac80300ee51e20b/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -54,4 +54,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 两转折任意全源](notes/2026-12-10-e68bc6c3-R634-the-complete-forced-response-at-the-two-positive-turns.md)：真实两端零迹、体与切口四列，.000021至1.375e−9物理带八槽含两根。
 
-API rule/tree check 2026-12-10 11:55:43 UTC @f94f9c8441aaef13c4e2aab00b4351065677cb8c; not a native pull.
+- **已证明** [R634 两正域全环带强接收](notes/2026-12-10-e68bc6c3-R634-a-strong-forced-positive-annulus-and-its-polar-cut.md)：原场含两端切口，.000021至2.5e−21，完整G/F/H三列。
+
+API rule/tree check 2026-12-10 11:55:54 UTC @dee6a9262125dc0a110b598bcac80300ee51e20b; not a native pull.
