@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 import numpy as np
 from scipy.optimize import linprog
-from r940_build_a_complete_embedded_cartesian_macro_movie_from_the_attained_convex_waist_and_the_true_final_marked_waist import MarkedWaist
+from r940_build_a_complete_embedded_cartesian_macro_movie_from_the_attained_convex_waist_and_the_true_final_marked_waist import MarkedWaist,cap_slice,support_modes,jet,normalized
 from r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet import World,Bank,Disk,price,R,raw,Position
 from r940_release_the_two_horizontal_tangent_directions_of_the_attained_macro_cap_by_complete_height_dependent_plane_maps import inverse_frame
 
@@ -14,8 +14,25 @@ def outer(a,b):
 def unit(a):
     return a/np.linalg.norm(a,axis=1)[:,None]
 
-def time_shape(t):
-    return np.array([t,4*t*(1-t),4*t*(1-t)*(2*t-1)])
+def time_shape(t,q):
+    at_source=t/q if t<=q else (1-t)/(1-q)
+    return np.array([t,4*t*(1-t),4*t*(1-t)*(2*t-1),at_source])
+def prefix(W,rim,A,X,y,u,weights,s):
+    if s==0.:return A
+    if s==1.:return X
+    p=W.M.S.p;uv,num=np.unique(u,return_inverse=True)
+    old=np.stack([p.scale[0]*p.w.curve(uv,i) for i in range(3)],axis=1)
+    G=np.zeros((len(uv),6,3));G[:,[0,2,5],0]=old.real;G[:,[0,2,5],1]=old.imag
+    par=jet(np.full(len(uv),s*W.q),0.,0.,0.,0.,0.)
+    z=cap_slice(p,G,uv,par,offset_modes=support_modes(s*rim.x))
+    actual=(z[:,:,0]+1j*z[:,:,1])[:,[0,2,5]]
+    bend=(actual-(1-s)*old-s*rim.rim(uv,0.))[num]
+    v=np.clip(y/.982,0.,1.);h=1-v**3*(10+v*(-15+6*v))
+    dh=-30*v*v*(1-v)**2/.982;ddh=-60*v*(1-v)*(1-2*v)/.982**2
+    bz=np.stack((h*bend[:,0],dh*bend[:,0],h*bend[:,1],ddh*bend[:,0],dh*bend[:,1],h*bend[:,2]),axis=1)
+    add=np.stack((bz.real,bz.imag,np.zeros_like(bz.real)),axis=-1)
+    return (1-s)*A+s*X+normalized(weights,add)
+
 
 def signed_shape(x):
     T=x[:,1:3];N=unit(np.cross(T[:,0],T[:,1]));U=inverse_frame(T)
@@ -33,6 +50,8 @@ class ReconstructedWorld(World):
         cert=json.loads(candidates[0].read_text())
         if abs(cert['q']-self.q)>2e-12:raise ValueError('another scalar-frame world')
         if 'world' not in cert:raise ValueError('missing attained whole-world comparison')
+        for z in sorted(cert['world'],key=lambda a:-a['tracked'][0])[:10]:
+            f,y,u=z['tracked'];self.hot.insert(0,[float(f),self.q,float(y),float(u)])
         self.cartesian=None;self.loaded=cert.get('selected')
         if self.loaded is None:return
         saved,=aux.rglob('selected-genuine-cartesian-scalar-frame-cap.npz');z=np.load(saved)
@@ -56,12 +75,12 @@ class Fields:
         near=[2,4,6,8,10]
         self.idx=np.array([z*nr+i for z in range(len(disk.angular)) for i in near])
         self.j=disk(self.y,self.u,self.weights)[:,:,self.idx]
-        self.times=np.array(times)
-        self.frames=[Wst.map(self.X,self.weights,t) for t in self.times]
-        self.dim=3*3*len(self.idx)
+        self.q=W.q;self.times=np.unique(np.r_[times,W.q*.25,W.q*.5,W.q*.75,W.q])
+        self.frames=[prefix(W,Wst,self.A,self.X,self.y,self.u,self.weights,t/self.q) if t<=self.q else Wst.map(self.X,self.weights,(t-self.q)/(1-self.q)) for t in self.times]
+        self.dim=4*3*len(self.idx)
         self.hits=[set() for t in self.times]
     def position(self,it,c):
-        H=np.einsum('t,tkd->kd',time_shape(self.times[it]),c)
+        H=np.einsum('t,tkd->kd',time_shape(self.times[it],self.q),c)
         return self.frames[it]+self.j@H
     def make_rows(self,it,c,with_jac=False,npeak=8):
         X=self.position(it,c);T=X[:,1:3];T0=self.L@T
@@ -96,7 +115,7 @@ class Fields:
                 ds=-R*np.sign(N[:,2])[:,None,None]*dnormal
                 ds[:,:,axis]+=local[:,0];target=0
             rows.extend((typ,target-val,-der) for val,der in zip(scalar,ds))
-        time=time_shape(phase)
+        time=time_shape(phase,self.q)
         return rr,[(typ,val,(time[:,None,None]*der[None,:,:]).ravel()) for typ,val,der in rows]
     def prices(self,c,balls):
         rows=[]
@@ -110,7 +129,7 @@ class Fields:
         return rows
 
 def derivative_check(F):
-    rng=np.random.default_rng(583);it=3;c=np.zeros((3,len(F.idx),3));dc=rng.normal(size=c.shape)*.05
+    rng=np.random.default_rng(583);it=3;c=np.zeros((4,len(F.idx),3));dc=rng.normal(size=c.shape)*.05
     X=F.position(it,c);Z=F.position(it,dc)-X;L=F.L;T=X[:,1:3];dT=Z[:,1:3]
     G=T@T.transpose(0,2,1);g,Q=np.linalg.eigh(L@G@L.transpose(0,2,1))
     e=L.transpose(0,2,1)@Q;dG=dT@T.transpose(0,2,1)+T@dT.transpose(0,2,1)
@@ -165,7 +184,7 @@ def main(root,aux,out):
         chosen=None;rim=MarkedWaist(W)
     F=Fields(W,rim,14,21,.29,np.linspace(0,1,9))
     H=Fields(W,rim,22,33,.47,np.linspace(0,1,17))
-    c=np.zeros((3,len(F.idx),3));initial=H.prices(c,True);base=totals(initial);cur=base;hist=[]
+    c=np.zeros((4,len(F.idx),3));initial=H.prices(c,True);base=totals(initial);cur=base;hist=[]
     marks=rim.rim(np.arange(4)*np.pi/2,1.)[:,0];_,F0,ww=W.world(np.zeros(4),np.arange(4)*np.pi/2)
     A=W.M.field(np.zeros(4),np.arange(4)*np.pi/2,0.)[0][:,0]
     X=np.c_[marks.real,marks.imag,F0[:,0,2]]

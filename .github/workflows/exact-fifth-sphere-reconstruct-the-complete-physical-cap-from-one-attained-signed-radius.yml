@@ -1,4 +1,4 @@
-name: Integrate the full signed scalar Gauss equation on the attained fifth sphere cap
+name: Correct one full marked Cartesian movie from the actual initial cap through its attained signed-support phase
 on:
   push:
     paths:
@@ -18,6 +18,11 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_cartesian_macro_movie_at_all_waist_phases_against_one_actual_initial_induced_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_embedded_cartesian_macro_movie_from_the_attained_convex_waist_and_the_true_final_marked_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_every_waist_marked_terminal_turning_distance_with_short_chord_paths_on_the_same_actual_initial_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_single_squared_radius_of_the_fixed_sphere_with_true_signed_focal_cones_and_the_finite_gauss_polynomial.py
             /topics/visible-flex-new-mechanism/scripts/r940_repair_the_entire_real_macro_cap_by_equator_fixed_gauss_supports_with_both_signed_radius_pencils_and_one_registered_initial_metric.py
@@ -228,15 +233,31 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16397846303/zip" > mark-paths.zip
           echo "dcab44297559458aa0e78a70a8de4162e12596ffa5c13b5efda9a52cec88a843  mark-paths.zip" | sha256sum --check
           python -m zipfile -e mark-paths.zip auxiliary
-      - name: Solve the squared radius and reconstruct one actual Cartesian cap
+      - name: Restore verified squared-radius-frame input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412916836/zip" > squared-radius-frame.zip
+          echo "0f6dee38adbcf71f16f0daa5b03319dfcba52141897988d8e737d09471478ac5  squared-radius-frame.zip" | sha256sum --check
+          python -m zipfile -e squared-radius-frame.zip auxiliary
+      - name: Restore verified changed-waist input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16402530325/zip" > changed-waist.zip
+          echo "10ef183760bd152b7dd4c1770e7ca044fb72f510735cce5dbe8f89018728a08b  changed-waist.zip" | sha256sum --check
+          python -m zipfile -e changed-waist.zip auxiliary
+      - name: Correct the complete physical arc including the attained intermediate phase against one initial metric
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet.py
-          python r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_correct_the_complete_cartesian_macro_movie_at_all_waist_phases_against_one_actual_initial_induced_metric.py
+          python r940_correct_the_complete_cartesian_macro_movie_at_all_waist_phases_against_one_actual_initial_induced_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: physical-squared-radius-full-cap-and-integrated-Cartesian-frame-${{ github.run_id }}
+          name: complete-cartesian-arc-from-the-true-initial-cap-through-the-attained-support-to-the-changed-waist-${{ github.run_id }}
           path: responses/
           retention-days: 30
