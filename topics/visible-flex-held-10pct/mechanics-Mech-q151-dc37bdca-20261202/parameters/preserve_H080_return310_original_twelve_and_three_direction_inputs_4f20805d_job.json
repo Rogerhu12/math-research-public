@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-plus12-plus3-original-inputs",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_return310_original_twelve_and_three_direction_inputs_4f20805d.json",
+    "--plan-sha256",
+    "274130ab82374a17a7c050b713514b0640bf54a756cad503d09f536f0b78d1ea",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

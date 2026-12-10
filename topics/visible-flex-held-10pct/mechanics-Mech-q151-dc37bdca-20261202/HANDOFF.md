@@ -1,6 +1,6 @@
 # q151 工程接续 — Mech-q151-4f20805d-20261202
 
-本任务是当前Q0–5工程补算；规则实际核至R57，运行状态核至2026-12-10 03:56 UTC。605沿603实读的H2原13步/i13短组952块继续，并把H6原配对积分按已成功原子写的块分段保全；原模型和验收不变。604两邻点续算已启动，返310°原1024源档已实际逐字保全。原七工况和两邻点尚未全部通过，不能结题。入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)。[604完整交接](https://github.com/Rogerhu12/math-research-public/blob/01544a5ba2a72b29734a02be9ece9274805c5c46/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)保留此前输入/恢复过程；逐轮来源在RUN_LOG/notes。
+本任务是当前Q0–5工程补算；规则实际核至R57，运行状态核至2026-12-10 04:09 UTC。605的H2/H6两续算已启动，604两邻点继续；606保全返310°真实七控制行和后续12/3列输入三份原ZIP。原模型、原13步/1172块和验收不变。原七工况和两邻点尚未全部通过，不能结题。入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)。[604完整交接](https://github.com/Rogerhu12/math-research-public/blob/01544a5ba2a72b29734a02be9ece9274805c5c46/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)保留此前输入/恢复过程；逐轮来源在RUN_LOG/notes。
 
 ## 原验收与已接受范围
 
@@ -39,6 +39,10 @@ H6第三次实际日志已读：603 job148869898520，完整原日志167819 B/SH
 601返310°缺原15909118458；03:35按确切原artifact_name查询为空，原M24母档15899993198也无可取项。原几何/相位与当前13步/1172块仍保留；正在核完整来源恢复，不重跑自然形状。604 job148880140935已全成功：原1024档15923148036/283892 B完整ZIP核回相同75bc18cc…，实际新档16364336040/269629 B/69502af2…保全至12月15日。2191 B/6fd8c89b…回执逐字实读；只保全原ZIP字节，未读内部数值成员、更未恢复缺失的512/M24数值输入。当前13步/1172块照原保存。
 
 604实际run48466584917，265/275 job148880140903/148880140915在03:49处于Step6，原场不因状态改变。605两新物理job及未来pure模板见[605完整来源](notes/batch605_saved_material_continuations_and_resource_stages_4f20805d.json)。新run/job发布后再核，空模板不当作执行结果。
+
+605实际main f97319b0…、run48468428865，H6 job148886321790和H2 job148886321857在04:02均Step6。H4两job在04:05均Step7，free50在03:59、275邻点在04:05均Step7。状态不作新科学结果。
+
+返310°构造已进一步核清：最后3列原本common_native_metric=false，必须保留原G5/2048 Gram/source_map；12列是自然参考分支，不能混用。其两份原档15987570927/799267 B与16001217240/174389 B仍可取至12月11日；实际七控制行来自15953569350/361914 B，12月10日21:41 UTC到期。606同一原字节保全job保存三者；新archive与数值成员要待实际回执，不能先称已恢复。[606来源与三份原档](notes/batch606_original_return310_twelve_and_three_direction_inputs_4f20805d.json)。原M24/512缺失cache的构造正在核对，不重算任何已接受平衡场。
 
 ## H6和657的真实边界
 

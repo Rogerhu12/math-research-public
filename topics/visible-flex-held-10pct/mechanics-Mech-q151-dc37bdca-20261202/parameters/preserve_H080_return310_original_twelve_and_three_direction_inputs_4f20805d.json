@@ -1,0 +1,44 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47624028778,
+      "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+      "archive_id": 15987570927,
+      "archive_name": "q151-extension-47624028778-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions",
+      "archive_bytes": 799267,
+      "archive_sha256": "f1b781f39f7ce27dc7ecdce41a0211c94d725c696382e0155bb015f4910ddf69",
+      "observed_expires_at": "2026-12-11T12:20:10Z"
+    },
+    {
+      "run_id": 47660587248,
+      "source_commit": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+      "archive_id": 16001217240,
+      "archive_name": "q151-extension-47660587248-1-contact-H080-return310-half-radius-after-recovering-the-four-measured-windows",
+      "archive_bytes": 174389,
+      "archive_sha256": "3482e427e404188c705c8f66c78ff985bd5631768be79e4062ee54cd6fe7f05f",
+      "observed_expires_at": "2026-12-11T18:01:51Z"
+    },
+    {
+      "run_id": 47550075227,
+      "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+      "archive_id": 15953569350,
+      "archive_name": "q151-extension-47550075227-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum",
+      "archive_bytes": 361914,
+      "archive_sha256": "7a0158becfb39c56d82b5b53c31f5aae574acfa6ba9c84923fa4b116ca47a26f",
+      "observed_expires_at": "2026-12-10T21:41:16Z"
+    }
+  ]
+}
