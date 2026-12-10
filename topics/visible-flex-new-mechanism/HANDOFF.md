@@ -18,6 +18,8 @@
 
 [双径向函数](results/R940-an-interior-meridian-rate-and-shear-can-be-fitted-without-changing-either-seam-or-the-class-of-polar-metrics.md) 自由盘内钟和剪切，与物形同解。
 
+[极值斜率](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 在所给连续分支上旧联解须 q>.2486，实得.13855，改整个真肩。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
