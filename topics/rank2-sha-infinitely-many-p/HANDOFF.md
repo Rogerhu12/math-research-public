@@ -51,3 +51,9 @@ p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全�
 原行绝对值≤(p+1)/3<p/2，使 mod p 的 Θ 唯一恢复所有整层；下一原矩 digit 为首尾 wild digit 的真相关并须保旧 carry。Cornut–Vatsal 的真 norm 纤维与原非恒定表排除任何固定周期，给每个生成元下 mod p Θ 非有理；不由此排除 S² 因子。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
 
 实际同步：2026-12-10 02:54:12 UTC，Actions run 48460154712 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7a72e586280b4e3b90e85506b644986f221d0e73**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1566补证：The exact level-180 action including every quaternion graph sign
+
+刚化 correspondence 的 Lefschetz 真迹化为非退化 Hermitian Gauss 和；避固定旧集合后 Tr=χ_{−3}(D0)。固定旧 correction 定完全部 scalar，得 U_Q=(−1)^hρ((Q/p^h)^{-1} mod180)，ρ 为同一有限 pullback 表示；原圆上全部 multiplicity 和一导非零仍需证明。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 02:54:15 UTC，Actions run 48460154712 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **da0a157b311c424e0f9bf64cb76f0cb2f041c2ed**；相对前次已读提交，根 README 与本课题 README diff 均为空。
