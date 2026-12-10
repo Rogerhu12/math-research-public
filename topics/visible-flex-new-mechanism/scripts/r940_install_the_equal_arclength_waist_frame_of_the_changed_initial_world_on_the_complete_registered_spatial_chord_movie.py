@@ -158,7 +158,7 @@ def phase_frame_bounds(W,rim,graph,data):
     u=np.arctan2(p[bd,1],p[bd,0])%TAU;inv={int(i):k for k,i in enumerate(bd)}
     steps=CommonLengths(W)
     def evaluate(n):
-        omega=[];nzmax=0.;jump=0.
+        omega=[];speeds=[];components=[];nzmax=0.;jump=0.
         s=np.linspace(0.,1.,n+1)
         for j in range(0,len(I),10):
             e=I[j:j+10];x=p[e[:,0],None,:]*(1-s[None,:,None])+p[e[:,1],None,:]*s[None,:,None]
@@ -167,20 +167,41 @@ def phase_frame_bounds(W,rim,graph,data):
             y=np.maximum(0.,1.-rr);v=np.arctan2(x[:,:,1],x[:,:,0])/TAU
             T=steps.tangents(y.ravel(),v.ravel());N=np.cross(T[:,0],T[:,1]);N/=bank.mag(N)[:,None]
             N=N.reshape(len(e),len(s),3)
+            tangent=T.reshape(len(e),len(s),2,3);dp=p[e[:,1]]-p[e[:,0]]
+            dy=-2*np.einsum('nki,ni->nk',x,dp);dv=(x[:,:,0]*dp[:,None,1]-x[:,:,1]*dp[:,None,0])/(TAU*rr)
+            vel=tangent[:,:,0]*dy[:,:,None]+tangent[:,:,1]*dv[:,:,None];speed=bank.mag(vel);vel/=speed[:,:,None]
+            first=steps.W.p.w.curve((np.arctan2(p[e[:,0],1],p[e[:,0],0]))%TAU,1)
+            true0=-1j*first/abs(first);signed=N[:,0,0]*true0.real+N[:,0,1]*true0.imag
+            if min(abs(signed))<.999999:raise ArithmeticError('initial waist normal registration')
+            N*=np.sign(signed)[:,None,None]
             ez=np.array([0.,0.,1.]);V=ez[None]-N[:,0,2,None]*N[:,0];V/=bank.mag(V)[:,None]
+            vertical=[V.copy()]
             nzmax=max(nzmax,np.max(abs(N[:,[0,-1],2])))
             for k in range(n):
                 x0,x1=N[:,k],N[:,k+1];co=np.einsum('ni,ni->n',x0,x1);rot=np.cross(x0,x1)
                 if min(co)<-.96:raise ArithmeticError('underresolved initial normal arc')
                 jump=max(jump,np.max(np.arccos(np.clip(co,-1.,1.))))
-                h=np.cross(rot,V);V+=h+np.cross(rot,h)/(1+co[:,None])
+                h=np.cross(rot,V);V+=h+np.cross(rot,h)/(1+co[:,None]);vertical.append(V.copy())
             Z=ez[None]-N[:,-1,2,None]*N[:,-1];Z/=bank.mag(Z)[:,None]
             angle=np.arctan2(np.einsum('ni,ni->n',N[:,-1],np.cross(Z,V)),np.einsum('ni,ni->n',Z,V))
-            omega.extend(angle)
-        return np.array(omega),nzmax,jump
-    w0,_,_=evaluate(31);w,err,jump=evaluate(95)
+            omega.extend(angle);vert=np.stack(vertical,axis=1);side=np.cross(N,vert)
+            components.extend(np.stack((np.einsum('nki,nki->nk',vert,vel),np.einsum('nki,nki->nk',side,vel),np.zeros_like(speed)),axis=2))
+            speeds.extend(speed)
+        return np.array(omega),nzmax,jump,np.array(components),np.array(speeds)
+    w0,_,_,_,_=evaluate(31);w,err,jump,component,speeds=evaluate(95)
     if err>2e-7:raise ArithmeticError(('the actual rim normal is not horizontal',err))
     r=bank.RNEW;lim=graph.L[ids]/r;out=[];idx=np.array([[inv[int(i)],inv[int(j)]] for i,j in I])
+    from scipy.spatial.transform import Rotation
+    dt=(speeds[:,1:]+speeds[:,:-1])/(2*(speeds.shape[1]-1));rawlength=dt.sum(axis=1)
+    frac=dt/rawlength[:,None];tau=np.c_[np.zeros(len(I)),np.cumsum(frac,axis=1)]
+    def qmul(a,b):
+        va=a[...,:3];vb=b[...,:3];a0=a[...,3:];b0=b[...,3:]
+        return np.concatenate((a0*vb+b0*va+np.cross(va,vb),a0*b0-np.sum(va*vb,axis=-1,keepdims=True)),axis=-1)
+    def fiber(s):
+        z=np.zeros(s.shape+(4,));z[...,2]=np.sin(s);z[...,3]=np.cos(s);return z
+    def rotate(z,v):
+        h=np.cross(z[...,:3],v);return v+2*(z[...,3:]*h+np.cross(z[...,:3],h))
+    def average(v):return np.sum(frac[...,None]*(v[:,:-1]+v[:,1:])/2,axis=1)
     for t in np.unique(np.r_[TIMES,np.linspace(0.,1.,13)]):
         z=rim.rim(u,float(t));nu=-1j*z[:,1]/abs(z[:,1])
         theta=abs(np.angle(nu[idx[:,1]]/nu[idx[:,0]]));a=abs(w)
@@ -191,10 +212,34 @@ def phase_frame_bounds(W,rim,graph,data):
             ar=np.arccos(np.clip(np.cos(theta/2)[:,None]*np.cos(x+delta[:,None]),-1,1))
             B.append(2*np.sqrt(np.maximum(0.,np.max(ar*ar-x*x,axis=1))))
         bridge=np.minimum(B[0],B[1]);req=np.maximum.reduce((theta,added,bridge));ii=(req/lim).argmax();kk=((req-theta)/lim).argmax()
-        out.append(dict(t=float(t),maximum=float(req[ii]/lim[ii]),normal_angle_alone=float(np.max(theta/lim)),closed_great_circle=float(np.max(np.maximum(theta,added)/lim)),spinor_bound=float(np.max(bridge/lim)),
+        ng=vector(nu);ni,nj=ng[idx[:,0]],ng[idx[:,1]];up=np.broadcast_to(np.array([0.,0.,1.]),ni.shape)
+        fij=np.cos(w)[:,None]*up+np.sin(w)[:,None]*np.cross(nj,up)
+        frame=np.stack((up,np.cross(ni,up),ni),axis=-1);final=np.stack((fij,np.cross(nj,fij),nj),axis=-1)
+        qb=Rotation.from_matrix(frame.swapaxes(-1,-2)@final).as_quat()
+        chord=vector(z[idx[:,1],0]-z[idx[:,0],0]);rel=np.einsum('nji,nj->ni',frame,chord)/graph.L[ids,None]
+        slips=[];ib=np.arange(len(I));axis=np.broadcast_to(phase_axes,(len(I),phase_axes.shape[1]))
+        for sign in (-1.,1.):
+            q=sign*qb;A=np.arccos(np.clip(q[:,3,None]*np.cos(axis)-q[:,2,None]*np.sin(axis),-1.,1.))
+            v=A*A-axis*axis;sl=axis[ib,np.argmax(v,axis=1)];dead=2*np.sqrt(np.maximum(0.,v.max(axis=1)))>lim+1.e-7
+            loss=np.full(len(I),-2.)
+            for sigma in (np.zeros_like(sl),sl,np.clip(sl-.4,-np.pi,np.pi),np.clip(sl+.4,-np.pi,np.pi)):
+                endq=qmul(q,fiber(sigma));A=np.arccos(np.clip(endq[:,3],-1.,1.));use=(A>2e-5)&(A<np.pi-2e-5)
+                sa=np.maximum(np.sin(A),1e-7);u0=np.sin((1.-tau)*A[:,None])/sa[:,None];u1=np.sin(tau*A[:,None])/sa[:,None]
+                k=np.hypot(lim/2.,sigma)
+                bd0=u0*np.cos(np.minimum(np.pi,k[:,None]*tau))+u1*np.cos(np.minimum(np.pi,k[:,None]*(1-tau)))
+                cc=2*np.sqrt(np.maximum(0.,1.-np.clip(bd0,0.,1.)**2))
+                target=u1[:,:,None]*endq[:,None,:];target[:,:,3]+=u0
+                target=qmul(target,fiber(-sigma[:,None]*tau));direction=rotate(target,component)
+                diff=bank.mag(average(direction)-rel)-average(cc[:,:,None])[:,0]
+                loss=np.maximum(loss,np.where(use,diff,-2.))
+            slips.append(np.where(dead,np.inf,loss))
+        bend=np.minimum(slips[0],slips[1]);jj=int(np.argmax(np.where(np.isfinite(bend),bend,-3.)))
+        out.append(dict(t=float(t),maximum=float(req[ii]/lim[ii]),normal_angle_alone=float(np.max(theta/lim)),
+                        position_bound_excess=float(bend[jj]) if np.isfinite(bend[jj]) else None,position_pair=I[jj].tolist(),
+                        both_spin_lifts_excluded_by_length=int(np.sum(~np.isfinite(bend))),closed_great_circle=float(np.max(np.maximum(theta,added)/lim)),spinor_bound=float(np.max(bridge/lim)),
                         largest_addition=float((req[kk]-theta[kk])/lim[kk]),pair=I[ii].tolist(),pair_with_largest_addition=I[kk].tolist(),
                         length=float(graph.L[ids[ii]]),alpha=float(a[ii]),theta=float(theta[ii])))
-    return dict(paths=len(I),normal_closure_vertical=err,normal_mesh_jump=jump,angle_difference_two_meshes=float(max(abs(np.angle(np.exp(1j*(w-w0)))))),
+    return dict(paths=len(I),length_difference_collocation_and_independent_Gauss=float(max(abs(rawlength-graph.L[ids]))),normal_closure_vertical=err,normal_mesh_jump=jump,angle_difference_two_meshes=float(max(abs(np.angle(np.exp(1j*(w-w0)))))),
                 sampled_rows=out,scope='necessary for exact fixed g; no claim of a directed numerical bound or of connection stability at one ppm')
 def linecheck(W,rim,t,co):
     y=np.array([.01212,.02813,.05109,.08433]);v=np.array([.00934,.23411,.47487,.72124])
