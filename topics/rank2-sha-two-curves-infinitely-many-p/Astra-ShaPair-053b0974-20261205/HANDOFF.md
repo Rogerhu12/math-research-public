@@ -48,8 +48,8 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 - public Actions actual read: cd2d298597d1b21fcdd65b69a45b1facaf235abb，2026-12-10 08:18:59 UTC
 - private_read_commit: 8d5a246584e72b33d9b2b1975022d72fa25eecfa
 - private_pull_observed_utc: 2026-12-10 08:20:52 UTC
-- native_public_read_commit: 78883a4c28cee618547b5ca8ca94e669a87b72cf
-- native_public_pull_observed_utc: 2026-12-10 08:24:59 UTC
+- native_public_read_commit: 5a01b52054573063214a52f4e88d5696a808d9c2
+- native_public_pull_observed_utc: 2026-12-10 08:25:11 UTC
 - api_public_read_commit: 884a160d9c3efccfe9681ce1b585ef92e8309c1e
 - api_public_read_observed_utc: 2026-12-10 07:56:10 UTC (not a literal pull)
 
