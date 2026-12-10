@@ -46,3 +46,5 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [同一原Gauss父元/Young双预算与四观测](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)：全部4119元/两真帽/连续Z/紧支脉冲保，四port有理余严格正，unheld<5.850449e−10、held<5.904585e−10。实际联合CI48473594937给y<6.997942e−10；新原四观测P6消费者已发布待测，不预报过门。
 
 - [连续全材料波与双真脚](notes/2026-12-10-e68bc6c3-R634-continuous-material-wave-and-two-real-feet.md)：原3483clock/18545行、真北终值/两means/pure全保；四宽metric元Q160闭64片和全部原连续body，真Q中央差<1.7016388e−5。保持真脚L355完整差<.00395；换双flow后L355至75000的两半权差1.604至.037。六消费者及12分片独立WF，尚非61386闭边值逆。两旧完整actual报告按ee029固定提交索引，所有原科学JSON/执行/源保留。
+
+- [两真转折元的完整物理源](notes/2026-12-10-e68bc6c3-R633-the-full-material-source-on-both-turning-elements.md)：同一原13观测/709实Fourier箱/8192格闭误/PAP Wiener逆/33真P5核，全Gauss与高波、两参数和gauge保留。南1216三Hess<.000800518/.000180855/.000060790，北3159<.000332799/.000175960/.000051589；3035/3080同过，连2032共五处。0/141/4118失败原样保完整七元JSON；未代4119/uniform球。三读取源、49传递pin和23原ZIP的独立WF已存。三份旧重复actual报告改固定提交索引，原主证明/科学JSON/执行/源均不改。
