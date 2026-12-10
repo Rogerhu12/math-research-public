@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1789（The marked column from one fixed two-variable array at the actual prime index）**。固定双变量系数表在素数下标处给整个原替换列。只用各旧尖点至四分之一次幂的系数，原行列式的一重素因子自动出现，待排除额外的一重。[完整证明](results/R1789-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)。
+
 - **R1788（A fixed Hankel sequence and the indispensable corner at infinity in the original inert test）**。一级惯性配对缩为固定 Hankel 阵的单列替换，分母行列式为端角系数乘有限极点的 Vandermonde 平方。漏掉无穷远点会自动降秩。[完整证明](results/R1788-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md)。
 
 - **R1787（The exact quadratic common denominator of the cyclotomic inverse in the original Néron jet）**。原六角系数除有限项外全部非零，整条 Néron 展开的圆分逆差分在变化数域中的归一公共分母有精确二次主项。[完整证明](results/R1787-the-exact-quadratic-common-denominator-of-the-cyclotomic-inverse-in-the-original-neron-jet.md)。
