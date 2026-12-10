@@ -1,4 +1,4 @@
-name: Develop the whole marked torus metric in its two harmonic coordinates
+name: Close the true normal endpoint layers and solve the same whole-torus Hodge inputs
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_whole_marked_harmonic_gauge.py, args: '0', word: wholeHarmonicMetric0}
-          - {driver: quarter_screw_whole_marked_harmonic_gauge.py, args: '1', word: wholeHarmonicMetric1}
-          - {driver: quarter_screw_whole_marked_harmonic_gauge.py, args: '2', word: wholeHarmonicMetric2}
+          - {driver: quarter_screw_resolved_inner_loop.py, args: '1', word: physicalInnerLoop}
+          - {driver: quarter_screw_companion_normal_endpoints.py, args: '0', word: last985opp0}
+          - {driver: quarter_screw_companion_normal_endpoints.py, args: '1', word: last985opp1}
+          - {driver: quarter_screw_companion_normal_endpoints.py, args: '2', word: last985opp2}
+          - {driver: quarter_screw_companion_normal_endpoints.py, args: '3', word: last985opp3}
+          - {driver: quarter_screw_companion_normal_endpoints.py, args: '4', word: last985opp4}
+          - {driver: quarter_screw_companion_normal_endpoints.py, args: '5', word: last985opp5}
+          - {driver: quarter_screw_whole_marked_harmonic_gauge.py, args: '0', word: fixedHarmonicClock0}
+          - {driver: quarter_screw_whole_marked_harmonic_gauge.py, args: '1', word: fixedHarmonicClock1}
+          - {driver: quarter_screw_whole_marked_harmonic_gauge.py, args: '2', word: fixedHarmonicClock2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +63,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('6b91bade1388528cec9427b8b0036d5868c5e461',10901)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('4e6eefcc0147b08cbee4c9b5b9f18961a3f27f40',8900),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('c97efff911cc7028aa90ed72972e33d93feb6c2a',6139),('f5b2c16f7f210d90ce57e02bf0a861411691f8cc',10901)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -70,6 +77,7 @@ jobs:
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
+          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
@@ -81,7 +89,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
