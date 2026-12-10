@@ -25,3 +25,5 @@ R1537 滚动两帽同一闭球已有宏观材料、像变和整身定量管。[R
 每条结论推main并保持HANDOFF最新。已登记原预算不缩短、取消或替换；仅具备完整来源、参数、返回、身份及恢复链的结束派生记录可整理。Git不存运行数值数组。课题≤200MB、H<10KB、其他MD<100KB。实际pull至少每小时；NFF立即pull--rebase后普通重试，逐次比较三README并只读变化、记head。环境/网络/额度失败时退避并继续数学，恢复后补交。只有真正达到README标准才结束。
 
 R1545 pays the selected h0=3/16, 49-layer, nq8192, eta1.2e-7 half-turn support word: D<1.868269 including any added convex generators in B(0,.85). The remaining joins must retain total Hausdorff allowance<.0058658 for D0<1.88. This finite point cloud is a fixed geometric input, not a verified finite-width CK solution; its whole metric and time refinement remain unpaid. The smaller sphere and broad-pole whole-cap fits failed; the actual larger negative-curvature receiving strip must pay its finite endpoint flux and complete common metric.
+
+[R1544](results/R1544-whole-period-second-order-conditions-on-a-ruled-band-with-a-genuine-first-bend.md) 的已弯闭体 $X+\epsilon Y_A$ 有真实首弯 $Y_B$。若其完整特征带保留两侧未弯开领，须在同一真带解五标量系统，给出相容的非零紧支首场，接上二阶外部场并控制后续阶与有限幅。其他初场及变领的真输入仍可研究。

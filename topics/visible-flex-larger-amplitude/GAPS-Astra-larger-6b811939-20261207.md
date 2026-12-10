@@ -49,3 +49,5 @@ R1536 证明对任一固定有限横角次数 \(d\)，原圆管在相同三行�
 ## R1539 and the actual S4 cap
 
 [R1539](results/R1539-finite-rotation-area-excludes-thin-weakly-convex-quarter-screw-caps.md) excludes all-time same-sign weakly convex cap repair through sufficiently thin actual signed sleeves at a fixed positive centered support floor. The finite rotation-flux identity and its directed nonzero boundary value apply to exact common metrics. The R1537 closed geometry remains available for a mixed-curvature connector; the three whole-film Gram components and their same-input refinement remain open.
+
+[R1544](results/R1544-whole-period-second-order-conditions-on-a-ruled-band-with-a-genuine-first-bend.md) derives a full-period condition for the genuine first field on the altered GQRZ metric with two unbent open collars. A compact active profile must satisfy three exact moments, a double-root condition at both edges and a strict support aperture. The five-scalar system reconstructs the whole second field on this annulus under the full leaf identity. Embedding and macro-reach for a large path, global trace matching and nonlinear continuation remain unpaid.
