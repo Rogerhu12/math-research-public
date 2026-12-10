@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e7ed92fcb2ddc975f5cf2de228133c4053e60a4e
+最近读过的提交：a47186116261622bdbe466c3522b88227a12befd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1590、R1593–1594、R1596 的原普通一导同时可由积分秩、反向单射线原函数分母、特殊纤维迹和有限值表测出。待在无穷 $p$ 排除平凡角色的精确抵消。R1585–1589 的格、主部和矩阵问题仍见缺口表。
 
 ## 新增数学结论
-
-### R1600：The integral orders at all inert companion places
-
-充分大p≡−1模360时所有伴随系数位的群长和至多为(1/4+o(1))φ(p+1)，指定位置仍可能超出二。[完整证明](results/R1600-the-integral-orders-at-all-inert-companion-places.md)。
 
 ### R1597补证：The exact ordinary order and one common Hermite test
 
@@ -124,3 +120,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1607补证：One fixed theta germ and its exterior Euler formula
 
 同一有理未除阶乘的形式芽给真实外域差，固定非零参数的径向收敛测出原一导消失。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
+
+### R1607补证：The middle annulus and unramified samples
+
+同支中环常数项返回原一导，未分歧驯取样随阶给增长的精度。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
