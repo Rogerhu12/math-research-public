@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth**（已证明）：[完整证明](results/R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth.md)。原任有理J、四型own-p且ν=h：若每个真实浅极（v_p m_q=h）都在实际K惰且q≡−1 mod p^{h+1}，则无Bernoulli前件必p|h(L(i))，i∈L时p|h(L)。regular高斯Bernoulli支更给原Cl(L)/p的V_{p+3}或V_{−2}普通p全裂商，h=1指定前者；缺该类就必有真实split浅极或v_p(q+1)=h的浅惰极。任多任大深极完全保留。高包Tate valuation多一整p且惰极μ_p相位恒零；两规范root在共振浅极同属valuation线，互易与非零own-p配对给真实ordinary、非仅ray类。
+
 **R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative**（已证明）：[完整证明](results/R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative.md)。原整J、满Nns、四型own-p、任ν≥h≥1：若B_{1,ε₄ω⁻²}为p单位，原Cl(L)/p有V_{p+3}或V_{−2}普通p全裂商，ν=h=1时指定V_{p+3}。若该Bernoulli被p整除，Q(i,μp)的ε₄ω²普通分量真非零。故所有p及全深度无条件p|h(L(i))；i∈L时（特别K=Q(i)）p|h(L)。四角实际cross-ratio的不同全局可除次数与Hilbert端点5/3迫类群，非单纯镜像等秩；变化类群仍未界。
 
 **R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime**（已证明）：[完整证明](results/R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime.md)。原J=t³的B=t²+12t+144若在ℓ≥5均有偶赋值，则任何原异常p>37只可能p≡3 mod4、K₂=Q₂(i)、二处Q8；好二次扭或v₂t∉{1,2,3}立即全排。整J及好二次扭的对应立方支实际只有CM，不虚记非CM族。只允许一个加性素q≥5、其余任多乘性素时，q≡1 mod4或非III/III*型即全排；q≡11 mod12且各真极阶3整除时也全排。q≡7 mod12缺陷4分支仍保留。

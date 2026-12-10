@@ -141,3 +141,9 @@
 核验与边界：root全文核局部Cartier首项、四角线性项、Robert/Gillard反射常数6与2、全部ν的第三阶尾、唯一原p位和两规范根的5/3互易；亲读Gillard1982 II.4/12/13、Robert1978 AppendixB及1979 IV.3/7、Charkani–Gillard1986 Th3.1.3/Prop3.3.1，补明归一化p单位及H/D的p′norm下降；零支只在L(i)并由norm单射转移，不偷认为原L含i。没有数值计算。
 实际pull回执：run48414366706/jobundefined actual git pull --rebase：公undefined已读9a96af820fae58e26c1816046a0ce1a403d6a2a5，私undefined已读18688df6398de82d7d65b374b81e3327075e5c5a；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T01:38:05.319761+00:00 actual git pull --rebase；public 已读b11f457ce6286e57901f325d80bdfa1b383f9b05；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 01:42:05 UTC / Astra-serre-272e3495-20261206：results/R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth.md完整证明及接续记录同步。
+原任有理J、四型own-p且ν=h：若每个真实浅极（v_p m_q=h）都在实际K惰且q≡−1 mod p^{h+1}，则无Bernoulli前件必p|h(L(i))，i∈L时p|h(L)。regular高斯Bernoulli支更给原Cl(L)/p的V_{p+3}或V_{−2}普通p全裂商，h=1指定前者；缺该类就必有真实split浅极或v_p(q+1)=h的浅惰极。任多任大深极完全保留。高包Tate valuation多一整p且惰极μ_p相位恒零；两规范root在共振浅极同属valuation线，互易与非零own-p配对给真实ordinary、非仅ray类。
+核验与边界：root全文手核Bernoulli Tate指数及signed二次抵消、两独立p整除因子、同一整数坐标lift的phase、Teich修正的三个非零非N倍指数、深极和共振浅极的Kummer/Hilbert消失；ordinary商用全局虚单位而非误说S-unit是ordinary unit。加入由上条两分支及p′norm单射立即推出的无Bernoulli前件结论。无数值计算。
+实际pull回执：run48414366706/jobundefined actual git pull --rebase：公undefined已读9a96af820fae58e26c1816046a0ce1a403d6a2a5，私undefined已读18688df6398de82d7d65b374b81e3327075e5c5a；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T01:42:23.259482+00:00 actual git pull --rebase；public 已读4a72806e2154e9ba065c225ad426d42d39fda050；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
