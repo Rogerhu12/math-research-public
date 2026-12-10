@@ -1,0 +1,71 @@
+name: Bound four observations with two common signed wave errors
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_common_distributed_wave_errors.py'
+      - '.github/workflows/exact-nearby-e68-r633-common-distributed-wave-errors.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull main and read the two applicable rule texts
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          stamp="$(date -u +%FT%T.%NZ)"
+          head="$(git rev-parse HEAD)"
+          root="$(git hash-object README.md)"
+          topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+          mkdir -p "$RUNNER_TEMP/out" "$RUNNER_TEMP/inputs"
+          jq -cn --arg utc "$stamp" --arg head "$head" --arg rootReadme "$root" --arg topicReadme "$topic" '$ARGS.named' | tee "$RUNNER_TEMP/out/rules.json"
+          test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md; exit 1; }
+          test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md; exit 1; }
+          test "$(git hash-object "$PHYS/r633_common_distributed_wave_errors.py")" = 0d2012a7fd084e6444c731745229c345d62e4375
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the three fixed artifacts and evaluate the joint error polytope
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/inputs"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          while read -r id name sha; do
+            path="$base/$name.zip"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$path"
+            echo "$sha  $path" | sha256sum -c -
+            if [[ "$name" != domain-lower ]]; then
+              unzip -q "$path" -d "$base/$name"
+            fi
+          done <<'ARTIFACTS'
+          16353299408 original 1eb511eeba9c791c88f9549a3c3e793333414629f7b1012a8c51be7704fcb23f
+          16347826891 domain-lower 1cc3feb0d8e179176d758708a0e8279187cd73c44ebd84452385121cbf180f0e
+          16360084835 mixed d2b60d191cffd70c8dff7849450ebe0b1dca8b89edec97b42d42d53fb3f8f663
+          ARTIFACTS
+          python -u "$PHYS/r633_common_distributed_wave_errors.py" "$base" "$RUNNER_TEMP/out"
+          cat "$RUNNER_TEMP/out/common-wave-error-observations.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-four-observation-wave-errors-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error

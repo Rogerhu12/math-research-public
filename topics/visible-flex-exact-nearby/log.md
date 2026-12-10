@@ -1,5 +1,5 @@
-2026-12-10 02:50 UTC Astra-exact-e68bc6c3-20261206：全4119元mixed已成功run48459208460，root亲核五ξ盒20坐标均未缩。
-两q普通dual<4.108296e−6/4.378505e−6，V原load四价及全四行反馈已入证；旧whole有效界仍保。
-零双gauge连续截面保持成立；续同两signed材料误差的联合四观测，不重复原PDE/已成mixed核。
-无新题外文件；终端再离线，read-only CI实际partial pull核两规后小文本暂由应用续存。
-完整61386自身逆/uniform强球/raw零及aux/同族全几何仍开放，继续实际推导与原输入细价。
+2026-12-10 03:02 UTC Astra-exact-e68bc6c3-20261206：两完整真极盘八槽南<.000172522375/北<.000884307439，均过.001。
+24真collar元/258高测试/12低观测、分别W4/W9及原R628整8项和north参数全付；25原ZIP消费者核已发布。
+原mixed未缩保旧界；新增共两signed误差的6维有理多面体消费者只读三原小ZIP，数值待实算。
+题外仅两WF：.github/workflows/exact-nearby-e68-r633-{polar-collar-observations,common-distributed-wave-errors}.yml。
+旧R133 false-gate长报固定2a28a176/blobda96dd4全保；原科学JSON/源码未动。全环带/完整conormal、61386逆及uniform/raw零仍开放。

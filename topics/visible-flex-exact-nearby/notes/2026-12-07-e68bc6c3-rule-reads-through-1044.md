@@ -68,3 +68,9 @@
 - 2026-12-10T02:46:50.723972643Z；mixed CI run48459208460/job148854989263实际partial pull @68cac7bb31ab3906e106a1ad83f7736c1bfea747；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空。root亲读完整stdout并逐字核20个有理坐标未缩。
 
 - 2026-12-10T02:52:03.621069+00:00；host离线read-only CI job148857310352实际blob:none pull --rebase @ab7e1fb47f52b32e92c2038fb8107020f5276fa1；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，不重跑科学。root亲读实际stdout。
+
+- 2026-12-10T02:57:45.429170+00:00；终端离线read-only CI job148859832971实际blob:none pull --rebase @f84228a880fbde7edf898d49e822d2a2f76530b7；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空。root亲读实际stdout，终端恢复后接回原生Git。
+
+- 2026-12-10T03:02:42.823218+00:00；原生blob:none sparse实际pull --rebase @13b736d1f2b8e1b84eb8ab3c5097e90478be9663；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T03:03:10.775625+00:00；原生blob:none sparse实际pull --rebase @09396fc3e4c320b0f0750a4c91b4a824179c1c1d；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。

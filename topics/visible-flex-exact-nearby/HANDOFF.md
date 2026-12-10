@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T02:52:03.621069+00:00。未完成，继续闭题。**
-[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/6f784d2e9097c5517e70fa1f192ed279b2d57b36/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T03:03:10.775625+00:00。未完成，继续闭题。**
+[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/2a28a176496436c84d35cfbb52d7da2dd711ea2c/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。02:46原生已推6f784d2e；host离线实际CI blob:none pull --rebase **2026-12-10T02:52:03.621069+00:00@ab7e1fb47f52b32e92c2038fb8107020f5276fa1**，两规diff空；每小时继续实际pull。
-02:49终端再次离线；已成native推送6f784d2e保留，小文本临时由GitHub应用续存，read-only CI实际partial pull核规；恢复即回原生Git。全Git树计题字节，稀疏外原blob仍计。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T03:03:10.775625+00:00@09396fc3e4c320b0f0750a4c91b4a824179c1c1d**，两规diff空；下次实际pull不迟于一小时。
+02:49终端离线，mixed实际小文本2a28a176由应用保留；02:59原生恢复。02:52/02:57 CI实际pull双规无变均入台账；回原生Git，全Git树计题字节。
 
 ## 固定对象与真正缺口
 
@@ -31,7 +31,7 @@
 [c=1e−8全原B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)c127bb40：原全355/全连续径Z/两帽mean/16ηκ双gauge，24lower+原upper+完整terminal计8773827，逆≤1e8、原source reserve保。产品逆<5.495434e8/held<5.499637e8。
 [同一原状态](notes/2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md)：actual whole held H1<7.158933e−10、unheld<7.104796e−10；q投影<5.078041e−10并非整个高角带。原W/全部P6+Z联合，Γr=6.035906e−14；局部3035/3080无held支持。
 [原失败全记录](notes/2026-12-09-e68bc6c3-R633-two-directed-faces-at-one-millionth.md)的48面/21global pivot与旧8773829计数完整保留；不转给后续全98节点的真8773827。
-[全97段余维四真下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)run48432631600全四面/terminal已成；q1/q3+两全98节点dyadic，Gram λ>.916324582，两向共同核≥1e−6。s/c=36.927315两整计8773827，低一格均+1；两帽/mean/双gauge/16ηκ/全P5⊥保。指定源unheld≤2.259636e−12+sqrt((7.0822e−11)²+36.927315 y²)，非全空间1e−6逆。[四伴随及真源后验](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)run48439114716全7job、48446216899全10job均成：y<7.088885e−10给候选unheld4.310605e−9，比旧7.104796e−10差。保旧held7.158933e−10；普通真模型费主导，完整四价在原证。同四Y/两582表的J0有号母majorant已成run48450156160：每列132价均未优于原整价；direct最重3159，ordered14/32最重1225/1224，真帽费<9e−21，余主费为保留域普通作用。两distributed各<6.438e−12/1.317e−11。新连续零双gauge截面S已证，四柱H1<.151613/.253335/7.318520/5.384046；完整B4向量z=(z_h,p_z)，w=(z_h−Sν,p_z)，真实物理坐标留左侧，B4w=(r−ASν,0)。全4119元混合反馈已成run48459208460：五个ξ盒/20观测坐标均未缩，两个q普通dual<4.108296e−6/4.378505e−6；旧有效界保留，续共两有号误差的联合后验。
+[全97段余维四真下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)run48432631600全四面/terminal已成；q1/q3+两全98节点dyadic，Gram λ>.916324582，两向共同核≥1e−6。s/c=36.927315两整计8773827，低一格均+1；两帽/mean/双gauge/16ηκ/全P5⊥保。指定源unheld≤2.259636e−12+sqrt((7.0822e−11)²+36.927315 y²)，非全空间1e−6逆。[四伴随及真源后验](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)run48439114716全7job、48446216899全10job均成：y<7.088885e−10给候选unheld4.310605e−9，比旧7.104796e−10差。保旧held7.158933e−10；普通真模型费主导，完整四价在原证。同四Y/两582表的J0有号母majorant已成run48450156160：每列132价均未优于原整价；direct最重3159，ordered14/32最重1225/1224，真帽费<9e−21，余主费为保留域普通作用。两distributed各<6.438e−12/1.317e−11。新连续零双gauge截面S已证，四柱H1<.151613/.253335/7.318520/5.384046；完整B4向量z=(z_h,p_z)，w=(z_h−Sν,p_z)，真实物理坐标留左侧，B4w=(r−ASν,0)。全4119元混合反馈已成run48459208460：五个ξ盒/20观测坐标均未缩，两个q普通dual<4.108296e−6/4.378505e−6；旧有效界保留，续共两有号误差的联合后验；新6维有理多面体消费者已提交，使用三原小ZIP，不重跑mixed核。
 
 ## 两原材料测试与完整来源
 
@@ -41,5 +41,5 @@
 
 [同闭场全账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)保两高/四低/六真行/四BK/全节点/phase/ηκξ。旧弱S/source/y不能转给新C²场。
 [两闭C²场全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)保4119元/25整weak/六真行/phase；旧sh=1不经强再降价，六held jets严格零。第一权p>.000052563921781、n>.00042621959296、skew<.000056614280391；原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667，第二权亦过。仅原355加两C²方向，低ζ仍H¹ form-domain。[同原指定源/完整lift/两轮廓](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)run48440777138/48444579303/48446437750均成。selected全Hilbert逆<1.219307e11，held全场/16ηκ旧有效产品<8.839206e−8；最新64方向128顶点同源给|yF|<1.907613e−11、|yR|<2.973623e−11、‖y‖<3.070240e−11、|δξ|<1.879753e−8、总|ξ|<1.887840e−7。高场八槽实/.0009/.00114分别<.000061819328/.000232706901/.000791964410，.00114已过新增高场门，.0012仍.001083427140未过。全低变化run48448201413已成：Δlow held H1<9.368116e−9、selected held产品<1.000970e−8、Δξ<1.729374e−8、Δη<6.226893e−14/Δκ<1.093480e−14；全annular八槽粗恢复0/4119过。原+literal高逐元全过max.000999147325；续真cut谱/逐元协方差，未将粗上界当真大值；真帽强lift及完整61386/uniform零解另闭，旧路径失败与全部费用原证均保。
-[两完整真极盘微分](notes/2026-12-10-e68bc6c3-R633-the-two-regular-polar-disks-for-the-closed-meridians.md)新真八槽≤4.800435U+4.495145m+北11.130855|γ|；原12cut共同权和实际节点给南.003772036/北.018312497，均未过.001。根独立核三exactFraction常数；原本地读入全SHA/输出已保，续258高角与12低观测的原局部源价。
+[两完整真极盘八槽](notes/2026-12-10-e68bc6c3-R633-observations-on-both-complete-physical-polar-disks.md)新同源强界南<.000172522375、北<.000884307439，均过.001；北真曲率可再至.000560988651。全24元/七P6/两有号面/两共e13角/258高观测+12低cut；分别W4/W9各自R/4与Q*RiQ/35足额付，原R628完整8非负项及north参数均保。两代码/25原ZIP有完整pin，已本地真读并提交CI核；全环带和完整conormal匹配仍须另闭。旧共同权失败及整盘微分保原证。
 R628原全512+3607/33043叶/八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后仍必须同一完整raw零和固定g全时精确族。
