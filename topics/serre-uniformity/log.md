@@ -305,3 +305,8 @@ Eisenstein 真实共同伴侣且 V=1，伴侣二挠三次角色非平凡。若�
 奇异情形可能对应非平凡 Selmer 核，原 Mordell–Weil 秩尚待控制。
 识别真实曲线的局部标记对该矩阵核的进一步限制。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 21:57:17 UTC / Astra-serre-272e3495-20261206　R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level
+任意类数、K 非 Eisenstein 且 J 非有理立方，同域全层积 P 必有 |D_K|∏_{q≥5,3∤v_qJ}q≫P^{4−ε}。删尽所选系数素后的正接触与分母总根积 ≫P^{3−ε}。不限制极点数或判别式。
+尚无一般的外支撑上界，Eisenstein 域和有理立方仍需不同的输入。
+用低阶实际旋转在 p 的降导子及权一 CM 点零数限制可变外支撑。
