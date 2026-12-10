@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1632（The 630 simple nontorsion points of the fixed seventh Toda divisor）**。固定第七Toda截面的630个零点皆简单非挠，模旋转后为单一不可约轨道。[完整证明](results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md)。
+
 - **R1631（A single class-number-one Heegner orbit and its paired cyclic derivatives）**。固定负十一扭曲的解析秩一与局部原始性给出单个轨道的奇偶导数成对消失，第一对任一非零即给原主部零。[完整证明](results/R1631-one-class-number-one-orbit-and-paired-cyclic-derivatives.md)。
 
 - **R1630（Simultaneous small quadratic fields and many conductors at each study prime）**。固定负点与小判别式域族在幂次多个导子上一同读取交替标量；每一行的剩余零性相同。[完整证明](results/R1630-many-small-quadratic-fields-and-many-independent-conductors.md)。
