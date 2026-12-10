@@ -1,0 +1,132 @@
+name: Retain both original turning cells on the common 357-dimensional nodal frame
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-common-nodal-turns.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PULL_RULES: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    git diff --exit-code 6ca87415936647a893e6ea85735f96498077e27f HEAD:README.md --
+    git diff --exit-code 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md --
+jobs:
+  side:
+    timeout-minutes: 180
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - face: -1
+            archive: '16258591158'
+            flanks: '16260776014,16259583024'
+          - face: 1
+            archive: '16258104877'
+            flanks: '16259819442,16260900075'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Read current project instructions and fix the source snapshot
+        run: |
+          bash -euo pipefail -c "$PULL_RULES"
+          cp -a "$PHYS" "$RUNNER_TEMP/turn-lib"
+          mkdir -p "$RUNNER_TEMP/inputs"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Open the two separate old directed material rows
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARCHIVE: ${{ matrix.archive }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARCHIVE/zip" > "$RUNNER_TEMP/inputs/old.zip"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48253021863
+          artifact-ids: ${{ matrix.flanks }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/flanks
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48083754035
+          artifact-ids: '16180405714'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/center
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/inputs/weights
+      - name: Apply all linked field, physical and gauge loads
+        env:
+          SIDE: ${{ matrix.face }}
+        run: |
+          set -euo pipefail
+          parent=$$
+          (while sleep 1800; do bash -euo pipefail -c "$PULL_RULES" || { kill -TERM "$parent"; exit 1; }; done) &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          python -u "$RUNNER_TEMP/turn-lib/r634_common_nodal_turns.py" side "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/out" --side "$SIDE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coupled-nodal-turn-face-${{ matrix.face }}-${{ github.run_id }}
+          retention-days: 7
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+  combine:
+    needs: side
+    timeout-minutes: 40
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Read the two instruction files before the finite elimination
+        run: |
+          bash -euo pipefail -c "$PULL_RULES"
+          cp -a "$PHYS" "$RUNNER_TEMP/turn-lib"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: coupled-nodal-turn-face-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/faces
+      - name: Eliminate the four physical coordinates and the shared two witnesses
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          parent=$$
+          (while sleep 1800; do bash -euo pipefail -c "$PULL_RULES" || { kill -TERM "$parent"; exit 1; }; done) &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          python -u "$RUNNER_TEMP/turn-lib/r634_common_nodal_turns.py" join "$RUNNER_TEMP/faces" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-common-nodal-turn-spectrum-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+          if-no-files-found: error
