@@ -60,6 +60,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-thirty-second-supplement-one-fixed-formal-group-and-eight-triangular-residue-tests.md)。原对角经一次阶乘变换后在同一形式群坐标上整。第 k 个模 p 线性式只读到 (k+1)(p−1)，末系数为单位；若非零，两原 Ш[p] 维数和至多 k−4。
 
+## R433 — 线性阶真非零 Hankel 行列式的精确复数端
+
+[全证](results/R57-four-hundred-thirty-third-supplement-linear-size-hankel-determinants-with-an-exact-archimedean-exponent.md)。四行任一固定非零实线性组合，取四倍数项，移位 n 的 Hankel 阵在线性阶数内同号定号；对数行列式有显式负二次主项。四行的非平凡组合均非 D 有限。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -68,6 +72,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：检查同一形式群的模参数、解析延拓及惰性分母，寻找能迫使额外条件破裂的整体约束。
+下一步：分解惰性处两项标记的互易因子，先清分裂于 F 的整类惰性素数。
 
-最近读点：c2dff3a72bdfeafd1eadc1891288cd6d50467777
+最近读点：b2be4c6e4c850d2a519fb826fe18b79ba5df0db4

@@ -125,3 +125,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.431.** [A fixed doubly marked elliptic product formula for the nonparallel diagonal](results/R57-four-hundred-thirty-first-supplement-fixed-doubly-marked-elliptic-products-for-the-nonparallel-diagonal.md). One pair of variables recovers the whole diagonal, with the exact two factorials and integral ordinary coordinates.
 
 - **R57.432.** [One fixed formal group and eight triangular residue tests](results/R57-four-hundred-thirty-second-supplement-one-fixed-formal-group-and-eight-triangular-residue-tests.md). The multiplicative pushforward has a rational integral model at all selected primes. Four extra independent linear conditions modulo p detect the gap between the two length bounds.
+
+- **R57.433.** [Linear-size Hankel determinants with an exact archimedean exponent](results/R57-four-hundred-thirty-third-supplement-linear-size-hankel-determinants-with-an-exact-archimedean-exponent.md). Every fixed nonzero combination of the four series has eventually definite shifted Hankel matrices up to linear size, explicit quadratic log determinant and no polynomial linear differential equation.
