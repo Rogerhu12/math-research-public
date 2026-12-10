@@ -382,3 +382,5 @@ B：分开凸max的正帽独网采样主半径.293033、12能log .218167。接a8
 - 11:49 UTC A：[51d4五步](notes/2026-12-10-the-real-paired-return-with-five-positive-layers-remains-far-from-the-fixed-protected-initial-metric.md) 48504706316独谱27.242，不能继承另一父的材料登记。另取462789ad原口整角在共形深度求同一正径曲率，锁实入口、极点矩阵与主率门，三档自由寻g而非已定g精化。[源](scripts/r940_solve_the_whole_positive_shape_system_from_the_actual_parabolic_port_with_one_common_radial_curvature.py)。
 
 B：48539160686同一真口/新支撑体的60个供体组已实价，保全管双宏且整经长差实变。用南北滚心球平均解除两帽必须上下相同的限制，续覆盖所有真极高与本身D0，再判此真口。
+
+- 2026-12-10 11:54 UTC A：[真Beta帽强制支撑与唯一性](results/R940-the-true-beta-rim-forces-global-support-and-uniqueness-of-a-common-positive-filling-and-both-material-mirrors.md)。实际端圈N是Jordan，Gauss–Bonnet排额外页。h−r接外整圈偏心支撑，双向通量使任何同g正帽同物。e210fcc2现可用于所有精确正径盘；无反射g及仅ppm仍另计。

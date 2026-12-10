@@ -180,3 +180,5 @@
 - [奇支撑同物的原始临界足](./results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md#directed-curvature-on-the-old-raw-near-focal-point)，48539171764在原已证>.99982413479的位置把1/8物的真实主率比严压至<.996192。
 
 - [真抛物口两整子午线的线性支撑与实供体](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)。保曝光、双宏和全管，实两长差由>.765降至[.0381,.0749]。
+
+- [真Beta帽强制支撑与唯一性](results/R940-the-true-beta-rim-forces-global-support-and-uniqueness-of-a-common-positive-filling-and-both-material-mirrors.md)：单层Gauss像，内偏心亦全支撑，双向cof通量给任同g同口正帽唯一；径向g必有两镜，四径等长。
