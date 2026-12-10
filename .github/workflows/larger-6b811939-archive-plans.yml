@@ -1,0 +1,210 @@
+name: Larger recoverable historical source plans
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-archive-plans.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-publication
+  cancel-in-progress: false
+jobs:
+  exact_aliases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+      LARGER_PLAN: ${{ github.sha }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+    steps:
+      - name: Restore and byte-compare historical source plan versions
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_ALIAS_WORK="$RUNNER_TEMP/larger-exact-source-aliases"
+          mkdir -p "$LARGER_ALIAS_WORK"
+          cat > "$LARGER_ALIAS_WORK/plan.json" <<'ENTRY'
+          {"format":"archival-unified-source-v1","rules":{"README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-larger-amplitude/README.md":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"},"baseline":"399122ec09e684825d76d850988b2650ded6e9c2","helper":"\"\"\"Restore historical notes JSON plan versions (standard unified diffs, no research run).\nFrom the topic directory: python3 scripts/restore_archived_plans.py DESTINATION.\nUse an empty scratch destination; overlay the restored notes on a scratch checkout\nfor any legacy consumer which addresses historical original source paths directly.\n\"\"\"\nimport hashlib,json,pathlib,subprocess,sys\nroot=pathlib.Path(__file__).resolve().parents[1]\nout=pathlib.Path(sys.argv[1]).resolve()\nif out==root or (out.exists() and any(out.iterdir())):raise SystemExit(\"Use an empty scratch tree.\")\n(out/'notes').mkdir(exist_ok=True,parents=True)\nmanifest=json.loads((root/'notes/2026-12-10-archived-plans.json').read_text())\ndef verify(data,rec):\n    assert len(data)==rec['size'] and hashlib.sha256(data).hexdigest()==rec['sha256']\n    assert hashlib.sha1(b'blob %d\\0'%len(data)+data).hexdigest()==rec['blob']\ndef put(name,data,rec):\n    assert pathlib.Path(name).name==name\n    verify(data,rec)\n    dest=out/'notes'/name\n    dest.write_bytes(data)\n    dest.chmod(int(rec['mode'],8)&0o777)\n    verify(dest.read_bytes(),rec)\nimport re\ndef split(raw):\n    # Each original LF becomes the marker [LF]; each display separator\n    # (a comma, escaped newline, or original LF) gets one virtual line break.\n    assert b'[LF]' not in raw\n    return re.sub(rb'(,|\\\\n|\\[LF\\])',rb'\\1\\n',raw.replace(b'\\n',b'[LF]')).rstrip(b'\\n')+b'\\n'\ndef join(data):\n    return data.replace(b'\\n',b'').replace(b'[LF]',b'\\n')\nfor name,rec in manifest['bases'].items():\n    data=(root/'notes'/name).read_bytes()\n    put(name,data,rec)\nfor name,rec in manifest['variants'].items():\n    base=out/'notes'/rec['base']\n    patch=(root/'notes'/(name+'.diff')).read_bytes()\n    assert hashlib.sha256(patch).hexdigest()==rec['patch_sha256']\n    view=out/\"view.txt\"\n    view.write_bytes(split(base.read_bytes()))\n    data=subprocess.check_output(['patch','-s','--batch','--forward','--fuzz=0','-o','-',str(view)],input=patch)\n    view.unlink()\n    data=join(data)\n    put(name,data,rec)\nprint(\"All archived source bytes verified:\",len(manifest['bases']),\"bases,\",len(manifest['variants']),\"variants.\")\n","selection":{"2026-11-13-exact-resume-gap34816-full-plan.json":[5181,"2c9dab6205beef955353cb46163a4ab7ea835d4f"],"2026-11-13-exact-resume-hybrid-full-r1-plan.json":[15135,"432dbd294d209d683830804e032f5b740e7b240d"],"2026-11-13-geometry-m28-constant-size-q0965-r1-plan.json":[11728,"f01011a8dfd280db86e1a1e42a22cc0664f529c7"],"2026-11-13-geometry-m28-q096-r1-baseline-plan.json":[7564,"e460041c5f3f44434c1cbb49c647ddcb231d48d7"],"2026-11-13-geometry-m28-q096-r1-plan.json":[46468,"d56f4b6990d0ab585b07b6978db48ea2b145a490"],"2026-11-13-geometry-six-control-preparation-five-combined-regression-plan.json":[11919,"3bec1d17e61d85642f29f5d4ab1657e3decd72ca"],"2026-11-13-geometry-six-control-preparation-q096-identity-plan.json":[8054,"bd3bd884ea049bf9dbe58d45c248f1a86074829f"],"2026-11-13-root-R157-normal-pipeline-plan.json":[8801,"90ae34a087900e4e958cc59adb5c1598e005ba79"],"2026-11-13-root-R174-quintic-residual-subset-full-domain-plan.json":[6389,"e94db23c1d2b6c4be689ee12272802682e6395d6"],"2026-11-13-strong-a32-gap-release-size099-actual-r1-launch-plan.json":[7096,"45507850a726e95ec935eee59636161be5a7ce7b"],"2026-11-13-strong-a32-gap-release-size099-actual-r2-launch-plan.json":[7820,"482623e47d838e1c03d681e2407a71ba18c146ef"],"2026-11-13-strong-a32-gap-release-size099-actual-r3-launch-plan.json":[9128,"d928ee5bcdca57bf87a0682c8addeccb7c6c74d7"],"2026-11-13-strong-a32-gap-release-size099-actual-r4-launch-plan.json":[9767,"0d9ab22a5bab492796cbae7a7d89111cc1c38afc"],"2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-followup-plan-r1.json":[14247,"9333e64484a104d6da1c73af3a21ea14eb6a1d47"],"2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-followup-plan-r2.json":[14751,"08de8a8e45442b2541463c451a933de73ca6d106"],"2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-followup-plan-r3.json":[15210,"544521b0c03fe7baf76425bae7e6f447af87612b"],"2026-11-13-strong-a32-gap-release-size099-native-prepare-r1-launch-plan.json":[5580,"739f53c488223079d86c9e09aa17961e76fe8cc0"],"2026-11-13-strong-anchor-missing-two-production-plan-r1.json":[12782,"20b52eec7620b85125bd998d003ad78eaa721bbb"],"2026-11-13-strong-coarse-response-m32-full-entry-prepare-r1-plan.json":[6450,"be904ef6a1ecc0fa4896d84828144798b4b59bc2"],"2026-11-13-strong-current-gap-preserving-complete-warm-r1-plan.json":[40954,"86c5c76553b6157e1b7e8adcc45e74f1b62e6b28"],"2026-11-13-strong-current-gap-release-inlet-and-chart-r1-warm-plan.json":[34285,"89f38027dd08de36c87532d23bfccad9126074bd"],"2026-11-13-strong-current-nine-geometry-session-recovery-r2-plan.json":[66692,"6081369150dd9ef019b7c6cc32161b1d7c677796"],"2026-11-13-strong-current-nine-geometry-session-recovery-r3-plan.json":[66944,"e2167851f269c060bc0912000b941c573806440d"],"2026-11-13-strong-full-tangent-pure-secant-main-prepare-r1-plan.json":[5188,"785e14cff7964399bf09314f47979a4e39b63d84"],"2026-11-13-strong-full-tangent-q096-prepare-plan.json":[5464,"109bc1ffd28d9e41043c4e07c87784813204f657"],"2026-11-13-strong-initial-laws-geometry-q106-baseline-plan.json":[8992,"9e6699537e645364c666195e67be23d3f184214f"],"2026-11-13-strong-q098-geometry-baseline-plan.json":[7639,"057e429fbd22af82d623be1601ad4d3da6d337b1"],"2026-11-13-strong-q098-geometry-private-source-manifest.json":[78241,"d622c1deaafe15cc4661e5d8d4ccc1ff18489a36"],"2026-11-13-strong-q098-geometry-six-control-plan.json":[54180,"a3e1208a9a4768390e494312472ff894a18b89fd"],"2026-11-13-strong-q098-m28-full-tangent-bootstrap-r1-plan.json":[5460,"8f09ba0648190033302689bf61a7da7c2b300892"],"2026-11-13-strong-q106-eager-hermite-production-prepare-r1-plan.json":[8852,"527b2ccbbc3eecb8a0d54189248207f84480c3ac"],"2026-11-13-strong-q106-eager-true-H-audit-prepare-r1-plan.json":[7638,"929f7cc820b44e833e09db3d8e2b1702d562b2fd"],"2026-11-13-strong-q106-frontload-fullflow-zero-prepare-r1-plan.json":[5813,"5fe3ebf8a7f552d4057bdd1976650128a9b49f13"],"2026-11-13-strong-q106-m28-sixctrl-actual-r1-launch-plan.json":[7849,"62bbad76ba6e80a5ea0bd85bc57c210c58d8e7a3"],"2026-11-13-strong-q106-secant-fullmean-geometry-baseline-plan.json":[7800,"b3ba5651ecd9aafee75356d49466fd7b49cc74e8"],"2026-11-13-strong-q106-secant-fullmean-secant-plan.json":[25833,"58bc4d587e90d54ad5b6f4369dc53ff3b8002d4b"],"2026-11-13-strong-q106-six-control-fullmean-warm-plan.json":[11833,"179e4c06b10590cb4d4ebf014d769bd932281ae4"],"2026-11-13-strong-q122-complete-mean-geometry-baseline-r1-plan.json":[8775,"0dae0f77c77c90e391ac935c643d26f5bad45b37"],"2026-11-13-strong-q122-frontload-eight-control-followup-plan-r1.json":[7155,"db61102cf9ccbf27fa5e4f16ee935306e6c4de64"],"2026-11-13-strong-q122-frontload-fields-vd-chart-diagnostic-r1-original-eight-plan.json":[94404,"69ff8a554863f3b79ddc9f3bf369e383bde51a92"],"2026-11-13-strong-q122-frontload-fields-vd-chart-diagnostic-r1-vd-half-plan.json":[98223,"60adf6cd7acfe2da522343ac54a46f31f2d205b0"],"2026-11-13-strong-q122-frontload-followup-plan.json":[6660,"6d5bf1073f323826493eba24257ea5a30823cd79"],"2026-11-13-strong-q122-hermite-production-prepare-r1-plan.json":[6371,"0f89227b7db016c741146d3fa661c654fed85b0d"],"2026-11-13-strong-q122-m28-missing-two-single-thread-launch-plan-r2.json":[14001,"e827aabc3695f2184bab027488c953272717a382"],"2026-11-13-strong-q122-m28-pure-secant-actual-r1-launch-plan.json":[12957,"4086235f365a84070d825286125057cc04fcb195"],"2026-11-13-strong-q122-m28-pure-secant-prepare-r1-plan.json":[6194,"b1b747203460185b5d106f9920e7b4cc0d27fe6e"],"2026-11-13-strong-q122-m32-fine-eight-control-response-plan-r1.json":[12535,"8bc669616f83004c0d634e843814056a75ee255d"],"2026-11-13-strong-q122-m32-live-preflight-r2-spectral-plan.json":[16579,"0bb3e2d189a177b207a06d024f86ca25eac4700f"],"2026-11-13-strong-q122-m32-postaccept-followup-plan-r1.json":[12556,"0d9477553bc9962037cb1ce2114298d1af45259a"],"2026-11-13-strong-q122-m32-sameg-actual-r1-spectral-plan.json":[16572,"5156610571b3876162d50938b40fc88c84479a6c"],"2026-11-13-strong-q122-m32-sameg-prepare-r1-spectral-plan.json":[16573,"7f9e61b9498d839000c4204b0c2458e3c9ece7e8"],"2026-11-13-strong-q122-partial-six-geometry-plan-r1-plan.json":[57924,"08073cab5a26ff8a1b995ce7486216a7af917b84"],"2026-11-13-strong-q126-current-m32-geometry-baseline-r1-plan.json":[14616,"3f3027b50059cd17d8cb8febbcdbf6337862e8d1"],"2026-11-13-strong-q126-fixed-view-fullmean-followup-plan-r1.json":[13571,"c668410e97c6c334049412eb8ce53f5d93d54f6a"],"2026-11-13-strong-q126-m32-nine-control-response-conditional-plan-r1.json":[16055,"e5177f0d83c1ddf3be3ad41a23e9e08548be8760"],"2026-11-13-strong-q126-m32-tail2-actual-r1-launch-plan.json":[20064,"3644e30ebbf2e0553456b5d45b4f5d516decccb5"],"2026-11-13-strong-q126-m32-tail2-production-prepare-r1-plan.json":[6417,"ff8b9bff90c358a72fe2448548b76bbe53bccfdd"],"2026-11-13-strong-q126-m40-sameg-live-preflight-r1-spectral-plan.json":[17518,"cdceb1739d59876c42282cc36b793ec0363d9137"],"2026-11-13-strong-q126-m40-sameg-live-preflight-r2-spectral-plan.json":[17627,"b486446e97bedec32e6ac68116a8fc0580e25afa"],"2026-11-13-strong-q130-partial-six-negative-warm-r1-plan.json":[13387,"77fe5daaf03abed39b89e43325cb13eb87587c2b"],"2026-11-13-strong-secant-fullmean-geometry-prepare-baseline-plan.json":[7924,"02e3ab3c325c77a5ce943f78aeffc8f0e226703c"],"2026-11-13-strong-secant-fullmean-geometry-prepare-plan.json":[32114,"3124132c29c2641bb74d36c766fca707579957a1"],"2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1-plan.json":[8562,"9d161a1e289384aa0fe0b20eb1b9ae43885677b2"],"2026-11-13-strong-stale-coarse-warm-zero-prepare-r1-plan.json":[7792,"89d85a03525d60e26af2007023eb0439a8f7e41a"],"2026-11-13-tail-old-r48-carrier-same-measure-plan.json":[11179,"415c986a0350ffa2f0d43100ac23e2dd33eb2b67"],"2026-11-13-tail-r103-all-original-bins-drift-plan.json":[6553,"3e12962fd7a42ab6de73623dd47dedede9484dab"],"2026-11-13-tail-r103-centred-geometry-plan.json":[7447,"882482b1d8fe4e00f8887f0ec1687b81e1d0ec43"],"2026-11-13-tail-r103-local-centre-drift-plan.json":[6923,"501ee8b19df875e15fa42628965309d56f89e0c5"],"R520-current-generated-image-quotient-source-plan.json":[9204,"c9139433577897343d6bd5c51e5e2e8dc575b9ec"],"R530-original-owned-distance-correspondence-source-plan.json":[10192,"4c216e18e51c3c4a68511737c325665022183937"],"R535-native-root-finite-words-complete-source-plan.json":[8848,"52e87cf3ff842dada4d090c59e9443a0b1a5ef04"],"R550-accepted-root-evaluation-complete-source-plan.json":[10594,"65d8cc7d24a07dae462e81de1dfd3acac7531949"],"R561-normal-dyadic-average-complete-source-plan.json":[11784,"5876089fc4d87e21ac552b856e07bc6387d0768a"],"R564-exact-lifted-factor-product-complete-source-plan.json":[11855,"302c86a220bcae141b4c198aa208f82c8ec3692e"],"R572-exact-root-synthesis-products-complete-source-plan.json":[12847,"05a83aa815cc2d04c17cacba1c9d1c3a8def4f9a"],"R583-loop-rounding-observation-complete-source-plan.json":[22090,"5f42a17e71760bd7c67cd47f02063d01603c4e56"],"current-C-actual-source-bound-complete-refinement230-request.json":[35731,"bb4a38b45ee2c4b8dc3a79c5015366ff650a9473"],"current-C-actual202-accurate-ten-closed-geometry205-request.json":[97406,"70b0173841c9183743def06788fb87106b1935e4"],"current-C-actual202-incremental-M-refinement209-request.json":[36220,"fb0abd3f03e51d498a7e3bda900f4c52079f24d2"],"current-C-actual202-joint-refinement207-request.json":[21956,"eec86632c69e5c89821ba6f8b1503a11e5c00d3e"],"current-C-actual202-shallow-inverse-closed212-request.json":[9965,"ef9aecfbd2e88cf6dcd46bc9834270b88d8f2623"],"current-C-coast-base-source-classification-repair222-request.json":[9442,"f19a0d1960bc0be249589c75b097b68f9d83e053"],"current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json":[99218,"ef51cb1ca4dbe63f0c890cab77b791cb49183291"],"current-C-same-semantic-head-refinement217-request.json":[26106,"114b5547eace8d844ddf73db4df988b6aa9bc09a"],"r495-same-C-refined-metric-source-plan.json":[48190,"cec8a68f43bef66a9f63b37adbf66a47be296b4e"],"r515-physical128-radial-mode-cache-source-plan.json":[7409,"9fddb4b0c7c991cc8614d98a3d25287ee438d491"],"r518-live128-cached-radial-complete-source-plan.json":[41545,"3240dbfb91e0662b9d16f34ebaefce185661bb9e"],"r522-native128-paired-digit-source-plan.json":[13542,"93aaa293e1bfcc48885d580270af49c72c360319"],"r527-live128-paired-cache225-complete-source-plan.json":[45950,"c58e3da84ad49739c55b15073cdb9134eb7f826b"],"r534-live128-projected-model-complete-source-plan.json":[78279,"e136f889cd490b8b4b700204d0041a9c522de23f"],"r534-live128-projected-model-core-source-plan.json":[69230,"aa590fd9f416be0bee8be16828506ab3edd0b091"],"r536-live128-root-words226-complete-source-plan.json":[53295,"5d4f66665b0537d7053dc1e726e8a80d61f021cf"],"r544-current-C-actual-binding-source-plan.json":[54047,"4469a746f848ecb4b54d6ba845f5d7d61257a69c"],"r547-live128-root-cached-projected-model-complete-source-plan.json":[48497,"3bc178d58d5650fa3ddabfbe4265a8c7ae464c10"],"r551-live128-root-reused-projected-model-complete-source-plan.json":[70864,"eb8c1705c41574ddcfe70125e015ce7c0d2e92cc"],"r554-live128-declared-model-request-complete-source-plan.json":[55769,"cb227886bf491683ee82eb8fd51674d7806c24b6"],"r556-current-C-two-worker-complete112-source-plan.json":[8472,"8277b876849d2ff53b5217259e525d83b6f770a4"],"r557-current-C-two-worker-complete-consumer-source-plan.json":[56466,"8c5da690de57ea99314f3e5004761a6e17e0731d"],"r562-live128-dyadic-projected-model-complete-source-plan.json":[58164,"6ce10e49296c2775b95dfb4c88dce1661975b55c"],"r565-live128-lifted-product-projected-model-complete-source-plan.json":[64102,"1b7a1b8e124f16d2360dcda3b07ce26be4cbfbf1"],"r567-current-prefix-tube-source-plan.json":[22279,"b5ffd52afe6329c0eceba530a4f9a66e3e4c42f0"],"r570-same-call-cubic-complete-source-plan.json":[71198,"a26e72326e6c6b4511cc0ed853309ff81c96f9b7"],"r573-live128-synthesis-product-projected-model-complete-source-plan.json":[75542,"f935d78a99116ce29214202db42584fae7fceb32"],"r576-same-return-full-angle-projection-source-plan.json":[28306,"68fb6e0546e1d56819aff3acde7f7bd7cd96c65b"],"r578-actual98-three-scalar-live128-complete-source-plan.json":[23611,"6d63e5bd8351677b7bc666757c8f13fac93a91bb"],"r581-same-return-analytic-angle-projection-source-plan.json":[38986,"0b7183f5544c47b760b789bea249ed579aaa0890"],"r584-live128-loop-rounding-observation-complete-source-plan.json":[43536,"79ad3f19ff6de3ba6e29060d99a961f2c1895e4f"],"r589-live128-named-necessary-complete-source-plan.json":[16855,"51ac5ffed6c4cdd4ee7b3afb32b0c2e6e9e28909"],"r591-actual-captured-reader-metadata-source-plan.json":[8437,"2788f51072eed0b700a131237679b1cc0c14182b"],"r593-live128-extended-owner-budget-complete-source-plan.json":[8013,"336d74ec47eb857d6a0a0506503933a63eaaea4c"],"r603-current-DN-input-support-complete-source-plan.json":[30898,"30862e724beebc0d3eb56cc48c389fe3ecbfdbb0"],"r615-current-DN-normalized-moment-complete-source-plan.json":[34473,"973dfac237cd36ac9e2317c9f6fc084c9f8e7655"],"r616-R583-literal-repair-complete-source-plan.json":[5616,"5d261f59643889f6e8594cde7979de93a8f8631e"],"request217-complete-same-C-source-plan.json":[64296,"39f041951bef4dd3ea747f92d8da22b96c63a413"],"request218-complete-gzip-native-source-plan.json":[59344,"22b09960a23374ba45ca444485d2916a18ba1eb4"],"request218-current-C-zero-linear-source-plan.json":[75994,"f6993e1a91d4b3b31a2a999d64636da50cb74c89"],"request220-complete-coast-base-native-source-plan.json":[65284,"8be3f90326c78a0bf6d1a1c5c31363725479de24"],"request222-coast-base-source-only-repair-plan.json":[66182,"d41c48595a774a9c410f60d704c25a45ef5119b3"],"request230-complete-binding-metadata-source-plan.json":[81155,"6ca88180a8142f248b75709a4a1ecbc6f829bd1d"],"request234-complete-two-worker-metadata-source-plan.json":[8943,"4705a5adeaa09ac39ce38778a269e57f07c61717"],"request235-complete-generation-metadata-source-plan.json":[84308,"fbba2bfa3cc41b13bfb8a164145b7e765e08b98c"],"request245-complete-generation-relations-metadata-source-plan.json":[9024,"3903b4d08ceedaee7f04a895b37c7e043af2016b"],"request249-accurate-input-current-field-source-plan.json":[46643,"8753763665c21561cf7cf378e67ab3b43ad95ba3"],"request249-saved-RHS-complete-consumer-source-plan.json":[32147,"5239aa6b71373f759c8672e3e0545db864db9dd0"],"request251-analytic-saved-RHS-C1-consumer-source-plan.json":[39209,"9f7dae5fe4bf1467462df3075d2f1ff5ca7f8b1d"],"request251-current-candidate-and-field-source-plan.json":[46238,"3a1490952a2bc8655723119ba8b02d4c953ffb27"]}}
+          ENTRY
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_ALIAS_WORK/repo"
+          cd "$LARGER_ALIAS_WORK/repo"
+          until git pull --rebase origin main; do sleep 10; done
+          git fetch --quiet --depth=1 --filter=blob:none origin 399122ec09e684825d76d850988b2650ded6e9c2
+          python3 - <<'PY'
+          import base64,datetime,hashlib,json,os,pathlib,posixpath,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(['git',*a])
+          work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
+          raw=(work/'plan.json').read_bytes()
+          plan=json.loads(raw)
+          if plan.get('encoding')=='base64':
+              raw=base64.b64decode(plan['content']);plan=json.loads(raw)
+          assert plan['format']=='archival-unified-source-v1'
+          print('MANIFEST_INPUT',hashlib.sha256(raw).hexdigest())
+          prefix='topics/visible-flex-larger-amplitude/'
+          topic=pathlib.Path(prefix)
+          head=git('rev-parse','origin/main').decode().strip()
+          utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('READ_HEAD',head,'READ_UTC',utc,flush=True)
+          print(git('diff',plan['baseline'],'origin/main','--',*plan['rules']).decode(),end='')
+          for p,s in plan['rules'].items():
+              assert git('rev-parse','origin/main:'+p).decode().strip()==s,('RULE_CHANGED',p)
+          stamp={'head':head,'utc':utc,'native_run':os.environ['GITHUB_RUN_ID'],'rules':plan['rules']}
+          import difflib
+          manifest_name='notes/2026-12-10-archived-plans.json'
+          if subprocess.run(['git','cat-file','-e','origin/main:'+prefix+manifest_name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+              (work/'already-published').write_text(head+'\n')
+              print('BATCH_ALREADY_PUBLISHED',head)
+              raise SystemExit
+          selected=plan['selection']
+          admin='notes/2026-12-10-archived-plans.md'
+          helper='scripts/restore_archived_plans.py'
+          extra=[manifest_name,admin,helper,'log.md','HANDOFF.md','notes/2026-12-10-exact-source-aliases.json']
+          paths=[prefix+s for s in extra+['notes/'+n for n in selected]+['notes/'+n+'.diff' for n in selected]]
+          subprocess.run(['git','sparse-checkout','set','--no-cone','/README.md',*['/'+p for p in paths]],check=True)
+          def total(ref):
+              tree=git('rev-parse','origin/main:'+prefix.rstrip('/')).decode().strip()
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=90) as response:metadata=json.load(response)
+              assert not metadata.get('truncated')
+              entries=[e for e in metadata['tree'] if e['type']=='blob']
+              assert all('size' in e for e in entries)
+              size=sum(e['size'] for e in entries)
+              if ref!='origin/main':
+                  changed=git('diff','--name-only','origin/main',ref,'--',prefix).decode().splitlines()
+                  for path in changed:
+                      for version,sign in [(ref,1),('origin/main',-1)]:
+                          if subprocess.run(['git','cat-file','-e',version+':'+path],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                              size+=sign*int(git('cat-file','-s',version+':'+path))
+              return size
+          
+          before=total('origin/main')
+          alias=json.loads((topic/'notes/2026-12-10-exact-source-aliases.json').read_text())
+          protected={g['canonical'] for g in alias['groups']}|{s for g in alias['groups'] for s in g['aliases']}
+          import re
+          def split(raw):
+              # Each original LF becomes the marker [LF]; each display separator
+              # (a comma, escaped newline, or original LF) gets one virtual line break.
+              assert b'[LF]' not in raw
+              return re.sub(rb'(,|\\n|\[LF\])',rb'\1\n',raw.replace(b'\n',b'[LF]')).rstrip(b'\n')+b'\n'
+          def join(data):
+              return data.replace(b'\n',b'').replace(b'[LF]',b'\n')
+          sources={}
+          records={}
+          for name,(n,h) in selected.items():
+              assert 'notes/'+name not in protected and name.endswith('.json')
+              path=topic/'notes'/name
+              assert path.is_file() and not path.is_symlink()
+              raw=path.read_bytes()
+              assert len(raw)==n<100000 and hashlib.sha1(b'blob %d\0'%n+raw).hexdigest()==h,name
+              if b'[LF]' in raw or b'\r' in raw or b'\0' in raw:continue
+              sources[name]=split(raw).splitlines(True)
+              assert join(split(raw))==raw
+              records[name]=dict(size=n,blob=h,sha256=hashlib.sha256(raw).hexdigest(),mode='100644')
+          # One ordinary base per family, no patch chains or binary code.
+          bases={}
+          variants={}
+          tokens={n:set(row for row in rows if len(row)>15) for n,rows in sources.items()}
+          for name in sorted(sources,key=lambda n:(-records[n]['size'],n)):
+              rows=sources[name];n=records[name]['size']
+              trials=sorted(bases,key=lambda b:-len(tokens[name]&tokens[b]))[:5]
+              best=(n,None,None)
+              for b in trials:
+                  if len(tokens[name]&tokens[b])<10:continue
+                  diff=b''.join(difflib.diff_bytes(difflib.unified_diff,sources[b],rows,b.encode(),name.encode(),n=3))
+                  if diff and len(diff)<best[0]:best=(len(diff),b,diff)
+              length,b,diff=best
+              if length<.72*n and n-length>4000:
+                  dp=topic/'notes'/(name+'.diff')
+                  assert not dp.exists()
+                  dp.write_bytes(diff)
+                  variants[name]=dict(records[name],base=b,patch_sha256=hashlib.sha256(diff).hexdigest())
+              else:bases[name]=records[name]
+          bases={n:bases[n] for n in sorted({v['base'] for v in variants.values()})}
+          manifest=dict(format=plan['format'],read=stamp,bases=bases,variants=variants)
+          (topic/manifest_name).write_text(json.dumps(manifest,indent=1)+'\n')
+          assert (topic/manifest_name).stat().st_size<100000
+          assert not (topic/helper).exists()
+          (topic/helper).write_text(plan['helper'])
+          dest=work/'restored'
+          subprocess.run(['python3',str(topic/helper),str(dest)],check=True)
+          for name in list(bases)+list(variants):
+              assert (dest/'notes'/name).read_bytes()==(topic/'notes'/name).read_bytes()
+          assert sum(records[n]['size']-(topic/'notes'/(n+'.diff')).stat().st_size for n in variants)>110000
+          for name in variants:(topic/'notes'/name).unlink()
+          print('BATCH_EXACT_VERIFICATION',len(bases),len(variants),flush=True)
+          (topic/admin).write_text("""# Exact historical source-plan versions
+          
+          Only historical JSON plan/manifest variants in notes are factored. Each original filename plus .diff is a readable unified patch against one complete sibling base. To expose even one-line plans, both sides use the same reversible display: mark original LF with [LF], break after every marker, comma or literal backslash-n, end in LF. Remove these display breaks and undo the markers after applying the patch. No chains. All bases and all variants have exact length, mode, Git blob and SHA-256; the ledger also checks patch SHA-256.
+          
+          From the topic root run python3 scripts/restore_archived_plans.py /tmp/restored-plans into a fresh scratch directory. Overlay the resulting notes/ on a scratch checkout for any legacy consumer referencing original paths. Publication verified each file against every original byte before factoring. No scientific data, fit, solver, or old checkout is needed for reconstruction. The historical Python version and alias ledgers remain separate.
+          """)
+          hp=topic/'HANDOFF.md'
+          ht=hp.read_text()
+          line=next(l for l in ht.splitlines() if l.startswith('Actual sparse clone/pull--rebase '))
+          ht=ht.replace(line,'Actual sparse clone/pull--rebase '+utc[:10]+' read'+head+' at'+utc[11:19]+' UTC, '+os.environ['GITHUB_RUN_ID']+'. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.',1)
+          if len(ht.encode())>8760:
+              st=ht.find('R1524/R1529/')
+              en=ht.find('[R1568]',st)
+              if st>0 and en-st>400:ht=ht[:st]+'R1537/1548/1564: exact S4 hardware and thick initial figure; earlier H has all receipts.\n\n'+ht[en:]
+          ht+='\n[Preceding H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md). [Exact archived JSON plans](notes/2026-12-10-archived-plans.md): restore before legacy use. CLI 09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993, three unchanged.\n'
+          hp.write_text(ht)
+          with (topic/'log.md').open('a') as f:
+              f.write('\n- '+utc+' Astra-larger-6b811939: native '+os.environ['GITHUB_RUN_ID']+' restored and byte-compared '+str(len(variants))+' historical JSON plan variants to their originals from '+str(len(bases))+' full sibling bases. No new scientific run. Three governing files unchanged at '+head+'.\n')
+          for p in extra:assert (topic/p).stat().st_size<(10000 if p=='HANDOFF.md' else 100000)
+          subprocess.run(['git','add','-A','--',prefix],check=True)
+          tree=git('write-tree').decode().strip()
+          after=total(tree)
+          print('TOPIC_BEFORE',before,'TOPIC_AFTER',after,flush=True)
+          assert after<=200000000 and before-after>70000
+          (work/'message.txt').write_text('Factor and restore historical JSON source plans against complete retained originals\n\nPublisher source revision '+os.environ['LARGER_PLAN']+'\n')
+          PY
+          if test -f "$LARGER_ALIAS_WORK/already-published"; then exit 0; fi
+          git commit --file="$LARGER_ALIAS_WORK/message.txt"
+          if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
+          while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
+            until git pull --rebase origin main; do
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then exit 1; fi
+              sleep 10
+            done
+            python3 - <<'PY'
+          import base64,datetime,json,os,pathlib,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(['git',*a])
+          work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
+          plan=json.loads((work/'plan.json').read_bytes())
+          if plan.get('encoding')=='base64':plan=json.loads(base64.b64decode(plan['content']))
+          head=git('rev-parse','origin/main').decode().strip()
+          utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('REBASE_READ_HEAD',head,'REBASE_READ_UTC',utc,flush=True)
+          print(git('diff',plan['baseline'],'origin/main','--',*plan['rules']).decode(),end='')
+          for p,s in plan['rules'].items():assert git('rev-parse','origin/main:'+p).decode().strip()==s
+          hp=pathlib.Path('topics/visible-flex-larger-amplitude/HANDOFF.md')
+          ht=hp.read_text()
+          line=next(l for l in ht.splitlines() if l.startswith('Actual sparse clone/pull--rebase '))
+          ht=ht.replace(line,'Actual sparse clone/pull--rebase '+utc.split('T')[0]+' read'+head+' at'+utc.split('T')[1].removesuffix('Z')+',native'+os.environ['GITHUB_RUN_ID']+'. Three README diffs checked against'+plan['baseline']+'. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.',1)
+          ht+='\nNative source-version publication'+os.environ['GITHUB_RUN_ID']+' rebase read '+utc+'@'+head+'; all three READMEs unchanged.\n'
+          assert len(ht.encode())<10000
+          hp.write_text(ht)
+          subprocess.run(['git','add','--',str(hp)],check=True)
+          subprocess.run(['git','commit','--amend','--no-edit'],check=True)
+          tree=git('rev-parse','origin/main:topics/visible-flex-larger-amplitude').decode().strip()
+          req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+              headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(req,timeout=90) as r:metadata=json.load(r)
+          assert not metadata.get('truncated')
+          size=sum(e['size'] for e in metadata['tree'] if e['type']=='blob')
+          for name in git('diff','--name-only','origin/main','HEAD','--','topics/visible-flex-larger-amplitude').decode().splitlines():
+              for version,sign in [('HEAD',1),('origin/main',-1)]:
+                  if subprocess.run(['git','cat-file','-e',version+':'+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                      size+=sign*int(git('cat-file','-s',version+':'+name))
+          print('REBASE_TOPIC_BYTES',size);assert size<=200000000
+          PY
+          done
+          printf 'PUBLISHED_HEAD '
+          git rev-parse HEAD
+          git diff-tree --no-commit-id --name-status -r HEAD
