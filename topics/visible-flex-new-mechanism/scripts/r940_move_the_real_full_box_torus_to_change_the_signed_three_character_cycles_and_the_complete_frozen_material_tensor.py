@@ -36,7 +36,7 @@ class Values(parent.Values):
         if len(CHECKS)<3 and (self.t in (0.,1.) or (.39<self.t<.72 and len(CHECKS)==1)):
             rand=np.random.default_rng(16478+len(CHECKS));c=.13*rand.normal(size=(self.bh.B[0].shape[1],3))
             displacement=self.bh.B[0]@c
-            derivative=np.stack([m@c for m in self.bh.B[1:3]],axis=1).reshape(*self.hT.shape)
+            derivative=np.stack([self.bh.B[j]@c for j in (1,2)],axis=1).reshape(*self.hT.shape)
             CHECKS.append([float(self.t),*audit(self.ph,X,self.b,target,displacement,derivative,parent.Periods)])
         return np.r_[old[:-1],value,old[-1]],np.vstack((rows[:-1],row,rows[-1:]))
 
