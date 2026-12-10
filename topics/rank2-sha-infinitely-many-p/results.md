@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1753（Reduction of the ordinary Heegner class for discriminant minus eleven and uniform elementary divisors in high wild characters）**。负十一普通相容类模研究素数非零，充分高野层的点指数和离散有限商长度不依赖驯导子。[完整证明](results/R1753-reduction-of-the-ordinary-heegner-class-for-discriminant-minus-eleven-and-uniform-elementary-divisors-in-high-wild-characters.md)。
+
 - **R1752（The integral Heegner multiplier of the skew Selmer matrix on a fixed nontrivial tame character）**。固定非平凡驯角色的实际 Heegner 乘数整，野增广赋值恰为超额度数，并控制紧秩一而点消失的野轨道数。[完整证明](results/R1752-the-integral-heegner-multiplier-of-the-skew-selmer-matrix-on-a-fixed-nontrivial-tame-character.md)。
 
 - **R1751（Uniform integral point norms along the anticyclotomic tower on saturated tame character spaces）**。在极小方向上实际 Heegner 迹是相容点范数，对多条方向张成的饱和格给一致范数包含。[完整证明](results/R1751-uniform-integral-point-norms-along-the-anticyclotomic-tower-on-saturated-tame-character-spaces.md)。
