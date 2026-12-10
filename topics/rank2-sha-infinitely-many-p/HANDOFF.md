@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1933423150b08e9317522d5bb3c746a46b826cb0
+最近读过的提交：886ef37f65a837671eeda5311dd75c842d8b7b91
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1788：A fixed Hankel sequence and the indispensable corner at infinity in the original inert test
-
-一级惯性配对缩为固定 Hankel 阵的单列替换，分母行列式为端角系数乘有限极点的 Vandermonde 平方。漏掉无穷远点会自动降秩。[完整证明](results/R1788-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md)。
-
 ### R1789：The marked column from one fixed two-variable array at the actual prime index
 
 固定双变量系数表在素数下标处给整个原替换列。只用各旧尖点至四分之一次幂的系数，原行列式的一重素因子自动出现，待排除额外的一重。[完整证明](results/R1789-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)。
@@ -44,3 +40,7 @@
 ### R1792：A rational supersingular fiber and the exact class logarithm of every descending line in the wild test
 
 负 p 的二次混矩只用有理二挠齐全的超奇异源和有限域同源。理想类数次幂给每个起点的离散对数修正，Hasse 导数给统一切向量。[完整证明](results/R1792-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md)。
+
+### R1793：Nonzero lines over every source and exact horizontal sums in the rational wild test
+
+每个有理源上除 O(q/p+√q) 条线外原读数全部非零，惯性辅助素数处沿纤维求和是旧向量的可逆线性变换。仍须在完整标记后排除抵消。[完整证明](results/R1793-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1793（Nonzero lines over every source and exact horizontal sums in the rational wild test）**。每个有理源上除 O(q/p+√q) 条线外原读数全部非零，惯性辅助素数处沿纤维求和是旧向量的可逆线性变换。仍须在完整标记后排除抵消。[完整证明](results/R1793-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md)。
+
 - **R1792（A rational supersingular fiber and the exact class logarithm of every descending line in the wild test）**。负 p 的二次混矩只用有理二挠齐全的超奇异源和有限域同源。理想类数次幂给每个起点的离散对数修正，Hasse 导数给统一切向量。[完整证明](results/R1792-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md)。
 
 - **R1791（The three horizontal coefficients of the ramified Heegner trace and every mixed tame slope）**。用水平射影参数输送前三阶系数，在野方向中加驯斜率，精确分出常数、一次和二次矩的必要消失。[完整证明](results/R1791-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md)。
