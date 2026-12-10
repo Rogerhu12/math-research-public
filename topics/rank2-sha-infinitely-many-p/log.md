@@ -41,3 +41,5 @@
 2026-12-10 15:48:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1627。同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。
 
 2026-12-10 15:53:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1627补证：The reference over both common dihedral fields。同一批辅助域中参考曲线的整个通常主部为零；两曲线迹零格的局部约化分别满与零。
+
+2026-12-10 15:53:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The exact product and the ordinary block law。原加性质量的全乘积是显式单位，原Hankel子式的普通分块在密度一研究素数上同时传递。
