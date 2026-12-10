@@ -167,3 +167,10 @@ One actual full connection-scaled step was accepted. Its linear relative residua
 The final physical all-mode peak is **0.00011496731507025489**, largest in mode **16** at **y=0.5977293287373595**; the independent physical Gauss defect is **0.00021361631555527993**. Thus the real collar defect was repaired without closing the finite system. The next experiment must resolve the remaining radial space and actual closed-metric error, not repeat this same coarse local solve.
 
 The explicit unaccepted repair member has **201,286 bytes**, SHA-256 **3be7998ae15e0314b3b301e895b08c409255a0e149d42c92143876f944e6d3f7**. Artifact **16365120129**, **1,627,001 bytes**, ZIP SHA-256 **929f8ca6f648b8d4305a16170f3c514d5e6c4c57bc7147842098b15218cf7945**, retains it and the actual direction/history. Elapsed scientific time was **139.197073754 seconds**. The accepted construction remains cde301dd; the zero-local b76c4635 fallback is unchanged.
+
+
+### Exact nested continuation of the one-step collar repair
+
+The new input is the actual 3be7998a field, not its earlier ead3d749 predecessor. The local coefficient array is expanded to its ordinary clamped degree-seven representation, one midpoint knot is inserted into every old interval by the Boehm recurrence in 113-bit arithmetic, and the equal first four waist coefficients are merged again. This gives **N132 to N260** without a fit. Angular **K20 to K24** adds literal zero coefficients. All old modes and their first two radial derivatives are independently compared at the new radial addresses and knots before any correction; the exact old physical price is also checked on its original independent grid.
+
+The new system has **6,501 coefficients including beta**, **49 complete product modes**, **1,024 quadrature radii**, and **841 independent radii**. It retains the connection scaling that repaired the collar. Full nonlinear trials and independent actual closed-position geometry remain the acceptance conditions. The rejected old field is only the repair input; the canonical cde301dd background remains the fallback. No old coarse-grid iteration is repeated.
