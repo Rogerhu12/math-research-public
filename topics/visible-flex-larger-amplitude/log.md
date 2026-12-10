@@ -50,3 +50,6 @@ Changed .github/workflows/larger-6b811939-finite-seed-diameter.yml on the two de
 2026-12-10 04:04:25 UTC Astra-larger-6b811939-20261207 — Original R1544 26-determinant-root search archived with literal source, nine complete three-grid budgets, all job and output identities; no admissible whole-profile branch. The older S4 cap zero-step Gram reference is discrete; exact X0 with hard 2-jet and derived full g remains required.
 
 2026-12-10 04:06:13 UTC Astra-larger-6b811939-20261207 — Retire the separate 210091-byte d12/f225 ready representation after exact extraction from its independently archived completed scientific primary, checking Git and SHA-256 identities. Retain the original plan, thirteen source hashes, summary and future-input obligations with a direct restore to the original path; no science rerun.
+
+2026-12-10 04:10:17 UTC Astra-larger-6b811939-20261207: R1549 certifies the three low-p wide receivers and their seventeen material marks, signed tubes and initial hard diameter margins; the measured fixed-installation annular gap remains open.
+Original 32768 selections and 12+12+6 boundary-value budgets, sources, reads, artifacts and differing terminal scopes are retained in the R1549 note and HANDOFF. This publication updates the shared small-text publisher workflow; the physical runs changed only the owned branch workflow already recorded.
