@@ -24,6 +24,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-the-least-dimension-of-a-geometric-power-carrying-rational-torsion-at-the-original-prime**（已证明）：[完整证明](results/R2119-the-least-dimension-of-a-geometric-power-carrying-rational-torsion-at-the-original-prime.md)。对同一原 full-N_ns 椭圆曲线 E，任意 A/Q 几何同源 E^n 且含有理 p 点的最小维数恰 φ(p²−1)，包括 p 整除同源次数的全部格。下界由 Hom(E,A) 的有限整 Galois 作用、逐元特征多项式及 cyclotomic 度数；显式 Z[ζ_{p²−1}] 正规化子下降构造达到界，并在实际 p 挠上嵌入 E[p] 的对偶给真有理点。对L给 n≥φ(|ρ(G_L)∩C|)、(p²−1)/|ρ(G_L)∩C|≤[L:Q]。原所有范数−1斜率的Res图曲面整轨道维数≤4(p+1)，故大p连整积及其Q子商也无有理p挠。
+
 此前完整索引保存在[notes/2026-12-09-open-indices-before-three_negative_integral_invariants_per_original_field-c60ca18a8185.md](notes/2026-12-09-open-indices-before-three_negative_integral_invariants_per_original_field-c60ca18a8185.md)，所有未付原量词在后续各节及该档完整保留。
 
 **2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place**（已证明）：[完整证明](notes/2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place.md)。原固定B(s)=Kχ(Ds²/4)。Gauss反射经Mellin只给Σ_u Kχ(u)Kχ⁻¹(u/t)=p²δt1的全norm卷积逆；Fp²唯一quadratic ηp∘N在同壳为常数，不能产生真正h加权C。h的central-trivial扩张恰p3(4)存在并为quartic，此时C参数order12；p1(4)根本无此扩张。另逐trace-norm计数重证b(a)=−Kχ(−1/a)/p的Fourier=−ψ(3s^(1/3))，包括square shell及重根。Gu新稿的整circulant可逆使用inverse-norm参数，不给原固定place两项的单位，G12保持原问题。
