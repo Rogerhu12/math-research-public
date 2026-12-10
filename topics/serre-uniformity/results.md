@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic**（已证明）：[完整证明](results/R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md)。高斯域、U=1。实二标符号或二处三次未分歧时有效找到 r≪√D 的奇三循环，故全层 D≫P^{2√e−ε}。虚二次惰二且真三次分歧时有效 r≪D(1+log D)/h(F)。
+
 - **R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
 
 - **R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels**（已证明）：[完整证明](results/R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels.md)。任意两大高斯层三次核不同则两互补导子各 ≫P^{4exp(2/3)/9−ε}，不要求两层相对 P 的幂次下界。对全体 U>1 得 U≫P^{2exp(2/3)/3−ε}，剥掉全部系数后仍有效增长。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f8ae6d243e3a8a9782975581cf65da412303e680。
+最近读过 README 的提交：3b5d54f320d9660d3b74c987f996be1040544be3。
 
 ## 近期已证明
+
+- **R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic**（已证明）：[完整证明](results/R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md)。高斯域、U=1。实二标符号或二处三次未分歧时有效找到 r≪√D 的奇三循环，故全层 D≫P^{2√e−ε}。虚二次惰二且真三次分歧时有效 r≪D(1+log D)/h(F)。
 
 - **R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
 
@@ -24,10 +26,8 @@
 
 - **R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists**（已证明）：[完整证明](results/R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists.md)。原 K=M、p≡5 mod 12 的三条真实 p 扭，在二进好且外支撑素 q≡1 mod 3、(q/p)=−1 时给精确三同源维数和未分歧线根基，含三进非单位。镜域 Q√−3p 的三类秩零则解析秩一、三主 Sha 零，整 J 时 S_j≫p^δ。任意类数另给两侧三主群精确计算的条件。
 
-- **R2119-exact-cassels-tate-radicals-on-the-unramified-cubic-lines-from-one-class-and-its-two-translates**（已证明）：[完整证明](results/R2119-exact-cassels-tate-radicals-on-the-unramified-cubic-lines-from-one-class-and-its-two-translates.md)。原宽六在指定局部条件下，所有未分歧三次线的 Cassels–Tate 根基由普通类群或模 9 射线类群商精确判定。p≡1 mod 9 时原二标线同时在两靶根基内或同时在外，由一个 p 上素理想决定。给三指数共同计数式及一侧精确满三 Selmer 维数。
-
 ## 当前缺口和工作文件
 
-回到变化的原旋转域，在两侧环群阶互素至多差二的分量上同时指定实际旋转和局部惯性型。
+继续考察原旋转域不受限时的单邻域同时秩，分开局部根号与纯粹几何秩。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
