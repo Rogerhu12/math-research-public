@@ -1,0 +1,8 @@
+{
+  "source_commit": "fb63a02620b48f97e5bbbeb8d2556a469d3d7d3e",
+  "retained_current_manifest": "results/runs/48589437449/extension-1-H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 17181,
+  "tracked_directory_before_bytes": 198470536,
+  "registry_sha256": "85773045b71ef02cd315c44922bb1042a7859401a0e41676a992e3e4a05a489f"
+}
