@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：43d2e2641afac4557f5b78503717c2a665cf2bcf。
+最近读过 README 的提交：4292307f25ffbf36bf46fd240822bcc8cfcfe3b5。
 
 ## 近期已证明
+
+- **R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields**（已证明）：[完整证明](results/R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields.md)。任一高斯或 Eisenstein 实达异常素数 p>37 即有效给其余商域的层合积 Q≪(2V)^40，无大层前提。R21 核实九域表全部比较，故同一非 CM 曲线上所有 p>37 的实际商域中，类数一者至多一个。
 
 - **R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients**（已证明）：[完整证明](results/R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients.md)。同曲线上有一个足够大的高斯或 Eisenstein 层时，所有不同实际商域的层合积 Q 有效 ≪V^{1/2+ε}。高斯主积 P 时，删掉全部所选商域的系数素，外部根积仍 ≫(PQ)^{1/5−ε}；活跃时有更强幂界。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts**（已证明）：[完整证明](results/R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts.md)。前述非消失允许任意实际惰二 K 及角指数 ≤exp(A log p/(loglog p)²)。二处三惯、δ 未歧、p≡3 mod 8，已见满二三部角时，外正非三支撑与奇极根积 ≫p^{1/64}。全部正奇阶 1728 接触恰抵消。有真极且 ω(p+1) 有界时自动有该角。
 
-- **R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor**（已证明）：[完整证明](results/R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor.md)。p≡3 mod 8，固定类数一、惰二的原 K。二处三惯、δ 未歧且已见有界指数满三部角时，典范环类与原旋转的正号双平均非零，强制二标乘积特征的 2p 外导子范数 >p^{1/32}。有真极且 ω(p+1) 有界时，正三接触与奇移位外根积 ≫p^{1/64}。
-
 ## 当前缺口和工作文件
 
-转向单个变化商域，在实际曲线上寻求与其外部接触增长不相容的上界。
+用同一 Gross 族的类投影同时控制真极点的全部不同加性标号。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
