@@ -193,3 +193,7 @@
 2026-12-10 07:29:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1578补证：One finite torus quotient retaining all physical signed faces。原完整quaternion shell的kernel CRT标签给固定K上的整A/B，除全部含even principal分量的mixed cyclotomic因子后度<∏(p^{2h}+p)/(p+1)、B(1)=±∏(p+1)，Mahler不增；多变量真整除给bounded h时log coefficient norm=O_h(log N)。各p-face全部原odd primitive值精确；cross=0得G−F_p∈Ψ_hΛ，所有logarithmic moments同时模p^h，无随阶数阶乘损；cross>0在Hurwitz序列付h−cross。近simple pole和代表元高度仍保留。完整源稿已逐字收录正式证明。
 
 2026-12-10 07:44:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：The primitive torus coordinate and exact local central sign of the actual CM divisors。原同组件CM标记差经真广义Jacobian的f₁坐标，所有t乘积严格为v₀^(91²−1)，在全CM射线域的Kummer阶精确pⁿ；f₂两值相同，原Kato符号的差完整经此torus坐标与原Robert单位的cup实现。weighted Cor只保p-central−I的负部，所有固定旧层mixed循环退化的正部贡献均零；未把本原坐标或不同投影当原cup非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 07:44:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1580。对各原odd signed face以其真正annihilator整修reference，再由互素resultant的整CRT得degree≤Σ(p^(2h)−1)/(p+1)、A(1)=0、B(1)=1；全部原logarithmic moments同时模p^h，即使cross p|(q+1)亦无损。bounded h短素窗给系数logheight≪logN，并得原导数/N的精确cyclotomic有限和与Dirichlet cross权。该商只保one-prime faces，未声称保mixed值；高度系数和代表元的N倍歧义仍付，未得无穷主部。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 07:44:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

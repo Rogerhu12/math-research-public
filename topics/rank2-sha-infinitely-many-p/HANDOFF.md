@@ -15,3 +15,9 @@
 原同组件CM标记差经真广义Jacobian的f₁坐标，所有t乘积严格为v₀^(91²−1)，在全CM射线域的Kummer阶精确pⁿ；f₂两值相同，原Kato符号的差完整经此torus坐标与原Robert单位的cup实现。weighted Cor只保p-central−I的负部，所有固定旧层mixed循环退化的正部贡献均零；未把本原坐标或不同投影当原cup非零。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
 
 实际同步：2026-12-10 07:44:38 UTC，Actions run 48498237269 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b67424500bce8a5b755344d451791c705986439e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1580：Short projective interpolants of the physical faces and their actual global moments
+
+对各原odd signed face以其真正annihilator整修reference，再由互素resultant的整CRT得degree≤Σ(p^(2h)−1)/(p+1)、A(1)=0、B(1)=1；全部原logarithmic moments同时模p^h，即使cross p|(q+1)亦无损。bounded h短素窗给系数logheight≪logN，并得原导数/N的精确cyclotomic有限和与Dirichlet cross权。该商只保one-prime faces，未声称保mixed值；高度系数和代表元的N倍歧义仍付，未得无穷主部。[完整证明](results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md)。
+
+实际同步：2026-12-10 07:44:41 UTC，Actions run 48498237269 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **346b72dee3a6abf7a508da090807a98309ade8e5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
