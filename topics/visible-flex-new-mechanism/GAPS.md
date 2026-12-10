@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[十五边域、异号曲率活动片与闭法管](results/R940-a-nonround-material-domain-has-a-common-planar-port-and-a-helicoidal-port-with-a-genuinely-moving-curved-extension.md)。同一真实闭族具有 $D_0\le8.72$、$\mathrm{reach}\ge.873$、终相两号下界 $2.94394851,2.92781467$ 与去刚动后正像距。已按真实物理两喷接入一片 $K$ 在 $.075$ 变号的非刚外片，固定度量在整个非圆多边域及这片上成立。剩余是选取补域初形与其后全族，使一张固定的一般度量延及整个闭面。第2和12边的另外四个区间各有外深 $.15$ 的真实几何邻域。原平凹片若靠刚动而疗平后仍固定整凸初形，会由闭凸刚性排除。
+[十五边域、异号曲率活动片与闭法管](results/R940-a-nonround-material-domain-has-a-common-planar-port-and-a-helicoidal-port-with-a-genuinely-moving-curved-extension.md)。同一真实闭族具有 $D_0\le8.72$、$\mathrm{reach}\ge.873$、终相两号下界 $2.94394851,2.92781467$ 与去刚动后正像距。已按真实物理两喷接入一片 $K$ 在 $.075$ 变号的非刚外片，固定度量在整个非圆多边域及这片上成立。[四法球及垂分面](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)将此固定运动在任何闭补面上的共同相对误差下界推至 $.22$ 以上。中相两个纵向材料足附近的投影路给出内距小于 $3.27$，初相同标弦大于 $4.11$。现改材料域两顶点，并另改直母线的两段平面弧。第2和12边的另外四个区间各有外深 $.15$ 的真实几何邻域。原平凹片若靠刚动而疗平后仍固定整凸初形，会由闭凸刚性排除。
 
 [同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
 
