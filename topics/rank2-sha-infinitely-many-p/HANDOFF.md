@@ -15,3 +15,5 @@
 正密度普通研究素数的每一非平分量，两秩一因子的真研究素数圆分一导均非零，Rankin二导仅余平凡项原曲线二导。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
 
 实际同步：2026-12-10 11:38:43 UTC，Actions run 48537416551 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cc3d0b2c8459c45a0aed62813f952020ee181ede**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 11:38:47 UTC，Actions run 48537416551 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5e1d71035840f224336dfad40edc0ea74b3cd712**；相对前次已读提交，根 README 与本课题 README diff 均为空。
