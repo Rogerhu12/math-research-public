@@ -229,3 +229,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 实际两根相对张量的正向三重绕数](results/R634-three-turns-of-the-true-relative-tensor-at-both-ends.md)，全圈无零，两个极坐标绕数均为+3，定模相位下扇区微分均非零；北同谱张量wC>.465。
 
 - **已证明** [R634 两真实正翼的全方向接收与单侧谱接触](results/R634-a-complete-signed-cap-phase-and-one-sided-spectral-contact.md)，每端正盘全圈方向精确，模比0<t≤1且有整轨接触。
+
+- **已证明** [R634 两整盘至真抛物圈的一致曲率界](results/R634-uniform-curvature-of-both-whole-receiving-disks-at-the-parabolic-limit.md)，同谱及同相正盘至真根有共同曲率界，获得全闭盘C¹极限并保同相盘的角曲率正下界。
