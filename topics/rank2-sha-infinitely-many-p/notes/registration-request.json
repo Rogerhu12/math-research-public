@@ -1,46 +1,46 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "8428127e01fb2ab34d28f561ec4db7e9899a85ae",
+  "reviewed_commit": "35df92e87384cd2d17dd1d0d3a41c849c5e2431c",
   "supplements": [
     {
       "number": 1574,
-      "source": "notes/2026-12-10-one-fixed-conic-function-and-the-complete-hecke-recurrence-for-the-marked-cm-shells.md",
-      "source_blob": "6d3cabb03025b7abcdfccdf6b45dd4fa5a592746",
+      "source": "notes/2026-12-10-the-two-oriented-toric-old-lines-and-the-complete-mellin-transform-of-the-fixed-coefficient-144-vector.md",
+      "source_blob": "453fabddcca37314bf9166c37b70b78484a6aeb6",
       "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
-      "title": "One fixed conic function and the complete marked Hecke recurrence",
-      "summary": "固定(X×G)/H上的同一有理torus函数保十二单位、原旧状态与全部primitive shell；Hecke球递推给单一two-step生成函数。det=p²h的实际收缩把原日志极限读到固定代数点z=1，仍需跨p非零。"
+      "title": "The two fully marked toric old lines and their complete Mellin transforms",
+      "summary": "固定π144的两个有向旧向量具有完整ξ10与逆角色，7/13两实际Hecke值排除norm二次歧义，3处uniformizer亦已补齐。全signed分布除以偶层log后等真实F与reference unit；所有有限wild角色给原225/22500两因子的global toric period，未用rank-zero144替代。"
     },
     {
       "number": 1574,
-      "source": "notes/2026-12-10-the-fixed-quaternionic-coefficient-144-vector-and-its-noncritical-cm-boundary-integral.md",
-      "source_blob": "2528c1a73196a062e5e9a73cf5199767c793ac5a",
+      "source": "notes/2026-12-10-the-away-prime-hecke-equations-for-the-full-boundary-cauchy-kernel-and-its-fixed-cm-pole-divisors.md",
+      "source_blob": "4f46010aa1d4a7eab92ae0f0a21f00a0f07c8dfa",
       "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
-      "title": "The fixed coefficient-144 quaternionic vector and its noncritical CM boundary integral",
-      "summary": "完整finite-state球恒等式与正定adjoint给单步A_p w=0；全部split作用钉住24个π144 Dirichlet twists，norm1壳逐项等于24倍同一有理π144旧向量。真树边分布slope1/2及CM中点日志精确积分原F′，研究p之外向量与全部Hecke系统均固定。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-a-growing-rank-for-the-actual-theta-ratios-on-short-windows-of-any-six-divisible-stride.md",
-      "source_blob": "a27a87eef871f522141b13f933ca325dbf7d591f",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "Growing rank of the actual theta ratios on a short window of a growing stride",
-      "summary": "已知89简单零给真U/V和U/B的互异低种子；全部素数分母、成对碰撞和原MST/Newton运输给异常权O(τ(s)d√QlogQ)。同s短窗在密度一外素有d个不同原残数，native素仍可在例外中；未混用各素可选子式。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-the-integer-numerator-ideal-of-the-original-hankel-minors-at-all-primes-and-both-native-reductions.md",
-      "source_blob": "81e44fcf54b5c9ced2e05f8921a603f34ee5c2e4",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "One integer ideal of the original Hankel numerators at both native reductions",
-      "summary": "同一全Hankel最简分子理想在p>2m、r_p|L处被p整除恰当且仅当原whole Sha无限；坏时下界m(m+1)(1+v_pL)。实际89小见证支付惯外素全部指数与普通除每g有限高阶缺陷外的全指数；q|L及余缺陷仍有真实O_m(LlogL)总上界，尚不足严格矛盾。"
+      "title": "The full Cauchy differential and its marked away-prime Hecke equations",
+      "summary": "原全边界Cauchy微分的每个annulus residue等真实cylinder质量；away-Hecke方程保留每old state的mass修正。原F′精确读固定CM端点(∞,0)积分；各split辅助素给互异CM divisor的固定有理函数tuple，但其period仍服从同一Hecke标量。"
     },
     {
       "number": 1572,
-      "source": "notes/2026-12-10-the-ordinary-and-signed-traces-of-the-cubic-diagonal-deformation.md",
-      "source_blob": "f8e498ea5ad600191ca6e571131746d6c67960ab",
+      "source": "notes/2026-12-10-the-split-ordinary-boundary-of-the-fixed-coefficient-144-vector-and-the-global-robert-class.md",
+      "source_blob": "94129df18bebbcab7d10f7d1312b21b9c922e6d3",
       "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
-      "title": "The ordinary and signed traces of the actual cubic diagonal deformation",
-      "summary": "全constant slice的id⊗trace和signed trace严格读同一k_p zBK及其CM二次twist；表示的一阶commutator在两diagonal槽为零，真实Selmer Bockstein零。固定7-unit及任有限valuation截断给同π旧测试，中心L225零迫其最终trilinear投影全零，不能逐项通过无限log核。"
+      "title": "The split ordinary boundary and the same global Robert class",
+      "summary": "同一固定144有向旧向量给真ordinary有界边界；primitive row标记、双Euler、Gauss尺度及Artin逆向保留，整个Θ等unit倍原Hsieh ++系列。AH global localization注入与两真实regulator给augmentation DVR中z_Rob=UΘκ的全局类等式；首导和κ底层非零仍待证。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-a-fixed-prime-support-and-an-all-size-quadratic-bound-for-the-numerator-ideals-of-the-original-hankel-matrices.md",
+      "source_blob": "b1835a75d7541f5f8e1c10accdf57e347547f9e9",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "All-size native lower bounds and one fixed prime support for the actual tail ideals",
+      "summary": "同一tail Hankel分子理想J_m(L)的native下界扩至所有m：whole Sha无限时v≥(1+v_pL)m²−O_p(m logm)，有限时为零。真一角seed与反对角分母证明所有m共用有限素支撑P(L)；外素与全部系数places保留。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-a-quadratic-upper-bound-for-the-actual-hankel-numerator-ideals-from-a-cyclotomic-pole-of-the-native-measure.md",
+      "source_blob": "901d7485770c5b36fa799f511ec3989c5711670a",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "A quadratic upper bound from an actual cyclotomic pole of the native measure",
+      "summary": "原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。"
     }
   ],
   "entries": []
