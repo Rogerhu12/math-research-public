@@ -1,0 +1,100 @@
+{
+  "sources": [],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py"
+  ],
+  "w": 1.5707963267948966,
+  "eps": 0.12,
+  "turn": 1.68,
+  "R": 0.29,
+  "axis": 0.66,
+  "edge": 0.001,
+  "nodes": 16384,
+  "filter": 0.567,
+  "scale": 1.85,
+  "na": 26,
+  "knots": [
+    0,
+    0.0017,
+    0.0055,
+    0.013,
+    0.021,
+    0.032,
+    0.048,
+    0.069,
+    0.105,
+    0.144,
+    0.193,
+    0.256,
+    0.335,
+    0.41,
+    0.5,
+    0.59,
+    0.67,
+    0.745,
+    0.816,
+    0.868,
+    0.916,
+    0.955,
+    0.985,
+    1
+  ],
+  "pole": [
+    0.81,
+    1,
+    1
+  ],
+  "ys": [
+    0.00023,
+    0.9993
+  ],
+  "xs": [
+    0.015,
+    0.043,
+    0.069,
+    1.956,
+    1.972,
+    1.992
+  ],
+  "focus": 0.975,
+  "radius": 1.439,
+  "flow": 0.09,
+  "min_height": 0.557,
+  "min_area": 0.6,
+  "schedule": [
+    {
+      "steps": 47,
+      "angles": 64,
+      "off": [
+        0.259,
+        0.743
+      ],
+      "mu": 0.004,
+      "metric": 0.59,
+      "excess": 0,
+      "limit": 0.4,
+      "bend": 1.94,
+      "outer": 5,
+      "star": 3,
+      "area": 2.5
+    },
+    {
+      "steps": 52,
+      "angles": 96,
+      "off": [
+        0.12,
+        0.44,
+        0.8
+      ],
+      "mu": 0.00039,
+      "metric": 1,
+      "excess": 0.65,
+      "limit": 0.285,
+      "bend": 2.94,
+      "outer": 9,
+      "star": 2.7,
+      "area": 2.5
+    }
+  ],
+  "literal": 0.02
+}
