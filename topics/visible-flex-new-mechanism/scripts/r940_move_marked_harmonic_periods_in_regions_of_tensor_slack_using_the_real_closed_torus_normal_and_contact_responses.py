@@ -37,6 +37,12 @@ def velocity(phi,vec):
 def hcoord(h):
     return np.array([np.log(h[0,0]),h[0,1]/h[0,0]])
 
+def contraction(h,center):
+    S=np.linalg.cholesky(h);I=np.linalg.inv(S);lam,Q=np.linalg.eigh(I@center@I.T)
+    d=S@((Q*np.log(lam))@Q.T)@S.T
+    return np.array([d[0,0]/h[0,0],(d[0,1]-h[0,1]*d[0,0]/h[0,0])/h[0,0]])
+
+
 def harmonic(Y,phi,normals,grid):
     T=Y[:,1:3];n=len(T);P=Periods(T.reshape(*grid,2,3));inv=P.inverse.reshape(n,2,2)
     rho=P.density.reshape(n);c=np.array([[1.,0.],[0.,1.],[1/np.sqrt(2.),1/np.sqrt(2.)]])
@@ -73,8 +79,8 @@ def program(B,t,centers,r,H0,q,phi,H,hq,hp,grid,gq,gp,marks,mode):
             c=tuple(Fraction(float(a)) for a in z)
             if any(d2(c,a)<=Fraction(float(r))**2 for a in marks):mask[i]=False
     j=np.flatnonzero(mask);yarea=B.jets(t,hq);mat,area,J=harmonic(yarea,hp,normal,grid)
-    if t==0 or len(j)<4:return np.zeros_like(normal),[len(j),0.,0.,0.,0.,0.]
-    goal=hcoord(H0)-hcoord(mat);distance=np.linalg.norm(goal)
+    goal=contraction(mat,H0);distance=np.linalg.norm(goal)
+    if t==0 or len(j)<4:return np.zeros_like(normal),[len(j),0.,float(distance),0.,0.,0.]
     if distance<1e-9:return np.zeros_like(normal),[len(j),0.,distance,0.,0.,0.]
     kg,jg=signed_rows(B.jets(t,gq),gp,normal,B.g['fun'],float(B.cap)/10,80)
     # Each individual contact can improve, and can move as far as its own available gap.
@@ -154,6 +160,17 @@ def main():
         if ticks[0].any():raise ArithmeticError('moved initial geometry')
         for j,center in enumerate(centers):
             if ticks[-1,j].any() and any(d2(tuple(Fraction(float(a)) for a in center),z)<=Fraction(float(r))**2 for z in marks):raise ArithmeticError('terminal macro support')
+    # Give all nonstationary knots the same achieved hyperbolic contraction when their measured rows allow it.
+    common=[]
+    for i,z in enumerate(records):
+        z=np.asarray(z);live=z[:,2]>1e-9
+        common.append(float(np.min(z[live,1])) if np.any(live) else 0.)
+    sync=None;profile_labels=['masked_narrow','masked_broad','signed_normal_peak']
+    if max(common)>1e-7:
+        i=int(np.argmax(common));z=np.asarray(records[i]);frac=np.zeros(len(clock));live=z[:,1]>0
+        frac[live]=np.minimum(1.,common[i]/z[live,1])
+        bank.append(np.rint(bank[i]*frac[:,None,None]).astype(np.int64));radius.append(radius[i])
+        profile_labels.append('uniform_contraction_of_profile_'+str(i));sync=[i,common[i]]
     np.savez_compressed(out/'complete_integer_world_fields_in_tensor_slack_and_their_measured_marked_period_controls.npz',
         controls=bank,clock=clock,material_centers=centers,radius=radius,denominator=DEN,static_target=B.oldref.sha)
     print('measured period progress at the actual physical knots',[(np.asarray(z)[:,1].max(),np.median(np.asarray(z)[:,1])) for z in records],flush=True)
@@ -171,7 +188,7 @@ def main():
         for i,W in enumerate(physical(B,t,hh,bl)):
             P=Periods(W[:,1:3].reshape(*grid,2,3));h[i].append(P.H);areas[i].append(P.density.mean())
     href=B.oldref.period(grid);cost=[[float(distances(np.array(Ht),href).max()),*period_record(np.array(Ht),ht,B.ts),float(np.log(max(aa)/min(aa)))] for Ht,aa in zip(h,areas)]
-    ids=[i for i in range(1,len(choices)) if cost[i][1]<cost[0][1]-1e-7 and arb(endpoint[i])>0]
+    ids=[i for i in range(1,len(choices)) if cost[i][1]<cost[0][1]-1e-7 and cost[i][0]<=cost[0][0]+1e-8 and arb(endpoint[i])>0]
     # Complete simultaneous spectral evaluation on the same material grid for every improving harmonic candidate.
     tt=np.unique(np.r_[saved['reference_times'],clock,(np.arange(45)+.396)/45]);sites=unique_rows(np.vstack((saved['material_sites'],points((47,53),.617))));H=B.oldref.at(sites)
     bl=[jets(sites,centers,r) for r in radius];peaks={i:np.zeros(2) for i in [0,*ids]}
@@ -200,7 +217,7 @@ def main():
                 if i and bounds[i].max()>=1:failed[i]=[float(t),float(bounds[i].max())]
     ok=[i for i in eligible if i not in failed and bounds[i].max()<1];selected=min(ok,key=lambda i:cost[i][1]) if ok else 0
     rec=dict(parent_broad_choice=prior['physically_selected'],fixed_tensor=B.oldref.sha,incoming_endpoint=B.endpoint,unchanged_initial_diameter=str(B.cap),
-        cache_error=cache_error,physical_period_derivative_error=fd,marks=len(marks),knot_records=records,modes=choices,lower_image=endpoint,
+        cache_error=cache_error,physical_period_derivative_error=fd,marks=len(marks),knot_records=records,profiles=profile_labels,knot_contraction_minima=common,synchronized_profile=sync,modes=choices,lower_image=endpoint,
         tested=[len(ht),len(tt),len(sites),len(gt) if eligible else 0,len(G) if eligible else 0],harmonic_area=cost,
         peaks={str(i):v.tolist() for i,v in peaks.items()},geometry={str(i):v.tolist() for i,v in bounds.items()} if eligible else {},
         where={str(i):v.tolist() for i,v in where.items()} if eligible else {},failed=failed,eligible=eligible,qualified=ok,selected=selected)
