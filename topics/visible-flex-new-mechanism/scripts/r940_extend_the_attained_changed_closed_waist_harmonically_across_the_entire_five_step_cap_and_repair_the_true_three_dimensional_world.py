@@ -122,6 +122,16 @@ def main(root,aux,out):
         raise ValueError('the earlier physical turning calculation did not attain a complete new waist')
     coef=np.array(prev['effective_curvature_controls'])
     if not np.any(coef):raise ValueError('same waist would duplicate the five-step world')
+    from r940_enclose_the_two_true_curvature_radius_endpoints_of_a_material_turning_profile_on_the_changed_closed_equal_speed_waist import certify_turn
+    from fractions import Fraction
+    try:
+        proof=certify_turn(root,aux,rim,coef,r)
+    except (ArithmeticError,ValueError,StopIteration) as exc:
+        proof={'geometry_certificate_unresolved':str(exc)}
+    original_turn=coef.copy();mult=proof.get('largest_verified_multiplier')
+    if mult is not None and Fraction(mult)>0:coef=coef*float(Fraction(mult))
+    path.write_text(json.dumps({'original_boundary_controls':original_turn.tolist(),'actual_boundary_controls':coef.tolist(),'waist_enclosure':proof}))
+    print('BOTH ENDPOINT RADIUS WINDOWS OF THE WHOLE-TIME TRUE TURNING PROFILE',proof,flush=True)
     yc=np.array([.0005,.003,.007,.012,.019,.027,.052,.105,.18,.27,.39,.54,.68,.79,.89,.97,.995,.999]);y,u=np.meshgrid(np.unique(np.r_[yc,(np.arange(43)+.37)/43]),(np.arange(113)+.29)/113,indexing='ij')
     y=y.ravel();u=u.ravel();tm=np.unique(np.r_[TIMES,np.linspace(0.,1.,17),tab['time']])
     from r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates import initial_pole
@@ -151,7 +161,7 @@ def main(root,aux,out):
     (m,s),_=min(screen.items(),key=lambda q:q[1][0]+3*max(0.,q[1][1]-.993)+1.5*max(0.,-q[1][2]))
     V=DiskWorld(W,old,ext[m],s);P=Paths(V,data,20);E=bank.MatrixEnergy(V,19,47);B=DiskAudit(V,32,97,.25);H=DiskAudit(V,45,139,.49)
     c=zero.copy();prices=H.aggregate(c,tm,P,E,held,True,10)
-    meta=dict(angular_controls=coef.tolist(),m=m,sigma=s,literal_residual_cutoff=[.032,.18],initial_unchanged=True,
+    meta=dict(angular_controls=coef.tolist(),original_boundary_controls=original_turn.tolist(),waist_enclosure=proof,m=m,sigma=s,literal_residual_cutoff=[.032,.18],initial_unchanged=True,
               complete_original_five=five['independent'],prior_direct_transition=prev.get('independent'),derivative_and_pole_checks=checks,
               screens=[(list(k),a) for k,a in screen.items()],first=prices,steps=[],rejected=[],coeff=c.tolist())
     def save():
