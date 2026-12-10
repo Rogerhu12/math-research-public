@@ -1,17 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 736,
+  "batch": 737,
   "jobs": [
     {
-      "name": "H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices",
-      "script": "H080_sync657_test_actual_rotated_direction_and_exact_original_form_4f20805d.py",
+      "name": "inspect-inactive-whole-intermediate-bodies-for-reproducible-outputs",
+      "script": "inspect_inactive_complete_intermediate_bodies_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_sync657_registered_652_form_4f20805d.json",
+        "{task}/parameters/inspect_inactive_complete_intermediate_bodies_4f20805d.json",
         "--plan-sha256",
-        "d25ead7b5c1c5131b1f0b2e5ba489a1c42695a0cd1a887e2fa130751f306c79e",
-        "--grid-dir",
-        "{grid}",
+        "23be4a432a8ac533758012a5294d55a70ea7b23f22041d476cafafdc146fe070",
         "--out",
         "{out}"
       ]

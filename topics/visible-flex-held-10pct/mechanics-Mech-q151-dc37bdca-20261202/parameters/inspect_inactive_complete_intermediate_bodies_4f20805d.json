@@ -1,0 +1,25 @@
+{
+  "case": "inspect-inactive-whole-intermediate-bodies-for-reproducible-outputs",
+  "script": [
+    "scripts/inspect_inactive_complete_intermediate_bodies_4f20805d.py",
+    "dfabceea16d217b0dfed8fb1d7aa5e5504bb99810aff6d5001646ccc74a715f3"
+  ],
+  "before_run": 48319388235,
+  "minimum_bytes": 12000,
+  "gross_limit": 5900000,
+  "max_items": 150,
+  "protected": [
+    "final",
+    "accepted",
+    "result",
+    "summary",
+    "readme",
+    "registry",
+    "document",
+    "manifest",
+    "phase_path",
+    "phase_cycle",
+    "fold_center",
+    "complete_output"
+  ]
+}

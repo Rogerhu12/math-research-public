@@ -1,0 +1,12 @@
+{
+  "name": "inspect-inactive-whole-intermediate-bodies-for-reproducible-outputs",
+  "script": "inspect_inactive_complete_intermediate_bodies_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_inactive_complete_intermediate_bodies_4f20805d.json",
+    "--plan-sha256",
+    "23be4a432a8ac533758012a5294d55a70ea7b23f22041d476cafafdc146fe070",
+    "--out",
+    "{out}"
+  ]
+}
