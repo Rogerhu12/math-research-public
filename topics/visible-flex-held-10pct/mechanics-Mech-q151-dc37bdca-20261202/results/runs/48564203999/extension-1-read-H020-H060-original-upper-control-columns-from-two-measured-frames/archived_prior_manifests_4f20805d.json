@@ -1,0 +1,8 @@
+{
+  "source_commit": "ffa9af47e03fa501fbed2704dca52e78fb4f965b",
+  "retained_current_manifest": "results/runs/48564203999/extension-1-read-H020-H060-original-upper-control-columns-from-two-measured-frames/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2933,
+  "tracked_directory_before_bytes": 199407140,
+  "registry_sha256": "2b9eebdec128899f153378fdc58a866ef747210a360d0bd96c10d17ad889f4ce"
+}
