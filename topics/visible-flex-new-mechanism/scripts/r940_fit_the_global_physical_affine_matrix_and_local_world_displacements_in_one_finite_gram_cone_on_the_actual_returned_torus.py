@@ -35,7 +35,9 @@ def restore(p):
         def bump(t,q):return g*(jets(q,c,r)@curve(w,t,ts)+curve(gi,t,ts)*B.global_change(t,q))
         B.jets=lambda t,q:old(t,q)+bump(t,q)
         B.added_tangents=lambda t,q:oldadd(t,q)+bump(t,q)[:,1:3]
-    B.endpoint=dict(B.endpoint,signed=prev['signed_bounds'][i],image=prev['world_image_bounds'][i])
+    paid_loss=arb(prev['terminal_signed_mark_loss']).upper()
+    signed=[str((arb(v).lower()-g*paid_loss/B.cap).lower()) for v in B.endpoint['signed']]
+    B.endpoint=dict(B.endpoint,signed=signed,image=prev['world_image_bounds'][i])
     K=B.K[-1];raw=(sum(arb(int(np.max(abs(K[...,j]))))**2 for j in range(3))).sqrt()/WORLD_DEN
     maps=B.g['maps']
     beta=maps['centers'][-1];den=int(maps['denominator'])

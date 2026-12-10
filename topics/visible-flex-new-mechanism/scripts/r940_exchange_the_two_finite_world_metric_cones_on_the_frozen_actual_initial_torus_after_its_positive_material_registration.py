@@ -69,8 +69,10 @@ def inherited(p, expected_run=48488461370):
             or not states['13']['passed_all_four_on_original_complete_sample']
             or states['13']['new_times_tested']!=537 or data['choices'][11,0]!=data['choices'][13,0]):
         raise ArithmeticError('wrong global Fourier pair or diameter certificate')
-    B.cap=arb(states['11']['new_diameter_cap']).upper()
-    B.endpoint=dict(B.endpoint,initial_diameter=states['11']['new_diameter_cap'],signed=states['11']['signed'],image=record['terminal_image'][i])
+    saved_cap=arb(states['11']['new_diameter_cap'])
+    B.cap=saved_cap.upper()
+    signed=[str((arb(v).lower()*saved_cap.lower()/B.cap).lower()) for v in states['11']['signed']]
+    B.endpoint=dict(B.endpoint,initial_diameter=states['11']['new_diameter_cap'],signed=signed,image=record['terminal_image'][i])
     field=FourierField();dc=data['ticks'][13]-data['ticks'][11];diff=dc/DEN
     if not np.array_equal(data['waves'],field.waves):raise ArithmeticError('Fourier gauge')
     quat=data['quaternion_ticks'][int(data['choices'][11,0])]
