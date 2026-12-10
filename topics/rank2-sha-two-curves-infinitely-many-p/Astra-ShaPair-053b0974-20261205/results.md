@@ -91,3 +91,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.414.** [Central nonvanishing for all the integral transfers, with one exceptional set](results/R57-four-hundred-fourteenth-supplement-uniform-nonvanishing-at-every-depth-of-the-ramified-transfers.md). Two auxiliary ordinary places suffice for all weights coprime to the class number on the same ray.
 
 - **R57.415.** [The two lattice kernels and the original last layer](results/R57-four-hundred-fifteenth-supplement-two-lattice-kernels-and-the-last-layer-of-the-original-strict-group.md). The full locally trivial length at exponent n has bounded error and the last layer of one kernel isolates the original curve exactly.
+
+- **R57.416.** [Direct ramified interpolation of the transferred Rankin periods](results/R57-four-hundred-sixteenth-supplement-direct-ramified-interpolation-of-the-transferred-rankin-periods.md). Conjugate CM lifts in one disk give a direct analytic series and its first ramified digits on the actual transfers.
