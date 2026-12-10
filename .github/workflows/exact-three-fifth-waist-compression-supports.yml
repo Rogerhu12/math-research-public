@@ -1,4 +1,4 @@
-name: Bound all three new compressed distances with two actual shortest routes and their common support
+name: Certify all three new compressed distances with two actual shortest routes and their common support
 on:
   push:
     paths:

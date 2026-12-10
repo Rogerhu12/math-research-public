@@ -50,7 +50,7 @@ def main():
         safe=delta-2*projection
         blw=2*radius if d0*( (1-arb(1)/1000000)/(1+arb(121)/1000000000) ).sqrt()>arb.pi()*radius else arb(0)
         floor=max(low(safe),low(blw),0);wanted=d0-3*D/5
-        return dict(y=float(Y),theta=[float(th0),float(th1)],initial_chord=[low(d0),up(d0)],meridian_path_upper=up(L),anchor_chord_projection_lower=low(delta),tangent_angle_lower=low(alpha),new_chord_lower=floor,macroscopic_compression_requires_at_most=up(wanted),compression_witness_impossible=floor>up(wanted))
+        return dict(y=float(Y),theta=[float(th0),float(th1)],initial_chord=[low(d0),up(d0)],meridian_path_upper=up(L),anchor_chord_projection_lower=low(delta),tangent_angle_lower=low(alpha),new_chord_lower=floor,macroscopic_compression_requires_at_most=up(wanted),compression_witness_impossible=bool(floor>up(wanted)))
     y=np.r_[0.,(np.arange(71)+.411)/71,1.];th=(np.arange(91)+.391)*2*np.pi/91;rows=[]
     for rad,u in ((.76,.1),(.85,.8),(.91,1.5)):
         i=int(np.argmin(abs(y-rad)));js=[int(np.argmin(abs(np.angle(np.exp(1j*(th-a)))))) for a in (u,u+np.pi)]
