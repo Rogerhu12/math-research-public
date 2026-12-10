@@ -1,5 +1,5 @@
-2026-12-10 UTC Astra-exact-e68bc6c3-20261206：四真分布伴随run48439114716已接原Gauss源/八片完整R−B_A*Y及16角点真Gram后验。
-同W_A原Γ_r=σ+|δξ|σ_g<6.035906e−14；两物理列/双gauge/P5⊥及真帽全保，未预认未知四投影过门。
-独立稀疏外部48440279300全过；历史日志96698B按a579d45c/0e62c4eb完整索引保留，科学输入不删。
-目录外改动：.github/workflows/exact-nearby-e68-r633-distributed-original-source-actions.yml；原seven core仅抽接口，旧入口/原算式不改。
-host00:34已实测transport失联，pure实际pull核规后暂用根8小文本fallback；恢复即原生Git，最终强球/raw零/同族全部门继续。
+2026-12-10 UTC Astra-exact-e68bc6c3-20261206：原锁Gauss源经完整五边框与两闭方向，|δξ|<2.916566e−8，总|ξ|<1.991521e−7，‖yFR‖<4.958640e−11。
+run48440777138/j148791561465全guard/两S5/同源成功；原真源SHA007744259f、artifact16351601424固定，root亲读原日志及全source。
+高场八槽实轴/.0009已过，.00114粗价未过；同场完整selected lift/64ratio八槽续算，不转为61388逆或raw零。
+目录外新增.github/workflows/exact-nearby-e68-r633-lift-and-eight-jets-of-the-closed-meridian-source.yml及.github/workflows/exact-nearby-e68-r634-read-49-prices.yml；后者只读已成49价。
+宿主仍502；pure实际pull核两README后小文本fallback，CAS即重新实际pull；强uniform/全有限/raw零/固定g全时精确族继续。

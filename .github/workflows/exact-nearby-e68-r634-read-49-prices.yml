@@ -1,0 +1,66 @@
+name: Read the original 49 physical exterior prices
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-read-49-prices.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Pull main, verify rules and read the sealed comparison
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          echo "R634_PRICE_PULL $(date -u --iso-8601=ns) $(git rev-parse HEAD)"
+          rule() {
+            local actual
+            actual=$(git rev-parse "HEAD:$1")
+            echo "R634_PRICE_RULE $1 $actual"
+            if [ "$actual" != "$2" ]; then
+              gh api "repos/$GITHUB_REPOSITORY/git/blobs/$2" --jq .content | base64 -d > "$RUNNER_TEMP/prior"
+              git show "HEAD:$1" > "$RUNNER_TEMP/current"
+              diff -u "$RUNNER_TEMP/prior" "$RUNNER_TEMP/current" || true
+              return 1
+            fi
+          }
+          change=0
+          rule README.md b9484a599d60e395cafa7258690df32bca330fc2 || change=1
+          rule topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || change=1
+          test "$change" -eq 0
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16351097741/zip" > "$RUNNER_TEMP/prices.zip"
+          python - <<'PY'
+          import hashlib, io, json, os, pathlib, zipfile
+          def check(raw, sha):
+              assert hashlib.sha256(raw).hexdigest() == sha, sha
+              return raw
+          def member(raw, name):
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  key, = [n for n in z.namelist() if n.split('/')[-1] == name]
+                  return z.read(key)
+          outer=check((pathlib.Path(os.environ['RUNNER_TEMP'])/'prices.zip').read_bytes(),
+              '014c65216b029c83e6127d1ab312388212b4d21fbace913bdfa70c5c904396f9')
+          inner=check(member(outer,'eight.zip'),'3f1e3677dac5e2cf8d9443e5ad619ef9f415ef976b58676b0d3c82b99900a275')
+          data=json.loads(check(member(inner,'complete-eight-group-exterior.json'),
+              '1ed10ed3ab5396d6ab4ed0d1881358955868a8f43d04667844c0f2d01ce77774'))
+          assert len(data['prices'])==7 and all(len(r)==7 for r in data['prices'])
+          result={'lo':data['lo'],'thresholds':[7190,6887,4464,850,425,85,26],
+              'den':str(2**160),'upper':[[str(int(v[1])) for v in row] for row in data['prices']]}
+          print('R634_49_RAW_UPPER',json.dumps(result,separators=(',',':')),flush=True)
+          PY

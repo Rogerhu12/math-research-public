@@ -1,0 +1,102 @@
+name: Lift the original two closed meridians and measure their actual strong jets
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-lift-and-eight-jets-of-the-closed-meridian-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48440777138
+          artifact-ids: '16351601424'
+          path: ${{ runner.temp }}/closed/response
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48434852873
+          artifact-ids: '16348107421'
+          path: ${{ runner.temp }}/closed/measure
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48430879349
+          artifact-ids: '16346103792'
+          path: ${{ runner.temp }}/closed/fitted
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48344700133
+          artifact-ids: '16305902435'
+          path: ${{ runner.temp }}/closed/physical
+      - name: Evaluate both full meridian columns and all eight strong slots of the added fields
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/science"
+          cp -a "$PHYS" "$src"
+          test "$(git hash-object "$src/r633_five_border_closed_meridian_lift.py")" = e14bcf70e1b92752f6ade75bbffea43a6201bbd9
+          test "$(git hash-object "$src/r633_actual_eight_closed_material_jets.py")" = ab9bbf309a14fe306fc2ef889c19d7910b599252
+          python -m py_compile "$src/r633_five_border_closed_meridian_lift.py" "$src/r633_actual_eight_closed_material_jets.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/closed"
+          mkdir -p input read out
+          cp measure/complete/fitted/*.json read/
+          cp response/read/corrected-bare-force-and-material-reactions.json read/
+          cp measure/complete-material-stress-sums.npz input/
+          ff="$(find fitted -name two-turn-complete-material-responses.json)"
+          cp "$ff" input/
+          report=response/original-source-on-both-closed-meridians.json
+          test "$(sha256sum "$report" | cut -d' ' -f1)" = 007744259fd608f1206ea794e70241265fad71715479a3a06173c33ceaa67e6e
+          pp="$(find physical -name direct-intermediate-closed-wave-jets.npz)"
+          python -u "$src/r633_five_border_closed_meridian_lift.py" input read "$report" out/coupled-closed-meridian-lift.json
+          python -u "$src/r633_actual_eight_closed_material_jets.py" "$report" "$pp" out/actual-closed-high-eight-jets.json
+          sha256sum out/*.json
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl out/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: closed-meridian-lift-and-physical-jets-${{ github.run_id }}
+          path: ${{ runner.temp }}/closed/out
+          if-no-files-found: warn
+          retention-days: 7
