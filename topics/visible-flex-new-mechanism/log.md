@@ -404,3 +404,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 [分片1/4](results/R940-a-transverse-position-gap-separates-gauss-sheets-while-preserving-every-doubly-normal-chord-of-the-original-torus.md)48537267476同初g上峰.93374785、H跨.13797137、有限焦.99948226；两宏>.30022320/.56856770D₀，δE>.17555852，整分片间隙/管未证。
 
 - 2026-12-10 A：[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)。负纬由同方位Yz单调，正纬由镜向支撑，统一A流给全管。
+
+- [同腰较强负带与全纬曲率矩](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新恒负段的两供体长度差数值异号。任正径盘W′=2CC′(ab−K)，给周向曲率方差及混合项的整圈预算。

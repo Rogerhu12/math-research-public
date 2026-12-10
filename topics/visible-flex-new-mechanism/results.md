@@ -6,6 +6,8 @@
 
 ## 最近入口
 
+- [同腰较强负带与全纬曲率矩](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新恒负段的两供体长度差数值异号。任正径盘W′=2CC′(ab−K)，给周向曲率方差及混合项的整圈预算。
+
 - [2026年闭曲面的符号构造与真直母线](results/R940-a-straight-ruling-during-a-fixed-rim-motion-bounds-the-material-amplitude-of-continuous-sign-interpolations.md)：12月4日作者稿Thm1.1为正亏格不可数精确等距像。原离散符号的逐条连续振幅插值在各自直母线过零时受共同g约束，$.3D₀$必须ε≥9/209；其余未知等距路径不受这个限定。
 
 - [原解析Beta真连续腰带](results/R940-the-literal-two-ended-reflected-beta-belt-has-a-certified-complete-one-ppm-metric-through-the-positive-exit.md)：单位置完整三Gram统一相对误<.621351ppm，全部12288角胞/全深已封。

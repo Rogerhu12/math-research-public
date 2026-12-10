@@ -1,0 +1,35 @@
+{
+  "scale_num": 6,
+  "scale_den": 5,
+  "Tcap": 0.66,
+  "depth": 0.36,
+  "tail_den": 131072,
+  "new_tail": true,
+  "bulk": 12288,
+  "blend": 2048,
+  "flat": 1536,
+  "resolutions": [
+    65536
+  ],
+  "exposure_bins": 1024,
+  "nodes": 3072,
+  "levels": 96,
+  "center_radii": [
+    1.156,
+    1.166,
+    1.172
+  ],
+  "heights": [
+    0.62,
+    0.75,
+    0.9,
+    0.96,
+    1,
+    1.035,
+    1.075,
+    1.13
+  ],
+  "support_tol": 0.00001,
+  "gap": 0.002,
+  "origin_ball": 0.001
+}

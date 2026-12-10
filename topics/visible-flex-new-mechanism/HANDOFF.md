@@ -12,15 +12,11 @@
 
 [加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；新4.24口真实4096角异号已得，原径向在新物负。
 
-## B global：真负肩、圆座耗尽与剩余整帽
+## B global：保留真扫圆腰，改变负径规
 
-[整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。
+[原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
 
-48526952852/J149084090026 严付新Beta整负带到横截K=0末圈的C⁴位置、双焦<.957895、正流>.0379391、D<2.888022及真正quarter扫座。旧正径帽在.8845量规全窗已由48541430974两镜长严排；同腰换负径规。[正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)。[证明与真实末圈](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)。
-
-[长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
-
-[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：精确锁住原/第六Beta镜经线及其口，所有正径g的整闭厚度分别须r<.084834/.084395，同非圆初体却需r>.27257890（48511014871）。新物48510424151重选两经线，真极及末K=.025下三窗同一正c(s)两矩/逐弧焦均数值通过；整盘尚需同一g与连续管。旧解析Beta的[整条具体带](results/R940-the-literal-two-ended-reflected-beta-belt-has-a-certified-complete-one-ppm-metric-through-the-positive-exit.md)48517133926已付12288角胞×全深相对谱<.621351ppm，同物r=.294全焦<.99435、支撑>.361449。[新真弱圆座](results/R940-a-protected-circular-sector-on-a-nonround-beta-waist-accommodates-the-entire-quarter-sweep-but-is-no-longer-forced-at-the-positive-exit.md)48517216247已严过完整quarter sweep，保留纵向半宽.01、双侧深.002，强制圆扇在变号前耗尽。非圆自体若有完整共同g、真管及D₀<2.94833，可接小凹片得非恒像；新末圈二导网差.1844，整带/正帽仍欠。
+[同腰新带与整纬矩](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)取−9/25至.36、再经1/131072宽真横截口。恒负段真实样本两供体镜长度差−.043416与+.775499；需在同一新抛物口付全曝光和等长，再使整正帽真实度量径向。角均Codazzi给W=(Ca)²+C′²与全纬曲率方差预算。整g或1ppm和冻结精化仍欠。
 
 ## C exact jet extension
 

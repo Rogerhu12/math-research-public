@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同一受保护腰换−9/25真带](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新恒负段的真实供体两镜差已数值异号。目标是在该物的抛物端构造全正帽，保同一受保护座、真实滚动管与径向共同g。即使可精确调等两镜长，整盘仍须旋转等距；W′=2CC′(ab−K)给各纬方差的必要预算。原−1/4末口不再继续。
+
 [真Beta旧口全部量规排除](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)：48541430974合并两条有向真轴、所有极高与真D，原−1/4至.42的正帽在所有凭.8845证宏的D₀≤2.948333336均不能实现精确径g。最后42个R窗Lx−Ly>.0119488257；小R另已兼覆。全时管双宏的旧实物仍在，但停止给其固定口添正帽，转同一真扫腰的新负曲率开发。不是ppm下界。
 
 B：[真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)的24组全盘实测以48533970575原件1c89e273收尾。独立96×320、12迹P1能谱[.78577683,1.28031236]，原Gauss材料三Gram峰75.20，均无连续误差界。48518147713旧另一帽的射线中批失正、积分位置偏差达1.32，不能用作全盘内距证。全闭几何与双宏另由f5e86e28严格支付。当前同时改真实正帽物形、边迹能量和谐坐标推前面积；根所排旧原两盘/U/长短鼻的六标固定放置须换运动。
