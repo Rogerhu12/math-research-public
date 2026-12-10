@@ -1,0 +1,75 @@
+# The additive convolution of the two original sections and the spectrum of the translated ordinary tangent
+
+Work at a sufficiently large good ordinary prime \(q=\pi\bar\pi\) for the two marked degree-ninety sections \(C=s_{225}\) and \(V=a_{5625}/a_{5625}(0)\) on \(E:y^2=x^3+1\). Use the place where \(\pi\) is connected and the original Igusa isomorphism. The sections have expansions \(C(z)=35z^6+O(z^{12})\), \(V(0)=1\) in the same reduced frame. For \(s\ge2\), put \(N=q^s\) and let \(u_{S,s}(j)\) be the mass of \(j+N\mathbf Z_q\) in the full additive measure of \(S=C,V\). In this note all Fourier transforms are on the additive group of order \(N\). Write \(K_{S,s}\) for the circulant of convolution by its mass vector. The native test is the logarithm on the multiplicative units.
+
+## The section quotient on the actual finite group
+
+Let \(R=C/V\), a rational function on \(E\). Over the study ring of integers the circulant
+\[
+                  K_{R,s}=K_{C,s}K_{V,s}^{-1}
+\]
+is defined integrally. Its Fourier eigenvalue at an additive character with parameter \(\zeta\) is precisely \(R(Q)\), where \(Q=\iota^{-1}(\zeta)\in E[\pi^s]\). Indeed the finite group algebra is the quotient of the integral Amice ring by \((1+T)^N-1\). The two series evaluate in the same connected torsion frame, whose factor cancels in the ratio. This uses the algebraic evaluation on the actual connected ray; the individual cylinder masses themselves are on the opposite ray. See [the two marked Fourier transforms](2026-12-10-the-exact-opposite-ray-fourier-transform-of-every-ordinary-cylinder-of-the-original-section.md). At \(Q=O\) the eigenvalue is zero. The unit augmentation of \(V\) makes \(K_{V,s}\) invertible over the study ring at every depth.
+
+In this ring \(R\) has Amice series \(T^6\) times a unit, by its displayed order, the Igusa unit, and \(q\nmid35\). Its Smith factors therefore consist of \(N-6\) units, five factors \(q^s\), and one zero. To see this, the cokernel is the quotient by \(T^6\) and \((1+T)^N-1\). Modulo \(T^6\) the second polynomial equals \(NT\) times an integral unit, since \(\binom Nj/N=\binom{N-1}{j-1}/j\) for \(1\le j\le5\).
+
+Fix a finite set \(S_0\) of rational primes for integral models, vertical factors, intersections between distinct zeros and poles of \(R\), and the fixed torsion in the divisors. After exclusion of finitely many \(q\), no nonzero point of \(E[\pi^\infty]\) is a zero of \(V\) in characteristic zero. Indeed its divisor is fixed and has finitely many torsion points. At every exterior place \(v\nmid S_0q\), in a common number field containing the torsion and Fourier roots, the finite Fourier matrix and its inverse are integral. The nonzero-mode Smith exponents of \(K_{R,s}\) there are exactly the valuations \(v(R(Q))\), sorted. They are all nonpositive. In fact the divisor of \(C\) is supported on fixed prime-to-\(q\) torsion, including the origin, by [the six sigma factors](2026-12-08-the-six-sigma-factors-of-the-degree-ninety-section-and-the-fixed-ratio-of-the-two-physical-axes.md). Such torsion cannot collide with a nonzero \(q\)-primary point at these places. The rigidifying sigma factor is an exterior unit, as follows from the unit derivative of the odd separable division polynomial at a nonzero kernel point. Consequently \(C_\pi(Q)\) is an exterior unit. A negative exponent of \(K_{R,s}\) is the negative of the intersection multiplicity of \(Q\) with the zero divisor of \(V\).
+
+In particular let \(P\) run through the nontorsion poles of \(R\), of multiplicity \(e_P\). Every individual minor of \(K_{R,s}\) has absolute exterior denominator height at most
+\[
+                  N\sum_P e_P\widehat h(P)+O_{C,V}(1).                 \tag{1}
+\]
+Cauchy–Binet uses each nonzero Fourier label at most once. At an exterior place, summing the intersections with \(P\) over the full kernel gives at most the formal depth of \([\pi^s]P\) when it reduces to \(O\), and zero otherwise. The derivative of \([\pi^s]\) is a unit there. The sum of these depths with the normalized logarithmic weights is at most \(h(x([\pi^s]P))/2=N\widehat h(P)+O_E(1)\). This upper bound needs no lower estimate for an elliptic logarithm. Torsion poles have no exterior contribution after the fixed exclusions.
+
+## All additive translates of the native finite-level measurement
+
+For a unit \(j\bmod N\), let \(L_s(j)\in[0,q^{s-1}-1]\) be the integer representing \(\log\langle j\rangle/\log(1+q)\bmod q^{s-1}\). Set \(L_s(j)=0\) on nonunits. Define
+\[
+       A_s(t)=\sum_{j\bmod N} L_s(j+t)u_{C,s}(j)
+              =\sum_{j\bmod N} L_s(j+t)(K_{R,s}u_{V,s})(j).           \tag{2}
+\]
+The equality is exact. In particular \(A_s(0)\equiv M\bmod q^{s-1}\), where \(M\) is the [original tame-trivial tangent](2026-12-10-the-complete-native-logarithmic-tangent-at-an-ordinary-prime-from-one-opposite-isogeny.md). The unit reference in that tangent comparison is retained. The rational function \(R\) acts here by additive convolution before applying the multiplicative logarithm.
+
+The circulant \(K_{A,s}\) of (2) has rank \(N-1\) in characteristic zero. At every exterior place its Smith exponents on the augmentation summand are exactly those of convolution by the explicit integer vector \(L_s\) on that summand. This follows by integral Fourier diagonalization: the Fourier transform of (2) is the Fourier transform of \(L_s\) times \(C_\pi(Q)\) with the inverse label for \(C\). Every such nontrivial factor \(C_\pi(Q)\) is a unit. Thus even the exterior poles in (1) cancel upon application to the original reference. Moreover the entries \(A_s(t)\) have unit exterior content. Indeed the image of \(L_s\) on the nontrivial Fourier summand has unit content: otherwise its reduction would be constant in the original coordinates, whereas \(L_s(1)=0\) and \(L_s(1+q)=1\). Its trivial Fourier component is killed by \(C(O)=0\).
+
+Normalize \(v_q(q)=1\). At a character of exact order \(q^k\) the valuation of the Fourier coefficient of \(A_s\) is
+\[
+ \begin{cases}
+ s-1+6/(q-1),& k=1,\\[2mm]
+ s-1-(q-7)/\varphi(q^k),& 2\le k\le s .
+ \end{cases}                                                         \tag{3}
+\]
+Here the Fourier transform is the unnormalized sum. For the proof, summing \(L_s\) over lifts of a unit modulo \(q^k\) gives \(q^{s-k}L_k\) plus a constant on the units: the logarithm indices of the lifts run once through the corresponding arithmetic progression. For \(k\ge2\) that constant has zero primitive Fourier coefficient. For \(k=1\) the sum at each nonzero class is \(q^{s-1}(q^{s-1}-1)/2\), and the sum of the nontrivial \(q\)th roots is \(-1\).
+
+For \(k\ge2\) expand \(L_k\) in its \(k-1\) base-\(q\) digits. The first \(k-2\) digits, extended by zero on the nonunits, are periodic modulo \(q^{k-1}\). Their primitive Fourier coefficients vanish exactly. Write \(d\) for the remaining digit. For a unit \(a\bmod q^{k-1}\) the increment of \(d(a+bq^{k-1})\) modulo \(q\) equals \(b/a\) relative to \(d(a)\). This is the logarithm addition formula and \(\log(1+q)/q\equiv1\bmod q\). To evaluate the polynomial of the digit vector write \(X=1+T\). In characteristic \(q\) its constant-in-\(b\) part is divisible by \(T^{\varphi(q^k)}\). Its remaining part is
+\[
+ -X^{q^{k-1}}T^{(q-2)q^{k-1}}
+       \sum_{\substack{0\le a<q^{k-1}\\q\nmid a}}a^{-1}X^a .
+\]
+The sum has \(T\)-order \(q^{k-1}-q+1\): the lifts of \(1,\ldots,q-1\) give \(T^{q^{k-1}-q}\), and \(\sum_{a=1}^{q-1}a^{-1}X^a\) has zero constant and nonzero linear coefficient at \(X=1\). Consequently the total order is \(\varphi(q^k)-(q-1)<\varphi(q^k)\). At a primitive root this gives precisely the valuation of the digit transform, since a coefficient divisible by \(q\) has strictly higher valuation. Restoring \(q^{k-2}\) and the number of lifts gives \(s-1-(q-1)/\varphi(q^k)\). The factor from the original section contributes \(6/\varphi(q^k)\), proving (3) and the rank assertion.
+
+Two integral consequences describe the size of this same matrix. Its rank modulo \(q\) is exactly \(2q-7\). Indeed \(L_s\bmod q\) is periodic modulo \(q^2\). Thus its polynomial has \(T\)-order \(N-q^2+\varphi(q^2)-(q-1)=N-2q+1\), by the preceding calculation at \(k=2\). Convolution by \(C\) adds six, and \(T^N=0\) in the special fibre. Also every cofactor of \(K_{A,s}\) has the same valuation
+\[
+            (N-1)(s-1)+6-(s-1)(q-7)-s .                              \tag{4}
+\]
+Its two null lines are the constant line. The signed cofactor is the product of all nontrivial Fourier eigenvalues divided by \(N\), by the adjugate on that line. Formula (4) follows from (3). In particular the translate vector has unit content at the study place too.
+
+## Precision at the specified center and its nearby translates
+
+For \(t\in q\mathbf Z_q\) let \(M(t)\) be the integral of \(\log\langle x+t\rangle/\log(1+q)\) over the original units with respect to \(\mu_C\). For every \(b\ge1\),
+\[
+ M(t)\equiv M(0)\pmod {q^{6b-1}}\quad(t\in q^b\mathbf Z_q),\qquad
+ A_s(t)\equiv M(0)\pmod {q^{\min(s-1,\,6b-1)}}.                     \tag{5}
+\]
+Indeed the convergent logarithm expansion gives
+\[
+ M(t)-M(0)=\frac{1}{\log(1+q)}
+       \sum_{\substack{n\ge1\\6\mid n}}
+       \frac{(-1)^{n-1}t^n}{n}\int_{\mathbf Z_q^\times}x^{-n}\,d\mu_C(x).
+\]
+All other terms vanish by the exact \(\mu_6\)-invariance of the original measure. For \(q>7\), \(bn-v_q(n)\ge6b\) on the displayed terms. Approximation shell by shell by \(L_s\) gives the second congruence. In particular at depth \(s\) all \(q^{s-\lceil s/6\rceil}\) translates with \(t\equiv0\bmod q^{\lceil s/6\rceil}\) give the native answer at full precision \(q^{s-1}\).
+
+The first nonzero Taylor degree \(n_0\) of \(M(t)-M(0)\) satisfies \(6\mid n_0\) and \(6\le n_0\le q-7\). For \(n=q-7\), the moment modulo \(q\) equals the full sixth moment because \(x^{-(q-7)}\equiv x^6\) on units and \(x^6\equiv0\) on nonunits. Its value is \(35\cdot6!\) times the sixth power of the Igusa unit. Hence if \(I=\int_{\mathbf Z_q^\times}x^{-n_0}\,d\mu_C(x)\), then uniformly for \(v_q(t)=b\) sufficiently large one has
+\[
+        v_q\big(M(t)-M(0)\big)=b n_0+v_q(I)-1 .
+\]
+Here \(q\nmid n_0\); the remaining convergent tail has strictly larger valuation for large \(b\). The estimates (3) and (5) respectively control the full spectrum and the evaluations returning to the specified tangent. A value in (5) with valuation below its precision proves \(M(0)\ne0\). Proving this for infinitely many study primes requires control of the sum at these particular translates.
