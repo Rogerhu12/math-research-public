@@ -83,3 +83,7 @@ The geometric and Gram bounds refer to this single physical field at $t=.15$. It
 | 5 | 173932 | 148805951625 | 16353873143 | `a9ab7da67c95f083d67259108e760acced920c38d518549f7d737bd816499238` |
 | 6 | 177452 | 148805951714 | 16353961203 | `710319c4bd8a5f129352447d356b5d7d42541d2c08e9020c3091caec8c630376` |
 | 7 | 368296 | 148805951692 | 16354440899 | `d2c049569d98f3e37ea52ab4d37a7fa5c8e53149292f88fe5c342119070914bb` |
+
+## Twenty further physical steps at the fixed time $t=3/20$
+
+Run `48443226251`, job `148800100027`, restored the actual 27-step coefficients. Its true stationary-point and radial-seam search found $r\max|\kappa|=1.037088277$ on that input. Twenty accepted physical updates reduced this measured quantity to $.974633301$. The complete relative tensor peak against $g_*=(F'_0)^*e$ fell from $.080678560$ to $.035792113$. The spatial search held over four thousand previously encountered contact locations at the last step. An independent grid with 229 interior radii and 351 longitudes returned spectrum $.035768845$, focal ratio $.974612497$, and nearest ordinary-ball ratio $.973230628$. The two reflected caps retain the same prescribed waist. Artifact `16354107182`, 11,487 bytes, ZIP SHA `2e10fe0cbc5f98ead02488e3acc80f16967ba2390b701acf915ea113583a2c9d`, stores the actual physical coefficient array and accepted-step history. All reported maxima here are finite evaluations of this 47-step object. The full-domain tube certificate above uses the separately identified `3eda42` object.

@@ -79,13 +79,15 @@ class Exchange:
         if str(res.status) not in ('Solved','AlmostSolved'):return None,dict(status=str(res.status),rows=len(rhs))
         z=np.asarray(res.x);return scale*z[:-1],dict(status=str(res.status),rows=len(rhs),epigraph=float(z[-1]),step=float(np.linalg.norm(scale*z[:-1])))
 def run(root,out):
-    out.mkdir(exist_ok=True);world,=root.rglob('frozen-closed-polynomial-cap-and-mass.npz');data,=root.rglob('actual-cap-015-geometry-return.npz');w=World(world);waist=Waist(w);sv=np.load(data)
+    out.mkdir(exist_ok=True);world,=root.rglob('frozen-closed-polynomial-cap-and-mass.npz');saved=list(root.rglob('actual-015-closed-cap-after-focal-exchange.npz'));data,=saved or list(root.rglob('actual-cap-015-geometry-return.npz'));w=World(world);waist=Waist(w);sv=np.load(data)
     if float(sv['t'])!=.15:raise ValueError('wrong physical time')
     x=sv['world'].copy();ns=int(sv['ns']);mm=int(sv['mm'])
     # Include every original within-material Hermite seam as well as its center and every soft field seam. Store in chunks.
     y=np.unique(np.r_[np.arange(1024)/1024,np.arange(ns)/ns,1-1e-7]);th=2*np.pi*(np.arange(287)+.267)/287
     banks=[Cap(w,waist,j,th,.15,ns,mm) for j in np.array_split(y,12)]
     ex=Exchange(w,waist,ns,mm);sites=set();history=[];trust=.085
+    if saved:
+        prior,=root.rglob("actual-015-focal-exchange.json");old=json.loads(prior.read_text());sites.update((float(z[1]),float(z[2])) for row in old["history"] for z in row["worst"]);print("RESTORED PHYSICAL COEFFICIENTS AND PREVIOUS ACTIVE MATERIAL ADDRESSES",len(sites),flush=True)
     def wide(x,refine=False):
         seeds=[];p=dict(focal=0.,peak=0.,support=1e10)
         for c in banks:
@@ -96,9 +98,9 @@ def run(root,out):
             tag='focal' if k<2 else 'peak';p[tag]=max(p[tag],val)
         return p,seeds+extra
     p,ss=wide(x,True);print('RESTORED TRUE CONTINUOUS EXTREMA SEARCH',json.dumps(dict(price=p,worst=[max((t for t in ss if t[0]==k),key=lambda t:t[3]) for k in range(4)])),flush=True)
-    for it in range(20):
+    for it in range(24 if saved else 20):
         sites.update((y,u) for k,y,u,v in ss);phys=p['focal']>.981
-        caps=dict(g=max(.087,p['peak']+.002),f=.989)
+        caps=dict(g=(min(.087,p['peak']+.001) if saved else max(.087,p['peak']+.002)),f=.989)
         dx,lp=ex.linear(sites,x,phys,caps,trust);accepted=False
         if dx is not None:
             for j in range(10):
@@ -120,5 +122,8 @@ def run(root,out):
             trust*=.35;print('NO TRUE FOCAL EXCHANGE',it,lp,trust,flush=True)
             if trust<.0003:break
     h=Cap(w,waist,np.r_[0.,(np.arange(229)+.533)/229,1-1.3e-7],2*np.pi*(np.arange(351)+.317)/351,.15,ns,mm)
-    fine=h.audit(x,True);last=dict(history=history,price=p,independent=fine);(out/'actual-015-focal-exchange.json').write_text(json.dumps(last,separators=(',',':')));print('INDEPENDENT ACTUAL FOCAL EXCHANGE RETURN',json.dumps(dict(steps=len(history),price=p,fine=fine)),flush=True)
+    fine=h.audit(x,True);import hashlib
+    target=out/'actual-015-closed-cap-after-focal-exchange.npz'
+    if target.exists():print("FINAL PHYSICAL COEFFICIENT SHA256",hashlib.sha256(target.read_bytes()).hexdigest(),flush=True)
+    last=dict(history=history,price=p,independent=fine);(out/'actual-015-focal-exchange.json').write_text(json.dumps(last,separators=(',',':')));print('INDEPENDENT ACTUAL FOCAL EXCHANGE RETURN',json.dumps(dict(steps=len(history),price=p,fine=fine)),flush=True)
 if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]))

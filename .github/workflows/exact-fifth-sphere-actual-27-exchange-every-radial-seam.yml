@@ -1,4 +1,4 @@
-name: Exchange the true stationary and radial seam contacts of the saved 27-step fifth-sphere cap
+name: Exchange the true stationary and radial seam contacts of the attained 47-step fifth-sphere cap
 on:
   push:
     paths:
@@ -39,14 +39,14 @@ jobs:
           gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
           echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
           python -m zipfile -e finite.zip finite
-          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16352522407/zip > partial.zip
-          echo "4c68e3b2fd542f0a63aa35f9d3026297f59e27f1afd0fa37c0d3f1ba1a65a2f9  partial.zip" | sha256sum --check
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16354107182/zip > partial.zip
+          echo "2e10fe0cbc5f98ead02488e3acc80f16967ba2390b701acf915ea113583a2c9d  partial.zip" | sha256sum --check
           python -m zipfile -e partial.zip finite
       - run: |
           python topics/visible-flex-new-mechanism/scripts/r940_exchange_true_radial_seams_and_angular_extrema_of_the_last_27_step_macro_waist_cap_against_its_unchanged_physical_metric.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: true-focal-exchange-on-the-27-step-complete-cap-${{ github.run_id }}
+          name: true-focal-exchange-continuation-from-the-47-step-complete-cap-${{ github.run_id }}
           path: responses/
           retention-days: 30
