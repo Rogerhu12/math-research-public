@@ -1,4 +1,4 @@
-name: Retune physical shoulder metrics and measure two cubic resonant boundary rows
+name: Test waist-normalized true polar buffers for the two R1576 meridian heights
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  detuning:
+  physical_polar_buffer:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -39,59 +39,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Recover the four exact pure modules
+      - name: Recover the self-contained physical buffer input
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/impedance"
-          t=topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer
-          git show "HEAD:$t/actual_r1511_outer.py" > "$RUNNER_TEMP/impedance/old.py"
-          git show "$GITHUB_SHA:$t/alternating_physical_tail.py" > "$RUNNER_TEMP/impedance/alternating_physical_tail.py"
-          git show "$GITHUB_SHA:$t/hermite25_right_bridge.py" > "$RUNNER_TEMP/impedance/hermite25_right_bridge.py"
-          git show "$GITHUB_SHA:$t/physical_primary_phase.py" > "$RUNNER_TEMP/impedance/physical_primary_phase.py"
-          git show "$GITHUB_SHA:$t/hermite_nojump_finite_pole.py" > "$RUNNER_TEMP/impedance/hermite_nojump_finite_pole.py"
-          git show "$GITHUB_SHA:$t/hermite_mirror_waist.py" > "$RUNNER_TEMP/impedance/hermite_mirror_waist.py"
-          git show "$GITHUB_SHA:$t/hermite_mirror_cubic_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_cubic_jets.py"
-          git show "$GITHUB_SHA:$t/hermite_mirror_multiple_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_multiple_jets.py"
-          git show "$GITHUB_SHA:$t/hermite_physical_detuning.py" > "$RUNNER_TEMP/impedance/hermite_physical_detuning.py"
-          cd "$RUNNER_TEMP/impedance"
-          python - <<'PY'
-          import ast,hashlib
-          from pathlib import Path
-          for fn,b,h in [('hermite_physical_detuning.py',7718,'b403ebcc7b27e66a5ccedc21bce6f9d6ce7c1d11'),('hermite_mirror_multiple_jets.py',7875,'7445a066d96d53b4ae26faf1fb4d59646b99def9'),('hermite_mirror_cubic_jets.py',10236,'40958d731fdb01d37543a8e6a60a057627353d39'),('hermite_mirror_waist.py',8940,'031f6873c46fe63e8996dd761b40957fcb1fdfa4'),('hermite_nojump_finite_pole.py',5639,'d41d162e092bfffec25ca431bdf084740e3a56cc'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
-              v=Path(fn).read_bytes()
-              assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
-          t=Path('old.py').read_text()
-          fn=next(a for a in ast.parse(t).body if isinstance(a,ast.FunctionDef) and a.name=='finite_first_field')
-          Path('finite_price.py').write_text('import numpy as np\n'+ast.get_source_segment(t,fn)+'\n')
-          PY
+          mkdir -p "$RUNNER_TEMP/physical"
+          cd "$RUNNER_TEMP/physical"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/r1576_inner_height_buffer.py" > r1576_inner_height_buffer.py
+          test "$(wc -c <r1576_inner_height_buffer.py)" = 11559
+          test "$(git hash-object r1576_inner_height_buffer.py)" = 92dc5bfa6d3a7a24ef891acf21714600858bfaa4
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile finite_price.py alternating_physical_tail.py hermite25_right_bridge.py physical_primary_phase.py
-      - name: Verify the original broad mirrored sphere archive and read the chosen frozen word
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/impedance"
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16391035977/zip" > parent.zip
-          echo '4b3ff19356ba6066396ec73abc30898e986468d9225077a8805e197f28861efa  parent.zip' | sha256sum --check -
-          mkdir mirror_parent
-          python - <<'PY'
-          import zipfile,pathlib
-          with zipfile.ZipFile('parent.zip') as z:
-              key=next(n for n in z.namelist() if n.split('/')[-1]=='records.json')
-              pathlib.Path('mirror_parent/records.json').write_bytes(z.read(key))
-          PY
-      - name: Scan 81 changed physical metrics and complete every selected cubic boundary solve
+          python -m py_compile r1576_inner_height_buffer.py
+      - name: Complete all thirty physical two-frequency and height fits
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
-          cd "$RUNNER_TEMP/impedance"
-          python hermite_physical_detuning.py
+          cd "$RUNNER_TEMP/physical"
+          python r1576_inner_height_buffer.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-physical-annulus-secondary-mode-detuning
-          path: ${{ runner.temp }}/impedance/detuning_native
+          name: sp-r1576-truly-matched-inner-height-buffers
+          path: ${{ runner.temp }}/physical/physical_inner_buffer_native
           if-no-files-found: error
