@@ -1,4 +1,4 @@
-name: Fit shared radial ring velocities in both metric windows on the corrected marked cap
+name: Delay the full spatial macro cap across material depth and restore each true closed angular speed
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_delay_the_actual_marked_cap_at_each_material_depth_and_restore_its_full_closed_spatial_angular_tangent.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_positive_terminal_waist_curvature_radius_at_fixed_width_perimeter_and_two_true_macro_marks.py
@@ -262,15 +263,23 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406499559/zip" > full-spatial-closure.zip
           echo "d44c49e5aecce42ca43818748c2289d78d6b5aabc88e0c0cc59d0e9b4bae0041  full-spatial-closure.zip" | sha256sum --check
           python -m zipfile -e full-spatial-closure.zip auxiliary
-      - name: Integrate nonlinear ring center corrections and reprice all three metric entries and contacts
+      - name: Restore verified center-window input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16409450021/zip" > center-window.zip
+          echo "58cec954b7c7eec1fa0eb1bbd4b4ebf3f2fc75936860baae80bb334bd2c5cd33  center-window.zip" | sha256sum --check
+          python -m zipfile -e center-window.zip auxiliary
+      - name: Integrate the complete retimed spatial angular primitive and test the fixed initial metric
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py
-          python r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_delay_the_actual_marked_cap_at_each_material_depth_and_restore_its_full_closed_spatial_angular_tangent.py
+          python r940_delay_the_actual_marked_cap_at_each_material_depth_and_restore_its_full_closed_spatial_angular_tangent.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: two-sided-center-velocity-and-actual-full-cap-metric-${{ github.run_id }}
+          name: complete-depth-retimed-closed-spatial-macro-cap-and-its-physical-second-jets-${{ github.run_id }}
           path: responses/
           retention-days: 30
