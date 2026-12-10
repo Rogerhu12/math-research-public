@@ -95,3 +95,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.416.** [Direct ramified interpolation of the transferred Rankin periods](results/R57-four-hundred-sixteenth-supplement-direct-ramified-interpolation-of-the-transferred-rankin-periods.md). Conjugate CM lifts in one disk give a direct analytic series and its first ramified digits on the actual transfers.
 
 - **R57.417.** [Reflection on the ramified disk and the first possible quadratic digit](results/R57-four-hundred-seventeenth-supplement-exact-reflection-and-the-quadratic-digit-at-the-ramified-prime.md). The twisted analytic function is even and anti-invariant. One quadratic residue tests simultaneous sharpness at every depth.
+
+- **R57.418.** [One Rankin system per original row for arbitrarily many prescribed coefficient primes](results/R57-four-hundred-eighteenth-supplement-one-rankin-system-for-arbitrarily-many-prescribed-original-primes.md). One system per row accommodates any prescribed finite set of large primes, and rational systems work at all prescribed depths.

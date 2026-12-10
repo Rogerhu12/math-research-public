@@ -36,6 +36,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-seventeenth-supplement-exact-reflection-and-the-quadratic-digit-at-the-ramified-prime.md)：共轭端点与 Fricke 对合给归一化后的偶函数，必有双零，R416 一阶测试永不命中。按两个端点统一标尺，在 $k=q^{n-1}u$ 处至少有 $2(n-1)+3/2$ 价；一条二次数字决定所有深度是否等号。
 
+## R418：任意预指定多素数的同一非零 Rankin 系统
+
+[全证](results/R57-four-hundred-eighteenth-supplement-one-rankin-system-for-arbitrarily-many-prescribed-original-primes.md)：任意有限批充分大素数（含两型），每行一个共同权 (2,5) 非零中心张量处处含指定原严格模 p 类。任取各自深度，同域同角色的共同高权可取有理系数并全深注入，中心非零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -44,6 +48,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端再中断后暂以小文本同步。
 
-下一步：比较原严格群与反射后二阶系数；继续多素数同时作用于同一个秩四张量。
+下一步：求两行中心值的固定平方类和实际高权共同分母；比较同一系统的全部指定素数。
 
-最近读点：87050df3d03917257ca52b40cefb5ac3e76e2093
+最近读点：7a94493214d309a7d82655886235d5e839c0114a
