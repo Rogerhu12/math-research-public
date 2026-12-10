@@ -1,0 +1,433 @@
+name: Complete fifth-order polar metric compatibility after the cubic return
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-physical-polar-fifth-order.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Full fifth on changed saddle ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["-1.5", "0", "1.5"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 340a5053a897eb7375fac554c3b6a8bed47e5a6a
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrate the regular pole line and the full second field on each frozen cap
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/closed-cap-cubic"
+          cd "$RUNNER_TEMP/closed-cap-cubic"
+          cat > cap.py <<'FROZEN_PARENT_CUBIC'
+          """Full global second field and resonant cubic integral on the short matched caps.
+          No frozen scalar-fit or previous optimization is repeated. Both mesh levels
+          apply to each fixed physical input, with its central cylinder included.
+          """
+          import json
+          import os
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.integrate import solve_ivp, simpson
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import brentq
+          
+          BE=0.105
+          QANG=np.arange(24)*2*np.pi/24
+          COS2=np.cos(2*QANG)
+          SIN2=np.sin(2*QANG)
+          COS4=np.cos(4*QANG)
+          SIN4=np.sin(4*QANG)
+          
+          def ivp(fun,interval,y):
+              result=solve_ivp(fun,interval,y,method="DOP853",rtol=2e-11,
+                               atol=4e-13,dense_output=True)
+              if not result.success:
+                  raise ValueError(result.message)
+              return result.sol
+          
+          def ease(t):
+              return t*t*(3-2*t)
+          
+          def mother(u,eta,J,n):
+              intervals=[0.,BE,BE+eta,BE+u,BE+u+eta]
+              state=np.array([1.,0.,1.,0.,1.,0.])
+              samples=[]
+              for region,(lo,hi) in enumerate(zip(intervals,intervals[1:])):
+                  def pot(x):
+                      if region==0:return 0.
+                      if region==1:return ease((x-lo)/(hi-lo))
+                      if region==2:return 1.
+                      return 1.-(1.+J)*ease((x-lo)/(hi-lo))
+                  def derivatives(x,Y):
+                      r,rp,a,ap,h,hp=Y
+                      p=pot(x)
+                      return [rp,p*r,ap,-3*p*a,hp,-15*p*h]
+                  solution=ivp(derivatives,(lo,hi),state)
+                  state=solution(hi)
+                  if n:
+                      points=np.linspace(lo,hi,n+1)
+                      q=np.array([pot(x) for x in points])
+                      samples.append((points,*solution(points),q))
+              return state,samples
+          
+          def design(u,eta,n):
+              nominal=((np.tanh(u)+np.sqrt(3)*np.tan(np.sqrt(3)*u))/2)**2
+              def aim(J):
+                  (r,rp,a,ap,_,_),_=mother(u,eta,J,0)
+                  return ap/a-rp/r+2*np.sqrt(J)
+              J=brentq(aim,.25*nominal,3.5*nominal,xtol=2e-13)
+              (r,rp,a,ap,_,_),pieces=mother(u,eta,J,n)
+              x=-rp/(r*np.sqrt(J))
+              if not -1<x<0:raise ValueError("ellipsoidal return")
+              H=1/(np.sqrt(J)*(1-x*x));R=r/np.sqrt(1-x*x);c=BE+u+eta-H*x
+              return dict(J=J,H=H,R=R,c=c,x=x,exitA=a,match=aim(J)),pieces
+          
+          def modes(source,k,angle):
+              return 2*np.mean(source*angle,axis=1) if k else np.mean(source,axis=1)
+          
+          def products(X,Y):
+              return sum(a*b for a,b in zip(X,Y))
+          
+          def fields(r,rp,a,ap):
+              f=(-r*ap-3*rp*a)/4
+              fp=-rp*ap
+              ar=a[:,None];pr=ap[:,None];fr=f[:,None];gr=fp[:,None]
+              zero=np.zeros_like(ar)
+              Vz=(pr*COS2,-.5*pr*SIN2,gr*COS2)
+              Vq=(-1.5*ar*SIN2,zero,-2*fr*SIN2)
+              Vzq=(-1.5*pr*SIN2,zero,-2*gr*SIN2)
+              P=-.5*products(Vz,Vz);Q=-.5*products(Vq,Vq)
+              Qp=-products(Vzq,Vq); B=-products(Vz,Vq)
+              values=[]
+              for j,ang in ((0,1.),(4,COS4)):
+                  p=modes(P,j,ang);q=modes(Q,j,ang);qp=modes(Qp,j,ang)
+                  b=modes(B,j,SIN4) if j else 0.
+                  e=qp-2*rp*q/r-j*b
+                  values.append((p,q,qp,e))
+              return values,(Vz,Vq,Vzq)
+          
+          def integrate_scalar(x,y):
+              return float(simpson(y,x=x))
+          
+          def audit(k,design,pieces,n,xi_max):
+              d=design;H=d["H"]/k;R=d["R"];c=d["c"]/k
+              xi0=np.arctanh(d["x"])
+              xi=np.linspace(xi0,xi_max,6*n+1);xo=np.tanh(xi);sn=1/np.cosh(xi)
+              r=R*sn;z=c+H*xo;dz=H*sn**2
+              rp=-R*xo/(H*sn);a=(r/r[0])*d["exitA"]*np.exp(-2*(xi-xi0))
+              ap=a*(-xo-2)/dz
+              outer,OV=fields(r,rp,a,ap)
+              P,Q,Qp,E=outer[1]
+              e=H*E/R**2
+              forcing=4*e-16*H*dz*P/R**2
+              smooth=CubicSpline(xi,forcing)
+              T=ivp(lambda x,y:4*y+smooth(x),(xi[-1],xi[0]),[0.])(xi)[0]
+              internals=[];pa=np.zeros(2)
+              curv=[];dist=[]
+              for xp,ri,rz,ai,az,h,hz,pot in pieces:
+                  zi=xp/k;rpi=k*rz;api=k*az
+                  S,V=fields(ri,rpi,ai,api);Pr,_,_,Er=S[1]
+                  ea=Er/ri
+                  f=-16*Pr/ri+Er*rpi/ri**2
+                  af=CubicSpline(zi,ea);bf=CubicSpline(zi,f);qf=CubicSpline(zi,k*k*pot)
+                  def differential(x,Y):return [Y[1]+af(x),-15*qf(x)*Y[0]+bf(x)]
+                  particular=ivp(differential,(zi[0],zi[-1]),pa)(zi)
+                  pa=particular[:,-1]
+                  internals.append((zi,ri,rpi,ai,api,h,k*hz,S,V,particular))
+                  curv.append(float(np.max(np.maximum(np.abs(k*k*pot*ri)/(1+rpi*rpi)**1.5,
+                                                       1/(ri*np.sqrt(1+rpi*rpi))))))
+                  dist.append(float(np.max(np.hypot(zi,ri))))
+              zi,ri,rpi,ai,api,h,hp,S,V,part=internals[-1]
+              exitcoef=4/dz[0]-rp[0]/r[0]
+              denom=hp[-1]+exitcoef*h[-1]
+              constant=(r[0]*T[0]/dz[0]-pa[1]-exitcoef*pa[0])/denom
+              def cubic(rr,pr,aa,apr,S,V,Bend,flow):
+                  (p0,q0,qp0,_),(p4,q4,qp4,e4)=S
+                  a0=q0/rr;a0p=(qp0-pr*a0)/rr
+                  a4,w4=Bend,flow
+                  a4p=w4+e4/rr
+                  f4=(-rr*w4-15*pr*a4)/16
+                  f4p=p4-pr*a4p
+                  b4=(q4/rr-a4)/4;b4p=((qp4-pr*q4/rr)/rr-a4p)/4
+                  f0p=p0-pr*a0p
+                  C0=a0[:,None];C0p=a0p[:,None]
+                  Wz=(C0p+a4p[:,None]*COS4,b4p[:,None]*SIN4,f0p[:,None]+f4p[:,None]*COS4)
+                  Wq=(-(4*a4+b4)[:,None]*SIN4,C0+(a4+4*b4)[:,None]*COS4,-4*f4[:,None]*SIN4)
+                  Wzq=(-(4*a4p+b4p)[:,None]*SIN4,C0p+(a4p+4*b4p)[:,None]*COS4,-4*f4p[:,None]*SIN4)
+                  Vz,Vq,Vzq=V
+                  p=modes(-products(Vz,Wz),2,COS2)
+                  q=modes(-products(Vq,Wq),2,COS2)
+                  qp=modes(-products(Vzq,Wq)-products(Vq,Wzq),2,COS2)
+                  bb=modes(-products(Vz,Wq)-products(Vq,Wz),2,SIN2)
+                  e3=qp-2*pr*q/rr-2*bb
+                  return (apr/rr-aa*pr/rr**2)*e3+4*aa*p/rr
+              integral=0.
+              for zi,ri,rpi,ai,api,h,hp,S,V,part in internals:
+                  bend=part[0]+constant*h;flow=part[1]+constant*hp
+                  integral+=integrate_scalar(zi,cubic(ri,rpi,ai,api,S,V,bend,flow))
+              init=bend[-1]/r[0];source=CubicSpline(xi,e+T)
+              y=ivp(lambda x,v:-4*v+source(x),(xi[0],xi[-1]),[init])(xi)[0]
+              bend=r*y
+              flow=rp*y+r*(T-4*y)/dz
+              outer_integrand=cubic(r,rp,a,ap,outer,OV,bend,flow)*dz
+              integral+=integrate_scalar(xi,outer_integrand)
+              t=np.clip(c*H/(R**2-H**2),d["x"],1.) if R>H else 1.
+              shell=max(np.hypot(R*np.sqrt(1-t*t),c+H*t),np.hypot(r[0],z[0]),c+H)
+              diam=2*max(max(dist),shell);C=max(max(curv),R/H**2,H/R**2,1/R)
+              return dict(k=k,D=diam,C=C,CD=diam*C,compatibility=integral,
+                          tailAbsolute=float(abs(outer_integrand[-1])),secondWaist=[float(constant),float(internals[0][7][0][1][0])],
+                          complementaryLine=float(denom))
+          
+          def main():
+              eta=float(os.environ["SCIENCE_INPUT"])
+              records=[]
+              for u in (.42,.46,.50,.54,.58):
+                  entry=dict(u=u,eta=eta,levels=[]);records.append(entry)
+                  for n,xi_max in ((160,7.5),(520,9.5)):
+                      try:
+                          physical,parts=design(u,eta,n)
+                          ks=np.array([.85,1.35,1.85])
+                          trials=[audit(k,physical,parts,n,xi_max) for k in ks]
+                          # Under changing axial scale the integral is k(c0+c2*k^2+c4*k^4).
+                          # Use a fourth independent k to audit this physical prediction.
+                          coeff=np.linalg.solve(np.stack([ks**0,ks**2,ks**4],axis=1),
+                                                np.array([v["compatibility"]/v["k"] for v in trials]))
+                          held=audit(1.52,physical,parts,n,xi_max)
+                          poly=float(np.polyval(coeff[::-1],held["k"]**2)*held["k"])
+                          roots=np.roots(coeff[::-1])
+                          feasible=[audit(np.sqrt(v.real),physical,parts,n,xi_max) for v in roots
+                                    if abs(v.imag)<1e-7 and .4**2<v.real<3.**2]
+                          row=dict(n=n,xiMax=xi_max,physical=physical,trials=trials,
+                                   polynomial=coeff.tolist(),held=held,predictionError=abs(poly-held["compatibility"]),
+                                   positiveRoots=[float(v.real) for v in roots if abs(v.imag)<1e-7 and v.real>0],
+                                   feasible=feasible)
+                          print("POLAR_CUBIC",u,n,"poly",coeff,"check",row["predictionError"],
+                                "roots",[(x["k"],x["compatibility"],x["D"],x["CD"]) for x in feasible],
+                                "nominal",trials[1]["compatibility"],flush=True)
+                      except (ValueError,FloatingPointError,ZeroDivisionError,np.linalg.LinAlgError) as err:
+                          row=dict(n=n,guard=str(err))
+                          print("POLAR_GUARD",u,n,str(err),flush=True)
+                      entry["levels"].append(row)
+                      Path("cubic.json").write_text(json.dumps(records,allow_nan=False)+"\n")
+          if __name__=="__main__":main()
+          FROZEN_PARENT_CUBIC
+          test "$(git hash-object cap.py)" = 33d20e996354700cde0c8ee62fd5877a8cab1d95
+          cat > cubic.py <<'FROZEN_CAP_CUBIC'
+          """Physical polar Fourier recursion through order five on changed saddle profiles."""
+          import json,os
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.integrate import simpson
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import brentq
+          from cap import ivp,BE,ease
+          
+          class Profile:
+              def __init__(self,u,eta,beta,n):
+                  self.u=u;self.eta=eta;self.beta=beta
+                  J0=((np.tanh(u)+np.sqrt(3)*np.tan(np.sqrt(3)*u))/2)**2
+                  def transfer(J,n):
+                      bounds=[0.,BE,BE+eta,BE+u,BE+u+eta]
+                      Y=np.array([1.,0.,1.,0.]);data=[]
+                      for j,(lo,hi) in enumerate(zip(bounds,bounds[1:])):
+                          def Q(t):
+                              v=(t-lo)/(hi-lo)
+                              if j==0:return 0*v
+                              if j==1:return ease(v)
+                              if j==2:return 1+beta*np.sin(np.pi*v)**2*(2*v-1)
+                              return 1-(1+J)*ease(v)
+                          def derivative(t,y):return [y[1],Q(t)*y[0],y[3],-3*Q(t)*y[2]]
+                          D=ivp(derivative,(lo,hi),Y);Y=D(hi)
+                          if n:
+                              x=np.linspace(lo,hi,n+1);data.append((x,*D(x),Q(x)))
+                      return Y,data
+                  def bc(J):
+                      (r,rp,a,ap),_=transfer(J,0)
+                      return ap/a-rp/r+2*np.sqrt(J)
+                  self.J=brentq(bc,.16*J0,4.5*J0,xtol=4e-13)
+                  (r,rp,a,ap),self.inner=transfer(self.J,n)
+                  self.x=-rp/(r*np.sqrt(self.J))
+                  if not -1<self.x<0:raise ValueError("ellipsoid positive exit")
+                  self.H=1/(np.sqrt(self.J)*(1-self.x**2))
+                  self.R=r/np.sqrt(1-self.x**2);self.C=BE+u+eta-self.H*self.x
+                  self.a=a
+          
+          class Site:
+              def __init__(self,z,r,rp,az,ap,q,aux=None):
+                  self.z=z;self.r=r;self.rp=rp;self.q=q;self.aux=aux
+                  self.fields={1:{2:self.jets(2,az,ap,-az/2,-ap/2,(-r*ap-3*rp*az)/4,-rp*ap)}}
+              def jets(self,j,a,ap,b,bp,f,fp):
+                  return np.stack([a,ap,b,bp,f,fp],axis=1)
+              def source(self,order,nang,jlist):
+                  angle=2*np.pi*np.arange(nang)/nang
+                  def field(components):
+                      sh=(self.r.size,nang,3)
+                      z=np.zeros(sh);q=np.zeros(sh);zq=np.zeros(sh)
+                      for j,v in components.items():
+                          a,ap,b,bp,f,fp=(v[:,i,None] for i in range(6))
+                          co=np.cos(j*angle);si=np.sin(j*angle)
+                          z[:,:,0]+=ap*co;z[:,:,1]+=bp*si;z[:,:,2]+=fp*co
+                          q[:,:,0]-=(j*a+b)*si;q[:,:,1]+=(a+j*b)*co;q[:,:,2]-=j*f*si
+                          zq[:,:,0]-=(j*ap+bp)*si;zq[:,:,1]+=(ap+j*bp)*co;zq[:,:,2]-=j*fp*si
+                      return z,q,zq
+                  layers=[None]+[field(self.fields[i]) for i in range(1,order)]
+                  P=np.zeros(layers[1][0].shape[:2]);Q=P.copy();Qz=P.copy();B=P.copy()
+                  for i in range(1,order):
+                      z,q,zq=layers[i];Z,F,_=layers[order-i]
+                      P-=.5*np.sum(z*Z,axis=-1);Q-=.5*np.sum(q*F,axis=-1)
+                      Qz-=np.sum(zq*F,axis=-1);B-=np.sum(z*F,axis=-1)
+                  self.sources={}
+                  for j in jlist:
+                      co=np.cos(j*angle)*(2 if j else 1);si=2*np.sin(j*angle)
+                      p,q,qz=(np.mean(t*co,axis=1) for t in (P,Q,Qz))
+                      e=qz-2*self.rp*q/self.r-j*np.mean(B*si,axis=1)
+                      self.sources[j]=(p,q,qz,e)
+                  self.fields[order]={}
+              def setfield(self,n,j,a,flow):
+                  p,q,qp,e=self.sources[j];r=self.r;rp=self.rp
+                  if not j:
+                      a=q/r;ap=(qp-rp*a)/r
+                      b=np.zeros_like(a);f=b;bp=b
+                  else:
+                      ap=flow+e/r;b=(q/r-a)/j
+                      bp=((qp-rp*q/r)/r-ap)/j
+                      f=(-r*flow-(j*j-1)*rp*a)/(j*j)
+                  fp=p-rp*ap
+                  self.fields[n][j]=self.jets(j,a,ap,b,bp,f,fp)
+          
+          class Axis:
+              def __init__(self,m,k,n,cut):
+                  self.k=k;self.m=m
+                  self.I=[Site(z/k,r,k*rp,a,k*ap,k*k*q) for z,r,rp,a,ap,q in m.inner]
+                  xi=np.linspace(np.arctanh(m.x),cut,5*n+1);xx=np.tanh(xi);sn=1/np.cosh(xi)
+                  H=m.H/k;c=m.C/k;R=m.R
+                  r=R*sn;z=c+H*xx;dz=H*sn**2
+                  rp=-R*xx/(H*sn);a=m.a*r/r[0]*np.exp(-2*(xi-xi[0]))
+                  ap=a*(-xx-2)/dz
+                  self.O=Site(z,r,rp,a,ap,None,(xi,dz,H,R))
+                  self.locations=self.I+[self.O]
+                  t=np.clip(c*H/(R*R-H*H),m.x,1.) if R>H else 1.
+                  dist=max(np.hypot(R*np.sqrt(1-t*t),c+H*t),c+H,np.hypot(r[0],z[0]))
+                  curv=max(R/H**2,H/R**2,1/R)
+                  for i in self.I:
+                      dist=max(dist,max(np.hypot(i.r,i.z)))
+                      curv=max(curv,max(abs(i.q*i.r)/(1+i.rp**2)**1.5),max(1/(i.r*np.sqrt(1+i.rp**2))))
+                  self.D=2*dist;self.C=curv
+              def solve(self,order,j,measure):
+                  for_i=[];old=np.array([0.,0.,1.,0.])
+                  if not j:
+                      if not measure:
+                          for i in self.locations:i.setfield(order,0,None,None)
+                      return 0.,0.
+                  for i in self.I:
+                      p,q,qp,e=i.sources[j]
+                      g=CubicSpline(i.z,e/i.r)
+                      h=CubicSpline(i.z,-j*j*p/i.r+e*i.rp/i.r**2)
+                      pot=CubicSpline(i.z,-(j*j-1)*i.q)
+                      def rhs(x,Y):return [Y[1]+g(x),pot(x)*Y[0]+h(x),Y[3],pot(x)*Y[2]]
+                      sol=ivp(rhs,(i.z[0],i.z[-1]),old)(i.z);old=sol[:,-1]
+                      for_i.append(sol)
+                  o=self.O;xi,dz,H,R=o.aux;p,q,qp,e=o.sources[j]
+                  ep=H*e/R**2;g=j*ep-j*j*H*dz*p/R**2
+                  sx=CubicSpline(xi,g)
+                  T=ivp(lambda x,y:j*y+sx(x),(xi[-1],xi[0]),[0.])(xi)[0]
+                  co=j/dz[0]-o.rp[0]/o.r[0]
+                  value=old[1]+co*old[0]-o.r[0]*T[0]/dz[0]
+                  denom=old[3]+co*old[2]
+                  if measure:return float(value),float(denom)
+                  if j==2:alpha=0.
+                  else:
+                      if abs(denom)<1e-7:raise ValueError("complementary resonance")
+                      alpha=-value/denom
+                  for i,sol in zip(self.I,for_i):
+                      i.setfield(order,j,sol[0]+alpha*sol[2],sol[1]+alpha*sol[3])
+                  start=(old[0]+alpha*old[2])/o.r[0]
+                  ff=CubicSpline(xi,ep+T)
+                  y=ivp(lambda x,y:-j*y+ff(x),(xi[0],xi[-1]),[start])(xi)[0]
+                  o.setfield(order,j,o.r*y,o.rp*y+o.r*(T-j*y)/dz)
+                  return float(value),float(denom)
+          
+          def through(m,k,n,cut,last):
+              a=Axis(m,k,n,cut);rows={};nang=32
+              for order in range(2,last+1):
+                  js=list(range((order%2)*2,2*order+1,4))
+                  for i in a.locations:i.source(order,nang,js)
+                  out={}
+                  for j in js:
+                      meas=(order==last and last%2 and j==2)
+                      v,d=a.solve(order,j,meas)
+                      out[j]=[v,d]
+                      if meas:break
+                  rows[order]=out
+              return dict(C=a.C,D=a.D,CD=a.C*a.D,matches=rows)
+          
+          def main():
+              beta=float(os.environ["SCIENCE_INPUT"]);eta=.018
+              records=[]
+              for u in (.415,.435,.455,.475):
+                  entry=dict(beta=beta,eta=eta,u=u,levels=[]);records.append(entry)
+                  for n,cut in ((90,4.5),(170,5.6)):
+                      try:
+                          m=Profile(u,eta,beta,n)
+                          def k3(k):return through(m,k,n,cut,3)["matches"][3][2][0]
+                          lo,hi=1.35,2.05;vlow,vhigh=k3(lo),k3(hi)
+                          if vlow*vhigh>=0:
+                              row=dict(cubicBracket=[lo,hi,vlow,vhigh],guard="no sign bracket on this input")
+                          else:
+                              k=brentq(k3,lo,hi,xtol=3e-9)
+                              z=through(m,k,n,cut,5)
+                              row=dict(k=k,cubicBracket=[lo,hi,vlow,vhigh],physical=[m.J,m.H,m.R,m.C,m.x],
+                                       **z)
+                              print("POLAR_FIFTH",beta,u,n,k,z["D"],z["CD"],
+                                    z["matches"][3][2],z["matches"][5][2][0],flush=True)
+                      except (ValueError,ZeroDivisionError,np.linalg.LinAlgError) as error:
+                          row=dict(guard=str(error))
+                      entry["levels"].append(row)
+                      print("POLAR_SCALAR_RETURN",beta,u,n,row.get("guard","full"),flush=True)
+                      Path("fifth.json").write_text(json.dumps(records,allow_nan=False)+"\n")
+          if __name__=="__main__":main()
+          FROZEN_CAP_CUBIC
+          test "$(git hash-object cubic.py)" = "$ORIGINAL_BUNDLE"
+          sha256sum cubic.py
+          python -m py_compile cubic.py
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u cubic.py
+          wc -c fifth.json
+          sha256sum fifth.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fifth-polar-compatibility-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/closed-cap-cubic/
+          retention-days: 90
+          if-no-files-found: warn
