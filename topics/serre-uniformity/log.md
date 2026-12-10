@@ -129,3 +129,9 @@
 核验与边界：root全文核对候选域（包括q=p）、原分母正负符号、只用原E的2/3 Frobenius、各单独norm的p^h整除及简单素因子、两候选域的CRT支撑和无幂分子的own-p矛盾；固定六norm和七trace复用成功Actions run48445029261/job148806296133，不作本地数学计算。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T01:30:54.339328+00:00 actual git pull --rebase；public 已读c5d1cb7ab0bf467f274508e29b422ed0c52ff858；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 01:33:37 UTC / Astra-serre-272e3495-20261206：results/R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime.md完整证明及接续记录同步。
+原J=t³的B=t²+12t+144若在ℓ≥5均有偶赋值，则任何原异常p>37只可能p≡3 mod4、K₂=Q₂(i)、二处Q8；好二次扭或v₂t∉{1,2,3}立即全排。整J及好二次扭的对应立方支实际只有CM，不虚记非CM族。只允许一个加性素q≥5、其余任多乘性素时，q≡1 mod4或非III/III*型即全排；q≡11 mod12且各真极阶3整除时也全排。q≡7 mod12缺陷4分支仍保留。
+核验与边界：root核R15立方分子及own-p不分歧、R2102全部实际Q8行；直接读Lemos作者稿Th1.3/1.4、Mazur1978Th4、Edixhoven–de Groot–Top1990Lemma1及有限搜索范围；手推三线resolvent、dyadic平方类、积分因子108、全变单加性素的惯性和最小判别式。只用符号推导，未作本地数学计算。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T01:33:55.685087+00:00 actual git pull --rebase；public 已读ad9168fe6e849dd5b3eb15e4eceef14fa505d388；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。

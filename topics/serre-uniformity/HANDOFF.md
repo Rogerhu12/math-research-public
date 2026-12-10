@@ -18,3 +18,16 @@ root全文核对候选域（包括q=p）、原分母正负符号、只用原E的
 
 全变A/D的固定界消费只在全部实际域候选具有原真极支持标记时适用；整J的S空、无标记原域、变化普通类群及孤立大p继续开放。辅助线已转核整环类回缩，停止仅更换小Frobenius探针来叠加CRT族。
 终端补充回执：2026-12-10T01:30:54.339328+00:00 actual git pull --rebase；public 已读c5d1cb7ab0bf467f274508e29b422ed0c52ff858；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：single_varying_additive_prime
+
+**R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime**（已证明）：[完整证明](results/R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime.md)。原J=t³的B=t²+12t+144若在ℓ≥5均有偶赋值，则任何原异常p>37只可能p≡3 mod4、K₂=Q₂(i)、二处Q8；好二次扭或v₂t∉{1,2,3}立即全排。整J及好二次扭的对应立方支实际只有CM，不虚记非CM族。只允许一个加性素q≥5、其余任多乘性素时，q≡1 mod4或非III/III*型即全排；q≡11 mod12且各真极阶3整除时也全排。q≡7 mod12缺陷4分支仍保留。
+
+root核R15立方分子及own-p不分歧、R2102全部实际Q8行；直接读Lemos作者稿Th1.3/1.4、Mazur1978Th4、Edixhoven–de Groot–Top1990Lemma1及有限搜索范围；手推三线resolvent、dyadic平方类、积分因子108、全变单加性素的惯性和最小判别式。只用符号推导，未作本地数学计算。
+
+本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+磁盘满发生在上一条写入前；已把本会话.git全部保留迁到/tmp并在原路径符号链接，原生实际pull/push恢复。单加性素结果保留q≡7 mod12的真实缺陷4支；整J分类所得CM值不计非CM新覆盖。
+终端补充回执：2026-12-10T01:33:55.685087+00:00 actual git pull --rebase；public 已读ad9168fe6e849dd5b3eb15e4eceef14fa505d388；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
