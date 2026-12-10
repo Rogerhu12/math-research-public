@@ -205,3 +205,6 @@
 
 - [趋近等距的保法向改形必须配对整个有号曲率测度及其正负分量](results/R940-a-uniformly-thick-gauss-support-family-approaching-an-intrinsic-isometry-must-match-the-signed-curvature-measure-and-its-components.md)。原材料空间上的极限配准为双 Lipschitz 同胚。
 - [依赖世界位置的接触变换及全局嵌入判据](results/R940-a-position-dependent-conormal-change-can-move-the-parabolic-set-and-has-an-explicit-global-embedding-test.md)。位置、法向及其材料导数只使用原曲面的二喷，新法向能移动抛物集。
+
+- [Two endpoint powers test the normal tube of a variable spherical envelope](results/R940-a-variable-normal-envelope-of-a-parallel-center-has-an-exact-full-Gram-and-two-signed-focal-tests.md).
+- [A nonresonant physical envelope prescribes an entire nearby registered area density](results/R940-a-single-physical-normal-envelope-at-a-nonresonant-parallel-depth-can-prescribe-the-entire-nearby-registered-area-density.md).

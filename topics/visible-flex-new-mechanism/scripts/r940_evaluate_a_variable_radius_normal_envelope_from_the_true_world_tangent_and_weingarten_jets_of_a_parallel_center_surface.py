@@ -54,3 +54,22 @@ def bump(X,center,width,v,M,c):
     dd=(-8*(l**3)[:,None,None]*np.eye(3)+48*(l*l)[:,None,None]*z[:,:,None]*z[:,None,:])/(width*width)
     return chi*p,chi[:,None]*dp+p[:,None]*dg,(chi[:,None,None]*M/(width*width)+p[:,None,None]*dd
                       +dp[:,:,None]*dg[:,None,:]+dg[:,:,None]*dp[:,None,:])
+
+def power_pairs(C,Y,n,r,tree,k=16):
+    """Two affine-in-offset endpoint powers, divided by the squared center chord."""
+    f=np.einsum('pi,pi->p',Y-C.X,n)
+    for l in (-r,r):
+        j=tree.query(Y+l*n,k=min(k,len(Y)))[1]
+        i=np.broadcast_to(np.arange(len(Y))[:,None],j.shape);keep=i!=j
+        i,j=i[keep],j[keep];d=C.X[i]-C.X[j];di=np.einsum('pi,pi->p',d,d)
+        if np.any(di<=0):raise ArithmeticError('distinct held material sites have coincident centers')
+        nd=np.einsum('pi,pi->p',n[i],d)
+        K=1+(2*(f[i]+l)*nd+(f[i]-f[j])*(f[i]+f[j]+2*l))/di
+        yield l,i,j,d,di,K
+
+
+def power_direction(C,l,i,j,d,di,h,dn):
+    # Exact first variation at the current physical world f=b.  The center stays fixed.
+    nd=np.einsum('pi,pi->p',C.n[i],d)
+    delta=h[i]-h[j]+np.einsum('pia,pi->pa',dn[i],d)
+    return 2*(nd[:,None]*h[i]+(C.b+l)*delta)/di[:,None]
