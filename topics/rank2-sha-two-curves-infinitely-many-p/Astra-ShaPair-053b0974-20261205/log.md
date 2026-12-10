@@ -169,3 +169,7 @@ R293 maina2577aa2/#85-7574641205已发；Native94持久partial/sparse重建、04
 ## 2026-12-10 UTC — R295 the actual closed finite-group cycle
 原完整三球链对任coefficient输入真闭；divided Dickson cocycle配原B、Sylow及normalizer给唯一H1生成元，congruence-extension解释完整。root/global全9385B审，特征零全frame12958B note另保p²精度范围。
 R294数学96f71172/main7efd9984/#85-7574836834及#84-7574837072已发布；native三轮normal rebase/push至04:15:49两规则同。继续原两cycle联合primitive及真实整tame/升权比较，G1/G2 OPEN。
+
+## 2026-12-10 UTC — R296 the complete good-inert cubic class component
+R294真全good首系数经完整Robert factor给dlog unit，χ^(2p−1) full class block皆零，保μp、nonfaithful及finite Gras全部条件。root/global全6217B核并root亲读Oukhaba p300；原χ1及G1/G2未闭。
+R295数学54b37104/main1fbe7dfe/#85-7574917202已推；native三轮normal rebase/push至04:21:00两规则同，继续原P(1)整格和实际two-row primitive。

@@ -40,9 +40,15 @@ good fiber上的vertical scalar不改dlog，全部旧torsion étale及2,d,u单�
 
 U限制为regular⊕长p−1块⊕trivial，H1两top的normalizer权1/h³使H¹(G,M)恰Fp·c；c(u)top2，真正cycle ℓ_R[u]配对2，故[C]=−B_d(q)[ℓ_R[u]]。H¹(G,V)=0，连接至H²(G,J)是真projective congruence extension。ambient非零仍未证明指定原两C有无限非零。char0全三球frame变分note给真非factorization但差在p²，不否定当前首位或冻结原frame。
 
+## R296：全good inert的真实cubic类群分量
+
+[完整证明](results/R57-two-hundred-ninety-sixth-supplement-the-moving-cubic-class-component-at-every-good-inert-prime.md)。原F=K(E_d[p])、R=Z_(p²)、k=2p−1的χk完整类群分量对每个good inert p≥7皆零，含nonfaithful；系数共轭指数2−p同Zp块。原完整Robert unit用可变a≡1 mod8d且a≠0,1 modp，(σ−1)η保full C_F。
+
+A=O_F/m^(2p)=Fp²[s]/s^(2p)，四次旋转排唯一p分母，dlog取s^(2p−2)ds杀p次和μ_p的另χ^(p+1)成分。准确系数12f(f0/f)^k ε(b)^k(a²−a^k)[z^(k−1)]B1由R294为unit；finite Gras逐所有irreducible角色使完整χk长度零，不假具体η生成full C_F。仍非原χ1，不从cubic零推原usual whole上界。
+
 ## 提交、规则和同步
 
-R294数学96f711728b6037f1a1870270b6d3719ba4efb8ac/main7efd9984cdf4af4add86665bd8d3ae6ba0fe1586/#85-7574836834，#84-7574837072已协调保6d21先权。R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555；R292数学6a67420ff054429047a65edaf1bb6e0aed0ce2fd/main01ea50fdc97443aec7796db6c3bf33500dee1c05/#85-7574473677；R293 maina2577aa2e6bae198aa827a7bea43cdb2c54ae0d9/#85-7574641205。更早完整hash保归档。
+R295数学54b37104321bfba6a141b33b3d8cdece749bee3c/main1fbe7dfe584783ed30360838851f5958ba32ce44/#85-7574917202。R294数学96f711728b6037f1a1870270b6d3719ba4efb8ac/main7efd9984cdf4af4add86665bd8d3ae6ba0fe1586/#85-7574836834，#84-7574837072已协调保6d21先权。R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555；R292数学6a67420ff054429047a65edaf1bb6e0aed0ce2fd/main01ea50fdc97443aec7796db6c3bf33500dee1c05/#85-7574473677；R293 maina2577aa2e6bae198aa827a7bea43cdb2c54ae0d9/#85-7574641205。更早完整hash保归档。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
