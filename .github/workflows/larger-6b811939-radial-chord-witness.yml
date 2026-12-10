@@ -1,0 +1,231 @@
+name: Larger material pairs on a conformally matched closed surface
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-radial-chord-witness.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TWO_MARKS: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Directed root family, macroscopic material orbit and whole initial diameter on
+          the actual selected nonrigid closed torus. All turning and centering calculations use
+          the same exact binary coefficients, independent of the screening quadrature."""
+          import sys,math,json
+          import numpy as np
+          from flint import arb,ctx
+          import os,hashlib
+          from pathlib import Path
+          ctx.prec=128
+          vp=np.array([1.6352470111022877,0.914222060971791,-0.2320870607474939,-0.15341138918710653,0.9878768741037031,1.0405746525377746,0.0279666884158205,5.212008817013445,2.855208641428336,0.19998150013571186,0.34487165696918964,-0.0806102210681115,-0.034286973109827784,0.04939262481508607,6,0.005236458234369279,-0.5585982496875705,-0.03414464955079331,0.027617311787509837,0.012]);v=[arb(float(z)) for z in vp]
+          T,pt,b6,dp,aa,bb,cc,pp,off,jit,rad,gain,sw,turn,m,rq,rphase,camb,free2,d=v
+          M=int(vp[14]);PI=arb.pi();L=PI/2;ONE=arb(1);Z=arb(0)
+          def scale(a,x):return [a*y for y in x]
+          def add(a,b):return [x+y for x,y in zip(a,b)]
+          def sub(a,b):return [x-y for x,y in zip(a,b)]
+          def dot(a,b):return sum(x*y for x,y in zip(a,b))
+          def normU(a):
+              z=sum(abs(x).upper()**2 for x in a).sqrt().upper()
+              assert z.is_finite();return z
+          
+          def hull(x,y):return x.union(y)
+          def sq(x):
+              a=abs(x)
+              l=a.lower() if a>0 else Z
+              return hull(l*l,a.upper()**2)
+          def mag(x):return (sq(x[0])+sq(x[1])+sq(x[2])).sqrt()
+          def J(x):return [-x[1],x[0],Z]
+          def O(x,k,t):return [-k*x[1],k*x[0]-t*x[2],t*x[1]]
+          def rotate(x,c,s):return [c*x[0]-s*x[1],s*x[0]+c*x[1],x[2]]
+          
+          def section(q,h):
+              z=4*q-pp;u=z-off
+              ref=arb(.43);k4=4*q-arb(.7)
+              a=aa*(z.cos()+cc*(2*z+arb(.2)).cos())
+              b=bb*(u.cos()+cc*(2*u-arb(.2)).cos())
+              j=jit*k4.cos()
+              k0=(1-h)*a+h*b+j*(PI*h).sin()
+              tau=T*((2*q-pt).cos()+b6*(6*q-3*pt+dp).cos())
+              kh=b-a+j*PI*(PI*h).cos()
+              k=k0+arb('1.5335')-arb('.4')*h
+              base=k0+arb('1.11')
+              R=rad*(1+rq*(4*q-rphase).cos())
+              Rq=-4*rad*rq*(4*q-rphase).sin()
+              eta=gain*((1-ref)*aa*(z.sin()/4+cc*(2*z+arb(.2)).sin()/8)+ref*bb*(u.sin()/4+cc*(2*u-arb(.2)).sin()/8)+jit*(PI*ref).sin()*k4.sin()/4)+camb*z.cos()
+              eq=gain*((1-ref)*a+ref*b+(PI*ref).sin()*j)-4*camb*z.sin()
+          
+              g=sw*(1+arb(.4)*(4*q).cos());gq=-sw*arb(.4)*4*(4*q).sin()
+              l=free2*(z+arb(.4)).cos();lq=-4*free2*(z+arb(.4)).sin()
+              A=h+arb(.2)*(PI*h).sin();Ah=1+arb(.2)*PI*(PI*h).cos()
+              return tau,k,base,kh-arb('.4'),(R,Rq,eta,eq,g*A+l*h,gq*A+lq*h,g*Ah+l,gq*Ah+lq)
+          
+          def mer(t,j,sec):
+              R,Rq,eta,eq,f,fq,fh,fqh=sec
+              if j in (0,4):
+                  v=arb(.08) if j==0 else -arb(.08)
+                  return [[Z,Z,v],[Z,Z,Z],[Z,Z,Z],[Z,Z,Z]]
+              if j==2:
+                  width=PI*R-d;wq=PI*Rq
+                  a=PI*t+(ONE/2-t)*d/R
+                  aq=(t-ONE/2)*d*Rq/(R**2)
+              else:
+                  width=d;wq=Z
+                  if j==3:t=1-t
+                  # increasing beta ramp and its terminal reflection
+                  b=t**4*(arb(5)/2-3*t+t*t)*d/R
+                  a=b if j==1 else PI-b
+                  aq=(-1 if j==1 else 1)*b*Rq/R
+              s=a.sin();c=a.cos()
+              dens=1+turn*c**(2*M)
+              D=width*dens
+              Dq=wq*dens-width*turn*2*M*c**(2*M-1)*s*aq
+              m=s**3;mq=3*sq(s)*c*aq
+              ang=m*f;Q=mq*f+m*fq;H=m*fh;QH=mq*fh+m*fqh
+          
+              raw=[-s*eta,-s,c];rawq=[-s*eq-c*eta*aq,-c*aq,-s*aq]
+              cs=ang.cos();sn=ang.sin()
+              v=scale(D,rotate(raw,cs,sn))
+              vq=add(rotate(add(scale(D,rawq),scale(Dq,raw)),cs,sn),scale(Q,J(v)))
+              vh=scale(H,J(v))
+              vqh=add(scale(QH,J(v)),scale(H,J(vq)))
+              return v,vq,vh,vqh
+          
+          def grid(N):
+              out=[]
+              for j,n in enumerate((3,N//12,N,N//12,3)):
+                  for i in range(n):out.append((ONE/n,(arb(i)+arb(.5,.5))/n,j))
+              return out
+          
+          
+          def qm(r,s):
+              w,x,y,z=r;a,b,c,d=s
+              return [w*a-x*b-y*c-z*d,w*b+x*a+y*d-z*c,w*c-x*d+y*a+z*b,w*d+x*c-y*b+z*a]
+          def matrix(z):
+              w,x,y,t=z
+              return [[1-2*(y*y+t*t),2*(x*y-w*t),2*(x*t+w*y)],
+                      [2*(x*y+w*t),1-2*(x*x+t*t),2*(y*t-w*x)],
+                      [2*(x*t-w*y),2*(y*t+w*x),1-2*(x*x+y*y)]]
+          def mv(M,x):return [dot(z,x) for z in M]
+          def spin(c,fine,save):
+              z=[ONE,Z,Z,Z];p=[Z,Z,Z]
+              ds=L/fine;marks=[]
+              for i in range(fine):
+                  if save and i%(fine//Q)==0:marks.append((p,z))
+                  q=(i+ONE/2)*ds
+                  tau,_,b,_,_=section(q,h)
+                  k=b+c-arb('1.11')
+                  a=(tau*tau+k*k).sqrt()
+                  assert a>0
+                  th=a*ds/2
+                  if save:
+                      t=th/2;w=t.sin()/a
+                      mid=qm(z,[t.cos(),tau*w,Z,k*w])
+                      p=add(p,scale(ds,[row[0] for row in matrix(mid)]))
+                  w=th.sin()/a
+                  z=qm(z,[th.cos(),tau*w,Z,k*w])
+              return z[3]-(ONE/2).sqrt()+arb(0,10*L**3/fine**2),p,z,marks
+          
+          w=int(os.environ["TWO_MARKS"])
+          h=arb(w);Q=192;N=6144
+          c=arb([1.5309182463509257,1.1146313254311315][w])
+          radc=ONE/50000
+          assert spin(c-radc,N,False)[0]<0 and spin(c+radc,N,False)[0]>0
+          _,P,A,marks=spin(c,N,True)
+          def enlarge(Y,e):return [x+arb(0,e) for x in Y]
+          def state(p,q):
+              return enlarge(p,180*ONE/N**2+L**2*radc/2),matrix(enlarge(q,10*L**3/N**2+L*radc/2))
+          P,J0=state(P,A)
+          for row in J0:row[2]=-row[2]
+          O0=scale(ONE/4,add(add(scale(3,P),scale(2,mv(J0,P))),mv(J0,mv(J0,P))))
+          def radial(Y):
+              return scale(ONE/2,sub(Y,mv(J0,mv(J0,Y))))
+          def minimum(i,u):
+              return (u.lower(),i)
+          def maximum(i,u):
+              return (u.upper(),i)
+          
+          nodes=grid(1152)
+          out=[];best=None
+          for i,(p,z) in enumerate(marks):
+              p,R=state(p,z)
+              Y=radial(sub(p,O0))
+              sec=section(i*L/Q,h)[-1];X=[Z,Z,Z]
+              vseq=[scale(dt,mer(t,j,sec)[0]) for dt,t,j in nodes]
+              candidates=[]
+              ids=set(range(0,len(nodes)+1,24))|{len(nodes)}
+              for j,t in enumerate(vseq):
+                  if j in ids:candidates.append((j,X))
+                  X=add(X,t)
+              candidates.append((len(nodes),X))
+              Yend=X
+              for j,t in candidates:
+                  for half,point in enumerate((t,sub(Yend,t))):
+                      T0=add(Y,radial(mv(R,point)))
+                      if w==0:
+                          val=mag(T0).upper()
+                          if best is None or val<best[0]:best=(val,i,half,j)
+                      else:
+                          sq0=dot(T0,Y)
+                          if not sq0>0:continue
+                          val=mag(T0).lower()
+                          if best is None or val>best[0]:best=(val,i,half,j)
+              if best and best[1]==i:out.append([i,str(best[0])])
+          r=dict(end=w,radial=str(best[0]),q=best[1],half=best[2],panel=best[3],updates=len(out))
+          b=json.dumps(r).encode()
+          Path("marks.json").write_bytes(b)
+          print("MARK",json.dumps(r))
+          print("DIGEST","marks.json",len(b),hashlib.sha256(b).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: python-flint==0.8.0 numpy==2.2.6
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-radial-chord-witness-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
