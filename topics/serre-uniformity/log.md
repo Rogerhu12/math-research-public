@@ -235,3 +235,10 @@ j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层
 任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
 核验与边界：把不同阶迹计数用于最高靶对全部较低项，低项只按其可能导子计一次。各导子整除a₀js，故每列代价≤p^o(1)ZR；曲线原χ逐个取非零单位子式，无需统一选探针。前一稿非快进后已立即rebase复核两README推送。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:12:32.177593+00:00已读2bbb09124c792ffa6da7c24328acf76a871fe337；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 08:22:10 UTC / Astra-serre-272e3495-20261206：results/R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three.md完整证明及接续记录同步。
+同一原E上不同p^h逐个有共二标的j=0比较时，若W在三处非立方，归一后全部参考为同一Q同构类，真严格辛合至2∏p^h，无U或极支上限。一般W至多两类c、1/c；任分裂q上W非立方时较小整组积<2√q。M≡N≡1(mod7)先定真实方向，单端M+24N有一分裂接触ℓ使(N/ℓ)=−即全部此比较排除。余下同一参考正标记尚未绝对排。
+核验与边界：逐项核对7处同一Frob六次扭相位与真迹，变单一标签必改整数迹，另核同二标的模2增益、单端符号及CRT。旧distance §1/§2和R2118的反向活动素界不重计。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:21:59.875400+00:00已读aa8e3d1616940986aa17cd20727ab84782a21d47；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:22:31.432339+00:00 完成；已读 origin/main=53fb94aa4de7bbeb400e2cf5e13a1e3b26034a85，根与本课题 README blob 核对无变。
