@@ -1,0 +1,8 @@
+{
+  "source_commit": "b7d22e81750ef74b90b0ef3bd6f994c55098315f",
+  "retained_current_manifest": "results/runs/48620487444/extension-1-H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4728,
+  "tracked_directory_before_bytes": 197773993,
+  "registry_sha256": "5f89e0b5b10a2345511a7a5c462c8ee2a1ec8588344128b62e9ace9a66eaeb0e"
+}
