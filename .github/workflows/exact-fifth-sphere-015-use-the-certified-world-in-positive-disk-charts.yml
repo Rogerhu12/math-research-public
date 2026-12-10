@@ -1,4 +1,4 @@
-name: Retain the complete signed principal metric rows in the actual spatial Dirichlet correction
+name: Freeze a single analytic spatial position across the marked macro movie and change its real control net
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_full_spatial_meridians_with_prescribed_radial_speed_and_one_common_polar_patch_on_the_attained_macro_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_delay_the_actual_marked_cap_at_each_material_depth_and_restore_its_full_closed_spatial_angular_tangent.py
@@ -297,15 +298,23 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412845427/zip" > measured-meridian-frame.zip
           echo "676e7585c2b0b400689b760dacb46ce1e136410a239c766361050b8bdfaacff2  measured-meridian-frame.zip" | sha256sum --check
           python -m zipfile -e measured-meridian-frame.zip auxiliary
-      - name: Fit the physical two-frame using both signed spectra at the same material site
+      - name: Restore verified attained-twelve-frame-steps input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16413233298/zip" > attained-twelve-frame-steps.zip
+          echo "a384f6a684221def5bedec7be6785929314125791e2463fe4f66ce1e6a0be9f3  attained-twelve-frame-steps.zip" | sha256sum --check
+          python -m zipfile -e attained-twelve-frame-steps.zip auxiliary
+      - name: Differentiate one full cap position and enforce the true finite upper relative Gram in local spatial controls
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py
-          python r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net.py
+          python r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: true-cartesian-frame-response-with-four-spectral-rows-per-mark-${{ github.run_id }}
+          name: single-quintic-fourier-macro-cap-position-and-its-attained-finite-metric-corrections-${{ github.run_id }}
           path: responses/
           retention-days: 30
