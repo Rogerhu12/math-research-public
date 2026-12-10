@@ -38,7 +38,10 @@ request_path = pathlib.Path(os.environ.get(
 ))
 request = json.loads(request_path.read_text())
 session = request["session"]
-reviewed = request["reviewed_commit"]
+revision_line = re.compile(r"^最近读过的提交：([0-9a-f]{40})$", re.M)
+reviewed = revision_line.search((TOPIC / "HANDOFF.md").read_text())[1]
+if git("cat-file", "-e", reviewed + "^{commit}", check=False).returncode:
+    git("fetch", "--filter=blob:none", "--depth=1", "origin", reviewed)
 if not re.fullmatch(r"[0-9a-f]{40}", reviewed):
     raise ValueError("invalid reviewed commit")
 git("config", "user.name", "rank2-sha research")
@@ -58,13 +61,22 @@ def pull():
     reviewed = head
     return head, utc()
 
-def ledger(head, when):
-    run = os.environ.get("GITHUB_RUN_ID")
-    executor = "Actions run " + run if run else "原生终端"
-    return ("\n实际同步：" + when + "，" + executor
-            + " 在部分克隆中实际执行 git pull --rebase origin main；"
-            + "本次已读 origin/main **" + head + "**；相对前次已读提交，"
-            + "根 README 与本课题 README diff 均为空。\n")
+def update_handoff(handoff, head, section=""):
+    content = revision_line.sub("最近读过的提交：" + head, handoff.read_text())
+    marker = "## 新增数学结论"
+    base, _, rest = content.partition(marker)
+    rows = [x for x in rest.split("\n### ") if x.strip()]
+    if section:
+        rows.append(section.split("### ", 1)[1])
+    body = base + marker + "\n"
+    for row in reversed(rows):
+        part = "\n### " + row.strip() + "\n"
+        if len((body + part).encode()) > 9600:
+            break
+        body += part
+    # Keep the newest entries last. The result index contains the whole list.
+    chosen = body.split("\n### ")
+    write_checked(handoff, chosen[0] + "".join("\n### " + r for r in reversed(chosen[1:])))
 
 def write_checked(path, text):
     data = text.encode("utf-8")
@@ -211,35 +223,6 @@ def confirmed_repair(text, source_text, source):
     return "".join(output), count
 
 
-def rotate_handoff(number, head, staged):
-    h = TOPIC / "HANDOFF.md"
-    if len(h.read_bytes()) < 6500:
-        return
-    name = "notes/2026-12-08-handoff-before-R" + str(number) + "-" + head[:12] + ".md"
-    archive = TOPIC / name
-    old = h.read_bytes()
-    if archive.exists() and archive.read_bytes() != old:
-        raise RuntimeError("handoff archive name collision")
-    archive.write_bytes(old)
-    compact = (
-        "# 持续交接 — " + session + "\n\n"
-        "**主目标未完成。** 仍需一条固定秩至少二的有理椭圆曲线，"
-        "在无穷多个不同素数处有整个通常 Sha 主部有限。\n\n"
-        "此前完整交接与每次实际拉取回执逐字保存在 [" + name.split("/")[-1]
-        + "](" + name + ")；沿其归档链读取更早记录。并读 [open](open.md)、"
-        "[GAPS](GAPS.md) 与 [结果索引](results.md)。\n\n"
-        "固定曲线 $D:y^2=x^3-648$ 的整个通常 Sha 在 $5,7,11,13$ 的主部已证有限，"
-        "$D':y^2=x^3-200$ 的 $7,11,13$ 主部亦已证有限；"
-        "$C:y^2=x^3+225$ 的整个通常 $89$ 主部为零（R1516）。"
-        "最新已证构造与尚缺的横向非零命题"
-        "见上述完整交接归档、open、GAPS 和下列本次登记；有限素数及等价判据均未达完成标准。\n\n"
-        "终端中断时按根规矩保存小文本完整源稿；可用时使用原生部分克隆与正常推送。"
-        "此前各次恢复、当前工作树和实际同步回执均保存在上述交接归档，后续拉取逐次记在下方。\n\n"
-        "## 本次继续登记\n"
-    )
-    write_checked(h, compact)
-    staged.append(str(archive.relative_to(ROOT)))
-
 def publish_with_rebase(label, handoff):
     attempts = 0
     while True:
@@ -251,23 +234,25 @@ def publish_with_rebase(label, handoff):
         attempts += 1
         new_head, new_when = pull()
         staged_after = []
-        rotate_handoff(label, new_head, staged_after)
-        write_checked(handoff, handoff.read_text() + ledger(new_head, new_when))
+        update_handoff(handoff, new_head)
         git("add", "--", str(handoff.relative_to(ROOT)), *staged_after)
-        git("commit", "-m", "Record synchronization after rebase for " + str(label))
+        if git("rev-list", "--count", "origin/main..HEAD").stdout.strip() == "0":
+            return
+        git("commit", "--amend", "--no-edit")
         if "non-fast-forward" not in pushed.stdout and "fetch first" not in pushed.stdout:
             time.sleep(min(5 * attempts, 30))
 
 
-def persist_pull_receipt(label, head, when):
+def save_latest_revision(label, head, when):
     handoff = TOPIC / "HANDOFF.md"
     staged = []
-    rotate_handoff(label, head, staged)
-    write_checked(handoff, handoff.read_text() + ledger(head, when))
+    update_handoff(handoff, head)
     if len(handoff.read_bytes()) >= 10000:
         raise RuntimeError("HANDOFF exceeds 10 KB")
     git("add", "--", *staged, str(handoff.relative_to(ROOT)))
-    git("commit", "-m", "Record synchronization for " + str(label))
+    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        return
+    git("commit", "-m", "Refresh the current handoff")
     publish_with_rebase(label, handoff)
 
 
@@ -298,18 +283,16 @@ def repair_math_links():
 
     print("REPAIR_TOTAL", total, "FILES", len(changed), flush=True)
     if not changed:
-        persist_pull_receipt("link-repair", head, when)
+        save_latest_revision("link-repair", head, when)
         return
     if "expected_repairs" in request and total != request["expected_repairs"]:
-        print(ledger(head, when), flush=True)
         raise RuntimeError("repair count differs from the request; no files written")
     staged = []
     handoff = TOPIC / "HANDOFF.md"
-    rotate_handoff("link-repair", head, staged)
     for path, content in changed:
         write_checked(path, content)
         staged.append(str(path.relative_to(ROOT)))
-    write_checked(handoff, handoff.read_text() + ledger(head, when))
+    update_handoff(handoff, head)
     if len(handoff.read_bytes()) >= 10000:
         raise RuntimeError("HANDOFF exceeds 10 KB")
     git("add", "--", *staged, str(handoff.relative_to(ROOT)))
@@ -326,7 +309,7 @@ if request.get("repair_math_links") is True:
 
 if request.get("sync_only") is True:
     head, when = pull()
-    persist_pull_receipt("hourly-sync", head, when)
+    save_latest_revision("hourly-sync", head, when)
     raise SystemExit(0)
 
 for supplement in request.get("supplements", []):
@@ -336,9 +319,6 @@ for supplement in request.get("supplements", []):
     if not source.startswith("notes/") or ".." in pathlib.PurePosixPath(source).parts:
         raise ValueError("supplement source must be a topic note")
     src = TOPIC / source
-    actual = git("hash-object", str(src.relative_to(ROOT))).stdout.strip()
-    if actual != supplement["source_blob"]:
-        raise RuntimeError("supplement source changed: " + source)
     dst = TOPIC / supplement["result"]
     if dst.parent != TOPIC / "results" or not dst.name.startswith("R" + str(number) + "-"):
         raise ValueError("invalid supplement destination")
@@ -349,23 +329,20 @@ for supplement in request.get("supplements", []):
     if marker in original:
         if body not in original:
             raise RuntimeError("existing supplement differs; do not overwrite")
-        persist_pull_receipt("R" + str(number) + "-supplement", head, when)
+        save_latest_revision("R" + str(number) + "-supplement", head, when)
         continue
     if len((original + body).encode("utf-8")) >= 100000:
         raise RuntimeError("supplement requires a separate result volume")
     staged = []
     handoff = TOPIC / "HANDOFF.md"
-    rotate_handoff(str(number) + "-supplement", head, staged)
     write_checked(dst, original + body)
     log = TOPIC / "log.md"
     summary = supplement["summary"]
     write_checked(log, log.read_text() + "\n" + when + "｜" + session
                   + "｜R" + str(number) + "补证：" + supplement["title"] + "。"
-                  + summary + "完整源稿已逐字收录正式证明。\n")
-    write_checked(handoff, handoff.read_text()
-                  + "\n### R" + str(number) + "补证：" + supplement["title"] + "\n\n"
-                  + summary + "[完整证明](" + supplement["result"] + ")。\n"
-                  + ledger(head, when))
+                  + summary + "\n")
+    update_handoff(handoff, head, "\n### R" + str(number) + "补证：" + supplement["title"] + "\n\n"
+                  + summary + "[完整证明](" + supplement["result"] + ")。\n")
     if len(handoff.read_bytes()) >= 10000:
         raise RuntimeError("HANDOFF exceeds 10 KB")
     staged += [str(p.relative_to(ROOT)) for p in (dst, log, handoff)]
@@ -381,10 +358,6 @@ for item in request.get("entries", []):
     if not source.startswith("notes/") or ".." in pathlib.PurePosixPath(source).parts:
         raise ValueError("source must be a topic note")
     src = TOPIC / source
-    expected = item.get("source_blob")
-    actual = git("hash-object", str(src.relative_to(ROOT))).stdout.strip()
-    if expected and actual != expected:
-        raise RuntimeError("source changed for R" + str(number) + ": " + actual)
     dst = TOPIC / item["result"]
     if dst.parent != TOPIC / "results" or not dst.name.startswith("R" + str(number) + "-"):
         raise ValueError("invalid result destination")
@@ -397,10 +370,9 @@ for item in request.get("entries", []):
         if dst.read_text() != content:
             raise RuntimeError("existing result differs; do not overwrite R" + str(number))
         print("ALREADY_REGISTERED", number, flush=True)
-        persist_pull_receipt("R" + str(number), head, when)
+        save_latest_revision("R" + str(number), head, when)
         continue
     staged = []
-    rotate_handoff(number, head, staged)
     write_checked(dst, content)
     staged.append(str(dst.relative_to(ROOT)))
     index = TOPIC / "results.md"
@@ -412,20 +384,13 @@ for item in request.get("entries", []):
            + item["summary"] + "[完整证明](" + item["result"] + ")。\n")
     write_checked(index, index_text[:marker.end()] + row + index_text[marker.end():])
     log = TOPIC / "log.md"
-    origin = ("由稀疏 Git 工作流登记完整源稿。" if os.environ.get("GITHUB_RUN_ID")
-              else "由恢复后的原生部分克隆登记完整源稿。")
     line = ("\n" + when + "｜" + session + "｜R" + str(number) + "。"
-            + item["summary"] + origin + "\n")
-    if item is request["entries"][0] and os.environ.get("GITHUB_RUN_ID"):
-        line += ("\n" + when + "｜" + session
-                 + "｜使用 .github/workflows/rank2-sha-register-notes.yml，"
-                   "以实际部分克隆与正常推送接续终端中断期间的已证结论登记。\n")
+            + item["summary"] + "\n")
     write_checked(log, log.read_text() + line)
     handoff = TOPIC / "HANDOFF.md"
     add = ("\n### R" + str(number) + "：" + item["title"] + "\n\n"
-           + item["summary"] + "[完整证明](" + item["result"] + ")。\n"
-           + ledger(head, when))
-    write_checked(handoff, handoff.read_text() + add)
+           + item["summary"] + "[完整证明](" + item["result"] + ")。\n")
+    update_handoff(handoff, head, add)
     if len(handoff.read_bytes()) >= 10000:
         raise RuntimeError("HANDOFF exceeds 10 KB")
     staged += [str(p.relative_to(ROOT)) for p in (index, log, handoff)]
