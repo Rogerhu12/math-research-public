@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 50429145b9341d12c57d80227b8a986e6bcd8aad
+      LARGER_EDIT_BLOB: 5acc305215a5f45821452c5715946f0df6aa9bef
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -91,6 +91,53 @@ jobs:
               print("ORIGINAL_ARTIFACT_INPUT",name,len(data),digest,item["content_blob"])
           if original_artifacts:
               pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
+          import difflib
+          reader_path='topics/visible-flex-larger-amplitude/scripts/resume_20261126/'
+          readers=obj['readers']
+          def get_reader(fn,sh):
+              assert fn.startswith("read_") and fn.endswith(".py") and "/" not in fn
+              p=reader_path+fn
+              assert git("rev-parse","origin/main:"+p).decode().strip()==sh
+              assert int(git("cat-file","-s","origin/main:"+p))<100000
+              b=git("show","origin/main:"+p);src=b.decode()
+              assert src.encode()==b
+              compile(b,fn,'exec')
+              return src
+          files={fn:get_reader(fn,sh) for fn,sh in readers.items()}
+          def edits(old,new):
+              a=old.splitlines(True);b=new.splitlines(True)
+              out=[]
+              for op,i,j,u,v in difflib.SequenceMatcher(a=a,b=b,autojunk=False).get_opcodes():
+                  if op=='equal':
+                      out.append((i,j))
+                  else:out.extend(b[u:v])
+              return out
+          readers_to_check={}
+          bases=[
+              'read_fixed_fejer_angular_refined_so3_report.py',
+              'read_fixed_fejer_halfwave_demanded_report.py',
+              'read_run09_public_reference_analytic_frame_so3_report.py',
+              'read_reference_centred_independent_chart_material_envelope_so3_report.py']
+          for nm,src in files.items():
+              if nm in bases: continue
+              # A reader loading a local dependency through its own location cannot use this rule.
+              import ast
+              occurs=[l.strip() for l in src.splitlines() if '__file__' in l and not ("'__file__':" in l or "__file__=str(path)" in l or 'reader_sha256=sha(__file__)' in l)]
+              if occurs or 'reader_sha256=sha(__file__)' not in src:continue
+              digest=hashlib.sha256(src.encode()).hexdigest()
+              opts=[]
+              for base in bases:
+                  parts=edits(files[base],src)
+                  body=obj['wrapper'].replace('BASE_NAME',repr(base)).replace('SOURCE_DIGEST',repr(digest)).replace('SOURCE_SIZE',str(len(src.encode()))).replace('EDITS','\n'.join('        '+repr(t)+',' for t in parts))
+                  opts.append((len(body.encode()),base,body))
+              size,base,body=min(opts)
+              if size>=len(src.encode())//3:continue
+              assert '@@' not in body
+              compile(body,nm,'exec')
+              obj["files"].append(dict(path=reader_path+nm,sha=readers[nm],content=body))
+              readers_to_check[nm]=(base,src.encode())
+              print('SHARE',nm,base,len(src.encode()),size)
+          assert readers_to_check
           paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("derived_deletions",[])]+[e["path"] for e in obj.get("fixture_deletions",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
           if obj["append"].get("archive"):paths.append(obj["append"]["archive"]["path"])
           assert len(paths)==len(set(paths))
@@ -204,6 +251,17 @@ jobs:
               else:
                   path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
                   print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
+          import tempfile
+          for base in bases:
+              path=pathlib.Path(reader_path+base)
+              if not path.exists():path.write_bytes(files[base].encode())
+              assert path.read_bytes()==files[base].encode()
+          with tempfile.TemporaryDirectory() as tmp:
+              for nm,(base,src) in readers_to_check.items():
+                  subprocess.run(["python3","-I",reader_path+nm,"--restore-standalone",tmp],check=True)
+                  assert (pathlib.Path(tmp)/nm).read_bytes()==src
+                  assert len(src)<100000
+          print("VERBATIM_SOURCE_CHECKS",len(readers_to_check))
           reader_seen=set()
           changed_paths={e["path"] for e in obj["files"]}
           def materialize_reader(name):
