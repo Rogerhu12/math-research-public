@@ -12,9 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_closed_nonrigid_meridian_torus.py, args: '0', word: closedNonrigidMeridians0}
-          - {driver: quarter_screw_closed_nonrigid_meridian_torus.py, args: '1', word: closedNonrigidMeridians1}
-          - {driver: quarter_screw_closed_nonrigid_meridian_torus.py, args: '2', word: closedNonrigidMeridians2}
+          - {driver: quarter_screw_changed_physical_frenet_torus.py, args: '0', word: changedPhysicalQuarterRoots0}
+          - {driver: quarter_screw_changed_physical_frenet_torus.py, args: '1', word: changedPhysicalQuarterRoots1}
+          - {driver: quarter_screw_changed_physical_frenet_torus.py, args: '2', word: changedPhysicalQuarterRoots2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -35,7 +35,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=d910157fb66171c4720d046fc1bf12565b72dd72
+          base=b2af9e56779303e7faa5ff809497dfa26a04f32c
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -56,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('83d520d7757245211d62efe027764c0c6cec7810',9064)]:
+          for oid,size in [('c37590112a8f4a89808c023381eba68b2af1fe76',8350)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -65,7 +65,7 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 "jax[cpu]==0.5.3"
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
           python -m py_compile *.py
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
