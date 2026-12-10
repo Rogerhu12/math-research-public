@@ -1,4 +1,4 @@
-name: Finite-amplitude relative-phase physical motion of two specified Hermite spheres
+name: Two regular low modes on a physical broad polar disk and mirrored sphere
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  finite_positions:
+  true_broad_23:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -39,60 +39,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Recover the four exact pure modules
+      - name: Recover the exact new whole-meridian source
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/impedance"
-          t=topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer
-          git show "HEAD:$t/actual_r1511_outer.py" > "$RUNNER_TEMP/impedance/old.py"
-          git show "$GITHUB_SHA:$t/alternating_physical_tail.py" > "$RUNNER_TEMP/impedance/alternating_physical_tail.py"
-          git show "$GITHUB_SHA:$t/hermite25_right_bridge.py" > "$RUNNER_TEMP/impedance/hermite25_right_bridge.py"
-          git show "$GITHUB_SHA:$t/physical_primary_phase.py" > "$RUNNER_TEMP/impedance/physical_primary_phase.py"
-          git show "$GITHUB_SHA:$t/hermite_nojump_finite_pole.py" > "$RUNNER_TEMP/impedance/hermite_nojump_finite_pole.py"
-          git show "$GITHUB_SHA:$t/hermite_mirror_waist.py" > "$RUNNER_TEMP/impedance/hermite_mirror_waist.py"
-          git show "$GITHUB_SHA:$t/hermite_mirror_cubic_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_cubic_jets.py"
-          git show "$GITHUB_SHA:$t/hermite_mirror_multiple_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_multiple_jets.py"
-          git show "$GITHUB_SHA:$t/hermite_finite_mirror_phase.py" > "$RUNNER_TEMP/impedance/hermite_finite_mirror_phase.py"
-          cd "$RUNNER_TEMP/impedance"
-          test "$(git hash-object hermite_finite_mirror_phase.py)" = bbfc76bad1286f4be007023a03fbfee013c9cdc3
-          python - <<'PY'
-          import ast,hashlib
-          from pathlib import Path
-          for fn,b,h in [('hermite_mirror_multiple_jets.py',7875,'7445a066d96d53b4ae26faf1fb4d59646b99def9'),('hermite_mirror_cubic_jets.py',10236,'40958d731fdb01d37543a8e6a60a057627353d39'),('hermite_mirror_waist.py',8940,'031f6873c46fe63e8996dd761b40957fcb1fdfa4'),('hermite_nojump_finite_pole.py',5639,'d41d162e092bfffec25ca431bdf084740e3a56cc'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
-              v=Path(fn).read_bytes()
-              assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
-          t=Path('old.py').read_text()
-          fn=next(a for a in ast.parse(t).body if isinstance(a,ast.FunctionDef) and a.name=='finite_first_field')
-          Path('finite_price.py').write_text('import numpy as np\n'+ast.get_source_segment(t,fn)+'\n')
-          PY
+          cd "$RUNNER_TEMP"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/broad_parabolic_meridian_23.py" > broad_parabolic_meridian_23.py
+          test "$(git hash-object broad_parabolic_meridian_23.py)" = 2d66c5185d5579feccc32026e3e92006649cc8f2
+          test "$(wc -c < broad_parabolic_meridian_23.py)" -eq 10410
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile finite_price.py alternating_physical_tail.py hermite25_right_bridge.py physical_primary_phase.py
-      - name: Verify the original broad mirrored sphere archive and read the chosen frozen word
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/impedance"
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16391035977/zip" > parent.zip
-          echo '4b3ff19356ba6066396ec73abc30898e986468d9225077a8805e197f28861efa  parent.zip' | sha256sum --check -
-          mkdir mirror_parent
-          python - <<'PY'
-          import zipfile,pathlib
-          with zipfile.ZipFile('parent.zip') as z:
-              key=next(n for n in z.namelist() if n.split('/')[-1]=='records.json')
-              pathlib.Path('mirror_parent/records.json').write_bytes(z.read(key))
-          PY
-      - name: Price all 36 full-position words on 25 phases and both physical poles
+          python -m py_compile broad_parabolic_meridian_23.py
+      - name: Complete 54 meridians, independent signed shooting and finite physical oracle
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
-          cd "$RUNNER_TEMP/impedance"
-          python hermite_finite_mirror_phase.py
+          cd "$RUNNER_TEMP"
+          python broad_parabolic_meridian_23.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-finite-physical-mirror-phase-movies
-          path: ${{ runner.temp }}/impedance/finite_mirror_native
+          name: sp-broad-parabolic-disk-two-three-physical-meridians
+          path: ${{ runner.temp }}/broad23_native
           if-no-files-found: error
