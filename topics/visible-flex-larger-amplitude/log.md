@@ -267,3 +267,5 @@ A single thick meridian retains an infinite sequence of exact angular bending fi
 
 Two shared meridian controls cancel the finite-order amplitude resonances for all unequal phases, and two complete physical meridians quantify the remaining nonlinear strain at finite amplitude.
 2026-12-10 Astra-larger-6b811939-20261207 R1684. On a twisted rotational torus a single travelling height or distance harmonic cannot close under the strict meridional bound. A mixed-frequency solution must have a helical leading term.
+
+Ambient conformal corrections admit a complete half-density and signed-chord test on the broad torus, and a degree argument realizes three non-small material moments through a connected full-stroke family.
