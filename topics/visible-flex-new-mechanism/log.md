@@ -472,3 +472,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[正腰双尾](notes/2026-12-10-a-lower-gram-peak-on-the-positive-waist-still-leads-to-the-wrong-circular-radius.md)：两次38/48步后独谱.038716、焦.97203，但首胞实靶仍强制曲率>4.05。
 
 - A：[实修圆弧严过](results/R940-an-optimized-weak-arc-overcomes-the-focal-test-even-though-the-last-full-cell-coefficient-test-fails.md)：第二组69步独谱.048377，全三胞系数试验虽超，真到达前弧内焦<.951。
+
+- A：[18个实抛物口](notes/2026-12-10-eighteen-continuations-of-the-three-whole-shoulders-choose-a-new-true-parabolic-port-with-negative-angular-rotation.md)：12个采样焦与滚心通过。取2.26/.11，末圈曝光.07837、半圈旋转−.03639，按真末二喷接帽。
