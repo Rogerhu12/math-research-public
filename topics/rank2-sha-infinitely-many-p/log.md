@@ -49,3 +49,5 @@
 2026-12-10 15:53:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1629。同一个固定Bernoulli部分和在分裂七模十二类保留指定深度的原分母，并有显式双Lambert变换。
 
 2026-12-10 16:03:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1625补证：Published average bounds and large families at each retained prime。用已发表的一般模数估计移去新预印本输入；每个留下的研究素数又有幂次多个联合无交的辅助扩张。
+
+2026-12-10 16:05:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The ordinary Frobenius return as a complete section。普通Frobenius回返推广到整条椭圆曲线，确定谱范数、迹方向及刚化常数。
