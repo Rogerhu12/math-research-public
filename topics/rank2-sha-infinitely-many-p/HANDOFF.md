@@ -51,3 +51,9 @@
 2026-12-10 UTC，重建 /tmp/rank2-1143 部分克隆，11:45:12 初读 94fbf1c2364cd8a1d43cf3d40c58d61d3dfbf1d0，实际 git pull --rebase origin main：11:45:24 de6243349ef6d59641ff968375a0fab2bb5eac00、推送非快进后 11:46:26 25577edcb26c4a78d8cc56817087e7a5c131ec56。逐次检查两份 README，均无变化。原生 git push 已成功 6aeeabb3bdeb08898b15749d5ea09095939b1442。登记前终端再断，恢复小文本通道。
 
 最新两项直接算术目标：一、在无穷普通 p 证明 R1593 反向射线的第一零均值原函数在某层有分母；高阶的分母斜率不会随阶数放大。二、在 p≡−1 (mod 360) 上压低[惯性伴随](notes/2026-12-10-the-conjugate-residual-weight-two-companion-at-an-inert-study-prime-and-its-whole-finite-selmer-group.md)的有限 BK 群 p 挠至少于 p^4，现已得和原 Sel_p 相同的局部条件。另用 [R1590](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md) 的单表秩和 R1592 同步次线性界。尚无无穷个原研究素数的通常余秩二证明。
+
+### R1593补证：All higher cyclic primitive denominators on the ordinary ray
+
+非分歧素位从第t阶起斜率恒一，主项为在Zp无根的多项式。连通素位损失至多ceil((r−t_a)₊/(p−1))，与层数无关。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
+
+实际同步：2026-12-10 11:50:29 UTC，Actions run 48539398805 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3ec2d4f5cccfaf849565139077fec3911c25a66b**；相对前次已读提交，根 README 与本课题 README diff 均为空。

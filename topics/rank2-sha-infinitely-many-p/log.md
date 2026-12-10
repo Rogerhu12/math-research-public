@@ -357,3 +357,5 @@
 2026-12-10 11:41:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：All ordinary height directions of the original plane and Heegner packets。每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:42:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：Integral inversion for both signs and fixed Heegner reductions。惯性p用真有界组合同其反演整恢复两有符号芽；非平因子零点读数的赋值等于固定Heegner点归一化形式对数赋值的两倍。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:50:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：All higher cyclic primitive denominators on the ordinary ray。非分歧素位从第t阶起斜率恒一，主项为在Zp无根的多项式。连通素位损失至多ceil((r−t_a)₊/(p−1))，与层数无关。完整源稿已逐字收录正式证明。
