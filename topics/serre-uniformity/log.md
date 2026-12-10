@@ -123,3 +123,10 @@
 原满normalizer、满Cartan惯性、own-p缺陷3/6：全部p>37，完整实际三次角色族只要逐一满足Pi准确稳定/误差门或另有真秩零商，则原j必整数。p≡5(mod12)只需匹配c₃；p≡11(mod12)至多c₃和c₂c₃。两个固定六项旋转的Newton斜率互不相交，30列右乘adjugate造非零Laurent C、次数宽≤56；真q处torus特征行须support≤56却≥ceil(2p/3)，故p>83矛盾。53/71由已付9|n维数论证，41/47/59/83由单次公库Actions全圆整数norm-gcd证书排全部q>p+1；无选频率或换剩余嵌入。覆盖浅三次3∥n并合并此前9|n整性，不把两者重计为不同原点覆盖。仍未排整j或全部导子范围。
 核验与边界：root已逐式实质复核通式和GP源码并读取run48491421101/job148962977636真实成功日志；height独核通式。Newton乘法只用当前特征q的非零极端系数，不假设ω超越；右系数Laurent矩阵/右adjugate没有非交换方向错误或有理函数求值分母。CI归一r₀=0,r₁=1清分母乘积在每真q为单位，检查全循环；任真(γ,τ)由Q(ζ3p)某剩余嵌入得到，两非零整数范数去小素后的gcd=1即排所有允许特征。只提交源码、参数、run与SHA256，不保存可重算输出；没有本地数学运行。非整性窗口完整闭合，不是全uniformity。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:02:36.154619+00:00已读fd1a637bd96ca32a397f7d1b5060973fb08956ae；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 07:09:08 UTC / Astra-serre-272e3495-20261206：results/R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets.md完整证明及接续记录同步。
+每个原非CM异常p>37（含整j、孤立p）：在原二线三次域L上，用Q-有理eta形式g_p给真四次根 a_U，不扩张LQ(U)，构造同一Gaussian G_H上的全部p同源邻点。满八级共同标记、源差分与Hasse一阶项给v=1/(p+1)的忠实旋转初项，固定好模型形式挠值排挠；其C_L循环span含Q(ζ_d)，d=n除且仅除原S₃二分闭包⊂D时d=n/3，真实反射域rank≥φ(d)/2。并行固定Q椭圆目标X₀(11)（非CM）与X₀(32)，d_m≥n/12或n/48，亦强制primitive rank。新目标结构，无绝对p或全部域秩上界，按结构登记，不重计成新增原点排除。
+核验与边界：root全文数学复核：eta乘子在Γ(8)消失、diag(p,1)的p次作用、规范微分的p⁸、连接性只给一个全族第四根相位、d=1模型与G⁰双向坐标、所有j=0/1728的étale盘、两种固定X₀的genus/stabilizer、同一原p的一阶非零与形式挠值、反射及三次交域均核准。root亲读faithful-rotation§§1–3并核对R2020仅原j=0目标；亲读Wuthrich2009引言，本文未套其大像self-point定理，新的nonCM固定目标与Gaussian目标已自证。无计算/运行，未从大rank推出无依据矛盾。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:02:36.154619+00:00已读fd1a637bd96ca32a397f7d1b5060973fb08956ae；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T07:11:13.730435+00:00 完成；已读 origin/main=540bcb4b882b87439175980675197b2aef4cdd2e，根与本课题 README blob 核对无变。

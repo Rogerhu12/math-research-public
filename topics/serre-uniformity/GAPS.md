@@ -147,6 +147,8 @@
 
 ## 全局路线的精确结构边界（不计原p新覆盖）
 
+**R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets**（已证明）：[完整证明](results/R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets.md)。每个原非CM异常p>37（含整j、孤立p）：在原二线三次域L上，用Q-有理eta形式g_p给真四次根 a_U，不扩张LQ(U)，构造同一Gaussian G_H上的全部p同源邻点。满八级共同标记、源差分与Hasse一阶项给v=1/(p+1)的忠实旋转初项，固定好模型形式挠值排挠；其C_L循环span含Q(ζ_d)，d=n除且仅除原S₃二分闭包⊂D时d=n/3，真实反射域rank≥φ(d)/2。并行固定Q椭圆目标X₀(11)（非CM）与X₀(32)，d_m≥n/12或n/48，亦强制primitive rank。新目标结构，无绝对p或全部域秩上界，按结构登记，不重计成新增原点排除。
+
 **2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors**（已证明）：[完整证明](notes/2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors.md)。已核失败路线：131的三实际权j=−20,−6650,−800共有square-prime Hecke特征q^{−10}+q^{11}；由实际归一化自伴对应和同点Tate配对得某个承载原有理点的同余Hecke块。其残余惯性比ω^{±21}，Savitt corrected Cor6.15经实际不可裂格给supercuspidal i=22/110，norm-one类型阶6；原upper-cubic旋转角色在同群的阶仅11/22/33/66，局部匹配失败，所检测特征的块为负根数。R166的阶44正号商不能消费这个见证；不声称原点所有其它正号投影都零，不计任何新原p覆盖。
 
 **R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p**（已证明）：[完整证明](results/R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p.md)。对每个 full Nns 原 E[p]，在固定 J0(p) 中证明同一 E 的 p+1 个同源核所给二面体角色 D_{A,d} 在 d>(1600/7)2^{ω(d)} 时非挠；显式稀疏除子、实际 p 惰性中 cyclotomic 核元素及 gonality 给满 φ(d) 原始秩，所有 d≥7320 可用，rank J0(p)(Fpr)≥p+1−O(1)，每个反射域取半。推回实际 X_E(p) 的 Z_m 后有 rank J(Fpr)≥(p−1)((p+1)/2−O(1))。全部原分母/K/高度适用；只付指定点秩的必要条件，不计新原 p 排除。另澄清 A_m 与 K 扭由 h−h⁻¹ 在 Q 上同源，两侧秩相等。
