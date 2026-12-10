@@ -29,3 +29,11 @@
 真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
 
 实际同步：2026-12-10 04:19:35 UTC，Actions run 48471043426 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **037f0e710c599fa669eefd0cb6b086ebcafcb725**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 源稿复核与终端状态
+
+已逐字核读 Actions run 48471043426 的日志：登记提交依次为 `b9a4451dc2f2dcf0646506b8801d38a4ef9dd3eb`、`010c5f1d4994233a30fdb8d65a0dbdb5ff773bfc`、`037f0e710c599fa669eefd0cb6b086ebcafcb725`、`5a0fd2f46f37f4388d625298553a4aa42de612d3`。首次推送因远端前进被拒，脚本已立即实际 rebase 并重推成功；04:19:19 与 04:19:22 的两次真实拉取回执已连同两份 README 空差异保存在本页归档链中。
+
+R1572 源稿与正式结果已同步澄清 Hsieh 记号：`c_l(gh)=max(c_l(g),c_l(h))=2`；张量惯性不变元计算确认 IIa 的 Euler 因子，实际旧测试 `(10,81,1)` 及结论保持。更正源稿提交 `911fce9fd16ffbbac3abc489c6a8f166e3cea5ab`，正式结果同步提交 `6513b2d063370c59b7bcc33577a9c89925fdedef`。
+
+2026-12-10 04:23:40 UTC 的终端恢复探测实际失败（exec-server transport disconnected）；此探测不计为 git pull。按已读根规矩继续保存和登记小文本完整证明，并通过仍可用的 Actions 实际部分克隆、拉取、逐条推送。下一批包含真实常系数 Beilinson–Kato 导数、逐 Fourier 核同一性、固定 stride/整窗 Smith 因子，以及固定圆锥的原生最优嵌入与标记除子。主目标继续未完成。
