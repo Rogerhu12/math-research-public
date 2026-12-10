@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction**（已证明）：[完整证明](results/R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction.md)。两原理想范数 x²+py²=u²+dv²≤H²，在 y≠0 且 (u,v) 模 p 落任一方向时，H≤p^{1+1/32} 一致只有 Oε(Hp^{−1/16+ε}) 解。由此原四次域部分和中每个方向的非实中央贡献都有幂次节省。
+
+固定 d，允许所有短向量和各向同性方向。未将 y=0 的实主项误计入误差。
+
 **R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support**（已证明）：[完整证明](results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md)。真极处四阶超尖型每个指定 f 的同一已见旋转能同时保留任意固定多个给定素数的满幂次，门槛与 p+1 的分解无关。两素时 p>52 即可。典范 CM 轨可固定同一含满三部、阶 ≫log p 的旋转。
 
 证明使用有限 Weil 奇函数的二次相位差分，显式门槛随给定素因子个数增长。ω(p+1) 无界时未证明一定有本原角。
