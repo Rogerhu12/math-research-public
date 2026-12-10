@@ -1,4 +1,4 @@
-name: Integrate spatial and projected ring velocity corrections on the saved changed-waist cap
+name: Integrate both free spatial tangent components and fit the complete attained macro cap
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_positive_terminal_waist_curvature_radius_at_fixed_width_perimeter_and_two_true_macro_marks.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_every_material_latitude_after_rotating_its_true_horizontal_tangent_and_changing_its_physical_height_on_the_new_waist_movie.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_two_horizontal_connection_components_and_integrate_the_free_latitude_centers_on_the_actual_closed_tangent_macro_cap.py
@@ -236,28 +237,31 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16403447568/zip" > closed-tangent-actual.zip
           echo "a66692cfe1f65309074a31a65d9b0a7c00bf61c92284e3604115fefe56077ed9  closed-tangent-actual.zip" | sha256sum --check
           python -m zipfile -e closed-tangent-actual.zip auxiliary
-      - name: Fit both disk connection components and integrate the true three-dimensional latitude centers
+      - name: Restore verified physical-terminal-support input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406852299/zip" > physical-terminal-support.zip
+          echo "ec95f03c98e76bc8101a455ceda1ae7310afa9b571e539a5580fda41dbfdf51a  physical-terminal-support.zip" | sha256sum --check
+          python -m zipfile -e physical-terminal-support.zip auxiliary
+      - name: Restore verified measured-spatial-centers input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406837361/zip" > measured-spatial-centers.zip
+          echo "89840bf41c2d6f042c0907c4711ab86d81f9adbf8bd98e5e69c53f0332de895a  measured-spatial-centers.zip" | sha256sum --check
+          python -m zipfile -e measured-spatial-centers.zip auxiliary
+      - name: Recover the metric and contact prices of the integrable spatial tangent on the attained cap
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_fit_the_two_horizontal_connection_components_and_integrate_the_free_latitude_centers_on_the_actual_closed_tangent_macro_cap.py
-          python r940_fit_the_two_horizontal_connection_components_and_integrate_the_free_latitude_centers_on_the_actual_closed_tangent_macro_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py
+          python r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: whole-metric-connection-and-integrable-centers-on-the-saved-actual-waist-cap-${{ github.run_id }}
+          name: whole-sphere-integrable-two-component-spatial-tangent-and-registered-centers-${{ github.run_id }}
           path: responses/
-          retention-days: 30
-      - name: Rebuild and independently price the smooth terminal radius on the actual returned cap
-        run: |
-          set -eu
-          cp responses/two-component-metric-connection-and-integrated-center-on-the-selected-actual-closed-tangent-world.json auxiliary/
-          cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_release_the_entire_positive_terminal_waist_curvature_radius_at_fixed_width_perimeter_and_two_true_macro_marks.py
-          python r940_release_the_entire_positive_terminal_waist_curvature_radius_at_fixed_width_perimeter_and_two_true_macro_marks.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/radii"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        if: always()
-        with:
-          name: bounded-full-positive-terminal-radius-and-physical-cap-${{ github.run_id }}
-          path: radii/
           retention-days: 30
