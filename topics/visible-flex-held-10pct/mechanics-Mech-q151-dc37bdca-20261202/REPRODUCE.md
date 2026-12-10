@@ -421,3 +421,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 646 — 原肩部位置与两阶导数的角组核对
 
 [原始数值和来源](notes/batch646_sampled_two_derivative_angular_groups_4f20805d.json)。按job传原始四源。每角级抽十组，跨中心修正、肩部扭映边界、末单环；六分量原浮点哈希、逐项最大绝差、异位值个数和四次独立调用时间分别记录。耗时仅限测试调用。
+
+## Batch 647 — H020 K12三矩阵逐位差与控制行定位
+
+[原始数值和来源](notes/batch647_H020_K12_actual_input_difference_and_literal_control_tests_4f20805d.json)。以642原矩阵输入为准，按606保全原15953569350的7×3555实测行取前六行；两组列序已逐签。K12、16、相位16、20、24（后两级另取F15）只读6行，记录每组位差/逐行绝对与相对差。原2ad95f338…的reference_chart前段独立积六行，另用两组行空间薄QR计算‖Qx−Qy(QyᵀQx)‖₂比较最大主角正弦。CPU支持时另设Haswell和/或关闭AVX512F作运算顺序诊断；不复算变形场、旧刚度或用H8的W。

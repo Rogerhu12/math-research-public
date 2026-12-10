@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。645已主线 `5afbd068942698a6057382183d7661e935760e5b`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。646已主线 `9aee546b65e0850d2153dc43242fe96cf5e8f52b`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -32,7 +32,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 续算边界
 
-**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，639读回未过，只接631原14步、1540块。640/641保全实核六档[原始数值和来源](notes/batch645_H020_six_original_archives_and_failed_restore_read_4f20805d.json)；642仅重构自然态原输入，待实核。644接续源码未绑。[原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
+**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，639读回未过，只接631原14步、1540块。640/641保全实核六档[原始数值和来源](notes/batch645_H020_six_original_archives_and_failed_restore_read_4f20805d.json)；642原A/W/H0首差K12，644未接；647仅诊断控制行。[原始数值和来源](notes/batch647_H020_K12_actual_input_difference_and_literal_control_tests_4f20805d.json)[原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
 
 **H6。** 613见[实场接续](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 615 run48492795085/job148967635380阶段成功，原23→151块，0新接受，ZIP16382495691/465279189 B/5ed53b45…，整档由624核。实际配对1827.11s，准备1329.51s。[原签](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
@@ -49,7 +49,6 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 **返310°。** 620 run48500080169/job148991988513已核，28479 B/4440d095…同点观测，ZIP16382730828/34140488 B/a0912e34…。M24原始A/W/H0与75输入件复用，原已知3563列可实测；36pressure四块raw均不同，不支持旧尺度。624先用原13步、原x/d、未完1172块算完原短步，后续新W仅为优化，旧36留空。不得重算M24。末3列保持原G5/2048 Gram。[原检查](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)。
 
-631 run48516460140读607及H6共矩阵。632固定c42c15de…早期26份进度，净省594304 B。657三实测割线续法未绑。628核627五组，移位控制步长；H4固定正定块方向源码及读回未绑，不得应用于已有方向。
 
 633两job核628和265°，629恢复合格数0。634五软指实测余量均未过；H6直读模板未绑。[原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)
 

@@ -1,0 +1,16 @@
+{
+  "name": "observe-H020-K12-to-K24-control-columns-and-origin-of-raw-differences",
+  "script": "observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.json",
+    "--plan-sha256",
+    "41fac3f9e77660ce5b25625e5dbb2ee1b4579addd6a1be9e3472e2e308f89147",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,17 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 646,
+  "batch": 647,
   "jobs": [
     {
-      "name": "measure-original-shoulder-jets-and-their-angular-tile-products",
-      "script": "measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.py",
+      "name": "observe-H020-K12-to-K24-control-columns-and-origin-of-raw-differences",
+      "script": "observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.json",
+        "{task}/parameters/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.json",
         "--plan-sha256",
-        "6d2024c676e3418b6a28afeb246a27e5d83cf3f0c1dffe781180c14352c3120f",
+        "41fac3f9e77660ce5b25625e5dbb2ee1b4579addd6a1be9e3472e2e308f89147",
         "--cache",
         "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]

@@ -1,0 +1,43 @@
+{
+  "entry": [
+    "scripts/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.py",
+    "1a49af4d55522f9a5d1d94ba1db6ae93c0772deeec4a0cff1ea35f4089fb3e05"
+  ],
+  "case": "observe-H020-K12-to-K24-control-columns-and-origin-of-raw-differences",
+  "fixed": {
+    "provider": [
+      "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+      "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+    ],
+    "source_plan": [
+      "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+      "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+    ],
+    "comparison": [
+      "results/runs/48530552693/extension-1-cache-H020-free295-original-K12-through-K36-native-frame/output/H020_free295_K12_to_K36_observed_original_natural_inputs.json",
+      "47c3184ab7c8e144ad08d0aa89c32b6c97292bb86a1f2795cafe4d056dc17b4a"
+    ],
+    "storage": [
+      "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+    ],
+    "literal_plan": [
+      "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd"
+    ],
+    "literal_observed": [
+      "results/runs/48485303681/extension-1-cache-H080-M24-36-natural/output/H080_cache_fresh_and_literal_M24_controls.json",
+      "85cac6677bfb7141e8ee2e96127ae9d0dbe7d26ac54b2e71139b22030ce4c324"
+    ]
+  },
+  "targets": [
+    "K12",
+    "K16",
+    "phase16",
+    "bulk20",
+    "K20",
+    "bulk24",
+    "K24"
+  ],
+  "stage": "natural control matrices only"
+}

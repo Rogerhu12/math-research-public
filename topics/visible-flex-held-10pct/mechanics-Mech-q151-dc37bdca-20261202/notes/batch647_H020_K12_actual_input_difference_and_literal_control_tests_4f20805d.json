@@ -1,0 +1,196 @@
+{
+  "observed": {
+    "witness": {
+      "file": [
+        "results/runs/48530552693/extension-1-cache-H020-free295-original-K12-through-K36-native-frame/output/H020_free295_K12_to_K36_observed_original_natural_inputs.json",
+        16379,
+        "47c3184ab7c8e144ad08d0aa89c32b6c97292bb86a1f2795cafe4d056dc17b4a"
+      ],
+      "git_blob": "f002b0acd47b713bc372dbeea8cbd666d8c2c2c2",
+      "ref": "40227a9daf7afd7c23134e246d6feb0dce4d306a"
+    },
+    "archive": {
+      "run_id": 48530552693,
+      "job_id": 149096628953,
+      "source_commit": "c44f571523e509508f521232c445203965e5bcb1",
+      "archive_id": 16400072582,
+      "archive_name": "q151-extension-48530552693-1-cache-H020-free295-original-K12-through-K36-native-frame",
+      "archive_bytes": 9748,
+      "archive_sha256": "7869e0051a2e008bf2d5fa6965e0d5a56f81a77857f00791629c4ef7d0836aa6"
+    },
+    "stage": "K12",
+    "first": {
+      "stage": "K12",
+      "fields": [
+        "A",
+        "W",
+        "H0"
+      ]
+    },
+    "checks": [
+      [
+        "K12",
+        {
+          "A": false,
+          "W": false,
+          "H0": false
+        },
+        58.40442148000011
+      ]
+    ],
+    "error": "Historical native input not reproduced: K12",
+    "cache_ready": false
+  },
+  "first": {
+    "stage": "K12",
+    "coordinates": 627,
+    "shapes": {
+      "A": [
+        6,
+        627
+      ],
+      "W": [
+        627,
+        621
+      ],
+      "H0": [
+        627,
+        627
+      ]
+    },
+    "raw": {
+      "A": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+      "W": "e56510ada5272e0448a1956f838f75fe283da4009122a129f6543f411f8d4f01",
+      "H0": "6943af0afbe67e2a2fd5f1b96578f192202834929a21cf2545a487dce1fa1811"
+    },
+    "registered": {
+      "A": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+      "W": "1e6494192ea81b8cf93a7e695e266c98c0331e5172bcf369b5d1745039941629",
+      "H0": "3a23e824ad7537d3f15fa6beec4fc8e2ddebcae487deee5fa5659848deffbe15"
+    },
+    "equal": {
+      "A": false,
+      "W": false,
+      "H0": false
+    },
+    "elapsed_s": 58.40442148000011,
+    "native_checks": null
+  },
+  "model_files_verified": true,
+  "dispatch": {
+    "NPY_DISABLE_CPU_FEATURES": null,
+    "NPY_ENABLE_CPU_FEATURES": null,
+    "OPENBLAS_CORETYPE": null,
+    "BLIS_ARCH_TYPE": null,
+    "MKL_DEBUG_CPU_TYPE": null,
+    "OPENBLAS_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "actual_versions": [
+    "3.12.16",
+    "2.3.5",
+    "1.17.0"
+  ],
+  "common_subsets": [
+    {
+      "source": {
+        "file": [
+          "results/runs/48485303681/extension-1-cache-H080-M24-36-natural/output/H080_cache_fresh_and_literal_M24_controls.json",
+          4430,
+          "85cac6677bfb7141e8ee2e96127ae9d0dbe7d26ac54b2e71139b22030ce4c324"
+        ],
+        "git_blob": "7b4ac33534faf43d28ee1f7c9c4b6fe15e31c048",
+        "ref": "e8836eb427d9b9a492e2c7b60a42ea965f321629"
+      },
+      "fields": [
+        "q",
+        "u",
+        "side",
+        "w",
+        "y0"
+      ],
+      "comparison": "chart_native same hashes"
+    },
+    {
+      "source": {
+        "file": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+          35157,
+          "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+        ],
+        "git_blob": "4cab37ead2926ccf2d3dfa681405140ebffc90ec",
+        "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+      },
+      "fields": [
+        "captured_grid",
+        "captured_weights"
+      ],
+      "comparison": "geometry and weights hashes same"
+    }
+  ],
+  "inference": "Agreement of these specific arrays is not agreement of physical operators. No K16 or later check in 642.",
+  "selection": {
+    "expected_606_indices": [
+      "d7074dd9ae969776a7d885371555dd7bf977bb3e3cbafd5a72ed418b11e910a3",
+      "a98c9ea996020f087e34b43c450e8107d8a4ce3774fb5b6780669b037653cfea"
+    ],
+    "checks": [
+      [
+        "K12",
+        627,
+        "57cf9aaf317873b9f4486a25d079912f040ea987fe2171a2c8efd004b0db1bfe"
+      ],
+      [
+        "K16",
+        831,
+        "b916e2c0e1e6a57a59f82a2a7198cadfb195a2588944f175b2b870f12d645498"
+      ],
+      [
+        "phase16",
+        843,
+        "21ddd3bcd9cc4e185501822e16481045847ddb805ba6a0bc497bc88a1dfe3d3e"
+      ],
+      [
+        "bulk20",
+        1035,
+        "b00e3c6740a28a5c47bb79173e5b9eb1a592d4bb87611138e043c60bb1066446"
+      ],
+      [
+        "K20",
+        1047,
+        "31e98de663e134d21b911751853caec936d1aece624dd0184d7cad79757c1cd9"
+      ],
+      [
+        "bulk24",
+        1239,
+        "a9cf3818ab7b7db43b79bafb4d521570ac1f6f6d81fa396627e9cdda4dbfa21e"
+      ],
+      [
+        "K24",
+        1251,
+        "9e620d58ba42f992658007737af330e31f8f570cfb47afc7d191340004745669"
+      ]
+    ]
+  },
+  "proposed": [
+    [
+      "scripts/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.py",
+      14212,
+      "1a49af4d55522f9a5d1d94ba1db6ae93c0772deeec4a0cff1ea35f4089fb3e05"
+    ],
+    [
+      "parameters/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.json",
+      1690,
+      "41fac3f9e77660ce5b25625e5dbb2ee1b4579addd6a1be9e3472e2e308f89147"
+    ],
+    [
+      "parameters/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d_job.json",
+      477,
+      "fe224d68c93da8829b9cdcdd5fbdbadaad2e320c42e8c7a4cac4df5410402dbd"
+    ]
+  ],
+  "numerical_columns_test": null,
+  "accepted_solution": null
+}
