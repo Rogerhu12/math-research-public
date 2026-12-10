@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-many-rotations-with-each-prescribed-restriction-to-the-six-torsion-with-or-without-a-pole**（已证明）：[完整证明](results/R2119-many-rotations-with-each-prescribed-restriction-to-the-six-torsion-with-or-without-a-pole.md)。无高度条件下，每个六挠限制（包括环类商）分别强制 ≫p^{σ−ε} 个权，按 p mod12=1,5,7,11 有 σ=3/4,1/2,1/2,1/5。独立非立方情形因此无条件强制八次 CM 族至少 p^{σ+1/2−o(1)} 个指标的偶号二重零。
+
+仍需在这些确切的环类字符族上证明足够的非消失，或独立限制原点产生的秩。 在极点用全部首行的相互约束收紧环类商谱，比较每一项的局部符号和解析秩。
+
 **R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole**（已证明）：[完整证明](results/R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole.md)。对任何原 K、任何 J、每个指定 CM 系统，每个系数嵌入的旋转权数和某已见阶均 ≥p^{3/4−ε}，三标可逐取向及对换符号计。任一真极上类群首行同余给约 √p 条线；Weil 张量平方换元后以三角投影作特征无关的秩估计。
 
 非整点大阶支撑不再依赖极点深度及 p+1 的因子数。仍未证明所有真极都迫使本原阶，也未排除这些高阶中心零。 用真极上分取向的强制大阶，在原八次 CM 系统中追踪所有外分歧型的根号。
