@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels**（已证明）：[完整证明](results/R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels.md)。实际商域M=Q(ζ₃)的满惯性层p必有p外可见三次单位贡献。可见集W有一/二元时，其中实际M系数素的惯性指标分别为三/一。|W|=3时两枚满惯性系数必对应不同实际扭；以U₀计q≥5、q≡±1(mod9)的正非三倍接触，κ=(4/3)e^(2/3)（θ=1则加倍），得p₁p₂U₀≫min(m₁,m₂)^(κ−ε)，三枚满层m₁≥m₂≥m₃则p₁p₂p₃U₀≫(m₂m₃²)^((κ−ε)/2)。可再删小分裂素；不限制原分母，不覆盖一般孤立大层。
+
 **R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level**（已证明）：[完整证明](results/R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level.md)。每个充分大、满Cartan的三/六次或四次惯性原层p，K单位±1且有奇d|D、d≠t，Da₀≤p^(1/2−ε)时，指定一正密度split类，排除匹配导子a=a₀乘该类任意有限个不同新素的全部原有理点。固定p素因子个数亦无界；四次可同一证明任意混入指定inert类。p≡−1(mod60)的split类可独立于a₀。以真实标记格单位子式、共同残余块、同尖反演、整算子和双反射消挠完成，未删除p-only候选点；任意其他导子仍未全排。
 
 此前完整页面保存在[2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md](notes/2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md)；未付量词均保留。

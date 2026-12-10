@@ -27,3 +27,13 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T07:46:38.763270+00:00 完成；已读 origin/main=ca8b15edcc50240ccf9b749601e235e5d6e826e8，根与本课题 README blob 核对无变。
+
+## 本次完成：external_eisenstein_unit_and_separation_of_full_levels
+
+**R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels**（已证明）：[完整证明](results/R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels.md)。实际商域M=Q(ζ₃)的满惯性层p必有p外可见三次单位贡献。可见集W有一/二元时，其中实际M系数素的惯性指标分别为三/一。|W|=3时两枚满惯性系数必对应不同实际扭；以U₀计q≥5、q≡±1(mod9)的正非三倍接触，κ=(4/3)e^(2/3)（θ=1则加倍），得p₁p₂U₀≫min(m₁,m₂)^(κ−ε)，三枚满层m₁≥m₂≥m₃则p₁p₂p₃U₀≫(m₂m₃²)^((κ−ε)/2)。可再删小分裂素；不限制原分母，不覆盖一般孤立大层。
+
+以原角色在本素的未修正值判定惯性指标，与旧文已付的修正值求和区分；已逐项核对unit/angle §1、distance (1)及R1743 §7。三对乘积中各q至多出现两次。原生终端07:52再遇502，按根规8续写。另查R2052与双端点旧文已覆盖模p四次剩余判据，不重计。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T07:46:38.763270+00:00已读ca8b15edcc50240ccf9b749601e235e5d6e826e8；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
