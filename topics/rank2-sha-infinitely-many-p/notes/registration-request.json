@@ -1,39 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "3201dc5f8e78eddddd09c7ceb64d9cf2cf540934",
+  "reviewed_commit": "25577edcb26c4a78d8cc56817087e7a5c131ec56",
   "supplements": [
     {
       "number": 1593,
-      "source": "notes/2026-12-10-the-two-local-denominator-ideals-of-the-same-cyclic-primitive-on-one-ordinary-ray.md",
-      "source_blob": "60255b854c2d932129d2a87cd75c26113907d729",
+      "source": "notes/2026-12-10-the-exact-denominator-laws-of-all-higher-cyclic-primitives-on-the-ordinary-ray.md",
+      "source_blob": "4288b1bb9872f0dee3c5ccc53e74d33dffa12cbd",
       "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "The two local denominator ideals on a single ordinary ray",
-      "summary": "同一列反向代数除点值的零均值循环原函数，在连通素位总整，非分歧素位分母指数精确为(h−1−v_p(A))的正部，所有非p处分母固定。"
+      "title": "All higher cyclic primitive denominators on the ordinary ray",
+      "summary": "非分歧素位从第t阶起斜率恒一，主项为在Zp无根的多项式。连通素位损失至多ceil((r−t_a)₊/(p−1))，与层数无关。"
     },
     {
       "number": 1593,
-      "source": "notes/2026-12-10-every-sufficiently-deep-ordinary-tame-cylinder-of-the-original-section-is-a-unit.md",
-      "source_blob": "4e901b0156f727f35284528e3e162261a318614e",
+      "source": "notes/2026-12-10-the-integral-opposite-ray-normal-basis-and-the-exact-dual-fourier-law-for-the-physical-ordinary-ratio.md",
+      "source_blob": "7bc39e66e8c64368f8a79278397be723b10f58f8",
       "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "Every sufficiently deep tame cylinder of the actual section",
-      "summary": "固定充分大普通p时，每个允许的tame投影在所有充分深的单位乘法筒都是单位。原截面及参考分别适用，不能自动传至卷积商或原矩。"
+      "title": "An integral normal basis and exact opposite Fourier law",
+      "summary": "反向射线半局部整正规基给原商真迹对偶及二重差分整性等价，所有本原傅里叶值的两标记关系精确保留原导子相位。"
     },
     {
       "number": 1591,
-      "source": "notes/2026-12-10-independent-ordinary-heights-on-the-original-mordell-weil-plane-and-on-each-rank-one-heegner-packet.md",
-      "source_blob": "b5aca40df38bbfdc0d6c830bc0369287e6856b31",
+      "source": "notes/2026-12-10-normal-bases-from-the-coefficient-conjugates-of-one-fixed-rankin-second-derivative.md",
+      "source_blob": "217b7eebfcb099be55df49b052e4e23c77f7e4cb",
       "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
-      "title": "All ordinary height directions of the original plane and Heegner packets",
-      "summary": "每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。"
-    },
-    {
-      "number": 1591,
-      "source": "notes/2026-12-10-integral-recovery-of-both-cyclotomic-signs-and-the-formal-reductions-of-the-fixed-heegner-points.md",
-      "source_blob": "46a479a342694509afaeb738794f2e4f82384345",
-      "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
-      "title": "Integral inversion for both signs and fixed Heegner reductions",
-      "summary": "惯性p用真有界组合同其反演整恢复两有符号芽；非平因子零点读数的赋值等于固定Heegner点归一化形式对数赋值的两倍。"
+      "title": "Normal bases from the same fixed Rankin second derivative",
+      "summary": "原固定非平Rankin包的系数共轭，在普通研究素数的二导给局部正规基；惯性平方根在相应符号空间给正规基，平凡分量仍缺。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1595,
+      "source": "notes/2026-12-10-the-conjugate-residual-weight-two-companion-at-an-inert-study-prime-and-its-whole-finite-selmer-group.md",
+      "source_blob": "40fb51c4b9b2b7b2f4eb1569c72a06e8c3ceb84a",
+      "result": "results/R1595-the-conjugate-residual-companions-of-the-original-curve.md",
+      "title": "The rank-zero companion with the full original residual Selmer group",
+      "summary": "在p≡−1 mod360的相对密度一素数上，权二共轭残表示的指定伴随中心非零。以两条自灭线和奇偶性得原Sel_p等于其有限BK群的p挠，尚需在无穷p把该维数压至二。"
+    }
+  ]
 }
