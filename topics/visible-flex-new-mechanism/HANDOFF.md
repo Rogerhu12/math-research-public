@@ -16,6 +16,8 @@
 
 [实际拼接](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)：肩带谱6.75e−9内，帽谱.0883543且漏焦，改盘内位置。
 
+[无镜整帽](notes/2026-12-10-the-single-seat-whole-disk-with-free-center-and-tilt-ends-up-near-the-axis-with-a-negative-polar-determinant.md)：497664点谱.119711、焦1.07795，极点负曲率，试新同心强弧。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
