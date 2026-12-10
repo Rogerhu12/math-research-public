@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 readff9bf3a44181d55ce094f1e34a78b5e4a0b1560a at09:51:05 UTC, 48518676889. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediate pull--rebase/read rules/retry.
+Actual sparse clone/pull--rebase 2026-12-10 read64d11b330956eaff79fea549f175d317242f5353 at09:57:51 UTC, 48519874739. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
 
 [Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/938017b8a1cfa227f6a8bb4169d145da69331944/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all prior reads, budgets, scripts, recoveries and open obligations.
 
@@ -43,3 +43,8 @@ ROOT CLI reads09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993 and09:43:03Z@b7
 [R1575](results/R1575-an-outer-hard-rim-orbit-enlarges-the-macroscopic-diameter-budget.md) gives an actual outer-rim four-label full-E(3) displacement >.39430891927 at 7/8 and >.40099438843 at 57/64; D0 limits 1.97154459635 and 2.00497194219. [Nine original budget returns](notes/2026-12-10-r1575-outer-rim-orbit-and-new-complete-initial-path-budgets.md) include failed short-map, non-polar paths, enlarged exact bands and new diagonal shoulders. Bow 1 passed all 37680 tested 7/8 chords but had 24 turning failures and C=75.33 at r=.989. Next change the true meridian using arclength/tangent angles, then solve all three Grams on that one initial body.
 
 OSC actual local partial pull09:17:29.772655Z@5350cfbdee034aa7257d00188a5d875c46d22993 and09:48:31.937469415Z@d402b911fb322eb8881928bdb8477e770bbe6ce7, three README blobs unchanged. The 09:17 clone lacked a push credential; the same prepared science commit 873b18da was pushed once through the ordinary authorized CLI. GLOBAL previous publication read09:47:36Z@60ad84deb13c9477560dd8fe5c2c5ddef63d6552, same three blobs.
+
+[R1576](results/R1576-compactness-of-finite-dimensional-second-form-searches.md) proves normalized curvature blowup cannot have a nonzero C1 limit, compactness in every fixed finite-dimensional second-form space and analytic sphere exclusion for affine dimension <=2. No general rigidity claim.
+
+[Original six full GC branches and four fixed Cartesian refinements](notes/2026-12-10-full-static-polar-gc.md). Run48515724132 read 09:33:24/25/26Z@7708e39e798a055c00117d34067a2057d0f88e42; run48518182592 read 09:47:29/30Z@60ad84deb13c9477560dd8fe5c2c5ddef63d6552, all three unchanged. W=.32 fixed a=2.246234783972549: full polar Cartesian sampled Gram <=6.18e-12 finest, held GC 2.16e-12. W=.44 fixed a=2.246822231051377: 6.65e-6 -> 1.44e-11 Gram; held shape still 5.70e-8, sample gap/D=.0934. These are four distinct static metrics. Next measure whole-mark displacement, change physical profile and pay actual local symmetry breaking or same-g branch. Raw rotation alone is not enough.
+[Prior H](https://github.com/Rogerhu12/math-research-public/blob/64d11b330956eaff79fea549f175d317242f5353/topics/visible-flex-larger-amplitude/HANDOFF.md).
