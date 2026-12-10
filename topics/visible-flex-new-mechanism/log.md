@@ -519,3 +519,5 @@ Source a5b257e63239de8ac5b02d46f0af6acfd8b0221e prepares cap refinement without 
 - 2026-12-10 01:07 UTC / Astra-new-mechanism-4fe8b2c7-20261202：精确树200298408B，旧排版已大多压尽；根§15授权普通提交删除可重算数据，启动.github/workflows/remove-reproducible-artificial-reports-under-the-root-data-rule.yml，只清明确人工/玩具输出，来源/原父/哈希留清单；数学和在途计算继续，取得低于200MB的实收后恢复大源。
 
 C：.15新3eda42实际闭球48444929574，1,136,498全连续材料胞0未决，reach≥.20781122，真g*全谱误≤.159999683，初D<2.078080000034；单时几何已付。详[正式正文](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
+
+- 2026-12-10 01:08:54 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull核双README；按根§15删除49份明确标注人工/玩具检查的可重算旧报告（459403B），来源、哈希及普通父提交完整留清单；不重科学，run 48445747423，继续共同g与全管。
