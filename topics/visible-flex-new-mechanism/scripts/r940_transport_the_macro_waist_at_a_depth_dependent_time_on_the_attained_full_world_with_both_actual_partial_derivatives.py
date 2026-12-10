@@ -50,11 +50,12 @@ def cap_slice(p,initial,u,parameter):
     rho,d1,d2=(1-t)*ra+t*re
     dr,dr1,_=re-ra
     A=W.r1(th)-W.r0(th)
-    ty=-A*parameter[:,1]/rho
-    tu=l/rho
-    tyy=-(A*parameter[:,3]+2*dr*parameter[:,1]*ty+d1*ty*ty)/rho
-    tyu=-(dr*parameter[:,1]+d1*ty)*tu/rho
-    tuu=(ld-d1*tu*tu)/rho
+    qy,qu,qyy,qyu,quu=parameter[:,1:].T
+    ty=-A*qy/rho
+    tu=(l-A*qu)/rho
+    tyy=-(A*qyy+2*dr*qy*ty+d1*ty*ty)/rho
+    tyu=-(A*qyu+dr*(qy*tu+qu*ty)+d1*ty*tu)/rho
+    tuu=(ld-A*quu-2*dr*qu*tu-d1*tu*tu)/rho
     theta=jet(th,ty,tu,tyy,tyu,tuu)
     nr=compose(nt,0,T,0,-nt,parameter,theta)
     rr=compose(rho,dr,d1,dr1,d2,parameter,theta)
