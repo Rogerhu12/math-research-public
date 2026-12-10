@@ -27,3 +27,9 @@
 CV Th2.9在原principal180级与全部tame/μ6标记上给固定p、任意固定coarse wild cylinder的联合旧态独立均匀分布。原native primitive能量极限精确为6(1−p^-2)A/(p+1)，且每coarse cylinder深处有raw行p-unit；起始深度未统一于p，仍不等同中心一阶矩。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
 
 实际同步：2026-12-10 05:43:19 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **58f526a8f384af8cb35f887ba7053e602a8f5daf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1574补证：Every native shift correlation and its split-prime spherical density
+
+真实native shift由主torus元转成away-p Hecke矩阵系数，精确C_p(k)=A/m·conjϑ(b)^±k∏Φ_ℓ(|k|e_ℓ)。频率极限密度与Haar的误差O_ε(p^-1+ε)，固定长度方差保全cross项；极限固定p和长度，不据此替换随深度增长的p进中心矩。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
+
+实际同步：2026-12-10 05:43:21 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e0f2b09d41b65021743e7000fedaef3adf9cec12**；相对前次已读提交，根 README 与本课题 README diff 均为空。

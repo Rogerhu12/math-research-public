@@ -129,3 +129,5 @@
 2026-12-10 05:05:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 05:43:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：The full native tame projection on each wild cylinder。CV Th2.9在原principal180级与全部tame/μ6标记上给固定p、任意固定coarse wild cylinder的联合旧态独立均匀分布。原native primitive能量极限精确为6(1−p^-2)A/(p+1)，且每coarse cylinder深处有raw行p-unit；起始深度未统一于p，仍不等同中心一阶矩。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:43:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：Every native shift correlation and its split-prime spherical density。真实native shift由主torus元转成away-p Hecke矩阵系数，精确C_p(k)=A/m·conjϑ(b)^±k∏Φ_ℓ(|k|e_ℓ)。频率极限密度与Haar的误差O_ε(p^-1+ε)，固定长度方差保全cross项；极限固定p和长度，不据此替换随深度增长的p进中心矩。完整源稿已逐字收录正式证明。
