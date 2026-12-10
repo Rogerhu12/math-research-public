@@ -1,0 +1,8 @@
+{
+  "source_commit": "f9603ebdda27b79e3493c80a127218369879ac87",
+  "retained_current_manifest": "results/runs/48602904283/extension-1-H080-return310-load-accepted-endpoint-before-original-g3t2048/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3137,
+  "tracked_directory_before_bytes": 198602398,
+  "registry_sha256": "57d6fff4e20e8276002c4e11abb9d546dbc7cfe8e10a576dfb2812330e3d284d"
+}
