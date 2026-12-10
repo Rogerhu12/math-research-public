@@ -123,3 +123,7 @@
 2026-12-10 04:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：A quadratic upper bound from an actual cyclotomic pole of the native measure。原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。完整源稿已逐字收录正式证明。
 
 2026-12-10 05:05:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：Exact primitive Fourier energy and uniform old-state frequencies on the physical shells。固定Brandt全空间的Ramanujan球估计给每个norm1旧态频率=均匀质量+O(hp^-h)，实际非零cylinder质量在各层精确有valuation−h。原toric Fourier全tame能量精确减去p^-2前层能量，故每大惯p、每h有某compatible tame分量的所有primitive wild共轭值非零；native tame=1份额仍未分离。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:05:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575。同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 05:05:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

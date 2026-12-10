@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1575（The asymptotic capacity of the original Hankel numerator ideals）**。同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
+
 - **R1574（The fixed conic and marked Hecke correspondences of the original angular product）**。原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
 
 - **R1573（Common divisors of the actual rank-zero reference derivatives）**。真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
