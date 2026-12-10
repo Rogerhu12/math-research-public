@@ -1,31 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 682,
+  "batch": 683,
   "jobs": [
     {
-      "name": "read-H080-sync657-measured-search-and-original-dot-product-checks",
-      "script": "read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.py",
+      "name": "H080-free275-after-629-step-0003-and-3858-paired-tiles",
+      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.json",
+        "{task}/parameters/contact_H080_free275_after_629_step_0003_and_3858_tiles_4f20805d.json",
         "--plan-sha256",
-        "e9709e7a1707bf72a57c5e326abf902035bdc409cf9a0174f05a775773cdf55c",
+        "3ddb9c6796695a03a07081cb5c91372a53a56e153a3646f17475e2974753a3c5",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "inspect-unreferenced-transport-and-batch-records",
-      "script": "inspect_unreferenced_transport_and_batch_records_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/inspect_unreferenced_transport_and_batch_records_4f20805d.json",
-        "--plan-sha256",
-        "74b353a430602f01e2391b2180655e34662948dbbb8a924c644fae27cabe7f7b",
-        "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

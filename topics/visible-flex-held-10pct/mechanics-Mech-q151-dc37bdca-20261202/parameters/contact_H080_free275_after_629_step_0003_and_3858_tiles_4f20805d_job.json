@@ -1,0 +1,18 @@
+{
+  "name": "H080-free275-after-629-step-0003-and-3858-paired-tiles",
+  "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free275_after_629_step_0003_and_3858_tiles_4f20805d.json",
+    "--plan-sha256",
+    "3ddb9c6796695a03a07081cb5c91372a53a56e153a3646f17475e2974753a3c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
