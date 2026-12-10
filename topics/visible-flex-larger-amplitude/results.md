@@ -135,3 +135,5 @@
 - [R1658](results/R1658-a-large-moving-nearly-circular-rim-still-cannot-hide-the-stroke.md) bounds every label on a disk inside a moving nearly horizontal circular rim of radius from one up to strictly below $\sqrt3$ reaches. This excludes arbitrary caps on the smaller R1657 inputs under whole length comparison, without assuming a graph.
 
 - [R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) proves the full two-sided reach $\ge.29814\lambda(h)>.29751>.1D_0$ on the complete R1640 movie. Both normal layers and both focal inequalities are certified over the entire R1646 speed strip. The same closed movie has equal total area, one marked conformal class, material motion $>.411D_0$ and image separation $>.0186D_0$.
+
+- [R1652](results/R1652-a-metric-gap-with-equal-area-and-identical-marked-conformal-class.md) proves a common spectral error $>.067035$ at the actual equal-area endpoints of R1640 for arbitrary registrations, even though all marked conformal data agree. [Whole power integrals](notes/2026-12-10-r1652-independent-speed-and-complementary-energy-pairs.md). Change an endpoint image or the scaling prescription.

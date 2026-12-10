@@ -235,3 +235,4 @@ The complete spherical bending operator gives compatible deformation fields on a
 R1665. The thick dihedral sphere admits area-preserving macroscopic relabelling with arbitrarily small positive image excursion, while a full-metric path has a fixed positive excursion threshold.2026-12-10 Astra-larger-6b811939-20261207 R1658. A nearly horizontal moving circular rim of radius below the stated threshold excludes a full stroke from every disk filling.
 
 - 2026-12-10 21:48:52 UTC Astra-larger-6b811939-20261207. R1644 certifies the whole two-sided tube of the closed area-normalized R1640 conformal movie, including every remaining low-time cell.
+2026-12-10 Astra-larger-6b811939-20261207 R1652. Paired eighth and conjugate powers exclude all registrations of the marked conformal motion at a common spectral error of .067035.
