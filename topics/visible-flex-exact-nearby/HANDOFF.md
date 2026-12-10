@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：f73eeec205be36bf4478660344a3ca3313aa3db3。
+最近读规：f4b404ce1101f736d344a0d62b18edbf7c5a11ec。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -77,8 +77,10 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 两移动真实曲率角的入射压力](notes/2026-12-10-e68bc6c3-R634-the-two-incident-curvature-pressures-of-the-genuine-body.md)：增强源全正域实尾24576起南<9.74448e−9、北<5.11924e−10；须同图接负带。
 
-- **已证明** [R634 原节点共同357向](GAPS.md)：原根元节点357共同型：同一八维正子空间，真元内迹与全频余量仍待；余33296。
+
 
 - **已证明** [R634 两翼任意转折高度的真实作用](notes/2026-12-10-e68bc6c3-R634-the-positive-maps-of-arbitrary-moving-turning-heights.md)：沿原指定场及当前κ，全355起曲率角高高实部南>.684392、北>.070585；已计两真帽，尚须接负带。
 
 - **已证明** [R634 同阶物理与光学拼接](notes/2026-12-10-e68bc6c3-R634-physical-meridian-and-optical-high-at-the-same-cutoff.md)：原真偶域任意K头换标可逆，K=354混合358与全高逆若过则原弱逆≤其225倍。余33296未变。
+
+- **已证明** [R634 原节点两端点的精确共同惯性](results/R634-the-common-inertia-of-both-complete-terminal-forms.md)：同356维>.00166876689、同一直线<−3.30503715，凸组合逆<599.245。未推真实内部迹。
