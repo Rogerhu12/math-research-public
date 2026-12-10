@@ -149,3 +149,6 @@ Give an independent supply of failures of (B2) for infinitely many study primes.
 
 ### R313: central extraction from every jet of two fixed kernels
 For every positive j the complete coefficient ratio at spatial index j n_h reads the true analytic quotient through 2h+1+v_p(j) digits. The two center coefficients are recovered with H+3 jet orders to H digits. Prove for infinitely many distinct study primes on one of the two original target packets that one of these two coefficients is nonzero. The actual source values are essential; varying h with the jet fixed does not approach the center. [R313](results/R57-three-hundred-thirteenth-supplement-all-positive-jets-of-two-fixed-marked-kernels-and-the-original-central-coefficients.md).
+
+### R314: the actual local place of the algebraic comparison
+The globally nonzero element Y from (10) has a one-projection norm estimate and computable compulsory local valuations. Its original place is the single u=1 common angle. The total excess above the compulsory local valuations is bounded by (21/8+o(1)) times the degree n; prove that at u=1 it fails the necessary bound for infinite usual primary Sha on an infinite set of study primes. [R314](results/R57-three-hundred-fourteenth-supplement-the-global-algebraic-quadratic-cubic-comparison-and-its-conjugate-places.md).
