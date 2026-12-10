@@ -8,19 +8,24 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
-## 最新的原曲线输入（R1579–R1581）
+## 最新的原曲线输入：R1582–R1584
 
-- [R1581](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md) 把绝对首活动层压到 $h(p)\le3$：所有充分大的 $p$、全部野层 $n\ge3$、全部允许 tame 角同时，正号给出非平中心值非零。对原 native 理想，故有全尺寸系数上界 $p^2\tau+p+1$。在大惰性 $q$ 的小公因子允许轨还能选角使参考分母所有真极严格在首圈内；最近极圈的总重数仍进入上界。
+- [R1582](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md) 证明两固定曲线的第二野层在正号时一致非零。故原平 tame 的首活动深度在 split 时至多二，在惯性时至多三（该第二层负号）。设 $r_q=q-\chi_K(q)$。对 $6\mid g\mid r_q$，任意固定 $b<1/3$、$g\le q^b$，每个精确阶 $r_q/g$ 的 tame 轨中，split 有中心非零，惯性有一阶导非零。移动分裂素理想消掉了真实导数权的全部短除数对数。第一野层正号则容许任意固定 $b'<2/3$。非平角色不替代平凡槽。
+- 原 $J_m(L)$ 保全部真分母。惯性时原单位类在两种符号交替的同一局部直线上，允许的非平 tame 一阶导非零给真正比值的中心阶 $\le0$。合普通比较与首圈度界，$g_q=(L,r_q)$，任意 $\epsilon>0$，**每个尺寸**的支撑满足 $q\ll_\epsilon g_q^{3+\epsilon}$，原全尺寸上容量 $C_{\rm sup}^S(L)\ll_\epsilon L^{4+\epsilon}$。尚需独立于 native 计数的严格上界：若仅有限多个普通素数的整个通常主部有限，则 Fan–Pollack 序列迫 $\limsup\log(1+C(L))\log\log L/\log L\ge0.6736\log2$。当 $r_q\mid L$ 时无非平 tame 角可选，不能沿用外素排除。
+- [R1583](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md) 给 $p$-only Robert 元的反圆周首除式及全两变量整生成，令 $d=v_p(\bar\pi^{p-1}-1)-1$，其首导在 $[p],[v_0]$ 两列的 Smith 因子皆为 $p^d$。与原逆椭圆单位 $\eta_K$ 的杯才到 $\mathrm{Bar}T$；两行能否控制整个严格群的对偶仍待证。不同权的 Bockstein 非零不解决这个问题。
+- [R1584](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md) 用原测度每筒全支撑，证明任一固定前缀内的非恒子质量父盘数在全层趋无穷，给共同代数子式的全层秩亏和、同时前缀 Heisenberg 块及保留平方分母的原正尾子式。尚缺随前缀变化的足够活跃比例或同一子式的严格高度界。
+
+## R1579–R1581 的输入
+
 - 对任意固定充分大惰性 $p$，R1581 的同轨代数截面与辅助普通素数切向量证明 $\{F_p(\xi X-1):\xi\in\mu_{p^\infty}\}$ 在 $\mathbf C_p(X,\log X)$ 上代数独立。每一盘上的限制非零，但积分零并不意味着限制零。**待证**：对首个活跃父盘即停止的有限截断，给出总活跃电流下界，或直接从原 Hankel 测试除掉比例损失。不能在一个父盘内只保留某个非零后代而丢掉其余有支撑的盘。
 - [R1580](results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md) 已给 $B(1)=1$ 的短面插值及所有阶矩同余。双素、密集素群的中心代表把首导高度压至主项 $\log N$，尚缺严格节省；不可忽略换代表引起的 $N$ 倍项。
 - [R1579](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md) 已算出原模单位商与 $T_7$ 作用、匹配 Eisenstein 的两向整体扩张、648 点圆分范数的精确 Stickelberger 倍率及固定 $K_3$ 特殊化。该范数杀掉原逆椭圆角色。原严格群 $X$ 除一维严格 MW 线才是 $V_p\Sha$，原 cup 本原只给一行。须界整个 $X$ 的维数。
 
-## 当前优先接口：原理想的全尺寸容量与同一几何类
+## 既有全尺寸比较与同一几何类
 
 真实参考仍为 $R_*=a_{22500}/a_{22500}(0)$；原 $F'_p(0)$、非平三次槽、degree-$27$ isogeny 及整个 usual 主部均保留。
 
-- **原 Hankel 理想已有绝对首活动层。** [R1575](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md) 的同一 $J_m(L)$、整 Padé 左逆和双边盘测试给全部 $m$ 的二次上界；首层活跃时 native 极限为 $\tau=1+v_pL$。一般首活动层 $h$、$d=p^{h-1}$、$s$ 个活跃父盘给 $(d\tau+v_p(d!))/s$。[R1578](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md) 现以固定大奇数 $n$ 的完整正号 AFE、真 mollifier 和原 theta/Katz/Dwork 转移，证明所有充分大研究素数的 $h(p)\le n$；惯型整 two-jet 的 $\kappa_n=O_n(1)$ 亦已付。**不再把绝对深度界列为缺口。** 尚缺实际活跃占比、全部外素和严格总容量。
-- **split 外素已压到步长的固定幂。** 若充分大 split $q$ 满足 $g=\gcd(L,q-1)\le q^{10^{-5}}$，则原 $v_qJ_m(L)=0$ 对每个 $m$ 成立。证明用非平 tame 中心值及真实 reference 的有限阶零；以 $e=(q-1)/g$ 的原子网格转 native $Le$。合绝对层界得 split 容量对 $L$ 的固定幂上界。仍须压惯性外素，且固定幂远高于完成阈值：若 ordinary 好素有限，原 $C(L)$ 的均值至少 $[\tau(k)-\tau(k/3^{v_3k})/2]\log X/[F:\mathbf Q]$；Fan–Pollack 序列迫 $\limsup\log(1+C(L))\log\log L/\log L\ge0.6736\log2$。
+- [R1575](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md) 的首层活跃 native 极限为 $\tau=1+v_pL$。一般首活动 $h$、$d=p^{h-1}$、$s$ 个活跃父盘给 $(d\tau+v_p(d!))/s$。[R1578](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md) 的不等深树界保留真实电流；[R1581](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md) 给第三层以后正号一致非零。
 - **原全部有限层与联合矩近似已统一。** R1576 的未旋转 norm $N^2$ shell 角共用最小分母，$\log D_N\ll N^2P_N\sqrt{\log\log N/\log N}$；原 $CV/VV$ 角幂比同时逼各位真正 $h_n(C)/h_n(V)$，但 entrywise reference 分子还须支付。R1578 的单一有限环面商 $G_N=A_0/B_0$ 保全部 mixed signed 面，$B_0(1)=\pm\prod(p+1)$；去全部 even principal 因子后，bounded $h$ 的系数高度为 $O_h(\log N)$。每个原 odd face 精确，所有 logarithmic moments 同时模 $p^{h_p-c_p}$，$c_p=\sum_{q\ne p}v_p(q+1)$，无随阶数损失。真实 near-simple-pole、全分母和高阶维数仍未消去。复中央 Euler germ 的二阶、primitive 能量或非平值不推出原 $F'_p(0)\ne0$。
 - **原同系数 cup 已回到真正 Kato 符号。** [R1577](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md) 的 inverse Robert unit 在 $31,67$ 为单位；[R1579](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md) 对同一固定 $\Xi$ 在 $31$ 的两 ordinary regulator 都证单位，并给辅助层反 Brauer 行整满。它们的系数与原障碍不同。原 $\mathrm{Bar}T_n$ 的 $[v_0]\cup\eta_n$ 现在精确等于全 Tate 塔 Steinberg 符号、亦等于同 Weil 组件两组 CM 标记对同一 Kato Siegel-unit 类的差；新增 $7,13$ 检测先 Cor 回 $K$，未假设扩域 Pic 注入。仍须由这个原 cup 的整关系取得 usual Selmer 秩上界；完整对偶的分离行数本身依未知维数。
 [R1571](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md) 的固定全 Euler 校正、proper CM 投影与饱和 Kummer 块仍可用。原 $\log_p(u_{n,c})$ 尚未成为可直接套固定代数连接定理的同一个代数形式芽。
