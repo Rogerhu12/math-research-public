@@ -1,4 +1,4 @@
-name: Release the whole regular polar patch of the actually registered waist-to-cap movie in physical space
+name: Fit every moving waist mark through the complete common initial-cap material path network
 on:
   push:
     paths:
@@ -18,7 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py
             /topics/visible-flex-new-mechanism/scripts/r940_register_the_new_convex_hull_initial_metric_to_the_actual_complete_macro_cap_by_two_positive_time_dependent_disk_shears.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_initial_cap_inside_its_original_convex_hull_and_corotate_the_same_integrable_displacement_through_the_entire_movie.py
             /topics/visible-flex-new-mechanism/scripts/r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net.py
@@ -333,15 +333,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16416431328/zip" > actual-global-positive-disk-shears.zip
           echo "55ca8a3682cc77e664a5c411d38280c94eaab5574690457c94f171e49651736b  actual-global-positive-disk-shears.zip" | sha256sum --check
           python -m zipfile -e actual-global-positive-disk-shears.zip auxiliary
-      - name: Change the physical Cartesian pole coframe and Hessian and fit both actual signed curvatures and the three full metric entries
+      - name: Jointly extend all waist positions on the real initial paths and balance an integer vector force at every interior node
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates.py
-          python r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py
+          python r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: true-free-polar-cap-and-physical-macro-movie-with-fixed-initial-tensor-${{ github.run_id }}
+          name: whole-waist-common-interior-extension-and-balanced-material-path-network-${{ github.run_id }}
           path: responses/
           retention-days: 30
