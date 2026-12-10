@@ -115,3 +115,46 @@ Adding the original comparison trial, low-source pairing, residual reaction and 
 All eight slots of the added high field now satisfy .001 also at width .00114. The full strong estimate still requires the change of low response on the material and the two caps.
 
 [Run 48446437750](https://github.com/Rogerhu12/math-research-public/actions/runs/48446437750), job 148811186802, pulled `7a55f660750ad9dadb1150dd3420180be427e621` at 01:12:46.959077287Z on December 10. It read root and topic rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Artifact 16355176544 has ZIP SHA-256 `89ecf07b8164c387159be729cc42073932f7b91eb89368b0fc69d74a5dbc80b8`. Its JSON with the rational vertices, all directional prices and five sets of eight slot bounds has SHA-256 `7d6a7050494f1fd55352d5d6b6bf6ab11fbea3d3469b2b4d5f2c56e555f91012`.
+
+## Adding back the full original meridian response
+
+The two closed fields above have zero height on the polar cuts. Their changes to the solution in the original 355 material coordinates can reach both cuts. In the following estimates the original response, the change of pulse and the scalar part of the new normal low solves are all included. Angles here are real, and every cell uses its original physical metric.
+
+For each unnormalized trial direction let \(N_i,Z_i\) be its ordinary and pure radial-complement dual bounds after the original physical borders and fitted comparison have been installed. Use the certified whole unprojected lower gap \(10^{-8}\) with the **single** negative-ray quarter reserve
+\[
+ W_q=P/[2(1+1/.82)]+\rho I+R_9/16,\qquad \rho=4.79154\,10^{-10}.
+\]
+The extra weight covers the first two slots. The original derivative complement has coefficient \(18(1+1/.065)/.0998\). The actual two maxima of \(W_i/W_q\) are each below 3.310221. Thus a bound on the residual response in the full low space is
+\[
+ 10^4\sqrt{\max(W_i/W_q)N_i^2+18(1+1/.065) Z_i^2/.0998}
+ +10^8\|\gamma_i\|_2 .
+\]
+Taking the smaller independently valid full bound gives 152.917272 and 526.129394. Adding the two literal trial differences gives 157.719949 and 648.324733 for the compensated high-minus-low responses. The scalar low responses cost at most 159.970902 and 651.269358. Evaluate the sums of the two absolute coefficients over the same 128-vertex polygon, using both relative signs. The pulse-feedback divisor exceeds .0054792144706. Restoring the pulse, both scaled control gains and the original R628 input gives
+\[
+ \|\Delta u_{\rm low,held}\|_{H^1}<9.368116\,10^{-9},\quad
+ \|u_{\rm selected,held}\|_{\rm product}<1.000970\,10^{-8},\quad
+ |\Delta\xi|<1.729374\,10^{-8}.
+\]
+The changes in the unscaled original metric and frozen-profile parameters obey
+\(|\Delta\eta|<6.226893\,10^{-14}\), \(|\Delta\kappa|<1.093480\,10^{-14}\). Including the original R628 values yields \(6.844602\,10^{-14}\) and \(1.209013\,10^{-14}\).
+
+For the strong estimate use the common physical nodes and the complete original eight-slot profile, SHA256 \(\mathtt{1fc79fa774a8a02f9089dff4163fb3554d90ca4c07e95ae16b59415ba3a4325c}\). To price the new low change, let \(n=3j\), \(k=\sqrt{1+n^2}\), \(t\) be measured from the southern cut and \(L\) the full annular length. Its evaluation kernel in the meridional \(H^1\) norm is
+\[
+ \frac{(1+e^{-2kt})(1+e^{-2k(L-t)})}{2k(1-e^{-2kL})}.
+\]
+Its cell maximum is at an endpoint. The real cosine masses are \(1,1/2,\ldots,1/2\). The radial conormal \(p=P(Au_\tau+Eu_\theta-f_P)\) obeys its physical weak equation throughout the annulus. Averaging \(p\) on an interval containing the entire target cell costs the \(L^2\) conormal bound divided by the square root of its length. Integrating \(p_\tau\) from this average uses a kernel of norm at most \(\sqrt{\text{length}/3}\). The reader tries the element and eleven overlapping widths with their own coefficients. It uses the positive minimum eigenvalue of \(PAP\) to recover the true radial slope. It then uses the original physical projected equation for the Hessians, including the two metric and frozen-profile sources, the high-field source, and the angle derivative of the projected type correction. The latter uses the true projected derivative norm \(3\cdot354=1062\). Each Hessian is measured in the physical orthonormal frame.
+
+| Real annular slot | Uniform bound with all three fields | Cell attaining this upper envelope |
+|---|---:|---:|
+| \(h\) | .000755464 | 2032 |
+| \(h_\tau/w\) | .079944195 | 0 |
+| \(h_\theta/w\) | .000759162 | 2032 |
+| \(H_{ss}\) | 5835.387338 | 0 |
+| \(H_{s\theta}\) | 4635.559861 | 0 |
+| \(H_{\theta\theta}\) | 49.421502 | 4118 |
+| \(h_\tau/w^2\) | 4.364807 | 0 |
+| \(h_\theta/w^2\) | .060721283 | 4118 |
+
+Summing only the original measured response and the new literal high field cell by cell gives all 4119 cells below .001, with largest upper bound .000999147325 in the mixed Hessian on cell 141. The recovered low change makes the complete scalar height and first angular derivative pass everywhere. The resulting eight simultaneous upper bounds certify zero cells below .001. The large radial values above are costs of recovery from a global weak norm. The pointwise magnitudes of the solution at those cells remain undetermined.
+
+Run 48448201413, job 148817311011, pulled main at 2026-12-10 01:25:18.862169614 UTC, commit \(\mathtt{10d55a0866afa4dba60eb31140bc9e7570ccc296}\). The two rule blobs were \(\mathtt{b9484a599d60e395cafa7258690df32bca330fc2}\) and \(\mathtt{7e2b93d66ee7dc61b0962cd6f2545dceb01daf12}\). Artifact 16354288415 has ZIP SHA256 \(\mathtt{f0191a9dd5a949d835ea4470eb582719fe85647abe4f967434c152ff101da742}\), NPZ \(\mathtt{b885eded220f49d5d91f16ccd2868abbce256e2f3266a7d0147eb17532ddcb31}\), and JSON \(\mathtt{5c29be3228a825a28884fc2b5a26bad5550986509e5323080cb7c565f12d0eae}\). [Cellwise calculation](r508_physical_material_integral/r633_original_closed_low_flux_profile.py) · [Full shifted source comparison](2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md) · [Continuous radial observations](2026-12-08-e68bc6c3-R618-continuous-radial-flux-observations.md)
