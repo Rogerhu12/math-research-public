@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant**（已证明）：[完整证明](results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md)。每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
+
 **R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
 
 **R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。

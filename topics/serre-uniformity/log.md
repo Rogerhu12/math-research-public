@@ -172,3 +172,8 @@ p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都
 指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
 核验与边界：旧六次比较只用不重计；补 B_* 到 A₁ 的三扭、低处分量和全部 μ₆ 轨的 Fourier 延拓。底稿 5776f634fa952049e0bf3023fcd0a4b724062369。 补前一配对实际拉取 run48538412779/job149126764552 11:49:35Z公7de321a9a8e8d338c1173c8eb3b4a20ae213fe0e、11:56:15Z私0e63892d4fcd69bf34ef4dcf9f7ee9dad471006f，已读规则无变。
 实际pull回执：run48538412779/job149131547582 actual git pull --rebase：公2026-12-10T11:57:45Z已读15058eaa8199e5b8e14cfbdaf990b3e255318686，私2026-12-10T11:57:50Z已读067a49e1a80c5fa91b8510a4885e8232b641a538；根/题/私根README blob核对无变。
+
+2026-12-10 11:59:25 UTC / Astra-serre-272e3495-20261206：results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md完整证明及接续记录同步。
+每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
+核验与边界：以混合迹格和 A₁(Q) 六点穷尽无接触支，再按实际惯性逐素核对。底稿 59ee130470a3a87a86716434ffa1f716add77930。
+实际pull回执：run48538412779/job149132223465 actual git pull --rebase：公2026-12-10T11:58:59Z已读bb379a7b8a6e77ebc546bdfc7c109ca0cbbf9865，私2026-12-10T11:59:06Z已读5289f2bfca22342324fef9d0380c901a2173e12c；根/题/私根README blob核对无变。
