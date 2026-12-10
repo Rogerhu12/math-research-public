@@ -31,9 +31,9 @@ def support_modes(amplitude):
     k=np.array(sorted(out))
     return k,np.array([out[i] for i in k])
 
-def cap_slice(p,initial,u,parameter,modes=None,anchor=0.,return_normal_angle=False,macro_rate=1.):
+def cap_slice(p,initial,u,parameter,modes=None,anchor=0.,return_normal_angle=False,macro_rate=1.,macro_start=None,offset_modes=None):
     tau=parameter[:,0];eta=tau-anchor
-    t=tau if macro_rate==1. else anchor+macro_rate*eta
+    t=tau if macro_start is None and macro_rate==1. else (anchor if macro_start is None else macro_start)+macro_rate*eta
     W=p.waist;w=p.w
     n,l,ld,b,bd,R0=geometry(w,u)
     g0=w.curve(u,0)
@@ -44,14 +44,21 @@ def cap_slice(p,initial,u,parameter,modes=None,anchor=0.,return_normal_angle=Fal
     pt=times(X,T0.conj()).real
     pn=times(X,initialNormal.conj()).real
     arc=W.S0(u%TAU)
+    if offset_modes is not None and modes is None:
+        modes=(offset_modes[0],np.zeros_like(offset_modes[1]))
     if modes is not None:
         fmode,cc=modes;rc=(1-fmode*fmode)*cc
+        if offset_modes is not None:
+            if not np.array_equal(fmode,offset_modes[0]):raise ValueError('support offset and velocity use different angular modes')
+            c0=offset_modes[1];rc0=(1-fmode*fmode)*c0
         def primitive(th):return np.sin(th[:,None]*fmode)@(rc/fmode)
     lo=np.zeros_like(t);hi=np.full_like(t,TAU)
     for _ in range(58):
         th=(lo+hi)/2
         f=(1-t)*W.r0(th)+t*W.r1(th)-arc
-        if modes is not None:f+=eta*primitive(th)
+        if modes is not None:
+            f+=eta*primitive(th)
+            if offset_modes is not None:f+=np.sin(th[:,None]*fmode)@(rc0/fmode)
         hi=np.where(f>=0,th,hi);lo=np.where(f<0,th,lo)
     if abs(f).max()>2e-10:raise ArithmeticError(('support arc inversion',float(abs(f).max())))
     nt=np.exp(1j*th);T=1j*nt
@@ -77,6 +84,9 @@ def cap_slice(p,initial,u,parameter,modes=None,anchor=0.,return_normal_angle=Fal
         rho=rho+eta*rh;d1=d1+eta*rh1;d2=d2+eta*rh2
         dr=dr+rh;dr1=dr1+rh1;A=A+primitive(th)
         G0time=G0time+eta*point;Gspeed=Gspeed+point
+        if offset_modes is not None:
+            G0time+=((co@c0)+1j*(si@(-fmode*c0)))*nt
+            rho+=co@rc0;d1+=si@(-fmode*rc0);d2+=co@(-fmode*fmode*rc0)
         if np.any(rho<=0):raise ArithmeticError("loss of the true support curvature radius")
     qy,qu,qyy,qyu,quu=parameter[:,1:].T
     ty=-A*qy/rho
@@ -92,6 +102,16 @@ def cap_slice(p,initial,u,parameter,modes=None,anchor=0.,return_normal_angle=Fal
     cp=G*p.scale[0]+times(pt,1j*nr)+times(times(pn,ratio(rr,base)),nr)
     value=np.stack((cp.real,cp.imag,initial[:,:,2]),axis=2)
     return (value,th) if return_normal_angle else value
+
+def check_support_origin(p,initial,u,parameter,start,q0,b,c,velocity,shift):
+    """Changing the time origin must preserve every actual spatial two-jet."""
+    first=cap_slice(p,initial,u,parameter,support_modes(c),start,macro_rate=velocity,
+                    macro_start=q0,offset_modes=support_modes(b))
+    second=cap_slice(p,initial,u,parameter,support_modes(c),start+shift,macro_rate=velocity,
+                     macro_start=q0+velocity*shift,offset_modes=support_modes(b+shift*c))
+    err=float(np.max(abs(first-second)))
+    if err>2e-9:raise ArithmeticError(('loss of attained waist or spatial two-jet under time-origin shift',err))
+    return err
 
 def time_profile(y,start,end,T,t):
     x=np.clip((y-start)/(end-start),0.,1.)
