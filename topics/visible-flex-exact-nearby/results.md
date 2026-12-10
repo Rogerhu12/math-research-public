@@ -57,3 +57,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 原匹配路径低头消项](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：P354增强弱<7.56e−10；355起同场真弱<3.44588e−8，.000021全增强强<.005741。
 
 - **已证明** [R633 360解全未测高行](notes/2026-12-10-e68bc6c3-R633-all-untested-high-material-rows.md)：物理4096起全弱<4.70e−18，20001起体弱<1.625e−58、双帽<2.394e−64，.0009体强<3.031e−19。
+
+- **已证明** [R633 无穷个真径向子区间](notes/2026-12-10-e68bc6c3-R633-an-infinite-zero-node-part-of-the-material-tail.md)：物理20001起分频零节点子空间全部可逆，指定高源解H¹<3.413e−57，余节点未闭。
