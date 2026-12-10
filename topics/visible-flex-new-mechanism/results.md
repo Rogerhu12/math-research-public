@@ -79,3 +79,5 @@
 - [40040变量的两次实际世界续步与第三方向的保存](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)：48466367215/art16375823735，半步和八分一步在原固定靶的独网峰为.34316232、.34027921。
 
 - [实际初相度量的885时全谱与首轮零受理](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)，48488461370/art16377216368。终相两极值不动，新的世界锥按实际末标移动直接计价。
+
+- [实际紧凑四步7dc603](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：48489532594修回闭Gram1.86444e−7、独PDE2.10772e−5，最坏由模1转16；完整连接修正和宏观固定g族仍欠。

@@ -148,3 +148,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 2026-12-10 07:22 UTC　48466367215/J148879310959在220分钟封顶前实收两步；第三个已求方向随16375823735上传，完整表与ZIP哈希见[结果](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。
 
 2026-12-10 07:23 UTC　48488461370/art16377216368收0；885时×20206材点对同一实际初g峰.94938813，全部试步工作峰相同。已恢复原物用于释放末标的两谱锥。[正式结论](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。
+
+### 2026-12-10 / A：正规化四真步返回7dc603
+48489532594/art16376470615只接394，四新整步使闭Gram1.09005e−6→1.86444e−7；独物理峰2.10772e−5、最坏由mode1移16，连接残未闭。实际末文件/六控制/β全保，旧步不重复；继续同末场。

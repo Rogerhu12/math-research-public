@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/三README查差及发布成功后核退旧48436649078，根逐步骤亲核成功。原8ae463c0/2470ecfe每20min双pull、320min，约09:43 UTC到期，08:40前续；旧链见归档。
 
-无电脑/attach，依根§8小文本connector＋native。App#81末拒06:21:18，根06:33:45独读、cad1702a实写恢复；再403全组停≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原64报告清理24e55a1d及纯词法JSON维护02254de0保全部源/参数/普通历史，后者净省987792B至198933564B；实际数据不删、不重科学。完整清单、#80恢复、旧回执和本轮全部原文见[本次完整H归档](notes/2026-12-10-handoff-before-continuous-geometry-of-the-literal-position.md)。题<200MB、H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#82末拒07:23:37，根07:35:40独读、c4885ce8实写恢复；再403全组停≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原64报告清理24e55a1d及纯词法JSON维护02254de0保全部源/参数/普通历史，后者净省987792B至198933564B；实际数据不删、不重科学。完整清单、#80恢复、旧回执和本轮全部原文见[本次完整H归档](notes/2026-12-10-handoff-before-continuous-geometry-of-the-literal-position.md)。题<200MB、H<10KB/open<30KB。
 
 [本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。当前[结果索引](results.md)保最近结论，完整旧索引链接仍保留。
 
@@ -19,7 +19,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [切换前完整H](notes/2026-12-10-handoff-before-paired-physical-oracles-and-compressed-initial-reference.md)保所有父场、真实回件和已退路线；不重旧步。
 
-[紧凑链](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：合格基线0a95(q=.076/K24N260，闭Gram5.77354e−7/弦.0404042)，512/768位已证残非算术。6fe4f308/48482833905/art16372367481真K48+6径控线残.33456，三内部步返394f3bab、闭Gram1.09005e−6失败；471b13e4/48489532594只从394做四个正规化全模步，旧0a95保留。.0765/.077未跑。
+[紧凑链](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：合格基线0a95(q=.076/K24N260，闭Gram5.77354e−7/弦.0404042)，512/768位已证残非算术。6fe4f308/48482833905/art16372367481真K48+6径控线残.33456，三内部步返394f3bab、闭Gram1.09005e−6失败；471b13e4/48489532594/art16376470615从394收四真步返7dc603，闭Gram1.86444e−7过、独PDE2.10772e−5转mode16、连接9.85477e−5未闭；只接此实际末场，旧0a95保留，更大幅未跑。
 
 [物理链](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：2e7旧基线独谱.326119/焦.980873；23新步207独谱.292828但焦1.011895。32f9950a/48481257437/art16374376118真恢复17112/349足、138试峰修6步返eaa3d60b，工作焦.982233而独立929091足 **1.01664504>1**、谱.29942903，仍仅修复输入。新14c07cb2把281×1574和353×2038两完整格放同一稳定索引库，每次试步双格非线性复价、分别极值种额；末461×2598新格继承全部新足，只接eaa不重六步。D2.86/rho.286/焦.985/P.005不放宽。
 
