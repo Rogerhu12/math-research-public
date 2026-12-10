@@ -6,8 +6,9 @@ on:
     paths: [.github/workflows/larger-6b811939-source-aliases.yml]
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: larger-6b811939-publication
+  group: larger-6b811939-alias-recovery
   cancel-in-progress: false
 jobs:
   exact_aliases:
@@ -22,6 +23,25 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
     steps:
+      - name: Stop only the stalled administrative size enumeration
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json,os,time,urllib.request
+          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/48493466699'
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'}
+          def status():
+              with urllib.request.urlopen(urllib.request.Request(base,headers=headers),timeout=60) as r:return json.load(r)
+          first=status()
+          print('ADMINISTRATIVE_PREDECESSOR',first['id'],first['status'],first.get('conclusion'),flush=True)
+          if first['status']!='completed':
+              request=urllib.request.Request(base+'/cancel',data=b'',method='POST',headers=headers)
+              with urllib.request.urlopen(request,timeout=60) as r: print('ADMINISTRATIVE_CANCEL_STATUS',r.status,flush=True)
+              for _ in range(24):
+                  time.sleep(5)
+                  if status()['status']=='completed':break
+              else:raise RuntimeError('Administrative predecessor has not stopped; do not overlap edits')
+          PY
       - name: Preserve every original source byte and path in one ordinary commit
         shell: bash
         run: |
@@ -52,6 +72,16 @@ jobs:
           for p,s in plan['rules'].items():
               assert git('rev-parse','origin/main:'+p).decode().strip()==s,('RULE_CHANGED',p)
           stamp={'head':head,'utc':utc,'native_run':os.environ['GITHUB_RUN_ID'],'rules':plan['rules']}
+          existing_manifest=prefix+'notes/2026-12-10-exact-source-aliases.json'
+          if subprocess.run(['git','cat-file','-e','origin/main:'+existing_manifest],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+              manifest=json.loads(git('show','origin/main:'+existing_manifest))
+              assert manifest['format']=='larger-exact-source-aliases-v1'
+              assert [{k:g[k] for k in ('canonical','aliases','git_blob_sha','bytes')} for g in manifest['groups']]==plan['groups']
+              for item in plan['new_sources']:
+                  assert git('rev-parse','origin/main:'+prefix+item['path']).decode().strip()==item['sha']
+              (work/'already-published').write_text(head+'\n')
+              print('EXACT_SOURCE_BATCH_ALREADY_PUBLISHED',head,flush=True)
+              raise SystemExit(0)
           paths=[prefix+group['canonical'] for group in plan['groups']]
           paths += [prefix+a for group in plan['groups'] for a in group['aliases']]
           paths += [prefix+x['path'] for x in plan['new_sources']]
@@ -62,8 +92,21 @@ jobs:
           assert len(paths)==len(set(paths))
           subprocess.run(['git','sparse-checkout','set','--no-cone','/README.md',*['/'+p for p in paths]],check=True)
           def total(ref):
-              data=git('ls-tree','-r','-l',ref,'--',prefix).decode().splitlines()
-              return sum(int(line.split('\t')[0].split()[3]) for line in data if line.split()[1]=='blob')
+              tree=git('rev-parse','origin/main:'+prefix.rstrip('/')).decode().strip()
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=90) as response:metadata=json.load(response)
+              assert not metadata.get('truncated')
+              entries=[e for e in metadata['tree'] if e['type']=='blob']
+              assert all('size' in e for e in entries)
+              size=sum(e['size'] for e in entries)
+              if ref!='origin/main':
+                  changed=git('diff','--name-only','origin/main',ref,'--',prefix).decode().splitlines()
+                  for path in changed:
+                      for version,sign in [(ref,1),('origin/main',-1)]:
+                          if subprocess.run(['git','cat-file','-e',version+':'+path],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                              size+=sign*int(git('cat-file','-s',version+':'+path))
+              return size
           before=total('origin/main')
           records=[]
           for group in plan['groups']:
@@ -161,6 +204,7 @@ jobs:
           (work/'read-stamp.json').write_text(json.dumps(stamp))
           (work/'message.txt').write_text(plan['message']+'\n\nExact source alias plan '+os.environ['LARGER_PLAN']+'\n')
           PY
+          if test -f "$LARGER_ALIAS_WORK/already-published"; then exit 0; fi
           git commit --file="$LARGER_ALIAS_WORK/message.txt"
           if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
           while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
@@ -169,7 +213,7 @@ jobs:
               sleep 10
             done
             python3 - <<'PY'
-          import base64,datetime,json,os,pathlib,subprocess
+          import base64,datetime,json,os,pathlib,subprocess,urllib.request
           def git(*a):return subprocess.check_output(['git',*a])
           work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
           plan=json.loads((work/'plan.json').read_bytes())
@@ -188,8 +232,16 @@ jobs:
           hp.write_text(ht)
           subprocess.run(['git','add','--',str(hp)],check=True)
           subprocess.run(['git','commit','--amend','--no-edit'],check=True)
-          rows=git('ls-tree','-r','-l','HEAD','--','topics/visible-flex-larger-amplitude').decode().splitlines()
-          size=sum(int(row.split('\t')[0].split()[3]) for row in rows if row.split()[1]=='blob')
+          tree=git('rev-parse','origin/main:topics/visible-flex-larger-amplitude').decode().strip()
+          req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+              headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(req,timeout=90) as r:metadata=json.load(r)
+          assert not metadata.get('truncated')
+          size=sum(e['size'] for e in metadata['tree'] if e['type']=='blob')
+          for name in git('diff','--name-only','origin/main','HEAD','--','topics/visible-flex-larger-amplitude').decode().splitlines():
+              for version,sign in [('HEAD',1),('origin/main',-1)]:
+                  if subprocess.run(['git','cat-file','-e',version+':'+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                      size+=sign*int(git('cat-file','-s',version+':'+name))
           print('REBASE_TOPIC_BYTES',size);assert size<=200000000
           PY
           done
