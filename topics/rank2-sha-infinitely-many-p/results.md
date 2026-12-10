@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1634（One strongly divisible denominator sequence from two fixed divisors）**。整数取值的两个固定除数给两型统一强整除列；最小公倍数的对数增长指数恰为通常有限的素数总数。[完整证明](results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md)。
+
 - **R1633（Two forced zero rows and two rank-one negative rows）**。负311、1511扭曲有三个独立点，原交替标量恒零；负71、239扭曲解析秩恰一，保留后一对原非零检验。[完整证明](results/R1633-two-forced-zero-rows-and-two-rank-one-negative-rows.md)。
 
 - **R1632（The 630 simple nontorsion points of the fixed seventh Toda divisor）**。固定第七Toda截面的630个零点皆简单非挠，模旋转后为单一不可约轨道。[完整证明](results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md)。
