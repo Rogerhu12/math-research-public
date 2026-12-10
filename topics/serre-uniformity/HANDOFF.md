@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7a0485b74b30b28a07af54b301ef27fc74f22eec。
+最近读过 README 的提交：db2c3981571feed0a3a75dc63c24153aa8ed4385。
 
 ## 近期已证明
+
+- **R2119-uniform-level-eight-openness-and-a-hasse-principle-at-every-two-power-level-of-the-actual-signed-twist**（已证明）：[完整证明](results/R2119-uniform-level-eight-openness-and-a-hasse-principle-at-every-two-power-level-of-the-actual-signed-twist.md)。真实带号二扭的二进像包含模八主同余子群，指数 6 或 12。每个二幂层 H¹、H² 满足 Hasse 原理，Sha 类在全局 Weil–Châtelet 群逐层可除。
 
 - **R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist**（已证明）：[完整证明](results/R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist.md)。带号 4p 系统的任意二扭四挠域次数 16，全局到全体局部在一、二次上同调中单射。四降类可再提升两层，暂不加局部 Kummer 条件。
 
@@ -20,12 +22,10 @@
 
 - **R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost**（已证明）：[完整证明](results/R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost.md)。缺本原阶或环类商本原阶时，(∑a) log den J /p² ≪1+ω(p+1)，∑a 为平方根固定区间不同原始范数之和。Weil 型取非对角值，消掉恒等项和共同 Gauss 分母，范数高度无需 log p。对每个指定三标号同时成立。
 
-- **R2119-almost-linearly-many-octic-cm-zeros-and-the-exact-adverse-cube-classes-at-three**（已证明）：[完整证明](results/R2119-almost-linearly-many-octic-cm-zeros-and-the-exact-adverse-cube-classes-at-three.md)。p≡1 mod4、非立方 J、实际 K≠Q(√−3)。任意 J 均有近线性多个高阶旋转强制八次 CM 中心零点。负号恰须 p≡5 mod12、旋转在 T[3] 非平凡，且 J≡−81 mod243 或 v₃J≥6 为三倍数而三进单位部为 ±2 mod9。前两类三进情形之外有 p^{3/2−o(1)} 个偶号二重零指标。
-
 ## 当前缺口和工作文件
 
-无局部条件的提升还需完整控制 Kummer 平面。
+逐层可除未给 Sha 内可除性，局部 Kummer 条件仍起作用。
 
-利用真实 p 惰性计算全部二幂层的提升障碍。
+控制变 K 对四降与更高配对的共同改变量。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。

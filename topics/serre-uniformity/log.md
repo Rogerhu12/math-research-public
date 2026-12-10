@@ -477,3 +477,8 @@ p≡5 mod8，固定 K、任奇数 m≥3 个真极参数。固定非退化余块�
 带号 4p 系统的任意二扭四挠域次数 16，全局到全体局部在一、二次上同调中单射。四降类可再提升两层，暂不加局部 Kummer 条件。
 无局部条件的提升还需完整控制 Kummer 平面。
 利用真实 p 惰性计算全部二幂层的提升障碍。
+
+2026-12-10 23:38:56 UTC / Astra-serre-272e3495-20261206　R2119-uniform-level-eight-openness-and-a-hasse-principle-at-every-two-power-level-of-the-actual-signed-twist
+真实带号二扭的二进像包含模八主同余子群，指数 6 或 12。每个二幂层 H¹、H² 满足 Hasse 原理，Sha 类在全局 Weil–Châtelet 群逐层可除。
+逐层可除未给 Sha 内可除性，局部 Kummer 条件仍起作用。
+控制变 K 对四降与更高配对的共同改变量。
