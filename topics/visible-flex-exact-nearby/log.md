@@ -1,5 +1,5 @@
-2026-12-10 00:20 UTC Astra-exact-e68bc6c3-20261206：原全97段/四面与真Gram完备，四观测核的两向1e−6下界已证明。
-run48432631600全负计8773827；root独立复核s/c=36.927315通过、36.927314不通过，保原两帽/mean/控制/gauge/连续P5⊥。
-实际源观测y尚未给出；新余维估计不作全空间逆，下一四个原BK伴随及同源真残差。
-原闭场55535B全证以92224bcd/42d1ad09固定Git索引保留，源码/科学输入不删；此次无topic外改动。
-host恢复后重建partial clone并实际pull/核两规；全有限逆、uniform强球、raw零和同族全部几何门继续。
+2026-12-10 UTC Astra-exact-e68bc6c3-20261206：已投四个同原BK伴随恢复，原q1/q3和两全98节点domain covector，全部355/4119元/五泡保。
+新源只组原24份Riesz与真实dyadic节点；沿原两半BK/共同端部求解，两个物理参数与两个规范零源，整R−B_A*Y及原Gauss源后验继续。
+核上1e−6证已81c66b1b；未假设全空间1e−6逆或未知四投影为零，原1e−8逆保留。
+目录外改动：.github/workflows/exact-nearby-e68-r633-distributed-adjoint-material-responses.yml；原子提交固定新source及原BK内核。
+每job真实partial pull核两README，长job每2300秒再核；四观测真实价/fullfinite/uniform强球/同raw零等距族继续。
