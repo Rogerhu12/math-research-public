@@ -1,11 +1,10 @@
-name: Certify a full analytic contact curve and the unique real total torsion root
+name: Develop a nonlinear mixed Hardy cap and its actual curvature-changing boundary layer
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-analytic-quadrature-for-the-one-seat-mouth-torsion-root-and-its-whole-frenet-angle.json
+      - topics/visible-flex-new-mechanism/computations/20261210-full-nonlinear-hardy-positive-cap-with-mixed-boundary-harmonics-and-its-curvature-change.json
 permissions:
   contents: read
-  actions: read
 jobs:
   length:
     runs-on: ubuntu-latest
@@ -14,27 +13,16 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_total_torsion_border_and_regular_frenet_geodesic_curvature_of_the_single_seat_descendant.py
-            /topics/visible-flex-new-mechanism/scripts/r940_use_a_compact_convex_maximum_and_a_translated_rolling_support_to_close_the_single_seat_positive_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fit_contact_matched_rolling_supports_and_material_orbit_columns_to_a_complete_one_seat_beta_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-analytic-quadrature-for-the-one-seat-mouth-torsion-root-and-its-whole-frenet-angle.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48595614654
-          artifact-ids: 16429116493
-          merge-multiple: true
-          path: input
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_nonlinear_hardy_trace_of_a_round_material_disk_and_develop_the_curvature_transition.py
+            /topics/visible-flex-new-mechanism/computations/20261210-full-nonlinear-hardy-positive-cap-with-mixed-boundary-harmonics-and-its-curvature-change.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_total_torsion_border_and_regular_frenet_geodesic_curvature_of_the_single_seat_descendant.py topics/visible-flex-new-mechanism/computations/20261210-analytic-quadrature-for-the-one-seat-mouth-torsion-root-and-its-whole-frenet-angle.json report input
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_nonlinear_hardy_trace_of_a_round_material_disk_and_develop_the_curvature_transition.py topics/visible-flex-new-mechanism/computations/20261210-full-nonlinear-hardy-positive-cap-with-mixed-boundary-harmonics-and-its-curvature-change.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: certified-real-torsion-border-of-the-analytic-single-seat-mouth
+          name: nonlinear-hardy-positive-cap-and-physical-curvature-transition
           path: report/
