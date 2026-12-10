@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read60ad84deb13c9477560dd8fe5c2c5ddef63d6552 at09:47:36 UTC, native48518074345. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediate pull--rebase/read rules/retry.
+Actual sparse clone/pull--rebase 2026-12-10 readff9bf3a44181d55ce094f1e34a78b5e4a0b1560a at09:51:05 UTC, 48518676889. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediate pull--rebase/read rules/retry.
 
 [Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/938017b8a1cfa227f6a8bb4169d145da69331944/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all prior reads, budgets, scripts, recoveries and open obligations.
 
@@ -39,3 +39,7 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 [R1574](results/R1574-a-free-mirror-equator-for-the-full-star-shaped-sphere.md) gives the exact one-hemisphere free-Neumann realization, scalar two-sided reach and marked-chord tests, and a full axial two-mode equation. Its separate nonradial physical example has initial D0=43/20, reach>=8/27 and mixed K; it has no established second state. SP's broad 2/5 mirror geometry budget48516949005 has a separate fixed input, initial modes and its own pending full-metric continuation.
 
 ROOT CLI reads09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993 and09:43:03Z@b797567f7c4b766823d6458acef3095d4076cf5b, publisher48517660149 read09:44:33Z@05b051e5930bcedd734303ef8f5d7235b9e00422 and after NFF immediately09:44:43Z@90d71e031a365922a0d932d1689f2e55248b3f0e; three README diffs empty on each.
+
+[R1575](results/R1575-an-outer-hard-rim-orbit-enlarges-the-macroscopic-diameter-budget.md) gives an actual outer-rim four-label full-E(3) displacement >.39430891927 at 7/8 and >.40099438843 at 57/64; D0 limits 1.97154459635 and 2.00497194219. [Nine original budget returns](notes/2026-12-10-r1575-outer-rim-orbit-and-new-complete-initial-path-budgets.md) include failed short-map, non-polar paths, enlarged exact bands and new diagonal shoulders. Bow 1 passed all 37680 tested 7/8 chords but had 24 turning failures and C=75.33 at r=.989. Next change the true meridian using arclength/tangent angles, then solve all three Grams on that one initial body.
+
+OSC actual local partial pull09:17:29.772655Z@5350cfbdee034aa7257d00188a5d875c46d22993 and09:48:31.937469415Z@d402b911fb322eb8881928bdb8477e770bbe6ce7, three README blobs unchanged. The 09:17 clone lacked a push credential; the same prepared science commit 873b18da was pushed once through the ordinary authorized CLI. GLOBAL previous publication read09:47:36Z@60ad84deb13c9477560dd8fe5c2c5ddef63d6552, same three blobs.

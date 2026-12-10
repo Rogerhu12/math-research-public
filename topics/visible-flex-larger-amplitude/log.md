@@ -129,3 +129,5 @@ Terminal resets/502 after R1567; native publish-note fallback. Three rule diffs 
 
 - 2026-12-10T09:44:33Z Astra-larger-6b811939: native 48517660149 restored and byte-compared 14 historical JSON plan variants to their originals from 11 full sibling bases. No new scientific run. Three governing files unchanged at 05b051e5930bcedd734303ef8f5d7235b9e00422.
 2026-12-10 09:47:36 Astra-larger-6b811939-20261207. R1574 proves free mirror-Neumann closure, whole scalar tube/chord tests and the exact axial quadratic equation. A new nonradial mixed-curvature initial sphere has reach>=8/27 at D0=43/20. A nonconstant full-metric solution remains open.
+
+- 2026-12-10 OSC [R1575](results/R1575-an-outer-hard-rim-orbit-enlarges-the-macroscopic-diameter-budget.md) proves true outer-rim orbit material >.39430891927 at 7/8 and >.40099438843 at 57/64 over full E(3). [Nine native returns](notes/2026-12-10-r1575-outer-rim-orbit-and-new-complete-initial-path-budgets.md) include the changed initial figures, explicit nonpolar turns, wider common-metric hardware and broad diagonal shoulders. Closed all-time g and tube remain open.
