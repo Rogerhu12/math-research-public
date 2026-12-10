@@ -119,3 +119,5 @@
 - [同一材料带实现任意有限相位和标记的独立真实出口数据](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)：真正平直出口处j=M/N非零且各相异，切向演化输入行列式−j⁴。两次Hermite插值和IFT给位置、标架、M/N两分量各阶横喷的局部满射；非统一逆。
 
 - [完整相位横向响应的单标量射线公式](results/R940-the-full-phase-outlet-response-is-one-scalar-ray-transform-with-an-exact-finite-quadratic-defect.md)：固定入口平直基带线性响应满足αⱼ=jβⱼ；相容光滑对在任意有限阶范数中局部可逼近，有限变化有精确二次偏差。
+
+- [真实负曲率截面同时控制连续相位函数](results/R940-two-actual-negative-curvature-characteristic-families-control-entire-phase-functions-at-finitely-many-stations.md)：两不交速度支及真实特征反标、纵向矩逆。有限材点整相位各阶横喷局部线性有界右逆；可延成真实度量族的方向稠密。未给整边统一逆。

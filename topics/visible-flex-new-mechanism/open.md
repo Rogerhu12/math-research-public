@@ -10,7 +10,7 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
-[新移装U初球](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)四侧整外圈精确共g，保两整盘、两宏真标、两侧曲率零点。仅初相球闭且厚；续两外边界与接收柱所围补域的实际等距族。不可复用旧H=5.89。[新出口控制](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)有限相/点位置标架曲率喷可实调；续完整相位算子、边界函数与共同补域，不以有限满射当统一逆。[全相响应](results/R940-the-full-phase-outlet-response-is-one-scalar-ray-transform-with-an-exact-finite-quadratic-defect.md)固定入口且基带平直时射线标量只给相容对；续在前置非平带放开法向转动及其相位变化。
+[新移装U初球](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)四侧整外圈精确共g，保两整盘、两宏真标、两侧曲率零点。仅初相球闭且厚；续两外边界与接收柱所围补域的实际等距族。不可复用旧H=5.89。[新出口控制](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)有限相/点位置标架曲率喷可实调；续完整相位算子、边界函数与共同补域，不以有限满射当统一逆。[全相响应](results/R940-the-full-phase-outlet-response-is-one-scalar-ray-transform-with-an-exact-finite-quadratic-defect.md)固定入口且基带平直时射线标量只给相容对；[负带新逆](results/R940-two-actual-negative-curvature-characteristic-families-control-entire-phase-functions-at-finitely-many-stations.md)真实负截面有限材点的整相位线性已解，真实延拓方向稠密。续完整横标连续族及有限振幅，避免在旧平带直接求不相容对。
 
 [真实变向出口](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：新变向口已装入W=.15/H=5.89全期回带；初径<9.906、球.9908、双宏过。但旧向内球径反例两组都未动，禁止再向H=5.89加盖。仅保留新接口，转入已证U初球或更换真实回程。
 
