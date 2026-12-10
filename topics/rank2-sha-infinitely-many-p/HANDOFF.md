@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6090ed89d48d05c0ff70a50007ec65d1e4740b13
+最近读过的提交：676baf8b84f8652a97977f3053e1d3e6e1dcd30f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,14 +28,6 @@
 
 ## 新增数学结论
 
-### R1725：Independent logarithmic periods at every finite depth of the actual ordinary tangent
-
-逐一保留每个原野前缀，在每个有限深度给出独立对数周期及上一射线层比较。[完整证明](results/R1725-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md)。
-
-### R1726：Gauss sums as equivariant centers of the complete ordinary first-level expansion
-
-用实际 Gauss 和选择等变展开中心，保留原普通精度并消去逆元的外素分母。[完整证明](results/R1726-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md)。
-
 ### R1727：Concentration bounds for the true first child digit in ordinary cylinders
 
 普通原测度各野层的子数字有统一集中度上界，首层原对数数字也有幂次节省。[完整证明](results/R1727-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md)。
@@ -59,3 +51,7 @@
 ### R1732：The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil
 
 同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。[完整证明](results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md)。
+
+### R1733：The exact order of the full elementary primary group of the relative norm variety on a closed link
+
+每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。[完整证明](results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md)。
