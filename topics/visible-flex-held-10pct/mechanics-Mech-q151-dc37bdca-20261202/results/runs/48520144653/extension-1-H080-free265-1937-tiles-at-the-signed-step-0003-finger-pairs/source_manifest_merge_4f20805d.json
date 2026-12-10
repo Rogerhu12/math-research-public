@@ -1,0 +1,15 @@
+{
+  "schema": "q151-owned-manifest-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "parent_main": "789bfbea4a26fa2a551604817cfab289d5931425",
+  "helper_sha256": "e86f472c41596dedb8bb1599c5cf5d4460aac2a30e97c3e99ce68682303f4da7",
+  "deferred_receipts": {},
+  "added_keys": [],
+  "retained_different_keys": [],
+  "original_manifest_sha256": "483a8c280e224508c1be9d5f33a899de59079e7a9b9c98c984cdabe9fe08d5d3",
+  "result_manifest_sha256": "483a8c280e224508c1be9d5f33a899de59079e7a9b9c98c984cdabe9fe08d5d3",
+  "publication": "synchronized",
+  "compact_original_bytes_sha256": "4afa2391c85e26d24fba1ed8d5c97fcddaa9eed285542e2c32a013b340f0dd62",
+  "verified_receipt_count": 86,
+  "identical_key_count": 384
+}
