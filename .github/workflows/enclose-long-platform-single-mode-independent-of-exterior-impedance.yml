@@ -1,8 +1,8 @@
-name: Change the complete negative curvature on the same Beta waist with a polar-height constraint
+name: Transport the correlated horizontal rotation directly through the stronger Beta characteristics
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-nonconstant-negative-profiles-and-the-angular-velocity-height-budget-on-the-same-beta-waist.json
+      - topics/visible-flex-new-mechanism/computations/20261210-stronger-beta-correlated-rotation-transport-and-two-boundary-widths.json
 permissions:
   contents: read
   actions: read
@@ -14,17 +14,26 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-nonconstant-negative-profiles-and-the-angular-velocity-height-budget-on-the-same-beta-waist.json
+            /topics/visible-flex-new-mechanism/scripts/r940_initialize_the_homothetically_normalized_protected_beta_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_stronger_transverse_beta_rim_by_a_normalized_characteristic_flow.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_stronger_beta_rolling_rim_by_two_orders_of_arclength_integration.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_correlated_horizontal_rotation_through_the_actual_stronger_beta_characteristics.py
+            /topics/visible-flex-new-mechanism/computations/20261210-stronger-beta-correlated-rotation-transport-and-two-boundary-widths.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48547602602
+          artifact-ids: 16407172200
+          merge-multiple: true
+          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py topics/visible-flex-new-mechanism/computations/20261210-nonconstant-negative-profiles-and-the-angular-velocity-height-budget-on-the-same-beta-waist.json report input
+          python -m pip install --only-binary=:all: numpy python-flint
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_transport_the_correlated_horizontal_rotation_through_the_actual_stronger_beta_characteristics.py topics/visible-flex-new-mechanism/computations/20261210-stronger-beta-correlated-rotation-transport-and-two-boundary-widths.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: new-nonconstant-negative-curvature-beta-rim-and-complete-rotation
+          name: correlated-horizontal-rotation-and-stronger-beta-transverse-transport
           path: report/
