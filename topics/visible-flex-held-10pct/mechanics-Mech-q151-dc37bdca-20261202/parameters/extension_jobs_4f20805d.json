@@ -1,27 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 607,
+  "batch": 609,
   "jobs": [
     {
-      "name": "H020-free295-13steps-952tiles-original-spline-value-reuse",
-      "script": "contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+      "name": "read-H060-F51-605-original-atomic-material-stage",
+      "script": "read_H060_F51_original_atomic_material_checkpoints_and_stage_continuation_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d.json",
+        "{task}/parameters/read_H060_F51_605_original_atomic_material_stage_4f20805d.json",
         "--plan-sha256",
-        "54f5fd73b306f07fed569005cd5154b957280d0b5e325dcaca9837ca0754cf12",
-        "--cache",
-        "{cache}",
+        "123cc38f88247aa23e30bbdeb040706f804a927cc65d19065ea97e0dfdcb0c49",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     },
     {
@@ -31,7 +23,7 @@
         "--plan",
         "{task}/parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
         "--plan-sha256",
-        "4ccb7dcd4384437e01ce7998dd29e3b210bd2f733e01a783ae0815bba6bc17a2",
+        "da7134195aec61a63153e1c6e07ef5c658366045ed8a4b89aaf12955c0f253e1",
         "--cache",
         "{cache}",
         "--grid-dir",

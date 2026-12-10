@@ -234,3 +234,9 @@ assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json及同名
 ### 608：逐字复核控制矩阵限制
 
 按[实际来源记录](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)核606新档和原15953569350 ZIP，再读field/control_rows/actual_seven_rows.npz。使用该NPZ实际retained_indices（按序0:2952、3528:3555）取A3591[:,retained_indices]，得到原7×2979 A0；A3591[:,:3555]是原M24七行，3555:3591为36个全零控制列。对C-contiguous float64原始字节取SHA256；分别与M24 frame owner.parent_A、frame.A及2048 rows.json核对。向A3591依序补12和3个float64零列，分别核原+12和+3 peak_field/progress.json的model_contract.A。该操作只读取控制系数，不计算壳的能量、材料积分或平衡；原H/W缓存仍须实物验证。
+
+### 609：原H6阶段纯读与天然输入访问的同源修复
+
+read_H060_F51_605_original_atomic_material_stage_4f20805d.json及同名_job.json直接绑定605实际run48468428865/job148886321790、source f97319b03d5b8acbabc80713cd8533e3b4386e4b和官方ZIP16365834060。原read_H060_F51_original_atomic_material_checkpoints_and_stage_continuation_4f20805d.py保持867a0cf6…不变；只填原空reader_case、expected_execution、archive、solver_step四字段。原pure核完整ZIP与stage/provenance后读取current、direction、work，复用原已接受场；不求平衡、不重积分。小stage记录的10/4436本身不能替代二进制核对或驻定。
+
+天然输入脚本的新签1f099fd6…仅将from contact_source_path_inputs_4f20805d import archive,member移入with native.original_cycle_access(a.out)内部，以取得原恢复context安装的函数。原607执行只到输入读取，原checkpoint为空，因此本次没有重复任何已完成自然矩阵块。计划新签da713419…、job d8291889…，40分钟/64行与原数值体不变。随后只有实际输出cache_ready和W/H逐块、全raw全核通过，才可绑定返310°已保存3599方向续算；输入恢复不改变物理门。[完整609来源与逆差核对](notes/batch609_actual_H060_stage_and_original_reference_access_binding_4f20805d.json)。

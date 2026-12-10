@@ -147,8 +147,8 @@ def phase_parent(a,docs):
     proof=module(PHASE_ACCESS).materialize(PHASE_REQUEST,original,
         folder/(str(original['archive_id'])+'.zip'),folder/'phase_backup')
     save(a.out/'H080_cache_original_phase_delivery.json',proof)
-    from contact_source_path_inputs_4f20805d import archive,member
     with native.original_cycle_access(a.out):
+        from contact_source_path_inputs_4f20805d import archive,member
         nr,pack=archive(p['native_registration'],folder)
         with pack as z:cycle=json.loads(member(z,nr,'cycle.json'))
         check(len(cycle['states'])==145 and

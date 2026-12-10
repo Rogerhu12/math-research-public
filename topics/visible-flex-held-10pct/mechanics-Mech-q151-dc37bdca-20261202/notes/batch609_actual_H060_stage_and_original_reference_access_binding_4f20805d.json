@@ -1,0 +1,241 @@
+{
+  "schema": "q151-batch609-original-material-stage-readback-and-reference-access-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 609,
+  "scope": "Read the actual 605 material stage and retry the missing natural-reference input assembly after a local import-binding correction. No accepted deformed field is recomputed.",
+  "natural_reference_previous_execution": {
+    "run_id": 48473397361,
+    "job_id": 148903013587,
+    "source_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1",
+    "report": {
+      "path": "results/runs/48473397361/extension-1-cache-H080-M24-36-natural/output/H080_M24_and_36_actual_natural_reference_cache.json",
+      "ref": "4363424b1d131712b245d9869933799a78568b05",
+      "bytes": 5052,
+      "sha256": "46efc8320db4046e635eb4a22c87182c47c21d10786a795ad91dfb28615dde52",
+      "git_blob": "0cb545ff6f85404a8968c1866ca98f31d7d1dec1"
+    },
+    "run_manifest": {
+      "path": "results/runs/48473397361/extension-1-cache-H080-M24-36-natural/run.json",
+      "ref": "4363424b1d131712b245d9869933799a78568b05",
+      "bytes": 2449,
+      "sha256": "34799034c23ba4e9afe9468dfed0a671bf8f03b810407abc826251c9ae9cf4da",
+      "git_blob": "0a699214a7b532050e7c90564a39db6ca3304b3a"
+    },
+    "checkpoint_index": {
+      "path": "results/runs/48473397361/extension-1-cache-H080-M24-36-natural/output/H080_M24_natural_checkpoint_files.json",
+      "ref": "4363424b1d131712b245d9869933799a78568b05",
+      "bytes": 76,
+      "sha256": "144b56a8b146dc2bb7143a5a3f8747089596f3983a5364a236ec37d48468bf5f",
+      "git_blob": "84ba8affa7aa75b7d5f646cff08febd36dd5b744"
+    },
+    "stage": "restore original reference inputs",
+    "cache_ready": false,
+    "matrices": {},
+    "checkpoint_files": [],
+    "failure": "A local archive function alias had been captured before original_cycle_access installed its fixed-source implementation; the call therefore attempted the unavailable historical archive.",
+    "correction": {
+      "source_old": "4dd992fef34b5f0cb309a076a620a1de0e30ae6711f9cfa420736fcc912ce93a",
+      "source_new": "1f099fd64fc71b983f3f6a73c3aabb5b06ee330652d1caec657e8f4b3926f9e6",
+      "only_original_from_import_moved_into_actual_context": true,
+      "mathematical_operations_unchanged": true
+    },
+    "new_material_or_equilibrium_result": false
+  },
+  "H060_actual_stage": {
+    "run_id": 48468428865,
+    "job_id": 148886321790,
+    "source_commit": "f97319b03d5b8acbabc80713cd8533e3b4386e4b",
+    "stage_report": {
+      "path": "results/runs/48468428865/extension-1-H060-free80-F51-continue-from-original-atomic-material-checkpoints/output/H060_F51_committed_material_stage.json",
+      "ref": "b54eff785aa450a27c96d3c28d347c1f3ee9b3e7",
+      "bytes": 3372,
+      "sha256": "fbe72410b77af8555147e5df9d0019426fbd99f2829d0fb37066939487ed9118",
+      "git_blob": "e376fe7fee16f899c7858f921eb3b17a34080cf1"
+    },
+    "producer_report": {
+      "path": "results/runs/48468428865/extension-1-H060-free80-F51-continue-from-original-atomic-material-checkpoints/output/H060_mobile_F51_producer.json",
+      "ref": "b54eff785aa450a27c96d3c28d347c1f3ee9b3e7",
+      "bytes": 1389,
+      "sha256": "694145955a5568b531950d9acf88472f4d162d5b693fa6998f3e8e318e4116a1",
+      "git_blob": "7eeed97bb00777b652495b9c7202b820255fa085"
+    },
+    "archive": {
+      "run_id": 48468428865,
+      "job_id": 148886321790,
+      "source_commit": "f97319b03d5b8acbabc80713cd8533e3b4386e4b",
+      "archive_id": 16365834060,
+      "archive_name": "q151-extension-48468428865-1-H060-free80-F51-continue-from-original-atomic-material-checkpoints",
+      "archive_bytes": 465267837,
+      "archive_sha256": "6c1d8d9fc297984cfebb11a59ed56f9e1df35975f3615b2f092ccf32b9ce4d47"
+    },
+    "actual": {
+      "current": [
+        "search/current.json",
+        204,
+        "998df24eadbce72324c4a76c8922ddb18145ee22bec2458e0d073ea4c6018c4f"
+      ],
+      "direction": [
+        "search/directions/0.npz",
+        67205,
+        "d107114cc573fb340580111a087ab00ad6a404a8c1caacf0ef0b2ce7d698ab2b"
+      ],
+      "elapsed_checked_after_commit_seconds": 1215.2974606449998,
+      "elapsed_seconds": 1215.2978019769998,
+      "groups": [
+        {
+          "direction": "1b86619e062f609a958babda296f839e2ee17d69ee327179cd7894ac0c630da6",
+          "done": 10,
+          "index": 0,
+          "initial": 0,
+          "member": "search/step_0000/group_000/work.npz",
+          "parent": "91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4",
+          "total": 4436
+        }
+      ],
+      "latest": [
+        "search/step_0000/group_000/work.npz",
+        69565,
+        "98a28e70f84f052c08489b8bcea62ac6233c47aedc6c9c018dd6f714de84f023"
+      ],
+      "limits_reached": {
+        "new_tiles": false,
+        "soft_time": true
+      },
+      "memory": {
+        "current_resident_KiB": 8300868,
+        "maximum_resident_KiB": 8870340
+      },
+      "new_paired_tiles": 10,
+      "phase": "committed_stage_boundary",
+      "policy": {
+        "accumulator": [
+          "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+          "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+        ],
+        "atomic": [
+          "scripts/contact_multiple_source_tiles_4f20805d.py",
+          "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd"
+        ],
+        "delegate": [
+          "scripts/contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+          "afa8bfb617a427c22063792e0adc435882f4398bd14a33018be1af08dae41bfa"
+        ],
+        "maximum_new_paired_tiles": 128,
+        "numerical_minutes": 270,
+        "numerical_plan": [
+          "parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+          "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2"
+        ],
+        "paired": [
+          "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+          "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+        ],
+        "schema": "q151-H060-F51-committed-material-stage-v1",
+        "soft_minutes_after_input_delivery": 20,
+        "stop_only_after_original_paired_checkpoint": true
+      },
+      "producer": {
+        "case": "H060-free80-F51-continue-from-original-atomic-material-checkpoints",
+        "entry": [
+          "scripts/contact_H060_F51_continue_from_original_atomic_material_checkpoints_4f20805d.py",
+          "30d7ca7ff2f0b8b393501859c9242116c577a9453001383709b4d1ab18f998be"
+        ],
+        "job": [
+          "parameters/contact_H060_F51_continue_in_128_tile_or_20_minute_resource_stages_4f20805d_job.json",
+          "c2c75beaf03630a97de0703e97ef12545da5b08e5b94aa8008796b2475cee204"
+        ],
+        "measured_point": [
+          "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/actual_H060_F51_original_allowed_forces_at_the_embedded_point.json",
+          "a1001f4612b938a49eb133a0d9d201ac2936700f7b659323362dd3101df40b9f"
+        ],
+        "original_archive": {
+          "archive_bytes": 147058375,
+          "archive_id": 16269416083,
+          "archive_name": "q151-extension-48264755481-1-H060-F51-embedded-4197-continue-the-signed-4192-material-checkpoint",
+          "archive_sha256": "e1832664398c4a211c4e0301bc9d8b9ead7e925f96e42c4fefc65c83fd47415e",
+          "run_id": 48264755481,
+          "source_commit": "c3db2bd0d80a0e8e8389db08df2d972e90c2e0f4"
+        },
+        "plan": [
+          "parameters/contact_H060_F51_continue_in_128_tile_or_20_minute_resource_stages_4f20805d.json",
+          "770bb0cdf6973350486b56cde2575ca96348947b9ea22ee0a28342ca89bc3773"
+        ],
+        "run_attempt": 1,
+        "run_id": 48468428865,
+        "schema": "q151-H060-F51-new-physical-pose-chart-and-original-108-directions-v2",
+        "source_commit": "f97319b03d5b8acbabc80713cd8533e3b4386e4b"
+      },
+      "returned_scientific_code": null,
+      "stage_complete": true
+    },
+    "interpretation": "The complete small stage report records ten new paired tiles at index 0. Its archive binary members remain subject to the original pure reader in this batch. No new 4221-coordinate accepted equilibrium is recorded. The elapsed stage includes frame construction and search preparation, so elapsed/10 is not a measured per-tile runtime."
+  },
+  "original_reader_binding": {
+    "template": "658e03dd64694bb11dd5c3068f517c90f1e3b67b6c023f636608051d877926a4",
+    "changed_only_null_fields": [
+      "archive",
+      "expected_execution",
+      "reader_case",
+      "solver_step"
+    ],
+    "worker": "867a0cf64b8cca5170ffbb273da00b36a5cdbc9e19f58c94c47c473786e6b100"
+  },
+  "new_job_count": 2,
+  "physical_continuation_started_by_this_batch": false,
+  "other_existing_jobs_duplicated": false,
+  "scientific_gates_changed": false,
+  "accepted_report_values_changed": false,
+  "native_public_pull": {
+    "completed_utc": "2026-12-10T05:06:14.089320Z",
+    "before": "35df92e87384cd2d17dd1d0d3a41c849c5e2431c",
+    "after": "19e17d18d2b3fd4caac46950392e0057ea2818de",
+    "returncode": 0,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "both_unchanged": true
+  },
+  "files": [
+    {
+      "path": "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "ref": null,
+      "bytes": 25121,
+      "sha256": "1f099fd64fc71b983f3f6a73c3aabb5b06ee330652d1caec657e8f4b3926f9e6",
+      "git_blob": "b4dd75d71aa158108a38c133144cc8477a78b41c"
+    },
+    {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "ref": null,
+      "bytes": 5269,
+      "sha256": "da7134195aec61a63153e1c6e07ef5c658366045ed8a4b89aaf12955c0f253e1",
+      "git_blob": "40214f93d2721198c539dae542d17030584bdcbf"
+    },
+    {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d_job.json",
+      "ref": null,
+      "bytes": 435,
+      "sha256": "d8291889c8457957c4674555fa845795cd43b5ced3c85a933d2521638d0be620",
+      "git_blob": "2d03557a5daca69f06fbc141386dacc45624dcda"
+    },
+    {
+      "path": "parameters/read_H060_F51_605_original_atomic_material_stage_4f20805d.json",
+      "ref": null,
+      "bytes": 1450,
+      "sha256": "123cc38f88247aa23e30bbdeb040706f804a927cc65d19065ea97e0dfdcb0c49",
+      "git_blob": "c61ef1bd0722eabaa86975b27c501bab075fa856"
+    },
+    {
+      "path": "parameters/read_H060_F51_605_original_atomic_material_stage_4f20805d_job.json",
+      "ref": null,
+      "bytes": 435,
+      "sha256": "107f35635c6004db280b45dc5ce985cf39943bfe116d29849e90159e73708a7a",
+      "git_blob": "3b0f50334224b5c8005accf287d75bf146e7335f"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1071,
+      "sha256": "6347bf2acf9e137495db9082fcf40a2af56aabbf6684163946bcedb7f41a5685",
+      "git_blob": "9506856657e568b6e900de99448eab1480b67447"
+    }
+  ]
+}

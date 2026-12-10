@@ -306,3 +306,11 @@ R58两仓真实pull04:33:49.127930/04:33:53.142454 UTC，根/课题/私有README
 从606实档逐层核原七控制行、retained/new索引；A0[7,2979] raw a355886c…和A3555 raw08a56a0b…与原M24签同，末36列非零数0，补12/3零列后的A3603/A3606与两原实场控制器逐raw同。完整来源和实际二进制字节签写入[原控制行实核](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)，没有新积分或平衡。更早M24档15880402839的精确来源列表也为空，607自然缓存任务继续，不冒称已恢复。
 
 04:40原生恢复；607三源AST/compile通过。公开部分克隆04:44:44.422512 UTC实际pull --rebase至35df92e8…，根/课题README不变；私有侧R58实际pull继续有效。交接压至10KB内，旧细节保留在原notes与提交，不改变REPORT或原七项两邻点。此次master未改，不重复派作业。[608来源与复现](notes/batch608_literal_control_rows_and_resumed_native_publication_4f20805d.json)。
+
+## 609 — 原材料阶段实档与天然输入别名修复
+
+605 H6原run48468428865/job148886321790在原20分钟阶段边界保存10/4436材料块；小stage报告3372 B/fbe72410…与producer1389 B/69414595…全量核回，官方档16365834060为465267837 B/6c1d8d9f…。没有新4221接受场。1215.2978秒包含重新构造模型和搜索准备，未测逐块时间，不能除10估算。609仅把真实执行/档四元信息填入原7565 B/867a0cf6…纯读模板四个空字段，独立读二进制后才能作为后续接点。
+
+607 natural-cache实际停于restore original reference inputs：本地archive别名在native context安装前已取得，绕回失效15761737653。原报告5052 B/46efc832…、manifest2449 B/34799034…和空checkpoint76 B/144b56a8…均核；尚未执行自然矩阵。609仅把同一from import移入原context，逆还原与607源逐字同；原数学、参数、输入表、40分钟和64行保存不变。master只含这次输入修复与H6原pure，不重复其他正在运行的物理工况。原七项两邻点、2e−5/2%和已接受REPORT数字不变。
+
+公开部分克隆05:06:14.089320 UTC实际pull --rebase到19e17d18…，根/课题README与前次相同。[609完整来源、原档及参数签](notes/batch609_actual_H060_stage_and_original_reference_access_binding_4f20805d.json)。

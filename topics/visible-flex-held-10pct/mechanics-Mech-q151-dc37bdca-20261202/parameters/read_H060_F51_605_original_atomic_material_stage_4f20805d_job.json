@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-F51-605-original-atomic-material-stage",
+  "script": "read_H060_F51_original_atomic_material_checkpoints_and_stage_continuation_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_605_original_atomic_material_stage_4f20805d.json",
+    "--plan-sha256",
+    "123cc38f88247aa23e30bbdeb040706f804a927cc65d19065ea97e0dfdcb0c49",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
