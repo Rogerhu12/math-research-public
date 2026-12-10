@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：22834cfdc8e27d51ca96d6aff2694c9b8ce3ef3b
+最近读过的提交：2513fdda092c75885e102fb581b89d54177c08a7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1590、R1593–1594、R1596 的原普通一导同时可由积分秩、反向单射线原函数分母、特殊纤维迹和有限值表测出。待在无穷 $p$ 排除平凡角色的精确抵消。R1585–1589 的格、主部和矩阵问题仍见缺口表。
 
 ## 新增数学结论
-
-### R1596补证：Two conjugate translation lattices and the improved ray bound
-
-保留磁平移及相反格后，固定p的原一阶循环原函数全共轭界改进为N^(1/6)log N；h=2的本原归一值有绝对O(√p)界。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
 
 ### R1597：One fixed-level form at arbitrary simultaneous depths
 
@@ -124,3 +120,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1603补证：Faithful energy at every large split prime
 
 普通大素数的全部本原乘法角色块能量有渐近，移去粗整数与筛条件。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
+
+### R1603补证：The least field and torus dimension for the actual number
+
+单一真实对数项所需参数域包含原对侧六旋转商，乘法维数至少线性增长。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
