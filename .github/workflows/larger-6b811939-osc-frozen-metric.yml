@@ -1,4 +1,4 @@
-name: Inventory coincident original S4 source text under the strict per-file size cutoff
+name: Verify full one-ppm perturbation constants on the forced material back strip
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,7 +12,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: s4_copy_inventory.py, args: '', word: assignedS4SourceInventory}
+          - {driver: quarter_screw_one_ppm_actual_rear_forcing_constants.py, args: '1', word: onePpmActualRearConstants}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -54,7 +54,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3bd81dbf841b37a196f0ca2435b244222e2e9444',5881)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('b30ad69172c25b523b8e3df433725a244aa7012c',5481),('8c3eb81282f7e740efe2baa54b85a78501f80dad',2254)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -63,12 +63,11 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
           python -m py_compile *.py
-      - name: Inventory verified identical source fragments without executing physical calculations
+      - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
-          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
