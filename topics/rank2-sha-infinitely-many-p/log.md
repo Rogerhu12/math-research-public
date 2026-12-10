@@ -461,3 +461,5 @@
 2026-12-10 13:49:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1606补证：The first Hermite ratio in either reduction type。两型首个Hermite比赋值减一等于目标水平系数赋值；比值赋值为一充分给原主部零。
 
 2026-12-10 13:49:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：The actual Cauchy singularities。Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代数对数极点的距离由真实同源给出。
+
+2026-12-10 13:49:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：One fixed theta germ and its exterior Euler formula。同一有理未除阶乘的形式芽给真实外域差，固定非零参数的径向收敛测出原一导消失。
