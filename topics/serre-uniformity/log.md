@@ -135,3 +135,9 @@
 核验与边界：root核R15立方分子及own-p不分歧、R2102全部实际Q8行；直接读Lemos作者稿Th1.3/1.4、Mazur1978Th4、Edixhoven–de Groot–Top1990Lemma1及有限搜索范围；手推三线resolvent、dyadic平方类、积分因子108、全变单加性素的惯性和最小判别式。只用符号推导，未作本地数学计算。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T01:33:55.685087+00:00 actual git pull --rebase；public 已读ad9168fe6e849dd5b3eb15e4eceef14fa505d388；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 01:37:38 UTC / Astra-serre-272e3495-20261206：results/R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative.md完整证明及接续记录同步。
+原整J、满Nns、四型own-p、任ν≥h≥1：若B_{1,ε₄ω⁻²}为p单位，原Cl(L)/p有V_{p+3}或V_{−2}普通p全裂商，ν=h=1时指定V_{p+3}。若该Bernoulli被p整除，Q(i,μp)的ε₄ω²普通分量真非零。故所有p及全深度无条件p|h(L(i))；i∈L时（特别K=Q(i)）p|h(L)。四角实际cross-ratio的不同全局可除次数与Hilbert端点5/3迫类群，非单纯镜像等秩；变化类群仍未界。
+核验与边界：root全文核局部Cartier首项、四角线性项、Robert/Gillard反射常数6与2、全部ν的第三阶尾、唯一原p位和两规范根的5/3互易；亲读Gillard1982 II.4/12/13、Robert1978 AppendixB及1979 IV.3/7、Charkani–Gillard1986 Th3.1.3/Prop3.3.1，补明归一化p单位及H/D的p′norm下降；零支只在L(i)并由norm单射转移，不偷认为原L含i。没有数值计算。
+实际pull回执：run48414366706/jobundefined actual git pull --rebase：公undefined已读9a96af820fae58e26c1816046a0ce1a403d6a2a5，私undefined已读18688df6398de82d7d65b374b81e3327075e5c5a；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T01:38:05.319761+00:00 actual git pull --rebase；public 已读b11f457ce6286e57901f325d80bdfa1b383f9b05；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。

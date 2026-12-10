@@ -31,3 +31,16 @@ root核R15立方分子及own-p不分歧、R2102全部实际Q8行；直接读Lemo
 
 磁盘满发生在上一条写入前；已把本会话.git全部保留迁到/tmp并在原路径符号链接，原生实际pull/push恢复。单加性素结果保留q≡7 mod12的真实缺陷4支；整J分类所得CM值不计非CM新覆盖。
 终端补充回执：2026-12-10T01:33:55.685087+00:00 actual git pull --rebase；public 已读ad9168fe6e849dd5b3eb15e4eceef14fa505d388；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：quartic_ordinary_classes_all_depths
+
+**R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative**（已证明）：[完整证明](results/R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative.md)。原整J、满Nns、四型own-p、任ν≥h≥1：若B_{1,ε₄ω⁻²}为p单位，原Cl(L)/p有V_{p+3}或V_{−2}普通p全裂商，ν=h=1时指定V_{p+3}。若该Bernoulli被p整除，Q(i,μp)的ε₄ω²普通分量真非零。故所有p及全深度无条件p|h(L(i))；i∈L时（特别K=Q(i)）p|h(L)。四角实际cross-ratio的不同全局可除次数与Hilbert端点5/3迫类群，非单纯镜像等秩；变化类群仍未界。
+
+root全文核局部Cartier首项、四角线性项、Robert/Gillard反射常数6与2、全部ν的第三阶尾、唯一原p位和两规范根的5/3互易；亲读Gillard1982 II.4/12/13、Robert1978 AppendixB及1979 IV.3/7、Charkani–Gillard1986 Th3.1.3/Prop3.3.1，补明归一化p单位及H/D的p′norm下降；零支只在L(i)并由norm单射转移，不偷认为原L含i。没有数值计算。
+
+本次实际同步：run48414366706/jobundefined actual git pull --rebase：公undefined已读9a96af820fae58e26c1816046a0ce1a403d6a2a5，私undefined已读18688df6398de82d7d65b374b81e3327075e5c5a；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+最新实际双仓pull：Actions job148821599520，public 9a96af820fae58e26c1816046a0ce1a403d6a2a5 @2026-12-10T01:34:09Z，private 18688df6398de82d7d65b374b81e3327075e5c5a @01:34:15Z；根/本题/私根README blob全无变。四型ordinary非零已完整，继续真极及全变类群消费，不作完成结论。
+终端补充回执：2026-12-10T01:38:05.319761+00:00 actual git pull --rebase；public 已读b11f457ce6286e57901f325d80bdfa1b383f9b05；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。

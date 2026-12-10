@@ -70,6 +70,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative**（已证明）：[完整证明](results/R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative.md)。原整J、满Nns、四型own-p、任ν≥h≥1：若B_{1,ε₄ω⁻²}为p单位，原Cl(L)/p有V_{p+3}或V_{−2}普通p全裂商，ν=h=1时指定V_{p+3}。若该Bernoulli被p整除，Q(i,μp)的ε₄ω²普通分量真非零。故所有p及全深度无条件p|h(L(i))；i∈L时（特别K=Q(i)）p|h(L)。四角实际cross-ratio的不同全局可除次数与Hilbert端点5/3迫类群，非单纯镜像等秩；变化类群仍未界。
+
 **R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime**（已证明）：[完整证明](results/R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime.md)。原J=t³的B=t²+12t+144若在ℓ≥5均有偶赋值，则任何原异常p>37只可能p≡3 mod4、K₂=Q₂(i)、二处Q8；好二次扭或v₂t∉{1,2,3}立即全排。整J及好二次扭的对应立方支实际只有CM，不虚记非CM族。只允许一个加性素q≥5、其余任多乘性素时，q≡1 mod4或非III/III*型即全排；q≡11 mod12且各真极阶3整除时也全排。q≡7 mod12缺陷4分支仍保留。
 
 **R2119-one-absolute-coefficient-layer-bound-with-moving-original-numerators-and-denominators**（已证明）：[完整证明](results/R2119-one-absolute-coefficient-layer-bound-with-moving-original-numerators-and-denominators.md)。原J=A/D在0与1728之间且单位于2、3，d=sf(1728D−A)≡23 mod24；逐一原K候选m仅需1728B_m−1=mz_m²且supp B_m⊂supp D的真实极点标记，便使全部实际p^h|同一固定H(1)、p^h≤1727^8。A为立方时精化为h=1及固定七素数，原J=1于这些素数即可全部排除。给分子分母及原域素支同时无界的显式族，并用固定H(1)素支的一次正own-p接触构造不要求A为幂的新族；没有证明所有原域都有标记。
