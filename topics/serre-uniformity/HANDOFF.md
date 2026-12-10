@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f40a2c4a4f9ee1c6ee19db9322839a138bc9a658。
+最近读过 README 的提交：db9181c620ea3220089cb6dc5deed55acdae373a。
 
 ## 近期已证明
+
+- **R2119-the-actual-signed-four-marking-retains-the-negative-sign-in-the-four-fixed-comparisons**（已证明）：[完整证明](results/R2119-the-actual-signed-four-marking-retains-the-negative-sign-in-the-four-fixed-comparisons.md)。四个固定 CM 同余的真实 E[4] 不必与参考四挠同构。判别式额外平方因子在二处只置换两条局部特征，在 p 处消失；实际有符号四级 Gaussian 混合因子仍为负号，不能靠改四级标记取得非零中心值。
 
 - **R2119-removing-short-split-prime-directions-in-growing-original-coefficient-orbits**（已证明）：[完整证明](results/R2119-removing-short-split-prime-directions-in-growing-original-coefficient-orbits.md)。同一真实正号中心值、负号导数与正号极点检验的可删完整素幂乘积窗扩大到 6D≤exp((log p)^β)，任意固定 β<1。有限 Euler 乘积先消去小分裂素轴；负号新增单轴项在平移陪集上一致为 o(log p)。
 
@@ -25,8 +27,6 @@
 - **R2119-the-signed-four-level-mark-and-both-parts-of-the-original-gaussian-contact**（已证明）：[完整证明](results/R2119-the-signed-four-level-mark-and-both-parts-of-the-original-gaussian-contact.md)。K=Q(i) 的原整点或大实尖，以真实四层有号标记分开 J−1728 奇接触两侧。每侧正号或二导子指数奇都迫该侧 R ≫η p^{1−η}。有理立方 J 再经原三标记交换 t−12 的接触，给四个支撑测试。
 
 - **R2119-a-quarter-size-denominator-bound-from-the-actual-cubic-cm-row-for-arbitrary-rotation-field**（已证明）：[完整证明](results/R2119-a-quarter-size-denominator-bound-from-the-actual-cubic-cm-row-for-arbitrary-rotation-field.md)。任意实际 K、任意 p±1 分解，正号且 p>cη(1+R_J)^{1+η} 时，4 log den J ≤ p(p−1)log[p(p+1)/(p−1)]。非整时极点阶公因子不含 p²，其余 >37 异常素都小于 p/4。U,V 各自给二分之一界。
-
-- **R2119-the-split-reference-cubic-support-bound-at-every-original-pole**（已证明）：[完整证明](results/R2119-the-split-reference-cubic-support-bound-at-every-original-pole.md)。p≡1 mod 3，m=(p−1)/2，L=2^{1+ω(m)} 且 √p>2^L(L+2) 时，任意旋转域、任一真极点均给原 1/J 的正号支撑界；k₂=M 时另含 1/U,1/V。二次剩余筛隔离唯一非零项，允许 ω(m) 随 p 增长。
 
 ## 当前缺口和工作文件
 

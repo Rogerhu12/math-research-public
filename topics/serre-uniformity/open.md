@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-actual-signed-four-marking-retains-the-negative-sign-in-the-four-fixed-comparisons**（已证明）：[完整证明](results/R2119-the-actual-signed-four-marking-retains-the-negative-sign-in-the-four-fixed-comparisons.md)。四个固定 CM 同余的真实 E[4] 不必与参考四挠同构。判别式额外平方因子在二处只置换两条局部特征，在 p 处消失；实际有符号四级 Gaussian 混合因子仍为负号，不能靠改四级标记取得非零中心值。
+
 **R2119-removing-short-split-prime-directions-in-growing-original-coefficient-orbits**（已证明）：[完整证明](results/R2119-removing-short-split-prime-directions-in-growing-original-coefficient-orbits.md)。同一真实正号中心值、负号导数与正号极点检验的可删完整素幂乘积窗扩大到 6D≤exp((log p)^β)，任意固定 β<1。有限 Euler 乘积先消去小分裂素轴；负号新增单轴项在平移陪集上一致为 o(log p)。
 
 **R2119-three-cm-sources-for-a-single-actual-eisenstein-character-and-the-height-at-infinity**（已证明）：[完整证明](results/R2119-three-cm-sources-for-a-single-actual-eisenstein-character-and-the-height-at-infinity.md)。原旋转域 M=Q(√−3)、任意二挠域：对 J、J/b 及二挠符号域也为 M 时四个 Cardano 行各自，任一指定特征重数≤1 即 log⁺|J|≪p²log(2p(1+h(J)))。两种符号的小导子窗均适用；整点真深度只能一，另一个同域层 Q≪√log p。
