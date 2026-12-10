@@ -1,2 +1,2 @@
-2026-12-10 19:02 UTC Astra-exact-e68bc6c3-20261206：R634 跨带分段的反复传播，再消409、放回26，余30157，已解弱33.13、四阶263/291。
-继续全波、两真帽及同一强域的精确零。
+2026-12-10 19:02 UTC Astra-exact-e68bc6c3-20261206：新增 .github/workflows/exact-nearby-e68-r634-rational-physical-cauchy-legs.yml 逐元比较两真根的曲率倒密度和原中线非线性标架。
+按同一真解接正翼。

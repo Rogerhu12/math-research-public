@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：bc85736e8886890f4d371c3ca40790904abce705。
+最近读规：9ada09e7c5db673cb1b95e8bf3e195b259beca13。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -57,7 +57,7 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 真频率同时换入换出](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)：放回210、新解349，现余31779，已解弱32.89、四阶263/290。
 
-- **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。原斜率表复算在已截负区间的倒数报错，正定位；勿先用于完整合帽。
+- **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。原斜率表已复现。南北共同真解的逐元有理界正在计算。
 
 - **已证明** [R640 正挠率反参半转缝](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)：构造真零框架和拐点标量，给非渐近活动口的二阶对接条件。
 
