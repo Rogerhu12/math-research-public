@@ -1,0 +1,8 @@
+{
+  "source_commit": "f78d7e9d5af8f5aa87a8a82631f4af58cff2a939",
+  "retained_current_manifest": "results/runs/48443275186/extension-1-inspect-exact-historical-material-body-duplicates-for-capacity/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1428,
+  "tracked_directory_before_bytes": 199659517,
+  "registry_sha256": "0640e3e70073129ca7d494149664e88a2c2dca7e40638b9cca9bf4af44b4ae5f"
+}
