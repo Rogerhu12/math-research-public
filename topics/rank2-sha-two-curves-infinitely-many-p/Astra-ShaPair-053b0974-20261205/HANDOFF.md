@@ -44,6 +44,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-first-supplement-one-ring-class-quadratic-moment-for-both-original-residual-groups.md)。所有充分大普通 p 上，导子 p² 的 40p(p−χ) 项标记二次和若模 p 非零，则两个原 Ш[p] 同时为零。已包含 F 惰性情形和全部导子归一。
 
+## R442 — 四个一次邻点多项式算出全部二次矩
+
+[全证](results/R57-four-hundred-forty-second-supplement-four-first-sphere-polynomials-for-the-whole-ring-class-moment.md)。导子 p² 的真二次和只需四个 p−1 次多项式、它们的前两阶导数和 40(p−χ) 个一次邻点。给出位复杂度准线性的精确算法。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -52,6 +56,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把环类和写成固定四元数单位球壳上的求和，分开已知的零次迹和真正的二次项。
+下一步：识别这些多项式的 Hecke 作用及其与同余权的关系。
 
-最近读点：eb014b94cc8126b20aa8b75ab23096e78effd02a
+最近读点：c7916dd415197123d1183b8be7482d83fd9728cf
