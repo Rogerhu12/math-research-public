@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md](notes/2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md)；未付量词均保留。
+
+**R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower**（已证明）：[完整证明](results/R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower.md)。原ℓ惰于K、ℓ≡−1(mod p)、ℓ+1<p(p+1)/2时，把两Frobenius本征线精确旋到b^pY（b^(1−p)=g），同原交比全p次幂迫实际几何自同构α[p]=±g^−1；故四次型也迫jℓ=1728且ℓ≡−1(mod4)，三次型迫jℓ=0且ℓ≡−1(mod3)。自证整个原p∞扭点塔任初等p正规商仅为一份End(E[p])的子商，故非平凡norm-one部分只有唯一实际首退出Φ；非标准角与全塔无交。好惰ℓ的Φ(w)=0恰为p^{h+1}|aℓ；检测到的marked Frobenius在此前件下有与全塔无交的二维商。若ν>h且全部原极阶可被p^{h+1}整除，连同原Φ给两个独立普通p分裂面，dim Cl(O_L+[1/p])/p≥4及p⁴|h(L+),h(L)。原ν=1与任意极阶的ray结论保留；没有把条件类数下界计为绝对全覆盖。
+
 **R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth**（已证明）：[完整证明](results/R2119-a-second-division-polynomial-factor-at-an-inert-good-prime-in-every-depth.md)。对原满Nns的所有自身类型、全部ν及任意分母，取完整范一Cartan生成元g的真实cross-ratio Kummer群W。任原K惰二扭好ℓ在4(ℓ^t−1)<p(p²−1)内，其真实Frob在W必非零；ℓ≡−1modp时两本征线及素域方向定理把窗口扩为ℓ+1<p(p+1)/2。选一次原Frob轨道、任意相应次数且ℓ惰的固定数域M、含p³和全部坏素的D，每个CRT单重命中的整数β都迫原Γ=D^m(ψp/p)(β/D)在ℓD外有另一非p倍素因子。探针在所有坏/p处为实际p次幂，付清射线贡献，无类数、原深度或真极阶前件；任意M交域/分歧均由完整tensor norm处理。ℓ≡−1时可M=Q；2801/7可固定M=Q(ζ11)，7惰已强制二扭好。未证明每个原曲线都有短ℓ或必能违背因式限制，仍未达全体界。
 
 **R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber**（已证明）：[完整证明](results/R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber.md)。原ν≥2、全部真极阶p²整除时，任意有理x可在其二次扭上给节T，始终使用同一原signed torsion域与cross-ratio商，无原rank条件。若[p]T所有非p倍的新好分母重数仅发生于一个原K惰短素ℓ，主理想恒等式即消去受检相对类，无任何类数前件迫J modℓ为相符0/1728；split短素用两个独立扭节及两反射积含g得同样结论。原真极的Tate比较可由局部逼近同时满足。精确保留所有其他新分母素贡献；singleton支撑、大小和反射条件尚未对每个原曲线强制成立。
@@ -21,14 +25,6 @@
 **R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes**（已证明）：[完整证明](results/R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes.md)。同一原曲线任意两真实异常p,q>37，至少一方在另一方Cartan域未歧惰；p,q均1(mod4)时同域且双惰。任一原势好SS素r≥5在实际K裂，取其理想类阶b后，p^{min(2h,v_p gcd极阶)}整除四个未平方非零整因子之一，故≤3r^b，p≡1(mod3)时≤2r^{b/2}。相同未平方整数及原split-SS素共同主理想关系同时控全部原p和h(K)；所有其他真实异常素可同时加入既定镜射类导子。任意原J、sign、小素型均保留。
 
 **R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia**（已证明）：[完整证明](results/R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia.md)。原严格三次惯性ν≥h≥2的实际S₃子域B及反射三次域C，最高圆单位在原裂极首次非p幂迫p|h(C)且所得类在p/惰极全裂；完整p^{h−1}精度失败则迫p|h(C)或C全部单位在唯一一次p处满足Wieferich。h=2只需普通C类数测试；高h再给一个不满足同余的真实单位。加v_p h(L)=v_p h(F)便得q≥p^h(p−1)+1，允许射影域有任多p类/无限塔。C判别仅受原K及正三次支撑控制，|disc C|≤1000时h(C)≤38。
-
-此前完整页面保存在[2026-12-08-open-before-principal_pole_certificates_in_every_prescribed_progression-9caf5c8acdac.md](notes/2026-12-08-open-before-principal_pole_certificates_in_every_prescribed_progression-9caf5c8acdac.md)；未付量词均保留。
-
-**R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression**（已证明）：[完整证明](results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md)。任意预先给定整数N及有限原虚二次K表，都有正自然密度的证书素q≡1(mod N)，且q在每个K主裂，同时避开全部原p>37的α¹²=1射类测试。新公共范数一局部惯性元解除R2109原有限Frobenius兼容前件，不再限制N的判别式/类群相交。由此单真极族J=1728+d(s/q^N)²在该唯一极的整个projective N-torsion可平凡，同时所有p>37均满射；真实Tate单位与有限比较旧R2109§10已明引、不重计。一般原曲线的极不必为证书，未达总量词。
-
-**R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients**（已证明）：[完整证明](results/R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients.md)。对任意原J/K及ℓ≥5|p+1或ℓ=3且9|p+1，原p在镜实域R=(Kμℓ)^+的ν=ωℓχK指定射类商全裂，导子可取全部真实极的任意重数。附ℓ²并除规范未歧Kummer线后，n个K裂极强迫该固定类域次数≥ℓ^n；不需类数/rank假设，一个裂极已有非平凡测试。f=1给原普通类消费者：X³−tX−1的实际全实未歧三次域，在p≡8(mod9)且模p不可约时排任何J以K_t作Cartan域；可先给有限p集再造无限不同K_t同时排。
-
-**R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole**（已证明）：[完整证明](results/R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole.md)。原非二次本p型ν≥h≥2，任一真实K裂极若最高实圆单位不是p^{h−1}次幂，就无类数/Bernoulli假设迫原射影域F=Q(P E[p])有p处全裂的无限普通p类域塔。先构造p和所有惰极全裂的独立普通类，秩四型≥(p−7)/2、三型≥2(p−2)/3−5，再用原版GS；高层不声称惰极全裂。最高单位根域无条件满p^{h−1}次数，故有限p全裂塔迫全部原裂极在该非平凡固定域全裂。无限塔本身不构成例外矛盾。
 
 ## 已核对但不计新增覆盖的结构结果
 

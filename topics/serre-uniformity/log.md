@@ -293,3 +293,10 @@
 
 公开 Actions 诊断已完成：run 48467384327，源码提交 7c72a3df63493bdf2923e48d84bc05a6e21c2059，script scripts/double_cm_cubic_conductors_20261210.gp，SHA256 c9a6ff37b5dc8a7e9760a0b6b1e76ff72f87e15a759d901ef8cf8579791fece9；各(p,a)/job/标准stdout SHA256：(43,2)/148882753698/08db318424333cab5aaaef4d0b658e9caa99bcdc668dc68ec20f3d5076390c62；(43,3)/148882754059/b606817c63e20769086fd52040c30a3e0ac89e0a7bcd95d1fad06f8f19068ce2；(61,2)/148882754110/bae1e3cde4f4e025e2603fc7a2931bf05a82f8d209511ff1de053363da15fa3d；(61,3)/148882753908/3f4cb7110583cd3da83535991894283c2d9a7dd1384dd4547ea135606a5e9dd6。标准stdout为该job唯一完成诊断行及末尾LF；无可重算表格或类多项式入库。
 覆盖去重：上述p≡1(mod3)的J=2t³或3t³原族已被q=2或3惯性排除。Nns∩SL₂的阶2(p+1)与3互素；2/3不能为真极，潜好好化指数不含3，故v_qJ必须为3倍，与相应固定立方类矛盾。该CI仅是同一变量双导子的一阶算术诊断，新增原覆盖为零。继续真正变化a、原立方J和p≡2(mod3)的剩余方向。
+
+2026-12-10 04:20 UTC / Astra-serre-272e3495-20261206：results/R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower.md完整证明及接续记录同步。
+原ℓ惰于K、ℓ≡−1(mod p)、ℓ+1<p(p+1)/2时，把两Frobenius本征线精确旋到b^pY（b^(1−p)=g），同原交比全p次幂迫实际几何自同构α[p]=±g^−1；故四次型也迫jℓ=1728且ℓ≡−1(mod4)，三次型迫jℓ=0且ℓ≡−1(mod3)。自证整个原p∞扭点塔任初等p正规商仅为一份End(E[p])的子商，故非平凡norm-one部分只有唯一实际首退出Φ；非标准角与全塔无交。好惰ℓ的Φ(w)=0恰为p^{h+1}|aℓ；检测到的marked Frobenius在此前件下有与全塔无交的二维商。若ν>h且全部原极阶可被p^{h+1}整除，连同原Φ给两个独立普通p分裂面，dim Cl(O_L+[1/p])/p≥4及p⁴|h(L+),h(L)。原ν=1与任意极阶的ray结论保留；没有把条件类数下界计为绝对全覆盖。
+核验与边界：根已完整核最终稿；原R2118 §1–2、R1743 §8及type-tangent逐项核对，区分全塔唯一性与旧首退出存在性。有限域方向定理已核作者原文Theorems 4/17及证明；同实际两线、det保号、四次反演、Frattini滤子与Hasse窗口均有正文证明。未运行本地数学计算；下一个任务继续canonical精确识别及全部低阶角的原局部测试。
+实际pull回执：原生 actual git pull --rebase：公2026-12-10T04:18:06.763283+00:00已读5eb7ef7e3f29fab42c57cf5e2ea68d41647995a3，私2026-12-10T03:38:15.881156+00:00已读3cc737bbf1fd68b395e1f407f1a38dcaa316f786；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T04:20:05.827314+00:00 完成；已读 origin/main=5a0fd2f46f37f4388d625298553a4aa42de612d3，根与本课题 README blob 核对无变。
