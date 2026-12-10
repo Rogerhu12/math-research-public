@@ -1,0 +1,101 @@
+name: Test the two closed meridians against the physical angular contours
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-angular-contours-of-the-original-closed-meridian-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48440777138
+          artifact-ids: '16351601424'
+          path: ${{ runner.temp }}/angular/response
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48399009251
+          artifact-ids: '16331642796,16334135492'
+          path: ${{ runner.temp }}/angular/projection
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          artifact-ids: '16225684784'
+          path: ${{ runner.temp }}/angular/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48344700133
+          artifact-ids: '16305902435'
+          path: ${{ runner.temp }}/angular/jets
+
+      - name: Measure common original forcing on all 64 paired angular directions
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/contours/physical"
+          mkdir -p "$RUNNER_TEMP/contours"
+          cp -a "$PHYS" "$src"
+          for f in 2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs 2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json; do cp "$PHYS/../$f" "$src/.."; done
+          test "$(git hash-object "$src/../2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs")" = 7f6bc48900087f2fd2fe174210849a15fe3d9ab9
+          test "$(git hash-object "$src/../2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json")" = b41f7a62f9d789ecb7581208cd2df6ce656cb2d3
+          test "$(git hash-object "$src/r633_original_angular_contour_moments.mjs")" = 75bcbef2aa54df159c4574710eeeecefb5865319
+          test "$(git hash-object "$src/r633_original_source_angular_contours.py")" = 091c8a05ac6ca022e68cb6c68c8f97ec08a48122
+          python -m py_compile "$src/r633_original_source_angular_contours.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/angular"
+          mkdir -p report
+          node "$src/r633_original_angular_contour_moments.mjs" | tee report/contour-moments.txt
+          python -u "$src/r633_original_source_angular_contours.py" . report
+          sha256sum report/*.json
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl report/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-angular-contours-of-the-closed-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/angular/report
+          if-no-files-found: warn
+          retention-days: 7

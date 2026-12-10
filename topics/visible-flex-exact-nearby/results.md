@@ -49,3 +49,5 @@ actualpull18:05:33.448415Z@d46c50a2d0a7c1efed2984ef79b4fc3fa38ec4b5（CAS后pure
 - **R633 已证明：[原闭C²两材料方向在全五边框后的可逆性](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)**。全4119元同场/25完整weak component/原两控制双gauge及真phase，两个比较权均给负行列式；原F/R坐标σmin>.00004411823764、逆<22667，det<−1.9329958132e−8。root有理独核变基与逆界；额外literal复核及实际原源正在同一只读workflow执行。此结果仍只是原355加两C²方向，完整61388与非线性闭合继续。
 
 - **R633 已证明：[同原Gauss源在两闭C²材料方向上的指定响应](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)**。run48440777138全逐literal/全五边框/真原源成功；|δξ|<2.916566e−8、总|ξ|<1.991521e−7，‖yFR‖<4.958640e−11。所加高场在实轴和.0009条带的八槽分别<.000103061/.000377991；.00114粗价仍未过。selected完整低lift、逐元64ratio及原61388/非线性全门继续。
+
+- **R633 已证明：同原355加两闭C²方向及五边框的完整提升**。run48444579303/art16352499823已成，两向lift<2923.694/1830.166，selected Hilbert逆<1.219307e11。指定源的held材料场及16ηκ产品<8.839206e−8，真实4119元八槽在宽.00114仍<.001277285801且超过目标。完整61388及新增低lift强恢复另付；[原证及逐元表](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)。

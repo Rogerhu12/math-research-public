@@ -42,3 +42,39 @@ The right side is separately convex. Exact rational tests at its four corners gi
 The [closed fields’ measured eight-jet norms](2026-12-09-e68bc6c3-R633-four-material-regions-with-shared-physical-turning-jets.md) now imply a high-field contribution below .000103061 on the real circle and .000377991 on the physical strip of width .0009. The direct norm product is .001296251 at .00114 and .001771571 at .0012. Comparing these upper bounds with the threshold .001 certifies it for the first two widths. The low lifted field, its strong recovery, the nonlinear remainder and the other finite matching directions require their own estimates.
 
 Run 48440777138, job 148791561465, checked out and pulled `a579d45c62c30684fb8908defe1529b0b460bcde` at 00:33:37.035195076 UTC on December 10. The root and topic README hashes were `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. The same job checked every supplied old angular literal on the 25 affected components, the original held-jet zeros and both five-port returns. The repeated meridian table has SHA-256 `5073829bfe3236f263090c04c3d4ef1bb5a0abb9200a2d9fc365c32c22141900`. The original-source JSON has SHA-256 `007744259fd608f1206ea794e70241265fad71715479a3a06173c33ceaa67e6e`. Artifact 16351601424 has ZIP SHA-256 `2cef1ef30b8343708c26c5e63d02038d035480b1cff626c1c97904ace0ad0347`. [Complete reader](r508_physical_material_integral/r633_original_source_on_closed_meridians.py) · [Run](https://github.com/Rogerhu12/math-research-public/actions/runs/48440777138)
+
+
+## Full response in the selected Hilbert product
+
+Use the same two closed fields with the five original borders. Write \(B_5\) for the full phase-bordered low meridian and \(F,C\) for its two columns and two rows. The high factor has the original Euclidean forward and reverse coordinates. The meridian factor carries the material \(H^1\) norm on all 355 cosine orders with continuous radial dependence, together with its original real coordinates.
+
+| Raw direction | Four-border normal lift | Four-border transposed lift | Five-border normal lift | Five-border transposed lift |
+|---|---:|---:|---:|---:|
+| \((33/64,1)\) | 575.956272 | 576.238191 | 991.482998 | 604.795752 |
+| \((1,-5/8)\) | 1512.934373 | 1513.122769 | 2501.385465 | 1581.402240 |
+
+Every entry is an upper bound. Each side includes the original weighted residual estimate, the two fitted zero-node corrections on cells 1216 and 3159, and its physical parameter or two-gauge observations. The compact elimination adds \(\phi/s_\xi\) or \(c/s_\xi\) with the corresponding forward or adjoint lift. Converting the two raw directions to the original unit inputs gives \(\|B_5^{-1}F\|<2923.694\) and \(\|CB_5^{-1}\|<1830.166\). In the full block inverse the term containing \(S_5^{-1}\) has two outer factors whose norms are bounded by \(\sqrt{1+\|B_5^{-1}F\|^2}\) and \(\sqrt{1+\|CB_5^{-1}\|^2}\). Adding the original \(B_5^{-1}\) term with the unrounded factors and \(\|S_5^{-1}\|<22667\) gives **\(\|J_{\rm selected}^{-1}\|<1.219307\,10^{11}\)**. Additional angular directions need their own inverse estimate.
+
+For the prescribed source, the normal field difference has gain \(<1744.397\). Add the held low solution and the change of pulse relative to that solution. With the actual two normal coordinate rows and both cap-mean corrections to the compact trial the results are
+\[
+ \|(h_{\rm held},16\delta\eta,\delta\kappa)\|<8.839206\,10^{-8},
+ \qquad |\delta\eta|<1.984722\,10^{-13},\qquad
+ |\delta\kappa|<3.753334\,10^{-14}.
+\]
+Here the scalar norm is material \(H^1\), including the two added fields.
+
+## Strong slots of the two added fields
+
+For each cell, strip and slot, read the respective bounds \(a_F,a_R\) of the two actual \(C^2\) fields. For real \(y_F,y_R\), the complex magnitude of their contribution is bounded by the support of the real rectangle with those half-widths. Keep its larger width literal, round the smaller/larger ratio upward to a multiple of \(1/64\), and maximize both signs with the same Schur source support as above. Taking the minimum with the separate coordinate and full Euclidean bounds gives these maxima over all 4119 cells and eight slots.
+
+| Physical \(\theta\)-width | Upper bound | Cell and slot |
+|---:|---:|---|
+| 0 | .000099634661 | 1216, \(H_{ss}\) |
+| .0009 | .000375479386 | 1765, \(H_{\theta\theta}\) |
+| .00114 | .001277285801 | 1753, \(H_{\theta\theta}\) |
+| .0012 | .001747358954 | 1748, \(H_{\theta\theta}\) |
+| .005 | \(1.327454\,10^9\) | 1956, \(H_{ss}\) |
+
+These estimates apply to \(y_FH_F+y_RH_R\). Its eight slots are below .001 at widths zero and .0009. At .00114 the angular Hessian upper bound exceeds the budget. The strong slots of the full new low response also require evaluation.
+
+[Run 48444579303](https://github.com/Rogerhu12/math-research-public/actions/runs/48444579303), job 148804776138, pulled at 00:59:59.175711568Z on December 10 at `80941733ff523fa43e9c317fe36ac008981f9e91`. It read rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Artifact 16352499823 has ZIP SHA-256 `96940fb6b4b625ef3833604c0dc0755cc91a029a7af73ccd415dc5690358e29b`. The lift JSON has SHA-256 `d0f5a3b9ded19166787f4f7441842910b81394f35183305bb1dd4a42220ccc08` and the strong-jet JSON `47ac8e198be5678cf9e699e18edda2da961be8b42cdec76e520e2c64c2c35deb`. Both use the prescribed-source hash above. The earlier archive-path reader stopped before the two calculations, on job 148802023851, after the actual pull at 00:54:18.878026050Z on commit `1a794af790a67396e55aefa9a0c26231ab27234a` with the same two rule blobs.
