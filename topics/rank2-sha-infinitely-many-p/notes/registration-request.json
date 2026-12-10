@@ -1,56 +1,39 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "55dae979cc4f7227c3dfbdd0578cf4b35676b420",
+  "reviewed_commit": "3201dc5f8e78eddddd09c7ceb64d9cf2cf540934",
   "supplements": [
     {
-      "number": 1590,
-      "source": "notes/2026-12-10-the-independent-period-translates-of-the-original-euler-primitive-and-its-exact-ordinary-residue-transform.md",
-      "source_blob": "dce35adfc3040db9abe5c9316b9de8caeefb2dae",
-      "result": "results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md",
-      "title": "Independent period translates and the actual residue transform",
-      "summary": "原积分的不同周期平移在亚纯标架线性独立。原普通一导的任意精度由真留数重构，首位只需2p−1阶。"
+      "number": 1593,
+      "source": "notes/2026-12-10-the-two-local-denominator-ideals-of-the-same-cyclic-primitive-on-one-ordinary-ray.md",
+      "source_blob": "60255b854c2d932129d2a87cd75c26113907d729",
+      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
+      "title": "The two local denominator ideals on a single ordinary ray",
+      "summary": "同一列反向代数除点值的零均值循环原函数，在连通素位总整，非分歧素位分母指数精确为(h−1−v_p(A))的正部，所有非p处分母固定。"
     },
     {
-      "number": 1590,
-      "source": "notes/2026-12-10-the-exact-algebraic-rank-of-the-primitive-connected-trace-values-and-the-one-missing-direction.md",
-      "source_blob": "ea780755a48665c15ea3948056cddbe87805177f",
-      "result": "results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md",
-      "title": "The exact primitive orbit rank for one bounded lift system",
-      "summary": "每层h≥4，一组小于p^(h+1)的整代表使本原及平凡投影的迹矩阵秩为(p−1)²p^(h−2)/6加通常主部有限指示量；双素数表另给代数数域秩。"
-    },
-    {
-      "number": 1592,
-      "source": "notes/2026-12-10-many-ordinary-study-primes-with-simultaneous-sublinear-usual-ranks-for-the-fixed-curves.md",
-      "source_blob": "f6aaafdec27939755a5cc315a7fce82a4492dad7",
-      "result": "results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md",
-      "title": "Simultaneous sublinear ranks for many study primes",
-      "summary": "固定j零有限族在同一批不少于X^(1−o(1))个普通研究素数上同时满足原次线性界，常数可任意接近e^(−γ)/2。"
+      "number": 1593,
+      "source": "notes/2026-12-10-every-sufficiently-deep-ordinary-tame-cylinder-of-the-original-section-is-a-unit.md",
+      "source_blob": "4e901b0156f727f35284528e3e162261a318614e",
+      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
+      "title": "Every sufficiently deep tame cylinder of the actual section",
+      "summary": "固定充分大普通p时，每个允许的tame投影在所有充分深的单位乘法筒都是单位。原截面及参考分别适用，不能自动传至卷积商或原矩。"
     },
     {
       "number": 1591,
-      "source": "notes/2026-12-10-two-bounded-cyclotomic-factors-and-the-heegner-logarithm-product-at-every-inert-study-prime.md",
-      "source_blob": "c538c07505ae9bf6e24742334b7543e20510d073",
+      "source": "notes/2026-12-10-independent-ordinary-heights-on-the-original-mordell-weil-plane-and-on-each-rank-one-heegner-packet.md",
+      "source_blob": "b5aca40df38bbfdc0d6c830bc0369287e6856b31",
       "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
-      "title": "Two bounded signed factors at every inert study prime",
-      "summary": "每个好惯性研究素数非平分量的两个真有界有符号组合给出Heegner对数平方乘积非零；平凡分量仍含原曲线零点。"
-    }
-  ],
-  "entries": [
-    {
-      "number": 1593,
-      "source": "notes/2026-12-10-the-exact-opposite-ray-fourier-transform-of-every-ordinary-cylinder-of-the-original-section.md",
-      "source_blob": "5be63fe3ba95c17f6a11133d23e6e98808ec1466",
-      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "The exact opposite-ray transform of all ordinary cylinders",
-      "summary": "原C,V各加法筒恰为反向单一射线的原截面代数值乘η^h/ā^h，所有复嵌入平方根界，研究位各层最多90个非单位。"
+      "title": "All ordinary height directions of the original plane and Heegner packets",
+      "summary": "每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。"
     },
     {
-      "number": 1594,
-      "source": "notes/2026-12-10-one-hasse-derivative-generates-every-ordinary-etale-division-layer-of-the-original-theta-section.md",
-      "source_blob": "76588036e84f737c4a049496eb9c0439093f57bd",
-      "result": "results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md",
-      "title": "Successive Hasse coordinates of the actual ordinary section",
-      "summary": "第p^(N−1)阶单个归一Hasse导数精确生成p^N阶非分离对偶的可分除点域，原截面芽模p超越，有限精度由真除法函数控制。"
+      "number": 1591,
+      "source": "notes/2026-12-10-integral-recovery-of-both-cyclotomic-signs-and-the-formal-reductions-of-the-fixed-heegner-points.md",
+      "source_blob": "46a479a342694509afaeb738794f2e4f82384345",
+      "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
+      "title": "Integral inversion for both signs and fixed Heegner reductions",
+      "summary": "惯性p用真有界组合同其反演整恢复两有符号芽；非平因子零点读数的赋值等于固定Heegner点归一化形式对数赋值的两倍。"
     }
-  ]
+  ],
+  "entries": []
 }
