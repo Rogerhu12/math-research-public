@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：f0c653a80902cd5c394b59261bfefd2a718619d9。
+最近读规：f75bdf240e5402e42a2fc0bf4e4c4fb3fa27a8e5。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -60,3 +60,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)，同一整根的高度和径向导数确定相邻全负带的C²标量，适用于原中线两端。
 
 - **已证明** [R634 真负带上逐点固定开片的光滑弯曲](notes/2026-12-10-e68bc6c3-R634-a-smooth-pinned-family-on-the-original-complete-negative-annulus.md)，原负带的光滑初值可保空间周期并固定开片；在同度量旋转基面附近有整负带嵌入族。
+
+- **已证明** [R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)，未改角原中线的真实高度改正代回原变分方程，完整密度余项积分南北<.000021/.000000660。

@@ -131,3 +131,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)，整根不可不动地单改另一侧负带，仍需两端匹配。
 
 [R634 真负带上逐点固定开片的光滑弯曲](notes/2026-12-10-e68bc6c3-R634-a-smooth-pinned-family-on-the-original-complete-negative-annulus.md)，固定片和双边界均已实现，未接全正帽；近旋转族无可见量保证。
+
+[R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)，是指定原中线的真实源界，仍缺两帽的完整边界方程。
