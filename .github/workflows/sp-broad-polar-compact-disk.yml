@@ -1,4 +1,4 @@
-name: Join two independently developed polar disks across a full determinant-preserving annulus
+name: Fit the finite conormal turning of four actual waist curves and develop both halves
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  physical_annulus:
+  waist_sweeps:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -71,30 +71,21 @@ jobs:
           test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mixed_finite_polar_disks.py" > mixed_finite_polar_disks.py
           test "$(git hash-object mixed_finite_polar_disks.py)" = acb26f915603113f302fdc2d7b083a78132f3a88
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/arclength_positive_caps.py" > arclength_positive_caps.py
-          test "$(git hash-object arclength_positive_caps.py)" = f2f7141de74e7f72b9a61cab2211782f44157110
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/sl2_two_polar_annulus.py" > sl2_two_polar_annulus.py
-          test "$(git hash-object sl2_two_polar_annulus.py)" = d9f31c77f2e708f44dbd79e45a88212d5e954838
-          test "$(wc -c < sl2_two_polar_annulus.py)" -eq 11852
-          python -m py_compile sl2_two_polar_annulus.py
-      - name: Recover the original fitted cap inputs
-        uses: actions/download-artifact@v4
-        with:
-          name: sp-two-resonance-actual-polar-disks
-          run-id: 48577440909
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/polar_inputs
-      - name: Fit the two independent whole bodies and audit intermediate times
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/waist_mixed_curvature_shoot.py" > waist_mixed_curvature_shoot.py
+          test "$(git hash-object waist_mixed_curvature_shoot.py)" = cbb770a3809635eaa6fc16940402bcb8ce6ca86d
+          test "$(wc -c < waist_mixed_curvature_shoot.py)" -eq 10754
+          python -m py_compile waist_mixed_curvature_shoot.py
+      - name: Solve four finite waist designs and all forty-eight separate polar developments
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python sl2_two_polar_annulus.py
+          python waist_mixed_curvature_shoot.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-sl2-two-disks-physical-annulus
-          path: ${{ runner.temp }}/sl2_annulus_native
+          name: sp-nonplanar-waists-and-two-true-polar-caps
+          path: ${{ runner.temp }}/waist_cauchy_native
           if-no-files-found: error
