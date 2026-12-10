@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：974e67fb1099ffe7223e05b4b656fa2f0218a025
+最近读过的提交：510bd6161a5e38bbe175b53be529ec8111fb28bd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1603、R1606–07。普通原一导等价检验包括原固定权二 Serre–Tate 微分的对数矩、反向单射线的对数和加无穷尾、固定有理 theta 芽的中环常数。有限对数项的超越性及非平角的非零不控制完整抵消。其他未付原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 新增数学结论
-
-### R1604：Both exchanged local lines and alternating class group positions
-
-同一原类群的奇数位给高权趋近的整个有限群，偶数位给另线的有限商；交替和是普通点的局部指数。[完整证明](results/R1604-both-exchanged-local-lines-and-alternating-class-group-positions.md)。
 
 ### R1603补证：The original doubling changes of center
 
@@ -116,3 +112,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1611：Unweighted algebraic traces of the actual neighbors
 
 首圈邻点的无权代数迹在普通处用负p次幂、惯性处用正p次幂；每一位真实点指数都可用次数线性增长的多项式读取。[完整证明](results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md)。
+
+### R1611补证：A uniform bound on the digits needed from the single elliptic polynomial
+
+仅目标点的无标号多项式模p^8或p^9即可检验局部指数是否为一，全部精度以固定额外七或八位恢复。[完整证明](results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md)。
