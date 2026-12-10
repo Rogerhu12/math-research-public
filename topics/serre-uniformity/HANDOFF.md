@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a9a955b5c1ed04fe7b93a5bd144d0c297c75fad2。
+最近读过 README 的提交：06bee24ed86c201a114e3a7c7eb8cf9894e0a1bb。
 
 ## 近期已证明
+
+- **R2119-a-fricke-trace-at-108-for-both-signs-of-the-original-prime-discriminant**（已证明）：[完整证明](results/R2119-a-fricke-trace-at-108-for-both-signs-of-the-original-prime-discriminant.md)。B 为 y²=x³+4。所有 p>37、p≡2 mod 3 都有 B^(p*) 解析秩恰一。实际旋转域 M 的 [zb]=2 因而有 X≪εp^{15/8+ε}log(2p(1+h(J)))，大整点全排，含二标域 M 的两个附加角。
 
 - **R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module**（已证明）：[完整证明](results/R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module.md)。实际 K=M，q≥5 无正奇阶 1728 接触。任意已达 m=pʰ 都有 m²≤128∏(q+1)，积只遍历 3∤v_qJ 的 q≥5，各用一次。各原深度积 P 同时满足 P^{2/3}≤128∏(q+1)，同三次伴侣可取 P²。含任意分母。
 
@@ -24,10 +26,8 @@
 
 - **R2119-every-principal-series-lift-of-a-nonselfdual-residual-cusp-character-on-the-original-three-pairings**（已证明）：[完整证明](results/R2119-every-principal-series-lift-of-a-nonselfdual-residual-cusp-character-on-the-original-three-pairings.md)。任意实际 K、非整 J、n=pʰ：每个模三非自逆尖角色的全部 3^{v₃(p−1)} 个主系列提升，各有一个真实正秩新形式 f，层恰 9p^{2a}，a 为该角色导子指数。其原三标 Rankin 中心值消失；J 在 Q₃ 是立方时至少二阶。仅四阶剩余有 CM 可能。
 
-- **R2119-fixed-heegner-curves-and-two-fixed-selmer-structures-for-every-original-eisenstein-cube-class**（已证明）：[完整证明](results/R2119-fixed-heegner-curves-and-two-fixed-selmer-structures-for-every-original-eisenstein-cube-class.md)。实际 K=M，任一固定 [zb]=x 的第五靶若解析秩一则 X≪ₓ,εp^{15/8+ε}log(2p(1+H))，故大整点必中心值与导数同零。二进好时两套固定 Selmer 结构和一个 Frobenius 行给精确二下降，含整点排除 [12]；[2] 则会迫使每个好 λ≥5 的 Sha 有可除余秩至少二。
-
 ## 当前缺口和工作文件
 
-用 X₀(108) 的 Fricke 不动点处理实际第五靶 [zb]=2 的导数，再检验任意变动三次类。
+比较三条实际二扭的同源下降与原三支撑界，寻找对任意变化的原三次类仍有效的论证。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
