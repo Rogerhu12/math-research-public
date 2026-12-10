@@ -1,0 +1,272 @@
+name: Measure both remaining northern radial dipoles
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-two-north-radial-observations.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}${RULE_HALF:+.$RULE_HALF}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}${RULE_HALF:+.$RULE_HALF}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  VERIFY_SCIENCE: |
+    set -euo pipefail
+    mkdir -p "$RUNNER_TEMP/science"
+    while read -r sha n; do
+      test "$(git hash-object "$PHYS/$n")" = "$sha"
+      cp "$PHYS/$n" "$RUNNER_TEMP/science/$n"
+    done <<'PINS'
+    2836334b638b8b1f127d444191107614d661ce81 material_terminal_all_radial_recovery.py
+    5112a18c30cfc272e68ad9c9f2ccb132dd09cd8b material_terminal_centered_scalar.py
+    d9166743a82fb24ba6fbbcb534c136121d0181ca material_terminal_complete_angular_sweep.py
+    fca5d07df8a6b778405e3afef10bf7bdb12335bc material_terminal_complete_dilation.py
+    bb87de8647bdf6e10e4dc6ef4e20fe806d6dc42c material_terminal_complete_element_observations.py
+    da228f02d993403c215cf056d8a242673f07b1cf material_terminal_critical_radial_flux.py
+    dc5716643dd4ced870c003d4b7b8b7e911e8db2f material_terminal_design.py
+    68f45f9bc5c09210dfb8d04c5aedcae1531a40c8 material_terminal_dyadic_blocks.py
+    9294e16e4fd467685041240e4bc79369bbc1d4fc material_terminal_envelope_inertia.py
+    7839ef79b944fb997abeee04131d7b2053c790c1 material_terminal_form_change.py
+    1a2e73737e8e80dc8efbaf8739199080d348713a material_terminal_full.py
+    be35538d5df46cc14ceb3e780df6f8242880abff material_terminal_joint_radial_border.py
+    2726127712dd1c5dcdf5a3e865b4b3aaed13e3af material_terminal_lift_residual.py
+    ea1deb1586b24dfd19626b03fb5be68013f3e35b material_terminal_load_budget.py
+    de8976f43aaf55c5580838669b9f8512a013432b material_terminal_matched_endpoint.py
+    52f3e3e889a3e1bc67c1783d76e9d3a4fa034b30 material_terminal_matched_segment.py
+    749521ecdc544b9fb434a70b53eb2d740ca44911 material_terminal_matched_source_merge.py
+    ebf14ea8e2e48d16e0d827a92a393bd8fca30a88 material_terminal_merge_backward.py
+    de852eea7fe6730356d4e0c68b87a2feff682e8d material_terminal_moments.py
+    ee3e75da0d372e2c26dd59bed1fffc6b578c061d material_terminal_p.py
+    182c47afa862409881b549dbda42bfbdde4377d9 material_terminal_panel_grid.py
+    ee759e37484250725fc98fb3f09be51e64e56af1 material_terminal_radial_complement.py
+    ebdb16988b2957ebab1c605a33b3832a35d0c4d4 material_terminal_segment_backward.py
+    9fe824d09532058e96dcf95a254e1b48713f93af material_terminal_selected_interface_gram.py
+    81efbf67356eab1bf6fb06b3f671b8b619f60d0f material_terminal_selected_segment_exteriors.py
+    00dfe8542c9801cd6f0b775611380b432db44ec7 material_terminal_signed_subspace.py
+    7c38c576d8d973dc72eec2783287661d781bee0d material_terminal_small_interiors.py
+    de80af73cf82c370332b997f8202ff843b918cbd material_terminal_wave_energy.py
+    47b791f39d0330fb21dec4616d222f3241dc5cdc r508_material_scalar.py
+    86e187b0b8e8927456aad890191a6957d1dea7cd r607_south_physical_dtn.py
+    8f1b9ac634d43ee78a0d10126b3c29b69efafea7 r623_joint_material_reaction.py
+    3aac8ee528d8310af8f3740701d851460bd0ba10 r623_parameter_and_field_skew.py
+    95445428c51f40492944df18de1203d1d7e46221 r633-first-twenty-seven-material-observations.json
+    71e4b1efcad1fe6131d437e4fd664fe412817d47 r633_actual_two_regular_cap_responses.py
+    63cf98a8f47a304d923922b4bdcda3b62604e7c3 r633_annular_source_sections.py
+    1b50c906c7c34e43c11dbdb208b1448d4328077d r633_closed_active_diagnostic.py
+    fa27ed21ea92d70e0f655978f7f8fe8eb7a4fd6b r633_complete_annular_heights.py
+    49aec42b1513a60e04420703cb61ad8d7457591f r633_const_dirichlet.py
+    4972ae13af7c6d09bea5c5b6129f960666063ac0 r633_critical_six_radial_moments.py
+    921d85b0ffa703ed79f2938990de76aac301073c r633_exterior_comparison.py
+    c6787f487a6b6689ff2bd5f99d2c1c5e2a3051b1 r633_extreme_plateau_jet_recovery.py
+    af7c7248efec241ab86e9c883312e46fd9067e99 r633_full_critical_source.py
+    a9187d55856a50fe84ca3cb19c7cd3b4ec22449a r633_height_kernel_observations.py
+    cca79c13031dd814c46f2a4dc21a5038d299c35d r633_matched_plateau_components.py
+    b0814492ed24262d1d9da7f2da67d5c7d41c0624 r633_material_radial_source_observations.py
+    da8727b8034ac09e2c04a5bf468dbf829864c039 r633_original_closed_low_flux_profile.py
+    78770e4d792a59fe3743bc1f65725398127e72f1 r633_original_material_moment_data.py
+    091c8a05ac6ca022e68cb6c68c8f97ec08a48122 r633_original_source_angular_contours.py
+    5aa1efa85c5c3ddac4feecb9371aa6f6c7c0ee86 r633_original_source_on_closed_meridians.py
+    9c618dd6099a99159d7a964d49754cfee103d8c4 r633_outer_source_response_prices.py
+    e5806a746c31cd81ca47b64cd554a847d69d29ac r633_pointwise_complete_jet_prices.py
+    8730a06f1a9015feee2fbb27af76f02d59c11bae r633_polar_collar_covariances.py
+    90dcbce6bda85954f75e7f13ebfb51d0ebca7cca r633_positive_kernel_radial_moments.py
+    804b54913a07efb5620cf3b94ae7052b2a369689 r633_projected_primitive_cells.py
+    e9d155c6bc016dbaf47bffd527e0d7498a6a681b r633_radial_primitive_bernstein.py
+    47b8fd95a660c5c3bb90204d87cdd2062b000ff5 r633_real_point_radial_observations.py
+    70b2cf435676f6260900b99fbf87676067c589ce r633_saved_height_covariances.py
+    d28348bc673130059193079861fe74ed06615ee3 r633_wiener_radial_products.py
+    4c796ff16cce61491811191e1ab68c9fa476155d r633_north_two_radial_observations.py
+    PINS
+
+jobs:
+  face:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - side: -1
+            graph: '16224638714'
+            graphSHA: '1e32305ecb3fe295fc1dcd99d9513f8efc6910695fed213cb16ac3dbd5ee1bf9'
+            exterior: '16224843270'
+            exteriorSHA: 'e7bc00f20a6cb1d9331f2280657b12be9b0eef1dd04036e2e7dc67d73f188588'
+          - side: 1
+            graph: '16227643674'
+            graphSHA: '806df6938088aef887ff17950f7b953f17f6d882c3e584f0b374363bf17c291a'
+            exterior: '16228697594'
+            exteriorSHA: '27e1aa61f8240fc03f9b444d2c18fd7b998165903a783dce877b3f13d7c1123d'
+    env:
+      RULE_SIDE: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Assemble six radial measurements against the original two faces
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GRAPH: ${{ matrix.graph }}
+          GRAPH_SHA: ${{ matrix.graphSHA }}
+          EXT: ${{ matrix.exterior }}
+          EXT_SHA: ${{ matrix.exteriorSHA }}
+        run: |
+          set -euo pipefail
+          bash -euo pipefail -c "$VERIFY_SCIENCE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          mkdir -p "$RUNNER_TEMP/bank-source" "$RUNNER_TEMP/work/faces" "$RUNNER_TEMP/work/old"
+          while read -r sha name; do
+            test "$(git hash-object "$PHYS/../$name")" = "$sha"
+            cp "$PHYS/../$name" "$RUNNER_TEMP/bank-source/"
+          done <<'BANKS'
+          7f6bc48900087f2fd2fe174210849a15fe3d9ab9 2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+          b26531692607236a487af00c8df8553f5d5b4a28 2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+          98a32d31ce81a3b13dcc56ca8b4f22cb11bbc71f 2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+          0024b48d12a60b5e0d7d0a31fd276bf3d548a505 2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+          95599e7f0cc81db4dc9f5e653927a86b0385cca5 2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+          BANKS
+          cd "$RUNNER_TEMP/work"
+          fetch() {
+            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$1/zip" > "$1.zip"
+            echo "$2  $1.zip" | sha256sum -c -
+          }
+          fetch 16222497343 3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183
+          unzip -qo 16222497343.zip -d retained
+          fetch "$EXT" "$EXT_SHA"
+          fetch "$GRAPH" "$GRAPH_SHA"
+          for i in 4116 4117; do
+            unzip -qo "$EXT.zip" "exterior-$RULE_SIDE-$i.npz" -d faces
+            unzip -qo "$GRAPH.zip" "graph-$RULE_SIDE-$i.npz" -d old
+          done
+          unzip -qo "$EXT.zip" 'physical-exteriors-*.json' -d faces
+          rm ./*.zip
+          python - "$RULE_SIDE" <<'PY'
+          import hashlib,pathlib,sys,zipfile
+          inputs=[('common','.','e7195c1bdcbad3e6a31985df9e37b82d22606c82ba2b135fa2201aac4e08b9d7'),
+                  ('features','features','a5050c589c5035ad2278057eac4135d3d8ad91a107a6a2db70308d5d45e0d67d')]
+          if sys.argv[1]=='-1':
+              inputs += [('lower','.','258b9de8875c7c83c3b1d97bb4199789ab5d7a0d27da57b73ce0decfe24d3bb2'),
+                         ('radial','matched-radial','0200d56c598f3194d02e1eb3362dc9df3a4149c8f4da8dd754022635eafefb73')]
+          for name,dest,sha in inputs:
+              p=pathlib.Path('retained')/(name+'.zip')
+              with p.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==sha
+              with zipfile.ZipFile(p) as z:z.extractall(dest)
+          PY
+          if test "$RULE_SIDE" = -1; then
+            node "$RUNNER_TEMP/bank-source/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" features/new.ndjson posterior.ndjson
+            tar xf lower.tar trace interior
+          else
+            cp features/new.ndjson posterior.ndjson
+          fi
+          tar xf common.tar
+          python -u "$RUNNER_TEMP/science/r633_north_two_radial_observations.py" face . report --side "$RULE_SIDE"
+          cp "$RUNNER_TEMP/bk-rules/"*.rules.jsonl report/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-north-radial-ports-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/work/report
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: face
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: two-north-radial-ports-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/paired
+      - uses: actions/download-artifact@v4
+        with:
+          name: four-input-sections-12-48490772209
+          run-id: 48490772209
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/source-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-physical-annular-prices-48490772209
+          run-id: 48490772209
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/original
+      - name: Read both signed material sources through the complete exterior Dirichlet operator
+        run: |
+          set -euo pipefail
+          bash -euo pipefail -c "$VERIFY_SCIENCE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          python - <<'PYINPUTS'
+          import hashlib,json,pathlib,shutil
+          src=pathlib.Path('source-inputs/51')
+          for k,sha in json.loads((src/'section-hashes.json').read_bytes()).items():
+              with (src/k).open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==sha
+          for entry in src.iterdir():
+              if entry.is_dir():shutil.copytree(entry,pathlib.Path('paired')/entry.name)
+          PYINPUTS
+          python -u science/r633_north_two_radial_observations.py join paired report --original original/all-real-material-slots.json
+          cp paired/six-full-material-observations-*.npz paired/thirteen-real-point-prices-*.npz report/
+          cat bk-rules/*.rules.jsonl paired/*/*.rules.jsonl > report/actual-pulls.jsonl
+          test "$(wc -l < report/actual-pulls.jsonl)" = 3
+          jq -se 'length==3 and (map(.side)|sort)==["-1","1","joint"] and all(.[];.rootReadme=="b9484a599d60e395cafa7258690df32bca330fc2" and .topicReadme=="7e2b93d66ee7dc61b0962cd6f2545dceb01daf12")' report/actual-pulls.jsonl
+          cat report/actual-pulls.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-north-physical-source-results-${{ github.run_id }}
+          path: ${{ runner.temp }}/report
+          if-no-files-found: error
+          retention-days: 7

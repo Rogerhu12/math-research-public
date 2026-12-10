@@ -102,3 +102,11 @@
 - 2026-12-10 07:34–07:38 UTC；host再次502，原生发布构造尚未执行；已保完整plan/每源hash，接口恢复后接fresh main续交。五件joint源/正文/WF已独读，44范围对原表1480目标逐项核无漏重；此不冒作原生pull。
 
 - 2026-12-10 07:40:55 UTC；接口逐fresh HEAD@011edbd1dd45228c0b903e5ad701b2a683d967c6核根b9484a599d60e395cafa7258690df32bca330fc2/整题d33a4babf8855c833000d657e02379010c695947，题规7e2b93d66ee7dc61b0962cd6f2545dceb01daf12保持。保完整同题内容接最新main，接口核不计实际pull；最近root实际成功仍07:30:01，恢复即续。
+
+- 2026-12-10 07:45 UTC；host恢复后逐六个保留工作文件核与原HEAD一致，再重建丢失的/tmp index和sparse，tracked clean；原生pull按实记。root核原完整两个north观察算子及新4518B reader、15897B WF，既有源固定b0814492ed24262d1d9da7f2da67d5c7d41c0624/47b8fd95a660c5c3bb90204d87cdd2062b000ff5，WADA/RR旧固定说明d0ea536f5d0ab037425e262e5016df0be455042f/32398666ece7151993d60ce101dfac578f753701。
+
+- 2026-12-10T07:47:02.938317+00:00；原生blob:none sparse实际pull --rebase @64a2148c2d16646457da578099e7451e86408696；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T07:48:05.955604+00:00；原生blob:none sparse实际pull --rebase @917a2735855da4cce608a8023585ca73b36865c9；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T07:48:59.596781+00:00；原生blob:none sparse实际pull --rebase @15e071a73ab6aa85dcd4a4da900a1ff27db9ae13；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。

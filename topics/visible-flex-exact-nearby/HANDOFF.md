@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T07:30:01.400534+00:00。未完成，继续闭题。**
-[截至b5090a的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/b5090ade2c499078090928c6126c99bf7c880ac6/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T07:48:59.596781+00:00。未完成，继续闭题。**
+[截至723863的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/723863e6be3fa696b0cf8f8b2f9faf48eee5efa2/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T07:30:01.400534+00:00@afb9cb8d1e222b82df2d5041fafb6c78a063d4b7**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T07:48:59.596781+00:00@15e071a73ab6aa85dcd4a4da900a1ff27db9ae13**，两规diff空；下次实际pull不迟于一小时。
 06:17–06:38 host502/REST403；恢复后每次nonff即pull/rebase，06:46 host再离线。三次成功实际pull见台账，ENOSPC中断的失败不冒作pull；已保全本地提交，接口核fresh两规/整题后补交。共享空间与/tmp反复失效已改为稳定极小sparse工作树；所有科学源、输出与原输入哈希固定，恢复原输入不重原PDE。整题按完整不可变tree与每次精确delta计数，不遗漏sparse外数据。
 
 ## 固定对象和四个真正缺口
@@ -40,7 +40,7 @@
 [17真紧支元](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)3142..3158全部八槽<.001、max<.000893799465@3147，ξ三导/held/原参数/gauge/phase齐全。完整6035B JSON f7333117…89c6已存；独立CI48493032754成功，38槽仅1 ULP差(max1.085e−19)，所有metric检查相同，不能称逐字复现。
 **全4119实际合账root已读核**：[覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)、[54次真pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)。原2620，合17为2637/4119，余1482；Hss1481/Hst2槽未过，最坏.004130135267@1229/.001572806511@4116。52连续分片无漏/重，19pilot实重测、8冻结票全核；完整1114153B表SHA e30b78e7…bbcf与所有余区间保留，待同题压缩归档。54实际pull从06:51:45到06:59:46、两规均同；三外端CI48490772159成功。这里只是指定响应的全域价格，uniform强球和全逆仍缺。
 
-[真实有号径向乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)新PAP逆见证同时保2E·Hst、D·Htt及P(JF)，按同物理角的β评价行+L²余行合价，11×header/原每元差/真cubic半片/残差/8192连续补偿全付。1229/1498八槽同过，Hss<.000909747872/.000616582964；[完整pilot](notes/r508_physical_material_integral/r633-joint-physical-pilots.json)保两分支及全输入。44片只读原档精确覆盖1480候选，尚余1478待实测，4116/4117另证；不能把pilot算全扫/全源球或完整逆。
+[真实有号径向乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)新PAP逆见证同时保2E·Hst、D·Htt及P(JF)，按同物理角的β评价行+L²余行合价，11×header/原每元差/真cubic半片/残差/8192连续补偿全付。1229/1498八槽同过，Hss<.000909747872/.000616582964；[完整pilot](notes/r508_physical_material_integral/r633-joint-physical-pilots.json)保两分支及全输入。CI48497757492已启，44片精确覆盖1480候选，尚余1478待实测。[北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)将4116/4117两原面插±EPS及5泡，与7高度同入13真行；全两参数/双gauge/phase与原R628加回照旧。两组均须实数，非全源球或全逆。
 
 ## 同零族与几何
 
@@ -48,4 +48,3 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、真握diam>4
 
 
 
-API rule/tree check 2026-12-10 07:40:55 UTC @011edbd1dd45228c0b903e5ad701b2a683d967c6; not a native pull.
