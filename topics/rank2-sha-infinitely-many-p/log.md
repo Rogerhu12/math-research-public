@@ -43,3 +43,5 @@
 2026-12-10 03:14:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569。原degree90截面的三枚真实二挠translate满足全section恒等Σ_eU_e=−3²³U，故全部六fold权仍读同一原端点。两真实旧标记的所有Frobenius幂leading常数由log35/log3确定；标记处normalized log的四阶系数−315给真单位余项，但完整投影把它送回原z⁶项35，不能以单jet代高极留数非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 03:14:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 03:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570。全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。由稀疏 Git 工作流登记完整源稿。
