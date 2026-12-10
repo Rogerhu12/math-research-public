@@ -1,4 +1,4 @@
-name: Fit actual spatial latitude speeds and curvature on the closed spindle shoulders
+name: Fit the full annular capacitary chart and true normal deformation of two spindle shoulders
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -53,6 +53,7 @@ jobs:
           git show "$c:$t/r1549/spindle_low_p.py" > "$data/directions-source.py"
           git show "$GITHUB_SHA:$t/sp-hodge/normal_speed_spatial_latitudes.py" > "$data/normal_speed_spatial_latitudes.py"
           git show "$GITHUB_SHA:$t/sp-hodge/r1559-hodge-source.json" > "$data/r1559-source.json"
+          git show "$GITHUB_SHA:$t/sp-hodge/capacity_chart_and_normal_shape.py" > "$data/capacity_chart_and_normal_shape.py"
           cd "$data"
           python - <<'PY'
           import ast, hashlib, json
@@ -61,7 +62,8 @@ jobs:
                           ('stepjet-source.py','34201045d1e29108cc35b75de8cc06a8dbfc6589'),
                           ('directions-source.py','d1eff7372cbbd1142d84637f2d10e9c8303891df'),
                           ('r1559-source.json','fa551fe316af0c35f2841cbc0d1f06f2deab8030'),
-                          ('normal_speed_spatial_latitudes.py','85613207b3295bd297ef24d681fbcc71d893e832')]:
+                          ('normal_speed_spatial_latitudes.py','85613207b3295bd297ef24d681fbcc71d893e832'),
+                          ('capacity_chart_and_normal_shape.py','331cca8ad235429e990d5f7ca1da04eb656e03d5')]:
               raw=Path(file).read_bytes()
               assert len(raw)<100000 and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha,(file,sha)
           def extract(text,names):
@@ -78,8 +80,8 @@ jobs:
           echo 'b767b7523454f418a4c5daf01967e88543e8a36b4edc405c2323b5b8a48d4a9f  original.zip' | sha256sum -c -
           unzip -qo original.zip -d prior
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile normal_speed_spatial_latitudes.py closed_geometry.py coaxial_real_shoulder.py
-      - name: Evaluate the four actual shoulders with two nonlinear position bases each
+          python -m py_compile capacity_chart_and_normal_shape.py normal_speed_spatial_latitudes.py closed_geometry.py coaxial_real_shoulder.py
+      - name: Solve two harmonic annuli and two coupled physical normal responses
         env:
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
@@ -87,11 +89,11 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-latitudes"
-          python normal_speed_spatial_latitudes.py
+          python capacity_chart_and_normal_shape.py
       - name: Retain all model parameters and all scalar returns
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-actual-spatial-latitudes
-          path: ${{ runner.temp }}/sp-latitudes/ring_native
+          name: sp-capacity-chart-normal-shape
+          path: ${{ runner.temp }}/sp-latitudes/harmonic_native
           if-no-files-found: error
