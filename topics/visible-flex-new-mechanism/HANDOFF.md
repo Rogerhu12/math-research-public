@@ -25,7 +25,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [全材图/能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：原12+18+13步 **82e97f10/art16362532317** 同2e7像，密独Gram.209640924。48467948013/art16365061617三网真能至[.9567501,1.0453324]、1180形导FD6.40e−10。**39149a16/48475047335/art16371010943** 8真物步返 **defda36f**：独Gram.20680110、能[.96094815,1.04077128]、451567足焦.99494832、D2.85629025；新eb9ebecc从defda恢复6952/127足先修焦，再6步整谱/能；终物D限放到3.05，初D0≤2.86另须严付，不重复8步。
 
-均H初径2.91231仍无2.86预算。**fb2108c7/48471902258** 先真实二喷/角精化，再压高参照；整正负经线reach恒等式已证。[真极点及第四材图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：bd12cb09/48476015896真c*>429.0910074746403，均值极点C²成立。65cbc1ed/48477757372/art16369367790的 **bdb9608f** 在82e97后接固定η=.025 Cartesian图，||Dφ−I||<.019966718、实际极点谱误<1.948e−17；58975点全峰.209423094不变、近极环降2.181e−5，原密峰仍保。物像/能恒同；新物须重价其极jet。完整g闭族/冻结精化/整径管仍欠。
+均H初径2.91231仍无2.86预算。**fb2108c7/48471902258** 先真实二喷/角精化，再压高参照；整正负经线reach恒等式已证。[真极点及第四材图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：bd12cb09/48476015896真c*>429.0910074746403，均值极点C²成立。65cbc1ed/48477757372/art16369367790的 **bdb9608f** 在82e97后接固定η=.025 Cartesian图，||Dφ−I||<.019966718、实际极点谱误<1.948e−17；58975点全峰.209423094不变、近极环降2.181e−5，原密峰仍保。物像/能恒同；新物须重价其极jet。完整g闭族/冻结精化/整径管仍欠。另25eef1c1逐604真实六喷Bernstein封硬区/柱新几何；理想GC管不迁。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

@@ -108,3 +108,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 2026-12-10 05:52 UTC / root：48482180353/02254de0真实pull--rebase保682 JSON全token，题198933564B净省987792B。新6fe4f308从同0a95精确补K48/97模，六真径g列和双方程库入新完整修正；不重旧阈值、不称改g为冻结精化。
 
 - 2026-12-10 05:59 UTC / root：新eb9ebecc接defda36f全部6952/127足及旧候选峰，先实修焦，再更密双材网/真非局部能6新步；仅放终物D到3.05，初D0≤2.86未转移未放松。每条真新场重验能导、全几何。
+
+### 2026-12-10 06:15 UTC — 字面604完整几何
+
+新增同一604位置的六喷Bernstein全胞核；只封硬肩/反射/柱，区别理想GC旧管，不重已付三Gram。源25eef1c1，外帽与固定g闭族未付。
