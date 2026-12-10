@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
+
 - [圆帽真边形导与分离两弧控制](results/R940-exterior-metric-controls-prescribe-the-full-linear-Hopf-trace-on-a-round-cap-and-separated-characteristics-admit-a-two-arc-right-inverse.md)。外部正曲率度量改动使保留盘固定，任解析二次边差有全纯三次原函数；此处另给分离入射弧的严格右逆和实际混合肩待验条件。
 
 **课题进行中，未完成。** 验收见[README](README.md)，剩余条件见[GAPS](GAPS.md)和[HANDOFF](HANDOFF.md)。所有结论保持原物、原度量与其证明范围。
