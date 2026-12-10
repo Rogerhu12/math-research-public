@@ -23,3 +23,9 @@
 实际同步：2026-12-10 06:52:52 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17e99a183cee6fabb0cf6bfb7475961419fca483**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 06:52:55 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **72ef93e51715e09dd9629b5081a1eeaee24e8692**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1576补证：A logarithmic saving in the total height of the unmodified original product
+
+原中央toric functional为零在两个真实old坐标各自删除χ=χ^c角色；完整signed split-divisor和的有限角色majorant两槽均值指数≤2/3。Henriot判别式一致上界且研究p的primitive项精确为零，给原未改Ω_N的全部地方总height≪|V_N|(log 2N)^(1/3)。保全部外素，仍有N²量级未压过坏研究位整除。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
+
+实际同步：2026-12-10 06:53:03 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **29ae18584e23da006dc56cccd4ab23b73d4414aa**；相对前次已读提交，根 README 与本课题 README diff 均为空。
