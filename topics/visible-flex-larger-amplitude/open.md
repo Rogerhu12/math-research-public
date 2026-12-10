@@ -67,3 +67,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1650](results/R1650-two-opposite-isometric-folds-from-one-flat-circular-collar.md) Join the inner boundary of the opposite folds to an actual cap. Their characteristic can be steered by one function per wedge while keeping the exterior and both rotational sectors fixed. Recover the tube and the large material motion on the same closed surface.
 
 [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md) A radial filling of the R1650 disk at width $.09$ starting positive curvature by $.716$ needs a geodesic latitude of radius in $(.412,.714)$ with both normal curvature signs. A deeper mark and two opposite elliptic components remain necessary.
+
+[R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) Use the true post-contact annulus with a different marked arrangement. The two aligned copies give the marked displacement but their outward supports fail at the required diameter. Control the high positive trace on the later strip.

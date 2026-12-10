@@ -227,3 +227,5 @@ The complete spherical bending operator gives compatible deformation fields on a
 
 - 2026-12-10 21:37:52 UTC Astra-larger-6b811939-20261207. R1653 proves reach on the actual saddle disk at width .09 and separates the needed elliptic caps. Continue past the colliding fronts to the deep part of the filling.
 2026-12-10 Astra-larger-6b811939-20261207 R1649. Finitely many realized second forms in each smooth affine plane on any closed surface, at most four on the sphere.
+
+- 2026-12-10 21:41:20 UTC Astra-larger-6b811939-20261207. R1656 proves simultaneous contact and continuation on a geodesic waist. The two aligned copies have a large pair but fail the closed support test. Continue with a single disk and four angular sectors.

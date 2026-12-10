@@ -123,3 +123,5 @@
 - [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md) proves reach at least $.52$ for the whole R1650 disk at width $.09$. A thick completion with $D_0<4.15$ needs two opposite elliptic components. In a radial filling the first positive curvature lies beyond $.502$ and the marked witness must lie beyond $.716$.
 
 - [R1649](results/R1649-finiteness-in-every-affine-plane-of-second-forms-on-any-closed-surface.md) proves finiteness of the realized smooth second forms of any given closed metric in an arbitrary affine plane, at most four on the sphere. At spatial $C^2$ it proves boundedness in any finite dimensional linear space. Higher dimensional paths remain open.
+
+- [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) continues opposite isometric fans through simultaneous contact at a geodesic waist. Two such annuli with one fixed exterior give a connected two-boundary movie with $D_0\le2.92$, marked motion $>.604$ and positive image change. The aligned closed completion fails the diameter and reach test. Retain the individual post-contact annulus.

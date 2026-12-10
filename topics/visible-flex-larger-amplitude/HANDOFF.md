@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 31a960363b0ba1aa0fb9642aa4446cd9e6d31352
+Latest README comparison: 01548abd1573b8ad570f8b169949e93378d735fc
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -39,3 +39,5 @@ R1638's modified bent plate has $D_0<9.95$, reach $\ge.999$, six-label motion $>
 [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md) proves reach at least $.52$ for the whole R1650 disk at width $.09$. A thick completion with $D_0<4.15$ needs two opposite elliptic components. In a radial filling the first positive curvature lies beyond $.502$ and the marked witness must lie beyond $.716$.
 
 [R1649](results/R1649-finiteness-in-every-affine-plane-of-second-forms-on-any-closed-surface.md) proves finiteness of the realized smooth second forms of any given closed metric in an arbitrary affine plane, at most four on the sphere. At spatial $C^2$ it proves boundedness in any finite dimensional linear space. Higher dimensional paths remain open.
+
+[R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) continues opposite isometric fans through simultaneous contact at a geodesic waist. Two such annuli with one fixed exterior give a connected two-boundary movie with $D_0\le2.92$, marked motion $>.604$ and positive image change. The aligned closed completion fails the diameter and reach test. Retain the individual post-contact annulus.
