@@ -1,0 +1,8 @@
+{
+  "source_commit": "b69c81b630c2c80cd069b523a786b095934a4fdc",
+  "retained_current_manifest": "results/runs/48580125316/extension-1-compare-H060-8192-geometry-on-all-48-phase-arguments/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2424,
+  "tracked_directory_before_bytes": 198611477,
+  "registry_sha256": "e63c85226080993c7785254eac900d97d6a12d4123e1c158bd017a06bb05e8e4"
+}
