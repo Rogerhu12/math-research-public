@@ -245,3 +245,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.491.** [An explicit rational equivalence for the two independent points of E219](results/R57-491.md). 一条固定亏格二曲线以二次映射同时覆盖 E219 两次。其有理点 t=13/5 给出独立的一对点，函数 t−13/5 在原曲线平方上证明两点外积的两倍为零。
 
 - **R57.492.** [The marked Frobenius graph on H is a signed product in a cubic field](results/R57-492.md). 交点的横坐标平方全在三次有限域内，符号由一个显式幂确定。指定有理点处的刚性化截面等于一个固定有理向量乘显式乘积的负四次方，完整乘法群读数的指数为负八。
+
+- **R57.493.** [A single two-step path torsor computes the cubic-field products](results/R57-493.md). 在亏格二曲线的有限基本群商取从固定分支点到 t=13/5 的路径。对其中心位移用 Frobenius 与 Weil 配对收缩，精确得到新乘积的 Kummer 值。

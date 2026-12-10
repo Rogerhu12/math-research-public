@@ -56,6 +56,10 @@ R481–483：相容有理函数族由整除子唯一给出，模幂亦能提升�
 
 [全证](results/R57-492.md)。交点的横坐标平方全在三次有限域内，符号由一个显式幂确定。指定有理点处的刚性化截面等于一个固定有理向量乘显式乘积的负四次方，完整乘法群读数的指数为负八。
 
+## R493 — 一个固定二步路径挠子计算所有新乘积的 Frobenius 值
+
+[全证](results/R57-493.md)。在亏格二曲线的有限基本群商取从固定分支点到 t=13/5 的路径。对其中心位移用 Frobenius 与 Weil 配对收缩，精确得到新乘积的 Kummer 值。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R481–483：相容有理函数族由整除子唯一给出，模幂亦能提升�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：用同一亏格二曲线的二步基本群证明这个新乘积的阶分布，并检查和原符号的独立性。
+下一步：用中心平移同时固定原半阿贝尔群的值，计算新乘积的联合分布。
 
-最近读点：2bf0ffa6abb588addf709446e5138d04ee043776
+最近读点：a72793828edd66e62fa82dd0bc263ed0248636a2
