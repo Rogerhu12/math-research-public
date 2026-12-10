@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：6d83c8514ab2e9164e259399175e403956b89880。
+最近读规：450e6f26f8f704c191e18b996771d087e898d28b。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -70,3 +70,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 八、九物理向的全压力估计](results/R634-eight-and-nine-physical-directions-with-both-complete-optical-arms.md)：原225项全收紧，八向反馈147，十二组再消20光学及一物理，余32705。
 
 - **已证明** [R634 异脚平面波逐段原函数](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)：全首次作用<385，同八物理向与十二组再消690，余32015。
+
+- **已证明** [R634 全负域中线到两真根的非线性曲率演化](notes/2026-12-10-e68bc6c3-R634-the-nonlinear-curvature-evolution-from-the-physical-middle-to-both-roots.md)：无先验强管，双脚上界5.769/1.900、共同正解析宽；物理角和支持正性未闭。
