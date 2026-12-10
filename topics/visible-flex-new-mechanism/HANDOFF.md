@@ -35,7 +35,7 @@
 ## C exact jet extension
 
 
-第五球原114初形的旧终腰已由离轴双标排除任何共同靶 $\epsilon\le.01520826875$。八次有界初形改变后 $D_0<2.065$；同一诱导初靶上的整腰13阶谐延拓接五个有符号整帽物步，独立37时三Gram谱 $.63476934$、焦比 $1.19047617$、接触超额 $.04392884$。全时实际腰曲率半径超过 $.206423$ 且余 $.01637361$；末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。全帽共同g和管仍有缺口。[整腰与自由重标](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。另一收缩初形完整帽已续到宏参 $.17336831917$，途中物理时 $.18623376$ 的独网谱 $.0647780$、焦比 $.998866$。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
+第五球原114初形的旧终腰已由离轴双标排除任何共同靶 $\epsilon\le.01520826875$。八次有界初形改变后 $D_0<2.065$；同一诱导初靶上的整腰13阶谐延拓接五个有符号整帽物步，独立37时三Gram谱 $.63476934$、焦比 $1.19047617$、接触超额 $.04392884$。全时实际腰曲率半径超过 $.206423$ 且余 $.01637361$；末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。全帽共同g和管仍有缺口。128弧有向图给整个初腰内距 $\le2.981526021$，任意腰钟的长弦检验仍差 $0.31983$。[整腰与自由重标](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。另一收缩初形完整帽已续到宏参 $.17336831917$，途中物理时 $.18623376$ 的独网谱 $.0647780$、焦比 $.998866$。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。 [双球角径与闭圈窗](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
