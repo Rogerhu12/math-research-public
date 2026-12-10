@@ -1,0 +1,12 @@
+# Both physical lids of a common tilted ring with a negative initial curvature
+
+Numerical evidence. Use the [script](../scripts/r940_vary_the_common_spatial_tilt_and_both_signed_disk_positions_with_direct_frame_reconstruction.py) and [parameters](../computations/20261210-free-tilt-of-the-common-spatial-waist-and-actual-signed-disks.json) for run 48654454808. Start both physical disks again at the same spatial rim with initial Gaussian curvature −.24. The multiplier of the two inclination parameters varies in [−1.05,1.05]. Refit jointly with all Cartesian positions and the two meridian scales and circle laws. Use nine angular-profile interpolation nodes during the solve. For all reported checks integrate the selected true frame afresh. The final largest difference of the nominal two-jets during and after interpolation is .0001140 and the maximum residual entry changes by .00000163 or less.
+
+|iteration group|tilt multiplier|north and south spectral peaks|north and south focal ratios|greatest sampled width|least sampled contact radius|
+|--|--:|--|--|--:|--:|
+|0|−.1653481|.161005 and .190230|1.10851 and 1.09098|2.926692|.277653|
+|1|−.1995568|.105562 and .104993|.99284 and .98974|2.926524|.301825|
+
+The selected ring has C=1.072471804 and geodesic slope −.02461218849 toward the north. Axis locations are (1.455971606,0,−.00180435665) and (0,.571471606,0). The available length on the weak circle in excess of half a quadrant of material arclength is .0466580. The northern end has two positive curvatures (.43092,1.14072) and the southern pole has opposite signs (−.44486,.39071). The measured meridian lengths are 2.299871 and 2.234159. The sampled diameter, maximum principal curvatures at R=.2948 and pair distances pass together. The least signed origin supports are negative. A star-center argument about the origin therefore cannot replace the contact test.
+
+The last independent peaks are near (.226264,.345703) and (.297712,.619141) in radial fraction and angular coordinate of period eight. The Fourier entrance still has angular mixed derivative discrepancy up to 6.07e−6. This test gives no uniform metric, exact seam, moving seat or continuous thickness guarantee. The SHA-256 values of free-inclination-0.npz and free-inclination-1.npz are f5d8aa1ac9fc910c25539757fd9fd5a368a6fe6d672eb4e3a97fca9e8285456f and 05402c7ad017cd51292571a06c4696a29a07b15f53e9a1b09a577e11714254c9.
