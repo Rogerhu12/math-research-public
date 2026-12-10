@@ -252,3 +252,15 @@ The first 224-bit Chebyshev ball evaluation produces very wide intervals near th
 Artifact **16369786323**, **56,514 bytes**, ZIP SHA-256
 `937f27d1704a0c9684552f9cbe4fcd065e1ec2ecbf0c1fdafb52565405fc4e79`,
 preserves the complete point values, both original precision levels and runtime receipt. The literal arithmetic computation took .789477939 seconds. The earlier direct-QR failures remain registered; repeating their three thresholds is not a new direction.
+
+### Completed directed comparison at 512 and 768 bits
+
+The corrected source **802374b89f53c48caeb919f25a0bc8bde98b3fad** completed as **48480769461/J148927515701**, trigger **8dc1da3127a8ff4b01e97080ce5d5f9df91fd2a8**. All 21 points and 49 product modes now have finite directed upper enclosures. At 768 bits the norm of the complete difference from the literal 113-bit evaluation is less than **1.082910e-26**; the corresponding physical-height value, first-y-derivative and second-y-derivative differences are below **1.171471e-30**, **5.354598e-29** and **1.066983e-27**. The complete 512-to-768-bit difference is below **4.166739e-65**.
+
+At y=.9999920564332517, the full mode-one interval begins
+`-7.95381348651786948617754269033710074207940194628591324291092335484146e-5`,
+with displayed radius **5.02e-145**. The difference vector from the 113-bit evaluation at this point has norm below **2.487082e-34**. Therefore additional evaluation precision is not a mechanism for removing this actual residual. The investigation must change the equation correction, radial/angular space or actual construction parameters; the result does not establish a lower bound over any such changed choices.
+
+Artifact **16369692083**, **179,322 bytes**, ZIP
+`31103a7b6e559b9020b98ffbb7bf2ad9d7869f363d46dc71f9710872584cab4e`,
+contains the full directed comparisons and all scalar values. The arithmetic loop took **.598737644 seconds**; the wrapped native process took **1.805150108 seconds**. No coefficient or physical position changed, and no continuous profile or whole-domain residual certificate is claimed.
