@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist**（已证明）：[完整证明](results/R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist.md)。带号 4p 系统的任意二扭四挠域次数 16，全局到全体局部在一、二次上同调中单射。四降类可再提升两层，暂不加局部 Kummer 条件。
+
 - **R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix**（已证明）：[完整证明](results/R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix.md)。p≡5 mod8，固定 K、任奇数 m≥3 个真极参数。固定非退化余块可独立变动四次号，失败族的两侧 Sha 二主部精确，成功且原点存在时相邻有限商强制维数 m−1。
 
 - **R2119-a-quartic-local-symbol-test-on-the-explicit-selmer-class-at-a-single-genuine-pole**（已证明）：[完整证明](results/R2119-a-quartic-local-symbol-test-on-the-explicit-selmer-class-at-a-single-genuine-pole.md)。p≡5 mod8、d=qR 的单奇宽极行，实际范数 p 类通过四降的必要条件化为实循环四次域上一条范数方程及 q 处两个 Hilbert 符号。直接在实际 K=Q√−R 上检验。
@@ -20,12 +22,10 @@
 
 - **R2119-almost-linearly-many-octic-cm-zeros-and-the-exact-adverse-cube-classes-at-three**（已证明）：[完整证明](results/R2119-almost-linearly-many-octic-cm-zeros-and-the-exact-adverse-cube-classes-at-three.md)。p≡1 mod4、非立方 J、实际 K≠Q(√−3)。任意 J 均有近线性多个高阶旋转强制八次 CM 中心零点。负号恰须 p≡5 mod12、旋转在 T[3] 非平凡，且 J≡−81 mod243 或 v₃J≥6 为三倍数而三进单位部为 ±2 mod9。前两类三进情形之外有 p^{3/2−o(1)} 个偶号二重零指标。
 
-- **R2119-almost-linear-rotation-support-at-any-pole-by-one-complementary-minor**（已证明）：[完整证明](results/R2119-almost-linear-rotation-support-at-any-pole-by-one-complementary-minor.md)。对任意非整或整 J，每一系、每一系数嵌入的旋转权数和最大出现阶均 ≥p^{1−o(1)}；三标可逐取向及对换符号计。使用出现空间的一个非零主子式，遗漏的首行在每个共轭上同时贡献赋值，范数高度只付出现维数。
-
 ## 当前缺口和工作文件
 
-通过四次检验仅保证配对退化。全模扭正秩仍是必要条件。
+无局部条件的提升还需完整控制 Kummer 平面。
 
-把变极的四次号改写为变 K 时共同的 Frobenius 检验。
+利用真实 p 惰性计算全部二幂层的提升障碍。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
