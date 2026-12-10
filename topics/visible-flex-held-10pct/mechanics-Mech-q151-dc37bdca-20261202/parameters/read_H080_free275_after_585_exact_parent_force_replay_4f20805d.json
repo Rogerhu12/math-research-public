@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+    "a807271f17a161b168a7c7a31bc4ec56b89d5a8cb148f2c80bbd2bb41c0b058a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free275_resume_the_registered_parent_with_measured_replay_4f20805d.json",
+    "3b0b43cacc234769197801b6337d7a827385b63d790375eebcb582e621689e10"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free275_resume_the_registered_parent_with_measured_replay_4f20805d_job.json",
+    "204f300c4efbcc9f2e4ba7e50a1c2935c2f7714bb9c4a3f1108605c434478655"
+  ],
+  "expected_execution": [
+    48382204806,
+    148583070828,
+    "113e2681ce64965140ebb32643e57209ee2e246b"
+  ],
+  "archive": {
+    "run_id": 48382204806,
+    "job_id": 148583070828,
+    "source_commit": "113e2681ce64965140ebb32643e57209ee2e246b",
+    "archive_id": 16347633619,
+    "archive_name": "q151-extension-48382204806-1-H080-free275-same-parent-force-replay-and-1567-tiles",
+    "archive_bytes": 231472687,
+    "archive_sha256": "426ec8f50fe20c817e8782b331978e70f9dade77a6b795182322e12d0796d38d"
+  },
+  "solver_step": "failure",
+  "reader_case": "read-H080-free275-after-585-exact-parent-replay"
+}

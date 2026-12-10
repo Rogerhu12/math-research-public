@@ -1,0 +1,55 @@
+{
+  "schema": "q151-H080-657-failed592-literal-context-v1",
+  "entry": [
+    "scripts/read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.py",
+    "69f9de80fcbc7931c9e1dec0d776cefb6a26afc1f1008055d47743d2dcd9874e"
+  ],
+  "case": "read-H080-sync657-actual-592-failure-context",
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "log_reader": [
+    "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+    "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+  ],
+  "members": [
+    "H080_657_saved_basis_positive32_stop.json",
+    "H080_657_saved_basis_positive32_origin.json",
+    "H080_657_original_740_members_preserved.json",
+    "saved_basis_positive32_epoch/initial_model_radius.json",
+    "saved_basis_positive32_epoch/progress.json",
+    "H080_657_saved_basis_positive32_current.json"
+  ],
+  "original_execution": {
+    "run_id": 48433006823,
+    "job_id": 148764429152,
+    "source_commit": "2256d727a6ed5704e82411f81e87c380e545bb79",
+    "attempt": 1,
+    "case": "H080-sync657-saved-W48-positive32-paired-coupled-continuation"
+  },
+  "original_step_conclusions": {
+    "7": "failure",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48433006823,
+    "job_id": 148764429152,
+    "source_commit": "2256d727a6ed5704e82411f81e87c380e545bb79",
+    "archive_id": 16347904219,
+    "archive_name": "q151-extension-48433006823-1-H080-sync657-saved-W48-positive32-paired-coupled-continuation",
+    "archive_bytes": 13655483,
+    "archive_sha256": "3aa4bed6f5d724889da02f01c4dcadf6b92d1f00f7e5956ece3ea0193de22d04"
+  },
+  "physical_entry": [
+    "scripts/contact_H080_sync657_with_its_saved_basis_and_captured_material_columns_4f20805d.py",
+    "a0c9fee653b732f727cd75ea0ae732f8d0b72cf1141a210a8431cfb234ca3484"
+  ],
+  "original_request": [
+    "parameters/contact_H080_sync657_with_saved_W_and_positive32_material_sources_4f20805d.json",
+    "4bddb0d327baaf7ebcb2966ecf11698431ddb2329b209c526a22627ec928e15c"
+  ],
+  "scope": "Read only selected complete original JSON bytes from the actual592 ZIP. If STOP is absent, use the existing bounded native error-log reader. No replay of physical calculations or material sources."
+}

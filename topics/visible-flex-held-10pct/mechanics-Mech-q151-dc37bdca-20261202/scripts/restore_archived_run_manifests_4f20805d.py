@@ -1142,8 +1142,11 @@ def main():
                           immutable_donors_fetched=len(missing), numerical_recomputations=0)))
 
 if __name__ == "__main__":
-    if os.environ.get("CASE") == "rules-refresh":
-        print("Rules-only sparse pulls do not consume historical numerical manifests or native arrays.")
+    if os.environ.get("CASE") in (
+            "rules-refresh",
+            "inspect-owned-publication-receipts-for-required-capacity",
+            "read-H080-sync657-actual-592-failure-context"):
+        print("This read-only administrative job does not consume numerical archive bodies.")
     else:
         with record_failure("archived_run_manifests"):
             main()

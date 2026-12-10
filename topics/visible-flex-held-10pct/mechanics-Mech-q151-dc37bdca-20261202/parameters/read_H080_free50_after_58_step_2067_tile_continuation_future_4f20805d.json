@@ -1,0 +1,102 @@
+{
+  "schema": "q151-H080-free50-future-pure-read-binding-v1",
+  "ready_to_run": false,
+  "reason": "The continuation has not been launched. Actual execution and artifact fields must be bound after its output is preserved.",
+  "producer_request": [
+    "parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d.json",
+    "e3017cc917f467a50eecd752ccd6f2ce3a1553edcbfde6ba557df77c2ba17597"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d_job.json",
+    "718537745ab55db7441de5305b62852b62f9877993b6ae440c958d06d598db2c"
+  ],
+  "reader": [
+    "scripts/read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+    "ed4cd18ff3070a11979f1fb59384ab3acf78e7c739883244d1ee51be7bac323c"
+  ],
+  "reader_template": {
+    "entry": [
+      "scripts/read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+      "ed4cd18ff3070a11979f1fb59384ab3acf78e7c739883244d1ee51be7bac323c"
+    ],
+    "producer": [
+      "scripts/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+      "770647ac97c5eef7782bac9998d6d6fe32aeeca657c2d108d541c9a141d18c1e"
+    ],
+    "producer_request": [
+      "parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d.json",
+      "e3017cc917f467a50eecd752ccd6f2ce3a1553edcbfde6ba557df77c2ba17597"
+    ],
+    "producer_job": [
+      "parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d_job.json",
+      "718537745ab55db7441de5305b62852b62f9877993b6ae440c958d06d598db2c"
+    ],
+    "original_reader": [
+      "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+      "c0739b5244f5662c6e1adc08e00c3264b1ea929382a9967c1ae6aa811098817d"
+    ],
+    "baseline_reader": [
+      "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+      "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87"
+    ],
+    "baseline_reader_plan": [
+      "parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+      "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c"
+    ],
+    "expected_execution": null,
+    "archive": null,
+    "original_recent_reader": [
+      "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+      "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+    ]
+  },
+  "binding_fields": {
+    "expected_execution": [
+      "actual run_id",
+      "actual producer job_id",
+      "actual source_commit"
+    ],
+    "archive": [
+      "run_id",
+      "job_id",
+      "source_commit",
+      "archive_id",
+      "archive_name",
+      "archive_bytes",
+      "archive_sha256"
+    ]
+  },
+  "binding_checks": [
+    "Use only the artifact from the actual producer job above; confirm its source commit and preserved output receipt.",
+    "Check the artifact name equals q151-extension-<run_id>-1-H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls.",
+    "Preserve all reader_template fields except the two explicitly unbound fields.",
+    "Write the bound reader parameter JSON and compute its SHA-256 before constructing the ordinary pure-reader job.",
+    "The future reader must report the actual accepted prefix, current field, latest pending search and material cursors. No accepted count or stationary result is predicted here."
+  ],
+  "future_job": {
+    "name": "read-H080-free50-after-58step-2067tile-continuation",
+    "script": "read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+    "argument_contract": [
+      "--plan",
+      "{task}/<bound reader parameter path>",
+      "--plan-sha256",
+      "<SHA-256 of the complete bound parameter file>",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ]
+  },
+  "baseline_received": [
+    "results/runs/48433006823/extension-1-read-H080-free50-after-581-saved-radius-and-measured-K32/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+    "9100135ecbf5f232ef46b65304f1eec6e1569acadba436ed1a2eec23b1635221"
+  ],
+  "baseline_accepted_steps": 58,
+  "baseline_current_x_d": [
+    "e004c3cbbdeac599f3f2161033ce2101f3837c54e76b0b7f863a076951eb9827",
+    "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  ],
+  "scientific_acceptance_changed": false,
+  "new_integrations": 0,
+  "new_equilibria": 0
+}

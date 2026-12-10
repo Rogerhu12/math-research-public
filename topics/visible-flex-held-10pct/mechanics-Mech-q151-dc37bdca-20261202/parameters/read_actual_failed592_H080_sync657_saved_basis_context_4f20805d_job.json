@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-actual-592-failure-context",
+  "script": "read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.json",
+    "--plan-sha256",
+    "9146fd1a17a1d3bbf4219e5d5b9263e5b0d69be3c27ebe4fa1c0892f6259a6b0",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

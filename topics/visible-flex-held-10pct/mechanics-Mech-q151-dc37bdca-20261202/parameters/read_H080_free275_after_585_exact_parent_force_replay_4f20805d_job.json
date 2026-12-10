@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free275-after-585-exact-parent-replay",
+  "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free275_after_585_exact_parent_force_replay_4f20805d.json",
+    "--plan-sha256",
+    "17a0870513b02fb5c6c419b5e9267e24a22f497d10f881126a3d50a662e1c004",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

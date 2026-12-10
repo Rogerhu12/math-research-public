@@ -1,15 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 594,
+  "batch": 595,
   "jobs": [
     {
-      "name": "rules-refresh",
-      "script": "rules_pull_private_sparse_index_4f20805d.py",
+      "name": "inspect-owned-publication-receipts-for-required-capacity",
+      "script": "inspect_owned_publication_receipts_for_required_capacity_4f20805d.py",
       "args": [
-        "--work",
-        "{grid}/rules-checkout",
+        "--plan",
+        "{task}/parameters/inspect_owned_publication_receipts_for_required_capacity_4f20805d.json",
+        "--plan-sha256",
+        "09088dda9ad70776070edea9ab62cf352d297c8fc86cc9b6aef1e93cc028df72",
         "--out",
-        "{out}/rules.json"
+        "{out}/owned_publication_receipt_capacity_candidates.json"
       ]
     }
   ]

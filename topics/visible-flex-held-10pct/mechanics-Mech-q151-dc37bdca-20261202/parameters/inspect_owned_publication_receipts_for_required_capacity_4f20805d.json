@@ -1,0 +1,17 @@
+{
+  "schema": "q151-owned-publication-capacity-inspection-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "case": "inspect-owned-publication-receipts-for-required-capacity",
+  "entry": [
+    "scripts/inspect_owned_publication_receipts_for_required_capacity_4f20805d.py",
+    "9bff6b44b25c065f89f005165641c6c3de2dadbf7cd0b32a24e440d932bb3528"
+  ],
+  "scope": "results/runs",
+  "receipt_basename": "source_manifest_merge_4f20805d.json",
+  "receipt_schema": "q151-owned-manifest-publication-v1",
+  "minimum_file_bytes_exclusive": 1000,
+  "required_bytes": 2000000,
+  "target_bytes": 3000000,
+  "maximum_selected_files": 160,
+  "report_maximum_bytes_exclusive": 95000
+}
