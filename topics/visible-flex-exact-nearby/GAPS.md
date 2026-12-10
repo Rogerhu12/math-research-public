@@ -2,6 +2,8 @@
 
 Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递归历史](https://github.com/Rogerhu12/math-research-public/blob/7a55f660750ad9dadb1150dd3420180be427e621/topics/visible-flex-exact-nearby/GAPS.md)保旧证与失败。以下是当前完整范围。
 
+[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。现需把活动半侧延到同一闭面（允许固定侧另接外壳），并证同族握径、两种位移和reach。下面R607是另一充分路线。
+
 | 原题验收 | 同一对象上仍须证明的命题 |
 |---|---|
 | 1. 闭面、精确等距、全时嵌入与空间 $C^2$ 连续 | 求得一张完整、正则、三重对称的静态原 Gauss 零面，具有同一径向度量、同时植入的两个水平开圆盘及两边的完整 Cauchy 拼接。在这张面上一次选定共同的空间和材料相位，才能构造所有 $t$ 的等距嵌入。 |

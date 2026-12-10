@@ -4,7 +4,7 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
-[R635](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)给非平面闭缝的共同正宽精确连续环带。须在两端同族光滑延伸到闭面，保非空开握和所有量化条件。
+[R635](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)给非平面闭缝的共同正宽精确连续环带。[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。现需把活动半侧延到同一闭面（允许固定侧另接外壳），并证同族握径、两种位移和reach。下面R607是另一充分路线。
 
 ## 当前必须闭合的完整原方程
 
