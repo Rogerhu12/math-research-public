@@ -1,0 +1,30 @@
+{
+  "half_and_full_membrane_norms": [
+    237.59528810084134,
+    828.7849197504256
+  ],
+  "parent_membrane_norm": 2.447406013298402,
+  "slope_Nmm": -0.0524140666119206,
+  "scalar_estimates_full_then_half": [
+    3.813532061976327e-8,
+    1.1573575749697315e-7
+  ],
+  "proposed_pair": [
+    1e-7,
+    5e-8
+  ],
+  "norm_minimum": 684.7999782773331,
+  "derivative_check": 97.89624053193607,
+  "membrane_quadratic_coefficient_Nmm": [
+    13187.527561166373,
+    3204401.2599954917
+  ],
+  "lower_norm_quadratic": [
+    -2.447406013298402,
+    128.93845069283498,
+    702.293875070889
+  ],
+  "intersection_with_sqrt_total": 0.07877024603269188,
+  "lower_membrane_J_at_tenth": 0.30517916095301245,
+  "original_potential_J": 0.14560444182291932
+}
