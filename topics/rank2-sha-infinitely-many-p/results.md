@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1592（Sublinear bounds for the whole residual Selmer rank）**。在一列无界普通研究素数上，原Sel_p维数乘loglog p/p的下极限至多e^(−γ)/2。包含通常Sha可除贡献，未给绝对常数。[完整证明](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md)。
+
 - **R1591（Ordinary derivatives of the fixed Rankin product）**。正密度普通研究素数的每一非平分量，两秩一因子的真研究素数圆分一导均非零，Rankin二导仅余平凡项原曲线二导。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
 
 - **R1590（The connected trace defect of the raw Euler primitive）**。任意整数代表的原始积分和在第h圈真收敛，减去显式代数系数的整数对数和，恰为通常主部判据的非零倍。两组素数代表的校正项线性独立。[完整证明](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md)。
