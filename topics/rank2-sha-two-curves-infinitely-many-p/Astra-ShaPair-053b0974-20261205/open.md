@@ -16,3 +16,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R329: 范数外支集
 需真上界排除另一惰素数的奇赋值，且另须控制超出边界的读数。 [R329](results/R57-three-hundred-twenty-ninth-supplement-auxiliary-prime-divisors-forced-by-the-original-fifth-precision-norm-ratio.md).
+
+### R330: 两原三次读数的联合范数
+要把非指定处下界转为指定处正赋值，现余量深度仍容许两行皆不中。 [R330](results/R57-three-hundred-thirtieth-supplement-prime-divisors-of-the-simultaneous-cubic-norm-at-the-original-two-thresholds.md).

@@ -307,3 +307,6 @@ C8 and C4 class values and every character at the original two dyadic compacts. 
 
 ### R329 — Auxiliary prime support of the fifth-digit ratio
 Take the positive fourth root in the true geometric quotient and use the simultaneous cyclotomic subfields and all dyadic completions. Stronger CRT on the primitive shifted-prime family.
+
+### R330 — 两原三次读数的联合范数
+Exact nearest-place formula for both designated thresholds and a growing prime divisor outside the moving conductor via Matveev.

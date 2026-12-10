@@ -368,3 +368,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.328.** [Five axes and both complete class vectors](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md). All character sums except the target copies resolved at zero/unit precision; variation before the Hecke projector.
 
 - **R57.329.** [Odd auxiliary valuations of the real positive fourth root](results/R57-three-hundred-twenty-ninth-supplement-auxiliary-prime-divisors-forced-by-the-original-fifth-precision-norm-ratio.md). A CRT obstruction on a quantitative family of inert study primes.
+
+- **R57.330.** [Joint threshold norm](results/R57-three-hundred-thirtieth-supplement-prime-divisors-of-the-simultaneous-cubic-norm-at-the-original-two-thresholds.md). Exact nearest-place formula for both designated thresholds and a growing prime divisor outside the moving conductor via Matveev.
