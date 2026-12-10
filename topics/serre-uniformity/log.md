@@ -518,3 +518,8 @@ d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一�
 辅助层已能逼近 p。缺口是将广泛支撑变为原点上的排除，尤其当辅助素数的射影像都满时。
 在原标记域上的多个辅助表示中比较不同旋转商的秩，利用辅助层可预先指定若干因子这一点。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 23:41:41 UTC / Astra-serre-272e3495-20261206　R2119-removing-the-own-prime-inertness-hypothesis-from-uniform-level-eight-openness-and-the-entire-two-power-hasse-principle
+带号 4p 系统的全部有理二扭均有模八开像与整座二幂挠点 H¹、H² 的 Hasse 原理，不再要求 p 惰。
+局部 Kummer 条件仍未由普通 Hasse 原理消掉。
+在原扭上比较四降各 Frob 切片的共同限制。
