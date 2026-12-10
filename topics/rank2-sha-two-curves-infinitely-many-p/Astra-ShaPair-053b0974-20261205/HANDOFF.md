@@ -76,6 +76,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-thirty-sixth-supplement-common-theta-cancellation-with-arbitrary-selected-diagonal-columns.md)。平衡两个变量后不改任何原读数。复共轭素数处补入选定对角全零的行，整除代价只计无序剩余对；四标记全移位也有任意多行的真非零实例。
 
+## R437 — 四行列式全尾非零与所有匹配素数的额外一阶
+
+[全证](results/R57-four-hundred-thirty-seventh-supplement-nonzero-four-row-determinants-and-simultaneous-ordinary-orders.md)。固定倍数 1、7、13、19 的四个平方坐标构成矩阵，任一方形子式在全尾非零。单位二列的比同余 4，四标签共享行列式赋值至少 7n，全坏至少 11n。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -84,6 +88,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：对首次半周期的原对角读数做跨素数差分，比较惰性类实际损失与普通类的额外整除。
+下一步：将四个局部方向压到单一权重的非零有理函数，用多处相反赋值约束其高度。
 
-最近读点：cbaab2afc5732095492c6133c8614dc37b3dd18b
+最近读点：e70c21675c84fc95ffbc40743bc7a7b14fb7d86f
