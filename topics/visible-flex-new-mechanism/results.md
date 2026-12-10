@@ -100,3 +100,5 @@
 - [实际变形圆柱的共主坐标矩形](results/R940-a-fixed-principal-grid-on-the-changing-cylindrical-input-forces-parallel-longitudinal-tangents.md)：正则双非零主曲率区的Gauss方程要求P或Q恒定；实际曲率相位比随横标变，故只能纵向切线平行。退化界面另计。
 
 - [带权共度量肩带及其非平行平直出口](results/R940-an-exact-weighted-transfer-carries-the-whole-clipped-rim-to-a-flat-material-exit-with-nonparallel-rulings.md)：实际全截弧含曲率零点、分段及平翼；权重消去退化，正宽新带精确共g并接真正欧氏出口。混曲率一阶抵消、三阶全相非零；未付全局回程。
+
+- [整轴共同曲率密度及真实边形的反向发展门](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)；Beta单位置负带独验964ppm。

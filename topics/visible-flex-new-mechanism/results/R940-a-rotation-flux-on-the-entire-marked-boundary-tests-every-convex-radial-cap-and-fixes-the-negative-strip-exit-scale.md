@@ -189,3 +189,41 @@ When a Gauss meridian of normal longitude \(\phi\) and latitude \(\lambda\) has 
 \(\cos\lambda\,(\det R/R_{\lambda\lambda})e_\phi\). In particular its horizontal tangent turns positively. Write \(C\) for the horizontal coordinate of the pole and \(d=(\cos\phi,\sin\phi)\). The horizontal support \((X_h-C)\cdot d\) has derivative \(-R_{\lambda\lambda}\sin\lambda\) and ends at zero at the pole, so it stays positive in the open fan whenever it starts positive. Consequently the spatial azimuth about \(C\) increases along this level. If the specified height is below some rim points, clamp their meridians to the actual rim. When the physical rim also has strictly increasing azimuth about \(C\), the resulting piecewise smooth closed curve has strictly increasing azimuth on every part. For a requested spatial azimuth \(\psi\) and height at least its own rim height, its unique foot is unclamped (except at equality). At \(\phi=\psi\pm\pi/2\) the signed transverse errors have opposite signs by positive horizontal support. Thus two scalar brackets suffice across the whole disk. This gives an intrinsic-energy mesh of the same physical surface in world coordinates, including areas with a narrow change of Gauss normal. The proof assumes the stated full fan bounds and rim monotonicity; a finite mesh checks its own root residuals separately.
 
 Run 48503945400, job 149004924074, artifact 16382216223, ZIP SHA256 07743386dcbee41fb182b42a5e9506e6dc0ff074f09e49dae7efb92c74cd5a42, realized six physical changes of the beta support. Each full step exchanged violating radius eigendirections (13,11,8,4,4,3 rounds). With the same positive 30% harmonic/70% mean-value marking on the 40 by 25 mesh, the log Gram minimax decreased from 3.1012114 to 2.9347900 and the upper boundary energy from 1.28345215 to 1.27871230. The finer 72 by 45 mesh attained all positions, had positive blended marking (15% harmonic), log Gram peak 3.55645592 and twelve boundary energies in [.82980638,1.24804554]. Its weakest sampled radius was .29242820. These prices belong to the sixth physical cap. Its continuous tube and complete common metric still require separate verification.
+
+### A whole meridian curvature budget for a radial metric
+
+Measure arclength \(s\) from the pole of a positive radial disk, \(0\le s\le L\), and use the boundary marking of period \(2\pi\). Write \(g=ds^2+J(s)^2du^2\), \(J(0)=0,\ J'(0)=1\). Its fixed boundary gives \(J(L)=P_b/(2\pi)\) and \(J'(L)\) from the signed boundary geodesic curvature. Assume the embedded disk has the two ambient planar reflection symmetries with their marked boundary reflections and a common unique polar fixed point. The two corresponding physical reflection arcs are radial geodesics. Indeed each ambient reflection induces the radial reflection with the same boundary marking: their quotient fixes the boundary position and its tangent and inward normal and hence fixes the disk. On each mirror, the meridian and cross-meridian are principal directions. Let \(k_i(s)>0\) be the positive curvature of each of the two actual unit-speed meridians. Reach at least \(r\) forces \(K(s)\le k_i(s)/r\). Therefore the common focusing mass \(p(s)=K(s)J(s)\) must satisfy
+\[
+ 0\le r p(s)\le \min_i k_i(s)
+ \left(s-\int_0^s(s-t)p(t)\,dt\right),\qquad
+ \int_0^L p=1-J'(L),\qquad
+ \int_0^L (L-s)p=L-J(L).
+\]
+These are linear inequalities and equalities in \(p\). They are necessary even if the entire surface away from the two meridians and the complete radial metric remain free. A solution supplies axial curvature compatibility; it does not integrate the full disk. For a convex support meridian parametrized by the turning angle \(x\) from the pole, \(k_i\,ds=dx\) and
+\(s(x)=h'_i(x)-h'_i(0)+\int_0^x h_i(v)\,dv\).
+This formula captures a long nearly flat segment even if its normal angles span an extremely small interval.
+
+A rigorous finite relaxation uses a partition \(I_j=[s_j,s_{j+1}]\) of width \(d\). Put \(m_j=\int_{I_j}p,\ e_j=\int_{I_j}(t-s_j)p(t)\,dt\) and \(0\le e_j\le d m_j\). Then \(v_{j+1}=v_j-m_j,\ y_{j+1}=y_j+d v_j-d m_j+e_j\), starting at \((y_0,v_0)=(0,1)\) and ending at \((J(L),J'(L))\). For \(\tau_j=\min_i\Delta x_i\) on the cell, every solution obeys \(r m_j\le\tau_j[y_j+d(v_j+\max(0,-J'(L)))]\). Indeed \(J'\) decreases, its lower bound is \(J'(L)\), and the bracket bounds \(J\) throughout the cell. An upper enclosure for each \(\tau_j\) preserves the outer relaxation. An infeasible floating LP by itself is not a directed obstruction.
+
+Two independent transverse curvature directions preserve both meridian positions and their entire arclength traces. In normal longitude \(\phi\) use \(P_\pm=\sin^2(2\phi)(1\pm\cos(2\phi))/16\). At both axes their values and first derivatives vanish. Their respective second derivatives at \(0,\pi/2\) are \((1,0)\) and \((0,1)\). An angular support addition \(a_\pm(\lambda)P_\pm\), supported away from rim and pole, changes \(R_{\phi\phi}\) at the selected axis by \(a_\pm/\cos^2\lambda\) with \(R_{\lambda\lambda}\) and \(R_{\lambda\phi}\) unchanged. Smooth endpoint compatibility and the radius tensor off the axes must also be checked.
+
+### Two-ended physical development of the boundary flux
+
+Let \(D=S-T\) for the two positive shape operators of the immersion and its angular reparametrization; use \(S=dN\), \(M=(S+T)/2\). Assume the actual support heights relative to chosen origins satisfy \(h_X+h_Y\ge h_\Sigma>0\). The boundary integral \(I=\int_{\partial M}\operatorname{cof}D(\nabla(e_X-e_Y),\nu)\,ds\), \(e_X=|X|^2/2\), equals \(\int_M(h_X+h_Y)(-\det D)\,dA\) by Codazzi and \(\det S=\det T=K\). Here the coordinates are measured from the chosen origins. The equality of determinants gives \(\operatorname{tr}(M^{-1}D)=0\); squaring this traceless symmetric matrix after conjugation gives \(DM^{-1}D=(-\det D)M/\det M\). All eigenvalues of \(M\) lie in \([Kr,1/r]\). Thus \(Kr^2|DV|^2\le-\det D\) for every unit direction \(V\).
+
+For each boundary label let \(A(u)\) be the proper rotation aligning the two known oriented boundary frames. Propagate inward along each radial geodesic using the same intrinsic parallel frame. The relative angular speed after alignment has norm at most \(|D\partial_s|\); two integrations give
+\[
+ |(I_3-A(u))p-Y_b(u)+A(u)X_b(u)|
+ \le \int_0^L s\,|D\partial_s|(s,u)\,ds ,
+\]
+where \(p\) is the common physical pole (and all positions here use a common origin). Indeed the frames agree at the boundary, and the lever arm to the measuring endpoint is \(s\). Cauchy–Schwarz and the flux equality imply
+\[
+ I\int_0^L \frac{s^2}{J(s)K(s)}\,ds
+ \;\ge\; h_\Sigma r^2\int_0^{2\pi}
+ |(I_3-A)p-Y_b+A X_b|^2\,du .
+\]
+The quotient is allowed to have infinite integral. The factor \(s^2\) avoids the logarithmic polar divergence when \(K(0)>0\). The right side can be minimized over locations of the unknown pole. This tests a specified positive radial metric against a whole physical boundary; it gives no uniform metric-error lower bound from \(C^0\) data alone.
+
+### One reflected physical position between the beta waist and its true terminal jets
+
+Run 48504376240 / 149006388029 / 16381966207 constructs an actual belt with the analytic beta waist, its vertical tangent and its prescribed normal acceleration at the equator, and all three resolved position traces at the other end. The upper position is one depth polynomial followed by compact Cartesian metric corrections. Each correction vanishes through order two at both ends. Reflection across the equatorial plane therefore matches positions and complete tangent-plane two-jets. Five real Cartesian steps decreased full metric error on the working bank from .00606273 to .00096221. The 1152 by 91 independent physical bank gives .00096398, focal factor .984955 for radius .29, centered diameter bound sampled at 2.775687 and minimum support .363598. The cap and belt still require their own continuous geometric enclosure; the seven-spline Cauchy front and this explicit physical position are separate. Its current error corresponds to roughly 964 ppm. These samples do not give the all-time common metric.

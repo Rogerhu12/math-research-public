@@ -2,7 +2,7 @@
 
 [根部新的冻结初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：047f4dc8已对f349新初球严证D₀<2.857591946、reach≥.286且解析硬g逐点匹配；同一g₀上的真实2e7/82e97末帽谱误.32106303。仍需连到能改像的整时共同g路径。
 
-[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：七次.18口在D₀/2≤1769/1200已严排厚D₂凸径帽。新Beta55/5/.26真物两轴长1.73231，有限正帽D2.79657/曲率半径>.30750；48502343873两网全角实位均0漏，细网其余经线1.73139至2.35046、二谐.25850，12边P1谱.82779至1.25178，自由谐图28倒片。六真支撑步48503945400后，独立正混图log Gram3.55646、真12能.82981至1.24805。非圆自移须该非圆初物自己的管/径；在连到非圆口的严格正K分量插球形刚座会触发开片刚性，仍须真正隔离或另一连续变形。
+[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：七次.18口在D₀/2≤1769/1200已严排厚D₂凸径帽。新Beta55/5/.26真物两轴长1.73231，有限正帽D2.79657/曲率半径>.30750；48502343873两网全角实位均0漏，细网其余经线1.73139至2.35046、二谐.25850，12边P1谱.82779至1.25178，自由谐图28倒片。同两端真实一位置带48504376240独网3Gram .00096398/焦.984955（ρ=.29）；新的径向J,K须过两整镜轴共同曲率密度，而不只等弧长。六真支撑步48503945400后，独立正混图log Gram3.55646、真12能.82981至1.24805。非圆自移须该非圆初物自己的管/径；在连到非圆口的严格正K分量插球形刚座会触发开片刚性，仍须真正隔离或另一连续变形。
 
 [真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。
 

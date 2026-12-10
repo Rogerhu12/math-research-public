@@ -1,8 +1,8 @@
-name: Register the changed beta cap by complete monotone physical height and azimuth brackets
+name: Price the complete common meridian focusing cone and boundary frame moment on both beta caps
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-high-and-clipped-low-physical-level-circles-on-the-sixth-beta-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261210-actual-two-axis-focusing-and-boundary-frame-flux-of-the-sixth-beta-cap.json
 permissions:
   contents: read
   actions: read
@@ -15,7 +15,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_equal_length_convex_caps_by_one_monotone_oblique_support_projection_per_normal_meridian.py
-            /topics/visible-flex-new-mechanism/scripts/r940_invert_the_actual_beta_cap_by_ordered_horizontal_convex_sections_and_test_its_complete_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_common_positive_focusing_mass_of_both_actual_beta_meridians_and_the_full_boundary_frame_flux.py
             /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_harmonic_metric_and_twelve_boundary_energies_of_the_real_rolling_cap_in_all_physical_support_directions.py
             /topics/visible-flex-new-mechanism/scripts/r940_price_all_spatial_meridians_and_the_harmonic_disk_on_the_real_equal_axis_length_convex_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py
@@ -24,7 +24,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-high-and-clipped-low-physical-level-circles-on-the-sixth-beta-cap.json
+            /topics/visible-flex-new-mechanism/computations/20261210-actual-two-axis-focusing-and-boundary-frame-flux-of-the-sixth-beta-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -48,9 +48,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_invert_the_actual_beta_cap_by_ordered_horizontal_convex_sections_and_test_its_complete_material_metric.py topics/visible-flex-new-mechanism/computations/20261210-high-and-clipped-low-physical-level-circles-on-the-sixth-beta-cap.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_price_the_common_positive_focusing_mass_of_both_actual_beta_meridians_and_the_full_boundary_frame_flux.py topics/visible-flex-new-mechanism/computations/20261210-actual-two-axis-focusing-and-boundary-frame-flux-of-the-sixth-beta-cap.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-ordered-horizontal-sections-of-the-sixth-supported-beta-cap
+          name: actual-beta-two-meridian-focusing-and-frame-flux
           path: report/
