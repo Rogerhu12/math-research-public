@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-many-rotations-with-each-prescribed-restriction-to-the-six-torsion-with-or-without-a-pole**（已证明）：[完整证明](results/R2119-many-rotations-with-each-prescribed-restriction-to-the-six-torsion-with-or-without-a-pole.md)。无高度条件下，每个六挠限制（包括环类商）分别强制 ≫p^{σ−ε} 个权，按 p mod12=1,5,7,11 有 σ=3/4,1/2,1/2,1/5。独立非立方情形因此无条件强制八次 CM 族至少 p^{σ+1/2−o(1)} 个指标的偶号二重零。
+
 - **R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole**（已证明）：[完整证明](results/R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole.md)。对任何原 K、任何 J、每个指定 CM 系统，每个系数嵌入的旋转权数和某已见阶均 ≥p^{3/4−ε}，三标可逐取向及对换符号计。任一真极上类群首行同余给约 √p 条线；Weil 张量平方换元后以三角投影作特征无关的秩估计。
 
 - **R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field**（已证明）：[完整证明](results/R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field.md)。p≡1 mod4、非立方 J、原 K≠Q(√−3)。每个杀 T[6] 的大阶角与两种三次取向，在八次 CM 域上同全部 h(−3p) 个类扭的根号恒正。实高度占比有正下界时（含整 J）中心阶均≥2。另算其余两支的精确符号。
@@ -20,12 +22,10 @@
 
 - **R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point**（已证明）：[完整证明](results/R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point.md)。辅助二扭 d=−8RU 在无奇宽极的候选参数上的对称剩余矩阵及 Selmer 判据。真实原点已由 R2097 的二进条件全部排除此支，见实际根号公式。
 
-- **R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles**（已证明）：[完整证明](results/R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles.md)。辅助二扭 d=−8∏qᵢ 在正偶数个 3 mod4 极参数下的全交替矩阵和 Selmer 维数。真实原点已由 R2097 的二进条件全部排除此支，见实际根号公式。
-
 ## 当前缺口和工作文件
 
-非整点大阶支撑不再依赖极点深度及 p+1 的因子数。仍未证明所有真极都迫使本原阶，也未排除这些高阶中心零。
+仍需在这些确切的环类字符族上证明足够的非消失，或独立限制原点产生的秩。
 
-用真极上分取向的强制大阶，在原八次 CM 系统中追踪所有外分歧型的根号。
+在极点用全部首行的相互约束收紧环类商谱，比较每一项的局部符号和解析秩。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
