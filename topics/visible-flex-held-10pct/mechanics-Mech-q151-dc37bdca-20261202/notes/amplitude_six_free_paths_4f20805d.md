@@ -53,3 +53,21 @@ $$
 [H150/0.1](../results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv) · [H150/0.2](../results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv) · [H150/0.4](../results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv) · [H150/0.6](../results/H060_L2_fixed_125_4f20805d.csv) · [H150/0.8](../results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv) · [D150/0.6](../results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv) · [规定族](../results/runs/46709564962/phase-fine/direct_q151_n512_g4.json)。
 
 在工程目录用 `node scripts/six_free_amplitude_sweeps_measured_extrema_and_subgrids_4f20805d.mjs --check` 核对表格，去掉 `--check` 可生成 CSV。
+
+## 从两端出发能否走回同一条能量曲线
+
+每条路径另有独立的 K17/M5 旧计算，分别从满幅、零幅出发。按相同的 $C/C_0$ 对齐，六件 750 对同角同幅总能的最大去返差为 $8.33\times10^{-16}$ J 以内。拉伸与弯曲分项可有约 $1.53\times10^{-9}$ J 的反向差。两程均显示 0° 单调升能，30° 先降后升，另三角单调降能。这个判断限于减幅顺序的 25 个样点。30° 的采样谷，H150 厚 0.1、0.2 mm 从 K17 的 10/24、11/24 幅移到 L2 的 12/24 幅，其余四件均在 12/24。两端续算吻合并不能确认峰值已收敛。
+
+原 K17/M5 和 L2/F15 的位移空间、积分及参考幅值都有差别。以下是合并改变这些条件后的敏感性，以 L2 为分母，比较 K17 减幅行。六个自然起点的相对差不计。两组并非相邻单变量加密，尤其不能覆盖原源积分与局部位移空间的专项核对。
+
+| 量 | 非零参考点中差不超过 2% 的个数，分母 744 | 30 条曲线的各自峰值差不超过 2% 的条数 | H150、0.6 mm、90° 的峰值差 |
+|---|---:|---:|---:|
+| 总能 | 42 | 5 | 6.32% |
+| 拉伸能 | 3 | 0 | 65.25% |
+| 弯曲能 | 103 | 5 | 8.58% |
+| 膜应变峰 | 1 | 0 | 66.98% |
+| 跨面应变峰 | 301 | 11 | 8.30% |
+
+[0.1 mm](../figures/q151_amplitude_H150_h010_K17_4f20805d.png) · [0.2 mm](../figures/q151_amplitude_H150_h020_K17_4f20805d.png) · [0.4 mm](../figures/q151_amplitude_H150_h040_K17_4f20805d.png) · [0.6 mm](../figures/q151_amplitude_H150_h060_K17_4f20805d.png)
+
+四幅 K17 图叠加 L2 数据，原 K17 的两向数表与绘制脚本不变。[全六件逐角比较](../results/amplitude_comparison_4f20805d.csv)的峰值取全路径最大，能量用 J，应变用绝对主值，末三列为按减幅方向从 0 编号的总能谷下标。工程目录运行 `python scripts/amplitude_comparison_4f20805d.py --plot`。省略绘图开关只写 CSV。[读取器](../scripts/amplitude_comparison_4f20805d.py)按运行 46931697963 的原路径与六个散列读取 K17，L2 沿用上节参数。[绘图](../scripts/amplitude_comparison_4f20805d.cjs)用 Node、sharp 和 Noto Sans CJK SC。
