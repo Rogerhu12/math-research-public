@@ -30,6 +30,14 @@ R276 [完整证明](results/R57-two-hundred-seventy-sixth-supplement-the-kato-ca
 
 fine0不等于usual0。若中心仍零，BT converse给非零usual双对偶类；另一步actual未除ES的finite-flat Kummer格、无ramification descent、原finite-local PT迫新的非平角色中心NV，故≤e+1个有向辅助素数完成辅助非消失。MR定性先权明引。仍无原e的独立跨p上界；不把辅助twists当原群。
 
+## R277：两共同有限位及保whole的真迹零窗口
+
+[完整证明](results/R57-two-hundred-seventy-seventh-supplement-two-common-finite-places-and-supersingular-trace-window.md)。对每个惰p及每深度h，仅用四已知MW点选同两个有向Gaussian素数，H¹ modp在全division/Σ-unit根域保持注入，Nakayama给全p^h条件。degree p^h真trace-zero P_L及u=σ−1核为A[p^h]；逐位usual/transverse局部条件和PT给 Sel_u(P_L/K) 同构原Sha(A/K)[p^h]，没有另加中心NV假设。
+
+另取rankzero cyclotomic window P_{k,h}。深层primitive字符中心NV和BF给其rank0、整个Sha有限；IP Th4.5的真实形式群trace及CM未分歧二次分解给h=2j时原finite与window Kummer交为p^j F_h。保c_p与0≤d_h≤c_p后，3j+s_{2j}+d_{2j}≤length_R Sha(P_{k,2j}/K)[u]≤3j+s_{2j}+2d_{2j}。沿任意允许k(j)，除2j的极限为3/2+原whole corank。没有该新kernel斜率的独立上界；有限receiver不意味着原群有限。
+
+R276 main 2bcaffad81cd3eceec2381b0812782acca96bac9，#85/7570880144。root本批另亲核IP arXiv math/0411496 Th4.5，未把其global §5的rankzero假设套原rank2。公开source85 named-path增量见 notes/source85-named-public-increments.md；并非截断compare的全仓库审计。
+
 ## 真实同步、规则及操作边界
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2

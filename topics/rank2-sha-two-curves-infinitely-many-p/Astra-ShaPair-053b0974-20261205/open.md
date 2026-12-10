@@ -55,6 +55,9 @@ R275实际(2,1) signed Euler系统在原A有非zero底胚，但原ground全零�
 
 R276校准实际signed A投影为非零donor因子乘原Kato类，原底胚阶e恰有理cyclotomic fine长度；全finite terminal一步给≤e+1个有向辅助素数后的非平扭中心非零。fine0不等于usual0，终末用真实finite-flat格/局部PT补付。仍没有原e的独立上界；任何辅助降阶及扭后中心非零均不能代替原无穷study p。
 
+
+R277由四已知MW点为每p,h选同两个有向素数，把两原Sha[p^h]各自同构到真正trace-zero u-Selmer；另一个已证rankzero cyclotomic window的Sha[u]斜率精确3/2+原corank，保全usual局部trace缺陷。该斜率没有独立upper，不能由每个receiver整个Sha有限推原群有限，也不能把同构误作已除掉whole excess。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
