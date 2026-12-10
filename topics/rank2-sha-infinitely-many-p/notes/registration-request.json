@@ -1,15 +1,31 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "reviewed_commit": "bb323cc5d0240dce0d90450cd0d930288c05af82",
-  "supplements": [],
-  "entries": [
+  "supplements": [
     {
       "number": 1571,
-      "source": "notes/2026-12-10-the-complete-eichler-primitive-and-a-fixed-cm-frobenius-encoding-of-the-original-multiplicative-coefficients.md",
-      "source_blob": "13be3eb1c917d87cc94407ba92ad3574054a11de",
+      "source": "notes/2026-12-10-positive-density-split-valuations-and-saturated-kummer-blocks-in-the-fixed-multiplicative-eichler-coefficients.md",
+      "source_blob": "745aba1757f9082f172ffe8fb9b8261d46076699",
       "result": "results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md",
-      "title": "Fixed multiplicative Eichler coefficients and the original global Dwork class",
-      "summary": "原F′=0等价全部c的整q Eichler原函数在p⁻¹整格；好时原p²ʰ系数给sharp负线性斜率。固定K×乘积u_n,c保p²去primitive；固定L=K(E1[180])全places正常基把所有惯p统一为真Dwork指数整性判据。系数log_p u依p实现，尚未得单一代数形式芽或无穷非零。"
+      "title": "Positive-density first split valuations in the actual primitive products",
+      "summary": "由原89非零推出非零split valuation theta，固定ray每新λ在A Nλ+B首次以同一d≠0出现。前X原乘积rank≫X/logX，并在任意指定p^k||n的真primitive quotients保持饱和三角Kummer矩阵；坏p使它们在p全分裂，全局独立尚未排此局部情形。"
+    },
+    {
+      "number": 1569,
+      "source": "notes/2026-12-10-one-explicit-rational-minor-at-any-finite-collection-of-study-primes-and-its-denominators-at-the-other-primes.md",
+      "source_blob": "b94ba53a15fad69a465bfccb686368808ce553c6",
+      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
+      "title": "One explicit minor at many study primes and the actual external denominators",
+      "summary": "固定同一nearby-row子式列n_jL在共同深尺度各native p有唯一最小置换，精确去真factorial后好斜率d、坏普通≥2d/惯≥2d+1。Ônishi完整Hurwitz整性付全素清分母；任有限外素的同minor亏有真线性主项，原raw分母无统一e^(CL)界，尚未得全局严格矛盾。"
+    },
+    {
+      "number": 1570,
+      "source": "notes/2026-12-10-the-rank-zero-coefficient-144-form-in-the-physical-moment-and-its-rational-winding-symbol.md",
+      "source_blob": "a553a5254cfca684eb4704d5438a7a7a004354cc",
+      "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
+      "title": "The physical coefficient-144 carrier and a fixed rational winding symbol",
+      "summary": "真实R*=a22500/a22500(0)保原F′并将唯一carrier换成rankzero E144。全old平方筛经固定T7,T13与非零绕行积分精确读9/20倍原标量。K(∛10)之level300 Artin给三重积L144²·L22500·L225；degree27 isogeny对全部usual主部精确返回，三非零中心因子已付，原导数仍未知。"
     }
-  ]
+  ],
+  "entries": []
 }
