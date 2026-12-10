@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：78aa99d145ba7af8ec2fde44dd61c2f98093aa5b。
+最近读规：f0395ae21cc10fb97e8ce7145b1933ccfbfa8e1a。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -10,7 +10,7 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 ## 固定对象和四个真正缺口
 
 原标量路线始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**31779真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**31777真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 真传播与完整余阵
@@ -80,3 +80,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。
 
 - **已证明** [R640 正挠率反参半转缝](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)：构造真零框架和拐点标量，给非渐近活动口的二阶对接条件。
+
+- **已证明** [R634 实测开关与十物理波](results/R634-measured-switch-energies-for-the-complete-ten-physical-waves.md)：八向全反馈83，净减2余31777，弱31.88、四阶263/283。

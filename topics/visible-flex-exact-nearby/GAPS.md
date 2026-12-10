@@ -13,6 +13,8 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 低端口怎样接完整余阵
 
+[实测两臂](results/R634-measured-switch-energies-for-the-complete-ten-physical-waves.md)已含十向估计；与全外部联合用八向，弱31.88及四阶263/283，余31777。
+
 [原列表重分](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)保八向，弱32.89及四阶263/290，余31779。
 
 [双向半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)保八向全三界，余31918。

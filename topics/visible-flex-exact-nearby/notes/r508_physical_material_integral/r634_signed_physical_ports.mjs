@@ -5,9 +5,9 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const [measured, original] = process.argv.slice(2).map(f=>JSON.parse(readFileSync(f)));
-const armProgram=fileURLToPath(new URL('r634_additional_complete_exterior_arms.mjs',import.meta.url));
-const orders=[[2,4,5,6,7,8,9,11,3],[2,3,6,9,8,5,11,12,4]];
+const [measured, original] = process.argv.slice(2,4).map(f=>JSON.parse(readFileSync(f)));
+const armProgram=fileURLToPath(new URL(process.argv[4]?'r634_physical_switch_arms.mjs':'r634_additional_complete_exterior_arms.mjs',import.meta.url));
+const orders=[[2,4,5,6,7,8,9,11,3,10],[2,3,6,9,8,5,11,12,4,15]];
 const index=orders.map((side,e)=>side.map(k=>{
   const i=original.physicalOrders[e].indexOf(k);
   if(i<0||measured.physicalOrders[e][i]!==k)throw Error('physical input order');
@@ -16,12 +16,12 @@ const index=orders.map((side,e)=>side.map(k=>{
 const S=[],N=[],scales=[S,N];
 const temp=mkdtempSync(join(tmpdir(),'r634-actual-arms-'));
 try{
- for(let left=0;left<9;left+=7){
-  const count=Math.min(7,9-left),ids=index.map(side=>Array.from({length:7},(_,k)=>side[left+k%count]));
+ for(let left=0;left<orders[0].length;left+=7){
+  const count=Math.min(7,orders[0].length-left),ids=index.map(side=>Array.from({length:7},(_,k)=>side[left+k%count]));
   const input={physicalMiddleLower:original.physicalMiddleLower,physicalOrders:ids.map((side,e)=>side.map(i=>original.physicalOrders[e][i]))};
   for(const key of ['literalMiddle','sourceCosts','nearForcing'])input[key]=original[key].map((rows,e)=>rows.map(row=>ids[e].map(i=>row[i])));
   const f=join(temp,'input.json');writeFileSync(f,JSON.stringify(input));
-  const arms=JSON.parse(execFileSync(process.execPath,[armProgram,f],{encoding:'utf8'}));
+  const arms=JSON.parse(execFileSync(process.execPath,[armProgram,f,...process.argv.slice(4,5)],{encoding:'utf8'}));
   for(const [e,rows] of arms.entries())for(const [k,row] of rows.slice(0,count).entries()){
    if(row.mode!==orders[e][left+k]||!(row.lowArm>0))throw Error('incomplete physical load');
    scales[e].push(Math.ceil(1e8*(row.lowArm*1.00000000001+1e-15)));
@@ -83,4 +83,8 @@ function certificate(n,limit){
  if(chi*10n**6n>=fee*den)throw Error('full return');
  return {dimension:n,denominator:String(den),rawInfinity:String(maxRow),rawOne:String(maxCol),north:x.map(String),south:y.map(String),chi:String(chi)};
 }
-console.log(JSON.stringify([certificate(8,[434066,80194401,1619987,253649307]),certificate(9,[790411,120803034,2630457,404783010])]));
+const limits=process.argv[4]?[[434066,71056940,1030773,142633208],[790411,106896388,1652733,227206090]]:
+ [[434066,80194401,1619987,253649307],[790411,120803034,2630457,404783010]];
+const solved=[certificate(8,limits[0]),certificate(9,limits[1])];
+if(process.argv[4])solved.push(certificate(10,[1254228,164341468,2735201,456748443]));
+console.log(JSON.stringify(solved));
