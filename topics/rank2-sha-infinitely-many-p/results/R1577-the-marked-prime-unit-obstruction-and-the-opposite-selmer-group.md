@@ -450,3 +450,39 @@ $$
                   \sum_{h\in H}P(h)Y(k^{-1}h)+Q(k)=0 .
 $$
 This is $PY^\#=-Q$ and proves (6). The computation determines the localizations of the global second factor in (2). Evaluating a class of degree two on an original strict degree-one class still requires its global compact pairing; the latter is not obtained by evaluating primary local pairings on its zero localizations.
+
+
+## 补证：Split admissible primes and the actual finite-to-singular cup
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-split-admissible-primes-for-the-auxiliary-elliptic-cup-and-its-finite-to-singular-comparison.md)。以下保留全部证明正文。
+
+# Split admissible primes for the auxiliary elliptic cup and its finite-to-singular comparison
+
+Let $K,E,p,T,\bar T,W,\eta$ be as in [the complete auxiliary separation theorem](../notes/2026-12-10-auxiliary-norm-one-prime-units-separate-the-full-ordinary-selmer-group.md). Write $A=\mathbf Z/p^a$, $G_a=H^1(G_{K,S},T/p^a)$ and $r_0=\dim_{\mathbf F_p} G_1$. At any prescribed finite $a$, the $r_0+1$ auxiliary split rational primes in that theorem can instead be chosen with the following simultaneous properties.
+
+1. The Frobenius at each oriented $\lambda$ and its conjugate is the identity on $E[p^a]$, and every $x\in G_a$ has zero localization there. Both $\eta$ and its conjugate also have zero localization modulo $p^a$.
+2. The degree-$p^a$ cyclotomic subfield at each conductor $\ell$ splits $p$ completely, and $\operatorname{ind}_\lambda(v_0)$ is a unit for $v_0=\pi/\bar\pi$. In particular the genuine first higher norm $d_\ell$ of [the Rubin–Stark formula](../notes/2026-12-10-first-higher-norms-of-marked-prime-units-and-their-cup-products-over-split-auxiliary-layers.md) has primitive singular localization at $\lambda$.
+3. The differences of oriented prime units have the same prescribed pair of $p$-adic local frames as before. The compact elliptic cups of the differences against $\eta$ give every functional on the full $G_a$, hence by restriction all the functionals on the usual Selmer subgroup, including those vanishing on its Mordell–Weil subgroup.
+
+We give the details because the individual local elliptic finite and singular groups now have rank one over $A$, whereas both groups vanished for the previous auxiliary primes. Here singular means the quotient by the unramified line at a good prime away from $p$.
+
+Put $N=G_{K(E[p^\infty])}$. Its maximal abelian pro-$p$ quotient has an action of the tame CM Cartan $\Delta$ by conjugation; the action factors through the abelian quotient $G_K/N$, so any lifts of $\Delta$ give the same action. In the two independent tame coordinates denote the fundamental characters by $\alpha,\beta$ and their Teichmüller lifts by the same letters. On $N$ the restrictions of the elliptic degree-one cocycles become homomorphisms. For $x,\eta$ and their conjugates their tame characters are among $\alpha,\alpha^{-1},\beta,\beta^{-1}$. None is $\alpha\beta$, the cyclotomic tame character. The Kummer homomorphisms of $p,v_0$ restricted to $N$ both have tame character $\alpha\beta$.
+
+The two Kummer homomorphisms have simultaneous image $(\mathbf Z/p^a)^2$ by the valuation, central-element, and Nakayama proof in the first higher norm formula. Projection to the $\alpha\beta$ idempotent in $\mathbf Z_p[\Delta]$ preserves these two coordinates. Lift a vector with values $(0,1)$ in the projected abelianization to $g\in N$. Then $g$ fixes $E[p^a]$, has both prescribed radical values, and all the indicated elliptic cocycles are zero on $g$. Each such assertion is independent of changing cocycle representatives on $N$. For any prescribed depth on the two marked ray coordinates, the commutators used below leave these coordinates identical.
+
+Use the two residual upper triangular representations from the separation theorem. Their adjacent entries are the column of $x_i$ for an $\mathbf F_p$-basis of $G_1$ and the row $\eta$, and the conjugate data. The four distinct tame characters separate these adjacent entries, and independence of the restrictions follows by the central-element identity on the Tate quotient. Consequently commutators $z_i$ in $N$ give the $i$th coordinate vector in the first center and zero in the conjugate center. At every depth, each of these commutators fixes the abelianized values: the Kummer radicals, the restrictions of *all* $x\in G_a$ and of $\eta$, and every abelian ray class. On the finite quotient recording the specified data, use Chebotarev at $g$ and $gz_i$ with a choice of orientation in $K$. Include the conjugate data and choose distinct good degree-one primes. This proves the first two assertions and the equality of the required rays.
+
+We specify the elliptic evaluation at these primes. For a pair of cocycles $\eta_a,x$ on $G_{K,S}$ use a scalar cochain with $d b_x=-\eta_a\cup x$. Such a cochain exists because $H^2(G_{K,S},A)=0$, as proved in the separation theorem. The difference prime unit $v_i$ has a unique Kummer primitive at the old places and both $p$-places as there. At an auxiliary place, the degree-one elliptic cocycles are unramified, their Frobenius values vanish, and Frobenius acts trivially on their modules. Hence these cocycles restrict to zero as cochains there. We may take the zero primitive for $\eta_a$ in the local compact cup. Altering that local primitive changes no evaluation on $G_a$ because every such $x$ restricts to zero. More intrinsically, take the compact cup on the open set omitting the auxiliary places and map it by extension of supports to the original compact group; its dual restriction tests all $G_a$.
+
+Subtracting the coboundary obtained from $v_i\cup b_x$ gives, at each auxiliary place, its signed valuation times $b_x(F_\lambda)$. There is no diagonal-character denominator: the two adjacent entries themselves vanish and the local restriction of $b_x$ is an unramified scalar homomorphism. Thus the change from $g$ to $gz_i$ gives the $i$th unit row modulo $p$ while the conjugate center is unchanged. These evaluations are compatible with coefficient injections from depth one, and $G_a[p]$ is the image of $G_1$ as in the separation theorem. The common annihilator is zero, which gives the asserted full dual.
+
+Finally, over $K_\lambda$ choose compatible generators of $\mu_{p^a}$, the tame $p$-quotient, and the indicated coefficient modules. Valuation is the singular localization on $H^1(K_\lambda,A(1))$, while a unit gives an unramified Kummer class. The exact local comparison for the first higher norm is, up to the common unit from that formula,
+$$
+       \partial_\lambda d_\ell=u\,\operatorname{ind}_\lambda(v_0).
+$$
+Indeed $v_\ell=\lambda/\bar\lambda$ has valuation $1$ and $v_0$ has valuation zero. Since the action at $\lambda$ is trivial, cupping with the unramified $\eta_a$ gives the degree-two residue
+$$
+ \operatorname{residue}_\lambda(d_\ell\cup\eta_a)
+       =\pm u\,\operatorname{ind}_\lambda(v_0)\,\eta_a(F_\lambda)
+$$
+in the chosen tame orientation, by the unramified/tame cup formula. For all the primes just constructed this residue is zero even though $\partial_\lambda d_\ell$ is primitive. The separation comes from the global scalar cochain and its central Frobenius values. This gives the finite-to-singular operation on the original coefficients without identifying a degree-two cup as a degree-one Kolyvagin class. A coefficient-linear map from the pure Kummer module $A(1)$ to $\bar T/p^a=W/p^a(1)$ is already zero over every auxiliary field in the split-at-$p$ towers: their completions at $\mathfrak p$ leave the nontrivial residual tame action on $W$ unchanged.

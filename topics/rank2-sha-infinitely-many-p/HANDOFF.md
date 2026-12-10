@@ -15,3 +15,9 @@
 惯性辅助层的负p-unit整格由唯一divisor w−cw生成，范数严格保原v0；opposite单位时同层η_L给原H²(BarT)上的分布，全部fiber和精确返回v0∪η。实际648旧标的Eisenstein一次矩分箱给Cor z_L=∏(1+r^-1)z_K、P群环unit及PY#=−Q，补齐第二系数两地方的整regulator行；augmentation非零仍未证。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
 
 实际同步：2026-12-10 06:52:49 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bb5e50d110eb557fb87aa9dcdc6867130df9c7b3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1577补证：Split admissible primes and the actual finite-to-singular cup
+
+全部辅助素可改为E[p^a]真分裂、所有原有限Selmer类及η当地为零，同时保p-unit原primitive singular项和完整compact对偶分离。实际有限—奇异杯积残数是u·indℓ(v0)η(Fℓ)=0；非零分离来自全局二阶中央cochain，未把H²杯积当作原H¹ Kolyvagin类或推出Sha上界。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
+
+实际同步：2026-12-10 06:52:52 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17e99a183cee6fabb0cf6bfb7475961419fca483**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -171,3 +171,5 @@
 2026-12-10 06:52:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1578补证：The true active children from one integrally corrected theta layer。在原双jet商O[X]/(X^{p^n}−1)^2中，(κ_n,λ_n)在真参考unit与反演下不变，完整质量/一阶矩给首次h及2p^(h−1)≤λ_h。λ_h的低p进数码γ_i强迫至少∏(γ_i+1)个真实active父盘，并有逐prefix下界。原signed theta整除完整Pollack多项式后，单层H≥⌊(n+1)/2⌋+κ_n+1即精确恢复这两个指标，不把raw单系数unit冒充ratio质量。完整源稿已逐字收录正式证明。
 
 2026-12-10 06:52:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：A cup-product distribution whose total trace is the original marked unit。惯性辅助层的负p-unit整格由唯一divisor w−cw生成，范数严格保原v0；opposite单位时同层η_L给原H²(BarT)上的分布，全部fiber和精确返回v0∪η。实际648旧标的Eisenstein一次矩分箱给Cor z_L=∏(1+r^-1)z_K、P群环unit及PY#=−Q，补齐第二系数两地方的整regulator行；augmentation非零仍未证。完整源稿已逐字收录正式证明。
+
+2026-12-10 06:52:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：Split admissible primes and the actual finite-to-singular cup。全部辅助素可改为E[p^a]真分裂、所有原有限Selmer类及η当地为零，同时保p-unit原primitive singular项和完整compact对偶分离。实际有限—奇异杯积残数是u·indℓ(v0)η(Fℓ)=0；非零分离来自全局二阶中央cochain，未把H²杯积当作原H¹ Kolyvagin类或推出Sha上界。完整源稿已逐字收录正式证明。
