@@ -29,11 +29,9 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
-[正帽物理、整盘材料及长弦缺口](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)：14物2704做16层全正钟，再接14物理步48457309418/J148848554041/art16359478698。末独网谱[.1834795,3.954571]、焦.991112。原2704两条长弦漏速已48458169264定位为高纬恒温光滑窄峰28.553/14.609。全覆盖位置/平滑包络及连续能量均待证，不能拿.64排未知极。
-
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[真恒轨二阶正帽](results/R940-one-complete-thick-chiral-cap-has-constant-orbit-curvature-and-two-prescribed-intrinsic-curvature-jets-on-its-entire-parabolic-edge.md)：新26962c54真整口kg≡−.13，完整正帽全边K=0/Kℓ=.49/Kℓℓ=0；新1035264远足+16384局胞全封，整帽滚动半径>.29999584、球半径<1.409475041、P余>4.51978e−6。原热帽ζ两点−209/119已由有向真角函数改正。内盘径g、负带与闭族仍欠。
+[真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，整帽/负腰须重验。原口5249点边谱[.71314,1.40278]仅P1。
 
 ## C exact jet extension
 

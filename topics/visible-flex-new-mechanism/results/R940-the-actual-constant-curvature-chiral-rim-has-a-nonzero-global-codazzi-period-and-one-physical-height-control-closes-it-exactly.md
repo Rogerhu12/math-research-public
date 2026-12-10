@@ -1,0 +1,51 @@
+# The periodic mixed curvature of the actual chiral edge
+
+## A constraint at the regular pole
+
+Consider a rotational disk with metric \(d\ell^2+J(\ell)^2du^2\), \(u\) of period \(2\pi\). Write \(k,m,n\) for the angular, mixed and radial entries of \(dN\) in the orthonormal angular/radial frame of a \(C^2\) immersion. A cross term depending only on the radius is removed by an angular shift on each annulus. Codazzi gives
+\[
+ (J^2m)_\ell=J\,\partial_u n .
+\]
+For example \(\nabla_{e_u}e_u=-(J'/J)e_\ell\), \(\nabla_{e_u}e_\ell=(J'/J)e_u\), and the frame is parallel in the radial direction. At \(C^2\) regularity, equality of the mixed derivatives of the normal and the Gauss formulas give this identity in distributions. Integrating over the circle first shows that \(J^2\int m\,du\) is constant. It vanishes at any regular pole by boundedness of the second form and \(J\to0\). It also vanishes at a product circle of a cylindrical spatial collar. Consequently
+\[
+                         \int_{\rm rim}m\,ds=0 .
+\]
+Reversing the chosen radial direction changes the sign. Marking a given curve by any speed does not change the zero condition. This concerns a prescribed orbit of an exact rotational metric. The result supplies no positive ppm lower bound for approximately matching metrics.
+
+## The integral on a real marked space curve
+
+Let \(T=X'/|X'|\), \(n_F,b_F\) be its Frenet frame, and let \(N=a n_F+b b_F\) be the prescribed normal, where \(b=c/\kappa\), \(a=-\sqrt{1-b^2}\). For \(V=N\times T\), \(m=N_s\cdot V\). Since \((a,b)\) lies in one open semicircle, its accumulated angle is zero. The Frenet equations give \(\int m\,ds=-\int\tau\,ds\).
+
+Let \(\theta\) be the azimuth of \(X'_h=(X'_1,X'_2)\). In the tangent plane of the tangent indicatrix the basis \(e_\theta=(-\sin\theta,\cos\theta,0)\), \(T\times e_\theta\) has connection \(T_z\,d\theta\). The Frenet normal lies in the semicircle centered at \(e_\theta\) when the horizontal turning determinant is positive. Thus its relative angle also has zero period. It follows that
+\[
+ \int\tau\,ds = I(X) = \int_0^1
+ \frac{X_z'\det(X'_h,X''_h)}{|X'|\,|X'_h|^2}\,dt .
+\]
+For the curve with member SHA `26962c54494a9d0d1f18f6474791db6914d731a40fab1c61ec488c180b72917c`, the determinant is everywhere \(>64.21442\). The directed result is
+\[
+            -5.314272446\,10^{-9}<I(X)<-5.314270579\,10^{-9}.
+\]
+In particular its given boundary cannot be an orbit of *any* exactly rotational regular disk realizing these space curve and normal data. Its earlier complete positive geometric cap and both prescribed boundary curvature jets remain valid. A separate direct integration of \(\det(X',X'',X''')|X'|/|X'\times X''|^2\) is wider and by itself does not establish the sign.
+
+## A new physical port with an exact zero
+
+Use the saved, exactly periodic dyadic control heights \(b(t)\) of the degree-nine cardinal spline selected by the fourth sampled sine. Set \(X_\lambda=X+\lambda b(t)e_z\) and construct its normal from the same constant \(c\) using its own Frenet frame. The horizontal turning determinant is independent of \(\lambda\). Direct differentiation gives
+\[
+ I'(X_\lambda)=\int_0^1 b'(t)\frac{\det(X'_h,X''_h)}{|X_\lambda'|^3}\,dt .
+\]
+Let \(d\) denote the saved binary number whose decimal round-trip is 1.2572260206613837e-9. At every parameter in \([-d,d]\), the directed lower derivative exceeds \(8.45549429569\) and the upper derivative is below \(8.45549429739\). The curvature is \(>.24541518>|c|\) throughout, so the normal remains defined. Since \(-I(X)/I'([-d,d])\) lies strictly inside \((-d,d)\), the intermediate value theorem and monotonicity give a unique exact zero. Its enclosure is
+\[
+                  6.28499102809\,10^{-10}<\lambda_*<
+                  6.28499323556\,10^{-10}.
+\]
+The definition uses the zero, the parent controls and the saved height controls, so no rounding of the root is part of the surface definition. This new spatial port has constant geodesic curvature and exactly zero mixed period. Its remaining spatial and intrinsic continuation conditions require verification on this specific object.
+
+Native run **48474788330**, job **148907596328**, trigger **cada84258b79e4705c17137b05756005e4035f50**, artifact **16367647686**, ZIP SHA `999e6b083bcd1148117e840363a93a63440136a91732e127efd9fbc8b5f27e56`, member SHA `b3facff91ed2ab8c89171a5be0be8aa46fe519b82f3fcda8c3333c5415ddd89d`. The 192-bit Arb computation splits every one of 1024 exact knot intervals four ways. A centered Taylor integral uses its point coefficients through degree seven and bounds the next coefficient on the whole subinterval. It checks the derivative on the complete search interval.
+
+## Whole physical meshes on the parent
+
+Run **48472827637/J148901037275**, trigger **083afdc7dea3c57339ecbe70d2229afd2e8b13e2**, artifact **16365938058**, ZIP `f3b826e7eb2e1c061f84b28225a14922d165b767c95f1982d570f69adbdee895`, polygon member `fcc29f77626d384403573f737f5b294a378e50d759a827e0c7cd1e2aa9b7b2c0`. The 8192 true center-node intervals, complete derivative bounds and positive thermal comparison enclose the support between parallel convex polygons with ball radii .2999999995698904 and .30042090113626263 (convex hulls of a space polygon plus a Euclidean ball). They simultaneously enclose the exact perimeter in \([6.395658715553681,6.395658715559898]\), with all prefixes priced. The projected rim has angular derivative numerator \(>3.62773\) and horizontal radius \(>.56720\) about the chosen center.
+
+For each of two independent angular/radial meshes, a dyadic convex combination of at most three sampled centers supplies an inner-ball ray intersection. A dyadic normal tested against every directed node supplies an upper support plane. Both are final witnesses independent of the floating feature search that proposes them. The resulting true radial ranges have maximum width below .000996 on both meshes. The ring labels use the same perimeter and spatial polar convention. The numerical piecewise-linear boundary energy relative to the corresponding flat mesh has spectra [.71172,1.40681] (1473 vertices) and [.71314,1.40278] (5249 vertices), rounded for display. Relative to independent ring mean tensors, the finer three-entry Gram extremes are .215144 and 3.836878. The worst elementwise vertex-to-smallest-edge singular-value uncertainty exceeds one on both meshes, so these spectral figures are discrete diagnostics. The ray position enclosures are directed. These computations all use the unadjusted 26962c54 shape.
+
+Run **48474764189/J148907516516**, trigger **d1d98cc16378920905cf3038f21e5d36d885dbae**, artifact **16367336640**, ZIP SHA `aaa972790b0a5f5988ab0e37620f7a4fecc6e0a1e9248c9067c3d9ca3b7ffd1c`. See the [complete positive-cap certificate](R940-one-complete-thick-chiral-cap-has-constant-orbit-curvature-and-two-prescribed-intrinsic-curvature-jets-on-its-entire-parabolic-edge.md).

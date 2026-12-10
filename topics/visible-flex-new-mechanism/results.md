@@ -6,6 +6,8 @@
 
 ## 最近结论
 
+- [真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，整帽/负腰须重验。原口5249点边谱[.71314,1.40278]仅P1。
+
 - [真恒轨二阶正帽](results/R940-one-complete-thick-chiral-cap-has-constant-orbit-curvature-and-two-prescribed-intrinsic-curvature-jets-on-its-entire-parabolic-edge.md)：新26962c54真整口kg≡−.13，完整正帽全边K=0/Kℓ=.49/Kℓℓ=0；新1035264远足+16384局胞全封，整帽滚动半径>.29999584、球半径<1.409475041、P余>4.51978e−6。原热帽ζ两点−209/119已由有向真角函数改正。内盘径g、负带与闭族仍欠。
 - [旧热口严退与真恒κg新口](results/R940-the-frozen-chiral-rim-has-varying-geodesic-curvature-and-is-replaced-by-one-exactly-constant-curvature-orbit.md)：0975d1ef两已指真点kg差>.00411925，任何钟均非一个精确径g的整轨道；同物20正图细网谱[.63066,1.58766]，原管仍有效。新26962c54用dyadic周期X和Frenet法，弧长钟后kg≡binary −.13，须自己重付全域曝光、负带及闭g。
 - [同抛物口可动正帽](results/R940-the-thermal-chiral-cap-has-a-thick-family-of-real-support-changes-including-directions-touching-the-whole-parabolic-rim.md)：40个真可行支持体的凸组合再加34个可触及边的真Fourier物控，完整正帽半径>.29440012458、点球半径<1.412675730、P余>.00004708855；显式补偿材图全正且二迹真同。11物步后空间细网12模能[.83046,1.20547]，全Gram[.21742,2.97306]。完整闭g仍欠。
