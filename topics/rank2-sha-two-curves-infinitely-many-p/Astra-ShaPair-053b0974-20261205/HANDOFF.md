@@ -26,16 +26,22 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md)：任 α<5/12，任大窗 ≫X^(1−α−ε)/log X 个原研究素数，同时对两条曲线所有 R329 外惰素数有 ℓ≫p^α、ℓ^e≫p³log p，保留五轴射线。已核 Thorner–Zaman Cor3.1 及例外零区域。未上控范数。
 
+## R336：只用正整数次 CM 幂的差分
+
+[全证](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md)：同一表 a=1+(p²−1)p^qj>1，j≤B+1，B≤(1/2+o(1))p²，H=v_p(B!)。Fitt₁ 的块最小赋值 U₁；固定 2s>H，whole 有限等价于某 q 有 U₁(q+s)−U₁(q)<2s−H。真野层控制并显算取样损失。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 9c0e9f14fb2cc5997f973c9ae5a2ff0a3492a501
-- native_public_pull_observed_utc: 2026-12-10 10:07:18 UTC
+- native_public_read_commit: 73703e344f926aaf746a6bb3ff9bd745ca21e561
+- native_public_pull_observed_utc: 2026-12-10 10:14:54 UTC
 - api_public_read_commit: b5ae446eb7a4fa1849d3080fc1c2c4bc2acf33d3
 - api_public_read_observed_utc: 2026-12-10 10:03:20 UTC (not a literal pull)
 
 逐次读点见上期交接及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私库已恢复正常实际拉取，私有读点另在本地交接，根规则同，干净。每次pull只读README变更，双库每小时至少一次。H<10000B、open<30000B、单文<100000B、log条≤5行，逐结论推，nFF即重基再推。协调 #85。
 2026-12-10 10:04:15 UTC 公库恢复实际pull e37fde531bcdc3c4924527535ce5fae9c5ca6e73 双规则同。
+
+2026-12-10 10:14:54 UTC 公库恢复实际pull 73703e344f926aaf746a6bb3ff9bd745ca21e561 双规则同。R336 离线时 GitHub API 限流未写入，已恢复原生。

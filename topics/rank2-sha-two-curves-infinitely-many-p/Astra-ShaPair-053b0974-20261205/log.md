@@ -325,3 +325,6 @@ The actual divided determinant characters span exactly the first Fitting ideal t
 
 ### R335 — 第五位每个外惰素数的幂次下界
 Eliminate the first logarithmically many CRT representatives while retaining a power-sized family of study primes for both original curves.
+
+### R336 — 只用正整数次 CM 幂的差分
+Only positive integral tensor powers on one fixed arc, with a common sampling block, explicit cap and factorial loss.

@@ -34,3 +34,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R335: 第五位每个外惰素数的幂次下界
 要上控这些强制外因子的总贡献；各自下界还不矛盾。 [R335](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md).
+
+### R336: 只用正整数次 CM 幂的差分
+要对无穷研究素数上控一条真块差，远离中心的单点非零不够。 [R336](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md).

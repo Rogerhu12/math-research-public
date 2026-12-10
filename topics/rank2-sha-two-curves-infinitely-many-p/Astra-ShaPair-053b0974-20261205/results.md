@@ -380,3 +380,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.334.** [All divided characters and a joint prime selection](results/R57-three-hundred-thirty-fourth-supplement-divided-stark-determinants-and-the-joint-original-kummer-cell.md). The actual divided determinant characters span exactly the first Fitting ideal times the primitive strict Kummer character on each curve.
 
 - **R57.335.** [Every odd inert auxiliary divisor](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md). Eliminate the first logarithmically many CRT representatives while retaining a power-sized family of study primes for both original curves.
+
+- **R57.336.** [Positive integral CM powers only](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md). Only positive integral tensor powers on one fixed arc, with a common sampling block, explicit cap and factorial loss.
