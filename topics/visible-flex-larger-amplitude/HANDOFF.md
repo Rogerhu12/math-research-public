@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 671037c89629304e10053384511dc10e904673fa
+Latest README comparison: ae98b3c5e7edd164c5dc2453e73cae18e3a465f7
 
 Previous fixed-input results R1584 through R1591, including the R1585 sign correction, are indexed in [results](results.md). The mixed curvature response for increasing z is +Y sin(jq), reversed for decreasing z. R1590 excludes the specific R1586 hard terminal; R1591 supplies the closed S4 moving patches used in R1595. R1594 fixes a thick 2/3 root and excludes the mirrored waist-antipode witness.
 
@@ -21,3 +21,5 @@ Previous fixed-input results R1584 through R1591, including the R1585 sign corre
 [R1599](results/R1599-two-finite-parabolic-caps-on-the-thick-matched-sphere.md) realizes both complete polar caps of the R1594 sphere through finite independent isometries with disjoint signed tubes of radius $1.174$. The true initial diameter is below $11.74$; a $4.71$ outward pole stroke certifies the material threshold, and the nonumbilic positive-curvature pole forces image change in any embedded completion. The connecting annulus still needs the same metric and reach; [whole-width position fits](notes/2026-12-10-r1599-two-exact-caps-and-the-connecting-annulus.md) have final Gram errors $.6044$ and $.5891$.
 
 [R1600](results/R1600-a-thick-dihedral-sphere-with-a-macroscopic-material-relabelling.md) fixes a closed embedded sphere with its exact induced dihedral metric, finite intrinsic isometry group, $D_0<3.28$ and reach at least $.329$. Its quarter relabelling has full Euclidean material distance at least $.664>.20243D_0$. The definiteness labels agree under the adjacent material mirror on the whole sphere. An exact continuous isometric segment from the initial world to a realization of this mirror would give a noncongruent image and the full marked motion. [The tested finite cells](notes/2026-12-10-r1600-frozen-dihedral-metric-and-reflection-cell-budgets.md) miss the complete Gram tolerance.
+
+[R1600 supplement](results/R1600-supplement-a-whole-thick-motion-with-an-exact-finite-dihedral-waist-belt.md) gives the same initial sphere a closed, strong-spatial-$C^2$ movie whose whole reach stays at least $.329>.1D_0$, with a noncongruent image and full $E(3)$ material distance at least $.664>.20243D_0$. One positive-width waist belt and open disks about both poles preserve the exact full initial metric throughout. The remaining common-metric problem is confined to the two compact intervening annuli. All 32 outward numerical Cauchy transports stopped before the pole audit.
