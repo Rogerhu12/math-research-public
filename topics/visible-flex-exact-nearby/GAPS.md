@@ -15,7 +15,9 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 [先前同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。
 
-[三个完整物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：两端原物理2、3、4与全外组一起解，现余**37380=37380迹+3控−3物理方向**。未证余阵自身、全域开环及移动逆。低头[物理358双残差](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)须在原坐标并计全部三向恢复。
+[直接计入三向回传](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：双向整外逆弱<42.68，四阶259/357；现余**34660=34660迹+3控−3物理方向**，全余阵及移动逆未证。
+
+[三个完整物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：两端原物理2、3、4与全外组一起解，当时余**37380=37380迹+3控−3物理方向**。未证余阵自身、全域开环及移动逆。低头[物理358双残差](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)须在原坐标并计全部三向恢复。
 
 [同一小档先去两物理方向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680、继四组20联合，完整物理行列式<−7.6733；原余**37381=37380迹+3控−2物理方向**。未证该余阵自身及全移动逆。
 

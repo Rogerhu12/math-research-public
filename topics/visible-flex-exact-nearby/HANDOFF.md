@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：1f9208a781bc8ddd1477fa4d7843d44ac54e695f。
+最近读规：10bb768b823065975c1da74577283f0ce39b7a9d。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**37380真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**34660真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 真传播与完整余阵
@@ -69,8 +69,10 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 全十二组及两物理向同逆](notes/2026-12-10-e68bc6c3-R634-two-directed-physical-arms-in-the-whole-exterior.md)：原余37381档，两方向弱<80.551、四导强<584.643/656.692，含指定高源的起发物理高度。
 
-- **已证明** [R634 完整第三物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：南北原2、3、4，三阶逆<2.311，含全外逆弱<77.44、四导<465/627；现余37380。
+- **已证明** [R634 完整第三物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：南北原2、3、4，三阶逆<2.311，含全外逆弱<77.44、四导<465/627；当时余37380。
 
 - **已证明** [R634 全角首项共同价1700降至822](results/R634-the-full-first-insertion-on-both-physical-feet.md)：同脚完整积分、异脚合用两导数与真beta读数，原24576起所有掩码；余史分计。
 
 - **已证明** [R634 完整两正域的体力响应](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：指定路径增强源在零转折高度的两翼合计能量范数<3.572e−5；仍须接两界面与全负带。
+
+- **已证明** [R634 三向物理回传先消](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：原真两帽十二组再消2720，含三个物理方向的弱逆<42.68、移位四导<259/357，余34660。

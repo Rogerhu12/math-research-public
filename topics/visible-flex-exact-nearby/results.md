@@ -73,3 +73,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 全角首项共同价1700降至822](results/R634-the-full-first-insertion-on-both-physical-feet.md)：同脚完整积分、异脚合用两导数与真beta读数，原24576起所有掩码；余史分计。
 
 - **已证明** [R634 完整两正域的体力响应](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：指定路径增强源在零转折高度的两翼合计能量范数<3.572e−5；仍须接两界面与全负带。
+
+- **已证明** [R634 三向物理回传先消](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：原真两帽十二组再消2720，含三个物理方向的弱逆<42.68、移位四导<259/357，余34660。
