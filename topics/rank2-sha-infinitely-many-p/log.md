@@ -139,3 +139,5 @@
 2026-12-10 17:47:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1649补证：The complete tame average of the translated tangent。从两个不同单位平移恢复原切向前两位，并确定驯平均卷积模平方的完整格。
 
 2026-12-10 17:47:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1648补证：Individual translates and the two unit coordinates。十三同源各平移与逐层相位明确，原导数化为固定二次域两单位坐标的对数导数差。
+
+2026-12-10 17:47:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1651。任意剩余维数下，真实初始阶给出原Sha[p]维数上界；指数不增的导子旗标逐次给出一组基及末端迹零簇的整个主部消失。
