@@ -187,3 +187,5 @@
 2026-12-10 18:16:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1663。原除法商投到固定Robert系统的增广为四十一，除指定例外为单位。
 
 2026-12-10 18:16:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1664。原循环原像给整环一致化元、全局非幂及精确辅助幂剩余。
+
+2026-12-10 18:35:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1663补证：Full Robert coordinates along one auxiliary ray。同一辅助射线在所有深度保持Robert真双坐标的满Kummer像。
