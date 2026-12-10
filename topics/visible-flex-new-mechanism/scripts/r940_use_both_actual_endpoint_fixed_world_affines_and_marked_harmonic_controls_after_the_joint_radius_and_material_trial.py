@@ -50,19 +50,35 @@ class Current:
         return s*(F+d*n),s*(T+d*N),n,N
 
 
+
+def endpoint_bounds(A,ticks):
+    Q=[arb(int(z))/DEN for z in ticks]
+    a,b,c,h,k,l=Q
+    centers=[1+a,1+b,1+c];radii=[abs(h)+abs(k),abs(h)+abs(l),abs(k)+abs(l)]
+    low=min((x-y).lower() for x,y in zip(centers,radii)).sqrt().lower()
+    high=max((x+y).upper() for x,y in zip(centers,radii)).sqrt().upper()
+    inverse_error=max(abs(1/low-1).upper(),abs(1/high-1).upper())
+    signed=[(low*(arb(x).lower()-inverse_error/arb(2).sqrt())).lower() for x in A.mark]
+    image=(low*(arb(A.image).lower()-inverse_error*A.D)).lower()
+    return signed,image
+
+
 def fit(A,clock):
     q=unique_rows(np.vstack((points((35,39),.417),A.qh[::11],A.g['BG'].x[::7],A.hot[:,1:])))
     H=A.ref.at(q);shape=(33,37);hq=points(shape);Href=A.ref.period(shape)
-    controls=np.zeros((4,len(clock),6),dtype=np.int64);audit=[];rows=[]
+    W=np.linalg.inv(np.linalg.cholesky(Href)).T
+    probes=np.column_stack((W[:,0],(W[:,0]+W[:,1])/np.sqrt(2)))
+    controls=np.zeros((7,len(clock),6),dtype=np.int64);audit=[];rows=[]
     _,T0,n0,N0=A.frame(0.,hq)
     original,_=integral_rows(T0,n0,N0)
     for j,t in enumerate(clock):
-        if t==0. or t==1.:continue
+        if t==0.:continue
         F,T,n,N=A.frame(t,q,True)
         hF,hT,hn,hN=A.frame(t,hq)
         P=Periods(hT.reshape(*shape,2,3));J,v=harmonic_rows(P,Href)
         values0,extra=integral_rows(hT,hn,hN)
         M,c0=marked_rows(P);cstar=marked_coordinates(Href)
+        fixed,_=harmonic_rows(P,Href,probes)
         if not audit or (t>.46 and len(audit)==1) or (t>.91 and len(audit)==2):
             from scipy.linalg import eigh
             _,dirs=eigh(P.H,Href);dx=np.array([.3,-.18,.1,.14,.21,-.09]);h=2**-15;res=[]
@@ -78,8 +94,21 @@ def fit(A,clock):
         record=[]
         for i,(trust,hweight,guard) in enumerate(((.009,0.,.9997),(.021,2.7,.9994),(.036,5.,.999)),start=1):
             step,stat=sl.fit(trust,hweight,guard)
-            controls[i,j]=np.rint(DEN*step).astype(np.int64);record.append(stat)
-        rows.append([np.linalg.svd(np.vstack((M,extra)),compute_uv=False).tolist(),record])
+            ticks=np.rint(DEN*step).astype(np.int64)
+            if t!=1.:
+                controls[i,j]=ticks
+            else:
+                for backtrack in range(18):
+                    trial=np.rint(ticks/(2**backtrack)).astype(np.int64)
+                    marks,image=endpoint_bounds(A,trial)
+                    if min(marks)>arb('.3') and image>0:
+                        ticks=trial;break
+                else:ticks=np.zeros(6,dtype=np.int64)
+            controls[i+3,j]=ticks;record.append(stat)
+        orthonormal=np.array([1.,1.,1.,1/np.sqrt(2),1/np.sqrt(2),1/np.sqrt(2)])
+        sigma=float(np.linalg.svd(np.vstack((fixed,extra))*orthonormal,compute_uv=False)[-1])
+        rho=min(.125,sigma/(4*np.sqrt(87.25)))
+        rows.append([sigma,rho*sigma/2,record])
     if np.max(abs(controls))/DEN*3>=.2:raise ArithmeticError('affine control diameter escaped positive window')
     return controls,rows,audit
 
@@ -120,7 +149,8 @@ def main():
     bank,models,audit=fit(A,clock)
     # Backtracks are actual additional controls; all material labels and endpoint embeddings are preserved.
     bank=np.concatenate((bank,np.rint(bank[1:]*.5).astype(np.int64),np.rint(bank[1:]*.25).astype(np.int64)))
-    ids=list(range(len(bank)))
+    _,distinct=np.unique(bank.reshape(len(bank),-1),axis=0,return_index=True)
+    bank=bank[np.sort(distinct)];ids=list(range(len(bank)))
     q=unique_rows(np.vstack((points((45,49),.367),A.qh[::5],A.hot[:,1:])))
     work,at=assess(A,clock,bank,np.unique(np.r_[clock,A.ts[::3],(np.arange(59)+.447)/59]),q,ids,'metric')
     times=np.unique(np.r_[A.ts,clock,(np.arange(97)+.647)/97])
@@ -130,10 +160,12 @@ def main():
     gq=unique_rows(np.vstack((points((45,49),.487),A.g['BG'].x[::4],wh.reshape(-1,3)[:,1:])))
     feet,_=assess(A,clock,bank,times,gq,eligible,'feet')
     hgrid=(49,55);modes=assess(A,clock,bank,np.unique(np.r_[clock,A.ts[::3],0.,1.]),points(hgrid),ids,'h',hgrid)
-    valid=[i for i,v in zip(eligible,feet) if i and v[2:].max()<1.]
+    macro=[endpoint_bounds(A,row[-1]) for row in bank]
+    valid=[i for i,v in zip(eligible,feet) if i and v[2:].max()<1. and min(macro[i][0])>arb('.3') and macro[i][1]>0]
     selected=min(valid,key=lambda i:held[i,:2].max()) if valid else 0
-    info=dict(parent=ID,world=A.world,target=A.ref.sha,initial_D=str(A.D),signed=A.mark,image=A.image,
-        minimum_four_integral_response_singular_value=min(z[0][-1] for z in models),
+    info=dict(parent=ID,world=A.world,target=A.ref.sha,initial_D=str(A.D),signed=[str(z) for z in macro[selected][0]],image=str(macro[selected][1]),
+        terminal_marks=[[list(map(str,sign)),str(im)] for sign,im in macro],
+        minimum_four_integral_response_singular_value=min(z[0] for z in models),numerical_four_integral_log_target_radius=min(z[1] for z in models),
         selected=selected,independent=held.tolist(),working=work.tolist(),witnesses=wh.tolist(),geometry_indices=eligible,
         geometry=feet.tolist(),period_area_and_positive_mass=modes.tolist(),derivatives=audit,grid=[len(times),len(qh),len(gq)])
     report(o,OUTPUT,info)

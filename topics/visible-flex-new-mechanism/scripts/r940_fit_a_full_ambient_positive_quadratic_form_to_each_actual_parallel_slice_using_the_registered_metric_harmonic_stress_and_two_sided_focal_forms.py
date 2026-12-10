@@ -23,8 +23,9 @@ def transform(F,T,n,N,p):
     return F@L,T@L,nn,dN
 
 
-def harmonic_rows(P,H):
-    _,dirs=eigh(P.H,H);out=[];rhs=[]
+def harmonic_rows(P,H,dirs=None):
+    if dirs is None:_,dirs=eigh(P.H,H)
+    out=[];rhs=[]
     n=np.cross(P.T[...,0,:],P.T[...,1,:]);n/=np.linalg.norm(n,axis=-1)[...,None]
     projector=np.array([1.,1.,1.,0.,0.,0.])-covector(n)
     for v in dirs.T:
