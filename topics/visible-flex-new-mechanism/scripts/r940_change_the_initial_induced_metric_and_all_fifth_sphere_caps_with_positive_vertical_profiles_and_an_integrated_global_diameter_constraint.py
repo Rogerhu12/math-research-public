@@ -106,12 +106,27 @@ class PhysicalAudit(DiskAudit):
         v=np.linalg.solve(np.linalg.cholesky(q[1:3]@q[1:3].T),z[1:3])
         return float(np.max(abs(np.linalg.eigvalsh(v@v.T)-1))),float(bank.RNEW*np.max(abs(tensor(z[None])[3])))
 
+def regular_polar_path_quadrature(points,edges,requested):
+    """Open composite Gauss nodes on each actual segment, including segments that pass through the pole."""
+    for order in range(requested,requested+16):
+        nodes,weights=np.polynomial.legendre.leggauss(order)
+        parameters=np.concatenate([(part+(1.+nodes)/2.)/4. for part in range(4)])
+        safe=True
+        for start in range(0,len(edges),128):
+            pair=edges[start:start+128];origin=points[pair[:,0]]
+            d=points[pair[:,1]]-origin
+            samples=origin[:,None,:]+parameters[None,:,None]*d[:,None,:]
+            if np.any(np.sum(samples*samples,axis=2)<1e-13):
+                safe=False
+                break
+        if safe:return parameters,np.tile(weights/8.,4),order
+    raise ArithmeticError('no regular polar quadrature rule on every material segment')
+
 class RouteTable:
     def __init__(self,body,profile,data,order,range_):
         self.profile=profile;self.bounds=range_
         ids=data['edges'];edge=ids[np.all(ids>0,axis=1)];p=data['coord']
-        s,w=np.polynomial.legendre.leggauss(order)
-        s=np.concatenate([(i+(s+1)/2)/4 for i in range(4)]);self.w=np.tile(w/8,4)
+        s,self.w,self.order=regular_polar_path_quadrature(p,edge,order)
         blocks=[]
         for j in range(0,len(edge),16):
             e=edge[j:j+16];a=p[e[:,0]];d=p[e[:,1]]-a
@@ -235,7 +250,7 @@ def direction(body,profile,c,route,data,kept,eps,trust,limits):
     return cc,dict(rows=len(bounds),bounds=sol.x[-3:].tolist(),height_only_invariant=max(witness),all_phase_witnesses=witness,independent_positive_slope_floor=max(local),all_local_slope_tests=local)
 
 
-def main(root,aux,out):
+def main(root,aux,out,recovered=None):
     import json
     from fractions import Fraction
     W,rim,old,tab,five=restore(root,aux)
@@ -256,7 +271,7 @@ def main(root,aux,out):
     if err>2e-9:raise ArithmeticError(('inconsistent actual initial material position or tangent',err))
     maxz=float(Fraction(budget['diameter_upper']))/2.
     profile=HeightProfile(np.linspace(H+1e-5,maxz+.06,13));c=np.zeros((len(TIMES),profile.n));limits=(.42,1.72)
-    route=RouteTable(body,profile,data,10,limits);kept={}
+    kept={}
     for t,y,v in prev.get('kept',prior['kept']):
         if y<1:kept.setdefault(float(t),set()).add((y,v))
     out.mkdir(exist_ok=True);file=out/'one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json'
@@ -264,7 +279,7 @@ def main(root,aux,out):
                 source_independent=prev['independent'],angular_controls=angular.tolist(),waist_extension_order=prior['m'],
                 waist_extension_sigma=prior['sigma'],world_coefficients=old.tolist(),diameter=budget,
                 height_breaks=profile.u.tolist(),time=TIMES.tolist(),degree=profile.k,steps=[],trials=[],coef=c.tolist())
-    stamp=lambda:file.write_text(json.dumps(record));stamp()
+    stamp=lambda:file.write_text(json.dumps(record))
     zero=np.zeros_like(old)
     def audit(co,table,nt,nn,nu,energy,search):
         V=PhysicalHeight(body,profile,co);P=table.graph(V,data);fem=bank.MatrixEnergy(V,*energy);A=PhysicalAudit(V,nn,nu,.383)
@@ -280,38 +295,59 @@ def main(root,aux,out):
             V.cache.clear()
         oldcontact=val['contact'];val['contact']=max(oldcontact,peak);val['score']+=1.5*(val['contact']-oldcontact);val['cylindrical_window']=cinfo
         return val
-    cur=audit(c,route,15,33,91,(15,39),5);record['initial']=cur;stamp()
-    ferr=0.
-    rng=np.random.default_rng(89)
-    for t in (.0,.41,1.):
-        y=rng.uniform(.003,.999,57);v=rng.uniform(0.,1.,57);q=body.any(t,np.c_[y,v]).z
-        cc=rng.uniform(-.37,.52,profile.n);cc[:2]=0.;cc[-2:]=0.;a=profile.transform(q,cc,12);b=profile.transform(q,cc,23)
-        ferr=max(ferr,float(np.max(abs(a-b))))
-        vals,_,n0,k0,_=tensor(q);vals2,_,n1,k1,_=tensor(b);B,D=profile.basis(q[:,0,2]);v0=1.+B@cc;vp=D@cc
-        P=q[:,1:3,2];pg=P[:,:,None]*P[:,None,:];G=vals+(v0-1.)[:,None,None]*pg
-        nz=n0[:,2];sv=np.sqrt((1.-nz**2)*v0**2+nz**2*v0);oldII=np.einsum('ni,nji->nj',n0,q[:,3:])
-        ip=P[:,0];jp=P[:,1];newII=(v0[:,None]*oldII+.5*(nz*vp)[:,None]*np.c_[ip*ip,ip*jp,jp*jp])/sv[:,None]
-        err=max(np.max(abs(vals2-G)),np.max(abs(np.einsum('ni,nji->nj',n1,b[:,3:])-newII)))
-        if err>2e-8:raise ArithmeticError(('actual world two-jets disagree with height focal formulas',err))
-    if ferr>1e-10:raise ArithmeticError(('positive height integral independent orders',ferr))
-    record['position_quadrature_error']=ferr;print('SOURCE WITH THE ENTIRE TRUE INITIAL METRIC AND ITS VERTICAL COVECTOR',cur['gram'],cur['focus'],cur['network_peak'],ferr,flush=True)
-    trust=.29
-    for j in range(4):
-        cc,model=direction(body,profile,c,route,data,kept,max(.025,cur['gram']-.09),trust,limits)
-        record['latest_model']=model;stamp();good=False
-        for frac in (1.,.5,.25,.125):
-            trial=(1.-frac)*c+frac*cc;cert=profile.primitive_certificate(trial[0])
-            if not cert['diameter_comparison'] or not cert['diffeomorphism']:continue
-            val=audit(trial,route,15,33,91,(15,39),4)
-            row=dict(step=j,factor=frac,coef=trial.tolist(),initial_diameter_certificate=cert,gram=val['gram'],focus=val['focus'],contacts=val['contact'],
-                     network=val['network_peak'],energy=val['energy_peak'],score=val['score'],worst=val['worst_focal']);record['trials'].append(row);stamp()
-            if val['score']<cur['score']-1e-5 and val['gram']<=cur['gram']+.0005 and val['focus']<=cur['focus']+.001 and val['contact']<=cur['contact']+.0006:
-                c=trial;cur=val;record['coef']=c.tolist();record['steps'].append(row);stamp();good=True
-                print('ATTAINED CHANGE OF THE INITIAL INDUCED METRIC AND THE COMPLETE PHYSICAL CAP FAMILY',j,frac,val['gram'],val['focus'],val['contact'],val['network_peak'],val['energy_peak'],flush=True);break
-        trust=min(.34,1.15*trust) if good else .38*trust
-        if trust<.015:break
-    route=RouteTable(body,profile,data,19,limits);final=audit(c,route,33,62,181,(27,67),21)
-    record.update(independent=final,initial_diameter_certificate=profile.primitive_certificate(c[0]),kept=[[t,*p] for t,a in kept.items() for p in sorted(a)]);stamp()
+    if recovered is None:
+        stamp()
+        route=RouteTable(body,profile,data,10,limits)
+        cur=audit(c,route,15,33,91,(15,39),5);record['initial']=cur;stamp()
+        ferr=0.
+        rng=np.random.default_rng(89)
+        for t in (.0,.41,1.):
+            y=rng.uniform(.003,.999,57);v=rng.uniform(0.,1.,57);q=body.any(t,np.c_[y,v]).z
+            cc=rng.uniform(-.37,.52,profile.n);cc[:2]=0.;cc[-2:]=0.;a=profile.transform(q,cc,12);b=profile.transform(q,cc,23)
+            ferr=max(ferr,float(np.max(abs(a-b))))
+            vals,_,n0,k0,_=tensor(q);vals2,_,n1,k1,_=tensor(b);B,D=profile.basis(q[:,0,2]);v0=1.+B@cc;vp=D@cc
+            P=q[:,1:3,2];pg=P[:,:,None]*P[:,None,:];G=vals+(v0-1.)[:,None,None]*pg
+            nz=n0[:,2];sv=np.sqrt((1.-nz**2)*v0**2+nz**2*v0);oldII=np.einsum('ni,nji->nj',n0,q[:,3:])
+            ip=P[:,0];jp=P[:,1];newII=(v0[:,None]*oldII+.5*(nz*vp)[:,None]*np.c_[ip*ip,ip*jp,jp*jp])/sv[:,None]
+            err=max(np.max(abs(vals2-G)),np.max(abs(np.einsum('ni,nji->nj',n1,b[:,3:])-newII)))
+            if err>2e-8:raise ArithmeticError(('actual world two-jets disagree with height focal formulas',err))
+        if ferr>1e-10:raise ArithmeticError(('positive height integral independent orders',ferr))
+        record['position_quadrature_error']=ferr;print('SOURCE WITH THE ENTIRE TRUE INITIAL METRIC AND ITS VERTICAL COVECTOR',cur['gram'],cur['focus'],cur['network_peak'],ferr,flush=True)
+        trust=.29
+        for j in range(4):
+            cc,model=direction(body,profile,c,route,data,kept,max(.025,cur['gram']-.09),trust,limits)
+            record['latest_model']=model;stamp();good=False
+            for frac in (1.,.5,.25,.125):
+                trial=(1.-frac)*c+frac*cc;cert=profile.primitive_certificate(trial[0])
+                if not cert['diameter_comparison'] or not cert['diffeomorphism']:continue
+                val=audit(trial,route,15,33,91,(15,39),4)
+                row=dict(step=j,factor=frac,coef=trial.tolist(),initial_diameter_certificate=cert,gram=val['gram'],focus=val['focus'],contacts=val['contact'],
+                         network=val['network_peak'],energy=val['energy_peak'],score=val['score'],worst=val['worst_focal']);record['trials'].append(row);stamp()
+                if val['score']<cur['score']-1e-5 and val['gram']<=cur['gram']+.0005 and val['focus']<=cur['focus']+.001 and val['contact']<=cur['contact']+.0006:
+                    c=trial;cur=val;record['coef']=c.tolist();record['steps'].append(row);stamp();good=True
+                    print('ATTAINED CHANGE OF THE INITIAL INDUCED METRIC AND THE COMPLETE PHYSICAL CAP FAMILY',j,frac,val['gram'],val['focus'],val['contact'],val['network_peak'],val['energy_peak'],flush=True);break
+            trust=min(.34,1.15*trust) if good else .38*trust
+            if trust<.015:break
+    else:
+        for key in ('world_coefficients','angular_controls','waist_extension_order','waist_extension_sigma','time','height_breaks','degree','diameter'):
+            if recovered[key]!=record[key]:
+                raise ValueError(('the saved height field has a different physical parent',key))
+        if not recovered.get('steps') or recovered['coef']!=recovered['steps'][-1]['coef']:
+            raise ValueError('the saved height coefficients are not the last accepted physical step')
+        c=np.asarray(recovered['coef'],float)
+        if c.shape!=(len(TIMES),profile.n) or not np.isfinite(c).all():
+            raise ValueError('invalid saved height controls')
+        cert=profile.primitive_certificate(c[0])
+        if cert!=recovered['steps'][-1]['initial_diameter_certificate'] or not cert['diameter_comparison'] or not cert['diffeomorphism']:
+            raise ArithmeticError('the attained initial height field failed its exact diameter check')
+        if any(not profile.primitive_certificate(row)['diffeomorphism'] for row in c):
+            raise ArithmeticError('a recovered height derivative lost positivity')
+        record=recovered.copy()
+        record['recovered_accepted_height_field']=True
+        stamp()
+        print('RESTORED THE SAVED HEIGHT COEFFICIENTS AND EXACT INITIAL DIAMETER CERTIFICATE',len(record['steps']),cert,flush=True)
+    route=RouteTable(body,profile,data,20,limits);final=audit(c,route,33,62,181,(27,67),21)
+    record.update(independent=final,independent_route_quadrature_order=route.order,initial_diameter_certificate=profile.primitive_certificate(c[0]),kept=[[t,*p] for t,a in kept.items() for p in sorted(a)]);stamp()
     last=PhysicalHeight(body,profile,c);envelope=boundary_path_envelope(route.graph(last,data),rim,last)
     record['terminal_rim_registration']=envelope
     if stages and 'initial_waist_speed_upper' in prev['moment_enclosures']:
@@ -322,4 +358,5 @@ def main(root,aux,out):
     record.update(independent=final,initial_diameter_certificate=profile.primitive_certificate(c[0]),
                   kept=[[t,*p] for t,a in kept.items() for p in sorted(a)]);stamp()
     print('INDEPENDENT NEW INITIAL WORLD AND ALL MACRO WAIST AND TWO-SIDED CAP CONTACT PRICES',len(record['steps']),final['gram'],final['focus'],final['contact'],final['network_peak'],final['energy_peak'],final['cylindrical_window'],flush=True)
+    return record
 if __name__=='__main__':main(*(Path(p) for p in __import__('sys').argv[1:4]))
