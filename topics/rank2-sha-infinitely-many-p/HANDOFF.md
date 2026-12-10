@@ -15,3 +15,9 @@
 全层原Q_n严格push为α²Q_{n−1}，故p²/(Gα²)B是完整整测度。用原N19旧translate校准物理点为étale；n=2真实二阶由V×V推前的rank6阶层上六条指定截面读取，未将小秩当非零。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
 
 实际同步：2026-12-10 01:44:34 UTC，Actions run 48450849395 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2a0de233eda0e488ac232879eb203513bacf38ca**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1565补证：Wrapped opposite-prime traces and the exact critical archimedean scale
+
+保ratio回绕权的两次真wild迹使对侧亏至多2位；α²立方根缩放入固定F_*。按同一f_a实际有限字母压组使全复高度O_p(p^(n/2))，原系数零恰使K中归一整数列落有限格；这是临界等价而非矛盾。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
+
+实际同步：2026-12-10 01:44:37 UTC，Actions run 48450849395 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **504a9ef87358b07ad5f43e38c277e39c4d8bfd3f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
