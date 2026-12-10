@@ -43,3 +43,9 @@ R1572 源稿与正式结果已同步澄清 Hsieh 记号：`c_l(gh)=max(c_l(g),c_
 异号refinement在X=0整盘有真正恒定V144表示；每个global Taylor系数都落非零zBK,144的一维reversed线。其一阶系数恰原ordinary Hamilton导数乘非零regulator因子，固定生成元本身仍不强制该系数非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 实际同步：2026-12-10 04:25:34 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ae736519475439cffe9662ba4dad286c756780c9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1572补证：Equality of the two ordinary cubic kernels at every Fourier index
+
+真实CM ideal共轭逐q补足Hsieh twisting，++ equal线与+- transverse线在V81、U10、ordinary、trace及f投影全过程相等，统一规范b_p=1。U10后q13是固定7-unit非零对数；尚未证其最终f144投影非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
+
+实际同步：2026-12-10 04:25:36 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **25bfa17f6815f02ac90343fc8b3810ed0d66dfc3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
