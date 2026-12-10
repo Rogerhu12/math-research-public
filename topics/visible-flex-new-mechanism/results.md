@@ -6,6 +6,8 @@
 
 ## 最近结论
 
+- [真抛物边全圈曝光及完整正帽](results/R940-every-normal-of-the-actual-chiral-parabolic-rim-exposes-one-rolling-center-and-admits-a-complete-thick-smooth-positive-cap.md)：冻结0975d1ef的49,152细胞真近核>.10589375，9,397,248远有序胞全过。保边滚动支撑光滑化给真C²正帽，中心半径<1.41、曲率半径>.29，r=.286正流>.00002；整径g仍欠。显式恒温过渡的一件独立焦1.087不能迁此证。
+
 - [赤道全支撑双极大](results/R940-the-horizontal-rolling-support-of-the-actual-chiral-cap-has-two-separated-global-maximizers.md)已严证原14/28物与抬高椭球的单中心法图有跳：3072原胞、5277正证叶0余，真中心横分离>.00109539385，抬高体支撑差<−.18536。仅此法参数退役，凸实体可另补连接面。转全正温内盘紧接真抛物边；高纬窄峰和独立2e7b物各照原证。
 
 - [正帽辛生成函数与真实全盘原函数](results/R940-one-spherical-generating-function-integrates-a-positive-chiral-disk-with-a-free-radial-metric-and-all-parabolic-boundary-traces.md)将Gauss面积和连接精确消去，剩一个椭圆标量以及原标架的周期/极点条件。物理生成器10真步仍有极散布.42535、独验三Gram约3053，未得新合格体。
