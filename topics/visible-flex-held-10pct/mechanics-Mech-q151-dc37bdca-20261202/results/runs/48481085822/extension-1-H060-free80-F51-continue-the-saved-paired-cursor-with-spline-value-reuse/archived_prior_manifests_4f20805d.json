@@ -1,0 +1,8 @@
+{
+  "source_commit": "d1f6d9eae414876584fdbdba1a3ec2372f7b7313",
+  "retained_current_manifest": "results/runs/48481085822/extension-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1776,
+  "tracked_directory_before_bytes": 197506801,
+  "registry_sha256": "8275dec8da35f29c734409328ff7d469069a8a72c143232317ed537f8f1697f9"
+}
