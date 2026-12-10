@@ -121,3 +121,5 @@
 2026-12-10 17:10:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：The full Gaussian spectrum in each original Hermite progression。同一固定整函数在原同余类的完整高斯谱与两类素数的真赋值相接。
 
 2026-12-10 17:10:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1641补证：The total exterior denominator on each original division layer。第七返回值固定极点的椭圆整除列给出原Schur质量的总外部分母及所有阶数单个子式的同时上界。
+
+2026-12-10 17:10:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1645。原Selmer维四的真实混合域上，负号主部为两条有限线，正号主部同构于原群；从正号到负号的旋转非零恰当且仅当原群有限。

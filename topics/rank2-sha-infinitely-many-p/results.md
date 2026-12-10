@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1645（Both full primary signs and the reverse rotation）**。原Selmer维四的真实混合域上，负号主部为两条有限线，正号主部同构于原群；从正号到负号的旋转非零恰当且仅当原群有限。[完整证明](results/R1645-both-primary-signs-and-the-reverse-rotation.md)。
+
 - **R1644（The perfect finite trace-kernel pairing in all depths）**。整座塔的辅助迹零商主部是自由有限模；实际交替型Pfaffian非零恰等于原主部有限且长度小于深度的两倍。[完整证明](results/R1644-a-perfect-finite-trace-kernel-pairing-with-no-rational-zeroes.md)。
 
 - **R1643（One rotation on a free Selmer module and its first pairing）**。次数p的第一旋转矩阵由原Cassels–Tate配对确定；更深实际算子读出原全部截断Smith指数。[完整证明](results/R1643-one-rotation-and-the-original-smith-indices.md)。
