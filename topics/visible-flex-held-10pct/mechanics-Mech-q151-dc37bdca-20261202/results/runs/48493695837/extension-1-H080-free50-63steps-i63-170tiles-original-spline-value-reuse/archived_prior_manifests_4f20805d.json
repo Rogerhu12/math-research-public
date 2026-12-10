@@ -1,0 +1,8 @@
+{
+  "source_commit": "0c85143f77f631562c517dd137289704884192fa",
+  "retained_current_manifest": "results/runs/48493695837/extension-1-H080-free50-63steps-i63-170tiles-original-spline-value-reuse/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1891,
+  "tracked_directory_before_bytes": 198487875,
+  "registry_sha256": "0e91242ba316d60988e8e9aabcab415a057df5f3a77063810d95369dc83784cb"
+}
