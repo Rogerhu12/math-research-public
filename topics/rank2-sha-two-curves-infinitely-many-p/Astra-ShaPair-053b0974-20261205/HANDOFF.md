@@ -66,6 +66,10 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 [全证](results/R57-475.md)。把两个固定非尖点除子先拉回再施 Hecke 对应，推出的主除子给出四个有理 q 单位。约化在整个乘法群中精确等于原几何坐标的固定次幂。
 
+## R476 — 同一对称整方程上的两种读数
+
+[全证](results/R57-476.md)。固定曲线平方上的 Hecke 像由一个对称整多项式给出。特征零的指定分支绕数给原模符号，固定有理点对上的交比给几何侧，模 q 为 Frobenius 图和转置图的方程幂。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -74,6 +78,6 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：在同一复曲线上比较第三类微分的路径积分与加权模符号，寻找控制公共倍数的跨素数关系。
+下一步：在不假定跨素数标量有理的前提下，检验非加权方程对加权绕数能施加什么约束。
 
-最近读点：79ba7c98676db244e2f5612c3608b4402f02db09
+最近读点：3c6359ff802067f4a1d8bc23433d316d6aad56e1
