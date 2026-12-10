@@ -54,12 +54,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-three-hundred-ninety-ninth-supplement-four-integer-square-roots-and-theta-and-eta-references.md)：Mehler–Poisson 计算给 $I_1=d_{\rm R}(j)^2$ 及 $I_3=(6\cdot3^j P_{2j}(0,1,0))^2$，后者由 eta 的整数递推给出。两原行也为整数平方，四根能一起提取惰性下降阶乘。
 
+## R400：原权重函数在变导子二次扭上的反射
+
+[全证](results/R57-four-hundredth-supplement-conductor-changing-reflection-of-the-original-weight-function.md)：在所有大惰性 p，带二次符号的同源迹将 $ap$ 的真原始系数写成 $a$ 的全支插值在负半整数处的值，精确含半整二项式代价。中心支由原 Rubin 阶控制，角色指数从 p 起。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：研究两原行整根的统一符号和跨素数约束。
+下一步：找两原行有符号一元 theta 公式，利用变导子反射与全权约束。
 
-最近读点：ce70aa3ecb04204ffbfc7817382c3de0157d2286
+最近读点：b0f89549a31ffd1e86a201c675f4e1b86156d8e4

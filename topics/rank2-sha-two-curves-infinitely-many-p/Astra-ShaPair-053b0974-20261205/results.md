@@ -59,3 +59,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.398.** [All primes at all depths, and a common determinant divisor](results/R57-three-hundred-ninety-eighth-supplement-all-primes-at-all-depths-and-a-common-determinant-divisor.md). Uniform depth thresholds for the same rational roots; ordinary full moments and a simultaneous divisor across residue classes.
 
 - **R57.399.** [Four integer squares and the theta and eta references](results/R57-three-hundred-ninety-ninth-supplement-four-integer-square-roots-and-theta-and-eta-references.md). Mehler and Poisson give both signed donor roots, proving all four values are integer squares before any ratio or common extraction.
+
+- **R57.400.** [Conductor-changing reflection of the original weight function](results/R57-four-hundredth-supplement-conductor-changing-reflection-of-the-original-weight-function.md). Signed trace and residue evaluation give all primitive moving-conductor sectors and both ground corank bounds, starting at exponent p.
