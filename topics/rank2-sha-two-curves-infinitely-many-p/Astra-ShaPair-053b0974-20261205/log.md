@@ -173,3 +173,7 @@ R294数学96f71172/main7efd9984/#85-7574836834及#84-7574837072已发布；nativ
 ## 2026-12-10 UTC — R296 the complete good-inert cubic class component
 R294真全good首系数经完整Robert factor给dlog unit，χ^(2p−1) full class block皆零，保μp、nonfaithful及finite Gras全部条件。root/global全6217B核并root亲读Oukhaba p300；原χ1及G1/G2未闭。
 R295数学54b37104/main1fbe7dfe/#85-7574917202已推；native三轮normal rebase/push至04:21:00两规则同，继续原P(1)整格和实际two-row primitive。
+
+## 2026-12-10 UTC — Native94 recovery and Source90 request
+R296 local d22e221保全；helper启动502未pull/push，API完整稿只准备未发表。04:32/04:37评论403退避；04:41:05 actual public pull386f1125、两规则同clean，normal rebase到f1c899da且五文件SHA不变。
+Source90请求沿既有metadata-only工作流；私actual仍03:50:12，等完整新日志。不冒请求/API读为pull。R291评论p+3须改2p+4，主证明正确。
