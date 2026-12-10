@@ -113,3 +113,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.425.** [One rational numerator pays for all matching ordinary primes](results/R57-four-hundred-twenty-fifth-supplement-one-rational-numerator-for-all-matched-ordinary-primes.md). A single rational numerator simultaneously bears both ordinary groups at every matching prime, and denominators are supported on a fixed set.
 
 - **R57.426.** [Positive first moment and integral transfer at equal angular weights](results/R57-four-hundred-twenty-sixth-supplement-positive-first-moment-and-the-whole-transfer-at-the-diagonal-boundary.md). At equal angular weights a first moment with power saving proves nonvanishing on the whole tail and all ordinary length comparisons persist.
+
+- **R57.427.** [An adjoint unit on the diagonal and the mean denominator threshold](results/R57-four-hundred-twenty-seventh-supplement-a-diagonal-ordinary-unit-and-the-mean-denominator-threshold.md). An adjoint unit removes the factorial. A second moment isolates two thresholds for the mean logarithmic denominator on fixed progressions.

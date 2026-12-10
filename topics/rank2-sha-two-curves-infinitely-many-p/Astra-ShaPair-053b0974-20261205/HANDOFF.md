@@ -72,6 +72,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-twenty-sixth-supplement-positive-first-moment-and-the-whole-transfer-at-the-diagonal-boundary.md)：s=k=48ht 每条固定等差线上中心第一矩有正主项和幂次节省，全部大 t 非零。零权处仍是单位，R423–425 的整比较延伸至此。
 
+## R427：普通单位剥去对角阶乘与全进程分母阈值
+
+[全证](results/R57-four-hundred-twenty-seventh-supplement-a-diagonal-ordinary-unit-and-the-mean-denominator-threshold.md)：T=2L/(√30003 L_ad,K) 有理，普通匹配处赋值为 BK 全长度加 v_p(2s+1)。二阶矩给平均正对数 o(log X)；t=2^b j 上平均对数分母下限系数为 4(b+4)，G1 失败则 8(b+4)。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -80,6 +84,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：在边界剥去共同阶乘与周期，求单一有理 Petersson 投影的分母和固定素数幂进程的斜率。
+下一步：求单个有理投影在同一权重的其他亏格坐标及共同公因子，比较全进程分母。
 
-最近读点：390ddc5b3f56a3e8677e0e3ab40294b4811e85a4
+最近读点：93820e0835eea5565b3bbd7cc9439a315b11e5f2
