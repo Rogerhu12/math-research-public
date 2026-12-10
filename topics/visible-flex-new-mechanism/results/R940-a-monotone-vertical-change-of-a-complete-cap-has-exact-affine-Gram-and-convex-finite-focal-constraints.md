@@ -139,3 +139,24 @@ At attained macro coordinate $q=.17058665015625$ a physical displacement support
 The independent stationary motion tested the complete finite displacement multiplied by $0\leq\sigma\leq1$. The unaltered surface had relative Gram peak $.06120326051$, focal ratio $.99999542810$, ordinary rolling ratio $.99606195312$, opposite-center ratio $1$ to rounding, reflected clearance $.025$ and support $.40601485395$. Three candidate paths first failed their sampled curvature test at $\sigma=.75,1/3,1/4$, with focal ratios $1.00549834908$, $1.00661053110$, $1.00587404256$ respectively. Their failed physical coordinates lie near $y=.667, u=1.718$. The leading old foot was at $y=.66917946476,u=1.23973993645$. The three global ambient directional derivative lower bounds were $.9359276402,.8876347653,.8249344736$. The new independently tested positions admit no complete selected preparation from these three candidates. All saved coefficients and intermediate samples remain available for a shorter physical transition.
 
 Run 48508081374, job 149018987593, artifact 16384008839, 9249 bytes, ZIP SHA-256 `8ff84318d00ac26905489eeb66e96bb55cfc2b73a18224e60b683c9399916320`. [Physical preparation and its focal search](../scripts/r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py).
+
+### Two freely varying physical coordinates
+
+Fix oriented orthonormal directions $e_1,e_2,k=e_1\times e_2$ and change an entire actual surface by $F'=F+u e_1+v e_2$. The two scalar fields are globally defined on the surface. At one material point whiten the target metric and write $b=d(k\cdot F)$. The best ordinary relative metric error at that point over unrestricted values of the two plane differentials is
+$$\max(0,|b|^2-1).$$
+Indeed their Gram matrices fill the entire cone of positive semidefinite $2\times2$ matrices. In the basis of $b$, choose the final diagonal entries $\max(1,|b|^2)$ and $1$. Realizing the resulting differentials everywhere by two single-valued functions is an additional requirement.
+
+Take any three world rows $a_0,a_1,a_2$. Write their plane increments $Ew_i=u_i e_1+v_i e_2$ and $z_i=k\cdot a_i$. The actual determinant has constant part $\det(a_0,a_1,a_2)$, the three ordinary derivatives, and the exact quadratic part
+$$
+z_0(u_1v_2-v_1u_2)+z_1(u_2v_0-v_2u_0)+z_2(u_0v_1-v_0u_1).
+$$
+This holds simultaneously for a tested directional second derivative, a chord to a different foot, a point position or a fixed vector as the third row. For the chord the third change is the actual difference of the two position loads. For the fixed vector its change is zero. The formula follows by multilinearity and the common two-dimensional range of the increments.
+
+Let $N'$ be the actual raw outward normal in a fixed orientation. Use a positive constant lower bound $\ell$ for $\widehat N_{\rm old}\cdot N'$, enforced by the same quadratic formula. At any fixed tangent direction $w$ the two sufficient focal inequalities and both ordinary rolling signs at a fixed pair are
+$$
+\ell |dF'(w)|^2\pm r N'\cdot F'_{ww}\ge0,\qquad
+\ell |\Delta F'|^2\pm2rN'\cdot\Delta F'\ge0.
+$$
+Each left side has degree at most two in six scalar jet or chord increments. For a local polynomial $A+Lz+z^TQz$, write the symmetric coefficient as $Q_+-Q_-$ using its positive and negative eigenvalues. The sufficient inequality $\|Q_-^{1/2}z\|^2\le A+Lz$ is a second-order cone. The same reduction applies to the two reflected-center height inequalities $\ell F'_z\pm rN'_z\ge0$ when $F'_z\ge0$. The full upper material Gram window is a $4\times4$ Schur complement, and its lower tangent window is a $2\times2$ positive semidefinite condition. The implementation tests current generalized principal directions and additional material directions, then reevaluates the complete generalized spectrum and rolling geometry on the true candidate. A finite direction table supplies no all-direction certified curvature assertion.
+
+The two world fields have clamped radial and periodic angular supports with zero position and two jets at the fixed waist and polar neighborhoods. A global row-sum bound $\|D(Ew)\|_\infty<1$ on each ambient displacement gives injectivity by the global lower Lipschitz bound in the vector infinity norm. It also permits a smooth reflected extension across the waist where the change vanishes. The spatial and temporal finite upper bounds still need independent testing on the realized world. [Plane-coordinate physical correction and determinant audit](../scripts/r940_correct_two_integrable_world_coordinates_of_the_attained_cap_using_the_true_quadratic_curvature_and_chord_numerators.py).
