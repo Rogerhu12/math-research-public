@@ -1,0 +1,400 @@
+name: Certify the true physical reach on every amplitude interval of the cosine cap family
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-cosine-cap-reach-by-spatial-affine-supports.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Solvable mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2","3","4","5","6"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: db21aa023e657d8c7bdaff75c6775ee8285890bb
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=4055ec7b765aa7a5201981440b6c78e71fad8a2d
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Use the R1610 true conormal enclosure at every material angle
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Directed geometric certification on one frozen dihedral sphere.
+          The two audit modes cover compact latitudes and the entire polar ray.
+          No numerical outputs are read as initial values or as derivative bounds.
+          """
+          from fractions import Fraction as F
+          from math import comb,factorial
+          import json,os
+          from pathlib import Path
+          from flint import arb,ctx
+          
+          ctx.prec=256
+          A=arb
+          def ar(x):
+              x=F(x);return A(x.numerator)/x.denominator
+          Bf=F("0.5704");B=ar(Bf);L=ar(".2415");e=ar(".332");beta=ar(".12")
+          R=ar(".329"); C=ar("3.025"); diam=ar("3.28")
+          pfs=[F(i) for i in ("1.4375",".546",".502",".565","1")]
+          def finite(x):
+              if isinstance(x,int):x=A(x)
+              if not x.is_finite():raise ValueError("nonfinite enclosure")
+              return x
+          def hi(x):return finite(x).upper()
+          def lo(x):return finite(x).lower()
+          def hull(a,b):return finite(a.union(b))
+          def absolute(x):return hi(abs(x))
+          def square(x):
+              a=lo(abs(x));a=a if a>0 else A(0)
+              return hull(a*a,absolute(x)**2)
+          def add(x,y):
+              return [(x[i] if i<len(x) else 0)+(y[i] if i<len(y) else 0) for i in range(max(len(x),len(y)))]
+          def scale(x,a):return [v*a for v in x]
+          def mul(x,y):
+              o=[F(0)]*(len(x)+len(y)-1)
+              for i,a in enumerate(x):
+                  for j,b in enumerate(y):o[i+j]+=a*b
+              return o
+          def deriv(x):return [i*v for i,v in enumerate(x) if i] or [F(0)]
+          def spatial(x):return mul(deriv(x),[1,0,-1])
+          bern=[F(0)]*5
+          for i,p in enumerate(pfs):
+              for j in range(5-i):bern[i+j]+=p*comb(4,i)*comb(4-i,j)*(-1)**j
+          phi=[F(0)]*12
+          for i,a in enumerate(bern):phi[3+2*i]=a
+          V=add(scale(mul(phi,phi),Bf**2),scale(spatial(phi),-Bf/2))
+          def table(x):
+              y=[sum(v*comb(j,i)*(-1)**i for j,v in enumerate(x) if j>=i) for i in range(len(x))]
+              return list(map(ar,x)),list(map(ar,y))
+          def val(c,t):
+              coeff,x=(c[1],1-t) if t>ar(".5") else (c[0],t)
+              v=A(0)
+              for a in reversed(coeff):v=v*x+a
+              return v
+          polys=[phi,spatial(phi),spatial(spatial(phi))]
+          P=[table(v) for v in polys]
+          PD=[]
+          for v in polys:
+              row=[]
+              for j in range(4):
+                  row.append(table(scale(v,F(1,factorial(j)))))
+                  v=deriv(v)
+              PD.append(row)
+          def phi_val(j,t):
+              mid=t.mid();dx=t-mid;row=PD[j]
+              return val(row[0],mid)+dx*(val(row[1],mid)+dx*(val(row[2],mid)+dx*val(row[3],t)))
+          tabV=table(V)
+          a,b=[F(1)],[F(0)];jet=[]
+          for i in range(7):
+              jet.append((table(a),table(b)))
+              a,b=add(spatial(a),mul(b,V)),add(a,spatial(b))
+          def jd(i,t,g,gp):
+              a,b=jet[i];return val(a,t)*g+val(b,t)*gp
+          
+          def h_at(x,t):
+              # f is even, f(0)=0, f'=t^3 times the Bernstein polynomial.
+              v=x.cosh().log()
+              f=A(0)
+              for i,c in enumerate(bern):
+                  v-=t**(2*i+2)/(2*i+2)
+                  f+=ar(c)*v
+              return (-2*B*f).exp()
+          
+          def march(g,gp,I,x,dx):
+              zero=A(0);t=x.tanh();box=hull(t,(x+dx).tanh());v=val(tabV,box)
+              av=absolute(v)
+              M=(absolute(g)+dx*absolute(gp))/(1-dx*dx*av/2)
+              tau=hull(zero,dx)
+              gc=g+tau*gp+hull(-M*av,M*av)*dx*dx/2
+              if not gc>0:raise ValueError("inverse radius")
+              dc=gp+tau*v*gc
+              zc=I+tau/square(gc)
+              gs=sum(dx**j*jd(j,t,g,gp)/factorial(j) for j in range(5))
+              ds=sum(dx**j*jd(j+1,t,g,gp)/factorial(j) for j in range(5))
+              gs+=dx**5*jd(5,box,gc,dc)/120
+              ds+=dx**5*jd(6,box,gc,dc)/120
+              In=I+dx/g**2-dx**2*gp/g**3+dx**3*(6*square(dc)/gc**4-2*v/gc**2)/6
+              return (finite(gs),finite(ds),finite(In)),(gc,dc,zc,box,hull(x,x+dx))
+          
+          # The coefficients below are ordinary Taylor coefficients in x (derivative / factorial).
+          def product(a,b,n):
+              return [sum(a[i]*b[k-i] for i in range(k+1) if i<len(a) and k-i<len(b)) for k in range(n+1)]
+          
+          
+          def rec(a,n):
+              c=[1/a[0]]
+              for k in range(1,n+1):c.append(-sum(a[i]*c[k-i] for i in range(1,k+1) if i<len(a))/a[0])
+              return c
+          
+          
+          def series(poly,t,n):
+              v=[A(0)]*(n+1)
+              for c in reversed(poly):
+                  v=product(v,t,n);v[0]+=ar(c)
+              return v
+          
+          
+          def shift_series(poly,t,n):
+              coeff=table(poly)[1]
+              tt=[1-t[0]]+[-z for z in t[1:]]
+              ans=[A(0)]*(n+1)
+              for coef in reversed(coeff):
+                  ans=product(ans,tt,n);ans[0]+=coef
+              return ans
+          
+          
+          def variation(g,gp,I,x,h0=None):
+              n=6;t=[x.tanh()]
+              for j in range(n):
+                  v=product(t,t,j)[j];t.append(((1 if j==0 else 0)-v)/(j+1))
+              pot=shift_series(V,t,n);P=shift_series(phi,t,n)
+              P=[B*v for v in P]
+              G=[g,gp]
+              for j in range(n-1):G.append(product(G,pot,j)[j]/((j+2)*(j+1)))
+              r=rec(G,5);h=[h_at(x,t[0]) if h0 is None else h0]
+              for j in range(5):h.append(-2*product(P,h,j)[j]/(j+1))
+              a=product(r,h,4)
+              gu=[(j+1)*G[j+1] for j in range(5)]
+              u=product(gu,r,4)
+              b=[v/L for v in product(h,[x+y/2 for x,y in zip(u,P)],4)]
+              z=[L*I]+[L*v/(j+1) for j,v in enumerate(product(r,r,3))]
+              return [[v*factorial(j) for j,v in enumerate(row[:5])] for row in (r,a,b,z)]
+          
+          
+          class Jet:
+              def __init__(self,v,x=0,y=0,xx=0,xy=0,yy=0):
+                  self.v=v;self.d=(x,y,xx,xy,yy)
+              def __add__(self,p):
+                  if not isinstance(p,Jet):p=Jet(p)
+                  return Jet(self.v+p.v,*[a+b for a,b in zip(self.d,p.d)])
+              __radd__=__add__
+              def __neg__(self):return Jet(-self.v,*[-a for a in self.d])
+              def __sub__(self,p):return self+(-p)
+              def __rsub__(self,p):return -self+p
+              def __mul__(self,p):
+                  if not isinstance(p,Jet):p=Jet(p)
+                  a,b,c,d,f=self.d;A0,B0,C0,D0,F0=p.d
+                  return Jet(self.v*p.v,a*p.v+self.v*A0,b*p.v+self.v*B0,
+                             c*p.v+2*a*A0+self.v*C0,d*p.v+a*B0+b*A0+self.v*D0,
+                             f*p.v+2*b*B0+self.v*F0)
+              __rmul__=__mul__
+              def inverse(self):
+                  h=1/self.v;a,b,c,d,f=self.d
+                  return Jet(h,-h*h*a,-h*h*b,2*h**3*a*a-h*h*c,2*h**3*a*b-h*h*d,2*h**3*b*b-h*h*f)
+              def __truediv__(self,p):
+                  return self*(p.inverse() if isinstance(p,Jet) else 1/p)
+          
+          
+          def px(a,b):
+              return [sum((a[i]*b[k-i] for i in range(k+1) if i<len(a) and k-i<len(b)),Jet(0)) for k in range(len(a)+len(b)-1)]
+          
+          
+          def ps(*rows):
+              return [sum((r[i] for r in rows if i<len(r)),Jet(0)) for i in range(max(map(len,rows)))]
+          
+          
+          def sm(p,t):return [x*t for x in p]
+          
+          
+          def prepare(jets):
+              def v(t,k):return Jet(t[k],t[k+1],0,t[k+2],0,0)
+              r,a,b,z=[[v(t,k) for k in range(3)] for t in jets]
+              # Scale both perturbation fields by the physical e once.
+              a=sm(a,e);b=sm(b,e)
+              r0,r1,r2=r;a0,a1,a2=a;b0,b1,b2=b;z0,z1,z2=z
+              # F_x cross F_q in the material polar frame, y component divided by sin(2q).
+              nr=[a1*b0-r0*z1,-r0*b1,-a1*b0]
+              nt=[b0*r1*2-a0*z1*ar("1.5"),a1*b0*2-a0*b1*ar("1.5")]
+              nz=[r0*r1-a1*a0*ar(".75"),r0*a1,a1*a0*ar(".75")]
+              sn=[Jet(1),Jet(0),Jet(-1)]
+              nxx=ps(px(nr,[r2,a2]),sm(px(nt,sn),-a2/2),px(nz,[z2,b2]))
+              nxq=ps(sm(nr,-a1*ar("1.5")),sm(nt,r1),sm(nz,-b1*2))
+              nqq=ps(px(nr,[-r0,-a0*3]),sm(px(nt,sn),-a0*ar("1.5")),px(nz,[Jet(0),-b0*4]))
+              P=ps(px(nxx,nqq),sm(px(sn,px(nxq,nxq)),-1))[::2]
+              alt0=a1*a1/4;alt1=a1*a1+b1*b1
+              A0=r1*r1+z1*z1+alt0
+              A1=alt1-alt0
+              C1=-(a0*a0*ar("2.25")+b0*b0*4);C0=r0*r0-C1
+              beta=-(a0*a1*ar("1.5")+b0*b1*2)
+              return P,A0,A1,C0,C1,beta
+          
+          
+          def fielddata(pr,jets,q):
+              P,A0,A1,C0,C1,beta=pr
+              v=Jet(square((2*q).cos()),0,-2*(4*q).sin(),0,0,-8*(4*q).cos())
+              cs=Jet((4*q).sin()/2,0,2*(4*q).cos(),0,0,-8*(4*q).sin())
+              aa=A0+A1*v;bb=beta*cs;cc=C0+C1*v
+              # Values and derivatives in material coordinates (x,q).
+              det=aa*cc-bb*bb
+              num=Jet(0)
+              for term in reversed(P):num=term+num*v
+              K=num/(det*det)
+              def shift(f,i):
+                  fx,fq,fxx,fxq,fqq=f.d
+                  return Jet(fx,fxx,fxq) if i==0 else Jet(fq,fxq,fqq)
+              al=[shift(aa,0)/2,shift(bb,0)-shift(aa,1)/2]
+              be=[shift(aa,1)/2,shift(cc,0)/2]
+              ce=[shift(bb,1)-shift(cc,0)/2,shift(cc,1)/2]
+              def dual(row):
+                  f,g=row;return [(cc*f-bb*g)/det,(aa*g-bb*f)/det]
+              cn=[dual(r) for r in (al,be,ce)]
+              zp,zpp=jets[3][1:3]
+              H=[zp*y[0].v-(zpp if i==0 else 0) for i,y in enumerate(cn)]
+              Da=[[y[l].d[1] for y in cn] for l in range(2)]
+              a,b,c=aa.v,bb.v,cc.v;d=det.v
+              ht=[aa.d[1],bb.d[1],cc.d[1]]
+              def trace(p):
+                  xx,xq,qq=p;return (c*xx-2*b*xq+a*qq)/d
+              t=trace(ht);bs=t+K.d[1]/K.v
+              lam=t/2;dis=square(lam)-(ht[0]*ht[2]-square(ht[1]))/d
+              ex=absolute(dis).sqrt();hplus=hull(lam-ex,lam+ex)
+              s0=ar('.438086')
+              # optimize over the independent unknown squared gradient in [0,s0].
+              aval=max(absolute(bs),absolute((1-s0)*bs+s0*hplus))
+              p,qh,r=H;hd=p*r-square(qh)
+              if not (p>0 and hd>0):raise ValueError('comparison Hessian')
+              # In the Hess H orthonormal domain coordinates Bz, B^T H B=identity,
+              # then retain an entire direction arc at a time.
+              alpha=1/p.sqrt();gamma=(p/hd).sqrt();delta=-qh*gamma/p
+              dm=[]
+              for t0,t1,t2 in Da:
+                  dm.append((t0*square(alpha),alpha*(t0*delta+t1*gamma),
+                             t0*square(delta)+2*t1*delta*gamma+t2*square(gamma)))
+              upper=A(0)
+              for j in range(24):
+                  theta=A.pi()*hull(A(j),A(j+1))/24
+                  co,si=(2*theta).cos(),(2*theta).sin()
+                  xx,yy=[(x+z)/2+(x-z)*co/2+y*si for x,y,z in dm]
+                  norm=hi(a*square(xx)+2*b*xx*yy+c*square(yy))
+                  upper=max(upper,(s0*max(A(0),norm)).sqrt().upper())
+              kg=cn[2][0].v/(cc.v*(cc.v/det.v).sqrt())
+              # inward sign in x. Outward conormal of H is positive.
+              nH=zp*(cc.v/det.v).sqrt()
+              factor=(cc.d[1]/cc.v-det.d[1]/det.v)/2
+              return [aval,upper,K.v,kg,nH,factor,cc.v]
+          
+          
+          # Seven frozen R1610 physical normal words, in the original inward convention.
+          WORDS={"0":[[0,0,"362505169/10000000000"],[0,1,"-12939117/5000000000"],[0,2,"-3163663/5000000000"],[0,3,"-616331/5000000000"],[0,4,"-24257/1000000000"],[0,5,"-1961/400000000"],[0,6,"-10149/10000000000"],[2,0,"0"],[2,1,"0"],[2,2,"0"],[2,3,"0"],[2,4,"0"],[2,5,"0"],[2,6,"0"],[4,0,"-6753/12500000"],[4,1,"-121803/400000000"],[4,2,"-359869/5000000000"],[4,3,"-157097/10000000000"],[4,4,"-35749/10000000000"],[4,5,"-3553/5000000000"],[4,6,"-973/5000000000"],[6,0,"0"],[6,1,"0"],[6,2,"0"],[6,3,"0"],[6,4,"0"],[6,5,"0"],[6,6,"0"],[8,0,"1001/10000000000"],[8,1,"971/10000000000"],[8,2,"297/10000000000"],[8,3,"51/5000000000"],[8,4,"1/625000000"],[8,5,"11/10000000000"],[8,6,"-1/10000000000"]],".08":[[0,0,"362312969/10000000000"],[0,1,"-25929409/10000000000"],[0,2,"-792041/1250000000"],[0,3,"-154307/1250000000"],[0,4,"-12147/500000000"],[0,5,"-49103/10000000000"],[0,6,"-5083/5000000000"],[2,0,"4301523/10000000000"],[2,1,"1466867/10000000000"],[2,2,"269487/10000000000"],[2,3,"52353/10000000000"],[2,4,"2107/2000000000"],[2,5,"2219/10000000000"],[2,6,"11/250000000"],[4,0,"-2704487/5000000000"],[4,1,"-3050111/10000000000"],[4,2,"-180289/2500000000"],[4,3,"-15743/1000000000"],[4,4,"-35847/10000000000"],[4,5,"-1779/2500000000"],[4,6,"-489/2500000000"],[6,0,"2487/1250000000"],[6,1,"15887/10000000000"],[6,2,"2101/5000000000"],[6,3,"647/5000000000"],[6,4,"87/5000000000"],[6,5,"1/80000000"],[6,6,"-1/625000000"],[8,0,"213/2500000000"],[8,1,"433/5000000000"],[8,2,"59/2500000000"],[8,3,"51/5000000000"],[8,4,"1/2000000000"],[8,5,"7/5000000000"],[8,6,"-3/10000000000"]],".16":[[0,0,"2826079/78125000"],[0,1,"-13041319/5000000000"],[0,2,"-636341/1000000000"],[0,3,"-1239867/10000000000"],[0,4,"-48811/2000000000"],[0,5,"-24669/5000000000"],[0,6,"-1277/1250000000"],[2,0,"2148371/2500000000"],[2,1,"2935483/10000000000"],[2,2,"269963/5000000000"],[2,3,"52487/5000000000"],[2,4,"1321/625000000"],[2,5,"2227/5000000000"],[2,6,"221/2500000000"],[4,0,"-542901/1000000000"],[4,1,"-613089/2000000000"],[4,2,"-725473/10000000000"],[4,3,"-158443/10000000000"],[4,4,"-7229/2000000000"],[4,5,"-3573/5000000000"],[4,6,"-497/2500000000"],[6,0,"40281/10000000000"],[6,1,"1007/312500000"],[6,2,"8519/10000000000"],[6,3,"33/125000000"],[6,4,"349/10000000000"],[6,5,"129/5000000000"],[6,6,"-1/312500000"],[8,0,"391/10000000000"],[8,1,"543/10000000000"],[8,2,"49/10000000000"],[8,3,"103/10000000000"],[8,4,"-29/10000000000"],[8,5,"23/10000000000"],[8,6,"-1/1250000000"]],".24":[[0,0,"360785753/10000000000"],[0,1,"-26337073/10000000000"],[0,2,"-640881/1000000000"],[0,3,"-624489/5000000000"],[0,4,"-122969/5000000000"],[0,5,"-9947/2000000000"],[0,6,"-10301/10000000000"],[2,0,"3216659/2500000000"],[2,1,"4407879/10000000000"],[2,2,"16247/200000000"],[2,3,"79077/5000000000"],[2,4,"31877/10000000000"],[2,5,"3361/5000000000"],[2,6,"167/1250000000"],[4,0,"-1092691/2000000000"],[4,1,"-3091759/10000000000"],[4,2,"-146577/2000000000"],[4,3,"-40047/2500000000"],[4,4,"-2291/625000000"],[4,5,"-7199/10000000000"],[4,6,"-2043/10000000000"],[6,0,"61661/10000000000"],[6,1,"24743/5000000000"],[6,2,"6537/5000000000"],[6,3,"1023/2500000000"],[6,4,"21/400000000"],[6,5,"81/2000000000"],[6,6,"-49/10000000000"],[8,0,"-103/2500000000"],[8,1,"-3/2000000000"],[8,2,"-71/2500000000"],[8,3,"107/10000000000"],[8,4,"-89/10000000000"],[8,5,"39/10000000000"],[8,6,"-1/625000000"]],".28":[[0,0,"90042627/2500000000"],[0,1,"-26501847/10000000000"],[0,2,"-6438501/10000000000"],[0,3,"-250993/2000000000"],[0,4,"-247179/10000000000"],[0,5,"-24999/5000000000"],[0,6,"-5179/5000000000"],[2,0,"14993429/10000000000"],[2,1,"205851/400000000"],[2,2,"949671/10000000000"],[2,3,"5783/312500000"],[2,4,"1493/400000000"],[2,5,"63/80000000"],[2,6,"783/5000000000"],[4,0,"-685819/1250000000"],[4,1,"-1554689/5000000000"],[4,2,"-14757/200000000"],[4,3,"-80681/5000000000"],[4,4,"-36997/10000000000"],[4,5,"-7237/10000000000"],[4,6,"-2079/10000000000"],[6,0,"72897/10000000000"],[6,1,"58623/10000000000"],[6,2,"3871/2500000000"],[6,3,"4877/10000000000"],[6,4,"307/5000000000"],[6,5,"97/2000000000"],[6,6,"-59/10000000000"],[8,0,"-959/10000000000"],[8,1,"-393/10000000000"],[8,2,"-103/2000000000"],[8,3,"111/10000000000"],[8,4,"-13/1000000000"],[8,5,"49/10000000000"],[8,6,"-11/5000000000"]],".32":[[0,0,"44933033/1250000000"],[0,1,"-26691403/10000000000"],[0,2,"-6472947/10000000000"],[0,3,"-1261939/10000000000"],[0,4,"-248629/10000000000"],[0,5,"-25153/5000000000"],[0,6,"-1303/1250000000"],[2,0,"534761/312500000"],[2,1,"5886651/10000000000"],[2,2,"217591/2000000000"],[2,3,"212227/10000000000"],[2,4,"42841/10000000000"],[2,5,"2261/2500000000"],[2,6,"1799/10000000000"],[4,0,"-5513897/10000000000"],[4,1,"-3130219/10000000000"],[4,2,"-371863/5000000000"],[4,3,"-81377/5000000000"],[4,4,"-37401/10000000000"],[4,5,"-3641/5000000000"],[4,6,"-53/250000000"],[6,0,"42297/5000000000"],[6,1,"68193/10000000000"],[6,2,"2251/1250000000"],[6,3,"5711/10000000000"],[6,4,"141/2000000000"],[6,5,"573/10000000000"],[6,6,"-69/10000000000"],[8,0,"-101/625000000"],[8,1,"-211/2500000000"],[8,2,"-397/5000000000"],[8,3,"29/2500000000"],[8,4,"-9/500000000"],[8,5,"61/10000000000"],[8,6,"-7/2500000000"]],".331":[[0,0,"22453393/625000000"],[0,1,"-26747847/10000000000"],[0,2,"-101301/156250000"],[0,3,"-1264033/10000000000"],[0,4,"-124533/5000000000"],[0,5,"-50399/10000000000"],[0,6,"-2611/2500000000"],[2,0,"353871/200000000"],[2,1,"6090661/10000000000"],[2,2,"35193/312500000"],[2,3,"219753/10000000000"],[2,4,"44371/10000000000"],[2,5,"9369/10000000000"],[2,6,"373/2000000000"],[4,0,"-5522201/10000000000"],[4,1,"-98017/312500000"],[4,2,"-745511/10000000000"],[4,3,"-81589/5000000000"],[4,4,"-9381/2500000000"],[4,5,"-57/78125000"],[4,6,"-2133/10000000000"],[6,0,"87903/10000000000"],[6,1,"7091/1000000000"],[6,2,"9363/5000000000"],[6,3,"119/200000000"],[6,4,"731/10000000000"],[6,5,"299/5000000000"],[6,6,"-9/1250000000"],[8,0,"-1817/10000000000"],[8,1,"-491/5000000000"],[8,2,"-881/10000000000"],[8,3,"117/10000000000"],[8,4,"-39/2000000000"],[8,5,"13/2000000000"],[8,6,"-3/1000000000"]]}
+          
+          def main():
+              key=int(os.environ['SCIENCE_INPUT']);names=['0','.08','.16','.24','.28','.32','.331','.332']
+              nodes=list(map(ar,names));left,right=nodes[key:key+2]
+              rows0=WORDS[names[key]]
+              rows1=WORDS[names[key+1] if key<6 else '.331']
+              g,d,I=A(1),A(0),A(0);step=ar(1)/1024
+              for i in range(4096):(g,d,I),_=march(g,d,I,i*step,step)
+              j=variation(g,d,I,A(4));pr=prepare(j);rad,rp=j[0][:2];bp=j[2][1];b=j[2][0];zp=j[3][1]
+              P,A0,A1,C0,C1,beta=pr
+              count=0;stage='start';highT=A(0);highE=A(0);minH=A(10);turn_range=None
+              threshold=ar('3.015');abar=ar('.12');bbar=ar('.22');Db=abar/2+bbar*(ar('.438086')*ar('.44')).sqrt()
+              lowcoeff={m:A(0) for m in (0,2,4,6,8)};delta=dict(lowcoeff)
+              for (m,i,z),(m1,j1,z1) in zip(rows0,rows1):
+                  if m!=m1 or i!=j1:raise ValueError('word ordering')
+                  lowcoeff[m]+=ar(z);delta[m]+=ar(z1)-ar(z)
+              def geocell(q):
+                  co=(2*q).cos();si=(2*q).sin();v=square(co);cs=co*si;vq=-4*cs;csq=4*v-2
+                  a=A0.v+A1.v*v;c=C0.v+C1.v*v;mix=beta.v*cs;det=a*c-square(mix)
+                  mu=(c/det).sqrt();cq=C1.v*vq;mq=beta.v*csq;cx=C0.d[0]+C1.d[0]*v
+                  detq=(a*C1.v+c*A1.v)*vq-2*mix*mq
+                  nH=zp*mu;nD=mu*(bp*co+2*b*mix*si/c)
+                  logmuq=(cq/c-detq/det)/2
+                  rotq=mu*(mq/c-mix*cq/square(c))
+                  kg=(c*(mq-cx/2)-mix*cq/2)/(det*c*mu)
+                  num=A(0)
+                  for z in reversed(P):num=z.v+num*v
+                  K=num/square(det)
+                  w0=sum(lowcoeff[m]*(m*q).cos() for m in lowcoeff)
+                  dw=sum(delta[m]*(m*q).cos() for m in delta)
+                  return co,si,c,cq,mu,nH,nD,logmuq,rotq,kg,K,w0,dw
+              M=192;Ntime=24
+              grid=[geocell(A.pi()*hull(A(k0),A(k0+1))/(2*M)) for k0 in range(M)]
+              try:
+                  for it in range(Ntime):
+                      prog=hull(A(it)/Ntime,A(it+1)/Ntime);t=left+(right-left)*prog
+                      phase=square(e)-square(t);data=[];minell=A(10);maxdif=A(0);tun=A(0)
+                      for co,si,c,cq,mu,nH,nD,logmuq,rotq,kg,K,w0,dw in grid:
+                          nc=nH+t*nD-2*phase*rad*(-rp)*mu*(w0+prog*dw)
+                          err=absolute(phase)*ar('.022')*absolute(nH);N=nc+hull(-err,err)
+                          w=-t*b*co;wq=2*t*b*si;wqq=4*t*b*co
+                          ws=wq/c.sqrt();wss=(wqq-wq*cq/(2*c))/c
+                          A_=1-square(ws);Z=(A_-square(N)).sqrt();ell=(c-square(wq)).sqrt()
+                          ellp=(cq-2*wq*wqq)/(2*ell)
+                          tp=c.sqrt()*(kg+N*wss/A_)/Z
+                          minell=min(minell,lo(ell))
+                          maxdif=max(maxdif,hi((hi(square(ellp))+hi(square(ell*(tp-1)))).sqrt()))
+                          tun+=tp*A.pi()/(2*M)
+                          data.append((N,nH,w,wq,wqq,ws,wss,A_,Z,ell,mu,logmuq,rotq,kg,K,c))
+                      turn=4*tun
+                      if not (lo(turn)<2*A.pi() and hi(turn)>2*A.pi()):raise ValueError('full physical turning '+str(turn))
+                      turn_range=turn if turn_range is None else hull(turn,turn_range)
+                      eps=hi(A.pi()*maxdif/(2*minell));highE=max(highE,eps)
+                      if not eps<1:raise ValueError('global tangent defect '+str(eps))
+                      for k0,item in enumerate(data):
+                          stage='time cell '+str(it)+' quarter angle '+str(k0)
+                          N,nH,w,wq,wqq,ws,wss,A_,Z,ell,mu,logmuq,rotq,kg,K,c=item
+                          sides={}
+                          amp=absolute(t*b)*(4+square(Db)).sqrt()
+                          for sign in (1,-1):
+                              f=sign*wq+Db*w;fq=sign*wqq+Db*wq
+                              Lt=hi((2*(amp-f)+absolute(fq)*eps)/(ell*(1-eps)))
+                              if Lt<0:Lt=A(0)
+                              hor=(-ws*N*fq/ell-Z*Lt)/A_.sqrt()
+                              sides[sign]=lo(hor-bbar*nH-Db*N)
+                          if sides[1]>-sides[-1]:raise ValueError('crossed admissible normal derivative')
+                          uq=hull(sides[1],-sides[-1]);Nq=uq+logmuq*N+rotq*wq
+                          mix=(Nq/c.sqrt()-kg*ws)/Z;h11=(wss+kg*N)/Z
+                          if not h11>0:raise ValueError('boundary positive tangent shape '+str(h11))
+                          trace=h11+(K+square(mix))/h11
+                          count+=1;highT=max(highT,hi(trace));minH=min(minH,lo(h11))
+                  out=dict(proved=bool(highT<threshold),full_budget=True)
+              except (ValueError,ZeroDivisionError,TypeError) as exc:
+                  out=dict(proved=False,full_budget=False,stage=stage,error=str(exc))
+              out.update(interval=[names[key],names[key+1]],boxes=count,trace=str(highT),
+                         tangent_defect=str(highE),lower_h11=str(minH),turning=str(turn_range))
+              print('ALL_TIME_TRUE_CAP_SUPPORT',json.dumps(out),flush=True)
+              Path('whole_cap_support.json').write_text(json.dumps(out)+'\n')
+          
+          
+          if __name__=='__main__':main()
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install python-flint==0.8.0
+          python -u d4.py
+          sha256sum whole_cap_support.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: controlled-d4-bodies-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/exact-discrete/
+          retention-days: 90
