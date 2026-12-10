@@ -3,39 +3,46 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1768,
-      "source": "notes/2026-12-10-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md",
-      "result": "results/R1768-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md",
-      "title": "Six auxiliary primes and the exact joint denominator table for one actual Heegner orbit",
-      "summary": "六个共同辅助素数的单个 Heegner 点投向模数立方个循环域，两次逆差分的全部分母组合有精确计数。"
+      "number": 1773,
+      "source": "notes/2026-12-10-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md",
+      "result": "results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md",
+      "title": "Supersingular tests in one progression and the exact span of all product moments through degree two",
+      "summary": "在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。"
     },
     {
-      "number": 1769,
-      "source": "notes/2026-12-10-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md",
-      "result": "results/R1769-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md",
-      "title": "A geometrically connected split Cartan tower and the exact density of lifts of one rational CM point",
-      "summary": "补回两个水平邻点后给出几何连通的分裂 Cartan 塔。单个有理 CM 点提升至各层检测整格逆差分，前两层提升的有限域密度由两个分母决定。"
+      "number": 1774,
+      "source": "notes/2026-12-10-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md",
+      "result": "results/R1774-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md",
+      "title": "One rank-two supersingular graph quotient and one conductor at all prescribed prime powers",
+      "summary": "整图商的每个大素分量就是二次剩余域上的点群。任意有限批指定素数幂可共用一图一导子，生成原标量乘正号线。"
     },
     {
-      "number": 1770,
-      "source": "notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md",
-      "result": "results/R1770-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md",
-      "title": "A weight p plus three supersingular pairing for the original inert logarithm",
-      "summary": "原惯性主部无限迫固定模曲线上一批超奇异配对为零，权为 p+3 的输入由线性范围内的固定数域乘积算出，完整保留原始项扣除。"
+      "number": 1775,
+      "source": "notes/2026-12-10-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md",
+      "result": "results/R1775-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md",
+      "title": "The full finite-place cokernel and the Fock energy of fixed mixed-order CM differences",
+      "summary": "混阶 CM 差分在整截断上的全部有限位余核有统一上界，原截面的任意有限 Taylor 原像有临界能量下界。"
     },
     {
-      "number": 1771,
-      "source": "notes/2026-12-10-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md",
-      "result": "results/R1771-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md",
-      "title": "One fixed harmonic Cauchy matrix for the cubic supersingular trace",
-      "summary": "经 Legendre 线迹和二类多项式的有理积分，把三次超奇异分母精确化为同一调和数 Cauchy 矩阵，给出避开本素除法的公式。"
+      "number": 1776,
+      "source": "notes/2026-12-10-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md",
+      "result": "results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md",
+      "title": "One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients",
+      "summary": "用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。"
     },
     {
-      "number": 1772,
-      "source": "notes/2026-12-10-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md",
-      "result": "results/R1772-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md",
-      "title": "Two fixed binomial prefixes and the complete supersingular trace without a moving harmonic matrix",
-      "summary": "原超奇异配对的整条权向量只需两条固定中央二项式前缀。倒数对称确定共振位置，反对称化后一个端点量也可删去。"
+      "number": 1777,
+      "source": "notes/2026-12-10-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md",
+      "result": "results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md",
+      "title": "An integral rational modular-symbol moment and the size of its common conductor divisor",
+      "summary": "用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。"
+    },
+    {
+      "number": 1778,
+      "source": "notes/2026-12-10-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md",
+      "result": "results/R1778-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md",
+      "title": "The one-sided functional equation and a rational polynomial for the whole marked primary orbit",
+      "summary": "单侧原轨的 Gauss 函数方程确定第一可见矩的共轭号，整数 Cayley 多项式保留全部合格局部理想并给出整行平方和上界。"
     }
   ]
 }
