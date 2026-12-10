@@ -2,27 +2,12 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1642,
-      "source": "notes/2026-12-10-one-algebraic-column-compression-realizing-the-entire-exterior-denominator-of-the-physical-hankel-minors.md",
-      "result": "results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md",
-      "title": "A single finite column compression for the full exterior denominator",
-      "summary": "一枚实际代数行列式同时实现所有指定素位的最小赋值，保留完整外部分母。"
+      "number": 1638,
+      "source": "notes/2026-12-10-long-kummer-orbits-and-nonzero-heegner-traces-in-many-mixed-prime-degree-fields.md",
+      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
+      "title": "Many true mixed traces and the original residual group",
+      "summary": "长Kummer轨使许多斜率的真实Heegner迹非挠并限制其指数。原Selmer维四时，指定混合商的主部为两条剩余线，原p挠在一个共同合成域消失。"
     }
   ],
-  "entries": [
-    {
-      "number": 1643,
-      "source": "notes/2026-12-10-one-rotation-on-a-free-field-selmer-module-recovers-every-original-smith-index-and-the-first-pairing.md",
-      "result": "results/R1643-one-rotation-and-the-original-smith-indices.md",
-      "title": "One rotation on a free Selmer module and its first pairing",
-      "summary": "次数p的第一旋转矩阵由原Cassels–Tate配对确定；更深实际算子读出原全部截断Smith指数。"
-    },
-    {
-      "number": 1644,
-      "source": "notes/2026-12-10-the-perfect-full-trace-kernel-pairing-at-every-depth-and-a-smith-test-with-no-rational-zeroes.md",
-      "result": "results/R1644-a-perfect-finite-trace-kernel-pairing-with-no-rational-zeroes.md",
-      "title": "The perfect finite trace-kernel pairing in all depths",
-      "summary": "整座塔的辅助迹零商主部是自由有限模；实际交替型Pfaffian非零恰等于原主部有限且长度小于深度的两倍。"
-    }
-  ]
+  "entries": []
 }
