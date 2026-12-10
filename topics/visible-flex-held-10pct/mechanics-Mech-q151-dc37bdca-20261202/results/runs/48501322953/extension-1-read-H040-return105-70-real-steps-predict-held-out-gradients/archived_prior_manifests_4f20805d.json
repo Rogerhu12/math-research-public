@@ -1,0 +1,8 @@
+{
+  "source_commit": "8263bdf3ea8ab6038f8194eb5cae5782be967819",
+  "retained_current_manifest": "results/runs/48501322953/extension-1-read-H040-return105-70-real-steps-predict-held-out-gradients/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198011876,
+  "registry_sha256": "d6da382a62ca6e83df02fac0e9bed84ecb436bb2f047e5a760500b1f998f6057"
+}
