@@ -1148,6 +1148,8 @@ def main():
 if __name__ == "__main__":
     import restore_historical_publication_records_6da6aa19_4f20805d as admin
     from restore_equal_name_numerical_outputs_of_earlier_runs_4f20805d import restore as same_outputs
+    from restore_inactive_terminal_and_iteration_records_4f20805d import restore as earlier_records
+    earlier_records()
     same_outputs()
     if os.environ.get("CASE") in admin.ARCHIVE_INDEPENDENT_CASES:
         print("This read-only administrative job does not consume numerical archive bodies.")
