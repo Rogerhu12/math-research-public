@@ -8,13 +8,13 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/a88f5f10a7fc1665e1b2459023bb8d514538e665/topics/visible-flex-new-mechanism/HANDOFF.md)。 主线改偶卷盘，四个中点式闭合可展回程，半转后只剩一盘。旧十五边改格2、7的卷盘已由四球排除。另联解真实双腰盘与口部小扇。
-
-[实移回带](notes/2026-12-10-the-physical-return-is-moved-to-avoid-forced-four-ball-shortcuts.md) 24长225相回带另查454点76相的捷径比最高.88237；较强四心分离仍缺.00212。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/d2158e8376847d27add1e4fbc6ad71bb85679e6b/topics/visible-flex-new-mechanism/HANDOFF.md)。 主线改偶卷盘，四个中点式闭合可展回程，半转后只剩一盘。旧十五边改格2、7的卷盘已由四球排除。另联解真实双腰盘与口部小扇。
 
 [双刚口回程](notes/2026-12-10-an-actual-periodic-return-between-two-rigid-openings-and-the-short-path-test.md) 20.5长双平口225相闭合误差<3.15e−14，初相采样内球迫径8.68459，452标四球未见冲突。
 
 [四式实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md) 偶卷带337相最大闭合误差1.89e−12，双缘516点法球.96845、初相内球迫径8.74069；补盘未验。
+
+[二时模整物](notes/2026-12-10-the-actual-double-lid-fit-with-free-second-time-modes-and-a-moving-nonradial-tensor.md) 两时模真动双盘独谱.11861/.06738，南焦工作.99155独网1.05359，固定空间足时管不足。
 
 ## B global：卷盘、真实平口与自由补域
 
