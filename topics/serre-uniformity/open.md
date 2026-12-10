@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine**（已证明）：[完整证明](results/R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine.md)。高斯域且 U=1，原二标三次扩张在 2 分歧当且仅当 v₂J=9。此前用类数的有效上界只在虚二标符号且 v₂J=9 时需要，其余输入均有有效三循环 r≪√D。
+
 **R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field**（已证明）：[完整证明](results/R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field.md)。任意原 K。二标主系列扭的正号旋转数精确为 0、2(p+1)/3 或 (p+1)/2−2。惰二须三惯且二标未分歧，歧二须 K=Q√−d 的 d 奇且 v₂(J−1728) 偶。两支各迫二次数量的至少二阶中心零，后者已在半次数邻域。
 
 **R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels**（已证明）：[完整证明](results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md)。任意原 K、任意分母，原 p+1 次邻域 F 上 p² 正则主系列商及 4p² 二标符号扭商各有秩和解析阶 ≥(p−3)(p−1)/4−O(1)。每个指定主系列和原旋转逆对除绝对有界个组合外都同时出现。本原部分各 ≥(p−3)φ(p+1)/4。

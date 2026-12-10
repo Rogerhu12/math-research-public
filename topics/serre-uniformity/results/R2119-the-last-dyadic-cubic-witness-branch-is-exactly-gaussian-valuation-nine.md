@@ -1,0 +1,9 @@
+# The remaining dyadic cubic witness branch is valuation nine
+
+**Proved.** In the setting of [the effective binary witness theorem](R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md), take $J=j(E)$, the two-division field $H$ with quadratic field $F$, $D=|\operatorname{disc} F|$, and the product $P$ of the attained Gaussian levels. Assume $U=1$, so there is no positive nontriple contact with zero outside six. Write $r$ for an odd three-cycle witness, chosen in that theorem with
+$$
+                     r\ll D(1+\log D)/h(F).                         \tag{1}
+$$
+If $F$ is real or $v_2(J)\ne9$ the stronger effective estimate $r\ll\sqrt D$ holds and $D\gg_\epsilon P^{2\sqrt{\mathrm e}-\epsilon}$ effectively. Here $\lambda$ is a Legendre cross-ratio of the two-division roots.
+
+For this Gaussian problem there is also an exact valuation test for the residual dyadic case. By the [dyadic Cartan classification, R2097, §1.2](R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md) one has $v_2(J)\in\{3,6,9\}$. If the binary cubic is ramified over $F$ at two, its three-cycle inertia acts transitively on the three differences of roots; as above $\lambda,1-\lambda$ are units. The Legendre formula gives $v_2(J)\ge8$, hence $v_2(J)=9$. Conversely if $v_2(J)=9$ the local squareclass $(J-1728)/64$ is $5\bmod8$, so two is inert in $F$. If the cubic were unramified, the roots and $\lambda$ would be defined over an unramified extension of $\mathbf Q_2$. For $\lambda,1-\lambda$ units this would give $v_2(J)=8+3n$ for an integer $n\ge0$, excluding nine. Otherwise one of the six equivalent cross-ratios has positive integral valuation $n$, and the same formula gives $8-2n\le6$. Thus genuine dyadic cubic ramification is equivalent to $v_2(J)=9$. The sole range where (1) retains its class-number dependence is consequently $F$ imaginary and $v_2(J)=9$.
