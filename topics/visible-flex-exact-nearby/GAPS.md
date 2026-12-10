@@ -13,6 +13,8 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 低端口怎样接完整余阵
 
+[异脚原函数](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)原全首项<385；八向旧三界不变，余32015。
+
 [真八向](results/R634-eight-and-nine-physical-directions-with-both-complete-optical-arms.md)余32705，弱45.79、四阶359/390。
 
 [七物理向](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)七向替原六向并再消15光学，余32726。

@@ -153,3 +153,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R639 一边界精确族的真实法向半径](results/R639-quantitative-reach-for-the-exact-moving-disk.md)：同一等距盘族全时reach>.28、D≤8.08，开握径>.9D，含反射严格分离；仍须封活动端及达到.05D。
 
 - **已证明** [R634 八、九物理向的全压力估计](results/R634-eight-and-nine-physical-directions-with-both-complete-optical-arms.md)：原225项全收紧，八向反馈147，十二组再消20光学及一物理，余32705。
+
+- **已证明** [R634 异脚平面波逐段原函数](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)：全首次作用<385，同八物理向与十二组再消690，余32015。
