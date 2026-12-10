@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-K12-original-natural-metric-from-the-preserved-F15-geometry",
+  "script": "recover_H020_K12_natural_metric_and_allowed_basis_from_archived_F15_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/recover_H020_K12_natural_metric_and_allowed_basis_from_archived_F15_geometry_4f20805d.json",
+    "--plan-sha256",
+    "28a083a14abe90234853d8d1d933bf1641af169faa6fc0b834dc5ad24182a224",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
