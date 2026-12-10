@@ -152,6 +152,29 @@ def main():
     P=X[:2]+[X[2]-H];aa=vecdot(P,T);bb=vecdot(P,V);sig=vecdot(P,N);d=-P[2];q=qb*C
     Y=[C*T[i] for i in range(3)];omega=[C*(k*V[i]-m*T[i])-q*N[i] for i in range(3)]
     Z=cross(omega,P);tt=[Y[i]-Z[i] for i in range(3)]
+    if 'translation_level' in cfg:
+        # Here the unshifted vertical moment equals the polar vertical moment, but both
+        # horizontal affordable quantities must use t at the fixed spatial origin.
+        O=cross(omega,X);t0=[Y[i]-O[i] for i in range(3)]
+        fz=t0[2];g2=-t0[0];g1=t0[1]-H*omega[0]
+        lo=decimal(cfg['translation_level'][0]);hi=decimal(cfg['translation_level'][1])
+        first=(fz.h>=lo.l)&(fz.l<=hi.h)
+        rad=np.flatnonzero(first);assert len(rad)>0
+        cut=n//4;assert fz.h[0]<lo.l and fz.h[-1]<lo.l and fz.l[cut]>hi.h
+        group1=rad[rad<cut];group2=rad[rad>cut]
+        assert len(group1)>0 and len(group2)>0
+        def enclose_group(ii):
+            return dict(normal_angle=bound(a[ii]),lower_intercept=bound(g2[ii]),upper_intercept=bound(g1[ii]),
+                        height_slope=bound(omega[1][ii]),cells=int(len(ii)))
+        first,last=enclose_group(group1),enclose_group(group2)
+        lower=up(last['lower_intercept'][1]-first['lower_intercept'][0])
+        upper=up(last['upper_intercept'][1]-first['upper_intercept'][0])
+        res=dict(first=first,last=last,negative_at_minimum_height=float(lower),negative_at_common_pole=float(upper),
+                 interval=cfg['translation_level'],passed=bool(lower<0 or upper<0),alpha_midpoint=bound(a[cut]),
+                 middle_value=bound(fz[cut]),n=n)
+        (out/'two-separated-crossing-sets-on-the-same-spatial-rim.json').write_text(json.dumps(res))
+        print(json.dumps(res),flush=True)
+        return
     vu=-C*aa/d;U=-(C*V[2]+q*d)/sig
     room=4*isum((C*vel*dt)*(m*aa*(C*d+C*T[2]*aa-q*d*bb)-k*(C*V[2]+q*d)*aa.sq())/(d*sig.sq()))
     # Along arclength, a'=1-(q/C)b-k sigma. At each marked axis a=0 by two spatial mirrors.
