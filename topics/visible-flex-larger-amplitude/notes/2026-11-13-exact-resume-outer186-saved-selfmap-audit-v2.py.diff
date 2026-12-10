@@ -1,0 +1,27 @@
+--- 2026-11-13-exact-resume-outer186-saved-selfmap-audit-v3.py
++++ 2026-11-13-exact-resume-outer186-saved-selfmap-audit-v2.py
+@@ -133,8 +133,7 @@
+         strict = complete < radius
+         ratios.append(complete/radius)
+         successes.append(strict)
+-        recorded_radius = saved['rows'][i]['working_coordinate_radius']
+-        gate(label+f'_same_original_axis_radius_{2*i+2}', 0 <= q(recorded_radius)-radius < F(2)**int(recorded_radius[1]))
++        gate(label+f'_same_original_axis_radius_{2*i+2}', q(saved['rows'][i]['working_coordinate_radius']) == radius)
+         gate(label+f'_same_nonlow_correction_{2*i+2}', saved['rows'][i]['nonlow_cut_correction'] == cut['mode_caps'][i])
+         # Strict status must be the same even under the separately saved sum.
+         gate(label+f'_conservative_strict_status_{2*i+2}', strict == saved['gates']['strict_mode_'+str(2*i+2)])
+@@ -181,14 +180,6 @@
+     gate('exact_restricted_domain_identity', cert['same_parameter_domain'] == export['domain'])
+     gate('same_original_broad_domain', cert['original_parent_parameter_domain'] == joint['same_R100_parameter_domain'])
+     projected = checked(ids['projected_profile'], 'projected_profile')
+-    lift = checked(ids['restricted_profile_lift'], 'restricted_profile_lift')
+-    working = next(d for d in lift['domains'] if d['name']=='R133_working')
+-    expanded = next(d for d in lift['domains'] if d['name']=='expanded_profile')
+-    wr = list(map(q,working['original_normalized_T_coordinate_caps']))
+-    er = list(map(q,expanded['original_normalized_T_coordinate_caps']))
+-    gate('exact_original_working_domain', q(working['S_linf_radius'])==F(1,2) and q(working['T_l1_radius'])==F(1,36))
+-    gate('exact_expanded_domain', q(expanded['S_linf_radius'])==F(3,4) and q(expanded['T_l1_radius'])==F(1,32) and er==list(map(q,export['domain']['T_coordinate_caps_by_mode'])))
+-    gate('all40_exact_radii_unrounded', len(wr)==len(er)==46 and all(wr[i]==2*q(projected['rows'][i]['projected_map_value'])==q(projected['rows'][i]['proposed_T_coordinate_radius']) for i in range(6,46)) and all(2*x==y for x,y in zip(wr,er)))
+     seed = checked(ids['previous_full_bootstrap'], 'previous_full_bootstrap')
+     seed_res = checked(ids['previous_full_resource'], 'previous_full_resource')
+     gate('same_actual_completed_seed', seed_res['exitcode'] == 0 and seed_res['termination_signal'] is None and seed['all_gates'] and seed['same_existing_R127_field'])

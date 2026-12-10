@@ -1,0 +1,29 @@
+--- 2026-11-13-exact-resume-inner-P1-shift045-complete-source.py
++++ 2026-11-13-exact-resume-inner-P1-shift040-complete-source.py
+@@ -72,7 +72,7 @@
+            and inp['C_S_is_low46_auxiliary'] and inp['C_S_domain_contained_in_R121_R74']):
+         raise ArithmeticError('All original true R100 Cs+Lambda input gates and identities required')
+     S=ab(inp['R100_envelope_scale'])
+-    if not(inp['schema']=='inner-R100-uniformly-shifted-Cs-Lambda-modal-v1' and ex(inp['angular_weight_translation'])==F(9,20) and not inp['full_error_or_infinite_tail_reweighted'] and not inp['new_complete_fixedpoint_proved'] and ex(inp['R100_envelope_scale'])==F(257,256) and 0<ex(inp['domain']['S_product_radius'])<=1 and 0<ex(inp['domain']['T_l1_radius'])<=F(1,32) and inp['domain']['simultaneous_original_coordinates']):raise ArithmeticError('Actual restricted original R100 profile required')
++    if not(inp['schema']=='inner-R100-uniformly-shifted-Cs-Lambda-modal-v1' and ex(inp['angular_weight_translation'])==F(2,5) and not inp['full_error_or_infinite_tail_reweighted'] and not inp['new_complete_fixedpoint_proved'] and ex(inp['R100_envelope_scale'])==F(257,256) and 0<ex(inp['domain']['S_product_radius'])<=1 and 0<ex(inp['domain']['T_l1_radius'])<=F(1,32) and inp['domain']['simultaneous_original_coordinates']):raise ArithmeticError('Actual restricted original R100 profile required')
+     dr={r['cell']:r for r in density['rows']};items=[];records=[];part_paths=[];part_stream=None;part_raw=None;part_count=0
+     cells=list(range(a.first_cell,a.last_cell+1))
+     if not 12<=a.first_cell<=a.last_cell<=224:raise ValueError('True original cell range required')
+@@ -123,7 +123,7 @@
+             rest=upper(sum(pairs[92:],arb(0))+tail)
+             mats[name]=dict(near94to184=bound(near),rest186to8190=bound(rest),infinite8192up=bound(tail),shared_complete_inverse_tail=bound(tail),numerator_total=bound(Nn),full_numerator_zero_retained=True)
+             finite_gates.append(all(v.is_finite() and v>=0 for v in pairs+[tail]))
+-        full=dict(cell=cell,source_normalization='NEW strip tau_original+9/20; unchanged materials d1_prime=V_prime^2/(r*w),d_lambda_prime=abs(w_r/w)*V_prime^2/w; common_d=d1_prime+d_lambda_prime',
++        full=dict(cell=cell,source_normalization='NEW strip tau_original+2/5; unchanged materials d1_prime=V_prime^2/(r*w),d_lambda_prime=abs(w_r/w)*V_prime^2/w; common_d=d1_prime+d_lambda_prime',
+             physical_input='same true low46 Cs+Lambda(d), without full-head correction e',
+             physical_pair_halves_exact_from_complex_reflection=True,common_field_cap=bound(C),relative_physical_cap=bound(domain),a_max=bound(Amax),B_floor=Bfloor,
+             leading_inverse_total=bound(Ln),inverse_polynomial_degree=6,polynomial_support_max736=True,
+@@ -143,7 +143,7 @@
+         gates=dict(same_original_parameter_caps_in_new_translated_norm=True,all_declared_cells=records==cells,all_relative_physical_domains=all(domain_gates),every_saved_coefficient_finite=all(finite_gates),
+             complete_mean_inverse_zero_mode_and_positive_tail=True,all46_real_lift_inputs_retained=True,exact_reflection_pair_halves=True,original_R100_envelope_and_both_materials=True),
+         cells=cells,all213_original_cells=len(cells)==213,rows=items,source_parts=part_paths,domain=inp['domain'],parent_full_domain=inp['parent_full_domain'],
+-        source_applies_to='The same finite low46 Cs+Lambda(d), in tau_new=tau_original+9/20; no pre-existing full infinite field norm is reweighted',
++        source_applies_to='The same finite low46 Cs+Lambda(d), in tau_new=tau_original+2/5; no pre-existing full infinite field norm is reweighted',
+         full_head_correction_e_still_separate=True,full_high_head_proved=False,old_unshifted_head_family_already_exists_in_R100=True,shifted_full_head_family_exists=False,angular_weight_translation=inp['angular_weight_translation'],
+         inverse_tail_shared_once_in_any_total_frequency_mass=True,source_formula='N=Pi_perp[Q+ell(2c Lambda+c^2)]/(1+c+Lambda), with the exact same true w and complete mean small root',
+         Laurent_model='signed mode caps are paired caps/2; W_m=A_m/(1+abs(m)); D_m=abs(m)*W_m; Lambda/a <= W+5D/(4B); source at d1 and d_lambda retained separately',

@@ -1,0 +1,27 @@
+--- 2026-11-13-exact-resume-inner-low46-true-beta-audit-v3.py
++++ 2026-11-13-exact-resume-inner-low46-true-beta-audit-v2.py
+@@ -71,11 +71,11 @@
+                 src=json.loads(line);n+=1;rec=x['cell_rows'][n];fr=field['rows'][n];kr=kernel['rows'][n]
+                 check('all213_cell_identity',src['cell']==rec['cell']==fr['cell']==kr['cell']==n+12)
+                 check('complete_polynomial_source_identity',src['low_polynomial_pair_rows']==rec['fixed_reference_low_polynomial'])
+-                check('complete_square_identity',q(rec['shared_complete_new_square'])==outward_dyadic(q(fr['full_new_quadratic_source'])))
+-                check('complete_T_identity',q(rec['shared_complete_mean_inverse_T'])==outward_dyadic(q(fr['full_mean_inverse_difference_source'])))
+-                check('complete_inverse_tail_identity',q(rec['shared_reference_inverse_tail'])==outward_dyadic(q(src['material_bands']['common_d']['shared_complete_inverse_tail'])))
++                check('complete_square_identity',rec['shared_complete_new_square']==fr['full_new_quadratic_source'])
++                check('complete_T_identity',rec['shared_complete_mean_inverse_T']==fr['full_mean_inverse_difference_source'])
++                check('complete_inverse_tail_identity',rec['shared_reference_inverse_tail']==src['material_bands']['common_d']['shared_complete_inverse_tail'])
+                 caps=list(map(q,fr['window_caps']));mass=list(map(q,fr['near_rest_common_caps']));lo=q(fr['fixed_low_cap']);hi=q(fr['complete_infinite_cap'])
+-                square=q(fr['full_new_quadratic_source']);T=q(fr['full_mean_inverse_difference_source']);tail=q(src['material_bands']['common_d']['shared_complete_inverse_tail']);refmass=q(src['material_bands']['common_d']['low2to92'])
++                square=q(rec['shared_complete_new_square']);T=q(rec['shared_complete_mean_inverse_T']);tail=q(rec['shared_reference_inverse_tail']);refmass=q(src['material_bands']['common_d']['low2to92'])
+                 poly=[q(row['common_d']) for row in src['low_polynomial_pair_rows']];D=[list(map(q,row)) for row in src['low_DQ_two_material_window_kernels']['d1']]
+                 dvals=[]
+                 for j,coeff in enumerate(D):
+@@ -131,7 +131,7 @@
+     metadata={'schema','source_sha256','elapsed_seconds','peak_rss_kib','exact_rational_backend'}
+     check('independent_Fraction_primary_all_scientific_fields',set(x)-metadata==set(alternate)-metadata)
+     for key in set(x)-metadata:check('independent_Fraction_primary_exact_identity',x[key]==alternate[key])
+-    result=dict(schema='same-R100-complete-low46-true-beta-independent-audit-v3',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',all_gates=True,gate_count=sum(counts.values()),gate_categories=counts,
++    result=dict(schema='same-R100-complete-low46-true-beta-independent-audit-v2',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',all_gates=True,gate_count=sum(counts.values()),gate_categories=counts,
+       primary=dict(path=str(a.primary),sha256=sha(a.primary)),resource=dict(path=str(a.resource),sha256=sha(a.resource)),source_sha256=sha(__file__),
+       reference_primary=dict(path=str(a.reference_primary),sha256=sha(a.reference_primary)),reference_resource=dict(path=str(a.reference_resource),sha256=sha(a.reference_resource)),
+       exact_rational_backend='FLINT fmpq independent reconstruction plus scientific-field identity with Python Fraction primary; no floating point comparisons',same_original_Sunit_T1over32_domain=True,

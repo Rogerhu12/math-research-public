@@ -1,0 +1,67 @@
+--- 2026-11-13-exact-resume-high-localV-kernel-v4.py
++++ 2026-11-13-exact-resume-high-localV-kernel-v3.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Actual all-frequency high source kernel in localV and balanced target norms.
++"""Actual all-frequency high source kernel in the true localV norm.
+ 
+ Author: exact_closure (GPT-6 Astra Pro; AI-assisted), 2026-11-13.
+ Half of the R93 kappa attenuation pays the full weak-to-strong angular
+@@ -107,14 +107,12 @@
+                 values = maxima[6 * j + 3 * normalization_index + power_index]
+                 densities.append(dict(V_power=power, source_normalization=normalization, P_sup=up96(multiplier * values[0]),
+                     K_sup=up96(multiplier * values[1]),
+-                    localV_strong_output_row=up96(multiplier * (values[0] + values[1])),
+-                    balanced_strong_output_row=up96(multiplier * values[2])))
++                    localV_strong_output_row=up96(multiplier * (values[0] + values[1]))))
+             sources.append(dict(source_comparison_block=j, source_partition=partition[j], density_rows=densities))
+         rows.append(dict(comparison_block=current, target_partition=part, original_panels=in_group,
+             V_max=up96(vmax), source_rows=sources,
+-            initial_localV_separate_component_sups=[[up96(v) for v in head_max[:2]],
+-                [up96(v * first_b_inverse) for v in head_max[:2]]],
+-            initial_balanced_column_sups=[up96(head_max[2]),up96(head_max[2]*first_b_inverse)],
++            initial_localV_separate_component_sups=[[up96(v) for v in head_max],
++                [up96(v * first_b_inverse) for v in head_max]],
+             true_head_strip_gap_already_paid=True, full_angular_gain_already_paid=True,
+             both_physical_target_component_sups_retained=True))
+ 
+@@ -127,8 +125,8 @@
+                     raise ValueError('True causal target blocks were reordered')
+                 current = gi; in_group = 0; vmax = arb(0)
+                 states.extend([arb(0) for _ in range(6)])
+-                maxima = [[arb(0), arb(0), arb(0)] for _ in states]
+-                head_max = [arb(0), arb(0), arb(0)]
++                maxima = [[arb(0), arb(0)] for _ in states]
++                head_max = [arb(0), arb(0)]
+             if leaf['panel'] != partition[gi]['first_panel'] + in_group:
+                 raise ValueError('An original source leaf was skipped')
+             V, b = point(leaf['V']), point(leaf['b'])
+@@ -156,11 +154,9 @@
+                 p_value, k_value = top(envelope / V), top(b * envelope / V)
+                 maxima[index][0] = max(maxima[index][0], p_value)
+                 maxima[index][1] = max(maxima[index][1], k_value)
+-                maxima[index][2] = max(maxima[index][2], envelope)
+                 states[index] = max(top(previous * attenuation), source_value)
+             head_max[0] = max(head_max[0], top(head_state / V))
+             head_max[1] = max(head_max[1], top(b * head_state / V))
+-            head_max[2] = max(head_max[2], head_state)
+             head_state = top(head_state * head_attenuation)
+             phase_half += half_loss; phase_full += full_loss; vmax = max(vmax, V)
+             in_group += 1; total += 1
+@@ -180,14 +176,13 @@
+     for old, new in zip(original['rows'], rows):
+         identical = identical and old['initial_localV_separate_component_sups'] == new['initial_localV_separate_component_sups'] and old['V_max'] == new['V_max']
+         for old_source, new_source in zip(old['source_rows'], new['source_rows']):
+-            restored = [{k:v for k,v in density.items() if k not in ('source_normalization','balanced_strong_output_row')} for density in new_source['density_rows'][:3]]
++            restored = [{k:v for k,v in density.items() if k != 'source_normalization'} for density in new_source['density_rows'][:3]]
+             identical = identical and old_source['density_rows'] == restored
+     gates['all_original_physical_source_rows_reproduced_bitwise'] = identical
+-    gates['actual_ordered_balanced_target_six_columns_and_head_paid'] = all('initial_balanced_column_sups' in r and all('balanced_strong_output_row' in d for t in r['source_rows'] for d in t['density_rows']) for r in rows)
+     gates['three_extra_already_divided_source_materials_paid'] = all(len(s['density_rows']) == 6 for r in rows for s in r['source_rows'])
+     if not all(gates.values()):
+         raise ArithmeticError('A complete high localV source/target gate failed')
+-    result = dict(schema='visible-flex-all-infinite-high-localV-and-balanced-kernel-v4',
++    result = dict(schema='visible-flex-all-infinite-high-localV-kernel-v3',
+         author='exact_closure (GPT-6 Astra Pro; AI-assisted)', all_gates=True, gates=gates,
+         status='Completed actual ordered whole-leaf localV source kernel for every signed even high mode',
+         high_cutoff=M, upper_frequency_cutoff=None, common_strip=case,

@@ -1,0 +1,175 @@
+--- 2026-11-13-exact-resume-localV-correlated-v8.py
++++ 2026-11-13-exact-resume-correlated-v5.py
+@@ -1,7 +1,5 @@
+-# v8: retain the original .json input anchor names; v7 exited at dependency preflight before any source integration. Only new output tensors are compressed.
+-# v7: gzip serialization of the full extended tensor; v6 failed only the inherited 1MB uncompressed checkpoint guard. Original mathematics and enclosure gates are unchanged.
+ #!/usr/bin/env python3
+-"""Prepared correlated and true local-V output middle geometry v6.
++"""Prepared correlated-output middle Volterra geometry v4.
+ 
+ NEW output-only extension: retain the complete original v3 calculation and
+ add the exact weak physical readouts C=K+m*P_sine and U=-P_sine-m*K.
+@@ -32,7 +30,6 @@
+ import argparse
+ from fractions import Fraction
+ import json
+-import gzip
+ from pathlib import Path
+ import resource
+ import time
+@@ -58,7 +55,7 @@
+     digest, read_field, iter_array, metadata_without_array)
+ from closure_taylor_cut_slope_v2 import (
+     rough_radius, monotone_parts, record, ball, intersect,
+-    add_error, column_record, restore_column, save as small_save)
++    add_error, column_record, restore_column, save)
+ from tail_r33_middle_ordered_physical import SourceValues
+ 
+ EXPECTED = dict(FLOW_EXPECTED)
+@@ -79,24 +76,6 @@
+ }
+ LABELS = ('radial', 'log_w', 'V1_radial', 'V1_log_w', 'V0_radial', 'V0_log_w')
+ MATERIAL_POWERS = (2, 1, 0)
+-
+-
+-def save(path, data):
+-    path = Path(path)
+-    if path.suffix != '.gz':
+-        return small_save(path, data)
+-    if path.exists():
+-        raise FileExistsError('Do not overwrite a completed compressed packet')
+-    tmp = Path(str(path) + '.partial')
+-    with tmp.open('wb') as raw:
+-        with gzip.GzipFile(filename='', mode='wb', fileobj=raw, mtime=0, compresslevel=9) as packed:
+-            # iterencode avoids constructing the whole enlarged JSON byte string.
+-            for part in json.JSONEncoder(separators=(',', ':')).iterencode(data):
+-                packed.write(part.encode('utf-8'))
+-            packed.write(b'\n')
+-    if tmp.stat().st_size >= 5_000_000:
+-        raise ArithmeticError('Compressed packet exceeds the repository 5MB limit')
+-    tmp.replace(path)
+ 
+ 
+ def exact_fraction(d):
+@@ -350,7 +329,6 @@
+     counts = dict(original_panels=0, taylor=0, root_brackets=0, rejected=0)
+     greatest, mean_max = arb(0), arb(0)
+     if a.resume:
+-        raise ValueError('This causal extension requires a fresh complete replay; active origin states are not serialized for resume')
+         old = json.loads(a.resume.read_text())
+         if old['config'] != config:
+             raise ValueError('Resume is another exact problem or source implementation')
+@@ -386,11 +364,6 @@
+             group_source_max = [[[[arb(0), arb(0)] for ch in LABELS]
+                                  for src in range(gi+1)] for m in modes]
+             group_initial_max = [[[arb(0), arb(0)] for inc in range(2)] for m in modes]
+-            group_source_localV_max = [[[[arb(0), arb(0)] for ch in LABELS]
+-                                        for src in range(gi+1)] for m in modes]
+-            group_correlated_localV_max = [[[[arb(0), arb(0)] for ch in LABELS]
+-                                            for src in range(gi+1)] for m in modes]
+-            group_initial_localV_max = [[[arb(0), arb(0)] for inc in range(2)] for m in modes]
+             # For every source/channel: weak C and U output masses.
+             group_correlated_max = [[[[arb(0),arb(0)] for ch in LABELS]
+                                       for src in range(gi+1)] for m in modes]
+@@ -494,8 +467,6 @@
+                                                 +abs(A_src[comp][1]).upper()*I0).upper()
+                                         group_source_max[k][src][ch][comp] = max_positive(
+                                             group_source_max[k][src][ch][comp], mass/F.lower())
+-                                        group_source_localV_max[k][src][ch][comp] = max_positive(
+-                                            group_source_localV_max[k][src][ch][comp], mass/denom)
+                                     correlated_rows=[
+                                         [m*A_src[0][col]+A_src[1][col] for col in range(2)],
+                                         [-A_src[0][col]-m*A_src[1][col] for col in range(2)]]
+@@ -504,16 +475,11 @@
+                                                +abs(rowfun[1]).upper()*I0).upper()
+                                         group_correlated_max[k][src][ch][z]=max_positive(
+                                             group_correlated_max[k][src][ch][z],cmass/F.lower())
+-                                        group_correlated_localV_max[k][src][ch][z]=max_positive(
+-                                            group_correlated_localV_max[k][src][ch][z],cmass/denom)
+                             for inc in range(2):
+                                 for comp in range(2):
+                                     group_initial_max[k][inc][comp] = max_positive(
+                                         group_initial_max[k][inc][comp],
+                                         abs(global_whole[k][comp][inc])/F.lower())
+-                                    group_initial_localV_max[k][inc][comp] = max_positive(
+-                                        group_initial_localV_max[k][inc][comp],
+-                                        abs(global_whole[k][comp][inc])/denom)
+                                 initfun=[m*global_whole[k][0][inc]+global_whole[k][1][inc],
+                                          -global_whole[k][0][inc]-m*global_whole[k][1][inc]]
+                                 for z,value in enumerate(initfun):
+@@ -577,29 +543,8 @@
+                             radial_C_U=[upper(v,96) for v in group_correlated_max[k][src][2*pi]],
+                             logw_C_U=[upper(v,96) for v in group_correlated_max[k][src][2*pi+1]],
+                             output_has_extra_one_plus_m=False))
+-                    localV_rows=[]
+-                    for pi,power in enumerate(MATERIAL_POWERS):
+-                        comps=[sum((group_source_localV_max[k][src][2*pi+ch][c]
+-                                    for ch in range(2)),arb(0)).upper() for c in range(2)]
+-                        direct=[sum((group_correlated_localV_max[k][src][2*pi+ch][z]
+-                                     for ch in range(2)),arb(0)).upper() for z in range(2)]
+-                        triC=(m*comps[0]+comps[1]).upper()
+-                        triU=(comps[0]+m*comps[1]).upper()
+-                        localV_rows.append(dict(V_power=power,
+-                            P_sup=upper(((1+m)*comps[0]).upper(),96),
+-                            K_sup=upper(((1+m)*comps[1]).upper(),96),
+-                            localV_strong_output_row=upper(((1+m)*sum(comps,arb(0))).upper(),96),
+-                            radial_component_sup=[upper(((1+m)*v).upper(),96)
+-                                                   for v in group_source_localV_max[k][src][2*pi]],
+-                            logw_component_sup=[upper(((1+m)*v).upper(),96)
+-                                                 for v in group_source_localV_max[k][src][2*pi+1]],
+-                            weak_C_direct=upper(direct[0],96),weak_U_direct=upper(direct[1],96),
+-                            weak_C_chosen=upper(min(direct[0],triC),96),
+-                            weak_U_chosen=upper(min(direct[1],triU),96),
+-                            true_whole_leaf_V_divisor=True))
+                     source_rows.append(dict(source_cell=order[src][0],source_segment=order[src][1],
+-                                            density_rows=by_power,correlated_weak_density_rows=correlated,
+-                                            localV_density_rows=localV_rows))
++                                            density_rows=by_power,correlated_weak_density_rows=correlated))
+                 initcols=[sum(v,arb(0)).upper() for v in group_initial_max[k]]
+                 causal_modes.append(dict(mode=m,source_rows=source_rows,
+                     initial_physical_strong_to_physical_strong=upper(max(initcols),96),
+@@ -610,11 +555,7 @@
+                     initial_physical_strong_to_weak_U=upper(
+                         max(pair[1] for pair in group_correlated_initial[k]),96),
+                     initial_correlated_separate_columns=[
+-                        [upper(v,96) for v in pair] for pair in group_correlated_initial[k]],
+-                    initial_physical_strong_to_localV_strong=upper(
+-                        max(sum(pair,arb(0)).upper() for pair in group_initial_localV_max[k]),96),
+-                    initial_localV_separate_component_sups=[
+-                        [upper(v,96) for v in pair] for pair in group_initial_localV_max[k]]))
++                        [upper(v,96) for v in pair] for pair in group_correlated_initial[k]]))
+                 frozen_origin_integrals[k].append([[v for v in pair] for pair in integrals[k]])
+             causal_rows.append(dict(target_cell=n,target_segment=j,
+                 original_panels=group_rows,V_min=upper(group_Vmin,96),V_max=upper(group_Vmax,96),
+@@ -634,7 +575,7 @@
+                 greatest_remainder=upper(greatest,96), maximum_complete_mean_radius=upper(mean_max,96),
+                 counts=counts, elapsed_seconds=time.monotonic()-started,
+                 peak_RSS_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+-            dest=Path(str(a.out_prefix)+f'-completed-cell{n:03d}-segment{j}.json.gz')
++            dest=Path(str(a.out_prefix)+f'-completed-cell{n:03d}-segment{j}.json')
+             if dest.exists():
+                 raise FileExistsError('Do not overwrite a completed middle segment')
+             save(dest,cp)
+@@ -651,11 +592,9 @@
+                 cm={key:value for key,value in mode_row.items()
+                     if key not in ('initial_physical_strong_to_weak_C',
+                                    'initial_physical_strong_to_weak_U',
+-                                   'initial_correlated_separate_columns','source_rows',
+-                                   'initial_physical_strong_to_localV_strong',
+-                                   'initial_localV_separate_component_sups')}
++                                   'initial_correlated_separate_columns','source_rows')}
+                 cm['source_rows']=[{key:value for key,value in r.items()
+-                                  if key not in ('correlated_weak_density_rows','localV_density_rows')}
++                                  if key!='correlated_weak_density_rows'}
+                                   for r in mode_row['source_rows']]
+                 copied_modes.append(cm)
+             copied['modes']=copied_modes;old_causal.append(copied)
+@@ -726,7 +665,7 @@
+             full_outer_PDE_or_closed_family_claimed=False,
+             counts=counts,input_hashes=hashes,elapsed_seconds=time.monotonic()-started,
+             peak_RSS_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+-        save(Path(str(a.out_prefix)+'.json.gz'),result)
++        save(Path(str(a.out_prefix)+'.json'),result)
+         guard()
+         print(json.dumps(dict(event='actual_middle_window_complete',
+             enclosure_gates=result['all_enclosure_gates'],

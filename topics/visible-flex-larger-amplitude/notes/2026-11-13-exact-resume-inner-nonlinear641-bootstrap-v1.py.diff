@@ -1,0 +1,26 @@
+--- 2026-11-13-exact-resume-inner-nonlinear641-bootstrap-v2.py
++++ 2026-11-13-exact-resume-inner-nonlinear641-bootstrap-v1.py
+@@ -127,19 +127,19 @@
+         print(json.dumps(dict(event='same_R100_complete_nonlinear641_finite_substitution',step=step,head_display=list(map(str,hs)),elapsed_seconds=time.monotonic()-started,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)),flush=True)
+     checkpoint(0)
+     for step in range(1,a.steps+1):
+-        raw=[up(v[i,0]*W[i]) for i in range(641)];Src=arb_mat(213,1);H={g:arb_mat(213,1) for g in ('near','rest','infinite')};sources=[]
++        raw=[up(v[i,0]*W[i]) for i in range(641)];F=arb_mat(213,1);H={g:arb_mat(213,1) for g in ('near','rest','infinite')};sources=[]
+         for n in range(213):
+             lo,ne,re,hi=raw[n],raw[213+n],raw[426+n],raw[639];t=up(lo+ne+re+hi);var=up(L[n]+t)
+             if not(t+L[n]<arb(2)**-30 and aa[n]*(B[n]+t)<arb(1)/128):raise ArithmeticError('Complete original source Hessian domain unpaid')
+             # Low/far source is N(Cs+Lambda+e)-N(Cs).
+             rlow=up(270*aa[n]*(C[n]+var)*(C[n]*var+var*var/2))
+-            Src[n,0]=up((arb(23)/9)*C[n]*var+(arb(23)/18)*var*var+rlow)
++            F[n,0]=up((arb(23)/9)*C[n]*var+(arb(23)/18)*var*var+rlow)
+             # High source is N(Cs+Lambda)+DN and complete new-square/T.
+             rhi=up(270*aa[n]*(B[n]+t)*(B[n]*t+t*t/2));sq=up((arb(23)/18)*t*t)
+             active={'near':lo+ne+re,'rest':ne+re+hi,'infinite':re+hi}
+             for g in H:H[g][n,0]=up((arb(23)/9)*B[n]*active[g]+sq+rhi)
+-            if step==a.steps:sources.append(dict(cell=n+12,total_error=pack(t),low_lambda_plus_error=pack(var),low_complete_source=pack(Src[n,0]),high_complete_mean_inverse_difference=pack(rhi),high_new_quadratic=pack(sq),high_sources={g:pack(H[g][n,0]) for g in H}))
+-        oldlow=ML*v;newlow=GL*Src;newfar=(GF*Src)[0,0]+direct_far;high={g:GH[g]*H[g] for g in GH};infinite=GI*sum((H['infinite'][n,0] for n in range(213)),arb(0))
++            if step==a.steps:sources.append(dict(cell=n+12,total_error=pack(t),low_lambda_plus_error=pack(var),low_complete_source=pack(F[n,0]),high_complete_mean_inverse_difference=pack(rhi),high_new_quadratic=pack(sq),high_sources={g:pack(H[g][n,0]) for g in H}))
++        oldlow=ML*v;newlow=GL*F;newfar=(GF*F)[0,0]+direct_far;high={g:GH[g]*H[g] for g in GH};infinite=GI*sum((H['infinite'][n,0] for n in range(213)),arb(0))
+         nxt=[v[i,0] for i in range(641)]
+         for k in range(213):
+             affine=up(oldlow[k,0]+lowbase[k]);generic=up(newlow[k,0]/W[k]+ML[k,640]*v[640,0])

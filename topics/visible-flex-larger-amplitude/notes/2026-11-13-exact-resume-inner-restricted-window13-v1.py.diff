@@ -1,0 +1,136 @@
+--- 2026-11-13-exact-resume-inner-restricted-window13-low46-v3.py
++++ 2026-11-13-exact-resume-inner-restricted-window13-v1.py
+@@ -101,7 +101,7 @@
+     p=argparse.ArgumentParser(description=__doc__)
+     for k in ('topic','field','field-resource','modal-input','source-summary','source-resource',
+               'dq-kernels','dq-resource','scalar-endpoint','scalar-resource',
+-              'canonical-endpoint','canonical-resource','previous-window-primary','previous-window-resource','window-gamma','window-gamma-resource','low-mode-field','low-mode-resource','out-prefix'):
++              'canonical-endpoint','canonical-resource','previous-window-primary','previous-window-resource','window-gamma','window-gamma-resource','out-prefix'):
+         p.add_argument('--'+k,type=Path,required=True)
+     p.add_argument('--steps',type=int,default=32);p.add_argument('--rss-kib',type=int,default=98304)
+     a=p.parse_args();ctx.prec=256;ctx.threads=1;t0=time.monotonic()
+@@ -112,7 +112,7 @@
+     from closure_split_joint_io_v2 import iter_array,metadata_without_array
+     ids={}
+     for k in ('field','field_resource','modal_input','source_summary','source_resource','dq_kernels',
+-              'dq_resource','scalar_endpoint','scalar_resource','canonical_endpoint','canonical_resource','previous_window_primary','previous_window_resource','window_gamma','window_gamma_resource','low_mode_field','low_mode_resource'):
++              'dq_resource','scalar_endpoint','scalar_resource','canonical_endpoint','canonical_resource','previous_window_primary','previous_window_resource','window_gamma','window_gamma_resource'):
+         f=getattr(a,k);ids[k]=dict(path=str(f),sha256=sha(f))
+     paths={k:a.topic/'notes'/v[0] for k,v in PINS.items()}
+     for k,f in paths.items():
+@@ -121,7 +121,7 @@
+     field,source,scalar,canonical=(read(getattr(a,k)) for k in ('field','source_summary','scalar_endpoint','canonical_endpoint'))
+     for k,obj in [('field',field),('source_summary',source),('scalar_endpoint',scalar),('canonical_endpoint',canonical)]:
+         if not obj.get('all_gates') or not all(obj['gates'].values()):raise ArithmeticError('Actual completed input required: '+k)
+-    for k in ('field_resource','source_resource','dq_resource','scalar_resource','canonical_resource','previous_window_resource','window_gamma_resource','low_mode_resource'):
++    for k in ('field_resource','source_resource','dq_resource','scalar_resource','canonical_resource','previous_window_resource','window_gamma_resource'):
+         if not completed(read(getattr(a,k))):raise ArithmeticError('Formal successful resource required: '+k)
+     if field['schema']!='same-R100-restricted-complete-nonlinear641-finite-bootstrap-v1':raise ArithmeticError('Same existing full field required')
+     if field['input_identities']['source_summary']['sha256']!=sha(a.source_summary) or field['input_identities']['modal_input']['sha256']!=sha(a.modal_input):raise ArithmeticError('Field/source/centre identities differ')
+@@ -145,7 +145,7 @@
+     infinite,far=raw[639],raw[640]
+     caps=[[old_common[n][int(w>=6)] for w in range(13)] for n in range(213)]
+     prev=read(a.previous_window_primary)
+-    if not(prev['all_gates'] and all(prev['gates'].values()) and prev['domain']==field['domain'] and prev['windows']==WINDOWS and prev['input_identities']['modal_input']['sha256']==sha(a.modal_input) and prev['input_identities']['source_summary']['sha256']==sha(a.source_summary)):raise ArithmeticError('Previous exact restricted same-field window bound required')
++    if not(sha(a.previous_window_primary)=='3fbbabfa9c2936c36013a915a9fd8959be06756b55cd7f923e6a4350122886dd' and prev['all_gates'] and all(prev['gates'].values()) and prev['domain']==canonical['domain'] and prev['windows']==WINDOWS):raise ArithmeticError('Original full-domain existing field window bound required')
+     infinite=min(infinite,ab(prev['complete_infinite_cap']));far=min(far,ab(prev['fixed_far_cap']))
+     for n,row in enumerate(prev['rows']):
+         if row['cell']!=n+12 or len(row['window_caps'])!=13:raise ArithmeticError('Previous complete coordinate identity changed')
+@@ -155,21 +155,12 @@
+             z=ab(z)
+             if not z>0:raise ArithmeticError('Positive old finite cap required')
+             caps[n][k]=min(z,caps[n][k],old_common[n][int(k>=6)])
+-    lowdata=read(a.low_mode_field)
+-    if not(lowdata['all_gates'] and all(lowdata['gates'].values()) and lowdata['domain']==field['domain'] and lowdata['modes']==list(range(2,93,2)) and lowdata['input_identities']['modal_input']['sha256']==sha(a.modal_input) and lowdata['input_identities']['window_field']['sha256']==sha(a.previous_window_primary)):raise ArithmeticError('Actual same-field complete low46 spectrum required')
+-    low_modes=[]
+-    for n,row in enumerate(lowdata['rows']):
+-        if row['cell']!=n+12 or len(row['low_mode_caps'])!=46:raise ArithmeticError('All213 low46 spectral rows required')
+-        low[n]=min(low[n],ab(row['low_common_cap']))
+-        low_modes.append([min(ab(z),low[n]) for z in row['low_mode_caps']])
+-    if len(low_modes)!=213:raise ArithmeticError('Complete low spectrum coverage')
+-    del lowdata,prev;gc.collect()
+     modalref=[];lamb=[]
+     for n,r in enumerate(iter_array(a.modal_input,'rows')):
+         if r['cell']!=n+12:raise ArithmeticError('Modal cell ordering differs')
+         modalref.append(ab(r['Cs_plus_Lambda_common_cap']));lamb.append(ab(r['Lambda_common_cap_on_domain']))
+     if len(modalref)!=213:raise ArithmeticError('All213 modal source cells required')
+-    kernels=[];permutations=[];low_kernels=[];low_orders=[]
++    kernels=[];permutations=[]
+     for n,r in enumerate(iter_array(a.dq_kernels,'rows')):
+         if r['cell']!=n+12 or not ex(r['reference_common_cap'])==ex(pack(modalref[n])):raise ArithmeticError('Fixed DQ centre identity differs')
+         cell=[];cellorder=[]
+@@ -179,14 +170,6 @@
+             if any(not z.is_finite() or not z>=0 for row in mat for z in row):raise ArithmeticError('Nonfinite DQ coefficient')
+             cell.append(mat);cellorder.append([[order(row[1:7]),order(row[7:14])] for row in mat])
+         kernels.append(cell);permutations.append(cellorder)
+-        lowcell=[];orders=[]
+-        for name in ('low_singleton_kernels_s_upper','low_singleton_kernels_ell_upper'):
+-            if len(r[name])!=13 or any(len(z)!=46 for z in r[name]):raise ArithmeticError('Full13 by46 low singleton coefficients')
+-            if any(ex(z)!=0 for row in r[name][6:] for z in row):raise ArithmeticError('True finite low-to-rest DQ support')
+-            rows=[[ab(z) for z in row] for row in r[name][:6]]
+-            if any(not z.is_finite() or not z>=0 for row in rows for z in row):raise ArithmeticError('Every low singleton kernel finite nonnegative')
+-            lowcell.append(rows);orders.append([order(row) for row in rows])
+-        low_kernels.append(lowcell);low_orders.append(orders)
+     if len(kernels)!=213:raise ArithmeticError('All213 actual DQ coefficient rows required')
+     # Separate complete reference polynomial coefficients and the single
+     # shared full inverse tail.  A per-window bound may use that tail, but
+@@ -227,18 +210,15 @@
+     for index,entry in enumerate(gamma['files']):
+         path=a.window_gamma.parent/entry['path']
+         if entry['index']!=index or sha(path)!=entry['sha256']:raise ArithmeticError('Frozen actual window kernel pin')
+-        mm=array('Q',[0])*22791;ee=array('q',[0])*22791;seen=bytearray(22791)
++        mm=array('Q');ee=array('q');expected=((k,n) for k in range(213) for n in range(k,213))
+         for row in iter_array(path,'entries'):
+-            k,n,m,e=row;k-=12;n-=12
+-            if not 0<=k<=n<213:raise ArithmeticError('Complete per-window causal coverage')
+-            index0=k*213-k*(k+1)//2+n
+-            if seen[index0]:raise ArithmeticError('Repeated actual causal kernel vertex')
+-            seen[index0]=1
++            k,n,m,e=row;k0,n0=next(expected)
++            if (k,n)!=(k0+12,n0+12):raise ArithmeticError('Complete per-window causal coverage')
+             m,e=int(m),int(e)
+             while m>=1<<64 and m%2==0:m//=2;e+=1
+             if not 0<m<1<<64:raise ArithmeticError('Exactly represented positive kernel mantissa required')
+-            mm[index0]=m;ee[index0]=e
+-        if sum(seen)!=22791:raise ArithmeticError('Complete213 causal triangle required')
++            mm.append(m);ee.append(e)
++        if len(mm)!=22791:raise ArithmeticError('Complete213 causal triangle required')
+         gamma_arrays.append((mm,ee))
+     if len(gamma_arrays)!=11:raise ArithmeticError('All eleven original windows required')
+     gamma_window_groups=[[w for w,row in enumerate(mapping) if row['saved_window_index']==i] for i in range(11)]
+@@ -255,8 +235,7 @@
+         for mat in range(2):
+             vals=[]
+             for w,row in enumerate(kernels[n][mat]):
+-                lowcost=min(up(row[0]*low[n]),support(low_kernels[n][mat][w],low_modes[n],low[n],low_orders[n][mat][w])) if w<6 else arb(0)
+-                vals.append(up(lowcost+row[14]*infinite+
++                vals.append(up(row[0]*low[n]+row[14]*infinite+
+                     support(row[1:7],caps[n][:6],cm[0],permutations[n][mat][w][0])+
+                     support(row[7:14],caps[n][6:],cm[1],permutations[n][mat][w][1])))
+             dq.append(vals)
+@@ -351,9 +330,7 @@
+         # Aggregate the positive DQ coefficients before consuming the same
+         # input masses, and pay each shared square/T remainder once.
+         coeff=[up(sum((kcols[w][m]*kernels[0][m][w][j] for w in indices for m in range(2)),arb(0))) for j in range(15)]
+-        lowcoeff=[up(sum((kcols[w][m]*low_kernels[0][m][w][j] for w in indices if w<6 for m in range(2)),arb(0))) for j in range(46)]
+-        lowcost=min(up(coeff[0]*low[0]),support(lowcoeff,low_modes[0],low[0]))
+-        dqcost=up(lowcost+coeff[14]*infinite+
++        dqcost=up(coeff[0]*low[0]+coeff[14]*infinite+
+                   support(coeff[1:7],caps[0][:6],cm[0])+support(coeff[7:14],caps[0][6:],cm[1]))
+         other=up(max(sum(kcols[w],arb(0)) for w in indices)*up(squares[indices[0]]+remainder))
+         val=up(incoming+reference+dqcost+other)
+@@ -369,11 +346,11 @@
+     for n in range(213):
+         cmn,tn,sqn,rn,dqn,squares_n,infinite_square_n=source_row(n)
+         rows.append(dict(cell=n+12,window_caps=[pack(z) for z in caps[n]],near_rest_common_caps=list(map(pack,cmn)),
+-             fixed_low_cap=pack(low[n]),low_mode_caps=list(map(pack,low_modes[n])),complete_infinite_cap=pack(infinite),total_error=pack(tn),
++             fixed_low_cap=pack(low[n]),complete_infinite_cap=pack(infinite),total_error=pack(tn),
+              full_new_quadratic_source=pack(sqn),full_new_quadratic_window_sources=list(map(pack,squares_n)),full_new_quadratic_infinite_source=pack(infinite_square_n),full_mean_inverse_difference_source=pack(rn),
+              DQ_two_material_window_sources={name:list(map(pack,dqn[m])) for m,name in enumerate(MATERIALS[:2])}))
+-    output=dict(schema='same-R100-restricted-inner13-window-low46-and-infinite-finite-bootstrap-head-v3',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+-      all_gates=True,gates=dict(same_existing_complete_R100_field=True,exact_restricted_original_profile_and_all_T_axes=True,all46_actual_low_spectral_inputs_and_shared_mass=True,
++    output=dict(schema='same-R100-restricted-inner13-window-and-infinite-finite-bootstrap-head-v1',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
++      all_gates=True,gates=dict(same_existing_complete_R100_field=True,exact_restricted_original_profile_and_all_T_axes=True,
+       all213_source_cells_and_replayed_eleven_actual_green_triangles=True,all13_even_windows94to8190=True,actual_CsLambda_DQ_two_material_frequency_support=True,
+       common_near_rest_mass_constraints_retained=True,all_full_new_quadratic_and_mean_inverse_remainder=True,exact_quadratic_support_only_with_complete_T_unchanged=True,
+       all_true_far_in_initial_field_and_causal_source=True,all_infinite_frequencies_retained_and_repaid=True,all_complete_Hessian_physical_domains=True,

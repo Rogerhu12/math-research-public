@@ -1,0 +1,31 @@
+--- 2026-11-13-exact-resume-inner-P1-shift060-source-and-attempt-recon-v2.py
++++ 2026-11-13-exact-resume-inner-P1-shift060-source-and-attempt-recon-v1.py
+@@ -20,8 +20,7 @@
+ def fl(v):return float(ab(v))
+ def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+ def main():
+- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--out-prefix',type=Path,required=True);p.add_argument('--far-domain-exponent',type=int,required=True);args=p.parse_args()
+- if args.far_domain_exponent!=-2142:raise ValueError('Declared fresh far radius2^-2142')
++ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--out-prefix',type=Path,required=True);args=p.parse_args()
+  ctx.prec=256;ctx.threads=1;start=time.monotonic();sys.path.insert(0,str(TOP/'computations'))
+  from closure_split_joint_io_v2 import read_field,iter_array,metadata_without_array
+  modalpath=BASE/'exact-work/inner-P1-shift060-modal-r1.json.gz';sourcepath=BASE/'exact-work/inner-P1-shift060-source-r1-summary.json'
+@@ -31,8 +30,7 @@
+  lp=TOP/'notes/2026-11-12-closure-strong-same-tau-four-green-r1.json.gz'
+  sp=TOP/'notes/2026-11-12-tail-r42-strong-same-tau-r1-split.json.gz';split=metadata_without_array(sp,'gamma_rows')
+  jp=TOP/'notes/2026-11-12-closure-strong-parameter-jacobian-r1.json.gz';jm=metadata_without_array(jp,'rows')
+- W=np.array([fl(v) for v in jm['metric_weights']]);S=257/256;Z=arb(2)**-2200;ratio=float(arb(2)**args.far_domain_exponent/Z)
+- if not ab(modal['far_domain']['complete_finite_reference_far_bound'])<arb(2)**args.far_domain_exponent/4:raise ArithmeticError('Actual finite far centre margin')
++ W=np.array([fl(v) for v in jm['metric_weights']]);S=257/256;Z=arb(2)**-2200;ratio=float(ab(modal['far_domain']['proposed_new_graph_ball'])/Z)
+  C=np.array([fl(r['Cs_common_cap']) for r in modal['rows']]);L=np.array([fl(r['Lambda_common_cap_on_domain']) for r in modal['rows']]);B=np.array([fl(r['Cs_plus_Lambda_common_cap']) for r in modal['rows']]);aa=np.array([S*fl(r['V_over_w_upper']) for r in density['rows']])
+  gl=np.array([[S*fl(v) for v in row] for row in read_field(lp,'base')]);gf=np.array([float(S*S*ab(v)/Z) for v in read_field(lp,'far_z_source_upper')['base']])
+  gh={g:np.zeros((213,213)) for g in ('near','rest')}
+@@ -114,7 +112,7 @@
+   if oldsteps in (1,2,4,8,16,32,64,128,256,512,1000):oldhist.append(dict(step=oldsteps,maximum_ratio=float(max(jmul(old_radius,z)/z))))
+   if change<1e-13:break
+  out=dict(schema='noncertifying-new-shifted641-recon-v1',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',source_sha256=sha(__file__),certified=False,new_fixedpoint_claimed=False,
+-   input_sha256={str(p):sha(p) for p in (modalpath,sourcepath)},far_domain_exponent=args.far_domain_exponent,events=events,steps=it,spectral_iteration=specr,
++   input_sha256={str(p):sha(p) for p in (modalpath,sourcepath)},events=events,steps=it,spectral_iteration=specr,
+    candidate_radius=r.tolist(),candidate_distance_weight=new_distance.tolist(),max_new_error=float(max(r[:213]+r[213:426]+r[426:639]+r[639])),
+    inflate_steps=inflate_steps,new_image_ratio=new_image_ratio,new_distance_iterations=it2,
+    comparison_candidate_distance_weight=z.tolist(),comparison_candidate_radius=old_radius.tolist(),comparison_iterations=oldsteps,comparison_history=oldhist,

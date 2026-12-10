@@ -1,0 +1,62 @@
+--- 2026-11-13-exact-resume-common-strip-v3.py
++++ 2026-11-13-exact-resume-common-strip-v1.py
+@@ -46,8 +46,6 @@
+     ap = argparse.ArgumentParser(description=__doc__)
+     for n in ('topic', 'coefficients', 'leaves', 'frame', 'high', 'partition', 'out'):
+         ap.add_argument('--' + n, required=True, type=Path)
+-    ap.add_argument('--leaf-cutoff', type=int)
+-    ap.add_argument('--leaf-out', type=Path)
+     ap.add_argument('--cutoffs', default='5760,8192,16384,32768,65536,131072,262144,1048576')
+     args = ap.parse_args()
+     started = time.monotonic()
+@@ -74,12 +72,6 @@
+     cutoffs = list(map(int, args.cutoffs.split(',')))
+     if len(set(cutoffs)) != len(cutoffs) or any(M < 5760 or M % 2 for M in cutoffs):
+         raise ValueError('Distinct positive even high thresholds at or above5760 are required')
+-    if (args.leaf_cutoff is None) != (args.leaf_out is None):
+-        raise ValueError('Supply both the selected common cutoff and its fresh exact leaf output')
+-    if args.leaf_out and (args.leaf_out.exists() or args.leaf_cutoff not in cutoffs):
+-        raise ValueError('The chosen cutoff must occur in the fresh complete strip run')
+-    leafraw = args.leaf_out.open('wb') if args.leaf_out else None
+-    leafout = gzip.GzipFile(filename='', mode='wb', fileobj=leafraw, mtime=0, compresslevel=9) if leafraw else None
+     K = F(1, 1 << 18); eps = F(1, 1 << 25); rho = F(33, 32); tau0 = F(18, 125)
+     cases = {M: dict(common_loss=F(0), high_loss=F(0), middle_extra=F(0), high_extra=F(0),
+                      blocks=[dict(extra_start=None, extra_end=None, gap_min=None, gap_max=None) for _ in partition])
+@@ -129,12 +121,6 @@
+                         jump = jf / M
+                         high_cont = phase + nonphase / M + K * (pf + pi)
+                         common_cont = max(h_loss, high_cont)
+-                        if M == args.leaf_cutoff:
+-                            payload = dict(leaf, common_continuous_loss=[str(common_cont.numerator), str(common_cont.denominator)],
+-                                           common_entry_jump=[str(jump.numerator), str(jump.denominator)],
+-                                           high_positive_c_integral=[str((pf+pi).numerator), str((pf+pi).denominator)],
+-                                           extra_continuous_over_high=[str((common_cont-high_cont).numerator), str((common_cont-high_cont).denominator)])
+-                            leafout.write((json.dumps(payload, separators=(',', ':')) + '\n').encode())
+                         case['high_loss'] += jump + high_cont
+                         case['common_loss'] += jump + common_cont
+                         case['middle_extra'] += jump + common_cont - h_loss
+@@ -152,10 +138,6 @@
+                 raise ValueError('An original frame packet was truncated')
+         if next(leaves, None) is not None:
+             raise ValueError('The hybrid stream contains unmatched source leaves')
+-    if leafout:
+-        leafout.close(); leafraw.close()
+-        if args.leaf_out.stat().st_size >= 5_000_000:
+-            raise ArithmeticError('The complete common-strip leaf primary exceeds the repository cap')
+     gates = dict(all10793_original_leaves=count == 10793, all18_original_segments=len(packets) == 18,
+         exact_original_phase_reproduced=total_phase == ex(high['exact_actual_phase_total']),
+         exact_positive_forward_reproduced=total_pf == ex(high['exact_positive_forward_total']),
+@@ -183,12 +165,11 @@
+                    blocks=[dict(partition=partition[i], **{k: rec(v) for k, v in r.items()})
+                            for i, r in enumerate(case['blocks'])])
+         results.append(row)
+-    result = dict(schema='visible-flex-exact-common-middle-high-strip-v3',
++    result = dict(schema='visible-flex-exact-common-middle-high-strip-v1',
+         author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+         status='Complete exact shared-leaf strip interface; finite gaps and nonlinear coupling are separate obligations',
+         all_identity_gates=True, gates=gates, initial_strip='18/125', kappa=rec(K),
+         original_panels=count, cases=results, coupled_fixed_point_claimed=False,
+-        leaf_primary=(dict(path=str(args.leaf_out), bytes=args.leaf_out.stat().st_size, sha256=digest(args.leaf_out), high_cutoff=args.leaf_cutoff) if args.leaf_out else None),
+         full_outer_or_cut_claimed=False, input_hashes=hashes, source_sha256=digest(__file__),
+         elapsed_seconds=time.monotonic() - started, peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+     args.out.write_text(json.dumps(result, indent=2) + '\n')

@@ -1,0 +1,26 @@
+--- 2026-11-13-exact-resume-inner-P1-shift060-full-field-comparison-recon-producer.py
++++ 2026-11-13-exact-resume-inner-P1-shift060-full-field-comparison-recon-failed-producer.py
+@@ -117,18 +117,18 @@
+  olds=np.array([[fl(z) for z in row['window_caps']] for row in old['rows']]);oldh=fl(old['complete_infinite_cap'])
+  newr=np.array(new['candidate_radius'])*(1048577/1048576);nr=newr[:-1].reshape(213,53)
+  drops=np.exp(-.2*np.array([lo for lo,hi in WIN]));r=np.concatenate([np.maximum(olds,nr*drops[None,:]).ravel(),[max(oldh,0.0)]])
+- r=np.maximum(r,1e-300);metric_seed=np.maximum(r,np.array(new['candidate_distance'])*(1048577/1048576));events=[event('comparison_box',0,r)];success=False;distance=None;rate=None
++ r=np.maximum(r,1e-300);events=[event('comparison_box',0,r)];success=False;distance=None;rate=None
+  if np.max(aa*(C+r[:-1].reshape(213,53).sum(axis=1)+r[-1]))>=1/128:raise ArithmeticError('Whole comparison physical domain')
+  for q in (.5,.75,.9,.95):
+-  w=metric_seed.copy();converged=False
++  w=r.copy();converged=False
+   for step in range(1,513):
+-   nw=metric_seed+mat(r,w)/q
+-   if not np.all(np.isfinite(nw)) or np.max(nw/metric_seed)>1e100:break
++   nw=r+mat(r,w)/q
++   if not np.all(np.isfinite(nw)) or np.max(nw/r)>1e100:break
+    change=np.max(np.abs(nw-w)/np.maximum(nw,1e-300));w=nw
+    if step&(step-1)==0:events.append(dict(phase='distance',q=q,step=step,maximum_ratio=float(np.max(mat(r,w)/w))))
+    if change<1e-11:converged=True;break
+   if converged:distance=w;rate=float(np.max(mat(r,w)/w));success=rate<1;break
+- out=dict(schema='noncertifying-actual-LF-comparison040-conditional-recon-v1',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',certified=False,comparison_identification_claimed=False,candidate_found=success,source_sha256=sha(__file__),input_identities={k:dict(path=str(p),sha256=z) for k,(p,z) in PINS.items()},old_whole_field=dict(path=str(oldpath),sha256=sha(oldpath)),new_radius_proposal=dict(path=str(newpath),sha256=sha(newpath)),domain=lf['domain'],comparison_translation=dict(numerator='2',denominator='5'),windows=WIN,events=events,candidate_radius=r.tolist(),candidate_distance=None if distance is None else distance.tolist(),proposed_distance_ratio=rate,old_infinite_radius=old['complete_infinite_cap'],new_infinite_down_factor_for_final_exact_consumer='exp(-8192/5)',metric_seed_is_positive_new_wide_metric_not_tiny_component_radius=True,previous_radius_seed_failure_preserved=True,source_and_far_constants_not_used_by_comparison=True,elapsed_seconds=time.monotonic()-start,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
++ out=dict(schema='noncertifying-actual-LF-comparison040-conditional-recon-v1',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',certified=False,comparison_identification_claimed=False,candidate_found=success,source_sha256=sha(__file__),input_identities={k:dict(path=str(p),sha256=z) for k,(p,z) in PINS.items()},old_whole_field=dict(path=str(oldpath),sha256=sha(oldpath)),new_radius_proposal=dict(path=str(newpath),sha256=sha(newpath)),domain=lf['domain'],comparison_translation=dict(numerator='2',denominator='5'),windows=WIN,events=events,candidate_radius=r.tolist(),candidate_distance=None if distance is None else distance.tolist(),proposed_distance_ratio=rate,old_infinite_radius=old['complete_infinite_cap'],new_infinite_down_factor_for_final_exact_consumer='exp(-8192/5)',source_and_far_constants_not_used_by_comparison=True,elapsed_seconds=time.monotonic()-start,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+  rss();args.out.write_bytes(gzip.compress((json.dumps(out,separators=(',',':'),allow_nan=False)+'\n').encode(),mtime=0));print(json.dumps(dict(path=str(args.out),sha256=sha(args.out),candidate_found=success,proposed_distance_ratio=rate,elapsed_seconds=out['elapsed_seconds'],peak_rss_kib=out['peak_rss_kib'])),flush=True)
+  if not success:sys.exit(1)
+ if __name__=='__main__':main()

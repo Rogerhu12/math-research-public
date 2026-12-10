@@ -1,0 +1,16 @@
+--- 2026-11-13-exact-resume-localV-correlated-v8.py
++++ 2026-11-13-exact-resume-localV-correlated-v7.py
+@@ -1,4 +1,3 @@
+-# v8: retain the original .json input anchor names; v7 exited at dependency preflight before any source integration. Only new output tensors are compressed.
+ # v7: gzip serialization of the full extended tensor; v6 failed only the inherited 1MB uncompressed checkpoint guard. Original mathematics and enclosure gates are unchanged.
+ #!/usr/bin/env python3
+ """Prepared correlated and true local-V output middle geometry v6.
+@@ -286,7 +285,7 @@
+     stem = str(a.physical_flow)[:-5]
+     anchors = {}
+     for n, j in order:
+-        path = Path(stem+f'-completed-cell{n:03d}-segment{j}.json')
++        path = Path(stem+f'-completed-cell{n:03d}-segment{j}.json.gz')
+         got = digest(path)
+         if known.get(str(path)) != got:
+             raise ValueError('An actual physical-radius anchor changed')

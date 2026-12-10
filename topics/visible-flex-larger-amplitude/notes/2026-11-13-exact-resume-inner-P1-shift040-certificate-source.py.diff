@@ -1,0 +1,32 @@
+--- 2026-11-13-exact-resume-inner-P1-shift060-source-and-attempt-unrun-certificate-v2.py
++++ 2026-11-13-exact-resume-inner-P1-shift040-certificate-source.py
+@@ -41,9 +41,7 @@
+ def main():
+  p=argparse.ArgumentParser(description=__doc__)
+  for n in ('modal-input','modal-resource','source-summary','source-resource','candidate','candidate-resource','out-prefix'):p.add_argument('--'+n,type=Path,required=True)
+- p.add_argument('--rss-kib',type=int,default=98304);p.add_argument('--far-domain-exponent',type=int,required=True);args=p.parse_args();
+- if args.far_domain_exponent!=-2142:raise ValueError('Declared fresh far radius2^-2142')
+- ctx.prec=256;ctx.threads=1;start=time.monotonic()
++ p.add_argument('--rss-kib',type=int,default=98304);args=p.parse_args();ctx.prec=256;ctx.threads=1;start=time.monotonic()
+  out=Path(str(args.out_prefix)+'.json.gz')
+  if out.exists():raise FileExistsError('Preserve each complete new-strip attempt')
+  sys.path.insert(0,str(TOP/'computations'));from closure_split_joint_io_v2 import read_field,iter_array,metadata_without_array
+@@ -58,7 +56,7 @@
+   if not(usage['exitcode']==0 and usage['termination_signal'] is None):raise ArithmeticError('Owned formal input completion required')
+  if not(modal['all_gates'] and all(modal['gates'].values()) and source['all_gates'] and all(source['gates'].values()) and source['all213_original_cells']):raise ArithmeticError('Complete true finite reference and source required')
+  if not(modal['schema']=='inner-R100-uniformly-shifted-Cs-Lambda-modal-v1' and source['schema']=='visible-flex-R100-shifted-profile-complete-two-material-source-v1' and modal['domain']==source['domain']):raise ArithmeticError('Exactly matching translated source domain')
+- if not(ex(modal['angular_weight_translation'])==F(3,5) and modal['cells']==list(range(12,225)) and modal['modes']==list(range(2,93,2)) and not modal['full_error_or_infinite_tail_reweighted']):raise ArithmeticError('Finite-only shift and all original cells/modes')
++ if not(ex(modal['angular_weight_translation'])==F(2,5) and modal['cells']==list(range(12,225)) and modal['modes']==list(range(2,93,2)) and not modal['full_error_or_infinite_tail_reweighted']):raise ArithmeticError('Finite-only shift and all original cells/modes')
+  shashes={str(Path(k).resolve()):v for k,v in source['input_hashes'].items()}
+  if shashes.get(str(args.modal_input.resolve()))!=sha(args.modal_input) or shashes.get(str(paths['density'].resolve()))!=sha(paths['density']):raise ArithmeticError('Source actual modal and density identity')
+  chashes={str(Path(k).resolve()):v for k,v in can['input_sha256'].items()}
+@@ -68,8 +66,7 @@
+  gates={};counts={}
+  def gate(k,b):
+   b=bool(b);gates[k]=gates.get(k,True) and b;counts[k]=counts.get(k,0)+1;return b
+- S=arb(257)/256;Z0=arb(2)**-2200;Zdom=arb(2)**args.far_domain_exponent;ratio=up(Zdom/Z0);delta=ab(modal['angular_weight_translation'])
+- gate('explicit_new_far_radius_same_source_ledger',Zdom<=ab(modal['far_domain']['proposed_new_graph_ball']) and ab(modal['far_domain']['complete_finite_reference_far_bound'])<Zdom/4 and 2*Zdom<=ab(modal['far_domain']['R18_allowed_graph_radius']) and can['far_domain_exponent']==args.far_domain_exponent)
++ S=arb(257)/256;Z0=arb(2)**-2200;Zdom=ab(modal['far_domain']['proposed_new_graph_ball']);ratio=up(Zdom/Z0);delta=ab(modal['angular_weight_translation'])
+  r=[ab(F.from_float(z)) for z in can['candidate_radius']];w=[ab(F.from_float(z)) for z in can['candidate_distance_weight']]
+  if not(len(r)==len(w)==641 and all(z.is_finite() and z>0 for z in r+w)):raise ArithmeticError('All641 positive exact candidate dyadics')
+  density=read(paths['density']);split=metadata_without_array(paths['split'],'gamma_rows');jm=metadata_without_array(paths['jacobian'],'rows')

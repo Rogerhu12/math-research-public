@@ -1,0 +1,123 @@
+--- 2026-11-13-exact-resume-common-strip-middle-budget-v3.py
++++ 2026-11-13-exact-resume-full-middle-budget-v1.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Restrict the paid finite-middle causal kernels to a genuine shared strip.
++"""Consume every completed interval window and the full finite-middle budget.
+ 
+ Author: exact_closure (GPT-6 Astra Pro; AI-assisted), 2026-11-13.
+ All comparisons use exact fractions.  The fixed low46 centre, both true head
+@@ -9,7 +9,6 @@
+ """
+ import argparse
+ from fractions import Fraction as F
+-from functools import lru_cache
+ import gzip
+ import hashlib
+ import json
+@@ -66,9 +65,8 @@
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument('--window-prefix', action='append', type=Path, required=True)
+     for name in ('producer', 'coefficients', 'balanced', 'head', 'spectral',
+-                 'source', 'source-resource', 'out-prefix', 'common-strip', 'common-resource'):
++                 'source', 'source-resource', 'out-prefix'):
+         parser.add_argument('--' + name, type=Path, required=True)
+-    parser.add_argument('--high-cutoff', type=int, required=True)
+     args = parser.parse_args()
+     output = Path(str(args.out_prefix) + '.json.gz')
+     summary_path = Path(str(args.out_prefix) + '-summary.json')
+@@ -102,32 +100,6 @@
+     if not all(gates.values()):
+         raise ArithmeticError('An input identity or complete domain gate failed: ' + str(gates))
+ 
+-    common = read(args.common_strip)
+-    common_resource = read(args.common_resource)
+-    if not common['all_identity_gates'] or not all(common['gates'].values()) or common_resource['exitcode'] != 0 or common_resource['termination_signal'] is not None:
+-        raise ArithmeticError('The exact common-strip primary must be complete and formally successful')
+-    if named_hash(common['input_hashes'], args.coefficients.name) != coeff_hash:
+-        raise ValueError('The common strip must use the identical original hybrid coefficients')
+-    shared_case = next(row for row in common['cases'] if row['high_threshold'] == args.high_cutoff)
+-    if not shared_case['common_strip_strictly_above_one_over64'] or not ex(shared_case['common_terminal_strip']) > F(1, 64) or not shared_case['both_additional_losses_nondecreasing']:
+-        raise ArithmeticError('A genuine common positive strip with monotone added losses is required')
+-    extra_start = [ex(r['extra_start']) for r in shared_case['blocks']]
+-    extra_end = [ex(r['extra_end']) for r in shared_case['blocks']]
+-    if len(extra_start) != 25 or any(extra_start[i] > extra_end[i] or (i and extra_end[i-1] != extra_start[i]) for i in range(25)):
+-        raise ArithmeticError('All25 original causal blocks must have the same monotone added loss')
+-    @lru_cache(maxsize=4096)
+-    def decay_upper(z):
+-        if z < 0:
+-            raise ArithmeticError('No negative analytic-strip gap is free')
+-        if z == 0:
+-            return F(1)
+-        term = total = F(1)
+-        for k in range(1, 25):
+-            term *= z / k
+-            total += term
+-        # An explicit outward dyadic ceiling prevents unrelated Taylor
+-        # denominators from multiplying across the25-block comparisons.
+-        return up96(1 / total)
+     count = 25
+     G = {p: [[F(0) for j in range(i + 1)] for i in range(count)] for p in (2, 1, 0)}
+     where = {p: [[None for j in range(i + 1)] for i in range(count)] for p in (2, 1, 0)}
+@@ -207,7 +179,7 @@
+                     if len(columns) != 2 or any(len(col) != 2 for col in columns):
+                         raise ValueError('Both physical initial columns and output components are required')
+                     column_sums = [sum((ex(x) for x in col), F(0)) for col in columns]
+-                    gain = max(column_sums[0] / B, column_sums[1]) * decay_upper(lo * (delta + extra_start[i]))
++                    gain = max(column_sums[0] / B, column_sums[1]) * factor
+                     if gain > head_gains[band][i]:
+                         head_gains[band][i] = gain
+                         head_where[band][i] = [lo, hi]
+@@ -225,8 +197,6 @@
+                             # pays rounding of the separately saved component suprema.
+                             value = max(ex(density['localV_strong_output_row']),
+                                         ex(density['P_sup']) + ex(density['K_sup']))
+-                            if j < i:
+-                                value *= decay_upper(lo * max(F(0), extra_start[i] - extra_end[j]))
+                             if value < 0:
+                                 raise ArithmeticError('Nonnegative comparison coefficients required')
+                             if value > G[p][i][j]:
+@@ -242,10 +212,6 @@
+         runs.append(dict(prefix=str(prefix), windows=len(seen), wall_seconds=usage['wall_seconds'],
+                          peak_rss_kib=usage['peak_rss_kib'], exitcode=usage['exitcode']))
+ 
+-    if partition != [r['partition'] for r in shared_case['blocks']]:
+-        raise ArithmeticError('The common-strip blocks differ from the completed actual kernel blocks')
+-    gates['paid_complete_common_strip'] = True
+-    gates['monotone_causal_reweighting_paid'] = True
+     windows.sort()
+     covered = [m for lo, hi in windows for m in range(lo, hi + 1, 2)]
+     gates.update(
+@@ -311,9 +277,9 @@
+             maximum_physical_whole_field_domain=rec(max(ex(r['physical_whole_field_domain']) for r in rows)),
+             complete_physical_strong_norm_upper=rec(physical),
+             physical_middle_bound_below_R98_given_cap=all_gates and physical < F(2) ** -43)
+-    result = dict(schema='visible-flex-shared-strip-original-middle25block-budget-v3',
++    result = dict(schema='visible-flex-full-finite-middle25block-budget-v1',
+         author='exact_closure (GPT-6 Astra Pro; AI-assisted)', all_gates=all_gates, gates=gates,
+-        status=('The complete original94..5758 projected equation closes on the paid common strip; the new finite gap remains open' if all_gates
++        status=('All exact full finite-middle projected self-map and contraction gates pass' if all_gates
+                 else 'An actual exact full finite-middle sufficient comparison failed; no fixed point claimed'),
+         fixed_point_claimed=all_gates, failure=failure,
+         equation='v = true_head_lift_M + G_M Pi_M N(C_L+v), M={even m:94<=|m|<=5758}',
+@@ -321,17 +287,15 @@
+         fixed_low_centre='Original complete R91/R101 low46 projected solution with unchanged boundary targets',
+         complete_mean_and_inverse_retained=True, negative_modes_and_real_symmetry_retained=True,
+         entire_shared_head_mass_paid_once_per_true_band=True, centre_source_shared_mass=rec(centre_mass),
+-        fixed_strip=shared_case, original_hybrid_strip=strip, initial_strip='18/125',
+-        common_high_threshold=args.high_cutoff, uncomputed_additional_middle_modes=shared_case['extra_positive_middle_modes'],
+-        full_middle_for_new_high_cutoff_closed=args.high_cutoff == 5760 and all_gates, source_factor_C0=10, distance_target='1/2',
++        fixed_strip=strip, initial_strip='18/125', source_factor_C0=10, distance_target='1/2',
+         windows=windows, positive_even_mode_count=2833, signed_mode_count=5666,
+         comparison_partition=partition, original_leaf_count=10793, completed_runs=runs,
+         original_frame_jump_count_per_window=1804, rows=rows, window_diagonal_diagnostics=diagnostics,
+         low_feedback_equation_closed=False, infinite_high_feedback_equation_closed=False,
+-        common_middle_high_strip_interface_paid=True, all46_cut_closed=False,
++        common_middle_high_strip_interface_paid=False, all46_cut_closed=False,
+         full_outer_or_closed_surface_claimed=False, no_new_Arb_or_ODE_in_this_consumer=True,
+         input_hashes={**identities, **{str(getattr(args, n)): digest(getattr(args, n)) for n in
+-            ('producer', 'coefficients', 'balanced', 'head', 'spectral', 'source', 'source_resource', 'common_strip', 'common_resource')}},
++            ('producer', 'coefficients', 'balanced', 'head', 'spectral', 'source', 'source_resource')}},
+         source_sha256=digest(__file__), elapsed_seconds=time.monotonic() - started,
+         peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss, **extrema)
+     payload = (json.dumps(result, separators=(',', ':')) + '\n').encode()

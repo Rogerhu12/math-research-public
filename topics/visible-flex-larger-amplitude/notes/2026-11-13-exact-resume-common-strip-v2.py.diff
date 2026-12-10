@@ -1,0 +1,22 @@
+--- 2026-11-13-exact-resume-common-strip-v3.py
++++ 2026-11-13-exact-resume-common-strip-v2.py
+@@ -131,9 +131,7 @@
+                         common_cont = max(h_loss, high_cont)
+                         if M == args.leaf_cutoff:
+                             payload = dict(leaf, common_continuous_loss=[str(common_cont.numerator), str(common_cont.denominator)],
+-                                           common_entry_jump=[str(jump.numerator), str(jump.denominator)],
+-                                           high_positive_c_integral=[str((pf+pi).numerator), str((pf+pi).denominator)],
+-                                           extra_continuous_over_high=[str((common_cont-high_cont).numerator), str((common_cont-high_cont).denominator)])
++                                           common_entry_jump=[str(jump.numerator), str(jump.denominator)])
+                             leafout.write((json.dumps(payload, separators=(',', ':')) + '\n').encode())
+                         case['high_loss'] += jump + high_cont
+                         case['common_loss'] += jump + common_cont
+@@ -183,7 +181,7 @@
+                    blocks=[dict(partition=partition[i], **{k: rec(v) for k, v in r.items()})
+                            for i, r in enumerate(case['blocks'])])
+         results.append(row)
+-    result = dict(schema='visible-flex-exact-common-middle-high-strip-v3',
++    result = dict(schema='visible-flex-exact-common-middle-high-strip-v2',
+         author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+         status='Complete exact shared-leaf strip interface; finite gaps and nonlinear coupling are separate obligations',
+         all_identity_gates=True, gates=gates, initial_strip='18/125', kappa=rec(K),

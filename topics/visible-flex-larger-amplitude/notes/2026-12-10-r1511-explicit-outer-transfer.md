@@ -119,3 +119,32 @@ A separate 90-digit Decimal evaluation of the defining convolution audits fixed 
 [Continuation run 48492355322](https://github.com/Rogerhu12/math-research-public/actions/runs/48492355322), trigger 734a57260c368d643d050ae2e9865bcb02c1bfaa, workflow blob 7b840d5510e64f18d6cc5d5f4fc75109467c6b58; jobs 148966098144 (n3-b12) and 148966097745 (n4-b12). All actual outputs stay in Actions. At source publication these continuations still require their complete original returns and independent geometric interpretation; no nonlinear or whole-body success is inferred.
 
 The terminal clone attempted at approximately 06:59 UTC was interrupted when its network approval was cancelled; it returned no successful pull receipt. This source publication uses a native partial clone and ordinary git push. Its exact rule read is recorded in HANDOFF and the source-alias manifest.
+
+## Final original b12 returns (10 December 2026 UTC)
+
+All six fits of the above continuation finished. Both jobs ended red in the old *readout*: a direct $EG-F^2$ evaluation could lose the determinant, after which the strict JSON writer rejected NaN. The true fitted arrays and evaluation checkpoints had already been persisted. Neither the optimizers nor the differential equations were rerun. The defining-formula audit (219 hump and 35 blend nodes) found a maximum relative value error near the floor of $7.72\,10^{-12}$ or less for the revised evaluation versus $1.60\,10^{-4}$ for the old one. This is a numerical audit on those nodes.
+
+Continuation 48492355322 at 734a57260c368d643d050ae2e9865bcb02c1bfaa read all three unchanged rules at 07:03:18/20Z (n3/n4). Its two original ZIPs:
+
+- n3 job 148966098144, artifact 16376421830, 336721 B, SHA-256 a96ef73db06afbf3e68893100c44178a5b617f9ee67bb1dfd43d64af411d1c33.
+- n4 job 148966097745, artifact 16375414686, 337646 B, SHA-256 d25b15d49a3283fd623f63caa432c89f7c8dfc24246293acae882461a04ee1aa.
+
+[Readout only](../scripts/r1511-explicit-outer/recover_original_readout.py), 8747 B, SHA-256 0993fd912bee11f9842ec326b4a508ad32a5d2f429f130574e802f98ada98597, [run 48497897778](https://github.com/Rogerhu12/math-research-public/actions/runs/48497897778), trigger 3869244df565f9ac21e301bc94c2d38ea0311e16, workflow larger-6b811939-r1511-b12-readout.yml. Set SCIENCE_INPUT=n3-b12 or n4-b12 and ORIGINAL_DIRECTORY to the respective extracted parent directory; set ORIGINAL_ARTIFACT and ORIGINAL_ZIP_SHA256 as above; NumPy 2.2.6, mpmath 1.3.0. This reads the accepted coefficients from each saved NPZ, not the last trial. The two core angles come from the original stage logs. At all four original phases $-.01,-.03,-.06,-.1$, evaluate the same world derivatives, with the original diagnostic retained, then evaluate the determinant as $|F_r\times F_q|^2$ in extended precision and recalculate the worst sampled curvature point independently at 90 decimal digits. This checks arithmetic at that point, not the continuum supremum.
+
+The rows use the original zero, alternating positive and alternating negative starting words, respectively. Columns are evaluation counts, absolute sines of the two Cauchy phase discrepancies at .609, both peak absolute radial second derivatives and, specifically at $-.01$, the sampled curvature peak and radial Gram error.
+
+|input|word|eval|seam 2|seam 3|jet 2|jet 3|curvature|rr|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|n3-b12|0|34|0.0038425161147966963|0.003909885677991653|7027822095915.269|7965543591840.935|566051.9564664826|264418718323251.47|
+|n3-b12|1|100|0.000004108661888923657|0.0009264700109664259|17168093689479468|109657956544780.53|331034.67098316876|287816209571336000000|
+|n3-b12|2|100|0.000028649845285133314|0.06839454533471603|188751821835107680|5254028220626282|167774.35928879277|2.7464278076966104e+22|
+|n4-b12|0|40|0.0038425017271861176|0.003909899798570784|7027822095938.025|7965543591869.1|569126.2321949851|264426256263930.16|
+|n4-b12|1|100|0.0000042238794035628215|0.0009263714393616588|17374618266304202|109774917640115.05|314142.25421956595|294225277249063000000|
+|n4-b12|2|100|0.0016403968996415307|0.0683933552866891|186743045945552100|5250246265849043|184447.89020173706|2.689742071189294e+22|
+
+Each completed JSON, including the accepted coefficients, all individual NPZ hashes, original record and all four phases, stays in Actions:
+
+- n3 job 148984635431, 33798 B SHA-256 97a67a34d142716623f37594685fab70198b824a1dbe36d6910226ea8b71bf1a; ZIP 16379515252, 682675 B SHA-256 880ce3e7053feb6eb9ddc990e28bd9ad44a522d06151d4cbca7a66ba2a9fa3cb.
+- n4 job 148984634976, 33852 B SHA-256 7480835b6ac768a7ec2026e7f5ad2f3ffb38f555af9acf85f297adb53a9005b0; ZIP 16377424312, 684572 B SHA-256 bd6650e632dd5b34c7bb37cad062644b3673bc6d407e8fc51ba5c575809cc05f.
+
+Every word fails already on these samples. Reducing the first seam by pushing a coefficient to the imposed bound amplified the jets, and the second seam remained nonzero. This is a statement about the actual frozen words, not an impossibility theorem. Work proceeds with a wider physical core, a different resonant pair and simultaneous transmission of amplitudes as well as directions.

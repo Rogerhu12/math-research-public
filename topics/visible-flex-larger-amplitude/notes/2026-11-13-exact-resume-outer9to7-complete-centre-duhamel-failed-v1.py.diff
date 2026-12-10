@@ -1,0 +1,19 @@
+--- 2026-11-13-exact-resume-outer9to7-complete-centre-duhamel-v2.py
++++ 2026-11-13-exact-resume-outer9to7-complete-centre-duhamel-failed-v1.py
+@@ -93,15 +93,7 @@
+    gate('all46_signed_flow_modes',[z['mode'] for z in row['local_signed_flow']]==MODES)
+    gate('all46_complete_source_modes',[z['mode'] for z in src['low46_signed_source_rows']]==MODES)
+    rr=ball(row['whole_radius']);w=ball(src['actual_original_w']);rx=ball(row['radius_x']);ell=ball(row['log_w_x'])
+-   # Original whole-leaf |w*ell| enclosures may have a negative lower
+-   # endpoint although the true derivative is strictly positive. Retain
+-   # the independent exact background lower bound, not a false ball sign.
+-   background=h.source_point(h.cells[n]['segments'][j],exact_q(lo).union(exact_q(hi)))
+-   rxlo=(h.alpha*background['ro_x']/(1+w*w)).lower()
+-   rxup=rx.upper()
+-   gate('positive_complete_background',rr>0 and w>0 and h.alpha>0 and rxlo>0 and rxup>=rxlo)
+-   rx=old.intersect(rx,rxlo.union(rxup))
+-   gate('same_radius_derivative_interval_finite',rx.is_finite())
++   gate('positive_complete_background',rr>0 and w>0 and rx>0)
+    den=(rr*w**3).sqrt();s=rx/rr;ss=dx*s;ee=dx*ell;dd=(ee-ss)/2
+    B=ball(row['balance']);q=ball(row['integral_norm']);gate('original_partial_neumann_domain',B>0 and 0<=q<1)
+    err=up(q*q/(1-q));rem=[[err,up(err/B)],[up(err*B),err]]

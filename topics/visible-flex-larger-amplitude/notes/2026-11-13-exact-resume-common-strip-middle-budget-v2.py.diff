@@ -1,0 +1,40 @@
+--- 2026-11-13-exact-resume-common-strip-middle-budget-v3.py
++++ 2026-11-13-exact-resume-common-strip-middle-budget-v2.py
+@@ -9,7 +9,6 @@
+ """
+ import argparse
+ from fractions import Fraction as F
+-from functools import lru_cache
+ import gzip
+ import hashlib
+ import json
+@@ -115,19 +114,10 @@
+     extra_end = [ex(r['extra_end']) for r in shared_case['blocks']]
+     if len(extra_start) != 25 or any(extra_start[i] > extra_end[i] or (i and extra_end[i-1] != extra_start[i]) for i in range(25)):
+         raise ArithmeticError('All25 original causal blocks must have the same monotone added loss')
+-    @lru_cache(maxsize=4096)
+     def decay_upper(z):
+         if z < 0:
+             raise ArithmeticError('No negative analytic-strip gap is free')
+-        if z == 0:
+-            return F(1)
+-        term = total = F(1)
+-        for k in range(1, 25):
+-            term *= z / k
+-            total += term
+-        # An explicit outward dyadic ceiling prevents unrelated Taylor
+-        # denominators from multiplying across the25-block comparisons.
+-        return up96(1 / total)
++        return 1 / sum((z ** k / F(math.factorial(k)) for k in range(25)), F(0))
+     count = 25
+     G = {p: [[F(0) for j in range(i + 1)] for i in range(count)] for p in (2, 1, 0)}
+     where = {p: [[None for j in range(i + 1)] for i in range(count)] for p in (2, 1, 0)}
+@@ -311,7 +301,7 @@
+             maximum_physical_whole_field_domain=rec(max(ex(r['physical_whole_field_domain']) for r in rows)),
+             complete_physical_strong_norm_upper=rec(physical),
+             physical_middle_bound_below_R98_given_cap=all_gates and physical < F(2) ** -43)
+-    result = dict(schema='visible-flex-shared-strip-original-middle25block-budget-v3',
++    result = dict(schema='visible-flex-shared-strip-original-middle25block-budget-v2',
+         author='exact_closure (GPT-6 Astra Pro; AI-assisted)', all_gates=all_gates, gates=gates,
+         status=('The complete original94..5758 projected equation closes on the paid common strip; the new finite gap remains open' if all_gates
+                 else 'An actual exact full finite-middle sufficient comparison failed; no fixed point claimed'),

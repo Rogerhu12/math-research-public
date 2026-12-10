@@ -1,0 +1,46 @@
+--- 2026-11-13-exact-resume-middle-high-mixed-spaces-v3.py
++++ 2026-11-13-exact-resume-middle-high-mixed-spaces-v2.py
+@@ -114,7 +114,6 @@
+             and high_usage['termination_signal'] is None and high_packet['common_strip'] == case
+             and high_packet['high_cutoff'] == M and high_packet['comparison_partition'] == partition
+             and high_packet['head_strip_gap_already_paid']
+-            and high_packet['gates'].get('actual_ordered_balanced_target_six_columns_and_head_paid',False)
+             and named_hash(high_packet['input_hashes'], args.balanced.name) == digest(args.balanced)):
+         raise ArithmeticError('The actual complete high localV/source-frame bridge must be paid')
+     physical_high_blocks = {5, 21}
+@@ -132,7 +131,7 @@
+         if ex(row['V_max']) != V[i] or len(row['source_rows']) != i+1:
+             raise ValueError('The high bridge must retain the identical actualV and all causal source positions')
+         cols = row['initial_localV_separate_component_sups']
+-        high_head.append(high_head_mass*max(ex(row['initial_balanced_column_sups'][0])/boundary_B,ex(row['initial_balanced_column_sups'][1])) if i in physical_high_blocks else high_head_mass *
++        high_head.append(balanced_head if i in physical_high_blocks else high_head_mass *
+                          max(sum(map(ex,cols[0]),F(0))/boundary_B,sum(map(ex,cols[1]),F(0))))
+         for j,source_row in enumerate(row['source_rows']):
+             if source_row['source_comparison_block'] != j or len(source_row['density_rows']) != 6:
+@@ -141,7 +140,7 @@
+                 normalization,power = density['source_normalization'],density['V_power']
+                 value = max(ex(density['localV_strong_output_row']),ex(density['P_sup'])+ex(density['K_sup']))
+                 if i in physical_high_blocks:
+-                    value = ex(density['balanced_strong_output_row'])
++                    value = GH*V[j]**power*(Binv if normalization == 'physical_source' else 1)
+                 KH[normalization][power][i][j] = value
+     gates['complete_actual_mixed_high_spaces_and_six_source_columns'] = True
+     high_centre = ex(source['complete_infinite_high_shared_mass'])
+@@ -221,7 +220,7 @@
+     passed = all(gates.values()) and failure is None
+     physical_f = sum((ex(row['finite_radius']) * ex(row['V_max']) for row in rows), F(0))
+     physical_h = sum(((B if row['index'] in physical_high_blocks else ex(row['V_max']))*ex(row['high_radius']) for row in rows),F(0))
+-    result = dict(schema='visible-flex-actual25block-middle-high-mixed-spaces-v3', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
++    result = dict(schema='visible-flex-actual25block-middle-high-mixed-spaces-v2', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+         all_gates=passed, gates=gates, failure=failure,
+         status=('All actual causal finite/high budget gates pass' if passed else 'An actual sufficient finite/high comparison failed'),
+         fixed_point_claimed=passed, full_infinite_nonlow_block_closed=passed and complete_finite,
+@@ -235,7 +234,7 @@
+         balanced_high_source_inverse=rec(GH), physical_high_conversion=rec(B), high_direction_divided_by_frame=rec(D),
+         physical_direction_to_high_source=rec(Binv), true_complete_high_head_mass=rec(high_head_mass), high_head_lift_rows=[rec(v) for v in high_head],
+         complete_high_centre_shared_source=rec(high_centre),
+-        high_source_block_kernel='Actual ordered six-column kernel in localV or balanced target norm as declared; every source frame and attenuation retained; causal j<=i only',
++        high_source_block_kernel='Actual ordered localV six-column kernel except the two descending segments, where the complete balanced source inverse is used; causal j<=i only',
+         physical_high_comparison_blocks=sorted(physical_high_blocks), high_cross_derivative_uses_paid_complete_Hessian16=True,
+         high_radius_is_local_to_each_true_block=True, no_global_high_radius_injected_at_early_sources=True,
+         complete_finite_physical_norm_upper=rec(physical_f), complete_high_physical_norm_upper=rec(physical_h),

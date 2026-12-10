@@ -1,0 +1,38 @@
+--- 2026-11-13-exact-resume-inner-P1-shift040-old-P-modal-source.py
++++ 2026-11-13-exact-resume-inner-P1-shift040-first-output-size-failure-source.py
+@@ -1,7 +1,7 @@
+ #!/usr/bin/env python3
+ """Actual finite-reference and far-domain ledger for a NEW shifted strip space.
+ 
+-Only Cs and Lambda are finite46 and may be reweighted directly. Exact greedy objectives are retained; active indices are saved without huge redundant rational allocation strings. No old
++Only Cs and Lambda are finite46 and may be reweighted directly. No old
+ infinite error cap is reweighted. The new complete fixedpoint remains a
+ separate task; linear kernels are invariant under the simultaneous shift.
+ Author: exact_closure (GPT-6 Astra Pro; AI-assisted), 2026-11-13.
+@@ -47,7 +47,7 @@
+  left=mass;value=F(0);used=[]
+  for i in sorted(range(len(weights)),key=lambda j:weights[j],reverse=True):
+   amount=min(left,caps[i])
+-  if amount>0:value+=weights[i]*amount;left-=amount;used.append(MODES[i])
++  if amount>0:value+=weights[i]*amount;left-=amount;used.append(dict(mode=MODES[i],mass=rat(amount)))
+   if left==0:break
+  return value,used
+ def main():
+@@ -99,7 +99,7 @@
+     Cs_complete_pair_caps=list(map(pack,cups)),Cs_common_cap=pack(C),
+     Lambda_pair_caps_on_domain=list(map(pack,lups)),Lambda_common_cap_on_domain=pack(L),
+     Cs_plus_Lambda_pair_caps=list(map(pack,combined)),Cs_plus_Lambda_common_cap=pack(B),
+-    Cs_support_active_modes=Cwit,Lambda_support_active_modes=Lwit,
++    Cs_shared_mass_support_witness=Cwit,Lambda_shared_parameter_support_witness=Lwit,
+     physical_Amax=pack(A),relative_physical_centre_cap=pack(physical),
+     original_reference_tau=row['tau_reference_lower']))
+   if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>args.rss_kib:raise MemoryError('Owned96MiB guard')
+@@ -124,7 +124,7 @@
+   C_S_is_low46_auxiliary=True,C_S_domain_contained_in_R121_R74=True,rows=rows,
+   original_common_kernel_strip_difference_identity=True,original_high_frame_strip_derivative_unchanged=True,
+   full_error_or_infinite_tail_reweighted=False,new_complete_fixedpoint_proved=False,same_existing_solution_identification_paid=False,
+-  far_common_on_domain=pack(far),far_parameter_support_active_modes=farwit,
++  far_common_on_domain=pack(far),far_parameter_shared_support_witness=farwit,
+   far_domain=dict(original_width='38',translated_width=rat(farstrip),original_graph_ball=pack(Zold),
+     proposed_new_graph_ball=pack(Znew),R18_allowed_graph_radius=pack(R18),original_auxiliary_far_bound=pack(F(1,2**2224)),
+     finite46_auxiliary_far_bound_in_new_width=pack(aux),complete_finite_reference_far_bound=pack(aux+far),

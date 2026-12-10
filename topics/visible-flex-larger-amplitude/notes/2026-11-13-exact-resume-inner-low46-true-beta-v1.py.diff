@@ -1,0 +1,29 @@
+--- 2026-11-13-exact-resume-inner-low46-true-beta-v2.py
++++ 2026-11-13-exact-resume-inner-low46-true-beta-v1.py
+@@ -6,7 +6,7 @@
+ the nonlinear source. The complete nonlinear true far is added once.
+ """
+ import argparse,gzip,hashlib,json,resource,time
+-from flint import fmpq as F
++from fractions import Fraction as F
+ from pathlib import Path
+ 
+ 
+@@ -122,8 +122,6 @@
+                     cellsums[name]=dict(reference=pack(ref),DQ=pack(linear),shared_quadratic_and_T=pack(extra),total_nonfar=pack(cellvalue))
+                 saved.append(dict(cell=src['cell'],fixed_reference_low_polynomial=src['low_polynomial_pair_rows'],complete_DQ_common_mode_caps=list(map(pack,dvals)),shared_reference_inverse_tail=pack(tail),shared_complete_new_square=pack(square),shared_complete_mean_inverse_T=pack(T),common_readouts=cellsums,
+                     mode92_Wsigma_pieces={name:pack(kvalues['Wsigma1'][-1]*v) for name,v in [('reference',min(poly[-1]+tail,reference_common)),('DQ',dvals[-1]),('quadratic',square),('T',T)]}))
+-                if seen%20==0 or seen==213:
+-                    print(json.dumps(dict(event='exact_fmpq_full_beta_cells',completed=seen,elapsed_seconds=time.monotonic()-started,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)),flush=True)
+     gate('all213_source_cells_done',seen==213)
+     newmode=[]
+     for i,m in enumerate(modes):
+@@ -147,7 +145,7 @@
+         chosen=min(full,up(separate))
+         if oldcommon[name]:chosen=min(chosen,ex(oldrow[oldcommon[name]]))
+         commonout[name]=dict(new_nonfar=pack(nf),true_far_once=pack(factor*far),new_complete=pack(full),sum_chosen_mode_bounds=pack(separate),chosen_complete=pack(chosen))
+-    result=dict(schema='same-R100-full-low46-actual-source-true-beta-v2',exact_rational_backend='FLINT fmpq, all comparisons and support calculations exact; same160bit outward dyadic serialization',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',all_gates=True,gate_count=sum(counts.values()),gate_categories=counts,
++    result=dict(schema='same-R100-full-low46-actual-source-true-beta-v1',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',all_gates=True,gate_count=sum(counts.values()),gate_categories=counts,
+       gates=dict(same_existing_complete_R100_field=True,all46_low_source_modes_and_all213_cells=True,same_height_linear_DN_and_Lambda_cancel_exactly=True,
+       complete_reference_mean_inverse_and_zero_numerator=True,actual_DQ_frequency_support_and_all_derivative_weights=True,pointwise_s_common_material_majorant=True,
+       full_unknown_Q_and_T_not_truncated=True,true_far_positive_and_once_per_common_mass=True,original_mu_w_squared_and_S_squared_paid=True,exact_Fraction_consumption=True),

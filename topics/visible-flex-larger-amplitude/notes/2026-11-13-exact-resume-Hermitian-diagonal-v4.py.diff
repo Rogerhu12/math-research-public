@@ -1,0 +1,22 @@
+--- 2026-11-13-exact-resume-Hermitian-diagonal-v5.py
++++ 2026-11-13-exact-resume-Hermitian-diagonal-v4.py
+@@ -185,9 +185,7 @@
+                                 # Exact upper logarithmic norm of the same
+                                 # physical balanced 2x2 Hermitian part.
+                                 discr=((ell-s)/2)**2+((s*b+ell/b)*m/2)**2
+-                                # Take the nonnegative radicand upper endpoint before sqrt;
+-                                # an Arb enclosure of a square may straddle zero.
+-                                exact_alpha=(-(s+3*ell)/2+discr.upper().sqrt()).upper()
++                                exact_alpha=(-(s+3*ell)/2+discr.sqrt()).upper()
+                                 if not exact_alpha.is_finite():
+                                     raise ArithmeticError('Finite Hermitian eigenvalue required')
+                                 alpha=min(alpha,exact_alpha)
+@@ -262,7 +260,7 @@
+             'exact_Hermitian_log_norm_paid_for_each_new_candidate':True,
+             'all_three_original_candidates_retained':True,
+             'all_original_R104_offdiagonal_rows_retained':True}
+-        out={'schema':'visible-flex-R104-six-candidate-Hermitian-diagonal-material-refinement-v5',
++        out={'schema':'visible-flex-R104-six-candidate-Hermitian-diagonal-material-refinement-v4',
+             'author':'exact_closure (GPT-6 Astra Pro; AI-assisted)',
+             'status':'Actual diagonal linear kernels only; inspect later nonlinear consumption',
+             'all_gates':all(gates.values()),'gates':gates,'rows':done,

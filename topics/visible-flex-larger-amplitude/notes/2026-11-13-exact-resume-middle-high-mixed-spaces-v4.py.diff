@@ -1,0 +1,81 @@
+--- 2026-11-13-exact-resume-middle-high-r100-v5.py
++++ 2026-11-13-exact-resume-middle-high-mixed-spaces-v4.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Actual R100-domain finite/infinite-high causal fixed-point budget.
++"""Actual25-block finite/infinite-high causal fixed-point budget.
+ 
+ Author: exact_closure (GPT-6 Astra Pro; AI-assisted), 2026-11-13.
+ The low46 centre is held fixed.  The high unknown gets its own balanced
+@@ -71,10 +71,9 @@
+ 
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__)
+-    for n in ('finite', 'finite-resource', 'source', 'head', 'common', 'out-prefix', 'high-kernel', 'high-resource', 'balanced', 'r100-head', 'r100-resource'):
++    for n in ('finite', 'finite-resource', 'source', 'head', 'common', 'out-prefix', 'high-kernel', 'high-resource', 'balanced'):
+         ap.add_argument('--' + n, type=Path, required=True)
+     ap.add_argument('--allow-incomplete-finite', action='store_true')
+-    ap.add_argument('--transverse-radius',default='1')
+     args = ap.parse_args(); started = time.monotonic()
+     output = Path(str(args.out_prefix) + '.json.gz'); summary = Path(str(args.out_prefix) + '-summary.json')
+     if output.exists() or summary.exists():
+@@ -104,20 +103,7 @@
+         raise ValueError('All25 exact original comparison blocks must remain')
+     G = {p: [[ex(v['value']) for v in row['all_material_rows'][str(p)]] for row in finite['rows']] for p in (2, 1, 0)}
+     V = [ex(row['V_max']) for row in finite['rows']]
+-    r100 = read(args.r100_head); r100_usage = read(args.r100_resource); tr = F(args.transverse_radius)
+-    if not (0 <= tr <= 1 and r100['all_gates'] and all(r100['gates'].values())
+-            and r100_usage['exitcode'] == 0 and r100_usage['termination_signal'] is None
+-            and r100['input_identities']['r78']['sha256'] == digest(args.head)
+-            and r100['input_identities']['trace']['sha256'] == named_hash(read(args.balanced)['input_hashes'],'2026-11-12-closure-strong-true-cut-trace-r1.json')
+-            and r100['true_far_added_once_per_whole_mass'] and r100['complete_mean_inverse_and_far_retained']):
+-        raise ArithmeticError('Actual R100 whole-domain high head and same physical trace required')
+-    bands = r100['complete_high']['head']['bands']
+-    if [b['name'] for b in bands] != ['near94to184','rest186to8190','infinite8192up']:
+-        raise ValueError('All three true R100 head bands required')
+-    old_masses = [ex(v) for v in head['complete_coarse_trace_rows']['head']['high_bands_value_upper']]
+-    head_masses = [ex(b['uniform']['uniform_value_upper']) if tr == 1 else old_masses[k]+tr*ex(b['transverse_global_lipschitz']) for k,b in enumerate(bands)]
+-    Hfinite = [sum((mass*ex(row['given_band_gains'][band]['gain']) for mass,band in zip(head_masses,('near','rest','infinite'))),F(0)) for row in finite['rows']]
+-    gates['actual_R100_head_all_three_bands_reweighted_once'] = True
++    Hfinite = [ex(row['balanced_true_head_lift']) for row in finite['rows']]
+     Rfinite = [ex(row['complete_shared_centre_source']) for row in finite['rows']]
+     C, B, D, Binv = F(10), F(18555), F(257), F(256)
+     GH = ex(case['full_R93_source_inverse'])
+@@ -134,7 +120,7 @@
+     physical_high_blocks = {5, 21}
+     KH = {normalization: {p: [[F(0) for j in range(i+1)] for i in range(count)] for p in (2,1,0)}
+           for normalization in ('physical_source','already_divided_by_frame')}
+-    high_head_mass = head_masses[2]
++    high_head_mass = ex(head['complete_coarse_trace_rows']['head']['high_bands_value_upper'][2])
+     boundary_B = ex(balanced['balanced_B_lower'])
+     first_b = ex(high_packet['first_actual_frame'])
+     delta = ex(high_packet['head_strip_gap'])
+@@ -246,7 +232,7 @@
+     passed = all(gates.values()) and failure is None
+     physical_f = sum((ex(row['finite_radius']) * ex(row['V_max']) for row in rows), F(0))
+     physical_h = sum(((B if row['index'] in physical_high_blocks else ex(row['V_max']))*ex(row['high_radius']) for row in rows),F(0))
+-    result = dict(schema='visible-flex-actual-R100-middle-high-mixed-spaces-v5', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
++    result = dict(schema='visible-flex-actual25block-middle-high-mixed-spaces-v4', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+         all_gates=passed, gates=gates, failure=failure,
+         status=('All actual causal finite/high budget gates pass' if passed else 'An actual sufficient finite/high comparison failed'),
+         fixed_point_claimed=passed, full_infinite_nonlow_block_closed=passed and complete_finite,
+@@ -254,9 +240,7 @@
+         high_cutoff=M, high_modes_all_signed_even_at_or_above_cutoff=True,
+         equations=['v = true_finite_head + G_M Pi_M N(C_L+v+H)',
+                    'H = true_high_head + G_H Pi_H N(C_L+v+H)'],
+-        parameter_domain='R100 six original complex R74 axes of radius1 and forty R59 weighted-l1 axes of the exact stated transverse radius; common real phase; same complete R101 low46 centre',
+-        transverse_radius=rec(tr),actual_R100_head_band_masses=[rec(v) for v in head_masses],
+-        head_at_zero_transverse_uses_R100_R74_identification=True,
++        parameter_domain='Original real R74 twenty-axis domain and common phase; fixed complete R101 low46 centre',
+         fixed_common_strip=case, complete_mean_and_inverse_retained=True,
+         same_original_background_and10793_leaves=True, comparison_partition=partition, rows=rows,
+         balanced_high_source_inverse=rec(GH), physical_high_conversion=rec(B), high_direction_divided_by_frame=rec(D),
+@@ -271,7 +255,7 @@
+         maximum_high_image_ratio=rec(max((ex(row['high_image_over_radius']) for row in rows), default=F(0))),
+         maximum_complete_weighted_distance=rec(max((max(ex(row['finite_complete_weighted_distance_row']), ex(row['high_complete_weighted_distance_row'])) for row in rows), default=F(0))),
+         low_feedback_equation_closed=False, all46_cut_closed=False, full_outer_or_closed_surface_claimed=False,
+-        input_hashes={str(getattr(args, n)): digest(getattr(args, n)) for n in ('finite', 'finite_resource', 'source', 'head', 'common', 'high_kernel', 'high_resource', 'balanced', 'r100_head', 'r100_resource')},
++        input_hashes={str(getattr(args, n)): digest(getattr(args, n)) for n in ('finite', 'finite_resource', 'source', 'head', 'common', 'high_kernel', 'high_resource', 'balanced')},
+         source_sha256=digest(__file__), elapsed_seconds=time.monotonic() - started,
+         peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+     with output.open('wb') as raw:

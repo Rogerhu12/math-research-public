@@ -1,0 +1,11 @@
+--- 2026-11-13-exact-resume-inner-P1-shift060-full-field-comparison-producer-v2.py
++++ 2026-11-13-exact-resume-inner-P1-shift060-full-field-comparison-producer-failed-v1.py
+@@ -125,7 +125,7 @@
+   rows=[];chunks=[]
+   for cell in range(a.first_cell,a.last_cell+1):
+    n=cell-12;drec=dq['chunk_records'][n];p=Path(drec['path']);gate('DQ_chunk_pin',drec['cell']==cell and sha(p)==drec['sha256']);drow=read(p);chunks.append(drec)
+-   gate('DQ_actual_same_LF',ex(drow['reference_common_cap'])==ex(pack(C[n])) and list(map(ex,drow['reference_strong_pair_caps']))==[ex(pack(up(ab(x)+ab(y)))) for x,y in zip(lf['rows'][n]['known_Cs_plus_Lambda_pair_caps_at040'],lf['rows'][n]['known_complete_e_low_pair_caps_at040'])])
++   gate('DQ_actual_same_LF',drow['reference_common_cap']==pack(C[n]) and drow['reference_strong_pair_caps']==[pack(up(ab(x)+ab(y))) for x,y in zip(lf['rows'][n]['known_Cs_plus_Lambda_pair_caps_at040'],lf['rows'][n]['known_complete_e_low_pair_caps_at040'])])
+    km=arb_mat([[ab(v) for v in row[1:]] for row in drow['kernels_s_upper']]);v=arb_mat([[x,y] for x,y in zip(R[n]+[h],W[n]+[dh])]);prod=km*v
+    for x,y in zip(drow['kernels_s_upper'],drow['kernels_ell_upper']):
+     for a0,b0 in zip(x,y):gate('actual_s_coefficient_majorizes_ell',ex(a0)>=ex(b0))

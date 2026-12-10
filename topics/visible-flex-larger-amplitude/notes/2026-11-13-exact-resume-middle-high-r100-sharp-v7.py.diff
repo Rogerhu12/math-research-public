@@ -1,0 +1,52 @@
+--- 2026-11-13-exact-resume-middle-high-r100-close-v9.py
++++ 2026-11-13-exact-resume-middle-high-r100-sharp-v7.py
+@@ -75,11 +75,7 @@
+         ap.add_argument('--' + n, type=Path, required=True)
+     ap.add_argument('--allow-incomplete-finite', action='store_true')
+     ap.add_argument('--transverse-radius',default='1')
+-    ap.add_argument('--radius-padding',default='17/16')
+     args = ap.parse_args(); started = time.monotonic()
+-    padding = F(args.radius_padding)
+-    if not 1 < padding <= 2:
+-        raise ValueError('A fixed exact positive radius construction margin is required')
+     output = Path(str(args.out_prefix) + '.json.gz'); summary = Path(str(args.out_prefix) + '-summary.json')
+     if output.exists() or summary.exists():
+         raise FileExistsError('Fresh actual finite/high budget output required')
+@@ -207,16 +203,15 @@
+         seed = inverse_positive_matrix(F(1), linear, (af, ah))
+         if seed is None:
+             failure = dict(block=i, reason='positive_affine_two_by_two_inverse_failed', matrix=[rec(v) for v in linear]); break
+-        r, h = up96(padding * seed[0]), up96(padding * seed[1])
++        r, h = up96(2 * seed[0]), up96(2 * seed[1])
+         radius_search = []
+-        for radius_iteration in range(128):
++        for radius_iteration in range(64):
+             image_f = af + finite_feedback(i, i, r, h)
+             image_h = ah + high_feedback(i, i, r, h)
+             radius_search.append(dict(finite=rec(r), high=rec(h), finite_ratio=rec(image_f/r), high_ratio=rec(image_h/h)))
+             if image_f < r and image_h < h:
+                 break
+-            if image_f >= r:r=up96(padding*image_f)
+-            if image_h >= h:h=up96(padding*image_h)
++            r, h = max(r,up96(F(9,8)*image_f)), max(h,up96(F(9,8)*image_h))
+             if (C+r)*V[i]+(B*h if i in physical_high_blocks else h*V[i]) >= F(2)**-34:
+                 break
+         image_f = af + finite_feedback(i, i, r, h)
+@@ -254,7 +249,7 @@
+     passed = all(gates.values()) and failure is None
+     physical_f = sum((ex(row['finite_radius']) * ex(row['V_max']) for row in rows), F(0))
+     physical_h = sum(((B if row['index'] in physical_high_blocks else ex(row['V_max']))*ex(row['high_radius']) for row in rows),F(0))
+-    result = dict(schema='visible-flex-actual-R100-middle-high-close-radius-v9', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
++    result = dict(schema='visible-flex-actual-R100-middle-high-complete-sharp-Hessian-v7', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+         all_gates=passed, gates=gates, failure=failure,
+         status=('All actual causal finite/high budget gates pass' if passed else 'An actual sufficient finite/high comparison failed'),
+         fixed_point_claimed=passed, full_infinite_nonlow_block_closed=passed and complete_finite,
+@@ -263,7 +258,7 @@
+         equations=['v = true_finite_head + G_M Pi_M N(C_L+v+H)',
+                    'H = true_high_head + G_H Pi_H N(C_L+v+H)'],
+         parameter_domain='R100 six original complex R74 axes of radius1 and forty R59 weighted-l1 axes of the exact stated transverse radius; common real phase; same complete R101 low46 centre',
+-        transverse_radius=rec(tr),radius_construction_padding=rec(padding),actual_R100_head_band_masses=[rec(v) for v in head_masses],
++        transverse_radius=rec(tr),actual_R100_head_band_masses=[rec(v) for v in head_masses],
+         head_at_zero_transverse_uses_R100_R74_identification=True,
+         fixed_common_strip=case, complete_mean_and_inverse_retained=True,
+         same_original_background_and10793_leaves=True, comparison_partition=partition, rows=rows,

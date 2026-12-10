@@ -1,0 +1,105 @@
+--- 2026-11-13-exact-resume-middle-high-r100-floor-sharp-v8.py
++++ 2026-11-13-exact-resume-middle-high-r100-floor-v6.py
+@@ -71,7 +71,7 @@
+ 
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__)
+-    for n in ('finite', 'finite-resource', 'source', 'head', 'common', 'out-prefix', 'high-kernel', 'high-resource', 'balanced', 'r100-head', 'r100-resource', 'hessian-proof'):
++    for n in ('finite', 'finite-resource', 'source', 'head', 'common', 'out-prefix', 'high-kernel', 'high-resource', 'balanced', 'r100-head', 'r100-resource'):
+         ap.add_argument('--' + n, type=Path, required=True)
+     ap.add_argument('--allow-incomplete-finite', action='store_true')
+     ap.add_argument('--transverse-radius',default='1')
+@@ -120,10 +120,6 @@
+     gates['actual_R100_head_all_three_bands_reweighted_once'] = True
+     Rfinite = [ex(row['complete_shared_centre_source']) for row in finite['rows']]
+     C, B, D, Binv = F(10), F(18555), F(257), F(256)
+-    K = F(23,9)+270*F(2)**-34
+-    if digest(args.hessian_proof) != 'c49b631b4b3f33deff5f5683f61ecba73a3103e7f92f4d0641ecaf36a752873f':
+-        raise ArithmeticError('The complete R116 general complex Hessian proof identity changed')
+-    gates['complete_Hessian_bound_integrated_from_DN_at_zero'] = K < F(13,5)
+     GH = ex(case['full_R93_source_inverse'])
+     if GH != (1 + F(1, M)) * (1 << 18):
+         raise ArithmeticError('The complete weak-to-strong high source inverse changed')
+@@ -171,38 +167,41 @@
+     def finite_feedback(i, j, r, h):
+         if j not in physical_high_blocks:
+             t,z = r+h,floors[j]*h
+-            return K*(G[2][i][j]*(C*t+t*t/2)+G[1][i][j]*(C+t)*z+G[0][i][j]*z*z/2)
+-        return K*(G[2][i][j]*(C*r+r*r/2)+G[1][i][j]*(C+r)*B*h+G[0][i][j]*B*B*h*h/2)
++            return G[2][i][j]*(4*C*t+2*t*t)+4*G[1][i][j]*(C+t)*z+2*G[0][i][j]*z*z
++        physical_h = B*h
++        return (G[2][i][j]*(4*C*r+2*r*r)
++                +4*G[1][i][j]*(C+r)*physical_h+2*G[0][i][j]*physical_h*physical_h)
+ 
+     def high_feedback(i, j, r, h):
+         A = KH['physical_source']; Q = KH['already_divided_by_frame']
+         if j not in physical_high_blocks:
+             t,z = r+h,floors[j]*h
+-            return K*(A[2][i][j]*(C*t+t*t/2)+A[1][i][j]*(C+t)*z+A[0][i][j]*z*z/2)
+-        return K*(A[2][i][j]*(C*r+r*r/2)+Q[1][i][j]*D*(C+r)*h+Q[0][i][j]*D*B*h*h/2)
++            return A[2][i][j]*(4*C*t+2*t*t)+4*A[1][i][j]*(C+t)*z+2*A[0][i][j]*z*z
++        return (A[2][i][j]*(4*C*r+2*r*r)
++                +4*Q[1][i][j]*D*(C+r)*h+2*Q[0][i][j]*D*B*h*h)
+ 
+     def derivative_block(i, j, r, h):
+         A = KH['physical_source']; Q = KH['already_divided_by_frame']
+         if j not in physical_high_blocks:
+             t,e,z = r+h,floors[j],floors[j]*h
+-            return (K*((C+t)*G[2][i][j]+z*G[1][i][j]),
+-                    K*((C+t)*(G[2][i][j]+e*G[1][i][j])+z*(G[1][i][j]+e*G[0][i][j])),
+-                    K*((C+t)*A[2][i][j]+z*A[1][i][j]),
+-                    K*((C+t)*(A[2][i][j]+e*A[1][i][j])+z*(A[1][i][j]+e*A[0][i][j])))
++            return (4*((C+t)*G[2][i][j]+z*G[1][i][j]),
++                    4*((C+t)*(G[2][i][j]+e*G[1][i][j])+z*(G[1][i][j]+e*G[0][i][j])),
++                    4*((C+t)*A[2][i][j]+z*A[1][i][j]),
++                    4*((C+t)*(A[2][i][j]+e*A[1][i][j])+z*(A[1][i][j]+e*A[0][i][j])))
+         physical_h = B*h
+-        return (K*((C+r)*G[2][i][j]+physical_h*G[1][i][j]),
+-                K*B*((C+r)*G[1][i][j]+physical_h*G[0][i][j]),
+-                K*(C+r)*A[2][i][j]+K*D*h*Q[1][i][j],
+-                K*D*((C+r)*Q[1][i][j]+physical_h*Q[0][i][j]))
++        return (4*((C+r)*G[2][i][j]+physical_h*G[1][i][j]),
++                4*B*((C+r)*G[1][i][j]+physical_h*G[0][i][j]),
++                4*(C+r)*A[2][i][j]+16*D*h*Q[1][i][j],
++                4*D*((C+r)*Q[1][i][j]+physical_h*Q[0][i][j]))
+ 
+     for i, part in enumerate(partition):
+         hf = Hfinite[i] + Rfinite[i]
+         hh = high_head[i] + high_centre * sum(KH['physical_source'][2][i],F(0))
+         af = hf + sum((finite_feedback(i, j, radii[j], hradii[j]) for j in range(i)), F(0))
+         ah = hh + sum((high_feedback(i, j, radii[j], hradii[j]) for j in range(i)), F(0))
+-        linear = ((K*C*G[2][i][i],K*C*B*G[1][i][i],K*C*KH['physical_source'][2][i][i],K*C*D*KH['already_divided_by_frame'][1][i][i])
++        linear = ((4*C*G[2][i][i],4*C*B*G[1][i][i],4*C*KH['physical_source'][2][i][i],4*C*D*KH['already_divided_by_frame'][1][i][i])
+                   if i in physical_high_blocks else
+-                  (K*C*G[2][i][i],K*C*(G[2][i][i]+floors[i]*G[1][i][i]),K*C*KH['physical_source'][2][i][i],K*C*(KH['physical_source'][2][i][i]+floors[i]*KH['physical_source'][1][i][i])))
++                  (4*C*G[2][i][i],4*C*(G[2][i][i]+floors[i]*G[1][i][i]),4*C*KH['physical_source'][2][i][i],4*C*(KH['physical_source'][2][i][i]+floors[i]*KH['physical_source'][1][i][i])))
+         seed = inverse_positive_matrix(F(1), linear, (af, ah))
+         if seed is None:
+             failure = dict(block=i, reason='positive_affine_two_by_two_inverse_failed', matrix=[rec(v) for v in linear]); break
+@@ -253,7 +252,7 @@
+     passed = all(gates.values()) and failure is None
+     physical_f = sum((ex(row['finite_radius']) * ex(row['V_max']) for row in rows), F(0))
+     physical_h = sum(((B if row['index'] in physical_high_blocks else ex(row['W_max']))*ex(row['high_radius']) for row in rows),F(0))
+-    result = dict(schema='visible-flex-actual-R100-middle-high-fixed-floor-sharp-v8', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
++    result = dict(schema='visible-flex-actual-R100-middle-high-fixed-floor-v6', author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+         all_gates=passed, gates=gates, failure=failure,
+         status=('All actual causal finite/high budget gates pass' if passed else 'An actual sufficient finite/high comparison failed'),
+         fixed_point_claimed=passed, full_infinite_nonlow_block_closed=passed and complete_finite,
+@@ -270,7 +269,7 @@
+         physical_direction_to_high_source=rec(Binv), true_complete_high_head_mass=rec(high_head_mass), high_head_lift_rows=[rec(v) for v in high_head],
+         complete_high_centre_shared_source=rec(high_centre),
+         high_source_block_kernel='Actual ordered six-column kernel in localV or balanced target norm as declared; every source frame and attenuation retained; causal j<=i only',
+-        physical_high_comparison_blocks=sorted(physical_high_blocks),fixed_high_V_floors=[rec(v) for v in floors], full_complete_Hessian_upper=rec(K),complete_Hessian_domain_upper=rec(F(2)**-34),complete_DN_zero_at_zero=True,high_cross_derivative_uses_same_complete_Hessian=True,
++        physical_high_comparison_blocks=sorted(physical_high_blocks),fixed_high_V_floors=[rec(v) for v in floors], high_cross_derivative_uses_paid_complete_Hessian16=True,
+         high_radius_is_local_to_each_true_block=True, no_global_high_radius_injected_at_early_sources=True,
+         complete_finite_physical_norm_upper=rec(physical_f), complete_high_physical_norm_upper=rec(physical_h),
+         maximum_whole_ball_physical_domain=rec(max((ex(row['actual_complete_mean_domain']) for row in rows), default=F(0))),
+@@ -278,7 +277,7 @@
+         maximum_high_image_ratio=rec(max((ex(row['high_image_over_radius']) for row in rows), default=F(0))),
+         maximum_complete_weighted_distance=rec(max((max(ex(row['finite_complete_weighted_distance_row']), ex(row['high_complete_weighted_distance_row'])) for row in rows), default=F(0))),
+         low_feedback_equation_closed=False, all46_cut_closed=False, full_outer_or_closed_surface_claimed=False,
+-        input_hashes={str(getattr(args, n)): digest(getattr(args, n)) for n in ('finite', 'finite_resource', 'source', 'head', 'common', 'high_kernel', 'high_resource', 'balanced', 'r100_head', 'r100_resource', 'hessian_proof')},
++        input_hashes={str(getattr(args, n)): digest(getattr(args, n)) for n in ('finite', 'finite_resource', 'source', 'head', 'common', 'high_kernel', 'high_resource', 'balanced', 'r100_head', 'r100_resource')},
+         source_sha256=digest(__file__), elapsed_seconds=time.monotonic() - started,
+         peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+     with output.open('wb') as raw:

@@ -1,0 +1,125 @@
+--- 2026-11-13-exact-resume-inner-window13-frequency-square-bootstrap-v3.py
++++ 2026-11-13-exact-resume-inner-window13-infinite-bootstrap-v2.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Frequency-resolved full quadratic13-window plus infinite finite readout.
++"""Finite same-field13-window plus infinite refinement and true endpoint readout.
+ 
+ Author: exact_closure (GPT-6 Astra Pro; AI-assisted), 2026-11-13.
+ The complete R100 field already exists.  This script intersects its bounds
+@@ -143,14 +143,11 @@
+     infinite,far=raw[639],raw[640]
+     caps=[[old_common[n][int(w>=6)] for w in range(13)] for n in range(213)]
+     prev=read(a.previous_window_primary)
+-    if not(prev['schema']=='same-R100-inner13-window-and-infinite-finite-bootstrap-and-head-v2' and prev['all_gates'] and all(prev['gates'].values()) and prev['domain']==canonical['domain'] and prev['windows']==WINDOWS):raise ArithmeticError('Completed previous same-field13-window bounds required')
++    if not(prev['schema']=='same-R100-inner13-window-finite-bootstrap-and-head-v1' and prev['all_gates'] and all(prev['gates'].values()) and prev['domain']==canonical['domain'] and prev['windows']==WINDOWS):raise ArithmeticError('Completed previous same-field13-window bounds required')
+     for name in ('field','modal_input','source_summary','dq_kernels','scalar_endpoint','canonical_endpoint'):
+         if prev['input_identities'][name]['sha256']!=ids[name]['sha256']:raise ArithmeticError('Previous window identity changed: '+name)
+-    previous_infinite=ab(prev['complete_infinite_cap'])
+-    if not(previous_infinite>0 and previous_infinite<=infinite):raise ArithmeticError('Previous complete infinite field bound is outside the original field')
+-    infinite=previous_infinite
+     for n,row in enumerate(prev['rows']):
+-        if row['cell']!=n+12 or len(row['window_caps'])!=13 or ab(row['complete_infinite_cap'])!=infinite:raise ArithmeticError('Previous complete coordinate identity changed')
++        if row['cell']!=n+12 or len(row['window_caps'])!=13 or ab(row['fixed_infinite_cap'])!=infinite:raise ArithmeticError('Previous complete coordinate identity changed')
+         for k,z in enumerate(row['window_caps']):
+             z=ab(z)
+             if not(z>0 and z<=caps[n][k]):raise ArithmeticError('Previous finite cap is not contained in the initial field')
+@@ -223,19 +220,7 @@
+                     support(row[1:7],caps[n][:6],cm[0],permutations[n][mat][w][0])+
+                     support(row[7:14],caps[n][6:],cm[1],permutations[n][mat][w][1])))
+             dq.append(vals)
+-        def projected_square(lower):
+-            # Whole input blocks below lower/2 form f; Q(f) has no target
+-            # frequency. For g=e-f, ||f+s*g||<=||e|| in the pointwise
+-            # Fourier l1 norm, so Q(e)-Q(f)<= (23/9)*t*||g||.
+-            G=low[n] if 2*92>=lower else arb(0)
+-            for group in range(2):
+-                selected=[caps[n][w] for w in GROUPS[group] if 2*WINDOWS[w][1]>=lower]
+-                G+=min(cm[group],up(sum(selected,arb(0))))
+-            G=min(t,up(G+infinite))
+-            return min(square,up((arb(23)/9)*t*G))
+-        squares=[projected_square(lo) for lo,hi in WINDOWS]
+-        infinite_square=projected_square(8192)
+-        return cm,t,square,remainder,dq,squares,infinite_square
++        return cm,t,square,remainder,dq
+     checkpoints=[];infinite_steps=[];last_infinite_sources=None
+     def checkpoint(step):
+         checkpoints.append(dict(step=step,cell12_caps=[pack(z) for z in caps[0]],cell13_caps=[pack(z) for z in caps[1]],
+@@ -247,12 +232,12 @@
+     for step in range(1,a.steps+1):
+         src=[arb_mat(213,6),arb_mat(213,7)];infinite_sources=[]
+         for n in range(213):
+-            cm,t,square,remainder,dq,squares,infinite_square=source_row(n)
+-            for w in range(13):src[int(w>=6)][n,w if w<6 else w-6]=up(qref[n][w]+max(dq[0][w],dq[1][w])+squares[w]+remainder)
++            cm,t,square,remainder,dq=source_row(n)
++            for w in range(13):src[int(w>=6)][n,w if w<6 else w-6]=up(qref[n][w]+max(dq[0][w],dq[1][w])+square+remainder)
+             # Centre support is2..92. Below4098 all input sums are below8192;
+             # the entire last rest window is conservatively kept, as is all infinity.
+             dq_inf=up((arb(23)/9)*modalref[n]*(caps[n][-1]+infinite))
+-            infinite_sources.append(up(infinite_reference[n]+dq_inf+infinite_square+remainder))
++            infinite_sources.append(up(infinite_reference[n]+dq_inf+square+remainder))
+         images=[green[g]*src[g] for g in range(2)]
+         nxt=[]
+         for n in range(213):
+@@ -278,13 +263,13 @@
+         cover=next(k for k in sg if k[0]<=lo and hi<=k[1])
+         initcols.append(ab(cg[cover]['chosen_initial_column']))
+         kcols.append([ab(sg[cover]['source_two_material_to_cut'][mat]) for mat in MATERIALS[:2]])
+-    cm,t,square,remainder,dq,squares,infinite_square=source_row(0)
++    cm,t,square,remainder,dq=source_row(0);src_remainder=up(square+remainder)
+     endpoint_rows=[]
+     epsilon=ab(field['point_physical_epsilon_prime'])
+     for w,window in enumerate(WINDOWS):
+         g=int(w>=6);incoming=up(initcols[w]*caps[1][w])
+         ref=up(sum((kcols[w][mat]*min(up(poly[0][name][w]+tails[0][name]),bandref[0][name][g]) for mat,name in enumerate(MATERIALS[:2])),arb(0)))
+-        diff=up(sum((kcols[w][mat]*dq[mat][w] for mat in range(2)),arb(0))+sum(kcols[w],arb(0))*up(squares[w]+remainder))
++        diff=up(sum((kcols[w][mat]*dq[mat][w] for mat in range(2)),arb(0))+sum(kcols[w],arb(0))*src_remainder)
+         val=up(incoming+ref+diff);whole=up(caps[0][w]*epsilon)
+         chosen=min(val,whole,ab(canonical['actual_R100_head_band_masses'][g]))
+         endpoint_rows.append(dict(window=window,initial_column=pack(initcols[w]),initial_cell13_mass=pack(caps[1][w]),incoming=pack(incoming),
+@@ -292,7 +277,7 @@
+              whole_cell_same_window_bound=pack(whole),chosen_same_field_bound=pack(chosen),
+              source_two_material_kernels={name:pack(kcols[w][m]) for m,name in enumerate(MATERIALS[:2])},
+              DQ_two_material_source={name:pack(dq[m][w]) for m,name in enumerate(MATERIALS[:2])},
+-             full_new_quadratic_source=pack(squares[w]),full_mean_inverse_difference_source=pack(remainder)))
++             full_new_quadratic_source=pack(square),full_mean_inverse_difference_source=pack(remainder)))
+     bands=[]
+     cm13=common(1)
+     for g,indices in enumerate(GROUPS):
+@@ -307,7 +292,7 @@
+         coeff=[up(sum((kcols[w][m]*kernels[0][m][w][j] for w in indices for m in range(2)),arb(0))) for j in range(15)]
+         dqcost=up(coeff[0]*low[0]+coeff[14]*infinite+
+                   support(coeff[1:7],caps[0][:6],cm[0])+support(coeff[7:14],caps[0][6:],cm[1]))
+-        other=up(max(sum(kcols[w],arb(0)) for w in indices)*up(squares[indices[0]]+remainder))
++        other=up(max(sum(kcols[w],arb(0)) for w in indices)*src_remainder)
+         val=up(incoming+reference+dqcost+other)
+         sum_individual=up(sum((ab(endpoint_rows[w]['chosen_same_field_bound']) for w in indices),arb(0)))
+         chosen=min(val,sum_individual,ab(canonical['actual_R100_head_band_masses'][g]),up(cm[g]*epsilon))
+@@ -319,15 +304,15 @@
+     actual=[r['chosen_same_field_bound'] for r in bands]+[pack(infinite_head)]
+     rows=[]
+     for n in range(213):
+-        cmn,tn,sqn,rn,dqn,squares_n,infinite_square_n=source_row(n)
++        cmn,tn,sqn,rn,dqn=source_row(n)
+         rows.append(dict(cell=n+12,window_caps=[pack(z) for z in caps[n]],near_rest_common_caps=list(map(pack,cmn)),
+              fixed_low_cap=pack(low[n]),complete_infinite_cap=pack(infinite),total_error=pack(tn),
+-             full_new_quadratic_source=pack(sqn),full_new_quadratic_window_sources=list(map(pack,squares_n)),full_new_quadratic_infinite_source=pack(infinite_square_n),full_mean_inverse_difference_source=pack(rn),
++             full_new_quadratic_source=pack(sqn),full_mean_inverse_difference_source=pack(rn),
+              DQ_two_material_window_sources={name:list(map(pack,dqn[m])) for m,name in enumerate(MATERIALS[:2])}))
+-    output=dict(schema='same-R100-inner13-window-frequency-square-and-infinite-finite-bootstrap-and-head-v3',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
++    output=dict(schema='same-R100-inner13-window-and-infinite-finite-bootstrap-and-head-v2',author='exact_closure (GPT-6 Astra Pro; AI-assisted)',
+       all_gates=True,gates=dict(same_existing_complete_R100_field=True,original_unit_S_and_transverse_shared_l1_1over32=True,
+       all213_source_cells_and_original_green_triangles=True,all13_even_windows94to8190=True,actual_CsLambda_DQ_two_material_frequency_support=True,
+-      common_near_rest_mass_constraints_retained=True,all_full_new_quadratic_and_mean_inverse_remainder=True,exact_quadratic_support_only_with_complete_T_unchanged=True,
++      common_near_rest_mass_constraints_retained=True,all_full_new_quadratic_and_mean_inverse_remainder=True,
+       all_true_far_in_initial_field_and_causal_source=True,all_infinite_frequencies_retained_and_repaid=True,all_complete_Hessian_physical_domains=True,
+       every_comparison_finite_positive_outward=True,finite_monotone_substitution_only=True,original_endpoint_columns_and_frame_strip_paid=True,
+       shared_reference_inverse_tail_once_in_common_readout=True,shared_square_T_once_in_common_readout=True),
+@@ -338,7 +323,6 @@
+       endpoint_reuses_original_94to96_columns_for_both_singleton_windows=True,
+       complete_infinite_cap=pack(infinite),infinite_readout=dict(whole_cell_point_bound=pack(infinite_point),chosen_same_field_bound=pack(infinite_head),physical_epsilon_prime=field['point_physical_epsilon_prime']),
+       infinite_steps=infinite_steps,last_infinite_source_caps=last_infinite_sources,infinite_kernel=pack(GI),complete_infinite_far_source=pack(infinite_far),
+-      exact_quadratic_support_bound='For target m>=a, f is the union of full input blocks with2*upper<a, g is its frequency complement. Q(f) has no target frequency. ||f+s*g||<=t for0<=s<=1, hence projected Q(e)<=min(23/18*t^2,23/9*t*G). G consumes selected window caps and original shared near/rest mass, with all infinite modes.',
+       infinite_centre_support='DQ(C)e can enter8192up only from retained rest4098to8190 or infinite inputs; all other input modes at most4096 plus centre92 remain below8192. Complete Q(e), T and reference inverse tails retain all infinite modes.',fixed_far_cap=pack(far),
+       complete_mean_inverse_far=True,no_ODE_or_new_Green_or_geometry=True,new_fixedpoint_or_outer_cut_claimed=False,
+       elapsed_seconds=time.monotonic()-t0,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)

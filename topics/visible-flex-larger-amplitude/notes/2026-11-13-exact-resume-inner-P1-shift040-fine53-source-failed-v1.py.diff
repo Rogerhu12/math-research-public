@@ -1,0 +1,11 @@
+--- 2026-11-13-exact-resume-inner-P1-shift040-fine53-source-v2.py
++++ 2026-11-13-exact-resume-inner-P1-shift040-fine53-source-failed-v1.py
+@@ -61,7 +61,7 @@
+  for k,d in zip(('parent','modal','source','density','dq'),(parent,modal,source,density,dq)):gate('all_original_'+k,all(d['gates'].values()) and d.get('all_gates',True))
+  domain=parent['domain'];gate('same_complex_P1_and_shift',domain==modal['domain']==source['domain']==dq['domain'] and domain['name']=='R156_actual_full_cut_posterior' and ex(parent['angular_weight_translation'])==ex(modal['angular_weight_translation'])==ex(dq['angular_weight_translation'])==F(2,5))
+  gate('same_proved_shift040_parent',parent['schema']=='same-P1-complete-shift040-window13-finite-posterior-v1' and parent['complete_mean_inverse_far'] and parent['old_infinite_reweighted'] is False and parent['input_identities']['modal']['sha256']==ids['modal']['sha256'] and parent['input_identities']['source']['sha256']==ids['source']['sha256'])
+- gate('same_complete_source_density',source['all213_original_cells'] and [v for k,v in source['input_hashes'].items() if Path(k).name==paths['density'].name]==[ids['density']['sha256']] and [v for k,v in source['input_hashes'].items() if Path(k).name==paths['modal'].name]==[ids['modal']['sha256']] and modal['input_identities']['density']['sha256']==ids['density']['sha256'])
++ gate('same_complete_source_density',source['all213_original_cells'] and source['input_identities']['density']['sha256']==ids['density']['sha256'] and modal['input_identities']['density']['sha256']==ids['density']['sha256'])
+  gate('true53_fine_partition',dq['schema']=='inner-P1-shift040-fine53-DQ-two-material-chunks-v1' and dq['windows_out']==WINDOWS and dq['windows_in']==[[2,92]]+WINDOWS+[[8192,None]] and dq['input_identities']['modal']['sha256']==ids['modal']['sha256'] and parent['windows']==PARENT_WINDOWS and sum((list(range(lo,hi+1,2)) for lo,hi in WINDOWS),[])==list(range(94,8191,2)))
+  aa=[up(arb(257)/256*ab(r['V_over_w_upper'])) for r in density['rows']]
+  C=[ab(r['Cs_plus_Lambda_common_cap']) for r in modal['rows']]

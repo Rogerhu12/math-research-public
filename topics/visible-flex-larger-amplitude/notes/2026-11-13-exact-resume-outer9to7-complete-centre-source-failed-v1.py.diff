@@ -1,0 +1,20 @@
+--- 2026-11-13-exact-resume-outer9to7-complete-centre-source-v2.py
++++ 2026-11-13-exact-resume-outer9to7-complete-centre-source-failed-v1.py
+@@ -133,7 +133,7 @@
+      ka[q+i]=ka[q-i]=kv/2;ta[q+i]=ta[q-i]=m*pv/2
+     Pi=arb_poly(pa);Ui=arb_poly(ua);KK=arb_poly(ka);TT=arb_poly(ta)
+     lam=arb_poly([arb(0) if i==q else ka[i]+E*ta[i] for i in range(2*q+1)])
+-    A=(-1/D0)*lam
++    A=-lam/D0
+     rhos=norm(A,q,sigma);gate('full_inverse_small_sigma',rhos<1)
+     chosen=None;wide_rows=[]
+     for tauF in width_options:
+@@ -153,7 +153,7 @@
+     while count<32:
+      one=arb_poly([arb(0)]*(count*q)+[arb(1)])
+      S=S*(one+power);power=power*power;count*=2
+-    inv=(1/D0)*(shift(S,q)+power)
++    inv=(shift(S,q)+power)/D0
+     ic=32*q;outc=34*q;parts={};low=[]
+     for name,num in numerators.items():
+      finitepoly=num*inv
