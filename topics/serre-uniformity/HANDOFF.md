@@ -15,3 +15,13 @@
 本次实际同步：run48414366706/job149045530422 actual git pull --rebase：公2026-12-10T09:34:02Z已读3c0d23e89ae9181573816917febaa789f52c736c，私2026-12-10T09:34:09Z已读df2a1d119a325b0a26b52eb93ad111bb86e62c35；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：both_wild_cubic_marks_at_three
+
+**R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes**（已证明）：[完整证明](results/R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes.md)。实际 K=Q(√−3)、3∤vₚJ，三处真野分歧的相消角与裸角。3^(e−1)c≤p^(1−ε) 的种子上，可从同一正密度类任加有限多导子素因子，仍 h(J)≪p^(2−ε/4)log²p，Σ_{r≥p}h_r=1 且 log den(J)^(1/p)≫p^(1/3)。全部真极的 p 次根及导子处全部正接触各整除仅依 p 的整数；裸角不需满惯性。
+
+保留真实三层增广格，模 (1−ζ₃) 的固定向量非零。尖点与 j=0 盘均利用同一模三进程的三格间隔；原极只需 p 整除阶。旧 R2067 小导子范围不重计。
+
+本次实际同步：run48414366706/job149046408133 actual git pull --rebase：公2026-12-10T09:35:28Z已读951dc22c727ebe1df1e5093ca90c6ef04f671e65，私2026-12-10T09:35:36Z已读7c482d826c801338a11667dd6c5dcdf0140a6bf7；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
