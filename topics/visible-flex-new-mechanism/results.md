@@ -186,3 +186,5 @@
 - [G11固定初相度量的真实混合世界八分一步](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md#an-eighth-of-the-saved-affine-and-local-world-direction-passes-the-held-tests)，48527364493。B11的48527364493补完三档，真收1/8，固定初g持出上峰.92208251→.90887639、H跨.12783794、四门.99703203、双号>.30539193/.57397582D₀、δE>.18098183；1/4真焦1.00174377。
 
 - [同深度共同转角](results/R940-two-physical-mirror-meridians-must-share-a-positive-turning-measure-at-the-same-material-depth.md)：共同KJ矩带自相互项，任方向法曲率的逐深最小值仍须付转角；两实镜偏心端点给四量单调上界。只用于各自真帽。
+
+- [所有竖截线](results/R940-every-oblique-vertical-section-of-the-true-rim-obeys-a-common-length-bound-with-optimal-tilt-of-the-support-direction.md)：真口位置方位单调一周，任何过极轴的截线须付共同径长，逐纬可倾斜支撑方向；两不同帽可用同一倾角取平均。
