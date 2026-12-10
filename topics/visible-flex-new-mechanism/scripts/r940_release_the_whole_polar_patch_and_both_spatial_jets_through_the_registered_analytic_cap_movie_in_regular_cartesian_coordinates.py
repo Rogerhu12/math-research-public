@@ -85,7 +85,7 @@ def assess(B,times,c,feet):
     e=max(x['gram'] for x in rr);k=max(x['focus'] for x in rr);o=max((x.get('ordinary',1.) for x in rr));b=min(x.get('opposite',1.) for x in rr)
     return e+4*max(0.,k-.993)+2*max(0.,-min(q['low'] for q in rr))+2*max(0.,o-1.,1-b),e,k,rr
 
-def direction(B,t,c,trust):
+def direction(B,t,c,trust,extra=None):
     z,n,k,V,e,E=B.field(t,c);T=z[:,1:3];G=T@T.swapaxes(-1,-2);inv=np.linalg.inv(G);h=z[:,3:];s=B.B
     pk=np.max(abs(e-1),axis=1);fc=R*np.max(abs(k),axis=1);ny,na=B.rows
     def perrow(a):return np.arange(ny)*na+a.reshape(ny,na).argmax(axis=1)
@@ -130,7 +130,12 @@ def direction(B,t,c,trust):
         J=(dis(i,vec,o1)-dis(j,w,o2))/rr
         rows(-J,d0[good]/rr-2.,1)
     A=np.vstack(mats);rhs=np.array(rhs)
-    fit=linprog(np.r_[np.zeros(3*NC),1.,3.,2.],A_ub=A,b_ub=rhs,bounds=[(-trust,trust)]*(3*NC)+[(0,None),(.989,None),(0,None)],method='highs')
+    obj=np.r_[np.zeros(3*NC),1.,3.,2.];bounds=[(-trust,trust)]*(3*NC)+[(0,None),(.989,None),(0,None)]
+    if extra is not None:
+        weight,extra_rows=extra;A=np.pad(A,((0,0),(0,1)));obj=np.r_[obj,weight];bounds.append((0.,None))
+        for g0,val in extra_rows:
+            A=np.vstack((A,np.r_[g0.ravel(),0.,0.,0.,-1.]));rhs=np.r_[rhs,-val]
+    fit=linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs')
     return fit.x[:3*NC].reshape(-1,3) if fit.success else np.zeros_like(c)
 
 def main(root,aux,out):
