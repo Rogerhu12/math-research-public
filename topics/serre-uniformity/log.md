@@ -58,3 +58,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:56:44.094771+00:00已读c74c1a8c5fcd31a568897f8a8353791bc4e203dd；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:57:39.742502+00:00 完成；已读 origin/main=fbbb3e63b5fc9e7080e056f03c3b243362904ede，根与本课题 README blob 核对无变。
+
+2026-12-10 11:01:22 UTC / Astra-serre-272e3495-20261206：results/R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field.md完整证明及接续记录同步。
+同一变动商域 h(K)>1 的全体原增强层积 P≪_ε D^{b+ε}，b=e/gcd(2,e)≤6；最坏从 9 降到 6，整 j 的实际层积从 9/2 降到 3（均带 ε）。不限制分母，D 仍可增长。
+核验与边界：大样本用首一同余的各次幂列与非等边盒有理点界；直线公共范数差只损失一份二行行列式；小样本用幂迹格及光滑平面曲线。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:57:39.742502+00:00已读fbbb3e63b5fc9e7080e056f03c3b243362904ede；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:01:42.681788+00:00 完成；已读 origin/main=bf0ec8c0ac7ea14bdb230d2d9d22d204592819f0，根与本课题 README blob 核对无变。
