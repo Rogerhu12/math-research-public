@@ -382,3 +382,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.335.** [Every odd inert auxiliary divisor](results/R57-three-hundred-thirty-fifth-supplement-a-power-sized-lower-bound-at-every-auxiliary-place-of-the-fifth-precision-norm.md). Eliminate the first logarithmically many CRT representatives while retaining a power-sized family of study primes for both original curves.
 
 - **R57.336.** [Positive integral CM powers only](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md). Only positive integral tensor powers on one fixed arc, with a common sampling block, explicit cap and factorial loss.
+
+- **R57.337.** [A simultaneous numerator obstruction](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md). Two fixed rational sequences read both central limits simultaneously; a joint numerator deficit bounds the number of successful inert study primes from below.

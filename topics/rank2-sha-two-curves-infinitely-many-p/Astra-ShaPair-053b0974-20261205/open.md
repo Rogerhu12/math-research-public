@@ -37,3 +37,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R336: 只用正整数次 CM 幂的差分
 要对无穷研究素数上控一条真块差，远离中心的单点非零不够。 [R336](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md).
+
+### R337: 同两列有理数跨全部惰素数
+须将同时整除缺额除 log b 后证无界；单独实收敛不足。 [R337](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md).

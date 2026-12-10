@@ -30,6 +30,10 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md)：同一表 a=1+(p²−1)p^qj>1，j≤B+1，B≤(1/2+o(1))p²，H=v_p(B!)。Fitt₁ 的块最小赋值 U₁；固定 2s>H，whole 有限等价于某 q 有 U₁(q+s)−U₁(q)<2s−H。真野层控制并显算取样损失。
 
+## R337：同两列有理数跨全部惰素数
+
+[全证](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md)：固定阶挠点上的归一化给 A_d(n)∈Q，取 m_b=2lcm(1,…,b+1) 同时读出所有惰位二、三次系数。两原分子与 A(2m)−16A(m) 分子共同整除缺额 D_b 满足 0≤D_b≤2T(b)log(b+1)，T 为原结论实际计数。缺无界下界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

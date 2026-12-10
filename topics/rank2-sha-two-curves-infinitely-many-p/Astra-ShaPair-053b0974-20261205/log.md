@@ -328,3 +328,6 @@ Eliminate the first logarithmically many CRT representatives while retaining a p
 
 ### R336 — 只用正整数次 CM 幂的差分
 Only positive integral tensor powers on one fixed arc, with a common sampling block, explicit cap and factorial loss.
+
+### R337 — 同两列有理数跨全部惰素数
+Two fixed rational sequences read both central limits simultaneously; a joint numerator deficit bounds the number of successful inert study primes from below.
