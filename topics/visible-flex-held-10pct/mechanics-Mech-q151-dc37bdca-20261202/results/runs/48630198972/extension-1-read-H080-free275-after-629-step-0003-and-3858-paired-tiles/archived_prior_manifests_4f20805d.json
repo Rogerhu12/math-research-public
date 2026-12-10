@@ -1,0 +1,8 @@
+{
+  "source_commit": "3c2b2ddb028ea1f6ed2c35075a4e2a7699f5afd6",
+  "retained_current_manifest": "results/runs/48630198972/extension-1-read-H080-free275-after-629-step-0003-and-3858-paired-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5017,
+  "tracked_directory_before_bytes": 199931805,
+  "registry_sha256": "93c05f9354f567356247e76c255b0bd77a806c79685d9430a749bf9a5e1076c8"
+}
