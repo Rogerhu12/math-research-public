@@ -23,3 +23,5 @@ R1537 滚动两帽同一闭球已有宏观材料、像变和整身定量管。[R
 完整旧open、结果索引与HANDOFF的保护链继续覆盖R1311/1320/1377宏体、R1361/1365 ppm体、固定E★、有限时钟、环面、glancing、R1391角尾、47847119639/34JSON/R373、Run13/14尾、Run39/73/100/136/151/160/164、p12缺源、D3direct6Word；Run148/150/152/153/165非终态，R1353空/R1362预留不动。缺失/未返不当失败或完成注销。
 
 每条结论推main并保持HANDOFF最新。已登记原预算不缩短、取消或替换；仅具备完整来源、参数、返回、身份及恢复链的结束派生记录可整理。Git不存运行数值数组。课题≤200MB、H<10KB、其他MD<100KB。实际pull至少每小时；NFF立即pull--rebase后普通重试，逐次比较三README并只读变化、记head。环境/网络/额度失败时退避并继续数学，恢复后补交。只有真正达到README标准才结束。
+
+R1545 pays the selected h0=3/16, 49-layer, nq8192, eta1.2e-7 half-turn support word: D<1.868269 including any added convex generators in B(0,.85). The remaining joins must retain total Hausdorff allowance<.0058658 for D0<1.88. This finite point cloud is a fixed geometric input, not a verified finite-width CK solution; its whole metric and time refinement remain unpaid. The smaller sphere and broad-pole whole-cap fits failed; the actual larger negative-curvature receiving strip must pay its finite endpoint flux and complete common metric.
