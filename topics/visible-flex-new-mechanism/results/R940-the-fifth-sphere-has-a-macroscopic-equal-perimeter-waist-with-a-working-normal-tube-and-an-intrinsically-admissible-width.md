@@ -207,3 +207,18 @@ The original directed cumulative integrals and their actual finite Fourier waist
 The first outward search tested 15 combinations of three proposed time extensions and five spatial secant weights. The least working geometry excesses at $t=.165$ and $.16125$ were $.01048790$ and $.00215567$. At $t=.1575$ the selected secant weight $.35$ gave maximum relative Gram error $.03229019846$, focal ratio $.99779201$, support $.40294032$, ordinary-ball ratio $.99339032$ and opposite-center ratio one to rounding. The first geometry solve encountered a sparse-block assembly shape error before computing any update. Run `48468552334`, job `148886695203`. The correction resumes from the identified $.1575$ predictor and skips the previously priced predictor bank.
 
 All twelve accepted spatial fields on the $.15$ to $.1575$ segment were saved before the independent selector encountered a missing import. The last search result had focal ratio $.98889881$, interval spectrum $.03091936$, and terminal spectrum $.03011348$. Run `48469073869`, job `148888413529`, artifact `16364189185`, 76794 bytes, ZIP SHA `ac00e2f6076f4601d9b1680f516194498ba56d339141df37b9137f859c53db83`. A separate pass loads the twelve coefficient arrays and evaluates their independent geometry and spectra without repeating the optimizer.
+
+### A literal waist collar for every phase of the changed initial sphere
+
+Start with the fixed physical initial world 114 whose diameter upper bound is 2.0834905768933467. For each material rim coordinate $u$, let $v=|\Gamma'_0|=|\Gamma'_t|$, $T_t=\Gamma'_t/v$, and $n_t$ be the outward horizontal normal. Write $\beta_t=v\kappa_t>0$, so $n'_t=\beta_t T_t$ and $T'_t=-\beta_t n_t$. Using the actual initial cap, define $p,q,z$ by $F_0=\Gamma_0+pT_0+qn_0+ze_z$ (with $z$ measured from the rim height). Set $b=\kappa_0/\kappa_t$ and
+$$
+C_t=\Gamma_t+pT_t+bqn_t+ze_z .
+$$
+This is a single physical position on the full material collar. In the tangent and vertical directions the two differential one-forms are $dp+(v+\beta_0q)du$ and $dz$ in both frames. Thus throughout the collar there is the finite identity
+$$
+C_t^*e-F_0^*e=\eta_t\otimes\eta_t-\eta_0\otimes\eta_0,\quad
+\eta_0=dq-\beta_0p\,du,\quad \eta_t=b\,dq+(b_uq-\beta_t p)du .
+$$
+At the waist the prescribed vertical first and second radial derivatives are retained. The third derivative is $A_t F_{0,yyy}$ with $A_t=e_z\otimes e_z+T_t\otimes T_0+b n_t\otimes n_0$. This keeps the three quantities $w_z,w_T,\kappa_t w_n$ fixed and supplies the three necessary common-metric traces $\partial_y^2g_{yy},\partial_y^2g_{yu},\partial_y^3g_{uu}$. When $p,q$ and their angular derivatives have the uniform radial cubic factor, the residual entries in the original $(y,u)$ coordinates are respectively $O(y^4),O(y^5),O(y^6)$. The displayed difference of squares holds independently of these asymptotic estimates.
+
+For fixed $0<a<b_1$, the implemented closed candidate uses $F'_t=F_t+\chi(y)(C_t-F_t)$, where $\chi=1$ on $[0,a]$, $0$ on $[b_1,1]$, and the transition is the clamped quintic. The original waist, pole, cylinder, and initial world remain fixed. Each candidate has its own physical derivatives through the complete transition. The native audit restores the exact selected end of run 48469693882, checks $A_u,A_{uu}$ through the complete new six spatial traces, measures the original third derivative by successively halved one-sided differences, and compares every candidate against the same actual initial Gram and sampled ordinary and opposite balls. The limiting trace identity places no upper bound on the full-cap error away from the waist. [Full position and audit source](../scripts/r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie.py).
