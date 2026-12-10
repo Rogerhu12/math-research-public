@@ -6,6 +6,9 @@
 
 ## 当前直接入口
 
+- [不随研究素数变化的射线轨道](notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)给 $V_2(q),V_3(q)$ 的同时整除。两型研究素数都可由[实际二阶矩](notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)读出原通常主部的总长度。[固定旧标记的完整普通首位](notes/2026-12-10-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md)已消去整条新除点轨道。仍须对无穷多处给出低阶非零。
+- $F$ 取负71、239，$p$ 在 $F,K$ 分裂。[实际 Heegner 迹为整 Pfaffian 的单位倍](notes/2026-12-10-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)，不要求 CM 满像。[最小满轨指数](notes/2026-12-10-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md)在深度 $B$ 的赋值为 $B\delta+2\sum_i\min(B,s_i)$。某层小于 $2B$，或[任一点范数成功的比例](notes/2026-12-10-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)在某层上极限大于一半，均等价于原通常主部有限。精确量词见 [open](open.md)。负十一的[原标记单位等式](notes/2026-12-10-a-quartic-base-change-and-the-unit-heegner-multiplier-for-the-original-discriminant-minus-eleven.md)另用实二次基变换。
+
 - [全奇数阶矩](notes/2026-12-10-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md)的精确赋值为成对原长度从小到大的截断部分和，单点同时达到。[循环逐次检验](notes/2026-12-10-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md)只取一条驯循环方向，纯野矩为零、双导非零且为有理点同余类。若 $n-1$ 个独立障碍行能通过，原指数有界。[真实中心值](notes/2026-12-10-one-split-prime-attaining-the-full-selmer-order-in-both-tame-directions.md)在惯性研究素数上两个分裂方向可同时达到 $n+2$。须取得无穷多处低阶非零。
 
 - [整个相对点格的双导数](notes/2026-12-10-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md)。普通非异常 $p$，$d=2+\dim T[p]\ge4$，取余维三分裂域 $D$ 和反分圆 $F_m$。给定任意 $b$，[单个真实点](notes/2026-12-10-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)的共轭模 $p^b$ 可表示整个原 Selmer 群。域随 $b$ 变。对所有向 $DF_a$ 迹零的点取野权 $\lfloor h/p^a\rfloor$、驯权 $u_i$ 的混合矩。充分高 $a$ 和 $m\ge a+b$ 时，其总像在原余秩为正时为零，余秩为零时等于原有理点平面乘原群阶的平方根。无穷多处各一个双导数非零足够。详细量词见 [open](open.md)。
@@ -29,23 +32,3 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1746：The actual Heegner point is a unit times the integral Pfaffian over every acyclic split field
-
-对负71、239辅助域和所有充分大全分裂研究素数，在任意非奇异分裂导子群环上实际 Heegner 点均为整 Pfaffian 的单位倍，含 CM 非满像。[完整证明](results/R1746-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)。
-
-### R1747：The minimum index of one actual Heegner orbit in the entire cyclic trace kernel
-
-每个循环深度均可达到实际 Heegner 轨道在整个迹零点格里的最小指数，充分深时指数赋值为原余秩乘深度加有限长度部分和的两倍。[完整证明](results/R1747-the-minimum-index-of-one-actual-heegner-orbit-in-the-entire-cyclic-trace-kernel.md)。
-
-### R1748：Exact largest cyclic capitulation and smallest point norm at every depth
-
-任意深度满轨循环域中的最大通常限制核长度为深度和原半长的较小值，反向给最小点范数，含原群无限时的整层消失。[完整证明](results/R1748-exact-largest-cyclic-capitulation-and-smallest-point-norm-at-every-depth.md)。
-
-### R1749：A two-prime density gap using four ordinary point norms
-
-仅以两条实际分裂辅助素数构成的循环域检验点范数，四个不同斜率通过的上密度受原各层维数控制，原群有限时充分深层几乎全过。[完整证明](results/R1749-a-two-prime-density-gap-using-four-ordinary-point-norms.md)。
-
-### R1750：The original divisible corank from the frequency of one nonzero point norm
-
-按允许的最大辅助素数计全部循环子域。单一实际点范数非零的比例，在首层和充分深层分别把原挠维数和可除余秩确定到唯一整数。[完整证明](results/R1750-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)。
