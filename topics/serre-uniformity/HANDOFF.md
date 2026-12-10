@@ -15,3 +15,13 @@
 本次实际同步：run48414366706/job149060088321 actual git pull --rebase：公2026-12-10T09:58:15Z已读b0a03f86685b41b9ca8515d50898238cf7662531，私2026-12-10T09:58:24Z已读cd84d40da58b8976d76334550b43a606e8f15b77；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：ordinary_two_unrestricted_rotations
+
+**R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons**（已证明）：[完整证明](results/R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons.md)。四个满6p CM比较，q=(d+1)/4，p+1=q^a n。ω(n)有界且⟨q⟩包含某有界模数核（如固定素支撑），不限制a。充分大p时全体原有理点在q仅≤4个射影标记；若有非中心标记，则恰一个额外 J，v_q(J−j_A)=1，所有该 J 的标记有同一平方。全中心情形仍未排。
+
+联合分离普通首位与切向数组，等源组内按辅助尖阶及 Igusa 权排稀疏关系。本原块只需近满长度；逆支保留，深接触用特征零差商。
+
+本次实际同步：run48414366706/job149060870130 actual git pull --rebase：公2026-12-10T09:59:32Z已读3ce8593206c6e852a6b2df55ff4667d2595f1687，私2026-12-10T09:59:41Z已读8114a0318766c362619c97b8695fdee144fc7e92；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

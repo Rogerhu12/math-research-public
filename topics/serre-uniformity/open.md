@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons**（已证明）：[完整证明](results/R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons.md)。四个满6p CM比较，q=(d+1)/4，p+1=q^a n。ω(n)有界且⟨q⟩包含某有界模数核（如固定素支撑），不限制a。充分大p时全体原有理点在q仅≤4个射影标记；若有非中心标记，则恰一个额外 J，v_q(J−j_A)=1，所有该 J 的标记有同一平方。全中心情形仍未排。
+
 **R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts**（已证明）：[完整证明](results/R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts.md)。非 CM 原 E，J 非立方且 q≥5 时 3|v_qJ、J−1728 的正赋值皆偶，则所有 p>37 满射。二挠号可变、含奇阶极、不需 CM 匹配。若二挠号域为 Q(√−3)，连同 R2005 全部九类均排。
 
 **R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
