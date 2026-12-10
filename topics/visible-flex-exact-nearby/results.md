@@ -99,3 +99,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两正翼贯穿真负带的物理355整块](notes/2026-12-10-e68bc6c3-R634-the-low-physical-pressures-through-the-complete-negative-band.md)：固定R607只截两压力曲率角24576起，双线性总差<1.42e−12，保留部分尚待下证。
 
 - **已证明** [R903 相邻R9036的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)：以双反射与真reach得Hausdorff>.10059D，握集直径>.2044D；仍非精确等距。
+
+- **已证明** [R634 消见证前整对称球](results/R634-before-eliminating-the-whole-witness-ball.md)：原半径四倍仍共同356正1负，逆<599.239，唯一标量临界在8至16倍。
