@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1659（Finite primaries at every step and the sum of higher lengths）**。旗标每一级迹零簇的通常主部均有限，偶级有两条单因子，其余长度皆偶。可使各级最大偶长度超过二的共计不超过初始指数减原p挠维数。[完整证明](results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md)。
+
 - **R1658（The full original exponent when the cubic is primitive）**。指数二给出维四时旧交替标量与原主部指数的双向等式，原主部无限时三次单位标量逐层生成原可除群。[完整证明](results/R1658-the-full-original-exponent-at-a-primitive-cubic.md)。
 
 - **R1657（The exact real quadratic unit and the physical two-axis operator）**。十三双轴乘积为固定实二次单位的负二十四次幂；同权加性算子给回原行的显式倍数。[完整证明](results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md)。
