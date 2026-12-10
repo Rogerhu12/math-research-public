@@ -1,0 +1,90 @@
+name: Keep the active radial disk work current with both main branches
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-radial-disk-current-reading-position.yml'
+permissions:
+  contents: read
+jobs:
+  active_session:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - name: Pull both filtered main branches during the current research session
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          STAGED_BRANCH: main
+        run: |
+          python3 - <<'PY'
+          import datetime,json,os,re,signal,subprocess,time
+          from pathlib import Path
+          TOPIC='topics/visible-flex-new-mechanism'
+          EXPECTED={'README.md':'6ca87415936647a893e6ea85735f96498077e27f',TOPIC+'/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
+          PRIVATE='580ce1cce63c5e0d3f6b2b50576fe314806ae0c0'
+          def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
+          base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
+          stage=os.environ['STAGED_BRANCH']
+          if stage != 'main' and not re.fullmatch(r'astra-4fe8b2c7-[a-z0-9-]+',stage):raise ValueError('Unknown authorized staging branch')
+          env=dict(os.environ)
+          env.update(GIT_CONFIG_COUNT='5',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
+           GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',
+           GIT_CONFIG_KEY_2='gc.auto',GIT_CONFIG_VALUE_2='0',GIT_CONFIG_KEY_3='maintenance.auto',GIT_CONFIG_VALUE_3='false',
+           GIT_CONFIG_KEY_4='fetch.writeCommitGraph',GIT_CONFIG_VALUE_4='false',GIT_TERMINAL_PROMPT='0')
+          def run(cwd,*args,check=True):
+           visible=args[0] in ('clone','fetch','pull','push')
+           if visible:print('GIT_BEGIN',args[0],utc(),flush=True)
+           proc=subprocess.Popen(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,start_new_session=True)
+           try:
+            out,err=proc.communicate(timeout=120);code=proc.returncode
+           except subprocess.TimeoutExpired:
+            try:os.killpg(proc.pid,signal.SIGKILL)
+            except ProcessLookupError:pass
+            out,err=proc.communicate();code=124
+            err+='\nNative git command timed out after 120 seconds; the complete child process group was stopped.'
+           p=subprocess.CompletedProcess(['git',*args],code,out,err)
+           if visible:print('GIT_END',args[0],p.returncode,utc(),flush=True)
+           if check and p.returncode:raise RuntimeError('git '+args[0]+' returned '+str(p.returncode)+' '+p.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
+           return p
+          def git(cwd,*args):return run(cwd,*args).stdout.strip()
+          def checkout(folder,repo,paths):
+           git(base,'clone','--filter=blob:none','--depth=256','--sparse','--branch','main','https://github.com/Rogerhu12/'+repo+'.git',str(folder))
+           git(folder,'sparse-checkout','set','--no-cone',*('/'+p for p in paths))
+          def update(folder,pins):
+           p=run(folder,'pull','--rebase','--no-autostash','origin','main',check=False)
+           if {s:git(folder,'rev-parse','FETCH_HEAD:'+s) for s in pins}!=pins:
+            raise ValueError('README changed; inspect its diff')
+           return p.returncode
+          def cycle(work):
+           public=work/'public';private=work/'private';handoff=TOPIC+'/HANDOFF.md'
+           checkout(public,'math-research-public',list(EXPECTED)+[handoff])
+           if update(public,EXPECTED):raise RuntimeError('public pull')
+           checkout(private,'math-research',['README.md','QUEUE.md'])
+           if update(private,{'README.md':PRIVATE}):raise RuntimeError('private pull')
+           if not any('visible-flex-new-mechanism' in s and '进行中' in s and 'Astra-new-mechanism-4fe8b2c7-20261202' in s for s in (private/'QUEUE.md').read_text().splitlines()):
+            raise ValueError('Queue session changed')
+           git(public,'config','user.name','Astra-new-mechanism-4fe8b2c7-20261202')
+           git(public,'config','user.email','math-research-astra@users.noreply.github.com')
+           while True:
+            head=git(public,'rev-parse','FETCH_HEAD')
+            path=public/handoff
+            text,n=re.subn('^最近已读公开根与本题 README 的提交：.*$','最近已读公开根与本题 README 的提交：'+head+'。',path.read_text(),count=1,flags=re.M)
+            if n!=1:raise ValueError('Missing single README marker')
+            path.write_text(text)
+            git(public,'add','--',handoff)
+            if run(public,'diff','--cached','--quiet',check=False).returncode:
+             if int(git(public,'rev-list','--count','FETCH_HEAD..HEAD')):git(public,'commit','--amend','--no-edit')
+             else:git(public,'commit','-m','更新唯一的规则阅读位置')
+            if not run(public,'push','origin','HEAD:main',check=False).returncode:break
+            if update(public,EXPECTED):raise RuntimeError('retry with the new main after rebase')
+           print('BOTH_MAINS_CURRENT',flush=True)
+          import tempfile
+          start=time.monotonic()
+          while time.monotonic()<start+320*60:
+           try:
+            with tempfile.TemporaryDirectory(dir=base) as tmp:cycle(Path(tmp))
+            delay=1200
+           except RuntimeError:
+            delay=60
+           time.sleep(min(delay,max(0,start+320*60-time.monotonic())))
+          
+          PY
