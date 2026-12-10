@@ -53,3 +53,9 @@ p>37的原线性除点域普通类群标量商满足C/pⁿ=C_n，无分歧附加
 未改原Hankel每个可达角的任一有理整点极排尽所有尺寸；全无极则同一原分子理想的二次下极限严格正。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
 
 实际同步：2026-12-10 10:42:51 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **43c05e762e331e1e848e4e219b09dadf5bd3540b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 10:47 UTC 状态与直接同步
+
+本轮 R1585 的固定多项式及所有代数输入分类见 [完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。R1586 已去掉负角额外89因子。R1587–1589 的最新逐层比较和剩余命题详见 [GAPS](GAPS.md) 及 [open](open.md)，均已重排，旧页有原文归档。下一项是从R1587的真实权三扭曲逼近原ordinary一导或给首层维数<4的无穷p；并核各层逐素的全局输入，非平环类角一律不当成原群。
+
+10:09 接口403。原生10:16部分克隆拉取输出仅 eb903586..e9311bc6 随即终端断线，10:31重试仍断，无完整拉取回执。10:33小文本写入恢复，#234随即以先前已读989e5e11f03bdfce6104b20e4886589613e0ac99为基，10:37:36核对e074b2970c0a12db7665078a35fdd6bbb1b0449e，两README无差（其间上述失联无单独回执）。#235接口并发409后刷新旧SHA并启动部分克隆拉取；#236实际推送非快进，10:42:39立即pull --rebase后推进五项结果。实际成功拉取的完整提交已见上文和交接归档，#236末推830390c6b4029a00e99d6cc36026ea3b0aae0bd2。
