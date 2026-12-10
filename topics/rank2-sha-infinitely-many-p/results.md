@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1813（Primitive slopes at many one-sided primes for one study prime）**。同一研究素数下任意多至幂次个单侧导子的完整乘积，在超过八分之五的本原斜率上得到同一有界阶且可指定非平凡 Frobenius 值。两个原值的相对迹另有精确秩。[完整证明](results/R1813-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)。
+
 - **R1812（A single rational heat germ with disjoint native and nonnative inert Frobenius spectra）**。同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。[完整证明](results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md)。
 
 - **R1811（Arbitrary consecutive full Hilbert class sums on one ray with prescribed tame weights）**。在任意辅助下降前缀后，可沿一条公共路径指定相邻两层的全部 Hilbert 类加权和，进而在所有更深层同时保持该子树的整和非零。[完整证明](results/R1811-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md)。

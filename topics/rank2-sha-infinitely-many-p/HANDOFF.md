@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7789f45974545ca8be329041940ed75e6dfb6eab
+最近读过的提交：cc552b4a80b9d97dc64c7b345398d3f1a562987f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1808：The two oriented ordinary Frobenius operators on every Euler primitive of the original squared Hermite series
-
-两个方向互逆的 CM Frobenius 合成有理算子，在全部普通角对任意阶 Euler 积分控制分母，保留原 Euler 因子代价。[完整证明](results/R1808-the-two-oriented-ordinary-frobenius-operators-on-every-euler-primitive-of-the-original-squared-hermite-series.md)。
-
 ### R1809：The even and odd slopes of the two-step inert Frobenius on the full squared Hermite series
 
 惯性处两步 Frobenius 在各角有精确单位返回，非平凡角斜率均奇，唯一偶斜率是原平凡角阶数的两倍。[完整证明](results/R1809-the-even-and-odd-slopes-of-the-two-step-inert-frobenius-on-the-full-squared-hermite-series.md)。
@@ -44,3 +40,7 @@
 ### R1812：A single rational heat germ with disjoint native and nonnative inert Frobenius spectra
 
 同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。[完整证明](results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md)。
+
+### R1813：Primitive slopes at many one-sided primes for one study prime
+
+同一研究素数下任意多至幂次个单侧导子的完整乘积，在超过八分之五的本原斜率上得到同一有界阶且可指定非平凡 Frobenius 值。两个原值的相对迹另有精确秩。[完整证明](results/R1813-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)。
