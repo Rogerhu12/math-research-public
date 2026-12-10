@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded movie, strong spatial-C² continuity, one fixed g. Full E(3) material>=.2D0, image change, alltime reach>=.1D0, all three Gram errors<=1ppm everywhere/alltime. SAME physical input/g/time refinement to ~1e-11 or solver tolerance, reproducible meshes<5MB and strict-existence gap. D0 is actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read3c7f8aeaf654c455a6c91c0719e59471c635672b at00:09:14 UTC,native48436988546. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediately pull--rebase/check/retry, never force.
+Actual sparse clone/pull--rebase 2026-12-10 read4ac8740a67b062f12ada3fbb2279a8dd6804c9a2 at00:12:44 UTC,native48437537006. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediately pull--rebase/check/retry, never force.
 
-[Complete previous HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/e3286e2024cf4a1778847272e7851f9c07f3c251/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all earlier budgets, identities, failures, unknowns and history chains. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Follow [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md), [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json) and its third-ledger link. Do not repeat registered conclusions.
+[Complete previous HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/db02893954a2bf0ee44d25a3f48aad96c59e3a74/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all earlier budgets, identities, failures, unknowns and history chains. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Follow [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md), [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json) and its third-ledger link. Do not repeat registered conclusions.
 
 ## Registered results
 
@@ -36,7 +36,7 @@ Newinput: actual intermediate tiltedflatcollar+large rigid uppercrown, fixedmode
 
 ## Global and operations
 
-GLOBAL remains global. ReadyR1531:898443504a7fd821a4d96179e35e393f3d53a949(6971B), general subreach flat cuff traps a singlegraph with slope/area budgets in anygenus; ball trapping itself already sisterR940. ActualR1511 a.24/exteriorD>=3.57 targetreach r>=.357 ⇒height<.093/slope<.909/area<1.045pi a². No finitebranch exclusion inferred.
+GLOBAL remains global. [R1531](results/R1531-a-flat-tangent-subreach-cuff-bounds-one-graph-with-an-area-budget.md), original898443504a7fd821a4d96179e35e393f3d53a949(6971B): a general subreach flat cuff traps a singlegraph with slope/area budgets in anygenus; ball trapping itself already sisterR940. ActualR1511 a.24/exteriorD>=3.57 targetreach r>=.357 ⇒height<.093/slope<.909/area<1.045pi a². No finitebranch exclusion inferred.
 Three new actualR1285 finite-mode original10phase trials completed, V8g8:50/73/76, NO native run invented: fullXYZ alphapath7ad3dec9(5776B),rawdaebbc41(1695B),terminalG.395124; two transverse+Pi1 alphapath0e0cd979(6691B),rawa41886fc(2966B),G.470350; true macroalpha* eta path94a227e8(8635B),raw8bd0ae87(3172B),eta0 partialerror1.94e-16,eta1wholeG1.010645. Preserve literal sources and original outputs by copy-only Actions, no repeat for registration. Lowmode failures do not exclude infinite-dimensional solutions.
 
 R1525 ordinary deletion recovered4derivedreadycopies579773B exactly from historicalprimary.gz+serializer; restore scripts retained, Nelderproducer-gap file untouched. R1528publication48432975668 read23:43:01Z@2b4957cf5870e2487903c9edf13d75179ef44290, pushedd988829323c2953a5769a96d6b96834f7749659d,topic199428345B. Subsequent original reads23:50:56.959729179Z@55ca9e073295e960a84093476af397170c5ced27 and23:53:39..42@78f6001be5ac527c802e1f25b522b10ccd00709e; all3diffs empty, fullUTC/job receipts retained.

@@ -340,6 +340,16 @@
       ],
       "budget": "New original two-waveR1285 full-XYZ periodic8x8basis withfixedg0/fourworldmarks,15x15training,39x41independent,10physicalalphas x12GN xup to45PCG/7backtracking. Allcompleted; nottheoldtenwaveLaurentRun165.",
       "result": "IndependentGmax.00450441,.00914746,.0194210,.0426079,.0843837,.146760,.234106,.316988,.361539,.395124 atalpha .025,.05,.1,.2,.35,.55,.8,1.05,1.2,arccos4/17. TerminalindependentRMS.18953065. No wholemetric/tube; literalreturnandvenue receiptpending,do notinventnative run."
+    },
+    "flat_cuff_graph": {
+      "result": "R1531",
+      "original": [
+        "898443504a7fd821a4d96179e35e393f3d53a949",
+        6971
+      ],
+      "sha256": "8544ccc1eb0b2a6e8d9663c86ca19a330396ace813381301ddcb281ef8fc1823",
+      "scope": "Pure proof: anygenus subreach planar cuff flat tangent trace gives a single trapped graph,pointwise slope and area budget. Earlier sisterR940 sphere/planar trapping credited;actuala.24/exteriorD>=3.57 usesnewbodytargetr.357,notoldbodyr.358.",
+      "science_runs": 0
     }
   },
   "operations": {
@@ -380,6 +390,13 @@
       "three_diffs_empty": true,
       "literal_files": 5,
       "science_reruns": 0
+    },
+    "R1530_publication": {
+      "run": 48436988546,
+      "job": 148778286929,
+      "head": "db02893954a2bf0ee44d25a3f48aad96c59e3a74",
+      "three_diffs_empty": true,
+      "scope": "Native actual read/time preserved in published HANDOFF and log;4literal modules copied,zero science."
     }
   }
 }
