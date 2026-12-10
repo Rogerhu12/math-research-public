@@ -127,3 +127,5 @@
 - [整窗纯相振荡的指数代价与有限变化](results/R940-a-pure-phase-oscillation-on-a-whole-material-window-costs-exponentially-even-with-three-metric-inputs.md)：允许三分量共度量扰动仍需指数代价；有限幅另付材导平方与实误。
 
 - [全相位真非线性控制](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)：负带口有限多点的完整位置、标架、自由曲率任意有限横喷可各自给定邻近光滑相位函数；唯一共用的度量扰动仅在内部，三侧真接。
+
+- [五档实际两峰物步与独立仿射、奇法支持试验](results/R940-the-two-peak-physical-period-change-and-the-positive-affine-odd-support-trials-leave-their-respective-torus-worlds-unchanged.md)。两个原生分别保留各自父体，已价期、固定靶全谱与工件齐全。[两端同动的两签四元数有限锥](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)。

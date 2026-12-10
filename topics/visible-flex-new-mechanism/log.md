@@ -278,3 +278,7 @@ ef34bd8b共法向变换的实际材料切导、法导及400量级时段的全谱
 
 ### 2026-12-10 09:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全相非线性
 负带内接真实度量，用实际特征足与换支增阶在同一邻域求出光滑右逆；全相有限点位姿与自由曲率喷实现，余补域。
+
+### 2026-12-10 09:42 UTC / Cap　两个原生真实物步
+
+[48507681644及48508192714](results/R940-the-two-peak-physical-period-change-and-the-positive-affine-odd-support-trials-leave-their-respective-torus-worlds-unchanged.md)各以同一完整固定靶复价，两处原父均保留。新两签四元数锥与可释放真实初面的奇法支持同推，独立全域几何随实际选中物重价。
