@@ -1,0 +1,214 @@
+# R940: the full angular mean has an exact second-jet polar height test and a C² rotational completion
+
+## Status and scope
+
+This is a local theorem about the actual angular mean of one C² Cartesian immersion. It proves the missing regularity implication at a pole when a definite second-jet scalar is positive. It does not prove positivity on an entire annulus, a whole reference reach bound, a common-metric movie, or the required macroscopic motion. The theorem was independently checked by the root and cap-metric branches during the shared connector backoff.
+
+The relevant actual construction and immutable input identities are in [the complete material-disk and mean-reference record](../notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md). Its sampled height-root ratio is not promoted to a directed coefficient enclosure here.
+
+## Statement
+
+Let \(X\) be a C² immersion on a Cartesian neighborhood of the origin and write
+\[
+ X(t,u)=X(t\cos u,t\sin u),\qquad P=X(0).
+\]
+Angular brackets denote normalized integration over \(0\leq u<2\pi\). The Cartesian Taylor polynomial has the form
+\[
+ X(t,u)=P+tA(u)+\tfrac12t^2B(u)+o(t^2),
+ \qquad
+ B(u)=B_0+B_c\cos(2u)+B_s\sin(2u).
+\]
+Here \(A\) has only first harmonics. Equivalently, with Cartesian second derivatives at the origin,
+\[
+ B_0=(X_{xx}+X_{yy})/2,\quad B_c=(X_{xx}-X_{yy})/2,\quad B_s=X_{xy}.
+\]
+Here and below these are ambient vectors. Put
+\[
+ a_0=\langle |A|^2\rangle>0,\qquad
+ c_* = |B_0|^2-|B_c|^2-|B_s|^2.
+\]
+Define the complete angular mean coefficients
+\[
+ E=\langle |X_t|^2\rangle,\quad
+ F=\langle X_t,X_u\rangle,\quad
+ G=\langle |X_u|^2\rangle,
+\]
+and, for \(t>0\),
+\[
+ R=\sqrt G,\qquad
+ Q=E-\frac{F^2}{G}-\frac{G_t^2}{4G}.
+\]
+Then
+\[
+ \frac{Q(t)}{t^2}\longrightarrow c_*,
+ \qquad
+ \frac{Q_t(t)}{t}\longrightarrow 2c_*,
+ \qquad
+ R_t\longrightarrow\sqrt{a_0},\quad R_{tt}\longrightarrow0.
+\]
+The derivatives on the punctured disk are classical; the identities below obtain them from second position derivatives only. The scalar also has the particularly simple Cartesian expression
+\[
+ c_* = X_{xx}\cdot X_{yy}-|X_{xy}|^2.
+\]
+
+If \(c_*>0\), then \(Q>0\) on a sufficiently small fixed punctured disk. The exact integrals
+\[
+ Z_t=-\sqrt Q,\qquad \alpha_t=F/G
+\]
+give a C² immersion across the pole:
+\[
+ Y(t,u)=\bigl(R(t)\cos(u+\alpha(t)),\
+                 R(t)\sin(u+\alpha(t)),\
+                 Z(t)\bigr).
+\]
+Its first fundamental form on the punctured chart is exactly
+\(E\,dt^2+2F\,dt\,du+G\,du^2\). In radius coordinates, its height satisfies
+\[
+ Z_{RR}(0)=-\frac{\sqrt{c_*}}{a_0}.
+\]
+In particular the two principal curvatures at the pole agree, with this signed value for the upward graph convention.
+
+If \(c_*<0\), this particular mean metric has no real rotational height root on any sufficiently small punctured disk. The case \(c_*=0\) is not decided by the second jet.
+
+## Proof using only C² data
+
+Use the real Hilbert inner product \(\langle V,W\rangle\), with its angular average, and set
+\[
+ U=(X-P)/t,\qquad
+ \mathcal E(V,W)=\langle V,W\rangle-\langle V_u,W_u\rangle .
+\]
+Let
+\[
+ a=\langle |U_u|^2\rangle,\qquad
+ b_1=\langle U_u,U_{ut}\rangle,\qquad
+ b_2=\langle U_t,U_u\rangle .
+\]
+For every periodic \(W\) for which the expressions make sense,
+\[
+ \mathcal E(A,W)=0
+\]
+because \(A_{uu}=-A\). Direct substitution of \(X=P+tU\), together with
+\(\langle U,U_u\rangle=0\), yields the exact identity
+\[
+ Q=\mathcal E(U,U)+2t\mathcal E(U,U_t)+t^2 L,\qquad
+ L=\langle |U_t|^2\rangle-\frac{b_1^2+b_2^2}{a}.
+\]
+No asymptotic third derivative has been used.
+
+The Cartesian C² Taylor theorem gives, uniformly in the angle,
+\[
+ U=A+\tfrac12tB+o(t)\quad\hbox{with two angular derivatives},\qquad
+ U_t=\tfrac12B+o(1)\quad\hbox{with one angular derivative}.
+\]
+Also
+\[
+ tU_{tt}=X_{tt}-2U_t\longrightarrow0.
+\]
+The first-harmonic versus zeroth-and-second-harmonic orthogonality gives
+\(b_1,b_2\to0\) and \(a\to a_0\). Therefore
+\[
+ \frac{Q}{t^2}\longrightarrow
+ \tfrac34\mathcal E(B,B)+\tfrac14\langle |B|^2\rangle
+ =\langle |B|^2\rangle-\tfrac34\langle |B_u|^2\rangle
+ =c_*.
+\]
+
+The derivative limit follows from the same identity. Integration by parts gives
+\[
+ \mathcal E(U,U_{tt})=\langle U+U_{uu},U_{tt}\rangle=o(1)
+\]
+since \(U+U_{uu}=O(t)\) and \(tU_{tt}\to0\). In addition,
+\[
+ (b_1)_t=\langle |U_{ut}|^2\rangle-\langle U_{uu},U_{tt}\rangle,
+ \qquad
+ (b_2)_t=\langle U_{tt},U_u\rangle+\langle U_t,U_{ut}\rangle.
+\]
+Consequently \(t(b_1)_t,t(b_2)_t\to0\), and \(tL_t\to0\). Differentiating the exact expression for \(Q\) now gives
+\[
+ Q_t=4\mathcal E(U,U_t)+2t\mathcal E(U_t,U_t)
+       +2t\mathcal E(U,U_{tt})+2tL+t^2L_t,
+\]
+so \(Q_t/t\to2c_*\).
+
+For merely C² \(X\), the integration-by-parts derivative identities can first be verified after Cartesian smoothing on any compact punctured annulus. All expressions on their displayed right sides converge continuously under C² approximation. Their distributional identities therefore pass to classical derivatives with those continuous right sides. This justifies the preceding differentiation without assuming a third position derivative.
+
+Since \(a_t=2b_1\),
+\[
+ R=t\sqrt a,\quad
+ R_t=\sqrt a+\frac{tb_1}{\sqrt a},\quad
+ R_{tt}=\frac{2b_1+t(b_1)_t}{\sqrt a}
+              -\frac{tb_1^2}{a^{3/2}}.
+\]
+This proves \(R_t\to\sqrt{a_0}\), \(R_{tt}\to0\), and
+\((R_t-R/t)/t=b_1/\sqrt a\to0\).
+
+If \(c_*>0\), the already proved limits imply
+\[
+ Z_t/t\to-\sqrt{c_*},\qquad
+ Z_{tt}=-Q_t/(2\sqrt Q)\to-\sqrt{c_*}.
+\]
+The inverse radius coordinate is valid near the pole because \(R_t>0\). Thus
+\[
+ Z_R/R\to-\sqrt{c_*}/a_0,\qquad
+ Z_{RR}=(Z_{tt}R_t-Z_tR_{tt})/R_t^3
+       \to-\sqrt{c_*}/a_0.
+\]
+These are exactly the radial graph conditions giving a continuous Cartesian Hessian at the pole.
+
+Finally \(F=t^2b_2\) and \(G=t^2a\), hence
+\[
+ \alpha_t=b_2/a\to0,\qquad t\alpha_{tt}\to0.
+\]
+Together with the two displayed radius limits, these show that
+\((R/t)\operatorname{Rot}(\alpha(t))(x,y)\) is C² in the original Cartesian disk, with zero horizontal second derivative at the origin. The graph argument for \(Z\) therefore proves the C² assertion for the full original-material parametrization, including its twist. Its metric identity follows by direct differentiation.
+
+
+## A useful symmetry corollary
+
+Suppose the actual immersion has the exact half-turn symmetry
+\[
+ X_h(-x,-y)=-X_h(x,y),\qquad X_z(-x,-y)=X_z(x,y)
+\]
+after centering the horizontal pole. Then the horizontal Hessian and
+vertical first derivative vanish at the origin. All three Hessian
+vectors are normal there, so the Gauss equation gives
+\[
+ c_* = K(0)\det(g(0)).
+\]
+Therefore strictly positive actual polar Gauss curvature proves the
+positive-height test for this symmetric chart. This corollary still
+requires the actual symmetry and curvature hypotheses; a curvature
+bound for a different physical surface is not transferable.
+
+## Fixed height changes and actual material maps
+
+For a fixed C¹ multiplier \(h(t)\) with \(h(0)>0\), replacing \(Z_t\) by
+\(-h(t)\sqrt Q\) retains a C² pole and changes the signed polar curvature to
+\[
+ -h(0)\sqrt{c_*}/a_0.
+\]
+The resulting fixed reference coefficient is
+\[
+ E_{\rm new}=R_t^2+h^2Q+F^2/G,
+\]
+with \(F,G\) unchanged. The already declared quintic height compressions satisfy these hypotheses. This is a choice of a new construction metric and does not identify it with a previously frozen metric.
+
+A material map whose Cartesian two-jet at the pole is the identity leaves
+\(A,B_0,B_c,B_s\) unchanged. In particular the three already certified
+\(O(r^5)\) Cartesian material displacements in the actual 82e97f10 chain
+do not change this polar test. Their actual coefficient \(c_*\) still has
+to be evaluated and enclosed from the literal 2e7b42d1 two-jet before
+using this theorem as its numerical pole certificate.
+
+The lemma also applies when the radial coordinate is \(\sin t\), as in
+the actual cap: the change \(\sin t=t+O(t^3)\) has the identity first and
+second Cartesian radial jets and does not alter \(A\) or \(B\).
+
+## Remaining obligations
+
+For the actual new reference, this theorem reduces the pole obligation
+to a finite second-jet scalar enclosure. Positivity of \(Q\) away from
+the pole, the exact full meridian integration, continuous diameter and
+normal-pair bounds, the rest of the closed initial surface, and the
+same fixed metric for the entire motion remain separate obligations.
+

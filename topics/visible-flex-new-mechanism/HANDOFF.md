@@ -11,7 +11,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 无电脑/attach，依根§8小文本connector＋native；App#80末拒以04:35:50保守计，全组停≥12min；根04:48独读成功，本提交实写核恢复。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15第三清理 **48463467688/24e55a1d** 逐live核源/run/ZIP后实pull--rebase删64可复产报告，实题树198974864B；全部此前清理与普通历史可追清单。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
 
-[本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。结果索引在results/archive-20261209-index/INDEX.md。
+[本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。当前[结果索引](results.md)保最近结论，完整旧索引链接仍保留。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -25,7 +25,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [三正材图与全盘能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：旧12+18+13步真末 **82e97f10/art16362532317**，同2e7像、密独Gram.209640924，各层Lip<.8；旧43步不重。**48467948013/art16365061617** 全盘三网能对flat至[.9567501,1.0453324]、1180形导差分6.40e−10，非连续障碍。新 **39149a16/48472695926** 联立同2e7背景/三图的全材谱＋全能和真实接触，首次48472695926仅恢复语法失败、零科学；已去重复条件，同39149源/输入唯一重启。
 
-实均H两密径2.913798/2.912310仍未获D0预算。**fb2108c7/48471902258** 修初511角Gtt门失败，先真实二喷核/角精化后价固定压高参照。完整旋转面reach等于完整正负径截线reach，连续证待付；完整同g全时仍欠。
+实均H两密径2.913798/2.912310仍未获D0预算。**fb2108c7/48471902258** 修初511角Gtt门失败，先真实二喷核/角精化后价固定压高参照。完整旋转面reach等于完整正负径截线reach。[真极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)已证Q/t²→Xxx·Xyy−|Xxy|²及Q′/t；正值给原坐标C²极点。实际2e7系数/整径连续管和完整同g全时仍欠。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

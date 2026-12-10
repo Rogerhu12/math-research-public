@@ -46,3 +46,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - The one duplicated condition is removed, while source39149a16, all actual member hashes, full nonlinear gates and target settings remain fixed.
 
 - 04:53 UTC. All five complete material disks miss every initial diametral foot (48474922110, 6,244 leaves, zero open). Every independent library choice retains the exact initial diameter. The ruled-fields continuation 48475212099 reads its original five saved trials and prices only missing geometry and centered endpoint motions.
+
+## C²角均值的极点二阶判据
+- 同一实际二喷给c*=Xxx·Xyy−|Xxy|²、Q/t²→c*及Q′/t→2c*，正值保证原材料Cartesian坐标的C²旋转极点。
+- 完整F交项、固定压高与O(r⁵)材图均显式处理；只用C²，根/D独验。实际2e7系数和全径管继续核，不报完整闭族。
