@@ -18,4 +18,17 @@
 
 原生实际 git pull --rebase 已于 2026-12-10T03:34:01.398295+00:00 完成；已读 origin/main=bbd8c6f33b162e4cf7e5506639d0bd25c8f2091d，根与本课题 README blob 核对无变。
 
-非快进后已实际 rebase；已读 origin/main=1922f7e50a2889cbfa51d0ddb7a4b1f1addd6b13，时间 2026-12-10T03:34:16.700146+00:00，两 README 无变。
+
+## 本次完成：actual_good_frobenius_detects_a_specific_relative_ordinary_prime_class
+
+**R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber**（已证明）：[完整证明](results/R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber.md)。原满Nns、非二次自身p、ν≥2且全部真极阶被p²整除时，任实际良约化或局部二扭后良约化ℓ，令A为原标记Frobenius、t=min{u:A^u=±I}、Q=ℓ^t。若4(Q−1)<p(p²−1)，原p全裂普通类商中(g−1)[w]=0迫真实几何Aut α[p]=±gA^{-i}且ℓ^i=1。反之检验失败检测同一具体相对素理想类[g w]−[w]的非零二维ordinary商，无须全部类群消失。任意Lucas位数的二次关系恢复Segre积；Weil pairing消除signed标签的标量歧义。A scalar或ℓ在原K惰时必须有相符j=1728/0约化；7与p=2801给纸面小素实例。旧整J下三类与四型L(i)分支不重计；未证明每个剩余原曲线都存在满足大小和类条件的良素。 另仅凭(p,K,ℓ)的split-CM/惰K算术见证即可强制二扭好及该类非零；p=2801时7惰已足，不需额外好约化前件。
+
+根全文独立核验并经辅助代理独立复核：原working-disk严格p次幂、全部真Tate四元组估值、任意Lucas分块与半位桥、唯一开集分量、真实几何自同构及全局符号、C_S Artin等变和cyclotomic twist。p=2801仅纸面整除证明，未运行数学程序。基础±1版本与一般推广合为一条结论，保留精确旧覆盖与未付量词。
+
+本次实际同步：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T03:37:13.195475+00:00 完成；已读 origin/main=fd5145deb4d82a6404d77eaf55fa75a17984802e，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=8b5dcf6eb511234c91a73c47f0ea6786d6246bd2，时间 2026-12-10T03:38:41.639254+00:00，两 README 无变。
