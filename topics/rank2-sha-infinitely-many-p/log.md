@@ -323,3 +323,5 @@
 2026-12-10 11:04:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Exact radii of all projected ordinary Euler primitives。I^j 真平tame投影越过第h圈当且仅当每个模p^h单位类的前j个对数矩全零。首次积分在每个非平p挠点精确为−p log(1+p)A_p/(p−1)²；二次半径停在首圈等价整个通常主部有限。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589补证：One genuine three term CM reference。在原系数域保原目标和一导，单一真三项CM参考加原参考已可消外素并达到native整盘分配界。仍非原单矩阵上界。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:04:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1588补证：Prescribed traces from actual rank-one Heegner lines。实际反射固定轨道给预设原有理点的精确迹。研究p处两个非分歧次数不同时有真局部二次非零，反向Gram秩精确；仍须接原Kato系数。完整源稿已逐字收录正式证明。

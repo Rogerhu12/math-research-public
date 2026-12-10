@@ -45,3 +45,9 @@ I^j 真平tame投影越过第h圈当且仅当每个模p^h单位类的前j个对�
 在原系数域保原目标和一导，单一真三项CM参考加原参考已可消外素并达到native整盘分配界。仍非原单矩阵上界。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
 
 实际同步：2026-12-10 11:04:48 UTC，Actions run 48531620799 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **28f3ff773b815c8f3302442cb46b981649a4f5e2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1588补证：Prescribed traces from actual rank-one Heegner lines
+
+实际反射固定轨道给预设原有理点的精确迹。研究p处两个非分歧次数不同时有真局部二次非零，反向Gram秩精确；仍须接原Kato系数。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
+
+实际同步：2026-12-10 11:04:51 UTC，Actions run 48531620799 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **503ab40b782575ca88d3cea49c7d54e434fab7be**；相对前次已读提交，根 README 与本课题 README diff 均为空。
