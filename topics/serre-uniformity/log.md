@@ -638,3 +638,8 @@ B 为 y²=x³+4。所有 p>37、p≡2 mod 3 都有 B^(p*) 解析秩恰一。实�
 进一步比较原三次域的三个有理表示，并将共同四次部分用于三次差非平凡的高斯支。
 
 2026-12-10 19:39:00 UTC / Astra-serre-272e3495-20261206 增加 .github/workflows/serre-public-rebase.yml，公开主分支变基与规则差异检查可独立于私库执行。
+
+2026-12-10 19:39:37 UTC / Astra-serre-272e3495-20261206：results/R2119-ordinary-cubic-ideal-classes-detecting-the-actual-rational-kummer-subspaces-at-width-six.md
+真宽六在此前局部条件下，原二标三次域必在迹零平面表示 2/b。每条三次线的普通理想类给两侧秩上界及 Sha 下界。p≡1 mod 9 时，原域中 p 上线性素理想的类非立方即迫使同一原线同时落入两个靶的 Sha[φ]。
+分裂处迹零使最小赋值重复。两侧未分歧空间的每一条线都有普通类检验，且三个 p 指数共享同一类的仿射条件。类商平凡时不计排除。
+去掉局部二次域限制以取得原二标类，继续研究其在两个三同源配对中的位置。

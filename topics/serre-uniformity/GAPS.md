@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-ordinary-cubic-ideal-classes-detecting-the-actual-rational-kummer-subspaces-at-width-six**（已证明）：[完整证明](results/R2119-ordinary-cubic-ideal-classes-detecting-the-actual-rational-kummer-subspaces-at-width-six.md)。真宽六在此前局部条件下，原二标三次域必在迹零平面表示 2/b。每条三次线的普通理想类给两侧秩上界及 Sha 下界。p≡1 mod 9 时，原域中 p 上线性素理想的类非立方即迫使同一原线同时落入两个靶的 Sha[φ]。
+
+分裂处迹零使最小赋值重复。两侧未分歧空间的每一条线都有普通类检验，且三个 p 指数共享同一类的仿射条件。类商平凡时不计排除。
+
 **R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer**（已证明）：[完整证明](results/R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer.md)。旧有共同高斯三标题第 1 项与小三循环素定理的显式推论。U=1 时全 P≤64D、同组 m≤16√D。共同二扭族及渐近幂次此前已证，不计新增覆盖。
 
 原二标迹为奇，固定高斯伴侣迹为偶。各组至多相差一个负号，因此有效常数直接来自同一个三循环素。
