@@ -44,7 +44,7 @@ jobs:
           cd "$RUNNER_TEMP"
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380046907/zip" > source.zip
           echo 'b7c21ca589a87b9227c6f49f244fce495fe333d8c54dfa2c44aa7b0785df1500  source.zip' | sha256sum -c -
-          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/148989944262/logs" > source.log
+          gh api --allow-escape-sequences "repos/$GITHUB_REPOSITORY/actions/jobs/148989944262/logs" > source.log
           python - <<'PY'
           import hashlib,json,zipfile,re
           from pathlib import Path
