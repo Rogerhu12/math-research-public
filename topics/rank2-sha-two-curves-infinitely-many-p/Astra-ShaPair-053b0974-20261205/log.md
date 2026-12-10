@@ -418,3 +418,6 @@ All local degree-p lines read one quadratic polynomial of three Honda coefficien
 
 ### R366 — 任一 Honda 系数非零即原 Ш[p]=0
 The two-variable elliptic-unit component is in the (s−1)-st power of the maximal ideal times the local units, for s the usual residual dimension. Nonzero residual Sha forces all three Honda coefficients to vanish separately.
+
+### R367 — 原 Honda 系数三角形与通常 Selmer 维数
+Through row p−1 all nonlinear corrections descend in the triangle, so first nonzero row h bounds usual Selmer dimension by h and gives at least p+2−h nonzero line readings.

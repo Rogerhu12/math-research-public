@@ -127,3 +127,6 @@ The single coefficient at degree 2p²+p−2 may still vanish at every large prim
 
 ### R366: 任一 Honda 系数非零即原 Ш[p]=0
 须证明无穷多个不同素数至少一个原系数非零；仅知道所有野线共用三项也还不够。 [R366](results/R57-three-hundred-sixty-sixth-supplement-nonzero-residual-sha-forces-simultaneous-vanishing-of-all-three-honda-coefficients.md).
+
+### R367: 原 Honda 系数三角形与通常 Selmer 维数
+The number of detecting lines at a fixed prime does not ensure any prime has its first nonzero row by row three. [R367](results/R57-three-hundred-sixty-seventh-supplement-an-entire-triangle-of-original-honda-coefficients-bounded-by-residual-selmer-dimension.md).

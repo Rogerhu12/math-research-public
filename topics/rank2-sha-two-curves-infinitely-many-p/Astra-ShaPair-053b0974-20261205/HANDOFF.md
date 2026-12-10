@@ -15,6 +15,10 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-sixty-sixth-supplement-nonzero-residual-sha-forces-simultaneous-vanishing-of-all-three-honda-coefficients.md)：Rubin 整两变量主猜想与长一表示给实际椭圆单位 ∈𝔪^{s−1}U，s=dim Sel_p；原 Ш[p]≠0 迫所有野线同时为零，于是 C₃=C_{p+2}=C_{2p+1}=0，去掉高度单位条件。
 
+## R367：原 Honda 系数三角形与通常 Selmer 维数
+
+[全证](results/R57-three-hundred-sixty-seventh-supplement-an-entire-triangle-of-original-honda-coefficients-bounded-by-residual-selmer-dimension.md)：设 r 为松群最少生成数，s=dim Sel_p≤r。i+j≤min(r−2,p−2) 时 C_{1+i+pj}=0；首非零行 h 有至少 p+2−h 条野线读出，s≤h。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -23,7 +27,7 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - native_public_read_commit: bca94628e565c4b23ae3327292ea816077ea929c
 - native_public_pull_observed_utc: 2026-12-10 11:48:54 UTC
-- api_public_read_commit: 686bd9b3734347956686a29850d1d28f92bce800
-- api_public_read_observed_utc: 2026-12-10 11:59:51 UTC (not a literal pull)
+- api_public_read_commit: 1c102ff57750ea95e731526b3b20a13276bf1a74
+- api_public_read_observed_utc: 2026-12-10 12:07:07 UTC (not a literal pull)
 
 历次同步按[回执](notes/native-recovery79-and-current-read-points-20261209.md)与上期完整交接；私有读点仅记本地。继续双库小时pull、双规则核、每项即推、nFF即重基、#85 协同。
