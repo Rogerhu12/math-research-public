@@ -277,3 +277,5 @@
 2026-12-10 09:55:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：A fixed common denominator for simultaneous depth coverage。全实Weil迹以共同二幂分母覆盖任意有限组研究素数的全部指定深筒，每一共轭保局部范一要求。主单位窄化另有范数下界；未消原stride成本。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:55:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：A primitive auxiliary derivative of the actual W system。有限Teich影子与Ohshita理想产生原W系统本原导数，层数由opposite剩余类群给出。全指定严格类可在辅助处同时为零；不需底η本原。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:55:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：Detecting the full cohomology group by the two actual Robert derivatives。用原两个真导数得到p^d倍全H¹(G_S,T_a)对偶，含usual Sha商对偶的p^d倍。真实分离行数尚依未知维数；没有由满射推出秩界。完整源稿已逐字收录正式证明。

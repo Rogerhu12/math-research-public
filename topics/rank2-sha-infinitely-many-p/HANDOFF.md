@@ -51,3 +51,9 @@
 有限Teich影子与Ohshita理想产生原W系统本原导数，层数由opposite剩余类群给出。全指定严格类可在辅助处同时为零；不需底η本原。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 实际同步：2026-12-10 09:55:36 UTC，Actions run 48519560970 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dc51ea8f40f215f9cd4777a47ca574ae5caf27d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1583补证：Detecting the full cohomology group by the two actual Robert derivatives
+
+用原两个真导数得到p^d倍全H¹(G_S,T_a)对偶，含usual Sha商对偶的p^d倍。真实分离行数尚依未知维数；没有由满射推出秩界。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
+
+实际同步：2026-12-10 09:55:39 UTC，Actions run 48519560970 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **52c5118caeda325b2105d38e3446caaa1801668e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
