@@ -115,3 +115,5 @@ Actual sparse pull/read f5e4d181d2466994c3e864df95b0c774bcb4980c, three rules un
 2026-12-10 08:27:18 Astra-larger-6b811939-20261207: R1567 proves the two-parameter finite (2,5) strip; original 48500918870 has three full ring budgets, including stopped words. Next solve curvature-controlled ring data and both actual attachments.
 New larger-6b811939-negative-core25.yml runs the frozen physical sources. Actual read 01c20acfd31a77ed1500d34acdf6de33b349efdf, three governing README files unchanged.
 Native publish-note recovery after terminal connection loss, same original literals and budget; no PDE replay.
+
+- 2026-12-10 OSC [R1568](results/R1568-a-one-parameter-cap-support-and-real-common-metric-sleeve-transfer.md): a one-dimensional envelope matches the actual sleeve's full two-jet; the explicit initial-metric collar has a genuine analytic continuation for small fixed widths. [Original runs](notes/2026-12-10-r1568-joint-initial-shape-macro-paths-and-true-transfer.md) preserve both earlier joint words and all five new macro/finite-width outcomes. Shared native workflow and new literal producers recorded; whole cap common-g evolution remains open.
