@@ -203,3 +203,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [投影失速处继续解两张联合盘](results/R634-continuation-of-the-joint-disks-through-projection-loss.md)联合延拓可能改变投影方向，尚须两张真实正盘。
 
 [远离退化处的一小段调整同时修复全部投影失速](results/R634-removing-all-projection-losses-from-one-disjoint-arc.md)改变了目标法向圈，真实环带还须相容。
+
+[真实六次横穿强制两极三次项非零](results/R634-six-boundary-signs-control-the-pole-on-the-normal-domain-branches.md)下界尚非数值控制，须作用到边界失速及整圈对应。

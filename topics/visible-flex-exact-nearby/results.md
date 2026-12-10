@@ -277,3 +277,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 投影失速处继续解两张联合盘](results/R634-continuation-of-the-joint-disks-through-projection-loss.md)，固定乘积边界的奇 Dirichlet 线性化在失速处仍一致椭圆可逆，允许小幅等面积目标变化。
 
 - **已证明** [R634 远离退化处的一小段调整同时修复全部投影失速](results/R634-removing-all-projection-losses-from-one-disjoint-arc.md)，固定物质度量，仅在一条任意短好弧及对称处改变法向边界，可使两投影都恢复为微分同胚。
+
+- **已证明** [R634 真实六次横穿强制两极三次项非零](results/R634-six-boundary-signs-control-the-pole-on-the-normal-domain-branches.md)，任一正参数的正则盘及联合极限均有非零极点一阶形张量，参数远离零时有共同严格下界。
