@@ -60,12 +60,18 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-tenth-supplement-all-matched-prime-powers-and-large-quotients-on-thin-progressions.md)：在 R395 稀疏列上，有 $J^{1-o(1)}$ 项的约分分母超过 R398 所有匹配素数按原阶强迫的整除量再乘 $\exp(c\sqrt{Y}/\log Y)$，$Y\asymp\log(t_1)$。反向的实比亦有同样多大值。
 
+## R411：固定椭圆极点和所有普通素数的整测度
+
+[全证](results/R57-four-hundred-eleventh-supplement-one-elliptic-pole-and-simultaneous-fourth-power-moments.md)：固定 $-y/x$ 的正规 Laurent 导数恰提取全体匹配分裂素数。若 G1 失败，两行乘其平方后同时是所有大分裂处的四次幂整测度矩（含全部欧拉修正）。原整数根非零 Hankel 主行列式的主项恰为 $2H^2\log H$。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：寻找不可被单个分母增长吸收的联合整除量，转向多点共同消元。
+终端中断后暂用小文本同步，issue 写入限流中。
 
-最近读点：779e2b9aaf305b0a07a93d835a2f7a3266371da8
+下一步：用固定高斯格的整值多项式基理想同时处理惰性与分裂素数。
+
+最近读点：de12d131d1ccab7354eff3c3f3a0aeed9e404b8a
