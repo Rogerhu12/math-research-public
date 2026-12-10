@@ -440,3 +440,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[跨三层同解](notes/2026-12-10-simultaneous-physical-correction-of-all-held-waist-layers-and-a-nonaxial-support-test.md)：32+38步后独立谱.102409、焦1.02952、加权流>.08081，焦峰迁到近腰；尺寸及整域g仍欠。
 
 - A：[4.24真口严格排除](results/R940-the-horizontal-rotation-over-the-entire-424-parabolic-rim-by-a-local-pair-of-weighted-characteristic-derivatives.md)：全半口ω_y>−.000760，与正径帽必需<−.0025矛盾；只排原镜映精确窗。
+
+- A：[八镜轨精确三维位移](results/R940-one-octant-orbit-certifies-the-entire-three-coordinate-quarter-displacement-for-both-rigid-components.md)：同号标组三坐标合价，两个刚体分支都有下界，支持释放固定轴差。
