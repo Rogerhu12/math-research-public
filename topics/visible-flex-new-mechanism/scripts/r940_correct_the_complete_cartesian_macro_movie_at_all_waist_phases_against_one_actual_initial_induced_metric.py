@@ -155,7 +155,14 @@ def direction(tables,c,base,radius):
     return prob.x[:n].reshape(c.shape) if prob.success else None
 
 def main(root,aux,out):
-    out.mkdir(exist_ok=True);W=ReconstructedWorld(root,aux);rim=MarkedWaist(W)
+    out.mkdir(exist_ok=True);W=ReconstructedWorld(root,aux)
+    amended=list(aux.rglob('changed-true-terminal-waist-on-the-same-114-initial-sphere.json'))
+    if amended:
+        from r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks import ChangedWaist
+        if len(amended)!=1:raise ValueError('ambiguous final waist')
+        chosen=json.loads(amended[0].read_text())['selected'];rim=ChangedWaist(W,chosen['params'])
+    else:
+        chosen=None;rim=MarkedWaist(W)
     F=Fields(W,rim,14,21,.29,np.linspace(0,1,9))
     H=Fields(W,rim,22,33,.47,np.linspace(0,1,17))
     c=np.zeros((3,len(F.idx),3));initial=H.prices(c,True);base=totals(initial);cur=base;hist=[]
@@ -165,7 +172,7 @@ def main(root,aux,out):
     d=np.linalg.norm(X[:,None]-X[None,:],axis=2);d0=np.linalg.norm(A[:,None]-A[None,:],axis=2)
     bounds=[float(abs(d-d0).max()/2),float((d.max()-2.06212707232)/2)]
     history=dict(source_phase=W.q,endpoint_waist_two_jets=rim.endpoint_jet_error,terminal_mark_bounds=bounds,waist_convexity_inputs=rim.convex_data,
-                 closed_initial_phase=initial[0],all_reference=initial,iterations=hist,source_scalar_frame=W.loaded)
+                 closed_initial_phase=initial[0],all_reference=initial,iterations=hist,source_scalar_frame=W.loaded,changed_terminal=chosen)
     file=out/'all-remaining-macro-times-with-the-actual-common-initial-metric.json'
     history['independent_two_signed_focal_and_metric_derivatives']=derivative_check(F)
     file.write_text(json.dumps(history));print('TRUE FULL MACRO REFERENCE AND EVERY HELD PHASE',W.q,bounds,base,flush=True)

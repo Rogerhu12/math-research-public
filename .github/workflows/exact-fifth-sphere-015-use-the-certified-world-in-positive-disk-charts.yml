@@ -1,4 +1,4 @@
-name: Compare all terminal waist turning angles and shared interior normals with the fixed initial sphere
+name: Certify the saved off-axis pair and change the terminal support of the complete fifth sphere
 on:
   push:
     paths:
@@ -18,6 +18,9 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_embedded_cartesian_macro_movie_from_the_attained_convex_waist_and_the_true_final_marked_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_compare_every_waist_marked_terminal_turning_distance_with_short_chord_paths_on_the_same_actual_initial_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_one_periodic_cartesian_cap_from_the_squared_radius_frame_and_exchange_all_new_physical_curvature_feet.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_single_squared_radius_of_the_fixed_sphere_with_true_signed_focal_cones_and_the_finite_gauss_polynomial.py
@@ -213,15 +216,30 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16386496985/zip" > signed-parallel.zip
           echo "2616c072a24aa1225eadf43cc5df2d36ef38f55033fbfbcf2f9488a01c4c7bab  signed-parallel.zip" | sha256sum --check
           python -m zipfile -e signed-parallel.zip auxiliary
-      - name: Solve all fixed-initial shortest chord paths and retain every terminal support direction
+      - name: Restore verified marked-graph input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16400566065/zip" > marked-graph.zip
+          echo "dbb3419c1e4cb35a394e276b19283529c03b4a3571ccaf8d4df64017f43ceed3  marked-graph.zip" | sha256sum --check
+          python -m zipfile -e marked-graph.zip auxiliary
+      - name: Certify every edge of the saved path on the original 114 world
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_compare_every_waist_marked_terminal_turning_distance_with_short_chord_paths_on_the_same_actual_initial_sphere.py
-          python r940_compare_every_waist_marked_terminal_turning_distance_with_short_chord_paths_on_the_same_actual_initial_sphere.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap.py
+          python r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Keep the actual initial metric and reprice every mark on changed complete convex waists
+        if: ${{ !cancelled() }}
+        run: |
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          python -m py_compile r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks.py
+          python r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: terminal-waist-angle-and-initial-short-chord-distance-test-${{ github.run_id }}
+          name: directed-original-mark-path-and-new-terminal-support-${{ github.run_id }}
           path: responses/
           retention-days: 30
