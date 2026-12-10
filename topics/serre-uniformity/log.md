@@ -491,3 +491,8 @@ p=3n+2 时，原正号小支撑点若 p|J，则半段和 Σ_{j=0}^n binom(n+j,j)
 实际 K=k₂=M、整 J，无须同二挠：在三处定出同一个全局辛乘子。按 Δ=−3s²、[s]=1 或 −3 定序 U、V。R_{Jb} 中来自 U 的素数全裂于 Q(√−p)，来自 V 的全有 (q/p)=1；在 M 分裂者 4q≥p²。p≡5(12) 时 R_{J/b} 的 U 侧全为 1(4)。 即使三倍赋值，任意 q≡7(12) 整除 U 也有 4q≥p²；同向分裂素还强制 Jb/4 局部立方。
 真实 q∤6p 接触的四格分法不再要求参考与原曲线的二挠表示相同。分裂限制不将支撑的任大素数排空。
 将两侧条件合成 D=Jb/4 与 L=4ⁿp·(J/(4b))^{−n} 的相互局部立方检验，并对真实两条有理 Mordell 靶作三同源下降。
+
+2026-12-10 16:37:15 UTC / Astra-serre-272e3495-20261206：results/R2119-reciprocal-cubic-splitting-on-the-two-actual-supports-and-the-two-rational-mordell-targets.md
+原 K=k₂=M 整 J：D=Jb/4 与 L=4ⁿp·(J/(4b))^{−n} 在对侧支撑逐素为立方，n=(p+1)/3。9∣p+1 时所有反向 U 素数使 −p 成六次幂；D 非立方则两个实际靶 F=Dp^{±1} 的三同源 Selmer 同含平面 ⟨D,p⟩。
+三同源精确列给两源的完整三 Selmer 非零，未将 Selmer 元素当作独立有理点。
+消去 D 为有理立方的退化支，处理二次扭曲的反向 Cardano 条件及 Gaussian 角支撑。
