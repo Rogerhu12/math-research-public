@@ -2,34 +2,48 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1657,
-      "source": "notes/2026-12-10-a-uniform-first-logarithmic-digit-on-the-primitive-split-grids-of-the-original-elliptic-function.md",
-      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
-      "title": "A uniform first logarithmic digit on primitive grids",
-      "summary": "每个惯性研究素数在所有充分大分裂网格中，至多固定倍p平方个点不取对数首位。"
-    },
-    {
-      "number": 1657,
-      "source": "notes/2026-12-10-exact-first-digit-content-from-the-marked-root-vector-to-the-original-evaluation.md",
-      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
-      "title": "First digit from the marked root vector to the original evaluation",
-      "summary": "真实标记算子可由双傅里叶反演在原点逐点提取首位；尚缺纯旧标记回归。"
+      "number": 1655,
+      "source": "notes/2026-12-10-the-exact-first-integral-mixed-coefficient-detected-from-a-single-trace-kernel.md",
+      "result": "results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md",
+      "title": "Exact first integral mixed coefficient",
+      "summary": "指向最大有限因子的素数给第一非零混合微分的精确阶，长度二时再给局部二位的约束。"
     },
     {
       "number": 1653,
-      "source": "notes/2026-12-10-the-normalized-cyclic-primitive-of-the-original-ordinary-masses-and-its-prime-divisors.md",
+      "source": "notes/2026-12-10-archimedean-concentration-and-the-first-possible-exterior-primes-of-the-marked-ordinary-cyclic-primitive.md",
       "result": "results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md",
-      "title": "The normalized primitive and its prime divisors",
-      "summary": "真质量商为单位；两向切向同时为零时归一原像在固定缩放下整，并限制外素因子。"
+      "title": "Archimedean concentration and first exterior divisors",
+      "summary": "固定普通素数有无穷层的原标记循环原像在正比例共轭处达到大值，首次外素必须全裂于野层。"
     }
   ],
   "entries": [
     {
-      "number": 1660,
-      "source": "notes/2026-12-10-all-original-primary-lengths-from-the-actual-heegner-derivatives-in-arbitrary-residual-dimension.md",
-      "result": "results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md",
-      "title": "All original lengths from actual Heegner derivatives",
-      "summary": "任意维数下相邻奇偶导数的消失深度至少为原长度尾和；末端类模p非零即逐项取等，初始迹指数等于原p挠维数时自动满足。"
+      "number": 1661,
+      "source": "notes/2026-12-10-the-full-derivative-content-at-each-depth-and-the-normalized-length-formula.md",
+      "result": "results/R1661-full-derivative-content-and-the-normalized-length-formula.md",
+      "title": "All derivative content at each precision and the normalized length formula",
+      "summary": "无需末端非零假设，每层的真实导数赋值等于同层全系统公共量加原长度尾和再截断；除公共量后首个非零阶恰为d减一。"
+    },
+    {
+      "number": 1662,
+      "source": "notes/2026-12-10-the-primitive-layers-and-the-cyclic-integral-mordell-weil-lattice-in-deep-ring-class-fields-of-the-original-curve.md",
+      "result": "results/R1662-primitive-layers-and-the-cyclic-mordell-weil-lattice.md",
+      "title": "Primitive layers and the integral cyclic Mordell–Weil lattice",
+      "summary": "深环类塔的低阶Selmer条件保持，真迹给出各层阶与有限初等因子，在指定消失条件下满整格。"
+    },
+    {
+      "number": 1663,
+      "source": "notes/2026-12-10-the-original-division-quotient-generates-the-robert-system-with-augmentation-forty-one.md",
+      "result": "results/R1663-the-original-division-quotient-and-robert-system.md",
+      "title": "The original division quotient and the Robert system",
+      "summary": "原除法商投到固定Robert系统的增广为四十一，除指定例外为单位。"
+    },
+    {
+      "number": 1664,
+      "source": "notes/2026-12-10-a-uniformizer-from-the-actual-ordinary-cyclic-primitive-and-its-exact-auxiliary-power-residues.md",
+      "result": "results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md",
+      "title": "A uniformizer from the ordinary cyclic primitive",
+      "summary": "原循环原像给整环一致化元、全局非幂及精确辅助幂剩余。"
     }
   ]
 }
