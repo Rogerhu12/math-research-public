@@ -1,0 +1,8 @@
+{
+  "source_commit": "14617376076ef1306cce1870ae8bc5ef9f7b7ce8",
+  "retained_current_manifest": "results/runs/48547156476/extension-1-measure-H060-original-M20-M24-M28-six-rows-under-two-CPU-profiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2215,
+  "tracked_directory_before_bytes": 198713899,
+  "registry_sha256": "e577bf2126ea8e3a6c4aa8a9ce2c6240bced195fcdfa8eafc206c6f1bfa0a220"
+}
