@@ -1,0 +1,105 @@
+name: Larger bound the four joint normal centres and the remaining top corner on the short entrance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-four-centre-joint-inequalities.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RAY_ANGLE: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Outward elementary coefficient checks for the joint four-centre estimate."""
+          import os,hashlib,json
+          from fractions import Fraction as F
+          from pathlib import Path
+          from flint import ctx,arb
+          ctx.prec=160
+          checks={}
+          def chk(name,expression):
+              checks[name]=bool(expression)
+              print("STRICT",name,checks[name],flush=True)
+              assert checks[name]
+          a=arb(104)/100
+          chk("arc",a.sin()>arb(8624)/10000 and a.sin()<arb(863)/1000 and
+              1-a.cos()>arb(4935)/10000 and 1-a.cos()<arb(494)/1000 and
+              (a/2).tan()<arb(574)/1000 and a.sinh()<arb(124)/100)
+          chk("steering",a.sin()*(arb(139)/1000).tan()>arb(1198)/10000 and a**3/(3*arb.pi())<arb(1194)/10000)
+          chk("angle",(arb(810)/1000).cos()**2<arb(476)/1000 and
+              (arb(815)/1000).cos()**2>arb(470)/1000 and (arb(815)/1000).sin()<arb(729)/1000)
+          chk("far",4-arb(510)/1000/(arb(11)/10).cos()>arb(2875)/1000 and
+              4-arb(525)/1000/(arb(11)/10).cos()>arb(284)/100)
+          def q(x):return F(str(x))
+          chk("centre radius",2*q(.706)**2+2*q(.530)*(q(.184)**2+q(.172)**2)+4*q(.476)*q(.092)**2<q(1.081))
+          chk("centre height",4*q(.476)*q(.184)**2+4*(q(.729)*q(.092))**2<q(.083)
+               and 16*(q(.729)*q(.092)+q(.075))<q(2.28))
+          chk("cycle",20*q(.086)+F(5,3)*q(1.081)+5*q(.083)<4 and 5*q(2.28)<20*q(.576)+F(5,3)*q(3.76))
+          B=q(.494)
+          chk("base",(q(1.568)**2+q(.53)*B**2)*(1/q(1.99)+1/q(.91))<q(4.145))
+          c=q(.08)/q(2.30)
+          rows=[(q(.086),0,4.335),(q(.2),0,4.289),(q(.046),c,4.307),(q(.2),c,4.272),
+                (0,q(.086)/q(1.15),4.270),(0,q(.178),4.048),(q(.2),q(.178),4.064)]
+          for i,(m,n,bound) in enumerate(rows):
+              Q=min(2*m,2*m+q(2.30)*n-q(.08))
+              H=q(4.145)-q(2.85)*n-q(1.065)*m*(B-m)+q(.524)*Q*Q+((2*n+q(.729)*Q)**2+q(1.904)*(B-m)**2)/q(1.45)
+              print("ROW",i,str(H),float(H))
+              chk("v"+str(i),0<=Q and H<q(bound)<q(4.336))
+          for d,h in [(B**2,q(.247)),(2*B**2,0),(q(.4)**2,q(.294))]:
+              chk("high"+str(h),q(.530)*d+q(1.904)*h**2<q(.260))
+          chk("last",q(4.145)+q(.26)/q(1.45)<q(4.336))
+          raw=json.dumps(checks,sort_keys=True,separators=(',',':')).encode()
+          Path("bounds.json").write_bytes(raw)
+          print("DIGEST","bounds.json",len(raw),hashlib.sha256(raw).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: python-flint==0.8.0 numpy==2.2.6 scipy==1.15.3
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-four-centre-joint-inequalities-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
