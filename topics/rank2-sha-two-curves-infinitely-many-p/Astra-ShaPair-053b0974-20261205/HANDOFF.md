@@ -54,8 +54,8 @@ R296 math245c8eda6fe9864499541d3fdf123b3f13e4d021/mainfd6bcb5492042329bb3e78cec1
 - public Actions actual read: 8e8e54a12b929309fe23b2c17cf5bcc489f47142，2026-12-10 05:03:06 UTC
 - private_read_commit: 0b80ea5899aed3ac6cfc26c1b834d8fbfdd30e9f
 - private_pull_observed_utc: 2026-12-10 05:05:54 UTC
-- native_public_read_commit: 19e17d18d2b3fd4caac46950392e0057ea2818de
-- native_public_pull_observed_utc: 2026-12-10 05:07:31 UTC
+- native_public_read_commit: a1bdbcd51623478db26ee1eddbbbc65f38127bba
+- native_public_pull_observed_utc: 2026-12-10 05:11:55 UTC
 
 [Source90 actual](notes/source90-actual-sync-and-read-scope.md)：run48466934693 attempt2/job148912864509 成功，root7387B完整日志读，三 rules 同 clean。此前 private04:50:12 deadline因失败错过；新 actual不追认，next06:05:54。public 5e7f→2639 的14671B exact uncapped两cut audit已全文读，持久副本待恢复；2639→8e8及新私正文增量尚在处理，公开只记私metadata。Source89完整audit/读点沿归档。API comment secondary403退避后05:08恢复，R291更正与R296评论已成功。
 
