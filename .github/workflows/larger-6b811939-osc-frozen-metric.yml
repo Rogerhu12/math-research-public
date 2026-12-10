@@ -1,4 +1,4 @@
-name: Certify the full reach of the physical common-conformal-class broad torus
+name: Co-design both ends of the true mirror torus in one marked global metric
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,74 +12,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 0', word: conformalTubefocus0}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 1', word: conformalTubefocus1}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 2', word: conformalTubefocus2}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 3', word: conformalTubefocus3}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 4', word: conformalTubefocus4}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 5', word: conformalTubefocus5}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 6', word: conformalTubefocus6}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 7', word: conformalTubefocus7}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 8', word: conformalTubefocus8}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 9', word: conformalTubefocus9}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 10', word: conformalTubefocus10}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 11', word: conformalTubefocus11}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 12', word: conformalTubefocus12}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 13', word: conformalTubefocus13}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 14', word: conformalTubefocus14}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 15', word: conformalTubefocus15}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 16', word: conformalTubefocus16}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 17', word: conformalTubefocus17}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 18', word: conformalTubefocus18}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 19', word: conformalTubefocus19}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 20', word: conformalTubefocus20}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 21', word: conformalTubefocus21}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 22', word: conformalTubefocus22}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 23', word: conformalTubefocus23}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 24', word: conformalTubefocus24}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 25', word: conformalTubefocus25}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 26', word: conformalTubefocus26}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 27', word: conformalTubefocus27}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 28', word: conformalTubefocus28}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 29', word: conformalTubefocus29}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 30', word: conformalTubefocus30}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'focus 31', word: conformalTubefocus31}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 0', word: conformalTubecontacts0}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 1', word: conformalTubecontacts1}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 2', word: conformalTubecontacts2}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 3', word: conformalTubecontacts3}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 4', word: conformalTubecontacts4}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 5', word: conformalTubecontacts5}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 6', word: conformalTubecontacts6}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 7', word: conformalTubecontacts7}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 8', word: conformalTubecontacts8}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 9', word: conformalTubecontacts9}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 10', word: conformalTubecontacts10}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 11', word: conformalTubecontacts11}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 12', word: conformalTubecontacts12}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 13', word: conformalTubecontacts13}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 14', word: conformalTubecontacts14}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 15', word: conformalTubecontacts15}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 16', word: conformalTubecontacts16}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 17', word: conformalTubecontacts17}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 18', word: conformalTubecontacts18}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 19', word: conformalTubecontacts19}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 20', word: conformalTubecontacts20}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 21', word: conformalTubecontacts21}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 22', word: conformalTubecontacts22}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 23', word: conformalTubecontacts23}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 24', word: conformalTubecontacts24}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 25', word: conformalTubecontacts25}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 26', word: conformalTubecontacts26}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 27', word: conformalTubecontacts27}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 28', word: conformalTubecontacts28}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 29', word: conformalTubecontacts29}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 30', word: conformalTubecontacts30}
-          - {driver: quarter_screw_physical_conformal_speed_normal_tube.py, args: 'contacts 31', word: conformalTubecontacts31}
-          - {driver: quarter_screw_physical_speed_tube_screen.py, args: '0', word: conformalGeometryScreen0}
-          - {driver: quarter_screw_physical_speed_tube_screen.py, args: '1', word: conformalGeometryScreen1}
-          - {driver: quarter_screw_physical_speed_tube_screen.py, args: '2', word: conformalGeometryScreen2}
-          - {driver: quarter_screw_physical_speed_tube_screen.py, args: '3', word: conformalGeometryScreen3}
+          - {driver: quarter_screw_codesigned_weighted_mirror_material.py, args: '0', word: weightedMirrorShapes0}
+          - {driver: quarter_screw_codesigned_weighted_mirror_material.py, args: '1', word: weightedMirrorShapes1}
+          - {driver: quarter_screw_codesigned_weighted_mirror_material.py, args: '2', word: weightedMirrorShapes2}
+          - {driver: quarter_screw_codesigned_weighted_mirror_material.py, args: '3', word: weightedMirrorShapes3}
+          - {driver: quarter_screw_original_mirror_material_weight_audit.py, args: '0', word: originalCanonicalOrbitAudit0}
+          - {driver: quarter_screw_original_mirror_material_weight_audit.py, args: '1', word: originalCanonicalOrbitAudit1}
+          - {driver: quarter_screw_original_mirror_material_weight_audit.py, args: '2', word: originalCanonicalOrbitAudit2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -108,6 +47,16 @@ jobs:
             if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; fi
             echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
           done
+      - name: Check prior result titles about marked orbit weights
+        if: matrix.word == 'originalCanonicalOrbitAudit0'
+        shell: bash
+        run: |
+          python - <<'PY'
+          import subprocess,re
+          names=subprocess.check_output(['git','ls-tree','-r','--name-only','HEAD','--','topics/visible-flex-larger-amplitude/results']).decode().splitlines()
+          hits=[n for n in names if re.search(r'procrustes|weighted.*orbit|moment.*orbit|seven.*orbit|weight.*material|material.*weights',n,re.I)]
+          print('PRIOR_ORBIT_TITLES',*hits,sep='\n')
+          PY
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -124,7 +73,7 @@ jobs:
           repo=os.environ['GITHUB_WORKSPACE']
           entries=subprocess.check_output(['git','-C',repo,'ls-tree','-r','HEAD','--','topics/visible-flex-larger-amplitude/scripts']).splitlines()
           preserved={line.split(b' ',2)[2].split(b'\t',1)[0].decode() for line in entries if b' blob ' in line}
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('7a74b3cafb095daa7dd155691dc1a98cbc61267e',16032)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('0d56c3a64024cbf0e0a5397c4e262a7195b39987',7070),('38846c52d856640510bb8fb71182642222f2daa6',12949),('9d612b3f67d6f4e1288fc163367ea17875795949',17604),('78bb26132574cec3d4d4274b83acaa501b6e3f60',11016),('e67d14a42718dc69d8e12dc8ab65bbd2e2be40b0',4913)]:
               assert 0<size<100000
               if oid in preserved:
                   b=subprocess.check_output(['git','-C',repo,'cat-file','blob',oid])
@@ -137,10 +86,9 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
-          if [[ "${{ matrix.driver }}" = quarter_screw_physical_speed_tube_screen.py ]]; then python -m pip install --only-binary=:all: --disable-pip-version-check "jax[cpu]==0.5.3"; fi
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
           python -m py_compile *.py
-      - name: Enclose both principal curvatures and both full opposite-normal layers
+      - name: Evaluate both true closed shapes in their common marked harmonic coordinates
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -158,60 +106,4 @@ jobs:
           name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
-          retention-days: 30
-  collect_original_inputs:
-    if: always()
-    needs: continue_physical_movie
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 32
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /README.md
-            /topics/visible-flex-larger-amplitude/README.md
-            /topics/visible-flexible-closed-surface/README.md
-      - name: Read current project instructions and compare all three documents
-        shell: bash
-        run: |
-          set -euo pipefail
-          git pull --rebase origin main
-          date -u +'%FT%T.%NZ actual-pull'
-          git rev-parse HEAD
-          base=1ee3d943197285f5cad65c988cf64337cc1b3836
-          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
-          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
-            old=$(git rev-parse "$base:$p")
-            now=$(git rev-parse "HEAD:$p")
-            if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; fi
-            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
-          done
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Collect and verify the original source, parameter cells, results and artifact identities
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/whole-tube-index/runtime"
-          cd "$RUNNER_TEMP/whole-tube-index"
-          gh api repos/Rogerhu12/math-research-public/git/blobs/7a74b3cafb095daa7dd155691dc1a98cbc61267e > source-meta.json
-          python - <<'PY'
-          import base64,hashlib,json,pathlib
-          m=json.loads(pathlib.Path('source-meta.json').read_text());a=base64.b64decode(m['content']);assert len(a)==16032 and hashlib.sha1(b'blob '+str(len(a)).encode()+b'\0'+a).hexdigest()=='7a74b3cafb095daa7dd155691dc1a98cbc61267e'
-          pathlib.Path('collect.py').write_text(json.loads(a)['files']['quarter_screw_collect_speed_tube_returns.py'])
-          PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6
-          python collect.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: common-modulus-normal-radius-all-returns-${{ github.run_id }}
-          path: ${{ runner.temp }}/whole-tube-index/runtime/
           retention-days: 30
