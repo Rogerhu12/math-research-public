@@ -1,4 +1,4 @@
-name: Fit the complete macro cap with full physical boundary energy loads and retained between-grid curvature maxima
+name: Correct the full waist cap on registered spatial chords and the independently found physical curvature sites
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_registered_cartesian_macro_cap_with_paired_three_dimensional_chord_windows_and_local_curvature_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_evaluate_arbitrary_true_material_points_and_retain_between_grid_curvature_extrema_of_the_complete_physical_polar_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_physical_complete_waist_cap_to_its_registered_spectrum_and_the_boundary_dirichlet_pair_of_the_induced_initial_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates.py
@@ -343,15 +344,31 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16415729022/zip" > attained-free-regular-polar-cap.zip
           echo "ad44c8c6b04f727443235ff1d5744c4692b202606db0d26c0d9b5468efa3e9c8  attained-free-regular-polar-cap.zip" | sha256sum --check
           python -m zipfile -e attained-free-regular-polar-cap.zip auxiliary
-      - name: Solve all boundary traces, retain the actual native coordinates of every between-grid focal point and reprice the full induced metric
+      - name: Restore verified actual-initial-paths-and-balanced-graph input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16418566651/zip" > actual-initial-paths-and-balanced-graph.zip
+          echo "073f975bf194d50bf13c719e5aa1e5e8089f94c65eea2c096ca626e9148b932d  actual-initial-paths-and-balanced-graph.zip" | sha256sum --check
+          python -m zipfile -e actual-initial-paths-and-balanced-graph.zip auxiliary
+      - name: Restore verified attained-nine-physical-boundary-energy-corrections input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16420050171/zip" > attained-nine-physical-boundary-energy-corrections.zip
+          echo "84079672c9c51cef963b1f052c12f5c9135afca9c1cce7b9852210ef69478073  attained-nine-physical-boundary-energy-corrections.zip" | sha256sum --check
+          python -m zipfile -e attained-nine-physical-boundary-energy-corrections.zip auxiliary
+      - name: Join the actual global spatial chord rows and local world jets at every retained curvature failure
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_fit_the_physical_complete_waist_cap_to_its_registered_spectrum_and_the_boundary_dirichlet_pair_of_the_induced_initial_disk.py
-          python r940_fit_the_physical_complete_waist_cap_to_its_registered_spectrum_and_the_boundary_dirichlet_pair_of_the_induced_initial_disk.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_move_the_registered_cartesian_macro_cap_with_paired_three_dimensional_chord_windows_and_local_curvature_jets.py
+          python r940_move_the_registered_cartesian_macro_cap_with_paired_three_dimensional_chord_windows_and_local_curvature_jets.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: full-boundary-energy-and-retained-physical-curvature-on-the-registered-macro-cap-${{ github.run_id }}
+          name: entire-waist-cap-with-local-true-curvature-jets-and-common-three-dimensional-marked-chords-${{ github.run_id }}
           path: responses/
           retention-days: 30

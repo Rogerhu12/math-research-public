@@ -38,7 +38,7 @@
 
 ## C exact jet extension
 
-第五球以第114初形诱导度量为靶，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标排除任意共同靶 $\epsilon\le .01520826875$。新终腰严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$。两步转角/中心后末三Gram误差 $2.42199$。同一独网两次初面共旋实步把谱/焦从 $.703107/1.096968$ 降至 $.702425/1.091208$；七步正盘图后真谱 $.696706$。六实物步已改极点两喷，独网谱 $.683369$，但格间焦 $1.162679$，正由真坏点返修。两腰宏保持，整帽同g与管待证。[新终腰与闭帽](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。另一个收缩初形的完整帽续到宏参 $.17336831917$；途中物理时 $.18623376$ 的实格谱误差 $.0647780$、焦比 $.998866$。尚缺全宏同一度量与连续管。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
+第五球以第114初形诱导度量为靶，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标排除任意共同靶 $\epsilon\le .01520826875$。新终腰严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$。两步转角/中心后末三Gram误差 $2.42199$。同一独网两次初面共旋实步把谱/焦从 $.703107/1.096968$ 降至 $.702425/1.091208$；七步正盘图后真谱 $.696706$。六实物步解除极片后，又九步用边界能量与真实曲率极值改世界，独网谱 $.648466$；新格间焦比 $1.22500$、末普通足比 $1.01790$。6550条初材路径九时有共同平面配置，末比 $.997781$。正按同标空间弦和实际坏足改局部两喷。两腰宏保持，整帽同g与管待证。[新终腰与闭帽](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。另一个收缩初形的完整帽续到宏参 $.17336831917$；途中物理时 $.18623376$ 的实格谱误差 $.0647780$、焦比 $.998866$。尚缺全宏同一度量与连续管。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
