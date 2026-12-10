@@ -1158,6 +1158,8 @@ if __name__ == "__main__":
             restore_intermediate()
             from restore_exact_historical_material_body_aliases_4f20805d import restore as restore_material_aliases
             restore_material_aliases()
+            from restore_repeated_job_outputs_from_identical_originals_4f20805d import restore as same_jobs
+            same_jobs()
             main()
             from preload_preserved_H080_native_inputs_at_registered_paths_4f20805d import install
             install()
