@@ -214,3 +214,5 @@
 - [The actual endpoint positive Gauss masses differ by more than 2.45130691639259](results/R940-a-periodic-frame-boundary-integral-and-only-the-misclassified-sign-curvature-enclose-the-global-positive-Gauss-mass.md).
 
 - [同一背景无穷小弯的有限运动界](results/R940-a-thick-one-ppm-movie-of-infinitesimal-bendings-of-one-fixed-immersion-has-material-motion-below-point-two-two-diameters.md)：所有增量皆为同一固定浸入的一阶弯且同g误≤1ppm时，初reach≥.1D便有平移对齐sup<.21706D。近期正亏格的±弯符号群不能按此法达到.3D。
+
+- On the two signed curvature masks the measured perimeter gives an error greater than $6.28285\,10^{-13}$ under arbitrary registrations of the bounded Gauss supports. [Endpoint comparison](results/R940-a-periodic-frame-boundary-integral-and-only-the-misclassified-sign-curvature-enclose-the-global-positive-Gauss-mass.md)
