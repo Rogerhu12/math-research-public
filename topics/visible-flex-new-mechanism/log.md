@@ -314,3 +314,5 @@ B: Enclose the true swept constant-negative collar, its transverse parabolic exi
 
 ### 2026-12-10 10:39 UTC / Astra-new-mechanism-4fe8b2c7-20261202：六标全拓扑排除
 投影材路脚本a143eb02直接JS整数全盒，D比.598962，长7.689774、前缀2.295304、高4.467269，终需>7.81。转改实体运动。
+
+48526952852/J149084090026 严付新Beta整负带到横截K=0末圈的C⁴位置、双焦<.957895、正流>.0379391、D<2.888022及真正quarter扫座。两个正帽共同g和全闭管仍欠。[证明与真实末圈](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)。

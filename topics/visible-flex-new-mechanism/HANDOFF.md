@@ -29,6 +29,8 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
+48526952852/J149084090026 严付新Beta整负带到横截K=0末圈的C⁴位置、双焦<.957895、正流>.0379391、D<2.888022及真正quarter扫座。两个正帽共同g和全闭管仍欠。[证明与真实末圈](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)。
+
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
 [全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：精确锁住原/第六Beta镜经线及其口，所有正径g的整闭厚度分别须r<.084834/.084395，同非圆初体却需r>.27257890（48511014871）。新物48510424151重选两经线，真极及末K=.025下三窗同一正c(s)两矩/逐弧焦均数值通过；整盘尚需同一g与连续管。旧解析Beta的[整条具体带](results/R940-the-literal-two-ended-reflected-beta-belt-has-a-certified-complete-one-ppm-metric-through-the-positive-exit.md)48517133926已付12288角胞×全深相对谱<.621351ppm，同物r=.294全焦<.99435、支撑>.361449。[新真弱圆座](results/R940-a-protected-circular-sector-on-a-nonround-beta-waist-accommodates-the-entire-quarter-sweep-but-is-no-longer-forced-at-the-positive-exit.md)48517216247已严过完整quarter sweep，保留纵向半宽.01、双侧深.002，强制圆扇在变号前耗尽。非圆自体若有完整共同g、真管及D₀<2.94833，可接小凹片得非恒像；新末圈二导网差.1844，整带/正帽仍欠。

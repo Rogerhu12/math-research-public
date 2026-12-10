@@ -148,3 +148,5 @@
 - [新环面任意外截面同扫均排](results/R940-every-thick-outer-profile-of-the-short-nose-torus-has-a-shortcut-even-without-convexity-or-left-right-symmetry.md)：可非凸不对称，初径/管迫背长<10.71；真终诱导测地在1ppm需>12.04，非连接误差推断。
 
 - [原两盘固定放置任意拓扑不可能](results/R940-no-closed-complement-of-any-topology-can-retain-the-four-unfolding-tips-and-two-middle-marks-at-one-ppm.md)：四初梢两中标迫一条材路1ppm后同时<7.691和>7.81；含原U、短鼻及窄环面。只换补域不够。
+
+- [Full genuine swept negative belt through its transverse parabolic rim](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md).

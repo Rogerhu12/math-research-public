@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[真扫圆座到整横截抛物口](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)：同一真实非圆Beta腰，新常负曲率段+.0001220703125横截带已获整个反射带的C⁴位置，r=.294双焦<.957895、正流>.0379391、D<2.888022。扫座余>.017649、原强制弧耗尽。末圈还需同一完全径g正帽及整闭全时管/幅度/冻结精化；不能把原解析Beta的1ppm有限位置或另一初球的D迁入。根已报固定两盘原六标摆放1ppm有内球路径障碍，须改运动或摆放，后续以其正式证为准。
+
 [2026年闭曲面的符号构造与真直母线](results/R940-a-straight-ruling-during-a-fixed-rim-motion-bounds-the-material-amplitude-of-continuous-sign-interpolations.md)：12月4日作者稿Thm1.1为正亏格不可数精确等距像。原离散符号的逐条连续振幅插值在各自直母线过零时受共同g约束，$.3D₀$必须ε≥9/209；其余未知等距路径不受这个限定。
 
 [根部新的冻结初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：047f4dc8已对f349新初球严证D₀<2.857591946、reach≥.286且解析硬g逐点匹配；同一g₀上的真实2e7/82e97末帽谱误.32106303。仍需连到能改像的整时共同g路径。
