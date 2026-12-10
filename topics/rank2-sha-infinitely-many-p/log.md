@@ -405,3 +405,5 @@
 2026-12-10 12:51:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：The residue-field logarithmic derivative at each tame angle。逐剩余类计算原一阶对数矩，得大量原测度的单位一导。
 
 2026-12-10 12:51:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：A near square root bound for the derivative spectrum。真一导单位驯角至少为常数倍√p/log^(7/2+ε)p；仍未指定平凡角。
+
+2026-12-10 12:51:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1599。含原曲线的真正张量在每一非平角复阶四，四因子p进阶为原曲线阶加二。
