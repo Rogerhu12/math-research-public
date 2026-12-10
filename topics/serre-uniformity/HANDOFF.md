@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：81f4e16d2a0ec35fd2372ce24a82fc3bbcbe8c93。
+最近读过 README 的提交：e49d4fa390be04b717af0ecf7c2448e5a9c5f190。
 
 ## 近期已证明
+
+- **R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group**（已证明）：[完整证明](results/R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group.md)。带号 Steinberg 降层的同源 Selmer 群上，对任意奇数个指定真极，Cassels 配对的 p 行在 q_j 列的符号为 −(q_j/p)₄(−1)^{s_j}。一极时全二 Selmer 维数精确为 1 或 3。
 
 - **R2119-the-dyadic-condition-removes-the-residue-modulo-eight-of-the-true-odd-pole**（已证明）：[完整证明](results/R2119-the-dyadic-condition-removes-the-residue-modulo-eight-of-the-true-odd-pole.md)。二处未分歧 Kummer 提升排掉有理因子 2，判别式排掉四次域的 χ_{−8} 分量。原真极 r₀≡7 mod 8 的二降判别推广至所有 r₀≡3 mod 4，两种模 p 极型均适用。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-weighted-external-rotation-support-and-the-height-of-the-original-invariant**（已证明）：[完整证明](results/R2119-the-weighted-external-rotation-support-and-the-height-of-the-original-invariant.md)。N 为任意实际非分裂素幂积，三次接触和在各层均为线性的四次接触的赋值对数和分别 ≪2^{ω(N)−1}h(J)/N。另核同一实际角的精确外导子。单层及合成层均给出独立证明。
 
-- **R2119-quadratic-torus-projections-at-arbitrarily-many-primes-of-the-signed-steinberg-form**（已证明）：[完整证明](results/R2119-quadratic-torus-projections-at-arbitrarily-many-primes-of-the-signed-steinberg-form.md)。p≡5 mod 8 的真实带号 4p 系统，排除 −8R 及有一个指定极的 d,−4d 等多素判别式族。R 的正奇接触可任意多；另由带号 Brandt 同余确定两个相邻剩余格。
-
 ## 当前缺口和工作文件
 
-仍余相反奇偶和多个奇宽极。
+多极需处理其余列。一极的三维支未必有真秩。
 
-把同一提升条件分别放在多个真实极上并计算配对秩。
+改变原二标正接触集合，计算整个交替矩阵的变化。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
