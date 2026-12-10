@@ -1,4 +1,4 @@
-name: Solve fixed initial metric steps on the broad physical saddle cap
+name: Measure the actual S4 seam and finite metric translation strips
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -11,8 +11,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        rings: [104,176]
-        style: ['slow','flux']
+        top: [0.535,0.545]
+        ky: [2.5,4.0]
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -56,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('788e8aff44a99e52e8b8e2180d12ea1f1647617b',5070),('94f85d9b5682515d38ea159cb016c6c421c67d7b',6931)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -77,11 +77,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_wide_actual_step.py '${{ matrix.rings }}' '${{ matrix.style }}' | tee runtime/registered-scalars.log
+          python quarter_screw_translation_strip.py '${{ matrix.top }}' '${{ matrix.ky }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-wide-fixed-geometry-step-${{ matrix.rings }}-${{ matrix.style }}-${{ github.run_id }}
+          name: osc-s4-translation-strip-${{ matrix.top }}-${{ matrix.ky }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
