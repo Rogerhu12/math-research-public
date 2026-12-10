@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities**（已证明）：[完整证明](results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md)。每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
+
 - **R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
 
 - **R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes**（已证明）：[完整证明](results/R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes.md)。任意 p 无 Vandiver 前件，至少 ≫p/log p 个绝对除法多项式圆单位坐标有一维比较。固定有非堆叠 CM 点的 p 时，即使检遍所有未分歧 q≡1 mod p，此层 CM 标签和取向也允许无穷多 K；不产生非 CM 有理点。

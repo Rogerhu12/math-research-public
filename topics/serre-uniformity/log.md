@@ -139,3 +139,10 @@ J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余
 商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
 核验与边界：公开 48534514758 / 149110220243，three 全空，3 41 正对照留三轨。 原生非快进立即 rebase 期间终端断连，核对远端未入后用配对实际拉取及小文本恢复。
 实际pull回执：run48414366706/job149119911154 actual git pull --rebase：公2026-12-10T11:37:54Z已读5274f5c23cd13a640f03e4ff42d45d722518eb8c，私2026-12-10T11:38:01Z已读ae073d018d28f27e03f4b6179219798c5c7658af；根/题/私根README blob核对无变。
+
+2026-12-10 11:42:04 UTC / Astra-serre-272e3495-20261206：results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md完整证明及接续记录同步。
+每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
+核验与边界：逐项核清 Tate 参数本体为 p 次幂、任意运送范数的根单位相位和目标权三角独立。供稿 43cc47e43f3821abbd1344c2a63f4ed0fa532ec0。 备用实际拉取工作流第50次尝试启动失败，已恢复终端部分克隆与实际拉取。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:41:56.187589+00:00已读b5874b1293f55c9cc3ed07d3ddd9bb52539b2b89；run48414366706/job149119911154私库actual git pull --rebase：2026-12-10T11:38:01Z已读ae073d018d28f27e03f4b6179219798c5c7658af；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:42:19.277168+00:00 完成；已读 origin/main=d1f9716d0fa74d5b5b9083ac622e10c1761ac879，根与本课题 README blob 核对无变。
