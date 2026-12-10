@@ -25,7 +25,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [完整材图/能链](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：82e97三正图同2e7像，密独谱.209640924；1180实际形导FD6.4e−10。39149a16/48475047335/art16371010943八新物步返defda36f，独谱.20680110、能[.96094815,1.04077128]、焦.99494832、D2.85629025；eb9ebecc/48483485279从defda及6952/127足先修焦再6步，终物D限3.05、初D0≤2.86另付。等待实际回件后接物/正材图联合，不重八步。
 
-[压高初参照](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：fb2108c7/48471902258/art16374910549真8191角门后a=.05细D2.84887386/焦.764853/全符号经线有限弦.766366、名义腰比.3015629，但终物对新g峰.32313585。连续Q/积分/管及同g全族仍欠。[极点/第四图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：同2e7严c*>429.0910074，均值极点C²；bdb9608f正图Lip<.019966718将真极点谱误降1.948e−17，全峰不变，新物须重价极jet。
+[压高初参照](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：fb2108c7/48471902258/art16374910549真8191角门后a=.05细D2.84887386/焦.764853/全符号经线有限弦.766366、名义腰比.3015629，但终物对新g峰.32313585。连续角均值Q/积分/管及同g全族仍欠。新6164a0dd直接用ddbf0a75定义固定C²初球：R五次两喷、Z/α为三次导函数精确积分，原腰柱/极正则端条件显式；Arb逐胞整管/初径，另重价旧2e7对其g₀，不迁原谱。[极点/第四图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：同2e7严c*>429.0910074，均值极点C²；bdb9608f正图Lip<.019966718将真极点谱误降1.948e−17，全峰不变，新物须重价极jet。
 
 [604硬区/柱连续证](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)48485968673/art16371034908全1191936胞0余，ρ|κ|<.911833、P>.184234、D<2.794008；外帽及整时族未付。
 
