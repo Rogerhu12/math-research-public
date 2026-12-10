@@ -220,6 +220,6 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 
 [两真盘混合曲率的标量 Dirichlet 方程](results/R634-a-scalar-dirichlet-potential-and-rim-barriers-for-the-actual-mixed-data.md)原北盘须付大斜率屏障，另有一整条接缝迹。
 
-[原锁度量南盘全幅接收真实混合曲率](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md)尚须同一盘的角向曲率逐点吻合。
+[原锁度量南盘的混合曲率屏障实价](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md)尚须同一盘的角向曲率逐点吻合。
 
 [北真根外的快速正弯和球盘全幅接收](results/R634-crossing-the-meridian-maximum-outside-the-actual-northern-turn.md)新口角曲率还须相等，薄领无统一 reach。

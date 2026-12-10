@@ -1,6 +1,8 @@
-# The entire actual southern mixed curvature is received at its full size
+# A strict integral margin for the full southern mixed curvature
 
-On the original locked R607 metric take a sufficiently close positive cut on the southern wing of the actual spatially closed annulus. There exists a complete regular dihedral positive isometric immersion of the material pole-to-cut disk with the entire incoming mixed second-form entry on its physical boundary. It is unique up to spatial Euclidean registration with the chosen normal convention. This prescribes the shear directly, whereas the earlier full southern disk prescribed the mean-free angular normal curvature. Matching the other incoming shape entry at the same cut is still required.
+The [original whole-shear theorem](R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md) already receives all odd southern mixed rows. Here we establish the numerical gap for the separate scalar potential barriers, using the actual meridian and full-sized trace.
+
+On the original locked R607 metric take a sufficiently close positive cut on the southern wing of the actual spatially closed annulus. There exists a complete regular dihedral positive isometric immersion of the material pole-to-cut disk with the entire incoming mixed second-form entry on its physical boundary. It is unique up to spatial Euclidean registration with the chosen normal convention. Matching the other incoming shape entry at the same cut is still required.
 
 The [scalar Dirichlet comparison](R634-a-scalar-dirichlet-potential-and-rim-barriers-for-the-actual-mixed-data.md) gives this conclusion if
 $T_{*,b}>\operatorname{osc} f$, where $f'=w_b^2B$ is the actual incoming mixed primitive and
