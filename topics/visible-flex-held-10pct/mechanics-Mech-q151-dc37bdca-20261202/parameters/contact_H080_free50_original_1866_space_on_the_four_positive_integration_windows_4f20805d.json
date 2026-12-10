@@ -1,0 +1,56 @@
+{
+  "schema": "q151-H080-free50-comparable-1866-positive-v1",
+  "entry": [
+    "scripts/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.py",
+    "5ba0b04174537a5405300f1ce7d786be3152041a073ef18794c46576a9f7803b"
+  ],
+  "case": "H080-free50-1866-on-four-matched-positive-material-windows",
+  "owner": [
+    "parameters/contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.json",
+    "6ccd64f9e9be42c0b83ce48f8a09d675bcf80fa499691a863f8614f2e886e367"
+  ],
+  "lower": [
+    "parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+    "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a"
+  ],
+  "higher": [
+    "results/runs/48547156476/extension-1-read-H080-free50-after-63step-170tile-spline-value-reuse/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+    "aebc45420411080f01e673f8dfd3f72e6f478e3e783b1f6a5f1d3c3815d22db9"
+  ],
+  "native": [
+    "parameters/access_H080_free50_native_controls_from_the_measured_K32_reference_4f20805d.json",
+    "d16b7172245b84867f9efb0104f17600721aa67032e896f78595dc04e83ddd0b"
+  ],
+  "preserved": [
+    {
+      "archive": {
+        "run_id": 48553117325,
+        "job_id": 149175169123,
+        "source_commit": "159537264ad4ac11e37d8d6661a475c4a0cfa41c",
+        "archive_id": 16408513089,
+        "archive_name": "q151-extension-48553117325-1-preserve-H080-free50-original-K32-K36",
+        "archive_bytes": 86826518,
+        "archive_sha256": "8b3d04e5a9d31292f073e2ec4312184516a2a438d7dadb19509f45a2935063ba"
+      },
+      "preservation": [
+        "results/runs/48553117325/extension-1-preserve-H080-free50-original-K32-K36/output/preserved_registered_original_archive_byte_chunks.json",
+        "68dec78110a2f6d2228c1f4e4a0cdae26ac74dc60865aa17b6aeb3e4f6fd8a29"
+      ]
+    },
+    {
+      "archive": {
+        "run_id": 48553117325,
+        "job_id": 149175169071,
+        "source_commit": "159537264ad4ac11e37d8d6661a475c4a0cfa41c",
+        "archive_id": 16409226132,
+        "archive_name": "q151-extension-48553117325-1-preserve-H080-free50-original-1863-1866",
+        "archive_bytes": 435537,
+        "archive_sha256": "149d4a2abc8a20c024c2156e6fdcdf8970baee1bb02908d9e8667f567aa581f6"
+      },
+      "preservation": [
+        "results/runs/48553117325/extension-1-preserve-H080-free50-original-1863-1866/output/preserved_registered_original_archive_byte_chunks.json",
+        "0d28db1fa6d9f026134a63b72e8291dbebf669768a70da86331bfe1b517102d0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-continue-619-field-with-verified-64-angle-geometry",
+  "script": "contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_continue_the_619_material_field_with_checked_64_angle_geometry_4f20805d.json",
+    "--plan-sha256",
+    "cf7764e6dea08b5be688d572e253a504550744df88655790c4ecd69b5515062b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H080-free50-1866-on-four-matched-positive-material-windows",
+  "script": "contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.json",
+    "--plan-sha256",
+    "7b843a35e6f0610b463ad9c0a27a199762628e6a61f6aad77f9ecd9146d0b505",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

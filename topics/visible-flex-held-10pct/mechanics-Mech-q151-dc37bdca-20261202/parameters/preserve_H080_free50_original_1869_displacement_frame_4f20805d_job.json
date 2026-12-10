@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-free50-original-1869-displacement-frame",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_free50_original_1869_displacement_frame_4f20805d.json",
+    "--plan-sha256",
+    "690cbd656b9356cc5aed577944fdc262030817d03ff173663aa9d53932fccbb8",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

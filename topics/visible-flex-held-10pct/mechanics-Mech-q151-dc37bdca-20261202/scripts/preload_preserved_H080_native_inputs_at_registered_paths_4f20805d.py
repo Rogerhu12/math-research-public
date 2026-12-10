@@ -15,7 +15,7 @@ import time
 
 HERE = Path(__file__).resolve()
 BASE = HERE.parents[1]
-REQUEST = ['parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json', 'abf9161cc4a1777955d3b40c009958272102079ea69c10514e1cd967bff056d8']
+REQUEST = ['parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json', '92b76f1dc085a4c1735517d87e726fe2f4037f2d1ddc890e6fb8850faaf65d3a']
 STORAGE = 'preserved_H080_native_storage'
 PREPARED = 'H080_preserved_native_input_storage.json'
 
@@ -150,9 +150,11 @@ CONTINUED_588_CASES = [
     "H040-soft-free270-continue-588-field-with-original-spline-cache",
     "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase",
     "H040-return105-continue-the-601-field-with-preserved-inputs",
-    "H040-soft-free270-continue-with-original-Fourier-tables"
+    "H040-soft-free270-continue-with-original-Fourier-tables",
+    "H040-return105-keep-the-74-step-field-then-positive-TOTAL-blocks",
+    "H040-soft-free270-continue-619-field-with-verified-64-angle-geometry"
 ]
-CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","acef50e86c0146c733cbfe6e56db0334e2cfe90ec04db6cf101252dcb6e94e6b"]
+CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","e60a242b555edefd1216e9eae3d9ddd7b82b81d9a4b79cc96f5786f65228e59c"]
 
 
 def continued_588_inputs(stage, cache=None):

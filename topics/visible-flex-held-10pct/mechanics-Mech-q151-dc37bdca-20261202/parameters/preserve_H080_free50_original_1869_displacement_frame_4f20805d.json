@@ -1,0 +1,31 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47664098992,
+      "job_id": 146168722343,
+      "attempt": 2,
+      "source_commit": "3cdea549dddc8c406576bbc490f79d13f5bcf98c",
+      "archive_id": 16003424285,
+      "archive_name": "q151-extension-47664098992-2-contact-H080-fixed-free50-quarter-radius-after-source-freeze",
+      "archive_bytes": 170536,
+      "archive_sha256": "b2cded15c420c6ec344ca1101ffcf19a956b5ee3242b14a6d042c420df3fc82b",
+      "registered_in": [
+        "parameters/contact_H080_fixed_free50_1869_directions_at_the_measured_512_and_1024_sources_4f20805d.json",
+        "450cfb2c612aaad96ed6defb5a7e78244b8108f3a501118693ce53c1bdc7f1c4"
+      ]
+    }
+  ]
+}

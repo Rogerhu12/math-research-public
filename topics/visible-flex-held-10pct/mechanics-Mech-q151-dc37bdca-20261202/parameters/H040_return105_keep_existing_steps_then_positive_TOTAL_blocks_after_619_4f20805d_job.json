@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-keep-the-74-step-field-then-positive-TOTAL-blocks",
+  "script": "contact_H040_return105_new_TOTAL_blocks_on_checked_shoulder_jets_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_return105_keep_existing_steps_then_positive_TOTAL_blocks_after_619_4f20805d.json",
+    "--plan-sha256",
+    "686fcb38f1e01ca138dd80ce654ac0840b7249e141826cec3534758f5028bceb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
