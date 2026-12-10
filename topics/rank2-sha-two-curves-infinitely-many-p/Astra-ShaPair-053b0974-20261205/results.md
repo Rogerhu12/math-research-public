@@ -103,3 +103,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.420.** [Fixed conductors, every large weight on one ray and simultaneous full-depth transfer](results/R57-four-hundred-twentieth-supplement-a-fixed-rational-rankin-family-with-nonzero-tail-and-universal-integral-transfer.md). With field and conductors fixed, the entire rational tail has nonzero centers and transfers all prescribed strict groups simultaneously at full depth.
 
 - **R57.421.** [Simultaneous detection by a single pair of Heegner derivative points](results/R57-four-hundred-twenty-first-supplement-simultaneous-detection-by-a-single-pair-of-heegner-derivative-points.md). The usual primary groups admit simultaneous witnesses at doubly inert conductors with a uniform relative-density bound at every deeper precision.
+
+- **R57.422.** [Exact simultaneous reduction orders from one unweighted CM point per row](results/R57-four-hundred-twenty-second-supplement-exact-simultaneous-orders-from-one-unweighted-cm-point-per-row.md). One unweighted CM point per row detects the full derivative order with an exact simultaneous distribution.
