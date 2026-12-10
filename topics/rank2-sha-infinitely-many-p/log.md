@@ -395,3 +395,5 @@
 2026-12-10 12:51:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1597补证：All elementary divisors from one global matrix。任一约化类型下全局二阶矩阵的奇数位给出高权群所有初等因子；增长对的数目是原通常余秩的一半。
 
 2026-12-10 12:51:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1597补证：Absolute inert orders and the Smith slopes。惯性处全群长为原有符号商在对应权点赋值的两倍，全部增长对斜率和等于该商在原点的阶。
+
+2026-12-10 12:51:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1598补证：Every weight at every exponent from the original class groups。同一除点域的原类群无需增加导子，按角色换标即可在任意层同时恢复各高权群和原曲线群。
