@@ -1,0 +1,69 @@
+name: Check historical execution metadata and active references
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-process-history.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Sparse pull and both rule comparisons
+        run: |
+          set -euo pipefail
+          git clone --depth 24 --no-checkout --filter=blob:none --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" work
+          cd work
+          git sparse-checkout set --cone --sparse-index
+          git read-tree -mu HEAD
+          expected="$GITHUB_SHA"
+          git cat-file -e "$expected^{commit}" || git fetch --filter=blob:none --depth=1 origin "$expected"
+          git pull --rebase origin main
+          check() {
+            if [ "$(git rev-parse "origin/main:$1")" != "$2" ]; then
+              git diff "$2" "origin/main:$1"
+              exit 1
+            fi
+          }
+          check README.md 6ca87415936647a893e6ea85735f96498077e27f
+          check topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          echo "checked $(git rev-parse origin/main)"
+          git sparse-checkout set --cone --sparse-index topics/visible-flex-exact-nearby .github/workflows
+          git checkout --detach origin/main
+          python3 - <<'PY'
+          import pathlib as p, subprocess as sp, hashlib, json, re, collections
+          root=p.Path('topics/visible-flex-exact-nearby')
+          rows=sp.check_output(['git','ls-tree','-r','-l','HEAD','--',str(root)]).decode().splitlines()
+          a={}
+          for v in rows:
+              x,s=v.split('\t',1)
+              mode,typ,sha,n=x.split()
+              if typ=='blob':a[p.Path(s)]=(mode,sha,int(n))
+          print(sum(v[2] for v in a.values()),'total')
+          links={f.resolve() for f,v in a.items() if v[0]=='120000'}
+          process={f:v for f,v in a.items() if v[0]=='100644' and '/evidence/' in str(f) and f.name.endswith('-process.json') and v[2]>10000 and f.resolve() not in links}
+          print(len(process),sum(v[2] for v in process.values()),'execution metadata')
+          docs=[s for s in a if s.suffix in {'.md','.mjs','.js','.py','.ts','.sh','.cpp','.jl','.rs','.toml','.yaml','.yml','.R'} and not s.is_symlink()]
+          docs.extend(p.Path('.github/workflows').glob('*.y*ml'))
+          pool=b'\n'.join(f.read_bytes() for f in docs if f.is_file())
+          print('checked',len(docs),'sources')
+          candidates=[]
+          for f,(mode,sha,n) in process.items():
+              if f.name.encode() in pool or sha.encode() in pool:continue
+              buf=f.read_bytes()
+              if len(buf)!=n:continue
+              try:v=json.loads(buf)
+              except ValueError:continue
+              if not isinstance(v,dict):continue
+              candidates.append((n,sha,hashlib.sha256(buf).hexdigest(),str(f.relative_to(root)),','.join(sorted(v))[:220]))
+          print('no direct reference',len(candidates),sum(q[0] for q in candidates))
+          for r in sorted(candidates,reverse=True)[:100]:print('meta',json.dumps(r,separators=(',',':')))
+          print('biggest repeated regular files')
+          counts=collections.Counter(sha for md,sha,n in a.values() if md=='100644')
+          groups={sha:((counts[sha]-1)*n,n,counts[sha],str(f.relative_to(root))) for f,(md,sha,n) in a.items() if md=='100644' and counts[sha]>1}
+          for s in sorted(groups,key=lambda s:-groups[s][0])[:16]:print(s,groups[s])
+          PY
