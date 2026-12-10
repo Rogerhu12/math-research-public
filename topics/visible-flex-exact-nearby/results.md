@@ -112,3 +112,7 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 ## 整材料环带的裸Gauss密度：角带不缩小（2026-12-10，e68）
 
 [原证](notes/2026-12-10-e68bc6c3-R633-the-complete-Gauss-density-at-fixed-angular-width.md)以R608物理.005原系数的九元Taylor正项，整系数做一次Parseval转换，再代入同宽.00114的八槽中六个独立标量值和三个metric值，半径均.001。含无限频的强二阶SS/SM/MM界为197420、1006524、2007295；弱体三行、原边通量和使用条件见原证。[有向核](notes/r508_physical_material_integral/r633_uniform_gauss_contour.mjs)用2^−112、正余项及开方下包，[完整实数输出](notes/r508_physical_material_integral/r633-fixed-angular-gauss-loads.json)保所有数。root在另一JS执行域重放数值部分，JSON逐字一致。只在原系数上线宽转换，不要求输入有更宽的延拓。角带sup与Wiener范数不同，尚需整强逆和真实边界/phase。
+
+## R607全type-fixed一阶与不缩角带的非线性输出（2026-12-10，e68）
+
+[原证](notes/2026-12-10-e68bc6c3-R633-a-bounded-output-with-the-exact-physical-derivative.md)；[19项有理门](notes/r508_physical_material_integral/r633_bounded_output_gates.mjs)。支集上F_A角阶≤708，但J_AF_A有无限尾；补回高频(J_A P708 J_A⁻¹)的真尾以保持ΠR_A=R_A。I+Q+∂θ M_XΠ直接乘裸增强行，原χJF/C全散度与metric、有号原列b_b精确不变。在真八槽和三metric槽.001管上先压缩到P2100，分部得到实部≥1−‖X′‖/2，再重构并付完整尾及Q，实L²输出逆<84。在A_.00114同宽的不同假设下，原材料全频强二阶SS、SM、MM、Sκ、Mκ≤4788000000、21287000000、790000000、352045000、191269；弱角费保1.011×14/.242而免6366。替代输出只在原κ_A=0中心共一阶，零集仍为裸增强，边界/phase/接收/全强球未由此证明。

@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:12:02.627296+00:00。未完成，继续闭题。**
-[截至6b31d85的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/6b31d856a16cc030daf4261e184f2713616261eb/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至df33e9e的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/df33e9e0c20f8f5e70449a3d621c2a945890e64e/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -19,9 +19,7 @@
 ## 全有限边界与完整物理传播
 
 [原外部与频率权](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)留61388=61385慢迹+三控，最大阶29985342918350。3933段/130种子/两mean/χF/C、355远臂/51808光学头/双gauge/phase全保。[两个完整物理向](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)det<−6.2025、两模逆<2.0493，整P product逆<5.7460e7；余61386=61383迹+三控，非坐标双lift和所有mixed arms保留。
-[全材料波与真双脚](notes/2026-12-10-e68bc6c3-R634-continuous-material-wave-and-two-real-feet.md)3483clock/18545闭行、两北真终值、Σ/i/mean/pure完整；CI48478058365全5/5，双foot<.061886240/.015381856。[全外部与两根冠](notes/2026-12-10-e68bc6c3-R634-variable-physical-low-return.md)7950行/182闭根冠全含真端，113同held顶阶入模型，外差<7.477650e−7，中央未权分子差<.000199；全部低返回和原失败见固定前交接。
-[物理压力与Schur式](notes/2026-12-10-e68bc6c3-R634-the-full-physical-pressure-perturbation-and-its-boundary-schur-form.md)全量M<.000167703350，两半<.000166533047/.000001181891；全角反馈<.045375745、三角逆<1.030055521；真实固定C_A^-1及非自伴双混臂，不预设comparison逆。
-[完整bordered体展开](notes/2026-12-10-e68bc6c3-R634-the-bordered-volume-polynomial.md)61385慢迹+三控制/观测、真cap/全角中间史；hR<3.3e21/hL<1.2e22，degree18/20/22/24余<2.1e−7/1.9e−13/1.4e−19/9e−26；全Schur同额余，实际有号矩阵/全逆仍待。
+R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展开（24次余<9e−26）见前交接；全部中间史不可截。
 [新有号物理压力](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)完整均值+全部非均值的第一插入−B(V_A)≥.00004420 I；13403真交行给I_F<2.273284e−6/I_C<1.486825。高Galerkin全λ下界L65536>.0512483；实际λ1保全部中间阶、J=2^20/L65536的导数下界>.0512483787。Q180/BigInt独核55门；全signed质量<33、curvature上界25.331、真根冠覆盖均核。这里只是第一插入/有限高Galerkin路径及实际全传播导数，不是全λ全空间或61386边界逆。
 [even位移判据](notes/2026-12-10-e68bc6c3-R634-complete-displacement-residuals-on-the-retained-frequency-list.md)36有理Hilbert门过；一次插入rank未转给完整波。
 
@@ -46,8 +44,10 @@
 
 [裸源同宽全频](notes/2026-12-10-e68bc6c3-R633-the-complete-Gauss-density-at-fixed-angular-width.md)物理A_.00114的六标量+三metric各.001；强二阶SS/SM/MM<197420/1006524/2007295。弱体三行见表；边通量单保。未把指定响应的窄带sup当A范数。
 
+[原中心同宽有界输出](notes/2026-12-10-e68bc6c3-R633-a-bounded-output-with-the-exact-physical-derivative.md)在R607 κ_A=0用Π=P2100+(I−P2100)J_A P708 J_A⁻¹，令T=(I+Q+∂θ M_XΠ)R。完整一阶与原type-fixed逐项相同，真八槽与三metric各.001上实L²输出逆<84，等价裸增强零；同宽A_.00114有SS/SM/MM/Sκ/Mκ全价及无6366的弱角测试。**84仅为输出**，其余全逆及强球未付。
+
 ## 同零族与几何
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
 
-API rule/tree check 2026-12-10 08:26:12 UTC @235c6166d19dac2f227209aff033cb8325b1b894; not a native pull.
+API rule/tree check 2026-12-10 08:33:50 UTC @16de1169916563ac9533cc568293661119a560d7; not a native pull.
