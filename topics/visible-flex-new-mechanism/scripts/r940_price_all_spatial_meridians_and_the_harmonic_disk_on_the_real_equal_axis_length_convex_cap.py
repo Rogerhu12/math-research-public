@@ -6,15 +6,26 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.linalg import splu
 from scipy.interpolate import BSpline
 from scipy.optimize import linprog
+from scipy.special import betaln,betainc
 from r940_register_and_price_the_whole_elliptic_belt_and_rolling_cap_by_one_global_spatial_ray_map import Complete,invU,sphere,unit,vecdot
 from r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths import BoundaryOnly,Controls
 
 class Actual(Complete):
     def __init__(self,data,c):
         self.S=BoundaryOnly(data,float(c['r']),*c['profile']);self.C=Controls(int(c['radial']),int(c['modes']));self.coef=c['coefficients'].copy()
+        self.waist=data['waist'] if 'waist' in data else None
         self.N=len(data['world']);self.th=np.arange(self.N+1)*2*np.pi/self.N;X=self.S.co[0](self.th);self.azi=np.unwrap(np.angle(X[:,0]+1j*X[:,1]))
         self.latnormal=np.arcsin(unit(np.cross(self.S.co[0](self.th,1),self.S.co[1](self.th)))[:,2])
         assert np.diff(self.azi).min()>0
+
+def start_angle(W,u):
+    if W.waist is None:return invU(u)[0]
+    a,b,c=W.waist;ib=1-np.exp(betaln(a+.5,b)-betaln(a,b));ia=np.exp(betaln(a,b+.5)-betaln(a,b));scale=.8845/(ia-ib)
+    t=W.th[:-1];rho=c+scale*betainc(a,b,np.sin(t)**2);h=np.fft.rfft(rho)/len(rho);mean=h[0].real;k=np.arange(1,2*int(a+b)+1);ck=2*h[k]/(1j*k)
+    def arc(t):return mean*t+np.real((np.exp(1j*np.outer(t,k))-1)@ck)
+    goal=mean*u;v=np.interp(goal,np.r_[arc(t),2*np.pi*mean],W.th)
+    for _ in range(3):v-=(arc(v)-goal)/(c+scale*betainc(a,b,np.sin(v)**2))
+    return v
 
 def triangulate(n,m):
     tri=[];top=n*m
@@ -27,7 +38,7 @@ def triangulate(n,m):
     return np.array(tri)
 
 def mesh_world(W,n,m):
-    u=np.arange(n)*2*np.pi/n;t=invU(u)[0];edge=W.S.co[0](t);z=edge[:,0]+1j*edge[:,1];ph0=u+np.angle(z*np.exp(-1j*u))
+    u=np.arange(n)*2*np.pi/n;t=start_angle(W,u);edge=W.S.co[0](t);z=edge[:,0]+1j*edge[:,1];ph0=u+np.angle(z*np.exp(-1j*u))
     rings=[];norms=[];speeds=[];res=[];angles=[];supports=[];prev=None;curv=[]
     for s in np.arange(m)/m:
         sm=s**3*(10-15*s+6*s*s);ds=30*s*s*(1-s)**2
