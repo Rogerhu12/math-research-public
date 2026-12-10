@@ -1,4 +1,4 @@
-name: Fit a different rolled initial shoulder and complete finite metric with the real hard jets
+name: Optimize actual initial diameters and whole-disk short developments on the changed shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {args: '32 17 11 1 12 0', word: rolled0}
-          - {args: '40 23 12 2 15 1', word: rolled1}
+          - {args: '32 19 3 10 0', word: short0}
+          - {args: '48 25 4 16 1', word: short1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -57,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -68,6 +68,18 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile *.py
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16384124572/zip > rolled-parent.zip
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,zipfile
+          raw=Path('rolled-parent.zip').read_bytes()
+          assert len(raw)==8060 and hashlib.sha256(raw).hexdigest()=='227cbe06b4bed3d8885fe76ceeeb8cdc33388eb2635a452791d8575655487baa'
+          with zipfile.ZipFile('rolled-parent.zip') as z:
+              ns=[n for n in z.namelist() if Path(n).name=='rolled-physical-initial-and-film.npz']
+              assert len(ns)==1
+              p=Path('frozen/rolled1.npz');p.parent.mkdir();p.write_bytes(z.read(ns[0]))
+              print('True original shape and material coefficients',p.stat().st_size,hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
       - name: Fit the fixed initial position metric or evaluate genuine material paths and macroscopic receiver poses
         shell: bash
         env:
@@ -78,11 +90,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_mixed_rolled_initial.py ${{ matrix.args }} | tee runtime/registered-scalars.log
+          python quarter_screw_actual_short_initial.py ${{ matrix.args }} | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-mixed-rolled-shape-and-movie-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-actual-diameter-short-initial-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
