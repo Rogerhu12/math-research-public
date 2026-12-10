@@ -12,6 +12,14 @@
 
 [真倾腰双盘](notes/2026-12-10-the-same-tilted-waist-has-a-low-error-tall-signed-north-lid-and-a-short-southern-deficit.md) 北盖独格.02306172焦.97953，南盖.757焦1.273，两极距2.95839超宏预算。需在同一实物上联解。
 
+[双端外续](results/R940-continuing-both-ends-of-a-short-chord-gives-a-sharp-oblique-gap-for-a-moving-off-axis-spindle-disk.md) 轴外盘远距时sin l≥2r/(1+r)，排R2.7,l2.44,r.608。
+
+[长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
+
+[平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
+
+[双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
