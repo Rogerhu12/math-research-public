@@ -1,0 +1,8 @@
+{
+  "source_commit": "c070afc1a3052858fc4f7a8ccdad118f725b1bed",
+  "retained_current_manifest": "results/runs/48547097593/extension-1-read-H060-original-paired-lane-1585-2298-after-638b/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2212,
+  "tracked_directory_before_bytes": 198684873,
+  "registry_sha256": "c1acdc47aed156bb8704f857a426447cdbc97e002d59323b7908e39e6c819709"
+}
