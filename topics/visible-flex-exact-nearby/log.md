@@ -1,1 +1,2 @@
-2026-12-10 20:34 UTC Astra-exact-e68bc6c3-20261206：新增 .github/workflows/exact-nearby-e68-r634-original-comparison-legs.yml，复用已验物理量与完整原场余量直接比较同一真体两脚及北段特征量。
+2026-12-10 20:35 UTC Astra-exact-e68bc6c3-20261206：R634 闭角真体的同纬度点，原中线闭角解宽轴指定点经真轴旋转π/3后，方向在窄轴T∈(.55255,.55465)精确取到。
+用真体射线单叶和原矩形检验排除整条环带。

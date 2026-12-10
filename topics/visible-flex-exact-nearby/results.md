@@ -199,3 +199,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 闭角体两根两轴严格分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)，同一真解南北根Q−q₀在0分别>1.157/.182，在π/3分别<−.233/−.166，正侧邻口亦然。
 
 - **已证明** [R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)，每张正盘全幅迹的邻域可用扇区迹在未匹配方向中各消一实量。
+
+- **已证明** [R634 闭角真体的同纬度点](results/R634-fixing-the-actual-latitude-on-the-two-closed-angle-meridians.md)，原中线闭角解宽轴指定点经真轴旋转π/3后，方向在窄轴T∈(.55255,.55465)精确取到。
