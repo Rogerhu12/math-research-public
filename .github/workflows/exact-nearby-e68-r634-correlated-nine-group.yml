@@ -1,0 +1,100 @@
+name: R634 complete nine-set physical comparison and coordinate lists
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-correlated-nine-group.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_correlated_exterior_arms.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_correlated_nine_group.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 29
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_correlated_*.py
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48346825216'
+          artifact-ids: '16305342573'
+          path: work/cap
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48508857657'
+          artifact-ids: '16384887972'
+          path: work/mass
+      - name: Reconstruct the full physical arms and the original retained partition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes
+          out="$RUNNER_TEMP/nine"
+          mkdir -p "$out/parents" "$out/result"
+          git fetch --depth=1 --filter=blob:none origin 483e5b72f9510621d9f0d5445c6229aa5c685e43
+          for stem in R487-directed-time-algebra R607-four-head-conjugacy-and-positive-ports R617-effective-matching R617-jost-layer-bounds R617-wide-physical-jost-rectangles R617-separated-physical-cap-bands R617-whole-physical-cap-graphs-in-the-finite-matrix R634-material-cap-reactions R634-common-sturm-finite-band R634-simultaneous-physical-signed-block R634-the-joint-material-and-optical-exterior R634-two-strong-midpoint-and-flat-histories R634-complete-eight-group-midpoint-exterior; do
+            path=$(git ls-tree --name-only 483e5b72f9510621d9f0d5445c6229aa5c685e43:"$src" | grep -F -- "-$stem.mjs")
+            git show "483e5b72f9510621d9f0d5445c6229aa5c685e43:$src/$path" > "$out/parents/${path##*/}"
+          done
+          for f in r634_correlated_exterior_arms.py r634_correlated_nine_group.py; do
+            git show "$GITHUB_SHA:$src/r508_physical_material_integral/$f" > "$out/$f"
+          done
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16351097741/zip" > "$out/retained.zip"
+          echo "014c65216b029c83e6127d1ab312388212b4d21fbace913bdfa70c5c904396f9  $out/retained.zip" | sha256sum -c -
+          python "$out/r634_correlated_exterior_arms.py" "$out/parents" "$(dirname "$(find work/cap -name two-complete-cap-price-tables.json -print -quit)")" "$out/result/physical-nine-group-arms.json" "$(find work/mass -name result.json -print -quit)"
+          python "$out/r634_correlated_nine_group.py" "$out/retained.zip" "$out/result/physical-nine-group-arms.json" "$out/result"
+          sha256sum "$out/result"/physical-nine-group-arms.json "$out/result"/correlated-nine-*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r634-complete-correlated-nine-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/nine/result/physical-nine-group-arms.json
+            ${{ runner.temp }}/nine/result/correlated-nine-*
+          if-no-files-found: error
+          retention-days: 7

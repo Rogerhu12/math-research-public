@@ -11,7 +11,7 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 原完整有限方程仍需证明
 
-当前真正剩余维数为 **61262=61261慢迹及原三控制减两物理向**。完整八组/真稀疏外部和新两物理方向共同消元后，原两规范与真实phase、其余全部行列、两帽和均值均按准确Schur公式重构。[同全P的两个物理坐标](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)给整2×2负行列式及连P产品逆，**结合[窄袖全八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，仍没有给余61262自身逆**。有限模板与有限样本不能代替真实全算子的量化缺陷。
+[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，现余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。原另两物理方向尚未给40000起的足够双臂，不减。此前61262的计数如下。完整八组/真稀疏外部和新两物理方向共同消元后，原两规范与真实phase、其余全部行列、两帽和均值均按准确Schur公式重构。[同全P的两个物理坐标](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)给整2×2负行列式及连P产品逆，**结合[窄袖全八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，仍没有给余61262自身逆**。有限模板与有限样本不能代替真实全算子的量化缺陷。
 
 ## 原连续子系统与新增C²方向的范围
 

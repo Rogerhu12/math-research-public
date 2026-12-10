@@ -1,19 +1,19 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T09:17:19.194379+00:00。未完成，继续闭题。**
-[截至77e1f8d的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/77e1f8d41f34ebcc82e7512b97c80e086cbec0a0/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T09:21:00.471410+00:00。未完成，继续闭题。**
+[截至cd48e4e的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/cd48e4e0cbe0efb1d45b06e782125f70dc168741/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:17:19.194379+00:00@5350cfbdee034aa7257d00188a5d875c46d22993**，两规diff空；下次实际pull不迟于一小时。
-09:11磁盘满后恢复原生；另建临时稀疏部分克隆。逐次比较与CI读规均在台账。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:21:00.471410+00:00@3f519e682d19e62d7700fc894d7b96eedb4d5712**，两规diff空；下次实际pull不迟于一小时。
+09:11磁盘满后恢复原生；另建临时稀疏部分克隆。09:21原生已拉，写时宿主中断；09:33接口恢复核整题未变，补发。逐次比较与CI读规均在台账。
 
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**61262真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**53554真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 全有限边界与完整物理传播
@@ -22,7 +22,8 @@
 R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展开（24次余<9e−26）见前交接；全部中间史不可截。
 [有号压力](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)−B(V_A)≥.00004420I，全λ高Galerkin与λ1导数见前交接；非边界逆。
 [全阴带受迫强接收](notes/2026-12-10-e68bc6c3-R634-a-strong-receiver-for-distributed-material-forcing.md)两turn含端点；全角物理.00114→.000021八槽≤1.524e22 D，Hss另+83|f|，D含E₀及6.847∫sup|f|；另有任意小宽的64缩宽。完整两端数据仍待。
-[1943窄袖真Hermite与全八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)原pure两实足每时间对1/6，反射项≤.561284/3，保完整regular、两真帽和所有中间阶。E自块≥.10，24个pivot独立核完，弱逆<50。再去124，原两非坐标向按同一dual保留，**现余61262=61261迹+3控−2向**，最高迹270173958946。新共同时间质量核CI48508857657已成，完整更低外块待核。
+原窄袖与八组24主元及另两方向见前交接。共同时间CI48508857657成功。
+[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，现余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。原另两物理方向尚未给40000起的足够双臂，不减。
 
 ## 原355完整域与同一源
 
@@ -37,7 +38,7 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 2032/转折/外端/真P5补项全部已证，原失败、参数/gauge/phase与CI见前交接。
 [17真紧支元](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)3142..3158全部八槽<.001、max<.000893799465@3147，ξ三导/held/原参数/gauge/phase齐全。完整6035B JSON f7333117…89c6已存；独立CI48493032754成功，38槽仅1 ULP差(max1.085e−19)，所有metric检查相同，不能称逐字复现。
 [原全4119覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)/[54实际pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)原2620，合紧支17为2637；root已读全表。[有号PAP乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)保2E·Hst、D·Htt和全P(JF)，44片实测1480过1473，CI48497757492成功45/45，合4110/4119；原11×header/全残差/8192连续余齐全。
-[北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)两面±EPS/5泡+7高度，CI48498951687成功，[完整输出](notes/r508_physical_material_integral/r633-two-north-physical-dipoles.json)4117八槽过；4116 Hss<.000972258过，Hst .001104282仍余。此前4111，保[45次pull](notes/r508_physical_material_integral/r633-joint-radial-hessian-actual-pulls.json)。
+此前4116/4117、原45次pull与北端差见前交接。
 [指定响应4119全过](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)同低355+两闭高场，原七元用有限q的PAP整项；4116分开原十三观测及新增量并保q端差。八槽实峰.00099762404955@2658，physical |Imθ|≤.000021全槽<.000999826。root从原始/紧支17/有号1480/北两元到末八逐项独核全部32952槽；[三片+join四次pull](notes/r508_physical_material_integral/r633-eight-material-jets-actual-pulls.json)，48502800427全成。仅指定响应，非uniform逆或强管Wiener。
 
 [整环uniform非线性源](notes/2026-12-10-e68bc6c3-R633-uniform-physical-source-prices-and-the-two-polar-means.md)原4119元六标量+三metric槽各.001，min W>.62573117；SS/SM/MM全角强零端Z<.345729/2.091311/4.823574。独立2^−112整数外包核完全部49428原行系数和86499七形状系数。polar两mean只在指定Wiener管，未给接收逆、全phase、χJF/C及完整强球。
@@ -55,3 +56,5 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。须同一个完整raw零构造固定g全时精确族，不能拼接不同近似或输入的结论。
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
+
+API rule/tree check 2026-12-10 09:34:14 UTC @3c0d23e89ae9181573816917febaa789f52c736c; not a native pull.
