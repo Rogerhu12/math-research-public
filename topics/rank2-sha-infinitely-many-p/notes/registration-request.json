@@ -1,22 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "52c5118caeda325b2105d38e3446caaa1801668e",
+  "reviewed_commit": "a867bdde7bdfd8dfe3899bb46224d5f1ade021ca",
   "supplements": [
     {
       "number": 1585,
-      "source": "notes/2026-12-10-one-rational-ordinary-lattice-with-an-exact-global-logarithmic-denominator.md",
-      "source_blob": "5bcc71becfebc4068f91b8c965e304b7ac099368",
+      "source": "notes/2026-12-10-coherent-rational-generators-with-small-coordinates-and-the-ordinary-hermite-character.md",
+      "source_blob": "ae94486daba20b2fe0cd3cc956a4c93f742b5e90",
       "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
-      "title": "The rational filtered lattice and a simultaneous logarithmic reading",
-      "summary": "真实Ω和connected Euler倒数下二差商无损下降，首项分母精确为B_N M_N。各窗可选单一有理生成元，其H读取在各split分母指数精确为max(0,e_p−v_p(A_p))。仍欠支撑无限。"
+      "title": "Compatible generators and the ordinary Hermite character at every place",
+      "summary": "积分归一后得到J/I到分裂主部的规范同构。各窗唯一短代表P_N，cH(P_N)全分母精确、分子余数在模B_N下兼容。复逐项绝对和仅指数增长。尚缺分数部分的额外估计。"
     },
     {
-      "number": 1586,
-      "source": "notes/2026-12-10-polynomially-many-exact-index-windows-in-the-large-gcd-part-of-the-original-hankel-majorant.md",
-      "source_blob": "2a696575268df50d7f0f88d5d268c711d8d92de6",
-      "result": "results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md",
-      "title": "Polynomially many exact index windows for the fixed 89 division field",
-      "summary": "用固定89除点域的Chebotarev–Bombieri–Vinogradov，同时结算多项式多个89d变动指数窗；大公因子侧原全尺寸支撑排除给出准确相对权。仍非整体上界降幂。"
+      "number": 1584,
+      "source": "notes/2026-12-10-an-exact-local-capacity-test-for-the-physical-ratio-with-a-finite-sum-of-first-primitives.md",
+      "source_blob": "25094e7fafb15481c2b14c0c17231a4e8e44e583",
+      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
+      "title": "An exact capacity for the finite sum of first primitives preserving the native first term",
+      "summary": "在单个数域以有限个一阶原函数修正原R/k²，原生首导不变。非原生各位全尺寸无分子，付过原比较的原生坏位二次极限恰τ，简单零各尺寸均排。新矩阵依L，主项恰等已知必要成本。"
     }
   ],
   "entries": []
