@@ -25,3 +25,17 @@
 本次实际同步：run48414366706/job149060870130 actual git pull --rebase：公2026-12-10T09:59:32Z已读3ce8593206c6e852a6b2df55ff4667d2595f1687，私2026-12-10T09:59:41Z已读8114a0318766c362619c97b8695fdee144fc7e92；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：no_binary_match_for_true_eisenstein_levels
+
+**R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match**（已证明）：[完整证明](results/R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match.md)。原 E 的二挠号域与异常 p 的商域同为 Q(√−3)，则必有 l∤6p 且 3∤v_lJ。不另假设任何 CM 模同构。任一共同奇数层 P 的 Mordell 比较亦迫 l∤6P，不需二标或配对。
+
+V=1 仅逐个系数取得旧奇层比较。共同扭后在负素的惯性阶交集为一；自身系数由二挠号和超奇异排除。二进三线不使用全二标，旧 CI 全部判据保留。run48414366706/job149063252658 公10:03:28Z已读51dd41bf9daa55c237b0751a2593be9fa62a6b31，私10:03:36Z已读ea97b9f0b04a228caa04767a58af931918454580，三README无变。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T10:03:57.283344+00:00已读719dcbbfc008c3925cc300dc1b565da75101c089；run48414366706/job149063252658私库actual git pull --rebase：2026-12-10T10:03:36Z已读ea97b9f0b04a228caa04767a58af931918454580；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:06:25.502334+00:00 完成；已读 origin/main=b8f11c84d6f394980ee41f1a6c107655691ed9e9，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=335c898f2a102748e183b883c160db6f1cacdfd2，时间 2026-12-10T10:06:45.162611+00:00，两 README 无变。
