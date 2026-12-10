@@ -1,0 +1,17 @@
+{
+  "schema": "q151-owned-manifest-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "parent_main": "2af292326b3ebbf129548de37c9aec4975f35331",
+  "helper_sha256": "e86f472c41596dedb8bb1599c5cf5d4460aac2a30e97c3e99ce68682303f4da7",
+  "added_keys": [],
+  "retained_different_keys": [],
+  "original_manifest_sha256": "ae87851132ec3d0f764ecac74f10532bb2e32b320066936854dfdf07cac87aa3",
+  "result_manifest_sha256": "ae87851132ec3d0f764ecac74f10532bb2e32b320066936854dfdf07cac87aa3",
+  "publication": "with_deferred_items",
+  "shared_unchanged_fields": [
+    "2d08f22442bf812226da335ea6b0709b99abf642",
+    "results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/source_manifest_merge_4f20805d.json",
+    "3d3766c6165461056890b4a7dd192c20929a184a4de1e61753c7bd01ffad9d77"
+  ],
+  "deferred_count": 84
+}
