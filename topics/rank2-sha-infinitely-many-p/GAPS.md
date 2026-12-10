@@ -7,6 +7,11 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
+## 惯性原配对与整轨道逆差分
+
+- [惯性原配对](notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)通过两次 Cartier 把 $p^2 n$ 项移到权 $p+3$ 的超奇异点求和，只需线性范围内的真 CM 乘积。[同一调和数矩阵](notes/2026-12-10-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)和[两条固定二项式部分和](notes/2026-12-10-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)精确给出三次分母的全部权向量。待证无穷多个惯性 $p$ 上保留原权的总和非零。
+- [负十一整标量](notes/2026-12-10-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md)在指定完全分裂素数处给原群总长度的一半。[整轨道的两次逆差分](notes/2026-12-10-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md)给只问一个真点的筛后判据。尚缺分母在无穷多个研究素数处出现，详见 [问题页](open.md)。
+
 ## 分裂导子的二阶矩和点范数
 
 固定 $E=E_{225}$。令 $q$ 在 $K=\mathbf Q(\sqrt{-3})$ 分裂，$m=(q-1)/6$。取模单侧素理想的整条带标记射线轨道 $b_l$，先固定循环生成元，记 $V_i(q)=\sum_l\binom li b_l$。[同时整除](notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)给出所有充分大的 $p^j\parallel m$、$p\nmid\#E(\mathbf F_q)$ 中原通常主部无限者的乘积整除 $V_2,V_3$ 及其共轭，适用于普通和超奇异两型。[适配的正密度导子](notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)上二阶矩在模 $p^j$ 的赋值恰为原群总长度截至 $j$。
