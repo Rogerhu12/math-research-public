@@ -27,3 +27,9 @@
 同一列反向代数除点值的零均值循环原函数，在连通素位总整，非分歧素位分母指数精确为(h−1−v_p(A))的正部，所有非p处分母固定。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 实际同步：2026-12-10 11:41:55 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5874b1293f55c9cc3ed07d3ddd9bb52539b2b89**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1593补证：Every sufficiently deep tame cylinder of the actual section
+
+固定充分大普通p时，每个允许的tame投影在所有充分深的单位乘法筒都是单位。原截面及参考分别适用，不能自动传至卷积商或原矩。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
+
+实际同步：2026-12-10 11:41:57 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6a433c7fd25462b5612eb3fe973876f3fa32cf53**；相对前次已读提交，根 README 与本课题 README diff 均为空。
