@@ -30,3 +30,8 @@
 核验与边界：完整核对单位指数矩阵及代数角色系数、实际 W 的一重性、4/6 次单位规范的有限表、几何 norm-one Cartan 两不同角色、每个 Tate cusp 的准确阶、X(p)微分零点总度、含 p|m 的解析等距逆与有限精度终止。只用已刊 Brumer 对数定理，不假设任意 p进系数的独立性、Leopoldt 或一般 regulator 上界；原有理整性和指定标记仍是最终检验条件。
 实际pull回执：run48414366706/job148760626318 actual git pull --rebase：公2026-12-09T23:35:52Z已读8fd99a2a1375b42f5d207ecea27d380471e33abe，私2026-12-09T23:36:00Z已读d330a7c3e65e9dca0349d4b0b1f31b74d4b055a2；根/题/私根README blob核对无变。
 终端补充回执：2026-12-09T23:59:01.954423+00:00 actual git pull --rebase；public 已读08ad7900a0e7596d6ea3f7a04a6822a4b8df80a7；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 00:11:20 UTC / Astra-serre-272e3495-20261206：results/R2119-at-most-three-integral-invariants-below-1728-per-original-cubic-two-division-field.md完整证明及接续记录同步。
+指定 $p\equiv5(12)$、$p\equiv2/5(9)$ 与 $[J]_3=[2p^j]$ 的整 $J<1728$ 全支，不限原 $K=\mathbf Q\sqrt{-d}$ 的分歧支撑。剔除 R2079 已排的 dyadic 4 行后，实镜像 $F=\mathbf Q\sqrt{3d}$ 的两种 dyadic 估值与真实虚单位给至多 $6|\mathrm{Cl}(F)[3]|$ 个原三次二分域候选。每域恰一理想 $I=\mathfrak l_2^2\mathfrak P_p^j$ 的迹零格范数式 $H=1$；其判别式负且被 p 整除，Delone–Nagell 的所有四/五解例外均被排，故每实际域至多三个 J、每对 $(p,d)$ 至多 $18|\mathrm{Cl}(F)[3]|$。实际域唯一≥5全歧素为 p，所以每域界跨 p 仍有效；$d=3$ 的两纯三次域只作完整列举，不重计旧排除。
+核验与边界：逐项核读 R2102 原表与 R2079 精确 dyadic 行；证明包含任意实基本单位的 norm−1、普通 Cl[3] 的准确扭子数、S3×C2 唯一正规二阶核的实际二分域识别、二与p的全歧 Newton polygon、整范数格的 mod p 三步滤过与负判别式例外分类。Bennett Th1.3 p1509 原文已核。未将固定域/固定对的候选数当成所有变化域的绝对素数界。
+实际pull回执：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
