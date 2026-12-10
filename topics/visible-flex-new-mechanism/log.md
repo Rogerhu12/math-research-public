@@ -606,3 +606,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
 
 - A 在 .github/workflows/ 增加 charge-both-real-lids-of-the-common-three-degree-mouth.yml、common-physical-inclination-and-both-signed-disks.yml，用于在同一物径约束下实解空间腰的共同倾斜及上、下两盘。
+
+- A 在 .github/workflows/ 增加 complete-the-asymmetric-rolled-euclidean-disk-with-one-mirror.yml，用于验36段真卷曲平盘经一镜的整补盘与原盘间双向球足。
