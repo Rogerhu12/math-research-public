@@ -44,3 +44,5 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [P5径向补项与七元整源](notes/2026-12-10-e68bc6c3-R633-the-radial-complement-of-the-complete-material-response.md)：原真6导矩/7高度/33正核，不重解旧PDE；精确核|m|<.028、L1<.00766。3035/3080/3159八槽均<.001，含北真turn；0/141/1216/4118仍超界。连独立2032共四处通过，全4119和uniform球仍待闭。三源及46传递依赖锁定、实际七元JSON与14原生读规收据随附；旧strict-radial整报告改固定提交索引，全部原JSON/执行/源不动。
 
 - [同一原Gauss父元/Young双预算与四观测](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)：全部4119元/两真帽/连续Z/紧支脉冲保，四port有理余严格正，unheld<5.850449e−10、held<5.904585e−10。实际联合CI48473594937给y<6.997942e−10；新原四观测P6消费者已发布待测，不预报过门。
+
+- [连续全材料波与双真脚](notes/2026-12-10-e68bc6c3-R634-continuous-material-wave-and-two-real-feet.md)：原3483clock/18545行、真北终值/两means/pure全保；四宽metric元Q160闭64片和全部原连续body，真Q中央差<1.7016388e−5。保持真脚L355完整差<.00395；换双flow后L355至75000的两半权差1.604至.037。六消费者及12分片独立WF，尚非61386闭边值逆。两旧完整actual报告按ee029固定提交索引，所有原科学JSON/执行/源保留。

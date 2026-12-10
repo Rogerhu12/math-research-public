@@ -1,0 +1,295 @@
+name: R634 continuous physical rays and nominal body on the locked material metric
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-complete-continuous-material-rays.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      - name: Pull, compare both rules and freeze the numerical source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu -o pipefail
+          git pull --rebase origin main
+          mkdir -p out core "$RUNNER_TEMP/basis"
+          printf 'R634_VERIFIED_MATERIAL_PULL %s %s\n' "$(date -u --iso-8601=ns)" "$(git rev-parse HEAD)" | tee out/actual-pull.txt
+          for pair in 'README.md b9484a599d60e395cafa7258690df32bca330fc2' 'topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12'; do
+            read -r path prior <<< "$pair"
+            observed=$(git rev-parse "HEAD:$path")
+            printf 'R634_VERIFIED_MATERIAL_RULE %s %s\n' "$path" "$observed" | tee -a out/actual-pull.txt
+            if [ "$observed" != "$prior" ]; then
+              gh api "repos/$GITHUB_REPOSITORY/git/blobs/$prior" --jq .content | base64 -d > "$RUNNER_TEMP/prior"
+              git show "HEAD:$path" > "$RUNNER_TEMP/current"
+              diff -u "$RUNNER_TEMP/prior" "$RUNNER_TEMP/current" || true
+              exit 1
+            fi
+          done
+          base=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          test "$(git hash-object "$base/r634_continuous_source.py")" = 20a8a6d272dee69850af3304db65d28bcbfc5ddd
+          while read -r f obj; do
+            test "$(git hash-object "$base/$f.py")" = "$obj"
+            cp "$base/$f.py" "$RUNNER_TEMP/basis/"
+          done <<'ORIGINAL_BASIS'
+          material_positive_poisson 9a26ee39d676ca01663b61eff4eea2556e711c31
+          nonlinear_optical_exterior_mass 9fe6b987cf85465a816e3a3395b52cf9fe3c9e38
+          nonlinear_optical_root_mass 616d16c2b4edf29c7d79f91d2d2cb6057119c466
+          p24_turning_shoulders 916db42bc877f61203ee71a999ba2f59fe0ea751
+          p24_wave_exterior 47fd165c7e7f21e561bd43a02779b9f5170a6afe
+          r508_material_field 2ad3e9ad226eef42f39b8cb2f967a6cae07459b6
+          r508_material_inner b855fb86c4a47ac7f3ab846b363390db99c992df
+          r508_material_scalar 47b791f39d0330fb21dec4616d222f3241dc5cdc
+          r508_material_taylor 12c1cbade9a1670d46ce61e7c155986cd03a3602
+          r518_continuous_body_defect 86536dba378cc8e9f3c89b4f90d1e9b26655e1b2
+          r518_pointwise_root_body 2386fbb3b7b0c4f5875895a1ad40b500cb99edd0
+          root_density_derivatives 97a677af12f710a6671ad8f02d803b9a45aed646
+          verified_finite_cap_trial a0ab06415f2081c028239932243878a716ddab3e
+          verified_material_wave_panels f02d5ef4f5d93616d84f50508f4b4537ed20e84a
+          ORIGINAL_BASIS
+          cp "$base/r634_continuous_source.py" "$RUNNER_TEMP/basis/"
+          while read -r f obj; do
+            test "$(git hash-object "$base/$f.py")" = "$obj"
+            cp "$base/$f.py" "$RUNNER_TEMP/basis/"
+          done <<'NEW_READS'
+          r634_sharper_continuous_source dd107c20d6ff2a174b6858658444b0d50ae00446
+          r634_physical_foot_law bb2616bc5759893fc7258a786b232e2928ef1a51
+          r634_nominal_crossing_derivative 2810ed716d4bcdaea8f33dbd37d6f82927f73858
+          r634_nominal_angular_price 0cf2a3f511249276de8c6d8916d0ec8c6e386be4
+          r634_collected_material_ray_prices 3b85ad18a050c7c86d132bf09144c7d7ef15627f
+          r634_actual_derivative_on_four_cells c19fd8f629043be45a751001729ae54b4b81ed96
+          NEW_READS
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48286110268
+          artifact-ids: '16274223312'
+          path: original
+      - name: Read the exact two original archives
+        run: |
+          python - <<'PY'
+          import hashlib, zipfile
+          from pathlib import Path
+          source = {
+              "16189166166.zip": ("c30eacd31a8603945b69d73cc048a2788c9237d9fad068b75ad942a0e09e3cf3", ["r607-wave-clock.json","actual-r607-bivariate-jets.npz"]),
+              "16202371315.zip": ("9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b", ["meta.json","jets.bin"])}
+          for name,(digest,members) in source.items():
+              f, = Path("original").rglob(name)
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==digest
+              with zipfile.ZipFile(f) as archive:
+                  for m in members:
+                      key, = [k for k in archive.namelist() if Path(k).name==m]
+                      Path("core",m).write_bytes(archive.read(key))
+          PY
+      - name: Certify the two material maps and both derivatives of the comparison curvature
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -eu -o pipefail
+          python -m pip install -q numpy scipy numba
+          f="$RUNNER_TEMP/basis"
+          for p in $(seq $((3*SHARD)) $((3*SHARD+2))); do
+            python "$f/r634_physical_foot_law.py" . out/foot "$p" 12
+            python "$f/r634_nominal_crossing_derivative.py" . out/derivative "$p" 12
+            python "$f/r634_nominal_angular_price.py" . out/angle "$p" 12
+          done
+          cp out/actual-pull.txt "out/pull-$SHARD.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-material-ray-part-${{ matrix.shard }}-${{ github.run_id }}
+          path: out
+          retention-days: 7
+  collect:
+    needs: measure
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      - name: Pull, compare both rules and freeze the numerical source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu -o pipefail
+          git pull --rebase origin main
+          mkdir -p out core "$RUNNER_TEMP/basis"
+          printf 'R634_VERIFIED_MATERIAL_PULL %s %s\n' "$(date -u --iso-8601=ns)" "$(git rev-parse HEAD)" | tee out/actual-pull.txt
+          for pair in 'README.md b9484a599d60e395cafa7258690df32bca330fc2' 'topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12'; do
+            read -r path prior <<< "$pair"
+            observed=$(git rev-parse "HEAD:$path")
+            printf 'R634_VERIFIED_MATERIAL_RULE %s %s\n' "$path" "$observed" | tee -a out/actual-pull.txt
+            if [ "$observed" != "$prior" ]; then
+              gh api "repos/$GITHUB_REPOSITORY/git/blobs/$prior" --jq .content | base64 -d > "$RUNNER_TEMP/prior"
+              git show "HEAD:$path" > "$RUNNER_TEMP/current"
+              diff -u "$RUNNER_TEMP/prior" "$RUNNER_TEMP/current" || true
+              exit 1
+            fi
+          done
+          base=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          test "$(git hash-object "$base/r634_continuous_source.py")" = 20a8a6d272dee69850af3304db65d28bcbfc5ddd
+          while read -r f obj; do
+            test "$(git hash-object "$base/$f.py")" = "$obj"
+            cp "$base/$f.py" "$RUNNER_TEMP/basis/"
+          done <<'ORIGINAL_BASIS'
+          material_positive_poisson 9a26ee39d676ca01663b61eff4eea2556e711c31
+          nonlinear_optical_exterior_mass 9fe6b987cf85465a816e3a3395b52cf9fe3c9e38
+          nonlinear_optical_root_mass 616d16c2b4edf29c7d79f91d2d2cb6057119c466
+          p24_turning_shoulders 916db42bc877f61203ee71a999ba2f59fe0ea751
+          p24_wave_exterior 47fd165c7e7f21e561bd43a02779b9f5170a6afe
+          r508_material_field 2ad3e9ad226eef42f39b8cb2f967a6cae07459b6
+          r508_material_inner b855fb86c4a47ac7f3ab846b363390db99c992df
+          r508_material_scalar 47b791f39d0330fb21dec4616d222f3241dc5cdc
+          r508_material_taylor 12c1cbade9a1670d46ce61e7c155986cd03a3602
+          r518_continuous_body_defect 86536dba378cc8e9f3c89b4f90d1e9b26655e1b2
+          r518_pointwise_root_body 2386fbb3b7b0c4f5875895a1ad40b500cb99edd0
+          root_density_derivatives 97a677af12f710a6671ad8f02d803b9a45aed646
+          verified_finite_cap_trial a0ab06415f2081c028239932243878a716ddab3e
+          verified_material_wave_panels f02d5ef4f5d93616d84f50508f4b4537ed20e84a
+          ORIGINAL_BASIS
+          cp "$base/r634_continuous_source.py" "$RUNNER_TEMP/basis/"
+          while read -r f obj; do
+            test "$(git hash-object "$base/$f.py")" = "$obj"
+            cp "$base/$f.py" "$RUNNER_TEMP/basis/"
+          done <<'NEW_READS'
+          r634_sharper_continuous_source dd107c20d6ff2a174b6858658444b0d50ae00446
+          r634_physical_foot_law bb2616bc5759893fc7258a786b232e2928ef1a51
+          r634_nominal_crossing_derivative 2810ed716d4bcdaea8f33dbd37d6f82927f73858
+          r634_nominal_angular_price 0cf2a3f511249276de8c6d8916d0ec8c6e386be4
+          r634_collected_material_ray_prices 3b85ad18a050c7c86d132bf09144c7d7ef15627f
+          r634_actual_derivative_on_four_cells c19fd8f629043be45a751001729ae54b4b81ed96
+          NEW_READS
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48286110268
+          artifact-ids: '16274223312'
+          path: original
+      - name: Read the exact two original archives
+        run: |
+          python - <<'PY'
+          import hashlib, zipfile
+          from pathlib import Path
+          source = {
+              "16189166166.zip": ("c30eacd31a8603945b69d73cc048a2788c9237d9fad068b75ad942a0e09e3cf3", ["r607-wave-clock.json","actual-r607-bivariate-jets.npz"]),
+              "16202371315.zip": ("9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b", ["meta.json","jets.bin"])}
+          for name,(digest,members) in source.items():
+              f, = Path("original").rglob(name)
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==digest
+              with zipfile.ZipFile(f) as archive:
+                  for m in members:
+                      key, = [k for k in archive.namelist() if Path(k).name==m]
+                      Path("core",m).write_bytes(archive.read(key))
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-material-ray-part-*-${{ github.run_id }}
+          merge-multiple: true
+          path: parts
+      - name: Verify every archived model and collect the full ray bounds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu -o pipefail
+          python -m pip install -q numpy scipy numba
+          mkdir -p ci0 q-model
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362550802/zip" > "$RUNNER_TEMP/first.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362316385/zip" > "$RUNNER_TEMP/second.zip"
+          python - <<'PY'
+          import hashlib, os, zipfile
+          from pathlib import Path
+          for name, digest, directory in [
+              ("first", "69835c7c77c5541fb119641d9b6864cbbfcc7a9843b5ad880118363a53143099", "q-model"),
+              ("second", "0f8993bbf60156b501634d70b0a90788293d3fa2339f509d7df10eccfe9d1024", "ci0")]:
+              p=Path(os.environ["RUNNER_TEMP"])/(name+".zip")
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==digest
+              with zipfile.ZipFile(p) as archive:
+                  for k in archive.namelist():
+                      n=Path(k).name
+                      if n.endswith((".npz",".json")):
+                          d=Path(directory)/n
+                          assert not d.exists()
+                          d.write_bytes(archive.read(k))
+          assert hashlib.sha256(Path("ci0/continuous-material-summary.json").read_bytes()).hexdigest()=="4f71430800fb06f83fe43ffddae31c11f765287d5c96ba7a4d89109232bf4eac"
+          PY
+          f="$RUNNER_TEMP/basis"
+          python "$f/r634_sharper_continuous_source.py" . out
+          radial="$RUNNER_TEMP/radial"
+          mkdir -p "$radial"
+          while read -r name obj; do
+            git show "HEAD:topics/visible-flex-exact-nearby/notes/$name" > "$radial/$name"
+            test "$(git hash-object "$radial/$name")" = "$obj"
+          done <<'RADIAL_ORIGINAL'
+          2026-12-10-e68bc6c3-R634-four-wide-metric-cells.mjs 173b71636592249bf36b23c274fbe7a01e08ca32
+          2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs 7f6bc48900087f2fd2fe174210849a15fe3d9ab9
+          2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs 295ef390557a4d7339524db82c93c69926b8fbc9
+          2026-12-07-e68bc6c3-R549-projected-finite-part.mjs 73f1cbb219d36b6f552184e65b1f90dec0d5b9a9
+          2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json b844742506799542ecd964a445608022326d098d
+          RADIAL_ORIGINAL
+          node "$radial/2026-12-10-e68bc6c3-R634-four-wide-metric-cells.mjs" out/four-wide-metric-cells.json
+          python "$f/r634_actual_derivative_on_four_cells.py" core out/four-wide-metric-cells.json out/four-derivative-prices.npz
+          python "$f/r634_collected_material_ray_prices.py" parts/foot parts/derivative core out/ray-closure.json --angle parts/angle --four out/four-derivative-prices.npz
+          python - <<'PY'
+          from decimal import Decimal as Q, localcontext, ROUND_CEILING
+          from pathlib import Path
+          import json
+          a=json.loads(Path('out/ray-closure.json').read_text(),parse_float=Q)
+          s=json.loads(Path('out/sharper-lambda-prices.json').read_text(),parse_float=Q)
+          assert s['material'][0]<Q('.00001701639') and s['refined']==564
+          assert a['fullClock']==3483 and a['body']==2399
+          for k,limit in [('crossingArm','3350737.74'),('integratedAngular','248943.650'),
+              ('pureCentral','3.628726'),('Az','692.550425'),('oppositeIncomingLogR','.000001851'),
+              ('sameLaunchLogR','.000000439'),('localMatchedDensity','.001221655'),
+              ('localOppositePlaneError','.015381856'),('otherFoot','.00000001471019')]:
+              assert a[k]<Q(limit), (k,a[k],limit)
+          with localcontext() as ctx:
+              ctx.prec=64;ctx.rounding=ROUND_CEILING
+              m=Q('.73697');M=Q('1.21687');dc=Q('.000000439')
+              # Both following constants are conservative positive rationals.
+              mlo=m*(1-dc);Mhi=M/(1-dc)
+              ef=a['otherFoot']*2*96/6
+              true=s['material'][0]/m
+              eo=a['localOppositePlaneError']+ef+true
+              es=a['localMatchedDensity']+2*a['otherFoot']*a['Pband']/6/(1-2*dc-2*Q('.000001851'))+ef+true
+              assert eo<Q('.015406') and es<Q('.002115')
+              for L,cap in [(355,'1.604'),(1024,'.183'),(4096,'.058'),(16384,'.041'),(75000,'.037')]:
+                  # Lower bounding the positive denominator without nested division.
+                  b=1+Q('1.270')*Q('4.59')/(Q('4.59')+3*L)
+                  g=4*b*b/mlo*(Q('692.550425')+96*Mhi*Mhi*Q('.700')/m+Q('.000017017'))+4*Q('1.433928')**2*Q('3.628726')
+                  c=2*b*b*(Q('.015406')+Q('.002115'));x=g/(6*L)
+                  v=c*(1+2*x)*ctx.next_plus(x.exp())
+                  assert v<Q(cap)
+                  print('R634_ORDERED_NOMINAL',L,str(c),str(g),str(v))
+          PY
+          cp parts/pull-*.txt out/
+          (cd out && sha256sum *.json *.npz *.txt > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: continuous-physical-ray-receipt-${{ github.run_id }}
+          path: out
+          retention-days: 7
