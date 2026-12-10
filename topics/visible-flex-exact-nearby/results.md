@@ -64,3 +64,9 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 [有号压力原证](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)在原固定场保两个真实时间方向、完整均值、全非均值及真根冠。第一插入−B(V_A)≥.00004420 I；高Galerkin的全λ路径L65536下界>.0512483，实际λ1全中间阶J=2^20/L65536的导数下界>.0512483787。13403真交行给I_F<2.273284e−6、I_C<1.486825；全signed质量<33，curvature上界25.331。root独立Q180/BigInt实跑55个严格门，四件原文/源/实际JSON按完整Git与SHA256核过。这些定理不提供原61386完整边值逆，也没有把有限Galerkin结论转成全λ全空间结论。
 
 [全4119覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)与[54次真pull收据](notes/r508_physical_material_integral/r633-all-annular-rules.json)已由root读取全部实际表核验：52连续片无漏/重，原2620通过，合原同场17紧支元为2637，余1482；失败槽Hss1481/Hst2，其余六槽全过。最大Hss .0041301352667196985@1229，Hst .0015728065107609118@4116。完整1114153B表SHA256 e30b78e71202a4c53c94295ffed417a3223e6679c3def2446c13253fca30bbcf；54收据SHA256 57e1a480af657bb8aeb1f27e78a442d9c99b627421187130fb28cfcea8b396f6，属于run48490772209。该指定源的余单元继续联合定价；全源强球另证。17独立run48493032754的全部136槽同过，但38槽有1 ULP差，不能把两输出写成字节相同。
+
+## 原PAP的有号乘子与1480内元的完整径向源（2026-12-10，e68）
+
+[原证与实现](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)对实际355角压缩，用任意literal矩阵T及完整残差认证真实(PAP)^−1；保2E·Hst、D·Htt和完整P(JF)。同角β值行加正交L²余行只选见证，不预设拟合准确；原11倍header、全部cubic时间变动/物理系数差、矩阵/根格误差、真实8192格连续Bernstein补偿齐全。两branch全部旧参数/high/calibration/typed及true cut保持。[原实际两个pilot](notes/r508_physical_material_integral/r633-joint-physical-pilots.json)给1229 Hss<.000909747872、1498<.000616582964，全八槽各过；原Gauss峰完整保留。Root逐式核原sin/cos乘法、任意见证残差和连续极值转格的范围，并由4119原表独检44分片恰覆盖1480个eligible元，无漏/重。其余1478未算通过，北端4116/4117另待，实际全强域结论须join及两外元。
+
+为本题200MB规则，两个重复执行说明RNEA/WSPA改固定原文索引，净省51559B；原两/三份独立数学证明、全科学JSON/执行/worker报告均保，固定commit 4f748587b85d681730a97bdc5b787786bd8e5c7f可逐字恢复旧29215/29077B。Root亲读两索引/facts及准确hash，原scope/失败和剩余义务保留，未删除主证明。

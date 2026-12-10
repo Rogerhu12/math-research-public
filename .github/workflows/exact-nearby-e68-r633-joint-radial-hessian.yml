@@ -1,0 +1,258 @@
+name: Measure the complete radial Hessian on the 1480 unresolved interior cells
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-joint-radial-hessian.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}${RULE_HALF:+.$RULE_HALF}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}${RULE_HALF:+.$RULE_HALF}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  VERIFY_SCIENCE: |
+    set -euo pipefail
+    mkdir -p "$RUNNER_TEMP/science"
+    while read -r sha n; do
+      test "$(git hash-object "$PHYS/$n")" = "$sha"
+      cp "$PHYS/$n" "$RUNNER_TEMP/science/$n"
+    done <<'PINS'
+    2836334b638b8b1f127d444191107614d661ce81 material_terminal_all_radial_recovery.py
+    5112a18c30cfc272e68ad9c9f2ccb132dd09cd8b material_terminal_centered_scalar.py
+    d9166743a82fb24ba6fbbcb534c136121d0181ca material_terminal_complete_angular_sweep.py
+    fca5d07df8a6b778405e3afef10bf7bdb12335bc material_terminal_complete_dilation.py
+    bb87de8647bdf6e10e4dc6ef4e20fe806d6dc42c material_terminal_complete_element_observations.py
+    da228f02d993403c215cf056d8a242673f07b1cf material_terminal_critical_radial_flux.py
+    dc5716643dd4ced870c003d4b7b8b7e911e8db2f material_terminal_design.py
+    68f45f9bc5c09210dfb8d04c5aedcae1531a40c8 material_terminal_dyadic_blocks.py
+    9294e16e4fd467685041240e4bc79369bbc1d4fc material_terminal_envelope_inertia.py
+    7839ef79b944fb997abeee04131d7b2053c790c1 material_terminal_form_change.py
+    1a2e73737e8e80dc8efbaf8739199080d348713a material_terminal_full.py
+    be35538d5df46cc14ceb3e780df6f8242880abff material_terminal_joint_radial_border.py
+    2726127712dd1c5dcdf5a3e865b4b3aaed13e3af material_terminal_lift_residual.py
+    ea1deb1586b24dfd19626b03fb5be68013f3e35b material_terminal_load_budget.py
+    de8976f43aaf55c5580838669b9f8512a013432b material_terminal_matched_endpoint.py
+    52f3e3e889a3e1bc67c1783d76e9d3a4fa034b30 material_terminal_matched_segment.py
+    749521ecdc544b9fb434a70b53eb2d740ca44911 material_terminal_matched_source_merge.py
+    ebf14ea8e2e48d16e0d827a92a393bd8fca30a88 material_terminal_merge_backward.py
+    de852eea7fe6730356d4e0c68b87a2feff682e8d material_terminal_moments.py
+    ee3e75da0d372e2c26dd59bed1fffc6b578c061d material_terminal_p.py
+    182c47afa862409881b549dbda42bfbdde4377d9 material_terminal_panel_grid.py
+    ee759e37484250725fc98fb3f09be51e64e56af1 material_terminal_radial_complement.py
+    ebdb16988b2957ebab1c605a33b3832a35d0c4d4 material_terminal_segment_backward.py
+    9fe824d09532058e96dcf95a254e1b48713f93af material_terminal_selected_interface_gram.py
+    81efbf67356eab1bf6fb06b3f671b8b619f60d0f material_terminal_selected_segment_exteriors.py
+    00dfe8542c9801cd6f0b775611380b432db44ec7 material_terminal_signed_subspace.py
+    7c38c576d8d973dc72eec2783287661d781bee0d material_terminal_small_interiors.py
+    de80af73cf82c370332b997f8202ff843b918cbd material_terminal_wave_energy.py
+    47b791f39d0330fb21dec4616d222f3241dc5cdc r508_material_scalar.py
+    86e187b0b8e8927456aad890191a6957d1dea7cd r607_south_physical_dtn.py
+    8f1b9ac634d43ee78a0d10126b3c29b69efafea7 r623_joint_material_reaction.py
+    3aac8ee528d8310af8f3740701d851460bd0ba10 r623_parameter_and_field_skew.py
+    95445428c51f40492944df18de1203d1d7e46221 r633-first-twenty-seven-material-observations.json
+    c592fa7207274f481df13a1c1e09db329a4fc348 r633-original-annular-observation-archives.json
+    71e4b1efcad1fe6131d437e4fd664fe412817d47 r633_actual_two_regular_cap_responses.py
+    63cf98a8f47a304d923922b4bdcda3b62604e7c3 r633_annular_source_sections.py
+    1b50c906c7c34e43c11dbdb208b1448d4328077d r633_closed_active_diagnostic.py
+    fa27ed21ea92d70e0f655978f7f8fe8eb7a4fd6b r633_complete_annular_heights.py
+    49aec42b1513a60e04420703cb61ad8d7457591f r633_const_dirichlet.py
+    4972ae13af7c6d09bea5c5b6129f960666063ac0 r633_critical_six_radial_moments.py
+    921d85b0ffa703ed79f2938990de76aac301073c r633_exterior_comparison.py
+    c6787f487a6b6689ff2bd5f99d2c1c5e2a3051b1 r633_extreme_plateau_jet_recovery.py
+    af7c7248efec241ab86e9c883312e46fd9067e99 r633_full_critical_source.py
+    a9187d55856a50fe84ca3cb19c7cd3b4ec22449a r633_height_kernel_observations.py
+    cca79c13031dd814c46f2a4dc21a5038d299c35d r633_matched_plateau_components.py
+    b0814492ed24262d1d9da7f2da67d5c7d41c0624 r633_material_radial_source_observations.py
+    da8727b8034ac09e2c04a5bf468dbf829864c039 r633_original_closed_low_flux_profile.py
+    78770e4d792a59fe3743bc1f65725398127e72f1 r633_original_material_moment_data.py
+    091c8a05ac6ca022e68cb6c68c8f97ec08a48122 r633_original_source_angular_contours.py
+    5aa1efa85c5c3ddac4feecb9371aa6f6c7c0ee86 r633_original_source_on_closed_meridians.py
+    9c618dd6099a99159d7a964d49754cfee103d8c4 r633_outer_source_response_prices.py
+    e5806a746c31cd81ca47b64cd554a847d69d29ac r633_pointwise_complete_jet_prices.py
+    8730a06f1a9015feee2fbb27af76f02d59c11bae r633_polar_collar_covariances.py
+    90dcbce6bda85954f75e7f13ebfb51d0ebca7cca r633_positive_kernel_radial_moments.py
+    804b54913a07efb5620cf3b94ae7052b2a369689 r633_projected_primitive_cells.py
+    e9d155c6bc016dbaf47bffd527e0d7498a6a681b r633_radial_primitive_bernstein.py
+    47b8fd95a660c5c3bb90204d87cdd2062b000ff5 r633_real_point_radial_observations.py
+    70b2cf435676f6260900b99fbf87676067c589ce r633_saved_height_covariances.py
+    d28348bc673130059193079861fe74ed06615ee3 r633_wiener_radial_products.py
+    c8ad48a452df504ba6df201e69a754a038a78d9b r633_material_hessian_sources.py
+    fc84006480ce29ac00f658fffcc277f53852d5a9 r633_physical_hessian_multipliers.py
+    9b3bb74849445e2da683718366bb72f6ac894bab r633_complete_radial_hessian_operator.py
+    015d32737c403d37f677aad9b73269cf663c3f50 r633-seventeen-compact-material-slots.json
+    PINS
+jobs:
+  price:
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        leaf: [14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35]
+        half: [0,1]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      RULE_SIDE: ${{ matrix.leaf }}
+      RULE_HALF: ${{ matrix.half }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Select the original physical material section
+        id: data
+        run: |
+          echo "group=$((RULE_SIDE / 4))" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: four-input-sections-${{ steps.data.outputs.group }}-48490772209
+          run-id: 48490772209
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/section-group
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-physical-annular-prices-48490772209
+          run-id: 48490772209
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - name: Verify the exact original faces and evaluate every cell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bash -euo pipefail -c "$VERIFY_SCIENCE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          src="$RUNNER_TEMP/science"
+          export CELLROOT="$RUNNER_TEMP/section-group/$RULE_SIDE"
+          mkdir -p "$RUNNER_TEMP/graphs"
+          cd "$RUNNER_TEMP/graphs"
+          python - "$src/r633-original-annular-observation-archives.json" <<'PYREAD'
+          import hashlib,json,os,sys
+          from pathlib import Path
+          root=Path(os.environ['CELLROOT'])
+          for k,expected in json.loads((root/'section-hashes.json').read_text()).items():
+              with (root/k).open('rb') as f: actual=hashlib.file_digest(f,'sha256').hexdigest()
+              if actual!=expected:raise ValueError(k)
+          layout=json.loads(Path(sys.argv[1]).read_text()); first,end,faces=layout['ranges'][int(os.environ['RULE_SIDE'])]
+          Path('limits').write_text(f'{first} {end}\n')
+          lines=[' '.join(map(str,layout['faces'][f'angular-prices-{s}-{k}'])) for s,k in faces]
+          Path('original-archives').write_text('\n'.join(lines)+'\n')
+          PYREAD
+          while read -r id digest; do
+            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+            echo "$digest  $id.zip" | sha256sum -c -
+            unzip -qjo "$id.zip" '*graph-*.npz' -d .
+            rm "$id.zip"
+          done < original-archives
+          read -r first end < limits
+          mid=$(((first+end)/2))
+          if test "$RULE_HALF" = 0; then end=$mid; else first=$mid; fi
+          python -u "$src/r633_complete_radial_hessian_operator.py" "$CELLROOT" "$PWD" "$RUNNER_TEMP/prior/all-real-material-slots.json" "$RUNNER_TEMP/prices/joint-radial-$first-$end.json" "$first" "$end"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/prices/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measured-radial-hessian-${{ matrix.leaf }}-${{ matrix.half }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/prices
+          if-no-files-found: error
+          retention-days: 7
+  join:
+    needs: price
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-physical-annular-prices-48490772209
+          run-id: 48490772209
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: measured-radial-hessian-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/results
+      - name: Combine all genuine radial observations with the original eight slots
+        run: |
+          set -euo pipefail
+          bash -euo pipefail -c "$VERIFY_SCIENCE"
+          export TMPROOT="$RUNNER_TEMP"
+          python - <<'PYJOIN'
+          import hashlib,json,os
+          from pathlib import Path
+          p=Path(os.environ['TMPROOT']); prior=p/'prior/all-real-material-slots.json'
+          assert hashlib.sha256(prior.read_bytes()).hexdigest()=='e30b78e71202a4c53c94295ffed417a3223e6679c3def2446c13253fca30bbcf'
+          data=json.loads(prior.read_bytes())
+          assert [x['cell'] for x in data]==list(range(4119))
+          targets={r['cell'] for r in data if r['physical'][3]>=.001 and r['method'] in ('seven heights and Wiener reciprocal','seven heights and energy reciprocal')}
+          values=[row for f in (p/'results').rglob('joint-radial-*.json') for row in json.loads(f.read_bytes())]
+          assert len(values)==len(targets)==1480 and {r['cell'] for r in values}==targets
+          for r in values:
+              i=r['cell'];assert 0<r['Hss']<=data[i]['physical'][3] and r['Hss']==min(data[i]['physical'][3],r['full'],r['change'])
+              data[i]['physical'][3]=r['Hss']
+          shell=json.loads((p/'science/r633-seventeen-compact-material-slots.json').read_bytes())
+          assert [x['cell'] for x in shell]==list(range(3142,3159))
+          for s in shell:
+              i=s['cell'];data[i]['physical']=[min(a,b) for a,b in zip(s['physical'],data[i]['physical'])]
+          receipts=[json.loads(line) for f in [*(p/'results').rglob('*.rules.jsonl'),*(p/'bk-rules').glob('*.rules.jsonl')] for line in f.read_text().splitlines()]
+          assert len(receipts)==45 and all(x['rootReadme']=='b9484a599d60e395cafa7258690df32bca330fc2' and x['topicReadme']=='7e2b93d66ee7dc61b0962cd6f2545dceb01daf12' for x in receipts)
+          assert {r['side'] for r in receipts}=={'joint'}|{f'{i}.{h}' for i in range(14,36) for h in (0,1)}
+          for row in data:row['passed']=max(row['physical'])<.001
+          out=p/'summary';out.mkdir()
+          for name,obj in [('complete-radial-hessian-prices',data),('complete-interior-source-rows',sorted(values,key=lambda r:r['cell'])),('complete-radial-hessian-pulls',receipts)]:
+              dest=out/(name+'.json');dest.write_text(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False)+'\n')
+              print(name,len(obj),hashlib.sha256(dest.read_bytes()).hexdigest())
+          print('COMPLETE_PHYSICAL_HESSIANS',sum(x['passed'] for x in data),'of',len(data),[max((r['physical'][k],r['cell']) for r in data) for k in range(8)],flush=True)
+          PYJOIN
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-joint-radial-hessian-${{ github.run_id }}
+          path: ${{ runner.temp }}/summary
+          if-no-files-found: error
+          retention-days: 7

@@ -96,3 +96,9 @@
 - 2026-12-10T07:29:17.843251+00:00；原生blob:none sparse实际pull --rebase @3ab98a517a1feed789d32b130d82f28f0ff31264；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
 
 - 2026-12-10T07:30:01.400534+00:00；原生blob:none sparse实际pull --rebase @afb9cb8d1e222b82df2d5041fafb6c78a063d4b7；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10 07:25:35.753277 UTC；full_matching只读blob:none/depth1原生pull --rebase @4f748587b85d681730a97bdc5b787786bd8e5c7f，根/题两blob同原；当前两个重复actual仍4a210bfafd29a2f638dade8268cf6c6c811f9d38/5148f8c4316b53354140d48e2b96fa2b5296f1cb，独立primary/science/execution/报告均核。Root亲读3313/3420B索引和680/728B facts，精确Git哈希2e16440d751712bed8e9764c0b185230f6c8f069/8ed82ab4b8095345bd5e810e2bba9b77a3702ac0。此为子代理实际pull，root另逐次记。
+
+- 2026-12-10 07:34–07:38 UTC；host再次502，原生发布构造尚未执行；已保完整plan/每源hash，接口恢复后接fresh main续交。五件joint源/正文/WF已独读，44范围对原表1480目标逐项核无漏重；此不冒作原生pull。
+
+- 2026-12-10 07:40:55 UTC；接口逐fresh HEAD@011edbd1dd45228c0b903e5ad701b2a683d967c6核根b9484a599d60e395cafa7258690df32bca330fc2/整题d33a4babf8855c833000d657e02379010c695947，题规7e2b93d66ee7dc61b0962cd6f2545dceb01daf12保持。保完整同题内容接最新main，接口核不计实际pull；最近root实际成功仍07:30:01，恢复即续。

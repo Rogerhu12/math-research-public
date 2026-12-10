@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T07:30:01.400534+00:00。未完成，继续闭题。**
-[截至78f045的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/78f04596327ea40b21859e89b43ea003309040f9/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至b5090a的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/b5090ade2c499078090928c6126c99bf7c880ac6/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -35,13 +35,17 @@
 [两闭方向/全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)原4119/25weak/六真行/phase全保，F/R det<−1.9329958132e−8、逆<22667；低ζ仍H¹域。[指定原源](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)selected Hilbert逆<1.219307e11、yFR<3.070240e−11、总ξ<1.887840e−7；literal高八槽<.000791964410。原粗annular0/4119失败保留；selected局部价格不代全源。
 [两完整真极盘](notes/2026-12-10-e68bc6c3-R633-observations-on-both-complete-physical-polar-disks.md)八槽南<.000172522375、北<.000884307439；各ray先用自己的原真权，CI48461396290实际复现。[两个cut](notes/2026-12-10-e68bc6c3-R633-one-sided-jets-at-both-physical-polar-interfaces.md)一侧八槽<.000156238/.000509174不证明旧场C²匹配。[新闭C²代表](notes/2026-12-10-e68bc6c3-R633-a-closed-representative-across-both-polar-interfaces.md)盘内.001 Hermite保height/参数/双gauge/phase，新盘八槽<.000213654/.000694849，完整H¹′新增<3.654e−14；这是新approx，未改原exact图。
 [2032整源](notes/2026-12-10-e68bc6c3-R633-the-complete-source-on-the-shared-material-element.md)八槽max<.000732608、CI48470479730同4b0caaeb…。[P5真补项](notes/2026-12-10-e68bc6c3-R633-the-radial-complement-of-the-complete-material-response.md)精确核|m|<.028、L1<.00766，CI48476214684同6c0c48…，原失败/14次实pull全部保。
-[两真转折与七元完整源](notes/2026-12-10-e68bc6c3-R633-the-full-material-source-on-both-turning-elements.md)原13观测、709实Fourier箱/8192格Bernstein、PAP Wiener gap/33真核保全部Gauss/高波/ηκ/gauge/χF。1216三Hess<.000800518/.000180855/.000060790，3159<.000332799/.000175960/.000051589，3035/3080同过，连2032五处。原七元失败和6232B实JSON/CI48480571589逐字复现保前证。[三真实外端比较](notes/2026-12-10-e68bc6c3-R633-a-Dirichlet-comparison-on-the-physical-exterior-elements.md)保全弱Gauss/两端/P5补项/七高度/33核及high/参数/gauge/phase；0/141/4118三个Hess分别<(.000969931,.000361700,.000236171)/(.000039918,.000140255,.000020335)/(.000506801,.000406054,.000182392)，连前五处共八元。6002B九分支实JSON39da2e…9189与两独立WF已存；52分片/102原图覆盖4119，19pilot实重测，17脉冲元3142..3158完整旧价保留另补。仅指定源已测元，不代全源/uniform球/全逆。
+[两真转折](notes/2026-12-10-e68bc6c3-R633-the-full-material-source-on-both-turning-elements.md)1216/3159/3035/3080及2032完整源八槽过；[三外端](notes/2026-12-10-e68bc6c3-R633-a-Dirichlet-comparison-on-the-physical-exterior-elements.md)0/141/4118同过，原6002B及CI48490772159复现保。原13观测/709Fourier/8192格/PAP/33核、high/参数/gauge/phase及全失败详固定前交接。
 
 [17真紧支元](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)3142..3158全部八槽<.001、max<.000893799465@3147，ξ三导/held/原参数/gauge/phase齐全。完整6035B JSON f7333117…89c6已存；独立CI48493032754成功，38槽仅1 ULP差(max1.085e−19)，所有metric检查相同，不能称逐字复现。
 **全4119实际合账root已读核**：[覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)、[54次真pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)。原2620，合17为2637/4119，余1482；Hss1481/Hst2槽未过，最坏.004130135267@1229/.001572806511@4116。52连续分片无漏/重，19pilot实重测、8冻结票全核；完整1114153B表SHA e30b78e7…bbcf与所有余区间保留，待同题压缩归档。54实际pull从06:51:45到06:59:46、两规均同；三外端CI48490772159成功。这里只是指定响应的全域价格，uniform强球和全逆仍缺。
+
+[真实有号径向乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)新PAP逆见证同时保2E·Hst、D·Htt及P(JF)，按同物理角的β评价行+L²余行合价，11×header/原每元差/真cubic半片/残差/8192连续补偿全付。1229/1498八槽同过，Hss<.000909747872/.000616582964；[完整pilot](notes/r508_physical_material_integral/r633-joint-physical-pilots.json)保两分支及全输入。44片只读原档精确覆盖1480候选，尚余1478待实测，4116/4117另证；不能把pilot算全扫/全源球或完整逆。
 
 ## 同零族与几何
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
 
 
+
+API rule/tree check 2026-12-10 07:40:55 UTC @011edbd1dd45228c0b903e5ad701b2a683d967c6; not a native pull.
