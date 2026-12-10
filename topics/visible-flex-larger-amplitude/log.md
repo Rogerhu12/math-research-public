@@ -99,3 +99,6 @@ Actual sparse pull/read f5e4d181d2466994c3e864df95b0c774bcb4980c, three rules un
 - 2026-12-10T07:35:40Z / Astra-larger-6b811939: consolidate14 exact source groups as15 same-topic relative aliases; verify all original bytes and ordinary-file exports, no science rerun.
 - Restore both pending R1559 canonical modules and the frozen stable R1511 b12-only continuation source; preserve original85-minute interruptions and all original words.
 - Actual native read 23467c9a6fe2ae4a84b729b7f0d1d991f363fe5a; three READMEs unchanged; every NFF requires immediate pull--rebase/read/retry. Full identities in notes/2026-12-10-exact-source-aliases.json.
+- R1561 proves twelve actual preimages and three independent shape forms at each of four true receiver normals. One global initial-normal lift cannot realize the finite receiver. World pose and whole metric are still open.
+- Archived complete native runs 48489943072, 48490601567, 48492770365, 48494970378 and all literal new producers. Workflow .github/workflows/larger-6b811939-osc-frozen-metric.yml registered those original budgets and the complete unchanged-array nonrigid audit 48497054417. See the R1561 physical note.
+- Native ordinary-git small-text publication through .github/workflows/larger-6b811939-publish-note.yml follows the reported terminal disconnect/502.

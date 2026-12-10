@@ -95,3 +95,5 @@
 ## R1560
 
 [Two possible finite boundary jets on the clamped quadratic-onset disk](results/R1560-the-clamped-polar-disk-has-only-two-finite-boundary-jet-branches.md). One-sided smooth solutions agree at the rim to every order with one of two embeddings. The different infinitely flat disk admits both endpoint germs and has a macroscopic pole-curvature obstruction.
+
+- [R1561](results/R1561-twelve-material-sheets-obstruct-a-single-target-sphere-lift.md). Four physical receiver-normal fibers contain twelve regular material points and three independent shape forms. Each obstructs a single rotation field depending only on the initial normal at any nontrivial R1548 receiver clock. [Original runs and contact checks](notes/2026-12-10-r1561-normal-sheets-and-finite-midpoint-budgets.md).
