@@ -441,6 +441,72 @@
         "audit107_relative_gram": 0.9333720577652448
       },
       "scientific_reruns": 0
+    },
+    "R1536": {
+      "proof": [
+        "b7f6c5117150d41caecfc0b4948924be738fca27",
+        13462
+      ],
+      "publication_text": [
+        "f8d39950e6fbadd27d0ec0401f6b562c9d06987e",
+        13530
+      ],
+      "supplement": [
+        "97962908865776f1f8c5cd1c3ce2b90f941f67f1",
+        6094
+      ],
+      "note": [
+        "992127f3041362b74311fe26d61444e3bdf7fb9f",
+        8049
+      ],
+      "scope": "Exact finite-degree tube rigidity via high-mode elimination and a regular finite-dimensional longitudinal ODE. Fixed-degree positive strain floor with fixed reach is qualitative. Full unrestricted periodic smooth kernel unknown; no convergence of tame inverse at N infinity assumed.",
+      "publication_run": "48443399309",
+      "records": [
+        {
+          "name": "marked_mobius_first_variation",
+          "source": "7089abf186869ef9ed3d5f340cb999f5c9f28e5e",
+          "source_bytes": 5871,
+          "raw": "65cf8c374c9b5a731c28da9d56d5cc87b104d999",
+          "raw_bytes": 1422,
+          "sha256": "dc53c23112c8996c0a1a20a135a9453fe4e420c43d3a322ea35bcfdbbb552d13",
+          "venue": "V8 g8:128",
+          "parameters": "Four pivoted-Householder solves; (k,m)=(3,5),(5,8), ordinary and a=.32+.08 exp(2iq); all fixed four mark velocities; full shifted audits."
+        },
+        {
+          "name": "periodic_complex_characteristic",
+          "source": "ce214944cd7bcb350ccdad58e525f93e79f83f4d",
+          "source_bytes": 3715,
+          "raw": "d721c2f642cb43e52b654ffe24f1d27988f54c48",
+          "raw_bytes": 1781,
+          "sha256": "0a2a61f1315b4d7c6404b6d6b7617dbe61c8a0e81f03013c09d0adcaa97f0aee",
+          "venue": "V8",
+          "parameters": "24/48/96 actual half-period q stations x 8 Newton cycles x 7 backtracking scales; independent (4N+3) audits; no interval existence claim."
+        },
+        {
+          "name": "marked_characteristic_first_variation",
+          "source": "1b7a7a8af9ae1f9b16ca62d53d8e9289507a7018",
+          "source_bytes": 6736,
+          "raw": "2466a67a8f145cd2a6583c201027a77b37b2c5a3",
+          "raw_bytes": 1072,
+          "sha256": "1365adaeab102ed9df800712f91af2e8fbca48eebfee03c54ff5bd65ac7fec2a",
+          "venue": "V8 g8:145",
+          "parameters": "Frozen 24-station periodic characteristic, original odd-even coefficients in source; (k,m)=(3,5),(5,8),(7,11) with 47x97/61x127/79x173 audits."
+        }
+      ],
+      "R1535_publication": {
+        "run": 48442306491,
+        "job": 148796903009,
+        "artifact": 16352733958,
+        "head": "20abc73293b5e5a8d1b6a373b30ddc67bbcb2aef",
+        "read": [
+          "2026-12-10T00:44:36Z",
+          "2e6a8e9432f760d0f59f31baefc76d4e31d92b04"
+        ],
+        "topic_before": 199521960,
+        "topic_after": 199562473,
+        "three_diffs_empty": true
+      },
+      "scientific_reruns": 0
     }
   },
   "operations": {
