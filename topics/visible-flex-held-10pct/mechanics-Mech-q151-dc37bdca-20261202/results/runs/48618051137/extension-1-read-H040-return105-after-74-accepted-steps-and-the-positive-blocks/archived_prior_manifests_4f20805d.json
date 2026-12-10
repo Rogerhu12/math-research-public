@@ -1,0 +1,8 @@
+{
+  "source_commit": "beb0de8bb0359c11a5dfedda873bcbaac6ed3cd7",
+  "retained_current_manifest": "results/runs/48618051137/extension-1-read-H040-return105-after-74-accepted-steps-and-the-positive-blocks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1730,
+  "tracked_directory_before_bytes": 199573252,
+  "registry_sha256": "9b1a3db45132d92f4b5d1ab324a5019d565ee2ef7bb38b020647f3c2b36821fa"
+}
