@@ -24,6 +24,12 @@ R303：完整两变量exchange、唯一所需rational H及精确T-Witt translati
 
 当前继续实际Witt全多项式、高部fixed coefficient及full-fiber trace；没有无限p非零。原全塔与Rubin线稿正在核原刊和µ输入，未将未公认BHKO预印本µ=0当已证；一般µ+λ/φ及两深度差无需它，仍未给中心阶≤3。
 
+## R305：全部 Witt 项和固定的原序列
+
+[完整证明](results/R57-three-hundred-fifth-supplement-the-witt-polynomial-parts-and-a-fixed-sequence-for-the-original-second-mixed-digit.md)在X=x²上把唯一正规H写成实际Witt Laurent正负部，并将完整原residue化为三个真polynomial parts A/B/C。原p=4m+3的exact bands为A:m−1..3m、B/C:m..3m+1，端点权2,−2,2；所有低部含26f4固定outer cubic恰被residue theorem消掉。
+
+用固定特征零F=z/w、Z=wζ、三个旧germs定义H_*,J,JlogF，得到 **S_n=h_(2n)−2Z_n(j_n+(4n−1)l_n)**，对每大inert p=4n−1，S_n整且 **2K_(2p,3)≡S_n modp**。唯一Z_n极、Gaussian phase及log correction均全保。原p-curvature也精确：(δ+Ψ−e_Q)^p=(H−e_Q)^p。root/global全12925B审。尚未证明无限prime indices的S_n模p非零；后续char0/分母研究不替它。
+
 ## 先权与文献
 
 母R1082 dbda48dc/b3eb2676和4ec5e805 R2 faf2508a已覆盖pure任意finite-depth whole界；pure/mixed坐标filtration不另认新whole定理。c8fa R1全Cartier窗口直接用，Source93新R2四fixed simple-pole rows/三leading混合卷积及third carry也直接用。7c14 R1 untruncated自然一矩指数已全文读，仍只等价刻画。
@@ -50,3 +56,5 @@ R303：完整两变量exchange、唯一所需rational H及精确T-Witt translati
 06:21 primary限流全队停至06:41:24原只读重试恢复。R303首原生写因ENOSPC成0B（已移除，源全保），依根8/17完整API登记；首次ref竞争移位，fresh main重基成功，非force。native06:56:51恢复actual并合入已发表稿。H/log/archive保全过程，不冒API或failed pull为actual。
 
 PAT仅瞬时CLI、不入文件。每完成结论即正常推；nFF立刻pull--rebase再推循环，每pull核README。双actual至少每小时。H<10000B/open<30000B/单文<100000B/log每条≤5行；两目标未完成持续执行。
+
+R304已正常推送：math9a8d4a841c1e6ad67802e498a7c4a4b6dc297814/main381e258105acfe753712322b7613733552108ebd/#85-7578154190。R305开始登记时host再次断连，完整12925B从已读工具缓存核hash，必要时依根8/17保全，不计API为pull。

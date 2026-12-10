@@ -209,3 +209,7 @@ Source92六渠道11076B及两scope5342/5620B根全文读；R302数学aaf026f2/ma
 ## 2026-12-10 UTC — R304 actual full-fiber trace and Source93
 原r可分degree p，different2p[T]及quartic作用给R TrF=2(2K_(2p,3))^(1/p)，全p枝保留；另真Nm W给单旧对数trace。root全5689B审，不从branch/top pole推NV，G1/G2 OPEN继续。
 Source93双actual06:42:59/06:46:01三rules同，native06:56:51恢复；API cap后原生精确1210/42leaves，公开/私有读scope详notes。R303 mainf1e48fd7/#85-7577769992已发并逐字回读，新增peer先权全读沿用。
+
+## 2026-12-10 UTC — R305 complete Witt parts and one fixed original sequence
+唯一正规H的Witt正负部、真A/B/C高带及covariant p-curvature全付，fixed outer cubic在完整residue中严格消；固定S_n含logF给每大p=4n−1的真正第二K模p。root/global全12925B审，c8fa/26f4先权全文沿用，G1/G2 OPEN继续。
+R304数学9a8d4a84/main381e2581/#85-7578154190已发；07:03:44 actual public pull9e59a43f、rules同。native再次断连时完整稿工具缓存核hash保全，不把API读当pull。

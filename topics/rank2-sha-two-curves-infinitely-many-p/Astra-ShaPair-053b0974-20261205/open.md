@@ -123,3 +123,5 @@ R302保全actual Honda shear及sigma极项，D2=2u^-2 K_(2p,3)^p modp；旧whole
 R303已将真正第二K写为全二点留数，并保精确T-Witt translation。全部old-character最高极至少一处不消，但其与dual φ″配出的完整留数仍可能零。接着求完整低极/交叉项及原period跨p输入；不得把全old-fiber的Cartier单位或最高极当原multiplicative投影非零。Source92再次核六渠道无原无限p定理。
 
 R304实际degree-p map的全field trace恰原第二scalar/R，每个非零fiber全部p点总和等价原读数。finite étale及different/trace-dual计算都已付；不能用原F非零、单个branch值、单old-label unit或trace pairing非退化替代指定full trace非零。继续fixed原whole系数的跨p输入。
+
+R305全部Witt/phase已付为同一固定序列S_n，p=4n−1时2K_(2p,3)≡S_n modp。现在缺口可直指这些prime indices的原两条S_n至少一条模p非零；char0非零、全固定formal series非零、单列或固定cubic非零均不提供所需估值。所有低度项严格消掉，只有已给精确growing三窗进入。
