@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
+
 [较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
 
 [真Beta旧口全部量规排除](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)：48541430974合并两条有向真轴、所有极高与真D，原−1/4至.42的正帽在所有凭.8845证宏的D₀≤2.948333336均不能实现精确径g。最后42个R窗Lx−Ly>.0119488257；小R另已兼覆。全时管双宏的旧实物仍在，但停止给其固定口添正帽，转同一真扫腰的新负曲率开发。不是ppm下界。
