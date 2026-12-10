@@ -36,6 +36,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-thirty-ninth-supplement-a-conductor-25-certificate-for-the-transverse-variable-alone.md)。在 5 处固定第一权为零。导子 25 的 1200 个环类给出三个精确矩阵，行列式模 151 为 76、69、53，覆盖全部剩余分支。
 
+## R440 — 固定第一权的四行矩阵与十二阶、十四阶整除
+
+[全证](results/R57-four-hundred-fortieth-supplement-a-fixed-first-weight-and-the-transverse-orders-twelve-and-fourteen.md)。第二角权取 1、7、13、19 倍，第一角权用同一个较大奇倍数。除有限条射线，所有子式全尾非零；普通匹配处四阶行列式至少 12n，全坏至少 14n。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -44,6 +48,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：固定第一权，利用第二权的反射，比较四个真中心值行的额外整除。
+下一步：把第二角权在研究素数处降到导子 p² 的实际环类二次矩，消去共同局部因子。
 
-最近读点：fca00232b4652216f483d83a92c0ba17f6db34f3
+最近读点：9c112072e122cd3d5201245ff257054ed9a634d8
