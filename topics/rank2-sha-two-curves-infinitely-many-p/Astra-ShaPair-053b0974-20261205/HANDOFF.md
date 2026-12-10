@@ -36,6 +36,10 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 
 [全文](results/R57-three-hundred-seventeenth-supplement-polynomial-reparametrizations-of-the-two-actual-weight-quotients.md)：R_d(P(x)) 对全部不同(d,P)在C_p(x)上代数独立；P有理系数p整、常数整、正首项、非常数。抽取代数行，按分式理想频率最高次逐层取范数，用绝对主控和相位差分，再按双符号分离素理想的Jacobian。任何无限指标集均无非平凡代数递推；不推中心二三阶非零。R316 dace2227全文同。继续负点和指定素位。
 
+## R318：共同真负权点
+
+[全证](results/R57-three-hundred-eighteenth-supplement-the-common-negative-point-of-the-two-original-pure-weight-quotients.md)：所有充分大惰p，1、R137(−1)、R219(−1)在Qbar上线性独立。S_G(−1/N)正是同标pX，分子用独立编号R159的真单位指数，两个dyadic参考在E₁的同一ω单位线上非零；合成域内三个不同角色投影经Brumer保线性独立。不推值代数独立或原中心阶。R317 ba7bba19逐字同。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,8 +52,8 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 - private_pull_observed_utc: 2026-12-10 08:53:05 UTC
 - native_public_read_commit: 00117ec71eb00b7c1ab1960da60c9743ce38ffb3
 - native_public_pull_observed_utc: 2026-12-10 08:59:37 UTC
-- api_public_read_commit: ac08161e21426d85a649db74297c351827a2b7c6
-- api_public_read_observed_utc: 2026-12-10 09:04:38 UTC (not a literal pull)
+- api_public_read_commit: 6ee8281cd29b53920232b9fa26238c7d8c4decbb
+- api_public_read_observed_utc: 2026-12-10 09:06:25 UTC (not a literal pull)
 
 [Source95](notes/source95-actual-sync-and-read-scope.md)双actual，三规则同。R313 math fddb96cc675fd733cf57eecdce399e258699a19f/main 7a6ebf8e685cec76bb972f390549ae7e8ff1d05c，08:36:23 actual 1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28两规则同。#85-7580458521 已于08:48:32恢复后补齐R308–315的提交号及范围。
 

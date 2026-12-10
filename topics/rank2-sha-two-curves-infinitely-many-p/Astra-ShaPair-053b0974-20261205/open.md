@@ -161,3 +161,6 @@ All the aligned holomorphic differences are integral on level 32. The two low li
 
 ### R317: simultaneous prescribed centers
 Algebraic independence even on infinite sample sets does not bound the common excess vanishing at the central point as the study prime varies. Need an arithmetic bound there. [R317](results/R57-three-hundred-seventeenth-supplement-polynomial-reparametrizations-of-the-two-actual-weight-quotients.md).
+
+### R318: logarithms at a common point
+The genuine negative values rule out algebraic linear dependence there. No upper bound for the valuations or order transfer from −1 to zero has been established. [R318](results/R57-three-hundred-eighteenth-supplement-the-common-negative-point-of-the-two-original-pure-weight-quotients.md).

@@ -344,3 +344,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.316.** [A holomorphic divided family on the actual tame level and its Frobenius relations](results/R57-three-hundred-sixteenth-supplement-a-holomorphic-divided-family-on-the-actual-tame-level-and-its-frobenius-relations.md). Every order of the corrected difference is integral in its actual weight. Includes the Frobenius identities, the low-weight corrections and the common unmarked projection on the Betti tests.
 
 - **R57.317.** [Polynomial reparametrizations of the two actual weight quotients](results/R57-three-hundred-seventeenth-supplement-polynomial-reparametrizations-of-the-two-actual-weight-quotients.md). Algebraic independence over C_p(x) for all distinct pairs, with integral constants and positive leading coefficients; no center-order deduction.
+
+- **R57.318.** [The common negative point of the two original pure-weight quotients](results/R57-three-hundred-eighteenth-supplement-the-common-negative-point-of-the-two-original-pure-weight-quotients.md). Algebraic linear independence of 1 and the two values at −1; separate from R317 functional independence.
