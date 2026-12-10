@@ -1,0 +1,286 @@
+name: Couple the nonlinear interior Dirichlet normal to all Cartesian metric equations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-nonlinear-feedback-from-the-full-inner-polar-disk.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Coupled cap normal ${{ matrix.input }} at ${{ matrix.phase }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2"]
+        phase: ["0",".16",".28"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: bb46aa805d52dc954484f6bb30bbe5240580b3c9
+      SCIENCE_INPUT: ${{ matrix.input }}
+      SAVED_PHASE: ${{ matrix.phase }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=6c3e1d153aa1f7a8a644e52e8a9a2d4483bc77a1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48599404737
+          name: larger-boundary-splines-${{ matrix.input }}-48599404737
+          path: ${{ runner.temp }}/exact-discrete
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48605783101
+          name: interior-traces-${{ matrix.input }}-3.5-48605783101
+          path: ${{ runner.temp }}/exact-discrete/inner
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate saved spline surfaces on three independent quadrature grids
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          git -C "$RUNNER_TEMP/actual-repo" show "6c3e1d153aa1f7a8a644e52e8a9a2d4483bc77a1:topics/visible-flex-larger-amplitude/scripts/r1604/physical_normal.py" > physical_normal.py
+          git -C "$RUNNER_TEMP/actual-repo" show '6c3e1d153aa1f7a8a644e52e8a9a2d4483bc77a1:.github/workflows/larger-6b811939-resolve-the-whole-cap-at-the-true-interior-trace.yml' > earlier.yml
+          python - <<'RESTORE_INNER'
+          from pathlib import Path
+          rows=Path('earlier.yml').read_text().splitlines()
+          a=next(i for i,v in enumerate(rows) if v.endswith("<<'EXACT_DISCRETE_SOURCE'"))
+          b=rows.index('          EXACT_DISCRETE_SOURCE')
+          Path('inner.py').write_text('\n'.join(v[10:] for v in rows[a+1:b])+'\n')
+          RESTORE_INNER
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Nonlinear cap Dirichlet response coupled to all three metric rows on the free inner annulus."""
+          import os,json,hashlib
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import BSpline
+          from scipy.sparse import csr_matrix,hstack,vstack,kron,diags
+          from scipy.sparse.linalg import spsolve
+          from scipy.optimize import least_squares
+          def blob(b):
+              return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          inner=Path('inner.py').read_bytes()
+          assert blob(inner)=='3932f841c5fbfb920f2ed66847857c6bd3789c98'
+          os.environ['INNER_CUT']='3.5'
+          ctx={}
+          exec(compile(inner.decode().split('past={}')[0],'verified_inner_definitions.py','exec'),ctx)
+          ann=ctx['base'];states=ctx['states'];word=ctx['word'];amps=ctx['amps']
+          qfine=ctx['q'];cut=3.5;case=os.environ['SAVED_PHASE']
+          index=({'.28':3,'.16':5,'0':7},{'.28':4,'.16':2,'0':0},{'.28':2,'.16':1,'0':0})[word][case]
+          alpha=amps[index]
+          direct=Path('inner/inner_dirichlet.npz').read_bytes()
+          assert hashlib.sha256(direct).hexdigest()==['23257d4710809cfc0420d93ea904f69f5da0ef583a93e791b79c3d0d17381ffb',
+                  'ead5982d3cebabb01cf9260a3d8e1a62c8f40c316ec79b8876f0cb3b6b97faf7',
+                  'dc5eda9627f865235654a6ad0e2ebea09d53d9075928968250d2df8bfae2b948'][word]
+          saved=np.load('inner/inner_dirichlet.npz')
+          baseco=saved['d%d'%index];warm=saved['c%d'%index]
+          # All dynamically active boundary heights are actual regular harmonic lifts.
+          # The original cosine time coordinate (frequency 2) remains fixed. All other
+          # permitted heights and all three Cartesian fields below the cut move together.
+          frequencies=np.arange(4,21,4 if alpha==0 else 2)
+          code=ctx['disk_src']
+          pos=code.index('        self.iz=z;self.ib=')
+          code=code[:pos]+'''        lifts=[]
+                  for order in boundary_modes:
+                      wave=np.exp(1j*order*q)
+                      first=order*y[:,None]**(order-1)*wave[None,:]/self.R
+                      second=order*(order-1)*y[:,None]**(order-2)*wave[None,:]/self.R**2
+                      lifts.append(record(first.real,-first.imag,second.real,-second.imag,-second.real))
+                  self.lifts=np.moveaxis(np.array(lifts),0,-1)
+                  self.original_z=self.z.copy()
+          '''+code[pos:]
+          capns={'__name__':'dirichlet_response','boundary_modes':frequencies,'boundary_coeff':baseco}
+          exec(compile(code,'actual_cap_jacobi.py','exec'),capns)
+          f=ctx['f'];Disk=capns['Disk']
+          
+          def deriv_action(problem,G,lifts):
+              a,b,l,m,n=G
+              A,B,L,M,N=lifts
+              z=lambda t:t[...,None]
+              return ((z(n)*L+z(l)*N-2*z(m)*M)/z(problem.det*problem.K)+
+                      2*(z(problem.bb*a-problem.ab*b)*A+z(problem.aa*b-problem.ab*a)*B)/z(problem.det))
+          
+          def normal(problem,fields):
+              return (problem.bb[-1,:,None]*fields[0,-1]-problem.ab[-1,:,None]*fields[1,-1])/np.sqrt(problem.bb[-1]*problem.det[-1])[:,None]
+          
+          def trig_sample(qold,v,qnew):
+              orders=np.fft.fftfreq(len(qold),1/len(qold)).astype(int)
+              co=np.fft.fft(v,axis=0)/len(qold)*np.exp(-1j*qold[0]*orders)[:,None]
+              return np.real(np.exp(1j*np.outer(qnew,orders))@co)
+          
+          class Response:
+              def __init__(self,n,m):
+                  self.p=Disk(f,cut,n,m,3*n+7,8*m+24)
+                  self.h=Disk(f,cut,n,m,3*n+21,12*m+40,True)
+                  old={(j,i):warm[k] for k,(j,i) in enumerate((j,i) for j in range(0,25,2) for i in range(14))}
+                  self.v=np.array([old.get(tag,0.) for tag in self.p.labs])
+              def solve(self,trace,with_jac=True):
+                  p,h=self.p,self.h
+                  for obj in (p,h):obj.z=obj.original_z+obj.lifts@trace
+                  sol=least_squares(lambda v:p.calc(v,alpha),self.v,jac=lambda v:p.calc(v,alpha,True),x_scale='jac',
+                                  max_nfev=25,xtol=4e-13,ftol=4e-13,gtol=5e-12)
+                  self.v=sol.x;a=h.audit(self.v,alpha)
+                  if a['min_hessian']<=0 or a['maxgrad']>=.999999:raise ValueError('cap candidate outside elliptic graph')
+                  U=h.state(self.v,alpha)[0]
+                  N=normal(h,U[...,None]);mat=None
+                  if with_jac:
+                      G=p.state(self.v,alpha)[0]
+                      lift=deriv_action(p,G,p.lifts).reshape(-1,len(frequencies))
+                      coeff=np.linalg.lstsq(p.calc(self.v,alpha,True),-lift,rcond=2e-12)[0]
+                      mat=normal(h,h.lifts+h.B@coeff)
+                  diag={k:a[k] for k in ['res','capC','maxgrad','min_hessian']}
+                  return N[:,0],mat,diag
+          
+          def knots(n):return np.r_[np.zeros(5),np.linspace(0,1,n+1),np.ones(5)]
+          def basis(x,q,n,J):
+              xi=np.log(np.cosh(2*x))/np.log(np.cosh(2*cut))
+              xp=2*np.tanh(2*x)/np.log(np.cosh(2*cut))
+              xpp=4*(1-np.tanh(2*x)**2)/np.log(np.cosh(2*cut))
+              bs=BSpline(knots(n),np.eye(n+5),5)
+              y=bs(xi);dy=bs(xi,1)*xp[:,None];ddy=bs(xi,2)*xp[:,None]**2+bs(xi,1)*xpp[:,None]
+              h=np.stack([y,dy,ddy]);v=np.stack([x[:,None]*y,y+x[:,None]*dy,2*dy+x[:,None]*ddy])
+              tags=[];op=[[] for _ in range(6)]
+              for axis in range(3):
+                  for k in range(0,2*J+1,4 if alpha==0 else 2):
+                      if axis==1 and k==0:continue
+                      arg=k*q-(np.pi/2 if axis==1 else 0)
+                      trig=np.array([k**j*np.cos(arg+j*np.pi/2) for j in range(3)])
+                      angular=np.zeros((3,len(q),3));angular[:,:,axis]=trig
+                      if axis<2:
+                          sign=1 if axis==0 else -1
+                          angular[1,:,1-axis]+=sign*trig[0]
+                          angular[2,:,1-axis]+=2*sign*trig[1]
+                          angular[2,:,axis]-=trig[0]
+                      radial=v if axis==2 else h
+                      ids=np.arange(n+5)
+                      if axis==2 and (k==2 or (k!=0 and k not in frequencies)):ids=ids[:-1]
+                      tags.extend((axis,k,int(j)) for j in ids)
+                      for i,(dx,dq) in enumerate([(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]):
+                          op[i].append(kron(csr_matrix(radial[dx][:,ids]),csr_matrix(angular[dq].reshape(-1,1)),format='csr'))
+              return tags,[hstack(x,format='csr') for x in op]
+          
+          def saved_base(x,q):
+              world=ann['project'](x,q,alpha).reshape(6,-1,3)
+              _,op=ann['basis'](x,q,ctx['n'],ctx['J'],alpha)
+              coef=states['p%d_2'%index]
+              return np.array([p+(a@coef).reshape(-1,3) for p,a in zip(world,op)])
+          
+          class Model(ann['Join']):
+              def __init__(self,n,J,audit=False):
+                  self.n=n;self.J=J;self.amp=alpha
+                  self.x=x=cut*np.linspace(0,1,(4 if audit else 2)*n+9)
+                  nq=(7 if audit else 4)*J+19
+                  self.q=q=(np.arange(nq)+(.273 if audit else 0))*np.pi/nq
+                  self.base=saved_base(x,q);self.tags,self.ops=basis(x,q,n,J)
+                  A,H,D,*_=ann['known'](x[:,None],q)
+                  self.a,self.b,self.c=(1/D).ravel(),(-H/(A*D)).ravel(),(1/A).ravel()
+                  self.wc=.028;self.ws=.3;self.nq=nq
+                  Q=np.arange(self.base.shape[1]-nq,self.base.shape[1])
+                  ax=1/D[-1];aq=-H[-1]/(A[-1]*D[-1])
+                  self.N0=ax*self.base[1,Q,2]+aq*self.base[2,Q,2]
+                  self.Nmat=diags(ax)@self.ops[1][3*Q+2]-diags(-aq)@self.ops[2][3*Q+2]
+                  self.trace=np.zeros((len(frequencies),len(self.tags)))
+                  for c,(a,k,j) in enumerate(self.tags):
+                      if a==2 and j==n+4 and k in frequencies:
+                          row=np.flatnonzero(frequencies==k)[0]
+                          self.trace[row,c]=-cut
+              def set_response(self,response,trace,weights):
+                  N,J,diag=response.solve(trace,True)
+                  self.Nref=trig_sample(response.h.q,N[:,None],self.q)[:,0]
+                  self.DN=trig_sample(response.h.q,J,self.q)
+                  self.anchor=trace.copy();self.w=weights
+                  self.jseam=csr_matrix(self.Nmat-self.DN@self.trace)
+                  return diag
+              def evaluate(self,y,jac=False):
+                  base=self.ev(y,jac)
+                  gap=self.N0+self.Nmat@y-self.Nref-self.DN@(self.trace@y-self.anchor)
+                  if jac:return np.r_[base[0],self.w*gap],vstack([base[1],self.w*self.jseam],format='csr')
+                  return np.r_[base,self.w*gap]
+              def diagnostics(self,y,response):
+                  n,_,z=response.solve(self.trace@y,False)
+                  exact=trig_sample(response.h.q,n[:,None],self.q)[:,0]
+                  gap=self.N0+self.Nmat@y-exact
+                  return dict(annulus=self.ev(y,audit=True),cap=z,
+                              true_numeric_normal=float(abs(gap).max()),rms_normal=float(np.mean(gap**2)**.5),
+                              dynamic_heights=(self.trace@y).tolist())
+          
+          def transfer(old,values,new):
+              out=dict(zip(old.tags,values));fields={}
+              for key in {(axis,k) for axis,k,j in old.tags}:
+                  axis,k=key;c=np.array([out.get((axis,k,j),0.) for j in range(old.n+5)])
+                  spl=BSpline(knots(old.n),c,5)
+                  for mid in (np.arange(old.n)+.5)/old.n:spl=spl.insert_knot(mid)
+                  fields[key]=spl.c
+              return np.array([fields[(a,k)][j] if (a,k) in fields else 0. for a,k,j in new.tags])
+          
+          report=[];past=None
+          for n,J,dn,dm in [(9,4,8,8),(18,8,12,10)]:
+              model=Model(n,J);test=Model(n,J,True);res=Response(dn,dm)
+              y=np.zeros(len(model.tags)) if past is None else transfer(*past,model)
+              mu=1e-5
+              if past is None:
+                  tr=model.trace@y;origN,originalJ,_=res.solve(tr,True)
+                  step=np.zeros_like(tr);step[0]=2e-6
+                  nplus,_,_=res.solve(tr+step,False)
+                  nminus,_,_=res.solve(tr-step,False)
+                  err=float(np.max(np.abs((nplus-nminus)/4e-6-originalJ[:,0])))
+                  print("CAP_JACOBI_CHECK",word,case,err,flush=True)
+              for block,weight in enumerate((2.,4.,6.,8.)):
+                  trace=model.trace@y
+                  info=model.set_response(res,trace,weight)
+                  for it in range(7):
+                      v,j=model.evaluate(y,True)
+                      M=(j.T@j).tocsc();dg=M.diagonal().clip(1e-6);g=j.T@v
+                      for trial in range(12):
+                          dx=spsolve(M+diags(mu*dg,format='csc'),-g)
+                          dtrace=model.trace@dx
+                          # Bound change in all rim Hessian moments of the nonlinear physical boundary
+                          # before a new cap solve refreshes its Dirichlet Jacobian.
+                          actual=model.trace@(y+dx)-trace
+                          if np.sum(abs(actual)*frequencies**2)>.055:mu*=4;continue
+                          v1=model.evaluate(y+dx)
+                          if v1@v1<v@v:y+=dx;mu=max(1e-10,mu*.32);break
+                          mu*=6
+                      else:break
+                  diag=test.diagnostics(y,res);report.append(dict(n=n,J=J,block=block,**diag))
+                  print("CLOSED_LOOP_CAP_DN",word,case,n,block,json.dumps(diag,allow_nan=False),flush=True)
+                  Path('closed_loop.json').write_text(json.dumps(report,allow_nan=False))
+                  np.savez_compressed('closed_loop.npz',actual_cartesian=y,cap_response=res.v,boundary_delta=model.trace@y)
+              past=model,y
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u d4.py
+          sha256sum closed_loop.json closed_loop.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coupled-inner-cap-${{ matrix.input }}-${{ matrix.phase }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/exact-discrete/closed_loop.json
+            ${{ runner.temp }}/exact-discrete/closed_loop.npz
+          retention-days: 90
