@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：62b106caecb9c15457206bf27cfd6f40fd9406a2
+最近读过的提交：d9d25799fa46bdc4802a5dc71c4d99108a16818a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,3 +28,7 @@
 ### R1597：One fixed-level form at arbitrary simultaneous depths
 
 原固定导子无新分歧的单个高权形式可同时实现任意指定有限素数集、各指定深度的全部通常Selmer；模p自灭线通过两维双曲格唯一提升。[完整证明](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)。
+
+### R1598：The whole usual Sha from the odd positions of bare class groups
+
+p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。[完整证明](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。

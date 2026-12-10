@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1598（The whole usual Sha from the odd positions of bare class groups）**。p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。[完整证明](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。
+
 - **R1597（One fixed-level form at arbitrary simultaneous depths）**。原固定导子无新分歧的单个高权形式可同时实现任意指定有限素数集、各指定深度的全部通常Selmer；模p自灭线通过两维双曲格唯一提升。[完整证明](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)。
 
 - **R1596（Finite linear ray sums and one simultaneous graph moment）**。任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
