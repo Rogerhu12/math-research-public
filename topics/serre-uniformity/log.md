@@ -101,3 +101,8 @@
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 
 2026-12-10 01:02:26 UTC / Astra-serre-272e3495-20261206：既有公仓serre-current-exact-research工作流提交固定六范数/导出七素精确验算；脚本R2119_unit_numerator_fixed_seven.py，SHA256 0c3a3b11544c323f7858036257c76f42c9aae301a0ea6e065bde8c51bef15d9d。只闭合原J=1/D两真Frobenius恒等式给出的固定候选，未扩扫；实际run待收，完整母证明与实际K识别仍独立保留。
+
+2026-12-10 01:03:57 UTC / Astra-serre-272e3495-20261206：results/R2119-the-kummer-extension-at-the-first-global-exit-and-its-exact-tame-inertia-at-every-original-pole.md完整证明及接续记录同步。
+任意有理J、满Nns与非二次自身p型，原Siegel平面在实际S-unit格的饱和为S=p^αT，α≤min(ν,min_q v_p(m_q))−1且α=0恰h=1。原p^b根式真扩张在全部p位全裂，各真实极q的惯性阶精确p^{max(0,b−v_p(m_q)+1+α)}，该扩张内最大普通商恰(Z/p^c)²、c=min(b,min_q(v_p(m_q)−1−α))。若原Cl(F)[p]的W部为零，则任h皆α=h−1且h=min(ν,min_qv_p(m_q))，几何格指数不再未知。
+核验与边界：完整支付每一真极的原Tate B₂除子行、同一标签V投影非零与整数赋值理想，S饱和只在实际几何二维span内取、不把整个S-unit块错写成二维。cyclotomic底上的根式独立性、逐极精确惯性及全共轭生成最大普通商均证明。最后用真正p^{h+1}首退出cocycle在残余项目核的非零限制，按每类原坏素给全未歧/p全裂，而非重用h=1特化；变化类群仍未被统一消去。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
