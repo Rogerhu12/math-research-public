@@ -151,6 +151,83 @@ class Paths(bank.Graph):
         z=p[1:];self.y=np.maximum(0.,1.-np.sum(z*z,axis=1));self.y[self.y<1e-12]=0.
         self.v=np.arctan2(z[:,1],z[:,0])/TAU;self.pts={}
         zz,_=self.native(0.);self.lower=2*bank.RNEW*np.sin(np.minimum(np.pi/2,bank.mag(zz[self.i]-zz[self.j])/(2*bank.RNEW)))
+def turn_profile(W,rim,indices,theta,alpha,length_ratio):
+    from scipy.optimize import linprog
+    from scipy.special import comb
+    from scipy.integrate import simpson
+    def basis_control(u):
+        q=np.sin(u)**2;d=6;j=np.arange(d+1)
+        B=comb(d,j)*q[:,None]**j*(1-q[:,None])**(d-j)
+        z=np.arange(d);C=comb(d-1,z)*q[:,None]**z*(1-q[:,None])**(d-1-z)
+        Bj=d*(np.c_[np.zeros(len(u)),C]-np.c_[C,np.zeros(len(u))])
+        return np.sin(2*u)[:,None]*B,2*np.cos(2*u)[:,None]*B+np.sin(2*u)[:,None]**2*Bj
+    def intervals(lim,n):
+        twist=np.linspace(-np.pi,np.pi,n);k=np.hypot(lim[:,None]/2,twist);active=k<np.pi
+        d=np.cos(alpha[:,None]/2+twist);y=np.cos(k);s=np.divide(y,d,out=np.zeros_like(y),where=abs(d)>1e-14)
+        lo=np.maximum(-1.,np.max(np.where(active&(d>1e-14),s,-np.inf),axis=1))
+        hi=np.minimum(1.,np.min(np.where(active&(d< -1e-14),s,np.inf),axis=1))
+        if np.any(lo>hi) or np.any(active&(abs(d)<=1e-14)&(y>2e-13)):return None
+        high=np.maximum(abs(lo),abs(hi));low=np.maximum(0.,np.maximum(lo,-hi))
+        return 2*np.arccos(np.clip(high,-1.,1.)),2*np.arccos(np.clip(low,-1.,1.))
+    m=1+int(indices.max());u=TAU*np.arange(m)/m;uz=rim.rim(u,1.);un=np.angle(-1j*uz[:,1]);phi,_=basis_control(un)
+    i,j=indices.T;sign=np.where((j-i)%m<=m//2,1.,-1.)
+    B=(phi[j]-phi[i])*sign[:,None];grid=np.linspace(0.,TAU,2053)
+    # rho_t(theta)=(1-t)*rho_0(theta)+t*rho_1(theta) at each old normal angle.
+    # The exact all-time radius inequality reduces to the two endpoint inequalities in theta.
+    ar=np.linspace(0.,TAU,4097);_,D=basis_control(ar);rt=rim.p.scale[0]*rim.terminal.evaluate(ar)[2]
+    AA=np.vstack((D,-D));bb=np.r_[rt/bank.RNEW-1.,np.full(len(ar),.9999999)]
+    def solve(q,objective=None):
+        box=intervals(q*length_ratio,513)
+        if box is None:return None
+        low,high=box
+        sol=linprog(np.ones(B.shape[1]) if objective is None else objective,A_ub=np.vstack((AA,B,-B)),b_ub=np.r_[bb,high-theta,theta-low],
+                    bounds=[(0.,.035)]*B.shape[1],method='highs')
+        return sol.x if sol.success else None
+    lo=0.;hi=1.25;coef=solve(hi)
+    if coef is None:return dict(feasible=False,upper=hi)
+    for _ in range(20):
+        mid=(lo+hi)/2;c=solve(mid)
+        if c is None:lo=mid
+        else:hi=mid;coef=c
+    # Independently price the new tangent field and both original waist witnesses.
+    fine=np.linspace(0.,np.pi/2,4097)
+    z=rim.rim(fine,1.);speed=abs(z[:,1]);ang=np.unwrap(np.angle(-1j*z[:,1]/speed));P,der=basis_control(ang);best=coef.copy()
+    gain=simpson((speed*np.sin(ang))[:,None]*P,x=fine,axis=0)
+    # Reinvest a small amount of the best angle margin to maximize a guaranteed signed width gain.
+    limit=max(hi+2e-6,min(1.,hi+.035))
+    more=solve(limit,-gain)
+    if more is not None and gain@more>gain@coef+1.e-10:coef=more
+    new=ang+P@coef
+    old_shape=[simpson(speed*np.sin(ang),x=fine),simpson(speed*np.cos(ang),x=fine)]
+    new_shape=[simpson(speed*np.sin(new),x=fine),simpson(speed*np.cos(new),x=fine)]
+    db=((z[:,1].conj()*z[:,2]).imag/speed**2)*(1+der@coef)
+    gap=limit if np.any(coef!=best) else hi
+    passed=False
+    for _ in range(14):
+        b=intervals(gap*length_ratio,2049)
+        trial=theta+B@coef
+        if b is not None and np.max(np.maximum(b[0]-trial,trial-b[1]))<4e-9:passed=True;break
+        gap+=.00002
+    from fractions import Fraction
+    from math import factorial,prod
+    deg=len(coef)-1
+    I=[Fraction((2**(deg-j+1))*factorial(deg),factorial(j)*prod(2*k+3 for k in range(j,deg+1))) for j in range(deg+1)]
+    if sum(I)!=Fraction(2,3):raise ArithmeticError('true angular Bernstein width integrals')
+    def floor(z):
+        if hasattr(z,'k') or hasattr(z,'kernel'):
+            num=z.radius if hasattr(z,'k') else z.r
+            return z.alpha*z.mu*num+(1-z.alpha)*floor(z.old)
+        return z.radius
+    cr=rim.p.scale[0]*floor(rim.terminal);unit_width=sum(v*Fraction.from_float(float(c)) for v,c in zip(I,coef))
+    slope=2*np.max(coef)+deg*np.max(abs(np.diff(coef)))
+    return dict(feasible=True,coefficients=coef.tolist(),angle_argument='old outward normal angle at the same time and material',
+                disk_radius_floor_from_actual_floating_parameters=cr,width_gain_per_unit_certified_terminal_radius=str(unit_width),
+                maximum_absolute_extra_turn_derivative_bound=float(slope),smallest_frame_budget_coefficients=best.tolist(),sampled_budget=[lo,hi],
+                macro_budget_window=limit,signed_width_gain_linear_sample=float(gain@coef),additional_signed_initial_displacement_budget=float((gain@coef)/.6),
+                independent_budget=gap,independent_budget_passed=passed,initial_axes=old_shape,
+                new_axes=new_shape,terminal_curvature_radius_sampled_minimum=float(np.min(speed/db)),
+                minimum_turn_rate_on_independent_quadrant=float(db.min()),maximum_angle_change=float(np.max(P@coef)),
+                scope='different physical waist candidate only; it has not replaced the completed registered cap field')
 def phase_frame_bounds(W,rim,graph,data):
     # The initial LC parallel map is ordinary sphere transport on its measured Gauss path.
     p=data['coord'];edges=graph.e+1;bd=data['index']
@@ -239,7 +316,8 @@ def phase_frame_bounds(W,rim,graph,data):
                         both_spin_lifts_excluded_by_length=int(np.sum(~np.isfinite(bend))),closed_great_circle=float(np.max(np.maximum(theta,added)/lim)),spinor_bound=float(np.max(bridge/lim)),
                         largest_addition=float((req[kk]-theta[kk])/lim[kk]),pair=I[ii].tolist(),pair_with_largest_addition=I[kk].tolist(),
                         length=float(graph.L[ids[ii]]),alpha=float(a[ii]),theta=float(theta[ii])))
-    return dict(paths=len(I),length_difference_collocation_and_independent_Gauss=float(max(abs(rawlength-graph.L[ids]))),normal_closure_vertical=err,normal_mesh_jump=jump,angle_difference_two_meshes=float(max(abs(np.angle(np.exp(1j*(w-w0)))))),
+    new_waist=turn_profile(W,rim,idx,theta,a,lim)
+    return dict(paths=len(I),material_waist_vertex_indices=idx.tolist(),initial_parallel_angles=w.tolist(),initial_path_length_over_radius=lim.tolist(),terminal_normal_angles=theta.tolist(),new_curvature_profile=new_waist,length_difference_collocation_and_independent_Gauss=float(max(abs(rawlength-graph.L[ids]))),normal_closure_vertical=err,normal_mesh_jump=jump,angle_difference_two_meshes=float(max(abs(np.angle(np.exp(1j*(w-w0)))))),
                 sampled_rows=out,scope='necessary for exact fixed g; no claim of a directed numerical bound or of connection stability at one ppm')
 def linecheck(W,rim,t,co):
     y=np.array([.01212,.02813,.05109,.08433]);v=np.array([.00934,.23411,.47487,.72124])
