@@ -459,3 +459,5 @@
 2026-12-10 13:49:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1606补证：The full ordinary Hecke depletion and the integral Mellin square。普通Serre–Tate微分的去Euler测度平方比与原Katz比分歧仅为常单位和一次群元平移。
 
 2026-12-10 13:49:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1606补证：The first Hermite ratio in either reduction type。两型首个Hermite比赋值减一等于目标水平系数赋值；比值赋值为一充分给原主部零。
+
+2026-12-10 13:49:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：The actual Cauchy singularities。Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代数对数极点的距离由真实同源给出。
