@@ -1,0 +1,14 @@
+{
+  "name": "H080-sync657-equilibrated-quadratics-in-the-original-ball",
+  "script": "H080_sync657_check_three_saved_equilibrated_ball_solves_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_sync657_check_three_saved_equilibrated_ball_solves_4f20805d.json",
+    "--plan-sha256",
+    "773fe2e2f565852abb072d8b3f0208980f405167809340b8d186cef86631554d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

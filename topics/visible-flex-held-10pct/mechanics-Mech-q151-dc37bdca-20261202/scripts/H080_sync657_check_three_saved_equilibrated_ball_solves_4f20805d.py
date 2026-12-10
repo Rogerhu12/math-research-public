@@ -1,0 +1,127 @@
+"""Check shifted solves on three saved coupled matrices. No shell, contact, pose solve or trial evaluation."""
+import argparse
+
+from hashlib import sha256
+
+import json
+import os
+from pathlib import Path
+import traceback
+from zipfile import ZipFile
+
+import numpy as np
+import scipy
+from scipy import linalg
+
+import read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d as reader
+
+HERE = Path(__file__).resolve()
+BASE = HERE.parents[1]
+OUT='H080_s657_three_saved_equilibrated_models.json'
+producer = reader.producer
+check, raw, signed = producer.check, reader.raw, producer.signed
+
+
+def investigate(bank,core,doc,frame,W,rows,item,ray,solver):
+    i=item['i']
+    check(item['source'][0]==core.FOLDER+'/surface_search/'+str(i)+'/direction.npz',
+          'Different source directory')
+    meta,a=reader.named_arrays(bank.get(item['source'][0],item['source']))
+    m=meta['positive32_coupled_model']
+    tag,mats=reader.named_arrays(bank.relative(core.FOLDER,m['matrix']))
+    owner={k:meta[k] for k in ('i','plan','endpoint','operator','x','d','g','radius','potential_Nmm')}
+    H,g,x,d,v=mats['matrix'],a['g'],a['x'],a['d'],a['delta']
+    check(meta==item['original'] and m==item['model'] and i==meta['i'] and
+          meta['operator']==frame['operator'] and meta['plan']==doc['physical_plan'][1] and
+          m['original_seed']==doc['seed'] and m['epoch']==tag['owner']['epoch'] and
+          not m['exact_current_hessian'] and tag['owner']['source_order']==32 and
+          tag['owner']['owner']==owner and tag['owner']['shift_method']==core.DIRECTION and
+          m['shift']==meta['shift'] and m['radius']==meta['radius'] and
+          H.shape==(652,652) and v.shape==g.shape==(652,) and x.shape==(657,) and d.shape==(2,) and
+          raw(H)==m['matrix_sha256'] and raw(g)==m['g']==meta['g']==raw(mats['g']) and
+          raw(v)==m['delta']==raw(mats['delta']) and raw(x)==meta['x'] and raw(d)==meta['d'],
+          'Different stored local data')
+    R=m['radius']
+    sym=.5*(H+H.T)
+    q=_ref.matrix_size(H)
+    t=np.diag(sym)
+    if np.min(t)>0:
+        a=1./np.sqrt(t)
+        spec=linalg.eigvalsh((a[:,None]*sym)*a[None,:])
+        q.update(equilibrated_range=[float(spec[0]),float(spec[-1])],
+                 nonpositive=int(np.count_nonzero(spec<=0)))
+    base,sel=ray.proposal(H,g,v,m['shift'],R)
+    def cmp(w,length):
+        return dict(model=_ref.algebra(w,sym,g,length),delta=raw(w),
+                    physical=_ref.displacement(w,W,rows,x,d))
+    comparisons=[]
+    for rr in [R,1.e-6,1.e-4,1.e-3]:
+        w,stats=solver.try_step(H,g,rr)
+        if w is not None:
+            stats.update(cmp(w,rr),cosine_with_original=float(w@v)/float(np.linalg.norm(w)*np.linalg.norm(v)))
+        comparisons.append(stats)
+    return dict(i=i,point=[raw(x),raw(d)],matrix=m['matrix'],matrix_stats=q,g=raw(g),
+                observed_inf=_ref.peak(g),stored=cmp(v,R),same_ray=cmp(base,R),
+                proposals=comparisons)
+
+
+def run(a):
+    global _ref
+    req=[a.plan.resolve().relative_to(BASE).as_posix(),a.plan_sha256]
+    p=json.loads(signed(req))
+    check(p['entry']==[HERE.relative_to(BASE).as_posix(),sha256(HERE.read_bytes()).hexdigest()] and
+          p['reader']==reader.actual() and p['producer']==producer.actual() and
+          p['case']==os.environ['CASE'] and producer.CORE==p['core'],'Different experiment')
+    core,ray,solver,_ref=[producer.module(p[k]) for k in ('core','ray','solver','inputs')]
+    check(_ref.reader is reader and ray.DIRECTION==core.DIRECTION,'Different physical reader')
+    doc=json.loads(signed(p['observed']))
+    restore=json.loads(signed(p['restore']))
+    binding=restore['execution_binding']
+    arc=p['archive']
+    check(doc['producer']==restore['entry']==p['producer'] and doc['read_complete'] and
+          doc['physical_plan']==restore['plan'] and
+          doc['accepted_count']==restore['accepted_count']==61 and doc['current_point']==restore['current_point'] and
+          doc['primary_source']=='g5t512_rect32' and doc['adjacent_source']=='g5t512_rect16' and
+          doc['original_W_retained'] and doc['natural_reference'] is None and
+          doc['archive']==restore['archive']==binding['archive']==arc and
+          doc['execution']==[arc[k] for k in ('run_id','job_id','source_commit')] and
+          restore['readback']==[Path(p['observed'][0]).name,len(signed(p['observed'])),p['observed'][1]],
+          'Different accepted sequence')
+    prefix=Path(p['observed'][0]).parent
+    items={}
+    for name,n,h in doc['direction_pages']:
+        check(Path(name).name==name,'Unsafe model page')
+        page=signed([(prefix/name).as_posix(),h])
+        check(len(page)==n,'Changed direction page')
+        for row in json.loads(page)['members']:
+            check(row['i'] not in items,'Repeated proposal')
+            items[row['i']]=row
+    check(sorted(items)==list(range(48,max(items)+1)) and max(items) in (60,61),'Different original steps')
+    a.grid_dir.mkdir(parents=True,exist_ok=True)
+    path=a.grid_dir/'positive32_model_archive.zip'
+    history=producer.module(reader.TRANSPORT).original_download(binding,path)
+    check(path.stat().st_size==arc['archive_bytes'] and sha256(path.read_bytes()).hexdigest()==arc['archive_sha256'],
+          'Different model archive')
+    with ZipFile(path) as z:
+        bank=reader.Archive(z)
+        frame,W,rows,_,physical=_ref.inputs(bank,core,doc,restore)
+        samples=[investigate(bank,core,doc,frame,W,rows,items[i],ray,solver) for i in (52,56,max(items))]
+    core.save(a.out/OUT,dict(request=req,source=producer.execution(),archive=arc,
+        models=samples,physical=physical,original_count=doc['accepted_count'],
+        original_job=history,computed_shell_fields=0,new_accepted_steps=0,model_comparisons_only=True))
+
+
+if __name__=='__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    for key in ('plan','grid-dir','out'):
+        parser.add_argument('--'+key,type=Path,required=True)
+    parser.add_argument('--plan-sha256',required=True)
+    args = parser.parse_args()
+    args.out.mkdir(parents=True,exist_ok=True)
+    try:
+        run(args)
+    except Exception as error:
+        body = dict(type=type(error).__name__,error=str(error),trace=traceback.format_exc()[-4800:])
+        (args.out/'H080_s657_model_comparison_stop.json').write_text(
+            json.dumps(body,sort_keys=True,allow_nan=False)+'\n',encoding='utf-8')
+        raise

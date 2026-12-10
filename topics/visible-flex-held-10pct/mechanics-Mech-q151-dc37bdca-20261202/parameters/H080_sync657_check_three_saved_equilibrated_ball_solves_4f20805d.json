@@ -1,0 +1,48 @@
+{
+  "case": "H080-sync657-equilibrated-quadratics-in-the-original-ball",
+  "entry": [
+    "scripts/H080_sync657_check_three_saved_equilibrated_ball_solves_4f20805d.py",
+    "77b1c433a94396b4da39984356ab1da0ca24627b43089db2ac6465ccae8f35e1"
+  ],
+  "reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ],
+  "inputs": [
+    "scripts/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
+    "a370f6223dfcf7879347bc99db80f38238d0f91c3c1a7dd7afccd533173fd98a"
+  ],
+  "solver": [
+    "scripts/equilibrate_coupled_ball_step_at_the_original_radius_4f20805d.py",
+    "6ff2e96457bb32e32c54d78f479994c1db5a269f5c1b1bcd6456f9254bc7f6dd"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "core": [
+    "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+    "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc"
+  ],
+  "ray": [
+    "scripts/propose_H080_sync657_along_the_original_shifted_direction_4f20805d.py",
+    "787ec060f8883a700bda5a2d211e9911605cacd55343933786771031792428c0"
+  ],
+  "observed": [
+    "results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/output/actual_H080_sync657_saved_basis_positive32_epoch.json",
+    "c3c3807214af113648ef9f665b4a1ca23c28a999fa792cd6b1089bebd51e098b"
+  ],
+  "restore": [
+    "results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+    "1658142bed75f6ad1e7da2209d6b19f3cc9eec92fbc985b3bd2aea742ade7846"
+  ],
+  "archive": {
+    "archive_bytes": 144748191,
+    "archive_id": 16409329839,
+    "archive_name": "q151-extension-48507250296-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_sha256": "8ba3c4196926ae02fa56582922041e2ee75a9d221a8791ae8ba9ed765f8e6b4e",
+    "job_id": 149016253060,
+    "run_id": 48507250296,
+    "source_commit": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+  }
+}
