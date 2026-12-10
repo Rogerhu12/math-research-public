@@ -425,3 +425,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 647 — H020 K12三矩阵逐位差与控制行定位
 
 [原始数值和来源](notes/batch647_H020_K12_actual_input_difference_and_literal_control_tests_4f20805d.json)。以642原矩阵输入为准，按606保全原15953569350的7×3555实测行取前六行；两组列序已逐签。K12、16、相位16、20、24（后两级另取F15）只读6行，记录每组位差/逐行绝对与相对差。原2ad95f338…的reference_chart前段独立积六行，另用两组行空间薄QR计算‖Qx−Qy(QyᵀQx)‖₂比较最大主角正弦。CPU支持时另设Haswell和/或关闭AVX512F作运算顺序诊断；不复算变形场、旧刚度或用H8的W。
+
+## Batch 648 — H060去程110°至125°的同角两手读数
+
+[原始数值和来源](notes/hand120_4f20805d.md)。从工程根执行 node scripts/H060_convert_signed_upper_moments_to_two_finger_loads_4f20805d.mjs，核4b740ae3…原段；力臂换算与积分不增加平衡场或替代原门。

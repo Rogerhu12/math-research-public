@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。646已主线 `9aee546b65e0850d2153dc43242fe96cf5e8f52b`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。647已主线 `d1f9716d0fa74d5b5b9083ac622e10c1761ac879`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -53,6 +53,8 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 633两job核628和265°，629恢复合格数0。634五软指实测余量均未过；H6直读模板未绑。[原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)
 
 646仅试几何速度与逐位差，未接生产。[原始数值和来源](notes/batch646_sampled_two_derivative_angular_groups_4f20805d.json)
+
+648同角腰/端力换算及负功[原始数值和来源](notes/hand120_4f20805d.md)。
 
 ## 下一步
 

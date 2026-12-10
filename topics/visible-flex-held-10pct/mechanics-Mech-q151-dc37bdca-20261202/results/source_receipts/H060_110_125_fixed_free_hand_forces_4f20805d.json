@@ -1,0 +1,63 @@
+{
+  "source": [
+    "REPORT.md",
+    "4b740ae3beea12342dbdf74e7b68e2e807c57eeb",
+    "11.2",
+    "329e55517eeb79fe07ddc873ef4d190f33e7dbbe7ea69f26a3cf236b91adc373"
+  ],
+  "registration": "results/runs/47798504521/extension-1-read-H060-fixed-free-125-and-the-signed-115-120-125-window/output/actual_H060_fixed_free_125_after_the_measured_120.json",
+  "precision": "Printed precision of the registered four simultaneous readings.",
+  "controls": [
+    {
+      "theta_deg": 110,
+      "finger_radial_N": 8.10605,
+      "upper_M_Nm": -0.196634098,
+      "tangential_N_at_5_10_15_mm": [
+        19.6634098,
+        9.8317049,
+        6.554469933333333
+      ]
+    },
+    {
+      "theta_deg": 115,
+      "finger_radial_N": 7.80634,
+      "upper_M_Nm": -0.209652391,
+      "tangential_N_at_5_10_15_mm": [
+        20.965239099999998,
+        10.482619549999999,
+        6.988413033333333
+      ]
+    },
+    {
+      "theta_deg": 120,
+      "finger_radial_N": 7.36537,
+      "upper_M_Nm": -0.210954962,
+      "tangential_N_at_5_10_15_mm": [
+        21.0954962,
+        10.5477481,
+        7.0318320666666665
+      ]
+    },
+    {
+      "theta_deg": 125,
+      "finger_radial_N": 6.7650305,
+      "upper_M_Nm": -0.200135846,
+      "tangential_N_at_5_10_15_mm": [
+        20.0135846,
+        10.0067923,
+        6.671194866666667
+      ]
+    }
+  ],
+  "trapezoid_110_120_J": {
+    "step10": -0.03556885546054359,
+    "step5": -0.03608005026841443,
+    "delta_pct": 1.4168350766361173
+  },
+  "next_120_125_J": -0.01793722031070961,
+  "trapezoid_110_125_step5_J": -0.054017270579124047,
+  "comparison": "Only the signed trapezoid for the 110 to 120 degree interval is compared, using the same accepted 5 degree controls; not an independent continuation or a whole cycle loss.",
+  "free_end": true,
+  "sign": "Torque on shell for increasing theta. A negative value calls for restraining the shell.",
+  "new_equilibria": 0
+}
