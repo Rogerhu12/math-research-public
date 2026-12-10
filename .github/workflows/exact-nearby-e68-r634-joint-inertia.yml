@@ -1,0 +1,47 @@
+name: Common coercive subspaces of both full terminal forms
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-joint-inertia.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PULL_RULES: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    git diff --exit-code 6ca87415936647a893e6ea85735f96498077e27f HEAD:README.md --
+    git diff --exit-code 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md --
+jobs:
+  jointly:
+    timeout-minutes: 25
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Read the two instruction files before the finite elimination
+        run: |
+          bash -euo pipefail -c "$PULL_RULES"
+          cp -a "$PHYS" "$RUNNER_TEMP/turn-lib"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the two real symmetric forms and enclose the full simultaneous spectrum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16416257609/zip" > "$RUNNER_TEMP/common.zip"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          python -u "$RUNNER_TEMP/turn-lib/r634_joint_terminal_inertia.py" "$RUNNER_TEMP/common.zip"
