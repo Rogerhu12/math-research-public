@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 7019fa3dba16943c8dba6a580cc987c0873d64e7
+Latest README comparison: 3fd8828b778e326d3f640c5e3ead9b352a9ac888
 
 [Previous full handoff](https://github.com/Rogerhu12/math-research-public/blob/734c8d4a53e35569751dd97f7314d2633c071c3d/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current result index](results.md). R1600 has the frozen initial D4 sphere with $D_0<3.28$, known initial reach, and a $.664$ displacement conditional on reaching its adjacent intrinsic mirror. R1601 gives the whole-metric development thresholds. R1604/R1606 give actual elliptic polar disks and true interface traces. R1610 permits both boundary harmonics; R1614 bounds the true horizontal disk's reach above $.5509$. R1594 and the R1588 polar-stroke sphere remain separate physical inputs.
 
@@ -31,3 +31,5 @@ The fixed full metric between the true R1600 polar caps and the waist, all-time 
 [R1628](results/R1628-exact-material-area-form-on-the-thick-broad-quarter-screw.md) proves that **every** registration of the original broad endpoints has common-metric spectral error $>.0035$. A corrected closed torus movie has the exact pointwise area form, all-time reach $>.1D_0$, marked motion $>.20827D_0$ and image separation $>.08167D_0$. [Center curve changes and signed variation](notes/2026-12-10-r1628-physical-areas-and-directed-variation.md) leave the two remaining strain components uncontrolled.
 
 [R1629](results/R1629-two-curvature-constraints-at-an-open-glancing-sector-of-the-matched-sphere.md) shows that a one-sided $C^{3,\alpha}$ extension, $\alpha>1/2$, of the broad R1624 inner plane arc must exceed curvature $1.3$ by $r=1.241$. The unbent outer arc cannot enter the second negative-curvature drop in this class. [Whole physical polar disks and oblique ruling lines](notes/2026-12-10-r1629-whole-polar-disks-and-moving-rulings.md) give narrower inner sectors and moving outer folds, with the common-metric attachments still open.
+
+[R1632](results/R1632-a-conformal-gap-on-the-thick-torus-with-any-material-registration.md) excludes every registration and pointwise conformal change of the two broad endpoint metrics, including the R1628 correction. Three [closed-form energy estimates](notes/2026-12-10-r1632-whole-surface-energy-bounds-from-closed-forms.md) force a common spectral error $>.025709$. A new realization must change at least one conformal class.

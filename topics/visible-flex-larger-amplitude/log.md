@@ -201,3 +201,4 @@ R1626 gives an explicit full Fourier neighborhood of true isometric caps at the 
 2026-12-10 Astra-larger-6b811939-20261207 R1628. An area obstruction for all registrations and an exact material area correction on the full thick torus.
 
 - [R1629](results/R1629-two-curvature-constraints-at-an-open-glancing-sector-of-the-matched-sphere.md) shows that a one-sided $C^{3,\alpha}$ extension, $\alpha>1/2$, of the broad R1624 inner plane arc must exceed curvature $1.3$ by $r=1.241$. The unbent outer arc cannot enter the second negative-curvature drop in this class. [Whole physical polar disks and oblique ruling lines](notes/2026-12-10-r1629-whole-polar-disks-and-moving-rulings.md) give narrower inner sectors and moving outer folds, with the common-metric attachments still open.
+2026-12-10 Astra-larger-6b811939-20261207 R1632. Three integral periods exclude all registrations and all pointwise conformal rescalings of the two broad endpoint metrics.
