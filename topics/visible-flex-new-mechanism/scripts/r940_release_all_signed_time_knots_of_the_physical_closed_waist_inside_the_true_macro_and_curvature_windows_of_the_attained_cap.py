@@ -1,0 +1,248 @@
+"""Vary the physical waist angle independently at each material time and propagate its true derivative across the cap."""
+from pathlib import Path
+from fractions import Fraction
+from copy import copy
+import numpy as np
+from scipy.linalg import solve_triangular
+from r940_extend_the_attained_changed_closed_waist_harmonically_across_the_entire_five_step_cap_and_repair_the_true_three_dimensional_world import (
+    DiskWorld,DiskAudit,Extension,TurningWaist,TIMES,TAU,bank,at,tensor,Points,restore,Paths,block)
+from r940_install_a_frame_compatible_terminal_turning_profile_with_no_loss_of_either_material_waist_witness_on_the_whole_attained_cap import add_angle
+class StagedTurn:
+    def __init__(self,rim,c):
+        self.rim=rim;self.c=np.asarray(c);self.fields={}
+        if np.any(self.c[0]):raise ValueError('changed initial material boundary')
+    def field(self,t):
+        t=float(t)
+        if t not in self.fields:
+            v=at(t,self.c)/t if t else 0.*self.c[0]
+            self.fields[t]=TurningWaist(self.rim,v)
+        return self.fields[t]
+    def position(self,u,t):return self.field(t).position(u,t)
+    def frames(self,u,t):return self.field(t).frames(u,t)
+class Column(TurningWaist):
+    def __init__(self,field,index):
+        super().__init__(field.rim,np.eye(len(field.c[0]))[index])
+        self.field=field
+    def terms(self,u,t):
+        g=self.rim.rim(u,t);theta=np.angle(-1j*g[:,1]);basis,b1,*_=add_angle(theta,self.c)
+        actual=at(t,self.field.c);angle,a1,*_=add_angle(theta,actual);b=(g[:,2]/g[:,1]).imag
+        tang=np.exp(1j*angle)*g[:,1];acc=np.exp(1j*angle)*(g[:,2]+1j*a1*b*g[:,1])
+        return 1j*basis*tang,1j*basis*acc+1j*b1*b*tang
+    def velocity(self,u,t):return self.terms(u,t)[0]
+    def frames(self,u,t):
+        k=(float(t),u.tobytes())
+        if k not in self.frame_values:
+            p=self.position(u,t);v,a=self.terms(u,t);six=block(np.stack((p,v,a),axis=1));self.frame_values[k]=(0.*six,six)
+        return self.frame_values[k]
+def make_fields(base,rim,c,m,independent=False):
+    turn=StagedTurn(rim,c);ext=Extension(base,rim,c[-1],m);ext.turn=turn
+    deriv=[]
+    if independent:
+        for j in range(len(c[0])):
+            col=Extension(base,rim,c[-1],m);col.turn=Column(turn,j);col.grid=ext.grid;deriv.append(col)
+    return ext,deriv
+def energy_jac(energy,t,Sigma,deriv):
+    q=energy.q;c=np.zeros((bank.M,3));E,U,X,inv,j,sc=energy.solve(t,c)
+    wa=solve_triangular(energy.l0,U.T,lower=True).T
+    left=solve_triangular(energy.l0,E,lower=True);A=solve_triangular(energy.l0,left.T,lower=True).T-np.eye(10)
+    err=A[energy.ij]*energy.factor;Q=q.p;y,v=bank.inverse(Q.y,Q.v,at(t,energy.W.F.mc))
+    _,_,J,_=bank.map2(y,v,at(t,energy.W.F.mc));w=Points(energy.W.F.W.p,y,TAU*v).w
+    dn=np.stack((w[0],TAU*w[1]),axis=1);dm=np.stack((Q.p.w[0],TAU*Q.p.w[1]),axis=1)
+    tr=np.linalg.inv(J).swapaxes(-1,-2)*dn[:,None,:]/dm[:,:,None]
+    tangent=np.stack([tr@f.delta(t,y,v,Sigma)[:,1:3] for f in deriv],axis=-1)
+    out=np.zeros((len(err),len(deriv)));a,b=energy.ij
+    for weight,d,ix in zip(q.weights,q.d,q.ix):
+        grad=wa[q.cell].swapaxes(-1,-2)@d;up=grad@inv[ix];aa=inv[ix]@X[ix];vel=up@X[ix]
+        gg=np.einsum('nki,nki->nk',grad[:,a],up[:,b])
+        stress=gg[:,:,None,None]*aa[:,None]-up[:,a,:,None]*vel[:,b,None,:]-up[:,b,:,None]*vel[:,a,None,:]
+        stress*=((weight*j[ix])[:,None]*sc[ix])[:,None,:,None];stress*=energy.factor[None,:,None,None]
+        out+=np.einsum('nrab,nabc->rc',stress,tangent[ix])
+    return err,out
+def price_jets(z,inv,D):
+    G,_,n,k,V=tensor(z);T=z[:,1:3];iG=np.linalg.inv(G);E,P=np.linalg.eigh(inv@G@inv.swapaxes(-1,-2));e=inv.swapaxes(-1,-2)@P
+    gram=[];focal=[]
+    for j in range(2):
+        v=e[:,:,j];dT=np.einsum('ni,nijk->njk',v,D[:,1:3]);vel=np.einsum('ni,nij->nj',v,T);gram.append(2*np.einsum('nj,njk->nk',vel,dT))
+        v=V[:,:,j];vx,vy=v.T;vv=np.stack((vx*vx,2*vx*vy,vy*vy),axis=1)
+        vel=np.einsum('ni,nij->nj',v,T);dT=np.einsum('ni,nijk->njk',v,D[:,1:3]);h=np.einsum('ni,nij->nj',vv,z[:,3:])
+        be=(iG@T@h[:,:,None])[:,:,0]
+        dn=np.einsum('nj,nijk->nik',n,D[:,1:3]);ddh=np.einsum('ni,nijk->njk',vv,D[:,3:])
+        focal.append(bank.RNEW*(np.einsum('nj,njk->nk',n,ddh)-np.einsum('ni,nik->nk',be,dn)-2*k[:,j,None]*np.einsum('nj,njk->nk',vel,dT)))
+    return E-1.,np.stack(gram,axis=1),bank.RNEW*k,np.stack(focal,axis=1)
+
+def contact_jac(z,DD,r):
+    from scipy.spatial import cKDTree
+    G,_,n,_,_=tensor(z);X=z[:,0];dX=DD[:,0];T=z[:,1:3]
+    nt=np.einsum('nj,nijk->nik',n,DD[:,1:3]);dn=-np.einsum('nji,nik->njk',T.swapaxes(-1,-2)@np.linalg.inv(G),nt)
+    vals=[];jac=[];mirror=np.array([1.,1.,-1.])
+    def nearest(a,b,da,db,limit,same):
+        k=min(20,len(b));dist,ind=cKDTree(b).query(a,k=k)
+        ii=np.repeat(np.arange(len(a)),k);jj=ind.ravel();ds=dist.ravel()
+        keep=(ds>1e-10)&(ds<1.2*limit)
+        if same:keep&=ii!=jj
+        ix=np.flatnonzero(keep)
+        if not len(ix):return
+        sel=ix[np.argsort(ds[ix])[:90]];i,j=ii[sel],jj[sel]
+        x=(a[i]-b[j])/ds[sel,None]
+        vals.extend((1.-ds[sel]/limit).tolist());jac.extend((-np.einsum('ni,nik->nk',x,da[i]-db[j])/limit).tolist())
+    for sign in (-1.,1.):
+        a=X+sign*r*n;da=dX+sign*r*dn
+        for m,same in ((np.ones(3),True),(mirror,False)):
+            nearest(a,X*m,da,dX*m[None,:,None],r,same)
+    b=X-r*n;db=dX-r*dn
+    for m,same in ((np.ones(3),True),(mirror,False)):
+        nearest(X+r*n,b*m,dX+r*dn,db*m[None,:,None],2*r,same)
+    return np.array(vals),np.array(jac).reshape(-1,DD.shape[-1])
+def signed_angular_data(root,aux,rim,c):
+    from flint import arb,ctx
+    from r940_enclose_the_two_true_curvature_radius_endpoints_of_a_material_turning_profile_on_the_changed_closed_equal_speed_waist import terminal_box,initial_lower,ar,bounds,two_versions,out
+    from math import comb
+    ctx.prec=136;arc=np.load(next(root.rglob('true-015-material-waist-angular-brackets.npz')));P=bounds(*map(ar,arc['P']));scale=two_versions(rim.p.scale[0],2*arb.pi()/P)
+    rf,_=terminal_box(rim,aux,P,scale);R=ar(bank.RNEW);R0=initial_lower(root,scale,R)
+    n=1536;h=arb.pi()/(2*n);d=len(c)-1;S=[arb(0) for _ in c];C=S.copy();Q=S.copy();local=[]
+    for i in range(n):
+        th=h*bounds(ar(i),ar(i+1));x=th.sin()**2;zz=1-x;rho=rf(th);v=(2*th).sin()
+        B=[comb(d,j)*x**j*zz**(d-j) for j in range(d+1)]
+        B1=[comb(d-1,j)*x**j*zz**(d-1-j) for j in range(d)]
+        dp=[2*(1-2*x)*B[j]+4*x*zz*d*((B1[j-1] if j>0 else 0)-(B1[j] if j<d else 0)) for j in range(d+1)]
+        for j in range(d+1):
+            S[j]+=h*rho*th.sin()*v*B[j];C[j]+=h*rho*th.cos()*v*B[j];Q[j]+=h*rho*v*v*B[j]
+        local.append([out(rho)[0]]+[out(v) for v in dp])
+    # Inputs to the finite optimizer are outward-rounded binary numbers; certification below recomputes the inequalities in exact rationals.
+    return dict(initial_radius_lower=out(R0)[0],required_radius=out(R)[1],waist_support_cells=local,
+                short_weights=[out(x) for x in S],long_weights=[out(x) for x in C],long_quadratic=[out(x)[1] for x in Q])
+def confirm(c,d,budget):
+    Q=Fraction.from_float;r=Q(d['required_radius']);r0=Q(d['initial_radius_lower']);rmin=None;orient=None
+    for i,cc in enumerate(c):
+        t=Fraction(i,len(c)-1);v=list(map(Q,cc))
+        for row in d['waist_support_cells']:
+            upper=sum(z*Q(pair[1 if z>=0 else 0]) for z,pair in zip(v,row[1:]))
+            lower=sum(z*Q(pair[0 if z>=0 else 1]) for z,pair in zip(v,row[1:]))
+            g=(1-t)*r0+t*Q(row[0])-r*(1+upper);o=1+lower
+            rmin=g if rmin is None else min(rmin,g);orient=o if orient is None else min(orient,o)
+    v=list(map(Q,c[-1]))
+    def lin(k):return sum(z*Q(q[0 if z>=0 else 1]) for z,q in zip(v,d[k]))
+    marked=Fraction('0.62127229997')+lin('short_weights')-Fraction(3,10)*Fraction(budget['diameter_upper'])
+    unmarked=Fraction('0.31017')+lin('long_weights')-sum(z*z*Q(w)/2 for z,w in zip(v,d['long_quadratic']))
+    return dict(certified=bool(min(rmin,orient,marked,unmarked)>0),radius_margin=str(rmin),orientation=str(orient),
+                marked_margin=str(marked),unmarked_margin=str(unmarked))
+
+def derivative_check(W,rim,c,m,sigma):
+    E,der=make_fields(W,rim,c,m,True);j=4;t=float(TIMES[j]);y=np.r_[.011,.063,.31,.66,.94];v=np.r_[.04,.817,.442,.66,.53]
+    vec=np.array([.7,-.3,.4,.2,-.8,.66,-.51]);h=2e-6;d=0.*c;d[j]=vec
+    a=make_fields(W,rim,c+h*d,m)[0].delta(t,y,v,sigma);b=make_fields(W,rim,c-h*d,m)[0].delta(t,y,v,sigma)
+    analytic=sum(v0*f.delta(t,y,v,sigma) for v0,f in zip(vec,der))
+    err=np.max(abs((a-b)/(2*h)-analytic)/(1+abs(analytic)))
+    if err>3e-6:raise ArithmeticError(('whole new angle-column derivative',err))
+    return float(err)
+def solve_direction(W,rim,co,c,m,sigma,P0,H,kept,directed,budget,trust):
+    from scipy.optimize import linprog
+    from scipy import sparse
+    times=np.unique(np.r_[TIMES,np.linspace(0.,1.,13)]);n=len(c)-1;d=c.shape[1];D=n*d;N=2*D+5
+    ext,cols=make_fields(W,rim,c,m,True);V=DiskWorld(W,co,ext,sigma);P=bank.Graph.__new__(bank.Graph)
+    for k in ('e','i','j','L','lower','y','v'):setattr(P,k,getattr(P0,k))
+    P.W=V;P.pts={};E=bank.MatrixEnergy(V,16,37);blocks=[];rhs=[]
+    def add(X,b):
+        if len(b):
+            blocks.append(sparse.csr_matrix(X));rhs.extend(np.asarray(b,float).ravel().tolist())
+    def lift(rows,t,slack,offset):
+        if not len(rows):return
+        rows=np.asarray(rows).reshape(-1,d);C=np.zeros((len(rows),D));k=int(np.clip(np.searchsorted(TIMES,t,'right')-1,0,n-1));a=(t-TIMES[k])/(TIMES[k+1]-TIMES[k]);center=at(t,c)
+        if k:C[:,(k-1)*d:k*d]+=(1-a)*rows
+        C[:,k*d:(k+1)*d]+=a*rows
+        A=np.zeros((len(rows),N));A[:,:D]=C;A[:,D:2*D]=-C;A[:,2*D+slack]=-1.
+        add(A,np.asarray(offset).ravel()+rows@center)
+    y=np.unique(np.r_[.001,.003,.01,.02,.033,.05,.075,.12,.18,.27,.4,.54,.7,.85,.95,.982,.996,(np.arange(22)+.37)/22]);u=(np.arange(41)+.21)/41
+    yy,vv=np.meshgrid(y,u,indexing='ij');mesh=np.c_[yy.ravel(),vv.ravel()]
+    for t in times[1:]:
+        t=float(t);p=np.vstack((mesh,np.asarray(sorted(kept.get(t,[]))).reshape(-1,2)));p=p[p[:,0]<1.]
+        q=V.any(t,p);DD=np.stack([f.delta(t,p[:,0],p[:,1],sigma) for f in cols],axis=-1)
+        g,J,k,K=price_jets(q.z,q.inv,DD)
+        for val,mat,slack,th in ((g,J,0,0.),(k,K,1,.993)):
+            val=val.ravel();mat=mat.reshape(-1,d);sel=np.unique(np.r_[np.argsort(abs(val))[-105:],np.arange(0,len(val),max(1,len(val)//48))])
+            lift(mat[sel],t,slack,th-val[sel]);lift(-mat[sel],t,slack,th+val[sel])
+        cur,Jac=contact_jac(q.z,DD,bank.RNEW);lift(Jac,t,2,-cur)
+        # Compare every actual marked edge, with the same initial reference paths at every time.
+        x,v=bank.inverse(P.y,P.v,at(t,V.F.mc));p0=V.any(t,np.c_[x,v]);wp=np.stack([f.delta(t,x,v,sigma)[:,0] for f in cols],axis=-1)
+        dd=p0.z[P.i,0]-p0.z[P.j,0];dist=bank.mag(dd);Dlen=np.einsum('ni,nik->nk',dd/dist[:,None],wp[P.i]-wp[P.j])
+        er=dist/P.L-1;el=1-dist/P.lower
+        for val,mat in ((er,Dlen/P.L[:,None]),(el,-Dlen/P.lower[:,None])):
+            ids=np.argsort(val)[-105:];lift(mat[ids],t,3,-val[ids])
+        e,de=energy_jac(E,t,sigma,cols);v=e/max(np.linalg.norm(e),1e-10)
+        lift(np.vstack((v@de,de,-de)),t,4,np.r_[-v@e,-e,e])
+        V.cache.clear()
+    R=directed['required_radius'];r0=directed['initial_radius_lower'];B=np.array([v[1:] for v in directed['waist_support_cells']],float)
+    rr=np.array([v[0] for v in directed['waist_support_cells']]);C=B[:,:,0];U=B[:,:,1]
+    for j,t in enumerate(TIMES[1:]):
+        A=np.zeros((len(B),N));b=j*d;e=b+d;A[:,b:e]=U;A[:,D+b:D+e]=-C;add(A,((1-t)*r0+t*rr)/R-1.)
+        A[:,b:e]=-C;A[:,D+b:D+e]=U;add(A,np.full(len(B),.995))
+    base=c[1:].ravel();I=np.eye(D);tr=np.c_[I,-I,np.zeros((D,5))]
+    add(tr,base+trust);add(-tr,-base+trust)
+    # This lower quadratic support for the long semiaxis stays valid for both signs.
+    S=np.array(directed['short_weights']);A=np.array(directed['long_weights']);Q=np.array(directed['long_quadratic'])
+    Z=np.zeros((2,N));Z[0,D-d:D]=-S[:,0];Z[0,2*D-d:2*D]=S[:,1]
+    cap=.075;Z[1,D-d:D]=-A[:,0]+.5*cap*Q;Z[1,2*D-d:2*D]=A[:,1]+.5*cap*Q
+    add(Z,[.62127229997-.3*float(Fraction(budget['diameter_upper']))-1e-7,.31017-1e-7])
+    # The zero tensor and all geometric thresholds below use an epigraph for the actual maximum residual category.
+    sol=linprog(np.r_[np.full(2*D,.000005),1.,3.,1.5,2.4,.65],A_ub=sparse.vstack(blocks),b_ub=rhs,
+                bounds=[(0.,cap)]*(2*D)+[(0.,None)]*5,method='highs')
+    if not sol.success:return None,dict(message=sol.message,total_rows=len(rhs))
+    cc=np.vstack((0.*c[0],(sol.x[:D]-sol.x[D:2*D]).reshape(n,d)))
+    return cc,dict(total_rows=len(rhs),predicted=sol.x[-5:].tolist(),objective=float(sol.fun))
+
+def main(root,aux,out):
+    import json
+    W,rim,old,tab,five=restore(root,aux)
+    prior=json.loads(next(aux.rglob('whole_five_step_world_with_literal_disk_extension_of_its_new_waist_and_actual_three_component_corrections.json')).read_text())
+    if 'independent' not in prior:raise ValueError('only the independently measured complete physical cap can be continued')
+    add=np.array(prior['coeff']);co=old+add
+    if np.any(add[0]) or np.any(old[0]):raise ValueError('a different initial world requires its own diameter and metric')
+    _,budget=bank.diameter_radius(W.s);coef=np.array(prior['angular_controls']);c=np.outer(TIMES,coef)
+    m=prior['m'];sigma=prior['sigma'];directed=signed_angular_data(root,aux,rim,coef)
+    out.mkdir(exist_ok=True);file=out/'signed_waist_angle_changes_at_every_true_time_knot_on_the_complete_attained_fifth_sphere.json'
+    fd=derivative_check(W,rim,c,m,sigma);kept={}
+    for t,y,v in prior['kept']:
+        if y<1.:kept.setdefault(float(t),set()).add((y,v))
+    zero=np.zeros_like(co);record=dict(initial_direction_error=fd,base_angular_controls=c.tolist(),old_xyz_coefficients=add.tolist(),budget=budget,
+                                      angular_cell_count=len(directed['waist_support_cells']),moment_enclosures={k:v for k,v in directed.items() if k!='waist_support_cells'},
+                                      base_waist_enclosure=confirm(c,directed,budget),steps=[],trials=[],controls=c.tolist())
+    stamp=lambda:file.write_text(json.dumps(record));stamp()
+    data=np.load(next(aux.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
+    ext=make_fields(W,rim,c,m)[0]
+    oldext=Extension(W,rim,coef,m)
+    y=np.array([.008,.053,.16,.55,.89,.97]);v=np.array([.03,.117,.671,.804,.55,.73])
+    discrepancy=max(np.max(abs(oldext.delta(float(t),y,v,sigma)-ext.delta(float(t),y,v,sigma))) for t in np.linspace(0.,1.,15))
+    if discrepancy>1e-9:raise ArithmeticError(('the attained true stationary profile was not restored',discrepancy))
+    V=DiskWorld(W,co,ext,sigma);P0=Paths(V,data,22)
+    def audit(v,nt,nn,nu,energy_size,contacts):
+        P=bank.Graph.__new__(bank.Graph)
+        for k in ('e','i','j','L','lower','y','v'):setattr(P,k,getattr(P0,k))
+        P.W=v;P.pts={}
+        E=bank.MatrixEnergy(v,*energy_size);H=DiskAudit(v,nn,nu,.421)
+        return H.aggregate(zero,np.unique(np.r_[TIMES,np.linspace(0.,1.,nt),tab['time']]),P,E,kept,True,contacts)
+    cur=audit(V,19,39,109,(19,49),8);record['base_working_price']=cur;stamp()
+    trust=.023
+    for it in range(5):
+        candidate,model=solve_direction(W,rim,co,c,m,sigma,P0,None,kept,directed,budget,trust);record['latest_model']=model;stamp()
+        if candidate is None:break
+        accepted=False
+        for f in (1.,.5,.25,.125,.0625):
+            trial=(1.-f)*c+f*candidate;proof=confirm(trial,directed,budget)
+            if not proof['certified']:
+                record['trials'].append(dict(index=it,factor=f,waist=proof));stamp();continue
+            H=make_fields(W,rim,trial,m)[0];Y=DiskWorld(W,co,H,sigma)
+            try:q=audit(Y,19,39,109,(19,49),8)
+            except (ValueError,FloatingPointError,np.linalg.LinAlgError) as exc:
+                record['trials'].append(dict(index=it,factor=f,controls=trial.tolist(),world_error=str(exc)));stamp();continue
+            row=dict(index=it,factor=f,waist=proof,controls=trial.tolist(),gram=q['gram'],focus=q['focus'],contact=q['contact'],
+                     graph=q['network_peak'],energy=q['energy_peak'],score=q['score'])
+            record['trials'].append(row);stamp()
+            if q['score']<cur['score']-2e-6 and q['gram']<cur['gram']+.0003 and q['focus']<cur['focus']+.0003 and q['contact']<cur['contact']+.0003:
+                c=trial;cur=q;V=Y;record['controls']=c.tolist();record['steps'].append(row);accepted=True;stamp()
+                print('TRUE SIGNED MACRO WAIST AND WHOLE POLAR WORLD ACCEPTED AT ALL THE MATERIAL TIME KNOTS',row,flush=True);break
+        trust=min(.037,trust*1.16) if accepted else .42*trust
+        if trust<.001:break
+    final=audit(V,37,68,203,(29,77),24);record.update(independent=final,kept=[[t,*p] for t,q in kept.items() for p in sorted(q)]);stamp()
+    print('INDEPENDENT SIGNED WHOLE-TIME ANGLE CONTROL AND EVERY REAL WORLD TEST',len(record['steps']),final['gram'],final['focus'],
+          final['contact'],final['network_peak'],final['energy_peak'],final['worst_focal'],flush=True)
+if __name__=='__main__':main(*(Path(p) for p in __import__('sys').argv[1:4]))
