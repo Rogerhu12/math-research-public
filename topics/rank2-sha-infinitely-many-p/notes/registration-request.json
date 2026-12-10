@@ -2,48 +2,62 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1636,
-      "source": "notes/2026-12-10-the-exact-shift-of-every-reduced-elementary-divisor-over-the-prescribed-prime-degree-fields.md",
-      "result": "results/R1636-prescribed-capitulation-and-the-exact-selmer-trace.md",
-      "title": "The exact shift of all reduced elementary divisors",
-      "summary": "有限部分每对长度加一，唯指定直线在有限部分非零时一对不变；两域有限层Selmer群阶之比恰为一或p²。"
-    },
-    {
-      "number": 1632,
-      "source": "notes/2026-12-10-the-full-galois-group-of-the-seventh-toda-divisor-and-its-independence-from-the-old-cubic-markings.md",
-      "result": "results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md",
-      "title": "The full Galois group and the old cubic markings",
-      "summary": "第七Toda除子的全单项群与原三次标记独立，得到每种旧标记下的同时单根分布。"
-    },
-    {
-      "number": 1632,
-      "source": "notes/2026-12-10-the-two-schur-complements-of-the-original-ordinary-hankel-array-and-the-fixed-old-residues-of-its-first-return.md",
-      "result": "results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md",
-      "title": "The two Schur complements and the fixed old residues",
-      "summary": "普通Hankel阵两端余子式给出原逆质量读数，并将首回返写到固定旧极点。"
+      "number": 1634,
+      "source": "notes/2026-12-10-small-cm-directions-of-gaussian-order-and-the-common-denominator-of-the-original-coefficients.md",
+      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
+      "title": "Small CM directions of Gaussian order",
+      "summary": "短方向的二差实现高斯阶，额外分母与本素固定除数互素。"
     },
     {
       "number": 1634,
-      "source": "notes/2026-12-10-short-cm-directions-for-the-entire-two-type-fixed-divisor-and-a-convergent-double-difference-expansion.md",
+      "source": "notes/2026-12-10-concentrating-the-original-integral-double-difference-in-one-cm-direction.md",
       "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
-      "title": "Short CM directions and a convergent double difference",
-      "summary": "两型固定除数可用次临界短方向实现，真实二差分解在整平面绝对正常收敛。"
+      "title": "Concentrating the critical type in one fixed CM direction",
+      "summary": "固定范十三方向承载唯一临界型原像；真实二差及低阶余项给出临界盘均方下界。"
+    },
+    {
+      "number": 1638,
+      "source": "notes/2026-12-10-the-mixed-first-bockstein-on-the-two-cubic-heegner-classes-of-the-original-curve.md",
+      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
+      "title": "The mixed lifting obstruction on the two third-order classes",
+      "summary": "实际第三阶两类满足公共核上的混合提升矩阵约束。"
+    },
+    {
+      "number": 1638,
+      "source": "notes/2026-12-10-prescribing-the-absolute-and-relative-first-bocksteins-on-the-mixed-heegner-conductors.md",
+      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
+      "title": "Prescribed absolute and relative mixed lifting forms",
+      "summary": "同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。"
     }
   ],
   "entries": [
     {
-      "number": 1637,
-      "source": "notes/2026-12-10-the-divided-trace-in-every-mixed-cyclic-field-of-a-two-prime-heegner-conductor.md",
-      "result": "results/R1637-the-integral-divided-trace-in-the-two-prime-mixed-fields.md",
-      "title": "The divided trace on every two-prime mixed field",
-      "summary": "双素每一非轴斜率的真实整商在两处分歧素数有精确交叉约化。"
+      "number": 1639,
+      "source": "notes/2026-12-10-a-whole-pencil-of-elementary-finite-sha-groups-realizing-the-original-p-torsion-with-no-rank-correction.md",
+      "result": "results/R1639-the-elementary-pencil-realizing-the-original-residual-group.md",
+      "title": "All original residual classes on a pencil of elementary finite Sha groups",
+      "summary": "任意有限组充分大的研究素数共用两个导子；所有混合商的有限主部均恰是原p挠，且相对像满当且仅当原主部有限。"
     },
     {
-      "number": 1638,
-      "source": "notes/2026-12-10-the-third-cyclic-digit-and-two-visible-classes-in-the-usual-tate-shafarevich-group.md",
-      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
-      "title": "Two visible original classes from the third cyclic digit",
-      "summary": "第三位在全部斜率上给出原通常Sha的两条实际类组成的二次族，任一非零则至少p减二个斜率非零。"
+      "number": 1640,
+      "source": "notes/2026-12-10-unbounded-length-lifts-of-the-elementary-sha-pencil-and-every-shift-of-the-original-primary.md",
+      "result": "results/R1640-all-prescribed-depths-of-the-mixed-pencil.md",
+      "title": "All prescribed depths of the mixed pencil",
+      "summary": "同一有限组研究素数可同时任取深度；每层新商主部被一致化元消去，原有限部分各循环因子逐层加长一位。"
+    },
+    {
+      "number": 1641,
+      "source": "notes/2026-12-10-a-single-prime-progression-avoiding-all-native-poles-of-the-seventh-toda-quotient-and-the-rank-at-inflated-hankel-sizes.md",
+      "result": "results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md",
+      "title": "One progression avoiding the seventh Toda poles at every depth",
+      "summary": "普通素数的一个固定同余类上第七商所有本素层避极；给出奇异和非奇异小块放大后的秩。"
+    },
+    {
+      "number": 1642,
+      "source": "notes/2026-12-10-simultaneous-exterior-smith-factors-of-one-fixed-rectangular-array-of-original-stride-moments.md",
+      "result": "results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md",
+      "title": "Simultaneous exterior Smith factors of one stride array",
+      "summary": "同一原始矩形在一批外素的全部Smith因子精确，并给出主项。"
     }
   ]
 }
