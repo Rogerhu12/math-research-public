@@ -38,8 +38,8 @@ R303：完整两变量exchange、唯一所需rational H及精确T-Witt translati
 - public Actions actual read: ada0621bddb448dbf94585b06c1caa2a72ac4b71，2026-12-10 06:42:59 UTC
 - private_read_commit: bcfa72c3e86a729bc7ea48844f17b583611ffd67
 - private_pull_observed_utc: 2026-12-10 06:46:01 UTC
-- native_public_read_commit: 32fd4a077678b337b57c6ba048282b815673670e
-- native_public_pull_observed_utc: 2026-12-10 06:56:51 UTC
+- native_public_read_commit: 9e59a43f2918fa414e07b99f1c61e69ba32b704d
+- native_public_pull_observed_utc: 2026-12-10 07:03:44 UTC
 - api_public_read_commit: cbd691eb1a981e92672aef47e62b4b2ba92d481f
 - api_public_read_observed_utc: 2026-12-10 06:45:23 UTC (not a literal pull)
 
