@@ -101,7 +101,7 @@ class LinearWindows:
         return linprog(np.zeros(6*self.count),A_ub=matrix,b_ub=self.rhs,bounds=bounds,method='highs')
 
 
-def fit(B,times,q,gq,hq,hg):
+def fit(B,times,q,gq,hq,hg,initial_rows=None):
     n=len(times);T=[B.jets(t,q)[:,1:3] for t in times]
     shapes=[geometry_planes(B.jets(t,gq),B.g['fun'],float(B.cap)/10,100) for t in times]
     HJ=[hdata(B.jets(t,hq),hg) for t in times];H0,J0=HJ[0]
@@ -118,11 +118,14 @@ def fit(B,times,q,gq,hq,hg):
     bounds=[(-(.010 if j in (0,n-1) else .042),(.010 if j in (0,n-1) else .042)) for j in range(n) for _ in range(6)]
     for tune in range(7):
         eps=.5*(lower+upper);bank=LinearWindows(n)
-        # A diagonally dominant upper bound P0 <= I is a sufficient diameter gauge.
-        for i,(j,k) in enumerate(((3,4),(3,5),(4,5))):
-            a=np.zeros((4,6));a[:,i]=1
-            a[:,j]=[-1,-1,1,1];a[:,k]=[-1,1,-1,1]
-            bank.add([(0,a)],np.zeros(4))
+        if initial_rows is None:
+            for i,(j,k) in enumerate(((3,4),(3,5),(4,5))):
+                a=np.zeros((4,6));a[:,i]=1
+                a[:,j]=[-1,-1,1,1];a[:,k]=[-1,1,-1,1]
+                bank.add([(0,a)],np.zeros(4))
+        else:
+            a,rhs=initial_rows
+            bank.add([(0,a)],rhs)
         for j,(f,b) in enumerate(shapes):
             bank.add([(j,f)],b)
             if j:
@@ -153,11 +156,12 @@ def initial_factor(row):
     return arb(max(a+abs(d)+abs(e),b+abs(d)+abs(f),c+abs(e)+abs(f)))/DEN
 
 
-def endpoints(B,ts,ticks,rend,gains):
+def endpoints(B,ts,ticks,rend,gains,gauge=None):
     signed=[];image=[];caps=[];rho=[]
     for h in gains:
         k0=h*bound_rows(ticks[0]);k1=h*bound_rows(ticks[-1]);e0=k0/(1+(1-k0).sqrt());e1=k1/(1+(1-k1).sqrt())
         cap=((1+h*initial_factor(ticks[0])).sqrt()*B.cap).upper()
+        if gauge is not None:cap=gauge.upper(ticks[0],h,cap)
         # Each window is weighted RMS modulo a free translation. Its initial centered radius is <=D0/sqrt(2).
         loss=e0*B.cap/arb(2).sqrt()+e1*rend
         signed.append([str(((arb(a).lower()*B.cap-loss)/cap).lower()) for a in B.endpoint['signed']])
@@ -189,7 +193,7 @@ def prices(B,times,q,clock,ticks,gains,robust):
     return hi,win,where
 
 
-def main(expected):
+def main(expected,gauge_class=None):
     ctx.prec=176
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     B,data,old,rend,check=actual_parent(p,expected)
@@ -197,10 +201,12 @@ def main(expected):
     q=unique_rows(np.vstack((act[:,1:],points((37,45),.335),data['material_sites'][::8],sample_disks(B.patches,13))))
     gq=unique_rows(np.vstack((points((39,47),.711),B.g['q'][::5],sample_disks(B.patches,21))))
     clock=np.unique(np.r_[B.ts[::12],B.ts[[0,1,2,23,139,140,164,194,227,230,291,327,328,-1]],act[:,0]])
-    hg=(31,37);ticks,history,work0=fit(B,clock,q,gq,points(hg),hg)
+    gauge=gauge_class(B,data,p) if gauge_class is not None else None
+    initial_rows=None if gauge is None else gauge.rows(B.jets(0.,unique_rows(np.vstack((q,points((71,79),.473)))))[:,0],features)
+    hg=(31,37);ticks,history,work0=fit(B,clock,q,gq,points(hg),hg,initial_rows)
     if max(bound_rows(row).upper() for row in ticks)>=arb(1)/5:raise ArithmeticError('affine matrix path lost strict positivity')
     np.savez_compressed(out/'free_initial_and_moving_physical_affine_controls_on_the_accepted_frozen_world.npz',clock=clock,ticks=ticks,denominator=DEN)
-    gains=[0.,1.,.5,.25,.125,.0625];signed,image,caps,radii=endpoints(B,clock,ticks,rend,gains)
+    gains=[0.,1.,.5,.25,.125,.0625];signed,image,caps,radii=endpoints(B,clock,ticks,rend,gains,gauge)
     qw=np.unique(np.r_[clock,(np.arange(61)+.581)/61,B.ts[::5]])
     vals,_,_=prices(B,qw,q,clock,ticks,gains,False)
     candidates=[0]+[j for j in range(1,len(gains)) if vals[j].max()<vals[0].max()-1e-8 and min(map(arb,signed[j]))>arb(3)/10 and arb(image[j])>0]
@@ -234,7 +240,7 @@ def main(expected):
         if maximum.max()<1:good.append(k)
     pick=ids[min(good,key=lambda k:(wide[k].max(),held[k].max()))] if good else 0
     rec=dict(parent=B.bound,prior_selected=old['chosen'],whole_static_metric='actual induced metric of the new initial affine world',
-             support_and_period_cuts=history,scalar_initial_diameter_caps=caps,signed=signed,image=image,work_baseline=work0,
+             initial_gauge=([None] if gauge is None else gauge.receipts),support_and_period_cuts=history,scalar_initial_diameter_caps=caps,signed=signed,image=image,work_baseline=work0,
              clock=clock.tolist(),gains=gains,working=vals.tolist(),working_grid=[len(qw),len(q)],periods=hrec,
              held_ids=ids,held=held.tolist(),area_windows=wide.tolist(),contacts=contact.tolist(),held_grid=[len(held_time),len(hq)],
              geometry=geo,geometry_grid=[len(gt),len(gq)],accepted=[ids[k] for k in good],chosen=pick)
