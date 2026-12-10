@@ -2,13 +2,13 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 readb2d2659f6dbe556d618d298e15e761120ed08e94 at09:00:18,native48509921713. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 read5485df675871d23fb48d003ff976b1e10d23c425 at09:06:11 UTC, 48510937883. Three README diffs checked. Pull hourly/before publishing, immediate NFF pull/rebase/read/retry.
 
-[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/02103681dcd6963d3f3dac4100912227fa4b5d7c/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, job, source and pending obligation.
+[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/09611e023a599e1bec694642aa3dd982219cc212/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, job, source and pending obligation.
 
 ## Actual S4 hardware and one complete cap metric
 
-R1524/R1529/R1530/R1532/R1534 give the actual isometric hard band, its signed sleeves, normal tube and free closures. [R1537](results/R1537-actual-rolling-caps-on-the-exact-s4-hard-band.md) is one closed geometric movie with D0<1.818, material>.426825761795, image change and all-time reach>=.196. Its cap interiors still need one common g. R1539/R1546 impose conditional area bounds; R1545 proves a frozen-cloud diameter bound. R1548 and its supplement control the frozen initial graph, receiving cloud and finite central family; the continuous 57x192 reference and failed fits remain in its note.
+R1524/R1529/R1530/R1532/R1534 and [R1537](results/R1537-actual-rolling-caps-on-the-exact-s4-hard-band.md): exact hard band and sleeves in a closed geometric movie, D0<1.818, material>.42682, reach>=.196. R1548 mixed graph and initial support records in preceding H. Free interior g open.
 
 R1553 pays scalar positivity and both complete hard two-jets; R1557 solves radial rotation closure on the actual S4 direction sphere. Two remaining components must use the same material slope and initial metric.
 
@@ -36,7 +36,7 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 
 [Original R1511 right transfer](notes/2026-12-10-r1511-explicit-outer-transfer.md): all b10/b12 fits ended, read-only recovery retained all NPZs. Both physical seams and field costs remain. R1555 gives finite-mode regular pole access.
 
-[R1566](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md) constructs a regular disk, with its open planar collar fixed, having only 2/5 active angular lines and a reflection-symmetric formal Cartesian family with one radial design metric at each parameter. Full fixed-amplitude convergence and the macroscopic motion remain open. [Four original 2/5 joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) all stopped with true first-cell Gram failure; the finite .025 case with bridge G=.04943 had first-cell curvature 1322.79.
+[R1566](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md) gives a single regular disk with only two selected lines, full exterior fixed and coherent all-order formal solutions. Fixed-amplitude convergence still open. [Four 2/5 joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) fail.
 
 [R1567](results/R1567-a-finite-common-metric-strip-on-the-25-core.md) proves exact finite embeddings on the whole new (2,5) core for both |b_j|<=1/40000 with all ordered internal normal balls .24. Physical two-jets are outputs: still match a real pole and exterior. [48500918870](notes/2026-12-10-nonlinear-core25.md): combined +.003, independent grid Gram 5.21e-5 -> 1.84e-7 -> 2.55e-11; +.01 stalled. Single 2 at +.01 reached 7.65e-12. Next: nonlinear tangent curvature and real seams.
 
@@ -55,3 +55,7 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 The explicit R1570 field cannot be the spatial C² tangent to a true path: an interior zero second form has nonsingular first height Hessian. A different extension or changed initial graph is required. An earlier publication pull 08:55:32Z@dd49f3c81ed64f075e6c8daecb956f71e2bce1ff checked three unchanged README files; its UTF-8 byte-count assertion stopped before commit. All scientific inputs and native returns were preserved.
 
 Native run48509921713 README reads: 2026-12-10T09:00:10Z@b599383c2798982e8cb0802d94ca7a3926e8d38d; 2026-12-10T09:00:18Z@b2d2659f6dbe556d618d298e15e761120ed08e94
+
+
+[R1571](results/R1571-complete-quadratic-radius-saddle-and-closed-shortcut.md) constructs an exact smooth complete negative-curvature cylinder with a globally injective .32 normal tube. One closed geometric installation retains an exact band and both caps, D0<2.90, reach>=.30 and full material>=.590. Its initial cap shortcut <2.42 excludes the endpoint chord 2.544 on that fixed metric even at 1 ppm. Different initial caps or data are needed.
+REST primary exhausted 08:27 and scratch resets. R1567 published 08:27:24Z at f2832272a629d4867b0c5e50904372bff61b6975. Restore CLI from a fresh sparse clone only; do not retry pre-recovery commits. 09:03 CLI partial clone 96f05f0acdd4ead8aa8b1003470e2618ab17dbc9 all three identical. Network approval cancelled during pull, no completed receipt or publication; native recovery.
