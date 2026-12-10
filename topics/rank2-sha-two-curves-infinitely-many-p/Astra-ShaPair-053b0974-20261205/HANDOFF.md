@@ -44,12 +44,16 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-sixth-supplement-short-inert-step-for-the-signed-ratio-including-the-phase-at-a-zero.md)：同格极化、Morita 递推及 Hasse 算子在中心算出唯一相位。步长 $(p+1)/4$ 的带号原比只须乘 $(\ell/p)^v$ 即属同一解析函数，含中心原零点。
 
+## R407：有理轨道的曲线塔与固定移位关系
+
+[全证](results/R57-four-hundred-seventh-supplement-rational-orbit-towers-and-algebraic-relations-with-shifts.md)：任一平方比与任一固定正移位若无穷次落在同一条代数曲线上，则其等差子列必为代数数幂的有理函数，且该原曲线在一切充分大惰性素数处通常主部有限。尚未假定这类关系存在。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：比较全部高权群的不变因子，找跨素数的上界；带号矩的全局整除。
+下一步：用实际 Gaussian 角谱检验固定移位关系，给多项式行列式支付非零。
 
-最近读点：2766b2ae1f4cc4428405ed1e47440cd4f7ac6d98
+最近读点：9106cac5a8764dc61a0d2d12c2ef7c1439a909a1
