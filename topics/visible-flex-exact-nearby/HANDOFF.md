@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：8cfd8ccd1a26e4928058add95ac4791a8a09a2cf。
+最近读规：d107d5c4dc06b831e39c274b554e6cd085aeae65。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -82,3 +82,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R903 非圆截面的真正限制](notes/2026-12-10-e68bc6c3-R9036-shrinking-the-actual-oval-toward-a-flat-polar-grip.md)：同场另选g仍有正误差；平行截面只延成柱，空间相似缩圈不可能。
 
 - **已证明** [R634 南北读数独立后的节点714型](results/R634-releasing-the-graph-on-both-physical-node-loads.md)：原见证区间内共同357正>.00083534040、357负<−.00087441497。须接内部迹。
+
+- **已证明** [R634 真实负带两脚一阶接收](notes/2026-12-10-e68bc6c3-R634-the-first-angular-derivative-on-both-negative-characteristics.md)：.001管内零场前传14.22322、后传151.10456，含两真根，C²极限不假三阶。

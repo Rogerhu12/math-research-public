@@ -109,3 +109,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R903 非圆截面的真正限制](notes/2026-12-10-e68bc6c3-R9036-shrinking-the-actual-oval-toward-a-flat-polar-grip.md)：同场另选g仍有正误差；平行截面只延成柱，空间相似缩圈不可能。
 
 - **已证明** [R634 南北读数独立后的节点714型](results/R634-releasing-the-graph-on-both-physical-node-loads.md)：原见证区间内共同357正>.00083534040、357负<−.00087441497。须接内部迹。
+
+- **已证明** [R634 真实负带两脚一阶接收](notes/2026-12-10-e68bc6c3-R634-the-first-angular-derivative-on-both-negative-characteristics.md)：.001管内零场前传14.22322、后传151.10456，含两真根，C²极限不假三阶。
