@@ -56,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('2c842a911f5ead700550bec1d80b5b7e97f68050',7519)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -81,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-initial-entropy-support-${{ matrix.rings }}-${{ matrix.style }}-${{ github.run_id }}
+          name: osc-s4-initial-entropy-symmetric-${{ matrix.rings }}-${{ matrix.style }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
