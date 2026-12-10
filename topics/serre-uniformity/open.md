@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants**（已证明）：[完整证明](results/R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md)。p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为二赋值奇偶。实际二扭除两种野型外自带另一 Selmer 类。带号投影已触发且正号时，必有奇宽真极或 ≥p²+4 的正奇 1728 接触。
+
+实际 K 迫使正奇 d 的指定 Cassels 行恒零，不能靠全体辅助矩阵的一般非退化性排除。余下两种野型和高阶提升仍开。 将两个野二型中的奇极与正接触分别传入全配对。
+
 **R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms**（已证明）：[完整证明](results/R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms.md)。同一图商曲面的几何主极化精确为 (p−(−1/p))/4 个，遍历判别式 −16p² 的非平方类模反演。Weil 限制给同一有理四维簇等量不同主极化；另有 (p−1)/2 个在 K 同构、整 Tate 模全同的有理曲面。
 
 若对此类四维簇上的有理主极化数或这些二维有理形式数给绝对上界，即得一致性。仅几何计数及单同源类有限性不足。 利用四次分歧处全族同时有次数二的椭圆子簇，比较特殊化与原有理结构。
