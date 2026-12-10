@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：85afd5391fb4910dcc268eae4ac12a22ea4b0340。
+最近读规：fabb0f9b7fac4cacc8884309f6ee38508f73753a。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -52,3 +52,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两真实正翼的全方向接收与单侧谱接触](results/R634-a-complete-signed-cap-phase-and-one-sided-spectral-contact.md)，每端正盘全圈方向精确，模比0<t≤1且有整轨接触。
 
 - **已证明** [R634 两整盘至真抛物圈的一致曲率界](results/R634-uniform-curvature-of-both-whole-receiving-disks-at-the-parabolic-limit.md)，同谱及同相正盘至真根有共同曲率界，获得全闭盘C¹极限并保同相盘的角曲率正下界。
+
+- **已证明** [R634 一个空间与特征同时锁相的真实双根体](results/R634-the-prescribed-characteristic-rotation-on-a-spatially-closed-true-body.md)，只改6.23以北的末段度量，保原闭角中线；真特征精确达α，得解析双标签。
