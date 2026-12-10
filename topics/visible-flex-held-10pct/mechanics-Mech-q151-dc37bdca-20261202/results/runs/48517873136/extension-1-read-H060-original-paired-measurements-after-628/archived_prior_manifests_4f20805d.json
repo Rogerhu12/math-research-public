@@ -1,0 +1,8 @@
+{
+  "source_commit": "6da6aa19db0a71a499b2899f1980467bbf0fd39b",
+  "retained_current_manifest": "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2936,
+  "tracked_directory_before_bytes": 198973167,
+  "registry_sha256": "855c1bf0624240f1e4002d0c87c95e271fcb0fec1e046b84c090dff05d60c5b4"
+}
