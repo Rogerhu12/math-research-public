@@ -1,0 +1,14 @@
+{
+  "name": "H060-free80-saved-gradient-against-the-original-4113-and-108-columns",
+  "script": "H060_original_4221_direct_projections_on_retained_F51_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H060_original_4221_direct_projections_on_retained_F51_gradient_4f20805d.json",
+    "--plan-sha256",
+    "558d3f540ba4752ab1295b408121f885ad03541ee45c6d249f40a5ff2b4a7701",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

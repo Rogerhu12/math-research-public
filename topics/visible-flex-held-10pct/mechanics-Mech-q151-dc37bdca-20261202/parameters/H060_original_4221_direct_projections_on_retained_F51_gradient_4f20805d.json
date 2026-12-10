@@ -1,0 +1,55 @@
+{
+  "mode": "saved-total-only",
+  "entry": [
+    "scripts/H060_original_4221_direct_projections_on_retained_F51_gradient_4f20805d.py",
+    "a9c675a4eba98f7eaf61922eea9662124bc3d89492e22aba19131a02bb242d93"
+  ],
+  "case": "H060-free80-saved-gradient-against-the-original-4113-and-108-columns",
+  "metric_reader": [
+    "scripts/H060_apply_recovered_M28_natural_metric_to_current_residuals_4f20805d.py",
+    "f3dac6e4a8ba55d96e0627ae4e781b36c85675737c92d672dd3a73155068c3cf"
+  ],
+  "field_reader": [
+    "scripts/read_H060_F51_mobile_field_and_six_physical_pose_moments_4f20805d.py",
+    "344f7d9c21e324729607599b1baf838dbb3e582b5cf3bf6d8da944dff5dedd48"
+  ],
+  "field": {
+    "archive": {
+      "archive_bytes": 465279189,
+      "archive_id": 16382495691,
+      "archive_name": "q151-extension-48492795085-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+      "archive_sha256": "5ed53b45c46c5f3d572d4f151f6402300775b0dc082471804c03b534e434ce91",
+      "job_id": 148967635380,
+      "run_id": 48492795085,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add"
+    },
+    "job": [
+      "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_job.json",
+      "5f5b3ab8df030f24b6cee27d7b9af25a159f2a27b6439431f62d3f95543ac3a5"
+    ],
+    "plan": [
+      "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+      "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76"
+    ],
+    "readback": [
+      "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+      "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+    ]
+  },
+  "threshold": 0.00002,
+  "directions": {
+    "archive": {
+      "run_id": 48589437449,
+      "job_id": 149305045215,
+      "source_commit": "829b4d07ecaf3b0211902c0b25831283432e3227",
+      "archive_id": 16426679301,
+      "archive_name": "q151-extension-48589437449-1-H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks",
+      "archive_bytes": 74693691,
+      "archive_sha256": "ec1bd952dad74be6b16492beef1b507408b8b43d1f4c824f9023a16353cae743"
+    },
+    "report": [
+      "results/runs/48589437449/extension-1-H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks/output/H060_measured_recovery_from_K12_to_the_two_angular_parents.json",
+      "3ca53938597deee7e4fb0ebcc86f42091c919e4cd047178faaa9cce82bd7af5f"
+    ]
+  }
+}

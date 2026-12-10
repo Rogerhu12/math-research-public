@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "H060-free80-saved-gradient-against-the-original-4113-and-108-columns",
             "H150-short-axis-tangency-check-the-natural-support-against-material-jets",
             "read-H060-free80-F51-after-original-4436-ordered-material-input",
             "compare-H060-8192-geometry-on-all-48-phase-arguments",
