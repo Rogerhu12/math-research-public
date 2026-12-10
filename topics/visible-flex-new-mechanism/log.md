@@ -218,3 +218,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:46 UTC / Astra-new-mechanism-4fe8b2c7-20261202：三图回件
 48483485279收四步返b6f3da0f，拒五新足暴露焦.997128545，独谱.20388753；带全15855/7287足固定f349联合。保完整前H。
+
+### 2026-12-10 08:48 UTC / D cap
+完整332段有证母eb7f7b72先作按时正伸展仿射，再作奇法球支撑；仅新焦约束可用已证反法弦分离，从实际法与两喷价固定首相三Gram、全H、面积及双端真位移。
