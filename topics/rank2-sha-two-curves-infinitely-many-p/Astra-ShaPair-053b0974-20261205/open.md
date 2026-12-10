@@ -115,3 +115,5 @@ R298真primitive weight2 toric线完整等式 w_d=2vP_d(k)=2+2vP_d(y)，包括�
 R299原r的first-return在共同正密度study subray为unit；实际Honda χ1系数为−u⁻¹(S+M)^p，M=[z^(2p−1)]H_T Bbar不可丢。两旧证书和新portable全orbit只证固定S非零，不排移动修正抵消；不能把r的指数返回当真tame primitive。
 
 R300付原usual bad的fourth precision，含r=ℓ3/s4边界；b_N∈p³及b_N/p³≡−u⁻¹(S+M)^p保完整study Euler。对whole local unit只用明确定义一坐标，尚未因fixed S非零排moving M。当前继续whole O²格与原finite residual全部digits，G1/G2不变。
+
+R301已给whole local U≅O²的真整primitive坐标W0/W1。原bad迫W0 p⁴/W1 p³，保全两marked rows、σ后的同unit及四term精度。未知是global rank1 unit line在这真local格中的指定位置；local两test primitive不能代global primitive，仍须原digits独立低估值。

@@ -25,3 +25,10 @@
 - Issue #85 result comment: 7576344879.
 - Root fetched the full registered proof after publication: Git blob cbd9348ef3edc6bb06956eed80168f1a8a6f78f9; all 14,692 bytes and SHA256 0010e625952dd03e79a36608c79fc04aebe67608fddbedd551ae3a549462cffe match the complete prepared payload.
 - Subsequent native actual pull: eb239c3a447af057ac8fd0715b6a36a351aa3b30 at 2026-12-10 05:40:00 UTC; both rule blobs unchanged, worktree clean. The two previous scripts and full Source90 first-cut audit survived and were verified against their original hashes before restoration.
+
+## R300
+
+- Mathematical commit: a1bb5f58434e2a6c3bab0d98a6fbbe38e758b4ba.
+- Successful normal main push: 527f4798d4e8465d7e87db8e204f6f7d8999aad2.
+- Issue #85 result comment: 7576439107.
+- Four ordinary pull/rebase/push attempts, final actual pull a9b83541a0a4fe6e5f3cada66dc8d35d961c3b9a at 05:43:41 UTC. Rules unchanged at every attempt.

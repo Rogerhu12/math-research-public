@@ -34,15 +34,19 @@ R291真order8 projector保完整class/stabilizer/endpoint carry，B非零 iff原
 
 原class r≤s≤r+1、r≤ℓ；s>r由实际idele序列迫global units的δ1全零。若原Sha[p]非零，则s≥4；ℓ≥4直接给log/t∈p³，余r=ℓ3/s4由上述多一digit补齐。因此b_N∈p³且b_N/p³≡−u⁻¹(S+M)^p。保study Euler及完整finite residual，不误把whole local component作rank1。root亲读Rubin§6.3全proof、global独立全稿审；没有无穷violation。
 
+## R301：整个惯性局部单位格的两个整坐标
+
+[完整证明](results/R57-three-hundred-first-supplement-two-integral-logarithmic-coordinates-on-the-entire-inert-local-unit-component.md)：U=e_(ω,ωp)local units真rank2 overO。X=t⁻¹eωlog、Y=t⁻p eωp log，W0=pX、W1=((1−p)X−σY)/p给U≅O²；ghost系数证整性，实际1−ct、1−ct^q证本原。原bad迫W0∈p⁴、W1∈p³，即X,Y∈p³且X−σY∈p⁴。两原marked primitives在σ后有同一smoothing unit，四term全精度保留。global unit line仍rank1，不据local basis推其primitive。root及两独立reviewers全10236B审。
+
 ## 尚未登记的已审稿与当前工作
 
-R301 whole inert local unit component 的两个 integral coordinates 已审，正逐条发表，不冒已登记。原始研究方向是用三真实 Selmer 输入约束 D1,D2，并以 global Cartier/Fay 对照 fixed old torsion 量。原 χ1 的跨 p 小估值仍须独立证明。
+后续两条pure-weight原finite-residual系数三角及实际D2/K_(2p,3)稿正逐条发表。原始研究方向是用三真实 Selmer 输入约束 D1,D2，并以 global Cartier/Fay 对照 fixed old torsion 量。原 χ1 的跨 p 小估值仍须独立证明。
 
 新 peer 26f4ad91 R1（5289626dfa4ce00b8c8c5f985007b92bf8cfa6b3）及 H/log root 全读：fixed low sideband K_(p−3,1) 非零来自 outer cubic s3 Euler product；它与 R294 central cubic s2、原 critical mixed index不同，沿先权直接用。
 
 ## 提交、规则与实际同步
 
-R299 math/maind1b4af34ab3dde3cac1392236e61c919a191b2e1/#85-7576344879；R298 mathd67da8a382efb7396ee80d25b8e592744a3b72a1/main789453370784bce462ddce0c8f1c35b8ef238d81/#85-7575914034；R297 mathad8305d537cb59025448f0fbdc7756ab3eb18060/mainbb6e92599e6ab4d6fe3a3b090ec664483edff2d8/#85-7575855068；R296 math245c8eda6fe9864499541d3fdf123b3f13e4d021/mainfd6bcb5492042329bb3e78cec1c39ed32c6b951e/#85-7575746792；R295 math54b37104321bfba6a141b33b3d8cdece749bee3c/main1fbe7dfe584783ed30360838851f5958ba32ce44/#85-7574917202。更早回执保归档；从 R296 起另记 [回执](notes/publication-receipts-r296-onward.md)。
+R300 matha1bb5f58434e2a6c3bab0d98a6fbbe38e758b4ba/main527f4798d4e8465d7e87db8e204f6f7d8999aad2/#85-7576439107；R299 d1b4af34ab3dde3cac1392236e61c919a191b2e1/#85-7576344879。全部更早回执沿归档及[回执表](notes/publication-receipts-r296-onward.md)。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -55,7 +59,7 @@ R299 math/maind1b4af34ab3dde3cac1392236e61c919a191b2e1/#85-7576344879；R298 mat
 - api_public_read_commit: 1d7fb7a155ab37b1a8f064e54e5b04502ac6438b
 - api_public_read_observed_utc: 2026-12-10 05:38:58 UTC (not a literal pull)
 
-[Source90 actual](notes/source90-actual-sync-and-read-scope.md)：run48466934693 attempt2/job148912864509 成功，root7387B完整日志读，三 rules 同 clean。此前 private04:50:12 deadline因失败错过；新 actual不追认，next06:05:54。public 5e7f→2639 的14671B exact uncapped两cut audit已全文读，持久副本14671B/SHA dc0a89c6已核保存；2639→8e8尾稿已完整读，待补文件。私22条目中两会H全文5149/5302字符及log新增1515/5991字符已读，旧log全文前缀同；QUEUE目标行和route同，公开只记metadata。Source89完整audit/读点沿归档。API comment secondary403退避后05:08恢复，R291更正与R296评论已成功。
+[Source90 actual](notes/source90-actual-sync-and-read-scope.md)：run48466934693 attempt2/job148912864509 成功，root7387B完整日志读，三 rules 同 clean。此前 private04:50:12 deadline因失败错过；新 actual不追认，next06:05:54；Source91已请求同一metadata-only job重跑，待新actual日志。public 5e7f→2639 的14671B exact uncapped两cut audit已全文读，持久副本14671B/SHA dc0a89c6已核保存；2639→8e8尾稿5613B/SHA89e1471a完整读并保存；44commits/103leaves中mother11、本题0，时窗内#84/#85无新评论。私22条目中两会H全文5149/5302字符及log新增1515/5991字符已读，旧log全文前缀同；QUEUE目标行和route同，公开只记metadata。Source89完整audit/读点沿归档。API comment secondary403退避后05:08恢复，R291更正与R296评论已成功。
 
 ## 环境与持续约束
 
