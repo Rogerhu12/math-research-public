@@ -1,4 +1,4 @@
-name: Extend the locked polar germ by its actual curvature and price both normalized fields
+name: Solve actual nonradial quadratic heights and reconstruct both polar and closed Cartesian bodies
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -47,7 +47,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9','0fcab34c60fdd03e385f8d741c0cb87ae3da5085','8723fc17becb048934d7123aa2813d188e4ce9a2']:
+          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9','0fcab34c60fdd03e385f8d741c0cb87ae3da5085','8723fc17becb048934d7123aa2813d188e4ce9a2','b4fb8e659f1337c6dce9655450c3017057b12b4e']:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -57,9 +57,12 @@ jobs:
                   for name,src in json.loads(b)['files'].items():
                       assert pathlib.Path(name).name==name and name.endswith('.py');pathlib.Path(name).write_text(src)
           PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369394574/zip" > parent_controls.zip
+          echo 'a62e03f0c45a0a8827b97eeccfd6dc2c8e0f295d6da45853d5516c92813dd378  parent_controls.zip' | sha256sum -c -
+          unzip -qo parent_controls.zip -d parent_controls
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile guarded_pressure_core.py pressure_left_core.py regular_left_core.py actual_r1511_outer.py
-      - name: Run all four pressure windows and independently audit finite polar displacement fields
+          python -m py_compile left_physical_state.py full_turn_disk.py guarded_pressure_core.py pressure_left_core.py regular_left_core.py actual_r1511_outer.py
+      - name: Solve four second-order heights and price every actual finite polar and complete surface
         env:
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
@@ -67,11 +70,11 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python guarded_pressure_core.py
+          python full_turn_disk.py
       - name: Preserve complete scalar returns and full matched left fields
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-true-curvature-extension-and-guarded-inverse-pressure
-          path: ${{ runner.temp }}/sp-snapshot/guarded_pressure_native
+          name: sp-actual-turning-developed-core-and-closed-surface
+          path: ${{ runner.temp }}/sp-snapshot/turn_disk_native
           if-no-files-found: error
