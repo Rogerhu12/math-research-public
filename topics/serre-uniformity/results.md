@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-variation-of-the-entire-binary-cassels-matrix-at-a-fixed-set-of-true-pole-candidates**（已证明）：[完整证明](results/R2119-variation-of-the-entire-binary-cassels-matrix-at-a-fixed-set-of-true-pole-candidates.md)。固定任意奇数个候选真极，带号 4p 的整个二次 Cassels 矩阵随正接触集的变化由二次剩余符号显式给出。非奇异即排除原点；任意交替矩阵均可由二扭实现。
+
 - **R2119-two-euler-factors-and-a-binary-mismatch-on-a-common-actual-eisenstein-companion**（已证明）：[完整证明](results/R2119-two-euler-factors-and-a-binary-mismatch-on-a-common-actual-eisenstein-companion.md)。Eisenstein 真实共同伴侣且 V=1，伴侣二挠三次角色非平凡。若原二标域 F 不等于有理域或 M，得 UD≫P^{4−ε}；若 F=M 且两个非平凡二挠三次域不同，推广 R2114 到 U≫P^{4−ε}。
 
 - **R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group**（已证明）：[完整证明](results/R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group.md)。带号 Steinberg 降层的同源 Selmer 群上，对任意奇数个指定真极，Cassels 配对的 p 行在 q_j 列的符号为 −(q_j/p)₄(−1)^{s_j}。一极时全二 Selmer 维数精确为 1 或 3。
