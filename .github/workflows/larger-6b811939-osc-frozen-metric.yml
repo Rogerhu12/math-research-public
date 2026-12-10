@@ -1,4 +1,4 @@
-name: Measure opposite-normal endpoint contact on each quarter of the frozen broad torus movie
+name: Certify the initial material diameter needed by the two real normal-endpoint surfaces
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,10 +12,22 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '0', word: opposingNormalSheets0}
-          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '1', word: opposingNormalSheets1}
-          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '2', word: opposingNormalSheets2}
-          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '3', word: opposingNormalSheets3}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '0', word: frozenQuarterDirections0}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '1', word: frozenQuarterDirections1}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '2', word: frozenQuarterDirections2}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '3', word: frozenQuarterDirections3}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '4', word: frozenQuarterDirections4}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '5', word: frozenQuarterDirections5}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '6', word: frozenQuarterDirections6}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '7', word: frozenQuarterDirections7}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '8', word: frozenQuarterDirections8}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '9', word: frozenQuarterDirections9}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '10', word: frozenQuarterDirections10}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '11', word: frozenQuarterDirections11}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '12', word: frozenQuarterDirections12}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '13', word: frozenQuarterDirections13}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '14', word: frozenQuarterDirections14}
+          - {driver: quarter_screw_refined_torus_diameter.py, args: '15', word: frozenQuarterDirections15}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -36,7 +48,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=b743fccd10bfdeae106b1e4a211364ef223d7cb3
+          base=803c0a3663d796831fe89e45fc9d3d5e8ad39f50
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -57,7 +69,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('392ce3e84df480469451408a07aad958c740ffda',3258)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('b45d403596b636b82130b4f716b2004e7899bf69',4215)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -82,7 +94,38 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
+          retention-days: 30
+  assemble_directed_supports:
+    needs: continue_physical_movie
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: osc-s4-directed-frozen-turning-torus-*
+          path: torus-material-parts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
+          python - <<'PY'
+          import pathlib,json,subprocess,base64,hashlib,os
+          sha='b45d403596b636b82130b4f716b2004e7899bf69'
+          raw=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha]));b=base64.b64decode(raw['content'])
+          assert len(b)==4215 and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==sha
+          nm='quarter_screw_assemble_refined_torus_diameter.py'
+          pathlib.Path(nm).write_text(json.loads(b)['files'][nm])
+          PY
+          python quarter_screw_assemble_refined_torus_diameter.py torus-material-parts | tee directed-combined-material.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osc-s4-combined-true-initial-diameter-${{ github.run_id }}
+          path: directed-combined-material.log
           retention-days: 30
