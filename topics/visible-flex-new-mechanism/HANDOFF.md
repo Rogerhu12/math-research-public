@@ -35,7 +35,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 ## C exact jet extension
 
-第五球固定114真初 $g_*$，$D_0<2.083491$。全宏 $0\le t\le1$ 中央柱与两片固定 $y\le2^{-25}$ 腰领相互的法管 $r=.20835$，三Gram $<1.934\cdot10^{-16}$，终腰两宏 $>.637142/.291349$；外帽/跨帽足待齐。整闭物实到 $.16125$，真连续极值搜揭 $t=.160194809$、$y=.2229330564$ 焦 $1.002665272$；七接合均越，最佳实材图谱 $.03822754$（48480867725），正修实体。至 $.1575$ 的12物步独网 $.030342$。 [完整实物与有向证](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
+第五球114真初 $g_*$，$D_0<2.083491$。全宏 $t∈[0,1]$ 的中央柱与两片固定 $y≤2^{-25}$ 腰领互管 $r=.20835$，三Gram $<1.934·10^{-16}$，终腰两宏 $>.637142/.291349$；外帽/跨帽足待齐。固定同一 $g_*$ 的整帽至 $.16125$：七接合旧峰 $1.002665272$；两处法Hessian修后28时×20955点并搜结线/时空极值，焦 $.997763731$、普通 $.992093106$、异号比 $.9999999999999994$，新段全谱 $.036907019$（48482952935）。112列全二维材时钟+真实竖速48484183325只接该已修物。 [完整实物与有向证](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
