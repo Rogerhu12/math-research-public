@@ -33,3 +33,9 @@
 由旧2点的局部参数算负号二次扭曲的一条Selmer线，得到真Kato局部非零。2处坏约化，未把它称为复一阶非零。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
 
 实际同步：2026-12-10 09:53:26 UTC，Actions run 48519201845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5b0ef2cc573d470983c880da980119f863dda54e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1586补证：Both cubic characters and their joint distribution with the quadratic angle
+
+三次Kummer两扭共享真交换子位。正号在1 mod18各固定子进度选52/81；与二次联合1 mod36选521/648。负号保留3处的实际Selmer线和局部化，不称负号解析秩一。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
+
+实际同步：2026-12-10 09:53:29 UTC，Actions run 48519201845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **de3be1a9e43ef34748aeab530e0f15ceab4d3cbd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
