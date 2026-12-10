@@ -1,13 +1,14 @@
-name: Fit the full annular capacitary chart and true normal deformation of two spindle shoulders
+name: Price the genuine wide two-impedance right shoulder and its first actual cells
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
-    paths: [.github/workflows/sp-broad-polar-compact-disk.yml]
+    paths:
+      - .github/workflows/sp-broad-polar-compact-disk.yml
+  workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
-  continue_physical_movie:
+  wide_tail:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -21,79 +22,53 @@ jobs:
             /README.md
             /topics/visible-flex-larger-amplitude/README.md
             /topics/visible-flexible-closed-surface/README.md
-      - name: Read current project instructions and compare all three documents
-        shell: bash
+      - name: Pull main and read all current governing instructions
         run: |
           set -euo pipefail
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
           base=f5a6774cd815418ba84dc9d05fe2751458f6dcd2
-          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             git diff --exit-code "$base" HEAD -- "$p"
+            cat "$p" >/dev/null
             echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
-            sha256sum "$p"
           done
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Read the registered source and the original completed position artifact
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Recover the exact two pure modules
         run: |
           set -euo pipefail
-          data="$RUNNER_TEMP/sp-latitudes"
-          mkdir -p "$data"
-          c=fd1a637bd96ca32a397f7d1b5060973fb08956ae
-          git fetch --quiet --depth=1 --filter=blob:none origin "$GITHUB_SHA" "$c"
-          t=topics/visible-flex-larger-amplitude/scripts
-          git show "$c:$t/r1551/coaxial_real_shoulder.py" > "$data/coaxial_real_shoulder.py"
-          git show "$c:$t/r1549/spindle_true_mixed_cauchy.py" > "$data/stepjet-source.py"
-          git show "$c:$t/r1549/spindle_low_p.py" > "$data/directions-source.py"
-          git show "$GITHUB_SHA:$t/sp-hodge/normal_speed_spatial_latitudes.py" > "$data/normal_speed_spatial_latitudes.py"
-          git show "$GITHUB_SHA:$t/sp-hodge/r1559-hodge-source.json" > "$data/r1559-source.json"
-          git show "$GITHUB_SHA:$t/sp-hodge/capacity_chart_and_normal_shape.py" > "$data/capacity_chart_and_normal_shape.py"
-          cd "$data"
+          mkdir -p "$RUNNER_TEMP/impedance"
+          t=topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer
+          git show "HEAD:$t/actual_r1511_outer.py" > "$RUNNER_TEMP/impedance/old.py"
+          git show "$GITHUB_SHA:$t/alternating_physical_tail.py" > "$RUNNER_TEMP/impedance/alternating_physical_tail.py"
+          cd "$RUNNER_TEMP/impedance"
           python - <<'PY'
-          import ast, hashlib, json
+          import ast,hashlib
           from pathlib import Path
-          for file,sha in [('coaxial_real_shoulder.py','cbd58f96c3ee78e1fdec43b6399922053a3bd2f8'),
-                          ('stepjet-source.py','34201045d1e29108cc35b75de8cc06a8dbfc6589'),
-                          ('directions-source.py','d1eff7372cbbd1142d84637f2d10e9c8303891df'),
-                          ('r1559-source.json','fa551fe316af0c35f2841cbc0d1f06f2deab8030'),
-                          ('normal_speed_spatial_latitudes.py','85613207b3295bd297ef24d681fbcc71d893e832'),
-                          ('capacity_chart_and_normal_shape.py','331cca8ad235429e990d5f7ca1da04eb656e03d5')]:
-              raw=Path(file).read_bytes()
-              assert len(raw)<100000 and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha,(file,sha)
-          def extract(text,names):
-              defs={n.name:ast.get_source_segment(text,n) for n in ast.parse(text).body if isinstance(n,ast.FunctionDef)}
-              return '\n'.join(defs[n] for n in names)+'\n'
-          for path,orig,name in [('spindle_true_mixed_cauchy.py','stepjet-source.py','stepjet'),
-                                 ('spindle_low_p.py','directions-source.py','directions')]:
-              Path(path).write_text('import numpy as np\n'+extract(Path(orig).read_text(),[name]))
-          h=json.loads(Path('r1559-source.json').read_text())['files']['hodge_physical_disk_and_spindle.py']
-          Path('closed_geometry.py').write_text('import numpy as np\nfrom scipy.special import ellipeinc\n'
-             +extract(h,['axes','fixed_back','closed_diagnostic']))
+          for fn,b,h in [('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
+              v=Path(fn).read_bytes()
+              assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
+          t=Path('old.py').read_text()
+          fn=next(a for a in ast.parse(t).body if isinstance(a,ast.FunctionDef) and a.name=='finite_first_field')
+          Path('finite_price.py').write_text('import numpy as np\n'+ast.get_source_segment(t,fn)+'\n')
           PY
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16366965655/zip" > original.zip
-          echo 'b767b7523454f418a4c5daf01967e88543e8a36b4edc405c2323b5b8a48d4a9f  original.zip' | sha256sum -c -
-          unzip -qo original.zip -d prior
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile capacity_chart_and_normal_shape.py normal_speed_spatial_latitudes.py closed_geometry.py coaxial_real_shoulder.py
-      - name: Solve two harmonic annuli and two coupled physical normal responses
+          python -m py_compile finite_price.py alternating_physical_tail.py
+      - name: Price both actual core normals on two new physical ends
         env:
           OPENBLAS_NUM_THREADS: '1'
-          MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
         run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/sp-latitudes"
-          python capacity_chart_and_normal_shape.py
-      - name: Retain all model parameters and all scalar returns
+          cd "$RUNNER_TEMP/impedance"
+          python alternating_physical_tail.py
+      - uses: actions/upload-artifact@v4
         if: always()
-        uses: actions/upload-artifact@v4
         with:
-          name: sp-capacity-chart-normal-shape
-          path: ${{ runner.temp }}/sp-latitudes/harmonic_native
+          name: sp-wide-impedance-real-cells-and-bridge
+          path: ${{ runner.temp }}/impedance/impedance_native
           if-no-files-found: error
