@@ -1,0 +1,137 @@
+{
+  "sources": [
+    {
+      "id": 16440940009,
+      "zip": "5943476c1ce2e49f0764bf44cd11e6095512c4f4c8ef1c3a512ef3f826d1e616",
+      "input": "port/actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz",
+      "sha": "f06e13236e5bd92c4c74f7c2b10284f8deb64bbb8f2b7740514ad8c1173daaaf"
+    },
+    {
+      "id": 16442580997,
+      "zip": "8a60441c5d066171c1df14b13c42947e809cdedd21f0a175fbe5c21c4c81fdf7",
+      "input": "warm/nonsymmetric-physical-2.npz",
+      "sha": "c8645b47b7984cda066b9af45913de7533ba8e695bfe00f79b2f66d996892736"
+    },
+    {
+      "id": 16450910643,
+      "zip": "e28d9ffc9705476dcc1202a670cb339dee29e85e6d8f0190d371d585c202af35",
+      "sha": "d4a05b21b22c337f21b91144ef4315529aeb05adc57566f4fa12a42a4b124806",
+      "input": "saved/free-radial-chart-1.npz"
+    }
+  ],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_periodic_nonmirror_disk_in_actual_material_with_a_free_spatial_pole_and_signed_jacobi_law.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_release_the_signed_radial_density_of_the_full_disk_using_the_018_true_rim_and_all_preserved_layers.py"
+  ],
+  "order": 20,
+  "pole": [
+    0,
+    0,
+    1.26,
+    0,
+    0,
+    0,
+    2.4,
+    0,
+    4.8,
+    2.12
+  ],
+  "nodes": 131072,
+  "R": 0.2948,
+  "axis": [
+    0.5,
+    1,
+    0.18
+  ],
+  "radius_target": 1.464,
+  "soft_focus": 0.006,
+  "slack": 0.025,
+  "rates": 18,
+  "multiple": 1,
+  "interior": [
+    0.775,
+    0.86178,
+    0.89675,
+    0.97434,
+    0.99149,
+    0.99696
+  ],
+  "ys": [
+    0.86174564,
+    0.99148284,
+    0.9981,
+    0.9995,
+    0.9999,
+    0.826187159607912,
+    0.8719223722212384
+  ],
+  "angles": [
+    0.27654797,
+    3.20438999,
+    5.99829631,
+    5.69456812,
+    0.0014381,
+    3.431515022500179,
+    4.23546476605112
+  ],
+  "schedule": [
+    {
+      "gate": [
+        5.6,
+        0,
+        2,
+        23
+      ],
+      "limit": 0.051,
+      "boost": 3.4,
+      "off": [
+        0.155,
+        0.44,
+        0.851
+      ],
+      "steps": 0,
+      "eta": 0.00017,
+      "rate_price": 0.0005,
+      "na": 256
+    },
+    {
+      "gate": [
+        5.3,
+        0,
+        2,
+        22
+      ],
+      "limit": 0.074,
+      "boost": 3.9,
+      "off": [
+        0.155,
+        0.44,
+        0.851
+      ],
+      "steps": 45,
+      "eta": 0.003,
+      "rate_price": 0.0032,
+      "na": 256
+    },
+    {
+      "gate": [
+        7,
+        0,
+        3,
+        26
+      ],
+      "limit": 0.06,
+      "boost": 5.45,
+      "off": [
+        0.063,
+        0.298,
+        0.61,
+        0.868
+      ],
+      "steps": 60,
+      "eta": 0.0006,
+      "rate_price": 0.0021,
+      "na": 512
+    }
+  ]
+}
