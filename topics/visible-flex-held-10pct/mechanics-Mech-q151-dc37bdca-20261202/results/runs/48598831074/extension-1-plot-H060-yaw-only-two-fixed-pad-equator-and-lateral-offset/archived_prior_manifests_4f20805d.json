@@ -1,0 +1,8 @@
+{
+  "source_commit": "54cb1241a3244807ed0ddedef4db678a8da16206",
+  "retained_current_manifest": "results/runs/48598831074/extension-1-plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1810,
+  "tracked_directory_before_bytes": 198692229,
+  "registry_sha256": "57ec66a5be901512e710f852d6564ab023c372764ccd5b014313addaa12f10bb"
+}
