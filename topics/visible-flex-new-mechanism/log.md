@@ -512,3 +512,6 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[负肩面积账](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)：平面腰初亏显式正量；在正支撑高度窗内仅相向角梯度能增益，以两端六场计价。
 
 - A：[反求真腰](notes/2026-12-10-changing-the-actual-waist-and-both-waves-together-recovers-most-of-the-polar-height-area-gap.md)：保差.885，4096角前后焦.94837/.96072，末面积极高缺口2.83987→.20820；须续同物。
+
+- A：[截差.885的真肩越过首门：4096两段焦.962594/.958266，极高面积余+.04782484，两镜长账正；竖四分口残负点距1.45e−8。须将厚度写入高度账](notes/2026-12-10-the-actual-waist-with-the-prescribed-intercept-difference-crosses-the-first-polar-area-test.md)。
+- A：[内切球高度账](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)：已证须扣水平矩和/L，新实口有限值至少.36775，余仅.06886，继续改输入。
