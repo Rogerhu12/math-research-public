@@ -1,4 +1,4 @@
-name: Fit the two actual reciprocal radial annuli to prescribed S4 material jets
+name: Bound the actual initial capsule cloud over the full S4 band
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_changed_reciprocal_annulus.py, args: '0', word: exactRadial0}
-          - {driver: quarter_screw_changed_reciprocal_annulus.py, args: '1', word: exactRadial1}
-          - {driver: quarter_screw_changed_reciprocal_annulus.py, args: '2', word: exactRadial2}
+          - {driver: quarter_screw_initial_capsule_center_radius.py, args: '', word: allInitialRulings}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -58,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('19f4d770064bc00148bc2810cc3fc53a76a47fd9',8047)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('3a0948d49c38d93a56ae2c71ea8d1ccb5e555983',5548),('b041ab2fb654bf66b76ab6f53500be75c2f08e07',2729)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -83,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-true-reciprocal-2jet-annulus-optimization-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-true-initial-capsule-center-and-diameter-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
