@@ -45,3 +45,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 358物理端口坐标](notes/2026-12-10-e68bc6c3-R634-a-signed-low-physical-port-preconditioner.md)：原P6参考加两实际转折读取、相位和脉冲的奇隙>.001712969，逆<583.782；实体误差仍须双残差。
 
 - **已证明** [R634 十个实际物理压力波](notes/2026-12-10-e68bc6c3-R634-the-ten-complete-physical-pressure-waves.md)：原e₂₋₄整弱强波及两臂，双端十二组全部反馈对九项各<.133；三阶有号内部仍须证明。
+
+- **已证明** [R633 一条新增完整物理径线](notes/2026-12-10-e68bc6c3-R633-the-additional-physical-radial-cosine.md)：原355加整H¹物理20000，真两帽与三控同时，新增径向块逆≤1e6，指定新角范数<4.1e−70。
