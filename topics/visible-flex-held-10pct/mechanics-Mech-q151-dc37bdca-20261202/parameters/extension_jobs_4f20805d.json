@@ -1,19 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 641,
+  "batch": 642,
   "jobs": [
     {
-      "name": "preserve-H020-original-4096-material-and-saved-trial-archives",
-      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "name": "cache-H020-free295-original-K12-through-K36-native-frame",
+      "script": "assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H020_original_material_and_actual_trial_inputs_at_4096_4f20805d.json",
+        "{task}/parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
         "--plan-sha256",
-        "f66484a8d218f5bb1176c4135b3d184abf567b0ffbfb8c5f8b44d680bed0e9ed",
-        "--out",
-        "{out}",
+        "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830",
+        "--cache",
+        "{cache}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

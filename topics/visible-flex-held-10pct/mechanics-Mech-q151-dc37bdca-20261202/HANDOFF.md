@@ -2,9 +2,8 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。640已主线 `971f3de8a0c25028b9d0d39f27db5ba61d9958a7`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。641已主线 `c2e186a50b5a8179751d110c89a30d29b2fc2684`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
-[624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6按原151块续；返310°按原试点续。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
 ## 原验收与已接受范围
 
@@ -33,7 +32,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 续算边界
 
-**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，读回后只接原14步、1540块。640/641保全1931输入；K36原矩阵未恢复。[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
+**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，读回后只接原14步、1540块。640/641保全1931输入；642仅重构自然态原输入，待实核。[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
 
 **H6。** 613见[实场接续](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 615 run48492795085/job148967635380阶段成功，原23→151块，0新接受，ZIP16382495691/465279189 B/5ed53b45…，整档由624核。实际配对1827.11s，准备1329.51s。[原签](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
@@ -62,7 +61,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 规则与容量
 
-R66 48435283307/16/job149065159639，真pull10:07:13/17 UTC均成，规则不变，R67拟10:47:13，截止11:07:13。[原始数值和来源](notes/batch638_verified_159_H060_first_three_material_lanes_4f20805d.json)
+R67 48435283307/17/job149090016999，双pull10:47:53/59 UTC，规矩同。R68截止11:47:53。[原始数值和来源](notes/batch642_H020_original_reference_and_dual_pull_4f20805d.json)
 
 [628实签](notes/batch628_H060_verified_parent_and_H080_matrix_observations_4f20805d.json)。615将四个本会话tar从当前树移至固定374ddd历史读取，总2898788 B，源码接线后净省2893849 B。每档固定path/size/Gitblob，显式fetch一次后整字节BytesIO；原CSV逐成员SHA256、路径/类型、seen及原子恢复逐字保留，不生成或暂存新tar。消费者仅一import/一入口替换；源代码及其逆改根已核，615 H6原恢复步骤已过。619另将30个历史读回整件固定在39cd8ae5…，Step6在消费前按原签名全复原。
 

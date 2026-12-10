@@ -1,0 +1,91 @@
+{
+  "R67": {
+    "source": {
+      "file": [
+        "results/runs/48435283307/extension-17-rules-refresh/output/rules.json",
+        1548,
+        "13e83f7e67fffdf7ef47ee50ffc863c0e87482e9dcb96e9d87269840da02627d"
+      ],
+      "git_blob": "b889971c4c9c99cf3b67c8a6278933463f0a50f7",
+      "ref": "678f19098dd5b2362440afd1bd11816fc1bd6135"
+    },
+    "run": 48435283307,
+    "attempt": 17,
+    "job": 149090016999,
+    "pull": {
+      "session": "Mech-q151-4f20805d-20261202",
+      "source_sha": "ca7859ca51b9bab5c3d5255efa4da2de696ab9f3",
+      "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+      "repositories": [
+        {
+          "repository": "Rogerhu12/math-research-public",
+          "read_only": true,
+          "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "79ac716233f8491d15f6beb7342ef4ea6d7b206b",
+          "after": "79ac716233f8491d15f6beb7342ef4ea6d7b206b",
+          "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-10T10:47:53.220002+00:00",
+          "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+          "public_rule_diff_since_clone": ""
+        },
+        {
+          "repository": "Rogerhu12/math-research",
+          "read_only": true,
+          "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "8ab61380b0d0d98d6daaf4b0e4224858d5b7b66d",
+          "after": "a8b6bcf433aad872a4c28a1dfb8c5d03e294d19b",
+          "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-10T10:47:59.446272+00:00"
+        }
+      ],
+      "all_pulls_completed": true
+    }
+  },
+  "H020": {
+    "job": [
+      [
+        "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+        19846,
+        "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+      ],
+      [
+        "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+        7034,
+        "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+      ],
+      [
+        "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d_job.json",
+        470,
+        "428051d3fa6cf533acf899b7cc6886fbebf823771711e8c3024327aa06280343"
+      ]
+    ],
+    "old_progress": {
+      "file": [
+        "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/progress.json",
+        14552,
+        "290e20b6f63db56d2d7888c8e65b94012b03356b19325e53f8ed92f8ed6090a8"
+      ],
+      "git_blob": "79baf5c57ec1125deedd6578ebecb3532b990461",
+      "ref": "971f3de8a0c25028b9d0d39f27db5ba61d9958a7"
+    },
+    "only": "Undeformed registered inputs; no deformed field calculation, no old equilibrium replay.",
+    "physical_result": null,
+    "matrix_recovery": null
+  }
+}

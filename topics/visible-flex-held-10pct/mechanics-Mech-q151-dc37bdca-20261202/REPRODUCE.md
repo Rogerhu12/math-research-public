@@ -401,3 +401,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 641 — H020原位添加的四个膜峰窗口及4096实档
 
 [原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)。按原计划、来源与全档签保留15976309106、15989447311及16002903015；历史停止、已测梯度和试点分别保留。谱计算曾超时的源不可标为解算成功。
+
+## Batch 642 — H020原始自然态输入逐级比对与R67
+
+[原始数值和来源](notes/batch642_H020_original_reference_and_dual_pull_4f20805d.json)。按该job代入原cache、grid、out运行。K16 target_frame_identity 抄录自047f2980…的47191054342/ritz_summary.json，三签及来源在脚本SOURCE16；余项读取原进度及计划。只有逐级相符才写A/W/H0，64行分块保留在官方档，后用open_reference复核原登记和矩阵。

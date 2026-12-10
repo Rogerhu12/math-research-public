@@ -1,0 +1,173 @@
+{
+  "schema": "q151-H020-recover-original-1863-by-1857-free295-native-frame-v1",
+  "entry": [
+    "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+    "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+  ],
+  "case": "cache-H020-free295-original-K12-through-K36-native-frame",
+  "storage": [
+    "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+    "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+  ],
+  "sources": {
+    "progress": [
+      "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/progress.json",
+      "290e20b6f63db56d2d7888c8e65b94012b03356b19325e53f8ed92f8ed6090a8"
+    ],
+    "anchor_K12": [
+      "parameters/contact_H020_soft_out295_K12_K16_4f20805d.json",
+      "db7ab13f4065a7acfaaa9f4213d969ebd571fd7848c86569cc8041eb78a4954d"
+    ],
+    "phase_plan": [
+      "parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
+      "3be665e732a5f18639cd0570f7dbfd0261357d5ebd026dfa3c588176d2f2bf2b"
+    ],
+    "phase_reference": [
+      "parameters/contact_H020_paired_phase_radial_reference_4f20805d.json",
+      "edd85e7b17415be6cff46a0efd38d94f89859d45dc527ba67fca4b6fec5dd1d4"
+    ],
+    "K20request": [
+      "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+      "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9"
+    ],
+    "K20exact": [
+      "parameters/contact_H020_soft_out295_K20_1043_measured_current_4f20805d.json",
+      "a6ef93af3e20aa0f24e5b92069c585bec25354f7491b44cc9d37610ac58d0ce8"
+    ],
+    "K24request": [
+      "parameters/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.json",
+      "d91dffa3b0fd3e5a37e3f136d9c9e8a5d7e80b22ea42dd46aea4ca3b30fa9bc1"
+    ],
+    "K28request": [
+      "parameters/contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.json",
+      "7513b9c25a4b1e463013f0c5fc2d81c2803c0e6e38e3a7f03968db61ff9bbb9c"
+    ],
+    "K32request": [
+      "parameters/contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.json",
+      "110375f6dc3d8d00a77898318b091038d132534f1c4c4e6312bdb1f6a224e881"
+    ],
+    "K36request": [
+      "parameters/contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.json",
+      "45ed5612089e9a831ebaf3c8623a00030a4be522df78d13ccea818cdef7654af"
+    ],
+    "terminal": [
+      "parameters/contact_H020_out295_K36_membrane_peak_windows_4f20805d.json",
+      "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b"
+    ],
+    "freeze_request": [
+      "parameters/contact_F15_30deg_fine_4f20805d.json",
+      "81ebef66da369966586e0a75e03f3655ea6cf83afa3e396470091b6392615ef3"
+    ],
+    "frozen": [
+      "parameters/contact_resume_parents_4f20805d.json",
+      "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+    ]
+  },
+  "implementations": [
+    [
+      "scripts/contact_resume_4f20805d.py",
+      "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+    ],
+    [
+      "scripts/contact_F15_30deg_fine_4f20805d.py",
+      "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+    ],
+    [
+      "scripts/contact_F15_native_frame_replay_4f20805d.py",
+      "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210"
+    ],
+    [
+      "scripts/contact_F15_nested_ritz_4f20805d.py",
+      "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f"
+    ],
+    [
+      "scripts/contact_F15_ritz_order_map_4f20805d.py",
+      "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78"
+    ],
+    [
+      "scripts/contact_F15_append_direct_midphases_4f20805d.py",
+      "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4"
+    ],
+    [
+      "scripts/contact_common_phase_carrier_fields_4f20805d.py",
+      "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae"
+    ],
+    [
+      "scripts/contact_H020_phase_radial_chart_4f20805d.py",
+      "82417fcd45356c69d1e91117298fd171229da6fa23f2c7eedd82c7e0f6e9cb35"
+    ],
+    [
+      "scripts/contact_H020_phase_K24_radial_chart_4f20805d.py",
+      "5cb72f77265e61b057f09c6c4d1f7f7fa87198e27ae5a06cf926085ae7da642b"
+    ],
+    [
+      "scripts/contact_H020_phase_K28_radial_chart_4f20805d.py",
+      "41efc0dd480806db883413a45182ca9277331885c3776d8457edba9f98d9cb4e"
+    ],
+    [
+      "scripts/contact_H020_phase_K32_radial_chart_4f20805d.py",
+      "6fa14ec76f102d603c3f70c49a34c493eccdbe541c05a7bcf356cd7cf80d8ea6"
+    ],
+    [
+      "scripts/contact_H020_phase_K36_radial_chart_4f20805d.py",
+      "9fa347fd7df6b727362acf23d25300a30c8b238a0389f26439c3bb2bf13c83a1"
+    ],
+    [
+      "scripts/contact_thin_compliant_historical_sources_4f20805d.py",
+      "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4"
+    ],
+    [
+      "scripts/contact_thin_compliant_history_K12_K16_4f20805d.py",
+      "aa3d680e7dbf869a0746ac0c9eee187e658a2cc5fc31d0f15e5ffb1d26d20a9a"
+    ],
+    [
+      "scripts/contact_measured_soft_midphase_4f20805d.py",
+      "ee7be0f2f9a4255dff1f88d3a00d4bd1a5deea0a4094422dbf206495c73f695f"
+    ],
+    [
+      "scripts/contact_H020_actual_direct_phase_radial_K16_K20_4f20805d.py",
+      "533b5c0208c9a5342e4c4332d56181b28efd27a3e38fd844c7d3441b4584855e"
+    ],
+    [
+      "scripts/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.py",
+      "c0cb99cff124c0ab72dfa0794e02ebd194eb2a45521c0650cb503600a75796e1"
+    ],
+    [
+      "scripts/contact_thin_fixed_peak_K20_K24_4f20805d.py",
+      "dcecf761e38235debd1bbe6d772f37fcc19c2abe005d5e3396fe84192e793ec4"
+    ],
+    [
+      "scripts/contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
+      "00465072fd027b9c790d885cc28c8110edcba415d8c331ed844febed512ab14d"
+    ],
+    [
+      "scripts/contact_loaded_ritz_frame_4f20805d.py",
+      "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3"
+    ],
+    [
+      "scripts/contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.py",
+      "48e4f0291a27d2b9588db2b10d35905e40c633779a21ac6e6baf564134ab8018"
+    ],
+    [
+      "scripts/contact_H020_out295_K28_K32_phase_fine_pads_4f20805d.py",
+      "e72530530b5e8b7192eef152b4bc371995e1e013a82f8eb853ff4df5f6c3d46c"
+    ],
+    [
+      "scripts/contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.py",
+      "3961773809a1bb06a4c246403358176c9e7d74f1ad8fa5fa67d5e48d18ab1a6f"
+    ]
+  ],
+  "registered_K16_summary": {
+    "source": "047f29800add3614d7678fd9a26c4ee896931198",
+    "path": "results/runs/47191054342/extension-1-contact-H020-compliant-free-out295-K12-to-K16/output/ritz_summary.json",
+    "bytes": 58635,
+    "sha256": "085fe4f50a76784ee9a950005d40cbe8643a6f89b533f18246e11497a257fe2a",
+    "git_blob": "4c6689e383109a97d8191126f8b6d46d090c3042",
+    "field": "target_frame_identity",
+    "value": {
+      "A_sha256": "8c5408997faafad6036038f4a9cce55cb32a64b809287b6156621d29575edd50",
+      "W_sha256": "8f348e5e30316448d7811b2c50519bc7ea9fbb14860e1fff9d397a547788e85a",
+      "H0_sha256": "69b61ccf26c7b8f2a03b3626b778e18a97dd5df6c190ac98d3b67bf4ae5a2ab3"
+    }
+  }
+}

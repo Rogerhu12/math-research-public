@@ -1,0 +1,16 @@
+{
+  "name": "cache-H020-free295-original-K12-through-K36-native-frame",
+  "script": "assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+    "--plan-sha256",
+    "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
