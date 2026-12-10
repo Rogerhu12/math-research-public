@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level**（已证明）：[完整证明](results/R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level.md)。任意实际 p、J、K，取 d≤p^{1/3} 素数且 pd≡3 mod4。除 p^{o(1)} 个 d，层 (pd)²、域 Q√−pd 的整个类扭轨同时出现每个允许 p 旋转。共同范数中 a/d 的标签跨不同域也不重复，适用于整 J。
+
+已越过固定辅助层的全支撑障碍。新族在原曲线两层射影域上，尚须处理非可解的 d 层表示或由其相互关系限制原点。 把 d 层标记的不可约性用于实际子域上的大秩，并从互异 a/d 的几何继续扩大范围。
+
 **R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost**（已证明）：[完整证明](results/R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost.md)。缺本原阶或环类商本原阶时，(∑a) log den J /p² ≪1+ω(p+1)，∑a 为平方根固定区间不同原始范数之和。Weil 型取非对角值，消掉恒等项和共同 Gauss 分母，范数高度无需 log p。对每个指定三标号同时成立。
 
 剩余极点必须有足够多不同阶因子或稀疏的分裂素。两者还可同时存在，亦须排除全支撑。 代入固定区间计数的稀疏例外定理。继续消去 ω(p+1) 与实际无界域的损失。

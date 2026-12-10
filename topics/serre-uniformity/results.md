@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level**（已证明）：[完整证明](results/R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level.md)。任意实际 p、J、K，取 d≤p^{1/3} 素数且 pd≡3 mod4。除 p^{o(1)} 个 d，层 (pd)²、域 Q√−pd 的整个类扭轨同时出现每个允许 p 旋转。共同范数中 a/d 的标签跨不同域也不重复，适用于整 J。
+
 - **R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost**（已证明）：[完整证明](results/R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost.md)。缺本原阶或环类商本原阶时，(∑a) log den J /p² ≪1+ω(p+1)，∑a 为平方根固定区间不同原始范数之和。Weil 型取非对角值，消掉恒等项和共同 Gauss 分母，范数高度无需 log p。对每个指定三标号同时成立。
 
 - **R2119-almost-linearly-many-octic-cm-zeros-and-the-exact-adverse-cube-classes-at-three**（已证明）：[完整证明](results/R2119-almost-linearly-many-octic-cm-zeros-and-the-exact-adverse-cube-classes-at-three.md)。p≡1 mod4、非立方 J、实际 K≠Q(√−3)。任意 J 均有近线性多个高阶旋转强制八次 CM 中心零点。负号恰须 p≡5 mod12、旋转在 T[3] 非平凡，且 J≡−81 mod243 或 v₃J≥6 为三倍数而三进单位部为 ±2 mod9。前两类三进情形之外有 p^{3/2−o(1)} 个偶号二重零指标。
