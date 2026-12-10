@@ -583,3 +583,5 @@
 - [Strict whole-domain descent for isolated positive fixed-metric contacts](results/R940-an-isolated-worst-metric-contact-on-a-closed-physical-family-can-be-lowered-by-an-image-preserving-material-chart.md). A compact chart preserves every physical surface and endpoint motion witness, including when the reach is exactly at its threshold.
 
 - [Fifth sphere, attained 0.16125 macro interval and twelve full-cap corrections](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md) — same induced initial metric, independent physical families and their actual full three-Gram and geometry checks.
+
+- [Actual nested 1180-field return and independent focal failure](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md). Run 48454583201 accepts 23 new work/guard steps; the actual 20711329 endpoint has full independent Gram peak .292828077 and independently located focal ratio 1.011895239. It is a repair input, not a radius-.286 accepted world.

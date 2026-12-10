@@ -21,7 +21,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：f75c20a5/48469747454/art16366526384保 **0a95a0a7**，q=.076、β=.1095201883081、K24N260，811×568闭Gram5.77354e−7、弦.0404042，完整PDE残7.90070e−5。后.077八步失败；新feca2828/48475685595/art16368915249直接QR三阈同eb5995a2方向，113-bit线残.99908594、零新步，1327点残7.95382e−5。64aff045/48479743915/art16369786323的384-bit真峰−7.95381348651786948618e−5（半宽5.68e−30），不由113-bit算术解释；224-bit宽球及差范nan未算界，新512/768-bit绝对上界补齐；旧cde为备份，fcb16只是同物新序列化。β仍建设变量。
 
-[长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：74be9fc1/48442688105/art16356062153的 **2e7b42d1**，23旧步后独Gram.326119、466504足焦.980873、D2.838995、P.01064875。**35496bbd/48454583201** 真385→1180继续；仅109旧足及全部候选极点可恢复。建设D2.86/rho.286/焦.99/P.005；nominal腰标>.8591146804。
+[长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：74be9fc1/48442688105/art16356062153的 **2e7b42d1**，23旧步后独Gram.326119、466504足焦.980873、D2.838995、P.01064875。**35496bbd/48454583201/art16369415163** 真385→1180后23新步存 **20711329**，独Gram.29282808但594431足焦 **1.01189524>1**，仅为修复输入；保2e7几何基线，下一恢复207及17112/349新足与试点先修几何。建设D2.86/rho.286/焦.99/P.005；nominal腰标>.8591146804。
 
 [全材图/能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：原12+18+13步 **82e97f10/art16362532317** 同2e7像，密独Gram.209640924。48467948013/art16365061617三网真能至[.9567501,1.0453324]、1180形导FD6.40e−10。**39149a16/48475047335/J148908438013** 同2e7背景/三图全谱＋非局部能实体继续；首次恢复语法失败零科学已修，不重复。
 
