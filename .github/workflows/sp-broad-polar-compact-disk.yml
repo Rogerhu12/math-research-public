@@ -1,4 +1,4 @@
-name: Price the true initial support widths of spindle disks and thick lower bodies
+name: Jointly allocate six positive spindle caps and asymmetric stationary bodies
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["f234f3b81004daa343270523e1d8757b76f5c083","54842d2548f9c60bfd5659297f3d23d31f994147"]:
+          for oid in ["f234f3b81004daa343270523e1d8757b76f5c083","54842d2548f9c60bfd5659297f3d23d31f994147","c71433386ee1d37d14938934b7272d942726be8b"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,7 +65,7 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile spindle_initial_width.py
+          python -m py_compile spindle_joint_material_mounts.py
       - name: Solve the six new complete cylindrical disk shoulders with physical metric and principal curvature derivatives
         shell: bash
         env:
@@ -77,7 +77,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import ast,pathlib,hashlib,json
-          todo=["spindle_initial_width"]
+          todo=["spindle_joint_material_mounts"]
           manifest={}
           while todo:
               m=todo.pop()
@@ -92,14 +92,14 @@ jobs:
               manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
           print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
           PY
-          python spindle_initial_width.py
+          python spindle_joint_material_mounts.py
 
 
       - name: Preserve complete fitted position controls
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-spindle-initial-width-head
+          name: sp-joint-spindle-placement-and-phase
           path: |
-            ${{ runner.temp }}/sp-snapshot/true_width_spindles.json
+            ${{ runner.temp }}/sp-snapshot/joint_spindle_mounts.json
           if-no-files-found: error
