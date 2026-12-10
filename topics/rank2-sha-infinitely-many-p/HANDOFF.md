@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8b5a733d4e53fa4e83ec091860a9820a58ed2a21
+最近读过的提交：06aed47d3f463e9a3671707753b40c0ca2339c72
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1810：The study-prime Frobenius and two trace tests in the marked ray residue field
-
-正下对数密度的研究素数在许多原单侧射线域中有满剩余次数。原迹生成未分歧整环，共轭剩余张成维数大于 5p/8，两个指定 Artin–Schreier 幂迹读出原二、三阶矩。[完整证明](results/R1810-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)。
-
 ### R1811：Arbitrary consecutive full Hilbert class sums on one ray with prescribed tame weights
 
 在任意辅助下降前缀后，可沿一条公共路径指定相邻两层的全部 Hilbert 类加权和，进而在所有更深层同时保持该子树的整和非零。[完整证明](results/R1811-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md)。
@@ -44,3 +40,7 @@
 ### R1814：Integral Hecke–Witt coefficients of the original squared Hermite sequence and an entire error
 
 对原平方 Hermite 序列施以固定 CM 特征的 Möbius 反演，除以指标后所有好素位皆整，其指数型母函数与原首次积分只差一个整函数。[完整证明](results/R1814-integral-hecke-witt-coefficients-of-the-original-squared-hermite-sequence-and-an-entire-error.md)。
+
+### R1815：One compatible quadratic on all tame directions in the ramified test and two coordinates sufficient after any prescribed tail
+
+全部驯斜率的两枚野局部检验可归一为同一个二次式和一个仿射式。若有失败，固定至多两个素数即可在任意指定其他斜率后仍使大部分取值失败。[完整证明](results/R1815-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md)。
