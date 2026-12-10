@@ -312,3 +312,8 @@
 - R940 已证明 [两镜共径](results/R940-two-physical-mirror-geodesics-constrain-one-angular-radius-by-a-linear-curvature-budget-and-a-boundary-moment-test.md) 共同J须满足弦下界和小曲率两侧线性界，极三喷由双径终曲率给出。
 
 - R940 已验证 [第五球全时有符号转角与跨腰路网](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。五个实际整腰步骤将独网谱降到 $.63476934$，给出全腰任意重标的路网和滚动宽度必要窗。
+
+- R940 已证明 [双端外续](results/R940-continuing-both-ends-of-a-short-chord-gives-a-sharp-oblique-gap-for-a-moving-off-axis-spindle-disk.md) 轴外盘远距时sin l≥2r/(1+r)，排R2.7,l2.44,r.608。
+- R940 已证明 [长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
+- R940 已证明 [平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
+- R940 已证明 [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
