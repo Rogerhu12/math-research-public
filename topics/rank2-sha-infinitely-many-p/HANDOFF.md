@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f077f3b595128501734e69b4f9878e0975b9e7b3
+最近读过的提交：3da57f06428aae17ca886f313d0bff993bac052b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1649补证：The complete tame average of the translated tangent
-
-从两个不同单位平移恢复原切向前两位，并确定驯平均卷积模平方的完整格。[完整证明](results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md)。
 
 ### R1648补证：Individual translates and the two unit coordinates
 
@@ -89,3 +85,7 @@
 ### R1657补证：A uniform first logarithmic digit on primitive grids
 
 每个惯性研究素数在所有充分大分裂网格中，至多固定倍p平方个点不取对数首位。[完整证明](results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md)。
+
+### R1657补证：First digit from the marked root vector to the original evaluation
+
+真实标记算子可由双傅里叶反演在原点逐点提取首位；尚缺纯旧标记回归。[完整证明](results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md)。

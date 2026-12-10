@@ -169,3 +169,5 @@
 2026-12-10 17:54:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1659。旗标每一级迹零簇的通常主部均有限，偶级有两条单因子，其余长度皆偶。可使各级最大偶长度超过二的共计不超过初始指数减原p挠维数。
 
 2026-12-10 18:13:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：A uniform first logarithmic digit on primitive grids。每个惯性研究素数在所有充分大分裂网格中，至多固定倍p平方个点不取对数首位。
+
+2026-12-10 18:14:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：First digit from the marked root vector to the original evaluation。真实标记算子可由双傅里叶反演在原点逐点提取首位；尚缺纯旧标记回归。
