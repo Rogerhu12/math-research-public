@@ -1,0 +1,70 @@
+{
+  "id": 16421894972,
+  "zip": "623a5af0abb2a177e94b7da8b94a5a3162e31a54cfa26e2bc3533777fd7a45d5",
+  "input": "true-rim/true-rim-2.260-0.0180.npz",
+  "sha": "03f3f2b377ef344d48a63a15bee3e0ed6894914b23eff8ec9e20c32d608b0de7",
+  "order": 26,
+  "grids": [
+    [
+      12,
+      20,
+      56
+    ],
+    [
+      21,
+      34,
+      47
+    ],
+    [
+      32,
+      52,
+      34
+    ]
+  ],
+  "axis": [
+    0.5,
+    1,
+    0.18
+  ],
+  "R": 0.295,
+  "soft_focus": 0.006,
+  "radius_target": 1.463,
+  "pole_weight": 0.28,
+  "schedule": [
+    {
+      "iterations": 37,
+      "eta": 0.002,
+      "gate": [
+        1.02,
+        0,
+        0.9,
+        6.2
+      ],
+      "slack": 0.025,
+      "gram_cap": 0.075,
+      "gram_weight": 2.35,
+      "gauss": 0.05
+    },
+    {
+      "iterations": 37,
+      "eta": 0.0003,
+      "gate": [
+        2,
+        0,
+        1.7,
+        12
+      ],
+      "slack": 0.033,
+      "gram_cap": 0.045,
+      "gram_weight": 3.7,
+      "gauss": 0.076
+    }
+  ],
+  "seed": {
+    "id": 16425405556,
+    "zip": "7b4d24cf925646c63c1bb6ec227976e104f94d3fe1cf37fff33055ce5fd35944",
+    "input": "disk/new-port-disk-2.npz",
+    "sha": "6c0a52c061f9cde4df3bda41b834acaf39e103dece28b8095410ae97ee1b36e3"
+  },
+  "old_order": 14
+}
