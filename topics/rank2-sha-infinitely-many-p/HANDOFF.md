@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：02a8b8e86a0cb21456cef5082fc6a3f422020d96
+最近读过的提交：02d42ecbdb7b2d9e8285e37dc82afb5e276bdf15
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1738：The exact central-value valuation on the two-inert-prime pencil
-
-两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
-
 ### R1738补证：A common valuation bound for every prime-to-p character of p-power order
 
 惰性研究素数处，所有避开旧坏位及研究素数的 p 幂阶角色有相同下界，保留各地惯性阶不同的分量群。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
@@ -49,3 +45,7 @@
 ### R1740：An elliptic point is a norm from every cyclic second layer exactly when its first Kummer class lifts over the base
 
 第一层本原点是任一循环第二层的实际范数，恰当其原 Kummer 线能在基域提升一级，并给出相邻限制核。[完整证明](results/R1740-an-elliptic-point-is-a-norm-from-every-cyclic-second-layer-exactly-when-its-first-kummer-class-lifts-over-the-base.md)。
+
+### R1741：Every original elementary divisor from one actual relative point and all its odd tame moments
+
+单个真实相对点在每个奇数驯次数的最小赋值给原循环因子长度的截断部分和，除去整除度后恢复原提升子空间。[完整证明](results/R1741-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md)。
