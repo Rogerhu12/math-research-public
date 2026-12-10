@@ -1,0 +1,92 @@
+{
+  "id": 16440940009,
+  "zip": "5943476c1ce2e49f0764bf44cd11e6095512c4f4c8ef1c3a512ef3f826d1e616",
+  "input": "port/actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz",
+  "sha": "f06e13236e5bd92c4c74f7c2b10284f8deb64bbb8f2b7740514ad8c1173daaaf",
+  "order": 20,
+  "pole": [
+    0,
+    0,
+    1.26,
+    0,
+    0,
+    0,
+    2.4,
+    0,
+    4.8,
+    2.12
+  ],
+  "nodes": 131072,
+  "R": 0.2948,
+  "axis": [
+    0.5,
+    1,
+    0.18
+  ],
+  "radius_target": 1.464,
+  "soft_focus": 0.006,
+  "slack": 0.015,
+  "gram_cap": 0.125,
+  "gram_weight": 1.4,
+  "gauss": 0.014,
+  "grid": [
+    19,
+    64
+  ],
+  "test_angles": 2048,
+  "schedule": [
+    {
+      "gate": [
+        0.3,
+        0,
+        0.35,
+        2.25
+      ],
+      "offset": [
+        0.25,
+        0.75
+      ],
+      "iterations": 45,
+      "eta": 0.0005,
+      "train_angles": 128
+    },
+    {
+      "gate": [
+        1.2,
+        0,
+        1,
+        5
+      ],
+      "offset": [
+        0.165,
+        0.495,
+        0.837
+      ],
+      "iterations": 40,
+      "eta": 0.00018,
+      "train_angles": 256,
+      "gram_cap": 0.075,
+      "gram_weight": 2
+    },
+    {
+      "gate": [
+        4,
+        0,
+        1,
+        10
+      ],
+      "offset": [
+        0.095,
+        0.296,
+        0.61,
+        0.863
+      ],
+      "iterations": 44,
+      "eta": 0.0001,
+      "train_angles": 256,
+      "gram_cap": 0.06,
+      "gram_weight": 2.4,
+      "gauss": 0.008
+    }
+  ]
+}
