@@ -341,3 +341,17 @@ Nine accepted Cartesian world updates used the physical gradients of the two dis
 On a different grid and time selection the whole-surface relative spectral error was $0.648465814$. A renewed between-grid search found focal ratio $1.22499946$. At the terminal time the ordinary contact ratio was $1.01789967$, the opposite-center distance divided by $2r$ was $0.99934550$, and the worst spectral error occurred at native $(y,u/(2\pi))=(0.155269,0.478673)$. At that time the larger singular support of the two computed physical disk-energy forms gave Stokes value $1.07337779$ and the quadrature-based implied threshold $0.14068171$. Those energy integrals have no directed enclosure here. The full movie continues to violate the focal constraint. Its retained independent locations, complete world coefficients and registered-energy data are in archive $16420050171$, SHA-256 `84079672c9c51cef963b1f052c12f5c9135afca9c1cce7b9852210ef69478073`.
 
 To change these actual peaks, take a compact $C^3$ scalar supported away from both the waist collar and the pole, multiply it by the six local polynomials of degrees zero through two, and put independent Cartesian coefficients on the resulting functions. At its center a pure quadratic changes the second jet without changing position or tangent there. Whole-cap spectral and focal comparisons still use the full perturbed jets at every evaluated point. The positions of the graph vertices come from the inverse of the two registered shears. This tests the spatial chord windows on the same actual material points in both worlds.
+
+### An actual signed displacement of the initial metric with a fixed terminal surface
+
+Let $A_t$ be the current physical cap, $\Phi_t$ its positive material registration, and $A_0$ its actual initial cap. In common material coordinates choose a Cartesian field $V$. It is a tensor product of nonnegative cubic cardinal splines, periodic in angle and supported away from the waist collar and the pole. Its basis sum is at most one, including the truncated outermost radial stencils. Put
+$$
+ F'_t(q)=A_t(q)+(1-t)^2R_z(\pi t)V(\Phi_t(q)),\qquad H'=(A_0+V)^*e.
+$$
+The comparison at native $q$ is with $\Phi_t^*H'$. At $t=0$ the two forms agree exactly. The whole terminal surface and every waist are fixed. If every Cartesian component of every spline coefficient has absolute value at most $.0023$ then $|V|\le\sqrt3\,.0023<.004$. Consequently $D'_0<2.07012707232$ and the true waist bound $.621272299973$ still exceeds $.3D'_0$. The terminal diameter still gives image displacement greater than $.31017896072$. A sufficient new rolling radius is $.207013$; the old radius is smaller. This amount of initial displacement allows both signs in all three world directions at every active control.
+
+Write $B_i$ for the actual spline weights composed with $\Phi_t$, $S$ for the initial coframe pulled to that chart, and $T$ for the time-$t$ coframe. A generalized eigenvalue $\lambda$ with $v^TSS^Tv=1$ has the following derivative in a Cartesian coefficient of $V$:
+$$
+ 2\,dB_i(v)\left[(1-t)^2R_z(\pi t)^T T^Tv-\lambda S^Tv\right].
+$$
+The second term matters when the initial comparison surface changes. The physical second-preimage derivatives include $D^2\Phi_t$ at the same native point. The coefficients and registration determine a single $C^2$ spatial position and a continuous movie. Exercising this new freedom constructs a changed initial metric, so a price on an earlier target cannot be carried over.
