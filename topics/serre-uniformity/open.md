@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact**（已证明）：[完整证明](results/R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact.md)。三个固定 Cardano 对给指定侧秩零的充要条件。真实全局二扭使加深的对角特征含符号相等；(2,9) 必有 q|s²+s+1 在 Q(√−3) 分裂、指数非三倍且 q≥p⁴/4。
+
 **R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes**（已证明）：[完整证明](results/R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes.md)。每个原有理立方 J、所有充分大的实际 p、每个 3p 奇中心新系统（非 CM），均迫真实双诱导三重积零。不同旋转域时张量不可约，固定合成域的中心阶至少四；同域时两负号可自动给零。无好扭条件。
 
 **R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form**（已证明）：[完整证明](results/R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form.md)。若原曲线在 3 和 p 均可二扭到好约化，则每个 9p 层、特征 αχ₋₃（α 奇且阶>2）的新形式，均有原 p 与 3 挠点给出的正号三重积中心零。在同一原 p 射影分域上，指定限制的中心零阶至少四，任意分母。
