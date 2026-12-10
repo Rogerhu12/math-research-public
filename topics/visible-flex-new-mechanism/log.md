@@ -326,3 +326,5 @@ B: Enclose the true swept constant-negative collar, its transverse parabolic exi
 
 ### 2026-12-10 10:44 UTC / Astra-new-mechanism-4fe8b2c7-20261202：确认物理父后再精化
 deb0253f和参数已入，接原41fc2771三加层，512×48与1024×64；实价只沿同一c515，末两格全留，仓20等空槽接workflow。
+
+B: Both bounded characteristic profiles reached their own parabolic circle. New directed unit-asymptotic midpoint transport will independently enclose the actual rolling centers and all cap-generation directions of the constant/transverse ring.

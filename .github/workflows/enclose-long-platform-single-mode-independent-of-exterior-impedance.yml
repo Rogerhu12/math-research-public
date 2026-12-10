@@ -1,72 +1,29 @@
-name: Bound the complete true beta collar and recover both physical characteristic fronts
+name: Enclose the actual parabolic rolling centers by unit characteristic development
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-enclose-the-full-swept-beta-waist-cauchy-band-with-negative-one-quarter-curvature.json
-      - topics/visible-flex-new-mechanism/computations/20261210-bounded-characteristic-development-of-the-beta-waist-with-an-actual-open-rotating-seat.json
+      - topics/visible-flex-new-mechanism/computations/20261210-directed-unit-asymptotic-development-and-terminal-rolling-center-boxes.json
 permissions:
   contents: read
 jobs:
-  bound:
+  directed:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_genuine_constant_negative_curvature_belt_after_the_movable_circular_sector_loses_its_forced_fan.py
-            /topics/visible-flex-new-mechanism/computations/20261210-enclose-the-full-swept-beta-waist-cauchy-band-with-negative-one-quarter-curvature.json
+            /topics/visible-flex-new-mechanism/scripts/r940_initialize_the_genuine_beta_cauchy_vectors_in_their_certified_asymptotic_coordinate.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_parabolic_rim_from_bounded_semilinear_characteristic_residuals.py
+            /topics/visible-flex-new-mechanism/computations/20261210-directed-unit-asymptotic-development-and-terminal-rolling-center-boxes.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_genuine_constant_negative_curvature_belt_after_the_movable_circular_sector_loses_its_forced_fan.py topics/visible-flex-new-mechanism/computations/20261210-enclose-the-full-swept-beta-waist-cauchy-band-with-negative-one-quarter-curvature.json report
-      - uses: actions/upload-artifact@v4
-        with:
-          name: true-constant-negative-beta-belt-cauchy-and-geometric-bounds
-          path: report/
-  full-position:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_follow_both_bounded_characteristic_fields_to_the_parabolic_exit_of_the_actual_swept_beta_waist.py
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_one_complete_analytic_waist_split_position_with_a_literal_swept_rotation_on_the_beta_belt.py
-            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_genuine_swept_beta_belt_by_integrating_the_angular_frame_and_differentiating_the_same_position.py
-            /topics/visible-flex-new-mechanism/computations/20261210-bounded-characteristic-development-of-the-beta-waist-with-an-actual-open-rotating-seat.json
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: |
-          python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_follow_both_bounded_characteristic_fields_to_the_parabolic_exit_of_the_actual_swept_beta_waist.py topics/visible-flex-new-mechanism/computations/20261210-bounded-characteristic-development-of-the-beta-waist-with-an-actual-open-rotating-seat.json report
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_parabolic_rim_from_bounded_semilinear_characteristic_residuals.py topics/visible-flex-new-mechanism/computations/20261210-directed-unit-asymptotic-development-and-terminal-rolling-center-boxes.json report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: characteristic-beta-belt-with-the-actual-rotating-seat
-          path: report/
-  asymptotic:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_true_constant_negative_beta_rim_with_two_unit_asymptotic_fields_and_a_hyperbolic_fermi_coordinate.py
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_one_complete_analytic_waist_split_position_with_a_literal_swept_rotation_on_the_beta_belt.py
-            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_genuine_swept_beta_belt_by_integrating_the_angular_frame_and_differentiating_the_same_position.py
-            /topics/visible-flex-new-mechanism/computations/20261210-bounded-characteristic-development-of-the-beta-waist-with-an-actual-open-rotating-seat.json
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: |
-          python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_the_true_constant_negative_beta_rim_with_two_unit_asymptotic_fields_and_a_hyperbolic_fermi_coordinate.py topics/visible-flex-new-mechanism/computations/20261210-bounded-characteristic-development-of-the-beta-waist-with-an-actual-open-rotating-seat.json report
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: complete-beta-asymptotic-and-hyperbolic-rings
+          name: whole-parabolic-rim-directed-center-normal-and-frame-boxes
           path: report/
