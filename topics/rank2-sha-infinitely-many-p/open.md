@@ -8,6 +8,12 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 任意剩余维数的真实旗标与原指数：R1645–60
+
+对 $E_{225}$ 令 $n=\dim\Sha[p]=2k$。在无穷多不同研究素数上，[R1651](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md) 给 $n\le b_1<(p-1)/2$，$b_1$ 是负十一真实单导子迹的整除阶。[R1659](results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md) 每一步迹零簇通常主部都有限，可选各步最大偶长度超过二的总量至多 $b_1-n$。这还不排除 $b_1=n>0$。
+
+**待证命题。** 无穷多处 $n=0$，或有无穷多处 $n>0$ 且 [R1652](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md) 的某个末端域可实现至少 $n-1$ 维正号局部缺陷。负号 $n$ 维及其 [R1654](results/R1654-the-terminal-negative-cassels-tate-form.md) 配对已知，不可换符号。[R1660](results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md) 在末端 $n+1$ 素类非零（例如 $b_1=n$）时，真实导数的深度逐对等于原主部长度尾和。仍须排除开头的无穷项；一次标量非零足够。
+
 ## 实际有限群的全深度检验：R1635–44
 
 **待证命题。** 对无穷多个不同素数 $p$，存在 $j\ge1$，在 [R1640](results/R1640-all-prescribed-depths-of-the-mixed-pencil.md) 所造混合塔的次数 $p^j$ 反射子域 $k$ 上，令 $H=\ker(\operatorname{Tr}:\operatorname{Res}_{k/\mathbf Q}E\to E)$，$C=\Sha(H/\mathbf Q)[p^\infty]$，$\alpha:H\hookrightarrow\operatorname{Res}_{k/\mathbf Q}E$。证明
