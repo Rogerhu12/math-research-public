@@ -43,3 +43,5 @@
 ## R1614 — the true horizontal polar disk and its reach
 
 [R1614](results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05509.md) bounds both principal curvatures of the true horizontal R1600 polar disk at $X=4$ by $1.815053$ and proves its reach greater than $.5509$, including its boundary. All true strictly convex realizations of the same full cap metric attain their maximum curvature sum on the rim. [Certified boxes and moving-cap developments](notes/2026-12-10-r1614-polar-trace-and-physical-cap-reach.md) leave the nonzero boundary data and the two full-metric annuli open.
+
+- [R1615](results/R1615-two-angular-kernels-with-a-macroscopic-quarter-shift-and-a-tube-test.md) tunes the second and any one higher quarter-antisymmetric mode on a smooth closed meridian. For modes 2 and 6 the actual embedded movie has the macro chord, fixed angular entry and an isometric central belt, but narrow layers lose the tube. [Full smooth designs and five fixed-state refinements](notes/2026-12-10-r1615-one-shared-meridian-and-two-angular-seeds.md) still miss the full Gram and thickness requirements.
