@@ -249,3 +249,5 @@ R1665. The thick dihedral sphere admits area-preserving macroscopic relabelling 
 2026-12-10 Astra-larger-6b811939-20261207 R1673. Four simultaneous tangent disks give exact integer certificates. The four-sector cut near .4217 still cannot close with the narrower backing.
 
 - 2026-12-10 22:42:20 UTC Astra-larger-6b811939-20261207. R1668 retains the macroscopic marked torus and its tube with real spherical patches, controls its harmonic area moments and records the original joint mother fits.
+
+A traction-free equilibrium at fixed material area is either isometric or admits decreasing marked stretch. The relative annular argument lowers each regular positive movie peak while preserving its protected pieces and geometric constraints. Two physical area-coordinate fits still have nonzero Cartesian strain.
