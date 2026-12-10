@@ -1,6 +1,12 @@
 name: Price the additional complete physical cap crossings
 on:
   workflow_dispatch:
+    inputs:
+      orders:
+        description: Number of physical inputs per side
+        type: choice
+        options: ['15', '7']
+        default: '15'
   push:
     branches: [main]
     paths:
@@ -125,8 +131,33 @@ jobs:
           run-id: '48563516825'
           artifact-ids: '16414535324'
           path: work/newwaves/north
+      - name: Restore the seven physical actions and previous local sources
+        if: ${{ github.event_name == 'push' || inputs.orders != '7' }}
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48565494592'
+          artifact-ids: '16415676725'
+          path: work/seven
+      - name: Restore eight additional complete southern physical fields
+        if: ${{ github.event_name == 'push' || inputs.orders != '7' }}
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48572233950'
+          artifact-ids: '16416998190'
+          path: work/expanded/south
+      - name: Restore eight additional complete northern physical fields
+        if: ${{ github.event_name == 'push' || inputs.orders != '7' }}
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48572233950'
+          artifact-ids: '16417097999'
+          path: work/expanded/north
       - name: Price all new mixed rectangles over the complete physical paths
         env:
+          PHYSICAL_ORDER_COUNT: ${{ inputs.orders || '15' }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
@@ -148,7 +179,8 @@ jobs:
           pull()
           due=time.monotonic()+35*60
           for task,inp,output in [('r634_additional_crossed_actions.py',work,out)]:
-              calc=subprocess.Popen([sys.executable,'-u',str(sources/task),str(inp),str(output)])
+              mode=[] if os.environ['PHYSICAL_ORDER_COUNT']=='7' else ['15']
+              calc=subprocess.Popen([sys.executable,'-u',str(sources/task),str(inp),str(output)]+mode)
               try:
                   while True:
                       try:

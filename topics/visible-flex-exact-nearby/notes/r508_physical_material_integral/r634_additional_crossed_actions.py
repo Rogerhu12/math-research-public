@@ -34,18 +34,18 @@ def load_paths(work):
         ds.append(d);ms.append(a);dn.append(n);mn.append(b)
     return ds,ms,dn,mn
 
-def selected_cells(directory,index,reverse):
+def selected_cells(directory,index,reverse,number=4):
     blocks=index['blocks']
     for name,sha,count in (reversed(blocks) if reverse else blocks):
         p=directory/name
         assert joint.digest(p)==sha
         with np.load(p,allow_pickle=False) as y:
             ids=y['indices'];controls=y['controls']
-        assert controls.shape==(count,4,129,4,2) and ids.shape==(count,4)
+        assert controls.shape==(count,4,129,number,2) and ids.shape==(count,4)
         for j in (reversed(range(count)) if reverse else range(count)):
             yield tuple(ids[j]),controls[j]
 
-def measure(work):
+def measure(work,expanded=False):
     original = joint.unique(work/"original","material-eight-shard-0-47927124421/rows.bin")
     bank = old.CollarBank(original.parent.parent,old.SOUTH[0]-1e-13,old.NORTH[1]+1e-13)
     assert bank.files == {f"material-eight-shard-{i}-47927124421":s for i,s in enumerate(old.BANK_SHA)}
@@ -58,6 +58,22 @@ def measure(work):
         physical.append((a,a*g["iw"]/g["W"],math.sqrt(g["Amax"])*g["w"]*7.279))
     physical = np.array(physical)*UP+PAD
     dirs, meta, newdirs, newmeta = load_paths(work)
+    groups=[(dirs,meta,5),(newdirs,newmeta,4)]
+    previous_box=None
+    if expanded:
+        more_dirs=[];more_meta=[]
+        for e,side in enumerate(critical.SIDES):
+            d=joint.unique(work/'expanded',side+'-expanded-cap-waves.npz').parent
+            b=json.loads((d/'expanded-wave-index.json').read_text())
+            assert b['side']==side and b['banks']==old.BANK_SHA and b['spans']==meta[e]['spans'] and b['cells']==3933
+            assert b['selection'][side]==([8,10,12,11,14,16,17,19],[12,15,18,11,22,14,25,28])[e]
+            assert b['endData']==('39e0a5d451bbddca30727e99acbebe384f6c1ed504f4e6b509c6c74c68cb37bd',
+                                  '1b3f2b9a5d4de47eed506db27787085e5ad7b905863f06a644324bf521477660')[e]
+            more_dirs.append(d);more_meta.append(b)
+        groups.append((more_dirs,more_meta,8))
+        file=joint.unique(work/'seven','full-additional-physical-entries.json')
+        assert joint.digest(file)=='f130d31e3590851d604afb1680c4c2c6b29e73374ad89e568daadedc058002e8'
+        previous_box=json.loads(file.read_text())
     prices=np.load(joint.unique(work/'original-small','all-local-physical-residuals.npz'),allow_pickle=False)
     assert all(m['banks']==old.BANK_SHA and m['bodyGeometry']==joint.digest(geo_file) for m in meta)
     limits=np.array([[v["G"]["amin"],v["G"]["Amax"]] for v in rows])
@@ -70,13 +86,28 @@ def measure(work):
     previous=joint.TIMES[0]
     oldforces=prices['forcing'];zs=prices['z'];ms=prices['coupling'];halves=prices['half']
     assert oldforces.shape==(3933,2,2,6)
-    signed=np.zeros((7,7));money=np.zeros_like(signed);magnitudes=np.zeros_like(signed)
-    streams=[joint.cells(dirs[0],meta[0],False),joint.cells(dirs[1],meta[1],True),
-             selected_cells(newdirs[0],newmeta[0],False),selected_cells(newdirs[1],newmeta[1],True)]
+    oldforces=oldforces[:,:,:,2:5]
+    if expanded:
+        with np.load(joint.unique(work/'seven','additional-localized-source-defects.npz'),allow_pickle=False) as q:
+            assert q['forcing'].shape==(3933,2,2,4) and np.array_equal(q['half'],halves)
+            assert np.max(abs(q['z']-zs))<1e-9 and np.max(abs(q['coupling']-ms))<1e-9
+            oldforces=np.concatenate((oldforces,q['forcing']),axis=-1)
+    inherited=oldforces.shape[-1];size=inherited+groups[-1][2]
+    signed=np.zeros((size,size));money=np.zeros_like(signed);magnitudes=np.zeros_like(signed)
+    streams=[]
+    for dirs0,meta0,num in groups:
+        for e in (0,1):
+            streams.append(joint.cells(dirs0[e],meta0[e],bool(e)) if num==5 else
+                           selected_cells(dirs0[e],meta0[e],bool(e),num))
     for row_id, bundle in enumerate(itertools.zip_longest(*streams)):
         assert all(p is not None and p[0]==bundle[0][0] for p in bundle)
         (idx,lf,rt,tag),_=bundle[0];i=int(idx);k=int(tag)
-        oX,oY,X,Y=(p[1] for p in bundle)
+        controls=[p[1] for p in bundle];X,Y=controls[-2:]
+        previous_controls=[]
+        for e in range(2):
+            parts=[controls[e][:,:,2:5,:]]+controls[2+e:-2:2]
+            previous_controls.append(np.concatenate(parts,axis=2) if len(parts)>1 else parts[0])
+        oX,oY=previous_controls
         a,b=map(Q,bank.rows[i][0][:2]);left=max(a,joint.TIMES[k]);right=min(b,joint.TIMES[k+1])
         assert previous==left<right and (lf,rt)==(float(left),float(right))
         previous=right
@@ -135,47 +166,54 @@ def measure(work):
         # Use the saved outward prices for the identical 3933 old cells.
         # Geometry on the old cells is also an upper bound for these new fields.
         assert abs(z-zs[row_id])<1e-9 and abs(m-ms[row_id])<1e-9
-        f=np.concatenate((oldforces[row_id,:,:,2:5],np.asarray(vals)),axis=-1)
+        f=np.concatenate((oldforces[row_id],np.asarray(vals)),axis=-1)
         records.append((which,max(z,zs[row_id]),max(m,ms[row_id]),f))
         lower=np.min(limits[sl,0])/UP;upper=np.max(limits[sl,1])*UP
-        packet=((oX[:,:,2:5,:],Y,slice(3,7),slice(0,3)),(X,oY[:,:,2:5,:],slice(0,3),slice(3,7)),
-                (X,Y,slice(3,7),slice(3,7)))
-        for sx,ny,ii,jj in packet:
-            sn=np.pad(sx,((0,0),(0,0),(0,5-sx.shape[2]),(0,0)))
-            nn=np.pad(ny,((0,0),(0,0),(0,5-ny.shape[2]),(0,0)))
-            c0,err=joint.sample_pair(sn,nn,left,right,cc,change,lower,upper,k in (0,3),quad[:5])
-            r0,c1=ny.shape[2],sx.shape[2]
-            signed[ii,jj]+=c0[:r0,:c1]
-            money[ii,jj]+=err[:,:r0,:c1].sum(axis=0)
-            magnitudes[ii,jj]+=abs(c0[:r0,:c1])
+        # Tile only the three new rectangles into the original five-column kernel.
+        for x,y,r0,c0 in ((oX,Y,inherited,0),(X,oY,0,inherited),(X,Y,inherited,inherited)):
+            for ii in range(0,y.shape[2],5):
+                for jj in range(0,x.shape[2],5):
+                    sx=x[:,:,jj:jj+5];ny=y[:,:,ii:ii+5];nc=sx.shape[2];nr=ny.shape[2]
+                    sn=np.pad(sx,((0,0),(0,0),(0,5-nc),(0,0)))
+                    nn=np.pad(ny,((0,0),(0,0),(0,5-nr),(0,0)))
+                    v,err=joint.sample_pair(sn,nn,left,right,cc,change,lower,upper,k in (0,3),quad[:5])
+                    cut=(slice(r0+ii,r0+ii+nr),slice(c0+jj,c0+jj+nc))
+                    signed[cut]+=v[:nr,:nc];money[cut]+=err[:,:nr,:nc].sum(axis=0)
+                    magnitudes[cut]+=abs(v[:nr,:nc])
     assert previous==joint.TIMES[-1] and len(records)==meta[0]["cells"]==meta[1]["cells"]==3933
     ends=[];pres=[];mid=[];scalars=[]
     for e,side in enumerate(critical.SIDES):
         oldfile=joint.unique(work/'incidents',side+'-cap-physical-data.npz')
-        addfile=newdirs[e]/(side+'-new-cap-waves.npz')
-        assert joint.digest(oldfile)==meta[e]['result'] and joint.digest(addfile)==newmeta[e]['endData']
-        with np.load(oldfile,allow_pickle=False) as o,np.load(addfile,allow_pickle=False) as y:
-            assert y['orders'].tolist()==newmeta[e]['selection'][side]
-            ends.append(np.column_stack((o['opposite'][:,2:5,0],y['opposite'][:,:,0])))
-            mid.append(np.concatenate((o['middle'][:,2:5],y['middle']),axis=1))
-            prior=joint.unique(work/'free',side+'-cap-trial-and-all-primitive.npz')
-            assert joint.digest(prior)==old.CAP_PRIMITIVE[side]
-            with np.load(prior,allow_pickle=False) as p:
-                pres.append(np.column_stack((p['rootModelFreePressure'][:,2:5],y['initialPressure'])))
-            rr=np.r_[np.array(critical.E[e][2:5],float),y['energyDual']]
-            bb=np.r_[np.array(critical.B[e][2:5],float)+float(critical.EPS[e]),y['massDual']]
-            bb=UP*(bb+np.linalg.norm(pres[e][129:],axis=0))+PAD
-            scalars.append((rr,bb))
+        assert joint.digest(oldfile)==meta[e]['result']
+        prior=joint.unique(work/'free',side+'-cap-trial-and-all-primitive.npz')
+        assert joint.digest(prior)==old.CAP_PRIMITIVE[side]
+        with np.load(oldfile,allow_pickle=False) as o,np.load(prior,allow_pickle=False) as p:
+            es=[o['opposite'][:,2:5,0]]; mids=[o['middle'][:,2:5]]; ps=[p['rootModelFreePressure'][:,2:5]]
+        rs=[np.asarray(critical.E[e][2:5],float)];bs=[np.asarray(critical.B[e][2:5],float)+float(critical.EPS[e])]
+        for dd,mm,num in groups[1:]:
+            suffix='-new-cap-waves.npz' if num==4 else '-expanded-cap-waves.npz'
+            af=dd[e]/(side+suffix)
+            assert joint.digest(af)==mm[e]['endData']
+            with np.load(af,allow_pickle=False) as y:
+                assert y['orders'].tolist()==mm[e]['selection'][side]
+                es.append(y['opposite'][:,:,0]);mids.append(y['middle']);ps.append(y['initialPressure'])
+                rs.append(y['energyDual']);bs.append(y['massDual'])
+        ends.append(np.column_stack(es));mid.append(np.concatenate(mids,axis=1))
+        top=max(len(v) for v in ps)
+        pres.append(np.column_stack([np.pad(v,((0,top-len(v)),(0,0))) for v in ps]))
+        rr=np.concatenate(rs);bb=UP*(np.concatenate(bs)+np.linalg.norm(pres[e][129:],axis=0))+PAD
+        scalars.append((rr,bb))
     center=signed-pres[1][:129].T@ends[0]-ends[1].T@pres[0][:129]
     money=UP*(money+1e-10*(magnitudes+abs(pres[1][:129]).T@abs(ends[0])+abs(ends[1]).T@abs(pres[0][:129])))+PAD
-    return records,center,money,ends,mid,scalars,newmeta
+    return records,center,money,ends,mid,scalars,groups[-1][1],previous_box
 
 
 
 if __name__=='__main__':
     import sys
-    work,out=map(Path,sys.argv[1:])
+    assert len(sys.argv) in (3,4) and (len(sys.argv)==3 or sys.argv[3]=='15')
+    work,out=map(Path,sys.argv[1:3])
     for member,sha in [('all-local-physical-residuals.npz','242de9d3864057dc889fea3e82f2cd21b358e76a32c418bd6d15c18d681cc080'),('correlated-full-cap-actions.json','e13468488747cf025ae951947481985cb46f4fae48a168d6b1b752c56fe1f7d1'),('critical-switches.json','be0dffbc3c39feef2d3ece34fc796abf843f02fbc3b1804619e2793b6d71fc20')]:
         assert joint.digest(joint.unique(work/'original-small',member))==sha
     out.mkdir(parents=True,exist_ok=True)
-    finish(work,out,*measure(work))
+    finish(work,out,*measure(work,len(sys.argv)==4))
