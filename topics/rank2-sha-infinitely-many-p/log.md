@@ -19,3 +19,5 @@
 2026-12-10 15:24:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The original principal Hankel minor at inert square size。一个逐惯性素数指定的原中央Hankel子式非零、赋值恰为q；明确五个平移块额外Smith亏的条件。
 
 2026-12-10 15:24:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1622补证：The actual Cartan row through every order-p CM new quotient。Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子剩余等价于实际次数p²同源的Kummer类。
+
+2026-12-10 15:30:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1623补证：Sharp cost of the degree of a common horizontal multiplier。在给定次数d和指数高度下，原核共同分母最小对数的主项为cN log(N/d)，上下界同时成立。
