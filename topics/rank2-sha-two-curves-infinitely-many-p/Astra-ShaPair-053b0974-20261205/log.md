@@ -340,3 +340,6 @@ Sieve the odd part of p−1 as well, removing a possible exceptional conductor p
 
 ### R340 — 忠实总长与所有精度的一对系数
 Tame length at inert primes, and one simultaneous pair of coefficients for all valuations of both curves at all radii.
+
+### R341 — 固定挠点行列式的精确主项
+Supersingular denominator savings and the complex moment determinant give the same leading term. The remaining total finite-place excess is at most quadratic.

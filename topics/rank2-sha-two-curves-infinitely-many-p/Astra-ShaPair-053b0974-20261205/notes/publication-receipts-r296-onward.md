@@ -148,3 +148,5 @@
 - R338 proof 7e70c89eeb49b2ba7330ea25e951f56b67283c97, main eb9035867b8136e14592929563d6db4329fe4676 (native push and tracked proof checked).
 
 - R339 proof ed1a8b727bcf5cac9adb8aa08274a69592eeefab, main e9311bc6f985a89aaaf53ca319810d193e906e9d (native push and tracked proof checked).
+
+- R340 proof 1a8abecff77417325d335a1fa9afd0fd026c15a5, main 4cd66daa5d06f756b93ad330779d67f9477e0369 (native push and tracked proof checked).

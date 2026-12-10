@@ -46,6 +46,10 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-fortieth-supplement-faithful-inert-lengths-and-one-simultaneous-direction-for-every-order-of-both-curves.md)：惰位忠实类群总长给 2L≤(1+o(1))φ(p²−1)。同一对 F_{p⁴} 系数读两曲全部 G₀、G₁ 的比例≥7/9−o(1)，F_{p⁶} 读所有 i 的比例≥161/162−o(1)。单辅助素数的条件比例≥25/36−o(1)；共同子列均趋1。global_review 提议改进。
 
+## R341：固定挠点行列式的精确主项
+
+[全证](results/R57-three-hundred-forty-first-supplement-the-sharp-hankel-determinant-scale-before-division-of-the-rational-samples.md)：R337 两原包的归一化系数 S_ξ(n)/(4n)! 有任意大非零 Hankel 行列式，非零阶上 log|H_m|=−2m²log m+O(m²)，所有有限处额外赋值加权和 O(m²)。惰分母省去一半主项。尚不迫跨 p 缺额增长。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

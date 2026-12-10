@@ -49,3 +49,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R340: 忠实总长与所有精度的一对系数
 这些是辅助方向或辅助素数的计数；需在研究素数上界定斜率。 [R340](results/R57-three-hundred-fortieth-supplement-faithful-inert-lengths-and-one-simultaneous-direction-for-every-order-of-both-curves.md).
+
+### R341: 固定挠点行列式的精确主项
+需要由原指定同余类给出行列式额外赋值下界；逐项同余并不直接给全矩阵整除。 [R341](results/R57-three-hundred-forty-first-supplement-the-sharp-hankel-determinant-scale-before-division-of-the-rational-samples.md).
