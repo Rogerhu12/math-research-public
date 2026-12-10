@@ -563,3 +563,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[实际拼接](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)：肩带谱6.75e−9内，帽谱.0883543且漏焦，改盘内位置。
 
 - A：[无镜整帽](notes/2026-12-10-the-single-seat-whole-disk-with-free-center-and-tilt-ends-up-near-the-axis-with-a-negative-polar-determinant.md)：497664点谱.119711、焦1.07795，极点负曲率，试新同心强弧。
+
+- A：容量接近上限，为 R566、R582、R618 的 27 件旧大型请求参数添加无损 gzip 及还原工作流。新树复算这些旧题例前，从仓库根执行 `python topics/visible-flex-new-mechanism/scripts/r940_lossless_gzip_and_exact_worktree_restore_of_historical_large_request_parameters.py --restore`；逐一在原处恢复输入，另有手改时拒绝覆盖。
