@@ -3,95 +3,95 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1709,
-      "source": "notes/2026-12-10-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md",
-      "result": "results/R1709-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md",
-      "title": "One common set of slopes for simultaneous nonzero primitive split traces at every depth",
-      "summary": "一浅多深分裂域中仅须排除同一组至多 e 条非零斜率，任意指定深度的本原迹均给实际秩一和完整有限主部。"
+      "number": 1722,
+      "source": "notes/2026-12-10-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md",
+      "result": "results/R1722-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md",
+      "title": "A fixed Wronskian reads every ordinary cylinder of the original and reference measures",
+      "summary": "固定 Wronskian 给原和参考两行在各层的矩行列式，所有层合计至多 175 个例外，密度一时无例外。"
     },
     {
-      "number": 1710,
-      "source": "notes/2026-12-10-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md",
-      "result": "results/R1710-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md",
-      "title": "The actual and reduced negative fixed groups in a minimum split field",
-      "summary": "最小分裂域的全部负号通常主部和约化前后的不动子群分别可算，可除部分的影响由原余秩给出。"
+      "number": 1723,
+      "source": "notes/2026-12-10-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md",
+      "result": "results/R1723-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md",
+      "title": "The exterior height and short independent families of the actual ordinary division readings",
+      "summary": "给出原普通除点读数的外部高度主项及同一外部分母下的短独立族。"
     },
     {
-      "number": 1711,
-      "source": "notes/2026-12-10-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md",
-      "result": "results/R1711-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md",
-      "title": "An alternating presentation over the full split group algebra",
-      "summary": "整个初等交换分裂域的剩余 Selmer 群是群环上的交替矩阵核，首两个区块就是线性行和二次障碍。"
+      "number": 1724,
+      "source": "notes/2026-12-10-transcendence-of-the-marked-first-logarithmic-term-at-every-sufficiently-large-ordinary-prime.md",
+      "result": "results/R1724-transcendence-of-the-marked-first-logarithmic-term-at-every-sufficiently-large-ordinary-prime.md",
+      "title": "Transcendence of the marked first logarithmic term at every sufficiently large ordinary prime",
+      "summary": "每个充分大的普通素数，原标记首个完整对数项超越，仍须控制无穷修正。"
     },
     {
-      "number": 1712,
-      "source": "notes/2026-12-10-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md",
-      "result": "results/R1712-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md",
-      "title": "The exact dimension of both signs on the full split Veronese field",
-      "summary": "在完整 Veronese 双循环域计算剩余 Selmer 维数及两个约化符号的挠维数，无须角色均有点。"
+      "number": 1725,
+      "source": "notes/2026-12-10-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md",
+      "result": "results/R1725-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md",
+      "title": "Independent logarithmic periods at every finite depth of the actual ordinary tangent",
+      "summary": "逐一保留每个原野前缀，在每个有限深度给出独立对数周期及上一射线层比较。"
     },
     {
-      "number": 1713,
-      "source": "notes/2026-12-10-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md",
-      "result": "results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md",
-      "title": "The integral point lattice of a split Veronese pencil with constant excess factor",
-      "summary": "额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。"
+      "number": 1726,
+      "source": "notes/2026-12-10-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md",
+      "result": "results/R1726-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md",
+      "title": "Gauss sums as equivariant centers of the complete ordinary first-level expansion",
+      "summary": "用实际 Gauss 和选择等变展开中心，保留原普通精度并消去逆元的外素分母。"
     },
     {
-      "number": 1714,
-      "source": "notes/2026-12-10-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md",
-      "result": "results/R1714-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md",
-      "title": "A compact integral Pfaffian class for every split abelian extension",
-      "summary": "任意分裂交换 p 扩张的紧 Selmer 群中有整 Pfaffian 类，模 p 保留首项的全部坐标。"
+      "number": 1727,
+      "source": "notes/2026-12-10-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md",
+      "result": "results/R1727-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md",
+      "title": "Concentration bounds for the true first child digit in ordinary cylinders",
+      "summary": "普通原测度各野层的子数字有统一集中度上界，首层原对数数字也有幂次节省。"
     },
     {
-      "number": 1715,
-      "source": "notes/2026-12-10-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md",
-      "result": "results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md",
-      "title": "Remove all missing components and recover the point lattice without a constant scalar",
-      "summary": "逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。"
+      "number": 1728,
+      "source": "notes/2026-12-10-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md",
+      "result": "results/R1728-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md",
+      "title": "One fixed tensor of Mordell–Weil points for a ring class Robert orbit and its integral augmentation lattice",
+      "summary": "跨素数固定 Robert 点张量，算出整增广格指数及实际导数至通常限制核的精确商。"
     },
     {
-      "number": 1716,
-      "source": "notes/2026-12-10-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md",
-      "result": "results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md",
-      "title": "The first integral split moment and the divisible original Selmer module at arbitrary precision",
-      "summary": "任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。"
+      "number": 1729,
+      "source": "notes/2026-12-10-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md",
+      "result": "results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md",
+      "title": "A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension",
+      "summary": "给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。"
     },
     {
-      "number": 1717,
-      "source": "notes/2026-12-10-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md",
-      "result": "results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md",
-      "title": "A Sidon bound and one exterior zero divisor for the original first-level division readings",
-      "summary": "原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。"
+      "number": 1730,
+      "source": "notes/2026-12-10-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md",
+      "result": "results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md",
+      "title": "A rational normal curve of actual split Kummer directions in one bicyclic field",
+      "summary": "构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。"
     },
     {
-      "number": 1718,
-      "source": "notes/2026-12-10-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md",
-      "result": "results/R1718-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md",
-      "title": "All original finite-level Selmer classes in one compact orbit over a deep split field",
-      "summary": "把分裂方向的共同零点余维提升到三，在任意精度用一个紧类同时得到整个原群，含有限部分和负号点线。"
+      "number": 1731,
+      "source": "notes/2026-12-10-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md",
+      "result": "results/R1731-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md",
+      "title": "The relative norm primary group in the closed pencil is annihilated by every line norm",
+      "summary": "额外次数为零的双循环域中，相对范数簇整个通常主部被每个方向的范数杀掉。"
     },
     {
-      "number": 1719,
-      "source": "notes/2026-12-10-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md",
-      "result": "results/R1719-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md",
-      "title": "Every high wild character over a fixed tame split field has an actual point",
-      "summary": "在固定的分裂辅助域上，每个足够高的反分圆角色与每个辅助角色的组合都出现真实点。"
+      "number": 1732,
+      "source": "notes/2026-12-10-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md",
+      "result": "results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md",
+      "title": "The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil",
+      "summary": "同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。"
     },
     {
-      "number": 1720,
-      "source": "notes/2026-12-10-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md",
-      "result": "results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md",
-      "title": "One high wild point orbit represents every original Selmer class at each prescribed precision",
-      "summary": "普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。"
+      "number": 1733,
+      "source": "notes/2026-12-10-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md",
+      "result": "results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md",
+      "title": "The exact order of the full elementary primary group of the relative norm variety on a closed link",
+      "summary": "每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。"
     },
     {
-      "number": 1721,
-      "source": "notes/2026-12-10-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md",
-      "result": "results/R1721-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md",
-      "title": "The exact first moment of the entire relative point lattice and a double derivative test for usual finiteness",
-      "summary": "在整相对点格上，野一阶与驯一阶的混合矩生成原有理点格乘原有限商阶的平方根，若原主部无限则全零。"
+      "number": 1734,
+      "source": "notes/2026-12-10-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md",
+      "result": "results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md",
+      "title": "Simultaneous elliptic point norms on all but a prescribed set of directions",
+      "summary": "同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。"
     }
   ]
 }
