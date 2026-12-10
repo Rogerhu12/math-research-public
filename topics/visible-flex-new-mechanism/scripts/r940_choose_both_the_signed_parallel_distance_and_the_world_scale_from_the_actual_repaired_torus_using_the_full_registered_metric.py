@@ -1,6 +1,5 @@
 """Explore joint parallel and scale windows on a restored physical torus and its fixed tensor."""
 import hashlib
-import inspect
 import json
 from pathlib import Path
 from types import SimpleNamespace
@@ -23,12 +22,16 @@ class Current:
         rec=json.loads((p/RECEIPT).read_text())
         if got['run']!=ID or got['sha256']!=ZIP or rec['parent']!=direct.ID:
             raise ArithmeticError('different signed parallel data')
-        old="bound=json.loads((p/'bound_complete_physical_parent.json').read_text())"
-        source=inspect.getsource(direct.Current)
-        if source.count(old)!=1:raise ArithmeticError('unexpected input binding')
-        env={**direct.__dict__,'restored':{'run':direct.ID,'sha256':direct.ZIP}}
-        exec(compile(source.replace(old,'bound=restored'),'restore-first-dense-profile', 'exec'),env)
-        self.original=env['Current'](p);base=self.original
+        class ParentFiles:
+            def __truediv__(self,name):
+                if name=='bound_complete_physical_parent.json':
+                    return SimpleNamespace(read_text=lambda:json.dumps({'run':direct.ID,'sha256':direct.ZIP}))
+                return p/name
+            def __fspath__(self):
+                return str(p)
+            def __getattr__(self,name):
+                return getattr(p,name)
+        self.original=direct.Current(ParentFiles());base=self.original
         self.ts,self.g,self.ref,self.qh,self.D,self.r,self.Dlo=base.ts,base.g,base.ref,base.qh,base.D,base.r,base.Dlo
         self.hot=base.hot.copy()
         if self.ref.sha!=rec['target'] or base.world!=rec['world']:raise ArithmeticError('wrong original world or tensor')
