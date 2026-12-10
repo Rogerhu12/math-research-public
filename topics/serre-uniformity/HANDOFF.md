@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：edbc41b2bf01952d7e10bd87ddb56d19d48505f2。
+最近读过 README 的提交：658ea24799578c7579576fb59a4785219cbcbb06。
 
 ## 近期已证明
+
+- **R2119-a-rational-oldform-at-the-sole-pole-of-a-true-elliptic-cm-comparison**（已证明）：[完整证明](results/R2119-a-rational-oldform-at-the-sole-pole-of-a-true-elliptic-cm-comparison.md)。若二扭后整 W 层与固定有理 CM 椭圆曲线真同构且 CM 参照在 p 好超奇异，分母根积有效 ≫W²。唯一极点两种分裂型均允许。
 
 - **R2119-ramified-binary-cm-periods-for-the-negative-discriminants-minus-four-d-and-minus-eight**（已证明）：[完整证明](results/R2119-ramified-binary-cm-periods-for-the-negative-discriminants-minus-four-d-and-minus-eight.md)。p≡5 mod 8 的实际带号 4p Steinberg 系统，在真极或高斯接触触发降层时排除二标判别式 −8 和 −4d（d 为正素判别式且 (d/p)=−1）。二进局部角色与取向相消。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover**（已证明）：[完整证明](results/R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover.md)。p≡1 mod 4，−3p 的精确 9p² 层唯一指定 CM 共轭轨道，对三配对标记缺任何 p 旋转即 log den J≪p^{1+ε}，全支撑则同一维数 h 的因子在 L·Q(ζ₃,∛J) 上秩至少 h(p+1)/6。合并两同余类，非整 J 缺任一允许角即全部已达深度合积 N_*/p≪p^ε。
 
-- **R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level**（已证明）：[完整证明](results/R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level.md)。p≡3 mod 4，同一 Gross 类群族只要缺少任一允许的阶 m≠4，即 log den J ≪_ε p^{1+ε}。逐极点投到约 √p 个不同加性标号，共用一个非零分圆范数。不限制 K、根号、极点数或 ω(p+1)。反之大分母迫使每一允许角在每个指定系统上出现。
-
 ## 当前缺口和工作文件
 
-仍需处理含多个基本判别式因子的符号。
+需要真实线性同构，尚未涵盖非 CM 单位相位。
 
-把真正的同一同源下降类提升到 Sel₂，测试多因子周期强制的秩。
+利用同一迹对多个相位的格条件限制外接触。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
