@@ -1,97 +1,47 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 598,
+  "batch": 599,
   "jobs": [
     {
-      "name": "read-H080-free265-after-585-exact-parent-replay",
-      "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+      "name": "read-H040-return105-after-588-identical-frame-continuation",
+      "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free265_after_585_exact_parent_force_replay_4f20805d.json",
+        "{task}/parameters/read_H040_return105_after_the_588_identical_synchronous_frame_continuation_4f20805d.json",
         "--plan-sha256",
-        "2c624aed42bce3ae9ccbdc76b952f1ec213f27361037ef1324f87c67bfed190c",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-free275-after-585-exact-parent-replay",
-      "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free275_after_585_exact_parent_force_replay_4f20805d.json",
-        "--plan-sha256",
-        "17a0870513b02fb5c6c419b5e9267e24a22f497d10f881126a3d50a662e1c004",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls",
-      "script": "contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d.json",
-        "--plan-sha256",
-        "e3017cc917f467a50eecd752ccd6f2ce3a1553edcbfde6ba557df77c2ba17597",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "6704791dcead26b05b1d296aeca3e1a8e6917d210a717a95530009b01b907647",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "--grid-dir",
+        "{grid}"
       ]
     },
     {
-      "name": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
-      "script": "trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.py",
+      "name": "read-H040-soft-free270-after-588-recovered-M16-phase-and-fine-gram",
+      "script": "read_H040_soft_free270_fine_gram_and_recovered_M16_phase_frame_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+        "{task}/parameters/read_H040_soft_free270_after_the_588_recovered_M16_phase_continuation_4f20805d.json",
         "--plan-sha256",
-        "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "24a84ab8881d489fbe8412cee1048fea605386b12e30ca6ea1755f5f991d4364",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
-        "--trace-plan",
-        "{task}/parameters/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.json",
-        "--trace-plan-sha256",
-        "592b9f10d43a7d5af529c0f674b59eea530bd8493b5f89ed76d5ce3af024901b"
+        "--grid-dir",
+        "{grid}"
       ]
     },
     {
-      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
-      "script": "contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+      "name": "read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry",
+      "script": "read_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+        "{task}/parameters/read_H080_return310_after_the_588_preserved_M20_frame_and_phase_continuation_4f20805d.json",
         "--plan-sha256",
-        "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "1b1726842e452e3fc5324fb843b11e2abb6617f5220b6a3d11c7385d1445067a",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

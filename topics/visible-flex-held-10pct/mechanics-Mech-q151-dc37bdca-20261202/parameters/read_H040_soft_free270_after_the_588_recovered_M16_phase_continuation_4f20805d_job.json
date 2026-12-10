@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-588-recovered-M16-phase-and-fine-gram",
+  "script": "read_H040_soft_free270_fine_gram_and_recovered_M16_phase_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_588_recovered_M16_phase_continuation_4f20805d.json",
+    "--plan-sha256",
+    "24a84ab8881d489fbe8412cee1048fea605386b12e30ca6ea1755f5f991d4364",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

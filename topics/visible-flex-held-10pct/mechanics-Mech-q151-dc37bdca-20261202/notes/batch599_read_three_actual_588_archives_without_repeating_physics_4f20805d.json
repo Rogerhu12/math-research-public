@@ -1,0 +1,214 @@
+{
+  "schema": "q151-actual-588-completed-archives-and-unchanged-pure-readers-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 599,
+  "purpose": "Read the three actual completed batch588 archives independently while batch598 physical continuation remains running. No new accepted field, stationarity, source, face, or space status is inferred before these readers complete.",
+  "source_execution": {
+    "run_id": 48399218635,
+    "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+    "attempt": 1
+  },
+  "archives": [
+    {
+      "reader_plan": {
+        "path": "parameters/read_H040_return105_after_the_588_identical_synchronous_frame_continuation_4f20805d.json",
+        "bytes": 2628,
+        "sha256": "6704791dcead26b05b1d296aeca3e1a8e6917d210a717a95530009b01b907647",
+        "git_blob": "9f0614f41c6ca4be3343d12d4acc3da013708c64"
+      },
+      "reader_entry": [
+        "scripts/read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+        "7724adae3b4efd8d89bd2f8966a35d07f3b63d89f540aca005ebef8a8b5c5abd"
+      ],
+      "archive": {
+        "run_id": 48399218635,
+        "job_id": 148644062404,
+        "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+        "archive_id": 16353619486,
+        "archive_name": "q151-extension-48399218635-1-H040-return105-57-steps-1114-tiles-with-identical-frame",
+        "archive_bytes": 8517220,
+        "archive_sha256": "e9315b78f84f6b1ec8e650694c35b5546243365f1cc2f38225d108f00503e7c8"
+      }
+    },
+    {
+      "reader_plan": {
+        "path": "parameters/read_H040_soft_free270_after_the_588_recovered_M16_phase_continuation_4f20805d.json",
+        "bytes": 3260,
+        "sha256": "24a84ab8881d489fbe8412cee1048fea605386b12e30ca6ea1755f5f991d4364",
+        "git_blob": "7d5be777058af0e051760a4fb4a7f45be17571ad"
+      },
+      "reader_entry": [
+        "scripts/read_H040_soft_free270_fine_gram_and_recovered_M16_phase_frame_4f20805d.py",
+        "3aa103dbe091200435bc3f6df9f04f4ea377375e822f0027891edbf0a20fbb9e"
+      ],
+      "archive": {
+        "run_id": 48399218635,
+        "job_id": 148644062091,
+        "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+        "archive_id": 16354588448,
+        "archive_name": "q151-extension-48399218635-1-H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame",
+        "archive_bytes": 3141174,
+        "archive_sha256": "73437fd7200b46ee1d80a4f6c3988ef8a036d4078e62899df19e21ba1025cb8f"
+      }
+    },
+    {
+      "reader_plan": {
+        "path": "parameters/read_H080_return310_after_the_588_preserved_M20_frame_and_phase_continuation_4f20805d.json",
+        "bytes": 2410,
+        "sha256": "1b1726842e452e3fc5324fb843b11e2abb6617f5220b6a3d11c7385d1445067a",
+        "git_blob": "ee9d340a44fad03fb28181970c7d07738e525f3b"
+      },
+      "reader_entry": [
+        "scripts/read_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py",
+        "d3150372291b08c6a3364d5af6f2e68e941c47749b2a9b54c87ed8f3d8237d97"
+      ],
+      "archive": {
+        "run_id": 48399218635,
+        "job_id": 148644062157,
+        "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+        "archive_id": 16355183208,
+        "archive_name": "q151-extension-48399218635-1-H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase",
+        "archive_bytes": 5102928,
+        "archive_sha256": "1f3077ee711263db908c94ca795463425d62df49b248aac944f957c2ead374cd"
+      }
+    }
+  ],
+  "actual_job_steps": [
+    {
+      "job_id": 148644062404,
+      "case": "H040-fixed-sync-return105",
+      "step7": "failure",
+      "step7_completed_utc": "2026-12-10T01:24:51Z",
+      "steps10_11": "success",
+      "step12": "failure",
+      "new_numerical_state": "pending official archive pure read"
+    },
+    {
+      "job_id": 148644062091,
+      "case": "H040-soft-free270",
+      "step7": "failure",
+      "step7_completed_utc": "2026-12-10T01:24:03Z",
+      "steps10_11_12": "success",
+      "step12_completed_utc": "2026-12-10T01:24:18Z",
+      "stop": {
+        "exception": "TimeoutError",
+        "bytes": 6405,
+        "sha256": "634f124191c582858cefae1a704da3d4cb770ea416cc1a1c863179f857c7d6dd"
+      },
+      "new_numerical_state": "pending official archive pure read"
+    },
+    {
+      "job_id": 148644062157,
+      "case": "H080-fixed-sync-return310",
+      "step7": "failure",
+      "step7_completed_utc": "2026-12-10T01:21:08Z",
+      "steps10_11_12": "success",
+      "step12_completed_utc": "2026-12-10T01:21:21Z",
+      "stop": {
+        "exception": "TimeoutError",
+        "bytes": 6192,
+        "sha256": "e2b37ff1de3f338ed25c17910105b13a7ae05a63cc22082bc9f6e39e460fae35"
+      },
+      "new_numerical_state": "pending official archive pure read"
+    }
+  ],
+  "parameter_review": {
+    "fixed_commit": "2257604d1638819982e3bfe8020b4de91f77ad43",
+    "scope": "Only actual execution/archive bindings were filled in the three original reader templates. The reader, producer, physical plans, prior scientific evidence and all acceptance thresholds remain unchanged.",
+    "complete_texts": [
+      {
+        "path": "parameters/read_H040_return105_after_the_588_identical_synchronous_frame_continuation_4f20805d.json",
+        "bytes": 2628,
+        "sha256": "6704791dcead26b05b1d296aeca3e1a8e6917d210a717a95530009b01b907647",
+        "git_blob": "9f0614f41c6ca4be3343d12d4acc3da013708c64"
+      },
+      {
+        "path": "parameters/read_H040_return105_after_the_588_identical_synchronous_frame_continuation_4f20805d_job.json",
+        "bytes": 462,
+        "sha256": "9729082dce4ac6ba5bb5785dabbc938e983d99406282a86f4b8d60e40a7098f9",
+        "git_blob": "2da67d4220e406d4eeaed26e21fe0d78bfb5d883"
+      },
+      {
+        "path": "parameters/read_H040_soft_free270_after_the_588_recovered_M16_phase_continuation_4f20805d.json",
+        "bytes": 3260,
+        "sha256": "24a84ab8881d489fbe8412cee1048fea605386b12e30ca6ea1755f5f991d4364",
+        "git_blob": "7d5be777058af0e051760a4fb4a7f45be17571ad"
+      },
+      {
+        "path": "parameters/read_H040_soft_free270_after_the_588_recovered_M16_phase_continuation_4f20805d_job.json",
+        "bytes": 463,
+        "sha256": "3eca734c80ffd43e8a576589d521709a74c2e691dc06e82807ff352ea5e94520",
+        "git_blob": "1e8911c882577a78956213f4b826de0dfd174619"
+      },
+      {
+        "path": "parameters/read_H080_return310_after_the_588_preserved_M20_frame_and_phase_continuation_4f20805d.json",
+        "bytes": 2410,
+        "sha256": "1b1726842e452e3fc5324fb843b11e2abb6617f5220b6a3d11c7385d1445067a",
+        "git_blob": "ee9d340a44fad03fb28181970c7d07738e525f3b"
+      },
+      {
+        "path": "parameters/read_H080_return310_after_the_588_preserved_M20_frame_and_phase_continuation_4f20805d_job.json",
+        "bytes": 488,
+        "sha256": "59f63faf7cd062657fda5afa04d13257dc2ed986083f5bc16281106c348a5fde",
+        "git_blob": "8095d0860034ac4a5ba42bfdea6a55caf5114d5a"
+      }
+    ]
+  },
+  "H040_soft_measured_timing": {
+    "source_commit": "8246e64cd333a0c70bd51ef7a125039d216decb1",
+    "sources": [
+      {
+        "path": "results/runs/48399218635/extension-1-H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame/output/material_timing/scope.json",
+        "bytes": 696,
+        "sha256": "dca98baa817851d6e581cc1d24c432a673d545eb832fce7912d245025b7e0119",
+        "git_blob": "54d8c59f998a4805a8af57175cc437f70b43d0a7"
+      },
+      {
+        "path": "results/runs/48399218635/extension-1-H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame/output/material_timing/traversal_00001.json",
+        "bytes": 2990,
+        "sha256": "6a5ed0c3975182945367c697fa52ca6f1fe5fc58bbcf3cb4f7b7327b02a9d659",
+        "git_blob": "8ed9aac1612e453c83c0811b6e8dc5461b3eff87"
+      },
+      {
+        "path": "results/runs/48399218635/extension-1-H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame/output/material_timing/traversal_00002.json",
+        "bytes": 2991,
+        "sha256": "3a2c5fc3e111df12aeb9a32f8558a342733edb1c6942f4d63542ff0afc3159c5",
+        "git_blob": "dbd16c9e3abcb0ba680afba65514f7e8d37c117d"
+      },
+      {
+        "path": "results/runs/48399218635/extension-1-H040-soft-free270-seven-steps-1824-tiles-recovered-M16-phase-frame/output/material_timing/traversal_00003.json",
+        "bytes": 3006,
+        "sha256": "affd71dc0010667cd6c9b01740873ab15ece175549a3c9eb10c022de787215c7",
+        "git_blob": "77f7ab3404e6238114f057d386c72e6c5382740d"
+      }
+    ],
+    "new_material_blocks": 4072,
+    "measured_block_seconds": 14969.287,
+    "build_original_block_seconds": 14537.067,
+    "kernel_and_reductions_seconds": 426.739,
+    "original_atomic_write_seconds": 5.419,
+    "peak_rss_gib": 12.386,
+    "interpretation": "Actual timing identifies repeated original block construction as the dominant measured work. It does not establish a speedup for any proposed cache. No new numerical function or cache is introduced in batch599. Distinct traversals are not new accepted states."
+  },
+  "independent_active_execution": {
+    "batch": 598,
+    "commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+    "run_id": 48449894208,
+    "jobs": "Two original neighbour readers and the original free50, H060 and H080-sync657 continuations; no duplicate physical job is launched by599."
+  },
+  "rules": {
+    "logical_refresh": "R53",
+    "actual_pull_public_utc": "2026-12-10T01:19:10.300948Z",
+    "actual_pull_private_utc": "2026-12-10T01:21:24.083351Z",
+    "readme_changes": false
+  },
+  "invariants": {
+    "project_scope_only": true,
+    "no_accepted_scientific_recompute": true,
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02,
+    "no_new_acceptance_gates": true,
+    "actual_new_fields": null
+  },
+  "files_written": "Six complete reader parameter/job JSONs, this source note, the master job list, HANDOFF and RUN_LOG. REPORT scientific values remain those last actually read."
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "q151-return105-total-radius-producer-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+    "7724adae3b4efd8d89bd2f8966a35d07f3b63d89f540aca005ebef8a8b5c5abd"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+    "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b"
+  ],
+  "producer_plan": [
+    "parameters/H040_return105_57_steps_and_1114_tiles_with_the_identical_synchronous_frame_4f20805d.json",
+    "ad18a57bc6187e662d584bdbca1b05ca2976a1d5f91f5a0e765c6930fbbca137"
+  ],
+  "producer_job": [
+    "parameters/H040_return105_57_steps_and_1114_tiles_with_the_identical_synchronous_frame_4f20805d_job.json",
+    "45507967572a4788316af7948a04f0152a5ef8b7a0aadf72e7ced5a3393c6c9c"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "0b05fb8a4a73588166d9a23ef1462c5896115a42",
+    "path": "results/runs/48376989883/extension-1-read-H040-return105-after-561-future-radius-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 42563,
+    "sha256": "b2ad19625da920834be1292b7051d3adcb03c69b084871ec9820da88d037ce4f"
+  },
+  "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+  "run_id": 48399218635,
+  "job_id": 148644062404,
+  "archive": {
+    "run_id": 48399218635,
+    "job_id": 148644062404,
+    "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+    "archive_id": 16353619486,
+    "archive_name": "q151-extension-48399218635-1-H040-return105-57-steps-1114-tiles-with-identical-frame",
+    "archive_bytes": 8517220,
+    "archive_sha256": "e9315b78f84f6b1ec8e650694c35b5546243365f1cc2f38225d108f00503e7c8"
+  }
+}

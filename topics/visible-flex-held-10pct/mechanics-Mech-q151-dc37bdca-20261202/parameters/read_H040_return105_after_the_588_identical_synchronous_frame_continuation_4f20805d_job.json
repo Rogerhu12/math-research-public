@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-588-identical-frame-continuation",
+  "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_588_identical_synchronous_frame_continuation_4f20805d.json",
+    "--plan-sha256",
+    "6704791dcead26b05b1d296aeca3e1a8e6917d210a717a95530009b01b907647",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

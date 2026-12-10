@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry",
+  "script": "read_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_return310_after_the_588_preserved_M20_frame_and_phase_continuation_4f20805d.json",
+    "--plan-sha256",
+    "1b1726842e452e3fc5324fb843b11e2abb6617f5220b6a3d11c7385d1445067a",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
