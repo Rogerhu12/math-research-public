@@ -1,48 +1,39 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "c1b41b609d46cab7e1b16c0d4dfe67811b24949d",
+  "reviewed_commit": "fdc98a42ea88b3381efe3eea918fd5a62af9fb95",
   "supplements": [
     {
-      "number": 1565,
-      "source": "notes/2026-12-10-an-integral-measure-on-the-original-split-division-grid-and-its-six-quadratic-trace-sections.md",
-      "source_blob": "8625a08ce8f2e9626d2832b675d7ca93ee74bed7",
-      "result": "results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md",
-      "title": "An integral measure on the physical division grid and six genuine quadratic trace sections",
-      "summary": "全层原Q_n严格push为α²Q_{n−1}，故p²/(Gα²)B是完整整测度。用原N19旧translate校准物理点为étale；n=2真实二阶由V×V推前的rank6阶层上六条指定截面读取，未将小秩当非零。"
-    },
-    {
-      "number": 1565,
-      "source": "notes/2026-12-10-opposite-prime-divisibility-of-wrapped-ordinary-moments-and-the-critical-archimedean-bound.md",
-      "source_blob": "60dc49197d754fbf7f94a0a93a4aaaf1cbd6f937",
-      "result": "results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md",
-      "title": "Wrapped opposite-prime traces and the exact critical archimedean scale",
-      "summary": "保ratio回绕权的两次真wild迹使对侧亏至多2位；α²立方根缩放入固定F_*。按同一f_a实际有限字母压组使全复高度O_p(p^(n/2))，原系数零恰使K中归一整数列落有限格；这是临界等价而非矛盾。"
-    },
-    {
       "number": 1566,
-      "source": "notes/2026-12-10-the-positive-matrix-of-the-first-wild-layer-and-its-fixed-conductor-correction.md",
-      "source_blob": "dcb9f9e8a1c02b012d744c822ec2bb5f3e124314",
+      "source": "notes/2026-12-10-the-reference-normal-basis-and-the-original-numerator-in-the-first-anticyclotomic-field.md",
+      "source_blob": "485200d7b078a742779fd5a4f0c13acfed585569",
       "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
-      "title": "The positive first-wild matrix and its exact fixed-conductor correction",
-      "summary": "同一ψ225全旧标的首wild中心值是p阶正半定循环矩阵的非平谱；总质量须保原导子降低修正。首层全零准确等价H0=−B(A/p²)/p，真有理线有正极限，但尚未证明横向误差不达此等号。"
+      "title": "The true reference normal basis and the integral index of the first anticyclotomic numerator",
+      "summary": "真CM Galois等变的刚化纤维给首层XB的正规整基；原XC的零迹群环余商恰为πOζ/F(π)Oζ，长度n−1，且v_D(XC)=pq+s+2。完整有限层指数并未排除XC全零或原中央一导零。"
     },
-    {
-      "number": 1566,
-      "source": "notes/2026-12-10-the-cayley-trace-and-the-fixed-old-theta-matrix-of-every-first-layer-norm-orbit.md",
-      "source_blob": "94e624b4d853d9950de6085e67d4a065be665178",
-      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
-      "title": "Exact Cayley phases, the fixed old Heisenberg matrix, and a five-eighths height bound",
-      "summary": "每个原norm轨的平方范数写成正对角与固定old H_k的全p²相位格和；每格内Cayley读数至多两项。两积短Teich斜率计数把首层共同projective高度系数从3/4降到5/8，仍须首层非零才能用于λ界。"
-    }
-  ],
-  "entries": [
     {
       "number": 1567,
-      "source": "notes/2026-12-10-wild-characters-at-the-study-prime-and-all-first-coordinate-logarithms-of-the-original-theta-section.md",
-      "source_blob": "7bb25da4145f07bb14c05579a1375204ca821f01",
+      "source": "notes/2026-12-10-the-unary-square-on-the-split-division-grid-and-the-compact-projection-of-a-split-prime-return.md",
+      "source_blob": "eb1b512d47315889fadcd94511fbb0e473b4e4da",
       "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
-      "title": "All finite wild characters and the coefficient sections of the original theta surface",
-      "summary": "对p≡7mod12的全部有限θ，保实际αθ=αθ(u²)、两个primitive因子及任意study导子成本。原扭点和经B/u^(2n)平移组成同一有界整二维测度；坏条件迫首变量二重增广。真μ6平均和互异étale点使所有第二槽系数的原首moment均有p^(n−1)整除，质量在特征零全section为零；仍须实际first-slot支持上的独立非零。"
+      "title": "The genuine unary square, its first Mellin derivative, and the full compact projection",
+      "summary": "完整旧匹配使原S为同一U225的纯张量，真二维测度是同一有界一元测度的张量平方。其一导非零与原usual有限等价；norm13/19的完整紧平均只给同一两因子的有限群环倍，不能以raw非零或第二槽角色数排除共同零。"
+    },
+    {
+      "number": 1566,
+      "source": "notes/2026-12-10-gaussian-reflections-of-the-original-first-wild-rows-and-the-integral-comparison-at-thirteen.md",
+      "source_blob": "367966779ab805a8d5bc67524794de69dcdaee26",
+      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
+      "title": "Gaussian reflection parity and the exact noncentral comparison at thirteen",
+      "summary": "Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全部W=0。原H(k)=H(−k)、总质量零迫中心偶；十三Hecke给B(k)=−7H(k)−H(k+b)−H(k−b)，特定正密度ray的非中心奇偶仍欠两项实际incidence计数。"
+    },
+    {
+      "number": 1566,
+      "source": "notes/2026-12-10-the-fixed-old-value-of-a-compensated-isogeny-graph-in-the-full-first-primitive-test.md",
+      "source_blob": "bbc0b7fc5df7ff24dbfde9463246c71517436197",
+      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
+      "title": "The complete primitive graph expansion and a genuine nonzero compensated old branch",
+      "summary": "全p+1个norm-p isogeny graphs保各自Teich位移和unitary Weil算子。补偿单graph精确为2p/90倍2025项旧值；由原C的E[5]零点和degree90证明一条固定B旧translate在正密度Gaussian ray上该单项非零。全和其余p项尚可抵消，未推出primitive或中央非零。"
     }
-  ]
+  ],
+  "entries": []
 }
