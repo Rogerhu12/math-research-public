@@ -78,3 +78,9 @@
 - Actual pull: f4b6f9cd8881cc423abcc4b96d61f5c02bff4a00 at 2026-12-10 07:20:34 UTC; both rules unchanged.
 - Proof: 19210 bytes, SHA256 2f0b2b3aae6e8dc3d1c5348411db12cd81a163c02889243d5b737c95ce79cd7a.
 - Push returned success; the subsequent status refresh hit ENOSPC. A read with GIT_OPTIONAL_LOCKS=0 then reported clean status and the two commits above. API remote-file read at 07:23:31 UTC returned primary rate-limit 403. Remote complete-body comparison and issue comment are pending, not claimed complete.
+
+## R306 follow-up and R307
+
+- After API recovery at 07:44:48, the entire R306 proof at d29f57078015b01ac7fe8c12e65a5484e6d2f4a0 matched its 19210-byte registered text, blob 0dd59e7f03221fdf17fab533a3deea72ab83a9a6. Issue85 comment 7579051819.
+- R307 mathematical commit 33230ae5f09c0b95b2c4e5f073a86cc948b22873, pushed main 5cf76e995f966e51d4edea90e1088fa459d8f027, clean; actual pull b5090ade2c499078090928c6126c99bf7c880ac6 at 2026-12-10 07:30:33 UTC, both rules unchanged.
+- R307 registered 24611B, SHA256 5ef16cec4f3967bbe6fb8af2a104508beb5b55c14d3a4b2d1301f9103b0cdb72; full remote text exact at the same cut, blob bd88b9eb8a3cdb75cdb7928e0eebbc8a65f3b821. Issue85 comment 7579052091.

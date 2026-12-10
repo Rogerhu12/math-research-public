@@ -222,3 +222,7 @@ R304数学9a8d4a84/main381e2581/#85-7578154190已发；07:03:44 actual public pu
 root全文核15708B owner v2及6513B lit首项稿、ICM1978 §2A Cor2；完整Abel/Hadamard消双variation、无限period移支证明nonD-finite，all ordinary精确值加inert全upper给log L_N=4NlogN+O(N)。
 实际old orbit非零加CM period/π独立钉主项C_d D^(2n)/√n且C_d≠0。两原序列最终char0非零；未给同p约化非零或中心二阶Taylor非零。
 R306数学ac7c9d87/main4786ba95推成；07:23:31 API限流，远端全文/issue待恢复；G1/G2 OPEN继续。
+
+### R308 — 同一正号Betti整符号的两临界位
+四个正discriminants共用g的一条primitive plus line，CM在2自扭完整，Mellin尺度vC=−2，低权修正与原finite Euler kernel全付。r≥4迫真P_(2p)、P_(p+1)、ℒ在p⁴；普遍仅p²，K₁裸换标有明确三次误差。root核20640B及原刊，独立复核通过。G1/G2 OPEN。
+R306/307远端全文相同，#85-7579051819/7579052091；Source94双actual 07:46:32/07:49:36两clean三规则同，私超时晚3:35如实记；新增H/log与issue原件见scope。断连按根8/17继续。
