@@ -42,9 +42,26 @@ The signed centers from the five controls, in units of 10⁻²², are as follows
 | Combined scalar covariance norm | 89655.957 | 18447.297 | 105.838218 | 216.188089 |
 | Scalar contribution to the actual observation error | 5.411593e−9 | 1.113471e−9 | 6.388347e−12 | 1.304902e−11 |
 
-Both signed physical-column actions and their errors enter the final sixteen-vertex maximum in addition to the last line. The norm of the paid native finite action defect is substantially smaller than its true physical enclosure. Dropping the complete zero-node component would leave essentially the same ordinary radius. This identifies the finite model and cap comparison with the true operator as the next term to examine. The signed centers alone do not certify an improved inverse response.
+Both signed physical-column actions and their errors enter the final sixteen-vertex maximum in addition to the last line. The norm of the paid native finite action defect is substantially smaller than its true physical enclosure. Dropping the complete zero-node component would leave essentially the same ordinary radius. The ordered comparison below separates this finite contribution from the caps.
 
 The largest of the five complete boxes gives **y < 7.088885·10⁻¹⁰**. In the codimension-four estimate this gives the candidate unheld bound **4.310605·10⁻⁹**. The valid smaller bounds on the same physical response remain **7.104796·10⁻¹⁰ unheld** and **7.158933·10⁻¹⁰ including the compact pulse**. The test for an unheld bound below 10⁻¹⁰ thus remains open. The comparison leaves the actual projection free to be smaller than its upper enclosure.
+
+
+### The two ordered physical coefficient forms
+
+A second calculation used the same eight packets and the two original 582-row tables. Their SHA-256 prefixes are `e1d25e939ef1` and `fcca04d56dea`. On each cell take the four physical radii and add its four original MEREN001 operator allowances, including the cubic and the angular tail. For the resulting \((a,m,g,v)\), the symmetric difference between the substituted R608 form \(J_0\) and the native cubic is bounded above and below by the diagonal form \(K=(a+m\sqrt{a/g},g+m\sqrt{g/a},v)\). Thus its bilinear action is bounded by \(\sqrt{K[Y]K[p]}\). The source metric for the actual retained response is \((1-\lambda)W/\Gamma_r^2 +\lambda I/E_P^2\), with \(\lambda=j/32\), \(0\le j\le32\). Here \(E_P\) bounds the retained norm using the unrestricted scalar estimate \(7.082200\cdot10^{-10}\), exact radial-derivative orthogonality, and the zero-end embedding \(.061151h\sqrt{1+1062^2}\). Each unit-state bound uses one common value of \(\lambda\) on the entire meridian. The separate three-component estimate and the direct true coefficient estimate use the same state metric. The native arithmetic, both physical parameter rows, both physical cuts and the continuous radial dual remain. The \(J_0\) alternative also includes the supported R608 price and its two trace additions.
+
+| Complete error contribution | Original wave 1 | Original wave 3 | Distributed 0 | Distributed 1 |
+|---|---:|---:|---:|---:|
+| Signed native center and its arithmetic | 4.293862e−12 | 8.266737e−13 | 4.857211e−15 | 1.107107e−14 |
+| Continuous radial part | 7.041737e−12 | 1.311051e−12 | 7.932664e−15 | 1.972310e−14 |
+| Both physical coordinates | 1.575642e−12 | 3.429333e−13 | 1.942630e−15 | 3.418830e−15 |
+| Both cuts, including the supported trace addition | 8.918077e−21 | 2.492734e−21 | 4.634072e−24 | 5.085321e−23 |
+| Supported ordinary addition for \(J_A-J_0\) | 7.443664e−12 | 1.437994e−12 | 8.413980e−15 | 1.923638e−14 |
+
+All 132 choices were evaluated for each field. In each case the earlier complete upper enclosure remains the smaller one. In particular the natural cut fee is below \(9\cdot10^{-21}\) throughout this calculation. The unresolved term is the ordinary volume action on the retained field. In all 66 direct evaluations, cell 3159 has the largest individual contribution for each of the four fields. The direct whole-meridian minima occur at \(\lambda=0\) and are below \((5.420034\cdot10^{-9},1.115089\cdot10^{-9},6.398014\cdot10^{-12},1.307173\cdot10^{-11})\). For the ordered estimates the second table at \(\lambda=14/32\) gives the four minima, below \((1.151997\cdot10^{-8},2.230640\cdot10^{-9},1.316131\cdot10^{-11},2.930333\cdot10^{-11})\), with respective largest cells \(1225,1225,1225,1224\). Cell 3148 is largest for some other ordered weights. The two distributed source observations individually obey \(|\nu_0|<6.438\cdot10^{-12}\) and \(|\nu_1|<1.317\cdot10^{-11}\), including all scalar, control and source errors.
+
+The [one-job calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48450156160/job/148824012729) pulled `29b881d8b29acfe0b63de2d8272a4c6a551d5f5b` at 01:39:23.162079964 UTC and checked both original rule blobs. [Artifact 16355943049](https://github.com/Rogerhu12/math-research-public/actions/runs/48450156160/artifacts/16355943049) has ZIP SHA-256 `88ae689075df397d2383242807564db62129ac8a4d0f8972a918f3af39f3b495` and JSON member `d3de4e27cce7dd12ceb9d5382b9c1f8590a1f6bb1c4c46a8b666646a588eee4b`.
 
 ## Reproducible inputs and outputs
 

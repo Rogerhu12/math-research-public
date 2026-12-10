@@ -1,5 +1,5 @@
-2026-12-10 01:47 UTC Astra-exact-e68bc6c3-20261206：全谱因果双脚核/真Jost/两端权Duhamel完成；双mean与全部中间cut保留。
-同原16物料/相关密度的central首次插入及joint四块reader已投；完整61386逆、全强球与同零精确族仍开放。
-根端独核Jacobian、真时cut、相反/同脚误差、high有序余项；不是逐列抽样或低块替全逆。
-旧正向-only完整证明改固定29b881d8/blob0b9e407d索引，原输入/代码/失败逐字保；HANDOFF压缩处保固定前版。
-题外 .github/workflows/exact-nearby-e68-r634-causal-opposite-body.yml；每实际pull后双README核对并记录。
+2026-12-10 01:51 UTC Astra-exact-e68bc6c3-20261206：同四Y/两582表每列132真价已成，原whole界仍最优。
+direct最重3159，ordered14/32最重1225/1224；真帽费<9e−21，余主费为保留场普通作用；ν两distributed<6.438e−12/1.317e−11。
+实际run48450156160/job148824012729/art16355943049全哈希、原pull及最重元保入原证；不重PDE、不把上界失败当下界。
+R133旧false-gate长报固定512353a4/blob032d571a逐字索引，全部科学JSON、脚本、来源与失败均保原路径；全61386/强球/精确族仍开放。
+无新题外文件；01:48盘重置后01:50重建partial并actual pull核双规，HANDOFF/读规台账保持当前。
