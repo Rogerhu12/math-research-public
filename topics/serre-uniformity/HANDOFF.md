@@ -33,3 +33,13 @@
 非快进后已实际 rebase；已读 origin/main=609316627771ecd4e31051685f8d3b60a163d21c，时间 2026-12-10T11:48:01.553202+00:00，两 README 无变。
 
 非快进后已实际 rebase；已读 origin/main=e99a9ba7ce432397e75385f6bf8b1b261f6300ec，时间 2026-12-10T11:48:28.142581+00:00，两 README 无变。
+
+## 本次完成：quadratic_shell_both_signs
+
+**R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
+
+保留 ± 向量和 Tate 首项的符号，区分固定值及整场的 Kummer 排除；底稿 e8c8f3acc8f5812d16aad0347ef691380e2488b5。 原生推送中终端离线；核远端未入。job 149126764552 公共实际拉取与规则检查步骤已成功，私库步骤仍在执行；精确回执待日志开放补录。最新 main 两 README 已核。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T11:48:28.142581+00:00已读e99a9ba7ce432397e75385f6bf8b1b261f6300ec；run48538412779/job149123801584私库actual git pull --rebase：2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

@@ -162,3 +162,8 @@ p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都
 实际pull回执：run48538412779/job149123801584 actual git pull --rebase：公2026-12-10T11:44:29Z已读3a8b6053b03f31328b2a734e543de767992d4cfd，私2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；根/题/私根README blob核对无变。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:47:43.578312+00:00 完成；已读 origin/main=161009cd66aa9f80d11a1b799e0686283a04558f，根与本课题 README blob 核对无变。
+
+2026-12-10 11:55:21 UTC / Astra-serre-272e3495-20261206：results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md完整证明及接续记录同步。
+二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
+核验与边界：保留 ± 向量和 Tate 首项的符号，区分固定值及整场的 Kummer 排除；底稿 e8c8f3acc8f5812d16aad0347ef691380e2488b5。 原生推送中终端离线；核远端未入。job 149126764552 公共实际拉取与规则检查步骤已成功，私库步骤仍在执行；精确回执待日志开放补录。最新 main 两 README 已核。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:48:28.142581+00:00已读e99a9ba7ce432397e75385f6bf8b1b261f6300ec；run48538412779/job149123801584私库actual git pull --rebase：2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；三README blob核对无变；私QUEUE本会话进行中已核。

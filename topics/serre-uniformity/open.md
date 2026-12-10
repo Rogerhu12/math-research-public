@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-10-open-before-quadratic_shell_both_signs-220555f67f07.md](notes/2026-12-10-open-before-quadratic_shell_both_signs-220555f67f07.md)；未付量词均保留。
+
+**R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
+
 **R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side**（已证明）：[完整证明](results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md)。p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。
 
 **R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities**（已证明）：[完整证明](results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md)。每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
@@ -22,22 +26,6 @@
 
 此前完整页面保存在[2026-12-08-open-before-original_1728_field-b34d8595db46.md](notes/2026-12-08-open-before-original_1728_field-b34d8595db46.md)；未付量词均保留。
 
-**R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
-
-**R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
-
-**R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes**（已证明）：[完整证明](results/R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes.md)。实际 K=Q(√−2) 的 3∤v_pJ 原异常素，必有另一 q≥5 的正非三倍接触，容许任意四次支。故任意商域、二挠号，若 J 非立方且立方类支撑于 6p，J−1728 在 ≥5 无正奇赋值，则全部 p>37 满射。
-
-**R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side**（已证明）：[完整证明](results/R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side.md)。原 K=k₂=M 且 j 整时，任一真实 Cardano 比较曲线秩零即落在只依 p 的固定非恒定映射的 18 点原像；除立方类 1、4 外仅需三点。给出终止构造，不要求先求秩或给定比较类，尚无统一排空。
-
-**R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field**（已证明）：[完整证明](results/R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field.md)。同一变动商域 h(K)>1 的全体原增强层积 P≪_ε D^{b+ε}，b=e/gcd(2,e)≤6；最坏从 9 降到 6，整 j 的实际层积从 9/2 降到 3（均带 ε）。不限制分母，D 仍可增长。
-
-**R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison**（已证明）：[完整证明](results/R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison.md)。原 K=k₂=M 且有极时，同一 H 同时约束 A_{b/U}、A_{b/V}：全深两侧有理秩正，浅层两侧各新增至少 2(p−1) 维。零 p-Selmer 强迫某浅极阶为 6p 倍，若分裂则 q≥3p²−3p+1 且 U、V 均为当地立方。
-
-**R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one**（已证明）：[完整证明](results/R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one.md)。实际类数四域：由所有分歧理想的一致符号得到仅七个必要 (D,p) 对，各必有极且极阶公因子的 p 赋值恰一；同一 E、同一 K 至多一个 p，未证存在。
-
-**R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
-
 ## 已核对但不计新增覆盖的结构结果
 
 **R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth**（已证明）：[完整证明](results/R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth.md)。真超奇异 Frobenius 可同时命中所有指定原奇 Cartan 层及任意 2^a 的联合射影复共轭类。假设模二 S₃，正判别式无额外前件（亦可 C₃），负判别式要求 √2 不在 L(i,√Δ)；仅此层存在性，不给最小 q 或 p 界。
@@ -47,58 +35,6 @@
 **R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit**（已证明）：[完整证明](results/R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit.md)。固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。
 
 **R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime**（已证明）：[完整证明](results/R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime.md)。固定 q≥5 良普通，真实六标同源点在原投影 p 域所有 q 位的联合模 q 去挠局部像维数 ≥exp((log 2−o(1))log p/loglog p)。单位置另有同型 Frobenius 阶界和统一稀疏例外，任意 Cartan 域及分母。未给相撞上界。
-
-**R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks.md)。四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。
-
-**R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison**（已证明）：[完整证明](results/R2119-one-ramified-prime-residue-disk-for-all-original-points-in-each-fixed-full-cm-comparison.md)。四个 d 与任意惰性 p 的满 6p 比较，二标只保留判别式取向后，所有原有理点可由保 j 的有理自同构移到 O 的同一 d 处剩余盘。参数 t=√d·b，b∈Z_d，每值确有局部满标提升；本原商与对数方程下降，换标和许可的扭只整体变号。没有进一步局部同余或全盘唯一性结论。
-
-**R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk**（已证明）：[完整证明](results/R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk.md)。Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P−O 的全部 (p+1)/2 个旋转在 k 上线性独立，含平角和小阶；固定三商也给全部 (p+1)/6 角。非平三角保留变动的立方类。固定商已有 j=−12288000 的另一 CM 点在同盘且也给全角，故仅凭该商的秩不能排除。
-
-**R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves**（已证明）：[完整证明](results/R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves.md)。对 d=19,43,67,163、惰性素数 p>37、n=p+1，原满 6p 比较曲线有本原 Heegner 商 B，维数 φ(n)，有理秩与每一有限处对数张成维数均恰 φ(n)/2。每一本原逆对的斜率超越；代数解处公共交数恰为映射首个非常数阶。逐 p 孤立，未给统一半径和全盘唯一性。
-
-**R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets**（已证明）：[完整证明](results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md)。五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。
-
-**R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields**（已证明）：[完整证明](results/R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields.md)。仅记结构，不增计已由全j反足模型覆盖的计数。原J=A/B满足B=b^p、Dodd|A−1728B及D≤8·1729X；实际十二次幂角色定向后主理想值固定，可能μ组成Cl(K)→μ_(p+1)的一部分，至多|Cl(K)[p+1]|。普通大筛高矩给仅由二次角色定义的polylog薄字段名单；名单外不同K的原点在共同trace-zero模q集合做混合碰撞，不付字段总数。每(K,p)另有实际分歧短区间及μ两独立界，合成的X^(1/4+ε)总计弱于已发布X^ε，明确不重算新覆盖；逐点仍可落任一分支。
-
-**R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets**（已证明）：[完整证明](results/R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets.md)。每个原非CM异常p>37（含整j、孤立p）：在原二线三次域L上，用Q-有理eta形式g_p给真四次根 a_U，不扩张LQ(U)，构造同一Gaussian G_H上的全部p同源邻点。满八级共同标记、源差分与Hasse一阶项给v=1/(p+1)的忠实旋转初项，固定好模型形式挠值排挠；其C_L循环span含Q(ζ_d)，d=n除且仅除原S₃二分闭包⊂D时d=n/3，真实反射域rank≥φ(d)/2。并行固定Q椭圆目标X₀(11)（非CM）与X₀(32)，d_m≥n/12或n/48，亦强制primitive rank。新目标结构，无绝对p或全部域秩上界，按结构登记，不重计成新增原点排除。
-
-**2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors**（已证明）：[完整证明](notes/2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors.md)。已核失败路线：131的三实际权j=−20,−6650,−800共有square-prime Hecke特征q^{−10}+q^{11}；由实际归一化自伴对应和同点Tate配对得某个承载原有理点的同余Hecke块。其残余惯性比ω^{±21}，Savitt corrected Cor6.15经实际不可裂格给supercuspidal i=22/110，norm-one类型阶6；原upper-cubic旋转角色在同群的阶仅11/22/33/66，局部匹配失败，所检测特征的块为负根数。R166的阶44正号商不能消费这个见证；不声称原点所有其它正号投影都零，不计任何新原p覆盖。
-
-**R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p**（已证明）：[完整证明](results/R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p.md)。对每个 full Nns 原 E[p]，在固定 J0(p) 中证明同一 E 的 p+1 个同源核所给二面体角色 D_{A,d} 在 d>(1600/7)2^{ω(d)} 时非挠；显式稀疏除子、实际 p 惰性中 cyclotomic 核元素及 gonality 给满 φ(d) 原始秩，所有 d≥7320 可用，rank J0(p)(Fpr)≥p+1−O(1)，每个反射域取半。推回实际 X_E(p) 的 Z_m 后有 rank J(Fpr)≥(p−1)((p+1)/2−O(1))。全部原分母/K/高度适用；只付指定点秩的必要条件，不计新原 p 排除。另澄清 A_m 与 K 扭由 h−h⁻¹ 在 Q 上同源，两侧秩相等。
-
-**R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian**（已证明）：[完整证明](results/R2119-a-primitive-dihedral-rank-jump-on-one-fixed-quadratic-base-modular-jacobian.md)。把指定角点移到只依赖p的固定标准J_sc(p)/k_p，k_p=Q(√((-1)^((p−1)/2)p))：中央标量的半线性下降保留全部PSL₂甲板，F_pr∩Q(μp)=k_p。令K′=Kk_p、B_d/F_pr为原项目表示给出的相对K′次数d循环层，则∑_{d|m}μ(m/d)rank J_sc(B_d)≥(p−1)φ(m)，指定真点精确迹零至每个真中间域且模p本原；每个反射定域的原始新秩至少一半。原131两测试分支固定基Q(√−131)，逐行m33/66，真新秩≥2600及≥1300，原数域次数4m/2m。此为固定Jac上实际变化循环域的必要条件，未提供未知新秩上界、不计新的原p排除。
-
-**R2119-one-ramified-sign-inertia-normally-generates-the-entire-determinant-one-tower**（已证明）：[完整证明](results/R2119-one-ramified-sign-inertia-normally-generates-the-entire-determinant-one-tower.md)。原full Nns且K在p不歧时，每个歧于K的r≠p均有真实四阶惯性s（s²=−I）；其在整个实际p进像中的闭正规包恰为det=1核，逐层sl₂无不变量/余不变量证明，并独立处理每个有限层。因而Q(E[p^∞])∩Q^(p)=Q(μ_{p^∞})，所有n也有精确有限层等式。任实际非标准普通角平面B/L⁺同时与Q(E[p^∞])Q^(p)线性无交；指定cuspidal Tate读数的非p可除性在两座全部挠点塔共同加入后仍保持。本项为精确结构结果，非全原p新排除，也不重复旧two-division环类one-inertia。
-
-**R2119-the-exact-angular-weights-passing-all-shallow-Tate-pole-valuations**（已证明）：[完整证明](results/R2119-the-exact-angular-weights-passing-all-shallow-Tate-pole-valuations.md)。原满Nns的全部g非平凡偶角无需再扫描未知primitive cusp行：写−j≡u=a+bp (1≤u<p²−1)、d=(a+b)mod(p−1)，只要原曲线有任一浅真极，整条marked角的所有真极估值被p整除当且仅当a+b≤p−5，或d≤p−5且p|num(B_{d+2})。以四点Gram/Lucas证明非canonical tuple有单位因子、affine Gauss项精确估值0/1、scalar Bernoulli项含d0/p−3端点、canonical两角的原始cusp坐标缴足全部充要性；Frobenius交换digits不改判据。因而有浅极时全部scalar j≡2(modp−1)输入消失；若好惰ℓ的−ℓ生成signed scalar群，整个ordinary marked residue必零，不能再从该辅助素处索取非零见证。此闭合输入分类及来源边界不计新增原p覆盖；own-prime jet测试仍必须同时满足。
-
-**R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane**（已证明）：[完整证明](results/R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane.md)。对任何原满Nns、任own型与任真分母，证明交比(g−1)的canonical角2/2p实际Kummer radical恰为原E[p²]/E[p]反Cartan投影。Miller除点函数给真实Weil字符，联合cusp单位格逐角秩≤1；generic p² monodromy保证Miller原始，四点Gram/Teich反射与倍点多项式证明每p存在原理性signed tuple使Σδ[z]²恰一重p，故原交比也原始，未假设cusp子格p饱和。h1恰为原Φ₁，h≥2全局specialize零；ν=h1时不能从此角造普通p分裂新面。好惰ℓ的canonical读数非零恰p²∤aℓ，特别aℓ0全零；Cartan内非标量好Frobenius也全零。此为已有扭点源的精确识别，不计新原p覆盖，撤销把局部同线相减误当两个全局独立面的路线；继续非标准角及全局实际消费者。
-
-**R2119-the-real-mirror-ring-classes-at-all-original-poles-and-the-actual-coefficient-primes**（已证明）：[完整证明](results/R2119-the-real-mirror-ring-classes-at-all-original-poles-and-the-actual-coefficient-primes.md)。原v₂J=v₃J=0、K为实际二分符号且3∥p+1时，在同一实镜像L及全部真实极任意重数导子的普通ring class群中，两条实际三次根同时给Σa_q=0和e_p[p]=Σ_{q∈I_p}a_q，I_p对所有导子相同，允许p本身为活跃正J素。若有n个K裂真极、m个活跃三次正J素，所有原p在次数至少3^{max(0,n−max(1,m))}的同一指定子域全裂。旧平方自由全极导子的旋转关系已扣除；新增公共subset/维数信息，不把必要全裂条件当作绝对排除。
-
-**R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field**（已证明）：[完整证明](results/R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field.md)。对所有原J<1728的非退化S₃二分域，使用原非实2-isogeny标记与实际符号虚二次域F的CM二分点，构造β=Norm(z−y)；在原p第h层给β∈O_F[1/p]^×(Zp+p^{h+1}O_F,p)^×。2裂时选择第三非本征线并证明CM标记处处dyadic单位，2不裂时用唯一上升线；任变F、原分母、原p裂/惰/歧均保留。共轭两标记仅一独立约束，尚无同一点数值不相容，明确只记结构边界、不计新增原p排除。
-
-**R2119-two-marked-cm-ring-class-norms-constrain-the-same-original-digit**（已证明）：[完整证明](results/R2119-two-marked-cm-ring-class-norms-constrain-the-same-original-digit.md)。对同一原J=1728+u²、有理u及任意真分母，原p^h层迫每个选定奇判别式一类数CM场的带号范数G_F(u)≡bar(G_F(u))(mod p^{h+1})，每个模p坐标惟一提升且零提升恰为零。Actions实算p=59,71,79,83,103,107的两外场在每个非零SS坐标的次位冲突，故这些p的原平方支必须v_p(J−1728)≥2(h+1)。零坐标与其他p仍未排，未宣称六素数全排。 旧覆盖归属更正：平方sign全族的绝对有效界已由[R2065式(12)](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)登记；p=79,103更已被R1318排除。本条是已覆盖族内的指定素数/局部提升条件，不计新增绝对覆盖。
-
-**R2119-a-lower-bound-for-a-split-prime-with-vanishing-even-cyclotomic-moments**（已证明）：[完整证明](results/R2119-a-lower-bound-for-a-split-prime-with-vanishing-even-cyclotomic-moments.md)。有限域引理：p≥7、q=np+1均素，z∈F_q阶p，令(1−z^s)^n=z^{f(s)}。若全部d=2,4,…,p−5的∑s^d(f(s)−f(1))为零，则q≥p(p+3)+1。偶矩消掉插值的全部≥4偶项，反射关系迫f=A+ns/2+Cs²；有限Fourier的Gauss值二阶乘差恒定，排n≤p−4并逐式排n=p−3,p−1,p+1。原曲线须另证这些矩同时为零，本引理本身不计新增原异常素覆盖。
-
-**R2119-the-complete-binary-ring-class-test-and-the-single-dyadic-sign**（已证明）：[完整证明](results/R2119-the-complete-binary-ring-class-test-and-the-single-dyadic-sign.md)。任意原 j、任意已达 p^h 层，在同一实际商域 K 中用 ν³ 乘原二除符号的奇判别式部分消掉全部奇处几何惯性，并在自有 p 保留完整 LT 比值。对每个阶 2^l 普通类 a^{2^l}=(α)，精确得 (α/ᾱ)₂∈ε(c)U₂^{2^l}；所有类的 ε(c) 来自同一个二处符号。K 奇基本判别式或 K=Q√−m 且 m 偶时，整个普通二主部环类序列分裂。补回旧 λ¹² 检验在 2^l≥(p+1)₂ 丢失的一位，包含整 j 和无真极；阶八显式类及 Kummer 交换子证明新旧位确实不同，但不宣称原点新增绝对覆盖。
-
-**R2119-the-least-dimension-of-a-geometric-power-carrying-rational-torsion-at-the-original-prime**（已证明）：[完整证明](results/R2119-the-least-dimension-of-a-geometric-power-carrying-rational-torsion-at-the-original-prime.md)。对同一原 full-N_ns 椭圆曲线 E，任意 A/Q 几何同源 E^n 且含有理 p 点的最小维数恰 φ(p²−1)，包括 p 整除同源次数的全部格。下界由 Hom(E,A) 的有限整 Galois 作用、逐元特征多项式及 cyclotomic 度数；显式 Z[ζ_{p²−1}] 正规化子下降构造达到界，并在实际 p 挠上嵌入 E[p] 的对偶给真有理点。对L给 n≥φ(|ρ(G_L)∩C|)、(p²−1)/|ρ(G_L)∩C|≤[L:Q]。原所有范数−1斜率的Res图曲面整轨道维数≤4(p+1)，故大p连整积及其Q子商也无有理p挠。
-
-此前完整索引保存在[notes/2026-12-09-open-indices-before-three_negative_integral_invariants_per_original_field-c60ca18a8185.md](notes/2026-12-09-open-indices-before-three_negative_integral_invariants_per_original_field-c60ca18a8185.md)，所有未付原量词在后续各节及该档完整保留。
-
-**2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place**（已证明）：[完整证明](notes/2026-12-09-gauss-products-and-bessel-translates-at-the-fixed-cartan-place.md)。原固定B(s)=Kχ(Ds²/4)。Gauss反射经Mellin只给Σ_u Kχ(u)Kχ⁻¹(u/t)=p²δt1的全norm卷积逆；Fp²唯一quadratic ηp∘N在同壳为常数，不能产生真正h加权C。h的central-trivial扩张恰p3(4)存在并为quartic，此时C参数order12；p1(4)根本无此扩张。另逐trace-norm计数重证b(a)=−Kχ(−1/a)/p的Fourier=−ψ(3s^(1/3))，包括square shell及重根。Gu新稿的整circulant可逆使用inverse-norm参数，不给原固定place两项的单位，G12保持原问题。
-
-**R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-noncubic-denominators-and-a-large-odd-pole-on-the-remaining-127-row.md)。七类数一域定理仅余k=−163、p127、f=6/326/489时，原numerator A必signed cube；B在172个共同小素位为非零cube。B本身不能是cube：否则原mod3落Nns，四个真实good probes只余f489的ε₃=det₃，该实际群又在Nsplit，Lemos已刊Th1.4排127。另精确F2对偶证书迫一个odd-order真pole的素数>500000（不指所有pole，亦不与prime-to3之pole混同）。只登记这一个固定诊断，不推绝对p界；脚本/参数/内联run/输出SHA齐备。
-
-**R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants**（已证明）：[完整证明](results/R2119-the-own-prime-type-character-on-torsion-cross-ratios-and-neighboring-discriminants.md)。全原Nns像、own-p非quadratic e3/4/6时，原p挠Kummer交比及其全部Galois组合的W投影被实际τ局部行全杀；ν≥2时更是local p次幂。深度一的θ≥1/2由torsor ramification阈值，θ1/3由LT迹公式：仅剩角d+p−1，可能迹要求m=d−p+2，与formal log有效项p|m矛盾。Vélu归一neighbor discriminants的W由交比central norms生成，故同样零。全是纯局部结果，浅pole的virtual-unit条件仍另守；不代表所有全局units皆零。
-
-**2026-12-09-two-independent-coordinates-in-each-cartan-marked-kummer-point**（已证明）：[完整证明](notes/2026-12-09-two-independent-coordinates-in-each-cartan-marked-kummer-point.md)。统一大原p的每个Cartan标记节点取canonical双倍Z=(x,y)，其Kummer域恰H=K(E[p])/{±I}。真实外元σ经K内调整满足RσZ=±Z，故σ²Z=−Z，两个坐标同正高度且正交，在同一非平凡δ扭E^δ(H)上线性独立。原label另给ρ(σ)²=−I、det1；H(Z)/H^h为cyclic quartic且base含μp，不误认H(Z)为division field。变化域上的秩上界仍缺，未给绝对p界。
-
-**R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module**（已证明）：[完整证明](results/R2119-many-elementary-divisors-between-the-exact-pole-types-of-the-original-finite-module.md)。同一原有限p^a模在真pole标签0/St±之间的共同整Hecke阶给多个独立elementary divisors。固定N_pg、S与全部exact-new标签，C=(∏A_λ)/A只用away-L traces；若t_p个极可删除、其中u_p个有p^a|q+1，则C满射至⊕_p(Z/p^{a_p})^{2^{t_p−u_p}3^{u_p}−1}。相反St号以q≡−1modp^a的同一完整Tate矩阵实现，全own-p类型及无理newforms均保留；不把多个C因子误作仅总order。C本身随原导子/S变化，未给绝对p界。
-
-**R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth**（已证明）：[完整证明](results/R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth.md)。在真实投影域F，V_S取所有finite价为p倍且每S位为local p次幂的virtual units。own-p单位idele映射的核精确loc_pV_S；实际弱τ切线的独立局部行ℓ由每p至多12条明确参考曲线的p²扭点给出，非零且只差scalar。新τ-ray比strict商多一个W当且仅当ℓ杀全部V_S。若一个原virtual unit读数非零，真实Φ即p-split，迫v_pJ≥3(h+1)或v_p(J−1728)≥2(h+1)。证明不假定总有这样的unit，变化普通类群/单位仍未控。
 
 ## 正在处理的原余支
 
