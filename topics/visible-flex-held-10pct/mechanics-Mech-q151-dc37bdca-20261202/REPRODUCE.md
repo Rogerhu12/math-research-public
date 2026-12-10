@@ -353,3 +353,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 629 — 软指自由端270°邻点的实场和原方向
 
 [原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。逐一核实626的actual、restore、接受历史、材料清单和原方向重放。接续脚本只给具名的未驻场做两次同点重放，壳梯度、行程合力、重复读数、原方向投点与功差斜率必须通过原核对，比较用原8ε求和项尺度，无经验宽放。保留原方向、材料累加、Armijo及原尺度余力门；原尺度上估不是旧W的逐列实测。
+
+## Batch 630 — H060 的实际谐波与姿态行误差
+
+[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。在工程目录执行 node scripts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.mjs；对照 results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json（末位允许不同）。原624的角度上限和六行系数、原球谐归一化及嵌套映射见输入表。628物理端不改；将独立读回改为原文提取固定来源的累加和原子写函数，避免纯读导入只在物理构造期加载的模型。按原完整3个数值函数、原5处配对变换和累加顺序重放，仍需实档逐数组核验。

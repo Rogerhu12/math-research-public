@@ -1,0 +1,284 @@
+{
+  "schema": "q151-discrete-nested-harmonic-estimates-4f20805d-v1",
+  "sources": [
+    {
+      "file": [
+        "scripts/q151_ritz.py",
+        13957,
+        "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+      ],
+      "git_blob": "99ceb26d65d216a1514abf3181e69156e2e5cc76",
+      "ref": "1c29cf59878a6d4833d7394d23a1a5803974afc6"
+    },
+    {
+      "file": [
+        "scripts/contact_F15_80deg_K24_M20_from_signed_M16_4f20805d.py",
+        23672,
+        "d80f586512035c5c10344b628782126b61d905ac0d7401e87da98f1d7c23968f"
+      ],
+      "git_blob": "f4effbabd5b1dee783dd8cfe88a3c5bd8a047dd1",
+      "ref": "1c29cf59878a6d4833d7394d23a1a5803974afc6"
+    },
+    {
+      "file": [
+        "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+        66427,
+        "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe"
+      ],
+      "git_blob": "c3650fd2a1be8a0fbc1489440342f7c09068bdbe",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "file": [
+        "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+        69239,
+        "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1"
+      ],
+      "git_blob": "5d036c2dc2e785aede91302726173e45232d13bf",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "file": [
+        "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+        72515,
+        "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e"
+      ],
+      "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "file": [
+        "scripts/contact_F15_M24_M28_order_map_4f20805d.py",
+        4773,
+        "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f"
+      ],
+      "git_blob": "1fce9e24f6460521504fdcc34fa49aea3a832b22",
+      "ref": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+    },
+    {
+      "file": [
+        "scripts/H060_pose_row_evidence_and_reference_blocks_4f20805d.py",
+        12035,
+        "0c6d65d451dd46a1600e2b3290ff3d7bb832dc717eb7b2754c5fe60ef1645978"
+      ],
+      "git_blob": "eac73629aa652cd865e6513b139aad8969b1e41c",
+      "ref": "cc84bde8e30a629bb4267df50911cce4019f7568"
+    },
+    {
+      "file": [
+        "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+        35157,
+        "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+      ],
+      "git_blob": "4cab37ead2926ccf2d3dfa681405140ebffc90ec",
+      "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+    }
+  ],
+  "calculation": [
+    [
+      "scripts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.mjs",
+      9726,
+      "8b823fe0863be9bdbec292d6008155df62b5341f6ea7c66f05665fff5772cc32"
+    ],
+    [
+      "results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json",
+      7456,
+      "ee3f26878b9de6cbbc383847d74343018c3d5499f6b39d5609e6220f1b0c0379"
+    ],
+    [
+      "notes/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.md",
+      5793,
+      "44bee50d5e734bb91d064cd1938ee1d47c801d0564f1daa9a20a83b157716620"
+    ]
+  ],
+  "execution": "JavaScript V8; node scripts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.mjs",
+  "active_search": [
+    48510694681,
+    149027960649,
+    "be91673e8f4db234273c314d51e53313f31e99c0"
+  ],
+  "active_search_changed": false,
+  "reader": {
+    "old": [
+      "scripts/read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
+      "f243ad18fbae4432ff481ef87d3b5a7e62a6f6f4210c5bba896d68de52d6a994"
+    ],
+    "new": [
+      "scripts/read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
+      "562ad49c9dc576e860c53f943372b1466330df1e7918996453dfe2168480f990"
+    ],
+    "template": [
+      "parameters/read_H060_F51_after_the_first_8_independent_paired_tiles_4f20805d_template.json",
+      "292850d2acecb4af9d0d6a4b3f9d0a6514979e32436311b5cc090947d04a5c87"
+    ],
+    "algorithm_sources": [
+      {
+        "file": [
+          "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+          10201,
+          "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+        ],
+        "git_blob": "a3aa78a15a280ddc5944745770766e6735cb3d09",
+        "ref": "be91673e8f4db234273c314d51e53313f31e99c0"
+      },
+      {
+        "file": [
+          "scripts/contact_multiple_source_tiles_4f20805d.py",
+          6169,
+          "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd"
+        ],
+        "git_blob": "e4725a10aac6940a2238a26745b92485928ac277",
+        "ref": "be91673e8f4db234273c314d51e53313f31e99c0"
+      },
+      {
+        "file": [
+          "scripts/contact_F15_30deg_fine_4f20805d.py",
+          32225,
+          "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+        ],
+        "git_blob": "2604a922bb388c30e34eb8a13034236ced7c7634",
+        "ref": "be91673e8f4db234273c314d51e53313f31e99c0"
+      },
+      {
+        "file": [
+          "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+          20992,
+          "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+        ],
+        "git_blob": "a20096a8089b5328db2e2e486995fc749941d2c9",
+        "ref": "da73035a68f3f4ea4bd278f5d873a38bdb0bc34a"
+      }
+    ],
+    "preserved_logic": true,
+    "physical_jobs_bound": 0
+  },
+  "original_4113_columns_recovered": false,
+  "original_bulk_residual_bound": null,
+  "new_terminal_values": 0,
+  "neighbour_balance": [
+    {
+      "degree": 265,
+      "source": [
+        "results/runs/48507721446/extension-1-read-H080-free265-after-second-parent-and-505-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+        "4bb263da5f8ff7aaa2dd6717a5cfabff4143160fd87322a4ab781cc6f56a5fb6"
+      ],
+      "accepted_new_steps": 3,
+      "current": [
+        "search/states/ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95.npz",
+        100500,
+        "ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95"
+      ],
+      "travel_mm": [
+        9.554043651689307,
+        9.554046416932978
+      ],
+      "opening_force_N": [
+        9.554104352749505,
+        9.554105863160778
+      ],
+      "stiffness_N_per_mm": 1,
+      "absolute_force_mismatch_N": [
+        0.00006070106019784305,
+        0.00005944622779985309
+      ],
+      "largest": 0.00006070106019784305,
+      "ratio_to_2e_minus5": 3.035053009892152,
+      "finger_balance_qualified": false,
+      "scope": "Only the two finger travel components, not a test of the shell gradient.",
+      "energy_J": {
+        "membrane": 0.004054244664681032,
+        "bending": 0.08372784214163821,
+        "contact": 0.00030113642217493496,
+        "finger": 0.09127977651764732,
+        "potential": 0.1793629997461415,
+        "sum_minus_reported": 0,
+        "finger_fraction": 0.5089108492099188,
+        "formula": "U_finger (J) = k (d1^2+d2^2) / 2000 for mm, N/mm; k=1"
+      }
+    },
+    {
+      "degree": 275,
+      "source": [
+        "results/runs/48507721446/extension-1-read-H080-free275-after-second-parent-and-3827-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+        "35bcdd0a29c894df44609cceb8e729a12518177626ae78ca9993371232f158e8"
+      ],
+      "accepted_new_steps": 3,
+      "current": [
+        "search/states/9e0eaf3c43b87af75fd1fa32f0aca90326ae73e8d4d6051d7b01135cba5b886d.npz",
+        100199,
+        "9e0eaf3c43b87af75fd1fa32f0aca90326ae73e8d4d6051d7b01135cba5b886d"
+      ],
+      "travel_mm": [
+        9.570361994068193,
+        9.57036459270451
+      ],
+      "opening_force_N": [
+        9.535200065459685,
+        9.535206905942088
+      ],
+      "stiffness_N_per_mm": 1,
+      "absolute_force_mismatch_N": [
+        0.035161928608507864,
+        0.035157686762421037
+      ],
+      "largest": 0.035161928608507864,
+      "ratio_to_2e_minus5": 1758.096430425393,
+      "finger_balance_qualified": false,
+      "scope": "Only the two finger travel components, not a test of the shell gradient.",
+      "energy_J": {
+        "membrane": 0.004024597345623276,
+        "bending": 0.08349409839499841,
+        "contact": 0.0003001035417683288,
+        "finger": 0.09159185356739853,
+        "potential": 0.17941065284978855,
+        "sum_minus_reported": 2.7755575615628914e-17,
+        "finger_fraction": 0.5105151344835903,
+        "formula": "U_finger (J) = k (d1^2+d2^2) / 2000 for mm, N/mm; k=1"
+      }
+    }
+  ],
+  "initial_F51_physical_projections": {
+    "source": [
+      "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+      "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+    ],
+    "fields": "current.actual.original_scale.details.known_actual_projection and known_component_upper; lower=max(0, 2*abs(actual)-upper); zero-based half-open columns",
+    "order": [
+      "pressure",
+      "phase",
+      "added"
+    ],
+    "rows": [
+      {
+        "start": 0,
+        "stop": 72,
+        "measured_l2": 0.0000229349095783767,
+        "minimum_abs": 3.3027416266974307e-9,
+        "maximum_abs": 0.000008124101155847779,
+        "minimum_after_subtracting_recorded_dot_allowance": 3.3027416266099716e-9,
+        "maximum_component_upper": 0.00000812410139723904,
+        "definitely_over_2e_minus5_in_numerical_budget": 0
+      },
+      {
+        "start": 72,
+        "stop": 84,
+        "measured_l2": 0.0000028335977197554007,
+        "minimum_abs": 1.0520092158622663e-8,
+        "maximum_abs": 0.0000022064569701964544,
+        "minimum_after_subtracting_recorded_dot_allowance": 1.0519944217899338e-8,
+        "maximum_component_upper": 0.0000022064572349462756,
+        "definitely_over_2e_minus5_in_numerical_budget": 0
+      },
+      {
+        "start": 84,
+        "stop": 108,
+        "measured_l2": 0.17087820947739635,
+        "minimum_abs": 0.0007635372103368594,
+        "maximum_abs": 0.07721800997229379,
+        "minimum_after_subtracting_recorded_dot_allowance": 0.0007635372101854164,
+        "maximum_component_upper": 0.07721800997247363,
+        "definitely_over_2e_minus5_in_numerical_budget": 24
+      }
+    ]
+  }
+}

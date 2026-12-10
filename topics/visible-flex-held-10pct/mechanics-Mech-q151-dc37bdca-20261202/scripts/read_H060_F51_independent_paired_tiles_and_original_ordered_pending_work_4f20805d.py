@@ -33,6 +33,32 @@ def actual(z,name):
     return json.loads(data),[name,len(data),tiles.sha(data)]
 
 
+def reduction_sources(base):
+    """Load only the actual saved numerical reduction and atomic functions. No shell model is imported."""
+    import ast
+    import hashlib
+    import os
+    from types import SimpleNamespace
+    def functions(ref,names,scope):
+        path=io.signed(ref)
+        tree=ast.parse(path.read_bytes(),filename=str(path))
+        selected=[n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name in names]
+        io.require(len(selected)==len(names) and {n.name for n in selected}==set(names)
+                   and all(not n.decorator_list for n in selected),'Different original numerical function set')
+        env=dict(scope,__file__=str(path))
+        exec(compile(ast.Module(body=selected,type_ignores=[]),str(path),'exec'),env)
+        return SimpleNamespace(__file__=str(path),**{n:env[n] for n in names})
+    identity=functions(['scripts/contact_F15_30deg_fine_4f20805d.py',
+             '98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73'],
+             ('raw','check'),dict(np=np,hashlib=hashlib))
+    atomic=functions(base.ATOMIC,('_atomic_state',),dict(Path=Path,np=np,json=json,os=os,tempfile=tempfile))
+    acc=functions(base.ACCUMULATOR,('packed','unpack','shells'),
+                  dict(np=np,json=json,check=identity.check,raw=identity.raw,_atomic_state=atomic._atomic_state))
+    acc._atomic_state=atomic._atomic_state
+    paired=functions(base.PAIRED,('paired_group',),{})
+    return acc,paired
+
+
 def same_arrays(accumulator, expected, saved, cursor):
     with np.load(expected,allow_pickle=False) as bank:
         idn=json.loads(bank['metadata'].item())['identity']
@@ -92,7 +118,7 @@ def run(a):
             replay=None; verified_pending=None
             if bank.first==q['parent']['done']:
                 base=worker.delegate.original.base
-                accumulator,paired=io.module(base.ACCUMULATOR),io.module(base.PAIRED)
+                accumulator,paired=reduction_sources(base)
                 target=home/'replay'/'work.npz'
                 replay=tiles.fold_original_partial(bank,accumulator,paired,
                        io.signed(physical['continued']['readback']),home/io.safe(old[0]),old,q['parent']['done'],

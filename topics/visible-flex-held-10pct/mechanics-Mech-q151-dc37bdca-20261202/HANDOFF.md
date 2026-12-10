@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。628已主线 `be91673e8f4db234273c314d51e53313f31e99c0`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。629已主线 `1c29cf59878a6d4833d7394d23a1a5803974afc6`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 [624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6 624已完整核615至151块；返310°恢复620实档，首个短步按原真实物理点算完。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
@@ -38,11 +38,11 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 **H6。** 613 run48486598256/job148946979271全成功；ACTUAL35187 B/05df23c1…、RESTORE1440 B/844398d5…、材料1237 B/657a8b94…、timing8560 B/a5070096…全核。真实物理ZIP16371828235/465270666 B/7b10130a…，parent91a3ca…/direction1b8661…同，work69546 B/fc97697e…；10→23/4436、0新接受。当前物理TOTAL702724df…与609同，r=.0772180099723、原尺度unsupported，不能说驻定。
 615 run48492795085/job148967635380阶段成功，原23→151块，0新接受，ZIP16382495691/465279189 B/5ed53b45…，整档由624核。实际配对1827.11s，准备1329.51s。[原签](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 
-574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。
+574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。630六姿态行新上估.0000466368，旧4113列仍未核；[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。628物理不改，后读回使用562ad49c…与292850d2…模板。
 
 **两H4。** 621历史实测预测通过读回；623测12组正定块近似，末点40/16模型预测5.496e−5，无新材料试点；原相位复指数缓存未绑。 601正式终态均Step7 failure、10–12success；原guard TimeoutError，保留接受场/未完材料。fixed ZIP16376315664/9605849 B/48cacb6c…，soft16375387015/3419838 B/bf4cfd74…；原source a7244fe5…。617 run48495121243 两原pure均成功，固定6c9c5df9…整核54137 B/c12ff9e0…、85750 B/77b35342…、73438 B/6538f59c…、29288 B/85fc1060…。619只接原未完试点；固定用92ff，软指同一psi网格复用原三角函数表，未测提速。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
 
-**两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。接当前试点，不改270°及604控制峰。
+**两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。629 run48511871437接当前试点，不改270°及604控制峰。
 
 **free50。** 598 run48449894208/job148823174038：Step7 failure、10–12success，ZIP16372483845/21442545 B/6e503762…；STOP6204 B/317c9736…为independent_scalar原时限。继承1857字样不是当前维数。614原ed4cd pure已全核59941 B/fa92585f…：原58前缀同，新增5步，当前x d6186e88…；r8/4=.000109444777502/.000109444777386，未驻。i63 α1普通ΔE=+5.24665e−11 Nmm被拒，α.375035773508的170/2218为唯一active row3，另两旧partial不续。616用610已审b05d/373b缓存wrapper，原63场/方向/短步/已算块保持，ordinary ΔΠ不改paired。[616](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。
 
