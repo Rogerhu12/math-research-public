@@ -100,3 +100,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R282实际order-(p+1)权一ES、faithful轨横向中心平均及原whole residual次线性上界完整登记。
   root/global全稿核；保同一p位各u单独估值、只一因子的原r，Linnik真供给两原共同无穷p；未得固定小界。
   R281 bb36e1d0/#85-7571493745；native01:13:54 actual af4410eb后断线，完整API续发，RAM临时checkout随后丢失而workspace旧checkpoint保留；Source86随request重触发。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R283原ordinary actual CM点的完整old下降、整norm系统、原中心比较与全局p整除完整登记。
+  root/global全文及V2两修正已核：scalar只取mapped values；全矩与depleted矩用明确指数小误差比较；不从真NV或除法推最小估值。
+  R282 main8bc8abbc/#85-7571861885；同canonical端点退避后恢复，Source86 run48449744304/job148822589619实际同步进行中；继续原两目标。

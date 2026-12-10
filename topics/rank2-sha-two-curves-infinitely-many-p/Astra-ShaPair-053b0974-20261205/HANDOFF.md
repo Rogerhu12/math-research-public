@@ -24,11 +24,15 @@ R281两原同一conductor-p真实faithful tame点分量在每窗除O(loglogX)spl
 
 每η>0，faithful orbit中心平均在除Oη(X^η)inert p≤X外趋正的2L_(2d)(χ−4,1)：短Gaussian方向的低阶模p例外用真整数范数预算，长方向用指数权格点界，非轴小方向用primitive Ramanujan均值。真实V_1^N在K(μ_N)，全部共轭几何平均经Parseval与单个inert范数给 r_d(p)≤(1/4+o(1))φ(p+1)。Linnik多CRT班选出两原同一无穷p满足max r_d(p)≪p/loglog p；固定ε还得一AP中relative-density-one子集r_d<εp。
 
-这里只在u=1有额外原r；residue指数1+(p−1)u仅u=0,1是原两CM embeddings，其他faithful共轭不能搬原Kummer条件或估值。上界仍长大，未给无穷r≤3或whole有限。继续真正固定上界输入；ordinary线在核完整旧torus下降、同α全层norm及原bad导致的π完成点整除，尚未作为已证新结果登记。
+这里只在u=1有额外原r；residue指数1+(p−1)u仅u=0,1是原两CM embeddings，其他faithful共轭不能搬原Kummer条件或估值。上界仍长大，未给无穷r≤3或whole有限。继续真正固定上界输入；ordinary线的完整旧torus下降、同α全层norm及原bad导致的π完成点整除已在R283付清。
+
+## R283：实际faithful tame点的全局整除
+
+[完整证明](results/R57-two-hundred-eighty-third-supplement-integral-division-of-the-faithful-tame-cm-point.md)。固定old ray全裂p上，ρ=ψ/ψc，H_a=K(ρ mod p^a)，两原和参考ordinary root同α。完整old torus只在mapped values取scalar quotient，旧角b_j=±1使真实weighted sum恰old kernel trace，降到H_a。全层T_p关系给整norm点系统；Ξ=ρ₁ν⁻¹使原中心仍ψd^c，tame点在v_p(T*)=1。primitive Fourier、全矩/units矩差p^((p−1)p^j)及参考比较付ord local≥r。原PT与p无挠center把r−k次T整除提升为E_d(H₁)^∧π内p^(r−k)整除；h=r−1>0时k≤最大paired Jordan长度，故至少1+Σm−maxm次。实际有限local field的log格另付；local有p^r整除，global可更少。真点NV与这些除法仍不强迫首个digit非零，两目标OPEN。
 
 ## 真实提交与来源同步
 
-R281 mainbb36e1d01cf34158f09ff8a41422cab2faa72fa3/#85-7571493745。R280 maind3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9/#85-7571369400；#84-7571369788已协调21ca finite-angle及新tame路线。R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
+R282 main8bc8abbc84e6c7864ff0f040e268e756702778f5/#85-7571861885。Source86 run48449744304/job148822589619进行中，尚未记actual成功。R281 mainbb36e1d01cf34158f09ff8a41422cab2faa72fa3/#85-7571493745。R280 maind3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9/#85-7571369400；#84-7571369788已协调21ca finite-angle及新tame路线。R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

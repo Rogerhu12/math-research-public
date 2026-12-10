@@ -66,9 +66,11 @@ R279同一η真正push到两原E后，canonical Cartier-zero δ各对所有大sp
 
 R280对原whole residual给真正独立上界≤p/2+O(p/logp)，且pure临界值估值≤3即原整个Sha[p∞]=0；无穷小估值仍缺。该残余Frobenius比较只深度1，不能据全H¹整性把pure ψ^p提升到所有p^h，亦不能把相反finite角的原inert Taylor row移植为它的upper。
 
-R281两原真实conductor-p faithful tame分量对除O(loglogX)窗内例外的split p同时非零，但原first digit要求它达到精确最低估值1+1/(p−1)。系数Gal只搬tensor精确零，不搬chosen-place估值；全局下降/真p可除性仍需另付，不能把代数点非挠直接当原Sha有限。
+R281两原真实conductor-p faithful tame分量对除O(loglogX)窗内例外的split p同时非零，但原first digit要求它达到精确最低估值1+1/(p−1)。系数Gal只搬tensor精确零，不搬chosen-place估值；全局下降/真p可除性已由R283在固定old ray付清，仍不能把代数点非挠直接当原Sha有限。
 
 R282在除Oη(X^η)inert例外外给两原whole residual r_d≤(1/4+o)φ(p+1)，并真供给共同无穷p上r_d≪p/loglogp。norm中只有u=1可加原r，其余faithful残余type不同；不能把r乘整个orbit数来造常数上界。目标仍缺无穷固定小维数/完整主部有限，而非缺辅助NV。
+
+R283在固定old ray对真faithful点付全局p^(r−k)整除，r=1+Σm、k≤maxm；local整除可更强达p^r。全层old trace、原Ξ中心、depletion误差和整global Kummer saturation皆已付；剩余不是形式下降，而是对这同一真点指定π完成整除量的独立上界或原first quotient非零。精确log非零、幂级数非零、辅助素数供给均不足。
 
 ## 后续整个 Sha 目标
 
