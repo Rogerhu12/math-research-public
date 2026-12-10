@@ -1,0 +1,8 @@
+{
+  "source_commit": "10d8d5f3961d7225828475460443073d94592f34",
+  "retained_current_manifest": "results/runs/48634454492/extension-1-a60-M9-release-original-chord-at-its-two-measured-fold-states/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2937,
+  "tracked_directory_before_bytes": 199282499,
+  "registry_sha256": "a091dca813dda26590a9e2beecf93e9cc67289f0ee514ed0d676d4d44d32ce35"
+}
