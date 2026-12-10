@@ -171,6 +171,35 @@ def permutation_certificates(target):
     return output
 
 
+def diagonal_rotation_certificates(target):
+    """Lift Frobenius through x^3=S and y^2=S+1 at fixed split primes."""
+    from math import lcm
+
+    original = [int(target[3 * j]) for j in range(106)]
+    output = []
+    for prime in (13, 19, 31, 37, 43, 61):
+        reduced = nmod_poly([c % prime for c in original], prime)
+        if reduced.degree() != 105 or reduced.gcd(reduced.derivative()).degree() > 0:
+            continue
+        factors = [factor for factor, _ in reduced.factor()[1]]
+        if any(int(factor[0]) == 0 or int(factor(-1)) == 0 for factor in factors):
+            continue
+        exponent = lcm(*(factor.degree() for factor in factors))
+        cycles = []
+        for factor in factors:
+            degree = factor.degree()
+            sign = (-1)**degree
+            lead_inverse = pow(int(factor.leading_coefficient()), -1, prime)
+            norm_x3 = (sign * int(factor[0]) * lead_inverse) % prime
+            norm_y2 = (sign * int(factor(-1)) * lead_inverse) % prime
+            c3 = pow(norm_x3, ((prime - 1) // 3) * (exponent // degree), prime)
+            c2 = pow(norm_y2, ((prime - 1) // 2) * (exponent // degree), prime)
+            cycles.append([degree, c3, c2])
+        output.append({"prime": prime, "cycles": sorted(cycles)})
+
+    return output
+
+
 def main():
     target = toda_seventh()
     primitive_target = primitive(target)
@@ -187,6 +216,7 @@ def main():
         "target": origin_data(target),
         "rational_orbits": orbit_records(target),
         "permutation_certificates": permutation_certificates(target),
+        "diagonal_rotations": diagonal_rotation_certificates(target),
         "multiplicity_one": origin_data(simple),
         "multiplicity_one_without_49_torsion": origin_data(simple_without_torsion49),
     }
