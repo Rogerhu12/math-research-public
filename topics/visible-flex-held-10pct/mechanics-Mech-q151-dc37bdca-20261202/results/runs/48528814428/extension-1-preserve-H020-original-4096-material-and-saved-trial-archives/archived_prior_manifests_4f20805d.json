@@ -1,0 +1,8 @@
+{
+  "source_commit": "3b617132d1dc105fb5fe32af9309f37f562fb499",
+  "retained_current_manifest": "results/runs/48528814428/extension-1-preserve-H020-original-4096-material-and-saved-trial-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3085,
+  "tracked_directory_before_bytes": 199070370,
+  "registry_sha256": "9a7756655c297115bb32a52b92047436fa93a2dc9876988bf5a037316cfdd825"
+}
