@@ -4,9 +4,6 @@ from pathlib import Path
 import numpy as np
 from scipy.spatial import cKDTree
 from flint import arb,ctx
-import complete_periodic_scalar_radius as parent
-from ambient_quartic_jets import sample
-from true_radius_material_rows import move
 from actual_second_contact_full_envelope import foot
 from parallel_envelope import power_pairs
 from affine_conformal_rows import Periods
@@ -23,6 +20,8 @@ DEN=2**42
 
 class Current:
     def __init__(self,p):
+        import complete_periodic_scalar_radius as parent
+        self.parent=parent
         bound=json.loads((p/'bound_complete_physical_parent.json').read_text())
         rec=json.loads((p/NAME).read_text())
         if bound['run']!=ID or bound['sha256']!=ZIP or rec['source']!=parent.ID:
@@ -30,6 +29,8 @@ class Current:
         env={**parent.__dict__,'ID':ID,'ZIP':ZIP}
         exec(compile(inspect.getsource(parent.Actual),'disjoint-radius-and-material-archive','exec'),env)
         self.a=env['Actual'](p);self.ref=self.a.ref;self.r=self.a.r;self.D=self.a.D
+        self.ts=self.a.ts;self.qh=self.a.qh;self.g=self.a.g;self.world=self.a.old.base.world
+        self.Dlo=arb('2.58503851148').lower();self.hot=np.empty((0,3));self.phase_one=False
         self.sig=[arb(x).lower() for x in rec['signed']];self.img=arb(rec['image']).lower()
         with np.load(p/BANK) as z:
             self.clock=z['clock'].copy();self.bank=z['ticks'].astype(float);self.bank[-1,:13**3]*=z['terminal_factors']
@@ -37,7 +38,9 @@ class Current:
         if self.gain!=rec['gains'][rec['selected']] or self.ref.sha!=rec['target']:raise ArithmeticError('radius choice or metric mismatch')
 
     def frame(self,t,q,registered=False):
-        u=parent.field(self.clock,self.bank,t);J=None
+        from ambient_quartic_jets import sample
+        from true_radius_material_rows import move
+        u=self.parent.field(self.clock,self.bank,t);J=None
         if registered and self.gain:
             q,J=move(q,t,self.gain*u[13**3:],self.a.marks)
         S=self.a.frame(t,q);d=sample(S.X,u[:13**3]) if self.gain else [0.,0.,0.]
@@ -61,7 +64,7 @@ def actual_foot(S,F,n,r,s):
 
 def optimize(A,clock):
     shape=(39,43);hq=points(shape);href=A.ref.period(shape)
-    q=unique_rows(np.vstack((points((37,41),.413),A.a.qh[::11],A.a.g['BG'].x[::8])))
+    q=unique_rows(np.vstack((points((37,41),.413),A.qh[::11],A.g['BG'].x[::8],A.hot[:,1:])))
     target=A.ref.at(q);stats=[];fund=[];choices=[]
     for t in clock:
         F,T,n,N,st=A.frame(t,hq);ints=integrals(T,N)
@@ -74,12 +77,12 @@ def optimize(A,clock):
         breaks=sl.window_breaks(alpha,beta,-.019,.019)
         dd=np.unique(np.r_[np.linspace(-.019,.019,43),area,0.,du,breaks])
         if t==0.:dd=np.array([0.])
-        if t==1.:dd=np.unique(np.r_[dd,area])
+        if A.phase_one and (t==1. or t in A.ts[[0,140,328]]):dd=np.array([0.])
         prices=[]
         for d in dd:
             sc=1/np.sqrt(alpha+beta*d);price=sl.price(d,sc)
             if t==1.:
-                l=min(map(float,A.sig))*sc-abs(sc-1.)/np.sqrt(2.)-sc*abs(d)/2.58503851148
+                l=min(map(float,A.sig))*sc-abs(sc-1.)/np.sqrt(2.)-(sc*abs(d)/float(A.Dlo) if d and A.Dlo is not None else 0.)
                 e=float(A.img)*sc-abs(sc-1.)*float(A.D)-sc*abs(d)
                 if l<=.3 or e<=0:price=price+1.e6
             prices.append(np.r_[d,sc,price,np.max(abs(h+d*h1))])
@@ -105,6 +108,18 @@ def optimize(A,clock):
     M=np.asarray(stats)[:,1];sim=M[0]/M;double=(np.asarray(stats)[:,0]-A0/sim**2)/(2*M)
     if np.all((sim>.85)&(sim<1.16)) and np.max(abs(double))<.045:
         sim[0]=1.;double[0]=0.;bank.append(np.rint(DEN*np.column_stack((double,sim))).astype(np.int64))
+    if A.phase_one:
+        tied=np.isin(clock,np.r_[A.ts[[0,140,328]],1.])
+        for b in bank:
+            b[tied,0]=0
+            b[0]=[0,DEN]
+        # Scale alone preserves every marked two-dimensional Dirichlet response exactly.
+        # Use both a directed neighborhood of the missed witness and a complete-time shoulder.
+        bad=A.hot[2,0]
+        for amp in (.0055,.009,.014,.022):
+            taper=np.minimum(1.,clock/max(A.ts[1],1e-10))
+            for profile in (np.maximum(0.,1-((clock-bad)/.045)**2)**2,np.ones(len(clock))):
+                b=np.rint(DEN*np.column_stack((np.zeros(len(clock)),1+amp*taper*profile))).astype(np.int64);bank.append(b)
     return np.stack(bank),np.asarray(stats),np.array(fund),A0
 
 
@@ -149,16 +164,31 @@ def assess(A,clock,bank,times,q,ids,kind):
     H=A.ref.at(q);out=np.zeros((len(ids),6));where=np.zeros((len(ids),3,3))
     shape=kind if isinstance(kind,tuple) else None;inv=[]
     if shape:href=A.ref.period(shape)
+    L=np.linalg.inv(np.linalg.cholesky(H))
     for t in times:
-        F,T,n,N,S=A.frame(t,q,kind=='metric');steps=interpolate(t,clock,bank);state=[]
+        F,T,n,N,S=A.frame(t,q,kind=='metric');steps=interpolate(t,clock,bank);state=[];hcache={}
+        G,twice,_=pieces(T,N);op=np.linalg.solve(G,-twice/2)
+        mean=np.trace(op,axis1=1,axis2=2)/2;half=np.sqrt(np.maximum(0.,mean*mean-np.linalg.det(op)))
+        curv=np.stack((mean-half,mean+half),axis=1)
+        if shape:raw=integrals(T,N)
+        else:g0,g1,g2=pieces(L@T,L@N)
         for i,k in enumerate(ids):
-            d,s=steps[k];TT=s*(T+d*N)
+            d,s=steps[k];den=1-d*curv
+            if den.min()<=0:
+                if shape:state.append([1e12,1e12,1e12,0.,1e12])
+                else:out[i,:]=np.maximum(out[i],1e12)
+                continue
             if shape:
-                P=Periods(TT.reshape(*shape,2,3));I=integrals(TT,N)
-                state.append([distances(P.H[None],href)[0],I[0],I[1],I[2],I[3]])
+                if d not in hcache:
+                    P=Periods((T+d*N).reshape(*shape,2,3));hcache[d]=distances(P.H[None],href)[0]
+                test_area=s*s*(raw[0]-2*d*raw[1]+d*d*raw[2])
+                state.append([hcache[d],test_area,s*(raw[1]-d*raw[2]),raw[2],raw[3]])
             else:
-                E=genuine_spectrum(TT,H)[0];kappa,index=focal(TT,N,limit=1);pe=E.argmax(0)
-                val=np.r_[E[pe,np.arange(2)],A.r*np.sqrt(kappa[0])];j=np.r_[pe,index[0]]
+                g=s*s*(g0+d*g1+d*d*g2)
+                tr=(g[:,0,0]+g[:,1,1])/2;rad=np.hypot((g[:,0,0]-g[:,1,1])/2,g[:,0,1])
+                E=np.stack((1-tr+rad,tr+rad-1),axis=1);fc=(A.r/s)*np.max(abs(curv)/den,axis=1)
+                pe=E.argmax(0);ii=np.argmax(fc)
+                val=np.r_[E[pe,np.arange(2)],fc[ii]];j=np.r_[pe,ii]
                 for f in range(3):
                     if val[f]>out[i,f]:out[i,f]=val[f];where[i,f]=[t,*q[j[f]]]
                 if kind=='feet':out[i,3:]=np.maximum(out[i,3:],actual_foot(S,F+d*n,n,A.r,s))
@@ -169,29 +199,31 @@ def assess(A,clock,bank,times,q,ids,kind):
     return out,where
 
 
-def main():
-    ctx.prec=192;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);A=Current(p)
-    clock=np.unique(np.r_[A.a.ts[::4],A.clock,A.a.ts[[0,1,2,23,140,164,192,193,194,195,230,292,328,-1]]])
+def main(factory=Current):
+    ctx.prec=192;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);A=factory(p)
+    clock=np.unique(np.r_[A.ts[::4],A.clock,A.hot[:,0],A.ts[[0,1,2,23,140,164,192,193,194,195,230,292,328,-1]]])
     derivative_audit=check(A);bank,jac,integrals_at,area0=optimize(A,clock)
     ids=list(range(len(bank)));t=np.unique(np.r_[clock,(np.arange(47)+.613)/47])
-    q=unique_rows(np.vstack((points((47,51),.489),A.a.qh[::7])));work,where=assess(A,clock,bank,t,q,ids,'metric')
-    tt=np.unique(np.r_[A.a.ts,clock,(np.arange(91)+.677)/91]);g=(53,59)
-    inv=assess(A,clock,bank,np.unique(np.r_[clock,A.a.ts[::3],t]),points(g),ids,g)
-    qh=unique_rows(np.vstack((A.a.qh,points((53,61),.617),where.reshape(-1,3)[:,1:])))
+    q=unique_rows(np.vstack((points((47,51),.489),A.qh[::7],A.hot[:,1:])));work,where=assess(A,clock,bank,t,q,ids,'metric')
+    tt=np.unique(np.r_[A.ts,clock,(np.arange(91)+.677)/91]);g=(53,59)
+    inv=assess(A,clock,bank,np.unique(np.r_[clock,A.ts[::3],t]),points(g),ids,g)
+    qh=unique_rows(np.vstack((A.qh,A.hot[:,1:],points((53,61),.617),where.reshape(-1,3)[:,1:])))
     held,hw=assess(A,clock,bank,tt,qh,ids,'metric')
-    qg=unique_rows(np.vstack((points((41,47),.543),A.a.g['BG'].x[::4],hw.reshape(-1,3)[:,1:])))
-    feasible=[i for i in ids if not i or (held[i,:2].max()<held[0,:2].max() and held[i,2]<1 and inv[i,1]<inv[0,1])]
+    qg=unique_rows(np.vstack((points((41,47),.543),A.g['BG'].x[::4],A.hot[:,1:],hw.reshape(-1,3)[:,1:])))
+    feasible=[i for i in ids if not i or (held[i,2]<1 and (A.phase_one or (held[i,:2].max()<held[0,:2].max() and inv[i,1]<inv[0,1])))]
     geom,_=assess(A,clock,bank,tt,qg,feasible,'feet')
     sig=[];image=[]
     for row in bank:
         off=arb(abs(int(row[-1,0])))/DEN
         s=arb(int(row[-1,1]))/DEN;delta=abs(s-arb(1))
-        sig.append([str((s*v-delta/arb(2).sqrt()-s*off/arb('2.58503851148')).lower()) for v in A.sig])
+        if A.Dlo is None and int(row[-1,0])!=0:raise ArithmeticError('terminal offset must vanish for this marked input')
+        relative_loss=arb(0) if A.Dlo is None else s*off/A.Dlo
+        sig.append([str((s*v-delta/arb(2).sqrt()-relative_loss).lower()) for v in A.sig])
         image.append(str((s*A.img-delta*A.D-s*off).lower()))
     valid=[i for j,i in enumerate(feasible) if i and geom[j,2:].max()<1 and min(map(arb,sig[i]))>arb('.3') and arb(image[i])>0]
     # Retain all measured invariant changes even if the lowest tensor price has flat periods.
     select=min(valid,key=lambda i:(held[i,:2].max(),inv[i,0])) if valid else 0
-    info=dict(parent=ID,world=A.a.old.base.world,target=A.ref.sha,candidates=ids,selected=select,
+    info=dict(source_witness=A.hot.tolist(),phase_one=A.phase_one,parent=ID,world=A.world,target=A.ref.sha,candidates=ids,selected=select,
               phase_count=len(clock),signed=sig,image=image,initial_D=str(A.D),area0=area0,
               working=work.tolist(),independent=held.tolist(),invariants=inv.tolist(),
               geometric_candidates=feasible,geometry=geom.tolist(),grid=[len(tt),len(qh),len(qg)],
