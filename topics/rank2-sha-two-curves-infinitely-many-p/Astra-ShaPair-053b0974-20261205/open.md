@@ -79,3 +79,6 @@ The rank-zero groups matching the original p^m layers are finite but may grow wi
 
 ### R350: 固定 5 与同一小素数的六个整单位
 The six unit companions are auxiliary; need control of the untwisted original projection. [R350](results/R57-three-hundred-fiftieth-supplement-a-single-moving-prime-and-simultaneous-unit-companions-for-the-two-ordinary-curves.md).
+
+### R351: 对数层级的两个整三重张量恰保留原通常群
+The induced direct summands are integral. Nonzero ground projection on either original summand for infinitely many primes is still needed. [R351](results/R57-three-hundred-fifty-first-supplement-exact-integral-removal-of-all-six-auxiliary-selmer-groups-at-logarithmic-tame-level.md).

@@ -50,6 +50,10 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-fiftieth-supplement-a-single-moving-prime-and-simultaneous-unit-companions-for-the-two-ordinary-curves.md)：把 q 上界降至 (1+o(1))log p。对任意固定 δ>0，X<p≤2X 除 Oδ(loglog X) 个 split p，能取 q≤(1+δ)log p 使两曲各三个辅助中心值的整 Robert 读数在每个 p 上方位置都是单位。
 
+## R351：对数层级的两个整三重张量恰保留原通常群
+
+[全证](results/R57-three-hundred-fifty-first-supplement-exact-integral-removal-of-all-six-auxiliary-selmer-groups-at-logarithmic-tame-level.md)：在 R350 同一例外量下选两个共同幂，排除剩余局部例外。满射线域单位一阶 jet、有限 Gras 和奇偶性使六个辅助离散通常群全零。两真整诱导三重张量逐层及整离散通常群恰为两原群扩标。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

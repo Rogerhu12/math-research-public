@@ -370,3 +370,6 @@ Compute root signs and complete finite parts, and match the propagated lines at 
 
 ### R350 — 固定 5 与同一小素数的六个整单位
 Anchor the tame unit restriction at five. A single q≤(1+o(1))log p works at every large split p. With fixed slack δ the six Robert companions are simultaneous units at every place over p outside Oδ(loglog X) primes per dyadic interval.
+
+### R351 — 对数层级的两个整三重张量恰保留原通常群
+Choose two common powers and eliminate residual anomalies, with just a bounded extra Pell set. A full-ray unit jet, finite Gras and parity kill all six auxiliary usual groups integrally. The two logarithmic-level induced tensors retain exactly the original groups at every depth.
