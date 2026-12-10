@@ -48,12 +48,16 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-seventh-supplement-rational-orbit-towers-and-algebraic-relations-with-shifts.md)：任一平方比与任一固定正移位若无穷次落在同一条代数曲线上，则其等差子列必为代数数幂的有理函数，且该原曲线在一切充分大惰性素数处通常主部有限。尚未假定这类关系存在。
 
+## R408：实际两项移位逃出每一条固定代数曲线
+
+[全证](results/R57-four-hundred-eighth-supplement-the-true-ratio-and-each-shift-escape-every-fixed-algebraic-curve.md)：计算所有频率的 Gaussian 角谱，排除任意等差列上的复线性递推商。故 R407 的前件不成立；任一有号根和它任意固定移位仅有限次落在每条代数曲线上，给任意固定单项式组非零子式。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：用实际 Gaussian 角谱检验固定移位关系，给多项式行列式支付非零。
+下一步：定量控制原值、参照的共同角谱与非零窗口，以及短步共同分母。
 
-最近读点：9106cac5a8764dc61a0d2d12c2ef7c1439a909a1
+最近读点：0e5d685f103a6b218c463c5794b1ddeabdf94da5

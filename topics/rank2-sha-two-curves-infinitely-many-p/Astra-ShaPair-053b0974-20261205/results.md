@@ -75,3 +75,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.406.** [The short inert step for signed ratios, including the phase at a zero](results/R57-four-hundred-sixth-supplement-short-inert-step-for-the-signed-ratio-including-the-phase-at-a-zero.md). Mixed theta traces, Morita gamma and a Hasse calculation fix the phase even at a zero and glue the two half-weight branches.
 
 - **R57.407.** [Rational orbit towers and algebraic relations with shifts](results/R57-four-hundred-seventh-supplement-rational-orbit-towers-and-algebraic-relations-with-shifts.md). Faltings, Pakovich and rational lifts force an exponential parametrization for any shift relation, hence minimal inert order.
+
+- **R57.408.** [The true ratio and each shift escape every fixed algebraic curve](results/R57-four-hundred-eighth-supplement-the-true-ratio-and-each-shift-escape-every-fixed-algebraic-curve.md). The full angular spectrum excludes recurrence quotients and proves finiteness of intersection with each algebraic curve for every fixed shift, independently of signs.
