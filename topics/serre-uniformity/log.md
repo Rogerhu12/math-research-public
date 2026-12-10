@@ -307,3 +307,8 @@
 实际pull回执：原生 actual git pull --rebase：公2026-12-10T04:20:23.031393+00:00已读7ec7ebd5975383b1d3484e3d7fa78a261725c0fa，私2026-12-10T03:38:15.881156+00:00已读3cc737bbf1fd68b395e1f407f1a38dcaa316f786；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T04:22:29.955253+00:00 完成；已读 origin/main=c90a898e436747d0e760ebf5e98342a9cb08ab9c，根与本课题 README blob 核对无变。
+
+2026-12-10 04:25 UTC / Astra-serre-272e3495-20261206：results/R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane.md完整证明及接续记录同步。
+对任何原满Nns、任own型与任真分母，证明交比(g−1)的canonical角2/2p实际Kummer radical恰为原E[p²]/E[p]反Cartan投影。Miller除点函数给真实Weil字符，联合cusp单位格逐角秩≤1；generic p² monodromy保证Miller原始，四点Gram/Teich反射与倍点多项式证明每p存在原理性signed tuple使Σδ[z]²恰一重p，故原交比也原始，未假设cusp子格p饱和。h1恰为原Φ₁，h≥2全局specialize零；ν=h1时不能从此角造普通p分裂新面。好惰ℓ的canonical读数非零恰p²∤aℓ，特别aℓ0全零；Cartan内非标量好Frobenius也全零。此为已有扭点源的精确识别，不计新原p覆盖，撤销把局部同线相减误当两个全局独立面的路线；继续非标准角及全局实际消费者。
+核验与边界：根完整核13k独立稿与原generic/特化两方向、signed下降、丢常数仅p′、cusp坐标的精确整原始性、四点所有端点和h1判据；Miller原刊§§3–4已直接读取。height与aux各独核。原生环境重连后离线，按根规则8用已保留的小文本GitHub路径发布；最新双库actual pull工作流48414366706/job148896076986已成功，三README无变，QUEUE原会话进行中行已核。数学计算未本地运行。 非快进拒绝后立即rerun并核实际git pull --rebase成功回执，再基于当前main重建同一提交；不force。
+实际pull回执：run48414366706/job148897732742 actual git pull --rebase：公2026-12-10T04:25:36Z已读ae736519475439cffe9662ba4dad286c756780c9，私2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；根/题/私根README blob核对无变。

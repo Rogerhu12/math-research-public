@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-canonical_marked_cross_ratio_weights_equal_the_original_second_torsion_plane-8f73fc24f022.md](notes/2026-12-08-open-before-canonical_marked_cross_ratio_weights_equal_the_original_second_torsion_plane-8f73fc24f022.md)；未付量词均保留。
+
 **R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight**（已证明）：[完整证明](results/R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight.md)。对原满Nns、非二次own型任ν≥1及任真分母，以通用(g−1)交比模单位格的每个Cartan角秩≤1，给出精确普通p分裂输入核：ν1四次/上三次只读原CM中心一阶jet；下三次最多读两阶，实际理性unit u的全局部行恰ūa+ū²b，故每角通过全部、无或恰一个非零模p单位类；不把嵌入系数误作单位指数。原真极只需判断是否存在浅极，若存在则以primitive通用cusp Fourier坐标的p整性精确决定；全部深极自动。任何好纤维、任剩余度的非零安全角读数检测指定(g−1)[w]普通类，免旧有限域大小窗。p=617上三次固定k=62234以严格局部估值和617|num(B20)在ν1及任原极阶均存活，且超出旧低总次数消失区；只证通用角存在，不假定实际specialization非零。同步部署p131、ℓ523/787的逐纤维逐Cartan精确诊断及完整覆盖证明，结果待Actions实际运行。
 
 此前完整页面保存在[2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md](notes/2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md)；未付量词均保留。
@@ -24,11 +26,9 @@
 
 **R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field**（已证明）：[完整证明](results/R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field.md)。对任意预先给定的有限素数集 P（每个 p>37 且 p≡17 mod36），构造无穷多个实际二分符号域 K_t=Q(√(-3(4t³−27)))，使每个具有该符号域且分母为平方的原有理 J 都同时排除 P 中所有异常系数素数。若全部真极点阶的公因子的 >37 素因子均在 P，则原曲线对每个 p>37 都满射。另构造只有一个真极点 q 的无穷非CM原曲线；q 可同时完全分裂于任意预定有限Galois域、相应射线类域和规定扭点域，全部所选原极点局部检验通过，而排除仍由同一个普通镜像域在实际系数 p 处给出。整 J 亦在前一有限 P 排除命题中；没有把有限 P 或该构造子族冒充全体非CM曲线。
 
-**R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes**（已证明）：[完整证明](results/R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes.md)。同一原曲线任意两真实异常p,q>37，至少一方在另一方Cartan域未歧惰；p,q均1(mod4)时同域且双惰。任一原势好SS素r≥5在实际K裂，取其理想类阶b后，p^{min(2h,v_p gcd极阶)}整除四个未平方非零整因子之一，故≤3r^b，p≡1(mod3)时≤2r^{b/2}。相同未平方整数及原split-SS素共同主理想关系同时控全部原p和h(K)；所有其他真实异常素可同时加入既定镜射类导子。任意原J、sign、小素型均保留。
-
-**R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia**（已证明）：[完整证明](results/R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia.md)。原严格三次惯性ν≥h≥2的实际S₃子域B及反射三次域C，最高圆单位在原裂极首次非p幂迫p|h(C)且所得类在p/惰极全裂；完整p^{h−1}精度失败则迫p|h(C)或C全部单位在唯一一次p处满足Wieferich。h=2只需普通C类数测试；高h再给一个不满足同余的真实单位。加v_p h(L)=v_p h(F)便得q≥p^h(p−1)+1，允许射影域有任多p类/无限塔。C判别仅受原K及正三次支撑控制，|disc C|≤1000时h(C)≤38。
-
 ## 已核对但不计新增覆盖的结构结果
+
+**R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane**（已证明）：[完整证明](results/R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane.md)。对任何原满Nns、任own型与任真分母，证明交比(g−1)的canonical角2/2p实际Kummer radical恰为原E[p²]/E[p]反Cartan投影。Miller除点函数给真实Weil字符，联合cusp单位格逐角秩≤1；generic p² monodromy保证Miller原始，四点Gram/Teich反射与倍点多项式证明每p存在原理性signed tuple使Σδ[z]²恰一重p，故原交比也原始，未假设cusp子格p饱和。h1恰为原Φ₁，h≥2全局specialize零；ν=h1时不能从此角造普通p分裂新面。好惰ℓ的canonical读数非零恰p²∤aℓ，特别aℓ0全零；Cartan内非标量好Frobenius也全零。此为已有扭点源的精确识别，不计新原p覆盖，撤销把局部同线相减误当两个全局独立面的路线；继续非标准角及全局实际消费者。
 
 **R2119-the-real-mirror-ring-classes-at-all-original-poles-and-the-actual-coefficient-primes**（已证明）：[完整证明](results/R2119-the-real-mirror-ring-classes-at-all-original-poles-and-the-actual-coefficient-primes.md)。原v₂J=v₃J=0、K为实际二分符号且3∥p+1时，在同一实镜像L及全部真实极任意重数导子的普通ring class群中，两条实际三次根同时给Σa_q=0和e_p[p]=Σ_{q∈I_p}a_q，I_p对所有导子相同，允许p本身为活跃正J素。若有n个K裂真极、m个活跃三次正J素，所有原p在次数至少3^{max(0,n−max(1,m))}的同一指定子域全裂。旧平方自由全极导子的旋转关系已扣除；新增公共subset/维数信息，不把必要全裂条件当作绝对排除。
 

@@ -227,6 +227,8 @@
 
 ## 全局路线的精确结构边界（不计原p新覆盖）
 
+**R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane**（已证明）：[完整证明](results/R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane.md)。对任何原满Nns、任own型与任真分母，证明交比(g−1)的canonical角2/2p实际Kummer radical恰为原E[p²]/E[p]反Cartan投影。Miller除点函数给真实Weil字符，联合cusp单位格逐角秩≤1；generic p² monodromy保证Miller原始，四点Gram/Teich反射与倍点多项式证明每p存在原理性signed tuple使Σδ[z]²恰一重p，故原交比也原始，未假设cusp子格p饱和。h1恰为原Φ₁，h≥2全局specialize零；ν=h1时不能从此角造普通p分裂新面。好惰ℓ的canonical读数非零恰p²∤aℓ，特别aℓ0全零；Cartan内非标量好Frobenius也全零。此为已有扭点源的精确识别，不计新原p覆盖，撤销把局部同线相减误当两个全局独立面的路线；继续非标准角及全局实际消费者。
+
 **R2119-the-real-mirror-ring-classes-at-all-original-poles-and-the-actual-coefficient-primes**（已证明）：[完整证明](results/R2119-the-real-mirror-ring-classes-at-all-original-poles-and-the-actual-coefficient-primes.md)。原v₂J=v₃J=0、K为实际二分符号且3∥p+1时，在同一实镜像L及全部真实极任意重数导子的普通ring class群中，两条实际三次根同时给Σa_q=0和e_p[p]=Σ_{q∈I_p}a_q，I_p对所有导子相同，允许p本身为活跃正J素。若有n个K裂真极、m个活跃三次正J素，所有原p在次数至少3^{max(0,n−max(1,m))}的同一指定子域全裂。旧平方自由全极导子的旋转关系已扣除；新增公共subset/维数信息，不把必要全裂条件当作绝对排除。
 
 **R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field**（已证明）：[完整证明](results/R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field.md)。对所有原J<1728的非退化S₃二分域，使用原非实2-isogeny标记与实际符号虚二次域F的CM二分点，构造β=Norm(z−y)；在原p第h层给β∈O_F[1/p]^×(Zp+p^{h+1}O_F,p)^×。2裂时选择第三非本征线并证明CM标记处处dyadic单位，2不裂时用唯一上升线；任变F、原分母、原p裂/惰/歧均保留。共轭两标记仅一独立约束，尚无同一点数值不相容，明确只记结构边界、不计新增原p排除。
