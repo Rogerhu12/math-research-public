@@ -557,3 +557,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[单峰递减](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)：在指定支撑及单峰假设下，经向导数由正到负对应绕数−1到3；改真末口。
 
 - A：[联解两肩真盘](notes/2026-12-10-a-coupled-meridian-update-buys-real-gram-reduction-at-the-cost-of-an-interior-focal-maximum-near-the-outlet.md)。
+
+- A：[两末口实算](notes/2026-12-10-both-actual-multicell-mouths-pay-every-total-level-charge-while-both-tip-windows-still-have-negative-degree.md)：两新口六总量均过，整高极平移仍−1，短镜余−.00662/−.03237。
