@@ -27,3 +27,5 @@
 固定(X×G)/H上的同一有理torus函数保十二单位、原旧状态与全部primitive shell；Hecke球递推给单一two-step生成函数。det=p²h的实际收缩把原日志极限读到固定代数点z=1，仍需跨p非零。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
 
 实际同步：2026-12-10 04:40:18 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **15a2129141f98d7f110fc5ae5e1a3663005500e0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 04:40:22 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f2192f02a6726780e5a73c0465d1d858b3982f18**；相对前次已读提交，根 README 与本课题 README diff 均为空。
