@@ -41,3 +41,9 @@ R1568 已付全部惯性 p>5 的原偶球矩与 usual 阶数比较；原225的17
 在复Waldspurger/Yang原比较中先消共同相位，得 Θ_T=κ_pΘ_R F F^ι，κ_p只取固定非零有理数的正负两值。全部原循环群环满足 P_T*b_BB=κ_p P_R*b_CC，并给各层二次矩与纯虚首矩的固定平方同余；不把已确定square class当非零。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
 
 实际同步：2026-12-10 03:07:26 UTC，Actions run 48461860032 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **af5f79bd36ac641710135577c7815675ff1d0711**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1569：Old torsion traces and full Frobenius germs of the native theta section
+
+原degree90截面的三枚真实二挠translate满足全section恒等Σ_eU_e=−3²³U，故全部六fold权仍读同一原端点。两真实旧标记的所有Frobenius幂leading常数由log35/log3确定；标记处normalized log的四阶系数−315给真单位余项，但完整投影把它送回原z⁶项35，不能以单jet代高极留数非零。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
+
+实际同步：2026-12-10 03:14:29 UTC，Actions run 48462791507 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0e6d59e6f65a32b07b6512aaaf15da6ab28fab6a**；相对前次已读提交，根 README 与本课题 README diff 均为空。

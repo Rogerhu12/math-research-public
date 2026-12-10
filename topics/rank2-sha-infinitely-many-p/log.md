@@ -39,3 +39,7 @@
 2026-12-10 03:07:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：A fixed split-divisor series and holomorphic coefficients for the original derivative。全旧有限相位给固定split-ideal除子值theta串，原各层矩为其真实primitive shell在log_p上的读取；同一固定级的全纯harmonic theta积 T_{c,n} 在 n=(p²−1)p^{2h−2} 时给精确 v_p(a(p^{2h}))≥4h−2 的全h坏条件，h=1为weight2p²原系数。保全部非本原减项，不声称该加强整除在无穷p失败。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:07:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：A fixed rational scalar in the full definite and theta convolution。在复Waldspurger/Yang原比较中先消共同相位，得 Θ_T=κ_pΘ_R F F^ι，κ_p只取固定非零有理数的正负两值。全部原循环群环满足 P_T*b_BB=κ_p P_R*b_CC，并给各层二次矩与纯虚首矩的固定平方同余；不把已确定square class当非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:14:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569。原degree90截面的三枚真实二挠translate满足全section恒等Σ_eU_e=−3²³U，故全部六fold权仍读同一原端点。两真实旧标记的所有Frobenius幂leading常数由log35/log3确定；标记处normalized log的四阶系数−315给真单位余项，但完整投影把它送回原z⁶项35，不能以单jet代高极留数非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 03:14:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
