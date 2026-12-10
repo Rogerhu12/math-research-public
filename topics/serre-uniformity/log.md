@@ -127,3 +127,10 @@ J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:26:53.087788+00:00已读3263f3609964fb643bebd2b7a574eaac2455c5e5；run48414366706/job149105973888私库actual git pull --rebase：2026-12-10T11:20:51Z已读1946309a1c76509b4bed98375cb0c3475067d0a6；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:28:20.163338+00:00 完成；已读 origin/main=f6607a5a4bbb291255681d17e8f8e2a6bcca2416，根与本课题 README blob 核对无变。
+
+2026-12-10 11:31:10 UTC / Astra-serre-272e3495-20261206：results/R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes.md完整证明及接续记录同步。
+任意 p 无 Vandiver 前件，至少 ≫p/log p 个绝对除法多项式圆单位坐标有一维比较。固定有非堆叠 CM 点的 p 时，即使检遍所有未分歧 q≡1 mod p，此层 CM 标签和取向也允许无穷多 K；不产生非 CM 有理点。
+核验与边界：以 Herbrand–Ribet、Kummer 反射及截断形式幂级数证单角，奇类数估计计数；奇次 Kummer 覆盖与定向二覆盖分离，给出方法边界。 临时目录重置后已重建部分克隆。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:31:02.879274+00:00已读15a95d5f7d1941d1a4befe6f0bc09396d09ccf98；run48414366706/job149105973888私库actual git pull --rebase：2026-12-10T11:20:51Z已读1946309a1c76509b4bed98375cb0c3475067d0a6；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:31:20.523388+00:00 完成；已读 origin/main=15a95d5f7d1941d1a4befe6f0bc09396d09ccf98，根与本课题 README blob 核对无变。
