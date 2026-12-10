@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0ae01b50efdabd8da6517c58a4dee781459886d5
+最近读过的提交：c71fe3fa22f8e946d5d85a4b3b290472f54b8f1d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1743：Exact compact Selmer multiplicity one for every high wild character over each fixed split field
-
-固定驯域上各充分高反分圆角色在紧 Selmer 群和点群中均恰有一份，新层相对范数簇的整个通常主部有限。[完整证明](results/R1743-exact-compact-selmer-multiplicity-one-for-every-high-wild-character-over-each-fixed-split-field.md)。
-
 ### R1744：The universal compact norm and the entire divisible capitulation kernel in a fixed wild tower
 
 固定驯域上的紧普遍范数是正则表示，其在原通常主部的像给出全部可除限制核，并给出有限层指数的增长公式。[完整证明](results/R1744-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)。
@@ -49,3 +45,7 @@
 ### R1747：The minimum index of one actual Heegner orbit in the entire cyclic trace kernel
 
 每个循环深度均可达到实际 Heegner 轨道在整个迹零点格里的最小指数，充分深时指数赋值为原余秩乘深度加有限长度部分和的两倍。[完整证明](results/R1747-the-minimum-index-of-one-actual-heegner-orbit-in-the-entire-cyclic-trace-kernel.md)。
+
+### R1748：Exact largest cyclic capitulation and smallest point norm at every depth
+
+任意深度满轨循环域中的最大通常限制核长度为深度和原半长的较小值，反向给最小点范数，含原群无限时的整层消失。[完整证明](results/R1748-exact-largest-cyclic-capitulation-and-smallest-point-norm-at-every-depth.md)。

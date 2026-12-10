@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1748（Exact largest cyclic capitulation and smallest point norm at every depth）**。任意深度满轨循环域中的最大通常限制核长度为深度和原半长的较小值，反向给最小点范数，含原群无限时的整层消失。[完整证明](results/R1748-exact-largest-cyclic-capitulation-and-smallest-point-norm-at-every-depth.md)。
+
 - **R1747（The minimum index of one actual Heegner orbit in the entire cyclic trace kernel）**。每个循环深度均可达到实际 Heegner 轨道在整个迹零点格里的最小指数，充分深时指数赋值为原余秩乘深度加有限长度部分和的两倍。[完整证明](results/R1747-the-minimum-index-of-one-actual-heegner-orbit-in-the-entire-cyclic-trace-kernel.md)。
 
 - **R1746（The actual Heegner point is a unit times the integral Pfaffian over every acyclic split field）**。对负71、239辅助域和所有充分大全分裂研究素数，在任意非奇异分裂导子群环上实际 Heegner 点均为整 Pfaffian 的单位倍，含 CM 非满像。[完整证明](results/R1746-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)。
