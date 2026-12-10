@@ -31,3 +31,5 @@
 2026-12-10 02:54:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：Balanced lifting, the exact first-last-digit increment, and nonrationality。原行绝对值≤(p+1)/3<p/2，使 mod p 的 Θ 唯一恢复所有整层；下一原矩 digit 为首尾 wild digit 的真相关并须保旧 carry。Cornut–Vatsal 的真 norm 纤维与原非恒定表排除任何固定周期，给每个生成元下 mod p Θ 非有理；不由此排除 S² 因子。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:54:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The exact level-180 action including every quaternion graph sign。刚化 correspondence 的 Lefschetz 真迹化为非退化 Hermitian Gauss 和；避固定旧集合后 Tr=χ_{−3}(D0)。固定旧 correction 定完全部 scalar，得 U_Q=(−1)^hρ((Q/p^h)^{-1} mod180)，ρ 为同一有限 pullback 表示；原圆上全部 multiplicity 和一导非零仍需证明。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:54:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The genuine divided CM Frobenius behind the native ordinary primitive。固定 E1 的实际 CM Frobenius 在双盖坐标上给 Δπw=wQ_p(w⁶)+κ_pw^p，含全局次数和 κ_p=(d_k−barπ)/p 的精确缺位校准；输入 primitive 是原同源的除 π 缺陷，仍未得无穷非零。完整源稿已逐字收录正式证明。
