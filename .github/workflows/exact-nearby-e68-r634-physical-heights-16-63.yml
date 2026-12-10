@@ -1,0 +1,123 @@
+name: Read the remaining physical cap heights through order 63
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-physical-heights-16-63.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_physical_cap_heights_16_to_63.py'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+jobs:
+  cap-columns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_cap_trial_forms.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_free_cap_rows.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_additional_physical_cap_columns.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_physical_cap_heights_16_to_63.py
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > "$RUNNER_TEMP/e68-rule-read.py" <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          changed=False
+          for path,want in [
+              ('README.md','6ca87415936647a893e6ea85735f96498077e27f'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+
+          set -o pipefail
+          python -u "$RUNNER_TEMP/e68-rule-read.py"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the original P4 fields and true 66 end actions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -eu
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          python - <<'PY'
+          import concurrent.futures, os, pathlib, shutil, subprocess, urllib.request
+          base=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, url):
+                  child=super().redirect_request(req,fp,code,msg,headers,url)
+                  if child is not None:
+                      child.remove_header('Authorization')
+                  return child
+          data=dict(nmom=16269690664,smom=16272817948,n_weak=16272491103,s_weak=16274387284,
+                    banks=16244027785,ends=16322696546)
+          more={
+              'south-list':(16274530488,'c1e4322308f3dadb49cee62decf406dce12949d8cf610f24b004ae6986fd1545'),
+              'south-fields-0':(16274230874,'ba8730071074faa62c1486397caaee22c65e4cc1ab1cd759fd4eb4fe44a725f0'),
+              'south-fields-3':(16271884413,'4be29130e6940e0e22e42e0f367eaa7def1fe047b4501cc17b2b6f0656d17d4c'),
+              'north-fields-0':(16270050610,'500da63f5df264a2435379a171044ff621b56be30b56593a382f196e1eaef79f'),
+              'north-list':(16269620905,'0727a51213cc365b3bf461bda53a57db123e15735c1c4e6278f0752758ae2a65'),
+              'north-fields-3':(16269341454,'7f5b6c6481261883e4ae9143b34aa3a18e3b386d3be3b6cdda1ee9e66f2ea02b'),
+              'south-model-1':(16274745689,'582026b47ec3532b674e1d889b03165e3047c9bbab98e10db35c509e9ae18b4a'),
+              'south-model-2':(16274610946,'d2eb23164e7c70e43da73ce7fb06a9ddf48e575a86ce92dee715c3cc5983a4c0'),
+              'south-model-3':(16273648506,'53daa1230eaa8e610c8539e36bb4724a484d3f8469819a0f453c876750785a26'),
+              'north-model-1':(16270624281,'bda2174383fac7d2015b652d1225a9d093dcb8e6cfd21c64e689347a178da09d'),
+              'north-model-3':(16270608060,'35f28a24662657f4e28fe2968c5d0905131d5000e0a289331f2cde83642514fb'),
+              'north-model-2':(16269864202,'85b144d438a22793894ef6cef7d7792451d4677f4c214d8b41c747b903ae3ebc'),
+          }
+          data.update({k:n for k,(n,_) in more.items()})
+          path=pathlib.Path(os.environ['RUNNER_TEMP'])/'extra-cap-inputs'
+          path.mkdir(exist_ok=True)
+          def restore(pair):
+              label,num=pair
+              req=urllib.request.Request(f'https://api.github.com/repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{num}/zip',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+              with urllib.request.build_opener(Redirect).open(req,timeout=180) as f,(path/(label+'.zip')).open('wb') as target:
+                  shutil.copyfileobj(f,target,1024*1024)
+              if label in more:
+                  import hashlib
+                  with (path/(label+'.zip')).open('rb') as src:
+                      assert hashlib.file_digest(src,'sha256').hexdigest()==more[label][1]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              list(pool.map(restore,data.items()))
+          subprocess.run(['python','-u',str(base/'r634_physical_cap_heights_16_to_63.py'),str(path),'work/complete'],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-cap-data-16-63-${{ github.run_id }}
+          path: work/complete
+          if-no-files-found: error
+          retention-days: 7
