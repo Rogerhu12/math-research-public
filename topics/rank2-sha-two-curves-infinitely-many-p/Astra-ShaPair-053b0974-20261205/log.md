@@ -205,3 +205,7 @@ Source91双actual05:47:09/05:49:56、三rules同；完整public14141B和private�
 ## 2026-12-10 UTC — R303 full original two-point residue and Source92
 完整bivariate exchange及全Witt translation给原第二K的精确Cartier/二点留数；最高极3(p−1)有真非零old行，所有低极项保持。root/global全16516B审，不推未知留数NV；G1/G2 OPEN继续。
 Source92六渠道11076B及两scope5342/5620B根全文读；R302数学aaf026f2/mainfaa1e3b8/#85-7576989515/#84-7576995861已发。primary403退避20min后06:41:24原只读重试成功，Source93既有job重跑待actual；ENOSPC首0B已移除，完整API依根8/17登记。
+
+## 2026-12-10 UTC — R304 actual full-fiber trace and Source93
+原r可分degree p，different2p[T]及quartic作用给R TrF=2(2K_(2p,3))^(1/p)，全p枝保留；另真Nm W给单旧对数trace。root全5689B审，不从branch/top pole推NV，G1/G2 OPEN继续。
+Source93双actual06:42:59/06:46:01三rules同，native06:56:51恢复；API cap后原生精确1210/42leaves，公开/私有读scope详notes。R303 mainf1e48fd7/#85-7577769992已发并逐字回读，新增peer先权全读沿用。

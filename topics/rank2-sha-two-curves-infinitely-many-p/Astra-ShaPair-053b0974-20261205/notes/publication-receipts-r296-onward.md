@@ -46,3 +46,11 @@
 - Successful normal main push: faa1e3b85d98a5851cf7e3041b91b89056aaed5c.
 - Issue #85 result comment: 7576989515; peer #84 comparison and priority comment: 7576995861.
 - Actual public pull f5c8257bb046727fb645e19730c9308f96cd6237 at 2026-12-10 06:10:03 UTC; both rule blobs unchanged, clean.
+
+## R303
+
+- Mathematical/main API commit: f1e48fd75a79d6d7c450b8f892213fb329a0c8cd.
+- Issue #85 result comment: 7577769992.
+- Complete registered proof: 17,886 bytes, SHA256 1363482a808f3ef573430ec1925c229c041cf30b0b9a890e854abe314d240774, Git blob 0b7e4309ee6bc2679ecd1bf50d9cefb76ebc9de2. Published text was fetched and exactly compared with the full prepared payload.
+- First ref update returned UNKNOWN; a fresh ref read showed main had advanced from 16247bde7dbbfa11b7bf83b2d54487e67cdf9e35 to cbd691eb1a981e92672aef47e62b4b2ba92d481f. Rechecked both rules and every own-file baseline, rebuilt on the new parent, and updated with force false and expected SHA. Only the successful second commit above is registered.
+- Native actual pull on recovery: 32fd4a077678b337b57c6ba048282b815673670e at 2026-12-10 06:56:51 UTC; rules unchanged, clean.
