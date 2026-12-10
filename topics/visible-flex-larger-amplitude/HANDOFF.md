@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 69f3cb86c7f8516fada2aa2b714ae9506d508326
+Latest README comparison: bdfc622cb77482bfe921d65b161028aa70db3709
 
-[Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/73f9c3cefbadeeeb51fb8f00563ffcb24b39e8c0/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
+[Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/443b50a26b47e6b91aa02604f027668335777e10/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
 [R1665](results/R1665-a-pointwise-area-preserving-movie-and-a-forced-image-excursion.md) preserves the entire material area form, enclosed volume and integrated mean curvature during a thick macroscopic R1600 movie with arbitrarily small positive image excursion. The fixed-metric problem on the two intervening annuli has a strictly positive image-excursion or upper-stretch threshold. [Full-shell trials](notes/2026-12-10-r1665-full-shell-arclength-and-dual-designs.md).
 
@@ -40,3 +40,5 @@ The two new exact angular modes on a common meridian have regular polar tails. I
 [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md) excludes radial disks and nonseparating continuations under two tests on arbitrary asymmetric entrances, independent of the pole or backing. A separated filling needs an early focal point or a short geodesic perpendicular to the entrance at both ends.
 
 [R1678](results/R1678-a-thick-high-mode-sphere-and-a-macroscopic-four-frequency-motion.md) constructs one thick closed rotational mother with infinitely many actual angular bending fields of prescribed sparse growth and meridional parities. An unequal pair gives one finite movie with material displacement $.664$, $D_0<3.28$, full reach $.329$, noncongruent images and fixed volume. All three full-metric errors in that movie have only angular orders $4,m-2,m+2,2m$. Eliminating these remaining orders on one physical input is open. [Two finite low-mode designs and their complete budgets](notes/2026-12-10-r1678-two-inverse-modal-shoulders.md).
+
+[R1680](results/R1680-two-shared-meridian-controls-for-independent-phases.md) realizes an arbitrarily prescribed finite order of the full closed metric equations for independent, unequal modal phases. Two common meridian controls cancel the two real resonances for every phase before angular locking. The radial action identifies the first relative-phase coupling. [Full two-kernel nonlinear checks](notes/2026-12-10-r1680-two-global-kernels-and-the-finite-coupled-gram.md) used two independently matched thick meridians: at main amplitude $.05$ the quadratic correction lowered the largest tested Gram error to $.000740$–$.000752$, while at $.332$ it remained above $.28$.
