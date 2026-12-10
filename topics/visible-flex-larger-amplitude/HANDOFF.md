@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read64d11b330956eaff79fea549f175d317242f5353 at09:57:51 UTC, 48519874739. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 reada9e95f1bd79d144bc1bb269a4b69c65508e2d017 at10:00:57 UTC, 48520392992. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
 
-[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/938017b8a1cfa227f6a8bb4169d145da69331944/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all prior reads, budgets, scripts, recoveries and open obligations.
+[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/b0a03f86685b41b9ca8515d50898238cf7662531/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all prior reads, budgets, scripts, recoveries and open obligations.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -48,3 +48,7 @@ OSC actual local partial pull09:17:29.772655Z@5350cfbdee034aa7257d00188a5d875c46
 
 [Original six full GC branches and four fixed Cartesian refinements](notes/2026-12-10-full-static-polar-gc.md). Run48515724132 read 09:33:24/25/26Z@7708e39e798a055c00117d34067a2057d0f88e42; run48518182592 read 09:47:29/30Z@60ad84deb13c9477560dd8fe5c2c5ddef63d6552, all three unchanged. W=.32 fixed a=2.246234783972549: full polar Cartesian sampled Gram <=6.18e-12 finest, held GC 2.16e-12. W=.44 fixed a=2.246822231051377: 6.65e-6 -> 1.44e-11 Gram; held shape still 5.70e-8, sample gap/D=.0934. These are four distinct static metrics. Next measure whole-mark displacement, change physical profile and pay actual local symmetry breaking or same-g branch. Raw rotation alone is not enough.
 [Prior H](https://github.com/Rogerhu12/math-research-public/blob/64d11b330956eaff79fea549f175d317242f5353/topics/visible-flex-larger-amplitude/HANDOFF.md).
+
+## Flexible disk and closed reference follow-up
+
+[R1577](results/R1577-a-complete-finite-Hermite-disk-with-a-regular-flexible-pole.md) gives two exact finite, fixed-g isometry parameters on a compact Hermite disk through X=.75, with a genuine flexible pole and quantitative tube allocation. The boundary remains free. [Twelve physical transitions, two slope scales, 192 finite position audits](notes/2026-12-10-r1577-no-jump-polar-core-words.md) returned on native 48515896324. Separate mirrored-polar inputs 48516949005 completed 30 reference spheres, first two modes only; best sampled CD=4.8611. Second/third-order native 48519236034 completed 4 polarizations at 2 resolutions, large cubic residuals. Full finite closed movie remains open. Latest science pull 09:53:33Z@2c5b3c049057cee3090fc5caf52558e56c21e060, three rules unchanged.
