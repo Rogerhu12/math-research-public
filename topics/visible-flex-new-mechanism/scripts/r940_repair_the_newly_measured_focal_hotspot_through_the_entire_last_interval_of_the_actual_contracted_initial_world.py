@@ -38,6 +38,27 @@ def patch(X,center,tangent,normal,radius,split):
     D=np.c_[B*z,np.einsum('na,nia->ni',G,T),second]
     return D[:,:,None]*normal
 
+def apply_fields(x,t,y,weights,controls,start,end):
+    f=smooth((t-start)/(end-start))[0];delta=np.zeros_like(x)
+    if not controls or not f:return x
+    for c in controls:
+        delta+=f*c['alpha']*patch(x,np.asarray(c['point']),np.asarray(c['tangent']),np.asarray(c['normal']),c['radius'],c['split'])
+    v,dy,dyy=smooth((y-.32)/.22);H=raw(weights,delta);B=H*(1-v[:,None,None])
+    B[:,1]-=dy[:,None]*H[:,0]/.22;B[:,3]-=2*dy[:,None]*H[:,1]/.22+dyy[:,None]*H[:,0]/.22**2;B[:,4]-=dy[:,None]*H[:,2]/.22
+    return x+normalized(weights,B)
+
+def follow(M,controls,initial):
+    peak,t,y,u=initial
+    for step in (.006,.0015,.00035):
+        yy=np.unique(np.clip(np.r_[y+step*np.arange(-1,2),np.floor(y*512)/512,np.ceil(y*512)/512],0.,1-4e-7))
+        ys,us=np.meshgrid(yy,u+step*6*np.arange(-1,2));ys=ys.ravel();us=us.ravel()
+        group=M.sh.group(ys,us);weights=group.seg.P.Q.sites.w
+        for T in np.unique(np.clip(t+step*.25*np.arange(-1,2),M.sh.start,M.start)):
+            amp,q=M.phase(float(T));Y=M.P.position(group.field(float(T),amp,q),M.P.time(float(T))@M.old,14)
+            X=apply_fields(Y,T,ys,weights,controls,M.sh.start,M.start);k=abs(normal_curvature(X)[0])*M.r;j=int(k.argmax())
+            if k[j]>peak:peak,t,y,u=float(k[j]),float(T),float(ys[j]),float(us[j])
+    return [peak,t,y,u]
+
 class Window:
     def __init__(self,M,n,m,phase,seeds,times):
         self.M=M;self.B=Bank(M,n,m,phase,seeds);self.times=np.asarray(times);self.base=[]
@@ -46,20 +67,10 @@ class Window:
             self.base.append(M.P.position(Y,M.P.time(t)@M.old,14))
         self.anchor=M.sh.start
         self.weights=[np.concatenate([p.seg.P.Q.sites.w[k] for p in self.B.parts]) for k in range(4)]
-        self.cut=smooth((self.B.y-.32)/.22)
+
     def timeweight(self,t):return smooth((t-self.anchor)/(self.M.start-self.anchor))[0]
     def fields(self,controls):
-        out=[]
-        for x,t in zip(self.base,self.times):
-            f=self.timeweight(t);delta=np.zeros_like(x)
-            for c in controls:
-                if f:delta+=f*c['alpha']*patch(x,np.array(c['point']),np.array(c['tangent']),np.array(c['normal']),c['radius'],c['split'])
-            if controls and f:
-                v,dy,dyy=self.cut;H=raw(self.weights,delta);B=H*(1-v[:,None,None])
-                B[:,1]-=dy[:,None]*H[:,0]/.22;B[:,3]-=2*dy[:,None]*H[:,1]/.22+dyy[:,None]*H[:,0]/.22**2;B[:,4]-=dy[:,None]*H[:,2]/.22
-                delta=normalized(self.weights,B)
-            out.append(x+delta)
-        return out
+        return [apply_fields(x,t,self.B.y,self.weights,controls,self.anchor,self.M.start) for x,t in zip(self.base,self.times)]
     def measures(self,X,feet):
         records=[]
         for t,x in zip(self.times,X):
@@ -130,20 +141,24 @@ def main(root,aux,out):
                 if best is None or cost<best[0]:best=cost,cc,float(width),alpha
         step=dict(it=it,work=tests);info['history'].append(step)
         if best is not None:
-            rr=H.measures(H.fields(best[1]),True);g=totals(rr);step['held']=g
+            rr=H.measures(H.fields(best[1]),True);g=totals(rr)
+            hits=diverse([r['hot'] for r in rr],3)
+            tracked=[follow(M,best[1],hit) for hit in hits]
+            g['f']=max([g['f']]+[v[0] for v in tracked]);step['held']=g;step['tracked_physical_extrema']=tracked
             if g['g']<=peak+.001 and objective(g)<objective(current)-1e-9:
                 controls=best[1];current=g;step.update(accepted=[best[2],best[3]],controls=controls,rows=rr)
                 (out/'last-actual-local-world-control-on-the-contracted-sphere.json').write_text(json.dumps(dict(controls=controls,anchor=W.anchor,end=M.start)))
             else:
-                hits=diverse([r['hot'] for r in rr]+seeds,36)
+                hits=diverse(tracked+[r['hot'] for r in rr]+seeds,36)
                 W=Window(M,26,41,.32,hits+new_neighborhood(rr),np.linspace(M.sh.start,M.start,9))
                 H=Window(M,40,59,.737,hits+new_neighborhood(rr),np.linspace(M.sh.start,M.start,17))
         file.write_text(json.dumps(info));print('TRUE LAST-ARC HESSIAN WORLD CORRECTION',it,step.get('accepted'),step.get('held'),flush=True)
         if current['f']<.9982 or best is None:break
     B=Window(M,58,89,.859,seeds+new_neighborhood(H.measures(H.fields(controls),False)),np.linspace(M.sh.start,M.start,29))
     info['new_independent_all_time_rows']=B.measures(B.fields(controls),True)
-    info['new_all_gates']=all(r['f']<1 and r['ordinary']<1.000003 and r['opposite']>.999997 and r['support']>M.r and r['mirror']>=0 for r in info['new_independent_all_time_rows'])
-    file.write_text(json.dumps(info));print('INDEPENDENT 29 PHASE CURVATURE REPAIR',totals(info['new_independent_all_time_rows']),flush=True)
+    info['last_tracked_extrema']=[follow(M,controls,hit) for hit in diverse([r['hot'] for r in info['new_independent_all_time_rows']],6)]
+    info['new_all_gates']=all(hit[0]<1 for hit in info['last_tracked_extrema']) and all(r['f']<1 and r['ordinary']<1.000003 and r['opposite']>.999997 and r['support']>M.r and r['mirror']>=0 for r in info['new_independent_all_time_rows'])
+    file.write_text(json.dumps(info));print('INDEPENDENT 29 PHASE CURVATURE REPAIR',totals(info['new_independent_all_time_rows']),info['last_tracked_extrema'],flush=True)
 
 def new_neighborhood(rows):
     _,t,y,u=max((r['hot'] for r in rows),key=lambda r:r[0])

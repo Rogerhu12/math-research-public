@@ -93,3 +93,11 @@ $$
 This gives a continuous-time test for an explicitly fixed interpolation. The boundary values must belong to that same interpolation. Changing time meshes or the waist data constructs different fields and does not establish frozen-object refinement.
 
 An independent variable-coefficient check used the flat chart $(s,u)$ and $H=2+0.04\sin u+0.11s\cos(2u)+0.025s^2\sin u$, with identity initial frames and their full nonzero initial angular connection mismatch. At $s=0.63$ and 19 distinct angles, the signed-integral angular tangent was compared with centered differences of the actual transported position at $u\pm1.4\times10^{-5}$. For 64, 128, 256 and 512 midpoint radial steps the largest differences were respectively $5.591\times10^{-7}$, $1.398\times10^{-7}$, $3.495\times10^{-8}$ and $8.727\times10^{-9}$. This is an independent two-dimensional consistency check, not a bound on the fifth-sphere cap.
+
+### A finite integral correction uses the same material metric
+
+For the fixed initial $H_0=|F_0|^2/2$, the closed weak formula eliminates both its area term and the cylindrical contribution exactly. The total scalar residual at a candidate $H$ is
+$$
+\int K_g\left[-2(H-H_0)+\tfrac32\bigl(|\nabla H|^2-|\nabla H_0|^2\bigr)\right]dA_g.
+$$
+For a waist-clamped spatial direction $\phi$, this signed integral at $H+a\phi$ is a quadratic with linear coefficient $\int K_g[-2\phi+3\langle\nabla H,\nabla\phi\rangle]dA_g$ and quadratic coefficient $\tfrac32\int K_g|\nabla\phi|^2dA_g$. On a region of strictly positive or negative curvature its quadratic coefficient takes that sign for every nonzero compact trial gradient. The driver computes roots for the actual disk fields, tests small roots in the complete pointwise support and two principal curvature constraints, and reconstructs retained candidates as actual positions. Numerical quadrature of this identity is recorded separately from the capwise strong residual and from every physical Gram entry.

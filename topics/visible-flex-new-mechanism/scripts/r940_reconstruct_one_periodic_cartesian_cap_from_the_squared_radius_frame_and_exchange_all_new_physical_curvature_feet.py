@@ -156,6 +156,35 @@ def track(W,P,a,y,u):
         if f[j]>best:best,y,u=float(f[j]),float(ys[j]),float(us[j])
     return [best,y,u]
 
+def cancel_whole_scalar_moment(W,c,held):
+    # Subtract the initial exact identity. The fixed material area and complete cylinder cancel identically.
+    q,w=np.polynomial.legendre.leggauss(32);v=(1+q)/2;nt=69
+    y,u=np.meshgrid(1-v*v,2*np.pi*(np.arange(nt)+.298)/nt,indexing='ij')
+    A,X,wr,loads=W.pack(y.ravel(),u.ravel());M=Metric(A)
+    area=np.repeat(2*v*w*2*np.pi/nt,nt)*wr[0]*wr[1]*np.linalg.norm(np.cross(A[:,1],A[:,2]),axis=1)
+    H0,v0,_,_,_=M.price(A,None,None);H,dh,D,p,rr=M.price(X,loads,c)
+    h,d,S=M.intrinsic(loads);mu=area*M.K
+    debt=float(mu@(-2*(H-H0)+1.5*((dh*dh).sum(axis=1)-(v0*v0).sum(axis=1))))
+    linear=mu@(-2*h+3*np.einsum('na,nak->nk',dh,d));quad=1.5*mu@(d*d).sum(axis=1)
+    scale=np.max(np.linalg.norm(S,axis=(1,2)),axis=0)+np.max(np.linalg.norm(d,axis=1),axis=0)
+    options=[]
+    for j,(a,b) in enumerate(zip(quad,linear)):
+        if abs(a)<1e-15:
+            roots=[] if abs(b)<1e-15 else [-debt/b]
+        else:
+            disc=b*b-4*a*debt
+            if disc<0:continue
+            qq=-.5*(b+np.copysign(np.sqrt(disc),b));roots=[qq/a]
+            if qq:roots.append(debt/qq)
+        for z in roots:
+            if np.isfinite(z):options.append((abs(z)*scale[j],int(j),float(z)))
+    cand=[];meta=[]
+    for _,j,z in sorted(options)[:6]:
+        cc=c.copy();cc[j]+=z;summary=held.summary(cc)
+        meta.append(dict(column=j,coefficient=z,weak_moment=debt+linear[j]*z+quad[j]*z*z,independent=summary))
+        if summary[2]>R*R and summary[1]<1.03:cand.append(cc)
+    return cand,dict(initial_subtracted_weak_moment=debt,strong_quadrature=float(area@rr),alternatives=meta)
+
 def marked_cap_paths(W):
     from r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie import rim
     marks=np.exp(.5j*np.pi*np.arange(4));old,final,*_=rim(W.M.S.p,np.angle(marks)%(2*np.pi),1.)
@@ -239,8 +268,12 @@ def main(root,aux,out):
             hist.append([i,l,W.summary(c),H.summary(c)]);print('FINITE GAUSS STEP ON ONE REAL MATERIAL SPHERE',hist[-1],flush=True)
         else:trust*=.55
         if trust<8e-6:break
-    B=Table(M,47,73,.439);order=sorted(range(1,len(seq)),key=lambda i:B.summary(seq[i])[0])[:2];ids=[0]+order
-    n,u,rows,bridge=frame_field(M,100,59,[seq[i] for i in ids]);save=dict(q=M.q,tests=tests,midpoint_bridge_interior_only=bridge,scalar=hist,held=[[i,B.summary(seq[i])] for i in ids],world=[])
+    B=Table(M,47,73,.439)
+    ranked=sorted(range(len(seq)),key=lambda i:B.summary(seq[i])[0]);extra,moment=cancel_whole_scalar_moment(M,seq[ranked[0]],B)
+    moment['parent_index']=int(ranked[0]);seq.extend(extra)
+    np.savez_compressed(out/'actual-scalar-cap-fields.npz',coeff=np.stack(seq),q=M.q,initial_source='114')
+    order=sorted(range(1,len(seq)),key=lambda i:B.summary(seq[i])[0])[:2];ids=[0]+order
+    n,u,rows,bridge=frame_field(M,100,59,[seq[i] for i in ids]);save=dict(q=M.q,tests=tests,midpoint_bridge_interior_only=bridge,scalar=hist,integral_scalar_candidates=moment,held=[[i,B.summary(seq[i])] for i in ids],world=[])
     file=out/'squared-radius-fixed-metric-and-whole-cartesian-frame-reconstruction.json';file.write_text(json.dumps(save))
     saved_paths=list(aux.rglob('a-prior-intrinsic-test-of-all-four-fifth-sphere-terminal-marks.json'))
     if len(saved_paths)!=1:raise ValueError('the actual initial marked-distance receipt must be inherited')
