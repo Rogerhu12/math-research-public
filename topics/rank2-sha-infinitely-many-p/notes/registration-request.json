@@ -3,75 +3,47 @@
   "supplements": [
     {
       "number": 1605,
-      "source": "notes/2026-12-10-the-seventh-angular-differential-and-the-primitive-seventh-power-heegner-point-of-the-original-curve.md",
+      "source": "notes/2026-12-10-the-shifted-archimedean-mean-of-the-actual-heegner-differentials-in-every-fixed-progression.md",
       "result": "results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md",
-      "title": "The primitive seventh-power point",
-      "summary": "共同第七角的两个高权中心都非零，原七次投影点在所有大惯性素数局部本原。"
-    },
-    {
-      "number": 1605,
-      "source": "notes/2026-12-10-the-thirteenth-angular-differential-of-the-original-heegner-map-and-the-two-smallest-rotation-types.md",
-      "result": "results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md",
-      "title": "The thirteenth angle and the surviving rotation types",
-      "summary": "全旧标原微分的两个最小非零旋转阶为七与十三。"
-    },
-    {
-      "number": 1606,
-      "source": "notes/2026-12-10-the-real-structure-on-the-two-heegner-differentials-and-their-single-place-katz-comparison.md",
-      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
-      "title": "Real old vectors and the single-place comparison",
-      "summary": "固定真实结构给两原水平微分与两行Hermite导数的逐权交叉平方。"
-    },
-    {
-      "number": 1606,
-      "source": "notes/2026-12-10-the-serre-tate-hecke-depletion-and-the-integral-mellin-square-of-the-original-ordinary-katz-branch.md",
-      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
-      "title": "The full ordinary Hecke depletion and the integral Mellin square",
-      "summary": "普通Serre–Tate微分的去Euler测度平方比与原Katz比分歧仅为常单位和一次群元平移。"
-    },
-    {
-      "number": 1606,
-      "source": "notes/2026-12-10-one-primitive-hermite-ratio-at-the-first-weight-above-either-study-prime-and-the-complete-ordinary-horizontal-row.md",
-      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
-      "title": "The first Hermite ratio in either reduction type",
-      "summary": "两型首个Hermite比赋值减一等于目标水平系数赋值；比值赋值为一充分给原主部零。"
+      "title": "Joint shifted angular means and true minors",
+      "summary": "固定相容步长上原水平角有平移平方平均及全固定尺寸行列式均值。"
     },
     {
       "number": 1607,
-      "source": "notes/2026-12-10-the-actual-cauchy-singularities-and-their-distance-from-the-algebraic-division-logarithms.md",
+      "source": "notes/2026-12-10-three-fixed-unit-translates-and-the-exact-tame-depth-of-the-native-middle-annulus-trace.md",
       "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
-      "title": "The actual Cauchy singularities",
-      "summary": "Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代数对数极点的距离由真实同源给出。"
+      "title": "Three fixed translates and exact tame depth",
+      "summary": "同一中环在三个固定单位平移上的最小赋值精确测出截断到半圈长度的真实一导赋值。"
     },
     {
       "number": 1607,
-      "source": "notes/2026-12-10-the-exterior-euler-formula-and-the-radial-sequences-of-one-fixed-theta-germ.md",
+      "source": "notes/2026-12-10-a-fixed-kloosterman-sum-and-the-exact-phase-of-the-marked-ordinary-tangent.md",
       "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
-      "title": "One fixed theta germ and its exterior Euler formula",
-      "summary": "同一有理未除阶乘的形式芽给真实外域差，固定非零参数的径向收敛测出原一导消失。"
+      "title": "The full phase in fixed Kloosterman sums",
+      "summary": "固定Kloosterman和的根单位相位给原普通一导，奇频与二幂筛给任意精度。"
     },
     {
-      "number": 1607,
-      "source": "notes/2026-12-10-the-middle-annulus-trace-of-the-native-tangent-in-unramified-tame-samples.md",
-      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
-      "title": "The middle annulus and unramified samples",
-      "summary": "同支中环常数项返回原一导，未分歧驯取样随阶给增长的精度。"
+      "number": 1608,
+      "source": "notes/2026-12-10-one-horizontal-residue-in-an-algebraic-parameter-for-all-primes-on-the-original-heegner-curve.md",
+      "result": "results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md",
+      "title": "The same fixed residue in one algebraic coordinate for every prime",
+      "summary": "原固定代数坐标上第p−1项同时检测两型水平单位；保留原两水平周期分母。"
+    },
+    {
+      "number": 1608,
+      "source": "notes/2026-12-10-the-full-cartier-test-on-one-fixed-hyperelliptic-curve-for-the-two-original-heegner-reductions.md",
+      "result": "results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md",
+      "title": "The full Cartier test on a fixed hyperelliptic curve",
+      "summary": "全部原残值等价于固定超椭圆曲线的真实全Cartier像非零；输入微分仍随素数改变。"
     }
   ],
   "entries": [
     {
-      "number": 1608,
-      "source": "notes/2026-12-10-the-full-inert-and-split-conductor-one-field-in-one-elliptic-coordinate-and-its-integral-index.md",
-      "result": "results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md",
-      "title": "One elliptic coordinate for the full conductor-one field",
-      "summary": "所有充分大素数适用同一原点判据；一个真实目标椭圆坐标生成全首层，整数环统一至多损失七位。"
-    },
-    {
-      "number": 1609,
-      "source": "notes/2026-12-10-the-ordinary-height-rank-counts-the-simple-growing-pairs-in-the-full-higher-weight-groups.md",
-      "result": "results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md",
-      "title": "Simple Smith pairs and the ordinary anticyclotomic height rank",
-      "summary": "普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。"
+      "number": 1610,
+      "source": "notes/2026-12-10-the-seventh-root-period-the-exact-universal-denominator-and-all-its-leading-blocks-at-every-large-prime.md",
+      "result": "results/R1610-the-seventh-root-period-and-every-leading-denominator-block.md",
+      "title": "The seventh-root period and every leading denominator block",
+      "summary": "以原椭圆对数七次根作参数，同一固定周期比组合的全公分母和每块首精度均已精确确定；指定末位仍须证明。"
     }
   ]
 }
