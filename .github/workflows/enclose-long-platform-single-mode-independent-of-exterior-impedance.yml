@@ -1,10 +1,11 @@
-name: Build stronger finite saddles and true common-length elliptic cap meridians
+name: Fill the complete elliptic polar caps from two true equal physical lengths and the entire rim second jet
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-stronger-finite-saddles-short-positive-exits-and-true-body-meridian-lengths.json
+      - topics/visible-flex-new-mechanism/computations/20261210-complete-reflected-strong-elliptic-waists-from-common-length-actual-axis-curves.json
 permissions:
   contents: read
+  actions: read
 jobs:
   develop:
     runs-on: ubuntu-latest
@@ -13,18 +14,22 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_build_a_stronger_finite_saddle_and_two_whole_common_length_convex_elliptic_meridians.py
-            /topics/visible-flex-new-mechanism/scripts/r940_close_the_two_actual_elliptic_exit_meridians_at_one_pole_height_and_one_intrinsic_length.py
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_noninfinitesimal_analytic_elliptic_waists_to_a_herglotz_admissible_positive_exit.py
-            /topics/visible-flex-new-mechanism/computations/20261210-stronger-finite-saddles-short-positive-exits-and-true-body-meridian-lengths.json
+            /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
+            /topics/visible-flex-new-mechanism/computations/20261210-complete-reflected-strong-elliptic-waists-from-common-length-actual-axis-curves.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48491378466
+          name: stronger-elliptic-saddles-and-common-length-physical-axis-curves
+          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_build_a_stronger_finite_saddle_and_two_whole_common_length_convex_elliptic_meridians.py topics/visible-flex-new-mechanism/computations/20261210-stronger-finite-saddles-short-positive-exits-and-true-body-meridian-lengths.json report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py topics/visible-flex-new-mechanism/computations/20261210-complete-reflected-strong-elliptic-waists-from-common-length-actual-axis-curves.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: stronger-elliptic-saddles-and-common-length-physical-axis-curves
+          name: complete-elliptic-caps-with-equal-meridian-lengths-and-matched-rims
           path: report/
