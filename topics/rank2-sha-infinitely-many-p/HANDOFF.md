@@ -35,3 +35,11 @@
 固定11偶球上的ordered雙旗Ramanujan估计配真正维二下界筛，用norm成本Y^16的共同rotation池同时消每个原项全部split ℓ≤Y估值，保12标、180旧字母和全部研究p^{2h}右核。新点同原切向但可在11离开integral shell；余外素Y<ℓ≤121N²Y^16，全部height成本显式计入，未冒称原Ω相等或有限全局支撑。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
 
 实际同步：2026-12-10 06:53:05 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **02ca914f1b2c755ad5d016e0dac9617adf430abf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## root继续审计与同步
+
+215号登记 run 48490906967/job 148961264993 的完整日志已由root逐字读取：五条原稿均登记成功；06:52:54并发推送被拒后立即pull --rebase并在06:53:02成功，所有实际pull均有README检查与回执。固定层AFE新源与双ordinary K2源、计算脚本及run 48490866652/job 148961137095全日志均已读；原始论文AH/BHKO/Jia/Kings对应命题已核对。当前继续攻原augmentation与全局J_m系数，主目标未完成。
+
+实际同步：2026-12-10 07:01:11 UTC，root在原生部分克隆 /tmp/rank2-sha-root-0704 执行 git pull --rebase origin main，已读 **5284fd0e1ab2ce1837a0afd1ec8bfc4937e15718**；根 README（b9484a599d60e395cafa7258690df32bca330fc2）与本课题 README（b886e004cde6a04de19351954aca986d939db3bb）相对已读版本 diff 均为空。
+
+实际同步：2026-12-10 07:03:46 UTC，root在原生部分克隆 /tmp/rank2-sha-root-0704 执行 git pull --rebase origin main，已读 **9e59a43f2918fa414e07b99f1c61e69ba32b704d**；根 README（b9484a599d60e395cafa7258690df32bca330fc2）与本课题 README（b886e004cde6a04de19351954aca986d939db3bb）相对已读版本 diff 均为空。

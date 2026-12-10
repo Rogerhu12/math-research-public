@@ -1,47 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "5383a5f5b9aff949209fd4559a18cad8895ea317",
+  "reviewed_commit": "9e59a43f2918fa414e07b99f1c61e69ba32b704d",
   "supplements": [
     {
       "number": 1578,
-      "source": "notes/2026-12-10-the-active-children-of-the-physical-hankel-measure-from-one-integrally-corrected-theta-layer.md",
-      "source_blob": "36bd23ec7c087a0e6084e35165e2389d17eb375a",
+      "source": "notes/2026-12-10-a-fixed-positive-sign-anticyclotomic-layer-as-the-study-prime-varies.md",
+      "source_blob": "0b27084c7750b3220d6b8074e534a104be56d6e0",
       "result": "results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md",
-      "title": "The true active children from one integrally corrected theta layer",
-      "summary": "在原双jet商O[X]/(X^{p^n}−1)^2中，(κ_n,λ_n)在真参考unit与反演下不变，完整质量/一阶矩给首次h及2p^(h−1)≤λ_h。λ_h的低p进数码γ_i强迫至少∏(γ_i+1)个真实active父盘，并有逐prefix下界。原signed theta整除完整Pollack多项式后，单层H≥⌊(n+1)/2⌋+κ_n+1即精确恢复这两个指标，不把raw单系数unit冒充ratio质量。"
-    },
-    {
-      "number": 1577,
-      "source": "notes/2026-12-10-a-distribution-of-elliptic-cup-products-with-the-original-marked-prime-unit-as-its-total-trace.md",
-      "source_blob": "f4307fdb4026bcaba5a12ce41af6c6cf4aabe221",
-      "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
-      "title": "A cup-product distribution whose total trace is the original marked unit",
-      "summary": "惯性辅助层的负p-unit整格由唯一divisor w−cw生成，范数严格保原v0；opposite单位时同层η_L给原H²(BarT)上的分布，全部fiber和精确返回v0∪η。实际648旧标的Eisenstein一次矩分箱给Cor z_L=∏(1+r^-1)z_K、P群环unit及PY#=−Q，补齐第二系数两地方的整regulator行；augmentation非零仍未证。"
-    },
-    {
-      "number": 1577,
-      "source": "notes/2026-12-10-split-admissible-primes-for-the-auxiliary-elliptic-cup-and-its-finite-to-singular-comparison.md",
-      "source_blob": "255ade7318ad50b38f4b8ac7d1231eaa8c6b1c3e",
-      "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
-      "title": "Split admissible primes and the actual finite-to-singular cup",
-      "summary": "全部辅助素可改为E[p^a]真分裂、所有原有限Selmer类及η当地为零，同时保p-unit原primitive singular项和完整compact对偶分离。实际有限—奇异杯积残数是u·indℓ(v0)η(Fℓ)=0；非零分离来自全局二阶中央cochain，未把H²杯积当作原H¹ Kolyvagin类或推出Sha上界。"
-    },
-    {
-      "number": 1576,
-      "source": "notes/2026-12-10-a-logarithmic-saving-in-the-total-height-of-the-original-integral-conic-product.md",
-      "source_blob": "1e06dc2b59269fa1c479d768f2b29eb8baf515e4",
-      "result": "results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md",
-      "title": "A logarithmic saving in the total height of the unmodified original product",
-      "summary": "原中央toric functional为零在两个真实old坐标各自删除χ=χ^c角色；完整signed split-divisor和的有限角色majorant两槽均值指数≤2/3。Henriot判别式一致上界且研究p的primitive项精确为零，给原未改Ω_N的全部地方总height≪|V_N|(log 2N)^(1/3)。保全部外素，仍有N²量级未压过坏研究位整除。"
-    },
-    {
-      "number": 1576,
-      "source": "notes/2026-12-10-sieving-all-small-split-denominators-from-simultaneous-marked-conic-tangents.md",
-      "source_blob": "b3f16ba4e0e267bebf0893c88a289eef8a22c012",
-      "result": "results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md",
-      "title": "All small split denominators removed while retaining simultaneous marked tangents",
-      "summary": "固定11偶球上的ordered雙旗Ramanujan估计配真正维二下界筛，用norm成本Y^16的共同rotation池同时消每个原项全部split ℓ≤Y估值，保12标、180旧字母和全部研究p^{2h}右核。新点同原切向但可在11离开integral shell；余外素Y<ℓ≤121N²Y^16，全部height成本显式计入，未冒称原Ω相等或有限全局支撑。"
+      "title": "A fixed positive-sign anticyclotomic layer for all sufficiently large study primes",
+      "summary": "两种rough阈值和截断Euler mollifier在真实primitive平均中给一个绝对固定正号层n，全部充分大研究p的原CM中央值在全部order p^n角色处非零。ordinary原插值的meromorphic [p]函数方程、惯性完整Rubin比较将其传回真实Hankel ratio，故h(p)≤n；惯性唯一p位全局height另给固定深度κ_n=O_n(1)和绝对固定raw读取层。尚未控制active父盘比例或augmentation一阶导数。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1579,
+      "source": "notes/2026-12-10-both-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-its-brauer-pairing-at-thirty-one.md",
+      "source_blob": "4b69e91aa35b90dbba5decd804a6c057620c7f33",
+      "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
+      "title": "Both ordinary localizations of the fixed elliptic K2 class at 31",
+      "summary": "同一648旧标固定Ξ在31的第二ordinary regulator经connected-kernel真范数下降及W₂Fermat digit全19440项计算为unit；第一处已unit。全部惯性辅助p群层的两行P、Q皆群环unit，实际cup反Brauer行整满并split Kummer localization。底层同系数z_K∪η_K=−Q_K[v0]∪ν_a在每一p^a深本原；仍须控制不同的原BarT系数，未推出通常Sha上界。"
+    }
+  ]
 }
