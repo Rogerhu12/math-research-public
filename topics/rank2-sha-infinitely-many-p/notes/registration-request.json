@@ -3,11 +3,11 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1705,
-      "source": "notes/2026-12-10-a-primitive-pfaffian-divides-the-first-actual-split-moment-and-bounds-the-original-residual-dimension.md",
-      "result": "results/R1705-a-primitive-pfaffian-divides-the-first-actual-split-moment.md",
-      "title": "A primitive Pfaffian divides the first actual split moment",
-      "summary": "真实分裂首项有原始 Pfaffian 因子，最小阶为原 p 挠维数加非负偶数。此界在 q−1 的无穷多大素因子上成立。"
+      "number": 1706,
+      "source": "notes/2026-12-10-the-excess-degree-of-the-split-pfaffian-is-the-exact-terminal-inert-order-in-every-minimal-split-field.md",
+      "result": "results/R1706-the-split-excess-is-the-exact-terminal-inert-order.md",
+      "title": "The split excess is the exact terminal inert order",
+      "summary": "每个最小分裂域里，Pfaffian 的额外次数是任意一维末端惯性组的精确整除阶，等于零恰当普通共同阶等于零。"
     }
   ]
 }
