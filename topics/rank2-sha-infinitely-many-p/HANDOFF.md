@@ -37,3 +37,9 @@
 R1572 源稿与正式结果已同步澄清 Hsieh 记号：`c_l(gh)=max(c_l(g),c_l(h))=2`；张量惯性不变元计算确认 IIa 的 Euler 因子，实际旧测试 `(10,81,1)` 及结论保持。更正源稿提交 `911fce9fd16ffbbac3abc489c6a8f166e3cea5ab`，正式结果同步提交 `6513b2d063370c59b7bcc33577a9c89925fdedef`。
 
 2026-12-10 04:23:40 UTC 的终端恢复探测实际失败（exec-server transport disconnected）；此探测不计为 git pull。按已读根规矩继续保存和登记小文本完整证明，并通过仍可用的 Actions 实际部分克隆、拉取、逐条推送。下一批包含真实常系数 Beilinson–Kato 导数、逐 Fourier 核同一性、固定 stride/整窗 Smith 因子，以及固定圆锥的原生最优嵌入与标记除子。主目标继续未完成。
+
+### R1572补证：The transverse diagonal class on the fixed coefficient-144 Beilinson–Kato line
+
+异号refinement在X=0整盘有真正恒定V144表示；每个global Taylor系数都落非零zBK,144的一维reversed线。其一阶系数恰原ordinary Hamilton导数乘非零regulator因子，固定生成元本身仍不强制该系数非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
+
+实际同步：2026-12-10 04:25:34 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ae736519475439cffe9662ba4dad286c756780c9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
