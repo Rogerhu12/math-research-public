@@ -187,3 +187,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.462.** [Every finite depth of the joint order deficit on the old-place splitting family](results/R57-462.md). Kummer 像和交换子可同时提升到指定深度，取等差额的分布由独立对称二阶矩阵行列式给出。
 
 - **R57.463.** [The correction at the fixed places is a rational linear map](results/R57-463.md). 利用复合模数的混合系数消去公共单位，证明局部修正矩阵对称且定义在原剩余环上。所有旧素数的影响仅通过其离散对数线性进入。
+
+- **R57.464.** [The joint unconditional order law for inert auxiliary primes](results/R57-464.md). 对任意固定有限组研究素数，给出两乘积之阶各次幂整除的联合自然密度；同素数处共用 q−1 赋值。

@@ -48,6 +48,10 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 [全证](results/R57-463.md)。利用复合模数的混合系数消去公共单位，证明局部修正矩阵对称且定义在原剩余环上。所有旧素数的影响仅通过其离散对数线性进入。
 
+## R464 — 去掉旧素数限制的完整联合阶分布
+
+[全证](results/R57-464.md)。对任意固定有限组研究素数，给出两乘积之阶各次幂整除的联合自然密度；同素数处共用 q−1 赋值。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -56,6 +60,6 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：在全部辅助惰素数上给出两曲线联合阶分布。
+下一步：让 q−1 的赋值随区间增大，计算截断均值的实际增长。
 
-最近读点：2468412005cccc5b0944a61db3d2b4254c88f411
+最近读点：5fba38e7bdea9acfd930805c2ea3ce1b4145e643
