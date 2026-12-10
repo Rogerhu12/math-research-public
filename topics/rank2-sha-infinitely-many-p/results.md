@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1731（The relative norm primary group in the closed pencil is annihilated by every line norm）**。额外次数为零的双循环域中，相对范数簇整个通常主部被每个方向的范数杀掉。[完整证明](results/R1731-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md)。
+
 - **R1730（A rational normal curve of actual split Kummer directions in one bicyclic field）**。构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。[完整证明](results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md)。
 
 - **R1729（A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension）**。给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。[完整证明](results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md)。
