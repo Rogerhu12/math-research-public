@@ -105,3 +105,25 @@ requires the separate literal closed Cartesian Gram gate of 1e-6 and
 physical Gauss gate .003. Beta remains a construction variable.
 This is a new arithmetic and nonlinear-control experiment; its result
 will be recorded only after the native computation returns.
+
+## Actual mode-block return: accurate blocks do not resolve the full coupling
+
+Run **48460565621/J148859579228**, trigger
+35568223b94db9fd67d6056fb9bd14199807b45d, returned in **756.71228153 s**.
+All 21 blocks inverted at 192 bits with zero regularization; their actual
+113-bit two-sided inverse residuals were at most **4.027e-22**.
+Nevertheless the complete Krylov linear residual was **.454402**, and
+the sole accepted trial fraction was **1/262144**. A second newly
+formed linear system still gave .454421; no further trial lowered the
+combined retained-plus-independent-all-mode merit.
+
+The failed enriched member **ad9cbd4e35ba9cf63a2ef15c7a32dfee77f1ac0683338b109b494fd2c8955985**
+has defining peak .000738026815, independent all-mode peak .000739789355,
+physical Gauss defect .00129653469 and closed Gram error 7.71613235e-7.
+It is not a closed new-space corrector and does not replace cde301dd.
+Artifact **16362160564** (1,575,088 B), ZIP
+**8dc8b865a4dbf6c4011aea11ffadb60a893941ee8fd061e98e6deb12cfbabdfa**,
+contains the exact trial and all 120-step complete Krylov records per solve.
+This resolves the proposed diagonal-block arithmetic experiment. Subsequent
+work changes the coupled correction space or the full linear preconditioner;
+it does not repeat these two systems or the older fourteen failed steps.
