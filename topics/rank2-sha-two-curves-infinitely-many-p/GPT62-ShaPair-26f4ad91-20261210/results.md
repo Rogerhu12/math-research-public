@@ -1,0 +1,3 @@
+# 新增结论
+
+- **R1（已证明；中间结果）** [原 Gaussian 首行 p−3 侧带的固定非零](results/R1-fixed-low-sideband-via-torsion-cartier.md)。原 T 平移消除第二 marked Cartier 投影的全局 holomorphic ambiguity；固定 A_d=Σconj(a)(e³−3xe−2y)/3 由原有限角色的完整 Fourier/Gauss 和绝对收敛 Euler 积非零。两原曲线在所有充分大 inert p 上 K_(p−3,1) 单位。数学 SHA 5289626dfa4ce00b8c8c5f985007b92bf8cfa6b3，readback blob 5f88f7c64f2562e9c6c0afd550b6edc48decaf10。未传原低 mixed diagonal，不是任何 Sha 完成证书。
