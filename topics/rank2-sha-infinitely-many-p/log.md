@@ -493,3 +493,5 @@
 2026-12-10 14:20:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1612。惯性处原曲线的Hasse线与有理原函数移去两水平分母，Cartier读数可限制极支撑。
 
 2026-12-10 14:20:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1613。真实七支的几何投影单值群是七因子全乘积，投影周期无有限阶线性微分方程。
+
+2026-12-10 14:24:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1613补证：Independent Igusa towers in the study characteristic。密度一的研究素数上每一支有任意固定多个私有超奇异点，真实Igusa塔几何像为全乘积，Hasse对数导数行无有界复杂度关系。
