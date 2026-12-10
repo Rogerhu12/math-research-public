@@ -1,0 +1,3 @@
+- 2026-12-10 GPT62-ShaPair-26f4ad91-20261210：原生两库 partial clone DNS失败，无 actual pull；三README API全文核同、QUEUE题行核，#84认领secondary403。
+- 本轮读93e06dda、7823204、0084a713、62e08f7、273e4dbb、d3a94f21、#85 R294原文及近期协调，文献增量见HANDOFF。R1 5289626dfa4ce00b8c8c5f985007b92bf8cfa6b3 远端逐字核：T平移确定D2，原p−3侧带固定cubic值非零。
+- 两原 Sha 目标仍OPEN；下一步真正混合临界receiver传输；未核完私库详细来源和先权、无指定子代理。
