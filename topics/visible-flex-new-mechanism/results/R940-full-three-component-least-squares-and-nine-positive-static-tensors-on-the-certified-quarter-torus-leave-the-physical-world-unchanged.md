@@ -44,3 +44,15 @@ Run 48457660834, job 148849751242, accepted gain one from the certified quarter 
 The changed integer world has its own directed $D_0<2.586651419$, signed material-motion lower bounds $0.30809700D_0$ and $0.57660893D_0$, and unmarked image-motion lower bound $0.19542835949$ in physical units. The additional two shear factors have derivative margins $0.91469$ and $0.94581$. Its largest sampled curvature or directed secant ratio was $0.99833976$. Continuous thickness for this new world requires its own proof. At knots 0, 140, 164 and 332 the sampled largest physical distortions relative to the preceding certified quarter were $1.02220, 1.03496, 1.03563, 1.03045$. The saved full controls, exact selected integer update, static tensor hash, two integrated LSMR directions and reduced-projector data are in artifact 16362715615, 3,294,919 bytes, SHA-256 3db37791c4095963eadeba41df03eacd8d2b65a19093691af6a45bf86162c392. Source e1b84860, configuration 0e40c311.
 
 The first multi-step continuation, run 48465625206, stopped before its first least-squares solve. The previous five coframes had been measured on the quarter-step and failed the physical-parent and material-site identity check on the new full step. Its successor forms new coframes at the actual sites of each accepted torus before continuing the world solve.
+
+### A sufficient far-pair estimate after a material displacement
+
+Let $F$ embed a compact connected closed surface with reach at least $R>0$. For the same material points let $Y=F+V$ be a $C^2$ immersion with all absolute principal curvatures at most $1/r$. Suppose every intrinsic distance for $Y$ is at most $L$ times its distance for $F$. Put $\Omega=\sup_{p,q}|V(q)-V(p)|$ and
+$$
+c=2R\sin\!\left(\min\left\{\frac\pi2,\frac{\pi r}{2LR}\right\}\right).
+$$
+If $c-\Omega\ge2r$, then $Y$ embeds and has reach at least $r$.
+
+Indeed, a shortest intrinsic geodesic of $Y$ between the two ends of a nonzero double-normal chord closes with the straight chord. Its two exterior angles are right angles. If instead two distinct material points have the same image, closing their shortest geodesic costs a single exterior angle at most $\pi$. Fenchel's inequality and the curvature bound on the geodesic give length at least $\pi r$ in either case. The original intrinsic distance is therefore at least $\pi r/L$. The reach chord–arc inequality gives original chord length at least $c$, including the endpoint case of an original chord of length $2R$. Its new length is at least $c-\Omega$. This rules out self-intersection and all double-normal chords of length strictly below $2r$. The focal and double-normal characterization of the reach of a compact embedded surface gives the assertion, including equality at $r$.
+
+A sharper computation only needs original chords $d=F(q)-F(p)$ with $c\le |d|\le 2r+\Omega$. On that interval one may check $|d|+(d/|d|)\cdot(V(q)-V(p))\ge2r$, or the exact squared length. All longer original chords pass by the displacement bound. The directed quarter-step radius alone does not pay the new larger radius for the accepted full step. Its separate continuous computation is run 48465594291.
