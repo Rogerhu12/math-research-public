@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1610（The seventh-root period and every leading denominator block）**。以原椭圆对数七次根作参数，同一固定周期比组合的全公分母和每块首精度均已精确确定；指定末位仍须证明。[完整证明](results/R1610-the-seventh-root-period-and-every-leading-denominator-block.md)。
+
 - **R1609（Simple Smith pairs and the ordinary anticyclotomic height rank）**。普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。[完整证明](results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md)。
 
 - **R1608（One elliptic coordinate for the full conductor-one field）**。所有充分大素数适用同一原点判据；一个真实目标椭圆坐标生成全首层，整数环统一至多损失七位。[完整证明](results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md)。
