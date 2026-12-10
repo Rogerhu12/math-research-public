@@ -15,3 +15,13 @@
 本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：first_exit_all_ordinary_mirror_units
+
+**R2119-the-exact-own-prime-depth-from-all-ordinary-mirror-units-at-the-first-global-exit**（已证明）：[完整证明](results/R2119-the-exact-own-prime-depth-from-all-ordinary-mirror-units-at-the-first-global-exit.md)。原整J、全部三/四/六型、自身深度任意时，真实Siegel镜像普通单位格非零且恰 S_V=p^α U_V，精确 α+d_V(L)=ν−1；首个全局退出h=1时α=0，故ν=1+d_V(L)。d_V用同一实际L的全部普通单位在全部p位的局部可除性定义。ν>1的首退出于是给L(μ_{p^{ν−1}})的普通且p全裂(Z/p^{ν−1})²商，原Cl(F)[p]的W部非零。
+
+完整证明交比与Siegel值的12p恒等及标签傅里叶块精确含一次p，去除全局与induced局部μp扭元后两整格相同。Kubert1978第321页(1.1)已读原扫描；R1735原p²变换逐项沿用并推广全部p位。真本位ν=1参照保留相同惯性表与标记；Gauss尾项、角度取整及非p倍首级给所有ν的精确局部深度。高阶Kummer独立性和普通类群下降另付；全变化L的d_V未有统一上界。
+
+本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
