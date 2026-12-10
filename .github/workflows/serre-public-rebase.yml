@@ -1,0 +1,40 @@
+name: Serre public rebase and rule diff
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-public-rebase.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-public-rebase
+  cancel-in-progress: false
+jobs:
+  pull-and-read-rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sparse public clone and actual rebase pull
+        shell: bash
+        env:
+          RESEARCH_PUBLIC_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          research_auth="$(printf 'x-access-token:%s' "$RESEARCH_PUBLIC_TOKEN" | base64 -w0)"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" clone --filter=blob:none --sparse --no-checkout --depth=1 https://github.com/Rogerhu12/math-research-public.git serre-public
+          git -C serre-public sparse-checkout set --no-cone /README.md /topics/serre-uniformity/README.md
+          git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" checkout main
+          git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" pull --rebase origin main
+          research_head="$(git -C serre-public rev-parse HEAD)"
+          research_root="$(git -C serre-public rev-parse HEAD:README.md)"
+          research_topic="$(git -C serre-public rev-parse HEAD:topics/serre-uniformity/README.md)"
+          printf 'PUBLIC_ACTUAL_PULL_HEAD=%s\nPUBLIC_ROOT_BLOB=%s\nSERRE_README_BLOB=%s\n' "$research_head" "$research_root" "$research_topic"
+          if [ "$research_root" != 6ca87415936647a893e6ea85735f96498077e27f ] || [ "$research_topic" != df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3 ]; then
+            git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" fetch --filter=blob:none --depth=1 origin 030a0d4ed6209ad4eb4bca7bbe99e01ded3ad2aa
+            git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" diff 030a0d4ed6209ad4eb4bca7bbe99e01ded3ad2aa "$research_head" -- README.md topics/serre-uniformity/README.md
+          else
+            printf 'PUBLIC_RULES_UNCHANGED_FROM=030a0d4ed6209ad4eb4bca7bbe99e01ded3ad2aa\n'
+          fi
+          date -u '+PUBLIC_PULL_FINISHED_UTC=%Y-%m-%dT%H:%M:%SZ'
