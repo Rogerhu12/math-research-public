@@ -1,0 +1,36 @@
+name: Serre minus eight cubic traces
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-minus-eight-cubic.yml'
+      - 'topics/serre-uniformity/scripts/serre-minus-eight-cubic.cpp'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/scripts/serre-minus-eight-cubic.cpp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Split Frobenius lifts for discriminant minus eight
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/serre-uniformity/scripts/serre-minus-eight-cubic.cpp
+          sha256sum "$src"
+          g++ --version
+          g++ -std=c++17 -O3 "$src" -o "$RUNNER_TEMP/serre-check"
+          set +e
+          "$RUNNER_TEMP/serre-check" > "$RUNNER_TEMP/serre-output.txt"
+          status=$?
+          set -e
+          cat "$RUNNER_TEMP/serre-output.txt"
+          sha256sum "$RUNNER_TEMP/serre-output.txt"
+          grep '^TOTAL ' "$RUNNER_TEMP/serre-output.txt"
+          exit "$status"

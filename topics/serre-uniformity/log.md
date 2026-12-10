@@ -72,3 +72,8 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:01:42.681788+00:00已读bf0ec8c0ac7ea14bdb230d2d9d22d204592819f0；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:02:41.514957+00:00 完成；已读 origin/main=222cfb57b6f9e8d4441e6c892cf5809d33728dd2，根与本课题 README blob 核对无变。
+
+2026-12-10 11:05:15 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-minus-eight-cubic.yml 和 scripts/serre-minus-eight-cubic.cpp，公开 Actions 检验K=Q(√−2) 的三次比较和可能混入的四次相位，p≤25000000；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T11:03:56.566662+00:00已读2590e4a955c16c23098ef50672a6782822af2cb1，私2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三个 README 未变；QUEUE 已核；短暂断连后已恢复部分克隆。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:05:37.087404+00:00 完成；已读 origin/main=b0eb29052218675df7efdf834c1ec2ed12df4a6c，根与本课题 README blob 核对无变。
