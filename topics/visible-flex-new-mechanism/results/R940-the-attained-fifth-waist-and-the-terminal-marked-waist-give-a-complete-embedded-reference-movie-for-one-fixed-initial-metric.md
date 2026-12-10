@@ -145,3 +145,20 @@ A=r+M(1-\lambda\cos a+\lambda\cos b),\qquad
 B=r+M(1+\lambda\sin a-\lambda\sin b).
 $$
 The code also admits convex combinations of reflected positive Fejér kernels and their normalized squares, with $h+h''=\rho$ fixing the support up to translation. It checks actual marked positions and normal windows, then evaluates each retained waist on the whole returned cap. Certified bounds on the terminal waist only concern that planar curve, its specified material displacement and its diameter contribution. All cap geometry and the common three-entry metric remain separate acceptance tests.
+
+### Integrating a free unit spatial tangent without choosing a horizontal projection
+
+Write $Q=X_u$, $L=|Q|$ and $T=Q/L$ on a regular latitude of the attained closed cap. Given a small spatial vector field $U(y,u)$, solve for one vector $b(y)$ and set
+$$
+\widetilde Q=L\frac{T+U-b}{|T+U-b|},\qquad \int_0^{2\pi}(\widetilde Q-Q)\,du=0.
+$$
+This equation permits both components of a spatial unit tangent to change. It preserves angular speed pointwise and has three scalar closure conditions. Its derivative with respect to $-b$ is $J=\int L(I-nn^T)/|T+U-b|\,du$, where $n=\widetilde Q/L$. At the original ring $J$ is positive definite whenever its tangents are not all parallel. The implicit function theorem then supplies a genuine nearby closed ring, uniformly on a compact regular annulus with a positive least eigenvalue. The whole construction fixes the waist two-jet by taking the turn and the added center velocity to vanish with their first two derivatives at the waist. Near the pole the turn vanishes identically and the center is a constant translation.
+
+Let $P$ be the zero-mean periodic angular primitive. The new single-valued position is $\widetilde X=X+C(y)+P(\widetilde Q-Q)$. Put $\Phi(Q,V)=|Q|(Q/|Q|+V)/|Q/|Q|+V|$ and $V=U-b$. Its second radial derivative only uses the old spatial two-jet. In the angular primitive replace $(D_Q\Phi-I)\partial_u X_{yy}$ by
+$$
+(D_Q\Phi-I)X_{yy}-\langle(D_Q\Phi-I)X_{yy}\rangle
+  -P\big(D^2\Phi[(Q_u,U_u),(X_{yy},0)]\big).
+$$
+The first two terms on the right are already integrated. The other second-order terms are $P(D^2\Phi[(Q_y,V_y),(Q_y,V_y)]+D_V\Phi(U_{yy}-b_{yy}))$. Differentiating closure fixes $b_y$ and $b_{yy}$ using the same matrix $J$. The identity follows by periodic integration by parts and is valid for a $C^2$ input by approximation in that norm.
+
+In the reference orthonormal frame let $Y=(\widetilde X_y-\mu\widetilde Q)/s$, where $\mu=g_{yu}/g_{uu}$ and $s^2=g_{yy}-g_{yu}^2/g_{uu}$. The full relative distortion eigenvalues are $e/2\pm\sqrt{e^2/4+c^2}$, with $c=n\cdot Y$ and $e=|Y|^2-1$. For a nonzero current field and coefficient variation $v$, the true change of the tangent is $J_u(v-\delta b)$ with $J_u=L(I-nn^T)/|T+U-b|$ and $\delta b=(\int J_u)^{-1}\int J_u v$. Here the subscript on $J_u$ labels its value at $u$. The periodic primitive of its radial derivative, together with the center velocity, gives both derivatives of $c,e$. Fitting these two quantities, checking the mean closure, and testing the world curvature and remote feet separately avoids any implicit assumption about the rank of a planar projection. Finite sampling does not bound the continuum error.
