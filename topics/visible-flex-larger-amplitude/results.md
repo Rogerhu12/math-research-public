@@ -67,3 +67,7 @@
 - [R1552](results/R1552-closed-varying-profile-t-nets-are-class-rigid.md): every continuous exact isometry preserving one material T-net with a nonconstant profile, an everywhere nonzero generator and a simple closed trajectory is a rigid motion. Exact winding/metric proof permits zeros and sign changes of the transverse determinant and requires no time derivatives. Cylindrical zero-generator strips, changing nets, general surface deformations and quantitative approximate-isometry questions remain outside this theorem.
 
 [R1554. Two resonant angular modes give an axial first stroke](results/R1554-two-resonant-angular-modes-give-an-axial-first-stroke-and-a-strict-second-order-obstruction.md) constructs the explicit closed relative translational first field and proves a true flat material point contradicts its whole-spectrum second equation. [Closed rigid material sections force one ambient motion](results/R1554-closed-rigid-material-sections-force-one-ambient-rigid-motion.md) applies to arbitrary labelled planar or spatial regular closed section shapes if each section itself moves rigidly. [Original finite searches and directed signs](notes/2026-12-10-r1554-two-mode-annular-budgets.md)
+
+## R1553
+
+[Actual positive radial data on both disks](results/R1553-positive-radial-data-with-the-true-s4-rim-jets.md). One fixed R1537 initial metric, true hard rim two-jets and whole initial scalar, $2\phi-|d\phi|_g^2>.19^2$ throughout. The full Darboux equation remains open.
