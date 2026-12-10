@@ -1,0 +1,8 @@
+{
+  "source_commit": "e8836eb427d9b9a492e2c7b60a42ea965f321629",
+  "retained_current_manifest": "results/runs/48489744851/extension-1-read-H080-free50-after-58step-2067tile-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1801,
+  "tracked_directory_before_bytes": 199730671,
+  "registry_sha256": "47c530360ca3513fdd45a6757693fa8978b9a1ff95285a16c6ec28b19a670253"
+}
