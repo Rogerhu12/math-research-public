@@ -1,0 +1,70 @@
+[
+  {
+    "mode": "sync",
+    "pair": {
+      "paired_controls": 72,
+      "identical_field_references": 72,
+      "max_dC_ratio": 0,
+      "max_dT_Nm": 5.9480198544e-14,
+      "max_dPi_J": 7.6327832943e-17,
+      "max_dF_N": 1.8536283619e-12,
+      "largest_adjacent_amplitude_change": 0.26292427507,
+      "first_indices": [
+        16,
+        17
+      ],
+      "first_values": [
+        0.59538818584,
+        0.33246391077
+      ]
+    },
+    "cycle_10": {
+      "work": -1.2961908023e-15,
+      "abs": 1.497942921,
+      "positive": 0.74897146048,
+      "worst": 0.0021481453937
+    },
+    "cycle_5": {
+      "work": -4.166361944e-15,
+      "abs": 1.5195728325,
+      "positive": 0.75978641624,
+      "worst": 0.00030946433904
+    },
+    "max_10_5_pct": 1.4234515439,
+    "max_defect_5_pct": 0.45766303741
+  },
+  {
+    "mode": "free",
+    "pair": {
+      "paired_controls": 72,
+      "identical_field_references": 72,
+      "max_dC_ratio": 0,
+      "max_dT_Nm": 1.1995959781e-13,
+      "max_dPi_J": 1.9428902931e-16,
+      "max_dF_N": 5.0377479965e-12,
+      "largest_adjacent_amplitude_change": 0.26298666636,
+      "first_indices": [
+        16,
+        17
+      ],
+      "first_values": [
+        0.59560390335,
+        0.332617237
+      ]
+    },
+    "cycle_10": {
+      "work": 2.2302580789e-15,
+      "abs": 1.4979516925,
+      "positive": 0.74897584625,
+      "worst": 0.0021471658314
+    },
+    "cycle_5": {
+      "work": -2.5267873731e-15,
+      "abs": 1.5196150223,
+      "positive": 0.75980751116,
+      "worst": 0.00030824116905
+    },
+    "max_10_5_pct": 1.4255886787,
+    "max_defect_5_pct": 0.45493925687
+  }
+]
