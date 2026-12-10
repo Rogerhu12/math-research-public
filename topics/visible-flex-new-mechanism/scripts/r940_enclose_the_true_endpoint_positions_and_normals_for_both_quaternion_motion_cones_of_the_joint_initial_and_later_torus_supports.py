@@ -42,7 +42,7 @@ def gauss_basis(n,md):
     return np.asarray(res,object).T
 
 
-def world_marks(A,labels,k,md):
+def world_marks(A,labels,k,md,raw_only=False):
     B=A.B;t=0. if k==0 else 1.;cfg=context_at(B.g,B.ts,t,B.layers)
     mask=np.asarray(cfg['locks'].q);rad=float(cfg['locks'].radius);layers=[]
     def add(bank,den,anchored):
@@ -69,15 +69,16 @@ def world_marks(A,labels,k,md):
     def intervals(Q):
         return np.array([[hull(arb(float(lo)),arb(float(hi))) for lo,hi in zip(row,col)] for row,col in zip(Q.l,Q.h)],object)
     x=intervals(raw.at(z));d=[]
+    b=np.array([arb(int(y))/int(B.g['maps']['denominator']) for y in tick_array(B.g['maps']['centers'][k])],object)
+    s=hull(arb(B.proof['physical_s0'][0]),arb(B.proof['physical_s0'][1]))
+    if k:s*=hull(arb(B.proof['relative_scales'][0]),arb(B.proof['relative_scales'][1]))
+    if raw_only:return np.array([s*transform(X,b)[0] for X in x],object)
     for j in (0,1):
         step=2**-16;v=np.eye(2)[j]*step
         # A central difference of position plus the global second derivative bound is valid at the exact unknown z.
         der=(raw.at(z+I(v))-raw.at(z-I(v)))/(2*step)
         der=der.expand(I(raw.H[j][j])*step/2)
         d.append(intervals(der))
-    b=np.array([arb(int(y))/int(B.g['maps']['denominator']) for y in tick_array(B.g['maps']['centers'][k])],object)
-    s=hull(arb(B.proof['physical_s0'][0]),arb(B.proof['physical_s0'][1]))
-    if k:s*=hull(arb(B.proof['relative_scales'][0]),arb(B.proof['relative_scales'][1]))
     AA=np.asarray([[arb(int(i==j)) for j in range(3)] for i in range(3)],object)
     if A.h>=0:
         axes=A.bank['direction_vectors'];ticks=A.bank['affine_ticks'][k]

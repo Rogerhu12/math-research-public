@@ -132,3 +132,5 @@
 - [全相位真非线性控制](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)：负带口有限多点的完整位置、标架、自由曲率任意有限横喷可各自给定邻近光滑相位函数；唯一共用的度量扰动仅在内部，三侧真接。
 
 - [五档实际两峰物步与独立仿射、奇法支持试验](results/R940-the-two-peak-physical-period-change-and-the-positive-affine-odd-support-trials-leave-their-respective-torus-worlds-unchanged.md)。两个原生分别保留各自父体，已价期、固定靶全谱与工件齐全。[两端同动的两签四元数有限锥](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)。
+
+- [真实首末两仿射的两签凸位移窗](results/R940-two-independently-affine-surface-endpoints-have-a-six-dimensional-convex-lower-motion-window-for-each-orthogonal-sign.md)。固定协方差的迹上界与一项六阶块约束处理小奇值，真实初末材料点另用有向四元数矩阵复核。

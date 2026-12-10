@@ -101,7 +101,7 @@ class LinearWindows:
         return linprog(np.zeros(6*self.count),A_ub=matrix,b_ub=self.rhs,bounds=bounds,method='highs')
 
 
-def fit(B,times,q,gq,hq,hg,initial_rows=None):
+def fit(B,times,q,gq,hq,hg,initial_rows=None,motion=None):
     n=len(times);T=[B.jets(t,q)[:,1:3] for t in times]
     shapes=[geometry_planes(B.jets(t,gq),B.g['fun'],float(B.cap)/10,100) for t in times]
     HJ=[hdata(B.jets(t,hq),hg) for t in times];H0,J0=HJ[0]
@@ -139,7 +139,12 @@ def fit(B,times,q,gq,hq,hg,initial_rows=None):
                 peak,a,b,c=both_rays(T[0],T[j],chosen[0],chosen[j],eps,20)
                 score=max(score,peak)
                 if peak>eps+1e-6:bank.add([(0,a),(j,b)],c)
-            if it and score<=eps+1e-6:
+            motion_gap=0.
+            if motion is not None:
+                for gap,f0,f1,b0 in motion.cuts(chosen[0],chosen[-1]):
+                    motion_gap=max(motion_gap,gap)
+                    if gap>2e-8 or not it:bank.add([(0,f0[None,:]),(n-1,f1[None,:])],np.array([b0]))
+            if it and score<=eps+1e-6 and motion_gap<=2e-8:
                 feasible=True;break
             lp=bank.solve(bounds)
             if not lp.success:break
@@ -165,6 +170,9 @@ def endpoints(B,ts,ticks,rend,gains,gauge=None):
         # Each window is weighted RMS modulo a free translation. Its initial centered radius is <=D0/sqrt(2).
         loss=e0*B.cap/arb(2).sqrt()+e1*rend
         signed.append([str(((arb(a).lower()*B.cap-loss)/cap).lower()) for a in B.endpoint['signed']])
+        if getattr(gauge,'motion',None) is not None:
+            direct=gauge.motion.certified(ticks[0],ticks[-1],h,cap)
+            signed[-1]=[str(max(arb(v).lower(),a.lower())) for v,a in zip(signed[-1],direct)]
         image.append(str((arb(B.endpoint['image']).lower()-e0*B.cap-e1*rend).lower()))
         caps.append(str(cap));rho.append(float(np.nextafter(float((cap/10).upper()),np.inf)))
     return signed,image,caps,rho
@@ -203,7 +211,7 @@ def main(expected,gauge_class=None):
     clock=np.unique(np.r_[B.ts[::12],B.ts[[0,1,2,23,139,140,164,194,227,230,291,327,328,-1]],act[:,0]])
     gauge=gauge_class(B,data,p) if gauge_class is not None else None
     initial_rows=None if gauge is None else gauge.rows(B.jets(0.,unique_rows(np.vstack((q,points((71,79),.473)))))[:,0],features)
-    hg=(31,37);ticks,history,work0=fit(B,clock,q,gq,points(hg),hg,initial_rows)
+    hg=(31,37);ticks,history,work0=fit(B,clock,q,gq,points(hg),hg,initial_rows,getattr(gauge,'motion',None))
     if max(bound_rows(row).upper() for row in ticks)>=arb(1)/5:raise ArithmeticError('affine matrix path lost strict positivity')
     np.savez_compressed(out/'free_initial_and_moving_physical_affine_controls_on_the_accepted_frozen_world.npz',clock=clock,ticks=ticks,denominator=DEN)
     gains=[0.,1.,.5,.25,.125,.0625];signed,image,caps,radii=endpoints(B,clock,ticks,rend,gains,gauge)
