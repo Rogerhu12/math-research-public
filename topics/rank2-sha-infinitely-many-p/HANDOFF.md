@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8f66676e0df0f5dc83c625291c13802dd0ad050e
+最近读过的提交：7cb9472264422a4c21bc5b407cd19391867b02fd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1734：Simultaneous elliptic point norms on all but a prescribed set of directions
-
-同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。[完整证明](results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md)。
-
 ### R1735：The full lower-field Kummer line and integral point norms between primitive layers
 
 各本原层在整个低层上的 Kummer 线相同，相邻实际范数是它和低层点群的交，亏损的增长至多二。[完整证明](results/R1735-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md)。
@@ -53,3 +49,7 @@
 ### R1738补证：A common valuation bound for every prime-to-p character of p-power order
 
 惰性研究素数处，所有避开旧坏位及研究素数的 p 幂阶角色有相同下界，保留各地惯性阶不同的分量群。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
+
+### R1738补证：One split prime attaining the full Selmer order in both tame directions
+
+同一分裂素数的两个独立方向可同时取到完整 Selmer 阶，并在任意指定深度读出原二次及更高矩。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。

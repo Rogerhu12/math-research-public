@@ -349,3 +349,5 @@
 2026-12-10 20:50:27 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1738。两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。
 
 2026-12-10 21:37:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1738补证：A common valuation bound for every prime-to-p character of p-power order。惰性研究素数处，所有避开旧坏位及研究素数的 p 幂阶角色有相同下界，保留各地惯性阶不同的分量群。
+
+2026-12-10 21:37:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1738补证：One split prime attaining the full Selmer order in both tame directions。同一分裂素数的两个独立方向可同时取到完整 Selmer 阶，并在任意指定深度读出原二次及更高矩。
