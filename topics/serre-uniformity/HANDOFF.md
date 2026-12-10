@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：aea5b96a2f8d6a829e393722e8e96200d086182e。
+最近读过 README 的提交：34ff1196095c3bcc48a217b76c1a1c25edda3379。
 
 ## 近期已证明
+
+- **R2119-simultaneous-cm-rotation-orders-on-every-balanced-set-of-exceptional-primes-and-a-rational-rank-obstruction**（已证明）：[完整证明](results/R2119-simultaneous-cm-rotation-orders-on-every-balanced-set-of-exceptional-primes-and-a-rational-rank-obstruction.md)。实达层积 D≡3 mod4 且最大素因数≤D^{1−δ} 时，Q√−D 的整轨同时实现所有允许的旋转阶元组，无辅助素数例外。所有平凡旋转线下降到真实扭 θ=∏_{(−2/ℓ)=−1}χ_{Kℓ}，强制有理秩至少 h(−D)。非单位 Fourier 指标用局部未歧扭的行列式计算。
 
 - **R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values**（已证明）：[完整证明](results/R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values.md)。每个原图极化的高斯权一本原系角阶计数给同一标记下 ≫(log p)²/loglog p 个非零值。行列式扭使两同余类的奇导子均精确 p²，保留实际标记向量。
 
@@ -20,12 +22,10 @@
 
 - **R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level**（已证明）：[完整证明](results/R2119-independent-fourth-descent-frobenius-conditions-at-every-prime-in-a-prescribed-simultaneous-exceptional-level.md)。共用真实极号与 K=Q√−r 的 s 个候选层，移动 r 可独立预置各层全部四降矩阵。单极的同时异常候选排除比例至少 1−2^{−s}。
 
-- **R2119-exact-fourth-descent-densities-on-the-genuine-wild-binary-twists-with-all-positive-sign-dyadic-types-in-one-argument**（已证明）：[完整证明](results/R2119-exact-fourth-descent-densities-on-the-genuine-wild-binary-twists-with-all-positive-sign-dyadic-types-in-one-argument.md)。d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一个移位歧素时全四次矩阵等分布。可另带固定惰性移位素。
-
 ## 当前缺口和工作文件
 
-权一在实际标记点非零仍未给中心值。需要连通两个函数值或控制同一标记的特殊化。
+尚须将真实二次扭的非消失与下界匹配；不满足平衡的孤立层亦须覆盖。
 
-用角阶条件比较不同标记与权二 CM 的同时非消失。
+转到满像辅助素的实际域秩和正号，并比较有理秩障碍能否浓缩实达层集合。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
