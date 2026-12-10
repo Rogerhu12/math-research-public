@@ -573,3 +573,5 @@
 - [Equality of the true initial diameter for all five material disks](results/R940-the-five-complete-material-supports-miss-every-diametral-endpoint-and-preserve-the-exact-initial-diameter.md). 48474922110 covers 6,244 leaves and certifies all $17^5$ independent choices.
 
 - [The full Gram peak and finite focal or chord contacts under one real rotation](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md). The two spectral signs are quaternion quadratic forms. Triple-product expansion supplies affine sufficient rows for the true finite-amplitude geometry.
+
+- [The accepted full-surface ruled quarter](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md). Five saved gains were priced for the missing geometry. Three passed, and the selected quarter has two directed macro witnesses and a distinct six-section fixed tensor.
