@@ -24,3 +24,18 @@ $$
 Indeed, the singular values of $(g')^{-1/2}(G'_t-g')(G'_t)^{-1/2}$ in their respective normalized frames are $|\lambda_i-1|/\sqrt{\lambda_i}$ for generalized eigenvalues $\lambda_i$. Their maximum is at most $\varepsilon/\sqrt{1-\varepsilon}$. The two lengths used in $\xi$ are unchanged for the chosen test vectors. A large invariant at a real site identifies a horizontal world or material direction that still has to move.
 
 The [physical profile and full-world comparison](../scripts/r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py) retain the initial material first derivatives and include the separate whole-cap contact and path checks.
+
+### Horizontal changes that preserve the same whole-body diameter
+
+No horizontal symmetry of the initial world is required. Choose a genuine point $(a,Z)$ of its upper sheet. Its reflected partner $(a,-Z)$ gives the complete segment $(a,s)$, $|s|\le Z$, inside the initial convex hull. After an odd vertical compression $|h(z)|\le |z|$, the point $(x,h(z))$ belongs to the same convex hull, by the original pair $(x,z),(x,-z)$. Thus
+$$
+Y_0=(a+b(x-a),h(z)),\qquad 0\le b\le1,
+$$
+belongs to the original convex hull wherever $|h(z)|\le Z$. Set $b=1$ above the certified anchor height, or choose an actual maximum-height point as the anchor. Several such reflected pairs permit the choice of any center in the convex hull of the available anchors at that height. The resulting diameter is no greater than the old initial diameter. This statement applies directly to the actual initial mirror pair after its bounded physical changes. It does not require transferring half-turn symmetry from a precursor.
+
+For a smooth radial coefficient $b(z)>0$ and constant horizontal anchor $a$, positive vertical derivative makes this an ambient diffeomorphism when the profiles are the identity off a bounded height interval. Writing $P=b^2$, $u=x-a$ and $v=(h')^2$, the exact new first form is
+$$
+P\,dx\cdot dx+\tfrac12P'[(u\cdot dx)\otimes dz+dz\otimes(u\cdot dx)]
++\left(v+\frac{(P')^2}{4P}|u|^2\right)dz^2.
+$$
+The last coefficient has an exact convex quadratic-over-linear epigraph when $P>0$. For a fixed reference ratio $c=P'_{\rm ref}/(2P_{\rm ref})$, replacing $(P')^2/(4P)$ by $cP'-c^2P$ gives an affine Loewner lower tangent. Upper epigraph and lower tangent can be used on both the new initial form and each new moving form. Full finite geometry, embedding, and both material witnesses are assessed on each chosen world.
