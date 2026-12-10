@@ -120,6 +120,9 @@ def main():
         u,meta=augmented(st,rows,motion,ts,nodes,vref,power,hweight,gweight);dirs.append(u);ls.append(meta)
         print('tensor + marked moduli + endpoint contrast + geometry least squares',meta,flush=True)
     dx,qp,qp_raw=correction(rows,motion,st,ts,nodes,vref,dirs,.0075);del st,rows
+    checkpoint=o/'partial_period_and_metric_directions_before_physical_line_search.npz'
+    np.savez_compressed(checkpoint,**qp_raw,nodes=nodes,direction=dx,full_integrated_directions=np.stack(dirs),physical_parent=digest(K),frozen_target=ref.sha)
+    print('period-informed constrained direction',qp,flush=True)
     def env(c,ls):
         a=dict(c);a['material_map']=lambda xy,t:material(xy,t,context_at(g,ts,t,ls));return a
     workgeo=price(K,ts,gt,env(wide,layers),())[0];basegeo=float(workgeo[:,2:4].max())
@@ -142,6 +145,7 @@ def main():
         if np.min(margins)<=0:
             trials.append(dict(gain=gain,margins=margins,material_regular=False));continue
         quick=stats(Y,ts,g,nextls,pre,qheld,A,Lwide)[0];hh=hscore(Y);u=dict(gain=gain,forecast=quick,period=hh,margins=margins,measured_cumulative_dilation=measured_physical_dilation(certified_quarter,Y,qm,dilation_basis));trials.append(u)
+        print('actual candidate and endpoint-class prices',gain,quick,hh,flush=True)
         if quick['peak']>before['peak']+1e-5 or quick['rms']>before['rms']+.002 or hh[0]>=hb[0] or hh[1]>=hb[1]:continue
         val=stats(Y,ts,g,nextls,test,qheld,A,Lwide)[0];u['held']=val
         if val['peak']>=before['peak']-1e-7 or val['rms']>=before['rms']-1e-7:continue
@@ -155,6 +159,7 @@ def main():
         if k<1 and min(ss)>.3 and arb(end['image_motion'])>0:
             sel=len(trials)-1;ep=end;raw.update(selected_ticks=C,material_ticks=M,selected_geometry=geom,world_sha=digest(Y));break
     np.savez_compressed(o/'complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz',**raw)
+    checkpoint.unlink(missing_ok=True)
     info=dict(independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
         audit=audits,least_squares=ls,reduced_program=qp,base=before,geometry=basegeo,baseline_H=hb,
         trials=trials,chosen=sel,endpoint=ep,material_sites=len(qheld),held_times=len(test))
