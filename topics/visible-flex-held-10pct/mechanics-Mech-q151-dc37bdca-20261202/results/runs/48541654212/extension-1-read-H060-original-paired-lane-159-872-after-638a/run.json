@@ -1,0 +1,38 @@
+{
+  "attempt": "1",
+  "case": "read-H060-original-paired-lane-159-872-after-638a",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H060_F51_original_material_lane_159_872_after_638a_4f20805d.json",
+      "--plan-sha256",
+      "cb27f14123f33a5e442bef06a16c32e1798813a24dbd56fa8f312f9dd1ca5403",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "read-H060-original-paired-lane-159-872-after-638a",
+    "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1755, "sha256": "57a778df9799bb3494a5ed3a3c1408f58947b95d7a6d5db0cde94b448c332d0c"},
+    "actual_H060_original_material_lane_and_verified_tile_banks.json": {"bytes": 18953, "sha256": "72f1ba81093863137a63201dceb8387b16b5df729ace585c120c21645bc2643d"},
+    "registered_blob_prefetch.json": {"bytes": 26381, "sha256": "938451c6c5efd3dc18e24328e101b2f15e33d18e07ba939f9c5d16ae67c99b5b"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "3f2dfa74c224f3b96f4de6befe725981b74567d18d14d95d424752069f2a6e9e"},
+    "restore_H060_original_material_lane_and_verified_tile_banks.json": {"bytes": 3562, "sha256": "d62c634dc15938e795d7773f5254ac3509fbf8607e537a332e59b0000ecdea13"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "cc78a318359a5864329f13be8e70dc48053d61408595d995e247354cb29c14b4",
+  "run_id": "48541654212",
+  "script_sha256": "00b1c75bd63515c60f3891afe4023281749d733947d316b9e484611d788f6ed3",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "48e94abf7e3082138bf9a88ae72fddb53f6adafc"
+}
