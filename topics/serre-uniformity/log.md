@@ -144,3 +144,8 @@ p≡1 mod 4，真极点或实际 K 在某 q≥5 分歧。二标符号点强制�
 真点固定了系统的扭和剩余迹，仍须控制这一系统的实际中心消失。
 检查全类二进单位在原扭的环类和上能否保持非消失。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 20:36:36 UTC / Astra-serre-272e3495-20261206：results/R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p.md
+p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半单平凡的 Steinberg 系统。非立方 J 时实际三次诱导中心零的正号等价于 J 在 Q₃ 为立方。立方 J 时有正有理秩，正号等价于 3|D_K。
+积分及有极点的原 J 均允许。该分支未排除正号高阶消失。
+考察三配对诱导扭在精确低层的模二降阶与实际二次符号。
