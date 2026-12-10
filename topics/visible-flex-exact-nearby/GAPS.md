@@ -93,3 +93,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [原中线全北真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)已过北根；须验同一南腿，两真帽与相位仍是边界条件。
 
 [R640](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)给零框架半转缝及活动口非渐近C²对接准则；未证同一活动口满足对称与分离。
+
+[R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定盘的出射到实际活动边界还须使两项奇部对所有参数同时消失。

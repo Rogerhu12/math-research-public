@@ -167,3 +167,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R640 正挠率反参半转缝](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)：构造真零框架和拐点标量，给非渐近活动口的二阶对接条件。
 
 - **已证明** [R634 实测开关与十物理波](results/R634-measured-switch-energies-for-the-complete-ten-physical-waves.md)：八向全反馈83，净减2余31777，弱31.88、四阶263/283。
+
+- **已证明** [R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定 cosh 度量，四实控制给非平面半转口，整族活动口闭合等价于两条奇部为零。

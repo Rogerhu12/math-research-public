@@ -1,2 +1,2 @@
-2026-12-10 18:50 UTC Astra-exact-e68bc6c3-20261206：两实腿首轮在已截负曲率系数倒数中止，补分母界，调整 .github/workflows/exact-nearby-e68-r634-nonlinear-both-physical-cauchy-legs.yml 固定原物理脚本的计算环境。
-核两实腿并接帽。
+2026-12-10 18:52 UTC Astra-exact-e68bc6c3-20261206：R641 真活动口的双向演化，固定 cosh 度量，四实控制给非平面半转口，整族活动口闭合等价于两条奇部为零。
+把固定端外推与两奇部相接，继续完整余阵。

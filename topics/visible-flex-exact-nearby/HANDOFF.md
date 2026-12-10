@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：860b18dfe6e9258655f76a52e44f8bcaf06bb6f0。
+最近读规：98a60951546bd4cec0e5143fff9747a005ba2f59。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -27,27 +27,7 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-五个物理压力在两端同场的相关作用、真中点和整段残差仍须接入双臂。
-
-- **已证明** [R634 同一真帽路径的物理谱](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：按真3600与两196极点，24576起raw与增强体载在.000021均<4.111e−94；完整正翼零入射接收<8.222e−9。光学泄漏另计。
-
-- **已证明** [R634 七组跨带真双向](results/R634-full-transmission-past-the-first-seven-groups.md)：24576至74999对524288起完整Wronskian<1e−8，扣联合首项后各朝向<1e−6。
-
-- **已证明** [R634 同阶物理与光学拼接](notes/2026-12-10-e68bc6c3-R634-physical-meridian-and-optical-high-at-the-same-cutoff.md)：原真偶域任意K头换标可逆，K=354混合358与全高逆若过则原弱逆≤其225倍。余33296未变。
-
-- **已证明** [R634 两正翼贯穿真负带的物理355整块](notes/2026-12-10-e68bc6c3-R634-the-low-physical-pressures-through-the-complete-negative-band.md)：固定R607只截两压力曲率角24576起，双线性总差<1.42e−12，保留部分尚待下证。
-
-- **已证明** [R903 相邻R9036的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)：以双反射与真reach得Hausdorff>.10059D，握集直径>.2044D；仍非精确等距。
-
-- **已证明** [R634 十五向逐元盒最小实秩恰六](results/R634-minimum-real-rank-of-the-fifteen-direction-box.md)：225项有理内点余量>.00137；再加方向须恢复相关性或降实际误差。
-
-- **已证明** [R903 非圆截面的真正限制](notes/2026-12-10-e68bc6c3-R9036-shrinking-the-actual-oval-toward-a-flat-polar-grip.md)：同场另选g仍有正误差；平行截面只延成柱，空间相似缩圈不可能。
-
-- **已证明** [R634 真实负带两脚一阶接收](notes/2026-12-10-e68bc6c3-R634-the-first-angular-derivative-on-both-negative-characteristics.md)：.001管内零场前传14.22322、后传151.10456，含两真根，C²极限不假三阶。
-
-- **已证明** [R634 双向发射与自由反力](results/R634-two-physical-launches-and-the-free-reaction.md)：真连续357域两发射范数<5195000，零南读数强迫逆<4.167e9。
-
-- **已证明** [R634 负域共同解析宽](notes/2026-12-10-e68bc6c3-R634-a-common-angular-width-for-causal-iteration-across-the-negative-annulus.md)：同一强管双特征实斜率<1.417975/1.457757，因果反复只损一次2.152。返射边界另计。
+前期物理传播、压力与局部估计见[结果索引](results.md)。
 
 - **已证明** [R635 非平面固定闭缝的精确连续族](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)：全参数各阶返回多项式，平坦余由实双曲校正，统一正宽光滑等距环带；尚须闭合、开握和宏观量。
 
@@ -82,3 +62,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R640 正挠率反参半转缝](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)：构造真零框架和拐点标量，给非渐近活动口的二阶对接条件。
 
 - **已证明** [R634 实测开关与十物理波](results/R634-measured-switch-energies-for-the-complete-ten-physical-waves.md)：八向全反馈83，净减2余31777，弱31.88、四阶263/283。
+
+- **已证明** [R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定 cosh 度量，四实控制给非平面半转口，整族活动口闭合等价于两条奇部为零。
