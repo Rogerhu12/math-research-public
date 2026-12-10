@@ -1,0 +1,8 @@
+{
+  "source_commit": "16247bde7dbbfa11b7bf83b2d54487e67cdf9e35",
+  "retained_current_manifest": "results/runs/48489744851/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 376775,
+  "tracked_directory_before_bytes": 200011812,
+  "registry_sha256": "819f1309f04e437c5b25a6cc0c265e571ee2ca2ceeaf5a63184e52fbecb87254"
+}
