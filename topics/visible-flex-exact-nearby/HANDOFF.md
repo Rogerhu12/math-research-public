@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:45:14.180068+00:00。未完成，继续闭题。**
-[截至483e5b7的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/483e5b72f9510621d9f0d5445c6229aa5c685e43/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至3874c5b的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/3874c5b297354e6ecf7183cf94d0ac3620e60f10/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -28,8 +28,7 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 ## 原355完整域与同一源
 
 原B4连续逆≤1e8；355全4119/全径Z/两帽mean/16ηκ双gauge；实际四观测、连续角观测及余维四的原价和域见前交接。全域1e−6未证。
-[两真实波与六次向上回代](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)全4119/11906原Fb/943脉冲panel、两真帽、两参数、五控+共同hull、P6+Z全保；仅P354×P354用单header，另留11倍对照。六次无极限代换从原scalar-driven上界得到末unheld<3.134679e−10、held<3.188815e−10，s1/s3<5.443570e−17/5.358776e−17。root核原slab/MEREN和所有有理回代、每轮六组16顶点。此仅固定低响应，原两高波另计，不是1e−10或uniform球。
-
+[原两波](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)六轮旧held<3.188815e−10，11906裸Fb、943脉冲、两真帽及五控hull全部在内。
 [原波同元有号P6](notes/2026-12-10-e68bc6c3-R633-the-signed-compact-source-on-the-two-material-waves.md)原真两wave/943panel、4119×8×3、16顶点，全36组实核。CI48503271000成功，root复核原五件/能量递推/八向，末两q<4.148066e−17/3.999612e−17，低unheld<2.521410e−10、held<2.575546e−10。
 
 ## 闭C²代表与强域当前范围
@@ -48,10 +47,12 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 
 [原中心同宽有界输出](notes/2026-12-10-e68bc6c3-R633-a-bounded-output-with-the-exact-physical-derivative.md)在R607 κ_A=0用Π=P3600+(I−P3600)J_A U J_A⁻¹，U保708及两侧196维原Möbius极点空间（纠正00c0ade中物理阶数），令T=(I+Q+∂θ M_XΠ)R。完整一阶与原type-fixed逐项相同，真八槽与三metric各.001上实L²输出逆<64，等价裸增强零；同宽A_.00114有SS/SM/MM/Sκ/Mκ全价及无10866的弱角测试。**64仅为输出**，其余全逆及强球未付。
 
+[闭指定场真实非线性余](notes/2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.md)原Hermite双修极盘和4119真元；全闭Taylor物理H¹′<1.438308e−11，真实raw/type全角一阶差平弱<4.5707e−14。含未消高线性总raw物理H¹′<2.944516e−7，这是粗上界，非改进原R607。
+
 ## 同零族与几何
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。须同一个完整raw零构造固定g全时精确族，不能拼接不同近似或输入的结论。
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 08:56:24 UTC @ef34bd8b75a5e7d4e3292ad208d922af09f0d6c7; not a native pull.
+API rule/tree check 2026-12-10 08:57:47 UTC @d50ed049d5f4c6487617dfcb40a11fc7067c4d0d; not a native pull.

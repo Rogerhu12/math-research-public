@@ -134,3 +134,7 @@ UTA/M/WRTA及free-Airy首删、正预算Taylor、单根首符号共六份重复�
 ## 原低响应的有号P6配对实测（2026-12-10，e68）
 
 [全申明及数据](notes/2026-12-10-e68bc6c3-R633-the-signed-compact-source-on-the-two-material-waves.md)和[原分数门](notes/r508_physical_material_integral/r633-paired-wave-fraction-gates.json)：run48503271000/j149002653668/art16382680221成功；root独立核原ZIP及五个成员SHA，逐轮BigInt核36组16顶点的组上界、每轮最大及下一轮向上取值，核held增加恰为5.4136188e−12。八向48次均选weak Gauss，最终两实测<4.148066e−17/3.999612e−17，原单源unheld<2.521410e−10、held<2.575546e−10。完整P6+Z/双gauge/参数和两帽；它不代任意源逆。
+
+## 指定响应的闭曲面真二阶余及全角校正（2026-12-10，e68）
+
+[全证](notes/2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.md)、[逐项输出](notes/2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.json)、[整数核](notes/r508_physical_material_integral/r633_specified_change_in_gauss.py)。两极用已证零高Hermite修正，同一全局C²场，真实内通量相消。原4119元、2579个χ元、两真盘与参数均付；整球Taylor物理H¹′<1.438308e−11，南北分别<1.201856e−12/3.574689e−12。角导改配原始分布，2600以上以真实轮廓余收，平弱H¹′全raw/type差<4.5707e−14。含未投影全部余角线性作用的粗整球raw界为2.944516e−7，不拿二阶价代总残差。root审原公式、完整脚本、2^−100实测摘要及表哈希。
