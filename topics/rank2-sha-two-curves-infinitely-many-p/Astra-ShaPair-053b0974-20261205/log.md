@@ -131,3 +131,7 @@ Native89正常pull0e40c311@02:35:10、双规则同/clean，API收据已并入且
 ## 2026-12-10 02:51 UTC — R287 complete original fourth-precision test
 完整frame、三高权系数、显式phase及全退化行iff独立审证；depth4单行Δ modp²、两原Res modp⁴和全j整母式已付，未把高权NV当低valuation。此前H逐字归档至R286/source87，原无穷p失败仍OPEN。
 Source87完整审计main5a708aa5/#85-7573114271；原生恢复后再次offline，未dispatch原生巨批不算commit，已核完整正文API续存，继续whole单位格和原trace跨p输入。
+
+## 2026-12-10 02:53 UTC — R288 total ordinary faithful class-group length
+固定真实unit全Gaussian网格RMS为O(1)，finite Gras每faithful成分、所有系数位真整格及AZ/Minkowski付Σℓ≤(1/2+o)φ(p−1)；原通常residual含finite Sha[p]受界。共同多数k不指定原k=1，不控higher finite Sha长度，G1/G2仍OPEN。
+R287 maineaa614e3/#85-7573272463已发表；原生仍offline，full-text API正常expected-head/nonforce继续，source87私有下一hour03:18:46。
