@@ -39,3 +39,15 @@ V=1 仅逐个系数取得旧奇层比较。共同扭后在负素的惯性阶交�
 原生实际 git pull --rebase 已于 2026-12-10T10:06:25.502334+00:00 完成；已读 origin/main=b8f11c84d6f394980ee41f1a6c107655691ed9e9，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=335c898f2a102748e183b883c160db6f1cacdfd2，时间 2026-12-10T10:06:45.162611+00:00，两 README 无变。
+
+## 本次完成：short_norm_for_moving_sign
+
+**R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign**（已证明）：[完整证明](results/R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign.md)。原 J 非立方、V=1、异常商域 Q(√−3)，二挠号任意。每个实际深度 p^h 满足 p^(2h)<24S 且必有 l∤6p、3∤v_lJ；有共同奇数层 Mordell 比较时同时适用整个 P。S 为 J 全部非三倍赋值素数之积。
+
+二处固定线迫每个块特征全裂；三处非平时在 x mod9 指定负号并从范数除 9，平衡相邻两端得常数24。只需旧 run48519186018 的普通类群部分。终端中断与集成403后恢复原生部分克隆。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T10:14:42.146944+00:00已读73703e344f926aaf746a6bb3ff9bd745ca21e561；run48414366706/job149063252658私库actual git pull --rebase：2026-12-10T10:03:36Z已读ea97b9f0b04a228caa04767a58af931918454580；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:15:43.779491+00:00 完成；已读 origin/main=d355d6e9604bd0587f9afcbcbc41532d407fdb00，根与本课题 README blob 核对无变。
