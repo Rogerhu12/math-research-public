@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：31d52325163a2899b159ee5786b4a4d51ec3dd61
+最近读过的提交：93cc38e638c48d3712250fdf65b4339a4301b783
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-
-### R1607补证：One rational center for simultaneous logarithm approximations
-
-移六阶导数比同时归一化所有指定普通位，真实整数的整除深度与有限分母可精确计算。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
 
 ### R1611：Unweighted algebraic traces of the actual neighbors
 
@@ -103,3 +99,7 @@
 ### R1621：All prime powers and the alternating Heegner scalar
 
 所有导数类下降到完整素数幂的有理点。每个研究素数的单一交替标量精确控制所有深度的坐标理想，非零即给通常有限。[完整证明](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。
+
+### R1622：A connected Cartan cover testing the rational CM divisors
+
+非分裂Cartan曲线上的连通有限étale覆盖给有理CM除子真实导数类，几何行满射但不来自有理椭圆商。[完整证明](results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md)。

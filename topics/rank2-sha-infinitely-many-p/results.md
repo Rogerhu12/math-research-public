@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1622（A connected Cartan cover testing the rational CM divisors）**。非分裂Cartan曲线上的连通有限étale覆盖给有理CM除子真实导数类，几何行满射但不来自有理椭圆商。[完整证明](results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md)。
+
 - **R1621（All prime powers and the alternating Heegner scalar）**。所有导数类下降到完整素数幂的有理点。每个研究素数的单一交替标量精确控制所有深度的坐标理想，非零即给通常有限。[完整证明](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。
 
 - **R1620（One rational Mordell-Weil residue for all study primes of an orbit）**。固定辅助虚二次域，每个双惯性辅助素数的导数同时给出一枚秩二有理点剩余类，任一研究素数分量非零即给通常主部零。[完整证明](results/R1620-one-rational-mordell-weil-residue-for-all-study-primes-of-an-orbit.md)。
