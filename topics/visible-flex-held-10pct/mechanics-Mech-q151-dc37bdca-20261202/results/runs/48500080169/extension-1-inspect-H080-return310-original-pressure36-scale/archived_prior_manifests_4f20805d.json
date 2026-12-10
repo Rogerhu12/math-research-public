@@ -1,0 +1,8 @@
+{
+  "source_commit": "78883a4c28cee618547b5ca8ca94e669a87b72cf",
+  "retained_current_manifest": "results/runs/48500080169/extension-1-inspect-H080-return310-original-pressure36-scale/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 72786,
+  "tracked_directory_before_bytes": 198581907,
+  "registry_sha256": "74d2a0cd50cb276179fbb8e6d8f3641b461021bdb253408bad8198febf9721e9"
+}
