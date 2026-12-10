@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：27a0011ac353b53fd012a9bd3741d8df3e4f7e10。
+最近读规：716834c47d7fefded15865bceef897743f75818c。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -40,3 +40,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两真实正帽所有边界矩的共同非负源](results/R634-one-positive-source-for-all-angular-moments-on-both-true-wings.md)，南全角矩由实均值统制，含北过悬的两盘均给单一非负有界源的充要矩条件。
 
 - **已证明** [R634 原闭角体两正翼的完整法向与平行切标架](results/R634-the-true-normal-and-parallel-tangent-frames-fill-both-entire-caps.md)，两真实法向圈单叶并围成正确绝对面积；原样保留两个开领把Gauss映射及切标架延至两极，只余盘内法向旋度。
+
+- **已证明** [R634 四个实际空间轴点和真实倾角](notes/2026-12-10-e68bc6c3-R634-four-axial-spatial-positions-and-the-weak-height-test.md)，给出同一轴的高度、横径和法向，南北两轴要求倾角差(.279,.403)/(.092,.198)，排除两旋转接收。

@@ -249,3 +249,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真实正帽所有边界矩的共同非负源](results/R634-one-positive-source-for-all-angular-moments-on-both-true-wings.md)，南全角矩由实均值统制，含北过悬的两盘均给单一非负有界源的充要矩条件。
 
 - **已证明** [R634 原闭角体两正翼的完整法向与平行切标架](results/R634-the-true-normal-and-parallel-tangent-frames-fill-both-entire-caps.md)，两真实法向圈单叶并围成正确绝对面积；原样保留两个开领把Gauss映射及切标架延至两极，只余盘内法向旋度。
+
+- **已证明** [R634 四个实际空间轴点和真实倾角](notes/2026-12-10-e68bc6c3-R634-four-axial-spatial-positions-and-the-weak-height-test.md)，给出同一轴的高度、横径和法向，南北两轴要求倾角差(.279,.403)/(.092,.198)，排除两旋转接收。
