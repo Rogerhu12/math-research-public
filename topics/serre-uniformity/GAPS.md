@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical**（已证明）：[完整证明](results/R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical.md)。高斯实际层积 P、U>1 时有效 UV≫P^{exp(2/3)+√e−ε}，每种情形删尽所选系数素的外部根积均有效 ≫P²。另证固定虚二次域上按实际理想导子衡量的四分之一次短和界。
+
+同时控制全部所选层深，但未控制任意外支撑的大小。
+
 **R2119-balanced-norm-ideals-at-the-imaginary-dyadic-cubic**（已证明）：[完整证明](results/R2119-balanced-norm-ideals-at-the-imaginary-dyadic-cubic.md)。高斯实际层积 P、U=1 时，二标符号判别式 D 有效 ≫P² exp(c log log P log log log P)，c<1/log 2。至多一个可能的虚二次域外有效 ≫P³。移除所有所选系数素后仍有效 ≫P²。
 
 针对实际符号域，并未给其绝对上界。

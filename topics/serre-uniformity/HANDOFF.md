@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5326a0307f8498d87af112ec09dc2662509a55fb。
+最近读过 README 的提交：47556d0fd559b4cf2f40deaec545bad2513ce97e。
 
 ## 近期已证明
+
+- **R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical**（已证明）：[完整证明](results/R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical.md)。高斯实际层积 P、U>1 时有效 UV≫P^{exp(2/3)+√e−ε}，每种情形删尽所选系数素的外部根积均有效 ≫P²。另证固定虚二次域上按实际理想导子衡量的四分之一次短和界。
 
 - **R2119-balanced-norm-ideals-at-the-imaginary-dyadic-cubic**（已证明）：[完整证明](results/R2119-balanced-norm-ideals-at-the-imaginary-dyadic-cubic.md)。高斯实际层积 P、U=1 时，二标符号判别式 D 有效 ≫P² exp(c log log P log log log P)，c<1/log 2。至多一个可能的虚二次域外有效 ≫P³。移除所有所选系数素后仍有效 ≫P²。
 
@@ -24,10 +26,8 @@
 
 - **R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support**（已证明）：[完整证明](results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md)。真极处四阶超尖型每个指定 f 的同一已见旋转能同时保留任意固定多个给定素数的满幂次，门槛与 p+1 的分解无关。两素时 p>52 即可。典范 CM 轨可固定同一含满三部、阶 ≫log p 的旋转。
 
-- **R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
-
 ## 当前缺口和工作文件
 
-用短理想和同时处理活跃三次分支的外部支撑。
+在含虚二次子域的四次 CM 域上处理非对称理想导子并比较实际不同商域。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
