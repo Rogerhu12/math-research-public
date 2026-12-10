@@ -52,6 +52,9 @@ R274付全部正n≡0(p−1)的真实n!c估值、ordinary shadow全p^h精度和F
 
 R275实际(2,1) signed Euler系统在原A有非zero底胚，但原ground全零；正密度单侧p-primary q能在非平角色降低该胚阶。完整norm/统一整性与有限导类模p^(he+m)的下降均已付，缺的是原e在无穷研究p的独立上界。旧m11 prime-to-p反证不适用于这个系统；非平ray角色阶降也不能反向约束原whole。
 
+
+R276校准实际signed A投影为非零donor因子乘原Kato类，原底胚阶e恰有理cyclotomic fine长度；全finite terminal一步给≤e+1个有向辅助素数后的非平扭中心非零。fine0不等于usual0，终末用真实finite-flat格/局部PT补付。仍没有原e的独立上界；任何辅助降阶及扭后中心非零均不能代替原无穷study p。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
