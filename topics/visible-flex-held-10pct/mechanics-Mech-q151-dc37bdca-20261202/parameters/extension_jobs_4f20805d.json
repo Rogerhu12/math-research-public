@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 647,
+  "batch": 649,
   "jobs": [
     {
-      "name": "observe-H020-K12-to-K24-control-columns-and-origin-of-raw-differences",
-      "script": "observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.py",
+      "name": "measure-H020-K12-through-K36-independent-admissible-chart",
+      "script": "observe_independent_H020_upper_control_space_through_K36_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/observe_H020_original_K12_K16_K20_K24_upper_control_rows_4f20805d.json",
+        "{task}/parameters/observe_independent_H020_upper_control_space_through_K36_4f20805d.json",
         "--plan-sha256",
-        "41fac3f9e77660ce5b25625e5dbb2ee1b4579addd6a1be9e3472e2e308f89147",
+        "29da8cebec6e8157a7b1ec0ff1173e2ccc4feb4b86fc38b5bc4b27feb2d6861f",
         "--cache",
         "{cache}",
         "--grid-dir",

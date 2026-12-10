@@ -429,3 +429,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 648 — H060去程110°至125°的同角两手读数
 
 [原始数值和来源](notes/hand120_4f20805d.md)。从工程根执行 node scripts/H060_convert_signed_upper_moments_to_two_finger_loads_4f20805d.mjs，核4b740ae3…原段；力臂换算与积分不增加平衡场或替代原门。
+
+## Batch 649 — H020独立极片约束空间与自然刚度量尺
+
+[原始数值和来源](notes/batch649_measure_separate_H020_K12_through_K36_natural_chart_4f20805d.json)。在原签六源和参考构形上，逐级将六行与直接逐点求和作对照；用直接行的正交补Q计算‖orth(W)−Q(Qᵀorth(W))‖₂，并测投影自然刚度谱。K12、K36还在Q上单独对角化取归一化因子，列出两套新坐标间范数转换的有限精度数。两套都不是历史W的误差界。大阵只存运行档；命令见参数。

@@ -1,0 +1,16 @@
+{
+  "name": "measure-H020-K12-through-K36-independent-admissible-chart",
+  "script": "observe_independent_H020_upper_control_space_through_K36_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/observe_independent_H020_upper_control_space_through_K36_4f20805d.json",
+    "--plan-sha256",
+    "29da8cebec6e8157a7b1ec0ff1173e2ccc4feb4b86fc38b5bc4b27feb2d6861f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

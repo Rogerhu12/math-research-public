@@ -1,0 +1,24 @@
+{
+  "schema": "q151-independent-H020-natural-chart-v1",
+  "case": "measure-H020-K12-through-K36-independent-admissible-chart",
+  "entry": [
+    "scripts/observe_independent_H020_upper_control_space_through_K36_4f20805d.py",
+    "c31e7cbe65ac1d333eaeafaa242a59412bba684a8c8c6a37fe41a6db9f50a317"
+  ],
+  "storage": [
+    "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+    "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+  ],
+  "source": [
+    "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+    "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+  ],
+  "assembly_request": [
+    "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+    "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+  ],
+  "observed": [
+    "results/runs/48530552693/extension-1-cache-H020-free295-original-K12-through-K36-native-frame/output/H020_free295_K12_to_K36_observed_original_natural_inputs.json",
+    "47c3184ab7c8e144ad08d0aa89c32b6c97292bb86a1f2795cafe4d056dc17b4a"
+  ]
+}
