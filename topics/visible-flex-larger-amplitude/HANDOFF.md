@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 1446c3dfe7571654bffbb9471fbc6ace0f53a965
+Latest README comparison: 0ff39f11451eb61783cf403b2a4dc97232436afb
 
 [Previous full handoff](https://github.com/Rogerhu12/math-research-public/blob/734c8d4a53e35569751dd97f7314d2633c071c3d/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current result index](results.md). R1600 has the frozen initial D4 sphere with $D_0<3.28$, known initial reach, and a $.664$ displacement conditional on reaching its adjacent intrinsic mirror. R1601 gives the whole-metric development thresholds. R1604/R1606 give actual elliptic polar disks and true interface traces. R1610 permits both boundary harmonics; R1614 bounds the true horizontal disk's reach above $.5509$. R1594 and the R1588 polar-stroke sphere remain separate physical inputs.
 
@@ -25,3 +25,5 @@ Latest README comparison: 1446c3dfe7571654bffbb9471fbc6ace0f53a965
 [R1626](results/R1626-a-full-fourier-neighborhood-of-isometric-polar-caps-at-the-inner-latitude.md) gives genuine isometric disks on the entire R1600 cap $x\ge3.5$ for an explicit neighborhood of smooth Fourier boundary heights. All nine original higher-mode traces and their convex interpolations belong to it. [Whole-disk feedback and independent spatial development](notes/2026-12-10-r1626-whole-polar-cap-dirichlet-response.md) give a best sampled Cartesian band Gram error of $.00092112$, with a directly recomputed numerical normal gap of $4.06\times10^{-7}$. Six independent radial-band trials miss the spatial metric after development, with terminal Gram error at least $.030816$.
 
 The fixed full metric between the true R1600 polar caps and the waist, all-time global normal injectivity after gluing, and same-input mesh convergence remain open. R1607 still needs its complete normal tube and two pointwise Gram entries. The free R1594 caps still need a matching thick middle at the same stroke.
+
+[R1627](results/R1627-the-entire-strong-waist-needs-delayed-curvature-recovery-even-with-a-free-pole.md) requires delayed curvature recovery on the complete R1383 long waist, even for a free regular pole. A circular realization of the excluded metric has a full .44 tube. [Entire polar fields and two-axis developments](notes/2026-12-10-r1627-static-stresses-and-whole-position-fields.md) miss the same-metric test and high-amplitude closure.
