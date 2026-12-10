@@ -15,3 +15,13 @@
 本次实际同步：原生 actual git pull --rebase：公2026-12-10T05:04:03.655068+00:00已读dd7f676fc1f277e553669071295339e12cb86b3e，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：density_zero_of_exceptional_moving_supports_in_each_fixed_noncubic_class
+
+**R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class**（已证明）：[完整证明](results/R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class.md)。固定任意非立方类 a、S⊃{q:q|6a}及任意 n≥1，所有大小 n、max≤X 的移位正奇支撑 V 中，能容纳任一原非CM E、任一异常 p>37 的支撑比例趋零；每个好支撑同时覆盖其上全部原曲线/分母/K/p。用真实度一素标记、窄理想类及有限 S′平方类 H，射线商上的生成元单位作用先整体吸收，再对每个 β/I 联合探针得上密度≤|H|2^n(3/4)^m；先X极限后m极限，有限小p窗由gonality+Faltings支付。每个固定a有正密度 singleton 支撑真实承载无穷原 j，避免空计数。固定a/n及孤立剩余支撑仍未逐点解决，不是全局完成。
+
+根全文核验：完全分裂素的全部三种实际标记均计数，度一素理想总量~Li(X)；在窄类条件下用 G_m/U⁺，仅对 β 存在事件作单位不变后提升至独立符号，未假装生成元独立。每对 β/I 的四分之一检测概率及空I的二分之一、有限H与2^n联合界、固定窗Faltings顺序逐式检查。singleton精确支持用非退化迹圆锥和单处互反，旧四圈计算仅作为已证引理。无新数学运行。
+
+本次实际同步：原生 actual git pull --rebase：公2026-12-10T05:04:03.655068+00:00已读dd7f676fc1f277e553669071295339e12cb86b3e，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

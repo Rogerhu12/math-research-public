@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class**（已证明）：[完整证明](results/R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class.md)。固定任意非立方类 a、S⊃{q:q|6a}及任意 n≥1，所有大小 n、max≤X 的移位正奇支撑 V 中，能容纳任一原非CM E、任一异常 p>37 的支撑比例趋零；每个好支撑同时覆盖其上全部原曲线/分母/K/p。用真实度一素标记、窄理想类及有限 S′平方类 H，射线商上的生成元单位作用先整体吸收，再对每个 β/I 联合探针得上密度≤|H|2^n(3/4)^m；先X极限后m极限，有限小p窗由gonality+Faltings支付。每个固定a有正密度 singleton 支撑真实承载无穷原 j，避免空计数。固定a/n及孤立剩余支撑仍未逐点解决，不是全局完成。
+
 **R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three**（已证明）：[完整证明](results/R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three.md)。把移动正奇 v_q(j−1728) 的两探针输入推广到〈2,3〉内全部8个非立方类：2/4 用71、3/9 用239、6/36与12/18 用47。逐域证明 h_F=1、正单位及3域的2处额外类在指定探针均为平方；真实标记 π_q 的乘积符号为负且所有 q 为探针平方即使真实 E[3] Frobenius 为四圈，排除该原曲线每个 p>37，任 K、任分母。窄射线+逐新素Hilbert互反给任意奇数个任大活动素，并同时实现每行两立方类的精确 V；原分母和移位平方类无界。存在性末段的浅极样本不声称满足指定 p 的全部深极条件，表外类及不满足符号判据的原点仍未付。
 
 **R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
