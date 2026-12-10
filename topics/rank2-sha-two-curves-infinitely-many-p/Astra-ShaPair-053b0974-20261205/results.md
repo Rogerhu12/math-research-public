@@ -71,3 +71,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.404.** [Signed supersingular functions and cancellation at negative half-integers](results/R57-four-hundred-fourth-supplement-signed-supersingular-functions-and-cancellation-at-negative-half-integers.md). The full-weight integer bound eliminates all dense half-integer principal parts of the true signed roots.
 
 - **R57.405.** [One list of elementary divisors for both kinds of companions](results/R57-four-hundred-fifth-supplement-one-elementary-divisor-list-for-both-ramified-and-unramified-companions.md). One integral presentation gives the complete eventual spectrum for the two families simultaneously, uniform over unit multipliers even for infinite original primary.
+
+- **R57.406.** [The short inert step for signed ratios, including the phase at a zero](results/R57-four-hundred-sixth-supplement-short-inert-step-for-the-signed-ratio-including-the-phase-at-a-zero.md). Mixed theta traces, Morita gamma and a Hasse calculation fix the phase even at a zero and glue the two half-weight branches.

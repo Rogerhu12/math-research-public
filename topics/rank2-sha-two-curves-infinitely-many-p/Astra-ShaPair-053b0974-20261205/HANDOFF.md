@@ -40,6 +40,10 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-fifth-supplement-one-elementary-divisor-list-for-both-ramified-and-unramified-companions.md)：两族在同一深度 h 最终同群，所有单位倍数共用阈值。循环因子长度均为 $e_i h+t_i$，正斜率为 strict 奇位各两次，末对为 1；有限主部时长因子恰为 $h+\nu_d$ 一对。
 
+## R406：惰性原根合步与中心零点的相位
+
+[全证](results/R57-four-hundred-sixth-supplement-short-inert-step-for-the-signed-ratio-including-the-phase-at-a-zero.md)：同格极化、Morita 递推及 Hasse 算子在中心算出唯一相位。步长 $(p+1)/4$ 的带号原比只须乘 $(\ell/p)^v$ 即属同一解析函数，含中心原零点。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,4 +52,4 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 下一步：比较全部高权群的不变因子，找跨素数的上界；带号矩的全局整除。
 
-最近读点：2dfd6528813e089f780a5706bc9b2d5e9397b900
+最近读点：2766b2ae1f4cc4428405ed1e47440cd4f7ac6d98
