@@ -111,3 +111,5 @@
 - [H=5.89保留两组旧向内球径见证](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：安装后开边检查有效，向内径仍禁止任何合格闭补；仅接口可移装。
 
 - [奇一齐次共法向变换](results/R940-an-odd-homogeneous-change-of-the-conormal-produces-new-worlds-with-their-old-opposite-normal-chord-separation.md)：可随法向改变的真实空间微分保全反向Gauss弦下界；显式凸四次势给全域正且不收缩的新世界族，局部两喷另付。
+
+- [完整U初球与两盘四侧真变向整外圈](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)：D₀<9.741、reach≥.975；原两完整盘及固定正宽外环和接收柱全相同g，双向球.975。闭补若成功同端标>2.9821382、像>.0913；非初相补域尚缺。

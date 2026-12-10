@@ -17,6 +17,8 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## A root：精确实装、紧凑与手性两线
 
+[新U初球](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)D₀<9.741/reach≥.975；两盘四侧整外圈及柱全期真同g，双向球.975。若闭补则同端两宏>2.9821382/.0913。接其余材料全期，禁把仅初相外截断用于动相。
+
 [完整前H](notes/2026-12-10-handoff-before-the-actual-four-step-joint-return-and-the-complete-nonparallel-period.md)保源、父件、输入输出及旧结论，旧步勿重算。
 
 [精确实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：421399ce带权截弧共g，平直出口混曲率三阶非零；fa4f8577接W=.15全螺旋周期，初径<9.906、双向球.9908、标>2.982138、像>.5726，尚开边；旧向内球径反例原点/法向不动，H=5.89闭合已排。仅保新变向接口另接U球/新回程。纵平行及正则共主路已排。
@@ -27,7 +29,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [双格物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)48491184885/art16381295027返51d4a966，焦.984181802、变均值独谱.291748689；36021578/48504706316恒等材图重建能与形导，固定f349联合。
 
-[三图线](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)2e7+82e97→defda八步→eb9ebecc/48483485279/art16384916609四真步返b6f3da0f；拒五暴露焦.99712855（非.990892）、谱.20388753。只接此件15855/7287足，48508253779缺inherited_map_member，零科学步；补实际82e97身份与12成员SHA，5985b3bd绑此物与f349双格物/材联合；工作239×1342+353×2038逐候选，末461×2598继承新足，不借51d4。
+[三图线](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)2e7+82e97→defda八步→eb9ebecc/48483485279/art16384916609四真步返b6f3da0f；拒五暴露焦.99712855（非.990892）、谱.20388753。只接此件15855/7287足，48508253779缺图名零步；b75c267d/48509021156补82e97与12成员SHA，5985b3bd绑此物与f349双格物/材联合；工作239×1342+353×2038逐候选，末461×2598继承新足，不借51d4。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
