@@ -1,0 +1,8 @@
+{
+  "source_commit": "0cfd427a2d521e738f2d8177d8435228b8d6455f",
+  "retained_current_manifest": "results/runs/48538716252/extension-1-measure-two-jet-angular-products-with-reversible-expression-order/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198585328,
+  "registry_sha256": "167cd022d4fb5666954b3cf8964db709641c878a3fce07eed7caa8baf75d7305"
+}
