@@ -89,3 +89,5 @@
 2026-12-10 16:41:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1632补证：The two Schur complements and the fixed old residues。普通Hankel阵两端余子式给出原逆质量读数，并将首回返写到固定旧极点。
 
 2026-12-10 16:41:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：Short CM directions and a convergent double difference。两型固定除数可用次临界短方向实现，真实二差分解在整平面绝对正常收敛。
+
+2026-12-10 16:42:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1637。双素每一非轴斜率的真实整商在两处分歧素数有精确交叉约化。

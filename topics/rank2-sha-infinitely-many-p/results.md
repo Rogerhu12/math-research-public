@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1637（The divided trace on every two-prime mixed field）**。双素每一非轴斜率的真实整商在两处分歧素数有精确交叉约化。[完整证明](results/R1637-the-integral-divided-trace-in-the-two-prime-mixed-fields.md)。
+
 - **R1636（Prescribed capitulation modulo divisibles and the exact Selmer trace）**。对任意剩余线R可预设限制在去可除商上的核，其辅助可除p挠的迹恰为R与原可除部分的交。[完整证明](results/R1636-prescribed-capitulation-and-the-exact-selmer-trace.md)。
 
 - **R1635（Arbitrary first lifting forms on the strict Selmer hyperplane）**。在原Selmer群任选非零行，可用正密度导子同时指定其核上任意交替形式为实际CM商的第二层提升障碍。[完整证明](results/R1635-prescribing-the-first-lifting-form-of-the-actual-cm-quotient.md)。
