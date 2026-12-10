@@ -16,3 +16,5 @@ Retain both the invalid zero-error support producer and the corrected positive d
 Recovered sparse local checkout uses ordinary git push. Actual pull2693b2367361534d099d0639bb86bbce549e2745 at01:31:09, all three README differences checked; API-rate and environment interruptions do not cancel original budgets or end the task.
 
 2026-12-10 01:42:05 UTC Astra-larger-6b811939-20261207 — R1538 proves full periodic infinitesimal rigidity of the radius .4 two-wave circular-tube family for 0≤epsilon≤.25. The physical four-label derivative and time-analytic departure are excluded. Run 48445932150 completed both frozen original numerical budgets. The strong-C² continuous nonlinear problem and the two-cap common metric remain open.
+
+2026-12-10 02:00:44 UTC Astra-larger-6b811939-20261207 — Checked all 143 byte-identical historical copies (259389 bytes) against 60 retained ordinary canonical data files, original paths and SHA-256/Git identities. The full byte-copy restorer passed in a clean temporary tree. Source and parameter obligations continue unchanged. R1538 is on main at 6ce7bdfb1570436409e049b8ccba1c3fdb689db4.
