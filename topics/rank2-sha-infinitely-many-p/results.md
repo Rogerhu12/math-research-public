@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1722（A fixed Wronskian reads every ordinary cylinder of the original and reference measures）**。固定 Wronskian 给原和参考两行在各层的矩行列式，所有层合计至多 175 个例外，密度一时无例外。[完整证明](results/R1722-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md)。
+
 - **R1721（The exact first moment of the entire relative point lattice and a double derivative test for usual finiteness）**。在整相对点格上，野一阶与驯一阶的混合矩生成原有理点格乘原有限商阶的平方根，若原主部无限则全零。[完整证明](results/R1721-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md)。
 
 - **R1720（One high wild point orbit represents every original Selmer class at each prescribed precision）**。普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。[完整证明](results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)。
