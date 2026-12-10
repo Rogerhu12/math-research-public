@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment**（已证明）：[完整证明](results/R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment.md)。全部原 p>37、任意 K 与分母。每个具体平凡特征 p 或 p² 新形式、每个 4p 或 4p² 二标号型的 δ 扭，都在原射影域有非挠点。J₀(p) 在同一 p+1 次邻域秩至少其维数。外正非三接触迫每个 f 有满三部分原旋转零，含 CM。惰二三惯且 δ 未歧时每个上述正则主系列 4p² 系统都有二阶零。
+
+真实 K 在 q≥5 歧时另给指定反射号的非二次旋转。原射影域未加任何辅助扩张。每个 f 的旋转允许变化，仍需统一排除该族必同时消失。
+
 **R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime**（已证明）：[完整证明](results/R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime.md)。二标符号扭中，真极点激活每个奇部非平凡的主系列惯性提升。实际 K 在 q≥5 歧时，高斯分支激活每个指定剩余诱导对的全部相容提升，含整 J。两接触并存、p≡3 mod 4 且原二标号在 p 分歧时，根号互补，含 p+1 为二幂。
 
 按嵌入区分实际剩余表示，未假定每个局部类型的全体新形式都有相同的投影。高斯分支来自原 K 的真实分歧。
