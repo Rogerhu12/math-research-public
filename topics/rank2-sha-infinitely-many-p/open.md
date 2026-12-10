@@ -8,18 +8,19 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
-## 当前优先接口：同一理想的统一容量与固定几何类
+## 当前优先接口：原理想的全尺寸容量与同一几何类
 
-真实参考可取 $R_*=a_{22500}/a_{22500}(0)$，仍保同一个 $F'_p(0)$，固定载体为秩零 $E_{144}$。原非平三次槽、$\mathbf Q(\sqrt[3]{10})$ 的 degree-$27$ isogeny 及整个 usual 主部均保留。辅助曲线的秩零不消去原未知标量。
+真实参考仍为 $R_*=a_{22500}/a_{22500}(0)$；原 $F'_p(0)$、非平三次槽、degree-$27$ isogeny 及整个 usual 主部均保留。
 
-- **同一个实际 Hankel 理想。** [R1573](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md) 的 $J_m(L)$ 使用原 $U/V$、$90\mid L$、全部非零 $m$ 阶子式的最简分子，且 $x_i+y_j\ge2m$。所有 $m$ 共用一个真实有限素支撑。在 native $p-\chi_K(p)\mid L$ 处，whole usual 主部有限给 $v_pJ_m(L)=0$；无限给 $(1+v_pL)m^2-O_p(m\log m)$ 下界。原 bounded measure 的实际 cyclotomic pole、完整分母及普通 inner-ball limit 给全素 $\log\mathrm N J_m(L)=O_L(m^2)$。局部上界二次系数为 $D_p^2(1+v_pL-v_p(\zeta-1)+1/(p-1))$，$D_p\le2p^k$，尚未随 $L$ 统一。
-- **变步长的确切阈值。** [R1575](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md) 定义 $C(L)=\liminf_m\log\mathrm N J_m(L)/([F:\mathbf Q]m^2)$。若只有有限个 ordinary 好素，则任意固定 $90\mid k$ 的 $L=kn$ 区间平均至少为 $[\tau(k)-\tau(k/3^{v_3k})/2]\log X/[F:\mathbf Q]$；保 split 条件的 Fan–Pollack 序列更迫 $\limsup \log(1+C(L))\log\log L/\log L\ge0.6736\log2$。现在须从同一个固定代数微分系统或原完整 measure 得到严格较小的统一上界。逐素选不同子式已通过真正的 numerator ideal 处理；固定有限素支撑本身仍不控制指数，增长秩的外素例外不能删。
-- **固定惯性几何与 native 分量。** [R1574](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md) 已识别同一有理 $\pi_{144}$ 向量及两条完整 $\xi_{10}^{\pm1}$ toric 旧线。原 $F'_p(0)$ 精确为其 slope-$1/2$ 边界分布在固定 CM 端点 $(\infty,0)$ 的积分；全 Mellin 变换保原 $225/22500$ 两因子。Cauchy 微分保每条 annulus 的实际 residue 和全部 away-Hecke mass 修正。每个旧态的全壳频率为固定均匀质量加 $O(hp^{-h})$，primitive Fourier 总能量精确为当前平方均值减 $p^{-2}$ 前层平方均值；某 compatible tame 分量非零已付，原题的 tame $=1$ 份额仍未分离。须算真实 pair correlation，或给保原 marks 的固定 motivic 周期；不能把所有 tame 的总能量当原一导非零。
-- **同一 ordinary 全系列与 global Robert 类。** [R1572](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md) 保 $(f_{144},g_{300},g_{300})$ 的真实 $(10,81,1)$、$U_{10}$ 和迹。同一有向旧向量的 bounded ordinary 边界整个 $\widehat\Theta$ 等 unit 倍原 Hsieh $++$ 系列；Agboola–Howard 的 global localization 注入与两真实 regulator 给 augmentation DVR 中 $z_{\rm Rob}=U\widehat\Theta\,\kappa$，$U$ 是 unit。这不是另选生成元，但 $\widehat\Theta'_p(0)$ 和底层 $\kappa(0)$ 非零仍待证。异号 constant slice 的两种 trace 共用同一未知系数；固定 $7$-unit 的 raw Fourier 值和有限 valuation 截断均未通过最终投影。继续找实际横向 cup／Selmer 上界，不能只并列另一个非零表示。
+- **同一 Hankel 理想的全尺寸界。** [R1573](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md) 的 $J_m(L)$ 保原 $U/V$、$90\mid L$、全部非零子式、正尾及同一个固定规范坏素集；所有 $m$ 共用有限素支撑。[R1575](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md) 已用整 Padé 左逆和真实双 primitive 证明：若第一层任一质量或一阶矩非零，则全部 $m$ 的 $\limsup e_m/m^2\le\tau=1+v_pL$，native 时是极限等号，无须矩是单位。一般首活动深度 $h$、$d=p^{h-1}$ 个父盘中 $s$ 个真实活跃，全部 $m$ 上界为 $(d\tau+v_p(d!))/s$。各盘的双边多项式测试都来自同一原整数网格；不同素数的稀疏子列问题已解决。仍须控制实际活动深度、占比与全素支撑。
+- **变步长的具体阈值。** 定义 $C(L)=\liminf_m\log\mathrm N J_m(L)/([F:\mathbf Q]m^2)$。若 ordinary 好素只有有限个，固定 $90\mid k$ 的步长区间平均至少为 $[\tau(k)-\tau(k/3^{v_3k})/2]\log X/[F:\mathbf Q]$；保 split 条件的 Fan–Pollack 序列更迫 $\limsup\log(1+C(L))\log\log L/\log L\ge0.6736\log2$。须给严格更小的统一上界。全尺寸局部界可以在同一有限支撑求和，但其素数、深度和支撑成本仍要支付。
+- **native 分量已分离，中心一导未证。** [R1574](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md) 的完整 toric 旧线、Cauchy residues 和 Hecke mass 修正均保留。真实 native Gram 在每个粗 wild 圆柱上给正的 primitive 能量，深层每个 primitive 角色非零；全位移相关给原频谱的连续正密度。它们尚不证明平凡 wild 处 $F'_p(0)\ne0$。[R1576](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md) 的固定环面谱在所有惯性素数相同，其原中央复 Euler germ 阶为二；不能把复解析延拓当作 $p$-进中心极限。
+- **一个全局点同时读取多个研究素数。** R1576 的原十二左单位轨乘积 $\Omega_N\in K^\times$，同一归一化后同时逼近每个研究位的原切向，无须取根或乘 $\operatorname{lcm}(p+1)$。原整分子 $m_N$ 在所有坏研究位被 $p^{2h_p}$ 整除，固定 $89$ 可保非零。各 split-place 的完整旗格估计已付；要压的是全部外部赋值合计的真实高度，不能把有限地点的节省当作总高度界。
+- **ordinary 原类与已实算的 opposite 障碍。** [R1572](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md) 给同一全系列及 $z_{\rm Rob}=U\widehat\Theta\kappa$；原 $\kappa(0)$ 或 $\widehat\Theta'_p(0)$ 的非零仍待证。[R1577](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md) 的固定 $K_2$ 类 $\Xi$ 满足 $\operatorname{Fitt}_0H^2_{\rm rev}(K,T(1))=(\operatorname{loc}_{\mathfrak p}z_p)$，包含零理想。真正 inverse Robert 矩在 $31,67$ 为单位，故这两处 opposite 全层复形无上同调；这不是原通常 Sha 的证书。辅助 prime-unit 的完整 Selmer 分离已给包括 usual Sha 商在内的对偶，但还要由真实范数关系或派生互反律取得原群的秩上界。
 
-[R1571](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md) 的固定全 Euler 校正、严格过收敛 proper CM 投影，以及原 $u_{n,c}$ 的饱和 Kummer 块仍可用；坏 $p$ 迫这些块在 $p$ 全裂，但全局独立未给局部矛盾。固定数域内的 $\log_p(u_{n,c})$ 尚不是可直接套固定代数连接定理的同一代数形式芽。
+[R1571](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md) 的固定全 Euler 校正、proper CM 投影与饱和 Kummer 块仍可用。原 $\log_p(u_{n,c})$ 尚未成为可直接套固定代数连接定理的同一个代数形式芽。
 
-以下保留各入口所用的完整原定义和此前已经关闭的替代步骤。
+以下保留各入口的原定义和此前已关闭的替代步骤。
 
 ## 一、固定惯性曲线：保原数据的矩阵
 

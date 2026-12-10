@@ -21,3 +21,9 @@
 固定Xi=Eis_M^1(Tr[Ω/90])的真实p-regulator给Fitt0 H²_rev(K,T(1))=(locπ z_p)，含零理想；两变量整perfect复形的cofactor向量保留全global index，Kings比较付清所有Euler/旧因子。Actions 48483150377直接原648轨核p=31、67的逆矩为unit，故两处opposite全层acyclic；未把它当原Sha的非零证书。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
 
 实际同步：2026-12-10 06:19:13 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **afde228e5a379511d74d80a768f99456decd5def**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 继续执行与已核证据
+
+登记213的完整Actions日志已核：48486333585 / 148946036536，五条证明逐条真实拉取、提交、推送成功。限流退避后恢复；本机旧临时工作树消失，现重新部分克隆。当前重排open/GAPS以全尺寸Padé/多盘界、native Gram、原多位乘积与固定K2整Fitting为准；继续研究原中央一导及全局统一成本。
+
+实际同步：2026-12-10 06:45:26 UTC，本会话在 /tmp/rank2-sha-root-0645 原生部分克隆实际 git pull --rebase origin main；已读 origin/main **cbd691eb1a981e92672aef47e62b4b2ba92d481f**。根 README blob b9484a599d60e395cafa7258690df32bca330fc2、课题 README blob b886e004cde6a04de19351954aca986d939db3bb 与前次已读相同，diff 均为空。

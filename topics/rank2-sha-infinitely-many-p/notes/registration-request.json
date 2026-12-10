@@ -1,47 +1,32 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "68992f065cc3a79f789b6b83e6f15dcfdfd57a20",
+  "reviewed_commit": "cbd691eb1a981e92672aef47e62b4b2ba92d481f",
   "supplements": [
     {
-      "number": 1575,
-      "source": "notes/2026-12-10-the-finite-first-layer-hankel-pencil-and-recurring-large-minors-of-the-original-physical-ratio.md",
-      "source_blob": "cfb7852a5db07f6eafeef61bc71e190ed509cd73",
-      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
-      "title": "The first-layer Hankel pencil on the original grid",
-      "summary": "真实第一层质量及一阶矩给有限Hankel pencil，非零行列式经完整Toeplitz带、wrap有限秩与Smith秩在每个q=p^H产生m=aq+O(1)的原网格大子式；包含实际首项阶δ对应的两个normal indices，未把抽象盘矩冒充原测度。"
-    },
-    {
-      "number": 1575,
-      "source": "notes/2026-12-10-the-residues-of-the-hankel-pade-matrices-and-the-full-quadratic-limit-at-an-active-first-layer.md",
-      "source_blob": "9745ef2dcb318535a1c1440768b1833ca1eee89a",
-      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
-      "title": "The full quadratic limit at an active first layer",
-      "summary": "第一层任一真实质量或一阶矩在特征零非零，就由端点残数的Gauss整Padé左逆、原双primitive全部带及固定精度逼近得到全部m的limsup e_m/m²≤τ=1+v_pL；无须该矩是p单位。native步长与已证下界合成极限τ，解决此情形分别取稀疏子列不能求和的问题。"
-    },
-    {
-      "number": 1575,
-      "source": "notes/2026-12-10-simultaneous-active-disks-in-the-full-determinantal-ideal-of-the-ordinary-and-signed-hankel-ratios.md",
-      "source_blob": "99a08bf3fb994814851de537312ed3e9a904843d",
-      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
-      "title": "Simultaneous active disks in the original determinantal ideal",
-      "summary": "首活动层h、d=p^(h−1)个parent中有s个真实active时，固定过收敛Vandermonde多项式同时逼近全部盘idempotents，双边测试都回到同一整数网格，给全部m的limsup e_m/m²≤(dτ+v_p(d!))/s。s=d时native极限τ+v_p(d!)/d；single-support盘亦给全m系数τ+h−1。"
+      "number": 1577,
+      "source": "notes/2026-12-10-auxiliary-norm-one-prime-units-separate-the-full-ordinary-selmer-group.md",
+      "source_blob": "044bc0be4a100bbdc25486efb48df67b92004f0b",
+      "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
+      "title": "Auxiliary prime units separate the entire finite Selmer quotient",
+      "summary": "同一个inverse CM全局类η及auxiliary范一单位，在任指定p^a精度以真实compact杯积生成整个H¹(G_S,T/p^a)对偶，含usual Sha商；strict版可一组辅助素贯穿所有a。四tame字符、Heisenberg中央Frobenius、两p位及旧位frames全部支付。辅助行数仍依未知Selmer维数，未给秩上界。"
     },
     {
       "number": 1577,
-      "source": "notes/2026-12-10-the-inverse-character-robert-unit-and-the-opposite-selmer-obstruction.md",
-      "source_blob": "f3fd7ef975e05bf2768ac4b2b8e4a66a65de7fdc",
+      "source": "notes/2026-12-10-first-higher-norms-of-marked-prime-units-and-their-cup-products-over-split-auxiliary-layers.md",
+      "source_blob": "6436a88be3c92385a476d2d96341ff21b83d041b",
       "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
-      "title": "The inverse-character Robert unit and the opposite obstruction",
-      "summary": "原648旧轨的Robert unit U91在inverse tame整局部对数坐标中，以k=p−2的同一CM Eisenstein trace检测opposite H²_rev(T/p(1))。有限层Gras、完整椭圆单位生成与marked局部index共同给精确unit等价，且unit时所有p^a target消失；这不是原CLS的k=p矩。"
-    },
-    {
-      "number": 1577,
-      "source": "notes/2026-12-10-a-fixed-motivic-class-for-the-opposite-selmer-ideal-and-two-nonzero-local-regulators.md",
-      "source_blob": "a6c243d19adba5b141b9bdc1c55d604587cdf80c",
-      "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
-      "title": "A fixed motivic K2 class and the exact opposite Fitting ideal",
-      "summary": "固定Xi=Eis_M^1(Tr[Ω/90])的真实p-regulator给Fitt0 H²_rev(K,T(1))=(locπ z_p)，含零理想；两变量整perfect复形的cofactor向量保留全global index，Kings比较付清所有Euler/旧因子。Actions 48483150377直接原648轨核p=31、67的逆矩为unit，故两处opposite全层acyclic；未把它当原Sha的非零证书。"
+      "title": "The actual Rubin–Stark first higher norm in the elliptic coefficient",
+      "summary": "无条件MRS把同p-unit动机的真rank1 Rubin–Stark单位首高范数降为u(indℓ(v0)vℓ−indℓ(vℓ)v0)，主系数可选为单位；不是另造局部Kummer读数。opposite单位时同一上层η_L由整Shapiro唯一定位，真实B_j在原椭圆H²满足ΣB_j=0和−ΣjB_j=dℓ∪η，新增vℓ项未被删除。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1578,
+      "source": "notes/2026-12-10-the-tree-energy-of-the-actual-support-and-the-local-hankel-coefficient-on-unequal-residue-disks.md",
+      "source_blob": "770899006ed2c66e1b07a94d78c43d6aedc4c6b6",
+      "result": "results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md",
+      "title": "The tree capacity and first active layers of the physical Hankel measure",
+      "summary": "原measure的任意有限不等深支撑cover上，两低矩各零时，正有理树电流c_i及能量E给全m limsup e_m/m²≤(τ+E)/Σactive c_i。单个全局多项式的双半径Weierstrass/CRT展开将全部盘测试同时拉回原整数格，含p整除分歧次数。全active时native惯性极限τ+E，普通在L≥τ+E时同样；未假定真实活动电流随p统一。"
+    }
+  ]
 }

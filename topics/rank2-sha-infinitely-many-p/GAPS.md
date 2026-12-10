@@ -9,13 +9,13 @@ $$
 
 ## 最近推进后仍须付的共同非零
 
-同一个原 $J_m(L)$ 现在已有所有阶数的 native 二次下界和全素 $O_L(m^2)$ 上界，见 R1573；没有再把各素不同子式的估计相乘。主缺口转为二次系数 $C(L)$ 对 $L$ 的统一增长控制。R1575 的固定 $k$ 平均给无界的 $C(L)/\log L$ 必要条件，保 split 素数的 Fan–Pollack 构造进一步给坏素几乎全部时的下界常数 $0.6736\log2$。严格更小的上界足够，但当前单 pole 的局部 $D_p^2$ 及全素支撑还未提供它。需支付首个真实 finite-character 非零层和同一原测度的全局成本；只有有限支撑不能估计重数。
+R1573 的同一个原 $J_m(L)$ 已有所有阶数的 native 二次下界和全素 $O_L(m^2)$ 上界。R1575 进一步消去第一层的 pole-degree 损失：任一真实质量或一阶矩非零时，全部 $m$ 上界系数就是 $\tau=1+v_pL$，native 时上下界相合。首活动层 $h$ 的 $d=p^{h-1}$ 个父盘有 $s$ 个活跃时，全尺寸上界为 $(d\tau+v_p(d!))/s$。整 Padé 左逆和双边盘测试均回到原整数网格。这些界可在同一有限支撑求和；真正待付的是随研究素数、活动深度和步长变化的总成本。若好 ordinary 素只有有限个，变步长必要增长仍为 Fan–Pollack 常数 $0.6736\log2$，须有严格较小的原 $C(L)$ 上界。
 
-R1574 的两条完整 toric 旧线已位于同一个固定 $\pi_{144}$，原一导精确等标记 CM 端点间的 Cauchy 积分。各壳所有旧态等分布与完整 primitive Fourier 总能量均已付，且真实 annulus residues 在正比例圆柱上精确有 valuation $-h$。仍缺 native tame $=1$ 的份额及平凡 wild 处的一阶非零。全 tame 总非零、不同辅助素 divisor 的独立性和同一个 Hecke 标量的更多表达均不填此缺口。精确增长排除的是有限树商上 invariant scalar differential；它不排除带固定系数晶体的向量值几何解释。
+R1574 已分离真实 native tame 分量：每个粗 wild 圆柱上的 primitive Gram 能量为正，深层每个 primitive 角色非零，完整位移相关也已求得。仍缺平凡 wild 处的原一导非零。R1576 的固定环面谱及其复 Euler germ 保完整 $225/22500$ 两因子；原十二轨乘积 $\Omega_N$ 又同时读取多个研究素数的切向。坏研究位给同一个整分子的平方整除，$89$ 保非零，但全部外部 split-place 的真实总高度还未压过这些整除。复谱正能量、复中心二阶以及有限地点的高度节省均不自动给原 $p$-进一导。
 
-R1572 的同一 ordinary 全级数现已接到真正全局 Robert 类：$z_{\rm Rob}=U\widehat\Theta\kappa$，$U$ 为 augmentation unit；所有 Artin 变量、primitive Euler 和 regulator 比较均在原定义上完成。尚须排除 $\kappa(0)=0$ 或 $\widehat\Theta'_p(0)=0$ 在几乎全部 study primes 发生。非零 Beilinson–Kato 生成元、异号两 trace、另一个 Artin 表示的非零类都不能直接给原几何系数非零。横向配对必须有到原 Selmer 群的实际映射和秩上界。
+R1572 仍有同一全局等式 $z_{\rm Rob}=U\widehat\Theta\kappa$。R1577 的固定 motivic $K_2$ 类和 inverse Robert unit 已精确识别 opposite 整 Fitting 理想；原旧轨计算在 $31,67$ 证明该 opposite 复形全层无上同调。辅助范一单位还可分离全有限 Selmer 对偶，包含通常 Sha 商。尚须通过同一原类的范数关系、有限—奇异比较或派生互反律得到秩上界，不能由一个不同 twist 的单位或依未知维数选出的分离行推断原 $\kappa(0)\ne0$。
 
-R1571 的同一固定 Jacobian 对数、全 Euler 校正、proper CM 投影及饱和 Kummer 块继续保留。其 $\log_p$ 实现随 $p$ 变；既有完整 Cartier／Gauss–Manin 计算尚未把原一导零等同为固定代数连接的 p-曲率零。新输入须补这个实际接口，不能重述现成的非原行单位。
+R1571 的固定 Jacobian 对数、全 Euler 校正、proper CM 投影及饱和 Kummer 块继续保留。其 $\log_p$ 实现随 $p$ 变；原一导零尚未等同于固定代数连接的 $p$-曲率零。新输入须补实际接口。
 
 ## 命题 I：固定惯性曲线的原中央值
 
