@@ -1,0 +1,220 @@
+name: Test the original material equation after removing four measured observations
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_observed_material_equation_residuals.py'
+      - '.github/workflows/exact-nearby-e68-r633-observed-material-equations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  GH_TOKEN: ${{ github.token }}
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  feedback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify the two rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the exact reader before opening any physical arrays
+        run: |
+          set -euo pipefail
+          test "$(git hash-object "$PHYS/r633_signed_q_reference_primitives.py")" = 4c5de148f48763cffcdd61fc6717904dfbf2365e
+          test "$(git hash-object "$PHYS/r633_common_wave_equation_posterior.py")" = 1f4607c54e857ada2a4e57ba5e3ed173ac770137
+          test "$(git hash-object "$PHYS/r633_observed_material_equation_residuals.py")" = 1968ef6f7ad91c3d7504f9675e61fe549bcf7b0f
+          test "$(git hash-object "$PHYS/r633_reprice_common_signed_material_errors.py")" = cb4029488476acc9f2d19900f0f50912b599e98e
+          while read -r digest name; do
+            test "$(git hash-object "$PHYS/$name")" = "$digest"
+          done <<'PYTHON_OBJECTS'
+          2d41ea6c90c57a1249de07921d769bd0b28cacd1 material_terminal_actual_field_phase.py
+          54b3a4e4e56cb4b38493ab06e9d7155fd468ecb9 material_terminal_actual_phase_eta.py
+          2836334b638b8b1f127d444191107614d661ce81 material_terminal_all_radial_recovery.py
+          11f2b5f9356d50bd874f78c239acfeeea4cd0774 material_terminal_bk_physical_responses.py
+          5112a18c30cfc272e68ad9c9f2ccb132dd09cd8b material_terminal_centered_scalar.py
+          fca5d07df8a6b778405e3afef10bf7bdb12335bc material_terminal_complete_dilation.py
+          da228f02d993403c215cf056d8a242673f07b1cf material_terminal_critical_radial_flux.py
+          dc5716643dd4ced870c003d4b7b8b7e911e8db2f material_terminal_design.py
+          f89395f7859b62d773b63709a1931fb9eba458a0 material_terminal_directed.py
+          cc08efcbe05edf83304e177594d09bb19f399773 material_terminal_directed_rayleigh.py
+          68f45f9bc5c09210dfb8d04c5aedcae1531a40c8 material_terminal_dyadic_blocks.py
+          9294e16e4fd467685041240e4bc79369bbc1d4fc material_terminal_envelope_inertia.py
+          249372a61b99cc64e6a432345f9021ab61425080 material_terminal_explicit_trial.py
+          7839ef79b944fb997abeee04131d7b2053c790c1 material_terminal_form_change.py
+          1a2e73737e8e80dc8efbaf8739199080d348713a material_terminal_full.py
+          be35538d5df46cc14ceb3e780df6f8242880abff material_terminal_joint_radial_border.py
+          2726127712dd1c5dcdf5a3e865b4b3aaed13e3af material_terminal_lift_residual.py
+          ea1deb1586b24dfd19626b03fb5be68013f3e35b material_terminal_load_budget.py
+          de8976f43aaf55c5580838669b9f8512a013432b material_terminal_matched_endpoint.py
+          52f3e3e889a3e1bc67c1783d76e9d3a4fa034b30 material_terminal_matched_segment.py
+          749521ecdc544b9fb434a70b53eb2d740ca44911 material_terminal_matched_source_merge.py
+          ebf14ea8e2e48d16e0d827a92a393bd8fca30a88 material_terminal_merge_backward.py
+          de852eea7fe6730356d4e0c68b87a2feff682e8d material_terminal_moments.py
+          ee3e75da0d372e2c26dd59bed1fffc6b578c061d material_terminal_p.py
+          182c47afa862409881b549dbda42bfbdde4377d9 material_terminal_panel_grid.py
+          6377ace2ef794b645b1444eeef7f29f6c7e80a90 material_terminal_phase_chart_derivative.py
+          4cc7af72b25caa93c06697e0048cf72a8212af8c material_terminal_phase_radial_complement.py
+          8938e5776a97c9b1cff15214e72408a16e3d6767 material_terminal_phase_row.py
+          ee759e37484250725fc98fb3f09be51e64e56af1 material_terminal_radial_complement.py
+          4f7fc340918d8b7d4bcf2d7eec82ff3b206d21d4 material_terminal_real_label_density.py
+          f6b33a86bdab35700389eff65179ddaf8092264e material_terminal_reference_action.py
+          5c16cec3e2e10b1c4b393288086f696c4c4a603e material_terminal_refined_source.py
+          ebdb16988b2957ebab1c605a33b3832a35d0c4d4 material_terminal_segment_backward.py
+          9fe824d09532058e96dcf95a254e1b48713f93af material_terminal_selected_interface_gram.py
+          00dfe8542c9801cd6f0b775611380b432db44ec7 material_terminal_signed_subspace.py
+          7c38c576d8d973dc72eec2783287661d781bee0d material_terminal_small_interiors.py
+          de80af73cf82c370332b997f8202ff843b918cbd material_terminal_wave_energy.py
+          706905981eff78c0fcca678c12244a2603791436 material_true_turn_ports.py
+          0cea387215537284eeee508b55d11faa68b592e7 material_two_turn_meridian_center.py
+          47b791f39d0330fb21dec4616d222f3241dc5cdc r508_material_scalar.py
+          e2744cf577fe1e568a64b4dbee9ba7ef6c7cdf56 r596_full_wave_low_adjoints.py
+          a6d96cb6d57aa324398b7e152864e05c7f6a11bc r596_p6_low_adjoint_primitives.py
+          6c1c214edbbb53a75b40cc214d97e1edbac3e47c r596_refined_compact_control.py
+          e186cf97ee4d9e0b852a9e8d82729803112de53a r596_selected_meridian_adjoint.py
+          278cf4cccb184d5f5e02ff19059587e592fbe6aa r596_signed_quadratic_wave_loads.py
+          5d7398d27d54da2bfa80ee96c4887b4a912fd670 r607_explicit_two_wave_sources.py
+          55d56d87307b89a5bd187ca6551ec5feb8043881 r607_negative_gauss_time.py
+          b3971a1bd7b118c5a537c09a6c3de15431c1e859 r607_negative_wave_reference_residual.py
+          3b22c8d7f69298aa211b40323406d3c2ce9ccee8 r607_negative_wave_trials.py
+          52cb966788c1bce7c2e06ce8121215dfbe318876 r607_north_conormal.py
+          5adb64d18a015db7525b03231a9929ea8fa9a385 r607_south_angular_pressure.py
+          957f390fcb51fe85a7f5016c157c0799125d53da r607_south_conormal_witness.py
+          86e187b0b8e8927456aad890191a6957d1dea7cd r607_south_physical_dtn.py
+          8ebc77e9a6578db59ffc5010572b2696aafa5a40 r623_actual_body_transfer.py
+          967c339e5316490ceabcf4966c28cc6652952833 r623_actual_principal_reserves.py
+          21d04b4978f13f7029371480389a232cdb7eb295 r623_adaptive_cap_wave.py
+          1f19ddcbdb53c688994478cacf94a0a4b9cd89b7 r623_adaptive_reference_residual.py
+          6745451d6d59c8db782319930755d393697f9713 r623_adaptive_terminal_matrix.py
+          e613ba043d1b8ad4bcb74047b2bf85d926f29d76 r623_adaptive_terminal_readings.py
+          fb97758508c6b2f2629524b3a7502e23d2ba88af r623_broadband_low_turn_loads.py
+          e0ba694e72adfb716bf8b7f35af5bb742fd75c55 r623_common_bernstein_material_forms.py
+          de489c882206cdeb45e47391c46c2bb5b66a01ca r623_complete_high_material_pair.py
+          f37427ffa2e660b79b9c1e2621b09ba9e67d6db0 r623_complete_scalar_source_and_root_slivers.py
+          07a11d19599a6580456c3ff1d355286ae49b7e7e r623_complete_southern_defect.py
+          b2f1ad48ee5a229fbc8e8d16f50c6e91c57cedc5 r623_corrected_positive_row.py
+          ce3a4f22e59db00b59de2435807daed9a1fb48a9 r623_corrected_two_turn_trial_matrix.py
+          2d3e687d46b7350c436495f54e99d09dc9784f1d r623_correlated_material_tests.py
+          0f86a8226fc22af8f3a246632afc086481b172a6 r623_endpoint_measurements.py
+          465704f67b4e72c3046523d4d2ae29148a0a7793 r623_full_scalar_material_columns.py
+          f5ff8e636f729b2880afd5101c643540f2c0ce24 r623_local_potential_witness.py
+          7e34ce73c9e8eba18ef1ebe10c32027086b8e1c5 r623_material_gram_dual_residual.py
+          62230018ea51ca2a695752741a3891844b57a0fd r623_material_probe_borders.py
+          92bf27d7067e7f6123ed4ad5aceddd83ec483475 r623_material_probe_scalar_sources.py
+          7134cca6af694b1f397900f69f89a16e337c8eb0 r623_native_reference_material_defects.py
+          1e40a7c4a945b2c76ad7804494418a8ceb87986c r623_negative_material_bilinears.py
+          648d253c812c0b4822f2a25c033b5fdb16e3bccd r623_negative_material_loads.py
+          3ac87d7b52053bd150e37e9f0fe4a7dd23b79e53 r623_negative_residual_material_weights.py
+          d7951f4ddc1e1208d39af5c7355c9dd2cccb1bff r623_north_material_coefficient_grams.py
+          026d8edd162e602aa4bab6d28819666e350ddb14 r623_north_material_mixed_centers.py
+          69572eaf5146ace6cfa4d94b5af4ba57ca09b258 r623_north_material_turn_basis.py
+          c04f657eaf4c59f69765ff434d953fc79382e1dc r623_north_tight_mixed_evaluation.py
+          4b8eb29344f0bd40803cf7f44cdb851b6928984d r623_north_two_complete_high_trials.py
+          2d63c9b4e6a960ab4c5020f03c602d835b57cdfb r623_north_weak_gauss_and_polar.py
+          a5337b7d453b562493f639c7afd0dae3bd067b28 r623_ordered_turn_material_reactions.py
+          5e122f585509bd06ec2cec0b335b23cfbc8ace74 r623_original_material_turn_correctors.py
+          ed60e9c1995763464a825e2797a1acebbc8e67d5 r623_original_wave_phase.py
+          2b0a3c95356ceb9a435c17f2d2060f69f923a4d7 r623_physical_correction_and_passive_differences.py
+          24fe0f813e82debfceaeb10a0c2312900268ff9d r623_positive_material_fields.py
+          c4730285d4576e0410159c0cab0f8b98790ef9c7 r623_positive_native_material_source_prices.py
+          85ed69bfbe8094936dcd0bf01e8a98ed751585d9 r623_remote_equilibrated_residuals.py
+          2d5ff8a3fe508a61376f0af92595f6dc23123f27 r623_remote_positive_ports.py
+          abdd24cd352a40e2b6258ab5a0e0817c0eaadcb8 r623_remote_positive_trials.py
+          90b093780e310f47c401d779c11e0ba25ea93cd8 r623_remote_radial_bubbles.py
+          a38113fd92546b59808a3d2c6145855ab6ef3eb8 r623_south_material_turn_basis.py
+          b555180d4151e1e038956e7966418c924337a726 r623_two_material_responses.py
+          59d553c9457130c9c4f9d709d5abb2b39da2a6fa r623_two_physical_turn_trace_prices.py
+          8aecd1298b237e025af52ca9ab0adc2e6b3bfcdb r623_typed_material_pairings.py
+          6347ae69086f541fce52bf62e2354fe663e7a06e r623_wave_parameter_actions.py
+          d091eb6c2676e1fc2b69056d9506e52f29531de4 r623_wide_physical_pressure.py
+          424d421b8d9ac4c337cae2312b318593addd37e1 r623_zero_turn_observation_residual.py
+          4c52dc9653b07f88f02d5260ecc765137e45a0bb r623_zero_turn_observation_trials.py
+          118b9b7d46fb98b6d002ef74e29e44bca2433e78 r623_zero_turn_physical_pairings.py
+          162834dd7cefb3c6f0192f29ac1690e1cbb8ad5f r633_closed_four_meridian_responses.py
+          bec615a676fa1ff7e4c1c81d44a2a3338c0676af r633_closed_positive_material_forms.py
+          cca5576e5bb37df462ee006f41af761ed007de96 r633_closed_scalar_response_posterior.py
+          9c3190e1b1855eccf2a8524585d71cdba6d04770 r633_closed_trial_meridian_changes.py
+          826a66ccc367c66232c2b70bb66e15cb55eaeb38 r633_coalesced_negative_waves.py
+          1f4607c54e857ada2a4e57ba5e3ed173ac770137 r633_common_wave_equation_posterior.py
+          b8b74b1da8b2a4655620e58b21d5c2ef946708c8 r633_conforming_negative_waves.py
+          85818c7fbc3f80102a796d515ad225ef0079559a r633_distributed_adjoint_material_responses.py
+          2dd2665b63e343cd10ba0948e979e31d22305041 r633_distributed_adjoint_native_defects.py
+          3f88bf68d1424f9e00dbee930e8890f4b324e1c5 r633_global_material_observation_certificate.py
+          1bcbc1f0137ef9b0d233bf3c88bb75a1e9509532 r633_global_material_observation_search.py
+          d675ba47d539a8ea5191cf6f952dfe238f680ac1 r633_higher_material_shift.py
+          385f13d74e534d927ba79b6495bcd8a36b2c9434 r633_new_meridian_native_actions.py
+          1968ef6f7ad91c3d7504f9675e61fe549bcf7b0f r633_observed_material_equation_residuals.py
+          eedf24e99507b7b8c7b32bc5e424cef9b1d583a4 r633_ordered_distributed_source_defects.py
+          6410b02dd221edbb248a98df21dd6728dcb35031 r633_physical_turn_jet_choices.py
+          641abcb94e54875c0783fab09268363b515fc880 r633_quintic_positive_extensions.py
+          cb4029488476acc9f2d19900f0f50912b599e98e r633_reprice_common_signed_material_errors.py
+          4c5de148f48763cffcdd61fc6717904dfbf2365e r633_signed_q_reference_primitives.py
+          cb53aec1d0164aebab5bac5cb0a5987349915c70 r633_turn_collar_negative_forms.py
+          4118380666ff90e04ae9e19f8fc8d2ec96c17ad9 r633_two_face_material_gap.py
+          29b0269aea512318d6bd22cc8f7b3fc33ee4fb27 r633_weighted_material_riesz_residual.py
+          PYTHON_OBJECTS
+          python -m py_compile "$PHYS/r633_observed_material_equation_residuals.py" "$PHYS/r633_signed_q_reference_primitives.py" "$PHYS/r633_common_wave_equation_posterior.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Reuse the signed native rows, the four exact observation loads and the subtracted source
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/input"
+          mkdir -p "$base"/{original,seven,weights,extra,mixed,packets} "$RUNNER_TEMP/out"
+          gh run download 48446216899 -R "$GITHUB_REPOSITORY" -p 'four-native-adjoint-actions-*-48446216899' -D "$base/packets"
+          while read -r id name; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/current.zip"
+            unzip -q -o "$RUNNER_TEMP/current.zip" -d "$base/$name"
+            rm "$RUNNER_TEMP/current.zip"
+          done <<'INPUTS'
+          16364822927 qparts
+          16351275975 loads
+          16365753163 subtracted
+          16365352858 previous
+          16291600970 seven
+          16353299408 original
+          16360084835 mixed
+          16198068494 weights
+          16258440697 extra
+          INPUTS
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16347826891/zip" > "$base/domain-lower.zip"
+          python -u "$PHYS/r633_observed_material_equation_residuals.py" "$base" "$RUNNER_TEMP/out"
+          cp "$base"/qparts/*.jsonl "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/out/"
+          for file in "$RUNNER_TEMP"/out/*.jsonl; do cat "$file"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: observed-signed-material-equations-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error
