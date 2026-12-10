@@ -1,0 +1,73 @@
+{
+  "id": 16429048906,
+  "zip": "24572acdf61d510cf91739497388f1e44b89034e50787e9683b9a7a14b5f5d9e",
+  "input": "port/controlled-both-4096.npz",
+  "sha": "b6d74e44d4b10ab18aeb877b083162d494ee080e9908f4969e14f8727a36a472",
+  "order": 26,
+  "grids": [
+    [
+      12,
+      20,
+      56
+    ],
+    [
+      21,
+      34,
+      47
+    ],
+    [
+      32,
+      52,
+      34
+    ]
+  ],
+  "axis": [
+    0.5,
+    1,
+    0.18
+  ],
+  "R": 0.295,
+  "soft_focus": 0.006,
+  "radius_target": 1.463,
+  "pole_weight": 0,
+  "schedule": [
+    {
+      "iterations": 28,
+      "eta": 0.002,
+      "gate": [
+        1.02,
+        0,
+        0.9,
+        6.2
+      ],
+      "slack": 0.025,
+      "gram_cap": 0.075,
+      "gram_weight": 2.35,
+      "gauss": 0.075,
+      "collar_cost": 0.34
+    },
+    {
+      "iterations": 43,
+      "eta": 0.0003,
+      "gate": [
+        2.5,
+        0,
+        1.45,
+        12
+      ],
+      "slack": 0.033,
+      "gram_cap": 0.045,
+      "gram_weight": 3.7,
+      "gauss": 0.11,
+      "collar_cost": 0.9
+    }
+  ],
+  "seed": {
+    "id": 16426990426,
+    "zip": "54b90d0336dc935d1536f10a5f968aee87ab5d9ef06d813511bcccbfc73bfed8",
+    "input": "old/released-rim-cap-1.npz",
+    "sha": "a596d8d5fd30cb9b939467522fdc8ae06ec7816b37515697821df75b58546b6e"
+  },
+  "old_order": 26,
+  "collar_min": 0.0004
+}
