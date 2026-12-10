@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1715（Remove all missing components and recover the point lattice without a constant scalar）**。逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。[完整证明](results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md)。
+
 - **R1714（A compact integral Pfaffian class for every split abelian extension）**。任意分裂交换 p 扩张的紧 Selmer 群中有整 Pfaffian 类，模 p 保留首项的全部坐标。[完整证明](results/R1714-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md)。
 
 - **R1713（The integral point lattice of a split Veronese pencil with constant excess factor）**。额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。[完整证明](results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md)。
