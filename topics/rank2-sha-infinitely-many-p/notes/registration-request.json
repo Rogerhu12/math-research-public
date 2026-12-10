@@ -3,46 +3,32 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1755,
-      "source": "notes/2026-12-10-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md",
-      "result": "results/R1755-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md",
-      "title": "The full split ray pencil and the integral Galois lattice of a single marked value",
-      "summary": "分裂射线的全部斜率读出同一阶数，单个带标记的中心值的完整共轭给出各单侧域的整指数。"
+      "number": 1761,
+      "source": "notes/2026-12-10-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md",
+      "result": "results/R1761-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md",
+      "title": "The cyclotomic filtration of the minimum orbit index and every cyclic capitulation factor",
+      "summary": "无维数限制给出所有浅层最小轨道指数的截断部分和公式和达到最大限制核的每个循环因子。"
     },
     {
-      "number": 1756,
-      "source": "notes/2026-12-10-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md",
-      "result": "results/R1756-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md",
-      "title": "The density of split conductor primes reading the whole original Selmer dimension",
-      "summary": "固定惯性研究素数，分裂辅助素数在所有反分圆深度达到原维数的相对密度为交替满秩概率。"
+      "number": 1762,
+      "source": "notes/2026-12-10-the-original-ordinary-tangent-digit-from-one-residue-field-division-polynomial.md",
+      "result": "results/R1762-the-original-ordinary-tangent-digit-from-one-residue-field-division-polynomial.md",
+      "title": "The original ordinary tangent digit from one residue-field division polynomial",
+      "summary": "以留数域的一个除法多项式计算完整普通首位，给出精确保留相位和升位项的分部求和。"
     },
     {
-      "number": 1757,
-      "source": "notes/2026-12-10-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md",
-      "result": "results/R1757-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md",
-      "title": "The ordinary coefficient primes and the simultaneous horizontal readings",
-      "summary": "普通系数素数也可同时判读全部斜率，给出原维数上界和同一辅助素数对两型多个研究素数的读数。"
+      "number": 1763,
+      "source": "notes/2026-12-10-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md",
+      "result": "results/R1763-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md",
+      "title": "The Frobenius trace polynomials and the first Witt coefficient of the ordinary division kernel",
+      "summary": "真实除法多项式内点由固定 Frobenius 迹多项式给出，端点保留有限相位，并确定首个 Witt 位。"
     },
     {
-      "number": 1758,
-      "source": "notes/2026-12-10-the-one-sided-ray-field-and-the-two-point-quotient-of-its-full-trace-kernel.md",
-      "result": "results/R1758-the-one-sided-ray-field-and-the-two-point-quotient-of-its-full-trace-kernel.md",
-      "title": "The one-sided ray field and the two-point quotient of its full trace kernel",
-      "summary": "单侧射线域的全迹零核在旋转核上恢复原有限层 Selmer 群，去掉两个有理点的等秩矩阵核为原通常有限层。"
-    },
-    {
-      "number": 1759,
-      "source": "notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md",
-      "result": "results/R1759-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md",
-      "title": "The exact second moment of the marked central values at every slope and the whole usual primary",
-      "summary": "两类研究素数的真实标记中心值在适配导子全部斜率上给出精确二阶矩理想及首个非零阶，分别读出原总长和可除余秩。"
-    },
-    {
-      "number": 1760,
-      "source": "notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md",
-      "result": "results/R1760-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md",
-      "title": "The quadratic marked orbit at an arbitrary admissible split conductor and its simultaneous rational divisors",
-      "summary": "先固定分裂导子的整条单侧轨道，所有原主部无限的准许研究素数幂同时整除其二、三阶矩及各共轭。"
+      "number": 1764,
+      "source": "notes/2026-12-10-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md",
+      "result": "results/R1764-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md",
+      "title": "Removing the entire ordinary division orbit from the original tangent digit",
+      "summary": "留数抵消 Fourier 分母，完整普通首位可删除整条新除点轨道，只用固定旧标记与椭圆函数系数。"
     }
   ]
 }
