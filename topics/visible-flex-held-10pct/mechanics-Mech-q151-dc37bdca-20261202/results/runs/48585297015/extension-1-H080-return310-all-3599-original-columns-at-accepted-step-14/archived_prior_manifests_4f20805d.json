@@ -1,0 +1,8 @@
+{
+  "source_commit": "9af6d9be80bfd5411ffed0739885a3e73b245563",
+  "retained_current_manifest": "results/runs/48585297015/extension-1-H080-return310-all-3599-original-columns-at-accepted-step-14/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1769,
+  "tracked_directory_before_bytes": 198248792,
+  "registry_sha256": "52a0f975eff1b9aab9b0df431e7ab78e336960030eca7fe22d2f3c10d0005205"
+}
