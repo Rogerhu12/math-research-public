@@ -325,3 +325,5 @@
 2026-12-10 11:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589补证：One genuine three term CM reference。在原系数域保原目标和一导，单一真三项CM参考加原参考已可消外素并达到native整盘分配界。仍非原单矩阵上界。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:04:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1588补证：Prescribed traces from actual rank-one Heegner lines。实际反射固定轨道给预设原有理点的精确迹。研究p处两个非分歧次数不同时有真局部二次非零，反向Gram秩精确；仍须接原Kato系数。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:38:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589补证：A fixed family of genuine references at every stride。固定有理二参真CM参考在任意步长排完非原生处；原生坏位所有尺寸二次率精确为1+v_pL+v_p(d!)/d，其中d为首检测层的子盘数。完整源稿已逐字收录正式证明。

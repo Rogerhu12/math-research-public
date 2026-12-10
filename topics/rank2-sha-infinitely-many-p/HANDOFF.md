@@ -51,3 +51,9 @@ I^j 真平tame投影越过第h圈当且仅当每个模p^h单位类的前j个对�
 实际反射固定轨道给预设原有理点的精确迹。研究p处两个非分歧次数不同时有真局部二次非零，反向Gram秩精确；仍须接原Kato系数。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
 
 实际同步：2026-12-10 11:04:51 UTC，Actions run 48531620799 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **503ab40b782575ca88d3cea49c7d54e434fab7be**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1589补证：A fixed family of genuine references at every stride
+
+固定有理二参真CM参考在任意步长排完非原生处；原生坏位所有尺寸二次率精确为1+v_pL+v_p(d!)/d，其中d为首检测层的子盘数。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
+
+实际同步：2026-12-10 11:38:38 UTC，Actions run 48537416551 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c851260f5b963eaadcb60528d6f52e8b24e8f58c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
