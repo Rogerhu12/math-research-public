@@ -27,3 +27,9 @@
 完整旧ray上真Aπ/π为μ6标量。全Cartier修正后得唯一affine primitive F=xyF0(x³)，极阶≤90p−7；分部消去Witt截断但保完整trace B0（次数15p−2、首系数−5H⁸⁹）。原y的两项真有理微分仍含Qc的增长移动根权重，固定旧标的单位项不能替代全部留数。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
 
 实际同步：2026-12-10 03:21:18 UTC，Actions run 48463669631 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ef0d340bded4ba7ce7772415c28bca70c2edaa5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1564补证：Split-axis divisors and rank-zero members of complete translation families
+
+付完整原compact角色和旧位比较：E225在13的quadratic completion有固定rankzero E494325；E225及E37各自19的两个cubic completion至少一条中心非零rankzero。原轴除子计数还给分别7/13/19全正秩需degree≥78、完整13×19联合需≥930；已知非零旧jet不能无证转为全秩二有限族端点。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
+实际同步：2026-12-10 03:21:21 UTC，Actions run 48463669631 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fe877624ba59c8aff95e3bdedf8a10da3aa0d557**；相对前次已读提交，根 README 与本课题 README diff 均为空。

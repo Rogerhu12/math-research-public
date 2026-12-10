@@ -49,3 +49,5 @@
 2026-12-10 03:21:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Exact finite CM moments and the 108 old norm-one coordinates。完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:21:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569补证：The scalar old theta trace and a global polynomial primitive for the native residue。完整旧ray上真Aπ/π为μ6标量。全Cartier修正后得唯一affine primitive F=xyF0(x³)，极阶≤90p−7；分部消去Witt截断但保完整trace B0（次数15p−2、首系数−5H⁸⁹）。原y的两项真有理微分仍含Qc的增长移动根权重，固定旧标的单位项不能替代全部留数。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:21:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：Split-axis divisors and rank-zero members of complete translation families。付完整原compact角色和旧位比较：E225在13的quadratic completion有固定rankzero E494325；E225及E37各自19的两个cubic completion至少一条中心非零rankzero。原轴除子计数还给分别7/13/19全正秩需degree≥78、完整13×19联合需≥930；已知非零旧jet不能无证转为全秩二有限族端点。完整源稿已逐字收录正式证明。
