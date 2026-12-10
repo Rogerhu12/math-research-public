@@ -1,0 +1,8 @@
+{
+  "source_commit": "6cf53ce701180d15e12a3cf3de81276627025746",
+  "retained_current_manifest": "results/runs/48495121243/extension-1-read-H040-soft-free270-after-601-original-spline-value-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2651,
+  "tracked_directory_before_bytes": 198648657,
+  "registry_sha256": "2615eff2966ff8a4b172eba01027e77a8a6e4a2ac663c882c1b2530c2e154083"
+}
