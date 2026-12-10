@@ -38,12 +38,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-three-hundred-ninety-fifth-supplement-the-same-reduced-numerators-and-large-actual-denominators-on-thin-progressions.md)：R354 两列的所有匹配素数都整除同一对有理根分子的公因子，G1 失败则均额外整除。沿稀疏倍数的 Gaussian 第一矩保留非零主项，故两行各在无界权重上已无条件需要超多项式的真分母。
 
+## R396：惰性权重插值恰为原 signed Rubin 商
+
+[全证](results/R57-three-hundred-ninety-sixth-supplement-the-inert-interpolation-is-the-original-signed-rubin-quotient.md)：Tsuji 双嵌入取 $k=s+1,j=s$；原正线投影与实际四行真值同标尺。商的二次系数赋值恰为二加两倍高度价加通常 Ш 主部长度。主部无限迫每个匹配权重根至少 $2(1+v_p(s))$ 价；有限必在某个 $s=(p+1)p^t$ 违背该界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：在有理根的跨素数整除之外，查惰性插值与原 signed Rubin 类的直接比较。
+下一步：统一两种分解型的全深有理数判据，在不同素数之间逼出一个有限性见证。
 
-最近读点：e217a9e2ebe5aac08382e38fb349f27fb1acb757
+最近读点：fdc8602bfab45b65db1c3c7e385329b7a5c76783
