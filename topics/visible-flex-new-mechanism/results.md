@@ -121,3 +121,5 @@
 - [完整相位横向响应的单标量射线公式](results/R940-the-full-phase-outlet-response-is-one-scalar-ray-transform-with-an-exact-finite-quadratic-defect.md)：固定入口平直基带线性响应满足αⱼ=jβⱼ；相容光滑对在任意有限阶范数中局部可逼近，有限变化有精确二次偏差。
 
 - [真实负曲率截面同时控制连续相位函数](results/R940-two-actual-negative-curvature-characteristic-families-control-entire-phase-functions-at-finitely-many-stations.md)：两不交速度支及真实特征反标、纵向矩逆。有限材点整相位各阶横喷局部线性有界右逆；可延成真实度量族的方向稠密。未给整边统一逆。
+
+- [负截面整材窗×整相位的联合线性稠密](results/R940-the-two-analytic-propagation-fronts-control-a-whole-window-of-transverse-labels-and-all-phases.md)：两真实解析特征前沿有互异观测协向，耦合余核低一阶，双行椭圆性加解析支撑延拓消去整个对偶零空间；不含统一有界逆。
