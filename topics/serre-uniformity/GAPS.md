@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison**（已证明）：[完整证明](results/R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison.md)。K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单位平、二处真三次且 p 端差为非平三次时，把 δ_k 加入扭角。种子 a≤p^(1−ε) 上，任加同一正密度类的任意非空有限集作真实导子均排除。新素满足 1 mod p 且在 M 分裂，允许真极；类独立于种子。
+
 **R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes**（已证明）：[完整证明](results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md)。实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
 
 **R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。

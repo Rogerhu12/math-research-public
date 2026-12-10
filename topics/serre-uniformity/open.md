@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md](notes/2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md)；未付量词均保留。
+
+**R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison**（已证明）：[完整证明](results/R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison.md)。K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单位平、二处真三次且 p 端差为非平三次时，把 δ_k 加入扭角。种子 a≤p^(1−ε) 上，任加同一正密度类的任意非空有限集作真实导子均排除。新素满足 1 mod p 且在 M 分裂，允许真极；类独立于种子。
+
 **R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes**（已证明）：[完整证明](results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md)。实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
 
 **R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
@@ -21,20 +25,6 @@
 此前完整页面保存在[2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md](notes/2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md)；未付量词均保留。
 
 **R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences**（已证明）：[完整证明](results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md)。同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
-
-**R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences**（已证明）：[完整证明](results/R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences.md)。已证存在一个正密度素数类，对 d=19,43,67,163、任意正指标 r 同时排除 B_{d,r}=Z^p>1（p 充分大）。5 的公共 Frob 类在后三域惰且满 6p 比较只留 j(A_d)，首域分裂；另有 13 的类在首域惰且亦只留参考 j。仅四条原序列及指定素数类。
-
-**R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks.md)。四条固定 CM 比较满足全旋转对数卷积恒等式，含非本原角且不除 p+1。单盘上的 U₁,V₀,W₂ 由模 d 二阶导数和模 d² 常数得到；P=U₁V₀、Q=U₁W₂。P∉F_d Q 则仅参考 j；Q≠0 至多一个额外有理 j 和一个大素指标。实际 B_r=Z^p>1 必有 P=λQ、λ∈F_d^×、λ²=b_A⁴(r/n₀)²。未证所有 p 非退化。
-
-**R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells**（已证明）：[完整证明](results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md)。原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
-
-**R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md)。同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
-
-**R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three**（已证明）：[完整证明](results/R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three.md)。同一原E上不同p^h逐个有共二标的j=0比较时，若W在三处非立方，归一后全部参考为同一Q同构类，真严格辛合至2∏p^h，无U或极支上限。一般W至多两类c、1/c；任分裂q上W非立方时较小整组积<2√q。M≡N≡1(mod7)先定真实方向，单端M+24N有一分裂接触ℓ使(N/ℓ)=−即全部此比较排除。余下同一参考正标记尚未绝对排。
-
-此前完整页面保存在[2026-12-10-open-before-whole_conductor_operator_and_sparse_substitution_cost-2d18f6695abb.md](notes/2026-12-10-open-before-whole_conductor_operator_and_sparse_substitution_cost-2d18f6695abb.md)；未付量词均保留。
-
-**R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator**（已证明）：[完整证明](results/R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator.md)。任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
 
 ## 已核对但不计新增覆盖的结构结果
 

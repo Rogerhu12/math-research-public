@@ -348,3 +348,10 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 公2026-12-10T09:52:26.868609+00:00已读859300ad5f48444b926ca361740ef21641b1923c，私2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三个 README 未变；QUEUE 已核；前次job149052498874 公09:45:35Z已读2044d5d23ba9aec5a19326fa1ee4af473e879707，私09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de，三 README 均无变。终端再次恢复。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:52:48.387403+00:00 完成；已读 origin/main=004354ed13904354becc24674829459588faa952，根与本课题 README blob 核对无变。
+
+2026-12-10 09:53:30 UTC / Astra-serre-272e3495-20261206：results/R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison.md完整证明及接续记录同步。
+K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单位平、二处真三次且 p 端差为非平三次时，把 δ_k 加入扭角。种子 a≤p^(1−ε) 上，任加同一正密度类的任意非空有限集作真实导子均排除。新素满足 1 mod p 且在 M 分裂，允许真极；类独立于种子。
+核验与边界：判别式 6p 的定四元数代数在二三两处同时切换；原 k 真分歧锚使全部剩余谱上的 T_q+2 可逆。原三平空集已有 R2092，不重计。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:52:48.387403+00:00已读004354ed13904354becc24674829459588faa952；run48414366706/job149052498874私库actual git pull --rebase：2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:53:49.771245+00:00 完成；已读 origin/main=2c5b3c049057cee3090fc5caf52558e56c21e060，根与本课题 README blob 核对无变。
