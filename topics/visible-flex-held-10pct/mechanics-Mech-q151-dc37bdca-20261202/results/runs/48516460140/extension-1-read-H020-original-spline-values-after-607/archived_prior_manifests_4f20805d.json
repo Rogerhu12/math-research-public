@@ -1,0 +1,8 @@
+{
+  "source_commit": "e69c68cb4dc4b09c6f3c3e5f06365255ff1ef99d",
+  "retained_current_manifest": "results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2217,
+  "tracked_directory_before_bytes": 198790242,
+  "registry_sha256": "d71bc80d338ef365eca6f21d44d5459ab64073d3bd1173c0006c6d48318e5615"
+}
