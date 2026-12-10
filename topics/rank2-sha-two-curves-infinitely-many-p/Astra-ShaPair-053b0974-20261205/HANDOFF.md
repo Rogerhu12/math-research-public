@@ -74,6 +74,10 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 [全证](results/R57-477.md)。原符号向量的首个加性 Fourier 系数趋于非零常数。研究素数大于对数界时，一条路径的轨道已经生成整个增广格，仿射平移和平方伸缩中有非零二次读数。
 
+## R478 — 所有平移读数是同一个加性卷积算子的平方
+
+[全证](results/R57-478.md)。精确证明卷积算子在增广零空间满足 H^p−H=L(p)，对每个大 p 均可强迫它可逆且原向量生成 p 维轨道。零坐标的首个非零时刻等于原模符号增广阶。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -82,6 +86,6 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：分离指定路径与其他平移，研究平移引入的附加项能否精确消掉。
+下一步：把卷积权放回全标架的真实态射，检验其次数和同调像是否迫使指定绕数出现。
 
-最近读点：649fe3b59a34b12a4fdb31f59c4840a04ad361f1
+最近读点：643c0ea7bf20e5884b33eb31201e68f7246b47af

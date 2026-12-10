@@ -215,3 +215,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.476.** [Both readings on one symmetric integral equation on E times E](results/R57-476.md). 固定曲线平方上的 Hecke 像由一个对称整多项式给出。特征零的指定分支绕数给原模符号，固定有理点对上的交比给几何侧，模 q 为 Frobenius 图和转置图的方程幂。
 
 - **R57.477.** [A nonzero Fourier limit and integral generation by a single orbit of cusp paths](results/R57-477.md). 原符号向量的首个加性 Fourier 系数趋于非零常数。研究素数大于对数界时，一条路径的轨道已经生成整个增广格，仿射平移和平方伸缩中有非零二次读数。
+
+- **R57.478.** [A convolution square for every translated reading and its exact Frobenius relation](results/R57-478.md). 精确证明卷积算子在增广零空间满足 H^p−H=L(p)，对每个大 p 均可强迫它可逆且原向量生成 p 维轨道。零坐标的首个非零时刻等于原模符号增广阶。
