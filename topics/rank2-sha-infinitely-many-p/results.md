@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1638（Two visible original classes from the third cyclic digit）**。第三位在全部斜率上给出原通常Sha的两条实际类组成的二次族，任一非零则至少p减二个斜率非零。[完整证明](results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md)。
+
 - **R1637（The divided trace on every two-prime mixed field）**。双素每一非轴斜率的真实整商在两处分歧素数有精确交叉约化。[完整证明](results/R1637-the-integral-divided-trace-in-the-two-prime-mixed-fields.md)。
 
 - **R1636（Prescribed capitulation modulo divisibles and the exact Selmer trace）**。对任意剩余线R可预设限制在去可除商上的核，其辅助可除p挠的迹恰为R与原可除部分的交。[完整证明](results/R1636-prescribed-capitulation-and-the-exact-selmer-trace.md)。
