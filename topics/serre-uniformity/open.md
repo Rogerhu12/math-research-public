@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
+
 **R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type**（已证明）：[完整证明](results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md)。任一真极和每个指定超尖系统。四阶型旋转差集全满。其余至多缺二次特征，真缺则支撑有 (p+1)/2 项。与主系列、Steinberg 合并，单一邻域 F 上整个 J₀(p²) 新商的秩及解析阶均 ≫p^{5/2}，4p² 二标扭亦有逐因子平方根界。
 
 **R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole**（已证明）：[完整证明](results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md)。任意真极、每个指定的主系列或 Steinberg 新形式及单一嵌入。原点旋转支撑 S 满足 SS⁻¹=T^，在 d 阶子群上 r(r+1)≥2d。单一原邻域的每因子秩及解析阶 ≥维数×(√(8p+9)−5)/4，亦适用于 J₀(p)。二标号型、二次扭 Steinberg 均含。

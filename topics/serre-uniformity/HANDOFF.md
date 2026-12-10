@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
+
 - **R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type**（已证明）：[完整证明](results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md)。任一真极和每个指定超尖系统。四阶型旋转差集全满。其余至多缺二次特征，真缺则支撑有 (p+1)/2 项。与主系列、Steinberg 合并，单一邻域 F 上整个 J₀(p²) 新商的秩及解析阶均 ≫p^{5/2}，4p² 二标扭亦有逐因子平方根界。
 
 - **R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole**（已证明）：[完整证明](results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md)。任意真极、每个指定的主系列或 Steinberg 新形式及单一嵌入。原点旋转支撑 S 满足 SS⁻¹=T^，在 d 阶子群上 r(r+1)≥2d。单一原邻域的每因子秩及解析阶 ≥维数×(√(8p+9)−5)/4，亦适用于 J₀(p)。二标号型、二次扭 Steinberg 均含。
@@ -24,10 +26,8 @@
 
 - **R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
 
-- **R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels**（已证明）：[完整证明](results/R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels.md)。任意两大高斯层三次核不同则两互补导子各 ≫P^{4exp(2/3)/9−ε}，不要求两层相对 P 的幂次下界。对全体 U>1 得 U≫P^{2exp(2/3)/3−ε}，剥掉全部系数后仍有效增长。
-
 ## 当前缺口和工作文件
 
-将逐系数嵌入的旋转差集送到同一 Gross 椭圆曲线及其三次环类层，观察二面体商与类数之间的统一限制。
+从 Gross 典范特征值域与圆分域的交切入，把变化的类群扭与同一实际旋转特征分离，提取逐理想类的中心消失。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
