@@ -4,6 +4,7 @@ from fractions import Fraction
 from copy import copy
 import numpy as np
 from scipy.linalg import solve_triangular
+from r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances import WaistContacts
 from r940_extend_the_attained_changed_closed_waist_harmonically_across_the_entire_five_step_cap_and_repair_the_true_three_dimensional_world import (
     DiskWorld,DiskAudit,Extension,TurningWaist,TIMES,TAU,bank,at,tensor,Points,restore,Paths,block)
 from r940_install_a_frame_compatible_terminal_turning_profile_with_no_loss_of_either_material_waist_witness_on_the_whole_attained_cap import add_angle
@@ -114,7 +115,7 @@ def signed_angular_data(root,aux,rim,c):
 def confirm(c,d,budget):
     Q=Fraction.from_float;r=Q(d['required_radius']);r0=Q(d['initial_radius_lower']);rmin=None;orient=None
     for i,cc in enumerate(c):
-        t=Fraction(i,len(c)-1);v=list(map(Q,cc))
+        t=Q(float(TIMES[i]));v=list(map(Q,cc))
         for row in d['waist_support_cells']:
             upper=sum(z*Q(pair[1 if z>=0 else 0]) for z,pair in zip(v,row[1:]))
             lower=sum(z*Q(pair[0 if z>=0 else 1]) for z,pair in zip(v,row[1:]))
@@ -127,14 +128,36 @@ def confirm(c,d,budget):
     return dict(certified=bool(min(rmin,orient,marked,unmarked)>0),radius_margin=str(rmin),orientation=str(orient),
                 marked_margin=str(marked),unmarked_margin=str(unmarked))
 
-def derivative_check(W,rim,c,m,sigma):
+def derivative_check(W,rim,c,m,sigma,co):
     E,der=make_fields(W,rim,c,m,True);j=4;t=float(TIMES[j]);y=np.r_[.011,.063,.31,.66,.94];v=np.r_[.04,.817,.442,.66,.53]
     vec=np.array([.7,-.3,.4,.2,-.8,.66,-.51]);h=2e-6;d=0.*c;d[j]=vec
     a=make_fields(W,rim,c+h*d,m)[0].delta(t,y,v,sigma);b=make_fields(W,rim,c-h*d,m)[0].delta(t,y,v,sigma)
     analytic=sum(v0*f.delta(t,y,v,sigma) for v0,f in zip(vec,der))
     err=np.max(abs((a-b)/(2*h)-analytic)/(1+abs(analytic)))
     if err>3e-6:raise ArithmeticError(('whole new angle-column derivative',err))
-    return float(err)
+    V=DiskWorld(W,co,E,sigma);Z=V.any(t,np.c_[y,v]).z
+    delta=np.stack([f.delta(t,y,v,sigma) for f in der],axis=-1)
+    test=WaistContacts(V,t,der,sigma,129,tensor,bank.RNEW)
+    baseline,_,jac,_,_=test.price(Z,delta)
+    values=[];energies=[]
+    def energy_value(field):
+        trial=bank.MatrixEnergy(field,11,29)
+        S=trial.solve(t,np.zeros((bank.M,3)))[0]
+        left=solve_triangular(trial.l0,S,lower=True);S=solve_triangular(trial.l0,left.T,lower=True).T-np.eye(10)
+        return S[trial.ij]*trial.factor
+    energy0,ed=energy_jac(bank.MatrixEnergy(V,11,29),t,sigma,der)
+    for sign in (-1.,1.):
+        vv=DiskWorld(W,co,make_fields(W,rim,c+sign*h*d,m)[0],sigma);zz=vv.any(t,np.c_[y,v]).z
+        band=WaistContacts(vv,t,[],sigma,129,tensor,bank.RNEW)
+        values.append(band.price(zz,np.zeros((*zz.shape,0)))[0]);energies.append(energy_value(vv))
+    # A genuine support tie or contact with the clamped projection has differing one-sided slopes.
+    sl=(baseline-values[0])/h;sr=(values[1]-baseline)/h
+    smooth=abs(sr-sl)<2e-4*(1.+abs(sl)+abs(sr))
+    if not np.any(smooth):raise ArithmeticError('no differentiable directional contact for the physical verification')
+    ec=float(np.max((abs(jac@vec-(sl+sr)/2)/(1.+abs(sl)+abs(sr)))[smooth]))
+    ee=float(np.max(abs((energies[1]-energies[0])/(2*h)-ed@vec)/(1.+abs(ed@vec))))
+    if ec>4e-5 or ee>4e-5:raise ArithmeticError(('complete cylinder contact or boundary energy row derivative',ec,ee))
+    return dict(position=float(err),cylindrical_contact=ec,complete_energy=ee)
 def solve_direction(W,rim,co,c,m,sigma,P0,H,kept,directed,budget,trust):
     from scipy.optimize import linprog
     from scipy import sparse
@@ -162,6 +185,10 @@ def solve_direction(W,rim,co,c,m,sigma,P0,H,kept,directed,budget,trust):
             val=val.ravel();mat=mat.reshape(-1,d);sel=np.unique(np.r_[np.argsort(abs(val))[-105:],np.arange(0,len(val),max(1,len(val)//48))])
             lift(mat[sel],t,slack,th-val[sel]);lift(-mat[sel],t,slack,th+val[sel])
         cur,Jac=contact_jac(q.z,DD,bank.RNEW);lift(Jac,t,2,-cur)
+        cylinder=WaistContacts(V,t,cols,sigma,257,tensor,bank.RNEW)
+        bound,other,jac,_,_=cylinder.price(q.z,DD)
+        bad=np.argsort(bound.ravel())[-128:]
+        lift(jac.reshape(-1,d)[bad],t,2,-bound.ravel()[bad])
         # Compare every actual marked edge, with the same initial reference paths at every time.
         x,v=bank.inverse(P.y,P.v,at(t,V.F.mc));p0=V.any(t,np.c_[x,v]);wp=np.stack([f.delta(t,x,v,sigma)[:,0] for f in cols],axis=-1)
         dd=p0.z[P.i,0]-p0.z[P.j,0];dist=bank.mag(dd);Dlen=np.einsum('ni,nik->nk',dd/dist[:,None],wp[P.i]-wp[P.j])
@@ -200,7 +227,8 @@ def main(root,aux,out):
     _,budget=bank.diameter_radius(W.s);coef=np.array(prior['angular_controls']);c=np.outer(TIMES,coef)
     m=prior['m'];sigma=prior['sigma'];directed=signed_angular_data(root,aux,rim,coef)
     out.mkdir(exist_ok=True);file=out/'signed_waist_angle_changes_at_every_true_time_knot_on_the_complete_attained_fifth_sphere.json'
-    fd=derivative_check(W,rim,c,m,sigma);kept={}
+    if len(c)!=len(TIMES) or TIMES[0]!=0. or TIMES[-1]!=1. or np.any(np.diff(TIMES)<=0.):raise ValueError('changed true time knots')
+    fd=derivative_check(W,rim,c,m,sigma,co);kept={}
     for t,y,v in prior['kept']:
         if y<1.:kept.setdefault(float(t),set()).add((y,v))
     zero=np.zeros_like(co);record=dict(initial_direction_error=fd,base_angular_controls=c.tolist(),old_xyz_coefficients=add.tolist(),budget=budget,
@@ -219,7 +247,28 @@ def main(root,aux,out):
         for k in ('e','i','j','L','lower','y','v'):setattr(P,k,getattr(P0,k))
         P.W=v;P.pts={}
         E=bank.MatrixEnergy(v,*energy_size);H=DiskAudit(v,nn,nu,.421)
-        return H.aggregate(zero,np.unique(np.r_[TIMES,np.linspace(0.,1.,nt),tab['time']]),P,E,kept,True,contacts)
+        times=np.unique(np.r_[TIMES,np.linspace(0.,1.,nt),tab['time']])
+        result=H.aggregate(zero,times,P,E,kept,True,contacts)
+        worst=None;summary=[]
+        radial=np.unique(np.r_[.0002,.001,.003,.009,.022,.051,.089,.14,.2,.31,.47,.64,.82,.93,.977,.998,(np.arange(nn)+.63)/nn])
+        ys,us=np.meshgrid(radial,(np.arange(nu)+.581)/nu,indexing='ij');mesh=np.c_[ys.ravel(),us.ravel()]
+        for t in times:
+            t=float(t)
+            extra=np.array(sorted(kept.get(t,[]))).reshape(-1,2);p=np.vstack((mesh,extra[extra[:,0]<1.]))
+            zz=v.any(t,p).z;empty=np.zeros((*zz.shape,0))
+            test=WaistContacts(v,t,[],sigma,2*nu+1,tensor,bank.RNEW)
+            val,guaranteed,_,k,j=test.price(zz,empty)
+            ix=np.unravel_index(np.argmax(val),val.shape);iy=np.unravel_index(np.argmax(guaranteed),val.shape)
+            rows=[float(np.max(val)),float(np.max(guaranteed)),t,(-1,1)[ix[0]],p[ix[1]].tolist(),
+                  float(np.max(val-guaranteed)),test.H,(-1,1)[iy[0]],p[iy[1]].tolist()]
+            summary.append(rows)
+            keep=kept.setdefault(t,set())
+            for i in np.argsort(val.max(axis=0))[-6:]:keep.add(tuple(p[i]))
+            if worst is None or rows[0]>worst[0]:worst=rows
+            v.cache.clear()
+        result['all_cylindrical_generators_at_held_cap_points']=dict(worst=worst,phases=summary)
+        old=result['contact'];result['contact']=max(old,worst[0]);result['score']+=1.5*(result['contact']-old)
+        return result
     cur=audit(V,19,39,109,(19,49),8);record['base_working_price']=cur;stamp()
     trust=.023
     for it in range(5):

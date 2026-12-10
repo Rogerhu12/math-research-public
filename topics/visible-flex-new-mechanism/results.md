@@ -259,3 +259,6 @@
 - R940 已证明：[极点占两层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)：实改厚度口长轴需.357382，绕二至多.12456，须换覆盖或符号。
 - R940 已证明：[六层入口](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)：两轴跨1则绕数≡2 mod 4。保双标插三穿越，已证正规短负段起绕6。
 - R940 已证明：[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
+
+- R940 已证明：[整个凸柱对帽的两项有向距离](results/R940-the-whole-cylindrical-waist-against-either-cap-is-checked-by-two-planar-support-distances-and-the-height-interval.md)。阴影临界高度足够时全部柱足落在帽接圈。
+- R940 已证明：[同一新初形的高度剖面与直径](results/R940-an-integrated-height-profile-can-lengthen-initial-marked-routes-with-a-shared-new-comparison-metric-and-a-rigorous-reflected-diameter-bound.md)。累计剖面系数保全初径上界，可联动全部时相三Gram与初态路径。
