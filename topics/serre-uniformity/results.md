@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles**（已证明）：[完整证明](results/R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles.md)。p≡5 mod8、d=−8∏qᵢ、正偶数个 3 mod4 真极，实际 K=Q(√−2)。由 Q(√p) 的正生成元和剩余符号给全交替矩阵 C，Selmer 维数为 1+nullity(C)，实际原点迫 det C=0。任意极号下都能实现非奇异的候选支撑。
+
 - **R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants**（已证明）：[完整证明](results/R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md)。p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为二赋值奇偶。实际二扭除两种野型外自带另一 Selmer 类。带号投影已触发且正号时，必有奇宽真极或 ≥p²+4 的正奇 1728 接触。
 
 - **R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms**（已证明）：[完整证明](results/R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms.md)。同一图商曲面的几何主极化精确为 (p−(−1/p))/4 个，遍历判别式 −16p² 的非平方类模反演。Weil 限制给同一有理四维簇等量不同主极化；另有 (p−1)/2 个在 K 同构、整 Tate 模全同的有理曲面。
