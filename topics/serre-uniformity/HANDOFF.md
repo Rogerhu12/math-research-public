@@ -17,3 +17,17 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:48:52.850754+00:00 完成；已读 origin/main=678f19098dd5b2362440afd1bd11816fc1bd6135，根与本课题 README blob 核对无变。
+
+## 本次完成：trace_plane_near_linear_discriminant
+
+**R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
+
+同色真迹在模各 p^k 的理想格上为线性式。三行独立用体积得 √D log⁶；共面用图格余体积同时控斜率与指数，非主性排精确范数二。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T10:48:52.850754+00:00已读678f19098dd5b2362440afd1bd11816fc1bd6135；run48414366706/job149087259453私库actual git pull --rebase：2026-12-10T10:43:08Z已读f8df164c0e3b35108397a8f5fed7a588e43bef33；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:50:09.430948+00:00 完成；已读 origin/main=3e5d60fd0eb9d3347a4ccaca8a88c5f5ee658c40，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=4e6ec99c4522dc1ae0af24636b0cc3c48c90b8ed，时间 2026-12-10T10:50:24.779399+00:00，两 README 无变。

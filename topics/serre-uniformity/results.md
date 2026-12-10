@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
+
 - **R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field**（已证明）：[完整证明](results/R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field.md)。所有同 K 原 p 的局部有限惯性指数 e 整除 gcd(12,各 p+1)，e 偶时 e/2 次符号在主理想比上共用。h(K)>1 时增强深度积有效 ≪D^(3b/2+ε)，b=e/gcd(e,2)≤6；全积最坏指数降到9+ε，整 J 的实际层积降到9/2+ε。
 
 - **R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime**（已证明）：[完整证明](results/R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime.md)。商域 M=Q(√−3) 的异常 p>37 若 v_p(J−1728) 正奇，必有另一个 q≥5 也使 v_q(J−1728) 正奇。不限二挠号、原分母和 J 的三次接触。
