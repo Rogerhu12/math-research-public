@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：81ffff9bd3ab4b13cd78a69b5bb0acb9fbcb2dc5。
+最近读过 README 的提交：cdd7d7514fe313b73cdfd56dbcb043b4d9f2a208。
 
 ## 近期已证明
+
+- **R2119-three-cm-sources-for-a-single-actual-eisenstein-character-and-the-height-at-infinity**（已证明）：[完整证明](results/R2119-three-cm-sources-for-a-single-actual-eisenstein-character-and-the-height-at-infinity.md)。原旋转域 M=Q(√−3)、任意二挠域：对 J、J/b 及二挠符号域也为 M 时四个 Cardano 行各自，任一指定特征重数≤1 即 log⁺|J|≪p²log(2p(1+h(J)))。两种符号的小导子窗均适用；整点真深度只能一，另一个同域层 Q≪√log p。
 
 - **R2119-the-coefficient-prime-disk-removes-the-last-two-torsion-in-the-fixed-cubic-fiber**（已证明）：[完整证明](results/R2119-the-coefficient-prime-disk-removes-the-last-two-torsion-in-the-fixed-cubic-fiber.md)。共同 Y_p 零纤维的最后二挠例外完全消去。任意实际 K 且 p|J 时，原点与 B₀ 在同一携带真实项链的 p 进形变盘内；对任何潜在好约化阿贝尔靶，二者差的素于 p 挠性即相等。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-cubic-support-bound-at-one-actual-pole-without-an-archimedean-threshold**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-at-one-actual-pole-without-an-archimedean-threshold.md)。任意 K、有任一极点、p≡2 mod 3 且 ω(p+1)≤3 时，正号原 J（k₂=M 时另含 U,V）均迫 p ≪η (1+R_x)^{1+η}，无实值或额外深度门槛。真环面首项分解为范数圆 Fourier 和的平方，五的例外以 n/5 轨消除。
 
-- **R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field.md)。任意实际 K，大实尖时原 J^{−ε} 的正号迫 p ≪η (1+R_J)^{1+η}；k₂=M 的 U,V 也各自成立。分裂 p 只平均单位直线，保留真实二、三处和指定半轨。
-
 ## 当前缺口和工作文件
 
-研究同一携带真实标记的 p 进盘上的第一非零微分，检验能否从严格零排除 p|J；并追踪其他素数的 j=0 接触。
+消去三源二次关系在固定尖点取范数的最后 log p 损失；同时研究与实际域无关的 Y_p 零纤维能否在 CM 接触盘中分离原点。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
