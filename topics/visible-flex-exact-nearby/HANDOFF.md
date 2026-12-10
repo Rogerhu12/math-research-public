@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：87acc7df279ea01e370cf97879834fb148cde8c4。
+最近读规：f14225c688d2a2165b6dcd6c4775ab57e00deabc。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -54,3 +54,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 贯穿两真根与原正翼的单一生成函数](results/R634-a-single-generating-chart-through-the-two-real-folds.md)，两真实外开领和两大旋转极盘可同时保留，度量联络与曲率面积式在全盘精确，尚余一条标量无挠方程。
 
 - **已证明** [R634 两真折缝的法向高度各恰有六个横穿](results/R634-exactly-six-normal-height-crossings-at-either-physical-turn.md)，原闭角体每扇区唯一过零，南北可能过零元有向导数>.34756/.15110，正领仍横穿。
+
+- **已证明** [R634 两完整正翼全角正性与整纬对称插值](results/R634-positive-angular-curvature-over-the-entire-actual-gauss-fillings.md)，两肩角项分别>.18/.12，任意有限整纬可同时对称，每一纬空间周期已闭。

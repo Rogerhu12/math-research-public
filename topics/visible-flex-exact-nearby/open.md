@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两完整正翼全角正性与整纬对称插值](results/R634-positive-angular-curvature-over-the-entire-actual-gauss-fillings.md)全盘尚余两条有共同标量源的 Codazzi 误差。
+
 [两真折缝的法向高度各恰有六个横穿](results/R634-exactly-six-normal-height-crossings-at-either-physical-turn.md)边界变号需传到整盘极点及全迹控制。
 
 [贯穿两真根与原正翼的单一生成函数](results/R634-a-single-generating-chart-through-the-two-real-folds.md)保留整个旋转极盘会有唯一延拓限制，解标量方程时须允许改变内部。

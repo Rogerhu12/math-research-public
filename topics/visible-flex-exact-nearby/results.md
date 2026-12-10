@@ -263,3 +263,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 贯穿两真根与原正翼的单一生成函数](results/R634-a-single-generating-chart-through-the-two-real-folds.md)，两真实外开领和两大旋转极盘可同时保留，度量联络与曲率面积式在全盘精确，尚余一条标量无挠方程。
 
 - **已证明** [R634 两真折缝的法向高度各恰有六个横穿](results/R634-exactly-six-normal-height-crossings-at-either-physical-turn.md)，原闭角体每扇区唯一过零，南北可能过零元有向导数>.34756/.15110，正领仍横穿。
+
+- **已证明** [R634 两完整正翼全角正性与整纬对称插值](results/R634-positive-angular-curvature-over-the-entire-actual-gauss-fillings.md)，两肩角项分别>.18/.12，任意有限整纬可同时对称，每一纬空间周期已闭。
