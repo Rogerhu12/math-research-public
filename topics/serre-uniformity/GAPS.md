@@ -70,6 +70,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles**（已证明）：[完整证明](results/R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles.md)。原下三型ν=h=1，允许任意J及深裂/惰极；若每个浅真极均在原K惰且q≡−1(mod p²)，则原L=Q(E[p])必有非零普通p类。Bernoulli单位支给V_{5p+1}，非单位支给圆分ω³；相应类域在p和所有惰真极全裂。另任一裂真极不在第四圆单位p根域全裂，即无Bernoulli/浅极前件给同一V_{5p+1}消费者。
+
 **R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth**（已证明）：[完整证明](results/R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth.md)。原全非分裂正规化子、任意实际K/J与三种非二次本p型，普通p类零时每个真实K裂极q在同一圆单位域中全裂；该域在Q(μ_{p^h})上次数p^{h(p−3)/2−1}。所有原实圆单位在q为p^{h−1}次幂，h≥2推出q≥p^h(p−1)+1。另给不依赖类数的全部偶角极估值精确式，最高偶角确有一层损失。未排普通p类非零、无裂极或任大q。
 
 **R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles**（已证明）：[完整证明](results/R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles.md)。任意原有理J、满Nns、任变K、全部三种非二次own-p型及ν≥h≥1，若原L=Q(E[p])普通类数不被p除，则每个K裂真极q（必q≡1 modp）的全部内部偶圆单位矩∑s^d f(s)=0，d=2,4,…,p−5；因此f=A+ns/2+Cs²，q≥p(p+3)+1。任一原split pole一矩失败即迫同一L的指定高镜面普通p类，且p处全裂。每矩取同一原高角j=−a−bp与Frob伴角；严格Gauss盘及角同余给所有p处真p可除，Tate仿射矩与标量矩各贡献一p，杀整ρ与universal ζ相位，余下恰原分裂极的(1−ζ^s)矩。未界普通类数，无split pole（包括整J）此结论不产生排除。

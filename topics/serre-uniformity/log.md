@@ -203,3 +203,8 @@
 原全非分裂正规化子、任意实际K/J与三种非二次本p型，普通p类零时每个真实K裂极q在同一圆单位域中全裂；该域在Q(μ_{p^h})上次数p^{h(p−3)/2−1}。所有原实圆单位在q为p^{h−1}次幂，h≥2推出q≥p^h(p−1)+1。另给不依赖类数的全部偶角极估值精确式，最高偶角确有一层损失。未排普通p类非零、无裂极或任大q。
 核验与边界：主读完整证明，逐式核Teich仿射和、Bernoulli系数、角度局部p^h根、局部μp投影、真元组非零、反复全局开根、完整Kummer次数及Hasse导数界；更正Hanson–Petridis刊年2020。全为纸面证明，无新数学运行。终端502离线，依根规则8用小文本GitHub接口发布。
 实际pull回执：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+2026-12-10 02:55:25 UTC / Astra-serre-272e3495-20261206：results/R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles.md完整证明及接续记录同步。
+原下三型ν=h=1，允许任意J及深裂/惰极；若每个浅真极均在原K惰且q≡−1(mod p²)，则原L=Q(E[p])必有非零普通p类。Bernoulli单位支给V_{5p+1}，非单位支给圆分ω³；相应类域在p和所有惰真极全裂。另任一裂真极不在第四圆单位p根域全裂，即无Bernoulli/浅极前件给同一V_{5p+1}消费者。
+核验与边界：完整纸面复核低/高Tate估值分别损失一层/不损层、惰极通用根相位消失、浅极μ_{p²}中的高根、Hilbert乘积矛盾、Bernoulli非单位支Frob为零及第四矩独立消费者；未把非零普通类当作不存在。
+实际pull回执：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。

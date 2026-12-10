@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles**（已证明）：[完整证明](results/R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles.md)。原下三型ν=h=1，允许任意J及深裂/惰极；若每个浅真极均在原K惰且q≡−1(mod p²)，则原L=Q(E[p])必有非零普通p类。Bernoulli单位支给V_{5p+1}，非单位支给圆分ω³；相应类域在p和所有惰真极全裂。另任一裂真极不在第四圆单位p根域全裂，即无Bernoulli/浅极前件给同一V_{5p+1}消费者。
+
 **R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth**（已证明）：[完整证明](results/R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth.md)。原全非分裂正规化子、任意实际K/J与三种非二次本p型，普通p类零时每个真实K裂极q在同一圆单位域中全裂；该域在Q(μ_{p^h})上次数p^{h(p−3)/2−1}。所有原实圆单位在q为p^{h−1}次幂，h≥2推出q≥p^h(p−1)+1。另给不依赖类数的全部偶角极估值精确式，最高偶角确有一层损失。未排普通p类非零、无裂极或任大q。
 
 此前完整页面保存在[2026-12-08-open-before-all_even_moments_at_original_split_poles-98e6db4120af.md](notes/2026-12-08-open-before-all_even_moments_at_original_split_poles-98e6db4120af.md)；未付量词均保留。
