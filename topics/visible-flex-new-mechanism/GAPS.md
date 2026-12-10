@@ -253,3 +253,5 @@ B93修正端图的新闭环面已分别覆盖两个端点的完整真实材域�
 [12月8日的完整静球、历史对象与全局缺口](notes/GAPS-2026-12-08-prior-full-geometry-metrics-and-object-specific-obstructions.md)收存此前各节及原引用。
 
 [同一背景无穷小弯的有限运动界](results/R940-a-thick-one-ppm-movie-of-infinitesimal-bendings-of-one-fixed-immersion-has-material-motion-below-point-two-two-diameters.md)：所有增量皆为同一固定浸入的一阶弯且同g误≤1ppm时，初reach≥.1D便有平移对齐sup<.21706D。近期正亏格的±弯符号群不能按此法达到.3D。
+
+[单座帽的当前几何与全Gram](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)：改形后连续滚心与帽支撑径已有预算，同一帽完整正射线图离径g仍远。正修局部三次表节点相容、硬分支整带唯一接触及真正XYZ；不把旧支撑证移到负肩或整闭族。

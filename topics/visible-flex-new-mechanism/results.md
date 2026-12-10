@@ -8,6 +8,8 @@
 
 ## 最近入口
 
+- [按整口反选内供体、单座帽连续径与全空间射线](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)。
+
 - [较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
 
 - [2026年闭曲面的符号构造与真直母线](results/R940-a-straight-ruling-during-a-fixed-rim-motion-bounds-the-material-amplitude-of-continuous-sign-interpolations.md)：12月4日作者稿Thm1.1为正亏格不可数精确等距像。原离散符号的逐条连续振幅插值在各自直母线过零时受共同g约束，$.3D₀$必须ε≥9/209；其余未知等距路径不受这个限定。

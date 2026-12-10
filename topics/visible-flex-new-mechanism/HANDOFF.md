@@ -28,6 +28,8 @@
 
 [较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
 
+[按整口反选内供体的单座帽](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)已有连续滚心2|X|<2.919605与两正图整网，最佳全Gram峰1.42690。正推进周期共享边喷、整法带支撑点和实际三坐标校正；负带全闭管及同g尚缺。
+
 ## C exact jet extension
 
 第五球以第114初形诱导度量为靶，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标排除任意共同靶 $\epsilon\le .01520826875$。新终腰严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$。两步转角/中心后末三Gram误差 $2.42199$。同一独网两次初面共旋实步把谱/焦从 $.703107/1.096968$ 降至 $.702425/1.091208$；七步正盘图后真谱 $.696706$。六实物步解除极片后，又九步用边界能量与真实曲率极值改世界，独网谱 $.648466$；新格间焦比 $1.22500$、末普通足比 $1.01790$。6550条初材路径九时有共同平面配置，末比 $.997781$。七次局部两喷使独谱 $.646146$，新盲足焦 $3.27058$；末真实空间弦/初路径 $1.27215$。同点选末局部场的 $1/8$ 后，八次双向初形实步得新诱导靶，独谱 $.633094$、焦 $1.23290$。固定旧腰领本身误差 $.0047392$，现保腰二喷并释放其三阶项，直接改变过长 $.04094$ 和过短 $.04962$ 的实际两对内弦。两腰宏保持，整帽同g与管待证。[新终腰与闭帽](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。另一个收缩初形的完整帽续到宏参 $.17336831917$；途中物理时 $.18623376$ 的实格谱误差 $.0647780$、焦比 $.998866$。尚缺全宏同一度量与连续管。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
