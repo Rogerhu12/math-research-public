@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1607（The common spectral primitive of the actual ordinary cylinders）**。真实测度各剩余类全部负矩的指数变换同时代数独立，无穷尾的预解式满足固定微分方程。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
+
 - **R1606（The exact split logarithm of the original Heegner point）**。原指定普通环面点的局部指数为秩一有限商半长加本原点局部指数，第p个水平系数为单位时原通常主部零。[完整证明](results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md)。
 
 - **R1605（One quaternionic curve and the actual inert Heegner coefficient）**。以同一判别式十的曲线承载两条旧微分，把指定系数的判据扩至所有充分大的惯性素数。[完整证明](results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md)。
