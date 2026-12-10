@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：185a6605307923be88a26a2e3c1d6547c906de0c。
+最近读规：7a8339a1f468c13498c4898c017fe305469f0ff1。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -81,3 +81,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 原相位与脉冲的358真点逆](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)：同一R607两真根C₅最小奇值>5.249e−6、逆<190510；双臂及全波独立。
 
 - **已证明** [R634 真实曲率场与重构](notes/2026-12-10-e68bc6c3-R634-curvature-evolution-and-reconstruction-of-the-same-physical-scalar.md)：同一raw产生三个守恒残差；固定度量Newton余为两异脚增量的乘积，真根处倒密度有2/3阶迹。
+
+- **已证明** [R634 两真极口不动的完整Codazzi右逆](notes/2026-12-10-e68bc6c3-R634-solving-both-codazzi-equations-with-the-two-physical-cuts-fixed.md)：任意同宽Wiener源全频不损导，R607原实三修正<1.609e−7。尚须Gauss行及两端。
