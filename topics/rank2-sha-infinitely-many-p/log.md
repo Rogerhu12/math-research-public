@@ -393,3 +393,5 @@
 2026-12-10 00:47:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：An effective linear window and exact 89 Smith exponents for the original ratios。原89简单极点给所有90倍数列的线性行窗，逐列归一后模89恰可逆反对角，已知c只需有限原比值即可求。保此非零仅需每项浅一阶精度，89的CRT二次成本真消失；同一原矩阵的bad研究p短差分下界也付。完整源稿已逐字收录正式证明。
 
 2026-12-10 00:47:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Finite-difference carries preserve the original derivative and isolate its denominator primes。逐阶Newton carry准确保持原一导而去掉每步i!成本，全高度二次项降至(1/2)Σlogp/(p+1)^2，89只付O(X)。J_n/(nM(n))²的分母prime support恰原通常主部有限素；单p短反角比较的两个主项准确相抵。完整源稿已逐字收录正式证明。
+
+2026-12-10 00:47:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Arbitrary derivative patterns satisfy the reconstructed height and determinant bounds。完整构造任意预设非零prime support：即只89好也能同享改进高度、原89非零反角和所有重构bad差分界。故一般CRT性质不能排除有限support，后续须保原theta有限层质量或其他真正原数据。完整源稿已逐字收录正式证明。

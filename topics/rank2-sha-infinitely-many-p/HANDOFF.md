@@ -33,3 +33,9 @@ Jha–Majumdar–Sury的cube-sum恒等式与Heath-Brown–Moroz二元三次素�
 逐阶Newton carry准确保持原一导而去掉每步i!成本，全高度二次项降至(1/2)Σlogp/(p+1)^2，89只付O(X)。J_n/(nM(n))²的分母prime support恰原通常主部有限素；单p短反角比较的两个主项准确相抵。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-10 00:47:23 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **099bebc4c7c1d52e6d0b3cdf8c3cfbce988bd7c4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1563补证：Arbitrary derivative patterns satisfy the reconstructed height and determinant bounds
+
+完整构造任意预设非零prime support：即只89好也能同享改进高度、原89非零反角和所有重构bad差分界。故一般CRT性质不能排除有限support，后续须保原theta有限层质量或其他真正原数据。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-10 00:47:26 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **625e0a054697b0d3f7cfe216ba66813df22aefda**；相对前次已读提交，根 README 与本课题 README diff 均为空。
