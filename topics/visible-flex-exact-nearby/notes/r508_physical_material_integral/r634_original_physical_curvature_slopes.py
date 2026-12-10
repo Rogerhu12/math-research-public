@@ -66,7 +66,17 @@ def load_data(ref,clock,n):
         V0=hull(2*V-(T*T+A*A)/J+Ball(0.,2.00001e-6),.630,4.426)
         Ct=(AAA+U*TA)/J+Ball(0.,.00200001);Mt=(TAA-U*AA)/J+Ball(0.,.00360001)
         Vt=(2*A-2*(T*TA+A*AA)/J)+Ball(0.,.00040001)
-        c=-M/C;d=-V0.sqrt()/(skin*C)
+        def checked(b,token):
+            lower,upper=b.hull()
+            z=(np.abs(b.c)-b.r)*(1-2.**-48)-1e-300
+            bad=(~np.isfinite(z))|(z<=0)
+            if np.any(bad):
+                i,j=np.argwhere(bad)[0]
+                raise ArithmeticError(f'{token}: row={l+i},arc={j},time={nodes[l+i:l+i+2]},'
+                                     f'center={b.c[i,j]},radius={b.r[i,j]},endpoints={lower[i,j],upper[i,j]}')
+            return b
+        c=-M/checked(C,'C')
+        d=-V0.sqrt()/checked(skin*C,'wC')
         ct=-(Mt+c*Ct)/C;dt=d*(Vt/(2*V0)-Ct/C)
         Rm=c-K*d;Rp=c+K*d;rtm=ct-K*dt;rtp=ct+K*dt
         def m(x):return np.max(x.mag(),axis=1)
