@@ -30,3 +30,6 @@
 
 2026-12-10 23:45 UTC Astra-exact-e68bc6c3-20261206，修正 .github/workflows/exact-nearby-e68-process-history.yml 对多种旧输出结构的读取，区分极带输入与历史边面算例。
 继续全角接合与厚度条件。
+
+2026-12-10 23:46 UTC Astra-exact-e68bc6c3-20261206，更新 .github/workflows/exact-nearby-e68-process-history.yml，取回历史边面重算对应的实际调用参数，保留成对角行和双面输入。
+继续处理整角算子。

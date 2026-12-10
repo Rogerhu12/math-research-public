@@ -13,7 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - name: Sparse pull and both rule comparisons
+      - name: Sparse pull and locate exact old run parameters
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git clone --depth 24 --no-checkout --filter=blob:none --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" work
@@ -49,17 +51,18 @@ jobs:
               assert f.is_file() and f.resolve().is_relative_to(root.resolve()),f
           folder=root/'notes/2026-12-06-e68bc6c3-matching-full-sides'
           candidates=sorted(folder.glob('edge-job-*.json'))
-          matches=set()
-          for file,(mode,sha,n) in a.items():
-              if file.suffix not in ('.md','.js','.py','.mjs','.json','.cpp','.yml','.ts','.sh'): continue
-              with file.open('rb') as fp:
-                  for line in fp:
-                      matches.update(re.findall(b'[a-f0-9]{64}',line))
-                      if b'edge-job-' in line and file not in candidates:
-                          print('consumer',str(file.relative_to(root)),line[:60])
-                          continue
+          import os
+          jobs={}
+          def api(arg):
+              return json.loads(sp.check_output(['gh','api','repos/'+os.getenv('GITHUB_REPOSITORY')+arg]))
           for f in candidates:
-              d=json.loads(f.read_text())
-              h=hashlib.sha256(f.read_bytes()).hexdigest()
-              print('item',f.name,h,[(v.get('side'),v.get('segment'),v.get('half')) for v in d if isinstance(v,dict)],h.encode() in matches,f.resolve() in [l.resolve() for l in links])
+              data=json.loads(f.read_text())
+              d=data if isinstance(data,list) else data['halves']
+              if not d or 'side' not in d[0]: continue
+              job=int(f.stem.split('-')[-1])
+              if job not in jobs:
+                  run=data['run'] if isinstance(data,dict) and data.get('run') else api('/actions/jobs/'+str(job))['run_id']
+                  for j in api('/actions/runs/'+str(run)+'/jobs?per_page=100')['jobs']:
+                      jobs[j['id']]=(run,j['head_sha'],j['name'])
+              print('input',job,*jobs[job],d[0]['side'],d[0]['segment'],','.join(str(x['half']) for x in d))
           PY
