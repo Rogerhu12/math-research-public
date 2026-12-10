@@ -63,7 +63,7 @@ R295数学54b37104321bfba6a141b33b3d8cdece749bee3c/main1fbe7dfe584783ed303608388
 
 私source22→22两会变，root新H全文5886/4994字符及log全部新增955/5144字符读、旧前缀逐字同。QUEUE e056528d、route57da5ce4同。新私有math/archive未全读，公开只记metadata。
 
-Source90已准备双actual请求；R296未推稿保留，终端恢复04:41:05 actual pull及两规则同见[恢复记录](notes/native94-r296-interruption-and-recovery.md)。API限流退避，旧权重评论更正待补交。
+Source90改用现有job重跑（run48466934693/job148912864509），待actual日志；native私pull超时、小时读点未补成，详[请求记录](notes/source90-rerun-request-and-interruption.md)。API评论限流退避，旧权重评论更正待补交。
 
 ## 环境和持续约束
 
