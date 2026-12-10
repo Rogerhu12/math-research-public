@@ -1,0 +1,117 @@
+name: Price four source observations on the exact zero-gauge section
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_mixed_material_observation_feedback.py'
+      - '.github/workflows/exact-nearby-e68-r633-zero-gauge-source-feedback.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - name: Pull main and read the two applicable rule texts
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          stamp="$(date -u +%FT%T.%NZ)"
+          head="$(git rev-parse HEAD)"
+          root="$(git hash-object README.md)"
+          topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+          mkdir -p "$RUNNER_TEMP/out" "$RUNNER_TEMP/price/features"
+          jq -cn --arg utc "$stamp" --arg head "$head" --arg rootReadme "$root" --arg topicReadme "$topic" '$ARGS.named' | tee "$RUNNER_TEMP/out/rules.json"
+          test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md; exit 1; }
+          test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md; exit 1; }
+          test "$(git hash-object "$PHYS/r633_mixed_material_observation_feedback.py")" = acc8937e292cb9825b1483fb6e7fbd19a6df81b7
+          test "$(git hash-object "$PHYS/r633_zero_gauge_distributed_section.py")" = ea4a57272c69a7efeee71773d7a878845325c5c3
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Open the same two original direction archives
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/input"
+          mkdir -p "$base"/{Y,T,S,N,geo,weights,extra,gram,packets,original,waves,section}
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -m py_compile "$PHYS/r633_zero_gauge_distributed_section.py" "$PHYS/r633_mixed_material_observation_feedback.py"
+          while read -r id folder sha; do
+            path="$RUNNER_TEMP/$id.zip"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$path"
+            echo "$sha  $path" | sha256sum -c -
+            unzip -q "$path" -d "$base/$folder"
+            rm "$path"
+          done <<'ARTIFACTS'
+          16354151721 Y 0ed28c2b461c3152077674ee84d3212ef7f3129cc652f03460d1d7751b0e3f86
+          16349231714 T 9afbdb06f098754850c9d876dc33066eb5ebfcc17c50e8bb89ea7dce0dd702ab
+          16353318334 S c2e23baf98e7b91b4e2778b7f13a2ba5895d7378deebdfea05027ca317fa6d84
+          16354486638 N 8869906aafeaaa39ca3ee305c279b312b4b691e70ec64038070513733dac2604
+          16225684784 geo 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          ARTIFACTS
+          python -u "$PHYS/r633_zero_gauge_distributed_section.py" "$base/Y" "$base/T" "$base/section"
+          cp "$base/section/zero-gauge-distributed-section.json" "$RUNNER_TEMP/out/"
+      - name: Read the retained two-wave inputs and native material allowances
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/input"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343/zip" > parent.zip
+          echo '3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183  parent.zip' | sha256sum -c -
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib, shutil, tarfile
+          with ZipFile('parent.zip') as outer:
+              for name in ('lower.zip','features.zip'):
+                  slot,=[v for v in outer.infolist() if Path(v.filename).name==name]
+                  with outer.open(slot) as source, open(name,'wb') as out: shutil.copyfileobj(source,out)
+          Path('parent.zip').unlink()
+          with ZipFile('features.zip') as outer:
+              body,=[outer.read(v) for v in outer.infolist() if v.file_size==8+4119*12*8]
+              Path('energies.bin').write_bytes(body)
+          with ZipFile('lower.zip') as outer:
+              slot,=[v for v in outer.infolist() if Path(v.filename).name=='lower.tar']
+              with outer.open(slot) as stream, tarfile.open(fileobj=stream,mode='r|*') as tar:
+                  for m in tar:
+                      rel=Path(m.name)
+                      if m.isfile() and len(rel.parts)>1 and rel.parts[0] in ('trace','interior') and rel.name in ('values.npy','interiors.npy','summary.json'):
+                          tar.extract(m,'waves',filter='data')
+          Path('lower.zip').unlink()
+          PY
+      - name: Read the existing native rounding works and evaluate the true mixed bound
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/input"
+          gh run download 48446216899 -R "$GITHUB_REPOSITORY" -p 'four-native-adjoint-actions-*-48446216899' -D "$base/packets"
+          gh run download 48446216899 -R "$GITHUB_REPOSITORY" -n 'actual-locked-source-on-four-distributed-observations-48446216899' -D "$base/original"
+          for k in 16198068494:weights 16258440697:extra; do
+            id="$(cut -d: -f1 <<<"$k")"
+            folder="$(cut -d: -f2 <<<"$k")"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "$base/$folder"
+          done
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16347826891/zip" > "$base/gram/domain-lower.zip"
+          python -u "$PHYS/r633_mixed_material_observation_feedback.py" "$base" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: zero-gauge-mixed-material-observations-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: error
+          retention-days: 7

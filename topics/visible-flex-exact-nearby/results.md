@@ -17,7 +17,7 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 
 - [原355完整B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)逆≤1e8；两帽/mean/16ηκ/双gauge/全连续P5⊥均保，原惯性计8773827。原Gauss有效unheld<7.104796e−10、held<7.158933e−10，不代全有限逆。
 - [全98节点余维四下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)在原q1/q3及两全节点观测共同核上两向≥1e−6，97段/四面/真端部皆闭；不是全空间1e−6逆。
-- [四真实伴随及完整原源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)的7恢复+10后验job已成，原512测元+3607补元/五Bernstein/真R−B*Y全保。y<7.088885e−10只给候选unheld4.310605e−9，未改善旧有效界；同四Y有号J0/132价任务48450156160也未优于原界；真帽费<9e−21，主要费用为保留场普通模型作用，最重3159或1225/1224。未将半径大误报为实际响应大。
+- [四真实伴随及完整原源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)的7恢复+10后验job已成，原512测元+3607补元/五Bernstein/真R−B*Y全保。y<7.088885e−10只给候选unheld4.310605e−9，未改善旧有效界；同四Y有号J0/132价任务48450156160也未优于原界；真帽费<9e−21，主要费用为保留场普通模型作用，最重3159或1225/1224。未将半径大误报为实际响应大。 新原双gauge同时为零的连续截面S已证：四柱H1<.151613/.253335/7.318520/5.384046；完整B4的两物理坐标保持在左侧，故w的标量源确为r−ASν。全4119元/五泡混合反馈消费者已提交，实际四行价格待回执，旧whole界仍保。
 - [两闭C²方向及全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667。原355+两向的selected全Hilbert逆<1.219307e11；原4119元/25整weak/六真行/phase全付，低ζ仍H¹ form-domain。
 - [同原源轮廓与逐元强门](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)全64方向/128顶点已成：‖yFR‖<3.070240e−11、|δξ|<1.879753e−8、总|ξ|<1.887840e−7。新增高场八槽宽.00114<.000791964410；全低变化/两真帽和uniform球另闭。实际run48448201413低场flux已成：完整selected held产品<1.000970e−8，Δlow H1<9.368116e−9；逐4119元粗strong界0过。原+新增高单独逐元全过max.000999147325，继续真实低截面/局部恢复。
 
