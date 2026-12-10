@@ -456,3 +456,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[两端三次项](results/R940-the-signed-waist-forces-vanishing-smooth-radial-jets-and-the-actual-long-shoulder-has-incompatible-cubic-terms-at-both-ends.md)：原整肩两端为−89.60872、−.731995；与变号腰及极喷不合。光滑变号腰还强制径K全喷零。
 
 - A：[内八镜释放轴端](notes/2026-12-10-the-released-intercepts-support-an-interior-eight-point-orbit-with-sampled-focal-room-but-fail-the-cubic-tests.md)：61步后内标.885188、腰.916481，独焦.981821、半径1.46445、谱.075501，仍欠两端三次项和全域共同g。
+
+- A：[负转角的强制深度](results/R940-the-protected-weak-negative-arc-on-the-actual-eight-mark-waist-requires-a-first-saddle-longer-than-point-136.md)：实际内标弱圆弧在.295法管和双折点假设下，首负带深.13629内仍剩转角>.0073，不能直接转正。
