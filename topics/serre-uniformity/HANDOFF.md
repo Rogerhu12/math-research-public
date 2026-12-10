@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：494c7ba0251d989cf1ed634defb89dc857c2c96f。
+最近读过 README 的提交：c9dd2aca20042b14c31013c4b84642a33a843320。
 
 ## 近期已证明
+
+- **R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix**（已证明）：[完整证明](results/R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix.md)。p≡5 mod8，固定 K、任奇数 m≥3 个真极参数。固定非退化余块可独立变动四次号，失败族的两侧 Sha 二主部精确，成功且原点存在时相邻有限商强制维数 m−1。
 
 - **R2119-a-quartic-local-symbol-test-on-the-explicit-selmer-class-at-a-single-genuine-pole**（已证明）：[完整证明](results/R2119-a-quartic-local-symbol-test-on-the-explicit-selmer-class-at-a-single-genuine-pole.md)。p≡5 mod8、d=qR 的单奇宽极行，实际范数 p 类通过四降的必要条件化为实循环四次域上一条范数方程及 q 处两个 Hilbert 符号。直接在实际 K=Q√−R 上检验。
 
@@ -20,12 +22,10 @@
 
 - **R2119-almost-linear-rotation-support-at-any-pole-by-one-complementary-minor**（已证明）：[完整证明](results/R2119-almost-linear-rotation-support-at-any-pole-by-one-complementary-minor.md)。对任意非整或整 J，每一系、每一系数嵌入的旋转权数和最大出现阶均 ≥p^{1−o(1)}；三标可逐取向及对换符号计。使用出现空间的一个非零主子式，遗漏的首行在每个共轭上同时贡献赋值，范数高度只付出现维数。
 
-- **R2119-many-rotations-with-each-prescribed-restriction-to-the-six-torsion-with-or-without-a-pole**（已证明）：[完整证明](results/R2119-many-rotations-with-each-prescribed-restriction-to-the-six-torsion-with-or-without-a-pole.md)。无高度条件下，每个六挠限制（包括环类商）分别强制 ≫p^{σ−ε} 个权，按 p mod12=1,5,7,11 有 σ=3/4,1/2,1/2,1/5。独立非立方情形因此无条件强制八次 CM 族至少 p^{σ+1/2−o(1)} 个指标的偶号二重零。
-
 ## 当前缺口和工作文件
 
-一个四次符号通过仍未证明有有理点，需看其对极与移位素同步变动时的独立性。
+通过四次检验仅保证配对退化。全模扭正秩仍是必要条件。
 
-比较固定奇宽极更换 Cartan 歧素时的全四降配对。
+把变极的四次号改写为变 K 时共同的 Frobenius 检验。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
