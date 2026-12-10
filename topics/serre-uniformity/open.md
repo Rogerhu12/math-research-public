@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-the-half-power-window-for-external-support-on-the-actual-gross-system**（已证明）：[完整证明](results/R2119-the-half-power-window-for-external-support-on-the-actual-gross-system.md)。固定实际域的 Gross 平均在 √B≤p^{1/2−ε} 非消失，也允许二分歧且实际角在二未歧。p≡3 mod 8、二惰三惯、二标号在二未歧的所有原曲线必有 U₀S_odd≫p^{1/2−ε}。无需预设支撑或非整性，正奇 1728 接触全部消去。
+
+类数一满支撑已足以得到原曲线上的排除；较大外支撑、其他二进型和一般变域仍不能统一排除。 区分二惰的六个类数一域，隔离仅由 CM 单位贡献的活动支，再寻不付外导子的正号系统。
+
 **R2119-full-absolute-height-from-a-single-missing-cm-rotation-for-every-actual-field-and-either-congruence-class**（已证明）：[完整证明](results/R2119-full-absolute-height-from-a-single-missing-cm-rotation-for-every-actual-field-and-either-congruence-class.md)。所有实际 p 及任意原 K，指定 Gross 系统或三配对系统缺任意一个允许旋转阶，必有 h(J)≪p^{1+ε}，包括整不变量。由 R2065(11)，类数一的九域对充分大 p 在每个指定系统上都必须出现全部允许阶。
 
 这是全高度而非单独分母的二择。原 K 类数一时仍须在同一个系统上排除满支撑，变域及孤立大素数尚未全解。 在同一满支撑上做原导子计算和非消失，尺度使用新的对偶截面估计。
