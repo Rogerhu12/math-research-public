@@ -14,9 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: [polar-flat-proof]
+        input: [polar-prebent-finite]
     env:
-      ORIGINAL_BUNDLE: 4d8e5601306d4f098a42b1ed0cabc9b08987120f
+      ORIGINAL_BUNDLE: 77d0b357dbe27659cccac55e64cd0ab78ebfcbcc
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -40,29 +40,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore the exact directed original polar flat-point proof
+      - name: Restore the exact fixed pre-bent finite Darboux and developing-map source
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/gqrz-period"
           cd "$RUNNER_TEMP/gqrz-period"
-          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > polar_flat_proof.py
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > polar_prebent_finite.py
           python - <<'PY'
           import base64,hashlib,json,pathlib
-          p=pathlib.Path('polar_flat_proof.py')
+          p=pathlib.Path('polar_prebent_finite.py')
           data=p.read_bytes()
           if data.lstrip().startswith(b'{'):
               wrapper=json.loads(data)
               assert wrapper['encoding']=='base64'
               data=base64.b64decode(wrapper['content'])
               p.write_bytes(data)
-          assert len(data)==2200
-          assert hashlib.sha1(b'blob 2200\0'+data).hexdigest()=='4d8e5601306d4f098a42b1ed0cabc9b08987120f'
+          assert len(data)==7776
+          assert hashlib.sha1(b'blob 7776\0'+data).hexdigest()=='77d0b357dbe27659cccac55e64cd0ab78ebfcbcc'
           print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
           PY
-          python -m pip -q install --only-binary=:all: python-flint==0.8.0
-      - name: Prove a flat initial point with nonzero second-order source on the two-mode input
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Solve seven complete intermediate boundary heights on the actual pre-bent material
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -70,7 +70,15 @@ jobs:
           cd "$RUNNER_TEMP/gqrz-period"
           export TEST_MODE="$SCIENCE_INPUT"
           export GLOBAL_RETURN="$SCIENCE_INPUT-return.json"
-          python -u polar_flat_proof.py
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' 'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/4e776e0a657ed42cd43f32b61bba65f8a08c323c' > polar_resonance.py
+          python - <<'PY'
+          import base64,hashlib,json,pathlib
+          p=pathlib.Path('polar_resonance.py');b=p.read_bytes()
+          if b.lstrip().startswith(b'{'):
+              b=base64.b64decode(json.loads(b)['content']);p.write_bytes(b)
+          assert len(b)==6648 and hashlib.sha256(b).hexdigest()=='90f5cc95243df3b790d085a1f6a52ce3e0d537962a78f4bcf9aaa4c383b7c5cd'
+          PY
+          python -u polar_prebent_finite.py
           wc -c "$GLOBAL_RETURN"
           sha256sum "$GLOBAL_RETURN"
       - uses: actions/upload-artifact@v4
