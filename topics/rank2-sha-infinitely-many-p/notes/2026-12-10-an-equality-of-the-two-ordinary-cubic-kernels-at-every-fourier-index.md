@@ -25,13 +25,13 @@ $$
  +-,\ (X,Y)=(0,Z)& A&A^{-1}.
  \end{array}
 $$
-The first family is literally the same $g_+(A)$ on both slices. Let $D_{++}(m)$ and $D_{+-}(m)$ be the two specializations of Hsieh's differential character in (3.4). On an integer $m$ prime to $p$ the ratio is
+The first family is literally the same $g_+(A)$ on both slices. Let $D_{++}(m)$ and $D_{+-}(m)$ be the two specializations of the complete coefficient multiplier in Hsieh's twisting operator immediately before Lemma 3.4 of §3.6. In his notation $H=g^\star\cdot (h^\star|[\Theta])$, these are the values of $\Theta(m)$ on the respective slices. On an integer $m$ prime to $p$ the ratio is
 $$
                 D_{++}(m)/D_{+-}(m)=A^{-e(m)}.                       \tag{2}
 $$
-To see this directly, a weight variable $S_i$ evaluates $[\langle m\rangle]$ at $(1+S_i)^{e(m)}$ in (3.4). Its exponent is $-1/2$ in each of the last two slots, while the first slot is fixed at $f$. Between the two slices the ratio of $1+S_2$ is $A^2$. All other factors of $D$, including its finite Teichmüller character, agree. The extra factor $m\,\psi_{3,(p)}^{-1}(m)$ in (3.5) likewise agrees. Moreover $D_{+-}(m)$ is independent of $A$, since $(1+S_1)(1+S_2)=u^2$ on the mixed slice.
+To see this directly, a weight variable $S_i$ evaluates $[\langle m\rangle]$ at $(1+S_i)^{e(m)}$ in the definition of $\Theta$. Its exponent is $-1/2$ in each of the last two slots, while the first slot is fixed at $f$. Between the two slices the ratio of $1+S_2$ is $A^2$. All other factors of $D$, including its finite Teichmüller character, agree. Moreover $D_{+-}(m)$ is independent of $A$, since $(1+S_1)(1+S_2)=u^2$ on the mixed slice.
 
-In [Hsieh, (3.4)–(3.8) and Definition 3.5](https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf#page=29) the sum over the second Fourier index $m$ in (3.5) is subject to $p\nmid m$. Thus (1) and (2) give identical summands for every index, with the same first factor $V_{81}g_+(A)$. In particular
+In [Hsieh, §3.6 and Definition 3.5](https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf#page=29) the sum over the second Fourier index $m$ in (3.5) is subject to $p\nmid m$. Thus (1) and (2) give identical summands for every index, with the same first factor $V_{81}g_+(A)$. In particular
 $$
                   H_{++}(Z,0)=H_{+-}(0,Z)                            \tag{3}
 $$
@@ -43,7 +43,7 @@ with these coherent Hsieh choices. This fixes the constant $b_p$ in [the transve
 
 ## Two coefficients after the actual $U_{10}$
 
-For a fixed prime-to-$p$ integer $m$ put $c_p(m)=m\psi_{3,(p)}^{-1}(m)D_{+-}(m)$. This is nonzero and independent of $Z$. Ignore only the single nonzero overall weight-two scalar multiplying $U_{10}$ in (3.8); it can be restored in both formulas below. For the coefficient of $q^n$ in $U_{10}H$, the input indices satisfy $81i+m=10n$. At $n=9$ and $n=13$ the only possibilities are respectively $(i,m)=(1,9),(1,49)$. Suppose $p>13$.
+For a fixed prime-to-$p$ integer $m$ put $c_p(m)=D_{+-}(m)$, the full multiplier on the second Fourier coefficient before multiplication. It is nonzero and independent of $Z$. In the normalization $\Theta(m)=\psi_{1,(p)}\omega^{-a-1}(m)\langle m\rangle_{I_1}^{1/2}\langle m\rangle_{I_2}^{-1/2}\langle m\rangle_{I_3}^{-1/2}$, the marked square root at the origin has $a=-1$: the three $p$-parts of the branch characters are $1,\omega^{-1},\omega^{-1}$, as their classical characters at weights $(2,1,1)$ have trivial $p$-part. The group-like factors have product one on this slice. Thus $c_p(m)=1$ for that normalization. Ignore only the single nonzero overall weight-two scalar multiplying $U_{10}$ in (3.8); it can be restored in both formulas below. For the coefficient of $q^n$ in $U_{10}H$, the input indices satisfy $81i+m=10n$. At $n=9$ and $n=13$ the only possibilities are respectively $(i,m)=(1,9),(1,49)$. Suppose $p>13$.
 
 The prime above $3$ is ramified and the unique ideal of norm $9$ is $(3)$. Its cubic character is one. Since $a_1(g_+(A))=1$, the mixed input at $q^9$ is exactly $c_p(9)A^{-e(3)}$, giving
 $$
