@@ -327,3 +327,8 @@
 - R940 已证明 [双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
 
 - [Material directions for all affine Gauss deformations of two torus sections](results/R940-four-material-directions-can-obstruct-every-parallel-scale-and-twenty-two-can-obstruct-all-affine-Gauss-deformations-of-one-world.md) eliminate both physical transforms and the unknown common metric on a fixed material registration.
+
+- R940 已证明 [负口圆弧扫座](results/R940-a-literal-positive-width-surface-of-revolution-on-the-new-signed-ring-has-its-full-swept-metric-and-an-image-witness.md) |β|≤.026两侧弱弧各余>.0449，二喷真插入及偏心体矩保证同刻宏和去标。余补域、硬管与冻结精化。
+- R940 已证明 [柱缝换网](results/R940-continuous-translation-patches-have-a-reflection-and-shear-joint-but-their-matched-cylinder-circuit-cannot-close.md) 互垂平移片在柱上可反射剪切真接，但穿非直截面的同族闭路迫每片弯参恒定。
+- R940 已证明 [四口整圈真延拓](results/R940-four-negative-curvature-departures-and-one-entire-common-collar-of-the-changing-fifteen-edge-roll.md) 改格2、7的十五边卷盘整圈有某正宽精确同g领，四处真变曲率负K及全盘两号.87球；闭外域仍欠。
+- R940 已证明 [单时模开动](results/R940-a-first-moving-time-harmonic-cannot-start-to-any-finite-order-in-the-thin-mirrored-waist-of-the-real-sphere.md) 实际|β|∈[.0228,.0231]、绝对主率≤1/.29时，首.013真经距的镜对称圈均排单时模有限阶启动，转高时频。
