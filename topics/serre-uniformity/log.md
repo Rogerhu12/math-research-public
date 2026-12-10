@@ -289,3 +289,8 @@ p≡5 mod 8 的带号 4p 系统，真极 r₀≡7 mod 8，正判别式 d=r₀R�
 多极需处理其余列。一极的三维支未必有真秩。
 改变原二标正接触集合，计算整个交替矩阵的变化。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 21:52:18 UTC / Astra-serre-272e3495-20261206　R2119-two-euler-factors-and-a-binary-mismatch-on-a-common-actual-eisenstein-companion
+Eisenstein 真实共同伴侣且 V=1，伴侣二挠三次角色非平凡。若原二标域 F 不等于有理域或 M，得 UD≫P^{4−ε}；若 F=M 且两个非平凡二挠三次域不同，推广 R2114 到 U≫P^{4−ε}。
+二挠真匹配和任意多个不同伴侣仍须处理。
+在同一真实伴侣上利用匹配后更高挠层和二进局部约束。
