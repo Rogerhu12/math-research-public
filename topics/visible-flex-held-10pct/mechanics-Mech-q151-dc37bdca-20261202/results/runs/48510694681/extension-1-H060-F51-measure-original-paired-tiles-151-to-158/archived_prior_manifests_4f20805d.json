@@ -1,0 +1,8 @@
+{
+  "source_commit": "b797567f7c4b766823d6458acef3095d4076cf5b",
+  "retained_current_manifest": "results/runs/48510694681/extension-1-H060-F51-measure-original-paired-tiles-151-to-158/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 50656,
+  "tracked_directory_before_bytes": 198955488,
+  "registry_sha256": "befed37249c6b641de49a5fceab8529bf010f50978e98394ab77e2f39b2ad6db"
+}
