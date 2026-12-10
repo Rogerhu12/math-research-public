@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：70c36b8d600b2570509fd885acf2e81a365cf080。
+最近读过 README 的提交：23e8c20a70997725eb55b6caee2b72ae1c0c48a9。
 
 ## 近期已证明
+
+- **R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five**（已证明）：[完整证明](results/R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five.md)。任意非 CM 原异常层，X₁(p) 联全三标记上每个逐分支零次、正部次数 < 7(p²−1)/800 的原标记非零整数除子均非挠。用 T₅ 同余在原域制造零约化，再以上述次数同 gonality 矛盾，整 j 也适用。
 
 - **R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters**（已证明）：[完整证明](results/R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters.md)。在原极点上可先指定任意旋转方向，再得至少 ⌈√((p−1)/2)⌉−4 个范数扭，各对该中心整族形式同时给出非零对数。两张平移矩阵的逐项积为单位阵；可预先指定忠实权。
 
@@ -26,10 +28,8 @@
 
 - **R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact**（已证明）：[完整证明](results/R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact.md)。三个固定 Cardano 对给指定侧秩零的充要条件。真实全局二扭使加深的对角特征含符号相等；(2,9) 必有 q|s²+s+1 在 Q(√−3) 分裂、指数非三倍且 q≥p⁴/4。
 
-- **R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes**（已证明）：[完整证明](results/R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes.md)。每个原有理立方 J、所有充分大的实际 p、每个 3p 奇中心新系统（非 CM），均迫真实双诱导三重积零。不同旋转域时张量不可约，固定合成域的中心阶至少四；同域时两负号可自动给零。无好扭条件。
-
 ## 当前缺口和工作文件
 
-在无极点时，用同余曲线的 gonality 与整数群环投影强制指定旋转阶；再以实际三分划和旋量逐项控制符号。
+用新的任意小除子定理同时指定 p 旋转阶和中心阶，配合三旋量切出原曲线同野核时也有效的正号零。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
