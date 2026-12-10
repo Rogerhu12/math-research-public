@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1671（Full Kummer independence of the ordinary wild orbit）**。普通循环原像归一后真野轨给出全部Kummer坐标和当地迹零对数格。[完整证明](results/R1671-full-kummer-independence-of-the-ordinary-wild-orbit.md)。
+
 - **R1670（A prescribed class as the whole kernel over a minimum-degree field）**。三次原始的维四无限情形下，每个原始向量在一个二面体环类域中给出确切限制核与互补范数。[完整证明](results/R1670-a-prescribed-class-as-the-whole-kernel-at-minimum-degree.md)。
 
 - **R1669（Exact order with one deep and several shallow conductors）**。不等深度中逐条斜率的真实迹阶与浅层实际混合导数匹配。[完整证明](results/R1669-the-order-with-one-deep-and-several-shallow-conductors.md)。
