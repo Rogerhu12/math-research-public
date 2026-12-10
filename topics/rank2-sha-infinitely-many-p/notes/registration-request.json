@@ -1,30 +1,38 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "43c05e762e331e1e848e4e219b09dadf5bd3540b",
+  "reviewed_commit": "eb2bcc6b5e83aaa13d5feb2e90a479a15cce2c0d",
   "supplements": [
     {
-      "number": 1587,
-      "source": "notes/2026-12-10-the-tame-gauss-sum-of-a-fixed-rational-function-and-the-order-of-the-weight-three-companion.md",
-      "source_blob": "5ccc8a29e5239a5cb1065bcb53e47f5aacaf5590",
-      "result": "results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md",
-      "title": "The actual tame sum of one fixed elliptic function in weight three",
-      "summary": "原η=ψ²/[α]的BK阶精确读作原W=D²logΛ的S₁/G₁赋值，至少2加原Sha[p]维数。primitive共轭平均深度≤3/2+o(1)，尚不能指定j=1。"
+      "number": 1585,
+      "source": "notes/2026-12-10-all-differentially-finite-ordinary-trace-germs-for-the-original-degree-ninety-section.md",
+      "source_blob": "e915bb88258c46bdc45959e117a77fb804736998",
+      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
+      "title": "All differentially finite ordinary trace solutions",
+      "summary": "全D-finite普通迹解在指定盘条件下均为真实C(uz)欧拉导数的有限和。Igusa增长精确确定最高次，整有界时仍只余代数情形。"
     },
     {
-      "number": 1588,
-      "source": "notes/2026-12-10-three-inert-conductors-and-a-fixed-rankin-function-of-exact-order-two-through-the-trivial-character.md",
-      "source_blob": "bb7d5a90a7581355add318f4342412478a9905a4",
-      "result": "results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md",
-      "title": "Three inert conductors and a true second-order Rankin family",
-      "summary": "选择第三个惯性素数避开前两约化行并控固定socle后，指定89幂阶三非平项在实际Galois包全为简单零；Rankin配对一直到平凡角色皆二阶。仍是固定89的辅助族。"
+      "number": 1585,
+      "source": "notes/2026-12-10-all-ordinary-euler-primitive-radii-and-the-actual-logarithmic-moments-at-each-connected-orbit.md",
+      "source_blob": "27d5aac15040a5572b129735b3d0144d82e8bc06",
+      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
+      "title": "Exact radii of all projected ordinary Euler primitives",
+      "summary": "I^j 真平tame投影越过第h圈当且仅当每个模p^h单位类的前j个对数矩全零。首次积分在每个非平p挠点精确为−p log(1+p)A_p/(p−1)²；二次半径停在首圈等价整个通常主部有限。"
     },
     {
       "number": 1589,
-      "source": "notes/2026-12-10-the-exact-tame-fourier-blocks-of-the-original-hankel-numerator-at-a-pole-free-place.md",
-      "source_blob": "3ff0ce53c1acaacdb89eb97c4e739dab980e87b6",
+      "source": "notes/2026-12-10-a-single-rational-three-term-cm-reference-attaining-the-native-disk-bound-on-the-original-target.md",
+      "source_blob": "68debe469f39278791d7dda4dcfc61eb875d4fa3",
       "result": "results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md",
-      "title": "Exact tame Fourier blocks of the unchanged physical matrices",
-      "summary": "无整点极时原未改理想在惯性处全尺寸恰为tame Fourier各标量块最小卷积分配的正部，普通同状态充分大代表步长及尺寸也成立；原生仅一块。"
+      "title": "One genuine three term CM reference",
+      "summary": "在原系数域保原目标和一导，单一真三项CM参考加原参考已可消外素并达到native整盘分配界。仍非原单矩阵上界。"
+    },
+    {
+      "number": 1588,
+      "source": "notes/2026-12-10-prescribed-rational-traces-of-the-rank-one-heegner-lines-and-the-rank-of-their-ordinary-local-trace-pairings.md",
+      "source_blob": "227ac9b8823abffe31ab4f8e312e60b8bdac6ab1",
+      "result": "results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md",
+      "title": "Prescribed traces from actual rank-one Heegner lines",
+      "summary": "实际反射固定轨道给预设原有理点的精确迹。研究p处两个非分歧次数不同时有真局部二次非零，反向Gram秩精确；仍须接原Kato系数。"
     }
   ],
   "entries": []
