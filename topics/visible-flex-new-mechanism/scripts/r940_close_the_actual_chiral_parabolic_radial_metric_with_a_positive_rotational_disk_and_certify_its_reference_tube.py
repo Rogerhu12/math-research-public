@@ -30,11 +30,21 @@ def certificate(k_num=13,k_den=5,correlated=False):
     # All admitted true J, p, and the cylinder height have the previous bounds.
     pi=arb.pi();pmax=Q(135,1000);h=Q(3,100);k=Q(k_num,k_den);rc=1/k
     j0=full(arb(1),Q(1019,1000));p=full(arb(0),pmax)
+    if correlated:
+        # d >= .996*.7*(1-exp(-125l)); J>=1. For l>.04 use the pointwise
+        # minimum at .04 and integrate twice; use the exact first integral for p.
+        ell=Q(141,500);a0=Q(996,1000)**2*Q(49,100)
+        p_lower=a0*(ell-2*(1-(-125*ell).exp())/125+(1-(-250*ell).exp())/250)
+        j_lower=1+a0*(1-(-5*arb(1)).exp())**2*(ell-Q(1,25))**2/2
+        assert p_lower>Q(13,100) and j_lower>Q(1013,1000)
+        p=full(Q(13,100),pmax);j0=full(Q(1013,1000),Q(1019,1000))
     l=Q(141,500)+Q(1,625000);z0=full(Q(1,40)+l*(1-pmax*pmax).sqrt(),Q(1,40)+l)
     t0=p.acos();ts=full(arb(0),k*h)
     # theta'=positive and <=2.6. The unmodified continuation has K<=.494*.03
     # and J<=1.025; its meridional curvature is below .016 before the cutoff.
     t=full(t0.lower(),(t0+ts).upper())
+    if correlated:
+        t=full((t0+k*h/2).lower(),(t0+k*h/2+Q(16,1000)*h/2).upper())
     j1=j0+h*t.cos();z1=z0+h*t.sin();t1=t;a=Q(139,50);b=Q(72,25)
     Cx=(a.sin()-t1.sin());Cy=t1.cos()-a.cos();Gx=arb(0);Gy=arb(0)
     for i in range(256):

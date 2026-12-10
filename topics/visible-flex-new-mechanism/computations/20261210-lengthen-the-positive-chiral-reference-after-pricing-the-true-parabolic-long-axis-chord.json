@@ -1,1 +1,1 @@
-{"previous_positive_curvature":[13,5],"new_positive_curvature":[5,4],"angular_cells":16384}
+{"previous_positive_curvature":[13,5],"new_positive_curvature":[5,4],"angular_cells":16384,"enclose_actual_inlet_derivative":true}

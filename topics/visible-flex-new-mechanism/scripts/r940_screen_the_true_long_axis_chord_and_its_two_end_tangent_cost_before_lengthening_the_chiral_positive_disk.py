@@ -48,6 +48,7 @@ def main():
     before=reference.certificate();after=reference.certificate(5,4,True)
     oldupper=arb(before["length"][1])
     floor=(a/oldupper)**2-1
+    print("SCREEN",D(a),D(a+debt),D(floor),before["length"],after["length"],flush=True)
     assert floor>Q(1,100) and after["length"][0]>U(a+debt)
     ref=reference.Reference(1.25)
     old=reference.Reference()
