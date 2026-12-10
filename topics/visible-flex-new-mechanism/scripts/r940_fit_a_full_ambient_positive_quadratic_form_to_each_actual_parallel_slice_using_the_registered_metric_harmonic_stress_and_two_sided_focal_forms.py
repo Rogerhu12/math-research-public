@@ -36,6 +36,18 @@ def harmonic_rows(P,H):
         rhs.append(np.log((v@P.H@v)/(v@H@v)))
     return np.asarray(out),np.asarray(rhs)
 
+    
+def integral_rows(T,n,N):
+    G=T@T.swapaxes(1,2);area=np.sqrt(np.linalg.det(G))
+    second=-T@N.swapaxes(1,2);K=np.linalg.det(second)/np.linalg.det(G)
+    mass=np.maximum(K,0.)*area
+    if area.mean()<=0 or mass.mean()<=0:raise ArithmeticError('degenerate closed-slice integral')
+    identity=np.array([1.,1.,1.,0.,0.,0.])
+    nn=covector(n)
+    area_row=.5*((identity-nn)*area[:,None]).mean(0)/area.mean()
+    curvature_row=.5*((3*nn-identity)*mass[:,None]).mean(0)/mass.mean()
+    return np.array([area.mean(),mass.mean()]),np.stack((area_row,curvature_row))
+
 
 def top(rows,k):
     return np.arange(len(rows)) if len(rows)<=k else np.argpartition(rows,-k)[-k:]
