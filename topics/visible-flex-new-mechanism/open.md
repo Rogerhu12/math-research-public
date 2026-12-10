@@ -62,7 +62,7 @@
 
 [同一固定张量下的物材步](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)纳入20个漏掉的带符号约束后，接受3/16。独网两侧误差 .32909742/.33073005，标记调和跨度 .10389677，初径<2.593980073；材幅>.30570654/.57498340D₀，去标号幅>.18780632。下一物步加入真实调和面积模(1,−1)的法向与位置反馈。
 
-[另一路直接同时改变两个调和峰](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。再取 3/8 物理与材料步后，对同一固定张量的独立两侧误差为 .32961294 和 .33037431。新初径小于 2.591855424，两号位移大于 .30636767 和 .57546092 倍初径，去标号位移大于 .18992614。相对新初相，两个调和谱比严格低于 1.10435057 和 1.10720190；后一比仍迫使任何同伦材料配准的共同误差大于 .05086228。新世界的全时法管与整个固定张量仍须求解。
+[另一路直接同时改变两个调和峰](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。继续取 3/8、3/64 两步后，同一冻结张量的独立两侧误差 .32967091/.33013284，初径<2.594368118，双材幅>.30584727/.57514696D₀、去标幅>.1880052461。两调和谱比各自严格低于 1.09761787、1.09903601；此末物在任何同伦配准下仍要求共同误差>.04716895。全时法管待证。
 
 [奇支撑1/8的新初环面](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md)现已严证整初相 reach≥D₀/10。[首末正Gauss总质量严差>2.45130691](results/R940-a-periodic-frame-boundary-integral-and-only-the-misclassified-sign-curvature-enclose-the-global-positive-Gauss-mass.md)，有统一支撑Hessian上界与正厚度的保Gauss图子族在任意材料配准下不能误趋零。首两次共法向修正取1/4、1/2，其整时达距>.06337090。同一已证中心的[法包络半步](results/R940-a-variable-normal-envelope-of-a-parallel-center-has-an-exact-full-Gram-and-two-signed-focal-tests.md)把固定真实初g的独网上误差 .919835741 降到 .910006004，调和跨度 .137462703；两号材幅>.30163895/.56998345D₀、去标号幅>.1192205696。实际面积与正Gauss质量跨度反增，半步全时法管与共同g仍未闭。另一联动仿射1/16的几何峰1.000049042越界，保其原1/8物。
 

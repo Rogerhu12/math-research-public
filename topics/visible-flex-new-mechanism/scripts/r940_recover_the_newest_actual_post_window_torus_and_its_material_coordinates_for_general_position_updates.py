@@ -16,7 +16,7 @@ class Actual:
     def __init__(self,p):
         bound=json.loads((p/'bound_complete_physical_parent.json').read_text())
         ledger=json.loads((p/SUMMARY).read_text())
-        if bound['run']!=RUN or ledger['parent']!=continued.RUN or ledger['seed']!=continued.WORLD:
+        if bound['run']!=RUN or bound['sha256']!='a67cf2c54de6d0472a7aff750e4d999ad457d94ef0471dcbc09cf21ff964626c' or ledger['parent']!=continued.RUN or ledger['seed']!=continued.WORLD:
             raise ArithmeticError('wrong post-window physical continuation')
         history=[f'accepted_full_period_step_{j:04d}' for j in range(1,5)]
         s=inspect.getsource(fit.main);key='    seed_details=None'
