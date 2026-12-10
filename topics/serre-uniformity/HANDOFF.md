@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：71f558253893fba76b07587bb9730c5664392280。
+最近读过 README 的提交：7248550fb8daf9ff1a2a8bd12eca16c53b14abac。
 
 ## 近期已证明
+
+- **R2119-both-parity-orbits-and-all-three-cubic-targets-at-every-original-eisenstein-prime**（已证明）：[完整证明](results/R2119-both-parity-orbits-and-all-three-cubic-targets-at-every-original-eisenstein-prime.md)。原 K=M 的任意有理 J，对每个可用 z=J,U,V 独立检验 (k,x)=(1,z),(−1,z/b),(3,zb)。若 e₃(A_x) 偶或 W₂(A_{4^k x})W₃(A_x)(−3/R_x)=+1，即有 p≪η(1+R_x)^{1+η}，无素因子数、整性或实高限制。
 
 - **R2119-the-equianharmonic-companion-can-vanish-at-the-coefficient-prime**（已证明）：[完整证明](results/R2119-the-equianharmonic-companion-can-vanish-at-the-coefficient-prime.md)。已用有限精确递推证明 p=1187、n=395 时半段和为零；伴随形式在三级曲线等谐点恰消失三阶。故不能对所有 p 直接断言该特定微分的一次项非零。
 
@@ -26,10 +28,8 @@
 
 - **R2119-removing-short-split-prime-directions-in-growing-original-coefficient-orbits**（已证明）：[完整证明](results/R2119-removing-short-split-prime-directions-in-growing-original-coefficient-orbits.md)。同一真实正号中心值、负号导数与正号极点检验的可删完整素幂乘积窗扩大到 6D≤exp((log p)^β)，任意固定 β<1。有限 Euler 乘积先消去小分裂素轴；负号新增单轴项在平移陪集上一致为 o(log p)。
 
-- **R2119-three-cm-sources-for-a-single-actual-eisenstein-character-and-the-height-at-infinity**（已证明）：[完整证明](results/R2119-three-cm-sources-for-a-single-actual-eisenstein-character-and-the-height-at-infinity.md)。原旋转域 M=Q(√−3)、任意二挠域：对 J、J/b 及二挠符号域也为 M 时四个 Cardano 行各自，任一指定特征重数≤1 即 log⁺|J|≪p²log(2p(1+h(J)))。两种符号的小导子窗均适用；整点真深度只能一，另一个同域层 Q≪√log p。
-
 ## 当前缺口和工作文件
 
-改用其他物理角或更深局部展开应对半段和零；同时合用 M 的全角正秩及不同奇偶的中心符号。
+继续消去三处奇导子负号，尝试使用原四级或同时强制的低阶 Mordell 秩；研究系数素点在半段和消失时如何分离。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
