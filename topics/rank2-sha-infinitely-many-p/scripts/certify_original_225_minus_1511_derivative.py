@@ -62,10 +62,53 @@ def main():
     for d in (71,239,311,1511):
         assert d%3==2 and d%5 in (1,4)
         certify(d, min(TERMS,610*d),v,x,el,eu)
-    cmd="E=ellinit([0,0,0,0,-225*1511^3]);print(ellrank(E,3))\n"
-    subprocess.run(['gp','-fq','-s','512M'],input=cmd,text=True,check=True)
-
 
 
 if __name__=='__main__':
     main()
+
+
+"""Small finite-field witnesses for independence on the two higher twists."""
+from fractions import Fraction as F
+from math import isqrt
+import subprocess
+
+
+def witnesses(d, pts):
+    assert len(pts)==3
+    b = -225*d**3
+    assert all(y*y==x*x*x+b for x,y in pts)
+    basis = {}
+    for r in range(11,2000,6):
+        if d%r==0 or any(r%l==0 for l in range(2,isqrt(r)+1)):
+            continue
+        u=pow(-b,(2*r-1)//3,r)
+        assert (u**3+b)%r==0
+        row=[]
+        for x,y in pts:
+            if not x.denominator%r or not y.numerator%r:
+                break
+            a=(x.numerator*pow(x.denominator,-1,r)-u)%r
+            row.append(int(pow(a,(r-1)//2,r)!=1))
+        if len(row)<3:
+            continue
+        h=row.copy()
+        for j in range(3):
+            if not h[j]:
+                continue
+            if j not in basis:
+                basis[j]=h
+                print("witness",d,r,u,row,flush=True)
+                break
+            h=[i^k for i,k in zip(h,basis[j])]
+        if len(basis)==3:
+            return
+    raise ValueError("need more independent rows")
+
+
+for d in (1511,311):
+    cmd=f'E=ellinit([0,0,0,0,-225*{d}^3]);v=ellrank(E,3);print(v);for(i=1,#v[4],print(v[4][i][1]," ",v[4][i][2]))\n'
+    result=subprocess.run(['gp','-fq','-s','512M'],input=cmd,text=True,capture_output=True,check=True)
+    lines=result.stdout.splitlines()
+    print(lines[0],flush=True)
+    witnesses(d,[tuple(map(F,line.split())) for line in lines[1:4]])
