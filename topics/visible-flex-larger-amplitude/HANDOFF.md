@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read78f04596327ea40b21859e89b43ea003309040f9 at07:07:50,native48492903232. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 read23467c9a6fe2ae4a84b729b7f0d1d991f363fe5a at07:35:40,native48496902205. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
 [Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/fd1a637bd96ca32a397f7d1b5060973fb08956ae/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
@@ -39,3 +39,7 @@ The preceding H retains all previous pull receipts, original budgets and output 
 Native48491814648 completed three changed m2 flat-disk words, jobs148964300604/148964301000/148964301181. Their three original pull/checks were 06:59:29Z/06:59:29Z/06:59:30Z at b1b7434375db4aa64a3a024034cb1d9eda632925 with no rule changes. All three macro screens failed. Retain original source7678B c235e72667d5256a6170ff129bd8b865590f6e58, all outputs and calibrations for direct source registration. Next physically different test uses an m3, radial-order-five flat pole. Earlier actual sparse 06:44:09.268498Z@374ddd80a26f61421ad63a7e42d328396628dc4e and complete old per-job reads remain in predecessor H/notes. ROOT handles verified identical-source retirement and remaining R1559 source installation.
 
 Native run48492903232 README reads: 2026-12-10T07:07:44Z@8c6030c47471eca20504e3dadcc474fc3c57df34; 2026-12-10T07:07:50Z@78f04596327ea40b21859e89b43ea003309040f9
+
+## Exact source closure and original continuation
+
+[Preceding H at 23467c9a6fe2](https://github.com/Rogerhu12/math-research-public/blob/23467c9a6fe2ae4a84b729b7f0d1d991f363fe5a/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every preceding read and duty. [Exact alias manifest](notes/2026-12-10-exact-source-aliases.json) retains all original full sources and paths inside this topic. Both pending R1559 variable-core modules are now canonical main files. R1511 original b12 jobs were auto-cancelled by the 85-minute limit at06:31Z with no complete seed; source-only original artifacts remain. Algebraically stable same-input continuation48492355322/jobs148966098144,148966097745 retains all original seeds and tolerances, with 90-digit evaluation checks and partial checkpoints. No b10 replay; full returns remain to register. [Input ledger](notes/2026-12-10-r1511-explicit-outer-transfer.md). Root terminal clone failed when network approval was cancelled, without a successful pull receipt; native ordinary-git publication continues.

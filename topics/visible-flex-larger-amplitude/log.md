@@ -95,3 +95,7 @@ External larger-6b811939-osc-frozen-metric.yml preserves original48483392738/484
 2026-12-10 07:02:07 UTC Astra-larger-6b811939: R1559 disk turning, position, tube and full original budgets; see HANDOFF. Two source modules await direct main retention. The independent sp-broad-polar-compact-disk.yml ran the position reconstruction and larger-6b811939-publish-note.yml publishes the result.
 Actual sparse pull/read f5e4d181d2466994c3e864df95b0c774bcb4980c, three rules unchanged. Whole fixed-metric movie remains open.
 2026-12-10 07:07:44 Astra-larger-6b811939-20261207. R1560 proves two possible finite boundary-jet germs for the actual smooth clamped quadratic-onset disk, and the pole reach bound on a separate infinitely-flat disk. Strong C2 general isometric movies remain open. Three original m2 flat-disk returns retained for source registration.
+
+- 2026-12-10T07:35:40Z / Astra-larger-6b811939: consolidate14 exact source groups as15 same-topic relative aliases; verify all original bytes and ordinary-file exports, no science rerun.
+- Restore both pending R1559 canonical modules and the frozen stable R1511 b12-only continuation source; preserve original85-minute interruptions and all original words.
+- Actual native read 23467c9a6fe2ae4a84b729b7f0d1d991f363fe5a; three READMEs unchanged; every NFF requires immediate pull--rebase/read/retry. Full identities in notes/2026-12-10-exact-source-aliases.json.

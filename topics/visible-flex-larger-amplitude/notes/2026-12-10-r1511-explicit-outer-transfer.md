@@ -107,3 +107,15 @@ Terminal publication pull: 2026-12-10T05:56:58.065140+00:00 at 43e05c8043053736e
 Terminal publication pull: 2026-12-10T05:58:50.739694+00:00 at a355af9a74dee83d6d7376b4402a10b6600cebfd; all three governing README blob comparisons unchanged.
 
 Terminal publication pull: 2026-12-10T05:59:19.469622+00:00 at 614a3d7eb41b2b680286cfde2bc7c7f273f6aea1; all three governing README blob comparisons unchanged.
+
+## Original b12 interruption and stable continuation
+
+The original jobs 148914582204 (n3-b12) and 148914581491 (n4-b12) were automatically cancelled at 2026-12-10 06:31 UTC by their original 85-minute job limit. Neither returned a complete seed. Their original artifacts 16374155379 and 16372769173 are both 5602-byte source-only archives with ZIP SHA-256 48eb2610dc8270761747fc72b866a4c05a966ee3e351c632b094697ec1123fe0. This is an unfinished computational budget, not a geometric failure or a completed return.
+
+The algebraically equivalent evaluation in [stable_original_continuation.py](../scripts/r1511-explicit-outer/stable_original_continuation.py), Git blob 3c60f3fdf5a447b14019a7514cec7e920e17a5c1, 12726 bytes, continues only these two original b12 cases. The two completed b10 cases are not executed again. For the six-uniform smoothed positive part $R$, reflection gives $R(x)=x+R(-x)$ and $R'(x)=1-R'(-x)$ on $x\ge0$. The wrapper evaluates the negative half directly and uses local ramp/corner/plateau formulas for the same exact-real trapezoid, so a small lobe does not result from subtracting plateau-sized terms. The exponential step's complementary weight and derivative are also evaluated directly, rather than forming $1-s$ from a rounded value near one.
+
+A separate 90-digit Decimal evaluation of the defining convolution audits fixed nodes around all four corners, and independently checks the exponential complementary weight. The continuation retains the original three seeds, bounds, 100-evaluation optimizer limit, DOP853 method, tolerances, maximum steps, core, tail, and diagnostic phases. Checkpoints preserve all completed original seeds and partial evaluations. The 355-minute native envelope permits completion; it does not shorten the mathematical budget. This is an evaluation correction for the stated real input, not an assertion of identical floating-point solver trajectories.
+
+[Continuation run 48492355322](https://github.com/Rogerhu12/math-research-public/actions/runs/48492355322), trigger 734a57260c368d643d050ae2e9865bcb02c1bfaa, workflow blob 7b840d5510e64f18d6cc5d5f4fc75109467c6b58; jobs 148966098144 (n3-b12) and 148966097745 (n4-b12). All actual outputs stay in Actions. At source publication these continuations still require their complete original returns and independent geometric interpretation; no nonlinear or whole-body success is inferred.
+
+The terminal clone attempted at approximately 06:59 UTC was interrupted when its network approval was cancelled; it returned no successful pull receipt. This source publication uses a native partial clone and ordinary git push. Its exact rule read is recorded in HANDOFF and the source-alias manifest.
