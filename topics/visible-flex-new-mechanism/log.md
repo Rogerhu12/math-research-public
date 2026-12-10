@@ -376,3 +376,5 @@ B：48537138427三次实物步独谱log .235502、谐钟三Gram峰1.45307，但�
 ### 2026-12-10 11:48 UTC / D cap
 
 [原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。
+
+B：分开凸max的正帽独网采样主半径.293033、12能log .218167。接a8ff完整真边盒，做两镜经长支持函数有向积分，并在保整口曝光、D及正滚半径的xz/yz供体中查真实异号。
