@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：69b7685af30e4d251266a1926ce5fb310487bbec。
+最近读过 README 的提交：6bb42bc6eabce5d7948b0803972e934fe8e3247d。
 
 ## 近期已证明
+
+- **R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes**（已证明）：[完整证明](results/R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes.md)。每个原有理立方 J、所有充分大的实际 p、每个 3p 奇中心新系统（非 CM），均迫真实双诱导三重积零。不同旋转域时张量不可约，固定合成域的中心阶至少四；同域时两负号可自动给零。无好扭条件。
 
 - **R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form**（已证明）：[完整证明](results/R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form.md)。若原曲线在 3 和 p 均可二扭到好约化，则每个 9p 层、特征 αχ₋₃（α 奇且阶>2）的新形式，均有原 p 与 3 挠点给出的正号三重积中心零。在同一原 p 射影分域上，指定限制的中心零阶至少四，任意分母。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact**（已证明）：[完整证明](results/R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact.md)。K=k₂=M 的每个原整 J：任一 q∤6p 真三次接触若 v_q b≡−v_q J 则两侧均正秩。任一秩零的实际 c 本身必在 27 个 2^i3^jp^k 立方类内。以二阶微分、Frobenius 饱和子束和 5 处 Cartier 清掉小特征例外。
 
-- **R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once**（已证明）：[完整证明](results/R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once.md)。所有实际层 N 及任意分母，联合 Cartan 取向与可选二挠符号的每个特征上，原点 Hecke 循环秩 ≫η N^(1−η)，素数幂 ≫ N/log N。N=p 时两种实际 4p² 扭各有 ≫p/log p 个中心消失本征系，含整 J，按嵌入计。
-
 ## 当前缺口和工作文件
 
-把三重积统一零阶障碍从 3,p 好扭推广到实际分歧输入；逐个控制 3 处局部符号及同系统的所有真实角。
+在每个指定 3p 或 9p 形式上控制实际中心零的角支撑；从共同零阶上界或单个系统同时非零导出矛盾。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
