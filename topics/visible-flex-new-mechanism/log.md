@@ -547,3 +547,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[极高全窗](notes/2026-12-10-all-four-real-pole-translation-polygons-have-index-minus-one-throughout-their-entire-height-window.md)：四组4096口全高段水平平移均−1，必须改真实入射；六层口覆盖余.07962。
 
 - A：[实波到达](notes/2026-12-10-characteristic-arrival-and-both-mirror-payments-sacrifice-the-sixth-turn-on-independent-refinement.md)：时钟.87428、两镜余.16454/.01810；768绕6，固定输入1536/4096重展均绕2。
+
+- A：[字面闭球接缝](results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md)：未精化也可保真圆弧和全部二喷；新实际Gram与全时管须重价。
