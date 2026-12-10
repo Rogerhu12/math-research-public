@@ -323,3 +323,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 622：原657算术回读
 
 [检查项目和原签](notes/batch622_sync657_original_decisions_and_independent_reductions_4f20805d.json)。仅对与归档数组一致的独立点积、范数、二次型和投影复算，逐项记录与原数值之差及原 audit_initial_radius 同式误差预算。标量取652项，W投影每列657项，按绝对求和规模计算。复算还须同号且产生相同判别，归档原标量按原公式逐位复核原决定。预算不是功的物理误差界，不用它判驻定。先看实际输出中的 recomputed_reductions 与原验收项；失败查 H080_sync657_stored_reduction_readback_stop.json 及存在时的 H080_sync657_readback_offending_check.json。
+
+## Batch 623：正定块近似的离线检验
+
+[输入、原梯度签与公式](notes/batch623_H040_held_out_total_gradients_and_positive_block_models_4f20805d.json)。入口a2fa8ac0…调用c0787d8c…，原历史读回及数组全签不变。前6/12/24/40步各配1/4/16三个正种子，构造对称修正割线，投影至Q、B、g的联合空间解原欧氏球二次问题。报告实际割线拟合、反对称校正、原维数二次模型余力、留出误差及其他模型的交叉预测。数值自检只决定假设方向是否可用，未修改壳体驻定、材料或相邻差标准。两行政入口仅追加精确CASE，另压缩两条函数说明，逆改核同。

@@ -1,0 +1,24 @@
+{
+  "schema": "q151-H040-return105-positive-block-held-out-v1",
+  "case": "read-H040-return105-stored-positive-block-model-on-70-steps",
+  "entry": [
+    "scripts/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.py",
+    "a2fa8ac0b41a7d280ba75fa2ea928f7af752683960564d15f79a4140461bdff7"
+  ],
+  "model": [
+    "scripts/propose_from_positive_measured_TOTAL_blocks_in_a_reduced_trust_ball_4f20805d.py",
+    "c0787d8c99b34d3f985ca874e7391efd1914f14b52cef601882637031393e04b"
+  ],
+  "history_entry": [
+    "scripts/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.py",
+    "115dc62ac663d54d64ab54f383462a4d5ba83ba3a7f29a117ff2c73a85519af5"
+  ],
+  "history_plan": [
+    "parameters/inspect_H040_return105_measured_total_secants_on_subsequent_saved_steps_4f20805d.json",
+    "06c41e4305a98c4eb2d30a3a50725f0bf13c54212847e7a80e68546b306b8391"
+  ],
+  "algebra_receipt": [
+    "results/runs/48501322953/extension-1-read-H040-return105-70-real-steps-predict-held-out-gradients/output/H040_return105_actual_secant_prediction_checks.json",
+    "62c7a7958e6461d3a2636bec3c2551226973040d90114886d14a6cca4cab12b6"
+  ]
+}

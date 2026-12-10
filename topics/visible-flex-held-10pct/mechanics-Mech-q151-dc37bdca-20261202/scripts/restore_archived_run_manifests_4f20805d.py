@@ -81,7 +81,7 @@ def iteration_alias_records(task, registry):
     return records
 
 def check_export_manifest_outputs(task, root, relative, records, manifests):
-    """Check each restored scientific export against its original producer member."""
+    """Verify original exports."""
     indexed = {info["path"]: info for info in manifests}
     original_hashes = {item["git_blob"]: item["sha256"] for _, item, member in records if member == "run.json"}
     outputs = {}
@@ -114,7 +114,7 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
 
 
 def restore_catalog_locations(task):
-    """Restore forty-three immutable bookkeeping catalogs before their original validators run."""
+    """Restore 43 bookkeeping catalogs before verification."""
     source = "1256228ff0ef0bd5dffff5566b4d5afb287d76b3"
     entries = (
         ("results/source_receipts/archived_completed_transport_and_publication_reports_288_02_4f20805d.json", 99284, "11c871eb8cca76a09a27c7f242ce30e65cde604d47c71c5cc318282cfd35bb60", "1ec96062bc72563473203d3f5ebf792f087fccf5",
@@ -1157,6 +1157,7 @@ if __name__ == "__main__":
             "read-H080-sync657-615-reader-failure-context",
             "read-H080-sync657-615-verified-solver-error",
             "read-H040-return105-70-real-steps-predict-held-out-gradients",
+            "read-H040-return105-stored-positive-block-model-on-70-steps",
             "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:

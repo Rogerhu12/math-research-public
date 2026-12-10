@@ -1,0 +1,381 @@
+{
+  "schema": "q151-623-measured-total-history-and-reduced-positive-block-models-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 623,
+  "previous": {
+    "commit": "c688586eb0f808db3684b1cf4fcf654ca686f589",
+    "parent": "7b82b426ec9998a4b49386f4b1f571daa06efca9",
+    "root_tree": "819eefa38450ac115cb7702cbbb836d598246052",
+    "current_head": "c688586eb0f808db3684b1cf4fcf654ca686f589",
+    "engineering_tree": "3fda10f15404c300f09276bd066601e1b11b1fad",
+    "engineering_bytes": 198104597,
+    "files": 8,
+    "attempts": 1
+  },
+  "actual": {
+    "readback": {
+      "path": "results/runs/48501322953/extension-1-read-H040-return105-70-real-steps-predict-held-out-gradients/output/H040_return105_actual_secant_prediction_checks.json",
+      "bytes": 39216,
+      "sha256": "62c7a7958e6461d3a2636bec3c2551226973040d90114886d14a6cca4cab12b6",
+      "git_blob": "c4d0a870156203e2128aa9a2eb1a1924175385b3",
+      "ref": "c688586eb0f808db3684b1cf4fcf654ca686f589"
+    },
+    "execution": {
+      "run_id": 48501322953,
+      "attempt": 1,
+      "source_commit": "98599e9d067cd95ee23d206855c76bb6bf1a6b2d"
+    },
+    "job_id": 148996151936,
+    "archived": {
+      "archive_bytes": 9605849,
+      "archive_id": 16376315664,
+      "archive_name": "q151-extension-48455453980-1-H040-return105-continue-588-field-with-preserved-synchronous-frame",
+      "archive_sha256": "48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9",
+      "job_id": 148842339440,
+      "run_id": 48455453980,
+      "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+    },
+    "observations": {
+      "accepted_steps": 70,
+      "measured_total_gradients": 71,
+      "positive_count": 70,
+      "gradient_raw": "55c68cb378909ff4c5cd2ba80f17c4b6662451445a3c51e3ffedd37f8927bc7a",
+      "accepted_steps_raw": "2e335777136b65632abf1dc1ceabe4aaf7f996594be048113ba7f47d0c58e0b7",
+      "measured_total_differences_raw": "3f8289c5a6d963a9bf8bb7f02622971d2a33781fa43789ca909ff6fd79c3aebd",
+      "whole_directional_curvature": {
+        "min": 0.6469090670679981,
+        "median": 3.1040626898324257,
+        "max": 1618570.19174389
+      },
+      "last14_directional_curvature": {
+        "min": 0.7239123426605082,
+        "median": 1.950998502153106,
+        "max": 73.85294206652136
+      },
+      "last14_measured_inf": [
+        0.0032688817411991736,
+        0.0016444355745196667,
+        0.0013075919576597964,
+        0.0007857456259719865,
+        0.00044114533455376923,
+        0.0002818636241101146,
+        0.0012317804181040013,
+        0.0025110383107041848,
+        0.0031670827964554405,
+        0.004589334723755464,
+        0.0003024997522161057,
+        0.000585350752865567,
+        0.0009465188133695188,
+        0.0014107015466697055
+      ],
+      "terminal": {
+        "inf": 0.0014107015466697055,
+        "l2": 0.0015113170070091978
+      },
+      "measured_radius": 0.000004581793541831194
+    },
+    "measured_sources": [
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search_accepted_steps_000.json",
+        "bytes": 54461,
+        "sha256": "b085ed288666e45d5b4c39ac0dcd2ffb840ca7397427fed4debeae30dbb9317d",
+        "git_blob": "1a0254ac29c37e21295b57f837e25b64bce56e74",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      },
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search_directions_000.json",
+        "bytes": 42045,
+        "sha256": "aec7c7f8e645bc8fe2c8b48e6acf8c8d6fd43e396208fd8c6b93f205b71e9773",
+        "git_blob": "3e259ea94dbafca82cccc71a25deb52eb5981709",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      },
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+        "bytes": 54137,
+        "sha256": "c12ff9e00e3e30e3b995b2fb0a5eae34d47a6497b32b3bb91d21674b694b975e",
+        "git_blob": "a37dd89f830f4557bd25174970ec4e6b14b7745a",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      }
+    ],
+    "all_112_held_out_rows_matched": true,
+    "comparison_summary": [
+      {
+        "width": 6,
+        "cut": 0.001,
+        "gradient_error": {
+          "min": 0.1231687529100186,
+          "median": 1.4021579015327776,
+          "max": 7.421639023132478
+        },
+        "better_than_constant": 1,
+        "descriptive_terminal": {
+          "rank": 4,
+          "condition": 127.42294144362688,
+          "unscaled_step_length": 0.000002274458415717576,
+          "scaled_by_radius": 1,
+          "coefficient_l1": 2.4085031702359077,
+          "linear_slope_Nmm": 4.0539721011383857e-13,
+          "descent": false,
+          "predicted_gradient": {
+            "inf": 0.00007187154183023686,
+            "l2": 0.00015896311221345712
+          },
+          "predicted_gradient_l2_ratio": 0.10518184568572758,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 6,
+        "cut": 0.000001,
+        "gradient_error": {
+          "min": 0.0000014534117494780934,
+          "median": 0.00005553991009484426,
+          "max": 0.003490374375862689
+        },
+        "better_than_constant": 14,
+        "descriptive_terminal": {
+          "rank": 5,
+          "condition": 53791.90128282573,
+          "unscaled_step_length": 0.0000019057303798075265,
+          "scaled_by_radius": 1,
+          "coefficient_l1": 4683.7363875940055,
+          "linear_slope_Nmm": -1.9442229864612445e-11,
+          "descent": true,
+          "predicted_gradient": {
+            "inf": 0.00007078393321782766,
+            "l2": 0.00014703947888910633
+          },
+          "predicted_gradient_l2_ratio": 0.0972922809755766,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 12,
+        "cut": 0.001,
+        "gradient_error": {
+          "min": 0.38870344046348615,
+          "median": 1.357362013005341,
+          "max": 5.474408057272389
+        },
+        "better_than_constant": 4,
+        "descriptive_terminal": {
+          "rank": 4,
+          "condition": 122.3880600946916,
+          "unscaled_step_length": 0.000002910080663197955,
+          "scaled_by_radius": 1,
+          "coefficient_l1": 2.5423096261985108,
+          "linear_slope_Nmm": 6.482300611659551e-13,
+          "descent": false,
+          "predicted_gradient": {
+            "inf": 0.00007214398917953578,
+            "l2": 0.00015884544949449177
+          },
+          "predicted_gradient_l2_ratio": 0.10510399125914491,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 12,
+        "cut": 0.000001,
+        "gradient_error": {
+          "min": 1.0313577394215234e-7,
+          "median": 0.000004149654191774735,
+          "max": 0.0000355834308581328
+        },
+        "better_than_constant": 14,
+        "descriptive_terminal": {
+          "rank": 5,
+          "condition": 2276.035733286167,
+          "unscaled_step_length": 0.0000012780626624987048,
+          "scaled_by_radius": 1,
+          "coefficient_l1": 199.52321760295206,
+          "linear_slope_Nmm": -1.9768822741548383e-11,
+          "descent": true,
+          "predicted_gradient": {
+            "inf": 0.00007039315662643574,
+            "l2": 0.0001467918597708326
+          },
+          "predicted_gradient_l2_ratio": 0.09712843770700666,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 24,
+        "cut": 0.001,
+        "gradient_error": {
+          "min": 0.028116236924167134,
+          "median": 0.9844234038052537,
+          "max": 3.9439436649506336
+        },
+        "better_than_constant": 7,
+        "descriptive_terminal": {
+          "rank": 5,
+          "condition": 708.341579071623,
+          "unscaled_step_length": 9.573298638207448e-7,
+          "scaled_by_radius": 1,
+          "coefficient_l1": 96.16079139321276,
+          "linear_slope_Nmm": -8.121627888541141e-12,
+          "descent": true,
+          "predicted_gradient": {
+            "inf": 0.00007109561955261975,
+            "l2": 0.00014655846548897896
+          },
+          "predicted_gradient_l2_ratio": 0.0969740066506689,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 24,
+        "cut": 0.000001,
+        "gradient_error": {
+          "min": 7.482888980541195e-8,
+          "median": 3.0356972663085126e-7,
+          "max": 0.000009090699232912756
+        },
+        "better_than_constant": 14,
+        "descriptive_terminal": {
+          "rank": 8,
+          "condition": 286033.52185602963,
+          "unscaled_step_length": 0.0001555958978150627,
+          "scaled_by_radius": 0.0294467502432294,
+          "coefficient_l1": 2617.674797319096,
+          "linear_slope_Nmm": 7.220562317526966e-12,
+          "descent": false,
+          "predicted_gradient": {
+            "inf": 0.0013691609597229607,
+            "l2": 0.0014670404841314374
+          },
+          "predicted_gradient_l2_ratio": 0.970703351664532,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 40,
+        "cut": 0.001,
+        "gradient_error": {
+          "min": 0.0016748307162520913,
+          "median": 0.9611856089933652,
+          "max": 3.946019390313828
+        },
+        "better_than_constant": 8,
+        "descriptive_terminal": {
+          "rank": 15,
+          "condition": 622.6908701766973,
+          "unscaled_step_length": 0.00014624780128345583,
+          "scaled_by_radius": 0.03132897384864484,
+          "coefficient_l1": 1.3011255814940375,
+          "linear_slope_Nmm": -4.6642839597399226e-11,
+          "descent": true,
+          "predicted_gradient": {
+            "inf": 0.0013665056470304174,
+            "l2": 0.0014640294047234834
+          },
+          "predicted_gradient_l2_ratio": 0.9687109970532962,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      },
+      {
+        "width": 40,
+        "cut": 0.000001,
+        "gradient_error": {
+          "min": 6.901928993479298e-8,
+          "median": 2.6876181931155414e-7,
+          "max": 0.0000013802392523721662
+        },
+        "better_than_constant": 14,
+        "descriptive_terminal": {
+          "rank": 18,
+          "condition": 83194.1772011372,
+          "unscaled_step_length": 0.00008734054966196326,
+          "scaled_by_radius": 0.05245895016191502,
+          "coefficient_l1": 80.6019772130527,
+          "linear_slope_Nmm": -9.99775601198143e-11,
+          "descent": true,
+          "predicted_gradient": {
+            "inf": 0.0013366976217454205,
+            "l2": 0.0014321028564576559
+          },
+          "predicted_gradient_l2_ratio": 0.9475860126074398,
+          "actual_trial_evaluated": false,
+          "measured_terminal_change": null
+        }
+      }
+    ],
+    "interpretation": "Forward quality on later measured steps is not evidence for a new step. With 12 steps at 1e-6 the terminal inverse fit extrapolates with coefficient 1-norm about 200; other windows may not give descent. The pending direction and all actual material decisions remain active.",
+    "contract": {
+      "operator": "2f601c3f551a3710f8c5f17ba6aaf8022473efe9513a031b14d73aa533f87fa5",
+      "W": "083d911a64d35b5c9f081dd2d95037d7718d17a141b4403ffe8f53b4e8407bd0",
+      "A": "4cec9f93ff81a84b66df63d7a9e3484bd61a6c0859d00c46bf6836473a4656c0",
+      "H0": "2e63505d4b4f8781a18f9b4ad43272383ff49a585d9e6a1a278864459e8f906e"
+    }
+  },
+  "model_only": {
+    "inputs": [
+      {
+        "path": "scripts/propose_from_positive_measured_TOTAL_blocks_in_a_reduced_trust_ball_4f20805d.py",
+        "bytes": 7053,
+        "sha256": "c0787d8c99b34d3f985ca874e7391efd1914f14b52cef601882637031393e04b",
+        "git_blob": "718919da9a9e257a5440eeb8e44fffbe63265795"
+      },
+      {
+        "path": "scripts/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.py",
+        "bytes": 7382,
+        "sha256": "a2fa8ac0b41a7d280ba75fa2ea928f7af752683960564d15f79a4140461bdff7",
+        "git_blob": "1997f4fabf9b9b98cd83566aba8b6a67c4fd37e4"
+      },
+      {
+        "path": "parameters/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.json",
+        "bytes": 1167,
+        "sha256": "39f21990487f53881bee3cf21075dce3dcf019c30615343bdfcb865a5937422e",
+        "git_blob": "7b66411b20b28ca47f016edb2e0ffbfa55372dff"
+      },
+      {
+        "path": "parameters/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d_job.json",
+        "bytes": 463,
+        "sha256": "4a88a24eb1111139cff5201dbbd11e1a00b6d534f1ff4da0318e456cdc4b8b63",
+        "git_blob": "4a1702c15acb03056ccd9024986d9d16d4054165"
+      },
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 10490,
+        "sha256": "6ae2dd45870db8c5f0a1702a00b36849f5f870f382103b2a73dd44a0014dbba1",
+        "git_blob": "bd3264006844617b0193afd07511adc212ef3084"
+      },
+      {
+        "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+        "bytes": 99971,
+        "sha256": "9c3ae3cfb60a46cb43b06de16afd062c34f0df3280d198351cb66be3d67b0b63",
+        "git_blob": "7c9c88de55e39f86921928fcd794bce6a1c3f2b2"
+      },
+      {
+        "path": "parameters/extension_jobs_4f20805d.json",
+        "bytes": 599,
+        "sha256": "5e293862bf4a141451f2c6cd6c9876b77d72336f49cc9086c22b965e139c7c5d",
+        "git_blob": "733dd9a371720ca81ede7d392b89458fcc279922"
+      }
+    ],
+    "construction": [
+      "S contains accepted allowed-coordinate increments; Y contains measured TOTAL, not shell-only, gradient changes. Scale both by the norms of the increments, then truncate the step SVD at a relative 1e-6.",
+      "For X=U diag(sigma) V.T, J=D V diag(1/sigma). Retain positive eigenpairs (R,e) of sym(U.T J) above the registered relative floor. Q=U R, B=Q sqrt(e)+(I-U U.T)J R /sqrt(e).",
+      "H=B B.T+gamma(I-Q Q.T), gamma=1,4,16. This is a positive model, not the true tangent. H Q=J R-U skew(U.T J) R up to arithmetic error. Report symmetry correction, true history fit, and amplification separately.",
+      "Orthogonal QR spans [Q,B,g]; H acts as gamma I on the complement. Solve the Euclidean trust ball in the projected space by eigenvalues and a nonnegative multiplier. Check gradient plus H p plus multiplier times p, radius, complementarity and descent in the original coordinates.",
+      "At i=56..69 the measured step is withheld from fitting. The test compares how well the resulting model describes the observed force change and work alone. Cross-predictions for hypothetical i=70 steps are sensitivity diagnostics only."
+    ],
+    "columns": [
+      6,
+      12,
+      24,
+      40
+    ],
+    "status": "Offline algebraic checks; no new physical candidates or equilibrium decisions.",
+    "physical_criteria_unchanged": true
+  },
+  "new_accepted_points": 0
+}

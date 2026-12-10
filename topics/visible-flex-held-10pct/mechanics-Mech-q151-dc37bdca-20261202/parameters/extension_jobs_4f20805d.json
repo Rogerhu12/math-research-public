@@ -1,19 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 622,
+  "batch": 623,
   "jobs": [
     {
-      "name": "read-H080-sync657-after-598-with-verified-reduction-replay",
-      "script": "read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+      "name": "read-H040-return105-stored-positive-block-model-on-70-steps",
+      "script": "inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d.json",
+        "{task}/parameters/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.json",
         "--plan-sha256",
-        "2d55fe09aca364450ef4dd7cb05b9ff0ec6918e81d75d0f4e9367f8217f536ce",
-        "--grid-dir",
-        "{grid}",
+        "39f21990487f53881bee3cf21075dce3dcf019c30615343bdfcb865a5937422e",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

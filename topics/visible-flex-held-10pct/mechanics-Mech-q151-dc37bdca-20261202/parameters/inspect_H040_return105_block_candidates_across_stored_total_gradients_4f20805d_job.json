@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-stored-positive-block-model-on-70-steps",
+  "script": "inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.json",
+    "--plan-sha256",
+    "39f21990487f53881bee3cf21075dce3dcf019c30615343bdfcb865a5937422e",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

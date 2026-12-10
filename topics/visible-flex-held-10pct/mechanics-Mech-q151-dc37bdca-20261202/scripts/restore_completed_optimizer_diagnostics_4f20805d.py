@@ -140,6 +140,7 @@ if __name__ == "__main__":
             "read-H080-sync657-615-reader-failure-context",
             "read-H080-sync657-615-verified-solver-error",
             "read-H040-return105-70-real-steps-predict-held-out-gradients",
+            "read-H040-return105-stored-positive-block-model-on-70-steps",
             "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:

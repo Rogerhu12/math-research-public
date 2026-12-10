@@ -2,9 +2,9 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。621已主线 `98599e9d067cd95ee23d206855c76bb6bf1a6b2d`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。622已主线 `c688586eb0f808db3684b1cf4fcf654ca686f589`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
-615 H6 job148967635380运行。618 run48498651100的free50 job148987225363已过预载prepare，657诊断job148987225424完整读日志但末尾未命中，619 run48499619982仅job148990442718查原失败时段；H4固定/软指jobs148990442649/148990443143。[两H4实场与619](notes/batch619_H040_measured_fields_and_continuations_4f20805d.json)。
+615 H6 job148967635380运行。618 run48498651100的free50 job148987225363已过预载与安装，657诊断job148987225424完整读日志但末尾未命中，619 run48499619982仅job148990442718查原失败时段；H4固定/软指jobs148990442649/148990443143。[两H4实场与619](notes/batch619_H040_measured_fields_and_continuations_4f20805d.json)。
 
 ## 原验收与已接受范围
 
@@ -40,13 +40,13 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。
 
-**两H4。** 621 run48501322953/job148996151936仅作70步实测TOTAL割线的独立历史预测检查，无新物理；原相位复指数缓存未绑。 601正式终态均Step7 failure、10–12success；原guard TimeoutError，保留接受场/未完材料。fixed ZIP16376315664/9605849 B/48cacb6c…，soft16375387015/3419838 B/bf4cfd74…；原source a7244fe5…。617 run48495121243 两原pure均成功，固定6c9c5df9…整核54137 B/c12ff9e0…、85750 B/77b35342…、73438 B/6538f59c…、29288 B/85fc1060…。619只接原未完试点；固定用92ff，软指同一psi网格复用原三角函数表，未测提速。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
+**两H4。** 621历史实测预测通过读回；623测正定块近似，不改619方向；原相位复指数缓存未绑。 601正式终态均Step7 failure、10–12success；原guard TimeoutError，保留接受场/未完材料。fixed ZIP16376315664/9605849 B/48cacb6c…，soft16375387015/3419838 B/bf4cfd74…；原source a7244fe5…。617 run48495121243 两原pure均成功，固定6c9c5df9…整核54137 B/c12ff9e0…、85750 B/77b35342…、73438 B/6538f59c…、29288 B/85fc1060…。619只接原未完试点；固定用92ff，软指同一psi网格复用原三角函数表，未测提速。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
 
 **两邻点。** 604 run48466584917/jobs148880140903/148880140915继续602核实state2。保存gs同点contact/pose重放须0新材料、两次一致、原travel及原8eps检查通过，才续原方向/斜率/两试点；资格只限这两个state2，不泛化。
 
 **free50。** 598 run48449894208/job148823174038：Step7 failure、10–12success，ZIP16372483845/21442545 B/6e503762…；STOP6204 B/317c9736…为independent_scalar原时限。继承1857字样不是当前维数。614原ed4cd pure已全核59941 B/fa92585f…：原58前缀同，新增5步，当前x d6186e88…；r8/4=.000109444777502/.000109444777386，未驻。i63 α1普通ΔE=+5.24665e−11 Nmm被拒，α.375035773508的170/2218为唯一active row3，另两旧partial不续。616用610已审b05d/373b缓存wrapper，原63场/方向/短步/已算块保持，ordinary ΔΠ不改paired。[616](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。
 
-**657。** [622](notes/batch622_sync657_original_decisions_and_independent_reductions_4f20805d.json)拆开原615读回898行复合检查。仅独立归约沿原误差预算，身份/原决策严格保持；读到真档前未知原因。 同598 run/job148823173966正式触原时限，ZIP16374860089/113818650 B/a63a97e1…已核。6151731 B/a09b37ad…只填原a568模板四实际键；原5e4f纯读、W及48前缀和16/32源保持，实际新步数未知。天然H0=null；方向/割线不改原paired Armijo。只补原654→657中面，已过源/外内不重开。
+**657。** 622 run48501675991/job148997301220。 [622](notes/batch622_sync657_original_decisions_and_independent_reductions_4f20805d.json)拆开原615读回898行复合检查。仅独立归约沿原误差预算，身份/原决策严格保持；读到真档前未知原因。 同598 run/job148823173966正式触原时限，ZIP16374860089/113818650 B/a63a97e1…已核。6151731 B/a09b37ad…只填原a568模板四实际键；原5e4f纯读、W及48前缀和16/32源保持，实际新步数未知。天然H0=null；方向/割线不改原paired Armijo。只补原654→657中面，已过源/外内不重开。
 
 **返310°。** 620 run48500080169/job148991988513。 原13步/1172块直接保留。611实际9580 B/b3e013e4…：literal A原始值及M24 A/W/H0全部raw同原，18natural+56allowed+frame共75检查点、ZIP16374290535/31929303 B/1b0b0bde…。fresh控制行相对差最大7.0701e−25、末576列同，原2e−10检查过。随后36pressure common_native_metric=true，但cross/small/local/top raw不等原，cache_ready=false，在原check退出。[620](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)复用75件和原13步gs/pp，原点两次接触，核3563已知列，保留新36为unsupported。旧15904055674未获；15823038465属soft270/M20。不得重算M24或冒认旧尺度。末3扩展列仍原G5/2048 Gram，非自然列。
 
