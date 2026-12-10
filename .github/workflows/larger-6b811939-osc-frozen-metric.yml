@@ -1,4 +1,4 @@
-name: Joint reciprocal-radius cap construction and true SO3 development
+name: Calibrate frozen reciprocal-cap primitives and audit true rim Cayley transport
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,10 +12,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dim: 84, power: 3, core: '0.055', cone: '0.085'}
-          - {dim: 128, power: 3, core: '0.095', cone: '0.085'}
-          - {dim: 84, power: 5, core: '0.055', cone: '0.18'}
-          - {dim: 128, power: 5, core: '0.095', cone: '0.18'}
+          - {word: 0, artifact: '16369454884', size: 24801, digest: '39b0fef3df8d2bc3342a338656d0978502e0132ba3904a768d8a9a0cef6dc5fc'}
+          - {word: 1, artifact: '16371495455', size: 24764, digest: '5fec32a14da8e1b61a463816976b96ae6d88d110781f82878e707b5bc189d27e'}
+          - {word: 2, artifact: '16370078920', size: 34951, digest: '7217bbe436e8202d728c329deb7245324b34bca70e1ca09ad5759de408c00cb2'}
+          - {word: 3, artifact: '16371165580', size: 35170, digest: '952613ec324e7e5f5df94e6ac44d7cc75b131dccae834808a22fc20c586d7b44'}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -59,7 +59,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501),('1ad354bf768a54d24cde77d50d8ced1cbfde061d',6916),('d1be10381dfed898ad8a538e76741e8330bbf9ff',6498),('5bb50c6551cce40ff8d4b75da8011db340c5c40d',5163),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('4755df3c7d4eae4f99c19621ff62c2deeabdadb8',12226),('8f72fa65e94991ba60ef7c5920dc0b773ed8d9b8',16136),('0af633f6f56934d06aa3eb13713ba6237c26d9dd',9589),('c45b3896982dfb07d558d0027e91c4aea1d8cb92',20513),('4aaa91d4b515625fda4aa99ae8b327d5eabdee0a',11083),('e381fa31cb5dcd26b045e186ac84e1e2c2f4f3ff',9819),('80936189710e6cc7aabfa56d1490f75c8e5e8407',16983)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501),('1ad354bf768a54d24cde77d50d8ced1cbfde061d',6916),('d1be10381dfed898ad8a538e76741e8330bbf9ff',6498),('5bb50c6551cce40ff8d4b75da8011db340c5c40d',5163),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('4755df3c7d4eae4f99c19621ff62c2deeabdadb8',12226),('8f72fa65e94991ba60ef7c5920dc0b773ed8d9b8',16136),('0af633f6f56934d06aa3eb13713ba6237c26d9dd',9589),('c45b3896982dfb07d558d0027e91c4aea1d8cb92',20513),('4aaa91d4b515625fda4aa99ae8b327d5eabdee0a',11083),('e381fa31cb5dcd26b045e186ac84e1e2c2f4f3ff',9819),('80936189710e6cc7aabfa56d1490f75c8e5e8407',16983),('2d490963dc02cf80820e83e0bcd9e6f7861063cd',4791)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -119,7 +119,19 @@ jobs:
               out=Path('frozen/radial-scalar-development.npz');out.write_bytes(z.read(names[0]))
               print('Frozen radial material sample member',out.stat().st_size,hashlib.sha256(out.read_bytes()).hexdigest())
           PY
-      - name: Fit the common inverse radius and rotating frames with geometric constraints and develop the true disk
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/${{ matrix.artifact }}/zip > frozen-inverse.zip
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,zipfile
+          b=Path('frozen-inverse.zip').read_bytes()
+          assert len(b)==${{ matrix.size }} and hashlib.sha256(b).hexdigest()=='${{ matrix.digest }}'
+          with zipfile.ZipFile('frozen-inverse.zip') as z:
+              names=[n for n in z.namelist() if Path(n).name=='joint-inverse-explicit-cap.npz']
+              assert len(names)==1
+              d=z.read(names[0]);Path('frozen/diagnostic-original.npz').write_bytes(d)
+              print('FROZEN_INPUT',names[0],len(d),hashlib.sha256(d).hexdigest())
+          PY
+      - name: Audit exact rigid primitive calibration and finite Cayley frame tangency
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -129,11 +141,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_reciprocal_cartan_cap.py ${{ matrix.dim }} ${{ matrix.power }} ${{ matrix.core }} ${{ matrix.cone }} | tee runtime/registered-scalars.log
+          python quarter_screw_frozen_cayley_audit.py ${{ matrix.word }} | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-reciprocal-cartan-${{ matrix.dim }}-${{ matrix.power }}-${{ github.run_id }}
+          name: osc-s4-frozen-cayley-controls-${{ matrix.word }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
