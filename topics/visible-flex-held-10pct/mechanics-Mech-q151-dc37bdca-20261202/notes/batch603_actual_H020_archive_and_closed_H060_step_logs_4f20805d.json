@@ -1,0 +1,346 @@
+{
+  "schema": "q151-actual-archive-and-runtime-diagnostic-only-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 603,
+  "baseline": "ff0d18b02e77ecbe9d54fcdf8e22015a2e83fbd2",
+  "scope": "Read actual retained work and native cancellation context; no numerical recomputation or changed scientific gates.",
+  "H020": {
+    "physical_manifest": {
+      "path": "results/runs/48419879908/extension-1-H020-soft-free295-thirteen-steps-and-432-paired-material-tiles/run.json",
+      "bytes": 92366,
+      "sha256": "796b3040efafb9cb7840725c0217324d0385b6d9e78bbff21c93056e7642e2bd",
+      "git_blob": "76e7db0151981ebb4d9e35876c69e81f646342e9",
+      "ref": "b3c4836ea03d25bcea6228d7463c38138cfa33c1"
+    },
+    "stop": {
+      "path": "results/runs/48419879908/extension-1-H020-soft-free295-thirteen-steps-and-432-paired-material-tiles/output/H020_full_shifted_direction_epoch_stop.json",
+      "bytes": 9995,
+      "sha256": "8bd1d1da59c0c4fc10ab0999cee8b9300c4f8e827b93e1ad9f6b22f02b4a72e9",
+      "git_blob": "9ab5efd96ee715e8eb0b3989e881145601d4fc09",
+      "ref": "b3c4836ea03d25bcea6228d7463c38138cfa33c1"
+    },
+    "actual_stop": "Retain completed new virtual work, reference border and accepted physical state",
+    "expected_execution": [
+      48419879908,
+      148718044349,
+      "4e4bc89487f0744dcbc615eb73650b98db691308"
+    ],
+    "archive": {
+      "run_id": 48419879908,
+      "job_id": 148718044349,
+      "source_commit": "4e4bc89487f0744dcbc615eb73650b98db691308",
+      "archive_id": 16361701783,
+      "archive_name": "q151-extension-48419879908-1-H020-soft-free295-thirteen-steps-and-432-paired-material-tiles",
+      "archive_bytes": 3917664,
+      "archive_sha256": "6fbfca1b5fc859da80355996e90be3893cae1872c82d8603d4547d42272800b1"
+    },
+    "solver_step": "failure",
+    "steps_10_11_12": "success",
+    "current_field_and_cursor": "Pending original pure read; no new accepted-step claim",
+    "unchanged_reader": {
+      "path": "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+      "bytes": 17967,
+      "sha256": "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f",
+      "git_blob": "8794eb9e330673d73c3d41d292db8a218635f60c",
+      "ref": "4e4bc89487f0744dcbc615eb73650b98db691308"
+    },
+    "registered_template": {
+      "path": "parameters/read_H020_soft_free295_after_thirteen_steps_and_432_paired_tiles_template_4f20805d.json",
+      "bytes": 1160,
+      "sha256": "ea9f07f15139e5e80bc8c0be432a752e7258423a6986a7f8a93c99739db8ded3",
+      "git_blob": "88e00e4a53129c4d88c489ffbffb64ff3f91c624",
+      "ref": "4e4bc89487f0744dcbc615eb73650b98db691308"
+    }
+  },
+  "H060": {
+    "actual_readback": {
+      "path": "results/runs/48461811056/extension-1-read-actual-H060-observed-worker-cancellation-context/output/actual_completed_job_failure_context.json",
+      "bytes": 1046,
+      "sha256": "9232ff3ca5f4fe85f4d38808817bb41ce4cdca3beb779eec3bb8d25476f55cf1",
+      "git_blob": "049336a3d868ce5bbde1da4c359864d1b89b58c7",
+      "ref": "b3c4836ea03d25bcea6228d7463c38138cfa33c1"
+    },
+    "actual_readback_content": {
+      "schema": "q151-actual-completed-job-failure-context-v1",
+      "entry": [
+        "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+        "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+      ],
+      "request": [
+        "parameters/read_actual_H060_observed_worker_cancellation_context_4f20805d.json",
+        "6331b0c9cac3bbee99dfad806ea3084ce8291590287f3be0f43f824e51fabb41"
+      ],
+      "execution": {
+        "run_id": 48461811056,
+        "attempt": 1,
+        "source_commit": "ff0d18b02e77ecbe9d54fcdf8e22015a2e83fbd2",
+        "case": "read-actual-H060-observed-worker-cancellation-context"
+      },
+      "cases": [
+        {
+          "expected": {
+            "job_id": 148823174008,
+            "run_id": 48449894208,
+            "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+            "case": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+            "purpose": "Read the actual cancellation context after the original worker was wrapped with the registered runtime heartbeat and stack observations."
+          },
+          "read_complete": false,
+          "error": {
+            "type": "ValueError",
+            "message": "Different or unfinished original job"
+          }
+        }
+      ],
+      "new_material_integrations": 0,
+      "new_equilibria": 0,
+      "repository_mutations": 0
+    },
+    "actual_at_031718": {
+      "run_id": 48449894208,
+      "job_id": 148823174008,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "job_status": "in_progress",
+      "job_conclusion": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Install the recorded numerical environment",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "number": 7
+        },
+        {
+          "name": "Draw the actual canonical phase-history prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8
+        },
+        {
+          "name": "Retain an existing grid with the original four native material fields",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 23
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 24
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25
+        }
+      ]
+    },
+    "original_reader": {
+      "path": "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+      "bytes": 6967,
+      "sha256": "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80",
+      "git_blob": "e71cd3a65bdbd506b3db3c6f0a786948bfef9e99",
+      "ref": "ff0d18b02e77ecbe9d54fcdf8e22015a2e83fbd2"
+    },
+    "diagnostic_change": "Only docstring/schema and completed-job predicate: permit explicitly registered all-steps-completed job with cancelled Step7 and successful Complete job. Inverse verified exactly. Native log handling unchanged.",
+    "new_array_archive": null,
+    "actual_cancellation_cause": null
+  },
+  "neighbour_readers": {
+    "run": 48461811056,
+    "source": "ff0d18b02e77ecbe9d54fcdf8e22015a2e83fbd2",
+    "actual_031643": {
+      "free265": {
+        "job": 148863830623,
+        "step": 6
+      },
+      "free275": {
+        "job": 148863830577,
+        "step": 6
+      }
+    },
+    "new_physical_field_claimed": false
+  },
+  "rules": {
+    "generation": "R56",
+    "actual": {
+      "path": "results/runs/48435283307/extension-6-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "1bda30c1067bd99c9990c84b82d3a9272033380ad9568209d3b78034877b7a8f",
+      "git_blob": "2023a1c726e6935373fb900fe1ead2dd709c2dc5",
+      "ref": "e2a4ea4dd70b6dadd5de46cd366781f22fdd0336"
+    },
+    "actual_json": {
+      "session": "Mech-q151-4f20805d-20261202",
+      "source_sha": "ca7859ca51b9bab5c3d5255efa4da2de696ab9f3",
+      "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+      "repositories": [
+        {
+          "repository": "Rogerhu12/math-research-public",
+          "read_only": true,
+          "expected_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "d62299ece90693d4551899aad782a6aba580c88e",
+          "after": "bf99144c279a5e6cc736699e4bc4f533391ef7da",
+          "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-10T03:12:18.067672+00:00",
+          "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+          "public_rule_diff_since_clone": ""
+        },
+        {
+          "repository": "Rogerhu12/math-research",
+          "read_only": true,
+          "expected_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "success"
+            }
+          ],
+          "status": "actual_pull_completed",
+          "before": "c6be1836011b33e5f0facee5a97f0f5c6b71cc57",
+          "after": "3d140ea3bc7824b5c65ec7d2bf5334d60a38010a",
+          "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+          "root_matches_last_read": true,
+          "completed_utc": "2026-12-10T03:12:25.298269+00:00"
+        }
+      ],
+      "all_pulls_completed": true
+    },
+    "next_request_UTC": "2026-12-10T03:52:18Z",
+    "next_actual_pull_deadline_UTC": "2026-12-10T04:12:18Z"
+  },
+  "files": [
+    {
+      "path": "scripts/read_actual_closed_job_or_cancelled_step_failure_context_4f20805d.py",
+      "bytes": 7377,
+      "sha256": "6ddb490f5b7f79eb1d02c4ae01e21f71e3f0830367c4b5f2db669100f930399d",
+      "git_blob": "7f546fae899463cd6337fc90b12f49e6b01abc09"
+    },
+    {
+      "path": "parameters/read_actual_H060_closed_steps_and_observer_log_4f20805d.json",
+      "bytes": 770,
+      "sha256": "296a12fd55819d665759d1f5fa3c72a2a338e32d9eb5b77065a046400445e548",
+      "git_blob": "0d200e90a64637eea85ce7253d1be84d55ef15fe"
+    },
+    {
+      "path": "parameters/read_actual_H060_closed_steps_and_observer_log_4f20805d_job.json",
+      "bytes": 389,
+      "sha256": "7574592abbaa29a7725cebd622af0c103f9cf6e6e147dc6cca9216351eac4a92",
+      "git_blob": "d713f4b5042f478a44256a43cd45eafb4d9a7d99"
+    },
+    {
+      "path": "parameters/read_H020_free295_after_590_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+      "bytes": 1822,
+      "sha256": "286a3c072829d10fb7c8292c89e2438cfdb038d972d1891036d56ed21606459f",
+      "git_blob": "08433045f22a7e19384ed00333a79afac4999371"
+    },
+    {
+      "path": "parameters/read_H020_free295_after_590_thirteen_steps_and_432_paired_material_tiles_4f20805d_job.json",
+      "bytes": 476,
+      "sha256": "4a4ea9282fe331d4958c4f6f31f86bbecb4d9b8036a2d457d1f12345ec3e404d",
+      "git_blob": "ccf95e62fdde893d5615d2dcaea811f6732994ae"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1050,
+      "sha256": "201200e3e5c60fbe35ba9250a3d4f7bbb12b967595e85bec66af6cf4982f950e",
+      "git_blob": "561a6ea1079bf6020d8ea456c2326a27db0f74ac"
+    }
+  ],
+  "documentation": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 8619,
+      "sha256": "8533ff009fe46ba55b963181ead46d3c12944ba5cba4a53ae9d150e483d70122",
+      "git_blob": "65526b9ab1aabc5b2a223a371c271fffb7fb9055"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 9131,
+      "sha256": "8066979610b409c4d9a868084b52b13699ac5e725d99eafed410c66262d2212e",
+      "git_blob": "94e3360868f7b4002151df8696eca0f4aa91ffb0"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 49650,
+      "sha256": "8f04f4409e98ee19841e623487b0629d2b736421265da5c4e0f7ecebd050331f",
+      "git_blob": "da319ee9c219409d8fa3fc60375df76339b14293"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 35618,
+      "sha256": "ce2a7a7234627844317d86a76e9228ba2a0d663a5b5d78d7b6427f425c57a11e",
+      "git_blob": "811c5ec451f7d64005c1e787dd66d48c22fcff0e"
+    }
+  ],
+  "scientific_gates_changed": false,
+  "report_values_changed": false
+}

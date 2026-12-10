@@ -1,0 +1,18 @@
+{
+  "schema": "q151-actual-closed-job-or-cancelled-step-log-context-v1",
+  "entry": [
+    "scripts/read_actual_closed_job_or_cancelled_step_failure_context_4f20805d.py",
+    "6ddb490f5b7f79eb1d02c4ae01e21f71e3f0830367c4b5f2db669100f930399d"
+  ],
+  "repository": "Rogerhu12/math-research-public",
+  "jobs": [
+    {
+      "job_id": 148823174008,
+      "run_id": 48449894208,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "case": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+      "purpose": "Read the actual logs of the original cancelled Step 7 after every step, including Complete job, is closed; retain the actual job status instead of equating it to scientific completion."
+    }
+  ],
+  "allow_closed_cancelled_step": true
+}

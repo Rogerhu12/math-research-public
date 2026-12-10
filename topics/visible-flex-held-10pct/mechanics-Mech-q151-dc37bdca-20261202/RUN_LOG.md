@@ -266,3 +266,9 @@ H8真实592 STOP为输入容器大小检查，未进入新初态。598仅修原�
 600的275°、601的265°均在已接受state2的live核对处停止；其旧场、方向和未完配对积分块仍同签，不能从联合失败条件推断具体力分量或数值大小。602以真实run/job/source/正式ZIP绑定原a807纯读，接收完整保存工作。H6第三个job148823174008被取消且无上传，原b3f57e日志读回器读取这一次的实际观察上下文；两个恢复器仅增加该不消费数值数组的exact CASE。H8返310°实际缺15909118458，原geometry已交付；其13步/1172块不重跑。
 
 R55双仓实际pull与三README无差已核；公开本地02:45:48也pull成功。原生私有浅克隆缺提交、共享盘不足和审批拒绝均如实保留，不绕过限制；环境再断开未被当作停止工作的理由。当前H4两作业、H2、free50和657继续。未修改REPORT数值或原2e−5/2%门。[602来源、脚本、参数和归档](notes/batch602_observed_cancellations_and_two_saved_neighbour_fields_4f20805d.json)。
+
+## 603 — H2实际预算保存与H6关闭步骤日志
+
+590 H2原job148718044349已结束数值步骤，原TimeoutError保留工作；10/11/12成功，正式ZIP16361701783/3917664 B/SHA6fbfca1b…实际存在。603只绑定原dc424 pure的真实执行和归档字段，来源run.json92366 B/SHA796b3040…；新的接受步、当前场和游标须待pure实读，不先推断。
+
+602 H6日志读取输出1046 B/SHA9232ff3c…，实际没有读取日志：Step7取消、全部步骤completed，但job顶层仍in_progress。新独立日志入口6ddb490f…仅允许原completed状态，或全部步骤关闭且Step7 cancelled、Complete job success；原身份/日志长度/脱敏/上下文选择保持，逆改恢复原6967字节代码。它不执行物理worker，不增加任何科学门。R56在03:12:18/03:12:25完成两仓真实pull，三README无差。原七工况和两邻点仍待原门，REPORT数值不改。[实际来源与完整签名](notes/batch603_actual_H020_archive_and_closed_H060_step_logs_4f20805d.json)。

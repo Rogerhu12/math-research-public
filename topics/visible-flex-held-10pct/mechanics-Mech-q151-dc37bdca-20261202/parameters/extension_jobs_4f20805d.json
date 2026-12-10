@@ -1,43 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 602,
+  "batch": 603,
   "jobs": [
     {
+      "name": "read-H020-free295-after-590-thirteen-steps-and-432-paired-material-tiles",
+      "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_free295_after_590_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+        "--plan-sha256",
+        "286a3c072829d10fb7c8292c89e2438cfdb038d972d1891036d56ed21606459f",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
       "name": "read-actual-H060-observed-worker-cancellation-context",
-      "script": "read_actual_completed_job_failure_context_4f20805d.py",
+      "script": "read_actual_closed_job_or_cancelled_step_failure_context_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_actual_H060_observed_worker_cancellation_context_4f20805d.json",
+        "{task}/parameters/read_actual_H060_closed_steps_and_observer_log_4f20805d.json",
         "--plan-sha256",
-        "6331b0c9cac3bbee99dfad806ea3084ce8291590287f3be0f43f824e51fabb41",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-free275-after-the-second-state-live-replay-stop",
-      "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free275_after_the_second_state_live_replay_stop_4f20805d.json",
-        "--plan-sha256",
-        "9b8b8eb3a3bedcf6909a307318d5d3caa0b897c94cf98868f2dbd27bb7858919",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-free265-after-the-second-state-live-replay-stop",
-      "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free265_after_the_second_state_live_replay_stop_4f20805d.json",
-        "--plan-sha256",
-        "2c0d1179f736152ce4eb29aef41bda68873fe1201fdbcbf475582cad9ac57672",
-        "--grid-dir",
-        "{grid}",
+        "296a12fd55819d665759d1f5fa3c72a2a338e32d9eb5b77065a046400445e548",
         "--out",
         "{out}"
       ]
