@@ -1,4 +1,4 @@
-"""Remove only explicitly artificial, reproducible old reports under README section 15.
+"""Remove explicitly classified reproducible old reports under README section 15.
 
 All original bytes remain in ordinary git history. Source code, parameter files,
 actual physical states and mathematical notes are retained. No old science or
@@ -11,6 +11,33 @@ import r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whites
 PROJECT=prior.PROJECT
 OUT=Path("native-reproducible-artificial-report-maintenance")
 prior.OUT=OUT
+REPORT_KIND="artificial"
+
+
+def native_output_report(record,path):
+    if not isinstance(record,dict):return False
+    if not path.startswith(PROJECT+"/computations/"):return False
+    if not re.search(r"(?:result|receipt|summary)\.json$",path):return False
+    if any(k in record for k in ("files","commands","command","argv","configuration_path",
+                                "source_script","parameters","params","physical_coefficients",
+                                "state","state_decimal","integral_parameters","controls")):
+        return False
+    if not isinstance(record.get("run"),int) or record["run"]<=0:return False
+    if not re.fullmatch(r"[0-9a-f]{40}",str(record.get("trigger",""))):return False
+    artifact=record.get("artifact")
+    if not isinstance(artifact,dict) or not isinstance(artifact.get("id"),int):return False
+    if not re.fullmatch(r"sha256:[0-9a-f]{64}",str(artifact.get("digest",""))):return False
+    wr=artifact.get("workflow_run",{})
+    if wr.get("id",record["run"])!=record["run"]:return False
+    if wr.get("head_sha",record["trigger"])!=record["trigger"]:return False
+    return any(k in record for k in ("summary","report","steps","native","receipt"))
+
+def native_identity(record):
+    if REPORT_KIND!="native-output":return None
+    artifact=record["artifact"]
+    return {"run":record["run"],"trigger":record["trigger"],"artifact_id":artifact["id"],
+            "artifact_digest":artifact["digest"],
+            "source_identifiers":{k:v for k,v in record.items() if "source" in k and isinstance(v,str)}}
 
 
 def source_paths(record,entries):
@@ -30,10 +57,24 @@ def source_paths(record,entries):
             for v in value:walk(v,key)
     for key in ("source_files_sha256","source_hashes","sources","source_sha256"):
         if key in record:walk(record[key])
+    if REPORT_KIND=="native-output":
+        index={}
+        for path,blob in entries.items():
+            if path.startswith(PROJECT+"/scripts/") and path.endswith((".py",".cpp",".mjs",".js",".cjs")):
+                index.setdefault(blob,[]).append(path)
+        for key in ("source","source_git_blob","child_source","geometry_residual_git_blob","source_blob"):
+            value=record.get(key)
+            if isinstance(value,str):
+                for path in index.get(value,[]):result.add(path)
+        for key in ("native","receipt"):
+            value=record.get(key,{})
+            if isinstance(value,dict):
+                for path in index.get(str(value.get("source_blob","")),[]):result.add(path)
     return sorted(result)
 
 
 def artificial_report(record,path):
+    if REPORT_KIND=="native-output":return native_output_report(record,path)
     if not isinstance(record,dict):return False
     # A recipe, request, parameter definition or physical input is never removed.
     if any(k in record for k in ("files","commands","command","argv","configuration_path",
@@ -61,7 +102,8 @@ def read_selected(snapshot,current,prefix):
         found.append({"path":p,"bytes":len(data),"blob":snapshot[p],
                       "sha256":hashlib.sha256(data).hexdigest(),
                       "schema":str(value.get("schema","")),
-                      "classification":"artificial_inputs_only" if value.get("artificial_inputs_only") is True else "toy_passed",
+                      "classification":"native-output-from-pinned-source" if REPORT_KIND=="native-output" else ("artificial_inputs_only" if value.get("artificial_inputs_only") is True else "toy_passed"),
+                      "native_identity":native_identity(value),
                       "passed":value.get("passed",value.get("completion")),
                       "source_paths":sources,
                       "source_blob_ids":{q:current[q] for q in sources}})
@@ -69,12 +111,16 @@ def read_selected(snapshot,current,prefix):
 
 
 def main():
+    global REPORT_KIND
     OUT.mkdir(exist_ok=True)
     cfg_path=Path(sys.argv[1]);cfg=json.loads(cfg_path.read_text())
+    REPORT_KIND=cfg.get("report_kind","artificial")
+    if REPORT_KIND not in ("artificial","native-output"):raise ValueError("unknown output classification")
     script=Path(__file__).read_bytes();trigger=os.environ["GITHUB_SHA"]
     if prior.byte_hash(Path(prior.__file__).read_bytes())!=cfg["helper_blob"]:
         raise ArithmeticError("the native git/size helper changed")
-    manifest=PROJECT+"/notes/2026-12-10-reproducible-artificial-output-removal-manifest.md"
+    manifest=cfg.get("manifest_path",PROJECT+"/notes/2026-12-10-reproducible-artificial-output-removal-manifest.md")
+    if not manifest.startswith(PROJECT+"/notes/") or not manifest.endswith(".md"):raise ValueError("invalid manifest path")
     fixed=["README.md",PROJECT+"/README.md",PROJECT+"/HANDOFF.md",PROJECT+"/log.md",
            manifest,cfg["source_script"],cfg["configuration_path"],cfg["helper_script"]]
     prior.git(["config","user.name","Astra research maintenance"])
@@ -104,10 +150,10 @@ def main():
         parent=prior.check_rules(cfg,old)
         current=prior.raw_topic_entries("HEAD")
         before=prior.tree_bytes("HEAD")
-        rows=read_selected(snapshot,current,"notes")
-        if sum(x["bytes"] for x in rows)<cfg["minimum_gross_removal_bytes"]:
+        rows=read_selected(snapshot,current,"computations" if REPORT_KIND=="native-output" else "notes")
+        if REPORT_KIND!="native-output" and sum(x["bytes"] for x in rows)<cfg["minimum_gross_removal_bytes"]:
             rows+=read_selected(snapshot,current,"computations")
-        if not rows:raise ArithmeticError("No explicitly artificial source-backed report found")
+        if not rows:raise ArithmeticError("No output satisfying the explicit source and provenance classification found")
         prior.git(["sparse-checkout","set","--no-cone","--stdin"],
             data=("\n".join("/"+x for x in fixed+[r["path"] for r in rows])+"\n").encode())
         # Each original output is checked against the actual ordinary parent.
@@ -116,38 +162,50 @@ def main():
             if prior.byte_hash(data)!=row["blob"] or hashlib.sha256(data).hexdigest()!=row["sha256"]:
                 raise ArithmeticError("An old output changed before removal: "+row["path"])
         stamp=time.strftime("%Y-%m-%d %H:%M:%S UTC",time.gmtime())
-        text=("# Reproducible artificial report removal under root README section 15\n\n"
+        report_scope=("Only old JSON outcome reports with a native run, trigger, matching artifact ID/digest and a retained source blob are selected. "
+                      if REPORT_KIND=="native-output" else
+                      "Only old JSON reports explicitly marked as artificial inputs or completed toy checks are selected. ")
+        text=("# Reproducible output removal under root README section 15\n\n"
               f"Actual partial pull: {stamp}, parent {parent}. "
               "The root and topic README blobs match the previously read rules. "
-              "Only old JSON reports explicitly marked as artificial inputs or completed toy checks are selected. "
-              "Recipes, source code, parameter definitions, actual physical coefficient states and mathematical conclusions are retained. "
+              +report_scope+
+              "Recipes, source code, parameter definitions, actual physical coefficient input files and mathematical conclusions are retained. "
               "Each report has source paths still present in the same git tree. No scientific program or old test was rerun.\n\n"
-              f"Native run {os.environ['GITHUB_RUN_ID']}, trigger {trigger}; "
-              f"maintenance source blob {prior.byte_hash(script)}. "
-              "The native receipt records every source path and its git blob. "
-              "Original output bytes are retained in the ordinary parent commit above: "
-              "use git show PARENT:PATH to retrieve any listed output, including its original complete source-hash map. "
-              "This follows the authorized ordinary-commit cleanup in README section 15; history is not rewritten.\n\n"
-              "| Original topic-relative path | Original git blob | Original SHA-256 | Bytes | Explicit classification |\n"
+              f"Native run {os.environ['GITHUB_RUN_ID']}, trigger {trigger}; maintenance source blob {prior.byte_hash(script)}. "
+              "The native receipt records source paths and blobs. Original output bytes and all original source/configuration metadata remain "
+              "in the ordinary parent commit above: use git show PARENT:PATH to retrieve any listed output. "
+              "This is the ordinary-commit cleanup authorized by README section 15; history is not rewritten.\n\n"
+              "| Original topic-relative path | Original git blob | Original SHA-256 | Bytes | Classification |\n"
               "| --- | --- | --- | ---: | --- |\n")
         for row in rows:
             text+="| "+row["path"][len(PROJECT)+1:]+" | "+row["blob"]+" | "+row["sha256"]+" | "+str(row["bytes"])+" | "+row["classification"]+" |\n"
+        if REPORT_KIND=="native-output":
+            text+="\n## Native identities and retained sources\n\n"
+            for row in rows:
+                n=row["native_identity"]
+                text+="- "+row["path"][len(PROJECT)+1:]+": run "+str(n["run"])+", trigger "+n["trigger"]+", artifact "+str(n["artifact_id"])+", ZIP "+n["artifact_digest"]+". Sources: "+", ".join(p+" @ "+row["source_blob_ids"][p] for p in row["source_paths"])+".\n"
         if len(text.encode())>=99000:raise ArithmeticError("Removal manifest exceeds the Markdown size rule")
         Path(manifest).write_text(text)
         handoff=Path(PROJECT+"/HANDOFF.md");h=handoff.read_text()
         h=re.sub(r"公开最近成功的终端 pull／双 README 检查为 \*\*.*?\*\*。",
                  "公开最近成功的终端 pull／双 README 检查为 **"+stamp+" / "+parent+"**。",h,count=1)
-        previous="题树342旧notes JSON逐词法无损回收1072679B，48279598922实推445827caf，该次全题198819787B；此前61JSON/a0763037及原字节均保。"
-        fresh=("旧JSON词法压缩及全部原字节沿旧H归档保留。01:00实际全题已达200298408B；依根§15由原生run "
-               +os.environ["GITHUB_RUN_ID"]+"清理可重算人工输出，来源/哈希/原父详见"
-               "[清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)，不删真实物形/源/参数/证明。")
-        if previous in h:h=h.replace(previous,fresh)
-        else:h=h.replace("§15只存源/参数/结论/run/SHA",fresh+" §15只存源/参数/结论/run/SHA",1)
+        if REPORT_KIND=="native-output":
+            fresh=("根§15已清49人工报告459403B（a20a7753/199897972B），"
+                   "本次run "+os.environ["GITHUB_RUN_ID"]+"续清有真实run/ZIP/保留源哈希的旧输出；"
+                   "[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)及"
+                   "[原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)保存全部普通历史入口。"
+                   "不删实际输入/源/参数/证明。")
+            h=re.sub(r"旧JSON及原字节沿旧H归档保留。根§15清理.*?§15只存源/参数/结论/run/SHA",
+                     fresh+"§15只存源/参数/结论/run/SHA",h,count=1,flags=re.S)
+        else:
+            fresh=("旧JSON及原字节沿旧H归档保留。根§15清理run "+os.environ["GITHUB_RUN_ID"]+
+                   "已保存来源/哈希/原父到[清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)。")
+            h=h.replace("§15只存源/参数/结论/run/SHA",fresh+"§15只存源/参数/结论/run/SHA",1)
         if len(h.encode())>=10000:raise ArithmeticError("HANDOFF size gate")
         handoff.write_text(h)
         log=Path(PROJECT+"/log.md")
         message=(f"\n- {stamp} / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull核双README；按根§15删除"
-                 f"{len(rows)}份明确标注人工/玩具检查的可重算旧报告（{sum(r['bytes'] for r in rows)}B），"
+                 f"{len(rows)}份按{REPORT_KIND}明确分类的可重算旧输出（{sum(r['bytes'] for r in rows)}B），"
                  f"来源、哈希及普通父提交完整留清单；不重科学，run {os.environ['GITHUB_RUN_ID']}，继续共同g与全管。\n")
         log.write_text(log.read_text()+message)
         prior.git(["rm","--"]+[r["path"] for r in rows])
@@ -155,7 +213,7 @@ def main():
         tree=prior.outgit(["write-tree"]).decode().strip();after=prior.tree_bytes(tree)
         if after>=cfg["maximum_topic_bytes"] or before-after<cfg["minimum_net_removal_bytes"]:
             raise ArithmeticError(("Insufficient verified topic recovery",before,after,len(rows)))
-        prior.git(["commit","-m","Remove reproducible artificial reports while preserving source and ordinary history [skip ci]"])
+        prior.git(["commit","-m","Remove classified reproducible outputs while preserving source and ordinary history [skip ci]"])
         receipt={"status":"ready","run":os.environ["GITHUB_RUN_ID"],"trigger":trigger,
                  "parent":parent,"before":before,"after":after,"removed":len(rows),
                  "bytes_removed":sum(r["bytes"] for r in rows),"attempts":attempts,
@@ -167,7 +225,7 @@ def main():
         if pushed.returncode==0:
             receipt.update(status="completed",commit=prior.outgit(["rev-parse","HEAD"]).decode().strip())
             (OUT/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
-            print("ACTUAL_ARTIFICIAL_REPORT_MAINTENANCE "+json.dumps(receipt),flush=True);return
+            print("ACTUAL_REPRODUCIBLE_REPORT_MAINTENANCE "+json.dumps(receipt),flush=True);return
         print("NONFASTFORWARD_OR_NETWORK_RETRY",prior.safe(pushed.stderr.decode(errors="replace"))[:500],flush=True)
         saved=prior.outgit(["rev-parse","HEAD"]).decode().strip()
         rebased=prior.git(["pull","--rebase","origin","main"],allow_failure=True)
@@ -187,7 +245,7 @@ def main():
                 receipt.update(status="completed",commit=prior.outgit(["rev-parse","HEAD"]).decode().strip(),
                                after=prior.tree_bytes("HEAD"),actual_pull_rebase_used=True)
                 (OUT/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
-                print("ACTUAL_ARTIFICIAL_REPORT_MAINTENANCE "+json.dumps(receipt),flush=True);return
+                print("ACTUAL_REPRODUCIBLE_REPORT_MAINTENANCE "+json.dumps(receipt),flush=True);return
         prior.git(["rebase","--abort"],allow_failure=True)
         prior.git(["fetch","--filter=blob:none","origin","main"])
         prior.git(["reset","--hard","FETCH_HEAD"]);prior.check_rules(cfg,saved)

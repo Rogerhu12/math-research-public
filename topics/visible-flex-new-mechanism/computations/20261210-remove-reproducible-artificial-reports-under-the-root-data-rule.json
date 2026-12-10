@@ -4,12 +4,14 @@
   "helper_script": "topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py",
   "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
-  "exact_size_baseline_commit": "5c96b8dee15a883f41833ca2cc2b00eef2fb2e82",
-  "exact_size_baseline_bytes": 199788283,
+  "exact_size_baseline_commit": "a20a77539f4ead7bbae20004b7c782aaf8bdca23",
+  "exact_size_baseline_bytes": 199897972,
   "selection_commit": "1436f66b1864f826c5026977d14f02f668d1b350",
-  "minimum_gross_removal_bytes": 650000,
-  "minimum_net_removal_bytes": 350000,
+  "minimum_gross_removal_bytes": 1000000,
+  "minimum_net_removal_bytes": 100000,
   "maximum_topic_bytes": 200000000,
-  "scope": "Ordinary-commit removal of explicitly artificial source-backed reproducible output only, authorized by root README section 15. Preserve recipes, parameter definitions, actual physical states, proofs and all historical bytes; no old computation rerun.",
-  "helper_blob": "dea75fa0c46cd08665850a80f30c7bdd7f6fa908"
+  "scope": "Remove only old generated native outcome JSON reports with matching run/trigger/artifact digest and source blobs still retained in the same tree. Preserve source/configuration and all original bytes in ordinary git history, plus explicit run/source/artifact provenance in the manifest. Do not rerun science.",
+  "helper_blob": "dea75fa0c46cd08665850a80f30c7bdd7f6fa908",
+  "report_kind": "native-output",
+  "manifest_path": "topics/visible-flex-new-mechanism/notes/2026-12-10-reproducible-native-output-removal-manifest.md"
 }
