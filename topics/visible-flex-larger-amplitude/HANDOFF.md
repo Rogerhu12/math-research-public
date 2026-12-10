@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 377c993f29d98f909b52791fde6ee18549177211
+Latest README comparison: 995023b0ba3b83892dfba3639e0a0fb42768c31e
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -43,3 +43,5 @@ R1638's modified bent plate has $D_0<9.95$, reach $\ge.999$, six-label motion $>
 [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) continues opposite isometric fans through simultaneous contact at a geodesic waist. Two such annuli with one fixed exterior give a connected two-boundary movie with $D_0\le2.92$, marked motion $>.604$ and positive image change. The aligned closed completion fails the diameter and reach test. Retain the individual post-contact annulus.
 
 [R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md) proves that three exact closed isometric frames with relative rotations $Q(Z)$ and $Q(cZ)$, for a spatially constant $c\ne0,1$, differ by rigid motions. The proof also gives rigidity for one constant-angle pair below $\pi$ and five equal-metric samples of a single temporal position harmonic.
+
+[R1657](results/R1657-an-exact-two-fan-interaction-and-a-wide-opening-after-contact.md) continues the R1650 interactions to arbitrary prescribed finite angular depth by choosing a fixed decreasing-radius metric. The asymmetric compact disk has $D_0<4.15$, reach $\ge .52$, genuine image change and projected aperture radius $.846$ to $.852$. The cap and full stroke remain open.

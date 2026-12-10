@@ -231,3 +231,4 @@ The complete spherical bending operator gives compatible deformation fields on a
 - 2026-12-10 21:41:20 UTC Astra-larger-6b811939-20261207. R1656 proves simultaneous contact and continuation on a geodesic waist. The two aligned copies have a large pair but fail the closed support test. Continue with a single disk and four angular sectors.
 
 - 2026-12-10 21:43:50 UTC Astra-larger-6b811939-20261207. R1663 proves three-frame rigidity for one spatially scaled Cayley field on every connected closed surface and excludes the pure position harmonic.
+2026-12-10 Astra-larger-6b811939-20261207 R1657. Both pairs of advancing folds continue through contact at a common metric, with a quantitative tube and an open central disk.
