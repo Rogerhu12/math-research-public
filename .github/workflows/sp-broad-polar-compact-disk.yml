@@ -1,4 +1,4 @@
-name: Certify the fixed outer polar disk across the genuine change of curvature type
+name: Develop two free Cartesian polar disks over the fixed two-drop sphere
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  finite_polar_validation:
+  free_polar_development:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -29,7 +29,7 @@ jobs:
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=1c6fe832825e42c18a717c7c261dc273bbbbeeef
+          base=d34034e17f1bbc91dd715a84f07e5de1bd315366
           git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             git diff "$base" HEAD -- "$p"
@@ -38,36 +38,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Recover the exact new whole-meridian source
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP"
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/polar_polynomial_certificate.py" > polar_polynomial_certificate.py
-          test "$(git hash-object polar_polynomial_certificate.py)" = e2d984180e00814757fcae008614a1885a4f9648
-          test "$(wc -c < polar_polynomial_certificate.py)" -eq 8944
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/directed_first_drop.py" > directed_first_drop.py
-          test "$(git hash-object directed_first_drop.py)" = e4e32352072cbb05e6b586c530b08a167b2d455c
-          test "$(wc -c < directed_first_drop.py)" -eq 7845
-          python -m py_compile polar_polynomial_certificate.py directed_first_drop.py
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
-      - name: Download original frozen time and angle polynomials
-        uses: actions/download-artifact@v4
-        with:
-          name: sp-finite-polar-drop-characteristics
-          run-id: 48586977877
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/first_drop_fields
-      - name: Run all three complete directed certificates
+      - name: Read the complete original source and develop both sides of the waist
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
+          set -euo pipefail
           cd "$RUNNER_TEMP"
-          python directed_first_drop.py
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_cartesian_polar_disk.py" > free_cartesian_polar_disk.py
+          test "$(git hash-object free_cartesian_polar_disk.py)" = ab5c98f59dc23bca85f9133432d121ef6867a9f2
+          test "$(wc -c < free_cartesian_polar_disk.py)" -eq 11913
+          python -m py_compile free_cartesian_polar_disk.py
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python free_cartesian_polar_disk.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-directed-polar-stability
-          path: ${{ runner.temp }}/directed_polar_native
+          name: sp-free-cartesian-polar-development
+          path: ${{ runner.temp }}/free_polar_native
           if-no-files-found: error
