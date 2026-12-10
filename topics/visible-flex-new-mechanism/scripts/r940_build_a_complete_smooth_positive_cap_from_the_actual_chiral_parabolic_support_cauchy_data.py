@@ -45,22 +45,29 @@ def main():
     k=dot(nx,tt)/np.linalg.norm(xang,axis=1);m=dot(nx,V)/np.linalg.norm(xang,axis=1);q=m/k
     assert k.min()>0
     slope=np.sqrt(1+(sb(angle,1)/np.cos(vv))**2)
-    C=np.sqrt(8*k*(1+q*q)**1.5/(9*cfg["Kprime"]))/slope**1.5
+    edge_c=np.sqrt(8*k*(1+q*q)**1.5/(9*cfg["Kprime"]))/slope**1.5
     ne,edge_v,edge_p=sphere(angle,vv)
     # Angularly periodic real C2 trace; retain the interpolation and normalization errors explicitly.
     reparam=float(np.max(np.linalg.norm(ne-nn,axis=1)))
-    records=[];best=None
+    recfile=next(base.rglob("completed-support-temperatures.json"))
+    records=json.loads(recfile.read_text());best=None
     for temp in cfg["temperatures"]:
         HS=[];XS=[]
         for st in range(0,len(angle),128):
             sl=slice(st,st+128);h,ss,R=smooth(Y,ne[sl],edge_v[sl],edge_p[sl],temp,cfg["r0"]);HS.extend(h);XS.extend(ss)
         A=dot(xx,ne)-np.asarray(HS);B=dot(xx-np.asarray(XS),edge_v)
-        spl=periodic(angle,np.stack((A,B,C),axis=1))
+        spl=periodic(angle,np.stack((A,B,edge_c),axis=1))
         seam_x=np.asarray(XS)+A[:,None]*ne+B[:,None]*edge_v+((spl(angle,1)[:,0]-sb(angle,1)*B)/np.cos(vv))[:,None]*edge_p
         seam_error=float(np.max(np.linalg.norm(seam_x-xx,axis=1)))
         # One complete single support function, with analytic derivatives of the convex log-sum and of the parabolic layer.
         phi=ph[0]+(np.arange(cfg["nphi"])+.431)*2*PI/cfg["nphi"]
         b,bp,bpp=sb(phi),sb(phi,1),sb(phi,2);abc=spl(phi);abcp=spl(phi,1);abcpp=spl(phi,2)
+        previous=[v for v in records if v["temperature"]==temp]
+        if previous:
+            for v in previous:
+                sc=min(v["radius"]-.284,(2.84-v["D"])/2,v["support"])
+                if best is None or sc>best[0]:best=(sc,v.copy(),abc.copy(),abcp.copy(),abcpp.copy(),spl)
+            continue
         results={}
         for w in cfg["widths"]:
             for delta in cfg["layers"]:results[(w,delta)]=dict(radius=1e10,D=0.,support=1e10,at=None)
