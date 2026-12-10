@@ -1,0 +1,8 @@
+{
+  "source_commit": "a23cf5adc8c9e3288253e86ba53518563c1f7af4",
+  "retained_current_manifest": "results/runs/48449894208/extension-1-H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1776,
+  "tracked_directory_before_bytes": 198806848,
+  "registry_sha256": "8ad2f404a2c24664f971bb1e7a982c7f401f4c1755dbd0c7d25f9bb634c2e12b"
+}
