@@ -1,8 +1,8 @@
-name: Close actual physical meridian lengths on a whole elliptic support cap with boundary-only contact
+name: Certify closed-meridian incompatibility from exact septic terminal jets
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-boundary-only-rolling-cap-with-the-two-actual-elliptic-meridian-lengths-closed.json
+      - topics/visible-flex-new-mechanism/computations/20261210-exact-outer-polygons-for-the-first-strong-elliptic-cap-rim.json
 permissions:
   contents: read
   actions: read
@@ -14,26 +14,22 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py
-            /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_full_convex_meridian_lengths_by_global_support_controls_on_the_new_reflected_elliptic_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
-            /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-boundary-only-rolling-cap-with-the-two-actual-elliptic-meridian-lengths-closed.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_reflected_convex_meridian_obstruction_from_the_exact_septic_terminal_jets.py
+            /topics/visible-flex-new-mechanism/computations/20261210-exact-outer-polygons-for-the-first-strong-elliptic-cap-rim.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48497840498
-          name: mutually-supported-elliptic-physical-meridian-pairs
+          run-id: 48491378466
+          name: stronger-elliptic-saddles-and-common-length-physical-axis-curves
           path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py topics/visible-flex-new-mechanism/computations/20261210-boundary-only-rolling-cap-with-the-two-actual-elliptic-meridian-lengths-closed.json input report
+          python -m pip install --only-binary=:all: numpy python-flint==0.7.1
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_reflected_convex_meridian_obstruction_from_the_exact_septic_terminal_jets.py topics/visible-flex-new-mechanism/computations/20261210-exact-outer-polygons-for-the-first-strong-elliptic-cap-rim.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: complete-boundary-only-elliptic-caps-and-equal-physical-meridians
+          name: directed-terminal-convex-meridian-obstruction
           path: report/
