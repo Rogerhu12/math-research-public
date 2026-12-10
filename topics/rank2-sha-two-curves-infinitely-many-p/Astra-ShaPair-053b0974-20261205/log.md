@@ -112,3 +112,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R285同一真old trace两Gaussian完成、支持导子理想与Baker–Silverman/Minkowski原whole corank次线性上界完整登记。
   root/global单w及双w完整核，root亲读三primary定理；同一graph重跑两embedding，未复制到其他系数位。R166已有更强小素数供给直接引用。
   R284 a0db7fe3/#85-7572119654、#84-7572119931已发布协调；Source86实际读点/准确范围已归档，原G1/G2仍OPEN，继续指定trace和独立whole输入。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R286同一actual首shell的固定PF/Cayley全角首位与原u₁全固定精度trace完整登记。
+  root/global全文、DR fine node与Gross–Hopkins原文核；exact-zero例外缩为O(loglog²X)，不搬其他u的unit至原高digit；R70/72/97先权保。
+  R285 fdc98a42/#85-7572171794；native88在旧clean持久副本另建fresh-main branch，actual pull01:55:16/c273487e规则同，继续原两目标。

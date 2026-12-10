@@ -32,9 +32,15 @@ Thorner–Zaman在fixed intermediate L和cyclotomic新模数用真实conductor b
 
 R166的小Gaussian素数/原角log单位供给已登记更强log²p及old ray符号，直接引用。全野层的T除法可给各有限层真MW完成点，但只在primitive野位赚一次uniformizer，维数却乘φ(p^a)；尚无更强原地面upper。下一继续原u₁的固定PF/真实marked迹及独立whole输入。
 
+## R286：固定PF/Cayley系数与原高精度trace
+
+[完整证明](results/R57-two-hundred-eighty-sixth-supplement-picard-fuchs-coefficients-of-the-first-supersingular-orbit.md)。保R70/72/97首shell先权，固定A=−d²短方程的两个hypergeometric水平坐标a,b在整开disk收敛；DR fine local xy=p管连通使actual isogeny矩阵共同常数，i与relative Frobenius反交换迫反对角。真邻点为a的唯一首Newton边N=p+1根，S_L=C_p b(B_L)F_d(B_L)，C_p同一unram unit。截断至(h+3)N及一次Hensel共相位给原u₁ modp^h的完整Lagrange式(5)，h=4保N/2N/3N三提取，未省修正。
+
+q=b/(βa)固定Cayley坐标使全部1≤u≤p−1的首位等于固定H_u（式7），H_u对应原L(barψ^(2u−1),u)。Greenberg既有正角高权非零和numerator O(u logu)，配PNT小测试素数，将两原inert faithful exact-zero例外缩为≤X内O((loglogX)²)，R282 residual上界随之成立在此更大集合。系数Gal仍只搬exact zero；u₁低位恒零，高位trace未得≤3的无穷供给。继续同一式(5)的独立上界。
+
 ## 提交、规则和来源同步
 
-R284 maina0db7fe358c9171e79024b231f856ac834871dcf/#85-7572119654，#84-7572119931已协调R282–284及当前认领。R283 mainb11f457ce6286e57901f325d80bdfa1b383f9b05/#85-7571900661；R282 main8bc8abbc84e6c7864ff0f040e268e756702778f5/#85-7571861885。更早逐条真实hash在档案，不重写身份。
+R285 mainfdc98a42ea88b3381efe3eea918fd5a62af9fb95/#85-7572171794。R284 maina0db7fe358c9171e79024b231f856ac834871dcf/#85-7572119654，#84-7572119931已协调R282–284及当前认领。R283 mainb11f457ce6286e57901f325d80bdfa1b383f9b05/#85-7571900661；R282 main8bc8abbc84e6c7864ff0f040e268e756702778f5/#85-7571861885。更早逐条真实hash在档案，不重写身份。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -42,12 +48,14 @@ R284 maina0db7fe358c9171e79024b231f856ac834871dcf/#85-7572119654，#84-757211993
 - public Actions actual read: 8bc8abbc84e6c7864ff0f040e268e756702778f5，2026-12-10 01:37:01 UTC
 - private_read_commit: 336ff24577e2e7477eaa6ec4ebc5c612a667d01b
 - private_pull_observed_utc: 2026-12-10 01:38:55 UTC
-- native_public_read_commit: 4d82f15900f8e729a8277ca9c6ebb7eb422a5677
-- native_public_pull_observed_utc: 2026-12-10 01:47:00 UTC
+- native_public_read_commit: c273487e8fa08894e3ae02bb61ce4808f7378feb
+- native_public_pull_observed_utc: 2026-12-10 01:55:16 UTC
 
 Source86 run48449744304/job148822589619双actual，root全7384字符/7386B日志读，三规则同/clean；private下一hour02:38:55。公topic113→113仅本会变，九prefix issues84/85增量读、其余timestamp同；母题exact tree19路径，136commit compare有300cap，global完整审数学增量/六notes及列明H/log/index/档案，root读完整审计。private22→22两会改变，root两新H及全部log additions读，新数学全稿/新H档案未全审；QUEUE13ebb9cc、Route57da5ce4同，新详细私有内容仅local。见notes/source86-actual-sync-and-read-scopes.md及source86-public-mother-increment.md。
 
 ## 操作约束
+
+Native88已在持久workspace原clean副本保留旧branch/checkpoints，fresh depth1/blob:none fetch后新branch astra-sha-pair-053b0974-native88-20261210；literal pull01:55:16/c273487e，双规则同/clean。见notes/native-recovery88-and-current-read-points.md。后续正常rebase/push在此新branch继续，不从旧8a重放未推稿。
 
 原生shallow87从新main成功clone/pull；R284三次nFF自动重拉，最后上述01:47:00，随后host key变且RAM副本消失。核remote2201a1a9无R284、H仍R283后才完整API续发，未留可再推的旧分支。workspace/stale8a与旧local-only checkpoints保留；恢复从最新main，不推重复稿。API完整小UTF8、最新base、expected-head/nonforce，API不冒actual pull。
 
