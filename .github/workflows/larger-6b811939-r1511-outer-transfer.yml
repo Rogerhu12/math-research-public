@@ -1,4 +1,4 @@
-name: Larger actual R1511 outer transfer
+name: Larger unfinished R1511 b12 stable continuation
 on:
   workflow_dispatch:
   push:
@@ -8,15 +8,16 @@ permissions:
   contents: read
 jobs:
   physical_outer:
-    name: Locked core and explicit tail ${{ matrix.input }}
+    name: Unfinished b12 original budget ${{ matrix.input }}
     runs-on: ubuntu-latest
-    timeout-minutes: 85
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix:
-        input: [n3-b10, n3-b12, n4-b10, n4-b12]
+        input: [n3-b12, n4-b12]
     env:
       ORIGINAL_BUNDLE: 0a70e12a293c8ae62aef4a8cd343c671a1e160f9
+      CONTINUATION_SOURCE: 3c60f3fdf5a447b14019a7514cec7e920e17a5c1
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -62,19 +63,58 @@ jobs:
           compile(data.decode(),str(p),'exec')
           print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
           PY
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$CONTINUATION_SOURCE" > stable_original_continuation.py
+          python - <<'PY'
+          import base64,hashlib,json,pathlib
+          p=pathlib.Path('stable_original_continuation.py')
+          data=p.read_bytes()
+          if data.lstrip().startswith(b'{'):
+              wrapper=json.loads(data);assert wrapper['encoding']=='base64'
+              data=base64.b64decode(wrapper['content']);p.write_bytes(data)
+          assert len(data)==12726
+          assert hashlib.sha1(b'blob 12726\0'+data).hexdigest()=='3c60f3fdf5a447b14019a7514cec7e920e17a5c1'
+          compile(data.decode(),str(p),'exec')
+          print('CONTINUATION_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
+          PY
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
-      - name: Complete all three original control words on this one explicit physical profile
+      - name: Continue only unfinished words, with an independent evaluation audit and checkpoints
+        env:
+          ORIGINAL_WORDS: "0,1,2"
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/actual-r1511-outer"
           export LARGER_RESULT_DIR="$RUNNER_TEMP/actual-r1511-outer/result"
-          python -u actual_r1511_outer.py
-          wc -c "$LARGER_RESULT_DIR/complete-original-return.json"
-          sha256sum "$LARGER_RESULT_DIR/complete-original-return.json"
+          python - <<'PY'
+          import datetime,os,pathlib,subprocess,sys,time
+          repo=pathlib.Path(os.environ['RUNNER_TEMP'],'actual-repo')
+          rules={'README.md':'b9484a599d60e395cafa7258690df32bca330fc2',
+          'topics/visible-flex-larger-amplitude/README.md':'ae89a2f979b9505f32f3c8fe44a30b97d63e249e',
+          'topics/visible-flexible-closed-surface/README.md':'0fcd0958b4c11d310601a8add083087d6c038b90'}
+          proc=subprocess.Popen([sys.executable,'-u','stable_original_continuation.py'])
+          next_read=time.monotonic()+3500
+          while proc.poll() is None:
+              time.sleep(10)
+              if time.monotonic()<next_read:continue
+              done=subprocess.run(['git','pull','--rebase','origin','main'],cwd=repo,timeout=100)
+              if done.returncode:
+                  print('HOURLY_PULL_RETRY',done.returncode,flush=True);next_read=time.monotonic()+15;continue
+              head=subprocess.check_output(['git','rev-parse','origin/main'],cwd=repo).decode().strip()
+              print('HOURLY_READ',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+              for path,expected in rules.items():
+                  actual=subprocess.check_output(['git','rev-parse','origin/main:'+path],cwd=repo).decode().strip()
+                  if actual!=expected:
+                      subprocess.run(['git','diff',expected,actual],cwd=repo)
+                      proc.terminate();proc.wait()
+                      raise RuntimeError('Governing README changed; checkpoints preserved for immediate review: '+path)
+              next_read=time.monotonic()+3500
+          raise SystemExit(proc.returncode)
+          PY
+          wc -c "$LARGER_RESULT_DIR/complete-original-continuation-return.json"
+          sha256sum "$LARGER_RESULT_DIR/complete-original-continuation-return.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: larger-actual-r1511-outer-${{ matrix.input }}-${{ github.run_id }}
+          name: larger-r1511-b12-original-continuation-${{ matrix.input }}-${{ github.run_id }}
           path: ${{ runner.temp }}/actual-r1511-outer
           retention-days: 90
           if-no-files-found: warn
