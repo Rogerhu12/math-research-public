@@ -1,27 +1,21 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
+  "supplements": [
+    {
+      "number": 1646,
+      "source": "notes/2026-12-10-the-three-prime-kolyvagin-class-from-the-mixed-bockstein-and-a-finite-localization.md",
+      "result": "results/R1646-the-top-digit-and-a-third-heegner-conductor.md",
+      "title": "The three-prime Kolyvagin class from finite localization",
+      "summary": "两旧导子的一阶提升障碍和新导子处局部值给出标准三素导数；旧指数二且两型独立时覆盖原剩余群的每条线。"
+    }
+  ],
   "entries": [
     {
-      "number": 1647,
-      "source": "notes/2026-12-10-the-unramified-step-the-common-capitulation-signs-and-the-actual-norm-indices.md",
-      "result": "results/R1647-capitulation-and-norms-in-the-unramified-layer.md",
-      "title": "Capitulation and point norm indices in the common unramified layer",
-      "summary": "原Selmer维四时所有好斜率在共同非分歧层的正负限制核有一致不变维数；点范数余维与新增秩满足精确等式，和达到p加七即给原主部有限。"
-    },
-    {
-      "number": 1648,
-      "source": "notes/2026-12-10-the-fixed-elliptic-difference-extension-and-the-exact-central-spectral-density-of-the-coefficient-225-section.md",
-      "result": "results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md",
-      "title": "A fixed elliptic difference extension and the exact central spectral density",
-      "summary": "范十三差分扩张三列代数独立，原同余类临界中心谱密度为四分之七。"
-    },
-    {
-      "number": 1649,
-      "source": "notes/2026-12-10-the-additive-convolution-of-the-two-original-sections-and-the-spectrum-of-the-translated-ordinary-tangent.md",
-      "result": "results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md",
-      "title": "The additive convolution and the translated ordinary tangent",
-      "summary": "原切向对数的所有非平凡频率赋值与整体外部Smith因子精确可得，并控制中心平移的精度。"
+      "number": 1650,
+      "source": "notes/2026-12-10-the-whole-primary-in-the-three-conductor-fields-and-one-localization-line.md",
+      "result": "results/R1650-the-three-conductor-primaries-and-the-localization-depth.md",
+      "title": "The full three-conductor primaries and the exact localization depth",
+      "summary": "三导子所有好斜率的通常主部有同一表示。允许的正号局部线可整体实现恰等于原主部有限，且非零局部化所需阶数恰比原指数多一层。"
     }
   ]
 }
