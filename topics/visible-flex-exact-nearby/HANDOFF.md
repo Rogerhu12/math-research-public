@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：ce97ec6fcc9c20ea7ad896ad214ccba780f2ca04。
+最近读规：31b08f0925e66fcb0c607e102f9bab31553d69ce。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -10,7 +10,7 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 ## 固定对象和四个真正缺口
 
 原标量路线始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**32726真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**32705真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 真传播与完整余阵
@@ -66,3 +66,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 同原度量两真转折均精确](notes/2026-12-10-e68bc6c3-R634-both-zero-gauss-collars-at-the-original-metric-and-phase.md)：全闭C²试场保两真帽、双规范、原精确无理旋转及raw<1.220e−15；两开领Gauss为零，全体未零。
 
 - **已证明** [R639 一边界精确族的真实法向半径](results/R639-quantitative-reach-for-the-exact-moving-disk.md)：同一等距盘族全时reach>.28、D≤8.08，开握径>.9D，含反射严格分离；仍须封活动端及达到.05D。
+
+- **已证明** [R634 八、九物理向的全压力估计](results/R634-eight-and-nine-physical-directions-with-both-complete-optical-arms.md)：原225项全收紧，八向反馈147，十二组再消20光学及一物理，余32705。
