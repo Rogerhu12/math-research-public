@@ -405,3 +405,74 @@ $$
                  \ll_\epsilon L^{4+\epsilon}.
 $$
 In fact $\sum_{g\mid L}g^{1+1/b}\le\zeta(1+1/b)L^{1+1/b}$, and the slack in $1/b$ absorbs the logarithms. This completes (1). On a native stride $r_q\mid L$ one has $g_q=r_q$, so this argument gives no exclusion there. The fourth-power upper bound does not meet the subpolynomial threshold of the shifted-prime criterion.
+
+
+## 补证：Quadratic genus characters in the genuine index two window
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-quadratic-genus-characters-and-the-index-two-window-of-the-original-hankel-grid.md)。以下保留全部证明正文。
+
+# Quadratic genus characters on the index-two tame component of the original Hankel grid
+
+Let $E:y^2=x^3+225$, $K=\mathbf Q(\sqrt{-3})$ and $J_m(L)$ be the numerator ideal of the physical Hermite ratios of $E$ and $E_{5625}$, $90\mid L$. Put $r=q-\chi_K(q)$ at a good prime $q$. We give a fixed Chebotarev set $\mathcal P_+$ of density $1/32$ on which the actual quadratic tame component removes $q$ from every size of the numerator ideal:
+$$
+ q\in\mathcal P_+,\quad (q-1)/(L,q-1)\ \text{even}
+ \qquad\Longrightarrow\qquad v_{\mathfrak q}J_m(L)=0
+                  \quad(\mathfrak q\mid q,\ m\ge1).                  \tag{1}
+$$
+We omit the fixed finite exceptional set of the physical comparison. In particular this applies when the permissive tame subgroup of the original grid has exactly two members. A second Chebotarev set $\mathcal P_-$ of density $3/16$ has the negative twist $E^{(-q)}$ of exact $2^\infty$-Selmer corank one. On this second set the corresponding implication for $J_m(L)$ is given below with its analytic-rank hypothesis explicit.
+
+## The fixed two-descent and the full joint field
+
+Put $P=(-6,3)$, $Q=(6,21)$ on $E$. The [fixed positive-axis certificate](../notes/2026-12-08-the-two-positive-binary-axes-for-the-rank-two-curves-with-coefficients-minus-200-and-225.md) determines their rational independence and the rank two. Here the entire two-Selmer group matters. On the actual equation the additional [PARI/GP Actions certificate](https://github.com/Rogerhu12/math-research-public/actions/runs/48509495992/job/149023806618) gives
+$$
+        (r_1,r_2,s)=(2,2,0),\qquad |E(\mathbf Q)_{\rm tors}|=3.
+$$
+The job used [workflow commit a66bba56](https://github.com/Rogerhu12/math-research-public/blob/a66bba56d3b3ca2eb52e5031fcaee1c1649d12bd/.github/workflows/rank2-e225-quadratic-tame-seed.yml), blob 9e670f6177f870577d6359ffb50536525dc9add6, and checked the complete tuple and the torsion order. In the [definition of ellrank](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank), $r_2=\dim\operatorname{Sel}_2-\dim E[2](\mathbf Q)-s$. Thus $\dim\operatorname{Sel}_2(E)=2$. At $7$ the three roots of the reduced cubic are $3,5,6$. In these three ordered coordinates the usual split two-descent sends $P$ to quadratic signs $(-,-,+)$, since its reduced abscissa is $1$. The reduction of $Q$ is $(6,0)$ and its signs are $(-,+,-)$: use $6-3$, $6-5$ and their product in the root coordinate. Hence $P,Q$ form an actual basis modulo two and in $\operatorname{Sel}_2(E)$.
+
+Write $V=E[2]\simeq\mathbf F_2^2$, $B=\mathbf Q(E[2])$ and $\mathcal M=B(2^{-1}P,2^{-1}Q)$, with all the halves included. The roots of the cubic have the form $-\zeta_3^j\sqrt[3]{15}^2$, so $B=\mathbf Q(\sqrt[3]{15},\zeta_3)$ and $\operatorname{Gal}(B/\mathbf Q)=S_3=\mathrm{GL}_2(\mathbf F_2)$. We have
+$$
+             \operatorname{Gal}(\mathcal M/\mathbf Q)=V^2\rtimes S_3,
+             \qquad \mathcal M\cap\mathbf Q^{\rm ab}=K.               \tag{2}
+$$
+Indeed $H^1(S_3,V)=0$ by restriction to its normal subgroup of order three, since $V^{C_3}=0$ and three is invertible. The joint translation image over $B$ is an $S_3$-submodule of $V^2$. If it were proper, a nonzero $S_3$-linear map $V^2\to V$ would kill it: $V^2$ is a sum of simple modules, and $\operatorname{End}_{S_3}V=\mathbf F_2$. A nonzero mod-two combination of $P,Q$ would then give zero on restriction to $B$, contradicting inflation–restriction and their Kummer independence. With full translations and surjective linear part, the affine permutation group is the full indicated semidirect product. The $S_3$-coinvariants of $V$ are zero, so the abelianization of this group is the sign quotient, with fixed quadratic field $K$.
+
+For odd $q\nmid30$ let $D=q^*=(-1)^{(q-1)/2}q$. On $E[2]$ twisting by this discriminant changes only the Kummer condition at $q$. Here are all the places that enter that statement. At $3,5$, $X^3-15$ is Eisenstein. The action on the three nonzero two-torsion points is transitive. There are no invariants; the Weil pairing and the odd-place local Euler characteristic give $H^1(\mathbf Q_\ell,V)=0$. At the real place both real curves are connected. At the remaining finite primes away from $2,q$, good reduction and the unramified twist give the common unramified condition.
+
+At $2$, $D\equiv1\bmod4$, so the extension is either split or unramified quadratic. The local curve is $E_1$ since $15$ is a cube of a $2$-adic unit. Its displayed model has minimal discriminant of valuation four. The conductor exponent is two, also following from the original conductor $24300$. Ogg's formula gives three geometric components, with integral $j$ and additive reduction, hence type IV and component group of odd order. In the unramified quadratic extension the norm on the identity component of the special fiber is surjective (on its additive group it is the residue-field trace). On each successive quotient of the formal group it is again the residue-field trace, and completeness lifts the norm through the formal group. On rational component classes multiplication by two is surjective and is itself a norm on rational points. Thus the full local norm is onto. The local intersection formula for quadratic-twist Kummer images gives the unchanged condition at two.
+
+At $q$ the ramified quadratic Kummer image is disjoint from the original unramified Kummer image, both of dimension $\dim V^{\mathrm{Fr}_q}$. For instance the norm from the ramified quadratic extension reduces to twice a point of the unchanged residue field, and multiplication by two on the good formal group is invertible. Its norm subgroup is exactly $2E(\mathbf Q_q)$, giving the assertion by the same intersection formula. These local conditions and the strict/relaxed comparison used below are also given in [Mazur–Rubin, Lemmas 2.9–2.10 and Proposition 3.3](https://arxiv.org/pdf/0904.3709).
+
+## The two Frobenius classes and the physical marking
+
+Define $\mathcal P_+$ by $q\equiv1\bmod12$, with linear part of $\mathrm{Fr}_q$ on $V$ the identity and its two translations in (2) linearly independent. Define $\mathcal P_-$ by $q\equiv-1\bmod12$ and requiring at least one of the two translations nonzero in $V/(\mathrm{Fr}_q-1)V$. In this latter progression the linear part is a transposition, and representatives of the two translations are taken after choosing the two halves; the coinvariant condition is independent of these choices and of simultaneous conjugation. Both sets are specified by the same fixed Galois extension and a cyclotomic congruence. Outside the finite ramification set their relative densities in their progressions are respectively $1/8$ and $3/4$. In the first progression the linear quotient is distributed in $A_3$, the identity has fraction $1/3$, and $6$ out of $16$ ordered translations form a basis. In the second, both independent translations have a single uniform bit in the coinvariants of a transposition. This gives the two stated absolute densities. By (2) the same relative densities hold in any finer compatible arithmetic progression.
+
+On either set the image of the original $\operatorname{Sel}_2(E)$ at $q$ is the entire unramified Kummer line or plane. Indeed the unramified Kummer values of $P,Q$ are their respective Frobenius translations in the coinvariants. The localization of the relaxed global Selmer group at $q$ is the orthogonal annihilator of itself, by Poitou–Tate with all other local conditions fixed and self-dual. It already contains the full original Kummer subspace, also its own annihilator. Therefore it equals that subspace. Intersecting with the transverse ramified-twist subspace leaves zero, so the twisted Selmer group is the original strict kernel. We have proved
+$$
+ \dim\operatorname{Sel}_2(E^{(q)})=0\quad(q\in\mathcal P_+),
+ \qquad
+ \dim\operatorname{Sel}_2(E^{(-q)})=1\quad(q\in\mathcal P_-).          \tag{3}
+$$
+The second value gives exact $2^\infty$-corank one: there is no rational two-torsion and the finite quotient of the $2$-primary Tate–Shafarevich group by its maximal divisible subgroup has an alternating nondegenerate Cassels–Tate pairing, hence an even number of cyclic factors. The same reasoning gives corank zero on the positive set.
+
+The quadratic character of the angular torus $\mu_r$, pulled back by $x/\bar x$, is exactly the character of $E^{(D)}$. At an inert $q$, $\big(x/\bar x\big)^{(q+1)/2}$ equals the quadratic symbol of $N(x)\bmod q$. At a split $q$, writing $x=(x_1,x_2)$, the quadratic symbol of $x_1/x_2$ equals that of $x_1x_2$. As $K$ has class number one, on prime-to-$q$ ideals this is the pullback of the Dirichlet character $(D/\cdot)$ by the ideal norm, by quadratic reciprocity. Thus the primitive degree-one Hecke value has precisely the rational quadratic twist $L$-function. On these progressions $r/2$ is divisible by six, so the full old scalar-five projector permits this character. In particular, at the old ramified CM prime the projective class $-1$ has trivial character.
+
+For $q\in\mathcal P_+$, the [published rank-zero converse of Burungale–Tian, Theorem 1.1](https://annals.math.princeton.edu/2026/203-1/p01) applies at the prime two to $E^{(q)}$: equation (3) implies $L(E^{(q)},1)\ne0$. The original ordinary tame Katz square for the target at $i=r/2$ now has a nonzero central value, including its ramified local epsilon factor. The reference square is generically nonzero and may have a zero at this character. The anti-diagonal proof with both positive-weight ordinary Euler factors and the vanishing inner-ball error gives (1) exactly as in [the split angular transfer, (6) and the final section](../notes/2026-12-10-the-split-prime-support-of-the-original-hankel-ideals-from-tame-central-values.md). That part of the transfer needs only $i$ divisible by $(L,r)$ and the target central nonvanishing. The index-two condition in (1) is precisely that divisibility for $i=r/2$.
+
+For $q\in\mathcal P_-$, **if** $L'(E^{(-q)},1)\ne0$, then likewise $v_{\mathfrak q}J_m(L)=0$ for every $m$ when $(q+1)/(L,q+1)$ is even. Here the tool is [the negative tame elliptic-unit specialization](../notes/2026-12-10-the-negative-tame-elliptic-unit-line-and-prime-exclusion-in-every-original-hankel-size.md). To implement its positive-weight witness without changing the two-part of the allowed subgroup, multiply the lists by $c_0/(c_0,L)$ in place of $c_0$, so that the common stride is $\operatorname{lcm}(c_0,L)$. As $c_0=90\cdot89^{t_0}$ and $90\mid L$, this multiplier is odd, is a $q$-unit for all sufficiently large $q$, and the witness still applies at every resulting positive weight. Divisibility of $r/2$ by $(\operatorname{lcm}(c_0,L),r)$ is equivalent to the same divisibility by $(L,r)$ since only the two-part matters. The analytic implication here is conditional; the Selmer calculation (3) by itself is the unconditional conclusion for the negative twists in this proof. In either progression one can take $q\equiv\pm1\bmod 180$ and $L=r/2$, so the actual allowed tame subgroup has order exactly two.
+
+## The average mass of a removed near-native window
+
+Here is an exact way of inserting (1) into a common-stride comparison. Fix $90\mid k$, put $a=v_2(k)$, and use the genuine index-two window $q-1\mid 2kn$ but $q-1\nmid kn$. Then
+$$
+ \lim_{X\to\infty}\frac1{X\log X}\!
+ \sum_{X<n\le2X}\ \sum_{\substack{q\in\mathcal P_+,\,q\le X\\
+                         q-1\mid2kn,\ q-1\nmid kn}}\log q
+       =\frac{1}{8}\sum_{d\mid k}
+                 \frac{\varphi(d)}{\varphi(\operatorname{lcm}(12,2^{a+1},d))}
+       =\frac{c(k)}{8(a+1)},                                        \tag{4}
+$$
+where $c(k)=\sum_{d\mid k}\varphi(d)/\varphi(\operatorname{lcm}(3,d))$ is the coefficient for split primes in the [native average](../notes/2026-12-10-averaging-the-stride-of-the-original-hankel-numerator-ideal-over-ordinary-primes.md). Every term counted in (4) has zero valuation on every original numerator ideal $J_m(kn)$.
+
+Indeed $e_q=(q-1)/(q-1,k)$. The window has positive multiplicity precisely when $e_q$ is even, or $q\equiv1\bmod 2^{a+1}$. The difference of the two interval counts, for multiples of $e_q/2$ and of $e_q$, equals $X/e_q+O(1)$ uniformly. After division by $X$ the total weighted floor error over $q\le X$ is $O(1)$. Expand $(k,q-1)=\sum_{d\mid(k,q-1)}\varphi(d)$. For each fixed $d$ the joint congruence is $q\equiv1\bmod\operatorname{lcm}(12,2^{a+1},d)$, in which the relative Frobenius fraction is $1/8$. The prime number theorem in the fixed compositum and partial summation give the first equality of (4). For the second, the odd-prime factors in this divisor sum are precisely those of $c(k)$. At two, the old sum contributes $a+1$, while the replacement factor is $\sum_{j=0}^a\varphi(2^j)/\varphi(2^{a+1})=1$, since $a\ge1$. This proves (4), including all powers of two in $n$. For instance $k=90M$ with $(M,30)=1$ gives $c(k)/16$.
+
+The window in (4) is disjoint from the native window $q-1\mid kn$. It quantifies a set that can be deleted in estimating nonnative support. It gives no subtraction from the native lower bound, and it does not supply a uniform upper bound for the remaining primes or an infinite set of finite usual primary groups of the fixed curve.

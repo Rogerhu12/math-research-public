@@ -245,3 +245,5 @@
 2026-12-10 09:03:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Cubic support and fourth power upper capacity in all sizes。对每个ε>0，原J_m(L)任意尺寸的支撑q满足q≪g_q^{3+ε}（g_q=gcd(L,q−χ_K(q))），两型原局部全尺寸系数≪τ_q g_q^{3+ε}。首野正号范围把中间惯性区的真极压进首圈，合共同支撑得原C_sup^S(L)≪L^{4+ε}。native中心仍未排。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:03:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The primitive two variable Robert generator and both original prime unit rows。同一p-only Robert元生成两变量整H¹，极大pro-p射线的行理想余商伪零，真I/I²首导在[p]和[v₀]两列Smith均为p^d。再杯原η才入原barT，两个像的生成性仍未证。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:07:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Quadratic genus characters in the genuine index two window。原225整Sel₂维二。两点联合半除域给密度1/32的正号q，二次扭Sel₂=0，已发表秩零逆定理给非零中心；当(q−1)/g偶时所有原尺寸排除，平均剔除c(k)/(8(v₂k+1))。负号密度3/16仅无条件得变曲线2主Selmer余秩一，未把负号解析秩一当定理。完整源稿已逐字收录正式证明。
