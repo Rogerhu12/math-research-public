@@ -1,4 +1,4 @@
-name: Refine only the three open cells sets of the conformal broad torus tube
+name: Solve the common full initial metric at three independent physical times
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,33 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 0 8', word: residual-focus-1-0}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 1 8', word: residual-focus-1-1}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 2 8', word: residual-focus-1-2}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 3 8', word: residual-focus-1-3}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 4 8', word: residual-focus-1-4}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 5 8', word: residual-focus-1-5}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 6 8', word: residual-focus-1-6}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 1 7 8', word: residual-focus-1-7}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 0 12', word: residual-focus-3-0}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 1 12', word: residual-focus-3-1}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 2 12', word: residual-focus-3-2}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 3 12', word: residual-focus-3-3}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 4 12', word: residual-focus-3-4}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 5 12', word: residual-focus-3-5}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 6 12', word: residual-focus-3-6}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 7 12', word: residual-focus-3-7}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 8 12', word: residual-focus-3-8}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 9 12', word: residual-focus-3-9}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 10 12', word: residual-focus-3-10}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'focus 3 11 12', word: residual-focus-3-11}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 0 7', word: residual-contacts-3-0}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 1 7', word: residual-contacts-3-1}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 2 7', word: residual-contacts-3-2}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 3 7', word: residual-contacts-3-3}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 4 7', word: residual-contacts-3-4}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 5 7', word: residual-contacts-3-5}
-          - {driver: quarter_screw_remaining_speed_tube.py, args: 'contacts 3 6 7', word: residual-contacts-3-6}
+          - {driver: quarter_screw_full_metric_with_relative_shape_development.py, args: '0', word: joint-fixed-metric-0}
+          - {driver: quarter_screw_full_metric_with_relative_shape_development.py, args: '1', word: joint-fixed-metric-1}
+          - {driver: quarter_screw_full_metric_with_relative_shape_development.py, args: '2', word: joint-fixed-metric-2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -59,7 +35,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=bb0c5898442aeef0aae45ab90f28f3b221dff397
+          base=377c993f29d98f909b52791fde6ee18549177211
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -83,7 +59,7 @@ jobs:
           repo=os.environ['GITHUB_WORKSPACE']
           entries=subprocess.check_output(['git','-C',repo,'ls-tree','-r','HEAD','--','topics/visible-flex-larger-amplitude/scripts']).splitlines()
           preserved={line.split(b' ',2)[2].split(b'\t',1)[0].decode() for line in entries if b' blob ' in line}
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('7a74b3cafb095daa7dd155691dc1a98cbc61267e',16032),('bfb858ee5d81034780bcf90a2cabdf34e748a348',4064)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('7a74b3cafb095daa7dd155691dc1a98cbc61267e',16032),('c25fdd22a0f317beb488cad40f2a3155ac6738bb',10334)]:
               assert 0<size<100000
               if oid in preserved:
                   b=subprocess.check_output(['git','-C',repo,'cat-file','blob',oid])
@@ -97,7 +73,7 @@ jobs:
                   pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
-          if [[ "${{ matrix.driver }}" = quarter_screw_physical_speed_tube_screen.py ]]; then python -m pip install --only-binary=:all: --disable-pip-version-check "jax[cpu]==0.5.3"; fi
+          if [[ "${{ matrix.driver }}" = quarter_screw_full_metric_with_relative_shape_development.py ]]; then python -m pip install --only-binary=:all: --disable-pip-version-check "jax[cpu]==0.5.3"; fi
           python -m py_compile *.py
       - name: Enclose both principal curvatures and both full opposite-normal layers
         shell: bash
