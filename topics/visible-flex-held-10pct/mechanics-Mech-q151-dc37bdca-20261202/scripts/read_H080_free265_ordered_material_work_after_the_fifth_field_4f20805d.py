@@ -1,9 +1,9 @@
-"""Audit the original 265 degree recoveries and all subsequent strict material trials."""
+"""Verify state 3 in its own original script and require exact further comparisons."""
 import argparse
 from pathlib import Path
 import contact_H080_neighbour_registered_coordinate_inputs_4f20805d as io
 HERE=Path(__file__).resolve()
-PHYSICAL=["scripts/contact_H080_free265_from_the_accepted_fifth_field_with_ordered_material_work_4f20805d.py","a6197415d0d73bcb1e14cd662ffec0b741b64a30d12c5bb92596aefe6b8b6b43"]
+PHYSICAL=["scripts/contact_H080_free265_after_registered_0003_on_a_later_unchanged_parent_4f20805d.py","d3eb6b4caa77f0e13db0323c56d0116b0a3f225e300eb2aa5c68c8ddfa3a314d"]
 THIRD=["scripts/read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.py","2b3ec72a64dbd54bc325c188f89e70c5d7e37c1dcc39ef5228438d795e2c091c"]
 engine=io.module(PHYSICAL)
 prior=io.module(THIRD)

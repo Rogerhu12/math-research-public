@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-check-missing-36-at-the-original-material-border",
+  "script": "H080_return310_match_original_pressure_blocks_on_retained_M24_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_match_original_pressure_blocks_on_retained_M24_4f20805d.json",
+    "--plan-sha256",
+    "a7f997a744b65ccfe6d77ee2bc56598e0157a6c4356686071b7a1283321d0b14",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

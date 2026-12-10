@@ -1,0 +1,18 @@
+{
+  "name": "H080-free265-after-635-step-0005-and-1988-paired-tiles",
+  "script": "contact_H080_free265_from_the_accepted_fifth_field_with_ordered_material_work_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free265_after_635_step_0005_and_1988_tiles_4f20805d.json",
+    "--plan-sha256",
+    "74cc9d217fb14665b4e5d4531fa2b0ded9933ed709a8aadb47bf186e9d4f624c",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

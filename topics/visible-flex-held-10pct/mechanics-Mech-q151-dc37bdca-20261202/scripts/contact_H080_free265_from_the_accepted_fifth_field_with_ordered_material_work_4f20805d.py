@@ -1,5 +1,7 @@
-"""Continue a complete accepted 265-degree state with no newly registered pair."""
+"""Continue a later unfinished pair with strict comparisons at every new anchor."""
 import argparse
+from hashlib import sha256
+from io import BytesIO
 import json
 import os
 from pathlib import Path
@@ -26,40 +28,27 @@ raw=prior.raw
 audit=prior.audit
 adapted=later.adapted
 own=later.scoped(later.own,HERE=HERE)
+binding=adapted(later.binding,[("anchor['entry'] in (SECOND,own())",
+    "anchor['entry']==(SECOND if index==3 else THIRD if key==sorted(k for k in p if k.startswith(TAG))[1] else own())",1)],
+    THIRD=THIRD,own=own)
+context=later.scoped(later.context,binding=binding)
+
+
+def contract(p):
+    base,keys=later.scoped(later.contract,own=own)(p)
+    io.require(p['degree']==265 and keys[0]==audit.KEY and len(keys)>1 and
+               p[audit.KEY]==audit.SPEC[::2] and prior.DISPATCH==DISPATCH,
+               'Different retained 265 degree group')
+    # The first later anchor must come from the actual two-finger recovery.
+    original=io.doc(io.doc(p[keys[1]])['source']['plan'])
+    prior.contract(original)
+    return base,keys
+
+
 ORDERED=["scripts/ordered_local_paired_tiles_at_4096_and_8192_angles_4f20805d.py","484e4db3dfa9809170d210bcadd92ce7ea6e91493f555a54169ef577c45100f9"]
 MATERIALS=["scripts/preserve_and_fold_independent_H060_F51_paired_material_tiles_in_original_order_4f20805d.py","e6b2d29c646af544ef89ecc7b0f33031e3258b14ea76526d06daca093d46284e"]
 JETS4096=["scripts/verify_live_64_angle_shoulder_batches_with_original_chart_guards_4f20805d.py","3cb759251e49d37379ae3ba3a594eba91da4331c935a529ed162950d33a2e93c"]
 JETS=["scripts/verify_H060_8192_angle_shoulder_batches_in_each_physical_stream_4f20805d.py","7c503ead8ee561223a18bf2a76c7bf201c2827ec56e8964c4aec95b4436dc784"]
-FIRST=["parameters/contact_H080_free265_resume_1937_tiles_with_two_recorded_finger_pairs_4f20805d.json","365422b6e6e58bccda21ec40df315f68104cd2b7076bd94333aec86eed32a516"]
-binding,context=prior.binding,prior.context
-
-
-def contract(p):
-    source=io.doc(FIRST)
-    base,keys=prior.contract(source)
-    old=p['continued']
-    prev=io.doc(old['plan'])
-    verify=io.doc(old['readback'])
-    cur=verify['current']
-    io.require(p['entry']==own() and prior.DISPATCH==DISPATCH and
-               (old['plan']==FIRST or prev['entry']==own()) and
-               all({k:v for k,v in z.items() if k not in ('entry','continued')}==
-                   {k:v for k,v in source.items() if k not in ('entry','continued')} for z in [p,prev]),
-               'Changed original physical inputs')
-    io.require(verify['archive_read_complete'] and
-               (verify['physical'],verify['physical_job'],verify['original_archive'])==
-               (old['plan'],old['job'],old['archive']) and
-               verify['stop']['type']=='TimeoutError' and
-               cur['accepted_new_steps']>=5 and cur['original_scale_stationary'] is False and
-               verify['same_point_recovery']['qualified_replays']>0 and
-               verify['accepted_parent_recovery']['qualified_replays']>0 and
-               len(verify['later_registered_parents'])==1 and
-               verify['later_registered_parents'][0]['index']==3 and
-               verify['later_registered_parents'][0]['recovery_replays']>0 and
-               verify['later_registered_parents'][0]['original_decisions_retained'],
-               'No complete accepted parent with original predecessor checks')
-    return base,keys
-
 
 def physical_history(a,p,ctrl,cur):
     """Restore only the neighbour selector's state; never evaluate old stresses or forces."""
@@ -157,67 +146,35 @@ def physical_history(a,p,ctrl,cur):
                 old_forces_evaluated=0,old_material_evaluated=0)
 
 
+def precondition(fn,**kw):
+    if fn is not second.ParentReplay.measure or kw.get('INDEX')!=5:
+        return later.scoped(fn,**kw)
+    compare=later.scoped(fn,**kw)
+    def measured(self,ctrl,high,oracle,x,d,folder,ptr,m):
+        if ptr['sha256']==self.state and self.active is None:
+            cur=self.prior['current']
+            history=physical_history(self.a,self.p,ctrl,cur)
+            io.save(self.a.out/'H080_free265_current_selector.json',
+                    dict(accepted=cur['source'],route=history))
+        return compare(self,ctrl,high,oracle,x,d,folder,ptr,m)
+    return measured
+
+
 def run(a):
     p=io.doc([a.plan.resolve().relative_to(io.BASE).as_posix(),a.plan_sha256])
-    io.FIXED={r['path']:r for r in p['fixed_sources']}
-    io.CACHE=a.grid_dir/'fixed_source'
-    contract(p)
-    old=p['continued']
-    prev=io.doc(old['plan'])
-    cur=io.doc(old['readback'])['current']
-    recover=io.restore
-    def restore(request,args,transport):
-        io.require(request==p and args is a,'Different 265 degree inputs')
-        recover(dict(prev,continued=old),args,transport)
-        name=a.out/io.safe(cur['source'][0])
-        ptr=json.loads((a.out/'search/current.json').read_bytes())
-        io.require(later.signature(a.out,name)==cur['source'] and ptr['index']==cur['accepted_new_steps']
-                   and ptr['sha256']==cur['source'][2] and
-                   (a.out/'search'/io.safe(ptr['member']))==name,'Different accepted material state')
-        if old['plan']==FIRST:
-            io.require(ptr['index']==5 and not (a.out/'search/step_0005').exists()
-                       and not (a.out/'search/directions/5.npz').exists(),
-                       'Existing trial or direction must be recovered separately')
+    paired=io.module(p['paired_response'])
     lanes=io.module(ORDERED)
     io.require(Path(lanes.jets4096.__file__).resolve()==io.signed(JETS4096) and
                Path(lanes.tiles.__file__).resolve()==io.signed(MATERIALS) and
                Path(lanes.jets.__file__).resolve()==io.signed(JETS),'Different ordinal tile or geometry code')
-    paired=io.module(p['paired_response'])
-    original=io.module(prior.SCALAR)
-    io.require(original.DISPATCH==DISPATCH,'Different numerical dispatch')
-    measure=original.measure
-    first=[True]
-    def live(ctrl,high,oracle,x,d):
-        if not first[0]:
-            return measure(ctrl,high,oracle,x,d)
-        first[0]=False
-        io.require([raw(x),raw(d)]==[cur['x'],cur['d']],'Different first live parent')
-        saved=later.arrays(a.out/io.safe(cur['source'][0]))
-        before=high.traversals
-        history=physical_history(a,p,ctrl,cur)
-        one=measure(ctrl,high,oracle,x,d)
-        two=measure(ctrl,high,oracle,x,d)
-        def signature(r):
-            return dict(force=[raw(z) for z in (r[5][2],r[6]['contact'],r[6]['contact_travel'],r[3],r[4])],
-                        energy_J=r[0]/1000.,proper=r[2]['proper_pose'],operator=r[2]['operator_identity'])
-        target=cur['actual']
-        wanted=dict(force=[raw(saved[t]) for t in ('gs','gc','gd','physical','travel')],
-                    energy_J=target['total_potential_J'],proper=True,operator=target['operator_identity'])
-        checks=dict(raw_arrays=signature(one)==signature(two)==wanted,
-                    saved=raw(saved['gs']+saved['gc'])==target['physical_total']==wanted['force'][3] and
-                          raw(saved['gd']+saved['d'])==target['travel_total']==wanted['force'][4],
-                    projected=raw(one[1])==raw(two[1]),no_material=before==high.traversals)
-        io.save(a.out/'H080_free265_current_selector_and_contact.json',
-                dict(accepted=cur['source'],route=history,expected=wanted,first=signature(one),
-                     repeated=signature(two),checks=checks,actual_finger_N=[z[2]['finger_N'] for z in (one,two)]))
-        io.require(all(checks.values()),'Restored live forces differ from the original accepted field')
-        return one
-    # The original owner, live physical gradient, energy, two travel gradients,
-    # and any already written direction all have their strict original checks.
-    with (patch.object(paired,'paired_group',lanes.attach(paired.paired_group)),
-          patch.object(io,'restore',restore),patch.object(original,'measure',live),
-          patch.object(original,'HERE',HERE)):
-        return original.run(a)
+    with patch.object(paired,'paired_group',lanes.attach(paired.paired_group)):
+        return adapt_run(a)
+
+
+def adapt_run(a):
+    return adapted(later.run,[("previous['entry']==(SECOND if len(keys)==1 else own())",
+        "previous['entry']==(THIRD if len(keys)==2 else own())",1)],THIRD=THIRD,
+        contract=contract,scoped=precondition,own=own,context=context,binding=binding,HERE=HERE)(a)
 
 
 if __name__=='__main__':

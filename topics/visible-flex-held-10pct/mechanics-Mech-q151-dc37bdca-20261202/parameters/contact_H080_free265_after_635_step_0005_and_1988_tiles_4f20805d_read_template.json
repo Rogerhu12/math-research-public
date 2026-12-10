@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_free265_ordered_material_work_after_the_fifth_field_4f20805d.py",
+    "4d9b97d500814afbdb5a4c921ef9edd13ea6c99b548824aeee3685e9ad53b423"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free265_after_635_step_0005_and_1988_tiles_4f20805d.json",
+    "74cc9d217fb14665b4e5d4531fa2b0ded9933ed709a8aadb47bf186e9d4f624c"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free265_after_635_step_0005_and_1988_tiles_4f20805d_job.json",
+    "23987872a8c7db3153f42df464267d321cf62e2eb183881efed1fbe2631a1616"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": {
+    "run_id": null,
+    "job_id": null,
+    "source_commit": null,
+    "archive_id": null,
+    "archive_name": null,
+    "archive_bytes": null,
+    "archive_sha256": null
+  },
+  "solver_step": null,
+  "reader_case": "read-H080-free265-after-635-step-0005-and-1988-paired-tiles"
+}
