@@ -311,3 +311,5 @@
 2026-12-10 10:42:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1588补证：Exact scalar quotients at all ordinary and inert division levels。p>37的原线性除点域普通类群标量商满足C/pⁿ=C_n，无分歧附加条件。C秩精确为1加原通常Sha余秩；89的全商为一枚本原严格点产生。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:42:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589补证：The exact integer-pole test on the unchanged physical sequence。未改原Hankel每个可达角的任一有理整点极排尽所有尺寸；全无极则同一原分子理想的二次下极限严格正。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:54:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587补证：The actual tame sum of one fixed elliptic function in weight three。原η=ψ²/[α]的BK阶精确读作原W=D²logΛ的S₁/G₁赋值，至少2加原Sha[p]维数。primitive共轭平均深度≤3/2+o(1)，尚不能指定j=1。完整源稿已逐字收录正式证明。
