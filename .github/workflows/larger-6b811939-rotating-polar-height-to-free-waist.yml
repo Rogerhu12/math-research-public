@@ -1,0 +1,244 @@
+name: Develop a continuous rotating cap-height family toward an unconstrained waist
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-rotating-polar-height-to-free-waist.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Solvable mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["28_5","28_8","32_5","32_8"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: cad7505bc9047b6e2bb7c75ef181ec437b9a8523
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=56e604304876c825c2cb9e627ad44b657e830315
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Develop from the genuine polar normal data toward a free equator
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/inward-d4"
+          mkdir -p "$target"
+          cd "$RUNNER_TEMP/actual-repo"
+          base=56e604304876c825c2cb9e627ad44b657e830315
+          git show "$base:topics/visible-flex-larger-amplitude/scripts/r1600/cap_transport.py" > "$target/cap_transport.py"
+          git show "$base:topics/visible-flex-larger-amplitude/scripts/r1604/physical_normal.py" > "$target/physical_normal.py"
+          cd "$target"
+          test "$(git hash-object cap_transport.py)" = df0ac1659438b7f4463295d52cfaddfa0ca21eb8
+          test "$(git hash-object physical_normal.py)" = 4dc1019c9a4cf98053adc628f9a6421a2b07c03c
+          cat > inward.py <<'INWARD_SOURCE'
+          """Shoot inward from an original R1604 physical cap, leaving the terminal waist free."""
+          import json
+          import os
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from cap_transport import Frozen, geometry_at
+          from physical_normal import polar, Disk
+          from numpy.polynomial.chebyshev import Chebyshev
+          from scipy.optimize import least_squares
+          
+          
+          def cap_second_form(f,X,q,row):
+              r=1/f.profile.ode.sol(float(X))[0]
+              r,k,u,w,a,a2,j,j2,up,z=(float(x[0,0]) for x in polar(f,np.array([r])))
+              h=r*r*k;e=f.e;alpha=row["alpha"];C,S=np.cos(2*q),np.sin(2*q)
+              def vec(x,y,z):return np.stack(np.broadcast_arrays(x,y,z),axis=-1)
+              U=vec(1+e*h*a*C,-e*h*a*S/2,r*(-f.L/u+e*k*j*C))
+              V=vec(-1.5*e*h*S,np.ones_like(C),-2*e*r*k*w*S/f.L)
+              VV=vec(e*r*k*(a-3)*C,-e*r*k*(a+3)*S/2,-f.L/u+e*k*(j-4*w/f.L)*C)
+              dot=lambda A,B:np.sum(A*B,axis=-1)
+              aa,bb,cc=dot(U,U),dot(U,V),dot(V,V);det=dot(np.cross(U,V),np.cross(U,V))
+              g2r=(cc*dot(VV,U)-bb*dot(VV,V))/det
+              kg=(1/r-g2r)*np.sqrt(det)/(cc*np.sqrt(cc))
+              speed=r*np.sqrt(cc);gxq=-u*r*r*bb;gxnorm=u*r*np.sqrt(det/cc)
+              bt=-2*r*k*w*S/f.L
+              ws=-alpha*bt/np.sqrt(cc)
+              ccq=4*e**2*(2.25*h**2+4*(r*k*w/f.L)**2)*S*C
+              wss=alpha*(4*k*w*C/(f.L*cc)+ccq*bt/(2*r*cc**2))
+              ds=-2*r*k*w*C/f.L
+              beta=row.get("beta",0.0)
+              ws+=beta*ds/np.sqrt(cc)
+              wss+=beta*(4*k*w*S/(f.L*cc)-ccq*ds/(2*r*cc**2))
+              co0=np.array(row["Neumann"]);co=co0[:,0]+1j*co0[:,1];freq=np.arange(1,len(co))
+              waves=np.exp(1j*np.outer(q,freq))
+              N=co[0].real+2*np.real(waves@co[1:])
+              Ns=2*np.real(waves@(1j*freq*co[1:]))/speed
+              nz=np.sqrt(1-ws**2-N**2)
+              if not np.all(np.isfinite(nz)):raise ValueError("unpaid initial projection")
+              T=(kg*N-wss)/nz
+              M=-(Ns+kg*ws)/nz
+              return np.stack((speed**2*T/r**2,(gxq*T+speed*gxnorm*M)/r**2))
+          
+          
+          def inward(f,X,order,q,field,row):
+              k=np.fft.fftfreq(len(q))*len(q);mask=(abs(k)<=order)
+              def proj(y):return np.fft.ifft(np.fft.fft(y,axis=-1)*mask,axis=-1).real
+              def deriv(y):return np.fft.ifft(1j*k*np.fft.fft(y,axis=-1),axis=-1).real
+              init=cap_second_form(f,X,q,row)
+              origin=field(X)[[2,1]]
+              mismatch=float(np.max(abs(init-origin)))
+              if row["alpha"]==f.e:
+                  if mismatch>5e-6:raise ValueError(("original seed disagreement",mismatch))
+                  # The known initial immersion supplies its exact second form.
+                  init=origin
+              Y=proj(init-origin)
+              class Stop(ValueError):pass
+              def rhs(x,Y,audit=False):
+                  l,m,n,a,b,c,A,B,C,D,E,G=field(x);dn,dm=Y
+                  N=n+dn;M=m+dm
+                  if np.max(N)>-.00015:raise Stop("qq normal approaches zero")
+                  dl=(2*m*dm+dm**2-l*dn)/N
+                  S=l+dl;det=a*c-b*b;H=(c*S-2*b*M+a*N)/(2*det);K=(l*n-m*m)/det
+                  curv=np.max(abs(H)+np.sqrt(np.maximum(0.,H**2-K)))
+                  if not np.isfinite(curv):raise Stop("nonfinite shape")
+                  if curv>4.2:raise Stop("physical curvature over 4.2")
+                  raw=np.vstack((deriv(dm)+A*dm+B*dn+C*dl,deriv(dl)+D*dl+E*dm+G*dn))
+                  if audit:return (float(curv),float(np.max(abs(M))),
+                                   float(np.max(abs(raw-proj(raw)))),float(np.max((abs(M)+np.sqrt(abs(l*n-m*m)))/abs(N))))
+                  return proj(raw)
+              x=float(X);steps=0;highest=0.;orig=rhs(x,Y,True);reason="free material waist"
+              samples=[];last=x+1.
+              while x>1e-10:
+                  curv,mix,loss,speed=rhs(x,Y,True)
+                  highest=max(highest,loss)
+                  if x<=last-.248:
+                      samples.append([x,curv,mix,loss]);last=x
+                  step=min(1/64,.22/(order*max(1.,speed)),x)
+                  accepted=False
+                  for check in range(10):
+                      try:
+                          j1=rhs(x,Y);j2=rhs(x-step/2,Y-step*j1/2)
+                          j3=rhs(x-step/2,Y-step*j2/2);j4=rhs(x-step,Y-step*j3)
+                          trial=Y-step*(j1+2*j2+2*j3+j4)/6
+                          rhs(x-step,trial,True);accepted=True;break
+                      except Stop as err:
+                          reason=str(err);step/=2
+                  if not accepted or step<1e-8:break
+                  Y=trial;x-=step;steps+=1
+                  if steps>=100000:reason="original finite steps";break
+              lastinfo=rhs(x,Y,True);reached=x<1e-10
+              if reached:reason="free material waist"
+              lastM=field(x)[1]+Y[1]
+              coeff=np.fft.rfft(lastM)/len(lastM)
+              return dict(alpha=row["alpha"],last_x=x,reached=reached,steps=steps,reason=reason,waist_modes=[[float(coeff[j].real),float(coeff[j].imag)] for j in (2,4,6,8)],
+                          start_relative_to_initial=mismatch,initial_C=orig[0],final_C=lastinfo[0],
+                          final_mixed=lastinfo[1],largest_omitted_Codazzi_rhs=highest,
+                          trace=samples+[[x,*lastinfo[:3]]])
+          
+          
+          class MixedDisk(Disk):
+              def __init__(self,f,X,n,m,nr,nq,hold=False):
+                  super().__init__(f,X,n,m,nr,nq,hold)
+                  self.H=self.z.copy()
+                  y=np.r_[(np.arange(nr)+(.283 if hold else .5))/nr,1.]
+                  r,k,u,w,A1,A2,j0,j2,up,z=polar(f,self.R*y)
+                  q=self.q;C,S=np.cos(2*q),np.sin(2*q)
+                  def record(dr,dq,h0,h1,h2):
+                      dr,dq=np.broadcast_arrays(dr,dq,self.aa)[:2]
+                      h=[v-a*dr-b*dq for v,(a,b) in zip((h0,h1,h2),self.conn)]
+                      return np.array([dr,dq,*h])
+                  self.sinheight=record(-r*k*j0*S,-2*r*k*w*C/f.L,-k*j2*S,
+                                        -2*k*(j0-w/f.L)*C,-k*(j0-4*w/f.L)*S)
+                  Y=np.polynomial.Polynomial([0.,1.]);yy=y[:,None]
+                  columns=[]
+                  self.full_labs=[(0,j,i) for j,i in self.labs]
+                  for j in range(2,2*m+1,2):
+                      for i in range(n):
+                          T=Chebyshev.basis(i).convert(kind=np.polynomial.Polynomial)
+                          F=(1-Y**2)*Y**j*T(2*Y**2-1)
+                          b0=F(y)[:,None];b1=F.deriv(1)(y)[:,None];b2=F.deriv(2)(y)[:,None]
+                          cs,sn=np.cos(j*q),np.sin(j*q)
+                          columns.append(record(self.R*b1*sn,self.R*j*b0/yy*cs,b2*sn,
+                                    j*(b1/yy-b0/yy**2)*cs,(b1/yy-j*j*b0/yy**2)*sn))
+                          self.full_labs.append((1,j,i))
+                  self.B=np.concatenate((self.B,np.moveaxis(np.array(columns),0,-1)),axis=-1)
+          
+              def phase(self,beta):
+                  self.z=self.H+beta*self.sinheight
+          
+          
+          def main():
+              tag,n=os.environ["SCIENCE_INPUT"].split("_");X=int(tag)/8;n=int(n)
+              f=Frozen();nr=4*n+8;nq=16*n
+              disk=MixedDisk(f,X,n,n,nr,nq);hold=MixedDisk(f,X,n,n,2*nr+1,2*nq,True)
+              def field_for(order):
+                  q=2*np.pi*np.arange(4*order)/(4*order)
+                  x=np.linspace(0.,X,int(X*256)+1)
+                  field=CubicSpline(x,np.array([geometry_at(f,float(xx),q) for xx in x]),axis=0)
+                  return q,field
+              levels=(8,16,32)
+              kernels={order:field_for(order) for order in levels}
+              v=np.zeros(len(disk.full_labs))
+              rows=[]
+              for step in range(7):
+                  angle=step*np.pi/12
+                  a=f.e*np.cos(angle) if step!=6 else 0.
+                  b=f.e*np.sin(angle) if step else 0.
+                  disk.phase(b);hold.phase(b)
+                  if step:
+                      sol=least_squares(lambda v:disk.calc(v,a),v,jac=lambda v:disk.calc(v,a,True),max_nfev=38,
+                                        xtol=2e-13,ftol=2e-13,gtol=1e-12,x_scale="jac")
+                      v=sol.x
+                      nfev=sol.nfev
+                  else:nfev=0
+                  audi=hold.audit(v,a)
+                  cap=dict(alpha=a,beta=b,**audi)
+                  dev=[]
+                  for order in levels:
+                      q,field=kernels[order]
+                      try:
+                          ob=inward(f,X,order,q,field,cap)
+                          dev.append(dict(order=order,**{k:ob[k] for k in ("last_x","reason","reached","waist_modes","final_mixed",
+                                                                             "final_C","largest_omitted_Codazzi_rhs")}))
+                      except ValueError as exc:
+                          dev.append(dict(order=order,last_x=X,reason=str(exc),reached=False))
+                  stat=dict(theta=step,nfev=nfev,co=v.tolist(),cap=cap,development=dev)
+                  rows.append(stat)
+                  print("TRUE_ROTATING_POLAR_FAMILY",tag,n,step,audi["res"],audi["capC"],
+                        json.dumps([[t["order"],t["last_x"],t.get("final_mixed")] for t in dev]),flush=True)
+                  Path("rotating_caps.json").write_text(json.dumps(dict(X=X,n=n,labels=disk.full_labs,rows=rows),
+                                                                         allow_nan=False)+"\n")
+          
+          
+          if __name__=="__main__":main()
+          INWARD_SOURCE
+          test "$(git hash-object inward.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install numpy==2.2.6 scipy==1.15.3
+          python -u inward.py
+          sha256sum rotating_caps.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rotating-polar-cap-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/inward-d4
+          retention-days: 90
