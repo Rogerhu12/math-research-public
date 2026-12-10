@@ -1,4 +1,4 @@
-name: Attach broad geodesic mirror waists to one actual matched Hermite polar core
+name: Full second and third physical polarization jets on the matched mirrored waist
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  true_mirror_waist:
+  mirror_cubic:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -50,11 +50,12 @@ jobs:
           git show "$GITHUB_SHA:$t/physical_primary_phase.py" > "$RUNNER_TEMP/impedance/physical_primary_phase.py"
           git show "$GITHUB_SHA:$t/hermite_nojump_finite_pole.py" > "$RUNNER_TEMP/impedance/hermite_nojump_finite_pole.py"
           git show "$GITHUB_SHA:$t/hermite_mirror_waist.py" > "$RUNNER_TEMP/impedance/hermite_mirror_waist.py"
+          git show "$GITHUB_SHA:$t/hermite_mirror_cubic_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_cubic_jets.py"
           cd "$RUNNER_TEMP/impedance"
           python - <<'PY'
           import ast,hashlib
           from pathlib import Path
-          for fn,b,h in [('hermite_mirror_waist.py',8940,'031f6873c46fe63e8996dd761b40957fcb1fdfa4'),('hermite_nojump_finite_pole.py',5639,'d41d162e092bfffec25ca431bdf084740e3a56cc'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
+          for fn,b,h in [('hermite_mirror_cubic_jets.py',10236,'40958d731fdb01d37543a8e6a60a057627353d39'),('hermite_mirror_waist.py',8940,'031f6873c46fe63e8996dd761b40957fcb1fdfa4'),('hermite_nojump_finite_pole.py',5639,'d41d162e092bfffec25ca431bdf084740e3a56cc'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
               v=Path(fn).read_bytes()
               assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
           t=Path('old.py').read_text()
@@ -63,32 +64,32 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile finite_price.py alternating_physical_tail.py hermite25_right_bridge.py physical_primary_phase.py
-      - name: Verify the original native polar artifact and recover its chosen two parameters
+      - name: Verify the original broad mirrored sphere archive and read the chosen frozen word
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/impedance"
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16388083800/zip" > parent.zip
-          echo 'c011572205c4aef46cba72a956652d81ffdd1ffd88d9ebc83e0bde4fd9324928  parent.zip' | sha256sum --check -
-          mkdir polar_parent
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16391035977/zip" > parent.zip
+          echo '4b3ff19356ba6066396ec73abc30898e986468d9225077a8805e197f28861efa  parent.zip' | sha256sum --check -
+          mkdir mirror_parent
           python - <<'PY'
           import zipfile,pathlib
           with zipfile.ZipFile('parent.zip') as z:
-              key=next(n for n in z.namelist() if n.split('/')[-1]=='all.json')
-              pathlib.Path('polar_parent/all.json').write_bytes(z.read(key))
+              key=next(n for n in z.namelist() if n.split('/')[-1]=='records.json')
+              pathlib.Path('mirror_parent/records.json').write_bytes(z.read(key))
           PY
-      - name: Complete thirty broad turn geometries and all eligible cone roots
+      - name: Integrate four physical polarizations at two complete endpoint resolutions
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP/impedance"
-          python hermite_mirror_waist.py
+          python hermite_mirror_cubic_jets.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-real-mirror-caps-and-geodesic-waists
-          path: ${{ runner.temp }}/impedance/waist_transfer_native
+          name: sp-real-cubic-mirror-sphere-jets
+          path: ${{ runner.temp }}/impedance/mirror_jet_native
           if-no-files-found: error
