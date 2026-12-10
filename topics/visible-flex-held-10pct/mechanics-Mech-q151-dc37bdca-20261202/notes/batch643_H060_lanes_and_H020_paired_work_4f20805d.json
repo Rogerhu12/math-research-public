@@ -1,0 +1,167 @@
+{
+  "H060": {
+    "original": [
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/actual_H060_original_paired_tile_contributions_and_pending_work.json",
+          8571,
+          "7e4b3984368245ca956c21904792a41117786ab206b9f73a20078ee84765d138"
+        ],
+        "git_blob": "6358b8c37b28e197dccf191143fcbb341355fc03",
+        "ref": "13fca46a776be111d11461865d051fbe24e0c9f0"
+      },
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/restore_H060_original_ordered_pending_material_contributions.json",
+          4096,
+          "4de3bbeb3c2999e0b2f70e4ca12e4a955445ca011f2cdfc03e04b39e88abbd1e"
+        ],
+        "git_blob": "e6d32b101155d8d0ff52b16525468e29710ced3c",
+        "ref": "13fca46a776be111d11461865d051fbe24e0c9f0"
+      }
+    ],
+    "plans": [
+      [
+        "parameters/measure_H060_F51_original_material_lane_2298_3011_4f20805d.json",
+        3094,
+        "2113eed10e434543ca38438981a85496a9c1836340af42b1d5cac2da0832295a"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_2298_3011_4f20805d_job.json",
+        503,
+        "e8cddf0f3640c04536052fa2de46b6302cf10ad130504d64f554fcd0f8222f86"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_3011_3724_4f20805d.json",
+        3094,
+        "d2c93bb2532a2d831977dbd3ec5959178301f605fa11f95538f9ad946667e34f"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_3011_3724_4f20805d_job.json",
+        503,
+        "4243073ca0c64ed5fc5313e18d12f69ad411bfa1d8fe15ff59506fce777e6178"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_3724_4436_4f20805d.json",
+        3094,
+        "dbf3bb512712c519af5f82dc04ea13288f4b905602d720a04d351796e8ee92ed"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_3724_4436_4f20805d_job.json",
+        503,
+        "ede61ef098079bbb4ac5e564c22f34865f983f217961462e861095ebe5e710ab"
+      ]
+    ],
+    "prior_source": "6d19accd6668fdbbd30e9760ed07252b9d93eac8",
+    "prior_run": 48527356609,
+    "initial_status": [
+      [
+        149085615760,
+        "H060-F51-preserve-original-paired-material-lane-872-1585",
+        {
+          "name": "Run the requested shell calculation",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 6
+        }
+      ],
+      [
+        149085615761,
+        "H060-F51-preserve-original-paired-material-lane-159-872",
+        {
+          "name": "Run the requested shell calculation",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 6
+        }
+      ],
+      [
+        149085615794,
+        "H060-F51-preserve-original-paired-material-lane-1585-2298",
+        {
+          "name": "Run the requested shell calculation",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 7
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        }
+      ]
+    ],
+    "measured_until": 159,
+    "first_request": [
+      159,
+      2298
+    ],
+    "additional_request": [
+      2298,
+      4436
+    ],
+    "physical_result": null,
+    "coverage_check": "Each block once, in original order, independent verified ZIP inputs; no inferred coverage."
+  },
+  "H020": {
+    "source": {
+      "file": [
+        "results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/output/H020_paired_paired_search_0008.json",
+        69739,
+        "cba8c68513dd4682c73feb85f65aa2641e0f2b26ac3dd907614dbd29a49e6e09"
+      ],
+      "git_blob": "0ce7ea6c05a435f6e3efeccee1ed8a8e5df94c39",
+      "ref": "3ce8593206c6e852a6b2df55ff4667d2595f1687"
+    },
+    "files": [
+      [
+        "scripts/H020_295_paired_work_candidate_order_and_curvatures_4f20805d.mjs",
+        3669,
+        "351ffaa55c88d13698bdbc3c7bcc927da944cb705dd8381ae96797b80207f778"
+      ],
+      [
+        "results/source_receipts/H020_295_paired_work_candidate_order_and_curvatures_4f20805d.json",
+        15364,
+        "ff908867d42dad06da63dbecc4ad86ad5ea505db0f97386f62f429138af82b35"
+      ]
+    ],
+    "producer": 48473397361,
+    "reader": 48516460140,
+    "paired_selection": [
+      [
+        12,
+        6.503428463083849e-13,
+        0.02148735988018459
+      ],
+      [
+        13,
+        9.993255093579777e-12,
+        0.0030489863404042257
+      ],
+      [
+        14,
+        null,
+        null
+      ]
+    ]
+  },
+  "H020natural": {
+    "commit": "c44f571523e509508f521232c445203965e5bcb1",
+    "run": 48530552693,
+    "job": 149096628953,
+    "signed_result": null
+  }
+}

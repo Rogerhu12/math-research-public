@@ -1,21 +1,59 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 642,
+  "batch": 643,
   "jobs": [
     {
-      "name": "cache-H020-free295-original-K12-through-K36-native-frame",
-      "script": "assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+      "name": "H060-F51-preserve-original-paired-material-lane-2298-3011",
+      "script": "measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+        "{task}/parameters/measure_H060_F51_original_material_lane_2298_3011_4f20805d.json",
         "--plan-sha256",
-        "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830",
+        "2113eed10e434543ca38438981a85496a9c1836340af42b1d5cac2da0832295a",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-F51-preserve-original-paired-material-lane-3011-3724",
+      "script": "measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/measure_H060_F51_original_material_lane_3011_3724_4f20805d.json",
+        "--plan-sha256",
+        "d2c93bb2532a2d831977dbd3ec5959178301f605fa11f95538f9ad946667e34f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-F51-preserve-original-paired-material-lane-3724-4436",
+      "script": "measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/measure_H060_F51_original_material_lane_3724_4436_4f20805d.json",
+        "--plan-sha256",
+        "dbf3bb512712c519af5f82dc04ea13288f4b905602d720a04d351796e8ee92ed",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

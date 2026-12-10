@@ -1,0 +1,104 @@
+{
+  "schema": "q151-H060-measured-material-lane-v1",
+  "base": [
+    "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+    "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43"
+  ],
+  "entry": [
+    "scripts/measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+    "cfd7d5d4c6f1621c4da945aed7a0d97a0f6d309c6d81f5b43a77a4e02358bb39"
+  ],
+  "lane": [
+    3724,
+    4436
+  ],
+  "policy": {
+    "physical_minutes": 270,
+    "stop_new_tiles_minutes": 240,
+    "section_minutes": 60,
+    "maximum_section_tiles": 128
+  },
+  "original_stream_reference": {
+    "readback": [
+      "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/actual_H060_original_paired_tile_contributions_and_pending_work.json",
+      "7e4b3984368245ca956c21904792a41117786ab206b9f73a20078ee84765d138"
+    ],
+    "manifest": [
+      "results/runs/48510694681/extension-1-H060-F51-measure-original-paired-tiles-151-to-158/output/H060_paired_contributions.json",
+      "8799e1f13453c510fd18c3950e33a8d827351f45cbd66fb2b80f64e32380d64a"
+    ]
+  },
+  "sections": [
+    {
+      "range": [
+        3724,
+        3852
+      ],
+      "effective_numerical_request": {
+        "bytes": 25179,
+        "sha256": "429673935854c79665dcdde8bbe12d438218776cb9a603374ad7fd35ee8b5dce",
+        "git_blob": "accd3826cfffffcae1166c64fb5e7d6fbfb190b9"
+      }
+    },
+    {
+      "range": [
+        3852,
+        3980
+      ],
+      "effective_numerical_request": {
+        "bytes": 25179,
+        "sha256": "b05e91ab62469e2cb0e6f1abe2c50dd2c6a645050084950569cdd386709f7f13",
+        "git_blob": "e9b068904b8c79609dbc8ac8b5059f4354434e4d"
+      }
+    },
+    {
+      "range": [
+        3980,
+        4108
+      ],
+      "effective_numerical_request": {
+        "bytes": 25179,
+        "sha256": "9398d613f23497a846be6cf63ccacb18c9e7601f60f7fa3a446b3be5ce5b6e6c",
+        "git_blob": "190e5e9a7f9edd07b4d290144173385ce95b169c"
+      }
+    },
+    {
+      "range": [
+        4108,
+        4236
+      ],
+      "effective_numerical_request": {
+        "bytes": 25179,
+        "sha256": "941419d3cc4c95d35174028273adb4120fa6421d3dee393c2a6363e6abb9489f",
+        "git_blob": "2bb6519ebb43de3bab00a9390d739a03919c5fde"
+      }
+    },
+    {
+      "range": [
+        4236,
+        4364
+      ],
+      "effective_numerical_request": {
+        "bytes": 25179,
+        "sha256": "70cc109b3df8f8070e07b525d00ff87c7f9cf530c88fc4e9ca3a57985a7a07da",
+        "git_blob": "e2dca402ee389c330e016913e540aac7251320a1"
+      }
+    },
+    {
+      "range": [
+        4364,
+        4436
+      ],
+      "effective_numerical_request": {
+        "bytes": 25179,
+        "sha256": "e644fd804b8f71a5e4234ffaef07ddfd1d20288dded8f7f2fafd6aa3ec801734",
+        "git_blob": "44fb411addafff94b86ab1a94e7c8d79dfadfd96"
+      }
+    }
+  ],
+  "coverage_reader": [
+    "scripts/read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+    "00b1c75bd63515c60f3891afe4023281749d733947d316b9e484611d788f6ed3"
+  ],
+  "verified_coverage": []
+}

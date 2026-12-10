@@ -1,0 +1,398 @@
+{
+  "schema": "q151-saved-295-work-arithmetic-v1",
+  "terms": [
+    "membrane",
+    "bending",
+    "contact",
+    "spring"
+  ],
+  "samples": [
+    {
+      "iteration": 12,
+      "direction": [
+        "peak_field/paired_295_scaled_gradient_epoch/12/direction.npz",
+        16529,
+        "6361141d8e2c9cfd5feab2466515437c4e277c6e78d1f141b60e60027f3f71dd"
+      ],
+      "norm": 0.11944175668414304,
+      "full_and_half": [
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/12/00/decision_0.json",
+            2321,
+            "4f38a724466bac6da6a164c7b2343e077887aa577d14602aa3c9651dfd37ee98"
+          ],
+          "alpha": 1,
+          "length": 0.11944175668414304,
+          "work_Nmm": [
+            0.0064979630900812895,
+            -0.0004379316328232915,
+            0.000536385830147024,
+            0.0000585441374157991
+          ],
+          "paired_Nmm": 0.006654961424820821,
+          "ordinary_Nmm": 0.006654961424812367,
+          "ordinary_minus_paired_Nmm": -8.45417486017297e-15,
+          "relative_subtraction_difference": 1.27035670389338e-12,
+          "signed_step_slope_Nmm": -2.6284711684879676e-7,
+          "armijo_threshold_Nmm": -2.6284711684879676e-11,
+          "eligible": false,
+          "selected": false,
+          "projected_inf": 0.09967082192471827,
+          "cancellation_ratio": 1.1316105698794738,
+          "local_quadratic_curvature_Nmm": 0.01331044854387534,
+          "curvature_per_squared_norm": 0.9329971703414037,
+          "quadratic_minimizer_norm": 0.000002358667423738213
+        },
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/12/00/decision_1.json",
+            2326,
+            "93df6df658ceae71aac4f23c1118387c943ad32a624cc849827f55ef09bcbc7f"
+          ],
+          "alpha": 0.5,
+          "length": 0.05972087834207152,
+          "work_Nmm": [
+            0.0016792197373582927,
+            -0.00029887812430855334,
+            0.0002535331856183149,
+            0.000029269704655653486
+          ],
+          "paired_Nmm": 0.0016631445033237077,
+          "ordinary_Nmm": 0.001663144503317504,
+          "ordinary_minus_paired_Nmm": -6.203587990527559e-15,
+          "relative_subtraction_difference": 3.73003547083853e-12,
+          "signed_step_slope_Nmm": -2.6284711684879676e-7,
+          "armijo_threshold_Nmm": -1.3142355842439838e-11,
+          "eligible": false,
+          "selected": false,
+          "projected_inf": 0.050782000155002616,
+          "cancellation_ratio": 1.3594132965731613,
+          "local_quadratic_curvature_Nmm": 0.013306207415057057,
+          "curvature_per_squared_norm": 0.9326998880091466,
+          "quadratic_minimizer_norm": 0.000002359419209132167
+        }
+      ],
+      "shorter_physical_source": [
+        "peak_field/paired_295_scaled_gradient_epoch/12/01/work.npz",
+        34776,
+        "6f66b83004d2a78e4deb6c1510909499fd3c0955eee012ac518d0cc75f8fd374"
+      ],
+      "completed_short_tiles": 2218,
+      "short_alphas": [
+        0.000019741571516866486,
+        0.000009870785758433243
+      ],
+      "shorter_lengths": [
+        0.0000023579679816801754,
+        0.0000011789839908400877
+      ],
+      "shorter_measurements": [
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/12/01/decision_0.json",
+            2132,
+            "56a1eeb6730b9fb47309d17f5f902e224fb89e19456aa830b65c417d0ba51560"
+          ],
+          "alpha": 0.000019741571516866486,
+          "length": 0.0000023579679816801754,
+          "work_Nmm": [
+            4.331988764418872e-9,
+            -1.4956434755623214e-8,
+            9.466282590682596e-9,
+            1.1555666090975695e-9
+          ],
+          "paired_Nmm": -2.5967914241766527e-12,
+          "ordinary_Nmm": -2.5863755581667647e-12,
+          "ordinary_minus_paired_Nmm": 1.0415866009887994e-14,
+          "relative_subtraction_difference": 0.004011052221181177,
+          "signed_step_slope_Nmm": -2.6284711684879676e-7,
+          "armijo_threshold_Nmm": -5.189015155272684e-16,
+          "eligible": true,
+          "selected": true,
+          "projected_inf": 0.0002085956022992736,
+          "cancellation_ratio": 11518.165240901357,
+          "local_quadratic_curvature_Nmm": 0.013302676652890066,
+          "curvature_per_squared_norm": 0.932452398895606,
+          "quadratic_minimizer_norm": 0.0000023600454401003433
+        },
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/12/01/decision_1.json",
+            2133,
+            "9c2a10172421f6ef94d7265fef1d64b981d3d9c6c192e88e6dc659187c3b7151"
+          ],
+          "alpha": 0.000009870785758433243,
+          "length": 0.0000011789839908400877,
+          "work_Nmm": [
+            2.1653826566613705e-9,
+            -7.478248458414425e-9,
+            4.733136057901368e-9,
+            5.777832952738185e-10
+          ],
+          "paired_Nmm": -1.9464485778682678e-12,
+          "ordinary_Nmm": -1.942890293094024e-12,
+          "ordinary_minus_paired_Nmm": 3.558284774243848e-15,
+          "relative_subtraction_difference": 0.0018280908186852018,
+          "signed_step_slope_Nmm": -2.6284711684879676e-7,
+          "armijo_threshold_Nmm": -2.594507577636342e-16,
+          "eligible": true,
+          "selected": false,
+          "projected_inf": 0.00020912895868502554,
+          "cancellation_ratio": 7682.99283026992,
+          "local_quadratic_curvature_Nmm": 0.01330273960923117,
+          "curvature_per_squared_norm": 0.9324568118263883,
+          "quadratic_minimizer_norm": 0.000002360034270985551
+        }
+      ],
+      "posthoc_long_ray_minimizing_lengths": [
+        0.000002358667423738213,
+        0.000002359419209132167
+      ],
+      "observed_selection_gap_Nmm": 6.503428463083849e-13,
+      "sum_of_absolute_subtraction_differences_Nmm": 1.3974150784131842e-14,
+      "subtraction_did_not_invert_the_recorded_order": true,
+      "discrepancy_over_gap": 0.02148735988018459
+    },
+    {
+      "iteration": 13,
+      "direction": [
+        "peak_field/paired_295_scaled_gradient_epoch/13/direction.npz",
+        16439,
+        "cab574af5f59e3ba9d862317d1ad8c2052321a4bc5b1d5868b090050247d06dc"
+      ],
+      "norm": 1.9983744769444558,
+      "full_and_half": [
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/13/00/decision_0.json",
+            2300,
+            "48aad518527198bf58d902547051d65b62782a33adcdf2edf582ccb449b8748e"
+          ],
+          "alpha": 1,
+          "length": 1.9983744769444558,
+          "work_Nmm": [
+            28.15609535889548,
+            0.33907224888454723,
+            -0.0014736540495095536,
+            0.5674027103399323
+          ],
+          "paired_Nmm": 29.06109666407045,
+          "ordinary_Nmm": 29.06109666407046,
+          "ordinary_minus_paired_Nmm": 1.0658141036401503e-14,
+          "relative_subtraction_difference": 3.6674944375305165e-16,
+          "signed_step_slope_Nmm": -0.00008553059956126433,
+          "armijo_threshold_Nmm": -8.553059956126433e-9,
+          "eligible": false,
+          "selected": false,
+          "projected_inf": 390.5679586432077,
+          "cancellation_ratio": 1.000101417648931,
+          "local_quadratic_curvature_Nmm": 58.12236438934003,
+          "curvature_per_squared_norm": 14.55423973532207,
+          "quadratic_minimizer_norm": 0.00000294072976825312
+        },
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/13/00/decision_1.json",
+            2304,
+            "92b23d7745c05408d90b6f0a5b5d68c6580b9bb122cca3f3bba56286e34702b8"
+          ],
+          "alpha": 0.5,
+          "length": 0.9991872384722279,
+          "work_Nmm": [
+            7.148249477599644,
+            0.06229830752018454,
+            -0.0014736540495087513,
+            0.21862726303047308
+          ],
+          "paired_Nmm": 7.427701394100793,
+          "ordinary_Nmm": 7.427701394100784,
+          "ordinary_minus_paired_Nmm": -8.881784197001252e-15,
+          "relative_subtraction_difference": 1.1957648437584361e-15,
+          "signed_step_slope_Nmm": -0.00008553059956126433,
+          "armijo_threshold_Nmm": -4.276529978063216e-9,
+          "eligible": false,
+          "selected": false,
+          "projected_inf": 203.07519150993414,
+          "cancellation_ratio": 1.000396799486495,
+          "local_quadratic_curvature_Nmm": 59.42195327520459,
+          "curvature_per_squared_norm": 14.879665729273926,
+          "quadratic_minimizer_norm": 0.000002876414485558643
+        }
+      ],
+      "shorter_physical_source": [
+        "peak_field/paired_295_scaled_gradient_epoch/13/01/work.npz",
+        34860,
+        "94d8e7f50959caa4f9c10e3a9513a42c16dd9200bce1d04d785a0000dde3ba03"
+      ],
+      "completed_short_tiles": 2218,
+      "short_alphas": [
+        0.00000145876831255991,
+        7.29384156279955e-7
+      ],
+      "shorter_lengths": [
+        0.000002915165363595056,
+        0.000001457582681797528
+      ],
+      "shorter_measurements": [
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/13/01/decision_0.json",
+            2131,
+            "d5809c17bff87272601ac9cb14f13b26af58a3e1059ad48da3a9a468f2badc0f"
+          ],
+          "alpha": 0.00000145876831255991,
+          "length": 0.000002915165363595056,
+          "work_Nmm": [
+            -1.4386226619057194e-7,
+            -1.4259758738364028e-7,
+            -1.6159261443392975e-7,
+            4.479975538906226e-7
+          ],
+          "paired_Nmm": -5.4914117519377904e-11,
+          "ordinary_Nmm": -5.4927618009514845e-11,
+          "ordinary_minus_paired_Nmm": -1.350049013694049e-14,
+          "relative_subtraction_difference": 0.0002458473475819125,
+          "signed_step_slope_Nmm": -0.00008553059972748117,
+          "armijo_threshold_Nmm": -1.247693286366948e-14,
+          "eligible": true,
+          "selected": true,
+          "projected_inf": 0.00024307358848696465,
+          "cancellation_ratio": 16317.29803511036,
+          "local_quadratic_curvature_Nmm": 65.65323996370574,
+          "curvature_per_squared_norm": 16.440022766996233,
+          "quadratic_minimizer_norm": 0.000002603407959571219
+        },
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/13/01/decision_1.json",
+            2128,
+            "3fe3e60a3232fa5266a5c607e88d93bd59ac8661f10b8956857fbcd60ee6e1b2"
+          ],
+          "alpha": 7.29384156279955e-7,
+          "length": 0.000001457582681797528,
+          "work_Nmm": [
+            -7.194677409540201e-8,
+            -7.129903459700056e-8,
+            -8.079775063734176e-8,
+            2.2399863846731854e-7
+          ],
+          "paired_Nmm": -4.492086242579813e-11,
+          "ordinary_Nmm": -4.4937831233937686e-11,
+          "ordinary_minus_paired_Nmm": -1.6968808139559203e-14,
+          "relative_subtraction_difference": 0.000377748939428509,
+          "signed_step_slope_Nmm": -0.00008553059972748117,
+          "armijo_threshold_Nmm": -6.23846643183474e-15,
+          "eligible": true,
+          "selected": false,
+          "projected_inf": 0.00007874472430443067,
+          "cancellation_ratio": 9974.033747396432,
+          "local_quadratic_curvature_Nmm": 65.65323662995435,
+          "curvature_per_squared_norm": 16.440021932201958,
+          "quadratic_minimizer_norm": 0.0000026034080917675183
+        }
+      ],
+      "posthoc_long_ray_minimizing_lengths": [
+        0.00000294072976825312,
+        0.000002876414485558643
+      ],
+      "observed_selection_gap_Nmm": 9.993255093579777e-12,
+      "sum_of_absolute_subtraction_differences_Nmm": 3.0469298276499693e-14,
+      "subtraction_did_not_invert_the_recorded_order": true,
+      "discrepancy_over_gap": 0.0030489863404042257
+    },
+    {
+      "iteration": 14,
+      "direction": [
+        "peak_field/paired_295_scaled_gradient_epoch/14/direction.npz",
+        16549,
+        "fa3730e24bafcb31504996e18a2f96cbcdbab4eec21fb5e06a849cdf2b5866aa"
+      ],
+      "norm": 0.30627868821699017,
+      "full_and_half": [
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/14/00/decision_0.json",
+            1663,
+            "96009240817cc97670139f3c8fe10aec4be31102cf8c2e495603bcf9678a1a91"
+          ],
+          "alpha": 1,
+          "length": 0.30627868821699017,
+          "work_Nmm": [
+            0.007243096126924264,
+            0.054777803695076004,
+            -0.0013040062287501264,
+            -0.00527857800879939
+          ],
+          "paired_Nmm": 0.055438315584450754,
+          "ordinary_Nmm": 0.05543831558444401,
+          "ordinary_minus_paired_Nmm": -6.744604874597826e-15,
+          "relative_subtraction_difference": 1.2165962842654514e-13,
+          "signed_step_slope_Nmm": -7.284787471661919e-7,
+          "armijo_threshold_Nmm": -7.284787471661919e-11,
+          "eligible": false,
+          "selected": false,
+          "projected_inf": 1.976936752411326,
+          "cancellation_ratio": 1.2374741789375643,
+          "local_quadratic_curvature_Nmm": 0.11087808812639584,
+          "curvature_per_squared_norm": 1.1819855631394942,
+          "quadratic_minimizer_norm": 0.000002012277798492288
+        },
+        {
+          "source": [
+            "peak_field/paired_295_scaled_gradient_epoch/14/00/decision_1.json",
+            1665,
+            "f761d316cb37d28f51201e372acd31aed529f1357e01df94a57f875337325806"
+          ],
+          "alpha": 0.5,
+          "length": 0.15313934410849508,
+          "work_Nmm": [
+            0.0014427416234091938,
+            0.01635703633855258,
+            -0.0011117230220402973,
+            -0.002659095236895686
+          ],
+          "paired_Nmm": 0.014028959703025791,
+          "ordinary_Nmm": 0.01402895970303275,
+          "ordinary_minus_paired_Nmm": 6.95971058561895e-15,
+          "relative_subtraction_difference": 4.960959852296009e-13,
+          "signed_step_slope_Nmm": -7.284787471661919e-7,
+          "armijo_threshold_Nmm": -3.642393735830959e-11,
+          "eligible": false,
+          "selected": false,
+          "projected_inf": 1.474653779802898,
+          "cancellation_ratio": 1.5375763190940932,
+          "local_quadratic_curvature_Nmm": 0.11223459153919499,
+          "curvature_per_squared_norm": 1.1964461971328426,
+          "quadratic_minimizer_norm": 0.0000019879567610677296
+        }
+      ],
+      "shorter_physical_source": [
+        "peak_field/paired_295_scaled_gradient_epoch/14/01/work.npz",
+        34874,
+        "3a4512d0059eeee54bb6f9a20502762d4fe89ce4f74fc28c3bfdcfb80582961d"
+      ],
+      "completed_short_tiles": 1540,
+      "short_alphas": [
+        0.000006537818098674491,
+        0.0000032689090493372456
+      ],
+      "shorter_lengths": [
+        0.00000200239435106332,
+        0.00000100119717553166
+      ],
+      "shorter_measurements": null,
+      "posthoc_long_ray_minimizing_lengths": [
+        0.000002012277798492288,
+        0.0000019879567610677296
+      ]
+    }
+  ],
+  "scope": "Same existing work, two arithmetic comparisons. No new force, minimizer or acceptance.",
+  "old_decisions_unchanged": true,
+  "file": [
+    "results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/output/H020_paired_paired_search_0008.json",
+    69739,
+    "cba8c68513dd4682c73feb85f65aa2641e0f2b26ac3dd907614dbd29a49e6e09"
+  ]
+}

@@ -405,3 +405,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 642 — H020原始自然态输入逐级比对与R67
 
 [原始数值和来源](notes/batch642_H020_original_reference_and_dual_pull_4f20805d.json)。按该job代入原cache、grid、out运行。K16 target_frame_identity 抄录自047f2980…的47191054342/ritz_summary.json，三签及来源在脚本SOURCE16；余项读取原进度及计划。只有逐级相符才写A/W/H0，64行分块保留在官方档，后用open_reference复核原登记和矩阵。
+
+## Batch 643 — H060原配对材料后三区间与H020短步差值
+
+[原始数值和来源](notes/batch643_H060_lanes_and_H020_paired_work_4f20805d.json)。从工程根执行 node scripts/H020_295_paired_work_candidate_order_and_curvatures_4f20805d.mjs，整页签名锁定。仅以旧实测功D、初斜率s和求解坐标步长t求射线诊断曲率2(D−st)/t²，t非位移mm。H6三区间逐项按本批plan、job运行，须读回官方ZIP、核实覆盖，再从159的work依序合并。
