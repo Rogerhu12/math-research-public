@@ -253,7 +253,7 @@ extern "C" int belt(int n,int m,double e,double C,double k,double mu,const doubl
     // row=Jc,J^2 b,X,T,V,N ; time in true meridian units
     vector<row> b(n),k1(n),k2(n),k3(n),k4(n);
     vector<double> a(n+6),q(n+6);
-    double h=2*acos(-1.)/n,dtmax=.38/n;
+    double h=2*acos(-1.)/n,dtmax=.158/n;
     auto R=[&](row *u,row *v,double s)->bool{
         double r=max(0.,1-s/e),z=mu*(1-r*r*r);
         double j=C*k*mu*(s-e/4+e*pow(r,4)/4);
@@ -294,7 +294,7 @@ extern "C" int belt(int n,int m,double e,double C,double k,double mu,const doubl
         int count=max(1,int(ceil(.139*(t[h0]-(h0?t[h0-1]:0.))/dtmax)));
         double dt=(e*t[h0]-s)/count;
         for(int j0=0;j0<count;j0++){
-            if(!R(w,k1.data(),s))return 1;
+            if(!R(w,k1.data(),s))return 100+h0;
             trial(k1,dt/2);
             if(!R(b.data(),k2.data(),s+dt/2))return 2;
             trial(k2,dt/2);
@@ -355,7 +355,7 @@ class Forward:
         R[:,0]=dot(Y[2,self.q]*self.sign,R[:,11:13])/c
         z=np.empty((len(self.times),n,14))
         err=wave(n,len(z),e,c,k,m,self.times,R,z)
-        if err:raise ValueError('saddle exits')
+        if err:raise ValueError(('saddle exits',n,err))
         s=e*self.times;l=np.maximum(0.,1-self.times)
         d=m*(1-l**3);H=m*(s-e/4+e*l**4/4)
         I=m*(s*s/2-e*s/4+e*e*(1-l**5)/20)
@@ -721,7 +721,13 @@ def main():
         obj=Grid(cfg,rho,[family],ry,aa)
         obj.pick(wy,wa)
         if not phase:
-            probe=obj.eval(x,detail=True);out(initial=probe)
+            for mesh in cfg['start_meshes']:
+                cfg['nwave']=mesh
+                obj.forward=Forward(obj,mesh)
+                try:probe=obj.eval(x,detail=True);break
+                except ValueError as e:out(rejected=str(e))
+            else:raise ValueError('no stable initial resolution')
+            out(initial=probe)
             # Use the best single diagonal flow from the bank, then solve
             # for real positions against this one fixed choice across the disk.
             cfg['flow_axis']=probe['better_axis'][1]

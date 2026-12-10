@@ -319,7 +319,7 @@
         0.016,
         0.012
       ],
-      "nwave": 768
+      "nwave": 1024
     }
   ],
   "grid_source": "Read every saved radial and angular knot literally; do not synthesize any knots from the initial guess.",
@@ -341,5 +341,11 @@
   "arc_cost": 0.4,
   "arc_margin": 0.001,
   "travel": 0.82,
-  "travel_cost": 0.11
+  "travel_cost": 0.11,
+  "start_meshes": [
+    512,
+    768,
+    1024,
+    1536
+  ]
 }
