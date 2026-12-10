@@ -1,0 +1,8 @@
+{
+  "source_commit": "2f76f8c0ea6e54711216054fcd976ca818825206",
+  "retained_current_manifest": "results/runs/48595400720/extension-1-H080-return310-contact-replay-and-original-pressure-change-at-step-14/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5798,
+  "tracked_directory_before_bytes": 198726509,
+  "registry_sha256": "c950e839eb0741b6f9c978c958373a9f22d57788cd764f68a7773211202e228f"
+}
