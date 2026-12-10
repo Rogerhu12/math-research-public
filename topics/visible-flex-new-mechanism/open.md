@@ -8,12 +8,12 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：整盘实物和投影覆盖
+## A root　真实一阶入口与全盘同解
 
-[先前负肩、双模和独立路线](https://github.com/Rogerhu12/math-research-public/blob/f3373dc8713c05f8613905a6aa4edb7343fecbdf/topics/visible-flex-new-mechanism/open.md)。截差.885的双镜实腰目前须在同一物上接完整径盘，求 $|G-I|_{op}\le10^{-6}$，冻结 g 和所有参数后再精化；复核闭合、全时法管、扰动片和同相双标。只在最初闭球上有完整几何；改腰后从真腰重验。
+只在原参考闭球上有完整的全时几何。改变实际腰线和顶盖后，要把同一物形上的极点、接缝、全域三Gram、真法管和双宏同时付清。
 
-- [三段真负肩](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)滚心余+.53444，却在[极点原像门](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)必须增加覆盖。[保标三穿越](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)后[真末口](notes/2026-12-10-a-real-shoulder-with-six-polar-sheets-ample-center-surplus-and-a-missing-short-mirror.md)已绕6。现须把波推过弱圆中心，付短镜和[非零层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)，在可行高度窗查[极心平移](results/R940-the-tangent-plane-translation-loop-at-any-pole-of-a-positive-radial-disk-has-local-degree-at-least-three-without-a-spatial-mirror.md)和[逐足转角](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)；这些门只适用相应正盘。
-- [变号整盘](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)单层全内结独谱.094301、焦.998221，未达共同度量。接着用[真实联解](scripts/r940_differentiate_the_two_developed_bands_and_the_whole_physical_disk_in_the_same_step.py)同时改变前两段、腰线和全盘，每步重展而非维持旧边界。
+- 正曲率盘上 [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 和 [任意极法向两重门](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 必须与转动和极平移条件共享同一极点。旧层 [交点总和掩盖严格配对亏损](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)。在 [移动极值预算](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 下改长、短两轴实支或增加轴外极值，检验真肩每一层。
+- [双镜整面](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)肩误差已小于7e−9，误差主因在变号盘内。[同心自由极](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md)独格峰.087846且焦超，继续整盘位置与内部两项自由度联解。两条路线都缺冻结度量/全部参数/时间窗后的收敛。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
