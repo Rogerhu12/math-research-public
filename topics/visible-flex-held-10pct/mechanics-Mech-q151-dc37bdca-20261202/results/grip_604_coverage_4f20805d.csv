@@ -1,0 +1,17 @@
+h_mm,waist,lower,controls,through_outgoing_deg,missing_outgoing,missing_return,missing_nonzero_mod180_directed,missing_nonzero_mod180_either,missing_nonzero_mod180_grid_points,same_halfturn_endpoint_pairs_out_of_37_out,same_halfturn_endpoint_pairs_out_of_37_back,coarse_source
+0.2,fixed,free,19,90,54,72,52,17,68,,,results/runs/47078461543/extension-1-H010-alpha5-one-true-F5-plus-returned-originals/output/held_h020ff/resume-contact-h020-fixed-free-L2/contact_held_complete_curve_small.csv
+0.2,fixed,sync,17,80,56,72,54,19,76,,,results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_held_complete_curve_small.csv
+0.2,compliant,free,20,95,53,72,51,16,64,,,results/runs/47067350701/extension-1-contact-F15-return120-strict-frame-source-recovery/output/held_archives/resume-contact-h020-compliant-free-L2/contact_held_complete_curve_small.csv
+0.2,compliant,sync,18,85,55,72,53,18,72,,,results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_held_complete_curve_small.csv
+0.4,fixed,free,22,105,51,72,49,14,56,,,results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_held_complete_curve_small.csv
+0.4,fixed,sync,20,95,53,72,51,16,64,,,results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_held_complete_curve_small.csv
+0.4,compliant,free,22,105,51,72,49,14,56,,,results/runs/47077499725/extension-1-fold-source-a30-K21-actual-native-G3-G5/output/originals/held_h040_compliant_free/contact-h040-compliant-free-L2/contact_held_complete_curve_small.csv
+0.4,compliant,sync,25,120,48,72,46,11,44,,,results/runs/47096280639/extension-1-contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive/output/held_h040cs/contact-h040-compliant-sync-L2/contact_held_complete_curve_small.csv
+0.6,fixed,free,26,125,47,72,45,10,40,,,results/contact_fixed_free_sync_completed_4f20805d_free_loaded.csv
+0.6,fixed,sync,26,125,47,72,45,10,40,,,results/contact_fixed_free_sync_completed_4f20805d_sync_loaded.csv
+0.6,compliant,free,25,120,48,72,46,11,44,,,results/contact_L2_end_control_4f20805d.csv
+0.6,compliant,sync,31,150,42,72,40,5,20,,,results/contact_L2_end_control_4f20805d.csv
+0.8,fixed,free,17,80,56,72,54,19,76,,,results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/output/held_h080ff/contact-h080-fixed-free-L2/contact_held_complete_curve_small.csv
+0.8,fixed,sync,26,125,47,72,45,10,40,,,results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_held_complete_curve_small.csv
+0.8,compliant,free,145,360,0,0,0,0,0,2,2,results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/held_h080cf/contact-h080-compliant-free-L2/contact_held_complete_curve_small.csv
+0.8,compliant,sync,145,360,0,0,0,0,0,3,3,results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/held_h080cs/contact-h080-compliant-sync-L2/contact_held_complete_curve_small.csv
