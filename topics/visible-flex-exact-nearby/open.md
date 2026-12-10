@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[固定全部目标法向圈的极区径向修复](results/R634-preserving-the-entire-normal-curve-at-every-projection-loss.md)尚须到达原目标并实现原环带的整圈对应，极区度量随调整改变。
+
 [真实六次横穿强制两极三次项非零](results/R634-six-boundary-signs-control-the-pole-on-the-normal-domain-branches.md)下界尚非数值控制，须作用到边界失速及整圈对应。
 
 [远离退化处的一小段调整同时修复全部投影失速](results/R634-removing-all-projection-losses-from-one-disjoint-arc.md)改变了目标法向圈，真实环带还须相容。

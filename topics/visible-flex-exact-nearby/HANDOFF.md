@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：20da1b5384eb77f01ed7398317796e35d2eea6c6。
+最近读规：4a1d90c4d3c64ffb855829030b3c54a8491cf236。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -44,3 +44,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 远离退化处的一小段调整同时修复全部投影失速](results/R634-removing-all-projection-losses-from-one-disjoint-arc.md)，固定物质度量，仅在一条任意短好弧及对称处改变法向边界，可使两投影都恢复为微分同胚。
 
 - **已证明** [R634 真实六次横穿强制两极三次项非零](results/R634-six-boundary-signs-control-the-pole-on-the-normal-domain-branches.md)，任一正参数的正则盘及联合极限均有非零极点一阶形张量，参数远离零时有共同严格下界。
+
+- **已证明** [R634 固定全部目标法向圈的极区径向修复](results/R634-preserving-the-entire-normal-curve-at-every-projection-loss.md)，只改任一小解析极环内的径向度量即可同时恢复两个投影，正则时全圈角对应微分稠密，有限独立观测局部精确可控。
