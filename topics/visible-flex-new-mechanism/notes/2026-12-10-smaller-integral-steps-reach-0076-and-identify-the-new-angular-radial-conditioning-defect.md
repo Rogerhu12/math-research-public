@@ -192,3 +192,49 @@ Artifact **16366526384**, **11,018,554 bytes**, ZIP SHA-256 **e8edee23df39a8afc2
 ### Direct complete sparse QR successor
 
 The new source restores 0a95a0a7 literally and solves the same full rectangular 49-mode linearization by direct sparse QR, with local radial column ordering and the beta column last. It does not repeat the completed LSMR updates. The [upstream sparseqr interface](https://github.com/yig/PySPQR) supplies the direct least-squares routine; version1.6.0 is installed from its verified source-distribution SHA-256 **3d3c373fcbe5a067be8862a6535f74d3b514f5a33b313303e08a6ee2c8aeaa2a**, with actual native runtime identities retained. All proposals are re-evaluated by the complete113-bit equations and a new independent radial grid; the existing Cartesian closed-Gram gate is unchanged. Rank tolerances affect proposals only and are not a mathematical existence certificate.
+
+## Complete direct sparse QR does not move the retained 0a95 field
+
+The first QR run 48474963379 failed while installing a missing
+setuptools build backend, before input restoration or any scientific
+step. After the pinned runtime correction, source
+**feca2828cbe69294efc8c40161b3db2902db79af** completed in native
+**48475685595 / J148910544136**, trigger
+**4363424b1d131712b245d9869933799a78568b05**.
+Artifact **16368915249** is 1498167 bytes, with ZIP SHA256
+**44be83921962f8e055d7749ef66a5bec8293cfc063c0bf233bcc6b793509bd34**.
+
+It restored exactly **0a95a0a7**, K24/N260, and reproduced the held
+physical residual \(7.90069985336215\,10^{-5}\). All 49 product
+modes, the radial-interleaved columns, the fixed amplitude equation
+and the original \(y^{-3}\) connection weighting were kept.
+The actual SuiteSparse packages and the verified sparseqr 1.6.0
+source hash are in the runtime receipt. Complete nonlinear equations
+were evaluated with 113-bit mantissas.
+
+The rank tolerances \(10^{-12},10^{-14},10^{-10}\) all returned the
+same literal saved direction, SHA256
+**eb5995a209d069a349170f6264cab42b26bc9e18f7f4e3af7da60c528accd7d4**
+(305966 bytes). The weighted linear residual ratios were
+\(0.999085940396346\) in the complete complex-step derivative and
+\(0.9990859403963482\) in the double matrix. Each solve took
+3.49–3.52 seconds. The unchanged nonlinear and held-bank gates
+accepted **zero** new steps. No later amplitude was attempted.
+
+The physical field is therefore still **0a95a0a7**, with the same
+closed Gram \(5.773537640609987\,10^{-7}\), sampled Gauss defect
+\(8.5199394812106\,10^{-5}\), and conditional material chord
+\(.04040421194998145\). The additional 1327-point bank finds residual
+\(7.953813486516677\,10^{-5}\), again mode 1, at
+\(y=.9999920564332517\). The new serialized final member
+**fcb16b8eb17ff9572324b916d064944ae6d62a36e4d650233a8d44043217f10f**
+(306721 bytes) contains the unchanged field with a new provenance
+parent; it is not a newly accepted physical state.
+
+The source calculation took 395.935435894 seconds. The direct solve
+therefore supplies a genuine new negative solver result, rather than
+an improved corrector or a macroscopic family. These three rank
+thresholds and their duplicate directions will not be retried.
+The next numerical change must distinguish a finite range restriction
+from actual high-mode arithmetic loss, or enlarge the true physical
+directions; the old scalar corrector is not declared converged.

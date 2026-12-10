@@ -74,3 +74,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 05:13 UTC. 48475212099 selected the ruled quarter, with 492 times × 7,122 sites, peak focal 0.999739937 and directed signed witnesses above 0.30697228 and 0.57466432 of its diameter bound. It preserves all old trial data. Its continuous tube remains open.
 
 - 05:16 UTC. 48471909574 selected independently mixed disk gains (3,2,7,5,2) and reduced the same fixed product peak to 0.343298584 at 769 times and 14,460 sites. The new whole-field orientation uses those actual coefficients and the support-diameter certificate.
+
+## 完整直接QR零新物步
+- feca2828/48475685595/J148910544136/art16368915249，ZIP44be8392…；三秩阈给同eb5995a2方向，113-bit完整线残比.99908594，非线性全拒。
+- 原0a95物和闭Gram5.77354e−7不变，新增1327点残7.95382e−5。后幅未试，不重复同阈值，续核真实高模算术/函数空间缺口。
