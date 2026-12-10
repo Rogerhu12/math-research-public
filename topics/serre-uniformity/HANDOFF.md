@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：aafddc9a87a4704843b6e02ce0e85f502a07140e。
+最近读过 README 的提交：b8ef4f2831fc6f240ca35d756d88c5395eac9f60。
 
 ## 近期已证明
+
+- **R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system**（已证明）：[完整证明](results/R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system.md)。p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能为正奇素数，对全部实际 K 及整、非整 J 均成立。两种约化对称使三判别式的带号 CM 周期除四为二进单位，给出实际 4p 系统同一真扭的非消失。
 
 - **R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover**（已证明）：[完整证明](results/R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover.md)。p≡1 mod 4，−3p 的精确 9p² 层唯一指定 CM 共轭轨道，对三配对标记缺任何 p 旋转即 log den J≪p^{1+ε}，全支撑则同一维数 h 的因子在 L·Q(ζ₃,∛J) 上秩至少 h(p+1)/6。合并两同余类，非整 J 缺任一允许角即全部已达深度合积 N_*/p≪p^ε。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p**（已证明）：[完整证明](results/R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p.md)。p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半单平凡的 Steinberg 系统。非立方 J 时实际三次诱导中心零的正号等价于 J 在 Q₃ 为立方。立方 J 时有正有理秩，正号等价于 3|D_K。
 
-- **R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p**（已证明）：[完整证明](results/R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p.md)。p≡1 mod 4，真极点或实际 K 在某 q≥5 分歧。二标符号点强制精确 4p 层 Steinberg 系统，模二半单平凡，δκ_p 扭有正有理秩。p≡5 mod 8 时 a_p=−1 且确定四元数特征函数每个超奇异类皆为二进单位。
-
 ## 当前缺口和工作文件
 
-从二标确定四元数周期的两种对称性检验真扭非消失，继续同时处理单层。
+以同一确定二进系统继续处理带多个基本判别式因子的属角色周期。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

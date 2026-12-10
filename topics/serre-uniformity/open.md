@@ -1,76 +1,10 @@
 # Serre 一致性：尚未完成的原问题
 
-[此前完整记录和归档链](open-archive-2026-12-10-before-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radi.md)。所有原结论与未决量词保留。
+[此前完整记录和归档链](open-archive-2026-12-10-before-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime.md)。所有原结论与未决量词保留。
 
 ## 已付的新消费者
 
-**R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover**（已证明）：[完整证明](results/R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover.md)。p≡1 mod 4，−3p 的精确 9p² 层唯一指定 CM 共轭轨道，对三配对标记缺任何 p 旋转即 log den J≪p^{1+ε}，全支撑则同一维数 h 的因子在 L·Q(ζ₃,∛J) 上秩至少 h(p+1)/6。合并两同余类，非整 J 缺任一允许角即全部已达深度合积 N_*/p≪p^ε。
-
-**R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level**（已证明）：[完整证明](results/R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level.md)。p≡3 mod 4，同一 Gross 类群族只要缺少任一允许的阶 m≠4，即 log den J ≪_ε p^{1+ε}。逐极点投到约 √p 个不同加性标号，共用一个非零分圆范数。不限制 K、根号、极点数或 ω(p+1)。反之大分母迫使每一允许角在每个指定系统上出现。
-
-**R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields**（已证明）：[完整证明](results/R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields.md)。任一高斯或 Eisenstein 实达异常素数 p>37 即有效给其余商域的层合积 Q≪(2V)^40，无大层前提。R21 核实九域表全部比较，故同一非 CM 曲线上所有 p>37 的实际商域中，类数一者至多一个。
-
-**R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients**（已证明）：[完整证明](results/R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients.md)。同曲线上有一个足够大的高斯或 Eisenstein 层时，所有不同实际商域的层合积 Q 有效 ≪V^{1/2+ε}。高斯主积 P 时，删掉全部所选商域的系数素，外部根积仍 ≫(PQ)^{1/5−ε}；活跃时有更强幂界。
-
-**R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield**（已证明）：[完整证明](results/R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield.md)。含虚二次子域的固定四次 CM 域，除固定有界部分外无平方因子的真实理想导子 Q，任意有限阶非主角色在 X≥Q^{1/4+ε} 的光滑理想和有有效幂消去。允许分裂上一侧，给定相对判别式上界时一致。
-
-**R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical**（已证明）：[完整证明](results/R2119-centered-gaussian-character-sums-and-the-full-external-contact-radical.md)。高斯实际层积 P、U>1 时有效 UV≫P^{exp(2/3)+√e−ε}，每种情形删尽所选系数素的外部根积均有效 ≫P²。另证固定虚二次域上按实际理想导子衡量的四分之一次短和界。
-
-**R2119-balanced-norm-ideals-at-the-imaginary-dyadic-cubic**（已证明）：[完整证明](results/R2119-balanced-norm-ideals-at-the-imaginary-dyadic-cubic.md)。高斯实际层积 P、U=1 时，二标符号判别式 D 有效 ≫P² exp(c log log P log log log P)，c<1/log 2。至多一个可能的虚二次域外有效 ≫P³。移除所有所选系数素后仍有效 ≫P²。
-
-**R2119-every-fixed-rotation-subgroup-character-at-one-cusp-heading-in-every-principal-series**（已证明）：[完整证明](results/R2119-every-fixed-rotation-subgroup-character-at-one-cusp-heading-in-every-principal-series.md)。对每个固定 h 和充分大的 p，在真极点，任意指定主系列或 Steinberg 型对 T[h] 每个指定角色均有支撑，诱导角色的阶完全不限。界原则上有效。T[6] 的平凡角色可同时消去外部二、三旋转惯性。
-
-**R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p**（已证明）：[完整证明](results/R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p.md)。p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半单平凡的 Steinberg 系统。非立方 J 时实际三次诱导中心零的正号等价于 J 在 Q₃ 为立方。立方 J 时有正有理秩，正号等价于 3|D_K。
-
-**R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p**（已证明）：[完整证明](results/R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p.md)。p≡1 mod 4，真极点或实际 K 在某 q≥5 分歧。二标符号点强制精确 4p 层 Steinberg 系统，模二半单平凡，δκ_p 扭有正有理秩。p≡5 mod 8 时 a_p=−1 且确定四元数特征函数每个超奇异类皆为二进单位。
-
-**R2119-positive-powers-for-both-the-moving-field-and-the-missing-rotation-index**（已证明）：[完整证明](results/R2119-positive-powers-for-both-the-moving-field-and-the-missing-rotation-index.md)。在惰二三惯、δ 二处未歧、p≡3 mod 8 下，实际 |D_K|≤p^{1/1000}、(p+1)/m≤p^{3/100} 且满三部时外导子范数必大于 p^{1/32}，若还满二部则 U_{≠p} S_odd ≫p^{1/64}。逐幂正乘积和变域理想短和给出统一正幂范围。
-
-**R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts**（已证明）：[完整证明](results/R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts.md)。前述非消失允许任意实际惰二 K 及角指数 ≤exp(A log p/(loglog p)²)。二处三惯、δ 未歧、p≡3 mod 8，已见满二三部角时，外正非三支撑与奇极根积 ≫p^{1/64}。全部正奇阶 1728 接触恰抵消。有真极且 ω(p+1) 有界时自动有该角。
-
-**R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor**（已证明）：[完整证明](results/R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor.md)。p≡3 mod 8，固定类数一、惰二的原 K。二处三惯、δ 未歧且已见有界指数满三部角时，典范环类与原旋转的正号双平均非零，强制二标乘积特征的 2p 外导子范数 >p^{1/32}。有真极且 ω(p+1) 有界时，正三接触与奇移位外根积 ≫p^{1/64}。
-
-**R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction**（已证明）：[完整证明](results/R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction.md)。两原理想范数 x²+py²=u²+dv²≤H²，在 y≠0 且 (u,v) 模 p 落任一方向时，H≤p^{1+1/32} 一致只有 Oε(Hp^{−1/16+ε}) 解。由此原四次域部分和中每个方向的非实中央贡献都有幂次节省。
-
-**R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support**（已证明）：[完整证明](results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md)。真极处四阶超尖型每个指定 f 的同一已见旋转能同时保留任意固定多个给定素数的满幂次，门槛与 p+1 的分解无关。两素时 p>52 即可。典范 CM 轨可固定同一含满三部、阶 ≫log p 的旋转。
-
-**R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
-
-**R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
-
-**R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type**（已证明）：[完整证明](results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md)。任一真极和每个指定超尖系统。四阶型旋转差集全满。其余至多缺二次特征，真缺则支撑有 (p+1)/2 项。与主系列、Steinberg 合并，单一邻域 F 上整个 J₀(p²) 新商的秩及解析阶均 ≫p^{5/2}，4p² 二标扭亦有逐因子平方根界。
-
-**R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole**（已证明）：[完整证明](results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md)。任意真极、每个指定的主系列或 Steinberg 新形式及单一嵌入。原点旋转支撑 S 满足 SS⁻¹=T^，在 d 阶子群上 r(r+1)≥2d。单一原邻域的每因子秩及解析阶 ≥维数×(√(8p+9)−5)/4，亦适用于 J₀(p)。二标号型、二次扭 Steinberg 均含。
-
-**R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment**（已证明）：[完整证明](results/R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment.md)。全部原 p>37、任意 K 与分母。每个具体平凡特征 p 或 p² 新形式、每个 4p 或 4p² 二标号型的 δ 扭，都在原射影域有非挠点。J₀(p) 在同一 p+1 次邻域秩至少其维数。外正非三接触迫每个 f 有满三部分原旋转零，含 CM。惰二三惯且 δ 未歧时每个上述正则主系列 4p² 系统都有二阶零。
-
-**R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime**（已证明）：[完整证明](results/R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime.md)。二标符号扭中，真极点激活每个奇部非平凡的主系列惯性提升。实际 K 在 q≥5 歧时，高斯分支激活每个指定剩余诱导对的全部相容提升，含整 J。两接触并存、p≡3 mod 4 且原二标号在 p 分歧时，根号互补，含 p+1 为二幂。
-
-**R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine**（已证明）：[完整证明](results/R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine.md)。高斯域且 U=1，原二标三次扩张在 2 分歧当且仅当 v₂J=9。此前用类数的有效上界只在虚二标符号且 v₂J=9 时需要，其余输入均有有效三循环 r≪√D。
-
-**R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field**（已证明）：[完整证明](results/R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field.md)。任意原 K。二标主系列扭的正号旋转数精确为 0、2(p+1)/3 或 (p+1)/2−2。惰二须三惯且二标未分歧，歧二须 K=Q√−d 的 d 奇且 v₂(J−1728) 偶。两支各迫二次数量的至少二阶中心零，后者已在半次数邻域。
-
-**R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels**（已证明）：[完整证明](results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md)。任意原 K、任意分母，原 p+1 次邻域 F 上 p² 正则主系列商及 4p² 二标符号扭商各有秩和解析阶 ≥(p−3)(p−1)/4−O(1)。每个指定主系列和原旋转逆对除绝对有界个组合外都同时出现。本原部分各 ≥(p−3)φ(p+1)/4。
-
-**R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic**（已证明）：[完整证明](results/R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md)。高斯域、U=1。实二标符号或二处三次未分歧时有效找到 r≪√D 的奇三循环，故全层 D≫P^{2√e−ε}。虚二次惰二且真三次分歧时有效 r≪D(1+log D)/h(F)。
-
-**R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
-
-**R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels**（已证明）：[完整证明](results/R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels.md)。任意两大高斯层三次核不同则两互补导子各 ≫P^{4exp(2/3)/9−ε}，不要求两层相对 P 的幂次下界。对全体 U>1 得 U≫P^{2exp(2/3)/3−ε}，剥掉全部系数后仍有效增长。
-
-**R2119-the-whole-gaussian-level-at-nontriple-positive-contact**（已证明）：[完整证明](results/R2119-the-whole-gaussian-level-at-nontriple-positive-contact.md)。实际高斯域、正三次接触 U>1。任意已达层合积 P 给有效 U≫P^{4exp(2/3)/9−ε}。同四次部、同三次核、两者均同的子积分别有更强指数。正接触合支撑剥掉全部所选系数仍有效增长。
-
-**R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field**（已证明）：[完整证明](results/R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field.md)。任意原始 K、任意分母。原射影域内每个本原超尖惯性型都给 ≫log(p+1) 个本原旋转逆对的真点及中心零。反过来每个指定本原旋转也得到这么多不同本原超尖型。单个 p+1 次原邻域的本原新秩与解析阶均 ≫φ(p+1)log(p+1)。
-
-**R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets**（已证明）：[完整证明](results/R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets.md)。K=M、p≡5 mod 12 的实际低角靶在所有好 ℓ≡13 mod 15 给普通类群范数塔的秩 sℓ−1 特征商，指定单变量 CM 函数消失阶至少 sℓ。小支撑整 J 迫 sℓ≥2，负号至少三。中央靶始终可取 13，首层是固定四次域上的六次根扩张。
-
-**R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime**（已证明）：[完整证明](results/R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime.md)。实际 K=M、无正奇阶 1728 接触、偶极阶。二标符号为 M 或 Q√3，后者在 7、19 处都迫使自同态环判别式 −12 和局部 [Jb]=[2]。中央外支撑为空则分母对数至少为 p^{1/16−ε}(1+X) 的常数倍。整 J 在两种符号下均须有外素，分裂者 ≥p²/4。
-
-**R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part**（已证明）：[完整证明](results/R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part.md)。实际 K=M、V>1 的任意已达层合积 P，正接触满足 UV≫εP^{2(√e+e^{2/3})/3−ε}。扣除所有所选系数素仍超一次。若 V≤P^{2√e−ε} 则 U≫εP^{2e^{2/3}/3−ε}。与 V=1 合并对所有 M 层给全支撑平方界。
-
-**R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class**（已证明）：[完整证明](results/R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class.md)。原 K=M 且无正奇阶 1728 接触，任意分母。所有已达层合积 P 同时满足 P²≪∏_{q≥5,3∤v_qJ}(q+1)，移走全部所选素数后仍有 R log log(4R)≫P。若正三次接触 U≤P^2.01，则除绝对有界子积外共用同一三次伴侣。
-
-**R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists**（已证明）：[完整证明](results/R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists.md)。原 K=M、p≡5 mod 12 的三条真实 p 扭，在二进好且外支撑素 q≡1 mod 3、(q/p)=−1 时给精确三同源维数和未分歧线根基，含三进非单位。镜域 Q√−3p 的三类秩零则解析秩一、三主 Sha 零，整 J 时 S_j≫p^δ。任意类数另给两侧三主群精确计算的条件。
+**R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system**（已证明）：[完整证明](results/R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system.md)。p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能为正奇素数，对全部实际 K 及整、非整 J 均成立。两种约化对称使三判别式的带号 CM 周期除四为二进单位，给出实际 4p 系统同一真扭的非消失。
 
 ## 正在处理的原余支
 
