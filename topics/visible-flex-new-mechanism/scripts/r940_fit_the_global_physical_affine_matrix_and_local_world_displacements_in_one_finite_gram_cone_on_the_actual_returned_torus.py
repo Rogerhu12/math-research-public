@@ -21,8 +21,8 @@ from true_scale_gram_windows import intervals,window_peak
 MATS=covariance_basis()
 
 
-def restore(p):
-    B,saved,_,incoming,check=inherited(p,expected_run=48497379316)
+def restore(p,expected_run=48497379316):
+    B,saved,_,incoming,check=inherited(p,expected_run=expected_run)
     prev=json.loads((p/'finite_world_cone_exchange_on_the_registered_return_and_its_immutable_first_metric.json').read_text())
     field=np.load(p/'finite_world_cone_controls_relative_to_the_fixed_first_metric.npz')
     i=prev['selected'];g=prev['gains'][i]
