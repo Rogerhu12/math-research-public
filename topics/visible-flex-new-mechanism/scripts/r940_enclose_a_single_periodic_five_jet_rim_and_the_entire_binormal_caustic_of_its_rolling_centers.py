@@ -10,7 +10,10 @@ def ex(v):
 def hu(x,y):return x.union(y)
 def mag(x):return abs(x).upper()
 def hull(v):return hu(min(x.lower() for x in v),max(x.upper() for x in v))
-def norm(x):return sum((a*a for a in x),arb(0)).sqrt()
+def square_bound(a):
+    lo=max(arb(0),a.lower(),-a.upper());hi=mag(a)
+    return hu((lo*lo).lower(),(hi*hi).upper())
+def norm(x):return sum((square_bound(a) for a in x),arb(0)).sqrt()
 def mul(x,y):return [sum(x[j]*y[i-j] for j in range(i+1)) for i in range(min(len(x),len(y)))]
 def inv(x):
     out=[1/x[0]]
@@ -24,7 +27,7 @@ def add(x,y):return [a+b for a,b in zip(x,y)]
 def sub(x,y):return [a-b for a,b in zip(x,y)]
 def summul(x,y):return list(map(sum,zip(*[mul(a,b) for a,b in zip(x,y)])))
 def unit(x):
-    sq=summul(x,x)
+    sq=summul(x,x);sq[0]=sum((square_bound(v[0]) for v in x),arb(0))
     if not sq[0]>0:raise ArithmeticError("vanishing normalized vector")
     q=inv(root(sq));return [mul(a,q) for a in x]
 def der(x):return [(i+1)*a for i,a in enumerate(x[1:])]
@@ -67,7 +70,7 @@ def main():
     degree=11;h=ex(TAU)/n;S=[[h**k/math.prod(range(degree-k+1,degree+1))*math.comb(i,k) for k in range(i+1)] for i in range(6)]
     def coefficients(a,sg):
         return [[sum(S[i][k]*sg**k*ex(a[k,j]) for k in range(i+1)) for j in range(6)] for i in range(6)]
-    angles=cfg['bins'];edge_min=[None]*angles;curve_bad=[];critical=[];rough=[]
+    angles=cfg['bins'];unresolved_inflections=[];angle_mid=[];angle_width=arb(0);edge_ex=arb(1e5);local_ex=arb(1e5);edge_min=[None]*angles;curve_bad=[];critical=[];rough=[]
     speedmin=arb(1e5);phimin=arb(1e5);acc=arb(0);rad0=arb(0);radS=arb(0);min_bin=arb(1e5)
     coeffC=arb(0);coeffCp=arb(0);coeffCpp=arb(0);coeffCmin=arb(1e5)
     bpmax=arb(0);bppmax=arb(0);minB=arb(10);maxB=arb(-10)
@@ -82,12 +85,19 @@ def main():
             Yt=[der(x) for x in Y];Ytt=[der(x) for x in Yt];Nt=[der(x) for x in N]
             bn=cross(Yt,Ytt);bnv=[a[0] for a in bn];bm=norm(bnv)
             min_bin=min(min_bin,bm.lower())
-            if not bm>0:raise ArithmeticError("possible inflection")
-            bnval=[a/bm for a in bnv]
-            for sig in [-1,1]:
-                x,y,z=[a*sig for a in bnval];curve_bad.append((list(bins(angle(x,y),angles)),z))
+            if not bm>0:unresolved_inflections.append(i)
+            else:
+                bnval=[a/bm for a in bnv]
+                for sig in [-1,1]:
+                    x,y,z=[a*sig for a in bnval];curve_bad.append((list(bins(angle(x,y),angles)),z))
             x,y,z=[nn[0] for nn in N]
-            for j in bins(angle(x,y),angles):
+            theta=angle(x,y)
+            if theta is None:raise ArithmeticError("missing normal azimuth")
+            angle_mid.append(float(theta.mid()));angle_width=max(angle_width,(theta.upper()-theta.lower()).upper())
+            YY=[a[0] for a in Y];normal=[x,y,z];DC=list(map(ex,donor))
+            support=sum(v*w for v,w in zip(YY,normal))-DC[0]*z-norm([a*t for a,t in zip(DC[1:],normal)])
+            edge_ex=min(edge_ex,support.lower());local_ex=min(local_ex,(-sum(t[0]*a for t,a in zip(Ytt,normal))).lower())
+            for j in bins(theta,angles):
                 edge_min[j]=z.lower() if edge_min[j] is None else min(edge_min[j],z.lower())
             cr=Yt[0][0];cr2=Ytt[0][0];critical.append((1 if cr>0 else -1 if cr<0 else 0,1 if cr2>0 else -1 if cr2<0 else 0))
             rr=[y[0] for y in Y];rad0=max(rad0,norm(rr).upper());rr[2]+=sh;radS=max(radS,norm(rr).upper())
@@ -95,7 +105,7 @@ def main():
             v=root(summul(D,D));speedmin=min(speedmin,v[0].lower())
             xx,yy,zz=N;dx,dy,dz=Nt
             ph=quotient(sub(mul(xx,dy),mul(yy,dx)),add(mul(xx,xx),mul(yy,yy)))
-            if not ph[0]>0:raise ArithmeticError("normal longitude not regular")
+            if not ph[0]>0:raise ArithmeticError(("normal longitude not regular",i,str(ph[0])))
             phimin=min(phimin,ph[0].lower());clat=root(sub([arb(1),arb(0),arb(0),arb(0)],mul(zz,zz)))
             B0=zz[0].asin();B=[B0]+[v/(j+1) for j,v in enumerate(quotient(dz,clat))]
             Lt=[arb.pi()/2-B[0]]+[-a for a in B[1:]]
@@ -104,7 +114,7 @@ def main():
             kn=quotient(summul(Nt,T),v);mn=quotient(summul(Nt,V),v);ratio=quotient(mn,kn);eta=quotient(bp,clat)
             def addone(z):return [1+z[0]]+z[1:]
             E=addone(mul(ratio,ratio));Bfac=quotient(Lt,root(addone(mul(eta,eta))))
-            if not (kn[0]>0 and Bfac[0]>0):raise ArithmeticError("nonpositive cusp source")
+            if not (kn[0]>0 and Bfac[0]>0):raise ArithmeticError(("nonpositive cusp source",i,str(kn[0]),str(Bfac[0])))
             g=mul(mul(root(kn),root(mul(E,root(E)))),mul(Bfac,root(Bfac)))
             g=[2*arb(2).sqrt()/3*a/Kprime.sqrt() for a in g]
             gp=quotient(der(g),ph);gpp=quotient(der(gp),ph)
@@ -132,7 +142,11 @@ def main():
     cc=c*vpp*wb**2+hh;loss=max((aa+ab).upper(),(cc+ab).upper())
     radius=r+min(arb(0),sh*q0)-loss
     dmax=2*(max(rad0,radS,mag(ex(donor[0])+sh)+max(ex(a) for a in donor[1:]))+r+max(arb(0),(tau*arb(1025).log()+sh*q0).upper())+delta/2+orb)
-    J=dict(cells=len(critical),min_speed=str(speedmin),min_normal_longitude_derivative=str(phimin),min_cross=str(min_bin),upper_active_nz=str(cut),
+    unw=np.unwrap(np.r_[angle_mid,angle_mid[0]]);winding=(unw[-1]-unw[0])/(2*np.pi)
+    rim_margin=-sh*(maxB.sin()+q0)-tau*arb(1025).log()+min(arb(0),edge_ex)-delta
+    J=dict(cells=len(critical),normal_winding=float(winding),max_azimuth_width=str(angle_width),
+        max_difference_consecutive_azimuth_midpoints=float(np.max(abs(np.diff(unw)))),true_rim_against_donor=str(edge_ex),strict_rim_branch_margin=str(rim_margin),
+        true_rim_local_exposure=str(local_ex),possible_inflections=len(unresolved_inflections),possible_inflection_addresses=unresolved_inflections[:10],min_speed=str(speedmin),min_normal_longitude_derivative=str(phimin),min_cross=str(min_bin),upper_active_nz=str(cut),
         unresolved_binormal_boxes=len(unresolved),horizontal_root_components=mono,rolling_acceleration=str(acc),whole_cusp_radius_loss=str(loss),
         cusp_source_lower=str(coeffCmin),cusp_derivative_bounds=list(map(str,[coeffC,coeffCp,coeffCpp])),signed_radius_lower=str(radius),reflected_diameter_upper=str(dmax))
     f=out/'shared-five-jets-of-the-complete-swept-one-seat-rim.npz';np.savez_compressed(f,shared=jets,period=TAU)
