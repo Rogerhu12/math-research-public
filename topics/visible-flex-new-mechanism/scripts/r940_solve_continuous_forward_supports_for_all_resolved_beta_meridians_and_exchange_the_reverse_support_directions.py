@@ -34,8 +34,8 @@ class Primitive:
         for u,lim,qr in pairs:
             M,Z0,_=self.at(qr);rs.append(np.einsum('ij,ijk->ik',u,M[:,:2]));ys.append(lim-(u*Z0).sum(1))
         return np.concatenate(rs),np.concatenate(ys)
-def solve(F,N,ds,r,B,margin):
-    q=np.unique(np.r_[0,.00001,.0001,.001,.004,np.linspace(.014,1,37)]);nn=len(q);nv=2*nn+2
+def solve(F,N,ds,r,B,margin,head=None):
+    q=np.unique(np.r_[0,.00001,.0001,.001,.004,np.linspace(.014,1,37)]);nn=len(q);nv=2*nn+2+int(head is not None)
     qrev=[np.unique(np.r_[q,np.linspace(0,1,129)]) for _ in ds]
     cen=F-r*N;h=(cen*N).sum(1);az=2*np.pi*np.arange(160)/160;u=np.stack([np.cos(az),np.sin(az)],1)
     base=[];bounds=[];eq=[];er=[];arcs=[]
@@ -51,6 +51,10 @@ def solve(F,N,ds,r,B,margin):
             if j==1:e[-2]=-1
             if j==2:e[-1]=-1
             eq.append(e);er.append(tgt)
+    if head is not None:
+        for i in range(2):
+            idx=np.arange(1,nn);A=np.zeros((len(idx),nv));A[np.arange(len(idx)),i*nn+idx]=1;A[:,2*nn]=-1
+            base.append(A);bounds.append(np.zeros(len(idx)))
     grid=np.unique(np.r_[q,np.linspace(0,1,2501)])
     hist=[];mem={}
     for it in range(8):
@@ -59,8 +63,9 @@ def solve(F,N,ds,r,B,margin):
             mat,off,nu=M.at(qrev[i]);mc=np.max(cen[:,[i,2]]@nu.T,axis=0)
             A=np.zeros((len(nu),nv));A[:,i*nn:(i+1)*nn]=-np.einsum('ij,ijk->ik',nu,mat[:,:2]);AA.append(A)
             bb.append((nu*off).sum(1)-mc-margin*np.sin(np.pi*qrev[i])**2)
-        tar=np.zeros(nv);tar[-2]=1
-        res=linprog(tar,A_ub=np.vstack(AA),b_ub=np.concatenate(bb),A_eq=eq,b_eq=er,bounds=[(r,None)]*(2*nn)+[(max(d['z'] for d in ds),B),(.1,None)],method='highs')
+        tar=np.zeros(nv);tar[-2]=1 if head is None else .01
+        if head is not None:tar[2*nn]=1
+        res=linprog(tar,A_ub=np.vstack(AA),b_ub=np.concatenate(bb),A_eq=eq,b_eq=er,bounds=[(r,None)]*(2*nn)+([] if head is None else [(r,None)])+[(max(d['z'] for d in ds) if head is None else max(head,max(d['z'] for d in ds)),B),(.1,None)],method='highs')
         if not res.success:return dict(ok=False,status=res.message,history=hist),{}
         hlist=[];more=False
         for i,M in enumerate(arcs):
