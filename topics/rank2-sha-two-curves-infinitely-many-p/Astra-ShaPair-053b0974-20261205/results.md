@@ -249,3 +249,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.493.** [A single two-step path torsor computes the cubic-field products](results/R57-493.md). 在亏格二曲线的有限基本群商取从固定分支点到 t=13/5 的路径。对其中心位移用 Frobenius 与 Weil 配对收缩，精确得到新乘积的 Kummer 值。
 
 - **R57.494.** [The unbounded order of the explicit signed product is independent of the old determinant](results/R57-494.md). 对任意固定有限组允许素数幂，即使同时固定两原曲线的扭点、点除法和四个乘法坐标，新乘积的 Kummer 值仍均匀。其阶在相对密度意义下趋于无穷，但这种独立性阻断了直接转移。
+
+- **R57.495.** [A rational branch point gives exactly the everywhere compact symmetric lift](results/R57-495.md). 在 t=−1 归一化后，倍点截面的校正因子恰为 −105524/129。逐一检查 2、3、73 及全部好素数，证明得到的有理向量处处紧。两个变量同时插入 Frobenius 后精确读出原对称配对的一个坐标。
