@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：78f186fd0a2ca15f4b5ff8201e059994e86be0d3。
+最近读规：242fef9fd2e6cf65dd605cb71d9c49dab399461e。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -66,3 +66,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R633 完整高源至单一射击行](notes/2026-12-10-e68bc6c3-R633-the-complete-one-way-tail-shooting-row.md)：两向起发后余压<5.531e−27/5.124e−27，整正光学行<1.107e−22/1.025e−22。
 
 - **已证明** [R634 两档十二组全外逆四导](notes/2026-12-10-e68bc6c3-R634-four-derivatives-on-the-twelve-physical-groups.md)：移位2^77的四阶权控制含全部真端响应，37381的两物理臂另接。
+
+- **已证明** [R634 全十二组及两物理向同逆](notes/2026-12-10-e68bc6c3-R634-two-directed-physical-arms-in-the-whole-exterior.md)：原余37381档，两方向弱<80.551、四导强<584.643/656.692，含指定高源的起发物理高度。

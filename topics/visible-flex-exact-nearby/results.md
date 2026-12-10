@@ -65,3 +65,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R633 完整高源至单一射击行](notes/2026-12-10-e68bc6c3-R633-the-complete-one-way-tail-shooting-row.md)：两向起发后余压<5.531e−27/5.124e−27，整正光学行<1.107e−22/1.025e−22。
 
 - **已证明** [R634 两档十二组全外逆四导](notes/2026-12-10-e68bc6c3-R634-four-derivatives-on-the-twelve-physical-groups.md)：移位2^77的四阶权控制含全部真端响应，37381的两物理臂另接。
+
+- **已证明** [R634 全十二组及两物理向同逆](notes/2026-12-10-e68bc6c3-R634-two-directed-physical-arms-in-the-whole-exterior.md)：原余37381档，两方向弱<80.551、四导强<584.643/656.692，含指定高源的起发物理高度。
