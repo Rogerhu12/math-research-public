@@ -15,3 +15,9 @@
 真实Ω和connected Euler倒数下二差商无损下降，首项分母精确为B_N M_N。各窗可选单一有理生成元，其H读取在各split分母指数精确为max(0,e_p−v_p(A_p))。仍欠支撑无限。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
 
 实际同步：2026-12-10 10:00:32 UTC，Actions run 48520409151 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3bf9b20b809f1ed91f9f368ebac9653aa49ecac7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1586补证：Polynomially many exact index windows for the fixed 89 division field
+
+用固定89除点域的Chebotarev–Bombieri–Vinogradov，同时结算多项式多个89d变动指数窗；大公因子侧原全尺寸支撑排除给出准确相对权。仍非整体上界降幂。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
+
+实际同步：2026-12-10 10:00:34 UTC，Actions run 48520409151 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a867bdde7bdfd8dfe3899bb46224d5f1ade021ca**；相对前次已读提交，根 README 与本课题 README diff 均为空。
