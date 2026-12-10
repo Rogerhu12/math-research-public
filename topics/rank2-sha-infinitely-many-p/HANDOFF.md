@@ -27,3 +27,5 @@ opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W
 同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
 
 实际同步：2026-12-10 08:19:03 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cd2d298597d1b21fcdd65b69a45b1facaf235abb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 08:19:07 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b420e2add271057428b6af16ac03274e87132d46**；相对前次已读提交，根 README 与本课题 README diff 均为空。
