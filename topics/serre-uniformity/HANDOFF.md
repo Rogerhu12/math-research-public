@@ -2,11 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：66238f9750782280d88686303a7f1b99d58b30d5。
+最近读过 README 的提交：322a4623caac65cc3a09c4622ebe00129a303e91。
 
 ## 近期已证明
 
-- **R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer**（已证明）：[完整证明](results/R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer.md)。实际高斯 U=1，所有已达层的真四次伴侣同属一个有理二扭族，容许二同源。各层符号只在原四阶惯性的奇素及 2 可歧。原二标绝对判别式 D 给全 P≤64D 与 P≪D^(1/2−c)，同一伴侣合积 m≪D^(1/4−c/2)。
+- **R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer**（已证明）：[完整证明](results/R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer.md)。旧有共同高斯三标题第 1 项与小三循环素定理的显式推论。U=1 时全 P≤64D、同组 m≤16√D。共同二扭族及渐近幂次此前已证，不计新增覆盖。
 
 - **R2119-the-original-two-division-cubic-in-the-three-isogeny-descent-of-the-width-six-mordell-curves**（已证明）：[完整证明](results/R2119-the-original-two-division-cubic-in-the-three-isogeny-descent-of-the-width-six-mordell-curves.md)。任意原 K、p≡1 mod 3 的真宽六靶，在指定局部条件下双方三同源 Selmer 维数由一个实际类群三秩及 b mod 9 确定。原二标域给出首侧非零线。维数 (1,0) 时秩一等价于在原三次域迹零平面表示 2s/b，且秩一时两曲线的三主 Sha 消失。
 
