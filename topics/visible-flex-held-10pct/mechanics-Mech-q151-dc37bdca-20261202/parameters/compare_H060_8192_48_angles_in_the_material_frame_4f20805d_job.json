@@ -1,0 +1,14 @@
+{
+  "name": "compare-H060-8192-geometry-on-all-48-phase-arguments",
+  "script": "compare_H060_8192_48_angles_in_the_material_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_H060_8192_48_angles_in_the_material_frame_4f20805d.json",
+    "--plan-sha256",
+    "32dff3e20ac50fdb6b1e0fc7d8a58c22374be548ac53beca922b9e7b606ed692",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "case": "compare-H060-8192-geometry-on-all-48-phase-arguments",
+  "entry": [
+    "scripts/compare_H060_8192_48_angles_in_the_material_frame_4f20805d.py",
+    "5458d9afc0e30ec844010fc6d15e1fa229bd2065e52a130954e73c2c668725a9"
+  ],
+  "fixed": {
+    "geometry": [
+      "scripts/q151_geometry.py",
+      "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+    ],
+    "tiled": [
+      "scripts/contact_common_phase_carrier_fields_4f20805d.py",
+      "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae"
+    ],
+    "tables": [
+      "scripts/reuse_H040_original_Fourier_tables_within_one_shoulder_angle_grid_4f20805d.py",
+      "1525a47fc8815a3d422b2438c3d2f28523ce2857b815cfaf20009420a75bcbb6"
+    ],
+    "quadrature": [
+      "scripts/amplitude_radial_equilibrium_4f20805d.py",
+      "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6"
+    ],
+    "provider": [
+      "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+      "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+    ],
+    "specification": [
+      "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+      "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+    ]
+  },
+  "angular": [
+    8192
+  ],
+  "maximum_table_mib": 192,
+  "comparison": [
+    "scripts/compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.py",
+    "8518c3706b0ec87745bfcb1c7e226bfa862a2f43df0b24002bc7c59d2c5d0953"
+  ],
+  "spline": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "degrees": [
+    0,
+    3.75,
+    7.5,
+    11.25,
+    15,
+    18.75,
+    22.5,
+    26.25,
+    30,
+    33.75,
+    37.5,
+    41.25,
+    45,
+    48.75,
+    52.5,
+    56.25,
+    60,
+    63.75,
+    67.5,
+    71.25,
+    75,
+    78.75,
+    82.5,
+    86.25,
+    90,
+    93.75,
+    97.5,
+    101.25,
+    105,
+    108.75,
+    112.5,
+    116.25,
+    120,
+    123.75,
+    127.5,
+    131.25,
+    135,
+    138.75,
+    142.5,
+    146.25,
+    150,
+    153.75,
+    157.5,
+    161.25,
+    165,
+    168.75,
+    172.5,
+    176.25
+  ]
+}

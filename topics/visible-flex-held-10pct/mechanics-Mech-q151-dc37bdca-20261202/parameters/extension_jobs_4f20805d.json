@@ -1,37 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 693,
+  "batch": 694,
   "jobs": [
     {
-      "name": "H080-free265-after-635-step-0005-and-1988-paired-tiles",
-      "script": "contact_H080_free265_from_the_accepted_fifth_field_with_ordered_material_work_4f20805d.py",
+      "name": "compare-H060-8192-geometry-on-all-48-phase-arguments",
+      "script": "compare_H060_8192_48_angles_in_the_material_frame_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free265_after_635_step_0005_and_1988_tiles_4f20805d.json",
+        "{task}/parameters/compare_H060_8192_48_angles_in_the_material_frame_4f20805d.json",
         "--plan-sha256",
-        "74cc9d217fb14665b4e5d4531fa2b0ded9933ed709a8aadb47bf186e9d4f624c",
+        "32dff3e20ac50fdb6b1e0fc7d8a58c22374be548ac53beca922b9e7b606ed692",
         "--cache",
         "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-return310-check-missing-36-at-the-original-material-border",
-      "script": "H080_return310_match_original_pressure_blocks_on_retained_M24_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H080_return310_match_original_pressure_blocks_on_retained_M24_4f20805d.json",
-        "--plan-sha256",
-        "a7f997a744b65ccfe6d77ee2bc56598e0157a6c4356686071b7a1283321d0b14",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}"
       ]
