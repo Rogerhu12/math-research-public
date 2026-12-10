@@ -1,0 +1,307 @@
+{
+  "schema": "q151-batch611-original-control-delivery-and-runtime-readback-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 611,
+  "scope": "Retry only the missing original H080 natural reference construction after delivering the actual saved control rows; read the original H060 numerical runtime from a complete immutable Git result. No accepted deformed field is recomputed.",
+  "baseline": {
+    "commit": "73f76f525c20b59afef76df3ecede2b950264beb",
+    "parent": "ea1ea3554fb69a20fb5cb7b021345c51e3028c63",
+    "root_tree": "f71510b6d1237d2d4c7943d8c30b46fe3289b4fa",
+    "current_head": "73f76f525c20b59afef76df3ecede2b950264beb",
+    "engineering_tree": "1c29e3e4a8f7cc399ebb4077856908a3ec95bba3",
+    "engineering_bytes": 197178842,
+    "files": 28,
+    "attempts": 1
+  },
+  "actual_609_cache": {
+    "run_id": 48478027632,
+    "job_id": 148918431187,
+    "source_commit": "86d25704f329d3d88aa454b702e68ea68c71f5f5",
+    "fixed_readback_commit": "b8609df551bff972387e0ac0bff8295873e2be35",
+    "files": [
+      {
+        "path": "results/runs/48478027632/extension-1-cache-H080-M24-36-natural/output/H080_M24_and_36_actual_natural_reference_cache.json",
+        "ref": "b8609df551bff972387e0ac0bff8295873e2be35",
+        "bytes": 8480,
+        "sha256": "15939260bc117e994d818f1d78d777f54135dd5a77a37c3aefa5d1ca1c11d25b",
+        "git_blob": "e187940b35ba53e0413f7f7d37dd3f770d83720e"
+      },
+      {
+        "path": "results/runs/48478027632/extension-1-cache-H080-M24-36-natural/output/H080_M24_natural_checkpoint_files.json",
+        "ref": "b8609df551bff972387e0ac0bff8295873e2be35",
+        "bytes": 76,
+        "sha256": "144b56a8b146dc2bb7143a5a3f8747089596f3983a5364a236ec37d48468bf5f",
+        "git_blob": "84ba8affa7aa75b7d5f646cff08febd36dd5b744"
+      },
+      {
+        "path": "results/runs/48478027632/extension-1-cache-H080-M24-36-natural/run.json",
+        "ref": "b8609df551bff972387e0ac0bff8295873e2be35",
+        "bytes": 3028,
+        "sha256": "949ad46b66ed217ee331776ee97cab38a289d427d8fab3a2ad5f7427d43296fe",
+        "git_blob": "59680ee1a20b6766ad287d3d40e6a807b92c1920"
+      },
+      {
+        "path": "results/runs/48478027632/extension-1-cache-H080-M24-36-natural/output/H080_cache_actual_frozen_model.json",
+        "ref": "b8609df551bff972387e0ac0bff8295873e2be35",
+        "bytes": 5723,
+        "sha256": "33b02ea84368605067c6a7172b8f02313d579a3f827539aa4254ad5e8d6f11b6",
+        "git_blob": "d23273b0393b518d748ed7559686da857b0c5b2f"
+      }
+    ],
+    "solver_step": "failure",
+    "archive_and_publication_steps": "success",
+    "cache_ready": false,
+    "matrices": {},
+    "natural_checkpoint_files": [],
+    "first_error": "Freshly regenerated parent A0 raw signature differs from the literal registered control rows before natural_frame is called.",
+    "fresh_A0_sha256": "b0d5608c15a6543941b25c028be52dad8421f7f89da6d316f0755b3651bb1c19",
+    "registered_A0_sha256": "a355886c6f10f16f61266d00f1fa32afdb1c0de7f14acbd8829e1ce44835e974",
+    "cleanup_error": "The previous sys.path[0] assertion masked the scope error after a legitimate helper import inserted another path.",
+    "new_H080_natural_actions_completed": 0,
+    "new_equilibria": 0
+  },
+  "literal_control_delivery": {
+    "original_plan": {
+      "path": "parameters/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.json",
+      "ref": "73f76f525c20b59afef76df3ecede2b950264beb",
+      "bytes": 5174,
+      "sha256": "0b3a02585ad7e97892840d393ed4888a0fb0fa216fbc3501a757f81964371794",
+      "git_blob": "89a6ec32ea4e6c3758866a4c20e0975212f60c5a"
+    },
+    "previous_measured_proof": {
+      "path": "notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json",
+      "ref": "db5e35735381589116a2bca531ebea0866148d3d",
+      "bytes": 10011,
+      "sha256": "d465c9531313a8e578236c00aa592244565833b4383231fe87091370bbf4102a",
+      "git_blob": "3d3f9df5506118f3eaeeafd7bedc8e77b1757d49"
+    },
+    "original_rows_receipt": {
+      "path": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/output/field/control_rows/rows.json",
+      "ref": "73f76f525c20b59afef76df3ecede2b950264beb",
+      "bytes": 2512,
+      "sha256": "6ae26cc3894fb5b207b4f209a4eda7b41aaa309a43b4f9e80f75c37c6df1f4cc",
+      "git_blob": "b25a5ffc244ac7ed41a9cf3d87224619d3a0aec6"
+    },
+    "preserved_backup": {
+      "archive_id": 16364623039,
+      "bytes": 1275955,
+      "sha256": "6a9a558c33f938cd3262ff259e7bcd04c5c1523e396cb1d72e99c71d2933aa88"
+    },
+    "original_archive": {
+      "archive_id": 15953569350,
+      "bytes": 361914,
+      "sha256": "7a0158becfb39c56d82b5b53c31f5aae574acfa6ba9c84923fa4b116ca47a26f"
+    },
+    "literal_array": {
+      "member": "field/control_rows/actual_seven_rows.npz",
+      "bytes": 230316,
+      "sha256": "91ed3d491f6ff49b8d91d92d23b89bb924a46be8f495159240fb66e98393a183",
+      "shape": [
+        7,
+        3591
+      ],
+      "raw": "5d896897dcf4889a44ba5188218737de0b398f2c240136ab2700a340b3c244dd"
+    },
+    "retained_A0_raw": "a355886c6f10f16f61266d00f1fa32afdb1c0de7f14acbd8829e1ce44835e974",
+    "A3555_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+    "checks": "The whole original ZIP, NPZ and rows.json signatures, original retained/new index arrays, their exact partition, literal first 3555 columns, and all-zero final 36 pressure columns are checked. The original rows receipt's retained H0/W identities must match the registered M24 frame.",
+    "original_M24_source": {
+      "path": "scripts/contact_H080_phase_fixed_M20_to_M24_frame_4f20805d.py",
+      "ref": "73f76f525c20b59afef76df3ecede2b950264beb",
+      "bytes": 8293,
+      "sha256": "0987f30570b7f516b69f9a789013108ad555ce1cd8c346e9ed6154c3551e3fac",
+      "git_blob": "01aedb14948e502f386221a34e54ac02ac80644e"
+    },
+    "original_natural_frame_changes": [
+      "Insert an observation after the original fresh measured rows are assembled; report actual raw signatures and numerical differences.",
+      "Assign the original literal A3555 immediately after the unchanged original fresh retained-row relative check below 2e-10."
+    ],
+    "unchanged_numerical_operations": "All 576 original natural HVP columns, 32-column chunks, both original action probes, eigendecomposition, gelsy, H/W normalization and original limits remain. Reversing the two exact source edits reproduces the original complete function.",
+    "scope_cleanup": "Save the full original sys.path before entering the frozen source scope and restore that list in finally; do not mask the original exception with a false first-element assertion.",
+    "validation": "Root whole-file identities and inverse source edits checked; 428 independently read the provider, original M24 source, original rows receipt and both plan links. Native environment was unavailable; no new Python compilation, HVP, matrix completion or runtime success is claimed.",
+    "fixed_code_commit": "bb62daac200e19ea3343fe867ed1d1eb0b9ed368",
+    "future_return310": "Only provider and constructor-request signatures change; archive and report identity remain null until an actual complete reference report exists. Original 13 accepted fields and 1172/2218 pending short-trial tiles are retained."
+  },
+  "H060_original_runtime_readback": {
+    "fixed_code_commit": "a3a598c0d6463a53703862d72daba64814c08ed5",
+    "original_complete_result": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_result.json",
+      "bytes": 239299,
+      "git_blob": "4261506bb472e7dd28c36c68c155abd88942964f",
+      "sha256": "5a91f74b8221574f3e58cab2c606c6613b4989192ce9c192809e4ff9b60837fd",
+      "commit": "7765d9c84ed64c51e1590baf4d3f9a8de9a7de96"
+    },
+    "action": "Read the complete fixed Git blob inside Actions and verify its byte count, SHA-256 and Git blob; verify the original run and summary before extracting semantic runtime and source identities.",
+    "current_registration": {
+      "commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H060_F51_move_the_545_field_in_all_4221_allowed_coordinates_4f20805d.json",
+      "bytes": 20359,
+      "sha256": "d445e1337d77caf760ef24c80b57a27b8328d23fc6730a6683353364707f666b",
+      "git_blob": "085b8d348bee9be01e8a4d2622b6c77b5c95aaec"
+    },
+    "source_comparison": "The actual 574 owner supplies the physical registration; compare the original complete freezer and manifest identities. Read all nine frozen and fourteen transitive source files from their original fixed source commit, while distinguishing registered source bytes from actual loaded-runtime observations.",
+    "current_runtime": null,
+    "current_runtime_comparison": null,
+    "unknowns": "The actual 574 H6 natural-reference receipt has no actual numerical-runtime record. The 609 H8 runtime cannot stand for it. Missing transitive actual loaded hashes remain null. Equal source registrations do not bound the old/new A or H difference.",
+    "natural_array_error_bound": null,
+    "old_control_rows_recovered": false,
+    "old_natural_matrix_recovered": false,
+    "new_material_traversals": 0,
+    "administrative_skip": "Add only this exact read-only CASE to the two existing administrative skip lists; all numerical cases retain their existing restoration."
+  },
+  "continuing_jobs": [
+    {
+      "run_id": 48481085822,
+      "job_id": 148928650081,
+      "case": "H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse",
+      "observed_utc": "2026-12-10T06:06:41Z",
+      "step": 7,
+      "status": "in_progress"
+    },
+    {
+      "run_id": 48473397361,
+      "job_id": 148903013558,
+      "case": "original H020 continuation",
+      "observed_utc": "2026-12-10T06:06:41Z",
+      "step": 7,
+      "status": "in_progress"
+    },
+    {
+      "run_id": 48466584917,
+      "job_id": 148880140903,
+      "case": "H080 soft free265",
+      "observed_utc": "2026-12-10T06:06:41Z",
+      "step": 7,
+      "status": "in_progress"
+    },
+    {
+      "run_id": 48466584917,
+      "job_id": 148880140915,
+      "case": "H080 soft free275",
+      "observed_utc": "2026-12-10T06:06:41Z",
+      "step": 7,
+      "status": "in_progress"
+    }
+  ],
+  "rules_receipt": {
+    "path": "results/runs/48435283307/extension-10-rules-refresh/output/rules.json",
+    "ref": "614a3d7eb41b2b680286cfde2bc7c7f273f6aea1",
+    "bytes": 1548,
+    "sha256": "c841182e7491b6381a774c26b43f900f11c9b14c5322667c26005cf560d4168e",
+    "git_blob": "7fe5cdd3c63448dc6b87f5ce0b0b6229f2f5efdc",
+    "run_id": 48435283307,
+    "attempt": 10,
+    "job_id": 148935464064,
+    "public_pull_utc": "2026-12-10T05:55:28.609199+00:00",
+    "private_pull_utc": "2026-12-10T05:57:42.741400+00:00",
+    "three_READMEs_unchanged": true,
+    "next_request_utc": "2026-12-10T06:35:28Z",
+    "next_real_pull_deadline_utc": "2026-12-10T06:55:28Z"
+  },
+  "publication": "Native exec unavailable; whole small UTF-8 files through the existing README17 fallback. No workflow, topic README, QUEUE or research session is changed.",
+  "scientific_acceptance_changed": false,
+  "accepted_report_values_changed": false,
+  "new_accepted_equilibria": 0,
+  "new_jobs": [
+    {
+      "name": "cache-H080-M24-36-natural",
+      "script": "assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+        "--plan-sha256",
+        "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
+      "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+        "--plan-sha256",
+        "4db803dee7b3dddfb45509852df10aa478adcc51d1240171005e34803287915b",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "ref": "bb62daac200e19ea3343fe867ed1d1eb0b9ed368",
+      "bytes": 31458,
+      "sha256": "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183",
+      "git_blob": "ea0c5453d2432295c01d92873261cb7c2d40abbd"
+    },
+    {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "ref": "bb62daac200e19ea3343fe867ed1d1eb0b9ed368",
+      "bytes": 5673,
+      "sha256": "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd",
+      "git_blob": "19dde55ddeb03ca99a0917e75c99c6bc5ff786a1"
+    },
+    {
+      "path": "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d_job.json",
+      "ref": "bb62daac200e19ea3343fe867ed1d1eb0b9ed368",
+      "bytes": 435,
+      "sha256": "9680ad42cf403e79e3d298f8513ece0f53a0f82e197a0209f53b2de8d6f4cf86",
+      "git_blob": "5c55c4c054e2f37848f63d31282f208dad2e55a8"
+    },
+    {
+      "path": "parameters/contact_H080_return310_continue_in_the_original_3599_frame_from_preserved_blocks_4f20805d_template.json",
+      "ref": "bb62daac200e19ea3343fe867ed1d1eb0b9ed368",
+      "bytes": 1863,
+      "sha256": "b8b17c066bdeed553b909887c4eb70ee8937212b911a516c149f47210ad5cb81",
+      "git_blob": "053979b57abf7f19e1d538680405da52e289fe86"
+    },
+    {
+      "path": "scripts/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "ref": "a3a598c0d6463a53703862d72daba64814c08ed5",
+      "bytes": 16291,
+      "sha256": "b6cfbe762f8eda16db0efd61f312387b7a91835f84228b9f633bbd6a5fa4ac39",
+      "git_blob": "d77c2ec4a1236293370acbc3bb281d614238087a"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+      "ref": "a3a598c0d6463a53703862d72daba64814c08ed5",
+      "bytes": 4549,
+      "sha256": "4db803dee7b3dddfb45509852df10aa478adcc51d1240171005e34803287915b",
+      "git_blob": "69e9d2f68f4805a4c88156b3c7009ca3cb002f0a"
+    },
+    {
+      "path": "parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d_job.json",
+      "ref": "a3a598c0d6463a53703862d72daba64814c08ed5",
+      "bytes": 440,
+      "sha256": "1dc55c928615bfa0c012190401714d9fed006d7a2a74f53008958126220f9d15",
+      "git_blob": "21e57edb4ad6cb9db795eef7d17d1e5fc8c83164"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "ref": null,
+      "bytes": 9965,
+      "sha256": "20c1942bf05af490a68441637dcb3b28399c578b5e94f4393ddb7a74bbc211a8",
+      "git_blob": "c09f880e9ea808c57231f82ba3c8950bb1907419"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "ref": null,
+      "bytes": 99989,
+      "sha256": "d4fa249138171f04593cbbfe78b33ed02d74dc1af4237f9fa73c866d15ac5799",
+      "git_blob": "656242da803958434b7a4482758872f72d1aa849"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1068,
+      "sha256": "fa9334352a4a7be7ce92b496135acbc7146c49b8f549fcfe713cd74e3d067d7e",
+      "git_blob": "7a7f44df40d91711878e0fada94795f4f1620dde"
+    }
+  ]
+}

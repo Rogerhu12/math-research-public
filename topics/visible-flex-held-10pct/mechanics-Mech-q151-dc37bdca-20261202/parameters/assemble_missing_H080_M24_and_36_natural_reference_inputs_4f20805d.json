@@ -2,7 +2,7 @@
   "schema": "q151-H080-original-natural-reference-input-cache-v1",
   "entry": [
     "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
-    "1f099fd64fc71b983f3f6a73c3aabb5b06ee330652d1caec657e8f4b3926f9e6"
+    "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
   ],
   "implementations": {
     "M20_ACCESS": [
@@ -60,6 +60,14 @@
     "RATE": [
       "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
       "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+    ],
+    "CONTROL_ACCESS": [
+      "scripts/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.py",
+      "1c4b8ac8b6af9eebadd0e8a3315765961158b0bbfbdfe75ba8a2743b0a0a7973"
+    ],
+    "CONTROL_REQUEST": [
+      "parameters/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.json",
+      "0b3a02585ad7e97892840d393ed4888a0fb0fa216fbc3501a757f81964371794"
     ]
   },
   "row_block": 64,

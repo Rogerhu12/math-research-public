@@ -324,3 +324,16 @@ free50保留ordinary ΔΠ，657保留原uniform paired scalar顺序，当前598�
 609已原生推送86d25704…并完整远端核10件。磁盘不足中断自身rebase后，经orig-head和10件旧/新payload逐核恢复；仅将原稀疏工作树索引由31093112压为1441872 B，05:14:17.453420 UTC真实pull/rebase、05:14:24.952698 push成功，两README同。R59 run48435283307/attempt9/job148918102797实际两仓pull05:14:42.764760/05:14:47.054507，三README仍同，1548 B/fa143257…全回核。随后终端离线，按根第17条只保存完整小UTF8。[610来源与未绑边界](notes/batch610_original_saved_material_continuations_and_unbound_inputs_4f20805d.json)。
 
 609实际读回固定c404bfd99981c43871fe598228081b158fb12c14：actual33306 B/3234423e…、restore1331 B/6c7cfcfe…、材料页1237 B/d17e82fc…、run2371 B/12290ba5…均核。当前物理TOTAL仍702724df…，新坐标x=abe4f143…不与旧坐标raw混比；r=.07721800997229379，原尺度supported=false，未称驻定。原stage的10块实核是继续原积分的来源，不能关闭余力/原尺度/空间门。
+
+
+## Batch 611 — 原控制行交付与旧 H6 实际环境纯读
+
+基线610已主线 `73f76f525c20b59afef76df3ecede2b950264beb`。原七工况/两邻点的接受值与REPORT不变。[完整来源与三签](notes/batch611_original_control_rows_and_old_runtime_readback_4f20805d.json)。
+
+609 run48478027632/cache job148918431187 已实际失败：固定b8609df5…的8480 B/15939260…记录cache_ready=false、matrices={}；76 B/144b56a8…索引无checkpoint。原几何/相位/M20交付成功后，fresh parent A0 raw b0d5608c…与存档a355886c…不同，尚未调用自然frame/HVP；finally的sys.path首项断言掩盖初始错误。意图标记new_natural_reference_actions=true不是完成计数。
+
+611 provider31458 B/c108b4ea…交付606保全的原ZIP、230316 B/91ed3d49…NPZ及2512 B/6ae26cc3…行回执，逐件核三签与原索引。原M24 natural_frame只加实差观察并在原2e−10 retained检查后使用literal A3555；全部576 HVP、两probe、gelsy和H/W保持。finally恢复进入前完整sys.path。plan5673 B/f4b25eac…、job435 B/9680ad42…和未绑3599模板1863 B/b8b17c06…均全签读，428独审。没有新的编译/矩阵成功声明，native仍unavailable。
+
+同批H6 runtime reader16291 B/b6cfbe76…整读固定7765d9c8…的239299 B原ritz_result，核原run/summary，再输出实际runtime及9+14冻结源身份；当前侧绑定574 actual owner的20359 B/d445e133…生产参数。当前H6实际runtime及两侧误差界无证仍null，未以609 H8环境替代。两个行政恢复入口仅增加本CASE，99989 B的较大入口仍小于100000 B。纯读不求平衡、不遍历材料。
+
+610 H6 job148928650081、607 H2 job148903013558、604两邻点148880140903/148880140915在06:06 UTC均Step7；继续原材料游标。R60双仓真实pull为05:55:28.609199/05:57:42.741400，三README同；完整1548 B/c841182e…回执根已核。R61预定06:35:28请求、06:55:28前真pull。611请求只含天然cache重试和旧H6纯读；新接受平衡场0。

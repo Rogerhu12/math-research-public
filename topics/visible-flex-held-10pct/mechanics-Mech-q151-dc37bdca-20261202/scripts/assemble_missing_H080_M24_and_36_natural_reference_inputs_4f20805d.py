@@ -2,7 +2,7 @@
 
 The M20 and twelve-phase matrices are read literally from preserved inputs.
 Only the unavailable M24 and 36-window natural operators are assembled using
-their unchanged original routines. A newly computed cache is labelled usable
+their original numerical operations and literal measured control rows. A cache is labelled usable
 only if its actual matrix payload hashes equal the old signed frame hashes.
 This is an input-identity check, not a convergence or stationarity conclusion.
 """
@@ -47,6 +47,9 @@ PRESSURE=["scripts/contact_H080_sync_return310_M24_pressure36_4f20805d.py","2010
 PRESSURE_PLAN=["parameters/contact_H080_sync_return310_M24_pressure36_4f20805d.json","34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988"]
 TRANSPORT=["scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py","593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"]
 RATE=["scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py","3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"]
+
+CONTROL_ACCESS=["scripts/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.py","1c4b8ac8b6af9eebadd0e8a3315765961158b0bbfbdfe75ba8a2743b0a0a7973"]
+CONTROL_REQUEST=["parameters/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.json","0b3a02585ad7e97892840d393ed4888a0fb0fa216fbc3501a757f81964371794"]
 
 def check(ok,message):
     if not ok:raise ValueError(message)
@@ -103,7 +106,8 @@ def settings(ref):
     p=signed(ref)
     expected={name:globals()[name] for name in (
         'M20_ACCESS','M20_REQUEST','NATIVE','PHASE','PHASE_ACCESS','PHASE_REQUEST',
-        'GEOMETRY_ACCESS','GEOMETRY_REQUEST','M24','BASIS','PRESSURE','PRESSURE_PLAN','TRANSPORT','RATE')}
+        'GEOMETRY_ACCESS','GEOMETRY_REQUEST','M24','BASIS','PRESSURE','PRESSURE_PLAN','TRANSPORT','RATE',
+        'CONTROL_ACCESS','CONTROL_REQUEST')}
     check(p['schema']==SCHEMA and p['entry']==entry() and p['implementations']==expected and
           p['row_block']==64 and p['resource_minutes']==40 and
           set(p['source_tables'])=={'M24_frame','M24_manifest','M24_comparison','pressure_summary','pressure_reference'},
@@ -199,6 +203,7 @@ def frozen_bulk(a,docs,root,guard):
     with TemporaryDirectory(prefix='q151-H080-natural-reference-') as td:
         model=root['model'];prior=[Path(k).stem for k in model if Path(k).stem in sys.modules]
         frozen,_=freeze(Path(td),mf);frozen_path=str(frozen)
+        original_path=list(sys.path)
         sys.path.insert(0,frozen_path)
         try:
             from contact_cycle_4f20805d import Contact,Experiment,FreeShell
@@ -222,8 +227,92 @@ def frozen_bulk(a,docs,root,guard):
                 geometry,data,signed(PRESSURE_PLAN)['material_capture'],capture,guard)
             yield bulk,kept,added,old,geometry
         finally:
-            check(sys.path[0]==frozen_path,'Frozen model import path changed unexpectedly')
-            sys.path.pop(0)
+            sys.path[:]=original_path
+
+def literal_M24_controls(a,docs,kept,added):
+    request=signed(CONTROL_REQUEST)
+    matches=[row for row in request['bindings'] if row['original']['archive_id']==15953569350]
+    check(len(matches)==1,'Missing original measured control archive')
+    original=matches[0]['original'];access=module(CONTROL_ACCESS)
+    check(original==access.ORIGINALS[15953569350],'Different original measured control source')
+    folder=a.grid_dir/'literal_M24_controls';folder.mkdir(parents=True,exist_ok=True)
+    archive=folder/(str(original['archive_id'])+'.zip')
+    delivery=access.materialize(CONTROL_REQUEST,original,archive,folder/'backup')
+    check(archive.stat().st_size==original['archive_bytes'] and
+          digest(archive)==original['archive_sha256'],'Different measured control ZIP')
+    member=dict(member='field/control_rows/actual_seven_rows.npz',bytes=230316,
+        sha256='91ed3d491f6ff49b8d91d92d23b89bb924a46be8f495159240fb66e98393a183')
+    receipt_member=dict(member='field/control_rows/rows.json',bytes=2512,
+        sha256='6ae26cc3894fb5b207b4f209a4eda7b41aaa309a43b4f9e80f75c37c6df1f4cc')
+    with ZipFile(archive) as bank:
+        check(len(bank.namelist())==len(set(bank.namelist())),'Duplicate original control member')
+        body=read_member(bank,member)
+        receipt=json.loads(read_member(bank,receipt_member,100000))
+    with np.load(BytesIO(body),allow_pickle=False) as data:
+        rows=data['rows'].copy()
+        retained=data['retained_indices'].copy()
+        new=data['new_indices'].copy()
+    check(rows.dtype==np.dtype('float64') and rows.shape==(7,3591) and np.isfinite(rows).all() and
+          retained.dtype==new.dtype==np.dtype('int64') and retained.shape==(2979,) and new.shape==(576,),
+          'Different literal measured controls or indices')
+    owner=docs['M24_frame']['owner']
+    check(raw(rows)==receipt['current_full_A_sha256']=='5d896897dcf4889a44ba5188218737de0b398f2c240136ab2700a340b3c244dd'
+          and receipt['archive_bytes']==member['bytes'] and receipt['archive_sha256']==member['sha256'],
+          'Different original seven control rows')
+    check(raw(retained)==owner['kept_sha256']=='d7074dd9ae969776a7d885371555dd7bf977bb3e3cbafd5a72ed418b11e910a3' and
+          raw(new)==owner['new_indices']=='a98c9ea996020f087e34b43c450e8107d8a4ce3774fb5b6780669b037653cfea' and
+          np.array_equal(kept,retained) and np.array_equal(added,new) and
+          np.array_equal(np.sort(np.r_[retained,new]),np.arange(3555)) and not np.any(rows[:,3555:]),
+          'Different original physical column inclusion')
+    A0=np.ascontiguousarray(rows[:,retained])
+    A3555=np.ascontiguousarray(rows[:,:3555])
+    check(raw(A0)==owner['parent_A']==receipt['retained_input_payload_sha256'] and
+          raw(A3555)==docs['M24_frame']['A']==receipt['current']['parent_A_raw']==receipt['current']['current_A_raw'] and
+          np.array_equal(A3555[:,kept],A0) and
+          receipt['current']['retained_H0']==docs['M24_frame']['H0'] and
+          receipt['current']['retained_W']==docs['M24_frame']['W'],
+          'Different registered parent or M24 control submatrix')
+    destination=a.out/'H080_cache_literal_M24_controls.json'
+    save(destination,dict(schema=SCHEMA,source=original,delivery=delivery,
+        original_matrix_member=member,original_rows_receipt=receipt_member,
+        rows_raw=raw(rows),retained_raw=raw(retained),added_raw=raw(new),
+        A0_raw=raw(A0),A3555_raw=raw(A3555),pressure_nonzero_count=int(np.count_nonzero(rows[:,3555:])),
+        new_material_integrations=0,new_equilibrium_solves=0))
+    return A0,A3555,file_ref(destination,a.out)
+
+def original_frame_with_literal_controls(A3555,out):
+    original=module(M24).natural_frame
+    source=inspect.getsource(original)
+    observed='    measured=np.vstack((top,bottom[-1]));norm=np.linalg.norm(A0,axis=1)\n'
+    assigned='    A=measured.copy();A[:,kept]=A0\n'
+    check(source.count(observed)==1 and source.count(assigned)==1,
+          'Different original M24 control read boundary')
+    observed_new=observed+'    record_control_replay(measured,registered_A3555,kept,added,owner)\n'
+    assigned_new='    A=registered_A3555.copy()\n'
+    changed=source.replace(observed,observed_new).replace(assigned,assigned_new)
+    check(changed.replace(observed_new,observed).replace(assigned_new,assigned)==source,
+          'Changed original M24 natural numerical operations')
+    def record_control_replay(fresh,literal,kept,added,owner):
+        check(fresh.shape==literal.shape==(7,3555) and np.isfinite(fresh).all(),
+              'Different measured control dimensions')
+        norm=np.linalg.norm(literal,axis=1)
+        parent=np.ascontiguousarray(literal[:,kept])
+        original_relative=np.linalg.norm(fresh[:,kept]-parent,axis=1)/np.linalg.norm(parent,axis=1)
+        groups={}
+        for name,indices in (('all',np.arange(3555)),('retained',kept),('added',added)):
+            left,right=fresh[:,indices],literal[:,indices]
+            difference=left-right
+            groups[name]=dict(fresh_raw=raw(left),literal_raw=raw(right),
+                maximum_absolute_by_row=np.max(np.abs(difference),axis=1).tolist(),
+                difference_norm_by_row=np.linalg.norm(difference,axis=1).tolist(),
+                relative_to_full_literal_row_norm=(np.linalg.norm(difference,axis=1)/norm).tolist())
+        save(out/'H080_cache_fresh_and_literal_M24_controls.json',dict(schema=SCHEMA,
+            source=M24,owner=owner,fresh_raw=raw(fresh),literal_raw=raw(literal),groups=groups,
+            original_retained_relative_check=2e-10,original_retained_relative_by_row=original_relative.tolist(),
+            new_tolerance_added=False,new_material_integrations=0,new_equilibrium_solves=0))
+    scope=dict(original.__globals__,registered_A3555=A3555,record_control_replay=record_control_replay)
+    exec(compile(changed,str(HERE)+'::literal_original_M24_controls','exec'),scope)
+    return scope['natural_frame']
 
 def archive_to(binding,folder):
     folder.mkdir(parents=True,exist_ok=True)
@@ -326,15 +415,14 @@ def run(a):
             if time.monotonic()>=deadline:
                 raise TimeoutError('Completed original natural-reference chunks remain saved')
         with frozen_bulk(a,docs,ancestor['root'],guard) as (bulk,kept,added,old,geometry):
-            from q151_ritz import D
-            upper,lower=(old.frame(((old.grid.d<=.1*D)&(old.grid.side==sg))[:,None]) for sg in (1,-1))
-            measured=np.vstack((upper,lower[-1]))
-            A0=np.column_stack((ancestor['A0'],measured[:,-12:]))
+            A0,A3555,controls=literal_M24_controls(a,docs,kept,added)
+            r['literal_control_rows']=controls
             r['retained_A_actual']=raw(A0);r['retained_A_expected']=docs['M24_frame']['owner']['parent_A']
             r['stage']='assemble missing original M24 natural columns';save(a.out/OUTPUT,r)
             check(A0.shape==(7,2979) and r['retained_A_actual']==r['retained_A_expected'],
                   'Natural parent rows differ from the signed retained A')
-            A,W,m24=module(M24).natural_frame(old,bulk,ancestor['H'],A0,ancestor['W'],
+            frame=original_frame_with_literal_controls(A3555,a.out)
+            A,W,m24=frame(old,bulk,ancestor['H'],A0,ancestor['W'],
                 kept,added,docs['M24_frame']['owner'],a.out/'natural_frame',guard)
             H=bulk._reference
             r['M24_actual']={key:raw(v) for key,v in (('A',A),('W',W),('H0',H))}
@@ -375,7 +463,8 @@ def run(a):
         r['natural_checkpoint_index']=checkpoint_index(a.out)
         r['auxiliary_receipts']=[file_ref(a.out/name,a.out) for name in (
             'H080_cache_original_phase_delivery.json','H080_cache_M20_actual_delivery.json',
-            'H080_cache_original_geometry_delivery.json','H080_cache_actual_frozen_model.json')
+            'H080_cache_original_geometry_delivery.json','H080_cache_actual_frozen_model.json',
+            'H080_cache_literal_M24_controls.json','H080_cache_fresh_and_literal_M24_controls.json')
             if (a.out/name).is_file()]
         save(a.out/OUTPUT,r)
 

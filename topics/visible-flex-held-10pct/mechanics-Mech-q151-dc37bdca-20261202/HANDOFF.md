@@ -2,9 +2,9 @@
 
 ## 当前基线与入口
 
-Q0–5工程补算，原七工况和两邻点未全通过，不能结题。609已主线 `86d25704f329d3d88aa454b702e68ea68c71f5f5`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。旧细节沿原notes。
+Q0–5工程补算，原七工况和两邻点未全通过，不能结题。610已主线 `73f76f525c20b59afef76df3ecede2b950264beb`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。旧细节沿原notes。
 
-609 run **48478027632**：天然cache job **148918431187** 的实际结果待回读；H6 pure **148918431289** 已全步骤success，根侧整读33306 B/3234423e…，原二进制 **10/4436** 实核，**0新接受场**。607 H2 job148903013558沿原13步/952块继续；其他原H4/free50/657/邻点接续保留。610请求一个H6后继：实际restore.continued原样绑定，继续10/4436；其余H8模板未绑，不派重复物理。
+609 H6 pure已核原 **10/4436** 二进制，**0新接受场**；610 run **48481085822** / job **148928650081** 正沿此游标续算。609天然cache job **148918431187** 在自然矩阵入口前发现fresh A0 raw不等原档，cache_ready=false、矩阵及checkpoint为空；611改为交付已保全原控制行后重试，并纯读旧H6实际runtime。607 H2、601两H4、598 free50/657及604邻点均保留原接续。
 
 ## 原验收与已接受范围
 
@@ -42,19 +42,19 @@ H4固定/自由75°、H8软/自由270°的原源/面/空间已通过，不重开
 
 **free50/657。** 598 run **48449894208**，jobs **148823174038/148823173966** 保留原在运行接续，不另派重复物理。free50沿原K32/i58。657旧STOP为大NPZ容器输出限制，发生在新场之前；修复从原geometry ZIP读大成员。旧48步、16/32同点材料源直接复用，天然H0=null；proposal/割线只选方向，原成对功/Armijo不变。只补654→657共同中面，已过源/外内不重开。
 
-**返310°。** 原13步/1172块保留。606新档 **16364623039 / 1275955 B / 6a9a558c…**、4145 B/40e914d1…回执已核，三原ZIP保全七控制行/12自然列/最后3列。最后3列common_native_metric=false，须保留原G5/2048 Gram/source_map，不混用12列自然分支。原缺失M24档未取回；607停于输入别名（cache_ready=false、matrices={}、checkpoint files=[]），609只把导入移回原context。只补缺M24/36天然cache、复用M20/相位矩阵；完整cache前不派3599物理。606实物A0[7,2979]/A3555与原a355886c…/08a56a0b…相同，保留/新索引逐点同、末36列全零。[控制行实核](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)、[606三原档](notes/batch606_original_return310_twelve_and_three_direction_inputs_4f20805d.json)、[607输入](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
+**返310°。** 原13步/1172块保留。606新档 **16364623039 / 1275955 B / 6a9a558c…**、4145 B/40e914d1…回执已核；七控制行/12自然列/最后3列的三原ZIP已保全。末3列common_native_metric=false，保留原G5/2048 Gram/source_map。609已恢复原几何和矩阵输入，但新算A0 raw b0d5608c…不等原a355886c…，在自然HVP前失败；退出sys.path首项断言又遮盖初始异常。611从实际NPZ 230316 B/91ed3d49…读取原A0/A3555，保留原fresh kept相对差2e−10检查、576列HVP、两probe及H/W算法；只换原A赋值并记录实差，finally还原完整路径表。全部矩阵完成及原签名核前不派3599物理。代码静态独审通过，终端不可用，未声称已编译或算成。[611实据](notes/batch611_original_control_rows_and_old_runtime_readback_4f20805d.json)、[控制行实核](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)。
 
 ## 下一步与实际回读
 
-1. 取609天然cache实档及610 H6实际运行；后者只沿已核10/4436接续。H2继续607，完整天然cache核后才接返310°。
+1. 核611天然cache及旧H6实际runtime纯读；后者整读固定239299 B原结果，输出小语义记录，不返回大正文，不算材料。574当前runtime无实录仍null；同freezer不能推出旧A/H误差界。610 H6只沿已核10/4436接续，完整天然cache后才接返310°。
 2. 回读610 H6、两H4、598 free50/657、604两邻点。区分求解与最后发布失败；以完整原pure更新实场/接受步/未完材料，之后只补各点缺少的原源/面/空间核对。输入恢复、保存预算与缓存命中不闭物理门。
 3. 428查H4/接H6，447查598两H8并梳理H6原尺度输入，root管实际绑定/邻点/主线，cloud_recovery管规则/全局表。未绑源码不记作运行。
 
 ## 规则、断线与保存
 
-**R59已实核。** run **48435283307 / attempt9 / job148918102797** 全成功；公开/私有实际pull **05:14:42.764760 / 05:14:47.054507 UTC**。固定读 `b5a60b5a89787b97a507aa2841cad5a16695c2d4` 的 [rules.json](results/runs/48435283307/extension-9-rules-refresh/output/rules.json)：**1548 B / SHA256 fa143257ea64e848db6b8f8f0a718c2d10ab39cc0635b3fd2e7766d1298dc0b9**，blob4788fd48bde1b541bde4ad45106c407b249d09af。三README与R58同（public b9484a…、topic971848…、private f91824…）；来源ca7859ca…、实际状态和空diff均核，未重读未变全文。
+**R60已实核。** run **48435283307 / attempt10 / job148935464064** 全成功；公开/私有真实pull **05:55:28.609199 / 05:57:42.741400 UTC**。固定 `614a3d7eb41b2b680286cfde2bc7c7f273f6aea1` 的 [rules.json](results/runs/48435283307/extension-10-rules-refresh/output/rules.json)：**1548 B / c841182e7491b6381a774c26b43f900f11c9b14c5322667c26005cf560d4168e**，blob7fe5cdd3c63448dc6b87f5ce0b0b6229f2f5efdc。来源ca7859ca…、真实状态及空diff均整核；三README不变（public b9484a…、topic971848…、private f91824…）。
 
-**R60待请求。** 约 **05:54:42 UTC** 单job重跑 **148918102797**；真实双仓pull截止 **06:14:42**。预计extension-10回执；须核实际新job、两仓时间、三README、完整小文件三签。有差只读差异；限流统一退避，不换认证绕过。
+**R61待请求。** 约 **06:35:28 UTC** 单job重跑 **148935464064**，双仓真pull截止 **06:55:28**；预期extension-11，核实际新job、两仓时间、三README与完整小文件三签。有差只读差异；限流统一退避，不换认证绕过。
 
 609十件已正常native git发布并远端逐件核；磁盘满后的失败rebase经核orig-head/abort恢复。sparse-index从31093112缩至1441872 B，随后 **05:14:17.453420 UTC** 真正pull/rebase（两README同），**05:14:24.952698** push成功。终端其后离线；旧私有浅克隆失败和自动审批拒绝不记作成功、不扩大传输。R59双仓实证有效，AST/compile不证明天然矩阵已经重建。
 

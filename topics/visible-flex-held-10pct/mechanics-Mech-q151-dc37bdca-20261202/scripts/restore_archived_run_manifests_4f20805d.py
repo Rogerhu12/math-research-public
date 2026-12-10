@@ -1154,7 +1154,8 @@ if __name__ == "__main__":
             "inspect-historical-note-and-run-body-capacity",
             "read-actual-H060-second-cancellation-context",
             "read-actual-H060-observed-worker-cancellation-context",
-            "read-H080-sync657-actual-592-failure-context"):
+            "read-H080-sync657-actual-592-failure-context",
+            "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:
         with record_failure("archived_run_manifests"):

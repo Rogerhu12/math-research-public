@@ -248,3 +248,14 @@ H6的contact_H060_F51_continue_original_atomic_material_stages_with_spline_value
 free50的contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py沿原radius factory所安装的实际累加器，继续ordinary potential difference；不改为paired公式。657的contact_H080_sync657_continue_original_uniform_work_with_spline_value_reuse_4f20805d.py只围住原uniform epoch，rectangle仍调用原路。它们的pure和空参数保留真实归档字段待填；598原作业的实际读回完成后，才把新cursor和原prefix传入后继。
 
 返310°direct3599入口使用606保存的真实控制行和+12/+3原块；最后3列common_native_metric=false，仍取原G5/2048 Gram，不能按自然列处理。模板只改为609天然provider 1f099fd6…和constructor_request da713419…；archive/report_*仍为null。完整W/H实档通过原来源校验后才可填它们，继续原13步、1172/2218处的原试点。通用模板和后继pure的未来执行/ZIP仍空；独立物理计划只继承已核的前代。610 master仅含这个H6作业，没有预填新接受步或力学结果。[完整文件签、原接口与作用范围](notes/batch610_original_saved_material_continuations_and_unbound_inputs_4f20805d.json)。
+
+
+## Batch 611：读取 literal 控制行后继续原参考算法
+
+入口仍是 `parameters/extension_jobs_4f20805d.json`，batch611恰两项；原参数与来源全列于 [611记录](notes/batch611_original_control_rows_and_old_runtime_readback_4f20805d.json)。
+
+`assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py`（31458 B/c108b4ea…）绑定5673 B/f4b25eac…计划。通过原materializer1c4b8ac8…/0b3a0258…从实际606档取原15953569350 ZIP，只使用已核的七控制行；NPZ、rows.json、retained/new索引、A0/A3555与末36零列均须与原实物一致。原natural_frame的fresh retained-row差<2e−10及576列/32块/两probe不变；原A赋值改接literal A3555，新增观察JSON记录实际数值差。进入冻结context前保存完整sys.path，finally原样还原，不盖住scope内异常。原H/W签名未完成时不绑定3599参数；当前archive/report仍null。
+
+`read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py`（16291 B/b6cfbe76…）绑定4549 B/4db803de…计划、440 B/1dc55c92…job。它在Actions内部读取固定7765d9c8…的完整239299 B原result及原run/summary，核bytes/SHA256/Gitblob后只输出小语义JSON。574对照参数由actual owner实际指向的44edd46e…/20359 B/d445e133…给出；当前runtime无记录则null，不以requirements配置冒充运行值。原9文件与14辅助源的固定源码身份和实际加载hash分别记录，未记录项保留null；不构造新参考、不积分材料。其精确CASE仅加入两个现有行政跳过列表，其余工况恢复逻辑逐字不变。
+
+本地native不可用，本批仅完成完整文本/签名、可逆改动与独立静态复核；Python执行及天然矩阵结果须以本批实际Actions回执为准。R60完整规则回执为extension-10/rules.json，1548 B/c841182e…，真实公开/私有pull 05:55:28.609199/05:57:42.741400 UTC，三README不变。
