@@ -1,0 +1,77 @@
+{
+  "parent": "bb0c5898442aeef0aae45ab90f28f3b221dff397",
+  "manifests": [
+    {
+      "path": "data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/forward_0055_ef134f2a18_uniform/field_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_43275872327/block_0055_0110/forward_0055_ef134f2a18_uniform/field_p2/manifest.json",
+      "original": "cf90959c3729ab9e4511ae058cc664085ab508fb",
+      "sha256": "7620f5f829af0eb5eca943989f5594f4efca0f56fb5d3b2662eaa49c0ea32789"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/forward_0055_ef134f2a18_uniform/density_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_43275872327/block_0055_0110/forward_0055_ef134f2a18_uniform/density_p2/manifest.json",
+      "original": "b0f0c20d4da4b57532c31d56a7dcf9635b87f5a9",
+      "sha256": "eae85a4151e5c0faff8e4008315f955cd0f44b01079ad7f66ad06cea48b276d6"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_uniform_parameter_density_forward_h1e9_resume1849/forward_0032_ef134f2a18_uniform/field_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_parameter_43290967141/block_0032_0037/forward_0032_ef134f2a18_uniform/field_p2/manifest.json",
+      "original": "1b98ab10f8acecebde9941298c8c73b834787caa",
+      "sha256": "ac834d670bc12e5581efb1f34d2d431ea8d58b7ed3324ad662be9b6b00a2a184"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_uniform_parameter_density_forward_h1e9_resume1849/forward_0032_ef134f2a18_uniform/density_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_parameter_43290967141/block_0032_0037/forward_0032_ef134f2a18_uniform/density_p2/manifest.json",
+      "original": "6ee421a6ce7145f5dd0a6d574780f1e5fd425011",
+      "sha256": "7c607536c00fb9a3506d19b2f7b4ca38463c8c9f008a04d71904c030d883f582"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/forward_0055_ef134f2a18_center/density_p1/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_43275872327/block_0055_0110/forward_0055_ef134f2a18_center/density_p1/manifest.json",
+      "original": "92d4624ef70c3b0e8e0566ed2a6260fcf63b2cd0",
+      "sha256": "1b0afddb7c1651f3aa4b3a472e5cde8a8d384bdb4cdc01eea27cc116bd44f03a"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/forward_0055_ef134f2a18_center/field_p1/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_43275872327/block_0055_0110/forward_0055_ef134f2a18_center/field_p1/manifest.json",
+      "original": "7b44054e49622edd068e49879893763b0317b661",
+      "sha256": "553957ee160dffcfe53c04ad6a3995fe74fb1fea54d08783080280eacc33325b"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/forward_0055_ef134f2a18_center/field_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_43275872327/block_0055_0110/forward_0055_ef134f2a18_center/field_p2/manifest.json",
+      "original": "cd2ded95b521a7a45c4496489f06074540ffa836",
+      "sha256": "e2277df85a7cb149535cc9ce75958c321e79b2f1e8c05b45bd22e898db0d9ef3"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_parameter_density_forward_resume1849/forward_0032_ef134f2a18_center/density_p1/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_parameter_43290967141/block_0032_0037/forward_0032_ef134f2a18_center/density_p1/manifest.json",
+      "original": "3bab08a5318b95da2f1856c68686b1fcf67fbd69",
+      "sha256": "42331799d53b7cce308c83979f66aa8356cb9d1f8bf26a556e8eabbe3aec0475"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_parameter_density_forward_resume1849/forward_0032_ef134f2a18_center/field_p1/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_parameter_43290967141/block_0032_0037/forward_0032_ef134f2a18_center/field_p1/manifest.json",
+      "original": "7f2378314329bacb36469ead7995d827f47bbc6b",
+      "sha256": "40b30ab3a461e1c65911b3806f9884a19afc5391043fe3af12e1cc48e821c00e"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_parameter_density_forward_resume1849/forward_0032_ef134f2a18_center/field_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_parameter_43290967141/block_0032_0037/forward_0032_ef134f2a18_center/field_p2/manifest.json",
+      "original": "ca8cc20d00ca9b8520d84d204ccb3903fac22d1a",
+      "sha256": "1a8e4d26008c4c937be6530a967dab8d00aca1b0dd5fe4f5657f6dee272cf170"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_ci_forward_blocks/local_actual55/block_0055_0056/forward_0055_ef134f2a18_center/density_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_43275872327/block_0055_0110/forward_0055_ef134f2a18_center/density_p2/manifest.json",
+      "original": "7fff237f734f462902c3beefa0f491585d78a138",
+      "sha256": "381efd4a4d3132484e4b3e3a48f0a471af80e2b2939b8fc3e468ccbe27a304c2"
+    },
+    {
+      "path": "data/phase_ring_continuation/step5_parameter_density_forward_resume1849/forward_0032_ef134f2a18_center/density_p2/manifest.json",
+      "target": "data/phase_ring_continuation/step5_ci_forward_blocks/ci_parameter_43290967141/block_0032_0037/forward_0032_ef134f2a18_center/density_p2/manifest.json",
+      "original": "ccc42339df5589c937d5d0a67cac4e8a210055d5",
+      "sha256": "5103273a9ead599b393160725431b19dce795b61b05de2fdcba3cef761904dad"
+    }
+  ]
+}
