@@ -577,3 +577,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [无镜双覆盖](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 极心须有两个距离极小点和两个极大点以同一法向满足相反号。
 
 - A [双径向函数](results/R940-an-interior-meridian-rate-and-shear-can-be-fitted-without-changing-either-seam-or-the-class-of-polar-metrics.md) 自由盘内钟和剪切，与物形同解。
+
+- A [极值斜率](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 在所给连续分支上旧联解须 q>.2486，实得.13855，改整个真肩。
