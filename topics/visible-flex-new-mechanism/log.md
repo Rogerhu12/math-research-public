@@ -639,3 +639,10 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [双置偏凹](results/R940-two-placements-on-the-open-circular-sector-separate-the-images-even-when-the-entire-carrier-changes-with-time.md) 外物也随时变时两种偏心插入至少一种末像不全等，仍须同g和严格管余量。
 
 - A [实补域反曲](results/R940-every-return-of-the-fifteen-edge-roll-needs-reverse-curvature-and-the-middle-gap-requires-overhang-or-axial-tilt.md) 初相一条凸回弧即迫共同误差>.289；中相整带回弧长>4.02，且切向越半圈或轴法量>.15。
+
+- A [平行面积迫轴倾](results/R940-the-middle-return-must-use-axial-tilt-even-if-all-planar-overhangs-are-allowed.md) 中相Y=.300至.320每条正则回弧都须|N_Y|>.15，否则整圈长<12.23而共同g迫>12.545。
+- A [四法球严排](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md) 十五边格2、7实卷盘的四标就迫任一闭补共同相对误差>.22；改出口或实相位。
+- A [换母线回带](results/R940-a-scaled-roll-with-two-large-material-witnesses-and-a-six-condition-developable-return.md) 真改κ×.967保δmat>2.8549。24长带可变母线、消零跳接，只须回位回架和正长度，仍缺全时实根与封盖。
+- A [双刚窗异像](results/R940-a-mixed-difference-of-body-moments-detects-image-motion-on-two-flat-openings-without-assumptions-on-the-lids.md) 双平口另选两.1圆盘，四组双图有一组实异像，无对称条件且δmat>2.8689。
+- A [四式单盖](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md) 新偶κ和中心对称材料域保δmat>2.7729；仅需四标量闭合与一盖，另检显式跨盖球式。
+- A [光滑双缘](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md) 单盖用固定宽图保留全部材料标与刚窗，极处二次笛卡尔喷与口部两喷可直接同解。
