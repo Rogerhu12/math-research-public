@@ -1,0 +1,138 @@
+name: Enclose the complete explicit solvable sphere and its infinite angular spectrum geometry
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-solvable-spectral-sphere.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Solvable mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["closed"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 324a72e31dd8af3e34514ccadd5581512ada0493
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose the complete meridian including the logarithmically flat regular poles
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/solvable-sphere"
+          mkdir -p "$target"
+          cd "$target"
+          cat > sphere.py <<'EXACT_GLOBAL_SPECTRUM'
+          """Directed diameter and normal-curvature covers for the explicit solvable sphere."""
+          from pathlib import Path
+          import json
+          from flint import arb,ctx
+          
+          ctx.prec=96
+          A=arb
+          def rat(i,j):return A(i)/j
+          def sure(x):
+              if not x.is_finite():raise ValueError("indeterminate interval")
+              return x
+          def upper(x):return sure(x).upper()
+          def mag(x):return upper(abs(x))
+          def hull(x,y):return sure(x.union(y))
+          def positive_lower(x):
+              a=sure(x).lower()
+              return a if a>0 else A(0)
+          def maximum(x,y):return x if x>y else y if y>x else upper(x.union(y))
+          
+          def main():
+              scales=[rat(n,100) for n in (23,25,27,29,31,33,35,38,40)]
+              n=12288;dx=rat(12,n)
+              zero=A(0);one=A(1)
+              cmax=[rat(35,100) for l in scales]
+              dmax=[upper(2*(rat(447,1000)**2+16*l*l).sqrt()) for l in scales]
+              primary=[zero for l in scales]
+              a=one;ap=zero
+              for i in range(n):
+                  left=i*dx;right=left+dx;x=hull(left,right);v=x/4
+                  ch,sh=v.cosh(),v.sinh()
+                  pot=hull(1/(4*right.cosh()**2),1/(4*left.cosh()**2))
+                  acell=hull(a,a+rat(29,100)*dx)
+                  acc=sure(pot*acell)
+                  apcell=hull(ap,ap+dx*acc)
+                  pr=apcell*ch-acell*sh/4
+                  mer0=acell*ch**3*(pot-rat(1,16))
+                  r=acell/ch
+                  W=1/x.cosh().sqrt()
+                  radial=W/ch
+                  radialx=radial*(-x.tanh()/2-v.tanh()/4)
+                  for j,l in enumerate(scales):
+                      rz=pr/l
+                      denlo=positive_lower(abs(rz))
+                      speed=(1+denlo*denlo).sqrt().lower()
+                      km=mag(mer0)/(l*l*speed**3)
+                      kt=1/(r.lower()*speed)
+                      cmax[j]=maximum(cmax[j],maximum(upper(km),upper(kt)))
+                      z=4*l*v.tanh()
+                      dmax[j]=maximum(dmax[j],upper(2*(mag(z)**2+mag(r)**2).sqrt()))
+                      az=radialx*ch**2/l
+                      f=(-r*az-3*rz*radial)/4
+                      primary[j]=maximum(primary[j],mag(f))
+                  a,ap=sure(a+dx*ap+dx*dx*acc/2),sure(ap+dx*acc)
+              rows=[]
+              for l,c,d,f in zip(scales,cmax,dmax,primary):
+                  # The derivative bound on the preceding compact piece is independent
+                  # of this simple exterior certificate. The pole itself has zero II.
+                  if not (rat(29,100)*(1/A(3).tanh())<rat(292,1000)):
+                      raise ValueError("exterior derivative budget")
+                  bd=rat(3825,1000)/4-rat(292,1000)
+                  tail_m=l*rat(3825,1000)/(16*A(3).tanh()**3*bd**3)
+                  tail_p=l/(rat(3825,1000)*A(3).tanh()*bd)
+                  if not (tail_m<rat(35,100) and tail_p<rat(35,100)):
+                      raise ValueError("exterior curvatures")
+                  if not (rat(448,100)/A(3).cosh()<rat(447,1000)):
+                      raise ValueError("exterior radius")
+                  row=dict(L=str(l),diameter_upper=str(d),curvature_upper=str(c),
+                           product_upper=str(upper(c*d)),proved_tenth=bool(c*d<10),
+                           primary_compact_height_upper=str(f))
+                  rows.append(row)
+                  print("SOLVABLE_SPHERE",json.dumps(row),flush=True)
+              Path("sphere.json").write_text(json.dumps(rows)+"\n")
+          if __name__=="__main__":main()
+          EXACT_GLOBAL_SPECTRUM
+          test "$(git hash-object sphere.py)" = "$ORIGINAL_BUNDLE"
+          sha256sum sphere.py
+          python -m pip -q install --only-binary=:all: python-flint==0.8.0
+          python -u sphere.py
+          wc -c sphere.json
+          sha256sum sphere.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: solvable-sphere-${{ github.run_id }}
+          path: ${{ runner.temp }}/solvable-sphere/
+          retention-days: 90
+          if-no-files-found: warn
