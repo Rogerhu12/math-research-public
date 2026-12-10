@@ -139,3 +139,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R636 非平面闭缝外一整侧固定](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)：调基面三阶法向项，在任意指定整数m≥2实现精确连续非刚体等距环带，拼缝C^(m+1)。
 
 - **已证明** [R634 七物理向与完整十二组](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)：实盒8192端点、共同反馈248，整已解弱<35.1、四阶288/308，余32726。
+
+- **已证明** [R634 两完整移动负脚与实际首个曲率步](notes/2026-12-10-e68bc6c3-R634-both-moving-clock-legs-and-the-first-curvature-iterate.md)：同一强管实斜率倍率10.601/2.226，真中线起两脚改动<.00050339/.00020200；此步不解边值。
