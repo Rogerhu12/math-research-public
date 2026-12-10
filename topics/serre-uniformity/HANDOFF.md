@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9b4df520588bf50657ada111703f36816dd138bf。
+最近读过 README 的提交：987d45aaa693bd509a9b3f0e6ed66b7900f5c83f。
 
 ## 近期已证明
+
+- **R2119-a-pole-free-odd-witness-for-a-single-actual-normalizer-coefficient**（已证明）：[完整证明](results/R2119-a-pole-free-odd-witness-for-a-single-actual-normalizer-coefficient.md)。不含于 F(i) 的单个实际商域，若 n 是分母素因子数，层深 W 有效 ≤2²²(1+n)²√D。以高斯整数基在非平凡射线类内同时避开全部极点。
 
 - **R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices**（已证明）：[完整证明](results/R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices.md)。任意模 p 方向、任意变动类代表范数 w，离实生成元双范数方程的点数 ≪p^ε(√w H/√p+wH²/p^{4/3}+dwH²/p^{3/2})。特别把固定域中心权的绝对误差从略高于 p 推到 p^{4/3−ε}。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields**（已证明）：[完整证明](results/R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields.md)。任一高斯或 Eisenstein 实达异常素数 p>37 即有效给其余商域的层合积 Q≪(2V)^40，无大层前提。R21 核实九域表全部比较，故同一非 CM 曲线上所有 p>37 的实际商域中，类数一者至多一个。
 
-- **R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients**（已证明）：[完整证明](results/R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients.md)。同曲线上有一个足够大的高斯或 Eisenstein 层时，所有不同实际商域的层合积 Q 有效 ≪V^{1/2+ε}。高斯主积 P 时，删掉全部所选商域的系数素，外部根积仍 ≫(PQ)^{1/5−ε}；活跃时有更强幂界。
-
 ## 当前缺口和工作文件
 
-非零最短值的截线个数仍然造成损失。
+对全部 n 的四次幂界仍是非有效的。
 
-改按短对偶向量截成三元锥，控制小行列式截面的集中。
+考察真有理 CM 比较在任意型单极的整模形式界。
 
-类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。连接中断及限流期间改用远端稀疏检出，现已恢复终端推送。
+类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
