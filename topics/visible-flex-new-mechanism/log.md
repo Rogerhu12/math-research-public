@@ -448,3 +448,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[紧凑帽增弦](notes/2026-12-10-the-physical-chord-grows-but-the-free-radial-mean-nearly-collapses.md)：弦标增.00015后独谱6.667e−7，径比.12016至2.12321，下一预测未过。
 
 - A：[有拐点整肩逆转角方程](results/R940-a-folded-turning-coordinate-carries-both-signs-of-the-actual-radial-Codazzi-system-with-one-integrated-null-product.md)：全径Codazzi化为两定速加同一积分漂移；折点沿特征线走，异号导数积可积，变号腰不能直接释放二喷。
+
+- A：[修径后真实八镜](notes/2026-12-10-the-physical-radial-mean-recovers-at-the-increased-chord-but-larger-orbits-cost-curvature.md)：同弦径比.999999至1.000063、独谱5.566e−7。增至八镜.12430时谱3.15e−4、焦曲率9.598。
