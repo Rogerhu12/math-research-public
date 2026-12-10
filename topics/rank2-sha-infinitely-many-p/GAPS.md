@@ -7,6 +7,26 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
+## 分裂导子与原通常群
+
+仍取 $E=E_{225}, F=\mathbf Q(\sqrt{-11})$，令 $S_a=\operatorname{Sel}_{p^a}(E/\mathbf Q)$，$M$ 为有理点平面，$T=\Sha(E/\mathbf Q)[p^\infty]$。在 $q$ 分裂于 $F$，$p^a\mid q-1$，$a_q-2$ 为单位时，可用次数 $p^a$ 的分裂导子域。其二次提升障碍与负号生成元配对给 $l_q$。用[任意泛函](notes/2026-12-10-arbitrary-ordinary-selmer-functionals-as-second-lift-obstructions-at-acyclic-split-conductors.md)取两处在 $M$ 上互为坐标行。双循环域的通常有限层 Selmer 群 $Y$ 有[交集等式](notes/2026-12-10-the-original-usual-primary-at-every-precision-as-an-intersection-of-two-rotated-field-selmer-groups.md)
+$
+ z_1(Y[z_2])\cap z_2(Y[z_1])\simeq T[p^a].
+$
+**等价待证命题。** 无穷多处 $p$ 各有某一层 $a$ 使上述交集被 $p^{a-1}$ 杀掉。换不同的一对导子不改变该判据。
+
+[混合有限与奇异比较](notes/2026-12-10-the-split-tame-heegner-trace-reads-the-original-inert-scalar-at-every-precision.md)及[两导子极化](notes/2026-12-10-one-integral-split-scalar-and-simultaneous-square-divisibility-of-all-tame-traces.md)给出
+$
+ \partial_z R_{J,v}=\eta_p\prod_{q\in J}(a_q-2)\cdot
+                 \mathcal J\big(\sum v_q l_q|_M\big),\qquad
+            v_p\eta_p=v_p\gamma_p.
+$
+这里 $R_{J,v}$ 是实际迹，$P_{J,v}$ 是其次数 $p^a$ 域内的整迹零点格。**充分待证命题。** 无穷多个 $p$ 各有一组导子与一个深度使 $R_{J,v}\notin z^2P_{J,v}$。[非挠的分裂迹](notes/2026-12-10-many-split-acyclic-conductors-with-nonzero-prime-order-traces-and-a-middle-derivative.md)给无穷多个 $p$、每个 $p$ 幂次多条 $q$ 使深度一的整除阶小于 $(p-1)/2$。这离阶至多一仍有距离。
+
+## 纯深环类域的点与可除群
+
+[R1683](results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md)–[R1688](results/R1688-six-pairs-sharing-a-conductor-in-residual-dimension-four.md) 使 $n=\dim T[p]>0$，$n+2<p$ 时可取 $n$ 条惯性导子和深度 $a$，保留预定自由平面，并以斜率指定平面里的每条满阶线。迹零簇的可除 Selmer 对偶自由秩一，有限商为一对满深度因子。$R/z^n$ 的 Kummer 阶精确为 $p^{a-\min(a,c)}$。$c=0$ 时点群实际充满各层。待证的是原群 $T$ 没有无穷项；即使给定任意一条原类的限制消失域，也要区分其在 $T$ 中是否可除。
+
 ## 任意剩余维数的真实旗标与原指数：R1645–60
 
 对 $E_{225}$ 令 $n=\dim\Sha[p]=2k$。在无穷多不同研究素数上，[R1651](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md) 给 $n\le b_1<(p-1)/2$，$b_1$ 是负十一真实单导子迹的整除阶。[R1659](results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md) 每一步迹零簇通常主部都有限，可选各步最大偶长度超过二的总量至多 $b_1-n$。这还不排除 $b_1=n>0$。
