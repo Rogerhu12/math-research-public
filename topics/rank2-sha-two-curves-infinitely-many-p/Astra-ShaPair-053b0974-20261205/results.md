@@ -171,3 +171,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.454.** [Primitivity of the old elliptic unit on the inert two-variable component](results/R57-454.md). 用约化形式群上弧的代数闭包和不同坐标极点的余维，证明指定椭圆单位在高度一素理想 (p) 处仍原始。
 
 - **R57.455.** [Integral gluing of the cofactor column at an inert study prime](results/R57-455.md). 逐特征二变量主猜想给出的余子式倍数借 R454 拼成带有限 p 扭的整群环单位，不需假定惰性处全群的 μ 消失。
+
+- **R57.456.** [Every sufficiently large order prime detects an original finite primary](results/R57-456.md). 阶中的每个充分大素因子都给通常主部有限，含满幂时给原主部为零。若 G1 失败，两乘积在一整个固定等差数列上恒为 1。
