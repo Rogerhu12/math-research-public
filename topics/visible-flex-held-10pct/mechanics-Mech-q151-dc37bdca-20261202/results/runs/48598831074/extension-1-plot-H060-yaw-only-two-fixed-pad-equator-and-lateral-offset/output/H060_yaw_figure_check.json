@@ -1,0 +1,16 @@
+{
+  "plan": [
+    "parameters/H150_yaw_only_scaled_two_pad_geometry_4f20805d.json",
+    "adc8bce8c6a045a6bee1146eaa662bd672a096b0596ada7e2aa69a02f960910e"
+  ],
+  "source": "c617d89ebacf4bd092124fc9e6ee50c0adba21b3",
+  "run": "48598831074",
+  "script": [
+    "scripts/H150_yaw_only_scaled_two_pad_geometry_4f20805d.py",
+    "e97e0eca1d221a5653ffd975227f1642973c4baebc02557e57d7582017a6a749"
+  ],
+  "file": "q151_H060_yaw_only_two_contacts.png",
+  "sha256": "bce94b6ea8f9a564a08ff893aa50ce7c4b3adadd5a04b5943228cd2214b55a71",
+  "bytes": 166972,
+  "rounded_table_reconstructed_centre_error_mm": 8.664124995651966e-07
+}
