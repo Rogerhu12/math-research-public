@@ -18,7 +18,9 @@
 
 ## 0.6 mm 固定指距 80° 的余力尺度
 
-[六行控制及原自然刚度](../../results/runs/48561860356/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/output/H060_original_M28_reference_at_matched_control_rows.json)与登记原件相同，包括全部33个分块。原归一化方向中108列可以直接用于总力投影；4113列的旧基未直接恢复，可用原自然刚度估计其投影上界。恢复参考量本身不改变试步，也不代表余力验收。
+[六行控制及原自然刚度](../../results/runs/48561860356/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/output/H060_original_M28_reference_at_matched_control_rows.json)与登记原件相同，包括全部33个分块。原归一化方向中108列可以直接用于总力投影；4113列的旧基未直接恢复，可用原自然刚度估计其投影上界。[原尺度核对](../../results/runs/48563401793/extension-1-H060-recovered-M28-metric-on-the-embedded-physical-TOTAL/output/actual_H060_original_m28_metric_bounds_on_a_saved_F51_field.json)：仍是4197方向的原场嵌入4221方向。108个直接投影与前次逐一相差至多5.56×10⁻¹⁷；其中新增24方向的第8个为 +0.0772180099723，是门槛2×10⁻⁵的3861倍。单凭这一项就能判此场在新空间未驻定。其余4113列的最大投影绝对值数值上估为3.68278×10⁻⁵；上估超门本身不能判定这些列不合格，也不推翻原4197方向的实测验收。此核对不改变搜索步。
+
+[8192角点几何核对](../../results/runs/48560006543/extension-1-compare-H060-8192-angle-jets-at-original-F51-order/output/H060_8192_angular_shoulder_jets_and_original_spline_comparison.json)：10组单环或双环样本，位置及一、二阶导数的6种求值结果逐组逐字节相同。只核对这些几何样本，未增加平衡场或材料积分。
 
 ## 0.8 mm 软指自由端 275° 的搜索
 
