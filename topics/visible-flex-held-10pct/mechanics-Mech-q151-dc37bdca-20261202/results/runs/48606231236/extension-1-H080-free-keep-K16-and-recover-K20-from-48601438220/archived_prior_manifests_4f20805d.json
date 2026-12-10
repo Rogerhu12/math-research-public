@@ -1,0 +1,8 @@
+{
+  "source_commit": "14cfbe59e28e4d2d11ba01d442fe0746b807b4cd",
+  "retained_current_manifest": "results/runs/48606231236/extension-1-H080-free-keep-K16-and-recover-K20-from-48601438220/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3180,
+  "tracked_directory_before_bytes": 199347946,
+  "registry_sha256": "417f5a984e0eda6a2bfbc0097745290779abcd22d3dd1e08cf61615e2fbd7733"
+}
