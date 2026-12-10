@@ -1,45 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 669,
+  "batch": 670,
   "jobs": [
     {
-      "name": "read-H060-original-paired-lane-3724-4436-after-643c",
-      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+      "name": "inspect-older-intermediate-readback-storage",
+      "script": "inspect_older_intermediate_readback_storage_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_F51_original_material_lane_3724_4436_after_643c_4f20805d.json",
+        "{task}/parameters/inspect_older_intermediate_readback_storage_4f20805d.json",
         "--plan-sha256",
-        "db2e40ecca4cb4ab070dd7eb6ccbdbdba9f6d20c00fd9d2e5229fd1b4b8ce9a6",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H020-i14-original-material-pair-after-650",
-      "script": "read_H020_free295_two_original_physical_points_and_material_checkpoint_after_650_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H020_original_physical_material_pair_after_650_4f20805d.json",
-        "--plan-sha256",
-        "d83aa8a06ac047afb15a08bcccf01e2f34765efebfaef75812e9ea6c5dd049ac",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "compare-H060-8192-angle-jets-at-original-F51-order",
-      "script": "compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.json",
-        "--plan-sha256",
-        "b2e8630c6b9d1412474db7caaa68f9ce6d9d6aadf862ac67091b1516bd5a6138",
-        "--cache",
-        "{cache}",
+        "ec56b376eb422b08cc300730c1db521051ba828dc3edeabdd9d533d5c3864548",
         "--out",
         "{out}"
       ]

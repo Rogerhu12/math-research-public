@@ -1,0 +1,19 @@
+{
+  "schema": "q151-storage-older-intermediate-readbacks-v1",
+  "case": "inspect-older-intermediate-readback-storage",
+  "entry": [
+    "scripts/inspect_older_intermediate_readback_storage_4f20805d.py",
+    "60f7b1352d0ed25d0937e46c02fd62018c874e93cba1985613293d945985e730"
+  ],
+  "owner": "Mech-q151-4f20805d-20261202",
+  "exclusive_run_cutoff": 48444734063,
+  "report_size_exclusive": 48500,
+  "patterns": [
+    "inspection_or_preservation",
+    "restore_or_manifest",
+    "readback_work_page",
+    "progress",
+    "older_readback_for_review"
+  ],
+  "purpose": "Identify intermediate files for exact whole-body Git recovery review"
+}

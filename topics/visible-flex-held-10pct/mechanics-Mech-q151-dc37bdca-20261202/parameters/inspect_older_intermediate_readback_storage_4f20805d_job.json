@@ -1,0 +1,12 @@
+{
+  "name": "inspect-older-intermediate-readback-storage",
+  "script": "inspect_older_intermediate_readback_storage_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_older_intermediate_readback_storage_4f20805d.json",
+    "--plan-sha256",
+    "ec56b376eb422b08cc300730c1db521051ba828dc3edeabdd9d533d5c3864548",
+    "--out",
+    "{out}"
+  ]
+}
