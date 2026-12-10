@@ -263,3 +263,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.500.** [An étale modular cover of degree eight for the marked genus-two curve](results/R57-500.md). 证明 X₀(96) 到未扭曲亏格二曲线的八重无分歧映射，分支点差函数就是两个旧形式的比。按 32 处对合扭曲后，映射下降到 E219 使用的曲线，两个指定纤维均全为尖点。
 
 - **R57.501.** [An equality in rational higher Chow groups with a projected Flach cycle](results/R57-501.md). 只用四分之一平移、32 处对合与判别式乘法公式，证明六个二进平移有同一投影。三素数处 Flach 循环的指定投影恰为显式交替循环的 96 倍，选择的模参数化次数为八。
+
+- **R57.502.** [The branch product is a first variation of Frobenius trace at the fixed prime 3](results/R57-502.md). 全深度计算分支乘积。以辅助素数处的剩余规范化共同伴随类，分支乘积的离散对数的两倍恰为 3 处迹导数的负值。证明使用全局互反和实际高阶循环，不依赖满像假设。
