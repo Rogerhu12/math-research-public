@@ -515,3 +515,5 @@
 2026-12-10 14:48:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1615补证：The sharp odd-shell coefficient of the original elliptic logarithm。任一偶数导子层的指定无角色和都精确读惯性原单位；固定逆参数权在更深奇数层额外提高一位精度。
 
 2026-12-10 14:54:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1617补证：The critical elliptic projection at every CM depth。两型任意导子层整点及其对数同时有精确下界，逐层取等均等价于原首系数为单位，普通处排除临界挠点。
+
+2026-12-10 14:54:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1618。有号全局内容满足全部Dold同余；89的真实奇偶极限排除奇次幂及其所有固定步长的线性递推。
