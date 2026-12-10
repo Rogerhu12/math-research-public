@@ -1,4 +1,4 @@
-name: Audit all edge supports with positive dyadic component error bounds and finer roots
+name: Audit all curvature boxes and quantify the actual initial hull pair diameters
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,10 +8,6 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
-    strategy:
-      fail-fast: false
-      matrix:
-        block: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -55,7 +51,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('4add16ec0d0299e5c0dadbfb9ebe0e69a8d7dd0e',6232)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('af3f326d6befd4ebd37d76f18aa1e0cb93a16992',2191),('35b3e6b0eb2179dbd70712f803e9826c23b82553',10373),('9ca9ebac20795fd63ee0f042a8f5b3589b5b5283',11244)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -66,7 +62,7 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
-      - name: Enclose true inner-center support throughout this full time block
+      - name: Evaluate the distinct direct-axis certificate at both actual endpoint roots
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -76,11 +72,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_positive_errors.py '${{ matrix.block }}' | tee runtime/registered-scalars.log
+          python quarter_screw_interval_audit.py | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-positive-vector-errors-${{ matrix.block }}-${{ github.run_id }}
+          name: osc-s4-interval-audit-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
