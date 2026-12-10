@@ -14,6 +14,7 @@ class Attained:
         r=report(aux,'selected-forward-curvature-repair-and-its-true-extrema.json')
         if r['accepted_end'] is None:raise ValueError('the forward curve supplied no verified starting slice')
         self.end=r['accepted_end'];self.loads=r['loads'];self.W.a=r['correction_start'];self.W.blend=r['blend']
+        self.macro_rate=1.
         self.gap=min(.0011,.65*(self.end-self.W.start))
         if self.gap<1e-7:raise ValueError('the proposed physical-time route regressed to its original boundary')
         self.hot=r['tests']+sorted((p for p in r['hot'] if p[1]<=self.end+2e-14),reverse=True)[:4]
@@ -37,7 +38,7 @@ class Sites:
     def sample(self,q,c):
         if not len(self.idx):return np.zeros((0,6,3))
         mode=None if c is None else support_modes(c)
-        return cap_slice(self.I.S.p,self.initial,self.u[self.idx],q,mode,self.e)
+        return cap_slice(self.I.S.p,self.initial,self.u[self.idx],q,mode,self.e,macro_rate=self.I.macro_rate if c is not None else 1.)
     def value(self,dt,c):
         a=self.carry*dt/self.gap
         X=self.base+a*(self.base-self.old)
@@ -64,7 +65,20 @@ def exact_checks(I):
     along=direct(np.zeros(4),np.arange(4)*np.pi/2)
     mark=float(abs(along[:,0]).max())
     if err>1e-4 or mark>2e-6:raise ArithmeticError(('new support spatial derivatives and axis marks',err,mark))
-    return err,mark
+    # At fixed arclength the inverse-angle term cancels chi' exactly.
+    u=np.linspace(.19,TAU+.19,11,endpoint=False);y=np.zeros_like(u);site=I.S.patch(y,u)
+    X=raw(site.sites.w,site.left);q=np.zeros((len(u),6));q[:,0]=I.end+dt
+    _,theta=cap_slice(I.S.p,X,u,q,support_modes(coeff),I.end,return_normal_angle=True)
+    n=np.exp(1j*theta);dh=4e-5;error=0.
+    for direction in np.eye(6):
+        modes,c=support_modes(direction)
+        exact=I.S.p.scale[0]*dt*n*((np.cos(theta[:,None]*modes)@c)-1j*(np.sin(theta[:,None]*modes)@(c/modes)))
+        a=cap_slice(I.S.p,X,u,q,support_modes(coeff+dh*direction),I.end)
+        b=cap_slice(I.S.p,X,u,q,support_modes(coeff-dh*direction),I.end)
+        measured=(a[:,0,0]-b[:,0,0]+1j*(a[:,0,1]-b[:,0,1]))/(2*dh)
+        error=max(error,float(abs(measured-exact).max()))
+    if error>4e-8:raise ArithmeticError(('fixed arclength physical support derivative',error))
+    return err,mark,error
 
 class Locations:
     def __init__(self,I,y,u,outer,carry):
@@ -134,9 +148,10 @@ def rare(G,c,dt,point):
 def main(root,aux,out):
     out.mkdir(exist_ok=True);I=Attained(root,aux);checked=exact_checks(I);print('FIXED MATERIAL AXIS SUPPORT CHECK',checked,flush=True)
     trials=[];best=None
-    for outer,carry in ((.83,.18),(.71,.37)):
+    for outer,carry,rate in ((.83,.18,1.),(.71,.37,1.),(.85,.03,.5),(.76,.0,0.)):
+        I.macro_rate=rate
         y,u=mesh(I,27,43,.31,I.hot[:6]);G=Locations(I,y,u,outer,carry)
-        for dt in (.012,.006,.003,.0015):
+        for dt in ((.012,.006,.003,.0015) if rate else (.009,.003)):
             c=np.zeros(6);exam=summarize(G,dt,c,[.29,.63,.86,1.],False)
             merit=lambda v:v['spectrum']+2*max(0,v['focus']-.993)
             for k in range(5):
@@ -145,14 +160,14 @@ def main(root,aux,out):
                 options=[]
                 for alpha in (1.,.5,.25,.125):
                     v=c+alpha*d
-                    curvature_radius=.9999998*((1-I.end-dt)/1.035698444+(I.end+dt)*.225-dt*abs(v).sum())
+                    curvature_radius=.9999998*((1-I.end-rate*dt)/1.035698444+(I.end+rate*dt)*.225-dt*abs(v).sum())
                     if curvature_radius<=G.rad+.001:continue
                     Z=summarize(G,dt,v,[.29,.63,.86,1.],False);options.append((merit(Z),v,Z))
                 if not options:break
                 loss,v,Z=min(options,key=lambda a:a[0])
                 if loss>=merit(exam)-1e-8:break
                 c,exam=v,Z
-            obj=dict(outer=outer,carry=carry,dt=dt,coeff=c.tolist(),work=exam)
+            obj=dict(outer=outer,carry=carry,dt=dt,macro_rate=rate,coeff=c.tolist(),work=exam)
             trials.append(obj);(out/'actual-moving-support-cap-parameters.json').write_text(json.dumps(trials))
             if exam['focus']>1.014:continue
             y,u=mesh(I,54,79,.641,sorted(exam['hot']+I.hot,reverse=True)[:12])
@@ -166,13 +181,15 @@ def main(root,aux,out):
                 if f>=1. or min(row['support'])<=0 or max(x[0] for x in row['held_ordinary_and_opposite'])>=1.000003 or min(x[1] for x in row['held_ordinary_and_opposite'])<.999997:break
                 last=j
             tip=None if last<0 else I.end+dt*ph[last]
+            macro=None if last<0 else I.end+rate*dt*ph[last]
             cost=None if last<0 else max(row['peak'] for row in Z['rows'][:last+1])
-            obj.update(tip=tip,registered_peak=cost,independent=Z,tracked=tests,
-                radius_lower=.9999998*((1-I.end-dt)/1.035698444+(I.end+dt)*.225-dt*abs(c).sum()))
+            obj.update(tip=tip,axis_waist_coordinate=macro,registered_peak=cost,independent=Z,tracked=tests,
+                radius_lower=.9999998*((1-I.end-rate*dt)/1.035698444+(I.end+rate*dt)*.225-dt*abs(c).sum()))
             (out/'actual-moving-support-cap-parameters.json').write_text(json.dumps(trials))
             print('TRUE CHANGED HARD MACRO PATH',tip,cost,max(x[0] for x in tests),obj['radius_lower'],c.tolist(),flush=True)
-            if last>0 and (best is None or (tip,-cost)>(best[0],-best[1])):
-                best=(tip,cost,len(trials)-1)
+            real_step=rate>0 or (np.linalg.norm(c)>1e-8 and last>0 and Z['rows'][last]['peak']<Z['rows'][0]['peak']-1e-6)
+            if last>0 and real_step and (best is None or (macro,-cost)>(best[0],-best[1])):
+                best=(macro,cost,len(trials)-1,tip)
             if last==len(ph)-1:break
     ans=dict(start=I.end,selected=best,checks=checked)
     (out/'selected-moving-waist-sphere-continuation.json').write_text(json.dumps(ans))

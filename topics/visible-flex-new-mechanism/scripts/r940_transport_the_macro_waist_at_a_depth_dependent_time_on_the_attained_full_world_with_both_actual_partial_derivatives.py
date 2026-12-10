@@ -31,8 +31,9 @@ def support_modes(amplitude):
     k=np.array(sorted(out))
     return k,np.array([out[i] for i in k])
 
-def cap_slice(p,initial,u,parameter,modes=None,anchor=0.):
-    t=parameter[:,0]
+def cap_slice(p,initial,u,parameter,modes=None,anchor=0.,return_normal_angle=False,macro_rate=1.):
+    tau=parameter[:,0];eta=tau-anchor
+    t=tau if macro_rate==1. else anchor+macro_rate*eta
     W=p.waist;w=p.w
     n,l,ld,b,bd,R0=geometry(w,u)
     g0=w.curve(u,0)
@@ -50,7 +51,7 @@ def cap_slice(p,initial,u,parameter,modes=None,anchor=0.):
     for _ in range(58):
         th=(lo+hi)/2
         f=(1-t)*W.r0(th)+t*W.r1(th)-arc
-        if modes is not None:f+=(t-anchor)*primitive(th)
+        if modes is not None:f+=eta*primitive(th)
         hi=np.where(f>=0,th,hi);lo=np.where(f<0,th,lo)
     if abs(f).max()>2e-10:raise ArithmeticError(('support arc inversion',float(abs(f).max())))
     nt=np.exp(1j*th);T=1j*nt
@@ -67,13 +68,15 @@ def cap_slice(p,initial,u,parameter,modes=None,anchor=0.):
     dr,dr1,_=re-ra
     A=W.r1(th)-W.r0(th)
     G0time=(1-t)*gsrc+t*gtar;Gspeed=gtar-gsrc
+    if macro_rate!=1.:
+        dr=macro_rate*dr;dr1=macro_rate*dr1;A=macro_rate*A;Gspeed=macro_rate*Gspeed
     if modes is not None:
         phase=th[:,None]*fmode;co=np.cos(phase);si=np.sin(phase)
         h=co@cc;hp=si@(-fmode*cc);point=(h+1j*hp)*nt
         rh=co@rc;rh1=si@(-fmode*rc);rh2=co@(-fmode*fmode*rc)
-        rho=rho+(t-anchor)*rh;d1=d1+(t-anchor)*rh1;d2=d2+(t-anchor)*rh2
+        rho=rho+eta*rh;d1=d1+eta*rh1;d2=d2+eta*rh2
         dr=dr+rh;dr1=dr1+rh1;A=A+primitive(th)
-        G0time=G0time+(t-anchor)*point;Gspeed=Gspeed+point
+        G0time=G0time+eta*point;Gspeed=Gspeed+point
         if np.any(rho<=0):raise ArithmeticError("loss of the true support curvature radius")
     qy,qu,qyy,qyu,quu=parameter[:,1:].T
     ty=-A*qy/rho
@@ -87,7 +90,8 @@ def cap_slice(p,initial,u,parameter,modes=None,anchor=0.):
     base=jet(R0[0],0,R0[1]*b,0,0,R0[2]*b*b+R0[1]*bd)
     G=compose(G0time,Gspeed,rho*T,dr*T,d1*T-rho*nt,parameter,theta)
     cp=G*p.scale[0]+times(pt,1j*nr)+times(times(pn,ratio(rr,base)),nr)
-    return np.stack((cp.real,cp.imag,initial[:,:,2]),axis=2)
+    value=np.stack((cp.real,cp.imag,initial[:,:,2]),axis=2)
+    return (value,th) if return_normal_angle else value
 
 def time_profile(y,start,end,T,t):
     x=np.clip((y-start)/(end-start),0.,1.)
