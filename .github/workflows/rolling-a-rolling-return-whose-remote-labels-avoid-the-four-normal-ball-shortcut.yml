@@ -1,0 +1,42 @@
+name: Move the return to remove the cross-time four-ball obstruction
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261210-a-rolling-return-whose-remote-labels-avoid-the-four-normal-ball-shortcut.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  positive_common_shape_system:
+    runs-on: ubuntu-latest
+    timeout-minutes: 160
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_physical_repair_of_the_four_normal_ball_gaps_on_a_closed_material_ribbon.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_flat_material_strip_around_the_scaled_moving_roll_by_changing_rulings.cjs
+            /topics/visible-flex-new-mechanism/computations/20261210-a-rolling-return-whose-remote-labels-avoid-the-four-normal-ball-shortcut.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - name: Integrate a whole material circuit in both directions with the true transition jets
+        run: |
+          node --version
+          node topics/visible-flex-new-mechanism/scripts/r940_physical_repair_of_the_four_normal_ball_gaps_on_a_closed_material_ribbon.cjs topics/visible-flex-new-mechanism/computations/20261210-a-rolling-return-whose-remote-labels-avoid-the-four-normal-ball-shortcut.json reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: a-rolling-return-whose-remote-labels-avoid-the-four-normal-ball-shortcut-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          retention-days: 30
