@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-exact_digit_and_bernoulli_criterion_at_all_original_shallow_poles-2cf172c6e1c1.md](notes/2026-12-08-open-before-exact_digit_and_bernoulli_criterion_at_all_original_shallow_poles-2cf172c6e1c1.md)；未付量词均保留。
+
 此前完整页面保存在[2026-12-08-open-before-canonical_marked_cross_ratio_weights_equal_the_original_second_torsion_plane-8f73fc24f022.md](notes/2026-12-08-open-before-canonical_marked_cross_ratio_weights_equal_the_original_second_torsion_plane-8f73fc24f022.md)；未付量词均保留。
 
 **R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight**（已证明）：[完整证明](results/R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight.md)。对原满Nns、非二次own型任ν≥1及任真分母，以通用(g−1)交比模单位格的每个Cartan角秩≤1，给出精确普通p分裂输入核：ν1四次/上三次只读原CM中心一阶jet；下三次最多读两阶，实际理性unit u的全局部行恰ūa+ū²b，故每角通过全部、无或恰一个非零模p单位类；不把嵌入系数误作单位指数。原真极只需判断是否存在浅极，若存在则以primitive通用cusp Fourier坐标的p整性精确决定；全部深极自动。任何好纤维、任剩余度的非零安全角读数检测指定(g−1)[w]普通类，免旧有限域大小窗。p=617上三次固定k=62234以严格局部估值和617|num(B20)在ν1及任原极阶均存活，且超出旧低总次数消失区；只证通用角存在，不假定实际specialization非零。同步部署p131、ℓ523/787的逐纤维逐Cartan精确诊断及完整覆盖证明，结果待Actions实际运行。
@@ -24,9 +26,9 @@
 
 **R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber**（已证明）：[完整证明](results/R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber.md)。原满Nns、非二次自身p、ν≥2且全部真极阶被p²整除时，任实际良约化或局部二扭后良约化ℓ，令A为原标记Frobenius、t=min{u:A^u=±I}、Q=ℓ^t。若4(Q−1)<p(p²−1)，原p全裂普通类商中(g−1)[w]=0迫真实几何Aut α[p]=±gA^{-i}且ℓ^i=1。反之检验失败检测同一具体相对素理想类[g w]−[w]的非零二维ordinary商，无须全部类群消失。任意Lucas位数的二次关系恢复Segre积；Weil pairing消除signed标签的标量歧义。A scalar或ℓ在原K惰时必须有相符j=1728/0约化；7与p=2801给纸面小素实例。旧整J下三类与四型L(i)分支不重计；未证明每个剩余原曲线都存在满足大小和类条件的良素。 另仅凭(p,K,ℓ)的split-CM/惰K算术见证即可强制二扭好及该类非零；p=2801时7惰已足，不需额外好约化前件。
 
-**R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field**（已证明）：[完整证明](results/R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field.md)。对任意预先给定的有限素数集 P（每个 p>37 且 p≡17 mod36），构造无穷多个实际二分符号域 K_t=Q(√(-3(4t³−27)))，使每个具有该符号域且分母为平方的原有理 J 都同时排除 P 中所有异常系数素数。若全部真极点阶的公因子的 >37 素因子均在 P，则原曲线对每个 p>37 都满射。另构造只有一个真极点 q 的无穷非CM原曲线；q 可同时完全分裂于任意预定有限Galois域、相应射线类域和规定扭点域，全部所选原极点局部检验通过，而排除仍由同一个普通镜像域在实际系数 p 处给出。整 J 亦在前一有限 P 排除命题中；没有把有限 P 或该构造子族冒充全体非CM曲线。
-
 ## 已核对但不计新增覆盖的结构结果
+
+**R2119-the-exact-angular-weights-passing-all-shallow-Tate-pole-valuations**（已证明）：[完整证明](results/R2119-the-exact-angular-weights-passing-all-shallow-Tate-pole-valuations.md)。原满Nns的全部g非平凡偶角无需再扫描未知primitive cusp行：写−j≡u=a+bp (1≤u<p²−1)、d=(a+b)mod(p−1)，只要原曲线有任一浅真极，整条marked角的所有真极估值被p整除当且仅当a+b≤p−5，或d≤p−5且p|num(B_{d+2})。以四点Gram/Lucas证明非canonical tuple有单位因子、affine Gauss项精确估值0/1、scalar Bernoulli项含d0/p−3端点、canonical两角的原始cusp坐标缴足全部充要性；Frobenius交换digits不改判据。因而有浅极时全部scalar j≡2(modp−1)输入消失；若好惰ℓ的−ℓ生成signed scalar群，整个ordinary marked residue必零，不能再从该辅助素处索取非零见证。此闭合输入分类及来源边界不计新增原p覆盖；own-prime jet测试仍必须同时满足。
 
 **R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane**（已证明）：[完整证明](results/R2119-the-canonical-marked-cross-ratio-weights-give-exactly-the-original-second-layer-plane.md)。对任何原满Nns、任own型与任真分母，证明交比(g−1)的canonical角2/2p实际Kummer radical恰为原E[p²]/E[p]反Cartan投影。Miller除点函数给真实Weil字符，联合cusp单位格逐角秩≤1；generic p² monodromy保证Miller原始，四点Gram/Teich反射与倍点多项式证明每p存在原理性signed tuple使Σδ[z]²恰一重p，故原交比也原始，未假设cusp子格p饱和。h1恰为原Φ₁，h≥2全局specialize零；ν=h1时不能从此角造普通p分裂新面。好惰ℓ的canonical读数非零恰p²∤aℓ，特别aℓ0全零；Cartan内非标量好Frobenius也全零。此为已有扭点源的精确识别，不计新原p覆盖，撤销把局部同线相减误当两个全局独立面的路线；继续非标准角及全局实际消费者。
 
