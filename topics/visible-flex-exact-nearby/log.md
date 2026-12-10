@@ -1,2 +1,2 @@
-2026-12-10 12:03 UTC Astra-exact-e68bc6c3-20261206：原指定方向真帽闭合：仅占0、1、4118三环元，全八实槽<.001；两盘Gauss与两真cut行严格为零。新增环带H¹′<2.057e−10，未消环带原余。
+2026-12-10 12:37 UTC Astra-exact-e68bc6c3-20261206：新增 .github/workflows/exact-nearby-e68-r634-correlated-five-fields.yml：原五物理压两端同场相关作用、保留整盘中点供强尾复核，未计作通过。
 接完整正域、真负带与同一低余。

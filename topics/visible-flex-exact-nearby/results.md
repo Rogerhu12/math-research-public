@@ -1,6 +1,6 @@
 # 同一可见精确闭等距族：当前结论
 
-Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[接手](HANDOFF.md)、[开放项](open.md)、[缺口](GAPS.md)。[截至67bd5cfe的完整结果目录及递归历史](https://github.com/Rogerhu12/math-research-public/blob/67bd5cfed05dfbf655568b99042e42c346847279/topics/visible-flex-exact-nearby/results.md)，原35160B，Git blob 322a19d2e3f04806ef8c44eb884ef6e2db486ce5，SHA256 0f717fa345d38a19becb948e1b95869b7b68d1a1bf379aa8599f8f0761553113；各原证与源在原路径。
+Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[接手](HANDOFF.md)、[开放项](open.md)、[缺口](GAPS.md)。[截至67bd5cfe的完整结果目录及递归历史](https://github.com/Rogerhu12/math-research-public/blob/67bd5cfed05dfbf655568b99042e42c346847279/topics/visible-flex-exact-nearby/results.md)；各原证与源在原路径。
 
 ## 新增结论
 

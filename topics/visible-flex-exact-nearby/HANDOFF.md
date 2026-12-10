@@ -1,14 +1,9 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T11:43:19.799039+00:00。未完成，继续闭题。**
-[截至925a74b的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/925a74b63108144f45f1d674687f9f40e5afde3f/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
-
-## 验收与实际同步
+Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
+最近读规：17246001c2f6c60ece2f8c47fa56ca9905dc9141。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
-每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T11:43:19.799039+00:00@7e03df036589508569ae72c2e8e9d66a39b4be1d**，两规diff空；下次实际pull不迟于一小时。
-10:38原生拉后host断，接口补推，10:48重拉；11:01重拉后终端断，11:05从检查点恢复，连续四次推遇并发均即重拉，11:11重拉后host断；退回接口按整题核并补推。按根15清本会话八份可重算终端输出，保原全文Git/脚本/参数/摘要；源查名和哈希未见消费。11:16原生重建，十一组CI48528381367成功；11:21并发重拉后host断、接口限流，11:27重拉断，11:34满盘后重拉，索引移入临时盘后再次断线，改从接口核整题补推。
 
 ## 固定对象和四个真正缺口
 
@@ -48,8 +43,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 全355起同向传播](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：任意角掩码、所有自身反馈，原真同向逆<12.978105；转真完整射击还须同号差的负部<.145933439或等价全逆。
 
-11:43恢复原生。十二组48537327123首格前校验失败：两父的旧摘要是完整Git文件去末1B和37B的前缀；已逐字实核，改先验完整再验原前缀。重跑含两向24576。
-
 - **已证明** [R634 两真根项分侧](results/R634-separate-the-two-true-faces-on-every-directional-mask.md)：同向任意掩码起点降至36；355起统一余量>.45804325，原同向逆<4.134849。未计全反射、余史及低的交叉。
 
 - **已证明** [R634 两转折任意全源](notes/2026-12-10-e68bc6c3-R634-the-complete-forced-response-at-the-two-positive-turns.md)：真实两端零迹、体与切口四列，.000021至1.375e−9物理带八槽含两根。
@@ -58,10 +51,8 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 两完整正翼移动强逆](notes/2026-12-10-e68bc6c3-R634-a-uniform-positive-wing-inverse-along-matched-iterates.md)：原匹配4e−7管，三槽最大值乘1e85(.000021/σ)^5；须另证迭代进入。
 
-11:43原生重建，随后断线、接口重试。十二组两父修已推d4d17b1。按原[执行副本索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)，56个相同旧过程副本保原路径及原唯一字节，留主轴空间。
-
 - **已证明** [R634 逐元正域接收盒](notes/2026-12-10-e68bc6c3-R634-positive-ground-estimates-on-the-complete-measured-correction-box.md)：原4119格中超出原径向余量只南29北1，真零迹损<.000021066和1.883e−8，附加1e−6档另证。
 
 - **已证明** [R634 原指定方向真帽闭合](notes/2026-12-10-e68bc6c3-R634-the-genuine-caps-of-a-closed-material-correction.md)：仅占0、1、4118三环元，全八实槽<.001；两盘Gauss与两真cut行严格为零。新增环带H¹′<2.057e−10，未消环带原余。
 
-API rule/tree check 2026-12-10 12:03:39 UTC @925a74b63108144f45f1d674687f9f40e5afde3f; not a native pull.
+五个物理压力在两端同场的相关作用、真中点和整段残差仍须接入双臂。
