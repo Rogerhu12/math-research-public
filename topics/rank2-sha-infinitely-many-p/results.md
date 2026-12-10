@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1579（Both ordinary localizations of the fixed elliptic K2 class at 31）**。同一648旧标固定Ξ在31的第二ordinary regulator经connected-kernel真范数下降及W₂Fermat digit全19440项计算为unit；第一处已unit。全部惯性辅助p群层的两行P、Q皆群环unit，实际cup反Brauer行整满并split Kummer localization。底层同系数z_K∪η_K=−Q_K[v0]∪ν_a在每一p^a深本原；仍须控制不同的原BarT系数，未推出通常Sha上界。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
+
 - **R1578（The tree capacity and first active layers of the physical Hankel measure）**。原measure的任意有限不等深支撑cover上，两低矩各零时，正有理树电流c_i及能量E给全m limsup e_m/m²≤(τ+E)/Σactive c_i。单个全局多项式的双半径Weierstrass/CRT展开将全部盘测试同时拉回原整数格，含p整除分歧次数。全active时native惯性极限τ+E，普通在L≥τ+E时同样；未假定真实活动电流随p统一。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
 
 - **R1577（The marked prime-unit obstruction and the opposite Selmer group）**。对实际v=π/π̄扩张给同一个h同时主化norm ideal并满足每个π局部frame的精确cup=0判据。degree(p−1)域的inverse tame分量是class order乘单局部unit index，Baker–Brumer给有限但非单位。每a的原opposite target精确识别为k=j(p−1)p^{a−1}−1的非中央离散Selmer[p^a]，逐k有限未冒充a一致上界。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
