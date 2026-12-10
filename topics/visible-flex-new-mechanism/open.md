@@ -54,6 +54,8 @@
 
 ## D cap　Bour闭环的全局共同度量
 
+[原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。
+
 [实际新世界11及冻结初相度量](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。48478340663严格区分较小原乘积峰、标记H跨度和抽样几何，三项均进，完整新管尚待。48488589008严价两个原傅里叶场直径；13号补齐537时，四门≤.998331986，双号>.30697265/.57532542D₀，δE>.18598544516；48491717883闭完11号第2盘两格，真初面嵌入且冻结g₀≥g_X/16。[另一实际直纹1/4](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)的输入与四条旋转都在零时同一足以D上界超.000060856，原小网门不足。48489048598以真D₀<2.590915024补齐每路其余569时，四门≤.999838555，冻结六截面靶正式收全旋转。
 
 [真实初相固定度量和世界、正材料图联动](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)。原17⁵混合769时固定乘积峰.34329859，十二正图在小网已全拒。另一直纹1/4的全旋转在同810时×12412足以真正固定六截面靶.43084304→.42946034，距该靶的标记H最大值不变，原跨相H增.00008982；48484101289查出共同零时接触，48489048598用真盘初径完成全570时样点。新世界的连续厚度须按同一对象支付。

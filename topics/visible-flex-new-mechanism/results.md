@@ -174,3 +174,5 @@
 - [真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)。24组实际正帽，两侧完整12迹能谱和三Gram独网。
 
 - [法球各逆像的横向位置分离与点态焦约束](results/R940-a-transverse-position-gap-separates-gauss-sheets-while-preserving-every-doubly-normal-chord-of-the-original-torus.md)。同法足横距超过异支增量即可保每条双法弦；48532695219真实奇支撑1/8已严保全时嵌入及绝对reach>.243362105，所需全焦另付。
+
+- [原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。

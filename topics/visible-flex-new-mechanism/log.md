@@ -372,3 +372,7 @@ B：[真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-th
 - C 11:38 UTC，48536960447以68初弦严格排原终腰，实换已过双宏的新终腰。[有向界和实物](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
 
 B：48537138427三次实物步独谱log .235502、谐钟三Gram峰1.45307，但最小采样主半径仅.0194793。保最后系数及原件，换真滚心微温度和分开的凸平滑最大值，重新价.294要求，不借抽象整管。
+
+### 2026-12-10 11:48 UTC / D cap
+
+[原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。
