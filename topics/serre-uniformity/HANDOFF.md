@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生环境仍不可用，按根规则8用GitHub小文本及既有实际pull工作流继续。接续脚本见notes/2026-12-08-github-text-continuation.js。
+公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生终端可用时优先git；中断时按根规则8用GitHub小文本及既有实际pull工作流继续。接续脚本见notes/2026-12-08-github-text-continuation.js。
 
 ## 本次完成：prime_rotation_quotient_tests_the_original_p_in_a_fixed_ray_field
 
@@ -39,3 +39,15 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T03:12:06.590697+00:00 完成；已读 origin/main=d62299ece90693d4551899aad782a6aba580c88e，根与本课题 README blob 核对无变。
+
+## 本次完成：mutual_original_inertness_and_unsquared_supersingular_depth
+
+**R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes**（已证明）：[完整证明](results/R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes.md)。同一原曲线任意两真实异常p,q>37，至少一方在另一方Cartan域未歧惰；p,q均1(mod4)时同域且双惰。任一原势好SS素r≥5在实际K裂，取其理想类阶b后，p^{min(2h,v_p gcd极阶)}整除四个未平方非零整因子之一，故≤3r^b，p≡1(mod3)时≤2r^{b/2}。相同未平方整数及原split-SS素共同主理想关系同时控全部原p和h(K)；所有其他真实异常素可同时加入既定镜射类导子。任意原J、sign、小素型均保留。
+
+逐步核任意指定Frob的有限Galois良约化下降与残域F_r、互非惰Legendre乘积、R1927§1无分母符号限制的同一squarefree值；亲读R2118§4(19)–(22)的真2h角色及极阶截断，核精确阶1/2/3/6、四因子非零与未平方精度。附共同主理想关系的类群注入计数，全是纸面证明。互惰和大小条件仍允许单个孤立大p。
+
+本次实际同步：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际pull后遇workspace ENOSPC，首文件目录未能建立；本条经小文本接口推送，继续数学工作并整理本会话暂存。

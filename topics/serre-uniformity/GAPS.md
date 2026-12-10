@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes**（已证明）：[完整证明](results/R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes.md)。同一原曲线任意两真实异常p,q>37，至少一方在另一方Cartan域未歧惰；p,q均1(mod4)时同域且双惰。任一原势好SS素r≥5在实际K裂，取其理想类阶b后，p^{min(2h,v_p gcd极阶)}整除四个未平方非零整因子之一，故≤3r^b，p≡1(mod3)时≤2r^{b/2}。相同未平方整数及原split-SS素共同主理想关系同时控全部原p和h(K)；所有其他真实异常素可同时加入既定镜射类导子。任意原J、sign、小素型均保留。
+
 **R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia**（已证明）：[完整证明](results/R2119-the-cubic-subfield-its-class-group-and-its-own-prime-unit-at-strict-inertia.md)。原严格三次惯性ν≥h≥2的实际S₃子域B及反射三次域C，最高圆单位在原裂极首次非p幂迫p|h(C)且所得类在p/惰极全裂；完整p^{h−1}精度失败则迫p|h(C)或C全部单位在唯一一次p处满足Wieferich。h=2只需普通C类数测试；高h再给一个不满足同余的真实单位。加v_p h(L)=v_p h(F)便得q≥p^h(p−1)+1，允许射影域有任多p类/无限塔。C判别仅受原K及正三次支撑控制，|disc C|≤1000时h(C)≤38。
 
 **R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression**（已证明）：[完整证明](results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md)。任意预先给定整数N及有限原虚二次K表，都有正自然密度的证书素q≡1(mod N)，且q在每个K主裂，同时避开全部原p>37的α¹²=1射类测试。新公共范数一局部惯性元解除R2109原有限Frobenius兼容前件，不再限制N的判别式/类群相交。由此单真极族J=1728+d(s/q^N)²在该唯一极的整个projective N-torsion可平凡，同时所有p>37均满射；真实Tate单位与有限比较旧R2109§10已明引、不重计。一般原曲线的极不必为证书，未达总量词。

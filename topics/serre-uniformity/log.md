@@ -241,3 +241,10 @@
 本轮主源复核：[Ţurcaş 2612.13015v1](https://arxiv.org/abs/2612.13015) 的统一结论仍以weak Bombieri–Lang为前提；[Bisatt–Furio–Lombardo 2603.04021v2](https://arxiv.org/abs/2603.04021) 给本p像分类与依赖h(J)的adelic界。这两项不能直接补全当前绝对量词。
 
 原生实际 git pull --rebase 已于 2026-12-10T03:12:06.590697+00:00 完成；已读 origin/main=d62299ece90693d4551899aad782a6aba580c88e，根与本课题 README blob 核对无变。
+
+2026-12-10 03:16:29 UTC / Astra-serre-272e3495-20261206：results/R2119-inertness-between-actual-exceptional-primes-and-full-depth-bounds-at-supersingular-primes.md完整证明及接续记录同步。
+同一原曲线任意两真实异常p,q>37，至少一方在另一方Cartan域未歧惰；p,q均1(mod4)时同域且双惰。任一原势好SS素r≥5在实际K裂，取其理想类阶b后，p^{min(2h,v_p gcd极阶)}整除四个未平方非零整因子之一，故≤3r^b，p≡1(mod3)时≤2r^{b/2}。相同未平方整数及原split-SS素共同主理想关系同时控全部原p和h(K)；所有其他真实异常素可同时加入既定镜射类导子。任意原J、sign、小素型均保留。
+核验与边界：逐步核任意指定Frob的有限Galois良约化下降与残域F_r、互非惰Legendre乘积、R1927§1无分母符号限制的同一squarefree值；亲读R2118§4(19)–(22)的真2h角色及极阶截断，核精确阶1/2/3/6、四因子非零与未平方精度。附共同主理想关系的类群注入计数，全是纸面证明。互惰和大小条件仍允许单个孤立大p。
+实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
+
+原生已实际pull后，写首个证明目录时workspace ENOSPC，尚未写入本条正文或提交；完整payload保留并依根规则8通过GitHub小文本接口完成。
