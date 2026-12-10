@@ -188,6 +188,13 @@ def main():
         for n,q,l,k,budget,guard in [(27,42,2,3,16,.12),(37,54,3,5,22,.16)]:
             fit=Surface(word,c0,n,q,l,k,guard)
             start=np.array([prev.get(key,0.) for key in fit.keys])
+            if not prev:
+                # Make genuine physical odd-angle and transverse perturbations;
+                # the D2 starting surface alone has no linear odd-mode forcing.
+                for j,key in enumerate(fit.keys):
+                    rad,harm,phase,axis=key
+                    if rad==0 and (harm,phase,axis) in [(1,0,2),(2,1,0),(3,0,1)]:
+                        start[j]=.016*(-1)**axis
             # Central derivative check of this new residual, with the original
             # deterministic input and a dense direction covering every column.
             direction=np.cos(.273*np.arange(len(start))+.29)
