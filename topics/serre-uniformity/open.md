@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case**（已证明）：[完整证明](results/R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case.md)。K=Q(√−3) 的任意原曲线、任意分母，每个 3p 双奇中心非 CM 系统均迫实际不可约四维 Artin 扭的正号中心零。原射影域上直接指定三分划扭和标量，中心阶至少二。
+
 **R2119-an-unavoidable-elliptic-contact-on-the-original-curve-without-neighbors**（已证明）：[完整证明](results/R2119-an-unavoidable-elliptic-contact-on-the-original-curve-without-neighbors.md)。任意原异常层均有 q≥5 异于 p 在原曲线上接触 0 或 1728。逐系统非挠与严格局地化可去掉所有二邻附件；全部 9p 奇中心系统的原二乘二 Kummer 非零无好扭要求。
 
 **R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact**（已证明）：[完整证明](results/R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact.md)。三个固定 Cardano 对给指定侧秩零的充要条件。真实全局二扭使加深的对角特征含符号相等；(2,9) 必有 q|s²+s+1 在 Q(√−3) 分裂、指数非三倍且 q≥p⁴/4。
