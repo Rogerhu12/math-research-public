@@ -178,3 +178,5 @@
 - [原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。
 
 - [奇支撑同物的原始临界足](./results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md#directed-curvature-on-the-old-raw-near-focal-point)，48539171764在原已证>.99982413479的位置把1/8物的真实主率比严压至<.996192。
+
+- [真抛物口两整子午线的线性支撑与实供体](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)。保曝光、双宏和全管，实两长差由>.765降至[.0381,.0749]。
