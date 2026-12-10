@@ -40,3 +40,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - The verified0a95 local state feeds a new complete49-mode rectangular sparse QR, with the full113-bit nonlinear gate and new independent radii.
 - Old ten local updates are retained history; the live root H/open now point to the actual0.076 and2e7/82e97 inputs, with the full prior H archived.
 - #80 recovery passed the sole actual read and small write66dbc22f; native dual pulls continued through04:43 with unchanged README blobs.
+
+### 2026-12-10 04:50:46 UTC — restore bootstrap corrected before any joint physical step
+- 48472695926 stopped at a duplicated inline conditional in exact artifact restoration, before source execution; no optimization or geometry was performed.
+- The one duplicated condition is removed, while source39149a16, all actual member hashes, full nonlinear gates and target settings remain fixed.

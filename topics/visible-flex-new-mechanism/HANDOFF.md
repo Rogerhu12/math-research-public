@@ -23,7 +23,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：**74be9fc1/48442688105/art16356062153** 的 **2e7b42d1** 已23进一步实体步，独Gram.326119、466504足焦.980873、D2.83899495、P.01064875。**35496bbd/48454583201/J148839167799** 同物真嵌套385→1180继续；仅109旧足存件＋全部候选极点可恢复，旧11255工作足未存。不可借理想芯管证。nominal腰标>.8591146804，建设D2.86/rho.286/焦.99/P.005。
 
-[三正材图与全盘能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：旧12+18+13步真末 **82e97f10/art16362532317**，同2e7像、密独Gram.209640924，各层Lip<.8；旧43步不重。**48467948013/art16365061617** 全盘三网能对flat至[.9567501,1.0453324]、1180形导差分6.40e−10，非连续障碍。新 **39149a16/48472695926** 联立同2e7背景/三图的全材谱＋全能和真实接触，首次恢复步骤失败、零科学，修后继续。
+[三正材图与全盘能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：旧12+18+13步真末 **82e97f10/art16362532317**，同2e7像、密独Gram.209640924，各层Lip<.8；旧43步不重。**48467948013/art16365061617** 全盘三网能对flat至[.9567501,1.0453324]、1180形导差分6.40e−10，非连续障碍。新 **39149a16/48472695926** 联立同2e7背景/三图的全材谱＋全能和真实接触，首次48472695926仅恢复语法失败、零科学；已去重复条件，同39149源/输入唯一重启。
 
 实均H两密径2.913798/2.912310仍未获D0预算。**fb2108c7/48471902258** 修初511角Gtt门失败，先真实二喷核/角精化后价固定压高参照。完整旋转面reach等于完整正负径截线reach，连续证待付；完整同g全时仍欠。
 

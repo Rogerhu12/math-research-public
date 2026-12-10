@@ -81,11 +81,11 @@ jobs:
                   assert len(names)==1
                   restored=archive.read(names[0])
               actual=hashlib.sha256(restored).hexdigest()
-              if sha:if sha:assert actual==sha
+              if sha:assert actual==sha
               (target/member).write_bytes(restored)
               print('RESTORED_EXACT_MEMBER',art,member,len(restored),actual,flush=True)
           PY
-      - name: Evaluate new whole-disk energies and their complete physical shape derivatives
+      - name: Continue actual physical fields with full mapped metric and boundary-energy constraints
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
