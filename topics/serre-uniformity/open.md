@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
+
 **R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels**（已证明）：[完整证明](results/R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels.md)。任意两大高斯层三次核不同则两互补导子各 ≫P^{4exp(2/3)/9−ε}，不要求两层相对 P 的幂次下界。对全体 U>1 得 U≫P^{2exp(2/3)/3−ε}，剥掉全部系数后仍有效增长。
 
 **R2119-the-whole-gaussian-level-at-nontriple-positive-contact**（已证明）：[完整证明](results/R2119-the-whole-gaussian-level-at-nontriple-positive-contact.md)。实际高斯域、正三次接触 U>1。任意已达层合积 P 给有效 U≫P^{4exp(2/3)/9−ε}。同四次部、同三次核、两者均同的子积分别有更强指数。正接触合支撑剥掉全部所选系数仍有效增长。

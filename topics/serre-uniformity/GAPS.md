@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
+
+活跃部分不假设二标像。U=1 时对整条 P 的更高判别式幂界仍用非有效估计。以上下界均容许可变大支撑。
+
 **R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels**（已证明）：[完整证明](results/R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels.md)。任意两大高斯层三次核不同则两互补导子各 ≫P^{4exp(2/3)/9−ε}，不要求两层相对 P 的幂次下界。对全体 U>1 得 U≫P^{2exp(2/3)/3−ε}，剥掉全部系数后仍有效增长。
 
 此界允许所有活跃层，并未给 U 上界。四次差异是否还能独立迫使正接触增长关联全局支撑下界。
