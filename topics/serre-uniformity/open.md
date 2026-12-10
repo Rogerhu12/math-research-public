@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level**（已证明）：[完整证明](results/R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level.md)。任意类数、K 非 Eisenstein 且 J 非有理立方，同域全层积 P 必有 |D_K|∏_{q≥5,3∤v_qJ}q≫P^{4−ε}。删尽所选系数素后的正接触与分母总根积 ≫P^{3−ε}。不限制极点数或判别式。
+
+尚无一般的外支撑上界，Eisenstein 域和有理立方仍需不同的输入。 用低阶实际旋转在 p 的降导子及权一 CM 点零数限制可变外支撑。
+
 **R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes**（已证明）：[完整证明](results/R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes.md)。带号 4p 投影在任意奇数个指定真极的整个二次 Cassels 矩阵，由 Q(√p) 中的单位、理想生成元及剩余符号绝对给出，无需参考二扭或未知模形式系数。非奇异即排除原点。
 
 奇异情形可能对应非平凡 Selmer 核，原 Mordell–Weil 秩尚待控制。 识别真实曲线的局部标记对该矩阵核的进一步限制。
