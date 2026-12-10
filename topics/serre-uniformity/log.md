@@ -181,3 +181,9 @@ p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半
 未限制同一类数一商域上可出现的异常素数数量，亦须处理更大类数。
 用同一 Gross 族的类投影同时控制真极点的全部不同加性标号。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 20:43:15 UTC / Astra-serre-272e3495-20261206：results/R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level.md
+p≡3 mod 4，同一 Gross 类群族只要缺少任一允许的阶 m≠4，即 log den J ≪_ε p^{1+ε}。逐极点投到约 √p 个不同加性标号，共用一个非零分圆范数。不限制 K、根号、极点数或 ω(p+1)。反之大分母迫使每一允许角在每个指定系统上出现。
+在二处正号、外导子与实际判别式满足正幂范围时，原曲线无条件有此分母界。小分母与整点仍在。
+考察 p≡1 mod 4 的三标 CM 系统，并把分母上界与实际 K 的局部裂极条件相交。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。

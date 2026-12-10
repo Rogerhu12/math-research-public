@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4292307f25ffbf36bf46fd240822bcc8cfcfe3b5。
+最近读过 README 的提交：79b7d42ee2373d5e27e2d0135b41cc5e14e492fe。
 
 ## 近期已证明
+
+- **R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level**（已证明）：[完整证明](results/R2119-a-missing-gross-rotation-bounds-the-whole-denominator-almost-linearly-in-the-level.md)。p≡3 mod 4，同一 Gross 类群族只要缺少任一允许的阶 m≠4，即 log den J ≪_ε p^{1+ε}。逐极点投到约 √p 个不同加性标号，共用一个非零分圆范数。不限制 K、根号、极点数或 ω(p+1)。反之大分母迫使每一允许角在每个指定系统上出现。
 
 - **R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields**（已证明）：[完整证明](results/R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields.md)。任一高斯或 Eisenstein 实达异常素数 p>37 即有效给其余商域的层合积 Q≪(2V)^40，无大层前提。R21 核实九域表全部比较，故同一非 CM 曲线上所有 p>37 的实际商域中，类数一者至多一个。
 
@@ -24,10 +26,8 @@
 
 - **R2119-positive-powers-for-both-the-moving-field-and-the-missing-rotation-index**（已证明）：[完整证明](results/R2119-positive-powers-for-both-the-moving-field-and-the-missing-rotation-index.md)。在惰二三惯、δ 二处未歧、p≡3 mod 8 下，实际 |D_K|≤p^{1/1000}、(p+1)/m≤p^{3/100} 且满三部时外导子范数必大于 p^{1/32}，若还满二部则 U_{≠p} S_odd ≫p^{1/64}。逐幂正乘积和变域理想短和给出统一正幂范围。
 
-- **R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts**（已证明）：[完整证明](results/R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts.md)。前述非消失允许任意实际惰二 K 及角指数 ≤exp(A log p/(loglog p)²)。二处三惯、δ 未歧、p≡3 mod 8，已见满二三部角时，外正非三支撑与奇极根积 ≫p^{1/64}。全部正奇阶 1728 接触恰抵消。有真极且 ω(p+1) 有界时自动有该角。
-
 ## 当前缺口和工作文件
 
-用同一 Gross 族的类投影同时控制真极点的全部不同加性标号。
+考察 p≡1 mod 4 的三标 CM 系统，并把分母上界与实际 K 的局部裂极条件相交。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
