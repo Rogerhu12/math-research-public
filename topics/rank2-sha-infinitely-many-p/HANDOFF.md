@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3afd614fa01f9e330bc6a14ff9965b685dde1003
+最近读过的提交：a4ba4d79006ae5569b57b0838024b3c2d6d48a5f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1738补证：One split prime attaining the full Selmer order in both tame directions
-
-同一分裂素数的两个独立方向可同时取到完整 Selmer 阶，并在任意指定深度读出原二次及更高矩。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
-
 ### R1739：The ordinary Mellin quotient is outside the field of finite translations in residue characteristic
 
 原普通 Mellin 商模研究素数不在有限平移代数的分式域里，任何非平凡有限滤波后非零筒数仍趋于无穷。[完整证明](results/R1739-the-ordinary-mellin-quotient-is-outside-the-field-of-finite-translations-in-residue-characteristic.md)。
@@ -49,3 +45,7 @@
 ### R1742：The first Cassels pairing determines every elementary divisor of the cyclic point norm on the first primitive line
 
 原首个 Cassels 配对行相对于分裂提升行的位置完全区别循环第二层的范数亏损零、一、二。[完整证明](results/R1742-the-first-cassels-pairing-determines-every-elementary-divisor-of-the-cyclic-point-norm-on-the-first-primitive-line.md)。
+
+### R1743：Exact compact Selmer multiplicity one for every high wild character over each fixed split field
+
+固定驯域上各充分高反分圆角色在紧 Selmer 群和点群中均恰有一份，新层相对范数簇的整个通常主部有限。[完整证明](results/R1743-exact-compact-selmer-multiplicity-one-for-every-high-wild-character-over-each-fixed-split-field.md)。

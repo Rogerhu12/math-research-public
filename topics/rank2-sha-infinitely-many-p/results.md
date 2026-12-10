@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1743（Exact compact Selmer multiplicity one for every high wild character over each fixed split field）**。固定驯域上各充分高反分圆角色在紧 Selmer 群和点群中均恰有一份，新层相对范数簇的整个通常主部有限。[完整证明](results/R1743-exact-compact-selmer-multiplicity-one-for-every-high-wild-character-over-each-fixed-split-field.md)。
+
 - **R1742（The first Cassels pairing determines every elementary divisor of the cyclic point norm on the first primitive line）**。原首个 Cassels 配对行相对于分裂提升行的位置完全区别循环第二层的范数亏损零、一、二。[完整证明](results/R1742-the-first-cassels-pairing-determines-every-elementary-divisor-of-the-cyclic-point-norm-on-the-first-primitive-line.md)。
 
 - **R1741（Every original elementary divisor from one actual relative point and all its odd tame moments）**。单个真实相对点在每个奇数驯次数的最小赋值给原循环因子长度的截断部分和，除去整除度后恢复原提升子空间。[完整证明](results/R1741-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md)。
