@@ -35,3 +35,8 @@ s≥N0·A(X0−ρN0)−|A(X0−2ρN0)|eN−eX−eNeX−ρeN²。
 ## 原生执行
 
 源码：[实际位置完整几何](../scripts/r940_bound_the_complete_geometry_of_the_actual_shared_position_hard_shoulder_and_its_cylinder.py)，Git blob 25eef1c1b39d2684a16e783ad20e987ac8347f78。参数只指定同一成员、64角胞批量和2.86径规。新执行不重复旧科学步；实际回执与未解地址将在本页续记。
+
+
+## 已完成的字面位置全胞回执
+
+Run48485968673/J148944795885（触发e440bdc2c4234801c3507c15d28b83af17b26538）完整检查1191936胞，零未解。ρ|κ|<.911832044、正流支撑>.184234348、2|X|<2.794007321、第一形最小特征值>.992618721。新科学核26.892597814s；art16371034908、2323B，ZIP1068fb597dac5de5016559de71893d46c549ab183d50954cd035b987d35798f8。完整正式结论见[同一硬肩与柱](../results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)。只付该固定区域，外帽与冻结共g闭族仍欠。

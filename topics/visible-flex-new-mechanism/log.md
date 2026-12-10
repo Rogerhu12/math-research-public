@@ -112,3 +112,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 ### 2026-12-10 06:15 UTC — 字面604完整几何
 
 新增同一604位置的六喷Bernstein全胞核；只封硬肩/反射/柱，区别理想GC旧管，不重已付三Gram。源25eef1c1，外帽与固定g闭族未付。
+
+### 2026-12-10 06:37 UTC — 全胞几何与实际K48三步
+
+604硬肩/柱1191936胞0余，新连续四门cad1702a已推。K48+六径控三内部步返394f3bab，闭Gram1.09005e−6失败；保0a95、不重三步。#81退避后根实读/写恢复。

@@ -12,7 +12,7 @@
 
 [完整角均值的C²极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)及48476015896已严证实际2e7b字面二喷c*∈(429.0910074746403,429.0910074746405)>0；同三层O(r⁵)正材图的均值极点C²已付。其余全径Q正性、精确高度积分、整个有号经线法管和同g闭族继续独立付价。
 
-**当前根的真实输入**：[紧凑0.076新末](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)为48469747454的 **0a95a0a7**（K24/N260、β=.1095201883081），独闭Gram5.77354e−7；全49模态corrector仍7.90070e−5，宏弦仅.0404042。完整稀疏QR三阈同方向、零新步；512/768位已证真残非算术。6fe4f308从同0a95精确扩到K48/97模并释放六个实际径规控制，双非线性库共修，不重旧两步或失败的.077八步。完整固定g族、冻结精化和宏量仍须另付，低采样Gram不能替代。
+**当前根的真实输入**：[紧凑0.076新末](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)为48469747454的 **0a95a0a7**（K24/N260、β=.1095201883081），独闭Gram5.77354e−7；全49模态corrector仍7.90070e−5，宏弦仅.0404042。完整稀疏QR三阈同方向、零新步；512/768位已证真残非算术。6fe4f308真扩K48/97模与六径控后收三内部步394f3bab，完整线残约.335但闭Gram1.09005e−6失败；原0a95保基线，下一只把394当步长/正规化修复输入，.0765/.077未执行，不重三步。完整固定g族、冻结精化和宏量仍须另付，低采样Gram不能替代。
 
 [长肩当前真物及三个完整正材图](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：**2e7b42d1**＋**82e97f10**保同像/腰二喷，旧43材步已收密Gram.209640924；新全盘能三网至[.9567501,1.0453324]且1180真形导已核。39149a16的八真步已返defda36f，独谱误.20680110、焦.99494832；eb9ebecc从其6952/127保留足修几何后续六步。35496bbd的23真步返20711329，独谱误.29282808但独焦1.01189524>1；32f9950a只把该物作为修复输入，保2e7旧几何基线。直接均值参考D约2.9123不改善预算，改高度的每个固定参考都须自付全域极点、曲率、直径与双足。以下旧尾/端口是已登记历史，不作为当前重算任务。
 

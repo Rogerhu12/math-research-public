@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/三README查差及发布成功后核退旧48436649078，根逐步骤亲核成功。原8ae463c0/2470ecfe每20min双pull、320min，约09:43 UTC到期，08:40前续；旧链见归档。
 
-无电脑/attach，依根§8小文本connector＋native。App若403全组停≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原64报告清理24e55a1d及纯词法JSON维护02254de0保全部源/参数/普通历史，后者净省987792B至198933564B；实际数据不删、不重科学。完整清单、#80恢复、旧回执和本轮全部原文见[本次完整H归档](notes/2026-12-10-handoff-before-continuous-geometry-of-the-literal-position.md)。题<200MB、H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#81末拒06:21:18，根06:33:45独读、cad1702a实写恢复；再403全组停≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原64报告清理24e55a1d及纯词法JSON维护02254de0保全部源/参数/普通历史，后者净省987792B至198933564B；实际数据不删、不重科学。完整清单、#80恢复、旧回执和本轮全部原文见[本次完整H归档](notes/2026-12-10-handoff-before-continuous-geometry-of-the-literal-position.md)。题<200MB、H<10KB/open<30KB。
 
 [本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。当前[结果索引](results.md)保最近结论，完整旧索引链接仍保留。
 
@@ -19,13 +19,13 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [本轮前完整H](notes/2026-12-10-handoff-before-the-exact-polar-map-and-complete-precision-audit.md)保所有旧父/退役/失败，不重旧步。
 
-[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：f75c20a5/48469747454/art16366526384保 **0a95a0a7**，q=.076、β=.1095201883081、K24N260，811×568闭Gram5.77354e−7、弦.0404042，完整PDE残7.90070e−5。后.077八步失败；新feca2828/48475685595/art16368915249直接QR三阈同eb5995a2方向，113-bit线残.99908594、零新步，1327点残7.95382e−5。802374b8/48480769461/art16369692083补全512/768-bit：真峰7.95382e−5、113差范<1.083e−26，非算术。新6fe4f308精确补K48/97模并释放6真径g控制，双非线性库共修；旧cde为备份，fcb16只是同物新序列化。β仍建设变量。
+[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：保 **0a95a0a7**（q=.076/K24N260，闭Gram5.77354e−7/弦.0404042）；固定径规QR零新步、512/768位证残非算术。6fe4f308/48482833905/art16372367481真扩K48并释放6径控，完整线残.33732→.33456，三新内部步返 **394f3bab**，β=.11863364、独残7.93279e−5，但闭Gram1.09005e−6失败，仅为后继修复输入；.0765/.077未跑，不重三步。26880305只是0a95的补零序列化。完整固定g/宏仍欠。
 
 [长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：74be9fc1/48442688105/art16356062153的 **2e7b42d1**，23旧步后独Gram.326119、466504足焦.980873、D2.838995、P.01064875。**35496bbd/48454583201/art16369415163** 真385→1180后23新步存 **20711329**，独Gram.29282808但594431足焦 **1.01189524>1**，仅为修复输入；保2e7几何基线，新32f9950a从207及17112/349足与全部试点先修几何（6新步），重新独查，未转移任何管价。建设D2.86/rho.286/焦.99/P.005；nominal腰标>.8591146804。
 
 [全材图/能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：原12+18+13步 **82e97f10/art16362532317** 同2e7像，密独Gram.209640924。48467948013/art16365061617三网真能至[.9567501,1.0453324]、1180形导FD6.40e−10。**39149a16/48475047335/art16371010943** 8真物步返 **defda36f**：独Gram.20680110、能[.96094815,1.04077128]、451567足焦.99494832、D2.85629025；新eb9ebecc从defda恢复6952/127足先修焦，再6步整谱/能；终物D限放到3.05，初D0≤2.86另须严付，不重复8步。
 
-均H初径2.91231仍无2.86预算。**fb2108c7/48471902258** 先真实二喷/角精化，再压高参照；整正负经线reach恒等式已证。[真极点及第四材图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：bd12cb09/48476015896真c*>429.0910074746403，均值极点C²成立。65cbc1ed/48477757372/art16369367790的 **bdb9608f** 在82e97后接固定η=.025 Cartesian图，||Dφ−I||<.019966718、实际极点谱误<1.948e−17；58975点全峰.209423094不变、近极环降2.181e−5，原密峰仍保。物像/能恒同；新物须重价其极jet。完整g闭族/冻结精化/整径管仍欠。另25eef1c1逐604真实六喷Bernstein封硬区/柱新几何；理想GC管不迁。
+均H初径2.91231仍无2.86预算。**fb2108c7/48471902258** 先真实二喷/角精化，再压高参照；整正负经线reach恒等式已证。[真极点及第四材图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：bd12cb09/48476015896真c*>429.0910074746403，均值极点C²成立。65cbc1ed/48477757372/art16369367790的 **bdb9608f** 在82e97后接固定η=.025 Cartesian图，||Dφ−I||<.019966718、实际极点谱误<1.948e−17；58975点全峰.209423094不变、近极环降2.181e−5，原密峰仍保。物像/能恒同；新物须重价其极jet。完整g闭族/冻结精化/整径管仍欠。另[604硬区/柱新连续证](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)48485968673/art16371034908全1191936胞0余，ρ|κ|<.911833、P>.184234、D<2.794008；外帽未付。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

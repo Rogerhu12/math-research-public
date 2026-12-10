@@ -62,3 +62,6 @@
 
 - The selected world 11 reduces the fixed-product and marked-period peaks and supplies the frozen initial metric for a joint material and physical step. [Full result](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)
 - Five saved rotations of the ruled quarter meet the same zero-time focal contact with their original initial diameter cap. [Full result](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)
+
+- [字面604硬肩和中柱全连续几何](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)：1191936胞0余，ρ|κ|<.911833、P>.184234、点径<2.794008，外帽仍欠。
+- [K48和六实际径规列的真三步](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：线残降至.335，但394f3bab闭Gram1.09005e−6未过；0a95仍保基线。
