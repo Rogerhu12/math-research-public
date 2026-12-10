@@ -200,6 +200,38 @@ def diagonal_rotation_certificates(target):
     return output
 
 
+def scalar_class(numerator, denominator, exponent):
+    """Compare the rational power class with the subspace on 2, 3 and 5."""
+    from math import gcd
+
+    common = gcd(numerator, denominator)
+    numerator //= common
+    denominator //= common
+    sign = -1 if numerator * denominator < 0 else 1
+    numerator, denominator = abs(numerator), abs(denominator)
+    local = {}
+    for prime in (2, 3, 5, 7):
+        order = 0
+        while numerator % prime == 0:
+            numerator //= prime
+            order += 1
+        while denominator % prime == 0:
+            denominator //= prime
+            order -= 1
+        local[prime] = order % exponent
+    value = numerator * denominator**(exponent - 1)
+    lower, upper = 0, 1
+    while upper**exponent <= value:
+        upper *= 2
+    while lower + 1 < upper:
+        middle = (lower + upper) // 2
+        if middle**exponent <= value:
+            lower = middle
+        else:
+            upper = middle
+    return {"sign": sign, "local": local, "other_is_power": lower**exponent == value}
+
+
 def main():
     target = toda_seventh()
     primitive_target = primitive(target)
@@ -217,6 +249,8 @@ def main():
         "rational_orbits": orbit_records(target),
         "permutation_certificates": permutation_certificates(target),
         "diagonal_rotations": diagonal_rotation_certificates(target),
+        "cubic_determinant": scalar_class(-int(target[0]), int(target[315]), 3),
+        "quadratic_rotation": scalar_class(-int(target(-1)), int(target[315]), 2),
         "multiplicity_one": origin_data(simple),
         "multiplicity_one_without_49_torsion": origin_data(simple_without_torsion49),
     }
