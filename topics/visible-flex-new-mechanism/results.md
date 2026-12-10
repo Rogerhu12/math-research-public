@@ -234,3 +234,4 @@
 - [A true half-step normal envelope on the fixed initial tensor and the attainable material jet under both curvature bounds](results/R940-a-variable-normal-envelope-of-a-parallel-center-has-an-exact-full-Gram-and-two-signed-focal-tests.md).
 
 - [任三维世界位移的有限焦距与双足凸约束](results/R940-projecting-on-the-original-tangent-plane-gives-finite-convex-curvature-and-two-point-tests-for-an-arbitrary-world-displacement.md)。
+- [The full two-sided metric window for one free spatial height](results/R940-the-two-sided-metric-window-for-one-spatial-height-has-an-explicit-support-and-a-global-path-test.md) gives the exact oriented support on every active eigenline branch, a global fixed-boundary Lipschitz criterion, and a construction using both directed path potentials on a changed waist cap.

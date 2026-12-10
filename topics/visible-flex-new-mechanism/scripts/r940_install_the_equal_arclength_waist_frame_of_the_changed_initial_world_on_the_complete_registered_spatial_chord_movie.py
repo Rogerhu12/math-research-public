@@ -158,6 +158,107 @@ def linecheck(W,rim,t,co):
     two=np.max(abs(np.stack(((yp[:,1]-ym[:,1]),(up[:,1]-um[:,1]),(up[:,2]-um[:,2])),axis=1)/(2*h)-x[:,3:]))
     if one>2e-5 or two>1.5e-3:raise ArithmeticError(('Cartesian six-jet of the transported new rim',one,two))
     return [float(one),float(two)]
+def height_support(e,ds,vertical,direction,eps):
+    # e and ds are the eigenvalues and orthonormal eigendirections of the whitened horizontal metric.
+    a,b=e.T;c=1-eps;d=1+eps;U=np.maximum(0.,d-a);V=np.maximum(0.,d-b)
+    ok=(b>=c-2e-13)&(b<=d+2e-13);p,s=np.einsum('nij,ni->nj',ds,direction).T
+    eigheight=np.einsum('nij,ni->nj',ds,vertical)
+    p=p*np.where(eigheight[:,0]>=0,1.,-1.);s=abs(s)
+    up=np.hypot(np.sqrt(U)*p,np.sqrt(V)*s);sol=up.copy()
+    active=ok&(a<c);P=np.maximum(0.,c-a);Q=np.maximum(0.,b-c)
+    seg=active&((Q<2e-14)|(V<2e-14))
+    sol[seg]=p[seg]*np.sqrt(np.where(p[seg]>=0,U[seg],P[seg]))
+    i=np.flatnonzero(active&~seg)
+    if len(i):
+        u,vv,pp,qq,xx,ss=U[i],V[i],P[i],Q[i],p[i],s[i]
+        Y=np.sqrt(np.maximum(0.,u-pp)/(pp/qq+u/vv));good=xx>=0
+        y=np.minimum(Y,vv*ss/np.maximum(up[i],1e-300))
+        neg=~good;rat=ss[neg]*np.sqrt(qq[neg])/(-xx[neg]*np.sqrt(pp[neg]))
+        den=np.sqrt(np.maximum(1e-300,(1-np.minimum(1.,rat))*(1+np.minimum(1.,rat))))
+        y[neg]=np.where(rat>=1,Y[neg],np.minimum(Y[neg],np.sqrt(qq[neg])*rat/den))
+        left=np.sqrt(pp*(1+y*y/qq));right=np.sqrt(u*np.maximum(0.,1-y*y/vv))
+        sol[i]=xx*np.where(good,right,left)+ss*y
+    return sol,ok,active
+def height_basis(y,v,hi):
+    from numpy.polynomial import Polynomial
+    from math import comb
+    s=np.clip(y/hi,0.,1.);on=(y>0)&(y<hi);p=Polynomial([0.,1.]);q=Polynomial([1.,-1.])
+    r=[64*comb(4,j)*p**(j+3)*q**(7-j) for j in range(5)]
+    g=[np.stack([f.deriv(i)(s)/hi**i for f in r],axis=1)*on[:,None] for i in range(3)]
+    m=np.arange(1,8);a=TAU*v[:,None]*m;cs,sn=np.cos(a),np.sin(a)
+    u=[np.c_[np.ones(len(v)),cs,sn],np.c_[np.zeros(len(v)),-m*sn,m*cs],np.c_[np.zeros(len(v)),-m**2*cs,-m**2*sn]]
+    return np.stack([(g[i][:,:,None]*u[j][:,None,:]).reshape(len(v),-1) for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))],axis=1)
+def height_network(W,t,lo,hi,n=43):
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import bellman_ford,NegativeCycleError
+    rs=np.unique(np.r_[np.linspace(0.,hi,9),lo]);ii,jj=np.meshgrid(np.arange(len(rs)),np.arange(n),indexing='ij')
+    node=(ii*n+jj);edges=np.vstack((np.c_[node[:-1].ravel(),node[1:].ravel()],np.c_[node.ravel(),np.roll(node,-1,axis=1).ravel()]))
+    x=edges[:,0];y=edges[:,1];Y=rs[x//n];v=(x%n)/n;dY=rs[y//n]-Y;du=((y%n)-(x%n))%n/n
+    s,ww=np.polynomial.legendre.leggauss(5);s=(s+1)/2;ww=ww/2
+    qy=Y[:,None]+dY[:,None]*s;qv=(v[:,None]+du[:,None]*s)%1
+    q=W.any(t,np.c_[qy.ravel(),qv.ravel()]);z=q.z;T=q.inv@z[:,1:3];eh,axes=np.linalg.eigh(T[:,:,:2]@T[:,:,:2].swapaxes(-1,-2));vheight=T[:,:,2]
+    # Evaluate directions in the g-orthonormal material frame, with the original units of v.
+    w=Points(W.F.W.p,qy.ravel(),TAU*qv.ravel()).w
+    dirs=np.stack((w[0]*np.repeat(dY,len(s)),TAU*w[1]*np.repeat(du,len(s))),axis=1)
+    dirs=np.linalg.solve(q.inv.swapaxes(-1,-2),dirs[:,:,None])[:,:,0]
+    qinv=abs(np.linalg.eigvalsh(T@T.swapaxes(-1,-2))-1).max(axis=1)
+    bd=np.r_[node[0],node[-1]];xy=np.c_[rs[bd//n],(bd%n)/n];H=W.any(t,xy).z[:,0,2].copy();H-=H[0]
+    # Prescribing only the waist and the outer circle permits every height change supported between them.
+    count=node.size;start=np.r_[x,y,np.full(len(bd),count),bd];end=np.r_[y,x,bd,np.full(len(bd),count)]
+    rows=[];potential=None
+    for eps in np.unique(np.r_[1e-6,.001,.005,.02,.05,.1,.2,.35,.55,.75,min(.995,qinv.max()+1e-6)]):
+        upper,ok,active=height_support(eh,axes,vheight,dirs,eps);back,_,_=height_support(eh,axes,vheight,-dirs,eps)
+        inside=qinv<=eps-5e-10;vv=np.einsum('ni,ni->n',dirs,vheight)
+        if inside.any() and max(np.max(vv[inside]-upper[inside]),np.max(-vv[inside]-back[inside]))>3e-8:
+            raise ArithmeticError('height which satisfies the full tensor is outside the proposed support')
+        info=dict(epsilon=eps,locally_empty=int((~ok).sum()),locally_active=int(active.sum()))
+        if ok.all():
+            costs=np.r_[upper.reshape(-1,len(ww))@ww,back.reshape(-1,len(ww))@ww,H,-H]
+            # Floating cost allowance for an entirely numerical path diagnostic. No interval enclosure is implied.
+            C=coo_matrix((costs+3e-10,(start,end)),shape=(count+1,count+1)).tocsr()
+            try:
+                dmax=bellman_ford(C,indices=count,directed=True);info['negative_cycle']=False
+                if potential is None:
+                    dmin=-bellman_ford(C.T.tocsr(),indices=count,directed=True)
+                    potential=(.5*(dmax+dmin))[:count]
+            except NegativeCycleError:info['negative_cycle']=True
+        rows.append(info)
+    coords=np.c_[np.repeat(rs,n),np.tile(np.arange(n)/n,len(rs))]
+    old=W.any(t,coords).z[:,0,2].copy();old-=old[0]
+    correction=np.zeros(75)
+    if potential is not None and t!=0.:
+        d=potential-old;B=height_basis(coords[:,0],coords[:,1],hi)
+        # Fit the integrated potential with spatially clamped C2 functions and curvature regularization.
+        A=np.vstack((B[:,0],.0015*B[:,3],.001*B[:,4],.003*B[:,5],.06*np.eye(75)))
+        correction=np.linalg.lstsq(A,np.r_[d,np.zeros(len(A)-len(d))],rcond=2e-7)[0]
+    return dict(time=t,actual_height_peak=float(max(qinv)),horizontal_pointwise_floor=float(max(abs(eh[:,1]-1))),trials=rows),correction
+class Higher:
+    def __init__(self,W,coef,amp):
+        self.base=W;self.F=W.F;self.c=W.c;self.s=W.s;self.coef=coef;self.amp=amp;self.hi=W.hi;self.cache={}
+    def changed(self,t,q,y,v):
+        from copy import copy
+        a=copy(q);a.z=q.z.copy()
+        if t:
+            ids=np.flatnonzero(y<self.hi)
+            if len(ids):
+                B=height_basis(y[ids],v[ids],self.hi);dz=(B@at(t,self.coef))*self.amp
+                D=np.zeros((len(ids),6,3));D[:,:,2]=dz
+                a.z[ids]+=normalized(Points(self.F.W.p,y[ids],TAU*v[ids]).w,D)
+        return a
+    def any(self,t,xy):
+        xy=np.asarray(xy);return self.changed(t,self.base.any(t,xy),xy[:,0],xy[:,1])
+class HeightAudit(bank.Audit):
+    def __init__(self,W,base):
+        self.W=W;self.base=base;self.g=base.g;self.save={}
+    def model(self,t):
+        t=float(t)
+        if t not in self.save:
+            q=self.base.model(t);self.save[t]=self.W.changed(t,q,q.y,q.v)
+        return self.save[t]
+class SameGraph(bank.Graph):
+    def __init__(self,W,base):
+        self.W=W;self.e=base.e;self.i=base.i;self.j=base.j;self.L=base.L;self.lower=base.lower;self.y=base.y;self.v=base.v;self.pts={}
+
 def main(root,aux,out):
     W,rim,co,tab,save=restore(root,aux);r=bank.RNEW
     fd=linecheck(W,rim,.57,co)
@@ -197,9 +298,40 @@ def main(root,aux,out):
     for t,y,v in save['kept']:kept.setdefault(float(t),set()).add((y,v))
     zero=np.zeros_like(co);tt=np.unique(np.r_[TIMES,tab['time'],np.linspace(0.,1.,31)])
     res=A.aggregate(zero,tt,G,E,kept,True,20)
-    meta.update(independent=res,kept=[[t,*p] for t,loc in kept.items() for p in sorted(loc)],
+    if W.F.O.fixed:W.F.O.fixed.clear()
+    curved.cache.clear();W.cache.clear()
+    meta.update(independent=res,kept=[[t,*p] for t,loc in kept.items() for p in sorted(loc)],all_factorization_maximum=max([fac]+curved.errors));dst.write_text(json.dumps(meta))
+    hc=[];hh=[]
+    for t in TIMES:
+        desc,corr=height_network(curved,float(t),lo,hi);hh.append(desc);hc.append(corr)
+    hc=np.array(hc)
+    meta.update(height_proposed_coefficients=hc.tolist(),height_network=hh);dst.write_text(json.dumps(meta))
+    print('ORIENTED FINITE HEIGHT EXTENSION DIAGNOSTIC ON EACH TRUE HORIZONTAL PROJECTION',hh,flush=True)
+    meta.update(independent=res,height_network=hh,kept=[[t,*p] for t,loc in kept.items() for p in sorted(loc)],
                 all_factorization_maximum=max([fac]+curved.errors))
     dst.write_text(json.dumps(meta))
+    # Reuse the measured outer geometry and all saved rejected focal addresses for every finite spatial move.
+    trials=[]
+    for f in (1.,.5,.25,.125,.0625,.03125):
+        V=Higher(curved,hc,f);B=HeightAudit(V,A);sg=0.;sk=0.
+        for t in tt:
+            t=float(t);q=B.model(t).values(zero[0]);sg=max(sg,q['gram']);sk=max(sk,q['focus'])
+        for t,coords in kept.items():
+            q=V.any(t,sorted(coords)).values(zero[0]);sg=max(sg,q['gram']);sk=max(sk,q['focus'])
+        trials.append((sg+3*max(0.,sk-.993),f,sg,sk))
+        B.save.clear()
+    meta['height_trials']=trials;meta['height_accepted']=False;dst.write_text(json.dumps(meta))
+    m0=res['gram']+3*max(0.,res['focus']-.993)
+    for merit,f,g,k in sorted(trials):
+        if merit>=m0-1e-6 or g>res['gram']+.0001 or k>res['focus']+.0001:continue
+        V=Higher(curved,hc,f);B=HeightAudit(V,A);GG=SameGraph(V,G);EE=bank.MatrixEnergy(V,26,69)
+        candidate=B.aggregate(zero,tt,GG,EE,kept,True,20)
+        meta['tested_height']=candidate
+        if candidate['score']<res['score']-2e-6 and candidate['gram']<res['gram']+.0001 and candidate['focus']<res['focus']+.0001:
+            meta.update(height_accepted=True,height_fraction=f,independent=candidate)
+            res=candidate
+        break
+    meta['kept']=[[t,*p] for t,loc in kept.items() for p in sorted(loc)];dst.write_text(json.dumps(meta))
     print('COMPLETE NEW POSITION AND FIXED MATERIAL INITIAL METRIC INCLUDING ALL CURRENT NETWORK CHORDS AND BOUNDARY ENERGIES',
           res['gram'],res['focus'],res['contact'],res['network_peak'],res['energy_peak'],res['worst_focal'],flush=True)
 if __name__=='__main__':main(*(Path(p) for p in sys.argv[1:4]))
