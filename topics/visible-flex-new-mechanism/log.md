@@ -656,3 +656,9 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 coupled-transport-and-signed-lids-of-the-literal-tilted-waist.yml，用于在负口真扫座两边同时比较平移与圈向联络。
 
 - A [真实标架](results/R940-a-frame-test-in-the-moving-meridian-gauge-recovers-the-whole-position-equations-without-integrating-the-gaussian-curvature.md) 非恒半径的稠密区两联络加横长与整度量等价；平台须另付切向漂移。
+
+- A [真扫角整盘](notes/2026-12-10-the-full-required-angular-sweep-in-the-physical-two-lid-problem-and-its-southern-focal-peak.md) 双盖真实扫迹在窄领误差<1.23e−15，独谱.06458/.06305、南焦1.00808。
+- A [实回路捷径](notes/2026-12-10-a-real-flat-return-can-pass-the-local-tube-sample-and-still-force-a-cross-time-shortcut.md) κ×.967首个225相样带闭合误差<2.4e−14，R=.928的异时弦4.908与短路2.640冲突。
+- A [实移回带](notes/2026-12-10-the-physical-return-is-moved-to-avoid-forced-four-ball-shortcuts.md) 24长225相回带另查454点76相的捷径比最高.88237；较强四心分离仍缺.00212。
+- A [双刚口回程](notes/2026-12-10-an-actual-periodic-return-between-two-rigid-openings-and-the-short-path-test.md) 20.5长双平口225相闭合误差<3.15e−14，初相采样内球迫径8.68459，452标四球未见冲突。
+- A [四式实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md) 偶卷带337相最大闭合误差1.89e−12，双缘516点法球.96845、初相内球迫径8.74069；补盘未验。
