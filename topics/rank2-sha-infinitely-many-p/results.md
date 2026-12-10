@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1683（A perfect finite plane in the pure deep tower）**。指定深行同时保留一阶障碍，纯深整塔的可除 Selmer 对偶自由秩一，有限商恰为一对满深度因子。[完整证明](results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md)。
+
 - **R1682（Common deep conductors preserving the original finite factors）**。同一组指定深行可配多个初始素位。消去有理点平面后，所有深斜率和混合域保留整个正号限制单射及全部原有限因子。[完整证明](results/R1682-common-deep-conductors-preserving-the-original-finite-factors.md)。
 
 - **R1681（Nonzero primitive Heegner layers at every depth from one shallow conductor）**。用一条浅导子和任意深的其余导子，在每条深斜率上至少有 p−1−ρ 个混合方向给真非挠迹、本原秩一及整个本原主部零。[完整证明](results/R1681-nonzero-primitive-heegner-layers-at-every-depth.md)。
