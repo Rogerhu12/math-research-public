@@ -28,7 +28,7 @@ def bump(z, a, r):
     return v*v.sq(), -6*v.sq()[:,None]*x/radius2
 
 
-def lower_stretch(c, hw, prepared, raw_derivative, sf):
+def lower_stretch(c, hw, prepared, raw_derivative, sf, weight=bump):
     # c encloses the exact center; J is the material derivative on the complete original box.
     layers,anchors,radius,beta = prepared
     z = c
@@ -40,8 +40,8 @@ def lower_stretch(c, hw, prepared, raw_derivative, sf):
         g = [D.at(box)[:,0] for D in deriv]
         if A is not None:
             for j,a in enumerate(anchors):
-                val = val-bump(z,a,radius)[0]*A[j]
-                gd = bump(box,a,radius)[1]
+                val = val-weight(z,a,radius)[0]*A[j]
+                gd = weight(box,a,radius)[1]
                 for d in (0,1): g[d] = g[d]-gd[:,d]*A[j]
         J[axis] = [J[axis][a]+isum(g[d]*J[d][a] for d in (0,1)) for a in (0,1)]
         zz=[z[:,0],z[:,1]];zz[axis]=zz[axis]+val;z=stack(zz)
