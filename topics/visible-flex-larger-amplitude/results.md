@@ -199,3 +199,7 @@
 ## R1602 — one exact metric entry on both complete S4 connecting annuli
 
 [R1602](results/R1602-the-complete-circumferential-metric-on-the-macroscopic-s4-saddle-sphere.md) preserves the entire angular metric on both complete connecting annuli of the R1595 macroscopic sphere, every metric entry on the three prescribed pieces, the initial $D_0<1.835$, the full material change $>.2148D_0$, and the image separation. The changed closed surfaces have uniform positive reach. The target whole tube and the two remaining pointwise entries, transverse speed and shear, still require one common solution. [Physical five-state trials](notes/2026-12-10-r1602-physical-rim-clocks-and-both-remaining-metric-entries.md).
+
+## R1603 — the full pole stroke on the fixed thick root
+
+[R1603](results/R1603-curvature-and-the-macroscopic-two-cap-pole-stroke.md) bounds the pole distance on every exact target-reach completion of the R1599 terminal caps by $10.82612$. From the fixed rotational reference, their coherent mode-two differentiable launch must first shrink the distance: its quadratic coefficient lies in $(-.042744,-.035397)$. The target terminal chord near $10.2022$ lies within the bound. [Complete finite annulus and cap developments](notes/2026-12-10-r1603-finite-polar-stroke-and-whole-annulus.md) preserve the circumferential metric but miss radial speed; a finite whole isometric movie remains open.
