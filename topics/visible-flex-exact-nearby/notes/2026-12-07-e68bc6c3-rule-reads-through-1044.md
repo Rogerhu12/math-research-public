@@ -84,3 +84,15 @@
 - 06:46 host中断的rebase未完；恢复后先存local main/中断base两recovery refs再quit机械中断，核六文与base同，重建/tmp索引并接回main；全部新科学已由663206保全。尚未来得及再次pull，host又离线，继续同域原式和接口fresh树核验；失败不计实际pull。
 
 - 2026-12-10 07:07:41 UTC；接口逐fresh HEAD@8c6030c47471eca20504e3dadcc474fc3c57df34核根b9484a599d60e395cafa7258690df32bca330fc2/整题1fc1d3d5c6155a39dbc6036beecb70cf0934a172，题规7e2b93d66ee7dc61b0962cd6f2545dceb01daf12保持。host原生不可用时保完整同题内容接最新main，接口核不计实际pull；最近root实际成功仍06:45:33，恢复即续。
+
+- 2026-12-10；root读取并独核run48490772209完整1114153B表及13930B的54条实际pull JSON（SHA256 57e1a480af657bb8aeb1f27e78a442d9c99b627421187130fb28cfcea8b396f6）；job/side/attempt唯一，13个实际HEAD，时间06:51:45.299630832Z至06:59:46.351616965Z，根/题双blob全部仍b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。root核prepare真实日志及已审固定RULECHECK生成数据；不声称逐读54个完整job日志。覆盖795B SHA256 ef8ded10baa21fd3264cf5c11ba52aa76ba83203c85e218f37c15024e371670d逐字/hash核过。54条是CI实际pull，非root本地pull。
+
+- 2026-12-10 07:22 UTC；首次safe-CAS更新被并发main拒后，root立即恢复丢失的/tmp索引（六个保留工作文件逐个与HEAD原blob一致）并原生pull --rebase；fetch因ENOSPC失败，不记成功pull。随即复查fresh main、两规及整题再推。另root读17元job148968373155完整886行日志，实际pull 07:08:03.369255102Z@b83df6132a67f4f911e0da7c2736959ec8ca149c、两规同；完成上传artifact16375363263，全部指标过。
+
+- 2026-12-10 07:24 UTC；第二次nonff后立即原生pull --rebase，fetch取到4f4e1cb8e87f083c59a4b4f0299222a4f865bec1且工作树/index最终clean，但lazy blob读取ENOSPC使命令返回128；不记成功pull。随后HEAD根/题两规再核同原blob。REST限流时继续本地推导及原生重试。
+
+- 2026-12-10T07:28:48.868405+00:00；原生blob:none sparse实际pull --rebase @f7f92dc02c033c44dd0bf6f560a16c57c104b4d5；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T07:29:17.843251+00:00；原生blob:none sparse实际pull --rebase @3ab98a517a1feed789d32b130d82f28f0ff31264；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T07:30:01.400534+00:00；原生blob:none sparse实际pull --rebase @afb9cb8d1e222b82df2d5041fafb6c78a063d4b7；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。

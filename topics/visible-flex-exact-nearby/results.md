@@ -58,3 +58,9 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [三真实外端的完整Dirichlet比较](notes/2026-12-10-e68bc6c3-R633-a-Dirichlet-comparison-on-the-physical-exterior-elements.md)：原0/141/4118真实物理三Hess分别<(.000969931,.000361700,.000236171)/(.000039918,.000140255,.000020335)/(.000506801,.000406054,.000182392)，八槽均过.001，连此前五元共八处。全弱Gauss/两真端/33核/七高度/P5补项、两high与原参数/gauge/phase保留，9分支6002B实JSON39da2e…9189存全分支。全4119只读102原图ZIP/52严格覆盖分片，19pilot实重测；17真紧支元完整旧价保留待补。仅指定源已测元，非全强球/全逆/raw零。两独立WF随附；旧density-one重复actual改固定原文索引，27门/全typed域/原科学与执行可恢复，主证明不变。
 
 - [17真紧支元的完整物理比较](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)：3142..3158八槽全过.001，max<.000893799465在3147。完整ξ三导、held在方程/最终jet、P5补项、两参数/gauge/phase均计；原两graph和section39哈希、双branch metric比较全核。6035B实JSON f7333117…89c6及复用全扫group9的独立WF已存。三外端CI48490772159逐字复现6002B原JSON。旧SP/NW两重复actual保完整固定原文、独立primary/科学/执行和失败Neumann；全域余项及uniform强球/全逆仍续。
+
+## 同一物理压力的有号响应与全4119指定源合账（2026-12-10，e68）
+
+[有号压力原证](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)在原固定场保两个真实时间方向、完整均值、全非均值及真根冠。第一插入−B(V_A)≥.00004420 I；高Galerkin的全λ路径L65536下界>.0512483，实际λ1全中间阶J=2^20/L65536的导数下界>.0512483787。13403真交行给I_F<2.273284e−6、I_C<1.486825；全signed质量<33，curvature上界25.331。root独立Q180/BigInt实跑55个严格门，四件原文/源/实际JSON按完整Git与SHA256核过。这些定理不提供原61386完整边值逆，也没有把有限Galerkin结论转成全λ全空间结论。
+
+[全4119覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)与[54次真pull收据](notes/r508_physical_material_integral/r633-all-annular-rules.json)已由root读取全部实际表核验：52连续片无漏/重，原2620通过，合原同场17紧支元为2637，余1482；失败槽Hss1481/Hst2，其余六槽全过。最大Hss .0041301352667196985@1229，Hst .0015728065107609118@4116。完整1114153B表SHA256 e30b78e71202a4c53c94295ffed417a3223e6679c3def2446c13253fca30bbcf；54收据SHA256 57e1a480af657bb8aeb1f27e78a442d9c99b627421187130fb28cfcea8b396f6，属于run48490772209。该指定源的余单元继续联合定价；全源强球另证。17独立run48493032754的全部136槽同过，但38槽有1 ULP差，不能把两输出写成字节相同。
