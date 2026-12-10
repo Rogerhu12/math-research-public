@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：1c556c5f18e0fef0f1b37783af0eeb8ed69b2cc4。
+最近读规：78e7107b4afcdd5485fefe955e188bf1354baf67。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -52,3 +52,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 闭角真解至两根的空间标架和曲率](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)，同一单值化输入南北整腿位置差<.000030854/.000007632，形算子差<.082571/.006047。
 
 - **已证明** [R634 闭角体两根两轴严格分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)，同一真解南北根Q−q₀在0分别>1.157/.182，在π/3分别<−.233/−.166，正侧邻口亦然。
+
+- **已证明** [R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)，每张正盘全幅迹的邻域可用扇区迹在未匹配方向中各消一实量。

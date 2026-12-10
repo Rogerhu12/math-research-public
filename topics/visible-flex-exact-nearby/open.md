@@ -28,6 +28,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)须证真实来向与接收落入同一分支，仍有全函数条件。
+
 [两根两轴分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)给两正侧实际开领的严格介值条件，须接全部角向。
 
 [闭角真解的逐元标架与形算子](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)相对展开参考已有空间管，尚须证嵌入与两翼全匹配。

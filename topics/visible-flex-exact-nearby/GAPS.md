@@ -123,3 +123,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 闭角真解至两根的空间标架和曲率](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)，已控同一闭角负环带到两真根，仍缺整球与相位。
 
 [R634 闭角体两根两轴严格分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)，分居条件已核，仍要同盘全圈接合。
+
+[R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)，须证真实来向与接收落入同一分支，仍有全函数条件。
