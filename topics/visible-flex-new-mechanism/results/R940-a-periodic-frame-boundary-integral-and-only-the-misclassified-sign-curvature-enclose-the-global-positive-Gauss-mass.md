@@ -1,0 +1,11 @@
+# A boundary integral and the opposite-sign errors enclose the positive Gauss mass
+
+On an oriented immersed periodic torus let $u,v$ denote material coordinates and $D=K\sqrt{\det g}$. For any union $U$ of registered grid rectangles, irrespective of how its cells were selected,
+$$
+\int_{T^2}D_+=\int_{\partial U}\omega+\int_U(-D)_++\int_{T^2\setminus U}D_+.
+$$
+Use the global oriented orthonormal frame starting with $e_1=F_u/|F_u|$ and put $\omega=-e_2\cdot de_1$. Direct differentiation of the orthonormal frame gives $d\omega=K\,dA$. The other two terms charge only the places where the signed curvature disagrees with the chosen mask. In particular $\int_{\partial U}\omega$ alone is a lower bound independently of every sampled sign.
+
+Write $E=F_u^2$, $S=F_u\cdot F_v$, $G=F_v^2$, $J=\sqrt{EG-S^2}$ and $v_\perp=F_v-(S/E)F_u$. For the original quintic position $\omega_i=-v_\perp\cdot F_{ui}/J$. The actual positional conformal map scales the metric by $1/w^2$, where $w=1-2b\cdot F+|b|^2|F|^2$. Thus its frame connection is $\omega+*d\log w$. For $l=\log w$, the two components of $*dl$ are $(S l_u-E l_v)/J$ and $(G l_u-S l_v)/J$. A common positive spatial scale does not alter the connection. An odd normal support preserving the material Gauss map also preserves the signed Gauss measure. These last statements do not transport the numerical measure to a world operation which changes the Gauss map.
+
+For the actual endpoint computation, a numerical midpoint chooses a periodic $154\times174$ mask on each surface. Its value serves only to select the trial domain. Opposite orientations cancel at every internal mask edge, including both material periods. On each remaining edge the original six interval Bernstein jets give an outward interval for the displayed one-form on a true one-dimensional segment. The only two-dimensional intervals accumulated are those for the opposite-sign density. Every original pixel has its own refinement allowance, so resolving an early small patch does not leave all later pixels at their initial hulls. The directed output is the boundary interval plus the opposite-sign interval, including all unresolved widths. The earlier direct integral on these surfaces left the positive masses overlapping.
