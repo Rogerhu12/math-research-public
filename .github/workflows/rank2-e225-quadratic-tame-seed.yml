@@ -1,0 +1,33 @@
+name: Original E225 quadratic twist two-descent seed
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-e225-quadratic-tame-seed.yml
+
+permissions:
+  contents: read
+
+jobs:
+  descent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends --yes -qq pari-gp
+      - name: Read the complete two-descent and the rational two-torsion
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp -fq <<'GP' | tee descent.txt
+          E = ellinit([0,0,0,0,225]);
+          R = ellrank(E,0,[[-6,3],[6,21]]);
+          T = elltors(E)[1];
+          print("curve=[0,0,0,0,225]; descent=", [R[1],R[2],R[3]], "; torsion_order=",T);
+          if([R[1],R[2],R[3],T] == [2,2,0,3], print("CERTIFIED: two-Selmer dimension two"));
+          GP
+          grep -Fx 'CERTIFIED: two-Selmer dimension two' descent.txt
