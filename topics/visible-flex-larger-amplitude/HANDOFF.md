@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 22ba7825c411d90fdddfc6df3acc1966fe0213c8
+Latest README comparison: be30b47b23ff7ba37cebddefc0af224f84eb5050
 
 Previous fixed-input results R1584 through R1591, including the R1585 sign correction, are indexed in [results](results.md). The mixed curvature response for increasing z is +Y sin(jq), reversed for decreasing z. R1590 excludes the specific R1586 hard terminal; R1591 supplies the closed S4 moving patches used in R1595. R1594 fixes a thick 2/3 root and excludes the mirrored waist-antipode witness.
 
@@ -25,3 +25,5 @@ Previous fixed-input results R1584 through R1591, including the R1585 sign corre
 [R1600 supplement](results/R1600-supplement-a-whole-thick-motion-with-an-exact-finite-dihedral-waist-belt.md) gives the same initial sphere a closed, strong-spatial-$C^2$ movie whose whole reach stays at least $.329>.1D_0$, with a noncongruent image and full $E(3)$ material distance at least $.664>.20243D_0$. One positive-width waist belt and open disks about both poles preserve the exact full initial metric throughout. The remaining common-metric problem is confined to the two compact intervening annuli. All 32 outward numerical Cauchy transports stopped before the pole audit.
 
 [R1601](results/R1601-the-full-connection-residual-controls-a-closed-fourfold-movie-and-its-tube.md) turns the full Gauss and both Codazzi errors on the very same R1600 metric into a closed Cartesian motion with a free waist and exact terminal mirror. Residual norms $1.7\cdot10^{-8}$ and $1.7\cdot10^{-13}$ suffice respectively for 1 ppm and $10^{-11}$. Additional angular derivative, curvature and north development support bounds guarantee reach at least $.328$. The [three global finite-amplitude trace solves](notes/2026-12-10-r1601-whole-dihedral-metric-and-trace.md) miss the residual threshold. The joining rings still need the same fixed metric.
+
+[R1602](results/R1602-the-complete-circumferential-metric-on-the-macroscopic-s4-saddle-sphere.md) preserves the entire angular metric on both complete connecting annuli of the R1595 macroscopic sphere, every metric entry on the three prescribed pieces, the initial $D_0<1.835$, the full material change $>.2148D_0$, and the image separation. The changed closed surfaces have uniform positive reach. The target whole tube and the two remaining pointwise entries, transverse speed and shear, still require one common solution. [Physical five-state trials](notes/2026-12-10-r1602-physical-rim-clocks-and-both-remaining-metric-entries.md).
