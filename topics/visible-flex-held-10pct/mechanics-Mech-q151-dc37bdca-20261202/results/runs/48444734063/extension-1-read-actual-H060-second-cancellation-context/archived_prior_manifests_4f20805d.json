@@ -1,0 +1,8 @@
+{
+  "source_commit": "62106ae7101731bb5363182282f92908947886dc",
+  "retained_current_manifest": "results/runs/48444734063/extension-1-read-actual-H060-second-cancellation-context/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2212,
+  "tracked_directory_before_bytes": 199227672,
+  "registry_sha256": "d72d6433da3950ec85ae7630dea02a4773873e4ac583f743a414242ee4db4a21"
+}
