@@ -32,6 +32,8 @@
 
 [紧凑帽增弦](notes/2026-12-10-the-physical-chord-grows-but-the-free-radial-mean-nearly-collapses.md)：弦标增.00015后独谱6.667e−7，径比.12016至2.12321，下一预测未过。
 
+[有拐点整肩逆转角方程](results/R940-a-folded-turning-coordinate-carries-both-signs-of-the-actual-radial-Codazzi-system-with-one-integrated-null-product.md)：全径Codazzi化为两定速加同一积分漂移；折点沿特征线走，异号导数积可积，变号腰不能直接释放二喷。
+
 ## B global：保留真扫圆腰，改变负径规
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。

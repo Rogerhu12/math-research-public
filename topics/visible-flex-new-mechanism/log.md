@@ -446,3 +446,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[整肩第二漏焦](notes/2026-12-10-smooth-two-sided-penalties-on-the-complete-long-shoulder-improve-the-area-but-miss-a-second-waist-focus.md)：真步30+40，独谱.080601、半径1.46393、焦工作.98212而独立1.02425。
 
 - A：[紧凑帽增弦](notes/2026-12-10-the-physical-chord-grows-but-the-free-radial-mean-nearly-collapses.md)：弦标增.00015后独谱6.667e−7，径比.12016至2.12321，下一预测未过。
+
+- A：[有拐点整肩逆转角方程](results/R940-a-folded-turning-coordinate-carries-both-signs-of-the-actual-radial-Codazzi-system-with-one-integrated-null-product.md)：全径Codazzi化为两定速加同一积分漂移；折点沿特征线走，异号导数积可积，变号腰不能直接释放二喷。
