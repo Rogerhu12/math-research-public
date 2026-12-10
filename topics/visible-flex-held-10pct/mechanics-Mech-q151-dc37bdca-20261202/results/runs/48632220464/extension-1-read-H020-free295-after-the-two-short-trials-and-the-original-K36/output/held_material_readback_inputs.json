@@ -1,0 +1,52 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_joint_trial_work_with_the_recovered_original_K36_reference_4f20805d.py",
+    "f0f52fb9d20d4f94dc2ae982cb7a80085f20e951078ae5860a4583a3800e3200"
+  ],
+  "execution_wrapper": [
+    "scripts/contact_H020_continue_both_physical_trials_with_the_recovered_original_K36_reference_4f20805d.py",
+    "ab1f5eb8df12d704c926e33ea969343e7ca5fef0216546878b6c27dc07ab52bb"
+  ],
+  "execution_plan": [
+    "parameters/contact_H020_verified_K36_and_the_current_14_step_trial_pair_4f20805d.json",
+    "ce0f547b95e616281b4f49fab24a11d4d67bdbc3f803848cf4b4a8173a5567bc"
+  ],
+  "delegate_reader": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "numerical_producer_role": "The original 0aed numeric entry owns the model, candidates and source audits; the execution wrapper is registered separately.",
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_original_total_secants_14_steps_after_607_at_1540tiles_4f20805d.json",
+    "aff6b3af4ea708f770dedce239cf85776d904825e5e602d942b453bf322c2edc"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_verified_K36_and_the_current_14_step_trial_pair_4f20805d_job.json",
+    "ae49c7238e3882fec776c4161c852a4d96845a1ee35eb5aa1f6571a5dd4709e8"
+  ],
+  "expected_execution": [
+    48572713522,
+    149244904237,
+    "97f97e3b9e10a7d907bbc8785b01ee34efcd61a3"
+  ],
+  "archive": {
+    "run_id": 48572713522,
+    "job_id": 149244904237,
+    "source_commit": "97f97e3b9e10a7d907bbc8785b01ee34efcd61a3",
+    "archive_id": 16450410198,
+    "archive_name": "q151-extension-48572713522-1-H020-free295-14steps-two-full-material-sums-after-687",
+    "archive_bytes": 4889692,
+    "archive_sha256": "65d5d21ab1110da9d3bafc0fbfb350ee3f1e2f8b8466c5809180caa27f2e64fd"
+  },
+  "original_manifest": null,
+  "solver_step": "failure"
+}
