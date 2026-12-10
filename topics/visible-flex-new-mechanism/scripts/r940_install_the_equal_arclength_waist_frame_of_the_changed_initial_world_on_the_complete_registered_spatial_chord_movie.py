@@ -133,7 +133,7 @@ def scorefield(z,inv,r):
     return abs(eig-1).max(axis=1),r*abs(k).max(axis=1),z[:,0,2]-r*abs(n[:,2])
 class CommonLengths:
     def __init__(self,W):self.W=W.F.W;self.field=W
-    def actual(self,y,v):
+    def tangents(self,y,v):
         F=self.field.F;pos,w0,w=self.W.world(y,TAU*v);X=raw(w,pos)
         base=X[:,1:3]*np.array([1.,TAU])[None,:,None];B=bank.basis(y,v)
         b=B[0]@F.O.rows
@@ -141,7 +141,9 @@ class CommonLengths:
         J=np.broadcast_to(np.eye(2),(len(y),2,2));H=np.zeros((len(y),2,3))
         idx,val=bank.stencil(y,v,J,H,w)
         T+=np.einsum('nik,nkj->nij',val[:,1:3],self.field.s[idx])*np.stack((w[0],TAU*w[1]),axis=1)[:,:,None]
-        return T@T.swapaxes(-1,-2),None
+        return T
+    def actual(self,y,v):
+        T=self.tangents(y,v);return T@T.swapaxes(-1,-2),None
 class Paths(bank.Graph):
     def __init__(self,W,data):
         self.W=W;p=data['coord'];edges=data['edges'];e=edges[np.all(edges>0,axis=1)]
@@ -149,6 +151,51 @@ class Paths(bank.Graph):
         z=p[1:];self.y=np.maximum(0.,1.-np.sum(z*z,axis=1));self.y[self.y<1e-12]=0.
         self.v=np.arctan2(z[:,1],z[:,0])/TAU;self.pts={}
         zz,_=self.native(0.);self.lower=2*bank.RNEW*np.sin(np.minimum(np.pi/2,bank.mag(zz[self.i]-zz[self.j])/(2*bank.RNEW)))
+def phase_frame_bounds(W,rim,graph,data):
+    # The initial LC parallel map is ordinary sphere transport on its measured Gauss path.
+    p=data['coord'];edges=graph.e+1;bd=data['index']
+    ids=np.flatnonzero(np.isin(edges[:,0],bd)&np.isin(edges[:,1],bd));I=edges[ids]
+    u=np.arctan2(p[bd,1],p[bd,0])%TAU;inv={int(i):k for k,i in enumerate(bd)}
+    steps=CommonLengths(W)
+    def evaluate(n):
+        omega=[];nzmax=0.;jump=0.
+        s=np.linspace(0.,1.,n+1)
+        for j in range(0,len(I),10):
+            e=I[j:j+10];x=p[e[:,0],None,:]*(1-s[None,:,None])+p[e[:,1],None,:]*s[None,:,None]
+            rr=np.sum(x*x,axis=2)
+            if np.min(rr)<1e-14:raise ArithmeticError('an odd subdivision must avoid the material pole')
+            y=np.maximum(0.,1.-rr);v=np.arctan2(x[:,:,1],x[:,:,0])/TAU
+            T=steps.tangents(y.ravel(),v.ravel());N=np.cross(T[:,0],T[:,1]);N/=bank.mag(N)[:,None]
+            N=N.reshape(len(e),len(s),3)
+            ez=np.array([0.,0.,1.]);V=ez[None]-N[:,0,2,None]*N[:,0];V/=bank.mag(V)[:,None]
+            nzmax=max(nzmax,np.max(abs(N[:,[0,-1],2])))
+            for k in range(n):
+                x0,x1=N[:,k],N[:,k+1];co=np.einsum('ni,ni->n',x0,x1);rot=np.cross(x0,x1)
+                if min(co)<-.96:raise ArithmeticError('underresolved initial normal arc')
+                jump=max(jump,np.max(np.arccos(np.clip(co,-1.,1.))))
+                h=np.cross(rot,V);V+=h+np.cross(rot,h)/(1+co[:,None])
+            Z=ez[None]-N[:,-1,2,None]*N[:,-1];Z/=bank.mag(Z)[:,None]
+            angle=np.arctan2(np.einsum('ni,ni->n',N[:,-1],np.cross(Z,V)),np.einsum('ni,ni->n',Z,V))
+            omega.extend(angle)
+        return np.array(omega),nzmax,jump
+    w0,_,_=evaluate(31);w,err,jump=evaluate(95)
+    if err>2e-7:raise ArithmeticError(('the actual rim normal is not horizontal',err))
+    r=bank.RNEW;lim=graph.L[ids]/r;out=[];idx=np.array([[inv[int(i)],inv[int(j)]] for i,j in I])
+    for t in np.unique(np.r_[TIMES,np.linspace(0.,1.,13)]):
+        z=rim.rim(u,float(t));nu=-1j*z[:,1]/abs(z[:,1])
+        theta=abs(np.angle(nu[idx[:,1]]/nu[idx[:,0]]));a=abs(w)
+        added=np.sqrt(a*(4*np.pi-a))-theta
+        phi=a/2;B=[];phase_axes=np.linspace(-np.pi,np.pi,257)[None,:]
+        for delta in (phi,phi+np.pi):
+            x=np.broadcast_to(phase_axes,(len(phi),phase_axes.shape[1]))
+            ar=np.arccos(np.clip(np.cos(theta/2)[:,None]*np.cos(x+delta[:,None]),-1,1))
+            B.append(2*np.sqrt(np.maximum(0.,np.max(ar*ar-x*x,axis=1))))
+        bridge=np.minimum(B[0],B[1]);req=np.maximum.reduce((theta,added,bridge));ii=(req/lim).argmax();kk=((req-theta)/lim).argmax()
+        out.append(dict(t=float(t),maximum=float(req[ii]/lim[ii]),normal_angle_alone=float(np.max(theta/lim)),closed_great_circle=float(np.max(np.maximum(theta,added)/lim)),spinor_bound=float(np.max(bridge/lim)),
+                        largest_addition=float((req[kk]-theta[kk])/lim[kk]),pair=I[ii].tolist(),pair_with_largest_addition=I[kk].tolist(),
+                        length=float(graph.L[ids[ii]]),alpha=float(a[ii]),theta=float(theta[ii])))
+    return dict(paths=len(I),normal_closure_vertical=err,normal_mesh_jump=jump,angle_difference_two_meshes=float(max(abs(np.angle(np.exp(1j*(w-w0)))))),
+                sampled_rows=out,scope='necessary for exact fixed g; no claim of a directed numerical bound or of connection stability at one ppm')
 def linecheck(W,rim,t,co):
     y=np.array([.01212,.02813,.05109,.08433]);v=np.array([.00934,.23411,.47487,.72124])
     def vals(y,v):
@@ -294,6 +341,9 @@ def main(root,aux,out):
     data=np.load(next(aux.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
     W.cache.clear();W.F.jet_cache.clear();W.F.any_cache.clear();W.F.O.fixed.clear()
     curved=Spliced(W,rim,co,lo,hi);G=Paths(curved,data);E=bank.MatrixEnergy(curved,26,69)
+    normal_routes=phase_frame_bounds(W,rim,G,data);meta['initial_parallel_frame_and_all_terminal_normal_angles']=normal_routes
+    dst.write_text(json.dumps(meta));print('COMPLETE NEW REGULAR WAIST NORMAL AND THE INITIAL MATERIAL PARALLEL VECTOR',
+          normal_routes['paths'],normal_routes['angle_difference_two_meshes'],max(normal_routes['sampled_rows'],key=lambda a:a['maximum']),flush=True)
     A=FullAudit(curved,63,193,.387);kept={}
     for t,y,v in save['kept']:kept.setdefault(float(t),set()).add((y,v))
     zero=np.zeros_like(co);tt=np.unique(np.r_[TIMES,tab['time'],np.linspace(0.,1.,31)])
