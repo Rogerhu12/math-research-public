@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes**（已证明）：[完整证明](results/R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes.md)。带号 4p 投影在任意奇数个指定真极的整个二次 Cassels 矩阵，由 Q(√p) 中的单位、理想生成元及剩余符号绝对给出，无需参考二扭或未知模形式系数。非奇异即排除原点。
+
+奇异情形可能对应非平凡 Selmer 核，原 Mordell–Weil 秩尚待控制。 识别真实曲线的局部标记对该矩阵核的进一步限制。
+
 **R2119-variation-of-the-entire-binary-cassels-matrix-at-a-fixed-set-of-true-pole-candidates**（已证明）：[完整证明](results/R2119-variation-of-the-entire-binary-cassels-matrix-at-a-fixed-set-of-true-pole-candidates.md)。固定任意奇数个候选真极，带号 4p 的整个二次 Cassels 矩阵随正接触集的变化由二次剩余符号显式给出。非奇异即排除原点；任意交替矩阵均可由二扭实现。
 
 实现性指辅助二扭。原点只可能具有其中奇异矩阵，尚未证明全部实际矩阵非奇异。 研究奇异核在真实原点和二标根式上是否继续提升。

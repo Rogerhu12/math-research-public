@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2c8969d22e472fbd074c033f5e048e5065fc12aa。
+最近读过 README 的提交：50ee222c37814fa72b35f04e6c6ad881f7090081。
 
 ## 近期已证明
+
+- **R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes**（已证明）：[完整证明](results/R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes.md)。带号 4p 投影在任意奇数个指定真极的整个二次 Cassels 矩阵，由 Q(√p) 中的单位、理想生成元及剩余符号绝对给出，无需参考二扭或未知模形式系数。非奇异即排除原点。
 
 - **R2119-variation-of-the-entire-binary-cassels-matrix-at-a-fixed-set-of-true-pole-candidates**（已证明）：[完整证明](results/R2119-variation-of-the-entire-binary-cassels-matrix-at-a-fixed-set-of-true-pole-candidates.md)。固定任意奇数个候选真极，带号 4p 的整个二次 Cassels 矩阵随正接触集的变化由二次剩余符号显式给出。非奇异即排除原点；任意交替矩阵均可由二扭实现。
 
@@ -20,12 +22,10 @@
 
 - **R2119-sparse-nonrational-traces-across-all-attained-levels-of-a-class-number-one-normalizer-field**（已证明）：[完整证明](results/R2119-sparse-nonrational-traces-across-all-attained-levels-of-a-class-number-one-normalizer-field.md)。类数一域全部实达层合积 P 的同时迹稀疏界。相应差角色均非主时，高斯及其余非 Eisenstein 域 U≫P^{4exp(2/3)−ε}，Eisenstein 及其余非高斯域 V≫P^{4√e−ε}。高斯 U>1 和 Eisenstein V>1 自动激活。
 
-- **R2119-binary-descent-at-a-single-true-pole-and-the-parity-of-the-split-shifted-contacts**（已证明）：[完整证明](results/R2119-binary-descent-at-a-single-true-pole-and-the-parity-of-the-split-shifted-contacts.md)。p≡5 mod 8 的带号 4p 系统，真极 r₀≡7 mod 8，正判别式 d=r₀R，R 是奇数个满足文中条件的正接触。若辅助域分裂数 s 满足 (−1)^s=(r₀/p)₄，则同源提升失败迫实际因子秩零，排除原点。
-
 ## 当前缺口和工作文件
 
-实现性指辅助二扭。原点只可能具有其中奇异矩阵，尚未证明全部实际矩阵非奇异。
+奇异情形可能对应非平凡 Selmer 核，原 Mordell–Weil 秩尚待控制。
 
-研究奇异核在真实原点和二标根式上是否继续提升。
+识别真实曲线的局部标记对该矩阵核的进一步限制。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
