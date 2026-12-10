@@ -1,4 +1,4 @@
-name: Enclose every time and both normal-ball orders for one true S4 saddle placement
+name: Fit the actual two connection annuli between broad S4 saddles and the hard belt
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,10 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_certified_saddle_placement.py, args: '0', word: directedClass0}
-          - {driver: quarter_screw_certified_saddle_placement.py, args: '1', word: directedClass1}
-          - {driver: quarter_screw_certified_saddle_placement.py, args: '2', word: directedClass2}
-          - {driver: quarter_screw_certified_saddle_placement.py, args: '3', word: directedClass3}
+          - {driver: quarter_screw_saddle_hard_closed_connector.py, args: '40 22 2 5 18 0', word: trueBoundarySaddleFourTimes}
+          - {driver: quarter_screw_saddle_hard_closed_connector.py, args: '48 25 3 6 22 1', word: trueBoundarySaddleFiveTimes}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -59,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('3a0948d49c38d93a56ae2c71ea8d1ccb5e555983',5548)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622),('f707e73e71004f17796f9553fd1f7fd78a147fcf',11936),('621e2051617302028d09caf69348d3305e7f043d',15333),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('d8572688fd81f4cdb2c72e1b8b120a5fdc01912a',8066)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -84,7 +82,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-complete-cross-normal-ball-directed-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-whole-hard-and-two-analytic-saddle-connections-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
