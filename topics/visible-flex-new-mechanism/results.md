@@ -75,3 +75,5 @@
 - [一个冻结初度量的局部精确物材联合微分](results/R940-a-single-frozen-initial-metric-has-a-local-exact-coupled-physical-and-positive-material-differential.md)：完整目标δg₀=0，真实物/正材图同一位置两喷联导；边界能材料块严格为零，双物理格逐步实价。源已保存，须绑定实际新父及通过的初球证书后运行。
 
 - [首个明确压高初球整管与腰端反例](results/R940-the-first-explicit-compressed-initial-sphere-has-a-complete-normal-tube-but-an-incompatible-waist-clock.md)：d780完整C²球D<2.858407602、reach≥.286；但单位腰速对旧硬带产生精确55744/75625谱缺陷，不作固定g₀后继。改接受保护解析硬带度量，旧证和反例均保。
+
+- [40040变量的两次实际世界续步与第三方向的保存](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)：48466367215/art16375823735，半步和八分一步在原固定靶的独网峰为.34316232、.34027921。

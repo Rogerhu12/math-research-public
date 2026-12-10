@@ -144,3 +144,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 / A：保护解析硬带度量后再接固定初帽
 新f1687911只取d780保存外部；J精确ODE/原ell登记不动，外帽首两喷由真末J/J′/J″与高度积分定义，极正则保留。Cauchy整阶Taylor尾＋单调积分界、全外胞整管、明确含腰的谱价同步执行；联合源5985b3bd只认保护硬带的新规范成员。
+
+2026-12-10 07:22 UTC　48466367215/J148879310959在220分钟封顶前实收两步；第三个已求方向随16375823735上传，完整表与ZIP哈希见[结果](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。
