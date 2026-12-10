@@ -1,0 +1,21 @@
+name: Verify Gaussian axes of the original E225 eigentable
+on:
+  push:
+    paths:
+      - topics/rank2-sha-infinitely-many-p/scripts/verify_original_225_gaussian_axis_parity.py
+      - .github/workflows/verify-original-225-gaussian-axis-parity.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          filter: blob:none
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+          persist-credentials: false
+      - name: Solve the primitive integral eigenline and read the one- and two-axis residues
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/verify_original_225_gaussian_axis_parity.py

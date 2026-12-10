@@ -411,3 +411,5 @@
 2026-12-10 01:07:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566。两固定度90 sections在同一规范扭点fiber的projective height，真N²-grid Weyl相关与Eisenstein范计数给h(F(α−1))≤(h−1)logp/2+3log(p+1)/4+ηhlogp+Oη(1)。首层值非零时得λ≤(3/4+η)(p−1)并作用于原Smith矩阵；未假定整层非零或把λ=2排除。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 01:07:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+- 2026-12-10 01:28 UTC，global。新增专用 Actions workflow，核原 E225 整 Hecke 表上高斯平方及辅助双轴的奇偶性。
