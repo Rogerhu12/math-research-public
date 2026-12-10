@@ -53,3 +53,5 @@
 2026-12-10 16:05:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The ordinary Frobenius return as a complete section。普通Frobenius回返推广到整条椭圆曲线，确定谱范数、迹方向及刚化常数。
 
 2026-12-10 16:05:27 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1628补证：The forced denominators at every native position。两型忠实对偶提升的所有本素位置都有精确强制赋值，低项亦带深分母。
+
+2026-12-10 16:08:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1630。固定负点与小判别式域族在幂次多个导子上一同读取交替标量；每一行的剩余零性相同。
