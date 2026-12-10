@@ -25,11 +25,11 @@ def pullback_six(Y, chart):
                            h[:, [0, 0, 1], [0, 1, 1]] + chart[:, 3:] @ Y[:, 1:3]), axis=1)
 
 
-def inherited(p):
+def inherited(p, expected_run=48488461370):
     B, _, saved, broad, cache_error = install(p)
     record = json.loads((p/'whole_physical_and_true_material_step_toward_the_single_frozen_first_surface_metric.json').read_text())
     bank = np.load(p/'joint_normal_and_positive_material_chart_against_the_true_initial_gram.npz')
-    if (B.bound['run'] != 48488461370 or broad['physically_selected'] != 11 or record['physical_parent'] != 11
+    if (B.bound['run'] != expected_run or broad['physically_selected'] != 11 or record['physical_parent'] != 11
             or int(bank['broad_parent']) != 11 or int(bank['denominator']) != DEN
             or float(bank['radius']) != old_radius or not np.array_equal(bank['centers'], old_centers)):
         raise ArithmeticError('frozen first metric or preceding physical registration')
