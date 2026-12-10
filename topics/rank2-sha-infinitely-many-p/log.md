@@ -17,3 +17,5 @@
 2026-12-10 02:50:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：All first-layer Weil graphs descend to a fixed integral old theta group。全 p+1 原 Weil 图以真刚化下降到固定旧整 theta 格上的有限 isometry 群；逐图核斜率在 p² 层精确为 θ 的同一原 wild 标记，保留矩阵相位和旧 2、3、5。单图/中心非零仍不能代替全部图原和非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:50:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The native sigma germ on the actual Verschiebung cover and its marked residue。在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:50:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The complete second Cartier image of the native ordinary residue。p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全部极阶小于 p²，原 y_p=0 等价整个第二 Cartier 像零。输入仍随 p 变化，不据此宣称固定连接 p-curvature 消失。完整源稿已逐字收录正式证明。

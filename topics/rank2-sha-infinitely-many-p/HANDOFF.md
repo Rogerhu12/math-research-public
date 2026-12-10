@@ -21,3 +21,9 @@
 在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 实际同步：2026-12-10 02:50:33 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **243fb16a4e12ffbaf5f250a3fffabd90db6aedf2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1567补证：The complete second Cartier image of the native ordinary residue
+
+p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全部极阶小于 p²，原 y_p=0 等价整个第二 Cartier 像零。输入仍随 p 变化，不据此宣称固定连接 p-curvature 消失。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
+
+实际同步：2026-12-10 02:50:36 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **46075a83bede15cf168dd84f3fb72c63c3a824d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
