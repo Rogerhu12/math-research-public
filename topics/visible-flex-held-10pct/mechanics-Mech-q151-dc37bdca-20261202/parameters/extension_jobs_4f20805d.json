@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 631,
+  "batch": 633,
   "jobs": [
     {
-      "name": "read-H020-original-spline-values-after-607",
-      "script": "read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+      "name": "read-H060-original-paired-measurements-after-628",
+      "script": "read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_original_spline_values_after_607_4f20805d.json",
+        "{task}/parameters/read_H060_F51_after_the_first_8_independent_paired_tiles_4f20805d.json",
         "--plan-sha256",
-        "12d7d1b73da466e145a47bff80864bd06e09936ec91e9c8fc72282b7367a7196",
+        "2dffa8d59af16a05f1f38d077c79aa0b571bef74cb6620597953b1e21a882ffa",
         "--out",
         "{out}",
         "--grid-dir",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "name": "inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments",
-      "script": "compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+      "name": "read-H080-free265-resume-step-0003-and-1937-paired-tiles",
+      "script": "read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.json",
+        "{task}/parameters/read_H080_free265_after_step_0003_and_1937_paired_tiles_4f20805d.json",
         "--plan-sha256",
-        "010f04bf134efafa972794d9913dbf25b90e8cac52a2ccd97e52bb6bf3c25a32",
+        "cfc90fe6275f6295eed462b793101c32a718b5ae9c1d75e88478c43f69f36fb8",
         "--grid-dir",
         "{grid}",
         "--out",

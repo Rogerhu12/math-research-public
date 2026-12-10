@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free265-resume-step-0003-and-1937-paired-tiles",
+  "script": "read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_after_step_0003_and_1937_paired_tiles_4f20805d.json",
+    "--plan-sha256",
+    "cfc90fe6275f6295eed462b793101c32a718b5ae9c1d75e88478c43f69f36fb8",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

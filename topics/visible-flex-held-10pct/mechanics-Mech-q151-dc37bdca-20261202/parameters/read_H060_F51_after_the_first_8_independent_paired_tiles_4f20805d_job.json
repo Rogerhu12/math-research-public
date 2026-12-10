@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-original-paired-measurements-after-628",
+  "script": "read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_after_the_first_8_independent_paired_tiles_4f20805d.json",
+    "--plan-sha256",
+    "2dffa8d59af16a05f1f38d077c79aa0b571bef74cb6620597953b1e21a882ffa",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

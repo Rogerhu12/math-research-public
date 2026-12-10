@@ -365,3 +365,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 632 — 657 的三次实测割线与历史进度复原
 
 [原始数值和来源](notes/batch632_H080_local_curvature_and_closed_progress_registry_4f20805d.json)。按所列 622 三页及 627 记录复算 −坡度×步长/实际 sᵀy，取三者最小。625 原档读回前禁止绑定；未来首个未存方向才可按实测六余弦、曲率及原接受史判别。历史进度按 c42c15de… 表在原入口前原子还原；26 件原字节、指针和入口见索引。
+
+## Batch 633 — H060 八块原序合并及 265° 的同点差
+
+[原始数值和来源](notes/batch633_first_eight_H060_and_unqualified_265_replay_4f20805d.json)。分别运行本批两项只读请求，按 562ad49c… 复算 8 块有序和、按 a8945f8c… 保留 265° 两项 exact 失败记录。不得将重复调用一致或力差很小当作已通过。
