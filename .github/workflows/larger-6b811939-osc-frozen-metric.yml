@@ -1,4 +1,4 @@
-name: Certify the true middle surface chart and both terminal endpoint charts over their full material domains
+name: Certify both actual opposite-normal endpoint tests and their integer terminal winding
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,26 +12,25 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '0', word: middleTerminalChart0}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '1', word: middleTerminalChart1}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '2', word: middleTerminalChart2}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '3', word: middleTerminalChart3}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '4', word: middleTerminalChart4}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '5', word: middleTerminalChart5}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '6', word: middleTerminalChart6}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '7', word: middleTerminalChart7}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '8', word: middleTerminalChart8}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '9', word: middleTerminalChart9}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '10', word: middleTerminalChart10}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '11', word: middleTerminalChart11}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '12', word: middleTerminalChart12}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '13', word: middleTerminalChart13}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '14', word: middleTerminalChart14}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '15', word: middleTerminalChart15}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '16', word: middleTerminalChart16}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '17', word: middleTerminalChart17}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '18', word: middleTerminalChart18}
-          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '19', word: middleTerminalChart19}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '0', word: oppositeBound0}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '1', word: oppositeBound1}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '2', word: oppositeBound2}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '3', word: oppositeBound3}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '4', word: oppositeBound4}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '5', word: oppositeBound5}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '6', word: oppositeBound6}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '7', word: oppositeBound7}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '8', word: oppositeBound8}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '9', word: oppositeBound9}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '10', word: oppositeBound10}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '11', word: oppositeBound11}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '12', word: oppositeBound12}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '13', word: oppositeBound13}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '14', word: oppositeBound14}
+          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '15', word: oppositeBound15}
+          - {driver: quarter_screw_certified_winding_of_normal_endpoint_charts.py, args: '0', word: windingProof0}
+          - {driver: quarter_screw_certified_winding_of_normal_endpoint_charts.py, args: '1', word: windingProof1}
+          - {driver: quarter_screw_certified_winding_of_normal_endpoint_charts.py, args: '2', word: windingProof2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -73,7 +72,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
