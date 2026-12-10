@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-original-ordered-paired-material-fold-671",
+  "script": "fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_final_original_ordered_material_banks_after_671_4f20805d.json",
+    "--plan-sha256",
+    "48cbe626530331b7c59c620ad081c4b3798f4b489b3bfa5b14b6ee84b81398ef",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

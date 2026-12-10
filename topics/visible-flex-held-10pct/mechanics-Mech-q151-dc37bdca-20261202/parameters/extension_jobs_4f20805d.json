@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 672,
+  "batch": 673,
   "jobs": [
     {
-      "name": "read-H080-return310-after-the-held-trial-and-fresh-pressure-directions",
-      "script": "read_H080_return310_after_the_measured_physical_trial_and_new_pressure_search_4f20805d.py",
+      "name": "read-H060-original-ordered-paired-material-fold-671",
+      "script": "fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_return310_after_the_measured_physical_trial_and_new_pressure_search_4f20805d.json",
+        "{task}/parameters/read_H060_final_original_ordered_material_banks_after_671_4f20805d.json",
         "--plan-sha256",
-        "a0169d43c755cff83e11cc70f591d987a043d859830d3b15c286280dbcb06b77",
+        "48cbe626530331b7c59c620ad081c4b3798f4b489b3bfa5b14b6ee84b81398ef",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,13 +17,15 @@
       ]
     },
     {
-      "name": "read-H080-sync657-trial-and-32-order-work-after-the-52-step-field",
-      "script": "read_H080_sync657_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+      "name": "H060-M28-reference-at-the-registered-natural-six-control-rows",
+      "script": "restore_H060_M28_reference_stiffness_at_the_observed_six_control_rows_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_sync657_after_622_with_verified_original_spline_values_4f20805d.json",
+        "{task}/parameters/restore_H060_M28_reference_stiffness_at_the_observed_six_control_rows_4f20805d.json",
         "--plan-sha256",
-        "52bfdd268cd20ec39f36cf9373fefbf69bbd6b613918896ceba60a4b84e64fee",
+        "77faaa0151e525a750b5b47b68ec677223eca9cb49c195a5a8641e5dfd9c0317",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",

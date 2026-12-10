@@ -29,6 +29,8 @@ EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
             # These read-only reductions open their own original job archives.
+            "read-H060-original-ordered-paired-material-fold-671",
+            # These read-only reductions open their own original job archives.
             "H060-original-ordered-paired-material-fold-655_658_663_669",
             # These read-only reductions open their own original job archives.
             "read-H060-original-paired-lane-3724-4436-after-643c",

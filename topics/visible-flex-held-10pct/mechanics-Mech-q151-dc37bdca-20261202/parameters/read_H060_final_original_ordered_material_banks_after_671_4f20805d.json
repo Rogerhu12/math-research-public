@@ -1,0 +1,43 @@
+{
+  "schema": "q151-H060-ordered-paired-tile-contributions-v1/aggregate",
+  "mode": "read",
+  "entry": [
+    "scripts/fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
+    "1d0536b7bf21424981cc94dd9392a19a0ce3efd94685b57f7f5abfc4b7d6e42e"
+  ],
+  "case": "read-H060-original-ordered-paired-material-fold-671",
+  "aggregate_entry": [
+    "scripts/fold_H060_verified_multi_span_material_banks_in_original_global_order_4f20805d.py",
+    "1d0536b7bf21424981cc94dd9392a19a0ce3efd94685b57f7f5abfc4b7d6e42e"
+  ],
+  "aggregate_plan": [
+    "parameters/fold_H060_F51_original_material_banks_655_658_663_669_4f20805d.json",
+    "76857b7dc7f99e93cd2d71bc4d4f9a1b54207d08eae05308f049fe6390f44608"
+  ],
+  "aggregate_job": [
+    "parameters/fold_H060_F51_original_material_banks_655_658_663_669_4f20805d_job.json",
+    "dcc9a84a62b2668419a64124fab28d2e33656a3413bab7c49e400717ef80a48d"
+  ],
+  "original_execution": {
+    "run_id": 48561385044,
+    "job_id": 149204462427,
+    "source_commit": "546ea0c1ea8bb72fff0215b9355f4b05b45aa413",
+    "attempt": 1,
+    "case": "H060-original-ordered-paired-material-fold-655_658_663_669"
+  },
+  "archive": {
+    "run_id": 48561385044,
+    "job_id": 149204462427,
+    "source_commit": "546ea0c1ea8bb72fff0215b9355f4b05b45aa413",
+    "archive_id": 16413238445,
+    "archive_name": "q151-extension-48561385044-1-H060-original-ordered-paired-material-fold-655_658_663_669",
+    "archive_bytes": 213104,
+    "archive_sha256": "b35e1f407cf2816bcfe989c6b00712c041a57686d699008433e4346fec3e6028"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  }
+}
