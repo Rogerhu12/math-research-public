@@ -1,0 +1,79 @@
+name: Larger opposing meridian harmonics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-dual-meridian-hodge.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Closed torus ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [m2-3, m2-4, m2-5]
+    env:
+      ORIGINAL_BUNDLE: b5f2211003d9d99175f73ada5e184712c5f153de
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore frozen physical and harmonic-coordinate inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/dual-meridian"
+          cd "$RUNNER_TEMP/dual-meridian"
+          python - <<'PY'
+          import base64,hashlib,json,os,pathlib,urllib.request
+          objects={'four_returns.py':os.environ['ORIGINAL_BUNDLE'],
+                   'meridian_ancestor.py':'44f354b2cd146b3acb377ffd5e6aa4ebf9d5370e',
+                   'hodge_ancestor.py':'57d58c460e5bef05e8957bcd69c88c3d61dcace7'}
+          for name,sha in objects.items():
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+sha,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=40) as f:
+                  wrapper=json.load(f)
+              data=base64.b64decode(wrapper['content'])
+              assert hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()==sha
+              pathlib.Path(name).write_bytes(data)
+              print('SOURCE',name,len(data),sha,hashlib.sha256(data).hexdigest())
+          PY
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Two complete four-return words and actual counterphased metric registration
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/dual-meridian"
+          python -u four_returns.py
+          wc -c full-return.json
+          sha256sum full-return.json
+          if test -e fixed-physical-word.npz; then sha256sum fixed-physical-word.npz; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-dual-meridian-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/dual-meridian
+          retention-days: 90
+          if-no-files-found: warn
