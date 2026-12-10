@@ -497,3 +497,5 @@
 2026-12-10 14:24:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1613补证：Independent Igusa towers in the study characteristic。密度一的研究素数上每一支有任意固定多个私有超奇异点，真实Igusa塔几何像为全乘积，Hasse对数导数行无有界复杂度关系。
 
 2026-12-10 14:24:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1614。精确提取原theta导数的惯性阶乘因子与各尾段公因数，给出移六阶已知因子的共同清分母代价。
+
+2026-12-10 14:26:53 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1611补证：All subcritical horizontal constants as Hecke means。首圈邻点平均模p恰为全部低于分歧次数的水平常数项；两型原检验只需代数参数的首圈多项式模p²。
