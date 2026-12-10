@@ -169,3 +169,5 @@
 - [R1676](results/R1676-single-circle-rigidity-from-finite-angular-height.md) proves rotational rigidity from one registered circular first jet if just the vertical height has locally finite angular bandwidth. It propagates across arbitrarily degenerate stationary radii. On a two-pole rotational metric any finite height or half squared distance of top order $j\ge2$ requires $\sup(r_s^2+r r_{ss})\ge j^2$, including complex phases.
 
 - [R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md) allows unequal heights and radii in a common single-disk swap, with a smaller exterior and a directional upper bound on every compensated displacement. [Physical tests](notes/2026-12-10-r1677-unequal-apertures.md) steer the two sides separately and continue through unit radial derivative.
+
+- [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md) excludes radial disks and nonseparating continuations under two tests on arbitrary asymmetric entrances, independent of the pole or backing. A separated filling needs an early focal point or a short geodesic perpendicular to the entrance at both ends.
