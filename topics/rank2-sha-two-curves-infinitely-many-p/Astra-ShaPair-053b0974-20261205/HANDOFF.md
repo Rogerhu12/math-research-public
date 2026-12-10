@@ -50,12 +50,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-three-hundred-ninety-eighth-supplement-all-primes-at-all-depths-and-a-common-determinant-divisor.md)：G1 失败恰在每个大 p 每个 n 两行均至少 $2(1+v_p n)$ 价。普通各支由共同 Serre–Tate 参数给真矩；前 H 行全素数齐次行列式有对数至少 $2H^2\log H-O(H^2)$ 的公共整数除数。
 
+## R399：四个真整数全部开方及两种参照的显式带号根
+
+[全证](results/R57-three-hundred-ninety-ninth-supplement-four-integer-square-roots-and-theta-and-eta-references.md)：Mehler–Poisson 计算给 $I_1=d_{\rm R}(j)^2$ 及 $I_3=(6\cdot3^j P_{2j}(0,1,0))^2$，后者由 eta 的整数递推给出。两原行也为整数平方，四根能一起提取惰性下降阶乘。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：查四行全整开方的结构及其跨素数的额外约束。
+下一步：研究两原行整根的统一符号和跨素数约束。
 
-最近读点：c6bc621ea8dab7475c765fed80c19c6e749e2a65
+最近读点：ce70aa3ecb04204ffbfc7817382c3de0157d2286

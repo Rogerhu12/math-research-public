@@ -57,3 +57,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.397.** [All inert residue classes and almost full radius after a common square extraction](results/R57-three-hundred-ninety-seventh-supplement-all-inert-residue-classes-and-almost-full-radius-after-a-common-square-extraction.md). All inert branches admit bounded projective interpolation of radius $p^{1-8/(p-1)}$; this gives an explicit common square divisor across all weights and a determinant bound.
 
 - **R57.398.** [All primes at all depths, and a common determinant divisor](results/R57-three-hundred-ninety-eighth-supplement-all-primes-at-all-depths-and-a-common-determinant-divisor.md). Uniform depth thresholds for the same rational roots; ordinary full moments and a simultaneous divisor across residue classes.
+
+- **R57.399.** [Four integer squares and the theta and eta references](results/R57-three-hundred-ninety-ninth-supplement-four-integer-square-roots-and-theta-and-eta-references.md). Mehler and Poisson give both signed donor roots, proving all four values are integer squares before any ratio or common extraction.
