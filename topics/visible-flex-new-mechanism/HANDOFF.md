@@ -21,11 +21,11 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [正局部P完整回执](notes/2026-12-10-positive-local-radial-integration-preserves-the-input-but-does-not-close-the-corrector.md)48427982760两初转移保存闭Gram约8.42e−8；各24次LSMR下降但平方LU均败，两corrector未闭。K16末a9c097a5闭Gram8.4056e−8，K20末f1bed332为9.6883e−6，未启动幅续接。第一轮联合幅/六控48428715226亦零接收，均不重跑。
 
-新 **0d7dc103**（48441627771/J148794556609）源直接恢复81789f38的原生全局积分系数，以至少113位算术重算定义Gauss积分、完整保留方程Jacobian及真实线性残差修正；完整物理QR备用，仍过1e−9/.003/1ppm原门。实际末态以可移植十进制保存，先原幅再逐小幅续；改变β属于建设g而非等距时间。新源/配置：computations/20261210-extended-defining-integrals-and-full-correction-of-the-fifth-compact-field.json；不得将局部P系数误认全局系数。新物若受理须用90c7b38e接口重算自身质量/全域管，不能迁旧证。
+新 **0d7dc103**（48441627771/J148794556609）源直接恢复81789f38的原生全局积分系数，以至少113位算术重算定义Gauss积分、完整保留方程Jacobian及真实线性残差修正；完整物理QR备用，仍过1e−9/.003/1ppm原门。实际末态以可移植十进制保存，先原幅再逐小幅续；改变β属于建设g而非等距时间。新源/配置：computations/20261210-extended-defining-integrals-and-full-correction-of-the-fifth-compact-field.json；不得将局部P系数误认全局系数。新物若受理须用90c7b38e接口重算自身质量/全域管，不能迁旧证。 完整径向块/β极幅块的高精度预条件源 **dfeb7133** 已备；全耦合矩阵Krylov仍用113位实残，只在当前原生实返后接其实际末态，不重跑817初校正。
 
 [长肩外帽14步及漏峰](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)48434065806/art16347802434，385实际XYZ系数末 **6c732c59**。旧芯独网焦1.899094、Gram .7506661，仍失败；14步及1056种子均不重做。B的新整带1ppm芯 **6047883f** 已与不变14步系数真接（48434994874），新组合焦约1.545..1.562而非沿旧价。
 
-[24个新实体步及独网漏峰](notes/2026-12-10-twenty-four-physical-contact-steps-reduce-the-complete-cap-metric-but-an-independent-focal-peak-remains.md)：9fd1c282，48436409888/J148776288165/art16351446662，末 **5e97f853**。工作全Gram .750632→.404825，密焦2.038647→.981994；独立329211足仍焦**1.276632**，独立Gram .4058123，失败。保全部52候选。新 **74be9fc1** 只续真末件，逐候选在真实位置二喷上作多初值网格间极值搜索，所有找到的地址永久入接触/真导数；起始即含1.276632漏峰，末另换细网及极值搜索。24步不重，搜索不冒区间全域证；全帽及同g全时族仍欠。
+[24个新实体步及独网漏峰](notes/2026-12-10-twenty-four-physical-contact-steps-reduce-the-complete-cap-metric-but-an-independent-focal-peak-remains.md)：9fd1c282，48436409888/J148776288165/art16351446662，末 **5e97f853**。工作全Gram .750632→.404825，密焦2.038647→.981994；独立329211足仍焦**1.276632**，独立Gram .4058123，失败。保全部52候选。新 **74be9fc1**（48442688105/J148798221730）只续真末件，逐候选在真实位置二喷上作多初值网格间极值搜索，所有找到的地址永久入接触/真导数；起始即含1.276632漏峰，末另换细网及极值搜索。24步不重，搜索不冒区间全域证；全帽及同g全时族仍欠。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
