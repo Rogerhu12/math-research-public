@@ -1,0 +1,124 @@
+name: Larger check original reconstruction of independent reader families
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-standalone-reader-basis.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      COMPARE_READERS: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Measure text sharing in historic independent readers only."""
+          import os,subprocess,json,sys,collections,hashlib,pathlib
+          p="topics/visible-flex-larger-amplitude/"
+          os.chdir(os.environ["RUNNER_TEMP"]+"/readout-repo")
+          def git(*a):return subprocess.check_output(["git",*a])
+          tree=git("rev-parse","origin/main:"+p[:-1]).decode().strip()
+          entries=json.loads(subprocess.check_output(["gh","api","repos/Rogerhu12/math-research-public/git/trees/"+tree+"?recursive=1"]))
+          assert not entries["truncated"]
+          L=entries["tree"]
+          print("TOPIC",sum(z["size"] for z in L if z["type"]=="blob"))
+          for z in git("ls-tree","--name-only","origin/main:.github/workflows").decode().splitlines():
+              if z.startswith("larger-6b811939") and any(s in z for s in ("factor","reader","source","reader","size","share","inventory")):print("PREVIOUS",z)
+          files={z["path"]:z["size"] for z in L if z["type"]=="blob" and z["path"].endswith(".py") and 7000<=z["size"]<100000}
+          from pathlib import Path
+          from difflib import SequenceMatcher
+          import ast,re,sys
+          HEAD="#!/usr/bin/env python3\n\"\"\"Historical report reader. Shared slices are half-open, zero-based source lines.\n\nRun normally for the original CLI. To materialize the exact standalone reader\nin a separate directory: python THIS.py --restore-standalone DIRECTORY.\n\"\"\"\ndef _materialize_report_reader():\n    import hashlib, pathlib, sys, tempfile\n    here = pathlib.Path(__file__).resolve()\n    base = here.with_name(MASTER).read_bytes().decode().splitlines(True)\n    src = ''.join(p if isinstance(p,str) else ''.join(base[slice(*p)]) for p in (\nSLICES\n    )).encode()\n    assert len(src) == ORIGSIZE\n    assert hashlib.sha256(src).hexdigest() == 'ORIGDIGEST'\n    if __name__ == '__main__' and sys.argv[1:2] == ['--restore-standalone']:\n        if len(sys.argv) != 3:\n            raise SystemExit('Supply one output directory')\n        root = pathlib.Path(sys.argv[2])\n        root.mkdir(parents=True,exist_ok=True)\n        with (root / here.name).open('xb') as f:\n            f.write(src)\n        return\n    # Keep the original self-read available also after import.\n    hold = tempfile.TemporaryDirectory(prefix='standalone-reader-')\n    fpath = pathlib.Path(hold.name) / here.name\n    fpath.write_bytes(src)\n    globals()['_reader_workspace'] = hold\n    globals()['__file__'] = str(fpath)\n    exec(compile(src,str(fpath),'exec'),globals())\n_materialize_report_reader()\n"
+          def form_reader(s,t,master,digest):
+              a=t.splitlines(True);b=s.splitlines(True);out=[];i=0
+              for x,y,n in SequenceMatcher(None,a,b,autojunk=False).get_matching_blocks():
+                  out+=b[i:y]
+                  if n:out.append((x,x+n))
+                  i=y+n
+              assert ''.join(v if isinstance(v,str) else ''.join(a[slice(*v)]) for v in out)==s
+              return (HEAD.replace('MASTER',repr(master)).replace('SLICES','\n'.join('        '+repr(v)+',' for v in out)).replace('ORIGSIZE',str(len(s.encode()))).replace('ORIGDIGEST',digest))
+          def suitable(s):
+              if 'restore-standalone' in s or 'restore_inline' in s or 'importlib' in s:return False
+              if 'argparse' not in s or 'report' not in s or '__main__' not in s:return False
+              for line in s.splitlines():
+                  if '__file__' in line and not re.match(r"^\s*(\w+\s*=\s*)?(?:pathlib\.)?Path\(__file__\)(?:\.resolve\(\))?\.read_(?:bytes|text)\(\)",line):
+                      if '.read_bytes()' not in line and '.read_text()' not in line and 'hash' not in line:return False
+                      if 'parent' in line or 'name' in line or 'with_' in line:return False
+              return True
+          def choose(sources):
+              frozen={'read_fixed_fejer_angular_refined_so3_report.py'}
+              rows=[]
+              for base in sorted(sources,key=lambda f:(f not in frozen,-len(sources[f]))):
+                  if base in frozen or not suitable(sources[base]):continue
+                  a=sources[base];l=set(a.splitlines())
+                  opts=sorted([m for m in frozen if m in sources],key=lambda m:len(l&set(sources[m].splitlines())),reverse=True)
+                  if not opts or len(l&set(sources[opts[0]].splitlines())) < .51*len(l):
+                      frozen.add(base);continue
+                  opts=opts[:2]
+                  sha=hashlib.sha256(a.encode()).hexdigest()
+                  n,m=min([(form_reader(a,sources[m],m,sha),m) for m in opts],key=lambda p:len(p[0]))
+                  if len(n.encode())>.48*len(a.encode()):
+                      frozen.add(base);continue
+                  ast.parse(n)
+                  rows.append((base,m,n))
+              return rows
+          
+          d="scripts/resume_20261126/"
+          fs=[x for x in files if x.startswith(d+"read_")]
+          subprocess.run(["git","sparse-checkout","set","--no-cone","--stdin"],input="".join("/"+p+x+"\n" for x in fs).encode(),check=True)
+          S={Path(k).name:Path(p+k).read_bytes().decode() for k in fs}
+          R=choose(S)
+          for f,m,n in R:
+              print("READER",f,m,len(S[f].encode()),len(n.encode()),hashlib.sha256(S[f].encode()).hexdigest())
+          print("REDUCTION",len(R),sum(len(S[f].encode())-len(n.encode()) for f,m,n in R))
+          print("MASTER",sorted({m for _,m,_ in R}))
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-standalone-reader-basis-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
