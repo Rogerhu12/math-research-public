@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity, one fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0 and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 readd80ce15e2c9997e96913d629fdf5a8db9beaaa95 at02:07:50,native48453908251. Compare all three README objects on every hourly and NFF pull.
+Actual sparse pull --rebase 2026-12-10 02:22:49Z at 2a435d01345a83cabaa07361cf2ec9e3b1a433cc, native 48455911080. The three governing README objects are checked again on every NFF retry.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/68169f4730e2e96c3e337c86349a2d15ae9d28fc/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every older result, source, completed/failed/unknown budget and history chain. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json), including its previous-ledger link. Do not repeat registered conclusions or cancel original budgets.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/9fe87806738693ba7bd22bd7a6f04f5252c119f4/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every older result, source, completed/failed/unknown budget and history chain. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json), including its previous-ledger link. Do not repeat registered conclusions or cancel original budgets.
 
 ## Actual S4 closed geometry and the remaining common metric
 
@@ -26,7 +26,7 @@ The active repair solves the full mixed-curvature material connector between act
 
 SP seeks ONE actual nonaxisymmetric radial-g disk, whole inner/outer two-jets, and its true stationary receiver; compensated angular material phase then gives an exact movie. R1533 excludes four old tilted-disk and five crown graph shoulders with ordered normal balls, and gives the aperture/rigid-load bounds. Overhangs/new physical inputs remain open. R1531 bounds anygenus flat subreach cuffs by one graph with slope/area control; the old R1511 small exact branch still has no finite20% certificate.
 
-All old crown/meridian/equal-length/Gauss-map words returned unsuccessfully. Current input is the exactly Euclidean cylindrical disk X=(sin(kx)/k,y,(cos(kx)-1)/k), with its true finite jets. Five actual labels including a stationary receiver pay vertical and horizontal material change. Old highly rolled/high-mounted words fail a true-geodesic shortcut gate. SP is lowering actual D0 and solving a mixed-sign Cartesian GC/GW outer shoulder, retaining glancing axes. All 16 original df9c785c budgets returned in 48447110154/job148813542890; four reached the .32 open collar, twelve ended at their guards, zero closed-metric passes. Return e9529cdd(6023B), read01:17:27.350620134Z@823a45917585fec98d76e8fde667ed0a432726c6. The R1525 receiver appendix064ae5aa(5590B) still awaits append.
+[R1540](results/R1540-outgoing-geodesics-bound-cylindrical-disks-and-their-receivers.md) excludes common metric quadratic-form errors through .35 on six fixed high-mount placements. A separate exact curvature check eliminates two of the six later five-marker candidates. All 16 Cartesian continuations ended in run48447110154; four reached an open .32 collar and zero closed. The new thicker-receiver 16384-word search and the directed hard-piece checks preserve a different physical input. The full common-metric annulus and full-body reach remain open. Six two-arc shoulders had whole Gram errors 1.84489 to 3.9376; all ended, 48453143056/job148834176716, pull02:01:34.962875902Z@6b58ae4dd2819ee2cec182003eb886f0ae9133cf. Receiver appendix064ae5aa remains pending.
 
 ## Global work and original sources
 
@@ -36,4 +36,6 @@ Keep all original source obligations. Topic≤200000000B, H<10000B, other MD<100
 
 ## Actual reads and environment
 
-The preceding HANDOFF links all R1538 publication/dedup reads and prior history. The exact original dedup main was 68169f4730e2e96c3e337c86349a2d15ae9d28fc, 199552285 topic bytes. Two local executor changes removed sparse checkouts, the last pre-publication check found no local scientific push, and the native normal-git fallback preserved the earlier exact objects and reached main. R1539 uses the same native publisher, one ordinary push with immediate pull--rebase/recheck/retry on a ref race. Its partial clone checks actual heads against all three governing README hashes. Scientific pulls include 01:32:29.331907316Z@df187c5260ed4e28b51e2a7326e316b96633c174, 01:47:20.768634877Z@6ce7bdfb1570436409e049b8ccba1c3fdb689db4, 01:52:01.859892554Z@fdc98a42ea88b3381efe3eea918fd5a62af9fb95. All three comparisons were empty at each.
+The linked R1539 handoff retains the complete R1538/R1539 publication and read history. Each scientific job retained its own pull and README diff. See the R1540 inventory for the physical shoulder runs and full source identities.
+
+At 02:18:28 UTC the local checkout transport and earlier V8 state were unavailable. The preserved proof and receipts were read again by Git identity. The preceding scientific publication had 199679494 topic bytes; this publisher rechecks the current total and rules.
