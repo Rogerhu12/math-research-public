@@ -1,32 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "625617cca083973f35ff11cbff6181bdabec043b",
+  "reviewed_commit": "b797567f7c4b766823d6458acef3095d4076cf5b",
   "supplements": [
     {
       "number": 1583,
-      "source": "notes/2026-12-10-the-finite-to-singular-comparison-for-a-divided-robert-unit-at-a-split-tame-prime.md",
-      "source_blob": "f7f8977574616f7d4789de5955bd7aaff20a0c7f",
+      "source": "notes/2026-12-10-two-norm-conditions-isolate-a-single-prime-in-the-actual-robert-derivative.md",
+      "source_blob": "1c8bfa023842364c177ab2e7f4467852bb4223ae",
       "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
-      "title": "The true divided Robert system at a split tame conductor",
-      "summary": "π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。"
+      "title": "Isolating one prime in the actual Robert derivative by two norms",
+      "summary": "以λ的tame范数及D_n范数去掉两旧p行，精度n−d时κλ完全等于指定λ₀单行。加入第二Robert类保同一系数，所需分离行数仍依全严格群。"
     },
     {
-      "number": 1582,
-      "source": "notes/2026-12-10-the-cassels-tate-pairing-on-the-order-three-frobenius-classes-of-the-coefficient-225-curve.md",
-      "source_blob": "cdca0410397898e2930c9803559eeb522408b87e",
-      "result": "results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md",
-      "title": "Cassels–Tate for both surviving classes on the order-three Frobenius locus",
-      "summary": "三循环半数central lifts给原两Selmer类配对1/2，扭曲的2主部恰(ℤ/2)²，中心值非零。旧2、3、5处修正保留在每个模120类；与identity族合并，指数二排除在1 mod 12每个固定进度相对密度11/24。"
+      "number": 1583,
+      "source": "notes/2026-12-10-the-second-tame-moment-of-the-two-actual-robert-units-at-a-kolyvagin-prime.md",
+      "source_blob": "9f6b10c1f920252452411dc80b0b2ddacb95f269",
+      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
+      "title": "The second joint tame moment at a Kolyvagin prime",
+      "summary": "当两真Euler均零时，相关卷积的二项二阶矩恰为两派生类杯的负值。原W的奇异值精确为−e₀(Frλ)；保留residue不定性。"
+    },
+    {
+      "number": 1584,
+      "source": "notes/2026-12-10-the-reduction-of-the-physical-signed-ratio-has-infinitely-many-unit-cylinders.md",
+      "source_blob": "76ed5e5b4c9da40be07b546e99047bc50d83f141",
+      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
+      "title": "Infinitely many unit cylinders for the unmodified ratio modulo p",
+      "summary": "强逼近和5处旧角色分离排除模p真实比值为有限离散平移分式。每个非零有限滤波在所有充分深层有任意多个单位父筒，尚非正比例。"
     }
   ],
   "entries": [
     {
-      "number": 1585,
-      "source": "notes/2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md",
-      "source_blob": "cf89e04b2197ad10313f854cc7bde9a6ff463294",
-      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
-      "title": "The exact second difference lattice of the original ordinary logarithm",
-      "summary": "普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。"
+      "number": 1586,
+      "source": "notes/2026-12-10-the-prime-89-division-field-and-both-signs-of-all-its-tame-ring-class-characters.md",
+      "source_blob": "c9fe053a47a00e866db7f3f9dceb0c68e9fe63de",
+      "result": "results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md",
+      "title": "Both signs of all tame ring class characters of 89-power order",
+      "summary": "以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。"
     }
   ]
 }
