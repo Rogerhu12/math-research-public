@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6a6c41ef0750d74bf17d3f13387e4be55337d72f
+最近读过的提交：b38a4e2916959fd19ba8ef9e87d3e8245248fc91
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1776：One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients
-
-用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。[完整证明](results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md)。
-
 ### R1777：An integral rational modular-symbol moment and the size of its common conductor divisor
 
 用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。[完整证明](results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md)。
@@ -43,3 +39,7 @@
 ### R1779：Tame Fourier reconstruction and fixed-index columns of the one-sided integral orbit
 
 一处辅助素理想上的有限 Fourier 变换居中提升后恢复全条 Hermitian 整轨，输入为固定有理函数的 Taylor 系数。固定物理标号的列有分段仿射公式。[完整证明](results/R1779-the-tame-fourier-reconstruction-and-the-fixed-index-columns-of-the-one-sided-integral-orbit.md)。
+
+### R1780：The second moment in every fixed angular progression and a common denominator of the original CM inverse jet
+
+固定可取角进度内原 Fock 质量的二阶矩给真非零系数计数，同一 CM 逆差分在 Néron 坐标的公共分母有二次除以对数的高度下界。[完整证明](results/R1780-the-second-moment-in-every-fixed-angular-progression-and-a-common-denominator-of-the-original-cm-inverse-jet.md)。
