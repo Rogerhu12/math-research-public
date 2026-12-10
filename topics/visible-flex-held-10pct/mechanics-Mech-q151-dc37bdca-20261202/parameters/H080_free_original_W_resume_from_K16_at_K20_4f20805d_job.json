@@ -1,0 +1,16 @@
+{
+  "name": "H080-free-once-at-K20-from-the-signed-original-K16-subspace",
+  "script": "H080_free_original_W_resume_from_K16_at_K20_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_free_original_W_resume_from_K16_at_K20_4f20805d.json",
+    "--plan-sha256",
+    "0af94f4ff7fa0748b7d9c8e32fa46f0567484a2b4a442999cb0a2511f73c90da",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

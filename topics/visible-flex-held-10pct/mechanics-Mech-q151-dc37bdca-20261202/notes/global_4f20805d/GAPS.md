@@ -20,6 +20,8 @@
 
 [从K12开始核对原矩阵](../../results/runs/48588144007/extension-1-H080-free-M20-recover-original-directions-for-the-265-and-275-fields/output/original_H080_free_base_seven_stages.json)。首级自然刚度逐字节相同，控制行不同，未签收K12的允许方向。沿用五个已核刚度块，独立核对各级控制行与原列；这是坐标恢复，不能替代受载驻定。
 
+[原K12与K16](../../results/runs/48594991472/extension-1-H080-free-resume-M20-directions-after-0-complete-restrictions/output/actual_H080_free_seven_dispatches.json)的控制、刚度和方向均已恢复。K20在同一无AVX512F的环境中控制、刚度均未命中，对这一级未签收。
+
 ## 0.8 mm 软指同步90°
 
 [第48至52步原局部模型](../../results/runs/48508920872/extension-1-inspect-H080-sync657-saved-652-models-and-W-step-scale/output/H080_sync657_actual_622_saved_models_and_same_ray_comparison.json)中，52步的652维矩阵最大/最小对角元为 3.436282e+17/0.967012，最大者是增列末项（从0起649）；对应 W 列范数 7.974278e+7。这个比值随坐标选取而变，不是材料刚度比。原移位步范数只占搜索半径 0.988289%，移位项占负斜率 99.999876%。因此另用最近三个实际受理对的方向与曲率核对首次未存步的搜索半径；模型预测本身不决定受理。
@@ -33,6 +35,8 @@
 [原续算场](../../results/runs/48566008330/extension-1-H080-return310-physical-trial1172-and-measured-pressure-coordinates/output/return310_current_measured_physical_field.json)：第15个受理场，步长因子 .04736715524。G5/4096膜9.940268、弯92.466854、接触.292480 mJ，幅比1.395924。两指13.270749/13.265612 N；上/下/合矩−.198919098/−.205445311/−.404364410 N·m。积分点中面、外压、内拉绝峰.265794%/1.468174%/1.930048%。提案最大余力1.406377×10⁻⁵（原3563列中），另36提案列4.613293×10⁻⁶。未据提案判定原空间已驻。 [原验收规则](../../scripts/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py)。
 
 [按原M24矩阵重建36列](../../results/runs/48578184113/extension-1-H080-return310-check-missing-36-at-the-original-material-border/output/actual_H080_return310_original_pressure_border.json)：两片压力窗不变，在原生向量指令环境生成的3555×36交叉块、36×36自身块及两块增列矩阵均与原件逐字节相同。由此恢复了原36方向。现场重新组成的七行控制与原控制有2.22×10⁻¹⁶的最大绝差，后续仍用原实存控制。此步未积分受载壳或推进平衡。第14步原3563个方向的余力已超门。[原矩阵与投影重放](../../results/runs/48585297015/extension-1-H080-return310-all-3599-original-columns-at-accepted-step-14/output/actual_H080_return310_original_3599_directions.json)：原七行、3599列和自然矩阵均已核回原哈希。同点接触重算后的余力投影与原保存值最大差1.4331×10⁻¹¹以内，接触能差1.121×10⁻¹⁵ J；用同一合力把36列换回去，其他3563列的投影变化为零。未逐位重现保存的接触投影，故不作为原全向量受理读数。
+
+[第14步全列投影重放](../../results/runs/48595400720/extension-1-H080-return310-contact-replay-and-original-pressure-change-at-step-14/output/actual_H080_return310_original_3599_directions.json)：另一向量指令环境下原提案余力与保存值逐位相同。装回原36列，原3563项全部不变。原36列最大绝值5.52275618×10⁻⁶，原3599列最大绝值3.779423986×10⁻⁵（第2列，负），未驻。两次数值重放的全列峰值绝差6.713×10⁻¹³，36个压力投影最大绝差3.462×10⁻¹²。
 
 [原试点及续算](../../results/runs/48561422063/extension-1-read-H080-return310-after-the-held-trial-and-fresh-pressure-directions/output/actual_H080_return310_measured_trial_and_new_pressure_coordinates.json)：步长因子0.313178352321的试点获接受；新场膜9.940269、弯92.466853、接触罚能0.292480 mJ，幅比1.395924。原3563个已知方向中最大余力3.77942×10⁻⁵，单独已超过2×10⁻⁵；新算36个压力方向最大5.52276×10⁻⁶，不能据此填写原36方向。同步上、下极片力矩分读，两者相加为驱动矩。下一试点完成962/2218块，未作受理判断。
 
