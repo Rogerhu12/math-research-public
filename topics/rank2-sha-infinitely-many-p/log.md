@@ -57,3 +57,5 @@
 2026-12-10 03:48:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Every principal character in a fixed tame CM space。任意wild权的全q primitive矩有精确M=E−V E^Tr，所有odd E为零；整条signed Φ除法在固定CM整格收敛。108坐标的Λ族包括原CB/BB完整F，参考改变只按真实各角色作用。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:48:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Oriented split spheres and all unary transforms。用一维Lefschetz Gauss trace固定W(b)绝对相位；分裂球完整ℓ核相位和恰留两有向轴。每旧坐标精确等于同一个W(b)逆作用于两slot后的原坐标，保所有有限层及Λ族。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:48:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The physical reference and the twenty-seven rational cubic twists。用真实R0的old partial signs将108坐标降到C3³的27条固定有理cubic twists；原F′读27个系数之和。完整old角色、Qp下降及每finite row均已支付，单系数尚非通常Selmer端点。完整源稿已逐字收录正式证明。
