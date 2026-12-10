@@ -155,3 +155,5 @@
 2026-12-10 06:19:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：The full quadratic limit at an active first layer。第一层任一真实质量或一阶矩在特征零非零，就由端点残数的Gauss整Padé左逆、原双primitive全部带及固定精度逼近得到全部m的limsup e_m/m²≤τ=1+v_pL；无须该矩是p单位。native步长与已证下界合成极限τ，解决此情形分别取稀疏子列不能求和的问题。完整源稿已逐字收录正式证明。
 
 2026-12-10 06:19:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：Simultaneous active disks in the original determinantal ideal。首活动层h、d=p^(h−1)个parent中有s个真实active时，固定过收敛Vandermonde多项式同时逼近全部盘idempotents，双边测试都回到同一整数网格，给全部m的limsup e_m/m²≤(dτ+v_p(d!))/s。s=d时native极限τ+v_p(d!)/d；single-support盘亦给全m系数τ+h−1。完整源稿已逐字收录正式证明。
+
+2026-12-10 06:19:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：The inverse-character Robert unit and the opposite obstruction。原648旧轨的Robert unit U91在inverse tame整局部对数坐标中，以k=p−2的同一CM Eisenstein trace检测opposite H²_rev(T/p(1))。有限层Gras、完整椭圆单位生成与marked局部index共同给精确unit等价，且unit时所有p^a target消失；这不是原CLS的k=p矩。完整源稿已逐字收录正式证明。
