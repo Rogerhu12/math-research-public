@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[全边界旋转通量](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真正凸径帽的全部平移Herglotz通量须非负；从解析宏腰出发的K=γ(z²−ε²)薄带在L>√3时不可能接凸径g帽。b3原点1703全相平均>.214205，四分相/点5800>1.12176；半转未决。真弦>2.7233288迫.3D₀>.8169986。8新强负带三网全到K=.025，24窗真造21对同极高/同经长正轴线；.30/.49/p6为H1.08570/L1.64705，待整帽全角检验。b3半转未严负。[三扇非平行直母盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)：完整B=.125欧氏片，平心.0625，无开非平弧刚转/反射二迹；全帽管>.29916793、两帽合集径<2.85999343。两口＋全片所有相标移可用同刚动压到.801648，余软帽/全闭g仍欠。
+[全边界旋转通量](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真正凸径帽的全部平移Herglotz通量须非负；从解析宏腰出发的K=γ(z²−ε²)薄带在L>√3时不可能接凸径g帽。b3原点1703全相平均>.214205，四分相/点5800>1.12176；半转未决。真弦>2.7233288迫.3D₀>.8169986。8新强负带三网全到K=.025，24窗真造21对同极高/同经长正轴线；.30/.49/p6为H1.08570/L1.64705，真轴中心移入全口支撑半空间后，6张新整软帽独采最小曲率半径>.3040或.3109、两喷匹配；同g和全域证明未付。b3半转未严负。[三扇非平行直母盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)：完整B=.125欧氏片，平心.0625，无开非平弧刚转/反射二迹；全帽管>.29916793、两帽合集径<2.85999343。两口＋全片所有相标移可用同刚动压到.801648，余软帽/全闭g仍欠。
 
 [真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。
 
