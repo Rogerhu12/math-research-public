@@ -81,3 +81,5 @@
 2026-12-10 16:36:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1635。在原Selmer群任选非零行，可用正密度导子同时指定其核上任意交替形式为实际CM商的第二层提升障碍。
 
 2026-12-10 16:36:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1636。对任意剩余线R可预设限制在去可除商上的核，其辅助可除p挠的迹恰为R与原可除部分的交。
+
+2026-12-10 16:39:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1636补证：The exact shift of all reduced elementary divisors。有限部分每对长度加一，唯指定直线在有限部分非零时一对不变；两域有限层Selmer群阶之比恰为一或p²。
