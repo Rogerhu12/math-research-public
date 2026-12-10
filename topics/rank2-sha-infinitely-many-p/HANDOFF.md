@@ -51,3 +51,9 @@ RR ThB/Prop5.1将split3-cycle真实adjoint derived BF锁在χK·Kum(π/π̄)非�
 h为原measure首个有disk质量或一阶矩非零的层，d=p^(h−1),b=v_p(d!)。用d个真disk的完整有限自由代数和原整格行列操作得任意stride liminf e_m/m²≤dτ+b；native连同ordinary inner尾得下界τ+b/d。单盘精确τ+h−1仅作校准，未把restriction子列误传全原理想。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 实际同步：2026-12-10 05:43:28 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6c2efa7bed306cda9f459aae36c95ff275cabfb0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1576：The fixed torus spectrum and the original central Euler product
+
+任意固定有限split素方向上的原primitive频谱，对所有保留惯p有同一product spherical极限，不需非Wieferich。outer factor径向收缩的真Euler乘积在收敛区等于ζ^(30)(2+4u)L(E225,1+u)L(E22500,1+u)/(L(χK,1+2u)L(Adπ144,1+2u))；续拓中心阶保留原复杂rank2，尚无与原p进切线的比较。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
+
+实际同步：2026-12-10 05:43:31 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1bb0e015bc7c8ad5a1b5043bc4498a7f4b48e6cc**；相对前次已读提交，根 README 与本课题 README diff 均为空。

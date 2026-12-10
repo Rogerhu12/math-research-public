@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1576（The fixed torus spectrum and the original central Euler product）**。任意固定有限split素方向上的原primitive频谱，对所有保留惯p有同一product spherical极限，不需非Wieferich。outer factor径向收缩的真Euler乘积在收敛区等于ζ^(30)(2+4u)L(E225,1+u)L(E22500,1+u)/(L(χK,1+2u)L(Adπ144,1+2u))；续拓中心阶保留原复杂rank2，尚无与原p进切线的比较。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
+
 - **R1575（The asymptotic capacity of the original Hankel numerator ideals）**。同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 - **R1574（The fixed conic and marked Hecke correspondences of the original angular product）**。原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。

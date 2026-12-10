@@ -137,3 +137,7 @@
 2026-12-10 05:43:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：Smith convexity and the sharp first-layer lower limit。无限原analytic格的各阶minimum由同一有限矩形实现，Smith凸性把极点清除的D²损耗改为D。若原bounded Amice第一层非零，双primitive的真实Newton反对角子列给liminf e_m/m²≤τ，native下等号；此处各p子列仍不得直接相加。完整源稿已逐字收录正式证明。
 
 2026-12-10 05:43:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：The full residue-disk algebra and the two local Hankel bounds。h为原measure首个有disk质量或一阶矩非零的层，d=p^(h−1),b=v_p(d!)。用d个真disk的完整有限自由代数和原整格行列操作得任意stride liminf e_m/m²≤dτ+b；native连同ordinary inner尾得下界τ+b/d。单盘精确τ+h−1仅作校准，未把restriction子列误传全原理想。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:43:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1576。任意固定有限split素方向上的原primitive频谱，对所有保留惯p有同一product spherical极限，不需非Wieferich。outer factor径向收缩的真Euler乘积在收敛区等于ζ^(30)(2+4u)L(E225,1+u)L(E22500,1+u)/(L(χK,1+2u)L(Adπ144,1+2u))；续拓中心阶保留原复杂rank2，尚无与原p进切线的比较。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 05:43:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
