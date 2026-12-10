@@ -14,30 +14,50 @@ prior.OUT=OUT
 REPORT_KIND="artificial"
 
 
+def native_provenance(record):
+    if not isinstance(record,dict):return None
+    p=record.get("provenance",record)
+    if not isinstance(p,dict) or not isinstance(p.get("run"),int) or p["run"]<=0:return None
+    if not re.fullmatch(r"[0-9a-f]{40}",str(p.get("trigger",""))):return None
+    a=p.get("artifact")
+    if not isinstance(a,dict) or not isinstance(a.get("id"),int):return None
+    digest=a.get("digest","")
+    if not digest and re.fullmatch(r"[0-9a-f]{64}",str(a.get("sha256",""))):digest="sha256:"+a["sha256"]
+    if not re.fullmatch(r"sha256:[0-9a-f]{64}",str(digest)):return None
+    wr=a.get("workflow_run",{})
+    if wr.get("id",p["run"])!=p["run"] or wr.get("head_sha",p["trigger"])!=p["trigger"]:return None
+    return {"run":p["run"],"trigger":p["trigger"],"artifact_id":a["id"],"artifact_digest":digest,
+            "source_identifiers":{k:v for k,v in p.items() if "source" in k and isinstance(v,str)}}
+
+
 def native_output_report(record,path):
     if not isinstance(record,dict):return False
     if not path.startswith(PROJECT+"/computations/"):return False
-    if not re.search(r"(?:result|receipt|summary)\.json$",path):return False
+    if not re.search(r"(?:result|receipt|summary)(?:-[0-9]{8})?\.json$",path):return False
     if any(k in record for k in ("files","commands","command","argv","configuration_path",
                                 "source_script","parameters","params","physical_coefficients",
                                 "state","state_decimal","integral_parameters","controls")):
         return False
-    if not isinstance(record.get("run"),int) or record["run"]<=0:return False
-    if not re.fullmatch(r"[0-9a-f]{40}",str(record.get("trigger",""))):return False
-    artifact=record.get("artifact")
-    if not isinstance(artifact,dict) or not isinstance(artifact.get("id"),int):return False
-    if not re.fullmatch(r"sha256:[0-9a-f]{64}",str(artifact.get("digest",""))):return False
-    wr=artifact.get("workflow_run",{})
-    if wr.get("id",record["run"])!=record["run"]:return False
-    if wr.get("head_sha",record["trigger"])!=record["trigger"]:return False
-    return any(k in record for k in ("summary","report","steps","native","receipt"))
+    if native_provenance(record) is None:return False
+    return any(k in record for k in ("summary","report","steps","native","receipt","result","results","trials"))
+
 
 def native_identity(record):
-    if REPORT_KIND!="native-output":return None
-    artifact=record["artifact"]
-    return {"run":record["run"],"trigger":record["trigger"],"artifact_id":artifact["id"],
-            "artifact_digest":artifact["digest"],
-            "source_identifiers":{k:v for k,v in record.items() if "source" in k and isinstance(v,str)}}
+    return native_provenance(record) if REPORT_KIND=="native-output" else None
+
+
+def verify_native_artifact(identity):
+    import urllib.request
+    url="https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/"+str(identity["artifact_id"])
+    request=urllib.request.Request(url,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],
+        "Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"native-retained-report-maintenance"})
+    with urllib.request.urlopen(request,timeout=90) as response:value=json.load(response)
+    wr=value.get("workflow_run",{})
+    if (value.get("id")!=identity["artifact_id"] or value.get("digest")!=identity["artifact_digest"]
+        or wr.get("id")!=identity["run"] or wr.get("head_sha")!=identity["trigger"]
+        or value.get("expired") is not False):
+        raise ArithmeticError(("native artifact provenance differs",identity["artifact_id"]))
+    return True
 
 
 def source_paths(record,entries):
@@ -66,7 +86,7 @@ def source_paths(record,entries):
             value=record.get(key)
             if isinstance(value,str):
                 for path in index.get(value,[]):result.add(path)
-        for key in ("native","receipt"):
+        for key in ("native","receipt","provenance"):
             value=record.get(key,{})
             if isinstance(value,dict):
                 for path in index.get(str(value.get("source_blob","")),[]):result.add(path)
@@ -99,6 +119,7 @@ def read_selected(snapshot,current,prefix):
         if not artificial_report(value,p):continue
         sources=source_paths(value,current)
         if not sources:continue
+        if REPORT_KIND=="native-output":verify_native_artifact(native_identity(value))
         found.append({"path":p,"bytes":len(data),"blob":snapshot[p],
                       "sha256":hashlib.sha256(data).hexdigest(),
                       "schema":str(value.get("schema","")),
@@ -162,7 +183,7 @@ def main():
             if prior.byte_hash(data)!=row["blob"] or hashlib.sha256(data).hexdigest()!=row["sha256"]:
                 raise ArithmeticError("An old output changed before removal: "+row["path"])
         stamp=time.strftime("%Y-%m-%d %H:%M:%S UTC",time.gmtime())
-        report_scope=("Only old JSON outcome reports with a native run, trigger, matching artifact ID/digest and a retained source blob are selected. "
+        report_scope=("Only old JSON outcome reports with a native run, trigger, a live API-verified matching artifact ID/digest and a retained source blob are selected. "
                       if REPORT_KIND=="native-output" else
                       "Only old JSON reports explicitly marked as artificial inputs or completed toy checks are selected. ")
         text=("# Reproducible output removal under root README section 15\n\n"

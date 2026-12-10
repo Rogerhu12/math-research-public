@@ -1,4 +1,4 @@
-name: Remove pinned native result reports under the root data rule
+name: Remove further verified native result output under the root data rule
 on:
   push:
     paths:
@@ -27,13 +27,13 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_remove_only_explicitly_artificial_reproducible_reports_while_preserving_source_and_ordinary_history.py
             /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py
             /topics/visible-flex-new-mechanism/computations/20261210-remove-reproducible-artificial-reports-under-the-root-data-rule.json
-      - name: Retain source, native identities and ordinary history while removing generated result output
+      - name: Verify live native artifact metadata and retain source and all ordinary history
         run: |
           python topics/visible-flex-new-mechanism/scripts/r940_remove_only_explicitly_artificial_reproducible_reports_while_preserving_source_and_ordinary_history.py topics/visible-flex-new-mechanism/computations/20261210-remove-reproducible-artificial-reports-under-the-root-data-rule.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: pinned-native-report-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
+          name: further-verified-native-report-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
           path: native-reproducible-artificial-report-maintenance/
           retention-days: 30
 # Create the sparse notes parent before writing the native provenance manifest.
