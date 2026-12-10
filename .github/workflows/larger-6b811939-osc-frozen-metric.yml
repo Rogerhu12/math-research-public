@@ -1,4 +1,4 @@
-name: Measure actual hard-rim radius Lipschitz pairs on the initial body
+name: Certify whole-time constant-margin radius data at the real S4 cap
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {q: 2048, times: 33, width: '0.0'}
-          - {q: 768, times: 25, width: '0.018'}
+          - {lo: '48', hi: '92'}
+          - {lo: '93', hi: '136'}
+          - {lo: '137', hi: '180'}
+          - {lo: '181', hi: '224'}
+          - {lo: 'pairs', hi: '0'}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -57,7 +60,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('041648e8c4250502413de398ee4422d6a6a1bed1',2128)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('07d054f039dcfc350e4e6dd6b3c35d4cf2ee9271',5434)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -68,7 +71,7 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
-      - name: Measure the true upper rim and physical ruling extensions across the registered path
+      - name: Enclose true time cells and all material hard-rim pairs
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -79,11 +82,11 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
           ulimit -c 0
-          python quarter_screw_radius_seed_chords.py ${{ matrix.q }} ${{ matrix.times }} ${{ matrix.width }} | tee runtime/registered-scalars.log
+          python quarter_screw_positive_radius_seed.py ${{ matrix.lo }} ${{ matrix.hi }} | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-rim-radius-pairs-${{ matrix.q }}-${{ github.run_id }}
+          name: osc-s4-positive-radius-directed-${{ matrix.lo }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
