@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2d692a2ace49d8e413e117caf3f6e7a317944761
+最近读过的提交：897f5d6bc86145c2d02d5a05315b090f246c7550
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1648：A fixed elliptic difference extension and the exact central spectral density
-
-范十三差分扩张三列代数独立，原同余类临界中心谱密度为四分之七。[完整证明](results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md)。
 
 ### R1649：The additive convolution and the translated ordinary tangent
 
@@ -89,3 +85,7 @@
 ### R1657补证：Two nonzero logarithmic coefficients on the physical grid
 
 两个实际有权对数均非零，原行与混合整行的一导不能同零，附项仍在伴随成分。[完整证明](results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md)。
+
+### R1657补证：All residual-congruent split characters on the marked tangent
+
+所有指定p幂挠同余特征的真实椭圆单位切向均非零。[完整证明](results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md)。

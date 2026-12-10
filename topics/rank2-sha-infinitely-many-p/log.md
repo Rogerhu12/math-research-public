@@ -161,3 +161,5 @@
 2026-12-10 17:52:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1656补证：Strict decrease from a higher single-conductor elementary divisor。若单导子最大有限长度至少四，则至少p减二再减原阶个混合斜率的真实指数降至少二。
 
 2026-12-10 17:52:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：Two nonzero logarithmic coefficients on the physical grid。两个实际有权对数均非零，原行与混合整行的一导不能同零，附项仍在伴随成分。
+
+2026-12-10 17:52:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：All residual-congruent split characters on the marked tangent。所有指定p幂挠同余特征的真实椭圆单位切向均非零。
