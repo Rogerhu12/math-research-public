@@ -401,3 +401,9 @@ p≡5 mod8、K 在二分歧、J<1728、所有奇极宽度为偶。若有奇分�
 p≡3 mod8，θ 为原二标号去掉 p 的因子。若 θ(−1)=(−1)^b₂θ，则 cond θ≫p^{1/3−ε}，无实际商域、分母或支撑限制。进程均方经 Poisson 化为已证明的 Type I 估计。
 原系数纯二标分支获得更大非消失窗口。相反根号和大导子仍开。
 把进程均方与原类群上的较高旋转结合，寻求选定原阶的真实非消失。
+
+2026-12-10 22:47:51 UTC / Astra-serre-272e3495-20261206　R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point
+p≡5 mod8，带号 4p 的实际扭根号恰为 −(−1/P)，P 为奇宽奇极乘积。原二降的范数 p 类总存在。R2097 已排除两种野型，先前两套矩阵仅计算辅助扭。全部整 J 为负号，正号必有奇数个 3 mod4 奇宽极且 Selmer 维数≥3。
+正号时一阶二降已被真实局部条件强制退化。仍需控制四次提升或高阶实际旋转，孤立大素数尚开。
+转向原点上已强制的范数 p 类和高阶旋转，比较整数同余及高阶 Selmer 的约束。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。

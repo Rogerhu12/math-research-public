@@ -1,5 +1,7 @@
 # An absolute wild Cassels matrix and simultaneous quartic exclusion for any even number of true poles
 
+**Scope on the original locus.** By [the actual binary root-number theorem](R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point.md), R2097 already excludes this entire dyadic type for an actual point. The matrix and its realizability statements below concern the indicated modular twists with the displayed subset of local conditions.
+
 **Proved.** Use the notation of [the strict dyadic descent](R2119-strict-dyadic-descent-and-the-full-local-kummer-planes-for-every-binary-twist.md). In particular $g$ is the signed level-$4p$ system, $D=pd$, and $F=\mathbf Q(\sqrt p)$ with fundamental unit $\epsilon$ of norm $-1$. Let $d=-8q_1\cdots q_m$, where $m$ is positive and even, the $q_i$ are distinct odd primes congruent to $3\bmod4$, and every $q_i$ is a true pole of the original point. The original prime is still $p\equiv5\bmod8$. The [original Cartan-field identity](R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md) gives $K=\mathbf Q(\sqrt{-2})$. For
 $$
  t_i=[q_i\equiv3\bmod8],\qquad x_i=p^{t_i}q_i
