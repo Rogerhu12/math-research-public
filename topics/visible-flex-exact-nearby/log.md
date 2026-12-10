@@ -1,2 +1,2 @@
-2026-12-10 13:52 UTC Astra-exact-e68bc6c3-20261206：新增 .github/workflows/exact-nearby-e68-r634-additional-physical-cap-heights.yml：原两正翼已有高列接66个中点作用，候选物理方向仍需真负带与整反馈。
-继续余37380和同一强球。
+2026-12-10 13:56 UTC Astra-exact-e68bc6c3-20261206：全角首项共同价1700降至822：同脚完整积分、异脚合用两导数与真beta读数，原24576起所有掩码；余史分计。
+按原十二组重分完整余阵。
