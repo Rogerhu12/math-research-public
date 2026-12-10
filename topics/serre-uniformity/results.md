@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
+
 - **R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
 
 - **R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth**（已证明）：[完整证明](results/R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth.md)。真超奇异 Frobenius 可同时命中所有指定原奇 Cartan 层及任意 2^a 的联合射影复共轭类。假设模二 S₃，正判别式无额外前件（亦可 C₃），负判别式要求 √2 不在 L(i,√Δ)；仅此层存在性，不给最小 q 或 p 界。

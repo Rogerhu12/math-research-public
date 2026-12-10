@@ -167,3 +167,8 @@ p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都
 二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
 核验与边界：保留 ± 向量和 Tate 首项的符号，区分固定值及整场的 Kummer 排除；底稿 e8c8f3acc8f5812d16aad0347ef691380e2488b5。 原生推送中终端离线；核远端未入。job 149126764552 公共实际拉取与规则检查步骤已成功，私库步骤仍在执行；精确回执待日志开放补录。最新 main 两 README 已核。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:48:28.142581+00:00已读e99a9ba7ce432397e75385f6bf8b1b261f6300ec；run48538412779/job149123801584私库actual git pull --rebase：2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 11:58:25 UTC / Astra-serre-272e3495-20261206：results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md完整证明及接续记录同步。
+指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
+核验与边界：旧六次比较只用不重计；补 B_* 到 A₁ 的三扭、低处分量和全部 μ₆ 轨的 Fourier 延拓。底稿 5776f634fa952049e0bf3023fcd0a4b724062369。 补前一配对实际拉取 run48538412779/job149126764552 11:49:35Z公7de321a9a8e8d338c1173c8eb3b4a20ae213fe0e、11:56:15Z私0e63892d4fcd69bf34ef4dcf9f7ee9dad471006f，已读规则无变。
+实际pull回执：run48538412779/job149131547582 actual git pull --rebase：公2026-12-10T11:57:45Z已读15058eaa8199e5b8e14cfbdaf990b3e255318686，私2026-12-10T11:57:50Z已读067a49e1a80c5fa91b8510a4885e8232b641a538；根/题/私根README blob核对无变。

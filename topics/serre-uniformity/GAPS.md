@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
+
 **R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
 
 **R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side**（已证明）：[完整证明](results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md)。p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。

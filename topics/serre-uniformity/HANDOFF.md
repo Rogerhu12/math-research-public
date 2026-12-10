@@ -43,3 +43,13 @@
 本次实际同步：原生公库actual git pull --rebase：2026-12-10T11:48:28.142581+00:00已读e99a9ba7ce432397e75385f6bf8b1b261f6300ec；run48538412779/job149123801584私库actual git pull --rebase：2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；三README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：all_inert_coefficients_cardano_contact
+
+**R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
+
+旧六次比较只用不重计；补 B_* 到 A₁ 的三扭、低处分量和全部 μ₆ 轨的 Fourier 延拓。底稿 5776f634fa952049e0bf3023fcd0a4b724062369。 补前一配对实际拉取 run48538412779/job149126764552 11:49:35Z公7de321a9a8e8d338c1173c8eb3b4a20ae213fe0e、11:56:15Z私0e63892d4fcd69bf34ef4dcf9f7ee9dad471006f，已读规则无变。
+
+本次实际同步：run48538412779/job149131547582 actual git pull --rebase：公2026-12-10T11:57:45Z已读15058eaa8199e5b8e14cfbdaf990b3e255318686，私2026-12-10T11:57:50Z已读067a49e1a80c5fa91b8510a4885e8232b641a538；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
