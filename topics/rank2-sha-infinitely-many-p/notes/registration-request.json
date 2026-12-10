@@ -1,14 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "c395ed3c1045134e633bb2172678a7e2f99c1123",
+  "reviewed_commit": "91bf71c0c54d677f45d4882084c3092a28912551",
   "supplements": [
     {
-      "number": 1582,
-      "source": "notes/2026-12-10-quadratic-genus-characters-and-the-index-two-window-of-the-original-hankel-grid.md",
-      "source_blob": "d90e0d337da27f480880a39fb9eb9c487c5e38e5",
-      "result": "results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md",
-      "title": "Quadratic genus characters in the genuine index two window",
-      "summary": "原225整Sel₂维二。两点联合半除域给密度1/32的正号q，二次扭Sel₂=0，已发表秩零逆定理给非零中心；当(q−1)/g偶时所有原尺寸排除，平均剔除c(k)/(8(v₂k+1))。负号密度3/16仅无条件得变曲线2主Selmer余秩一，未把负号解析秩一当定理。"
+      "number": 1584,
+      "source": "notes/2026-12-10-all-place-exterior-bounds-for-the-physical-prefix-coordinates-and-their-first-horizontal-weight.md",
+      "source_blob": "7b0ce9af7b6c572c0b3ed76153bc53e0e239dae6",
+      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
+      "title": "All place exterior bounds and actual first horizontal weight",
+      "summary": "补偿tame相位使原F(ζg−1)由一阶真jet读出。权0/1比值高度的k log p主项分别≤1/4、3/4（固定p）。相对幂基乘法格每一非零外幂子式只付q倍原高度；固定前缀范数子式最终非零且有精确Weierstrass赋值。第一阶须保μ_{p+1}数域。"
+    },
+    {
+      "number": 1583,
+      "source": "notes/2026-12-10-the-oppositely-twisted-product-of-the-two-specified-robert-systems-and-its-compact-dual.md",
+      "source_blob": "625668df95c994a5844e232ecdf1239e0b15922a",
+      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
+      "title": "The opposite twists of the two Robert systems and their exact compact dual",
+      "summary": "真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。"
     }
   ],
   "entries": []
