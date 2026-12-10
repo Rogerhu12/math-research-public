@@ -9,7 +9,9 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [两物理坐标经过整个P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)真消两维：四Schur号+2.20565,+1.39642;+3.19168,−.79138，det<−6.2025、逆<2.0493，连P产品逆<5.7460e7。余**61386=61383迹+三原控制**，两gauge/phase及全部余部耦合准确重构。root独核79Q164门、49原ceil与真正共同cap majorant；余61386自身逆仍开放。
 - [同材料钟双轮廓传播](results/R634-two-contour-material-clock-propagation.md)输入带.0023749至.0018024范<1.30e7，两向/两角号/mean保。[物理355远臂](results/R634-distant-physical-cap-feedback.md)、[全51808光学头](results/R634-complete-optical-head-feedback.md)及[原全边框](results/R634-original-borders-in-optical-head-feedback.md)的双臂尾已保同一无限P内部。
 
-- [因果双脚核与全中间cut](notes/2026-12-10-e68bc6c3-R634-causal-opposite-foot-kernels.md)给整个谱的HS恒等式、真Jost误差与两端权Duhamel判据；mean保两真列。中央首次插入和joint四块reader使用同原16物料，不重算PDE，完整61386逆仍未成。
+- [因果双脚核与全中间cut](notes/2026-12-10-e68bc6c3-R634-causal-opposite-foot-kernels.md)给整个谱的HS恒等式、真Jost误差与两端权Duhamel判据；mean保两真列。原16物料实读run48452192207：中央四块粗价未过，真实输入/失败与两坏盒均保；续ρdt两脚行积分，完整61386逆仍未成。
+
+- [原even全频位移判据](notes/2026-12-10-e68bc6c3-R634-complete-displacement-residuals-on-the-retained-frequency-list.md)平方频率节点保真正偶空间、同节点Z/mean/三控制和全部物理余。原61385ambient六组36个整数Hilbert价root独立核；生成元残差w/r/z/d仍待真算，不把小rank/稀疏范当整逆。
 
 ## 原连续材料系统与指定源
 

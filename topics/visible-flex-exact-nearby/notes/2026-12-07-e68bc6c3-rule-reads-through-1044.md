@@ -44,3 +44,19 @@
 - 2026-12-10T02:08:12.732892+00:00；原生blob:none sparse实际pull --rebase @d80ce15e2c9997e96913d629fdf5a8db9beaaa95；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
 
 - 2026-12-10T02:09:22.583774+00:00；原生blob:none sparse实际pull --rebase @18ab951f88c78ceaef636b3859cd819e606c36b4；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T01:54:33.777578492Z；causal成功run48452192207/job148830963657实际pull @c273487e8fa08894e3ae02bb61ce4808f7378feb；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，全部17原工件/四块读入成功。
+
+- 2026-12-10T02:21:42.866867+00:00；host离线，read-only CI实际blob:none pull --rebase @8894c191929ce405fa3a5b4747b62b1b6a8f835a；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空；纯同步不重科学任务。
+
+- 2026-12-10T02:26:53.403220+00:00；host离线，read-only CI实际blob:none pull --rebase @d0059908d56c9c70a4fca73f779125281e80dfa3；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空；纯同步不重科学任务。
+
+- 2026-12-10T02:29:42.154079+00:00；host离线，read-only CI实际blob:none pull --rebase @3b558147630aca6cab062c4e67b902c170d6026f；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空；纯同步不重科学任务。
+
+- 2026-12-10T02:31:26.373842+00:00；host离线，read-only CI实际blob:none pull --rebase @8df279e4acc791b3d0dad9a7addeaf05d0f41e9b；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空；纯同步不重科学任务。
+
+- 2026-12-10T02:38:31.241749+00:00；原生blob:none sparse实际pull --rebase @62e08f7d799deeb9ae8d991fdd6322bc45d09a05；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T02:38:51.096905+00:00；原生blob:none sparse实际pull --rebase @4f033738258d56a2e38bbcf61a1853948f537ad1；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T02:39:10.600543+00:00；原生blob:none sparse实际pull --rebase @3fa666fdba2ee7024eef871c6a87ce4e0fd8e7b7；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
