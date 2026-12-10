@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "H060-recovered-M28-metric-on-the-embedded-physical-TOTAL",
             # These read-only reductions open their own original job archives.
             "read-H060-original-ordered-paired-material-fold-671",
             # These read-only reductions open their own original job archives.

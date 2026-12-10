@@ -1,0 +1,55 @@
+{
+  "mode": "saved-total-only",
+  "entry": [
+    "scripts/H060_original_scale_on_the_retained_F51_physical_TOTAL_4f20805d.py",
+    "d21a21f77b69aaff53bda954853c18ac2a46dfec7697cd33336ebe7d6909b9b5"
+  ],
+  "case": "H060-recovered-M28-metric-on-the-embedded-physical-TOTAL",
+  "metric_reader": [
+    "scripts/H060_apply_recovered_M28_natural_metric_to_current_residuals_4f20805d.py",
+    "f3dac6e4a8ba55d96e0627ae4e781b36c85675737c92d672dd3a73155068c3cf"
+  ],
+  "field_reader": [
+    "scripts/read_H060_F51_mobile_field_and_six_physical_pose_moments_4f20805d.py",
+    "344f7d9c21e324729607599b1baf838dbb3e582b5cf3bf6d8da944dff5dedd48"
+  ],
+  "reference": {
+    "archive": {
+      "run_id": 48561860356,
+      "job_id": 149206149697,
+      "source_commit": "9cb2a83ed1335092497d256f5c24a05c46d602d2",
+      "archive_id": 16412692967,
+      "archive_name": "q151-extension-48561860356-1-H060-M28-reference-at-the-registered-natural-six-control-rows",
+      "archive_bytes": 130928376,
+      "archive_sha256": "3f7f43bad2093e58c709d184d0a2916d7e8852a06bab0c8b97cdacab07807808"
+    },
+    "report": [
+      "results/runs/48561860356/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/output/H060_original_M28_reference_at_matched_control_rows.json",
+      "555e35e2699984abd289b8686d0f41891928db6c72b234512f6877a04691cdf8"
+    ]
+  },
+  "field": {
+    "archive": {
+      "archive_bytes": 465279189,
+      "archive_id": 16382495691,
+      "archive_name": "q151-extension-48492795085-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+      "archive_sha256": "5ed53b45c46c5f3d572d4f151f6402300775b0dc082471804c03b534e434ce91",
+      "job_id": 148967635380,
+      "run_id": 48492795085,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add"
+    },
+    "job": [
+      "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_job.json",
+      "5f5b3ab8df030f24b6cee27d7b9af25a159f2a27b6439431f62d3f95543ac3a5"
+    ],
+    "plan": [
+      "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+      "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76"
+    ],
+    "readback": [
+      "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+      "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+    ]
+  },
+  "threshold": 0.00002
+}

@@ -1,0 +1,14 @@
+{
+  "name": "H060-recovered-M28-metric-on-the-embedded-physical-TOTAL",
+  "script": "H060_original_scale_on_the_retained_F51_physical_TOTAL_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H060_original_scale_on_the_retained_F51_physical_TOTAL_4f20805d.json",
+    "--plan-sha256",
+    "2b7dce61b850515d5da1dec53858c3cf6ce0786486768cfbd883c220be9499e0",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
