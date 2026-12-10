@@ -187,18 +187,22 @@ def energy_options(end, r, b, axes):
     return columns.upper(opts)
 
 
-def main(base, work, out):
+def main(base, work, out, reuse_trace=False):
     report_path = head.read(work/'fifteen','fifteen-physical-entries.json',
                            '469fd7b391f6451b5a442085af665fcc802d95ed5d27d9eaeee09e04ead06c05')
     report = json.loads(report_path.read_text())
     previous = json.loads(head.read(work/'local','resolved-cap-pressure-heads.json').read_text())
     assert previous['physicalOrders'] == report['physicalOrders']
-    bounds = {}
-    for s in head.critical.SIDES:
-        with forms.get(base,s,'-turn-trials-00.npz',forms.FILES[s][0]) as field:
-            bounds[s] = (field['nodes'][0], field['nodes'][-1])
-    rows, _ = forms.bank_bounds(base,bounds)
-    details = [trace_data(base,work,s,rows[s],report,e) for e,s in enumerate(head.critical.SIDES)]
+    if reuse_trace:
+        details = previous['nearTraceBreakdown']
+        assert len(details)==2 and all(len(row['used'])==15 for row in details)
+    else:
+        bounds = {}
+        for s in head.critical.SIDES:
+            with forms.get(base,s,'-turn-trials-00.npz',forms.FILES[s][0]) as field:
+                bounds[s] = (field['nodes'][0], field['nodes'][-1])
+        rows, _ = forms.bank_bounds(base,bounds)
+        details = [trace_data(base,work,s,rows[s],report,e) for e,s in enumerate(head.critical.SIDES)]
     for side, observed in zip(head.critical.SIDES,details):
         print('NEAR_TRACE_PRESSURE',side,json.dumps(observed,separators=(',',':')),flush=True)
     axes = [energy_axes(work,s,e,previous['head'][e],details[e]) for e,s in enumerate(head.critical.SIDES)]

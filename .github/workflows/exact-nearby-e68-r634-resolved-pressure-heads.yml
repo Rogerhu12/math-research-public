@@ -5,8 +5,8 @@ on:
       coverage:
         description: Physical material coefficient coverage
         type: choice
-        options: [southern, trace, local, whole]
-        default: southern
+        options: [drift, southern, trace, local, whole]
+        default: drift
   push:
     branches: [main]
     paths:
@@ -14,11 +14,12 @@ on:
       - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_resolved_cap_pressure_heads.py'
       - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_local_pressure_head_radii.py'
       - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_near_trace_pressure_grams.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_true_density_switch_prices.py'
 permissions:
   contents: read
   actions: read
 env:
-  HEAD_COVERAGE: ${{ inputs.coverage || 'southern' }}
+  HEAD_COVERAGE: ${{ inputs.coverage || 'drift' }}
   OPENBLAS_NUM_THREADS: 1
   OMP_NUM_THREADS: 1
   MKL_NUM_THREADS: 1
@@ -112,7 +113,7 @@ jobs:
           artifact-ids: '16423229691'
           path: work/heads
       - uses: actions/download-artifact@v4
-        if: env.HEAD_COVERAGE == 'local' || env.HEAD_COVERAGE == 'southern'
+        if: env.HEAD_COVERAGE == 'local' || env.HEAD_COVERAGE == 'southern' || env.HEAD_COVERAGE == 'drift'
         with:
           github-token: ${{ github.token }}
           run-id: '48179768720'
@@ -126,7 +127,14 @@ jobs:
           artifact-ids: '16426845176'
           path: work/local
       - uses: actions/download-artifact@v4
-        if: env.HEAD_COVERAGE == 'trace' || env.HEAD_COVERAGE == 'southern'
+        if: env.HEAD_COVERAGE == 'drift'
+        with:
+          name: resolved-cap-pressure-heads-48598754110
+          run-id: '48598754110'
+          github-token: ${{ github.token }}
+          path: work/local
+      - uses: actions/download-artifact@v4
+        if: env.HEAD_COVERAGE == 'trace' || env.HEAD_COVERAGE == 'southern' || env.HEAD_COVERAGE == 'drift'
         with:
           github-token: ${{ github.token }}
           run-id: '48571009334'
@@ -145,6 +153,7 @@ jobs:
           script=sources/'r634_resolved_cap_pressure_heads.py'
           if os.environ['HEAD_COVERAGE']=='local':script=sources/'r634_local_pressure_head_radii.py'
           if os.environ['HEAD_COVERAGE'] in ('trace','southern'):script=sources/'r634_near_trace_pressure_grams.py'
+          if os.environ['HEAD_COVERAGE']=='drift':script=sources/'r634_true_density_switch_prices.py'
           ast.parse(script.read_text())
           base=pathlib.Path(os.environ['RUNNER_TEMP'])/'positive-original'
           base.mkdir(exist_ok=True)
@@ -160,6 +169,7 @@ jobs:
           if os.environ['HEAD_COVERAGE'] in ('trace','southern'):
               inputs={k:inputs[k] for k in ('north','south','banks','n_nom','s_nom','n_weak','s_weak')}
               if os.environ['HEAD_COVERAGE']=='trace':inputs['candidate']=16164784020
+          if os.environ['HEAD_COVERAGE']=='drift':inputs={'banks':inputs['banks']}
           def restore(item):
               name,number=item
               req=urllib.request.Request(f'https://api.github.com/repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{number}/zip',
