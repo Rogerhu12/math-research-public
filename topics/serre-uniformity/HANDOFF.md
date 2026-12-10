@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c6310c9d091bb3592defe63f4bb1e8ca65c46e72。
+最近读过 README 的提交：6dc444e9d68655d4fe41b6f1e3e5b65052fc4194。
 
 ## 近期已证明
+
+- **R2119-a-polynomial-lower-bound-for-the-varying-cubic-support-at-a-rank-one-fifth-eisenstein-target**（已证明）：[完整证明](results/R2119-a-polynomial-lower-bound-for-the-varying-cubic-support-at-a-rank-one-fifth-eisenstein-target.md)。实际 K=M，任意变动 x=[zb]，S=rad(6x)。整 J 时第五靶二进好且 Sel₂ 维一即有绝对 S≫p^δ。更一般基曲线二下降有界或中心值非零时，原解析秩一扭的 Reg≪S^A p^{7/8+ε}（p>S^A）。用全层周期、整环面求和与未分歧亏格特征控制变化的基曲线。
 
 - **R2119-every-principal-series-lift-of-a-nonselfdual-residual-cusp-character-on-the-original-three-pairings**（已证明）：[完整证明](results/R2119-every-principal-series-lift-of-a-nonselfdual-residual-cusp-character-on-the-original-three-pairings.md)。任意实际 K、非整 J、n=pʰ：每个模三非自逆尖角色的全部 3^{v₃(p−1)} 个主系列提升，各有一个真实正秩新形式 f，层恰 9p^{2a}，a 为该角色导子指数。其原三标 Rankin 中心值消失；J 在 Q₃ 是立方时至少二阶。仅四阶剩余有 CM 可能。
 
@@ -26,10 +28,8 @@
 
 - **R2119-full-height-from-bounded-multiplicity-at-any-single-actual-eisenstein-angle**（已证明）：[完整证明](results/R2119-full-height-from-bounded-multiplicity-at-any-single-actual-eisenstein-angle.md)。实际 K=M 时任何一个非零角的重数 ≤R 即有全高 h(J)≪ᵣp²log(2p)，含所有有理分母和低角有理秩。用全迹坐标、等权二次关系和逐项截短的 Wronskian 控制首项后固定窗口；x=z,z/b 各自给无符号近线性支撑界或同一全高界。 即使非整也排同 p 二层。
 
-- **R2119-rank-uniform-regulator-bounds-on-the-original-gaussian-and-eisenstein-twists**（已证明）：[完整证明](results/R2119-rank-uniform-regulator-bounds-on-the-original-gaussian-and-eisenstein-twists.md)。原高斯三条有理四次扭曲（立方支另三条）及艾森斯坦每套五条，均有 X≤exp(C(r+1)²log(2r+2)) p log(2p(1+H)) Reg。整点逐曲线强制 Reg≥p^{1−ε} 或秩至少为 √(log p/log log p) 量级；有界秩下 Reg≫ᵣ p/log p。
-
 ## 当前缺口和工作文件
 
-利用每个主系列提升同时消失来控制同一原扭曲的正号分支；继续将固定基导数界推广到变化的支撑。
+去掉辅助二下降有界条件，控制素于原导子的最小中心非零二次扭；继续研究原三标上逐惯性型的正号零值。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
