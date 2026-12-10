@@ -1,0 +1,202 @@
+--- resume-20261126-axisymmetric-so3-v2-first-steps.json
++++ resume-20261126-axisymmetric-so3-first-steps.json
+@@ -1,6 +1,6 @@
+ [[LF]
+   {[LF]
+-    "id": "independent-axisymmetric-R690-reference-prepare-v2-first-20261126",
++    "id": "independent-axisymmetric-R690-reference-prepare-first-20261126",
+ [LF]
+     "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/so3_axisymmetric_reference.py",
+ [LF]
+@@ -53,23 +53,23 @@
+ [LF]
+       "--outdir",
+ [LF]
+-      "{work}/axisymmetric-R690-reference-v2-first"[LF]
++      "{work}/axisymmetric-R690-reference-first"[LF]
+     ],
+ [LF]
+     "outputs": [[LF]
+-      "axisymmetric-R690-reference-v2-first/report.json",
+-[LF]
+-      "axisymmetric-R690-reference-v2-first/reference.npz",
+-[LF]
+-      "axisymmetric-R690-reference-v2-first/observations.npz",
+-[LF]
+-      "axisymmetric-R690-reference-v2-first/locations.json",
+-[LF]
+-      "axisymmetric-R690-reference-v2-first/supplied-location-provenance.json"[LF]
++      "axisymmetric-R690-reference-first/report.json",
++[LF]
++      "axisymmetric-R690-reference-first/reference.npz",
++[LF]
++      "axisymmetric-R690-reference-first/observations.npz",
++[LF]
++      "axisymmetric-R690-reference-first/locations.json",
++[LF]
++      "axisymmetric-R690-reference-first/supplied-location-provenance.json"[LF]
+     ],
+ [LF]
+     "summary": {[LF]
+-      "axisymmetric-R690-reference-v2-first/report.json": {[LF]
++      "axisymmetric-R690-reference-first/report.json": {[LF]
+         "schema": "schema",
+ [LF]
+         "source_sha256": "source_sha256",
+@@ -161,15 +161,15 @@
+ bs,
+ cs; all 1845 legacy and 5532 Gauss observations retained,
+  original M160/J923/N2048. T0 does not require old optimized q or replay nonlinear directions. Actual canonical profile frozen,
+- never assumed old383168. All 11 provided historical seed payloads with exact original node/scalar/grid binding and complete ordered/protected/capacity provenance; unavailable later runner-only points not invented. Complete preparation is not a field solve/certificate. No fixture. Revision2 only fixes the confirmed unused-IVP import and updates complete transitive source pins. All source parameters/field/QP/geometry formulae remain unchanged; prior actual failure retained."[LF]
++ never assumed old383168. All 11 provided historical seed payloads with exact original node/scalar/grid binding and complete ordered/protected/capacity provenance; unavailable later runner-only points not invented. Complete preparation is not a field solve/certificate. No fixture."[LF]
+   },
+ [LF]
+   {[LF]
+-    "id": "complete-independent-axisymmetric-SO3-v2-first-20261126",
++    "id": "complete-independent-axisymmetric-SO3-first-20261126",
+ [LF]
+     "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/launch_axisymmetric_so3_actions.py",
+ [LF]
+-    "parent_bundle": "axisymmetric-R690-reference-v2-first/reference.npz",
++    "parent_bundle": "axisymmetric-R690-reference-first/reference.npz",
+ [LF]
+     "args": [[LF]
+       "--repo",
+@@ -178,15 +178,15 @@
+ [LF]
+       "--reference-bundle",
+ [LF]
+-      "{work}/axisymmetric-R690-reference-v2-first/reference.npz",
++      "{work}/axisymmetric-R690-reference-first/reference.npz",
+ [LF]
+       "--preparation-report",
+ [LF]
+-      "{work}/axisymmetric-R690-reference-v2-first/report.json",
++      "{work}/axisymmetric-R690-reference-first/report.json",
+ [LF]
+       "--carrier",
+ [LF]
+-      "{work}/axisymmetric-R690-reference-v2-first/observations.npz",
++      "{work}/axisymmetric-R690-reference-first/observations.npz",
+ [LF]
+       "--node-report",
+ [LF]
+@@ -198,7 +198,7 @@
+ [LF]
+       "--manifest",
+ [LF]
+-      "{work}/axisymmetric-R690-reference-v2-first/locations.json",
++      "{work}/axisymmetric-R690-reference-first/locations.json",
+ [LF]
+       "--angles",
+ [LF]
+@@ -318,7 +318,7 @@
+ [LF]
+       "--outdir",
+ [LF]
+-      "{work}/axisymmetric-so3-complete-v2-first",
++      "{work}/axisymmetric-so3-complete-first",
+ [LF]
+       "--panels",
+ [LF]
+@@ -326,17 +326,17 @@
+     ],
+ [LF]
+     "outputs": [[LF]
+-      "axisymmetric-so3-complete-v2-first/report.json",
+-[LF]
+-      "axisymmetric-so3-complete-v2-first/initial-new-field.npz",
+-[LF]
+-      "axisymmetric-so3-complete-v2-first/final.npz",
+-[LF]
+-      "axisymmetric-so3-complete-v2-first-command.json"[LF]
++      "axisymmetric-so3-complete-first/report.json",
++[LF]
++      "axisymmetric-so3-complete-first/initial-new-field.npz",
++[LF]
++      "axisymmetric-so3-complete-first/final.npz",
++[LF]
++      "axisymmetric-so3-complete-first-command.json"[LF]
+     ],
+ [LF]
+     "summary": {[LF]
+-      "axisymmetric-so3-complete-v2-first/report.json": {[LF]
++      "axisymmetric-so3-complete-first/report.json": {[LF]
+         "schema": "schema",
+ [LF]
+         "source_sha256": "source_sha256",
+@@ -450,9 +450,9 @@
+     },
+ [LF]
+     "cleanup_generated_patterns": [[LF]
+-      "axisymmetric-so3-complete-v2-first/rows-*",
+-[LF]
+-      "axisymmetric-so3-complete-v2-first/fixed-axisymmetric-reference-cache"[LF]
++      "axisymmetric-so3-complete-first/rows-*",
++[LF]
++      "axisymmetric-so3-complete-first/fixed-axisymmetric-reference-cache"[LF]
+     ],
+ [LF]
+     "scope": "Actual independent whole-R690 axisymmetric T0,
+@@ -460,15 +460,15 @@
+  new norm mu.01 p4,
+  all positive rows,
+  original192 selector+selected amplitude rows,
+- full grid and every supplied/permanently discovered point screened. Up to four all-C Phase I directions then one complete metric direction max16. Physical initial field/geometry entirely reread; no old optimized q/parent or direction replay/certificate inheritance. Actual preparation and source/model bytes are bound. CPUtorch2.5.1 installed by workflow. Revision2 only fixes the confirmed unused-IVP import and updates complete transitive source pins. All source parameters/field/QP/geometry formulae remain unchanged; prior actual failure retained."[LF]
++ full grid and every supplied/permanently discovered point screened. Up to four all-C Phase I directions then one complete metric direction max16. Physical initial field/geometry entirely reread; no old optimized q/parent or direction replay/certificate inheritance. Actual preparation and source/model bytes are bound. CPUtorch2.5.1 installed by workflow."[LF]
+   },
+ [LF]
+   {[LF]
+-    "id": "actual-independent-axisymmetric-SO3-attribution-v2-first-20261126",
++    "id": "actual-independent-axisymmetric-SO3-attribution-first-20261126",
+ [LF]
+     "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/read_axisymmetric_so3_report.py",
+ [LF]
+-    "parent_bundle": "axisymmetric-so3-complete-v2-first/final.npz",
++    "parent_bundle": "axisymmetric-so3-complete-first/final.npz",
+ [LF]
+     "args": [[LF]
+       "--repo",
+@@ -477,21 +477,21 @@
+ [LF]
+       "--report",
+ [LF]
+-      "{work}/axisymmetric-so3-complete-v2-first/report.json",
++      "{work}/axisymmetric-so3-complete-first/report.json",
+ [LF]
+       "--output",
+ [LF]
+-      "{work}/postprocess/axisymmetric-so3-complete-v2-first-summary.json",
++      "{work}/postprocess/axisymmetric-so3-complete-first-summary.json",
+ [LF]
+       "--verify-final-bundle"[LF]
+     ],
+ [LF]
+     "outputs": [[LF]
+-      "postprocess/axisymmetric-so3-complete-v2-first-summary.json"[LF]
++      "postprocess/axisymmetric-so3-complete-first-summary.json"[LF]
+     ],
+ [LF]
+     "summary": {[LF]
+-      "postprocess/axisymmetric-so3-complete-v2-first-summary.json": {[LF]
++      "postprocess/axisymmetric-so3-complete-first-summary.json": {[LF]
+         "schema": "schema",
+ [LF]
+         "reader_sha256": "reader_sha256",
+@@ -581,7 +581,7 @@
+         "final_position_radius": "final_position_counts.radius"[LF]
+       },
+ [LF]
+-      "axisymmetric-so3-complete-v2-first/report.json": {[LF]
++      "axisymmetric-so3-complete-first/report.json": {[LF]
+         "actual_metric_directions": "actual_metric_directions",
+ [LF]
+         "actual_restoration_directions": "actual_restoration_directions",
+@@ -593,6 +593,6 @@
+     },
+ [LF]
+     "scope": "Actual complete new source/report attribution; independently bind the actual reference/profile canonical definition,
+- norm and rows. Separate common slack from real g and all inherited baseline claims; no F/J or raw arrays recomputed. Revision2 only fixes the confirmed unused-IVP import and updates complete transitive source pins. All source parameters/field/QP/geometry formulae remain unchanged; prior actual failure retained."[LF]
++ norm and rows. Separate common slack from real g and all inherited baseline claims; no F/J or raw arrays recomputed."[LF]
+   }[LF]
+ ][LF]

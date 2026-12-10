@@ -1,0 +1,356 @@
+--- public-thirty-nine-semantic-relation-model-recipe.json
++++ public-thirty-nine-actual-role-model-recipe.json
+@@ -1,15 +1,12 @@
+ {[LF]
+-  "schema": "actual98-thirty-nine-model-and-FD-semantic-relation-recipe-v1",
+-[LF]
+-  "request": 228,
++  "schema": "actual98-thirty-nine-model-and-FD-actual-role-recipe-v1",
++[LF]
++  "request": 223,
+ [LF]
+   "repository": "Rogerhu12/math-research-public",
+ [LF]
+-  "purpose": "Fresh actual98 to the unchanged complete39 eight-pair model and actual-warm FD method. After the unchanged R428/R454 selected fields and R512 actual producer contexts,
+- R533 forms lossless named file/parameter/FD/QP/address relations only when the entire necessary body is strictly smaller including all source and relation headers. All original values,
+- failures,
+- gates,
+- clocks and one90000-byte limit remain. Actual223 unreturned values and its final pair are not reconstructed.",
++  "purpose": "Fresh actual98 to the unchanged complete39 eight-pair model and actual-warm FD method. Only fixed necessary contexts,
++ actual coordinate-address sharing and independent request/session identities change after actual206 overflow; no deleted actual206 pair or unreturned scalar is reconstructed.",
+ [LF]
+   "source_sha256": {[LF]
+     "root_20261114_complete_local_qp_condensation.py": "84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b",
+@@ -240,22 +237,14 @@
+ [LF]
+     "root_20261116_thirty_nine_actual_role_source_views.py": "1368e4cbe4766d455bcbe3b464d2830e9a2a93e76915c70df085309fc856f291",
+ [LF]
+-    "root_20261116_thirty_nine_actual_role_chain_readout.py": "eabd68de700ba2409e59c5ccac3d7230075fe699c389774dde83755c533c4c3f",
+-[LF]
+-    "geometry_20261116_thirty_nine_actual_role_batches.py": "f847b2dfbe28fe791726b66052d6fba4f080a2954be6a08e26309944a43d00b8",
+-[LF]
+-    "root_20261116_thirty_nine_lossless_semantic_relations.py": "385c8baa4bf8e59d65b4b31cbf242324b284af3da7cbd7b263ce6527790a4519",
+-[LF]
+-    "root_20261116_thirty_nine_semantic_relation_source_views.py": "ab2c184b45cc691053c04cb9194c7387d9bfb6e44aa94352260fe33dd5d5aa9a",
+-[LF]
+-    "root_20261116_thirty_nine_semantic_relation_chain_readout.py": "bb02fb7b4ed02ac292f340cc9e2ce718938c56f8becfac8b3ced6997f0f99605"[LF]
++    "root_20261116_thirty_nine_actual_role_chain_readout.py": "eabd68de700ba2409e59c5ccac3d7230075fe699c389774dde83755c533c4c3f"[LF]
+   },
+ [LF]
+   "parameter_sha256": {[LF]
+     "source-dependencies.json": "7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941"[LF]
+   },
+ [LF]
+-  "declared_source_pin_count": 119,
++  "declared_source_pin_count": 115,
+ [LF]
+   "reviewed_README_blobs": {[LF]
+     "README.md": "21bd547f56590b7f2dd279d0297efb289a9b2783",
+@@ -342,11 +331,11 @@
+   "FD_entry": "geometry_20261115_thirty_nine_query_condensed_response.py",
+ [LF]
+   "new_independent_sources": [[LF]
+-    "root_20261116_thirty_nine_lossless_semantic_relations.py",
+-[LF]
+-    "root_20261116_thirty_nine_semantic_relation_source_views.py",
+-[LF]
+-    "root_20261116_thirty_nine_semantic_relation_chain_readout.py"[LF]
++    "root_20261116_thirty_nine_actual_role_contexts.py",
++[LF]
++    "root_20261116_thirty_nine_actual_role_source_views.py",
++[LF]
++    "root_20261116_thirty_nine_actual_role_chain_readout.py"[LF]
+   ],
+ [LF]
+   "original171_scientific_and_orchestration_sources_as_identity_only": true,
+@@ -1225,15 +1214,7 @@
+ [LF]
+     "no_actual206_unreturned_values_recovered_from_hashes": true,
+ [LF]
+-    "no_actual213_unreturned_values_recovered_from_hashes": true,
+-[LF]
+-    "no_actual223_unreturned_values_recovered_from_hashes": true,
+-[LF]
+-    "explicit_R533_named_relations_keep_complete_original_selected_body": true,
+-[LF]
+-    "R533_whole_body_comparison_includes_all_new_headers": true,
+-[LF]
+-    "overflow_named_selected_section_sizes_are_metadata_only": true[LF]
++    "no_actual213_unreturned_values_recovered_from_hashes": true[LF]
+   },
+ [LF]
+   "rules_monitor": {[LF]
+@@ -1313,7 +1294,7 @@
+   ],
+ [LF]
+   "owned_process_lifecycle": {[LF]
+-    "schema": "request228-owned-session-lifecycle-v1",
++    "schema": "request223-owned-session-lifecycle-v1",
+ [LF]
+     "original_rules_runner_source_unchanged": true,
+ [LF]
+@@ -1511,51 +1492,45 @@
+   },
+ [LF]
+   "current_readout_contract": {[LF]
+-    "result": "R533",
+-[LF]
+-    "proof_file": "R533-complete39-lossless-necessary-semantic-relations.md",
+-[LF]
+-    "proof_bytes": 19750,
+-[LF]
+-    "proof_sha256": "07baa615c9caf333a3acb4afd4254112146f030088da489be213f509533932cf",
+-[LF]
+-    "published_commit": "90624b88396cbc1becf0d66ad0bb7f1b033c1ca9",
+-[LF]
+-    "original_R428_R454_R479_R512_necessary_selection_and_composition_preserved": true,
++    "result": "R512",
++[LF]
++    "proof_file": "R512-complete39-actual-producer-role-context-binding.md",
++[LF]
++    "proof_bytes": 13039,
++[LF]
++    "proof_sha256": "8ba0cac851f5ff544dab00eb30c94a3cbdc2593ae76ec04ff8dacd9462860eb8",
++[LF]
++    "original_R428_and_R454_necessary_selection_preserved": true,
+ [LF]
+     "one_document_limit_bytes": 90000,
+ [LF]
+-    "named_file_parameter_FD_QP_address_relations_only": true,
+-[LF]
+-    "all_original_selected_values_errors_failed_addresses_and_list_order_preserved": true,
+-[LF]
+-    "canonical_equality_preserves_scalar_types_negative_zero_null_and_absent_members": true,
+-[LF]
+-    "all_headers_source_and_operations_in_whole_body_size_comparison": true,
+-[LF]
+-    "no_strict_whole_body_saving_returns_original_R512_selected_document": true,
+-[LF]
+-    "inverse_is_source_defined_not_a_new_executed_scientific_or_transport_gate": true,
+-[LF]
+-    "accepted_whole_chain_format_schemas": [[LF]
+-      "request223-one-necessary-whole-chain-contexts-v1",
+-[LF]
+-      "R533-one-complete39-necessary-whole-chain-v1"[LF]
+-    ],
+-[LF]
+-    "old_format_schema_is_not_actual_request_or_run_identity": true,
+-[LF]
+-    "overflow_has_only_named_selected_member_byte_counts_and_separate_whole_size": true,
++    "fixed_named_context_tables_only": true,
++[LF]
++    "all_original_selected_numeric_values_and_failure_records_preserved": true,
++[LF]
++    "actual_coordinate_addresses_shared_only_after_complete_canonical_equality": true,
++[LF]
++    "candidate_component_sharing_only_in_same_actual_batch_and_trial": true,
++[LF]
++    "original_error_strings_and_unreturned_suffixes_not_truncated": true,
++[LF]
++    "original_FD_all_levels_and_gates_execute": true,
+ [LF]
+     "no_generic_scientific_JSON_tree_dictionary_or_numeric_codec": true,
+ [LF]
+-    "no_summary_reconstruction_from_sizes_or_SHA": true,
++    "representation_byte_comparison_is_metadata_only_not_a_scientific_gate": true,
+ [LF]
+     "unknown_future_actual_summary_fit_not_promised": true,
+ [LF]
+     "overflow_transport_exit_code": 70,
+ [LF]
+-    "no_added_scientific_acceptance_gate": true[LF]
++    "published_commit": "476f0881e3a5b4462d7486c58b76d05f6345e422",
++[LF]
++    "original_R479_operations_preserved_with_actual_producer_role_names": true,
++[LF]
++    "five_exact_table_names_and_one_check_index_name_repaired": true,
++[LF]
++    "old_formatter_kept_as_historical_source": true[LF]
+   },
+ [LF]
+   "actual206_provenance": {[LF]
+@@ -1635,18 +1610,18 @@
+   },
+ [LF]
+   "source_generation": {[LF]
+-    "generator": "root_20261116_thirty_nine_semantic_relation_source_views.py",
+-[LF]
+-    "generator_sha256": "ab2c184b45cc691053c04cb9194c7387d9bfb6e44aa94352260fe33dd5d5aa9a",
++    "generator": "root_20261116_thirty_nine_actual_role_source_views.py",
++[LF]
++    "generator_sha256": "1368e4cbe4766d455bcbe3b464d2830e9a2a93e76915c70df085309fc856f291",
+ [LF]
+     "plan_is_separately_bound_by_current_outer_request": true,
+ [LF]
+     "generated_helper": {[LF]
+-      "file": "root_20261116_thirty_nine_semantic_relation_chain_readout.py",
+-[LF]
+-      "bytes": 75760,
+-[LF]
+-      "sha256": "bb02fb7b4ed02ac292f340cc9e2ce718938c56f8becfac8b3ced6997f0f99605"[LF]
++      "file": "root_20261116_thirty_nine_actual_role_chain_readout.py",
++[LF]
++      "bytes": 75639,
++[LF]
++      "sha256": "eabd68de700ba2409e59c5ccac3d7230075fe699c389774dde83755c533c4c3f"[LF]
+     },
+ [LF]
+     "generated_worker_bound_by_current_outer_request": true,
+@@ -1655,25 +1630,17 @@
+ [LF]
+     "no_private_dependency_copy_or_transitive_closure_inferred_from_pin_count": true,
+ [LF]
+-    "public_source_count": 114,
+-[LF]
+-    "generated_recipe_source_count": 5,
++    "public_source_count": 112,
++[LF]
++    "generated_recipe_source_count": 3,
+ [LF]
+     "generated_worker_count": 1,
+ [LF]
+-    "historical116_source_identities_preserved": true,
+-[LF]
+-    "historical213_and223_four_views_generated_only_for_complete_source_identity_preservation": true,
+-[LF]
+-    "published_formatter_commit": "90624b88396cbc1becf0d66ad0bb7f1b033c1ca9",
+-[LF]
+-    "unchanged_previous_formatter": {[LF]
+-      "file": "root_20261116_thirty_nine_actual_role_contexts.py",
+-[LF]
+-      "bytes": 20883,
+-[LF]
+-      "sha256": "f79328ed83fee9757de1f5987067a0187b5cba53d7daf5b82a610149540ebd54"[LF]
+-    }[LF]
++    "historical112_source_identities_preserved": true,
++[LF]
++    "historical213_two_views_generated_only_for_complete_source_identity_preservation": true,
++[LF]
++    "published_formatter_commit": "476f0881e3a5b4462d7486c58b76d05f6345e422"[LF]
+   },
+ [LF]
+   "actual213_provenance": {[LF]
+@@ -1764,123 +1731,5 @@
+     "overflow_transport_exit_code": 70,
+ [LF]
+     "published_commit": "a9ff7bec201ff5653758b4bfd6da4456291e939f"[LF]
+-  },
+-[LF]
+-  "original_R512_readout_contract": {[LF]
+-    "result": "R512",
+-[LF]
+-    "proof_file": "R512-complete39-actual-producer-role-context-binding.md",
+-[LF]
+-    "proof_bytes": 13039,
+-[LF]
+-    "proof_sha256": "8ba0cac851f5ff544dab00eb30c94a3cbdc2593ae76ec04ff8dacd9462860eb8",
+-[LF]
+-    "original_R428_and_R454_necessary_selection_preserved": true,
+-[LF]
+-    "one_document_limit_bytes": 90000,
+-[LF]
+-    "fixed_named_context_tables_only": true,
+-[LF]
+-    "all_original_selected_numeric_values_and_failure_records_preserved": true,
+-[LF]
+-    "actual_coordinate_addresses_shared_only_after_complete_canonical_equality": true,
+-[LF]
+-    "candidate_component_sharing_only_in_same_actual_batch_and_trial": true,
+-[LF]
+-    "original_error_strings_and_unreturned_suffixes_not_truncated": true,
+-[LF]
+-    "original_FD_all_levels_and_gates_execute": true,
+-[LF]
+-    "no_generic_scientific_JSON_tree_dictionary_or_numeric_codec": true,
+-[LF]
+-    "representation_byte_comparison_is_metadata_only_not_a_scientific_gate": true,
+-[LF]
+-    "unknown_future_actual_summary_fit_not_promised": true,
+-[LF]
+-    "overflow_transport_exit_code": 70,
+-[LF]
+-    "published_commit": "476f0881e3a5b4462d7486c58b76d05f6345e422",
+-[LF]
+-    "original_R479_operations_preserved_with_actual_producer_role_names": true,
+-[LF]
+-    "five_exact_table_names_and_one_check_index_name_repaired": true,
+-[LF]
+-    "old_formatter_kept_as_historical_source": true[LF]
+-  },
+-[LF]
+-  "actual223_provenance": {[LF]
+-    "source_commit": "035d28663109b4d94a48c4223c29f06d88796978",
+-[LF]
+-    "run_id": 43839064900,
+-[LF]
+-    "compute_job_id": 133202897349,
+-[LF]
+-    "recipe_file": "public-thirty-nine-actual-role-model-recipe.json",
+-[LF]
+-    "recipe_bytes": 44258,
+-[LF]
+-    "recipe_sha256": "3abc2e63f7a2043e1d9ba75d1d69df53d80baf11b95ab961e75cbc9088848a0e",
+-[LF]
+-    "request_file": "public-thirty-nine-actual-role-batch-request.json",
+-[LF]
+-    "request_bytes": 26960,
+-[LF]
+-    "request_sha256": "2d9df5946d429c3888013099989b2f5170a89556462e4ab1535cf127c7bbfaeb",
+-[LF]
+-    "worker_file": "geometry_20261116_thirty_nine_actual_role_batches.py",
+-[LF]
+-    "worker_sha256": "f847b2dfbe28fe791726b66052d6fba4f080a2954be6a08e26309944a43d00b8",
+-[LF]
+-    "reader_file": "root_20261116_thirty_nine_actual_role_chain_readout.py",
+-[LF]
+-    "reader_sha256": "eabd68de700ba2409e59c5ccac3d7230075fe699c389774dde83755c533c4c3f",
+-[LF]
+-    "actual_result": "results/R513-actual223-eight-original39-pairs-and-necessary-summary-overflow.md",
+-[LF]
+-    "actual_result_bytes": 22053,
+-[LF]
+-    "actual_result_sha256": "ca75c4af6cdaf3297b3e591c3d0647ed1363597e69c354f520099fec727e9a58",
+-[LF]
+-    "actual_result_commit": "99a83bde6ec9654dfee36057afaf2dcdcc8a5c15",
+-[LF]
+-    "original_model_FD_pairs": 8,
+-[LF]
+-    "original_trial_counts": [[LF]
+-      4,
+-[LF]
+-      3,
+-[LF]
+-      4,
+-[LF]
+-      3,
+-[LF]
+-      3,
+-[LF]
+-      2,
+-[LF]
+-      2,
+-[LF]
+-      3[LF]
+-    ],
+-[LF]
+-    "primary_necessary_summary_bytes": 113011,
+-[LF]
+-    "primary_necessary_summary_sha256": "fc09d2c15d0766e8dc9cf44d9bc703d347e732ef13112879e4693bd54384bccb",
+-[LF]
+-    "always_necessary_summary_bytes": 113361,
+-[LF]
+-    "always_necessary_summary_sha256": "1cc79306832a6581884170e9769692d1bc6c839f60e344a27253ea11609331bb",
+-[LF]
+-    "summary_bodies_not_returned": true,
+-[LF]
+-    "all116_original_declared_source_identities_retained": true,
+-[LF]
+-    "actual223_final_pair_not_used": true,
+-[LF]
+-    "old223_runtime_not_executed": true,
+-[LF]
+-    "original223_mathematical_sources_still_actual_current_sources": true,
+-[LF]
+-    "actual223_scientific_log_not_read_again_for_this_source_composition": true[LF]
+   }[LF]
+ }[LF]

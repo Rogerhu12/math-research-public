@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: e2308194461e58e4e7d7d028603592b232f71d69
+Latest README comparison: 74341e5d926d442d2748468e3a6666ae02fa3672
 
 R1576 and R1580 address fixed radial metrics and non-round realizations. A static refined Gram fit fell short of marked displacement; pushing the gap increased the curvature cost beyond the target. A phase orbit of a static image still needs an actual noncongruent completion.
 

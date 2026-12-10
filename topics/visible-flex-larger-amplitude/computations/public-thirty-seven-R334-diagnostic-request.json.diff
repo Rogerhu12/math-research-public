@@ -1,0 +1,160 @@
+--- public-thirty-seven-R334-bound-diagnostic-request.json
++++ public-thirty-seven-R334-diagnostic-request.json
+@@ -1,16 +1,16 @@
+ {[LF]
+-  "request": 166,
+-[LF]
+-  "schema": "actual98-original37-R334-post-model-request-v2",
++  "request": 158,
++[LF]
++  "schema": "actual98-original37-R334-post-model-request-v1",
+ [LF]
+   "repository": "Rogerhu12/math-research-public",
+ [LF]
+-  "purpose": "A genuinely fresh actual98 to unchanged original37 model and actual-warm FD,
+- then the complete R334 diagnostic with actual query-station plus original explicit scalar-control identity matching; all observed control calls retained.",
+-[LF]
+-  "source_entry": "geometry_20261115_R334_thirty_seven_bound_same_job.py",
+-[LF]
+-  "source_sha256": "0979811b4d2a3bf60cd2e4ac6fbc24ee89327c7eb3cc65934567eea28e566778",
++  "purpose": "One genuinely fresh actual98 to original37 full model and actual-warm FD,
++ followed by independent all-row R334 exact polynomial and pointwise Hermite diagnostics.",
++[LF]
++  "source_entry": "geometry_20261115_R334_thirty_seven_same_job.py",
++[LF]
++  "source_sha256": "92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392",
+ [LF]
+   "original_recipe": {[LF]
+     "file": "public-thirty-seven-model-recipe.json",
+@@ -211,13 +211,7 @@
+ [LF]
+     "exact_20261115_R334_thirty_seven_candidate_diagnostic.py": "3ed6fbc5bed4023197afd8441287fe6ae5655c769e3cb8f2b417fbf1a02d8047",
+ [LF]
+-    "geometry_20261115_R334_thirty_seven_same_job.py": "92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392",
+-[LF]
+-    "geometry_20261115_R334_thirty_seven_bound_return_capture.py": "e32e941648cc35aef45f4f19ef050f90798e2ca0759b887afc2fff5b782a962b",
+-[LF]
+-    "exact_20261115_R334_thirty_seven_bound_candidate_diagnostic.py": "6171fbbbbb79457751b7ba8a26c47c111ba5b1f4f91db8170689441df865eb00",
+-[LF]
+-    "geometry_20261115_R334_thirty_seven_bound_same_job.py": "0979811b4d2a3bf60cd2e4ac6fbc24ee89327c7eb3cc65934567eea28e566778"[LF]
++    "geometry_20261115_R334_thirty_seven_same_job.py": "92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392"[LF]
+   },
+ [LF]
+   "required_parameter_sha256": {[LF]
+@@ -228,18 +222,18 @@
+     "public-thirty-five-model-recipe.json": "c190e447b35e073db54ad5b06d10d6e85c94931280164093fd79b0a42b2f1f93"[LF]
+   },
+ [LF]
+-  "declared_source_pin_count": 97,
++  "declared_source_pin_count": 94,
+ [LF]
+   "retained_original_recipe_source_pin_count": 90,
+ [LF]
+   "retained_original_worker_count": 1,
+ [LF]
+   "added_sources": [[LF]
+-    "geometry_20261115_R334_thirty_seven_bound_return_capture.py",
+-[LF]
+-    "exact_20261115_R334_thirty_seven_bound_candidate_diagnostic.py",
+-[LF]
+-    "geometry_20261115_R334_thirty_seven_bound_same_job.py"[LF]
++    "geometry_20261115_R334_thirty_seven_return_capture.py",
++[LF]
++    "exact_20261115_R334_thirty_seven_candidate_diagnostic.py",
++[LF]
++    "geometry_20261115_R334_thirty_seven_same_job.py"[LF]
+   ],
+ [LF]
+   "proof": {[LF]
+@@ -806,9 +800,9 @@
+   },
+ [LF]
+   "temporary_lifecycle": {[LF]
+-    "work": "RUNNER_TEMP/visible-R334-166",
+-[LF]
+-    "rules": "RUNNER_TEMP/visible-R334-166-rules",
++    "work": "RUNNER_TEMP/visible-R334-158",
++[LF]
++    "rules": "RUNNER_TEMP/visible-R334-158-rules",
+ [LF]
+     "original_pair_never_moved_before_complete_primary_readback": true,
+ [LF]
+@@ -840,77 +834,5 @@
+     "ordinary_Actions_source_syntax_check_before_execution": true[LF]
+   },
+ [LF]
+-  "no_native_fullDN_acceptance_or_QP_optimality_claim": true,
+-[LF]
+-  "retained_original158_diagnostic_source_count": 3,
+-[LF]
+-  "retained_original158_sources": [[LF]
+-    "geometry_20261115_R334_thirty_seven_return_capture.py",
+-[LF]
+-    "exact_20261115_R334_thirty_seven_candidate_diagnostic.py",
+-[LF]
+-    "geometry_20261115_R334_thirty_seven_same_job.py"[LF]
+-  ],
+-[LF]
+-  "original158_sources_are_provenance_not_executed": true,
+-[LF]
+-  "actual158_basis": {[LF]
+-    "run_id": 43731669039,
+-[LF]
+-    "source_commit": "de638f2ab272db4dbe0a695394c126b72a56fa42",
+-[LF]
+-    "compute_job_id": 132865254053,
+-[LF]
+-    "original_model_exit_code": 0,
+-[LF]
+-    "original_FD_exit_code": 0,
+-[LF]
+-    "post_model_diagnostic_exit_code": 2,
+-[LF]
+-    "observed_error": "ValueError('All base37 returns')",
+-[LF]
+-    "no_deleted158_arrays_or_warm_reconstructed": true,
+-[LF]
+-    "actual_total_control_calls_not_exported": true,
+-[LF]
+-    "result_note": {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/results/R346-actual158-original37-accepted-step-and-post-model-binding-failure.md",
+-[LF]
+-      "bytes": 15191,
+-[LF]
+-      "sha256": "477506e1cf3dafd3071d591e722282fdc7783900ad8064a1fc84324c6c06a036",
+-[LF]
+-      "commit": "b5639920bccd154e867112d0b1be662ce32d43c4"[LF]
+-    }[LF]
+-  },
+-[LF]
+-  "actual_control_binding": {[LF]
+-    "original_fixed_queries": 37,
+-[LF]
+-    "raw_return_count_is_runtime_literal": true,
+-[LF]
+-    "all_observed_calls_retained_without_deduplication": true,
+-[LF]
+-    "match": [[LF]
+-      "station_float64le",
+-[LF]
+-      "original_explicit_scalar_control_identity"[LF]
+-    ],
+-[LF]
+-    "original_identity_fields": {[LF]
+-      "left_RMS": "scalar_control_jets",
+-[LF]
+-      "collocation_midpoint": "original_scalar_control_jets"[LF]
+-    },
+-[LF]
+-    "identity_copied_from_actual_original_B_query_report": true,
+-[LF]
+-    "matched_representative_is_only_identical_returned_words_not_call_site_attribution": true,
+-[LF]
+-    "any_missing_match_is_diagnostic_binding_failure_not_original_model_reclassification": true,
+-[LF]
+-    "all_query_matches_and_observer_inventory_streamed_before_cleanup": true,
+-[LF]
+-    "total_control_call_count_must_equal_query_count": false[LF]
+-  }[LF]
++  "no_native_fullDN_acceptance_or_QP_optimality_claim": true[LF]
+ }[LF]

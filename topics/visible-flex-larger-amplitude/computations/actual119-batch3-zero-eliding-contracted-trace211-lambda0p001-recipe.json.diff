@@ -1,0 +1,281 @@
+--- actual119-batch3-input-support-contracted-trace224-lambda0p001-recipe.json
++++ actual119-batch3-zero-eliding-contracted-trace211-lambda0p001-recipe.json
+@@ -1,5 +1,5 @@
+ {[LF]
+-  "schema": "explicit-six-control-input-support-contracted-trace-r273-height-path-nonzero112-recipe-v1",
++  "schema": "explicit-six-control-zero-eliding-contracted-trace-r273-height-path-nonzero112-recipe-v1",
+ [LF]
+   "parameter_order": [[LF]
+     "p1",
+@@ -123,7 +123,7 @@
+   },
+ [LF]
+   "height_continuation": {[LF]
+-    "schema": "explicit-input-support-contracted-trace-r273-complete112-height-path-policy-v1",
++    "schema": "explicit-zero-eliding-contracted-trace-r273-complete112-height-path-policy-v1",
+ [LF]
+     "initial_positive_increment": 0.015625,
+ [LF]
+@@ -231,9 +231,9 @@
+   },
+ [LF]
+   "native_correction": {[LF]
+-    "implementation_file": "geometry_20261116_input_support_contracted_trace_r273_tail_client.py",
+-[LF]
+-    "implementation_sha256": "aa9139a85d3debf268568167249c23af0f12a31b4ad7352da7e8e80a64f26fe1",
++    "implementation_file": "geometry_20261116_zero_eliding_contracted_trace_r273_tail_client.py",
++[LF]
++    "implementation_sha256": "871451052bf60d7471f64aec53314c11bc262aad597763885130ab578a7ab1d5",
+ [LF]
+     "model_scope": "R273-original-sigma-complete-chain-with-explicit-eta-and-sigma-column-coordinates",
+ [LF]
+@@ -259,7 +259,7 @@
+   },
+ [LF]
+   "finite_trace_tangent": {[LF]
+-    "schema": "explicit-original64-input-support-recorded-factor-contracted-trace-tangent-policy-v1",
++    "schema": "explicit-original64-zero-eliding-recorded-factor-contracted-trace-tangent-policy-v1",
+ [LF]
+     "all_shape_columns": 224,
+ [LF]
+@@ -496,6 +496,76 @@
+ [LF]
+   "original208_no_state_tape_J_or_result_resumed": true,
+ [LF]
++  "zero_coefficient_linear": {[LF]
++    "schema": "explicit-R474-finite-input-zero-coefficient-linear-policy-v1",
++[LF]
++    "helper_file": "geometry_20261116_finite_trace_zero_coefficient_linear.mjs",
++[LF]
++    "helper_sha256": "eb487b2dff111d0af543a722c0882d28f7408eeb61e4e25559cef147d2e16e02",
++[LF]
++    "flow_file": "geometry_20261116_original64_zero_eliding_finite_trace_flow.mjs",
++[LF]
++    "flow_sha256": "1a5ce3f7b2af7016b2752af1654be68d1d708c3b4cc6660fbec33bb468f09ae1",
++[LF]
++    "eligibility_schema": "original64-finite-input-zero-coefficient-linear-v1",
++[LF]
++    "actual_factory": "createOriginal64ZeroElidingFiniteTraceVariationalEngine",
++[LF]
++    "actual_backend": "original64-noJ-primal-zero-flux-zero-eliding-finite-root-variation-v1",
++[LF]
++    "complete_actual_A_and_only_actually_used_T_prefix_checked_each_call": true,
++[LF]
++    "finite_input_false_runs_original_complete_i_j_k_loop": true,
++[LF]
++    "finite_input_true_only_omits_actual_zero_A_terms": true,
++[LF]
++    "both_signed_zero_coefficients_match_original_zero_additions": true,
++[LF]
++    "all_nonzero_multiply_then_add_and_original_j_order_retained": true,
++[LF]
++    "all226_output_rows_and224_columns_both_means_retained": true,
++[LF]
++    "original_R471_variation_and_R466_contraction_bytes_unchanged": true,
++[LF]
++    "original_primal_root_and_noJ_RK_and_complete_final_gates_retained": true,
++[LF]
++    "no_output_finiteness_throw_or_new_scientific_gate": true,
++[LF]
++    "no_error_or_resource_exception_caught_for_retry": true,
++[LF]
++    "finite_output_words_equal_under_R473_conditions": true,
++[LF]
++    "nonfinite_output_only_class_and_first_bad_j_not_NaN_payloads": true,
++[LF]
++    "whole_run_word_equivalence_or_speedup_guaranteed": false,
++[LF]
++    "nine_actual_integer_counters_and_scope_reasons_last_position_retained": true,
++[LF]
++    "interrupted_inner_k_completion_not_inferred": true,
++[LF]
++    "original_root_or_derivative_certificate_not_claimed": true[LF]
++  },
++[LF]
++  "zero_coefficient_linear_proof": {[LF]
++    "file": "topics/visible-flex-larger-amplitude/results/R474-finite-input-zero-coefficient-linear-implementation.md",
++[LF]
++    "bytes": 10209,
++[LF]
++    "sha256": "c7ab29f01daaaf991d433a7d275318138eb39fab45adaa74ec98bdd1c16ad0fc",
++[LF]
++    "published_commit": "9ff15fddedfa1be31f9e486b225c4a64c9f6e7fd"[LF]
++  },
++[LF]
++  "zero_coefficient_linear_condition_proof": {[LF]
++    "file": "topics/visible-flex-larger-amplitude/results/R473-zero-coefficient-elision-in-complete-finite-trace-linear-products.md",
++[LF]
++    "bytes": 14166,
++[LF]
++    "sha256": "93d57da3cdb0cac63f5ceb2195772b709d1ece0f1547ae900a13befc4bf4b41e",
++[LF]
++    "published_commit": "f7b46ef6f8bd81385e71f193377e16c5f8c4e755"[LF]
++  },
++[LF]
+   "original210_numerical_parameters_retained": true,
+ [LF]
+   "original210_no_state_tape_J_or_result_resumed": true,
+@@ -568,163 +638,5 @@
+ [LF]
+       "published_commit": "8206abdf0180613e89a1e04888f2ad4115561394"[LF]
+     }[LF]
+-  },
+-[LF]
+-  "input_support_linear": {[LF]
+-    "schema": "explicit-R523-actual-finite-T-row-support-linear-policy-v1",
+-[LF]
+-    "helper_file": "geometry_20261116_finite_trace_actual_input_support_linear.mjs",
+-[LF]
+-    "helper_sha256": "e16be66d2a7ab528a31cb643702864c6fae493bbfc3059f6c18419d9dec485f3",
+-[LF]
+-    "flow_file": "geometry_20261116_original64_input_support_finite_trace_flow.mjs",
+-[LF]
+-    "flow_sha256": "14c691bec5ca228495027185ed642730d90d17ce65467ac76662c9407cd7d960",
+-[LF]
+-    "eligibility_schema": "original64-finite-input-row-support-linear-v1",
+-[LF]
+-    "actual_factory": "createOriginal64InputSupportFiniteTraceVariationalEngine",
+-[LF]
+-    "actual_backend": "original64-noJ-primal-zero-flux-input-support-finite-root-variation-v1",
+-[LF]
+-    "complete_actual_A_and_only_actually_used_T_prefix_checked_each_call": true,
+-[LF]
+-    "finite_input_false_runs_original_complete_i_j_k_loop": true,
+-[LF]
+-    "finite_input_true_omits_only_actual_zero_A_or_T_terms": true,
+-[LF]
+-    "actual_T_row_support_built_in_same_finiteness_scan": true,
+-[LF]
+-    "only_current_column_addresses_stored_not_numeric_coefficients": true,
+-[LF]
+-    "no_support_reuse_across_fields_steps_or_calls": true,
+-[LF]
+-    "no_zero_H_or_block_structure_assumption": true,
+-[LF]
+-    "both_signed_zero_inputs_match_original_zero_additions": true,
+-[LF]
+-    "every_nonzero_input_product_retained_even_if_it_underflows": true,
+-[LF]
+-    "all_nonzero_multiply_then_add_and_original_j_order_retained": true,
+-[LF]
+-    "all226_output_rows_and224_columns_both_means_retained": true,
+-[LF]
+-    "original_R471_variation_and_R466_contraction_bytes_unchanged": true,
+-[LF]
+-    "original_primal_root_and_noJ_RK_and_complete_final_gates_retained": true,
+-[LF]
+-    "no_output_finiteness_throw_or_new_scientific_gate": true,
+-[LF]
+-    "no_error_or_resource_exception_caught_for_retry": true,
+-[LF]
+-    "finite_output_words_equal_under_R523_conditions": true,
+-[LF]
+-    "nonfinite_output_only_class_and_first_bad_j_not_NaN_payloads": true,
+-[LF]
+-    "finite_inputs_not_claimed_to_imply_finite_intermediates": true,
+-[LF]
+-    "whole_run_word_equivalence_or_speedup_guaranteed": false,
+-[LF]
+-    "fourteen_actual_integer_counters_and_scope_reasons_last_position_retained": true,
+-[LF]
+-    "explicit_last_observation_null_and_absent_distinguished": true,
+-[LF]
+-    "interrupted_inner_k_completion_not_inferred": true,
+-[LF]
+-    "original_root_or_derivative_certificate_not_claimed": true[LF]
+-  },
+-[LF]
+-  "input_support_linear_proof": {[LF]
+-    "file": "topics/visible-flex-larger-amplitude/results/R523-actual-tangent-row-support-and-complete-linear-products.md",
+-[LF]
+-    "bytes": 16055,
+-[LF]
+-    "sha256": "4c73a3ceb0623126506585816082f8baea6cbe1e90d4ed5b969c96055403e741",
+-[LF]
+-    "published_commit": "534ffc1bacaa38c80da22a5530ef50904fdaeea2"[LF]
+-  },
+-[LF]
+-  "input_support_linear_condition_proof": {[LF]
+-    "file": "topics/visible-flex-larger-amplitude/results/R473-zero-coefficient-elision-in-complete-finite-trace-linear-products.md",
+-[LF]
+-    "bytes": 14166,
+-[LF]
+-    "sha256": "93d57da3cdb0cac63f5ceb2195772b709d1ece0f1547ae900a13befc4bf4b41e",
+-[LF]
+-    "published_commit": "f7b46ef6f8bd81385e71f193377e16c5f8c4e755"[LF]
+-  },
+-[LF]
+-  "original211_baseline": {[LF]
+-    "source_commit": "7e62fb22bff15bfe53e1481b4e7ba21d2f905786",
+-[LF]
+-    "request": {[LF]
+-      "file": "topics/visible-flex-larger-amplitude/computations/public-six-control-zero-eliding-contracted-trace-r273-request.json",
+-[LF]
+-      "bytes": 80994,
+-[LF]
+-      "sha256": "5985662c19540f55c9bf1d2137ebc568db9d70bd026ffddd4bc89f0d0112a4ed"[LF]
+-    },
+-[LF]
+-    "source_plan": {[LF]
+-      "file": "topics/visible-flex-larger-amplitude/computations/request211-zero-eliding-contracted-source-plan.json",
+-[LF]
+-      "bytes": 81398,
+-[LF]
+-      "sha256": "4d19708494cf1f33b8fcbe47053769b9fe7653d6cc33624a7e3126db77787fda"[LF]
+-    },
+-[LF]
+-    "parameter_recipe": {[LF]
+-      "file": "topics/visible-flex-larger-amplitude/computations/actual119-batch3-zero-eliding-contracted-trace211-lambda0p001-recipe.json",
+-[LF]
+-      "bytes": 18761,
+-[LF]
+-      "sha256": "1a949e873bfb4ef8e4cc87a132911c023e5ba8318c8979a45ef2f3218d9e29a7"[LF]
+-    },
+-[LF]
+-    "workflow": {[LF]
+-      "file": ".github/workflows/visible-larger-public-six-control-zero-eliding-contracted-trace-r273.yml",
+-[LF]
+-      "bytes": 40779,
+-[LF]
+-      "sha256": "f41620174215096ab1c1ecb1ee2dd801fafa6eee3040147bc3848b5396fcf7f0"[LF]
+-    },
+-[LF]
+-    "all_original_147_published_and_21_generated_pins_preserved": true,
+-[LF]
+-    "historical_generated_views_recreated_in_current_job_not_read_as_public_files": true,
+-[LF]
+-    "old_scientific_state_J_or_response_imported": false,
+-[LF]
+-    "old_source_view_generator_not_executed_under_new_request_identity": true,
+-[LF]
+-    "old211_run_not_modified_or_cancelled": true[LF]
+-  },
+-[LF]
+-  "original211_numerical_parameters_retained": true,
+-[LF]
+-  "original211_no_state_tape_J_or_result_resumed": true,
+-[LF]
+-  "motivation_from_actual208": {[LF]
+-    "source_commit": "9b05bfc5160bf667cde0cb0ba059b0c8b0332bd5",
+-[LF]
+-    "run_id": 43804793905,
+-[LF]
+-    "result": {[LF]
+-      "file": "topics/visible-flex-larger-amplitude/results/R467-actual208-contracted-trace-resource-partial-and-complete-readback.md",
+-[LF]
+-      "bytes": 25544,
+-[LF]
+-      "sha256": "c8709222176ffe7845a37fb1ad8f429d5c61af058f79c99c783edd72d6814597",
+-[LF]
+-      "published_commit": "2e85e46cf5771a4764d1ac15a25da806e3e1f36d"[LF]
+-    },
+-[LF]
+-    "original_zero_H_complete_local_tangent_responsibility_retained": true,
+-[LF]
+-    "no_root_dFlux_or_linear_time_breakdown_available": true,
+-[LF]
+-    "no_claim_of_actual211_terminal_or_new_speedup": true,
+-[LF]
+-    "no_deleted_actual208_arrays_reconstructed_or_imported": true[LF]
+   }[LF]
+ }[LF]

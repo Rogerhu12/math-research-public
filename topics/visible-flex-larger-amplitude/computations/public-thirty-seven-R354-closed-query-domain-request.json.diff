@@ -1,0 +1,267 @@
+--- public-thirty-seven-R398-nested-query-domain-request.json
++++ public-thirty-seven-R354-closed-query-domain-request.json
+@@ -1,18 +1,17 @@
+ {[LF]
+-  "request": 188,
+-[LF]
+-  "schema": "actual98-original37-nested-closed-Hermite-domain-request-v1",
++  "request": 175,
++[LF]
++  "schema": "actual98-original37-complete-closed-Hermite-domain-request-v1",
+ [LF]
+   "repository": "Rogerhu12/math-research-public",
+ [LF]
+   "purpose": "Independently restore actual98 and pay one unchanged complete37 model plus real warm FD,
+- all original endpoint work and all629 complete453 closed-gap pairs. Then cover all37x2048x17 accurate query-domain responsibilities by original direct complete-coefficient ranges or R398 set inclusion from a directly strict containing interval of the identical query/angle/path. Direct evaluation and inherited proof remain separate. No original model,
+- FD,
+- native or physical acceptance gate changes.",
+-[LF]
+-  "source_entry": "geometry_20261115_R398_thirty_seven_nested_query_same_job.py",
+-[LF]
+-  "source_sha256": "e1f80243405667ba037d826e86004ae8a0fc61747a2b634cd8da0c10fe5a4627",
++ then enclose every complete453 accurate Hermite query and its finite2048-angle scalar/normal domain on all17 closed steps. This does not wait on or import an actual170 result and does not gate the original model,
++ FD or native acceptance.",
++[LF]
++  "source_entry": "geometry_20261115_R354_thirty_seven_closed_query_same_job.py",
++[LF]
++  "source_sha256": "825caec6efc3fa7fca5daf9d70a9bed907bb0fe91b3fb39858b9d0da3a66d516",
+ [LF]
+   "original_recipe": {[LF]
+     "file": "public-thirty-seven-model-recipe.json",
+@@ -231,11 +230,7 @@
+ [LF]
+     "exact_20261115_R354_thirty_seven_closed_query_domain.py": "cf4fa7b33bfcc13cd68193c3abc9b2da8edae4b90e64c16bcfbcce863a095d89",
+ [LF]
+-    "geometry_20261115_R354_thirty_seven_closed_query_same_job.py": "825caec6efc3fa7fca5daf9d70a9bed907bb0fe91b3fb39858b9d0da3a66d516",
+-[LF]
+-    "exact_20261115_R398_thirty_seven_nested_query_domain.py": "51d12ef4f224f2b579bd4afbda0f9fd568b2c6eea61e13eec4a1bcbd89422365",
+-[LF]
+-    "geometry_20261115_R398_thirty_seven_nested_query_same_job.py": "e1f80243405667ba037d826e86004ae8a0fc61747a2b634cd8da0c10fe5a4627"[LF]
++    "geometry_20261115_R354_thirty_seven_closed_query_same_job.py": "825caec6efc3fa7fca5daf9d70a9bed907bb0fe91b3fb39858b9d0da3a66d516"[LF]
+   },
+ [LF]
+   "required_parameter_sha256": {[LF]
+@@ -246,16 +241,18 @@
+     "public-thirty-five-model-recipe.json": "c190e447b35e073db54ad5b06d10d6e85c94931280164093fd79b0a42b2f1f93"[LF]
+   },
+ [LF]
+-  "declared_source_pin_count": 105,
++  "declared_source_pin_count": 103,
+ [LF]
+   "retained_original_recipe_source_pin_count": 90,
+ [LF]
+   "retained_original_worker_count": 1,
+ [LF]
+   "added_sources": [[LF]
+-    "exact_20261115_R398_thirty_seven_nested_query_domain.py",
+-[LF]
+-    "geometry_20261115_R398_thirty_seven_nested_query_same_job.py"[LF]
++    "geometry_20261115_R354_thirty_seven_query_scalar_capture.py",
++[LF]
++    "exact_20261115_R354_thirty_seven_closed_query_domain.py",
++[LF]
++    "geometry_20261115_R354_thirty_seven_closed_query_same_job.py"[LF]
+   ],
+ [LF]
+   "proof": {[LF]
+@@ -833,21 +830,13 @@
+ [LF]
+     "oversize_means_incomplete_readback_and_exit70": true,
+ [LF]
+-    "summary_is_not_original_model_FD_or_native_gate": true,
+-[LF]
+-    "direct_range_evaluation_and_inherited_proof_counts_separate": true,
+-[LF]
+-    "all37_by17_direct_inherited_and_strict_method_counts_as_metadata": true,
+-[LF]
+-    "first_direct_strict_parent_trial_histogram": true,
+-[LF]
+-    "actual_deferred_external_signals_retained": true[LF]
++    "summary_is_not_original_model_FD_or_native_gate": true[LF]
+   },
+ [LF]
+   "temporary_lifecycle": {[LF]
+-    "work": "RUNNER_TEMP/visible-R398-188",
+-[LF]
+-    "rules": "RUNNER_TEMP/visible-R398-188-rules",
++    "work": "RUNNER_TEMP/visible-R354-175",
++[LF]
++    "rules": "RUNNER_TEMP/visible-R354-175-rules",
+ [LF]
+     "original_pair_never_moved_before_complete_primary_readback": true,
+ [LF]
+@@ -902,7 +891,7 @@
+ [LF]
+     "pure_source_text_bindings_and_SHA_complete": true,
+ [LF]
+-    "formal_basis": "R354 finite closed-path enclosures and R398 same-path set inclusion; no new numerical fixture or original acceptance gate.",
++    "formal_basis": "R354 already published; no additional preflight fixture or mathematical acceptance gate",
+ [LF]
+     "original_model_FD_unmodified": true,
+ [LF]
+@@ -1113,11 +1102,11 @@
+ [LF]
+     "baseline_sha256": "84af1e250b8a52d9b1691dd5dbeea4ff674ee79949fd72737e16c3f1b2fa018a",
+ [LF]
+-    "explicit_unique_replacement_count": 14,
+-[LF]
+-    "generated_bytes": 75536,
+-[LF]
+-    "generated_sha256": "a2d2d09b521996f2201b5634aabe5ddc61218b24b7f3ee96e6501a00af12d1bc",
++    "explicit_unique_replacement_count": 13,
++[LF]
++    "generated_bytes": 75461,
++[LF]
++    "generated_sha256": "1ee36bde82ec5c7e235bfeaab0567d22e6cc09b8f2702e03963c61f3c058017f",
+ [LF]
+     "all_original_numerical_functions_before_main_byte_identical": true,
+ [LF]
+@@ -1125,9 +1114,7 @@
+ [LF]
+     "source_mutation": false,
+ [LF]
+-    "private_module_runs_only_in_Actions": true,
+-[LF]
+-    "original175_private_module_not_loaded": true[LF]
++    "private_module_runs_only_in_Actions": true[LF]
+   },
+ [LF]
+   "endpoint_degree8_coefficient_count_retained": 9,
+@@ -1189,7 +1176,7 @@
+ [LF]
+     "complete_P_coefficients": 15,
+ [LF]
+-    "whole_closed_interval_Bernstein_and_Horner_intersection": "performed only on directly classified intervals; inherited intervals use the same true-path containing strict proof",
++    "whole_closed_interval_Bernstein_and_Horner_intersection": true,
+ [LF]
+     "complete_coarse_closed_steps_only": true,
+ [LF]
+@@ -1201,25 +1188,7 @@
+ [LF]
+     "IEEE_closed_execution_error_certificate": false,
+ [LF]
+-    "all_original_global_RMS_or_native_gates_changed": false,
+-[LF]
+-    "direct_and_inherited_proof_methods_explicit": true,
+-[LF]
+-    "child_remainder_coefficient_box_nesting_required": false,
+-[LF]
+-    "variable_G2_remainder_not_differentiated_as_fixed_coefficients": true,
+-[LF]
+-    "same_original_scalar_cache_and_full453_H0_H1_for_all17": true,
+-[LF]
+-    "parent_selection": "first directly strict trial k in declared order j=0..16,
+- hence largest proved dyadic closed interval for this query/angle; not asserted maximal domain",
+-[LF]
+-    "child_inheritance": "only j>k,
+- same query/angle/path and own original full453 gap available; no child polynomial range evaluated",
+-[LF]
+-    "unresolved_refuted_or_missing_dependency_parent_never_inherited": true,
+-[LF]
+-    "no_original175_result_retroactively_reclassified": true[LF]
++    "all_original_global_RMS_or_native_gates_changed": false[LF]
+   },
+ [LF]
+   "resource_scope": {[LF]
+@@ -1243,100 +1212,6 @@
+ [LF]
+     "original_model_and_FD_attempt_not_conditioned_on_diagnostic_completion": true,
+ [LF]
+-    "no_measured_runtime_or_completion_promise": true,
+-[LF]
+-    "inherited_step_has_budget_check_and_atomic_commit": true,
+-[LF]
+-    "original629_gap_work_not_reduced_or_replaced": true,
+-[LF]
+-    "completed_flag_means_all_declared_responsibilities_not_all_direct_range_evaluations": true,
+-[LF]
+-    "controlled_SIGTERM_SIGINT_deferred_across_angle_ledger_and_counter_commit": true,
+-[LF]
+-    "original_raising_signal_handler_retained_outside_bounded_commit": true,
+-[LF]
+-    "hard_kill_or_IO_failure_not_claimed_atomic_or_complete": true,
+-[LF]
+-    "controlled_signal_deferral_method": "explicit private-main callback records SIGTERM/SIGINT only while angle_commit_active; after completed ledger/counters the original ResourceStop semantics are restored without changing any signal mask"[LF]
+-  },
+-[LF]
+-  "retained_original175_diagnostic_source_count": 3,
+-[LF]
+-  "retained_original175_sources": [[LF]
+-    {[LF]
+-      "file": "geometry_20261115_R354_thirty_seven_query_scalar_capture.py",
+-[LF]
+-      "sha256": "0a8f4920d5f4c080c64f5e9ea6aedd203c90a475d99c4e73d5ddce6e7a9d5a90"[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "file": "exact_20261115_R354_thirty_seven_closed_query_domain.py",
+-[LF]
+-      "sha256": "cf4fa7b33bfcc13cd68193c3abc9b2da8edae4b90e64c16bcfbcce863a095d89"[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "file": "geometry_20261115_R354_thirty_seven_closed_query_same_job.py",
+-[LF]
+-      "sha256": "825caec6efc3fa7fca5daf9d70a9bed907bb0fe91b3fb39858b9d0da3a66d516"[LF]
+-    }[LF]
+-  ],
+-[LF]
+-  "original175_capture_reused_without_source_change": true,
+-[LF]
+-  "original175_consumer_and_runtime_are_provenance_not_executed": true,
+-[LF]
+-  "original175_publication_commit": "81bf71ae214da94b01ebff4870fb4ee3ecd8782b",
+-[LF]
+-  "inclusion_proof": {[LF]
+-    "path": "topics/visible-flex-larger-amplitude/results/R398-same-Hermite-path-nested-closed-domain-inheritance.md",
+-[LF]
+-    "bytes": 11337,
+-[LF]
+-    "sha256": "be828511c22ec7fe6c0e9dcefa1637b2b2587d5e634407d8e25ddb9e7ca82ba7",
+-[LF]
+-    "blob": "755cb10b523cce25e9df050b83720b28af6d74df",
+-[LF]
+-    "commit": "e8c8d21d05d4cd451cd1b852bf7970ef462d3673"[LF]
+-  },
+-[LF]
+-  "actual175_basis": {[LF]
+-    "run_id": 43747437442,
+-[LF]
+-    "source_commit": "81bf71ae214da94b01ebff4870fb4ee3ecd8782b",
+-[LF]
+-    "compute_job_id": 132913733402,
+-[LF]
+-    "result": {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/results/R372-actual175-original37-accepted-FD-and-partial-closed-Hermite-domains.md",
+-[LF]
+-      "publication_commit": "7e5d336fb09ca5951939c9ca0b80f71b5970b914",
+-[LF]
+-      "bytes": 15227,
+-[LF]
+-      "sha256": "1824b9f17c1084fbc309b1670c4b4145ec21a40350a8c98f31be37dd21d55ae8"[LF]
+-    },
+-[LF]
+-    "original_model_and_FD_passed": true,
+-[LF]
+-    "original_accepted_alpha": 0.125,
+-[LF]
+-    "full453_gap_pairs_completed": 629,
+-[LF]
+-    "committed_query_angles": 43910,
+-[LF]
+-    "committed_query_angle_step_evaluations": 746470,
+-[LF]
+-    "direct_strict_proofs": 702379,
+-[LF]
+-    "unresolved": 44091,
+-[LF]
+-    "rigorous_refutations": 0,
+-[LF]
+-    "original175_raw_or_warm_used": false,
+-[LF]
+-    "original175_uncomputed_scope_not_filled": true,
+-[LF]
+-    "reason_for_new_method": "Same-path logical inclusion can avoid repeated direct classification of already covered smaller intervals. No speed or completion guarantee."[LF]
++    "no_measured_runtime_or_completion_promise": true[LF]
+   }[LF]
+ }[LF]

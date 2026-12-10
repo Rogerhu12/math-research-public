@@ -1,0 +1,725 @@
+--- public-fixed-power-ten-joint-newton-request.json
++++ public-adjoint-selected-ten-control-request.json
+@@ -1,20 +1,66 @@
+ {[LF]
+-  "schema": "public-fixed-power-ten-joint-newton-request-v1",
++  "schema": "public-adjoint-selected-ten-control-real-direction-request-v1",
+ [LF]
+   "repository": "Rogerhu12/math-research-public",
+ [LF]
+-  "request_number": 178,
++  "request_number": 164,
++[LF]
++  "engineering_revision": 3,
++[LF]
++  "previous_actual_failure": {[LF]
++    "run_id": "43742275745",
++[LF]
++    "source_commit": "bab76df48309984c2b78d898bdc84dc4019ca51f",
++[LF]
++    "compute_job_id": "132897836261",
++[LF]
++    "report_job_id": "132898181128",
++[LF]
++    "producer_exit_code": 0,
++[LF]
++    "reader_exit_code": 70,
++[LF]
++    "original_status_bytes": 565694,
++[LF]
++    "original_status_sha256": "7cbba62b0db919a4d15c0b5dd609932a0ef01a4ae57b36d582f660461a0824e0",
++[LF]
++    "untransported_summary_bytes": 148101,
++[LF]
++    "untransported_summary_sha256": "6733294343997e17bb9f57fce4b5822778b6c52c457d8350afb8844d18114856",
++[LF]
++    "compact_fallback_bytes": 5243,
++[LF]
++    "compact_fallback_sha256": "d7de8945e492caeb91713ec00709cdce687a8c1e4cd3fe5cb92bc3aad258e24a",
++[LF]
++    "actual_stop_reason": "All original20 real trials rejected; initial independent ten-state retained",
++[LF]
++    "accepted_point_count": 0,
++[LF]
++    "failure_stage": "producer completed; compact metadata exceeded the original 90000-byte bound",
++[LF]
++    "result_reference": "results/R371-actual164-r2-twenty-rejections-and-incomplete-compact-readback.md"[LF]
++  },
++[LF]
++  "engineering_change": "Only the compact metadata reader and its pins change: retain every actual trial and all scientific failure records,
++ remove repeated fixed coordinates and matching zero-extension/terminal/weight payloads. One genuine conclusion with original 90000-byte bound,
++ expected 40000-60000 bytes,
++ no encoded or split raw transport. The same science executes again as a new actual,
++ not recovery of the deleted r2 status.",
++[LF]
++  "failed_run_is_not_a_new_parent": true,
+ [LF]
+   "lanes": [[LF]
+     "smallcoreresonance"[LF]
+   ],
+ [LF]
+-  "rationale": "Fix the actual164r3 support1/power4 function and reconstruct the true actual157 point in its independent ten-coordinate family. Jointly use every current original3 residual row and10 parameter columns in a fixed physical-scale minimum-norm Newton proposal,
+- with complete radial clip and explicitly recorded Cauchy fallback. The original20 actual full3 Armijo/domain trials decide acceptance; no finite rank threshold or response-agreement gate is added. This is not another single-xi line search and does not reuse deleted164 state.",
+-[LF]
+-  "execution_entry": "geometry_20261115_fixed_power_ten_joint_newton_temporary.py",
+-[LF]
+-  "scientific_entry": "geometry_20261115_fixed_power_ten_joint_newton_recipe.py",
++  "rationale": "Reconstruct actual157's true persistent nine-coordinate point,
++ form the complete seven-state adjoint including start and full112 terminal terms,
++ choose one of six declared additional C2 zero-jet shapes by its actual finite three-response,
++ and make one real independent ten-coordinate trial direction under the original full3 Armijo/domain rules. Neither tiny old-nine gradients nor six unsuccessful candidates certify rank or stationarity.",
++[LF]
++  "execution_entry": "geometry_20261115_adjoint_selected_ten_control_temporary.py",
++[LF]
++  "scientific_entry": "geometry_20261115_adjoint_selected_ten_control_recipe.py",
+ [LF]
+   "source_sha256": {[LF]
+     "alternative-angle-plateau-connector.py": "d9b1a9b9822664fb466942ccab13d2319c9d0f23c7ccacef2aae193b5e7b9ad7",
+@@ -235,11 +281,11 @@
+ [LF]
+     "geometry_20261115_adjoint_selected_ten_decimal_model.py": "8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7",
+ [LF]
+-    "geometry_20261115_fixed_power_ten_scaled_newton.py": "6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861",
+-[LF]
+-    "geometry_20261115_fixed_power_ten_joint_newton_recipe.py": "3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e",
+-[LF]
+-    "geometry_20261115_fixed_power_ten_joint_newton_temporary.py": "9605079c45ba38a9029bad675b272a8f62d1c433bd8453dcf749bc0355976444"[LF]
++    "geometry_20261115_literal_seven_state_adjoint.py": "12a95d40929cc7799761e56c33eadc9e5fbe16fa3eacf0d0be94c56ea3452b0f",
++[LF]
++    "geometry_20261115_adjoint_selected_ten_control_recipe.py": "1998fa8062ca91d798fe13ef60e2dc4ee08e5709c871d88346e81692852cad2b",
++[LF]
++    "geometry_20261115_adjoint_selected_ten_control_temporary.py": "263aaa24b3cf78d194058490a0547ffd66471de09f52a540ac6137c17d6c1df8"[LF]
+   },
+ [LF]
+   "workflow_support_source_sha256": {[LF]
+@@ -261,7 +307,7 @@
+ [LF]
+     "root_20261115_nine_control_decimal_residual_quadratic_scalar_readout.py": "a49ebce03156e8ee620ea7cab62e51c32f2a924458ad6d2320e85cf91398897d",
+ [LF]
+-    "root_20261115_fixed_power_ten_joint_newton_scalar_readout.py": "728ac09e7f008f06396bf578822b1107fa9cfcdb806a64e01d0cc130c303d3ef"[LF]
++    "root_20261115_adjoint_selected_ten_control_scalar_readout.py": "0fed29ad22913b7c0cf041de5023d9191bcfc46c3674cafb09e77ed37143c47c"[LF]
+   },
+ [LF]
+   "source_closure": {[LF]
+@@ -436,9 +482,9 @@
+ [LF]
+       "geometry_20261115_adjoint_selected_ten_decimal_model.py": "8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7",
+ [LF]
+-      "geometry_20261115_fixed_power_ten_scaled_newton.py": "6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861",
+-[LF]
+-      "geometry_20261115_fixed_power_ten_joint_newton_recipe.py": "3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e"[LF]
++      "geometry_20261115_literal_seven_state_adjoint.py": "12a95d40929cc7799761e56c33eadc9e5fbe16fa3eacf0d0be94c56ea3452b0f",
++[LF]
++      "geometry_20261115_adjoint_selected_ten_control_recipe.py": "1998fa8062ca91d798fe13ef60e2dc4ee08e5709c871d88346e81692852cad2b"[LF]
+     },
+ [LF]
+     "new_current_consumed_names": [[LF]
+@@ -446,9 +492,9 @@
+ [LF]
+       "geometry_20261115_adjoint_selected_ten_decimal_model.py",
+ [LF]
+-      "geometry_20261115_fixed_power_ten_scaled_newton.py",
+-[LF]
+-      "geometry_20261115_fixed_power_ten_joint_newton_recipe.py"[LF]
++      "geometry_20261115_literal_seven_state_adjoint.py",
++[LF]
++      "geometry_20261115_adjoint_selected_ten_control_recipe.py"[LF]
+     ],
+ [LF]
+     "current_producer_count": 45,
+@@ -459,11 +505,7 @@
+ [LF]
+     "original157_complete_polynomial_model_optimizer_executed": false,
+ [LF]
+-    "actual157_41_source_ancestry_retained_for_imported_setup_and_original_equations": true,
+-[LF]
+-    "fixed_shape_family_model_reused_at_actual_original_source_identity": true,
+-[LF]
+-    "adjoint_or_six_shape_selection_executed_in_this_run": false[LF]
++    "actual157_41_source_ancestry_retained_for_imported_setup_and_original_equations": true[LF]
+   },
+ [LF]
+   "inputs": {[LF]
+@@ -525,13 +567,13 @@
+   },
+ [LF]
+   "parameter_recipe": {[LF]
+-    "file": "topics/visible-flex-larger-amplitude/computations/fixed-power-ten-joint-newton-actual157-parameters.json",
+-[LF]
+-    "bytes": 8891,
+-[LF]
+-    "sha256": "c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7",
+-[LF]
+-    "schema": "R259-actual157-to-fixed-power-ten-joint-Newton-recipe-v1",
++    "file": "topics/visible-flex-larger-amplitude/computations/adjoint-selected-ten-control-actual157-parameters.json",
++[LF]
++    "bytes": 7483,
++[LF]
++    "sha256": "76a93aa076d0a55781fdb3228a895b25583591b269fa5a866ea8068392946820",
++[LF]
++    "schema": "R259-actual157-to-independent-selected-ten-control-recipe-v1",
+ [LF]
+     "origin": {[LF]
+       "repository": "Rogerhu12/math-research-public",
+@@ -575,29 +617,19 @@
+   "experiment_contract": {[LF]
+     "max_experiments": 1,
+ [LF]
+-    "complete_joint_directions": 8,
++    "actual_new_shape_directions": 1,
+ [LF]
+     "complete_original_real_backtracks": 20,
+ [LF]
+-    "fixed_shape_catalogue_index": 3,
+-[LF]
+-    "fixed_shape_support_index": 1,
+-[LF]
+-    "fixed_shape_power": 4,
+-[LF]
+-    "all_ten_coefficients_variable": true,
++    "finite_catalogue_size": 6,
++[LF]
++    "old_nine_coefficients_fixed": true,
+ [LF]
+     "independent_parameter_dimension": 10,
+ [LF]
+     "initial_added_coefficient": "0",
+ [LF]
+-    "original_nine_relative_scale": "0.01",
+-[LF]
+-    "added_coordinate_absolute_scale": "0.01",
+-[LF]
+-    "scaled_trust_radius": "1",
+-[LF]
+-    "physical_scales_fixed_from_actual157_parent_words": true,
++    "explicit_absolute_added_step": "0.01",
+ [LF]
+     "parent_radius_is_provenance_only": true,
+ [LF]
+@@ -605,48 +637,47 @@
+   },
+ [LF]
+   "scientific_policy": {[LF]
++    "catalogue_support_indices": [[LF]
++      0,
++[LF]
++      1,
++[LF]
++      2[LF]
++    ],
++[LF]
++    "catalogue_powers": [[LF]
++      3,
++[LF]
++      4[LF]
++    ],
++[LF]
++    "candidate_order": "support-major,
++ then k3/k4",
++[LF]
++    "selected_new_parameter_dimension": 1,
++[LF]
+     "complete_parameter_dimension": 10,
+ [LF]
+-    "complete_residual_dimension": 3,
+-[LF]
+-    "selected_support_index": 1,
+-[LF]
+-    "selected_power": 4,
+-[LF]
+-    "selected_catalogue_index": 3,
+-[LF]
+-    "original_nine_relative_scale": "0.01",
+-[LF]
+-    "new_xi_absolute_scale": "0.01",
+-[LF]
+-    "fixed_scales_use_actual157_nine_input_words": true,
+-[LF]
+-    "scales_recomputed_after_acceptance": false,
+-[LF]
+-    "scaled_trust_radius": "1",
+-[LF]
+-    "original_parent_radius_is_provenance_only": true,
+-[LF]
+-    "full_ten_direction_budget": 8,
++    "old_nine_coefficients_held_fixed_in_this_experiment": true,
++[LF]
++    "score": "abs(F dot adjoint_response3)/max(1,
++ response3_L2)",
++[LF]
++    "selected_sign_reformed_from_actual_new_model_forward_response": true,
++[LF]
++    "initial_absolute_xi_step": "0.01",
+ [LF]
+     "original_real_backtrack_budget": 20,
+ [LF]
+-    "proposal": "column-pivoted QR of complete transpose(J*S),
+- minimum-norm solve then radial clip",
+-[LF]
+-    "fallback": "complete scaled Cauchy direction after recorded Newton arithmetic failure or nonnegative formed slope",
+-[LF]
+-    "scalar_residual_rows_reweighted": false,
+-[LF]
+-    "normal_matrix_formed": false,
+-[LF]
+-    "singular_value_cutoff_or_rank_acceptance_gate": false,
+-[LF]
+-    "normal_curved_path_used": false,
+-[LF]
+-    "post_rejection_same_point_retry": false,
+-[LF]
+-    "original_full3_strict_slope_and_exact_binary64_lift_Armijo": true[LF]
++    "complete_original_three_merit_and_binary64_lift_Armijo": true,
++[LF]
++    "inner_normal_path_used": false,
++[LF]
++    "one_bounded_actual_new_shape_direction": true,
++[LF]
++    "parent_radius_is_provenance_only": true,
++[LF]
++    "extra_response_accuracy_or_rank_gate": false[LF]
+   },
+ [LF]
+   "diagnostic": {[LF]
+@@ -674,6 +705,8 @@
+ [LF]
+     "added_parameter_initial": "0",
+ [LF]
++    "explicit_absolute_added_step": "0.01",
++[LF]
+     "complete_parameter_dimension": 10,
+ [LF]
+     "original_parameter_indices": [[LF]
+@@ -718,11 +751,58 @@
+ [LF]
+     "original_low_modes": 3,
+ [LF]
+-    "shape_formula": "stored_width_1^2 * 64*x^3*(1-x)^3*(2*x-1)^4 on the original support1; zero outside",
++    "finite_catalogue": [[LF]
++      {[LF]
++        "support_index": 0,
++[LF]
++        "power": 3[LF]
++      },
++[LF]
++      {[LF]
++        "support_index": 0,
++[LF]
++        "power": 4[LF]
++      },
++[LF]
++      {[LF]
++        "support_index": 1,
++[LF]
++        "power": 3[LF]
++      },
++[LF]
++      {[LF]
++        "support_index": 1,
++[LF]
++        "power": 4[LF]
++      },
++[LF]
++      {[LF]
++        "support_index": 2,
++[LF]
++        "power": 3[LF]
++      },
++[LF]
++      {[LF]
++        "support_index": 2,
++[LF]
++        "power": 4[LF]
++      }[LF]
++    ],
++[LF]
++    "shape_formula": "stored_width_i^2 * 64*x^3*(1-x)^3*(2*x-1)^k on support_i; zero outside",
+ [LF]
+     "formula_derivative_coordinate": "original scalar-table coordinate",
+ [LF]
+-    "candidate_steps": 8,
++    "candidate_score": "abs(F dot adjoint_response3)/max(1,
++ response3_L2)",
++[LF]
++    "tie_break": "first catalogue index",
++[LF]
++    "adjoint_local_forward_and_original_nine_comparisons": "diagnostic only; no new numerical gate",
++[LF]
++    "old_nine_components_of_actual_direction": "exact Decimal zero",
++[LF]
++    "candidate_steps": 1,
+ [LF]
+     "backtracks": 20,
+ [LF]
+@@ -753,81 +833,20 @@
+ [LF]
+     "circle_final_consumer": "original full453 physical node/mid/RMS/FFT view with all seven shape coefficients frozen and original three active",
+ [LF]
+-    "current_nonlinear_native_or_fullDN_solve": false,
+-[LF]
+-    "fixed_selected_catalogue_index": 3,
+-[LF]
+-    "catalogue_reselection_performed": false,
+-[LF]
+-    "all_ten_coordinates_permitted_in_actual_direction": true,
+-[LF]
+-    "physical_scales": {[LF]
+-      "original_nine": "0.01 * max(1,
+- abs(actual157_p_j))",
+-[LF]
+-      "new_xi": "0.01",
+-[LF]
+-      "fixed_for_all_eight_directions": true,
+-[LF]
+-      "scaled_trust_radius": "1"[LF]
+-    },
+-[LF]
+-    "minimum_norm_QR": {[LF]
+-      "matrix_shape": [[LF]
+-        10,
+-[LF]
+-        3[LF]
+-      ],
+-[LF]
+-      "complete_Q_shape": [[LF]
+-        10,
+-[LF]
+-        10[LF]
+-      ],
+-[LF]
+-      "complete_R_shape": [[LF]
+-        10,
+-[LF]
+-        3[LF]
+-      ],
+-[LF]
+-      "convention": "transpose(A)[:,
+-pivot] = Q[:,
+-0:3]*R[0:3,
+-:],
+- A=J*S",
+-[LF]
+-      "permutation": "pivot[j] is the original residual row occupying factor column j",
+-[LF]
+-      "solve": "forward substitution R[0:3,
+-:].T*y = -F[pivot],
+- zN=Q[:,
+-0:3]*y",
+-[LF]
+-      "Householder_accumulation": "Q <- Q*H in original factorization order",
+-[LF]
+-      "clip": "theta=min(1,
+-1/norm(zN)); d=S*theta*zN",
+-[LF]
+-      "fallback": "formed Newton failure or nonnegative actual full3 slope: complete scaled Cauchy",
+-[LF]
+-      "rank_truncation": false,
+-[LF]
+-      "normal_matrix": false[LF]
+-    }[LF]
+-  },
+-[LF]
+-  "output_directory": "fixed-power-ten-joint-newton-temporary",
++    "current_nonlinear_native_or_fullDN_solve": false[LF]
++  },
++[LF]
++  "output_directory": "adjoint-selected-ten-control-temporary",
+ [LF]
+   "output_status": "run-metadata.json",
+ [LF]
+-  "output_status_schema": "request178-one-fixed-power-ten-joint-Newton-essential-readback-v3",
+-[LF]
+-  "scientific_output_status": "fixed-power-ten-joint-newton-status.json",
+-[LF]
+-  "scientific_output_status_schema": "R259-fixed-power-ten-scaled-minimum-norm-Newton-full3-v1",
+-[LF]
+-  "reader_schema": "request178-fixed-power-complete-ten-Newton-essential-readback-v3",
++  "output_status_schema": "request164-one-independent-ten-control-temporary-experiment-v1",
++[LF]
++  "scientific_output_status": "adjoint-selected-ten-control-status.json",
++[LF]
++  "scientific_output_status_schema": "R259-adjoint-selected-ten-control-one-real-full3-direction-v1",
++[LF]
++  "reader_schema": "request164-independent-ten-control-focused-compact-readback-v2",
+ [LF]
+   "readout_contract": {[LF]
+     "one_compact_conclusion": true,
+@@ -836,16 +855,11 @@
+ [LF]
+     "complete_original_status_read_in_Actions": true,
+ [LF]
+-    "all_started_outer_and_all_real_trial_scalar_rows_preserved": true,
+-[LF]
+-    "all_eight_planned_directions_and_unvisited_trial_indices_preserved": true,
+-[LF]
+-    "actual_all_three_residuals_merit_Armijo_domain_flags_and_reasons": true,
+-[LF]
+-    "each_original_ten_direction_and_three_action_and_strict_slope": true,
+-[LF]
+-    "all_complete_Q_R_and_112_tables": "Completely read and shape-checked in Actions,
+- original model/description identity only; no Q/R basis or triangular-solution vector words transported",
++    "all_six_candidate_actual_three_responses_and_scores": true,
++[LF]
++    "original_nine_adjoint_vs_existing_forward_small_matrix": true,
++[LF]
++    "initial_final_three_by_ten_forward_and_projected_J": true,
+ [LF]
+     "initial_final_twelve_FD_level_original_maxima_flags_and_all_real_exceptions": true,
+ [LF]
+@@ -853,58 +867,36 @@
+ [LF]
+     "FD_perturbed_points_and_full112_response_tables": "original identity only; not wholly transported or independently reread by root",
+ [LF]
++    "all_up_to_twenty_actual_trials_and_unvisited_indices": true,
++[LF]
+     "all_original_final_flags_and_actual_scalar_circle_gate_fields": true,
+ [LF]
++    "no_dictionary_encoding_or_raw_array_chunk_transport": true,
++[LF]
++    "source_recipe_input_and_original_status_identity": true,
++[LF]
++    "explicit_missing_fields_or_oversize_readback_failure": true,
++[LF]
++    "readback_size_or_metadata_failure_is_not_mathematical_rejection": true,
++[LF]
+     "complete_original_child_error_text_before_owned_cleanup": true,
+ [LF]
+-    "no_dictionary_encoding_or_raw_array_chunk_transport": true,
+-[LF]
+-    "source_recipe_input_and_original_status_identity": true,
+-[LF]
+-    "only_actually_byte_identical_same_summary_values_may_use_explicit_references": true,
+-[LF]
+-    "all_FD_and_failures_processed_before_any_actual_equal_reference": true,
+-[LF]
+-    "explicit_missing_fields_or_oversize_readback_failure": true,
+-[LF]
+-    "readback_size_or_metadata_failure_is_not_mathematical_rejection": true,
+-[LF]
+-    "unmeasured_future_summary_size_not_guaranteed": true,
+-[LF]
+-    "old_single_xi_fixed_nine_assumption_not_used": true,
+-[LF]
+-    "prior_seven_QR_internal_diagnostics": "Complete original outer-record identities cover current J and direction model; no claim that each prior factor/residual word was transported",
+-[LF]
+-    "last_scaled_matrix_and_unclipped_scaled_direction": "Canonical identity only; no reconstruction or numerical multiplication in reader",
+-[LF]
+-    "initial_final_binary64_projected_J": "Fully read and shape-checked in Actions,
+- original identity only; every projected FD original maximum/flag/exception retained",
+-[LF]
+-    "scientific_stdout_not_split_or_encoded_for_transport": true,
+-[LF]
+-    "reader_metadata_complete_does_not_claim_all_original_arrays_transported": true,
+-[LF]
+-    "cleanup_requires_necessary_summary_success_and_all_owned_children_waited": true,
+-[LF]
+-    "last_QR_permutation_diagonal_triangular_and_original_linear_residuals": "Optional diagnostics retained only while the necessary reader stays within80000B; otherwise original complete-model identity and full errors,
+- never a claim of whole-matrix readback",
+-[LF]
+-    "complete_final_Decimal_three_by_ten_forward": "Optional words retained only while the necessary reader stays within80000B; otherwise exact original identity,
+- all final p/F/merit/FD/flags retained",
+-[LF]
+-    "initial_and_last_direction_J": "Completely read/shape-checked,
+- canonical identity only; final J words are optional under declared80000B diagnostic target; all initial/final p/F/merit always returned",
+-[LF]
+-    "initial_final_binary64_projection": "All p/F/FD original maxima/flags/errors,
+- condition and boolean responsibility flags retained; other diagnostic values and projected J only whole original identity",
+-[LF]
+-    "initial_final_owned_p_F_merit_complete": true,
+-[LF]
+-    "optional_diagnostic_target_before_wrapper_bytes": 80000,
+-[LF]
+-    "only_optional_last_QR_and_final_J_words_may_be_omitted_after_target": true,
+-[LF]
+-    "required_eight_d_Jd_slope_accept_words_all_trials_120FD_initial_final_p_F_merit_flags_never_omitted": true[LF]
++    "target_conclusion_ASCII_bytes": [[LF]
++      40000,
++[LF]
++      60000[LF]
++    ],
++[LF]
++    "repeated_trial_old_nine_coordinates": "one recorded vector plus exact original JSON-word comparisons; unexpected differences retained in full",
++[LF]
++    "matching_zero_extension_and_terminal_weight_payloads": "complete canonical identities and original flags; every nontrue comparison retained,
++ not full raw tables",
++[LF]
++    "full_original_scientific_tables_not_wholly_transported_or_independently_read": true,
++[LF]
++    "prior_r2_deleted_status_not_recovered": true,
++[LF]
++    "same_science_new_actual_required": true[LF]
+   },
+ [LF]
+   "job_timeout_minutes": 65,
+@@ -960,13 +952,11 @@
+ [LF]
+     "forward_variation_of_rounded_real_expression_not_derivative_of_IEEE_map": true,
+ [LF]
++    "adjoint_formed_local_and_original_global_forward_are_not_claimed_word_equal": true,
++[LF]
+     "no_interval_derivative_rank_transversality_or_stationarity_certificate": true,
+ [LF]
+-    "no_projection_replaces_persistent_Decimal_owner": true,
+-[LF]
+-    "full_transpose_QR_is_finite_Decimal50_not_an_exact_rank_or_slope_certificate": true,
+-[LF]
+-    "actual_S_Jd_reformed_under_original_full3_slope_gate": true[LF]
++    "no_projection_replaces_persistent_Decimal_owner": true[LF]
+   },
+ [LF]
+   "publication_policy": {[LF]
+@@ -984,45 +974,29 @@
+ [LF]
+     "cleanup_only_request_owned_paths_after_readback_and_errors": true,
+ [LF]
+-    "historical_input_Git_object_cache_is_ephemeral_runner_storage": true,
+-[LF]
+-    "explicit_cleanup_requires_necessary_summary_complete_and_owner_quiescent": true,
+-[LF]
+-    "oversize_or_missing_summary_must_not_proactively_delete_same_job_payloads": true,
+-[LF]
+-    "preserved_on_failure_means_only_current_ephemeral_runner_not_persistent_storage": true[LF]
++    "historical_input_Git_object_cache_is_ephemeral_runner_storage": true[LF]
+   },
+ [LF]
+   "source_roles": {[LF]
+-    "inherited107_scientific_pins": "unchanged actual157 frozen ancestry/baselines; no old optimizer is rerun",
++    "inherited107_scientific_pins": "unchanged actual157 frozen source closure/baselines; no old optimization workflow is rerun",
+ [LF]
+     "inherited9_support_pins": "unchanged historical readers and original rules runner; only current compact reader executes",
+ [LF]
+-    "reused_independent_ten_family_and_model": [[LF]
++    "new_current_consumed": [[LF]
+       "geometry_20261115_adjoint_selected_ten_control_family.py",
+ [LF]
+-      "geometry_20261115_adjoint_selected_ten_decimal_model.py"[LF]
++      "geometry_20261115_adjoint_selected_ten_decimal_model.py",
++[LF]
++      "geometry_20261115_literal_seven_state_adjoint.py",
++[LF]
++      "geometry_20261115_adjoint_selected_ten_control_recipe.py"[LF]
+     ],
+ [LF]
+-    "new_current_consumed": [[LF]
+-      "geometry_20261115_fixed_power_ten_scaled_newton.py",
+-[LF]
+-      "geometry_20261115_fixed_power_ten_joint_newton_recipe.py"[LF]
+-    ],
+-[LF]
+-    "new_metadata_wrapper": "geometry_20261115_fixed_power_ten_joint_newton_temporary.py",
+-[LF]
+-    "new_metadata_reader": "root_20261115_fixed_power_ten_joint_newton_scalar_readout.py",
+-[LF]
+-    "original_complete_QR": "frozen433d qr_factor directly reused,
+- every column retained; no old curved search is executed",
+-[LF]
+-    "original_second_variation_module": "existing literal binding/source compatibility only; no new Hessian evaluation",
+-[LF]
+-    "actual164r3": "published numerical selection provenance only,
+- not a raw/J/merit/current-state input",
+-[LF]
+-    "current_metadata_revision": "Only reader/wrapper and wiring change relative to actual178; all numerical source pins and actual157 recipe unchanged"[LF]
++    "new_metadata_wrapper": "geometry_20261115_adjoint_selected_ten_control_temporary.py",
++[LF]
++    "new_metadata_reader": "root_20261115_adjoint_selected_ten_control_scalar_readout.py",
++[LF]
++    "original_second_variation_module": "existing literal binding/source compatibility; no new Hessian evaluation used in this experiment"[LF]
+   },
+ [LF]
+   "actual157_source_provenance": {[LF]
+@@ -1053,95 +1027,5 @@
+     "parameter_field": "final.parameters",
+ [LF]
+     "radius_field": "final_relative_trust_radius"[LF]
+-  },
+-[LF]
+-  "fixed_shape": {[LF]
+-    "catalogue_index": 3,
+-[LF]
+-    "support_index": 1,
+-[LF]
+-    "power": 4,
+-[LF]
+-    "family": "geometry_20261115_adjoint_selected_ten_control_family.py",
+-[LF]
+-    "family_sha256": "09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016",
+-[LF]
+-    "selection_origin": {[LF]
+-      "request_number": 164,
+-[LF]
+-      "engineering_revision": "r3",
+-[LF]
+-      "run_id": "43743904448",
+-[LF]
+-      "source_commit": "257b227a49034faaf1979bfe093122e7d06e1785",
+-[LF]
+-      "status_bytes": 565694,
+-[LF]
+-      "status_sha256": "0f9c86d1f8e1ad94bcf83dc32ea4774534cf3f0854c696b9806905cc6397cb53",
+-[LF]
+-      "summary_bytes": 89762,
+-[LF]
+-      "summary_sha256": "33ca4bc6d9dc545d75ccb625d16d588d7298f259c0b1896df3a1351b65f0716b",
+-[LF]
+-      "scientific_result": "R373-actual164-r3-six-shapes-and-twenty-full-merit-rejections.md"[LF]
+-    },
+-[LF]
+-    "same_original_family_function_not_same_direction_or_algorithm": true,
+-[LF]
+-    "selection_not_recomputed_at_current_or_perturbed_points": true,
+-[LF]
+-    "actual157_nine_words_remain_the_initial_numerical_parent": true[LF]
+-  },
+-[LF]
+-  "result_references": [[LF]
+-    "results/R373-actual164-r3-six-shapes-and-twenty-full-merit-rejections.md",
+-[LF]
+-    "results/R376-actual174-all-station-odd-signsum-and-twenty-full-merit-rejections.md",
+-[LF]
+-    "results/R378-fixed-shape-ten-coordinate-minimum-norm-Newton-and-Cauchy-descent.md",
+-[LF]
+-    "results/R377-actual178-eight-ten-coordinate-acceptances-and-readout-limit.md",
+-[LF]
+-    "results/R387-actual178r2-eight-acceptances-and-essential-readback-overflow.md"[LF]
+-  ],
+-[LF]
+-  "engineering_revision": "r3-final-restart-and-complete-trial-essential-readback",
+-[LF]
+-  "revision_origin": {[LF]
+-    "run_id": "43751514766",
+-[LF]
+-    "source_commit": "01dc5cbe49e98aae5acb241564946d839b408d33",
+-[LF]
+-    "compute_job_id": "132926288393",
+-[LF]
+-    "report_job_id": "132926767769",
+-[LF]
+-    "producer_exit_code": 0,
+-[LF]
+-    "accepted_point_count": 8,
+-[LF]
+-    "stop_reason": "Explicit eight full-ten direction budget completed",
+-[LF]
+-    "original_status": {[LF]
+-      "bytes": 970477,
+-[LF]
+-      "sha256": "79039666f9eb81e0f94a37784c341c1697230387faec7450909e807779a1e392"[LF]
+-    },
+-[LF]
+-    "untransported_summary": {[LF]
+-      "bytes": 91342,
+-[LF]
+-      "sha256": "260082931bd2779d97be0def3531c8bbda979980d662de5f697484d42fd0a3e1"[LF]
+-    },
+-[LF]
+-    "reader_exit_code": 70,
+-[LF]
+-    "explicit_cleanup_skipped": true,
+-[LF]
+-    "ephemeral_runner_has_ended_no_persistent_raw_restoration_claimed": true,
+-[LF]
+-    "new_run_from_original_actual157_not_restoration_or_last178r2_parent": true,
+-[LF]
+-    "unchanged_search_producer_recipe_and_all_scientific_gates": true[LF]
+   }[LF]
+ }[LF]

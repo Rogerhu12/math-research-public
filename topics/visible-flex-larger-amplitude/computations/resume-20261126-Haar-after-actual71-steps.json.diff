@@ -1,0 +1,307 @@
+--- resume-20261126-Haar-7ebb-original-ready-chain.json
++++ resume-20261126-Haar-after-actual71-steps.json
+@@ -1,7 +1,71 @@
+ {[LF]
+-  "schema": "R691-actual-7ebb-exact-Haar-complete-ready-chain-v1",
+-[LF]
+-  "selected_by_root": true,
++  "schema": "R691-actual-complete-moments-to-frozen-Haar-full-solve-ready-v1",
++[LF]
++  "actual_moments": {[LF]
++    "run_id": "45762076394",
++[LF]
++    "run_attempt": "1",
++[LF]
++    "stage": 71,
++[LF]
++    "source_commit": "da56c9343ea9864c1a92703d44d6be1ea85e2dd3",
++[LF]
++    "source_sha256": "1d12d238cd1a034cc1261ea7f23b7c223693a3cbdd769d66c376e796b0770010",
++[LF]
++    "returncode": 0,
++[LF]
++    "seconds_outer": 16.260672083000827,
++[LF]
++    "seconds_inner": 11.775609786000132,
++[LF]
++    "bundle_sha256": "7ebb5f42b29e0979f7a84a93fb8decb0b45ae8ec2f8c713bed820a8adb33d37b",
++[LF]
++    "report_path": "haar-7ebb-fixed-target/moment-batch-0001.json",
++[LF]
++    "report_sha256": "763e1fb63be4e7894e30aae3d68c4f7aaea9ab09f79c88731329b28405027ca8",
++[LF]
++    "report_bytes": 66790,
++[LF]
++    "moment_carrier_path": "haar-7ebb-fixed-target/moments.json",
++[LF]
++    "moment_carrier_sha256": "027c36ae6f55a204a9636eabf2eda841609a784b823c76435d74bddce7f0c16f",
++[LF]
++    "journal_path": "haar-7ebb-fixed-target/moment-journal.json",
++[LF]
++    "journal_sha256": "20ee7e2e4ea5b8259978c4fac8d99c7de0e54e573244b9f1ec5b40549b259833",
++[LF]
++    "angular_identity_sha256": "0f21f1e2f6ec76b2df2ef50e2f255d1516cbb0bef404ffeb83b25215a00b213d",
++[LF]
++    "M": 160,
++[LF]
++    "Q": 8192,
++[LF]
++    "derivative_order": 12,
++[LF]
++    "complete": true,
++[LF]
++    "completed_quarter_orbits": 2049,
++[LF]
++    "required_quarter_orbits": 2049,
++[LF]
++    "full_weight": 8192,
++[LF]
++    "positive_rho": true,
++[LF]
++    "rho_lower_exact": "805740143925879251048881692199694051923115374408117036301053130750571735278181325067648205178273839393/5070602400912917605986812821504000000000000000000000000000000000000000000000000000000000000000000000000",
++[LF]
++    "max_carrier_error_exact": "345097249723866388913049805706531322520915763134899408771226157/1000000000000000000000000000000000000000000000000000000000000000000000000",
++[LF]
++    "requested_accuracy_reached": false,
++[LF]
++    "summary_errors": [],
++[LF]
++    "missing_outputs": [],
++[LF]
++    "exact_integrals_enclosed": true,
++[LF]
++    "finite_rule_redefines_target": false[LF]
++  },
+ [LF]
+   "selected_parent": {[LF]
+     "run_id": "45762076394",
+@@ -43,206 +107,33 @@
+     "new_target_declared_initial_damping": 0.01[LF]
+   },
+ [LF]
+-  "publication": {[LF]
+-    "confirmed": false,
+-[LF]
+-    "source_commit": null,
+-[LF]
+-    "source_hashes": {[LF]
+-      "material_haar_moments.py": "1d12d238cd1a034cc1261ea7f23b7c223693a3cbdd769d66c376e796b0770010",
+-[LF]
+-      "frozen_material_haar_metric.py": "c5a717dbca55311060207672c703293403c16c6e5142b84cc522e660afc67a64",
+-[LF]
+-      "derive_frozen_haar_amplitude_solver.py": "af03a9beb98df0d0500f58891b2e6c3c2e7530724d3cfe047d858f8228153f12",
+-[LF]
+-      "frozen_material_haar_coarse_moments.py": "ee172fd58ec6ad589bb9cc8f7e9980eded83cc9d051bec7329d07bf474bbc80f",
+-[LF]
+-      "fullclosed_frozen_haar_amplitude_qp.py": "b70bdcd7c9b0e0a8cf101d9a59b229d048359318f8b5289e3513fc96ce79d61f",
+-[LF]
+-      "launch_frozen_haar_amplitude_actions.py": "991e7d4a4c0f8141f34844e07d2a76b26496ba1d5a74867f25042c5fb47d8cf1",
+-[LF]
+-      "read_frozen_haar_amplitude_report.py": "d8d48df3597068ca76c9be71e2cd6a585ccb91b2a27b68f5dc29e4ae08e5e91c"[LF]
+-    },
+-[LF]
+-    "published_moment_and_freezer_commit": "e95fea50651bcfe32aad52826caa8a692c2ff741",
+-[LF]
+-    "published_source_files": [[LF]
+-      "material_haar_moments.py",
+-[LF]
+-      "frozen_material_haar_metric.py"[LF]
+-    ],
+-[LF]
+-    "remaining_five_sources_not_yet_published": true,
+-[LF]
+-    "recovery": {[LF]
+-      "coarse_and_driver_same_pre_outage_SHA256": true,
+-[LF]
+-      "launcher_and_reader_rederived_from_complete_published_d73e_and_f119": true,
+-[LF]
+-      "replaced_unpublished_deriver_sha256": "d816aa4063deb9affcb479d0529e3849d653ccbe9acd8ede4d762003abd72688",
+-[LF]
+-      "replaced_unpublished_launcher_sha256": "a8ec26a941b1243d12536d2244a81827639df14a8b6b71d9b69f9f057f618ad2",
+-[LF]
+-      "replaced_unpublished_reader_sha256": "912ff89de59e1f5c6375fe84bce507120c137bb9e3874c48c2c0d4280b5405f3",
+-[LF]
+-      "old_unavailable_sources_not_claimed_byte_restored": true,
+-[LF]
+-      "same_ready_solver_argv_pure_AST_parser_validation": true,
+-[LF]
+-      "no_scientific_local_execution": true[LF]
+-    }[LF]
++  "source_hashes": {[LF]
++    "material_haar_moments.py": "1d12d238cd1a034cc1261ea7f23b7c223693a3cbdd769d66c376e796b0770010",
++[LF]
++    "frozen_material_haar_metric.py": "c5a717dbca55311060207672c703293403c16c6e5142b84cc522e660afc67a64",
++[LF]
++    "derive_frozen_haar_amplitude_solver.py": "af03a9beb98df0d0500f58891b2e6c3c2e7530724d3cfe047d858f8228153f12",
++[LF]
++    "frozen_material_haar_coarse_moments.py": "ee172fd58ec6ad589bb9cc8f7e9980eded83cc9d051bec7329d07bf474bbc80f",
++[LF]
++    "fullclosed_frozen_haar_amplitude_qp.py": "b70bdcd7c9b0e0a8cf101d9a59b229d048359318f8b5289e3513fc96ce79d61f",
++[LF]
++    "launch_frozen_haar_amplitude_actions.py": "991e7d4a4c0f8141f34844e07d2a76b26496ba1d5a74867f25042c5fb47d8cf1",
++[LF]
++    "read_frozen_haar_amplitude_report.py": "d8d48df3597068ca76c9be71e2cd6a585ccb91b2a27b68f5dc29e4ae08e5e91c"[LF]
+   },
+ [LF]
+-  "future_actual_outputs": {[LF]
+-    "moment_report_sha256": null,
+-[LF]
+-    "moment_carrier_sha256": null,
+-[LF]
+-    "angular_identity_sha256": null,
+-[LF]
+-    "frozen_manifest_sha256": null,
+-[LF]
+-    "target_identity_sha256": null,
+-[LF]
+-    "Haar_solver_report_sha256": null,
+-[LF]
+-    "Haar_final_bundle_sha256": null[LF]
+-  },
+-[LF]
+-  "activation": {[LF]
+-    "initial_enqueue_step_ids": [[LF]
+-      "R691-7ebb-accurate-material-Haar-moments-first-20261126"[LF]
+-    ],
+-[LF]
+-    "later_steps_require_actual_complete_moments": true,
+-[LF]
+-    "partial_moment_resume": "Same exact bundle/Q/order/source/run/journal; use fresh moment-batch-0002.json (then0003 etc). Do not enqueue freezer on a partial result; no extra fixture or requested-accuracy gate. A complete valid wide box remains honestly reported.",
+-[LF]
+-    "future_hashes_must_be_read_not_prepopulated": true,
+-[LF]
+-    "all_raw_runner_local": true,
+-[LF]
+-    "extra_K_or_metric_upper_admitted": false[LF]
+-  },
++  "declared_new_target_initial_damping": 0.01,
++[LF]
++  "old_parent_final_damping": 0.005,
++[LF]
++  "old_target_Phi_reused": false,
++[LF]
++  "frozen_target_future_sha256": null,
++[LF]
++  "frozen_target_future_identity_sha256": null,
+ [LF]
+   "steps": [[LF]
+-    {[LF]
+-      "id": "R691-7ebb-accurate-material-Haar-moments-first-20261126",
+-[LF]
+-      "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/material_haar_moments.py",
+-[LF]
+-      "parent_bundle": "mean-metric-design-amplitude-separated-SOC-v2-first/final.npz",
+-[LF]
+-      "args": [[LF]
+-        "--repo",
+-[LF]
+-        "{repo}",
+-[LF]
+-        "--bundle",
+-[LF]
+-        "{work}/mean-metric-design-amplitude-separated-SOC-v2-first/final.npz",
+-[LF]
+-        "--angles",
+-[LF]
+-        "8192",
+-[LF]
+-        "--derivative-order",
+-[LF]
+-        "12",
+-[LF]
+-        "--target-moment-error",
+-[LF]
+-        "1e-14",
+-[LF]
+-        "--admission-seconds",
+-[LF]
+-        "900",
+-[LF]
+-        "--maximum-new-orbits",
+-[LF]
+-        "4096",
+-[LF]
+-        "--moments",
+-[LF]
+-        "{work}/haar-7ebb-fixed-target/moments.json",
+-[LF]
+-        "--journal",
+-[LF]
+-        "{work}/haar-7ebb-fixed-target/moment-journal.json",
+-[LF]
+-        "--out",
+-[LF]
+-        "{work}/haar-7ebb-fixed-target/moment-batch-0001.json"[LF]
+-      ],
+-[LF]
+-      "outputs": [[LF]
+-        "haar-7ebb-fixed-target/moment-batch-0001.json"[LF]
+-      ],
+-[LF]
+-      "summary": {[LF]
+-        "haar-7ebb-fixed-target/moment-batch-0001.json": {[LF]
+-          "schema": "schema",
+-[LF]
+-          "source_sha256": "source_sha256",
+-[LF]
+-          "bundle_sha256": "source_bundle.sha256",
+-[LF]
+-          "angular_identity_sha256": "angular_identity_sha256",
+-[LF]
+-          "M": "M",
+-[LF]
+-          "Q": "full_angles",
+-[LF]
+-          "derivative_order": "derivative_order",
+-[LF]
+-          "rho_lower": "positivity.continuous_rho_lower_exact",
+-[LF]
+-          "rho_positive": "positivity.positive_rho_certified",
+-[LF]
+-          "required_orbits": "required_quarter_orbits",
+-[LF]
+-          "completed_orbits": "completed_quarter_orbits",
+-[LF]
+-          "new_orbits": "new_completed_quarter_orbits",
+-[LF]
+-          "full_weight": "accumulated_full_grid_weight",
+-[LF]
+-          "complete": "complete",
+-[LF]
+-          "status": "status",
+-[LF]
+-          "inverse_tail": "alias_bounds_exact.gamma_inverse",
+-[LF]
+-          "inverse2_tail": "alias_bounds_exact.gamma_inverse2",
+-[LF]
+-          "phase_tail": "alias_bounds_exact.cos_delta",
+-[LF]
+-          "max_carrier_error": "maximum_midpoint_carrier_error_exact",
+-[LF]
+-          "accuracy_reached": "requested_moment_accuracy_reached",
+-[LF]
+-          "moment_carrier_sha256": "moment_carrier.sha256",
+-[LF]
+-          "journal_sha256": "journal.sha256",
+-[LF]
+-          "exact_integrals": "exact_moment_integrals_enclosed",
+-[LF]
+-          "finite_target_redefinition": "target_redefined_as_discrete_quadrature",
+-[LF]
+-          "all_modes": "all_original_core_modes_retained",
+-[LF]
+-          "topic_complete": "topic_complete",
+-[LF]
+-          "seconds": "seconds"[LF]
+-        }[LF]
+-      },
+-[LF]
+-      "scope": "Exact full-circle material Haar of actual 7ebb,
+- all M160 core modes and rigorous complete periodic tails. Q8192/order12 is working precision,
+- not a discrete new metric. Natural whole-orbit budget; publish only actual compact scalar identities. Partial result resumes the same journal with a fresh report,
+- before any freezer is admitted."[LF]
+-    },
+-[LF]
+     {[LF]
+       "id": "R691-7ebb-freeze-one-accurate-material-Haar-target-20261126",
+ [LF]

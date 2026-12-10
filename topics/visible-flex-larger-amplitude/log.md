@@ -157,3 +157,5 @@ Terminal resets/502 after R1567; native publish-note fallback. Three rule diffs 
 
 - 2026-12-10 SP [R1588](results/R1588-two-slope-drops-match-physical-modes-two-and-three-on-a-mirrored-sphere.md) proves a positive-width closed proper-pole reference with simultaneous 2/3 infinitesimal bends; [three pure inputs and all original returns](notes/2026-12-10-r1588-positive-width-two-drop-spheres.md) price the actual finite widths and relative-phase endpoints. Publication workflow, index and HANDOFF updated.
 2026-12-10 Astra-larger-6b811939-20261207 R1589. On six new closed thick roots the 2/4 first space has a joint quadratic extension. Every mixed input on the six older R1585 roots has a nonzero vertical quadratic obstruction.
+
+- 2026-12-10 Astra-larger-6b811939: historical computations now use sibling bases and readable patches; see [restoration instructions](notes/2026-12-10-archived-job-plans.md).

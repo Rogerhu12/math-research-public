@@ -1,0 +1,621 @@
+--- public-thirty-seven-model-recipe.json
++++ public-thirty-five-model-recipe.json
+@@ -1,15 +1,12 @@
+ {[LF]
+-  "schema": "actual98-thirty-seven-model-and-FD-recipe-v1",
+-[LF]
+-  "request": 155,
++  "schema": "actual98-thirty-five-model-and-FD-recipe-v1",
++[LF]
++  "request": 141,
+ [LF]
+   "repository": "Rogerhu12/math-research-public",
+ [LF]
+-  "purpose": "Independent37 trajectory from the recoverable actual98 original31 pair. Retain all original35 grids and add full MID489/MID490 including actual capture489/490 and endpoints489/490/491. Reform complete A/weights/B/C/H/g per model; keep270,
+-512/200,
+-all17 original trials,
+- nonlinear domain/merit gates and fresh FD. Actual141 is selection evidence only; no deleted warm is resumed and no larger step,
+- convergence or QP optimum is promised.",
++  "purpose": "New35 trajectory from the exact recoverable actual98 original31 pair. Keep every original33 grid and add complete LEFT463/MID472 rows and actual new capture/node463. Reform full A/weights/B/C/H/g; preserve all17 nonlinear trials,
++ all original budgets and fresh actual-warm FD. Deleted130 fields and old successes are not resumed or relabelled.",
+ [LF]
+   "source_sha256": {[LF]
+     "root_20261114_complete_local_qp_condensation.py": "84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b",
+@@ -180,24 +177,14 @@
+ [LF]
+     "geometry_20261115_thirty_five_query_collocation_observer_warm.py": "4867364d1f1bbbf0185b1dafa769d58e6bd14d1271b4e41c5b29716c39ed28c5",
+ [LF]
+-    "root_20261115_thirty_five_temporary_readout.py": "7a58bf11cb169548c6df50a8b75831bafe023f79478bf7251cf2b03798d54e5d",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_domain_operator.py": "2e189fbf48ddeb5bb2ffba60047ee544bc39b22c6fe5073a91dad6bb2a1074e3",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_condensed_warm.py": "293045c6e52ef7760f3e3f275aa6d7ec63f9d38ef070178932dcb9022e717ef4",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_condensed_response.py": "b87385e38108cbb405bcdec00fb1bc55fd241428f5ca42464679aef18f6210da",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_collocation_observer_warm.py": "2f70133e81f235af4439a1d2b173be835532ae5e8521e3be5216ed2750bd8778",
+-[LF]
+-    "root_20261115_thirty_seven_temporary_readout.py": "f5d598cdde4c46d2904eea2ef0d20b6009e8eb284ee9a2f6f18d20cbdfc582b7"[LF]
++    "root_20261115_thirty_five_temporary_readout.py": "7a58bf11cb169548c6df50a8b75831bafe023f79478bf7251cf2b03798d54e5d"[LF]
+   },
+ [LF]
+   "parameter_sha256": {[LF]
+     "source-dependencies.json": "7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941"[LF]
+   },
+ [LF]
+-  "declared_source_pin_count": 90,
++  "declared_source_pin_count": 85,
+ [LF]
+   "original98_scientific_pins_unchanged": true,
+ [LF]
+@@ -243,31 +230,31 @@
+ [LF]
+   "parent_schema": "exact-constraint-thirty-one-query-condensed-complete-H-warm-v1",
+ [LF]
+-  "current_schema": "exact-constraint-thirty-seven-query-condensed-complete-H-warm-v1",
++  "current_schema": "exact-constraint-thirty-five-query-condensed-complete-H-warm-v1",
+ [LF]
+   "same_schema_parent": false,
+ [LF]
+   "actual_query_change": [[LF]
+     {[LF]
+-      "kind": "collocation-midpoint",
+-[LF]
+-      "interval": 489,
+-[LF]
+-      "fraction": 0.5[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "kind": "collocation-midpoint",
+-[LF]
+-      "interval": 490,
++      "kind": "left-RMS",
++[LF]
++      "interval": 463,
++[LF]
++      "fraction": 0.17267316464601146[LF]
++    },
++[LF]
++    {[LF]
++      "kind": "collocation-midpoint",
++[LF]
++      "interval": 472,
+ [LF]
+       "fraction": 0.5[LF]
+     }[LF]
+   ],
+ [LF]
+-  "source_entry": "geometry_20261115_thirty_seven_query_collocation_observer_warm.py",
+-[LF]
+-  "mathematical_producer": "geometry_20261115_thirty_seven_query_condensed_warm.py",
++  "source_entry": "geometry_20261115_thirty_five_query_collocation_observer_warm.py",
++[LF]
++  "mathematical_producer": "geometry_20261115_thirty_five_query_condensed_warm.py",
+ [LF]
+   "query_specs": [[LF]
+     {[LF]
+@@ -548,28 +535,12 @@
+       "interval": 487,
+ [LF]
+       "fraction": 0.5[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "kind": "collocation-midpoint",
+-[LF]
+-      "interval": 489,
+-[LF]
+-      "fraction": 0.5[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "kind": "collocation-midpoint",
+-[LF]
+-      "interval": 490,
+-[LF]
+-      "fraction": 0.5[LF]
+     }[LF]
+   ],
+ [LF]
+-  "selected_query_count": 37,
+-[LF]
+-  "selected_angle_row_count": 75776,
++  "selected_query_count": 35,
++[LF]
++  "selected_angle_row_count": 71680,
+ [LF]
+   "full_B_physical_nodes": [[LF]
+     463,
+@@ -622,16 +593,10 @@
+ [LF]
+     487,
+ [LF]
+-    488,
+-[LF]
+-    489,
+-[LF]
+-    490,
+-[LF]
+-    491[LF]
+-  ],
+-[LF]
+-  "complete_B_local_dimension": 9805,
++    488[LF]
++  ],
++[LF]
++  "complete_B_local_dimension": 8791,
+ [LF]
+   "baseline_C_nodes": [[LF]
+     471,
+@@ -688,13 +653,7 @@
+ [LF]
+     487,
+ [LF]
+-    488,
+-[LF]
+-    489,
+-[LF]
+-    490,
+-[LF]
+-    491[LF]
++    488[LF]
+   ],
+ [LF]
+   "complete_H_outside_response_not_frozen": true,
+@@ -838,25 +797,7 @@
+ [LF]
+     "Release_upload": false,
+ [LF]
+-    "Git_raw_data_publication": false,
+-[LF]
+-    "complete_original_trial_JSON_semantically_printed": true,
+-[LF]
+-    "semantic_member_stream_when_complete_batch_exceeds90000": true,
+-[LF]
+-    "every_original_trial_and_failed_query_preserved": true,
+-[LF]
+-    "all_trial_readback_precedes_batch_raw_cleanup": true,
+-[LF]
+-    "always_read_surviving_interrupted_batch_before_owned_cleanup": true,
+-[LF]
+-    "complete_failed_child_log_bytes_reconstructible": true,
+-[LF]
+-    "exception_does_not_auto_delete_unread_batch": true,
+-[LF]
+-    "complete_original_trial_JSON_precedes_pair_move": true,
+-[LF]
+-    "surviving_moved_parent_status_trials_readback_before_cleanup": true[LF]
++    "Git_raw_data_publication": false[LF]
+   },
+ [LF]
+   "rules_monitor": {[LF]
+@@ -869,18 +810,18 @@
+     "merge_stat_disabled_only_to_avoid_historical_deleted_blob_diffstat": true[LF]
+   },
+ [LF]
+-  "frozen_previous_source_pin_count": 85,
++  "frozen_previous_source_pin_count": 80,
+ [LF]
+   "new_independent_sources": [[LF]
+-    "geometry_20261115_thirty_seven_query_domain_operator.py",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_condensed_warm.py",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_condensed_response.py",
+-[LF]
+-    "geometry_20261115_thirty_seven_query_collocation_observer_warm.py",
+-[LF]
+-    "root_20261115_thirty_seven_temporary_readout.py"[LF]
++    "geometry_20261115_thirty_five_query_domain_operator.py",
++[LF]
++    "geometry_20261115_thirty_five_query_condensed_warm.py",
++[LF]
++    "geometry_20261115_thirty_five_query_condensed_response.py",
++[LF]
++    "geometry_20261115_thirty_five_query_collocation_observer_warm.py",
++[LF]
++    "root_20261115_thirty_five_temporary_readout.py"[LF]
+   ],
+ [LF]
+   "provenance_only_not_called": [[LF]
+@@ -904,42 +845,26 @@
+ [LF]
+     "geometry_20261115_thirty_three_query_collocation_observer_warm.py",
+ [LF]
+-    "root_20261115_thirty_three_temporary_readout.py",
+-[LF]
+-    "geometry_20261115_thirty_five_query_domain_operator.py",
+-[LF]
+-    "geometry_20261115_thirty_five_query_condensed_warm.py",
+-[LF]
+-    "geometry_20261115_thirty_five_query_condensed_response.py",
+-[LF]
+-    "geometry_20261115_thirty_five_query_collocation_observer_warm.py",
+-[LF]
+-    "root_20261115_thirty_five_temporary_readout.py"[LF]
++    "root_20261115_thirty_three_temporary_readout.py"[LF]
+   ],
+ [LF]
+   "own_schema_same_job_parent_allowed": true,
+ [LF]
+-  "domain_operator": "geometry_20261115_thirty_seven_query_domain_operator.py",
+-[LF]
+-  "FD_entry": "geometry_20261115_thirty_seven_query_condensed_response.py",
++  "domain_operator": "geometry_20261115_thirty_five_query_domain_operator.py",
++[LF]
++  "FD_entry": "geometry_20261115_thirty_five_query_condensed_response.py",
+ [LF]
+   "complete_capture_support_unchanged_from_original31": false,
+ [LF]
+   "added_capture_intervals": [[LF]
+-    489,
+-[LF]
+-    490[LF]
++    463[LF]
+   ],
+ [LF]
+   "added_capture_nodes": [[LF]
+-    489,
+-[LF]
+-    490,
+-[LF]
+-    491[LF]
+-  ],
+-[LF]
+-  "query_change_reference": "frozen original35 query model",
++    463[LF]
++  ],
++[LF]
++  "query_change_reference": "frozen original33 query model",
+ [LF]
+   "query_changes_from_initial_actual98": [[LF]
+     {[LF]
+@@ -972,26 +897,18 @@
+       "interval": 483,
+ [LF]
+       "fraction": 0.5[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "kind": "collocation-midpoint",
+-[LF]
+-      "interval": 489,
+-[LF]
+-      "fraction": 0.5[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "kind": "collocation-midpoint",
+-[LF]
+-      "interval": 490,
+-[LF]
+-      "fraction": 0.5[LF]
+     }[LF]
+   ],
+ [LF]
+-  "query_count": 37,
++  "old32_entry_or_search_not_executed": true,
++[LF]
++  "actual118_final_payload_used": false,
++[LF]
++  "actual118_final_payload_recreated_from_hash": false,
++[LF]
++  "actual118_replayed_before_new33": false,
++[LF]
++  "query_count": 35,
+ [LF]
+   "unique_capture_intervals": [[LF]
+     463,
+@@ -1036,14 +953,10 @@
+ [LF]
+     486,
+ [LF]
+-    487,
+-[LF]
+-    489,
+-[LF]
+-    490[LF]
+-  ],
+-[LF]
+-  "unique_capture_interval_count": 24,
++    487[LF]
++  ],
++[LF]
++  "unique_capture_interval_count": 22,
+ [LF]
+   "actual_query_endpoint_nodes": [[LF]
+     463,
+@@ -1096,128 +1009,184 @@
+ [LF]
+     487,
+ [LF]
+-    488,
+-[LF]
+-    489,
+-[LF]
+-    490,
+-[LF]
+-    491[LF]
+-  ],
+-[LF]
+-  "actual_query_endpoint_count": 29,
+-[LF]
+-  "complete_B_local_coordinates": 9805,
++    488[LF]
++  ],
++[LF]
++  "actual_query_endpoint_count": 26,
++[LF]
++  "complete_B_local_coordinates": 8791,
+ [LF]
+   "baseline_C_support_dimension": 4059,
+ [LF]
+-  "complete_capture_endpoint_and_local_support_unchanged_from_original35": false,
+-[LF]
+-  "actual141_final_payload_used": false,
+-[LF]
+-  "actual141_final_payload_recreated_from_hash": false,
+-[LF]
+-  "actual141_replayed_before_new37": false,
+-[LF]
+-  "old35_entry_or_search_not_executed": true,
+-[LF]
+-  "original35_scientific_baselines_are_hashed_by_current_source": true,
+-[LF]
+-  "original35_recipe_provenance": {[LF]
+-    "file": "public-thirty-five-model-recipe.json",
+-[LF]
+-    "bytes": 26893,
+-[LF]
+-    "sha256": "c190e447b35e073db54ad5b06d10d6e85c94931280164093fd79b0a42b2f1f93",
+-[LF]
+-    "original_request": 141,
+-[LF]
+-    "used_as_current_warm": false[LF]
++  "actual118_selection_evidence": {[LF]
++    "result": "results/R289-actual118-eight-thirty-two-query-pairs-and-midpoint483-barrier.md",
++[LF]
++    "run_id": "43693006085",
++[LF]
++    "source_commit": "bb1d75675dc639f3f1ab74749798a5c11b2ac3a5",
++[LF]
++    "compute_job_id": "132747387808",
++[LF]
++    "last_batch_index": 7,
++[LF]
++    "original_summary_bytes": 43258,
++[LF]
++    "original_summary_sha256": "d996ed38e592b491b95f6e31bb01fd55ff0cbdc820ca45b8c4deac2564bea7c6",
++[LF]
++    "accepted_alpha": 0.00390625,
++[LF]
++    "nearest_rejected_alpha": 0.0078125,
++[LF]
++    "nearest_failed_query": {[LF]
++      "kind": "collocation-midpoint",
++[LF]
++      "interval": 483,
++[LF]
++      "beta_squared_minimum": -0.0008413561364628563,
++[LF]
++      "station": 1.2367303492381132,
++[LF]
++      "left": 1.2342381234882334,
++[LF]
++      "right": 1.2392225749879933,
++[LF]
++      "phi": 2.8440003807399785,
++[LF]
++      "angle_index": 927,
++[LF]
++      "negative_count": 4,
++[LF]
++      "nonfinite_count": 0,
++[LF]
++      "middle_input_finite": true,
++[LF]
++      "classification": "finite-original-middle-input-with-nonfinite-original-RHS"[LF]
++    },
++[LF]
++    "last_four_nearest_rejections_only_mid483": true,
++[LF]
++    "last_nearest_all32_selected_query_negative_counts_zero": true,
++[LF]
++    "other_mid472_and_larger_step_left463_barriers_not_declared_resolved": true,
++[LF]
++    "old_final_warm_sha256": "46adc694ff2d989e16924c3469ba1d208630406a6e4cb5f338484bd055a540f6",
++[LF]
++    "old_final_status_sha256": "dd24bfeff587a9b73677fffb398ca494ccd6889bfc38361580cf197893011b3f",
++[LF]
++    "old_final_pair_deleted": true,
++[LF]
++    "evidence_only_not_a_current_parent": true,
++[LF]
++    "no_larger_acceptance_or_finite_QP_optimality_guaranteed": true[LF]
+   },
+ [LF]
+-  "actual141_selection_evidence": {[LF]
+-    "result": "results/R333-actual141-eight-complete-thirty-five-pairs-and-exterior-domain-failures.md",
+-[LF]
+-    "result_bytes": 20339,
+-[LF]
+-    "result_sha256": "cb466cc33809fe434c7f11e43da505154a9f783e46a13d5866b6efe4dbcc9dce",
+-[LF]
+-    "run_id": "43712613111",
+-[LF]
+-    "source_commit": "a7ce55798404fec8fb3638c0fbf083250c5363b2",
+-[LF]
+-    "compute_job_id": "132807257922",
+-[LF]
+-    "complete_model_FD_pairs": 8,
+-[LF]
+-    "original_trials": 27,
+-[LF]
+-    "original_acceptances": 8,
+-[LF]
+-    "original_rejections": 19,
+-[LF]
+-    "batch6_nearest": {[LF]
+-      "alpha": 0.5,
+-[LF]
+-      "failed_unselected_midpoint": 489,
+-[LF]
+-      "beta_squared_minimum": -0.013450511611294402,
+-[LF]
+-      "all35_selected_negative_angle_counts_zero": true[LF]
+-    },
+-[LF]
+-    "batch7_nearest": {[LF]
+-      "alpha": 0.0625,
+-[LF]
+-      "failed_unselected_midpoint": 489,
+-[LF]
+-      "beta_squared_minimum": -0.0002213943346252023,
+-[LF]
+-      "all35_selected_negative_angle_counts_zero": true[LF]
+-    },
+-[LF]
+-    "batch7_larger_original_trials": [[LF]
++  "original33_domain_baseline_is_hashed_by_current_source": true,
++[LF]
++  "old33_entry_or_search_not_executed": true,
++[LF]
++  "complete_capture_endpoint_and_local_support_unchanged_from_original33": false,
++[LF]
++  "actual130_final_payload_used": false,
++[LF]
++  "actual130_final_payload_recreated_from_hash": false,
++[LF]
++  "actual130_replayed_before_new35": false,
++[LF]
++  "actual130_selection_evidence": {[LF]
++    "result": "results/R309-actual130-seven-thirty-three-query-pairs-and-rule-stop.md",
++[LF]
++    "run_id": "43702578242",
++[LF]
++    "source_commit": "690ca0f924f069c6b8c2134ca83bc856918c2e89",
++[LF]
++    "compute_job_id": "132776702379",
++[LF]
++    "complete_pairs": 7,
++[LF]
++    "original_trial_count": 33,
++[LF]
++    "original_rejected_trial_count": 26,
++[LF]
++    "nearest_mid472": [[LF]
+       {[LF]
+-        "alpha": 1,
+-[LF]
+-        "mid489": -0.028913520835021078,
+-[LF]
+-        "mid490": -0.04137293008933174[LF]
++        "batch_index": 2,
++[LF]
++        "alpha": 0.125,
++[LF]
++        "beta_squared_minimum": -0.11046072015586228,
++[LF]
++        "phi": 0.23930100291016002,
++[LF]
++        "angle_index": 78,
++[LF]
++        "negative_count": 4,
++[LF]
++        "nonfinite_count": 0[LF]
+       },
+ [LF]
+       {[LF]
+-        "alpha": 0.5,
+-[LF]
+-        "mid489": -0.01020692375812482,
+-[LF]
+-        "mid490": -0.028694435800344698[LF]
++        "batch_index": 3,
++[LF]
++        "alpha": 0.125,
++[LF]
++        "beta_squared_minimum": -0.018482080555981772,
++[LF]
++        "phi": 0.23930100291016002,
++[LF]
++        "angle_index": 78,
++[LF]
++        "negative_count": 4,
++[LF]
++        "nonfinite_count": 0[LF]
++      },
++[LF]
++      {[LF]
++        "batch_index": 5,
++[LF]
++        "alpha": 0.25,
++[LF]
++        "beta_squared_minimum": -0.036722737377565595,
++[LF]
++        "phi": 0.21168934872821848,
++[LF]
++        "angle_index": 69,
++[LF]
++        "negative_count": 4,
++[LF]
++        "nonfinite_count": 0[LF]
+       }[LF]
+     ],
+ [LF]
+-    "selected_LEFT463_LEFT464_MID471_MID472_nonlinear_failures_still_recorded": true,
+-[LF]
+-    "all_linear_reserve_slack_nonnegative_does_not_prove_nonlinear_feasibility": true,
+-[LF]
+-    "final_finite_posterior_stationarity_L2": 20152.641542749137,
+-[LF]
+-    "final_R267_quadratic_raw_float": 2785.5209955455302,
+-[LF]
+-    "finite_QP_posterior_is_a_separate_unresolved_responsibility": true,
+-[LF]
+-    "original_stop": "explicit_maximum_batch_count",
+-[LF]
+-    "last_summary_bytes": 36078,
+-[LF]
+-    "last_summary_sha256": "8831e1521195c120b0a4b7beba1abd162cb072477f327fce232297cf4f941e05",
+-[LF]
+-    "deleted_final_warm_sha256": "104ecd329eceebed5558750cab3ed9c9fecce9779f9ca1b782b7d6fe04a42168",
+-[LF]
+-    "deleted_final_status_sha256": "6102a5193f331d09581651649c0bb3b7666a9ba091521ba0fdf5baa00e3503d9",
++    "nearest_left463": {[LF]
++      "batch_index": 4,
++[LF]
++      "alpha": 0.015625,
++[LF]
++      "beta_squared_minimum": -0.2074104393836982,
++[LF]
++      "phi": 0[LF]
++    },
++[LF]
++    "already_selected_mid471_and_mid483_still_fail_on_some_larger_trials": true,
++[LF]
++    "linear_feasibility_does_not_prove_nonlinear_domain": true,
++[LF]
++    "last_original_summary_bytes": 31198,
++[LF]
++    "last_original_summary_sha256": "1070c0d7b70130e1562d99d08ac930a1a22e2dfa438d5c27952644daebacd7d6",
++[LF]
++    "last_warm_sha256": "ca3c849cb2f4712c4d663923634eadc9130243d9d2c151236766a18da6ba6da4",
++[LF]
++    "last_status_sha256": "46099d4260e45705f028707a235e6e83adc5507c4ec3d552248cf2940904e9e7",
++[LF]
++    "final_pair_deleted": true,
+ [LF]
+     "evidence_only_not_a_current_parent": true,
+ [LF]
+-    "no_parent_reconstruction_from_hash": true,
+-[LF]
+-    "no_larger_step_convergence_QP_optimality_or_native_acceptance_claim": true[LF]
++    "actual_rule_change_exit_code": 77,
++[LF]
++    "eighth_complete_pair_unknown": true,
++[LF]
++    "no_larger_acceptance_or_QP_optimality_guaranteed": true[LF]
+   }[LF]
+ }[LF]

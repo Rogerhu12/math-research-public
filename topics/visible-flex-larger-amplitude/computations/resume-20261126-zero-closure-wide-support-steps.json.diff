@@ -1,0 +1,256 @@
+--- resume-20261126-zero-closure-wide-radius075-steps.json
++++ resume-20261126-zero-closure-wide-support-steps.json
+@@ -1,11 +1,11 @@
+ {[LF]
+-  "schema": "ready-same-zero-source-wide-bubble-radius-input-v1",
++  "schema": "ready-same-zero-source-wide-bubble-input-v1",
+ [LF]
+   "actual_previous_run": "45820592817/1",
+ [LF]
+-  "actual_failed_stage": 8,
+-[LF]
+-  "actual_failure_report_sha256": "e21cc593c2a71f0922920f8f4782ba03d3f731b7b5e932ee7bc45e653864ab60",
++  "actual_failed_stage": 5,
++[LF]
++  "actual_failure_report_sha256": "00a00590f7b38a3067220d9addfeba7ea2ef8bcc8343d3b9806a20a9e0b2a6a5",
+ [LF]
+   "actual_fixed_reference_bundle_sha256": "0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1",
+ [LF]
+@@ -24,7 +24,17 @@
+   },
+ [LF]
+   "changed_scientific_flags": {[LF]
+-    "--endpoint-root-branch-radius": ".75"[LF]
++    "--endpoint-bubble-1-left": "1/32",
++[LF]
++    "--endpoint-bubble-1-middle": "1/4",
++[LF]
++    "--endpoint-bubble-1-right": "15/32",
++[LF]
++    "--endpoint-bubble-2-left": "17/32",
++[LF]
++    "--endpoint-bubble-2-middle": "3/4",
++[LF]
++    "--endpoint-bubble-2-right": "31/32"[LF]
+   },
+ [LF]
+   "all_other_scientific_arguments_identical": true,
+@@ -37,7 +47,7 @@
+ [LF]
+   "steps": [[LF]
+     {[LF]
+-      "id": "complete-independent-zero-closure-SO3-wide-support-radius075-first-20261126-recover03b",
++      "id": "complete-independent-zero-closure-SO3-wide-support-first-20261126-recover03b",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/launch_zero_closure_so3_actions.py",
+ [LF]
+@@ -190,7 +200,7 @@
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/zero-closure-axisymmetric-so3-wide-support-radius075-first",
++        "{work}/zero-closure-axisymmetric-so3-wide-support-first",
+ [LF]
+         "--panels",
+ [LF]
+@@ -238,21 +248,21 @@
+ [LF]
+         "--endpoint-root-branch-radius",
+ [LF]
+-        ".75"[LF]
++        ".5"[LF]
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/report.json",
+-[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/initial-new-field.npz",
+-[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/final.npz",
+-[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first-command.json"[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/report.json",
++[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/initial-new-field.npz",
++[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/final.npz",
++[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first-command.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/report.json": {[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/report.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "source_sha256": "source_sha256",
+@@ -393,39 +403,31 @@
+ [LF]
+           "bubble_2_1": "representation.exact_relative_bubble_nodes.1.1",
+ [LF]
+-          "bubble_2_2": "representation.exact_relative_bubble_nodes.1.2",
+-[LF]
+-          "declared_root_branch_radius": "working_evaluation.endpoint_root_policy.branch_radius",
+-[LF]
+-          "declared_root_tolerance": "working_evaluation.endpoint_root_policy.tolerance",
+-[LF]
+-          "declared_root_maximum_iterations": "working_evaluation.endpoint_root_policy.maximum_iterations",
+-[LF]
+-          "declared_root_maximum_backtracks": "working_evaluation.endpoint_root_policy.maximum_backtracks",
+-[LF]
+-          "declared_root_armijo": "working_evaluation.endpoint_root_policy.armijo"[LF]
++          "bubble_2_2": "representation.exact_relative_bubble_nodes.1.2"[LF]
+         }[LF]
+       },
+ [LF]
+       "cleanup_generated_patterns": [[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/rows-*",
+-[LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/fixed-axisymmetric-reference-cache"[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/rows-*",
++[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/fixed-axisymmetric-reference-cache"[LF]
+       ],
+ [LF]
+-      "scope": "Evidence-driven single-parameter followup to actual stage8 e21cc593 initial-root failure: same complete five sources,
+- exact wide bubbles,
+- true scalar/reference and literal-zero seed; only endpoint numerical branch radius .5 to .75. Preserve 2e-12 endpoint residual acceptance,
+- 24 iterations,
+- 18 backtracks,
+- 1e-4 Armijo,
+- all original variables/rows/norm,
+- same full geometry and amplitude true screens. New policy/model identity must be returned,
+- never filled in. The previous failed correction maximum .49996846575301557 motivates testing more search room but is not proof that the radius alone caused failure or that a root exists. No uniform IFT or continuous root/metric/geometry result is inherited."[LF]
++      "scope": "Evidence-driven new exact bubble supports only,
++ after real narrow-support endpoint root failure in run45820592817 stage5. Keep the same actual reference/full original-variable seed,
++ exact scalar g,
++ all5 locked sources,
++ numerical root tolerance2e-12/24iterations/18backtracks/Armijo1e-4/branch.5,
++ complete implicit J/Jstar,
++ all observations/C/geometry/amplitude and full Phase I/metric budgets. Two symmetric strictly interior disjoint supports (1/32,
++1/4,
++15/32) and (17/32,
++3/4,
++31/32) define a new explicit representation identity. No new root/rank/IFT/geometry success is presumed. Fresh outdir; retain the failure history and actual full initial reread."[LF]
+     },
+ [LF]
+     {[LF]
+-      "id": "actual-independent-zero-closure-SO3-wide-support-radius075-first-attribution-20261126-recover03b",
++      "id": "actual-independent-zero-closure-SO3-wide-support-first-attribution-20261126-recover03b",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/read_zero_closure_so3_report.py",
+ [LF]
+@@ -438,21 +440,21 @@
+ [LF]
+         "--report",
+ [LF]
+-        "{work}/zero-closure-axisymmetric-so3-wide-support-radius075-first/report.json",
++        "{work}/zero-closure-axisymmetric-so3-wide-support-first/report.json",
+ [LF]
+         "--output",
+ [LF]
+-        "{work}/postprocess/zero-closure-axisymmetric-so3-wide-support-radius075-first-summary.json",
++        "{work}/postprocess/zero-closure-axisymmetric-so3-wide-support-first-summary.json",
+ [LF]
+         "--verify-final-bundle"[LF]
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "postprocess/zero-closure-axisymmetric-so3-wide-support-radius075-first-summary.json"[LF]
++        "postprocess/zero-closure-axisymmetric-so3-wide-support-first-summary.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "postprocess/zero-closure-axisymmetric-so3-wide-support-radius075-first-summary.json": {[LF]
++        "postprocess/zero-closure-axisymmetric-so3-wide-support-first-summary.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "reader_sha256": "reader_sha256",
+@@ -575,82 +577,21 @@
+ [LF]
+           "final_position_curvature": "final_position_counts.curvature",
+ [LF]
+-          "final_position_radius": "final_position_counts.radius",
+-[LF]
+-          "declared_root_branch_radius": "working_evaluation.endpoint_root_policy.branch_radius",
+-[LF]
+-          "declared_root_tolerance": "working_evaluation.endpoint_root_policy.tolerance",
+-[LF]
+-          "declared_root_maximum_iterations": "working_evaluation.endpoint_root_policy.maximum_iterations",
+-[LF]
+-          "declared_root_maximum_backtracks": "working_evaluation.endpoint_root_policy.maximum_backtracks",
+-[LF]
+-          "declared_root_armijo": "working_evaluation.endpoint_root_policy.armijo"[LF]
++          "final_position_radius": "final_position_counts.radius"[LF]
+         },
+ [LF]
+-        "zero-closure-axisymmetric-so3-wide-support-radius075-first/report.json": {[LF]
++        "zero-closure-axisymmetric-so3-wide-support-first/report.json": {[LF]
+           "actual_metric_direction_count": "actual_metric_directions",
+ [LF]
+           "actual_accepted_metric_direction_count": "actual_accepted_metric_directions",
+ [LF]
+           "actual_restoration_direction_count": "actual_restoration_directions",
+ [LF]
+-          "actual_accepted_restoration_direction_count": "actual_accepted_restoration_directions",
+-[LF]
+-          "declared_root_branch_radius": "working_evaluation.endpoint_root_policy.branch_radius",
+-[LF]
+-          "declared_root_tolerance": "working_evaluation.endpoint_root_policy.tolerance",
+-[LF]
+-          "declared_root_maximum_iterations": "working_evaluation.endpoint_root_policy.maximum_iterations",
+-[LF]
+-          "declared_root_maximum_backtracks": "working_evaluation.endpoint_root_policy.maximum_backtracks",
+-[LF]
+-          "declared_root_armijo": "working_evaluation.endpoint_root_policy.armijo"[LF]
++          "actual_accepted_restoration_direction_count": "actual_accepted_restoration_directions"[LF]
+         }[LF]
+       },
+ [LF]
+-      "scope": "Pure same-source attribution of the fresh wide-support radius .75 attempt; existing actual reference parent permits truthful incomplete-initial-root reporting. Same b25 reader,
+- complete canonical/source/profile checks and final verification only when final exists. No F/J/root recomputation,
+- no continuous or unique-branch claim."[LF]
++      "scope": "Pure actual report/source attribution for the new wide-support representation; all source/math guards and scalar-only selectors retained. Existing reference parent permits truthful reading of an incomplete initial root failure. Final verification only inside complete-report branch. No numerical field or root is recomputed by reader."[LF]
+     }[LF]
+-  ],
+-[LF]
+-  "actual_failure_report_bytes": 81691,
+-[LF]
+-  "actual_failed_model_identity_sha256": "0595aab48af53b68cf5be53e2663580d7c14258169a613ea3884424f9d005717",
+-[LF]
+-  "actual_failed_candidate_scope": "Initial zero-closure field never completed; no initial/final bundle and no J/Jtranspose.",
+-[LF]
+-  "previous_value_of_changed_flag": ".5",
+-[LF]
+-  "exact_wide_bubble_nodes_unchanged": [[LF]
+-    [[LF]
+-      "1/32",
+-[LF]
+-      "1/4",
+-[LF]
+-      "15/32"[LF]
+-    ],
+-[LF]
+-    [[LF]
+-      "17/32",
+-[LF]
+-      "3/4",
+-[LF]
+-      "31/32"[LF]
+-    ][LF]
+-  ],
+-[LF]
+-  "same_residual_acceptance_tolerance": "2e-12",
+-[LF]
+-  "same_root_iterations": 24,
+-[LF]
+-  "same_root_backtracks": 18,
+-[LF]
+-  "same_root_armijo": "1e-4",
+-[LF]
+-  "radius_scope": "Declared finite numerical root-search input; does not relax endpoint residual or geometry,
+- does not claim uniform IFT,
+- a unique branch,
+- or a continuous root certificate."[LF]
++  ][LF]
+ }[LF]
