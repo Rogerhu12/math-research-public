@@ -33,3 +33,9 @@ p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全�
 原 B3 定表每一偶半径球经真 j 中心、旧六单位及 signed 整除给 Θ_T∈Z_p[[S]]；a_{p,m}=(-1)^{m−1}p^{1−m}Σ_{k>0}k²h_{p,m}(k) 为整数并模 p^m 逼近 [S]Θ_T。与原 Rubin/Lubin–Tate F 的秩二导数比较后，整 usual p-primary 无限等价所有层原矩被 p^{2m−1} 整除；无限多个 p 的失败仍待证。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
 
 实际同步：2026-12-10 02:50:38 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **77e0605e92472eb3c3b2385350e389d95417ed14**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1568补证：Order comparison at every good inert prime and three complete first spheres
+
+以非零标尺的阶数比较消去原整归一的有限例外，p>5 惯性时原整数矩非零给完整 usual 主部有限。Actions 精确枚举 p=17,29,41 的整个首圈，二次矩模 p 分别为7、2、15，故这三枚 usual p-primary 均有限；未断言群为零或无穷素数。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
+实际同步：2026-12-10 02:54:06 UTC，Actions run 48460154712 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10a29a8808435ee5404512ae88bb16001bd0ac63**；相对前次已读提交，根 README 与本课题 README diff 均为空。
