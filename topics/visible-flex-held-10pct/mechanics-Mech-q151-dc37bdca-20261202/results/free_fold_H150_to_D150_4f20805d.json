@@ -1,0 +1,106 @@
+[
+  {
+    "alpha_deg": 30,
+    "scale": 0.8268001397202,
+    "H150_hc_mm": 0.00423433,
+    "D150_hc_mm": 0.003500944635621434,
+    "D150_0p6_over_critical": 171.38231604553698,
+    "H150_sample_h_over_critical": [
+      23.616487142003578,
+      47.232974284007156,
+      94.46594856801431,
+      141.69892285202147,
+      188.93189713602862
+    ],
+    "adjacent_fixed_family_mm": [
+      0.0034801754161116623,
+      0.003500944635621434
+    ],
+    "reported_hc_difference_percent": 0.5934,
+    "corresponding_amplitude_mm": [
+      5.417822883552938,
+      5.416863795390862
+    ],
+    "reported_amplitude_difference_percent": 0.01767,
+    "released_60": false,
+    "independent_D150_fold_solve": false
+  },
+  {
+    "alpha_deg": 45,
+    "scale": 0.8268001397202,
+    "H150_hc_mm": 0.00309202,
+    "D150_hc_mm": 0.0025564825680176526,
+    "D150_0p6_over_critical": 234.6974735936697,
+    "H150_sample_h_over_critical": [
+      32.34131732653734,
+      64.68263465307469,
+      129.36526930614937,
+      194.04790395922407,
+      258.73053861229874
+    ],
+    "adjacent_fixed_family_mm": [
+      0.002519665157795912,
+      0.0025564825680176526
+    ],
+    "reported_hc_difference_percent": 1.4403,
+    "corresponding_amplitude_mm": [
+      6.0931449696749995,
+      5.969778120827349
+    ],
+    "reported_amplitude_difference_percent": 2.0665,
+    "released_60": false,
+    "independent_D150_fold_solve": false
+  },
+  {
+    "alpha_deg": 60,
+    "scale": 0.8268001397202,
+    "H150_hc_mm": 0.00256258684232,
+    "D150_hc_mm": 0.002118747159275322,
+    "D150_0p6_over_critical": 283.18622039130844,
+    "H150_sample_h_over_critical": [
+      39.02306776439486,
+      78.04613552878972,
+      156.09227105757944,
+      234.13840658636911,
+      312.1845421151589
+    ],
+    "adjacent_fixed_family_mm": [
+      0.0020980549625483906,
+      0.0021190060780889005
+    ],
+    "reported_hc_difference_percent": 0.9886,
+    "corresponding_amplitude_mm": [
+      6.198198195427849,
+      6.064314448802956
+    ],
+    "reported_amplitude_difference_percent": 2.2077,
+    "released_60": true,
+    "independent_D150_fold_solve": false
+  },
+  {
+    "alpha_deg": 90,
+    "scale": 0.8268001397202,
+    "H150_hc_mm": 0.00227999,
+    "D150_hc_mm": 0.0018850960505606587,
+    "D150_0p6_over_critical": 318.28616893104737,
+    "H150_sample_h_over_critical": [
+      43.85984149053286,
+      87.71968298106572,
+      175.43936596213143,
+      263.1590489431971,
+      350.87873192426287
+    ],
+    "adjacent_fixed_family_mm": [
+      0.0018715530642720419,
+      0.0018850960505606587
+    ],
+    "reported_hc_difference_percent": 0.7183,
+    "corresponding_amplitude_mm": [
+      6.247169567703476,
+      6.107109624034874
+    ],
+    "reported_amplitude_difference_percent": 2.2935,
+    "released_60": false,
+    "independent_D150_fold_solve": false
+  }
+]
