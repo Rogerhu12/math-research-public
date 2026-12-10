@@ -265,3 +265,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.501.** [An equality in rational higher Chow groups with a projected Flach cycle](results/R57-501.md). 只用四分之一平移、32 处对合与判别式乘法公式，证明六个二进平移有同一投影。三素数处 Flach 循环的指定投影恰为显式交替循环的 96 倍，选择的模参数化次数为八。
 
 - **R57.502.** [The branch product is a first variation of Frobenius trace at the fixed prime 3](results/R57-502.md). 全深度计算分支乘积。以辅助素数处的剩余规范化共同伴随类，分支乘积的离散对数的两倍恰为 3 处迹导数的负值。证明使用全局互反和实际高阶循环，不依赖满像假设。
+
+- **R57.503.** [Independent variation of the fixed trace derivative and both marked readings](results/R57-503.md). 用 3 处惯性及其复乘共轭独立移动迹导数，再用交换子固定迹而移动标记乘积。两者在给定两张原矩阵时仍独立。正上密度的原二次比较不能含这两个新变量。
