@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three**（已证明）：[完整证明](results/R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three.md)。把移动正奇 v_q(j−1728) 的两探针输入推广到〈2,3〉内全部8个非立方类：2/4 用71、3/9 用239、6/36与12/18 用47。逐域证明 h_F=1、正单位及3域的2处额外类在指定探针均为平方；真实标记 π_q 的乘积符号为负且所有 q 为探针平方即使真实 E[3] Frobenius 为四圈，排除该原曲线每个 p>37，任 K、任分母。窄射线+逐新素Hilbert互反给任意奇数个任大活动素，并同时实现每行两立方类的精确 V；原分母和移位平方类无界。存在性末段的浅极样本不声称满足指定 p 的全部深极条件，表外类及不满足符号判据的原点仍未付。
+
 - **R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p**（已证明）：[完整证明](results/R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p.md)。对每个 full Nns 原 E[p]，在固定 J0(p) 中证明同一 E 的 p+1 个同源核所给二面体角色 D_{A,d} 在 d>(1600/7)2^{ω(d)} 时非挠；显式稀疏除子、实际 p 惰性中 cyclotomic 核元素及 gonality 给满 φ(d) 原始秩，所有 d≥7320 可用，rank J0(p)(Fpr)≥p+1−O(1)，每个反射域取半。推回实际 X_E(p) 的 Z_m 后有 rank J(Fpr)≥(p−1)((p+1)/2−O(1))。全部原分母/K/高度适用；只付指定点秩的必要条件，不计新原 p 排除。另澄清 A_m 与 K 扭由 h−h⁻¹ 在 Q 上同源，两侧秩相等。
 
 - **R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。

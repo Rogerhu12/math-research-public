@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three**（已证明）：[完整证明](results/R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three.md)。把移动正奇 v_q(j−1728) 的两探针输入推广到〈2,3〉内全部8个非立方类：2/4 用71、3/9 用239、6/36与12/18 用47。逐域证明 h_F=1、正单位及3域的2处额外类在指定探针均为平方；真实标记 π_q 的乘积符号为负且所有 q 为探针平方即使真实 E[3] Frobenius 为四圈，排除该原曲线每个 p>37，任 K、任分母。窄射线+逐新素Hilbert互反给任意奇数个任大活动素，并同时实现每行两立方类的精确 V；原分母和移位平方类无界。存在性末段的浅极样本不声称满足指定 p 的全部深极条件，表外类及不满足符号判据的原点仍未付。
+
 **R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
 
 **R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728**（已证明）：[完整证明](results/R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728.md)。对原J=2t³或4t³，V={q≥5:正奇v_q(J−1728)}任意移动；若V每q在23/47均平方且实际一次标记素π_q的两个Legendre积之总积为−，则全部原p>37满射，任K及原分母。F=Q(∛2)中真3-division block类w=d(s−12)的奇价恰在q除标记一次因子外部分，ClF=1及正单位平方商将其精确还原为ε^i∏q/π_q；两探针消单位歧义并强制一处真实四循环、所有可能K同惰、0<|a_r|<37。完整非空：任正奇n、任B可用窄ray素和逐次Hilbert互反构造n个>B活动q，两种J类各无穷非CM曲线且真V恰等指定集；每固定V内原分母和J−1728平方类仍无界。本结论新增实际原曲线分支，互补符号/一般三次类未排。
