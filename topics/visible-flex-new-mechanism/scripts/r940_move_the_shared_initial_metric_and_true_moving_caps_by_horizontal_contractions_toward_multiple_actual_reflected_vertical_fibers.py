@@ -93,8 +93,56 @@ class FiberAudit(DiskAudit):
             return V.field.transform(old,at(s,V.coef))[0]
         Z=pole(t);Q=pole(0.);E=np.linalg.solve(np.linalg.cholesky(Q[1:3]@Q[1:3].T),Z[1:3])
         return float(np.max(abs(np.linalg.eigvalsh(E@E.T)-1))),float(bank.RNEW*np.max(abs(tensor(Z[None])[3])))
+class ReturnedPaths:
+    """Use only previously retained material nodes. Re-evaluate all world points on the new physical pair."""
+    def __init__(self,parent,field,aux):
+        from fractions import Fraction
+        case=json.loads(next(aux.rglob('proved_all_waist_distance_star_of_the_actual_initial_world_and_true_terminal_chord.json')).read_text())
+        self.curves=[];self.R=bank.RNEW;self.n=field.n
+        seen=set()
+        for layer in case['stages']:
+            for entry in layer.get('supporting_paths',[]):
+                seq=tuple((float(y),float(Fraction(v))%1.) for y,v in entry['material_points'])
+                if len(seq)<2 or seq in seen or seq[::-1] in seen:continue
+                seen.add(seq);xy=np.array(seq);z=parent.any(0.,xy).z;D=field.columns(z)[:,0]
+                if np.max(abs(D[[0,-1]]))>3e-11:raise ArithmeticError('a new physical field displaces a verified waist mark')
+                # All stages with these two world fields are literally fixed on an open neighborhood of the whole marked waist.
+                target=0.;state=None
+                for t in np.unique(np.r_[TIMES,np.linspace(0.,1.,15)]):
+                    a,v=bank.inverse(xy[[0,-1],0],xy[[0,-1],1],at(t,parent.F.mc))
+                    foot=parent.any(float(t),np.c_[a,v]).z
+                    if np.max(abs(field.columns(foot)))>2e-8:raise ArithmeticError('nonzero new waist two-jet in a returned path')
+                    normal=tensor(foot)[2];d=foot[1,0]-foot[0,0];chord=np.linalg.norm(d)
+                    if chord<=1e-14:continue
+                    vertical=np.clip(abs(normal@(d/chord)),0.,1.);angle=np.arcsin(vertical)
+                    correction=self.R*sum(angle-vertical) if chord>=self.R*sum(angle) else 0.
+                    if chord+correction>target:
+                        target=float(chord+correction);state=[float(t),float(chord),float(correction)]
+                if target>0:self.curves.append((np.diff(z[:,0],axis=0),np.diff(D,axis=0),target,state,xy[[0,-1]].tolist()))
+        if not self.curves:raise ArithmeticError('empty attained path certificate')
+    def values(self,coef):
+        rows=[];rhs=[];details=[]
+        for base,deriv,target,state,feet in self.curves:
+            d=base+np.einsum('ijk,k->ij',deriv,coef)
+            norm=np.linalg.norm(d,axis=1);u=norm/(2*self.R)
+            if np.max(u)>=1.-3e-10:continue
+            length=2*self.R*np.arcsin(u).sum()
+            if length<=0:continue
+            e=d/np.maximum(norm,1.e-30)[:,None]
+            grad=np.einsum('ij,ijk,i->k',e,deriv,1./np.sqrt(1.-u*u))
+            rows.append(grad/target);rhs.append(length/target)
+            details.append(dict(material_endpoints=feet,terminal_case=state,upper_if_reach=float(length),
+                                target_over_initial=float(target/length),max_edge_over_two_r=float(max(u))))
+        return np.array(rows).reshape(-1,self.n),np.array(rhs),details
+    def record(self,value,coef):
+        _,_,z=self.values(coef);value['returned_path_conditions']=z
+        if z:
+            old=value['network_peak'];peak=max(q['target_over_initial']-1 for q in z)
+            value['network_peak']=max(old,peak);value['score']+=2.4*(value['network_peak']-old)
+
 class FiberRoutes:
     def __init__(self,world,field,data,order):
+        self.returned_paths=getattr(world,'returned_paths',None)
         ids=data['edges'];edge=ids[np.all(ids>0,axis=1)];p=data['coord']
         nodes,weights=np.polynomial.legendre.leggauss(order)
         s=np.concatenate([(j+(1+nodes)/2)/4 for j in range(4)]);self.w=np.tile(weights/8,4)
@@ -147,6 +195,9 @@ def joint_direction(world,field,c,route,data,kept,eps,trust,coefficient_window=N
         for sign in (-1.,1.):
             ids=np.argsort(sign*value)[-count:]
             add(lift(sign*jac[ids],t),limit-sign*value[ids],slot)
+    if route.returned_paths is not None:
+        jac,length,_=route.returned_paths.values(c[0]);stretch=np.sqrt(1.+eps)
+        add(lift(-stretch*jac,0.),stretch*length-1.,3)
     L,Lj=route.length(c[0]);P=route.graph(V,data)
     ids=np.isin(P.i+1,data['index'])&np.isin(P.j+1,data['index'])
     coords,_=P.native(1.);ch=bank.mag(coords[P.i[ids]]-coords[P.j[ids]])
@@ -292,7 +343,9 @@ def main(root,aux,out):
             for j in np.argsort(upper.max(axis=0))[-3:]:sites.add(tuple(xy[j]))
             V.cache.clear();world.cache.clear();world.base.cache.clear()
         v=val['contact'];val['contact']=max(v,peak);val['score']+=1.5*(val['contact']-v);val['all_cylinder']=w
+        if route.returned_paths is not None:route.returned_paths.record(val,c[0])
         return V,P,val
+    world.returned_paths=ReturnedPaths(world,field,aux)
     route=FiberRoutes(world,field,data,10)
     V,P,cur=audit(c,route,15,32,91,(16,39),7);rec['first']=cur;save()
     print('ACTUAL INITIAL VERTICAL FIBERS AND INDUCED WORLD TENSOR',field.n,err,cur['gram'],cur['focus'],cur['contact'],cur['network_peak'],flush=True)
