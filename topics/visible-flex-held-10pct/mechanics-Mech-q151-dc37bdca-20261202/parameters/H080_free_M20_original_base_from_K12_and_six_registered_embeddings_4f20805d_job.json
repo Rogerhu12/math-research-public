@@ -1,0 +1,16 @@
+{
+  "name": "H080-free-M20-recover-original-directions-for-the-265-and-275-fields",
+  "script": "H080_free_M20_original_base_from_K12_and_six_registered_embeddings_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_free_M20_original_base_from_K12_and_six_registered_embeddings_4f20805d.json",
+    "--plan-sha256",
+    "147905c7b5f91253bedede0345a6c67de3d231da29d4f263709f32c4d195db2a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
