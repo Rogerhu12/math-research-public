@@ -511,3 +511,7 @@ C：实际.15整帽27末物由48443993860严格排，reach<.20038634<.1D0，另�
 ## 2026-12-10 — complete selected metric rows and nested physical directions
 
 Source a5b257e63239de8ac5b02d46f0af6acfd8b0221e prepares cap refinement without storing a dense full-grid Jacobian. Each requested metric row still differentiates the complete angular mean two-by-two comparison tensor; complete directional products stream every material point. The Cartesian directions retain the literal protected position two-jet. A nested Boehm insertion increases radial freedom before adding zero high-angular coefficients; the actual transferred field has an independent six-jet check and must be repriced as its own finite object. An independent algebra implementation checked the 14-to-23 quintic insertion at 702 points through two derivatives (maximum discrepancies 3.34e-16, 1.07e-14, 3.42e-13), retaining the final three exact zero controls. This is preparation, not a claim about a new corrected world. No new scientific run is started before the actual moving-extrema continuation returns.
+
+## 2026-12-10 00:59 UTC — cap：新1/4物的十段母格已全部封口
+
+48443186511/J148799966503在原53896母格上45166访问归零、4948556短路与双足归零；同物具全时reach≥D₀/10及双号宏观，任同伦材料配准误>.07652456864。更新真实后继依其自身输入定价。[完整证明链](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。根b9484a59/题54ea7190未变。

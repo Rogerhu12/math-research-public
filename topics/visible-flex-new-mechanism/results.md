@@ -534,3 +534,5 @@
 - [固定乘积参照下实际1/4物理和材料步](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。自身上径、有向双幅和像幅已重价，双时H全谱与连续法管正独立包覆。
 
 - [真实1/4物的有向标记周期及全部远法弦](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。两端物理响应严降，任同伦登记下界仍>.07652456864。
+
+- [实际1/4闭环全332段的完整几何](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。新物双幅、去标像动与完整管均严过；同物的任注册H障碍仍在。
