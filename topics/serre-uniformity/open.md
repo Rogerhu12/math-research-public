@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-simultaneous-sign-test-for-every-cubic-inertia-prime-of-the-original-two-division-field**（已证明）：[完整证明](results/R2119-a-simultaneous-sign-test-for-every-cubic-inertia-prime-of-the-original-two-division-field.md)。同一原 K=E[2] 符号域、v₂J=v₃J=0、任意 p≡2 mod3 和已达P，全部真实三次惯性素Σ在原m-虚单位上满足同一个方向向量：∏t_q=1，b=∏t_q^{s_q}∈μ₃。m=(p+1)p^{h−1}，可加入原2/3及所有真极的已知Frob；每个小位根方向只选一次。signed sums恰subset sums，秩|Σ|−1且每个幸存原标记b=1时，强迫全部真实局部方向一致，任多Σ遂有完整环类回缩与P<4·2^{r₂/2}。另不需v₃J=0：任一主分裂好扭曲素ℓ，其原E[2] Frob为3-cycle，即给P<9ℓ；原三次扩张分歧时这种见证必存在，同K全部实际层乘积≤4ℓ³。p≡1 mod3的此见证条件实际为空，已明确证明并不计新增覆盖。
+
 **R2119-an-unconditional-ordinary-class-for-every-cartan-field-at-the-lower-cubic-isolated-depth**（已证明）：[完整证明](results/R2119-an-unconditional-ordinary-class-for-every-cartan-field-at-the-lower-cubic-isolated-depth.md)。整 J、满剩余非分裂正规化子、原自身 p 为下三型 θ=1/3 且全局 h=1 时，对每个实际变 K 和全部 ν≥1，无条件有 p|h(Q(E[p]))。新增孤立 ν=h=1：若 B_{1,ω^{-3}} 单位，原普通类群有 p处全分裂的 V_{5p+1} 商；若其被p整除，则实际子域 Q(μp) 的 ω³ 普通类非零并 p′ 注入原 L。两原低角5p+1、p+5交换微分阶，高镜面N−4p、N−4；真正 Hilbert 端点比为5:14，非旧候选的恒等抵消。S_{3(p+1)} 是否为单位完全转成该原 cyclotomic Bernoulli，补因子 B_{1,ε₃ω²}≡2/9 恒单位，无未知高系数前件、不需辅助CM域包含于L。
 
 此前完整页面保存在[2026-12-08-open-before-original_two_division_full_ring_retraction-8e4a3af17e86.md](notes/2026-12-08-open-before-original_two_division_full_ring_retraction-8e4a3af17e86.md)；未付量词均保留。

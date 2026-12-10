@@ -17,3 +17,15 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 本次仍按根规则8用小文本接口；01:58 环境再次轮换造成临时原生工作区丢失，已发表提交与本条完整文本均在远端。公私 latest actual pull 仍为已核 run48414366706/job148829371339，下一次不迟于02:51 UTC。
+
+## 本次完成：common_cubic_orientation_code_and_principal_prime
+
+**R2119-a-simultaneous-sign-test-for-every-cubic-inertia-prime-of-the-original-two-division-field**（已证明）：[完整证明](results/R2119-a-simultaneous-sign-test-for-every-cubic-inertia-prime-of-the-original-two-division-field.md)。同一原 K=E[2] 符号域、v₂J=v₃J=0、任意 p≡2 mod3 和已达P，全部真实三次惯性素Σ在原m-虚单位上满足同一个方向向量：∏t_q=1，b=∏t_q^{s_q}∈μ₃。m=(p+1)p^{h−1}，可加入原2/3及所有真极的已知Frob；每个小位根方向只选一次。signed sums恰subset sums，秩|Σ|−1且每个幸存原标记b=1时，强迫全部真实局部方向一致，任多Σ遂有完整环类回缩与P<4·2^{r₂/2}。另不需v₃J=0：任一主分裂好扭曲素ℓ，其原E[2] Frob为3-cycle，即给P<9ℓ；原三次扩张分歧时这种见证必存在，同K全部实际层乘积≤4ℓ³。p≡1 mod3的此见证条件实际为空，已明确证明并不计新增覆盖。
+
+根审全文：原m-虚单位的代表独立性、所有局部项及同一全局Artin方向已逐项展开；全局τ关系与ν关系共同给有限列的子集和约束。秩条件只与每个幸存原2/3标记一起使用，不把各行单独可选根当作同一表示。真极上primitive Tate线迫Cartan标量且原E[2]整体D在GK上为1。第2节以实际Cartan坐标免除重复特征根的Hensel假设；λ⁶在wild3及原p的校正均已处理，四非零整数来自原Frob二奇/偶迹失配，Dickson积界≤4ℓ³。加入并证明p≡1 mod3原三次域处处不分歧，主素非平凡τ见证不存在；不重复计条件为空的覆盖。所有原域、最小主素仍可变，绝对一致性缺口保留。
+
+本次实际同步：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+当前执行环境 offline；02:16 公私实际 pull 通过既有公开 Actions 成功。按根规则8继续小文本提交，已发表结果均在远端；继续退避恢复终端，不以环境状态中止研究。下一次实际 pull 不迟于03:16 UTC。
