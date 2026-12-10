@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place**（已证明）：[完整证明](results/R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place.md)。原接触处检出的同一个代数系数对数分量在每个辅助位都非零，含非实 Hecke 域、非有理 Artin 投影。每个指定系统可固定一个分量，给每处局地化非零的有限 Kummer 类。
+
 **R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant**（已证明）：[完整证明](results/R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant.md)。整 J 且 K=k₂=Q(√−3) 时，任一实际 A_{b/U} 秩零迫 ([V],[b/U]) 仅为 (2,9)、(4,2)、(12,18) 三对之一，且 3|v_p J。适用于所有充分大的原 p 和任意 U 的外素支撑。
 
 **R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking**（已证明）：[完整证明](results/R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking.md)。所有充分大的实际 p、任意分母，每一个指定的平凡特征 p² 新形式在固定附加 2 和 3 幂的原射影挠点域上有真非挠点。实际分量维数被四整除且复共轭迹零；主系列的自对偶分量根号全正。

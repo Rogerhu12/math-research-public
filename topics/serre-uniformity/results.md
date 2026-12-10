@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place**（已证明）：[完整证明](results/R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place.md)。原接触处检出的同一个代数系数对数分量在每个辅助位都非零，含非实 Hecke 域、非有理 Artin 投影。每个指定系统可固定一个分量，给每处局地化非零的有限 Kummer 类。
+
 本页保留最近的完整结论索引。此前完整页面及更早归档链保存在[results-archive-2026-12-10-before-three_fixed_cardano_pairs.md](results-archive-2026-12-10-before-three_fixed_cardano_pairs.md)；旧结论不重计，按需要读取对应证明。
 
 - **R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant**（已证明）：[完整证明](results/R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant.md)。整 J 且 K=k₂=Q(√−3) 时，任一实际 A_{b/U} 秩零迫 ([V],[b/U]) 仅为 (2,9)、(4,2)、(12,18) 三对之一，且 3|v_p J。适用于所有充分大的原 p 和任意 U 的外素支撑。

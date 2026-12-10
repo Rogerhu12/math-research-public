@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f41ece0ae1307a5f4b2e726e6e702db7bd7e6153。
+最近读过 README 的提交：da1e7a6d20756dadb3abd1cd9774a7576607d128。
 
 ## 近期已证明
+
+- **R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place**（已证明）：[完整证明](results/R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place.md)。原接触处检出的同一个代数系数对数分量在每个辅助位都非零，含非实 Hecke 域、非有理 Artin 投影。每个指定系统可固定一个分量，给每处局地化非零的有限 Kummer 类。
 
 - **R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant**（已证明）：[完整证明](results/R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant.md)。整 J 且 K=k₂=Q(√−3) 时，任一实际 A_{b/U} 秩零迫 ([V],[b/U]) 仅为 (2,9)、(4,2)、(12,18) 三对之一，且 3|v_p J。适用于所有充分大的原 p 和任意 U 的外素支撑。
 
@@ -25,8 +27,6 @@
 - **R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once**（已证明）：[完整证明](results/R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once.md)。所有实际层 N 及任意分母，联合 Cartan 取向与可选二挠符号的每个特征上，原点 Hecke 循环秩 ≫η N^(1−η)，素数幂 ≫ N/log N。N=p 时两种实际 4p² 扭各有 ≫p/log p 个中心消失本征系，含整 J，按嵌入计。
 
 - **R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions**（已证明）：[完整证明](results/R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions.md)。p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为 L 次幂，并有窄号及定向范数。每个 p≡7 mod8 都构造无穷 K，2、3 惰且满足原分歧互反条件，但未歧实循环四次扩张排它们的所有分母与整 J。
-
-- **R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant**（已证明）：[完整证明](results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md)。每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
 
 ## 当前缺口和工作文件
 
