@@ -48,8 +48,9 @@ def certify(S,delta):
     edges=[]
     for i,j in zip(hull,np.roll(hull,-1)):
         v=Y[j]-Y[i];L=np.linalg.norm(v)
-        if L>.02:edges.append((L,int(i),int(j),np.array([v[1],-v[0]])/L))
-    edges.sort(key=lambda a:-a[0]);assert edges
+        if min((int(j)-int(i))%len(Y),(int(i)-int(j))%len(Y))>=3:edges.append((L,int(i),int(j),np.array([v[1],-v[0]])/L))
+    edges.sort(key=lambda a:-a[0]);print("nonadjacent candidate chords",len(edges),[(a[0],a[1],a[2]) for a in edges[:12]],flush=True)
+    assert edges
     tt,t,rec,c=diff_table(S);rho=ar(S.r0)
     for L,i,j,n in edges[:10]:
         T=np.array([-n[1],n[0]]);x=list(map(ar,n));y=list(map(ar,T));e=ar(delta)
