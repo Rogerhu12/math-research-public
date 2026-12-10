@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair**（已证明）：[完整证明](results/R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair.md)。固定频率二阶矩给出原旋转每个大于 p^(1/2+δ) 的阶及 CM 分轨（真无穷高度 > A p log(2p)，类数一整点自动）。去掉素因数个数约束；K=k₂=Q(√−3) 整点的秩零 Cardano 对只余 (2,9)。
+
 **R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family**（已证明）：[完整证明](results/R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family.md)。任一真极在全体同型 3p 或 9p 系统上给同一批 p 端角色，a(a+1)/2≥p+1，且两两乘积覆盖所有延拓。3p 立方异域的两个三端都能取，K=Q(√−3) 时可固定同一低三方向。
 
 **R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case**（已证明）：[完整证明](results/R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case.md)。K=Q(√−3) 的任意原曲线、任意分母，每个 3p 双奇中心非 CM 系统均迫实际不可约四维 Artin 扭的正号中心零。原射影域上直接指定三分划扭和标量，中心阶至少二。

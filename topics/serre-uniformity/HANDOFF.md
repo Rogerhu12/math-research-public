@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c19cee3f6718e2ceadc566dbf8fcfd17a3ef663d。
+最近读过 README 的提交：23094982317b36b2e94bd2baaf33cb3301ef06e6。
 
 ## 近期已证明
+
+- **R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair**（已证明）：[完整证明](results/R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair.md)。固定频率二阶矩给出原旋转每个大于 p^(1/2+δ) 的阶及 CM 分轨（真无穷高度 > A p log(2p)，类数一整点自动）。去掉素因数个数约束；K=k₂=Q(√−3) 整点的秩零 Cardano 对只余 (2,9)。
 
 - **R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family**（已证明）：[完整证明](results/R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family.md)。任一真极在全体同型 3p 或 9p 系统上给同一批 p 端角色，a(a+1)/2≥p+1，且两两乘积覆盖所有延拓。3p 立方异域的两个三端都能取，K=Q(√−3) 时可固定同一低三方向。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole**（已证明）：[完整证明](results/R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole.md)。全部二次范数权 ψ_m 同出一个显式根 Y，真极阶降至 D=(p²−1)/12；中心化后第一项是实 Kloosterman 和，原有理数给出模 b 的整多项式检验。3|D 时覆盖 q≡4,7 mod9 的禁极类。
 
-- **R2119-every-large-order-principal-type-on-the-original-marking**（已证明）：[完整证明](results/R2119-every-large-order-principal-type-on-the-original-marking.md)。每个充分大阶的 F_p^× 角色 α，在 p² 惯性对 α,α⁻¹ 中均有实际正秩系统；非立方 J 的三邻、满模四的四邻各迫该型至少一个正号双中心乘积零。含整 J，低层在 p 处分歧亦可。
-
 ## 当前缺口和工作文件
 
-在每个指定 3p 或 9p 形式上控制实际中心零的角支撑；从共同零阶上界或单个系统同时非零导出矛盾。
+控制唯一剩下的 (2,9) 对的实际分裂因子与负号；在非整点用同一真实极点的权标支持求共同正号投影。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
