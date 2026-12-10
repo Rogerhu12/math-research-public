@@ -1,0 +1,8 @@
+{
+  "source_commit": "9404e7a7584b6d7c43a79232e8b147a4f311fe0c",
+  "retained_current_manifest": "results/runs/48566732984/extension-1-read-H020-K12-original-natural-metric-from-the-preserved-F15-geometry/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1760,
+  "tracked_directory_before_bytes": 199193139,
+  "registry_sha256": "5a74d68c061bc38b4ca7e605c2372a7b0123db31580b75de3993a0bc0c8b852f"
+}
