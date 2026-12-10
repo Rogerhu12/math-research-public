@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1781（The third matrix equation and both inverse difference denominators at every large prime）**。实际点矩阵的三阶方程和添行插值给所有大素数上的两个分母公式。当一次行在点面上为零时，二矩精确读出旧负号中的含量。[完整证明](results/R1781-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md)。
+
 - **R1780（The second moment in every fixed angular progression and a common denominator of the original CM inverse jet）**。固定可取角进度内原 Fock 质量的二阶矩给真非零系数计数，同一 CM 逆差分在 Néron 坐标的公共分母有二次除以对数的高度下界。[完整证明](results/R1780-the-second-moment-in-every-fixed-angular-progression-and-a-common-denominator-of-the-original-cm-inverse-jet.md)。
 
 - **R1779（Tame Fourier reconstruction and fixed-index columns of the one-sided integral orbit）**。一处辅助素理想上的有限 Fourier 变换居中提升后恢复全条 Hermitian 整轨，输入为固定有理函数的 Taylor 系数。固定物理标号的列有分段仿射公式。[完整证明](results/R1779-the-tame-fourier-reconstruction-and-the-fixed-index-columns-of-the-one-sided-integral-orbit.md)。

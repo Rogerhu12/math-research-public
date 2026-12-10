@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b38a4e2916959fd19ba8ef9e87d3e8245248fc91
+最近读过的提交：6ed8c72b509e570dca8c613f83626cb858dde4e1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1777：An integral rational modular-symbol moment and the size of its common conductor divisor
-
-用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。[完整证明](results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md)。
-
 ### R1778：The one-sided functional equation and a rational polynomial for the whole marked primary orbit
 
 单侧原轨的 Gauss 函数方程确定第一可见矩的共轭号，整数 Cayley 多项式保留全部合格局部理想并给出整行平方和上界。[完整证明](results/R1778-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md)。
@@ -43,3 +39,7 @@
 ### R1780：The second moment in every fixed angular progression and a common denominator of the original CM inverse jet
 
 固定可取角进度内原 Fock 质量的二阶矩给真非零系数计数，同一 CM 逆差分在 Néron 坐标的公共分母有二次除以对数的高度下界。[完整证明](results/R1780-the-second-moment-in-every-fixed-angular-progression-and-a-common-denominator-of-the-original-cm-inverse-jet.md)。
+
+### R1781：The third matrix equation and both inverse difference denominators at every large prime
+
+实际点矩阵的三阶方程和添行插值给所有大素数上的两个分母公式。当一次行在点面上为零时，二矩精确读出旧负号中的含量。[完整证明](results/R1781-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md)。
