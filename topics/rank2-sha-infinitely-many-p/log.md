@@ -197,3 +197,5 @@
 2026-12-10 07:44:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1580。对各原odd signed face以其真正annihilator整修reference，再由互素resultant的整CRT得degree≤Σ(p^(2h)−1)/(p+1)、A(1)=0、B(1)=1；全部原logarithmic moments同时模p^h，即使cross p|(q+1)亦无损。bounded h短素窗给系数logheight≪logN，并得原导数/N的精确cyclotomic有限和与Dirichlet cross权。该商只保one-prime faces，未声称保mixed值；高度系数和代表元的N倍歧义仍付，未得无穷主部。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 07:44:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 07:54:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1580补证：The centered two-prime sum and its true odd-character lattice。同一两端乘中心相位后，G′(1)/(pq)精确分成两原行的居中余数和。辅助乘法角色特征值为(χ(2)⁻¹−1)B₁,χ；−1∈〈2〉时整奇格恰有一条负指数−1且正Smith总长v_p(h_p⁻)。真正的p分母只读原一导。密窗对每一根按不同乘法剩余给阶乘界，log|G′|≤logN+O(logY+r log(2+Y/r))；仍保临界首项。完整源稿已逐字收录正式证明。
