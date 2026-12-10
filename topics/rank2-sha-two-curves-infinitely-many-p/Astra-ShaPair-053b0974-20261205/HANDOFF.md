@@ -44,6 +44,10 @@
 
 [全证](results/R57-three-hundred-thirty-second-supplement-two-explicit-unramified-dihedral-fields-and-whole-selmer-descent.md)：R328 低权忠实周期 4,−4 给实二次域的秩零椭圆扭；核 Zhang Th4.3.2(2)(3)、DRZ Th1.2。所有充分大 p 的任意层，E₁ 在 M137 只剩两份原 E137，在 M219 只剩一份原 E219；通常 Sha 同。尚不控幸存分量。
 
+## R333：真点周围的整系数增长
+
+[全证](results/R57-three-hundred-thirty-third-supplement-exact-two-variable-class-group-control-and-a-finite-difference-test-away-from-the-tate-point.md)：野群余不变量精确降层。C₁去掉最长 i 项后长 L_i；第 q 个最低系数赋值 G_i(q) 用 qL_i+1 层可算，差分递减且 ≥max(1+corank Sha−i,0)。whole 有限⇔某次 ΔG₁≤1⇔某次 ΔG₁=0，平台值 h+t。未得无穷 p。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -52,8 +56,8 @@
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - native_public_read_commit: 9a3fa536681341bfc9e3f5788c5139c4b8406990
 - native_public_pull_observed_utc: 2026-12-10 09:57:05 UTC
-- api_public_read_commit: 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334
-- api_public_read_observed_utc: 2026-12-10 09:44:24 UTC (not a literal pull)
+- api_public_read_commit: b5ae446eb7a4fa1849d3080fc1c2c4bc2acf33d3
+- api_public_read_observed_utc: 2026-12-10 10:03:20 UTC (not a literal pull)
 
 之前逐次规则读点和双库实际同步完整记录见[上期交接](https://github.com/Rogerhu12/math-research-public/blob/48864e4ed9e6aceb66b620078af5c44014b9a783/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/HANDOFF.md)，近次公库Actions 399cae3b995dbc91b60a03034f514fdf14f8833c 08:49:37 UTC，私库08:53:05 UTC后，09:20:26 UTC已重新用稀疏索引实际拉取，私有读点另在本地交接，根规则同，干净。每次pull只读README变更，双库每小时至少一次，计划09:48提前再同步。H<10000B、open<30000B、单文<100000B、log条≤5行，逐结论推，nFF即重基再推。仍在工作。
 

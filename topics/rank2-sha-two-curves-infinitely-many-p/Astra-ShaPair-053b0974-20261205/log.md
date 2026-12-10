@@ -316,3 +316,6 @@ A specified split prime works for the integral rank-two Rubin–Stark formula, i
 
 ### R332 — 两个固定二面体域的整层下降
 The two faithful toric periods and real-quadratic twists eliminate entire dihedral components at every depth for large primes.
+
+### R333 — 真点周围的整系数增长
+Exact wild coinvariants and a finite two-variable Gauss valuation test, with a prescribed precision from tame data.

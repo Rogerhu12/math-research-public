@@ -25,3 +25,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R332: 两个固定二面体域的整层下降
 需控制旋转群中幸存的原分量；忠实周期的非零只消去互补分量。 [R332](results/R57-three-hundred-thirty-second-supplement-two-explicit-unramified-dihedral-fields-and-whole-selmer-descent.md).
+
+### R333: 真点周围的整系数增长
+需在无穷 p 上限制真点周围 Fitt₁ 的最低系数次序，不能只看有限字符的非零。 [R333](results/R57-three-hundred-thirty-third-supplement-exact-two-variable-class-group-control-and-a-finite-difference-test-away-from-the-tate-point.md).
