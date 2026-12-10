@@ -191,3 +191,5 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 - [R1528: smaller sufficient angular cutoff and exact four-mark phase on the torus](results/R1528-a-smaller-sufficient-angular-cutoff-on-the-four-mark-torus.md): classical Bohr-Favard gives whole-ppm conditional targets N3350/reach.317 or N3750/reach.2801. Exact full-E3 four-label minimax clears20% at cos(alpha)=4/17, where R1286 gives qualitative image change. No actual large continuation or fixed-input refinement is supplied; all original budgets retained.
 
 - [R1529](results/R1529-eighth-start-core-curvature-forces-material-amplitude.md): the actual h>=1/8 S4 core has four-mark cost>.46 and C<4.562879; its true initial focal witness forces any targetreach closed completion to have material/D0>.20847565. No caps or full closed tube are inferred.
+
+- [R1530](results/R1530-uniform-all-pair-positive-boundary-winding-on-one-exact-signed-collar.md): one exact shared-metric signed collar has terminal K=.035 and Hopf winding+2 for every continuum time pair, including normalized diagonal, with limiting C<4.545199. Complete disks remain unconstructed.

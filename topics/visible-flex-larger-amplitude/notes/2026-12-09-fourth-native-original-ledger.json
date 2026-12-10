@@ -229,6 +229,33 @@
           "8e9bb918ec8249bfff62f89a7b86214cbdf82d5bcf001acf7b1521dcc02a3513"
         ]
       ]
+    },
+    "uniform_allpair": {
+      "result": "R1530",
+      "source": [
+        "35b3e6b0eb2179dbd70712f803e9826c23b82553",
+        10373
+      ],
+      "run": 48432627924,
+      "job": 148763018796,
+      "trigger": "e3fee540e937fb65d2568be59990cc10c964461a",
+      "read": [
+        "2026-12-09T23:40:12.451638828Z",
+        "9f291ba6aeab57796ece930d5bae0c27f23e87cd"
+      ],
+      "three_diffs_empty": true,
+      "artifact": [
+        16348096234,
+        522,
+        "8e27a220dc7b97652291e761c439aac055d668e76947b51271828d008dcb56a7"
+      ],
+      "parameters": {
+        "precision": 112,
+        "time_nodes": 449,
+        "midpoint_steps": 8192,
+        "half_circle_cells": 1536
+      },
+      "scope": "Uniform divided time pairs including diagonal, exact same metric/Cartesian full2jet collars at fixed sufficiently small physical width. TerminalHopf+2,n>.1167006845668,limitingC<4.545198387284; no caps."
     }
   },
   "sp": {
@@ -340,6 +367,19 @@
         22734
       ],
       "scope": "Full original jobs/reads/output artifacts retained by these small metadata receipts; source consolidation follows, no original budget rerun."
+    },
+    "R1529_publication": {
+      "run": 48436158027,
+      "job": 148775395899,
+      "read": [
+        "2026-12-10T00:03:53Z",
+        "9dc12c8a7f718d899e4b53ebd18b60ce4fab5b6b"
+      ],
+      "head": "e3286e2024cf4a1778847272e7851f9c07f3c251",
+      "topic_bytes": 199453447,
+      "three_diffs_empty": true,
+      "literal_files": 5,
+      "science_reruns": 0
     }
   }
 }
