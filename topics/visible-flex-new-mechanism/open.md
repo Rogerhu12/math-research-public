@@ -96,3 +96,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [新7643 B末场](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)旧焦反例三格暂消；只接51d4a966、27552/27713足做固定g价及全域管。此前207和eaa均不得重算，联合支另用其自己的末场与注册链。
 
 - C，第五球114原终腰由68真弦有向排除，已换入双宏仍严格成立的新终腰，待同一初g的整时整帽；[实际物和当前误差](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
+
+- [同一固定初度量的两种真实改形](results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。497时的七个紧支世界场把注册上侧误差 .88754086→.88275157，双材幅>.30000114970/.56819373891D₀，像差>.10656440333。独立的445时全仿射把同网基线 .88754086 降至 .88618030，调和差 .13606184→.13442147、面积对数差增至 .01201806，双材幅>.30043848462/.56851476359D₀。各自全时法管和固定初度量精化仍欠。
