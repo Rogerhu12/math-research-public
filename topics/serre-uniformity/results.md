@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-absolute-full-two-descent-for-every-odd-binary-twist-inert-at-the-exceptional-prime**（已证明）：[完整证明](results/R2119-an-absolute-full-two-descent-for-every-odd-binary-twist-inert-at-the-exceptional-prime.md)。p≡5 mod8 的带号 4p 系统，对任意奇基本判别式 d、(d/p)=−1，整个二 Selmer 空间由实二次域 Q(√p) 的平方类绝对确定，允许任意分裂型和素数个数。
+
 - **R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp**（已证明）：[完整证明](results/R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp.md)。任意实际域上缺某 m≥p^{1/2+ε} 的允许阶，则 log⁺|J|≪p^{1/2+η}。因而所有整 J 大 p 在每个指定 CM 系统上都出现每个这样的大阶，含本原阶；非整缺大阶则分母占全高的比例趋一。
 
 - **R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system**（已证明）：[完整证明](results/R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system.md)。对每一普通理想类截出的 CM theta 行，任意同一整周链上的归一化周期在 k 上按 Artin 理想平移；一行非零便给所有类周期上界的几何平均下界 exp(−O(log N+√D log²D/h))。对类群满轨可在最优商上直接使用。
