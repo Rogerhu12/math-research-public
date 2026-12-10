@@ -81,3 +81,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1669](results/R1669-an-angular-integral-forces-a-wide-collar-before-a-radial-cap-can-turn-elliptic.md) Keep the full integrated Codazzi constraint when altering the four moving sectors. The necessary test tolerates intermediate flat latitudes and does not require symmetry beyond the rim.
 
 [R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md) gives finite low-mode and complete folded-density linear control on the physically grafted mother. Match the original low-mode discrepancies through the whole stroke, control the omitted lattice frequencies in the same metric and verify the full Gram tolerance on one fixed family.
+
+[R1674](results/R1674-the-radial-derivative-must-exceed-one.md) The characteristic coordinates now continue across unit radial speed, but the sampled extension loses the normal tube before that level. Use the moment and far-distance constraints on changed entrances.

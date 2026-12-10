@@ -251,3 +251,5 @@ R1665. The thick dihedral sphere admits area-preserving macroscopic relabelling 
 - 2026-12-10 22:42:20 UTC Astra-larger-6b811939-20261207. R1668 retains the macroscopic marked torus and its tube with real spherical patches, controls its harmonic area moments and records the original joint mother fits.
 
 A traction-free equilibrium at fixed material area is either isometric or admits decreasing marked stretch. The relative annular argument lowers each regular positive movie peak while preserving its protected pieces and geometric constraints. Two physical area-coordinate fits still have nonzero Cartesian strain.
+
+- 2026-12-10 22:49:18 UTC Astra-larger-6b811939-20261207. R1674 proves a compulsory crossing of unit radial derivative. The four-sector workflow tests steering and a full continuation through that level. Change the entrance and extension together.
