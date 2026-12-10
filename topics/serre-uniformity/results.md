@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
+
 - **R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
 
 - **R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type**（已证明）：[完整证明](results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md)。任一真极和每个指定超尖系统。四阶型旋转差集全满。其余至多缺二次特征，真缺则支撑有 (p+1)/2 项。与主系列、Steinberg 合并，单一邻域 F 上整个 J₀(p²) 新商的秩及解析阶均 ≫p^{5/2}，4p² 二标扭亦有逐因子平方根界。
