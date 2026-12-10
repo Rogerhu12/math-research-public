@@ -7,7 +7,16 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
-## 最新的原曲线输入：R1582–R1584
+## 真实剩余命题与本轮变化：R1585–1589
+
+**还没有减少到有限个待验素数。** 以下全用固定的 $E_{225}$，固定 $K=\mathbf Q(\sqrt{-3})$。每条都要求无穷个研究素数；固定辅助素数的角、扩域或同一未知数的不同读数不代替它。
+
+1. [R1585](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md) 的同一有理多项式 $P_*$，在 $N=6d$ 时直接用零补齐系数。令 $r_p=p-\chi_K(p)$、$D_p=\lfloor N/r_p\rfloor$、$e_p=D_p+v_p(D_p!)$。第一格 $\mathcal M_N$ 在分裂处要求真实单位矩，惯性处用原整系数格；第二格 $\mathcal B_N$ 加上两型本原导数同余。两格的商循环、阶 $B(N)=\prod_{p\notin S}p^{e_p}$，$\log B(N)=\log(N!)+c_SN+O_S(\sqrt N\log N)$。原 $P_*$ 的阶精确为 $\prod_{p\notin S}p^{(e_p-v_p(a_p^*))_+}$，$a_p^*$ 为原 ordinary 对数矩或原惯性一导乘单位。**待证这些阶的素支撑并集无限。** 全部第一格的多项式输入仅有原线；代数芽全为有限个范数一旋转之和，两型一导都只乘系数和。普通有理短代表有兼容余数及指数复界，但未给分数部分的严格节省。
+2. [R1588](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md) 取 $p>37$ 和指定 $\mathfrak p\mid p$，$O=\mathcal O_{K,\mathfrak p}^{\wedge}$。$K(E[\mathfrak p^n])$ 的普通类群在原Tate标量下的商为 $C_n$，按范数取极限 $C$。逐层 $C/p^n=C_n$，$\operatorname{rank}_O C=1+\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty]$。**待证无穷 $p$ 满足 $\operatorname{length}_O C_n-n$ 随 $n$ 有界。** $89$ 的全部商和两独立惯性导子扩域已付，但研究素数未变。
+3. [R1587](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md) 在普通处取 $F_a=K((\psi\chi_{\rm cyc})\bmod p^a)$。其真 wild $K_2$ 特征商给原严格对偶，补 $\mathfrak p$ 处局部 $K_3$ 标架得到 $\widetilde Y_a$。以 $h=\gamma-(1+p)$ 及两真 tame-symbol 列 $c_1,c_2$ 取商，整等于整个通常 $\Sha[p^a]^\vee$。**待证无穷 $p$ 时这些商的阶随 $a$ 有界。** 同一 $\psi^2$ 权三表示在各线性除点域的有限 BK 群给另一上界，但增长率未付。R1583现已有原两Robert派生类检测 $p^d$ 倍全对偶，所用行数仍依原维数。
+4. [R1586](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md) 的二次、三次及实际 $89$ 幂角排除非原生素数，负角允许所有 $(L,q+1)\mid i$，参考步长已不丢指数 $89$。[R1589](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md) 对未改原矩阵给出所有可达角的有理整点极判据；有极排除全尺寸，无极则二次下极限严格正。另两个有理一阶原函数校正保持原生一导，分子公因子的原生坏位精确系数 $1+v_pL$，其余全排。**待证严格小于原必要主项的独立全处上界。** 真实 Lucas 分母未消。R1584 的原比值模 $p$ 已排除有限平移分式，有任意多单位父筒，未给随层正比例。
+
+## 既有原曲线输入：R1582–R1584
 
 - [R1582](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md) 证明两固定曲线的第二野层在正号时一致非零。故原平 tame 的首活动深度在 split 时至多二，在惯性时至多三（该第二层负号）。设 $r_q=q-\chi_K(q)$。对 $6\mid g\mid r_q$，任意固定 $b<1/3$、$g\le q^b$，每个精确阶 $r_q/g$ 的 tame 轨中，split 有中心非零，惯性有一阶导非零。移动分裂素理想消掉了真实导数权的全部短除数对数。第一野层正号则容许任意固定 $b'<2/3$。非平角色不替代平凡槽。
 - 原 $J_m(L)$ 保全部真分母。惯性时原单位类在两种符号交替的同一局部直线上，允许的非平 tame 一阶导非零给真正比值的中心阶 $\le0$。合普通比较与首圈度界，$g_q=(L,r_q)$，任意 $\epsilon>0$，**每个尺寸**的支撑满足 $q\ll_\epsilon g_q^{3+\epsilon}$，原全尺寸上容量 $C_{\rm sup}^S(L)\ll_\epsilon L^{4+\epsilon}$。尚需独立于 native 计数的严格上界：若仅有限多个普通素数的整个通常主部有限，则 Fan–Pollack 序列迫 $\limsup\log(1+C(L))\log\log L/\log L\ge0.6736\log2$。当 $r_q\mid L$ 时无非平 tame 角可选，不能沿用外素排除。
