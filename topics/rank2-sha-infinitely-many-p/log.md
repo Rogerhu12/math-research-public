@@ -135,3 +135,5 @@
 2026-12-10 05:43:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：The actual adjoint Beilinson–Flach prime unit and its anticyclotomic lift。RR ThB/Prop5.1将split3-cycle真实adjoint derived BF锁在χK·Kum(π/π̄)非零线上。Chevalley与相对cyclotomic Artin给两ramified素理想差的统一p^s主化及norm-compatible anti p-unit lift；真一步cup目标为opposite严格Selmer的对偶，非零cyclotomic二步Yoneda在原H1上的H3目标为零，不能代替该一步值。完整源稿已逐字收录正式证明。
 
 2026-12-10 05:43:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：Smith convexity and the sharp first-layer lower limit。无限原analytic格的各阶minimum由同一有限矩形实现，Smith凸性把极点清除的D²损耗改为D。若原bounded Amice第一层非零，双primitive的真实Newton反对角子列给liminf e_m/m²≤τ，native下等号；此处各p子列仍不得直接相加。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:43:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：The full residue-disk algebra and the two local Hankel bounds。h为原measure首个有disk质量或一阶矩非零的层，d=p^(h−1),b=v_p(d!)。用d个真disk的完整有限自由代数和原整格行列操作得任意stride liminf e_m/m²≤dτ+b；native连同ordinary inner尾得下界τ+b/d。单盘精确τ+h−1仅作校准，未把restriction子列误传全原理想。完整源稿已逐字收录正式证明。

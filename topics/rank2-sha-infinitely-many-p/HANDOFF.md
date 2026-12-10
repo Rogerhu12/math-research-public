@@ -45,3 +45,9 @@ RR ThB/Prop5.1将split3-cycle真实adjoint derived BF锁在χK·Kum(π/π̄)非�
 无限原analytic格的各阶minimum由同一有限矩形实现，Smith凸性把极点清除的D²损耗改为D。若原bounded Amice第一层非零，双primitive的真实Newton反对角子列给liminf e_m/m²≤τ，native下等号；此处各p子列仍不得直接相加。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 实际同步：2026-12-10 05:43:26 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3fa03103a0ca4d36de59c9feb3eb02662cb073f9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1575补证：The full residue-disk algebra and the two local Hankel bounds
+
+h为原measure首个有disk质量或一阶矩非零的层，d=p^(h−1),b=v_p(d!)。用d个真disk的完整有限自由代数和原整格行列操作得任意stride liminf e_m/m²≤dτ+b；native连同ordinary inner尾得下界τ+b/d。单盘精确τ+h−1仅作校准，未把restriction子列误传全原理想。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
+
+实际同步：2026-12-10 05:43:28 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6c2efa7bed306cda9f459aae36c95ff275cabfb0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
