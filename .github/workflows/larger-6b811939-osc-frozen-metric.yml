@@ -1,4 +1,4 @@
-name: Fit three co-designed broad torus initial metrics with full material motion and open rear walls
+name: Fit the true normal offset layers using variable toroidal center curves and complete metrics
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_co_designed_initial_full_metric.py, args: '0', word: coDesignedActualFullSurface0}
-          - {driver: quarter_screw_co_designed_initial_full_metric.py, args: '1', word: coDesignedActualFullSurface1}
-          - {driver: quarter_screw_co_designed_initial_full_metric.py, args: '2', word: coDesignedActualFullSurface2}
+          - {driver: quarter_screw_toroidal_center_and_complete_offset_graph.py, args: '0', word: transverseToroidalNormalLayers0}
+          - {driver: quarter_screw_toroidal_center_and_complete_offset_graph.py, args: '1', word: transverseToroidalNormalLayers1}
+          - {driver: quarter_screw_toroidal_center_and_complete_offset_graph.py, args: '2', word: transverseToroidalNormalLayers2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('e0d9c1e13eeea98a1630b9e8a90b0f2a15009b52',8633)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -70,6 +70,7 @@ jobs:
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
+          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
