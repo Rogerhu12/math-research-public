@@ -16,30 +16,50 @@ REPORT_KIND="artificial"
 
 def native_provenance(record):
     if not isinstance(record,dict):return None
-    p=record.get("provenance",record)
-    if not isinstance(p,dict) or not isinstance(p.get("run"),int) or p["run"]<=0:return None
-    if not re.fullmatch(r"[0-9a-f]{40}",str(p.get("trigger",""))):return None
-    a=p.get("artifact")
-    if not isinstance(a,dict) or not isinstance(a.get("id"),int):return None
-    digest=a.get("digest","")
-    if not digest and re.fullmatch(r"[0-9a-f]{64}",str(a.get("sha256",""))):digest="sha256:"+a["sha256"]
+    contexts=[record]+[record[k] for k in ("provenance","receipt","native")
+                       if isinstance(record.get(k),dict)]
+    artifact=next((v.get("artifact") for v in contexts if isinstance(v.get("artifact"),dict)),None)
+    if artifact is None:return None
+    wr=artifact.get("workflow_run",{})
+    def get(names):
+        for name in names:
+            for q in contexts:
+                if q.get(name) is not None:return q[name]
+        return None
+    run=get(("run","run_id"))
+    if isinstance(run,str) and run.isdigit():run=int(run)
+    if not isinstance(run,int) or run<=0:return None
+    trigger=get(("trigger","head_sha","source_commit"))
+    if not trigger:trigger=wr.get("head_sha")
+    if not re.fullmatch(r"[0-9a-f]{40}",str(trigger or "")):return None
+    aid=artifact.get("id",artifact.get("artifact_id"))
+    if not isinstance(aid,int):return None
+    digest=artifact.get("digest","")
+    if not digest:
+        raw=artifact.get("sha256",artifact.get("zip_sha256",""))
+        if re.fullmatch(r"[0-9a-f]{64}",str(raw)):digest="sha256:"+raw
     if not re.fullmatch(r"sha256:[0-9a-f]{64}",str(digest)):return None
-    wr=a.get("workflow_run",{})
-    if wr.get("id",p["run"])!=p["run"] or wr.get("head_sha",p["trigger"])!=p["trigger"]:return None
-    return {"run":p["run"],"trigger":p["trigger"],"artifact_id":a["id"],"artifact_digest":digest,
-            "source_identifiers":{k:v for k,v in p.items() if "source" in k and isinstance(v,str)}}
+    if wr.get("id",run)!=run or wr.get("head_sha",trigger)!=trigger:return None
+    return {"run":run,"trigger":trigger,"artifact_id":aid,"artifact_digest":digest,
+            "source_identifiers":{k:v for q in contexts for k,v in q.items()
+                                  if "source" in k and isinstance(v,str)}}
 
 
 def native_output_report(record,path):
     if not isinstance(record,dict):return False
-    if not path.startswith(PROJECT+"/computations/"):return False
-    if not re.search(r"(?:result|receipt|summary)(?:-[0-9]{8})?\.json$",path):return False
-    if any(k in record for k in ("files","commands","command","argv","configuration_path",
-                                "source_script","parameters","params","physical_coefficients",
-                                "state","state_decimal","integral_parameters","controls")):
-        return False
+    if not any(path.startswith(PROJECT+"/"+p+"/") for p in ("computations","notes")):return False
+    if not path.endswith(".json"):return False
+    # These are recipe/state schemas, even if they also cite previous runs.
+    excluded=("files","commands","command","argv","configuration_path","source_script",
+              "parameters","params","physical_coefficients","state","state_decimal",
+              "integral_parameters","controls","basis_config","original_config",
+              "hard_inputs","restore","restore_members","common_parameters","lanes",
+              "entry","programs","actual_request","parent_index","solver_settings")
+    if any(k in record for k in excluded):return False
     if native_provenance(record) is None:return False
-    return any(k in record for k in ("summary","report","steps","native","receipt","result","results","trials"))
+    return any(k in record for k in ("summary","report","steps","native","receipt",
+                                    "result","results","trials","actual_result",
+                                    "accepted_steps","actual","initial","final"))
 
 
 def native_identity(record):
@@ -82,14 +102,16 @@ def source_paths(record,entries):
         for path,blob in entries.items():
             if path.startswith(PROJECT+"/scripts/") and path.endswith((".py",".cpp",".mjs",".js",".cjs")):
                 index.setdefault(blob,[]).append(path)
+        preferred=set()
         for key in ("source","source_git_blob","child_source","geometry_residual_git_blob","source_blob"):
             value=record.get(key)
             if isinstance(value,str):
-                for path in index.get(value,[]):result.add(path)
+                for path in index.get(value,[]):preferred.add(path)
         for key in ("native","receipt","provenance"):
             value=record.get(key,{})
             if isinstance(value,dict):
-                for path in index.get(str(value.get("source_blob","")),[]):result.add(path)
+                for path in index.get(str(value.get("source_blob","")),[]):preferred.add(path)
+        if preferred:return sorted(preferred)
     return sorted(result)
 
 
@@ -119,7 +141,11 @@ def read_selected(snapshot,current,prefix):
         if not artificial_report(value,p):continue
         sources=source_paths(value,current)
         if not sources:continue
-        if REPORT_KIND=="native-output":verify_native_artifact(native_identity(value))
+        if REPORT_KIND=="native-output":
+            try:verify_native_artifact(native_identity(value))
+            except Exception as error:
+                print("RETAIN_UNVERIFIED_OLD_REPORT",p,str(error)[:180],flush=True)
+                continue
         found.append({"path":p,"bytes":len(data),"blob":snapshot[p],
                       "sha256":hashlib.sha256(data).hexdigest(),
                       "schema":str(value.get("schema","")),
@@ -172,6 +198,9 @@ def main():
         current=prior.raw_topic_entries("HEAD")
         before=prior.tree_bytes("HEAD")
         rows=read_selected(snapshot,current,"computations" if REPORT_KIND=="native-output" else "notes")
+        if REPORT_KIND=="native-output":
+            rows+=read_selected(snapshot,current,"notes")
+            rows=sorted(rows,key=lambda q:-q["bytes"])[:cfg.get("maximum_report_removals",80)]
         if REPORT_KIND!="native-output" and sum(x["bytes"] for x in rows)<cfg["minimum_gross_removal_bytes"]:
             rows+=read_selected(snapshot,current,"computations")
         if not rows:raise ArithmeticError("No output satisfying the explicit source and provenance classification found")

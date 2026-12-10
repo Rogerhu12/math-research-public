@@ -4,14 +4,15 @@
   "helper_script": "topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py",
   "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
-  "exact_size_baseline_commit": "98da2ddb9bb260246f97bbe2bd5f60cd727a7d70",
-  "exact_size_baseline_bytes": 199965440,
-  "selection_commit": "aba583622b663cf585506a73bd17b96f0cd5183b",
+  "exact_size_baseline_commit": "ee80d7269252fc20342962c333c984eab6a90bce",
+  "exact_size_baseline_bytes": 199813572,
+  "selection_commit": "dfc37f881ecd20fb39eb6b92a576f112b1a05bad",
   "minimum_gross_removal_bytes": 1000000,
-  "minimum_net_removal_bytes": 100000,
+  "minimum_net_removal_bytes": 200000,
   "maximum_topic_bytes": 200000000,
-  "scope": "Remove only generated result/receipt/summary JSON with a live GitHub-verified native artifact ID, SHA-256, exact run and trigger, and source blob retained in the current tree. Preserve all inputs, parameters, mathematical conclusions and full ordinary git history. No old science is repeated.",
+  "scope": "Remove only generated outcome JSON in computations and notes with an exact live GitHub artifact/run/trigger/digest and a currently retained generating source blob. Preserve every recipe, physical state, source, parameter, proof and ordinary git history. Actual scientific calculations are not rerun.",
   "helper_blob": "dea75fa0c46cd08665850a80f30c7bdd7f6fa908",
   "report_kind": "native-output",
-  "manifest_path": "topics/visible-flex-new-mechanism/notes/2026-12-10-second-reproducible-native-output-removal-manifest.md"
+  "manifest_path": "topics/visible-flex-new-mechanism/notes/2026-12-10-third-reproducible-native-output-removal-manifest.md",
+  "maximum_report_removals": 80
 }

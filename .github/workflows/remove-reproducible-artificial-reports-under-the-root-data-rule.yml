@@ -1,4 +1,4 @@
-name: Remove further verified native result output under the root data rule
+name: Remove verified native outcomes from both report directories under the root data rule
 on:
   push:
     paths:
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 jobs:
-  remove_pinned_native_reports:
+  remove_pinned_native_outcomes:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 90
     env:
@@ -33,7 +33,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: further-verified-native-report-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
+          name: third-verified-native-report-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
           path: native-reproducible-artificial-report-maintenance/
           retention-days: 30
 # Create the sparse notes parent before writing the native provenance manifest.
