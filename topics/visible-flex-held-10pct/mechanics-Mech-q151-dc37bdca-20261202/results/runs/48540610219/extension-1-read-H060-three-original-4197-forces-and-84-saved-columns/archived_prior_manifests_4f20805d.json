@@ -1,0 +1,8 @@
+{
+  "source_commit": "d1c9162b38fb4aa58a689b60f97727453b12cbc8",
+  "retained_current_manifest": "results/runs/48540610219/extension-1-read-H060-three-original-4197-forces-and-84-saved-columns/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 80437,
+  "tracked_directory_before_bytes": 198735398,
+  "registry_sha256": "cb6f69529594d61369e9b770cc24d52268d5db4205c477e29b3f40f3cd007552"
+}
