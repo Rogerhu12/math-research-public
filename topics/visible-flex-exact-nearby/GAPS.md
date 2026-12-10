@@ -217,3 +217,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [两张形算子球面映射与实际南帽的额外覆盖](results/R634-two-spherical-maps-and-the-forced-extra-southern-sheets.md)度数约束仍需转成完整边界匹配。
 
 [常系数负带的两球曲线与正盘全纯二次曲面](results/R634-two-spherical-curves-and-a-holomorphic-quadric.md)常系数模型须补跨变号的过渡并接成真闭面。
+
+[两真盘混合曲率的标量 Dirichlet 方程](results/R634-a-scalar-dirichlet-potential-and-rim-barriers-for-the-actual-mixed-data.md)原北盘须付大斜率屏障，另有一整条接缝迹。

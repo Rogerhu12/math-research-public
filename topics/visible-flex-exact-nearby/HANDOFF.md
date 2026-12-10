@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：380be2058fdb55ebd82a97de0e5a9a1a70e99384。
+最近读规：52706c4cb670e238143d903adc2fbe0935a734d9。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -56,3 +56,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两张形算子球面映射与实际南帽的额外覆盖](results/R634-two-spherical-maps-and-the-forced-extra-southern-sheets.md)，共用正源恰给一张球面映射的重数面积，真实南帽被迫有额外覆盖。
 
 - **已证明** [R634 常系数负带的两球曲线与正盘全纯二次曲面](results/R634-two-spherical-curves-and-a-holomorphic-quadric.md)，负带两条任意球曲线可积，正盘可用一条全纯曲线验证，负带无闭渐近线。
+
+- **已证明** [R634 两真盘混合曲率的标量 Dirichlet 方程](results/R634-a-scalar-dirichlet-potential-and-rim-barriers-for-the-actual-mixed-data.md)，全盘有比较，两端实际混合行径向曲率有正下界，南盘满足积分差时还有上界。
