@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ea00eaae6b09a62fdbb04041565fee833410bfaf。
+最近读过 README 的提交：131e9acee912a42e905f4c571651beaf3e045708。
 
 ## 近期已证明
+
+- **R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist**（已证明）：[完整证明](results/R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist.md)。任意 J，原 K 在 q≥5 分歧：p≡1 mod 4 时每个负号主系列、p≡3 时每个负号超尖型都必须有原 ε 三标扭曲的正秩新形式，含二幂阶。δ 的相反半至多缺四阶型。逐型中心值消失，精确根数含 2、3、p，CM 可能性另行处理。
 
 - **R2119-a-polynomial-coprime-central-witness-and-the-fifth-target-without-any-base-rank-hypothesis**（已证明）：[完整证明](results/R2119-a-polynomial-coprime-central-witness-and-the-fifth-target-without-any-base-rank-hypothesis.md)。实际 K=M，任意变化 [zb]=x：去掉基曲线 Sel₂ 有界或中心非零的假设。第五靶解析秩一即有整点 rad(6x)≫p^δ 与任意分母调节子界，含坏二、任意类群。固定同余类的二扭一次矩给与 6x 互素、大小 S^{O(1)} 的中心非零辅助扭。
 
@@ -26,10 +28,8 @@
 
 - **R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve**（已证明）：[完整证明](results/R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve.md)。实际 K=Q(i)，平方分母、指定高斯侧二进指数为 2。若该侧 R 的素因子均 1 mod 8、pR 的二次非剩余图有奇数棵生成树，则整点有 R≫εp^{1/7−ε}，尤其排除 R=1。用同余数曲线的解析导数整性消去调节子；任意解析秩一的相应目标也有实尖估计。
 
-- **R2119-the-fixed-fermat-quadratic-twist-excludes-the-cube-class-four-at-the-actual-integral-eisenstein-point**（已证明）：[完整证明](results/R2119-the-fixed-fermat-quadratic-twist-excludes-the-cube-class-four-at-the-actual-integral-eisenstein-point.md)。整 J、实际 K=M 时 [zb]=[4] 这一整支绝对排除，适用于 z=J 及可用的 U,V，无须 9∣p+1。第五有理靶为固定 Fermat 曲线的 p* 二扭；二下降与 CM 逆定理给解析秩一，辅助扭控制归一导数分母，得到 Reg≪εp^{7/8+ε} 和任意分母 X≪εp^{15/8+ε}log(2p(1+H))。
-
 ## 当前缺口和工作文件
 
-在可变支撑的原五靶间联合二、三下降并利用同时的中心值及导数约束；检验能否从非整原三标强化各惯性型上指定系统的正号零值。
+联合真二标、三标及其退化映射，考察能否用原扭曲上的局部秩条件排除整包；继续核同一立方支撑和双向同源下降。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

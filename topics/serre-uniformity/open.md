@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist**（已证明）：[完整证明](results/R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist.md)。任意 J，原 K 在 q≥5 分歧：p≡1 mod 4 时每个负号主系列、p≡3 时每个负号超尖型都必须有原 ε 三标扭曲的正秩新形式，含二幂阶。δ 的相反半至多缺四阶型。逐型中心值消失，精确根数含 2、3、p，CM 可能性另行处理。
+
 **R2119-a-polynomial-coprime-central-witness-and-the-fifth-target-without-any-base-rank-hypothesis**（已证明）：[完整证明](results/R2119-a-polynomial-coprime-central-witness-and-the-fifth-target-without-any-base-rank-hypothesis.md)。实际 K=M，任意变化 [zb]=x：去掉基曲线 Sel₂ 有界或中心非零的假设。第五靶解析秩一即有整点 rad(6x)≫p^δ 与任意分母调节子界，含坏二、任意类群。固定同余类的二扭一次矩给与 6x 互素、大小 S^{O(1)} 的中心非零辅助扭。
 
 **R2119-a-polynomial-lower-bound-for-the-varying-cubic-support-at-a-rank-one-fifth-eisenstein-target**（已证明）：[完整证明](results/R2119-a-polynomial-lower-bound-for-the-varying-cubic-support-at-a-rank-one-fifth-eisenstein-target.md)。实际 K=M，任意变动 x=[zb]，S=rad(6x)。整 J 时第五靶二进好且 Sel₂ 维一即有绝对 S≫p^δ。更一般基曲线二下降有界或中心值非零时，原解析秩一扭的 Reg≪S^A p^{7/8+ε}（p>S^A）。用全层周期、整环面求和与未分歧亏格特征控制变化的基曲线。
