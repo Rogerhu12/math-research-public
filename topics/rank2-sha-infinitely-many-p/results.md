@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1670（A prescribed class as the whole kernel over a minimum-degree field）**。三次原始的维四无限情形下，每个原始向量在一个二面体环类域中给出确切限制核与互补范数。[完整证明](results/R1670-a-prescribed-class-as-the-whole-kernel-at-minimum-degree.md)。
+
 - **R1669（Exact order with one deep and several shallow conductors）**。不等深度中逐条斜率的真实迹阶与浅层实际混合导数匹配。[完整证明](results/R1669-the-order-with-one-deep-and-several-shallow-conductors.md)。
 
 - **R1668（One nonzero product stabilizes all depths）**。任意阶数任意一层有一个非零导数即可固定全部更深层的公共阶；单导子总长度等号在所有合格初始素位同步。[完整证明](results/R1668-one-nonzero-product-stabilizes-all-depths.md)。
