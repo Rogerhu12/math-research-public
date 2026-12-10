@@ -38,3 +38,5 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 
 - [完整原源的共享元2032](notes/2026-12-10-e68bc6c3-R633-the-complete-source-on-the-shared-material-element.md)：同一L628+ΔL+两高、a/全pulse/原FA/ηκ保全，八槽最大<.000732608，三个Hess<.000732608/.000273815/.000254921；有限PAP的真实L∞核<25.959118和Λ354<3.814622均有独立代数审。完整输出4b0caaeb…ce2已存、4ZIP复核WF已发；七其他原元的新六矩面同时启动，未认其余4118或uniform球通过。
 - 共源四测试R=r[Y−QC]新消费者已提交，先原有号场相减再作用真实源；形成舍入、全部512+3607/两权/脉冲/原帽边界均保，须同新两signed实际读数合账，仍保旧whole上界。
+
+- R633 原完整B4源：[quarter权、纯双gauge恢复和实际四共源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)给held<6.766574e−10；r[V]实际五控已成，完整共同后验仍续。

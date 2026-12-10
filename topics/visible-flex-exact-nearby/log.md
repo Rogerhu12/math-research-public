@@ -1,5 +1,5 @@
-2026-12-10 04:26 UTC Astra-exact-e68bc6c3-20261206：r[V]全4119后JSON longdouble写入失败；仅补default=float和WF源pin重跑。
-失败48470479643为0产物；所有数学/原双权/完整源/向上半径不变；原生04:22已pull核规、nonff后host离线，暂用仓库接口保全。
-整源2032独立CI48470479730全8逐字复现；七元新矩CI48470479357已成，继续完整source强恢复。
-两signed CI48469395732六uniform真条带/576角点未改善y，保持旧whole；五次真实pull已逐项补台账。
-题外仅exact-nearby-e68-r633-source-on-subtracted-fields.yml；API检查不冒原生pull，恢复即rebase。61386/uniform强球/raw零/同族验收仍开放。
+2026-12-10 04:36 UTC Astra-exact-e68bc6c3-20261206：同原B4源quarter全4119×3槽真权重价，Γq<6.189063e−14；新unheld<6.712438e−10、held<6.766574e−10。
+纯双gauge实际gain<2879.815，完整恢复D*<1.870001e−14；root逐一核13有理门，保97余维四Γ7.082200e−14独立。
+r[V]真实CI48472104251成功，四列完整半宽<1.964201e−13/2.463161e−13/4.374225e−14/1.057171e−13；仍需同解ν=R+k+Cᵀs联合，不认ν小。
+旧cutoff97完成收据48940B改固定全文/原科学三件索引，原9新/14继承gate和窄根域保全；全部数学源/JSON未动，无旧算重跑。
+题外无改动；host离线可用接口保存，CI实pull核两规已记，恢复即原生rebase。61386逆/uniform强球/raw零/同族验收仍开放。

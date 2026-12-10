@@ -185,3 +185,53 @@ For the same literal test \(g=Qd-Vu\), the preceding equation becomes
 These formulas combine evaluations of the same scalar source before taking radii. They do not set the two signed errors to zero. The original four adjoint reference fields and the two original material waves define \(V\) coefficient by coefficient on every unchanged P6 element. The new source reader applies the original complete source quadrature to these four literal differences, keeping all 512 signed cells, 3607 complementary elements, both source radii, true endpoints and the calibrated pulse. The two gauge entries pair with the original zero gauge right-hand side. Physical coordinates remain in the displayed equation.
 
 Formation of \(Y-QC\) is performed in extended precision. The rounding of both products and subtractions is enclosed in each original P6 value and derivative shape and summed in the original physical principal weight. Its dual charge uses the complete scalar source ceiling \(7.082200\,10^{-14}\). This charge is separate from the original signed quadrature error and pulse price. The new reference packets, true source return and whole-parameter strips are still required for an actual improved posterior; the old valid whole-source bounds remain in force.
+
+### Two signed equations on the continuous material solution
+
+Use the same normal solution \(z=(z_h,p_z)=B_4^{-1}(r,0)\), \(r=e'_f-\delta\xi r_{p,f}\), and the same signed \(Y=QC+V\) and \(t=-\Delta(Q,\Pi_6z_h)\) as above. Write \(z_6=\Pi_6z_h,\ z_Z=(I-\Pi_6)z_h\). For a two-vector \(d\) and any four-vector \(u\), put \(\alpha=d+Cu,\ g=Q\alpha-Yu=Qd-Vu\). The material equation and the definition of the true/reference difference give the exact identity
+\[
+ d^Tt=-r[g]+P_{\mathrm{phys}}p_z[g]+B_{709}(g,z_6)
+             +A(g,z_Z)-\Delta(Vu,z_6).
+\]
+The true form in the continuous term has the full zero-end dual. The retained reference form has both reference cap rows, with the factors \(.225620999,.143429934\) on the original nonzero physical modes. The remaining cap difference on \(Vu\) is included in the last term. The physical parameter action includes the north homothety. Either true gauge can be added to the retained weak load since \(Gz_h=Gz_6=0\). These identities use no inverse of a fitted matrix.
+
+Run [48469395732](https://github.com/Rogerhu12/math-research-public/actions/runs/48469395732) evaluated the two complete physical reference forms, the two signed combinations of the complementary primitives and both parameter rows on 4,119 elements. The endpoint covectors use all 4,120 nodes and each element contributes five bubbles in every order \(0,\ldots,354\). It then used the four original transposed actions in the same six linear tests. The 54 tested rows include the unfitted \(u=0\), two rounded dyadic choices of \(u\), three convex combinations of the original weight and the available flat norm, and six directions. For each actual quintic or pulse parameter the same \(r,z,t\) enters all these rows. The sixth, uniform interval calculation first takes each input hull over the five controls and then intersects the strips.
+
+| Direction \(d\) | Uniform upper bound on \(\lvert d^Tt\rvert\) |
+|---|---:|
+| \((1,0)\) | \(9.497144\,10^{-16}\) |
+| \((0,1)\) | \(5.421535\,10^{-15}\) |
+| \((1,1)\) | \(5.597249\,10^{-15}\) |
+| \((1,-1)\) | \(5.419629\,10^{-15}\) |
+| \((6098764,-93810)/2^{22}\) | \(1.374443\,10^{-15}\) |
+| \((-526766,1035693)/2^{20}\) | \(5.327227\,10^{-15}\) |
+
+The principal costs in the first two minimizing rows are the retained actions of \(B_{709}g\), respectively \(9.365857\,10^{-16}\) and \(5.369070\,10^{-15}\). Each new interval contains the corresponding range on the old maximizing section. All five individual cases and the common hull have 576 enumerated vertices each. The common value is \(y<7.087362\,10^{-10}\) and the conditional whole candidate is \(4.309680\,10^{-9}\) with the original restoration. This calculation supplies no reduction in \(y\).
+
+The native measurement, job 148889469513, pulled at 04:06:21.090308964 UTC on December 10 at 30d9084acb652a7d36047639bfa60474c6211add. Its eight packet archive is 16364822927, SHA-256 464c8fcbb903fc0fb04dce731d67e8542f995ff801196175514057f6cecccf56. The final job 148890841978 pulled at 04:09:27.108994823 UTC at 0c5ddb42dfe157717e280d8c18bac80daea7c423. Both verified the root rule b9484a599d60e395cafa7258690df32bca330fc2 and topic rule 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Its 20,048-byte ZIP is artifact 16365352858, SHA-256 bf168054cb4a4ccc356d23b0b9c4a1b18f9637739878e34dc6be468ed5300eb5. The complete 82,673-byte signed JSON has SHA-256 41f4db2b854bc7b7c3ab1d1cdac41190120728a3d1a17b119b349be5ce86d713. [Native reader](r508_physical_material_integral/r633_signed_q_reference_primitives.py) · [Complete equations and vertices](r508_physical_material_integral/r633_common_wave_equation_posterior.py)
+
+### Source price in the quarter reserve
+
+Independently, the unprojected \(c=10^{-8}\) count in [the shifted terminal](2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md) includes the source weight \(W_q=P_0/[2(1+1/.82)]+\mu I+R/16\), with \(\mu=4.79154174\,10^{-10}\). The complete original Gauss source in [the axial-column calculation](2026-12-09-e68bc6c3-R628-axial-polar-columns-and-the-original-material-source.md) has retained dual \(<5.807254\,10^{-14}\) in \(W_0=P_0/34+\mu I\) and complementary derivative dual \(Z<5.498117\,10^{-16}+8.218105\,10^{-19}\). The [rational comparison](r508_physical_material_integral/r633_quarter_reserve_on_the_original_source.py) checks all 4,119 elements and each of the three original slots. The largest square roots of \(1.0000002 W_0/(.999999 W_q)\) by slot are below .932809, .846673 and .849515, attained on elements 3360, 3350 and 4115. Thus the normal scalar source has quarter-reserve cost
+\[
+ \sigma_q < \sqrt{(.932810\cdot5.807254\,10^{-14})^2+
+        [18(1+1/.065)/.0998]Z^2}<6.189063\,10^{-14}.
+\]
+The same comparison strictly dominates the original retained norm when used for a test, and its zero-end price is below the original \(306/.0998\). Consequently the original \(3.479143\,10^{-6}\) pulse residual price is valid for the new source norm. The whole shifted estimate gives \(\|z\|<(\sigma_q+1.503783\,10^{-9}\,3.479143\,10^{-6})/\sqrt{10^{-8}}<6.712251\,10^{-10}\). The common source root at \(10^{-6}\) still has its own \(7.082200\,10^{-14}\) bound.
+
+For the separate pure gauge datum the [constraint covariance](2026-12-09-e68bc6c3-R628-physical-constraint-covariance-and-controlled-source.md) gives product gain at most \(\sqrt{(.068610431\cdot41973.42)^2+.538602^2+.001303690^2}<2879.815\). Its datum has Euclidean size below \(2.241\,10^{-20}+1.503783\,10^{-9}\cdot3.074358\,10^{-18}\). Restore also the known trial \(4.395\,10^{-17}\) and the calibrated pulse of size \(1.503783\,10^{-9}(1.236115\,10^{-5}+3.358096\,10^{-11}\,31.433103+1.002192\,10^{-11}\,95.329815)\). The sum of these three restoration costs is less than \(1.870001\,10^{-14}\). Direct use of the unrounded rational prices gives
+\[
+ \|(h,16\delta\eta,\delta\kappa)\|<6.712438\,10^{-10},\qquad
+ \|(h+\delta\xi d_1A_3,16\delta\eta,\delta\kappa)\|<6.766574\,10^{-10}.
+\]
+The held addition is \(.0036|\delta\xi|\). The unrestricted material estimate holds for the entire original stencil set and the true caps and phase row. The \(10^{-6}\) estimate on the four-observation kernel would further give the unheld target \(10^{-10}\) for \(y\le1.1613491\,10^{-11}\). The signed measurements above leave this condition open. The two exact weight members have SHA-256 3b722cd74c8817af821c1a154a2fd195e2625374f7814d920f07c919e7a15231 and 1565cfd18968f640b66f16a3e8f6bfced380b670fb4d16260928bb5f0fa37bd3. The complete rational weight and source result has SHA-256 6904ff71adc46577aee2c212301c6a7af9b2bba46436a252e715310e6f278364.
+
+### Direct source on the four subtracted fields
+
+For \(V=Y-QC\), form each of its four real fields at all 4,120 nodes and in the five original Legendre bubbles of each element. The stored binary inputs and the eight integer coefficients of \(C\) specify the same continuous \(P_6\) test on adjacent elements. The [direct reader](r508_physical_material_integral/r633_source_on_subtracted_material_fields.py) applies the signed 512-element increments, their arithmetic radii, the force and model on the other 3,607 elements, the two actual cap traces, the compact and collar terms, and the calibrated pulse residual. All five original controls are retained. The extended-precision multiplication and subtraction error is priced in the complete retained \(P_0/34+\mu I\) norm before applying the source. Its largest charge is below \(1.390\,10^{-27}\).
+
+For \(R=r[V]\), all twenty signed centers have absolute value below \(5.609\,10^{-24}\). The maximum full radius in each of the four columns is respectively \(1.964201\,10^{-13},2.463161\,10^{-13},4.374225\,10^{-14},1.057171\,10^{-13}\). The pulse contributions included in those numbers are below \(4.348108\,10^{-14},5.505294\,10^{-14},9.703203\,10^{-15},2.328333\,10^{-14}\). With \(s=t+r[Q]\), the complete four observations therefore satisfy the simultaneous equations \(\nu=R+k+C^Ts\), where \(k\) retains the separately bounded native, true-operator, radial, physical-parameter and gauge terms. The individual radii of \(R\) bound only its stated scalar actions.
+
+Run [48470479643](https://github.com/Rogerhu12/math-research-public/actions/runs/48470479643), job 148893138953, pulled at 04:14:50.867895201 UTC on 50bf5c56a8a9b2cba0cc6dd73c76b0cae14724ca. Its output serialization failed on an extended-precision diagnostic and produced no archive. The replacement [run 48472104251](https://github.com/Rogerhu12/math-research-public/actions/runs/48472104251), job 148898627437, pulled at 04:27:51.021734229 UTC on 0bc6f336ef057dd93d0b3e41d879891497062914. Both read the same root and topic rule blobs b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. The 3,399-byte archive 16365753163 has SHA-256 384ebec599715ddb76620608cc0bb3fa8ca9c86897e7af086e1ea77d277f7a5d. Its signed JSON has SHA-256 444d8808b9c63b582c5c0a626b47bb37f0db02b0cb0b5c0a961190c7c9f30cad.
+
+Root verification on 2026-12-10 independently checked the 13 exact rational comparisons in the retained [quarter-source output](2026-12-10-e68bc6c3-R633-quarter-source-price.json), including the squared source transfer, gauge product gain, complete restoration and both final ceilings. This check reads the already measured 4,119-element maxima; the original weight arrays and all their three slots are verified by the pinned reader above.
