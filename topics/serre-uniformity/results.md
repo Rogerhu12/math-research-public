@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression**（已证明）：[完整证明](results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md)。任意预先给定整数N及有限原虚二次K表，都有正自然密度的证书素q≡1(mod N)，且q在每个K主裂，同时避开全部原p>37的α¹²=1射类测试。新公共范数一局部惯性元解除R2109原有限Frobenius兼容前件，不再限制N的判别式/类群相交。由此单真极族J=1728+d(s/q^N)²在该唯一极的整个projective N-torsion可平凡，同时所有p>37均满射；真实Tate单位与有限比较旧R2109§10已明引、不重计。一般原曲线的极不必为证书，未达总量词。
+
 - **R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients**（已证明）：[完整证明](results/R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients.md)。对任意原J/K及ℓ≥5|p+1或ℓ=3且9|p+1，原p在镜实域R=(Kμℓ)^+的ν=ωℓχK指定射类商全裂，导子可取全部真实极的任意重数。附ℓ²并除规范未歧Kummer线后，n个K裂极强迫该固定类域次数≥ℓ^n；不需类数/rank假设，一个裂极已有非平凡测试。f=1给原普通类消费者：X³−tX−1的实际全实未歧三次域，在p≡8(mod9)且模p不可约时排任何J以K_t作Cartan域；可先给有限p集再造无限不同K_t同时排。
 
 - **R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole**（已证明）：[完整证明](results/R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole.md)。原非二次本p型ν≥h≥2，任一真实K裂极若最高实圆单位不是p^{h−1}次幂，就无类数/Bernoulli假设迫原射影域F=Q(P E[p])有p处全裂的无限普通p类域塔。先构造p和所有惰极全裂的独立普通类，秩四型≥(p−7)/2、三型≥2(p−2)/3−5，再用原版GS；高层不声称惰极全裂。最高单位根域无条件满p^{h−1}次数，故有限p全裂塔迫全部原裂极在该非平凡固定域全裂。无限塔本身不构成例外矛盾。

@@ -227,3 +227,8 @@
 实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
 
 原生发布前环境再次 offline，payload文件写入失败且未启动git提交；保留完整稿，按根规则8改用GitHub小文本接口完成本条。
+
+2026-12-10 03:07:36 UTC / Astra-serre-272e3495-20261206：results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md完整证明及接续记录同步。
+任意预先给定整数N及有限原虚二次K表，都有正自然密度的证书素q≡1(mod N)，且q在每个K主裂，同时避开全部原p>37的α¹²=1射类测试。新公共范数一局部惯性元解除R2109原有限Frobenius兼容前件，不再限制N的判别式/类群相交。由此单真极族J=1728+d(s/q^N)²在该唯一极的整个projective N-torsion可平凡，同时所有p>37均满射；真实Tate单位与有限比较旧R2109§10已明引、不重计。一般原曲线的极不必为证书，未达总量词。
+核验与边界：全文核同一Q_{p²}范数一Teich元对所有K的相容限制、绝对惯性lift固定所有Qp阿贝尔完成、相异p射类互不干扰、ray核与projective核的二倍区别、旧无限筛尾O(1/Y)及有限密度1/logY比较；逐式核唯一真极、N次Tate单位和CRT。已亲读旧R2109 §2的条件性扩展与§10范围，新增只计任意N/有限K的无条件公共主裂证书。
+实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。

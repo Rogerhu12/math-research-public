@@ -17,3 +17,13 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生端再次离线，准备payload时写入失败；本条改用已授权的小文本GitHub接口，继续研究。
+
+## 本次完成：principal_pole_certificates_in_every_prescribed_progression
+
+**R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression**（已证明）：[完整证明](results/R2119-positive-density-principal-pole-certificates-in-every-prescribed-progression.md)。任意预先给定整数N及有限原虚二次K表，都有正自然密度的证书素q≡1(mod N)，且q在每个K主裂，同时避开全部原p>37的α¹²=1射类测试。新公共范数一局部惯性元解除R2109原有限Frobenius兼容前件，不再限制N的判别式/类群相交。由此单真极族J=1728+d(s/q^N)²在该唯一极的整个projective N-torsion可平凡，同时所有p>37均满射；真实Tate单位与有限比较旧R2109§10已明引、不重计。一般原曲线的极不必为证书，未达总量词。
+
+全文核同一Q_{p²}范数一Teich元对所有K的相容限制、绝对惯性lift固定所有Qp阿贝尔完成、相异p射类互不干扰、ray核与projective核的二倍区别、旧无限筛尾O(1/Y)及有限密度1/logY比较；逐式核唯一真极、N次Tate单位和CRT。已亲读旧R2109 §2的条件性扩展与§10范围，新增只计任意N/有限K的无条件公共主裂证书。
+
+本次实际同步：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
