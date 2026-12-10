@@ -1,4 +1,4 @@
-name: Couple S4 radial shape bounds to whole-body widths and true off-pole material paths
+name: Continue two actual closed S4 radial material movies with both finite Gram bounds
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,10 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_radial_convex_shape.py, args: '32 21 16 0', word: strongBowReference}
-          - {driver: quarter_screw_radial_convex_shape.py, args: '40 25 22 1', word: shortBodyReference}
-          - {driver: quarter_screw_radial_ambient_short_maps.py, args: '28 19 12 0', word: fullEndpointMap}
-          - {driver: quarter_screw_radial_ambient_short_maps.py, args: '32 23 14 1', word: twoFullEndpointMaps}
+          - {driver: quarter_screw_actual_coupled_two_sided_movie.py, args: '32 23 2 16 0', word: actualThreeTimes}
+          - {driver: quarter_screw_actual_coupled_two_sided_movie.py, args: '40 27 3 20 1', word: actualSixTimes}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -59,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622),('f707e73e71004f17796f9553fd1f7fd78a147fcf',11936),('7aca6ac055d494c08aadfdd2ec88c7c09fccf78e',8328)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622),('f707e73e71004f17796f9553fd1f7fd78a147fcf',11936),('621e2051617302028d09caf69348d3305e7f043d',15333)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -107,7 +105,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-coupled-radial-shape-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-physical-two-sided-movie-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
