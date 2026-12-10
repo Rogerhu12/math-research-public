@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1617（The wild trace-zero lattice at conductor squared）**。惯性原系数为单位等价于第二层实际目标对数的指定驯投影及其野共轭生成完整迹零整格；赋值也给任意有限余长。[完整证明](results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md)。
+
 - **R1616（Independent horizontal tests and common minor denominators）**。两型原水平检验是代数无关的固定几何周期商；全部联合小行列式有共同分母界，并有有限满秩窗。[完整证明](results/R1616-independent-horizontal-tests-and-common-minor-denominators.md)。
 
 - **R1615（Exact pole lattices for signed CM traces at every depth）**。在固定原曲线上，水平常数项加上至第h层的有号CM和，在所有单极点全局函数上的值理想恰有指数h−⌊(N+S_h)/e_{h+1}⌋。[完整证明](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md)。
