@@ -56,8 +56,8 @@ root/global全17400B审；JIMJ真投影及Cor4.11(i)完整证明、AHII §§3–
 - public Actions actual read: ada0621bddb448dbf94585b06c1caa2a72ac4b71，2026-12-10 06:42:59 UTC
 - private_read_commit: bcfa72c3e86a729bc7ea48844f17b583611ffd67
 - private_pull_observed_utc: 2026-12-10 06:46:01 UTC
-- native_public_read_commit: f4b6f9cd8881cc423abcc4b96d61f5c02bff4a00
-- native_public_pull_observed_utc: 2026-12-10 07:20:34 UTC
+- native_public_read_commit: b5090ade2c499078090928c6126c99bf7c880ac6
+- native_public_pull_observed_utc: 2026-12-10 07:30:33 UTC
 - api_public_read_commit: cbd691eb1a981e92672aef47e62b4b2ba92d481f
 - api_public_read_observed_utc: 2026-12-10 06:45:23 UTC (not a literal pull)
 
