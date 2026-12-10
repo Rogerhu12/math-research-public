@@ -1,33 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 735,
+  "batch": 736,
   "jobs": [
     {
-      "name": "H080-return310-same-step-15-supplemental-rule-g3t4096",
-      "script": "H080_return310_hold_step15_and_refine_only_material_quadrature_4f20805d.py",
+      "name": "H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices",
+      "script": "H080_sync657_test_actual_rotated_direction_and_exact_original_form_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_return310_supplementary_3599_g3t4096_4f20805d.json",
+        "{task}/parameters/H080_sync657_registered_652_form_4f20805d.json",
         "--plan-sha256",
-        "08bf4b07850b1a9a097115f0632beede9ed92d0d8913db4ba339f86a093268bf",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H080-return310-same-step-15-supplemental-rule-g5t8192",
-      "script": "H080_return310_hold_step15_and_refine_only_material_quadrature_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H080_return310_supplementary_3599_g5t8192_4f20805d.json",
-        "--plan-sha256",
-        "3564b4a02123ff9466f8c1057019e1b2b983250f69653992270bdfef08180d20",
-        "--cache",
-        "{cache}",
+        "d25ead7b5c1c5131b1f0b2e5ba489a1c42695a0cd1a887e2fa130751f306c79e",
         "--grid-dir",
         "{grid}",
         "--out",

@@ -1,0 +1,72 @@
+{
+  "case": "H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices",
+  "entry": [
+    "scripts/H080_sync657_test_actual_rotated_direction_and_exact_original_form_4f20805d.py",
+    "abc876a8e1d70874973f4ea10479eb8b3cf394c5ca5695d1ab9ba84ec9009c34"
+  ],
+  "reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ],
+  "inputs": [
+    "scripts/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
+    "a370f6223dfcf7879347bc99db80f38238d0f91c3c1a7dd7afccd533173fd98a"
+  ],
+  "solver": [
+    "scripts/rotate_18_at_fixed_radius_in_H080_sync657_original_652_space_4f20805d.py",
+    "de5726d373ec1fbc7896be2040bd3ac6bdb30f334b9137543ca9f5f80f9620f5"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "core": [
+    "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+    "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc"
+  ],
+  "ray": [
+    "scripts/propose_H080_sync657_along_the_original_shifted_direction_4f20805d.py",
+    "787ec060f8883a700bda5a2d211e9911605cacd55343933786771031792428c0"
+  ],
+  "observed": [
+    "results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/output/actual_H080_sync657_saved_basis_positive32_epoch.json",
+    "c3c3807214af113648ef9f665b4a1ca23c28a999fa792cd6b1089bebd51e098b"
+  ],
+  "restore": [
+    "results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+    "1658142bed75f6ad1e7da2209d6b19f3cc9eec92fbc985b3bd2aea742ade7846"
+  ],
+  "archive": {
+    "archive_bytes": 144748191,
+    "archive_id": 16409329839,
+    "archive_name": "q151-extension-48507250296-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_sha256": "8ba3c4196926ae02fa56582922041e2ee75a9d221a8791ae8ba9ed765f8e6b4e",
+    "job_id": 149016253060,
+    "run_id": 48507250296,
+    "source_commit": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+  },
+  "delivery": [
+    "scripts/read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.py",
+    "1ebbcdbe46fd29804d71d0748699ca0482892424d699c69fb31bbb94e1862375"
+  ],
+  "delivery_plan": [
+    "parameters/read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.json",
+    "e9709e7a1707bf72a57c5e326abf902035bdc409cf9a0174f05a775773cdf55c"
+  ],
+  "base_solver": [
+    "scripts/equilibrate_coupled_ball_step_at_the_original_radius_4f20805d.py",
+    "6ff2e96457bb32e32c54d78f479994c1db5a269f5c1b1bcd6456f9254bc7f6dd"
+  ],
+  "chooser": [
+    "scripts/contact_H080_sync657_select_rotated18_for_new_directions_4f20805d.py",
+    "0f80791db157fb1aad086d6d5d7f81e5d2cfb536b28dce8f44f01a45f65b9d94"
+  ],
+  "reread": [
+    "scripts/read_H080_sync657_check_rotated18_and_measured_work_4f20805d.py",
+    "129b3bbdb258cce7871ccc2b8a5d5dfef4e34d01bf59e915121f58eb46c6e763"
+  ],
+  "exact": [
+    "scripts/H080_sync657_exact_directional_form_4f20805d.py",
+    "ef7146e3fb25e22fafb7afa01c1c1c3db033ae3b1525b4a8e9cbe676fec1af20"
+  ]
+}
