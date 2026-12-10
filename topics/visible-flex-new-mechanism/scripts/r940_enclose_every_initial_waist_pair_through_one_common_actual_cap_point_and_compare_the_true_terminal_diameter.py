@@ -439,6 +439,50 @@ def certified_transformed_paths(height,parse_fiber,radial,primitive,R,squared=No
     lengths.point_boxes=points
     return lengths
 
+def transformed_circle_path_probe(parent,stage,record,R):
+    from functools import lru_cache
+    h,top=map(ar,(record['waist_dead_height'],record['transition_top']));layers=[]
+    for row in record['layers']:
+        k=3 if row['changing_horizontal_radius'] else 2
+        c=np.asarray(row['coef'][0]).reshape(2,4,3,k)
+        if np.any(c):layers.append((k,c))
+    def unit(z):
+        return hull(max(arb(0),min(arb(1),z.lower())),max(arb(0),min(arb(1),z.upper())))
+    def smooth(z):return z**3*(10-15*z+6*z*z)
+    @lru_cache(None)
+    def points(p,e,scale):
+        x,y,z=parent(p,e,scale)[stage]
+        hz=z**2
+        if abs(z).upper()<=h:return ([x,y,z],)
+        v=unit((hz-h**2)/(top**2-h**2));gate=hull(smooth(v.lower()),smooth(v.upper()))
+        for k,data in layers:
+            ss=x**2+y**2;rr=ss+hz
+            a,b,tau=arb(0),arb(0),arb(0)
+            for L,c in zip(record['active_radii'],data):
+                L=ar(float(L))
+                if rr.lower()>=L**2 or not np.any(c):continue
+                A=unit(ss/L**2);Z=unit(hz/L**2);factor=gate*unit(1-rr/L**2)**3/L
+                for i in range(4):
+                    for j in range(3):
+                        w=factor*comb(3,i)*A**i*(1-A)**(3-i)*comb(2,j)*Z**j*(1-Z)**(2-j)
+                        a+=w*ar(c[i,j,0]);b+=w*ar(c[i,j,1])
+                        if k==3:tau+=w*L*ar(c[i,j,2])
+            u=1+a*x+b*y;v=a*y-b*x;den=u**2+v**2
+            if not den>0:raise ArithmeticError('retained position box does not separate the true circle denominator')
+            px=x+ss*a;py=y+ss*b
+            x,y=(1+tau)*(px*u+py*v)/den,(1+tau)*(py*u-px*v)/den
+        return ([x,y,z],)
+    def costs(row):
+        seq=[points(tuple(p),int(e),int(row['coordinate_unit']))[0] for p,e in row['integer_world_boxes']]
+        length=arb(0)
+        for p,q in zip(seq,seq[1:]):
+            chord=sum((abs(v-w).upper()**2 for v,w in zip(p,q)),arb(0)).sqrt().upper()
+            if not chord<2*R:return [None]
+            length+=2*R*(chord/(2*R)).asin()
+        return [length.upper()]
+    costs.point_boxes=points
+    return costs
+
 def projected_paths_on_the_retained_positions(graph,point_box,stage,R):
     from itertools import combinations
     from scipy.spatial import cKDTree
@@ -550,7 +594,7 @@ def projected_paths_on_the_retained_positions(graph,point_box,stage,R):
                      maximum_edge_above_two_R=max((float(norm([b-a for a,b in zip(boxes[i],boxes[j])]).upper()) for i,j in far_used),default=None),
                      extra_projection_edge_certificates=extra_cert,actual_fixed_material_paths=saved)
 
-def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=None,table_output=None,panels=4096,quarters=256,ndirs=48):
+def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=None,table_output=None,panels=4096,quarters=256,ndirs=48,circles=None):
     # Values for the signed full-movie initial image and its actual attained height replacement.
     ctx.prec=160
     af=next(root.rglob('true-015-material-waist-angular-brackets.npz'))
@@ -568,18 +612,22 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
     probe=certified_transformed_paths(height,fiber,radial,primitive,R,squared) if fiber is not None and radial is not None else None
     labels=('signed_initial','attained_height_initial')+(('attained_fiber_initial','attained_radial_initial') if probe else ())
     if squared is not None:labels=('attained_squared_radius_initial',)
+    if circles is not None:
+        if probe is None:raise ValueError('horizontal circle paths require the actual radial initial world')
+        probe=transformed_circle_path_probe(probe.point_boxes,3 if squared is not None else 2,circles,R)
+        labels=('attained_horizontal_circle_initial',)
     paths={}
     for stage in graph['stages']:
         for row in stage.get('supporting_paths',[]):
             points=row['material_points'];key=tuple(sorted((Fraction(points[0][1])%1,Fraction(points[-1][1])%1)))
             prev=paths.setdefault(key,[None]*len(labels))
-            if squared is not None:costs=probe(row)
+            if squared is not None or circles is not None:costs=probe(row)
             else:costs=[ar(Fraction(row['integer_cost'],row['cost_unit'])),height_path_upper(row,primitive,R)]+(probe(row) if probe else [])
             for j,l in enumerate(costs):
                 if l is not None and (prev[j] is None or l.upper()<prev[j].upper()):prev[j]=l
     projected={}
     if probe is not None:
-        new,projected=projected_paths_on_the_retained_positions(graph,probe.point_boxes,3 if squared is not None else 2,R)
+        new,projected=projected_paths_on_the_retained_positions(graph,probe.point_boxes,0 if circles is not None else (3 if squared is not None else 2),R)
         slot=len(labels)-1;improved=0
         for key,v in new.items():
             old=paths.setdefault(key,[None]*len(labels))
@@ -591,7 +639,7 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
         while not ar(a)<=x.lower():a-=1
         return a
     def upper(x):return -lower(-x)
-    if squared is None:
+    if squared is None and circles is None:
         Q,term,initial,_,_=terminal_projection_tables(rim,aux,arc,signed['controls'][-1],R,panels,quarters,ndirs,unit)
         if table_output is not None:
             np.savez_compressed(table_output,coordinate_lower=Q,terminal=out(term),initial=out(initial),panels=panels,
