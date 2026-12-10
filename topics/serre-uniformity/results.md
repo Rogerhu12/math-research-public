@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients**（已证明）：[完整证明](results/R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients.md)。对任意原J/K及ℓ≥5|p+1或ℓ=3且9|p+1，原p在镜实域R=(Kμℓ)^+的ν=ωℓχK指定射类商全裂，导子可取全部真实极的任意重数。附ℓ²并除规范未歧Kummer线后，n个K裂极强迫该固定类域次数≥ℓ^n；不需类数/rank假设，一个裂极已有非平凡测试。f=1给原普通类消费者：X³−tX−1的实际全实未歧三次域，在p≡8(mod9)且模p不可约时排任何J以K_t作Cartan域；可先给有限p集再造无限不同K_t同时排。
+
 - **R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole**（已证明）：[完整证明](results/R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole.md)。原非二次本p型ν≥h≥2，任一真实K裂极若最高实圆单位不是p^{h−1}次幂，就无类数/Bernoulli假设迫原射影域F=Q(P E[p])有p处全裂的无限普通p类域塔。先构造p和所有惰极全裂的独立普通类，秩四型≥(p−7)/2、三型≥2(p−2)/3−5，再用原版GS；高层不声称惰极全裂。最高单位根域无条件满p^{h−1}次数，故有限p全裂塔迫全部原裂极在该非平凡固定域全裂。无限塔本身不构成例外矛盾。
 
 - **R2119-two-marked-cm-ring-class-norms-constrain-the-same-original-digit**（已证明）：[完整证明](results/R2119-two-marked-cm-ring-class-norms-constrain-the-same-original-digit.md)。对同一原J=1728+u²、有理u及任意真分母，原p^h层迫每个选定奇判别式一类数CM场的带号范数G_F(u)≡bar(G_F(u))(mod p^{h+1})，每个模p坐标惟一提升且零提升恰为零。Actions实算p=59,71,79,83,103,107的两外场在每个非零SS坐标的次位冲突，故这些p的原平方支必须v_p(J−1728)≥2(h+1)。零坐标与其他p仍未排，未宣称六素数全排。 旧覆盖归属更正：平方sign全族的绝对有效界已由[R2065式(12)](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)登记；p=79,103更已被R1318排除。本条是已覆盖族内的指定素数/局部提升条件，不计新增绝对覆盖。

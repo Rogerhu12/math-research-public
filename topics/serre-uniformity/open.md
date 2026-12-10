@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients**（已证明）：[完整证明](results/R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients.md)。对任意原J/K及ℓ≥5|p+1或ℓ=3且9|p+1，原p在镜实域R=(Kμℓ)^+的ν=ωℓχK指定射类商全裂，导子可取全部真实极的任意重数。附ℓ²并除规范未歧Kummer线后，n个K裂极强迫该固定类域次数≥ℓ^n；不需类数/rank假设，一个裂极已有非平凡测试。f=1给原普通类消费者：X³−tX−1的实际全实未歧三次域，在p≡8(mod9)且模p不可约时排任何J以K_t作Cartan域；可先给有限p集再造无限不同K_t同时排。
+
 **R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole**（已证明）：[完整证明](results/R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole.md)。原非二次本p型ν≥h≥2，任一真实K裂极若最高实圆单位不是p^{h−1}次幂，就无类数/Bernoulli假设迫原射影域F=Q(P E[p])有p处全裂的无限普通p类域塔。先构造p和所有惰极全裂的独立普通类，秩四型≥(p−7)/2、三型≥2(p−2)/3−5，再用原版GS；高层不声称惰极全裂。最高单位根域无条件满p^{h−1}次数，故有限p全裂塔迫全部原裂极在该非平凡固定域全裂。无限塔本身不构成例外矛盾。
 
 **R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles**（已证明）：[完整证明](results/R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles.md)。原下三型ν=h=1，允许任意J及深裂/惰极；若每个浅真极均在原K惰且q≡−1(mod p²)，则原L=Q(E[p])必有非零普通p类。Bernoulli单位支给V_{5p+1}，非单位支给圆分ω³；相应类域在p和所有惰真极全裂。另任一裂真极不在第四圆单位p根域全裂，即无Bernoulli/浅极前件给同一V_{5p+1}消费者。

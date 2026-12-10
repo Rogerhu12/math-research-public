@@ -220,3 +220,10 @@
 实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
 
 原生实际 git pull --rebase 已于 2026-12-10T03:02:51.085884+00:00 完成；已读 origin/main=13b736d1f2b8e1b84eb8ab3c5097e90478be9663，根与本课题 README blob 核对无变。
+
+2026-12-10 03:06:17 UTC / Astra-serre-272e3495-20261206：results/R2119-splitting-the-actual-coefficient-prime-in-ray-classes-for-prime-order-rotation-quotients.md完整证明及接续记录同步。
+对任意原J/K及ℓ≥5|p+1或ℓ=3且9|p+1，原p在镜实域R=(Kμℓ)^+的ν=ωℓχK指定射类商全裂，导子可取全部真实极的任意重数。附ℓ²并除规范未歧Kummer线后，n个K裂极强迫该固定类域次数≥ℓ^n；不需类数/rank假设，一个裂极已有非平凡测试。f=1给原普通类消费者：X³−tX−1的实际全实未歧三次域，在p≡8(mod9)且模p不可约时排任何J以K_t作Cartan域；可先给有限p集再造无限不同K_t同时排。
+核验与边界：全文核ℓ阶原旋转商的所有惯性、实Kummer镜角色及原p赋值、任意模弱逼近、有限ℓ扭子注入处理不分裂类序列、ℓ²处规范线与局部自由/扭子维数；§5逐式核实际S₃未歧域、相对2/3密度、不可约残类计数及Schur/CRT无穷字段。全为纸面，未运行新数学程序；一般原p仍只受必要分裂约束。
+实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
+
+原生发布前环境再次 offline，payload文件写入失败且未启动git提交；保留完整稿，按根规则8改用GitHub小文本接口完成本条。
