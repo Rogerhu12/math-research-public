@@ -39,12 +39,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-seventy-second-supplement-fixed-marked-rankin-cohen-periods-at-all-ordinary-primes.md)：一组固定 old 测试涵盖重根；两周期在充分大 $4\mid s$ 都非零。每个大分裂 $p$ 取 $s=p-1$，参照恰一价，两原主部同无穷迫目标至少五价。R354 公共权使比值的乘法高度无条件超过任意固定多项式。
 
+## R373：全部尺寸的非零周期行列式与多权同时整除
+
+[全证](results/R57-three-hundred-seventy-third-supplement-simultaneous-differences-and-nonzero-minors-of-every-size.md)：固定步长含一个辅助 $q-1$ 后，任意尺寸的真实比值 Hankel 行列式几乎所有平移非零，例外分成有限条指数间隔列。双坏时除权的四次幂后，所有匹配 $p>2m$ 同时至少 $4m+(1+v_p(t))m(m-1)$ 价。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：R372 的同一个非零数在权变动时也有高阶同余，核计多权乘积的整除与身高；惰性侧继续消去大投影中间分母。
+下一步：估计短起点的多权差分和周期比值，分离必然出现的二次整除与两原群的额外部分。
 
-最近读点：e0e95489c083297e397b7347397652763aea2584
+最近读点：08f9712c793936c85708d4eb293cc7f63b0ec05d
