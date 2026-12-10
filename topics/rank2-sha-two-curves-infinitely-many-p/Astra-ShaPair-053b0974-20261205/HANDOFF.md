@@ -55,12 +55,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-seventy-sixth-supplement-one-common-denominator-from-the-gaussian-adjoint-value.md)：固定旧扭点的第 $(2s+1,2s)$ 个伴随系数清掉全部测试的分母（另耗对数 $O(s)$）；所有复嵌入及真实比值的对数高度上界为 $2s\log s+O(s)$。对 R375 逐项求和不足。
 
+## R377：实际分母的密度一与全权平均下界
+
+[全证](results/R57-three-hundred-seventy-seventh-supplement-actual-target-denominators-and-the-angular-mean-square.md)：大分裂 $p$ 双坏时 $s=p-1$ 实际分母至少 $p^{16/3-\epsilon}$ 量级，分裂素数内密度一上至少 $p^6/(\log p)^{15}$ 量级。全部权扣去强制二项式后，对数分母总和下界主项常数由秩二的 $5/4$ 升至 G1 失败的 $9/4$。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：角度 Hecke 估计压低 R375 的复数端，核计同一伴随序列在多个权上的公因子。
+下一步：原始伴随分母与四个中央值同被整除的局部比较，先去 R377 的二项式与非研究位强制项。
 
-最近读点：d67a740c305491a34bbf78dc2268ac8e96002fbd
+最近读点：9e90ace1534fa1de79cb4d77d3f5309f73774830
