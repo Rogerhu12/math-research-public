@@ -1,0 +1,8 @@
+{
+  "source_commit": "f2d458c9cd12b7c809726bd43dd77c1382edca47",
+  "retained_current_manifest": "results/runs/48540879230/extension-1-inspect-historical-intermediate-receipt-usage/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 80431,
+  "tracked_directory_before_bytes": 199511653,
+  "registry_sha256": "027aa899441ec6607f92f22bde78d9cb51fc85f1486e612d1a84d735eedd6b08"
+}
