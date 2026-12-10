@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8c256c08fff9254d59f2ec68c41543f3f3a92daa
+最近读过的提交：310b84de3a615e5bf0f41b7156728ac748fd9be2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1806：The common rational Cartier profile at both types of prime of the fixed squared Hermite series
-
-固定平方 Hermite 级数在两型素数的平凡角有同一有理函数的 Cartier 返回公式，惯性处全角首次 Euler 积分有界。[完整证明](results/R1806-the-common-rational-cartier-profile-at-both-types-of-prime-of-the-fixed-squared-hermite-series.md)。
-
 ### R1807：The exact ordinary common denominator of the first Euler primitive of the integerized squared Hermite sequence
 
 整化平方 Hermite 序列的首次 Euler 积分公分母恰为分裂素数的最小公倍数部分。一条固定有理序列在平凡角的三阶积分检测原通常有限。[完整证明](results/R1807-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md)。
@@ -44,3 +40,7 @@
 ### R1810：The study-prime Frobenius and two trace tests in the marked ray residue field
 
 正下对数密度的研究素数在许多原单侧射线域中有满剩余次数。原迹生成未分歧整环，共轭剩余张成维数大于 5p/8，两个指定 Artin–Schreier 幂迹读出原二、三阶矩。[完整证明](results/R1810-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)。
+
+### R1811：Arbitrary consecutive full Hilbert class sums on one ray with prescribed tame weights
+
+在任意辅助下降前缀后，可沿一条公共路径指定相邻两层的全部 Hilbert 类加权和，进而在所有更深层同时保持该子树的整和非零。[完整证明](results/R1811-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md)。
