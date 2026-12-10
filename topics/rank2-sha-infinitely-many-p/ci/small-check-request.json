@@ -1,9 +1,9 @@
 {
-  "request_id": "2026-12-10-opposite-selmer-robert-unit-at-ordinary-study-primes",
+  "request_id": "2026-12-10-etale-component-of-the-fixed-conductor-90-k2-class-at-31",
   "python_flint_version": "0.9.0",
   "checks": [
     {
-      "script": "topics/rank2-sha-infinitely-many-p/scripts/verify_inverse_character_robert_unit.py",
+      "script": "topics/rank2-sha-infinitely-many-p/scripts/verify_etale_k2_localization.py",
       "engine": "python3",
       "include_stdout": true
     }
