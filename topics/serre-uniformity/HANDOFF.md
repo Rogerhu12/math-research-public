@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1c1582aadfbeb7fe1740d945d221b50e8ba06345。
+最近读过 README 的提交：605645e07602c2cd2e1656ccc46e7346d9fbacba。
 
 ## 近期已证明
+
+- **R2119-simultaneous-period-separation-for-varying-cm-newforms-on-an-arbitrary-integral-cycle**（已证明）：[完整证明](results/R2119-simultaneous-period-separation-for-varying-cm-newforms-on-an-arbitrary-integral-cycle.md)。任意变化虚二次域 k 诱导的二重、平凡中心 CM 新形式，在同一整周链上的全部系数嵌入周期要么全零，要么最大值 ≥exp(−C(log(2N)+√D log²(2D)/h(k)))。常数不依赖链长度、系数域次数及导子。
 
 - **R2119-the-weighted-external-rotation-support-and-the-height-of-the-original-invariant**（已证明）：[完整证明](results/R2119-the-weighted-external-rotation-support-and-the-height-of-the-original-invariant.md)。N 为任意实际非分裂素幂积，三次接触和在各层均为线性的四次接触的赋值对数和分别 ≪2^{ω(N)−1}h(J)/N。另核同一实际角的精确外导子。单层及合成层均给出独立证明。
 
@@ -20,12 +22,10 @@
 
 - **R2119-a-pole-free-odd-witness-for-a-single-actual-normalizer-coefficient**（已证明）：[完整证明](results/R2119-a-pole-free-odd-witness-for-a-single-actual-normalizer-coefficient.md)。不含于 F(i) 的单个实际商域，若 n 是分母素因子数，层深 W 有效 ≤2²²(1+n)²√D。以高斯整数基在非平凡射线类内同时避开全部极点。
 
-- **R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices**（已证明）：[完整证明](results/R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices.md)。任意模 p 方向、任意变动类代表范数 w，离实生成元双范数方程的点数 ≪p^ε(√w H/√p+wH²/p^{4/3}+dwH²/p^{3/2})。特别把固定域中心权的绝对误差从略高于 p 推到 p^{4/3−ε}。
-
 ## 当前缺口和工作文件
 
-H/N 的控制还不能在未知高度时启动小导子非消失。固定类数一域的高度下界仍以 R2065 为强。
+这给变化 CM 因子的同步周期界，还须在实际投影找到共同整周链及非零尖点首项。
 
-在原曲线确定的同一角族上，直接排除满支撑或强制其中心值非零。
+把缺阶投影送入最优商，用共同的纯量挠界及首项估计压全高度。
 
-类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
+类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。连接中断及限流期间改用远端稀疏检出，现已恢复终端推送。
