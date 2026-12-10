@@ -1,0 +1,54 @@
+name: Serre same-variable cubic CM diagnostics
+
+on:
+  push:
+    paths:
+      - '.github/workflows/serre-double-cm-cubic-272e-20261210.yml'
+      - 'topics/serre-uniformity/scripts/double_cm_cubic_conductors_20261210.gp'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-pair:
+    name: p=${{ matrix.p }} a=${{ matrix.a }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        p: [43, 61]
+        a: [2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/double_cm_cubic_conductors_20261210.gp
+          persist-credentials: false
+      - name: Install PARI
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pari-gp pari-seadata
+      - name: Exact same-variable test and output checksum
+        env:
+          SERRE_P: ${{ matrix.p }}
+          SERRE_A: ${{ matrix.a }}
+        run: |
+          set -euo pipefail
+          gp --version
+          sha256sum topics/serre-uniformity/scripts/double_cm_cubic_conductors_20261210.gp
+          gp -q -f topics/serre-uniformity/scripts/double_cm_cubic_conductors_20261210.gp | tee "$RUNNER_TEMP/serre-double-cm-output.txt"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          text = (Path(os.environ["RUNNER_TEMP"]) / "serre-double-cm-output.txt").read_text()
+          lines = text.splitlines()
+          expected = "p=" + os.environ["SERRE_P"] + " a=" + os.environ["SERRE_A"] + " excluded_t_mod_p="
+          if len(lines) != 1 or not lines[0].startswith(expected):
+              raise SystemExit("Expected one completed exact diagnostic output")
+          PY
+          sha256sum "$RUNNER_TEMP/serre-double-cm-output.txt"
