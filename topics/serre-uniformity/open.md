@@ -40,6 +40,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth**（已证明）：[完整证明](results/R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth.md)。真超奇异 Frobenius 可同时命中所有指定原奇 Cartan 层及任意 2^a 的联合射影复共轭类。假设模二 S₃，正判别式无额外前件（亦可 C₃），负判别式要求 √2 不在 L(i,√Δ)；仅此层存在性，不给最小 q 或 p 界。
+
 **R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes**（已证明）：[完整证明](results/R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes.md)。任意 p 无 Vandiver 前件，至少 ≫p/log p 个绝对除法多项式圆单位坐标有一维比较。固定有非堆叠 CM 点的 p 时，即使检遍所有未分歧 q≡1 mod p，此层 CM 标签和取向也允许无穷多 K；不产生非 CM 有理点。
 
 **R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit**（已证明）：[完整证明](results/R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit.md)。固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。

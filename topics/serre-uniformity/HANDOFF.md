@@ -17,3 +17,19 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:44:05.187411+00:00 完成；已读 origin/main=774eb6a66e75d02cdb961ff8c07cf78c728a9466，根与本课题 README blob 核对无变。
+
+## 本次完成：joint_dyadic_supersingular
+
+**R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth**（已证明）：[完整证明](results/R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth.md)。真超奇异 Frobenius 可同时命中所有指定原奇 Cartan 层及任意 2^a 的联合射影复共轭类。假设模二 S₃，正判别式无额外前件（亦可 C₃），负判别式要求 √2 不在 L(i,√Δ)；仅此层存在性，不给最小 q 或 p 界。
+
+正支用整投影；负支由行列式 5 mod8 和换位子产生各层迹一修正，首层只换一次符号，此后保持线性匹配。
+
+本次实际同步：run48538412779/job149123801584 actual git pull --rebase：公2026-12-10T11:44:29Z已读3a8b6053b03f31328b2a734e543de767992d4cfd，私2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:47:43.578312+00:00 完成；已读 origin/main=161009cd66aa9f80d11a1b799e0686283a04558f，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=609316627771ecd4e31051685f8d3b60a163d21c，时间 2026-12-10T11:48:01.553202+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=e99a9ba7ce432397e75385f6bf8b1b261f6300ec，时间 2026-12-10T11:48:28.142581+00:00，两 README 无变。

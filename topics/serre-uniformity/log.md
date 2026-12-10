@@ -155,3 +155,10 @@ p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都
 2026-12-10 11:43:50 UTC / Astra-serre-272e3495-20261206：重启现成实际拉取回执，旧 run 48414366706 第 50 次无任务、CLI dispatch 403；使用题内请求路径触发，不改共享工作流。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:44:05.187411+00:00 完成；已读 origin/main=774eb6a66e75d02cdb961ff8c07cf78c728a9466，根与本课题 README blob 核对无变。
+
+2026-12-10 11:47:25 UTC / Astra-serre-272e3495-20261206：results/R2119-joint-supersingular-reflections-through-arbitrary-dyadic-depth.md完整证明及接续记录同步。
+真超奇异 Frobenius 可同时命中所有指定原奇 Cartan 层及任意 2^a 的联合射影复共轭类。假设模二 S₃，正判别式无额外前件（亦可 C₃），负判别式要求 √2 不在 L(i,√Δ)；仅此层存在性，不给最小 q 或 p 界。
+核验与边界：正支用整投影；负支由行列式 5 mod8 和换位子产生各层迹一修正，首层只换一次符号，此后保持线性匹配。
+实际pull回执：run48538412779/job149123801584 actual git pull --rebase：公2026-12-10T11:44:29Z已读3a8b6053b03f31328b2a734e543de767992d4cfd，私2026-12-10T11:44:36Z已读ac9655fb764cfa47752beeeafead3c053d790d04；根/题/私根README blob核对无变。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:47:43.578312+00:00 完成；已读 origin/main=161009cd66aa9f80d11a1b799e0686283a04558f，根与本课题 README blob 核对无变。
