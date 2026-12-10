@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist**（已证明）：[完整证明](results/R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist.md)。带号 4p 系统的任意二扭四挠域次数 16，全局到全体局部在一、二次上同调中单射。四降类可再提升两层，暂不加局部 Kummer 条件。
+
+无局部条件的提升还需完整控制 Kummer 平面。
+
 **R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix**（已证明）：[完整证明](results/R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix.md)。p≡5 mod8，固定 K、任奇数 m≥3 个真极参数。固定非退化余块可独立变动四次号，失败族的两侧 Sha 二主部精确，成功且原点存在时相邻有限商强制维数 m−1。
 
 通过四次检验仅保证配对退化。全模扭正秩仍是必要条件。
