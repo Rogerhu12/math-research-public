@@ -71,3 +71,5 @@
 - The two depth-13 addresses complete the initial embedding and the positive lower bound for the fixed initial metric of state 11. [Certificate](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)
 
 - All five stored quaternion paths pass their complete 570-time physical sample at the corrected initial diameter, including the full gain against the same six-section metric. [Result](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)
+
+- [一个冻结初度量的局部精确物材联合微分](results/R940-a-single-frozen-initial-metric-has-a-local-exact-coupled-physical-and-positive-material-differential.md)：完整目标δg₀=0，真实物/正材图同一位置两喷联导；边界能材料块严格为零，双物理格逐步实价。源已保存，须绑定实际新父及通过的初球证书后运行。
