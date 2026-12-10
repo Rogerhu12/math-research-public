@@ -137,20 +137,26 @@ def main():
             res=covariance(U[ix])-np.eye(2);rms[i]+=w*(mass[i]@np.sum(res*res,axis=(1,2)))
             oldpeak[i]=max(oldpeak[i],spectrum(T,qref)[0].max())
     rms=np.sqrt(rms)
-    times=np.unique(np.r_[work,ts[::5],(np.arange(47)+.381)/47]);HH=[[] for _ in C];refH=[]
+    times=np.unique(np.r_[work,ts[::5],(np.arange(47)+.381)/47]);HH=[[] for _ in C];period_failure={};refH=[]
     for c in C:
         m=target(ref.at(hpts),patches,hloc,c);t=np.linalg.cholesky(m);Z=np.zeros((len(t),2,3));Z[:,:,:2]=t
         refH.append(Periods(Z.reshape(*shapeh,2,3)).H)
     for t in times:
         st=context_at(g,ts,t,layers);W=physical_jets(K,ts,t,st,hpts,A);design=designs(patches,t,hloc)
-        for i,c in enumerate(C):HH[i].append(Periods(apply(W,design,c)[:,1:3].reshape(*shapeh,2,3)).H)
+        for i,c in enumerate(C):
+            if i in period_failure:continue
+            try:HH[i].append(Periods(apply(W,design,c)[:,1:3].reshape(*shapeh,2,3)).H)
+            except (ArithmeticError,np.linalg.LinAlgError) as exc:
+                if i==0:raise
+                period_failure[i]=[float(t),str(exc)];HH[i]=[]
     hs=[]
-    for H,rh in zip(HH,refH):
+    for i,(H,rh) in enumerate(zip(HH,refH)):
+        if i in period_failure:hs.append(None);continue
         h=np.array(H);hs.append([float(distances(h,rh).max()),*period_record(h,times,ts),float(distances(h[-1:],h[0])[0])])
     print('fixed whole-torus comparisons on actually changed cylindrical images',peaks,rms,hs,flush=True)
     tryids=[i for i in range(1,len(C)) if np.max(abs(C[i]))>1e-10 and peaks[i].max()<=peaks[0].max()+2e-8 and rms[i]<rms[0]-5e-8 and oldpeak[i]<=oldpeak[0]+2e-8
-            and hs[i][0]<hs[0][0] and hs[i][1]<=hs[0][1]+1e-9 and min(map(arb,cert[i]['signed']))>arb(3)/10 and arb(cert[i]['image'])>0]
-    geometry={};chosen=None
+            and hs[i] is not None and hs[i][0]<hs[0][0] and hs[i][1]<=hs[0][1]+1e-9 and min(map(arb,cert[i]['signed']))>arb(3)/10 and arb(cert[i]['image'])>0]
+    geometry={};geometry_failure={};chosen=None
     if tryids:
         geo=unique_rows(np.vstack((geo,points((49,57),.713),sample_disks(patches,34))));L=support_table(patches,geo)
         checktime=np.unique(np.r_[times,ts[::2],ts[190:197],(np.arange(67)+.673)/67])
@@ -158,11 +164,16 @@ def main():
         for t in checktime:
             Y=physical_jets(K,ts,t,context_at(g,ts,t,layers),geo,A);J=designs(patches,t,L)
             for i in geometry:
+                if i in geometry_failure:continue
                 new=apply(Y,J,C[i]);r=float(arb(cert[i]['initial_diameter']).upper())/10
-                geometry[i]=np.maximum(geometry[i],shape(new,g['fun'],r)[0].max(0))
-        ok=[i for i in tryids if geometry[i].max()<1]
+                try:geometry[i]=np.maximum(geometry[i],shape(new,g['fun'],r)[0].max(0))
+                except (ArithmeticError,np.linalg.LinAlgError) as exc:
+                    if i==0:raise
+                    geometry_failure[i]=[float(t),str(exc)]
+        ok=[i for i in tryids if i not in geometry_failure and geometry[i].max()<1]
         if ok:chosen=min(ok,key=lambda i:(peaks[i].max(),rms[i],hs[i][1]))
-    rec=dict(parent=digest(K),predecessor_selected=sel,fixed_reference_sha=ref.sha,geometry_radius_denominator=10,
+    bound=json.loads((p/'bound_complete_physical_parent.json').read_text())
+    rec=dict(parent=digest(K),physical_artifact_binding=bound,period_failures=period_failure,geometry_failures=geometry_failure,predecessor_selected=sel,fixed_reference_sha=ref.sha,geometry_radius_denominator=10,
              patch_tests=checks,harmonic_derivative_error=herr,geometry_derivative_error=gerr,matched_geometry_rows=int(fix.sum()),program=program,times=len(alltime),material_sites=len(q),harmonic_grid=shapeh,
              gains=gains,metric_sides=peaks.tolist(),rms=rms.tolist(),original_target_peak=oldpeak.tolist(),period=hs,
              endpoint_bounds=cert,physical_selection=chosen,curvature_and_directed_secants={str(k):v.tolist() for k,v in geometry.items()})
@@ -171,7 +182,7 @@ def main():
                         parent=digest(K),base_reference=ref.sha,rotation_times=patches[0].curve.t,integer_rotation_quaternions=np.stack([p.curve.q for p in patches]),
                         integer_base_quaternions=np.stack([p.base_ticks for p in patches]),integer_material_axes=np.stack([p.axis_ticks for p in patches]),
                         material_orientation=[p.axis_sign for p in patches],quaternion_denominator=2**40,
-                        held_time=alltime,held_material=q,period_time=times,periods=np.array(HH),target_periods=np.array(refH))
+                        held_time=alltime,held_material=q,period_time=times,periods=np.stack([np.array(h) if h else np.full((len(times),2,2),np.nan) for h in HH]),target_periods=np.array(refH))
     report(o,'full_world_shape_and_tensor_window_for_rotating_integrable_material_cylinders_on_the_registered_torus.json',rec)
     print('independent torus geometry and actual finite step',geometry,chosen,flush=True)
 

@@ -10,7 +10,7 @@ permissions:
 jobs:
   physical:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 220
     env:
       OPENBLAS_NUM_THREADS: 1
       OMP_NUM_THREADS: 1
@@ -62,9 +62,32 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import hashlib,json,os,subprocess,zipfile
+          import hashlib,json,os,subprocess,zipfile,time
           c=json.loads(Path('topics/visible-flex-new-mechanism/computations/r940-integrated-bour-return-and-soft-physical-fields-20261208.json').read_text())
           refs=([c['previous']] if 'previous' in c else [])+c.get('additional_previous',[])
+          pending=c.get('actual_finished_parent')
+          if pending:
+              repo=os.environ['REPOSITORY_NAME']
+              api=lambda route: json.loads(subprocess.check_output(['gh','api',route]))
+              route='repos/'+repo+'/actions/runs/'+str(pending['run_id'])
+              until=time.monotonic()+85*60
+              while True:
+                  record=api(route)
+                  if record['head_sha']!=pending['head_sha'] or record['workflow_id']!=pending['workflow_id']:
+                      raise RuntimeError('different physical parent run')
+                  if record['status']=='completed':
+                      if record['conclusion']!='success':raise RuntimeError('physical parent has no complete successful report')
+                      break
+                  if time.monotonic()>=until:raise TimeoutError('physical parent is still running')
+                  time.sleep(60)
+              found=[a for a in api(route+'/artifacts')['artifacts'] if a['name']==pending['artifact_name'] and not a['expired']]
+              if len(found)!=1:raise RuntimeError('one unexpired physical parent artifact required')
+              a=found[0];checksum=a['digest'].split(':')
+              if len(checksum)!=2 or checksum[0]!='sha256' or len(checksum[1])!=64:raise RuntimeError('missing parent archive digest')
+              refs.append((a['id'],checksum[1]))
+              Path('runset/previous').mkdir(exist_ok=True)
+              Path('runset/previous/bound_complete_physical_parent.json').write_text(json.dumps(dict(run=pending['run_id'],head=record['head_sha'],artifact=a['id'],size=a['size_in_bytes'],sha256=checksum[1])))
+              print('bound completed physical parent',pending['run_id'],record['head_sha'],a['id'],checksum[1],flush=True)
           for ix,(i,digest) in enumerate(refs):
               api='https://api.github.com/repos/'+os.environ['REPOSITORY_NAME']+'/actions/artifacts/'+str(i)+'/zip'
               archive=Path('saved.zip' if ix==0 else f'saved-{ix}.zip')
