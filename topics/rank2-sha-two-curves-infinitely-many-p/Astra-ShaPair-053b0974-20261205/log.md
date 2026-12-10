@@ -376,3 +376,6 @@ Choose two common powers and eliminate residual anomalies, with just a bounded e
 
 ### R352 — 全部大分裂 p 的整余项消去，无例外
 Remove all study-prime exceptions from R351 using a uniform moving-exponent average, two divisor moments and the smaller norm field. The same moving q≤(1+o(1))log p suffices. With constant slack in the level the finite character fields have degree Oε((log p)^{3/4+ε}).
+
+### R353 — 所有大惰性 p 的乘子一与逐层映射
+One fixed multiplier realizes every original layer at every sufficiently large inert prime. Prove explicit maps between the finite companions, identify the decreasing subspaces and recover the whole paired elementary-divisor list at all middle slots.

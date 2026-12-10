@@ -85,3 +85,6 @@ The induced direct summands are integral. Nonzero ground projection on either or
 
 ### R352: 全部大分裂 p 的整余项消去，无例外
 The original summands are isolated integrally at all large split primes. Their ground classes may still vanish together. [R352](results/R57-three-hundred-fifty-second-supplement-every-large-ordinary-prime-with-integral-removal-and-small-coefficient-fields.md).
+
+### R353: 所有大惰性 p 的乘子一与逐层映射
+The intersection of the descending residual images may still contain directions beyond the two rational ones. Individual rank-zero finiteness does not bound this intersection. [R353](results/R57-three-hundred-fifty-third-supplement-multiplier-one-central-companions-and-the-transition-maps-on-their-finite-selmer-groups.md).

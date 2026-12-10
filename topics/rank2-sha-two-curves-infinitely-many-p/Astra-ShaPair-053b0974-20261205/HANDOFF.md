@@ -10,6 +10,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-second-supplement-every-large-ordinary-prime-with-integral-removal-and-small-coefficient-fields.md)：两个素因子降角色阶。变指数平均、Bombieri–Vinogradov 两矩与小域范数消去 R351 全部 study 例外，原有理 2 挠排尽 Pell 情形。每个大 split p 同一 q≤(1+o(1))log p 两整三重张量恰留原通常群；放宽常数可取系数域次数 Oε((log p)^{3/4+ε})。
 
+## R353：所有大惰性 p 的乘子一与逐层映射
+
+[全证](results/R57-three-hundred-fifty-third-supplement-multiplier-one-central-companions-and-the-transition-maps-on-their-finite-selmer-groups.md)：R349 负列取 j=1，无 study 例外；t=(p+1)p^(m−1) 真秩零有限群的 p^m 扭部与原 Sel_{p^m} 同并有自然过渡映射。下降余维给各阶有限 Ш 因子重数；真中权全部局部线的有限初等因子由严格群奇或偶序号成对读。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
