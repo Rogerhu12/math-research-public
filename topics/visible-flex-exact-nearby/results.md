@@ -235,3 +235,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 一个空间与特征同时锁相的真实双根体](results/R634-the-prescribed-characteristic-rotation-on-a-spatially-closed-true-body.md)，只改6.23以北的末段度量，保原闭角中线；真特征精确达α，得解析双标签。
 
 - **已证明** [R634 空间与特征同锁真体的整像与双边界管](results/R634-complete-geometric-bounds-on-the-simultaneously-locked-body.md)，同一改变北段后实际双锁体保持径向单叶，含边界reach≥.127，D<4.212，整像刚转位移>.2107588。
+
+- **已证明** [R634 实际双根真环带上独立指定多块空间运动](results/R634-independent-rigid-motions-on-open-patches-of-the-true-two-turn-annulus.md)，同一固定度量真环带已得开握、握径>.883、D<4.212、全时含边界reach≥.127、整像d_H≥|t|及含反射配准后≥c|t|。

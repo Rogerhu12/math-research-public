@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[R634 实际双根真环带上独立指定多块空间运动](results/R634-independent-rigid-motions-on-open-patches-of-the-true-two-turn-annulus.md)定量开握和全时reach都属同一真环带小运动，仍缺闭面与该族.05D。
+
 [双锁与几何同体](results/R634-complete-geometric-bounds-on-the-simultaneously-locked-body.md)实际固定度量下还缺两张帽与全时开握族。
 
 [空间与特征同锁](results/R634-the-prescribed-characteristic-rotation-on-a-spatially-closed-true-body.md)只改极短北段，须在该度量接两真翼并做同一开握族。
@@ -58,13 +60,7 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 [R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)两种接收须分用，曲率方案仍余两整奇函数和三实量。小发射的非零闭解未证。
 
-[整负带真解](notes/2026-12-10-e68bc6c3-R634-one-physical-zero-gauss-graph-between-the-two-actual-turns.md)已过两真转折，原中线输入下尚须真帽全匹配和锁相。
-
-[原中线全北物理解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)跨真实北转折；现须两真帽及锁相。
-
-[同锁两真转折均精确](notes/2026-12-10-e68bc6c3-R634-both-zero-gauss-collars-at-the-original-metric-and-phase.md)仅在两条开领使Gauss恒零；全局同度量试场保原两帽和相位，余体仍须解。
-
-[光学余系各次缩减、原始假设与全物理波](https://github.com/Rogerhu12/math-research-public/blob/c213cdfc7ec233134525b9b0ba426f655785ad8e/topics/visible-flex-exact-nearby/open.md)逐项保留。
+[此前原场各项及全余系与假设](https://github.com/Rogerhu12/math-research-public/blob/5b611848987bb060b50185a41593a7fa41179ce5/topics/visible-flex-exact-nearby/open.md)逐项保留。
 
 1. **当前30157维Schur的有效逆或同一强域有效的替代求解。** [真稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)将61970减至61388；[两真物理坐标含全P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)再合法消两维，当时余61383迹及原三控制。其后[完整窄袖八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，保留原双向非坐标物理消元，当时余61262。[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，当时余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。其后[R634九组再去两物理向](results/R634-two-physical-coordinates-in-the-nine-set-exterior.md)：共同带损hS<.168、hN<.100，保全部中间史。40000起四臂封闭，det<−4.59594，二向逆<2.861；**当时余53552=53551迹+三控−两物理方向**。全中间角、两真帽、原双gauge/phase与全部体源耦合仍保；已成外部逆和2×2块都不证明该剩余矩阵可逆。继续全部实际有向作用与完整预条件缺陷，不用模板样本或小minor替全矩阵。
 2. **同原指定源的四观测与低场强恢复。** 原355全连续B4逆≤1e8已成；全98节点的余维四1e−6真下界也已成，旧局部48面失败不与它混淆。四真实伴随的逐元回代及原完整后验已执行，原价和132组有向价均未改善旧whole界；连续零双gauge截面已证，全4119元混合反馈已成但五盒20分量仍未缩，其后原四观测及两真实波同源六次向上回代已将低held压到3.188815e−10以下，保完整五控及共同hull。两闭C²高场在五边框后的逆与原指定源也已成，两完整真极盘八强槽已过.001；[同源环带全4119元八槽](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)均已过.001，实峰.00099762404955，物理窄角带.000021也已过；真极盘接收及指定场全法向失配已估；全高模式与非线性接缝仍需闭合。每一实际响应界仍只针对其指定源。
