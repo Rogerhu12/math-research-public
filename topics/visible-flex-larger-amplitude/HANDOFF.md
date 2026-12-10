@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 reada986bd288e3adcb3ca7c60d4bb249f89431bbaba at11:35:39,native48536805092. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 read5e1d71035840f224336dfad40edc0ea74b3cd712 at11:38:46,native48537303234. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
-[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/89237ba77fdeaaa11d2fe1cc6d89e0b3cb68c8c0/topics/visible-flex-larger-amplitude/HANDOFF.md) retains all exact preceding reads, obligations and earlier index links.
+[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/250cc7e55c7554d7c8397ae5650f1407ede2d8a3/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, retry, complete return and remaining responsibility.
 
 Earlier R1537–R1576 S4, coaxial, core, endpoint and compactness results and all actual budgets retain their complete scopes in the preceding immutable HANDOFF. The active metric and geometric completion remain open.
 
@@ -12,20 +12,20 @@ ROOT CLI 2026-12-10 sparse 801eabb4b8a7ba0ef8b1951c0a339473b5763eab then pull at
 
 ## Flexible disk and closed reference follow-up
 
-[R1577](results/R1577-a-complete-finite-Hermite-disk-with-a-regular-flexible-pole.md) gives two exact finite, fixed-g isometry parameters on a compact Hermite disk through X=.75, with a genuine flexible pole and quantitative tube allocation. The rim is free. [Twelve original transitions and 192 finite audits](notes/2026-12-10-r1577-no-jump-polar-core-words.md) retain their own whole-disk sources and fit limits.
+R1577 supplies the true flexible Hermite pole and a finite fixed-g disk. The cap edge and whole macroscopic branch remain open. Original physical and formal budgets are preserved in the preceding H.
 
 [R1578](results/R1578-changing-the-closed-mirror-meridian-without-losing-the-first-angular-bend.md) proves a full m=2 first bend on the 41/73 closed mirror spheres, initial reach .794/.939. Finite positive high-amplitude g remains unknown; both original large scalar fits failed.
 
 R1579 controlled two signed collars; original whole-cap Cartesian receipts remain in the preceding HANDOFF.
 
-[R1580](results/R1580-spectral-spacing-and-the-fourth-mode-gap.md) proves the spacing tests and a uniform fourth-mode gap for the original rotational realizations, 2.24<=a<=2.26, any H. [Four actual budgets](notes/2026-12-10-polar-angle-coordinates.md). All 30 sampled maxima at equator. Best sampled gap/D with CD<10 is .13746, .1880 already has CD>40. Changed 2/4 mothers miss finite held tests. Next move both radii and high-mode localization, not just H. Static phase alone gives no true image change.
+R1580 proves a fourth-mode gap for the specified family. All actual stationary fits and physical profile distinctions remain in the preceding H.
 
 
-The preceding immutable HANDOFF retains all earlier UTC/read heads, original administrative retries and predecessor receipts.
+Every UTC rule-read and older administrative chain is preserved in the immutable predecessor.
 
 [R1581](results/R1581-two-Hermite-modes-at-a-mirror-waist-and-a-fifth-order-closed-phase-movie.md) gives genuine closed mirrored Hermite reference spheres with two global Jacobi modes and second-order fixed-g extensions. For each small amplitude one time-independent radial metric supports an actual C² embedded relative-phase movie with full Gram error O(amplitude^6) and true image and material changes at least a positive constant times amplitude. The fixed-amplitude defect, full target ratio and target tube remain open. [Native geometry and Cartesian boundary record](notes/2026-12-10-r1581-physical-mirror-waist-and-cubic-boundary-budgets.md) includes 30 complete turn geometries, 8 forward cubic trials, 24 multiple-shooting grids and 81 independent pulse inputs. The last physics read is 10:07:33.975227477Z@40bc1cd9fc9799a36939537555c21c403043cb22, all three files unchanged. Separate R1576 polar-buffer/interval trials retain their own trigger and word. No complete fixed-parameter solution yet.
 
-[Prior H](https://github.com/Rogerhu12/math-research-public/blob/b97db597a9960c5731eb11e00dc2a8c76996f11c/topics/visible-flex-larger-amplitude/HANDOFF.md). [Fejer inputs](notes/2026-12-10-archived-fejer-plans.md): restore all exact paths before using legacy widths/consumers.
+
 
 [R1582](results/R1582-a-physical-Gram-bound-from-uniformization-on-the-complete-mirror-sphere.md) turns a certified unnormalized whole-sphere scalar residual into a bound on all three actual Gram entries via spherical uniformization. For the two R1578 metrics and the stated smallness assumptions, 1e-10 and 1e-15 give respectively 1ppm and 1e-11. [Seven original jobs, complete source and read ledger](notes/2026-12-10-r1582-mirror-and-short-cylinder-budgets.md): direct Cartesian at .4 exceeds 15.25/10.02, both .65 supports fail, and the new three short-cap controls miss geometry. Conditional uniformization held estimates at .01 are below 1ppm but lack whole-domain certification and macro stroke. New matched-cosh/ellipsoid cubic budget 48529081893 and its rational tail source are tracked for separate R1586. The frozen .006/.018/.040 original jobs all ended; register their source and output hashes there.
 
@@ -43,3 +43,7 @@ Four native reads, all three unchanged: 48530559112 10:58:36Z/10:58:37Z@248b5656
 R1584 publisher 48534227213/149109218637 read 11:20:03.8354524Z@2ed561aac47fea49936758ae23bf30ae3c19666a; all three unchanged; push 1f114112a77adc0e7853e30aa8a1002644b524c7.
 
 Native run48536805092 README reads: 2026-12-10T11:35:30Z@6687a2571c9a38bfbb16c2b9ad201c94940c7b94; 2026-12-10T11:35:39Z@a986bd288e3adcb3ca7c60d4bb249f89431bbaba
+
+ROOT additional native rule-read 2026-12-10T11:35:37.0695642Z@6687a2571c9a38bfbb16c2b9ad201c94940c7b94, three rules unchanged. [R1586](results/R1586-a-closed-fourth-order-isometric-jet-and-a-macroscopic-cylindrical-bend.md) fixes one positive-width closed sphere (eta .006, unique J and unique axial scale) with D0<2.883, initial reach>1/3.28 and a complete fourth Cartesian isometric jet. A genuine finite isometry on its cylinder and two shoulders gives material >.614 and a hard .30 normal tube. Whole cap isometry at finite amplitude is unknown. [Eight original runs and literal sources](notes/2026-12-10-r1586-short-caps-and-polar-compatibility.md) include both strict cubic endpoint signs, the failed fifth returns and all 33 altered polar-pocket first-line tests. Separate full pocket fifth budget 48534288232 completed (near-sixth results fail mesh stability), and regular-line physical-offset budget 81682224 is registered independently.
+
+Native run48537303234 README reads: 2026-12-10T11:38:35Z@c851260f5b963eaadcb60528d6f52e8b24e8f58c; 2026-12-10T11:38:43Z@30bd252d82a4aeea887e3660c51c4cdc17caaf4c; 2026-12-10T11:38:46Z@5e1d71035840f224336dfad40edc0ea74b3cd712
