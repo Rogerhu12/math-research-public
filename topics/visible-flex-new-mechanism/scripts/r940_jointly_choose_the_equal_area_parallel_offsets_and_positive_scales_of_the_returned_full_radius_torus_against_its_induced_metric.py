@@ -89,7 +89,7 @@ def optimize(A,clock):
         choices.append(np.array(prices));stats.append(ints);fund.append([alpha,beta,area,h[0],h[1],*h1,du,ub,lb,*sl.side])
     # Pick two physically different equal-area profiles. The second charges the period responses
     # at full weight as well as the entire fixed material spectrum.
-    raw=np.transpose(fund)[2];D=[];hcap=max(np.max(abs(x[3:5])) for x in fund)
+    raw=np.transpose(fund)[2];D=[];hcap=float(np.max(np.abs(np.asarray(fund)[:,3:5])))
     for penalty in (0.,1.5):
         seq=[]
         for t,z in zip(clock,choices):
@@ -210,7 +210,7 @@ def main(factory=Current):
     qh=unique_rows(np.vstack((A.qh,A.hot[:,1:],points((53,61),.617),where.reshape(-1,3)[:,1:])))
     held,hw=assess(A,clock,bank,tt,qh,ids,'metric')
     qg=unique_rows(np.vstack((points((41,47),.543),A.g['BG'].x[::4],A.hot[:,1:],hw.reshape(-1,3)[:,1:])))
-    feasible=[i for i in ids if not i or (held[i,2]<1 and (A.phase_one or (held[i,:2].max()<held[0,:2].max() and inv[i,1]<inv[0,1])))]
+    feasible=[i for i in ids if not i or (held[i,2]<1 and (A.phase_one or (held[i,:2].max()<held[0,:2].max())))]
     geom,_=assess(A,clock,bank,tt,qg,feasible,'feet')
     sig=[];image=[]
     for row in bank:
