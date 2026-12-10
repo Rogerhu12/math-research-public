@@ -1,0 +1,8 @@
+{
+  "source_commit": "3c7de2ee67c7865b99171805cbf3a30d9720ced0",
+  "retained_current_manifest": "results/runs/48606761925/extension-1-H080-sync657-compare-the-three-signed-models-from-the-original-direction-pages/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1754,
+  "tracked_directory_before_bytes": 198994007,
+  "registry_sha256": "c0fa514049cf15fc4871b32359e24d4cec853d8adf02a4fecf273c899f36080f"
+}
