@@ -17,12 +17,16 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 
 - [原355完整B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)逆≤1e8；两帽/mean/16ηκ/双gauge/全连续P5⊥均保，原惯性计8773827。原Gauss有效unheld<7.104796e−10、held<7.158933e−10，不代全有限逆。
 - [全98节点余维四下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)在原q1/q3及两全节点观测共同核上两向≥1e−6，97段/四面/真端部皆闭；不是全空间1e−6逆。
-- [四真实伴随及完整原源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)的7恢复+10后验job已成，原512测元+3607补元/五Bernstein/真R−B*Y全保。y<7.088885e−10只给候选unheld4.310605e−9，未改善旧有效界；同四Y有号J0/132价任务48450156160也未优于原界；真帽费<9e−21，主要费用为保留场普通模型作用，最重3159或1225/1224。未将半径大误报为实际响应大。 新原双gauge同时为零的连续截面S已证：四柱H1<.151613/.253335/7.318520/5.384046；完整B4的两物理坐标保持在左侧，故w的标量源确为r−ASν。全4119元/五泡混合反馈run48459208460已成，五盒共20分量均未缩；两个q普通dual<4.108296e−6/4.378505e−6，旧whole界保留，续共两有号误差的联合后验。
+- [四真实伴随及完整原源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)的7恢复+10后验job已成，原512测元+3607补元/五Bernstein/真R−B*Y全保。y<7.088885e−10只给候选unheld4.310605e−9，未改善旧有效界；同四Y有号J0/132价任务48450156160也未优于原界；真帽费<9e−21，主要费用为保留场普通模型作用，最重3159或1225/1224。未将半径大误报为实际响应大。 新原双gauge同时为零的连续截面S已证：四柱H1<.151613/.253335/7.318520/5.384046；完整B4的两物理坐标保持在左侧，故w的标量源确为r−ASν。全4119元/五泡混合反馈run48459208460已成，五盒共20分量均未缩；两个q普通dual<4.108296e−6/4.378505e−6，旧whole界保留；共两signed误差run48461396699五组各576角点，y<7.087361780e−10只给4.309679219e−9，仍差于旧，续真实两signed源方程。
 - [两闭C²方向及全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667。原355+两向的selected全Hilbert逆<1.219307e11；原4119元/25整weak/六真行/phase全付，低ζ仍H¹ form-domain。
 - [同原源轮廓与逐元强门](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)全64方向/128顶点已成：‖yFR‖<3.070240e−11、|δξ|<1.879753e−8、总|ξ|<1.887840e−7。新增高场八槽宽.00114<.000791964410；全低变化/两真帽和uniform球另闭。实际run48448201413低场flux已成：完整selected held产品<1.000970e−8，Δlow H1<9.368116e−9；逐4119元粗strong界0过。原+新增高单独逐元全过max.000999147325，继续真实低截面/局部恢复。
 
-- [两完整真极盘的八强槽](notes/2026-12-10-e68bc6c3-R633-observations-on-both-complete-physical-polar-disks.md)同原源/原R628/全部参数下，南<.000172522375、北<.000884307439，均过.001；北用实际曲率再<.000560988651。24真collar元/12低观测/258高测试和两原独立权的trace付账完整。全环带、完整conormal与uniform球仍另闭；不把两盘通过等同整强场通过。
+- [两完整真极盘的八强槽](notes/2026-12-10-e68bc6c3-R633-observations-on-both-complete-physical-polar-disks.md)同原源/原R628/全部参数下，南<.000172522375、北<.000884307439，均过.001；北用实际曲率再<.000560988651。24真collar元/12低观测/258高测试和两原独立权的trace付账完整。CI48461396290逐字重现主JSON36b41046…；全环带、完整conormal与uniform球仍另闭；不把两盘通过等同整强场通过。
 
 ## 同一零与全时族
 
 完整raw零、aux消除及uniform强球仍未成。R628原全八槽<.000999135335及R494/R576的真握、未配准位移、含反射分离和reach条件保原范围；必须在同一完整正则零及其固定g全时族上兑现全部[GAPS](GAPS.md)验收。
+
+## 完整中央的同一有号比较
+
+- [两真实材料脚与共同Q密度](notes/2026-12-10-e68bc6c3-R634-two-material-ray-integrals.md)：双物理clock排除旧两端伪中央盒；整中央plane行/列<1004.289，同两脚unitary中点误<419.277。共同QdX中保真足与χ的最佳单臂误<65.732973。新连续R497标量比较保原径度量/全部纯third与外部单列，14原依赖已pin，完整18545行支持消费者待实际结果，未认余61386可逆。

@@ -1,5 +1,5 @@
-2026-12-10 03:02 UTC Astra-exact-e68bc6c3-20261206：两完整真极盘八槽南<.000172522375/北<.000884307439，均过.001。
-24真collar元/258高测试/12低观测、分别W4/W9及原R628整8项和north参数全付；25原ZIP消费者核已发布。
-原mixed未缩保旧界；新增共两signed误差的6维有理多面体消费者只读三原小ZIP，数值待实算。
-题外仅两WF：.github/workflows/exact-nearby-e68-r633-{polar-collar-observations,common-distributed-wave-errors}.yml。
-旧R133 false-gate长报固定2a28a176/blobda96dd4全保；原科学JSON/源码未动。全环带/完整conormal、61386逆及uniform/raw零仍开放。
+2026-12-10 03:10 UTC Astra-exact-e68bc6c3-20261206：原16物料18545闭行的真双脚plane行列<1004.289，共同Q单臂误<65.732973。
+新连续R497/同R607径度量λ比较消费者与14原依赖pin已发布；全真实脚/χ/V*、纯third/mean/三控和外部保，未认61386逆。
+两盘CI48461396290主JSON逐字同36b41046；共t CI48461396699五组各576角点给4.309679219e−9仍差于旧whole，结果与全SHA保。
+题外仅.github/workflows/exact-nearby-e68-r634-material-ray-integrals.yml；新同域比较，不重原PDE。
+host恢复后回原生Git；CI/本机实际partial pull逐次核两规。全环带/完整conormal、uniform强球/raw零/同族验收仍开放。
