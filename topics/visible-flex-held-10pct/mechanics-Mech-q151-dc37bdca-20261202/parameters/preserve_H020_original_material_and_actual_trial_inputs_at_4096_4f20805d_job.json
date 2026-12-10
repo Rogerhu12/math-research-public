@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H020-original-4096-material-and-saved-trial-archives",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H020_original_material_and_actual_trial_inputs_at_4096_4f20805d.json",
+    "--plan-sha256",
+    "f66484a8d218f5bb1176c4135b3d184abf567b0ffbfb8c5f8b44d680bed0e9ed",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

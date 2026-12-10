@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。639已主线 `450a6826d0542c1daef13d4d05e44e6eab693bad`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。640已主线 `971f3de8a0c25028b9d0d39f27db5ba61d9958a7`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 [624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6按原151块续；返310°按原试点续。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
@@ -33,9 +33,9 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 续算边界
 
-**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，读回后只接原14步、1540块。640保全后继1931三档；原K36 A/W/H0未恢复。[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
+**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，读回后只接原14步、1540块。640/641保全1931输入；K36原矩阵未恢复。[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
 
-**H6。** 613 run48486598256/job148946979271全成功；ACTUAL35187 B/05df23c1…、RESTORE1440 B/844398d5…、材料1237 B/657a8b94…、timing8560 B/a5070096…全核。真实物理ZIP16371828235/465270666 B/7b10130a…，parent91a3ca…/direction1b8661…同，work69546 B/fc97697e…；10→23/4436、0新接受。当前物理TOTAL702724df…与609同，r=.0772180099723、原尺度unsupported，不能说驻定。
+**H6。** 613见[实场接续](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 615 run48492795085/job148967635380阶段成功，原23→151块，0新接受，ZIP16382495691/465279189 B/5ed53b45…，整档由624核。实际配对1827.11s，准备1329.51s。[原签](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 
 574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。630六姿态行新上估.0000466368，631实核0.6原M20的A/H0，637极片矩六行5.96638e−6，637实读2961列低阶上估2.27102e−5；旧W与1152高阶列仍未恢复。[原始数值和来源](notes/batch639_H060_original_low_projection_and_H020_restore_4f20805d.json)[原始数值和来源](notes/batch637_H060_low_original_matrix_and_discrete_moment_check_4f20805d.json)；[原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)登记两实档诊断。[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。628物理不改，后读回使用562ad49c…与292850d2…模板。

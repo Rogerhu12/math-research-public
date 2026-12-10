@@ -1,0 +1,59 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "archive_id": 15976309106,
+      "archive_name": "q151-extension-47600992866-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays",
+      "archive_bytes": 146358,
+      "archive_sha256": "e196d0263fa15e3db740f3f7dd0936d58a0affb04c98658fd5558ebccfcc3854",
+      "run_id": 47600992866,
+      "source_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+      "job_id": 145931187411,
+      "observed_expires_at": "2026-12-11T07:49:07Z",
+      "producer_receipt": [
+        "results/runs/47600992866/extension-1-contact-H020-soft-free-295-1931-finish-independent4096-from-terminal-arrays/run.json",
+        "56ef6387d48cb65df900be288d08139e00c9725308b50b08b51f5f577965f458"
+      ]
+    },
+    {
+      "archive_id": 15989447311,
+      "archive_name": "q151-extension-47629205235-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction",
+      "archive_bytes": 47914,
+      "archive_sha256": "f76a0e59e81b31d07d1166067ff83bd8154180f91cb554cae5ff48a6e9b70c2c",
+      "run_id": 47629205235,
+      "source_commit": "750e74b4e5dbf36703d163022539a9afca8475a7",
+      "job_id": 146017615480,
+      "observed_expires_at": "2026-12-11T13:19:39Z",
+      "producer_receipt": [
+        "results/runs/47629205235/extension-1-contact-H020-soft-free295-replay-four-signed-windows-for-4096-correction/run.json",
+        "29c9e9ab9a85621e89965046724bab749dca64cce228cd11cbf9448f8d359e14"
+      ]
+    },
+    {
+      "archive_id": 16002903015,
+      "archive_name": "q151-extension-47658027162-1-contact-H020-soft-free295-resume-signed-4096-trials-and-small-material-sums",
+      "archive_bytes": 146063,
+      "archive_sha256": "16934799de6aed080fca77fc90e32d3681078318f884952d9b787875364f319a",
+      "run_id": 47658027162,
+      "job_id": 146108934859,
+      "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91",
+      "observed_expires_at": "2026-12-11T18:33:12Z",
+      "registered_trial_request": [
+        "parameters/contact_H020_soft_free295_from_actual_4096_trial_tile_cursor_4f20805d.json",
+        "d96bde061613ff09977ec8a60c5613d865624fc4bf4b999d273c28da7ebc39ba"
+      ]
+    }
+  ]
+}

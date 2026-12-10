@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 640,
+  "batch": 641,
   "jobs": [
     {
-      "name": "preserve-H020-soft-free295-original-1931-512-1024-2048",
+      "name": "preserve-H020-original-4096-material-and-saved-trial-archives",
       "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/preserve_H020_295_original_1931_archives_512_1024_2048_4f20805d.json",
+        "{task}/parameters/preserve_H020_original_material_and_actual_trial_inputs_at_4096_4f20805d.json",
         "--plan-sha256",
-        "c2d139ed88f430092ebd6b3461ffbabbd6054e718258a76fbe35c892a8e5cb24",
+        "f66484a8d218f5bb1176c4135b3d184abf567b0ffbfb8c5f8b44d680bed0e9ed",
         "--out",
         "{out}",
         "--grid-dir",

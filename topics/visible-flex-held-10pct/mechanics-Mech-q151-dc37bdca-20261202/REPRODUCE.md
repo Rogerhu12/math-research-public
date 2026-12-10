@@ -397,3 +397,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 640 — H020原1931空间的三份真实档案保全
 
 [原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)。按本批三个原档、原脚本3d259dea…及官方散列保留Actions输入。Git只收小回执；每份恢复时先核ZIP全长及SHA256，再核整件。
+
+## Batch 641 — H020原位添加的四个膜峰窗口及4096实档
+
+[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)。按原计划、来源与全档签保留15976309106、15989447311及16002903015；历史停止、已测梯度和试点分别保留。谱计算曾超时的源不可标为解算成功。
