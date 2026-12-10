@@ -267,4 +267,233 @@ def main(root,aux,output):
     rec['unique_position_boxes']=len(body.cache);save()
     print('FINAL CONTINUOUS MATERIAL-CLOCK DIAMETER TEST',json.dumps({k:v for k,v in rec['stages'][-1].items() if k!='supporting_paths'}),flush=True)
 
+
+
+def normalized_initial_arc(v,arc):
+    v=Fraction(v)%1;q=int(4*v);u=4*v-q
+    if q%2:u=1-u
+    j=u*int(arc['n'])
+    if j.denominator!=1:raise ValueError('a material path endpoint is not a saved initial arclength node')
+    z=hull(ar(arc['S0lo'][int(j)]),ar(arc['S0hi'][int(j)]))/hull(*map(ar,arc['P']))
+    return ar(Fraction(q+1,4))-z if q%2 else ar(Fraction(q,4))+z
+
+def exact_height_primitive(knots,c,degree):
+    from bisect import bisect_right
+    edges=list(map(exact,knots));values=list(map(exact,c))
+    if min(values)<=-1:raise ArithmeticError('nonpositive initial world height slope')
+    t=[edges[0]]*degree+edges+[edges[-1]]*degree
+    if len(t)-degree-1!=len(values):raise ValueError('height control count')
+    a=[Fraction()]
+    for i,v in enumerate(values):a.append(a[-1]+v*(t[i+degree+1]-t[i])/(degree+1))
+    tt=[t[0]]+t+[t[-1]];k=degree+1
+    def positive(x):
+        if x<=edges[0]:return x
+        if x>=edges[-1]:return x+a[-1]
+        i=bisect_right(tt,x)-1
+        b=a[i-k:i+1]
+        for j in range(1,k+1):
+            for l in range(k,j-1,-1):
+                u=(x-tt[i-k+l])/(tt[i+l-j+1]-tt[i-k+l])
+                b[l]=(1-u)*b[l-1]+u*b[l]
+        return x+b[k]
+    return lambda z:positive(z) if z>=0 else -positive(-z)
+
+def height_path_upper(path,primitive,R):
+    # Cauchy--Schwarz integrates the true squared height slope exactly between uncertain heights.
+    scale=path['coordinate_unit']
+    old=path['integer_world_boxes']
+    length=arb(0)
+    for (p,e),(q,f) in zip(old,old[1:]):
+        xy=sum(Fraction((abs(p[j]-q[j])+e+f)**2,scale*scale) for j in (0,1))
+        a=Fraction(min(p[2]-e,q[2]-f),scale);b=Fraction(max(p[2]+e,q[2]+f),scale)
+        dz2=(b-a)*(primitive(b)-primitive(a))
+        if dz2<0:raise ArithmeticError('nonmonotone integrated squared slope')
+        chord=ar(xy+dz2).sqrt()
+        if not chord<2*R:return None
+        length+=2*R*(chord/(2*R)).asin()
+    return length.upper()
+
+def terminal_projection_tables(rim,aux,arc,c,R,panels,quarters,ndirs,unit):
+    from r940_enclose_the_two_true_curvature_radius_endpoints_of_a_material_turning_profile_on_the_changed_closed_equal_speed_waist import terminal_box,two_versions
+    P=hull(*map(ar,arc['P']));scale=two_versions(rim.p.scale[0],2*arb.pi()/P)
+    rho,_=terminal_box(rim,aux,P,scale);h=arb.pi()/(2*panels);d=len(c)-1
+    ss=[arb(0)];xs=[];ys=[arb(0)];normals=[]
+    for j in range(panels):
+        th=h*hull(ar(j),ar(j+1));x=th.sin()**2
+        theta=th+(2*th).sin()*sum((ar(v)*comb(d,k)*x**k*(1-x)**(d-k) for k,v in enumerate(c)),arb(0))
+        nx,ny=theta.cos(),theta.sin();delta=h*rho(th)
+        if not delta>0:raise ArithmeticError('uncertain terminal arclength increment')
+        normals.append((nx,ny));xs.append(delta*ny)
+        ss.append(ss[-1]+delta);ys.append(ys[-1]+delta*nx)
+    total=ss[-1]
+    xx=[arb(0)]*(panels+1)
+    for j in reversed(range(panels)):xx[j]=xx[j+1]+xs[j]
+    def lower(x):
+        a=int(np.floor(float(x.lower())))
+        while not ar(a)<=x.lower():a-=1
+        return a
+    def upper(x):return -lower(-x)
+    blocks=[[] for _ in range(quarters)]
+    for j in range(panels):
+        l=max(0,lower(quarters*ss[j]/total));u=min(quarters-1,upper(quarters*ss[j+1]/total))
+        # Coordinates are monotone within the quadrant by the verified signed angle monotonicity.
+        bb=(hull(xx[j],xx[j+1]),hull(ys[j],ys[j+1]),*normals[j])
+        for k in range(l,u+1):blocks[k].append(bb)
+    def join(b):return hull(min(x.lower() for x in b),max(x.upper() for x in b))
+    blocks=[list(map(join,zip(*block))) for block in blocks]
+    B=4*quarters;coord=np.zeros((B,ndirs,4),np.int64)
+    for direction in range(ndirs):
+        theta=2*arb.pi()*direction/ndirs;e=(theta.cos(),theta.sin())
+        for k in range(B):
+            q,j=divmod(k,quarters);a,b,n,m=blocks[j if not q%2 else quarters-1-j]
+            sx=(-1 if q in (1,2) else 1);sy=(-1 if q>=2 else 1)
+            cp=sx*e[0]*a+sy*e[1]*b;sn=abs(sx*e[0]*n+sy*e[1]*m).lower()
+            sn=max(arb(0),min(arb(1),sn))
+            penalty=R*(sn.asin()-sn)
+            coord[k,direction]=[lower(unit*z) for z in (cp,-cp,cp+penalty,-cp+penalty)]
+    return coord,4*total,scale*P,lower,upper
+
+def signed_height_coordinate(height,primitive):
+    from functools import lru_cache
+    knots=list(map(exact,height['height_breaks']));c=list(map(exact,height['coef'][0]))
+    degree=height['degree'];t=[knots[0]]*degree+knots+[knots[-1]]*degree
+    min_v=1+min([Fraction()]+c);max_v=1+max([Fraction()]+c)
+    slope=max(abs(degree*(c[j+1]-c[j])/(t[j+degree+1]-t[j+1])) for j in range(len(c)-1))
+    mesh=sorted(set([Fraction()]+[a+(b-a)*j/16 for a,b in zip(knots,knots[1:]) for j in range(17)]))
+    @lru_cache(None)
+    def segment(a,b):
+        if a==b:return arb(0)
+        if b<=knots[0] or a>=knots[-1]:return ar(b-a)
+        mean=(primitive(b)-primitive(a))/(b-a)
+        low=max(min_v,mean-slope*(b-a)/2);high=min(max_v,mean+slope*(b-a)/2)
+        lo,hi=ar(low).sqrt(),ar(high).sqrt()
+        # The secant of the square root is a lower bound, Jensen is an upper bound.
+        bottom=(ar(mean)+lo*hi)/(lo+hi);top=ar(mean).sqrt()
+        return ar(b-a)*hull(bottom.lower(),top.upper())
+    prefix=[arb(0)]
+    for a,b in zip(mesh,mesh[1:]):prefix.append(prefix[-1]+segment(a,b))
+    from bisect import bisect_right
+    @lru_cache(None)
+    def coordinate(z):
+        if z<0:return -coordinate(-z)
+        if z>mesh[-1]:return prefix[-1]+ar(z-mesh[-1])
+        i=bisect_right(mesh,z)-1
+        return prefix[i]+segment(mesh[i],z)
+    return coordinate
+
+def certified_transformed_paths(height,parse_fiber,radial,primitive,R):
+    from functools import lru_cache
+    H=signed_height_coordinate(height,primitive)
+    def clipped(x):
+        return hull(max(arb(0),min(arb(1),x.lower())),max(arb(0),min(arb(1),x.upper())))
+    def window(u):
+        u=clipped(u);return 64*(u*(1-u))**3
+    @lru_cache(None)
+    def points(p,e,scale):
+        x,y,z=[hull(ar(Fraction(v-e,scale)),ar(Fraction(v+e,scale))) for v in p]
+        z=hull(H(Fraction(p[2]-e,scale)).lower(),H(Fraction(p[2]+e,scale)).upper())
+        initial=[x,y,z]
+        h=ar(parse_fiber['collar_height']);radius=ar(parse_fiber['spatial_normalization_radius'])
+        base=(radius**2+x*x+y*y).sqrt();dx=arb(0);dy=arb(0)
+        for (a,b,d),(v,w,l) in zip(parse_fiber['anchor_points'],np.asarray(parse_fiber['coef'][0]).reshape(-1,3)):
+            weight=window((abs(z)-h)/(ar(d)-h))*(ar(v)+(ar(w)*x+ar(l)*y)/base)
+            dx+=weight*(ar(a)-x);dy+=weight*(ar(b)-y)
+        x+=dx;y+=dy;fiber=[x,y,z];rr=x*x+y*y+z*z
+        L=[ar(v) for v in radial['support_radii']];h=ar(radial['protected_height']);h1=ar(radial['protected_height_top'])
+        if abs(z).upper()<=h or rr.lower()>=max(L)**2:return initial,fiber,fiber
+        if not rr>0:raise ArithmeticError('the active angular ball contains the world origin')
+        weights=[(4*(ar(a)*x+ar(b)*y+ar(d)*z)/rr.sqrt()).exp() for a,b,d in radial['angular_directions']]
+        wsum=sum(weights);u=clipped((z*z-h*h)/(h1*h1-h*h))
+        # Monotonicity of the quintic transition includes both clamped regions.
+        def smoother(v):return v**3*(10-15*v+6*v*v)
+        gate=hull(smoother(u.lower()),smoother(u.upper()));amp=arb(1)
+        for ll,co in zip(L,np.asarray(radial['coef'][0]).reshape(2,-1)):
+            f=clipped(1-rr/ll**2)**3
+            amp+=gate*f*sum(ar(v)*p for v,p in zip(co,weights))/wsum
+        return initial,fiber,[amp*x,amp*y,amp*z]
+    def lengths(row):
+        seq=[points(tuple(p),int(e),int(row['coordinate_unit'])) for p,e in row['integer_world_boxes']]
+        ans=[]
+        for j in (1,2):
+            val=arb(0)
+            for p,q in zip(seq,seq[1:]):
+                chord=sum((abs(v-w).upper()**2 for v,w in zip(p[j],q[j])),arb(0)).sqrt()
+                if not chord<2*R:val=None;break
+                val+=2*R*(chord/(2*R)).asin()
+            ans.append(None if val is None else val.upper())
+        return ans
+    return lengths
+
+def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,panels=4096,quarters=256,ndirs=48):
+    # Values for the signed full-movie initial image and its actual attained height replacement.
+    ctx.prec=160
+    af=next(root.rglob('true-015-material-waist-angular-brackets.npz'))
+    if hashlib.sha256(af.read_bytes()).hexdigest()!='2ab9b038108b63ffb259eea1aa3f46ecbedb2b04f8fbb6333d1bbc35c05dcf29':raise ValueError('unexpected initial material arclength')
+    arc=np.load(af)
+    graph=json.loads(next(aux.rglob('proved_all_waist_distance_star_of_the_actual_initial_world_and_true_terminal_chord.json')).read_text())
+    signed=json.loads(next(aux.rglob('signed_waist_angle_changes_at_every_true_time_knot_on_the_complete_attained_fifth_sphere.json')).read_text())
+    cert=signed['steps'][-1]['waist']
+    if not cert['certified'] or not np.array_equal(height['angular_controls'],signed['controls']):
+        raise ArithmeticError('the two attained worlds do not preserve this signed waist')
+    R=ar(graph['required_reach'][0])
+    if not 0<R<ar(graph['initial_diameter_lower'][0])/10:raise ArithmeticError('invalid conditional reach radius')
+    # Both worlds have exactly the same initial waist and thus keep the original diameter lower witness.
+    primitive=exact_height_primitive(height['height_breaks'],height['coef'][0],height['degree'])
+    probe=certified_transformed_paths(height,fiber,radial,primitive,R) if fiber is not None and radial is not None else None
+    labels=('signed_initial','attained_height_initial')+(('attained_fiber_initial','attained_radial_initial') if probe else ())
+    paths={}
+    for stage in graph['stages']:
+        for row in stage.get('supporting_paths',[]):
+            points=row['material_points'];key=tuple(sorted((Fraction(points[0][1])%1,Fraction(points[-1][1])%1)))
+            signed_length=ar(Fraction(row['integer_cost'],row['cost_unit']));changed=height_path_upper(row,primitive,R)
+            prev=paths.setdefault(key,[None]*len(labels))
+            for j,l in enumerate([signed_length,changed]+(probe(row) if probe else [])):
+                if l is not None and (prev[j] is None or l.upper()<prev[j].upper()):prev[j]=l
+    unit=1<<36;P=4*quarters;nb=2*P
+    Q,term,initial,lower,upper=terminal_projection_tables(rim,aux,arc,signed['controls'][-1],R,panels,quarters,ndirs,unit)
+    eps=ar(Fraction(1,1000000));K=((1+eps)/(1-eps)).sqrt()
+    Kcircle=K*max((initial/term).upper(),(term/initial).upper())
+    drift=((Kcircle-1)/(2*(Kcircle+1))).upper()
+    keys=sorted(paths);ends={v:normalized_initial_arc(v,arc) for key in keys for v in key}
+    term_threshold=upper(unit*arb.pi()*R)
+    reports=[]
+    for sign in (1,-1):
+        best=np.full((len(labels),nb),-(1<<60),np.int64);winner=np.full((len(labels),nb),-1,dtype=int)
+        lookup={}
+        for v,s in ends.items():
+            # endpoints share the same rotation parameter for all paths, and use the full allowed drift.
+            center=sign*s
+            a=lower(nb*(center-drift));b=upper(nb*(center+drift))+1
+            keys_=(a,b)
+            if keys_ not in lookup:
+                w=np.arange(nb,dtype=int)
+                lo=np.floor_divide(w+a,2);hi=np.floor_divide(w+b,2)
+                reserved=np.stack([Q[(lo+j)%P] for j in range(int(np.max(hi-lo))+1)])
+                for j in range(len(reserved)):
+                    reserved[j,lo+j>hi]=1<<58
+                lookup[keys_]=np.min(reserved,axis=0)
+            lookup[v,'actual']=lookup[keys_]
+        for no,key in enumerate(keys):
+            X,Y=[lookup[v,'actual'] for v in key]
+            chord=np.maximum(X[:,:,1]+Y[:,:,0],X[:,:,0]+Y[:,:,1]).max(axis=1)
+            both=np.maximum(X[:,:,3]+Y[:,:,2],X[:,:,2]+Y[:,:,3]).max(axis=1)
+            demand=np.where(chord>=term_threshold,np.maximum(chord,both),chord)
+            for j,length in enumerate(paths[key]):
+                if length is None:continue
+                margin=demand-upper(unit*K*length)
+                ix=margin>best[j];best[j,ix]=margin[ix];winner[j,ix]=no
+        for j,label in enumerate(labels):
+            if not np.any(winner[j]>=0):
+                reports.append(dict(initial=label,orientation=sign,unresolved='no complete returned path fits the reach window'))
+                continue
+            ok=best[j]>0
+            worst=int(np.argmin(best[j]));bestbin=int(np.argmax(best[j]))
+            def item(i):return dict(phase_bin=i,margin_lower=int(best[j,i])/unit,
+                                    witness_material=[str(v) for v in keys[int(winner[j,i])]])
+            reports.append(dict(initial=label,orientation=sign,excluded_cells=int(ok.sum()),total_cells=nb,
+                                all_excluded=bool(np.all(ok)),least_lower=item(worst),largest_lower=item(bestbin),
+                                surviving_phase_cells=np.flatnonzero(~ok).tolist()))
+    return dict(conditional_reach=out(R),actual_terminal_perimeter=out(term),actual_initial_perimeter=out(initial),
+                normalized_arclength_drift=out(drift),fixed_material_paths=len(keys),data=reports)
+
 if __name__=='__main__':main(*(Path(v) for v in sys.argv[1:4]))
