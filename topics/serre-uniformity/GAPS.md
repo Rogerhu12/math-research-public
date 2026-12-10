@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets**（已证明）：[完整证明](results/R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets.md)。K=M、p≡5 mod 12 的实际低角靶在所有好 ℓ≡13 mod 15 给普通类群范数塔的秩 sℓ−1 特征商，指定单变量 CM 函数消失阶至少 sℓ。小支撑整 J 迫 sℓ≥2，负号至少三。中央靶始终可取 13，首层是固定四次域上的六次根扩张。
+
+sℓ 为 ℓ 主 Selmer 余秩。正号不需高度条件即有非零类群商。指定普通类群特征幂级数与 CM 解析函数的下界分别证明，尚无一律排除其同时成立的上界。
+
 **R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime**（已证明）：[完整证明](results/R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime.md)。实际 K=M、无正奇阶 1728 接触、偶极阶。二标符号为 M 或 Q√3，后者在 7、19 处都迫使自同态环判别式 −12 和局部 [Jb]=[2]。中央外支撑为空则分母对数至少为 p^{1/16−ε}(1+X) 的常数倍。整 J 在两种符号下均须有外素，分裂者 ≥p²/4。
 
 此处不假设二进二分点惯性平凡。p≡5 mod 12 自动满足接触条件。实符号下小外素限于 5 mod 12，仍未排除可变的此类支撑。

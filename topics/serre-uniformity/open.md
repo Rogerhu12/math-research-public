@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets**（已证明）：[完整证明](results/R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets.md)。K=M、p≡5 mod 12 的实际低角靶在所有好 ℓ≡13 mod 15 给普通类群范数塔的秩 sℓ−1 特征商，指定单变量 CM 函数消失阶至少 sℓ。小支撑整 J 迫 sℓ≥2，负号至少三。中央靶始终可取 13，首层是固定四次域上的六次根扩张。
+
 **R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime**（已证明）：[完整证明](results/R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime.md)。实际 K=M、无正奇阶 1728 接触、偶极阶。二标符号为 M 或 Q√3，后者在 7、19 处都迫使自同态环判别式 −12 和局部 [Jb]=[2]。中央外支撑为空则分母对数至少为 p^{1/16−ε}(1+X) 的常数倍。整 J 在两种符号下均须有外素，分裂者 ≥p²/4。
 
 **R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part**（已证明）：[完整证明](results/R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part.md)。实际 K=M、V>1 的任意已达层合积 P，正接触满足 UV≫εP^{2(√e+e^{2/3})/3−ε}。扣除所有所选系数素仍超一次。若 V≤P^{2√e−ε} 则 U≫εP^{2e^{2/3}/3−ε}。与 V=1 合并对所有 M 层给全支撑平方界。

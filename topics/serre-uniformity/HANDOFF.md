@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b088397b6e34343dc04cb969f287d301cf3d7171。
+最近读过 README 的提交：2395c0a17647495243e433319e30ad2b337835f2。
 
 ## 近期已证明
+
+- **R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets**（已证明）：[完整证明](results/R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets.md)。K=M、p≡5 mod 12 的实际低角靶在所有好 ℓ≡13 mod 15 给普通类群范数塔的秩 sℓ−1 特征商，指定单变量 CM 函数消失阶至少 sℓ。小支撑整 J 迫 sℓ≥2，负号至少三。中央靶始终可取 13，首层是固定四次域上的六次根扩张。
 
 - **R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime**（已证明）：[完整证明](results/R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime.md)。实际 K=M、无正奇阶 1728 接触、偶极阶。二标符号为 M 或 Q√3，后者在 7、19 处都迫使自同态环判别式 −12 和局部 [Jb]=[2]。中央外支撑为空则分母对数至少为 p^{1/16−ε}(1+X) 的常数倍。整 J 在两种符号下均须有外素，分裂者 ≥p²/4。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer**（已证明）：[完整证明](results/R2119-a-single-gaussian-quadratic-twist-family-at-every-attained-layer.md)。旧有共同高斯三标题第 1 项与小三循环素定理的显式推论。U=1 时全 P≤64D、同组 m≤16√D。共同二扭族及渐近幂次此前已证，不计新增覆盖。
 
-- **R2119-the-original-two-division-cubic-in-the-three-isogeny-descent-of-the-width-six-mordell-curves**（已证明）：[完整证明](results/R2119-the-original-two-division-cubic-in-the-three-isogeny-descent-of-the-width-six-mordell-curves.md)。任意原 K、p≡1 mod 3 的真宽六靶，在指定局部条件下双方三同源 Selmer 维数由一个实际类群三秩及 b mod 9 确定。原二标域给出首侧非零线。维数 (1,0) 时秩一等价于在原三次域迹零平面表示 2s/b，且秩一时两曲线的三主 Sha 消失。
-
 ## 当前缺口和工作文件
 
-把中央靶的可变支撑代入普通分裂素处的等分域与解析约束，再考察不固定旋转域的情形。
+回到任意真实旋转域，比较原射影域内的超尖型和原环类特征在单一素数上的同时出现。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
