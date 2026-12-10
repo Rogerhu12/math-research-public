@@ -276,3 +276,62 @@ Using the unrounded factors, the full root of the ordinary and zero-end costs is
  \|(h+\delta\xi d_1A_3,16\delta\eta,\delta\kappa)\|<5.904585\,10^{-10}.
 \]
 Here \(c=10^{-8}\) and the same independent \(\delta\xi\), gauge and known trial enclosures are used. The [exact scalar check](r508_physical_material_integral/r633_rebalanced_quarter_source.py) verifies the four physical inequalities with positive rational margins and bounds every square root from above.
+
+### The two global trace coordinates after the wave projection
+
+The shifted source artifact 16314294889, member SHA-256 a89028554a9914adc426f8b2fc48fb1b3c5beafd77020e2b2208c3048300cb05, verifies the ordinary domain-state shift with \(\alpha=1/4,\ c=10^{-8},\ \nu=5\,10^{-9}\), and count 8,773,827. The four physical port payments of the preceding rebalanced Young estimate decrease on **both** faces. The same upper and lower terminals, including the passive Riesz block, its lower Gram, its radial-complement fee and the two true caps, therefore retain this count. In the pure scalar-driven response \(z=B_4^{-1}(r,0)\) the gauge datum is zero; its two physical parameter components are included. For the new source price \(\sigma\) this gives
+\[
+ c\|z\|^2+\nu\|P_Q z\|^2\le\sigma^2,\qquad
+ \|P_Qz\|\le \sigma/\sqrt{c+\nu}<4.776719\,10^{-10}.
+\]
+Here \(P_Q\) is the true flat-material orthogonal projection on the span of \(q_1,q_3\).
+
+Use the four-observation **upper** Gram \(G=\left(\begin{smallmatrix}A&B\\B^T&D\end{smallmatrix}\right)\) from artifact 16347826891, including its two global trace columns. Write \(N=(N_Q,N_T)\) for the actual observed vector, \(S=D-B^TA^{-1}B\), and \(y^2=N^TG^{-1}N\). The measured four-source boxes give \(|N_{T,1}|<6.437265\,10^{-12}\), \(|N_{T,2}|<1.315967\,10^{-11}\); direct exact rational elimination gives \(S\succeq .99929656 I\). Since \(A\) majorizes the true two-wave Gram, \(N_Q^T A^{-1}N_Q\le\|P_Qz\|^2\). The Schur identity is
+\[
+ y^2=N_Q^TA^{-1}N_Q+\|N_T-B^TA^{-1}N_Q\|_{S^{-1}}^2.
+\]
+The second term can retain the measured subtracted-source correlation. In \(N=e+C^Ts\), use \(e=R+k\) with the uniform bounds on all four rows above. Partition the exact integer matrix \(C^T=(C_Q;C_T)\). The leading square \(C_Q\) is invertible. Thus for \(M=C_TC_Q^{-1}\) the difference inside the second norm is exactly
+\[
+ e_T-Me_Q+(M-B^TA^{-1})N_Q .
+\]
+For each of its two coefficients first use the absolute source boxes and the \(A\)-norm of that coefficient on \(N_Q\). Intersect with the direct trace price \(|N_{T,i}|+\|B_i\|_{A^{-1}}\|P_Q z\|\). The resulting joint \(S^{-1}\)-norm is below \(1.639253\,10^{-11}\). It follows that \(y<4.779531\,10^{-10}\).
+
+Finally the original four-observation kernel and both global faces certify \(\|z\|^2\le (7.082200\,10^{-11})^2+36.927315\,y^2\). Insert the same state constraint \(\|P_Qz\|^2\le(\sigma^2-c\|z\|^2)/\nu\) before solving for \(\|z\|^2\). With \(E_T\) the joint trace-complement bound this yields
+\[
+ \|z\|^2\le
+ \frac{\nu(7.082200\,10^{-11})^2+36.927315\,\sigma^2+
+       36.927315\,\nu E_T^2}{\nu+36.927315\,c}.
+\]
+The full scalar-driven bound is \(5.812770\,10^{-10}\). Restoring both gauged physical coordinates, the comparison trial, the calibrated pulse and then the held height gives unheld \(<5.812957\,10^{-10}\), held \(<5.867093\,10^{-10}\), for the complete original input set. The \(10^{-10}\) criterion remains open. The [exact block calculation](r508_physical_material_integral/r633_original_observed_state.py) reproduces the sorted output with SHA-256 4db2b90df30d8a50cf3f70060bd023483243b5c56c6cfc009c4307b977eb5f71.
+
+### The signed reference equations with all four observations
+
+At the same physical source and locked parameter, put \(s=t+r[Q]\), \(R=r[Y-QC]\), and \(\nu=R+k+C^Ts\), with the four previously paid bounds on \(k\). For a row \(d\) choose dyadic four-vectors \(u,v\), write \(D=v-u\), and test \(g=Q(d+Cv)-Yu\). The resulting equation is
+\[
+ d^Ts=L(g)-D^T\nu+v^TR+D^Tk-u^T\Delta(Y-QC,\Pi_6z_h),
+\quad L(g)=Pp_z[g]+B_{709}(g,\Pi_6z_h)+A(g,(I-\Pi_6)z_h).
+\]
+Subtract the observed loads before taking the retained Riesz norm. All 4,119 elements, the 355 physical modes, the five radial bubbles, both reference caps, both physical columns and both free gauges enter the retained calculation. The separate zero-end radial derivative price includes the action of the wave observations on the continuous complement. The nodal observations vanish there. The true coefficient and cap difference on \((Y-QC)u\) stays in the last term. The physical source interval in \(v^TR\) includes all five Bernstein controls. For each row take the uniform hull before intersecting trials, as in the common-source construction above.
+
+Eight newly tested directions give the following outward upper bounds for absolute values of \(d^Ts\), in units of \(10^{-15}\).
+
+| \(d\) | Price |
+|---|---:|
+| \((1,0)\) | .824197 |
+| \((0,1)\) | 4.731746 |
+| \((1,1)\) | 4.880113 |
+| \((1,-1)\) | 4.730131 |
+| \((6098764,-93810)/4194304\) | 1.192851 |
+| \((-526766,1035693)/1048576\) | 4.651950 |
+| \((1672,2044)/2048\) | 4.833606 |
+| \((6,2623)/2048\) | 6.060471 |
+
+The intersection with the six independently repriced preceding directions and all four original observation boxes has 384 enumerated feasible vertices. The exact squared inverse-Gram functional is convex. Its certified maximum gives \(y\le16110512986091571613375794129236791/25000000000000000000000000000000000000000000<6.444206\,10^{-10}\), improving the preceding polyhedral price \(6.997942\,10^{-10}\). The separate state inequality and the remaining nonlinear domain and force requirements retain their own hypotheses. The cap applied by this particular reader returns unheld \(6.1476800001\,10^{-10}\).
+
+[Run 48477488203](https://github.com/Rogerhu12/math-research-public/actions/runs/48477488203), job 148916529731, consumed the pinned source 1968ef6f and the workflow’s complete 124-entry dependency manifest. Its actual pull at 05:10:33.250033401 UTC checked out a1bdbcd51623478db26ee1eddbbbc65f38127bba and both previously read README blobs matched. The 19,303-byte artifact 16368094872 has ZIP SHA-256 0a65098cdc889ad0d6bc7d8a35d4939c63314ba0c4057de51d3c6e72a96daa1a. Its full observed-native-material-equations.json, including every retained, continuous, parameter, difference and source interval by trial, has SHA-256 184733ca3fcc46f06fc1ded8af5c8f0a97054c5657b87c3ae0dc25be27991ff2. The four signed source actions used as input have SHA-256 444d8808b9c63b582c5c0a626b47bb37f0db02b0cb0b5c0a961190c7c9f30cad. [Calculation](r508_physical_material_integral/r633_observed_material_equation_residuals.py)
+
+The wave-state bound also determines the effect of these strips on the stronger simultaneous estimate. Let \(A\) be the original two-wave upper Gram in the domain certificate, and \(C_Q\) the first two rows of \(C^T\). For each tested \(d\) put \(b=C_Q^{-T}d\). The equality \(d^Ts=b^TN_Q-b^T(R_Q+k_Q)\) bounds its absolute value by
+\[
+ 4.776719\,10^{-10}\sqrt{b^TAb}+|b_1|E_1+|b_2|E_2.
+\]
+Here \(E_1=3.811276\,10^{-11}+1.964201\,10^{-13}+5.609\,10^{-24}\) and \(E_2=4.009653\,10^{-11}+2.463161\,10^{-13}+5.609\,10^{-24}\). These cover the measured remaining defect and all five actual subtracted-source intervals. The upper Gram diagonal is \((64.62291186114655,61.39305524950136)+4\,10^{-9}(1,1)\) and its off-diagonal is \(-5.585914324582497\). In the table order the new bounds in units of \(10^{-15}\) are .639023, 3.670375, 3.786492, 3.668966, .924644, 3.607827, 3.750250 and 4.701060. All fourteen rational comparisons hold after subtracting \(|b_1|E_1+|b_2|E_2\) and squaring the positive remainder. Each outward bound lies within .775904 times both directed margins of its measured strip. Intersecting all fourteen strips with this state estimate therefore preserves the already stronger four-observation bound \(4.779531\,10^{-10}\). [Upper Gram](r508_physical_material_integral/r633_two_face_material_gap.py)

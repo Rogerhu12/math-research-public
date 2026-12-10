@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T07:48:59.596781+00:00。未完成，继续闭题。**
-[截至723863的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/723863e6be3fa696b0cf8f8b2f9faf48eee5efa2/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至3c5956的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/3c59561d86611afbe23b3214d10ba0df77666784/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
 两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T07:48:59.596781+00:00@15e071a73ab6aa85dcd4a4da900a1ff27db9ae13**，两规diff空；下次实际pull不迟于一小时。
-06:17–06:38 host502/REST403；恢复后每次nonff即pull/rebase，06:46 host再离线。三次成功实际pull见台账，ENOSPC中断的失败不冒作pull；已保全本地提交，接口核fresh两规/整题后补交。共享空间与/tmp反复失效已改为稳定极小sparse工作树；所有科学源、输出与原输入哈希固定，恢复原输入不重原PDE。整题按完整不可变tree与每次精确delta计数，不遗漏sparse外数据。
+原生反复ENOSPC/host掉线；保原工作、每次nonff立即pull/rebase。07:48:59原生已推3c5956，远端成功后本地tracking ref因磁盘满未写；已核HEAD/parent/整题/四文档并恢复receipt，后续offline接口接fresh main，非原生pull。
 
 ## 固定对象和四个真正缺口
 
@@ -28,7 +28,7 @@
 ## 原355完整域与同一源
 
 [原B4连续逆](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)≤1e8、全4119元/355/全径Z/两帽mean/16ηκ/双gauge保；σ<5.850262e−14、unheld<5.850449e−10、held<5.904585e−10。[97段余维四](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)共同核两向≥1e−6，Gram λ>.916324582，不能转全空间1e−6。
-[四观测/真源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)ν=R+k+Cᵀs，五控先hull；原共同576顶点y<6.997942e−10、P6实际CI48477488203已成。两真实Z Riesz/两参数/帽/gauge全保；新的soft-state与强源实际包待独审接入，盒见证非真场。[原弱dual](notes/2026-12-09-e68bc6c3-R633-bands-of-the-actual-response-and-its-two-material-tests.md)全jump/真尾/两补偿，|δκ|<1.155323e−15、|δη|<6.177084e−15，aux一次。旧失败全部保。
+[实际四观测](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)同源五控先hull，P6实际14方向384顶点y<6.444206e−10；上Gram/两真trace和原wave shift给y<4.779531e−10，unheld<5.812957e−10、held<5.867093e−10，14条全冗余。双Riesz/参数/帽/双gauge保。新[全连续角观测](notes/2026-12-10-e68bc6c3-R633-continuous-angular-observations-in-four-material-energies.md)flat整H¹直接Robin；weighted才用P6+Z合球，原355负带.0009 strip二角导<.000254501，非physical全Hess。
 
 ## 闭C²代表与强域当前范围
 
@@ -38,9 +38,8 @@
 [两真转折](notes/2026-12-10-e68bc6c3-R633-the-full-material-source-on-both-turning-elements.md)1216/3159/3035/3080及2032完整源八槽过；[三外端](notes/2026-12-10-e68bc6c3-R633-a-Dirichlet-comparison-on-the-physical-exterior-elements.md)0/141/4118同过，原6002B及CI48490772159复现保。原13观测/709Fourier/8192格/PAP/33核、high/参数/gauge/phase及全失败详固定前交接。
 
 [17真紧支元](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)3142..3158全部八槽<.001、max<.000893799465@3147，ξ三导/held/原参数/gauge/phase齐全。完整6035B JSON f7333117…89c6已存；独立CI48493032754成功，38槽仅1 ULP差(max1.085e−19)，所有metric检查相同，不能称逐字复现。
-**全4119实际合账root已读核**：[覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)、[54次真pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)。原2620，合17为2637/4119，余1482；Hss1481/Hst2槽未过，最坏.004130135267@1229/.001572806511@4116。52连续分片无漏/重，19pilot实重测、8冻结票全核；完整1114153B表SHA e30b78e7…bbcf与所有余区间保留，待同题压缩归档。54实际pull从06:51:45到06:59:46、两规均同；三外端CI48490772159成功。这里只是指定响应的全域价格，uniform强球和全逆仍缺。
-
-[真实有号径向乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)新PAP逆见证同时保2E·Hst、D·Htt及P(JF)，按同物理角的β评价行+L²余行合价，11×header/原每元差/真cubic半片/残差/8192连续补偿全付。1229/1498八槽同过，Hss<.000909747872/.000616582964；[完整pilot](notes/r508_physical_material_integral/r633-joint-physical-pilots.json)保两分支及全输入。CI48497757492已启，44片精确覆盖1480候选，尚余1478待实测。[北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)将4116/4117两原面插±EPS及5泡，与7高度同入13真行；全两参数/双gauge/phase与原R628加回照旧。两组均须实数，非全源球或全逆。
+[原全4119覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)/[54实际pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)原2620，合紧支17为2637；root已读全表。[有号PAP乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)保2E·Hst、D·Htt和全P(JF)，44片实测1480过1473，CI48497757492成功45/45，合4110/4119；原11×header/全残差/8192连续余齐全。
+[北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)两面±EPS/5泡+7高度，CI48498951687成功，[完整输出](notes/r508_physical_material_integral/r633-two-north-physical-dipoles.json)4117八槽过；4116 Hss<.000972258过，Hst .001104282仍余。**现合4111/4119，余8元：1231/1232及1550..1554仅Hss，4116仅Hst**。root已核两join真实日志及北端全数，待独核第二全表；非uniform强球或全逆。
 
 ## 同零族与几何
 
@@ -48,3 +47,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、真握diam>4
 
 
 
+
+API rule/tree check 2026-12-10 07:55:37 UTC @320509e9b83d68fc55cee15375ff71cc430073c5; not a native pull.

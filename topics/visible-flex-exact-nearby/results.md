@@ -76,3 +76,11 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 [两元reader](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)仅在4116/4117使用两面实际原exterior和七高度graph，对同一355列在相邻端插−EPS/+EPS并另取五个原泡测试；用原有向惯性与13行角协方差将新六个测试接至既有七高度。Root亲读原produce/pair与角协方差run，逐项核仅把TARGETS换成这两个未解外元，五个旧泡pivot/两面/有号差/原三控及完整旧加回均在；两个独立face和join各重新核规，真实价格以join为准。原表和此前未过价格完整保留，不能先记通过。
 
 WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、28464→3429B；固定旧原文4f748587b85d681730a97bdc5b787786bd8e5c7f，RR旧execution与worker的完整历史路径固定eb5bc0e1e6f73cde7ff62e6a4267c6f27c910dfb。主解析证明均保，WADA原科学/执行/worker及RR内嵌科学与旧失败记录均可逐字还原。Root已核两个短索引正文和完整Git标识；只缩重复说明。
+
+## 两个真实北端与44片合账；连续角观测和两真实波的联合Gram（2026-12-10，e68）
+
+[北端实数](notes/r508_physical_material_integral/r633-two-north-physical-dipoles.json)来自run48498951687/j148988988729/art16380340575，ZIP 4ad7005e5c4614cbbe48f9178a7ccb8e2daf640614171e01c1d9707ac397be97，member 73ec8f197d9491c1934866b0250b5207a29396f286223b2ed8555fe2c598c94a。4117八槽同过，4116 Hss<.000972258，Hst .0011042819910697976尚未过。前段run48497757492全45 jobs成功，join148987335560证1480原行完整，4110/4119过；结果artifact16380175140，ZIP a79236c5e76238e62846e195cfc3b0913b135f2cbf6cf2a7a050a0e152e7d455，完整新表71073a9fffa0703c342dec928bfb4ef564155a70441e0a6d14d83ce189d27694，1480源9b8fcecf90c59eb1f0a7dcb08b0b52f3379ebee9c7438a770084da41e3de02b5，45实际pull记录3d51b0a9f718ebc11850321fc55fe064a328128eb30e56f5a6346c3ed3384fee。合北端为4111/4119，余7个Hss及1个Hst；最大Hss .0014280326279759873@1553。root独核原4119和新44片目标/两join实际日志，完整新表由amplitude_route实读，尚待root另核。
+
+[上Gram与14条实观测](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)中保同源、共同五控、原连续补项、真两参数/两帽和四真实观测。实际384顶点多面体y<6.444206e−10，联合Gram更强y<4.779531e−10，精确比较14实条带冗余；原scalar-driven<5.812770e−10、unheld<5.812957e−10、held<5.867093e−10。完整原355 flat H¹上[独立连续角估计](notes/2026-12-10-e68bc6c3-R633-continuous-angular-observations-in-four-material-energies.md)用同一Robin双端，负带1216..3159对应.0009 strip角二导<.000254501，weighted三组按各自已付P6+Z直和假设，不代完整physical二阶或全角强逆。
+
+五份重复执行报告ASD、ER、WOB、WRPA、WX改固定原文索引，净省113942B。root逐读五份短索引与原facts，五份独立解析主证仍原位，原science/exec/worker逐一有完整字节、哈希、固定路径，历史版本含3732b419和b464d74c；旧失败、保留项和未证小性未删。

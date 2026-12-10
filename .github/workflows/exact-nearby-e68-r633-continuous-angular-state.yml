@@ -1,0 +1,72 @@
+name: Price the continuous angular observations on all original material cells
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_continuous_angular_state_prices.py'
+      - '.github/workflows/exact-nearby-e68-r633-continuous-angular-state.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  GH_TOKEN: ${{ github.token }}
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  prices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_continuous_angular_state_prices.py
+      - name: Pull main and read the rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the reader and the two original weights
+        run: |
+          set -euo pipefail
+          test "$(git hash-object "$PHYS/r633_continuous_angular_state_prices.py")" = 715d9d300c9807dbef9b05d66e8f6efd4563afa2
+          python -m py_compile "$PHYS/r633_continuous_angular_state_prices.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16198068494/zip" > "$RUNNER_TEMP/weights.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16258440697/zip" > "$RUNNER_TEMP/extra.zip"
+          echo "85659e63d161c94b60099cd9e262dd67e85786c03ec4602c84c7a5edbd00c63c  $RUNNER_TEMP/extra.zip" | sha256sum -c -
+          sha256sum "$RUNNER_TEMP/weights.zip"
+      - name: Bound all angular observations in four metrics
+        run: |
+          set -euo pipefail
+          python -u "$PHYS/r633_continuous_angular_state_prices.py" "$RUNNER_TEMP/weights.zip" "$RUNNER_TEMP/extra.zip" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/out/"
+          cat "$RUNNER_TEMP"/out/*.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: continuous-angular-state-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error
