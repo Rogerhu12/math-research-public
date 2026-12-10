@@ -243,7 +243,7 @@ def symmetric_lower_spectrum(a,b):
     return low,dict(rounding=error,sharedEndpointRadius=float(spread),entryConversionRadius=float(scalar))
 
 
-def joint(root,out):
+def before_witness(root):
     terminal=[]
     for side in (-1,1):
         f=only(root,f'nodal-terminal-{side}.npz')
@@ -289,6 +289,11 @@ def joint(root,out):
     e=(F('5.60167e-7')+F('1.601156e-8'))/35+F('2e-16')
     phys,t=conditional(a,4)
     if inertia(phys)!=1:raise ArithmeticError('different four-port inertia')
+    return l,h,rot,phys,t,e
+
+
+def joint(root,out):
+    l,h,rot,phys,t,e=before_witness(root)
     both=[]
     for sig in (-1,1):
         ss=[row.copy() for row in t]

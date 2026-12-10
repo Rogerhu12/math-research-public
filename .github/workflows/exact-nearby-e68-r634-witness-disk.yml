@@ -1,0 +1,50 @@
+name: Enclose the original two-witness block before eliminating it
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-witness-disk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  PULL_RULES: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    git diff --exit-code 6ca87415936647a893e6ea85735f96498077e27f HEAD:README.md --
+    git diff --exit-code 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md --
+jobs:
+  jointly:
+    timeout-minutes: 25
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Read the two instruction files before the finite elimination
+        run: |
+          bash -euo pipefail -c "$PULL_RULES"
+          cp -a "$PHYS" "$RUNNER_TEMP/turn-lib"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Eliminate every witness in a symmetric operator ball
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          for id in 16416287440 16416876289; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+          done
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u "$RUNNER_TEMP/turn-lib/r634_uneliminated_witness_ball.py" "$RUNNER_TEMP"
