@@ -1,0 +1,32 @@
+{
+  "id": 16435646857,
+  "zip": "965bd2c1c672d00cd7d264838806fcbc9a4b6fa01be3a6dec041740ca6bbe120",
+  "sha": "ea22b320c316127b49094cc57c8a966526ce310407e599a393778b9354d69361",
+  "input": "port/triple-turn-4096.npz",
+  "more": [
+    {
+      "id": 16433725602,
+      "zip": "ae424cb697c5518a1e51ac4ae2e18162eeb20dc3d4d4db7d2c660b75a341fe2b",
+      "sha": "a56f29cdb52e5e6d59b2846c9309cc72ea9cc622791fb95908c9c2be77b4c5a6",
+      "input": "port/free-head-4096.npz"
+    },
+    {
+      "id": 16429974561,
+      "zip": "765630abb0e414e46ac839f1b73c4d4d84ae9c662d2054dba95ef375f6b19f0e",
+      "sha": "2d53620c63310c166a48f4a66a3471cedb3564b75da649124383f3ef8d24d58b",
+      "input": "port/rolling-margin-4096.npz"
+    },
+    {
+      "id": 16429044796,
+      "zip": "7d68f2941e11204ca7ce86b9569271217224f943435d719eb5a8f0f358600643",
+      "input": "port/achieved-physical-4096.npz",
+      "sha": "6c033e4eb81cdcdbbe7c10cd0030581fcba6f8f334d1b78dc58a18035f7092f3"
+    }
+  ],
+  "strides": [
+    4,
+    2,
+    1
+  ],
+  "ceiling": 1.475
+}
