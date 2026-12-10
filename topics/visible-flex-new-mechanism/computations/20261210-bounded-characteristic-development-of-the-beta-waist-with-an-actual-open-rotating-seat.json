@@ -1,0 +1,1 @@
+{"profiles":{"constant-then-transverse":[2048,4096,8192],"sextic":[2048,4096]},"cfl":0.8,"radial_cells":80,"chebyshev_angles":[1024,2048,4096,8192],"chebyshev_depths":[0.1,0.21,0.32,0.42]}

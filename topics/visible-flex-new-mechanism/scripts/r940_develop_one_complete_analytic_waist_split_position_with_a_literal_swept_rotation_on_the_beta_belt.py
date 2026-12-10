@@ -58,12 +58,14 @@ def solve(n,c,ws,out):
     if failed:print(json.dumps(dict(n=n,stopped=failed,recovered_z=reached[-1],initial_constants=[ws.d,ws.R,ws.A,ws.B])),flush=True)
     if len(reached)<2:return None
     nodes=np.asarray(reached);Y=lastY
+    return reprice(n,ws,out,radial,nodes,stored,base+Y,count,failed)
+def reprice(n,ws,out,radial,nodes,stored,terminal_state,count,failed,curvature=K,profile_meta=None):
     P=np.asarray(stored);M=2*n;off=.341;u=(np.arange(M)+off)*2*np.pi/M
     R,dr,N,T=theta_data(u,ws.d);Ga=ws.xy(u);Gt=R[:,None]*T;Gtt=dr[:,None]*T-R[:,None]*N
     x=np.arcsin(abs(np.cos(u)));sg=np.sign(np.sin(u));O=np.c_[np.zeros(M),sg*(ws.B-ws.R),np.zeros(M)]
     chi,dchi,ddchi=cutoff(x,.2005,.2025);dchi*=(-np.sign(np.sin(u)*np.cos(u)))
     # The only exceptional analytic correction restores the exact meridional acceleration on the reflecting waist.
-    P2true=.52*R[:,None]*N-.52*Ga;P2raw=evaluate(P[0,2],M,off);corr=P2true-P2raw
+    birth=-curvature(0.);P2true=birth*(R[:,None]*N-Ga);P2raw=evaluate(P[0,2],M,off);corr=P2true-P2raw
     def uplift(y):
         fy=evaluate(y,M,off);d=evaluate(der(y),M,off);dd=evaluate(der(der(y)),M,off)
         return np.stack([fy,d,dd])
@@ -74,13 +76,13 @@ def solve(n,c,ws,out):
     from scipy.special import betainc
     it=2*sn**109*cs**9/beta(55,5);itt=2*(109*sn**108*cs**10-9*sn**110*cs**8)/beta(55,5)
     ddR=ws.d*(itt*f+2*it*ds+(betainc(55,5,sn**2)-1)*dds)
-    corr1=.52*dr[:,None]*N-evaluate(der(P[0,2]),M,off);corr2=.52*(ddR[:,None]*N+dr[:,None]*T)-evaluate(der(der(P[0,2])),M,off)
+    corr1=birth*dr[:,None]*N-evaluate(der(P[0,2]),M,off);corr2=birth*(ddR[:,None]*N+dr[:,None]*T)-evaluate(der(der(P[0,2])),M,off)
     cfull=np.asarray([corr,corr1,corr2]);records=[];rim=None
     for i,(lo,hi) in enumerate(zip(nodes[:-1],nodes[1:])):
         h=hi-lo;A=np.array([uplift(v) for v in [*P[i],*P[i+1]]])
         if i==0:A[2]+=cfull
         for s in ([0,.2113248654051871,.5,.7886751345948129,1] if i==len(nodes)-2 else [0,.2113248654051871,.5,.7886751345948129]):
-            z=lo+h*s;J,Jp,zh=radial.sol(z);Jpp=-K(z)*J;zp=np.sqrt(1-(ws.R*Jp)**2);zpp=-ws.R**2*Jp*Jpp/zp
+            z=lo+h*s;J,Jp,zh=radial.sol(z);Jpp=-curvature(z)*J;zp=np.sqrt(1-(ws.R*Jp)**2);zpp=-ws.R**2*Jp*Jpp/zp
             vv=np.einsum('ij,jlmk->ilmk',np.array([hermite(s,o,h) for o in range(3)]),A)
             dens=np.array([(1-J)*O+np.array([0,0,zh]),-Jp*O+np.array([0,0,zp]),-Jpp*O+np.array([0,0,zpp])]);fac=cutoff(z,.002,.003)
             if fac[0] or fac[1] or fac[2]:
@@ -93,7 +95,7 @@ def solve(n,c,ws,out):
             vals=diagnostics(six,J,R);records.append(dict(z=z,**vals))
             if i==len(nodes)-2 and s==1:rim=six
     worst=max(records,key=lambda a:a['relative_gram']);wf=max(records,key=lambda a:a['r_kappa']);wsu=min(records,key=lambda a:a['support']);wr=max(records,key=lambda a:a['point_radius'])
-    name=out/f"waist-split-beta-shared-full-belt-{n}.npz";np.savez_compressed(name,residual_shared_jets=P,nodes=nodes,terminal_state=base+Y,waist_constants=[ws.A,ws.B,ws.R,ws.d],rim_sample=rim,offset=off,profile=[.32,.52,6,.205,.04],fractions=[.2005,.2025,.002,.003])
+    name=out/f"waist-split-beta-shared-full-belt-{n}.npz";np.savez_compressed(name,residual_shared_jets=P,nodes=nodes,terminal_state=terminal_state,waist_constants=[ws.A,ws.B,ws.R,ws.d],rim_sample=rim,offset=off,profile=([.32,.52,6,.205,.04] if profile_meta is None else profile_meta),fractions=[.2005,.2025,.002,.003])
     rec=dict(n=n,radial_cells=len(nodes)-1,steps=count,rows=len(records),worst_gram=worst,worst_focal=wf,worst_support=wsu,worst_point=wr,terminal=records[-1],stopped=failed,full_member=hashlib.sha256(name.read_bytes()).hexdigest())
     print(json.dumps(rec),flush=True);(out/f"independent-full-belt-{n}.json").write_text(json.dumps(dict(summary=rec,prices=records),allow_nan=False));return rec
 def main():
