@@ -140,3 +140,5 @@
 - [原U球固定g的六自由度连接带](results/R940-an-exact-six-degree-bridge-matches-two-moving-open-end-patches-without-changing-the-installed-U-metric.md)：有法曲率中心线的两类旋量满秩，横向负带方程给统一正宽；可任调多个出口小位姿，接两端整开片。
 
 - [The squared radius on the actual fixed sphere, finite Gauss polynomial and exact convex two-sided focal windows](results/R940-the-squared-radius-of-the-fixed-fifth-sphere-cap-has-an-exact-convex-focal-window-and-a-quadratic-Gauss-equation.md).
+
+- [两短鞍鼻连成的全期精确厚环带](results/R940-two-short-exact-saddle-noses-join-the-full-mirrored-translation-disks-on-a-single-thick-macroscopic-annulus.md)：原两整盘标>2.9821382，双向.995，初相内切单位球共径<9.78，若闭至D₀≤9.94则像>.021。两圈待闭。

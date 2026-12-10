@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差发布后核退旧48471465378，已核4/5成功、6在跑。原8ae463c0/2470ecfe每20min，320min约13:41 UTC到期，12:40前续。
 
-无电脑/attach，按根§8/13小文本＋native；App#84拒09:15:02/09:27:12，09:40后根独探实写恢复；再拒全组停≥12min。§15 8a90a0f9旧日志无损，09:46全题198261661B。
+无电脑/attach，按根§8/13小文本＋native；App#85拒10:09:23/10:22:15，10:36根独探真写恢复；再拒全组停≥12min。§15 8a90a0f9旧日志无损，09:46全题198261661B。
 
 早期结论、旧父、文献沿下列归档与[结果索引](results.md)追溯。
 
@@ -17,7 +17,9 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## A root：全相真控与两条数值线
 
-[前H](notes/2026-12-10-handoff-before-the-smooth-nonlinear-control-of-the-complete-phase-interval.md)保源与前结。74783d44初U球D₀<9.741/reach≥.975，全盘+整外圈+柱全期共g、双向球.975，若补闭则同端两宏>2.9821382/.0913；H5.89闭合反例不再用。平出口αⱼ=jβⱼ；负带整窗双前沿线响Cᵏ稠密但整段纯相高频指数代价。[全相真控](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)负带自由口有限点位置/标架/曲率任意有限阶独立光滑相位函数，邻近真非线性、内部共g、三侧真接。[固定g新桥](results/R940-an-exact-six-degree-bridge-matches-two-moving-open-end-patches-without-changing-the-installed-U-metric.md)全相独立动各出口并接整开片，须补两长边及余材。
+[前H](notes/2026-12-10-complete-handoff-before-the-two-physical-short-noses.md)保源。74783d44初U球D₀<9.741/reach≥.975；H5.89已排。994b7b13全相负口有限点真控，9215f22c固定g桥独立动各出口，须补两长边及余材。
+
+[新短鼻真环](results/R940-two-short-exact-saddle-noses-join-the-full-mirrored-translation-disks-on-a-single-thick-macroscopic-annulus.md)两盘中心x=0沿±y走2.20至镜面，全相共g负带接两端开片，无旧柱；双向.995、内单位球共径<9.78。续两圈封口与完整初体管。
 
 [紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；48517100839首日志longdouble失败、零步；d8f13b7e/48519064622续取c515固定全g、3级嵌套XYZ实价，811×952守卫，第四网1369×1424不参与选步。
 
