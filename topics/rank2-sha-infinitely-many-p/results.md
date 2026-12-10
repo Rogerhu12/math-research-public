@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1723（The exterior height and short independent families of the actual ordinary division readings）**。给出原普通除点读数的外部高度主项及同一外部分母下的短独立族。[完整证明](results/R1723-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md)。
+
 - **R1722（A fixed Wronskian reads every ordinary cylinder of the original and reference measures）**。固定 Wronskian 给原和参考两行在各层的矩行列式，所有层合计至多 175 个例外，密度一时无例外。[完整证明](results/R1722-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md)。
 
 - **R1721（The exact first moment of the entire relative point lattice and a double derivative test for usual finiteness）**。在整相对点格上，野一阶与驯一阶的混合矩生成原有理点格乘原有限商阶的平方根，若原主部无限则全零。[完整证明](results/R1721-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md)。

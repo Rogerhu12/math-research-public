@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：688a97d5be56e99127026aa3912346c579e5805b
+最近读过的提交：3adf3d7b98c8278097ebead77899e3a5e60c4663
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1716：The first integral split moment and the divisible original Selmer module at arbitrary precision
-
-任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。[完整证明](results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md)。
-
 ### R1717：A Sidon bound and one exterior zero divisor for the original first-level division readings
 
 原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。[完整证明](results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md)。
@@ -55,3 +51,7 @@
 ### R1722：A fixed Wronskian reads every ordinary cylinder of the original and reference measures
 
 固定 Wronskian 给原和参考两行在各层的矩行列式，所有层合计至多 175 个例外，密度一时无例外。[完整证明](results/R1722-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md)。
+
+### R1723：The exterior height and short independent families of the actual ordinary division readings
+
+给出原普通除点读数的外部高度主项及同一外部分母下的短独立族。[完整证明](results/R1723-the-exterior-height-and-short-independent-families-of-the-actual-ordinary-division-readings.md)。
