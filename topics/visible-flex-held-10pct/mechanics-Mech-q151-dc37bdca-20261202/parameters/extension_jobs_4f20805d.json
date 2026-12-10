@@ -1,47 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 599,
+  "batch": 600,
   "jobs": [
     {
-      "name": "read-H040-return105-after-588-identical-frame-continuation",
-      "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+      "name": "H080-free275-two-accepted-steps-and-3827-paired-tiles",
+      "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_return105_after_the_588_identical_synchronous_frame_continuation_4f20805d.json",
+        "{task}/parameters/contact_H080_free275_continue_two_accepted_steps_and_3827_paired_tiles_4f20805d.json",
         "--plan-sha256",
-        "6704791dcead26b05b1d296aeca3e1a8e6917d210a717a95530009b01b907647",
+        "ebc5e622482f35dd527bd29a387e51a0d6d241a4366a93826d2faeeb2e4cab3f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H040-soft-free270-after-588-recovered-M16-phase-and-fine-gram",
-      "script": "read_H040_soft_free270_fine_gram_and_recovered_M16_phase_frame_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_soft_free270_after_the_588_recovered_M16_phase_continuation_4f20805d.json",
-        "--plan-sha256",
-        "24a84ab8881d489fbe8412cee1048fea605386b12e30ca6ea1755f5f991d4364",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry",
-      "script": "read_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_return310_after_the_588_preserved_M20_frame_and_phase_continuation_4f20805d.json",
-        "--plan-sha256",
-        "1b1726842e452e3fc5324fb843b11e2abb6617f5220b6a3d11c7385d1445067a",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
+        "--minutes",
+        "270"
       ]
     }
   ]

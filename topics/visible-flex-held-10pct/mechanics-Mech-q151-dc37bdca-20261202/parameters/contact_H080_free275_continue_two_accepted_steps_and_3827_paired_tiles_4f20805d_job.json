@@ -1,0 +1,18 @@
+{
+  "name": "H080-free275-two-accepted-steps-and-3827-paired-tiles",
+  "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free275_continue_two_accepted_steps_and_3827_paired_tiles_4f20805d.json",
+    "--plan-sha256",
+    "ebc5e622482f35dd527bd29a387e51a0d6d241a4366a93826d2faeeb2e4cab3f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
