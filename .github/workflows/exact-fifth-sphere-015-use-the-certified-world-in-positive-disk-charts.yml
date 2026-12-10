@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_joint_lipschitz_extension_of_all_terminal_waist_marks_through_the_true_initial_cap_material_path_network.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_registered_spatial_chord_endpoints_on_the_actual_cap_with_full_spline_second_difference_bounds_and_curvature_exchange.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_initial_cap_and_the_whole_registered_movie_by_one_bounded_material_cartesian_field_with_a_fixed_terminal_surface.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_registered_cartesian_macro_cap_with_paired_three_dimensional_chord_windows_and_local_curvature_jets.py
