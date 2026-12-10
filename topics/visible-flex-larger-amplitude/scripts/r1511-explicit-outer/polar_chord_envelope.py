@@ -37,7 +37,8 @@ def ease(x,n):
     # endpoint ranges with the selected polynomial on this closed cell.
     def val(u):return E*u**4*(arb("2.5")-3*u+u*u)
     def speed(u):return u**3*(10-15*u+6*u*u)
-    v=join(val(lo(t)),val(hi(t)));d=join(speed(lo(t)),speed(hi(t)))
+    left=max(ZERO,lo(t));right=min(ONE,hi(t))
+    v=join(val(left),val(right));d=join(speed(left),speed(right))
     return (v if n==0 else 1-E-v)/(1-E),d/(1-E)
 
 
@@ -103,7 +104,7 @@ def advance(N,C,lam,trace_and_difference):
         if lo(g)>0:peak=topmin(peak,(C/lo(g)).atan())
         # height'=sin(eta); nonnegative upper bound, including a free
         # upper cap pose whose mean rise is at most cap_start().
-        v=ONE if peak>=PI2 else hi(peak.sin())
+        v=hi(peak.sin()) if peak<lo(PI2) else ONE
         height=hi(height+max(v,ZERO)*step)
         eta=topmin(PI2,eta+slowdown*(step if slowdown>=0 else low))
         if lo(g)>0:eta=topmin(eta,(C/lo(g)).atan())
