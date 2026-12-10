@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [裁口整卷盘](results/R940-a-new-cropped-nonround-rolled-disk-has-a-whole-tube-and-passes-the-primary-four-ball-bisector-test-at-every-radius-and-phase.md)与[双刚口闭球](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)分别具有全时法管 $.873,.862$、初径至多 $8.72,8.60$，保留同相两号材料位移和非恒像。后一真物的两负脐分别唯一，去标后两脐间距仍增 $>.0298$；双岸边链分别刚动，四法球和垂分面初筛全半径均过。需改两岸间余盘的真实位置和标记以实现一个固定度量。
+
 - [十五边域、异号曲率活动片与闭法管](results/R940-a-nonround-material-domain-has-a-common-planar-port-and-a-helicoidal-port-with-a-genuinely-moving-curved-extension.md)。相位 .86 的滚柱活动多边形接入具有固定内禀度量的非刚 Bour 小片。同一闭球族整时 reach≥.873、初径≤8.72，同相两号材幅都大于 .3D₀，像也改变。其余四段口各有外深 .15 可用。[四法球及垂分面](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)随后严排了这个已定运动的任一整面补法。
 
 - [卷盘的运动非径小片、双足与整管](results/R940-a-short-rolled-disk-carries-a-moving-nonradial-cap-of-finite-positive-and-negative-curvature-with-a-complete-two-sided-tube.md)。早期短盘在任意闭补面下被两足排除；新盘裸体上有真正活动的正负曲率凹片，整时 reach 至少 .9748、初径至多 9.746，终相两号材料幅均超过 .3D₀，外环固定度量仍待接合。
