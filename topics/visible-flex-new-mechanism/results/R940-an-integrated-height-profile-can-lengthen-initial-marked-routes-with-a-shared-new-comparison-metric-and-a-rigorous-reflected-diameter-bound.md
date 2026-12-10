@@ -54,3 +54,23 @@ $$
 $$
 Indeed Schur complementation of the two Loewner pencils gives
 $lA+p^2/(E-ly)\le x\le uA-q^2/(uy-E)$. Intersecting these endpoints with the permitted $x$ interval gives precisely the preceding tests. The objective is convex. With $s=|p|\sqrt l$ and $t=|q|\sqrt u$, its minimizer is the projection of $E(s+t)/(us+lt)$ onto the allowed interval. When $s=t=0$ any point of the interval minimizes. At zero tolerance it is enough and necessary that $C=D$, $A\in[x_l,x_u]$ and $E\in[y_l,y_u]$. The implementation reports the independently adjustable pointwise slope test separately from the physical single functions, diameter, and focal constraints. Nearly parallel numerical covectors are excluded from this calculation.
+
+
+## Every pair of initial waist arcs and every final arclength registration
+
+Use upper lengths of actual material cap paths as graph edges. Include the successive arcs of the initial waist itself. Write $D_{ij}$ for shortest-path lengths in this graph. For two boundary intervals of lengths $h,k$, each between consecutive vertices, let $D_{00},D_{01},D_{10},D_{11}$ denote the four corner-to-corner graph distances. The largest possible upper estimate for an initial intrinsic distance obtained by passing through these four corners is exactly
+$$
+\frac{h+k+\min(D_{00}+D_{11},D_{10}+D_{01})}{2}.
+$$
+Indeed, from offsets $x,y$ in the two intervals take the minimum of the four corner routes. Equality in the opposing pairs occurs at
+$$
+x=h/2+(D_{11}-D_{01}+D_{10}-D_{00})/4,\qquad
+y=k/2+(D_{11}-D_{10}+D_{01}-D_{00})/4.
+$$
+The triangle inequalities for the graph edges of lengths $h,k$ put this point inside the rectangle. Maximizing the displayed bound over the two intervals gives an upper estimate $U$ for the intrinsic diameter of the entire initial waist measured through the cap. Every physical terminal waist chord has length at most $KU$ under any onto waist registration of intrinsic distortion at most $K$. With the initial induced metric as exact target, $K=\sqrt{1+\varepsilon}$. If both true metrics fit an arbitrary common comparison with relative error $\varepsilon$, take $K=\sqrt{(1+\varepsilon)/(1-\varepsilon)}$.
+
+Equal true perimeters $P$ give a stronger joint test. In common arclength, the inverse registration of either degree has the form $\pm s+\alpha+e(s)$ with $2\|e\|_\infty\le P(K-1)/(K+1)$ after centering its lift. Indeed its signed derivative lies between $1/K$ and $K$ after orienting the target, and the oscillation of a periodic function with derivative in $[-(1-1/K),K-1]$ is at most the displayed quantity. For each terminal marked pair, divide its spatial chord by $K$ and subtract the minimum of its four initial corner routes at positions $\pm s_i+\alpha,\pm s_j+\alpha$. Include the shorter boundary arc as another route. Between successive boundary-vertex crossings, the largest deficit of the whole list is the maximum of three affine functions with slopes $-2,0,2$. Its minimum is attained at the intersection of the two sloped lines clamped to the interval, or anywhere the constant dominates. Minimize over all crossing intervals and both signs and deduct $P(K-1)/(K+1)$ for the two endpoint errors. A strictly positive result with outward path-length bounds excludes every such waist clock. Exact arclength slopes here follow from the actual boundary first forms. If a registration can carry the waist to a different curve, this boundary argument does not apply.
+
+For directed verification of the phase test, use a common unit circumference and bracket the true normalized vertex positions within $\eta$ of the chosen vertex positions. Compute the graph distances with true upper edge lengths. Price the nominal arc legs with an upper perimeter $P_+$ and add $4P_+\eta$ to the two-foot allowance. Each terminal mark and each chosen initial vertex can move by $P_+\eta$ on its circle. The triangle inequality gives this bound even if a true vertex crossing falls into a neighboring nominal interval.
+
+The implementation uses the actual initial cap paths and the changed terminal waist positions. Its current Gauss path lengths give a floating-point diagnostic until independently enclosed lengths replace them. The same formulas then apply without changing the physical world or the test marks.

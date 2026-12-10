@@ -217,6 +217,86 @@ def solve_direction(W,rim,co,c,m,sigma,P0,H,kept,directed,budget,trust):
     cc=np.vstack((0.*c[0],(sol.x[:D]-sol.x[D:2*D]).reshape(n,d)))
     return cc,dict(total_rows=len(rhs),predicted=sol.x[-5:].tolist(),objective=float(sol.fun))
 
+def periodic_shift_envelope(D,arcs,terminal,inflation):
+    """Exact all-shift minimization for the finite real path data and arclength phase nodes."""
+    from scipy.spatial.distance import pdist
+    n=len(arcs);s=np.r_[0.,np.cumsum(arcs)];P=s[-1];u=s[:-1]
+    i,j=np.triu_indices(n,1);chord=pdist(terminal)/inflation
+    along=np.minimum(u[j]-u[i],P-(u[j]-u[i]))
+    constant=float(np.max(chord-along))
+    ans=[]
+    for sign in (1,-1):
+        cuts=np.unique(np.r_[0.,P,np.mod(u[:,None]-sign*u[None,:],P).ravel()])
+        best=(np.inf,0.,0);nc=0
+        for a,b in zip(cuts[:-1],cuts[1:]):
+            if b<=a:continue
+            m=(a+b)/2;v=np.mod(m+sign*u,P);idx=np.clip(np.searchsorted(s,v,'right')-1,0,n-1)
+            x=v-s[idx];nx=(idx+1)%n;h=arcs[idx]
+            # Initial rim points move with +1 in the common shift in both orientation classes.
+            minus=float(np.max(chord-D[idx[i],idx[j]]-x[i]-x[j]))
+            plus=float(np.max(chord-D[nx[i],nx[j]]-(h[i]-x[i])-(h[j]-x[j])))
+            flat=max(constant,float(np.max(chord-D[idx[i],nx[j]]-x[i]-(h[j]-x[j]))),
+                     float(np.max(chord-D[nx[i],idx[j]]-(h[i]-x[i])-x[j])))
+            d=float(np.clip((minus-plus)/4,(a-b)/2,(b-a)/2))
+            peak=max(flat,minus-2*d,plus+2*d);nc+=1
+            if peak<best[0]:best=(peak,m+d,nc)
+        ans.append(dict(orientation=sign,least_worst_additive_route_defect=float(best[0]),
+                        optimizing_arclength_shift=float(best[1]),phase_intervals=nc))
+    # If an inverse material registration has slopes in [1/b,b], its oscillatory remainder
+    # after the best shift is at most P(b-1)/(2(b+1)). Two evaluated feet spend twice that.
+    drift=P*(inflation-1)/(inflation+1)
+    return dict(free_initial_and_terminal_relative_metric_budget=1e-6,endpoint_pair_drift_allowance=drift,
+                permitted_intrinsic_distortion=inflation,orientations=ans,
+                numerical_margin_after_arbitrary_waist_clock=min(v['least_worst_additive_route_defect'] for v in ans)-drift)
+def boundary_path_envelope(graph,rim,world):
+    """Largest initial rim distance allowed by actual cap routes for any onto rim registration."""
+    from scipy.sparse.csgraph import shortest_path
+    y=np.asarray(graph.y);v=np.mod(graph.v,1.)
+    edge_ids=np.flatnonzero(y==0.)
+    boundary=edge_ids[np.argsort(v[edge_ids])]
+    angles=TAU*v[boundary];widths=np.diff(np.r_[angles,angles[0]+TAU])
+    if len(boundary)<5 or np.min(widths)<=0:raise ValueError('missing cyclic initial waist vertices')
+    def arc_lengths(order):
+        nodes,weights=np.polynomial.legendre.leggauss(order)
+        u=angles[:,None]+widths[:,None]*(1+nodes)/2
+        tangent=rim.rim(u.ravel(),0.)[:,1].reshape(u.shape)
+        return (np.abs(tangent)@weights)*widths/2
+    arcs=arc_lengths(31);arc_check=arc_lengths(18)
+    # The actual path data are quadratures. No directed conclusion follows until upper enclosures replace them.
+    n=len(y);adj=np.full((n,n),np.inf);np.fill_diagonal(adj,0.)
+    np.minimum.at(adj,(graph.i,graph.j),graph.L);np.minimum.at(adj,(graph.j,graph.i),graph.L)
+    following=np.roll(boundary,-1)
+    np.minimum.at(adj,(boundary,following),arcs);np.minimum.at(adj,(following,boundary),arcs)
+    dist,previous=shortest_path(adj,directed=False,indices=boundary,return_predecessors=True)
+    D=dist[:,boundary];d10=np.roll(D,-1,axis=0);d01=np.roll(D,-1,axis=1);d11=np.roll(d10,-1,axis=1)
+    h,k=arcs[:,None],arcs[None,:]
+    cap=(h+k+np.minimum(D+d11,d10+d01))/2
+    x=(2*h+d11-D+d10-d01)/4;yoff=(2*k+d11-D+d01-d10)/4
+    if np.min(np.stack((x,h-x,yoff,k-yoff))) < -2.e-11:raise ArithmeticError('boundary arc metric inequality')
+    i,j=np.unravel_index(np.argmax(cap),cap.shape);count=len(boundary)
+    def path(a,b):
+        first=int(boundary[a]);row=int(a);cur=int(boundary[b]);out=[cur]
+        while cur!=first:
+            cur=int(previous[row,cur])
+            if cur<0 or len(out)>n:raise ArithmeticError('unreachable cap route')
+            out.append(cur)
+        return out[::-1]
+    upper=float(cap[i,j]);samples=np.arange(513)/513
+    terminal=world.any(1.,np.c_[np.zeros(len(samples)),samples]).z[:,0]
+    from scipy.spatial.distance import pdist
+    chord=float(np.max(pdist(terminal)))
+    ratio=chord/upper
+    z=world.any(1.,np.c_[np.zeros(len(angles)),angles/TAU]).z[:,0]
+    phase=periodic_shift_envelope(D,arcs,z,np.sqrt((1+1e-6)/(1-1e-6)))
+    return dict(complete_arclength_registration=phase,initial_rim_intrinsic_upper_from_quadrature_paths=upper,
+                actual_terminal_rim_sampled_chord=chord,all_rim_registrations_necessary_length_ratio=ratio,
+                common_free_metric_necessary_relative_error=max(0.,(ratio**2-1)/(ratio**2+1)),
+                initial_induced_metric_necessary_relative_error=max(0.,ratio**2-1),
+                max_arc_quadrature_difference=float(np.max(abs(arcs-arc_check))),
+                worst_arc_ids=[int(i),int(j)],physical_offsets=[float(x[i,j]),float(yoff[i,j])],
+                boundary_graph_ids=boundary.tolist(),arcs=arcs.tolist(),corner_upper=D.tolist(),
+                maximizer_corner_routes=[path(a,b) for a in (i,(i+1)%count) for b in (j,(j+1)%count)])
+
 def main(root,aux,out):
     import json
     W,rim,old,tab,five=restore(root,aux)
@@ -269,7 +349,9 @@ def main(root,aux,out):
         result['all_cylindrical_generators_at_held_cap_points']=dict(worst=worst,phases=summary)
         old=result['contact'];result['contact']=max(old,worst[0]);result['score']+=1.5*(result['contact']-old)
         return result
-    cur=audit(V,19,39,109,(19,49),8);record['base_working_price']=cur;stamp()
+    cur=audit(V,19,39,109,(19,49),8);record['base_working_price']=cur
+    record['initial_rim_registration']=boundary_path_envelope(P0,rim,V);stamp()
+    print('WHOLE RIM PATH ENVELOPE AND ALL ARCLENGTH SHIFTS ON THE ACTUAL STORED INITIAL CAP',record['initial_rim_registration']['initial_rim_intrinsic_upper_from_quadrature_paths'],record['initial_rim_registration']['complete_arclength_registration'],flush=True)
     trust=.023
     for it in range(5):
         candidate,model=solve_direction(W,rim,co,c,m,sigma,P0,None,kept,directed,budget,trust);record['latest_model']=model;stamp()
@@ -291,7 +373,7 @@ def main(root,aux,out):
                 print('TRUE SIGNED MACRO WAIST AND WHOLE POLAR WORLD ACCEPTED AT ALL THE MATERIAL TIME KNOTS',row,flush=True);break
         trust=min(.037,trust*1.16) if accepted else .42*trust
         if trust<.001:break
-    final=audit(V,37,68,203,(29,77),24);record.update(independent=final,kept=[[t,*p] for t,q in kept.items() for p in sorted(q)]);stamp()
+    final=audit(V,37,68,203,(29,77),24);record['terminal_rim_registration']=boundary_path_envelope(P0,rim,V);record.update(independent=final,kept=[[t,*p] for t,q in kept.items() for p in sorted(q)]);stamp()
     print('INDEPENDENT SIGNED WHOLE-TIME ANGLE CONTROL AND EVERY REAL WORLD TEST',len(record['steps']),final['gram'],final['focus'],
           final['contact'],final['network_peak'],final['energy_peak'],final['worst_focal'],flush=True)
 if __name__=='__main__':main(*(Path(p) for p in __import__('sys').argv[1:4]))

@@ -6,7 +6,7 @@ from scipy.interpolate import BSpline
 from pathlib import Path
 from copy import copy
 from r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap import (
-    make_fields,DiskWorld,DiskAudit,Extension,TIMES,TAU,bank,at,tensor,Points,restore,Paths)
+    make_fields,boundary_path_envelope,DiskWorld,DiskAudit,Extension,TIMES,TAU,bank,at,tensor,Points,restore,Paths)
 from r940_install_the_equal_arclength_waist_frame_of_the_changed_initial_world_on_the_complete_registered_spatial_chord_movie import CommonLengths
 from r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances import WaistContacts
 class HeightProfile:
@@ -311,6 +311,9 @@ def main(root,aux,out):
         trust=min(.34,1.15*trust) if good else .38*trust
         if trust<.015:break
     route=RouteTable(body,profile,data,19,limits);final=audit(c,route,33,62,181,(27,67),21)
+    last=PhysicalHeight(body,profile,c);envelope=boundary_path_envelope(route.graph(last,data),rim,last)
+    record['terminal_rim_registration']=envelope
+    print('FREE INITIAL INDUCED METRIC PATH ENVELOPE FOR ALL TERMINAL WAIST CLOCKS',envelope['initial_rim_intrinsic_upper_from_quadrature_paths'],envelope['complete_arclength_registration'],flush=True)
     record.update(independent=final,initial_diameter_certificate=profile.primitive_certificate(c[0]),
                   kept=[[t,*p] for t,a in kept.items() for p in sorted(a)]);stamp()
     print('INDEPENDENT NEW INITIAL WORLD AND ALL MACRO WAIST AND TWO-SIDED CAP CONTACT PRICES',len(record['steps']),final['gram'],final['focus'],final['contact'],final['network_peak'],final['energy_peak'],final['cylindrical_window'],flush=True)
