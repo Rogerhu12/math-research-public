@@ -194,3 +194,5 @@
 - [分片1/4](results/R940-a-transverse-position-gap-separates-gauss-sheets-while-preserving-every-doubly-normal-chord-of-the-original-torus.md)48537267476同初g上峰.93374785、H跨.13797137、有限焦.99948226；两宏>.30022320/.56856770D₀，δE>.17555852，整分片间隙/管未证。
 
 - [加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)：N·AY在真边正，Yz正、两镜且偏心支持时延到全正帽。A轨道同时排所有内外平行面碰撞，不需普通径向正。
+
+- [两个真实调和峰与一个冻结张量同时下降](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。3/8 物理步使独立峰低于 .330375，较强调和比仍迫使共同误差大于 .05086228。
