@@ -8,13 +8,9 @@
 
 ## A root：真推进和整盘共度量
 
-[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/2160c853bd3c1abf830c007f0829ee1764495740/topics/visible-flex-new-mechanism/HANDOFF.md)。[长时钟](notes/2026-12-10-characteristic-arrival-and-both-mirror-payments-sacrifice-the-sixth-turn-on-independent-refinement.md)两镜过、细网竖绕退2，[四口](notes/2026-12-10-all-four-real-pole-translation-polygons-have-index-minus-one-throughout-their-entire-height-window.md)水平投影全高−1。转三段两网同价。另接[同物正负盘](scripts/r940_differentiate_the_two_developed_bands_and_the_whole_physical_disk_in_the_same_step.py)及[字面闭合](results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md)，并求单座非镜整盘。
+[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/d34aae6f0a44cef1ad6874373bd67205150344f8/topics/visible-flex-new-mechanism/HANDOFF.md)。[正盘](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)须跨层同时配对；[极投影负层](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)用[峰导数](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)反求。单圆座另已上整盘无镜求解。下方同解独谱.088307、焦1.02020，按字面二喷定位。
 
-[多层配对](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)。
-
-[肩内极值](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)：若外绕−1、极绕≥3、其余零点正则，须至少4个真实负曲率极值。
-
-[单峰递减](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)：在指定支撑及单峰假设下，经向导数由正到负对应绕数−1到3；改真末口。
+[联解两肩真盘](notes/2026-12-10-a-coupled-meridian-update-buys-real-gram-reduction-at-the-cost-of-an-interior-focal-maximum-near-the-outlet.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
