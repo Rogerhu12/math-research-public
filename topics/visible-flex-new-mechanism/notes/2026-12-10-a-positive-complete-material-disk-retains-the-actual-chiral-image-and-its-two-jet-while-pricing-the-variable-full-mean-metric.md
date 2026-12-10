@@ -321,3 +321,19 @@ All eight steps and the true geometry/energy branches remain in artifact **16371
 Elapsed science time is **2996.156611368 seconds**. The previously certified polar material matrix belongs to 2e7b42d1 and must be recomputed from the new polar first jet before application to this endpoint.
 
 This run still supplies no single frozen initial metric for all times, no whole normal tube, and no fixed-object refinement to the solver limit. The physical terminal-diameter ceiling used here is a construction restriction; the README budget itself constrains only the initial D0. A successor may release the terminal diameter while separately paying the actual initial reference and its radius requirement.
+
+
+## 2026-12-10 08:45 UTC：真实三图末物只收四步，第五次尝试暴露旧场新峰
+
+源 `eb9ebecc7777503a93c22b55ba6505504c734e35`，触发 `466c16251b724a8e1c724cfa1fb18a9444fd0cfa`，[原生48483485279](https://github.com/Rogerhu12/math-research-public/actions/runs/48483485279) / J148936565736 / art16384916609。ZIP 3028555 B，SHA256 `85f32a11b4e075d18fd9bf6b7f2d8388e113d1e9a81df07e62d07da69391be12`，科学段9845.654283004 s。恢复八步末场defda36f、两库和试峰，在2e7完整物上继续1180列真位移，三个实际正材图固定。完整均值谱导、真实几何导和新能导的数值差分误差分别2.643e−8、1.477e−9、1.120e−8以内。每步最大信赖2，以下四步均为几何修复步。
+
+|新步|折半次数|接受当次最大焦|组合目标|实际物SHA256|
+|---|---|---|---|---|
+|0|4|0.9930790412851374|0.2068684232811533|`aa6fcd12cb0e7abcb366369e15e0b2fe04884c19e830e743db88ad8490d301c0`|
+|1|4|0.9925015257905029|0.2069559440786195|`9ffda8d1f083969dd609bce7e4c93dd085472ef803069ff8b721634077fd3516`|
+|2|2|0.9919429295988798|0.20643093520607447|`9a66b5978413a7bb015726adaac087e5b3183f3d1a3358a0ed6015fa416ad2d8`|
+|3|1|0.9908918970448369|0.20564744939697377|`b6f3da0feba0d265a208a668d20bf2998d8d6f09f3c4c25f6511a5afeae8e39c`|
+
+第五步无接受，未进行第六步。后续试场所留地址令末次同场复价在工作467295足（保留15855）发现 **.9971285441901077**，(y,u)=(.5946035575013563,4.99571021079655)，高于接受记录及.99修复靶；P=.010479308917288929，径代理2.862835206509809。独立918945足（保留7287）另得焦.9908918970448234，(y,u)=(.5755345593371204,5.0201732439110796)，最大未消坐标步.00004817211502683。须把工作新峰及两库全部送入下一次求解，不能只继承较小的独立价。未得连续管。
+
+末次工作/守卫谱.2056474494/.2021503951，独立相对完整角均值谱 **[.8006298099039627,1.203887526297742]**，峰.20388752629774198，RMS .12394761404637。独立12模能谱[.9610876647946588,1.0406205690799883]。这些数不是f349固定度量价格。实际末场 `actual-final-joint-energy-physical-cap.npz` 12380 B，SHA256 `b6f3da0feba0d265a208a668d20bf2998d8d6f09f3c4c25f6511a5afeae8e39c`；独立网格 `actual-independent-joint-energy-cap-mesh.npz` 2935983 B，SHA256 `156e7e41b0e61a1660b18e633adc9f0ed2fe18f6ba2b89656cc928efaaf20c7e`。后续从此末场和实际保留足继续，不重复已做的八加四步，不挪用51d4线的结果。

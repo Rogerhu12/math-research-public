@@ -15,27 +15,19 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：紧凑实场与完整手性帽
+## A root：精确实装、紧凑与手性两线
 
-[整期实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)D<9.906、球.9908、双宏过，尚开边。
+[完整前H](notes/2026-12-10-handoff-before-the-actual-four-step-joint-return-and-the-complete-nonparallel-period.md)保源、父件、输入输出及旧结论，旧步勿重算。
 
-[带权新出口](results/R940-an-exact-weighted-transfer-carries-the-whole-clipped-rim-to-a-flat-material-exit-with-nonparallel-rulings.md)完整截弧全相精确共g，混曲率三阶非零，须续闭合与厚度。
+[精确实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：421399ce带权截弧共g，平直出口混曲率三阶非零；fa4f8577接W=.15全螺旋周期，初径<9.906、双向球.9908、标>2.982138、像>.5726，仍有开边与分件。继续真实出口外帽/余边。纵平行及正则共主路已排。
 
-共主网亦退平面。[平行切线双点核](results/R940-transverse-two-point-gram-transport-forces-the-whole-parallel-tangent-continuation-to-stay-planar.md)逼平面，含平直段。
+[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445续12步。
 
-[切换前完整H](notes/2026-12-10-handoff-before-paired-physical-oracles-and-compressed-initial-reference.md)保所有父场、真实回件和已退路线；不重旧步。
+初球[真硬g₀](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)48497095494/art16376464588 f349/报告2a9fe789全证D₀<2.857591946、reach≥.286。误钟d780退。604硬与柱过；圆初量规一个对齐下双硬柱<.8123，需外帽宏标；非圆自移须其自体D₀与管。
 
-[紧凑链](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：合格基线0a95(q=.076/K24N260，闭Gram5.77354e−7/弦.0404042)，512/768位已证残非算术。6fe4f308/48482833905/art16372367481真K48+6径控线残.33456，三内部步返394f3bab、闭Gram1.09005e−6失败；471b13e4/48489532594/art16376470615从394收四真步返7dc603，闭Gram1.86444e−7过、独PDE2.10772e−5转mode16、连接9.85477e−5未闭；新64ef8c78只接7dc603，三喷分解完整矩阵，48498824445核复步续12步；旧0a95保留，更大幅未跑。
+[双格物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)48491184885/art16381295027返51d4a966，焦.984181802、变均值独谱.291748689；36021578/48504706316恒等材图重建能与形导，固定f349联合。
 
-[物理链](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：2e7旧基线独谱.326119/焦.980873；23步207焦1.011895、6步eaa3d60b独焦1.016645；14c07cb2/48491184885/art16381295027逐候选双完整格六新步返51d4a966，工作/第三格留27552/27713足，焦.984181802、P.010628743、D2.842896784，变均值独谱.291748689。非全域管。36021578/48504706316接51d4及两库，恒等材图重建12能导，对f349真固定g₀做1180物/364材联合校正；不借2e7三图。
-
-[完整材图/能链](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：82e97三正图同2e7像，密独谱.209640924；1180实际形导FD6.4e−10。39149a16/48475047335/art16371010943八新物步返defda36f，独谱.20680110、能[.96094815,1.04077128]、焦.99494832、D2.85629025；eb9ebecc/48483485279从defda及6952/127足先修焦再6步，终物D限3.05、初D0≤2.86另付。新初球已严证，待实际joint回件后接 **5985b3bd** 的固定g₀物/正材图联合（完整δg₀=0、每步双物理格），不重八步。
-
-[初参照记录](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：原a=.05角均值细D2.84887386/谱.32313585。[首显式d780](results/R940-the-first-explicit-compressed-initial-sphere-has-a-complete-normal-tube-but-an-incompatible-waist-clock.md)48492773717/art16375930998全783叶证D<2.858407602/reach≥.286，却有单位腰速55744/75625精确谱差，禁作共同g₀。新[f349保护初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)f1687911/48497095494/art16376464588，496外胞全过，加解析硬/柱得D0<2.857591946、reach≥.286；原硬g不动，含腰终谱.32106303；联合固定f349/报告2a9fe789。[圆初量词](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)全柱双硬同对齐<.8123，门>.81485；圆初要外帽宏标，非圆自移须自体D₀/管。
-
-[604硬区/柱连续证](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)48485968673/art16371034908全1191936胞0余，ρ|κ|<.911833、P>.184234、D<2.794008；外帽及整时族未付。
-
-[新交点](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)变角同剖面真拼接、单面长度已证；[正规闭轨](results/R940-the-true-curved-cylinder-weld-propagates-one-planar-axis-and-excludes-a-closed-regular-profile-affine-train.md)已排，改非平面传递。
+[三图线](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)2e7+82e97→defda八步→eb9ebecc/48483485279/art16384916609四真步返b6f3da0f；拒五暴露焦.99712855（非.990892）、谱.20388753。只接此件15855/7287足，5985b3bd固定f349双格物/材联合；不借51d4。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
