@@ -191,7 +191,13 @@ def main():
     macro=[endpoint_bounds(A,row[-1]) for row in bank]
     valid=[i for i,v in zip(eligible,feet) if i and v[2:].max()<1. and min(macro[i][0])>arb('.3') and macro[i][1]>0]
     selected=min(valid,key=lambda i:held[i,:2].max()) if valid else 0
-    info=dict(parent=ID,world=A.world,target=A.ref.sha,initial_D=str(A.D),signed=[str(z) for z in macro[selected][0]],image=str(macro[selected][1]),
+    identity=hashlib.sha256(A.world.encode()+clock.tobytes()+bank[selected].tobytes()).hexdigest()
+    num=bank[selected]
+    low=min(int(np.min(num[:,i]-abs(num[:,j])-abs(num[:,k]))) for i,j,k in ((0,3,4),(1,3,5),(2,4,5)))
+    high=max(int(np.max(num[:,i]+abs(num[:,j])+abs(num[:,k]))) for i,j,k in ((0,3,4),(1,3,5),(2,4,5)))
+    if low<=-DEN:raise ArithmeticError('lost the whole-time ambient Cholesky chart')
+    info=dict(parent=ID,input_world=A.world,world=identity,target=A.ref.sha,initial_D=str(A.D),
+        all_time_affine_eigenvalue_numerators=[DEN+low,DEN+high],affine_denominator=DEN,signed=[str(z) for z in macro[selected][0]],image=str(macro[selected][1]),
         terminal_marks=[[list(map(str,sign)),str(im)] for sign,im in macro],
         minimum_six_integral_response_singular_value=min(z[3] for z in models),numerical_six_integral_log_target_radius=min(z[4] for z in models),
         minimum_four_integral_response_singular_value=min(z[0] for z in models),numerical_four_integral_log_target_radius=min(z[1] for z in models),
