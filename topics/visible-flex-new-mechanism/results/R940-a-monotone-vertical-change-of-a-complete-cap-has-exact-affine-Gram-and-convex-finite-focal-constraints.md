@@ -26,3 +26,39 @@ Write $G_v=(G-P)+vP$, where both summands in the split before multiplication by 
 For the ordinary centered unit support on the changed sphere, put $b_h=XN_x+YN_y$. The exact condition is $b_h\sqrt v+N_z\psi(z)>r\sqrt{(1-a)v+a}$. On a common positive range for $v$, secants and tangents bound the square root affinely. Choose the lower or upper bound in each term according to the sign of its coefficient, using $N_z\operatorname{sign}(z)$ on $\int_0^{|z|}\sqrt{v(u)}\,du$. The integral of the affine bound is available from the exact spline antiderivatives. Use an upper tangent for the square root on the right. The resulting sufficient support constraint is affine. For an entire closed sphere, strictly positive support of all parallels and strict two-sided focal bounds give the global normal tube by radial projection and monotonicity; this conclusion requires both conditions throughout the entire sphere.
 
 The first restored numerical tables had transverse errors $.03094784$ and $.03114894$. Run 48494138942 stopped at the first solver input because its retained index set was passed directly to NumPy. It accepted no physical step. The corrected source enumerates those indices explicitly and uses the same actual initial surface's sharpened radius $.206213$.
+
+## Changes of the horizontal plane along the vertical coordinate
+
+Write an old point as $(x,z)$ with $x\in\mathbb R^2$. Consider the single ambient map
+$$
+\Phi(x,z)=(A(z)x+d(z),\psi(z)),\quad M=A^TA,\quad C=A^TA',\quad b=A^Td',\quad w=(\psi')^2.
+$$
+Here $M\succ0$, $\psi'>0$, and $C=M'/2+\alpha J$ with $J$ the standard skew matrix. Conversely these data reconstruct the map by $A'=A^{-T}C$, $d'=A^{-T}b$, $\psi'=\sqrt w$ and one initial frame. Indeed $(A^TA)'=C+C^T=M'$. Uniform positive and bounded $M,w$ on the whole vertical line give an ambient diffeomorphism when the profiles are extended with two constant tails and $\psi$ is onto. A tail with $M=I,b=C=0,w=1$ can carry a constant rigid motion. Choosing the map itself to be the identity on the central open strip fixes both marked waist jets. On the reflected cap use the same horizontal map at $|z|$ and the odd vertical position.
+
+At a point set $q=Cx+b$. In material coordinates the complete first form is
+$$
+G'=dx^T M\,dx+2\operatorname{sym}((dx^Tq)\otimes dz)
+   +(w+q^T M^{-1}q)\,dz^2 .
+$$
+The upper Loewner inequality against a fixed form is an affine Schur complement in $M,C,b,w$ and the comparison tolerance. More precisely, if $G_a$ is the displayed form with $q^TM^{-1}q$ omitted, the upper block matrix has diagonal blocks $(1+\epsilon)g_*-G_a,M$ and off-diagonal block $dz\,q^T$. For the lower inequality one may substitute $2v^Tq-v^TMv$ for the fractional term using any fixed $v$. The pointwise restoring value is $v=M^{-1}q$. On $\ker dz$, $G'=dx^TM dx$, so the horizontal part of the old fixed-direction obstruction becomes a physical control.
+
+Let the old Euclidean unit normal be $(n,n_z)$, $m=M^{-1}n$, $k=n_z-m^Tq$, and $s^2=n^Tm+k^2/w$. The new unit normal is $(A^{-T}n,k/\sqrt w)/s$. The two signed focal forms are $sG'\pm r\widetilde B$, with
+$$
+\widetilde B=B+2\operatorname{sym}((dx^TC^Tm)\otimes dz)
+  +\left[m^T(C'x+b'-C^TM^{-1}q)+\frac{k w'}{2w}\right]dz^2.
+$$
+This follows by applying the unnormalized new normal to $D\Phi\,d^2F+D^2\Phi[dF,dF]$. The first term gives exactly the old second form. The second uses $A''=A^{-T}(C'-C^TM^{-1}C)$ and $d''=A^{-T}(b'-C^TM^{-1}b)$. Thus both tensors are local in the control jets even when the physical positions require integration. True supports, both rolling distances, initial diameter, and the marked displacements must use the integrated physical positions.
+
+One directly integrable subfamily uses $A=I+U(z,t)$ and $d=0$, composed after any saved vertical change. If the four entries of $U$ are convex spline combinations of controls bounded by $0.075$ in absolute value, then $\|U\|_2\le0.15$ on the entire line. Three vanishing endpoint control rows of a cubic spatial spline permit extension by zero in $C^2$. Piecewise linear interpolation of whole control arrays in time is continuous in this spatial topology. In fixed material coordinates, a finite change of $U$ gives a single physical displacement linear in the new coefficients, including all six position jets. For a whitened base coframe $T$ and its change $D$, impose $\sigma\ge\|D\|_F^2$ at each active site and
+$$
+(1-\epsilon)I\preceq TT^T+TD^T+DT^T,
+\qquad TT^T+TD^T+DT^T+\sigma I\preceq(1+\epsilon)I.
+$$
+Both are sufficient finite inequalities at those sites. The change in focal forms and support must still be checked on the recomputed six actual physical jets. The general slab formula and these enclosures do not supply a common metric for the complete movie.
+
+For a stronger height-only test allow *arbitrary* new horizontal positions. Suppose the new height is $\psi(z)$ and the target is the initial physical $g$. Write $D=\nabla^2_g z$ in any orthonormal $g$ frame. The Darboux equation for the planar development requires at every point
+$$
+[\det D+K_g|dz|_g^2]w+\tfrac12\,\operatorname{cof}(D)(dz,dz)w'=K_g,
+\qquad w|dz|_g^2\le1 .
+$$
+It follows by expanding the determinant of $\sqrt w\,D+(w'/2\sqrt w)dz^2$. Every point on one physical height level shares the same two scalars $w,w'$. Both columns can be evaluated directly from the six position jets of the initial world and the height jets of the candidate. At the initial time $(w,w')=(1,0)$ solves all rows. A sampled inconsistency is a diagnostic for this reduction. A uniform $C^0$ metric bound needs additional estimates; the pointwise second-derivative residual alone supplies none.
