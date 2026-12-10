@@ -7,7 +7,7 @@ from exact_periods import Periods
 from fixed_spatial_torus_full_Gram_Gauss_Newton import (load_world,load_actual,accepted,Projector,Frozen,digest,Basis,points,SH,unique_rows,context_at,distances,period_record,report)
 from actual_released_physical_bridges_and_terminal_periods import JointTarget
 from integrable_rotating_cylinder_world import BentPatch,audit,physical_jets,displacement_bound,covariance
-from finite_cylindrical_world_cones import fit,apply,spectrum,shape,period_data
+from finite_cylindrical_world_cones import fit,apply,spectrum,shape,shape_derivative,period_data
 
 EL=3/64;SCALE=2**26
 
@@ -92,6 +92,16 @@ def main():
     vp=period_data(shifted(T,hd,h*u),shapeh,cls)[1];vm=period_data(shifted(T,hd,-h*u),shapeh,cls)[1]
     herr=float(np.max(abs((vp-vm)/(2*h)-dh@u.ravel())))
     if herr>2e-6:raise ArithmeticError(('actual harmonic-response derivative',herr))
+    prices,geom=shape(Y,func,D/10)
+    predicted=sum(shape_derivative(Y,geom,idx,B,D/10)@u[j] for j,(idx,B) in enumerate(gd))
+    plus,ogp=shape(apply(Y,gd,h*u),func,D/10);minus,ogm=shape(apply(Y,gd,-h*u),func,D/10)
+    fix=np.ones(prices.shape,dtype=bool)
+    # A repeated principal curvature need not have a single active eigenvector.
+    sep=geom[2][:,1]-geom[2][:,0];fix[:,:2]=(sep>1e-4)[:,None]
+    fix[:,2:]=(ogp[4]==geom[4])&(ogm[4]==geom[4])&(geom[6]>1e-7)
+    derr=abs((plus-minus)/(2*h)-predicted)
+    gerr=float(np.max(derr[fix],initial=0.))
+    if gerr>1e-3:raise ArithmeticError(('actual focal and stationary contact response',gerr))
     coeff,program=fit(records,patches,ref.period(hgrid),cls,D);del records
     print('genuine global compact cylindrical response',checks,herr,program,flush=True)
     # A positive sampled fixed target is frozen separately for every candidate.
@@ -137,7 +147,7 @@ def main():
         ok=[i for i in tryids if geometry[i].max()<1]
         if ok:chosen=min(ok,key=lambda i:(peaks[i].max(),rms[i],hs[i][1]))
     rec=dict(parent=digest(K),predecessor_selected=sel,fixed_reference_sha=ref.sha,geometry_radius_denominator=10,
-             patch_tests=checks,harmonic_derivative_error=herr,program=program,times=len(alltime),material_sites=len(q),harmonic_grid=shapeh,
+             patch_tests=checks,harmonic_derivative_error=herr,geometry_derivative_error=gerr,matched_geometry_rows=int(fix.sum()),program=program,times=len(alltime),material_sites=len(q),harmonic_grid=shapeh,
              gains=gains,metric_sides=peaks.tolist(),rms=rms.tolist(),original_target_peak=oldpeak.tolist(),period=hs,
              endpoint_bounds=cert,physical_selection=chosen,curvature_and_directed_secants={str(k):v.tolist() for k,v in geometry.items()})
     np.savez_compressed(o/'compact_bent_cylinder_world_and_its_one_per_gain_time_independent_material_tensor.npz',
