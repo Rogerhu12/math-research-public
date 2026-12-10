@@ -13,6 +13,8 @@ $$
 $$
 The compatibility checks are exactly the two displayed Codazzi equations. The free functions are one initial constant for $J^2q$, and a time-dependent translation of $p$ with the corresponding adjustment to $\lambda$. Interpret $s$ as meridian distance, not movie time. For continuous forms satisfying weak Codazzi one can integrate the closed continuous one-forms on rectangles to get the same $C^1$ primitives $p,q$ with $\lambda$ continuous.
 
+The [conservative form on a positive sheet](R940-a-circular-arc-on-a-flat-waist-forces-the-actual-negative-curvature-development-even-for-a-C2-embedding.md) already gives the shared characteristic speeds. Here the position label and a second primitive remove flux derivatives; the signed branches, matching at singular folds and their subsequent use are essential.
+
 ## Exact propagation on each sheet
 
 Use $U(s,p)=u$ on any open sheet $c\ne0$, pulling $q,\lambda$ back to that sheet. With $D=\partial_s+\lambda\partial_p$, the entire system becomes
