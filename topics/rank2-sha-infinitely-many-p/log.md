@@ -425,3 +425,5 @@
 2026-12-10 01:44:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567。对p≡7mod12的全部有限θ，保实际αθ=αθ(u²)、两个primitive因子及任意study导子成本。原扭点和经B/u^(2n)平移组成同一有界整二维测度；坏条件迫首变量二重增广。真μ6平均和互异étale点使所有第二槽系数的原首moment均有p^(n−1)整除，质量在特征零全section为零；仍须实际first-slot支持上的独立非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 01:44:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 02:04:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The true reference normal basis and the integral index of the first anticyclotomic numerator。真CM Galois等变的刚化纤维给首层XB的正规整基；原XC的零迹群环余商恰为πOζ/F(π)Oζ，长度n−1，且v_D(XC)=pq+s+2。完整有限层指数并未排除XC全零或原中央一导零。完整源稿已逐字收录正式证明。

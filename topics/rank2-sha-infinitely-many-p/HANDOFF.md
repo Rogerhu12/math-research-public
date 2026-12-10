@@ -45,3 +45,9 @@
 2026-12-10 01:51:37 UTC，终端恢复后在原生 partial/shallow 工作树 `/workspace/scratch/rank2-sha-root-0152` 实际执行 `git pull --rebase origin main`；已读提交 **fdc98a42ea88b3381efe3eea918fd5a62af9fb95**。根 README blob **b9484a599d60e395cafa7258690df32bca330fc2**、本课题 README blob **b886e004cde6a04de19351954aca986d939db3bb** 均与上次已读相同，差异为空。执行器切换清空了临时内存工作树；此前根代理源稿及登记194均已成功推送。当前稀疏检出保根与课题顶层文件，源稿通过已推送 blob 读取。
 
 登记194五条均成功。新增三条完整源稿是原首反分圆层参考正规基、普通原分布的一元平方及完整紧投影、原首wild行的Gaussian反射与十三比较；正在登记195。原二维截面的第一槽实际只有一条一元线；新增有限角色没有增加独立一导。反射中心原整行必为偶数；非中心行还缺两项实际配对计数的奇偶控制。三个代理继续分别推进原一元导数、全有限Weil graph及原signed theta/底层比较，主目标仍未完成。
+
+### R1566补证：The true reference normal basis and the integral index of the first anticyclotomic numerator
+
+真CM Galois等变的刚化纤维给首层XB的正规整基；原XC的零迹群环余商恰为πOζ/F(π)Oζ，长度n−1，且v_D(XC)=pq+s+2。完整有限层指数并未排除XC全零或原中央一导零。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 02:04:26 UTC，Actions run 48453519033 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d26ebe8e1ccb6c15033759a9706c37a82b4788cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
