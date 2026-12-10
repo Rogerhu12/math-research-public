@@ -14,9 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: [polar-prebent-finite]
+        input: [polar-prebent-checked]
     env:
-      ORIGINAL_BUNDLE: 77d0b357dbe27659cccac55e64cd0ab78ebfcbcc
+      ORIGINAL_BUNDLE: c161f8653fddd2a717c2d6ca5bbcb851d8883d9c
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -57,8 +57,8 @@ jobs:
               assert wrapper['encoding']=='base64'
               data=base64.b64decode(wrapper['content'])
               p.write_bytes(data)
-          assert len(data)==7776
-          assert hashlib.sha1(b'blob 7776\0'+data).hexdigest()=='77d0b357dbe27659cccac55e64cd0ab78ebfcbcc'
+          assert len(data)==8232
+          assert hashlib.sha1(b'blob 8232\0'+data).hexdigest()=='c161f8653fddd2a717c2d6ca5bbcb851d8883d9c'
           print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
           PY
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
