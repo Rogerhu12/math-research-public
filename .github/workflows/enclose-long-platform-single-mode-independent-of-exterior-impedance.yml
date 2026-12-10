@@ -1,8 +1,8 @@
-name: Roll the true elliptic meridians and restore all normal radii on the complete positive exit
+name: Join actual supports with a curvature-preserving maximum after testing the complete elliptic rim
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-single-rolling-caps-with-the-physical-two-axis-generators-and-full-terminal-radii.json
+      - topics/visible-flex-new-mechanism/computations/20261210-projected-physical-axis-generators-on-the-complete-elliptic-cap.json
 permissions:
   contents: read
   actions: read
@@ -14,9 +14,10 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-single-rolling-caps-with-the-physical-two-axis-generators-and-full-terminal-radii.json
+            /topics/visible-flex-new-mechanism/computations/20261210-projected-physical-axis-generators-on-the-complete-elliptic-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -28,9 +29,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py topics/visible-flex-new-mechanism/computations/20261210-single-rolling-caps-with-the-physical-two-axis-generators-and-full-terminal-radii.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py topics/visible-flex-new-mechanism/computations/20261210-projected-physical-axis-generators-on-the-complete-elliptic-cap.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: rolling-elliptic-caps-with-the-complete-terminal-radii
+          name: elliptic-caps-with-projected-axis-centers-and-a-regularized-maximum
           path: report/
