@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-601-preserved-synchronous-frame",
+  "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_601_preserved_synchronous_frame_continuation_4f20805d.json",
+    "--plan-sha256",
+    "d98333d5731c008f9b9e47bccd568b679e9d74b6a2080d2097f689363851f634",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

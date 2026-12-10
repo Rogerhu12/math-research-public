@@ -1,25 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 616,
+  "batch": 617,
   "jobs": [
     {
-      "name": "H080-free50-63steps-i63-170tiles-original-spline-value-reuse",
-      "script": "contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py",
+      "name": "read-H040-return105-after-601-preserved-synchronous-frame",
+      "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d.json",
+        "{task}/parameters/read_H040_return105_after_the_601_preserved_synchronous_frame_continuation_4f20805d.json",
         "--plan-sha256",
-        "63e3c80198e242984723bf2f51d16fd1fb55a7cea205ada3afb7ea19b5d448b6",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "d98333d5731c008f9b9e47bccd568b679e9d74b6a2080d2097f689363851f634",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-after-601-original-spline-value-continuation",
+      "script": "read_H040_soft_free270_original_fine_gram_field_and_shoulder_spline_measurements_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_after_the_601_original_spline_value_continuation_4f20805d.json",
+        "--plan-sha256",
+        "3e5a2776e10b1b5eda288372f5d5122c66caf0ba62ea63bfca48fb34efc3d89d",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

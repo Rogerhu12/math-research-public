@@ -390,3 +390,11 @@ R61两仓真pull06:36:06/06:36:13 UTC、三README同；R62计划07:16:06、真pu
 原i58未完uniform已2067→2218；当前i63方向不变，α1的ordinary ΔΠ=+5.24664756085e−11 Nmm原拒。短步α=.3750357735075112、trial fc1ba2…的uniform170/2218是真正active row3，2048块未完；另两旧partial不续。当前接受场state1959050 B/c41fae76…、方向48905 B/3fa7fbad…、partial32080 B/0af175b4…均来自原归档，详签见原pure。
 
 本批四参数3508 B/321320a2…、1830 B/63e3c801…、557 B/619e13d1…、2428 B/b4222613…已447/428/root整核。numeric相对e301仅四实际恢复键，execution相对446ba4模板仅case/request，future仅真实request/job/execution_plan；未来execution/archive为空。调用610已审b05d2e93/373b95e1原值缓存源码，不换770647数值owner、普通势能差、270min/4环和科学门；既有63场/方向/170块复用。REPORT只更新这一未驻场表行及来源，保护原60820 B/4754 B和25图引用。
+
+## Batch 617 — 两H4正式归档的原读回
+
+[617来源与参数](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。601 run48455453980/source a7244fe5…的两项已正式结束，Step7 failure、10–12success。固定/同步返105 job148842339440的ZIP16376315664/9605849 B/48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9；软指/自由270 job148842339449的ZIP16375387015/3419838 B/bf4cfd74101f382add4b36a7686159da0097a533968cf6241b79ec20dac15d69。根核官方身份、source/大小/digest及固定38f290…的STOP6169 B/62a04830…、6410 B/b04c45c3…；均在原independent scalar材料调用的原时间guard退出。
+
+本批两原reader主体不变；fixed参数2629 B/d98333d5…仅填7c30模板的source/run/job/archive四键，job461 B/a6df9f4c…；soft参数3506 B/3e5a2776…仅填ba9e模板execution/archive两键，job484 B/8a2b0610…。原63/9接受前缀与1261/1460旧未完游标作为比较起点，新的实际步数/场/游标在读回前均未知；不因270分钟、继承STOP或输出路径推定驻定。只读原归档，不派新物理。
+
+R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三README同；79518116…的1548 B/b833d23b…根整核。R63计划07:56:40请求、08:16:40前双仓真pull。616 free50实际run48493695837/job148970687225已进入原恢复步骤；615H6/657继续。

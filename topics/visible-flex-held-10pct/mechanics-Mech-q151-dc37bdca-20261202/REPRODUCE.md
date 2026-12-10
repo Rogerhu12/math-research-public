@@ -295,3 +295,9 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 [616参数与来源](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。入口只派 `H080-free50-63steps-i63-170tiles-original-spline-value-reuse`。数值请求321320a2…沿原770647，仅received、archive、expected_parent_execution、previous_outer_request四键接到实际614 pure和598物理ZIP。外层63e3c801…调用610已审b05d2e93值复用，原future373b95e1读取真实执行身份与原数值owner，不混二者。
 
 原63接受场和第63方向/α.3750357735075112试点不变；active_trial_material_rows=[3]对应170/2218，其他两项partial不是当前试步。原uniform scalar顺序、ordinary势能差、270min/4环与驻定门保持。无新源码；未来纯读参数的execution/archive尚未绑定。只在正式实际归档后填真值，原63步的r8=.000109444777502明确未驻，不能因读回success或accepted点数增加闭门。
+
+## Batch 617：两项H4的原正式归档
+
+入口只含两原pure，参数全签见[617记录](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。固定返105的d98333d5…计划由601原7c30b95c模板填真实source/run/job/ZIP；软指270的3e5a2776…计划由原ba9e1a0f模板填执行三元组/ZIP。对应原reader7724adae…、eee682e8…及各delegate保持。正式ZIP分别16376315664/9605849 B/48cacb6c…和16375387015/3419838 B/bf4cfd74…。
+
+读取完整原场、历史前缀、方向与材料块；预算STOP只是原时间guard退出，不能替代二进制读回或驻定。原63/9之后的新增数据以本批实际读回为准，实际归档前不预填后继场或游标。规则回执R62为extension-12/rules.json、1548 B/b833d23b…，实际双pull和空README diff已核。

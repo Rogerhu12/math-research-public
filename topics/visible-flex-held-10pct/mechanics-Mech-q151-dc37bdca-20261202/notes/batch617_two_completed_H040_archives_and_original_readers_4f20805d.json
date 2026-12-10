@@ -1,0 +1,226 @@
+{
+  "schema": "q151-batch617-actual-two-H040-archives-and-original-readback-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 617,
+  "baseline": {
+    "commit": "025a8102564c05ffce74ae40b9f900eeab1b3ecc",
+    "parent": "cc7fc7206dc761417344efea87f5d21d7712249f",
+    "root_tree": "f9844dab5d219700b0a52b3653eb2b8e1115b213",
+    "current_head": "025a8102564c05ffce74ae40b9f900eeab1b3ecc",
+    "engineering_tree": "50c8842c0d333841cc6a431ea7e693a9ebf582ae",
+    "engineering_bytes": 198851516,
+    "files": 10,
+    "attempts": 1
+  },
+  "cases": [
+    {
+      "case": "H040 fixed gap synchronous return105",
+      "execution": {
+        "run_id": 48455453980,
+        "job_id": 148842339440,
+        "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "solver_step": "failure",
+        "archive_and_hash_and_publication_steps": "success"
+      },
+      "archive": {
+        "run_id": 48455453980,
+        "job_id": 148842339440,
+        "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "archive_id": 16376315664,
+        "archive_name": "q151-extension-48455453980-1-H040-return105-continue-588-field-with-preserved-synchronous-frame",
+        "archive_bytes": 9605849,
+        "archive_sha256": "48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9"
+      },
+      "actual_stop": {
+        "path": "results/runs/48455453980/extension-1-H040-return105-continue-588-field-with-preserved-synchronous-frame/output/H040_return105_recent_total_gradient_epoch_stop.json",
+        "ref": "38f290e78cb7033bcd8902ea881eea2e899d33f8",
+        "bytes": 6169,
+        "sha256": "62a0483071dd53486feac82210a02820e59e61ff0d7c45238224bef819685933",
+        "git_blob": "5bf279b6a8261bb4e101096c746e157737bd2ee2"
+      },
+      "error_type": "TimeoutError",
+      "error": "Accepted penalty field and gradient saved",
+      "stop_location": "The retained original time-budget guard called during independent scalar material evaluation.",
+      "original_template": {
+        "path": "parameters/read_H040_return105_after_63_steps_and_1261_tiles_4f20805d_template.json",
+        "ref": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "bytes": 2186,
+        "sha256": "7c30b95c80bf70954e7d2717fe5c24c4ba041dbccab68fc03bdd8fe2ffcbade4",
+        "git_blob": "2a50e62725b9c60177c83ef7fd76a5cfa45796c0"
+      },
+      "readback_plan": {
+        "path": "parameters/read_H040_return105_after_the_601_preserved_synchronous_frame_continuation_4f20805d.json",
+        "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+        "bytes": 2629,
+        "sha256": "d98333d5731c008f9b9e47bccd568b679e9d74b6a2080d2097f689363851f634",
+        "git_blob": "05e847e8f3f7aa741c89e4d2db3e83bb9eb5b06b"
+      },
+      "readback_job": {
+        "path": "parameters/read_H040_return105_after_the_601_preserved_synchronous_frame_continuation_4f20805d_job.json",
+        "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+        "bytes": 461,
+        "sha256": "a6df9f4c2fe3815877233d8c073bec4a5963f9259e5173018f7a887fd395f026",
+        "git_blob": "8c894dba34e22de165acffad522d9efdaf15e8bd"
+      },
+      "only_filled": [
+        "source_commit",
+        "run_id",
+        "job_id",
+        "archive"
+      ],
+      "original_accepted_prefix": 63,
+      "old_partial_tiles": 1261,
+      "new_accepted_count": null,
+      "new_current_field": null,
+      "new_pending_cursor": null,
+      "readback_purpose": "Verify the actual complete archive, literal original accepted history, current field and material cursor. Do not infer accepted counts from elapsed time, filenames or the inherited STOP wording."
+    },
+    {
+      "case": "H040 soft fingers free270",
+      "execution": {
+        "run_id": 48455453980,
+        "job_id": 148842339449,
+        "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "solver_step": "failure",
+        "archive_and_hash_and_publication_steps": "success"
+      },
+      "archive": {
+        "run_id": 48455453980,
+        "job_id": 148842339449,
+        "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "archive_id": 16375387015,
+        "archive_name": "q151-extension-48455453980-1-H040-soft-free270-continue-588-field-with-original-spline-cache",
+        "archive_bytes": 3419838,
+        "archive_sha256": "bf4cfd74101f382add4b36a7686159da0097a533968cf6241b79ec20dac15d69"
+      },
+      "actual_stop": {
+        "path": "results/runs/48455453980/extension-1-H040-soft-free270-continue-588-field-with-original-spline-cache/output/fine_gram_material_search_stop.json",
+        "ref": "38f290e78cb7033bcd8902ea881eea2e899d33f8",
+        "bytes": 6410,
+        "sha256": "b04c45c312bfa22df4ef3b4bc946b3d76d6d9f24d2542d44ee6893e591cb2f84",
+        "git_blob": "901dcc17439789d576746d49b832c3a201e818a9"
+      },
+      "error_type": "TimeoutError",
+      "error": "Saved accepted state and any completed reference border are retained",
+      "stop_location": "The retained original time-budget guard called during independent scalar material evaluation.",
+      "original_template": {
+        "path": "parameters/read_H040_soft_free270_after_nine_steps_and_1460_tiles_with_original_spline_values_4f20805d_template.json",
+        "ref": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+        "bytes": 3036,
+        "sha256": "ba9e1a0f072861942725707059e0cd7ba70314e3800f59dd796e553b71489c42",
+        "git_blob": "936cd82078e137f82f4efa21eace9d72c2226c1b"
+      },
+      "readback_plan": {
+        "path": "parameters/read_H040_soft_free270_after_the_601_original_spline_value_continuation_4f20805d.json",
+        "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+        "bytes": 3506,
+        "sha256": "3e5a2776e10b1b5eda288372f5d5122c66caf0ba62ea63bfca48fb34efc3d89d",
+        "git_blob": "4991593e48b58d4224844029f4452a2a608c59da"
+      },
+      "readback_job": {
+        "path": "parameters/read_H040_soft_free270_after_the_601_original_spline_value_continuation_4f20805d_job.json",
+        "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+        "bytes": 484,
+        "sha256": "8a2b06103130b27e0927caff7153bd68bebd57aa45b73682b3b2b82d198400cb",
+        "git_blob": "ec2aae87219fd9eaeee572d563b7a9814c782e70"
+      },
+      "only_filled": [
+        "expected_execution",
+        "archive"
+      ],
+      "original_accepted_prefix": 9,
+      "old_partial_tiles": 1460,
+      "new_accepted_count": null,
+      "new_current_field": null,
+      "new_pending_cursor": null,
+      "readback_purpose": "Verify the actual complete archive, literal original accepted history, current field and material cursor. Do not infer accepted counts from elapsed time, filenames or the inherited STOP wording."
+    }
+  ],
+  "validation": {
+    "fixed_four_actual_keys_only": true,
+    "soft_two_actual_keys_only": true,
+    "jobs_match": true,
+    "actual_official_archives_verified": true,
+    "actual_stops_whole_verified": true,
+    "R62_actual_pulls_and_READMEs_verified": true,
+    "new_accepted_counts_unknown": true
+  },
+  "readers_changed": false,
+  "numerical_methods_changed": false,
+  "new_physical_jobs": 0,
+  "accepted_report_values_changed": false,
+  "rules": {
+    "receipt": {
+      "path": "results/runs/48435283307/extension-12-rules-refresh/output/rules.json",
+      "ref": "79518116cbb05288b2788085d5f794984b654176",
+      "bytes": 1548,
+      "sha256": "b833d23b3065b79436674b62c4ba211abc558e92fb87961540233034e69b5e2b",
+      "git_blob": "cad5feb79ddbb8cc039ab80e358fa92620b7bbeb"
+    },
+    "run_id": 48435283307,
+    "attempt": 12,
+    "job_id": 148972253087,
+    "actual_public_pull_utc": "2026-12-10T07:16:40.981204+00:00",
+    "actual_private_pull_utc": "2026-12-10T07:16:45.124257+00:00",
+    "three_READMEs_unchanged": true,
+    "next_request_utc": "2026-12-10T07:56:40Z",
+    "next_actual_pull_deadline_utc": "2026-12-10T08:16:40Z"
+  },
+  "continuing": {
+    "H060": {
+      "run_id": 48492795085,
+      "job_id": 148967635380,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add"
+    },
+    "sync657_pure": {
+      "run_id": 48492795085,
+      "job_id": 148967635312,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add"
+    },
+    "free50": {
+      "run_id": 48493695837,
+      "job_id": 148970687225,
+      "source_commit": "025a8102564c05ffce74ae40b9f900eeab1b3ecc",
+      "last_observation_utc": "2026-12-10T07:15:58Z",
+      "step": 6
+    }
+  },
+  "unchanged_scope": "The original seven unresolved cases and two neighbours, the original 2e-5 and adjacent 2% criteria. Reuse the accepted deformed fields. Current input recovery and resource observations do not establish a scientific pass.",
+  "files": [
+    {
+      "path": "parameters/read_H040_return105_after_the_601_preserved_synchronous_frame_continuation_4f20805d.json",
+      "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+      "bytes": 2629,
+      "sha256": "d98333d5731c008f9b9e47bccd568b679e9d74b6a2080d2097f689363851f634",
+      "git_blob": "05e847e8f3f7aa741c89e4d2db3e83bb9eb5b06b"
+    },
+    {
+      "path": "parameters/read_H040_return105_after_the_601_preserved_synchronous_frame_continuation_4f20805d_job.json",
+      "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+      "bytes": 461,
+      "sha256": "a6df9f4c2fe3815877233d8c073bec4a5963f9259e5173018f7a887fd395f026",
+      "git_blob": "8c894dba34e22de165acffad522d9efdaf15e8bd"
+    },
+    {
+      "path": "parameters/read_H040_soft_free270_after_the_601_original_spline_value_continuation_4f20805d.json",
+      "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+      "bytes": 3506,
+      "sha256": "3e5a2776e10b1b5eda288372f5d5122c66caf0ba62ea63bfca48fb34efc3d89d",
+      "git_blob": "4991593e48b58d4224844029f4452a2a608c59da"
+    },
+    {
+      "path": "parameters/read_H040_soft_free270_after_the_601_original_spline_value_continuation_4f20805d_job.json",
+      "ref": "8aedd61232657db0e10d107f23661fa6c39e43fd",
+      "bytes": 484,
+      "sha256": "8a2b06103130b27e0927caff7153bd68bebd57aa45b73682b3b2b82d198400cb",
+      "git_blob": "ec2aae87219fd9eaeee572d563b7a9814c782e70"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1138,
+      "sha256": "4488ea399f3225c7fb3c421231e3ba918031184fb34bee60e212670a4afb3b2e",
+      "git_blob": "c061dd7421a0d956dc8f9ce11a9480112f569997"
+    }
+  ]
+}

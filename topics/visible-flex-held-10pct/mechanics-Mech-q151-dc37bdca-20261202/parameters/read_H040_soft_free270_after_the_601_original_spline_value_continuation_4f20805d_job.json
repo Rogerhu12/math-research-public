@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-601-original-spline-value-continuation",
+  "script": "read_H040_soft_free270_original_fine_gram_field_and_shoulder_spline_measurements_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_601_original_spline_value_continuation_4f20805d.json",
+    "--plan-sha256",
+    "3e5a2776e10b1b5eda288372f5d5122c66caf0ba62ea63bfca48fb34efc3d89d",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
