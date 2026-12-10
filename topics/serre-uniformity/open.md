@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields**（已证明）：[完整证明](results/R2119-the-remaining-bounded-coefficients-and-unconditional-separation-of-the-nine-cm-fields.md)。任一高斯或 Eisenstein 实达异常素数 p>37 即有效给其余商域的层合积 Q≪(2V)^40，无大层前提。R21 核实九域表全部比较，故同一非 CM 曲线上所有 p>37 的实际商域中，类数一者至多一个。
+
 **R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients**（已证明）：[完整证明](results/R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients.md)。同曲线上有一个足够大的高斯或 Eisenstein 层时，所有不同实际商域的层合积 Q 有效 ≪V^{1/2+ε}。高斯主积 P 时，删掉全部所选商域的系数素，外部根积仍 ≫(PQ)^{1/5−ε}；活跃时有更强幂界。
 
 **R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield**（已证明）：[完整证明](results/R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield.md)。含虚二次子域的固定四次 CM 域，除固定有界部分外无平方因子的真实理想导子 Q，任意有限阶非主角色在 X≥Q^{1/4+ε} 的光滑理想和有有效幂消去。允许分裂上一侧，给定相对判别式上界时一致。
