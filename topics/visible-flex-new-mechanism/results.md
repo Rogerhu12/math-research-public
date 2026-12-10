@@ -277,3 +277,5 @@
 - [整块移入真实初始材料盘](results/R940-a-rigid-initial-disk-can-be-set-inside-a-moving-torus-with-the-true-registered-metric-and-only-two-geometric-jets.md)。在峰点切平面逆解同一初面，整盘的材料位置、第一及第二基本形式精确复位。接环的两喷只需原法向导数，完整新材图、焦点与远足须在该物重新验证。[同一真实环面的点伸缩](results/R940-compact-positive-world-maps-impose-the-complete-induced-metric-and-both-focal-signs-at-moving-torus-points.md)用紧支正Jac环境映射精确给定若干材料点的三Gram与双侧主率。
 
 - R940 已证明：[字面闭球接缝](results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md)：未精化也可保真圆弧和全部二喷；新实际Gram与全时管须重价。
+
+- R940 已证明：[多层配对](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)。
