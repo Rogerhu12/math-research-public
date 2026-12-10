@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values**（已证明）：[完整证明](results/R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values.md)。每个原图极化的高斯权一本原系角阶计数给同一标记下 ≫(log p)²/loglog p 个非零值。行列式扭使两同余类的奇导子均精确 p²，保留实际标记向量。
+
 - **R2119-removing-the-own-prime-inertness-hypothesis-from-uniform-level-eight-openness-and-the-entire-two-power-hasse-principle**（已证明）：[完整证明](results/R2119-removing-the-own-prime-inertness-hypothesis-from-uniform-level-eight-openness-and-the-entire-two-power-hasse-principle.md)。带号 4p 系统的全部有理二扭均有模八开像与整座二幂挠点 H¹、H² 的 Hasse 原理，不再要求 p 惰。
 
 - **R2119-full-original-rotation-support-at-almost-every-squarefree-auxiliary-level-below-the-original-prime**（已证明）：[完整证明](results/R2119-full-original-rotation-support-at-almost-every-squarefree-auxiliary-level-below-the-original-prime.md)。对任意固定 δ>0，所有 d≤p^{1−δ} 的奇无平方辅助层，(d,p+1)=1、pd≡3 mod4。除 p^{o(1)} 个 d，Q√−pd 上导子 √−pd 的全部类扭同时有每个允许的 p 旋转。分母有公因子时仍能控制首项标签相撞。
