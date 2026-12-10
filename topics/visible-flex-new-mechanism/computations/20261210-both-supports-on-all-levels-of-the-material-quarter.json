@@ -1,0 +1,20 @@
+{
+  "id": 16429044796,
+  "zip": "7d68f2941e11204ca7ce86b9569271217224f943435d719eb5a8f0f358600643",
+  "input": "port/achieved-physical-4096.npz",
+  "sha": "6c033e4eb81cdcdbbe7c10cd0030581fcba6f8f334d1b78dc58a18035f7092f3",
+  "more": [
+    {
+      "id": 16429048906,
+      "input": "port/controlled-both-4096.npz",
+      "zip": "24572acdf61d510cf91739497388f1e44b89034e50787e9683b9a7a14b5f5d9e",
+      "sha": "b6d74e44d4b10ab18aeb877b083162d494ee080e9908f4969e14f8727a36a472"
+    }
+  ],
+  "ceiling": 1.475,
+  "strides": [
+    4,
+    2,
+    1
+  ]
+}
