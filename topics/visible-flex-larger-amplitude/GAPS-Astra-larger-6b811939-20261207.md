@@ -127,3 +127,7 @@ The [R1586 supplement](results/R1586-supplement-one-closed-thick-movie-with-the-
 ### 内切口的真实极帽与未接全带
 
 [R1626](results/R1626-a-full-fourier-neighborhood-of-isometric-polar-caps-at-the-inner-latitude.md) 已在同一 R1600 的 $x\ge3.5$ 整帽兑现全傅里叶边高邻域，含九个实际原始边词的凸包。九次真正整帽法向反馈与外带笛卡尔联合后，终端最佳三 Gram 仍约 $.00092112$。六次整带径深从帽实际重算的二阶数据发展后，最佳终端三 Gram 约 $.0308164$。[源与原预算](notes/2026-12-10-r1626-whole-polar-cap-dirichlet-response.md)。目标是合上自由真边的全部法向、腰镜和同一固定度量，继而核全时闭体法管与固定物理输入加密。
+
+### 整个含真边的深极帽已达有限镜姿
+
+[R1630](results/R1630-a-full-adjacent-reflection-bending-of-the-true-polar-caps-across-their-silhouette.md) 在同一 R1600 的 $x\ge2$ 含原切口整帽给出强空间 $C^2$、全时精确同 $g$ 的有限镜面变形；半程像非全等，端点双标的全欧氏位移下界为 $.36770560$。南帽由反射得到。[世界接口](notes/2026-12-10-r1630-full-physical-cap-cones-and-radial-traces.md) 提供七个相位的真实笛卡尔近似。余下须在 $[-2,2]$ 以同一度量接通两个可动真帽，支付完整的腰部位移、全时法管和闭体精化。暂未证该极帽运动本身的宏观定量管。
