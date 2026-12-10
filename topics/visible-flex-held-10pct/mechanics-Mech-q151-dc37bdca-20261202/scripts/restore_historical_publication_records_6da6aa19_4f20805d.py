@@ -28,6 +28,9 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            # Self-contained original ZIP preservation; no optimizer diagnostics.
+            "preserve-H080-free50-original-K32-K36",
+            "preserve-H080-free50-original-1863-1866",
             # Natural frame inputs: only frozen geometry and signed source documents.
             "H060-M28-reference-at-the-registered-natural-six-control-rows",
             # These read-only reductions open their own original job archives.

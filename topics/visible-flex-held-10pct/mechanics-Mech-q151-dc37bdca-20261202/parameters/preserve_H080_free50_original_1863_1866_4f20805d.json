@@ -1,0 +1,43 @@
+{
+  "entry": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "archives": [
+    {
+      "run_id": 47638598702,
+      "job_id": 146047556773,
+      "source_commit": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+      "archive_id": 15984747002,
+      "archive_name": "q151-extension-47638598702-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+      "archive_bytes": 247296,
+      "archive_sha256": "a2c4bc6d3aeca23b5a5cc447510f2ddcd780ffe49276d0bcb082e3a410d2d568",
+      "registered_in": [
+        "parameters/contact_H080_fixed_free50_half_radius_at_measured_membrane_peak_4f20805d.json",
+        "8f7659bca6594519c037310f30eabd8fb27a575d4a79b05fcaefffaff95b0129"
+      ]
+    },
+    {
+      "run_id": 47654926914,
+      "job_id": 146099086536,
+      "source_commit": "1b1a7bca6227ef89d97e2a303b9737a6b18a4516",
+      "archive_id": 15991607910,
+      "archive_name": "q151-extension-47654926914-1-contact-H080-fixed-free50-three-half-radius-membrane-directions",
+      "archive_bytes": 187272,
+      "archive_sha256": "dac3c7b3e3b6c448141c26d7bee6ec0dc3be93fe87734023dec29ed0bc6460da",
+      "registered_in": [
+        "parameters/contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.json",
+        "f0eca3d6e0fcd4416fc4ee90cc3b726c1acfe2df17232f5851898a3b910d9d7a"
+      ]
+    }
+  ]
+}

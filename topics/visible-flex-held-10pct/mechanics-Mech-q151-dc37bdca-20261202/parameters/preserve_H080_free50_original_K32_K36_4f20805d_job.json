@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-free50-original-K32-K36",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_free50_original_K32_K36_4f20805d.json",
+    "--plan-sha256",
+    "5e15642b308838e6b41de40facddd888eb19296040b42dd49a05c62015e4a996",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
