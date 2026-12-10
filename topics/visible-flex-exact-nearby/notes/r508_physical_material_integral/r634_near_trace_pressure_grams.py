@@ -135,6 +135,18 @@ def energy_axes(work, side, end, measured, trace):
         P = full[:64]
         r = np.r_[first['energy'],er,data['energyDual']]
         b = np.r_[trace['wholeMass'],data['massDual']]
+    # The energy inequality for H uses the whole free pressure. The literal
+    # propagated launch, however, uses precisely indices 0 through 128.
+    tails = columns.upper(np.linalg.norm(full[129:],axis=0))
+    report = json.loads(head.read(work/'fifteen','fifteen-physical-entries.json',
+        '469fd7b391f6451b5a442085af665fcc802d95ed5d27d9eaeee09e04ead06c05').read_text())
+    ids = report['physicalOrders'][end]
+    assert ids == trace['orders']
+    orig = report['sourceCosts'][end][1]
+    corrected = columns.upper(np.asarray(trace['wholeMass'])+tails[:16])
+    trace['literalTail'] = tails[:16].tolist()
+    trace['used'] = [min(old,float(corrected[j])) if j<16 else old for j,old in zip(ids,orig)]
+    print('LITERAL_PRESSURE_TAIL',side,json.dumps([tails[:16].tolist(),trace['used']]),flush=True)
     assert P.shape == (64,64) and r.shape == b.shape == (64,) and np.all(r>0) and np.all(b>0)
     R = float(head.critical.R[end])
     diag = np.diag(P) + R

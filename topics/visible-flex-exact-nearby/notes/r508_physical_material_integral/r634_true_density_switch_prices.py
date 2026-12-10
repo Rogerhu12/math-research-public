@@ -160,10 +160,7 @@ def run(base,work,out):
 
     path=out/'resolved-cap-pressure-heads.json'
     result=json.loads(path.read_text())
-    before=json.loads(head.read(work/'local','resolved-cap-pressure-heads.json').read_text())
-    for key in ('lo','hi'):
-        operation = np.maximum if key=='lo' else np.minimum
-        result[key] = operation(before[key],result[key]).tolist()
+    # The older, whole-primitive prices do not include the wave truncation.
     assert np.all(np.array(result['lo'])<=result['hi'])
     outfield=[[[float(x) if np.isfinite(x) else None for x in row] for row in g] for g in field]
     result['trueSwitchGeometry']=outfield
