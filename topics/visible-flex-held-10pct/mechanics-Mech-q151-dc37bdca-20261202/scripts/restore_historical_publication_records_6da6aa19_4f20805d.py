@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "inspect-historical-intermediate-receipt-usage",
             "rules-refresh",
             "inspect-owned-publication-receipts-for-required-capacity",
             "inspect-exact-historical-material-body-duplicates-for-capacity",

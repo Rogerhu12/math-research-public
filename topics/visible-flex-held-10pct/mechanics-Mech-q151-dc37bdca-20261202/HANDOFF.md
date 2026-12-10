@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。652已主线 `612ecd973283eadb5d7173ffb804cf8454ab5ebd`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。653已主线 `15058eaa8199e5b8e14cfbdaf990b3e255318686`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -68,6 +68,8 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 3. 428负责H4/H6，447负责free50/657，root负责绑定、邻点和主线，cloud_recovery负责每小时两仓真pull与规则。未绑源码不是运行。
 
 ## 规则与容量
+
+654只查直名[原始数值和来源](notes/batch654_existing_intermediate_direct_name_check_4f20805d.json)。
 
 R69 48435283307/19，11:45:04/11 UTC双pull规则不变。R70截止12:45:04。
 

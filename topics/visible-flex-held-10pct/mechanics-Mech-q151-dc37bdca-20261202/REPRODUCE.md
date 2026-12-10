@@ -449,3 +449,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 653 — H060三源同点总力与留存84列
 
 [原始数值和来源](notes/batch653_H060_same_point_three_total_forces_and_retained_columns_4f20805d.json)。取545整档中的4197原ZIP，验三份实际材料力和实接触切片；同一点同控制器且候选更新后界归零或保留原锚，按原顺序另组两总力，投影至真实72压力+12相位列。非新积分，不把另组总力充作历史向量签名。
+
+## Batch 654 — 同会话既有中间回执的可达性核对
+
+[原始数值和来源](notes/batch654_existing_intermediate_direct_name_check_4f20805d.json)。行政清单仅加此只读CASE，去掉新增的一行后逐位同。按参数在本作业真实checkout复查文件名、字节、Git blob和原类别，不以无直接命中断定没有读者。

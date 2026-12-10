@@ -1,0 +1,12 @@
+{
+  "name": "inspect-historical-intermediate-receipt-usage",
+  "script": "inspect_historical_intermediate_receipt_usage_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_historical_intermediate_receipt_usage_4f20805d.json",
+    "--plan-sha256",
+    "baf1d218ba79e00c25433f3e5c056752187811f189c035480847f7b13f7fc05d",
+    "--out",
+    "{out}"
+  ]
+}

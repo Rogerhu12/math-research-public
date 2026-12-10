@@ -560,3 +560,7 @@ R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三R
 ## Batch 653 — H060三源同点总力与留存84列
 
 [原始数值和来源](notes/batch653_H060_same_point_three_total_forces_and_retained_columns_4f20805d.json)。主源4203维切片1d4cbf17…，全4227维702724df…与615实测同。另两源有梯度、原余力及接触标量，无历史接触向量签名。
+
+## Batch 654 — 同会话既有中间回执的可达性核对
+
+[原始数值和来源](notes/batch654_existing_intermediate_direct_name_check_4f20805d.json)。仅查原650树的79件候选、同路径Git摘要和直接文件名引用；不调整原件或原数。
