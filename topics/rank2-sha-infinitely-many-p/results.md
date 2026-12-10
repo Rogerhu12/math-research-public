@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1674（Prescribed Selmer lines and exact cyclic character support）**。在任意剩余维数以任意精度指定所有正号行；真实循环域缺层数、限制核与范数指数均受同一公共阶控制。[完整证明](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md)。
+
 - **R1673（The ring class norm of the Robert class）**。满标记换位回到秩零参考，给出真正环类范数的非零性。[完整证明](results/R1673-the-ring-class-norm-of-the-robert-class.md)。
 
 - **R1672（Prime auxiliary moduli for the full Robert derivative）**。几乎每个单辅助素数同时对一组增长的研究素数给出满射线坐标。[完整证明](results/R1672-prime-auxiliary-moduli-for-the-robert-derivative.md)。
