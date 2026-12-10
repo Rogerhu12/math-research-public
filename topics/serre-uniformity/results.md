@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole**（已证明）：[完整证明](results/R2119-tensor-squaring-many-unipotent-lines-forces-three-quarter-power-rotation-support-at-any-true-pole.md)。对任何原 K、任何 J、每个指定 CM 系统，每个系数嵌入的旋转权数和某已见阶均 ≥p^{3/4−ε}，三标可逐取向及对换符号计。任一真极上类群首行同余给约 √p 条线；Weil 张量平方换元后以三角投影作特征无关的秩估计。
+
 - **R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field**（已证明）：[完整证明](results/R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field.md)。p≡1 mod4、非立方 J、原 K≠Q(√−3)。每个杀 T[6] 的大阶角与两种三次取向，在八次 CM 域上同全部 h(−3p) 个类扭的根号恒正。实高度占比有正下界时（含整 J）中心阶均≥2。另算其余两支的精确符号。
 
 - **R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension**（已证明）：[完整证明](results/R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension.md)。实高度占比有正下界时（含整 J），每个大旋转同时出现两种三次取向与对换符号，含 3|m。在每个 d|[L₀:K]、d≥p^{1/2+ε} 的环类子域上得近 d 倍维数的秩，三标域包含于 L 时无需另扩域，否则合成后双倍。
