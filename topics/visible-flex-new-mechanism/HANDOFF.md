@@ -29,6 +29,8 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [604硬区/柱连续证](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)48485968673/art16371034908全1191936胞0余，ρ|κ|<.911833、P>.184234、D<2.794008；外帽及整时族未付。
 
+[新交点](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)变角同剖面真拼接、单面长度已证；续闭轨全相位转角与外封。
+
 ## B global：真负肩、圆座耗尽与剩余整帽
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。

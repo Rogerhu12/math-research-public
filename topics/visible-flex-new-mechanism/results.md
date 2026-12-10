@@ -83,3 +83,5 @@
 - [实际紧凑四步7dc603](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：48489532594修回闭Gram1.86444e−7、独PDE2.10772e−5，最坏由模1转16；完整连接修正和宏观固定g族仍欠。
 
 - [受保护硬g的固定C²初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：f349全496外胞加解析硬/柱证明D0<2.857591946、reach≥.286；终帽对固定g₀谱峰.32106303仍未闭。
+
+- [不同角四臂交点的真弧长拼接](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)：同一横剖面与有向折参数给整开领真匹配；虚顶点长度随相位变，实面边长严格不动，单面平移闭合已证。整条闭轨和厚度另付。

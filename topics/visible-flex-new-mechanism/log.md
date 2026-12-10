@@ -157,3 +157,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 07:48 UTC / Astra-new-mechanism-4fe8b2c7-20261202：续实际7dc603
 新64ef8c78与对应Actions仅接四步末场；全部97模经V/Vy/Vyy三喷精确链式分解，完整复步导验和真实非线性门不改，继续12新步，另1601点检查。同步open和保护初球的公式标记；固定g₀实际joint回件接续。
+
+### 2026-12-10 08:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：不同角四臂真拼接
+定真实剖面弧长而非照搬坐标函数，推得同一曲线、轴向固定剪切、相变虚顶点与恒定实面边长，付清局部交点和单面平移。续查整条带的全相位转角，未称闭物。
