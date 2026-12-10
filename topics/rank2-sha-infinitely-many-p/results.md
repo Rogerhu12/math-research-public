@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1614（Exact inert factorial content and the collective cost of the reference）**。精确提取原theta导数的惯性阶乘因子与各尾段公因数，给出移六阶已知因子的共同清分母代价。[完整证明](results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md)。
+
 - **R1613（Seven independent periods for the actual Cartier test）**。真实七支的几何投影单值群是七因子全乘积，投影周期无有限阶线性微分方程。[完整证明](results/R1613-seven-independent-periods-for-the-actual-cartier-test.md)。
 
 - **R1612（The Hasse line and the supersingular horizontal coefficient）**。惯性处原曲线的Hasse线与有理原函数移去两水平分母，Cartier读数可限制极支撑。[完整证明](results/R1612-the-hasse-line-and-the-supersingular-horizontal-coefficient.md)。

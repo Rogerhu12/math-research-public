@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b98724ad636dccf35fe5f60782b63e4c4769c963
+最近读过的提交：59677bc1971a02db4ad3d9bf552f176e9bf30548
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1603、R1606–07。普通原一导等价检验包括原固定权二 Serre–Tate 微分的对数矩、反向单射线的对数和加无穷尾、固定有理 theta 芽的中环常数。有限对数项的超越性及非平角的非零不控制完整抵消。其他未付原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 新增数学结论
-
-### R1605：One quaternionic curve and the actual inert Heegner coefficient
-
-以同一判别式十的曲线承载两条旧微分，把指定系数的判据扩至所有充分大的惯性素数。[完整证明](results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md)。
 
 ### R1606：The exact split logarithm of the original Heegner point
 
@@ -116,3 +112,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1613补证：Independent Igusa towers in the study characteristic
 
 密度一的研究素数上每一支有任意固定多个私有超奇异点，真实Igusa塔几何像为全乘积，Hasse对数导数行无有界复杂度关系。[完整证明](results/R1613-seven-independent-periods-for-the-actual-cartier-test.md)。
+
+### R1614：Exact inert factorial content and the collective cost of the reference
+
+精确提取原theta导数的惯性阶乘因子与各尾段公因数，给出移六阶已知因子的共同清分母代价。[完整证明](results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md)。
