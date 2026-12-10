@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity, one fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0 and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse pull --rebase 2026-12-10 02:22:49Z at 2a435d01345a83cabaa07361cf2ec9e3b1a433cc, native 48455911080. The three governing README objects are checked again on every NFF retry.
+Actual sparse clone/pull--rebase 2026-12-10 read38f64ffca51da918b5ceb49512408e0a90356d88 at02:28:00, native 48456578490. Compare all three governing README objects on each hourly or NFF pull.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/9fe87806738693ba7bd22bd7a6f04f5252c119f4/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every older result, source, completed/failed/unknown budget and history chain. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json), including its previous-ledger link. Do not repeat registered conclusions or cancel original budgets.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/8d79728fb141307c3542d7ae6f31f7669fcf0c91/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every older result, source, completed/failed/unknown budget and history chain. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json), including its previous-ledger link. Do not repeat registered conclusions or cancel original budgets.
 
 ## Actual S4 closed geometry and the remaining common metric
 
@@ -30,12 +30,12 @@ SP seeks ONE actual nonaxisymmetric radial-g disk, whole inner/outer two-jets, a
 
 ## Global work and original sources
 
-[R1538](results/R1538-the-entire-periodic-infinitesimal-kernel-of-the-two-wave-tubes-is-rigid.md) proves all periodic spatial C² infinitesimal bends are rigid for the closed two-wave tubes, radius .4 and 0≤epsilon≤.25. Time-analytic exact paths are rigid. Arbitrary strong-C² continuous movies and one ppm remain open. The native .20 fields and all original spectra ran in 48445932150; [budgets and hashes](notes/R1538-original-complete-periodic-budgets.md). R1535/36 cover finite physical angular degree separately. Next true input has a sign-changing Fejér center and analytic infinite tails. The fixed R9036 word has material/D<.171259, and R1511/R9037 still have no certified finite physical angle.
+[R1541](results/R1541-the-complete-two-wave-tube-is-locally-isolated-in-spatial-C3.md) proves local nonlinear isolation modulo proper rigid motions at the R1538 two-wave tubes for exact immersions close in spatial C³. This excludes strong spatial-C³ continuous exact movies, including departure flat in time. Strong spatial C² and one ppm remain open. [Original complete two-wave budgets](notes/R1538-original-complete-periodic-budgets.md). The new signed Fejér mother at .14 passed its geometric bounds but its complete first-field search missed full Gram (run48453285285). The stronger .24 word has its own full-period search. The fixed R9036 material upper bound is .171259D.
 
 Keep all original source obligations. Topic≤200000000B, H<10000B, other MD<100000B. Retain the 342155B Nelder word with incomplete producer. [All 143 historical duplicate paths](notes/2026-12-10-exact-byte-copy-retirement.md) restore from 60 retained originals with exact SHA-256 and Git identities.
 
 ## Actual reads and environment
 
-The linked R1539 handoff retains the complete R1538/R1539 publication and read history. Each scientific job retained its own pull and README diff. See the R1540 inventory for the physical shoulder runs and full source identities.
+The linked R1540 handoff retains the complete predecessor publication/read history. R1540's successful native publication on main was 8d79728fb141307c3542d7ae6f31f7669fcf0c91, run48455911080/job148843808289, read02:22:49Z@2a435d01345a83cabaa07361cf2ec9e3b1a433cc, with all three rules unchanged. Each scientific job retained its own pull and README diff. See the R1540 inventory for the physical shoulder runs and full source identities.
 
 At 02:18:28 UTC the local checkout transport and earlier V8 state were unavailable. The preserved proof and receipts were read again by Git identity. The preceding scientific publication had 199679494 topic bytes; this publisher rechecks the current total and rules.

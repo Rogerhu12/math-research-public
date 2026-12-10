@@ -213,3 +213,5 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 - [R1539](results/R1539-finite-rotation-area-excludes-thin-weakly-convex-quarter-screw-caps.md) — actual finite-secant boundary work and directed initial rotation area exclude sufficiently thin weakly convex exact cap completions with uniform positive centered support. The physical mixed-curvature connector remains open.
 
 - [R1540](results/R1540-outgoing-geodesics-bound-cylindrical-disks-and-their-receivers.md) proves that the two prescribed phases of six high-mount cylindrical placements require common-metric quadratic-form error above .35. A separate principal-radius test removes two later fixed receivers. [Source and run inventory](notes/R1540-original-cylindrical-shoulder-budgets.md).
+
+- [R1541](results/R1541-the-complete-two-wave-tube-is-locally-isolated-in-spatial-C3.md) proves nonlinear local isolation for all exact spatial C³ immersions near the R1538 tubes, including arbitrary continuous time paths in that topology. Strong spatial C² and nonzero strain remain open.
