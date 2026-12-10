@@ -78,6 +78,8 @@ R285同一真P_d的两Gaussian完成分别付p^u整除，u=1+Σ非最大m；同F
 
 R286以固定PF两个解、实际共同isogeny矩阵及一次tame相位给原u₁任意固定精度的完整Lagrange extraction。全角首位是固定Cayley高权序列，故faithful exact-zero例外降至O((loglogX)²)，R282范数上界的适用集合变大。首位NV仅在其他u；原u₁的h=4三个高次提取仍可抵消，未得r≤3或主部有限，不能将相位恒等/高权cofinite NV误作该高位trace低估值。
 
+R287以真整frame给原w≥4的三系数 iff 测试，X₀=(p a_N)^−1显式且包含全部退化行；必要单行Δ modp²、两原共同Res modp⁴全付。系数索引随study p，Greenberg高权NV不能给组合低valuation。全j母式(9)保整逆及Frob，仍缺指定原两条至少一条在无穷p的测试失败；depth3已给的Res modp²不可当新第四位。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
