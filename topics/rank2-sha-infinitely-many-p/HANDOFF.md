@@ -15,3 +15,9 @@
 把最近极圈约化成真分式，q幂截断的除幂代数乘法秩至少0.49M。对固定L全部支撑素数用同一列m，故在小公因子的大惯性q处成本≤4(τ+1/(q−1))，原下容量至多为L的固定幂。尚高于所需阈值。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
 
 实际同步：2026-12-10 08:42:00 UTC，Actions run 48507052542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d5cf806a11ead2d513dd8047643fbe84954c1f82**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1582：The second wild layer of the fixed curves by a paired projective lattice sieve
+
+充分大p、任意环类tame、全部order p²野角色，正号即原225和5625各自中心非零。临界范数p²将两个粗糙理想相乘，逐模方向在长格行筛，另付有序分解、平滑例外和双截断。故原split首活动h≤2；惯性平tame第二层负号，仍为h≤3。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。
+
+实际同步：2026-12-10 08:42:03 UTC，Actions run 48507052542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **89a06b72eb214ee621883b7c4d6946e53134f060**；相对前次已读提交，根 README 与本课题 README diff 均为空。

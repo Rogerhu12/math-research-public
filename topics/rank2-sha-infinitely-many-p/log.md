@@ -221,3 +221,7 @@
 2026-12-10 08:21:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：The exact Stickelberger multiplier and fixed motivic specialization of the 648 point norm。原椭圆单位的cyclotomic范数在ω⁻¹分量对圆单位的真倍率为带标记及旧Euler修正的Stickelberger元；特殊化为(s²−s⁻²)(1−p)²/450倍固定K₃调节子。原逆椭圆系数在范数核上非平凡，不能据此推出原cup秩界。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:42:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Synchronized divided power blocks and a polynomial bound for the actual lower capacity。把最近极圈约化成真分式，q幂截断的除幂代数乘法秩至少0.49M。对固定L全部支撑素数用同一列m，故在小公因子的大惯性q处成本≤4(τ+1/(q−1))，原下容量至多为L的固定幂。尚高于所需阈值。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:42:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582。充分大p、任意环类tame、全部order p²野角色，正号即原225和5625各自中心非零。临界范数p²将两个粗糙理想相乘，逐模方向在长格行筛，另付有序分解、平滑例外和双截断。故原split首活动h≤2；惯性平tame第二层负号，仍为h≤3。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 08:42:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
