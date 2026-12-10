@@ -22,7 +22,7 @@
 
 ## B global：保留一段真扫圆弧，改变整帽
 
-[同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
+[空间腰的同极三次数与水平层](results/R940-one-spatial-waist-has-a-common-pole-with-three-positive-boundary-degrees-and-horizontal-geodesic-waists-retain-a-negative-first-jet-area-on-thin-bands.md)。同一空间口在同一极满足三个绕数，但平移水平层的第二支撑分量严格差<−.00047973，所有极高的直接受支撑双镜正径补盘均被排除。可接真实变号盘；新卷曲平盘改动弯曲段，闭面两号材料标记、全体积的法管和补域同一度量须就新物各自验证。
 
 [单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
 
