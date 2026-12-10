@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1735（The full lower-field Kummer line and integral point norms between primitive layers）**。各本原层在整个低层上的 Kummer 线相同，相邻实际范数是它和低层点群的交，亏损的增长至多二。[完整证明](results/R1735-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md)。
+
 - **R1734（Simultaneous elliptic point norms on all but a prescribed set of directions）**。同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。[完整证明](results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md)。
 
 - **R1733（The exact order of the full elementary primary group of the relative norm variety on a closed link）**。每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。[完整证明](results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md)。
