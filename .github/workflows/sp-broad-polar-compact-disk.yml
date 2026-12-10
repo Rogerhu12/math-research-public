@@ -1,4 +1,4 @@
-name: Full Cartesian sphere movies with opposite rigid endpoint marks and a single physical metric
+name: Regular finite-amplitude opposite twists with corrected physical shapes
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,9 +9,13 @@ permissions:
   contents: read
   actions: read
 jobs:
-  opposite_ring_movie:
+  regular_twist_movie:
     runs-on: ubuntu-latest
     timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      matrix:
+        solver: [regular_twist_movie, free_material_movie]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,11 +33,11 @@ jobs:
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=28079405ea0dea288470f73dbabeb4ecb232c6dc
+          base=1c6fe832825e42c18a717c7c261dc273bbbbeeef
           git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             git diff "$base" HEAD -- "$p"
-            :
+            cat "$p" >/dev/null
           done
       - uses: actions/setup-python@v5
         with:
@@ -56,19 +60,25 @@ jobs:
           test "$(wc -c < hard_chord_full_movie.py)" -eq 11548
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/full_opposite_ring_movie.py" > full_opposite_ring_movie.py
           test "$(git hash-object full_opposite_ring_movie.py)" = f28c7a93f17353c9911ff5f8e3a28094ad2d2539
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/regular_twist_movie.py" > regular_twist_movie.py
+          test "$(git hash-object regular_twist_movie.py)" = 9b3866c82bb8b97d3400d4fd2def6aa926df02ca
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_material_movie.py" > free_material_movie.py
+          test "$(git hash-object free_material_movie.py)" = 37752abe763c2ab605858331da556ed8b51e3e08
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile broad_parabolic_meridian_23.py
-      - name: Fit all Cartesian modes on both caps with two oppositely rotated marked circles
+          python -m py_compile regular_twist_movie.py
+      - name: Correct the finite regular twist with global full-position modes
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python full_opposite_ring_movie.py
+          python "${{ matrix.solver }}.py"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-whole-opposite-ring-movies
-          path: ${{ runner.temp }}/two_ring_movie_native
+          name: sp-finite-${{ matrix.solver }}
+          path: |
+            ${{ runner.temp }}/regular_twist_native
+            ${{ runner.temp }}/free_material_native
           if-no-files-found: error
