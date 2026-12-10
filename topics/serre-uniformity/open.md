@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-10-open-before-full_cartan_directions.md](notes/2026-12-10-open-before-full_cartan_directions.md)；未付量词均保留。
+
+**R2119-all-but-boundedly-many-full-weights-and-the-entire-projective-rotation**（已证明）：[完整证明](results/R2119-all-but-boundedly-many-full-weights-and-the-entire-projective-rotation.md)。完整 Cartan 群的每个阶超过绝对常数的权标，均在同一原标记某个 9p 超尖系统上给出非零对数，包括任意充分高阶的射影旋转。中心阶非二时还能取非 CM；不要求极点。
+
 **R2119-both-character-orders-on-the-original-integral-or-nonintegral-point**（已证明）：[完整证明](results/R2119-both-character-orders-on-the-original-integral-or-nonintegral-point.md)。整与非整原点统一：可先指定任一奇 Cartan 权（中心阶 h>2，范数一限制阶 d，hd>p^ε）再得某个真实 9p 系统的该块非零局地化。固定原始中心后每个延拓皆可；非立方的同野核负号余支逐个指定权改成正号零。
 
 **R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five**（已证明）：[完整证明](results/R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five.md)。任意非 CM 原异常层，X₁(p) 联全三标记上每个逐分支零次、正部次数 < 7(p²−1)/800 的原标记非零整数除子均非挠。用 T₅ 同余在原域制造零约化，再以上述次数同 gonality 矛盾，整 j 也适用。
@@ -21,64 +25,6 @@
 **R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types**（已证明）：[完整证明](results/R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types.md)。非立方原 J 的每个 9p 双奇中心系统均迫不可约四维 Artin 扭中心零。唯一可能负号在 3：两侧温和不可约，或都狂分歧且野惯性核相同；其余情形均为正号且阶至少二。
 
 **R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine**（已证明）：[完整证明](results/R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine.md)。剩余 (2,9) 对的各实际加深素幂乘积 P 满足 P² 整除原分裂分子给出的非零整数。N=(s²+s+1)/3 无正三倍指数时得到 P²|s+1 或每个 p|P 均有 p³|s−1，依真实二扭而定。
-
-**R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair**（已证明）：[完整证明](results/R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair.md)。固定频率二阶矩给出原旋转每个大于 p^(1/2+δ) 的阶及 CM 分轨（真无穷高度 > A p log(2p)，类数一整点自动）。去掉素因数个数约束；K=k₂=Q(√−3) 整点的秩零 Cardano 对只余 (2,9)。
-
-**R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family**（已证明）：[完整证明](results/R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family.md)。任一真极在全体同型 3p 或 9p 系统上给同一批 p 端角色，a(a+1)/2≥p+1，且两两乘积覆盖所有延拓。3p 立方异域的两个三端都能取，K=Q(√−3) 时可固定同一低三方向。
-
-**R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case**（已证明）：[完整证明](results/R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case.md)。K=Q(√−3) 的任意原曲线、任意分母，每个 3p 双奇中心非 CM 系统均迫实际不可约四维 Artin 扭的正号中心零。原射影域上直接指定三分划扭和标量，中心阶至少二。
-
-**R2119-an-unavoidable-elliptic-contact-on-the-original-curve-without-neighbors**（已证明）：[完整证明](results/R2119-an-unavoidable-elliptic-contact-on-the-original-curve-without-neighbors.md)。任意原异常层均有 q≥5 异于 p 在原曲线上接触 0 或 1728。逐系统非挠与严格局地化可去掉所有二邻附件；全部 9p 奇中心系统的原二乘二 Kummer 非零无好扭要求。
-
-**R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact**（已证明）：[完整证明](results/R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact.md)。三个固定 Cardano 对给指定侧秩零的充要条件。真实全局二扭使加深的对角特征含符号相等；(2,9) 必有 q|s²+s+1 在 Q(√−3) 分裂、指数非三倍且 q≥p⁴/4。
-
-**R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes**（已证明）：[完整证明](results/R2119-all-individual-principal-systems-of-level-three-p-on-original-rational-cubes.md)。每个原有理立方 J、所有充分大的实际 p、每个 3p 奇中心新系统（非 CM），均迫真实双诱导三重积零。不同旋转域时张量不可约，固定合成域的中心阶至少四；同域时两负号可自动给零。无好扭条件。
-
-**R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form**（已证明）：[完整证明](results/R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form.md)。若原曲线在 3 和 p 均可二扭到好约化，则每个 9p 层、特征 αχ₋₃（α 奇且阶>2）的新形式，均有原 p 与 3 挠点给出的正号三重积中心零。在同一原 p 射影分域上，指定限制的中心零阶至少四，任意分母。
-
-**R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place**（已证明）：[完整证明](results/R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place.md)。原接触处检出的同一个代数系数对数分量在每个辅助位都非零，含非实 Hecke 域、非有理 Artin 投影。每个指定系统可固定一个分量，给每处局地化非零的有限 Kummer 类。
-
-**R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant**（已证明）：[完整证明](results/R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant.md)。整 J 且 K=k₂=Q(√−3) 时，任一实际 A_{b/U} 秩零迫 ([V],[b/U]) 仅为 (2,9)、(4,2)、(12,18) 三对之一，且 3|v_p J。适用于所有充分大的原 p 和任意 U 的外素支撑。
-
-**R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking**（已证明）：[完整证明](results/R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking.md)。所有充分大的实际 p、任意分母，每一个指定的平凡特征 p² 新形式在固定附加 2 和 3 幂的原射影挠点域上有真非挠点。实际分量维数被四整除且复共轭迹零；主系列的自对偶分量根号全正。
-
-**R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole**（已证明）：[完整证明](results/R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole.md)。全部二次范数权 ψ_m 同出一个显式根 Y，真极阶降至 D=(p²−1)/12；中心化后第一项是实 Kloosterman 和，原有理数给出模 b 的整多项式检验。3|D 时覆盖 q≡4,7 mod9 的禁极类。
-
-**R2119-every-large-order-principal-type-on-the-original-marking**（已证明）：[完整证明](results/R2119-every-large-order-principal-type-on-the-original-marking.md)。每个充分大阶的 F_p^× 角色 α，在 p² 惯性对 α,α⁻¹ 中均有实际正秩系统；非立方 J 的三邻、满模四的四邻各迫该型至少一个正号双中心乘积零。含整 J，低层在 p 处分歧亦可。
-
-**R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies**（已证明）：[完整证明](results/R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies.md)。非立方 J 的三邻、满模四的四邻分别迫 ≫p/log p 个非 CM 活跃 p² 系统，整 J 同样适用。三维表示在 p 未歧时各得正号双中心乘积零；四固定 CM 比较的四邻无须另假设。
-
-**R2119-a-quartic-relative-norm-and-a-compulsory-nonresidue-in-the-original-denominator**（已证明）：[完整证明](results/R2119-a-quartic-relative-norm-and-a-compulsory-nonresidue-in-the-original-denominator.md)。p≡5 mod8 时原标记的四次半乘积给负相对范数。若实际四次域容许指定的未歧循环扩张，则真分母必有 (D/b)=−1，两个极号均适用。
-
-**R2119-maximal-simultaneous-auxiliary-adic-images-over-a-fixed-full-six-field**（已证明）：[完整证明](results/R2119-maximal-simultaneous-auxiliary-adic-images-over-a-fixed-full-six-field.md)。固定 B 且 E[6] 全在 B，除有限 j 外，每个预先指定的有限 S 的全部联合 ℓ 进像恰为模六及行列式准许的最大群。四固定 CM 比较若 p 充分大，原 E 的二进像必满；排除模四非满及全部更高首逃。 真极阶 gcd 除以 6 后最小素因子趋于无穷。
-
-**R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact**（已证明）：[完整证明](results/R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact.md)。K=k₂=M 的每个原整 J：任一 q∤6p 真三次接触若 v_q b≡−v_q J 则两侧均正秩。任一秩零的实际 c 本身必在 27 个 2^i3^jp^k 立方类内。以二阶微分、Frobenius 饱和子束和 5 处 Cartier 清掉小特征例外。
-
-**R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once**（已证明）：[完整证明](results/R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once.md)。所有实际层 N 及任意分母，联合 Cartan 取向与可选二挠符号的每个特征上，原点 Hecke 循环秩 ≫η N^(1−η)，素数幂 ≫ N/log N。N=p 时两种实际 4p² 扭各有 ≫p/log p 个中心消失本征系，含整 J，按嵌入计。
-
-**R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions**（已证明）：[完整证明](results/R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions.md)。p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为 L 次幂，并有窄号及定向范数。每个 p≡7 mod8 都构造无穷 K，2、3 惰且满足原分歧互反条件，但未歧实循环四次扩张排它们的所有分母与整 J。
-
-**R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant**（已证明）：[完整证明](results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md)。每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
-
-**R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
-
-此前完整页面保存在[2026-12-10-open-before-quadratic_shell_both_signs-220555f67f07.md](notes/2026-12-10-open-before-quadratic_shell_both_signs-220555f67f07.md)；未付量词均保留。
-
-**R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
-
-**R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side**（已证明）：[完整证明](results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md)。p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。
-
-**R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities**（已证明）：[完整证明](results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md)。每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
-
-**R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
-
-**R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels**（已证明）：[完整证明](results/R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels.md)。任一原非 CM E、任意奇 n 和任意 m，存在无穷多真好素 q 满足整数迹零、−q 模 m 为单位平方，且 Frobenius 在真实模 n 像内共轭于 t·复共轭，tI 本身属于该像。全部原异常层可同时取；无最小 q 上界。
-
-**R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product**（已证明）：[完整证明](results/R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product.md)。所有同一实际 K、h(K)>1 的增强层乘积 P 满足有效 h(K)P≪_ε D^{1+ε}。因此 P≪_ε D^{1/2+ε}；整 j 或全部极阶含实际层积平方时，实际层积 ≪_ε D^{1/4+ε}，后二者用 Siegel 不保证有效。
-
-**R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
-
-此前完整页面保存在[2026-12-08-open-before-original_1728_field-b34d8595db46.md](notes/2026-12-08-open-before-original_1728_field-b34d8595db46.md)；未付量词均保留。
 
 ## 已核对但不计新增覆盖的结构结果
 
