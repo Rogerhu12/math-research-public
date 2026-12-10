@@ -391,3 +391,6 @@ One fixed first slot per curve and one shared pair of finite slots with fixed pr
 
 ### R357 — 惰性素数上的真配对斜率与原严格模的一个单因子
 At each large inert prime the true finite-weight pairings recover a nonzero alternating Mordell–Weil height at every precision. The strict module has a simple augmentation factor unconditionally; its augmentation length is one exactly for a finite original primary.
+
+### R358 — 原惰性 Rubin 函数二阶导数的双向判据
+For every large inert prime, finiteness of the original usual primary is equivalent to nonvanishing of the second derivative of the original positive-line Rubin function at augmentation. Lei’s bounds plus R357 force two simple signed factors in the finite case.

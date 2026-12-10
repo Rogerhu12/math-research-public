@@ -100,3 +100,6 @@ These forced primary factors are lower bounds. Need to exclude simultaneous N^4 
 
 ### R357: 惰性素数上的真配对斜率与原严格模的一个单因子
 A simple elementary divisor is forced but extra ones are not excluded. Need length one at infinitely many study primes. [R357](results/R57-three-hundred-fifty-seventh-supplement-the-inert-anticyclotomic-height-inside-the-actual-finite-middle-weight-pairings.md).
+
+### R358: 原惰性 Rubin 函数二阶导数的双向判据
+尚缺两曲原点二阶导数在无穷多个不同惰性素数不同时为零，偏移点非零不可替代。 [R358](results/R57-three-hundred-fifty-eighth-supplement-the-second-derivative-of-the-original-positive-rubin-function-at-inert-primes.md).

@@ -30,6 +30,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-seventh-supplement-the-inert-anticyclotomic-height-inside-the-actual-finite-middle-weight-pairings.md)：每个大惰性 p，有限真中权配对在有理平面逐层读出同一非退化反圆高度，两个矩阵八项联立线性无关。严格模在原点至少一个 X 单因子；总长一等价于通常 Ш 主部有限。
 
+## R358：原惰性 Rubin 函数二阶导数的双向判据
+
+[全证](results/R57-three-hundred-fifty-eighth-supplement-the-second-derivative-of-the-original-positive-rubin-function-at-inert-primes.md)：对全部大惰性 p，原通常 Ш[p∞] 有限当且仅当原正线函数在平凡点二阶导数非零，此时带符号模局部化为两个单因子。Lei 已有长度夹逼；R357 的单因子给有限方向所缺上界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
