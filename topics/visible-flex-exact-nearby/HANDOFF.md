@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:12:02.627296+00:00。未完成，继续闭题。**
-[截至a29ed6a的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/a29ed6a1ab20712fcbe00ade26e1035bc3e72c1a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至6b31d85的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/6b31d856a16cc030daf4261e184f2713616261eb/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -44,8 +44,10 @@
 
 [整环uniform非线性源](notes/2026-12-10-e68bc6c3-R633-uniform-physical-source-prices-and-the-two-polar-means.md)原4119元六标量+三metric槽各.001，min W>.62573117；SS/SM/MM全角强零端Z<.345729/2.091311/4.823574。独立2^−112整数外包核完全部49428原行系数和86499七形状系数。polar两mean只在指定Wiener管，未给接收逆、全phase、χJF/C及完整强球。
 
+[裸源同宽全频](notes/2026-12-10-e68bc6c3-R633-the-complete-Gauss-density-at-fixed-angular-width.md)物理A_.00114的六标量+三metric各.001；强二阶SS/SM/MM<197420/1006524/2007295。弱体三行见表；边通量单保。未把指定响应的窄带sup当A范数。
+
 ## 同零族与几何
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
 
-API rule/tree check 2026-12-10 08:23:44 UTC @53e872cf2ddfa17b861ae552b4a61df40bcebc28; not a native pull.
+API rule/tree check 2026-12-10 08:26:12 UTC @235c6166d19dac2f227209aff033cb8325b1b894; not a native pull.

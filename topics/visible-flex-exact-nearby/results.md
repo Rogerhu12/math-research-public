@@ -108,3 +108,7 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 ## 原指定响应：全部4119元与八个强槽（2026-12-10，e68）
 
 [完整证明](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)，[末八元与全槽峰](notes/r508_physical_material_integral/r633-complete-specified-source-material-jets.json)，[四次读规](notes/r508_physical_material_integral/r633-eight-material-jets-actual-pulls.json)。48502800427/j149002043319成功，原七Hss均<.000630996，4116 Hst<.000221847023。root另按原各表逐项取交，核完整原32952项、新旧八处对应、最终1113622B全表及每槽峰位，SHA256 d7c752bb33a6af11198b558fc1993a228d363768e218bac2d058c57633f33f6e。全实最大.000997624049549808@2658。以原高闭场.00114宽和低场1062阶的奇偶泰勒界，独立有理核实.000021带上平方界<(.000999826)²。该场限于355+原两闭方向、同一指定源，不能转全频强逆；本结论也不等于两侧C²自动匹配。
+
+## 整材料环带的裸Gauss密度：角带不缩小（2026-12-10，e68）
+
+[原证](notes/2026-12-10-e68bc6c3-R633-the-complete-Gauss-density-at-fixed-angular-width.md)以R608物理.005原系数的九元Taylor正项，整系数做一次Parseval转换，再代入同宽.00114的八槽中六个独立标量值和三个metric值，半径均.001。含无限频的强二阶SS/SM/MM界为197420、1006524、2007295；弱体三行、原边通量和使用条件见原证。[有向核](notes/r508_physical_material_integral/r633_uniform_gauss_contour.mjs)用2^−112、正余项及开方下包，[完整实数输出](notes/r508_physical_material_integral/r633-fixed-angular-gauss-loads.json)保所有数。root在另一JS执行域重放数值部分，JSON逐字一致。只在原系数上线宽转换，不要求输入有更宽的延拓。角带sup与Wiener范数不同，尚需整强逆和真实边界/phase。
