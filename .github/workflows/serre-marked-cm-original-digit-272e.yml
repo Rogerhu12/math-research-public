@@ -1,0 +1,32 @@
+name: Serre marked CM original digit 272e
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/serre-marked-cm-original-digit-272e.yml'
+      - 'topics/serre-uniformity/scripts/marked_cm_original_digit_20261210.py'
+permissions:
+  contents: read
+jobs:
+  exact-digit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        prime: [59, 71, 79, 83, 103, 107]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/marked_cm_original_digit_20261210.py
+      - name: Exact integer calculation
+        env:
+          SERRE_CM_PRIME: ${{ matrix.prime }}
+        run: |
+          python --version
+          sha256sum topics/serre-uniformity/scripts/marked_cm_original_digit_20261210.py
+          python topics/serre-uniformity/scripts/marked_cm_original_digit_20261210.py

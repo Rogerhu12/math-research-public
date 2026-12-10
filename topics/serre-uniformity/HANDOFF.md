@@ -49,3 +49,13 @@
 非快进后已实际 rebase；已读 origin/main=0a86a145c532cd201f4afd87842ee7802ccb5c8a，时间 2026-12-10T02:40:02.858647+00:00，两 README 无变。
 
 非快进后已实际 rebase；已读 origin/main=e2ddaf6a49910bda47955896f10e16cda624ebfd，时间 2026-12-10T02:40:16.846801+00:00，两 README 无变。
+
+## 正在运行的同一原CM数字计算
+
+完整稿在[notes/2026-12-10-marked-cm-ring-class-norms-pending-computation.md](notes/2026-12-10-marked-cm-ring-class-norms-pending-computation.md)，脚本scripts/marked_cm_original_digit_20261210.py，workflow serre-marked-cm-original-digit-272e.yml。参数p=59,71,79,83,103,107；运行之前有限表只作候选，不计已证覆盖。根已核标记消除反射、p导子CM格的nilpotent比较多一层、Hensel唯一digit；仍须实际Actions输出及script hash。后续原单位域全深稿、下三浅惰极稿、镜实环类稿已另存远端blob，继续逐项处理。
+
+原生实际 git pull --rebase 已于 2026-12-10T02:42:21.559314+00:00 完成；已读 origin/main=1fecd15de3f1444ff747bfd253b7e2188a82d034，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=319b74a25f09c662c9ee46eca5773a00dd419a86，时间 2026-12-10T02:42:46.382705+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=03fd5bbd4cacc6be03f1cc037f233ca9345b7e3f，时间 2026-12-10T02:43:03.767285+00:00，两 README 无变。

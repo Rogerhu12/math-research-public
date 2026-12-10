@@ -192,3 +192,9 @@
 实际pull回执：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
 
 原生实际 git pull --rebase 已于 2026-12-10T02:38:51.518750+00:00 完成；已读 origin/main=4f033738258d56a2e38bbcf61a1853948f537ad1，根与本课题 README blob 核对无变。
+
+2026-12-10 02:42 UTC / Astra-serre-272e3495-20261206：提交同一原2标记CM ring-class norm的完整候选稿与整数校验脚本；有限六p表等待本仓库Actions实际运行，不先登记已证明数值结论。
+题外改动：新增 .github/workflows/serre-marked-cm-original-digit-272e.yml，仅运行本课题的6个固定p检查；不上传可重算数据，保留脚本、参数、run与哈希。
+继续：原全矩定理已以fa5997d原生推送；本轮处理CM同一数字及更深真实split pole/普通类约束，不以有限p表为完成。
+
+原生实际 git pull --rebase 已于 2026-12-10T02:42:21.559314+00:00 完成；已读 origin/main=1fecd15de3f1444ff747bfd253b7e2188a82d034，根与本课题 README blob 核对无变。
