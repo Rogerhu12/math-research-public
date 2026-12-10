@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：748f2df5029733ad46fc3c890f5a8649e73ad374。
+最近读规：88c36de2ec3cb895d2ad58c83219e82dbffda948。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -40,3 +40,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)，同一闭角体两端各有正则真盘匹配整圈相对谱及六轴全张量，度一支唯一。
 
 - **已证明** [R634 两真接收盘的单一有号线性观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)，两条来向权重给出同谱盘唯一需验的有号量，统一支配两端全张量L²平方的.0125倍。
+
+- **已证明** [R634 两真正帽任意有限点全张量同时插值](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)，任意有限点及全部镜轴精确匹配，全环相对谱对数误差任意小；曲率界与点数无关，帽内回到原接收盘。

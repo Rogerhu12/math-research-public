@@ -219,3 +219,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)，同一闭角体两端各有正则真盘匹配整圈相对谱及六轴全张量，度一支唯一。
 
 - **已证明** [R634 两真接收盘的单一有号线性观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)，两条来向权重给出同谱盘唯一需验的有号量，统一支配两端全张量L²平方的.0125倍。
+
+- **已证明** [R634 两真正帽任意有限点全张量同时插值](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)，任意有限点及全部镜轴精确匹配，全环相对谱对数误差任意小；曲率界与点数无关，帽内回到原接收盘。

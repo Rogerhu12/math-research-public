@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两帽任意有限点](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)已可同时配全张量，但未得界面的一致相位模。
+
 [两端统一有号观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)若非正则实际同谱盘全接，须在同一体上证非正。
 
 [R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)两张同谱盘各余一条整圈相对相位，两者同时为零才接全闭面。
