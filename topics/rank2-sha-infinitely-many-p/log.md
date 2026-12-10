@@ -249,3 +249,5 @@
 2026-12-10 09:07:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Quadratic genus characters in the genuine index two window。原225整Sel₂维二。两点联合半除域给密度1/32的正号q，二次扭Sel₂=0，已发表秩零逆定理给非零中心；当(q−1)/g偶时所有原尺寸排除，平均剔除c(k)/(8(v₂k+1))。负号密度3/16仅无条件得变曲线2主Selmer余秩一，未把负号解析秩一当定理。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:10:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：All place exterior bounds and actual first horizontal weight。补偿tame相位使原F(ζg−1)由一阶真jet读出。权0/1比值高度的k log p主项分别≤1/4、3/4（固定p）。相对幂基乘法格每一非零外幂子式只付q倍原高度；固定前缀范数子式最终非零且有精确Weierstrass赋值。第一阶须保μ_{p+1}数域。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:10:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The opposite twists of the two Robert systems and their exact compact dual。真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。完整源稿已逐字收录正式证明。

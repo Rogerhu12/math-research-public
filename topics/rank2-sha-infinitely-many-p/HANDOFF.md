@@ -15,3 +15,9 @@
 补偿tame相位使原F(ζg−1)由一阶真jet读出。权0/1比值高度的k log p主项分别≤1/4、3/4（固定p）。相对幂基乘法格每一非零外幂子式只付q倍原高度；固定前缀范数子式最终非零且有精确Weierstrass赋值。第一阶须保μ_{p+1}数域。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
 
 实际同步：2026-12-10 09:10:45 UTC，Actions run 48511807124 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1c29cf59878a6d4833d7394d23a1a5803974afc6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1583补证：The opposite twists of the two Robert systems and their exact compact dual
+
+真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
+
+实际同步：2026-12-10 09:10:47 UTC，Actions run 48511807124 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **625617cca083973f35ff11cbff6181bdabec043b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
