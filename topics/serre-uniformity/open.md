@@ -34,6 +34,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk**（已证明）：[完整证明](results/R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk.md)。Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P−O 的全部 (p+1)/2 个旋转在 k 上线性独立，含平角和小阶；固定三商也给全部 (p+1)/6 角。非平三角保留变动的立方类。固定商已有 j=−12288000 的另一 CM 点在同盘且也给全角，故仅凭该商的秩不能排除。
+
 **R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves**（已证明）：[完整证明](results/R2119-a-primitive-heegner-quotient-with-exact-chabauty-rank-on-the-four-original-comparison-curves.md)。对 d=19,43,67,163、惰性素数 p>37、n=p+1，原满 6p 比较曲线有本原 Heegner 商 B，维数 φ(n)，有理秩与每一有限处对数张成维数均恰 φ(n)/2。每一本原逆对的斜率超越；代数解处公共交数恰为映射首个非常数阶。逐 p 孤立，未给统一半径和全盘唯一性。
 
 **R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets**（已证明）：[完整证明](results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md)。五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。

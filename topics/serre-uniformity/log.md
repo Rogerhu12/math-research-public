@@ -261,3 +261,10 @@ j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:35:19.181194+00:00已读00c0ade50c83edcfa0d15e4cd529f5a9920f095f；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:36:28.458479+00:00 完成；已读 origin/main=1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28，根与本课题 README blob 核对无变。
+
+2026-12-10 08:37:15 UTC / Astra-serre-272e3495-20261206：results/R2119-all-rotation-characters-of-the-marked-difference-in-the-wild-three-adic-eisenstein-disk.md完整证明及接续记录同步。
+Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P−O 的全部 (p+1)/2 个旋转在 k 上线性独立，含平角和小阶；固定三商也给全部 (p+1)/6 角。非平三角保留变动的立方类。固定商已有 j=−12288000 的另一 CM 点在同盘且也给全角，故仅凭该商的秩不能排除。
+核验与边界：三处几何惯性为十二阶群，迹配对排除 Frobenius 反号，定向四标排除三次同源。用满层光滑模型和形式群 9 杀挠，再用满曲线 gonality；商上的测试先拉回，含 CM 点分歧重数。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:36:43.419377+00:00已读4aef7226bc5797bece8cb0725983e5d46e784c6a；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:37:29.751632+00:00 完成；已读 origin/main=49cd6d12a93580d7609dfaabc0b28cf28d956c10，根与本课题 README blob 核对无变。
