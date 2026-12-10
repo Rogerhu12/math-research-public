@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1783（The two marked moments as periods of integral classes at one fixed Bianchi level）**。同一批 Bianchi 群整同调类上有限个固定泛函读出两枚原标记矩，参考平移项在所需精度消失，单列只需对数次欧氏除法。[完整证明](results/R1783-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)。
+
 - **R1782（Finite Fock Gram bounds on simultaneously growing native progressions of the original theta moments）**。原 theta 各旋转的 Gram 矩在同时增长的进度上有双边估计，可在多个研究素数的共同行上选出真非零子式。[完整证明](results/R1782-finite-fock-gram-bounds-on-simultaneously-growing-native-progressions-of-the-original-theta-moments.md)。
 
 - **R1781（The third matrix equation and both inverse difference denominators at every large prime）**。实际点矩阵的三阶方程和添行插值给所有大素数上的两个分母公式。当一次行在点面上为零时，二矩精确读出旧负号中的含量。[完整证明](results/R1781-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md)。
