@@ -87,8 +87,10 @@ def main():
     g['q']=q;g['Hinv']=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     spots=f['actual_hotspots'];geo=unique_rows(np.vstack((g['BG'].x,points((45,53),.591),spots[:,1:3])));g['BG']=Basis(geo,*SH,2)
     wide=dict(g,BG=Basis(unique_rows(np.vstack((geo,points((61,67),.749)))),*SH,2),q=qheld,Hinv=Lwide)
-    nodes=np.unique(np.r_[ts[::11],ts[[0,1,2,3,23,24,139,140,141,144,168,191,192,193,194,195,227,230,235,292,327,-1]],
-        ts[[np.argmin(abs(ts-t)) for t in pre[np.argsort(-hott)[:10]]]] )
+    peak_times=pre[np.argsort(-hott)[:10]]
+    peak_indices=[np.argmin(abs(ts-t)) for t in peak_times]
+    required=[0,1,2,3,23,24,139,140,141,144,168,191,192,193,194,195,227,230,235,292,327,-1]
+    nodes=np.unique(np.concatenate((ts[::11],ts[required],ts[peak_indices])))
     work=np.unique(np.r_[nodes,(np.arange(38)+.283)/38,spots[np.argsort(-spots[:,3])[:10],0]])
     test=np.unique(np.r_[ts,oldt,(np.arange(89)+.517)/89])
     gt=np.unique(np.r_[work,ts[::4],spots[:,0],(np.arange(51)+.655)/51]);hg=(39,45);H=ref.period(hg)
