@@ -34,3 +34,37 @@ For degree $d$ on a Lobatto grid with $N$ intervals, the cosine substitution and
 | 7 | 149050033990 | 16390916835 | 0.618222 |
 
 Source and configuration are at 5f32dae40eef8a04a64712fb4078ffa546eeb1fb in `scripts/r940_enclose_the_full_analytic_beta_belt_metric_by_local_chebyshev_norming_of_the_literal_tensor_position.py` and `computations/20261210-certify-every-cell-of-the-reflected-beta-position-by-complex-angular-and-exact-depth-polynomial-norming.json`. All eight jobs of 48517133926 passed with zero unresolved cells. The focal price near .921 was sampled. Continuous tube control, a complete cap with this same target, and refinement on one frozen metric still require separate proofs.
+
+## Continuous geometry of this same physical belt
+
+For the very same member, throughout both reflected open belts and at their common waist, $r=147/500$ satisfies $r\max_i|\kappa_i|<.99435$, $N\cdot X>.36144947$ and $|X|<1.38844895$. In particular the radial support of the inward offset exceeds .06744947. The full nonround closed body's global reach must also account for the missing caps.
+
+In coordinates $(\ell,\theta)$ put $U=X_\ell$, $T=X_\theta/\rho$, $W=T\times U$. Form the three entries of $L$ by dotting $W$ with $X_{\ell\ell},X_{\ell\theta}/\rho,X_{\theta\theta}/\rho^2$. Normalization by $|W|$ and conjugation by the inverse square root of the actual first fundamental form give the physical principal curvatures up to the common orientation sign. The rational Bernstein coefficients and Jacobi ODE residual give $.99999999999936<J<1.01723059$. Combined with the preceding metric certificate this gives $|W|\lambda_{\min}(G)>.999997$.
+
+On every one of the same 12,288 angular cells, the quantities $v^TLv$ for real unit $v$, $W\cdot X$, and $|X|^2$ are polynomials in depth of degree at most 57. For the complex angular continuation the waist and the cardinal pieces are bounded first on the larger radius .008 and then differentiated by Cauchy's formula on radius .004. The norm argument for the three-component fields uses algebraic bilinear products in the continuation. Each of these scalar functions is bounded by $2.653345220893\,10^{15}$ on the parameter-28 ellipse. The real evaluations use the first and second forward differences of the actual cardinal controls, their verified conversion errors, and all six derivatives of the literal position. All 145 by 449 angular/depth Lobatto nodes were evaluated on every piece.
+
+For a real trigonometric polynomial of degree $d$ with supremum $M$, Bernstein's sharpened inequality $|p'|\le d\sqrt{M^2-p^2}$ gives the cosine norming factor $1/\cos(d\pi/(2N))$ at $N$ Lobatto intervals. One obtains the inequality also by comparing with a shifted $M\cos(d\theta)$ at the same value: a strictly steeper crossing would add two crossings beyond the $2d$ alternating extremal subintervals. Scaling the comparison slightly resolves tangential ties. Use the two norming factors successively. On each theta piece center $W\cdot X$ and $|X|^2$ at their own finite min/max midpoint before norming. Directed arithmetic then gives the support and radius bounds above.
+
+For the focal bound, the degree-18 angular truncation used by the native jobs gives a conservative bound $U_{18}<1.004028770$ at radius .294. The same node values and the same complex bound allow a shorter angular truncation. At degree 12 its uniform remainder is at most
+\[
+ e_{12}=4(2.653345220893\,10^{15})/(27\,28^{12})<.001692754.
+\]
+The product of the norming factors on the original 144 and 448 intervals satisfies $A_{12}<1.029220$, using $\pi<22/7$ and $\cos x\ge1-x^2/2$. The original native factor is greater than 1.040297. In its formula all other terms beyond the certified node contribution are nonnegative, so the complete bound transfers as
+\[
+ U_{12}\le U_{18}\,A_{12}/1.040297
+       +.294(1.000001)(A_{12}+1)e_{12}/.999997 < .99435 .
+\]
+The factor 1.000001 also covers the binary representation of the specified radius. This change of polynomial degree takes place on the already enclosed true six-jet data and keeps all node-error terms.
+
+| Angular class | Native job | Artifact | Complete cells |
+|---|---|---|---|
+| 0 | 149056847494 | 16390414552 | 1536 |
+| 1 | 149056847154 | 16391362971 | 1536 |
+| 2 | 149056847566 | 16390584857 | 1536 |
+| 3 | 149056847697 | 16391529484 | 1536 |
+| 4 | 149056847493 | 16389489112 | 1536 |
+| 5 | 149056847764 | 16390574915 | 1536 |
+| 6 | 149056847744 | 16392225060 | 1536 |
+| 7 | 149056847976 | 16390373673 | 1536 |
+
+Run 48519105629, trigger 004354ed13904354becc24674829459588faa952, source `scripts/r940_enclose_the_full_focal_support_and_point_radius_on_the_actual_certified_analytic_beta_belt.py`. The eight classes exhaust the full domain. These estimates supply open-belt geometry to a cap construction using the identical boundary jets.
