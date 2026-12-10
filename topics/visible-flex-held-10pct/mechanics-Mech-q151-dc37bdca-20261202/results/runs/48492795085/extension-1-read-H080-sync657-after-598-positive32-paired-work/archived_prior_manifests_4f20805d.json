@@ -1,0 +1,8 @@
+{
+  "source_commit": "4f4e1cb8e87f083c59a4b4f0299222a4f865bec1",
+  "retained_current_manifest": "results/runs/48492795085/extension-1-read-H080-sync657-after-598-positive32-paired-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198461969,
+  "registry_sha256": "c2199e2a415547c603da703431add80cb22528a60f64a80bb26d290b8aacb4a4"
+}
