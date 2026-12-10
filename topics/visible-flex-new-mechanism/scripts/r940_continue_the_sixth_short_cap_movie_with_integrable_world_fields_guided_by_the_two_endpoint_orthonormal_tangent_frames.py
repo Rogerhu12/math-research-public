@@ -72,12 +72,14 @@ def direction(M,C,E,F,trust):
     add=M.increments(C);tip=M.base[-1]+M.varying(add,1.)
     L0,A,S,rot=rotations(M,all_ids,tip);P=L0@M.P[all_ids,1:3]
     H=np.zeros((k,k));l=np.zeros((k,3))
+    active=M.cone_phases(E,F) if hasattr(M,'cone_phases') else None
     for j,t in enumerate(M.s):
         h,k1=M.temporal_weights(t)
         if h==0 and k1==0:continue
         X=M.base[j]+M.varying(add,t);LJ=L0@X[all_ids,1:3]
         goal=M.target_stretch(t,S)@A@Rotation.from_rotvec(M.guide_fraction(t)*rot).as_matrix()
         W=np.concatenate((h*P,k1*P),axis=2).reshape(-1,k);H+=W.T@W;l+=W.T@(LJ-goal).reshape(-1,3)
+        if active is not None and j not in active:continue
         ids=selection(M,E[j],5);L=np.linalg.inv(np.linalg.cholesky(M.left[ids,1:3]@M.left[ids,1:3].swapaxes(1,2)))
         raw=L@M.P[ids,1:3];raw=np.concatenate((raw,(M.poleL@M.pole_basis)[None]));w=np.concatenate((h*raw,k1*raw),axis=2)
         T=np.concatenate((L@X[ids,1:3],(M.poleL@M.pole(C,t))[None]));G=T@T.swapaxes(1,2);D=deriv(T,w);cnt=len(T)
