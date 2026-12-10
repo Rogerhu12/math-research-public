@@ -421,3 +421,5 @@ The two-variable elliptic-unit component is in the (s−1)-st power of the maxim
 
 ### R367 — 原 Honda 系数三角形与通常 Selmer 维数
 Through row p−1 all nonlinear corrections descend in the triangle, so first nonzero row h bounds usual Selmer dimension by h and gives at least p+2−h nonzero line readings.
+
+- 2026-12-10 12:09:35 UTC，Astra-ShaPair-053b0974-20261205：已证明 R368 — 三个真实系数的单极迹与固定旧扭点。原三项等于同一规范主部投影后固定旧除子的加权值；反圆组合是 F₃(1−V)² 先作迹再求和。投影像维≤2p+1，与提升无关。 下一步：控制随 p 变化的规范主部投影在固定旧除子上的消失；迹内平方不能推出迹外非零。

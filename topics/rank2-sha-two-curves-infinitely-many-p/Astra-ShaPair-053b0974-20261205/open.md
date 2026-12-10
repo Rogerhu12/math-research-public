@@ -130,3 +130,6 @@ The single coefficient at degree 2p²+p−2 may still vanish at every large prim
 
 ### R367: 原 Honda 系数三角形与通常 Selmer 维数
 The number of detecting lines at a fixed prime does not ensure any prime has its first nonzero row by row three. [R367](results/R57-three-hundred-sixty-seventh-supplement-an-entire-triangle-of-original-honda-coefficients-bounded-by-residual-selmer-dimension.md).
+
+### R368: 三个真实系数的单极迹与固定旧扭点
+控制随 p 变化的规范主部投影在固定旧除子上的消失；迹内平方不能推出迹外非零。 [R368](results/R57-three-hundred-sixty-eighth-supplement-the-original-three-negative-coefficients-as-one-single-pole-gaussian-trace.md).
