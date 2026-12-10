@@ -28,3 +28,8 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - A separate fixed-rim geodesic-curvature diagnostic and final independent grids prevent transferring another branch’s exact metric or tube assertions.
 
 - 04:31 UTC. 48469693882 recovered the twelfth forward world and selected the 11th whole-interval correction. The true $[0,.1575]$ movie of fixed initial world 114 has held full Gram peak .03242702031, focal .99341125 and terminal material lower bound .10034990. All-position coefficients and the two immutable ZIP hashes are in the fifth-sphere result.
+
+### 2026-12-10 04:34:30 UTC — the actual nested local 0.076 field passes its finite closed Gram gate
+- 48469747454 exactly transfers three radial jets to K24/N260, then retains0a95a0a7 after two new steps; independent811×568 Gram5.77354e−7.
+- The full corrector remains open near the pole, with held residual7.90070e−5; following0.077 eight-step trial fails Gram7.59313e−5 and is not retained.
+- Artifact16366526384 preserves all ten new states/directions; the next solve must address the incomplete linear correction and fixed-parameter convergence.
