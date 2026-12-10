@@ -56,12 +56,16 @@ R372–377：大分裂素数处两原反圆阶和 $r_p$ 等于固定 Rankin–Co
 
 [全证](results/R57-three-hundred-eighty-ninth-supplement-the-exact-dyadic-law-for-both-actual-full-old-coefficients.md)：固定进程上 $v_2 Q_b=-s+2s_2(s)+w_bv_2(s)+A_b$，参照 $w_1=0$、目标 $w_{137}\ge1$ 均为整数。2 一处已迫 CM 对非 CM 同余模指数至少 $2^{s-O(\log s)}$；比值完全消去共同线性项和数位和。
 
+## R390：两条曲线各自的闭圆盘商和偶重零点
+
+[全证](results/R57-three-hundred-ninetieth-supplement-both-toric-quotients-on-the-full-dyadic-disk-including-the-donor-at-three.md)：全圆盘上 $B_1,B_3/4$ 均为单位，两个真比值在每个二进整数点附近都是解析平方，故 R389 的 $w_{137}\ge2$。任意非零奇阶扭点与指定四阶点横坐标之差恰有 $7/8$ 价；据此给出单权判定恰二阶的界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：转到实际比值及两个惰性旧素数；惰性原 C₃ 仍须把全域单位拉回指定素位。
+下一步：用小权真值确定两个二进制消失阶；另研究多素位惰性提升能否带来跨素数约束。
 
-最近读点：e4d94f3ef5d392401588a8b3a5edc60f2d908bb3
+最近读点：420d8800c07b80c6d956913b93f02eb8fb3a2732
