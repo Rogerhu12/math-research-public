@@ -1,0 +1,85 @@
+# R1623 — Class polynomials removing first horizontal poles
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-10-class-polynomials-removing-the-first-horizontal-poles-and-their-transfer-at-a-different-study-prime.md)。以下保留全部证明正文。
+
+# Class polynomials removing the first horizontal poles and their transfer at a different study prime
+
+Put $K=\mathbf Q(\sqrt{-3})$. Use the coordinate $t$ on the fixed cubic cover of the genus-zero Shimura curve of discriminant ten. The marked maximal-order point is $t=0$, and another maximal-order point lies over $t=\infty$. We start with the fixed old markings, including the differential for $C:y^2=x^3+225$. All number fields needed for this coordinate and these initial choices are fixed. Use $G,W,Y_0,y=Y_1/t$ and the three series
+$$
+ f_+=GW/(yY_0),\qquad f_-=GWY_0/y^3,\qquad f_0=GWy/Y_0^3
+$$
+of the [horizontal denominator calculation](../notes/2026-12-10-the-exact-half-factorial-cost-of-the-opposite-horizontal-denominators-at-the-original-cm-point.md). Their common denominators through degree $N$ have logarithms $N\log N+O(N)$ for $f_+$ and $\tfrac12N\log N+O(N)$ for $f_-,f_0$. The original split coefficient is $[t^p]f_+$ and the inert one is $[t^{p+2}]f_-$, in the previously fixed residual normalization.
+
+There is a single polynomial $M_N(t)$ for each window, with
+$$
+ M_N(0)=1,\qquad \deg M_N=O(N/\log N),\qquad h(M_N)=O(N).
+                                                               \tag{1}
+$$
+It simultaneously satisfies
+$$
+ \begin{aligned}
+ \log D_{M_N f_+}(N)&\le \tfrac12N\log N+O(N),\\
+ \log D_{M_N f_-}(N),\ \log D_{M_N f_0}(N)&\le \tfrac14N\log N+O(N).
+ \end{aligned}                                                  \tag{2}
+$$
+Here $D_v(N)$ clears the entire coefficient window by one positive rational integer at all finite places. The absolute values at every archimedean embedding throughout each new window are $\le\exp(O(N))$. The constants are independent of $N$. At each sufficiently large research prime in $N/2\le p\le N-2$ there is a lossless recovery of the original residue from that same window in (7) below.
+
+## The global polynomial of one conductor
+
+At a sufficiently large prime $q$ take the downward cyclic $q$-neighbors of all four maximal-order discriminant $-3$ points on the coarse curve $X^{10}(1)$. Keep their full inverse image on the fixed $t$-line. Equivalently one can include every Galois conjugate over the fixed field of definition of the marked line. Take distinct geometric points in this finite set. In a $q$-split fiber discard the horizontal isogenies, since their targets have maximal order. The distinction is intrinsic: in the local two-dimensional $q$-lattice a line fixed by $\mathcal O_K$ preserves the order; every other line has multiplier ring $\mathbf Z_q+q\mathcal O_{K,q}$. At every prime different from $q$ the order is unchanged. All retained targets therefore have CM by the order of conductor exactly $q$. Neither endpoint $0,\infty$ belongs to the set. Define
+$$
+ C_q(t)=\prod_y(1-t/t(y)).
+                                                               \tag{3}
+$$
+This polynomial over the fixed base field has degree $O(q)$. The cover takes all three lifts even when a starting coarse point has stabilizer. Near the starting point it supplies the uniformizing parameter on the order-three stack chart. In particular for every conjugate marking the entire first local pole orbit is represented in (3). Indeed the global first orbit of the [exact pole theorem](R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md) uses the Frobenius-translated source mark to reach the specified target disk. Forget the old mark: the source is one of the maximal-order points in our list. Restore the local branch at the target by taking all $t$-lifts. The distinct local roots are simple. This argument requires a global set of targets, even though the pole cancellation takes place in one disk.
+
+Uniformly for these targets $h(t(y))=O(1+\log q)$. To see this, lift to a fixed level carrying the polarized quaternionic surface. Each target surface is isogenous to a member of a fixed finite set by an isogeny of degree $q^2$ (the local Morita multiplicity is two). Its stable Faltings height is at most the initial one plus $\tfrac12\log(q^2)$ by the isogeny inequality. One may pass to a fixed polarization level, and to a principal quotient of bounded degree if the chosen polarization type is not principal. The theta-height comparison then bounds the height in a fixed projective moduli embedding by $O(1+\log q)$. In the comparison involving an archimedean period determinant, the image of the compact Shimura curve stays in a compact subset of the Siegel moduli space. Equivalently one can use the version with logarithmic height error. The pulled-back polarization line is ample on the curve because the moduli map is nonconstant. The height of the fixed rational parameter on a finite cover has the same upper bound, by height comparison for ample divisors on a projective curve. See [Pazuki, Theorem 1.1](https://www.numdam.org/articles/10.24033/bsmf.2623/) and [Raynaud on heights and isogenies](https://www.numdam.org/item/AST_1985__127__199_0/).
+
+Taking the height of the product in (3) gives $h(C_q)=O(q\log q)$. For instance at an archimedean place the sum of absolute coefficient values is at most $\prod_y(1+|t(y)|^{-1})$, and the ultrametric Gauss bound has no factor 2. The constant term one makes this a bound on the height of the whole coefficient vector including its affine normalization. In a fixed field it bounds the logarithm of a common rational clearing denominator as well as the logarithms of the positive coefficient maxima at the archimedean places, up to a fixed field-degree factor.
+
+For a small positive constant $c$ to be specified put $Q=c\sqrt N$, and take
+$$
+                    M_N=\prod_{q\le Q} C_q^3                     \tag{4}
+$$
+over the good primes, omitting only a fixed exceptional set. The prime estimates $\sum_{q\le Q}q\ll Q^2/\log Q$ and $\sum_{q\le Q}q\log q\ll Q^2$ prove (1). They also give an integer $b_N$ with $\log b_N=O(N)$ such that $b_N M_N$ has integral coefficients everywhere. The archimedean assertion after (2) follows from (1) and the fixed positive analytic radius of each original series.
+
+## Removing the complete first disk orbit
+
+At a good $q\le Q$, work over the completed unramified integers and the integral deformation parameter $u$ at a chosen marking. Let $\Delta_q(u)$ be the monic distinguished polynomial of the first orbit. Its constant coefficient has valuation one: the orbit has size $e_1=q-\chi_K(q)$ and its parameters have valuation $1/e_1$. By (3) the integral germ $b_NM_N(t(u))$ is divisible by $\Delta_q^3$ in the integral power series ring, using Weierstrass division three times and the multiplicities of its zeros. Integral changes of parameter with unit linear coefficient preserve all coefficient estimates with a nonnegative linear loss $n/e$.
+
+At a split $q$ let $L(u)=\log(1+u)/u$. Then $\Delta_q=((1+u)^q-1)/u$ and
+$$
+                L(u)=(\Delta_q(u)/q)L((1+u)^q-1).
+$$
+After removing the first factor the nearest zero of the remaining normalized series is the second orbit, of valuation $1/(q(q-1))$. More generally, an analytic series on the open disk with unit constant term and no zero at $v(u)>1/e$ has reciprocal coefficients of valuation $\ge-n/e$. Indeed on each strictly smaller closed disk its Newton polygon has dominant constant term, and one can let the radius increase to the threshold. The same holds for any fixed positive inverse power. Since $Y_0$ is an integral unit and $y$ is an integral unit times $L$, multiplying by $b_N M_N$ thus leaves at worst the inverse slope $1/(q(q-1))$ in any of the three rows.
+
+At an inert $q$, write the unit-normalized horizontal factors as $\Phi_0,\Phi_1/u$, up to integral units. Divide $\Phi_0$ by $\Delta_q/\Delta_q(0)$. It extends analytically over the open disk, has unit constant and has its next zeros at valuation $1/(q^2(q+1))$ by the odd layers of the exact pole theorem. The even factor $\Phi_1/u$ has its first zeros at $1/(q(q+1))$. The integral quotient of $b_NM_N$ by $\Delta_q^3$ and the factors of $\Delta_q(0)$ incurred by normalization do not enlarge the loss. When the denominator requires only one copy or none, the remaining copies of the integral distinguished polynomial are simply retained in the numerator. The reciprocal slope bound for all three rows at this prime is at most $1/(q(q+1))$.
+
+For the remaining numerator $GW$, $GWY_0$ or $GWy$, use its common clearing denominator of logarithm $O(N)$ from the original geometric period estimate. This separates the possible numerator loss from the improved inverse bounds. The small primes just treated cost at most $N\sum_q\log(q)/(q(q-1))=O(N)$ altogether. For $q>Q$ use the original estimates, since $b_NM_N$ is integral. Both splitting types contribute to the leading cost for $f_+$, only split primes for $f_-$, and only inert primes for $f_0$. In either single class,
+$$
+ \sum_{Q<q\le N+1}\frac{\log q}{q-\chi_K(q)}
+            =\tfrac12\log(N/Q)+O(1)=\tfrac14\log N+O(1).
+                                                               \tag{5}
+$$
+The fixed exceptional places cost $O(N)$ by their positive local analytic radii. Adding the cost of $b_N$ proves (2).
+
+## Recovering the unchanged study coefficient
+
+There is a constant $C$ of the fixed curve such that a conductor-$q$ point in (3) cannot meet either of our maximal-order endpoints in reduction at a good $p\ne q$ unless $p\le Cq^2$. To verify this take geometric special fibers, with the quaternion action identified at a purported intersection. The CM field for each lift embeds into the endomorphism algebra commuting with the quaternion action. Its order at $q$ remains optimal after reduction at $p$. Indeed an endomorphism of the form $\beta/q^j$ from that field is integral at $q$ precisely when the integral representative $\beta$ kills $q^j$-torsion, after multiplying by a unit of $\mathbf Z_q$ or clearing denominators prime to $q$ as necessary. The entire $q$-power Tate lattice with its endomorphism action is unchanged by good reduction at $p$. Hence the two CM subfields in the special-fiber centralizer are distinct: otherwise the intersection of the same integral order at $q$ with that field would be at once maximal and of conductor $q$. The same argument applies with any coarse automorphism identifying the two fibers.
+
+In the ordinary quaternionic special fiber the centralizer is commutative of dimension two, so it cannot contain these two fields. Indeed the geometric ordinary surface with quaternionic multiplication is isogenous to the square of an ordinary elliptic curve, by the endomorphism classification (a simple ordinary surface over a finite field cannot contain the indefinite quaternion algebra). The centralizer there is its imaginary quadratic center. In the supersingular special fiber $\operatorname{End}^0$ is $M_2(B_{p,\infty})$. The quaternion centralizer of the discriminant-ten action has local invariant $1/2$ at $p$ by the double centralizer identity, and is definite. In its integral order take $a$ the image of $\omega=(-1+\sqrt{-3})/2$ from the maximal lift, and $\beta$ the image of $q\omega$ from the other. The four elements
+$$
+                       1,\ a,\ \beta,\ a\beta                    \tag{6}
+$$
+are linearly independent: a dependence over the first quadratic field would put $\beta$ in it. The reduced discriminant of their lattice is divisible by $p$, since it is the index in a maximal order times the reduced discriminant of that order. Its absolute value is at most $Cq^2$: take the Euclidean norm given by the reduced norm in the definite quaternion algebra; the basis lengths are $1,1,q,q$, and Hadamard bounds the volume. The absolute determinant of the reduced trace pairing is a fixed normalization times the square of this volume, including for a lattice that is not closed under multiplication. This proves the asserted collision bound.
+
+Fix $c$ in (4) sufficiently small that $Cc^2<1/2$. At every place above $N/2\le p\le N-2$ all the selected $t(y)$ are integral units, since the reductions $0$ and $\infty$ are excluded. Thus $M_N$ and its formal inverse are integral at $p$. For $(f,k)=(f_+,p)$ at a split prime and $(f,k)=(f_-,p+2)$ at an inert prime we have, with the prescribed old marking,
+$$
+ [t^k]f\equiv
+       [t^k]\big((M_N f)(t)\,M_N(t)^{p-1}\big)\pmod p.            \tag{7}
+$$
+All coefficients of the two original germs needed here are $p$-integral through $k$: the marked Abel factor has order seven, its only possible integral-of-differential denominator $p$ first appears after substitution in degree at least $7p$; the inverse horizontal factor can first cost one digit in degrees $p-1$ or $p+1$, beyond the needed inverse window $k-7$. In characteristic $p$ the constant-one polynomial $M_N^p$ is $1+O(t^p)$. Since $f$ starts in degree seven it does not change $[t^k]f$. This proves (7).
+
+Equivalently invert the lower triangular convolution matrix of $M_N$ over the local integers; it has unit diagonal. For a fixed polynomial $\sum_{i=0}^d m_i t^i$ so obtained, the recovery weights $r_j=[t^j]M_N^{-1}$ satisfy $r_0=1$ and $r_j=-\sum_{i=1}^{\min(d,j)}m_i r_{j-i}$. This records all lower coefficient terms in (7). Estimate (2) applies to the cleared window. It supplies no archimedean bound of the same size for these inverse weights, and does not yet prove nonvanishing of the original study coefficient for infinitely many primes.

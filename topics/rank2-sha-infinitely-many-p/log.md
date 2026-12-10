@@ -7,3 +7,5 @@
 [R1567 至 R1622 及同期补证的完整研究日志](log/log-r1567-through-r1622-20261210.md)。
 
 2026-12-10 15:21:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1621补证：Six cross reductions of three actual Heegner orbits。三条轨道的六次交叉约化同时恢复任意模数的交替标量理想；达到整个理想的比例有与模数无关的正下界。
+
+2026-12-10 15:21:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1623。真实CM类多项式消去小素首极圈，降低全窗分母，且与不同研究素数处的原位读数相容。
