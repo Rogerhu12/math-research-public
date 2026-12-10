@@ -29,12 +29,19 @@ $$
 The principal curvatures in these directions are $\chi\lambda,\chi$. In this frame the derivative of the second form in units of $\chi$ is exactly
 $$
  \begin{pmatrix}
- -\lambda P_j\cos(jq)&-Y_j\sin(jq)\\
- -Y_j\sin(jq)&P_j\cos(jq)
+ -\lambda P_j\cos(jq)&Y_j\sin(jq)\\
+ Y_j\sin(jq)&P_j\cos(jq)
  \end{pmatrix},
  \qquad P_j=V^2h_j,\qquad Y_j=Vg\,h_{j,t}/(jL).
 $$
-Indeed the normal derivative dotted with $X_z,X_q$ is minus the normal dotted with $U_{j,z},U_{j,q}$. Using this in $\delta(N\cdot X_{qq})$ gives $(j^2-1)Va\cos(jq)$, while $\delta(N\cdot X_{zq})$ gives $-(j-1/j)V(a_z-r_za/r)\sin(jq)$. Divide by $r^2$ and $Vr$, respectively. The last entry follows from the first variation of the Gauss equation, also valid at $\lambda=0$. In particular $P_j(0)=1$ and $Y_j(0)=0$. The normalization does not divide by the meridian principal curvature.
+Indeed the normal derivative dotted with $X_z,X_q$ is minus the normal dotted with $U_{j,z},U_{j,q}$. Using this in $\delta(N\cdot X_{qq})$ gives $(j^2-1)Va\cos(jq)$, while $\delta(N\cdot X_{zq})$ gives $(j-1/j)V(a_z-r_za/r)\sin(jq)$. Divide by $r^2$ and $Vr$, respectively. The last entry follows from the first variation of the Gauss equation, also valid at $\lambda=0$. In particular $P_j(0)=1$ and $Y_j(0)=0$. The normalization does not divide by the meridian principal curvature.
+
+**Sign correction (2026-12-10).** In the ordered frame with the first vector in the direction of increasing $z$ the mixed sign is positive as written here. In the mass-coordinate solver the first direction is reversed and its mixed variable has the opposite sign. Indeed the two terms in the mixed variation, after multiplying by $V/\sin(jq)$ in the sense of coefficient extraction, are
+$
+ (j-1/j)a_z-j r_z f_z \quad\hbox{and}\quad
+ -(r_z/r)((j-1/j)a-j r_z f).
+$
+Their sum is $(j-1/j)V^2(a_z-r_z a/r)$. This corrects the two symmetric entries and the intermediate mixed derivative in the original text. All enclosures in the table use absolute values. The computed $Y_j$ itself, the two shooting equations, and the source and proof of the bounds are unchanged.
 
 Take $Q=-B^2$ after $t=1$, $B>0$, and write $g_e=g(1)$, $d_e=g_t(1)$,
 $$
