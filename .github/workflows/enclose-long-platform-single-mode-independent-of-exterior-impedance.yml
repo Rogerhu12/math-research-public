@@ -1,8 +1,8 @@
-name: Certify every resolved chiral hard-shoulder Gram rectangle
+name: Close the chiral parabolic radial metric with a regular positive reference disk
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261209-certify-the-complete-gram-of-the-chiral-angular-primitive-shoulder.json
+      - topics/visible-flex-new-mechanism/computations/20261210-close-the-transverse-chiral-radial-metric-by-a-positive-regular-reference-disk.json
 permissions:
   contents: read
   actions: read
@@ -14,22 +14,22 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_gram_of_every_shared_jet_rectangle_on_the_new_chiral_angular_position.py
-            /topics/visible-flex-new-mechanism/computations/20261209-certify-the-complete-gram-of-the-chiral-angular-primitive-shoulder.json
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
+            /topics/visible-flex-new-mechanism/computations/20261210-close-the-transverse-chiral-radial-metric-by-a-positive-regular-reference-disk.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48434208481
-          name: angular-primitive-physical-chiral-shoulder
+          run-id: 48432933528
+          name: actual-classical-chiral-parabolic-port-and-its-geometric-bounds
           path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_gram_of_every_shared_jet_rectangle_on_the_new_chiral_angular_position.py topics/visible-flex-new-mechanism/computations/20261209-certify-the-complete-gram-of-the-chiral-angular-primitive-shoulder.json input report
+          python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py topics/visible-flex-new-mechanism/computations/20261210-close-the-transverse-chiral-radial-metric-by-a-positive-regular-reference-disk.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: certified-resolved-chiral-position-gram
+          name: complete-chiral-parabolic-radial-reference
           path: report/
