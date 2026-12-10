@@ -43,3 +43,9 @@
 真有理theta比值的任一native列不能为有限指数和：相同曲率的磁平移分开不可公度格，整CM旋转再由split有限theta群逐壳分离，迫原C成为B倍数而矛盾。给真实测度有限层support下界，未把无限support误当一导非零。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-10 00:23:00 UTC，Actions run 48439192553 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **13da03c58b4111782bbd3ea951af8e4f4504a91e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1563补证：Consecutive nonzero original minors with polynomial weights
+
+有界紧测度的多项式微分湮灭关系会迫有限support，故原序列无P-recursive关系。任一固定步长、移位、次数的连续Casoratian在所有充分大整数起点非零；起点尚未对形状给统一界。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-10 00:23:04 UTC，Actions run 48439192553 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cdf9286d5fb9f187392f11c24c77410fbcd0ee36**；相对前次已读提交，根 README 与本课题 README diff 均为空。
