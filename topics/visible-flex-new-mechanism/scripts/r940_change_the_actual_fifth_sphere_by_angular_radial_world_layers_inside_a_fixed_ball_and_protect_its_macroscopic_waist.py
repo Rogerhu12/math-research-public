@@ -31,6 +31,9 @@ def initial_bound(root,initial,anchors):
     arc=np.load(next(root.rglob('true-015-material-waist-angular-brackets.npz')))
     body=InitialPosition(root,arc);obj=body.obj
     if not body.scale<1.000001:raise ArithmeticError('waist scale')
+    modes=np.asarray(body.w.k)[np.asarray(body.w.H[0,0])!=0.]
+    if not np.all(modes==modes.astype(int)) or np.any(modes.astype(int)%2!=1):
+        raise ArithmeticError('the Fourier waist no longer supplies four antipodal hull witnesses')
     old=Fraction('2.0567148667')*Fraction('1.000001')/2
     block=obj.d.co[0].reshape(-1,len(obj.d.b.mod),3)
     spectral=max(sum(upper_norm(v) for v in row) for row in block)
@@ -69,7 +72,7 @@ def initial_bound(root,initial,anchors):
              for weights,row,q in zip(initial.F.O.c,initial.F.O.rows,initial.F.O.q))
     inner=max(Fraction(),min(safe_floor(low),safe_floor(cyl))-spectral-local-lattice-move-shared) if cert else Fraction()
     return outer,dict(original=str(old),spectral=str(spectral),local=str(local),lattice=str(lattice),convex=str(max(bounds)),
-                      shared=str(shared),including_actual_fibers=str(outer),before_height_initial_radius_lower=str(inner))
+                      shared=str(shared),including_actual_fibers=str(outer),before_height_initial_radius_lower=str(inner),origin_in_initial_hull_by_opposite_waist_marks=True)
 
 def lower_sqrt(x):
     if x<=0:return Fraction()
@@ -108,38 +111,87 @@ def Jfun(a,f,fp,fpp):
 def Jinv(a):
     t=1/a[:,0];return Jfun(a,t,-t*t,2*t**3)
 
+def certify_literal_fiber_centers(root,source,height,anchors,coeff):
+    from flint import ctx,arb
+    from r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter import (
+        CurrentInitial,ar,hull,out,exact_height_primitive,signed_height_coordinate)
+    ctx.prec=512
+    rows=np.asarray(coeff[0]).reshape(-1,3)
+    if not np.any(rows):return Fraction(),[]
+    arc=np.load(next(root.rglob('true-015-material-waist-angular-brackets.npz')))
+    X=CurrentInitial(root,source,arc);primitive=exact_height_primitive(height['height_breaks'],height['coef'][0],height['degree'])
+    coordinate=signed_height_coordinate(height,primitive);extra=Fraction();details=[]
+    for i,((y,v),point,control) in enumerate(zip(anchors.material,anchors.points,rows)):
+        w=Q(float(control[0]))+abs(Q(float(control[1])))+abs(Q(float(control[2])))
+        if w==0:continue
+        if w<0:raise ArithmeticError('negative upper convex coefficient')
+        p=list(X.point(float(y),Q(float(v))));l,h=map(Q,out(p[2]))
+        p[2]=hull(coordinate(l).lower(),coordinate(h).upper())
+        dist=sum((abs(a-ar(z)).upper()**2 for a,z in zip(p,point)),arb(0)).sqrt().upper()
+        e=Q(out(dist)[1]);extra+=w*e
+        details.append(dict(anchor=i,material=[float(y),float(v)],endpoint_error_upper=str(e),weight_upper=str(w)))
+    return extra,details
+
+def select_waist_focal_height(world,collar):
+    low=float(collar)-.001875
+    y,v=np.meshgrid(np.unique(np.r_[.0005,np.geomspace(.001,.19,27)]),(np.arange(53)+.37)/53,indexing='ij')
+    xy=np.column_stack((y.ravel(),v.ravel()));best=None
+    for t in np.unique(np.r_[TIMES,np.linspace(0.,1.,13)]):
+        z=world.any(float(t),xy).z
+        height=np.abs(z[:,0,2])-low;focal=bank.RNEW*np.max(np.abs(tensor(z)[3]),axis=1)
+        eligible=np.flatnonzero((height>.00035)&(height<.155))
+        if len(eligible):
+            i=int(eligible[np.argmax(focal[eligible])])
+            if best is None or focal[i]>best['focal']:
+                best=dict(t=float(t),material=xy[i].tolist(),height_gap=float(height[i]),focal=float(focal[i]))
+        world.cache.clear();world.parent.cache.clear()
+    width=.055 if best is None else float(np.clip(2*best['height_gap'],.0075,.14))
+    return low,width,best
+
 class RadialFields:
-    def __init__(self,L,h,outer,cap):
-        self.L=(float(L),1.82);self.H=float(h);self.H1=self.H+.21;self.outer=outer;self.cap=cap
+    def __init__(self,L,h,outer,cap,near_characteristics):
+        near,width,self.near_witness=near_characteristics
+        self.L=(float(L),1.82,1.82);self.H=float(h);self.H1=self.H+.21;self.outer=outer;self.cap=cap
+        self.windows=((self.H,self.H1),(self.H,self.H1),(near,near+width))
+        if any(lo<=0. or hi<=lo for lo,hi in self.windows):raise ValueError('invalid protected waist interval')
+        self.amplitude=(1.,1.,min(1.,(width/.21)**2));self.angular_rate=(4.,4.,12.)
         phi=TAU*np.arange(8)/8
         e=np.vstack((np.c_[np.cos(phi),np.sin(phi),np.zeros(8)],
                      np.c_[.74*np.cos(phi+np.pi/8),.74*np.sin(phi+np.pi/8),np.ones(8)],[[0,0,1]]))
-        self.e=e/np.linalg.norm(e,axis=1)[:,None];self.m=len(e);self.n=2*self.m
+        self.e=e/np.linalg.norm(e,axis=1)[:,None];self.m=len(e);self.n=len(self.L)*self.m
     def proof(self,c):
-        h=Q(self.H1);a=Q(self.H);penalty=1+Fraction(15,4)*h*h/(h*h-a*a)
-        def cost(row):
-            w=list(map(Q,row.tolist()))
-            return max(Fraction(),-min(w)*penalty,max(w)*Fraction(32,49))
-        gap=min(1-cost(row[:self.m])-cost(row[self.m:]) for row in c)
-        L=Q(self.L[0]);fixed=not bool(np.any(c[0,self.m:]))
-        return dict(admissible=bool(gap>0 and fixed and 2*L<=self.cap and L+self.outer<=self.cap),
-                    radial_derivative_lower=str(gap),initial_outer_coefficients_exact_zero=fixed,
+        penalties=[]
+        for lo,hi in self.windows:
+            a,h=Q(lo),Q(hi);penalties.append(1+Fraction(15,4)*h*h/(h*h-a*a))
+        def loss(row,j):
+            w=[Q(float(z))*Q(self.amplitude[j]) for z in row]
+            return max(Fraction(),-min(w)*penalties[j],max(w)*Fraction(32,49))
+        gap=min(1-sum(loss(v,j) for j,v in enumerate(row.reshape(-1,self.m))) for row in c)
+        L=Q(self.L[0]);contracting=bool(np.all(c[0,self.m:]<=0.))
+        return dict(admissible=bool(gap>0 and contracting and 2*L<=self.cap and L+self.outer<=self.cap),
+                    radial_derivative_lower=str(gap),initial_outer_layers_nonpositive=contracting,
                     initial_radius_upper=str(self.outer),diameter_upper=str(self.cap),inner_support_radius=str(L))
-    def columns(self,Z):
+    def scalar_columns(self,Z):
         X=Z[:,:,0:1];Y=Z[:,:,1:2];z=Z[:,:,2:3]
         zz=Jmul(z,z);r2=Jmul(X,X)+Jmul(Y,Y)+zz
-        ids=np.flatnonzero((r2[:,0,0]<self.L[1]**2)&(zz[:,0,0]>self.H**2))
+        ids=np.flatnonzero((r2[:,0,0]<max(self.L)**2)&(zz[:,0,0]>min(a for a,b in self.windows)**2))
         table=np.zeros((len(Z),6,self.n))
         if len(ids):
             rr=r2[ids];f=rr[:,0]**-.5
             rinv=Jfun(rr,f,-.5*f**3,.75*f**5)
-            angular=4*Jmul(Z[ids]@self.e.T,rinv);f=np.exp(angular[:,0])
-            weights=Jfun(angular,f,f,f);weights=Jmul(weights,Jinv(weights.sum(axis=2,keepdims=True)))
-            u=zz[ids].copy();u[:,0]-=self.H**2;u/=self.H1**2-self.H**2;s=u[:,0].clip(0.,1.)
-            window=Jfun(u,s**3*(10-15*s+6*s*s),30*s*s*(1-s)**2,60*s*(1-s)*(1-2*s))
-            for k,L in enumerate(self.L):
+            position=Z[ids].copy();position[:,:,2]*=np.sign(position[:,0:1,2])
+            angle=Jmul(position@self.e.T,rinv);weights={}
+            for k,(L,(low,high),rate,amplitude) in enumerate(zip(self.L,self.windows,self.angular_rate,self.amplitude)):
+                if rate not in weights:
+                    a=rate*angle;ev=np.exp(a[:,0]);w=Jfun(a,ev,ev,ev)
+                    weights[rate]=Jmul(w,Jinv(w.sum(axis=2,keepdims=True)))
+                u=zz[ids].copy();u[:,0]-=low**2;u/=high**2-low**2;t=u[:,0].clip(0.,1.)
+                window=Jfun(u,t**3*(10-15*t+6*t*t),30*t*t*(1-t)**2,60*t*(1-t)*(1-2*t))
                 v=rr/L**2;t=np.maximum(0.,1-v[:,0]);g=Jfun(v,t**3,-3*t*t,6*t)
-                table[ids,:,k*self.m:(k+1)*self.m]=Jmul(Jmul(weights,window),g)
+                table[ids,:,k*self.m:(k+1)*self.m]=amplitude*Jmul(Jmul(weights[rate],window),g)
+        return table
+    def columns(self,Z):
+        table=self.scalar_columns(Z)
         return np.stack([Jmul(Z[:,:,k:k+1],table) for k in range(3)],axis=2)
     def transform(self,Z,c):
         return Z+np.einsum('bijk,k->bij',self.columns(Z),c)
@@ -223,9 +275,19 @@ def angular_check(world,kept,field=None):
     base,_=common(world,0.,y,v);g=base[:,1:3]@base[:,1:3].swapaxes(1,2);R0,B0,dB0=rays(base)
     p=R0[:,1:3]/R0[:,0,None];A=B0+p[:,:,None]*p[:,None,:]
     H0=R0[:,[3,4,4,5]].reshape(-1,2,2)/R0[:,0,None,None]-p[:,:,None]*p[:,None,:]
-    forms=[B0];angles=[];Hess=[];registered=[];jet_error=0.;guide=[np.zeros(field.n)] if field else None
+    forms=[B0];angles=[];Hess=[];registered=[];solid_angle=[];jet_error=0.;guide=[np.zeros(field.n)] if field else None
     for ti in range(1,len(TIMES)):
         t=float(TIMES[ti]);z,xy=common(world,t,y,v);R,B,dB=rays(z);ell,_=finite_minimum(g,B)
+        regular=(np.linalg.det(B0)>1e-14)&(np.linalg.det(B)>1e-14)
+        if np.any(regular):
+            jac=np.sqrt(np.linalg.det(B[regular])/np.linalg.det(B0[regular]))
+            ratio=R[regular,0]/R0[regular,0]
+            eps=1e-6;kappa=(1+eps)/(1-eps)
+            solid_angle.append(dict(time=t,interior_material_sites=int(np.sum(regular)),
+                                    sampled_solid_angle_jacobian_range=[float(min(jac)),float(max(jac))],
+                                    attained_positive_radius_ratio_range=[float(min(ratio)),float(max(ratio))],
+                                    j_min_required_if_peak_retained=float(kappa/max(ratio)**2) if max(ratio)**2>kappa else None,
+                                    j_max_required_if_valley_retained=float(1/(kappa*min(ratio)**2)) if min(ratio)**2<1/kappa else None))
         if field:
             want=np.sqrt(ell)/R[:,0]-1;dv=field.columns(z)[:,0]
             cols=np.einsum('bik,bi->bk',dv,z[:,0])/R[:,0,None]**2;weight=(.18+np.minimum(1,abs(want)/.08))**.5
@@ -294,7 +356,7 @@ def angular_check(world,kept,field=None):
     for q in best[:10]:
         for ti,x in zip((2,4,6),registered):kept.setdefault(float(TIMES[ti]),set()).add(tuple(x[q['site']]))
     return dict(full_sites=len(y),jet_fd_error=jet_error,regular_test_sites=len(best),angular_shell=shell,
-                symmetric_hessian=best[:10],four_phase_ball=circle,fixed_initial_metric=angles,quadrature_is_directed=False),np.array(guide) if field else None
+                symmetric_hessian=best[:10],four_phase_ball=circle,fixed_initial_metric=angles,solid_angle_extremum_samples=solid_angle,quadrature_is_directed=False),np.array(guide) if field else None
 
 def main(root,aux,out):
     initial,rim,_,tab,_=restore(root,aux)
@@ -309,11 +371,20 @@ def main(root,aux,out):
     physical=PhysicalHeight(core,profile,hc);anchors=AnchorField(lambda xy:physical.any(0.,xy).z,f['collar_height'],np.array(f['anchor_material']))
     fc=np.array(f['coef'])
     if not anchors.proof(fc)['admissible'] or np.max(abs(anchors.points-np.asarray(f['anchor_points'])))>1e-9:raise ValueError('different actual initial fibers')
-    parent=FiberWorld(physical,anchors,fc);outer,details=initial_bound(root,initial,anchors);cap=Fraction(h['diameter']['diameter_upper'])
+    parent=FiberWorld(physical,anchors,fc);outer,details=initial_bound(root,initial,anchors)
+    oldcap=Fraction(h['diameter']['diameter_upper'])
+    center_error,anchor_bounds=certify_literal_fiber_centers(root,initial,h,anchors,fc)
+    cap=oldcap+2*center_error
+    details.update(original_diameter_budget=str(oldcap),literal_fiber_hull_error_upper=str(center_error),
+                   actual_anchor_errors=anchor_bounds,diameter_budget_with_literal_anchors=str(cap),
+                   retained_marked_margin_lower=str(Fraction('0.0025229')-Fraction(3,5)*center_error),
+                   retained_unmarked_margin_lower=str(Fraction('0.3094449')-2*center_error))
+    bank.RNEW=max(bank.RNEW,np.nextafter(float(cap/10),np.inf))
     inner=transferred_radius(details,outer,hc,anchors,fc);details['after_fibers_initial_radius_lower']=str(inner)
     L=min(Fraction('.97'),cap-outer-Fraction('.00001'),cap/2-Fraction('.00001'))
     if L<=0:raise ArithmeticError(('no protected initial ball',str(outer),str(cap)))
-    field=RadialFields(np.nextafter(float(L),0.),anchors.collar,outer,cap)
+    near=select_waist_focal_height(parent,anchors.collar)
+    field=RadialFields(np.nextafter(float(L),0.),anchors.collar,outer,cap,near)
     c=np.zeros((len(TIMES),field.n));zero=np.zeros_like(co)
     kept={}
     for t,y,u in f['kept']:
@@ -321,6 +392,7 @@ def main(root,aux,out):
     data=np.load(next(aux.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
     out.mkdir(exist_ok=True);path=out/'angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json'
     record=dict(parent=f['independent'],angular_directions=field.e.tolist(),support_radii=list(field.L),protected_height=field.H,
+                angular_rates=field.angular_rate,amplitudes=field.amplitude,physical_height_windows=field.windows,near_waist_focal_witness=field.near_witness,
                 outer_radius_bounds=details,coef=c.tolist(),proof=field.proof(c),steps=[],trials=[])
     def save():
         record['kept']=[[t,*q] for t,v in kept.items() for q in sorted(v)];path.write_text(json.dumps(record))
@@ -380,7 +452,7 @@ def main(root,aux,out):
                 return True
         return False
     if guide is not None:search(guide,'induced metric radius eigenvalue')
-    trust=.14;lo=np.full_like(c,-.1);hi=np.full_like(c,1.05);lo[0,field.m:]=hi[0,field.m:]=0.
+    trust=.14;lo=np.full_like(c,-.1);hi=np.full_like(c,1.05);hi[0,field.m:]=0.
     for j in range(5):
         z,model=joint_direction(parent,field,c,route,data,kept,max(.008,.84*cur['gram']),trust,(lo,hi),cur['sampled_support_centers'])
         record['last_model']=model;save()
@@ -389,7 +461,8 @@ def main(root,aux,out):
         if trust<.003:break
     route=FiberRoutes(parent,field,data,18);V,P,end=audit(c,route,35,63,195,(27,71),21)
     record.update(independent=end,coef=c.tolist(),proof=field.proof(c),all_waist_paths=boundary_path_envelope(P,rim,V))
-    record['actual_initial_radius_lower']=str(inner*(1+min(Fraction(),min(map(Q,c[0].tolist())))))
+    minimum_factor=1+sum(Q(float(a))*min(Fraction(),min(map(Q,row.tolist()))) for a,row in zip(field.amplitude,c[0].reshape(-1,field.m)))
+    record['actual_initial_radius_lower']=str(inner*max(Fraction(),minimum_factor))
     record['final_ray_test'],_=test_rays(V,None);save()
     if 'initial_waist_speed_upper' in h:
         record['conditional_reach_point_cloud']=(f['conditional_reach_point_cloud'] if not np.any(c[0]) and 'conditional_reach_point_cloud' in f else reach_route_cloud(V,h['initial_waist_speed_upper']));save()
@@ -397,7 +470,10 @@ def main(root,aux,out):
     record['protected_height_top']=field.H1
     inherited=dict(f,anchor_points=anchors.points.tolist(),spatial_normalization_radius=anchors.R)
     try:
-        record['directed_waist_phase_paths']=fixed_waist_phase_tests(root,aux,rim,h,inherited,record)
+        table=out/'actual_signed_terminal_waist_phase_projection_intervals.npz'
+        record['directed_waist_phase_paths']=fixed_waist_phase_tests(root,aux,rim,h,inherited,record,table_output=table)
+        from hashlib import sha256
+        record['terminal_projection_table_sha256']=sha256(table.read_bytes()).hexdigest()
         print('DIRECTIONALLY EXCLUDED WAIST PHASE CELLS FOR EACH ACTUAL INITIAL WORLD',[(x['initial'],x['orientation'],x.get('excluded_cells'),x.get('total_cells')) for x in record['directed_waist_phase_paths']['data']],flush=True)
     except (ArithmeticError,ValueError) as exc:
         record['directed_waist_phase_paths']={'unresolved':str(exc)}
