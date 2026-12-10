@@ -46,17 +46,17 @@ def main():
     assert k.min()>0
     slope=np.sqrt(1+(sb(angle,1)/np.cos(vv))**2)
     C=np.sqrt(8*k*(1+q*q)**1.5/(9*cfg["Kprime"]))/slope**1.5
-    ne,ev,ep=sphere(angle,vv)
+    ne,edge_v,edge_p=sphere(angle,vv)
     # Angularly periodic real C2 trace; retain the interpolation and normalization errors explicitly.
     reparam=float(np.max(np.linalg.norm(ne-nn,axis=1)))
     records=[];best=None
     for temp in cfg["temperatures"]:
         HS=[];XS=[]
         for st in range(0,len(angle),128):
-            sl=slice(st,st+128);h,ss,R=smooth(Y,ne[sl],ev[sl],ep[sl],temp,cfg["r0"]);HS.extend(h);XS.extend(ss)
-        A=dot(xx,ne)-np.asarray(HS);B=dot(xx-np.asarray(XS),ev)
+            sl=slice(st,st+128);h,ss,R=smooth(Y,ne[sl],edge_v[sl],edge_p[sl],temp,cfg["r0"]);HS.extend(h);XS.extend(ss)
+        A=dot(xx,ne)-np.asarray(HS);B=dot(xx-np.asarray(XS),edge_v)
         spl=periodic(angle,np.stack((A,B,C),axis=1))
-        seam_x=np.asarray(XS)+A[:,None]*ne+B[:,None]*ev+((spl(angle,1)[:,0]-sb(angle,1)*B)/np.cos(vv))[:,None]*ep
+        seam_x=np.asarray(XS)+A[:,None]*ne+B[:,None]*edge_v+((spl(angle,1)[:,0]-sb(angle,1)*B)/np.cos(vv))[:,None]*edge_p
         seam_error=float(np.max(np.linalg.norm(seam_x-xx,axis=1)))
         # One complete single support function, with analytic derivatives of the convex log-sum and of the parabolic layer.
         phi=ph[0]+(np.arange(cfg["nphi"])+.431)*2*PI/cfg["nphi"]
@@ -88,6 +88,8 @@ def main():
             res.update(width=w,layer=delta,temperature=temp,seam_position_error=seam_error);records.append(res)
             score=min(res["radius"]-.284,(2.84-res["D"])/2,res["support"])
             if best is None or score>best[0]:best=(score,res.copy(),abc.copy(),abcp.copy(),abcpp.copy(),spl)
+        (out/"completed-support-temperatures.json").write_text(json.dumps(records))
+        print(json.dumps(dict(complete_temperature=temp,chosen=best[1])),flush=True)
     summary=dict(port=hashlib.sha256(fn.read_bytes()).hexdigest(),corrected_tangent_contact_error=contact_defect,
                  azimuth_reparam_error=reparam,diagonal_min=float(np.min(1/(k*(1+q*q)))),trials=records,
                  best=best[1],sampled_reserve=best[0])
