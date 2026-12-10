@@ -40,6 +40,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-eighteenth-supplement-one-rankin-system-for-arbitrarily-many-prescribed-original-primes.md)：任意有限批充分大素数（含两型），每行一个共同权 (2,5) 非零中心张量处处含指定原严格模 p 类。任取各自深度，同域同角色的共同高权可取有理系数并全深注入，中心非零。
 
+## R419：多素数共同系统的精确平方类
+
+[全证](results/R57-four-hundred-nineteenth-supplement-exact-square-classes-across-the-simultaneous-systems.md)：两原行的中心值比恰为 30003 乘实奇次域中的平方，高权有理时为 30003 乘有理平方。全部亏格扭的范数平方类恰组成一个显式超平面。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,6 +52,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端再中断后暂以小文本同步。
 
-下一步：求两行中心值的固定平方类和实际高权共同分母；比较同一系统的全部指定素数。
+下一步：把辅助域、导子、角色全固定，证明同一有理权族的全尾非消失，再作横向整比较。
 
-最近读点：7a94493214d309a7d82655886235d5e839c0114a
+最近读点：d168e95a387392cfd0d4134e93f847d5d691b8aa

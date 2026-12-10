@@ -97,3 +97,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.417.** [Reflection on the ramified disk and the first possible quadratic digit](results/R57-four-hundred-seventeenth-supplement-exact-reflection-and-the-quadratic-digit-at-the-ramified-prime.md). The twisted analytic function is even and anti-invariant. One quadratic residue tests simultaneous sharpness at every depth.
 
 - **R57.418.** [One Rankin system per original row for arbitrarily many prescribed coefficient primes](results/R57-four-hundred-eighteenth-supplement-one-rankin-system-for-arbitrarily-many-prescribed-original-primes.md). One system per row accommodates any prescribed finite set of large primes, and rational systems work at all prescribed depths.
+
+- **R57.419.** [Exact genus square classes of the simultaneous systems](results/R57-four-hundred-nineteenth-supplement-exact-square-classes-across-the-simultaneous-systems.md). At the two original labels the quotient is 30003 times a square; the whole genus family realizes an explicit hyperplane.
