@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime**（已证明）：[完整证明](results/R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime.md)。任一原异常p>37若3∤v_p(j)，不论满/三次小Cartan惯性、二三处型、外四次惯性及有理分母，都有√Disc(K)·A₊^(p)>p^(1−ε)；A₊^(p)只含q≥5、q≠p的正非三倍j赋值素。实际匹配三次导子介于A₊与18A₊之间。小惯性p≡11(mod12)以全部杀二角色和真实CM/Steinberg商付同一μ12恒等式，去掉旧bc门槛的b；整支接R2086/R2092。D和正分子积仍可任大。
+
 - **R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions**（已证明）：[完整证明](results/R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions.md)。固定原二分点三次域F，以真实全深十二次主理想式和三循环Frobenius奇迹，得到可计算整数B(F)，整除所有原曲线各异异常素数达到层p^a之积；任意有理j、原分母及实高度均容许。仅留下K=Q(√−3)的纯三次正规闭包，以及K=Q(√−m)、m=11,19,43,67,163且T=H₂(K)的五个特定域。非主类及其余类数一情形逐一有明确非零整数见证；不声称这两类剩余域已排除。
 
 - **R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes**（已证明）：[完整证明](results/R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes.md)。原曲线非整有理j、满Cartan三次/四次/六次own惯性时，仅以匹配阶的真实外导子c即得显式Pi界及p≪ε(Disc(K)c²)^(1/2+ε)，另一阶外导子完全任大。p≡11(mod12)选择同一μ12限制的全部实际行；十二项关系的定量Weyl独立性给绝对门槛P*=(2000·145^5·259^3+1)^4。常数移动K时可无效，仍非全曲线绝对界。
