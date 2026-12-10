@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form**（已证明）：[完整证明](results/R2119-two-odd-central-types-and-a-positive-triple-product-zero-for-every-individual-form.md)。若原曲线在 3 和 p 均可二扭到好约化，则每个 9p 层、特征 αχ₋₃（α 奇且阶>2）的新形式，均有原 p 与 3 挠点给出的正号三重积中心零。在同一原 p 射影分域上，指定限制的中心零阶至少四，任意分母。
+
 - **R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place**（已证明）：[完整证明](results/R2119-transporting-the-actual-detected-logarithm-to-every-ordinary-place.md)。原接触处检出的同一个代数系数对数分量在每个辅助位都非零，含非实 Hecke 域、非有理 Artin 投影。每个指定系统可固定一个分量，给每处局地化非零的有限 Kummer 类。
 
 本页保留最近的完整结论索引。此前完整页面及更早归档链保存在[results-archive-2026-12-10-before-three_fixed_cardano_pairs.md](results-archive-2026-12-10-before-three_fixed_cardano_pairs.md)；旧结论不重计，按需要读取对应证明。
