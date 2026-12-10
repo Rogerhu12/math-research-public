@@ -119,7 +119,8 @@ def audit(A):
 
 def main():
     ctx.prec=192;path=Path('previous');out=Path('world');out.mkdir(exist_ok=True);A=Actual(path);derivative_checks=audit(A)
-    raw=A.A.raw;old_sites=A.A.source
+    raw=A.A.raw;old_sites=np.asarray(A.A.source,dtype=float)
+    if old_sites.ndim!=2 or old_sites.shape[1]!=3:raise ArithmeticError(('expected time and two material coordinates',old_sites.shape))
     q=unique_rows(np.vstack((old_sites[:,1:],raw.qh[::6],points((41,47),.661))))
     feet=unique_rows(np.vstack((old_sites[:,1:],raw.g['BG'].x[::5],points((31,37),.493))))
     nodes=np.unique(np.r_[A.A.clock,raw.ts[::8],A.nodes[::4],old_sites[:,0],0.,1.])
