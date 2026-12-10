@@ -151,3 +151,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 两真同谱帽的径向控制稠密性](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)，径向调节改变小极段的度量，稠密性本身不保证无穷行可达或射击相位误差落在可解半径。
 
 [R634 实际接收盘非零临界误差下界](results/R634-a-uniform-quantitative-alternative-at-a-stationary-receiving-disk.md)，驻点替代还须有同一类中驻点或受控无限步极限；未实测当前初差。
+
+[R634 实际两根相对张量的正向三重绕数](results/R634-three-turns-of-the-true-relative-tensor-at-both-ends.md)，转数门在原闭角体两头均已验证，还须全量相等。

@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两根正向绕三](results/R634-three-turns-of-the-true-relative-tensor-at-both-ends.md)可取全部充分近的正切口，须联立相位与模。
+
 [临界误差下界](results/R634-a-uniform-quantitative-alternative-at-a-stationary-receiving-disk.md)要求全谱与极区度量同时可调；尚无可控收敛。
 
 [同谱相位的极区径向控制](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)有稠密线性像，仍须同一全源上的可达性。

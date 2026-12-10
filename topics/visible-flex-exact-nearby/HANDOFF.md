@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：ae745d52c7cd60ad8f98312a1273e5e1855ee5be。
+最近读规：b0c0f250b2c90da7e53be7b880f74e61bdb7038a。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -46,3 +46,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两真同谱帽的径向控制稠密性](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)，任一解析小极段的径向度量调节在定谱相位上稠密至空间闭角的唯一可能一行；有限独立观测局部实达。
 
 - **已证明** [R634 实际接收盘非零临界误差下界](results/R634-a-uniform-quantitative-alternative-at-a-stationary-receiving-disk.md)，在可变全谱及解析极区径向调节下，任何未配准的驻点框架两项均方根误差>.01837；0<D≤.009有定量下降方向。
+
+- **已证明** [R634 实际两根相对张量的正向三重绕数](results/R634-three-turns-of-the-true-relative-tensor-at-both-ends.md)，全圈无零，两个极坐标绕数均为+3，定模相位下扇区微分均非零；北同谱张量wC>.465。
