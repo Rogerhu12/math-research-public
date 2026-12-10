@@ -27,3 +27,9 @@
 同一两端乘中心相位后，G′(1)/(pq)精确分成两原行的居中余数和。辅助乘法角色特征值为(χ(2)⁻¹−1)B₁,χ；−1∈〈2〉时整奇格恰有一条负指数−1且正Smith总长v_p(h_p⁻)。真正的p分母只读原一导。密窗对每一根按不同乘法剩余给阶乘界，log|G′|≤logN+O(logY+r log(2+Y/r))；仍保临界首项。[完整证明](results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md)。
 
 实际同步：2026-12-10 07:54:41 UTC，Actions run 48499713590 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6b5edd64ff4c293d9f0f571cc39c501f6acc4008**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1579补证：An odd critical CM comparison on induced lattices and its precise Eisenstein congruence length
+
+在真θ的整群环CM lattice中，临界斜率一与普通weight-zero原像逐项相联；[u]↦u整特化给θ(1−V_p)e_K，全深保p倍项。归一诱导迹环为Z_p[[U²/(1+U)]]，可约理想(U²)，每个有限阶特化的准确长度二、定向长度一。标记coset去实际扭后恒为原BarT，切向为零；未假设这是原Kato类的Hecke投影或原cup上界。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
+
+实际同步：2026-12-10 07:54:44 UTC，Actions run 48499713590 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9b6f99ed21a5509ed338d61fc8a244c231201f08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
