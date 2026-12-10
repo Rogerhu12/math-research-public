@@ -242,3 +242,10 @@
 - [Five registered space-time world corrections and the remaining full tensor and chord gaps](results/R940-five-registered-space-time-world-corrections-lower-the-sampled-focal-peak-of-the-macro-waist-cap-while-the-full-tensor-and-chords-remain-separated.md).
 
 - [Whole-disk harmonic extension of the actual changed waist with a regular moving pole and an exact residual trace](results/R940-the-actual-new-waist-displacement-has-a-regular-harmonic-extension-and-an-exact-residual-trace-on-the-entire-fifth-sphere-cap.md).
+
+- R940 已证明：[One six-dimensional hull, including the degenerate projected directions](results/R940-the-six-simultaneous-angular-and-translational-coordinates-of-an-infinitesimal-bending-share-one-boundary-convex-combination.md)。
+- R940 已证明：[Recover the horizontal translation at the actual extremizing latitude](results/R940-one-and-the-same-boundary-mixture-must-pay-both-sides-of-each-mirror-extremum-including-a-mandatory-turning-cost.md)。
+- R940 已证明：[A winding test rather than just the convex hull of a mouth](results/R940-the-vertical-rotation-and-translation-loop-on-a-true-mouth-can-have-no-negative-winding-and-must-cover-the-pole-twice.md)。
+- R940 已证明：[Recover all fifteen signed areas from one positive interior weight](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)。
+- R940 已证明：[The prescribed macro waist starts in debt: an exact running test through the saddle](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)。
+- R940 已证明：[The rolling ball consumes the apparent surplus of the terminal polar area](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)。
