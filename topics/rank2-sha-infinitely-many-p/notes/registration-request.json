@@ -2,41 +2,69 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1595,
-      "source": "notes/2026-12-10-the-order-of-the-finite-companion-group-at-the-first-nontorsion-point-of-the-original-signed-ideal.md",
-      "result": "results/R1595-the-conjugate-residual-companions-of-the-original-curve.md",
-      "title": "Exact order of the finite companion at the first nontorsion argument",
-      "summary": "惯性研究素数的权二伴随群整长度等于原有符号理想在ρ处的赋值2+2v_pΔ(y*)，参考群零固定局部格。"
+      "number": 1597,
+      "source": "notes/2026-12-10-all-elementary-divisors-of-the-higher-weight-groups-from-one-global-matrix-at-either-reduction-type.md",
+      "result": "results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md",
+      "title": "All elementary divisors from one global matrix",
+      "summary": "任一约化类型下全局二阶矩阵的奇数位给出高权群所有初等因子；增长对的数目是原通常余秩的一半。"
+    },
+    {
+      "number": 1597,
+      "source": "notes/2026-12-10-the-absolute-order-and-total-smith-slope-of-the-simultaneous-high-weight-groups-at-inert-primes.md",
+      "result": "results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md",
+      "title": "Absolute inert orders and the Smith slopes",
+      "summary": "惯性处全群长为原有符号商在对应权点赋值的两倍，全部增长对斜率和等于该商在原点的阶。"
+    },
+    {
+      "number": 1598,
+      "source": "notes/2026-12-10-all-the-higher-weight-and-original-selmer-types-from-the-same-bare-division-fields.md",
+      "result": "results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md",
+      "title": "Every weight at every exponent from the original class groups",
+      "summary": "同一除点域的原类群无需增加导子，按角色换标即可在任意层同时恢复各高权群和原曲线群。"
     },
     {
       "number": 1596,
-      "source": "notes/2026-12-10-a-power-saving-for-every-cyclic-interval-and-higher-primitive-of-the-original-ordinary-ray.md",
+      "source": "notes/2026-12-10-the-pure-tame-spectrum-of-the-ordinary-ray-in-every-small-angular-coset.md",
       "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
-      "title": "Initial interval cancellation for all ordinary ray primitives",
-      "summary": "真实原始特征值的复估计给每个循环区间及各阶零均值原函数幂次节省，一阶指数5/12。"
+      "title": "Complex tame values in every small angular coset",
+      "summary": "有界对数阶子群每个相容陪集均有至少常数倍√p/g个复非零原值。"
     },
     {
       "number": 1596,
-      "source": "notes/2026-12-10-the-two-dimensional-ordinary-ray-bound-from-the-two-conjugate-translation-lattices.md",
+      "source": "notes/2026-12-10-a-uniform-power-lower-bound-for-the-finite-field-mellin-support-of-the-true-first-ordinary-ray.md",
       "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
-      "title": "Two conjugate translation lattices and the improved ray bound",
-      "summary": "保留磁平移及相反格后，固定p的原一阶循环原函数全共轭界改进为N^(1/6)log N；h=2的本原归一值有绝对O(√p)界。"
+      "title": "Finite-field support on the first ordinary ray",
+      "summary": "真实首层的剩余域矩阵在小谱假设下给出曲面交点矛盾。"
+    },
+    {
+      "number": 1596,
+      "source": "notes/2026-12-10-many-nonzero-ordinary-tame-logarithmic-derivatives-in-the-actual-residue-field.md",
+      "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
+      "title": "The residue-field logarithmic derivative at each tame angle",
+      "summary": "逐剩余类计算原一阶对数矩，得大量原测度的单位一导。"
+    },
+    {
+      "number": 1596,
+      "source": "notes/2026-12-10-a-square-root-lower-bound-up-to-logarithms-for-the-true-ordinary-first-derivative-spectrum.md",
+      "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
+      "title": "A near square root bound for the derivative spectrum",
+      "summary": "真一导单位驯角至少为常数倍√p/log^(7/2+ε)p；仍未指定平凡角。"
     }
   ],
   "entries": [
     {
-      "number": 1597,
-      "source": "notes/2026-12-10-one-fixed-level-higher-weight-form-realizing-whole-usual-selmer-groups-at-arbitrary-simultaneous-depths.md",
-      "result": "results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md",
-      "title": "One fixed-level form at arbitrary simultaneous depths",
-      "summary": "原固定导子无新分歧的单个高权形式可同时实现任意指定有限素数集、各指定深度的全部通常Selmer；模p自灭线通过两维双曲格唯一提升。"
+      "number": 1599,
+      "source": "notes/2026-12-10-the-fourth-cyclotomic-derivative-with-the-original-elliptic-curve-in-every-nontrivial-angular-component.md",
+      "result": "results/R1599-the-fourth-derivative-at-every-nontrivial-angle.md",
+      "title": "The fourth derivative at every nontrivial angle",
+      "summary": "含原曲线的真正张量在每一非平角复阶四，四因子p进阶为原曲线阶加二。"
     },
     {
-      "number": 1598,
-      "source": "notes/2026-12-10-the-complete-usual-sha-at-every-exponent-in-the-odd-smith-positions-of-the-bare-division-class-groups.md",
-      "result": "results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md",
-      "title": "The whole usual Sha from the odd positions of bare class groups",
-      "summary": "p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。"
+      "number": 1600,
+      "source": "notes/2026-12-10-the-orders-at-all-conjugate-inert-companion-places-and-a-bound-for-their-sum.md",
+      "result": "results/R1600-the-integral-orders-at-all-inert-companion-places.md",
+      "title": "The integral orders at all inert companion places",
+      "summary": "充分大p≡−1模360时所有伴随系数位的群长和至多为(1/4+o(1))φ(p+1)，指定位置仍可能超出二。"
     }
   ]
 }
