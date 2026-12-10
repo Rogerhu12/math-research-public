@@ -1,41 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 629,
+  "batch": 631,
   "jobs": [
     {
-      "name": "H080-free265-resume-step-0003-and-1937-paired-tiles",
-      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
+      "name": "read-H020-original-spline-values-after-607",
+      "script": "read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free265_resume_step_0003_and_1937_paired_tiles_4f20805d.json",
+        "{task}/parameters/read_H020_original_spline_values_after_607_4f20805d.json",
         "--plan-sha256",
-        "c96ee1262795cd69a1355a4f528a06235f2436265e42b4f06648b397ccb408f6",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "12d7d1b73da466e145a47bff80864bd06e09936ec91e9c8fc72282b7367a7196",
         "--out",
         "{out}",
-        "--minutes",
-        "270"
+        "--grid-dir",
+        "{grid}"
       ]
     },
     {
-      "name": "H080-free275-resume-step-0003-and-538-paired-tiles",
-      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
+      "name": "inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments",
+      "script": "compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free275_resume_step_0003_and_538_paired_tiles_4f20805d.json",
+        "{task}/parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.json",
         "--plan-sha256",
-        "1848dac594ee8b43531ea09418dabe97bead3cbc1f4019851e8b4f4c3952f14b",
-        "--cache",
-        "{cache}",
+        "010f04bf134efafa972794d9913dbf25b90e8cac52a2ccd97e52bb6bf3c25a32",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]

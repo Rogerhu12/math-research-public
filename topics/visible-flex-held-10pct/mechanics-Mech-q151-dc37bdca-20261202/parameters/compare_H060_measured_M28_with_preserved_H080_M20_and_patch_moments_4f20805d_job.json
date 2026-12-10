@@ -1,0 +1,14 @@
+{
+  "name": "inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments",
+  "script": "compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.json",
+    "--plan-sha256",
+    "010f04bf134efafa972794d9913dbf25b90e8cac52a2ccd97e52bb6bf3c25a32",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

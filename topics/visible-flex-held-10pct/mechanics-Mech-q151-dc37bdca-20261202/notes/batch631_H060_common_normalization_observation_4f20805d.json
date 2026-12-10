@@ -1,0 +1,158 @@
+{
+  "schema": "q151-comparison-of-supplied-natural-matrices-and-zonal-moment-bounds-v1",
+  "H020": {
+    "input_plan": [
+      [
+        "parameters/read_H020_original_spline_values_after_607_4f20805d.json",
+        2366,
+        "12d7d1b73da466e145a47bff80864bd06e09936ec91e9c8fc72282b7367a7196"
+      ],
+      [
+        "parameters/read_H020_original_spline_values_after_607_4f20805d_job.json",
+        405,
+        "5bd9dd2c665dbecd1452a15da35af89e5c22c836121308eafc2a09c716ec6ebd"
+      ]
+    ],
+    "source": {
+      "ref": "951dc22c727ebe1df1e5093ca90c6ef04f671e65",
+      "path": "results/runs/48473397361/extension-1-H020-free295-13steps-952tiles-original-spline-value-reuse/run.json",
+      "bytes": 101795,
+      "git_blob": "cdfe9649c2b7ee1e404ecd9697197223ca0e7055",
+      "original_manifest": null,
+      "reason": "The published manifest exceeds the small whole-text transport limit. The signed a9b5da56 and 78324ab1 readers explicitly support this case. Use the full physical archive identity, original wrapper evidence, job and original material reader.",
+      "stop": {
+        "file": [
+          "results/runs/48473397361/extension-1-H020-free295-13steps-952tiles-original-spline-value-reuse/output/H020_full_shifted_direction_epoch_stop.json",
+          11455,
+          "46446fe89a7e010bf80205917ca2bd3e1842a20b57a3dfcbee5ba0e7875c9c00"
+        ],
+        "git_blob": "456a00bd751c79be540a8737183fa524f7a9b0a8",
+        "ref": "951dc22c727ebe1df1e5093ca90c6ef04f671e65"
+      },
+      "restored": {
+        "file": [
+          "results/runs/48473397361/extension-1-H020-free295-13steps-952tiles-original-spline-value-reuse/output/H020_full_shifted_direction_epoch_restored.json",
+          24386,
+          "eeae32bbd1e1386cab2bafc1378903ac31461a8db884bdde0d7cf74d124ba55b"
+        ],
+        "git_blob": "5dafb889c54229f013370490ca06161dee7c3a54",
+        "ref": "951dc22c727ebe1df1e5093ca90c6ef04f671e65"
+      },
+      "conditional_readers": [
+        {
+          "file": [
+            "scripts/read_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+            11094,
+            "a9b5da561f2cf395dacaa2cf5856de401ca8c6fef35d93440bb863f6597dd9cf"
+          ],
+          "git_blob": "80d8409fefb1bd671f8ace4cb538a69dc93f3ae7",
+          "ref": "de90998d5c5f67f8eaebc627ba095501d972a193"
+        },
+        {
+          "file": [
+            "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+            11463,
+            "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+          ],
+          "git_blob": "a6ba0798a9c029c0e0ec7ed9c5252e43729acb10",
+          "ref": "de90998d5c5f67f8eaebc627ba095501d972a193"
+        }
+      ]
+    },
+    "archive": {
+      "run_id": 48473397361,
+      "job_id": 148903013558,
+      "source_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1",
+      "archive_id": 16386897924,
+      "archive_name": "q151-extension-48473397361-1-H020-free295-13steps-952tiles-original-spline-value-reuse",
+      "archive_bytes": 4359411,
+      "archive_sha256": "7c0b411985d84431311943f18a2a9b143e43c0bf9c6460d5b9588b1507fc1593"
+    },
+    "solver_step": "failure",
+    "physical_plan": [
+      "parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d.json",
+      "54f5fd73b306f07fed569005cd5154b957280d0b5e325dcaca9837ca0754cf12"
+    ],
+    "job": [
+      "parameters/contact_H020_continue_13_steps_and_952_tiles_with_original_spline_values_4f20805d_job.json",
+      "4c089fe2825e99afd75fee64fa84b218d982b3e5f350125c635f373dfa5734f2"
+    ]
+  },
+  "source": [
+    {
+      "file": [
+        "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+        25176,
+        "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43"
+      ],
+      "git_blob": "d739015d4be17c27231ab010fb416b3f33dc2bc7",
+      "ref": "fe0ded42dc97688d3ab256062e1cc75f9ff88928"
+    },
+    {
+      "file": [
+        "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+        35157,
+        "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+      ],
+      "git_blob": "4cab37ead2926ccf2d3dfa681405140ebffc90ec",
+      "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+    },
+    {
+      "file": [
+        "results/runs/48267852095/extension-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes/output/H080_free_M20_copied_A_H0_inputs.json",
+        17589,
+        "4c2ade488fa9e90b02327eed2c5c431b537ac84d45c03899349bd17dfb9dc168"
+      ],
+      "git_blob": "28d52e501c3ff79aa756fe2b8f57b09cab4b9454",
+      "ref": "1c29cf59878a6d4833d7394d23a1a5803974afc6"
+    }
+  ],
+  "measured_jet_file": [
+    "results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json",
+    7456,
+    "ee3f26878b9de6cbbc383847d74343018c3d5499f6b39d5609e6220f1b0c0379"
+  ],
+  "measured_jet_commit": "7b63eef781b0b870a25da004dba49c1916672256",
+  "H080": {
+    "run_id": 48267852095,
+    "source_commit": "f01b2ee3cdd7cb4ab99fbafe50ba1396552a0a80",
+    "archive_id": 16265353627,
+    "archive_name": "q151-extension-48267852095-1-read-H080-free-M20-A-H0-from-preserved-sync-bytes",
+    "archive_bytes": 67748920,
+    "archive_sha256": "a348b0b6b918c2d3de667af883b8974b2568053212cdcfdef3f8528123c9293a"
+  },
+  "H060": {
+    "archive_bytes": 261627793,
+    "archive_id": 16307489998,
+    "archive_name": "q151-extension-48350524652-1-H060-M28-original-natural-tangent-first-ordered-20-minute-stage",
+    "archive_sha256": "256af206cf1e2311ad237ae0741e24d4c0e1cea248d137b8b7475e73c83deb63",
+    "job_id": 148469610462,
+    "run_id": 48350524652,
+    "source_commit": "44edd46e38812ee552de3153f0cd11f59c7cca0a"
+  },
+  "method": [
+    "notes/H060_two_thickness_matrix_inputs_and_polar_moment_method_4f20805d.md",
+    2476,
+    "54878cd265c54255797be6d0ee989d817b22475ebe4ccaf65ab5acd25443824b"
+  ],
+  "request": [
+    [
+      "scripts/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+      14876,
+      "f2803b88a1711348be2f4b8862ea2533becf708f058afe283f740fbbace59b23"
+    ],
+    [
+      "parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.json",
+      1155,
+      "010f04bf134efafa972794d9913dbf25b90e8cac52a2ccd97e52bb6bf3c25a32"
+    ],
+    [
+      "parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d_job.json",
+      461,
+      "10193d37ad49d43e8e2791b40a47d64df77ab465fd7fa37054c8b422dd44146c"
+    ]
+  ],
+  "new_equilibria": 0,
+  "original_force_estimate": null,
+  "pull": null
+}

@@ -357,3 +357,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 630 — H060 的实际谐波与姿态行误差
 
 [原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。在工程目录执行 node scripts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.mjs；对照 results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json（末位允许不同）。原624的角度上限和六行系数、原球谐归一化及嵌套映射见输入表。628物理端不改；将独立读回改为原文提取固定来源的累加和原子写函数，避免纯读导入只在物理构造期加载的模型。按原完整3个数值函数、原5处配对变换和累加顺序重放，仍需实档逐数组核验。
+
+## Batch 631 — 原上极六行与自然矩阵共同子块
+
+[原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)。先核两整档和24+33个实际矩阵块，单独比较2952、2967两子块，在前六行核内另测2961维能量比及回代误差。极片16圈，用m0读数计算k=0…6各阶矩和数值敏感性，零次作后备。归档实收前不填任何估计值。H2按原607读回模板只填实际archive、expected_execution、solver_step，101795 B的原run.json仅取Git元数据，原两层读取器均支持original_manifest=null，核外层job和内层实际数值生产者。不由缓存命中次数推断提速。

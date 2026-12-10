@@ -1,0 +1,24 @@
+{
+  "schema": "q151-H060-common-nested-matrix-observation-v1",
+  "entry": [
+    "scripts/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+    "f2803b88a1711348be2f4b8862ea2533becf708f058afe283f740fbbace59b23"
+  ],
+  "inputs": [
+    "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+    "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43"
+  ],
+  "observations": [
+    "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+    "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+  ],
+  "envelopes": [
+    "results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json",
+    "ee3f26878b9de6cbbc383847d74343018c3d5499f6b39d5609e6220f1b0c0379"
+  ],
+  "reader": [
+    "scripts/contact_H080_neighbour_registered_coordinate_inputs_4f20805d.py",
+    "275514a65ad04711b3a9e025c6cc21c9124acab07fe74a9571d9b1330c1d4db2"
+  ],
+  "case": "inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments"
+}
