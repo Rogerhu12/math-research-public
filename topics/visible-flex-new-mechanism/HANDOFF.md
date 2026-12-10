@@ -27,7 +27,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [双格物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)48491184885/art16381295027返51d4a966，焦.984181802、变均值独谱.291748689；36021578/48504706316恒等材图重建能与形导，固定f349联合。
 
-[三图线](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)2e7+82e97→defda八步→eb9ebecc/48483485279/art16384916609四真步返b6f3da0f；拒五暴露焦.99712855（非.990892）、谱.20388753。只接此件15855/7287足，5985b3bd已绑此物与f349双格物/材联合；工作239×1342+353×2038逐候选，末461×2598继承新足，不借51d4。
+[三图线](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)2e7+82e97→defda八步→eb9ebecc/48483485279/art16384916609四真步返b6f3da0f；拒五暴露焦.99712855（非.990892）、谱.20388753。只接此件15855/7287足，48508253779缺inherited_map_member，零科学步；补实际82e97身份与12成员SHA，5985b3bd绑此物与f349双格物/材联合；工作239×1342+353×2038逐候选，末461×2598继承新足，不借51d4。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

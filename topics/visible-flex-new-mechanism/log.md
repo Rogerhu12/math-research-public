@@ -230,3 +230,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:51 UTC / Astra-new-mechanism-4fe8b2c7-20261202：向内核查
 fa4f8577保留原双符号向内球径反例的所有真实足及法向；即使开边切球通过，H=5.89仍不可合格闭补。保精确变向口，改接U初球/新回程。
+
+### 2026-12-10 08:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：材图输入补齐
+48508253779取12件成功，读取原三层图配置缺名，未作任何新步。补原82e97实名与SHA，12件全单独钉定，只从b6f3d实际父启动。
