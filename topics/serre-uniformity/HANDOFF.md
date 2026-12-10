@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：73c5e91a1bc7be3eeef7a03ce676e74c45e3bde5。
+最近读过 README 的提交：c19cee3f6718e2ceadc566dbf8fcfd17a3ef663d。
 
 ## 近期已证明
+
+- **R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family**（已证明）：[完整证明](results/R2119-square-root-simultaneous-angular-support-on-a-whole-principal-family.md)。任一真极在全体同型 3p 或 9p 系统上给同一批 p 端角色，a(a+1)/2≥p+1，且两两乘积覆盖所有延拓。3p 立方异域的两个三端都能取，K=Q(√−3) 时可固定同一低三方向。
 
 - **R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case**（已证明）：[完整证明](results/R2119-recombining-the-true-dihedral-inductions-in-the-eisenstein-noncube-case.md)。K=Q(√−3) 的任意原曲线、任意分母，每个 3p 双奇中心非 CM 系统均迫实际不可约四维 Artin 扭的正号中心零。原射影域上直接指定三分划扭和标量，中心阶至少二。
 
@@ -25,8 +27,6 @@
 - **R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole**（已证明）：[完整证明](results/R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole.md)。全部二次范数权 ψ_m 同出一个显式根 Y，真极阶降至 D=(p²−1)/12；中心化后第一项是实 Kloosterman 和，原有理数给出模 b 的整多项式检验。3|D 时覆盖 q≡4,7 mod9 的禁极类。
 
 - **R2119-every-large-order-principal-type-on-the-original-marking**（已证明）：[完整证明](results/R2119-every-large-order-principal-type-on-the-original-marking.md)。每个充分大阶的 F_p^× 角色 α，在 p² 惯性对 α,α⁻¹ 中均有实际正秩系统；非立方 J 的三邻、满模四的四邻各迫该型至少一个正号双中心乘积零。含整 J，低层在 p 处分歧亦可。
-
-- **R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies**（已证明）：[完整证明](results/R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies.md)。非立方 J 的三邻、满模四的四邻分别迫 ≫p/log p 个非 CM 活跃 p² 系统，整 J 同样适用。三维表示在 p 未歧时各得正号双中心乘积零；四固定 CM 比较的四邻无须另假设。
 
 ## 当前缺口和工作文件
 
