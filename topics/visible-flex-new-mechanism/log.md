@@ -633,3 +633,7 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [短窗误差](notes/2026-12-10-the-first-analytic-two-jet-run-keeps-an-undersized-sector-and-fails-the-literal-mark-sweep.md) 首轮座少半象限，整扫迹实误差>.0002，不作真座；两盖末独谱.06612/.06483。
 
 - A 在 .github/workflows/ 增加 physical-time-modes-with-a-common-nonradial-coordinate-metric.yml，用于在共移动角图求两真实盖的时变位置与固定非径靶，测全时离散球足。
+
+- A [真时模靶](results/R940-moving-the-two-complete-lids-in-a-rotating-chart-forces-a-finite-nonradial-material-spectrum-and-a-time-enclosure.md) 真形一时频使共同g必仅0、2、4角频，五相精确等价并可价全时谱峰。
+- A [整时管价](results/R940-a-full-time-estimate-for-every-direction-of-the-shape-operator-and-both-chord-orders-on-the-moving-two-lid-sphere.md) 一时模真位置的曲率与球足平方比在移动坐标逐点有整时上界，空间另需包络。
+- A [双置偏凹](results/R940-two-placements-on-the-open-circular-sector-separate-the-images-even-when-the-entire-carrier-changes-with-time.md) 外物也随时变时两种偏心插入至少一种末像不全等，仍须同g和严格管余量。
