@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：be7e7cbddd8798857726e3e70e9b44dbb9022d69。
+最近读过 README 的提交：1109116e6b5af0405cec6d27b66f5edab9c02ff7。
 
 ## 近期已证明
+
+- **R2119-a-quartic-relative-norm-and-a-compulsory-nonresidue-in-the-original-denominator**（已证明）：[完整证明](results/R2119-a-quartic-relative-norm-and-a-compulsory-nonresidue-in-the-original-denominator.md)。p≡5 mod8 时原标记的四次半乘积给负相对范数。若实际四次域容许指定的未歧循环扩张，则真分母必有 (D/b)=−1，两个极号均适用。
 
 - **R2119-maximal-simultaneous-auxiliary-adic-images-over-a-fixed-full-six-field**（已证明）：[完整证明](results/R2119-maximal-simultaneous-auxiliary-adic-images-over-a-fixed-full-six-field.md)。固定 B 且 E[6] 全在 B，除有限 j 外，每个预先指定的有限 S 的全部联合 ℓ 进像恰为模六及行列式准许的最大群。四固定 CM 比较若 p 充分大，原 E 的二进像必满；排除模四非满及全部更高首逃。 真极阶 gcd 除以 6 后最小素因子趋于无穷。
 
@@ -26,10 +28,8 @@
 
 - **R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities**（已证明）：[完整证明](results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md)。每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
 
-- **R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
-
 ## 当前缺口和工作文件
 
-继续在原标记的指定 Hecke 商上寻找非挠投影，并确定其实际 Galois 分量和消失所需的非零输入。
+在同一原曲线的固定可解辅助层上，利用四个有理 CM 中心和良约化微分逐个激活所有指定的 p² 本征系，并判断实际 Artin 分量的符号。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。

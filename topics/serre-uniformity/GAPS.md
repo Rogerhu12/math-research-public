@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-a-quartic-relative-norm-and-a-compulsory-nonresidue-in-the-original-denominator**（已证明）：[完整证明](results/R2119-a-quartic-relative-norm-and-a-compulsory-nonresidue-in-the-original-denominator.md)。p≡5 mod8 时原标记的四次半乘积给负相对范数。若实际四次域容许指定的未歧循环扩张，则真分母必有 (D/b)=−1，两个极号均适用。
+
 **R2119-maximal-simultaneous-auxiliary-adic-images-over-a-fixed-full-six-field**（已证明）：[完整证明](results/R2119-maximal-simultaneous-auxiliary-adic-images-over-a-fixed-full-six-field.md)。固定 B 且 E[6] 全在 B，除有限 j 外，每个预先指定的有限 S 的全部联合 ℓ 进像恰为模六及行列式准许的最大群。四固定 CM 比较若 p 充分大，原 E 的二进像必满；排除模四非满及全部更高首逃。 真极阶 gcd 除以 6 后最小素因子趋于无穷。
 
 **R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact**（已证明）：[完整证明](results/R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact.md)。K=k₂=M 的每个原整 J：任一 q∤6p 真三次接触若 v_q b≡−v_q J 则两侧均正秩。任一秩零的实际 c 本身必在 27 个 2^i3^jp^k 立方类内。以二阶微分、Frobenius 饱和子束和 5 处 Cartier 清掉小特征例外。
