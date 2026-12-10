@@ -1,19 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 732,
+  "batch": 734,
   "jobs": [
     {
-      "name": "H080-soft-free-measured-3023-columns-at-265-and-275-after-5-3-accepted-steps",
-      "script": "H080_free_neighbours_original_3023_projection_on_saved_5_3_4f20805d.py",
+      "name": "read-H040-return105-after-74-accepted-steps-and-the-positive-blocks",
+      "script": "read_H040_return105_material_field_and_checked_TOTAL_block_proposals_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_free_neighbours_original_3023_projection_on_saved_5_3_4f20805d.json",
+        "{task}/parameters/read_H040_return105_after_the_74_step_field_and_TOTAL_direction_4f20805d.json",
         "--plan-sha256",
-        "8ee6d19d630dd601fc2a014f9bfecd4872ad3f90f9106085d1937b4b25b5df2a",
-        "--grid-dir",
-        "{grid}",
+        "d3a389f819fbeefe1bc08e09c853f5d2c5150f99edebf2a2f6971c109ecbb304",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-after-the-13-step-field-and-64-angle-checks",
+      "script": "read_H040_soft_free270_original_material_field_with_checked_64_angle_geometry_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_after_the_13_step_field_and_64_angle_check_4f20805d.json",
+        "--plan-sha256",
+        "91f4520c072d14278d021bb4a13e86982c901058dfd9a8dff25104d765dd0042",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

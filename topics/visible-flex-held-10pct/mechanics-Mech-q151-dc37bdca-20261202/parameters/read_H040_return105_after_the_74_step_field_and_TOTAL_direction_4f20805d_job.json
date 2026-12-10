@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-74-accepted-steps-and-the-positive-blocks",
+  "script": "read_H040_return105_material_field_and_checked_TOTAL_block_proposals_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_74_step_field_and_TOTAL_direction_4f20805d.json",
+    "--plan-sha256",
+    "d3a389f819fbeefe1bc08e09c853f5d2c5150f99edebf2a2f6971c109ecbb304",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

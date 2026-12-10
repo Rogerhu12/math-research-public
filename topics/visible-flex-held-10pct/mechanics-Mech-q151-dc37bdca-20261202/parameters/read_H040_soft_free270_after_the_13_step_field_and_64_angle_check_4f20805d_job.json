@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-the-13-step-field-and-64-angle-checks",
+  "script": "read_H040_soft_free270_original_material_field_with_checked_64_angle_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_13_step_field_and_64_angle_check_4f20805d.json",
+    "--plan-sha256",
+    "91f4520c072d14278d021bb4a13e86982c901058dfd9a8dff25104d765dd0042",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "q151-return105-total-radius-producer-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_material_field_and_checked_TOTAL_block_proposals_4f20805d.py",
+    "36502234dc02fefc94216a4c568f621f2c616eeaef274bd03c98b63ccaa13cbb"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_new_TOTAL_blocks_on_checked_shoulder_jets_4f20805d.py",
+    "74e5af66766f2d29e11de2d98ec962b414fd0e2c44dff74ef185ba73833a0f7e"
+  ],
+  "producer_plan": [
+    "parameters/H040_return105_keep_existing_steps_then_positive_TOTAL_blocks_after_619_4f20805d.json",
+    "686fcb38f1e01ca138dd80ce654ac0840b7249e141826cec3534758f5028bceb"
+  ],
+  "producer_job": [
+    "parameters/H040_return105_keep_existing_steps_then_positive_TOTAL_blocks_after_619_4f20805d_job.json",
+    "58c2cb798d8e5188d9fb441b6857a71e72f448e3a32f26c8671438e03eca23c0"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "5e19cc5a2ddcb9ff77cf92d71d9cfa358b9732e1",
+    "path": "results/runs/48549705302/extension-1-read-H040-return105-after-619-preserved-input-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 56161,
+    "sha256": "2793af64990092a15f3ac8263e73131a9e2166062bf4a076cf396804f314a942"
+  },
+  "source_commit": "ee052a06fbf27c9f17595566e99c54f2280314a3",
+  "run_id": 48559669367,
+  "job_id": 149198383659,
+  "archive": {
+    "run_id": 48559669367,
+    "job_id": 149198383659,
+    "source_commit": "ee052a06fbf27c9f17595566e99c54f2280314a3",
+    "archive_id": 16437720816,
+    "archive_name": "q151-extension-48559669367-1-H040-return105-keep-the-74-step-field-then-positive-TOTAL-blocks",
+    "archive_bytes": 13050072,
+    "archive_sha256": "e27f2672cc2fadf32b5c806f1fd90123205982f5f7ffb8716088b668d64911dd"
+  }
+}
