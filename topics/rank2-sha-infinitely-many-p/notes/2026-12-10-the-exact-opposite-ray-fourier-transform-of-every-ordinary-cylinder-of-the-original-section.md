@@ -1,0 +1,102 @@
+# The exact opposite-ray Fourier transform of each ordinary cylinder
+
+Let $E_1:y^2=x^3+1$, $\mathcal O=\mathbf Z[(1+\delta)/2]$, $\delta^2=-3$ with $\Im\delta>0$. Choose a complex uniformization $\mathbf C/\Lambda$ with Néron differential $dz$, $\Lambda=\Omega_\infty\mathcal O$, and $A=\operatorname{area}(\Lambda)/\pi_{\mathbf R}$. Here $\pi_{\mathbf R}$ is the real constant. The holomorphic reduced sigma has quasi-period $\bar\lambda/A$. Write
+$$
+ S=\sigma^dR_S,\qquad d=90,\quad
+ S=C=s_{225}\quad\text{or}\quad S=V=a_{5625}/a_{5625}(0).
+$$
+Both are actual holomorphic sections of $\mathcal O(d[O])$, in the same reduced frame; $R_S$ is an elliptic function over the fixed field of their old marks. In particular $C(z)=35z^6+\cdots$ and $V(0)=1$. Fix a sufficiently large ordinary split prime $p=\pi\bar\pi$. Use the completion at $(\pi)$, so $\bar\pi$ is a local unit. Let $\mu_S$ be the bounded measure of the physical ordinary Amice series. With $\iota:\widehat E_1\simeq\widehat{\mathbf G}_m$ the chosen Igusa marking, write $\iota(P)$ multiplicatively. We use the true ordinary connected Euler identity
+$$
+ \mu_S|_{p\mathbf Z_p}
+   =(\eta_S/\bar\pi)\,[\pi/\bar\pi]_*\mu_S,                         \tag{1}
+$$
+where $\eta_S$ is the unit scalar of the corresponding marked norm-one operator. For the original sections its finite old character has finite image. [Ordinary connected Euler formula](2026-12-10-ordinary-euler-separation-algebraic-independence-and-full-support-of-the-physical-inert-ratio.md).
+
+For $N=p^h$, $\rho=\pi^h$, and $j\in\mathbf Z/N$, the exact answer for the individual cylinder is
+$$
+ \boxed{\quad
+       \mu_S(j+N\mathbf Z_p)
+       =\frac{\eta_S^h}{\bar\rho}\,
+                       S_{\bar\pi}(Q'_{h,j}),\qquad Q'_{h,j}\in E_1[\bar\rho].
+       \quad}                                                        \tag{2}
+$$
+On the right $S_{\bar\pi}$ uses the ordinary sigma frame at the conjugate prime, then the algebraic value is transported to the given completion. Put $S_{\bar\pi}(O)=S(0)$. For units $j$ the points $Q'_{h,j}$ run bijectively through the points of exact order $p^h$ in this opposite ray. We give the sign and its compatibility in $h$ below. The geometric point set and $S$ retain the original CM marking.
+
+## Algebraic connected values with their precise phase
+
+At either split completion the $p$-adic sigma in the Néron parameter has first coefficient one and is integral. The hexagonal order-three symmetry makes the possible scalar quadratic correction to reduced sigma zero. For a nonzero point $Q$ of order $N$ in the connected line at $(\pi)$, its value $\sigma_\pi(Q)$ belongs to $K(Q)$ for $K=\mathbf Q(\delta)$. We prove descent without choosing any unspecified algebraic root. For the positive integers $m_1=1+N$, $m_2=1+2N$ the rational division functions $\psi_m=\sigma(mz)/\sigma(z)^{m^2}$ satisfy
+$$
+             \sigma_\pi(Q)^{m_i^2-1}=\psi_{m_i}(Q)^{-1}.
+$$
+This identity also holds for the even multiplier: if $m$ is even both sigma sign multipliers in the ratio are trivial. The gcd of the two exponents is $N$, since $\gcd(N+2,4(N+1))=1$ for odd $N$. Choose an integer $o\ge h$ such that $b=\bar\pi^o\equiv1\bmod\rho$. The CM division function $\psi_b=\sigma(bz)/\sigma(z)^{p^o}$ has divisor $[b]^*[O]-p^o[O]$ and leading term $b$ in pole order $p^o-1$. It is defined over $K$: its two exponential multipliers cancel and its sign multipliers agree since $b$ acts invertibly on $\Lambda/2\Lambda$. Then $\sigma_\pi(Q)^{p^o-1}=\psi_b(Q)^{-1}$, where this exponent is prime to $N$. Bézout gives a rational expression in the three division values of the displayed exponents for $\sigma_\pi(Q)$ itself. These division values are finite and nonzero as all three multipliers fix the nonzero point. The same expression works on the whole connected ray with $NQ=0$, excluding $O$. This proves full Galois equivariance over $K$. Interchanging $\pi$ and $\bar\pi$ proves the opposite-ray statement as well.
+
+Let $v$ be any complex lift of $Q$. Put $\Theta(v)=e^{-|v|^2/(2A)}\sigma(v)$, $S^*(v)=e^{-d|v|^2/(2A)}S(v)$. The quotient $d_Q=\sigma_\pi(Q)/\Theta(v)$ is here taken after the fixed complex embedding of its algebraic numerator. For the integer multipliers above, $(m_i-1)v$ is a lattice point and is a real multiple of $v$. The quasi-period computation gives $d_Q^{m_i^2-1}=\epsilon((m_i-1)v)$, where $\epsilon$ is the sigma sign on $\Lambda$. Consequently $d_Q^{2N}=1$. For $b=\bar\pi^o$ as above the computation gives
+$$
+ (d_Q^d)^{p^o-1}
+     =\exp\!\left[-\frac{d(\bar b-b)|v|^2}{2A}\right],
+ \qquad d_Q^d\in\mu_N,                                              \tag{3}
+$$
+as $d$ is even. Thus $S_\pi(Q)=d_Q^d S^*(v)$ is exact, including phase. For the lift $v=t\Omega_\infty/\rho$ with $t$ a rational integer, write $\xi=e^{2\pi_{\mathbf R}i/N}$. Since $A=\sqrt3|\Omega_\infty|^2/(2\pi_{\mathbf R})$ and $p^o-1\equiv-1\bmod N$, equation (3) becomes
+$$
+ S_\pi(t\Omega_\infty/\rho)=\xi^{c_ht^2}S^*(t\Omega_\infty/\rho),
+ \qquad
+ c_h=\frac d2\frac{\bar b-b}{\delta}\pmod N,\qquad
+ c_h\equiv-\frac{d}{2\delta}\pmod\rho.                              \tag{4}
+$$
+The map $\mathbf Z/N\to\mathcal O/\rho$ is an isomorphism, so the last congruence specifies a compatible unit for $p\nmid2d$. At an opposite-ray point whose lift has the form $v'=\rho\lambda/\bar\rho$, $\lambda\in\Lambda$, one has $|v'|^2/|\Omega_\infty|^2\in\mathbf Z$. Applying (3) with the primes exchanged makes its right hand side one. The two exponents $N,p^o-1$ are coprime. For this particular lift,
+$$
+                        S_{\bar\pi}(v')=S^*(v').                     \tag{5}
+$$
+
+## Fourier inversion by a true period translation
+
+Iterating (1) restricts the original measure to $N\mathbf Z_p$ with scalar $\eta_S^h/\bar\rho$ and pushforward by $\rho/\bar\rho$. Its Amice transform is equivalently the average over the connected $N$-torsion shifts. Transfer this identity of Taylor series to the complex variable $z$ in the Néron differential. For a shift $Q\ne O$ with complex lift $v$ the true translated germ is
+$$
+ S_\pi(Q+z)=d_Q^d
+  \exp\!\left[-\frac{d(\bar v z+|v|^2/2)}{A}\right]S(z+v).          \tag{6}
+$$
+To verify the entire Taylor series, its sigma constant was proved in (3). The first logarithmic derivative of its sigma factor in the algebraic direction is
+$$
+ \zeta_\pi(Q)=\frac{D_z\log\psi_b(Q)}{b-p^o}
+             =\zeta(v)-\bar v/A .
+$$
+Indeed $bv=v+(b-1)v$ with $(b-1)v\in\Lambda$, and the quasi-period of $\zeta$ is the conjugate lattice increment divided by $A$. All higher derivatives agree by $\zeta'=-x$ and the ordinary elliptic addition law. Multiplying by $R_S(Q+z)$ proves (6), including at a zero of the section by meromorphic continuation of the rational factor. At zero shift we use $S(z)$ directly. This construction uses only Taylor coefficients algebraic in the Néron parameter around the marked point; the Igusa period cancels on passing from the Amice germ to $z$ on both sides.
+
+Take for $v$ the $N$ lifts $t\Omega_\infty/\rho$, $0\le t<N$, and $\gamma_v=d_Q^d$ for $Q\ne O$, $\gamma_0=1$. Equation (1) thus gives the entire identity
+$$
+ \frac1N\sum_v\gamma_v
+       e^{-d(\bar v z+|v|^2/2)/A} S(z+v)
+            =\frac{\eta_S^h}{\bar\rho}S((\rho/\bar\rho)z).           \tag{7}
+$$
+The scalar on the left and the denominator $\bar\rho$ on the right come from the original Euler normalization at every iteration. Evaluation at a lattice period $z=\lambda$ is legitimate on these entire functions. The common real Gaussian $e^{d|\lambda|^2/(2A)}$ cancels since $|\rho/\bar\rho|=1$. The remaining identity is
+$$
+ \frac1N\sum_{Q\in E_1[\rho]}
+       \exp\!\left(\frac{d(\bar\lambda v-\lambda\bar v)}A\right)
+          S_\pi(Q)
+       =\frac{\eta_S^h}{\bar\rho}S^*(\rho\lambda/\bar\rho).          \tag{8}
+$$
+Its left-hand character is independent of the lift $v$ of $Q$. As $\lambda=\Omega_\infty m$ ranges through $\Lambda$, the exponent character evaluated at the generator $v=\Omega_\infty/\rho$ is $\xi^{d(\bar m\bar\rho-m\rho)/\delta}$. These exponents give all residues modulo $N$, by reducing modulo $\rho$ and using $p\nmid d$. Choose $\lambda$ to give $\iota(Q)^{-j}$, the character of the original Amice inversion. The right hand side is (5), proving (2) as an equality of algebraic numbers.
+
+More intrinsically use the pairing
+$$
+ e_N(v,Y)=\exp\!\left(N(\bar vY-v\bar Y)/A\right)
+$$
+on the uniformized torsion. Let $Y_{h,j}$ be the unique point of the complementary subgroup with $e_N(Q,Y_{h,j})=\iota(Q)^{-j}$ on the connected subgroup. For a choice of $\lambda$ as in (8), $Y_{h,j}$ is the complementary projection of $-d\lambda/N$. Multiplication by $\rho^2$ kills the connected component, giving the orientation and transition laws
+$$
+ [d]Q'_{h,j}=-[\rho^2]Y_{h,j},\qquad
+ [\bar\pi]Q'_{h+1,j}=[\pi]Q'_{h,j}.                                \tag{9}
+$$
+The second identity follows from $[p]Y_{h+1,j}=Y_{h,j}$ and the fact that $\pi$ is invertible on the complementary group. It avoids identifying an arbitrary complex generator with a prescribed Igusa generator.
+
+## Complex size, integral denominators and the number of nonunits
+
+The functions $|S^*|$ are bounded on the compact complex torus, for each of the finitely many old conjugates. Formula (8) yields the square-root bound
+$$
+          \big|\mu_S(j+N\mathbf Z_p)\big|
+                          \ \le\ C_S N^{-1/2}                       \tag{10}
+$$
+at every complex embedding, with $C_S$ independent of $p,h,j$. For conjugates over $K$, the algebraic expression in division values makes the right-hand side run over the same opposite ray with its conjugate section. Complex conjugation over $\mathbf Q$ interchanges the two split places and preserves the bound. The factor $\bar\rho\,\eta_S^{-h}$ in (2) gives an algebraic integer outside a fixed set in the old coefficient field extended by the opposite ray. In fact its absolute Weil height is bounded independently of the chosen ray and all three indices.
+
+Here are finite-place details of the last assertions. On a good integral model with unit invariant differential, rigidify $\mathcal O([O])$ at the zero section using that differential. For every positive integer $m$ the unique rigidified isomorphism $[m]^*\mathcal O([O])\simeq\mathcal O(m^2[O])$ is defined integrally by the theorem of the cube. On the generic fibre its ratio of canonical sections is $\psi_m$ with leading coefficient $m$. The associated model norms therefore satisfy the exact multiplication identity at all geometric points, including at places dividing $m$. At a torsion point $P\ne O$ fixed by $m$, taking absolute values in $\sigma_{\bar\pi}(P)^{m^2-1}=\psi_m(P)^{-1}$ identifies $|\sigma_{\bar\pi}(P)|$ with the model norm of the canonical section of $\mathcal O([O])$ at $P$. Multiplying by $R_S(P)$ gives the norm of the holomorphic section, extending across any removable zero or pole. In particular it is bounded by one at all places of good integral data and is a unit where the reduced section is nonzero. At the finitely many other primes of the fixed model, $E_1$ has potential good reduction. Make a fixed local extension to acquire good reduction, compare the Néron differentials by their fixed scalar, and clear a fixed denominator of the section in its model line. The change in the rigidification is solely this fixed scalar to degree $d$, independent of the torsion order. This bounds the local norms there as well. These model norms and (10) give the height assertion. [The theorem of the cube and rigidified line bundles, Mumford, Abelian Varieties](https://bookstore.ams.org/tifr-5).
+
+At the study place $(\pi)$, $\bar\rho$ is a unit and $E_1[\bar\rho]$ is finite étale. Its $N$ geometric points have distinct reductions. The reduction of the nonzero holomorphic section has a zero divisor of degree $d$. Thus among the $N$ actual additive cylinder masses in (2), **at most $90$ are nonunits** at any fixed good study place, for every $h$. This holds separately for the target and the reference. For the target at least one exceptional cylinder is forced by $C(0)=0$. All cylinders indexed by units are also true cylinders of the unit restriction $\nu_C$. Summing their values with the weights of a multiplicative tame projector or of the native logarithm can still cancel; none of (2), (9) or (10) asserts nonvanishing of that projected tangent. [Original unit measure and tangent](2026-12-10-the-independent-period-translates-of-the-original-euler-primitive-and-its-exact-ordinary-residue-transform.md).
