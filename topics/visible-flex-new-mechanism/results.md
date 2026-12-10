@@ -8,6 +8,8 @@
 
 ## 最近入口
 
+- [积分曲面同时释放平行距离及尺度](results/R940-freeing-both-parallel-distance-and-scale-lowers-the-fixed-metric-peak-on-five-actual-product-tori-but-exposes-five-focal-violations.md)。443时的五个真实剖面将固定张量峰降至 .34768–.35117，独网焦比均超工作阈值；最小超量的第四形转入实际局部世界修复。
+
 - [解析单座口的支撑、跨型短领与十五面积高度门](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)。零总挠率真口的完整正帽可保镜径<2.920、半径张量>.29780；若整帽为正径度量，则H>2.32。
 
 - [较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
