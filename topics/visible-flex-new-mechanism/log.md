@@ -559,3 +559,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[联解两肩真盘](notes/2026-12-10-a-coupled-meridian-update-buys-real-gram-reduction-at-the-cost-of-an-interior-focal-maximum-near-the-outlet.md)。
 
 - A：[两末口实算](notes/2026-12-10-both-actual-multicell-mouths-pay-every-total-level-charge-while-both-tip-windows-still-have-negative-degree.md)：两新口六总量均过，整高极平移仍−1，短镜余−.00662/−.03237。
+
+- A：[实际拼接](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)：肩带谱6.75e−9内，帽谱.0883543且漏焦，改盘内位置。
