@@ -349,3 +349,6 @@ A single integer controls the total sampling loss on the pure line. Genuine crit
 
 ### R343 — 两原惰位判据的短整数
 Direct rational integers of polynomial height detect the absolute and fifth-digit tests without a cyclotomic norm. Fixed multipliers have exact polynomial traces on progressions.
+
+### R344 — 角点的整群长度与反圆塔的总秩
+Bound the full angular specialization using Rubin II.2.2.10(ii), subtract the non-strict residual contribution, and charge every primitive wild anticyclotomic rank orbit against its true elementary exponents. This cuts the active-degree bound to (1/8+o(1))p simultaneously.

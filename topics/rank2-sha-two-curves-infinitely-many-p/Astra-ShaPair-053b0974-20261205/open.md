@@ -58,3 +58,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R343: 两原惰位判据的短整数
 需控制随 p 变化的整组高斯乘子加权和，单个固定乘子公式不够。 [R343](results/R57-three-hundred-forty-third-supplement-rational-integers-for-the-specified-inert-place-by-division-correlations.md).
+
+### R344: 角点的整群长度与反圆塔的总秩
+The orbit budget still grows with p; need a saving for the original factor alone or a way to exhaust the other costs. [R344](results/R57-three-hundred-forty-fourth-supplement-the-faithful-angular-estimate-for-the-original-two-variable-class-group-and-all-wild-anticyclotomic-ranks.md).

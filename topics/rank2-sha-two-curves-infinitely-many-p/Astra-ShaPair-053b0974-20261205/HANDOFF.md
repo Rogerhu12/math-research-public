@@ -22,6 +22,10 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-forty-third-supplement-rational-integers-for-the-specified-inert-place-by-division-correlations.md)：真 T_{j,r}∈pZ[i]/C，乘反向 W^j 后，I_{j,a} 读 Y_j 至 p^(a+1)。p⁵ 不整除任一 I_{j,4} 则原 whole 零；均整除且 p⁶ 不整除 I₂,₅+32 I₁,₅ 则原 whole 有限。固定 r 有分剩余类次数≤j+1 公式。
 
+## R344：角点的整群长度与反圆塔的总秩
+
+[全证](results/R57-three-hundred-forty-fourth-supplement-the-faithful-angular-estimate-for-the-original-two-variable-class-group-and-all-wild-anticyclotomic-ranks.md)：由 R282 的完整 Euler 上界得真同分支角点 ℓ(C_*)+s−b≤w；每个反圆 p 幂阶原始轨道的严格秩按一次计，总和≤ℓ(C_*)。故所有 t≥1 的有效次数≤w≤(1/8+o(1))p，单辅助素数读两曲全 G₁ 的条件比例 1−O(1/p)。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
