@@ -110,3 +110,8 @@ This is a joint intersection assertion, proved there by centralization by an act
 All three weights recorded in Section 5 are nonstandard Cartan weights: their negatives modulo $131^2-1$ are neither 2 nor $2\cdot131$. Thus this stronger persistence applies to every one of those certified original fibers. It introduces no extra hypothesis on their denominator, own depth, class number, or rank.
 
 Finally the endomorphism $h+h^{-1}$, for a generator $h$ of $H$, descends to $\mathbf Q$ on $A_m$ and gives the faithful real cyclotomic field $\mathbf Q(\zeta_m)^+$ there. For $m=33,66$ this is the same field of degree ten. The two rational rank bounds each force at least one dimension over this real multiplication field. No upper bound for either of these specified Mordell--Weil groups has been supplied here.
+
+
+## 7. The two rational sign factors are isogenous
+
+For $m>2$, the $K$-endomorphism $h-h^{-1}$ on the whole $A_m$ is an isogeny, since $X-X^{-1}$ is coprime to $\Phi_m(X)$. Galois conjugation over $\mathbf Q$ negates it, so it descends to a $\mathbf Q$-isogeny from $A_m$ to its $K$-quadratic twist. Their rational ranks are therefore equal. The two sign components used above are independent subspaces of $A_m(K)\otimes\mathbf Q$, and each stated lower bound remains valid, including ten at $p=131$. Their equality means that these are not independent nonvanishing conditions on unrelated factors. The isogeny and the unconditional large-character rank bounds are developed in the [original isogeny-fiber theorem](R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p.md).

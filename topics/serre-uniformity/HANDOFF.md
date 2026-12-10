@@ -31,3 +31,13 @@
 原生实际 git pull --rebase 已于 2026-12-10T05:03:51.301469+00:00 完成；已读 origin/main=4b9ab3fb1cf1dd5ab7fe617b2f74520ad0dbb234，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=dd7f676fc1f277e553669071295339e12cb86b3e，时间 2026-12-10T05:04:03.655068+00:00，两 README 无变。
+
+## 本次完成：primitive_dihedral_characters_of_the_original_isogeny_fiber
+
+**R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p**（已证明）：[完整证明](results/R2119-primitive-dihedral-characters-of-the-original-isogeny-fiber-in-J0p.md)。对每个 full Nns 原 E[p]，在固定 J0(p) 中证明同一 E 的 p+1 个同源核所给二面体角色 D_{A,d} 在 d>(1600/7)2^{ω(d)} 时非挠；显式稀疏除子、实际 p 惰性中 cyclotomic 核元素及 gonality 给满 φ(d) 原始秩，所有 d≥7320 可用，rank J0(p)(Fpr)≥p+1−O(1)，每个反射域取半。推回实际 X_E(p) 的 Z_m 后有 rank J(Fpr)≥(p−1)((p+1)/2−O(1))。全部原分母/K/高度适用；只付指定点秩的必要条件，不计新原 p 排除。另澄清 A_m 与 K 扭由 h−h⁻¹ 在 Q 上同源，两侧秩相等。
+
+根已全文逐式核对；LF–Lemos App.B 实际惰性指数1/3、Baker–Ribet ordinary semistable 任意 torsion 与纯环约化、Abramovich Th0.1 的7/800常数均已读原文；Poonen2001更正原文首段已核，不使用错误 Hecke 独立性。角色素数因子子集和互异、主除子正次数、反射取半及左右 H 作用分别证明。未声称 mod p 本原性或 Mordell–Weil 秩上界。
+
+本次实际同步：原生 actual git pull --rebase：公2026-12-10T05:04:03.655068+00:00已读dd7f676fc1f277e553669071295339e12cb86b3e，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
