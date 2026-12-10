@@ -23,3 +23,46 @@ Choose a smooth real periodic phase agreeing with the two prescribed phase lifts
 There is a useful conditional upgrade. Suppose the *actual* linear transfer in the specified trace norm differs from this leading operator by a compact operator. Composing on its right with the bounded right inverse gives identity plus compact, so the actual range contains a closed finite-codimensional subspace and is itself closed with finite codimension. Suppose in addition that its adjoint is the backwards trace of an invertible local Cauchy propagation on distributions, the total domain influenced by the protected waist interval misses a nonempty arc of the cap rim, and on that rim annihilation of all holomorphic input traces is exactly one Hardy orthogonality condition on an invertible real-linear pairing of the two propagated components. An adjoint cokernel vector starts with support on the protected interval, hence both propagated components vanish on the missed arc. Their complex combination lies in a one-sided Hardy distribution space, up to a fixed finite Fourier shift. Such a distribution vanishing on an open arc vanishes everywhere: its holomorphic Cauchy transform on the appropriate disk analytically continues through the arc and there agrees with the identically zero exterior transform, after removing the finite shift. Inverting the pairing and propagation gives zero cokernel. The actual operator is then surjective. Compact remainder, correct parabolic trace orders, finite propagation and the precise adjoint pairing have to be verified on the proposed mixed collar; the two-arc result alone does not provide them.
 
 This is a one-ended cap control. A second cap or an exact reflection closure would impose additional conditions on the whole waist. For a proposed full solution the same fixed metric, actual circular seat, whole tube and same-phase marked and unmarked motions must all hold together.
+
+## Nonlinear Hardy boundary control on the complete round disk
+
+The requirement that the infinitesimal datum extend holomorphically *past* the boundary is unnecessary. A holomorphic function smooth on the closed disk has a smooth extension to the sphere, by extension from a smoothly bounded domain. For its real field $V$, the tensor $\mathcal L_V\sigma-(\operatorname{div}_\sigma V)\sigma$ vanishes on the closed disk, with its full boundary jet. No open exterior collar of vanishing is needed. The preceding Weyl argument thus realizes every smooth positive-frequency linear boundary trace.
+
+There is also a direct *nonlinear* prescription of that entire Hardy trace. Take the unit stereographic disk, $\lambda=2/(1+r^2)$, and $g=\lambda^2|dz|^2$ of curvature one. In the convention $Q=II(\partial_z,\partial_z)$ and $H=\tfrac12\operatorname{tr}_g II$, Gauss and Codazzi read
+$$
+ H=\sqrt{1+4\lambda^{-4}|Q|^2},\qquad
+ Q_{\bar z}=A\partial_zH,\qquad A=\lambda^2/2.
+$$
+Prescribe $P_{\ge0}Q|_{r=1}=q$, where the projection retains all nonnegative Fourier indices. The remaining boundary frequencies are determined by the solution. For every smooth holomorphic boundary datum with $\sum_{k\ge0}|q_k|\le1/256$ this problem has a unique solution in the explicit ball below. It gives a true embedded disk with exactly this same metric, and the solution depends smoothly on the input. Neither the exterior surface nor a closed flex with quantified amplitude is assumed.
+
+For a scalar or complex field write
+$$
+ \|f\|_* = |f_0(0)|+\sum_{k\in\mathbb Z}\sup_{0<r\le1}r^{-1/2}
+       |f_k(r)-\mathbf1_{k=0}f_0(0)|.
+$$
+Use continuous radial coefficients with the indicated finite norm and the usual common value at the pole. The space is complete, conjugation preserves its norm, and pointwise multiplication is submultiplicative by Fourier convolution and $r^{1/2}\le1$. The holomorphic extension of $q$ has norm $\sum|q_k|$. The real radial factor $\lambda^{-4}=(1+r^2)^4/16$ has norm one.
+
+Here is an integral inverse without differentiating the input. Set $G=H-H(0)$ and $B_k(r)=(2k+2)A(r)/r-A'(r)$. Subtract $A G_{k+2}$ from the $k$th coefficient of the unknown. The polar form of Codazzi gives exactly
+$$
+ (Q_k-A G_{k+2})'-k(Q_k-A G_{k+2})/r = B_k G_{k+2}.
+$$
+For $k\ge0$ integrate back from $Q_k(1)=q_k$. For $k<0$ integrate out from the regular pole, with no free integration constant. The kernel is $(r/s)^k$ and satisfies $|(r/s)^k|\le1$ in its respective integration direction. This defines $Q=q^{\rm hol}+TG$ including at the pole. For example the nonnegative modes of $TG$ are
+$$ A(r)G_{k+2}(r)-r^k A(1)G_{k+2}(1)
+     -\int_r^1 (r/s)^k B_k(s)G_{k+2}(s)\,ds.$$
+The negative modes have the same first term plus the integral from zero to $r$ and no boundary term.
+
+On $0\le r\le1$ one has $A\le2$ and $|rA'|\le2$. If $k\ge1$, the weighted sup norm of each output mode is bounded by
+$[4+(4k+6)/(k-1/2)]\sup s^{-1/2}|G_{k+2}(s)|\le24\sup s^{-1/2}|G_{k+2}|$. Negative modes cost at most $2+(2|2k+2|+2)/(|k|+1/2)\le6$. For $k=0$ bound the constant value and the variation from it separately: each costs at most $2+6/(1/2)=14$. Consequently $\|TG\|_*\le28\|G\|_*$. Smooth angular dependence is unnecessary for this estimate.
+
+Put $M=1/128$. For $\|Q\|_*,\|P\|_*\le M$ the absolutely convergent square-root series and the algebra bound give
+$$
+ \|H(Q)-1\|_*\le 1-\sqrt{1-4M^2},\qquad
+ \|H(Q)-H(P)\|_*\le \frac{4M}{\sqrt{1-4M^2}}\|Q-P\|_*.
+$$
+Subtracting the pole value only decreases the respective norms. Thus $q^{\rm hol}+T[H(Q)-H(Q)(0)]$ maps the ball of radius $M$ into itself and has Lipschitz constant less than $.876$. This is also a uniform a posteriori error bound for exact integral iterates in that norm. Numerical quadrature and discarded harmonics require their own error bounds.
+
+For smooth data the rotated inputs $e^{2i\theta}q(e^{i\theta}z)$ are a smooth curve in this Banach space. The integral problem is rotation-covariant and its contraction has a smooth parameter inverse. Hence the solution has angular derivatives of all orders. On any closed subannulus, the integral formula shows $Q_k-A G_{k+2}$ is continuously differentiable with respect to $r$; the same holds after summing the angular series, since all angular derivatives have finite norm. Equivalently $Q-e^{-2i\theta}A G$ is differentiable radially. The pointwise real derivative of $Q\mapsto e^{-2i\theta}AH(Q)$ has norm at most $2|Q|/(\lambda^2H)<1$. The inverse function theorem recovers $Q_r$, and the equations bootstrap on the punctured disk. At the pole $Q$ is continuous in the fixed Cartesian complex frame by the defining norm.
+
+Form the Euclidean frame connection from $g,II$ in the globally regular orthonormal Cartesian frame. It is flat on the punctured disk, with bounded continuous coefficients across the center. The holonomies of shrinking circles tend to the identity and are mutually conjugate by the flat connection; since the group is $SO(3)$ this implies each is the identity. The integrated frame extends continuously to the pole by the bounded derivative and is $C^1$ there by its continuous first-order equations. The closed position form then integrates to a $C^2$ pointed immersion of the entire disk: its periods around the center vanish by the same shrinking-length estimate. For smooth data the usual interior elliptic regularity can give further smoothness, but it is not needed for this $C^2$ conclusion.
+
+With the initial frames aligned at the pole, along a round meridian the skew connection difference has norm at most $\|S-I\|\le 2M+(\sqrt{1+4M^2}-1)<.016$. Transport to any point has length at most $\pi/2$, so the first differential differs from the round hemisphere's by less than $.026$ in its intrinsic norm. For any two material points separated by round distance $L\le\pi$, a shortest path can be chosen in the closed hemisphere. Their round Euclidean chord is $2\sin(L/2)\ge2L/\pi$. The actual chord is therefore at least $(2/\pi-.026)L$, proving embedding for this whole specified input ball. This construction gives a two-real-component boundary response with exactly one freely prescribed complex Hardy part. Passing its controls through a true parabolic transition and installing both ends of a finite-amplitude thick movie remain additional problems.

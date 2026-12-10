@@ -32,7 +32,7 @@
 
 [较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
 
-[按整口反选内供体的单座帽](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)已有连续滚心2|X|<2.919605与两正图整网，最佳全Gram峰1.42690。正推进周期共享边喷、整法带支撑点和实际三坐标校正；负带全闭管及同g尚缺。
+[按整口反选内供体的单座帽](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)已有连续滚心2|X|<2.919605与两正图整网，最佳全Gram峰1.42690。周期共享五喷新物的全rim双足曝光已严闭，领外可平滑成整正帽，镜径<2.920、半径张量>.2975。24步另物独焦逾1；负带全闭管及同g尚缺。
 
 ## C exact jet extension
 
