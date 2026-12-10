@@ -25,3 +25,40 @@ For each ray subtract the *signed* calibration-port action from the direct pulse
 Both jobs pulled `cc4a1891b535a5e24b7330906781cbebd56481da` initially, at 23:29:12.613255614Z and 23:29:11.519543591Z respectively. Their science-stage pulls reached `6c1a2273f788e86cad8889a57eabf6568808ba0e` at 23:30:26.755654690Z and 23:30:10.386129011Z. Each checked root README `b9484a599d60e395cafa7258690df32bca330fc2` and topic README `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Scientific inputs were frozen before execution. Both jobs completed and uploaded their full responses.
 
 [Two measured local fields](r508_physical_material_integral/r633_radial_seven_moment_trials.py) · [Twenty-element composition](r508_physical_material_integral/r633_localized_turn_reactions.py) · [Exact bordered reaction](r508_physical_material_integral/r633_closed_active_diagnostic.py) · [Paired reader](r508_physical_material_integral/r633_fitted_closed_port_responses.py)
+
+## Two physical coefficient intervals and the four-port signs
+
+For the same two closed fields the four-port quadratic form now has both signs. The table gives lower bounds for the normalized positive action and negative magnitude. Its last column is an upper bound for the normalized skew after the fifth border.
+
+| Weight | Four-port positive | Four-port negative magnitude | Five-port positive | Five-port negative magnitude | Five-port skew |
+|---|---:|---:|---:|---:|---:|
+| $4.79154\,10^{-10}$ | .0000660554167 | .0000781559652 | .0000510858458 | −.0000355374315 | .000069022902 |
+| $2.43\,10^{-10}$ | .0000627120062 | .0000313611008 | .0000443512510 | −.000113068712 | .000075368928 |
+
+The two intervals below are original cubic bank intervals on the northern positive wing. Evaluate the exact R497 reference field and the stored polynomial on the same 8,192 physical angles. The field evaluation uses the original 9,611-cell metric clock, the material jets and the directed Taylor operations of the bank producer. Divide each bank interval into 16 pieces. On each piece subtract the stored cubic in the local affine coordinate before taking the Taylor range. Its real synthesis uses the original constant/cosine or sine coefficient and doubles the positive orders through 708. Its padding beyond 708 is checked to be exactly zero. Each dot product includes the directed root-conversion error and a $10^{-13}$ multiple of the absolute sum of its signed inputs.
+
+On the physical angular strip of width .0219184 the R497 parameter-column certificate gives $|C|<12.251$, $|M|<1.475$, $|X|<8.206$, $|J|<2.09$ and $|w^2K|<14.64$. Hence 130 is a common analytic bound for the four coefficient channels. The tail above order 1800 has real supremum at most $T=2(130)e^{-.0219184(1801)}/(1-e^{-.0219184})<8.613\,10^{-14}$. A real trigonometric polynomial of degree 1800 at its norming point drops by at most the cosine factor over a distance $\pi/8192$, by the sharp trigonometric Bernstein inequality. Thus a directed sampled bound $b$ for the whole difference gives $1.299(b+T)+T$ on the continuous circle, since $\sec(1800\pi/8192)<1.299$. The old header-to-supremum factor 11 applies only where the original header supplies the bound. The new rates already cover the full angular spectrum.
+
+| Original interval | Radial | Mixed | Angular | Value |
+|---|---:|---:|---:|---:|
+| 6.238528795977787 to 6.242930379185552 | $3.579206\,10^{-9}$ | $4.187512\,10^{-9}$ | $2.541865\,10^{-8}$ | $8.568966\,10^{-8}$ |
+| 6.242930379185552 to 6.2472722100461295 | $3.381924\,10^{-9}$ | $3.885617\,10^{-9}$ | $4.421148\,10^{-8}$ | $1.083842\,10^{-7}$ |
+
+Use the first three rates on the eight recorded largest northern stress elements wherever the original interval covers them. For an element meeting multiple intervals use the maximum of their individual certified bounds. For a slot with old squared summand $s^2$, lower bound the reduction $d$ in its original literal charge from the decreased coefficient suprema, the same field norms and the same weight. The reduction in the positive sum of squares is at least $d(2s-d)$ for $0\le d\le s$; the computation uses downward bounds for both $s$ and $d$. The value, true geometry, polar, compact support and remaining elements keep their original fees. On the negative ray the new ordinary radii are below .036199425 and .037087349 at the two weights; the derivative radius is below .000353117375. The complete four-port and phase calculations use the same signed six physical readouts, both comparison corners, independent normal/transpose radii and signed phase pivot as above. The negative fifth-border sign and the determinant remain open.
+
+The 627-byte interval receipt has SHA256 `d2769738337d3685366c29e499b3b0a692e0e064b852e1f2aefb758ec4bcd63b`. The exact input to the final fraction calculation is `corrected-bare-force-and-material-reactions.json` with SHA256 `91ba43dea286f8313a2e78889e8b8e1c1ebef18489364feabb64411240ce3869`. Each clipped slot comes from the previously measured positive sum on the same physical element.
+
+[Physical grid measurement](r508_physical_material_integral/r633_true_cubic_grid_errors.py) · [R497 analytic coefficient bounds](2026-12-08-e68bc6c3-R608-analytic-physical-parameter-columns.md)
+
+## Complete 4,119-element recomposition
+
+At the first comparison weight the two normalized, fully phase-eliminated diagonal actions now have opposite signs. Their positive lower bounds are $.00005144214842$ for the positive ray and $.00001873352103$ for the magnitude on the negative ray. The fully continued skew bound $.00006772843041$ still exceeds the certified $\sqrt{pn}$. The computed lower bound for $pn-k^2$ is $-3.623448\,10^{-9}$, so this test leaves invertibility open.
+
+| Weight | Four-port positive | Four-port negative magnitude | Five-port positive | Five-port negative magnitude | Five-port skew |
+|---|---:|---:|---:|---:|---:|
+| $4.79154\,10^{-10}$ | .0000663806061 | .0001283844109 | .00005144214842 | .00001873352103 | .00006772843041 |
+| $2.43\,10^{-10}$ | .0000630579462 | .0000845764937 | .00004473763482 | −.000054545213 | .000073913637 |
+
+Traverse all native overlaps on each of the 4,119 physical elements. The two certified intervals affect elements 3167 through 3176 inclusive. Use their measured first three coefficient suprema before forming each ordinary, derivative and signed trial price. On overlaps with the other native intervals include the original header and the angular tail using the full principal envelope. Reassemble the same two orientations and the original six physical observations, recompute the two fitted corrections, and perform the complete four-port and signed phase elimination. The P10 alternative was measured on the same inputs and its positive-ray lower bounds remain below zero. The fitted $H^1$ corrections only enter the low solves.
+
+Run 48434852873, job 148770805903, pulled commit `6001994900d1526446e38d1b10b3b61f6a41a53e` at 23:54:37.680041744Z and verified the two README blobs listed above. Artifact 16348107421 has ZIP SHA256 `0795a4e5a52c6d60b28eb28e83dc2ecdd06d9b31548661e903f6fce1040b3b58`. The combined input, corrected fitted source and final five-port JSON SHA256 values are `81debd364c9993d2241c7ba5fc5f1b57e687b0bb42eaa4022e5f2cc1f0782426`, `e2eb662f634ecbfd6356c67f0de306386b73a85f1e59bdd7bc3b83b2dd927480` and `74dea056e103d19d79b5d43e94bd1475b725c871dcfdd29c9690d7e0966bdaa1`, respectively. The same artifact contains the slot sums and physical field energies for every element and both orientations.
