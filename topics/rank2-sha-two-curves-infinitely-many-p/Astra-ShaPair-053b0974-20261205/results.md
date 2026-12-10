@@ -213,3 +213,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.475.** [Rational functions on the fixed elliptic curve lifting all four finite-field coordinates](results/R57-475.md). 把两个固定非尖点除子先拉回再施 Hecke 对应，推出的主除子给出四个有理 q 单位。约化在整个乘法群中精确等于原几何坐标的固定次幂。
 
 - **R57.476.** [Both readings on one symmetric integral equation on E times E](results/R57-476.md). 固定曲线平方上的 Hecke 像由一个对称整多项式给出。特征零的指定分支绕数给原模符号，固定有理点对上的交比给几何侧，模 q 为 Frobenius 图和转置图的方程幂。
+
+- **R57.477.** [A nonzero Fourier limit and integral generation by a single orbit of cusp paths](results/R57-477.md). 原符号向量的首个加性 Fourier 系数趋于非零常数。研究素数大于对数界时，一条路径的轨道已经生成整个增广格，仿射平移和平方伸缩中有非零二次读数。
