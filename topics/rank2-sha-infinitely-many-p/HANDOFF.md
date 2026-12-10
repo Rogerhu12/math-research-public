@@ -27,3 +27,9 @@
 固定同一nearby-row子式列n_jL在共同深尺度各native p有唯一最小置换，精确去真factorial后好斜率d、坏普通≥2d/惯≥2d+1。Ônishi完整Hurwitz整性付全素清分母；任有限外素的同minor亏有真线性主项，原raw分母无统一e^(CL)界，尚未得全局严格矛盾。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
 
 实际同步：2026-12-10 04:03:04 UTC，Actions run 48468965598 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5bc020407dbdb7ba022c99e19f78bb0b4014a7a4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1570补证：The physical coefficient-144 carrier and a fixed rational winding symbol
+
+真实R*=a22500/a22500(0)保原F′并将唯一carrier换成rankzero E144。全old平方筛经固定T7,T13与非零绕行积分精确读9/20倍原标量。K(∛10)之level300 Artin给三重积L144²·L22500·L225；degree27 isogeny对全部usual主部精确返回，三非零中心因子已付，原导数仍未知。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
+
+实际同步：2026-12-10 04:03:06 UTC，Actions run 48468965598 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **95d9ef6ef270555f914fd071772cb329e2feade9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
