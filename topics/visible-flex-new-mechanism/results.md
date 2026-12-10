@@ -109,3 +109,5 @@
 - [真正安装到完整螺旋回带](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：任意固定有限宽度出口；W=.15全期实装后初径<9.906、双向切球.9908、材料>2.982138、像>.5726，全相共g，仍有开边及分件。
 
 - [H=5.89保留两组旧向内球径见证](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：安装后开边检查有效，向内径仍禁止任何合格闭补；仅接口可移装。
+
+- [奇一齐次共法向变换](results/R940-an-odd-homogeneous-change-of-the-conormal-produces-new-worlds-with-their-old-opposite-normal-chord-separation.md)：可随法向改变的真实空间微分保全反向Gauss弦下界；显式凸四次势给全域正且不收缩的新世界族，局部两喷另付。
