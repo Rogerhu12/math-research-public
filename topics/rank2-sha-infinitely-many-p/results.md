@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1571（Fixed multiplicative Eichler coefficients and the original global Dwork class）**。原F′=0等价全部c的整q Eichler原函数在p⁻¹整格；好时原p²ʰ系数给sharp负线性斜率。固定K×乘积u_n,c保p²去primitive；固定L=K(E1[180])全places正常基把所有惯p统一为真Dwork指数整性判据。系数log_p u依p实现，尚未得单一代数形式芽或无穷非零。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
+
 - **R1570（The fixed tame weight-two Hecke component of the original first derivative）**。全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 - **R1569（Old torsion traces and full Frobenius germs of the native theta section）**。原degree90截面的三枚真实二挠translate满足全section恒等Σ_eU_e=−3²³U，故全部六fold权仍读同一原端点。两真实旧标记的所有Frobenius幂leading常数由log35/log3确定；标记处normalized log的四阶系数−315给真单位余项，但完整投影把它送回原z⁶项35，不能以单jet代高极留数非零。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
