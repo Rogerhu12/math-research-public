@@ -156,7 +156,12 @@ def cap_initial_ratio(lam,J,rho):
 
 
 def run(tag,lam,J,N,L,mesh):
-    patches=make_model(lam,J,N,L)
+    recovered=Path("first_drop_previous")/f"model_{tag}.npz"
+    if tag=="L24":
+        raw=np.load(recovered)
+        patches=[(float(a),float(b),co) for (a,b),co in zip(raw["bounds"],raw["coeffs"])]
+        assert all(c.shape==(2,L+1,2*J+1) for _,_,c in patches)
+    else:patches=make_model(lam,J,N,L)
     np.savez_compressed(OUT/f"model_{tag}.npz",bounds=np.array([(a,b) for a,b,_ in patches]),
                        coeffs=np.stack([c for _,_,c in patches]))
     X=np.cos(np.pi*np.arange(12)/11)
@@ -173,7 +178,7 @@ def run(tag,lam,J,N,L,mesh):
             trial=new+.000001
         A,B,e,iv=analytic(rows[i],trial)
         ok=A<90 and trial>=base+A*(b-a)
-        segments.append([i,trial,A,B,e,iv,ok])
+        segments.append([i,trial,A,B,e,iv,bool(ok)])
         if not ok:break
         rho=trial
     carry=0.;apos=0.;ef=0.
