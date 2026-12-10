@@ -305,3 +305,5 @@
 2026-12-10 10:42:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587补证：Two integral tame columns after one local regulator。原单循环域补π处局部K₃平凡化。两真tame列在MW对偶成基，模h及此两列后逐层精确等于整个通常Sha[p^a]对偶。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:42:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587补证：The exact full ordinary group inside a fixed weight-three finite Selmer group。同一固定ψ²的BK群在每个线性除点域均有限。原usual群为其精确ψ_a槽，首层p²#Sha[p]等于实际Teich扭曲的p挠阶；未给跨层界。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:42:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1588补证：Two independent inert conductors and the actual mixed central values。两个惯性约化方向独立时，双导子原非平混合槽中心全非零，复合域整个89主部为零，整MW为两条轨道格直和。完整源稿已逐字收录正式证明。

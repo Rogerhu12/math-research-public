@@ -35,3 +35,9 @@
 同一固定ψ²的BK群在每个线性除点域均有限。原usual群为其精确ψ_a槽，首层p²#Sha[p]等于实际Teich扭曲的p挠阶；未给跨层界。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
 
 实际同步：2026-12-10 10:42:42 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dc8d402a2bf0374ba06104e84371c32945069aff**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1588补证：Two independent inert conductors and the actual mixed central values
+
+两个惯性约化方向独立时，双导子原非平混合槽中心全非零，复合域整个89主部为零，整MW为两条轨道格直和。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
+
+实际同步：2026-12-10 10:42:45 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9a889370a09d97abca31843ab533aa9eaea25a40**；相对前次已读提交，根 README 与本课题 README diff 均为空。
