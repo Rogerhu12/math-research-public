@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels**（已证明）：[完整证明](results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md)。任意原 K、任意分母，原 p+1 次邻域 F 上 p² 正则主系列商及 4p² 二标符号扭商各有秩和解析阶 ≥(p−3)(p−1)/4−O(1)。每个指定主系列和原旋转逆对除绝对有界个组合外都同时出现。本原部分各 ≥(p−3)φ(p+1)/4。
+
+只计每个惯性型与实际旋转特征对的一份，允许新形式随之改变，计不同复嵌入。没有假定域线性无交。符号决定这些零是否超过函数方程所迫。
+
 **R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic**（已证明）：[完整证明](results/R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md)。高斯域、U=1。实二标符号或二处三次未分歧时有效找到 r≪√D 的奇三循环，故全层 D≫P^{2√e−ε}。虚二次惰二且真三次分歧时有效 r≪D(1+log D)/h(F)。
 
 仅余虚符号、惰二且真三次分歧的有效性损失。以上均约束原二标域而未统一界定它。
