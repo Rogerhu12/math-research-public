@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 709525af56cb15e9ca3762b9cc6e5af7bf546474
+      LARGER_EDIT_BLOB: 4ce785d412e137d9633f688915fb5d4f3c299d73
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -36,7 +36,7 @@ jobs:
           export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
           export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
           printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
-          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1646-a-narrow-speed-and-area-enclosure-for-the-common-conformal-motion.md; then
+          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1643-the-deep-polar-caps-constrain-the-diameter-of-every-redesigned-waist.md; then
             git diff d9d25799fa46bdc4802a5dc71c4d99108a16818a origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
             echo PRESENT_AT "$LARGER_PULL_HEAD"
             exit 0
@@ -99,8 +99,34 @@ jobs:
               pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
           paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("derived_deletions",[])]+[e["path"] for e in obj.get("fixture_deletions",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
           if obj["append"].get("archive"):paths.append(obj["append"]["archive"]["path"])
+          from pathlib import Path
+          from difflib import SequenceMatcher
+          import ast,re,sys
+          HEAD="#!/usr/bin/env python3\n\"\"\"Historical report reader. Shared slices are half-open, zero-based source lines.\n\nRun normally for the original CLI. To materialize the exact standalone reader\nin a separate directory: python THIS.py --restore-standalone DIRECTORY.\n\"\"\"\ndef _materialize_report_reader():\n    import hashlib, pathlib, sys, tempfile\n    here = pathlib.Path(__file__).resolve()\n    base = here.with_name(MASTER).read_bytes().decode().splitlines(True)\n    src = ''.join(p if isinstance(p,str) else ''.join(base[slice(*p)]) for p in (\nSLICES\n    )).encode()\n    assert len(src) == ORIGSIZE\n    assert hashlib.sha256(src).hexdigest() == 'ORIGDIGEST'\n    if __name__ == '__main__' and sys.argv[1:2] == ['--restore-standalone']:\n        if len(sys.argv) != 3:\n            raise SystemExit('Supply one output directory')\n        root = pathlib.Path(sys.argv[2])\n        root.mkdir(parents=True,exist_ok=True)\n        with (root / here.name).open('xb') as f:\n            f.write(src)\n        return\n    # Keep the original self-read available also after import.\n    hold = tempfile.TemporaryDirectory(prefix='standalone-reader-')\n    fpath = pathlib.Path(hold.name) / here.name\n    fpath.write_bytes(src)\n    globals()['_reader_workspace'] = hold\n    globals()['__file__'] = str(fpath)\n    exec(compile(src,str(fpath),'exec'),globals())\n_materialize_report_reader()\n"
+          def form_reader(s,t,master,digest):
+              a=t.splitlines(True);b=s.splitlines(True);out=[];i=0
+              for x,y,n in SequenceMatcher(None,a,b,autojunk=False).get_matching_blocks():
+                  out+=b[i:y]
+                  if n:out.append((x,x+n))
+                  i=y+n
+              assert ''.join(v if isinstance(v,str) else ''.join(a[slice(*v)]) for v in out)==s
+              return (HEAD.replace('MASTER',repr(master)).replace('SLICES','\n'.join('        '+repr(v)+',' for v in out)).replace('ORIGSIZE',str(len(s.encode()))).replace('ORIGDIGEST',digest))
+          def suitable(s):
+              if 'restore-standalone' in s or 'restore_inline' in s:return False
+              if 'argparse' not in s or 'report' not in s or '__main__' not in s:return False
+              for line in s.splitlines():
+                  if '__file__' in line and re.search(r'\bsha(?:256)?\(__file__\)|__file__\s*=\s*str\(path\)',line):continue
+                  if '__file__' in line and not re.match(r"^\s*(\w+\s*=\s*)?(?:pathlib\.)?Path\(__file__\)(?:\.resolve\(\))?\.read_(?:bytes|text)\(\)",line):
+                      if '.read_bytes()' not in line and '.read_text()' not in line and 'hash' not in line:return False
+                      if 'parent' in line or 'name' in line or 'with_' in line:return False
+              return True
+          
+          plan=[["read_fixed_fejer_halfwave_demanded_report.py","read_fixed_fejer_angular_refined_so3_report.py","99827","5574","8631ae6ba1b20480465b96d2c4b71c419253a736e24ecba9cae967d01cb955d2"],["read_reference_centred_smooth_triangle_normal_lift_so3_report.py","read_fixed_fejer_angular_refined_so3_report.py","67732","6578","7fc213c108245cb2c555d573a52961fd07f1b941d85411e8e6e8d8c22f20a5bb"],["read_supported_smooth_triangle_normal_lift_so3_report.py","read_fixed_fejer_angular_refined_so3_report.py","56712","8386","3914004ac39b838c33411bd11660bb8fbec1372630c3569f3ea4ad5ae16c0f97"],["read_so3_cached_interior_separation_soc_report.py","read_so3_cached_current_pcg_soc_report_v2.py","55153","2583","009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6"],["read_zero_normal_lift_height_so3_report.py","read_fixed_fejer_angular_refined_so3_report.py","52228","21896","f8261f971d7993534d7e020efaef5ca480c51ba2d2da7861d18e6a18d2af799b"],["read_axisymmetric_so3_backtracked_soc_report.py","read_so3_cached_current_pcg_soc_report_v2.py","49044","5637","b706d6193f95b61b6282a57719401e379545649656fbe6ddf9560c938a4edf31"],["read_zero_normal_lift_so3_report.py","read_fixed_fejer_angular_refined_so3_report.py","42129","9842","8381cd9e034fda5917cae5f221f0c3f5420953cab6ca8dd809c82f3de0f7e1e8"],["read_zero_moment_height_so3_report.py","read_zero_gamma_kkt_height_so3_report.py","40458","12313","2e5b340d622993af55060f22d1dc26bd1cc451218feb27f8b8ce7b1366de1fe9"],["read_axisymmetric_so3_separation_soc_report.py","read_so3_cached_current_pcg_soc_report_v2.py","37181","6349","f68618ed67a41d882b4f5eaefc28fa5c50bb77bf016f49fe4d6814304d0f9850"],["read_zero_moment_continuation_so3_report_v2.py","read_zero_gamma_kkt_height_so3_report.py","31936","5914","75f4e9abd41972add063d3881cb4140aa6e259f09c2f9832c58c69be3c856e00"],["read_zero_moment_continuation_so3_report.py","read_zero_gamma_kkt_height_so3_report.py","31611","5493","a0c927aa9d7608a16ad7c051861903ebb533be3602325c2aada60ed6b1ccae61"],["read_zero_moment_so3_report.py","read_zero_gamma_kkt_height_so3_report.py","30004","5122","c942aa60db84698215e53dd2427a19c693ca73e6c3c8553ef0b73fa75edf295a"],["read_deep_amplitude_separation_soc_report.py","read_refined_deep_amplitude_separation_soc_report.py","27733","2268","eb0c1f2e36d4fad37bc712bb72e26b7ca91ca6f1c7a10e9b648903df3d6b428d"],["read_zero_closure_so3_report.py","read_zero_gamma_kkt_height_so3_report.py","26123","4022","b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857"],["read_mean_amplitude_separation_soc_report.py","read_refined_deep_amplitude_separation_soc_report.py","24409","2620","c74e66265fc9b231ff32c2873c21a9ef27c8735af84a736b31671ffa25363f7d"],["read_fixed_fejer_meridian_batched_producer_bound_same_field_phase_mesh_report.py","read_fixed_fejer_R723_compatible_same_field_phase_mesh_report.py","22184","2277","8197f77d1372710931ba6882c9fd88f035154a7082310bfdfa645865cde3e5c2"],["read_fixed_fejer_stage_observed_same_field_phase_mesh_report.py","read_fixed_fejer_R723_compatible_same_field_phase_mesh_report.py","22150","2243","cd33879cc6b0164faac661b3c79f9084db1aa0e70a27c86fe56ecef6d7c4968e"],["read_fixed_fejer_same_field_phase_mesh_report.py","read_fixed_fejer_R723_compatible_same_field_phase_mesh_report.py","22120","2213","fde5c17f6b0a65f99d05f3ec0973571121899ce8844e93228cc68118975cb9b2"],["read_run10_same_field_phase_mesh_report.py","read_fixed_fejer_R723_compatible_same_field_phase_mesh_report.py","18184","2908","680600ddb54c2fd8dbe861de16ec46705ec04bec250293e44e5ecbe68223c5ac"],["read_mean_amplitude_complete_soc_report.py","read_refined_deep_amplitude_separation_soc_report.py","17529","3374","9cd0e0f06fb7cb5b5cb97352c17595b6a80f5f681b220d3b90955955b3a202fb"],["read_so3_actual_profile_interior_restore_report.py","read_so3_cached_current_pcg_soc_report_v2.py","17301","6576","1e2071b2b0dfa4d25f73678450321f67fd47257d045a09179afae32fb3bfc362"],["read_angular_unit_report.py","read_zero_gamma_kkt_height_so3_report.py","17299","5001","3d9c4d0e4723426e9403feb863987cd2917b6a10a57072d3711724f35bdd227b"],["read_axisymmetric_so3_report.py","read_zero_gamma_kkt_height_so3_report.py","16133","3607","6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb"],["read_so3_actual_profile_report.py","read_zero_gamma_kkt_height_so3_report.py","16062","5322","eb261a78a7869dbc2786cf114d06da6cb640cef56eaa36245a21d9231905914a"],["read_refined_deep_scalar_report.py","read_refined_deep_scalar_report_soc_parent.py","15906","5266","c0e3f6569e8a26668ea10183e2b8cb6873210c732f2f57905bb13d05dbf2b583"],["read_so3_closed_meridian_report.py","read_zero_gamma_kkt_height_so3_report.py","15401","4550","32bdbb6e60f60ed169bfccae64bd90d20dc17cd9ee3f38fd03a62e1c907a6361"],["read_deep_scalar_amplitude_report.py","read_refined_deep_scalar_report_soc_parent.py","11703","4751","02c2a75204054065552ae751f1951af054d8a2af7830cfcc857e10e7f533f84c"],["read_amplitude_design_report_v2.py","read_frozen_amplitude_report.py","10204","2559","b5b757f23fb82608ffcd9d6b379bee6547c689d5465e5cc4f79af7f0b5ff43ff"],["read_amplitude_design_report.py","read_frozen_amplitude_report.py","10195","2802","4cf90def9421393a1d318c09e285e32ca918091fc942ed6e5f093eae486c7669"]] if obj.get('standalone_readers') else []
+          scope='topics/visible-flex-larger-amplitude/scripts/resume_20261126/'
+          reader_paths=list(dict.fromkeys(scope+k for row in plan for k in row[:2]))
+          for name in reader_paths:assert int(git("cat-file","-s","origin/main:"+name))<100000
           assert len(paths)==len(set(paths))
-          subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
+          subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths+reader_paths]],check=True)
           changes=[]
           before=total()
           for e in obj["files"]:
@@ -116,6 +142,17 @@ jobs:
               new=expand(file_content(e,old)).encode()
               assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
               changes.append((p,old,new))
+          for base,master,oldsize,newsize,oldhash in plan:
+              p=scope+base; q=scope+master
+              old=Path(p).read_bytes()
+              assert len(old)==int(oldsize) and hashlib.sha256(old).hexdigest()==oldhash
+              assert suitable(old.decode())
+              assert master not in {v[0] for v in plan}
+              src=form_reader(old.decode(),Path(q).read_bytes().decode(),master,oldhash).encode()
+              assert len(src)==int(newsize) and len(src)<len(old)
+              ast.parse(src)
+              changes.append((p,old,src))
+              paths.append(p)
           deletion_names=set()
           def verify_archived_entry(e):
               p=e["path"]
@@ -210,6 +247,15 @@ jobs:
               else:
                   path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
                   print("WRITE",p,len(n),hashlib.sha1(("blob "+str(len(n))+"\0").encode()+n).hexdigest())
+          if plan:
+              outdir=Path(os.environ["LARGER_WORK"],"standalone")
+              for base,master,oldsize,newsize,oldhash in plan:
+                  p=scope+base
+                  subprocess.run([sys.executable,p,"--restore-standalone",str(outdir)],check=True)
+                  src=(outdir/base).read_bytes()
+                  assert src==git("show","origin/main:"+p)
+                  compile(src,p,"exec")
+                  print("IDENTICAL_READER",base,len(src))
           reader_seen=set()
           changed_paths={e["path"] for e in obj["files"]}
           def materialize_reader(name):
