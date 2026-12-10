@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T00:29:36.534477+00:00。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-10T00:32:48.187298+00:00。未完成，继续闭题。**
 [完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/978b126caf9490dee3caf71f331ccad800f5e4f0/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T00:29:36.534477+00:00@9087c622a1aaf48cbc18f3619378be50a70025c7**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T00:32:48.187298+00:00@bc3e3bff9abe69e4b36b682bfaa4def6f19084ac**，两规diff空；下次实际pull不迟于一小时。
 host00:08离线及/tmp清空后，00:18恢复；已重建blob:none sparse并回terminal git。00:19:16.816738@3fbf0048两规同。原闭场55535B全证明转固定92224bcd/Git42d1ad09索引，科学数据与程序保留；已读原始全文。
 
 ## 固定对象与真正缺口
@@ -43,5 +43,5 @@ run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对�
 ## 新闭C²高场后验及同族几何
 
 [同闭场全账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)保两高/四低/六真行/四BK/全节点/phase/ηκξ。旧弱S/source/y不能转给新C²场。
-先前run48408120918/48417077410/48428068943全部普通/Z费用仍未过；完整原表与失败保同闭场全账及固定前交接。H#仍同C²，低ζ仅H¹ form-domain逼近，强恢复另付。[G†同20元/全六行/真phase](notes/2026-12-09-e68bc6c3-R633-a-positive-closed-meridian-direction-with-the-full-phase-row.md)已实成，全4119元run48434852873已成，第一权S5正>.00005144214842、负幅>.00001873352103；skew<.00006772843041，pn−k²下界仍负，完整2×2未闭。P10未过；原H1低纠正不冒充C²。两母片真全角误/原4119元同源/全六行phase已接；下一全旧weak component再价，保原正majorant弱源。
+[同闭C²两场的完整五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)：25整weak component仅换同一Gauss公式，原4119逐元/20紧支/真6行/phase全保；旧sh=1不经强再降价且六held jets严格零。第一权p>.000052563921781、n>.00042621959296、skew<.000056614280391，原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667；第二权亦过。root有理独复核坐标转换/逆门。仅原355+两C²方向的扩张，未代61388。低ζ仍H¹ form-domain；完整literal复核和同一差场上的实际Gauss源已投，未知真源/强恢复续算。
 R628原全512+3607/33043叶/八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后仍必须同一完整raw零和固定g全时精确族。

@@ -1,0 +1,188 @@
+name: Test the original locked source and both closed meridian Schur estimates
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-original-source-on-the-two-closed-meridians.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48434852873
+          artifact-ids: '16348107421'
+          path: ${{ runner.temp }}/original/measure
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48369882676
+          artifact-ids: '16318390729'
+          path: ${{ runner.temp }}/original/prev
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48129777096
+          artifact-ids: '16198068494'
+          path: ${{ runner.temp }}/original/weights
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48249397514
+          artifact-ids: '16258440697'
+          path: ${{ runner.temp }}/original/extra
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48184080967
+          artifact-ids: '16228436549'
+          path: ${{ runner.temp }}/original/clock
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          artifact-ids: '16225684784'
+          path: ${{ runner.temp }}/original/geo
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48366351567
+          artifact-ids: '16315950126,16312604805'
+          path: ${{ runner.temp }}/original/active
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48375851391
+          artifact-ids: '16322205644'
+          path: ${{ runner.temp }}/original/riesz
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48384778392
+          artifact-ids: '16325292195'
+          path: ${{ runner.temp }}/original/paid
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48430879349
+          artifact-ids: '16346103792'
+          path: ${{ runner.temp }}/original/fitted
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48399009251
+          artifact-ids: '16331642796,16334135492'
+          path: ${{ runner.temp }}/original/projection
+      - name: Reproduce both complete five-port prices on all selected components
+        run: |
+          set -euo pipefail
+          science="$RUNNER_TEMP/science"
+          cp -a "$PHYS" "$science"
+          test "$(git hash-object "$science/r633_original_source_on_closed_meridians.py")" = 5aa1efa85c5c3ddac4feecb9371aa6f6c7c0ee86
+          test "$(git hash-object "$science/r633_matched_plateau_components.py")" = cca79c13031dd814c46f2a4dc21a5038d299c35d
+          test "$(git hash-object "$science/r633_fitted_closed_port_responses.py")" = db823345715aad7a25c6f897a64ee30265b5c064
+          test "$(git hash-object "$science/r633_localized_turn_reactions.py")" = 2e034c523b5f98956e36c715a2fc036e29260ff3
+          test "$(git hash-object "$science/r633_closed_active_diagnostic.py")" = 1b50c906c7c34e43c11dbdb208b1448d4328077d
+          python -m py_compile "$science/r633_matched_plateau_components.py" "$science/r633_original_source_on_closed_meridians.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          export PYTHONPATH="$science"
+          python -u - "$RUNNER_TEMP/original" "$RUNNER_TEMP/out" <<'PY'
+          import hashlib
+          import json
+          import sys
+          from pathlib import Path
+          from shutil import copy2
+          from r633_matched_plateau_components import reprice,check
+          from r633_localized_turn_reactions import run
+          from r633_fitted_closed_port_responses import CANDIDATES
+          from r633_closed_active_diagnostic import read_sources,calculate
+          root,out=map(Path,sys.argv[1:])
+          geo=root/'minput';geo.mkdir()
+          for group,name in [('geo','full-material-coefficient-budgets.json.gz'),('clock','clock.json'),('weights','installed-weights.npz'),('extra','extra-physical-principal-weights.npz')]:
+              item,=(root/group).rglob(name); (geo/name).symlink_to(item)
+          base,=(root/'measure').rglob('complete-material-stress-sums.npz')
+          start=base.parent
+          target=out/'read';target.mkdir(parents=True)
+          name='bare-reference-force-and-signed-stress-sectors.json'
+          reprice(geo,start,target/name)
+          check(target/name,'571ded0e20885f6958cdfb957399a379b0118bd171e6ea6b75f4d9378c5cd287')
+          sh,matrices=CANDIDATES['fitted']
+          run(root,target,root/'fitted',sh,matrices)
+          name='corrected-bare-force-and-material-reactions.json'
+          sha='fadc74317c79c60283978982e84bdfb1923baab5de59a4bf281c678b1a98fa09'
+          check(target/name,sha)
+          for n in ['physical-closed-scalar-posterior.json','actual-parameter-and-field-skew-readers.json','original-phase-trials-on-the-two-material-rays.json','native-two-root-source-and-witness-corners.json','complete-two-ray-material-skew.json']:
+              pk,=(start/'complete'/'fitted').rglob(n);copy2(pk,target/n)
+          data=read_sources(target,name,sha)
+          results={rho:calculate(data,rho,None) for rho in ('4.79154e-10','2.43e-10')}
+          expected=[(.00005256392178,.00042621959296,.00005661428040,1.9198596601e-8),(.00004593738175,.00038118878757,.00006158097744,1.3718598071e-8)]
+          for row,(p,n,k,d) in zip(results.values(),expected,strict=True):
+              if not (row['post'][0]>p and row['post'][1]>n and row['skew']<k+1e-13 and row['det']>d):
+                  raise ValueError(row)
+          pr=out/'complete-closed-meridian-five-port-bounds.json'
+          pr.write_text(json.dumps(results,sort_keys=True,allow_nan=False)+'\n')
+          print('REPRODUCED_CLOSED_MERIDIANS',pr.read_text(),hashlib.sha256(pr.read_bytes()).hexdigest(),flush=True)
+          request=out/'source-input'
+          request.mkdir()
+          for file in target.glob('*.json'):
+              (request/file.name).symlink_to(file)
+          for name,group in [('installed-weights.npz','weights'),('extra-physical-principal-weights.npz','extra'),('complete-material-stress-sums.npz','measure'),
+                              ('sn-full-signed-projections.npz','projection'),('ns-full-signed-projections.npz','projection'),
+                              ('two-turn-complete-material-responses.json','fitted')]:
+              item,=(root/group).rglob(name);(request/name).symlink_to(item)
+          PY
+      - name: Test the original source on both complete fitted adjoints
+        run: |
+          set -euo pipefail
+          python -u "$RUNNER_TEMP/science/r633_original_source_on_closed_meridians.py" "$RUNNER_TEMP/out/source-input" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-source-closed-meridians-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/out/*.json
+            ${{ runner.temp }}/out/*.jsonl
+            ${{ runner.temp }}/out/read/bare-reference-force-and-signed-stress-sectors.json
+            ${{ runner.temp }}/out/read/corrected-bare-force-and-material-reactions.json
+          if-no-files-found: warn
+          retention-days: 7

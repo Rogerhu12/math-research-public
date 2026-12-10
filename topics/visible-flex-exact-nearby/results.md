@@ -45,3 +45,5 @@ actualpull18:05:33.448415Z@d46c50a2d0a7c1efed2984ef79b4fc3fa38ec4b5（CAS后pure
 - **R633 已证明：[原完整材料算子的余维四下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)**。run48432631600全97段/四面/原帽均闭，原q1/q3与两全98节点观测的真核上两向≥1e−6；完整负计8773827，原Gram与连续径正余量保。实际源四观测仍待给定源与同算子伴随缺陷计算，不能转作全空间1e−6逆。
 
 - **R634 已证明：[频率加权真袖与完整稀疏物理外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)**。同一算子的两端微分界经三线给真实半频权；完整原帽/mean/全部history与两混合臂保留。再消582=342 ordinary+240 sparse，现61388=61385慢迹+三原控制，最大29985342918350；全外部弱逆<50、图逆<51.091535。双8×8有理主元及实际新名单已本地验证，独立CI重放已投；61388自身逆和uniform强球仍开。
+
+- **R633 已证明：[原闭C²两材料方向在全五边框后的可逆性](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)**。全4119元同场/25完整weak component/原两控制双gauge及真phase，两个比较权均给负行列式；原F/R坐标σmin>.00004411823764、逆<22667，det<−1.9329958132e−8。root有理独核变基与逆界；额外literal复核及实际原源正在同一只读workflow执行。此结果仍只是原355加两C²方向，完整61388与非线性闭合继续。
