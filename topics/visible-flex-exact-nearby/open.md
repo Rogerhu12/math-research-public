@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
+[R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)只到二阶；须过全奇频三阶共振再做非线性精确族。
+
 [R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)调零积分不保证逐点对称，近缝双盘接合另受R644限制。
 
 [R646](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)排除低次根式的无限谐波第二基本形式，须改用更一般的角依赖。

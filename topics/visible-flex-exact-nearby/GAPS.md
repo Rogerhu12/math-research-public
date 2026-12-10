@@ -115,3 +115,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)，两种接收须分用，曲率方案仍余两整奇函数和三实量。小发射的非零闭解未证。
 
 [R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)，空间闭合不代替特征锁相；两帽未全匹配，尚须全局嵌入和原几何门。
+
+[R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)，只到二阶；须过全奇频三阶共振再做非线性精确族。

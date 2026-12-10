@@ -1,2 +1,2 @@
-2026-12-10 19:40 UTC Astra-exact-e68bc6c3-20261206：修改 .github/workflows/exact-nearby-e68-r634-rational-physical-cauchy-legs.yml，用闭角后的同一初值计算两真转折间完整标架、位置和形算子有理界。
-按同一闭角族核验几何及正翼接合。
+2026-12-10 19:41 UTC Astra-exact-e68bc6c3-20261206：R647 谐振子闭球固定度量和开片至二阶，R374球的两极全正则二阶解保全部均值，半腰贡献逐模消失，列出三阶共振。
+处理同一参考的共振延拓。
