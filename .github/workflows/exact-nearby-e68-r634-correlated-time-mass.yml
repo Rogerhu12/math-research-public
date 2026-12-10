@@ -1,0 +1,84 @@
+name: R634 correlated true material-time mass
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-correlated-time-mass.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_correlated_full_material_mass.py'
+      - 'topics/visible-flex-exact-nearby/notes/r634_refined_radial_mass_cells.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mass:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - name: Pull and freeze actual operator inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          echo "ACTUAL_PULL $(date -u +%FT%T.%NZ) $(git rev-parse HEAD)"
+          root=topics/visible-flex-exact-nearby
+          src=$root/notes
+          hold="$RUNNER_TEMP/mass"
+          mkdir -p "$hold/tape"
+          for pair in 'b9484a599d60e395cafa7258690df32bca330fc2 README.md' '7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 topics/visible-flex-exact-nearby/README.md'; do
+            read -r expected path <<< "$pair"
+            current="$(git rev-parse "HEAD:$path")"
+            echo "$path $current"
+            if test "$current" != "$expected"; then git diff "$expected" "HEAD:$path"; exit 1; fi
+          done
+          for obj in 2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs 2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs 2026-12-07-e68bc6c3-R549-projected-finite-part.mjs 2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json 2026-12-10-e68bc6c3-R634-four-wide-metric-cells.mjs r634_refined_radial_mass_cells.mjs; do git show "$GITHUB_SHA:$src/$obj" > "$hold/$obj"; done
+          for obj in r607_signed_action_mass.py r634_correlated_full_material_mass.py; do git show "$GITHUB_SHA:$src/r508_physical_material_integral/$obj" > "$hold/$obj"; done
+          git show "$GITHUB_SHA:$src/2026-12-08-e68bc6c3-R617-reflected-ad-receipt.json" > "$hold/tape/receipt.json"
+          cd "$hold"
+          python - <<'PY'
+          import hashlib,io,json,os,subprocess,zipfile
+          from pathlib import Path
+          tape=Path("tape"); rec=json.loads((tape/"receipt.json").read_text())
+          jobs=[(r[2],f"r607-integrated-wave-{r[0]}.npz",r[3]) for r in rec["parts"]]
+          jobs.extend([(16254032843,"complete-complex-r607-coefficients.npz","8eff30c0f8f71a7a37424a6f9888e450f0ad4340ca2bb6a7efb0f6d71c939854"),(16274223312,"r607-wave-clock.json",rec["metricSHA256"])])
+          def locate(raw,target,sha,level=0):
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  for s in z.namelist():
+                      if s.split("/")[-1]==target:
+                          v=z.read(s)
+                          if hashlib.sha256(v).hexdigest()==sha: return v
+                  if level<2:
+                      for s in z.namelist():
+                          if s.endswith(".zip"):
+                              v=locate(z.read(s),target,sha,level+1)
+                              if v is not None:return v
+              return None
+          for art,target,sha in jobs:
+              data=subprocess.check_output(["gh","api",f"/repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{art}/zip"])
+              v=locate(data,target,sha)
+              if v is None:raise ValueError(f"missing {target} @ {art}")
+              (tape/target).write_bytes(v)
+              print("INPUT",art,target,sha)
+          PY
+          python -m pip -q install numpy
+          node 2026-12-10-e68bc6c3-R634-four-wide-metric-cells.mjs four.json
+          node r634_refined_radial_mass_cells.mjs tape/r607-wave-clock.json four.json refined.json
+          python r634_correlated_full_material_mass.py tape refined.json result.json
+          sha256sum refined.json result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: correlated-physical-mass-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/mass/refined.json
+            ${{ runner.temp }}/mass/result.json
+          retention-days: 7

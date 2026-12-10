@@ -4,7 +4,7 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
-1. **原61386维Schur的有效逆或同一强域有效的替代求解。** [真稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)将61970减至61388；[两真物理坐标含全P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)再合法消两维，余61383迹及原三控制。全中间角、两真帽、原双gauge/phase与全部体源耦合仍保；已成外部逆和2×2块都不证明该剩余矩阵可逆。继续全部实际有向作用与完整预条件缺陷，不用模板样本或小minor替全矩阵。
+1. **原61262维Schur的有效逆或同一强域有效的替代求解。** [真稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)将61970减至61388；[两真物理坐标含全P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)再合法消两维，当时余61383迹及原三控制。其后[完整窄袖八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，保留原双向非坐标物理消元，现余61262。全中间角、两真帽、原双gauge/phase与全部体源耦合仍保；已成外部逆和2×2块都不证明该剩余矩阵可逆。继续全部实际有向作用与完整预条件缺陷，不用模板样本或小minor替全矩阵。
 2. **同原指定源的四观测与低场强恢复。** 原355全连续B4逆≤1e8已成；全98节点的余维四1e−6真下界也已成，旧局部48面失败不与它混淆。四真实伴随的逐元回代及原完整后验已执行，原价和132组有向价均未改善旧whole界；连续零双gauge截面已证，全4119元混合反馈已成但五盒20分量仍未缩，其后原四观测及两真实波同源六次向上回代已将低held压到3.188815e−10以下，保完整五控及共同hull。两闭C²高场在五边框后的逆与原指定源也已成，两完整真极盘八强槽已过.001；[同源环带全4119元八槽](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)均已过.001，实峰.00099762404955，物理窄角带.000021也已过；全高模式与真正非线性接缝/conormal仍需闭合。每一实际响应界仍只针对其指定源。
 3. **统一强Gauss球、完整增强零与消列管。** 环带.001实管的裸二阶源及条件两极mean已有显式界，接收逆与全角强域、真实相位、χJF/C等仍未闭。[同域闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)已成；还须真实存在且落在其管内，保持两片供盘和改正后外场的同一零。原raw<1.220e−15仅为近似；必须同时给完整强域逆/余项与参数、边界、规范及phase控制，得到同一真正零，而不能凭单源响应替代整球。
 4. **从同一零构造固定g全时精确族并兑现全部验收。** 按[GAPS](GAPS.md)保两真开握逐点固定、可见位移、模全Euclid含反射分离和全时reach。已有R494/R576几何界只在该同一正则零与其原管条件下使用。

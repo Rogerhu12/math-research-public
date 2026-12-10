@@ -11,12 +11,12 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 原完整有限方程仍需证明
 
-当前真正剩余维数为 **61386=61383慢迹及原三控制**。完整八组/真稀疏外部和新两物理方向共同消元后，原两规范与真实phase、其余全部行列、两帽和均值均按准确Schur公式重构。[同全P的两个物理坐标](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)给整2×2负行列式及连P产品逆，**没有给余61386自身逆**。有限模板与有限样本不能代替真实全算子的量化缺陷。
+当前真正剩余维数为 **61262=61261慢迹及原三控制减两物理向**。完整八组/真稀疏外部和新两物理方向共同消元后，原两规范与真实phase、其余全部行列、两帽和均值均按准确Schur公式重构。[同全P的两个物理坐标](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)给整2×2负行列式及连P产品逆，**结合[窄袖全八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，仍没有给余61262自身逆**。有限模板与有限样本不能代替真实全算子的量化缺陷。
 
 ## 原连续子系统与新增C²方向的范围
 
-原355全连续/真P5⊥/两帽/16ηκ双gauge的B4逆≤1e8已证；新四全节点观测共同核上的1e−6下界已证。后者只在余维四真核上，实际源仍须四观测和真伴随缺陷。两C²方向连五边框的选定Hilbert产品逆<1.219307e11已证，指定源已算；其新增高场与低场修正必须在同单元同参数上合并，且仍不替完整有限角方程。[完整核界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md) · [原两闭场指定源及全lift](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)
+原355全连续/真P5⊥/两帽/16ηκ双gauge的B4逆≤1e8已证；新四全节点观测共同核上的1e−6下界已证。后者只在余维四真核上，实际源已有四观测和两波后验。两C²方向连五边框的选定Hilbert产品逆<1.219307e11已证，指定源已算；其新增高场与低场修正已在同单元同参数上合并通过4119元八槽，且仍不替完整有限角方程。[完整核界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md) · [原两闭场指定源及全lift](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)
 
 ## 非线性与同族几何仍需闭合
 
-必须建立同一强空间上的uniform Gauss球，求得完整raw零，消去aux并保持全部原参数、边界、规范和相位。然后在这一个零上构造固定g全时C²精确嵌入族。R494的D<4.212、真握diam>4、未配准Hausdorff>.21080102以及R576的含反射分离与reach≥1/7.5，都须在同一解满足原管条件后兑现。raw<1.220e−15、局部逆和指定源小量均不单独满足这些完成门。
+必须建立同一强空间上的uniform Gauss球，求得完整raw零，在已证闭C²消列管内消去aux并保持全部原参数、边界、规范和相位。然后在这一个零上构造固定g全时C²精确嵌入族。R494的D<4.212、真握diam>4、未配准Hausdorff>.21080102以及R576的含反射分离与reach≥1/7.5，都须在同一解满足原管条件后兑现。raw<1.220e−15、局部逆和指定源小量均不单独满足这些完成门。

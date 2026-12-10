@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:45:14.180068+00:00。未完成，继续闭题。**
-[截至4aef722的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/4aef7226bc5797bece8cb0725983e5d46e784c6a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至5b76bb5的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/5b76bb5a72d524f3599988d2d44f398981989b5a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -13,15 +13,17 @@
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**61386真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**61262真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 全有限边界与完整物理传播
 
-[原外部与频率权](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)留61388=61385慢迹+三控，最大阶29985342918350。3933段/130种子/两mean/χF/C、355远臂/51808光学头/双gauge/phase全保。[两个完整物理向](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)det<−6.2025、两模逆<2.0493，整P product逆<5.7460e7；余61386=61383迹+三控，非坐标双lift和所有mixed arms保留。
+原七普通组、稀疏E与两外物理向的全部有向收费见前交接；保两帽/均值/三个物理控及全部相位和双gauge。
 R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展开（24次余<9e−26）见前交接；全部中间史不可截。
 [新有号物理压力](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)完整均值+全部非均值的第一插入−B(V_A)≥.00004420 I；13403真交行给I_F<2.273284e−6/I_C<1.486825。高Galerkin全λ下界L65536>.0512483；实际λ1保全部中间阶、J=2^20/L65536的导数下界>.0512483787。Q180/BigInt独核55门；全signed质量<33、curvature上界25.331、真根冠覆盖均核。这里只是第一插入/有限高Galerkin路径及实际全传播导数，不是全λ全空间或61386边界逆。
 [even位移判据](notes/2026-12-10-e68bc6c3-R634-complete-displacement-residuals-on-the-retained-frequency-list.md)36有理Hilbert门过；一次插入rank未转给完整波。
+
+[1943窄袖真Hermite与全八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)原pure两实足每时间对1/6，反射项≤.561284/3，保完整regular、两真帽和所有中间阶。E自块≥.10，24个pivot独立核完，弱逆<50。再去124，原两非坐标向按同一dual保留，**现余61262=61261迹+3控−2向**，最高迹270173958946。新共同时间质量核只用原18输入，未算入。
 
 ## 原355完整域与同一源
 
@@ -52,4 +54,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 08:45:19 UTC @487bf2d4d5f6994e7b3304a270c8a711b9a47365; not a native pull.
+API rule/tree check 2026-12-10 08:52:40 UTC @03e3d5ef231e703e2b65d437785b101f85fb0a97; not a native pull.
