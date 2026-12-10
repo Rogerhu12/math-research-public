@@ -6,6 +6,9 @@
 
 ## 最近入口
 
+- [原解析Beta真连续腰带](results/R940-the-literal-two-ended-reflected-beta-belt-has-a-certified-complete-one-ppm-metric-through-the-positive-exit.md)：单位置完整三Gram统一相对误<.621351ppm，全部12288角胞/全深已封。
+- [新的非圆腰真转动圆座](results/R940-a-protected-circular-sector-on-a-nonround-beta-waist-accommodates-the-entire-quarter-sweep-but-is-no-longer-forced-at-the-positive-exit.md)：完整材料四分移相的开座严过，并在正曲率之前耗尽强制圆扇。
+
 - [全口支撑与实际等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真七次.18口已严排D₂凸径帽、reach≥D₀/10且D₀/2≤1769/1200（48498862181，2880箱，长窗<−.00167570）。其余8互暴露经线对生成整软帽，.36新真物两轴长1.69564843、另一阶差1.47e−8，独采曲率半径>.28835、径<2.86997。另3条真Beta腰三网到4096稳定。全角共g、全管及有非恒像的真实时族仍缺。[三扇平盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)的两口与整片不能独证.3D。
 
 - [零矩脊帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：新911c503c原8个实际中心距全口>.00280487，完整帽滚动半径>.29998059；5249点十二模谱[.71314,1.40278]→[.83401,1.20047]，全Gram仍[.21514,3.48643]。同口从K=0向外K=−.49z全周期C²真生、可与帽二阶拼并保r=.286短法管。平柱接口/整个帽径g未付。
