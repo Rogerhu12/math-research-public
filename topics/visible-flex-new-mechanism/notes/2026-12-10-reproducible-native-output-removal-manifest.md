@@ -1,0 +1,17 @@
+# Reproducible output removal under root README section 15
+
+Actual partial pull: 2026-12-10 01:35:22 UTC, parent c1b41b609d46cab7e1b16c0d4dfe67811b24949d. The root and topic README blobs match the previously read rules. Only old JSON outcome reports with a native run, trigger, matching artifact ID/digest and a retained source blob are selected. Recipes, source code, parameter definitions, actual physical coefficient input files and mathematical conclusions are retained. Each report has source paths still present in the same git tree. No scientific program or old test was rerun.
+
+Native run 48449530719, trigger c1b41b609d46cab7e1b16c0d4dfe67811b24949d; maintenance source blob 2fe0a35b58cafd5f429d942681b522252de5e009. The native receipt records source paths and blobs. Original output bytes and all original source/configuration metadata remain in the ordinary parent commit above: use git show PARENT:PATH to retrieve any listed output. This is the ordinary-commit cleanup authorized by README section 15; history is not rewritten.
+
+| Original topic-relative path | Original git blob | Original SHA-256 | Bytes | Classification |
+| --- | --- | --- | ---: | --- |
+| computations/20261207-full-physical-constraint-newton-actual-result.json | b59878b170157e61d59d4d9f9813717d054fdbd3 | 40e2a4780e96adbc3c98eb7b2eb69c34b8c36540bc6f104fe58cc3605efe95af | 28157 | native-output-from-pinned-source |
+| computations/20261208-the-complete-thirty-second-true-waist-sphere-receipt.json | 093d3fbfe3ca016e95f558681ab7972072110862 | 67484c27560fe2ff1cacce806a19cf997b781c5474cf992d01f919b4e5bb72f2 | 50392 | native-output-from-pinned-source |
+| computations/20261208-the-complete-thirty-seventh-joint-sphere-receipt.json | 48a6db7188650308bf41ea637ff9a690cfc1336e | 92051e709019edd1ea66a05a10de31e8a8f8919c31e75a4f18d16903305cc984 | 41364 | native-output-from-pinned-source |
+
+## Native identities and retained sources
+
+- computations/20261207-full-physical-constraint-newton-actual-result.json: run 47764472814, trigger 15b50127535916121f426c62ce009cf06a9c11c1, artifact 16036725082, ZIP sha256:ce560e68dbab318d0dbb603877349e271810cef23273f3ba15764673870d2def. Sources: topics/visible-flex-new-mechanism/scripts/r940_linearize_the_actual_full_curvature_normal_balls_initial_diameter_and_material_time_chords_as_constraint_residuals.py @ a2c0d4a905e216f858ed8692c83b685561c6f075, topics/visible-flex-new-mechanism/scripts/r940_solve_the_actual_general_common_metric_and_every_sampled_geometric_gate_with_one_full_rectangular_constraint_jacobian.py @ 01be107fd206a65289c4e71f50a539c929747c5a.
+- computations/20261208-the-complete-thirty-second-true-waist-sphere-receipt.json: run 48017902306, trigger 869cb9ba1f298c84a04a16e00b97f854da36d29c, artifact 16152485787, ZIP sha256:4a41679b21ee74de30eba431c541fb32078a4511cc615c9f3415d299f11d7d64. Sources: topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_nineteenth_waist_sphere_with_selectively_directed_focal_matrices.py @ 591a489f0444da1cc424a4cdf217acf5edb83657.
+- computations/20261208-the-complete-thirty-seventh-joint-sphere-receipt.json: run 48012342081, trigger 9cb9bb443fbca9dad1fe22b7b7117b9204f4f0f1, artifact 16151830563, ZIP sha256:809ef2e030e7d4f0100111ddce95436091acd2d1f05fa72a7caf5a446457dfbf. Sources: topics/visible-flex-new-mechanism/scripts/r940_continue_the_latest_complete_joint_sphere_in_its_two_retained_banks.py @ 0ea33e60847820ef88ddd68e64bbcb91b9889958.

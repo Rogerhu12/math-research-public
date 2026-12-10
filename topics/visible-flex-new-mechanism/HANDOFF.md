@@ -4,12 +4,12 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-10 01:27:10 UTC / 10d55a0866afa4dba60eb31140bc9e7570ccc296**。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-10 01:35:25 UTC / 8246e64cd333a0c70bd51ef7a125039d216decb1**。
 私库最近实际终端 pull 为 **2026-12-10 01:27:09 UTC / f6a2010a4d3411d5fb76efa22799f72005476966**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/18 UTC实收私/公双partial-pull及三README差异检查；新bootstrap成功后已退旧48394482149，根逐步骤亲核两项成功。同一8ae463c0/2470ecfe每20min双pull、320min，约05:27 UTC到期，04:25前续同源守护；更早实际同步链见上述旧完整归档。
 
-无电脑/attach，依根§8小文本connector＋native。App#71–77均已实写恢复；#78末403为12-10 01:19:22，全组停App≥12min，根01:31:36唯一H读成功，本批实际非force写确认恢复。期间原生科学及20min双pull不停，最新01:27:09/10私公真pull已亲读。再403全组退避≥12min根独探，不换身份；全部更早读写/维护链见归档。旧JSON及原字节沿旧H归档保留。根§15清理run **48445747423**已真经两次pull--rebase非force推 **a20a7753**：49人工报告459403B，最终199897972B；[清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)含原父/哈希/来源。真实形、源、参数、证明均留。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#71–77均已实写恢复；#78末403为12-10 01:19:22，全组停App≥12min，根01:31:36唯一H读成功，本批实际非force写确认恢复。期间原生科学及20min双pull不停，最新01:27:09/10私公真pull已亲读。再403全组退避≥12min根独探，不换身份；全部更早读写/维护链见归档。根§15已清49人工报告459403B（a20a7753/199897972B），本次run 48449530719续清有真实run/ZIP/保留源哈希的旧输出；[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)及[原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)保存全部普通历史入口。不删实际输入/源/参数/证明。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
