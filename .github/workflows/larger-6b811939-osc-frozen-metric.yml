@@ -1,4 +1,4 @@
-name: Correct the finite Nyquist multiplier and execute the registered normal-turning paths
+name: Develop the complete fixed initial metric using true ring curvature and transverse speed
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_nyquist_rear_closure.py, args: '0', word: finiteGeodesicTurnRearClosure0}
-          - {driver: quarter_screw_nyquist_rear_closure.py, args: '1', word: finiteGeodesicTurnRearClosure1}
-          - {driver: quarter_screw_nyquist_rear_closure.py, args: '2', word: finiteGeodesicTurnRearClosure2}
+          - {driver: quarter_screw_full_gram_by_two_ring_projections.py, args: '0', word: fullMetricThreeRingConstraints0}
+          - {driver: quarter_screw_full_gram_by_two_ring_projections.py, args: '1', word: fullMetricThreeRingConstraints1}
+          - {driver: quarter_screw_full_gram_by_two_ring_projections.py, args: '2', word: fullMetricThreeRingConstraints2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('546799890bd61892433f35171b71cfacd9c5b2be',9426),('a84c7e1a2e670afe19727bcd1a6acec313a63f55',637)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('6306c1531245d89a5db55784f51bcebdfdd8da0f',4951)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
