@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1567（All finite wild characters and the coefficient sections of the original theta surface）**。对p≡7mod12的全部有限θ，保实际αθ=αθ(u²)、两个primitive因子及任意study导子成本。原扭点和经B/u^(2n)平移组成同一有界整二维测度；坏条件迫首变量二重增广。真μ6平均和互异étale点使所有第二槽系数的原首moment均有p^(n−1)整除，质量在特征零全section为零；仍须实际first-slot支持上的独立非零。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
+
 - **R1566（Projective heights and Galois orbits of the original primitive theta quotient）**。两固定度90 sections在同一规范扭点fiber的projective height，真N²-grid Weyl相关与Eisenstein范计数给h(F(α−1))≤(h−1)logp/2+3log(p+1)/4+ηhlogp+Oη(1)。首层值非零时得λ≤(3/4+η)(p−1)并作用于原Smith矩阵；未假定整层非零或把λ=2排除。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
 
 - **R1565（Cubic companion families and quadratic conditions on the original ordinary period）**。显式E225u²非挠点给每个参考中央值零，全部旧2/3/5、真三次角色方向与新split Godement conductor1因子均付，bad原E225迫整个变参考族二阶为零。可独立预置有限三次Frobenius与ramification；无限period的统一尾界仍需证明。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。

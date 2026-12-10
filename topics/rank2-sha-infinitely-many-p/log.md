@@ -421,3 +421,7 @@
 2026-12-10 01:44:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The positive first-wild matrix and its exact fixed-conductor correction。同一ψ225全旧标的首wild中心值是p阶正半定循环矩阵的非平谱；总质量须保原导子降低修正。首层全零准确等价H0=−B(A/p²)/p，真有理线有正极限，但尚未证明横向误差不达此等号。完整源稿已逐字收录正式证明。
 
 2026-12-10 01:44:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：Exact Cayley phases, the fixed old Heisenberg matrix, and a five-eighths height bound。每个原norm轨的平方范数写成正对角与固定old H_k的全p²相位格和；每格内Cayley读数至多两项。两积短Teich斜率计数把首层共同projective高度系数从3/4降到5/8，仍须首层非零才能用于λ界。完整源稿已逐字收录正式证明。
+
+2026-12-10 01:44:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567。对p≡7mod12的全部有限θ，保实际αθ=αθ(u²)、两个primitive因子及任意study导子成本。原扭点和经B/u^(2n)平移组成同一有界整二维测度；坏条件迫首变量二重增广。真μ6平均和互异étale点使所有第二槽系数的原首moment均有p^(n−1)整除，质量在特征零全section为零；仍须实际first-slot支持上的独立非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 01:44:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
