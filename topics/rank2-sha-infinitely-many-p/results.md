@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1691（Split tame traces read the original inert scalar）**。分裂导子的一次 Heegner 导数均来自原有理点，精确坐标理想由原惯性标量给出。[完整证明](results/R1691-split-tame-traces-read-the-original-inert-scalar.md)。
+
 - **R1690（The original primary as an intersection of two rotated Selmer groups）**。同一双循环域两条旋转像之交精确给出原通常群的全部指定层。[完整证明](results/R1690-the-original-primary-as-an-intersection-of-two-rotated-selmer-groups.md)。
 
 - **R1689（Arbitrary ordinary Selmer functionals at acyclic split primes）**。分裂无上同调素位上可指定整个原 Selmer 群的提升泛函，包括短因子。[完整证明](results/R1689-arbitrary-ordinary-selmer-functionals-at-acyclic-split-primes.md)。
