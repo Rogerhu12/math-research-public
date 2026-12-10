@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1662（Primitive layers and the integral cyclic Mordell–Weil lattice）**。深环类塔的低阶Selmer条件保持，真迹给出各层阶与有限初等因子，在指定消失条件下满整格。[完整证明](results/R1662-primitive-layers-and-the-cyclic-mordell-weil-lattice.md)。
+
 - **R1661（All derivative content at each precision and the normalized length formula）**。无需末端非零假设，每层的真实导数赋值等于同层全系统公共量加原长度尾和再截断；除公共量后首个非零阶恰为d减一。[完整证明](results/R1661-full-derivative-content-and-the-normalized-length-formula.md)。
 
 - **R1660（All original lengths from actual Heegner derivatives）**。任意维数下相邻奇偶导数的消失深度至少为原长度尾和；末端类模p非零即逐项取等，初始迹指数等于原p挠维数时自动满足。[完整证明](results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md)。
