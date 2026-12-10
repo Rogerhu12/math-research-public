@@ -67,7 +67,7 @@ def curvature(z,phi,r):
         ix=np.flatnonzero(r*abs(v)>.87)
         rows.extend(work[ix]*(r*np.sign(v[ix]))[:,None]);rhs.extend(.985-r*abs(v[ix]))
     return np.asarray(rows).reshape(-1,phi.shape[-1]*3),np.asarray(rhs)
-def solve(base,phi,ids,feet,C,r,epsilon,trust):
+def solve(base,phi,ids,feet,C,r,epsilon,trust,objective=None):
     v=base[:,ids];n=phi.shape[-1]*3;L=np.linalg.inv(np.linalg.cholesky(v[0,:,1:3]@v[0,:,1:3].swapaxes(1,2)))
     T=[L@q[:,1:3] for q in v];G=[q@q.swapaxes(1,2) for q in T];w=L@phi[ids,1:3];j0,j1=[deriv(q,w) for q in T]
     forms=[];bvec=[];cones=[];sr=np.sqrt(2.);m=len(ids)
@@ -96,7 +96,11 @@ def solve(base,phi,ids,feet,C,r,epsilon,trust):
     for A in (I,-I):
         forms.append(sparse.hstack((A,sparse.csc_matrix((2*n,1))),format='csc'));bvec.append(np.full(2*n,trust));cones.append(clarabel.NonnegativeConeT(2*n))
     cfg=clarabel.DefaultSettings();cfg.verbose=False;cfg.max_iter=100;cfg.chordal_decomposition_enable=False
-    ans=clarabel.DefaultSolver(sparse.diags(np.r_[np.full(2*n,.18),0.],format='csc'),np.r_[np.zeros(2*n),1.],sparse.vstack(forms,format='csc'),np.concatenate(bvec),cones,cfg).solve()
+    if objective is None:
+        penalty=sparse.diags(np.r_[np.full(2*n,.18),0.],format='csc');linear=np.r_[np.zeros(2*n),1.]
+    else:
+        h,g=objective;penalty=sparse.block_diag((sparse.triu(h),sparse.csc_matrix((1,1))),format='csc');linear=np.r_[g,1.]
+    ans=clarabel.DefaultSolver(penalty,linear,sparse.vstack(forms,format='csc'),np.concatenate(bvec),cones,cfg).solve()
     if str(ans.status) not in ('Solved','AlmostSolved'):return None,str(ans.status)
     return np.asarray(ans.x[:-1]).reshape(C.shape),[float(ans.x[-1]),str(ans.status)]
 def workids(z,r,ys,us):
