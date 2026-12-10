@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ef376585fa562970eaee10137cbc6b34f01103b2。
+最近读过 README 的提交：317b6b67f23faf5a71b1525e1ddb458f0ca07d01。
 
 ## 近期已证明
+
+- **R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole**（已证明）：[完整证明](results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md)。任意真极、每个指定的主系列或 Steinberg 新形式及单一嵌入。原点旋转支撑 S 满足 SS⁻¹=T^，在 d 阶子群上 r(r+1)≥2d。单一原邻域的每因子秩及解析阶 ≥维数×(√(8p+9)−5)/4，亦适用于 J₀(p)。二标号型、二次扭 Steinberg 均含。
 
 - **R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment**（已证明）：[完整证明](results/R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment.md)。全部原 p>37、任意 K 与分母。每个具体平凡特征 p 或 p² 新形式、每个 4p 或 4p² 二标号型的 δ 扭，都在原射影域有非挠点。J₀(p) 在同一 p+1 次邻域秩至少其维数。外正非三接触迫每个 f 有满三部分原旋转零，含 CM。惰二三惯且 δ 未歧时每个上述正则主系列 4p² 系统都有二阶零。
 
@@ -24,10 +26,8 @@
 
 - **R2119-the-whole-gaussian-level-at-nontriple-positive-contact**（已证明）：[完整证明](results/R2119-the-whole-gaussian-level-at-nontriple-positive-contact.md)。实际高斯域、正三次接触 U>1。任意已达层合积 P 给有效 U≫P^{4exp(2/3)/9−ε}。同四次部、同三次核、两者均同的子积分别有更强指数。正接触合支撑剥掉全部所选系数仍有效增长。
 
-- **R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field**（已证明）：[完整证明](results/R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field.md)。任意原始 K、任意分母。原射影域内每个本原超尖惯性型都给 ≫log(p+1) 个本原旋转逆对的真点及中心零。反过来每个指定本原旋转也得到这么多不同本原超尖型。单个 p+1 次原邻域的本原新秩与解析阶均 ≫φ(p+1)log(p+1)。
-
 ## 当前缺口和工作文件
 
-在同一三次邻域扩张上同时考察所有系统的新增秩与中心阶，检查二处与 p 处的局部正号能否覆盖全部强制旋转。
+利用差集约束和强制惯性，在同一指定新形式上分离正号二阶消失、半阶旋转与未标记的秩，另找整 J 的局部替代。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
