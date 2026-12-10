@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type**（已证明）：[完整证明](results/R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type.md)。真极与实际 S₃ 二标：每个剩余阶＞4 的主系列提升还有原二标标准表示的投影，η(2)≠±1 时仍在层 9p^{2a}。两符号域为不同虚二次域且 J 非立方，得八维中心零值；二标域 M 时两种三次方向各有零值。
+
 **R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole**（已证明）：[完整证明](results/R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole.md)。真极点现迫出所有已达层的每个正则主系列，包括模三自逆者。p≡1 mod 3 另必有精确层 9p、a_p=1、模三半单 1⊕χ₋₃ 的非 CM 新形式 g，在实际实号 ω 与原三标扭曲上中心消失；J 在 Q₃ 为立方时至少二阶。
 
 **R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist**（已证明）：[完整证明](results/R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist.md)。任意 J，原 K 在 q≥5 分歧：p≡1 mod 4 时每个负号主系列、p≡3 时每个负号超尖型都必须有原 ε 三标扭曲的正秩新形式，含二幂阶。δ 的相反半至多缺四阶型。逐型中心值消失，精确根数含 2、3、p，CM 可能性另行处理。
