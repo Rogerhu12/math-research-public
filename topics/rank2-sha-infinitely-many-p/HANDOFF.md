@@ -15,3 +15,9 @@
 同一648旧标固定Ξ在31的第二ordinary regulator经connected-kernel真范数下降及W₂Fermat digit全19440项计算为unit；第一处已unit。全部惯性辅助p群层的两行P、Q皆群环unit，实际cup反Brauer行整满并split Kummer localization。底层同系数z_K∪η_K=−Q_K[v0]∪ν_a在每一p^a深本原；仍须控制不同的原BarT系数，未推出通常Sha上界。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
 
 实际同步：2026-12-10 07:04:39 UTC，Actions run 48492529300 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c23ea729584c4b2401856a3cf80def93ddb3cb68**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## root继续审计
+
+216号登记run 48492529300/job 148966696284的完整日志已由root读取；R1578固定层发布c23ea729584c4b2401856a3cf80def93ddb3cb68，R1579双ordinary类发布fb32f29d9c3b1d0c1cf764f0782dc24222512b2c。07:25 connector限流后退避并切回原生部分克隆；完整推导继续。下列四源已逐段审计：共同分母保真实reference；tame支撑用e子网格转native；原Kato符号的新增旧素检测先Cor到K；joint signed CRT保全部mixed消失与near-pole。主目标仍未完成，继续惯性外素及严格全局容量、原同系数cup上界。
+
+实际同步：2026-12-10 07:28:43 UTC，root在原生部分克隆 /tmp/rank2-sha-root-0730 执行 git pull --rebase origin main，已读 **f7f92dc02c033c44dd0bf6f560a16c57c104b4d5**；根 README 与课题 README 的blob仍分别为b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，相对已读版本diff均为空。

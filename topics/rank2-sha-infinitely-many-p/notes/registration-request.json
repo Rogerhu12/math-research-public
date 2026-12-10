@@ -1,24 +1,39 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "9e59a43f2918fa414e07b99f1c61e69ba32b704d",
+  "reviewed_commit": "f7f92dc02c033c44dd0bf6f560a16c57c104b4d5",
   "supplements": [
     {
+      "number": 1576,
+      "source": "notes/2026-12-10-a-common-denominator-for-every-conic-angle-and-simultaneous-approximants-to-the-original-hankel-entries.md",
+      "source_blob": "6f8a8fa1429a59f49478babcf7c5ca7b6c74fa42",
+      "result": "results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md",
+      "title": "One common denominator and simultaneous approximants to the actual Hankel entries",
+      "summary": "原未旋转norm N² shell全部角的最小共同分母满足log D_N≪N²P_N√(loglog N/log N)，3/2密度上筛保全部split外素。原CV/VV两真实旧tensor、角幂−n/2及反演给同一有理比值同时逼h_n(C)/h_n(V)，精度h_p+1+v_p n−Σ_{q≠p}v_p(q+1)。未除的整矩阵有共用行列分母；原entrywise reference分子仍保留，未偷作quadratic容量界。"
+    },
+    {
       "number": 1578,
-      "source": "notes/2026-12-10-a-fixed-positive-sign-anticyclotomic-layer-as-the-study-prime-varies.md",
-      "source_blob": "0b27084c7750b3220d6b8074e534a104be56d6e0",
+      "source": "notes/2026-12-10-the-split-prime-support-of-the-original-hankel-ideals-from-tame-central-values.md",
+      "source_blob": "ba1859e26662918a193b138442bd331264a8d8bf",
       "result": "results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md",
-      "title": "A fixed positive-sign anticyclotomic layer for all sufficiently large study primes",
-      "summary": "两种rough阈值和截断Euler mollifier在真实primitive平均中给一个绝对固定正号层n，全部充分大研究p的原CM中央值在全部order p^n角色处非零。ordinary原插值的meromorphic [p]函数方程、惯性完整Rubin比较将其传回真实Hankel ratio，故h(p)≤n；惯性唯一p位全局height另给固定深度κ_n=O_n(1)和绝对固定raw读取层。尚未控制active父盘比例或augmentation一阶导数。"
-    }
-  ],
-  "entries": [
+      "title": "Tame central values exclude large split primes from every original Hankel ideal",
+      "summary": "存在绝对ε=10^−5，充分大split q若gcd(L,q−1)≤q^ε，则真实J_m(L)在q对全部m均为零。完整tame子群folded AFE配截断mollifier得实际目标非零中心，物理reference只需branch非恒零；原anti-diagonal可连同其中心零所致更强pole及inner-ball误差一并处理。以e=(q−1)/g的原子网格转回native Le，合固定h给split容量对L的固定幂上界。惯性部分及更小全局界未付。"
+    },
     {
       "number": 1579,
-      "source": "notes/2026-12-10-both-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-its-brauer-pairing-at-thirty-one.md",
-      "source_blob": "4b69e91aa35b90dbba5decd804a6c057620c7f33",
+      "source": "notes/2026-12-10-the-original-marked-elliptic-cup-as-a-difference-of-two-cm-specializations-of-katos-siegel-unit-class.md",
+      "source_blob": "5f7ff658f59d166ee144b1eb480b56b1ddc04f55",
       "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
-      "title": "Both ordinary localizations of the fixed elliptic K2 class at 31",
-      "summary": "同一648旧标固定Ξ在31的第二ordinary regulator经connected-kernel真范数下降及W₂Fermat digit全19440项计算为unit；第一处已unit。全部惯性辅助p群层的两行P、Q皆群环unit，实际cup反Brauer行整满并split Kummer localization。底层同系数z_K∪η_K=−Q_K[v0]∪ν_a在每一p^a深本原；仍须控制不同的原BarT系数，未推出通常Sha上界。"
+      "title": "The original elliptic cup from two marked CM specializations of Kato's zeta element",
+      "summary": "opposite单位时，原648旧标Robert单位在全Tate塔的逆Soulé specialization整生成η；norm-compatible Steinberg符号{v0,u_n}以同原BarT系数全深给b_p[v0]∪η。两个axis partial norms无p损，精确等于同一Kato smoothed Siegel-unit zeta在同Weil组件两组CM标记的差；相对整数cohomology给实际广义Jacobian除子Kummer配对。7、13检测严格先Cor回K再用原系数local H⁰消失，不假设M_n上的Pic注入。"
+    },
+    {
+      "number": 1578,
+      "source": "notes/2026-12-10-a-single-finite-torus-quotient-for-the-physical-character-values-at-several-inert-primes.md",
+      "source_blob": "80ee7e3e072b3cc5eb397f0abe0655cbaefc3843",
+      "result": "results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md",
+      "title": "One finite torus quotient retaining all physical signed faces",
+      "summary": "原完整quaternion shell的kernel CRT标签给固定K上的整A/B，除全部含even principal分量的mixed cyclotomic因子后度<∏(p^{2h}+p)/(p+1)、B(1)=±∏(p+1)，Mahler不增；多变量真整除给bounded h时log coefficient norm=O_h(log N)。各p-face全部原odd primitive值精确；cross=0得G−F_p∈Ψ_hΛ，所有logarithmic moments同时模p^h，无随阶数阶乘损；cross>0在Hurwitz序列付h−cross。近simple pole和代表元高度仍保留。"
     }
-  ]
+  ],
+  "entries": []
 }
