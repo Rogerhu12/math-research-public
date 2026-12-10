@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：498d0b36a976f1127757de500e85c1fdcbe52858。
+最近读过 README 的提交：3516c2e35b9e9813170fb07a1d60c2da5705746f。
 
 ## 近期已证明
+
+- **R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor**（已证明）：[完整证明](results/R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor.md)。任意原旋转域、p≡5 mod 12：移去任意组非三倍偶阶真极，对初始两侧三同源 Selmer 群只做一次局部矩阵，必有 2(r₁+r₂)≤s₁+s₂+o₁+o₂−1。无极间立方假设；满秩方阵同时出现即矛盾。另给原 Frobenius 允许下可同时满秩的条件。
 
 - **R2119-full-height-and-simultaneous-depth-from-any-one-bounded-gaussian-multiplicity**（已证明）：[完整证明](results/R2119-full-height-and-simultaneous-depth-from-any-one-bounded-gaussian-multiplicity.md)。实际 K=Q(i) 时任一非零偶角的重数 ≤R 即有全高 h(J)≪ᵣp²log(2p)，含三条有理靶和立方时另三条。保留双 diamond 符号、全部有限极；同一 p 深度恰一，同域另一素数幂 Q≪ᵣ√p log^{3/4}(2p)，全极阶含 p² 或整 J 时更强。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound**（已证明）：[完整证明](results/R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound.md)。实际双符号域均为 M 的整 J：按原 Weil 符号定向，四标 halving 和局部互反确定 r_U=0、r_V=2，v₂J≥13 且 v₂U=4、v₂V=v₂J−4；3∤v₂J 时仅深因子的立方支撑就给 p≪η(1+R_V)^{1+η}。D 或 e 退化时两侧还各有单独的三进单位与负符号检验。
 
-- **R2119-a-regulator-lower-bound-at-every-rational-low-angle-of-the-actual-eisenstein-rotation**（已证明）：[完整证明](results/R2119-a-regulator-lower-bound-at-every-rational-low-angle-of-the-actual-eisenstein-rotation.md)。实际 K=M 的五种低阶有理靶 B 各有 log⁺|J|≪ᵣp log(2p(1+h(J))) Reg B。整 J 时 Reg B≫ᵣp/log p。9∣p+1 且某个 zb∼4 时，Y²=X³+p²/4、Y²=X³+p⁴/4 均恰秩一，所有非挠有理点标准高度都 ≫p/log p。
-
 ## 当前缺口和工作文件
 
-把实际偶阶极点对两侧三同源 Selmer 群的变化用到原输入；继续对可变 K 的特定剩余系统寻找消失或非消失。
+在可变 K 的同一原分支比较低三配对与二次 Hecke 系统；并从固定基上的扭曲导数界推进到可变支撑。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
