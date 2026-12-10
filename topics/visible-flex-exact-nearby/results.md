@@ -161,3 +161,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真输入各半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)：异脚原函数双向分频，完整十二组再消97，余31918。
 
 - **已证明** [R634 真频率同时换入换出](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)：放回210、新解349，现余31779，已解弱32.89、四阶263/290。
+
+- **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。

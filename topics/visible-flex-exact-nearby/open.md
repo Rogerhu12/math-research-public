@@ -12,6 +12,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[原中线全北物理解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)跨真实北转折；尚须南腿、两真帽及锁相。
+
 [同锁两真转折均精确](notes/2026-12-10-e68bc6c3-R634-both-zero-gauss-collars-at-the-original-metric-and-phase.md)仅在两条开领使Gauss恒零；全局同度量试场保原两帽和相位，余体仍须解。
 
 [完整两脚波形的同源估计](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)再减176，[分频](results/R634-pricing-the-variable-jost-error-by-its-input.md)再消208，[逐格](results/R634-the-actual-jost-deviation-on-each-signed-cell.md)再消170，[七向](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)再消16，[八向](results/R634-eight-and-nine-physical-directions-with-both-complete-optical-arms.md)再消21，[异脚](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)再消690，[半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)再消97，[重分](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)净消139，现余**31779**；当时余**31918**；当时余**32015**；当时余**32705**；当时余**32726**；当时余**32742**；当时余**32912**；当时余**33120=33123+3−6**，三控两gauge相位均在位。

@@ -1,0 +1,106 @@
+name: Nonlinear physical Cauchy graphs from the common middle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-nonlinear-both-physical-cauchy-legs.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+    steps:
+      - name: Sparse pull and both rule comparisons
+        run: |
+          set -euo pipefail
+          git clone --depth 24 --no-checkout --filter=blob:none --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" work
+          cd work
+          git sparse-checkout set --cone --sparse-index
+          git read-tree -mu HEAD
+          expected="$GITHUB_SHA"
+          git cat-file -e "$expected^{commit}" || git fetch --filter=blob:none --depth=1 origin "$expected"
+          git pull --rebase origin main
+          check() {
+            if [ "$(git rev-parse "origin/main:$1")" != "$2" ]; then
+              git diff "$2" "origin/main:$1"
+              exit 1
+            fi
+          }
+          check README.md 6ca87415936647a893e6ea85735f96498077e27f
+          check topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          mkdir -p "$RUNNER_TEMP/physics" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/result"
+          for f in r508_material_scalar.py r508_material_taylor.py r508_material_field.py r634_original_physical_curvature_slopes.py r634_physical_cauchy_graph_gate.py r634_north_physical_graph_reduction.mjs; do
+            git show "$expected:$PHYS/$f" > "$RUNNER_TEMP/physics/$f"
+          done
+          git show "$expected:topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs" > "$RUNNER_TEMP/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs"
+      - name: Recover the original signed field, true physical clock, and integrated source
+        env:
+          API_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,io,os,tarfile,urllib.request,urllib.parse,zipfile
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'inputs'
+          pins={'meta.json':'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b','jets.bin':'55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5','r607-wave-clock.json':'c6eb28248e8b582c2bbd546b21d5eede6c5f9ac228fc6a8135ea1b2e409ca599','negative-gauss-time-budgets.npz':'2108bec3c8b78f75db7dc8752d241a73500ddc6a8ff1c4a7482c33875f6afe9a'}
+          def scan(name,data,needed):
+              if not needed:return
+              if Path(name).name in needed:
+                  k=Path(name).name
+                  if hashlib.sha256(data).hexdigest()==pins[k]:
+                      (out/k).write_bytes(data);needed.remove(k)
+                  return
+              def wanted(n):return Path(n).name in needed or n.lower().endswith(('.zip','.tar','.tar.gz','.tgz'))
+              if name.lower().endswith('.zip'):
+                  with zipfile.ZipFile(io.BytesIO(data)) as z:
+                      for n in sorted(z.namelist(),key=lambda n:Path(n).name not in needed):
+                          if needed and wanted(n):scan(n,z.read(n),needed)
+              elif name.lower().endswith(('.tar','.tar.gz','.tgz')):
+                  with tarfile.open(fileobj=io.BytesIO(data),mode='r:*') as z:
+                      for h in z:
+                          if h.isfile() and needed and wanted(h.name):scan(h.name,z.extractfile(h).read(),needed)
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  ret=super().redirect_request(req,fp,code,msg,headers,newurl)
+                  if ret and urllib.parse.urlsplit(newurl).hostname!=urllib.parse.urlsplit(req.full_url).hostname:ret.remove_header('Authorization')
+                  return ret
+          op=urllib.request.build_opener(Redirect())
+          for ident,digest,needed in [(16202371315,'9204297035022fa2034f8eec1ecfe1e096fe673d930fa06c4b13c27894d4134b',{'meta.json','jets.bin'}),(16237197415,'c12b247ee93e6e59ed758408bba9dc12d53283a681308a06e0da8a8457b719e5',{'r607-wave-clock.json'}),(16244027785,'c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af',{'negative-gauss-time-budgets.npz'})]:
+              url=f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{ident}/zip"
+              req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['API_TOKEN'],'Accept':'application/vnd.github+json'})
+              with op.open(req,timeout=150) as fd:b=fd.read()
+              assert hashlib.sha256(b).hexdigest()==digest
+              scan('inputs.zip',b,needed)
+              assert not needed,needed
+          with zipfile.ZipFile(out/'gauss.zip','w') as f:f.write(out/'negative-gauss-time-budgets.npz','negative-gauss-time-budgets.npz')
+          PY
+      - name: Whole physical slopes and nonfolding comparison
+        run: |
+          set -eu
+          python -c 'import numpy' || python -m pip install numpy==2.2.6
+          d="$RUNNER_TEMP/inputs"
+          p="$RUNNER_TEMP/physics"
+          r="$RUNNER_TEMP/result"
+          python "$p/r634_original_physical_curvature_slopes.py" "$d" "$d/r607-wave-clock.json" 2048 "$r/physical-slopes.npy"
+          python - "$r/physical-slopes.npy" <<'PY'
+          import numpy as np,sys
+          a=np.load(sys.argv[1]); assert a.shape==(3484,24)
+          b=a[a[:,0]>=5.45176731631273]
+          assert np.max(b[:,2:4])<.826 and np.max(b[:,4:6])<2.569
+          assert np.sum((b[:,1]-b[:,0])*np.max(b[:,4:6],axis=1))<1.409
+          PY
+          node "$p/r634_north_physical_graph_reduction.mjs"
+          python "$p/r634_physical_cauchy_graph_gate.py" "$r/physical-slopes.npy" "$d/r607-wave-clock.json" "$d/gauss.zip" | tee "$r/nonlinear-physical-graphs.json"
+          sha256sum "$r/"*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-physical-cauchy-graphs-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7

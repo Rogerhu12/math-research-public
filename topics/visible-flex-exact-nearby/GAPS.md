@@ -87,3 +87,5 @@ R634 在原 R611 的 357 维共同坐标上保留材料根所在两单元的端�
 [R9036 的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)已过 .10059D，两开握合计直径>.2044D，真reach与反射分离在原标记族上也成立；精确改正须同时保留这些门。相邻 R9036 在自己的材料点配准定义下达到数值目标，同一数值族的材料位移比大于 .10060，reach 比大于 .10221，整面度量相对误差至多 $6.002\times10^{-12}$。本题的位移由固定握持下的整像 Hausdorff 距离定义，且要求同一固定度量下误差为零。[R9036 原结果](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)
 
 R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Theorem A 保持内盘与外帽逐点固定。将这一路转为本题还须在同一精确图上证明 $\delta_{\rm hold}/D\ge .05$ 及其余几何门，整体缩放不改变该比值。Ghomi–Qiu–Raffaelli–Zhang 的正亏格构造给定同一度量下的多张嵌入，其 Theorem 1.1 后明确留下连续一参数族问题。[Hu, Theorem A](https://hexagonmath.org/2611.00534v1) · [Ghomi 等，§1、§4.3](https://arxiv.org/html/2611.17269v1)
+
+[原中线全北真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)已过北根；须验同一南腿，两真帽与相位仍是边界条件。

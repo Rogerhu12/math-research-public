@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：75986d4d0b0b26e20bd05a05e00f6414b3a12379。
+最近读规：4872b8ea54004db1e1998926e31f1a11f521f6c6。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -76,3 +76,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 两真输入各半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)：异脚原函数双向分频，完整十二组再消97，余31918。
 
 - **已证明** [R634 真频率同时换入换出](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)：放回210、新解349，现余31779，已解弱32.89、四阶263/290。
+
+- **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。
