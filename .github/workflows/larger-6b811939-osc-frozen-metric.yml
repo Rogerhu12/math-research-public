@@ -1,4 +1,4 @@
-name: Develop the whole two-mirror torus in its marked harmonic coordinates
+name: Read the original shared source paths and execute the outstanding mirror shape input
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,12 +13,6 @@ jobs:
       matrix:
         include:
           - {driver: quarter_screw_whole_mirror_curvature_measure.py, args: '0', word: mirrorCurvatureMeasure0}
-          - {driver: quarter_screw_whole_mirror_curvature_measure.py, args: '1', word: mirrorCurvatureMeasure1}
-          - {driver: quarter_screw_whole_mirror_curvature_measure.py, args: '2', word: mirrorCurvatureMeasure2}
-          - {driver: quarter_screw_mirror_modulus_control.py, args: '0', word: mirrorDirectedModulus0}
-          - {driver: quarter_screw_mirror_modulus_control.py, args: '1', word: mirrorDirectedModulus1}
-          - {driver: quarter_screw_mirror_modulus_control.py, args: '2', word: mirrorDirectedModulus2}
-          - {driver: quarter_screw_mirror_modulus_control.py, args: '3', word: mirrorDirectedModulus3}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -51,7 +45,7 @@ jobs:
         if: matrix.word == 'mirrorCurvatureMeasure0'
         shell: bash
         run: |
-          git ls-tree -r HEAD -- topics/visible-flex-larger-amplitude/scripts | rg '55c597235d003ac9ae75e9d6b482113f21d36fb2|65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc|a3ddaf1316495a751aa02f2cfe503302ead49afd|45fadc4cd328c29787e1ba73ba82ca222994a5d9|0cedb92f0a07457c0a62accfff7d686d739344fe' || test "$?" = 1
+          git ls-tree -r HEAD -- topics/visible-flex-larger-amplitude/scripts | grep -E '55c597235d003ac9ae75e9d6b482113f21d36fb2|65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc|a3ddaf1316495a751aa02f2cfe503302ead49afd|45fadc4cd328c29787e1ba73ba82ca222994a5d9|0cedb92f0a07457c0a62accfff7d686d739344fe' || test "$?" = 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
