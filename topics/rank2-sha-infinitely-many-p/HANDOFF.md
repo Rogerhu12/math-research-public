@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ada7698892ccce58aedd278c2ba3001e7f701224
+最近读过的提交：7e0b24935ad8a3cc86153cac0108ce50e706deb4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1642补证：A single finite column compression for the full exterior denominator
-
-一枚实际代数行列式同时实现所有指定素位的最小赋值，保留完整外部分母。[完整证明](results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md)。
 
 ### R1643：One rotation on a free Selmer module and its first pairing
 
@@ -85,3 +81,7 @@
 ### R1651：A no-loss Heegner flag in every residual dimension
 
 任意剩余维数下，真实初始阶给出原Sha[p]维数上界；指数不增的导子旗标逐次给出一组基及末端迹零簇的整个主部消失。[完整证明](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md)。
+
+### R1652：Terminal Heegner lines and the exact localization rank
+
+原p挠维数为n时至少实现p的n减一次方条末端线；正号的全局可达局部维数为n减原余秩再减该线在有限商的维数。[完整证明](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md)。

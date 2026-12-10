@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1652（Terminal Heegner lines and the exact localization rank）**。原p挠维数为n时至少实现p的n减一次方条末端线；正号的全局可达局部维数为n减原余秩再减该线在有限商的维数。[完整证明](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md)。
+
 - **R1651（A no-loss Heegner flag in every residual dimension）**。任意剩余维数下，真实初始阶给出原Sha[p]维数上界；指数不增的导子旗标逐次给出一组基及末端迹零簇的整个主部消失。[完整证明](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md)。
 
 - **R1650（The full three-conductor primaries and the exact localization depth）**。三导子所有好斜率的通常主部有同一表示。允许的正号局部线可整体实现恰等于原主部有限，且非零局部化所需阶数恰比原指数多一层。[完整证明](results/R1650-the-three-conductor-primaries-and-the-localization-depth.md)。
