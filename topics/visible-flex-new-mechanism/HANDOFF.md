@@ -17,9 +17,9 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## A root：全相真控与两条数值线
 
-[前H](notes/2026-12-10-handoff-before-the-smooth-nonlinear-control-of-the-complete-phase-interval.md)保源与前结。74783d44初U球D₀<9.741/reach≥.975，全盘+整外圈+柱全期共g、双向球.975，若补闭则同端两宏>2.9821382/.0913；H5.89闭合反例不再用。平出口αⱼ=jβⱼ；负带整窗双前沿线响Cᵏ稠密但整段纯相高频指数代价。[全相真控](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)负带自由口有限点位置/标架/曲率任意有限阶独立光滑相位函数，邻近真非线性、内部共g、三侧真接。续整边与补域全时，不能外截断动相。
+[前H](notes/2026-12-10-handoff-before-the-smooth-nonlinear-control-of-the-complete-phase-interval.md)保源与前结。74783d44初U球D₀<9.741/reach≥.975，全盘+整外圈+柱全期共g、双向球.975，若补闭则同端两宏>2.9821382/.0913；H5.89闭合反例不再用。平出口αⱼ=jβⱼ；负带整窗双前沿线响Cᵏ稠密但整段纯相高频指数代价。[全相真控](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)负带自由口有限点位置/标架/曲率任意有限阶独立光滑相位函数，邻近真非线性、内部共g、三侧真接。[固定g新桥](results/R940-an-exact-six-degree-bridge-matches-two-moving-open-end-patches-without-changing-the-installed-U-metric.md)全相独立动各出口并接整开片，须补两长边及余材。
 
-[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；48517100839首日志longdouble失败、零步；d8f13b7e续取c515固定全g、3级嵌套XYZ实价，811×952守卫，第四网1369×1424不参与选步。
+[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；48517100839首日志longdouble失败、零步；d8f13b7e/48519064622续取c515固定全g、3级嵌套XYZ实价，811×952守卫，第四网1369×1424不参与选步。
 
 初球[真硬g₀](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)48497095494/art16376464588 f349/报告2a9fe789全证D₀<2.857591946、reach≥.286。误钟d780退。604硬与柱过；圆初量规一个对齐下双硬柱<.8123，需外帽宏标；非圆自移须其自体D₀与管。
 

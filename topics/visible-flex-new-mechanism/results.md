@@ -134,3 +134,5 @@
 - [五档实际两峰物步与独立仿射、奇法支持试验](results/R940-the-two-peak-physical-period-change-and-the-positive-affine-odd-support-trials-leave-their-respective-torus-worlds-unchanged.md)。两个原生分别保留各自父体，已价期、固定靶全谱与工件齐全。[两端同动的两签四元数有限锥](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)。
 
 - [真实首末两仿射的两签凸位移窗](results/R940-two-independently-affine-surface-endpoints-have-a-six-dimensional-convex-lower-motion-window-for-each-orthogonal-sign.md)。固定协方差的迹上界与一项六阶块约束处理小奇值，真实初末材料点另用有向四元数矩阵复核。
+
+- [原U球固定g的六自由度连接带](results/R940-an-exact-six-degree-bridge-matches-two-moving-open-end-patches-without-changing-the-installed-U-metric.md)：有法曲率中心线的两类旋量满秩，横向负带方程给统一正宽；可任调多个出口小位姿，接两端整开片。
