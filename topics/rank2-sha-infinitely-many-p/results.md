@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1738（The exact central-value valuation on the two-inert-prime pencil）**。两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
+
 - **R1737（A test with one tame cyclic direction and a bound on the original exponent）**。用一条驯循环方向逐次检验双导数。独立通过的泛函给出原主部每层维数和整个指数的上界。[完整证明](results/R1737-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md)。
 
 - **R1736（Eventual units on every wild cylinder after the full trivial tame projection）**。每个固定的充分大普通素数，完整平凡驯投影后，所有充分深野筒的两行质量及一阶行列式均为单位。[完整证明](results/R1736-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md)。

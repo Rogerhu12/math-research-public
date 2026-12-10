@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e7d5d064ccef002a07fec0f73e061908f5772e5a
+最近读过的提交：ddf3e5271c3575d918e3acff5d2372e417d01782
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1731：The relative norm primary group in the closed pencil is annihilated by every line norm
-
-额外次数为零的双循环域中，相对范数簇整个通常主部被每个方向的范数杀掉。[完整证明](results/R1731-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md)。
-
 ### R1732：The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil
 
 同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。[完整证明](results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md)。
@@ -55,3 +51,7 @@
 ### R1737：A test with one tame cyclic direction and a bound on the original exponent
 
 用一条驯循环方向逐次检验双导数。独立通过的泛函给出原主部每层维数和整个指数的上界。[完整证明](results/R1737-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md)。
+
+### R1738：The exact central-value valuation on the two-inert-prime pencil
+
+两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
