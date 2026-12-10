@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8ff3810c64ea10e70e97a03e74832b04c1c6a002
+最近读过的提交：3d652cd5584faa7b388029fef0d80e9b88101705
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1719：Every high wild character over a fixed tame split field has an actual point
-
-在固定的分裂辅助域上，每个足够高的反分圆角色与每个辅助角色的组合都出现真实点。[完整证明](results/R1719-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md)。
-
 ### R1720：One high wild point orbit represents every original Selmer class at each prescribed precision
 
 普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。[完整证明](results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)。
@@ -55,3 +51,7 @@
 ### R1725：Independent logarithmic periods at every finite depth of the actual ordinary tangent
 
 逐一保留每个原野前缀，在每个有限深度给出独立对数周期及上一射线层比较。[完整证明](results/R1725-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md)。
+
+### R1726：Gauss sums as equivariant centers of the complete ordinary first-level expansion
+
+用实际 Gauss 和选择等变展开中心，保留原普通精度并消去逆元的外素分母。[完整证明](results/R1726-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md)。

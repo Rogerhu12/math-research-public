@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1726（Gauss sums as equivariant centers of the complete ordinary first-level expansion）**。用实际 Gauss 和选择等变展开中心，保留原普通精度并消去逆元的外素分母。[完整证明](results/R1726-gauss-sums-as-equivariant-centers-of-the-complete-ordinary-first-level-expansion.md)。
+
 - **R1725（Independent logarithmic periods at every finite depth of the actual ordinary tangent）**。逐一保留每个原野前缀，在每个有限深度给出独立对数周期及上一射线层比较。[完整证明](results/R1725-independent-logarithmic-periods-at-every-finite-depth-of-the-actual-ordinary-tangent.md)。
 
 - **R1724（Transcendence of the marked first logarithmic term at every sufficiently large ordinary prime）**。每个充分大的普通素数，原标记首个完整对数项超越，仍须控制无穷修正。[完整证明](results/R1724-transcendence-of-the-marked-first-logarithmic-term-at-every-sufficiently-large-ordinary-prime.md)。
