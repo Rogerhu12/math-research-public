@@ -1,0 +1,11 @@
+# Reproducing the completed 13-port output
+
+The original 13-port computation terminated with exit code 0 on 2026-11-12, exec chunk 810fcd. Its three input objects and the unchanged mathematical result, source hashes, command, original elapsed time and peak RSS remain in the [original run manifest](2026-11-12-tail-outer-restored-run-manifest.json). The [interface note](2026-11-12-tail-outer-strong-m20-interface.md) records the mathematical scope of that finite result. The 109-endpoint and exact-root jobs were separate unexecuted successors.
+
+The original 319136-byte output is preserved in the initial historical snapshot 8ef38046e8b04adc6da1093c0730e1fc8747c2c9. Commit 03ca068fc1f9beed30299084704a8080372dd2ab removed its insignificant JSON whitespace, preserving every number and string token. The 212078-byte compact copy has SHA-256 4cf3380d06e00873ac170a17e98532ff0e5d80bbfd1645ceca26999fe6afe183. The [machine-readable manifest](../scripts/20261210-port-recovery/manifest.json) pins the primary, both serializations, the source and the nine exact generator or input objects. The original run's mathematical digest omits only elapsed time and RSS. The source computation and exact CLI are preserved independently of the compact file.
+
+For a byte-exact restoration, use a partial clone containing the stated historical commit. If needed, fetch it using ordinary git fetch --filter=blob:none origin 8ef38046e8b04adc6da1093c0730e1fc8747c2c9. From the repository root run
+
+    python3 topics/visible-flex-larger-amplitude/scripts/20261210-port-recovery/restore.py --repo . --manifest topics/visible-flex-larger-amplitude/scripts/20261210-port-recovery/manifest.json --dest /path/to/disposable-checkout
+
+The restorer reads the original scientific result, verifies its normalized mathematical digest, verifies all pinned source and input hashes, and applies the historical token-preserving serialization. It checks both SHA-256 and Git blob identity before writing the old consumer path. It neither launches the solver nor overwrites an existing different file. To recompute the science, use the original run manifest's argv with its frozen input snapshot and original numerical dependencies. A fresh scientific run has its own actual elapsed time and RSS.
