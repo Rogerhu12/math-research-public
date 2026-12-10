@@ -1,0 +1,8 @@
+{
+  "source_commit": "3e06659bda13f4a8c287dca090e82bd34a17aa73",
+  "retained_current_manifest": "results/runs/48455453980/extension-1-H040-return105-continue-588-field-with-preserved-synchronous-frame/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 62297,
+  "tracked_directory_before_bytes": 198885494,
+  "registry_sha256": "9df47c3c85330da6f239970ad8747bd11a93d319a2b88bbb3a98ec9756f8b2c7"
+}
