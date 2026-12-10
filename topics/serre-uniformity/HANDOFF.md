@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ab6b4fcae6628fcca86c2c798e0eade9f6b5d5b5。
+最近读过 README 的提交：f46af8179169ce6881a2ef871c156700cf000bd8。
 
 ## 近期已证明
+
+- **R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level**（已证明）：[完整证明](results/R2119-a-single-original-prime-forces-full-rotation-support-at-almost-every-small-auxiliary-cm-level.md)。任意实际 p、J、K，取 d≤p^{1/3} 素数且 pd≡3 mod4。除 p^{o(1)} 个 d，层 (pd)²、域 Q√−pd 的整个类扭轨同时出现每个允许 p 旋转。共同范数中 a/d 的标签跨不同域也不重复，适用于整 J。
 
 - **R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost**（已证明）：[完整证明](results/R2119-an-off-diagonal-weil-sum-forces-primitive-rotations-at-a-pole-with-only-a-divisor-count-cost.md)。缺本原阶或环类商本原阶时，(∑a) log den J /p² ≪1+ω(p+1)，∑a 为平方根固定区间不同原始范数之和。Weil 型取非对角值，消掉恒等项和共同 Gauss 分母，范数高度无需 log p。对每个指定三标号同时成立。
 
@@ -20,12 +22,10 @@
 
 - **R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension**（已证明）：[完整证明](results/R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension.md)。实高度占比有正下界时（含整 J），每个大旋转同时出现两种三次取向与对换符号，含 3|m。在每个 d|[L₀:K]、d≥p^{1/2+ε} 的环类子域上得近 d 倍维数的秩，三标域包含于 L 时无需另扩域，否则合成后双倍。
 
-- **R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point**（已证明）：[完整证明](results/R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point.md)。p≡5 mod8，带号 4p 的实际扭根号恰为 −(−1/P)，P 为奇宽奇极乘积。原二降的范数 p 类总存在。R2097 已排除两种野型，先前两套矩阵仅计算辅助扭。全部整 J 为负号，正号必有奇数个 3 mod4 奇宽极且 Selmer 维数≥3。
-
 ## 当前缺口和工作文件
 
-剩余极点必须有足够多不同阶因子或稀疏的分裂素。两者还可同时存在，亦须排除全支撑。
+已越过固定辅助层的全支撑障碍。新族在原曲线两层射影域上，尚须处理非可解的 d 层表示或由其相互关系限制原点。
 
-代入固定区间计数的稀疏例外定理。继续消去 ω(p+1) 与实际无界域的损失。
+把 d 层标记的不可约性用于实际子域上的大秩，并从互异 a/d 的几何继续扩大范围。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
