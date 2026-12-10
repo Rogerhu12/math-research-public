@@ -4,7 +4,7 @@
 
 固定原 E137/E219、Q 上 usual Kummer。G1：无穷不同 study p 至少一条完整 Sha[p∞] 有限。G2：同一条几乎所有 p 的 Sha[p]=0，并证其余完整主部有限。**G1/G2 均 OPEN，持续研究。** root 唯一 git/API/issue writer，三子代理研究/互审。题 README、母题和指定私有来源只读。
 
-[至 R301 完整交接](HANDOFF-through-R57-301-and-source91-request.md)逐字保前轮，递归保最初三停会 H/log、全部 prefix issue、六渠道文献、R1082/R1084、所有旧读点和完整公式。不重做已登记结论；未公认外证须本题内完整证明，Lean 只用主定理相符且无额外公理者。最近完整六渠道为 Source88；Source89–91仅仓库增量。Source92外部增量正在查，不提前认领完成。
+[至 R301 完整交接](HANDOFF-through-R57-301-and-source91-request.md)逐字保前轮，递归保最初三停会 H/log、全部 prefix issue、六渠道文献、R1082/R1084、所有旧读点和完整公式。不重做已登记结论；未公认外证须本题内完整证明，Lean 只用主定理相符且无额外公理者。Source92已完成六渠道外部增量，完整报告及两scope注见下；Source89–91是仓库增量。
 
 [结果索引](results.md)、[缺口](open.md)、[回执](notes/publication-receipts-r296-onward.md)。私有新读内容公开只记metadata；被拒R265私有审计及旧本地提交绝不发布。
 
@@ -32,9 +32,17 @@ R300原Robert unit、Rubin break1 Kummer扩张及full class/idele界给bad的fou
 
 同标亦给c8fa TheoremB的K_(p,2)模p恒0：其三个jet相加必须取消，fixed cubic sideband非零不改变此点。root全文8767B revision及全部新peer/旧table/mother低项；两reviewers核phase、factor2和actual系数。提交/issue真SHA只在实际成功后写回执。
 
+## R303：原第二读数的全二点留数
+
+[完整证明](results/R57-three-hundred-third-supplement-the-second-original-mixed-reading-as-a-global-two-point-residue.md)给原正包完整两变量exchange，保Gaussian phase并用R302低项消去；构造rational H及精确T-translation的Witt多项式。第二jet经Cartier后，**(2K_(2p,3))^(1/p)=−1/2 Σa_Q^(1/p) Res_T(g_Q φ_(-Q′)″ω)**，保持所有低极部。
+
+真实最高极阶3(p−1)，每old Q系数2χ_Q′(λ)x_Q′φ_Q′(T)非零，finite Fourier保证至少一个old deck极不消；这不证明完整留数非零。root/global全文16516B核，继续计算全部Witt交叉项。
+
+Source92 [六渠道报告](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)核10Dec arXiv57titles、Tao/Wan/zurVerth主定理、已刊同时整除、Hexagon、Zenodo注册及作者/openai仓库；未发现原无限p定理。Zenodo直接403，仅DataCite注册。[完整section scope](notes/source92-the-fixed-poincare-section-and-full-depth-local-divisibility.md)及[原old-deck Cartier](notes/source92-cartier-at-other-marks-of-the-original-section.md)注明确原投影与整纤维区别，非新G1机制；root全文11076/5342/5620B审。
+
 ## 已核先权与当前研究边界
 
-母R1082 dbda48dc/b3eb2676与4ec5e805 R2 faf2508a已经给两曲pure任意finite-depth/正整数权的whole usual bound。拟议pure全深稿已移出新结果队列；强Honda两strings也仅其可逆整三角换坐标。Jaswal作者2026-12-09统一114页稿Th1.2/§6亦有mixed全深整数点界；root已读intro、正在核§6；不凭未公认外文假设新全局定理。
+母R1082 dbda48dc/b3eb2676与4ec5e805 R2 faf2508a已经给两曲pure任意finite-depth/正整数权的whole usual bound。拟议pure全深稿已移出新结果队列；强Honda两strings也仅其可逆整三角换坐标。Jaswal作者2026-12-09统一114页稿Th1.2/§6亦有mixed全深整数点界；root已读intro、§6的完整Prop6.4陈述、对应Kummer比较和Th1.2全部证明，未声称全文114页/整个§6都读；不凭未公认外文假设新全局定理。
 
 mixed full-matrix/Gauss系数filtration及Cassels末pair估计的完整独立稿已双审，但也是既有valuation/overconvergent tail的短推论，不另冒新whole机制。两个真实analytic series间显式unit可作校准注。当前主任务仍为原两个global periods/leading digits在无限study p的独立输入，非堆叠等价判据。合成域双target、genus参考和AST已有旧结论者直接用。
 
@@ -48,13 +56,13 @@ mixed full-matrix/Gauss系数filtration及Cassels末pair估计的完整独立稿
 - private_pull_observed_utc: 2026-12-10 05:49:56 UTC
 - native_public_read_commit: f5c8257bb046727fb645e19730c9308f96cd6237
 - native_public_pull_observed_utc: 2026-12-10 06:10:03 UTC
-- api_public_read_commit: 1d7fb7a155ab37b1a8f064e54e5b04502ac6438b
-- api_public_read_observed_utc: 2026-12-10 05:38:58 UTC (not a literal pull)
+- api_public_read_commit: cbd691eb1a981e92672aef47e62b4b2ba92d481f
+- api_public_read_observed_utc: 2026-12-10 06:45:23 UTC (not a literal pull)
 
 [Source91 exact scope](notes/source91-actual-sync-and-read-scope.md)：run48466934693 attempt3/job148931645610双actual成功，root完整7386B日志读，三rules同clean，next private≤06:49:56。公开121commits/245 native叶、母19/本topic25的14141B audit root全读；新c8fa全文审，prefix三issue新增全部读。私22entries仅484698d4变：新H5622字符全读、旧log62708全文前缀核同、全部新增789字符读；QUEUE/route同，公开仅metadata。
 
 ## 环境、发布与持续约束
 
-R301 math04a5efc88b7328de14b8002e38cfc0926f54b1e9/mainbb8a9465c9ffc25ee916646c9c22479175197e4c/#85-7576519696。此前回执全保notes/archive。R302早先注册脚本语法错未写入；随后0B draft因ENOSPC无内容，不曾commit。只清本会failed readonly Source90 clone；完整研究稿保留。06:03前后host重连使tmp/shm稿丢，原8767B由代理缓存逐字恢复至持久盘，SHA29953309…9476核同。
+R302 mathaaf026f2211cba2aee2224bbe593f97ec90fb2aa/mainfaa1e3b85d98a5851cf7e3041b91b89056aaed5c/#85-7576989515/#84-7576995861。此前回执全保notes/archive。R302早先注册脚本语法错未写入；随后0B draft因ENOSPC无内容，不曾commit。只清本会failed readonly Source90 clone；完整研究稿保留。06:03前后host重连使tmp/shm稿丢，原8767B由代理缓存逐字恢复至持久盘，SHA29953309…9476核同。
 
-PAT仅瞬时CLI，不存文件。normal pull/rebase/push；nFF立即循环，每pull核README，双actual至少每小时。不把API或失败pull作actual。H<10KB/open<30KB/单文<100KB/log每条≤5行。两终点未完成，持续执行。
+06:21:24 primary限流后全队停GitHub请求，06:41:24根重试原R297只读成功。Source93重跑既有metadata-only job，待新actual日志。R303原生注册首文件因ENOSPC成0B，未改H或commit；0B输出已移除，完整16516B源保留。依根§8/17完整小文本API登记，不冒actual pull。\n\nPAT仅瞬时CLI，不存文件。normal pull/rebase/push；nFF立即循环，每pull核README，双actual至少每小时。不把API或失败pull作actual。H<10KB/open<30KB/单文<100KB/log每条≤5行。两终点未完成，持续执行。

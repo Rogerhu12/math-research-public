@@ -119,3 +119,5 @@ R300付原usual bad的fourth precision，含r=ℓ3/s4边界；b_N∈p³及b_N/p�
 R301已给whole local U≅O²的真整primitive坐标W0/W1。原bad迫W0 p⁴/W1 p³，保全两marked rows、σ后的同unit及四term精度。未知是global rank1 unit line在这真local格中的指定位置；local两test primitive不能代global primitive，仍须原digits独立低估值。
 
 R302保全actual Honda shear及sigma极项，D2=2u^-2 K_(2p,3)^p modp；旧whole table给vD2≥s−2。第一K_(p,2)在两原曲线恒0，peer完整jet和因此相消；fixed cubic项不能代第二digit。pure/mixed全finite-depth及相应坐标界先权已恢复，不另作新机制。仍须第二完整系数或同原period在无限不同p独立低估值/非零。
+
+R303已将真正第二K写为全二点留数，并保精确T-Witt translation。全部old-character最高极至少一处不消，但其与dual φ″配出的完整留数仍可能零。接着求完整低极/交叉项及原period跨p输入；不得把全old-fiber的Cartier单位或最高极当原multiplicative投影非零。Source92再次核六渠道无原无限p定理。
