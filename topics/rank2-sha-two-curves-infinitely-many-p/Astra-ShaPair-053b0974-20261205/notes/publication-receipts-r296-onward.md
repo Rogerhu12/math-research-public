@@ -178,3 +178,5 @@
 - R353 proof 8d8dbf890829b040a158a5fa2b33c29dbef9b5b2, main 0df78026e94bf48b256c9037b916278c7b7abecc (remote proof exact).
 
 - R354 proof 2bdb3d87f737f9a8ffa847e7f1f6273a8d6e1bfb, main 28d80df355c731839479f717205114ff2b69b02f (remote proof exact), #85 comment 7584194625.
+
+- R355 proof 79e3b58ca8e0535bdfe5087ccc9493145504e0a7, main 40227a9daf7afd7c23134e246d6feb0dce4d306a (remote proof exact), #85 comment 7584271787.

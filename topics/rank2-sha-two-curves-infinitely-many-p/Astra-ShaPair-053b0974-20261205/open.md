@@ -94,3 +94,6 @@ These forced primary factors are lower bounds. Need to exclude simultaneous N^4 
 
 ### R355: 同一对有限群的配对把原 Selmer 深度加倍
 须在 R354 的无界列表控制配对之差的根，已知同一低层群或各自的阶不能替代相对位置。 [R355](results/R57-three-hundred-fifty-fifth-supplement-two-finite-middle-weight-pairings-and-double-the-original-selmer-depth.md).
+
+### R356: 每条原曲线固定同一个权二形式，遍及全部大分裂素数
+待控制固定第一槽与固定乘积下的两条原投影；六个余项为零不强迫其任一非零。 [R356](results/R57-three-hundred-fifty-sixth-supplement-one-fixed-weight-two-form-for-each-original-curve-at-every-large-ordinary-prime.md).

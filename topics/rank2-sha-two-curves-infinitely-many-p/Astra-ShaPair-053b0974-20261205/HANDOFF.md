@@ -22,6 +22,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-fifth-supplement-two-finite-middle-weight-pairings-and-double-the-original-selmer-depth.md)：R354 同一 t,2t 的有限群配对限制为 C₁,C₂；原通常完整配对为 2C₁−C₂，根恰是 Sel_{N²} 经 [N] 的像。两类素数所有幂同步，得至 2m 全部长度计数。
 
+## R356：每条原曲线固定同一个权二形式，遍及全部大分裂素数
+
+[全证](results/R57-three-hundred-fifty-sixth-supplement-one-fixed-weight-two-form-for-each-original-curve-at-every-large-ordinary-prime.md)：第一槽固定为 θ(ψ_d ξ₈₉^c)，另两槽之积恒为 ξ₈₉。两曲共用权一对，六个余项全群消失。χ₈₉(p)=−1 时甚至可从固定有限表选；另半仍 q≤(1+o(1))log p。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

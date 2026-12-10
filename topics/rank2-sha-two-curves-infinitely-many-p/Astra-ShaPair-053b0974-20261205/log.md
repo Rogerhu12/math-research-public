@@ -385,3 +385,6 @@ Use a canonical rational integral CM generator to recover arbitrary prime-to-S m
 
 ### R355 — 同一对有限群的配对把原 Selmer 深度加倍
 Two marked finite middle-weight pairings recover the usual elliptic pairing on Sel_N, the image of Sel_{N²} and all elementary lengths truncated at twice the depth, simultaneously for both prime types.
+
+### R356 — 每条原曲线固定同一个权二形式，遍及全部大分裂素数
+One fixed first slot per curve and one shared pair of finite slots with fixed product suffice at every large ordinary prime, with all six companion groups zero. A fixed finite list suffices for the negative quadratic sign.
