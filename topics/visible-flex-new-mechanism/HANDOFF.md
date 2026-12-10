@@ -6,21 +6,11 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真推进和整盘共度量
+## A root　真肩和整盘共度量
 
-[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/d34aae6f0a44cef1ad6874373bd67205150344f8/topics/visible-flex-new-mechanism/HANDOFF.md)。[正盘](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)须跨层同时配对；[极投影负层](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)用[峰导数](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)反求。单圆座另已上整盘无镜求解。下方同解独谱.088307、焦1.02020，按字面二喷定位。
+[前序计算与证明](https://github.com/Rogerhu12/math-research-public/blob/fc74872bbdcc3fff87a1c2b809bff55903f6cd6c/topics/visible-flex-new-mechanism/HANDOFF.md)。[双镜实肩](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)谱6.75e−9内，帽.088354且焦1.0202，已加局部自由度。[同心单座](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md)谱.0878454焦1.01514，允许变号。正盘十交点层总量全过、最优配对欠.01470，用[角商通量](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md)改真肩。
 
-[联解两肩真盘](notes/2026-12-10-a-coupled-meridian-update-buys-real-gram-reduction-at-the-cost-of-an-interior-focal-maximum-near-the-outlet.md)。
-
-[两末口实算](notes/2026-12-10-both-actual-multicell-mouths-pay-every-total-level-charge-while-both-tip-windows-still-have-negative-degree.md)：两新口六总量均过，整高极平移仍−1，短镜余−.00662/−.03237。
-
-[实际拼接](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)：肩带谱6.75e−9内，帽谱.0883543且漏焦，改盘内位置。
-
-[无镜整帽](notes/2026-12-10-the-single-seat-whole-disk-with-free-center-and-tilt-ends-up-near-the-axis-with-a-negative-polar-determinant.md)：497664点谱.119711、焦1.07795，极点负曲率，试新同心强弧。
-
-[同心整盘](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md) 谱.0878454、焦1.01514、极正，内盘仍变号。
-
-[角商守恒](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md) 同一入口须满足每个正层外通量≥0，签名能量量化负带负担。
+[十交点实层](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
