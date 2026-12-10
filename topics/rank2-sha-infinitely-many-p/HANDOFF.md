@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：119b4a656557525c311c873e691bce6d27e4430a
+最近读过的提交：d66652d2c23239a5dae30d6ecf73af291f01451f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,10 +27,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1705：A primitive Pfaffian divides the first actual split moment
-
-真实分裂首项有原始 Pfaffian 因子，最小阶为原 p 挠维数加非负偶数。此界在 q−1 的无穷多大素因子上成立。[完整证明](results/R1705-a-primitive-pfaffian-divides-the-first-actual-split-moment.md)。
 
 ### R1706：The split excess is the exact terminal inert order
 
@@ -59,3 +55,7 @@
 ### R1712：The exact dimension of both signs on the full split Veronese field
 
 在完整 Veronese 双循环域计算剩余 Selmer 维数及两个约化符号的挠维数，无须角色均有点。[完整证明](results/R1712-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md)。
+
+### R1713：The integral point lattice of a split Veronese pencil with constant excess factor
+
+额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。[完整证明](results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md)。

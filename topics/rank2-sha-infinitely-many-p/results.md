@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1713（The integral point lattice of a split Veronese pencil with constant excess factor）**。额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。[完整证明](results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md)。
+
 - **R1712（The exact dimension of both signs on the full split Veronese field）**。在完整 Veronese 双循环域计算剩余 Selmer 维数及两个约化符号的挠维数，无须角色均有点。[完整证明](results/R1712-the-full-field-selmer-group-of-a-split-veronese-pencil-and-its-two-reduced-sign-dimensions.md)。
 
 - **R1711（An alternating presentation over the full split group algebra）**。整个初等交换分裂域的剩余 Selmer 群是群环上的交替矩阵核，首两个区块就是线性行和二次障碍。[完整证明](results/R1711-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md)。
