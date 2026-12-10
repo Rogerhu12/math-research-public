@@ -42,13 +42,22 @@ def solve(n,c,ws,out):
         H=r*J*v[:,2:5];Hz=r*(Jp*v[:,2:5]+J*Tz);Hzz=r*(-kz*J*v[:,2:5]+2*Jp*Tz+J*Tzz)
         return np.array([integral(H,central),integral(Hz,V.mean(axis=0)),integral(Hzz,zv[:,5:8].mean(axis=0))])
     nodes=np.unique(np.r_[np.linspace(0,.32,c['cells']+1),.002,.003,.12,.24,end]);z=0.;stored=[];count=0
+    reached=[];lastY=Y.copy();failed=None
     for zn in nodes:
         while z<zn-1e-15:
             J=radial.sol(z)[0];speed=np.max((abs(Y[:,1])+np.sqrt(abs(K(z))))/(J*rho*(base[:,0]+Y[:,0])));h=min(c['cfl']*2*np.pi/(n*max(speed,.1)),.32/96,zn-z)
             a,ac=rhs(z,Y);b,bc=rhs(z+h/2,Y+h*a/2);d,dc=rhs(z+h/2,Y+h*b/2);e,ec=rhs(z+h,Y+h*d)
-            Y+=h*(a+2*b+2*d+e)/6;central+=h*(ac+2*bc+2*dc+ec)/6;z+=h;count+=1
-            if not np.all(np.isfinite(Y)) or np.min(base[:,0]+Y[:,0])<.01:raise ArithmeticError('new full shape lost regularity')
-        z=float(zn);stored.append(profile(z,Y))
+            nextY=Y+h*(a+2*b+2*d+e)/6
+            if not np.all(np.isfinite(nextY)) or np.min(base[:,0]+nextY[:,0])<.01:
+                failed=dict(z=z+h,kmin=float(np.nanmin(base[:,0]+nextY[:,0])),k_before=float(np.min(base[:,0]+Y[:,0])),mmax=float(np.max(abs(Y[:,1]))),step=h);break
+            Y=nextY;central+=h*(ac+2*bc+2*dc+ec)/6;z+=h;count+=1
+        if failed:break
+        z=float(zn);stored.append(profile(z,Y));reached.append(z);lastY=Y.copy()
+        if len(stored)%8==1:
+            print(json.dumps(dict(n=n,accepted=z,kmin=float(np.min(base[:,0]+Y[:,0])),mmax=float(np.max(abs(Y[:,1]))))),flush=True)
+    if failed:print(json.dumps(dict(n=n,stopped=failed,recovered_z=reached[-1],initial_constants=[ws.d,ws.R,ws.A,ws.B])),flush=True)
+    if len(reached)<2:return None
+    nodes=np.asarray(reached);Y=lastY
     P=np.asarray(stored);M=2*n;off=.341;u=(np.arange(M)+off)*2*np.pi/M
     R,dr,N,T=theta_data(u,ws.d);Ga=ws.xy(u);Gt=R[:,None]*T;Gtt=dr[:,None]*T-R[:,None]*N
     x=np.arcsin(abs(np.cos(u)));sg=np.sign(np.sin(u));O=np.c_[np.zeros(M),sg*(ws.B-ws.R),np.zeros(M)]
@@ -85,7 +94,7 @@ def solve(n,c,ws,out):
             if i==len(nodes)-2 and s==1:rim=six
     worst=max(records,key=lambda a:a['relative_gram']);wf=max(records,key=lambda a:a['r_kappa']);wsu=min(records,key=lambda a:a['support']);wr=max(records,key=lambda a:a['point_radius'])
     name=out/f"waist-split-beta-shared-full-belt-{n}.npz";np.savez_compressed(name,residual_shared_jets=P,nodes=nodes,terminal_state=base+Y,waist_constants=[ws.A,ws.B,ws.R,ws.d],rim_sample=rim,offset=off,profile=[.32,.52,6,.205,.04],fractions=[.2005,.2025,.002,.003])
-    rec=dict(n=n,radial_cells=len(nodes)-1,steps=count,rows=len(records),worst_gram=worst,worst_focal=wf,worst_support=wsu,worst_point=wr,terminal=records[-1],full_member=hashlib.sha256(name.read_bytes()).hexdigest())
+    rec=dict(n=n,radial_cells=len(nodes)-1,steps=count,rows=len(records),worst_gram=worst,worst_focal=wf,worst_support=wsu,worst_point=wr,terminal=records[-1],stopped=failed,full_member=hashlib.sha256(name.read_bytes()).hexdigest())
     print(json.dumps(rec),flush=True);(out/f"independent-full-belt-{n}.json").write_text(json.dumps(dict(summary=rec,prices=records),allow_nan=False));return rec
 def main():
     c=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True,parents=True);ws=Waist()
