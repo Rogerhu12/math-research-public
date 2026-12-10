@@ -1,7 +1,7 @@
 """Accepted radial changes of the actual fifth waist movie, with one induced initial metric."""
 from fractions import Fraction
 from itertools import combinations, product
-from math import isqrt
+from math import isqrt,comb
 from pathlib import Path
 import json
 import sys
@@ -270,14 +270,255 @@ def route_gaps(world,t,y,v,base,B,dB):
         records.append(dict(endpoints=pts[i,[0,-1]].tolist(),sampled_excess_at_one_ppm=float(gap(1e-6)[i]),sampled_epsilon_threshold=lo))
     return records
 
+def eliminate_independent_azimuths(M,ids,Z,y,v,matrices):
+    """Eliminate the whole common SPD tensor, its scale, and every phase angular covector."""
+    import math
+    sites=[]
+    angles=2*np.pi*np.arange(48)/48
+    ab=np.array([(r*np.cos(t),r*np.sin(t)) for r in np.linspace(0.,1.,9) for t in angles])
+    def peak(q,points):
+        a,b=points.T;s=q[None,:,0]+q[None,:,2]+a[:,None]*(q[None,:,0]-q[None,:,2])+2*b[:,None]*q[None,:,1]
+        det=q[:,0]*q[:,2]-q[:,1]**2
+        m=(s+np.sqrt(np.maximum(0,s*s-4*(1-a*a-b*b)[:,None]*det)))/2
+        hi=m.max(axis=1);lo=m.min(axis=1)
+        return (hi-lo)/np.maximum(hi+lo,1.e-24)
+    for j,mat in enumerate(M):
+        G=mat.mean(axis=0);a,b,c=G[0,0],G[0,1],G[1,1]
+        if a<=0 or c-b*b/a<1.e-10*a:continue
+        e=round(.5*np.log2(a/(c-b*b/a)));d=2.**e
+        Q=np.array([[1.,-d*b/a],[0.,d]]);N=Q.T@mat@Q
+        arr=N[:,[0,0,1],[0,1,1]];values=peak(arr,ab);k=int(np.argmin(values))
+        sites.append((float(values[k]),j,e,ab[k].tolist()))
+    ranked=[]
+    for _,j,e,start in sorted(sites,reverse=True)[:14]:
+        site=int(ids[j]);jets=Z[site,:,:3];raw=matrices(jets)
+        a=sum(r[0] for r in raw);b=sum(r[1] for r in raw);d=Fraction(2)**int(e);k=-d*b/a
+        q=[(a,k*a+d*b,k*k*a+2*k*d*b+d*d*c) for a,b,c in raw]
+        arr=np.array(q,float)
+        ray=np.asarray(start)
+        from scipy.optimize import minimize
+        fit=minimize(lambda z:float(peak(arr,np.array([z]))[0]),ray,constraints=[dict(type='ineq',fun=lambda z:1.-z@z)],method='SLSQP',options={'ftol':1.e-11,'maxiter':72})
+        seed=fit.x if np.all(np.isfinite(fit.x)) else ray
+        seed=seed/max(1.,np.linalg.norm(seed));value=float(peak(arr,np.array([seed]))[0])
+        ranked.append((value,site,raw,q,k,d,seed))
+    def root_bounds(f):
+        if f<0:raise ArithmeticError('negative discriminant for actual symmetric two-dimensional meridian pencil')
+        p=1<<58;k=math.isqrt((f.numerator*p*p)//f.denominator)
+        return Fraction(k,p),Fraction(k+1,p)
+    answers=[]
+    for value,site,raw,q,k,d,seed in sorted(ranked,key=lambda row:-row[0])[:4]:
+        if value<2.e-6:continue
+        jets=Z[site,:,:3];det=[a*c-b*b for a,b,c in q];cache={}
+        def point(a,b):
+            key=a,b
+            if key not in cache:
+                vals=[]
+                for (A,B,C),D in zip(q,det):
+                    tr=(1+a)*A+(1-a)*C+2*b*B;rad=tr*tr-4*(1-a*a-b*b)*D
+                    l,h=root_bounds(rad);vals.append(((tr+l)/2,(tr+h)/2))
+                cache[key]=vals
+            return cache[key]
+        def run(target,cap):
+            stack=[(Fraction(0),Fraction(0),Fraction(1),0)]
+            worst=None;count=0;deep=0
+            while stack:
+                a,b,h,depth=stack.pop()
+                if max(0,abs(a)-h)**2+max(0,abs(b)-h)**2>1:continue
+                vals=point(a,b);err=[(A+C)*3*h/2 for A,B,C in q]
+                lo=max(z[0]-e for z,e in zip(vals,err));hi=min(z[1]+e for z,e in zip(vals,err))
+                gap=(1-target)*lo-(1+target)*hi;count+=1;deep=max(deep,depth)
+                if gap>0:
+                    worst=gap if worst is None else min(worst,gap)
+                elif depth>=12 or count>=cap:return None
+                else:
+                    h/=2;stack.extend((a+i*h,b+j*h,h,depth+1) for i in (-1,1) for j in (-1,1))
+            return count,deep,worst
+        target=Fraction(1,10**6);coarse=run(target,4500);best=None
+        if coarse is not None:
+            for ratio in (.75,.5,.25):
+                e=Fraction(int(value*ratio*(1<<22)),1<<22)
+                if e<=target:continue
+                r=run(e,4500)
+                if r is not None:best=(e,r);break
+            if best is None:best=(target,coarse)
+        tol=None
+        if coarse is not None:
+            for exponent in range(4,54):
+                delta=Fraction(1,1<<exponent);E=[]
+                for jj in jets:
+                    fr=lambda q:Fraction.from_float(float(q));r=max(map(abs,map(fr,jj[0,:2])))
+                    if 2*delta>=r:break
+                    p=[sum(map(abs,map(fr,t[:2]))) for t in jj[1:3]];h=[abs(fr(t[2])) for t in jj[1:3]]
+                    u=[2*delta+4*delta*s/r for s in p]
+                    E.append(sum(u[i]*p[j]+u[j]*p[i]+u[i]*u[j]+delta*(h[i]+h[j]+delta) for i in (0,1) for j in (0,1)))
+                if len(E)==len(q) and 4*(1+k*k+d*d)*max(E)<coarse[2]:tol=exponent;break
+        aa,bb=seed;Pg=np.array([[1+aa,bb],[bb,1-aa]])
+        T=np.array([[1.,float(k)],[0.,float(d)]])
+        actual=T@Pg@T.T
+        ans=dict(material=[float(y[site]),float(v[site])],approximate_minimax=value,approximate_inverse_gram_shape=actual.tolist(),
+                 exact_congruence=[[1,str(k)],[0,str(d)]],attained_family_jet_components=jets.tolist(),
+                 directed_literal_lower=(str(best[0]) if best else None),visited_boxes=(best[1][0] if best else 0),
+                 maximum_box_depth=(best[1][1] if best else None),true_jet_component_tolerance_for_1ppm_exponent=tol)
+        answers.append(ans)
+    return answers
+
+def full_direction_meridian_cover(Z,y,v):
+    """Check every line in each material tangent plane for a retained critical phase."""
+    w=Z[:,:,0,:2];s2=np.sum(w*w,axis=-1);ids=np.flatnonzero(np.all(s2>1.e-9,axis=1))
+    if not len(ids):return dict(selected=[])
+    t=Z[ids,:,1:3];d=np.einsum('nki,nkji->nkj',w[ids],t[:,:,:,:2])/np.sqrt(s2[ids])[:,:,None]
+    M=d[:,:,:,None]*d[:,:,None,:]+t[:,:,:,2,None]*t[:,:,None,:,2]
+    angles=np.arange(360)*np.pi/360;dirs=np.stack((np.cos(angles),np.sin(angles)),axis=-1)
+    form=np.einsum('di,nkij,dj->nkd',dirs,M,dirs)
+    top=form.max(axis=1,keepdims=True);rel=(top-form)/np.maximum(top+form,1.e-300)
+    idx=np.argmin(rel,axis=-1);base=np.take_along_axis(rel,idx[:,:,None],axis=-1)[:,:,0]
+    def matrices(jets):
+        rows=[]
+        for p in jets:
+            x,y=map(lambda a:Fraction.from_float(float(a)),p[0,:2]);ss=x*x+y*y
+            R=[[Fraction.from_float(float(a)) for a in q] for q in p[1:3]]
+            h=[x*q[0]+y*q[1] for q in R]
+            rows.append([h[i]*h[j]/ss+R[i][2]*R[j][2] for i,j in ((0,0),(0,1),(1,1))])
+        return rows
+    def cover(items,i,e):
+        A=[[(1-e)*a-(1+e)*b for a,b in zip(q,items[i])] for q in items]
+        leaves=[]
+        def split(rev,left,right,depth):
+            for j,(a,b,c) in enumerate(A):
+                if rev:a,c=c,a
+                m=min((a+2*b*l+c*l*l) for l in (left,right))
+                if c>0 and c*left < -b < c*right:m=min(m,a-b*b/c)
+                if m>0:
+                    leaves.append([rev,int(left*(1<<12)),int(right*(1<<12)),j]);return True
+            if depth==12:return False
+            mid=(left+right)/2
+            return split(rev,left,mid,depth+1) and split(rev,mid,right,depth+1)
+        if all(split(r,Fraction(-1),Fraction(1),0) for r in (0,1)):return leaves
+        return None
+    selected=[];seen=set();nt=Z.shape[1]
+    for flat in np.argsort(base.ravel())[::-1]:
+        j,i=divmod(int(flat),nt);site=int(ids[j]);candidate=float(base[j,i])
+        if candidate<2.e-6 or len(selected)>=4 or len(seen)>=16:break
+        if site in seen:continue
+        seen.add(site);data=Z[site,:,:3];items=matrices(data);den=1<<22
+        lo=0;hi=min(den-1,int(np.ceil(candidate*den)));cert=None
+        for _ in range(18):
+            if hi<=lo:break
+            m=(lo+hi+1)//2;ans=cover(items,i,Fraction(m,den))
+            if ans is None:hi=m-1
+            else:lo=m;cert=ans
+        if not cert:continue
+        target=Fraction(1,10**6);margins=[];witness_tolerance=None
+        for rev,ll,rr,k in cert:
+            left,right=Fraction(ll,4096),Fraction(rr,4096)
+            a,b,c=[(1-target)*u-(1+target)*v for u,v in zip(items[k],items[i])]
+            if rev:a,c=c,a
+            score=min(a+2*b*l+c*l*l for l in (left,right))
+            if c>0 and c*left < -b < c*right:score=min(score,a-b*b/c)
+            margins.append((k,score))
+        for exponent in range(4,54):
+            e=Fraction(1,1<<exponent);errors=[]
+            for datum in data:
+                fr=lambda x:Fraction.from_float(float(x));r0=max(map(abs,map(fr,datum[0,:2])))
+                if 2*e>=r0:break
+                xy=[sum(map(abs,map(fr,row[:2]))) for row in datum[1:3]]
+                h=[abs(fr(row[2])) for row in datum[1:3]];B=[2*e+4*e*c/r0 for c in xy]
+                errors.append(sum(B[p]*xy[q]+B[q]*xy[p]+B[p]*B[q]+e*(h[p]+h[q]+e)
+                                  for p in range(2) for q in range(2)))
+            if len(errors)==nt and all(margin>(1-target)*errors[k]+(1+target)*errors[i] for k,margin in margins):
+                witness_tolerance=exponent;break
+        selected.append(dict(material=[float(y[site]),float(v[site])],phase=int(i),direction=dirs[idx[j,i]].tolist(),
+                             true_jet_component_tolerance_for_1ppm_exponent=witness_tolerance,
+                             reference_peak=float(base[j,i]),lower=[lo,22],two_chart_leaves_over_4096=cert,
+                             literal_position_and_tangents=data.tolist()))
+    return dict(selected=selected,literal_binary_world=True,all_projective_directions_checked_for_selected_rows=True,
+                completely_eliminated_metric=eliminate_independent_azimuths(M,ids,Z,y,v,matrices))
+
+def five_phase_meridian_circuits(phase_jets,y,v):
+    # One common (unknown) SPD tensor is eliminated, with arbitrary per-phase azimuth derivatives.
+    from itertools import combinations,permutations
+    Z=np.stack(phase_jets,axis=1);x=Z[:,:,0,:2];ss=np.sum(x*x,axis=2)
+    ok=np.all(ss>1e-9,axis=1)
+    if not np.any(ok):return dict(unresolved='no common regular rotation-axis chart')
+    z=Z[ok];x=x[ok];ids=np.flatnonzero(ok);T=z[:,:,1:3];p=np.einsum('nti,ntji->ntj',x,T[:,:,:,:2])
+    dz=T[:,:,:,2];M=p[:,:,:,None]*p[:,:,None,:]/ss[ok,:,None,None]+dz[:,:,:,None]*dz[:,:,None,:]
+    A=np.stack((M[:,:,0,0],2*M[:,:,0,1],M[:,:,1,1],np.linalg.det(M)),axis=2)
+    norms=np.max(abs(A),axis=1);A=A/np.where(norms>0.,norms,1.)[:,None,:]
+    best=[]
+    for subset in combinations(range(z.shape[1]),5):
+        Q=A[:,subset,:]
+        d=np.stack([(-1)**k*np.linalg.det(np.delete(Q,k,axis=1)) for k in range(5)],axis=1)
+        den=np.sum(abs(d),axis=1);score=np.where(den>1e-12,abs(np.sum(d,axis=1))/np.maximum(den,1e-30),0.)
+        for j in np.argsort(score)[-4:]:
+            if score[j]>1e-8:best.append((float(score[j]),int(ids[j]),subset))
+    def determinant(Q):
+        val=Fraction()
+        for perm in permutations(range(4)):
+            a=Fraction((-1)**sum(perm[i]>perm[j] for i in range(4) for j in range(i+1,4)))
+            for i,j in enumerate(perm):a*=Q[i][j]
+            val+=a
+        return val
+    def certified_input_tolerance(source,yref,margin):
+        from flint import ctx,arb
+        from r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap import ar,hull
+        ctx.prec=max(ctx.prec,192);target=ar(Fraction(1,10**6));weight=[ar(w) for w in yref]
+        if not ar(margin)>target:return None
+        for exponent in range(4,54):
+            err=ar(Fraction(1,1<<exponent));box=lambda v:hull(ar(float(v))-err,ar(float(v))+err)
+            trace=[];area=[];valid=True
+            for Z in source:
+                x,y,_=map(box,Z[0]);ss=x*x+y*y
+                if not ss>0:valid=False;break
+                tang=[list(map(box,row)) for row in Z[1:3]];p=[x*v[0]+y*v[1] for v in tang];h=[v[2] for v in tang]
+                trace.append([p[i]*p[j]/ss+h[i]*h[j] for i,j in ((0,0),(0,1),(1,1))])
+                area.append((p[0]*h[1]-p[1]*h[0])**2/ss)
+            if not valid:continue
+            a,b,c=[sum((row[j] for row in trace),arb(0))/5 for j in range(3)]
+            m=((a*c-b*b)/(a+c)).lower() if a+c>0 else arb(0)
+            if not m>0:continue
+            bound=(1+target)/m;res=[abs(sum((w*row[j] for w,row in zip(weight,trace)),arb(0))).upper() for j in range(3)]
+            d=abs(sum((w*a for w,a in zip(weight,area)),arb(0))).upper()
+            if ar(margin)>target+bound*(res[0]+2*res[1]+res[2])+bound**2*d:
+                return dict(every_world_position_and_first_derivative_component_radius='2^-'+str(exponent),
+                            target_epsilon='1/1000000',conditional_on_all_five_true_jet_enclosures=True)
+        return None
+    exact=[];used=set()
+    for _,site,subset in sorted(best,reverse=True):
+        if site in used:continue
+        used.add(site);rows=[];selected=Z[site,list(subset),:3]
+        for st in selected:
+            x,y0,h=(Fraction.from_float(float(w)) for w in st[0]);s=x*x+y0*y0
+            if not s>0:raise ArithmeticError('a selected azimuth circuit lies on the axis')
+            T=[[Fraction.from_float(float(w)) for w in a] for a in st[1:3]]
+            p=[x*d[0]+y0*d[1] for d in T]
+            a,b,c=[p[i]*p[j]/s+T[i][2]*T[j][2] for i,j in ((0,0),(0,1),(1,1))]
+            rows.append([a,2*b,c,a*c-b*b])
+        arms=[(-1)**k*determinant(rows[:k]+rows[k+1:]) for k in range(5)]
+        den=sum(map(abs,arms))
+        if not den:continue
+        if any(sum(w*row[j] for w,row in zip(arms,rows)) for j in range(4)):raise ArithmeticError('nonzero exact angular circuit residual')
+        value=abs(sum(arms))/den;floor=(value.numerator*(1<<50))//value.denominator
+        exact.append(dict(material=[float(y[site]),float(v[site])],times=[float(TIMES[j]) for j in subset],
+                          true_world_literal_first_jet_input=selected.tolist(),signs=[1 if a>0 else -1 if a<0 else 0 for a in arms],
+                          exact_literal_lower_dyadic=[int(floor),50],certified_joint_jet_tolerance=certified_input_tolerance(selected,[a/den for a in arms],value),approximate_normalized_cofactor=[float(a/den) for a in arms]))
+        if len(exact)==5:break
+    return dict(source='literal rounded physical two coframe rows at five times, with arbitrary common SPD and each unrestricted azimuth angle',
+                regular_material_sites=len(ids),five_time_subsets=int(comb(z.shape[1],5)),selected=exact,
+                entire_analytic_world_jet_enclosure=False,all_angle_critical_phase=full_direction_meridian_cover(Z,y,v))
+
+def sampled_meridian_circuits(world):
+    y,v=np.meshgrid(np.linspace(.12,.88,9),(np.arange(17)+.283)/17,indexing='ij');y=y.ravel();v=v.ravel()
+    return five_phase_meridian_circuits([common(world,float(t),y,v)[0] for t in TIMES],y,v)
+
 def angular_check(world,kept,field=None):
     mesh=np.meshgrid(np.linspace(.12,.88,9),(np.arange(17)+.283)/17,indexing='ij');y,v=[x.ravel() for x in mesh]
     base,_=common(world,0.,y,v);g=base[:,1:3]@base[:,1:3].swapaxes(1,2);R0,B0,dB0=rays(base)
     p=R0[:,1:3]/R0[:,0,None];A=B0+p[:,:,None]*p[:,None,:]
     H0=R0[:,[3,4,4,5]].reshape(-1,2,2)/R0[:,0,None,None]-p[:,:,None]*p[:,None,:]
-    forms=[B0];angles=[];Hess=[];registered=[];solid_angle=[];jet_error=0.;guide=[np.zeros(field.n)] if field else None
+    phase_jets=[base];forms=[B0];angles=[];Hess=[];registered=[];solid_angle=[];jet_error=0.;guide=[np.zeros(field.n)] if field else None
     for ti in range(1,len(TIMES)):
         t=float(TIMES[ti]);z,xy=common(world,t,y,v);R,B,dB=rays(z);ell,_=finite_minimum(g,B)
+        phase_jets.append(z)
         regular=(np.linalg.det(B0)>1e-14)&(np.linalg.det(B)>1e-14)
         if np.any(regular):
             jac=np.sqrt(np.linalg.det(B[regular])/np.linalg.det(B0[regular]))
@@ -356,7 +597,7 @@ def angular_check(world,kept,field=None):
     for q in best[:10]:
         for ti,x in zip((2,4,6),registered):kept.setdefault(float(TIMES[ti]),set()).add(tuple(x[q['site']]))
     return dict(full_sites=len(y),jet_fd_error=jet_error,regular_test_sites=len(best),angular_shell=shell,
-                symmetric_hessian=best[:10],four_phase_ball=circle,fixed_initial_metric=angles,solid_angle_extremum_samples=solid_angle,quadrature_is_directed=False),np.array(guide) if field else None
+                symmetric_hessian=best[:10],four_phase_ball=circle,fixed_initial_metric=angles,solid_angle_extremum_samples=solid_angle,retained_meridian_five_phase_circuits=five_phase_meridian_circuits(phase_jets,y,v),quadrature_is_directed=False),np.array(guide) if field else None
 
 def sphere_angle_integrals(world,nr=17,nu=59):
     """Finite quadrature on both caps and the cylindrical waist, in fixed material coordinates."""
@@ -511,9 +752,15 @@ def main(root,aux,out):
         if trust<.003:break
     route=FiberRoutes(parent,field,data,18);V,P,end=audit(c,route,35,63,195,(27,71),21)
     record.update(independent=end,coef=c.tolist(),proof=field.proof(c),all_waist_paths=boundary_path_envelope(P,rim,V))
+    save()
     minimum_factor=1+sum(Q(float(a))*min(Fraction(),min(map(Q,row.tolist()))) for a,row in zip(field.amplitude,c[0].reshape(-1,field.m)))
     record['actual_initial_radius_lower']=str(inner*max(Fraction(),minimum_factor))
-    record['final_ray_test'],_=test_rays(V,None);save()
+    if np.any(c):record['final_ray_test'],_=test_rays(V,None)
+    else:record['final_ray_test']=record['initial_ray_test']
+    save()
+    if not record['final_ray_test'].get('retained_meridian_five_phase_circuits'):
+        try:record['final_ray_test']['retained_meridian_five_phase_circuits']=sampled_meridian_circuits(V)
+        except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:record['final_ray_test']['retained_meridian_five_phase_circuits']={'unresolved':str(exc)}
     try:record['entire_two_caps_and_cylinder_angular_integrals']=sphere_angle_integrals(V)
     except (ArithmeticError,ValueError,np.linalg.LinAlgError) as exc:record['entire_two_caps_and_cylinder_angular_integrals']={'unresolved':str(exc)}
     save()
