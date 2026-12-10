@@ -1,8 +1,8 @@
-name: Screen the chiral parabolic chord and construct a longer whole positive disk
+name: Match the complete chiral squared-distance Cauchy data with a free radial metric
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-lengthen-the-positive-chiral-reference-after-pricing-the-true-parabolic-long-axis-chord.json
+      - topics/visible-flex-new-mechanism/computations/20261210-solve-the-long-positive-disk-with-the-true-three-scalar-cauchy-traces-and-free-radial-metric.json
 permissions:
   contents: read
   actions: read
@@ -14,23 +14,30 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_complete_chiral_squared_distance_cauchy_trace_while_varying_one_positive_radial_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/scripts/r940_screen_the_true_long_axis_chord_and_its_two_end_tangent_cost_before_lengthening_the_chiral_positive_disk.py
-            /topics/visible-flex-new-mechanism/computations/20261210-lengthen-the-positive-chiral-reference-after-pricing-the-true-parabolic-long-axis-chord.json
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_squared_distance_dirichlet_equation_on_the_new_full_positive_chiral_disk.py
+            /topics/visible-flex-new-mechanism/computations/20261210-solve-the-long-positive-disk-with-the-true-three-scalar-cauchy-traces-and-free-radial-metric.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48435933553
-          name: complete-chiral-parabolic-radial-reference
-          path: input
+          run-id: 48437176021
+          name: long-positive-chiral-reference-and-long-axis-price
+          path: input/ref
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48432933528
+          name: actual-classical-chiral-parabolic-port-and-its-geometric-bounds
+          path: input/port
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_screen_the_true_long_axis_chord_and_its_two_end_tangent_cost_before_lengthening_the_chiral_positive_disk.py topics/visible-flex-new-mechanism/computations/20261210-lengthen-the-positive-chiral-reference-after-pricing-the-true-parabolic-long-axis-chord.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_match_the_complete_chiral_squared_distance_cauchy_trace_while_varying_one_positive_radial_metric.py topics/visible-flex-new-mechanism/computations/20261210-solve-the-long-positive-disk-with-the-true-three-scalar-cauchy-traces-and-free-radial-metric.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: long-positive-chiral-reference-and-long-axis-price
+          name: complete-clamped-parabolic-disk-response
           path: report/
