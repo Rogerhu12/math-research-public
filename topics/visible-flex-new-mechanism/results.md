@@ -4,7 +4,7 @@
 
 - [卷盘的运动非径小片、双足与整管](results/R940-a-short-rolled-disk-carries-a-moving-nonradial-cap-of-finite-positive-and-negative-curvature-with-a-complete-two-sided-tube.md)。早期短盘在任意闭补面下被两足排除；新盘裸体上有真正活动的正负曲率凹片，整时 reach 至少 .9748、初径至多 9.746，终相两号材料幅均超过 .3D₀，外环固定度量仍待接合。
 
-- [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。
+- [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。在非轴材料点，所有时刻的方位一导、共同张量及其尺度可完全消去，剩一个闭圆盘上的最大特征值比；逐盒及真实喷容差给必要谱界。
 
 - [第四个平行环面的正尺度与真实法球](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)。同一冻结张量的有限峰为 .34998135，两侧终端材料幅度及去标幅有严格下界；同物的连续厚度尚欠。
 
@@ -317,7 +317,7 @@
 - R940 已证明 [螺旋换向](results/R940-reversing-the-helical-torsion-before-both-mirrors-lifts-the-low-meridian-while-keeping-the-sweep-and-all-waist-normal-balls.md) 轴V_z>.687，扫长1.354强迫标差>.801，带滚球.270；闭物需D₀<2.65、H>.46。
 - R940 已证明 [两镜共径](results/R940-two-physical-mirror-geodesics-constrain-one-angular-radius-by-a-linear-curvature-budget-and-a-boundary-moment-test.md) 共同J须满足弦下界和小曲率两侧线性界，极三喷由双径终曲率给出。
 
-- R940 已验证 [第五球全时有符号转角与跨腰路网](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。五个实际整腰步骤将独网谱降到 $.63476934$，给出全腰任意重标的路网和滚动宽度必要窗。
+- R940 已验证 [第五球全时有符号转角与跨腰路网](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。五个实际整腰步骤将独网谱降到 $.63476934$，给出全腰任意重标的路网和滚动宽度必要窗。用已有真实相邻弦校准两端法角后，部分长于双管径的弦仍可给有向内距上界。
 
 - R940 已证明 [双端外续](results/R940-continuing-both-ends-of-a-short-chord-gives-a-sharp-oblique-gap-for-a-moving-off-axis-spindle-disk.md) 轴外盘远距时sin l≥2r/(1+r)，排R2.7,l2.44,r.608。
 - R940 已证明 [长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
