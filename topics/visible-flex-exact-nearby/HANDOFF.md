@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：349bf656b38b9fcde04155c42feaddeae10076d7。
+最近读规：0dc63af2f1adf88fb38755285e014479cdd5157e。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -70,3 +70,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 跨带分段的反复传播](results/R634-the-repeated-action-inside-the-dynamic-partition.md)，再消409、放回26，余30157，已解弱33.13、四阶263/291。
 
 - **已证明** [R634 原中线贯穿两真根的物理非线性解](notes/2026-12-10-e68bc6c3-R634-one-physical-zero-gauss-graph-between-the-two-actual-turns.md)，原锁两侧倒密度>.188413/.191314，标架误差<.00084456/.00011235，开初值亦过双根。
+
+- **已证明** [R643 同一闭球面两共振缝和非特征活动口](results/R643-two-resonant-circles-on-a-single-closed-reference.md)，同一对称闭基面上两固定盘各自的真等距族均延过中央整圈，初始接合已成。
