@@ -1,14 +1,16 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T06:00:43.467227+00:00。未完成，继续闭题。**
-[截至45343的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/45343e1dcfbfef06fbc309c72cc7f85325c79ae7/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T06:45:33.647913+00:00。未完成，继续闭题。**
+[截至21031的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/21031a656218c537f6c67b506eb6dbba12c53b95/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T06:00:43.467227+00:00@5bcbac9f3cf0fae3b5b8ca955441aa4bc8ce4a36**，两规diff空；下次实际pull不迟于一小时。
-05:16后host502时接口逐head核两规/整题tree保全，不冒原生pull；恢复后已回原生，非快进即rebase成功。共享空间与/tmp反复失效已改为稳定极小sparse工作树；所有科学源、输出与原输入哈希固定，恢复原输入不重原PDE。整题按完整不可变tree与每次精确delta计数，不遗漏sparse外数据。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T06:45:33.647913+00:00@cbd691eb1a981e92672aef47e62b4b2ba92d481f**，两规diff空；下次实际pull不迟于一小时。
+06:17–06:38 host502/REST403；恢复后每次nonff即pull/rebase，06:46 host再离线。三次成功实际pull见台账，ENOSPC中断的失败不冒作pull；已保全本地提交，接口核fresh两规/整题后补交。共享空间与/tmp反复失效已改为稳定极小sparse工作树；所有科学源、输出与原输入哈希固定，恢复原输入不重原PDE。整题按完整不可变tree与每次精确delta计数，不遗漏sparse外数据。
+
+原四输入恢复CI48483974256成功，actualpull06:01:19.767595113Z@0d3efa785f8595993d05d7e1abc4ef0b4dc01764；两规同上，root已读日志，原SHA全同。root此前实际pull06:41:43@8193d190fb0ad4260fc367f02153527142c9991f、06:42:09@ee18c0f8448fe7d029bff243c8271ee709765bbc，连上方06:45均diff空。
 
 ## 固定对象和四个真正缺口
 
@@ -38,8 +40,10 @@
 [两闭方向/全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)原4119/25weak/六真行/phase全保，F/R det<−1.9329958132e−8、逆<22667；低ζ仍H¹域。[指定原源](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)selected Hilbert逆<1.219307e11、yFR<3.070240e−11、总ξ<1.887840e−7；literal高八槽<.000791964410。原粗annular0/4119失败保留；selected局部价格不代全源。
 [两完整真极盘](notes/2026-12-10-e68bc6c3-R633-observations-on-both-complete-physical-polar-disks.md)八槽南<.000172522375、北<.000884307439；各ray先用自己的原真权，CI48461396290实际复现。[两个cut](notes/2026-12-10-e68bc6c3-R633-one-sided-jets-at-both-physical-polar-interfaces.md)一侧八槽<.000156238/.000509174不证明旧场C²匹配。[新闭C²代表](notes/2026-12-10-e68bc6c3-R633-a-closed-representative-across-both-polar-interfaces.md)盘内.001 Hermite保height/参数/双gauge/phase，新盘八槽<.000213654/.000694849，完整H¹′新增<3.654e−14；这是新approx，未改原exact图。
 [2032整源](notes/2026-12-10-e68bc6c3-R633-the-complete-source-on-the-shared-material-element.md)八槽max<.000732608、CI48470479730同4b0caaeb…。[P5真补项](notes/2026-12-10-e68bc6c3-R633-the-radial-complement-of-the-complete-material-response.md)精确核|m|<.028、L1<.00766，CI48476214684同6c0c48…，原失败/14次实pull全部保。
-[两真转折与七元完整源](notes/2026-12-10-e68bc6c3-R633-the-full-material-source-on-both-turning-elements.md)原13观测、709实Fourier箱/8192格Bernstein、PAP Wiener gap/33真核保全部Gauss/高波/ηκ/gauge/χF。1216三Hess<.000800518/.000180855/.000060790，3159<.000332799/.000175960/.000051589，3035/3080同过，连2032五处。原0/141/4118失败未删；完整6232B JSON cc71dc78…3566c经CI48480571589的23原ZIP/49pin逐字复现，actualpull05:34:33@d7ea3eb3已核。新的外端Green/七高度以及全4119角观测正在逐项审接，未把待审数当完成强球。
+[两真转折与七元完整源](notes/2026-12-10-e68bc6c3-R633-the-full-material-source-on-both-turning-elements.md)原13观测、709实Fourier箱/8192格Bernstein、PAP Wiener gap/33真核保全部Gauss/高波/ηκ/gauge/χF。1216三Hess<.000800518/.000180855/.000060790，3159<.000332799/.000175960/.000051589，3035/3080同过，连2032五处。原七元失败和6232B实JSON/CI48480571589逐字复现保前证。[三真实外端比较](notes/2026-12-10-e68bc6c3-R633-a-Dirichlet-comparison-on-the-physical-exterior-elements.md)保全弱Gauss/两端/P5补项/七高度/33核及high/参数/gauge/phase；0/141/4118三个Hess分别<(.000969931,.000361700,.000236171)/(.000039918,.000140255,.000020335)/(.000506801,.000406054,.000182392)，连前五处共八元。6002B九分支实JSON39da2e…9189与两独立WF已存；52分片/102原图覆盖4119，19pilot实重测，17脉冲元3142..3158完整旧价保留另补。仅指定源已测元，不代全源/uniform球/全逆。
 
 ## 同零族与几何
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
+
+API rule/tree check 2026-12-10 06:51:24 UTC @94f2abc66b43e81f7f5c72f96ff4e152d5acf3c7; not a native pull.
