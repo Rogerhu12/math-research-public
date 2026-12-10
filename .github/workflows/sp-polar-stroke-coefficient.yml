@@ -1,0 +1,62 @@
+name: Enclose the required second-order start of the finite polar stroke
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths:
+      - .github/workflows/sp-polar-stroke-coefficient.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact_polar_caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Pull main and read all current governing instructions
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=1c6fe832825e42c18a717c7c261dc273bbbbeeef
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff "$base" HEAD -- "$p"
+            cat "$p" >/dev/null
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrate on the fixed R1594 root box
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/broad_parabolic_meridian_23.py" > broad_parabolic_meridian_23.py
+          test "$(git hash-object broad_parabolic_meridian_23.py)" = 2d66c5185d5579feccc32026e3e92006649cc8f2
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/two_drop_sphere_23.py" > two_drop_sphere_23.py
+          test "$(git hash-object two_drop_sphere_23.py)" = edd05ccaf2c3592e08ad833ee6223ea408c6e572
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/smooth_normal_drop_controls.py" > smooth_normal_drop_controls.py
+          test "$(git hash-object smooth_normal_drop_controls.py)" = 48bb710849baab2ee736d8b53528fb64f8b913f8
+          git -C "$GITHUB_WORKSPACE" show "HEAD:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_thick_two_mode_root.py" > finite_thick_two_mode_root.py
+          test "$(git hash-object finite_thick_two_mode_root.py)" = 06960fad87443010332a754c96af8ced6a5199b7
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/polar_stroke_coefficient.py" > polar_stroke_coefficient.py
+          test "$(git hash-object polar_stroke_coefficient.py)" = df5acb7b7b6b7e2cef2f4aac798c669221b2ae4d
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python polar_stroke_coefficient.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sp-physical-second-stroke
+          path: ${{ runner.temp }}/polar_coefficient_native
+          if-no-files-found: error
