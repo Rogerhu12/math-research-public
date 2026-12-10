@@ -50,7 +50,7 @@ class ContactSupport(Support):
         bp=mul(mul(dx(z),inv(co)),inv(vu))
         return dict(azimuth_for_clock=ph,b=np.arcsin(nv[:,2]),bp=bp[0,:,0],bpp=mul(dx(bp),inv(vu))[0,:,0],C=angular(C[:3],vu[:3])[:,:,0],
             X=x[0],T=T[0],V=V[0],N=nv,k=k[0,:,0],q=q[0,:,0],Xphi=angular(x[:3],vu[:3]),
-            Vphi=angular(V[:3],vu[:3])[1],parameter=u,azspeed=vu[0,:,0],azimuth_root_error=float(abs(np.angle(np.exp(1j*(np.arctan2(nv[:,1],nv[:,0])-ph)))).max()))
+            Vphi=angular(V[:3],vu[:3])[1],parameter=u,azspeed=vu[0,:,0],angular_root_error=float(abs(np.angle(np.exp(1j*(np.arctan2(nv[:,1],nv[:,0])-ph)))).max()))
     def world(self,phi,y,bdy=None,regular=False):
         b=bdy if bdy is not None else self.boundary(phi)
         v=b["b"]+y;co=np.cos(v);si=np.sin(v);n,ev,ep=sphere(phi,v)
@@ -270,11 +270,17 @@ def main():
         "actual-complete-spherical-support-cap-and-parabolic-boundary.npz","angular-primitive-single-position-chiral-shoulder.npz")]
     ids=[hashlib.sha256(f.read_bytes()).hexdigest() for f in files];assert ids[0].startswith("924e27") and ids[2].startswith("604788")
     pa,old,core=map(np.load,files);S=ContactSupport(pa,old,cfg);rows=[]
+    prev=next(inp.rglob("completed-positive-normal-domain.json"),None)
+    previous=json.loads(prev.read_text()) if prev is not None else {}
     for nd,n,off in cfg["grids"]:
         u=(np.arange(n)+off)*TAU/n
-        geo=geometry(S,u,nd);print(json.dumps(dict(normal_domain=geo,grid=[nd,n])),flush=True)
+        if previous.get("members")==ids and previous.get("grid")==[nd,n] and cfg.get("resume_normal_run")==48447205585:
+            geo=previous["domain"];print("Recovered the completed normal-domain grid from 48447205585",flush=True)
+        else:geo=geometry(S,u,nd)
+        print(json.dumps(dict(normal_domain=geo,grid=[nd,n])),flush=True)
         (out/"completed-positive-normal-domain.json").write_text(json.dumps(dict(members=ids,grid=[nd,n],domain=geo)))
         c=[collar(S,core,u,k) for k in cfg["hard_rows"]]
+        (out/"completed-physical-connectors.json").write_text(json.dumps(dict(grid=[nd,n],connectors=c)))
         world,mem=material(S,u,nd,cfg);row=dict(grid=[nd,n,off],normal=geo,collars=c,material=world);rows.append(row)
         for method,solve in [("arc_redistribution",lambda:arclength_price(mem,S,cfg)),("harmonic_disk",lambda:harmonic_price(mem))]:
             try:row[method]=solve()

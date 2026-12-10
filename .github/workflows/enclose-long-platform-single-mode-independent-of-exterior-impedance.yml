@@ -54,6 +54,12 @@ jobs:
           run-id: 48434208481
           name: angular-primitive-physical-chiral-shoulder
           path: input/core
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48447205585
+          name: actual-moving-contact-whole-positive-cap-and-ordered-material-clock
+          path: input/normal
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
