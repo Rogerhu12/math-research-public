@@ -65,3 +65,5 @@
 ## R1621 — an unlabelled separation of the two whole broad-torus images
 
 [The actual terminal pair](results/R1621-a-positive-unlabelled-hausdorff-separation-on-the-full-broad-quarter-screw-stroke.md) gives $D_1>3.460967786610$. Against $D_0<2.974994683792$ this forces an unlabelled Hausdorff discrepancy above $.08167D_0$ over the full Euclidean group. [Original endpoint and material-ring calculations](notes/2026-12-10-r1621-broad-image-separation-and-closed-ring-clocks.md) retain the outstanding global normal and fixed-metric tests.
+
+- [R1624](results/R1624-a-finite-isometric-fold-on-the-matched-spheres-full-first-conical-annulus.md) starts at the actual R1594 rotational first cone and bends its entire annulus isometrically through two planar windows. It has an embedded signed normal tube through $1.174$ at every time, full-Euclidean material displacement $>.55$ relative to the initial cone, and a noncongruent image. [The finite cylindrical folds and directed length root](notes/2026-12-10-r1624-two-physical-glancing-windows.md) leave a true attachment on each side and the whole-sphere material threshold open.
