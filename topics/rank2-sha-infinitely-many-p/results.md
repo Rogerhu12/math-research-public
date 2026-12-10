@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1611（Unweighted algebraic traces of the actual neighbors）**。首圈邻点的无权代数迹在普通处用负p次幂、惯性处用正p次幂；每一位真实点指数都可用次数线性增长的多项式读取。[完整证明](results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md)。
+
 - **R1610（The seventh-root period and every leading denominator block）**。以原椭圆对数七次根作参数，同一固定周期比组合的全公分母和每块首精度均已精确确定；指定末位仍须证明。[完整证明](results/R1610-the-seventh-root-period-and-every-leading-denominator-block.md)。
 
 - **R1609（Simple Smith pairs and the ordinary anticyclotomic height rank）**。普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。[完整证明](results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md)。

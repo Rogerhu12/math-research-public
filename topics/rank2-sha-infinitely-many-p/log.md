@@ -485,3 +485,5 @@
 2026-12-10 14:13:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1608补证：Two Kummer functions on the original Shimura curve。普通处真实Igusa类与目标椭圆函数给原曲线上的有理Cartier读数。
 
 2026-12-10 14:13:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：One rational center for simultaneous logarithm approximations。移六阶导数比同时归一化所有指定普通位，真实整数的整除深度与有限分母可精确计算。
+
+2026-12-10 14:13:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1611。首圈邻点的无权代数迹在普通处用负p次幂、惯性处用正p次幂；每一位真实点指数都可用次数线性增长的多项式读取。
