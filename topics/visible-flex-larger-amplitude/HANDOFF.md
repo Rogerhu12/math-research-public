@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: f4bfa1140fdff85af1a2bb8caa711be5bc6e4558
+Latest README comparison: 88827549b12b792db9355a9e33333dfcbbe8754e
 
 [Previous fixed-input results through R1595](https://github.com/Rogerhu12/math-research-public/blob/00d986a7400ff434a38733615821879c37b4e0cb/topics/visible-flex-larger-amplitude/HANDOFF.md) include the R1585 sign correction, the R1590 hard-terminal exclusion, the R1592 waist bounds, the open R1593 oval developments and the R1595 S4 quantitative flank geometry. [Results index](results.md).
 
@@ -29,3 +29,5 @@ Latest README comparison: f4bfa1140fdff85af1a2bb8caa711be5bc6e4558
 [R1605](results/R1605-the-temporal-span-and-real-poles-of-a-closed-bending.md) rules out exact bending on R1600 with affine mean-curvature span at most two or any finite polynomial in a common real time variable. Real rational poles are removable. The proof holds for continuous weak Codazzi tensors, uses complete geodesics and verifies ordinary star-shapedness on this same input. [Whole-time fits](notes/2026-12-10-r1605-physical-clock-and-support.md) locate large Gauss errors inside the joining ring. Refinement with increasing degree and unrestricted motion remain open.
 
 [R1606](results/R1606-cartesian-boundary-positions-and-frames-of-four-moving-isometric-disks.md) encloses the actual full spatial rim of all four R1604 isometric cap families directly from the scalar normal. On $X=4$ the all-time 1,025 quadrant-node coordinate widths are below $.006833,.006955$ and tangent-angle width below $.008987$; the terminal rim is strictly noncircular. At $\alpha=0,.16,.28$ signed full-disk barriers shrink the complete normal widths to $.002790,.002142,.000806$. [Physical words, source and interface checks](notes/2026-12-10-r1606-spatial-polar-rims-and-interface-targets.md); the waist-side isometric match and global tube are open.
+
+[R1607](results/R1607-two-macroscopic-quarter-screw-torus-families.md) closes the original marked band into a smooth embedded torus with two exact whole metric entries and material displacement $>.25D_0$. A different broad closed-meridian input has an all-time simple closure root, $D_0<3.035275$ and directed displacement $>.2041D_0$. Its exact meridian speed and [full-time physical calculations](notes/2026-12-10-r1607-closed-meridians-and-directed-diameter.md) leave the other two entries and a whole broad-body normal tube open.
