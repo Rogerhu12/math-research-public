@@ -8,6 +8,29 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 在研究素数分歧的野层同时读取两个局部障碍
+
+[研究素数分歧的野层](notes/2026-12-10-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md)取 $p\equiv71\bmod120$、$F=\mathbf Q(\sqrt{-p})$。在[真实六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)中用三组整轨道和检验三次和 $p+2$ 次两枚局部障碍。对每个这样的充分大 $p$，[单个素导子的每个标记里都有真实返回线张成全商](notes/2026-12-10-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md)。待证原定系数的全和在无穷多处不落入相应差分子空间。
+
+取原模参数微分 $f$，在有理二挠齐全的各超奇异 $\mathbf F_p$ 曲线 $V$ 上，以 Frobenius 作为 $\sqrt{-p}$。用[完整类标记](notes/2026-12-10-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md)取辅助导子 $r$，可为空或含一个或两个素数 $q\equiv1\bmod p,\ a_q(E)-2\ne0\bmod p$。遍历各源和每个 $q$ 的非特征线 $C_q$，记为 $B$。对每条实际边，商映射拉回 $f$，用互补 de Rham 直线匹配旧盘，得 $D_B\in J=d(k[[t]]/t^{2p})$，取微分后截至 $t^{2p-2}dt$。野生成元为 $\sigma$，记 $z=\sigma-1$，$u_q(B)$ 为带理想类校正的离散对数。
+
+**充分待证命题。** 对无穷多个不同的 $p$，各能使下列至少一项不成立。
+$$
+ \sum_B D_B\in z^3J,\qquad
+ \sum_B u_q(B)D_B\in z^2J,\qquad
+ \sum_B u_q(B)u_{q'}(B)D_B\in zJ.
+$$
+允许 $q=q'$。每项均在整个轨道求和。分别见[斜率极化](notes/2026-12-10-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md)、[第二坐标](notes/2026-12-10-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md)和[六维商的三项等价式](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。[非零线计数](notes/2026-12-10-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md)和[同时返回](notes/2026-12-10-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md)控制单条边，尚需处理同一标记内相加以及跨标记相加。
+
+## 惯性素数下标的换列行列式
+
+取迹到一级后，[原配对只读一个常数项](notes/2026-12-10-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md)。以 $z=1/j$ 展开，按 $p=12m+5$ 或 $12m+11$ 取 $W=E_2^2/E_4^{3/4}$ 或 $E_2^2 E_4^{3/4}/E_6$。[固定 Hankel 阵](notes/2026-12-10-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md)从 $[z^{m+1}]W$ 起取 $m+1$ 或 $m+2$ 阶，未替换时为单位。[原替换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)取固定双变量表的第 $p$ 列，待证无穷多个惯性素数上换列后行列式恰被 $p$ 整除一次。自动的一次必须留在判据里。
+[两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
+
+精确定义如下。置 $a=\dim S_{2p+4}(\mathrm{SL}_2(\mathbf Z))$，$b=\dim S_{p+1}(\mathrm{SL}_2(\mathbf Z))$。记 $L_{ij}=[z^{m+1+i+j}]W$，$0\le i,j\le b$。取原 CM 微分基元 $\phi$ 和原标记 $c$，在旧主水平 $e$ 上用上引双变量表 $\mathscr A_{c,\phi,\sigma}$，$\sigma$ 是选定位置的算术 Frobenius。置 $Y_i=[x^{e(a+1+i)}T^p]\mathscr A$。每个 $Y_i$ 自动被 $p$ 整除。用 $Y$ 替换 $L$ 最后一列得 $L[Y]$。未替换时级数的有限极点只给秩 $b$，还要计入来自 $j=0$ 的左上角贡献才有满秩。
+
+**待证命题。** 无穷多个不同的惯性 $p$ 各存在这样的选择，使 $\det L[Y]\not\equiv0\bmod p^2$。这与下节至少一项完整配对非零相同，不能仅证特征零行列式非零。
+
 ## 惯性处的超奇异点求和
 
 取 $p$ 充分大且在 $K=\mathbf Q(\sqrt{-3})$ 惯性。使用 [两次 Cartier 的公式](notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)，在固定模曲线上令 $A$ 是 Hasse 不变量，$M_c$ 是两枚二元 theta 级数的乘积之和，保留 R1571 中的全部原整数权 $w_c$。其中一项权一，另一项权 $p+2$，后者的谐多项式为 $(\alpha^{p+1}-\bar\alpha^{p+1})/p$。取被 Cartier 杀掉的全纯微分 $\phi$。
