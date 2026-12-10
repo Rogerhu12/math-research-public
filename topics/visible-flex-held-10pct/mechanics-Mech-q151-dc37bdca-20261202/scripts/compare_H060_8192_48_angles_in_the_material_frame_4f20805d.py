@@ -25,6 +25,10 @@ FIXED=probe.FIXED
 def test_fields(a,p,r,flush):
     need(local(PROBE)==Path(probe.__file__).resolve() and p['comparison']==PROBE and p['spline']==SPLINE,
          'Different geometric operators')
+    restore=probe.module(["scripts/restore_registered_historical_reception_sources_page2_4f20805d.py","c1e9434ee0d8ba08aa597c6cf82b2386a68cc6851c4113abea030d3e72a7bee3"])
+    dep=["scripts/amplitude_fold_readback_4f20805d.py","4677b818b1ac848779067bbe100c503e9c01e07a6d39eab194692927b020e655"]
+    restore.run(SimpleNamespace(only=[dep[0]],verify_only=False))
+    local(dep)
     coefficients=probe.module(SPLINE)
     need(p['degrees']==list(np.arange(0.,180.,3.75)),'Different original 48 directions')
     def observed(q,u,alpha,side,tiled,new,previous):
