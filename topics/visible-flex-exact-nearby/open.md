@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[双锁与几何同体](results/R634-complete-geometric-bounds-on-the-simultaneously-locked-body.md)实际固定度量下还缺两张帽与全时开握族。
+
 [空间与特征同锁](results/R634-the-prescribed-characteristic-rotation-on-a-spatially-closed-true-body.md)只改极短北段，须在该度量接两真翼并做同一开握族。
 
 [R634 两整盘至真抛物圈的一致曲率界](results/R634-uniform-curvature-of-both-whole-receiving-disks-at-the-parabolic-limit.md)极限C¹及内域光滑，尚非跨根C²等距拼接。

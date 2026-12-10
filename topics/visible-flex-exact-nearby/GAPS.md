@@ -159,3 +159,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 两整盘至真抛物圈的一致曲率界](results/R634-uniform-curvature-of-both-whole-receiving-disks-at-the-parabolic-limit.md)，极限C¹及内域光滑，尚非跨根C²等距拼接。
 
 [R634 一个空间与特征同时锁相的真实双根体](results/R634-the-prescribed-characteristic-rotation-on-a-spatially-closed-true-body.md)，新度量真体与原锁试场不同；标签宽度未计，两盘与固定开片全族仍须求解。
+
+[R634 空间与特征同锁真体的整像与双边界管](results/R634-complete-geometric-bounds-on-the-simultaneously-locked-body.md)，改度量所得一个真双锁体；刚体旋转仍未配固定开握。
