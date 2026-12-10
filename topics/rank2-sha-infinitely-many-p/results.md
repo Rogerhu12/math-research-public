@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1646（Simultaneous index preservation and the third conductor）**。长轨顶位保留原指数上界；指数二时两条三阶类给出原p挠基。再加一导子可以同时取得真非挠迹和迹零簇主部零。[完整证明](results/R1646-the-top-digit-and-a-third-heegner-conductor.md)。
+
 - **R1645（Both full primary signs and the reverse rotation）**。原Selmer维四的真实混合域上，负号主部为两条有限线，正号主部同构于原群；从正号到负号的旋转非零恰当且仅当原群有限。[完整证明](results/R1645-both-primary-signs-and-the-reverse-rotation.md)。
 
 - **R1644（The perfect finite trace-kernel pairing in all depths）**。整座塔的辅助迹零商主部是自由有限模；实际交替型Pfaffian非零恰等于原主部有限且长度小于深度的两倍。[完整证明](results/R1644-a-perfect-finite-trace-kernel-pairing-with-no-rational-zeroes.md)。
