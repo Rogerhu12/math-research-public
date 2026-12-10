@@ -2,27 +2,27 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1608,
-      "source": "notes/2026-12-10-two-global-kummer-functions-and-the-ordinary-horizontal-coefficient-on-the-original-shimura-curve.md",
-      "result": "results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md",
-      "title": "Two Kummer functions on the original Shimura curve",
-      "summary": "普通处真实Igusa类与目标椭圆函数给原曲线上的有理Cartier读数。"
-    },
-    {
-      "number": 1607,
-      "source": "notes/2026-12-10-one-rational-center-and-simultaneous-integral-logarithm-approximations-on-the-native-ordinary-branches.md",
-      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
-      "title": "One rational center for simultaneous logarithm approximations",
-      "summary": "移六阶导数比同时归一化所有指定普通位，真实整数的整除深度与有限分母可精确计算。"
+      "number": 1611,
+      "source": "notes/2026-12-10-a-uniform-precision-bound-for-the-actual-heegner-index-from-one-elliptic-polynomial-with-no-labels.md",
+      "result": "results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md",
+      "title": "A uniform bound on the digits needed from the single elliptic polynomial",
+      "summary": "仅目标点的无标号多项式模p^8或p^9即可检验局部指数是否为一，全部精度以固定额外七或八位恢复。"
     }
   ],
   "entries": [
     {
-      "number": 1611,
-      "source": "notes/2026-12-10-unweighted-frobenius-traces-of-the-actual-neighbors-and-linear-length-polynomials-for-every-local-digit.md",
-      "result": "results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md",
-      "title": "Unweighted algebraic traces of the actual neighbors",
-      "summary": "首圈邻点的无权代数迹在普通处用负p次幂、惯性处用正p次幂；每一位真实点指数都可用次数线性增长的多项式读取。"
+      "number": 1612,
+      "source": "notes/2026-12-10-the-conjugate-hasse-line-and-a-fixed-pole-set-for-the-supersingular-horizontal-coefficient.md",
+      "result": "results/R1612-the-hasse-line-and-the-supersingular-horizontal-coefficient.md",
+      "title": "The Hasse line and the supersingular horizontal coefficient",
+      "summary": "惯性处原曲线的Hasse线与有理原函数移去两水平分母，Cartier读数可限制极支撑。"
+    },
+    {
+      "number": 1613,
+      "source": "notes/2026-12-10-the-seven-independent-quaternionic-periods-in-the-original-hyperelliptic-cartier-test.md",
+      "result": "results/R1613-seven-independent-periods-for-the-actual-cartier-test.md",
+      "title": "Seven independent periods for the actual Cartier test",
+      "summary": "真实七支的几何投影单值群是七因子全乘积，投影周期无有限阶线性微分方程。"
     }
   ]
 }
