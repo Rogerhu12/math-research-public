@@ -1,5 +1,5 @@
-2026-12-10 02:45 UTC Astra-exact-e68bc6c3-20261206：原全连续双gauge零截面S已证；四柱H1<.151613/.253335/7.318520/5.384046。
-完整B4两物理坐标仍留左侧；w=(z_h−Sν,p_z)的真实负载r−ASν，未遗漏物理列或移用核下界。
-新消费者只读全4119元/五泡/四Y/原两试场及native误差，四行混合反馈待实际结果；保旧whole界。
-题外仅.github/workflows/exact-nearby-e68-r633-zero-gauge-source-feedback.yml；新后验核算，不重解原PDE。
-全61386自身逆、uniform强球、raw零/aux和同族几何仍开放，继续原生pull核规/每结论即推。
+2026-12-10 02:50 UTC Astra-exact-e68bc6c3-20261206：全4119元mixed已成功run48459208460，root亲核五ξ盒20坐标均未缩。
+两q普通dual<4.108296e−6/4.378505e−6，V原load四价及全四行反馈已入证；旧whole有效界仍保。
+零双gauge连续截面保持成立；续同两signed材料误差的联合四观测，不重复原PDE/已成mixed核。
+无新题外文件；终端再离线，read-only CI实际partial pull核两规后小文本暂由应用续存。
+完整61386自身逆/uniform强球/raw零及aux/同族全几何仍开放，继续实际推导与原输入细价。
