@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-the-weighted-external-rotation-support-and-the-height-of-the-original-invariant**（已证明）：[完整证明](results/R2119-the-weighted-external-rotation-support-and-the-height-of-the-original-invariant.md)。N 为任意实际非分裂素幂积，三次接触和在各层均为线性的四次接触的赋值对数和分别 ≪2^{ω(N)−1}h(J)/N。另核同一实际角的精确外导子。单层及合成层均给出独立证明。
+
 - **R2119-quadratic-torus-projections-at-arbitrarily-many-primes-of-the-signed-steinberg-form**（已证明）：[完整证明](results/R2119-quadratic-torus-projections-at-arbitrarily-many-primes-of-the-signed-steinberg-form.md)。p≡5 mod 8 的真实带号 4p 系统，排除 −8R 及有一个指定极的 d,−4d 等多素判别式族。R 的正奇接触可任意多；另由带号 Brandt 同余确定两个相邻剩余格。
 
 - **R2119-the-squareclass-of-the-actual-gaussian-quartic-target-at-small-binary-discriminant**（已证明）：[完整证明](results/R2119-the-squareclass-of-the-actual-gaussian-quartic-target-at-small-binary-discriminant.md)。p≡11 mod 24 且 K=I，二标导子去 p 后 ≤p^{1−ε}，实际高斯四次靶参数 b 的平方类只能是 ±1 或 ±disc F；p 在 F 歧只余后两类。反向二挠差异还钉死普通约化自同态环的二部。
@@ -20,12 +22,10 @@
 
 - **R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices**（已证明）：[完整证明](results/R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices.md)。任意模 p 方向、任意变动类代表范数 w，离实生成元双范数方程的点数 ≪p^ε(√w H/√p+wH²/p^{4/3}+dwH²/p^{3/2})。特别把固定域中心权的绝对误差从略高于 p 推到 p^{4/3−ε}。
 
-- **R2119-the-two-available-binary-rows-up-to-the-quadratic-scale-outside-the-gaussian-field**（已证明）：[完整证明](results/R2119-the-two-available-binary-rows-up-to-the-quadratic-scale-outside-the-gaussian-field.md)。R1947 任一可用行对全部 p 强制二标导子去 p 后 D′≫p/log³(2p)。非高斯 K 改为 D′≫p²/log⁶(2p)；小于 c p²/log⁴ 时只余 K=F 或 K 与 F 差高斯号，且 ξ 行不可能。非高斯不包含时，无符号条件已有 D′≫p^{3−ε}。
-
 ## 当前缺口和工作文件
 
-有奇宽极时仍须处理在辅助虚二次域分裂的接触。
+H/N 的控制还不能在未知高度时启动小导子非消失。固定类数一域的高度下界仍以 R2065 为强。
 
-在两格间作同源下降，计算真实 Sel₂ 提升的必要符号。
+在原曲线确定的同一角族上，直接排除满支撑或强制其中心值非零。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
