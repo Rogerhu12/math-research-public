@@ -81,3 +81,5 @@
 - [实际初相度量的885时全谱与首轮零受理](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)，48488461370/art16377216368。终相两极值不动，新的世界锥按实际末标移动直接计价。
 
 - [实际紧凑四步7dc603](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：48489532594修回闭Gram1.86444e−7、独PDE2.10772e−5，最坏由模1转16；完整连接修正和宏观固定g族仍欠。
+
+- [受保护硬g的固定C²初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：f349全496外胞加解析硬/柱证明D0<2.857591946、reach≥.286；终帽对固定g₀谱峰.32106303仍未闭。

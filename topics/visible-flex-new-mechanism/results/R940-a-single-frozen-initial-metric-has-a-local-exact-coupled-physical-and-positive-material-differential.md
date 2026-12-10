@@ -90,3 +90,7 @@ d\sigma=\sqrt{EG-F^2}\,ds/G
 配套初球使用[明确新曲面定义](../scripts/r940_define_a_fixed_C2_rotational_initial_sphere_and_certify_its_entire_normal_tube.py)：R为共享二喷五次Hermite；高度和材料扭转是共享一/二导节点的三次导函数之精确积分；腰柱及Cartesian极点条件明确。它与原角均值参照是不同定义，不能继承原终物相对谱数值。源对同一新g₀重价完整实际终帽，并在接受任何新步前检查对应初球的实际连续证书和成员SHA。
 
 一个终帽的有限下降、一个已证初球、以及上述精确微分，仍不能替代全时间C²嵌入、一个固定g₀下全M×t的ppm门、冻结全部参数后的精化收敛、整时reach以及同相双宏。本条提供可复现的固定靶求解器及其数学行，后继必须继续完成这些条件。
+
+## Protected initial reference now actually certified
+
+The first d780 geometry had an incompatible waist clock and was never used for a physical update. The actual protected replacement f349f218 is [defined and fully certified here](R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md). Source f1687911 preserves the original analytic hard metric exactly; run48497095494/art16376464588 proves D0<2.857591946 and reach>=.286. The fixed-metric corrector source5985b3bd requires this canonical member and the exact report2a9fe789; all formulas above retain delta g0=0. This choice of a new initial reference precedes, and is not claimed as, frozen-metric refinement.
