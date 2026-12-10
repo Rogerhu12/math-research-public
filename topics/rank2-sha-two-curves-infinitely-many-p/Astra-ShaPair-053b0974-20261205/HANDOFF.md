@@ -32,9 +32,15 @@ R290：[原字符以上增长零窗](results/R57-two-hundred-ninetieth-supplemen
 
 [同批全实系数域平方类note](notes/the-global-real-square-class-of-the-two-faithful-central-value-ratios.md)在其单独ray p≡3(4)、(137/p)=(73/p)=+1保全primitive比为F+平方，actual sign决定quaternion D，不一概用disc2。只控所有F+位parity，允许任意大偶w，不能同R291ray混用。
 
+## R292：有理乘积及研究素数本身的修正
+
+[完整证明](results/R57-two-hundred-ninety-second-supplement-two-rational-products-for-the-original-supersingular-digit.md)。同target F_d的真全局split frame中R=NX/(NX+cNY)∈Q∩[0,1]，完整class/stabilizer权w及固定M使Mn wR、Mn w(1−R)皆整。C_d(n)=∏R^(Mn wR)(1−R)^(Mn w(1−R))，保0^0和所有nonunit。真weight2 Iwahori joint projector消incidence及常数，只余bare finite log。
+
+定义ell_p=log_p+ord_p、log_p(p)=0；v(x)=1项δx=−x/p，不能删。A=C(q²)C(q)^(−2q)C(1)^(q³)、Z=C(q)^q C(1)^(−2q²)，准确−pMq²B=ell_p(A)+a ell_p(Z) modp²，两ord均被p整除。固定q只容有限p，实际两base随p变化；Evans fixed-base非零常数定理不排本题齐次零，未供给无限原study p。
+
 ## 提交、规则及同步
 
-R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e118faba56bcf78a/#85-7573665323。R290数学8b465685ed0b566edf2bede5a08433617812670e/main8b5dcf6eb511234c91a73c47f0ea6786d6246bd2/#85-7574297463；旧hash全保归档。
+R291数学018d2c3727c22f4b0f4a8c17ec9d358635a75c73/main71fd99b88e085b4e9df5677b712aaf14267b070b/#85-7574430555。R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e118faba56bcf78a/#85-7573665323。R290数学8b465685ed0b566edf2bede5a08433617812670e/main8b5dcf6eb511234c91a73c47f0ea6786d6246bd2/#85-7574297463；旧hash全保归档。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -45,7 +51,7 @@ R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e
 - native_public_read_commit: dfaa5216116c181a04b034b9dd6aba33f7e6fba8
 - native_public_pull_observed_utc: 2026-12-10 03:54:18 UTC
 
-[Source89 actual receipt](notes/source89-actual-sync-and-read-scope.md)：run48466934693/job148881223499双actual成功，root完整7379字符/7381B日志读，三rules同clean，nextprivate04:50:12。[公开精确增量](notes/source89-public-mother-and-pair-increment.md)至05865b74：90commit/363全库叶中mother18、pair14；114→115含README，新6d21H/log/R1 root全文读，#84两新评论全文读。母R1564/1568/1569/1570与9notes的实际scope逐文件列，不冒全链重证。05865→actual公head及private H/log/QUEUE/route增量继续补，未写成已完。
+[Source89 actual receipt](notes/source89-actual-sync-and-read-scope.md)：run48466934693/job148881223499双actual成功，root完整7379字符/7381B日志读，三rules同clean，nextprivate04:50:12。[公开精确增量](notes/source89-public-mother-and-pair-increment.md)至05865b74：90commit/363全库叶中mother18、pair14；114→115含README，新6d21H/log/R1 root全文读，#84两新评论全文读。母R1564/1568/1569/1570与9notes的实际scope逐文件列，不冒全链重证。05865→actual公head增量继续补。private精确目录22→22两会变，新H全文5886/4994字符、log新增955/5144字符全读且旧前缀逐字同；QUEUE和指定route blobs同。新私有math/archive未全读，公开仅记read metadata。
 
 ## 操作约束
 

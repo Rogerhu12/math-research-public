@@ -97,3 +97,5 @@ R259 main 889ab637219fa07c2c50df06455260c61fd37f2b / #85-7567189926；R260数学
 22:55 native恢复、22:56:37实际public pull规则同；完整R263按原生git发表，R264全局Kato线精确长度及惯性来源继续，原两终点不变。
 
 R291把原最低supersingular估值准确化为两Hecke球完整有限对数B_d(q)，包括端点carry及全部class/stabilizer权。真integral order8 projector选择原CM线，但只证明固定p有可用q，仍缺无限不同study p的B137或B219非零。全实平方类note在另一ray只控制parity，不给所选p位小估值。
+
+R292把同一原B准确写为ell_p(A_d(q))+a ell_p(Z_d(q))的首位，ell=log+ord，nonunit端点不可丢；两ord虽为p倍数，除p后的值尚待独立约束。固定q只容有限study p，moving两base不满足fixed-base定理。后续须核实际global cycle，不能凭任意local log branch或另一曲辅助NV完成。
