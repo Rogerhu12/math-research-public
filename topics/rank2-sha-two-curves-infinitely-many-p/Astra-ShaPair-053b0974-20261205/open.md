@@ -7,3 +7,6 @@ Obtain a one-dimensional last layer of the true quotient at some depth for infin
 
 ### R326: preserving the original integral action
 Finite-character valuations and local norm-compatible lifts can miss the true central order. Use the unmodified global generator or the actual coefficient action. [R326](results/R57-three-hundred-twenty-sixth-supplement-central-order-and-the-information-retained-by-wild-unit-ranks.md).
+
+### R327: the third full unramified factor
+Exclude three full copies at some depth for infinitely many study primes. The single-field reconstruction still requires arithmetic control over a varying division field. [R327](results/R57-three-hundred-twenty-seventh-supplement-alternating-smith-positions-of-one-unramified-class-group-recover-both-local-conditions.md).

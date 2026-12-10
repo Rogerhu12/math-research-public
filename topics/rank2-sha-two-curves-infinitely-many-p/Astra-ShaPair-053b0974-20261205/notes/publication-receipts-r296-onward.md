@@ -120,3 +120,5 @@
 - R324 math 78f2dc84213b916ad073f4e7aefc70feceadbf1e main 51639053497bb7be9a6237204063653e181885f0, proof 10599 B SHA256 81a9f45727276eb5fcdc499ab422249e8e064cf768a72de29b42271478336701 blob 1acb9bc57f2e3a57b778ef21d31a3e1c29ea33b2 exact. R321–323 remote files reread too, exact. R324 recovery ddca4eae, 54af5f90, 535fdb76 rule checks unchanged, nFF immediately rebased. #85 7581742542 R319–324 posted after backoff.
 
 - R325 math dccdd18f7a0614f3ca840a56da3d7bd15cf0a55d main 20bf12b29e2bf6c49acc02e6c75df37661fb2d56. Exact 15905 B SHA256 3dc6012b80359e4cb29bba9a8fd660fe74ae5a6716705fd0cb01f8f9579edd1f blob 5fd11a112a463dd0eb029d6d8b24cb82478aeec2. Pull 6ce84c538fef69e7192ef953ba6066928151cb0d at 09:41:28 UTC both unchanged. #85 comment 7581779940.
+
+- R326 05b051e5930bcedd734303ef8f5d7235b9e00422, six exact files reread, 14237 B SHA256 d9359ccc5d3627e5fbdb49f4f323f5cb3e97721135c0dc7421c36f1827a0c410 blob 5b156fccda1ab20e556f50a7e549903b26035128. API base 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334, two rules and five baselines unchanged at 09:44:24 UTC. #85 comment 7581863799.

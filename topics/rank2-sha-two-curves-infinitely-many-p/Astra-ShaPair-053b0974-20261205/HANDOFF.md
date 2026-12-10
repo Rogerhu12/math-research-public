@@ -20,14 +20,18 @@
 
 [全证](results/R57-three-hundred-twenty-sixth-supplement-central-order-and-the-information-retained-by-wild-unit-ranks.md)：同标两个整体算子逐个有限角色乘子赋值完全同，真中心阶却可不同；改造会改变原始R159指数。局部真norm相容还可保整个一级输入而令中心阶恰2/3/4；不宣称保留原全局生成元。已核Schneider–Venjakob Th2.2。R325 dccdd18f远端同，#85已登记。
 
+## R327：一个无分歧类群商的奇偶Smith位
+
+[全证](results/R57-three-hundred-twenty-seventh-supplement-alternating-smith-positions-of-one-unramified-class-group-recover-both-local-conditions.md)：R325 A_n真ρ_n商指数e₁=n≥e₂≥…；奇位各两份给通常Sel，去首对给Sha[p^n]；偶位各两份另加O_n给B_n。故某层e₃<n⇔whole有限，命中时本层给出完整群。无限即每层都有Δ_n按真除点标量作用的无分歧O_n³商。未证无穷p排除第三满因子。R326远端六文件同，已登#85。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: a8404b63543f90e189432e59f90f1178afc8db80
-- native_public_pull_observed_utc: 2026-12-10 09:42:52 UTC
+- native_public_read_commit: 93f8bfd10106c4d5d4d6a18df7869e4ac216cf6c
+- native_public_pull_observed_utc: 2026-12-10 09:49:04 UTC
 - api_public_read_commit: 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334
 - api_public_read_observed_utc: 2026-12-10 09:44:24 UTC (not a literal pull)
 
@@ -40,3 +44,5 @@
 2026-12-10 09:39:18 UTC 公库恢复实际pull ddca4eae18cc98ce415f27fbf2950262723ce3fc 双规则同。两次API写ref未成功，核最新main未含R324，改回正常git。
 
 2026-12-10 09:42:52 UTC 公库恢复实际pull a8404b63543f90e189432e59f90f1178afc8db80 双规则同。前次同为实际pull c000bb44ee6e70358bd54124be85654bfd43088d 09:42:42 UTC，规则同。两次nFF均立即重基，第三次过程断开且未获结果，核main d29ed3b4未合，按根8/17继续。
+
+2026-12-10 09:49:04 UTC 公库恢复实际pull 93f8bfd10106c4d5d4d6a18df7869e4ac216cf6c 双规则同。
