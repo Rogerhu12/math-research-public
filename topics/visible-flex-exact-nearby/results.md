@@ -41,3 +41,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真实物理358维双端桥](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)：受限真射击C5可逆；真全波的低低差为两套漏源乘积，混臂各一阶。可用P6试场，未消358向。
 
 - **已证明** [R634 同一真帽路径的物理谱](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：按真3600与两196极点，24576起raw与增强体载在.000021均<4.111e−94；完整正翼零入射接收<8.222e−9。光学泄漏另计。
+
+- **已证明** [R634 358物理端口坐标](notes/2026-12-10-e68bc6c3-R634-a-signed-low-physical-port-preconditioner.md)：原P6参考加两实际转折读取、相位和脉冲的奇隙>.001712969，逆<583.782；实体误差仍须双残差。
