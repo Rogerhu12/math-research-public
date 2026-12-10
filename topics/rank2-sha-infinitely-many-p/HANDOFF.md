@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8a7c03fab400d8060faaadd00710d1ace1080bdf
+最近读过的提交：525bc2d5f87019004c665bb7611102edd1f1a25a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1785：A level one theta square and one constant term for the original inert pairing
-
-原惯性配对等于一级模形式唯一分解中一个常数项的固定倍数。在四分之一长度的固定有理系数阵里，原标记替换最后一列后秩降一恰好等价于配对消失。[完整证明](results/R1785-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md)。
-
 ### R1786：Two explicit cusp loops splitting the integral marked period at all large study primes
 
 原 CM 乘积在两个实际尖点环上给固定数域的整截面，有限个素数外原周期映射两个坐标均满。非零常数由一条固定 Hecke 值给出。[完整证明](results/R1786-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)。
@@ -44,3 +40,7 @@
 ### R1789：The marked column from one fixed two-variable array at the actual prime index
 
 固定双变量系数表在素数下标处给整个原替换列。只用各旧尖点至四分之一次幂的系数，原行列式的一重素因子自动出现，待排除额外的一重。[完整证明](results/R1789-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)。
+
+### R1790：A wild degree-p trace at moving discriminant minus p and the cubic local test for the entire usual primary
+
+让研究素数在辅助二次域分歧，取环类导子中的野次数 p 商，一条真实反号迹在剩余 Selmer 维至少三时必须通过三阶局部检验。[完整证明](results/R1790-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md)。

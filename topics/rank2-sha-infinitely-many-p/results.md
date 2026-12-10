@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1790（A wild degree-p trace at moving discriminant minus p and the cubic local test for the entire usual primary）**。让研究素数在辅助二次域分歧，取环类导子中的野次数 p 商，一条真实反号迹在剩余 Selmer 维至少三时必须通过三阶局部检验。[完整证明](results/R1790-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md)。
+
 - **R1789（The marked column from one fixed two-variable array at the actual prime index）**。固定双变量系数表在素数下标处给整个原替换列。只用各旧尖点至四分之一次幂的系数，原行列式的一重素因子自动出现，待排除额外的一重。[完整证明](results/R1789-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)。
 
 - **R1788（A fixed Hankel sequence and the indispensable corner at infinity in the original inert test）**。一级惯性配对缩为固定 Hankel 阵的单列替换，分母行列式为端角系数乘有限极点的 Vandermonde 平方。漏掉无穷远点会自动降秩。[完整证明](results/R1788-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md)。
