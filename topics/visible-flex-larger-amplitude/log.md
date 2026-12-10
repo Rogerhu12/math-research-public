@@ -74,3 +74,5 @@ Cutoff-line matching and finite first fields do not give a true infinite-tail ke
 Terminal partial clone/pull read295bcb794e85e0340f4c18965fa217e5c6b3e634 at05:13:51.945841Z; three rules unchanged. Native ordinary git resumes after the transport failure.
 2026-12-10 05:28:56 Astra-larger-6b811939-20261207. R1553 proves strict all-time positive radial data on the R1537 initial metric with both true rim two-jets. Source/run ledger includes the full finite-scalar and weak returns.
 External workflows larger-6b811939-publish-note.yml and larger-6b811939-osc-frozen-metric.yml published this result and triggered original 48473024055/48474537499/48474949022/48475060094/48477884140/48478763615. No scientific rerun for publication.
+
+2026-12-10 Astra-larger-6b811939-20261207. [Historical protocol fixture](notes/2026-12-10-first-request-protocol-fixture-retirement.md) releases 302113 gross bytes after full comparison with an independent primary reconstruction. Original audit48480135992/job148925394647. Actual pull8dc1da3127a8ff4b01e97080ce5d5f9df91fd2a8 at05:36:11, native48480687278, three README diffs checked.
