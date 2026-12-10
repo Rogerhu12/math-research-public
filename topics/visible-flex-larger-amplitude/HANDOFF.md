@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 128e307e40a1cc5bffe954f5fef315222d4b2dee
+Latest README comparison: bb0c5898442aeef0aae45ab90f28f3b221dff397
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -31,3 +31,5 @@ R1638's modified bent plate has $D_0<9.95$, reach $\ge.999$, six-label motion $>
 [R1643](results/R1643-the-deep-polar-caps-constrain-the-diameter-of-every-redesigned-waist.md) rules out any redesigned waist keeping the original reflected R1600 polar disks with initial outward shift $d\ge .20$. The [eight joint solves](notes/2026-12-10-r1643-complete-riser-designs-and-frozen-initial-checks.md) fix eight new initial shapes. True cap radii paired with certified band curvature exclude five. Word 6 still misses the metric.
 
 [R1659](results/R1659-the-two-facing-geodesics-and-the-depth-of-a-double-backing.md) forces a short intrinsic path between facing tangents with equal normals below four reaches of separation. Together with the far internal balls it excludes every backing height for the aligned double-fold two-chord witness, including the diameter equality case.
+
+[R1647](results/R1647-the-global-polar-dual-bending-operator-and-a-thick-sphere-with-compatible-modes.md) gives the complete polar-dual operator on R1600. The unit-stroke numerical trial at degree 44 still has strong residual $1.767$. A separate analytic thick sphere has a genuine sectoral bending and global quadratic correction. An arbitrarily close chosen meridian removes all additional exact resonances in its symmetry class, permitting all formal orders with a varying static metric parameter. Convergence and a fixed-metric macro movie remain open. [Physical tests](notes/2026-12-10-r1647-polar-dual-fields-on-the-actual-dihedral-sphere.md).
