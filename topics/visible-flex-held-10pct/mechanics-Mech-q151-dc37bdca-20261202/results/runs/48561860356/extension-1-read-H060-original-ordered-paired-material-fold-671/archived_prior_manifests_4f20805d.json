@@ -1,0 +1,8 @@
+{
+  "source_commit": "88e88e409115e1ed41b14cb615074a879371c66b",
+  "retained_current_manifest": "results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4026,
+  "tracked_directory_before_bytes": 199010773,
+  "registry_sha256": "1b4dfb9f93e4d89812cb651df05cbb3342dedc131dc326c051a45966dbd0a571"
+}
