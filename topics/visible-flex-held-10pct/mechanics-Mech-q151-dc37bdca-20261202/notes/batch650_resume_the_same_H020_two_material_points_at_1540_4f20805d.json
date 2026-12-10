@@ -1,0 +1,60 @@
+{
+  "entry": [
+    [
+      "scripts/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.py",
+      33813,
+      "d5a3ecbdc996564ccdecbdec736d17ac1e68e7e20b46a5f3de88a09c69984ed5"
+    ],
+    [
+      "parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.json",
+      4893,
+      "f72e821a845af9b8fa19910a1cec2f6c52a409c265f245306a58788e6b592f2f"
+    ],
+    [
+      "parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d_job.json",
+      604,
+      "c3e166d3637ddc0b0d6d0154da0907c2c44391c1ac247c66e9553b3936acb6f0"
+    ]
+  ],
+  "original_executed": {
+    "run_id": 48473397361,
+    "job_id": 148903013558,
+    "source_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1",
+    "archive_id": 16386897924,
+    "archive_name": "q151-extension-48473397361-1-H020-free295-13steps-952tiles-original-spline-value-reuse",
+    "archive_bytes": 4359411,
+    "archive_sha256": "7c0b411985d84431311943f18a2a9b143e43c0bf9c6460d5b9588b1507fc1593"
+  },
+  "readback": [
+    "results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+    91947,
+    "152f1ab0a48aaa0e08ca62df678f18dae654e0a68118f985e52fee61d266666c"
+  ],
+  "parent": {
+    "x_d": [
+      "411bd6eefeb8ad99617dd3ec2b1fa3e4050d353729c78814df5a3190e77849ba",
+      "1360fe9c16c9cbce9471b5551731672a9bbd88a65b8ad464398f4f4e18fc8e76"
+    ],
+    "gradient": [
+      "peak_field/saved_g5_411bd6eefeb8ad99617dd3ec2b1fa3e4050d353729c78814df5a3190e77849ba.npz",
+      16081,
+      "eb8562c27507fe2679a0132f6987d07c3dfb39336516ce00169961ffae8edba9",
+      "78422f1161887724ba0b02292af0c819ff34ab56d48113f6d1c81e477ec6b3ff"
+    ],
+    "projected_inf": 0.00024307358848696465,
+    "pose_error": 3.7470027081099033e-16
+  },
+  "paired_work_page": [
+    "H020_paired_paired_search_0008.json",
+    69739,
+    "cba8c68513dd4682c73feb85f65aa2641e0f2b26ac3dd907614dbd29a49e6e09"
+  ],
+  "pending": {
+    "group": "14/01",
+    "prefix_tiles": 1540,
+    "remaining": 678,
+    "rule": "g5t4096",
+    "computed_new_material": null
+  },
+  "scope": "Original stored 2×1935 trial coefficients, spring displacements and original compensated paired scalar stream. Only measure paired work. Keep the accepted 14-step history; no allowed-coordinate solve, accepted-point choice or stationarity statement."
+}

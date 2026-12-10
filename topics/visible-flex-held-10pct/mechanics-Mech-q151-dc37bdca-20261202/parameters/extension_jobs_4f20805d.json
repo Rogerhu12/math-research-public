@@ -1,21 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 649,
+  "batch": 650,
   "jobs": [
     {
-      "name": "measure-H020-K12-through-K36-independent-admissible-chart",
-      "script": "observe_independent_H020_upper_control_space_through_K36_4f20805d.py",
+      "name": "H020-free295-i14-group01-two-saved-points-1540-to-2218",
+      "script": "continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/observe_independent_H020_upper_control_space_through_K36_4f20805d.json",
+        "{task}/parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.json",
         "--plan-sha256",
-        "29da8cebec6e8157a7b1ec0ff1173e2ccc4feb4b86fc38b5bc4b27feb2d6861f",
+        "f72e821a845af9b8fa19910a1cec2f6c52a409c265f245306a58788e6b592f2f",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

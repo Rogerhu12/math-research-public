@@ -1,0 +1,22 @@
+{
+  "name": "H020-free295-i14-group01-two-saved-points-1540-to-2218",
+  "script": "continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.json",
+    "--plan-sha256",
+    "f72e821a845af9b8fa19910a1cec2f6c52a409c265f245306a58788e6b592f2f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

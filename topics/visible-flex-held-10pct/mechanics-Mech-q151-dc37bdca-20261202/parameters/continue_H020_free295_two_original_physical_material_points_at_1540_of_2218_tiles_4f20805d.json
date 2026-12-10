@@ -1,0 +1,99 @@
+{
+  "schema": "q151-H020-free295-two-stored-physical-points-material-only-v1",
+  "entry": [
+    "scripts/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.py",
+    "d5a3ecbdc996564ccdecbdec736d17ac1e68e7e20b46a5f3de88a09c69984ed5"
+  ],
+  "case": "H020-free295-i14-group01-two-saved-points-1540-to-2218",
+  "inputs": {
+    "ARCHIVE": {
+      "run_id": 48473397361,
+      "job_id": 148903013558,
+      "source_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1",
+      "archive_id": 16386897924,
+      "archive_name": "q151-extension-48473397361-1-H020-free295-13steps-952tiles-original-spline-value-reuse",
+      "archive_bytes": 4359411,
+      "archive_sha256": "7c0b411985d84431311943f18a2a9b143e43c0bf9c6460d5b9588b1507fc1593"
+    },
+    "RECEIVED": [
+      "results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json",
+      "152f1ab0a48aaa0e08ca62df678f18dae654e0a68118f985e52fee61d266666c"
+    ],
+    "PAGE": [
+      "results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/output/H020_paired_paired_search_0008.json",
+      "cba8c68513dd4682c73feb85f65aa2641e0f2b26ac3dd907614dbd29a49e6e09"
+    ],
+    "FRAME": [
+      "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+      "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+    ],
+    "FRAME_REQUEST": [
+      "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+      "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+    ],
+    "FINE": [
+      "scripts/contact_measured_finer_pad_field_4f20805d.py",
+      "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817"
+    ],
+    "PHASE_REQUEST": [
+      "parameters/access_H020_original_839_phase_summary_through_the_verified_restore_context_4f20805d.json",
+      "8fdfa3e9559ada6062ea638e9a81df786d7460c5558f8e7f1b75ff2887fa1995"
+    ],
+    "WINDOWS_PLAN": [
+      "parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+      "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde"
+    ],
+    "REFERENCE": [
+      "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/output/reference/identity.json",
+      "18802762767f802fe8d4a4bd7137f0506e8f6b2f342b01a146c913cb66766f1d"
+    ],
+    "PAIR": [
+      "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+      "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+    ],
+    "TILES": [
+      "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+      "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+    ],
+    "RAYS": [
+      "scripts/H020_measured_total_secants_from_accepted_and_rejected_rays_4f20805d.py",
+      "a6b485368de86233290664820b2f774c853b60745e931182185a0b57cdeb4651"
+    ],
+    "SPLINE": [
+      "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+      "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+    ],
+    "SCALAR": [
+      "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+      "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+    ],
+    "REJOIN": [
+      "scripts/rejoin_H020_verified_K36_frame_at_the_original_four_material_windows_4f20805d.py",
+      "2ca2ba49cea79fdac7f1b46f1552ac48d84390f2fc76f47968391ed37e182c8b"
+    ],
+    "TENSOR": [
+      "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+      "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+    ],
+    "GEOMETRY": [
+      "parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+      "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4"
+    ],
+    "SCREEN": [
+      "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/output/screen/identity.json",
+      "f52c59523ce83f79ba511d36e3f2b68d6c1d5f8285b65ceac29fd776f48cb04c"
+    ],
+    "PROGRESS1931": [
+      "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/output/field/progress.json",
+      "31b59e409c322b86d25d39248db2816ba1910e67add5f7604815f2138f7604d2"
+    ],
+    "SHELL_RULE": [
+      "scripts/contact_source_predict_correct_4f20805d.py",
+      "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+    ],
+    "INNER": [
+      "parameters/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.json",
+      "d41e02916cea3993bb0a8d4bbf420bdd5ff7f1393e5d965ab5d2ec46e32f17c2"
+    ]
+  }
+}

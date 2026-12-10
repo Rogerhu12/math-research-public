@@ -433,3 +433,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 649 — H020独立极片约束空间与自然刚度量尺
 
 [原始数值和来源](notes/batch649_measure_separate_H020_K12_through_K36_natural_chart_4f20805d.json)。在原签六源和参考构形上，逐级将六行与直接逐点求和作对照；用直接行的正交补Q计算‖orth(W)−Q(Qᵀorth(W))‖₂，并测投影自然刚度谱。K12、K36还在Q上单独对角化取归一化因子，列出两套新坐标间范数转换的有限精度数。两套都不是历史W的误差界。大阵只存运行档；命令见参数。
+
+## Batch 650 — H020软指自由295°两原试点续余678块
+
+[原始数值和来源](notes/batch650_resume_the_same_H020_two_material_points_at_1540_4f20805d.json)。参数绑定原两点、原逐块累加和四个应变窗，复查13/01选择、14/00两拒及14/01补偿和。只测两试点膜功、弯功、接触、弹簧和总功不等式；记录重建相位列，未判原投影、驻定或新接受步。
