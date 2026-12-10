@@ -1,0 +1,406 @@
+name: Larger two-mode whole mirror sphere finite Neumann solve
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-mixed-whole-neumann.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Mixed whole mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [mixed-coarse, mixed-resolved]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: ad975a9be449981728bc1f78643f14ba497b07b8
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the literal global mirror sphere program
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/mixed-whole-neumann"
+          cd "$RUNNER_TEMP/mixed-whole-neumann"
+          cat > mirror.py <<'FROZEN_PYTHON'
+          """Fixed mirror sphere with a quadrature-defined global regular m=2 kernel.
+          Each job first screens axial stretches by the free-Neumann cubic projection.
+          The selected physical metric is then frozen for all finite-amplitude stages.
+          """
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.integrate import cumulative_simpson
+          from scipy.interpolate import CubicSpline
+          from scipy.linalg import lstsq
+          from scipy.optimize import least_squares, brentq
+          
+          M=2
+          PI=np.pi
+          
+          def meridian(n,H):
+              u=np.linspace(0.,PI/2,n)
+              x=np.sin(u); y=x*x; t=np.cos(u)
+              d=np.sqrt((3*M-M*y-(M+1)*y*y)/(M-1))
+              B=x/M*((M+1)+((M+1)*y+2*M+1)/((M-1)*(1+d)))
+              G=M*(M+1)*x-(M*M-1)*B
+              R=np.exp(cumulative_simpson(B*t,x=u,initial=0.))
+              J=np.exp(cumulative_simpson(G*t,x=u,initial=0.))
+              r=R*t; z=H*x
+              h=R*J*t**M*(t*t+(M+1)*x**4/M)
+              ru=R*(-x+t*t*B);zu=H*t
+              return tuple(CubicSpline(u,a,bc_type=((1,b[0]),(1,b[-1]))) for a,b in
+                           [(r,ru),(z,zu),(h,np.zeros_like(h))])
+          
+          def geom(curves,u):
+              r,z=(k(u) for k in curves[:2])
+              ru,zu=(k(u,1) for k in curves[:2])
+              ruu,zuu=(k(u,2) for k in curves[:2])
+              v=np.hypot(ru,zu);vu=(ru*ruu+zu*zuu)/v
+              p=ru/v;c=zu/v;k=(ru*zuu-zu*ruu)/v**3
+              support=r*c-z*p
+              return r,z,v,vu,p,c,k,support,(r*p+z*c)
+          
+          def radial(u,k,j):
+              t=np.cos(u);x=np.sin(u); angle=2*j*u
+              f=t**k;df=-k*x*t**max(0,k-1)
+              ddf=k*(k-1)*x*x*t**max(0,k-2)-k*t**k
+              a=np.cos(angle);b=-2*j*np.sin(angle);d=-4*j*j*a
+              return f*a,df*a+f*b,ddf*a+2*df*b+f*d
+          
+          class Grid:
+              def __init__(self,curve,nr,nq,kmax,degree,shift):
+                  self.u=(np.arange(nr)+shift)*PI/(2*nr)
+                  self.q=(np.arange(nq)+shift/3)*2*PI/nq
+                  self.shape=(nr,nq)
+                  r,z,v,vu,p,c,km,sup,hd=geom(curve,self.u)
+                  self.rad=r;self.z=z;self.v=v;self.sup=sup;self.hd=hd
+                  self.K=(km*c/r)[:,None]
+                  self.mer=(sup*km)[:,None];self.lat=(sup*c/r)[:,None]
+                  self.weight=1+abs(self.mer)+abs(self.lat)+abs(self.K)*sup[:,None]**2
+                  self.columns=[];self.ids=[]
+                  def make(k,raw):
+                      f,df,ddf=raw; fs=df/v
+                      fss=(ddf-fs*vu)/v**2
+                      co=np.cos(k*self.q)[None,:];si=np.sin(k*self.q)[None,:]
+                      return np.stack((f[:,None]*co,fs[:,None]*co,
+                              (-k*f/r)[:,None]*si,fss[:,None]*co,
+                              (-k*k*f/r**2+p*fs/r)[:,None]*co,
+                              (-k*(fs-p*f/r)/r)[:,None]*si))
+                  for k in range(0,kmax+1,2):
+                      for j in range(degree+1):
+                          raw=radial(self.u,k,j)
+                          if k==M:
+                              u=self.u;x=np.sin(u);t=np.cos(u)
+                              f,df,ddf=raw
+                              raw=(f*x*x,df*x*x+2*x*t*f,
+                                   ddf*x*x+4*x*t*df+2*(t*t-x*x)*f)
+                          self.columns.append(make(k,raw))
+                          self.ids.append((k,j))
+                  self.A=np.stack(self.columns,axis=-1)
+                  h=curve[2]
+                  self.h=make(M,(h(self.u),h(self.u,1),h(self.u,2)))
+                  self.linA=np.moveaxis(np.array([self.linear(j) for j in self.columns]),0,-1)
+                  self.linh=self.linear(self.h)
+                  self.mask=np.array([k in (0,4) for k,j in self.ids])
+              def linear(self,X):
+                  h,hs,hb,aa,bb,ab=X
+                  return -self.lat*aa-self.mer*bb+2*self.K*(self.hd[:,None]*hs-h)
+              def quad(self,A,B):
+                  return (A[3]*B[4]+A[4]*B[3])/2-A[5]*B[5]+self.K*(A[1]*B[1]+A[2]*B[2])
+              def fields(self,t,w):
+                  return t*self.h+(self.A.reshape(-1,len(w))@w).reshape(self.h.shape)
+              def eq(self,F):
+                  return (self.linear(F)+self.quad(F,F))/self.weight
+              def rows(self,t,w):
+                  return self.eq(self.fields(t,w)).ravel()
+              def jac(self,t,w):
+                  F=self.fields(t,w)
+                  a=self.A
+                  mat=(self.linA+a[3]*F[4,:,:,None]+a[4]*F[3,:,:,None]
+                            -2*a[5]*F[5,:,:,None]+2*self.K[:,:,None]*
+                             (a[1]*F[1,:,:,None]+a[2]*F[2,:,:,None]))
+                  return (mat/self.weight[:,:,None]).reshape(-1,len(w))
+              def second(self):
+                  mat=(self.linA[:,:,self.mask]/self.weight[:,:,None]).reshape(-1,sum(self.mask))
+                  target=(-self.quad(self.h,self.h)/self.weight).ravel()
+                  w=np.zeros(len(self.ids));w[self.mask]=lstsq(mat,target,cond=1e-12)[0]
+                  return w
+              def cubic(self,w):
+                  y=self.fields(0.,w)
+                  density=(self.rad*self.v/self.sup**3)[:,None]
+                  return float(np.mean(2*self.h[0]*self.quad(self.h,y)*density))
+              def audit(self,t,w):
+                  F=self.fields(t,w); e=self.eq(F); h,hs,hb=F[:3]
+                  P=self.sup[:,None]**2+2*h-2*self.hd[:,None]*hs-hs**2-hb**2
+                  rho2=(self.rad**2+self.z**2)[:,None]+2*h
+                  return dict(scalarMax=float(np.max(abs(e))),scalarRMS=float(np.mean(e*e)**.5),
+                              minSupportSquared=float(P.min()),minRadiusSquared=float(rho2.min()))
+          
+          def main():
+              name=os.environ["SCIENCE_INPUT"]
+              dense=(name=="resolved"); deg=15 if dense else 9; kmax=8 if dense else 6
+              cache={}
+              def screen(H):
+                  if H in cache:return cache[H]
+                  curve=meridian(8193,H)
+                  g=Grid(curve,95,25,4,deg,.5)
+                  w=g.second()
+                  out=dict(H=H,cubic=g.cubic(w),second=float(np.max(abs(
+                          (g.linear(g.fields(0.,w))+g.quad(g.h,g.h))/g.weight))),
+                          first=float(np.max(abs(g.linh/g.weight))))
+                  ua=np.linspace(1e-6,PI/2-1e-6,8001)
+                  r,z,v,vu,p,c,k,sup,hd=geom(curve,ua)
+                  D=2*max(1.,H,float(np.max(np.hypot(r,z))))
+                  out.update(Dsample=D,CDsample=float(max(max(abs(k)),max(abs(c/r)))*D),
+                             minSupport=float(sup.min()))
+                  cache[H]=out
+                  return out
+              Hs=np.linspace(.7,3.5,13)
+              original=[screen(float(v)) for v in Hs]
+              crossed=[]
+              for a,b in zip(original,original[1:]):
+                  if a["cubic"]*b["cubic"]<0:
+                      h=brentq(lambda v:screen(v)["cubic"],a["H"],b["H"],xtol=1e-8)
+                      crossed.append(screen(float(h)))
+              feasible=[w for w in crossed if w["CDsample"]<10] or [
+                       w for w in original if w["CDsample"]<10] or original
+              chosen=min(feasible,key=lambda w:abs(w["cubic"]))
+              curve=meridian(16385,chosen["H"])
+              train=Grid(curve,71 if dense else 47,27 if dense else 21,kmax,deg,.5)
+              held=[Grid(curve,102 if dense else 83,37,kmax,deg,.19),
+                    Grid(curve,127 if dense else 99,49,kmax,deg,.83)]
+              second=train.second(); prev=np.zeros(len(train.ids)); old=0.
+              ans=dict(input=name,original=original,roots=crossed,chosen=chosen,basis=train.ids,
+                       scope="fixed positive radial scalar equation; independent Cartesian development pending",
+                       stages=[])
+              for t in (.001,.01,.04,.10,.22,.40,.65,.90):
+                  x=prev+(t*t-old*old)*second
+                  fit=least_squares(lambda w:train.rows(t,w),x,jac=lambda w:train.jac(t,w),
+                                    max_nfev=32,gtol=2e-11,ftol=2e-11,xtol=2e-11)
+                  prev=fit.x;old=t
+                  row=dict(t=t,status=int(fit.status),nfev=int(fit.nfev),train=train.audit(t,prev),
+                           held=[g.audit(t,prev) for g in held],coeff=prev.tolist())
+                  ans["stages"].append(row)
+                  Path("mixed-return.json").write_text(json.dumps(ans,allow_nan=False)+"\n")
+                  print("MIRROR_STAGE",name,t,row["train"],row["held"],flush=True)
+          
+          if __name__=="__main__":main()
+          FROZEN_PYTHON
+          test "$(git hash-object mirror.py)" = "$ORIGINAL_BUNDLE"
+          sha256sum mirror.py
+          cat > mixed.py <<'FROZEN_MIXED'
+          """Full mirror-Neumann test on the returned Hermite (2,5) physical profiles.
+          The source artifact is never regenerated. A C2 tangent-angle interpolant
+          defines this particular physical metric, including the .12 vertical cylinder.
+          """
+          import json
+          import os
+          import zipfile
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline,CubicHermiteSpline
+          from scipy.linalg import lstsq
+          from scipy.optimize import brentq,least_squares
+          from mirror import Grid,radial,geom,PI
+          
+          GL,GW=np.polynomial.legendre.leggauss(12)
+          def original():
+              folder=Path("parent")
+              with zipfile.ZipFile("parent.zip") as f:f.extractall(folder)
+              records=json.loads(next(folder.rglob("records.json")).read_text())
+              entry=next(z for z in records if (z["height"],z["width"],z["ease"])==(.45,1.25,.06))
+              root=min(entry["roots"],key=lambda z:abs(z["T"]-.5689275299708749))
+              ind=int(np.searchsorted(np.linspace(.34,1.03,32),root["T"])-1)
+              name=f"sphere_0.45_1.25_0.06_{ind}.npz"
+              d=np.load(next(folder.rglob(name)))
+              r,z,p,c,k,a,f=(d[j] for j in ("R","Z","P","C","kmer","a","f"))
+              cylinder=.12*r[-1]
+              ell=np.r_[0.,np.cumsum(np.hypot(np.diff(r),np.diff(z)))]
+              ss=np.r_[ell,ell[-1]+cylinder]
+              angle=np.r_[np.arctan2(c,p),PI/2];km=np.r_[k,0.]
+              keep=np.r_[True,np.diff(ss)>2e-12]
+              ss=ss[keep]; th=CubicHermiteSpline(ss,angle[keep],km[keep])
+              def part(l,h):
+                  u=l[:,None]+(h-l)[:,None]*(1+GL)/2
+                  return (h-l)[:,None]*np.column_stack((np.cos(th(u))@GW,np.sin(th(u))@GW))/2
+              origins=np.vstack(([0.,0.],np.cumsum(part(ss[:-1],ss[1:]),axis=0)))
+              L=ss[-1];scale=L/(PI/2);H=origins[-1,1]
+              def rz(u):
+                  s=np.clip(L-scale*u,0,L);idx=np.clip(np.searchsorted(ss,s,side="right")-1,0,len(ss)-2)
+                  return origins[idx]+part(ss[idx],s),s
+              def curves(stretch):
+                  def coord(j):
+                      def value(u,nu=0):
+                          A,s=rz(np.atleast_1d(u));t=th(s);v=th(s,1)
+                          if j==0:
+                              return [A[:,0],-scale*np.cos(t),-scale**2*np.sin(t)*v][nu]
+                          return stretch*np.array([H-A[:,1],scale*np.sin(t),-scale**2*np.cos(t)*v])[nu]
+                      return value
+                  return coord(0),coord(1)
+              # The two reported fields are interpolated only as trial directions.
+              # The actual PDE and all metric derivatives use the tangent-angle curve.
+              Znew=origins[:,1]-H
+              h=[]
+              rr=origins[:,0]
+              for i in range(2):
+                  fa=np.r_[a[i],a[i,-1]][keep]
+                  ff=np.r_[f[i],0.][keep]
+                  val=rr*fa+Znew*ff
+                  uu=(L-ss[::-1])/scale
+                  h.append(CubicSpline(uu,val[::-1],bc_type=((1,0.),(1,0.))))
+              return curves,h,dict(T=root["T"],cone=root["cone"],source=name,
+                        cylinder=.12,knots=len(ss),physicalHalfArc=L,
+                        physicalH=H,maxNodeCartesianDifference=float(np.max(
+                          np.hypot(rr-np.r_[r,r[-1]][keep],origins[:,1]-np.r_[z,z[-1]+cylinder][keep]))))
+          
+          class MixedGrid(Grid):
+              def __init__(self,curves,h,nr,nq,degree,kmax,shift,screen=False):
+                  # Add a second radial distribution for the small polar enclosures.
+                  j=(np.arange(nr)+shift)/nr
+                  self.u=np.sort(np.r_[j*PI/2,(1-(1-j)**2)*PI/2])
+                  self.q=(np.arange(nq)+shift/3)*2*PI/nq
+                  self.shape=(len(self.u),nq)
+                  r,z,v,vu,p,c,km,sup,hd=geom(curves,self.u)
+                  self.rad=r;self.z=z;self.v=v;self.sup=sup;self.hd=hd
+                  self.K=(km*c/r)[:,None];self.mer=(sup*km)[:,None];self.lat=(sup*c/r)[:,None]
+                  self.weight=1+abs(self.mer)+abs(self.lat)+abs(self.K)*sup[:,None]**2
+                  self.columns=[];self.ids=[];self.QQ=self.q
+                  def make(k,raw):
+                      f,df,ddf=raw; fs=df/v; fss=(ddf-fs*vu)/v**2
+                      co=np.cos(k*self.q)[None,:];si=np.sin(k*self.q)[None,:]
+                      return np.stack((f[:,None]*co,fs[:,None]*co,(-k*f/r)[:,None]*si,
+                         fss[:,None]*co,(-k*k*f/r**2+p*fs/r)[:,None]*co,
+                         (-k*(fs-p*f/r)/r)[:,None]*si))
+                  for k in ([0,3,4,7,10] if screen else range(kmax+1)):
+                      for i in range(degree+1):
+                          raw=radial(self.u,k,i)
+                          if not screen and k in (1,2):
+                              # Fix horizontal origin and material second harmonic at waist.
+                              x=np.sin(self.u);t=np.cos(self.u);f,df,ddf=raw
+                              raw=(f*x*x,df*x*x+2*x*t*f,ddf*x*x+4*x*t*df+2*(t*t-x*x)*f)
+                          self.columns.append(make(k,raw));self.ids.append((k,i))
+                  self.A=np.stack(self.columns,axis=-1)
+                  self.linA=np.moveaxis(np.array([self.linear(y) for y in self.columns]),0,-1)
+                  self.modes=[make(k,tuple(f(self.u,o) for o in (0,1,2)))/abs(float(f(0.)))
+                              for k,f in zip((2,5),h)]
+              def seth(self,b):
+                  self.h=self.modes[0]+b*self.modes[1]
+              def moments(self):
+                  mat=(self.linA/self.weight[:,:,None]).reshape(-1,len(self.ids))
+                  out=[]
+                  density=(self.rad*self.v/self.sup**3)[:,None]
+                  for y in (self.modes[0],self.modes[1],self.modes[0]+self.modes[1]):
+                      g=-self.quad(y,y)
+                      w=lstsq(mat,(g/self.weight).ravel(),cond=2e-12)[0]
+                      zz=(self.A.reshape(-1,len(w))@w).reshape(y.shape)
+                      source=2*self.quad(y,zz)
+                      qr=[float(np.trapezoid(np.mean(v[0]*source*density,axis=1),self.u))
+                          for v in self.modes]
+                      out.append((qr,float(np.max(abs((self.linear(zz)-g)/self.weight)))))
+                  M=np.array([[out[0][0][0],out[2][0][0]-out[0][0][0]],
+                              [out[2][0][1]-out[1][0][1],out[1][0][1]]])
+                  return M,[v[1] for v in out],[
+                      float(np.max(abs(self.linear(v)/self.weight))) for v in self.modes]
+          
+          def main():
+              mode=os.environ["SCIENCE_INPUT"]
+              curves,h,ident=original()
+              fine=mode=="mixed-resolved"
+              deg=13 if fine else 8
+              screen={}
+              def get(s):
+                  if s in screen:return screen[s]
+                  g=MixedGrid(curves(s),h,63,35,deg,10,.43,True)
+                  M,errors,first=g.moments()
+                  den=float(M[:,1]@M[:,1]);bsq=float(-(M[:,0]@M[:,1])/den) if den else 0.
+                  u=np.linspace(1e-6,PI/2-1e-6,9000)
+                  r,z,v,vu,p,c,k,sup,_=geom(curves(s),u)
+                  D=2*np.max(np.hypot(r,z)); C=max(np.max(abs(k)),np.max(abs(c/r)))
+                  item=dict(stretch=float(s),det=float(np.linalg.det(M)),matrix=M.tolist(),
+                            bsq=bsq,cubicMismatch=float(np.linalg.norm(M[:,0]+max(bsq,0)*M[:,1])),
+                            second=errors,first=first,CD=float(C*D),D=float(D),minSupport=float(sup.min()))
+                  screen[s]=item
+                  return item
+              samples=[get(float(x)) for x in np.linspace(.55,1.65,9)]
+              roots=[]
+              for a,b in zip(samples,samples[1:]):
+                  if a["det"]*b["det"]<0:
+                      s=brentq(lambda x:get(float(x))["det"],a["stretch"],b["stretch"],xtol=2e-7)
+                      roots.append(get(float(s)))
+              cand=[v for v in roots+samples if .001<v["bsq"]<9 and v["CD"]<10] or [
+                     v for v in samples if v["CD"]<10] or samples
+              chosen=min(cand,key=lambda v:v["cubicMismatch"])
+              b=np.sqrt(np.clip(chosen["bsq"],.0025,4.))
+              coord=curves(chosen["stretch"])
+              train=MixedGrid(coord,h,47 if fine else 32,37 if fine else 29,deg,10 if fine else 7,.5)
+              held=[MixedGrid(coord,h,69,51,deg,10 if fine else 7,.18),
+                    MixedGrid(coord,h,80,59,deg,10 if fine else 7,.81)]
+              for gr in [train]+held:gr.seth(b)
+              ans=dict(mode=mode,physical=ident,screen=samples,roots=roots,selected=chosen,b=float(b),
+                       basis=train.ids,stages=[])
+              print("MIXED_SELECTED",json.dumps(dict(physical=ident,selected=chosen,b=b,
+                      rootCount=len(roots))),flush=True)
+              prev=np.zeros(len(train.ids))
+              span=chosen["D"]**2
+              for t in (.0001,.001,.01,.03,.07,.12):
+                  amp=t*span
+                  fit=least_squares(lambda w:train.rows(amp,w),prev,jac=lambda w:train.jac(amp,w),
+                                    max_nfev=24,gtol=1e-10,ftol=1e-10,xtol=1e-10)
+                  prev=fit.x
+                  row=dict(t=t,amplitude=amp,status=int(fit.status),nfev=int(fit.nfev),
+                      train=train.audit(amp,prev),held=[q.audit(amp,prev) for q in held],coeff=prev.tolist())
+                  ans["stages"].append(row)
+                  Path("mixed-return.json").write_text(json.dumps(ans,allow_nan=False)+"\n")
+                  print("MIXED_STAGE",t,row["held"],flush=True)
+          if __name__=="__main__":main()
+          FROZEN_MIXED
+          test "$(git hash-object mixed.py)" = 307e45b866c151476453c35695d132763132d6cf
+          sha256sum mixed.py
+          python -m py_compile mirror.py mixed.py
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16391035977/zip > parent.zip
+          echo '4b3ff19356ba6066396ec73abc30898e986468d9225077a8805e197f28861efa  parent.zip' | sha256sum -c -
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Screen the cubic projection and continue six frozen-metric amplitudes
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/mixed-whole-neumann"
+          python -u mixed.py
+          rm parent.zip
+          rm -r parent
+          wc -c mixed-return.json
+          sha256sum mixed-return.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-mixed-whole-neumann-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/mixed-whole-neumann
+          retention-days: 90
+          if-no-files-found: warn
