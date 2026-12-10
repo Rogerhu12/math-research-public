@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product**（已证明）：[完整证明](results/R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product.md)。所有同一实际 K、h(K)>1 的增强层乘积 P 满足有效 h(K)P≪_ε D^{1+ε}。因此 P≪_ε D^{1/2+ε}；整 j 或全部极阶含实际层积平方时，实际层积 ≪_ε D^{1/4+ε}，后二者用 Siegel 不保证有效。
+
 **R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
 
 此前完整页面保存在[2026-12-08-open-before-original_1728_field-b34d8595db46.md](notes/2026-12-08-open-before-original_1728_field-b34d8595db46.md)；未付量词均保留。

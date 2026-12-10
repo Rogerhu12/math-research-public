@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product**（已证明）：[完整证明](results/R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product.md)。所有同一实际 K、h(K)>1 的增强层乘积 P 满足有效 h(K)P≪_ε D^{1+ε}。因此 P≪_ε D^{1/2+ε}；整 j 或全部极阶含实际层积平方时，实际层积 ≪_ε D^{1/4+ε}，后二者用 Siegel 不保证有效。
+
 - **R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
 
 - **R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
