@@ -39,3 +39,9 @@ p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全�
 以非零标尺的阶数比较消去原整归一的有限例外，p>5 惯性时原整数矩非零给完整 usual 主部有限。Actions 精确枚举 p=17,29,41 的整个首圈，二次矩模 p 分别为7、2、15，故这三枚 usual p-primary 均有限；未断言群为零或无穷素数。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
 
 实际同步：2026-12-10 02:54:06 UTC，Actions run 48460154712 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10a29a8808435ee5404512ae88bb16001bd0ac63**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1568补证：The all-depth old matrix alphabet and the integral first moment of the single original coordinate
+
+真 nonbacktracking quaternion 分解把所有层 Weil 图放入同一固定整旧 isometry 群；mixed CB 行各系数统一 O(p)。保全部 signed 谱后整除给 F^ι 乘参考单位，故原单 F 一导由 p^{1-h}Σ_j j b_h(j) 模 p^h 精确读取，不再只读平方周期；所有层强整除仍可同时发生。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
+实际同步：2026-12-10 02:54:09 UTC，Actions run 48460154712 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **10cba402837860d6a209f84c71078f43bfce9ead**；相对前次已读提交，根 README 与本课题 README diff 均为空。

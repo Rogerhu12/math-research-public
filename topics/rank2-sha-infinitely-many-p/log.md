@@ -25,3 +25,5 @@
 2026-12-10 02:50:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 02:54:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：Order comparison at every good inert prime and three complete first spheres。以非零标尺的阶数比较消去原整归一的有限例外，p>5 惯性时原整数矩非零给完整 usual 主部有限。Actions 精确枚举 p=17,29,41 的整个首圈，二次矩模 p 分别为7、2、15，故这三枚 usual p-primary 均有限；未断言群为零或无穷素数。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:54:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：The all-depth old matrix alphabet and the integral first moment of the single original coordinate。真 nonbacktracking quaternion 分解把所有层 Weil 图放入同一固定整旧 isometry 群；mixed CB 行各系数统一 O(p)。保全部 signed 谱后整除给 F^ι 乘参考单位，故原单 F 一导由 p^{1-h}Σ_j j b_h(j) 模 p^h 精确读取，不再只读平方周期；所有层强整除仍可同时发生。完整源稿已逐字收录正式证明。
