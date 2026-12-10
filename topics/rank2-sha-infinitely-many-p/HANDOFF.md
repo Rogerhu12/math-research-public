@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：747c94096ec71b37b09c004046bdfa06f5306a3b
+最近读过的提交：3b43544bcf18c62aa3b239f7797f364fd466d831
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -40,3 +40,7 @@
 ### R1785：A level one theta square and one constant term for the original inert pairing
 
 原惯性配对等于一级模形式唯一分解中一个常数项的固定倍数。在四分之一长度的固定有理系数阵里，原标记替换最后一列后秩降一恰好等价于配对消失。[完整证明](results/R1785-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md)。
+
+### R1786：Two explicit cusp loops splitting the integral marked period at all large study primes
+
+原 CM 乘积在两个实际尖点环上给固定数域的整截面，有限个素数外原周期映射两个坐标均满。非零常数由一条固定 Hecke 值给出。[完整证明](results/R1786-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)。
