@@ -1,17 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 595,
+  "batch": 596,
   "jobs": [
     {
-      "name": "inspect-owned-publication-receipts-for-required-capacity",
-      "script": "inspect_owned_publication_receipts_for_required_capacity_4f20805d.py",
+      "name": "inspect-exact-historical-material-body-duplicates-for-capacity",
+      "script": "inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_owned_publication_receipts_for_required_capacity_4f20805d.json",
+        "{task}/parameters/inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.json",
         "--plan-sha256",
-        "09088dda9ad70776070edea9ab62cf352d297c8fc86cc9b6aef1e93cc028df72",
+        "97030101070c5a6c658241af938b0e993eec52dc46723ec630ad78f03420ecd0",
         "--out",
-        "{out}/owned_publication_receipt_capacity_candidates.json"
+        "{out}/exact_historical_material_body_duplicate_candidates.json"
       ]
     }
   ]

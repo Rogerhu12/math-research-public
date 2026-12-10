@@ -1,0 +1,12 @@
+{
+  "name": "read-actual-H060-second-cancellation-context",
+  "script": "read_actual_completed_job_failure_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_actual_H060_second_cancellation_context_4f20805d.json",
+    "--plan-sha256",
+    "86b984320f64a531b103181e473ead5315f0a51fa388beb5ef7213853653ca8a",
+    "--out",
+    "{out}"
+  ]
+}

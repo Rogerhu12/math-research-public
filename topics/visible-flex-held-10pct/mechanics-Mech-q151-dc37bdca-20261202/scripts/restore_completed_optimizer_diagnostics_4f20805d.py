@@ -128,6 +128,8 @@ if __name__ == "__main__":
     if os.environ.get("CASE") in (
             "rules-refresh",
             "inspect-owned-publication-receipts-for-required-capacity",
+            "inspect-exact-historical-material-body-duplicates-for-capacity",
+            "read-actual-H060-second-cancellation-context",
             "read-H080-sync657-actual-592-failure-context"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:

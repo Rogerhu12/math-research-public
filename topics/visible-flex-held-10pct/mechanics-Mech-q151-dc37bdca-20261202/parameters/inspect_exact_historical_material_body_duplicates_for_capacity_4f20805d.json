@@ -1,0 +1,16 @@
+{
+  "schema": "q151-exact-historical-material-duplicate-inspection-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "case": "inspect-exact-historical-material-body-duplicates-for-capacity",
+  "entry": [
+    "scripts/inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.py",
+    "5a0c59c90af9a058d72baaf685688775d9552664e7848cc53a807ec886916fd4"
+  ],
+  "maximum_run_id_inclusive": 48319388235,
+  "minimum_body_bytes_exclusive": 1000,
+  "maximum_body_bytes_exclusive": 100000,
+  "target_duplicate_bytes": 8000000,
+  "maximum_selected_aliases": 4000,
+  "report_maximum_bytes_exclusive": 95000,
+  "path_pattern": "results/runs/([1-9][0-9]*)/extension-[1-9][0-9]*-[A-Za-z0-9._-]+/output/(?:middle_membrane_657/)?material_fields/[0-9a-f]{64}_[0-9a-f]{64}/g[35]t[0-9]+_measured\\.json"
+}

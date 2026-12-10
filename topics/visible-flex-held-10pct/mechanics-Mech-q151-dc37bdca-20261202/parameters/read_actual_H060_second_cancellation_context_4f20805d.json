@@ -1,0 +1,18 @@
+{
+  "schema": "q151-actual-completed-job-failure-context-v1",
+  "entry": [
+    "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+    "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+  ],
+  "repository": "Rogerhu12/math-research-public",
+  "jobs": [
+    {
+      "run_id": 48371563198,
+      "job_id": 148744670264,
+      "source_commit": "06ae17511563291823b6f3b96eb8e6da20c01773",
+      "case": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+      "scope": "Read the actual second Step7 cancellation after completed source restoration; upload steps were skipped, so no new numerical field is inferred."
+    }
+  ],
+  "scope": "Read-only bounded native error context of the actual second cancellation; no rerun, original shell integration or accepted-state change."
+}

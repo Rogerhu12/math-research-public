@@ -1,0 +1,12 @@
+{
+  "name": "inspect-exact-historical-material-body-duplicates-for-capacity",
+  "script": "inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.json",
+    "--plan-sha256",
+    "97030101070c5a6c658241af938b0e993eec52dc46723ec630ad78f03420ecd0",
+    "--out",
+    "{out}/exact_historical_material_body_duplicate_candidates.json"
+  ]
+}
