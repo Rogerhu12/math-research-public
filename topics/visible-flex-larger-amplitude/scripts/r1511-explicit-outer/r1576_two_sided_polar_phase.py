@@ -21,7 +21,7 @@ class Angles:
         self.cache={}
     def project(self,c):
         f=lambda b:(GW@np.exp(self.b@np.r_[b,c]))/2.-1.
-        mag=1+sum(abs(c));c0=brentq(f,-mag,mag,xtol=2e-14)
+        mag=1+sum(np.abs(c));c0=brentq(f,-mag,mag,xtol=2e-14)
         k=np.r_[c0,c];row=(GW*np.exp(self.b@k))@self.b
         derivative=np.vstack([-row[1:]/row[0],np.eye(3)])
         return k,derivative
