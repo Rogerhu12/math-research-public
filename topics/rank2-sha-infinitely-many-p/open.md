@@ -42,6 +42,34 @@ $
 
 **现在的直接待证命题。** 对无穷多个惯性 $p$，至少一个深度的上述真实整数矩不满足增强整除。固定旧向量、全相位及全部层已统一，不能用任意有界字母序列代替，也不能从非周期、非有理或单条 graph 非零推出这个命题。
 
+### 固定 CM 分量与完整 Eichler 约束
+
+[R1570](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md) 已把任意 principal 角色的全部有限行降到 level $3\cdot180^2$ 的同一固定 CM 整格。精确非本原项为 $M_L^f=E_L^f-V_pE_{L-1}^{\operatorname{Tr}f}$；所有奇数 $L$ 的 $E_L^f$ 为零。分裂球完整相位给旧 unary 表示 $W$，每个旧坐标都精确由同一 $W(b)^{-1}$ 作用于两槽得到。用真实算术参考 $R_0=a_{5625}/a_{5625}(0)$，完整 $7,13,19$ 核纤维校准将 27 个候选收为唯一 $E_9$：
+$
+ (\mathcal V_p^0)_c(q)=
+ -\frac{24D_0(p+1)}{p\delta}F'_p(0)
+ \sum_{n\equiv c^2\ (180)}a_n(E_9)q^n .
+$
+每个有限偶行也有同一 Fourier 形状。这里固定的是 CM 形式，前面的原标量仍随 $p$。
+
+必须保留 $K(\sqrt[3]5)$ 的非平三次角色：degree-$27$ 的有理 isogeny 将 $\operatorname{Res}_{\mathbf Q(\sqrt[3]5)/\mathbf Q}E_9$ 与 $E_9\times E_{225}\times E_{5625}$ 的整个通常 $p>3$ 主部逐项对应。$E_9(\mathbf Q)$ 的点被该非平投影杀掉，原两独立点在三嵌入的线性 logarithm 行共线，不能由辅助秩一曲线的点直接推出原标量非零。完整谱还须区别 $B$ 与 $R_0$：$F=UF_0$、$U(0)=1$，R1568 的全卷积已纠正为保留 $UU^\iota$；原一导和有限素数证书不变。
+
+[R1571](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md) 保原 $C,B$ 整表，定义固定的范数一代数乘积
+$
+ u_{n,c}=\prod_{N\alpha+N\beta=n,\ \alpha\beta\ne0}
+ (\alpha\beta/\overline{\alpha\beta})^{w_c(\alpha,\beta)},\quad
+ I_{p,c}=\sum_{n\ge1}\log_p(u_{n,c})q^n/n .
+$
+原主部无限**等价**
+$
+ I_{p,c}(q)-p^{-2}I_{p,c/p}(q^{p^2})\in\mathcal O_{K,p}[[q]]
+$
+对全部旧 $c$ 成立。这已保留真正的 $p^2$ 去非本原项。等价地，原整条 logarithmic theta 的 Eichler 原函数统一在 $p^{-1}$ 整格；原一导非零时，$q^{p^{2h}}$ 的实际系数给趋向 $-\infty$ 的精确赋值。固定 $L=K(E_1[180])$ 的一组全局正常基在所有 $p$ 上以全部 completions 使用，满足 $\phi^2e_c=e_{pc}$；因此也得到一个真正的 Dieudonné–Dwork 指数整性判据，数域和基不随研究素数改变。
+
+已完成的[原乘积支撑证明](notes/2026-12-10-positive-density-split-valuations-and-saturated-kummer-blocks-in-the-fixed-multiplicative-eichler-coefficients.md) 由真 $89$ 非零推出固定 split ray 上 $v_\lambda(u_{A N\lambda+B,c})=d\ne0$，且此前全部系数的同一赋值为零。原乘积在前 $X$ 项的秩至少 $\gg X/\log X$，并在每个指定 $p^k$ 进度的真 primitive quotients 上给饱和 Kummer 子式。坏 $p$ 将这些真扩张在 $p$ 处全分裂；全局独立本身不排除这个局部条件。
+
+**现在继续的入口。** 证明上述固定乘积的真正 Dwork 缺陷在无穷多个惯性 $p$ 非零，或把单一 CM 标量接入有非消失上界的算术互反律。系数含 $\log_p(u_{n,c})$，不能仅由固定数域和正常基把它们当成一个代数系数形式芽而直接套代数化定理。
+
 ### 已有同一有理矩阵和有效非零窗
 
 在 $E_1:y^2=x^3+1$ 上保留固定两截面
@@ -113,6 +141,18 @@ $$
        =\frac{12\alpha^2}{\alpha-\beta}\Theta_f g_\alpha .
 $$
 两列选择的完整有限原子式是 $D_{M,n}=C_{M,n}+C_{M,n-1}$。野导子 $p^a$ 的整球迹准确为 $12\alpha^a\Theta_f(\chi)g$；概率球平均的导子分母不能遗漏。原通常主部无限迫原平 tame 测度的增广阶至少四，故证明原投影后二阶在无穷 $p$ 非零足够。固定范数 $13,19$ 的未投影 log 平方确有非零值，它们还不能代替这个系数。
+
+### 完整移动除子与同一有理曲率矩阵
+
+[R1569](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md) 用真正 scalar old trace 构造全局 polynomial primitive，并保留所有移动零点。canonical primitive 的微分系数自身亦 exact，故原读数精确为 $y_p=H\operatorname{Res}G\,d\log R=-H\operatorname{Res}\Lambda R_2$。完整非原点移动除子经固定 Stieltjes moments 与 sigma addition 化为 $H[z^{p-1}]U(z)\log(\sigma(z)/z)$；原点给互补高半，二者合起来才是原 $y_p$。所有深 étale 原始点的单位控制和无权中心迹非零均已支付，不能删掉原非恒权重。
+
+同一固定有理数 $Z_k=u_{12k}-180[z^{6k}]\log(\sigma/z)\,u_{6k}$ 同时测两型 $p=6k\pm1$：$v_pZ_k<1$ 足以通常有限。在完整普通 split ray 它为 $182y_p\bmod p$；惯型保留原导数的下一位。更完整的固定矩阵
+$
+ Z_{k,m}=\frac{((6k)^2-1)^{2m-2}}2
+ ((2m)!\,u_{12km}-4m!\,c_k^m u_{6km}),\quad
+ c_k=90[z^{6k}]\log(\sigma/z)
+$
+在每个坏素数处整行增强可除，且 $m=p^a$ 的真实赋值斜率精确区分通常有限性。磁平移分离不同旋转格给每一进度的实际 theta 复阶恰为二，故任意有限行在删去任意有限列后仍独立。仍要在**同一个非零有理子式**上控制见证列、所有素数的真分母和坏素增益，不能由逐行非退化直接推出无穷素数。
 
 ### 已消去其他新增分歧的伴随族
 
