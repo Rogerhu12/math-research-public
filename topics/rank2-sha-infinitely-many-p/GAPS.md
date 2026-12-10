@@ -13,6 +13,10 @@ $$
 
 **待证命题。** 无穷多处 $n=0$，或有无穷多处 $n>0$ 且 [R1652](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md) 的某个末端域可实现至少 $n-1$ 维正号局部缺陷。负号 $n$ 维及其 [R1654](results/R1654-the-terminal-negative-cassels-tate-form.md) 配对已知，不可换符号。[R1660](results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md) 在末端 $n+1$ 素类非零（例如 $b_1=n$）时，真实导数的深度逐对等于原主部长度尾和。仍须排除开头的无穷项；一次标量非零足够。
 
+**新检验。** 无穷多处 [R1677](results/R1677-the-two-reduced-groups-over-a-prescribed-rational-line.md) 的有理点严格线域里，两符号通常群除去可除部分后生成元个数相等。无需导数非零，负号恰有 $n$ 个，正号少原余秩个。R1675 的辅助缺层全是可除群，故生成元应在有限商上计数。
+
+[R1674](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md) 在 $c$ 有限时还能把任意原类放入次数 $p^{b+c}$ 的循环限制核，且核与这条线的指数至多 $p^c$。可除类也满足这样的结论。要从此回到原问题，须用实际点群或对偶性控制原有限商上的生成元。
+
 ## 实际有限群的全深度检验：R1635–44
 
 **待证命题。** 对无穷多个不同素数 $p$，存在 $j\ge1$，在 [R1640](results/R1640-all-prescribed-depths-of-the-mixed-pencil.md) 所造混合塔的次数 $p^j$ 反射子域 $k$ 上，令 $H=\ker(\operatorname{Tr}:\operatorname{Res}_{k/\mathbf Q}E\to E)$，$C=\Sha(H/\mathbf Q)[p^\infty]$，$\alpha:H\hookrightarrow\operatorname{Res}_{k/\mathbf Q}E$。证明
