@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：16712238b0b8b8e398b78dde507cf965a6f28f46。
+最近读过 README 的提交：8d73d8f42a06b9801c6b6de15b5f95889c704b15。
 
 ## 近期已证明
+
+- **R2119-the-two-wild-primes-in-the-equianharmonic-numerator**（已证明）：[完整证明](results/R2119-the-two-wild-primes-in-the-equianharmonic-numerator.md)。2、3 的深接触同样有对齐估计 v_qJ≪log p。2 处 J 非立方、3 处 −16J 非立方即自动对齐。故正号公共零纤维的原分子中，所有非三倍赋值的完整素幂之积 ≤p^C，含野素数。 余下错位立方根 U 与分母 B 有 max(log U,log B)≫p；q∣U 分裂于 M 且 q≥5 须 4q≥p²。
 
 - **R2119-a-polynomial-bound-for-the-aligned-equianharmonic-part-of-the-original-numerator**（已证明）：[完整证明](results/R2119-a-polynomial-bound-for-the-aligned-equianharmonic-part-of-the-original-numerator.md)。正号公共三次零纤维：原分子里 p 部分与所有 q∤6p 的等谐对齐部分之积 ≤p^C，含所有这些 q 的非三倍赋值，特别 v_pJ 绝对有界。用两权中心值证特征零导数非零，整化后对同一代数整数取范数。
 
@@ -26,10 +28,8 @@
 
 - **R2119-polynomial-indices-in-both-signs-of-the-actual-cubic-support-families**（已证明）：[完整证明](results/R2119-polynomial-indices-in-both-signs-of-the-actual-cubic-support-families.md)。任意固定 η>0，原正号秩零与负号秩一轨道都容许 6b≤p^δ，δ=min(1/100,η/(16+16η))/200。正号极点检验可删任意总乘积≤p^δ/6 的≥5完整素幂；仅对剩下的素数取差分。
 
-- **R2119-simultaneous-separation-of-small-discriminant-cm-fibers-for-the-actual-positive-cubic-point**（已证明）：[完整证明](results/R2119-simultaneous-separation-of-small-discriminant-cm-fibers-for-the-actual-positive-cubic-point.md)。正号公共零纤维同时避开 (D,3p)=1、p>cη(1+3|D|)^{1+η} 的全部极大阶 CM 纤维，覆盖所有理想类、项链及三根。原 J=A/B 满足 B^{h_D}H_D(A/B) 整除非零结式；好位还有真实非挠 Heegner 点的约化深度界。
-
 ## 当前缺口和工作文件
 
-补上 2、3 的真对齐条件，研究原分子错位且三倍赋值的剩余块和原分母。
+把高度下界落实在原分母与错位三倍赋值块上，比较分裂素 Frobenius；处理实际旋转域的 Gaussian 与有符号四级目标。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
