@@ -375,3 +375,7 @@
 2026-12-10 12:01:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：The native first digit from special-fibre data alone。完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。完整源稿已逐字收录正式证明。
 
 2026-12-10 12:01:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：The true common elliptic summand and vanishing of the diagonal。三权二张量有原曲线为共同直和因子；全局符号和局部三线性条件迫相应不定四元数曲线的对角投影为零。完整源稿已逐字收录正式证明。
+
+2026-12-10 12:01:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596。任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 12:01:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

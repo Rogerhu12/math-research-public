@@ -51,3 +51,9 @@
 三权二张量有原曲线为共同直和因子；全局符号和局部三线性条件迫相应不定四元数曲线的对角投影为零。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
 
 实际同步：2026-12-10 12:01:10 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5290873e384fdbf51ca9a4bd8ee99dd003a75405**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1596：Finite linear ray sums and one simultaneous graph moment
+
+任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
+
+实际同步：2026-12-10 12:01:13 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6574a4fe8bc6c0f5bc0e92436b3230b574e2194c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
