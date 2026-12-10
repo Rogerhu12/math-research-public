@@ -230,3 +230,7 @@ H2仍运行605的13步/952块数值请求。contact_H020_continue_original_mater
 assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json及同名_job.json登记自然缓存任务。先用已保全原M20矩阵、12相位border和原geometry构造原basis，再调用原natural_frame和pressure.frame。原自然归约、特征分解、控制行及材料模型均不改；新矩阵的实际原始payload必须等于旧source_tables登记，不能把仅有相近数值称为原缓存。M24实测A的raw差单列；最终3599入口仍读606保全的真实七行A和12/3块。完整矩阵按64行分NPZ且仅留Actions；Git只提交完整小报告/每块与全矩阵哈希，单文件<5MB。
 
 40分钟资源段中，natural_frame只复用已保存的原32列检查点。未来continued必须填写真实归档和报告字节/SHA；open_reference先核实际producer/run/request、逐块raw与全W3584/H3591，再交付同一冻结模型上下文中的bulk/geometry/parameters。当前continued及未来完整cache绑定为空，不派发缺少输入的物理续算。原已接受平衡和变形材料积分均不重做；缓存恢复不关闭任何科学门。[607完整来源](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
+
+### 608：逐字复核控制矩阵限制
+
+按[实际来源记录](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)核606新档和原15953569350 ZIP，再读field/control_rows/actual_seven_rows.npz。使用该NPZ实际retained_indices（按序0:2952、3528:3555）取A3591[:,retained_indices]，得到原7×2979 A0；A3591[:,:3555]是原M24七行，3555:3591为36个全零控制列。对C-contiguous float64原始字节取SHA256；分别与M24 frame owner.parent_A、frame.A及2048 rows.json核对。向A3591依序补12和3个float64零列，分别核原+12和+3 peak_field/progress.json的model_contract.A。该操作只读取控制系数，不计算壳的能量、材料积分或平衡；原H/W缓存仍须实物验证。

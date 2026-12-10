@@ -1,0 +1,123 @@
+{
+  "schema": "q151-batch608-recovered-literal-controls-and-current-handoff-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 608,
+  "actual_control_source": {
+    "path": "notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json",
+    "ref": "3ff7dede7253aebe6365de57554d92c742506569",
+    "bytes": 10011,
+    "sha256": "d465c9531313a8e578236c00aa592244565833b4383231fe87091370bbf4102a",
+    "git_blob": "3d3f9df5506118f3eaeeafd7bedc8e77b1757d49"
+  },
+  "scope": "Verify actual saved control-row restrictions without changing physics or integrating an accepted field.",
+  "original_M24_reference": {
+    "path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/output/natural_frame/frame.json",
+    "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+    "bytes": 50861,
+    "sha256": "dfa436170fe066c7ac0f1def8befce220f6a59c484c8d01c559183b0ebd2422e",
+    "git_blob": "43ad654aa048f0611c9b330aeb0b32addda66e23"
+  },
+  "operations": [
+    "Read the whole preserved 606 archive and each original whole ZIP after its recorded byte/SHA check.",
+    "Read actual_seven_rows.npz and its true retained_indices/new_indices; verify the original signed 2048 control receipt.",
+    "Use the literal retained indices to obtain A0, and contiguous first 3555 columns to obtain A3555; compare original raw signatures.",
+    "Append the original zero columns to obtain A3603 and A3606 and compare both actual peak-field model contracts."
+  ],
+  "material_integrations": 0,
+  "equilibrium_solves": 0,
+  "H0_or_W_computed": false,
+  "additional_narrow_archive_check": {
+    "run_id": 47360470464,
+    "archive_id": 15880402839,
+    "archive_name": "q151-extension-47360470464-1-contact-H080-fixed-sync-return310-K24-M20-to-M24-same-12-phases",
+    "registration": {
+      "path": "parameters/contact_H080_return310_M24_actual_G5_budget_4f20805d.json",
+      "ref": "9a1bdaedb12ababa3b27a8ef716f392508766e2c",
+      "bytes": 3479,
+      "sha256": "476c3af0374da1890970465c908c6df6238592ec872973341bd48c9deacb63df",
+      "git_blob": "43703c58484f89615a906d902e7a19f32ff934d7"
+    },
+    "query": "/actions/runs/47360470464/artifacts?per_page=100&name=q151-extension-47360470464-1-contact-H080-fixed-sync-return310-K24-M20-to-M24-same-12-phases",
+    "actual_result": {
+      "total_count": 0,
+      "artifacts": []
+    }
+  },
+  "active_execution": {
+    "batch": 607,
+    "source_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1",
+    "run_id": 48473397361,
+    "jobs": {
+      "H020": 148903013558,
+      "natural_reference": 148903013587
+    },
+    "observed_utc": "2026-12-10T04:39:56Z",
+    "both_step6": true,
+    "no_new_scientific_result_received": true
+  },
+  "native_validation": {
+    "files": [
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+        "bytes": 25117,
+        "sha256": "4dd992fef34b5f0cb309a076a620a1de0e30ae6711f9cfa420736fcc912ce93a"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+        "bytes": 16230,
+        "sha256": "0d8500e6036f1626a0e5c0c74b441743c832f7a36528de3515a0358a04eed8ea"
+      },
+      {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+        "bytes": 11650,
+        "sha256": "c8964ade94e0c3f95bf3e2f8007fc35a8a315571d5769fcd4fe47f4c0e81579e"
+      }
+    ],
+    "ast_and_compile": true,
+    "physical_evaluation": false
+  },
+  "native_public_pull": {
+    "completed_utc": "2026-12-10T04:44:44.422512+00:00",
+    "before": "6743a81a07d51082b6ad0e2b80d06d60faafa90f",
+    "after": "35df92e87384cd2d17dd1d0d3a41c849c5e2431c",
+    "partial_filter": "blob:none",
+    "sparse_paths": [
+      "engineering notes",
+      "engineering parameters",
+      "engineering scripts"
+    ],
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "first_attempt_argument_error": "git pull did not support --filter; repeated using the existing and explicit remote.origin.partialclonefilter=blob:none configuration; the second actual pull succeeded."
+  },
+  "rule_receipt": {
+    "path": "results/runs/48435283307/extension-8-rules-refresh/output/rules.json",
+    "ref": "2d61ee1455517d71a75ad22dd117ecd9deeda3d2",
+    "bytes": 1548,
+    "sha256": "885ebfe211546ab616780f44ec262d349c7f5148fa8a86ed582d6ee9c52e1f33",
+    "git_blob": "2fa2c924941d69943d0f356d279a0134bb5c5a14"
+  },
+  "handoff": {
+    "before_bytes": 11453,
+    "after_bytes": 9368,
+    "content": {
+      "path": "HANDOFF.md",
+      "ref": null,
+      "bytes": 9368,
+      "sha256": "82e02dce91f9fed0bc5ba9b8e2b466634c044af266de0435cc91a7df98a6ca51",
+      "git_blob": "71b0cd827b60d9946f4c230aeda4b541f6f6906c"
+    },
+    "full_previous_handoff_commit": "3837ed3545a4540cd8651005cdeb4094b55da7b1"
+  },
+  "workflow_request_unchanged": true,
+  "new_job_dispatched": false,
+  "scientific_gates_changed": false,
+  "accepted_report_values_changed": false,
+  "native_interruption": {
+    "during": "Verification immediately after applying the five complete 608 patches and before any native Git commit/push",
+    "observed_utc": "2026-12-10T04:50Z",
+    "native_commit_confirmed": false,
+    "content_preserved_in_full": true,
+    "fallback": "Root README 17, whole UTF8 files below 100000 bytes; no binary, encoding or fragments."
+  }
+}

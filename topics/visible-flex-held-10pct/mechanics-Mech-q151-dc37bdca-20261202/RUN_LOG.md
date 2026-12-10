@@ -300,3 +300,9 @@ H6新30d7ca7f…外层在原fsync+replace成功后计新增配对材料块，至
 607另以原0987 M24和2010压力参考程序补装原档缺失的576与36自然输入，不重新求解或积分任何已接受变形场。M20/12相位H/W和几何原字节直接读取；新实际矩阵逐块及全raw与旧记录一致才标cache_ready，当前还没有该实档。32列原检查点可续，40分钟资源段、64行NPZ均只改保存粒度；未解析的local=None明确记null并拒绝使用。root和447整源审阅、428实际接口复审；物理2e−5/2%与七项两邻点集合不变，REPORT数值不变。
 
 R58两仓真实pull04:33:49.127930/04:33:53.142454 UTC，根/课题/私有README均与R57同；规则fixed2d61ee14…回执1548 B/885ebfe2…完整核回。[全部来源与三签](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
+
+## 608 — 原控制行的实际子矩阵与原生恢复
+
+从606实档逐层核原七控制行、retained/new索引；A0[7,2979] raw a355886c…和A3555 raw08a56a0b…与原M24签同，末36列非零数0，补12/3零列后的A3603/A3606与两原实场控制器逐raw同。完整来源和实际二进制字节签写入[原控制行实核](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)，没有新积分或平衡。更早M24档15880402839的精确来源列表也为空，607自然缓存任务继续，不冒称已恢复。
+
+04:40原生恢复；607三源AST/compile通过。公开部分克隆04:44:44.422512 UTC实际pull --rebase至35df92e8…，根/课题README不变；私有侧R58实际pull继续有效。交接压至10KB内，旧细节保留在原notes与提交，不改变REPORT或原七项两邻点。此次master未改，不重复派作业。[608来源与复现](notes/batch608_literal_control_rows_and_resumed_native_publication_4f20805d.json)。
