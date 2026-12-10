@@ -192,3 +192,8 @@ p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为
 K=k₂=M 的每个原整 J：任一 q∤6p 真三次接触若 v_q b≡−v_q J 则两侧均正秩。任一秩零的实际 c 本身必在 27 个 2^i3^jp^k 立方类内。以二阶微分、Frobenius 饱和子束和 5 处 Cartier 清掉小特征例外。
 核验与边界：核对右标记与 CM 切向、Welters (2.12)、行列式次数同余和同分量消五次系数。底稿 cd8eb507a3f87bdd07bf70b6f1e4152c6600b508。 终端离线，job 149135279393 公库实际拉取和规则检查步骤已成功，私库步骤日志开放后补录精确提交。最新 main 两 README 已核。
 实际pull回执：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
+
+2026-12-10 12:10:59 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-actual-quartic-shell.yml 和 scripts/actual_quartic_shell_redei_seed.py，公开 Actions 检验四次范数权 Rédei 构造的高斯与二进槽候选，理论适用性待证；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T12:10:44.700825+00:00已读0cfd427a2d521e738f2d8177d8435228b8d6455f，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；三个 README 未变；QUEUE 已核；只把筛查当探索，未把程序判断视为原曲线结论。
+
+原生实际 git pull --rebase 已于 2026-12-10T12:11:10.981176+00:00 完成；已读 origin/main=0cfd427a2d521e738f2d8177d8435228b8d6455f，根与本课题 README blob 核对无变。

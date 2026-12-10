@@ -45,3 +45,10 @@
 本次实际同步：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+2026-12-10 12:10:59 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-actual-quartic-shell.yml 和 scripts/actual_quartic_shell_redei_seed.py，公开 Actions 检验四次范数权 Rédei 构造的高斯与二进槽候选，理论适用性待证；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T12:10:44.700825+00:00已读0cfd427a2d521e738f2d8177d8435228b8d6455f，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；三个 README 未变；QUEUE 已核；只把筛查当探索，未把程序判断视为原曲线结论。
+
+原生实际 git pull --rebase 已于 2026-12-10T12:11:10.981176+00:00 完成；已读 origin/main=0cfd427a2d521e738f2d8177d8435228b8d6455f，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=d63559263df96a3c3e0f8cc0bf199a5576692c93，时间 2026-12-10T12:11:35.301603+00:00，两 README 无变。

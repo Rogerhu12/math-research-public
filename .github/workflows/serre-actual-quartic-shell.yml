@@ -1,0 +1,27 @@
+name: Serre actual quartic shell seeds
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-actual-quartic-shell.yml'
+      - 'topics/serre-uniformity/scripts/actual_quartic_shell_redei_seed.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: topics/serre-uniformity/scripts/actual_quartic_shell_redei_seed.py
+          sparse-checkout-cone-mode: false
+      - name: Find a quartic seed with Gaussian and dyadic conditions
+        run: |
+          set -euo pipefail
+          src=topics/serre-uniformity/scripts/actual_quartic_shell_redei_seed.py
+          sha256sum "$src"
+          python3 "$src" | tee "$RUNNER_TEMP/serre-quartic-seed.txt"
+          sha256sum "$RUNNER_TEMP/serre-quartic-seed.txt"
