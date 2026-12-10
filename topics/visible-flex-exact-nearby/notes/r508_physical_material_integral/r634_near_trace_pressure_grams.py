@@ -148,9 +148,9 @@ def energy_axes(work, side, end, measured, trace):
     print('TRUE_CAP_ENERGY_MAJORANTS',side,json.dumps(dict(diagonal=np.diag(M).tolist(),blocks=axes),separators=(',',':')),flush=True)
     spans = [(a,b+1) for a,b in zip(head.critical.FREQ,head.critical.ENDS) if b<64]
     blocks = np.empty((len(spans),len(spans)))
-    for i,(a,b) in enumerate(spans):
+    for i,(a,end_row) in enumerate(spans):
         for k,(c,d) in enumerate(spans):
-            block = M[a:b,c:d]
+            block = M[a:end_row,c:d]
             blocks[i,k] = min(np.linalg.norm(block),np.sqrt(block.sum(0).max()*block.sum(1).max()))
     upper_ends = list(zip(head.critical.FREQ[len(spans):],head.critical.ENDS[len(spans):]))
     cross = np.zeros((len(spans),len(upper_ends)))
