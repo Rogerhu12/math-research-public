@@ -301,3 +301,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 入口只含两原pure，参数全签见[617记录](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。固定返105的d98333d5…计划由601原7c30b95c模板填真实source/run/job/ZIP；软指270的3e5a2776…计划由原ba9e1a0f模板填执行三元组/ZIP。对应原reader7724adae…、eee682e8…及各delegate保持。正式ZIP分别16376315664/9605849 B/48cacb6c…和16375387015/3419838 B/bf4cfd74…。
 
 读取完整原场、历史前缀、方向与材料块；预算STOP只是原时间guard退出，不能替代二进制读回或驻定。原63/9之后的新增数据以本批实际读回为准，实际归档前不预填后继场或游标。规则回执R62为extension-12/rules.json、1548 B/b833d23b…，实际双pull和空README diff已核。
+
+## Batch 618：预载原生输入
+
+[输入、入口和旧签名](notes/batch618_free50_registered_inputs_and_657_readback_diagnostic_4f20805d.json)。free50仍为616原557 B/619e13d1…作业，按新源提交执行；旧提交重跑不会得到新登记。预载请求40113 B/abf9161c…、脚本13762 B/3a5bfddc…将原15722124435与几何15857421710按原位置恢复。未变更物理请求、Armijo或验收。第二项只读615中657已完成作业的有限失败上下文，检查 actual_completed_job_failure_context.json 的 read_complete 与身份后再判断原因；不产生新场。

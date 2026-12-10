@@ -1,0 +1,12 @@
+{
+  "name": "read-H080-sync657-615-reader-failure-context",
+  "script": "read_actual_completed_job_failure_context_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_original_615_reader_failure_context_4f20805d.json",
+    "--plan-sha256",
+    "0113c6f749e70899856b87bdadb88c6098bed071a7e5477ceae9dcd10763e1e0",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,4 +1,4 @@
-"""Restore original run manifests and completed optimizer records from immutable Git commits."""
+"""Restore records from fixed Git commits."""
 from collections import defaultdict
 import hashlib
 import json
@@ -1155,6 +1155,7 @@ if __name__ == "__main__":
             "read-actual-H060-second-cancellation-context",
             "read-actual-H060-observed-worker-cancellation-context",
             "read-H080-sync657-actual-592-failure-context",
+            "read-H080-sync657-615-reader-failure-context",
             "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:

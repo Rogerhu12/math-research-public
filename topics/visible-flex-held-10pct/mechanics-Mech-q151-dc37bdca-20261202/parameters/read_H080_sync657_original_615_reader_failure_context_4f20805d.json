@@ -1,0 +1,16 @@
+{
+  "schema": "q151-actual-completed-job-failure-context-v1",
+  "entry": [
+    "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+    "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80"
+  ],
+  "repository": "Rogerhu12/math-research-public",
+  "jobs": [
+    {
+      "run_id": 48492795085,
+      "job_id": 148967635312,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add",
+      "case": "read-H080-sync657-after-598-positive32-paired-work"
+    }
+  ]
+}

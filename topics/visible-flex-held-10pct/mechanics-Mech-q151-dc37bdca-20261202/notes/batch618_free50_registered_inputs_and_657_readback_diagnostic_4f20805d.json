@@ -1,0 +1,162 @@
+{
+  "schema": "q151-batch618-free50-preload-and-657-original-reader-context-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 618,
+  "baseline": {
+    "commit": "229d5496cd11bb7a27d07a851e27d3b1ea346f6f",
+    "parent": "54e7e2ef62c302000ce5bcf4852ded94c16fda37",
+    "root_tree": "65a391ecf15e84b366ce580dec8a039d29d413f7",
+    "current_head": "229d5496cd11bb7a27d07a851e27d3b1ea346f6f",
+    "engineering_tree": "d55a3a32e5674e3c88d4d16dffe6b4d97469226a",
+    "engineering_bytes": 198456806,
+    "files": 9,
+    "attempts": 1
+  },
+  "free50": {
+    "failed_source": "025a8102564c05ffce74ae40b9f900eeab1b3ecc",
+    "failed_run": 48493695837,
+    "failed_job": 148970687225,
+    "complete_sources": [
+      {
+        "path": "results/runs/48493695837/extension-1-H080-free50-63steps-i63-170tiles-original-spline-value-reuse/output/H080_free50_spline_cache_execution_stop.json",
+        "bytes": 6496,
+        "sha256": "aeff7a730a6b35db37df25f2f4dcadbec4ac03e0ee93232c5e03c032f9c0c374",
+        "git_blob": "66205151bfb8460a58765c5267586dc7e40c7eaf",
+        "ref": "ec88f13a34e6aff1a576509b7ebf2a7eff223199"
+      },
+      {
+        "path": "results/runs/48493695837/extension-1-H080-free50-63steps-i63-170tiles-original-spline-value-reuse/run.json",
+        "bytes": 2651,
+        "sha256": "d7b2b044cd14aafa843d389508b5c2313b108f80e56bc3e25b6f66abc533c3ad",
+        "git_blob": "7aa971633e7ed51d09f0d89564d18504eec63e1d",
+        "ref": "ec88f13a34e6aff1a576509b7ebf2a7eff223199"
+      }
+    ],
+    "observed": "CalledProcessError for original geometry archive 15857421710 under original_frame/original_grid/prior_grid/retained_frame/parent/material. No new accepted field or material work received from this entry.",
+    "inference": "The preload selector matches the master job script. Original delegate only was registered, so the new exact-value wrapper did not install the preserved input.",
+    "prior_selectors": [
+      {
+        "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        "bytes": 36348,
+        "sha256": "dbe3dd4707aab0bbf858859d0e7573d9baccdaaf16b1917509f1f1886fed8f19",
+        "git_blob": "82efb1f2b5685d6f4cb9e450b587780b5581baad",
+        "ref": "025a8102564c05ffce74ae40b9f900eeab1b3ecc"
+      },
+      {
+        "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        "bytes": 13762,
+        "sha256": "f4900f94160b9425323d00d44c940a200b9dfce636fd36968eaa91df0083d5d9",
+        "git_blob": "44c7dfe4c8edf8f73531132e511033983df5cc81",
+        "ref": "025a8102564c05ffce74ae40b9f900eeab1b3ecc"
+      }
+    ],
+    "verification": {
+      "old_16_rows_unchanged": true,
+      "new_wrapper_row_only_worker_and_original_path_source": true,
+      "script_request_sha_only": true,
+      "actual_missing_geometry_path_matches_registered_path": true,
+      "original_numerical_request_unchanged": true
+    },
+    "unchanged_job": {
+      "path": "parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d_job.json",
+      "bytes": 557,
+      "sha256": "619e13d1975e9b8ecbed1e418b54282324285662785fec149a156126ce43b0ba",
+      "git_blob": "9258628434ef2b336b478d37e5c66d4a187a0951",
+      "ref": "b48dfb515200346435d3c4388359dcddf1a6a0a1"
+    },
+    "accepted_source": {
+      "path": "results/runs/48489744851/extension-1-read-H080-free50-after-58step-2067tile-continuation/output/current_H080_free50_recent_total_gradient_field_and_preserved_searches.json",
+      "bytes": 59941,
+      "sha256": "fa92585ff6b1a61824c5b820dcef5b5bcb748d392bde3a58b6c8f34eb17d0bf3",
+      "git_blob": "ab580351627f77c9797a7ca07130a932c859d8b4",
+      "ref": "f5e4d181d2466994c3e864df95b0c774bcb4980c"
+    },
+    "steps": 63,
+    "trial": {
+      "iteration": 63,
+      "alpha": 0.3750357735075112,
+      "uniform_done": 170,
+      "uniform_total": 2218
+    },
+    "stationary": false,
+    "changes": "Only add one explicit entry with the original native and geometry materializers and propagate the selector digest. No change to field, direction, trial, scalar summation, energy difference or thresholds."
+  },
+  "sync657": {
+    "run_id": 48492795085,
+    "job_id": 148967635312,
+    "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add",
+    "case": "read-H080-sync657-after-598-positive32-paired-work",
+    "original_step_7": "failure",
+    "original_archive_readback_count": null,
+    "diagnostic": {
+      "path": "scripts/read_actual_completed_job_failure_context_4f20805d.py",
+      "bytes": 6967,
+      "sha256": "b3f57e2e7e3a797064ef3fc61943e9395f9103aa43428f87237c03ed163e2d80",
+      "git_blob": "e71cd3a65bdbd506b3db3c6f0a786948bfef9e99",
+      "ref": "229d5496cd11bb7a27d07a851e27d3b1ea346f6f"
+    },
+    "admin_case": "read-H080-sync657-615-reader-failure-context",
+    "change": "Exact CASE in the two existing administrative lists, plus only a shortened module docstring. Inverse substitutions reproduce both original scripts byte for byte. Diagnostic only, does not run the physical calculation or accept any fields."
+  },
+  "inputs_and_changes": [
+    {
+      "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+      "bytes": 40113,
+      "sha256": "abf9161cc4a1777955d3b40c009958272102079ea69c10514e1cd967bff056d8",
+      "git_blob": "a03172ec5be5f8aa32dc70f641c2b6ede64ba9ed",
+      "ref": "31318bd95ad245502f38e187827b6a1b11e376bf"
+    },
+    {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 13762,
+      "sha256": "3a5bfddc1c7ce5ffedf2c1692c2df3b569c6b4324b10f7dc22b79355fb8e3aeb",
+      "git_blob": "ad815b66ccd1068a59f3e21ae0f1c34e58a750f8",
+      "ref": "31318bd95ad245502f38e187827b6a1b11e376bf"
+    },
+    {
+      "path": "parameters/read_H080_sync657_original_615_reader_failure_context_4f20805d.json",
+      "bytes": 493,
+      "sha256": "0113c6f749e70899856b87bdadb88c6098bed071a7e5477ceae9dcd10763e1e0",
+      "git_blob": "da42c96372738b2f0123399d6ec878d57129c384",
+      "ref": "31318bd95ad245502f38e187827b6a1b11e376bf"
+    },
+    {
+      "path": "parameters/read_H080_sync657_original_615_reader_failure_context_4f20805d_job.json",
+      "bytes": 372,
+      "sha256": "00a6a0b4a8ea67a34b56c1f8aecddfda7479e387c4d58a63e32b5f877659dbbd",
+      "git_blob": "00a9be87d9bb1d8a27f4ca8b1f4d0556bb8f813a",
+      "ref": "31318bd95ad245502f38e187827b6a1b11e376bf"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 10083,
+      "sha256": "23d209d005028966b2ce307cf7dba33b319384a9efc6ad791367068c716a611a",
+      "git_blob": "63ff7af6a168c27e8fdbd84c67941cbe509e3ec5"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 99998,
+      "sha256": "4419c78f8931b37f6768d9aa67125feec4b901f8b7d83958111e937efc6e22b4",
+      "git_blob": "b9dc4bead7d3849ffe5a4c74271cdaa02c7c230c"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1138,
+      "sha256": "50fa445c641600dea9bf844ad34b72fb0b9a0b84f416afcef84b39ff633f91c4",
+      "git_blob": "b38fa46ebff95f52b8e7e5b2ab0c8ea90da2faee"
+    }
+  ],
+  "original_admin": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 10023,
+      "git_blob": "1e541c0137519460db21b05d4de8f0c37c1da4ca"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 99989,
+      "git_blob": "656242da803958434b7a4482758872f72d1aa849"
+    }
+  ],
+  "new_stationarity_claims": 0
+}
