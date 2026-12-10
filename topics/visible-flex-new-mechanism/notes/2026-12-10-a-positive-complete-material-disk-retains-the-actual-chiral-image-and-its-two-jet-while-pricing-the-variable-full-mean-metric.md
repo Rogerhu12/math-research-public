@@ -89,3 +89,42 @@ physical optimization step or old sphere registration is repeated.
 The comparison \(H\) remains a construction variable. A successful map here
 does not supply the missing fixed-g closed time family, whole tube proof or
 frozen refinement. Native run and outcome will be recorded after actual return.
+
+## Actual return: twelve positive steps on the same 2e7 image
+
+Native **48455712816 / J148843129295**, trigger
+`8894c191929ce405fa3a5b4747b62b1b6a8f835a`, source
+`092873895e4c85bc2690a491cc45f06ce0e931ea`, configuration
+`b7beb2cce6f8de2e9435c67269648aff330c4413`, completed the actual computation
+in **609.546065613 seconds**. The complete mean-metric derivative check was
+**4.77348623736e-6** relative, below the declared 2e-5 implementation gate;
+this is a derivative check, not a whole-domain error certificate.
+
+| Actual grid | Initial peak | Final peak | Final generalized spectrum |
+| --- | ---: | ---: | --- |
+| Work, 7,749 points | .325798350206 | .265323583740 | [.741550280759,1.265323583740] |
+| Guard, 21,733 points | .326440730568 | .265525356658 | [.740948014504,1.265525356658] |
+| Independent, 52,305 points | not repriced | .265547226480 | [.740853541544,1.265547226480] |
+| Refined independent, 96,789 points | not repriced | **.265587384729** | [.740710885296,1.265587384729] |
+
+Twelve actual steps were accepted. The first four fractions were
+1/8, 1/16, 1/16 and 1/8. Later accepted fractions became small as the
+single-chart construction bound approached .8. The final outward Decimal
+bound is **.799999210375326755849563040600280641040683250235979100576943535929489097631133638928192760**.
+Thus the final map is globally positive by the preceding coefficient bound.
+The .8 reserve is an optimizer choice; it is not a nonexistence threshold.
+
+Final member **actual-final-positive-material-chiral-cap.npz**, **7,036 bytes**,
+SHA-256
+`4e2547f49adf255b0d42e15571192d2f0b45d6d218e0f99f553e67ff1aa770f6`.
+Artifact **16360410287**, **233,704 bytes**, ZIP SHA-256
+`691e560ef9b93cc8718b27fde32f16380f16bcc6a8804f0a27057d1a049c6056`.
+All accepted maps, directions and the complete actual trial record are in
+that native output. The physical coefficients remain exactly the 2e7 parent;
+no new physical surface, reach estimate, fixed-g time interval or frozen
+refinement is claimed.
+
+The next material input is this exact saved map. A further individually
+positive map can be composed with it. Composition preserves the entire image
+and protected two-jet and avoids treating the first chart's coefficient
+bound as a restriction on all admissible material coordinates.
