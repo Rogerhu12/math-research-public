@@ -1,9 +1,8 @@
 {
-  "request_id": "2026-12-08-three-quadratic-companions-at-two",
-  "python_flint_version": "0.9.0",
+  "request_id": "2026-12-10-three-split-oriented-isogeny-traces-on-the-physical-e225-section",
   "checks": [
     {
-      "script": "topics/rank2-sha-infinitely-many-p/scripts/check_three_quadratic_companions_at_two.py",
+      "script": "topics/rank2-sha-infinitely-many-p/scripts/verify_three_split_traces_of_the_physical_e225_section.py",
       "engine": "python3",
       "include_stdout": true
     }
