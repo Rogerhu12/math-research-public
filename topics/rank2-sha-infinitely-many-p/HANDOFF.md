@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4b5e2d304928e051d56c05bfe2bded0d3e709d12
+最近读过的提交：747c94096ec71b37b09c004046bdfa06f5306a3b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1781：The third matrix equation and both inverse difference denominators at every large prime
-
-实际点矩阵的三阶方程和添行插值给所有大素数上的两个分母公式。当一次行在点面上为零时，二矩精确读出旧负号中的含量。[完整证明](results/R1781-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md)。
-
 ### R1782：Finite Fock Gram bounds on simultaneously growing native progressions of the original theta moments
 
 原 theta 各旋转的 Gram 矩在同时增长的进度上有双边估计，可在多个研究素数的共同行上选出真非零子式。[完整证明](results/R1782-finite-fock-gram-bounds-on-simultaneously-growing-native-progressions-of-the-original-theta-moments.md)。
@@ -43,3 +39,7 @@
 ### R1784：Two weights on one pair of conductors extract the same multiple of every supersingular vertex
 
 任意指定有限个大素数幂共用一个超奇异图与两个导子。一次权和二次权在同一图商中生成两符号的原标量倍，可提取每个顶点的同一倍数。[完整证明](results/R1784-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)。
+
+### R1785：A level one theta square and one constant term for the original inert pairing
+
+原惯性配对等于一级模形式唯一分解中一个常数项的固定倍数。在四分之一长度的固定有理系数阵里，原标记替换最后一列后秩降一恰好等价于配对消失。[完整证明](results/R1785-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md)。

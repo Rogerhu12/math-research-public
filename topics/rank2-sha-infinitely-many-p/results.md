@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1785（A level one theta square and one constant term for the original inert pairing）**。原惯性配对等于一级模形式唯一分解中一个常数项的固定倍数。在四分之一长度的固定有理系数阵里，原标记替换最后一列后秩降一恰好等价于配对消失。[完整证明](results/R1785-a-level-one-theta-square-and-one-constant-term-for-the-original-inert-pairing.md)。
+
 - **R1784（Two weights on one pair of conductors extract the same multiple of every supersingular vertex）**。任意指定有限个大素数幂共用一个超奇异图与两个导子。一次权和二次权在同一图商中生成两符号的原标量倍，可提取每个顶点的同一倍数。[完整证明](results/R1784-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)。
 
 - **R1783（The two marked moments as periods of integral classes at one fixed Bianchi level）**。同一批 Bianchi 群整同调类上有限个固定泛函读出两枚原标记矩，参考平移项在所需精度消失，单列只需对数次欧氏除法。[完整证明](results/R1783-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)。
