@@ -21,7 +21,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 3ad8df991a2c43db83e11aa09ef3c1b555758bd9
+      LARGER_EDIT_BLOB: 3f2e369bac1ea61452c3564d6b6934a7c9195a04
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -32,7 +32,7 @@ jobs:
           curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_EDIT_BLOB" > "$LARGER_WORK/input.json"
           git clone --quiet --depth=32 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_WORK/repo"
           cd "$LARGER_WORK/repo"
-          git fetch --quiet --depth=1 --filter=blob:none origin 128e307e40a1cc5bffe954f5fef315222d4b2dee
+          git fetch --quiet --depth=1 --filter=blob:none origin 995023b0ba3b83892dfba3639e0a0fb42768c31e
           until git pull --rebase origin main; do sleep 10; done
           export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
           export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
