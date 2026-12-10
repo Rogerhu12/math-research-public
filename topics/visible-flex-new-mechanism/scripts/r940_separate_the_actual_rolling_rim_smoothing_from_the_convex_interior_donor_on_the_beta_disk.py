@@ -28,7 +28,9 @@ class Kernel(Cap):
                 y=r.data(s)[4];hh=dot(y,nn);xt[ii]=S[ii,None]*xt[ii]+(1-S[ii,None])*y+((hs[ii]-hh)*sp[ii])[:,None]*gx[ii]
                 hs[ii]=S[ii]*hs[ii]+(1-S[ii])*hh
             # Add ellipsoid with a compact convex max. The selected support and all its derivatives survive every strictly separated contact.
-            de=np.linalg.norm(self.axes*n,axis=1);D=self.ro+n*self.axes**2/de[:,None];hd=dot(D,n);hh,X=compact(hs,hd,xt,D,n,self.config[4])
+            if hasattr(self,"interior_support"):hd,D=self.interior_support(n)
+            else:de=np.linalg.norm(self.axes*n,axis=1);D=self.ro+n*self.axes**2/de[:,None];hd=dot(D,n)
+            hh,X=compact(hs,hd,xt,D,n,self.config[4])
             sx=np.clip((x-.2)/.25,0,1);st,_=step(sx);P=sx-2.5*sx**4+3*sx**5-sx**6
             t=np.where(x<.2,np.maximum(x,0),np.where(x>.45,.325,.2+.25*P));tp=np.where(x<0,0,np.where(x<.2,1,1-st));sig=cc[3];gr=1.5*np.sqrt(sig*t/(t+sig));pv=1.5*np.sqrt(sig)*(np.sqrt(t*(t+sig))-sig*np.arcsinh(np.sqrt(t/sig)))
             sca,ds=step((x-.12)/.27);c=(1-sca)*c0+sca*r.default_c;cx=(r.default_c-c0)*ds/.27
