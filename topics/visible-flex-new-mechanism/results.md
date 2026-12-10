@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [十五边域、异号曲率活动片与闭法管](results/R940-a-nonround-material-domain-has-a-common-planar-port-and-a-helicoidal-port-with-a-genuinely-moving-curved-extension.md)。相位 .86 的滚柱活动多边形接入具有固定内禀度量的非刚 Bour 小片。同一闭球族整时 reach≥.873、初径≤8.72，同相两号材幅都大于 .3D₀，像也改变。其余四段口各有外深 .15 可用，未接区域还须共享同一度量。
+
 - [卷盘的运动非径小片、双足与整管](results/R940-a-short-rolled-disk-carries-a-moving-nonradial-cap-of-finite-positive-and-negative-curvature-with-a-complete-two-sided-tube.md)。早期短盘在任意闭补面下被两足排除；新盘裸体上有真正活动的正负曲率凹片，整时 reach 至少 .9748、初径至多 9.746，终相两号材料幅均超过 .3D₀，外环固定度量仍待接合。
 
 - [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。
