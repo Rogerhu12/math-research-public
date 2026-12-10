@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7c4d7d2dd244f3e20d3a61369104c7e9ca383ea9。
+最近读过 README 的提交：88b6205f97e78e40cd124eb63ac000803dbb4184。
 
 ## 近期已证明
+
+- **R2119-four-actual-cm-character-spaces-from-one-archimedean-cusp**（已证明）：[完整证明](results/R2119-four-actual-cm-character-spaces-from-one-archimedean-cusp.md)。K=k₂=Q(√−3) 原整点强制四个实际 CM 特征空间均非零：x=U,V 配 Ξθ，x=U/b,V/b 配 Ξθ⁻¹，指定本原半轨内每一 θ 均成立。通过同一有理同源种子、真实标记方向和共同周期链；非整大实尖亦给原标记公式。
 
 - **R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient**（已证明）：[完整证明](results/R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient.md)。真实非分裂环面相对尖点任意。超尖类型中平凡及 ±2 倍环面权对固定非零加性线的投影，在指定本原半轨上平均为 (1+o(1))/(p+1)；给两种低三方向所需的多项式首项。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types**（已证明）：[完整证明](results/R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types.md)。非立方原 J 的每个 9p 双奇中心系统均迫不可约四维 Artin 扭中心零。唯一可能负号在 3：两侧温和不可约，或都狂分歧且野惯性核相同；其余情形均为正号且阶至少二。
 
-- **R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine**（已证明）：[完整证明](results/R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine.md)。剩余 (2,9) 对的各实际加深素幂乘积 P 满足 P² 整除原分裂分子给出的非零整数。N=(s²+s+1)/3 无正三倍指数时得到 P²|s+1 或每个 p|P 均有 p³|s−1，依真实二扭而定。
-
 ## 当前缺口和工作文件
 
-将已得周期整性和超尖首项放进同一真实低标 CM 商，分别核对两种三次方向及其导子，目标是消掉最后的整点秩零对。
+将上述实际四商与有界远导子的正号本原均值相交，首先处理剩余 (2,9)，再研究任意 U,V 的支撑增长以及不含 K 的投影。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
