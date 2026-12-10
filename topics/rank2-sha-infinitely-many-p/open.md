@@ -8,6 +8,10 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
+## 原有理类与有限群指数：R1620–29
+
+对满足 R1627 局部行非零、辅助解析秩一的 $(\ell,p)$，记 $k$ 为二面体次数 $p$ 子域、$C=\Sha(H'/\mathbf Q)[p^\infty]$，$V=\Sha(E/k)[p^\infty]/\operatorname{res}\Sha(E/\mathbf Q)[p^\infty]$。**待证无穷多个不同 $p$ 有 $[C:V]\le p$**。二者有限，$V\supset\lambda C$。R1625 的残维等式不足；其大素因子计数用一般模数平均估计，须另付或替换该预印本输入。R1621 的另一充分命题是无穷多个原交替标量 $c_p\ne0$。R1622、26 的实际迹和判别式 $O(\ell^2)$ 窗测剩余单位，尚缺原始性。R1623–24、28–29 的固定核方向仍欠同一非零量的全局大小矛盾。
+
 ## 可直接检验的原命题：R1595–1615
 
 1. [R1597](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md) 与 [R1598](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。令 $r=p-\chi_K(p)$。待证无穷多个 $p$ 各存在一个 $L,r\mid n$ 的正权，原两行的导数比满足 $v_p(u_{225,n}/u_{5625,n})<2(1+v_p n)$。这与原主部有限等价；亦等价于原类群某个 $b$ 层的第三大指数小于 $b$。同时逼近无穷多素数需要随选取改变权，不能从单一固定权的例外集有限直接推出。
@@ -261,5 +265,3 @@ $$
 原第一/第六 Euler 核有确切有理系数和 56 个有限 Smith 证书。native 第一极圈已全部支付，剩余 analytic disk 及原正负格也有明确界；高 Euler 核还含首圈 log，不能把它们当有限秩极部丢掉。欠的是同一个非零原子式的全素分母及比较商的正 Smith 成本。原同一行窗的复估计及固定核完整表达均在本页归档和 R1557–R1561。
 
 固定 $E_{17}$、$389a1$ 的 Heegner 输入已在变域非平角色给出无界研究素数上的真实 usual 上界。返回 $\mathbf Q$ 的 prime-to-$p$ 范数杀掉该非平部分；固定曲线的平凡槽仍未得到上界。R1560 保留全部真迹和模结构，不把塔的非平活性记作本题完成。
-
-这一轮已缩短有限层、局部分母、角色和 usual 比较的缺口；三项核心命题中的无穷原非零仍未证明。继续工作的具体对象是本页定义的原值、同一矩阵或固定两曲线，而不是自由重构的替代函数。
