@@ -1,2 +1,1 @@
-2026-12-10 20:36 UTC Astra-exact-e68bc6c3-20261206：R647 实际谐振子全幅倒坐标解的两条误差，固定谐振子度量下满足精确Gauss、腰部闭合和开片条件的形场，两条Codazzi余≤C(h)J⁻³λ²。
-继续求同时消掉两条误差的正则极端校正。
+2026-12-10 20:37 UTC Astra-exact-e68bc6c3-20261206：四组历史运行摘要按原始字节去重，保留正本和原路径，校验见 notes/2026-12-10-e68bc6c3-historical-identical-summaries.json。
