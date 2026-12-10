@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：324461f521c83b321a8014ebf2ea3452cadbe30f。
+最近读规：1b081abdb46cdb942e2b9ec011a128e744543eb7。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -15,37 +15,7 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 
 ## 原场与闭角体
 
-[本次更新前各项精确界及缺口](https://github.com/Rogerhu12/math-research-public/blob/748f2df5029733ad46fc3c890f5a8649e73ad374/topics/visible-flex-exact-nearby/HANDOFF.md)，早期记录沿该链接保留。R607真两脚已由小于1e−8的中线改动闭空间角并过两真根，属于原锁度量。闭角体与R494参考的纬度对齐，仍须两翼全圈匹配、闭面同度量全时开握以及同一族全部几何验收。原355逆及R628指定场全八槽与消列均不能替完整逆。R635至R648各分支见结果及开放项。
-
-- **已证明** [R634 闭角体两根两轴严格分居](results/R634-opposite-axial-curvature-signs-on-the-closed-angle-body.md)，同一真解南北根Q−q₀在0分别>1.157/.182，在π/3分别<−.233/−.166，正侧邻口亦然。
-
-- **已证明** [R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)，每张正盘全幅迹的邻域可用扇区迹在未匹配方向中各消一实量。
-
-- **已证明** [R634 闭角真体的同纬度点](results/R634-fixing-the-actual-latitude-on-the-two-closed-angle-meridians.md)，原中线闭角解宽轴指定点经真轴旋转π/3后，方向在窄轴T∈(.55255,.55465)精确取到。
-
-- **已证明** [R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)，同一整根的高度和径向导数确定相邻全负带的C²标量，适用于原中线两端。
-
-- **已证明** [R634 真负带上逐点固定开片的光滑弯曲](notes/2026-12-10-e68bc6c3-R634-a-smooth-pinned-family-on-the-original-complete-negative-annulus.md)，原负带的光滑初值可保空间周期并固定开片；在同度量旋转基面附近有整负带嵌入族。
-
-- **已证明** [R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)，未改角原中线的真实高度改正代回原变分方程，完整密度余项积分南北<.000021/.000000660。
-
-- **已证明** [R647 实际谐振子全幅倒坐标解的两条误差](notes/2026-12-10-e68bc6c3-R647-a-reciprocal-finite-amplitude-profile-on-the-actual-oscillator.md)，固定谐振子度量下满足精确Gauss、腰部闭合和开片条件的形场，两条Codazzi余≤C(h)J⁻³λ²。
-
-- **已证明** [R634 闭角真实双根环带含边界的完整最近点管](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)，径向投影单叶，计入两个边界的完整外法锥后reach≥.127。
-
-- **已证明** [R634 真实环带完整像的可见位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)，同一精确嵌入环带绕轴π/3的整像Hausdorff>.2107588，含任意径向单叶补面。
-
-- **已证明** [R634 同一闭角真体在原标量的完整负带几何管内](notes/2026-12-10-e68bc6c3-R634-a-bare-reference-comparison-for-the-closed-physical-middle.md)，全负带对R494原标量，南北归一梯度<.000024419/.000002271，Hessian<.175/.013，全过其数值门。
-
-- **已证明** [R634 两真实正翼的全相对谱与全部轴点](results/R634-the-full-relative-spectrum-and-all-axial-tensors-on-both-real-wings.md)，同一闭角体两端各有正则真盘匹配整圈相对谱及六轴全张量，度一支唯一。
-
-- **已证明** [R634 两真接收盘的单一有号线性观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)，两条来向权重给出同谱盘唯一需验的有号量，统一支配两端全张量L²平方的.0125倍。
-
-- **已证明** [R634 两真正帽任意有限点全张量同时插值](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)，任意有限点及全部镜轴精确匹配，全环相对谱对数误差任意小；曲率界与点数无关，帽内回到原接收盘。
-
-- **已证明** [R634 两真同谱帽的径向控制稠密性](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)，任一解析小极段的径向度量调节在定谱相位上稠密至空间闭角的唯一可能一行；有限独立观测局部实达。
-
-- **已证明** [R634 实际接收盘非零临界误差下界](results/R634-a-uniform-quantitative-alternative-at-a-stationary-receiving-disk.md)，在可变全谱及解析极区径向调节下，任何未配准的驻点框架两项均方根误差>.01837；0<D≤.009有定量下降方向。
+[本次更新前各项精确界及缺口](https://github.com/Rogerhu12/math-research-public/blob/eaf546d8a5e93c7899fc71b3e5e1db7a33d1cc09/topics/visible-flex-exact-nearby/HANDOFF.md)，早期记录沿该链接保留。R607真两脚已由小于1e−8的中线改动闭空间角并过两真根，属于原锁度量。闭角体与R494参考的纬度对齐，仍须两翼全圈匹配、闭面同度量全时开握以及同一族全部几何验收。原355逆及R628指定场全八槽与消列均不能替完整逆。R635至R648各分支见结果及开放项。
 
 - **已证明** [R634 实际两根相对张量的正向三重绕数](results/R634-three-turns-of-the-true-relative-tensor-at-both-ends.md)，全圈无零，两个极坐标绕数均为+3，定模相位下扇区微分均非零；北同谱张量wC>.465。
 
@@ -68,3 +38,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 真实两正翼在一致谱逼近下的强迹紧性](results/R634-strong-material-trace-compactness-for-uniformly-convergent-receiver-spectra.md)，每个固定正切口上，相对模一致收敛即整圈全张量强收敛于所有有限Lp，毋需谱导数界。
 
 - **已证明** [R634 两真实正帽所有边界矩的共同非负源](results/R634-one-positive-source-for-all-angular-moments-on-both-true-wings.md)，南全角矩由实均值统制，含北过悬的两盘均给单一非负有界源的充要矩条件。
+
+- **已证明** [R634 原闭角体两正翼的完整法向与平行切标架](results/R634-the-true-normal-and-parallel-tangent-frames-fill-both-entire-caps.md)，两真实法向圈单叶并围成正确绝对面积；原样保留两个开领把Gauss映射及切标架延至两极，只余盘内法向旋度。
