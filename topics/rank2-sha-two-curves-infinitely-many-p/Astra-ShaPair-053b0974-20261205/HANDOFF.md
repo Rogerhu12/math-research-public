@@ -53,12 +53,16 @@ R365–370：原 Honda 系数 C₁=C₂=C_{p+1}=0，三系数野线差分 $C_{2p
 
 [全证](results/R57-three-hundred-eighty-second-supplement-one-cyclotomic-hermite-lift-for-the-original-pure-and-second-mixed-digits.md)：在每个区间用同一秩 $O_h(B²/\log B)$ 的整代数和确定乘子，模 $p^h$ 保留 R280 原纯项和 R305 的 $S_n$。最小公分母与所有共轭大小的对数均为 $O_h(N)$，各区间有共同 G 函数；未把 $S_n$ 与真混合项的比较擅自升精度。
 
+## R383：去掉 73、137 及 CM 内部同余的无界分母
+
+[全证](results/R57-three-hundred-eighty-third-supplement-fixed-split-old-primes-and-the-cm-versus-non-cm-congruence-module.md)：沿一固定 $L\mid s$，R378 显式整测试在 73、137 两处的赋值等于二项式赋值加 $d+w v_q(s)$，参照 $w=0$、目标 $w\ge1$。全 CM 旧空间内分离原包只损失固定整数。去掉 73、137 后，CM 对非 CM 同余模的指数仍承担 R377 的实际分母下界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：处理同一扭点群内各选位给出的角商和跨素数不同线性组合，不能将一个余域次数当整个域次数。
+下一步：在 R383 的整投影中控制 2、3、419 与变动非 CM 同余；惰性端控制同群不同求和及 Frobenius 共轭。
 
-最近读点：c5ba2ff93fe23b15b25ea6092da2a8c54784f538
+最近读点：86e7477436813e5572d997aa05a53a68a6f6465b
