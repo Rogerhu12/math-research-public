@@ -24,6 +24,8 @@
 
 [整肩与变号扫座](notes/2026-12-10-a-whole-signed-shoulder-with-a-variable-physical-curvature-distribution-on-the-moving-waist.md)：从第26步续58/46/36步。末独网三Gram .11654，近极焦1.611、加权流负，释放真腰仍未达标。
 
+[法向带斜率面积界](results/R940-a-spherical-strip-contact-estimate-forces-a-strictly-negative-horizontal-rotation-of-quantified-size-on-a-positive-radial-mouth.md)：正盘若沿用4.24口和镜映闭合，半口必有ω_y<−.0025；端点零不再妨碍严格排除。
+
 ## B global：保留真扫圆腰，改变负径规
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
