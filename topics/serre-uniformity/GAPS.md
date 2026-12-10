@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-two-euler-factors-and-a-binary-mismatch-on-a-common-actual-eisenstein-companion**（已证明）：[完整证明](results/R2119-two-euler-factors-and-a-binary-mismatch-on-a-common-actual-eisenstein-companion.md)。Eisenstein 真实共同伴侣且 V=1，伴侣二挠三次角色非平凡。若原二标域 F 不等于有理域或 M，得 UD≫P^{4−ε}；若 F=M 且两个非平凡二挠三次域不同，推广 R2114 到 U≫P^{4−ε}。
+
+二挠真匹配和任意多个不同伴侣仍须处理。
+
 **R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group**（已证明）：[完整证明](results/R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group.md)。带号 Steinberg 降层的同源 Selmer 群上，对任意奇数个指定真极，Cassels 配对的 p 行在 q_j 列的符号为 −(q_j/p)₄(−1)^{s_j}。一极时全二 Selmer 维数精确为 1 或 3。
 
 多极需处理其余列。一极的三维支未必有真秩。
