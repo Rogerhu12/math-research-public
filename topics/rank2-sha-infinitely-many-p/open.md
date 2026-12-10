@@ -8,6 +8,14 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 一条固定有理热核和单侧射线的低阶检验
+
+[单侧原轨的首阶界](notes/2026-12-10-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)在正下对数密度的研究素数给 $s<3(p-1)/8$。[两个幂迹](notes/2026-12-10-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)检测 $s\le3$，仍欠这一低阶界。[固定有理热核](notes/2026-12-10-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)在全部惯性临界盘的统一整化分母给同一原曲线的另一检验。
+
+在单侧导子 $q$ 的素数阶射线子域上，保留原两枚 Euler 因子，令 $z$ 为原值向该域的迹。在上述族中可取研究素数上方的满剩余次数位置，令 $\tau$ 为其 Frobenius，在剩余域中取 $\tau a=a+1$。原 $z$ 的共轭剩余秩大于 $5p/8$。待证无穷多个 $p$ 各能使 $\operatorname{Tr}(a^2 z)\ne0$，或在这个迹为零时使 $\operatorname{Tr}(a^3 z)\ne0$。在[许多合导子本原斜率](notes/2026-12-10-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)上原值也非零，尚缺低矩。
+
+另一检验用 $H(T)=\sum h_{2k}T^k/k!$ 和 $\mathcal I=(T\,d/dT)^{-1}$。对每个惯性 $p$ 置 $V_p f=f(T^{p^2}/p^{p-1})$。以小素数居左的顺序，对 $\mathcal I^2H(dT)$ 施加全体好惯性素数的 $(1+p^{-3}V_p)(1+p^{-1}V_p)$，得到固定 $F$，$d$ 和有限排除集如上引热核证明。用其中固定整数 $D(k)$，待证 $D(k)[T^k]F$ 的各项分母合起来含无穷多个不同素因子。该条件与原曲线在无穷多个惯性素数上通常主部有限等价。
+
 ## 在研究素数分歧的野层同时读取两个局部障碍
 
 [研究素数分歧的野层](notes/2026-12-10-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md)取 $p\equiv71\bmod120$、$F=\mathbf Q(\sqrt{-p})$。在[真实六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)中用三组整轨道和检验三次和 $p+2$ 次两枚局部障碍。对每个这样的充分大 $p$，[单个素导子的每个标记里都有真实返回线张成全商](notes/2026-12-10-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md)。待证原定系数的全和在无穷多处不落入相应差分子空间。
@@ -20,7 +28,7 @@ $$
  \sum_B u_q(B)D_B\in z^2J,\qquad
  \sum_B u_q(B)u_{q'}(B)D_B\in zJ.
 $$
-允许 $q=q'$。每项均在整个轨道求和。分别见[斜率极化](notes/2026-12-10-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md)、[第二坐标](notes/2026-12-10-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md)和[六维商的三项等价式](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。[非零线计数](notes/2026-12-10-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md)和[同时返回](notes/2026-12-10-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md)控制单条边，尚需处理同一标记内相加以及跨标记相加。
+允许 $q=q'$。每项均在整个轨道求和。[全部驯斜率的共同多项式](notes/2026-12-10-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md)。若存在一处野局部失败，则至多两个固定素数足以在任意指定其余斜率后使大部分取值失败。待证无穷多处归一二次式或仿射式非零。分别见[斜率极化](notes/2026-12-10-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md)、[第二坐标](notes/2026-12-10-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md)和[六维商的三项等价式](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。[非零线计数](notes/2026-12-10-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md)和[同时返回](notes/2026-12-10-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md)控制单条边，尚需处理同一标记内相加以及跨标记相加。
 
 ## 惯性素数下标的换列行列式
 
