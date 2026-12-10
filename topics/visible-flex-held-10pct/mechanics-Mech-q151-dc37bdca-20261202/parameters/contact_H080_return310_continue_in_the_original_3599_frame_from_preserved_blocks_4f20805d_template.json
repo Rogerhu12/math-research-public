@@ -1,0 +1,41 @@
+{
+  "schema": "q151-H080-return310-original-3599-direct-v1",
+  "entry": [
+    "scripts/contact_H080_return310_continue_in_the_original_3599_frame_from_preserved_blocks_4f20805d.py",
+    "03f66533044e8692758ea2a167359476a83010eaed27f0f01fefaa7b7c129c7f"
+  ],
+  "legacy": [
+    "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  ],
+  "materializer": [
+    "scripts/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.py",
+    "1c4b8ac8b6af9eebadd0e8a3315765961158b0bbfbdfe75ba8a2743b0a0a7973"
+  ],
+  "material_request": [
+    "parameters/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.json",
+    "0b3a02585ad7e97892840d393ed4888a0fb0fa216fbc3501a757f81964371794"
+  ],
+  "received": [
+    "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+  ],
+  "inner_request": [
+    "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_inner_4f20805d.json",
+    "dccc49a4acbd16727c319943f1c569e6e728b78351e1db0da615030a9def45ba"
+  ],
+  "reference_provider": [
+    "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+    "1f099fd64fc71b983f3f6a73c3aabb5b06ee330652d1caec657e8f4b3926f9e6"
+  ],
+  "reference_binding": {
+    "constructor_request": [
+      "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "da7134195aec61a63153e1c6e07ef5c658366045ed8a4b89aaf12955c0f253e1"
+    ],
+    "archive": null,
+    "report_member": null,
+    "report_bytes": null,
+    "report_sha256": null
+  }
+}

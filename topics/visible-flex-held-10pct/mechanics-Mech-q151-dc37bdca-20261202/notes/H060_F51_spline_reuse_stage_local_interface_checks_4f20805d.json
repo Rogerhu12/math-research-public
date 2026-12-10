@@ -1,0 +1,66 @@
+{
+  "schema": "q151-H060-spline-reuse-stage-local-interface-checks-v1",
+  "date_utc": "2026-12-10",
+  "source_commit": "321d1d2ba78a4654908d4d75cc65e3919901e293",
+  "files": [
+    {
+      "path": "scripts/contact_H060_F51_continue_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+      "bytes": 7572,
+      "sha256": "6bede5aad64f8b1ce9ca083dc5ba2e60cfa78e1ffd321f9748384ef9848c6766",
+      "git_blob": "b9e58b45d36d84124a1701073e6bdc2906167eca"
+    },
+    {
+      "path": "scripts/read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+      "bytes": 3799,
+      "sha256": "f51bebf9d1d70cb5ef650aba9eb483253a3c547a21115ee1c58b8b0a0f1e74cf",
+      "git_blob": "ade4e2359e7cfdc87e44b2e6efd0a1aad900919c"
+    },
+    {
+      "path": "parameters/contact_H060_F51_continue_original_atomic_material_stages_with_spline_value_reuse_4f20805d_template.json",
+      "bytes": 22861,
+      "sha256": "e14c3159db12ae397ddddfb5ad1050f64bfcb31f147e2630a151f838d9383c77",
+      "git_blob": "9eae5d94896b9def227e9468a5230177cf11916e"
+    },
+    {
+      "path": "parameters/read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d_template.json",
+      "bytes": 588,
+      "sha256": "5a9535d427ecf4097323b90be156ac18dabbef2eb5a1faa546f80d3743b0b4f3",
+      "git_blob": "d61f8cd899f3efd343a19ed44439d8c66332de72"
+    }
+  ],
+  "source_anchors": {
+    "staged_producer": "30d7ca7ff2f0b8b393501859c9242116c577a9453001383709b4d1ab18f998be",
+    "original_restore": "275514a65ad04711b3a9e025c6cc21c9124acab07fe74a9571d9b1330c1d4db2",
+    "coefficient_cache": "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  },
+  "executions": [
+    {
+      "purpose": "Parse and compile two Python sources, parse two templates, and confirm their bytes against fixed source.",
+      "exit_code": 0,
+      "stdout": "Two original draft Python sources parsed and compiled; two templates parsed; all four byte-level hashes match the fixed no-ref."
+    },
+    {
+      "purpose": "Call the original 30d7 plan contract; use the original 275514.restore comparison with synthetic predecessor documents; observe the committed cursor and optional copy using the real 30d7 Stage and an NPZ test writer.",
+      "program": "import ast, hashlib, inspect, json, tempfile, time\nfrom pathlib import Path\nfrom types import SimpleNamespace, FunctionType\nfrom unittest.mock import patch\nimport sys\nsys.path.insert(0,str(Path('scripts').resolve()))\nimport numpy as np\nimport contact_H060_F51_continue_original_atomic_material_stages_with_spline_value_reuse_4f20805d as w\nimport read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d as r\nimport reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d as co\nio=w.io\np=json.loads(next(Path('parameters').glob('contact_*spline*')).read_bytes())\nassert w.contract(p)['entry']==w.DELEGATE\nassert len(r.PHYSICAL)==2 and r.PHYSICAL==p['entry']\nassert inspect.getsource(w.base.run).count('        paired = io.module(PAIRED)')==1\nclass ReachedArchive(Exception):pass\ndef stop(*args):raise ReachedArchive()\nfor entry,mutate in ((w.BASE_STAGE,False),(p['entry'],False),(w.BASE_STAGE,True)):\n old=dict(plan=['orig','abc'],job=['job','def'],readback=['read','ghi'],archive={k:0 for k in io.FIELDS})\n cur=dict(p,continued=old)\n prev=dict(p,entry=entry)\n if mutate:prev['extra']='bad'\n rd=dict(archive_read_complete=True,original_archive=old['archive'],physical=old['plan'],physical_job=old['job'])\n with patch.object(io,'doc',lambda ref:prev if ref==old['plan'] else rd):\n  mapped=FunctionType(w.restore_inputs.__code__,dict(w.restore_inputs.__globals__,producer=w.mark))\n  try:mapped(cur,SimpleNamespace(grid_dir=Path('.')),SimpleNamespace(backup_file=stop))\n  except ReachedArchive:assert not mutate\n  except ValueError:assert mutate\n  else:raise AssertionError('transport not entered')\nwith tempfile.TemporaryDirectory() as tmp:\n out=Path(tmp); group=out/'search/step_0000/group_0000'; group.mkdir(parents=True)\n (out/'search/directions').mkdir(); (out/'search/directions/0.npz').write_bytes(b'direction')\n (out/'search/current.json').write_bytes(b'{}')\n item=group/'work.npz'\n with item.open('wb') as f:np.savez(f,metadata=np.array(json.dumps({'done':10})))\n stage=w.ObservedStage(out,{'case':'synthetic-interface-check'});stage.start=time.monotonic()-1201\n stage.enter_search()\n anchor={'group':{'index':0,'parent':'actual-test-owner','direction':'actual-test-direction'}}\n owner=dict(group=anchor['group'],paired=anchor,schedule_length=4436)\n calls=[]\n def packed(path,key,arrays,*,done):\n  calls.append(done)\n  with path.open('wb') as f:np.savez(f,metadata=np.array(json.dumps(dict(done=done,identity=key))))\n def fake_group(high):\n  stage.packed_writer(packed,group,anchor)(item,owner,{},done=11)\n with patch.object(w.base,'paired_with_stage',return_value=fake_group):\n  try:w.paired_with_observation(None,stage)(SimpleNamespace(stream=object()))\n  except w.base.StageComplete:pass\n  else:raise AssertionError('normal signed stage exit did not propagate')\n receipt=json.loads((out/w.RECEIPT).read_bytes());obs=json.loads((out/w.OBSERVATION).read_bytes())\n assert calls==[11] and receipt['stage_complete'] and receipt['new_paired_tiles']==1 and receipt['groups'][0]['initial']==10\n assert obs['groups_started']==1 and obs['cache_groups']==0 and obs['commits'][0]['done']==11 and obs['last_group_exit']['cache'] is None\n class Bank:\n  names={w.OBSERVATION}\n  read={}\n  def data(self,name):\n   data=(out/name).read_bytes();self.read[name]=[name,len(data),hashlib.sha256(data).hexdigest()];return data\n bank=Bank(); dest=out/'copy'\n obsread=r.read_observations(bank,w,receipt['producer'],receipt,dest);assert obsread['all_original_commits_observed']\n assert (dest/w.OBSERVATION).read_bytes()==(out/w.OBSERVATION).read_bytes()\n print('Original source anchor and entry signatures verified. Two expected typed restore paths reach transport; altered plan rejected. Simulated 10 to 11 original atomic-owner cursor, one guarded write, StageComplete through finally, reuse-unsupported branch, and byte-exact optional reader copy verified. No material integration or real physical replay.')\n",
+      "exit_code": 0,
+      "stdout": "Original source anchor and entry signatures verified. Two expected typed restore paths reach transport; altered plan rejected. Simulated 10 to 11 original atomic-owner cursor, one guarded write, StageComplete through finally, reuse-unsupported branch, and byte-exact optional reader copy verified. No material integration or real physical replay."
+    },
+    {
+      "purpose": "Install a synthetic coefficient proxy, propagate the exact exception object from the delegated group, restore the original geometry.rep reference, and save the optional observation on exit.",
+      "program": "import json,sys,tempfile,time\nfrom pathlib import Path\nfrom types import SimpleNamespace\nfrom unittest.mock import patch\nsys.path.insert(0,str(Path('scripts').resolve()))\nimport contact_H060_F51_continue_original_atomic_material_stages_with_spline_value_reuse_4f20805d as w\nimport reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d as original\nclass FakeCache:\n hits=2;misses=1\n def stats(self):return {'active':True,'hits':self.hits,'misses':self.misses}\ng=SimpleNamespace(rep=object());before=g.rep;proxy=FakeCache(); sentinel=w.base.StageComplete()\ndef paired(high):\n assert g.rep is proxy\n raise sentinel\nwith tempfile.TemporaryDirectory() as tmp:\n stage=w.ObservedStage(Path(tmp),{});stage.start=time.monotonic();stage.enter_search()\n with patch.object(original,'coefficient_cache',return_value=((g,proxy),None)),patch.object(w.base,'paired_with_stage',return_value=paired):\n  try:w.paired_with_observation(None,stage)(SimpleNamespace(stream='synthetic-scope'))\n  except w.base.StageComplete as e:assert e is sentinel\n  else:raise AssertionError\n assert g.rep is before and stage.current_cache is None and stage.observation['cache_groups']==1\n assert json.loads((Path(tmp)/w.OBSERVATION).read_bytes())['last_group_exit']['cache']['hits']==2\nprint('Synthetic cache scope: original group called with one proxy, identical StageComplete propagated, geometry.rep restored, finally saved optional statistics.')\n",
+      "exit_code": 0,
+      "stdout": "Synthetic cache scope: original group called with one proxy, identical StageComplete propagated, geometry.rep restored, finally saved optional statistics."
+    }
+  ],
+  "scope": {
+    "real_native_python": true,
+    "real_original_stage_and_restore_functions_used": true,
+    "predecessor_documents_and_transport_synthetic": true,
+    "paired_group_and_packed_file_writer_synthetic": true,
+    "real_candidate_points_replayed": 0,
+    "new_physical_material_tiles": 0,
+    "equilibrium_solves": 0,
+    "measured_solver_speedup": null,
+    "real_F51_cache_hits": null
+  }
+}

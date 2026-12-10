@@ -1,0 +1,113 @@
+{
+  "schema": "q151-H080-return310-original-peak-block-archives-v1",
+  "entry": [
+    "scripts/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.py",
+    "1c4b8ac8b6af9eebadd0e8a3315765961158b0bbfbdfe75ba8a2743b0a0a7973"
+  ],
+  "preserver": [
+    "scripts/preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+    "3d259dea666b47a0bfeda47928f6e62d1e201e3bc0c1ad8b96d1946571ff7875"
+  ],
+  "transport": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "rate_wait": [
+    "scripts/recover_artifacts_with_official_rate_limit_wait_4f20805d.py",
+    "3f4871a046ed8c278993fe8c53ac014bf0152dedff678831e0c95441e07b7819"
+  ],
+  "chunk_bytes": 4000000,
+  "bindings": [
+    {
+      "original": {
+        "run_id": 47624028778,
+        "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+        "archive_id": 15987570927,
+        "archive_name": "q151-extension-47624028778-1-contact-H080-fixed-sync-return310-three-peak-windows-12-Cartesian-directions",
+        "archive_bytes": 799267,
+        "archive_sha256": "f1b781f39f7ce27dc7ecdce41a0211c94d725c696382e0155bb015f4910ddf69"
+      },
+      "preservation_request": [
+        "parameters/preserve_H080_return310_original_twelve_and_three_direction_inputs_4f20805d.json",
+        "274130ab82374a17a7c050b713514b0640bf54a756cad503d09f536f0b78d1ea"
+      ],
+      "backup": {
+        "run_id": 48469979027,
+        "job_id": 148891530692,
+        "source_commit": "9a1bdaedb12ababa3b27a8ef716f392508766e2c",
+        "archive_id": 16364623039,
+        "archive_name": "q151-extension-48469979027-1-preserve-H080-plus12-plus3-original-inputs",
+        "archive_bytes": 1275955,
+        "archive_sha256": "6a9a558c33f938cd3262ff259e7bcd04c5c1523e396cb1d72e99c71d2933aa88"
+      },
+      "receipt": {
+        "member": "preserved_registered_original_archive_byte_chunks.json",
+        "bytes": 4145,
+        "sha256": "40e914d18d4ffef21007393422a8877bb771caab9c2cbdedade6a69280696e36"
+      }
+    },
+    {
+      "original": {
+        "run_id": 47660587248,
+        "source_commit": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+        "archive_id": 16001217240,
+        "archive_name": "q151-extension-47660587248-1-contact-H080-return310-half-radius-after-recovering-the-four-measured-windows",
+        "archive_bytes": 174389,
+        "archive_sha256": "3482e427e404188c705c8f66c78ff985bd5631768be79e4062ee54cd6fe7f05f"
+      },
+      "preservation_request": [
+        "parameters/preserve_H080_return310_original_twelve_and_three_direction_inputs_4f20805d.json",
+        "274130ab82374a17a7c050b713514b0640bf54a756cad503d09f536f0b78d1ea"
+      ],
+      "backup": {
+        "run_id": 48469979027,
+        "job_id": 148891530692,
+        "source_commit": "9a1bdaedb12ababa3b27a8ef716f392508766e2c",
+        "archive_id": 16364623039,
+        "archive_name": "q151-extension-48469979027-1-preserve-H080-plus12-plus3-original-inputs",
+        "archive_bytes": 1275955,
+        "archive_sha256": "6a9a558c33f938cd3262ff259e7bcd04c5c1523e396cb1d72e99c71d2933aa88"
+      },
+      "receipt": {
+        "member": "preserved_registered_original_archive_byte_chunks.json",
+        "bytes": 4145,
+        "sha256": "40e914d18d4ffef21007393422a8877bb771caab9c2cbdedade6a69280696e36"
+      }
+    },
+    {
+      "original": {
+        "run_id": 47550075227,
+        "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+        "archive_id": 15953569350,
+        "archive_name": "q151-extension-47550075227-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum",
+        "archive_bytes": 361914,
+        "archive_sha256": "7a0158becfb39c56d82b5b53c31f5aae574acfa6ba9c84923fa4b116ca47a26f"
+      },
+      "preservation_request": [
+        "parameters/preserve_H080_return310_original_twelve_and_three_direction_inputs_4f20805d.json",
+        "274130ab82374a17a7c050b713514b0640bf54a756cad503d09f536f0b78d1ea"
+      ],
+      "backup": {
+        "run_id": 48469979027,
+        "job_id": 148891530692,
+        "source_commit": "9a1bdaedb12ababa3b27a8ef716f392508766e2c",
+        "archive_id": 16364623039,
+        "archive_name": "q151-extension-48469979027-1-preserve-H080-plus12-plus3-original-inputs",
+        "archive_bytes": 1275955,
+        "archive_sha256": "6a9a558c33f938cd3262ff259e7bcd04c5c1523e396cb1d72e99c71d2933aa88"
+      },
+      "receipt": {
+        "member": "preserved_registered_original_archive_byte_chunks.json",
+        "bytes": 4145,
+        "sha256": "40e914d18d4ffef21007393422a8877bb771caab9c2cbdedade6a69280696e36"
+      }
+    }
+  ],
+  "evidence": {
+    "fixed_commit": "2742edfd22299667b0d76febbbfe7bfbefba81ab",
+    "receipt_path": "results/runs/48469979027/extension-1-preserve-H080-plus12-plus3-original-inputs/output/preserved_registered_original_archive_byte_chunks.json",
+    "receipt_bytes": 4145,
+    "receipt_sha256": "40e914d18d4ffef21007393422a8877bb771caab9c2cbdedade6a69280696e36"
+  },
+  "scope": "Materialize the three original ZIPs for the seven measured controls and the two peak extensions of the return-310 shell."
+}

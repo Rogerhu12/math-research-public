@@ -1,35 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 609,
+  "batch": 610,
   "jobs": [
     {
-      "name": "read-H060-F51-605-original-atomic-material-stage",
-      "script": "read_H060_F51_original_atomic_material_checkpoints_and_stage_continuation_4f20805d.py",
+      "name": "H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse",
+      "script": "contact_H060_F51_continue_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_F51_605_original_atomic_material_stage_4f20805d.json",
+        "{task}/parameters/contact_H060_F51_continue_the_605_origin_and_saved_paired_tiles_with_spline_value_reuse_4f20805d.json",
         "--plan-sha256",
-        "123cc38f88247aa23e30bbdeb040706f804a927cc65d19065ea97e0dfdcb0c49",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "cache-H080-M24-36-natural",
-      "script": "assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
-        "--plan-sha256",
-        "da7134195aec61a63153e1c6e07ef5c658366045ed8a4b89aaf12955c0f253e1",
+        "a4a1dd9e39e0da5e12f7e84bfed3bbbf5b8ee0f2724d68217aaa66e1ab5ad0bb",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

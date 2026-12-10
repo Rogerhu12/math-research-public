@@ -1,0 +1,17 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+    "f51bebf9d1d70cb5ef650aba9eb483253a3c547a21115ee1c58b8b0a0f1e74cf"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_continue_original_atomic_material_stages_with_spline_value_reuse_4f20805d.py",
+    "6bede5aad64f8b1ce9ca083dc5ba2e60cfa78e1ffd321f9748384ef9848c6766"
+  ],
+  "physical_plan": null,
+  "physical_job": null,
+  "reader_case": null,
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null
+}

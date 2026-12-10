@@ -2,9 +2,9 @@
 
 ## 当前基线与入口
 
-这是 Q0–5 工程补算；原七个握持工况和两个峰旁邻点尚未全部通过，不能结题。已发布基线为 608 提交 `db5e35735381589116a2bca531ebea0866148d3d`；本次609只派原H6材料档纯读和自然缓存输入修复。入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。
+Q0–5工程补算，原七工况和两邻点未全通过，不能结题。609已主线 `86d25704f329d3d88aa454b702e68ea68c71f5f5`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。旧细节沿原notes。
 
-607 H2 job **148903013558** 已进入原续算；自然缓存 job **148903013587** 停于输入读取，没有矩阵检查点。609将局部archive导入移入原恢复context，未改数学运算。605 H6已保存10个新材料块，609原pure独立核档；其余原H4/free50/657/两邻点仍各自续算。下表区分实场与未完材料。
+609 run **48478027632**：天然cache job **148918431187** 的实际结果待回读；H6 pure **148918431289** 已全步骤success，根侧整读33306 B/3234423e…，原二进制 **10/4436** 实核，**0新接受场**。607 H2 job148903013558沿原13步/952块继续；其他原H4/free50/657/邻点接续保留。610请求一个H6后继：实际restore.continued原样绑定，继续10/4436；其余H8模板未绑，不派重复物理。
 
 ## 原验收与已接受范围
 
@@ -34,7 +34,7 @@ H4固定/自由75°、H8软/自由270°的原源/面/空间已通过，不重开
 
 **H2。** 603纯读仍13个接受场；i13 α1/.5两点的2218块均不eligible，原短组α1.45876831256e−6/7.29384156280e−7已952/2218。605因重复解析TASK相对路径，在物理入口前STOP；607只修路径，沿未完材料继续。原模型/方向/求和/270/4/0不变；同q/阶缓存只复用原返回值，收益未测。[607来源](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
 
-**H6。** 605 run **48468428865** / job **148886321790** 原128块/20分钟阶段已交付：i0、0→10/4436，archive **16365834060 / 465267837 B / 6c1d8d9f…**；work 69565 B/98a28e70…，原parent91a3ca…、direction1b8661…。实际阶段1215.2978秒包含建模和搜索准备，不能除10当块耗时。RSS current8300868/max8870340 KiB不当因果证据。609原pure只读核原场、方向、累积器后才接续；没有新4221接受场。[609实据](notes/batch609_actual_H060_stage_and_original_reference_access_binding_4f20805d.json)。
+**H6。** 605 run **48468428865** / job **148886321790** 已保存i0的0→10/4436，原档 **16365834060 / 465267837 B / 6c1d8d9f…**，work69565 B/98a28e70…，parent91a3ca…/direction1b8661…保留。609原pure已核这10块、0新4221接受场。610计划23957 B/a4a1dd9e…只填真实continued，job564 B/f0fb02ae…沿同一parent/方向/α1及.5接续；原核/求和、128块或20分钟不变。同q/阶缓存复用原返回值，实际命中/提速待测，另记准备与材料提交时间。[610实据](notes/batch610_original_saved_material_continuations_and_unbound_inputs_4f20805d.json)。
 
 574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测；4113旧bulk原尺度仍缺实际δA/H0比较证据。raw一致是充分支持方式，不增为物理门；不把新Q余力改名旧尺度，也不以同配方推定矩阵相同。新增24方向本已未驻，继续搜索。
 
@@ -42,20 +42,20 @@ H4固定/自由75°、H8软/自由270°的原源/面/空间已通过，不重开
 
 **free50/657。** 598 run **48449894208**，jobs **148823174038/148823173966** 保留原在运行接续，不另派重复物理。free50沿原K32/i58。657旧STOP为大NPZ容器输出限制，发生在新场之前；修复从原geometry ZIP读大成员。旧48步、16/32同点材料源直接复用，天然H0=null；proposal/割线只选方向，原成对功/Armijo不变。只补654→657共同中面，已过源/外内不重开。
 
-**返310°。** 原13步/1172块保留，缺失15909118458/M24母档15899993198未冒称可取。606实际新档 **16364623039 / 1275955 B / 6a9a558c…** 与4145 B/40e914d1…回执已核，保全七控制行、12自然列、最后3列三份原ZIP。最后3列common_native_metric=false，原G5/2048 Gram/source_map须保留，不能混用12列自然分支。607停于native读取局部别名：cache_ready=false、matrices={}、checkpoint files=[]；609只移入原context后重试。仍只补缺M24/36天然cache、复用M20/相位矩阵；完整cache实证前不派3599物理入口。 已从606实物核出A0[7,2979]与原a355886c…、A3555与原08a56a0b…一致，原保留/新索引逐点同，末36列全零；见[原控制行实核](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)。更早原M24档15880402839的精确列表亦空，当前补装继续。[606三原档](notes/batch606_original_return310_twelve_and_three_direction_inputs_4f20805d.json)、[607输入](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
+**返310°。** 原13步/1172块保留。606新档 **16364623039 / 1275955 B / 6a9a558c…**、4145 B/40e914d1…回执已核，三原ZIP保全七控制行/12自然列/最后3列。最后3列common_native_metric=false，须保留原G5/2048 Gram/source_map，不混用12列自然分支。原缺失M24档未取回；607停于输入别名（cache_ready=false、matrices={}、checkpoint files=[]），609只把导入移回原context。只补缺M24/36天然cache、复用M20/相位矩阵；完整cache前不派3599物理。606实物A0[7,2979]/A3555与原a355886c…/08a56a0b…相同，保留/新索引逐点同、末36列全零。[控制行实核](notes/H080_return310_measured_seven_control_rows_and_original_restrictions_4f20805d.json)、[606三原档](notes/batch606_original_return310_twelve_and_three_direction_inputs_4f20805d.json)、[607输入](notes/batch607_H020_actual_path_stop_and_missing_natural_reference_inputs_4f20805d.json)。
 
 ## 下一步与实际回读
 
-1. 取609自然缓存和H6原pure实档；H2保留607从952块续，完整天然cache核后才接返310°。
-2. 回读605 H6、两H4、598 free50/657、604两邻点。区分求解与最后发布失败；以完整原pure更新实场/接受步/未完材料，之后只补各点缺少的原源/面/空间核对。输入恢复、保存预算与缓存命中不闭物理门。
-3. 428查H4并准备H6原顺序样条复用入口；447核接口，root接609、邻点、free50与主线；cloud_recovery管规则/全局表。原门不变，不重复局部物理。
+1. 取609天然cache实档及610 H6实际运行；后者只沿已核10/4436接续。H2继续607，完整天然cache核后才接返310°。
+2. 回读610 H6、两H4、598 free50/657、604两邻点。区分求解与最后发布失败；以完整原pure更新实场/接受步/未完材料，之后只补各点缺少的原源/面/空间核对。输入恢复、保存预算与缓存命中不闭物理门。
+3. 428查H4/接H6，447查598两H8并梳理H6原尺度输入，root管实际绑定/邻点/主线，cloud_recovery管规则/全局表。未绑源码不记作运行。
 
 ## 规则、断线与保存
 
-**R58已实核。** run **48435283307 / attempt8 / job148901016893** 全成功；公开/私有实际 pull 为 **04:33:49.127930 / 04:33:53.142454 UTC**。固定读 `2d61ee1455517d71a75ad22dd117ecd9deeda3d2` 的 [rules.json](results/runs/48435283307/extension-8-rules-refresh/output/rules.json) 为 **1548 B / SHA256 885ebfe211546ab616780f44ec262d349c7f5148fa8a86ed582d6ee9c52e1f33**；blob2fa2c924941d69943d0f356d279a0134bb5c5a14。三README与R57相同：public b9484a…、topic971848…、private f91824…，没有重读未变全文。来源ca7859ca…、actual_pull_completed和空diff均核。
+**R59已实核。** run **48435283307 / attempt9 / job148918102797** 全成功；公开/私有实际pull **05:14:42.764760 / 05:14:47.054507 UTC**。固定读 `b5a60b5a89787b97a507aa2841cad5a16695c2d4` 的 [rules.json](results/runs/48435283307/extension-9-rules-refresh/output/rules.json)：**1548 B / SHA256 fa143257ea64e848db6b8f8f0a718c2d10ab39cc0635b3fd2e7766d1298dc0b9**，blob4788fd48bde1b541bde4ad45106c407b249d09af。三README与R58同（public b9484a…、topic971848…、private f91824…）；来源ca7859ca…、实际状态和空diff均核，未重读未变全文。
 
-**R59待请求。** 约 **05:13:49 UTC** 单 job rerun **148901016893**；真实双仓 pull 须在 **05:33:49** 前。预计回执 extension-9；请求success不当完成，须核实际新job、两仓时间、三README与完整小文件三签。有差只读差异。接口限流统一退避，不切换认证绕过。
+**R60待请求。** 约 **05:54:42 UTC** 单job重跑 **148918102797**；真实双仓pull截止 **06:14:42**。预计extension-10回执；须核实际新job、两仓时间、三README、完整小文件三签。有差只读差异；限流统一退避，不换认证绕过。
 
-608五件已完整发布，原生草稿经逐SHA核对后与main对齐。公开部分克隆05:06:14.089320 UTC真实pull --rebase至19e17d18d2b3fd4caac46950392e0057ea2818de，根/课题README仍同。旧私有浅克隆失败和自动审批拒绝不算成功，不扩大传输；R58双仓实际pull有效。原生可用时正常git提交推送；AST/compile不能证明矩阵重建。
+609十件已正常native git发布并远端逐件核；磁盘满后的失败rebase经核orig-head/abort恢复。sparse-index从31093112缩至1441872 B，随后 **05:14:17.453420 UTC** 真正pull/rebase（两README同），**05:14:24.952698** push成功。终端其后离线；旧私有浅克隆失败和自动审批拒绝不记作成功、不扩大传输。R59双仓实证有效，AST/compile不证明天然矩阵已经重建。
 
-备用遵根README17，仅完整小UTF8、每件<100KB，不传大数组二进制/编码/片段。只写本工程目录，不动课题README/QUEUE/研究会话；非快进接最新main再提交，不强推。598归档85份历史完整科学输出有固定原Git/窄恢复器，临时恢复正文不暂存。大数组只留Actions、生成脚本/哈希，单文件<5MB，不提交PDF。HANDOFF<10000B，旧细节引用原notes。
+备用遵根README17：每件<100KB的完整小UTF8，不传大数组二进制/编码/片段；只写本工程目录，不动课题README/QUEUE/研究会话，非快进接最新main后再提交、不强推。598的85份历史完整科学输出按固定原Git/窄恢复器还原，临时恢复正文不暂存。大数组留Actions及生成脚本/哈希，单件<5MB、不交PDF。HANDOFF<10000B，历史细节链接原notes。

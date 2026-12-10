@@ -314,3 +314,13 @@ R58两仓真实pull04:33:49.127930/04:33:53.142454 UTC，根/课题/私有README
 607 natural-cache实际停于restore original reference inputs：本地archive别名在native context安装前已取得，绕回失效15761737653。原报告5052 B/46efc832…、manifest2449 B/34799034…和空checkpoint76 B/144b56a8…均核；尚未执行自然矩阵。609仅把同一from import移入原context，逆还原与607源逐字同；原数学、参数、输入表、40分钟和64行保存不变。master只含这次输入修复与H6原pure，不重复其他正在运行的物理工况。原七项两邻点、2e−5/2%和已接受REPORT数字不变。
 
 公开部分克隆05:06:14.089320 UTC实际pull --rebase到19e17d18…，根/课题README与前次相同。[609完整来源、原档及参数签](notes/batch609_actual_H060_stage_and_original_reference_access_binding_4f20805d.json)。
+
+## 610 — 保存原材料顺序续算入口与空的后续输入
+
+保存H6原阶段外层、free50与657原uniform外层、返310°实际3599入口和对应原pure/空模板，共20份代码及接口记录。H6先完成原paired_with_stage源码锚检查，再在原配对函数外复用同q/导数阶的原样条返回值；actual_tile、原遍历/求和、原子保存、128块/20分钟/270分钟均不变。609原pure已完整核465267837 B实档、parent91a3ca…、direction1b86619…、α1/.5与10/4436；0新4221接受场。610的独立23957 B/a4a1dd9e…物理计划只把实际restore.continued原样填入已审模板，job保持270 CLI；空的通用模板继续保留。可选时间记录单列模型重建、进入搜索、材料提交和命中；合成10→11接口试验与真实原Stage/restore核对通过，但不算实际H6积分或提速证据。
+
+free50保留ordinary ΔΠ，657保留原uniform paired scalar顺序，当前598原作业继续运行；后继archive仍空。返310°六件只把天然provider引用更新为实际609签，真实A、+12自然列、最后3个G5/2048列的所有权保持，缓存实档未核前没有物理job。610 master只请求这个H6继承作业，原609天然cache与其他已运行工况各自继续；不改变原科学门或REPORT数字。
+
+609已原生推送86d25704…并完整远端核10件。磁盘不足中断自身rebase后，经orig-head和10件旧/新payload逐核恢复；仅将原稀疏工作树索引由31093112压为1441872 B，05:14:17.453420 UTC真实pull/rebase、05:14:24.952698 push成功，两README同。R59 run48435283307/attempt9/job148918102797实际两仓pull05:14:42.764760/05:14:47.054507，三README仍同，1548 B/fa143257…全回核。随后终端离线，按根第17条只保存完整小UTF8。[610来源与未绑边界](notes/batch610_original_saved_material_continuations_and_unbound_inputs_4f20805d.json)。
+
+609实际读回固定c404bfd99981c43871fe598228081b158fb12c14：actual33306 B/3234423e…、restore1331 B/6c7cfcfe…、材料页1237 B/d17e82fc…、run2371 B/12290ba5…均核。当前物理TOTAL仍702724df…，新坐标x=abe4f143…不与旧坐标raw混比；r=.07721800997229379，原尺度supported=false，未称驻定。原stage的10块实核是继续原积分的来源，不能关闭余力/原尺度/空间门。

@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-return310-original-3599-direct-readback-v1",
+  "entry": [
+    "scripts/read_H080_return310_original_3599_frame_and_saved_material_search_4f20805d.py",
+    "ad277546b6311ff6f40d03143e0db5366ef6e2f8892aadf8a9f68940d8d5e3c0"
+  ],
+  "producer": [
+    "scripts/contact_H080_return310_continue_in_the_original_3599_frame_from_preserved_blocks_4f20805d.py",
+    "03f66533044e8692758ea2a167359476a83010eaed27f0f01fefaa7b7c129c7f"
+  ],
+  "inner_reader": [
+    "scripts/read_H080_fixed_sync_return310_measured_field_and_three_column_search_proposals_4f20805d.py",
+    "c7e9204cb5017f2cbe7659d45734ec93d52448e5e91b5d05e05703ac72b6b363"
+  ],
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "previous_receipt": [
+    "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+  ],
+  "physical_request": null,
+  "physical_job": null,
+  "archive": null,
+  "expected_execution": null
+}
