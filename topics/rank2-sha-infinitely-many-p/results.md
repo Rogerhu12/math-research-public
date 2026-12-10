@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1707（Algebraic integer expansions of the complete ordinary tangent）**。沿原首层标记给出全共轭整展开和小复增长展开，逐项消去可变外素分母。[完整证明](results/R1707-algebraic-integer-expansions-of-the-complete-ordinary-tangent.md)。
+
 - **R1706（The split excess is the exact terminal inert order）**。每个最小分裂域里，Pfaffian 的额外次数是任意一维末端惯性组的精确整除阶，等于零恰当普通共同阶等于零。[完整证明](results/R1706-the-split-excess-is-the-exact-terminal-inert-order.md)。
 
 - **R1705（A primitive Pfaffian divides the first actual split moment）**。真实分裂首项有原始 Pfaffian 因子，最小阶为原 p 挠维数加非负偶数。此界在 q−1 的无穷多大素因子上成立。[完整证明](results/R1705-a-primitive-pfaffian-divides-the-first-actual-split-moment.md)。
