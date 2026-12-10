@@ -1,8 +1,8 @@
-name: Register the actual positive spatial cap by rays from its rolling center and price the complete Gram
+name: Change the actual chiral support cap by its second meridional curvature trace
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-register-the-same-positive-support-cap-by-its-physical-spatial-rays.json
+      - topics/visible-flex-new-mechanism/computations/20261210-change-the-positive-cap-by-its-measured-second-meridional-curvature-trace.json
 permissions:
   contents: read
   actions: read
@@ -26,11 +26,12 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_chiral_cap_by_its_second_meridional_curvature_trace_and_reprice_the_whole_positive_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_register_the_same_positive_chiral_support_cap_by_spatial_rays_from_its_rolling_center.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_chiral_gauss_domain_from_its_moving_spherical_contact_point_and_an_ordered_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/computations/20261210-register-the-same-positive-support-cap-by-its-physical-spatial-rays.json
+            /topics/visible-flex-new-mechanism/computations/20261210-change-the-positive-cap-by-its-measured-second-meridional-curvature-trace.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -48,9 +49,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_register_the_same_positive_chiral_support_cap_by_spatial_rays_from_its_rolling_center.py topics/visible-flex-new-mechanism/computations/20261210-register-the-same-positive-support-cap-by-its-physical-spatial-rays.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_chiral_cap_by_its_second_meridional_curvature_trace_and_reprice_the_whole_positive_disk.py topics/visible-flex-new-mechanism/computations/20261210-change-the-positive-cap-by-its-measured-second-meridional-curvature-trace.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-spatial-rays-and-radial-gram-on-the-positive-cap
+          name: actual-physical-parabolic-curvature-correction-and-full-radial-metric
           path: report/
