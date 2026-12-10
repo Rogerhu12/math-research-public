@@ -4,6 +4,7 @@ from scipy.sparse import csr_matrix,block_diag,vstack,hstack,eye,triu,diags
 from scipy.linalg import eigh
 from scipy.spatial import cKDTree
 import osqp
+from true_radius_material_rows import rows as material_rows,SIZE,CDEN
 from flint import arb
 from ambient_quartic_jets import AmbientQuartic,response_columns
 from finite_cylindrical_world_cones import spectrum,period_data
@@ -13,7 +14,7 @@ from physical_conormal_world import focal
 from affine_conformal_rows import Periods
 
 
-def metric_rows(S,grid,target):
+def metric_rows(S,grid,target,with_active=False):
     _,dT,_,_=response_columns(S)
     L=np.linalg.inv(np.linalg.cholesky(target));T=L@S.T
     dT=np.einsum('pij,pjak->piak',L,dT)
@@ -25,7 +26,8 @@ def metric_rows(S,grid,target):
     ev,V=np.linalg.eigh(G);sign=np.array([-1.,1.]);e=ev*sign
     i,j=np.unravel_index(np.argsort(e.ravel())[-200:],e.shape)
     v=V[i,:,j];Gd=sign[j,None]*np.einsum('pi,pijk,pj->pk',v,D[i],v)
-    return F,res,grid.sparse(Gd,i),e[i,j]
+    ans=(F,res,grid.sparse(Gd,i),e[i,j])
+    return (*ans,(i,j,(L.swapaxes(-1,-2)@V)[i,:,j])) if with_active else ans
 
 
 def geometry_rows(S,grid,r):
@@ -61,14 +63,20 @@ def invariants(S,grid,shape,href,area0,mass0):
 def node(A,t,q,geo,hq,shape,H,href,area0,mass0,caps):
     S=A.frame(t,q);G=AmbientQuartic(S.X);n=G.size
     w=G.differences()
-    F,res,signed,peak=metric_rows(S,G,H)
+    F,res,signed,peak,active=metric_rows(S,G,H,True)
+    Mmat,sm,pe=material_rows(A,t,q,H,S,active)
+    if np.max(abs(pe-peak))>3e-12:raise ArithmeticError('world and material spectral rows disagree')
+    F=hstack((F,Mmat),format='csr');signed=hstack((signed,sm),format='csr')
+    nm=2*SIZE[0]*SIZE[1];dim=n+nm
     Z=A.frame(t,geo);GG=AmbientQuartic(Z.X);C,cc=geometry_rows(Z,GG,A.r)
     B=A.frame(t,hq);hh=AmbientQuartic(B.X);V,vr=invariants(B,hh,shape,href,area0,mass0)
+    C=hstack((C,csr_matrix((C.shape[0],nm))),format="csr");V=np.pad(V,((0,0),(0,nm)))
+    w=hstack((w,csr_matrix((w.shape[0],nm))),format="csr")
     N=len(q)
     # The squared Frobenius energy is accumulated in all three entries with a common spatial weight.
     err=np.linalg.norm(res.reshape(3,N),axis=0);weight=1+2*(err/max(.03,err.max()))**4
     W=np.tile(weight,3)/N;pen=np.array([.32,.32,2.,.008])
-    Q=F.T@diags(W)@F+csr_matrix(V.T@(pen[:,None]*V))+.022*(w.T@w)+.004*eye(n)
+    Q=F.T@diags(W)@F+csr_matrix(V.T@(pen[:,None]*V))+.022*(w.T@w)+.004*eye(dim)
     cost=np.r_[F.T@(W*res)+V.T@(pen*vr),.28];quad=block_diag((Q,csr_matrix((1,1))),format='csc')
     cons=[];lo=[];up=[]
     def add(z,tt,l,u):
@@ -82,9 +90,11 @@ def node(A,t,q,geo,hq,shape,H,href,area0,mass0,caps):
     diffcap=grad_budget*G.length/(np.sqrt(3.)*G.n)
     allowed=min(.033,diffcap)*(factors==1)
     # The final exact geometric mask is also applied at evaluation.
-    add(eye(n,format='csr'),0.,-allowed,allowed)
+    mt=min(.012,.54/(2*max(SIZE)+1.72/A.marks.radius))
+    allowed=np.r_[allowed,np.full(nm,mt)]
+    add(eye(dim,format='csr'),0.,-allowed,allowed)
     add(w,0.,-diffcap,diffcap)
-    add(csr_matrix((1,n)),1.,0.,peak.max()+1e-7)
+    add(csr_matrix((1,dim)),1.,0.,peak.max()+1e-7)
     M=vstack(cons,format='csc')
     solver=osqp.OSQP();solver.setup(P=triu(quad,format='csc'),q=cost,A=M,l=np.array(lo),u=np.array(up),verbose=False,
                                     eps_abs=6e-7,eps_rel=6e-7,max_iter=4500,polishing=True)
@@ -93,6 +103,7 @@ def node(A,t,q,geo,hq,shape,H,href,area0,mass0,caps):
         a=M@val;violation=float(max(np.max(a-up),np.max(lo-a),0.))
     if violation<8e-5:
         coeff=np.int64(np.rint(np.clip(val[:-1],-allowed,allowed)*(2**31)))
-    else:coeff=np.zeros(n,dtype=np.int64)
+        coeff[n:]=2*np.int64(np.rint(np.clip(val[n:-1],-allowed[n:],allowed[n:])*CDEN))
+    else:coeff=np.zeros(dim,dtype=np.int64)
     return coeff,dict(status=int(sol.info.status_val),iters=int(sol.info.iter),violation=violation,
-                      peak=float(peak.max()),physical_rows=M.shape[0],variables=n,upper=float(abs(coeff).max()/(2**31)))
+                      peak=float(peak.max()),physical_rows=M.shape[0],variables=dim,upper=float(abs(coeff).max()/(2**31)))

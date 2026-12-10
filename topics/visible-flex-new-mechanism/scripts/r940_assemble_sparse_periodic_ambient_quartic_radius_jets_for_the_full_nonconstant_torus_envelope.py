@@ -1,5 +1,4 @@
 """Sparse cubic-or-better ambient scalar jets on a periodic Cartesian lattice."""
-from itertools import product
 from math import factorial,comb
 import numpy as np
 from scipy.sparse import csr_matrix,coo_matrix,vstack
@@ -7,19 +6,33 @@ from scipy.sparse import csr_matrix,coo_matrix,vstack
 MULTI=((0,0,0),(1,0,0),(0,1,0),(0,0,1),(2,0,0),(1,1,0),(1,0,1),(0,2,0),(0,1,1),(0,0,2))
 
 
+def axes(X,n,length):
+    u=n*X/length
+    starts=np.floor(u-2.5).astype(int)+1
+    inds=starts[...,None]+np.arange(5)
+    t=u[...,None]-inds;p=2.5-abs(t);B=[]
+    for k in range(3):
+        z=sum((-1)**j*comb(5,j)*np.maximum(p-j,0.)**(4-k) for j in range(3))/factorial(4-k)
+        if k==1:z*=-np.sign(t)
+        B.append(z*(n/length)**k)
+    return inds%n,B
+
+
+def sample(X,c,n=13,length=4.):
+    if not np.any(c):return np.zeros(len(X)),np.zeros_like(X),np.zeros((len(X),3,3))
+    ind,B=axes(X,n,length)
+    loc=c.reshape(n,n,n)[ind[:,0,:,None,None],ind[:,1,None,:,None],ind[:,2,None,None,:]]
+    x=[np.einsum('pijk,pi->pjk',loc,b[:,0]) for b in B]
+    xy={(i,j):np.einsum('pjk,pj->pk',x[i],B[j][:,1]) for i in range(3) for j in range(3-i)}
+    v=np.stack([np.einsum('pk,pk->p',xy[a,b],B[d][:,2]) for a,b,d in MULTI],axis=1)
+    return v[:,0],v[:,1:4],v[:,[4,5,6,5,7,8,6,8,9]].reshape(-1,3,3)
+
+
 class AmbientQuartic:
     def __init__(self,X,n=13,length=4.):
         self.X=X;self.n=n;self.length=length;self.size=n**3
-        u=n*X/length
-        starts=np.floor(u-2.5).astype(int)+1
-        inds=starts[...,None]+np.arange(5)
-        t=u[...,None]-inds;p=2.5-abs(t)
-        B=[]
-        for k in range(3):
-            z=sum((-1)**j*comb(5,j)*np.maximum(p-j,0.)**(4-k) for j in range(3))/factorial(4-k)
-            if k==1:z*=-np.sign(t)
-            B.append(z*(n/length)**k)
-        I,J,K=(inds[:,i]%n for i in range(3))
+        inds,B=axes(X,n,length)
+        I,J,K=(inds[:,i] for i in range(3))
         columns=((I[:,:,None,None]*n+J[:,None,:,None])*n+K[:,None,None,:]).reshape(len(X),125)
         self.indptr=np.arange(0,125*(len(X)+1),125,dtype=np.int32)
         self.indices=columns.astype(np.int32).ravel();self.rows=[]

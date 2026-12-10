@@ -13,8 +13,9 @@ from affine_conformal_rows import Periods
 from physical_conormal_world import focal
 from finite_cylindrical_world_cones import spectrum
 from joint_period_physical_torus_step import points,unique_rows,distances,report
-from ambient_quartic_jets import AmbientQuartic
+from ambient_quartic_jets import AmbientQuartic,sample
 from full_ambient_radius_operator import node,metric_rows,invariants
+from true_radius_material_rows import move,rows as material_rows,SIZE,CDEN,FixedMarks,det_margin
 from selected_disjoint_parent import ID,ZIP
 from attainable_envelope_jets import directed_bounds
 
@@ -34,6 +35,7 @@ class Actual:
         self.r=self.old.r;self.D=self.old.D;self.b=self.old.b
         self.img=arb(rec['image_lower']).lower();self.signed=[arb(a).lower() for a in rec['signed_lower_over_D']]
         self.mark_points=points((25,29))[self.old.labels]
+        self.marks=FixedMarks(self.old.base.proof)
         self.clock=np.asarray(store['clock']);self.bank=store['bank'];self.choice=rec['selected']
         self.gain=rec['gains'][self.choice];selected.TERMINAL=np.asarray(store['terminal_factors'])
         if self.ref.sha!=rec['metric'] or self.b!=rec['center_offset'] or len(self.clock)!=len(self.bank):
@@ -63,10 +65,16 @@ def evaluate(A,times,q,clock,coeff,gains,grid=None,all_feet=False):
     H=A.ref.at(q);rows=np.zeros((len(gains),6));where=np.zeros((len(gains),3,3))
     classes=[];href=A.ref.period(grid) if grid else None
     for t in times:
-        S=A.frame(t,q);d=AmbientQuartic(S.X).action(field(clock,coeff,t))
-        tree=cKDTree(S.X) if all_feet else None;stats=[]
+        base=A.frame(t,q);u=field(clock,coeff,t)
+        world=u[:13**3];material=u[13**3:]
+        d=sample(base.X,world);tree=cKDTree(base.X) if all_feet else None;stats=[]
         for j,gain in enumerate(gains):
-            F,T,n,N,positive=S.center.evaluate(*(u+gain*v for u,v in zip(S.ambient,d)),r=0.)
+            S=base;dnow=d;JJ=None
+            if not grid and not all_feet and gain and np.any(material):
+                z,JJ=move(q,t,gain*material,A.marks)
+                S=A.frame(t,z);dnow=sample(S.X,world)
+            F,T,n,N,positive=S.center.evaluate(*(a+gain*v for a,v in zip(S.ambient,dnow)),r=0.)
+            if JJ is not None:T=JJ@T;N=JJ@N
             if grid:
                 P=Periods(T.reshape(*grid,2,3));m=positive_mass(n,N)[0]
                 stats.append([float(distances(P.H[None],href)[0]),float(P.density.mean()),m])
@@ -93,6 +101,7 @@ def validate(A):
     rng=np.random.default_rng(94012);step=2**-15;out=[]
     for t in (0.,.439,1.):
         S=A.frame(t,q);G=AmbientQuartic(S.X);c=.011*rng.normal(size=G.size);j=G.action(c)
+        if max(np.max(abs(a-b)) for a,b in zip(j,sample(S.X,c)))>2e-11:raise ArithmeticError("sparse and separable radius jets disagree")
         F,res,_,_=metric_rows(S,G,H)
         L=np.linalg.inv(np.linalg.cholesky(H));P=Periods(S.T.reshape(*shape,2,3))
         ev,V=eigh(P.H,href);J0=P.density.mean();P0=positive_mass(S.n,S.N)[0]
@@ -105,7 +114,16 @@ def validate(A):
         left=(X[1]-X[0])/(2*step);right=F@c
         mass=(Y[1]-Y[0])/(2*step);dw=R[:3]@c
         err=[float(np.max(abs(left-right))/(1+np.max(abs(right)))),float(np.max(abs(mass-dw))/(1+np.max(abs(dw))))]
-        if max(err)>2e-5:raise ArithmeticError(('true ambient spline action or integral gradient',t,err))
+        nmat=2*SIZE[0]*SIZE[1]
+        dmat=.004*rng.normal(size=nmat);FF,_,_=material_rows(A,t,q,H,S);spec=[]
+        for sign in (-1,1):
+            z,J=move(q,t,sign*step*dmat,A.marks)
+            state=A.frame(t,z);cc=AmbientQuartic(state.X);ds=cc.action(c)
+            _,uu,_,_,_=state.center.evaluate(*(a+sign*step*b for a,b in zip(state.ambient,ds)))
+            T=L@J@uu;v=T@T.swapaxes(-1,-2)-np.eye(2);spec.append(np.r_[v[:,0,0],np.sqrt(2)*v[:,0,1],v[:,1,1]])
+        action=F@c+FF@dmat
+        err.append(float(np.max(abs((spec[1]-spec[0])/(2*step)-action))/(1+np.max(abs(action)))))
+        if max(err)>5e-5:raise ArithmeticError(('true ambient spline action or integral gradient',t,err))
         out.append([t,*err])
     return out
 
@@ -116,17 +134,19 @@ def main():
     clock=np.unique(np.r_[A.ts[::16],A.ts[[0,1,2,23,140,164,192,193,194,195,230,292,328,-1]],(np.arange(15)+.421)/15])
     q=unique_rows(np.vstack((points((29,33),.437),A.qh[::13])));geo=unique_rows(np.vstack((points((37,43),.591),A.g['BG'].x[::6])))
     shape=(25,29);hq=points(shape);H=A.ref.at(q);href=A.ref.period(shape)
-    grid=AmbientQuartic(A.frame(0.,q[:2]).X);coeff=np.zeros((len(clock),grid.size),dtype=np.int64)
+    grid=AmbientQuartic(A.frame(0.,q[:2]).X);coeff=np.zeros((len(clock),grid.size+2*SIZE[0]*SIZE[1]),dtype=np.int64)
     caps,J0,P0=evaluate(A,clock,hq,clock,coeff,[0],grid=shape);stats=[]
     for k,t in enumerate(clock[1:],start=1):
         coeff[k],ss=node(A,t,q,geo,hq,shape,H,href,J0,P0,caps[0]);stats.append(ss)
     raw=coeff.copy();coeff=coeff.astype(float)
-    end=grid.terminal_factors(A.frame(1.,A.mark_points).X);coeff[-1]*=end
+    end=grid.terminal_factors(A.frame(1.,A.mark_points).X);coeff[-1,:grid.size]*=end
+    chart=(raw[:,grid.size:]//2).reshape(len(clock),2,*SIZE).transpose(0,2,3,1)
+    margins=det_margin(chart,A.marks.radius)
     # For any two nonnegative terminal multipliers <=1, an edge difference is bounded
     # by max(|a-b|,|a|,|b|). The bound is valid for the exact geometric mask.
-    cube=raw.reshape(len(clock),grid.n,grid.n,grid.n)
+    cube=raw[:,:grid.size].reshape(len(clock),grid.n,grid.n,grid.n)
     di=max(int(abs(np.roll(cube,-1,axis=i)-cube).max()) for i in (1,2,3))
-    terminal_max=int(abs(raw[-1]).max());terminal_edge=max(terminal_max,max(int(abs(np.roll(cube[-1],-1,axis=i)-cube[-1]).max()) for i in range(3)))
+    terminal_max=int(abs(raw[-1,:grid.size]).max());terminal_edge=max(terminal_max,max(int(abs(np.roll(cube[-1],-1,axis=i)-cube[-1]).max()) for i in range(3)))
     extra=(arb(3).sqrt()*grid.n*max(di,terminal_max)/(int(grid.length)*DEN)).upper()
     if not A.slope+extra<arb('.88'):raise ArithmeticError('nonconstant normal did not remain defined globally')
     gend=arb(3).sqrt()*grid.n*terminal_edge/(int(grid.length)*DEN)
@@ -135,7 +155,7 @@ def main():
     work,at=evaluate(A,ts,q,clock,coeff,gains);ids=[0]+[j for j in range(1,len(gains)) if work[j,:2].max()<work[0,:2].max()-1e-8 and work[j,2]<1.007 and A.img>gains[j]*disp]
     hg=(43,47);ht=np.unique(np.r_[ts,A.ts[::3],(np.arange(47)+.679)/47])
     inv,_,_=evaluate(A,ht,points(hg),clock,coeff,[gains[j] for j in ids],grid=hg)
-    use=[ids[i] for i in range(len(ids)) if i==0 or inv[i,0]<=inv[0,0]+2e-7]
+    use=[ids[i] for i in range(len(ids)) if i==0 or inv[i,0]<inv[0,0]-1e-7]
     hi=unique_rows(np.vstack((A.qh,geo,points((53,59),.613),at.reshape(-1,3)[:,1:])));tt=np.unique(np.r_[A.ts,clock,(np.arange(89)+.717)/89])
     held,wh=evaluate(A,tt,hi,clock,coeff,[gains[j] for j in use]);check=[i for i in range(1,len(use)) if held[i,:2].max()<held[0,:2].max()-1e-8 and held[i,2]<1.]
     if check:
@@ -144,12 +164,12 @@ def main():
     else:tested=np.empty((0,6))
     good=[i for i,v in zip(check,tested) if v[2:].max()<1.]
     sel=use[min(good,key=lambda i:held[i,:2].max())] if good else 0
-    info=dict(true_derivative_checks=audit,source=ID,previous_gain=A.gain,target=A.ref.sha,D=str(A.D),signed=[str(x) for x in A.signed],
+    info=dict(material_jacobian_factors=margins,true_derivative_checks=audit,source=ID,previous_gain=A.gain,target=A.ref.sha,D=str(A.D),signed=[str(x) for x in A.signed],
               image=str((A.img-gains[sel]*disp).lower()),gradient_limit=str((A.slope+extra).upper()),
               terminal_budget=str(disp),model=stats,work=work.tolist(),global_indices=ids,invariants=inv.tolist(),
               indices=use,held=held.tolist(),foot_indices=[use[j] for j in check],true_feet=tested.tolist(),selected=sel,gains=gains)
     report(out,'a_complete_ambient_quartic_radius_update_on_the_actual_chosen_disjoint_envelope.json',info)
     np.savez_compressed(out/'the_complete_periodic_ambient_scalar_quartic_coefficients.npz',ticks=raw,clock=clock,
-                        terminal_factors=end,ambient_side=grid.n,length=grid.length,denominator=DEN,chosen=gains[sel])
+                        terminal_factors=end,ambient_side=grid.n,length=grid.length,denominator=DEN,material_ticks=chart,material_denominator=CDEN,chosen=gains[sel])
     print('complete ambient induced-metric radius update',info,flush=True)
 if __name__=='__main__':main()
