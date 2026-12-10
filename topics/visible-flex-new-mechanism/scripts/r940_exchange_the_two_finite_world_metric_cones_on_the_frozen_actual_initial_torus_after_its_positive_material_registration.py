@@ -12,6 +12,7 @@ from protect_tensor_peaks_and_move_actual_marked_periods import (
 from joint_true_first_metric import R as old_radius, CENTERS as old_centers, gram, material_tangents
 from true_fixed_tensor_on_compact_contact_material_charts import required_marks, d2
 from fractions import Fraction
+from true_scale_gram_windows import PhysicalScales, intervals, window_peak, additive_disk, directed_point_window
 from common_global_load_rotation import FourierField
 from integrable_rotating_cylinder_world import RotationTable, quaternion_matrix
 
@@ -75,6 +76,15 @@ def inherited(p):
     quat=data['quaternion_ticks'][int(data['choices'][11,0])]
     rot=RotationTable(data['orientation_knots'],np.stack([quaternion_matrix(v) for v in quat]));rot.q=quat.copy()
     B.global_change=lambda t,q:(field.jets(q)@diff)@rot.at(t).T
+    base_global=data['ticks'][11]/DEN
+    def added_native(t,q):return additive_disk(B,t,q)+(field.jets(q)@base_global)@rot.at(t).T
+    def added_material(t,q):
+        if not i:return added_native(t,q)[:,1:3]
+        m=jets(q,old_centers,old_radius)@(gain*curve(material,t,bank['clock']))
+        z=(q+m[:,0])%1
+        val=added_native(t,z)+jets(z,old_centers,old_radius)@(gain*curve(world,t,bank['clock']))
+        return (np.eye(2)[None]+m[:,1:3])@val[:,1:3]
+    B.added_tangents=added_material;B.true_scales=PhysicalScales(p,B)
     bound=arb(0)
     for v,row in zip(np.repeat(field.waves,2,axis=0),dc):
         k=int(v@v)
@@ -142,18 +152,30 @@ def solve_knot(B,t,centers,radius,blocked,q,b,H,hq,hb,hgrid,H0,A0,gq,gb):
         if measured<=pred+1e-6:break
     return (best[2][:-1]*scales[:-1]).reshape(n,3),best[2][-1],[orig,best[0],best[1],loops+1,best[3]]
 
-def prices(B,points_,times,centers,radius,clock,wi,gi,gains):
+def prices(B,points_,times,centers,radius,clock,wi,gi,gains,scale_window=False):
     phi=jets(points_,centers,radius)
-    H=gram(B.jets(0.,points_)[:,1:3]);old=B.oldref.at(points_)
+    T0=B.jets(0.,points_)[:,1:3];H=gram(T0);old=B.oldref.at(points_)
+    if scale_window:
+        add0=B.added_tangents(0.,points_)
+        fixed=intervals(T0-add0,add0,B.true_scales.ratio(0.))
     peaks=np.zeros((len(gains),2));other=np.zeros_like(peaks);where=np.zeros((len(gains),2,3))
+    robust=np.zeros_like(peaks);window_at=np.zeros_like(where);fallback=0
     for t in times:
         base=B.jets(t,points_)[:,1:3];delta=phi[:,1:3]@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,points_)[:,1:3]
+        if scale_window and t!=0:
+            addition=B.added_tangents(t,points_);raw=base-addition;pair=B.true_scales.ratio(t)
         for a,g in enumerate(gains):
+            if scale_window and t!=0:
+                enclosed,missing=window_peak(fixed,intervals(raw,addition+g*delta,pair))
+                fallback+=missing
+                for k in range(2):
+                    m=int(enclosed[:,k].argmax())
+                    if enclosed[m,k]>robust[a,k]:robust[a,k]=enclosed[m,k];window_at[a,k]=[t,*points_[m]]
             T=base+g*delta; z=spectrum(T,H)[0];other[a]=np.maximum(other[a],spectrum(T,old)[0].max(axis=0))
             for k in range(2):
                 i=int(z[:,k].argmax())
                 if z[i,k]>peaks[a,k]:peaks[a,k]=z[i,k];where[a,k]=[t,*points_[i]]
-    return peaks,other,where
+    return peaks,other,where,robust,window_at,fallback
 
 
 def main():
@@ -180,7 +202,7 @@ def main():
     np.savez_compressed(o/'finite_world_cone_controls_relative_to_the_fixed_first_metric.npz',clock=clock,ticks=wi,centers=centers,
                         radius=radius,denominator=DEN,registered_prefix=incoming,blocked=blocked,global_gain=gi)
     gains=[0.,1.,.5,.25,.125,.0625];working_times=np.unique(np.r_[clock,B.ts[::4],(np.arange(77)+.241)/77])
-    work,work_old,where=prices(B,q,working_times,centers,radius,clock,wi,gi,gains)
+    work,work_old,where,_,_,_=prices(B,q,working_times,centers,radius,clock,wi,gi,gains)
     possible=[0]+[i for i in range(1,len(gains)) if work[i].max()<work[0].max()-1e-8]
     ht=np.unique(np.r_[saved['period_times'],clock,(np.arange(47)+.327)/47])
     g=(47,53);hq=points(g);hb=jets(hq,centers,radius);P0=Periods(B.jets(0.,hq)[:,1:3].reshape(*g,2,3))
@@ -194,7 +216,16 @@ def main():
     eligible=[i for i in possible if harmonics[str(i)][0]<=harmonics['0'][0]+2e-8]
     qq=unique_rows(np.vstack((q,saved['material_sites'],points((61,67),.371))))
     tt=np.unique(np.r_[saved['reference_times'],clock,(np.arange(97)+.853)/97])
-    peaks,old,at=prices(B,qq,tt,centers,radius,clock,wi,gi,[gains[i] for i in eligible])
+    peaks,old,at,robust,window_at,fallback=prices(B,qq,tt,centers,radius,clock,wi,gi,[gains[i] for i in eligible],True)
+    checked_windows=[]
+    for j,i in enumerate(eligible):
+        checks=[]
+        for t,x,y in window_at[j]:
+            coords=np.array([[x,y]]);p0=B.jets(0.,coords)[0,1:3];pt=B.jets(t,coords)[0,1:3]
+            ad0=B.added_tangents(0.,coords)[0];ad=B.added_tangents(t,coords)[0]
+            candidate=(jets(coords,centers,radius)[0,1:3]@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,coords)[0,1:3])
+            checks.append(directed_point_window(p0-ad0,ad0,B.true_scales.ratio(0.),pt-ad,ad+gains[i]*candidate,B.true_scales.ratio(t),max(robust[j])))
+        checked_windows.append(checks)
     ids=[i for j,i in enumerate(eligible) if i and peaks[j].max()<peaks[0].max()-1e-8]
     geo=unique_rows(np.vstack((gq,points((57,65),.391),sample_disks(B.patches,43))));bg=jets(geo,centers,radius)
     gs=np.unique(np.r_[B.ts,ht,(np.arange(79)+.352)/79])
@@ -218,13 +249,15 @@ def main():
     signed=[[str((arb(v).lower()-h*global_loss/B.cap).lower()) for v in B.endpoint['signed']] for h in gains]
     image=[str((arb(B.endpoint['image'])-g*terminal).lower()) for g in gains]
     final=[i for i in ids if i not in failed and costs[i].max()<1 and arb(image[i])>0 and min(map(arb,signed[i]))>arb(3)/10]
-    selected=min(final,key=lambda i:peaks[eligible.index(i)].max()) if final else 0
+    selected=min(final,key=lambda i:(robust[eligible.index(i)].max(),peaks[eligible.index(i)].max())) if final else 0
     answer=dict(origin=B.bound,initial_world=11,incoming_registration=incoming,old_product=B.oldref.sha,
         unchanged_Dcap=str(B.cap),signed_bounds=signed,world_image_bounds=image,global_coefficient_range=[int(gi.min()),int(gi.max())],global_terminal_loss=str(global_loss),cache_audit=cache_error,
         control_shape=list(wi.shape),contacts_per_exchange=72,exchange_knot_diagnostics=stats,working=[len(working_times),len(q)],
         gains=gains,working_peaks=work.tolist(),working_old_product=work_old.tolist(),period_times=len(ht),period_and_area=harmonics,
         independently_measured=eligible,independent_grid=[len(tt),len(qq)],fixed_initial_metric_peak=peaks.tolist(),
-        old_product_peak=old.tolist(),active=at.tolist(),passed_held_metrics=ids,geometry_grid=[len(gs),len(geo)] if ids else [0,0],
+        old_product_peak=old.tolist(),active=at.tolist(),area_scale_window_peaks=robust.tolist(),window_active=window_at.tolist(),
+        directed_area_scale_windows_at_measured_maxima=checked_windows,area_window_nonmonotone_checks=fallback,normalization_ratio_range=[min(x[0] for x in B.true_scales.cache.values()),max(x[1] for x in B.true_scales.cache.values())],
+        passed_held_metrics=ids,geometry_grid=[len(gs),len(geo)] if ids else [0,0],
         geometry={str(k):v.tolist() for k,v in costs.items()} if ids else {},geometry_locations={str(k):v.tolist() for k,v in worst.items()} if ids else {},
         failures=failed,physically_eligible=final,selected=selected)
     report(o,'finite_world_cone_exchange_on_the_registered_return_and_its_immutable_first_metric.json',answer)

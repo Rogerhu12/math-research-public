@@ -54,3 +54,13 @@ Run 48491717883 (job 148963975924) recovered the two depth-13 material addresses
 Together with the prior global Fourier and four-disk certificates, the five disks now have zero unpaid cells. The actual initial surface of state 11 is an embedded closed torus, and its frozen first metric satisfies $g_0\succeq g_X/16$ everywhere for the earlier certified initial surface $X$. The new full-time isometry and tube assertions remain to be tested on the same material family. Trigger `6d144138f707aeda47f5609de694a362b490a318`, replay source `6b944f6c73e9800a29f37494019d44c705d62b93`, artifact 16375820255 (682 bytes), SHA-256 `b6baf15ba8e1d8efbfc3989fcfcf85571f1f261c4e9ed85a6aac6c21f89bfb2e`.
 
 The base conformal surface has a true integral area normalization. The numerical jets use the $97\times109$ area quadrature when evaluating its scale. This convention applies also when the initial metric is sampled. The interval certificates above use the directed mathematical scale endpoints; the reported sample extrema of the metric, curvature and chords use the numerical evaluator. For fixed material coordinates and saved displacement coefficients, each tangent matrix has the form $sU+V$ with the pre-existing normalization scale $s$.
+
+### The whole normalization interval at a fixed coframe
+
+For $G(s)=(sU+V)(sU+V)^\top$ write $s=(1-y)a+yb$ on a certified interval. Then
+$$
+G(s)=(1-y)G(a)+yG(b)-y(1-y)(b-a)^2UU^\top .
+$$
+The upper Gram lies in the Loewner convex hull of the endpoint matrices. Subtracting $(b-a)^2UU^\top/4$ from each endpoint gives a lower hull. If $G'(a)\succeq0$ the two endpoint matrices themselves are ordered lower and upper bounds throughout, since $G''=2UU^\top\succeq0$.
+
+For independent bounds on the initial and current scales, the upper isometry inequality needs the two endpoints of the current scale and all values of the initial scale. The lower isometry inequality needs the two endpoints of the initial scale and all values of the current scale, when $0\le\varepsilon<1$. These four one-variable matrix conditions are equivalent to the original conditions on the rectangle. The implementation first checks the derivative sign and uses the quadratic lower hull on any unconfirmed site. It reads the original 332 certified raw-area slabs from artifact 16363198942 (run 48465594291, SHA-256 `61f2a2f04d858947f766b0a8700afa37185f7426cd3b3adecc7f912a87680155`) and binds the tables to the coefficient digest and directed initial area endpoints. Each held candidate is evaluated over those scale intervals. At the measured largest contacts the $2\times2$ inequalities are checked again in Arb, conditional on the stored binary spatial coframes. Continuous spatial and time enclosure of the full new coframe is a separate requirement.
