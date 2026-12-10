@@ -1,4 +1,4 @@
-name: Evaluate accumulated curvature on actual flat-cone rulings
+name: Evaluate signed centroid moments of entire flat-cone generators
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -49,15 +49,15 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_cartesian_polar_disk.py" > free_cartesian_polar_disk.py
           test "$(git hash-object free_cartesian_polar_disk.py)" = ab5c98f59dc23bca85f9133432d121ef6867a9f2
           test "$(wc -c < free_cartesian_polar_disk.py)" -eq 11913
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/ruled_cone_mean_acceleration.py" > ruled_cone_mean_acceleration.py
-          test "$(git hash-object ruled_cone_mean_acceleration.py)" = c1ad88405a3ca48ba8c15e4c25e60917ca813726
-          test "$(wc -c < ruled_cone_mean_acceleration.py)" -eq 2971
-          python -m py_compile free_cartesian_polar_disk.py ruled_cone_mean_acceleration.py
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/fixed_generator_centroid_moment.py" > fixed_generator_centroid_moment.py
+          test "$(git hash-object fixed_generator_centroid_moment.py)" = 01b0bed2c3ea5aefe5b07a5dceac1431c59acf9c
+          test "$(wc -c < fixed_generator_centroid_moment.py)" -eq 4328
+          python -m py_compile free_cartesian_polar_disk.py fixed_generator_centroid_moment.py
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python ruled_cone_mean_acceleration.py
+          python fixed_generator_centroid_moment.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-ruled-cone-centroid-envelope
-          path: ${{ runner.temp }}/cone_center_native
+          name: sp-fixed-generator-centroid-moment
+          path: ${{ runner.temp }}/cone_dual_native
           if-no-files-found: error
