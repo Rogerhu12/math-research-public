@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1775（The full finite-place cokernel and the Fock energy of fixed mixed-order CM differences）**。混阶 CM 差分在整截断上的全部有限位余核有统一上界，原截面的任意有限 Taylor 原像有临界能量下界。[完整证明](results/R1775-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md)。
+
 - **R1774（One rank-two supersingular graph quotient and one conductor at all prescribed prime powers）**。整图商的每个大素分量就是二次剩余域上的点群。任意有限批指定素数幂可共用一图一导子，生成原标量乘正号线。[完整证明](results/R1774-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md)。
 
 - **R1773（Supersingular tests in one progression and the exact span of all product moments through degree two）**。在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。[完整证明](results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md)。
