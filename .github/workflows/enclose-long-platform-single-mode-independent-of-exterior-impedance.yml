@@ -1,37 +1,29 @@
-name: Cover all admissible pole heights for the two true Beta meridians
+name: Enclose both physical Beta axes without whole-rim angular binning
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-every-admissible-rolling-centre-and-pole-height-on-the-true-beta-port.json
+      - topics/visible-flex-new-mechanism/computations/20261210-two-reflection-axes-of-the-true-transverse-beta-belt-without-angular-binning.json
 permissions:
   contents: read
-  actions: read
 jobs:
-  length:
+  axes:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_cover_every_allowed_pole_height_and_diameter_with_the_true_beta_rim_support_planes.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_two_complete_convex_meridian_lengths_using_true_beta_terminal_support_and_strictly_separated_point_donors.py
-            /topics/visible-flex-new-mechanism/computations/20261210-every-admissible-rolling-centre-and-pole-height-on-the-true-beta-port.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48529915077
-          artifact-ids: 16398404462
-          merge-multiple: true
-          path: input
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_true_beta_axis_positions_by_their_individual_shrinking_characteristic_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r940_initialize_the_genuine_beta_cauchy_vectors_in_their_certified_asymptotic_coordinate.py
+            /topics/visible-flex-new-mechanism/computations/20261210-two-reflection-axes-of-the-true-transverse-beta-belt-without-angular-binning.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_cover_every_allowed_pole_height_and_diameter_with_the_true_beta_rim_support_planes.py topics/visible-flex-new-mechanism/computations/20261210-every-admissible-rolling-centre-and-pole-height-on-the-true-beta-port.json report input
+          python -m pip install --only-binary=:all: numpy python-flint==0.8.0
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_true_beta_axis_positions_by_their_individual_shrinking_characteristic_cones.py topics/visible-flex-new-mechanism/computations/20261210-two-reflection-axes-of-the-true-transverse-beta-belt-without-angular-binning.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: all-admissible-true-beta-port-pole-height-and-diameter-budgets
+          name: two-physical-beta-axis-derivatives
           path: report/
