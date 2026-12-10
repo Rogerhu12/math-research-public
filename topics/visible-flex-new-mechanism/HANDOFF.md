@@ -9,19 +9,21 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差发布后核退旧48471465378，已核4/5成功、6在跑。原8ae463c0/2470ecfe每20min，320min约13:41 UTC到期，12:40前续。
 
-无电脑/attach，按根§8/13小文本＋native；App#82末拒07:23:37，07:35:40根读、c4885ce8实写恢复；再403全组停≥12min根独探。§15旧报告24e55a1d/JSON紧排02254de0留源参及普通历史；b37a4ece逐字无损存234早期交接附原文链接，08:20全题199152657B，严守200MB、H10KB/open30KB。
+无电脑/attach，按根§8/13小文本＋native；App#83末拒08:27:30，08:39:57根独探及实写恢复；再拒全组停≥12min。§15 b37a4ece逐字无损旧交接，08:20全题199152657B。
 
-[本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。当前[结果索引](results.md)保最近结论，完整旧索引链接仍保留。
+早期结论、旧父、文献沿下列归档与[结果索引](results.md)追溯。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root：紧凑实场与完整手性帽
 
+[平行切线双点核](results/R940-transverse-two-point-gram-transport-forces-the-whole-parallel-tangent-continuation-to-stay-planar.md)逼平面，含平直段。
+
 [切换前完整H](notes/2026-12-10-handoff-before-paired-physical-oracles-and-compressed-initial-reference.md)保所有父场、真实回件和已退路线；不重旧步。
 
 [紧凑链](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：合格基线0a95(q=.076/K24N260，闭Gram5.77354e−7/弦.0404042)，512/768位已证残非算术。6fe4f308/48482833905/art16372367481真K48+6径控线残.33456，三内部步返394f3bab、闭Gram1.09005e−6失败；471b13e4/48489532594/art16376470615从394收四真步返7dc603，闭Gram1.86444e−7过、独PDE2.10772e−5转mode16、连接9.85477e−5未闭；新64ef8c78只接7dc603，三喷分解完整矩阵，48498824445核复步续12步；旧0a95保留，更大幅未跑。
 
-[物理链](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：2e7旧基线独谱.326119/焦.980873；23步207焦1.011895、6步eaa3d60b独焦1.016645；14c07cb2/48491184885/art16381295027逐候选双完整格六新步返51d4a966，工作/第三格留27552/27713足，焦.984181802、P.010628743、D2.842896784，变均值独谱.291748689。非全域管。36021578仅接51d4及两库，恒等材图重建12能导，对f349真固定g₀做1180物/364材联合校正；不借2e7三图。
+[物理链](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：2e7旧基线独谱.326119/焦.980873；23步207焦1.011895、6步eaa3d60b独焦1.016645；14c07cb2/48491184885/art16381295027逐候选双完整格六新步返51d4a966，工作/第三格留27552/27713足，焦.984181802、P.010628743、D2.842896784，变均值独谱.291748689。非全域管。36021578/48504706316接51d4及两库，恒等材图重建12能导，对f349真固定g₀做1180物/364材联合校正；不借2e7三图。
 
 [完整材图/能链](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：82e97三正图同2e7像，密独谱.209640924；1180实际形导FD6.4e−10。39149a16/48475047335/art16371010943八新物步返defda36f，独谱.20680110、能[.96094815,1.04077128]、焦.99494832、D2.85629025；eb9ebecc/48483485279从defda及6952/127足先修焦再6步，终物D限3.05、初D0≤2.86另付。新初球已严证，待实际joint回件后接 **5985b3bd** 的固定g₀物/正材图联合（完整δg₀=0、每步双物理格），不重八步。
 
