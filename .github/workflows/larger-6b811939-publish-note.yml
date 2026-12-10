@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: b5b9e1b17a73538fb02a85e1f1f5722b1e2b9d49
+      LARGER_EDIT_BLOB: bda9271281a9320b29c07f17579bd924e411ff25
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -96,6 +96,7 @@ jobs:
           if original_artifacts:
               pathlib.Path(os.environ["LARGER_WORK"],"original-output-artifacts","manifest.json").write_text(json.dumps(original_artifacts,indent=2)+"\n")
           paths=[e["path"] for e in obj["files"]]+[e["path"] for e in obj.get("delete_files",[])]+[e["path"] for e in obj.get("derived_deletions",[])]+[e["path"] for e in obj.get("retained_sources",[])]+[obj["append"]["path"]]
+          if obj["append"].get("archive"):paths.append(obj["append"]["archive"]["path"])
           assert len(paths)==len(set(paths))
           subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
           changes=[]
@@ -157,7 +158,17 @@ jobs:
           old=git("show","origin/main:"+a["path"])
           addition=expand(a["content"])
           assert len([x for x in addition.splitlines() if x])<=5
-          new=old+addition.encode()
+          base=old
+          if a.get("archive"):
+              ar=a["archive"];ap=ar["path"]
+              assert a["path"]=="topics/visible-flex-larger-amplitude/log.md"
+              assert ap.startswith("topics/visible-flex-larger-amplitude/log/") and ".." not in ap.split("/")
+              assert len(old)==ar["bytes"] and hashlib.sha1(b"blob "+str(len(old)).encode()+b"\0"+old).hexdigest()==ar["sha"]
+              assert subprocess.run(["git","cat-file","-e","origin/main:"+ap],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode!=0
+              changes.append((ap,b"",old))
+              base=expand(ar["header"]).encode()
+              print("VERBATIM_LOG_ARCHIVE",ap,len(old),ar["sha"])
+          new=base+addition.encode()
           assert len(old)<100000 and len(new)<100000
           changes.append((a["path"],old,new))
           after=before+sum(len(n)-len(o) for p,o,n in changes)
