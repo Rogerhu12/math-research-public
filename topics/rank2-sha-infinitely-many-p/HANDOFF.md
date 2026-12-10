@@ -33,3 +33,9 @@
 去掉除数条件：所有充分大p≡−1 mod360都适用。普通p≡1在非反常条件下伴随恰秩一，换自灭线使原Sha[p]的维数等于伴随有限商p挠维数或少二；参考的有限商为零。[完整证明](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md)。
 
 实际同步：2026-12-10 12:01:01 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **81f4f91a8e6bd5f01b9070cd9cd808b069e9e314**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1593补证：An unweighted trace on just the opposite p-isogeny
+
+首阶真实对数位化为单独反向p同源非零核上的无权迹，不用二层点，且同一相对变换给全部0至p−1次矩。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
+
+实际同步：2026-12-10 12:01:04 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **743fcee2d13e3453f0f306fc003e2af60a4f3f94**；相对前次已读提交，根 README 与本课题 README diff 均为空。
