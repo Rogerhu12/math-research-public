@@ -8,33 +8,9 @@
 
 ## A root：整肩与真帽
 
+[早先实物及证明](https://github.com/Rogerhu12/math-research-public/blob/14a9b292f827925d0eaf639a13d3cea529559e6e/topics/visible-flex-new-mechanism/HANDOFF.md)：原六标任拓扑、4.24正径帽已排，紧凑帽实修仍短幅。变号腰[折点外行](results/R940-the-opposite-characteristic-turns-away-from-each-new-simple-fold-and-forces-a-signed-growth-budget-on-the-whole-moving-lobe.md)与[初段深度](results/R940-the-protected-weak-negative-arc-on-the-actual-eight-mark-waist-requires-a-first-saddle-longer-than-point-136.md)。
 
-
-原六标任拓扑、原.8845口径正帽已退。[早先构造、证明及保留物](https://github.com/Rogerhu12/math-research-public/blob/6e7f3ef9c813df688769a963297b2de7f5286e53/topics/visible-flex-new-mechanism/HANDOFF.md)。四层紧凑静帽同一g独网3.01e−8，仍短幅。
-
-[4.24新闭扫座球](results/R940-the-new-424-noncircular-shoulder-closes-to-a-thick-moving-sphere-with-equal-mirror-lengths-by-weighted-flow.md)：真口全滚心均严曝光，收紧原余6692对；两镜长差>.68060与<−.09917，得严格等长的C²正帽。D₀<2.9361，全时reach≥.294，同一末相两号≥.8845、像变；全正盘同g仍欠。
-
-[角旋转场](results/R940-the-angular-rotation-field-on-a-positive-disk-obeys-a-component-hull-test-and-orders-the-two-mirror-crossings.md)与[法向带面积界](results/R940-a-spherical-strip-contact-estimate-forces-a-strictly-negative-horizontal-rotation-of-quantified-size-on-a-positive-radial-mouth.md)。[4.24真口严格排除](results/R940-the-horizontal-rotation-over-the-entire-424-parabolic-rim-by-a-local-pair-of-weighted-characteristic-derivatives.md)：全半口ω_y>−.000760，与正径帽必需<−.0025矛盾；只排原镜映精确窗。
-
-[八镜轨精确三维位移](results/R940-one-octant-orbit-certifies-the-entire-three-coordinate-quarter-displacement-for-both-rigid-components.md)：同号标组三坐标合价，两个刚体分支都有下界，支持释放固定轴差。
-
-[整肩第二漏焦](notes/2026-12-10-smooth-two-sided-penalties-on-the-complete-long-shoulder-improve-the-area-but-miss-a-second-waist-focus.md)：真步30+40，独谱.080601、半径1.46393、焦工作.98212而独立1.02425。
-
-[有拐点整肩逆转角方程](results/R940-a-folded-turning-coordinate-carries-both-signs-of-the-actual-radial-Codazzi-system-with-one-integrated-null-product.md)：全径Codazzi化为两定速加同一积分漂移；折点沿特征线走，异号导数积可积，变号腰不能直接释放二喷。
-
-[修径后真实八镜](notes/2026-12-10-the-physical-radial-mean-recovers-at-the-increased-chord-but-larger-orbits-cost-curvature.md)：同弦径比.999999至1.000063、独谱5.566e−7。增至八镜.12430时谱3.15e−4、焦曲率9.598。
-
-[折点强制外行](results/R940-the-opposite-characteristic-turns-away-from-each-new-simple-fold-and-forces-a-signed-growth-budget-on-the-whole-moving-lobe.md)：反向特征的双迹比较固定两端符号。负转角质量至少为初值加2∫d减ΛW(J−1)，支端碰合及转正须付此价。
-
-[两端三次项](results/R940-the-signed-waist-forces-vanishing-smooth-radial-jets-and-the-actual-long-shoulder-has-incompatible-cubic-terms-at-both-ends.md)：原整肩两端为−89.60872、−.731995；与变号腰及极喷不合。光滑变号腰还强制径K全喷零。
-
-[内八镜释放轴端](notes/2026-12-10-the-released-intercepts-support-an-interior-eight-point-orbit-with-sampled-focal-room-but-fail-the-cubic-tests.md)：61步后内标.885188、腰.916481，独焦.981821、半径1.46445、谱.075501，仍欠两端三次项和全域共同g。
-
-[负转角的强制深度](results/R940-the-protected-weak-negative-arc-on-the-actual-eight-mark-waist-requires-a-first-saddle-longer-than-point-136.md)：实际内标弱圆弧在.295法管和双折点假设下，首负带深.13629内仍剩转角>.0073，不能直接转正。
-
-[正腰双端与实Gauss](notes/2026-12-10-the-physical-positive-waist-with-two-cubic-ends-improves-the-entire-shoulder-but-the-actual-gauss-map-still-misses.md)：实步27+40，独谱.055043、焦.975135、半径1.462019、腰.884998，.295²高斯差仍.599833。
-
-[正腰第一胞严格排除](results/R940-the-actual-tied-positive-waist-forces-a-focal-failure-inside-its-first-spline-cell-before-either-end-wave-arrives.md)：67步正靶在深.12处必有主曲率>3.97，焦半径<.252；改径规须同时付弱圆弧强制焦。
+[正腰双端与实Gauss](notes/2026-12-10-the-physical-positive-waist-with-two-cubic-ends-improves-the-entire-shoulder-but-the-actual-gauss-map-still-misses.md)独谱.055043、焦.975135、腰.884998，但[深.12严格强制焦违例](results/R940-the-actual-tied-positive-waist-forces-a-focal-failure-inside-its-first-spline-cell-before-either-end-wave-arrives.md)。[变号另一实物](notes/2026-12-10-the-signed-shoulder-escapes-the-tiny-saddle-but-its-actual-center-also-forces-focal-failure.md)：独谱.051112、首肩.46283；深.12强制曲率>3.85。 改同一实物的目标径规及圆弧，联动特征传播、焦与全域度量。
 
 ## B global：保留一段真扫圆弧，改变整帽
 

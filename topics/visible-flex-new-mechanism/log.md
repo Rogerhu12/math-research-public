@@ -462,3 +462,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[正腰双端与实Gauss](notes/2026-12-10-the-physical-positive-waist-with-two-cubic-ends-improves-the-entire-shoulder-but-the-actual-gauss-map-still-misses.md)：实步27+40，独谱.055043、焦.975135、半径1.462019、腰.884998，.295²高斯差仍.599833。
 
 - A：[正腰第一胞严格排除](results/R940-the-actual-tied-positive-waist-forces-a-focal-failure-inside-its-first-spline-cell-before-either-end-wave-arrives.md)：67步正靶在深.12处必有主曲率>3.97，焦半径<.252；改径规须同时付弱圆弧强制焦。
+
+- A：[变号另一实物](notes/2026-12-10-the-signed-shoulder-escapes-the-tiny-saddle-but-its-actual-center-also-forces-focal-failure.md)：独谱.051112、首肩.46283；深.12强制曲率>3.85。
