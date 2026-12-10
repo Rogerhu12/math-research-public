@@ -316,3 +316,7 @@ B: Enclose the true swept constant-negative collar, its transverse parabolic exi
 投影材路脚本a143eb02直接JS整数全盒，D比.598962，长7.689774、前缀2.295304、高4.467269，终需>7.81。转改实体运动。
 
 48526952852/J149084090026 严付新Beta整负带到横截K=0末圈的C⁴位置、双焦<.957895、正流>.0379391、D<2.888022及真正quarter扫座。两个正帽共同g和全闭管仍欠。[证明与真实末圈](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)。
+
+### 2026-12-10 10:39 UTC D cap　真实两峰与B11独立线搜索
+
+[两时段实修](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。48521954754在140满步、328取1/8，同物有向比分别降至<1.10971458/1.11447195；变段固定靶峰.33329819、几何.99765885，首末不变。B11的48509993186满/半虽降完整g上峰至.83174/.87013，真焦>1，三档小步另补。

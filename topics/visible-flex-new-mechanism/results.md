@@ -150,3 +150,5 @@
 - [原两盘固定放置任意拓扑不可能](results/R940-no-closed-complement-of-any-topology-can-retain-the-four-unfolding-tips-and-two-middle-marks-at-one-ppm.md)：四初梢两中标迫一条材路1ppm后同时<7.691和>7.81；含原U、短鼻及窄环面。只换补域不够。
 
 - [Full genuine swept negative belt through its transverse parabolic rim](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md).
+
+- [两时段实修](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。140/328两处同一物有向比均严降；另记B11满与半步真实焦超限及余三档。
