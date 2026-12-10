@@ -33,7 +33,7 @@ jobs:
           sys.path.insert(0,str(Path('topics/visible-flex-new-mechanism/scripts').resolve()))
           import r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace as p
           p.OUT=Path('native-exact-topic-size');p.OUT.mkdir()
-          cfg={"root_readme_blob":"b9484a599d60e395cafa7258690df32bca330fc2","topic_readme_blob":"54ea7190110fd3437ef032ea4d51363d401ac264","exact_size_baseline_commit":"19557100e6ce1282944220d89fc2eee26c3827b1","exact_size_baseline_bytes":199858090}
+          cfg={"root_readme_blob":"b9484a599d60e395cafa7258690df32bca330fc2","topic_readme_blob":"54ea7190110fd3437ef032ea4d51363d401ac264","exact_size_baseline_commit":"ee80d7269252fc20342962c333c984eab6a90bce","exact_size_baseline_bytes":199813572}
           assert p.byte_hash(Path(p.__file__).read_bytes())=="dea75fa0c46cd08665850a80f30c7bdd7f6fa908"
           p.git(["fetch","--filter=blob:none","origin","main"])
           p.git(["checkout","-B","main","FETCH_HEAD"])
