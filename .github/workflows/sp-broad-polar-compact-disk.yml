@@ -1,4 +1,4 @@
-name: Couple the normals of both physical hemispheres at the true waist
+name: Combine a common entrance ruling measure with the true waist normal
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -49,15 +49,15 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_cartesian_polar_disk.py" > free_cartesian_polar_disk.py
           test "$(git hash-object free_cartesian_polar_disk.py)" = ab5c98f59dc23bca85f9133432d121ef6867a9f2
           test "$(wc -c < free_cartesian_polar_disk.py)" -eq 11913
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/paired_hemisphere_shape_projection.py" > paired_hemisphere_shape_projection.py
-          test "$(git hash-object paired_hemisphere_shape_projection.py)" = 7604b65716bbb2cc1902ec79fd5c34dd6845c309
-          test "$(wc -c < paired_hemisphere_shape_projection.py)" -eq 5836
-          python -m py_compile free_cartesian_polar_disk.py paired_hemisphere_shape_projection.py
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/common_entrance_measure_and_waist.py" > common_entrance_measure_and_waist.py
+          test "$(git hash-object common_entrance_measure_and_waist.py)" = fc12ceda4fcc8c1a5fa28c3edc5d2e2079fe99ea
+          test "$(wc -c < common_entrance_measure_and_waist.py)" -eq 7964
+          python -m py_compile free_cartesian_polar_disk.py common_entrance_measure_and_waist.py
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python paired_hemisphere_shape_projection.py
+          python common_entrance_measure_and_waist.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-paired-hemisphere-frame-projection
-          path: ${{ runner.temp }}/paired_frame_native
+          name: sp-joined-cone-and-waist-measure
+          path: ${{ runner.temp }}/ruling_shape_native
           if-no-files-found: error
