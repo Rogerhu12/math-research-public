@@ -517,3 +517,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[内切球高度账](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)：已证须扣水平矩和/L，新实口有限值至少.36775，余仅.06886，继续改输入。
 
 - A：[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
+
+- A：[非零竖移层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)：每层有五个同步有向交点和，需同时负担两截距与轴高，排除跨层抵消。
