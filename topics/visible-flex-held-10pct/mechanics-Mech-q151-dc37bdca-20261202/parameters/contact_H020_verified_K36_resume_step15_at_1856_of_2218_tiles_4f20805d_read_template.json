@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_joint_trial_work_with_the_recovered_original_K36_reference_4f20805d.py",
+    "f0f52fb9d20d4f94dc2ae982cb7a80085f20e951078ae5860a4583a3800e3200"
+  ],
+  "execution_wrapper": [
+    "scripts/contact_H020_continue_both_physical_trials_with_the_recovered_original_K36_reference_4f20805d.py",
+    "ab1f5eb8df12d704c926e33ea969343e7ca5fef0216546878b6c27dc07ab52bb"
+  ],
+  "execution_plan": [
+    "parameters/contact_H020_verified_K36_resume_step15_at_1856_of_2218_tiles_4f20805d.json",
+    "24131b08c2f44ec600f8377928debed3107e1dab15fbe923700beb58a20db38a"
+  ],
+  "delegate_reader": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "numerical_producer_role": "The original 0aed numeric entry owns the model, candidates and source audits; the execution wrapper is registered separately.",
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_total_secants_at_step15_after_1856_paired_tiles_4f20805d.json",
+    "aa669ad29e6e9e87b52213cb6a301cd024476272d33f42a31a8fc384b77e5334"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_verified_K36_resume_step15_at_1856_of_2218_tiles_4f20805d_job.json",
+    "effb86c64505d0e9b50b2ae36e865e3c14f5f2e456db13bab71bb35d29288cac"
+  ],
+  "expected_execution": [
+    null,
+    null,
+    null
+  ],
+  "archive": null,
+  "original_manifest": null,
+  "solver_step": null
+}
