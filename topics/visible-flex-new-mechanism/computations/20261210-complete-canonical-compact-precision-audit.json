@@ -1,0 +1,32 @@
+{
+  "accepted_local_state": "restored-actual-local/actual-final-nested-local.npz",
+  "accepted_local_sha256": "0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d",
+  "precision_bits": [
+    224,
+    384
+  ],
+  "diagnostic_y_decimal": [
+    "0.0000007",
+    "0.000013",
+    "0.000271",
+    "0.0037",
+    "0.0191",
+    "0.0731",
+    "0.191",
+    "0.417",
+    "0.617",
+    "0.773",
+    "0.861",
+    "0.927",
+    "0.967",
+    "0.991",
+    "0.997",
+    "0.999",
+    "0.9999",
+    "0.9999908559174892",
+    "0.9999920564332517",
+    "0.9999947721066595",
+    "0.9999991"
+  ],
+  "scope": "New exact-canonical coefficient and complete-product arithmetic comparison. Do not rerun a QR or nonlinear step. Frozen profile point values are explicitly distinguished from an exact continuous profile certificate."
+}
