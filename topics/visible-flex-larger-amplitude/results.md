@@ -97,3 +97,7 @@
 [Two possible finite boundary jets on the clamped quadratic-onset disk](results/R1560-the-clamped-polar-disk-has-only-two-finite-boundary-jet-branches.md). One-sided smooth solutions agree at the rim to every order with one of two embeddings. The different infinitely flat disk admits both endpoint germs and has a macroscopic pole-curvature obstruction.
 
 - [R1561](results/R1561-twelve-material-sheets-obstruct-a-single-target-sphere-lift.md). Four physical receiver-normal fibers contain twelve regular material points and three independent shape forms. Each obstructs a single rotation field depending only on the initial normal at any nontrivial R1548 receiver clock. [Original runs and contact checks](notes/2026-12-10-r1561-normal-sheets-and-finite-midpoint-budgets.md).
+
+## R1562
+
+[Equal total mean curvature on two signed active annuli](results/R1562-balanced-mean-curvature-on-a-signed-two-annulus-disk.md). Two genuinely isometric closed endpoints have compatible definite signs, small positive material displacement and different volumes. The same proof gives a cubic integral estimate. [Original six pole screens](notes/2026-12-10-flat-polar-component-budgets.md) and [three displaced-disk linear-strain budgets](notes/2026-12-10-balanced-displaced-disk-linear-strain.md) retain all original sources and readouts.
