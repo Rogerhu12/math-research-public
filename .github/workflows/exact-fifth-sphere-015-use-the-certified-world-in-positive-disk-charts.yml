@@ -378,7 +378,7 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16421327675/zip" > attained-eight-signed-initial-metric-world-steps.zip
           echo "5f5d4097a2c93f92f246291ee3f0133abc4dd94588475ada2779c31834b88e3f  attained-eight-signed-initial-metric-world-steps.zip" | sha256sum --check
           python -m zipfile -e attained-eight-signed-initial-metric-world-steps.zip auxiliary
-      - name: Use the same material registration throughout the graph, disk-energy matrices and finite physical updating cones
+      - name: Check the complete finite cones on the same material registration throughout the graph, disk-energy matrices and finite physical updating cones
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts

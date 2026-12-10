@@ -224,7 +224,7 @@ def conic(t,c,views,P,trust,energy):
     A=[];b=[]
     for v,current,w in views:
         aa,bb=v.linear(current)
-        if w!=1.:aa=sparse.hstack((w*aa[:,:3*M],aa[:,3*M:]),format=\x27csr\x27)
+        if w!=1.:aa=sparse.hstack((w*aa[:,:3*M],aa[:,3*M:]),format='csr')
         A.append(aa);b.append(bb)
     row=lambda s:sparse.hstack((s,sparse.csr_matrix((s.shape[0],3))),format='csr')
     pc=DD@c.ravel();A.extend([row(DD),row(-DD)]);b.extend([DB-pc,DB+pc])
@@ -233,7 +233,7 @@ def conic(t,c,views,P,trust,energy):
     A.append(spx);b.append(np.array([0.,-.993,0.]));base=sparse.vstack(A,format='csr');rb=np.concatenate(b)
     vec,d,B=P.table(t,c);uu=d/P.L;lo=d/P.lower
     active=set(np.argsort(uu)[-65:])|set(np.argsort(lo)[:65]);best=None
-    residual,J=energy.at(t,c,True);lim=mag(residual);Dq=sparse.vstack((sparse.csr_matrix((1,n)),row(-sparse.csr_matrix(J))),format=\x27csr\x27)
+    residual,J=energy.at(t,c,True);lim=mag(residual);Dq=sparse.vstack((sparse.csr_matrix((1,n)),row(-sparse.csr_matrix(J))),format='csr')
     grad=.65*(residual@J)/max(lim,.01)
     focal=[Focal(v,cur) for v,cur,w in views];ft,fb=feet_cones(views[0][0],views[0][1]);ft=row(ft)
     for cut in range(6):
