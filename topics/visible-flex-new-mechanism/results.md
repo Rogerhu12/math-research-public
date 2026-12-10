@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [圆帽真边形导与分离两弧控制](results/R940-exterior-metric-controls-prescribe-the-full-linear-Hopf-trace-on-a-round-cap-and-separated-characteristics-admit-a-two-arc-right-inverse.md)。外部正曲率度量改动使保留盘固定，任解析二次边差有全纯三次原函数；此处另给分离入射弧的严格右逆和实际混合肩待验条件。
+
 **课题进行中，未完成。** 验收见[README](README.md)，剩余条件见[GAPS](GAPS.md)和[HANDOFF](HANDOFF.md)。所有结论保持原物、原度量与其证明范围。
 
 本次以前的完整主索引已[逐字保存，仅调整相对链接](notes/2026-12-10-results-index-through-the-new-1180-field-and-zero-period-ridge.md)，其中继续保留12-09、12-08及更早全部分卷链。旧结果没有删除或重新计算。后续新结论继续登记在本文件。
