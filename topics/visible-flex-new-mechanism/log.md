@@ -515,3 +515,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 
 - A：[截差.885的真肩越过首门：4096两段焦.962594/.958266，极高面积余+.04782484，两镜长账正；竖四分口残负点距1.45e−8。须将厚度写入高度账](notes/2026-12-10-the-actual-waist-with-the-prescribed-intercept-difference-crosses-the-first-polar-area-test.md)。
 - A：[内切球高度账](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)：已证须扣水平矩和/L，新实口有限值至少.36775，余仅.06886，继续改输入。
+
+- A：[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
