@@ -1,0 +1,8 @@
+{
+  "source_commit": "b54ef41b6ec5cd22dfe84928c5035aa2ee29c653",
+  "retained_current_manifest": "results/runs/48433006823/extension-1-read-H080-free50-after-581-saved-radius-and-measured-K32/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1981,
+  "tracked_directory_before_bytes": 199769637,
+  "registry_sha256": "c0f4cd28d8d94183d1d85410c219ac1d51a313546b0514b9dd339efa046af308"
+}
