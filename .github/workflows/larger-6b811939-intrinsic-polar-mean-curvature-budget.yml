@@ -17,7 +17,7 @@ jobs:
         input: ["physical-point-enclosures"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: 80fbfcc3c03006e8197640564a573bef0e11dbff
+      ORIGINAL_BUNDLE: ae510bc618e9ac1774224d735413f30957438e06
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -59,7 +59,7 @@ jobs:
           from pathlib import Path
           from flint import arb,ctx
           
-          ctx.prec=128
+          ctx.prec=256
           A=arb
           def ar(x):
               x=F(x);return A(x.numerator)/x.denominator
@@ -229,7 +229,10 @@ jobs:
                   p0=dot(derivs,U).v;p1=dot(derivs,V).v
                   h2[i]-=((cc.v*p0-bb.v*p1)*hv[0]+(aa.v*p1-bb.v*p0)*hv[1])/det.v
               lap=(cc.v*h2[0]-2*bb.v*h2[1]+aa.v*h2[2])/det.v
-              return K.v,4*K.v-lap
+              bar=4*K.v-lap
+              if not bar.is_finite():
+                  raise ValueError(("intrinsic jet arithmetic",str(q),str(det.v),str(K.v),list(map(str,K.d)),list(map(str,hv)),list(map(str,h2))))
+              return K.v,bar
           
           
           def main():
@@ -240,10 +243,21 @@ jobs:
                   x=i*h
                   if F(i,1024) in cuts:
                       j=variation(g,d,I,x)
-                      vals=[curv(j,A.pi()*k/64) for k in range(17)]
+                      vals=[];uncovered=[]
+                      for k in range(17):
+                          try:vals.append((k,curv(j,A.pi()*k/64)))
+                          except (ValueError,ZeroDivisionError) as exc:uncovered.append([k,str(exc)])
+                      if uncovered:print("ACTUAL_UNRESOLVED_JET",str(F(i,1024)),len(uncovered),uncovered[0],flush=True)
+                      if not vals:
+                          out.append(dict(x=str(F(i,1024)),unresolved=uncovered));continue_flag=True
+                      else:continue_flag=False
+                      names=[z[0] for z in vals];vals=[z[1] for z in vals]
+                      if continue_flag:
+                          if i<12*1024:(g,d,I),_=march(g,d,I,x,h)
+                          continue
                       rg=hull(min(lo(w[1]) for w in vals),max(hi(w[1]) for w in vals))
                       high=max(range(len(vals)),key=lambda ii:float(hi(vals[ii][1])))
-                      row=dict(x=str(F(i,1024)),kmax=high,curv=str(vals[high][0]),quantity=str(vals[high][1]),
+                      row=dict(x=str(F(i,1024)),kmax=names[high],unresolved=uncovered,curv=str(vals[high][0]),quantity=str(vals[high][1]),
                                bounds=str(rg),signed_exceeds=bool(vals[high][1]>ar("3.025")**2))
                       out.append(row);print("INTRINSIC_CONVEX_CAP_CURVATURE_BARRIER",json.dumps(row),flush=True)
                   if i<12*1024:(g,d,I),_=march(g,d,I,x,h)
