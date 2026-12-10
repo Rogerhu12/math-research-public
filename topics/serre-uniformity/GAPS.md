@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-weight-one-toric-zero-count-at-the-exceptional-twelfth-order**（已证明）：[完整证明](results/R2119-a-weight-one-toric-zero-count-at-the-exceptional-twelfth-order.md)。p≡3 mod 4 且原 p 惯性在旋转群中指数三时，十二阶以 D₈ 降为权一扭的类群族，p 处均未歧。以全部 CM 标记的零点数强制 |D_K|U₀V_C^{[p≡3 mod 8]}≫p^{1/4−ε}。不限制任何极点。另给带二标的互补范围。
+
+这覆盖 p 位确有降导子的整个分支，尚须越过外导子与惯性满射的障碍。
+
 **R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level**（已证明）：[完整证明](results/R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level.md)。任意类数、K 非 Eisenstein 且 J 非有理立方，同域全层积 P 必有 |D_K|∏_{q≥5,3∤v_qJ}q≫P^{4−ε}。删尽所选系数素后的正接触与分母总根积 ≫P^{3−ε}。不限制极点数或判别式。
 
 尚无一般的外支撑上界，Eisenstein 域和有理立方仍需不同的输入。
