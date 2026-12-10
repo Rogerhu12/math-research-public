@@ -6,21 +6,11 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：全周真推进与同一闭盘
+## A root：真推进和整盘共度量
 
-[原证明、实物及连续输入](https://github.com/Rogerhu12/math-research-public/blob/1a78665d57c9f2768badea875b538b865660cb96/topics/visible-flex-new-mechanism/HANDOFF.md)。[实物闭族](results/R940-the-new-424-noncircular-shoulder-closes-to-a-thick-moving-sphere-with-equal-mirror-lengths-by-weighted-flow.md)几何尚可但共同g未齐；[实口六场面积](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)、[腰到出口账](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)。三层真闭盘重接新腰。
+[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/ebc3a7f1466d3b9f07b48f3f1b76e5b1c8bce533/topics/visible-flex-new-mechanism/HANDOFF.md)。[球心支撑高度](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)、[逐竖移层检验](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)。[真腰改两负段](notes/2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md)保截差.885，4096焦.96305/.95604，扣本口水平系数.275648仍差.044862；已独立释放前段14径控及10个新腰结。
 
-[截差.885的真肩越过首门：4096两段焦.962594/.958266，极高面积余+.04782484，两镜长账正；竖四分口残负点距1.45e−8。须将厚度写入高度账](notes/2026-12-10-the-actual-waist-with-the-prescribed-intercept-difference-crosses-the-first-polar-area-test.md)。
-
-[内切球高度账](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)：已证须扣水平矩和/L，新实口有限值至少.36775，余仅.06886，继续改输入。
-
-[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
-
-[非零竖移层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)：每层有五个同步有向交点和，需同时负担两截距与轴高，排除跨层抵消。
-
-[实改厚度口](notes/2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md)：4096两段焦.96305/.95604，固定.251余+.04339，实取.27565仍亏.04486；已释放前三段。
-
-[两组逐层检验](notes/2026-12-10-the-first-two-changing-physical-mouths-pass-the-affine-crossing-scan-but-not-the-ball-center-charge.md)：两组4096点均无六项负价，但各自球心余−1.15462/−.94796。
+[第一版改腰整盘两矩与极律解析消元，独谱.123619，训焦1.01374独焦1.28874，换自适应单层](notes/2026-12-10-an-exact-pole-and-two-moments-still-leave-large-independent-jets-on-the-previously-controlled-mouth.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
