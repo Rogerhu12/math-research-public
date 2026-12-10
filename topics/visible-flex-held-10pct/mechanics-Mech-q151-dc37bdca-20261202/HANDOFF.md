@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。643已主线 `1a10faa103ca931a720977881e7311c1bbefa75b`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。644已主线 `a9b223990a09a5c8e37c3071f3c5317b6f24db10`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -32,7 +32,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 续算边界
 
-**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，读回后只接原14步、1540块。640/641保全1931输入；642仅重构自然态原输入，待实核。644接续源码未绑。[原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
+**H2。** 631实核607 run48473397361/job148903013558，原13步同。i13选择功更低的短点，i14两大点拒。636 run48520667084 在取原参考15927187326处停止，639读回未过，只接631原14步、1540块。640/641保全实核六档[原始数值和来源](notes/batch645_H020_six_original_archives_and_failed_restore_read_4f20805d.json)；642仅重构自然态原输入，待实核。644接续源码未绑。[原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)[原始数值和来源](notes/batch641_H020_saved_1931_control_chain_4f20805d.json)[原始数值和来源](notes/batch640_H020_K36_source_archive_recovery_4f20805d.json)[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)
 
 **H6。** 613见[实场接续](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 615 run48492795085/job148967635380阶段成功，原23→151块，0新接受，ZIP16382495691/465279189 B/5ed53b45…，整档由624核。实际配对1827.11s，准备1329.51s。[原签](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
@@ -55,7 +55,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 下一步
 
-1. 633核628实档，638及643合请H6 [159,4436)六段，逐档待核[原始数值和来源](notes/batch643_H060_lanes_and_H020_paired_work_4f20805d.json)，624续返310。625从622实档续657。636 run48520667084/job149062312146 H2、619两H4、618自由50°正式归档后按原reader逐件核实际步数/余力/游标。
+1. 633核628实档，638及643合请H6 [159,4436)六段，逐档待核[原始数值和来源](notes/batch643_H060_lanes_and_H020_paired_work_4f20805d.json)，624续返310。625从622实档续657。619两H4、618自由50°正式归档后按原reader逐件核实际步数/余力/游标。
 2. 返310待实测，不重算M24。H6旧尺度继续以实证为限，不用哈希不等断言物理不一致，也不以同配方推定一致。
 3. 428负责H4/H6，447负责free50/657，root负责绑定、邻点和主线，cloud_recovery负责每小时两仓真pull与规则。未绑源码不是运行。
 

@@ -413,3 +413,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 644 — H020原材料坐标与保全档读取；历史发布回执
 
 [原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)。H2的原始归档逐项核官方ZIP、NPZ、payload及全长原签，回填五个原路径；2048仅核档。绑定须等640/641、642真输出。沿0aed同一数值申请及原组功。历史行政记录按[索引](notes/historical_publication_capacity_6da6aa19_4f20805d.json)执行--check，普通入口先还原后全核，原13个独立任务名单同。
+
+## Batch 645 — H020六个原档实核；636整档读回未过
+
+[原始数值和来源](notes/batch645_H020_six_original_archives_and_failed_restore_read_4f20805d.json)。按640、641的原计划与保全回执逐项对原ZIP的大小、SHA、uint8形状、偏移和重构结果；644实际安装另核官方容器和每个NPZ。以639实际报错为准，保留原拒绝；两处历史读不等于物理入口。
