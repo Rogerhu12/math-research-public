@@ -41,3 +41,9 @@
 03:39–03:42 UTC，根接管上述 marked 工作树逐条推送已完成源，遇非快进立即 pull --rebase；各次已读 origin/main 依序为 **c8a97ce9ab7e258786171ccb38e4897bf42abcb1**、**26bc25ed1e816d068fdd9222289a4c8f9b8a2589**、**bffd3b7d8b7b594683e4dc0332692f4935e9a41f**、**ca02f28217ac0d418a0fba97e7c6f5e1a05005ef**。每次立即检查根和课题 README diff，全部为空；两完整源最终分别正常推 **9f0444dc97499e9935343869a5a2a557251616d9**、**5eb3db47bf4b90c5805c519956140a4e3237f848**。随后从 audit bare fetch 被 Killed，未拣选其两个提交；终端再次离线后由保留正文经 App 分别发布 **67e5ca2f19c387c9c8caf044efaed06a328c39f7**、**0ecf28d38b9d2d46a32a39180e884d6f15f8648e**，不得重复拣选。
 
 完整谱校正已直接写回原源 **ed86dba27251763979a811108255c084dd80a444** 和正式 R1568 **a64711452c2fb843aaf6f9e61ae67454c028c281**；单独校正说明 **8233a36101e608463c3d629927f3039bde29b4a0**。必须区别单位frame B 与真实算术参考 R0：F=U F0、U(0)=1；完整卷积保留 U U^iota，原 F′、通常主部阶判据及17/29/41结果不变。后续正式登记将保留此校正及新完整证明。目标依旧未完成，三研究分工继续运行。
+
+### R1568补证：The arithmetic reference and the unit frame in the complete convolution
+
+纠正全谱的B/R0混同：F=UF0且U(0)=1，算术卷积须用R0或保UU^iota。原源及R1568全文已经回写；一导、通常主部阶、17/29/41完整球验证均保留。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
+实际同步：2026-12-10 03:47:57 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5e7f006f5f1e797a1a4b5645ee28454810f2ed1a**；相对前次已读提交，根 README 与本课题 README diff 均为空。

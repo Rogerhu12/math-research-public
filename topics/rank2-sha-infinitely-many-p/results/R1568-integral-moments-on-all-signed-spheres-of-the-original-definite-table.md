@@ -519,3 +519,67 @@ $
 Indeed $F_0(Y)F_0(\iota Y)=-F_0'(0)^2S+O(S^2)$ and $F_0'(0)=F'(0)$. Thus the $B_{p,h}$ in (5) still uses the original $b_h^{C,B}$, at every depth and the stated precision. No identification of the two full reference spectra is needed at first order. Exclude the finitely many prime divisors of the fixed rational constants when reading square classes. For $p\equiv5\bmod12$ the sign of $\kappa_p$ is itself a square modulo $p$, while $\delta^2=-3$ is a nonsquare. Thus all nonzero first moments $A_{p,1}\bmod p$ are in the quadratic coset determined by the one fixed rational number $-3\kappa f_R(1)/6$. Formula (5) allows either side to vanish. It does not imply that a nonzero first moment occurs for infinitely many study primes.
 
 **Correction to the original version.** The original full-spectrum comparison used the frame $B$ in the arithmetic-reference slot in (1), (3) and (4). The primitive Yang period in that slot uses $R_0$. Equations (1), (1a), (3) and (4) above give the two full-spectrum identities with their actual references. The identity $U(0)=1$ supplies the original first-moment consequence (5).
+
+
+## 补证：The arithmetic reference and the unit frame in the complete convolution
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-keeping-the-arithmetic-reference-separate-from-the-unit-theta-frame.md)。以下保留全部证明正文。
+
+# Keep the arithmetic toric reference separate from the unit theta frame
+
+This corrects the full-spectrum assertion in the first version of [the rational-scalar convolution](../notes/2026-12-10-a-fixed-rational-scalar-in-the-complete-convolution-of-the-original-quaternionic-and-theta-rows.md). The original first-moment conclusions are unchanged.
+
+On the common degree-$90$ line let $C$ be the fixed original target section and let
+$$
+ B=(x\sigma^2)^{45},\qquad
+ R_0=a_{5625}/a_{5625}(0).
+$$
+Both references have value one at the origin. They have different divisors and must not be identified as toric test vectors. The primitive Yang ratio for the arithmetic reference curve uses $R_0$.
+
+Write $D_A$ for the coordinate of the tame sum of a section $A$ in one common invariant frame and $r=p+1$. Since $D_B(0)=D_{R_0}(0)=r$ is a unit, the two original quotients and their change of reference satisfy
+$$
+ F=D_C/D_B,\qquad F_0=D_C/D_{R_0},\qquad
+ U=D_{R_0}/D_B\in\Lambda^\times,\qquad
+ U(0)=1,\quad F=UF_0.
+$$
+In particular $F(0)=F_0(0)=0$ and $F'(0)=F_0'(0)$, although the two full power series need not agree.
+
+For the complete graph pairings, evaluation on each permitted character, the inverse character, and the augmentation gives
+$$
+ b_h^{C,C}=F_0F_0^\iota b_h^{R_0,R_0}
+          =FF^\iota b_h^{B,B},\qquad
+ b_h^{R_0,R_0}=UU^\iota b_h^{B,B}.
+$$
+These are identities in the actual finite group rings; the absent characters vanish on every side. The complex period comparison with the arithmetic reference gives
+$$
+ \Theta_T=\kappa_p\Theta_R F_0F_0^\iota
+         =\kappa_p\Theta_R\frac{FF^\iota}{UU^\iota}.
+$$
+The corrected full comparison proves that $\kappa_p$ belongs to a fixed pair of nonzero rational numbers $\{\kappa,-\kappa\}$, using the rational descent of the normalized arithmetic reference. Thus the two correct full convolution identities are
+$$
+ P_{T,h}*b_h^{R_0,R_0}
+       =\kappa_p P_{R,h}*b_h^{C,C},
+$$
+$$
+ (UU^\iota)_h*P_{T,h}*b_h^{B,B}
+       =\kappa_p P_{R,h}*b_h^{C,C}.
+$$
+The factor $UU^\iota$ cannot be suppressed from the second identity.
+
+Nevertheless, its augmentation is one. With $S=X+X^{-1}-2$,
+$$
+ F_0(Y)F_0(\iota Y)=-F'(0)^2S+O(S^2).
+$$
+The original symmetric first moment
+$$
+ B_{p,h}=p^{1-h}\sum_jj\,b_h^{C,B}(j)
+       \equiv-rF'(0)\pmod{p^h}
+$$
+therefore still gives
+$$
+ (-1)^{h-1}p^{1-h}\sum_{k>0}k^2h_h(k)
+       \equiv\frac{\kappa_p f_R(1)}{6(p+1)}B_{p,h}^2\pmod{p^h}.
+$$
+No replacement of $B$ is required in this first moment. The original usual-primary order comparison, the three complete sphere checks at $17,29,41$, and the fixed weight-two construction for the actual $C,B$ rows use either orders, units, or these first derivatives, and do not use the erroneous identification of the two full reference spectra.
+
+The source and its reproduced proof in R1568 must be read with the arithmetic reference and the displayed unit retained. This correction supplies no infinite-prime nonvanishing result.
