@@ -1,0 +1,25 @@
+name: Serre companion half sum
+on:
+  push:
+    paths:
+      - '.github/workflows/serre-ss-companion-half-sum.yml'
+      - 'topics/serre-uniformity/scripts/ss-companion-half-sum.cpp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/ss-companion-half-sum.cpp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Check for a vanishing half sum
+        run: |
+          g++ -O3 -std=c++17 topics/serre-uniformity/scripts/ss-companion-half-sum.cpp -o /tmp/ss-half
+          /tmp/ss-half 250000 | tee /tmp/ss-half.out
+          sha256sum /tmp/ss-half.out

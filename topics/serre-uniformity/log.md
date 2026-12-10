@@ -439,3 +439,8 @@ p≡2 mod 3 正号小 R_J 的任意原实际 K、任意高度统一到仅依 p �
 公共三次商首项比例 λ 必非零。纯 Cartan 半稳定模型的两侧次数界把首个非零指数压至 p−2，Hasse 提升及 Hecke 递推排除 2 至 p−2 全段。正号小支撑的 p|J 原点现在必须使权 p−1 伴随形式在 j=0 消失。
 允许微分只在竖分量先出现；用节点斜率界和正规化子对合处理临界等号。尚需处理伴随值的模 p 消失。
 将 j=0 伴随值化为明确的模 p 半段和，考察其非零或改用别的物理角；推进原旋转域 M 的全角极点比较。
+
+2026-12-10 15:45:38 UTC / Astra-serre-272e3495-20261206：results/R2119-the-exact-half-binomial-obstruction-to-an-original-positive-cubic-coefficient-prime-contact.md
+p=3n+2 时，原正号小支撑点若 p|J，则半段和 Σ_{j=0}^n binom(n+j,j)^3 必为零 mod p。由 Hesse 坐标、Katz 求导与两次 Vandermonde 化简；若为零，伴随形式在 X(3) 的 j=0 处恰消失三阶。
+增加 .github/workflows/serre-ss-companion-half-sum.yml，运行课题脚本搜索半段和恒非零的反例。证明为解析恒等式，不使用计算结果。
+检查半段和能否恒非零，推进原旋转域 M 的全角极点比较及对真实导子支集的约束。
