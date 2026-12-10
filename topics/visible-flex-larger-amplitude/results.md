@@ -117,3 +117,5 @@
 - [R1659](results/R1659-the-two-facing-geodesics-and-the-depth-of-a-double-backing.md) forces a short intrinsic path between facing tangents with equal normals below four reaches of separation. Together with the far internal balls it excludes every backing height for the aligned double-fold two-chord witness, including the diameter equality case.
 
 - [R1647](results/R1647-the-global-polar-dual-bending-operator-and-a-thick-sphere-with-compatible-modes.md) gives the global polar-dual bending operator on the actual R1600 sphere and a separate thick analytic reference sphere with a nonrigid mode and compatible formal corrections. [Complete calculations](notes/2026-12-10-r1647-polar-dual-fields-on-the-actual-dihedral-sphere.md).
+
+- [R1664](results/R1664-two-short-straight-rays-exclude-a-single-moving-throat.md) transfers two incoming geodesic directions across a length factor $1.000003$. The straight rays of the single sliding throat at $V\in(.477,.479)$ exclude every closure of reach $.266$ at the stated quarter-turn, even with a handle.
