@@ -119,3 +119,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 双向发射与自由反力](results/R634-two-physical-launches-and-the-free-reaction.md)：真连续357域两发射范数<5195000，零南读数强迫逆<4.167e9。
 
 - **已证明** [R634 原相位与脉冲的358真点逆](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)：同一R607两真根C₅最小奇值>5.249e−6、逆<190510；双臂及全波独立。
+
+- **已证明** [R634 真实曲率场与重构](notes/2026-12-10-e68bc6c3-R634-curvature-evolution-and-reconstruction-of-the-same-physical-scalar.md)：同一raw产生三个守恒残差；固定度量Newton余为两异脚增量的乘积，真根处倒密度有2/3阶迹。
