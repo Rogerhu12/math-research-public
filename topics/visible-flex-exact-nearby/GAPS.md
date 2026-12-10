@@ -11,7 +11,9 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 低端口怎样接完整余阵
 
-[两根真点矩阵](results/R634-the-actual-physical-point-matrix-at-both-turns.md)已合入全P6读数与真径向余迹，得C最小奇值>.00015464、逆<6467，解决下列旧节点门。[完整两发射](results/R634-two-physical-launches-and-the-free-reaction.md)和[原相位、三控](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)已得C₅逆<190510。尚须与完整光学高头的双臂、低低漏源、全波高高；当前33296维未减。以下先前结果只说明来源。
+[全浪形共同缺额](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)把原33296减为33120；此后旧维数均为当时计数。
+
+[两根真点矩阵](results/R634-the-actual-physical-point-matrix-at-both-turns.md)已合入全P6读数与真径向余迹，得C最小奇值>.00015464、逆<6467，解决下列旧节点门。[完整两发射](results/R634-two-physical-launches-and-the-free-reaction.md)和[原相位、三控](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)已得C₅逆<190510。尚须与完整光学高头的双臂、低低漏源、全波高高；独立低端口不再另减维。以下先前结果只说明来源。
 
 [两端完全独立](results/R634-releasing-the-graph-on-both-physical-node-loads.md)已恢复第357个正向；714型恰357正357负，不预定两侧配对。下一步接原根元内部、连续余和完整波。
 

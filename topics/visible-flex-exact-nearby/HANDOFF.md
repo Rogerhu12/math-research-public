@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：59a40aee9a27024ca562d11fba00db85f51ef8ae。
+最近读规：bb747a259afda956e1b3e1837f075b623833cc92。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**33296真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**33120真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 真传播与完整余阵
@@ -68,3 +68,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 两真极口不动的完整Codazzi右逆](notes/2026-12-10-e68bc6c3-R634-solving-both-codazzi-equations-with-the-two-physical-cuts-fixed.md)：任意同宽Wiener源全频不损导，R607原实三修正<1.609e−7。尚须Gauss行及两端。
 
 - **已证明** [R634 同一场经线重构](notes/2026-12-10-e68bc6c3-R634-one-sided-frame-recovery-and-the-actual-two-row-correction.md)：固定南端，两守恒修正的三分量影响<4.982e−6，余用逐角积分；尚须Gauss和握片。
+
+- **已证明** [R634 全波正交余量](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)：原真实首次插入<752，全12组再消176，余33120；整已解弱<72.2、四阶363/581。

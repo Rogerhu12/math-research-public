@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[完整两脚波形的同源估计](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)再减176，现余**33120=33123+3−6**，三控两gauge相位均在位。
+
 [358真物理点值](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)已入相位与三控，受限逆<190510，未入全波。[压力低头重价](notes/2026-12-10-e68bc6c3-R634-repricing-the-low-cap-pressure-observations.md)缩小低头半径，但未改变十五向区间，继续处理两翼非零转折读数和全波。
 
 [有限钟双端整角根谱](results/R634-the-actual-finite-clock-on-both-angular-root-profiles.md)：两端完整角谱作切出根项，替回原真波后355起余>.226，尚需时变余密度、全传播史、帽及低控；[物理358双端桥](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)给低低双残差式，仍须两侧实算，不将物理低频当光学低频。
@@ -12,7 +14,7 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 [先前同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。
 
-[六个真实物理方向](results/R634-six-physical-waves-inside-the-complete-exterior.md)：现余**33296=33299迹+3控−6物理方向**，整已解块弱<72.2，四阶363/581；须证余阵自身及完整强逆。
+[六个真实物理方向](results/R634-six-physical-waves-inside-the-complete-exterior.md)：当时余**33296=33299迹+3控−6物理方向**，整已解块弱<72.2，四阶363/581；须证余阵自身及完整强逆。
 
 [双向真远传输](results/R634-two-direct-transmissions-and-the-smaller-finite-equation.md)：当时余**33299=33299迹+3控−3物理方向**。整已解块弱<34.66、四阶258/301。余阵自身与全域仍未证。
 
@@ -26,7 +28,7 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 [十一组及两物理方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)当时余**44914=44913迹+3控−2物理方向**，仍待同一全逆或有效替代。证成的是P和连两物理向的逆，未证余矩阵。
 
-1. **当前33296维Schur的有效逆或同一强域有效的替代求解。** [真稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)将61970减至61388；[两真物理坐标含全P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)再合法消两维，当时余61383迹及原三控制。其后[完整窄袖八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，保留原双向非坐标物理消元，当时余61262。[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，当时余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。其后[R634九组再去两物理向](results/R634-two-physical-coordinates-in-the-nine-set-exterior.md)：共同带损hS<.168、hN<.100，保全部中间史。40000起四臂封闭，det<−4.59594，二向逆<2.861；**当时余53552=53551迹+三控−两物理方向**。全中间角、两真帽、原双gauge/phase与全部体源耦合仍保；已成外部逆和2×2块都不证明该剩余矩阵可逆。继续全部实际有向作用与完整预条件缺陷，不用模板样本或小minor替全矩阵。
+1. **当前33120维Schur的有效逆或同一强域有效的替代求解。** [真稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)将61970减至61388；[两真物理坐标含全P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)再合法消两维，当时余61383迹及原三控制。其后[完整窄袖八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，保留原双向非坐标物理消元，当时余61262。[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，当时余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。其后[R634九组再去两物理向](results/R634-two-physical-coordinates-in-the-nine-set-exterior.md)：共同带损hS<.168、hN<.100，保全部中间史。40000起四臂封闭，det<−4.59594，二向逆<2.861；**当时余53552=53551迹+三控−两物理方向**。全中间角、两真帽、原双gauge/phase与全部体源耦合仍保；已成外部逆和2×2块都不证明该剩余矩阵可逆。继续全部实际有向作用与完整预条件缺陷，不用模板样本或小minor替全矩阵。
 2. **同原指定源的四观测与低场强恢复。** 原355全连续B4逆≤1e8已成；全98节点的余维四1e−6真下界也已成，旧局部48面失败不与它混淆。四真实伴随的逐元回代及原完整后验已执行，原价和132组有向价均未改善旧whole界；连续零双gauge截面已证，全4119元混合反馈已成但五盒20分量仍未缩，其后原四观测及两真实波同源六次向上回代已将低held压到3.188815e−10以下，保完整五控及共同hull。两闭C²高场在五边框后的逆与原指定源也已成，两完整真极盘八强槽已过.001；[同源环带全4119元八槽](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)均已过.001，实峰.00099762404955，物理窄角带.000021也已过；真极盘接收及指定场全法向失配已估；全高模式与非线性接缝仍需闭合。每一实际响应界仍只针对其指定源。
 3. **统一强Gauss球、完整增强零与消列管。** 环带.001实管的裸二阶源及条件两极mean已有显式界，接收逆与全角强域、真实相位、χJF/C等仍未闭。[同域闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)已成；还须真实存在且落在其管内，保持两片供盘和改正后外场的同一零。原raw<1.220e−15仅为近似；必须同时给完整强域逆/余项与参数、边界、规范及phase控制，得到同一真正零，而不能凭单源响应替代整球。
 4. **从同一零构造固定g全时精确族并兑现全部验收。** 按[GAPS](GAPS.md)保两真开握逐点固定、可见位移、模全Euclid含反射分离和全时reach。已有R494/R576几何界只在该同一正则零与其原管条件下使用。
