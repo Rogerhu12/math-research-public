@@ -1,0 +1,268 @@
+name: Control a free material waist by fourth and eighth harmonic polar Dirichlet data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-curved-interface-to-free-physical-waist.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Solvable mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["5_8","7_12","7_16"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: ba2b1644128c41f19d114b7ef3c8f968016a814f
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=56e604304876c825c2cb9e627ad44b657e830315
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48572760571
+          name: controlled-d4-bodies-3-48572760571
+          path: ${{ runner.temp }}/polar-seed/3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48572760571
+          name: controlled-d4-bodies-4-48572760571
+          path: ${{ runner.temp }}/polar-seed/4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Develop from the genuine polar normal data toward a free equator
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/inward-d4"
+          mkdir -p "$target"
+          cd "$RUNNER_TEMP/actual-repo"
+          base=56e604304876c825c2cb9e627ad44b657e830315
+          git show "$base:topics/visible-flex-larger-amplitude/scripts/r1600/cap_transport.py" > "$target/cap_transport.py"
+          git show "$base:topics/visible-flex-larger-amplitude/scripts/r1604/physical_normal.py" > "$target/physical_normal.py"
+          cd "$target"
+          test "$(git hash-object cap_transport.py)" = df0ac1659438b7f4463295d52cfaddfa0ca21eb8
+          test "$(git hash-object physical_normal.py)" = 4dc1019c9a4cf98053adc628f9a6421a2b07c03c
+          cat > inward.py <<'INWARD_SOURCE'
+          """Shoot inward from an original R1604 physical cap, leaving the terminal waist free."""
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from cap_transport import Frozen, geometry_at
+          from physical_normal import polar, Disk
+          from scipy.optimize import least_squares
+          
+          
+          def original_normal_records(X):
+              path=Path(os.environ["RUNNER_TEMP"],"polar-seed",str(X),"disk_to_normal.json")
+              raw=path.read_bytes()
+              hashes={3:"93d92d2086b0f64b4e01ced48522b0a36d5d942b8f9b1e7653e36b02935dc0d0",
+                      4:"0944f307262a81dc0f7d37e9eea79116b2919a82f340873f5117705b08e05db0"}
+              if hashlib.sha256(raw).hexdigest()!=hashes[X]:raise ValueError("wrong cap parent")
+              return json.loads(raw)["stages"][-1]["rows"]
+          
+          
+          def cap_second_form(f,X,q,row):
+              r=1/f.profile.ode.sol(float(X))[0]
+              r,k,u,w,a,a2,j,j2,up,z=(float(x[0,0]) for x in polar(f,np.array([r])))
+              h=r*r*k;e=f.e;alpha=row["alpha"];C,S=np.cos(2*q),np.sin(2*q)
+              def vec(x,y,z):return np.stack(np.broadcast_arrays(x,y,z),axis=-1)
+              U=vec(1+e*h*a*C,-e*h*a*S/2,r*(-f.L/u+e*k*j*C))
+              V=vec(-1.5*e*h*S,np.ones_like(C),-2*e*r*k*w*S/f.L)
+              VV=vec(e*r*k*(a-3)*C,-e*r*k*(a+3)*S/2,-f.L/u+e*k*(j-4*w/f.L)*C)
+              dot=lambda A,B:np.sum(A*B,axis=-1)
+              aa,bb,cc=dot(U,U),dot(U,V),dot(V,V);det=dot(np.cross(U,V),np.cross(U,V))
+              g2r=(cc*dot(VV,U)-bb*dot(VV,V))/det
+              kg=(1/r-g2r)*np.sqrt(det)/(cc*np.sqrt(cc))
+              speed=r*np.sqrt(cc);gxq=-u*r*r*bb;gxnorm=u*r*np.sqrt(det/cc)
+              bt=-2*r*k*w*S/f.L
+              ws=-alpha*bt/np.sqrt(cc)
+              ccq=4*e**2*(2.25*h**2+4*(r*k*w/f.L)**2)*S*C
+              wss=alpha*(4*k*w*C/(f.L*cc)+ccq*bt/(2*r*cc**2))
+              for mode,value in row.get("outer_controls",[]):
+                  ds=-mode*r*value*np.sin(mode*q)
+                  ws+=ds/np.sqrt(cc)
+                  wss+=-mode**2*value*np.cos(mode*q)/cc-ccq*ds/(2*r*cc**2)
+              co0=np.array(row["Neumann"]);co=co0[:,0]+1j*co0[:,1];freq=np.arange(1,len(co))
+              waves=np.exp(1j*np.outer(q,freq))
+              N=co[0].real+2*np.real(waves@co[1:])
+              Ns=2*np.real(waves@(1j*freq*co[1:]))/speed
+              nz=np.sqrt(1-ws**2-N**2)
+              if not np.all(np.isfinite(nz)):raise ValueError("unpaid initial projection")
+              T=(kg*N-wss)/nz
+              M=-(Ns+kg*ws)/nz
+              return np.stack((speed**2*T/r**2,(gxq*T+speed*gxnorm*M)/r**2))
+          
+          
+          def inward(f,X,order,q,field,row):
+              k=np.fft.fftfreq(len(q))*len(q);mask=(abs(k)<=order)
+              def proj(y):return np.fft.ifft(np.fft.fft(y,axis=-1)*mask,axis=-1).real
+              def deriv(y):return np.fft.ifft(1j*k*np.fft.fft(y,axis=-1),axis=-1).real
+              init=cap_second_form(f,X,q,row)
+              origin=field(X)[[2,1]]
+              mismatch=float(np.max(abs(init-origin)))
+              if row["alpha"]==f.e:
+                  if mismatch>5e-6:raise ValueError(("original seed disagreement",mismatch))
+                  # The known initial immersion supplies its exact second form.
+                  init=origin
+              Y=proj(init-origin)
+              class Stop(ValueError):pass
+              def rhs(x,Y,audit=False):
+                  l,m,n,a,b,c,A,B,C,D,E,G=field(x);dn,dm=Y
+                  N=n+dn;M=m+dm
+                  if np.max(N)>-.00015:raise Stop("qq normal approaches zero")
+                  dl=(2*m*dm+dm**2-l*dn)/N
+                  S=l+dl;det=a*c-b*b;H=(c*S-2*b*M+a*N)/(2*det);K=(l*n-m*m)/det
+                  curv=np.max(abs(H)+np.sqrt(np.maximum(0.,H**2-K)))
+                  if not np.isfinite(curv):raise Stop("nonfinite shape")
+                  if curv>4.2:raise Stop("physical curvature over 4.2")
+                  raw=np.vstack((deriv(dm)+A*dm+B*dn+C*dl,deriv(dl)+D*dl+E*dm+G*dn))
+                  if audit:return (float(curv),float(np.max(abs(M))),
+                                   float(np.max(abs(raw-proj(raw)))),float(np.max((abs(M)+np.sqrt(abs(l*n-m*m)))/abs(N))))
+                  return proj(raw)
+              x=float(X);steps=0;highest=0.;orig=rhs(x,Y,True);reason="free material waist"
+              samples=[];last=x+1.
+              while x>1e-10:
+                  curv,mix,loss,speed=rhs(x,Y,True)
+                  highest=max(highest,loss)
+                  if x<=last-.248:
+                      samples.append([x,curv,mix,loss]);last=x
+                  step=min(1/64,.22/(order*max(1.,speed)),x)
+                  accepted=False
+                  for check in range(10):
+                      try:
+                          j1=rhs(x,Y);j2=rhs(x-step/2,Y-step*j1/2)
+                          j3=rhs(x-step/2,Y-step*j2/2);j4=rhs(x-step,Y-step*j3)
+                          trial=Y-step*(j1+2*j2+2*j3+j4)/6
+                          rhs(x-step,trial,True);accepted=True;break
+                      except Stop as err:
+                          reason=str(err);step/=2
+                  if not accepted or step<1e-8:break
+                  Y=trial;x-=step;steps+=1
+                  if steps>=100000:reason="original finite steps";break
+              lastinfo=rhs(x,Y,True);reached=x<1e-10
+              if reached:reason="free material waist"
+              lastM=field(x)[1]+Y[1]
+              harmonics=[float(2*np.mean(lastM*np.sin(j*q))) for j in (4,8,12,16)]
+              return dict(alpha=row["alpha"],last_x=x,reached=reached,steps=steps,reason=reason,waist_modes=harmonics,
+                          start_relative_to_initial=mismatch,initial_C=orig[0],final_C=lastinfo[0],
+                          final_mixed=lastinfo[1],largest_omitted_Codazzi_rhs=highest,
+                          trace=samples+[[x,*lastinfo[:3]]])
+          
+          
+          def cap_builder(f,X,n):
+              nq=16*n;nr=4*n+8
+              disk=Disk(f,X,n,6,nr,nq);hold=Disk(f,X,n,6,2*nr+1,2*nq,True)
+              def regular(D,num,qshift):
+                  mask=[i for i,(j,k) in enumerate(D.labs) if j%4==0]
+                  D.labs=[D.labs[i] for i in mask]
+                  D.B=D.B[...,mask]
+                  y=np.r_[(np.arange(num)+qshift)/num,1.][:,None]
+                  basis=[]
+                  for m in (4,8):
+                      C=np.cos(m*D.q);S=np.sin(m*D.q)
+                      dr=D.R*m*y**(m-1)*C;dt=-D.R*m*y**(m-1)*S
+                      a=m*(m-1)*y**(m-2)
+                      hes=[a*C,-a*S,-a*C]
+                      for i,(l,b) in enumerate(D.conn):hes[i]=hes[i]-l*dr-b*dt
+                      basis.append(np.stack(np.broadcast_arrays(dr,dt,*hes)))
+                  return np.array(basis),D.z.copy()
+              B,W=regular(disk,nr,.5);BH,WH=regular(hold,2*nr+1,.283)
+              gen=original_normal_records(X)
+              old=next(s for s in gen if s["alpha"]==0)
+              seed=np.array([old["co"][(j//2)*9+i] for j,i in disk.labs])
+              def solve(coeff):
+                  disk.z=W+np.einsum("i,ijkh->jkh",coeff,B)
+                  hold.z=WH+np.einsum("i,ijkh->jkh",coeff,BH)
+                  sol=least_squares(lambda v:disk.calc(v,0),seed,jac=lambda v:disk.calc(v,0,True),
+                                    max_nfev=26,gtol=2e-12,xtol=2e-12,ftol=2e-12,x_scale="jac")
+                  aud=hold.audit(sol.x,0)
+                  return dict(alpha=0.,outer_controls=list(zip((4,8),map(float,coeff))),**aud)
+              return solve
+          
+          
+          def main():
+              X=4
+              n,order=map(int,os.environ["SCIENCE_INPUT"].split("_"));f=Frozen()
+              seed_solve=cap_builder(f,X,n)
+              cache={}
+              def setup(level):
+                  q=2*np.pi*np.arange(4*level)/(4*level);x=np.linspace(0.,X,X*256+1)
+                  field=CubicSpline(x,np.array([geometry_at(f,float(xx),q) for xx in x]),axis=0)
+                  return q,field
+              q,field=setup(order)
+              def trial(p):
+                  k=tuple(map(float,p))
+                  if k not in cache:
+                      cap=seed_solve(p)
+                      try:
+                          ob=inward(f,X,order,q,field,cap)
+                          item={k:ob[k] for k in ("last_x","reached","waist_modes","final_mixed","reason","largest_omitted_Codazzi_rhs")}
+                      except (ValueError,FloatingPointError,RuntimeError) as exc:
+                          item=dict(last_x=4.0,reached=False,waist_modes=[1.,1.,1.,1.],final_mixed=10.,reason=str(exc))
+                      item.update(p=k,cap_res=cap["res"],maxgrad=cap["maxgrad"],capC=cap["capC"])
+                      cache[k]=item
+                  return cache[k]
+              def obj(p):
+                  a=trial(p)
+                  return [*a["waist_modes"][:2],.15*a["waist_modes"][2],2*a["last_x"]]
+              pilots=[(.0005,.00010),(.002,.00015),(-.002,-.00015),(.008,.0001),
+                      (-.008,-.0001),(.001,.001),(-.001,-.001)]
+              start=min(pilots,key=lambda p:np.linalg.norm(obj(p)))
+              opt=least_squares(obj,start,bounds=([-.045,-.009],[.045,.009]),diff_step=4e-4,
+                                x_scale=[.01,.001],max_nfev=20,ftol=1e-7,xtol=2e-8,gtol=3e-8)
+              best=min(cache.values(),key=lambda a:np.linalg.norm([*a["waist_modes"][:2],.15*a["waist_modes"][2],2*a["last_x"]]))
+              held_cap=cap_builder(f,X,9)(best["p"])
+              audits=[]
+              for high in sorted(set([order,16,24,32])):
+                  hq,hf=setup(high)
+                  try:
+                      ob=inward(f,X,high,hq,hf,held_cap)
+                      audits.append(dict(order=high,**{k:ob[k] for k in ("last_x","reached","waist_modes","final_mixed","reason","largest_omitted_Codazzi_rhs")}))
+                  except (ValueError,FloatingPointError,RuntimeError) as exc:
+                      audits.append(dict(order=high,reason=str(exc)))
+              out=dict(X=X,n=n,order=order,nfev=opt.nfev,best=best,trials=list(cache.values()),
+                       independent_cap_res=held_cap["res"],independent_cap_C=held_cap["capC"],audits=audits)
+              print("FOURTH_EIGHTH_CAP_BOUNDARY_CONTROL",json.dumps(dict(best=best,cap9=held_cap["res"],held=audits)),flush=True)
+              Path("free_cap_controller.json").write_text(json.dumps(out,allow_nan=False)+"\n")
+          
+          
+          if __name__=="__main__":main()
+          INWARD_SOURCE
+          test "$(git hash-object inward.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install numpy==2.2.6 scipy==1.15.3
+          python -u inward.py
+          sha256sum free_cap_controller.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: controlled-free-equator-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/inward-d4
+          retention-days: 90
