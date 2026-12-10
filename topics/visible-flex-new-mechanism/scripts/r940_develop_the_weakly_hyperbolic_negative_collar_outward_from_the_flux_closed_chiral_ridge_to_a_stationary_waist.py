@@ -51,13 +51,17 @@ class Develop:
             row=self.audit(z,y,prof);rows.append(row);states.append(y.copy())
             if row['actual_focal']>1.4 or row['relative_gram']>.08:break
         dest=out/f'negative-rim-development-{L}-{self.n}.npz';np.savez_compressed(dest,z=np.array([v['z'] for v in rows]),state=np.array(states))
-        ans=dict(L=L,angles=self.n,steps=steps,reached_flat=abs(rows[-1]['z']-L)<1e-10,initial=rows[0],last=rows[-1],best_positive_width=max([r['z'] for r in rows if r['actual_focal']<1 and r['relative_gram']<.0001]+[0.]),member=hashlib.sha256(dest.read_bytes()).hexdigest())
+        ans=dict(L=L,angles=self.n,steps=steps,reached_flat=bool(abs(rows[-1]['z']-L)<1e-10),initial=rows[0],last=rows[-1],best_positive_width=max([r['z'] for r in rows if r['actual_focal']<1 and r['relative_gram']<.0001]+[0.]),member=hashlib.sha256(dest.read_bytes()).hexdigest())
         print(json.dumps(ans),flush=True);return ans
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     rim=next(root.rglob('constant-curvature-chiral-rim-with-exact-vanishing-codazzi-period.npz'));assert hashlib.sha256(rim.read_bytes()).hexdigest()==cfg['rim'];port=Port(rim);rows=[]
     for n in cfg['angles']:
         D=Develop(port,n)
-        for L in cfg['L']:rows.append(D.run(L,out))
+        for L in cfg['L']:
+            if n==1024 and L==.45:
+                saved=next(root.rglob('negative-rim-development-0.45-1024.npz'));b=np.load(saved);prof=profile(L,port.c);old=[D.audit(float(z),y,prof) for z,y in zip(b['z'],b['state'])]
+                rows.append(dict(L=L,angles=n,restored_only=True,initial=old[0],last=old[-1],checked_step_stop=.027284053344203585,source=hashlib.sha256(saved.read_bytes()).hexdigest()));print(json.dumps(rows[-1]),flush=True);continue
+            rows.append(D.run(L,out))
     (out/'all-outward-physical-developments.json').write_text(json.dumps(rows))
 if __name__=='__main__':main()

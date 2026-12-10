@@ -2,7 +2,7 @@ name: Develop backward from the actual zero-period chiral positive cap to statio
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist.json
+      - topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist-after-the-first-saved-1024-angle-departure.json
 permissions:
   contents: read
   actions: read
@@ -16,19 +16,25 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_build_complete_pole_regular_spatial_disks_with_four_semi_geodesic_jets_on_the_flux_closed_chiral_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_develop_the_weakly_hyperbolic_negative_collar_outward_from_the_flux_closed_chiral_ridge_to_a_stationary_waist.py
-            /topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist.json
+            /topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist-after-the-first-saved-1024-angle-departure.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
           run-id: 48474788330
           name: constant-curvature-chiral-rim-with-the-exact-circular-waist-codazzi-period
           path: data
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48480636910
+          name: actual-outward-negative-developments-from-the-flux-closed-chiral-port
+          path: data/previous
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_the_weakly_hyperbolic_negative_collar_outward_from_the_flux_closed_chiral_ridge_to_a_stationary_waist.py topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist.json data results
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_the_weakly_hyperbolic_negative_collar_outward_from_the_flux_closed_chiral_ridge_to_a_stationary_waist.py topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist-after-the-first-saved-1024-angle-departure.json data results
       - if: always()
         uses: actions/upload-artifact@v4
         with:
