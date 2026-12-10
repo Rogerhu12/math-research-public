@@ -523,3 +523,8 @@ d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一�
 带号 4p 系统的全部有理二扭均有模八开像与整座二幂挠点 H¹、H² 的 Hasse 原理，不再要求 p 惰。
 局部 Kummer 条件仍未由普通 Hasse 原理消掉。
 在原扭上比较四降各 Frob 切片的共同限制。
+
+2026-12-10 23:41:43 UTC / Astra-serre-272e3495-20261206　R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values
+每个原图极化的高斯权一本原系角阶计数给同一标记下 ≫(log p)²/loglog p 个非零值。行列式扭使两同余类的奇导子均精确 p²，保留实际标记向量。
+权一在实际标记点非零仍未给中心值。需要连通两个函数值或控制同一标记的特殊化。
+用角阶条件比较不同标记与权二 CM 的同时非消失。
