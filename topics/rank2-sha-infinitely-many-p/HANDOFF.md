@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e2d46db78b92b95dbfc3e1481b6a84a8a773da61
+最近读过的提交：9e914add7d19acb97c3177dff521ce8a162089a9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,14 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-
-### R1607补证：The full phase in fixed Kloosterman sums
-
-固定Kloosterman和的根单位相位给原普通一导，奇频与二幂筛给任意精度。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
-
-### R1608补证：The same fixed residue in one algebraic coordinate for every prime
-
-原固定代数坐标上第p−1项同时检测两型水平单位；保留原两水平周期分母。[完整证明](results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md)。
 
 ### R1608补证：The full Cartier test on a fixed hyperelliptic curve
 
@@ -107,3 +99,7 @@
 ### R1619：One genus-zero Hasse polynomial for both marked reductions
 
 两型的真实水平分母落到固定直线的同一Hasse多项式，七变量方程给所需有理原函数及线性对数高度界。[完整证明](results/R1619-one-genus-zero-hasse-polynomial-for-both-marked-reductions.md)。
+
+### R1620：One rational Mordell-Weil residue for all study primes of an orbit
+
+固定辅助虚二次域，每个双惯性辅助素数的导数同时给出一枚秩二有理点剩余类，任一研究素数分量非零即给通常主部零。[完整证明](results/R1620-one-rational-mordell-weil-residue-for-all-study-primes-of-an-orbit.md)。
