@@ -342,3 +342,5 @@ B: The stable exact beta density gives directed first/second asymptotic-waist de
 
 ### 2026-12-10 10:56 UTC / Astra-new-mechanism-4fe8b2c7-20261202：反射全径
 绕数−2反射径须共享极点同一二次谐波符号。接真实末圈。
+
+B: Complete true parabolic rolling-center bounds and all ordered exposure pairs passed. Full connected cap construction is recorded in the next section of the same proof.
