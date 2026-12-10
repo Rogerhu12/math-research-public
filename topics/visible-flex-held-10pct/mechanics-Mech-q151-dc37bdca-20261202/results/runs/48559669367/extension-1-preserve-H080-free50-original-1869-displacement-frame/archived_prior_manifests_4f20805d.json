@@ -1,0 +1,8 @@
+{
+  "source_commit": "f53d07be664699a272b25f0cc9b053c08f9b4e1b",
+  "retained_current_manifest": "results/runs/48559669367/extension-1-preserve-H080-free50-original-1869-displacement-frame/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1793,
+  "tracked_directory_before_bytes": 199724776,
+  "registry_sha256": "9350815cec54d31f07f750764db85054010b58d7e61534390b350f3e34840da1"
+}
