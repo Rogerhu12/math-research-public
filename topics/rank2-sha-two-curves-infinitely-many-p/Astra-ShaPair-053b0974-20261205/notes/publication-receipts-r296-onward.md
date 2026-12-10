@@ -156,3 +156,5 @@
 - R342 proof 9b9f10c9433bbde75b9ad479b2068441831bffd4, main 0680dbcf0b2967a1bf22f2cc59c5cbdd8fea94f9 (remote proof exact), #85 comment 7583043865.
 
 - R343 proof d6e76208f0f3e40727daf673dabca9961ca7f73b, main 24c5aa1e572827ef6d771688537130887d33b5f4 (remote proof exact), #85 comment 7583136359.
+
+- R344 proof e6a4f14cd9ac5ba8554c4d6c4576e45efe8f0f76, main 310f47b1c71220e3b6b9fb4570d853b42bd6093b (remote proof exact).

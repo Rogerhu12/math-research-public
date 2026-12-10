@@ -352,3 +352,6 @@ Direct rational integers of polynomial height detect the absolute and fifth-digi
 
 ### R344 — 角点的整群长度与反圆塔的总秩
 Bound the full angular specialization using Rubin II.2.2.10(ii), subtract the non-strict residual contribution, and charge every primitive wild anticyclotomic rank orbit against its true elementary exponents. This cuts the active-degree bound to (1/8+o(1))p simultaneously.
+
+### R345 — 两原曲线共用预定的一列模形式
+Use one sequence of forms, both quadratic twists, and p interior critical Tate twists. A single global bound on exceptional level/line pairs and a common lift bound total median error. A prescribed sequence witnesses whole finiteness by eventual constancy, or by a single individual reading below 2t.
