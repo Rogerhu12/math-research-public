@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T09:11:08.982636+00:00。未完成，继续闭题。**
-[截至a251f46的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/a251f46e0e3264e880b2465d3ecfdb97e950db1d/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T09:17:19.194379+00:00。未完成，继续闭题。**
+[截至77e1f8d的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/77e1f8d41f34ebcc82e7512b97c80e086cbec0a0/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:11:08.982636+00:00@0a80eae78e647ec525e42a4d7d0cca7eee0a2b36**，两规diff空；下次实际pull不迟于一小时。
-原生故障时保全内容，恢复即续。逐次比较与CI读规均在台账。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:17:19.194379+00:00@5350cfbdee034aa7257d00188a5d875c46d22993**，两规diff空；下次实际pull不迟于一小时。
+09:11磁盘满后恢复原生；另建临时稀疏部分克隆。逐次比较与CI读规均在台账。
 
 ## 固定对象和四个真正缺口
 
@@ -48,10 +48,10 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 
 [闭指定场真实非线性余](notes/2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.md)原Hermite双修极盘和4119真元；全闭Taylor物理H¹′<1.438308e−11，真实raw/type全角一阶差平弱<4.5707e−14。含未消高线性总raw物理H¹′<2.944516e−7，这是粗上界，非改进原R607。
 
+[R633真极盘接收邻域](results/R633-the-nonlinear-polar-receiving-neighborhood.md)：1.01^|j|原范数增量南.0002，北.000015另独立γ .000015；指定场未投影双法向失配加权<8.528473e−12/3.785808e−11。与Hermite体源为两种表示。
+
 ## 同零族与几何
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。须同一个完整raw零构造固定g全时精确族，不能拼接不同近似或输入的结论。
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
-
-API rule/tree check 2026-12-10 09:12:01 UTC @3851d8e42cc011872e79450fc8c10ca5662b8625; not a native pull.

@@ -144,3 +144,8 @@ UTA/M/WRTA及free-Airy首删、正预算Taylor、单根首符号共六份重复�
 [逐项证明](notes/2026-12-10-e68bc6c3-R634-a-strong-receiver-for-distributed-material-forcing.md)及[四档完整价](notes/r508_physical_material_integral/forced-strong-receiver.json)。两方向均用真实全时钟，每次注入均保全角及均值。以D=E₀+6.847∫sup|f|计，物理.00114→.000021八槽≤1.524e22 D，.000021→实轴≤8.216e25 D，Hss另加83倍该时刻强密度。原4式的小冠rℓ/δ保持，宽按64缩小的强价至多逐层乘131072；并非冻结逆足以收敛。两端未知数据及两正面仍需给。全时质量复算48508857657成功，原证书与18件输入保留。
 
 另：TN、AJ、whole root Airy、WECA、R97F、TC六个重复执行报告仅换固定全文索引，净省101345B，独立主证原位；原始完整内容固定于9e972801699f22b2ae3036f7a51ed07a330233bf，全部原始成员分别列出可还原版本、字节、Git blob及SHA256，保持root97中断、重复complete错误等原失败。改正前一篇Hermite代表链接。
+
+
+## 新增结论
+
+- [R633真极盘接收邻域](results/R633-the-nonlinear-polar-receiving-neighborhood.md)：1.01^|j|原范数增量南.0002，北.000015另独立γ .000015；指定场未投影双法向失配加权<8.528473e−12/3.785808e−11。与Hermite体源为两种表示。 经北端精确共轭后U*≤.000498777111；按R597 §4的.0005固定管逐项过，不使用§5联合.0002。
