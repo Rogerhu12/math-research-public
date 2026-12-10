@@ -105,3 +105,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.421.** [Simultaneous detection by a single pair of Heegner derivative points](results/R57-four-hundred-twenty-first-supplement-simultaneous-detection-by-a-single-pair-of-heegner-derivative-points.md). The usual primary groups admit simultaneous witnesses at doubly inert conductors with a uniform relative-density bound at every deeper precision.
 
 - **R57.422.** [Exact simultaneous reduction orders from one unweighted CM point per row](results/R57-four-hundred-twenty-second-supplement-exact-simultaneous-orders-from-one-unweighted-cm-point-per-row.md). One unweighted CM point per row detects the full derivative order with an exact simultaneous distribution.
+
+- **R57.423.** [Both ordinary Selmer groups in one irreducible Rankin tensor at linear weight](results/R57-four-hundred-twenty-third-supplement-both-original-full-ordinary-selmer-groups-in-one-rational-rankin-tensor.md). One fixed-level absolutely irreducible tensor with nonzero center recovers both full ordinary Selmer groups through any prescribed depth, with a linear weight bound via a finite grid.
