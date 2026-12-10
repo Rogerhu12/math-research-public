@@ -278,3 +278,10 @@
 正在公开 Actions 做同一变量的双三次CM导子诊断：scripts/double_cm_cubic_conductors_20261210.gp，p=43/61、a=2/3各自独立，比较c₀=a与4a。尚无计算结果，未将唯一lift或诊断参数登记为排除结论。仅CI运行数学，输出留日志及SHA，不提交可重算多项式或表格。
 
 原生实际 git pull --rebase 已于 2026-12-10T03:49:56.759336+00:00 完成；已读 origin/main=b0d985f1ebe8a5fe4ebf29c790a3f4f8203173c1，根与本课题 README blob 核对无变。
+
+2026-12-10 03:54:17 UTC / Astra-serre-272e3495-20261206：results/R2119-principal-divisors-of-rational-kummer-sections-force-the-original-good-fiber.md完整证明及接续记录同步。
+原ν≥2、全部真极阶p²整除时，任意有理x可在其二次扭上给节T，始终使用同一原signed torsion域与cross-ratio商，无原rank条件。若[p]T所有非p倍的新好分母重数仅发生于一个原K惰短素ℓ，主理想恒等式即消去受检相对类，无任何类数前件迫J modℓ为相符0/1728；split短素用两个独立扭节及两反射积含g得同样结论。原真极的Tate比较可由局部逼近同时满足。精确保留所有其他新分母素贡献；singleton支撑、大小和反射条件尚未对每个原曲线强制成立。
+核验与边界：根全文核验且辅助独立核单惰、任意二次扭共享原L^+、潜好坏处碰撞迫原好、q=2/3的etale坐标与真实重数、全部真极比较、split必须保留两素和、原Kummer商下降及两反射作用。追加有限处弱逼近说明辅助极条件可同时满足；不把单素支撑的存在当作结论。全程纸面。
+实际pull回执：原生 actual git pull --rebase：公2026-12-10T03:49:56.759336+00:00已读b0d985f1ebe8a5fe4ebf29c790a3f4f8203173c1，私2026-12-10T03:38:15.881156+00:00已读3cc737bbf1fd68b395e1f407f1a38dcaa316f786；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T03:54:30.364065+00:00 完成；已读 origin/main=dfaa5216116c181a04b034b9dd6aba33f7e6fba8，根与本课题 README blob 核对无变。

@@ -1,0 +1,69 @@
+# Principal divisors from rational Kummer coordinates force the original good-fiber congruence
+
+**Status.** Proved. Assume the hypotheses of the [original good Kummer fiber theorem](R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber.md): $E/\mathbf Q$ has full nonsplit-normalizer residual image at $p>37$, nonquadratic own-prime type and deformation depth $\nu\ge2$, and $p^2\mid-v_q(j(E))$ at every true pole. Write $K$ for the actual Cartan quadratic field, $L=\mathbf Q(E[p])$, $L^+=L^{\{\pm I\}}$, and $g$ for the actual Cartan generator of order four or six of the marked local CM automorphism group. We use the same letter for its signed image. Put $S=\{v:v\mid p\}$ and $C_S(F)=\mathrm{Cl}(F)/\langle[v]:v\in S\rangle$.
+
+A section here can be a rational point on **any rational quadratic twist** of $E$. Thus one may choose a rational $x$-coordinate on the original curve: in a rational short equation $y^2=f(x)$, every $t$ with $f(t)\ne0$ determines the twist $d y^2=f(x)$ and a rational section with $x=t$, where $d$ is the square class of $f(t)$. Require $[p]T\ne O$ and $T\ne O$. All signed labels and Kummer fields in the statement refer to the original representation. At each true pole, impose on each section that, in a split Tate uniformization of its twist, it has a representative $y$ with valuation zero and reduction either $1$ or outside $\mu_p$. This condition is empty if $j(E)$ is integral.
+
+For a section $T$ on $E'/\mathbf Q$, let $\Sigma(T)$ be the set of primes $q\ne p$ of good reduction of $E'$ where the reduction of $T$ has exact order $p$. For $q\in\Sigma(T)$ set
+
+$$
+ b_q(T)=-\tfrac12v_q(x_{\min}([p]T))>0
+
+$$
+using a good local integral equation of its twist. The quantity is the formal parameter valuation of $[p]T$. Let $\Sigma^*(T)$ consist of the $q$ for which $b_q(T)$ is prime to $p$. Both sets are finite. At good primes where the section and the original equation are integral and its discriminant is a unit away from $p$, $b_q(T)$ can equivalently be read off from the $p$-division polynomial at the rational coordinate, as detailed below.
+
+**One inert prime.** If $\Sigma^*(T)=\{\ell\}$, $\ell\ge5$ is inert in $K$ and $4(\ell^2-1)<p(p^2-1)$, then
+
+$$
+ j(E)\equiv1728\bmod\ell\quad\hbox{in quartic own-prime type},\qquad
+ j(E)\equiv0\bmod\ell\quad\hbox{in either cubic own-prime type}.
+
+$$
+There is no assumption on any class number, on the Mordell--Weil rank of $E$, or on the number of other primes of $\Sigma(T)$ having $p$-divisible multiplicity. Equivalently, at an inert prime in the displayed size range where the section detects an exact nonzero $p$-point with multiplicity prime to $p$ and the prescribed $j$ congruence fails, a second prime of $\Sigma^*(T)$ is forced.
+
+**One split prime and two sections.** Suppose $\Sigma^*(T_i)=\{\ell\}$ for $i=1,2$, where $\ell\ge5$ splits in $K$ and $4(\ell-1)<p(p^2-1)$. Use the two possibly different twists for their respective section tests. Fix a place $w$ of $L^+$ above $\ell$ and compatible extensions to an algebraic closure; on each $\ell$-good twist use its identification of signed $p$-torsion with that of $E$ to label the reduction of $T_i$ by a signed point $P_i$ at $w$. Let $r_i$ be the unique nonidentity element of the signed normalizer fixing $P_i$. If $\langle r_1r_2\rangle$ contains the signed image of $g$, the same two $j$ congruences hold. The condition is unchanged upon conjugating the chosen place or changing either label by a sign. In a nonsplit Cartan coordinate $E[p]\simeq\mathbf F_{p^2}$, the signed element $r_1r_2$ is multiplication by $(P_1/P_2)^{1-p}$ modulo $\pm1$. It is therefore a finite group test on the two original reduction labels.
+
+### The principal ideal identity
+
+Write $G=\operatorname{Gal}(L^+/\mathbf Q)=N_{\rm ns}/\{\pm I\}$. If $E'$ is a quadratic twist of $E$, their representations are related by a scalar quadratic character. In particular their signed torsion fields, their signed representations, and their signed stabilizers agree; the coordinate change on the two Kummer lines over $\mathbf Q$ is affine and common to all labels. For a fixed nonzero signed original label $P$ use the corresponding point on the twist to form
+
+$$
+                  \alpha_P=x(P)-x(T)\in (L^+)^\times.
+
+$$
+The point can have either sign. Equality of the two $x$-coordinates would force $[p]T=O$. Changing rational Weierstrass coordinates multiplies all these differences by the same rational factor.
+
+At a prime $q\ne p$ of potentially good reduction, take a finite Galois local extension over which $E'$ is good, contains the involved torsion points, and use a good integral equation there. The $p$-torsion reduces bijectively to the geometric special $p$-torsion. If $T$ specializes to $O$, its $x$-coordinate has negative valuation, whereas $x(P)$ is integral for every nonzero label. If $T$ specializes to a finite point distinct from $\pm\bar P$, the coordinate difference is a unit. These statements are invariant for relative divisors under a common change $x=u^2x_{\rm good}+r$: this contributes to the valuation of every $\alpha_P$ the same $2v(u)$. In all cases below constancy in $P$ at a fixed place suffices, since $g\alpha_P=\alpha_{gP}$.
+
+If $\bar T=\pm\bar P$ on a potentially good fiber, choose the sign so that $P-T$ lies in the formal kernel. This kernel is stable under local Galois transport by uniqueness of the Néron model. Since $T$ is rational, for every inertia element $\sigma$ the $p$-torsion point $\sigma P-P$ belongs to the formal kernel, which has no nonzero prime-to-$q$ torsion. Thus inertia fixes $P$ as an actual vector. Its determinant on $E'[p]$ is the mod-$p$ cyclotomic character, unramified at $q$. The twist image is contained in the same normalizer of order prime to $p$. A determinant-one operator in this group fixing a nonzero vector has both eigenvalues one and is the identity. Thus inertia acts trivially on $E'[p]$. Potentially good reduction makes the inertia image on $T_p(E')$ finite, and the kernel $1+pM_2(\mathbf Z_p)$ has no nonidentity finite-order elements for odd $p$. Néron--Ogg--Shafarevich gives good reduction over the original local field. This also deals with $q=2,3$. If the good curve is already over $\mathbf Q_q$, $L^+$ is unramified at $q$.
+
+At a good $q$ an actual match is equivalently $\bar T=\pm\bar P$, so it occurs only at $\Sigma(T)$. In that case the map $x:E'\to\mathbf P^1$ is étale at $\pm\bar P$ since the label has odd order $p$ and does not equal its negative, in all residue characteristics. In the completed smooth formal group with origin at $P$, the coordinate $x-x(P)$ is therefore a uniformizer. The formal series of $[p]$ at $O$ has unit linear coefficient. Translation by the matching point identifies the completed groups, and $[p](T\mp P)=[p]T$, so the valuation of the difference at a matching place is exactly $b_q(T)$ on the good local equation; it is zero at every nonmatching place. These integer valuations use $e=1$ at good $q$.
+
+At a true pole take a split Tate equation with parameter $Q$ of positive valuation. Its nonzero $p$-points are represented by $z=\zeta_p^a Q^{b/p}$, $0\le b<p$, not both indices zero. Under the usual Tate $x$-coordinate all these points have integral $x$, with reduction zero for $b\ne0$ and $\bar z/(1-\bar z)^2$ for $b=0$. This follows at once by taking valuations in the terms $Q^nz/(1-Q^nz)^2$ and in the constant correction with positive valuation. For the section, $\bar y=1$ gives negative valuation (the $n=0$ term dominates); if $\bar y\notin\mu_p$, its $x$ has nonzero reduction $\bar y/(1-\bar y)^2$. Two values of $u/(1-u)^2$ for $u\ne0,1$ coincide only at equal or inverse arguments, by cross multiplication. Thus in both cases $v(x(P)-x(T))$ is independent of $P$. This proves that the relative divisor has zero coefficient at all such places. All comparisons over an extension descend by dividing valuations by the common ramification index.
+
+Let $B_q(P,T)$ be the primes $w\mid q$ of $L^+$ where the signed labels agree. Formally, compare at a place extending $w$ in a good reduction field for the twist; changing it above $L^+$ changes a lift of $P$ at most by sign and leaves the match unchanged. Summing the principal divisor of $g\alpha_P/\alpha_P$ away from primes above $p$, and reducing its class modulo $p$, gives the identity
+
+$$
+ \sum_{q\in\Sigma(T)} b_q(T)\,(g-1)
+                  \sum_{w\in B_q(P,T)}[w]=0
+                      \qquad\text{in }C_S(L^+)/p.                    \tag{1}
+
+$$
+The finite set $\Sigma(T)$ comes from the finitely many denominator primes of the finite point $[p]T$. At a good integral equation outside $p$, the polynomial $\psi_p(x)/p=\prod_{P/\pm}(x-x(P))$ is monic; its roots are integral and pairwise distinct on reduction. At a rational integral $t=x(T)$ and an actual match, exactly one signed factor specializes to zero at a given geometric place, and its valuation is $b_q(T)$. Otherwise the product is a unit. This proves the division-polynomial description at such primes. If using an integral equation with the customary odd division polynomial, its leading coefficient $p$ is a unit here.
+
+### Which primes occur in (1)
+
+For each $q\in\Sigma(T)$, the full signed normalizer acts transitively on the $(p^2-1)/2$ nonzero signed labels. Every $P$ therefore matches at some $w\mid q$. For one such $w$ and $\sigma\in G$, $\sigma w$ matches exactly when $\sigma^{-1}P$ is the signed label of the rational reduction $\bar T$ at $w$, that is, precisely when $\sigma^{-1}P=P$ as a signed label. Hence $B_q(P,T)$ is the orbit of $w$ under $H_P=\operatorname{Stab}_G(P)$, of order two by orbit-stabilizer. The decomposition group $D_w$ at this good unramified place is contained in $H_P$. When $q$ is inert in $K$, its signed Frobenius is outside the Cartan, so $D_w=H_P$ and $B_q(P,T)=\{w\}$. Moreover actual Frobenius of the good twist has trace zero modulo $p$ and fixes a nonzero vector, so $q=-1\bmod p$ and its square is $I$. Its signed order is two. When $q$ splits in $K$, its actual Frobenius on the good twist is a Cartan multiplier fixing a nonzero vector, hence $I$. Now $D_w=1$ and $B_q(P,T)=\{w,r_Pw\}$, where $r_P$ is the unique nonidentity member of $H_P$. The description $r_P(x)=P^{1-p}x^p$ modulo sign gives the asserted formula for the product.
+
+### Good-fiber descent and the two conclusions
+
+Use the good-fiber theorem's Kummer space spanned by all signed marked cross-ratio quotients $gU/U$, now over $L^+$. This is legitimate: $\mu_p\subset L^+$ since $\det(-I)=1$, the cross ratios already lie there, and $[L:L^+]=2$. Valuations divisible by $p$ away from $p$ descend through this degree; at a $p$-adic completion the map on multiplicative groups modulo $p$ is injective by norm, including in the split case. The Kummer extension over $L^+$ is therefore unramified everywhere finite, and every $p$-prime splits in it. Its elementary abelian Galois group $W$ is a quotient of $C_S(L^+)/p$. The span of $gU/U$ has no $g$-invariants, since $g$ is semisimple of order prime to $p$ and its image is contained in $\operatorname{im}(g-1)$. The span is stable under the normalizer since $g$ is sent to itself or $g^{-1}$. The determinant twist on Kummer duality is trivial on $g$, so $W^g=0$ as in that theorem. In particular, if the Artin class at $w$ in $W$ is zero, then all the original marked quotients have $p$-power residue, and the good-fiber theorem applies at the original fiber or a local quadratic twist with good reduction.
+
+In the inert case insert $\Sigma^*(T)=\{\ell\}$ into (1). The nonzero factor $b_\ell(T)$ and the singleton $B_\ell(P,T)=\{w\}$ give $(g-1)[w]=0$. The image of $[w]$ in $W$ is $g$-invariant and vanishes. The signed residue degree is two; the given size inequality is exactly the hypothesis for the good-fiber conclusion at that place. For the split case, use the same $w$ in both copies of (1), with the reduction label $P_i$ of the appropriate section. Write $c$ for the image of $[w]$ in $W$. The two equations imply $(1+r_i)c\in W^g=0$, whence $r_i c=-c$ and $r_1r_2c=c$. By the subgroup hypothesis $gc=c$, hence $c=0$. This time signed Frobenius is the identity, so the residue degree is one, and the other size inequality gives the two claimed congruences. The twist used to exhibit any section changes the local coordinates by a single projectivity on the Kummer line and leaves $j$ unchanged, so the conclusion concerns the original $j(E)$ in both cases.
+
+
+### Availability of the pole comparisons and the remaining condition
+
+For any original curve there are infinitely many rational coordinates satisfying all the auxiliary true-pole comparisons. At every true pole choose a nonzero local rational point sufficiently close to the origin on the original curve. The local $x$ map is étale at that point, so an open neighborhood of its coordinate lifts to local rational points still close to the origin. Weak approximation chooses infinitely many rational coordinates in these finitely many neighborhoods. Their associated quadratic twists are locally trivial there, and the chosen sections have Tate representatives reducing to $1$. The finitely many excluded coordinates can be avoided. The full original signed image also prevents a rational nonzero section on any quadratic twist from having order $p$.
+
+This proves availability of the pole comparison condition, not of the singleton sets $\Sigma^*(T)$ or the two-reflection hypothesis. Those are explicit conditions on the actual rational division values and reduction labels. The theorem excludes the corresponding original exceptional curve configurations; it does not prove that every original curve admits such a singleton input. Other primes of $\Sigma(T)$, including split primes, were removed from the class relation only when their stated multiplicities were divisible by $p$.
