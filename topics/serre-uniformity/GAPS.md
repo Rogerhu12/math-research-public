@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells**（已证明）：[完整证明](results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md)。原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
+
 **R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md)。同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
 
 **R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three**（已证明）：[完整证明](results/R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three.md)。同一原E上不同p^h逐个有共二标的j=0比较时，若W在三处非立方，归一后全部参考为同一Q同构类，真严格辛合至2∏p^h，无U或极支上限。一般W至多两类c、1/c；任分裂q上W非立方时较小整组积<2√q。M≡N≡1(mod7)先定真实方向，单端M+24N有一分裂接触ℓ使(N/ℓ)=−即全部此比较排除。余下同一参考正标记尚未绝对排。

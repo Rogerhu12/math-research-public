@@ -29,3 +29,17 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:35:19.181194+00:00 完成；已读 origin/main=00c0ade50c83edcfa0d15e4cd529f5a9920f095f，根与本课题 README blob 核对无变。
+
+## 本次完成：joint_frequencies_bound_the_entire_high_cartan_depth
+
+**R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells**（已证明）：[完整证明](results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md)。原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
+
+同一尖点的多频来自实 Hecke 行 Gram 余子式。共轭频率共享一个整范数，而 Gram 行列式只在角域计费；复处逐个移去已检测的整轨道。增长阶的轨道独立性用定量插值、分式理想格和 Weyl 平移下降。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T08:35:19.181194+00:00已读00c0ade50c83edcfa0d15e4cd529f5a9920f095f；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:36:28.458479+00:00 完成；已读 origin/main=1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=4aef7226bc5797bece8cb0725983e5d46e784c6a，时间 2026-12-10T08:36:43.419377+00:00，两 README 无变。

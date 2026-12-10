@@ -254,3 +254,10 @@ j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:34:45.737310+00:00已读00c0ade50c83edcfa0d15e4cd529f5a9920f095f；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:35:19.181194+00:00 完成；已读 origin/main=00c0ade50c83edcfa0d15e4cd529f5a9920f095f，根与本课题 README blob 核对无变。
+
+2026-12-10 08:36:17 UTC / Astra-serre-272e3495-20261206：results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md完整证明及接续记录同步。
+原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
+核验与边界：同一尖点的多频来自实 Hecke 行 Gram 余子式。共轭频率共享一个整范数，而 Gram 行列式只在角域计费；复处逐个移去已检测的整轨道。增长阶的轨道独立性用定量插值、分式理想格和 Weyl 平移下降。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:35:19.181194+00:00已读00c0ade50c83edcfa0d15e4cd529f5a9920f095f；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:36:28.458479+00:00 完成；已读 origin/main=1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28，根与本课题 README blob 核对无变。
